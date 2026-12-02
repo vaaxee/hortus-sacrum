@@ -125,6 +125,10 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    **Annonciation faite (2 déc.)** en français ancien : les mêmes prières (neuvaine de Pie VII) dans le *Recueil de
    neuvaines* de Lévis, 1886 (`prog:neuvaine-annonciation`, 16-24 mars) ; avec la **Purification** du même recueil
    (`prog:neuvaine-purification`, 24 janv.-1er févr.) ; méditations et pratiques de Hammer non traduites (audit, § 16).
+   **Octaves après une fête (2 déc.)** : octave d'actions de grâces de l'Immaculée Conception faite (Québec 1855,
+   `prog:octave-immaculee-conception`, 8-15 déc.) ; pistes pour les autres dans `A_FOURNIR.md` (audit, § 17).
+   **Sept Douleurs** : décision de l'utilisateur (2 déc.) : les deux placements, 6-14 sept. et les neuf jours avant le
+   vendredi de la Passion, méditations et pratiques de Hammer en traduction de travail (audit, § 18).
    L'utilisateur a fourni le PDF. Il signale que ce livre contient « pleins pleins de neuvaines ». Il ne veut que les
    prières des neuvaines et les pratiques, **uniquement en français** ; seulement les neuvaines **nouvelles** (pas
    celles que l'app a déjà) et **approuvées**.

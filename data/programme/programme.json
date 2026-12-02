@@ -2016,6 +2016,30 @@
       }
     },
     {
+      "id": "prog:octave-immaculee-conception",
+      "titre": "Octave d'actions de grâces de l'Immaculée Conception",
+      "motif": {"fins": ["action-de-graces", "louange"], "objets": ["sainte-vierge", "coeur-immacule"], "note": "du 8 au 15 décembre, pendant l'octave liturgique de la fête (calendrier inchangé) : prières communes, prière du jour, et l'hymne d'actions de grâces le dernier jour (Manuel de l'Immaculée Conception, Québec, 1855)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "12-08", "de": 0, "a": 7}},
+      "source": "Demande de l'utilisateur du 2 déc. (« octave après » une fête) : Manuel de l'Immaculée Conception, Québec, 1855 (approuvé par les administrateurs des diocèses de Québec et de Montréal), « Exercice pour une octave d'actions de grâces », p. 120-134, relu sur l'image ; huit jours, la fête et les sept jours de l'octave liturgique de 1954 (8-15 déc.) ; dévotion privée, le calendrier n'est pas touché",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "## Prières communes à chaque jour de l'octave d'actions de grâces"}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Premier Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 0, "a": 0}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Deuxième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 1, "a": 1}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Troisième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 2, "a": 2}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Quatrième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 3, "a": 3}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Cinquième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 4, "a": 4}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Sixième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 5, "a": 5}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Septième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 6, "a": 6}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Huitième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 7, "a": 7}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "## Hymne d'actions de grâces, en l'honneur de l'Immaculée Conception"}, "quand": {"autour": {"ancre": "12-08", "de": 7, "a": 7}}}
+        ]
+      }
+    },
+    {
       "id": "prog:neuvaine-saint-francois",
       "titre": "Neuvaine à saint François d'Assise",
       "motif": {"fins": ["demande", "louange"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint François (4 octobre) : une vertu du saint par jour (Tiers-Ordre, Québec, 1867)"},

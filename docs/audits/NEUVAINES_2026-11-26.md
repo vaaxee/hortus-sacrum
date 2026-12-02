@@ -338,6 +338,27 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
      Blaise (24 janv.-1er févr., sauf le 24 janv.) et la neuvaine du premier vendredi (27 janv.-1er févr.).
    - **Sept Douleurs** : Hammer p. 115-132 ; voir le point suivant.
 
+17. **Octaves de prières après une fête** (demande du 2 déc. : « octave après »). Règle : une dévotion privée dite
+   pendant une octave n'est pas l'octave liturgique ; le calendrier de 1954 (`data/calendar`) n'est pas touché, la ligne
+   du programme ne fait que suivre les dates.
+   - **Octave d'actions de grâces de l'Immaculée Conception** (`immaculee1855:octave-actions-de-graces`, nouvelle ;
+     `prog:octave-immaculee-conception`) : *Manuel de l'Immaculée Conception*, Québec, Augustin Côté, 1855, « approuvé par
+     NN. SS. les administrateurs des diocèses de Québec et de Montréal » (page de titre vue sur l'image), p. 120-134
+     (`cihm_36925`, vues n123-n137), recopié sur l'image. Prières communes (prière de S. Alphonse « O ma reine
+     immaculée », litanies de l'Immaculée Conception publiées à Châlons en 1839, deux oraisons jaculatoires), huit prières
+     du jour (de S. Éphrem), hymne d'actions de grâces imitée du *Te Deum*. **Jours** : la fête et les sept jours de
+     l'octave liturgique, **8-15 décembre** (huit prières, donc `autour` de 0 à 7 et non de 1 à 7) ; l'hymne le dernier
+     jour (le livre l'imprime à la suite, sans rubrique). Indulgences imprimées (Pie VI, 100 jours) non comptées.
+     Recouvrement gardé : la neuvaine de réparation (1er-9 du mois) les 8 et 9 décembre ; l'octave finit la veille
+     de la neuvaine de Noël (16 déc.).
+     La neuvaine préparatoire du même manuel (p. 92-104 : pensées des Pères) n'est pas prise : l'Immaculée Conception a déjà
+     la sienne (Weber 1899).
+   - Recherche (2 déc., archive.org, titres « octave », « âmes du purgatoire », « trentaine ») : pistes non encore
+     transcrites, notées dans `A_FOURNIR.md` : Duquesne, *Les grandeurs de Marie, ou méditations pour chaque octave des
+     fêtes de la sainte Vierge*, Paris, Méquignon, 1833 (`lesgrandeursdem02duqugoog`, t. II ; approbation à voir) ;
+     *Recueil d'exercices pieux en faveur des âmes du purgatoire*, 1877 (`cihm_04756`) ; *Octave du S. Sacrement prêchée
+     par le P. Nicolas de Dijon*, 1694 (sermons, pas des prières). Rien de daté pour l'octave des Morts (2-9 nov.).
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 

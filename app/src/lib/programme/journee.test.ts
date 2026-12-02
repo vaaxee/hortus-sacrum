@@ -879,3 +879,21 @@ describe('neuvaines de l’Annonciation et de la Purification (Lévis 1886), jou
 		expect(textesDe(calculer('2027-01-24'), 'prog:neuvaine-purification')).toEqual(['neuvaines-1886:purification']);
 	});
 });
+
+describe('octave d’actions de grâces de l’Immaculée Conception (Québec 1855), du 8 au 15 décembre', () => {
+	const ID = 'prog:octave-immaculee-conception';
+	it('les huit jours : prières communes, prière du jour, l’hymne le dernier jour', () => {
+		const ORD = ['Premier', 'Deuxième', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième'];
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2026-12-16', 8));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(s.map((x) => x.extrait!.section), date).toEqual([
+				"## Prières communes à chaque jour de l'octave d'actions de grâces",
+				`### ${ORD[k]} Jour.`,
+				...(k === 7 ? ["## Hymne d'actions de grâces, en l'honneur de l'Immaculée Conception"] : [])
+			]);
+			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait), date).toBeTruthy();
+		});
+	});
+});
