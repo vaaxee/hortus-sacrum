@@ -17,7 +17,8 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
-	import { rendre } from '#lib/markup.ts';
+	import { rendre, type Renvoi } from '#lib/markup.ts';
+	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource } from '#lib/sources.ts';
 	import type { Texte, Version } from '#lib/types.ts';
 	import { iso, jourDu } from '#lib/calendrier.ts';
@@ -47,6 +48,10 @@
 	let tempora = $state<string | null>(null);
 	const aujourdhui = iso(new Date());
 	chargerIndulgences().then((x) => (ind = x));
+	// renvois déclarés (programme.json › renvois) : liens vers une autre prière, jamais vers celle-ci
+	let tousRenvois = $state<Renvoi[]>([]);
+	chargerProgramme().then((p) => (tousRenvois = p?.renvois ?? []));
+	const renvois = $derived(tousRenvois.filter((r) => r.texte !== id));
 	jourDu(aujourdhui).then((j) => (tempora = j?.tempora ?? null));
 	const fiche = $derived(ind?.fiches[id]);
 	const latinIndulgencie = $derived(latinEnPremier(fiche));
@@ -218,10 +223,10 @@
 					{:else if b.la}
 						<div class="strophe">
 							{#if latin}<div class="la lecture" lang="la">{@html rendre(b.la)}</div>{/if}
-							<div class="fr lecture">{@html rendre(b.fr)}</div>
+							<div class="fr lecture">{@html rendre(b.fr, renvois)}</div>
 						</div>
 					{:else}
-						<div class="lecture {b.genre}">{@html rendre(b.fr)}</div>
+						<div class="lecture {b.genre}">{@html rendre(b.fr, renvois)}</div>
 					{/if}
 				{/each}
 			</article>

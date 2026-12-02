@@ -2738,6 +2738,13 @@
       "source": "Décision de l'utilisateur du 2 déc. 2026 (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md, § Suite du 2 déc.)"
     }
   ],
+  "renvois": [
+    {
+      "expressions": ["psaume *De profundis*", "psaume *De Profundis*"],
+      "texte": "paroissien:de-profundis",
+      "source": "Prière du jour pour les âmes du purgatoire (beringer:ames-purgatoire-*, Beringer 1925, n° 615) : « Notre Père ; Je vous salue, Marie ; psaume De profundis » ; demande de l'utilisateur du 2 déc. 2026 : un lien vers le De profundis du Paroissien"
+    }
+  ],
   "a_fournir": [
     {
       "quoi": "« Cœur immaculé de Marie, priez pour nous… » (scapulaire vert) : source ancienne",

@@ -451,6 +451,18 @@ body {
 .hs .priere .rub {
 	font-style: italic;
 }
+/* renvoi déclaré (programme.json › renvois) : « psaume De profundis » mène à la prière ; le texte n'est pas touché */
+.hs .lecture a.renvoi {
+	color: var(--hs-rubrique);
+	text-decoration: underline;
+	text-decoration-color: var(--hs-or);
+	text-decoration-thickness: var(--hs-cheveu);
+	text-underline-offset: 0.2em;
+}
+.hs .lecture a.renvoi:hover,
+.hs .lecture a.renvoi:focus-visible {
+	text-decoration-color: currentColor;
+}
 .hs .epreuve {
 	background: var(--hs-surface);
 	border: var(--hs-cheveu) solid var(--hs-filet);

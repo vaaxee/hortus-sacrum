@@ -3,6 +3,7 @@
  * Chaque pratique est déclarée une seule fois dans data/programme/programme.json ; la journée est calculée par
  * journee() (journee.ts), sans rien stocker.
  */
+import type { Renvoi } from '../markup.ts';
 
 /**
  * Quand une entrée ou une section vaut. Toutes les clés présentes doivent être vraies (ET) ; dans une liste, un seul
@@ -202,7 +203,15 @@ export interface Programme {
 	formules: string[];
 	/** Textes dits plusieurs fois le même jour par décision déclarée : seules exceptions à la garde d'unicité. */
 	repetitions?: Repetition[];
+	/** Renvois d'un texte à une autre prière (« psaume *De profundis* »), changés en liens au rendu (markup.ts). */
+	renvois?: RenvoiDeclare[];
 	a_fournir: AFournir[];
+}
+
+/** Renvoi déclaré : expressions exactes → prière de la bibliothèque ; le texte sourcé n'est jamais réécrit. */
+export interface RenvoiDeclare extends Renvoi {
+	/** Pourquoi ce renvoi (le texte qui le demande). */
+	source: string;
 }
 
 /**
