@@ -1629,6 +1629,29 @@
       }
     },
     {
+      "id": "prog:meditations-noel-epiphanie",
+      "titre": "Méditation de Noël et de l'Épiphanie (saint Alphonse)",
+      "motif": {"fins": ["action-de-graces", "propitiation"], "objets": ["jesus-christ"], "note": "temps de Noël : une méditation de saint Alphonse sur l'Enfance de Jésus par jour, avec ses affections et prières (Tournois, 1897), du 25 décembre au 13 janvier, à la suite de la méditation de l'Avent et de la neuvaine de Noël"},
+      "revision": 1,
+      "quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31"]},
+      "source": "Demande de l'utilisateur du 2 déc. : une méditation de saint Alphonse par jour du 25 décembre au 13 janvier (octave de l'Épiphanie) ; Tournois, Le divin Sauveur, t. I, Paris, 1897 (imprimatur de Paris, 6 juillet 1897), p. 83-141, méditations datées, relues sur l'image ; dans Lecture › Spirituel, comptée dans « Lectures du jour », comme la méditation de l'Avent (décision du 28 nov.)",
+      "lecture": {
+        "section": "spirituel",
+        "route": "/pratique/prog%3Ameditations-noel-epiphanie",
+        "ordre": 46,
+        "compte": true,
+        "sections": [
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 25 décembre. Naissance de Jésus."}, "quand": {"dates": ["12-25"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 26 décembre. Jésus naît petit enfant."}, "quand": {"dates": ["12-26"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 27 décembre. Jésus enveloppé de langes."}, "quand": {"dates": ["12-27"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 28 décembre. Jésus est allaité."}, "quand": {"dates": ["12-28"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 29 décembre. Jésus couché sur la paille."}, "quand": {"dates": ["12-29"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 30 décembre. Jésus dort dans la crèche."}, "quand": {"dates": ["12-30"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 31 décembre. Jésus pleure."}, "quand": {"dates": ["12-31"]}}
+        ]
+      }
+    },
+    {
       "id": "prog:neuvaine-trinite",
       "titre": "Neuvaine à la très sainte Trinité",
       "motif": {"fins": ["adoration", "action-de-graces"], "objets": ["trinite"], "note": "neuf jours, du samedi vigile de la Pentecôte au dimanche de la Trinité ; prières quelconques en l'honneur de la sainte Trinité (Ench. 1952, n° 48) ; le 9e jour, consécration de dom Marmion"},

@@ -88,8 +88,21 @@ Fautes d'impression gardées : « Ma douleur m'est toujours présenté » (4e m�
 |---|---|---|---|
 | 3 | neuvaine de Noël, 1re-9e méditation (considérations) | 56-82 | relue sur l'image (2 déc.) |
 
-Reste : rien jusqu'au 24 décembre. Le livre continue (25 déc., 26 déc.… jusqu'à l'octave de l'Épiphanie, p. 83 s.) si
-l'utilisateur veut prolonger.
+Suite : du 25 décembre au 13 janvier, § 5 bis.
+
+## 5 bis. Noël et l'octave de l'Épiphanie (25 déc.-13 janv., demande du 2 déc.)
+
+Branche `claude/meditations-noel-epiphanie`. Le livre donne une méditation datée par jour, du 25 décembre au 13 janvier
+(p. 83-141 : Noël, puis « Octave de l'Épiphanie » à partir du 6 janvier), chacune avec ses affections et prières. Pièce
+`liguori:meditations-noel-epiphanie`, une section par jour (`## 25 décembre. Naissance de Jésus.`…), titres repris des
+pages (non de la table : « Jésus couché sur la paille », 29 déc.) ; entrée de lecture `prog:meditations-noel-epiphanie`
+(Lecture › Spirituel, ordre 46, comptée, `quand.dates`), à la suite de `prog:meditations-avent`, sans recouvrement.
+Fautes de l'impression gardées : « Ce Dieu si grand mon souverain Seigneur » (26 déc.), guillemet non fermé après
+« assis !... » (29 déc.), « par ces mêmes armes » (31 déc., pour « larmes »).
+
+| Unité | Jours | Pages | État |
+|---|---|---|---|
+| 4 | 25-31 décembre | 83-103 | relue sur l'image (2 déc.) |
 
 ## 6. Tests
 

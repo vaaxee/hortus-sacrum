@@ -1271,6 +1271,14 @@
       "forme": ["meditation", "oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "liguori:meditations-noel-epiphanie": {
+      "fin": ["action-de-graces", "propitiation", "demande", "adoration"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["salut", "perseverance-finale", "charite"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["meditation", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
     "liguori:meditations-neuvaine-noel": {
       "fin": ["action-de-graces", "propitiation"],
       "objet": ["jesus-christ", "sainte-vierge", "saint-joseph"],
