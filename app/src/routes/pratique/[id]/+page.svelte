@@ -72,7 +72,9 @@
 	/** Le texte d'une section, prêt à afficher (nom du saint à la place de « N. »). */
 	function html(s: SectionResolue): string {
 		const t = contenuDe(s, vie.corps);
-		return rendre(s.nom ? avecLeNom(t, s.nom) : t);
+		// renvois déclarés (programme.json › renvois) : liens vers la prière nommée, sauf vers ce texte-ci
+		const renvois = (vie.programme?.renvois ?? []).filter((r) => r.texte !== s.texte);
+		return rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois);
 	}
 	const titreDe = (s: SectionResolue) => s.titre ?? (s.texte ? vie.textes.get(s.texte)?.titre : '') ?? '';
 	/** Le titre d'un texte ne se répète pas : texte coupé en morceaux, invité dit à chaque dizaine. */

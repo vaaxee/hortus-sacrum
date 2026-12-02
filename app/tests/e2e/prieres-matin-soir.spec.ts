@@ -42,3 +42,27 @@ test('prières obligatoires : remplaçants du matin, trois Ave du soir, intentio
 	await expect(page.getByText('se disent aux intentions du Souverain Pontife').first()).toBeVisible();
 	expect(erreurs).toEqual([]);
 });
+
+// Décision du 2 déc. : dans la prière du soir, « psaume De profundis » (prière du jour pour les âmes, Beringer n° 615)
+// renvoie au De profundis du Paroissien, par un renvoi déclaré (programme.json › renvois) ; le texte n'est pas réécrit.
+test('prière du soir : le renvoi au De profundis ouvre la prière', async ({ page }, info) => {
+	const erreurs: string[] = [];
+	page.on('pageerror', (e) => erreurs.push(e.message));
+	page.on('console', (m) => {
+		if (m.type() === 'error') erreurs.push(m.text());
+	});
+	await page.goto('/pratique/' + encodeURIComponent('prog:priere-du-soir') + '?date=2026-11-24');
+	const lien = page.locator('a.renvoi', { hasText: 'psaume De profundis' }).first();
+	await expect(lien).toBeVisible();
+	await expect(lien).toHaveAttribute('href', '/prieres/' + encodeURIComponent('paroissien:de-profundis'));
+	await lien.scrollIntoViewIfNeeded();
+	await page.screenshot({ path: info.outputPath('renvoi-de-profundis.png') });
+	await lien.click();
+	await expect(page).toHaveURL(/\/prieres\/paroissien%3Ade-profundis$/);
+	await expect(page.getByText('Des profondeurs de l’abîme j’ai crié vers vous').first()).toBeVisible();
+	// la page du De profundis ne renvoie pas à elle-même
+	await expect(page.locator('a.renvoi')).toHaveCount(0);
+	const largeur = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+	expect(largeur).toBeLessThanOrEqual(0);
+	expect(erreurs).toEqual([]);
+});

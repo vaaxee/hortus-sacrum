@@ -156,6 +156,21 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			expect(j.textes.get('beringer:trois-ave-immaculee-conception'), j.date).toEqual(['prog:priere-du-matin', 'prog:priere-du-soir']);
 	});
 
+	it('renvois déclarés : la prière visée existe ; le soir, « psaume De profundis » renvoie au De profundis (décision du 2 déc.)', () => {
+		for (const r of PROGRAMME.renvois ?? []) {
+			expect(TEXTES.has(r.texte), r.texte).toBe(true);
+			expect(r.expressions.length && r.source.length > 10, r.texte).toBeTruthy();
+		}
+		const r = PROGRAMME.renvois?.find((x) => x.texte === 'paroissien:de-profundis');
+		expect(r).toBeDefined();
+		// chaque soir sauf le lundi, la prière du jour pour les âmes (Beringer n° 615) finit par « psaume De profundis »
+		for (const j of JOURS) {
+			const soir = j.lignes.find((l) => l.id === 'prog:priere-du-soir')!;
+			const dit = soir.sections.some((s) => s.texte && r!.expressions.some((e) => (corps(s.texte!) ?? '').includes(e)));
+			expect(dit, j.date).toBe(new Date(j.date + 'T12:00:00').getDay() !== 1);
+		}
+	});
+
 	it('neuvaine de S. François-Xavier : ses litanies s’ajoutent à celle du jour, qui reste (décision du 27 nov.)', () => {
 		const LITANIES = /litanies/;
 		const jours = JOURS.filter((j) => j.textes.has('xavier1880:litanies-saint-francois-xavier'));

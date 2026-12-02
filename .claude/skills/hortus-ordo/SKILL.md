@@ -48,6 +48,9 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 2. **Intégrer plutôt qu'ajouter** (SPEC § 11.2) : insérer dans une séquence hôte plutôt que créer une ligne.
 3. **Déterminisme** : même date + même contexte → même journée. Les roues sont des rotations déterministes.
 4. **Texte jamais réécrit** pour la mise en page : pages = extraits par ancres, `editorial` pour les seuls titres de mise en page.
+   Un renvoi d'un texte à une autre prière (« psaume *De profundis* ») devient un lien par `programme.json › renvois`
+   (`{ expressions, texte, source }`, expressions exactes, rendu par `rendre(corps, renvois)` de `markup.ts`), jamais
+   en modifiant le texte (décision du 2 déc. 2026).
 5. **Surcouche** : une correction livrée (`revision`) n'écrase jamais un réglage de l'utilisateur ; lignes modifiées
    reprises avec la page « Ce qui a changé » (`/programme/changements`).
 6. Un texte cité doit exister dans `data/prieres/sources.json` ou `jardin.json` ; sinon `a_fournir` dans `programme.json`
