@@ -50,6 +50,11 @@ const ORDRE_MOMENTS: Record<Moment, number> = { matin: 0, journee: 1, soir: 2 };
 /** Identifiant d'une pratique du plan sans l'année : « plan:2026:treize-mardis-de-s-antoine » → « treize-mardis-de-s-antoine ». */
 export const cleDuPlan = (id: string) => id.replace(/^plan:(\d{4}:)?/, '');
 
+/** Le texte peut-il être dit par ces deux entrées le même jour ? Seulement si une répétition le déclare (programme.json). */
+export function repetee(programme: Pick<Programme, 'repetitions'>, texte: string, a: string, b: string): boolean {
+	return (programme.repetitions ?? []).some((r) => r.texte === texte && r.entrees.includes(a) && r.entrees.includes(b));
+}
+
 /** Entrées livrées, modifiées par les réglages de l'utilisateur, plus ses ajouts. */
 export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageProgramme[] = []): EntreeProgramme[] {
 	const parId = new Map(reglages.map((r) => [r.id, r]));
@@ -297,6 +302,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 				return true;
 			}
 			if (deja.origine === b.origine) return true; // même pratique, dite à plusieurs heures ou à chaque dizaine
+			if (repetee(programme, b.texte, deja.origine, b.origine)) return true; // répétition déclarée (programme.json)
 			conflits.push({ texte: b.texte, garde: deja.origine, retire: b.origine });
 			return false;
 		});

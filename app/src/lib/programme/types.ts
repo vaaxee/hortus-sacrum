@@ -200,7 +200,22 @@ export interface Programme {
 	plan: Record<string, RegleDuPlan>;
 	/** Formules communes (Pater, Ave, Gloria…), écartées du test d'inclusion : elles structurent les prières. */
 	formules: string[];
+	/** Textes dits plusieurs fois le même jour par décision déclarée : seules exceptions à la garde d'unicité. */
+	repetitions?: Repetition[];
 	a_fournir: AFournir[];
+}
+
+/**
+ * Exception déclarée à l'unicité (SPEC § 11, principe 1) : le même texte, porté par chacune de ces entrées, est gardé
+ * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026).
+ */
+export interface Repetition {
+	texte: string;
+	entrees: string[];
+	/** Pourquoi le texte est répété (pratique, prescription). */
+	raison: string;
+	/** Décision ou source qui l'établit. */
+	source: string;
 }
 
 /** Surcouche de l'utilisateur (lot 4) : ce qu'il change à une entrée livrée, ou un ajout personnel. */

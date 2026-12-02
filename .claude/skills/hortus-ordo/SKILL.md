@@ -43,7 +43,11 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 
 1. **Unicité** : un texte une seule fois par jour, y compris dans les pages composées (inclusion : fragments de 8 mots,
    un tiers retrouvé, `fragments()` dans `texte.ts`). Doublon → corriger la composition, jamais masquer à l'interface.
-   Seules exceptions : les formules communes déclarées dans `programme.json › formules` (signe de croix, Gloria Patri…).
+   Seules exceptions : les formules communes déclarées dans `programme.json › formules` (signe de croix, Gloria Patri…),
+   et les **répétitions déclarées** dans `programme.json › repetitions` (`{ texte, entrees, raison, source }`, lues par
+   `repetee()` dans la garde de `journee()` et par `unicite.test.ts`) : à ce jour, les trois Ave de saint Alphonse
+   (`beringer:trois-ave-immaculee-conception`) matin et soir (décision du 2 déc. 2026, Beringer n° 444 ; Ench. n° 358
+   « chaque fois », compté deux fois par `bilan.ts`). Jamais de répétition sans décision ni raison écrite.
 2. **Intégrer plutôt qu'ajouter** (SPEC § 11.2) : insérer dans une séquence hôte plutôt que créer une ligne.
 3. **Déterminisme** : même date + même contexte → même journée. Les roues sont des rotations déterministes.
 4. **Texte jamais réécrit** pour la mise en page : pages = extraits par ancres, `editorial` pour les seuls titres de mise en page.

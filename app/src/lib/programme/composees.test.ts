@@ -79,6 +79,10 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 		expect(contenuDe(matin.sections[iPrime - 1], corps)).toMatch(
 			/\*Remercions Dieu des grâces qu’il nous a faites, et offrons-nous à lui\.\*$/
 		);
+		// le matin aussi, l'invocation de saint Alphonse après l'Ave (décision du 2 déc.)
+		const iAveMatin = matin.sections.findIndex((s) => s.texte === 'beringer:trois-ave-immaculee-conception');
+		expect(contenuDe(matin.sections[iAveMatin - 1], corps)).toMatch(/## La Salutation angélique\n[^#]*Amen\.$/);
+		expect(contenuDe(matin.sections[iAveMatin + 1], corps)).toMatch(/^## Le Symbole des Apôtres/);
 		// le soir : le Paroissien entier, l'invocation de saint Alphonse après l'Ave (décision du 26 nov.)
 		const soir = ligneDu(1, 'prog:priere-du-soir');
 		const morceauxSoir = soir.sections.filter((s) => s.texte === 'paroissien:priere-du-soir');

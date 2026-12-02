@@ -245,3 +245,19 @@ remplacés, comme au § 9).
 
 Pièces déjà au dépôt réutilisées : `beringer:trinite-toute-puissance` (M5), `thesaurisons:jac-14` (M4, S7),
 `thesaurisons:action-de-graces` (S4, variante), `beringer:ames-purgatoire-*` (S16).
+
+## Suite du 2 déc. : les trois *Ave* de saint Alphonse aussi le matin
+
+Décision de l'utilisateur du 2 déc. 2026 (elle remplace « le soir seulement » du § 9) : `beringer:trois-ave-immaculee-conception`
+se dit **matin et soir**, comme saint Alphonse le recommandait (Beringer 1925, n° 444 : « pour chaque matin et chaque
+soir »).
+
+- `prog:priere-du-matin` (revision 5) : le morceau « *Formons la résolution… » → « ## Acte de foi » du Paroissien est
+  coupé avant « ## Le Symbole des Apôtres » ; entre les deux, la pièce de Beringer, au même endroit que le soir (après
+  l'*Ave* de « La Salutation angélique »). Aucun texte réécrit ; le Paroissien se recompose à l'identique (test
+  `composees.test.ts`).
+- **Répétition déclarée** : le même texte deux fois le même jour est une exception à l'unicité ; elle est déclarée dans
+  `programme.json › repetitions` (texte, entrées, raison, source), lue par la garde de `journee()` (`repetee()`) et par
+  `unicite.test.ts`, qui refuse toute autre répétition.
+- **Indulgence** : Ench. 1952, n° 358, 300 jours **chaque fois** : `bilan.ts` compte chaque ligne cochée, donc 300 jours
+  le matin et 300 jours le soir (600 jours les deux faites ; test `bilan.test.ts`).

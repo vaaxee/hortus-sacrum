@@ -51,6 +51,16 @@ describe('indulgences', () => {
 		const une = indulgencesDuJour(jr, () => 0, new Map([[jac, 1]]), IND);
 		expect(enJours(une.gagnees)).toBeGreaterThan(0);
 	});
+	it('n° 358 : les trois Ave de saint Alphonse comptent matin et soir, 300 jours chaque fois (décision du 2 déc.)', () => {
+		const sans = { ...IND, fiches: { ...IND.fiches } };
+		delete sans.fiches['beringer:trois-ave-immaculee-conception'];
+		const coche = (ids: string[]) => (l: { id: string }) => (ids.includes(l.id) ? 1 : 0);
+		const gagne = (ids: string[], ind: Indulgences) => enJours(indulgencesDuJour(jr, coche(ids), new Map(), ind).gagnees);
+		expect(gagne(['prog:priere-du-matin'], IND) - gagne(['prog:priere-du-matin'], sans)).toBe(300);
+		expect(gagne(['prog:priere-du-soir'], IND) - gagne(['prog:priere-du-soir'], sans)).toBe(300);
+		const deux = ['prog:priere-du-matin', 'prog:priere-du-soir'];
+		expect(gagne(deux, IND) - gagne(deux, sans)).toBe(600);
+	});
 	it('n° 250 : la neuvaine du premier vendredi compte, une seule fois le jour où tombe aussi celle de S. Alphonse', () => {
 		const jour = (date: string) => journee(PROGRAMME, { jour: CALENDRIER.find((j) => j.date === date)!, pratiques: PLAN, corps });
 		const sans = { ...IND, fiches: { ...IND.fiches } };
