@@ -88,7 +88,10 @@ function fragmentsDe(id: string, extrait: Parameters<typeof extraire>[1], rang =
 	return f;
 }
 
-const JOURS = CALENDRIER.map((j) => journee(PROGRAMME, { jour: j, pratiques: PLAN, corps }));
+// un baptême fictif au 8 décembre : la neuvaine des quatorze saints Auxiliaires (ancre du profil) entre dans l'année
+// et recouvre les neuvaines de l'Immaculée Conception, du premier vendredi et de sainte Barbe
+const PROFIL = { bapteme: '12-08' };
+const JOURS = CALENDRIER.map((j) => journee(PROGRAMME, { jour: j, pratiques: PLAN, corps, profil: PROFIL }));
 
 describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${CALENDRIER.at(-1)!.date})`, () => {
 	it('aucun texte apporté par deux entrées le même jour (garde jamais déclenchée)', () => {

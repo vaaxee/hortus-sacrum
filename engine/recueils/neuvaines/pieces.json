@@ -213,6 +213,52 @@
   "revision": 2
  },
  {
+  "id": "hammer1909:neuvaine-chacun-des-auxiliaires",
+  "titre": "Neuvaine à chacun des quatorze saints Auxiliaires (traduction de travail)",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Les neuf jours qui précèdent la fête du saint : chaque jour, la prière préparatoire commune, la prière et l'invocation du saint, et la prière commune de la fin (dans le livre, imprimée après la neuvaine de saint Georges, p. 221 ; ici rangée à la fin). Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée ; décision de l'utilisateur du 28 nov.) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais ». Aucune indulgence n'est comptée (can. 934 § 2). Noms des saints en français : Guy (Vitus), Christophe (Christophorus), Denis (Dionysius), Acace (Achatius), Eustache (Eustachius).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers, compiled by Rev. Bonaventure Hammer, O.F.M.",
+   "edition": "New York, Cincinnati, Chicago, Benziger Brothers, 1909 ; imprimi permittitur du 30 mars 1908, nihil obstat de Remy Lafort, imprimatur de John M. Farley, archevêque de New York, 4 mars 1909 (vus sur l'image) ; exemplaire de Harvard numérisé par Google",
+   "url": "https://www.catholickingdom.com/s_Library/Books/M/Mary_Help_of_Christians_HAMMER_OCR_CK.pdf",
+   "page": "219-236 (PDF p. 231-249 ; une planche hors texte, PDF p. 237)"
+  },
+  "latin": "",
+  "traduction": "Hortus Sacrum, traduction de travail du 2 décembre 2026, à relire",
+  "fichiers": [
+   "hammer-auxiliaires-chacun.md"
+  ],
+  "fichiers_anglais": [
+   "hammer-auxiliaires-chacun.en.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "hammer1909:neuvaine-quatorze-auxiliaires",
+  "titre": "Neuvaine à tous les quatorze saints Auxiliaires (traduction de travail)",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Les neuf jours qui précèdent l'anniversaire du baptême (décision de l'utilisateur du 2 déc. : « pour m'aider à avoir plus de grâces »). Chaque jour la prière préparatoire (de saint Alphonse, d'après le livre), la méditation, la pratique et la prière du jour, puis la litanie, les oraisons et l'invocation des saints Auxiliaires (imprimées une fois après le premier jour ; les jours suivants y renvoient, « Litany and Prayers (p. 240) ») ; le dernier jour, la prière de conclusion. La litanie est marquée « pour la dévotion privée » dans le livre ; ses réponses, imprimées en note, sont écrites à chaque ligne. Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée ; décision de l'utilisateur du 28 nov.) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais » (réponses de la litanie entre parenthèses à la place des notes). Aucune indulgence n'est comptée (can. 934 § 2).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers, compiled by Rev. Bonaventure Hammer, O.F.M.",
+   "edition": "New York, Cincinnati, Chicago, Benziger Brothers, 1909 ; imprimi permittitur du 30 mars 1908, nihil obstat de Remy Lafort, imprimatur de John M. Farley, archevêque de New York, 4 mars 1909 (vus sur l'image) ; exemplaire de Harvard numérisé par Google",
+   "url": "https://www.catholickingdom.com/s_Library/Books/M/Mary_Help_of_Christians_HAMMER_OCR_CK.pdf",
+   "page": "237-258 (PDF p. 250-273 ; planches hors texte PDF p. 254 et 271)"
+  },
+  "latin": "",
+  "traduction": "Hortus Sacrum, traduction de travail du 2 décembre 2026, à relire",
+  "fichiers": [
+   "hammer-auxiliaires-ensemble.md"
+  ],
+  "fichiers_anglais": [
+   "hammer-auxiliaires-ensemble.en.md"
+  ],
+  "revision": 1
+ },
+ {
   "id": "liguori:meditations-neuvaine-noel",
   "titre": "Neuvaine de Noël (saint Alphonse de Liguori) : les neuf méditations",
   "partie": "Méditations",

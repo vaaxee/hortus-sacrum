@@ -1930,6 +1930,62 @@
       }
     },
     {
+      "id": "prog:neuvaine-saints-auxiliaires",
+      "titre": "Neuvaine aux saints Auxiliaires",
+      "motif": {"fins": ["demande", "intercession"], "objets": ["saints"], "note": "les neuf jours avant la fête de chacun des quatorze saints Auxiliaires (calendrier de 1954 ; Martyrologe pour saint Acace) : la prière préparatoire, la prière et l'invocation du saint du moment, la prière de la fin (Hammer, 1909, traduction de travail)"},
+      "revision": 1,
+      "quand": {"ou": [{"autour": {"ancre": "02-03", "de": -9, "a": -1}}, {"autour": {"ancre": "04-23", "de": -9, "a": -1}}, {"autour": {"ancre": "05-08", "de": -9, "a": -1}}, {"autour": {"ancre": "06-02", "de": -9, "a": -1}}, {"autour": {"ancre": "06-15", "de": -9, "a": -1}}, {"autour": {"ancre": "07-20", "de": -9, "a": -1}}, {"autour": {"ancre": "07-25", "de": -9, "a": -1}}, {"autour": {"ancre": "07-27", "de": -9, "a": -1}}, {"autour": {"ancre": "08-08", "de": -9, "a": -1}}, {"autour": {"ancre": "09-01", "de": -9, "a": -1}}, {"autour": {"ancre": "09-20", "de": -9, "a": -1}}, {"autour": {"ancre": "10-09", "de": -9, "a": -1}}, {"autour": {"ancre": "11-25", "de": -9, "a": -1}}, {"autour": {"ancre": "12-04", "de": -9, "a": -1}}]},
+      "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909, neuvaines nouvelles, en français seulement) et décisions du 2 déc. (une ligne commune qui affiche le saint du moment ; saint Acace du 29 avril au 7 mai, Martyrologe du 8 mai) : Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 219-236, anglais recopié sur l'image, traduction de travail à relire ; jours : les neuf qui finissent la veille de la fête (Blaise 3 févr., Georges 23 avr., Acace 8 mai, Érasme 2 juin, Guy 15 juin, Marguerite 20 juill., Christophe 25 juill., Pantaléon 27 juill., Cyriaque 8 août, Gilles 1er sept., Eustache 20 sept., Denis 9 oct., Catherine 25 nov., Barbe 4 déc.)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## Prière préparatoire pour chacune des neuvaines suivantes"}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## II. Neuvaine en l'honneur de saint Blaise"}, "quand": {"autour": {"ancre": "02-03", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## I. Neuvaine en l'honneur de saint Georges"}, "quand": {"autour": {"ancre": "04-23", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## IX. Neuvaine en l'honneur de saint Acace"}, "quand": {"autour": {"ancre": "05-08", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## III. Neuvaine en l'honneur de saint Érasme"}, "quand": {"autour": {"ancre": "06-02", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## V. Neuvaine en l'honneur de saint Guy"}, "quand": {"autour": {"ancre": "06-15", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## XII. Neuvaine en l'honneur de sainte Marguerite"}, "quand": {"autour": {"ancre": "07-20", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## VI. Neuvaine en l'honneur de saint Christophe"}, "quand": {"autour": {"ancre": "07-25", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## IV. Neuvaine à saint Pantaléon"}, "quand": {"autour": {"ancre": "07-27", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## VIII. Neuvaine en l'honneur de saint Cyriaque"}, "quand": {"autour": {"ancre": "08-08", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## XI. Neuvaine en l'honneur de saint Gilles"}, "quand": {"autour": {"ancre": "09-01", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## X. Neuvaine en l'honneur de saint Eustache"}, "quand": {"autour": {"ancre": "09-20", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## VII. Neuvaine en l'honneur de saint Denis"}, "quand": {"autour": {"ancre": "10-09", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## XIII. Neuvaine en l'honneur de sainte Catherine"}, "quand": {"autour": {"ancre": "11-25", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## XIV. Neuvaine en l'honneur de sainte Barbe"}, "quand": {"autour": {"ancre": "12-04", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## Prière pour la fin de chacune des neuvaines"}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-quatorze-auxiliaires",
+      "titre": "Neuvaine aux quatorze saints Auxiliaires avant l'anniversaire du baptême",
+      "motif": {"fins": ["demande", "intercession"], "objets": ["saints"], "note": "les neuf jours qui finissent la veille de l'anniversaire du baptême inscrit au profil spirituel, « pour avoir plus de grâces » : méditation, pratique et prière du jour, litanie et invocation des saints Auxiliaires (Hammer, 1909, traduction de travail) ; sans date de baptême au profil, la neuvaine reste dans la bibliothèque"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : « les 9 jours d'avant mon baptême, pour m'aider à avoir plus de grâces » ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 237-258, anglais recopié sur l'image, traduction de travail à relire ; le livre ne donne aucune date ; ancre { profil: 'bapteme' } de Quand.autour (date du profil fournie par le contexte)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Prière préparatoire (de saint Alphonse de Liguori)"}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Premier jour. La dévotion aux quatorze saints Auxiliaires"}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -9, "a": -9}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Deuxième jour. La destinée de l'homme", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -8, "a": -8}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Troisième jour. La vertu de foi", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -7, "a": -7}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Quatrième jour. La vertu d'espérance", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -6, "a": -6}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Cinquième jour. L'amour de Dieu", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -5, "a": -5}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Sixième jour. La vertu de charité", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -4, "a": -4}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Septième jour. Le respect humain", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -3, "a": -3}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Huitième jour. La prière", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -2, "a": -2}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Neuvième jour. La persévérance", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -1, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Litanie des quatorze saints Auxiliaires (pour la dévotion privée)"}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Prière pour la fin de la neuvaine"}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -1, "a": -1}}}
+        ]
+      }
+    },
+    {
       "id": "prog:neuvaine-saint-francois",
       "titre": "Neuvaine à saint François d'Assise",
       "motif": {"fins": ["demande", "louange"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint François (4 octobre) : une vertu du saint par jour (Tiers-Ordre, Québec, 1867)"},

@@ -263,6 +263,10 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   chacun des quatorze saints auxiliaires et les quatorze ensemble. L'utilisateur les veut **en français seulement** :
   chercher une édition française ancienne approuvée des mêmes neuvaines, sinon une traduction de travail marquée
   (voir `docs/CONSIGNES_SESSION_SUIVANTE.md`, § 3, point 1 bis).
+  **2 déc.** : saints Auxiliaires (chacun et les quatorze ensemble) **faits en traduction de travail** : aucune édition
+  française ancienne trouvée (archive.org, titres « neuvaine », « saints auxiliaires », « auxiliateurs » ; recherche
+  web) ; **à relire par l'utilisateur** (audit `NEUVAINES_2026-11-26.md`, § 15). Une édition française ancienne
+  approuvée, si on la trouve, remplacera ces traductions.
 
 ## Traductions approuvées à trouver (20 novembre 2026)
 

@@ -1,5 +1,6 @@
 /** Évaluation des conditions `quand` du programme. Fonction pure. */
 import type { AncreMensuelle, Quand } from './types.ts';
+import type { FetePerso } from '../types.ts';
 
 /** Ce que le programme sait du jour : la date, et le jour liturgique s'il est calculé (data/calendar). */
 export interface JourDuProgramme {
@@ -9,6 +10,18 @@ export interface JourDuProgramme {
 	est_fete_sanctorale?: boolean;
 	/** Code du jour dans le temporal (« Quadp3-2 »). */
 	tempora?: string | null;
+	/** Dates du profil spirituel (rubrique → « MM-JJ »), fournies par le contexte (`Contexte.profil`, `datesDuProfil`). */
+	profil?: Record<string, string>;
+}
+
+/** Dates du profil spirituel de l'utilisateur (table `fetes`, champ `profil`) : rubrique → « MM-JJ » ; la première l'emporte. */
+export function datesDuProfil(fetes: FetePerso[]): Record<string, string> {
+	const out: Record<string, string> = {};
+	for (const f of fetes) {
+		if (!f.profil || f.supprimeLe || out[f.profil]) continue;
+		out[f.profil] = `${String(f.mois).padStart(2, '0')}-${String(f.jour).padStart(2, '0')}`;
+	}
+	return out;
 }
 
 export function vaut(q: Quand | undefined, j: JourDuProgramme): boolean {
@@ -20,7 +33,7 @@ export function vaut(q: Quand | undefined, j: JourDuProgramme): boolean {
 	if (q.tempora && !(j.temps && q.tempora.includes(j.temps))) return false;
 	if (q.dates && !q.dates.some((x) => x === j.date || x === j.date.slice(5))) return false;
 	if (q.code_tempora && !(j.tempora && q.code_tempora.includes(j.tempora))) return false;
-	if (q.autour && !dansLaFenetre(q.autour, j.date)) return false;
+	if (q.autour && !dansLaFenetre(q.autour, j)) return false;
 	if (q.office !== undefined && !(j.office && new RegExp(q.office, 'u').test(j.office))) return false;
 	if (q.ou && !q.ou.some((x) => vaut(x, j))) return false;
 	if (q.sauf && vaut(q.sauf, j)) return false;
@@ -37,15 +50,18 @@ function ancreDuMois(an: number, mois: number, a: AncreMensuelle): Date {
 }
 
 /** La date tombe-t-elle entre ancre + de et ancre + a (compris), pour une occurrence de l'ancre ? */
-function dansLaFenetre(f: NonNullable<Quand['autour']>, date: string): boolean {
-	const d = new Date(date + 'T12:00:00');
+function dansLaFenetre(f: NonNullable<Quand['autour']>, j: JourDuProgramme): boolean {
+	const d = new Date(j.date + 'T12:00:00');
 	const ancres: Date[] = [];
-	if (typeof f.ancre === 'string') {
-		const [m, jj] = f.ancre.split('-').map(Number);
+	// date du profil (baptême…) : sans elle, la fenêtre n'existe pas
+	const fixe = typeof f.ancre === 'string' ? f.ancre : 'profil' in f.ancre ? j.profil?.[f.ancre.profil] : undefined;
+	if ((typeof f.ancre === 'string' || 'profil' in f.ancre) && !fixe) return false;
+	if (fixe) {
+		const [m, jj] = fixe.split('-').map(Number);
 		for (let an = d.getFullYear() - 1; an <= d.getFullYear() + 1; an++) ancres.push(new Date(an, m - 1, jj, 12));
 	} else {
 		// fenêtres mensuelles de quelques semaines au plus : deux mois de part et d'autre suffisent
-		for (let k = -2; k <= 2; k++) ancres.push(ancreDuMois(d.getFullYear(), d.getMonth() + 1 + k, f.ancre));
+		for (let k = -2; k <= 2; k++) ancres.push(ancreDuMois(d.getFullYear(), d.getMonth() + 1 + k, f.ancre as AncreMensuelle));
 	}
 	return ancres.some((x) => {
 		const ecart = Math.round((d.getTime() - x.getTime()) / JOUR);
