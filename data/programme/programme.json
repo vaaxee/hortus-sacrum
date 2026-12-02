@@ -6,9 +6,9 @@
       "id": "prog:priere-du-matin",
       "titre": "Prière du matin et offrande",
       "motif": {"fins": ["adoration", "action-de-graces", "demande"], "objets": ["trinite"], "note": "consacrer la journée à Dieu : prière du matin, offrande et intention d'indulgences (LISTE_DU_JOUR, Matin)"},
-      "revision": 4,
+      "revision": 5,
       "rang": "praecipua",
-      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription",
+      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions »)",
       "page": {
         "moment": "matin",
         "ordre": 10,
@@ -29,6 +29,17 @@
             "texte": "paroissien:priere-du-matin",
             "extrait": {
               "de": "*Formons la résolution",
+              "a": "## Le Symbole des Apôtres"
+            },
+            "suite": true
+          },
+          {
+            "texte": "beringer:trois-ave-immaculee-conception"
+          },
+          {
+            "texte": "paroissien:priere-du-matin",
+            "extrait": {
+              "de": "## Le Symbole des Apôtres",
               "a": "## Acte de foi"
             },
             "suite": true
@@ -2653,6 +2664,14 @@
   "formules": [
     "Au nom du Père, et du Fils, et du Saint-Esprit. Ainsi soit-il.",
     "Gloire au Père, au Fils et au Saint-Esprit, maintenant et toujours, comme dans le commencement et dans les siècles des siècles. Ainsi soit-il."
+  ],
+  "repetitions": [
+    {
+      "texte": "beringer:trois-ave-immaculee-conception",
+      "entrees": ["prog:priere-du-matin", "prog:priere-du-soir"],
+      "raison": "Les trois Ave de saint Alphonse se disent matin et soir : saint Alphonse recommandait cette pratique « pour chaque matin et chaque soir » (Beringer 1925, n° 444) ; l'indulgence (Ench. 1952, n° 358, 300 jours) se gagne chaque fois.",
+      "source": "Décision de l'utilisateur du 2 déc. 2026 (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md, § Suite du 2 déc.)"
+    }
   ],
   "a_fournir": [
     {

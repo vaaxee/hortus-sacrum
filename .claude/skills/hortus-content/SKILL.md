@@ -40,6 +40,9 @@ dans les durées. Rendu par `app/src/lib/markup.ts` (seul usage de `{@html}`).
 
 - Correction d'un texte déjà livré : **incrémenter `revision`** (sources.json, et pièces du livret via
   `revisionsDuLivret`). `seed.ts › reviser()` remplace le texte seulement s'il n'a pas été modifié (meta `revisions`).
+- Forme adaptée à la demande de l'utilisateur (ex. Petit bréviaire du Sacré-Cœur mis au masculin, 2 déc. 2026) :
+  le texte imprimé reste mot pour mot dans `corps_source`, `corps` reçoit la forme adaptée, `revision` incrémentée,
+  mention dans `source.edition` ; script rejouable (`engine/recueils/breviaire_sc/masculin.py`), audit avant → après.
 - Recueils : relus à chaque lancement.
 - Programme : donnée livrée + surcouche Dexie ; jamais de migration destructive sans archivage (historique des versions,
   corbeille).

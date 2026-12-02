@@ -34,6 +34,8 @@ test('prières obligatoires : remplaçants du matin, trois Ave du soir, intentio
 	await expect(page.getByText('Recevez, Seigneur, toute ma liberté').first()).toBeVisible();
 	await expect(page.getByText('Entre vos mains, Seigneur, et entre les mains de vos Anges').first()).toBeVisible();
 	await expect(page.getByText('je vous remercie très humblement')).toHaveCount(0);
+	// décision du 2 déc. : les trois Ave de saint Alphonse aussi le matin, après l'Ave
+	await expect(page.getByText('Par votre Immaculée Conception, ô Marie').first()).toBeVisible();
 	await page.goto('/pratique/' + encodeURIComponent('prog:priere-du-soir') + '?date=2026-11-23');
 	await expect(page.getByText('Par votre Immaculée Conception, ô Marie').first()).toBeVisible();
 	await page.goto('/pratique/' + encodeURIComponent('prog:chapelet') + '?date=2026-11-23');
