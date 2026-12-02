@@ -5,14 +5,17 @@ Marguerite-Marie et s'adressaient d'abord aux religieuses de la Visitation. L'ut
 la personne qui prie soit mis au masculin (« pécheresse » → « pécheur », accords des participes et des adjectifs).
 
 - Ne sont jamais changés : ce qui désigne Marie, une sainte (Marguerite-Marie, « votre fidèle servante »), l'âme
-  (« ma pauvre âme … l'a enfantée »), un nom féminin (« cette victime est criminelle », « une chair criminelle »), ni
-  les paroles du Christ adressées à sainte Marguerite-Marie (« ma fille », « je t'ai choisie »).
-- Les cas douteux (« épouse », maximes « la plus humble … », lettre à une novice) ne sont pas changés : ils sont listés
-  pour l'utilisateur dans docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md, avec la liste complète des changements.
+  (« ma pauvre âme … l'a enfantée »), un nom féminin (« cette victime est criminelle », « une chair criminelle »).
+- Seconde décision (même jour, après l'audit) : les paroles du Christ à sainte Marguerite-Marie passent aussi au masculin
+  (« ma fille » → « mon fils », « je t'ai choisie » → « je t'ai choisi » : « techniquement on est choisi ») ;
+  « épouse » au sens mystique, dit par celui qui prie, devient « serviteur » ; les maximes du mercredi et l'« Épître »
+  de l'exercice de la messe passent au masculin. Restent, non posés à l'utilisateur : « le lit de mes épouses », « une
+  épouse infidèle », « Je t'ai choisi pour épouse » (paroles du Christ) : voir l'audit
+  docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md, qui donne la liste complète des changements.
 
 Le texte imprimé n'est pas perdu : il est gardé dans `corps_source` (posé une seule fois) ; `corps` reçoit la forme
-masculine ; `revision` est incrémentée une fois (seed.ts › reviser : la correction n'écrase pas un texte que
-l'utilisateur a modifié) ; `source.edition` reçoit la mention de l'adaptation.
+masculine ; `revision` est incrémentée à chaque passage qui change `corps` (seed.ts › reviser : la correction n'écrase
+pas un texte que l'utilisateur a modifié) ; `source.edition` reçoit la mention de l'adaptation.
 
 Rejouable : repart toujours de `corps_source`.  Usage : python3 engine/recueils/breviaire_sc/masculin.py [--ecrire]
 """
@@ -89,6 +92,48 @@ REGLES = [
 	('exercice-messe', "d'être toute à lui", "d'être tout à lui"),
 	# Souvenez-vous au Sacré-Cœur
 	('souvenez-vous', "Remplies de confiance et d'amour, nous venons", "Remplis de confiance et d'amour, nous venons"),
+	# --- Seconde décision du 2 déc. : cas douteux tranchés par l'utilisateur ---
+	# D1, D2 : « épouse » au sens mystique, dit par celui qui prie → « serviteur », accords compris
+	('office-dimanche', 'et que je suis son indigne épouse.', 'et que je suis son indigne serviteur.'),
+	('office-mardi', "comment une épouse de Jésus crucifié peut-elle ne pas aimer la croix et la fuir, puisqu'en même temps elle mẻprise", "comment un serviteur de Jésus crucifié peut-il ne pas aimer la croix et la fuir, puisqu'en même temps il mẻprise"),
+	# D4, D5 : maximes et répons du mercredi
+	('office-mercredi', 'Celle qui sera la plus humble et la plus méprisée, sera le plus avant', 'Celui qui sera le plus humble et le plus méprisé, sera le plus avant'),
+	('office-mercredi', 'La plus dépouillée et dénuée de tout le possédera davantage ;', 'Le plus dépouillé et dénué de tout le possédera davantage ;'),
+	('office-mercredi', 'La plus mortifiée en sera la plus caressée ;', 'Le plus mortifié en sera le plus caressé ;'),
+	('office-mercredi', 'La plus obéissante le fera triompher ;', 'Le plus obéissant le fera triompher ;'),
+	('office-mercredi', 'La plus charitable en sera la plus aimée ;', 'Le plus charitable en sera le plus aimé ;'),
+	('office-mercredi', 'La plus silencieuse en serà la mieux enseignée.', 'Le plus silencieux en serà le mieux enseigné.'),
+	('office-mercredi', '℟. La plus humble et la plus méprisée sera le plus avant', '℟. Le plus humble et le plus méprisé sera le plus avant'),
+	# D6 : « Épître » de l'exercice de la messe (lettre de la sainte, lue par celui qui prie)
+	('exercice-messe', "soyez leur plus cordiale et plus condescendante qu'aux autres", "soyez leur plus cordial et plus condescendant qu'aux autres"),
+	('exercice-messe', 'vous deviendrez une parfaite disciple du Sacré-Cœur', 'vous deviendrez un parfait disciple du Sacré-Cœur'),
+	# Paroles du Christ à sainte Marguerite-Marie : au masculin (« techniquement on est choisi »)
+	('office-dimanche', '*Ant.* Regarde, ma fille, si tu', '*Ant.* Regarde, mon fils, si tu'),
+	('office-dimanche', "*Ant.* Je t'ai choisie pour épouse,", "*Ant.* Je t'ai choisi pour épouse,"),
+	('office-dimanche', '*Ant.* Voilà, ma bien-aimée, un précieux gage', '*Ant.* Voilà, mon bien-aimé, un précieux gage'),
+	('office-dimanche', 'je te donne celui de la disciple bien-aimée de mon Cœur.', 'je te donne celui du disciple bien-aimé de mon Cœur.'),
+	('office-lundi', '*Ant.* Mafille, ton désir', '*Ant.* Mon fils, ton désir'),
+	('office-lundi', "Je t'ai choisie pour offrir à mon Père", "Je t'ai choisi pour offrir à mon Père"),
+	('office-mardi', '*Ant.* Reçois, ma fille, la croix', '*Ant.* Reçois, mon fils, la croix'),
+	('office-mardi', "c'est être crucifiée en toutes choses", "c'est être crucifié en toutes choses"),
+	('office-mardi', '℣. Ma fille, veux-tu me donner ton cœur', '℣. Mon fils, veux-tu me donner ton cœur'),
+	('office-mardi', "℣. Reçois, ma fille, cette couronne d'épines", "℣. Reçois, mon fils, cette couronne d'épines"),
+	('office-mardi', '*Ant.* Entre, ma fille, dans ce parterre', '*Ant.* Entre, mon fils, dans ce parterre'),
+	('office-mercredi', 'Je te rendrai si pauvre, si vile et abjecte à tes yeux', 'Je te rendrai si pauvre, si vil et abject à tes yeux'),
+	('office-jeudi', "c'est pourquoi tu en seras la disciple bien-aimée.", "c'est pourquoi tu en seras le disciple bien-aimé."),
+	('office-jeudi', 'Je veux que tu sois abandonnée à ma puissance', 'Je veux que tu sois abandonné à ma puissance'),
+	('office-jeudi', 'auquel tu dois être tout abandonnée sans soin', 'auquel tu dois être tout abandonné sans soin'),
+	('office-jeudi', '*Ant.* Abandonne-toi toute à mon bon plaisir', '*Ant.* Abandonne-toi tout à mon bon plaisir'),
+	('office-jeudi', "Si je te veux en ma présence sourde, aveugle et muette, n'en dois-tu pas être contente ?", "Si je te veux en ma présence sourd, aveugle et muet, n'en dois-tu pas être content ?"),
+	('office-jeudi', 'ANT: Ma fille, je suis venu à toi', 'ANT: Mon fils, je suis venu à toi'),
+	('office-jeudi', 'que tu sois sourde, muette, aveugle et insensible', 'que tu sois sourd, muet, aveugle et insensible'),
+	('office-samedi', '*Ant.* Je teconstitue héritière de mon cœur', '*Ant.* Je teconstitue héritier de mon cœur'),
+	('office-samedi', "Je t'ai choisie comme un abîme d'indignité", "Je t'ai choisi comme un abîme d'indignité"),
+	('exercice-messe', '« *Ma fille (1), ton désir', '« *Mon fils (1), ton désir'),
+	('exercice-messe', 'je le ferais maintenant pour toi seule,', 'je le ferais maintenant pour toi seul,'),
+	# Relecture complémentaire : deux passages de celui qui prie oubliés au premier passage
+	('office-mardi', 'ou bien changez-moi toute en cœur pour vous aimer.', 'ou bien changez-moi tout en cœur pour vous aimer.'),
+	('exercice-messe', 'venez à mon cœur. Celle que vous aimez est dans des infirmités', 'venez à mon cœur. Celui que vous aimez est dans des infirmités'),
 ]
 
 
@@ -116,7 +161,9 @@ def main():
 		p = pieces['breviaire-sc:' + nom]
 		if 'corps_source' not in p:
 			p['corps_source'] = p['corps']
+		if corps != p['corps']:
 			p['revision'] = p.get('revision', 0) + 1
+			print(f"{nom} : revision {p['revision']}")
 		p['corps'] = corps
 		if MENTION not in p['source']['edition']:
 			p['source']['edition'] += ' ; ' + MENTION
