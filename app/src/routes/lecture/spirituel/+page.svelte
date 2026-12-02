@@ -27,6 +27,12 @@
 		else await db.coches.add({ date, elementId: id, rang: 0, horodatage: new Date().toISOString() });
 	}
 	const gertrude = $derived(vie.jour ? priereDuSaint(vie.jour.office, vie.jour.est_fete_sanctorale) : null);
+	/** Autres lectures spirituelles comptées du programme (méditation de l'Avent de S. Alphonse…). */
+	const autres = $derived(
+		(vie.jr?.lectures ?? []).filter((l) => l.section === 'spirituel' && l.compte && !['lec:meditation', 'lec:saint'].includes(l.id))
+	);
+	const sousTitre = (l: { sections: { extrait?: { section?: string } }[] }) =>
+		l.sections.find((s) => s.extrait?.section)?.extrait?.section?.replace(/^#+\s*/, '') ?? '';
 	const avril = $derived(date.slice(5, 7) === '04');
 	const jourDuMois = $derived(Number(date.slice(8, 10)));
 </script>
@@ -46,6 +52,12 @@
 			<Case libelle="Méditation du jour : lue" bind:cochee={() => lu('lec:meditation'), () => lire('lec:meditation')} />
 			<a href="/meditation{q}"><strong>Méditation du jour</strong><span>le livre du mois, sinon Hamon ou Chaignon ; Guéranger</span></a>
 		</li>
+		{#each autres as l (l.id)}
+			<li class:lu={lu(l.id)}>
+				<Case libelle="{l.titre} : lue" bind:cochee={() => lu(l.id), () => lire(l.id)} />
+				<a href="{l.route}{q}"><strong>{l.titre}</strong><span>{sousTitre(l)}</span></a>
+			</li>
+		{/each}
 		<li class:lu={lu('lec:saint')}>
 			<Case libelle="Office et vie du saint : lus" bind:cochee={() => lu('lec:saint'), () => lire('lec:saint')} />
 			<a href="/saint{q}">
@@ -74,7 +86,7 @@
 			</li>
 		{/if}
 	</ul>
-	<p class="aide">Seule la méditation compte dans « Lectures du jour » ; le reste se lit à volonté.</p>
+	<p class="aide">Seules les méditations comptent dans « Lectures du jour » ; le reste se lit à volonté.</p>
 </main>
 
 <style>
