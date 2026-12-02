@@ -306,5 +306,5 @@ Numérotation : chaque texte garde la sienne (Crampon suit l'hébreu et le grec 
 À la demande de l'utilisateur, ce qui désigne la personne qui prie dans les pièces `breviaire-sc:*` (Nancy, 1883) est
 mis au masculin (« pécheresse » → « pécheur », accords). Le texte imprimé reste dans la pièce, mot pour mot, dans le
 champ `corps_source` ; `source.edition` porte « adapté au masculin à la demande de l'utilisateur (2 déc. 2026) ».
-Liste des 92 changements (paroles du Christ et cas douteux tranchés le même jour compris), de ce qui est laissé et du cas restant (D3) : `docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md` ;
+Liste des 92 changements (paroles du Christ et cas douteux tranchés le même jour compris), de ce qui est laissé et de D3 (tranché : solution mixte) : `docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md` ;
 script : `engine/recueils/breviaire_sc/masculin.py`.
