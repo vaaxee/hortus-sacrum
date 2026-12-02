@@ -316,6 +316,48 @@
   "revision": 1
  },
  {
+  "id": "immaculee1855:octave-actions-de-graces",
+  "titre": "Exercice pour une octave d'actions de grâces (Immaculée Conception)",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Les huit jours de l'octave de l'Immaculée Conception, du 8 au 15 décembre, après la neuvaine préparatoire du même manuel (« Voy. à la suite des prières, l'Exercice pour une Octave d'actions de grâces », p. 104). Chaque jour, les prières communes (prière de saint Liguori, litanies de l'Immaculée Conception, oraisons jaculatoires), puis la prière du jour (tirée de saint Éphrem) ; le dernier jour, l'hymne d'actions de grâces imitée du Te Deum, imprimée à la suite. Les notes de bas de page sont rangées à la fin ; les renvois de sources de l'hymne (numéros entre parenthèses, Pères et auteurs cités) ne sont pas recopiés. Indulgences imprimées (Pie VI, 1795 : 100 jours) : non comptées. Fautes de l'impression gardées : « Très sainte-Mère », « vclonté », « Mere », « tres-précieuse », « que'lle », « Sainte-Marie ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel de l'Immaculée Conception, comprenant un précis historique sur la définition de l'Immaculée Conception, écrit par Mgr l'Évêque de Montréal, et une neuvaine préparatoire, suivis d'une octave de méditations et de quelques traits historiques, à l'usage des fidèles et des communautés",
+   "edition": "Québec, Typographie d'Augustin Côté et Cie, 1855 ; « approuvé par NN. SS. les administrateurs des diocèses de Québec et de Montréal » (page de titre, vue sur l'image)",
+   "page": "120-134 (archive.org, vues n123-n137)",
+   "url": "https://archive.org/details/cihm_36925"
+  },
+  "latin": "",
+  "fichiers": [
+   "immaculee1855-octave.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "hammer1909:neuvaine-sept-douleurs",
+  "titre": "Neuvaine en l'honneur des sept Douleurs de Marie (traduction de travail)",
+  "partie": "Neuvaines",
+  "categorie": "Vendredi",
+  "usage": "Chaque jour : la prière préparatoire, la méditation et la pratique du jour, l'oraison de l'Église et les litanies de la sainte Vierge, la prière du jour, un Ave Maria et l'oraison jaculatoire. Les prières des 2e-8e jours sont, mot pour mot, les sept parties de l'exercice du Cœur affligé de Marie (Pie VII), déjà dans l'app en français ancien (Beringer 1925, n° 450 ; Jardin de l'âme) : la traduction ne les répète pas, elle y renvoie ; de même l'oraison de l'Église (« Nous vous en supplions, ô Seigneur Jésus-Christ… »). Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée ; Allibert 1838 introuvable) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais ». Aucune indulgence n'est comptée (can. 934 § 2).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers, compiled by Rev. Bonaventure Hammer, O.F.M., « Novena in Honor of the Seven Sorrows of Mary »",
+   "edition": "New York, Cincinnati, Chicago, Benziger Brothers, 1909 ; imprimatur de John M. Farley, archevêque de New York, 4 mars 1909 (vu sur l'image)",
+   "page": "115-132 (PDF p. 121-139 ; une planche hors texte, PDF p. 135)",
+   "url": "https://www.catholickingdom.com/s_Library/Books/M/Mary_Help_of_Christians_HAMMER_OCR_CK.pdf"
+  },
+  "latin": "",
+  "traduction": "Hortus Sacrum, traduction de travail du 2 décembre 2026, à relire",
+  "fichiers": [
+   "hammer-sept-douleurs.md"
+  ],
+  "fichiers_anglais": [
+   "hammer-sept-douleurs.en.md"
+  ],
+  "revision": 1
+ },
+ {
   "id": "liguori:meditations-noel-epiphanie",
   "titre": "Méditations pour le temps de Noël et l'octave de l'Épiphanie (saint Alphonse de Liguori)",
   "partie": "Méditations",

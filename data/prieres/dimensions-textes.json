@@ -1303,6 +1303,22 @@
       "forme": ["neuvaine", "oraison", "hymne"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "hammer1909:neuvaine-sept-douleurs": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge", "passion"],
+      "grace": ["vertus", "preservation-du-peche", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation", "oraison", "jaculatoire"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "immaculee1855:octave-actions-de-graces": {
+      "fin": ["action-de-graces", "louange", "demande"],
+      "objet": ["sainte-vierge", "coeur-immacule"],
+      "grace": ["preservation-du-peche", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie", "oraison", "hymne", "jaculatoire"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
     "neuvaines-1886:annonciation": {
       "fin": ["louange", "demande"],
       "objet": ["sainte-vierge"],

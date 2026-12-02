@@ -338,6 +338,46 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
      Blaise (24 janv.-1er févr., sauf le 24 janv.) et la neuvaine du premier vendredi (27 janv.-1er févr.).
    - **Sept Douleurs** : Hammer p. 115-132 ; voir le point suivant.
 
+17. **Octaves de prières après une fête** (demande du 2 déc. : « octave après »). Règle : une dévotion privée dite
+   pendant une octave n'est pas l'octave liturgique ; le calendrier de 1954 (`data/calendar`) n'est pas touché, la ligne
+   du programme ne fait que suivre les dates.
+   - **Octave d'actions de grâces de l'Immaculée Conception** (`immaculee1855:octave-actions-de-graces`, nouvelle ;
+     `prog:octave-immaculee-conception`) : *Manuel de l'Immaculée Conception*, Québec, Augustin Côté, 1855, « approuvé par
+     NN. SS. les administrateurs des diocèses de Québec et de Montréal » (page de titre vue sur l'image), p. 120-134
+     (`cihm_36925`, vues n123-n137), recopié sur l'image. Prières communes (prière de S. Alphonse « O ma reine
+     immaculée », litanies de l'Immaculée Conception publiées à Châlons en 1839, deux oraisons jaculatoires), huit prières
+     du jour (de S. Éphrem), hymne d'actions de grâces imitée du *Te Deum*. **Jours** : la fête et les sept jours de
+     l'octave liturgique, **8-15 décembre** (huit prières, donc `autour` de 0 à 7 et non de 1 à 7) ; l'hymne le dernier
+     jour (le livre l'imprime à la suite, sans rubrique). Indulgences imprimées (Pie VI, 100 jours) non comptées.
+     Recouvrement gardé : la neuvaine de réparation (1er-9 du mois) les 8 et 9 décembre ; l'octave finit la veille
+     de la neuvaine de Noël (16 déc.).
+     La neuvaine préparatoire du même manuel (p. 92-104 : pensées des Pères) n'est pas prise : l'Immaculée Conception a déjà
+     la sienne (Weber 1899).
+   - Recherche (2 déc., archive.org, titres « octave », « âmes du purgatoire », « trentaine ») : pistes non encore
+     transcrites, notées dans `A_FOURNIR.md` : Duquesne, *Les grandeurs de Marie, ou méditations pour chaque octave des
+     fêtes de la sainte Vierge*, Paris, Méquignon, 1833 (`lesgrandeursdem02duqugoog`, t. II ; approbation à voir) ;
+     *Recueil d'exercices pieux en faveur des âmes du purgatoire*, 1877 (`cihm_04756`) ; *Octave du S. Sacrement prêchée
+     par le P. Nicolas de Dijon*, 1694 (sermons, pas des prières). Rien de daté pour l'octave des Morts (2-9 nov.).
+
+18. **Sept Douleurs** (2 déc., `claude/neuvaines-6` ; Hammer p. 115-132). Les prières des 2e-8e jours de Hammer sont
+   l'exercice du Cœur affligé de Marie (Pie VII), déjà en français ancien (Beringer 1925, n° 450 ; *Jardin de l'âme*) ;
+   seuls la prière préparatoire (strophe *Sancta Mater, istud agas* en anglais), les méditations, les pratiques, les
+   prières des 1er et 9e jours et l'oraison jaculatoire sont nouveaux : **traduction de travail** à relire
+   (`hammer1909:neuvaine-sept-douleurs`, anglais gardé ; aucune indulgence comptée). Les jours 2-8 et l'oraison de
+   l'Église renvoient par une rubrique au texte déjà dit (pas de doublon). **Décision de l'utilisateur (2 déc.) : les deux
+   placements, la même méditation :**
+   - `prog:neuvaine-sept-douleurs-septembre` : 6-14 septembre (veille de la fête du 15) ; la prière du jour est celle de
+     l'exercice des sept Douleurs dit chaque jour de septembre (`prog:sept-douleurs-septembre`), non répétée.
+   - `prog:neuvaine-sept-douleurs-careme` : les neuf jours qui finissent le jeudi de la Passion (`Quad4-3` … `Quad5-4`,
+     10-18 mars 2027), avec Beringer n° 450 chaque jour **sauf le samedi** (`Quad4-6`), où la dévotion du samedi le dit
+     déjà. En 2027, la fête du vendredi de la Passion (19 mars) cède à saint Joseph (commémoraison) : la neuvaine garde
+     ses jours. **Changement d'une ligne livrée** : `prog:don-du-jour` (revision 2) n'est plus dit ces jours-là (il est une
+     partie du même exercice, qui serait sinon dit deux fois, comme déjà le samedi et en septembre).
+   - Recouvrements gardés (Carême 2027) : saint François-Xavier (10-12 mars), saint Joseph de Montréal (10-18 mars),
+     triduum de saint Joseph (16-18 mars), Annonciation (16-18 mars), préparation de Montfort ; (septembre) neuvaine de
+     la Nativité (6-7 sept.), saint Eustache (11-14 sept.).
+   - Tests : `journee.test.ts` (deux placements, samedi, pas de don du jour en double).
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 
