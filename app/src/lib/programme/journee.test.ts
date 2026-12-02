@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { appliquerReglages, journee } from './journee.ts';
-import { vaut } from './quand.ts';
+import { datesDuProfil, vaut } from './quand.ts';
+import type { FetePerso } from '../types.ts';
 import { couper, extraire, fragments, partIncluse } from './texte.ts';
 import type { Journee, Programme } from './types.ts';
 import { CALENDRIER, corps, CYCLES, dimensions, PLAN, PROGRAMME, VOCABULAIRE } from './donnees-de-test.ts';
@@ -782,5 +783,84 @@ describe('supplique de la Médaille miraculeuse (texte donné par l’utilisateu
 		const t = extraire(corps(s[0].texte!)!, s[0].extrait)!;
 		expect(t.trimEnd().endsWith('dans le Ciel. Ainsi soit-il.')).toBe(true);
 		expect(l.sections.some((x) => x.genre === 'editorial' && x.contenu?.includes('Salve Regina'))).toBe(true);
+	});
+});
+
+describe('neuvaine aux saints Auxiliaires (Hammer 1909, traduction de travail), une ligne pour les quatorze', () => {
+	const ID = 'prog:neuvaine-saints-auxiliaires';
+	const FETES: [string, string][] = [
+		['2026-12-04', 'sainte Barbe'],
+		['2027-02-03', 'saint Blaise'],
+		['2027-04-23', 'saint Georges'],
+		['2027-05-08', 'saint Acace'],
+		['2027-06-02', 'saint Érasme'],
+		['2027-06-15', 'saint Guy'],
+		['2027-07-20', 'sainte Marguerite'],
+		['2027-07-25', 'saint Christophe'],
+		['2027-07-27', 'saint Pantaléon'],
+		['2027-08-08', 'saint Cyriaque'],
+		['2027-09-01', 'saint Gilles'],
+		['2027-09-20', 'saint Eustache'],
+		['2027-10-09', 'saint Denis'],
+		['2027-11-25', 'sainte Catherine'],
+		['2027-12-04', 'sainte Barbe']
+	];
+	const saints = (date: string) =>
+		ligne(calculer(date), ID)
+			?.sections.filter((s) => s.genre === 'texte')
+			.map((s) => s.extrait!.section!);
+	it('les neuf jours avant chaque fête : prière préparatoire, le saint du moment, prière de la fin', () => {
+		const debut = CALENDRIER[0].date;
+		const fin = CALENDRIER[CALENDRIER.length - 1].date;
+		const attendus = new Set(FETES.flatMap(([f]) => joursAvant(f, 9)).filter((d) => d >= debut && d <= fin));
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual([...attendus].sort());
+		for (const [fete, nom] of FETES)
+			for (const date of joursAvant(fete, 9).filter((d) => attendus.has(d))) {
+				const s = saints(date)!;
+				expect(s[0], date).toMatch(/^## Prière préparatoire/);
+				expect(s.at(-1), date).toMatch(/^## Prière pour la fin/);
+				expect(s.some((x) => x.endsWith(nom)), `${date} ${nom}`).toBe(true);
+			}
+		// Acace (Martyrologe du 8 mai) : du 29 avril au 7 mai (décision du 2 déc.)
+		expect(joursAvant('2027-05-08', 9)[0]).toBe('2027-04-29');
+		// recouvrement gardé : Marguerite, Christophe et Pantaléon le 18 juillet
+		expect(saints('2027-07-18')!.length).toBe(5);
+	});
+});
+
+describe('neuvaine aux quatorze saints Auxiliaires, avant l’anniversaire du baptême (profil)', () => {
+	const ID = 'prog:neuvaine-quatorze-auxiliaires';
+	it('sans date de baptême au profil, elle n’entre dans aucune journée', () => {
+		expect(CALENDRIER.filter((j) => ligne(calculer(j.date), ID))).toEqual([]);
+	});
+	it('avec le baptême au 12 janvier : du 3 au 11 janvier, un jour par méditation, la litanie chaque jour', () => {
+		const profil = { bapteme: '01-12' };
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date, PROGRAMME, { profil }), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-01-12', 9));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date, PROGRAMME, { profil }), ID)!.sections.filter((x) => x.genre === 'texte');
+			const titres = s.map((x) => x.extrait!.section!.split('.')[0]);
+			expect(titres, date).toEqual([
+				'## Prière préparatoire (de saint Alphonse de Liguori)',
+				`## ${ORDINAUX[k]} jour`,
+				'## Litanie des quatorze saints Auxiliaires (pour la dévotion privée)',
+				...(k === 8 ? ['## Prière pour la fin de la neuvaine'] : [])
+			]);
+			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait)!, date).not.toMatch(/page 240/);
+		});
+	});
+	it('quand : ancre du profil, et rien sans elle', () => {
+		const q = { autour: { ancre: { profil: 'bapteme' }, de: -9, a: -1 } };
+		expect(vaut(q, { date: '2027-01-11', profil: { bapteme: '01-12' } })).toBe(true);
+		expect(vaut(q, { date: '2027-01-12', profil: { bapteme: '01-12' } })).toBe(false);
+		expect(vaut(q, { date: '2026-12-31', profil: { bapteme: '01-05' } })).toBe(true);
+		expect(vaut(q, { date: '2027-01-11' })).toBe(false);
+		expect(vaut(q, { date: '2027-01-11', profil: { confirmation: '01-12' } })).toBe(false);
+	});
+	it('datesDuProfil : rubrique → « MM-JJ », sans les fêtes supprimées', () => {
+		const f = (profil: string, mois: number, jour: number, supprimeLe?: string) =>
+			({ id: profil + mois, titre: '', genre: 'anniversaire', mois, jour, rappelVeille: false, notes: '', profil, supprimeLe }) as unknown as FetePerso;
+		expect(datesDuProfil([f('bapteme', 1, 5, '2026-01-01'), f('bapteme', 1, 12), f('patron', 3, 19)])).toEqual({ bapteme: '01-12', patron: '03-19' });
 	});
 });

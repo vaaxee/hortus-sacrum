@@ -277,6 +277,45 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
    (le 6e donne l'adresse de la Communauté du Saint-Sacrement à Montréal, gardé tel quel). Recouvrement gardé : la
    neuvaine à la Trinité (15-23 mai 2027) ; l'*Adoro te* français est dit en plus de toute autre forme de l'hymne.
 
+15. **Hammer 1909 : saints Auxiliaires** (2 déc., branche `claude/neuvaines-6` ; demande du 28 nov., « en français
+   seulement », neuvaines nouvelles et approuvées). Bonaventure Hammer, *Mary, Help of Christians, and the Fourteen
+   Saints Invoked as Holy Helpers*, New York, Benziger, 1909 ; imprimatur de John M. Farley, 4 mars 1909, vu sur l'image.
+   PDF fourni par l'utilisateur (`vendor/sources/hammer1909/`, non versionné) ; **les planches hors texte décalent la
+   pagination** : page du livre = page du PDF − 12 jusqu'à la p. 226, − 13 ensuite (p. 237 = PDF 250).
+   - **Recherche du français ancien** (2 déc.) : archive.org (titres « neuvaine », « saints auxiliaires »,
+     « auxiliateurs ») et recherche web : aucune édition française des neuvaines aux saints Auxiliaires ; seules des
+     neuvaines françaises à un saint isolé (S. Blaise, `cihm_33200`, 1895 ; S. Gilles, `NeuvaineStGilles`, 1866), qui
+     ne sont pas « les mêmes neuvaines ». D'où des **traductions de travail** (REPRISE, règle des manuels), acceptées par
+     l'utilisateur le 2 déc. : l'anglais recopié sur l'image est gardé dans le champ `anglais` ; aucune indulgence.
+   - `hammer1909:neuvaine-chacun-des-auxiliaires` (p. 219-236) et `prog:neuvaine-saints-auxiliaires` : **une ligne
+     commune** (décision du 2 déc.) qui affiche le saint du moment, les neuf jours qui finissent la veille de sa fête au
+     calendrier de 1954 : Barbe 25 nov.-3 déc., Blaise 25 janv.-2 févr., Georges 14-22 avr., **Acace 29 avr.-7 mai**
+     (Martyrologe du 8 mai, saint Acathe centurion ; absent de l'office ; décision du 2 déc.), Érasme 24 mai-1er juin,
+     Guy 6-14 juin, Marguerite 11-19 juill., Christophe 16-24 juill., Pantaléon 18-26 juill., Cyriaque 30 juill.-7 août,
+     Gilles 23-31 août, Eustache 11-19 sept., Denis 30 sept.-8 oct., Catherine 16-24 nov.
+   - `hammer1909:neuvaine-quatorze-auxiliaires` (p. 237-258) et `prog:neuvaine-quatorze-auxiliaires` : le livre ne donne
+     aucune date ; **décision de l'utilisateur (2 déc.) : « les 9 jours d'avant mon baptême, pour m'aider à avoir plus de
+     grâces »**. Nouvelle ancre `{ profil: 'bapteme' }` de `Quand.autour` (date du profil spirituel, fournie par le
+     contexte ; voir REFONTE). Sans date de baptême au profil, la neuvaine reste dans la bibliothèque. Chaque jour : prière
+     préparatoire, méditation, pratique et prière du jour, litanie, oraisons et invocation (les renvois « page 240 »
+     retirés) ; le 9e jour, la prière de conclusion. La litanie est « for private devotion » dans le livre ; elle s'ajoute,
+     ces jours-là, à la litanie du jour (comme celle de S. François-Xavier ; la pièce n'est pas comptée par le test « une
+     seule litanie », qui ne voit que les identifiants « litanies »).
+   - **Recouvrements gardés** (2026-2027) : Barbe avec l'Immaculée Conception, la neuvaine du premier vendredi et la
+     neuvaine de réparation (29 nov.-3 déc.) ; Blaise avec la neuvaine du premier vendredi (27 janv.-2 févr.) ; Georges
+     avec la neuvaine de Montfort du plan (19-22 avr.) ; Acace avec la neuvaine du premier vendredi (29 avr.-6 mai) ;
+     Érasme avec la Fête-Dieu (24-26 mai), le premier vendredi et le Sacré-Cœur (26 mai-1er juin) ; Marguerite,
+     Christophe et Pantaléon les 18 et 19 juill. (trois saints le même jour), Christophe et Pantaléon jusqu'au 24,
+     Pantaléon avec sainte Anne (18-25 juill.) ; Cyriaque avec le premier vendredi (30 juill.-5 août) et l'Assomption
+     (6-7 août) ; Gilles avec la Nativité (30-31 août) ; Denis avec saint François et le Rosaire (30 sept.-6 oct.) ;
+     Catherine et Barbe le 25 nov. ne se touchent pas (16-24 nov., puis 25 nov.-3 déc.).
+   - **Traductions à relire par l'utilisateur** : les deux pièces ci-dessus (titre marqué « traduction de travail »,
+     champ `traduction`). Points à voir : « Holy Helpers » rendu par « saints Auxiliaires » ; la strophe de sainte Barbe,
+     en vers dans l'original, rendue en prose ; « Assist one in that direst need » (sic) rendu « Assistez-moi ».
+   - Tests : `journee.test.ts` (les quatorze fêtes, le saint du moment ; neuvaine du baptême absente sans profil, du 3 au
+     11 janvier avec un baptême au 12 ; ancre du profil ; `datesDuProfil`) ; `unicite.test.ts` et `matrice.test.ts` avec un
+     baptême fictif au 8 décembre.
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 

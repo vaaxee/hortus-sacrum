@@ -29,9 +29,11 @@ export interface Quand {
 	 * (« MM-JJ », chaque année), un jour de chaque mois (`{ jour: 1 }`) ou le `rang`-ième jour de semaine de chaque mois
 	 * (`{ rang: 1, jour_semaine: 5 }` = le premier vendredi). Exemples : neuvaine qui finit la veille du premier
 	 * vendredi = `{ ancre: { rang: 1, jour_semaine: 5 }, de: -9, a: -1 }` ; « les cinq dimanches avant le 13 août » =
-	 * `{ ancre: '08-13', de: -35, a: -1 }` avec `jours_semaine: [0]`.
+	 * `{ ancre: '08-13', de: -35, a: -1 }` avec `jours_semaine: [0]`. L'ancre peut aussi être une date du profil
+	 * spirituel de l'utilisateur (`{ profil: 'bapteme' }`, rubrique de `FetePerso.profil`), que le contexte fournit
+	 * (`Contexte.profil`) : sans cette date, la condition ne vaut jamais.
 	 */
-	autour?: { ancre: string | AncreMensuelle; de: number; a: number };
+	autour?: { ancre: string | AncreMensuelle | AncreProfil; de: number; a: number };
 	/** Au moins une des conditions. */
 	ou?: Quand[];
 	/** Exception. */
@@ -40,6 +42,9 @@ export interface Quand {
 
 /** Jour d'ancrage qui revient chaque mois : un jour du mois, ou le n-ième jour de semaine (0 = dimanche). */
 export type AncreMensuelle = { jour: number } | { rang: number; jour_semaine: number };
+
+/** Jour d'ancrage tiré du profil spirituel (rubrique de `FetePerso.profil` : bapteme, confirmation…), chaque année. */
+export type AncreProfil = { profil: string };
 
 /** Choix d'un texte qui varie. Le résultat est un seul identifiant, ou rien (null). */
 export type Choix =

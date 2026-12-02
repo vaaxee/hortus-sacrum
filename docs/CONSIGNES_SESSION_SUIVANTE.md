@@ -117,6 +117,11 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
      Creator seulement (S. Alphonse ci-dessus).
    - Sept dimanches de saint Camille : aucune date dans les sources, donc non intégrés.
 1 bis. **Hammer 1909 : neuvaines nouvelles, en français seulement (demande de l'utilisateur du 28 nov.).**
+   **Fait (2 déc., branche `claude/neuvaines-6`)** : saints Auxiliaires, chacun (ligne commune
+   `prog:neuvaine-saints-auxiliaires`, neuf jours avant chaque fête, Acace 29 avr.-7 mai) et les quatorze ensemble
+   (`prog:neuvaine-quatorze-auxiliaires`, les neuf jours avant l'anniversaire du baptême du profil : nouvelle ancre
+   `{ profil }` de `Quand.autour`), en **traduction de travail à relire** (aucun français ancien trouvé). Voir l'audit
+   `NEUVAINES_2026-11-26.md`, § 15 et suivants, pour l'Annonciation et les Sept Douleurs.
    L'utilisateur a fourni le PDF. Il signale que ce livre contient « pleins pleins de neuvaines ». Il ne veut que les
    prières des neuvaines et les pratiques, **uniquement en français** ; seulement les neuvaines **nouvelles** (pas
    celles que l'app a déjà) et **approuvées**.

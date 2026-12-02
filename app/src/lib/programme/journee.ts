@@ -39,6 +39,8 @@ export interface Contexte {
 	/** Dimensions d'un texte (dimensions.ts : réglage de l'utilisateur, classement livré, motifs). */
 	dimensions?: (id: string) => Dimensions | undefined;
 	vocabulaire?: Vocabulaire | null;
+	/** Dates du profil spirituel (rubrique → « MM-JJ », `datesDuProfil`), pour les ancres `{ profil }` de `Quand.autour`. */
+	profil?: Record<string, string>;
 }
 
 type Bloc = SectionResolue | { point: string };
@@ -73,7 +75,7 @@ export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageP
 }
 
 export function journee(programme: Programme, ctx: Contexte): Journee {
-	const j = ctx.jour;
+	const j = ctx.profil ? { ...ctx.jour, profil: ctx.profil } : ctx.jour;
 	const date = j.date;
 	const pratiques = (ctx.pratiques ?? []).filter((p) => !p.supprimeLe);
 
