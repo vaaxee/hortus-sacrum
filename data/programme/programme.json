@@ -1986,6 +1986,36 @@
       }
     },
     {
+      "id": "prog:neuvaine-purification",
+      "titre": "Neuvaine pour la fête de la Purification",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "du 24 janvier au 1er février, jours du livre (« Elle commence le 24 janvier ») : neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "02-02", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 déc. (continuer les neuvaines ; Hammer 1909 : Annonciation et Purification en français ancien d'abord) : Recueil de neuvaines préparatoires, Lévis, 1886 (« publié avec l'autorisation épiscopale », même édition que les neuvaines de la Nativité et de l'Assomption), relu sur l'image ; p. 38-42",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "neuvaines-1886:purification"}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-annonciation",
+      "titre": "Neuvaine pour la fête de l'Annonciation",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "du 16 au 24 mars, jours du livre (« Elle commence le 16 mars ») : neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "03-25", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 déc. (continuer les neuvaines ; Hammer 1909 : Annonciation et Purification en français ancien d'abord) : Recueil de neuvaines préparatoires, Lévis, 1886 (« publié avec l'autorisation épiscopale », même édition que les neuvaines de la Nativité et de l'Assomption), relu sur l'image ; p. 33-38 ; jours du livre, même quand la fête est transférée (5 avril 2027, la fête tombant le Jeudi saint)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "neuvaines-1886:annonciation"}
+        ]
+      }
+    },
+    {
       "id": "prog:neuvaine-saint-francois",
       "titre": "Neuvaine à saint François d'Assise",
       "motif": {"fins": ["demande", "louange"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint François (4 octobre) : une vertu du saint par jour (Tiers-Ordre, Québec, 1867)"},

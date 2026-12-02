@@ -770,6 +770,32 @@
    "langue": "français",
    "note": "Concession pour des prières quelconques (ou pour l’acte, quelle qu’en soit la formule) : la langue est indifférente."
   },
+  "neuvaines-1886:annonciation": {
+   "ref": "Ench. 1952, n° 326",
+   "frequence": "une fois le jour",
+   "partielles": [
+    {
+     "ans": 5,
+     "texte": "5 ans, une fois le jour"
+    }
+   ],
+   "intention": "En l’honneur de l’Annonciation de la sainte Vierge, avec le propos de prier ainsi neuf jours de suite.",
+   "langue": "français",
+   "note": "Concession pour des prières quelconques (ou pour l’acte, quelle qu’en soit la formule) : la langue est indifférente. Ench. 1952, n° 326 (p. 208) nomme l’Annonciation et la Purification."
+  },
+  "neuvaines-1886:purification": {
+   "ref": "Ench. 1952, n° 326",
+   "frequence": "une fois le jour",
+   "partielles": [
+    {
+     "ans": 5,
+     "texte": "5 ans, une fois le jour"
+    }
+   ],
+   "intention": "En l’honneur de la Purification de la sainte Vierge, avec le propos de prier ainsi neuf jours de suite.",
+   "langue": "français",
+   "note": "Concession pour des prières quelconques (ou pour l’acte, quelle qu’en soit la formule) : la langue est indifférente. Ench. 1952, n° 326 (p. 208) nomme l’Annonciation et la Purification."
+  },
   "neuvaines-1886:assomption": {
    "ref": "Ench. 1952, n° 326",
    "frequence": "une fois le jour",

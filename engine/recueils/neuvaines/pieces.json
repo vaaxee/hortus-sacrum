@@ -276,5 +276,43 @@
    "meditations-noel.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "neuvaines-1886:annonciation",
+  "titre": "Neuvaine pour la fête de l'Annonciation de la sainte Vierge",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Du 16 au 24 mars (« Elle commence le 16 mars »). Les mêmes prières chaque jour. Les renvois aux pages du recueil (Venez, Esprit-Saint, p. 12 ; litanies, p. 16 ; oraison pour le Pape, p. 24) sont remplacés par le nom des prières. Fautes de l'impression gardées : « notre annonciation », « me repenti rdu », « Ave, Marie », « alarmêe », « saluér », « je vous salut », « grâtia », « suprème », « peperuit ». Les notes de bas de page (renvois « (1) ») sont rangées à la fin.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Recueil de neuvaines préparatoires aux cinq principales fêtes de la Sainte Vierge, savoir, la Conception, la Nativité, la Purification et l'Assomption, suivies d'une neuvaine à sainte Anne",
+   "edition": "Lévis (Québec), Mercier, 1886 ; « publié avec l'autorisation épiscopale » ; indulgence : Enchiridion indulgentiarum, 1952, n° 326",
+   "page": "33-38 (archive.org, vues n32-n37)",
+   "url": "https://archive.org/details/cihm_29753"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaines1886-annonciation.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "neuvaines-1886:purification",
+  "titre": "Neuvaine pour la fête de la Purification de la sainte Vierge",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Du 24 janvier au 1er février (« Elle commence le 24 janvier »). Les mêmes prières chaque jour. Les renvois aux pages du recueil (Venez, Esprit-Saint, p. 12 ; litanies, p. 16 ; oraison pour le Pape, p. 24) sont remplacés par le nom des prières. Fautes de l'impression gardées : « et de Fils », « quarante jour », « conconservions », « préservé », « Remettez vous mêmes », « qu'ils les remplisse », « cooporé », « sentites », « présentes » ; la 7e prière n'a pas d'Ave Maria dans le livre.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Recueil de neuvaines préparatoires aux cinq principales fêtes de la Sainte Vierge, savoir, la Conception, la Nativité, la Purification et l'Assomption, suivies d'une neuvaine à sainte Anne",
+   "edition": "Lévis (Québec), Mercier, 1886 ; « publié avec l'autorisation épiscopale » ; indulgence : Enchiridion indulgentiarum, 1952, n° 326",
+   "page": "38-42 (archive.org, vues n37-n41)",
+   "url": "https://archive.org/details/cihm_29753"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaines1886-purification.md"
+  ],
+  "revision": 1
  }
 ]
