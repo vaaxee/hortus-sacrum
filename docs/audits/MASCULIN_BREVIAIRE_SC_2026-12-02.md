@@ -7,16 +7,17 @@ Décision de l'utilisateur du 2 déc. 2026 : les pièces `breviaire-sc:*` (*Peti
 s'adressaient aux religieuses de la Visitation. **Tout ce qui désigne la personne qui prie passe au masculin**
 (« pécheresse » → « pécheur », « servante » → « serviteur », accords des participes et des adjectifs).
 
-Ne sont **jamais** changés : ce qui désigne Marie, une sainte, l'âme, ou un nom féminin. Les cas douteux sont listés
-ci-dessous (§ 4) **sans être changés**.
+Ne sont **jamais** changés : ce qui désigne Marie, une sainte, l'âme, ou un nom féminin. Les cas douteux du premier
+passage ont été tranchés par l'utilisateur le même jour (§ 3, § 4) ; il en reste un, non posé (D3, § 4).
 
 ## Mécanisme
 
 - Aucun mécanisme du projet ne gardait jusqu'ici un texte imprimé à côté d'une forme adaptée ; le plus proche est le
   champ `anglais` (original d'une traduction de travail), gardé dans la pièce et non affiché. Sur ce modèle, le texte
   imprimé est gardé **mot pour mot** dans un champ `corps_source`, et `corps` reçoit la forme masculine.
-- `revision` incrémentée (offices : 1 → 2 ; exercice pendant la messe et Souvenez-vous : 0 → 1) : `seed.ts › reviser()`
-  remplace le texte sur les appareils **seulement s'il n'a pas été modifié par l'utilisateur**.
+- `revision` incrémentée à chaque passage du script qui change le texte : premier passage (offices 1 → 2, exercice
+  pendant la messe et Souvenez-vous 0 → 1), second passage (offices sauf vendredi 2 → 3, exercice 1 → 2) :
+  `seed.ts › reviser()` remplace le texte sur les appareils **seulement s'il n'a pas été modifié par l'utilisateur**.
 - `source.edition` : « … ; adapté au masculin à la demande de l'utilisateur (2 déc. 2026) ».
 - Script rejouable, qui repart toujours de `corps_source` et vérifie que chaque passage existe :
   `python3 engine/recueils/breviaire_sc/masculin.py [--ecrire]`. Pour revenir au texte imprimé : recopier
@@ -96,9 +97,53 @@ Les « Prions » et répons repris à chaque heure sont changés à chaque repri
 | 55 | exercice-messe | 1 | d'être toute à lui | d'être tout à lui |
 | 56 | souvenez-vous | 1 | Remplies de confiance et d'amour, nous venons | Remplis de confiance et d'amour, nous venons |
 
-Soit 56 passages, 77 occurrences. Les lignes 53 à 55 tombent dans l'amende honorable et la consécration de l'exercice
-pendant la messe, que le programme cite la veille du premier vendredi (`prog:neuvaine-premier-vendredi`, extraits par
-intertitre : aucune ancre n'est touchée).
+### Second passage (décisions de l'utilisateur, 2 déc. 2026, après lecture de cet audit)
+
+Les cas douteux et la question du § 3 tranchés (voir § 3 et § 4), et deux oublis du premier passage (lignes 91, 92)
+trouvés à la relecture du texte adapté :
+
+| # | Pièce | × | Avant (texte imprimé) | Après (forme masculine) |
+|---|---|---|---|---|
+| 57 | office-dimanche | 1 | et que je suis son indigne épouse. | et que je suis son indigne serviteur. |
+| 58 | office-mardi | 1 | comment une épouse de Jésus crucifié peut-elle ne pas aimer la croix et la fuir, puisqu'en même temps elle mẻprise | comment un serviteur de Jésus crucifié peut-il ne pas aimer la croix et la fuir, puisqu'en même temps il mẻprise |
+| 59 | office-mercredi | 1 | Celle qui sera la plus humble et la plus méprisée, sera le plus avant | Celui qui sera le plus humble et le plus méprisé, sera le plus avant |
+| 60 | office-mercredi | 1 | La plus dépouillée et dénuée de tout le possédera davantage ; | Le plus dépouillé et dénué de tout le possédera davantage ; |
+| 61 | office-mercredi | 1 | La plus mortifiée en sera la plus caressée ; | Le plus mortifié en sera le plus caressé ; |
+| 62 | office-mercredi | 1 | La plus obéissante le fera triompher ; | Le plus obéissant le fera triompher ; |
+| 63 | office-mercredi | 1 | La plus charitable en sera la plus aimée ; | Le plus charitable en sera le plus aimé ; |
+| 64 | office-mercredi | 1 | La plus silencieuse en serà la mieux enseignée. | Le plus silencieux en serà le mieux enseigné. |
+| 65 | office-mercredi | 8 | ℟. La plus humble et la plus méprisée sera le plus avant | ℟. Le plus humble et le plus méprisé sera le plus avant |
+| 66 | exercice-messe | 1 | soyez leur plus cordiale et plus condescendante qu'aux autres | soyez leur plus cordial et plus condescendant qu'aux autres |
+| 67 | exercice-messe | 1 | vous deviendrez une parfaite disciple du Sacré-Cœur | vous deviendrez un parfait disciple du Sacré-Cœur |
+| 68 | office-dimanche | 1 | *Ant.* Regarde, ma fille, si tu | *Ant.* Regarde, mon fils, si tu |
+| 69 | office-dimanche | 1 | *Ant.* Je t'ai choisie pour épouse, | *Ant.* Je t'ai choisi pour épouse, |
+| 70 | office-dimanche | 1 | *Ant.* Voilà, ma bien-aimée, un précieux gage | *Ant.* Voilà, mon bien-aimé, un précieux gage |
+| 71 | office-dimanche | 1 | je te donne celui de la disciple bien-aimée de mon Cœur. | je te donne celui du disciple bien-aimé de mon Cœur. |
+| 72 | office-lundi | 1 | *Ant.* Mafille, ton désir | *Ant.* Mon fils, ton désir |
+| 73 | office-lundi | 1 | Je t'ai choisie pour offrir à mon Père | Je t'ai choisi pour offrir à mon Père |
+| 74 | office-mardi | 1 | *Ant.* Reçois, ma fille, la croix | *Ant.* Reçois, mon fils, la croix |
+| 75 | office-mardi | 1 | c'est être crucifiée en toutes choses | c'est être crucifié en toutes choses |
+| 76 | office-mardi | 1 | ℣. Ma fille, veux-tu me donner ton cœur | ℣. Mon fils, veux-tu me donner ton cœur |
+| 77 | office-mardi | 1 | ℣. Reçois, ma fille, cette couronne d'épines | ℣. Reçois, mon fils, cette couronne d'épines |
+| 78 | office-mardi | 1 | *Ant.* Entre, ma fille, dans ce parterre | *Ant.* Entre, mon fils, dans ce parterre |
+| 79 | office-mercredi | 1 | Je te rendrai si pauvre, si vile et abjecte à tes yeux | Je te rendrai si pauvre, si vil et abject à tes yeux |
+| 80 | office-jeudi | 1 | c'est pourquoi tu en seras la disciple bien-aimée. | c'est pourquoi tu en seras le disciple bien-aimé. |
+| 81 | office-jeudi | 1 | Je veux que tu sois abandonnée à ma puissance | Je veux que tu sois abandonné à ma puissance |
+| 82 | office-jeudi | 1 | auquel tu dois être tout abandonnée sans soin | auquel tu dois être tout abandonné sans soin |
+| 83 | office-jeudi | 1 | *Ant.* Abandonne-toi toute à mon bon plaisir | *Ant.* Abandonne-toi tout à mon bon plaisir |
+| 84 | office-jeudi | 1 | Si je te veux en ma présence sourde, aveugle et muette, n'en dois-tu pas être contente ? | Si je te veux en ma présence sourd, aveugle et muet, n'en dois-tu pas être content ? |
+| 85 | office-jeudi | 1 | ANT: Ma fille, je suis venu à toi | ANT: Mon fils, je suis venu à toi |
+| 86 | office-jeudi | 1 | que tu sois sourde, muette, aveugle et insensible | que tu sois sourd, muet, aveugle et insensible |
+| 87 | office-samedi | 1 | *Ant.* Je teconstitue héritière de mon cœur | *Ant.* Je teconstitue héritier de mon cœur |
+| 88 | office-samedi | 1 | Je t'ai choisie comme un abîme d'indignité | Je t'ai choisi comme un abîme d'indignité |
+| 89 | exercice-messe | 1 | « *Ma fille (1), ton désir | « *Mon fils (1), ton désir |
+| 90 | exercice-messe | 1 | je le ferais maintenant pour toi seule, | je le ferais maintenant pour toi seul, |
+| 91 | office-mardi | 1 | ou bien changez-moi toute en cœur pour vous aimer. | ou bien changez-moi tout en cœur pour vous aimer. |
+| 92 | exercice-messe | 1 | venez à mon cœur. Celle que vous aimez est dans des infirmités | venez à mon cœur. Celui que vous aimez est dans des infirmités |
+
+Soit, en tout, **92 passages, 120 occurrences**. Les lignes 53 à 55 tombent dans l'amende honorable et la consécration de
+l'exercice pendant la messe, que le programme cite la veille du premier vendredi (`prog:neuvaine-premier-vendredi`,
+extraits par intertitre : aucune ancre n'est touchée).
 
 ## 2. Laissés au féminin, à bon droit
 
@@ -111,34 +156,37 @@ intertitre : aucune ancre n'est touchée).
 | « une chair criminelle et maudite » ; « la croix … aimée et chérie », « fuie et rejetée », « faite », « présentée » ; « vie toute cachée et anéantie » ; « ces humiliations … les a préparées » | noms féminins |
 | « nos amies souffrantes, les pauvres prisonnières du purgatoire » ; « Cinq âmes consacrées » ; « les âmes qui lui sont dévouées » | les âmes du purgatoire, les âmes |
 
-## 3. Paroles du Christ à sainte Marguerite-Marie (non changées)
+## 3. Paroles du Christ à sainte Marguerite-Marie : au masculin (décision du 2 déc.)
 
-Les antiennes et une partie des versets rapportent ce que Notre-Seigneur a dit à sainte Marguerite-Marie : elles la
-désignent, elle. Elles sont laissées telles quelles :
+Premier passage : laissées au féminin, avec une question à l'utilisateur. **Décision** : au masculin ; « techniquement
+on est choisi, donc ce n'est pas impropre ». Changés : « ma fille » → « mon fils » (8 fois), « ma bien-aimée » → « mon
+bien-aimé », « la disciple bien-aimée » → « le disciple bien-aimé » (2 fois), « je t'ai choisie » → « je t'ai choisi »
+(3 fois), « crucifiée », « vile et abjecte », « abandonnée » (2 fois), « Abandonne-toi toute », « sourde … muette …
+contente », « sourde, muette », « héritière », « toi seule » (lignes 68 à 90).
 
-- « ma fille » (dimanche, lundi, mardi ×4, jeudi, exercice pendant la messe) ; « ma bien-aimée », « la disciple
-  bien-aimée de mon Cœur » (dimanche, jeudi) ;
-- « Je t'ai choisie pour épouse » (dimanche), « Je t'ai choisie pour offrir à mon Père » (lundi), « Je t'ai choisie
-  comme un abîme d'indignité » (samedi) ;
-- « c'est être crucifiée en toutes choses » (mardi) ; « si pauvre, si vile et abjecte à tes yeux » (mercredi) ;
-- « que tu sois abandonnée à ma puissance », « tu dois être tout abandonnée », « sourde, aveugle et muette, n'en
-  dois-tu pas être contente ? », « que tu sois sourde, muette, aveugle et insensible » (jeudi) ;
-- « Je te constitue héritière de mon cœur » (samedi) ; « je le ferais maintenant pour toi seule » (exercice).
+## 4. Cas douteux
 
-**Question à l'utilisateur** : faut-il aussi les mettre au masculin, puisque dans un bréviaire de dévotion le fidèle les
-entend comme adressées à lui ? (« mon fils », « je t'ai choisi », « disciple bien-aimé »…). Par défaut : non, elles
-désignent la sainte.
+| # | Passage | Décision |
+|---|---|---|
+| D1 | office-dimanche (℟) : « … et que je suis son **indigne épouse**. » | **« serviteur »** : « son indigne serviteur » (ligne 57) |
+| D2 | office-mardi (℟) : « Oh ! comment **une épouse** de Jésus crucifié peut-**elle** ne pas aimer la croix et la fuir, puisqu'en même temps **elle** méprise celui qui l'a portée… » | **« serviteur »**, accords compris : « comment un serviteur de Jésus crucifié peut-il … puisqu'en même temps il méprise celui qui l'a portée » (« l'a portée » : la croix ; ligne 58) |
+| D4 | office-mercredi, hymne de Matines : « Celle qui sera la plus humble… La plus silencieuse en serà la mieux enseignée. » | **au masculin** (lignes 59 à 64) |
+| D5 | office-mercredi, ℟ à chaque heure (×8) : « La plus humble et la plus méprisée sera le plus avant… » | **au masculin** (ligne 65) |
+| D6 | exercice-messe, « ∗ A l'Épître » : « plus cordiale et plus condescendante », « une parfaite disciple » | **au masculin** (lignes 66, 67) |
 
-## 4. Cas douteux, non changés (à trancher par l'utilisateur)
+### Reste à trancher : D3 (non posé à l'utilisateur, laissé tel quel)
 
-| # | Pièce | Passage | Pourquoi c'est douteux | Proposition |
-|---|---|---|---|---|
-| D1 | office-dimanche (℟) | « … puisqu'il est tout à moi, et que je suis son **indigne épouse**. » | l'âme épouse du Christ (sens mystique) ; « époux » n'a pas ce sens au masculin | garder « épouse », ou « son indigne serviteur » (mais « serviteur » vient déjà juste avant) |
-| D2 | office-mardi (℟) | « Oh ! comment **une épouse** de Jésus crucifié peut-elle ne pas aimer la croix et la fuir, puisqu'en même temps **elle** méprise celui qui l'a portée… » | énoncé général sur les épouses du Christ (religieuses, ou l'âme) | garder, ou « une âme épouse de Jésus crucifié » (ajout de mot : déconseillé) |
-| D3 | office-mardi (℣) et office-mercredi (antienne) | « La croix est le lit de **mes épouses** » ; « ces épines … enfoncées dans ma tête par **une épouse infidèle** » | paroles du Christ (§ 3) | garder |
-| D4 | office-mercredi (hymne de Matines) | « **Celle** qui sera **la plus humble** et **la plus méprisée**, sera le plus avant dans ce Coeur adorable ; La plus dépouillée et dénuée de tout le possédera davantage ; La plus mortifiée en sera la plus caressée ; La plus obéissante le fera triompher ; La plus charitable en sera la plus aimée ; La plus silencieuse en serà la mieux enseignée. » | maximes générales de la sainte à ses novices, à la 3e personne ; elles ne désignent pas directement celui qui prie | garder, ou tout au masculin (« Celui qui sera le plus humble et le plus méprisé… ») |
-| D5 | office-mercredi (℟, à chaque heure, ×8) | « **La plus humble** et **la plus méprisée** sera le plus avant dans ce Coeur adorable. » | même maxime, mais dite en répons par celui qui prie | comme D4 |
-| D6 | exercice-messe (« ∗ A l'Épître ») | « Souvenez-vous que vous avez un Epoux jaloux … soyez-leur **plus cordiale et plus condescendante** qu'aux autres … C'est ainsi que vous deviendrez **une parfaite disciple** du Sacré-Cœur » | lettre de la sainte à une religieuse, lue en guise d'épître : le « vous » est la destinataire, mais aussi le lecteur | garder, ou « plus cordial et plus condescendant », « un parfait disciple » |
+L'image nuptiale dans les **paroles du Christ** n'a pas été soumise à l'utilisateur ; elle est laissée comme imprimée :
+
+| Pièce | Passage (texte actuel) | Proposition |
+|---|---|---|
+| office-dimanche (antienne) | « *Ant.* Je t'ai choisi **pour épouse**, et nous nous sommes promis fidélité. » (« choisie » est déjà au masculin, § 3) | « Je t'ai choisi **pour serviteur**, et nous nous sommes promis fidélité. » (même règle que D1-D2) |
+| office-mardi (℣) | « ℣. La croix est le lit de **mes épouses**, c'est là que je te ferai consommer les délices de mon amour. » | garder : le pluriel désigne les âmes ou les religieuses en général, non celui qui prie ; à défaut, « le lit de **mes serviteurs** » |
+| office-mercredi (antienne et ℣) | « … ces épines qui ont été enfoncées dans ma tête par **une épouse infidèle**. » ; « ℣. **Elle** me perce d'épines toutes les fois que par orgueil **elle** se préfère à moi » | garder : « une épouse infidèle » désigne une autre personne (une religieuse infidèle), non celui qui prie |
+
+Restent aussi, sans forme féminine à corriger : « Souviens-toi que c'est un époux crucifié que tu veux épouser »
+(mardi, antienne) et « vous avez un Epoux jaloux » (Épître) : le Christ y est l'Époux de l'âme ; le masculin de celui
+qui prie n'y change rien.
 
 ## Vérifications
 

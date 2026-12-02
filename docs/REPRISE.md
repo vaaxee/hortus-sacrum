@@ -47,9 +47,11 @@ de la Somme.
 ## Décisions du 2 décembre
 
 - **Petit bréviaire du Sacré-Cœur au masculin** : ce qui désigne la personne qui prie passe au masculin ; le texte
-  imprimé reste dans `corps_source`. Ni Marie, ni la sainte, ni l'âme, ni les paroles du Christ à sainte
-  Marguerite-Marie ne sont changés ; cas douteux (« épouse », maximes « la plus humble… », lettre de l'Épître) à
-  trancher : `docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md`.
+  imprimé reste dans `corps_source`. Ni Marie, ni la sainte, ni l'âme ne sont changées. Cas douteux tranchés le même
+  jour : les paroles du Christ à sainte Marguerite-Marie au masculin (« mon fils », « je t'ai choisi ») ; « épouse »
+  (sens mystique, dit par celui qui prie) → « serviteur » ; maximes du mercredi et Épître au masculin. Reste à trancher :
+  D3, l'image nuptiale dans les paroles du Christ (« pour épouse », « mes épouses », « une épouse infidèle »), avec une
+  proposition : `docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md`.
 
 ## Hors ligne (27 nov.)
 
