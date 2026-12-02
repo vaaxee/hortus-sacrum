@@ -333,5 +333,28 @@
    "immaculee1855-octave.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "hammer1909:neuvaine-sept-douleurs",
+  "titre": "Neuvaine en l'honneur des sept Douleurs de Marie (traduction de travail)",
+  "partie": "Neuvaines",
+  "categorie": "Vendredi",
+  "usage": "Chaque jour : la prière préparatoire, la méditation et la pratique du jour, l'oraison de l'Église et les litanies de la sainte Vierge, la prière du jour, un Ave Maria et l'oraison jaculatoire. Les prières des 2e-8e jours sont, mot pour mot, les sept parties de l'exercice du Cœur affligé de Marie (Pie VII), déjà dans l'app en français ancien (Beringer 1925, n° 450 ; Jardin de l'âme) : la traduction ne les répète pas, elle y renvoie ; de même l'oraison de l'Église (« Nous vous en supplions, ô Seigneur Jésus-Christ… »). Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée ; Allibert 1838 introuvable) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais ». Aucune indulgence n'est comptée (can. 934 § 2).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers, compiled by Rev. Bonaventure Hammer, O.F.M., « Novena in Honor of the Seven Sorrows of Mary »",
+   "edition": "New York, Cincinnati, Chicago, Benziger Brothers, 1909 ; imprimatur de John M. Farley, archevêque de New York, 4 mars 1909 (vu sur l'image)",
+   "page": "115-132 (PDF p. 121-139 ; une planche hors texte, PDF p. 135)",
+   "url": "https://www.catholickingdom.com/s_Library/Books/M/Mary_Help_of_Christians_HAMMER_OCR_CK.pdf"
+  },
+  "latin": "",
+  "traduction": "Hortus Sacrum, traduction de travail du 2 décembre 2026, à relire",
+  "fichiers": [
+   "hammer-sept-douleurs.md"
+  ],
+  "fichiers_anglais": [
+   "hammer-sept-douleurs.en.md"
+  ],
+  "revision": 1
  }
 ]

@@ -897,3 +897,36 @@ describe('octave d’actions de grâces de l’Immaculée Conception (Québec 18
 		});
 	});
 });
+
+describe('neuvaine des sept Douleurs (Hammer 1909, traduction de travail), deux placements', () => {
+	const jours = (id: string) => CALENDRIER.filter((j) => ligne(calculer(j.date), id)).map((j) => j.date);
+	const sections = (date: string, id: string) =>
+		ligne(calculer(date), id)!
+			.sections.filter((s) => s.genre === 'texte')
+			.map((s) => (s.texte === 'beringer:coeur-afflige-de-marie' ? 'beringer' : s.extrait!.section!.split('.')[0]));
+	it('septembre : du 6 au 14, le jour de la neuvaine, et l’exercice des sept Douleurs du mois une seule fois', () => {
+		const j = jours('prog:neuvaine-sept-douleurs-septembre');
+		expect(j).toEqual(joursAvant('2027-09-15', 9));
+		j.forEach((date, k) => {
+			expect(sections(date, 'prog:neuvaine-sept-douleurs-septembre'), date).toEqual(['## Prière préparatoire', `## ${ORDINAUX[k]} jour`, '## Oraison jaculatoire']);
+			expect(textesDe(calculer(date), 'prog:sept-douleurs-septembre'), date).toEqual(['jardin:les-sept-douleurs-de-marie']);
+		});
+	});
+	it('Carême : les neuf jours qui finissent le jeudi de la Passion, Beringer n° 450 sauf le samedi', () => {
+		const j = jours('prog:neuvaine-sept-douleurs-careme');
+		expect(j).toEqual(joursAvant('2027-03-19', 9));
+		expect(jourDe('2027-03-19').tempora).toBe('Quad5-5');
+		j.forEach((date, k) => {
+			const samedi = new Date(date + 'T12:00:00').getDay() === 6;
+			expect(sections(date, 'prog:neuvaine-sept-douleurs-careme'), date).toEqual([
+				'## Prière préparatoire',
+				`## ${ORDINAUX[k]} jour`,
+				...(samedi ? [] : ['beringer']),
+				'## Oraison jaculatoire'
+			]);
+			if (samedi) expect(textesDe(calculer(date), 'prog:devotion-samedi'), date).toContain('beringer:coeur-afflige-de-marie');
+			// le don du jour (une partie du même exercice) n'est pas dit en plus
+			expect([...calculer(date).textes.keys()].filter((t) => t.startsWith('beringer:don-')), date).toEqual([]);
+		});
+	});
+});

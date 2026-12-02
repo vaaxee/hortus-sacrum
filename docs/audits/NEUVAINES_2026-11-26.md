@@ -359,6 +359,25 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
      *Recueil d'exercices pieux en faveur des âmes du purgatoire*, 1877 (`cihm_04756`) ; *Octave du S. Sacrement prêchée
      par le P. Nicolas de Dijon*, 1694 (sermons, pas des prières). Rien de daté pour l'octave des Morts (2-9 nov.).
 
+18. **Sept Douleurs** (2 déc., `claude/neuvaines-6` ; Hammer p. 115-132). Les prières des 2e-8e jours de Hammer sont
+   l'exercice du Cœur affligé de Marie (Pie VII), déjà en français ancien (Beringer 1925, n° 450 ; *Jardin de l'âme*) ;
+   seuls la prière préparatoire (strophe *Sancta Mater, istud agas* en anglais), les méditations, les pratiques, les
+   prières des 1er et 9e jours et l'oraison jaculatoire sont nouveaux : **traduction de travail** à relire
+   (`hammer1909:neuvaine-sept-douleurs`, anglais gardé ; aucune indulgence comptée). Les jours 2-8 et l'oraison de
+   l'Église renvoient par une rubrique au texte déjà dit (pas de doublon). **Décision de l'utilisateur (2 déc.) : les deux
+   placements, la même méditation :**
+   - `prog:neuvaine-sept-douleurs-septembre` : 6-14 septembre (veille de la fête du 15) ; la prière du jour est celle de
+     l'exercice des sept Douleurs dit chaque jour de septembre (`prog:sept-douleurs-septembre`), non répétée.
+   - `prog:neuvaine-sept-douleurs-careme` : les neuf jours qui finissent le jeudi de la Passion (`Quad4-3` … `Quad5-4`,
+     10-18 mars 2027), avec Beringer n° 450 chaque jour **sauf le samedi** (`Quad4-6`), où la dévotion du samedi le dit
+     déjà. En 2027, la fête du vendredi de la Passion (19 mars) cède à saint Joseph (commémoraison) : la neuvaine garde
+     ses jours. **Changement d'une ligne livrée** : `prog:don-du-jour` (revision 2) n'est plus dit ces jours-là (il est une
+     partie du même exercice, qui serait sinon dit deux fois, comme déjà le samedi et en septembre).
+   - Recouvrements gardés (Carême 2027) : saint François-Xavier (10-12 mars), saint Joseph de Montréal (10-18 mars),
+     triduum de saint Joseph (16-18 mars), Annonciation (16-18 mars), préparation de Montfort ; (septembre) neuvaine de
+     la Nativité (6-7 sept.), saint Eustache (11-14 sept.).
+   - Tests : `journee.test.ts` (deux placements, samedi, pas de don du jour en double).
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 

@@ -2040,6 +2040,57 @@
       }
     },
     {
+      "id": "prog:neuvaine-sept-douleurs-septembre",
+      "titre": "Neuvaine des sept Douleurs (septembre)",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge", "passion"], "note": "du 6 au 14 septembre, avant la fête du 15 : méditation et pratique de Hammer (traduction de travail) ; la prière du jour est celle de l'exercice des sept Douleurs dit chaque jour de septembre, non répétée"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "09-15", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : les deux placements, la même méditation ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 115-132, anglais recopié sur l'image, traduction de travail à relire ; les neuf jours qui finissent la veille de la fête du 15 septembre ; la prière de chaque douleur est celle de prog:sept-douleurs-septembre (Jardin de l'âme), dite le même jour",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Prière préparatoire"}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Premier jour. Dévotion aux sept douleurs de Marie"}, "quand": {"autour": {"ancre": "09-15", "de": -9, "a": -9}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Deuxième jour. Première douleur de Marie : la prophétie de Siméon au temple"}, "quand": {"autour": {"ancre": "09-15", "de": -8, "a": -8}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Troisième jour. Deuxième douleur de Marie : la fuite en Égypte"}, "quand": {"autour": {"ancre": "09-15", "de": -7, "a": -7}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Quatrième jour. Troisième douleur de Marie : Jésus perdu à Jérusalem"}, "quand": {"autour": {"ancre": "09-15", "de": -6, "a": -6}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Cinquième jour. Quatrième douleur de Marie : elle rencontre Jésus portant sa croix"}, "quand": {"autour": {"ancre": "09-15", "de": -5, "a": -5}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Sixième jour. Cinquième douleur de Marie : au pied de la croix"}, "quand": {"autour": {"ancre": "09-15", "de": -4, "a": -4}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Septième jour. Sixième douleur de Marie : le corps de Jésus descendu de la croix"}, "quand": {"autour": {"ancre": "09-15", "de": -3, "a": -3}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Huitième jour. Septième douleur de Marie : Jésus est enseveli"}, "quand": {"autour": {"ancre": "09-15", "de": -2, "a": -2}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Neuvième jour. Pourquoi Marie a dû souffrir"}, "quand": {"autour": {"ancre": "09-15", "de": -1, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Oraison jaculatoire"}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-sept-douleurs-careme",
+      "titre": "Neuvaine des sept Douleurs (avant le vendredi de la Passion)",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge", "passion"], "note": "les neuf jours qui finissent le jeudi de la Passion, veille de Notre-Dame des Sept Douleurs : méditation et pratique de Hammer (traduction de travail), et l'exercice du Cœur affligé de Marie (Beringer n° 450), sauf le samedi où il est déjà dit"},
+      "revision": 1,
+      "quand": {"code_tempora": ["Quad4-3", "Quad4-4", "Quad4-5", "Quad4-6", "Quad5-0", "Quad5-1", "Quad5-2", "Quad5-3", "Quad5-4"]},
+      "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : les deux placements, la même méditation ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 115-132, anglais recopié sur l'image, traduction de travail à relire ; les neuf jours qui finissent le jeudi de la Passion (Quad4-3 … Quad5-4), veille de la fête du vendredi de la Passion ; prière du jour : Beringer 1925, n° 450, sauf le samedi (Quad4-6), où la dévotion du samedi la dit déjà",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Prière préparatoire"}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Premier jour. Dévotion aux sept douleurs de Marie"}, "quand": {"code_tempora": ["Quad4-3"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Deuxième jour. Première douleur de Marie : la prophétie de Siméon au temple"}, "quand": {"code_tempora": ["Quad4-4"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Troisième jour. Deuxième douleur de Marie : la fuite en Égypte"}, "quand": {"code_tempora": ["Quad4-5"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Quatrième jour. Troisième douleur de Marie : Jésus perdu à Jérusalem"}, "quand": {"code_tempora": ["Quad4-6"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Cinquième jour. Quatrième douleur de Marie : elle rencontre Jésus portant sa croix"}, "quand": {"code_tempora": ["Quad5-0"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Sixième jour. Cinquième douleur de Marie : au pied de la croix"}, "quand": {"code_tempora": ["Quad5-1"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Septième jour. Sixième douleur de Marie : le corps de Jésus descendu de la croix"}, "quand": {"code_tempora": ["Quad5-2"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Huitième jour. Septième douleur de Marie : Jésus est enseveli"}, "quand": {"code_tempora": ["Quad5-3"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Neuvième jour. Pourquoi Marie a dû souffrir"}, "quand": {"code_tempora": ["Quad5-4"]}},
+          {"texte": "beringer:coeur-afflige-de-marie", "quand": {"code_tempora": ["Quad4-3", "Quad4-4", "Quad4-5", "Quad5-0", "Quad5-1", "Quad5-2", "Quad5-3", "Quad5-4"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Oraison jaculatoire"}}
+        ]
+      }
+    },
+    {
       "id": "prog:neuvaine-saint-francois",
       "titre": "Neuvaine à saint François d'Assise",
       "motif": {"fins": ["demande", "louange"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint François (4 octobre) : une vertu du saint par jour (Tiers-Ordre, Québec, 1867)"},
@@ -2290,7 +2341,7 @@
       "id": "prog:don-du-jour",
       "titre": "Demande du don du Saint-Esprit",
       "motif": {"fins": ["demande"], "objets": ["saint-esprit", "sainte-vierge"], "note": "un don du Saint-Esprit par jour, avec la douleur de Marie correspondante (Ench. 1952, n° 383)"},
-      "revision": 1,
+      "revision": 2,
       "quand": {
         "sauf": {
           "ou": [
@@ -2299,11 +2350,14 @@
             },
             {
               "mois": [9]
+            },
+            {
+              "code_tempora": ["Quad4-3", "Quad4-4", "Quad4-5", "Quad5-0", "Quad5-1", "Quad5-2", "Quad5-3", "Quad5-4"]
             }
           ]
         }
       },
-      "source": "Arbitrage du 19 nov. : don et douleur du jour en une seule rotation, dans la prière du soir ; le samedi et en septembre, la prière entière est déjà dite (Cœur affligé, sept Douleurs)",
+      "source": "Arbitrage du 19 nov. : don et douleur du jour en une seule rotation, dans la prière du soir ; le samedi et en septembre, la prière entière est déjà dite (Cœur affligé, sept Douleurs) ; de même pendant la neuvaine des sept Douleurs avant le vendredi de la Passion (décision du 2 déc., prog:neuvaine-sept-douleurs-careme)",
       "insertions": [
         {
           "hote": "prog:priere-du-soir",

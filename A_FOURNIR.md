@@ -266,7 +266,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   **2 déc.** : saints Auxiliaires (chacun et les quatorze ensemble) **faits en traduction de travail** : aucune édition
   française ancienne trouvée (archive.org, titres « neuvaine », « saints auxiliaires », « auxiliateurs » ; recherche
   web) ; **à relire par l'utilisateur** (audit `NEUVAINES_2026-11-26.md`, § 15). Une édition française ancienne
-  approuvée, si on la trouve, remplacera ces traductions.
+  approuvée, si on la trouve, remplacera ces traductions. Même chose pour la neuvaine des sept Douleurs (2 déc.,
+  traduction de travail, audit § 18) : Allibert 1838 la remplacerait s'il était fourni.
 - **Octaves de prières après une fête (2 déc.)** : faite, l'octave de l'Immaculée Conception (Québec 1855). Cherché sans
   résultat daté (archive.org, titres « octave », « neuvaine », manuels déjà téléchargés) : octave des Morts (2-9 nov.),
   de l'Assomption, du Saint-Sacrement (Beringer n° 652 ne donne qu'une concession, prières au choix). Pistes : *Livre
