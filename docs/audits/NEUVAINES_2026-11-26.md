@@ -316,6 +316,28 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
      11 janvier avec un baptême au 12 ; ancre du profil ; `datesDuProfil`) ; `unicite.test.ts` et `matrice.test.ts` avec un
      baptême fictif au 8 décembre.
 
+16. **Annonciation et Purification** (2 déc., `claude/neuvaines-6`). Hammer 1909 (p. 95-114) donne pour l'Annonciation
+   une méditation et une pratique par jour, et, comme prière du jour, les neuf prières de la neuvaine approuvée par
+   Pie VII (rescrits de 1808-1809) : **le français ancien de ces prières existe**. Le *Recueil de neuvaines
+   préparatoires* de Lévis, 1886 (`cihm_29753`, déjà la source des neuvaines de la Nativité et de l'Assomption), contient
+   aussi l'Annonciation (p. 33-38) et la Purification (p. 38-42), bien que la page de titre ne nomme pas l'Annonciation :
+   **elles sont prises là** (décision du coordinateur : français ancien d'abord ; les méditations et pratiques de Hammer
+   ne sont pas traduites). L'édition de Montréal, 1882 (`cihm_04901`, imprimatur L. A. D. Maréchal, V. G., 10 oct. 1882,
+   vu sur l'image) a le même texte, mais la reliure du microfilm coupe la fin des lignes des pages paires : écartée.
+   - `neuvaines-1886:annonciation` et `prog:neuvaine-annonciation` : du 16 au 24 mars (« Elle commence le 16 mars »),
+     jours du livre, **même quand la fête est transférée** (en 2027, le 25 mars est le Jeudi saint et l'Annonciation va
+     au 5 avril) : à changer si l'utilisateur préfère suivre le transfert.
+   - `neuvaines-1886:purification` et `prog:neuvaine-purification` : du 24 janvier au 1er février.
+   - Indulgence : Ench. 1952, n° 326 (p. 208 : « Nativitatis, Praesentationis, Annuntiationis, Visitationis, Partus
+     Exspectationis, Purificationis, Assumptionis », 5 ans une fois le jour ; prières quelconques), fiche ajoutée comme pour
+     la Nativité et l'Assomption.
+   - Renvois aux pages du recueil remplacés par le nom des prières (comme pour l'Assomption) ; les litanies de la sainte
+     Vierge restent une rubrique (la litanie du jour n'est pas doublée).
+   - Recouvrements gardés : Annonciation avec la neuvaine de saint Joseph (Montréal, 16-18 mars), le triduum de saint
+     Joseph (16-18 mars), la préparation de Montfort et la neuvaine du premier vendredi (24 mars) ; Purification avec saint
+     Blaise (24 janv.-1er févr., sauf le 24 janv.) et la neuvaine du premier vendredi (27 janv.-1er févr.).
+   - **Sept Douleurs** : Hammer p. 115-132 ; voir le point suivant.
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 
