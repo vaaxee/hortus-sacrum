@@ -32,6 +32,12 @@
 	});
 	const etat = $derived(vie.jr ? etatDesLectures(vie.jr, coches, vie.corps) : null);
 	const de = (id: string) => etat?.lectures.find((x) => x.lecture.id === id);
+	/** Autres lectures spirituelles du programme (méditation de l'Avent de S. Alphonse…), titrées par leur section du jour. */
+	const autresSpirituel = $derived(
+		(etat?.lectures ?? []).filter((x) => x.lecture.section === 'spirituel' && !['lec:meditation', 'lec:saint'].includes(x.lecture.id))
+	);
+	const sousTitre = (l: { sections: { extrait?: { section?: string } }[] }) =>
+		l.sections.find((s) => s.extrait?.section)?.extrait?.section?.replace(/^#+\s*/, '') ?? '';
 	async function lire(id: string) {
 		if (coches[id]) await db.coches.where('[date+elementId]').equals([date, id]).delete();
 		else await db.coches.add({ date, elementId: id, rang: 0, horodatage: new Date().toISOString() });
@@ -129,6 +135,12 @@
 				<Case libelle="Méditation du jour : lue" bind:cochee={() => !!de('lec:meditation')?.lu, () => lire('lec:meditation')} />
 				<a href="/meditation{q}"><strong>Méditation du jour</strong><span>selon le mois et le temps</span></a>
 			</li>
+			{#each autresSpirituel as x (x.lecture.id)}
+				<li class:lu={x.lu}>
+					<Case libelle="{x.lecture.titre} : lue" bind:cochee={() => x.lu, () => lire(x.lecture.id)} />
+					<a href="{x.lecture.route}{q}"><strong>{x.lecture.titre}</strong><span>{sousTitre(x.lecture)}</span></a>
+				</li>
+			{/each}
 			<li class="sans-case">
 				<a href="/lecture/spirituel{q}"><strong>Tout le spirituel du jour</strong><span>office et vie du saint, Guéranger, roues</span></a>
 			</li>

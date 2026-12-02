@@ -39,11 +39,14 @@ Chaque méditation : titre, verset latin et sa traduction, considération, puis 
 
 ## 3. Placement
 
-Dans la journée (`moment: "journee"`, `ordre: 76`), comme la neuvaine au Saint-Esprit du même livre, une section par
-jour (`extrait.section`) choisie par `code_tempora`. **Choix à confirmer par l'utilisateur** : la Lecture › Spirituel
-garde sa « Méditation du jour » (Hamon, Chaignon) ; on aurait pu y proposer saint Alphonse en tête pendant l'Avent
-(comme les livres des mois), mais cela demande du code dans `meditations.ts` et un recueil `data/recueils/` distinct,
-alors que la demande vise une ligne `prog:` du programme.
+**Décision de l'utilisateur (28 nov.) : Lecture › Spirituel, comptée dans « Lectures du jour »**, et non dans la liste
+de la journée. L'entrée `prog:meditations-avent` (`revision` 2 ; la 1re semaine avait été livrée en ligne de la journée
+par la PR #101) porte un champ `lecture` : `section: "spirituel"`, `ordre: 45` (après la « Méditation du jour », 40),
+`compte: true`, `route: /pratique/prog%3Ameditations-avent` (la page de pratique affiche les sections d'une lecture) ;
+une section par jour (`extrait.section`) choisie par `code_tempora`. La « Méditation du jour » (Hamon, Chaignon) reste
+à côté. Les pages Lecture et Lecture › Spirituel listent désormais les autres lectures spirituelles du programme
+(titre, et en sous-titre la méditation du jour) ; Aujourd'hui les compte dans « Lectures du jour » (5 au lieu de 4
+pendant l'Avent).
 
 Recouvrement (gardé, décision du 26 nov.) : du 29 novembre au 7 décembre, la neuvaine de l'Immaculée Conception court
 les mêmes jours.
@@ -75,4 +78,7 @@ sans accent ; l'OCR lisait « à »). Lettre abîmée lue comme son mot : « aus
 ## 6. Tests
 
 `journee.test.ts` : « méditations de l'Avent de saint Alphonse » (une méditation par jour du temporal, dans l'ordre,
-avec ses affections ; rien du 16 au 24 décembre). `unicite.test.ts` passe sur toute l'année 2026-2027.
+avec ses affections, 17 jours en 2026 ; lecture spirituelle comptée, hors de la liste de la journée ; rien du 16 au
+24 décembre). `heures.test.ts` : « Lectures du jour » = 5 en Avent, 4 hors Avent. Playwright
+`meditations-avent.spec.ts` (clair, sombre, téléphone) : Lecture et Lecture › Spirituel montrent la méditation du
+6 décembre, la page s'ouvre sans erreur de console. `unicite.test.ts` passe sur toute l'année 2026-2027.
