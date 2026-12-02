@@ -378,6 +378,14 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
      la Nativité (6-7 sept.), saint Eustache (11-14 sept.).
    - Tests : `journee.test.ts` (deux placements, samedi, pas de don du jour en double).
 
+19. **Mois de saint Joseph** (2 déc., `claude/neuvaines-6` ; `confreriejoseph:mois-saint-joseph`, nouvelle) : *Manuel de
+   la Confrérie de Saint Joseph*, Montréal, p. 89-110 (PDF p. 90-114), recopié sur l'image : prière préparatoire et
+   31 prières, une par jour de mars. `prog:mois-saint-joseph` : chaque jour de mars, la préparatoire et la prière du jour
+   (`dates` « 03-JJ »). **17e jour** : une tache blanche du microfilm cache quatre fins de ligne (« disparut […] vos
+   regards », « vo[…] cherchâtes », « de concert […] », « […]dant en larmes », « c'est à […] ») : laissées en […],
+   autre exemplaire à trouver (`A_FOURNIR.md`). Recouvrements gardés : tout le mois de mars (saint François-Xavier,
+   saint Joseph de Montréal, triduum, Annonciation, sept Douleurs du Carême, Douleurs et Allégresses du mercredi).
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 
