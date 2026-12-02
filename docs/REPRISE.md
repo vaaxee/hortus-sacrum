@@ -44,6 +44,13 @@ doit fournir ou relire. Les branches `claude/neuvaines`, `claude/prieres-obligat
 `claude/archi-lot-a-integration` sont fusionnées (PR #82 à #85), comme le travail en cours du psautier de Fillion et
 de la Somme.
 
+## Décisions du 2 décembre
+
+- **Petit bréviaire du Sacré-Cœur au masculin** : ce qui désigne la personne qui prie passe au masculin ; le texte
+  imprimé reste dans `corps_source`. Ni Marie, ni la sainte, ni l'âme, ni les paroles du Christ à sainte
+  Marguerite-Marie ne sont changés ; cas douteux (« épouse », maximes « la plus humble… », lettre de l'Épître) à
+  trancher : `docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md`.
+
 ## Hors ligne (27 nov.)
 
 Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SIM**, donc souvent sans réseau.
