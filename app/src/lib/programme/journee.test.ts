@@ -864,3 +864,18 @@ describe('neuvaine aux quatorze saints Auxiliaires, avant l’anniversaire du ba
 		expect(datesDuProfil([f('bapteme', 1, 5, '2026-01-01'), f('bapteme', 1, 12), f('patron', 3, 19)])).toEqual({ bapteme: '01-12', patron: '03-19' });
 	});
 });
+
+describe('neuvaines de l’Annonciation et de la Purification (Lévis 1886), jours du livre', () => {
+	it('Annonciation : du 16 au 24 mars, même quand la fête est transférée (5 avril 2027)', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), 'prog:neuvaine-annonciation')).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-03-25', 9));
+		expect(textesDe(calculer('2027-03-16'), 'prog:neuvaine-annonciation')).toEqual(['neuvaines-1886:annonciation']);
+		expect(corps('neuvaines-1886:annonciation')).toMatch(/^\*Elle commence le 16 mars\.\*/);
+	});
+	it('Purification : du 24 janvier au 1er février', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), 'prog:neuvaine-purification')).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-02-02', 9));
+		expect(jours[0]).toBe('2027-01-24');
+		expect(textesDe(calculer('2027-01-24'), 'prog:neuvaine-purification')).toEqual(['neuvaines-1886:purification']);
+	});
+});

@@ -1295,6 +1295,22 @@
       "forme": ["neuvaine", "oraison", "hymne"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "neuvaines-1886:annonciation": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "neuvaines-1886:purification": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["vertus", "preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
     "hammer1909:neuvaine-chacun-des-auxiliaires": {
       "fin": ["demande", "intercession"],
       "objet": ["saints"],

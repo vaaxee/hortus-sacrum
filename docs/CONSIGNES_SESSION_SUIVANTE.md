@@ -122,6 +122,9 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    (`prog:neuvaine-quatorze-auxiliaires`, les neuf jours avant l'anniversaire du baptême du profil : nouvelle ancre
    `{ profil }` de `Quand.autour`), en **traduction de travail à relire** (aucun français ancien trouvé). Voir l'audit
    `NEUVAINES_2026-11-26.md`, § 15 et suivants, pour l'Annonciation et les Sept Douleurs.
+   **Annonciation faite (2 déc.)** en français ancien : les mêmes prières (neuvaine de Pie VII) dans le *Recueil de
+   neuvaines* de Lévis, 1886 (`prog:neuvaine-annonciation`, 16-24 mars) ; avec la **Purification** du même recueil
+   (`prog:neuvaine-purification`, 24 janv.-1er févr.) ; méditations et pratiques de Hammer non traduites (audit, § 16).
    L'utilisateur a fourni le PDF. Il signale que ce livre contient « pleins pleins de neuvaines ». Il ne veut que les
    prières des neuvaines et les pratiques, **uniquement en français** ; seulement les neuvaines **nouvelles** (pas
    celles que l'app a déjà) et **approuvées**.
