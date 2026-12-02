@@ -1271,6 +1271,14 @@
       "forme": ["meditation", "oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "liguori:meditations-neuvaine-noel": {
+      "fin": ["action-de-graces", "propitiation"],
+      "objet": ["jesus-christ", "sainte-vierge", "saint-joseph"],
+      "grace": ["salut", "charite"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["meditation", "neuvaine"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
     "juillet1878:neuvaine-sainte-anne": {
       "fin": ["demande"],
       "objet": ["saints", "sainte-vierge"],
