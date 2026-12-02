@@ -80,8 +80,9 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    audit `docs/audits/MEDITATIONS_AVENT_2026-11-28.md`. Tournois, *Le divin Sauveur*, t. I (1897), « Temps de
    l'Avent », p. 1-55 : une méditation par jour du temporal (Adv1-0 → Adv3-3), ligne `prog:meditations-avent`
    (Lecture › Spirituel, comptée dans « Lectures du jour », décision du 28 nov.), arrêtée le 16 déc. où la neuvaine de Noël prend la suite. Fait : les 18 méditations (p. 1-55).
-   Reste : proposer à l'utilisateur les considérations de la neuvaine de Noël (la pièce
-   `liguori:neuvaine-de-noel` n'a que les affections).
+   Du 16 au 24 déc., la même lecture donne les considérations de la neuvaine de Noël
+   (`liguori:meditations-neuvaine-noel`, p. 56-82 ; les affections restent dans `liguori:neuvaine-de-noel`). Complet
+   jusqu'à Noël ; le livre continue jusqu'à l'octave de l'Épiphanie si l'utilisateur le veut.
 
 1. **Neuvaines, suite — priorité de l'utilisateur.** Demande : « chaque neuvaine, douzaine ou trentaine ou autre
    dévotion à jour compté que tu trouves dans les différents manuels ». Branche `claude/neuvaines-2` (poussée).

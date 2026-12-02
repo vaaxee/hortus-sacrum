@@ -561,7 +561,7 @@ describe('méditations de l’Avent de saint Alphonse (Tournois 1897), demande d
 	const rang = (t: string) => `${t[3]}${t[3] === '1' ? 'er' : 'e'}`;
 	const lecture = (date: string) => calculer(date).lectures.find((l) => l.id === ID);
 	it('une méditation par jour du temporal, dans l’ordre du livre, jusqu’à la neuvaine de Noël', () => {
-		const jours = CALENDRIER.filter((j) => lecture(j.date));
+		const jours = CALENDRIER.filter((j) => lecture(j.date) && j.date < '2026-12-16');
 		// 2026 : du 1er dimanche (29 nov.) au 3e mardi (15 déc.) ; le 3e mercredi tombe le 16, 1er jour de la neuvaine
 		expect(jours.map((j) => j.date)).toEqual(joursAvant('2026-12-16', 17));
 		for (const j of jours) {
@@ -578,8 +578,26 @@ describe('méditations de l’Avent de saint Alphonse (Tournois 1897), demande d
 		expect(decodeURIComponent(l.route)).toBe(`/pratique/${ID}`);
 		expect(ligne(jr, ID)).toBeUndefined();
 	});
-	it('ne recouvre pas la neuvaine de Noël (16-24 décembre)', () => {
-		for (const date of ['2026-12-16', '2026-12-20', '2026-12-24']) expect(lecture(date), date).toBeUndefined();
+	it('du 16 au 24 décembre, la méditation de la neuvaine de Noël, sans ses affections (déjà dans la neuvaine du plan)', () => {
+		const jours = CALENDRIER.filter((j) => j.date >= '2026-12-16' && lecture(j.date)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2026-12-25', 9));
+		jours.forEach((date, k) => {
+			const s = lecture(date)!.sections.filter((x) => x.genre === 'texte');
+			expect(s.map((x) => [x.texte, x.extrait?.section?.split(',')[0]]), date).toEqual([
+				['liguori:meditations-neuvaine-noel', `## ${k + 1}${k ? 'e' : 're'} Méditation`]
+			]);
+			const m = extraire(corps(s[0].texte!)!, s[0].extrait)!;
+			expect(m, date).not.toMatch(/Affections/);
+			// une citation commune (Is., 9, 6) au plus : aucun texte repris
+			expect(partIncluse(fragments(m), fragments(corps('liguori:neuvaine-de-noel')!)), date).toBeLessThan(0.02);
+		});
+		expect(lecture('2026-12-25')).toBeUndefined();
+	});
+	it('quand l’Avent commence tard, le temporal s’arrête aussi au 16 décembre', () => {
+		const tard = { ...jourDe('2026-12-16'), tempora: 'Adv2-6' };
+		const jr = journee(PROGRAMME, { jour: tard, pratiques: PLAN, corps });
+		const s = jr.lectures.find((l) => l.id === ID)!.sections.filter((x) => x.genre === 'texte');
+		expect(s.map((x) => x.texte)).toEqual(['liguori:meditations-neuvaine-noel']);
 	});
 });
 

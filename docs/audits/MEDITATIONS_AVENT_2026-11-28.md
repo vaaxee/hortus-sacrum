@@ -70,15 +70,32 @@ sans accent ; l'OCR lisait « à »). Lettre abîmée lue comme son mot : « aus
 | 1 | 1er dimanche → 1er samedi | 1-23 | relue sur l'image (28 nov.) |
 | 2 | 2e dimanche → 3e mercredi | 23-55 | relue sur l'image (28 nov.) |
 
-## 5. Reste
+## 5. Jusqu'à Noël : les méditations de la neuvaine (2 déc.)
 
-- Considérations des neuf méditations de la neuvaine de Noël (p. 56-83) : absentes de `liguori:neuvaine-de-noel`, qui
-  n'a que les affections. À proposer à l'utilisateur (compléter la pièce avec `revision` + 1, ou une pièce à part).
+Demande transmise le 2 déc. : continuer jusqu'à Noël. La pièce existante `liguori:neuvaine-de-noel` ne contient que les
+affections et prières des neuf jours ; les considérations n'étaient livrées nulle part. Elles forment une pièce à part,
+`liguori:meditations-neuvaine-noel` (p. 56-82, sans les affections, relue sur l'image ; seconde lecture Tesseract et
+alignement : écarts = fautes d'OCR), lue du 16 au 24 décembre dans la même lecture `prog:meditations-avent` (`revision` 3,
+sections par `dates`). Aucun texte repris : la neuvaine du plan garde les affections, la lecture donne la méditation
+(une seule citation commune, Is., 9, 6, mesurée par le test). La pièce livrée `liguori:neuvaine-de-noel` n'est pas
+touchée. Chaque méditation du temporal exclut désormais elle-même les dates 16-24 décembre : quand l'Avent commence tard
+(3 déc.), Adv2-6 tombe le 16 et cède la place à la neuvaine.
+
+Fautes d'impression gardées : « Ma douleur m'est toujours présenté » (4e méditation), « les patriarches les prophètes »
+(3e). Petites capitales rendues en minuscules.
+
+| Unité | Méditations | Pages | État |
+|---|---|---|---|
+| 3 | neuvaine de Noël, 1re-9e méditation (considérations) | 56-82 | relue sur l'image (2 déc.) |
+
+Reste : rien jusqu'au 24 décembre. Le livre continue (25 déc., 26 déc.… jusqu'à l'octave de l'Épiphanie, p. 83 s.) si
+l'utilisateur veut prolonger.
 
 ## 6. Tests
 
 `journee.test.ts` : « méditations de l'Avent de saint Alphonse » (une méditation par jour du temporal, dans l'ordre,
 avec ses affections, 17 jours en 2026 ; lecture spirituelle comptée, hors de la liste de la journée ; rien du 16 au
 24 décembre). `heures.test.ts` : « Lectures du jour » = 5 en Avent, 4 hors Avent. Playwright
-`meditations-avent.spec.ts` (clair, sombre, téléphone) : Lecture et Lecture › Spirituel montrent la méditation du
+`meditations-avent.spec.ts` (clair, sombre, téléphone) ; du 16 au 24 décembre, la méditation de la neuvaine, sans
+affections ni texte de `liguori:neuvaine-de-noel`, et rien le 25 ; Avent tardif simulé (Adv2-6 le 16 déc.) : Lecture et Lecture › Spirituel montrent la méditation du
 6 décembre, la page s'ouvre sans erreur de console. `unicite.test.ts` passe sur toute l'année 2026-2027.

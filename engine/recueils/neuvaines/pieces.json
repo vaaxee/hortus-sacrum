@@ -257,5 +257,24 @@
    "hammer-auxiliaires-ensemble.en.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "liguori:meditations-neuvaine-noel",
+  "titre": "Neuvaine de Noël (saint Alphonse de Liguori) : les neuf méditations",
+  "partie": "Méditations",
+  "categorie": "",
+  "usage": "Du 16 au 24 décembre, la méditation du jour de la neuvaine de Noël, sans ses affections et prières, qui sont dans « Neuvaine de Noël : affections et prières » (liguori:neuvaine-de-noel). Fait suite aux méditations de l'Avent du même livre. Notes de bas de page du livre gardées en fin de partie, avec leur page. Fautes de l'impression gardées (« Ma douleur m'est toujours présenté », 4e méditation ; « les patriarches les prophètes », 3e méditation).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le divin Sauveur, méditations et neuvaines tirées de saint Alphonse de Liguori, par le P. A. Tournois, C.SS.R., t. I, première partie, « Neuvaine de Noël »",
+   "edition": "Paris, Douniol (P. Téqui), 1897 ; imprimatur, Paris, 6 juillet 1897",
+   "page": "56-82 (PDF p. 87-113), sans les affections et prières",
+   "url": "https://archive.org/details/ledivinsauveurm01ligu"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditations-noel.md"
+  ],
+  "revision": 1
  }
 ]
