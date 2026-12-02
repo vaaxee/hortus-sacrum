@@ -132,6 +132,9 @@ describe('journee()', () => {
 			// décision du 26 nov. : l'oraison de Prime à la place du paragraphe d'offrande du Paroissien
 			'thesaurisons:oraison-de-prime',
 			'paroissien:priere-du-matin',
+			// décision du 2 déc. : les trois Ave de saint Alphonse après l'Ave, comme le soir (Beringer n° 444)
+			'beringer:trois-ave-immaculee-conception',
+			'paroissien:priere-du-matin',
 			'beringer:salve-regina',
 			'paroissien:priere-du-matin',
 			// l'offrande, composée à l'affichage, chacun sous son titre ; depuis le 26 nov., des textes indulgenciés ou

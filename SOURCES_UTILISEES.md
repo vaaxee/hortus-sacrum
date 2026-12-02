@@ -297,3 +297,11 @@ Numérotation : chaque texte garde la sienne (Crampon suit l'hébreu et le grec 
 ## Sites récents consultés (cités par lien seulement)
 - La Porte Latine, « Prières du matin et du soir » : https://laportelatine.org/spiritualite/prieres-et-devotions/prieres-matin-et-soir
 - Catholique de France, « Prière du matin », « Prière du soir », « L'Angélus » : https://catholiquedefrance.fr/priere-du-matin/
+
+## Petit bréviaire du Sacré-Cœur : adaptation au masculin (2 déc. 2026)
+
+À la demande de l'utilisateur, ce qui désigne la personne qui prie dans les pièces `breviaire-sc:*` (Nancy, 1883) est
+mis au masculin (« pécheresse » → « pécheur », accords). Le texte imprimé reste dans la pièce, mot pour mot, dans le
+champ `corps_source` ; `source.edition` porte « adapté au masculin à la demande de l'utilisateur (2 déc. 2026) ».
+Liste des 56 changements, de ce qui est laissé et des cas douteux : `docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md` ;
+script : `engine/recueils/breviaire_sc/masculin.py`.
