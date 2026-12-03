@@ -130,7 +130,7 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    `prog:octave-immaculee-conception`, 8-15 déc.) ; pistes pour les autres dans `A_FOURNIR.md` (audit, § 17).
    **Sept Douleurs** : décision de l'utilisateur (2 déc.) : les deux placements, 6-14 sept. et les neuf jours avant le
    vendredi de la Passion, méditations et pratiques de Hammer en traduction de travail : **faites** (audit, § 18).
-   **Reste (point 3)** : trentaine des âmes, mois de saint Joseph (Montréal, p. 89), sept vendredis du Carême et six
+   **Mois de saint Joseph fait** (2 déc., `prog:mois-saint-joseph`). **Reste (point 3)** : trentaine des âmes, sept vendredis du Carême et six
    vendredis avant le Sacré-Cœur (Précieux Sang 1890) ; pistes d'octaves dans `A_FOURNIR.md`.
    L'utilisateur a fourni le PDF. Il signale que ce livre contient « pleins pleins de neuvaines ». Il ne veut que les
    prières des neuvaines et les pratiques, **uniquement en français** ; seulement les neuvaines **nouvelles** (pas
