@@ -358,6 +358,25 @@
   "revision": 1
  },
  {
+  "id": "liguori:meditations-noel-epiphanie",
+  "titre": "Méditations pour le temps de Noël et l'octave de l'Épiphanie (saint Alphonse de Liguori)",
+  "partie": "Méditations",
+  "categorie": "",
+  "usage": "Une méditation par jour, du 25 décembre au 13 janvier, chacune suivie de ses affections et prières ; elles font suite à la neuvaine de Noël du même livre. Notes de bas de page du livre gardées en fin de partie, avec leur page. Orthographe et fautes de l'impression gardées (« Ce Dieu si grand mon souverain Seigneur », 26 déc. ; « par ces mêmes armes », 31 déc. ; guillemet non fermé, 29 déc.).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le divin Sauveur, méditations et neuvaines tirées de saint Alphonse de Liguori, par le P. A. Tournois, C.SS.R., t. I, première partie, « Noël » et « Octave de l'Épiphanie »",
+   "edition": "Paris, Douniol (P. Téqui), 1897 ; imprimatur, Paris, 6 juillet 1897",
+   "page": "83-103 (PDF p. 114-134) : du 25 au 31 décembre",
+   "url": "https://archive.org/details/ledivinsauveurm01ligu"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditations-noel-epiphanie.md"
+  ],
+  "revision": 1
+ },
+ {
   "id": "confreriejoseph:mois-saint-joseph",
   "titre": "Prières pour le mois de saint Joseph",
   "partie": "Neuvaines",

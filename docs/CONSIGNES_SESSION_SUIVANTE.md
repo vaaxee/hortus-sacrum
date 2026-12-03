@@ -82,7 +82,8 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    (Lecture › Spirituel, comptée dans « Lectures du jour », décision du 28 nov.), arrêtée le 16 déc. où la neuvaine de Noël prend la suite. Fait : les 18 méditations (p. 1-55).
    Du 16 au 24 déc., la même lecture donne les considérations de la neuvaine de Noël
    (`liguori:meditations-neuvaine-noel`, p. 56-82 ; les affections restent dans `liguori:neuvaine-de-noel`). Complet
-   jusqu'à Noël ; le livre continue jusqu'à l'octave de l'Épiphanie si l'utilisateur le veut.
+   jusqu'à Noël. Du 25 déc. au 13 janv. (demande du 2 déc., branche `claude/meditations-noel-epiphanie`) :
+   `prog:meditations-noel-epiphanie`, une méditation datée par jour (p. 83-141) ; fait : 25-31 déc.
 
 1. **Neuvaines, suite — priorité de l'utilisateur.** Demande : « chaque neuvaine, douzaine ou trentaine ou autre
    dévotion à jour compté que tu trouves dans les différents manuels ». Branche `claude/neuvaines-2` (poussée).

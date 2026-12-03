@@ -601,6 +601,32 @@ describe('méditations de l’Avent de saint Alphonse (Tournois 1897), demande d
 	});
 });
 
+describe('méditations de Noël et de l’Épiphanie de saint Alphonse (Tournois 1897), demande du 2 déc.', () => {
+	const ID = 'prog:meditations-noel-epiphanie';
+	const lecture = (date: string) => calculer(date).lectures.find((l) => l.id === ID);
+	const MOIS: Record<string, string> = { '12': 'décembre', '01': 'janvier' };
+	it('une méditation par jour à partir du 25 décembre, datée comme dans le livre, avec ses affections', () => {
+		const jours = CALENDRIER.filter((j) => lecture(j.date)).map((j) => j.date);
+		expect(jours[0]).toBe('2026-12-25');
+		for (const date of jours) {
+			const l = lecture(date)!;
+			expect([l.section, l.compte]).toEqual(['spirituel', true]);
+			const s = l.sections.filter((x) => x.genre === 'texte');
+			const jour = Number(date.slice(8));
+			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual([
+				`## ${jour}${jour === 1 ? 'er' : ''} ${MOIS[date.slice(5, 7)]}`
+			]);
+			expect(extraire(corps(s[0].texte!)!, s[0].extrait), date).toMatch(/### Affections et prières/);
+		}
+		expect(ligne(calculer('2026-12-25'), ID)).toBeUndefined();
+	});
+	it('ne commence qu’après la neuvaine de Noël, sans recouvrir la méditation de l’Avent', () => {
+		expect(lecture('2026-12-24')).toBeUndefined();
+		const ids = (date: string) => calculer(date).lectures.map((l) => l.id);
+		expect(ids('2026-12-25')).not.toContain('prog:meditations-avent');
+	});
+});
+
 describe('neuvaine à sainte Anne (Montréal 1878), du 17 au 25 juillet', () => {
 	it('chaque jour sa considération, sans les renvois, puis les prières de la fin', () => {
 		const ID = 'prog:neuvaine-sainte-anne';

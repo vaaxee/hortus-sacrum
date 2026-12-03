@@ -71,7 +71,7 @@ describe('« Lectures du jour » : un seul calcul', () => {
 			'lec:meditation',
 			'prog:meditations-avent'
 		]);
-		const janvier = journee(PROGRAMME, { jour: CALENDRIER.find((j) => j.date === '2027-01-12')!, pratiques: PLAN, corps });
-		expect(etatDesLectures(janvier, {}, corps).total).toBe(4);
+		const fevrier = journee(PROGRAMME, { jour: CALENDRIER.find((j) => j.date === '2027-02-10')!, pratiques: PLAN, corps });
+		expect(etatDesLectures(fevrier, {}, corps).total).toBe(4);
 	});
 });

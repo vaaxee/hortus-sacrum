@@ -15,6 +15,16 @@ test('méditation de l’Avent dans Lecture › Spirituel', async ({ page }) => 
 	expect(erreurs).toEqual([]);
 });
 
+test('méditation de Noël le 27 décembre', async ({ page }) => {
+	const erreurs: string[] = [];
+	page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
+	await page.goto('/lecture/spirituel?date=2026-12-27');
+	await expect(page.getByText('27 décembre. Jésus enveloppé de langes.')).toBeVisible();
+	await page.getByRole('link', { name: /Méditation de Noël et de l'Épiphanie/ }).click();
+	await expect(page.getByText('Représentons-nous Marie aux pieds de son divin Fils')).toBeVisible();
+	expect(erreurs).toEqual([]);
+});
+
 test('méditation de la neuvaine de Noël le 20 décembre', async ({ page }) => {
 	const erreurs: string[] = [];
 	page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
