@@ -8,7 +8,7 @@ s'adressaient aux religieuses de la Visitation. **Tout ce qui désigne la person
 (« pécheresse » → « pécheur », « servante » → « serviteur », accords des participes et des adjectifs).
 
 Ne sont **jamais** changés : ce qui désigne Marie, une sainte, l'âme, ou un nom féminin. Les cas douteux du premier
-passage ont été tranchés par l'utilisateur le même jour (§ 3, § 4) ; il en reste un, non posé (D3, § 4).
+passage ont été tranchés par l'utilisateur le même jour (§ 3, § 4), D3 compris (troisième décision).
 
 ## Mécanisme
 
@@ -116,7 +116,7 @@ trouvés à la relecture du texte adapté :
 | 66 | exercice-messe | 1 | soyez leur plus cordiale et plus condescendante qu'aux autres | soyez leur plus cordial et plus condescendant qu'aux autres |
 | 67 | exercice-messe | 1 | vous deviendrez une parfaite disciple du Sacré-Cœur | vous deviendrez un parfait disciple du Sacré-Cœur |
 | 68 | office-dimanche | 1 | *Ant.* Regarde, ma fille, si tu | *Ant.* Regarde, mon fils, si tu |
-| 69 | office-dimanche | 1 | *Ant.* Je t'ai choisie pour épouse, | *Ant.* Je t'ai choisi pour épouse, |
+| 69 | office-dimanche | 1 | *Ant.* Je t'ai choisie pour épouse, | *Ant.* Je t'ai choisi pour serviteur, (D3, troisième décision ; d'abord « choisi pour épouse ») |
 | 70 | office-dimanche | 1 | *Ant.* Voilà, ma bien-aimée, un précieux gage | *Ant.* Voilà, mon bien-aimé, un précieux gage |
 | 71 | office-dimanche | 1 | je te donne celui de la disciple bien-aimée de mon Cœur. | je te donne celui du disciple bien-aimé de mon Cœur. |
 | 72 | office-lundi | 1 | *Ant.* Mafille, ton désir | *Ant.* Mon fils, ton désir |
@@ -174,15 +174,15 @@ contente », « sourde, muette », « héritière », « toi seule » (lignes 68
 | D5 | office-mercredi, ℟ à chaque heure (×8) : « La plus humble et la plus méprisée sera le plus avant… » | **au masculin** (ligne 65) |
 | D6 | exercice-messe, « ∗ A l'Épître » : « plus cordiale et plus condescendante », « une parfaite disciple » | **au masculin** (lignes 66, 67) |
 
-### Reste à trancher : D3 (non posé à l'utilisateur, laissé tel quel)
+### D3 : image nuptiale dans les paroles du Christ (troisième décision, 2 déc.)
 
-L'image nuptiale dans les **paroles du Christ** n'a pas été soumise à l'utilisateur ; elle est laissée comme imprimée :
+Proposée après le second passage ; l'utilisateur choisit la **solution mixte** :
 
-| Pièce | Passage (texte actuel) | Proposition |
+| Pièce | Passage | Décision |
 |---|---|---|
-| office-dimanche (antienne) | « *Ant.* Je t'ai choisi **pour épouse**, et nous nous sommes promis fidélité. » (« choisie » est déjà au masculin, § 3) | « Je t'ai choisi **pour serviteur**, et nous nous sommes promis fidélité. » (même règle que D1-D2) |
-| office-mardi (℣) | « ℣. La croix est le lit de **mes épouses**, c'est là que je te ferai consommer les délices de mon amour. » | garder : le pluriel désigne les âmes ou les religieuses en général, non celui qui prie ; à défaut, « le lit de **mes serviteurs** » |
-| office-mercredi (antienne et ℣) | « … ces épines qui ont été enfoncées dans ma tête par **une épouse infidèle**. » ; « ℣. **Elle** me perce d'épines toutes les fois que par orgueil **elle** se préfère à moi » | garder : « une épouse infidèle » désigne une autre personne (une religieuse infidèle), non celui qui prie |
+| office-dimanche (antienne) | « *Ant.* Je t'ai choisie pour épouse, et nous nous sommes promis fidélité. » | **« pour serviteur »** : « Je t'ai choisi pour serviteur, et nous nous sommes promis fidélité. » (ligne 69 ; `revision` 3 → 4) |
+| office-mardi (℣) | « ℣. La croix est le lit de **mes épouses**, c'est là que je te ferai consommer les délices de mon amour. » | **gardé comme dans le livre** |
+| office-mercredi (antienne et ℣) | « … ces épines qui ont été enfoncées dans ma tête par **une épouse infidèle**. » ; « ℣. **Elle** me perce d'épines toutes les fois que par orgueil **elle** se préfère à moi » | **gardé comme dans le livre** |
 
 Restent aussi, sans forme féminine à corriger : « Souviens-toi que c'est un époux crucifié que tu veux épouser »
 (mardi, antienne) et « vous avez un Epoux jaloux » (Épître) : le Christ y est l'Époux de l'âme ; le masculin de celui

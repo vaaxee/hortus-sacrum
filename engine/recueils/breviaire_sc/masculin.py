@@ -9,8 +9,8 @@ la personne qui prie soit mis au masculin (« pécheresse » → « pécheur »,
 - Seconde décision (même jour, après l'audit) : les paroles du Christ à sainte Marguerite-Marie passent aussi au masculin
   (« ma fille » → « mon fils », « je t'ai choisie » → « je t'ai choisi » : « techniquement on est choisi ») ;
   « épouse » au sens mystique, dit par celui qui prie, devient « serviteur » ; les maximes du mercredi et l'« Épître »
-  de l'exercice de la messe passent au masculin. Restent, non posés à l'utilisateur : « le lit de mes épouses », « une
-  épouse infidèle », « Je t'ai choisi pour épouse » (paroles du Christ) : voir l'audit
+  de l'exercice de la messe passent au masculin. D3 (troisième décision) : « Je t'ai choisi pour épouse » devient
+  « pour serviteur » ; « le lit de mes épouses » et « une épouse infidèle » restent comme dans le livre. Voir l'audit
   docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md, qui donne la liste complète des changements.
 
 Le texte imprimé n'est pas perdu : il est gardé dans `corps_source` (posé une seule fois) ; `corps` reçoit la forme
@@ -109,7 +109,8 @@ REGLES = [
 	('exercice-messe', 'vous deviendrez une parfaite disciple du Sacré-Cœur', 'vous deviendrez un parfait disciple du Sacré-Cœur'),
 	# Paroles du Christ à sainte Marguerite-Marie : au masculin (« techniquement on est choisi »)
 	('office-dimanche', '*Ant.* Regarde, ma fille, si tu', '*Ant.* Regarde, mon fils, si tu'),
-	('office-dimanche', "*Ant.* Je t'ai choisie pour épouse,", "*Ant.* Je t'ai choisi pour épouse,"),
+	# (D3, décision du 2 déc. : « pour épouse » → « pour serviteur » ; « mes épouses », « une épouse infidèle » gardés)
+	('office-dimanche', "*Ant.* Je t'ai choisie pour épouse,", "*Ant.* Je t'ai choisi pour serviteur,"),
 	('office-dimanche', '*Ant.* Voilà, ma bien-aimée, un précieux gage', '*Ant.* Voilà, mon bien-aimé, un précieux gage'),
 	('office-dimanche', 'je te donne celui de la disciple bien-aimée de mon Cœur.', 'je te donne celui du disciple bien-aimé de mon Cœur.'),
 	('office-lundi', '*Ant.* Mafille, ton désir', '*Ant.* Mon fils, ton désir'),

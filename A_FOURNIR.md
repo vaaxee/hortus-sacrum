@@ -236,6 +236,9 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   - Litanies, prière et neuvaine de saint François (Cordon 1878) : la *Notice sur le Tiers-Ordre*, Québec, 1867
     (`cihm_29653`), les contient en français, mais le scan de microfiche n'en donne que la marge (p. 51 environ) :
     autre exemplaire à trouver.
+  - Manuel de la Confrérie de Saint-Joseph, Montréal, s. d. (`cihm_61528`), mois de saint Joseph, prière du 17e jour
+    (p. 100) : quatre fins de ligne cachées par une tache blanche du microfilm, marquées […] dans
+    `confreriejoseph:mois-saint-joseph` (2 déc.) ; autre exemplaire à trouver.
   - Manuel de la Confrérie de Saint-Joseph, Montréal, s. d. (`cihm_61528`), « Prière pour connaître sa vocation »
     (p. 28) : fins de ligne cachées par la page voisine ; autre exemplaire à trouver.
   - Formule de **renouvellement du cordon de saint Joseph** : absente aussi de *Vertu miraculeuse du cordon de
