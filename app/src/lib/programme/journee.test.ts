@@ -608,6 +608,8 @@ describe('méditations de Noël et de l’Épiphanie de saint Alphonse (Tournois
 	it('une méditation par jour à partir du 25 décembre, datée comme dans le livre, avec ses affections', () => {
 		const jours = CALENDRIER.filter((j) => lecture(j.date)).map((j) => j.date);
 		expect(jours[0]).toBe('2026-12-25');
+		expect(jours.at(-1)).toBe('2027-01-13');
+		expect(jours).toHaveLength(20);
 		for (const date of jours) {
 			const l = lecture(date)!;
 			expect([l.section, l.compte]).toEqual(['spirituel', true]);
@@ -622,6 +624,7 @@ describe('méditations de Noël et de l’Épiphanie de saint Alphonse (Tournois
 	});
 	it('ne commence qu’après la neuvaine de Noël, sans recouvrir la méditation de l’Avent', () => {
 		expect(lecture('2026-12-24')).toBeUndefined();
+		expect(lecture('2027-01-14')).toBeUndefined();
 		const ids = (date: string) => calculer(date).lectures.map((l) => l.id);
 		expect(ids('2026-12-25')).not.toContain('prog:meditations-avent');
 	});

@@ -1632,8 +1632,8 @@
       "id": "prog:meditations-noel-epiphanie",
       "titre": "Méditation de Noël et de l'Épiphanie (saint Alphonse)",
       "motif": {"fins": ["action-de-graces", "propitiation"], "objets": ["jesus-christ"], "note": "temps de Noël : une méditation de saint Alphonse sur l'Enfance de Jésus par jour, avec ses affections et prières (Tournois, 1897), du 25 décembre au 13 janvier, à la suite de la méditation de l'Avent et de la neuvaine de Noël"},
-      "revision": 1,
-      "quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31"]},
+      "revision": 3,
+      "quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01", "01-02", "01-03", "01-04", "01-05", "01-06", "01-07", "01-08", "01-09", "01-10", "01-11", "01-12", "01-13"]},
       "source": "Demande de l'utilisateur du 2 déc. : une méditation de saint Alphonse par jour du 25 décembre au 13 janvier (octave de l'Épiphanie) ; Tournois, Le divin Sauveur, t. I, Paris, 1897 (imprimatur de Paris, 6 juillet 1897), p. 83-141, méditations datées, relues sur l'image ; dans Lecture › Spirituel, comptée dans « Lectures du jour », comme la méditation de l'Avent (décision du 28 nov.)",
       "lecture": {
         "section": "spirituel",
@@ -1647,7 +1647,20 @@
           {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 28 décembre. Jésus est allaité."}, "quand": {"dates": ["12-28"]}},
           {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 29 décembre. Jésus couché sur la paille."}, "quand": {"dates": ["12-29"]}},
           {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 30 décembre. Jésus dort dans la crèche."}, "quand": {"dates": ["12-30"]}},
-          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 31 décembre. Jésus pleure."}, "quand": {"dates": ["12-31"]}}
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 31 décembre. Jésus pleure."}, "quand": {"dates": ["12-31"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 1er janvier. Le saint Nom de Jésus."}, "quand": {"dates": ["01-01"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 2 janvier. Solitude de Jésus dans l'étable de Bethléem."}, "quand": {"dates": ["01-02"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 3 janvier. Occupations de l'Enfant Jésus dans l'étable de Bethléem."}, "quand": {"dates": ["01-03"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 4 janvier. Pauvreté de Jésus Enfant."}, "quand": {"dates": ["01-04"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 5 janvier. L'adoration des bergers."}, "quand": {"dates": ["01-05"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 6 janvier. L'adoration des Mages."}, "quand": {"dates": ["01-06"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 7 janvier. La Présentation de Jésus au temple."}, "quand": {"dates": ["01-07"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 8 janvier. La fuite de Jésus en Égypte."}, "quand": {"dates": ["01-08"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 9 janvier. Le séjour de Jésus en Égypte."}, "quand": {"dates": ["01-09"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 10 janvier. Le retour de Jésus en Palestine."}, "quand": {"dates": ["01-10"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 11 janvier. Jésus demeure à Nazareth."}, "quand": {"dates": ["01-11"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 12 janvier. Jésus croissant en âge."}, "quand": {"dates": ["01-12"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 13 janvier. La perte de Jésus dans le temple."}, "quand": {"dates": ["01-13"]}}
         ]
       }
     },
