@@ -2174,6 +2174,15 @@
       }
     },
     {
+      "id": "prog:trentaine-sainte-vierge",
+      "titre": "Prière de trente jours à la sainte Vierge (mois de Marie)",
+      "motif": {"fins": ["demande"], "objets": ["sainte-vierge", "passion"], "note": "chaque jour du mois de Marie, comme le conseille le livre ; prière de trente jours pour une grâce particulière (Précieux-Sang, Saint-Hyacinthe, 1890)"},
+      "revision": 1,
+      "quand": {"mois": [5]},
+      "source": "Demande de l'utilisateur (dévotions à jours comptés ; prière « pendant trente jours » du Précieux-Sang 1890, consigne § 3) : Nouveau manuel du Très-Précieux Sang, Saint-Hyacinthe, 1890, p. 605-609, relue sur l'image ; placée au mois de Marie, comme le livre le conseille (« chacun des jours du mois de Marie »)",
+      "page": {"moment": "journee", "ordre": 76, "sections": [{"texte": "precieuxsang1890:priere-trente-jours"}]}
+    },
+    {
       "id": "prog:neuvaine-saint-francois",
       "titre": "Neuvaine à saint François d'Assise",
       "motif": {"fins": ["demande", "louange"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint François (4 octobre) : une vertu du saint par jour (Tiers-Ordre, Québec, 1867)"},

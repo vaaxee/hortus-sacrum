@@ -358,6 +358,25 @@
   "revision": 1
  },
  {
+  "id": "liguori:meditations-noel-epiphanie",
+  "titre": "Méditations pour le temps de Noël et l'octave de l'Épiphanie (saint Alphonse de Liguori)",
+  "partie": "Méditations",
+  "categorie": "",
+  "usage": "Une méditation par jour, du 25 décembre au 13 janvier, chacune suivie de ses affections et prières ; elles font suite à la neuvaine de Noël du même livre. Notes de bas de page du livre gardées en fin de partie, avec leur page. Orthographe et fautes de l'impression gardées (« Ce Dieu si grand mon souverain Seigneur », 26 déc. ; « par ces mêmes armes », 31 déc. ; guillemet non fermé, 29 déc.).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le divin Sauveur, méditations et neuvaines tirées de saint Alphonse de Liguori, par le P. A. Tournois, C.SS.R., t. I, première partie, « Noël » et « Octave de l'Épiphanie »",
+   "edition": "Paris, Douniol (P. Téqui), 1897 ; imprimatur, Paris, 6 juillet 1897",
+   "page": "83-141 (PDF p. 114-172) : du 25 décembre au 13 janvier",
+   "url": "https://archive.org/details/ledivinsauveurm01ligu"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditations-noel-epiphanie.md"
+  ],
+  "revision": 3
+ },
+ {
   "id": "confreriejoseph:mois-saint-joseph",
   "titre": "Prières pour le mois de saint Joseph",
   "partie": "Neuvaines",
@@ -377,22 +396,22 @@
   "revision": 1
  },
  {
-  "id": "liguori:meditations-noel-epiphanie",
-  "titre": "Méditations pour le temps de Noël et l'octave de l'Épiphanie (saint Alphonse de Liguori)",
-  "partie": "Méditations",
-  "categorie": "",
-  "usage": "Une méditation par jour, du 25 décembre au 13 janvier, chacune suivie de ses affections et prières ; elles font suite à la neuvaine de Noël du même livre. Notes de bas de page du livre gardées en fin de partie, avec leur page. Orthographe et fautes de l'impression gardées (« Ce Dieu si grand mon souverain Seigneur », 26 déc. ; « par ces mêmes armes », 31 déc. ; guillemet non fermé, 29 déc.).",
+  "id": "precieuxsang1890:priere-trente-jours",
+  "titre": "Prière à réciter pendant trente jours, pour obtenir quelque grâce particulière",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Trente jours de suite, pour obtenir une grâce ; « pourrait être récitée avec grand profit chacun des jours du mois de Marie ». Au milieu, on spécifie la grâce demandée.",
   "indulgence": "",
   "source": {
-   "ouvrage": "Le divin Sauveur, méditations et neuvaines tirées de saint Alphonse de Liguori, par le P. A. Tournois, C.SS.R., t. I, première partie, « Noël » et « Octave de l'Épiphanie »",
-   "edition": "Paris, Douniol (P. Téqui), 1897 ; imprimatur, Paris, 6 juillet 1897",
-   "page": "83-141 (PDF p. 114-172) : du 25 décembre au 13 janvier",
-   "url": "https://archive.org/details/ledivinsauveurm01ligu"
+   "ouvrage": "Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus",
+   "edition": "Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889",
+   "page": "605-609 (archive.org, vues n633-n637)",
+   "url": "https://archive.org/details/cihm_92923"
   },
   "latin": "",
   "fichiers": [
-   "meditations-noel-epiphanie.md"
+   "precieuxsang1890-trente-jours.md"
   ],
-  "revision": 3
+  "revision": 1
  }
 ]

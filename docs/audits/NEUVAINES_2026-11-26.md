@@ -386,6 +386,34 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
    autre exemplaire à trouver (`A_FOURNIR.md`). Recouvrements gardés : tout le mois de mars (saint François-Xavier,
    saint Joseph de Montréal, triduum, Annonciation, sept Douleurs du Carême, Douleurs et Allégresses du mercredi).
 
+20. **Trentaines et vendredis** (3 déc., branche `claude/neuvaines-7`).
+   - **Prière de trente jours** (`precieuxsang1890:priere-trente-jours`, nouvelle) : *Nouveau manuel du Très-Précieux
+     Sang*, Saint-Hyacinthe, 1890 (approbation Moreau, 18 déc. 1889), p. 605-609, vues n633-n637 de `cihm_92923`,
+     **lisibles** (la note « fin de microfiche abîmée » du lot A ne vaut pas pour ces pages). « Pourrait être récitée avec
+     grand profit chacun des jours du mois de Marie » : `prog:trentaine-sainte-vierge`, chaque jour de mai. Aucun autre
+     exemplaire de ce manuel sur archive.org (titres « Précieux Sang », « Livre des élus »).
+   - **Sept vendredis du Carême, six vendredis avant le Sacré-Cœur** : le même manuel (tableau des fêtes mobiles,
+     p. 10-11, vues n12-n13) ne donne que le calendrier des indulgences : 1er vendredi, sainte Couronne d'épines ;
+     2e, sainte Lance et saints Clous ; 3e, saint Suaire ; 4e, cinq Plaies ; 5e, fête du Précieux Sang ; 6e, Notre-Dame de
+     Pitié ; plénière chaque vendredi (Pie IX, 4 juin 1850) ; le texte renvoie au « Vendredi de la troisième partie »,
+     une manière d'entendre la messe en union avec la Passion. Les six vendredis avant le Sacré-Cœur : plénière chaque
+     vendredi, sans prière propre. Pas de prière propre à transcrire ; non intégrés (à proposer à l'utilisateur : la messe
+     du vendredi comme lecture de ces vendredis ?).
+   - **Trentaine pour les âmes** : le *Recueil d'exercices pieux en faveur des âmes du purgatoire* de J. Palatin, p.s.s.,
+     Montréal, 1877 (`cihm_04756`, imprimatur d'Édouard-Charles [Fabre], 29 sept. 1877, vu dans le texte) a des
+     « Exercices pour le mois des morts », trente lectures (p. 77-262), sans date dans le livre autre que « le mois des
+     morts ». Novembre a déjà son mois de méditations (Berlioux 1888, `mois-purgatoire.json`) : non transcrit, à
+     proposer (environ 185 pages de microfiche).
+
+21. **Octaves de Duquesne** (3 déc.) : *Les grandeurs de Marie, ou méditations pour chaque octave des fêtes de la
+   sainte Vierge*, par l'abbé Duquesne (mort en 1791), Paris, Méquignon-Junior, 1833, 2 vol. (archive.org
+   `lesgrandeursdem00duqugoog` t. I, `lesgrandeursdem01duqugoog` et `lesgrandeursdem02duqugoog` t. II) : huit méditations
+   pour l'octave de l'Immaculée Conception, de la Nativité, de la Présentation, de l'Annonciation (t. I), de la
+   Visitation, de la Purification, de l'Assomption, et sur la dévotion à la sainte Vierge (t. II). **Aucune approbation
+   imprimée** dans les trois exemplaires (pages de titre, offrande à la Vierge, note de l'éditeur ; texte entier cherché :
+   « approbation », « approuvé », « imprimatur », « censeur »). Condition posée (« si l'approbation est vue ») non remplie :
+   **non transcrit**, noté dans `A_FOURNIR.md` (à soumettre à l'utilisateur).
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 

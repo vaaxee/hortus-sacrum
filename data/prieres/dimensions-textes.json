@@ -1303,6 +1303,14 @@
       "forme": ["neuvaine", "oraison", "hymne"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "precieuxsang1890:priere-trente-jours": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge", "passion"],
+      "grace": ["graces-temporelles", "vertus", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
     "confreriejoseph:mois-saint-joseph": {
       "fin": ["louange", "demande"],
       "objet": ["saint-joseph"],

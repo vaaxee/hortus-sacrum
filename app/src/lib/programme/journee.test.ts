@@ -978,3 +978,13 @@ describe('mois de saint Joseph (Confrérie de Montréal), chaque jour de mars', 
 		}
 	});
 });
+
+describe('prière de trente jours à la sainte Vierge (Précieux-Sang 1890), au mois de Marie', () => {
+	it('chaque jour de mai, la prière entière', () => {
+		const ID = 'prog:trentaine-sainte-vierge';
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toHaveLength(31);
+		expect(jours.every((d) => d.slice(5, 7) === '05')).toBe(true);
+		expect(textesDe(calculer('2027-05-12'), ID)).toEqual(['precieuxsang1890:priere-trente-jours']);
+	});
+});
