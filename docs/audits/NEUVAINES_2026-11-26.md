@@ -405,6 +405,15 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
      morts ». Novembre a déjà son mois de méditations (Berlioux 1888, `mois-purgatoire.json`) : non transcrit, à
      proposer (environ 185 pages de microfiche).
 
+21. **Octaves de Duquesne** (3 déc.) : *Les grandeurs de Marie, ou méditations pour chaque octave des fêtes de la
+   sainte Vierge*, par l'abbé Duquesne (mort en 1791), Paris, Méquignon-Junior, 1833, 2 vol. (archive.org
+   `lesgrandeursdem00duqugoog` t. I, `lesgrandeursdem01duqugoog` et `lesgrandeursdem02duqugoog` t. II) : huit méditations
+   pour l'octave de l'Immaculée Conception, de la Nativité, de la Présentation, de l'Annonciation (t. I), de la
+   Visitation, de la Purification, de l'Assomption, et sur la dévotion à la sainte Vierge (t. II). **Aucune approbation
+   imprimée** dans les trois exemplaires (pages de titre, offrande à la Vierge, note de l'éditeur ; texte entier cherché :
+   « approbation », « approuvé », « imprimatur », « censeur »). Condition posée (« si l'approbation est vue ») non remplie :
+   **non transcrit**, noté dans `A_FOURNIR.md` (à soumettre à l'utilisateur).
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 

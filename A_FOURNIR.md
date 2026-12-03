@@ -276,8 +276,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   de l'Assomption, du Saint-Sacrement (Beringer n° 652 ne donne qu'une concession, prières au choix). Pistes : *Livre
   d'or des âmes du purgatoire* ; un manuel de l'Adoration perpétuelle pour l'octave du Saint-Sacrement ; Duquesne,
   *Les grandeurs de Marie, méditations pour chaque octave des fêtes de la sainte Vierge*, Paris, 1833
-  (`lesgrandeursdem02duqugoog`, t. II ; t. I et approbation à voir) ; *Recueil d'exercices pieux en faveur des âmes du
-  purgatoire*, 1877 (`cihm_04756`).
+  (`lesgrandeursdem02duqugoog`, t. II ; t. I `lesgrandeursdem00duqugoog`) : **aucune approbation imprimée** dans les
+  trois exemplaires (3 déc.), non transcrit, à soumettre à l'utilisateur ; *Recueil d'exercices pieux en faveur des âmes
+  du purgatoire*, Palatin, Montréal, 1877 (`cihm_04756`, imprimatur Fabre) : trente lectures du mois des morts,
+  à proposer (novembre a déjà Berlioux).
+- **Sept vendredis du Carême et six vendredis avant le Sacré-Cœur** (Précieux-Sang 1890, p. 10-11) : indulgences seulement,
+  sans prière propre (renvoi à la messe du vendredi) ; aucun autre exemplaire du manuel sur archive.org (3 déc.).
 
 ## Traductions approuvées à trouver (20 novembre 2026)
 
