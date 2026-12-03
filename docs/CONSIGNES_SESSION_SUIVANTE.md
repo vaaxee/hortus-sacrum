@@ -83,7 +83,7 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    Du 16 au 24 déc., la même lecture donne les considérations de la neuvaine de Noël
    (`liguori:meditations-neuvaine-noel`, p. 56-82 ; les affections restent dans `liguori:neuvaine-de-noel`). Complet
    jusqu'à Noël. Du 25 déc. au 13 janv. (demande du 2 déc., branche `claude/meditations-noel-epiphanie`) :
-   `prog:meditations-noel-epiphanie`, une méditation datée par jour (p. 83-141) ; fait : 25-31 déc.
+   `prog:meditations-noel-epiphanie`, une méditation datée par jour (p. 83-141) ; fait : 25 déc.-7 janv.
 
 1. **Neuvaines, suite — priorité de l'utilisateur.** Demande : « chaque neuvaine, douzaine ou trentaine ou autre
    dévotion à jour compté que tu trouves dans les différents manuels ». Branche `claude/neuvaines-2` (poussée).

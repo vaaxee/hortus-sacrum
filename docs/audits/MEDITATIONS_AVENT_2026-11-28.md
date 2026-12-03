@@ -98,11 +98,13 @@ Branche `claude/meditations-noel-epiphanie`. Le livre donne une méditation dat�
 pages (non de la table : « Jésus couché sur la paille », 29 déc.) ; entrée de lecture `prog:meditations-noel-epiphanie`
 (Lecture › Spirituel, ordre 46, comptée, `quand.dates`), à la suite de `prog:meditations-avent`, sans recouvrement.
 Fautes de l'impression gardées : « Ce Dieu si grand mon souverain Seigneur » (26 déc.), guillemet non fermé après
-« assis !... » (29 déc.), « par ces mêmes armes » (31 déc., pour « larmes »).
+« assis !... » (29 déc.), « par ces mêmes armes » (31 déc., pour « larmes »), « satisfations » (4 janv.), virgule finale « baiser les pieds du
+divin Enfant, » (5 janv.) et « offrons-lui notre cœur, » (6 janv.), « il viennent » (6 janv.).
 
 | Unité | Jours | Pages | État |
 |---|---|---|---|
 | 4 | 25-31 décembre | 83-103 | relue sur l'image (2 déc.) |
+| 5 | 1er-7 janvier | 103-124 | relue sur l'image (3 déc.) |
 
 ## 6. Tests
 
