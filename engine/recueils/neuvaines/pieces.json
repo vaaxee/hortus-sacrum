@@ -394,5 +394,24 @@
    "mois-saint-joseph-montreal.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "precieuxsang1890:priere-trente-jours",
+  "titre": "Prière à réciter pendant trente jours, pour obtenir quelque grâce particulière",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Trente jours de suite, pour obtenir une grâce ; « pourrait être récitée avec grand profit chacun des jours du mois de Marie ». Au milieu, on spécifie la grâce demandée.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus",
+   "edition": "Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889",
+   "page": "605-609 (archive.org, vues n633-n637)",
+   "url": "https://archive.org/details/cihm_92923"
+  },
+  "latin": "",
+  "fichiers": [
+   "precieuxsang1890-trente-jours.md"
+  ],
+  "revision": 1
  }
 ]

@@ -107,8 +107,9 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
      - sainte Anne (`cihm_38318`) : **faite** (27 nov., `claude/neuvaines-5`, 17-25 juillet) ; Fête-Dieu
        (`cihm_77294`) : **faite** (27 nov., neuf jours finissant la veille, 18-26 mai 2027) ; Ange gardien
        (`cihm_34852`) écarté (ni approbation ni neuvaine) ;
-     - Précieux Sang 1890 : les sept vendredis du Carême, les six vendredis avant le Sacré-Cœur et la prière
-       « pendant trente jours » (p. 606, microfiche abîmée : chercher un autre exemplaire) ;
+     - Précieux Sang 1890 : la prière « pendant trente jours » **faite** (3 déc., p. 605-609 lisibles,
+       `prog:trentaine-sainte-vierge`, mois de mai) ; les sept vendredis du Carême et les six vendredis avant le
+       Sacré-Cœur n'ont que des indulgences, sans prière propre (audit, § 20 : à proposer) ;
      - l'union de prières de Picard 1873 : premier samedi, huit jours pour un associé défunt.
    - À chercher (Beringer ne donne que la concession) :
      - sainte Anne, saint Raphaël, l'Ange gardien, la Fête-Dieu, les âmes du purgatoire : recherche du 27 nov.
@@ -130,8 +131,8 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    `prog:octave-immaculee-conception`, 8-15 déc.) ; pistes pour les autres dans `A_FOURNIR.md` (audit, § 17).
    **Sept Douleurs** : décision de l'utilisateur (2 déc.) : les deux placements, 6-14 sept. et les neuf jours avant le
    vendredi de la Passion, méditations et pratiques de Hammer en traduction de travail : **faites** (audit, § 18).
-   **Mois de saint Joseph fait** (2 déc., `prog:mois-saint-joseph`). **Reste (point 3)** : trentaine des âmes, sept vendredis du Carême et six
-   vendredis avant le Sacré-Cœur (Précieux Sang 1890) ; pistes d'octaves dans `A_FOURNIR.md`.
+   **Mois de saint Joseph fait** (2 déc., `prog:mois-saint-joseph`). **Reste (point 3)** : trentaine des âmes (Palatin 1877, mois des morts, à proposer), octaves de Duquesne 1833
+   (audit, § 20 et suivants) ; pistes d'octaves dans `A_FOURNIR.md`.
    L'utilisateur a fourni le PDF. Il signale que ce livre contient « pleins pleins de neuvaines ». Il ne veut que les
    prières des neuvaines et les pratiques, **uniquement en français** ; seulement les neuvaines **nouvelles** (pas
    celles que l'app a déjà) et **approuvées**.
