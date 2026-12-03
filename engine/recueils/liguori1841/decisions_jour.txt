@@ -1,0 +1,30 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), « Prières pour toute la journée »,
+# p. 11-27 (PDF bibliotheque-catholique.com, vues 26-42). Lecture A : couche texte Google ; lecture B : Tesseract
+# 5 (fra, --psm 6, 300 dpi). Chaque écart tranché sur l'image (vendor/sources/recueils-saints/bc-liguori-livre-prieres/img).
+# forme A | forme B | retenue | raison
+p. 11 | Seidans … toujours gneur | dans … toujours: Seigneur | dans les contrariétés, disant toujours : Seigneur | image : « Sei- / gneur » coupé en fin de ligne
+p. 11 | gardezmoi | gardez-moi | gardez-moi | trait d'union visible en fin de ligne
+p. 11 | Maric | Marie | Marie | image : « Marie. »
+p. 11 | 8 (après « nuit. ») | — | supprimé | marque parasite
+p. 12 | the / 45 | — | supprimés | taches du scan
+p. 14 | de➡› manderons / l'accor-" derez | demanderons / l'accorderez | demanderons / l'accorderez | coupures de ligne
+p. 14 | fìt | fit | fît | image (zoom) : accent circonflexe
+p. 14 (titre) | Maric | — | Marie | lettre écrasée, italique
+p. 15 | 霸 | — | supprimé | parasite
+p. 15 | poùvez | potvez | pouvez | image
+p. 15 | avons | ayons | ayons | image
+p. 15 | bienaimée | — | bien-aimée | trait d'union en fin de ligne
+p. 16 | qu'àceux | — | qu'à ceux | espace
+p. 16 | JésusChrist | Jésus Christ | Jésus-Christ | trait d'union en fin de ligne
+p. 16 | tour mon cœur | tout | tout | image
+p. 17 | Seigneur!.Je | Seigneur:.Je | Seigneur¹. Je | appel de note, italique ; note « Misericordias Domini in æternum cantabo. » rendue en fin de pièce
+p. 17 | n'adresserai | m'adresserai | m'adresserai | image
+p. 17 | pás | pas | pas | image
+p. 18 | luidemandez | lui: demandez | lui demandez | espace
+p. 18-21 | Protestation pour bien mourir | — | non reprise | déjà dans l'app (lefebvre1870:protestation-pour-bien-mourir, autre traduction)
+p. 21 | souffrîtes | souffrites | souffrîtes | image peu nette (accent sur l'i de la ligature) ; forme de la lecture A gardée
+p. 21 | morț / surle | mort / sur-la | mort / sur le | image
+p. 22 | # | — | supprimé | parasite
+p. 24 | qué | — | que | image
+p. 25 | examen (romain) | — | romain | image : petit romain, pas d'italique
+p. 27 | papė | pape | pape | image
