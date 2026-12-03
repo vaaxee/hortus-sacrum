@@ -534,8 +534,8 @@
         ],
         "note": "après chaque dizaine, le fruit et la prière du mystère (Rosaire-Vivant, Montréal 1841)"
       },
-      "revision": 1,
-      "source": "Décision de l'utilisateur du 26 nov. : après chaque dizaine du chapelet (audit ARCHICONFRERIES_LOT_B)",
+      "revision": 2,
+      "source": "Décision de l'utilisateur du 26 nov. : après chaque dizaine du chapelet (audit ARCHICONFRERIES_LOT_B) ; correction du 3 déc. (signalement : « les mystères sont en double ») : l’extrait commence au « Fruit du Mystère », sans le titre ni l’intitulé du mystère du manuel, le mystère étant déjà annoncé par Montfort avant la dizaine",
       "insertions": [
         {
           "hote": "prog:chapelet",
@@ -545,7 +545,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Premier mystère joyeux"
+                "section": "## Premier mystère joyeux",
+                "de": "*Fruit du Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -557,7 +558,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Second mystère joyeux"
+                "section": "## Second mystère joyeux",
+                "de": "*Fruit du Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -570,7 +572,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Troisième mystère joyeux"
+                "section": "## Troisième mystère joyeux",
+                "de": "*Fruit du mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -583,7 +586,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Quatrième mystère joyeux"
+                "section": "## Quatrième mystère joyeux",
+                "de": "*Fruit du mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -596,7 +600,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Cinquième mystère joyeux"
+                "section": "## Cinquième mystère joyeux",
+                "de": "*Fruit du Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -609,7 +614,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Premier mystère douloureux"
+                "section": "## Premier mystère douloureux",
+                "de": "*Fruit du Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -621,7 +627,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Deuxième mystère douloureux"
+                "section": "## Deuxième mystère douloureux",
+                "de": "*Fruit du Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -634,7 +641,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Troisième mystère douloureux"
+                "section": "## Troisième mystère douloureux",
+                "de": "*Fruit du mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -647,7 +655,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Quatrième mystère douloureux"
+                "section": "## Quatrième mystère douloureux",
+                "de": "*Fruit du mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -660,7 +669,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Cinquième mystère douloureux"
+                "section": "## Cinquième mystère douloureux",
+                "de": "*Fruit du Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -673,7 +683,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Premier mystère glorieux"
+                "section": "## Premier mystère glorieux",
+                "de": "*Fruit du mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -686,7 +697,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Deuxième mystère glorieux"
+                "section": "## Deuxième mystère glorieux",
+                "de": "*Fruit du mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -700,7 +712,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Troisième mystère glorieux"
+                "section": "## Troisième mystère glorieux",
+                "de": "*Fruit de Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -714,7 +727,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Quatrième mystère glorieux"
+                "section": "## Quatrième mystère glorieux",
+                "de": "*Fruit du Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
@@ -728,7 +742,8 @@
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
               "extrait": {
-                "section": "## Cinquième mystère glorieux"
+                "section": "## Cinquième mystère glorieux",
+                "de": "*Fruit du Mystère :*"
               },
               "quand": {
                 "jours_semaine": [
