@@ -18,6 +18,19 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
 | 7 | Propre de France | **Abandonné.** On reste sur le calendrier romain universel. L'utilisateur ajoutera lui-même ses fêtes dans l'app. | — |
 
 ## Restent ouverts
+- **Recueils de prières tirées des saints (3 déc.)** — audit `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md`.
+  **Scan intégral à fournir** : P. Saint-Omer, *Les plus belles prières de saint Alphonse de Liguori*, Tournai,
+  Casterman, 1878 ou réimpression (imprimatur vu sur les extraits Saint-Rémi ; seule la traduction anglaise de 1888 est
+  sur archive.org, `stalphonsuspraye00ligu`). **Cherché sans scan trouvé** (archive.org, bibliotheque-catholique.com,
+  recherche web ; Google Books et HathiTrust ont refusé l'outil, Gallica non essayé) : Granger, *Archives de la dévotion
+  au Sacré-Cœur et au Saint-Cœur de Marie* (Ligugé, 1892-1893) ; Kaulen, *Die ewige Anbetung* (1897) ; Leitner,
+  *Himmlisches Vergißmeinnicht* (Manz, 1870 ; un exemplaire anonyme de 1858 existe, `11113261bsb`) ; S. Anselme,
+  *Méditations et prières*, trad. Castel (Pax, 1923) ; Catherine de Sienne, *Oraisons* en traduction de 1919 ;
+  Horstius, *Le Paradis de l'âme chrétienne* (Paris, Nyon, 1802) ; Louis de Blois, *Œuvres spirituelles* (Wisques,
+  Oudin, 1911-1913) ; Suso, *Œuvres mystiques* (trad. Cartier) ; Tauler, *Exercices sur la vie et la Passion* ;
+  Canisius, *Manuale catholicorum*. Le français des *Piae preces* de S. Thomas sur Documenta Catholica Omnia
+  (docteurangelique.free.fr) n'a ni traducteur ni édition : non retenu ; la traduction Sertillanges (1921,
+  `priresdesaintt00thom`) le remplace.
 - **Prières obligatoires sans titre (26 nov.)** — audit `docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md`. Restent sans
   indulgence, prescription ni promesse, faute de remplaçant ancien trouvé : les parties propres du Paroissien (matin :
   adoration, remerciement, résolution, demande ; soir : adoration, actions de grâces, lumières, contrition, ferme propos,
