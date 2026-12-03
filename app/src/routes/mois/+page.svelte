@@ -4,7 +4,7 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendre } from '#lib/markup.ts';
-	import { chargerRecueil, NOM_COURT, RECUEIL_DU_MOIS, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
+	import { chargerRecueil, NOM_COURT, recueilDuMois as livreDuMois, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 
 	/** Dévotion du mois : son nom, son indulgence (Ench. 1952), et la page du jour du recueil du mois s'il y en a un. */
 	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
@@ -13,7 +13,7 @@
 	const dev = $derived(MOIS_DEVOTION[mois]);
 	let recueil = $state<Recueil | null>(null);
 	$effect(() => {
-		const id = RECUEIL_DU_MOIS[mois];
+		const id = livreDuMois(date);
 		recueil = null;
 		if (id) chargerRecueil(id).then((r) => (recueil = r));
 	});
@@ -22,7 +22,9 @@
 	const pratique = $derived.by(() => {
 		if (!entree) return '';
 		const ps = entree.corps.split('\n\n');
-		const i = ps.findIndex((p) => /^\W*(PRIÈRE|PRIERE|CONSEILS PRATIQUES|PRATIQUE|RÉSOLUTION)\b/.test(p));
+		const i = ps.findIndex(
+			(p) => /^\W*(PRIÈRE|PRIERE|CONSEILS PRATIQUES|PRATIQUE|RÉSOLUTION)\b/.test(p) || /^### (Pratique|Prière)$/.test(p)
+		);
 		return i >= 0 ? ps.slice(i).join('\n\n') : '';
 	});
 </script>

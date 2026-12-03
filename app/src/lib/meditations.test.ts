@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { choisir, clesDuJour, entreesDuJour, rangParcours, type Recueil } from './meditations.ts';
+import { choisir, clesDuJour, entreesDuJour, rangParcours, recueilDuMois, type Recueil } from './meditations.ts';
 
 const r: Recueil = {
 	id: 'x',
@@ -64,13 +64,25 @@ describe('Palatin 1877, exercices pour le mois des morts (relus sur l’image)',
 	it('un jour par entrée, J:1… dans l’ordre, chacun avec considérations, prière et exemple', async () => {
 		const { readFileSync } = await import('node:fs');
 		const p = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-purgatoire-palatin.json', import.meta.url), 'utf-8')) as Recueil;
-		expect(p.entrees.length).toBeGreaterThanOrEqual(10);
+		expect(p.entrees.length).toBe(30);
 		p.entrees.forEach((e, k) => {
 			expect(e.cle).toBe(`J:${k + 1}`);
-			expect(e.corps, e.cle ?? '').toMatch(/### Considérations/);
-			expect(e.corps, e.cle ?? '').toMatch(/### Prière/);
+			if (e.cle !== 'J:30') expect(e.corps, e.cle ?? '').toMatch(/### Considérations/);
+			expect(e.corps, e.cle ?? '').toMatch(/### (Prière|Pratique)/);
 			expect(e.corps, e.cle ?? '').toMatch(/### Exemple/);
 			expect(e.corps, e.cle ?? '').not.toMatch(/⟦|MOIS DES MORTS/);
 		});
+	});
+});
+
+describe('novembre : Berlioux et Palatin alternent d’une année civile à l’autre (décision du 3 déc. 2026)', () => {
+	it('années paires Berlioux, impaires Palatin, tout le mois ; les autres mois inchangés', () => {
+		for (const j of ['01', '15', '27', '30']) {
+			expect(recueilDuMois(`2026-11-${j}`)).toBe('mois-purgatoire');
+			expect(recueilDuMois(`2027-11-${j}`)).toBe('mois-purgatoire-palatin');
+			expect(recueilDuMois(`2028-11-${j}`)).toBe('mois-purgatoire');
+		}
+		expect(recueilDuMois('2027-05-03')).toBe('mois-marie');
+		expect(recueilDuMois('2027-12-03')).toBeUndefined();
 	});
 });

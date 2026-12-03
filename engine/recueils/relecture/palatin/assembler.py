@@ -90,7 +90,7 @@ for p, vue in zip(paras, vues):
     if cur['sujet'] is None and p not in SECTIONS:
         if p.endswith(' Considérations.'):
             cur['sujet'] = p[:-len(' Considérations.')]; cur['corps'].append('### Considérations'); continue
-        p = re.sub(r'\s+IT\.$', ' II.', p)
+        p = re.sub(r'\s+(IT|If)\.$', ' II.', p)
         m2 = re.fullmatch(r'(.*?)\s+([IV]+\.)', p)
         cur['sujet'] = m2.group(1) if m2 else p
         if m2: cur['corps'].append('#### ' + m2.group(2))
@@ -100,6 +100,7 @@ for p, vue in zip(paras, vues):
     m3 = re.match(r'(Considérations|Pratique|Prière|Exemple|Résolution)\.\s+(.+)', p)
     if m3:
         cur['corps'] += ['### ' + m3.group(1), m3.group(2)]; continue
+    if re.fullmatch(r'(If|IT)\.', p): p = 'II.'
     if re.fullmatch(r'[IV]+\.', p):
         cur['corps'].append('#### ' + p); continue
     cur['corps'].append(p)

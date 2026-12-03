@@ -90,6 +90,18 @@ export const RECUEIL_DU_MOIS: Record<number, string> = {
 	11: 'mois-purgatoire'
 };
 
+/**
+ * Recueil du mois pour une date (« AAAA-MM-JJ »). En novembre, deux livres alternent d'une année civile à l'autre
+ * (décision de l'utilisateur du 3 déc. 2026) : Berlioux les années paires, Palatin (1877) les années impaires. On compte
+ * en année civile, non liturgique : l'Avent peut commencer avant la fin de novembre, et le mois ne doit pas changer de
+ * livre en cours de route. Déterministe : même date, même livre.
+ */
+export function recueilDuMois(date: string): string | undefined {
+	const mois = Number(date.slice(5, 7));
+	if (mois === 11) return Number(date.slice(0, 4)) % 2 === 0 ? 'mois-purgatoire' : 'mois-purgatoire-palatin';
+	return RECUEIL_DU_MOIS[mois];
+}
+
 /** Nom court d'un recueil, pour les boutons de choix. */
 export const NOM_COURT: Record<string, string> = {
 	'index/hamon': 'Hamon',

@@ -425,6 +425,15 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
    `construire.py` → `data/recueils/mois-purgatoire-palatin.json`. Lecture OCR : « à mon Dieu » pour « ô mon Dieu »
    (vocatif) corrigé là où l'image l'a montré. Coquilles de l'édition gardées (« peires », « sièles », « commetire »,
    « dechirants », « condammée », « lss », « lumiere », « l'Évèque », « créminels »).
+   - **Lot 3 (jours 21-30, p. 203-264) fait** (3 déc.) ; vues 212 et 213 (encre pâle) recopiées à la main (`over/`).
+     Le 30e jour n'a pas d'en-tête « Considérations » dans le livre (vu sur l'image) ; le 29e donne, au lieu de la prière,
+     la formule du vœu héroïque (« Formule pour la délivrance des âmes du purgatoire »). Coquille gardée : « au non de
+     toutes les autres » (21e jour).
+   - **Alternance avec Berlioux, branchée** : `recueilDuMois(date)` (`app/src/lib/meditations.ts`) donne en novembre
+     Berlioux les années civiles paires, Palatin les impaires (2027 : Palatin), pour tout le mois (année civile et non
+     liturgique, l'Avent pouvant commencer avant le 30 novembre) ; utilisé par la méditation du jour (Lecture ›
+     Spirituel › Méditation) et la page du mois. Test : `meditations.test.ts`. Un recueil personnel affecté à novembre
+     reste prioritaire, comme avant.
    - **Lot 2 (jours 11-20, p. 137-202) fait** (3 déc.) ; les jours 1-10 reconstruits avec les mêmes règles (titres
      courants « 144 - MOIS DES MORTS », guillemets répétés en tête de ligne dans les citations).
    - **Lot 1 (jours 1-10, p. 77-136) fait.** Dans la bibliothèque (Méditations › bibliothèque) ; l'alternance avec
