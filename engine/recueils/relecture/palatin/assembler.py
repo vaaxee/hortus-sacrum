@@ -19,7 +19,7 @@ ORD = ['PREMIER', 'DEUXIÈME', 'TROISIÈME', 'QUATRIÈME', 'CINQUIÈME', 'SIXIÈ
        'ONZIÈME', 'DOUZIÈME', 'TREIZIÈME', 'QUATORZIÈME', 'QUINZIÈME', 'SEIZIÈME', 'DIX-SEPTIÈME', 'DIX-HUITIÈME',
        'DIX-NEUVIÈME', 'VINGTIÈME', 'VINGT-UNIÈME', 'VINGT-DEUXIÈME', 'VINGT-TROISIÈME', 'VINGT-QUATRIÈME',
        'VINGT-CINQUIÈME', 'VINGT-SIXIÈME', 'VINGT-SEPTIÈME', 'VINGT-HUITIÈME', 'VINGT-NEUVIÈME', 'TRENTIÈME']
-TETE = re.compile(r'^\W*(\d+|[IO]\d+|\w{1,4})?\s*(MOIS DES MORTS|[A-ZÉÈ-]+ JOUR)\s*([\dIO]+|[A-Z]{1,4}|\W)?\s*\W*$')
+TETE = re.compile(r'^\W*(\d+|[IO]\d+|\w{1,4})?[\s\W]*(MOIS DES MORTS|[A-ZÉÈ-]+ JOUR)\s*([\dIO]+|[A-Z]{1,4}|\W)?\s*\W*$')
 SECTIONS = {'Considérations.': 'Considérations', 'Pratique.': 'Pratique', 'Prière.': 'Prière', 'Exemple.': 'Exemple',
             'Résolution.': 'Résolution'}
 
@@ -41,7 +41,7 @@ for v in range(V0, V1 + 1):
         t = re.sub(r'⟦(\d+)⟧', resolu, l).strip()
         t = re.sub(r'^[|{}\[\]!]\s*', '', t).strip()
         t = re.sub(r'\s*[|{}]$', '', t).strip()
-        if k < 2 and TETE.match(t): continue
+        if k < 2 and TETE.match(t) and not re.fullmatch(r'[A-ZÉÈ-]+ JOUR\.', t): continue
         if not t or not re.search(r'\w', t): continue
         if re.fullmatch(r'[\W\d_]+', t): continue
         alineas.append([t, deb, v])
@@ -62,9 +62,11 @@ def recoller(prev, t):
 paras = []
 vues = []
 for t, deb, v in alineas:
-    if re.fullmatch(r'[IV]+\.', t):
+    if re.fullmatch(r'[IV]+\.', t) or re.fullmatch(r'[A-ZÉÈ-]+( JOUR\.?)?', t):
         deb = True
-    if not deb and t.startswith('“') and paras:
+    if t in ('JOUR.', 'JOUR') and paras and (paras[-1] in ORD or paras[-1] == 'VING-UNIÈME'):
+        paras[-1] += ' JOUR'; continue
+    if not deb and t[:1] in '“«' and paras:  # guillemets répétés en tête de ligne dans une citation
         t = t[1:].lstrip()
     coupe = paras and re.search(r'[\wÀ-ÿœæ]-$', paras[-1])
     if paras and (not deb or (coupe and t[:1].islower())):
@@ -78,11 +80,17 @@ paras = [re.sub(r'‘“|“‘', '“', x) for x in paras]
 jours, cur = [], None
 for p, vue in zip(paras, vues):
     m = re.fullmatch(r'([A-ZÉÈ-]+) JOUR\.?', p.strip())
+    if m and m.group(1) == 'VING-UNIÈME': m = re.fullmatch(r'(VINGT-UNIÈME) JOUR', 'VINGT-UNIÈME JOUR')
     if m and m.group(1) in ORD:
+        if cur and cur['rang'] == ORD.index(m.group(1)) + 1 and not cur['corps'] and cur['sujet'] is None:
+            continue
         cur = {'rang': ORD.index(m.group(1)) + 1, 'titre': m.group(1).capitalize() + ' jour', 'corps': [], 'sujet': None, 'vue': vue}
         jours.append(cur); continue
     if cur is None: continue
     if cur['sujet'] is None and p not in SECTIONS:
+        if p.endswith(' Considérations.'):
+            cur['sujet'] = p[:-len(' Considérations.')]; cur['corps'].append('### Considérations'); continue
+        p = re.sub(r'\s+IT\.$', ' II.', p)
         m2 = re.fullmatch(r'(.*?)\s+([IV]+\.)', p)
         cur['sujet'] = m2.group(1) if m2 else p
         if m2: cur['corps'].append('#### ' + m2.group(2))

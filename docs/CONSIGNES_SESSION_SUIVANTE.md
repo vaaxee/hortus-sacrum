@@ -132,7 +132,7 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    **Sept Douleurs** : décision de l'utilisateur (2 déc.) : les deux placements, 6-14 sept. et les neuf jours avant le
    vendredi de la Passion, méditations et pratiques de Hammer en traduction de travail : **faites** (audit, § 18).
    **Mois de saint Joseph fait** (2 déc., `prog:mois-saint-joseph`). **En cours (décisions du 3 déc.)** : Palatin 1877, mois des morts,
-   à transcrire sur l'image par lots de 10 jours (branche `claude/palatin-novembre` ; jours 1-10 faits), puis à
+   à transcrire sur l'image par lots de 10 jours (branche `claude/palatin-novembre` ; jours 1-20 faits), puis à
    alterner avec Berlioux une année sur deux dans Lecture › Spirituel (règle déterministe et testée, à brancher quand
    les 30 jours seront faits ; audit § 22). Vendredis du Précieux-Sang : hors de l'app ; Duquesne : écarté.
    L'utilisateur a fourni le PDF. Il signale que ce livre contient « pleins pleins de neuvaines ». Il ne veut que les

@@ -425,6 +425,8 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
    `construire.py` → `data/recueils/mois-purgatoire-palatin.json`. Lecture OCR : « à mon Dieu » pour « ô mon Dieu »
    (vocatif) corrigé là où l'image l'a montré. Coquilles de l'édition gardées (« peires », « sièles », « commetire »,
    « dechirants », « condammée », « lss », « lumiere », « l'Évèque », « créminels »).
+   - **Lot 2 (jours 11-20, p. 137-202) fait** (3 déc.) ; les jours 1-10 reconstruits avec les mêmes règles (titres
+     courants « 144 - MOIS DES MORTS », guillemets répétés en tête de ligne dans les citations).
    - **Lot 1 (jours 1-10, p. 77-136) fait.** Dans la bibliothèque (Méditations › bibliothèque) ; l'alternance avec
      Berlioux sera branchée quand les trente jours seront transcrits.
 
