@@ -1295,6 +1295,14 @@
       "forme": ["neuvaine", "oraison", "hymne"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "confreriejoseph:mois-saint-joseph": {
+      "fin": ["louange", "demande"],
+      "objet": ["saint-joseph"],
+      "grace": ["vertus", "perseverance-finale", "sanctification"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
     "hammer1909:neuvaine-sept-douleurs": {
       "fin": ["louange", "demande"],
       "objet": ["sainte-vierge", "passion"],

@@ -356,5 +356,24 @@
    "hammer-sept-douleurs.en.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "confreriejoseph:mois-saint-joseph",
+  "titre": "Prières pour le mois de saint Joseph",
+  "partie": "Neuvaines",
+  "categorie": "Mercredi",
+  "usage": "Chaque jour de mars : la prière préparatoire, puis la prière du jour (31 prières). Note de vente omise (« Ces prières pour le mois de St. Joseph se trouvent à l'Hospice St. Joseph… et se vendent $10 le 100 »). 17e jour : quatre fins de ligne cachées par une tache blanche du microfilm, marquées […] (A_FOURNIR). Fautes de l'impression gardées : « persecuté », « Bienheurenx », « malhenreux », « Joséph », « quels sublimes vertus », « Jèsus », « cèlébrer », « rèclamer », « éternel.. ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel de la Confrérie de Saint Joseph, « Prières pour le mois de St. Joseph »",
+   "edition": "Montréal, se trouve à l’hospice St. Joseph, s. d. [vers 1880-1890] ; aucune approbation imprimée dans le scan",
+   "page": "89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95)",
+   "url": "https://archive.org/details/cihm_61528"
+  },
+  "latin": "",
+  "fichiers": [
+   "mois-saint-joseph-montreal.md"
+  ],
+  "revision": 1
  }
 ]

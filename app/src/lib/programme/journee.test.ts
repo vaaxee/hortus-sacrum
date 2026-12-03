@@ -930,3 +930,22 @@ describe('neuvaine des sept Douleurs (Hammer 1909, traduction de travail), deux 
 		});
 	});
 });
+
+describe('mois de saint Joseph (Confrérie de Montréal), chaque jour de mars', () => {
+	it('la prière préparatoire et la prière du jour, du 1er au 31 mars', () => {
+		const ID = 'prog:mois-saint-joseph';
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toHaveLength(31);
+		expect(jours[0]).toBe('2027-03-01');
+		expect(jours.at(-1)).toBe('2027-03-31');
+		for (const [date, titre] of [
+			['2027-03-01', '## Prière pour le premier jour'],
+			['2027-03-17', '## Prière pour le dix-septième jour'],
+			['2027-03-31', '## Prière pour le trente-unième jour']
+		]) {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(s.map((x) => x.extrait!.section), date).toEqual(['## Prière préparatoire', titre]);
+			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait), date).toBeTruthy();
+		}
+	});
+});
