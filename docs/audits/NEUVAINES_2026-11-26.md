@@ -414,6 +414,31 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
    « approbation », « approuvé », « imprimatur », « censeur »). Condition posée (« si l'approbation est vue ») non remplie :
    **non transcrit**, noté dans `A_FOURNIR.md` (à soumettre à l'utilisateur).
 
+22. **Palatin 1877, mois des morts** (3 déc., branche `claude/palatin-novembre` ; décision de l'utilisateur : à
+   transcrire sur l'image, **en alternance d'une année à l'autre avec Berlioux** dans Lecture › Spirituel, règle
+   déterministe et testée ; une unité tous les 10 jours). J. Palatin, p.s.s., *Recueil d'exercices pieux en faveur des
+   âmes du purgatoire*, Montréal, 1877, imprimatur d'Édouard-Charles [Fabre], 29 sept. 1877 ; « Exercices pour le mois
+   des morts », trente jours (considérations, pratique, prière, exemple), p. 77-262 (`cihm_04756`, vue = page + 6).
+   Méthode (`engine/recueils/relecture/palatin/`, README) : double lecture (couche texte d'archive.org, Tesseract),
+   `aligner.py` ; désaccords tranchés sur l'image (`decisions.tsv`) ; mots inconnus et fautes de sens relus sur l'image
+   (`voir.py`, `corrections.tsv`) ; vues 118 et 119 (encre pâle) recopiées à la main (`over/`) ; `assembler.py`,
+   `construire.py` → `data/recueils/mois-purgatoire-palatin.json`. Lecture OCR : « à mon Dieu » pour « ô mon Dieu »
+   (vocatif) corrigé là où l'image l'a montré. Coquilles de l'édition gardées (« peires », « sièles », « commetire »,
+   « dechirants », « condammée », « lss », « lumiere », « l'Évèque », « créminels »).
+   - **Lot 3 (jours 21-30, p. 203-264) fait** (3 déc.) ; vues 212 et 213 (encre pâle) recopiées à la main (`over/`).
+     Le 30e jour n'a pas d'en-tête « Considérations » dans le livre (vu sur l'image) ; le 29e donne, au lieu de la prière,
+     la formule du vœu héroïque (« Formule pour la délivrance des âmes du purgatoire »). Coquille gardée : « au non de
+     toutes les autres » (21e jour).
+   - **Alternance avec Berlioux, branchée** : `recueilDuMois(date)` (`app/src/lib/meditations.ts`) donne en novembre
+     Berlioux les années civiles paires, Palatin les impaires (2027 : Palatin), pour tout le mois (année civile et non
+     liturgique, l'Avent pouvant commencer avant le 30 novembre) ; utilisé par la méditation du jour (Lecture ›
+     Spirituel › Méditation) et la page du mois. Test : `meditations.test.ts`. Un recueil personnel affecté à novembre
+     reste prioritaire, comme avant.
+   - **Lot 2 (jours 11-20, p. 137-202) fait** (3 déc.) ; les jours 1-10 reconstruits avec les mêmes règles (titres
+     courants « 144 - MOIS DES MORTS », guillemets répétés en tête de ligne dans les citations).
+   - **Lot 1 (jours 1-10, p. 77-136) fait.** Dans la bibliothèque (Méditations › bibliothèque) ; l'alternance avec
+     Berlioux sera branchée quand les trente jours seront transcrits.
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 

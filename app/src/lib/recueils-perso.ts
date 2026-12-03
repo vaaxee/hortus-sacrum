@@ -22,6 +22,7 @@ export const RECUEILS_LIVRES: [string, string][] = [
 	['mois-sacre-coeur', 'Lefebvre — Mois du Sacré-Cœur (juin)'],
 	['mois-precieux-sang', 'Boylesve — Mois du Précieux Sang (juillet)'],
 	['mois-purgatoire', 'Berlioux — Mois des âmes du purgatoire (novembre)'],
+	['mois-purgatoire-palatin', 'Palatin — Exercices pour le mois des morts (novembre)'],
 	['breviaire', 'Bréviaire romain — leçons du IIe nocturne'],
 	['liguori-visites', 'S. Alphonse de Liguori — Visites au Saint-Sacrement et à la sainte Vierge (chaque jour du mois)']
 ];
