@@ -97,6 +97,27 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 		expect(matin.sections[k + 1]?.contenu).toBe('Actes de foi, d’espérance et de charité');
 	});
 
+	// Correction du 3 déc. : après chaque dizaine, le fruit et la prière du Rosaire-Vivant, mot pour mot, sans le titre ni
+	// l'intitulé du mystère (déjà annoncé par Montfort avant la dizaine).
+	for (const [nom, k] of Object.entries(CHAPELET))
+		it(`chapelet, mystères ${nom} : fruits mot pour mot, sans réannonce du mystère`, () => {
+			const l = ligneDu(k, 'prog:chapelet');
+			const fruits = l.sections.filter((s) => s.origine === 'prog:fruits-des-mysteres').map((s) => contenuDe(s, corps));
+			const manuel = corps('rosairevivant1841:fruits-des-quinze-mysteres')!
+				.split(/^(?=## )/m)
+				.filter((b) => b.includes(` mystère ${nom}`))
+				// titre « ## … mystère … » et intitulé en italique retirés, le reste tel quel
+				.map((b) =>
+					b
+						.trim()
+						.split(/\n\s*\n/)
+						.slice(2)
+						.join('\n\n')
+				);
+			expect(manuel).toHaveLength(5);
+			expect(fruits).toEqual(manuel);
+		});
+
 	it('chaque jour a sa couronne et ses mystères, avec le sous-titre de la ligne', () => {
 		expect(ligneDu(0, 'prog:triple-couronne').sousTitre).toMatch(/^Troisième couronne/);
 		expect(ligneDu(5, 'prog:chapelet').sousTitre).toBe('Mystères douloureux');
