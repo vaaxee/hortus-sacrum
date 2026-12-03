@@ -40,6 +40,11 @@ test('prières obligatoires : remplaçants du matin, trois Ave du soir, intentio
 	await expect(page.getByText('Par votre Immaculée Conception, ô Marie').first()).toBeVisible();
 	await page.goto('/pratique/' + encodeURIComponent('prog:chapelet') + '?date=2026-11-23');
 	await expect(page.getByText('se disent aux intentions du Souverain Pontife').first()).toBeVisible();
+	// signalement du 3 déc. : le mystère, annoncé par Montfort avant la dizaine, n'est pas réannoncé avec son fruit
+	await expect(page.getByText('1° L\'Incarnation.')).toHaveCount(1);
+	await expect(page.getByText('Fruit du Mystère :').first()).toBeVisible();
+	await expect(page.getByText('Premier mystère joyeux')).toHaveCount(0);
+	await expect(page.getByText('L’annonciation de la très-sainte Vierge')).toHaveCount(0);
 	expect(erreurs).toEqual([]);
 });
 

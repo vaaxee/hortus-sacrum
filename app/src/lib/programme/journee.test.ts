@@ -740,6 +740,24 @@ describe('lot B des archiconfréries intégré (décisions du 26 nov.)', () => {
 			sections('2026-12-01', 'prog:chapelet').find((x) => x.texte === 'rosairevivant1841:fruits-des-quinze-mysteres')?.extrait?.section
 		).toBe('## Premier mystère douloureux');
 	});
+	// Signalement du 3 déc. (« les mystères sont en double ») : Montfort annonce le mystère avant la dizaine ; le fruit du
+	// Rosaire-Vivant, dit après, ne le réannonce pas (ni titre « Premier mystère joyeux », ni intitulé du manuel).
+	it('chapelet : chaque mystère annoncé une seule fois, toute l’année', () => {
+		const ANNONCE = /^#+ (\d+° |\S+ mystère (joyeux|douloureux|glorieux)\b)/;
+		for (const { date } of CALENDRIER) {
+			const s = sections(date, 'prog:chapelet');
+			const lignes = s
+				.map((x) => (x.genre === 'texte' ? extraire(corps(x.texte!)!, x.extrait) : (x.contenu ?? '')) ?? '')
+				.flatMap((t) => t.split('\n'));
+			const annonces = lignes.filter((l) => ANNONCE.test(l));
+			expect(annonces, date).toHaveLength(5);
+			expect(new Set(annonces).size, date).toBe(5);
+			expect(annonces.filter((l) => !/^### \d+° /.test(l)), date).toEqual([]);
+			const fruits = s.filter((x) => x.texte === 'rosairevivant1841:fruits-des-quinze-mysteres');
+			expect(fruits, date).toHaveLength(5);
+			for (const f of fruits) expect(extraire(corps(f.texte!)!, f.extrait), date).toMatch(/^\*Fruit d[eu] [Mm]ystère :\*/);
+		}
+	});
 	it('mercredi, mardi, juillet et fête du saint Nom', () => {
 		const t = (d: string, id: string) => sections(d, id).map((x) => x.texte);
 		expect(t('2026-12-02', 'prog:devotion-mercredi')).toContain('cordonjoseph1871:souvenez-vous-a-saint-joseph');
