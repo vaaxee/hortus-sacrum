@@ -28,3 +28,13 @@ p. 22 | # | — | supprimé | parasite
 p. 24 | qué | — | que | image
 p. 25 | examen (romain) | — | romain | image : petit romain, pas d'italique
 p. 27 | papė | pape | pape | image
+# « Manière facile d'entendre la sainte Messe avec fruit, par le B. Léonard de Port-Maurice », p. 28-36 (vues 43-51).
+p. 28 | trèssainte | très- sainte | très-sainte | trait d'union en fin de ligne
+p. 30 | continucz | — | continuez | image (zoom) : e usé, lu c par les deux lectures
+p. 30 | Pour, vous | Pour vous | Pour vous | image : pas de virgule
+p. 34 | d'uné | — | d'une | image
+p. 36 | VOS | vos | vos | image
+p. 36 | femporels | femporels | femporels | image : faute de l'impression, gardée
+p. 32-33 | remerciments / remercîments | — | les deux formes gardées | image (p. 32 sans accent, p. 33 avec)
+p. 29-32 (titres italiques) | l'Evangile, l'Elévation | — | sans accent sur la capitale | image
+p. 36-49 | Autres prières pendant la sainte Messe | — | non reprises | prières communes des paroissiens (Confiteor, Kyrie, Gloria, Credo paraphrasés…), sans attribution à S. Alphonse

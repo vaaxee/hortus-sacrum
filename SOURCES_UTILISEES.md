@@ -274,6 +274,7 @@ aucune ligne dans `programme.json` (décision de l'utilisateur, 3 déc.). Script
 | Texte | Source | Pages | Accès |
 |---|---|---|---|
 | Prières pour toute la journée : actes du matin et de la journée ; prières pour obtenir le saint amour, la persévérance finale, la confiance en Jésus et Marie, la grâce de toujours prier ; courte prière pour une bonne mort ; pensées et oraisons jaculatoires ; actes du soir (`liguori1841:*`, 8 pièces), **nouvelles** (3 déc., branche `claude/recueils-saints`), double lecture (couche Google + Tesseract), écarts tranchés sur l'image (`engine/recueils/liguori1841/decisions_jour.txt`) ; la Protestation pour bien mourir, déjà dans l'app, n'est pas reprise | *Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori*, trad. par un prêtre de la même Congrégation, 2e éd., Paris, Gaume frères, 1841 (aucune approbation imprimée) | 11-27 | bibliotheque-catholique.com, `00/Saint Alphonse de Liguori - Livre de prières et de méditations.pdf` (vues 26-42) |
+| Manière facile d'entendre la sainte Messe avec fruit, par le B. Léonard de Port-Maurice : les quatre fins du sacrifice, prières et communion spirituelle (`liguori1841:messe-leonard-port-maurice`), **nouvelle** (3 déc.), même méthode ; les « Autres prières pendant la sainte Messe » (p. 36-49), prières communes non attribuées, ne sont pas reprises | même ouvrage, « Prières pendant la sainte Messe » | 28-36 | même PDF (vues 43-51) |
 
 ## Indulgences (compteur), 14 novembre 2026
 
