@@ -59,3 +59,18 @@ describe('méditation du jour', () => {
 		expect(clesDuJour('2027-10-17', { tempora: 'Pent21-0' })[0]).toBe('O:10-3');
 	});
 });
+
+describe('Palatin 1877, exercices pour le mois des morts (relus sur l’image)', () => {
+	it('un jour par entrée, J:1… dans l’ordre, chacun avec considérations, prière et exemple', async () => {
+		const { readFileSync } = await import('node:fs');
+		const p = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-purgatoire-palatin.json', import.meta.url), 'utf-8')) as Recueil;
+		expect(p.entrees.length).toBeGreaterThanOrEqual(10);
+		p.entrees.forEach((e, k) => {
+			expect(e.cle).toBe(`J:${k + 1}`);
+			expect(e.corps, e.cle ?? '').toMatch(/### Considérations/);
+			expect(e.corps, e.cle ?? '').toMatch(/### Prière/);
+			expect(e.corps, e.cle ?? '').toMatch(/### Exemple/);
+			expect(e.corps, e.cle ?? '').not.toMatch(/⟦|MOIS DES MORTS/);
+		});
+	});
+});

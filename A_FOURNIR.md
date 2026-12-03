@@ -279,7 +279,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   (`lesgrandeursdem02duqugoog`, t. II ; t. I `lesgrandeursdem00duqugoog`) : **aucune approbation imprimée** dans les
   trois exemplaires (3 déc.), non transcrit, à soumettre à l'utilisateur ; *Recueil d'exercices pieux en faveur des âmes
   du purgatoire*, Palatin, Montréal, 1877 (`cihm_04756`, imprimatur Fabre) : trente lectures du mois des morts,
-  à proposer (novembre a déjà Berlioux).
+  **en cours de transcription** (3 déc. : jours 1-10 faits), en alternance avec Berlioux une année sur deux.
 - **Sept vendredis du Carême et six vendredis avant le Sacré-Cœur** (Précieux-Sang 1890, p. 10-11) : indulgences seulement,
   sans prière propre (renvoi à la messe du vendredi) ; aucun autre exemplaire du manuel sur archive.org (3 déc.).
 

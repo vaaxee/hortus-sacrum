@@ -414,6 +414,20 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
    « approbation », « approuvé », « imprimatur », « censeur »). Condition posée (« si l'approbation est vue ») non remplie :
    **non transcrit**, noté dans `A_FOURNIR.md` (à soumettre à l'utilisateur).
 
+22. **Palatin 1877, mois des morts** (3 déc., branche `claude/palatin-novembre` ; décision de l'utilisateur : à
+   transcrire sur l'image, **en alternance d'une année à l'autre avec Berlioux** dans Lecture › Spirituel, règle
+   déterministe et testée ; une unité tous les 10 jours). J. Palatin, p.s.s., *Recueil d'exercices pieux en faveur des
+   âmes du purgatoire*, Montréal, 1877, imprimatur d'Édouard-Charles [Fabre], 29 sept. 1877 ; « Exercices pour le mois
+   des morts », trente jours (considérations, pratique, prière, exemple), p. 77-262 (`cihm_04756`, vue = page + 6).
+   Méthode (`engine/recueils/relecture/palatin/`, README) : double lecture (couche texte d'archive.org, Tesseract),
+   `aligner.py` ; désaccords tranchés sur l'image (`decisions.tsv`) ; mots inconnus et fautes de sens relus sur l'image
+   (`voir.py`, `corrections.tsv`) ; vues 118 et 119 (encre pâle) recopiées à la main (`over/`) ; `assembler.py`,
+   `construire.py` → `data/recueils/mois-purgatoire-palatin.json`. Lecture OCR : « à mon Dieu » pour « ô mon Dieu »
+   (vocatif) corrigé là où l'image l'a montré. Coquilles de l'édition gardées (« peires », « sièles », « commetire »,
+   « dechirants », « condammée », « lss », « lumiere », « l'Évèque », « créminels »).
+   - **Lot 1 (jours 1-10, p. 77-136) fait.** Dans la bibliothèque (Méditations › bibliothèque) ; l'alternance avec
+     Berlioux sera branchée quand les trente jours seront transcrits.
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 

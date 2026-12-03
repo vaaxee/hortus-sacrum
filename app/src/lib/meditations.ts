@@ -99,13 +99,15 @@ export const NOM_COURT: Record<string, string> = {
 	'index/mois-sacre-coeur': 'Mois du Sacré-Cœur',
 	'index/mois-precieux-sang': 'Mois du Précieux Sang',
 	'index/mois-purgatoire': 'Mois des âmes',
+	'index/mois-purgatoire-palatin': 'Mois des morts (Palatin)',
 	hamon: 'Hamon',
 	chaignon: 'Chaignon',
 	'mois-joseph': 'Mois de saint Joseph',
 	'mois-marie': 'Mois de Marie',
 	'mois-sacre-coeur': 'Mois du Sacré-Cœur',
 	'mois-precieux-sang': 'Mois du Précieux Sang',
-	'mois-purgatoire': 'Mois des âmes'
+	'mois-purgatoire': 'Mois des âmes',
+	'mois-purgatoire-palatin': 'Mois des morts (Palatin)'
 };
 
 /** Pendant un mois de dévotion, la méditation du recueil du mois passe en tête ; les autres restent au choix. */

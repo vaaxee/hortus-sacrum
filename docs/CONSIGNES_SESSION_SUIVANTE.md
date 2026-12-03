@@ -131,8 +131,10 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
    `prog:octave-immaculee-conception`, 8-15 déc.) ; pistes pour les autres dans `A_FOURNIR.md` (audit, § 17).
    **Sept Douleurs** : décision de l'utilisateur (2 déc.) : les deux placements, 6-14 sept. et les neuf jours avant le
    vendredi de la Passion, méditations et pratiques de Hammer en traduction de travail : **faites** (audit, § 18).
-   **Mois de saint Joseph fait** (2 déc., `prog:mois-saint-joseph`). **Reste (point 3)** : trentaine des âmes (Palatin 1877, mois des morts, à proposer), octaves de Duquesne 1833
-   (sans approbation imprimée : à soumettre ; audit, § 20-21) ; pistes d'octaves dans `A_FOURNIR.md`.
+   **Mois de saint Joseph fait** (2 déc., `prog:mois-saint-joseph`). **En cours (décisions du 3 déc.)** : Palatin 1877, mois des morts,
+   à transcrire sur l'image par lots de 10 jours (branche `claude/palatin-novembre` ; jours 1-10 faits), puis à
+   alterner avec Berlioux une année sur deux dans Lecture › Spirituel (règle déterministe et testée, à brancher quand
+   les 30 jours seront faits ; audit § 22). Vendredis du Précieux-Sang : hors de l'app ; Duquesne : écarté.
    L'utilisateur a fourni le PDF. Il signale que ce livre contient « pleins pleins de neuvaines ». Il ne veut que les
    prières des neuvaines et les pratiques, **uniquement en français** ; seulement les neuvaines **nouvelles** (pas
    celles que l'app a déjà) et **approuvées**.
