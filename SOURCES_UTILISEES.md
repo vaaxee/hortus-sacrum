@@ -266,6 +266,15 @@ Inventaire et décisions : `docs/audits/NEUVAINES_2026-11-26.md`. Une seule piè
 | Litanies de S. François-Xavier, français et latin en regard, et oraison du saint pour la conversion des infidèles (`xavier1880:litanies-saint-francois-xavier`), **nouvelle** (27 nov.), recopiées sur l'image (accents du latin relus à 300 dpi) | même édition | 48-59 | archive.org `cihm_62891` (PDF p. 50-61) |
 | Indulgence de la neuvaine au Sacré-Cœur (prières quelconques), sur `breviaire-sc:neuvaine` | *Enchiridion indulgentiarum*, 1952, n° 250, vu sur l'image | 156-157 | archive.org `enchiridion_indulgentiarum_1952` (n171-n172) |
 
+## Recueils de prières tirées des saints (3 décembre 2026, bibliothèque seulement, non branchés)
+
+Audit et choix des ouvrages : `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md`. Pièces dans la bibliothèque (Prières),
+aucune ligne dans `programme.json` (décision de l'utilisateur, 3 déc.). Script : `engine/recueils/liguori1841/inserer.py`.
+
+| Texte | Source | Pages | Accès |
+|---|---|---|---|
+| Prières pour toute la journée : actes du matin et de la journée ; prières pour obtenir le saint amour, la persévérance finale, la confiance en Jésus et Marie, la grâce de toujours prier ; courte prière pour une bonne mort ; pensées et oraisons jaculatoires ; actes du soir (`liguori1841:*`, 8 pièces), **nouvelles** (3 déc., branche `claude/recueils-saints`), double lecture (couche Google + Tesseract), écarts tranchés sur l'image (`engine/recueils/liguori1841/decisions_jour.txt`) ; la Protestation pour bien mourir, déjà dans l'app, n'est pas reprise | *Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori*, trad. par un prêtre de la même Congrégation, 2e éd., Paris, Gaume frères, 1841 (aucune approbation imprimée) | 11-27 | bibliotheque-catholique.com, `00/Saint Alphonse de Liguori - Livre de prières et de méditations.pdf` (vues 26-42) |
+
 ## Indulgences (compteur), 14 novembre 2026
 
 Règle : la concession la plus récente fait foi : *Enchiridion indulgentiarum*, 1952 (archive.org `enchiridion_indulgentiarum_1952`) ; à défaut *Thésaurisons pour le ciel*, Carmel de Montréal, 1941, imprimatur du 28 avril 1941, d'après les *Preces et Pia Opera* de 1938 (http://www.liberius.net/livre.php?id_livre=1335) ; à défaut Beringer 1925. Données : `data/prieres/indulgences.json` (indulgences partielles seulement ; plénières et indulgences réservées aux confréries non comptées). Vérifiés dans l'Enchiridion : n° 36 (actes de foi, d'espérance, de charité), 43 (Symbole des Apôtres), 114, 221, 293, 319, 331, 332, 333, 462, 478, 585, 671, 687, 691 (Confiteor), 395 (chapelet), litanies du Sacré-Cœur.
