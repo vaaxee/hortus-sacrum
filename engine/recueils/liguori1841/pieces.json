@@ -340,5 +340,62 @@
    "ames-du-purgatoire.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "liguori1841:litanies-sainte-trinite",
+  "titre": "Litanies de la très-sainte Trinité, pour le dimanche (livre de saint Alphonse)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Litanies pour le dimanche, avec verset et oraison. Abréviations de l'édition gardées.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Litanies de la très-sainte Trinité, pour le dimanche »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "690-692 (vues 707-709)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "litanies-trinite.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:litanies-saint-esprit",
+  "titre": "Litanies du Saint-Esprit, pour le lundi (livre de saint Alphonse)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Litanies pour le lundi, avec verset et oraison ; abréviations de l'édition gardées.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Litanies du Saint-Esprit, pour le lundi »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "692-694 (vues 709-711)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "litanies-saint-esprit.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:litanies-saints-anges",
+  "titre": "Litanies des saints Anges, pour le mercredi (livre de saint Alphonse)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Litanies pour le mercredi, avec verset et oraison ; abréviations de l'édition gardées.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Litanies des saints Anges, pour le mercredi »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "696-698 (vues 713-715)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "litanies-saints-anges.md"
+  ],
+  "revision": 1
  }
 ]

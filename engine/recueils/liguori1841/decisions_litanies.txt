@@ -1,0 +1,21 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), litanies pour chaque jour de la
+# semaine, p. 690-698 (vues 707-715). Pages à deux colonnes : lecture A = couche Google répartie par colonne selon la
+# position des mots (/scratchpad/outils/colonnes.py) ; lecture B = Tesseract 5 (fra, psm 6) sur chaque demi-page ;
+# chaque page lue sur l'image. Une invocation par ligne ; abréviations de l'édition gardées (« ayez p. », « pr. »,
+# « p. p. n. »). Mots contrôlés contre la lecture A par colonne.
+# forme A | forme B | retenue | raison
+p. 690 | (Jésus, ayez pitié de nous, 2e invocation) | — | gardé | ainsi imprimé
+p. 690 | sonttoutes | — | sont toutes | espace
+p. 691 | Agueau | Agneau | Agneau | image
+p. 691 | faites que le bou usage | — | bon | image
+p. 691 | ma prière, | — | gardé | virgule imprimée
+p. 693 | Couronnedes | — | Couronne des | espace
+p. 693 | d. livrez-nous | dilivrez | délivrez-nous | image (accent tombé)
+p. 693 | Pauvres pêcheurs | — | pécheurs | image : accent aigu
+p. 693 | alfermissiez | — | affermissiez | image : f brisé, lu « l » par les deux lectures
+p. 693 | confirmicz | — | confirmiez | image
+p. 694 | Esprit de Dieu nous vous pr. | — | Esprit de Dieu : nous vous pr. | image : deux-points
+p. 694 | vouslouer | — | vous louer | espace
+p. 696 | Saint Esprit, vrai Dieu, (sans répons) | — | gardé | ainsi imprimé
+p. 697 | pourn / quichantez / Yous | — | pour n / qui chantez / Vous | image
+p. 697 | Saints Arch…ges (tache) | archgqgés | Saints Archanges | lettres tachées, mot lisible
