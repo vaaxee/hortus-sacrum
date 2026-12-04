@@ -93,5 +93,24 @@
    "actes-en-tout-temps.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "eudes1906:malades-et-moribonds",
+  "titre": "Exercice de piété pour les malades et moribonds : dispositions et protestations chrétiennes pour bien mourir (saint Jean Eudes)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Pour la maladie et l'approche de la mort, à lire au malade peu à peu ou par lui-même ; l'auteur conseille aussi de faire ces protestations une fois l'an en santé. Douze dispositions pour faire bon usage des maladies ; vingt et une protestations (foi, néant, espérance, Baptême, amende honorable, adoration, remerciements, amour divin, charité, abandon, sacrifice de soi, agonie et mort, viatique, Extrême-Onction, ratification, indulgence plénière, jugement, sainte Vierge avec le Memorare et la salutation Ave Maria Filia Dei Patris, Anges et Saints, dernières paroles, saints Noms de Jésus et de Marie avec la salutation Ave Cor) ; autre manière abrégée par demandes et réponses. Les notes des éditeurs de 1906 (sur les SS. Cœurs, sur les indulgences, renvois) ne sont pas reprises ; l'indulgence mentionnée par la protestation XVI n'est pas comptée.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, à la suite du Contrat de l'homme avec Dieu par le saint baptême : « Exercice de piété très utile et très important, tant pour les malades et moribonds, que pour ceux qui les assistent » (Dispositions chrétiennes pour bien mourir)",
+   "edition": "Vannes, imprimerie Lafolye frères, 1906 (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "page": "245-270 (vues 253-278)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%202).pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "malades-moribonds.md"
+  ],
+  "revision": 1
  }
 ]
