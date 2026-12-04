@@ -302,5 +302,43 @@
    "chemin-de-croix.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "liguori1841:exercice-ange-gardien",
+  "titre": "Exercice de piété envers l'Ange gardien (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Les trois manières d'honorer l'Ange gardien selon saint Bernard (respect, dévotion, confiance), chacune suivie d'affections et prières.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers l'Ange gardien »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "658-661 (vues 675-678)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "ange-gardien.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:neuvaine-ames-du-purgatoire",
+  "titre": "Exercice de piété envers les âmes du purgatoire, neuvaine (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Neuvaine pour les âmes du purgatoire, « pendant la semaine qui précède le jour des trépassés, ou pendant toute autre semaine » : courte instruction, prière avant et après chaque méditation, puis neuf jours (une peine des âmes, affections et prières, Pater, Ave et le couplet « O doux Jésus, vos épouses fidèles »). Fautes de l'impression gardées (« commment », « loin loin »).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers les âmes du purgatoire »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "661-674 (vues 678-691)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "ames-du-purgatoire.md"
+  ],
+  "revision": 1
  }
 ]
