@@ -1,0 +1,43 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), « Prières avant et après la
+# Confession » et « Prières avant et après la Communion », p. 50-71 (PDF bibliotheque-catholique.com, vues 65-86).
+# Lecture A : couche texte Google (pdftotext -layout) ; lecture B : Tesseract 5 (fra, --psm 6, 300 dpi). Chaque page lue
+# aussi sur l'image (italiques, ponctuation, coupures). Écarts tranchés sur l'image.
+# forme A | forme B | retenue | raison
+p. 50 | Jésus- Christ | Jésus-Christ | Jésus-Christ | image
+p. 50, 51 | (rubriques) | — | romain, sans italique | image : romain ; la rubrique de la p. 51 en petit corps
+p. 51 | suprême | supréme | suprême | image
+p. 51 | non -seulement | non-seulement | non-seulement | image
+p. 51 | vous même | vous-même | vous-même | image : trait d'union
+p. 52 | ( désignez-le ) | — | (*désignez-le*) | image : italique
+p. 53 | moien lui | — | moi en lui | espace
+p. 53 | dit lui-même Celui | — | dit lui-même : *Celui | image : deux-points, citation en italique
+p. 54 | celuiqui | — | celui qui | espace serrée en fin de justification
+p. 54 | « Est-il pos>> sible … >» | — | « Est-il possible … ? » | guillemets répétés en début de ligne non repris
+p. 54 | lui. même | luimême | lui-même | image : trait d'union en fin de ligne
+p. 55 | âme un grand | — | âme : un grand | image : deux-points
+p. 55 | «< Celui qui » est … de » se laver | — | « Celui qui est … de se laver | guillemets de ligne non repris
+p. 55 | c'est- àdire | c'est-àdire | c'est-à-dire | image (coupure « c'est-à- / dire »)
+p. 56 | Jésus Christ | — | Jésus Christ | image : sans trait d'union, gardé
+p. 56 | avaientfaim | avaient faim | avaient faim | image
+p. 57 | sacramentelles de l'hostie | — | sacramentelles : de l'hostie | image : deux-points imprimés
+p. 57 | infâme | infime | infâme | image
+p. 57 | Cant. 11, 9 | — | Cant. II, 9 | image : chiffres romains petites capitales
+p. 58 | ce que vous voulez, | — | ce que vous voulez. | fin de pièce, image : point
+p. 61 | of fenses | offenses | offenses | coupure de ligne
+p. 61 | Lavez | Laves | Lavez | image
+p. 62 | SUR L'ACTION de graces | — | Sur l'action de grâces | intertitre en capitales (accent absent en capitale)
+p. 63 | Vousne | — | Vous ne | espace
+p. 64 | sermonem dicens ¹ (sans point) | — | dicens². | image : point
+p. 64 | Matth xxvI | Math xxvr | Matth. XXVI. | image
+p. 65 | Jesus | — | Jésus | image : accent
+p. 66 | carje | car je | car je | espace
+p. 68 | etje | — | et je | espace
+p. 68 | à vous que mes sens | — | à vous : que mes sens | image : deux-points
+p. 68 | Pierred'Alcantara | Pierre d'Alcantara | Pierre d'Alcantara | espace
+p. 68 | D lectus | im- 4 Diketus | Dilectus | encre manquante sur l'i, lettres lisibles D-l-ctus ; citation de Cant. II, 16
+p. 69 | ines pensées | mes | mes pensées | image
+p. 69 | très -purs | — | très-purs | image
+p. 70 | bienaimé | bien aimé | bien-aimé | image : trait d'union en fin de ligne
+p. 70 | done | — | donc | image
+p. 70 | I / 2 (appels) | — | notes renumérotées | notes numérotées de suite dans chaque pièce (¹ à ¹¹), texte des notes inchangé
+p. 71 | Cant. 1, 11 | 111 | Cant. III, 11 | image

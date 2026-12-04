@@ -119,3 +119,13 @@ Bonaventure, *Œuvres spirituelles* (4 t.) et *Méditations de la vie du Christ*
 Transcription dans la bibliothèque (Prières) seulement, sans ligne dans `programme.json` (décision de l'utilisateur,
 3 déc. : « tout dans prières, rien n'est intégré ») : d'abord le n° 1 (Gaume 1841, scan complet), par rubriques, en
 écartant ce que l'app a déjà ; le n° 2 dès que l'utilisateur fournit un scan.
+
+## 6. Avancement (branche `claude/recueils-saints`)
+
+Pièces versées dans la bibliothèque seulement (`data/prieres/sources.json`), sans ligne dans `programme.json`,
+classement deviné (aucune entrée dans `dimensions-textes.json`). Détail des sources : `SOURCES_UTILISEES.md`, section
+« Recueils de prières tirées des saints ».
+
+| N° | Ouvrage | Fait | Écarté (déjà dans l'app ou hors genre) | Reste |
+|---|---|---|---|---|
+| 1 | S. Alphonse, Gaume 1841 | p. 11-27 (journée, 8 pièces) ; p. 28-36 (messe, méthode du B. Léonard) ; p. 50-71 (confession, communion, 3 pièces) ; p. 72-101 (aspirations au Saint-Sacrement) | Protestation pour bien mourir (déjà là) ; « Autres prières durant la sainte Messe » p. 36-49 (prières communes non attribuées) ; Visites au Saint-Sacrement p. 102-205 (recueil `liguori-visites` déjà dans l'app) | p. 206 et suivantes |

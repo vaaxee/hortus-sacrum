@@ -150,5 +150,100 @@
    "actes-du-soir.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "liguori1841:messe-leonard-port-maurice",
+  "titre": "Manière facile d'entendre la sainte Messe avec fruit (B. Léonard de Port-Maurice)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Pendant la messe : la messe partagée en quatre parties, selon les quatre fins du sacrifice (adoration, satisfaction, action de grâces, demande), avec la communion spirituelle. Méthode du B. Léonard de Port-Maurice, placée par le traducteur en tête des prières de la messe. Faute de l'impression gardée : « femporels ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Prières pendant la sainte Messe »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "28-36 (vues 43-51)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "messe-leonard.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:confession",
+  "titre": "Prières avant et après la Confession (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Avant et après la confession : acte de repentir avant la confession, avis sur la résolution particulière, prière après la confession.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Prières avant et après la Confession »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "50-52 (vues 65-67)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "confession.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:preparation-communion",
+  "titre": "Préparation à la Communion et actes avant la Communion (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Avant la communion : instruction sur la préparation (détachement des créatures, désir de recevoir Jésus-Christ), puis actes de foi, de confiance, d'amour, d'humilité, de douleur et de désir, avec la prière à la très-sainte Vierge.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Prières avant et après la Communion »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "53-62 (vues 68-77)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "communion-avant.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:action-de-graces-communion",
+  "titre": "Action de grâces et actes après la Communion (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Après la communion, pendant une demi-heure ou une heure : instruction sur l'action de grâces, puis actes de foi, d'accueil, d'actions de grâces, d'offrande et de demande ; le texte invite à s'arrêter pour demander une grâce particulière.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Prières avant et après la Communion »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "62-71 (vues 77-86)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "communion-apres.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:aspirations-saint-sacrement",
+  "titre": "Aspirations d'amour à Jésus au Saint-Sacrement (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Vingt-six aspirations, chacune sur un verset de l'Écriture (surtout du Cantique), « avant et après la Communion, pendant la sainte Messe et à la bénédiction du Saint-Sacrement ». Fautes de l'impression gardées dans les notes latines (« postte », « afflueus », « mauet », « ui eum ») et références telles qu'imprimées.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Aspirations d'amour à Jésus au Saint-Sacrement »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "72-101 (vues 87-116)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "aspirations.md"
+  ],
+  "revision": 1
  }
 ]
