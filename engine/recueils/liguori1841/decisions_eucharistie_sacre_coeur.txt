@@ -1,0 +1,71 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841) : exercices de piété
+# au saint sacrement de l'Eucharistie (p. 423-446), envers le sacré Cœur de Jésus (neuf méditations,
+# p. 452-483, méditations seules : les affections et prières sont déjà dans l'app, liguori:neuvaine-sacre-coeur ; l'instruction « Sur la dévotion envers le Cœur adorable de Jésus », p. 447-451, laissée de côté) ;
+# vues 414-500. Même méthode que decisions_enfant_jesus.txt et decisions_jesus_souffrant_paques.txt. Appels de note
+# perdus rétablis d'après l'image ; notes reportées sur la page suivante appariées dans l'ordre ; note de la p. 457
+# (« Qui manducat meam carnem… ») absente de la couche Google, lue sur l'image ; appel « le dos ¹ » de la p. 428 sans
+# note imprimée, ôté. Coquilles de l'édition corrigées et signalées (« inposer », p. 459).
+# forme A | forme B | retenue | raison
+p. 425 | done | donc | donc | mot inconnu de la couche Google, lu par Tesseract
+eucharistie-1-dimanche.md | vousjusqu'à | — | vous jusqu'à | image
+eucharistie-2-lundi.md | qui étes fatigués et qui étes | — | qui êtes fatigués et qui êtes | image
+p. 428 | tourné le dos ' | — | tourné le dos | image : appel de note perdu par la couche Google
+p. 428 | lorsque je⟨†⟩ pense | — | lorsque je pense | image : appel de note perdu par la couche Google
+p. 434 | resseus | ressens | ressens | mot inconnu de la couche Google, lu par Tesseract
+eucharistie-4-mercredi.md | ce Sacreinent | — | ce Sacrement | image
+p. 432 | ceci est mon corps. | — | ceci est mon corps[appel de note]. | image : appel de note perdu par la couche Google
+p. 433 | gage d'amour » | — | gage d'amour[appel de note] » | image : appel de note perdu par la couche Google
+eucharistie-5-jeudi.md | unemême | — | une même | image
+eucharistie-5-jeudi.md | séparejamais | — | sépare jamais | image
+p. 435 | celui qui la prend. | — | celui qui la prend[appel de note]. | image : appel de note perdu par la couche Google
+p. 439 | it | il | il | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+eucharistie-6-vendredi.md | cette Páque | — | cette Pâque | image
+eucharistie-6-vendredi.md | faitesyous | — | faites-vous | image
+eucharistie-7-samedi.md | quisuis | — | qui suis | image
+eucharistie-7-samedi.md | mefortifie | — | me fortifie | image
+p. 443 | 
+
+du. Non, je | — | 
+du[appel de note]. Non, je | image : appel de note perdu par la couche Google
+p. 442 | c. 2
+2
+Magis eget medico, quanto quis senserit se ægro-Tum. | — | c. 2.
+2 Magis eget medico, quanto quis senserit se ægrotum. | image : appel de note perdu par la couche Google
+p. 444 | sculement | seulement | seulement | mot inconnu de la couche Google, lu par Tesseract
+eucharistie-8-octave.md | rassassiés | — | rassasiés | image
+eucharistie-8-octave.md | éprou~ vent | — | éprouvent | image
+p. 445 | queje vous fasse ? | — | que je vous fasse[appel de note] ? | image : appel de note perdu par la couche Google
+sacre-coeur-1.md | voulų | — | voulu | image
+sacre-coeur-1.md | doulcur | — | douleur | image
+p. 460 | néaninoins | néanmoins | néanmoins | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+p. 460 | cût | eût | eût | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+sacre-coeur-2.md | diffi- Qui manducat meam carnem, in me manet, et ego in illo, Joan. vi, 57.
+
+cuité | — | difficulté | image
+sacre-coeur-2.md | m'inposer | — | m'imposer | image
+p. 457 | (note absente) | — | 1 Qui manducat meam carnem, in me manet, et ego in illo. Joan. vi, 57. | image : note lue sur le scan
+p. 456 | jusqu'à l'excès. Et quel | — | jusqu'à l'excès[appel de note]. Et quel | image : appel de note perdu par la couche Google
+p. 456 | il les aimajusqu'à lafin ”. | — | il les aima jusqu'à la fin[appel de note]. | image : appel de note perdu par la couche Google
+p. 460 | tant d'amour ? | — | tant d'amour[appel de note] ? | image : appel de note perdu par la couche Google
+sacre-coeur-3.md | voire cœur | — | votre cœur | image
+p. 461 | donnez-moi votre cœur.
+
+ | — | donnez-moi votre cœur[appel de note].
+
+ | image : appel de note perdu par la couche Google
+p. 461 | mon épouse". | — | mon épouse[appel de note]. | image : appel de note perdu par la couche Google
+p. 467 | moliemini | moriemini | moriemini | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+sacre-coeur-4.md | des homanes | — | des hommes | image
+sacre-coeur-4.md | Peutêtre | — | Peut-être | image
+sacre-coeur-4.md | d'amour pout | — | d'amour pour | image
+sacre-coeur-4.md | qui m'a faut aimé | — | qui m'a tant aimé | image
+sacre-coeur-4.md | plus encore que no se | — | plus encore que ne se | image
+sacre-coeur-5.md | bontélui | — | bonté lui | image
+sacre-coeur-5.md | réçues | — | reçues | image
+sacre-coeur-5.md | làdessus | — | là-dessus | image
+p. 471 | VIII | vin | vin | mot inconnu de la couche Google, lu par Tesseract
+sacre-coeur-6.md | pouvezrien | — | pouvez rien | image
+sacre-coeur-7.md | biefaits | — | bienfaits | image
+p. 480 | avides de grâces 9 demandons | — | avides de grâces, demandons | image : appel de note perdu par la couche Google
+sacre-coeur-9.md | lefils | — | le fils | image
+sacre-coeur-9.md | etfidèle | — | et fidèle | image

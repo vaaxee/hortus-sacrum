@@ -418,139 +418,6 @@
   "revision": 1
  },
  {
-  "id": "liguori1841:enfant-jesus-dimanche",
-  "titre": "L'Enfant Jésus, pour le dimanche ou la veille de Noël : de la naissance de Jésus, méditation, affections et prières (saint Alphonse de Liguori)",
-  "partie": "Prières de saint Alphonse",
-  "categorie": "",
-  "usage": "Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine, « principalement depuis la veille de Noël jusqu'au jour de la nouvelle année ».",
-  "indulgence": "",
-  "source": {
-   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine »",
-   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
-   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
-   "page": "323-327 (vues 340-344)"
-  },
-  "latin": "",
-  "fichiers": [
-   "enfant-jesus-1-dimanche.md"
-  ],
-  "revision": 1
- },
- {
-  "id": "liguori1841:enfant-jesus-lundi",
-  "titre": "L'Enfant Jésus, pour le lundi ou la fête de Noël : Jésus naît enfant, méditation, affections et prières (saint Alphonse de Liguori)",
-  "partie": "Prières de saint Alphonse",
-  "categorie": "",
-  "usage": "Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine.",
-  "indulgence": "",
-  "source": {
-   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine »",
-   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
-   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
-   "page": "328-331 (vues 345-348)"
-  },
-  "latin": "",
-  "fichiers": [
-   "enfant-jesus-2-lundi.md"
-  ],
-  "revision": 1
- },
- {
-  "id": "liguori1841:enfant-jesus-mardi",
-  "titre": "L'Enfant Jésus, pour le mardi ou le premier jour après Noël : Jésus emmaillotté, méditation, affections et prières (saint Alphonse de Liguori)",
-  "partie": "Prières de saint Alphonse",
-  "categorie": "",
-  "usage": "Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine.",
-  "indulgence": "",
-  "source": {
-   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine »",
-   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
-   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
-   "page": "332-334 (vues 349-351)"
-  },
-  "latin": "",
-  "fichiers": [
-   "enfant-jesus-3-mardi.md"
-  ],
-  "revision": 1
- },
- {
-  "id": "liguori1841:enfant-jesus-mercredi",
-  "titre": "L'Enfant Jésus, pour le mercredi ou le deuxième jour après Noël : Jésus couché sur la paille, méditation, affections et prières (saint Alphonse de Liguori)",
-  "partie": "Prières de saint Alphonse",
-  "categorie": "",
-  "usage": "Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine.",
-  "indulgence": "",
-  "source": {
-   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine »",
-   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
-   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
-   "page": "335-338 (vues 352-355)"
-  },
-  "latin": "",
-  "fichiers": [
-   "enfant-jesus-4-mercredi.md"
-  ],
-  "revision": 1
- },
- {
-  "id": "liguori1841:enfant-jesus-jeudi",
-  "titre": "L'Enfant Jésus, pour le jeudi ou le troisième jour après Noël : Jésus dort, méditation, affections et prières (saint Alphonse de Liguori)",
-  "partie": "Prières de saint Alphonse",
-  "categorie": "",
-  "usage": "Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine.",
-  "indulgence": "",
-  "source": {
-   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine »",
-   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
-   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
-   "page": "339-341 (vues 356-358)"
-  },
-  "latin": "",
-  "fichiers": [
-   "enfant-jesus-5-jeudi.md"
-  ],
-  "revision": 1
- },
- {
-  "id": "liguori1841:enfant-jesus-vendredi",
-  "titre": "L'Enfant Jésus, pour le vendredi ou le quatrième jour après Noël : Jésus pleure, méditation, affections et prières (saint Alphonse de Liguori)",
-  "partie": "Prières de saint Alphonse",
-  "categorie": "",
-  "usage": "Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine.",
-  "indulgence": "",
-  "source": {
-   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine »",
-   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
-   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
-   "page": "342-345 (vues 359-362)"
-  },
-  "latin": "",
-  "fichiers": [
-   "enfant-jesus-6-vendredi.md"
-  ],
-  "revision": 1
- },
- {
-  "id": "liguori1841:enfant-jesus-samedi",
-  "titre": "L'Enfant Jésus, pour le samedi ou la veille de la nouvelle année : du nom de Jésus, méditation, affections et prières (saint Alphonse de Liguori)",
-  "partie": "Prières de saint Alphonse",
-  "categorie": "",
-  "usage": "Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine.",
-  "indulgence": "",
-  "source": {
-   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété en l'honneur de l'Enfant Jésus, pour chaque jour de la semaine »",
-   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
-   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
-   "page": "346-349 (vues 363-366)"
-  },
-  "latin": "",
-  "fichiers": [
-   "enfant-jesus-7-samedi.md"
-  ],
-  "revision": 1
- },
- {
   "id": "liguori1841:jesus-souffrant-priere",
   "titre": "Prière à Jésus souffrant, avant et après chacune des méditations sur la Passion (livre de saint Alphonse)",
   "partie": "Prières de saint Alphonse",
@@ -775,6 +642,329 @@
   "latin": "",
   "fichiers": [
    "paques-3-mardi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:eucharistie-dimanche",
+  "titre": "Le Saint-Sacrement, pour le dimanche : de l'amour de Jésus-Christ au Saint-Sacrement, méditation, affections et prières (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété au saint sacrement de l'Eucharistie, principalement pour les huit jours qui précèdent la fête du Saint-Sacrement (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété au saint sacrement de l'Eucharistie pour chaque jour de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "423-426 (vues 440-443)"
+  },
+  "latin": "",
+  "fichiers": [
+   "eucharistie-1-dimanche.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:eucharistie-lundi",
+  "titre": "Le Saint-Sacrement, pour le lundi ou le septième jour avant la fête : Jésus demeure sur les autels pour se laisser trouver de tous, méditation, affections et prières (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété au saint sacrement de l'Eucharistie, principalement pour les huit jours qui précèdent la fête du Saint-Sacrement (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété au saint sacrement de l'Eucharistie pour chaque jour de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "426-429 (vues 443-446)"
+  },
+  "latin": "",
+  "fichiers": [
+   "eucharistie-2-lundi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:eucharistie-mardi",
+  "titre": "Le Saint-Sacrement, pour le mardi ou le sixième jour avant la fête : du grand don que nous a fait Jésus-Christ en se donnant à nous, méditation, affections et prières (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété au saint sacrement de l'Eucharistie, principalement pour les huit jours qui précèdent la fête du Saint-Sacrement (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété au saint sacrement de l'Eucharistie pour chaque jour de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "429-431 (vues 446-448)"
+  },
+  "latin": "",
+  "fichiers": [
+   "eucharistie-3-mardi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:eucharistie-mercredi",
+  "titre": "Le Saint-Sacrement, pour le mercredi ou le cinquième jour avant la fête : du grand amour que Jésus-Christ nous a témoigné dans le très-saint Sacrement, méditation, affections et prières (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété au saint sacrement de l'Eucharistie, principalement pour les huit jours qui précèdent la fête du Saint-Sacrement (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété au saint sacrement de l'Eucharistie pour chaque jour de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "431-434 (vues 448-451)"
+  },
+  "latin": "",
+  "fichiers": [
+   "eucharistie-4-mercredi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:eucharistie-jeudi",
+  "titre": "Le Saint-Sacrement, pour le jeudi ou le quatrième jour avant la fête : de l'union de l'âme avec Jésus dans la Communion, méditation, affections et prières (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété au saint sacrement de l'Eucharistie, principalement pour les huit jours qui précèdent la fête du Saint-Sacrement (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété au saint sacrement de l'Eucharistie pour chaque jour de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "434-437 (vues 451-454)"
+  },
+  "latin": "",
+  "fichiers": [
+   "eucharistie-5-jeudi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:eucharistie-vendredi",
+  "titre": "Le Saint-Sacrement, pour le vendredi ou le troisième jour avant la fête : du désir qu'a Jésus-Christ de s'unir à nous dans la sainte Communion, méditation, affections et prières (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété au saint sacrement de l'Eucharistie, principalement pour les huit jours qui précèdent la fête du Saint-Sacrement (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété au saint sacrement de l'Eucharistie pour chaque jour de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "437-441 (vues 454-458)"
+  },
+  "latin": "",
+  "fichiers": [
+   "eucharistie-6-vendredi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:eucharistie-samedi",
+  "titre": "Le Saint-Sacrement, pour le samedi ou la veille de la fête : la sainte Communion nous obtient la persévérance dans la grâce de Dieu, méditation, affections et prières (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété au saint sacrement de l'Eucharistie, principalement pour les huit jours qui précèdent la fête du Saint-Sacrement (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété au saint sacrement de l'Eucharistie pour chaque jour de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "441-443 (vues 458-460)"
+  },
+  "latin": "",
+  "fichiers": [
+   "eucharistie-7-samedi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:eucharistie-octave",
+  "titre": "Le Saint-Sacrement, pour le dimanche ou le jour de l'octave : de la préparation et de l'action de grâces pour la Communion, méditation, affections et prières (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété au saint sacrement de l'Eucharistie, principalement pour les huit jours qui précèdent la fête du Saint-Sacrement (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété au saint sacrement de l'Eucharistie pour chaque jour de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "443-447 (vues 460-464)"
+  },
+  "latin": "",
+  "fichiers": [
+   "eucharistie-8-octave.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-1",
+  "titre": "Le Sacré Cœur de Jésus, première méditation : Cœur aimable de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "452-455 (vues 469-472)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-1.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-2",
+  "titre": "Le Sacré Cœur de Jésus, deuxième méditation : Cœur aimant de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "455-460 (vues 472-477)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-2.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-3",
+  "titre": "Le Sacré Cœur de Jésus, troisième méditation : Cœur désireux d'être aimé de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "460-464 (vues 477-481)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-3.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-4",
+  "titre": "Le Sacré Cœur de Jésus, quatrième méditation : Cœur souffrant de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "464-467 (vues 481-484)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-4.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-5",
+  "titre": "Le Sacré Cœur de Jésus, cinquième méditation : Cœur compatissant de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "467-470 (vues 484-487)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-5.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-6",
+  "titre": "Le Sacré Cœur de Jésus, sixième méditation : Cœur libéral de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "470-473 (vues 487-490)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-6.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-7",
+  "titre": "Le Sacré Cœur de Jésus, septième méditation : Cœur reconnaissant de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "473-476 (vues 490-493)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-7.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-8",
+  "titre": "Le Sacré Cœur de Jésus, huitième méditation : Cœur méprisé de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "476-480 (vues 493-497)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-8.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:sacre-coeur-9",
+  "titre": "Le Sacré Cœur de Jésus, neuvième méditation : Cœur fidèle de Jésus (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Exercice de piété envers le sacré Cœur de Jésus ; on peut le faire principalement pendant les neuf jours qui précèdent la fête du Sacré-Cœur (rubrique de l'édition).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété envers le sacré Cœur de Jésus, pour tous les jours de la semaine »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "480-484 (vues 497-501)"
+  },
+  "latin": "",
+  "fichiers": [
+   "sacre-coeur-9.md"
   ],
   "revision": 1
  }
