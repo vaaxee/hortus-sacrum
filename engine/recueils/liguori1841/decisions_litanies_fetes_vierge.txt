@@ -1,0 +1,46 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841) : « Neuf méditations sur les litanies
+# de Notre-Dame » (p. 484-510) et « Méditations pour les fêtes de la très-sainte Vierge » (p. 511-528) ; vues 501-545.
+# Même méthode que decisions_enfant_jesus.txt ; appels de note perdus rétablis d'après l'image, suite d'une note
+# reportée en tête de la page suivante recollée à sa note ; « << », « >> » de la couche Google rendus « « », « » ».
+# forme A | forme B | retenue | raison
+p. 485 | Icette | cette | cette | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+litanies-notre-dame-1.md | priez Jés us | — | priez Jésus | image
+litanies-notre-dame-1.md | pricz pour nous | — | priez pour nous | image
+p. 495 | I¹ | ' | ' | mot inconnu de la couche Google, lu par Tesseract
+litanies-notre-dame-4.md | Regardezdonc | — | Regardez donc | image
+p. 494 | elle commande : | — | elle commande[appel de note] : | image : appel de note perdu par la couche Google
+p. 498 | el | et | et | mot inconnu de la couche Google, lu par Tesseract
+litanies-notre-dame-5.md | la grâce de Dieu - II. Causa | — | la grâce de Dieu »
+
+## II. Causa | image
+p. 499 | Dieu mon sauveur ! | — | Dieu mon sauveur[appel de note] ! | image : appel de note perdu par la couche Google
+p. 497 | apporta la joie au monde, » | — | apporta la joie au monde[appel de note], » | image : appel de note perdu par la couche Google
+litanies-notre-dame-6.md | <<Ton cou | — | « Ton cou | image
+p. 500 | plus que Marie ? | — | plus que Marie[appel de note] ? | image : appel de note perdu par la couche Google
+p. 500 | 
+a Unam solam | — | 
+2 Unam solam | image : appel de note perdu par la couche Google
+p. 502 | temple d'or de la charité ; | — | temple d'or de la charité[appel de note] ; | image : appel de note perdu par la couche Google
+litanies-notre-dame-7.md | le rerevoir | — | le recevoir | image
+p. 505 | cette étoile de salut. | — | cette étoile de salut[appel de note]. | image : appel de note perdu par la couche Google
+p. 506 | v111 | vit | vit | mot inconnu de la couche Google, lu par Tesseract
+litanies-notre-dame-9.md | vous le vites incliner | — | vous le vîtes incliner | image
+p. 513 | je ne désire que⟨†⟩ le | — | je ne désire que le | image : appel de note perdu par la couche Google
+p. 513 | 
+
+29.
+
+ | — | 
+
+ | image : appel de note perdu par la couche Google
+fete-vierge-2-annonciation.md | pleine de grace | — | pleine de grâce | image
+p. 514 | le nom de Jésus. Que | — | le nom de Jésus[appel de note]. Que | image : appel de note perdu par la couche Google
+fete-vierge-3-visitation.md | visiter aussi imon âme | — | visiter aussi mon âme | image
+fete-vierge-3-visitation.md | Mon dme glorifie | — | Mon âme glorifie | image
+p. 516 | me sanctifier aussi. 7 ? | — | me sanctifier aussi. | image : appel de note perdu par la couche Google
+p. 517 | la bassesse de sa servante. | — | la bassesse de sa servante[appel de note]. | image : appel de note perdu par la couche Google
+fete-vierge-5-nativite.md | l'avantcourrière | — | l'avant-courrière | image
+p. 524 | yous | vous | vous | mot inconnu de la couche Google, lu par Tesseract
+fete-vierge-7-immaculee-conception.md | unjardinfermé | — | un jardin fermé | image
+p. 526 | péché ori-⟨†⟩ | — | péché ori- | image : appel de note perdu par la couche Google
+p. 526 | dans le sein de Marie, comme dit | — | dans le sein de Marie[appel de note], comme dit | image : appel de note perdu par la couche Google
