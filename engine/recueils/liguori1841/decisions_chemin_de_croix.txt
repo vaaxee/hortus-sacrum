@@ -1,0 +1,21 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), « Le Chemin de la Croix »,
+# p. 674-689 (vues 691-706). Lecture A : couche Google ; lecture B : Tesseract 5 (fra, psm 6) ; chaque page lue sur
+# l'image. Texte produit depuis la lecture A par corrections explicites : /scratchpad/outils/cdc.py (liste FIX), puis
+# mots contrôlés contre la lecture A (seuls restent les écarts ci-dessous).
+# forme A | forme B | retenue | raison
+p. 674 | Le Chemin de la Croix représente (romain) | — | *Le Chemin de la Croix* | image : italique ; avis en petit corps
+p. 676-689 | saluc / Maric / ctc. | salue / Marie / etc. | salue / Marie / etc. | image (lettres écrasées)
+p. 676 | jusqu'à ma mort je vous prie | — | jusqu'à ma mort : je vous prie | image : deux-points
+p. 678 | vous vez éprouvée / vore très-sainte / acablée | — | gardés | fautes de l'impression (image)
+p. 680 | peinės / je ine repens | péinés / ane | peines / je me repens | image
+p. 680 | perdre la vie, (refrain) | — | gardé | image : virgule
+p. 681 | deuxièmefois | deuxième lots | deuxième fois | espace
+p. 682 | moni cœur | mon | mon cœur | image
+p. 686, 687 | offense ; | offensé | offensé ; | image : accent
+p. 687 | mourirje | mourir je | mourir je | espace
+p. 687 | Vous bénissons | — | vous bénissons | image : minuscule
+p. 676-689 | IIC / IVe / Xe / XIC / XIVE STATION | — | IIᵉ … XIVᵉ Station. | image : chiffre romain + e supérieur
+p. 676-689 | Notre Père, etc. … Gloire au Père, etc. | — | en italique | image
+p. 676-689 | (titre de chaque station) | — | en italique | image
+p. 689 | cinq Pater, cinq ave et cinq Gloria Patri | — | *Pater*, *ave*, *Gloria Patri* | image : italique
+p. 689 | attachées, | — | attachées. | fin de pièce ; point écrasé sur l'image

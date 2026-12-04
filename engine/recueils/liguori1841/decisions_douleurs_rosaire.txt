@@ -1,0 +1,24 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), « Exercice de piété aux sept
+# douleurs de Marie » et « Courte explication des quinze mystères du Rosaire », p. 217-232 (vues 232-247).
+# Lecture A : couche Google ; lecture B : Tesseract 5 (fra, psm 6) ; chaque page lue sur l'image ; mots de la
+# transcription contrôlés contre la lecture A (seuls restent les écarts ci-dessous).
+# forme A | forme B | retenue | raison
+p. 217 | infàme | — | infâme | image
+p. 217 | Pater, Ave (romain) | — | *Pater*, *Ave* | image : italique
+p. 218 | Notre Père… Je vous salue Marie | — | en italique | image
+p. 219 | perdites / fites | — | perdîtes / fîtes | image : circonflexes
+p. 220 | Dicu | — | Dieu | image
+p. 221 | ladouleur / d'oùtre / fart / rassasies | — | la douleur / d'outre / fait / rassasiés | image (page tachée, relue à 300 dpi)
+p. 221 | nyert pour | — | ouvert pour | image à 300 dpi : « ouvert », lettres tachées
+p. 221 | âbles | — | âmes | image à 300 dpi
+p. 221, 224 | Bethleem | — | Bethléem | image : accent
+p. 222 | hel amour | — | bel amour | image
+p. 223 | 6 sainte Mère | ô | ô sainte Mère | image
+p. 223 | s'estfait / l'aimerde | — | s'est fait / l'aimer de | espaces
+p. 223-232 | (énoncé des mystères et « Priez… ») | — | en italique | image : italique
+p. 225 | vousfaire / troisjours / saiute | — | vous faire / trois jours / sainte | image
+p. 227 | « Je vous salue, roi des Juifs, et on lui donnait des soufflets | — | gardé | guillemet ouvrant sans guillemet fermant dans l'édition
+p. 228 | surcroîtde / d'effenses | — | surcroît de / d'offenses | image
+p. 229 | mourantpour | — | mourant pour | espace
+p. 231 | etfut | — | et fut | espace
+p. 232 | priez pour nous ; et avec | — | priez pour nous ; — et avec | image : tiret

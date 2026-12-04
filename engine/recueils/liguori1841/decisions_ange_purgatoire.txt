@@ -1,0 +1,22 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), « Exercice de piété envers l'Ange
+# gardien » et « Exercice de piété envers les âmes du purgatoire », p. 658-674 (vues 675-691). Lecture A : couche
+# Google ; lecture B : Tesseract 5 (fra, psm 6) ; pages lues sur l'image ; texte produit depuis la lecture A par
+# corrections explicites (/scratchpad/outils/purg.py, liste FIX) puis mots contrôlés contre la lecture A.
+# forme A | forme B | retenue | raison
+p. 659 | pécherez¹ (romain) | — | *Il ne vous quittera point lorsque vous pécherez*¹ | image : italique
+p. 660 | durant'toute | — | durant toute | tache
+p. 660 | voies ' (romain) | — | *Il a ordonné … voies*² | image : italique ; notes Exod. XXIII et Ps. XC en fin de pièce
+p. 661 | lejour / ámes | — | le jour / âmes | image
+p. 662 | méme | — | même | image
+p. 664 | (rubriques sous PRIÈRE) | — | en italique | image
+p. 665 | souffrites (crucifiement) | — | souffrîtes | image à 300 dpi (zoom) : circonflexe
+p. 665 | ayez-en pitié, (fin de ligne) | — | ayez-en pitié. | image : point écrasé, comme les autres répons
+p. 666 | mé rité / pardessus | — | mérité / par-dessus | coupure de ligne
+p. 666 | Un Pater et un Ave… couplet suivant : | — | italique, Pater et Ave en romain | image
+p. 666 | on récité | — | on récite | image
+p. 669 | mieux. que / secourcz-les | — | mieux que / secourez-les | image
+p. 670, 672 | offense ; / àmes / ames | — | offensé ; / âmes | image
+p. 670 | Jésus-Christ, (fin du sixième jour) | — | Jésus-Christ. | image : point
+p. 672 | hair | — | haïr | image à 300 dpi (zoom) : tréma
+p. 673 | commment / loin loin | — | gardés | fautes de l'impression (image)
+p. 667-674 | Pater, Ave. O doux Jésus, etc. | — | en italique | image
