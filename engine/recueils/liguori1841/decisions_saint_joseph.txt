@@ -1,0 +1,38 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841) : « Exercice de piété en l'honneur
+# de saint Joseph, pour chaque jour de la semaine » (p. 529-560, vues 546-577 ; l'instruction des p. 529-532 laissée
+# de côté). Même méthode que decisions_enfant_jesus.txt. Note d'indulgences de l'édition (Pie VII) gardée dans le
+# texte, non comptée.
+# forme A | forme B | retenue | raison
+p. 537 | 2º | 2 | 2 | mot inconnu de la couche Google, lu par Tesseract
+p. 537 | 3º | 3 | 3 | mot inconnu de la couche Google, lu par Tesseract
+p. 537 | 4º | 4 | 4 | mot inconnu de la couche Google, lu par Tesseract
+saint-joseph-priere.md | admis à cntendre | — | admis à entendre | image
+saint-joseph-priere.md | 
+
+2 Indulgence | — | 
+
+2º Indulgence | image
+saint-joseph-priere.md | 
+
+3 Pareille | — | 
+
+3º Pareille | image
+saint-joseph-priere.md | 
+
+4 Indulgence | — | 
+
+4º Indulgence | image
+saint-joseph-1-bethleem.md | notre Dieuenfant | — | notre Dieu enfant | image
+saint-joseph-2-egypte.md | etfuyez | — | et fuyez | image
+saint-joseph-2-egypte.md | laprompte | — | la prompte | image
+saint-joseph-3-perte-de-jesus.md | alors àgé | — | alors âgé | image
+saint-joseph-3-perte-de-jesus.md | zèle dela gloire | — | zèle de la gloire | image
+saint-joseph-5-amour-pour-marie.md | étaitDieu | — | était Dieu | image
+saint-joseph-5-amour-pour-marie.md | étéjugé | — | été jugé | image
+saint-joseph-6-mort.md | paro-les | — | paroles | image
+saint-joseph-6-mort.md | nourricicr | — | nourricier | image
+saint-joseph-6-mort.md | espère fairs une | — | espère faire une | image
+saint-joseph-6-mort.md | Ma Mère, no m | — | Ma Mère, ne m | image
+saint-joseph-7-gloire.md | ⚫eule vertu | — | seule vertu | image
+saint-joseph-7-gloire.md | c'està-dire | — | c'est-à-dire | image
+saint-joseph-7-gloire.md | possé.. der | — | posséder | image
