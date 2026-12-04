@@ -128,4 +128,4 @@ classement deviné (aucune entrée dans `dimensions-textes.json`). Détail des s
 
 | N° | Ouvrage | Fait | Écarté (déjà dans l'app ou hors genre) | Reste |
 |---|---|---|---|---|
-| 1 | S. Alphonse, Gaume 1841 | p. 11-27 (journée, 8 pièces) ; p. 28-36 (messe, méthode du B. Léonard) ; p. 50-71 (confession, communion, 3 pièces) ; p. 72-101 (aspirations au Saint-Sacrement) | Protestation pour bien mourir (déjà là) ; « Autres prières durant la sainte Messe » p. 36-49 (prières communes non attribuées) ; Visites au Saint-Sacrement p. 102-205 (recueil `liguori-visites` déjà dans l'app) | p. 206 et suivantes |
+| 1 | S. Alphonse, Gaume 1841 | p. 11-27 (journée, 8 pièces) ; p. 28-36 (messe, méthode du B. Léonard) ; p. 50-71 (confession, communion, 3 pièces) ; p. 72-101 (aspirations au Saint-Sacrement) ; p. 217-232 (sept douleurs, quinze mystères) | Protestation pour bien mourir (déjà là) ; « Autres prières durant la sainte Messe » p. 36-49 (prières communes non attribuées) ; Visites au Saint-Sacrement p. 102-205 (recueil `liguori-visites` déjà dans l'app) ; prières à Marie pour chaque jour p. 206-216 (`desgenettes:louanges-de-la-semaine`) | p. 233 et suivantes |

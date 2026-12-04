@@ -245,5 +245,43 @@
    "aspirations.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "liguori1841:sept-douleurs",
+  "titre": "Exercice de piété aux sept douleurs de Marie (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Sept prières de compassion, une par douleur, chacune suivie d'un Pater et d'un Ave et du quatrain « Que nos cœurs, ô Marie ! » ; verset et oraison des sept Douleurs. Indulgences de Benoît XIII rapportées par l'édition, non comptées (abrogées par l'Enchiridion de 1952).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Exercice de piété aux sept douleurs de Marie »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "217-222 (vues 232-237)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "sept-douleurs.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:quinze-mysteres-rosaire",
+  "titre": "Courte explication des quinze mystères du Rosaire (saint Alphonse de Liguori)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "Pour le Rosaire : pour chaque mystère, l'énoncé, une courte considération et la grâce à demander à Marie.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Courte explication des quinze mystères du Rosaire »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 (préface datée du couvent de Wittem, 25 mars 1841 ; aucune approbation imprimée dans le scan) ; scan Google, PDF de bibliotheque-catholique.com",
+   "page": "223-232 (vues 238-247)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "quinze-mysteres.md"
+  ],
+  "revision": 1
  }
 ]
