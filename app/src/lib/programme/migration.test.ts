@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { contenu } from '../db.ts';
-import type { ElementListe } from '../types.ts';
+import { DOUBLONS_LIGUORI1841, retraitDuLivre } from '../seed.ts';
+import type { ElementListe, Texte } from '../types.ts';
+import { SOURCE_VIDE } from '../types.ts';
 import { appliquerReglages, journee } from './journee.ts';
 import { CORRESPONDANCE, planifierMigration, traduireCoche } from './migration.ts';
 import { CALENDRIER, corps, PLAN, PROGRAMME } from './donnees-de-test.ts';
@@ -132,5 +134,47 @@ describe('bascule de l’ancienne liste', () => {
 		expect(traduireCoche('liste:petit-breviaire', PROGRAMME)).toBe('lec:office');
 		expect(traduireCoche('perso-1', PROGRAMME)).toBe('perso-1');
 		expect(traduireCoche('perso-1', PROGRAMME, new Set(['perso-1']))).toBe('perso:perso-1');
+	});
+});
+
+describe('retrait unique des doublons livrés (meta « doublons-liguori1841-retires »)', () => {
+	function texte(modifs: Partial<Texte> = {}, modifieLe = T): Texte {
+		const t: Texte = {
+			id: 'liguori1841:enfant-jesus-dimanche',
+			origine: 'officielle',
+			titre: 'L’Enfant Jésus, pour le dimanche',
+			partie: 'Prières de saint Alphonse',
+			categorie: '',
+			corps: 'La naissance de Jésus-Christ…',
+			latin: '',
+			usage: '',
+			indulgence: '',
+			source: SOURCE_VIDE,
+			ordre: 0,
+			creeLe: T,
+			modifieLe: T
+		};
+		t.original = contenu(t);
+		return { ...t, ...modifs, modifieLe };
+	}
+	const Q = '2026-12-04T10:00:00.000Z';
+
+	it('vise les sept méditations de l’Enfant Jésus, identifiants exacts', () => {
+		expect(DOUBLONS_LIGUORI1841).toHaveLength(7);
+		expect(DOUBLONS_LIGUORI1841).not.toContain('liguori1841:enfant-jesus-degres');
+		expect(DOUBLONS_LIGUORI1841.every((id) => id.startsWith('liguori1841:enfant-jesus-'))).toBe(true);
+	});
+	it('met à la corbeille un texte livré jamais touché', () => {
+		expect(retraitDuLivre(texte(), Q)?.supprimeLe).toBe(Q);
+	});
+	it('ne retire pas un texte modifié par l’utilisateur', () => {
+		expect(retraitDuLivre(texte({ corps: 'Mon texte' }, '2026-12-01T00:00:00.000Z'), Q)).toBeNull();
+	});
+	it('retire un texte seulement reclassé (contenu inchangé)', () => {
+		expect(retraitDuLivre(texte({ etiquettes: ['matin'] }, '2026-12-01T00:00:00.000Z'), Q)?.supprimeLe).toBe(Q);
+	});
+	it('ignore un texte absent ou déjà à la corbeille', () => {
+		expect(retraitDuLivre(undefined, Q)).toBeNull();
+		expect(retraitDuLivre(texte({ supprimeLe: '2026-12-02T00:00:00.000Z' }), Q)).toBeNull();
 	});
 });

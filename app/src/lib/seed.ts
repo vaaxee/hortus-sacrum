@@ -36,6 +36,7 @@ export async function amorcer(fetchFn: typeof fetch = fetch): Promise<void> {
 	await textesDesDevotions();
 	await etiquettesEnDimensions();
 	await retirerPagesComposees();
+	await retirerDoublonsLiguori1841();
 	const programme = await chargerProgramme(fetchFn);
 	if (programme) await basculer(programme);
 }
@@ -107,13 +108,42 @@ const PAGES_COMPOSEES = [
 	'hortus:chapelet-glorieux'
 ];
 async function retirerPagesComposees(): Promise<void> {
-	if (await db.meta.get('pages-composees-retirees')) return;
-	for (const id of PAGES_COMPOSEES) {
-		const t = await db.textes.get(id);
-		if (t && !t.supprimeLe && (t.modifieLe === DEPART || t.original === contenu(t)))
-			await db.textes.put({ ...t, supprimeLe: new Date().toISOString() });
+	await retirerUneFois('pages-composees-retirees', PAGES_COMPOSEES);
+}
+
+/**
+ * Méditations de l'Enfant Jésus (Gaume 1841) livrées par la PR #122, retirées ensuite : ce sont les mêmes textes que
+ * `liguori:meditations-noel-epiphanie` dans une autre traduction (règle : ignorer ce que l'app a déjà).
+ */
+export const DOUBLONS_LIGUORI1841 = [
+	'liguori1841:enfant-jesus-dimanche',
+	'liguori1841:enfant-jesus-lundi',
+	'liguori1841:enfant-jesus-mardi',
+	'liguori1841:enfant-jesus-mercredi',
+	'liguori1841:enfant-jesus-jeudi',
+	'liguori1841:enfant-jesus-vendredi',
+	'liguori1841:enfant-jesus-samedi'
+];
+async function retirerDoublonsLiguori1841(): Promise<void> {
+	await retirerUneFois('doublons-liguori1841-retires', DOUBLONS_LIGUORI1841);
+}
+
+/** Le texte livré à retirer (supprimeLe posé), ou null : absent, déjà supprimé, ou modifié par l'utilisateur. */
+export function retraitDuLivre(t: Texte | undefined, quand: string): Texte | null {
+	if (!t || t.supprimeLe) return null;
+	if (t.modifieLe !== DEPART && t.original !== contenu(t)) return null;
+	return { ...t, supprimeLe: quand };
+}
+
+/** Migration unique (meta `cle`) : retire de la base locale les textes livrés `ids` que l'utilisateur n'a pas modifiés. */
+async function retirerUneFois(cle: string, ids: string[]): Promise<void> {
+	if (await db.meta.get(cle)) return;
+	const quand = new Date().toISOString();
+	for (const id of ids) {
+		const r = retraitDuLivre(await db.textes.get(id), quand);
+		if (r) await db.textes.put(r);
 	}
-	await db.meta.put({ cle: 'pages-composees-retirees', valeur: true });
+	await db.meta.put({ cle, valeur: true });
 }
 
 /** Une seule fois (meta « profil-rappels ») : les anniversaires du profil spirituel déjà saisis reçoivent le rappel la veille. */

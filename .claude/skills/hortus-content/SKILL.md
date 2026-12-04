@@ -46,7 +46,10 @@ dans les durées. Rendu par `app/src/lib/markup.ts` (seul usage de `{@html}`).
 - Recueils : relus à chaque lancement.
 - Programme : donnée livrée + surcouche Dexie ; jamais de migration destructive sans archivage (historique des versions,
   corbeille).
-- Un texte retiré : corbeille si non modifié, jamais suppression sèche.
+- Un texte retiré : corbeille si non modifié, jamais suppression sèche. L'ôter de `sources.json` ne l'efface pas des
+  appareils qui l'ont reçu : ajouter dans `seed.ts` une migration unique `retirerUneFois('<meta>', [ids exacts])`
+  (modèle : `retirerPagesComposees`, `retirerDoublonsLiguori1841`), qui pose `supprimeLe` seulement si
+  `retraitDuLivre` le permet (texte non modifié), et un test dans `programme/migration.test.ts`.
 
 ## Après chaque ajout
 
