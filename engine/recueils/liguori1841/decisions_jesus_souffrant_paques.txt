@@ -1,0 +1,66 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841) : « Exercice de piété envers Jésus
+# souffrant » (p. 350-385), « Petite couronne en l'honneur des cinq plaies » (p. 386-388), « Exercice de piété pour
+# les fêtes de Pâques » (p. 389-396) ; vues 367-413. Même méthode que decisions_enfant_jesus.txt (couche Google
+# recadrée sur la colonne de texte pour écarter le transparent de la page voisine, p. 370, 379, 384, 396 ; Tesseract
+# fra et lat+fra ; écarts et mots inconnus vus sur l'image). « — ℟. Ayez pitié » : la couche Google lit « -R. »,
+# « B. », « — R ). » ; rétabli d'après l'image (p. 351-352).
+# forme A | forme B | retenue | raison
+p. 353 | yu | vu | vu | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+jesus-souffrant-priere.md | conduit commé | — | conduit comme | image
+jesus-souffrant-priere.md | dans le sepulcre | — | dans le sépulcre | image
+jesus-souffrant-priere.md | y. Il s'est vraiment | — | ℣. Il s'est vraiment | image
+jesus-souffrant-priere.md | Amen..-― Ainsi | — | Amen. — Ainsi | image
+jesus-souffrant-priere.md | . Et il a pris | — | R. Et il a pris | image
+p. 359 | past | pas | pas | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+jesus-souffrant-1-dimanche.md | gibet infàme | — | gibet infâme | image
+p. 354 | dit saint Jean 2 et | — | dit saint Jean, et | image : appel de note perdu par la couche Google
+p. 359 | loin de moi. | — | loin de moi[appel de note]. | image : appel de note perdu par la couche Google
+jesus-souffrant-2-lundi.md | J'ai done affl | — | J'ai donc affl | image
+jesus-souffrant-2-lundi.md | Mon áme | — | Mon âme | image
+jesus-souffrant-2-lundi.md | Gethsemani | — | Gethsémani | image
+jesus-souffrant-2-lundi.md | sangqui | — | sang qui | image
+jesus-souffrant-2-lundi.md | seprosterna | — | se prosterna | image
+jesus-souffrant-3-mardi.md | estvraiment | — | est vraiment | image
+jesus-souffrant-3-mardi.md | toutpuissant | — | tout-puissant | image
+jesus-souffrant-3-mardi.md | sejettent | — | se jettent | image
+p. 368 | le fut fouetter. | — | le fut fouetter[appel de note]. | image : appel de note perdu par la couche Google
+jesus-souffrant-4-mercredi.md | ; inais | — | ; mais | image
+jesus-souffrant-4-mercredi.md | sejettent | — | se jettent | image
+p. 370 | chairs sacrées ! | — | chairs sacrées[appel de note] ! | image : appel de note perdu par la couche Google
+p. 373 | se renou-⟨†⟩ | — | se renou- | image : appel de note perdu par la couche Google
+jesus-souffrant-5-jeudi.md | le roscau | — | le roseau | image
+jesus-souffrant-5-jeudi.md | nos ames | — | nos âmes | image
+p. 376 | Voilà l'homme, | — | Voilà l'homme[appel de note], | image : appel de note perdu par la couche Google
+p. 376 | cru1 Ecce homo. Joan. xix, 5. 2
+
+Sanguis | — | cru-
+1 Ecce homo. Joan. xix, 5.
+2 Sanguis | image : appel de note perdu par la couche Google
+jesus-souffrant-6-vendredi.md | que çe  | — | que ce  | image
+jesus-souffrant-6-vendredi.md | m'atant | — | m'a tant | image
+jesus-souffrant-6-vendredi.md | "Ah ! mon Rédémpteur | — | Ah ! mon Rédémpteur | image
+jesus-souffrant-7-samedi.md | luiméme | — | lui-même | image
+jesus-souffrant-7-samedi.md | s'appnie | — | s'appuie | image
+jesus-souffrant-7-samedi.md | ma vie, Permets | — | ma vie,
+Permets | image
+jesus-souffrant-7-samedi.md | suppli-ce | — | supplice | image
+cinq-plaies.md | Notre Père.. Je vous salue Marie.. Gloire au Père.... | — | *Notre Père.. Je vous salue Marie.. Gloire au Père....* | image
+cinq-plaies.md | Par vos douleurs et vos blessures, Seigneur, calmez votre courroux :
+Par vos ardeurs si pures, Ayez pitié de nous. | — | Par vos douleurs et vos blessures,
+Seigneur, calmez votre courroux :
+Par vos ardeurs si pures,
+Ayez pitié de nous. | image
+cinq-plaies.md | pour mai. | — | pour moi. | image
+cinq-plaies.md | d'avoir bien. voulu | — | d'avoir bien voulu | image
+cinq-plaies.md | souffrir cette, nouvelle | — | souffrir cette nouvelle | image
+paques-1-jour.md | souffran-ce | — | souffrance | image
+p. 389 | à ceux qui l'aiment | — | à ceux qui l'aiment[appel de note] | image : appel de note perdu par la couche Google
+p. 392 | patric | patrie | patrie | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+paques-2-lundi.md | cette cité dé-.
+
+licieuse | — | cette cité délicieuse | image
+p. 393 | veux aimer 1 que | — | veux aimer que | image : appel de note perdu par la couche Google
+p. 396 | changeront même2 en | — | changeront même en | image : appel de note perdu par la couche Google
+p. 396 | Marie
+
+1.1 nous attend | — | Marie nous attend | image : appel de note perdu par la couche Google
