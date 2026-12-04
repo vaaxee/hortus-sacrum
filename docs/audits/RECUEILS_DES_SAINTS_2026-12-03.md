@@ -120,7 +120,7 @@ Transcription dans la bibliothèque (Prières) seulement, sans ligne dans `progr
 3 déc. : « tout dans prières, rien n'est intégré ») : d'abord le n° 1 (Gaume 1841, scan complet), par rubriques, en
 écartant ce que l'app a déjà ; le n° 2 dès que l'utilisateur fournit un scan.
 
-## 6. Avancement (branche `claude/recueils-saints`)
+## 6. Avancement (branches `claude/recueils-saints`, puis `claude/recueils-saints-2`)
 
 Pièces versées dans la bibliothèque seulement (`data/prieres/sources.json`), sans ligne dans `programme.json`,
 classement deviné (aucune entrée dans `dimensions-textes.json`). Détail des sources : `SOURCES_UTILISEES.md`, section
@@ -129,4 +129,4 @@ classement deviné (aucune entrée dans `dimensions-textes.json`). Détail des s
 | N° | Ouvrage | Fait | Écarté (déjà dans l'app ou hors genre) | Reste |
 |---|---|---|---|---|
 | 1 | S. Alphonse, Gaume 1841 | p. 11-27 (journée, 8 pièces) ; p. 28-36 (messe, méthode du B. Léonard) ; p. 50-71 (confession, communion, 3 pièces) ; p. 72-101 (aspirations au Saint-Sacrement) ; p. 217-232 (sept douleurs, quinze mystères) ; p. 658-674 (ange gardien, âmes du purgatoire) ; p. 674-689 (chemin de la croix) ; p. 690-698 (litanies de la Trinité, du Saint-Esprit, des saints Anges) | Protestation pour bien mourir (déjà là) ; « Autres prières durant la sainte Messe » p. 36-49 (prières communes non attribuées) ; Visites au Saint-Sacrement p. 102-205 (recueil `liguori-visites` déjà dans l'app) ; prières à Marie pour chaque jour p. 206-216 (`desgenettes:louanges-de-la-semaine`) | p. 233-673 (instruction sur la méditation, manière de converser avec Dieu, méditations et exercices de la semaine, neuvaine de sainte Thérèse, pratique de la perfection) ; litanies du Saint-Sacrement et du Sacré-Cœur p. 699-705 (à comparer avec `fervent:litanies-saint-sacrement` et `beringer:litanies-sacre-coeur`), de saint Antoine de Padoue et de saint Alphonse p. 708-713 ; psaumes de la pénitence, litanies des saints, vêpres et complies (liturgie commune) |
-| 3 | S. Jean Eudes, *Œuvres complètes*, t. II, 1906 | Exercice de piété, I. Exercice pour le matin, p. 291-299 (`eudes1906:exercice-du-matin`) | — | Exercice de piété : II-V (journée, soir, confession et communion, actes en tout temps, p. 300-321 environ) et suite ; exercice pour les malades et moribonds (p. 247-270) ; t. I (*Royaume de Jésus*) |
+| 3 | S. Jean Eudes, *Œuvres complètes*, t. II, 1906 | Exercice de piété, I. Exercice pour le matin, p. 291-299 (`eudes1906:exercice-du-matin`) ; II-V, p. 300-321 (journée, soir, confession et communion, trois actes en tout temps : 4 pièces) | — | Exercice de piété VI-X (moyens de salut, paradis de la terre, prière en famille, salutations à la Vierge et aux Sacrés Cœurs, p. 322-367) ; exercice pour les malades et moribonds (p. 247-270) ; t. I (*Royaume de Jésus*) |
