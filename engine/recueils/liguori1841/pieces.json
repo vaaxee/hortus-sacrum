@@ -1613,5 +1613,81 @@
    "therese-10-fete.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "liguori1841:litanies-saint-sacrement",
+  "titre": "Litanies du Saint-Sacrement, pour le jeudi (livre de saint Alphonse)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Litanies du très-saint Sacrement, pour le jeudi »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "699-701 (vues 716-718)"
+  },
+  "latin": "",
+  "fichiers": [
+   "litanies-saint-sacrement.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:litanies-sacre-coeur",
+  "titre": "Litanies du sacré Cœur de Jésus, pour le vendredi, avec la prière pour les dévoués au sacré Cœur (livre de saint Alphonse)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Litanies du sacré Cœur de Jésus, pour le vendredi »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "702-704 (vues 719-721)"
+  },
+  "latin": "",
+  "fichiers": [
+   "litanies-sacre-coeur.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:litanies-saint-antoine",
+  "titre": "Litanies de saint Antoine de Padoue (livre de saint Alphonse)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Litanies de saint Antoine de Padoue »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "708-711 (vues 725-728)"
+  },
+  "latin": "",
+  "fichiers": [
+   "litanies-saint-antoine.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori1841:litanies-saint-alphonse",
+  "titre": "Litanies de saint Alphonse-Marie de Liguori, avec la prière à saint Alphonse (livre de saint Alphonse)",
+  "partie": "Prières de saint Alphonse",
+  "categorie": "",
+  "usage": "",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Livre de prières et de méditations tirées de S. Alphonse-Marie de Liguori, évêque de Sainte-Agathe-des-Goths, traduit et mis en ordre par un prêtre de la même Congrégation, « Litanies de saint Alphonse-Marie de Liguori »",
+   "edition": "2e édition, Paris, Gaume frères, 1841 ; scan Google, PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Saint%20Alphonse%20de%20Liguori%20-%20Livre%20de%20pri%c3%a8res%20et%20de%20m%c3%a9ditations.pdf",
+   "page": "711-713 (vues 728-730)"
+  },
+  "latin": "",
+  "fichiers": [
+   "litanies-saint-alphonse.md"
+  ],
+  "revision": 1
  }
 ]

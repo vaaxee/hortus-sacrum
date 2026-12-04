@@ -1,0 +1,12 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), litanies du Saint-Sacrement (jeudi),
+# du sacré Cœur (vendredi), de saint Antoine de Padoue et de saint Alphonse, p. 699-713 (vues 716-730). Pages à deux
+# colonnes : transcription faite sur l'image de chaque page (rendu 300 dpi), une invocation par ligne (renfoncement =
+# suite de l'invocation), puis contrôle mot à mot contre la couche Google répartie par colonne ; abréviations de
+# l'édition gardées (« ayez p. », « pr. », « n. v. pr. »).
+# Écarts : la couche Google colle ou coupe les mots en fin de ligne (« délivreznous », « cetrèssaint », « mon de »),
+# mêle parfois les deux colonnes (« Festin délicieux où les anLien de charité ») : texte retenu d'après l'image.
+# Graphies gardées : « Pénétré d'un vive douleur » (p. 712), « austérités inouies » (p. 712), « Jésus-christ »
+# (p. 710), « Ainsi-soit-il » (p. 704).
+# Non reprises : litanies de la sainte Vierge, de saint Joseph et pour la bonne mort (déjà dans l'app) ; les litanies
+# du Saint-Sacrement et du Sacré-Cœur de l'app (fervent:litanies-saint-sacrement, beringer:litanies-sacre-coeur) sont
+# d'autres textes.
