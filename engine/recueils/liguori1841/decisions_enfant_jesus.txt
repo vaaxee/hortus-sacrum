@@ -1,3 +1,4 @@
+# Seule la prière des Degrés de l'enfance est gardée : les sept méditations de l'exercice sont déjà dans l'app (liguori:meditations-noel-epiphanie, autre traduction).
 # Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), « Exercice de piété en l'honneur
 # de l'Enfant Jésus, pour chaque jour de la semaine », p. 319-349 (vues 336-366). Lecture A : couche texte Google
 # (pdftotext -layout) ; lecture B : Tesseract 5 fra --psm 6, 300 dpi ; lecture C : Tesseract lat+fra (notes latines).
@@ -14,18 +15,3 @@ enfant-jesus-degres.md | voya ge | — | voyage | image
 enfant-jesus-degres.md | Ó Jésus | — | O Jésus | image
 enfant-jesus-degres.md | cou ché | — | couché | image
 enfant-jesus-degres.md | les saints. Mystères | — | les saints Mystères | image
-enfant-jesus-1-dimanche.md | ô non doux | — | ô mon doux | image
-enfant-jesus-1-dimanche.md | non limebo | — | non timebo | image
-enfant-jesus-1-dimanche.md | Ô souverain | — | ô souverain | image
-enfant-jesus-1-dimanche.md | notre ali ment | — | notre aliment | image
-enfant-jesus-1-dimanche.md | à nousmêmes | — | à nous-mêmes | image
-p. 324 | de sa miséricorde, | — | de sa miséricorde[appel de note], | image : appel de note perdu par la couche Google
-p. 326 | péchés du monde | — | péchés du monde[appel de note] | image : appel de note perdu par la couche Google
-enfant-jesus-2-lundi.md | toutle monde | — | tout le monde | image
-p. 328 | pour sa divine Majesté. | — | pour sa divine Majesté[appel de note]. | image : appel de note perdu par la couche Google
-enfant-jesus-3-mardi.md | àmon tour | — | à mon tour | image
-enfant-jesus-4-mercredi.md | sejeta | — | se jeta | image
-enfant-jesus-4-mercredi.md | cousolation | — | consolation | image
-p. 340 | Je dors et mon cœur veille. | — | Je dors et mon cœur veille[appel de note]. | image : appel de note perdu par la couche Google
-p. 343 | xx | x1 | x1 | mot inconnu de la couche Google, lu par Tesseract
-p. 346 | tous les noms. | — | tous les noms[appel de note]. | image : appel de note perdu par la couche Google

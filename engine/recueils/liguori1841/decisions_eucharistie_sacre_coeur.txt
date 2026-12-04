@@ -1,43 +1,11 @@
-# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841) : exercices de piété au Saint-Esprit
-# (p. 397-422), au saint sacrement de l'Eucharistie (p. 423-446), envers le sacré Cœur de Jésus (neuf méditations,
-# p. 452-483 ; l'instruction « Sur la dévotion envers le Cœur adorable de Jésus », p. 447-451, laissée de côté) ;
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841) : exercices de piété
+# au saint sacrement de l'Eucharistie (p. 423-446), envers le sacré Cœur de Jésus (neuf méditations,
+# p. 452-483, méditations seules : les affections et prières sont déjà dans l'app, liguori:neuvaine-sacre-coeur ; l'instruction « Sur la dévotion envers le Cœur adorable de Jésus », p. 447-451, laissée de côté) ;
 # vues 414-500. Même méthode que decisions_enfant_jesus.txt et decisions_jesus_souffrant_paques.txt. Appels de note
 # perdus rétablis d'après l'image ; notes reportées sur la page suivante appariées dans l'ordre ; note de la p. 457
 # (« Qui manducat meam carnem… ») absente de la couche Google, lue sur l'image ; appel « le dos ¹ » de la p. 428 sans
-# note imprimée, ôté. Coquilles de l'édition corrigées et signalées (« pous ai chassé », p. 414).
+# note imprimée, ôté. Coquilles de l'édition corrigées et signalées (« inposer », p. 459).
 # forme A | forme B | retenue | raison
-p. 398 | XI | x1 | x1 | mot inconnu de la couche Google, lu par Tesseract
-p. 401 | éclairc | éclaire | éclaire | mot inconnu de la couche Google, lu par Tesseract
-saint-esprit-01-dimanche.md | son antel : | — | son autel : | image
-saint-esprit-01-dimanche.md | brúlera | — | brûlera | image
-p. 400 | échauffez ce qui est froid ! | — | échauffez ce qui est froid[appel de note] ! | image : appel de note perdu par la couche Google
-p. 405 | Riga | Rira | Rira | mot inconnu de la couche Google, lu par Tesseract
-saint-esprit-03-mardi.md | desfleuves | — | des fleuves | image
-saint-esprit-03-mardi.md | c'est-àdire | — | c'est-à-dire | image
-p. 404 | source d'eau vive, | — | source d'eau vive[appel de note], | image : appel de note perdu par la couche Google
-p. 406 | modère la chaleur. | — | modère la chaleur[appel de note]. | image : appel de note perdu par la couche Google
-saint-esprit-04-mercredi.md | tombedans | — | tombe dans | image
-saint-esprit-04-mercredi.md | Donnez-inoi | — | Donnez-moi | image
-p. 408 | dans l'affliction : | — | dans l'affliction[appel de note] : | image : appel de note perdu par la couche Google
-p. 410 | vIII | vit | vit | mot inconnu de la couche Google, lu par Tesseract
-saint-esprit-05-jeudi.md | Parlez, Scigneur | — | Parlez, Seigneur | image
-saint-esprit-06-vendredi.md | résiste à la ort, | — | résiste à la mort, | image
-p. 412 | toujours
-
-3 en vous³ | — | toujours en vous³ | image : appel de note perdu par la couche Google
-p. 412 | demeure en Dieu, et Dieu en lui. | — | demeure en Dieu, et Dieu en lui[appel de note]. | image : appel de note perdu par la couche Google
-saint-esprit-07-samedi.md | je pous ai chassé | — | je vous ai chassé | image
-p. 413 | Jésus est jaloux : | — | Jésus est jaloux[appel de note] : | image : appel de note perdu par la couche Google
-p. 413 | 
-a Zelotypus | — | 
-2 Zelotypus | image : appel de note perdu par la couche Google
-saint-esprit-08-pentecote.md | les chaines de votre | — | les chaînes de votre | image
-p. 415 | qui nous unit à Dieu. | — | qui nous unit à Dieu[appel de note]. | image : appel de note perdu par la couche Google
-p. 416 | captive fille de Sion. | — | captive fille de Sion[appel de note]. | image : appel de note perdu par la couche Google
-p. 418 | 
-coeur demande. | — | 
-coeur demande[appel de note]. | image : appel de note perdu par la couche Google
-p. 420 | vivent dans les délices. | — | vivent dans les délices[appel de note]. | image : appel de note perdu par la couche Google
 p. 425 | done | donc | donc | mot inconnu de la couche Google, lu par Tesseract
 eucharistie-1-dimanche.md | vousjusqu'à | — | vous jusqu'à | image
 eucharistie-2-lundi.md | qui étes fatigués et qui étes | — | qui êtes fatigués et qui êtes | image
@@ -56,6 +24,7 @@ eucharistie-6-vendredi.md | faitesyous | — | faites-vous | image
 eucharistie-7-samedi.md | quisuis | — | qui suis | image
 eucharistie-7-samedi.md | mefortifie | — | me fortifie | image
 p. 443 | 
+
 du. Non, je | — | 
 du[appel de note]. Non, je | image : appel de note perdu par la couche Google
 p. 442 | c. 2
