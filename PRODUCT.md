@@ -2,8 +2,8 @@
 
 <!-- impeccable:product-schema 1 -->
 
-> Fiche rédigée le 22 novembre 2026 par l'agent Esthétique, **à relire par l'utilisateur** (décision du 22 nov. : « je
-> rédige, vous relisez »). Tout vient des documents du dépôt (`docs/cahier/SPEC.md`, `docs/cahier/CONTEXTE.md`,
+> Fiche rédigée le 22 novembre 2026 par l'agent Esthétique, **adoptée le 8 décembre 2026** : l'utilisateur a délégué la
+> relecture (« débrouille-toi »). Tout vient des documents du dépôt (`docs/cahier/SPEC.md`, `docs/cahier/CONTEXTE.md`,
 > `docs/REPRISE.md`, `CLAUDE.md`) ; rien n'a été obtenu par questionnaire. Ce que ces documents ne disent pas est posé en
 > **question ouverte** (dernière section), jamais deviné. En cas de désaccord, la SPEC et les décisions explicites de
 > l'utilisateur priment sur cette fiche (CLAUDE.md § 21).
@@ -135,5 +135,5 @@ Donner chaque jour, sur le téléphone, **ce qu'il y a à prier aujourd'hui et p
 5. **Impression** : toujours la **charte des livrets**, quelle que soit la direction choisie.
 6. **Langue de l'interface** : question non tranchée ; le français reste la seule langue de l'interface.
 
-Le reste de cette fiche (nom « Le livre d'heures », règles nommées de `DESIGN.md`) attend encore la relecture de
-l'utilisateur.
+Le reste de cette fiche (nom « Le livre d'heures », règles nommées de `DESIGN.md`) est adopté le 8 décembre 2026, la
+relecture ayant été déléguée par l'utilisateur. Toute décision explicite de l'utilisateur prime sur ces fiches.

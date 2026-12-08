@@ -13,7 +13,7 @@ décidé (à ne pas redemander) et ce qui reste à faire, dans l'ordre.
 - **Autonomie.** L'utilisateur autorise la fusion des PR vertes. « Verte » veut dire : la chaîne `hortus-qa` passe
   (`npm run check`, `lint`, `test`, `build`, puis Playwright `--trace off`), et le déploiement de prévisualisation
   Vercel de la PR est en `success`. Ne fusionner qu'après avoir vérifié ces deux points.
-- **PR #63** (`PRODUCT.md`, `DESIGN.md`) : en brouillon, **ne pas fusionner** avant la relecture de l'utilisateur.
+- **PR #63** (`PRODUCT.md`, `DESIGN.md`) : fusionnée le 8 déc. 2026, relecture déléguée par l'utilisateur.
 - **Questions.** Poser les questions de fond avec AskUserQuestion, en proposant une option recommandée. Ne jamais
   intégrer une prière de remplacement ou un nouveau placement au programme sans son accord. L'ajout de sources
   (pièces dans `sources.json`) peut se faire sans attendre.
@@ -209,7 +209,6 @@ Décisions antérieures, rappelées dans `REPRISE.md` :
 - **Relire** :
   - les classements marqués « devinés » dans `dimensions-textes.json`, ajoutés par les PR #80 à #85 (D2) ;
   - les traductions de travail (audits `ARCHICONFRERIES_EN`, `ARCHICONFRERIES_LOT_B`) ;
-  - la PR #63.
 
 ## 5. En fin de session
 
