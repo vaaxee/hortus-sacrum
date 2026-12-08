@@ -1,0 +1,144 @@
+# Œuvres complètes du vénérable Jean Eudes, t. I, Le Royaume de Jésus (Paris, Beauchesne, 1905), 2e et 3e parties.
+# Même méthode que decisions_premiere_partie.txt (trois lectures, désaccords sur l'image, chaque page relue à 110 dpi ;
+# l'oraison latine du § XLVII, très mal lue par les deux machines, est recopiée sur l'image agrandie).
+# Notes de bas de page de l'édition non reprises (dont trois longues notes doctrinales des éditeurs au § XX).
+# page ou fichier | forme lue | retenue | raison
+# elevation-martyre.md (p. 297-304 (vues 341-348))
+p. 297 | Otrès | O très (lettrine O collée au mot suivant) | automatique
+p. 298 | tunt | tant (T = TL) | deux lectures Tesseract contre la couche Google
+p. 298 | gloriliés | glorifiés | automatique
+p. 298 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 299 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 300 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 300 | ofiririons | offririons | automatique
+p. 301 | co-urs | cœurs (T = TL) | deux lectures Tesseract contre la couche Google
+p. 301 | ee | ce | automatique
+p. 301 | hénédielions | bénédictions (T = TL) | deux lectures Tesseract contre la couche Google
+p. 301 | el | et | automatique
+p. 301 | soulfrir | souffrir (T = TL) | deux lectures Tesseract contre la couche Google
+p. 301 | Heine | Reine (T = TL) | deux lectures Tesseract contre la couche Google
+p. 304 | Spiiitus | Spiritus (T = TL) | deux lectures Tesseract contre la couche Google
+elevation-martyre.md | "jusqu'à la lin du inonde. lit vous cherchez" | "jusqu'à la fin du monde. Et vous cherchez" | image
+elevation-martyre.md | 'Nous voici, ù bon Jésus' | 'Nous voici, ô bon Jésus' | image
+elevation-martyre.md | 'tout prêts. moyennant' | 'tout prêts, moyennant' | image
+elevation-martyre.md | 'de toute notre àme' | 'de toute notre âme' | image
+elevation-martyre.md | "très grandi'miséricorde" | 'très grande miséricorde' | image
+elevation-martyre.md | "jusqu'à la tète. Hélas !" | "jusqu'à la tête. Hélas !" | image
+elevation-martyre.md | 'Ah bon Jésus, que vous rendrons-nous' | 'Ah ! bon Jésus, que vous rendrons-nous' | image
+elevation-martyre.md | "pour 'notre sujet" | 'pour notre sujet' | image
+elevation-martyre.md | 'qui ont été. sont et seront' | 'qui ont été, sont et seront' | image
+elevation-martyre.md | 'siècles passé», présents' | 'siècles passés, présents' | image
+elevation-martyre.md | "Ali ! le très unique amour de nos cœurs, qui fera que nous nous voyions tout routes «le \\oliv fàjBg, et loulcouverts de plaies et de douleurs pour l'amour de vo" | "Ah ! le très unique amour de nos cœurs, qui fera que nous nous voyions tout rouges de votre sang, et tout couverts de plaies et de douleurs pour l'amour de vous" | image
+elevation-martyre.md | 'sacrifiés à voire pur amour ! O feux, ô llammes, ù glaives' | 'sacrifiés à votre pur amour ! O feux, ô flammes, ô glaives' | image
+elevation-martyre.md | "('est de quoi nous vous supplions très humblement el 1res instamment" | "C'est de quoi nous vous supplions très humblement et très instamment" | image
+elevation-martyre.md | 'par le 1res grand amour' | 'par le très grand amour' | image
+elevation-martyre.md | 'et en Minime partout ce que vous aimez' | 'et en somme par tout ce que vous aimez' | image
+elevation-martyre.md | 'Ilendez-nous dignes' | 'Rendez-nous dignes' | image
+elevation-martyre.md | 'pour cet efïet donnez-nous' | 'pour cet effet donnez-nous' | image
+elevation-martyre.md | 'forts et cons-» tants' | 'forts et constants' | image
+elevation-martyre.md | '\n\nMère de Jésus, Reine de tous les Martyrs' | '\n\nO Mère de Jésus, Reine de tous les Martyrs' | image
+elevation-martyre.md | 'pur amour.\n\nfaitemént votre très sainte vie' | "pur amour.\n\nEnfin, ô très aimable Jésus, faites, s'il vous plaît, que désormais nous vivions d'une vie qui aille imitant parfaitement votre très sainte vie" | image
+elevation-martyre.md | fin de la pièce après « ## XLVII. — Oraison en l'honneur de tous les saints Martyrs. » | image
+# elevations-commencement-annee.md (p. 306-309 (vues 350-353))
+p. 306 | VJII | VIF | automatique
+p. 307 | lout | tout | automatique
+p. 307 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 307 | m'aijner | m'aimer | automatique
+p. 307 | cboses | choses | automatique
+p. 307 | Koi | Roi (T = TL) | deux lectures Tesseract contre la couche Google
+p. 308 | cheç | cher (T = TL) | deux lectures Tesseract contre la couche Google
+p. 309 | àmc | âme (T = TL) | deux lectures Tesseract contre la couche Google
+p. 309 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 309 | prii'z | priez (T = TL) | deux lectures Tesseract contre la couche Google
+p. 310 | Vrous | Ne | automatique
+p. 310 | toule | toute | automatique
+elevations-commencement-annee.md | '\n\nJésus, mon Seigneur, je vous adore' | '\n\nO Jésus, mon Seigneur, je vous adore' | image
+elevations-commencement-annee.md | 'et dispositions * « Qui Ghristusy mortuus est pro nobis, ut sive vigilemus, sine dormiamus, simul cum illo vivamus. » Thés. Y, 10.\n\nsaintes de votre âme' | 'et dispositions saintes de votre âme' | image
+elevations-commencement-annee.md | 'toutes ces cboses.\n\nJésus, je me donne' | 'toutes ces choses.\n\nO Jésus, je me donne' | image
+elevations-commencement-annee.md | 'ô Jésus., tout' | 'ô Jésus, tout' | image
+elevations-commencement-annee.md | '\n\nVierge sainte, Mère de mon Dieu' | '\n\nO Vierge sainte, Mère de mon Dieu' | image
+elevations-commencement-annee.md | 'cet instant, ù Vierge sacrée' | 'cet instant, ô Vierge sacrée' | image
+elevations-commencement-annee.md | "priez s'il vous plaît Jésus" | "priez, s'il vous plaît, Jésus" | image
+elevations-commencement-annee.md | fin de la pièce après « au service de sa seule gloire et de son pur amour. » | image
+# elevation-mystere-enfance.md (p. 335-336 (vues 379-380))
+p. 335 | Obon | O bon (lettrine O collée au mot suivant) | automatique
+p. 336 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+elevation-mystere-enfance.md | 'Saintes de Jésus*, glorifiez Jésus pour moi dans ce mystère, etc..' | 'Saintes de Jésus, glorifiez Jésus pour moi dans ce mystère, etc...' | image
+# elevations-mysteres-vierge.md (p. 342-344 (vues 386-388))
+p. 342 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 343 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 343 | raa | ma- | automatique
+elevations-mysteres-vierge.md | 'Marie, je-vous adore' | 'Marie, je vous adore' | image
+elevations-mysteres-vierge.md | 'Conception, desa Naissance' | 'Conception, de sa Naissance' | image
+elevations-mysteres-vierge.md | 'de tous les. manquements' | 'de tous les manquements' | image
+elevations-mysteres-vierge.md | "l'amourqui vous" | "l'amour qui vous" | image
+elevations-mysteres-vierge.md | 'Donnez-moi-à elle' | 'Donnez-moi à elle' | image
+elevations-mysteres-vierge.md | 'votre gloire en •elle' | 'votre gloire en elle' | image
+elevations-mysteres-vierge.md | 'servir de moi, û Jésus' | 'servir de moi, ô Jésus' | image
+elevations-mysteres-vierge.md | "r\\ Vierge sainte, j'adore et honore en toutes les ma-^ nières" | "O Vierge sainte, j'adore et honore en toutes les manières" | image
+elevations-mysteres-vierge.md | 'les louanges •qui vous' | 'les louanges qui vous' | image
+elevations-mysteres-vierge.md | "donnez-moi s'il vous plait à votre Fils" | "donnez-moi s'il vous plaît à votre Fils" | image
+# elevation-oraison-saint-jean.md (p. 348-350 (vues 392-394))
+p. 348 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 349 | toules | toutes | automatique
+p. 349 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 349 | ÉvaiiËféliste | Évangéliste | automatique
+elevation-oraison-saint-jean.md | 'Car vous des tout en lui' | 'Car vous êtes tout en lui' | image
+elevation-oraison-saint-jean.md | "Hé que j'en suis aise" | "Hé ! que j'en suis aise" | image
+elevation-oraison-saint-jean.md | '\n\nbienheureux Apôtre et Évangéliste saint Jean' | '\n\nO bienheureux Apôtre et Évangéliste saint Jean' | image
+elevation-oraison-saint-jean.md | "Je m'ofïre à vous" | "Je m'offre à vous" | image
+elevation-oraison-saint-jean.md | "le glorifier et 'aimer" | "le glorifier et l'aimer" | image
+# reparer-manquements-chapelet-gloire.md (p. 355-361 (vues 399-405))
+p. 355 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 357 | pt | et (T = TL) | deux lectures Tesseract contre la couche Google
+p. 357 | Alëre | Mère (T = TL) | deux lectures Tesseract contre la couche Google
+p. 357 | VIII | VII | automatique
+p. 358 | semldablement | semblablement (T = TL) | deux lectures Tesseract contre la couche Google
+p. 359 | origkiel | originel (T = TL) | deux lectures Tesseract contre la couche Google
+p. 359 | hien | bien (T = TL) | deux lectures Tesseract contre la couche Google
+reparer-manquements-chapelet-gloire.md | '## XX — Exercice' | '## XX. — Exercice' | image
+reparer-manquements-chapelet-gloire.md | '/^iomme le Fils de Dieu emploie tous les ressorts de sa ^ divine' | 'Comme le Fils de Dieu emploie tous les ressorts de sa divine' | image
+reparer-manquements-chapelet-gloire.md | 'Prenez » Cet exercice peut se rattacher à la retraite annuelle, et en èlre comme la continuation.\n\ntous les ans' | 'Prenez tous les ans' | image
+reparer-manquements-chapelet-gloire.md | "vécu d'années en Ja terre" | "vécu d'années en la terre" | image
+reparer-manquements-chapelet-gloire.md | "qu'il les eflace" | "qu'il les efface" | image
+reparer-manquements-chapelet-gloire.md | "Et 'en satisfac On peut concevoir une certaine douleur d'avoir été conçu avec la souillure originelle, et d'avoir vécu durant quelques mois dans l'inimitié de D" | "Et en satisfaction, offrez au Père éternel tout l'honneur que son Fils Jésus lui a rendu en la première" | image
+reparer-manquements-chapelet-gloire.md | "s'estpassé" | "s'est passé" | image
+reparer-manquements-chapelet-gloire.md | 'et le suppliez que, parle très grand' | 'et le suppliez que, par le très grand' | image
+reparer-manquements-chapelet-gloire.md | 'au regard de son Fils,, et' | 'au regard de son Fils, et' | image
+reparer-manquements-chapelet-gloire.md | 'de sa vie dans-le monde' | 'de sa vie dans le monde' | image
+reparer-manquements-chapelet-gloire.md | 'que vous avez Souffert' | 'que vous avez souffert' | image
+reparer-manquements-chapelet-gloire.md | "en son corps et en son par le V. P. Eudes n'a rien de commun avec cette proposition condamnée par Alexandre VII, le 7 décembre 1090 : Homo débet agere tota fila" | 'en son corps et en son âme, et' | image
+reparer-manquements-chapelet-gloire.md | 'sentimentset puissances' | 'sentiments et puissances' | image
+reparer-manquements-chapelet-gloire.md | 'par lui même' | 'par lui-même' | image
+reparer-manquements-chapelet-gloire.md | 'année devotre vie' | 'année de votre vie' | image
+reparer-manquements-chapelet-gloire.md | 'sans connaître et. sans aimer' | 'sans connaître et sans aimer' | image
+reparer-manquements-chapelet-gloire.md | "source de tout péché,.\n\nc'est-à-dire" | "source de tout péché, c'est-à-dire" | image
+reparer-manquements-chapelet-gloire.md | "parce que clans l'éternité" | "parce que dans l'éternité" | image
+reparer-manquements-chapelet-gloire.md | 'année dé votre vie' | 'année de votre vie' | image
+reparer-manquements-chapelet-gloire.md | 'ni pour vous, Les restes et la corruption du péché originel, dont parle le V. P. Eudes, ne sont autre chose que la concupiscence dont le Concile de Trente a dit' | 'ni pour vous, mais pour Jésus, pour sa gloire et pour son très pur amour.' | image
+reparer-manquements-chapelet-gloire.md | 'cet exercice, vous pourrez' | 'cet exercice, vous pourrez' | image
+reparer-manquements-chapelet-gloire.md | '## XXI. — Le.chapelet' | '## XXI. — Le chapelet' | image
+reparer-manquements-chapelet-gloire.md | "trois fois. Vent Domiiv Ji'su : « Venez" | 'trois fois, *Veni Domine Jesu* : « Venez' | image
+reparer-manquements-chapelet-gloire.md | 'son Apocalypse,, et ce' | 'son Apocalypse, et ce' | image
+reparer-manquements-chapelet-gloire.md | 'Jésus dans notre àme' | 'Jésus dans notre âme' | image
+reparer-manquements-chapelet-gloire.md | "il faut dire ainsi : Gloria libi, Domine Jesu, qui natus >'s de Virgine, cum Pâtre et Sancto Spiritu in sempiterna ssecula. Amen." | 'il faut dire ainsi : *Gloria tibi, Domine Jesu, qui natus es de Virgine, cum Patre et Sancto Spiritu in sempiterna sæcula. Amen.*' | image
+reparer-manquements-chapelet-gloire.md | 'chaque année delà sienne' | 'chaque année de la sienne' | image
+reparer-manquements-chapelet-gloire.md | 'en disant Gloria tibi Domine Jesu etc., il faut' | 'en disant *Gloria tibi Domine Jesu etc.*, il faut' | image
+reparer-manquements-chapelet-gloire.md | "en'satisfaction" | 'en satisfaction' | image
+reparer-manquements-chapelet-gloire.md | 'il faut dire le Gloria Patri, et' | 'il faut dire le *Gloria Patri*, et' | image
+# elevations-fin-annee.md (p. 366-369 (vues 410-413))
+p. 366 | T30LK | P | automatique
+p. 366 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 367 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 368 | Yotre | votre (T = TL) | deux lectures Tesseract contre la couche Google
+p. 369 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+elevations-fin-annee.md | 'r\\ mon Seigneur Jésus, je vous adore, je vous aime et " vous glorifie' | 'O mon Seigneur Jésus, je vous adore, je vous aime et vous glorifie' | image
+elevations-fin-annee.md | 'parôles' | 'paroles' | image
+elevations-fin-annee.md | 'soit un» acte' | 'soit un acte' | image
+elevations-fin-annee.md | "Faites, s'il vous plait, par votre très grande" | "Faites, s'il vous plaît, par votre très grande" | image
+elevations-fin-annee.md | 'Omkre de Jésus' | 'O Mère de Jésus' | image
+elevations-fin-annee.md | 'tout mon cœur, ù Vierge sacrée' | 'tout mon cœur, ô Vierge sacrée' | image
+elevations-fin-annee.md | 'tous les hommes,, et' | 'tous les hommes, et' | image
+elevations-fin-annee.md | 'Je vous, demande' | 'Je vous demande' | image
+elevations-fin-annee.md | 'de votre àme en ce jour' | 'de votre âme en ce jour' | image
+elevations-fin-annee.md | 'tout.consommé' | 'tout consommé' | image

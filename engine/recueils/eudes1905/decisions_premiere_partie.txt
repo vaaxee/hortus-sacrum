@@ -1,0 +1,181 @@
+# Œuvres complètes du vénérable Jean Eudes, t. I, Le Royaume de Jésus (Paris, Beauchesne, 1905), première partie.
+# PDF bibliotheque-catholique.com, page = vue − 44. Lecture A : couche texte du PDF, ordre du flux (pdftotext -raw) ;
+# lecture B : Tesseract 5 (fra, psm 6, 300 dpi) ; lecture C : Tesseract (lat+fra). Désaccords et mots inconnus
+# relus sur l'image ; chaque page relue à 110 dpi (alinéas, italiques, lettrines). Les notes de bas de page de 1906
+# (références et textes latins de l'Écriture, remarques des éditeurs) ne sont pas reprises : appels ôtés.
+# page ou fichier | forme lue | retenue | raison
+# elevation-matin.md (p. 108-110 (vues 152-154))
+p. 108 | Otrès | O très (lettrine O collée au mot suivant) | automatique
+p. 108 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 109 | hommnge | hommage (T = TL) | deux lectures Tesseract contre la couche Google
+p. 109 | olïïe | offre (T = TL) | deux lectures Tesseract contre la couche Google
+p. 109 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 109 | Saint-Espril | Saint-Esprit | automatique
+p. 110 | Omon | O mon (lettrine O collée au mot suivant) | automatique
+elevation-matin.md | 'ù très aimable' | 'ô très aimable' | image
+elevation-matin.md | 'souflrir' | 'souffrir' | image
+elevation-matin.md | 'oftenser' | 'offenser' | image
+elevation-matin.md | 'amourpropre' | 'amour-propre' | image
+elevation-matin.md | 'puissances de mon àme' | 'puissances de mon âme' | image
+elevation-matin.md | 'adore et vous] glorifie' | 'adore et [vous] glorifie' | image
+elevation-matin.md | 'ma^vie' | 'ma vie' | image
+# autre-elevation-actions.md (p. 110-114 (vues 154-158))
+p. 112 | vuluntas | voluntas (T = TL) | deux lectures Tesseract contre la couche Google
+p. 113 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 113 | atin | afin | automatique
+p. 114 | povr | pour (T = TL) | deux lectures Tesseract contre la couche Google
+p. 114 | queni | quem (T = TL) | deux lectures Tesseract contre la couche Google
+autre-elevation-actions.md | 'oftenser' | 'offenser' | image
+autre-elevation-actions.md | 'aujourd hui' | "aujourd'hui" | image
+autre-elevation-actions.md | 'à la votre' | 'à la vôtre' | image
+autre-elevation-actions.md | " L'âme se trouvant face à face avec le souverain Bien, pour lequel elle est faite, ne peut pas ne pas l'aimer. L'acte par lequel les bienheureux aiment Dieu n'e" | ' faire seulement' | image
+autre-elevation-actions.md | 'Fiat, Domine, voluntas tua sicut in cxlo et in terra :' | '*Fiat, Domine, voluntas tua sicut in cælo et in terrâ* :' | image
+autre-elevation-actions.md | '« Seigneur que' | '« Seigneur, que' | image
+autre-elevation-actions.md | 'A LA TRÈS SAINTE VlERGE.' | '## A la très sainte Vierge.' | image
+autre-elevation-actions.md | 'OMère de Jésus' | 'O Mère de Jésus' | image
+autre-elevation-actions.md | 'A saint Joseph.' | '## A saint Joseph.' | image
+autre-elevation-actions.md | 'Au Saint Ange gardien.' | '## Au saint Ange gardien.' | image
+autre-elevation-actions.md | 'A tous les Anges et Saints.' | '## A tous les Anges et Saints.' | image
+autre-elevation-actions.md | 'Pour demander la bénédiction a Nôtre-Seigneur et a sa sainte mère.' | '## Pour demander la bénédiction à Notre-Seigneur et à sa sainte Mère.' | image
+autre-elevation-actions.md | "je m'offre avons," | "je m'offre à vous," | image
+autre-elevation-actions.md | 'Nos cum Proie pià benedicat Virgo Maria. In nomme Patris, et Filii, et Spiritùs sancti. Pater noster. Ave Maria. Credo in Deum.' | '*Nos cum Prole piâ benedicat Virgo Maria. In nomine Patris, et Filii, et Spiritus sancti. Pater noster. Ave Maria. Credo in Deum.*' | image
+# elevations-journee.md (p. 117-119 (vues 161-163))
+p. 117 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 118 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 118 | iinum | unum (T = TL) | deux lectures Tesseract contre la couche Google
+p. 118 | nnum | unum | automatique
+elevations-journee.md | "\n\nMère d'amour," | "\n\nO Mère d'amour," | image
+elevations-journee.md | 'O unum necessarium ! Unum quœro, unum desidero, unum volo, unum mihi est necessarium, Jésus meus, et omnia !' | 'O *unum necessarium ! Unum quæro, unum desidero, unum volo, unum mihi est necessarium, Jesus meus, et omnia !*' | image
+elevations-journee.md | 'Veni, Domine Jesu !' | '*Veni, Domine Jesu !*' | image
+elevations-journee.md | "Je ne veux rien, et je veux toute chose, Jésus m est tout, sans lui tout ne m'est rien.\n\nOtez-moi tout, donnez-moi ce seul bien, Et j'aurai tout, n'ayant aucune" | "*Je ne veux rien, et je veux toute chose,*\n*Jésus m'est tout, sans lui tout ne m'est rien.*\n*Otez-moi tout, donnez-moi ce seul bien,*\n*Et j'aurai tout, n'ayant " | image
+# exercice-soir.md (p. 120-126 (vues 164-170))
+p. 121 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 122 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 122 | 1e | Je | automatique
+p. 123 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 123 | m'olïre | m'offre | automatique
+p. 124 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 124 | XXIII | XXII | automatique
+p. 125 | el | et | automatique
+p. 125 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 126 | Vest | C' | automatique
+exercice-soir.md | 's~\\ Jésus, mon Seigneur, je vous adore comme celui qui " êtes' | 'O Jésus, mon Seigneur, je vous adore comme celui qui êtes' | image
+exercice-soir.md | 'en Tordre de nature' | "en l'ordre de nature" | image
+exercice-soir.md | 'vous ont élé jamais' | 'vous ont été jamais' | image
+exercice-soir.md | "/~\\ O mon Sauveur, je m'accuse devant vous, devant tous ^ vos" | "O mon Sauveur, je m'accuse devant vous, devant tous vos" | image
+exercice-soir.md | 'délibérée !,Je proteste' | 'délibérée ! Je proteste' | image
+exercice-soir.md | "m'accuse rai" | "m'accuserai" | image
+exercice-soir.md | '## XII — Pour' | '## XII. — Pour' | image
+exercice-soir.md | 'à savoir : Pater, in manus tuas commendo spiritum meum : « Père,' | 'à savoir : *Pater, in manus tuas commendo spiritum meum* : « O Père,' | image
+exercice-soir.md | 'et en parlant à Jésus.* In manus tuas, Domine Jesu, commendo spiritum meum :' | 'et en parlant à Jésus : *In manus tuas, Domine Jesu, commendo spiritum meum* :' | image
+exercice-soir.md | 'autant qu il se peut' | "autant qu'il se peut" | image
+exercice-soir.md | 'dispositions avec « Luc. XXII, 46. Cf. Ps XXX,.\n\nlesquelles' | 'dispositions avec lesquelles' | image
+exercice-soir.md | 'Beati mortui qui in Domino moriuntur* :' | '*Beati mortui qui in Domino moriuntur* :' | image
+exercice-soir.md | 'de Jésus et de Marie* afin' | 'de Jésus et de Marie, afin' | image
+exercice-soir.md | 'soient celles-ci : Jésus, Marin ! Vive Jésus et Marie ! O bon Jésus, soyez-moi Jésus ! Marie, Mère de Jésus, soyez Mère de mon âme !' | 'soient celles-ci : *Jesus, Maria ! Vive Jésus et Marie ! O bon Jésus, soyez-moi Jésus ! O Marie, Mère de Jésus, soyez Mère de mon âme !*' | image
+# contrition.md (p. 134-137 (vues 178-181))
+p. 134 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 134 | ue | que | automatique
+p. 135 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 136 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 137 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+contrition.md | 'désirez (}que' | 'désirez que' | image
+contrition.md | '\n\nMère de Jésus, ô saints' | '\n\nO Mère de Jésus, ô saints' | image
+contrition.md | 'XVIÏ. — Actes de contrition.' | '## XVII. — Actes de contrition.' | image
+contrition.md | 'j~\\ mon très aimable Jésus, je veux haïr et détester mes ^péchés' | 'O mon très aimable Jésus, je veux haïr et détester mes péchés' | image
+contrition.md | 'par i celles' | 'par icelles' | image
+contrition.md | 'disant avec lui : Deus, propitius esto mihi peccatori : « Dieu,' | 'disant avec lui : *Deus, propitius esto mihi peccatori* : « O Dieu,' | image
+contrition.md | 'le moindre^est' | 'le moindre est' | image
+contrition.md | "l'opération* de" | "l'opération de" | image
+contrition.md | 'le péché. et les' | 'le péché, et les' | image
+# elevation-avant-communion.md (p. 137-142 (vues 181-186))
+p. 138 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 139 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 139 | suis-jje | suis-je | automatique
+p. 139 | lamour | l'amour | automatique
+p. 140 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 140 | Notre-Seigncur | Notre-Seigneur | automatique
+p. 141 | tit | lit | automatique
+elevation-avant-communion.md | 'f\\ Jésus, ma lumière et ma sanctification, ouvrez les ^ yeux' | 'O Jésus, ma lumière et ma sanctification, ouvrez les yeux' | image
+elevation-avant-communion.md | 'de toimême' | 'de toi-même' | image
+elevation-avant-communion.md | 'Vierge, quelle a allaité' | "Vierge, qu'elle a allaité" | image
+elevation-avant-communion.md | 'à la droite de Dieu, e* qui' | 'à la droite de Dieu, et qui' | image
+elevation-avant-communion.md | 'mon cœur e l dans' | 'mon cœur et dans' | image
+elevation-avant-communion.md | 'Ah Seigneur, quelle bonté' | 'Ah ! Seigneur, quelle bonté' | image
+elevation-avant-communion.md | 'indigne dune si' | "indigne d'une si" | image
+elevation-avant-communion.md | 'à moi. je désire' | 'à moi, je désire' | image
+elevation-avant-communion.md | "s'il était possible, * je" | "s'il était possible, je" | image
+elevation-avant-communion.md | 'dans uneàme toute' | 'dans une âme toute' | image
+elevation-avant-communion.md | 'de vous que Vous-même' | 'de vous que vous-même' | image
+elevation-avant-communion.md | "saint Benoît, « Saint Thomas (3, 81,), après saint Jérôme et d'autres saints Pères, enseigne que Notre-Seigneur Jésus-Christ mangea lui-même son sacré corps et " | "saint Benoît, que lorsqu'elle" | image
+elevation-avant-communion.md | 'la regarderai ! comme' | 'la regarderait comme' | image
+elevation-avant-communion.md | 'sainte Mech tilde' | 'sainte Mechtilde' | image
+elevation-avant-communion.md | "elle s'adrés'sa à" | "elle s'adressa à" | image
+elevation-avant-communion.md | "ces paroles : C'est maintenant que tu parais devant moi et aux yeux de mes Saints avec cet appareil et ornement que tu as désiré." | "ces paroles : *C'est maintenant que tu parais devant moi et aux yeux de mes Saints avec cet appareil et ornement que tu as désiré.*" | image
+elevation-avant-communion.md | fin de la pièce après « nos bons désirs pour des effets ! » | image
+# elevation-apres-communion.md (p. 142-145 (vues 186-189))
+p. 143 | Ali | Ah | automatique
+p. 143 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 144 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 144 | 5me | âme | automatique
+elevation-apres-communion.md | '## XX. — Élévation à Jésus après la sainte Communion. r\\ Jésls, ô mon Dieu, ô mon Créateur, mon Sauveur, ^ et mon' | '## XX. — Élévation à Jésus après la sainte Communion.\n\nO Jésus, ô mon Dieu, ô mon Créateur, mon Sauveur, et mon' | image
+elevation-apres-communion.md | 'vivante dans mon àme' | 'vivante dans mon âme' | image
+elevation-apres-communion.md | "tout ce q u'i y a" | "tout ce qu'il y a" | image
+elevation-apres-communion.md | 'très ehétive' | 'très chétive' | image
+elevation-apres-communion.md | 'émerveillables ?Ah !' | 'émerveillables ? Ah !' | image
+elevation-apres-communion.md | "aimable Jésus, ù l'unique" | "aimable Jésus, ô l'unique" | image
+elevation-apres-communion.md | 'Saint- Esprit de Jésus' | 'Saint-Esprit de Jésus' | image
+elevation-apres-communion.md | 'bénissez Jésus. pour moi' | 'bénissez Jésus pour moi' | image
+elevation-apres-communion.md | 'ma vie. mes pensées' | 'ma vie, mes pensées' | image
+elevation-apres-communion.md | 'autres vices et. inclinations' | 'autres vices et inclinations' | image
+elevation-apres-communion.md | '\n\nmon Sauveur, je vous offre toutes les personnes' | '\n\nO mon Sauveur, je vous offre toutes les personnes' | image
+elevation-apres-communion.md | fin de la pièce après « tout ce que je vous ai demandé pour moi-même. » | image
+# professions-chretiennes.md (p. 150-160 (vues 194-204))
+p. 151 | tance | lance | automatique
+p. 151 | XXIII | XXII | automatique
+p. 151 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 153 | Otrès | O très (lettrine O collée au mot suivant) | automatique
+p. 153 | 2t | t | automatique
+p. 156 | m'esi | m'est | automatique
+p. 157 | Omon | O mon (lettrine O collée au mot suivant) | automatique
+p. 158 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 158 | Othès | TRÈS (T = TL) | deux lectures Tesseract contre la couche Google
+p. 159 | Jésus-Clirist | Jésus-Christ | automatique
+p. 159 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 160 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+professions-chretiennes.md | "Qu'il est bon de renouveler tous lés Jours. La vie" | "## Professions chrétiennes qu'il est bon de renouveler tous les jours.\n\nLa vie" | image
+professions-chretiennes.md | 'de sa très "sainte Mère' | 'de sa très sainte Mère' | image
+professions-chretiennes.md | "à chaque 'Ces professions chrétiennes ne se trouvent pas dans les premières éditions. Elles furent ajoutées par le V. P. Eudes en 1642.\n\nfois," | 'à chaque fois,' | image
+professions-chretiennes.md | "l'impor lance" | "l'importance" | image
+professions-chretiennes.md | '## XXII. — Profession de foi' | '## XXIII. — Profession de foi' | image
+professions-chretiennes.md | 'annonce que le juste vit de la foi.' | 'annonce que *le juste vit de la foi*.' | image
+professions-chretiennes.md | 'tant soit peu Rom. I, 17.\n\naux erreurs' | 'tant soit peu aux erreurs' | image
+professions-chretiennes.md | "votre espri d'humilité. t en cet esprit" | "votre esprit d'humilité. Et en cet esprit" | image
+professions-chretiennes.md | 'ô mon Sauveur : Malheur à vous lorsque les hommes vous béniront ;' | 'ô mon Sauveur : *Malheur à vous lorsque les hommes vous béniront* ;' | image
+professions-chretiennes.md | "ainsi que j'ap « Vae cum benedixerint vobis homines. » Luc. VI, 26.\n\nprends de votre Apôtre, je suis natura filius irœ\\ enfant" | "ainsi que j'apprends de votre Apôtre, je suis *natura filius iræ*, enfant" | image
+professions-chretiennes.md | "\n\nJésus, mon Seigneur et mon Dieu, je vous adore comme prononçant ces paroles : Si quelqu'un veut venir après moi, qu'il renonce à soi-même, qu'il porte sa croi" | "\n\nO Jésus, mon Seigneur et mon Dieu, je vous adore comme prononçant ces paroles : *Si quelqu'un veut venir après moi, qu'il renonce à soi-même, qu'il porte sa c" | image
+professions-chretiennes.md | 'mise en moi et en Eph. il,.\n\ntoutes choses' | 'mise en moi et en toutes choses' | image
+professions-chretiennes.md | 'voire démon propre' | 'voire de mon propre' | image
+professions-chretiennes.md | 'terribles paroles : Je ne prie point pour le monde* ; et celles-ci, parlant des ; vôtres : Ils ne sont point du monde, comme je ne suis point du monde f, je fai' | 'terribles paroles : *Je ne prie point pour le monde* ; et celles-ci, parlant des vôtres : *Ils ne sont point du monde, comme je ne suis point du monde*, je fais' | image
+professions-chretiennes.md | "comme n'en étant, point" | "comme n'en étant point" | image
+professions-chretiennes.md | "c'est-à-dire ? non seulement" | "c'est-à-dire, non seulement" | image
+professions-chretiennes.md | 'le soutirant comme' | 'le souffrant comme' | image
+professions-chretiennes.md | 'détruire et réduite en' | 'détruire et réduire en' | image
+professions-chretiennes.md | 'Que je sois. « Non pro mundo rogo. » Joan. XVII,.\n\ns « De mundo non sunt, sicut et ego non sum de mundo. » Joan. XVII, 16.\n\nen cette manière' | 'Que je sois en cette manière' | image
+professions-chretiennes.md | "qu'une àme vraiment" | "qu'une âme vraiment" | image
+professions-chretiennes.md | 'mon amour propre' | 'mon amour propre' | image
+professions-chretiennes.md | 'en» moi et par moi. mais en vous et par vous.. Je fais' | 'en moi et par moi, mais en vous et par vous. 3. Je fais' | image
+professions-chretiennes.md | "Je vis, non plus moi, mais c'est Jésus-Christ qui vit en moi*." | "*Je vis, non plus moi, mais c'est Jésus-Christ qui vit en moi*." | image
+professions-chretiennes.md | "ces divines paroles : Je suis descendu du ciel non pas pour faire ma volonté, mais pour faire la volonté de celui qui m'a envoyé." | "ces divines paroles : *Je suis descendu du ciel non pas pour faire ma volonté, mais pour faire la volonté de celui qui m'a envoyé*." | image
+professions-chretiennes.md | "d'autre trésor, * « Descendi de cœlo non ut faciam voluntatem meam, sed voluntatem ejus qui misit me. a Joan. VI, 38.\n\nd'autre gloire" | "d'autre trésor, d'autre gloire" | image
+professions-chretiennes.md | 'Jésus et Marie. TRÈS aimable.lésus, ô' | 'Jésus et Marie.\n\nO très aimable Jésus, ô' | image
+professions-chretiennes.md | 'de donnera quoi' | 'de donner à quoi' | image
+professions-chretiennes.md | '; k. de mettre' | '; 4. de mettre' | image
+professions-chretiennes.md | '; 5. devons faire' | '; 5. de vous faire' | image
+professions-chretiennes.md | "tous ceux'que" | 'tous ceux que' | image
+professions-chretiennes.md | '\n\nJésus, mon cher amour crucifié' | '\n\nO Jésus, mon cher amour crucifié' | image
+professions-chretiennes.md | "Je nie donne à l'esprit" | "Je me donne à l'esprit" | image
+professions-chretiennes.md | 'saint Paul : Mihi aulern absit gloriari, nisi in rruce Domirti nos tri Jesu Chris ti l : « Quant à moi je' | 'saint Paul : *Mihi autem absit gloriari, nisi in cruce Domini nostri Jesu Christi* : « Quant à moi je' | image
+professions-chretiennes.md | "/~\\ O Jésus, Dieu d'amour et de charité, je vous adore ^ dans" | "O Jésus, Dieu d'amour et de charité, je vous adore dans" | image
+professions-chretiennes.md | "pour l'amour de vous ;\n\n3. de ne penser" | "pour l'amour de vous ; 3. de ne penser" | image
+professions-chretiennes.md | "d'autrui : d'expliquer" | "d'autrui ; d'expliquer" | image
