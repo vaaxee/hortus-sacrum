@@ -1,0 +1,12 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846, p. 33-56 (page = vue − 7).
+# Méthode : chaque page recopiée sur l'image (150 dpi, pages doubles), la couche texte Google et Tesseract (fra,
+# lat+fra) servant de brouillon ; contrôle mot à mot de la transcription contre les deux lectures Tesseract (verif.py) :
+# tous les écarts restants sont des fautes de Tesseract, sauf ceux-ci, vus sur l'image agrandie (300 dpi).
+# Petites capitales des initiales rendues en minuscules ; italiques (hymne, titres des psaumes) en *…* ; v. et R.
+# de l'édition rendus par ℣ et ℟.
+# page | lecture | retenu | raison
+p. 38 | D'où (transcription) / D'ou (T) | D'ou | image : petites capitales sans accent, gardé tel quel
+p. 51 | abime (T) | abîme | image agrandie
+p. 37 | le Tout-Puissant (minuscule après le point) | gardé | ainsi imprimé
+p. 43 | Priez pour nous, ô Vierge Marie ce même Fils (sans virgule) | gardé | ainsi imprimé
+p. 46 | Ainsi soit-il au milieu du psaume 4 | gardé | ainsi imprimé
