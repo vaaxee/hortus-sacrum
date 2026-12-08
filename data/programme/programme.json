@@ -1026,15 +1026,21 @@
       "id": "prog:brigitte",
       "titre": "Quinze oraisons de sainte Brigitte",
       "motif": {"fins": ["reparation", "action-de-graces"], "objets": ["passion"], "note": "méditation quotidienne de la Passion ; tient lieu de tâche de méditation (SPEC § 11.2)"},
-      "revision": 1,
-      "duree": 20,
-      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion",
+      "revision": 2,
+      "duree": 23,
+      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion ; décision de l'utilisateur du 4 déc. 2026 (audit PROMESSES_QUOTIDIENNES, § 4.1) : le salut des plaies de sainte Gertrude chaque jour, à la fin de la page (Denis, Prières de sainte Gertrude, p. 120-122 : « dites cinq fois par jour pendant trois ans cette prière »)",
       "page": {
         "moment": "journee",
         "ordre": 60,
         "sections": [
           {
             "texte": "jardin:les-quinze-oraisons-de-sainte-brigitte"
+          },
+          {
+            "editorial": "*À dire cinq fois par jour (promesse de Notre-Seigneur à sainte Gertrude).*"
+          },
+          {
+            "texte": "gertrude:salut-plaies"
           }
         ]
       }
@@ -1345,11 +1351,11 @@
       "id": "prog:devotion-vendredi",
       "titre": "Dévotion du vendredi : la Passion et le Sacré-Cœur",
       "motif": {"fins": ["reparation", "propitiation"], "objets": ["passion", "sacre-coeur"], "note": "dédicace du vendredi : la Passion et le Sacré-Cœur (cycles.json ; LOT_DIMENSIONS § 3.3) ; le premier vendredi, préparation à la mort (Association de la Bonne Mort), un texte par mois"},
-      "revision": 5,
+      "revision": 6,
       "quand": {
         "jours_semaine": [5]
       },
-      "source": "Audit des dévotions, § 2.3 ; en juillet, les sept offrandes du Précieux Sang (§ 2.5) ; décision de l'utilisateur du 26 nov. (lot A des archiconfréries, ARCHICONFRERIES_LOT_A § 7) : litanies de la Passion et des Sept-Douleurs de Lefebvre dans la roue, préparation à la mort le premier vendredi (Lefebvre, 1870)",
+      "source": "Audit des dévotions, § 2.3 ; en juillet, les sept offrandes du Précieux Sang (§ 2.5) ; décision de l'utilisateur du 26 nov. (lot A des archiconfréries, ARCHICONFRERIES_LOT_A § 7) : litanies de la Passion et des Sept-Douleurs de Lefebvre dans la roue, préparation à la mort le premier vendredi (Lefebvre, 1870) ; décision du 4 déc. 2026 (PROMESSES_QUOTIDIENNES § 4.1) : le salut des plaies de sainte Gertrude quitte la roue roue:gertrude-5, il est dit chaque jour dans prog:brigitte",
       "page": {
         "moment": "journee",
         "ordre": 65,
@@ -1383,7 +1389,6 @@
               "roue": "roue:gertrude-5",
               "unite": "semaine",
               "parmi": [
-                  "gertrude:salut-plaies",
                   "gertrude:autre-salut-plaies",
                   "gertrude:cinq-offrandes-passion",
                   "gertrude:offrande-passion-courte",
