@@ -4,7 +4,8 @@ Décision de l'utilisateur du 4 déc. 2026 : « parfois il y a des promesses qui
 jour, prendre cela en compte pour le mettre chaque jour ».
 
 **Audit seul** : ni `programme.json`, ni `indulgences.json`, ni aucun texte ne sont touchés. Branche
-`claude/promesses-quotidiennes`. Les propositions du § 4 sont à soumettre à l'utilisateur.
+`claude/promesses-quotidiennes`. Les propositions du § 4 sont à soumettre à l'utilisateur. **Décisions du 4 déc. et
+réalisation (branche `claude/plaies-quotidiennes`) : § 7.**
 
 ## 1. Méthode
 
@@ -139,3 +140,24 @@ partielles (SPEC § 11) : ces plénières ne sont pas comptées. Données du liv
 - **2 en attente d'une source** (saint Michel ; sept grâces des Sept Douleurs) : promesses du livret sans édition
   ancienne ; la seconde est déjà tenue chaque jour sous une forme brève.
 - Hors corpus : sept *Pater* de sainte Brigitte (absents), privilège sabbatin (condition non transcrite).
+
+## 7. Décisions de l'utilisateur (4 déc. 2026) et réalisation
+
+- **Proposition 3 (§ 4.1), adoptée** : le salut adressé à toutes les plaies de Jésus (`gertrude:salut-plaies`, Denis,
+  p. 120-122) revient **chaque jour, cinq fois**. Réalisé dans `data/programme/programme.json` :
+  - `prog:brigitte` (`revision` 1 → 2, `duree` 20 → 23) : après les quinze oraisons, une consigne `editorial`
+    « *À dire cinq fois par jour (promesse de Notre-Seigneur à sainte Gertrude).* », puis la pièce **entière**
+    (`{ "texte": "gertrude:salut-plaies" }`, sans extrait) : récit, rubrique de Denis, salutation et offrande. La
+    consigne est de mise en page ; aucun mot n'est ajouté au texte sourcé (`sources.json` inchangé).
+  - `prog:devotion-vendredi` (`revision` 5 → 6) : la pièce sort de la roue `roue:gertrude-5` (9 → 8 pièces), pour
+    qu'elle ne soit pas dite deux fois le vendredi. Cette roue n'existe **pas** en base (ni dans `seed.ts`, ni dans
+    `data/roues.json`) : la liste `parmi` du programme fait seule la rotation, il n'y a rien à migrer.
+    `gertrude:autre-salut-plaies` (autre manière, sainte Mechtilde) reste dans la roue ; le test d'unicité (inclusion
+    de fragments) passe sur toute l'année.
+  - Tests (`journee.test.ts`) : la salutation est dite les **364** jours de l'année 2026-2027, par la seule entrée
+    `prog:brigitte`, en dernière section, la consigne juste avant ; la roue du vendredi n'en a plus que 8, sans elle.
+    Aucune page de référence mot pour mot (`references/pages-composees.json`) ne couvre `prog:brigitte` : rien à y
+    changer.
+  - La durée de trois ans n'est pas comptée (pas de couronne à jours comptés) ; la promesse n'est pas un titre.
+- **Proposition 6 (chapelet de saint Michel, § 4.2)** : **reste comme aujourd'hui** (dévotion du mardi et neuvaine du
+  plan, 59 jours sur 364), en attendant qu'une source ancienne de la promesse soit trouvée (R1, `A_FOURNIR.md`).

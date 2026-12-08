@@ -309,9 +309,35 @@ describe('prières de sainte Gertrude dans la dévotion du jour (demande du 22 n
 			if (!vues.has(JOURS[k])) vues.set(JOURS[k], new Set());
 			vues.get(JOURS[k])!.add(g[0].texte!);
 		}
-		expect([...vues.values()].map((v) => v.size)).toEqual([3, 2, 4, 2, 1, 9, 6]);
-		expect(vues.get('vendredi')).toContain('gertrude:salut-plaies');
+		expect([...vues.values()].map((v) => v.size)).toEqual([3, 2, 4, 2, 1, 8, 6]);
+		// le salut des plaies est dit chaque jour dans les quinze oraisons (décision du 4 déc.) : il a quitté la roue
+		expect(vues.get('vendredi')).not.toContain('gertrude:salut-plaies');
+		expect(vues.get('vendredi')).toContain('gertrude:autre-salut-plaies');
 		expect(vues.get('samedi')).toContain('gertrude:salutation-d-or');
+	});
+});
+
+describe('salut des plaies de sainte Gertrude chaque jour (décision du 4 déc. 2026)', () => {
+	const CONSIGNE = '*À dire cinq fois par jour (promesse de Notre-Seigneur à sainte Gertrude).*';
+	it('dit les 364 jours, une seule fois, à la fin des quinze oraisons, après la consigne', () => {
+		expect(CALENDRIER).toHaveLength(364);
+		for (const j of CALENDRIER) {
+			const jr = calculer(j.date);
+			const apports = jr.lignes.flatMap((l) => l.sections.filter((s) => s.texte === 'gertrude:salut-plaies').map(() => l.id));
+			expect(apports, j.date).toEqual(['prog:brigitte']);
+			const sections = ligne(jr, 'prog:brigitte')!.sections;
+			const k = sections.findIndex((s) => s.texte === 'gertrude:salut-plaies');
+			expect(k, j.date).toBe(sections.length - 1);
+			expect(sections[k - 1], j.date).toMatchObject({ genre: 'editorial', contenu: CONSIGNE });
+			expect(sections[k - 2]?.texte, j.date).toBe('jardin:les-quinze-oraisons-de-sainte-brigitte');
+		}
+	});
+	it('la consigne n’ajoute aucun mot au texte sourcé : la pièce entière, telle quelle', () => {
+		const s = ligne(calculer('2026-12-04'), 'prog:brigitte')!.sections.find((x) => x.texte === 'gertrude:salut-plaies')!;
+		expect(s.genre).toBe('texte');
+		expect(s.extrait).toBeUndefined();
+		expect(corps('gertrude:salut-plaies')).toContain('dites cinq fois par jour pendant trois ans cette prière');
+		expect(corps('gertrude:salut-plaies')).not.toContain('À dire cinq fois');
 	});
 });
 
