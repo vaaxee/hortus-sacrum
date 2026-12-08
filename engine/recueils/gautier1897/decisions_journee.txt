@@ -1,0 +1,32 @@
+# Léon Gautier, Prières à la Vierge (Tours, Mame, 1897), première partie « La Journée », p. 25-114 (page = vue − 10).
+# Scan Numelyo (88 ppi) sans couche texte. Méthode : chaque page recopiée sur l'image (jpeg d'origine), avec trois
+# lectures Tesseract comme brouillon (fra psm 6, lat+fra psm 6, fra psm 4, à 300 dpi). Contrôle mot à mot de la
+# transcription contre les trois lectures (verif.py) : tout écart où deux lectures au moins s'accordent contre la
+# transcription a été revu ; les écarts d'accent et de chiffres sur l'image agrandie (liste ci-dessous). Les autres
+# écarts sont des fautes constantes de Tesseract sur ce tirage (t lu l, « el » pour « et », « êles », « volre »…).
+# Orthographe et ponctuation de l'édition gardées (« vites », « parait », « Obsessio », « nous » pour « vous » p. 93 et 95).
+# Petites capitales rendues en minuscules ; italiques de l'édition en *…* ; références de Gautier gardées.
+# page | lecture des machines | retenu | raison
+p. 26 | 1557 (T, L, P) | 1587 | image agrandie
+p. 26 | parait | parait | image : sans circonflexe (la transcription portait « paraît », corrigé)
+p. 26 | Mere | Mère | image
+p. 32 | plait | plaît | image
+p. 33 | Maitre | Maître | image
+p. 37 | 1362 / 1367 | 1362 | image agrandie
+p. 39, 43 | 1158 / 1153 | 1153 | image agrandie
+p. 39 | déplait | déplaît | image
+p. 45 | viles / vites | vites | image : sans circonflexe (la transcription portait « vîtes », corrigé)
+p. 46 | maitresse | maîtresse | image
+p. 47 | Obsessio | Obsessio | image : ainsi imprimé
+p. 47 | 812, 1502 | 812, 1502 | image agrandie
+p. 52, 61, 89 | 634 | 624 | image agrandie (p. 27 : 624a)
+p. 54 | benoite, étre | benoîte, être | image
+p. 61 | Elus | Élus | image
+p. 62 | Maitre | Maître | image
+p. 65 | Eglise | Église | image
+p. 79 | plait | plaît | image
+p. 83 | 1301 | 1201 | image agrandie (même chiffre p. 114)
+p. 89 | maitresse | maîtresse | image
+p. 91 | vites, futes | vîtes, fûtes | image
+p. 92 | déplait | déplaît | image
+p. 109 | souffrites, vites | souffrîtes, vîtes | image
