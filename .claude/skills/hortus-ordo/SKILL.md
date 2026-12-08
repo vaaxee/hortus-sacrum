@@ -28,24 +28,41 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 ## Vocabulaire (`app/src/lib/programme/types.ts`)
 
 - `Quand` : `jours_semaine`, `semaines_du_mois`, `mois`, `tempora`, `dates` (« MM-JJ » / « AAAA-MM-JJ »), `office`
-  (regex), `ou`, `sauf`. Même vocabulaire que `indulgences.json`.
+  (regex), `code_tempora` (code du temporal, « Quadp3-2 »), `autour` (jours comptés autour d'une ancre : « MM-JJ »,
+  `{ jour }`, `{ rang, jour_semaine }`, ou `{ profil: 'bapteme' }`, date du profil spirituel fournie par
+  `Contexte.profil` / `datesDuProfil` ; sans cette date, la condition ne vaut jamais), `ou`, `sauf`. Même vocabulaire
+  que `indulgences.json`.
 - `Choix` : identifiant, `selon: 'jour_semaine' | 'rotation' | 'quand' | 'saint_du_jour'`. Un choix donne **un** texte ou rien.
 - `Extrait` : `section`, `de`/`a`, `phrase`, `retirer`, `rang_du_jour` — ancres **exactes**, vérifiées par test.
-- `Insertion` / `Coupure` : points d'insertion (fin de dizaine, Angélus, prières du matin et du soir, fin de l'office du saint).
+- `Section` : `texte`, `notice`, `point`, `champ`, `editorial` (titre de mise en page), `partie` (titre repliable qui regroupe
+  les sections suivantes ; `replie` = fermée à l'ouverture).
+- `Insertion` / `Coupure` : points d'insertion (`repartir` : une section par passage d'un point répété, fruit de chaque mystère) (fin de dizaine, Angélus, prières du matin et du soir, fin de l'office du saint).
 - `EntreeProgramme.motif` : descriptif, ne filtre rien.
 
 ## Règles
 
 1. **Unicité** : un texte une seule fois par jour, y compris dans les pages composées (inclusion : fragments de 8 mots,
    un tiers retrouvé, `fragments()` dans `texte.ts`). Doublon → corriger la composition, jamais masquer à l'interface.
-   Seules exceptions : les formules communes déclarées dans `programme.json › formules` (signe de croix, Gloria Patri…).
+   Seules exceptions : les formules communes déclarées dans `programme.json › formules` (signe de croix, Gloria Patri…),
+   et les **répétitions déclarées** dans `programme.json › repetitions` (`{ texte, entrees, raison, source }`, lues par
+   `repetee()` dans la garde de `journee()` et par `unicite.test.ts`) : à ce jour, les trois Ave de saint Alphonse
+   (`beringer:trois-ave-immaculee-conception`) matin et soir (décision du 2 déc. 2026, Beringer n° 444 ; Ench. n° 358
+   « chaque fois », compté deux fois par `bilan.ts`). Jamais de répétition sans décision ni raison écrite.
 2. **Intégrer plutôt qu'ajouter** (SPEC § 11.2) : insérer dans une séquence hôte plutôt que créer une ligne.
 3. **Déterminisme** : même date + même contexte → même journée. Les roues sont des rotations déterministes.
 4. **Texte jamais réécrit** pour la mise en page : pages = extraits par ancres, `editorial` pour les seuls titres de mise en page.
+   Un renvoi d'un texte à une autre prière (« psaume *De profundis* ») devient un lien par `programme.json › renvois`
+   (`{ expressions, texte, source }`, expressions exactes, rendu par `rendre(corps, renvois)` de `markup.ts`), jamais
+   en modifiant le texte (décision du 2 déc. 2026).
 5. **Surcouche** : une correction livrée (`revision`) n'écrase jamais un réglage de l'utilisateur ; lignes modifiées
    reprises avec la page « Ce qui a changé » (`/programme/changements`).
 6. Un texte cité doit exister dans `data/prieres/sources.json` ou `jardin.json` ; sinon `a_fournir` dans `programme.json`
    et `A_FOURNIR.md`.
+7. **Prières obligatoires** (lignes `praecipua` : matin et offrande, Angélus, chapelet, soir ; décision du 26 nov.) :
+   chaque prière dite a un titre (indulgence Ench. 1952, prescription de l'Église ou d'une archiconfrérie, promesse
+   attestée) ; un texte sans titre est **remplacé** par un texte ancien de même fonction (jamais ajouté en plus), en
+   coupant l'hôte par ancres (`a` / `de`, morceaux suivants en `suite: true`) ; sans remplaçant, il reste. Tableau
+   élément par élément : `docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md`.
 
 ## Tests à faire passer (vitest, sur toute l'année 2026-2027)
 

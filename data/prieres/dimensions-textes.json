@@ -403,6 +403,7 @@
     "jardin:devoir-envers-les-pauvres-les-persecutes-les-affliges": {
       "fin": ["intercession"],
       "objet": ["sainte-vierge", "saints"],
+      "personne": ["pauvres-et-affliges"],
       "forme": ["acte"],
       "releve": "2026-11-22"
     },
@@ -455,8 +456,7 @@
       ],
       "personne": ["soi-meme"],
       "forme": ["oraison"],
-      "releve": "2026-11-22",
-      "devinee": ["fin"]
+      "releve": "2026-11-22"
     },
     "jardin:les-sept-douleurs-de-marie": {
       "fin": ["demande"],
@@ -787,6 +787,812 @@
       "personne": ["soi-meme", "pecheurs"],
       "forme": ["jaculatoire"],
       "releve": "2026-11-22"
+    },
+    "gertrude:a-saint-benoit": {
+      "fin": ["demande"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "devinee": ["fin", "grace", "personne"]
+    },
+    "gertrude:actions-de-graces-sainte-mechtilde": {
+      "fin": ["action-de-graces", "demande"],
+      "objet": ["jesus-christ", "saint-esprit"],
+      "grace": ["perseverance-finale", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["office"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gertrude:amour-de-dieu": {
+      "fin": ["action-de-graces", "reparation"],
+      "objet": ["passion", "saints"],
+      "grace": ["salut", "charite", "vertus"],
+      "personne": ["soi-meme"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:autre-salut-plaies": {
+      "objet": ["jesus-christ", "saint-esprit", "passion"],
+      "grace": ["protection-et-sante"],
+      "devinee": ["objet", "grace"]
+    },
+    "gertrude:ave-maria-d-or": {
+      "objet": ["trinite", "jesus-christ", "sainte-vierge", "saint-esprit", "anges"],
+      "grace": ["sanctification", "vertus"],
+      "devinee": ["objet", "grace"]
+    },
+    "gertrude:baiser-cinq-plaies": {
+      "objet": ["jesus-christ", "passion"],
+      "grace": ["salut", "sanctification"],
+      "devinee": ["objet", "grace"]
+    },
+    "gertrude:caresses-a-jesus": {
+      "objet": ["jesus-christ"],
+      "grace": ["sanctification", "vertus"],
+      "personne": ["soi-meme", "amis", "dirigeants"],
+      "devinee": ["objet", "grace", "personne"]
+    },
+    "gertrude:caresses-jesus-blaspheme": {
+      "fin": ["reparation", "demande"],
+      "objet": ["jesus-christ", "passion"],
+      "grace": ["salut", "vertus"],
+      "personne": ["soi-meme", "amis", "ennemis"],
+      "forme": ["messe", "acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gertrude:cinq-offrandes-passion": {
+      "fin": ["action-de-graces", "reparation", "demande", "propitiation"],
+      "objet": ["jesus-christ", "sacre-coeur", "saint-esprit", "passion", "precieux-sang"],
+      "grace": ["salut", "vertus"],
+      "personne": ["soi-meme", "amis", "pecheurs"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gertrude:confiance-en-dieu": {
+      "fin": ["propitiation"],
+      "grace": ["salut", "vertus", "graces-temporelles"],
+      "personne": ["soi-meme", "amis", "ennemis"],
+      "devinee": ["fin", "grace", "personne"]
+    },
+    "gertrude:demande-par-sainte-gertrude": {
+      "fin": ["action-de-graces", "demande", "propitiation"],
+      "objet": ["trinite", "jesus-christ"],
+      "devinee": ["fin", "objet"]
+    },
+    "gertrude:ecce-ancilla": {
+      "fin": ["demande", "louange"],
+      "objet": ["sainte-vierge", "saint-esprit"],
+      "devinee": ["fin", "objet"]
+    },
+    "gertrude:hostie-divine": {
+      "fin": ["reparation", "propitiation"],
+      "objet": ["jesus-christ", "eucharistie", "passion"],
+      "grace": ["sanctification", "vertus"],
+      "personne": ["soi-meme", "pecheurs"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:invocation-tous-les-saints": {
+      "fin": ["action-de-graces", "demande"],
+      "objet": ["jesus-christ", "sacre-coeur", "sainte-vierge", "saints"],
+      "grace": ["salut", "sanctification", "vertus", "preservation-du-peche", "devoir-d-etat"],
+      "personne": ["soi-meme"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:office-sainte-vierge": {
+      "fin": ["louange"],
+      "objet": ["jesus-christ", "sacre-coeur", "sainte-vierge", "saint-esprit", "passion", "saints"],
+      "grace": ["salut", "perseverance-finale", "vertus", "graces-temporelles"],
+      "personne": ["soi-meme"],
+      "forme": ["office"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gertrude:offrande-coeur-de-jesus-a-marie": {
+      "fin": ["reparation", "louange"],
+      "objet": ["jesus-christ", "sacre-coeur", "sainte-vierge", "saint-esprit", "saints"],
+      "grace": ["vertus"],
+      "devinee": ["fin", "objet", "grace"]
+    },
+    "gertrude:offrande-passion-courte": {
+      "fin": ["reparation"],
+      "objet": ["jesus-christ", "sainte-vierge", "passion"],
+      "grace": ["sanctification"],
+      "personne": ["dirigeants"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:pater-pour-les-morts": {
+      "fin": ["reparation", "demande", "propitiation"],
+      "objet": ["eucharistie", "ames-du-purgatoire", "passion", "saints"],
+      "grace": ["sanctification", "vertus", "preservation-du-peche", "graces-temporelles"],
+      "personne": ["ennemis", "defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gertrude:priere-jesus-souffrant": {
+      "fin": ["action-de-graces", "reparation", "demande"],
+      "objet": ["jesus-christ", "saint-esprit", "anges", "passion", "precieux-sang", "saints"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme", "ennemis", "dirigeants"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:quatre-prieres-morts": {
+      "fin": ["adoration", "action-de-graces", "reparation", "demande"],
+      "objet": ["jesus-christ", "eucharistie", "sainte-vierge", "ames-du-purgatoire", "passion", "saints"],
+      "grace": ["salut", "sanctification", "vertus"],
+      "personne": ["soi-meme", "defunts"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:reconnaitre-bienfaits": {
+      "fin": ["action-de-graces"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["vertus", "protection-et-sante"],
+      "personne": ["soi-meme"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:reparation-sainte-vierge": {
+      "fin": ["action-de-graces", "reparation", "demande"],
+      "objet": ["trinite", "jesus-christ", "sainte-vierge", "saint-esprit", "anges"],
+      "grace": ["salut", "perseverance-finale", "vertus", "preservation-du-peche", "graces-temporelles"],
+      "personne": ["soi-meme", "dirigeants"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:salut-coeur-de-jesus": {
+      "fin": ["adoration", "reparation", "louange", "propitiation"],
+      "objet": ["trinite", "jesus-christ", "sacre-coeur", "sainte-vierge", "saint-esprit", "passion"],
+      "grace": ["salut", "vertus"],
+      "personne": ["soi-meme"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:salut-membres-de-jesus": {
+      "fin": ["propitiation"],
+      "objet": ["trinite", "jesus-christ", "passion"],
+      "grace": ["salut", "charite"],
+      "personne": ["soi-meme", "dirigeants"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:salut-plaies": {
+      "fin": ["demande", "propitiation"],
+      "objet": ["trinite", "jesus-christ", "passion"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["soi-meme", "pecheurs"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "gertrude:salutation-d-or": {
+      "objet": ["trinite", "sainte-vierge"],
+      "grace": ["perseverance-finale"],
+      "personne": ["dirigeants"],
+      "devinee": ["objet", "grace", "personne"]
+    },
+    "gertrude:soupirs-ame-compatissante": {
+      "fin": ["reparation"],
+      "objet": ["jesus-christ", "passion"],
+      "grace": ["charite"],
+      "personne": ["soi-meme", "amis", "ennemis", "dirigeants"],
+      "devinee": ["fin", "objet", "grace", "personne"]
+    },
+    "beringer:ames-purgatoire-dimanche": {
+      "fin": ["intercession"],
+      "objet": ["precieux-sang", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "bonamors1896:reflexion-dimanche": {
+      "fin": ["demande"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "devinee": ["fin", "grace", "personne", "forme"]
+    },
+    "beringer:ames-purgatoire-lundi": {
+      "fin": ["intercession"],
+      "objet": ["precieux-sang", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "bonamors1896:reflexion-lundi": {
+      "fin": ["demande"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "devinee": ["fin", "grace", "personne", "forme"]
+    },
+    "beringer:ames-purgatoire-mardi": {
+      "fin": ["intercession"],
+      "objet": ["precieux-sang", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "bonamors1896:reflexion-mardi": {
+      "fin": ["demande"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "devinee": ["fin", "grace", "personne", "forme"]
+    },
+    "beringer:ames-purgatoire-mercredi": {
+      "fin": ["intercession"],
+      "objet": ["precieux-sang", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "bonamors1896:reflexion-mercredi": {
+      "fin": ["demande"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "devinee": ["fin", "grace", "personne", "forme"]
+    },
+    "beringer:ames-purgatoire-jeudi": {
+      "fin": ["intercession"],
+      "objet": ["eucharistie", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "bonamors1896:reflexion-jeudi": {
+      "fin": ["demande"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "devinee": ["fin", "grace", "personne", "forme"]
+    },
+    "beringer:ames-purgatoire-vendredi": {
+      "fin": ["intercession"],
+      "objet": ["precieux-sang", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "bonamors1896:reflexion-vendredi": {
+      "fin": ["demande"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "devinee": ["fin", "grace", "personne", "forme"]
+    },
+    "beringer:ames-purgatoire-samedi": {
+      "fin": ["intercession"],
+      "objet": ["precieux-sang", "sacre-coeur", "sainte-vierge", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "bonamors1896:reflexion-samedi": {
+      "fin": ["demande"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "devinee": ["fin", "grace", "personne", "forme"]
+    },
+    "beringer:pour-une-bonne-mort": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "boylesve1882:petit-chapelet-precieux-sang": {
+      "fin": ["adoration", "reparation", "demande"],
+      "objet": ["precieux-sang", "passion"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "beringer:a-la-sainte-famille": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ", "sainte-vierge", "saint-joseph"],
+      "grace": ["perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "desgenettes:louanges-de-la-semaine": {
+      "fin": ["demande", "reparation"],
+      "objet": ["sainte-vierge", "coeur-immacule"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "desgenettes:priere-salut-de-la-france": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ", "coeur-immacule"],
+      "grace": ["salut"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "forme"]
+    },
+    "garde1886:priere-reparatrice": {
+      "fin": ["reparation"],
+      "objet": ["sacre-coeur", "eucharistie"],
+      "personne": ["pecheurs"],
+      "forme": ["litanie"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "garde1886:renovation-enrolement": {
+      "fin": ["adoration", "demande"],
+      "objet": ["sacre-coeur"],
+      "grace": ["charite", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "janvier:consecration-archiconfrerie": {
+      "fin": ["reparation", "demande"],
+      "objet": ["sainte-face"],
+      "grace": ["preservation-du-peche"],
+      "personne": ["soi-meme", "defunts"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "janvier:litanies-sainte-face-ecriture": {
+      "fin": ["reparation", "demande"],
+      "objet": ["sainte-face", "passion"],
+      "grace": ["salut"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "janvier:louanges-saint-nom-de-dieu": {
+      "fin": ["louange", "reparation"],
+      "objet": ["trinite", "jesus-christ", "eucharistie", "sainte-vierge", "anges", "saints"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "forme"]
+    },
+    "desgenettes:oraison-consecration-coeur-de-marie": {
+      "fin": ["action-de-graces", "propitiation"],
+      "objet": ["trinite", "jesus-christ", "sacre-coeur", "sainte-vierge", "coeur-immacule", "anges", "saints"],
+      "grace": ["salut", "charite", "vertus", "graces-temporelles"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "forme"]
+    },
+    "garde1886:consecration-coeur-de-jesus": {
+      "fin": ["reparation", "demande", "louange"],
+      "objet": ["jesus-christ", "sacre-coeur", "anges", "saints"],
+      "personne": ["soi-meme"],
+      "devinee": ["fin", "objet", "personne"]
+    },
+    "breviaire-sc:neuvaine": {
+      "fin": ["reparation", "demande", "adoration", "action-de-graces"],
+      "objet": ["sacre-coeur", "trinite", "sainte-vierge"],
+      "grace": ["perseverance-finale", "charite", "vertus"],
+      "personne": ["soi-meme", "pecheurs", "eglise-et-pretres"],
+      "forme": ["neuvaine"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "beringer:neuvaine-reparation-sacre-coeur": {
+      "fin": ["reparation"],
+      "objet": ["sacre-coeur", "eucharistie", "sainte-vierge"],
+      "personne": ["pecheurs"],
+      "forme": ["acte", "neuvaine"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "janvier:neuvaine-meditations-sainte-face": {
+      "fin": ["reparation", "adoration", "demande"],
+      "objet": ["sainte-face", "passion"],
+      "grace": ["vertus", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "neuvaine"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "jardin:cinq-dimanches-de-saint-jean-berchmans": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "jardin:dix-dimanches-de-saint-stanislas-kostka": {
+      "fin": ["demande"],
+      "objet": ["saints", "sainte-vierge"],
+      "grace": ["vertus", "charite", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "tiersordre1867:neuvaine-saint-francois": {
+      "fin": ["demande", "louange"],
+      "objet": ["saints", "passion"],
+      "grace": ["vertus", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "confreriejoseph:neuvaine-fetes-saint-joseph": {
+      "fin": ["demande"],
+      "objet": ["saint-joseph"],
+      "grace": ["vertus", "preservation-du-peche", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "utilisateur:supplique-medaille-miraculeuse": {
+      "fin": ["action-de-graces", "demande"],
+      "objet": ["sainte-vierge", "coeur-immacule"],
+      "grace": ["salut", "protection-et-sante"],
+      "personne": ["soi-meme", "famille", "pecheurs", "pauvres-et-affliges"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "xavier1880:prieres-neuvaine": {
+      "fin": ["demande", "adoration"],
+      "objet": ["saints", "trinite", "passion", "sainte-vierge"],
+      "grace": ["graces-temporelles", "salut"],
+      "personne": ["soi-meme", "eglise-et-pretres"],
+      "forme": ["neuvaine", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "xavier1880:considerations-neuvaine": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "xavier1880:litanies-saint-francois-xavier": {
+      "fin": ["demande", "intercession"],
+      "objet": ["saints"],
+      "grace": ["vertus", "salut"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["litanie", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "confreriejoseph:neuvaine-grace-particuliere": {
+      "fin": ["demande"],
+      "objet": ["saint-joseph"],
+      "grace": ["graces-temporelles", "vertus", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "liguori:neuvaine-saint-esprit": {
+      "fin": ["demande", "adoration"],
+      "objet": ["saint-esprit", "sainte-vierge"],
+      "grace": ["charite", "sanctification", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "liguori:meditations-avent": {
+      "fin": ["action-de-graces", "propitiation", "demande", "adoration"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["salut", "perseverance-finale", "charite"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["meditation", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "liguori:meditations-noel-epiphanie": {
+      "fin": ["action-de-graces", "propitiation", "demande", "adoration"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["salut", "perseverance-finale", "charite"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["meditation", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "liguori:meditations-neuvaine-noel": {
+      "fin": ["action-de-graces", "propitiation"],
+      "objet": ["jesus-christ", "sainte-vierge", "saint-joseph"],
+      "grace": ["salut", "charite"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["meditation", "neuvaine"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "juillet1878:neuvaine-sainte-anne": {
+      "fin": ["demande"],
+      "objet": ["saints", "sainte-vierge"],
+      "grace": ["vertus", "devoir-d-etat", "perseverance-finale"],
+      "personne": ["soi-meme", "famille"],
+      "forme": ["neuvaine", "meditation", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "bureaueuch:neuvaine-saint-sacrement": {
+      "fin": ["adoration", "demande"],
+      "objet": ["eucharistie"],
+      "grace": ["graces-temporelles", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "oraison", "hymne"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "precieuxsang1890:priere-trente-jours": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge", "passion"],
+      "grace": ["graces-temporelles", "vertus", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "confreriejoseph:mois-saint-joseph": {
+      "fin": ["louange", "demande"],
+      "objet": ["saint-joseph"],
+      "grace": ["vertus", "perseverance-finale", "sanctification"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "hammer1909:neuvaine-sept-douleurs": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge", "passion"],
+      "grace": ["vertus", "preservation-du-peche", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation", "oraison", "jaculatoire"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "immaculee1855:octave-actions-de-graces": {
+      "fin": ["action-de-graces", "louange", "demande"],
+      "objet": ["sainte-vierge", "coeur-immacule"],
+      "grace": ["preservation-du-peche", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie", "oraison", "hymne", "jaculatoire"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "neuvaines-1886:annonciation": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "neuvaines-1886:purification": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["vertus", "preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "hammer1909:neuvaine-chacun-des-auxiliaires": {
+      "fin": ["demande", "intercession"],
+      "objet": ["saints"],
+      "grace": ["protection-et-sante", "perseverance-finale", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "hammer1909:neuvaine-quatorze-auxiliaires": {
+      "fin": ["demande", "intercession"],
+      "objet": ["saints"],
+      "grace": ["vertus", "perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation", "litanie", "oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "confreriejoseph:prieres-fetes-saint-joseph": {
+      "fin": ["demande", "intercession"],
+      "objet": ["saint-joseph"],
+      "grace": ["perseverance-finale", "vertus", "salut"],
+      "personne": ["soi-meme", "famille", "eglise-et-pretres", "mourants"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "breviaire-sc:exercice-messe": {
+      "fin": ["adoration", "action-de-graces", "reparation", "demande"],
+      "objet": ["sacre-coeur", "eucharistie", "trinite"],
+      "grace": ["charite", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["messe", "acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "beringer:trinite-adoration-action-de-graces": {
+      "fin": ["adoration", "action-de-graces", "demande", "intercession"],
+      "objet": ["trinite", "eucharistie", "sacre-coeur"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "pecheurs", "eglise-et-pretres"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "beringer:trinite-trois-offrandes": {
+      "fin": ["action-de-graces", "propitiation", "demande"],
+      "objet": ["trinite", "passion", "precieux-sang"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "beringer:trinite-toute-puissance": {
+      "fin": ["demande"],
+      "objet": ["trinite"],
+      "grace": ["sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "thibaut:marmion-consecration-trinite": {
+      "fin": ["adoration", "demande"],
+      "objet": ["trinite", "jesus-christ", "saint-esprit", "sainte-vierge"],
+      "grace": ["sanctification", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "beringer:offrande-du-precieux-sang": {
+      "fin": ["propitiation", "intercession"],
+      "objet": ["precieux-sang"],
+      "personne": ["soi-meme", "eglise-et-pretres"],
+      "forme": ["jaculatoire"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "cordonjoseph1871:jaculatoires-jesus-marie-joseph": {
+      "fin": ["demande", "adoration"],
+      "objet": ["jesus-christ", "sainte-vierge", "saint-joseph"],
+      "grace": ["perseverance-finale"],
+      "forme": ["jaculatoire"],
+      "devinee": ["fin", "objet", "grace", "forme"]
+    },
+    "cordonjoseph1871:souvenez-vous-a-saint-joseph": {
+      "fin": ["demande"],
+      "objet": ["saint-joseph"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "forme"]
+    },
+    "desgenettes:cinq-prieres-intentions-souverain-pontife": {
+      "fin": ["intercession"],
+      "objet": ["trinite"],
+      "personne": ["eglise-et-pretres", "pecheurs", "dirigeants"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "janvier:priere-de-pie-ix-sainte-face": {
+      "fin": ["demande"],
+      "objet": ["sainte-face"],
+      "grace": ["vertus"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "forme"]
+    },
+    "purgatorian1868:invocation-trinite-ames-purgatoire": {
+      "fin": ["intercession"],
+      "objet": ["trinite", "ames-du-purgatoire"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "rosairevivant1841:fruits-des-quinze-mysteres": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ", "sainte-vierge", "saint-esprit"],
+      "grace": ["vertus", "sanctification", "perseverance-finale"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "forme"]
+    },
+    "beringer:trois-ave-immaculee-conception": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["preservation-du-peche", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "desgenettes:acte-d-offrande-pour-les-indulgences": {
+      "fin": ["reparation", "intercession"],
+      "objet": ["trinite", "ames-du-purgatoire"],
+      "personne": ["soi-meme", "defunts"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "ench1952:entre-vos-mains-saint-edmond": {
+      "fin": ["demande", "intercession"],
+      "objet": ["trinite", "anges", "sainte-vierge", "saints"],
+      "grace": ["preservation-du-peche"],
+      "personne": ["soi-meme", "famille", "amis", "ennemis", "eglise-et-pretres"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "thesaurisons:oraison-de-prime": {
+      "fin": ["demande"],
+      "objet": ["trinite"],
+      "grace": ["preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "thesaurisons:suscipe": {
+      "fin": ["adoration"],
+      "objet": ["trinite"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "saintnom1899:petit-office-saint-nom-de-jesus": {
+      "fin": ["louange", "adoration", "demande"],
+      "objet": ["jesus-christ"],
+      "forme": ["office"],
+      "devinee": ["fin", "objet", "forme"]
+    },
+    "lefebvre1870:autre-testament-spirituel": {
+      "fin": ["demande", "propitiation"],
+      "objet": ["trinite", "sainte-vierge", "saint-joseph", "anges"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme", "ennemis"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "lefebvre1870:litanies-de-la-passion": {
+      "fin": ["propitiation", "demande"],
+      "objet": ["passion"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["soi-meme", "mourants", "defunts"],
+      "forme": ["litanie"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "lefebvre1870:litanies-notre-dame-des-sept-douleurs": {
+      "fin": ["demande", "propitiation"],
+      "objet": ["sainte-vierge", "passion"],
+      "grace": ["salut"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "lefebvre1870:priere-saint-vincent-ferrier-bonne-mort": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "lefebvre1870:priere-sainte-gertrude-ave-candidum": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge", "trinite"],
+      "grace": ["perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "lefebvre1870:protestation-pour-bien-mourir": {
+      "fin": ["demande", "propitiation", "action-de-graces"],
+      "objet": ["jesus-christ", "passion", "sainte-vierge"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme", "ennemis"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "lefebvre1870:testament-spirituel-saint-charles": {
+      "fin": ["demande", "propitiation"],
+      "objet": ["jesus-christ", "passion", "sainte-vierge", "anges"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme", "famille", "ennemis"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "perpetuelsecours1878:ames-les-plus-oubliees": {
+      "fin": ["intercession"],
+      "objet": ["sainte-vierge", "ames-du-purgatoire"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "perpetuelsecours1878:consecration-archiconfrerie": {
+      "fin": ["adoration", "louange", "demande"],
+      "objet": ["sainte-vierge", "saints"],
+      "grace": ["perseverance-finale", "preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "precieuxsang1890:consecration-au-precieux-sang": {
+      "fin": ["adoration", "reparation", "demande"],
+      "objet": ["precieux-sang", "eucharistie"],
+      "grace": ["sanctification", "perseverance-finale"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "precieuxsang1890:priere-delivrance-ames-purgatoire": {
+      "fin": ["intercession"],
+      "objet": ["jesus-christ", "passion", "ames-du-purgatoire"],
+      "personne": ["defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "personne", "forme"]
     }
   }
 }

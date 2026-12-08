@@ -23,6 +23,12 @@ compact(join(racine, 'data', 'prieres', 'dimensions-textes.json'), join(cible, '
 // Officium parvum B.M.V. (engine/office/parvum.py, d'après Divinum Officium)
 mkdirSync(join(cible, 'office'), { recursive: true });
 compact(join(racine, 'data', 'office', 'parvum.json'), join(cible, 'office', 'parvum.json'));
+// psautier du Bréviaire romain en français (Fillion 1917, engine/recueils/relecture/fillion), en regard du latin
+mkdirSync(join(cible, 'office', 'breviaire-fr'), { recursive: true });
+compact(
+	join(racine, 'data', 'office', 'breviaire-fr', 'psautier-fillion.json'),
+	join(cible, 'office', 'breviaire-fr', 'psautier-fillion.json')
+);
 // Écriture sainte (engine/ecriture/bible.py) : un fichier par livre, la source à part
 mkdirSync(join(cible, 'ecriture'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'ecriture'))) {
@@ -48,6 +54,11 @@ for (const f of readdirSync(join(racine, 'data', 'recueils'))) {
 mkdirSync(join(cible, 'recueils', 'gueranger'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'recueils', 'gueranger'))) {
 	compact(join(racine, 'data', 'recueils', 'gueranger', f), join(cible, 'recueils', 'gueranger', f));
+}
+// Somme théologique (engine/somme/construire.py) : index et un fichier par question
+mkdirSync(join(cible, 'somme'), { recursive: true });
+for (const f of readdirSync(join(racine, 'data', 'somme'))) {
+	if (f.endsWith('.json')) compact(join(racine, 'data', 'somme', f), join(cible, 'somme', f));
 }
 // Bréviaire romain (engine/office/breviaire.py) : un dossier par année liturgique, un fichier par jour, chargés à la demande
 const breviaire = join(racine, 'data', 'office', 'breviaire');

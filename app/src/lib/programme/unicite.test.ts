@@ -4,7 +4,7 @@
  * son texte.
  */
 import { describe, expect, it } from 'vitest';
-import { journee } from './journee.ts';
+import { journee, repetee } from './journee.ts';
 import { couper, extraire, fragments, normaliser, partIncluse } from './texte.ts';
 import { candidats, sectionsDuProgramme } from './inventaire.ts';
 import type { Section } from './types.ts';
@@ -88,13 +88,21 @@ function fragmentsDe(id: string, extrait: Parameters<typeof extraire>[1], rang =
 	return f;
 }
 
-const JOURS = CALENDRIER.map((j) => journee(PROGRAMME, { jour: j, pratiques: PLAN, corps }));
+// un baptême fictif au 8 décembre : la neuvaine des quatorze saints Auxiliaires (ancre du profil) entre dans l'année
+// et recouvre les neuvaines de l'Immaculée Conception, du premier vendredi et de sainte Barbe
+const PROFIL = { bapteme: '12-08' };
+const JOURS = CALENDRIER.map((j) => journee(PROGRAMME, { jour: j, pratiques: PLAN, corps, profil: PROFIL }));
 
 describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${CALENDRIER.at(-1)!.date})`, () => {
 	it('aucun texte apporté par deux entrées le même jour (garde jamais déclenchée)', () => {
 		const conflits = JOURS.flatMap((j) => j.conflits.map((c) => `${j.date} ${c.texte} : ${c.garde} et ${c.retire}`));
 		expect(conflits).toEqual([]);
-		const doubles = JOURS.flatMap((j) => [...j.textes].filter(([, o]) => o.length > 1).map(([t, o]) => `${j.date} ${t} : ${o.join(', ')}`));
+		// seules exceptions : les répétitions déclarées dans programme.json (décision, raison, source)
+		const doubles = JOURS.flatMap((j) =>
+			[...j.textes]
+				.filter(([t, o]) => o.length > 1 && !o.every((x) => o.every((y) => x === y || repetee(PROGRAMME, t, x, y))))
+				.map(([t, o]) => `${j.date} ${t} : ${o.join(', ')}`)
+		);
 		expect(doubles).toEqual([]);
 	});
 
@@ -113,6 +121,7 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			for (const a of sections)
 				for (const b of sections) {
 					if (a === b || a.origine === b.origine) continue;
+					if (a.texte === b.texte && repetee(PROGRAMME, a.texte!, a.origine, b.origine)) continue;
 					const fa = frag(a);
 					if (fa.size < 2) continue;
 					const part = partIncluse(fa, frag(b));
@@ -124,12 +133,57 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 
 	it('chaque jour a sa prière du matin, son chapelet, sa prière du soir et une seule litanie', () => {
 		const LITANIES = /litanies/;
+		// décision de l'utilisateur du 27 nov. : les litanies de S. François-Xavier s'ajoutent, dans sa neuvaine, à celle du jour
+		const AJOUTEES = new Set(['xavier1880:litanies-saint-francois-xavier']);
 		for (const j of JOURS) {
 			const ids = j.lignes.map((l) => l.id);
 			expect(ids, j.date).toEqual(expect.arrayContaining(['prog:priere-du-matin', 'prog:chapelet', 'prog:priere-du-soir', 'prog:angelus']));
-			// les litanies d'une neuvaine du plan s'ajoutent à celle du jour : on ne compte que le programme
-			const litanies = [...j.textes].filter(([t, o]) => LITANIES.test(t) && o.some((x) => x.startsWith('prog:'))).map(([t]) => t);
+			// les litanies d'une neuvaine du plan s'ajoutent à celle du jour : on ne compte que le programme ;
+			// celles d'une neuvaine du programme aussi, quand l'utilisateur l'a décidé (AJOUTEES)
+			const litanies = [...j.textes]
+				.filter(([t, o]) => LITANIES.test(t) && !AJOUTEES.has(t) && o.some((x) => x.startsWith('prog:')))
+				.map(([t]) => t);
 			expect(litanies.length, `${j.date} : ${litanies.join(', ')}`).toBeLessThanOrEqual(1);
+		}
+	});
+
+	it('trois Ave de saint Alphonse matin et soir : seule répétition déclarée, justifiée (décision du 2 déc.)', () => {
+		expect(PROGRAMME.repetitions?.map((r) => r.texte)).toEqual(['beringer:trois-ave-immaculee-conception']);
+		for (const r of PROGRAMME.repetitions ?? []) {
+			expect(TEXTES.has(r.texte), r.texte).toBe(true);
+			expect(r.entrees.length).toBeGreaterThan(1);
+			for (const e of r.entrees) expect(PROGRAMME.entrees.some((x) => x.id === e), e).toBe(true);
+			expect(r.raison.length > 20 && r.source.length > 10, r.texte).toBe(true);
+		}
+		for (const j of JOURS)
+			expect(j.textes.get('beringer:trois-ave-immaculee-conception'), j.date).toEqual(['prog:priere-du-matin', 'prog:priere-du-soir']);
+	});
+
+	it('renvois déclarés : la prière visée existe ; le soir, « psaume De profundis » renvoie au De profundis (décision du 2 déc.)', () => {
+		for (const r of PROGRAMME.renvois ?? []) {
+			expect(TEXTES.has(r.texte), r.texte).toBe(true);
+			expect(r.expressions.length && r.source.length > 10, r.texte).toBeTruthy();
+		}
+		const r = PROGRAMME.renvois?.find((x) => x.texte === 'paroissien:de-profundis');
+		expect(r).toBeDefined();
+		// chaque soir sauf le lundi, la prière du jour pour les âmes (Beringer n° 615) finit par « psaume De profundis »
+		for (const j of JOURS) {
+			const soir = j.lignes.find((l) => l.id === 'prog:priere-du-soir')!;
+			const dit = soir.sections.some((s) => s.texte && r!.expressions.some((e) => (corps(s.texte!) ?? '').includes(e)));
+			expect(dit, j.date).toBe(new Date(j.date + 'T12:00:00').getDay() !== 1);
+		}
+	});
+
+	it('neuvaine de S. François-Xavier : ses litanies s’ajoutent à celle du jour, qui reste (décision du 27 nov.)', () => {
+		const LITANIES = /litanies/;
+		const jours = JOURS.filter((j) => j.textes.has('xavier1880:litanies-saint-francois-xavier'));
+		expect(jours.map((j) => j.date)).toEqual([
+			'2027-03-04', '2027-03-05', '2027-03-06', '2027-03-07', '2027-03-08', '2027-03-09', '2027-03-10', '2027-03-11', '2027-03-12'
+		]);
+		for (const j of jours) {
+			const autres = [...j.textes].filter(([t, o]) => LITANIES.test(t) && t !== 'xavier1880:litanies-saint-francois-xavier' && o.some((x) => x.startsWith('prog:devotion-')));
+			expect(autres.length, j.date).toBe(1);
+			expect(j.textes.get('xavier1880:litanies-saint-francois-xavier'), j.date).toEqual(['prog:neuvaine-saint-francois-xavier']);
 		}
 	});
 });

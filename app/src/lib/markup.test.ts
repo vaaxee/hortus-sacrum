@@ -9,6 +9,23 @@ describe('rendre', () => {
 		expect(h).toContain('<span class="vr">℣.</span>');
 		expect(h).toContain('<em>Répons</em>');
 	});
+
+	it('change un renvoi déclaré en lien, sans toucher au texte (décision du 2 déc.)', () => {
+		const renvois = [{ expressions: ['psaume *De profundis*', 'psaume *De Profundis*'], texte: 'paroissien:de-profundis' }];
+		const t = 'Ainsi soit-il.\n\n*Notre Père ; Je vous salue, Marie ;* psaume *De profundis*.';
+		const h = rendre(t, renvois);
+		expect(h).toBe(
+			'<p>Ainsi soit-il.</p>\n<p><em>Notre Père ; Je vous salue, Marie ;</em> ' +
+				'<a class="renvoi" href="/prieres/paroissien%3Ade-profundis">psaume <em>De profundis</em></a>.</p>'
+		);
+		// sans renvoi, le rendu est celui d'avant ; le lien n'ajoute ni n'ôte aucun mot
+		expect(rendre(t)).toBe(h.replace(/<a [^>]*>|<\/a>/g, ''));
+		expect(rendre('psaume *De Profundis* <b>', renvois)).toContain(
+			'href="/prieres/paroissien%3Ade-profundis">psaume <em>De Profundis</em></a> &lt;b&gt;'
+		);
+		// une autre forme n'est pas liée (latin des offices : « De profundis clamavi »)
+		expect(rendre('De profundis clamavi ad te, Domine', renvois)).not.toContain('<a');
+	});
 });
 
 describe('nettoyer', () => {

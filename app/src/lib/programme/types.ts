@@ -3,6 +3,7 @@
  * Chaque pratique est déclarée une seule fois dans data/programme/programme.json ; la journée est calculée par
  * journee() (journee.ts), sans rien stocker.
  */
+import type { Renvoi } from '../markup.ts';
 
 /**
  * Quand une entrée ou une section vaut. Toutes les clés présentes doivent être vraies (ET) ; dans une liste, un seul
@@ -20,11 +21,30 @@ export interface Quand {
 	dates?: string[];
 	/** Expression régulière sur l'office du jour (« ^Samedi saint$ »). */
 	office?: string;
+	/** Code du jour dans le temporal (champ `tempora` du calendrier : « Quadp3-2 » = mardi de la Quinquagésime). */
+	code_tempora?: string[];
+	/**
+	 * Jours comptés à partir d'un jour d'ancrage (dévotions à jours comptés) : la date vaut si elle tombe entre
+	 * `ancre + de` et `ancre + a` jours (compris), pour l'une des occurrences de l'ancre. L'ancre est une fête fixe
+	 * (« MM-JJ », chaque année), un jour de chaque mois (`{ jour: 1 }`) ou le `rang`-ième jour de semaine de chaque mois
+	 * (`{ rang: 1, jour_semaine: 5 }` = le premier vendredi). Exemples : neuvaine qui finit la veille du premier
+	 * vendredi = `{ ancre: { rang: 1, jour_semaine: 5 }, de: -9, a: -1 }` ; « les cinq dimanches avant le 13 août » =
+	 * `{ ancre: '08-13', de: -35, a: -1 }` avec `jours_semaine: [0]`. L'ancre peut aussi être une date du profil
+	 * spirituel de l'utilisateur (`{ profil: 'bapteme' }`, rubrique de `FetePerso.profil`), que le contexte fournit
+	 * (`Contexte.profil`) : sans cette date, la condition ne vaut jamais.
+	 */
+	autour?: { ancre: string | AncreMensuelle | AncreProfil; de: number; a: number };
 	/** Au moins une des conditions. */
 	ou?: Quand[];
 	/** Exception. */
 	sauf?: Quand;
 }
+
+/** Jour d'ancrage qui revient chaque mois : un jour du mois, ou le n-ième jour de semaine (0 = dimanche). */
+export type AncreMensuelle = { jour: number } | { rang: number; jour_semaine: number };
+
+/** Jour d'ancrage tiré du profil spirituel (rubrique de `FetePerso.profil` : bapteme, confirmation…), chaque année. */
+export type AncreProfil = { profil: string };
 
 /** Choix d'un texte qui varie. Le résultat est un seul identifiant, ou rien (null). */
 export type Choix =
@@ -91,7 +111,12 @@ export type Section =
 	 * Titre ou consigne de mise en page d'une page composée (« ## Mystères », « *On peut dire…* ») : jamais une prière.
 	 * C'est ce qu'écrivait engine/composer/composer.py entre les textes sourcés.
 	 */
-	| { editorial: string; quand?: Quand };
+	| { editorial: string; quand?: Quand }
+	/**
+	 * Début d'une partie de la page (« Prière du matin », « Offrande de la journée ») : les sections qui suivent, jusqu'à la
+	 * partie suivante, se replient sous ce titre de mise en page. `replie` : fermée à l'ouverture de la page. Jamais une prière.
+	 */
+	| { partie: string; replie?: boolean; quand?: Quand };
 
 export type Moment = 'matin' | 'journee' | 'soir';
 
@@ -103,6 +128,11 @@ export interface Insertion {
 	heure?: string;
 	quand?: Quand;
 	sections: Section[];
+	/**
+	 * Le point revient plusieurs fois (fin de chaque dizaine) : la k-ième section résolue va au k-ième passage, au lieu
+	 * que toutes aillent à chacun (fruit propre de chaque mystère).
+	 */
+	repartir?: boolean;
 }
 
 export interface EntreeProgramme {
@@ -171,7 +201,30 @@ export interface Programme {
 	plan: Record<string, RegleDuPlan>;
 	/** Formules communes (Pater, Ave, Gloria…), écartées du test d'inclusion : elles structurent les prières. */
 	formules: string[];
+	/** Textes dits plusieurs fois le même jour par décision déclarée : seules exceptions à la garde d'unicité. */
+	repetitions?: Repetition[];
+	/** Renvois d'un texte à une autre prière (« psaume *De profundis* »), changés en liens au rendu (markup.ts). */
+	renvois?: RenvoiDeclare[];
 	a_fournir: AFournir[];
+}
+
+/** Renvoi déclaré : expressions exactes → prière de la bibliothèque ; le texte sourcé n'est jamais réécrit. */
+export interface RenvoiDeclare extends Renvoi {
+	/** Pourquoi ce renvoi (le texte qui le demande). */
+	source: string;
+}
+
+/**
+ * Exception déclarée à l'unicité (SPEC § 11, principe 1) : le même texte, porté par chacune de ces entrées, est gardé
+ * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026).
+ */
+export interface Repetition {
+	texte: string;
+	entrees: string[];
+	/** Pourquoi le texte est répété (pratique, prescription). */
+	raison: string;
+	/** Décision ou source qui l'établit. */
+	source: string;
 }
 
 /** Surcouche de l'utilisateur (lot 4) : ce qu'il change à une entrée livrée, ou un ajout personnel. */
@@ -190,7 +243,7 @@ export interface ReglageProgramme {
 // ------------------------------------------------------------------ résultat
 
 export interface SectionResolue {
-	genre: 'texte' | 'notice' | 'champ' | 'editorial';
+	genre: 'texte' | 'notice' | 'champ' | 'editorial' | 'partie';
 	/** Identifiant du texte (absent pour un champ). */
 	texte?: string;
 	extrait?: Extrait;
@@ -208,8 +261,10 @@ export interface SectionResolue {
 	variante?: boolean;
 	/** Suite d'un texte déjà commencé dans la page : compté une seule fois. */
 	suite?: boolean;
-	/** Titre ou consigne de mise en page (genre « editorial »). */
+	/** Titre ou consigne de mise en page (genre « editorial »), titre de la partie (genre « partie »). */
 	contenu?: string;
+	/** Partie fermée à l'ouverture de la page (genre « partie »). */
+	replie?: boolean;
 	/** Rang du jour dans une série (neuvaine), pour un extrait `rang_du_jour`. */
 	rang?: number;
 }

@@ -1,10 +1,12 @@
 <script lang="ts">
+	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
 	import { heuresDe } from '#lib/programme/heures.ts';
 	import { enMinutes } from '#lib/durees.ts';
@@ -70,19 +72,35 @@
 	/** Le texte d'une section, prêt à afficher (nom du saint à la place de « N. »). */
 	function html(s: SectionResolue): string {
 		const t = contenuDe(s, vie.corps);
-		return rendre(s.nom ? avecLeNom(t, s.nom) : t);
+		// renvois déclarés (programme.json › renvois) : liens vers la prière nommée, sauf vers ce texte-ci
+		const renvois = (vie.programme?.renvois ?? []).filter((r) => r.texte !== s.texte);
+		return rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois);
 	}
 	const titreDe = (s: SectionResolue) => s.titre ?? (s.texte ? vie.textes.get(s.texte)?.titre : '') ?? '';
 	/** Le titre d'un texte ne se répète pas : texte coupé en morceaux, invité dit à chaque dizaine. */
 	const dernierMorceau = (k: number) =>
 		!sections.slice(k + 1).some((x) => x.texte === sections[k].texte && x.origine === sections[k].origine);
 	/** Le texte suit un titre de mise en page (page composée) : son propre titre ne s'ajoute pas. */
-	const sousUnTitre = (k: number) => k > 0 && sections[k - 1].genre === 'editorial';
+	const sousUnTitre = (k: number) =>
+		k > 0 &&
+		(sections[k - 1].genre === 'editorial' || (sections[k - 1].genre === 'partie' && sections[k - 1].origine === sections[k].origine));
 	/** Page composée (elle porte ses propres titres) : ses textes n'ajoutent pas leur titre ; les invités, si. */
 	const composee = $derived(sections.some((s) => s.genre === 'editorial'));
 	const avecTitre = (k: number) =>
 		nouveauTexte(k) && !sousUnTitre(k) && !sections[k].suite && !(composee && sections[k].origine === (ligneVue?.id ?? id));
 	const nouveauTexte = (k: number) => !sections.slice(0, k).some((x) => x.texte === sections[k].texte && x.origine === sections[k].origine);
+	/**
+	 * Parties de la page (« Prière du matin », « Offrande de la journée ») : chaque partie replie les sections qui la suivent,
+	 * jusqu'à la suivante. Une partie vide ce jour-là (rien d'inséré à son point) ne s'affiche pas.
+	 */
+	const parties = $derived.by(() => {
+		const out: { tete?: SectionResolue; k: number; membres: number[] }[] = [{ k: -1, membres: [] }];
+		sections.forEach((s, k) => {
+			if (s.genre === 'partie') out.push({ tete: s, k, membres: [] });
+			else out[out.length - 1].membres.push(k);
+		});
+		return out.filter((p) => p.membres.length);
+	});
 
 	// champ libre (intentions particulières) : une note du jour à part
 	const intentions = vivantSelon(
@@ -98,13 +116,21 @@
 		if (existante) await enregistrer('notes', { ...existante, corps });
 		else if (corps.trim()) await creer<NoteJour>('notes', { id: k, origine: 'personnel', date, corps });
 	}
+	/** « Fait » : la ligne cochée, puis retour à la liste du jour, à cette ligne (décision du 22 nov.). */
+	async function faire(l: Ligne, f: number, n: number) {
+		await cocher(l, date, f, idsPratiques);
+		if (f + 1 >= n) await goto(`/${date === iso(new Date()) ? '' : `?date=${date}`}#ligne-${l.id}`);
+	}
 	const dateFr = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 </script>
 
 <svelte:head><title>{titre || 'Pratique'} — Hortus Sacrum</title></svelte:head>
 
 <main class="page entree">
-	<a class="retour" href="/{date === iso(new Date()) ? '' : `?date=${date}`}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+	<div class="barre-page">
+		<a class="retour" href="/{date === iso(new Date()) ? '' : `?date=${date}`}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+		<ModeEglise />
+	</div>
 	{#if !vie.jr}
 		<p class="aide">Préparation de la page…</p>
 	{:else if !ligne && !lecture}
@@ -131,7 +157,8 @@
 			<p class="annotation"><span class="rub">✠</span> {a.texte}</p>
 		{/each}
 
-		{#each sections as s, k (k)}
+		{#snippet section(k: number)}
+			{@const s = sections[k]}
 			{@const hs = heuresDeLaSection(s)}
 			{#if s.genre === 'champ'}
 				<section class="champ">
@@ -147,6 +174,7 @@
 					<div class="lecture">{@html html(s)}</div>
 				</details>
 			{:else if hs.length}
+				{#if avecTitre(k) && sections.length > 1}<h2 class="titre-office">{titreDe(s)}</h2>{/if}
 				<Office corps={vie.corps(s.texte!) ?? ''} heures={hs} ligne={id} {date} coches={parId} />
 			{:else if s.depliable}
 				<details class="depliable">
@@ -167,13 +195,24 @@
 					{/if}
 				</section>
 			{/if}
+		{/snippet}
+
+		{#each parties as p (p.k)}
+			{#if p.tete}
+				<details class="partie" open={!p.tete.replie}>
+					<summary><h2 class="pc">{p.tete.contenu}</h2></summary>
+					{#each p.membres as k (k)}{@render section(k)}{/each}
+				</details>
+			{:else}
+				{#each p.membres as k (k)}{@render section(k)}{/each}
+			{/if}
 		{/each}
 
 		{#if ligne}
 			{@const n = recitations(ligne)}
 			{@const f = faites(ligne)}
 			<div class="fait">
-				<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => cocher(ligne, date, f, idsPratiques)} />
+				<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
 				<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
 			</div>
 		{/if}
@@ -247,6 +286,50 @@
 		padding: 12px 0;
 		cursor: pointer;
 		color: var(--hs-encre-douce);
+	}
+	/* parties d'une longue page (prière du matin, du soir) : un titre qu'on replie pour s'arrêter et reprendre */
+	.partie {
+		margin-top: var(--hs-e6, 48px);
+		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
+	.partie > summary {
+		display: flex;
+		align-items: baseline;
+		gap: 10px;
+		min-height: 44px;
+		padding-top: var(--hs-e3);
+		cursor: pointer;
+		list-style: none;
+	}
+	.partie > summary::-webkit-details-marker {
+		display: none;
+	}
+	.partie > summary::before {
+		content: '';
+		flex: none;
+		width: 7px;
+		height: 7px;
+		border-right: 1.5px solid var(--hs-lapis);
+		border-bottom: 1.5px solid var(--hs-lapis);
+		transform: translateY(-3px) rotate(-45deg);
+		transition: transform 0.15s;
+	}
+	.partie[open] > summary::before {
+		transform: translateY(-5px) rotate(45deg);
+	}
+	.partie > summary h2 {
+		margin: 0;
+		font-size: var(--hs-t2);
+		color: var(--hs-lapis);
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.partie > summary::before {
+			transition: none;
+		}
+	}
+	.titre-office {
+		font-size: var(--hs-t2);
+		margin: var(--hs-e5) 0 var(--hs-e2);
 	}
 	.champ {
 		margin-top: var(--hs-e5);

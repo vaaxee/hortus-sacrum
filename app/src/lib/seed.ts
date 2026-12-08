@@ -36,6 +36,7 @@ export async function amorcer(fetchFn: typeof fetch = fetch): Promise<void> {
 	await textesDesDevotions();
 	await etiquettesEnDimensions();
 	await retirerPagesComposees();
+	await retirerDoublonsLiguori1841();
 	const programme = await chargerProgramme(fetchFn);
 	if (programme) await basculer(programme);
 }
@@ -107,13 +108,42 @@ const PAGES_COMPOSEES = [
 	'hortus:chapelet-glorieux'
 ];
 async function retirerPagesComposees(): Promise<void> {
-	if (await db.meta.get('pages-composees-retirees')) return;
-	for (const id of PAGES_COMPOSEES) {
-		const t = await db.textes.get(id);
-		if (t && !t.supprimeLe && (t.modifieLe === DEPART || t.original === contenu(t)))
-			await db.textes.put({ ...t, supprimeLe: new Date().toISOString() });
+	await retirerUneFois('pages-composees-retirees', PAGES_COMPOSEES);
+}
+
+/**
+ * Méditations de l'Enfant Jésus (Gaume 1841) livrées par la PR #122, retirées ensuite : ce sont les mêmes textes que
+ * `liguori:meditations-noel-epiphanie` dans une autre traduction (règle : ignorer ce que l'app a déjà).
+ */
+export const DOUBLONS_LIGUORI1841 = [
+	'liguori1841:enfant-jesus-dimanche',
+	'liguori1841:enfant-jesus-lundi',
+	'liguori1841:enfant-jesus-mardi',
+	'liguori1841:enfant-jesus-mercredi',
+	'liguori1841:enfant-jesus-jeudi',
+	'liguori1841:enfant-jesus-vendredi',
+	'liguori1841:enfant-jesus-samedi'
+];
+async function retirerDoublonsLiguori1841(): Promise<void> {
+	await retirerUneFois('doublons-liguori1841-retires', DOUBLONS_LIGUORI1841);
+}
+
+/** Le texte livré à retirer (supprimeLe posé), ou null : absent, déjà supprimé, ou modifié par l'utilisateur. */
+export function retraitDuLivre(t: Texte | undefined, quand: string): Texte | null {
+	if (!t || t.supprimeLe) return null;
+	if (t.modifieLe !== DEPART && t.original !== contenu(t)) return null;
+	return { ...t, supprimeLe: quand };
+}
+
+/** Migration unique (meta `cle`) : retire de la base locale les textes livrés `ids` que l'utilisateur n'a pas modifiés. */
+async function retirerUneFois(cle: string, ids: string[]): Promise<void> {
+	if (await db.meta.get(cle)) return;
+	const quand = new Date().toISOString();
+	for (const id of ids) {
+		const r = retraitDuLivre(await db.textes.get(id), quand);
+		if (r) await db.textes.put(r);
 	}
-	await db.meta.put({ cle: 'pages-composees-retirees', valeur: true });
+	await db.meta.put({ cle, valeur: true });
 }
 
 /** Une seule fois (meta « profil-rappels ») : les anniversaires du profil spirituel déjà saisis reçoivent le rappel la veille. */
@@ -132,10 +162,15 @@ async function rappelsDuProfil(): Promise<void> {
 const LITANIES_PAR_JOUR: string[][] = [
 	['fervent:litanies-sainte-trinite', 'paroissien:litanies-saint-nom', 'paroissien:litanies-des-saints'], // dimanche : sainte Trinité
 	['fsspx:litanies-delivrance-ames-purgatoire', 'salve-regina:litanies-fideles-defunts'], // lundi : âmes du purgatoire
-	['fervent:litanies-ange-gardien', 'jardin:litanies-de-la-sainte-face'], // mardi : saints Anges
+	['fervent:litanies-ange-gardien', 'jardin:litanies-de-la-sainte-face', 'janvier:litanies-sainte-face-ecriture'], // mardi : saints Anges (et la sainte Face, décision du 22 nov.)
 	['beringer:litanies-saint-joseph'], // mercredi : saint Joseph
 	['fervent:litanies-saint-sacrement', 'paroissien:litanies-saint-nom'], // jeudi : Saint-Sacrement
-	['beringer:litanies-sacre-coeur', 'jardin:litanies-de-notre-dame-des-sept-douleurs'], // vendredi : Passion, Sacré-Cœur
+	[
+		'beringer:litanies-sacre-coeur',
+		'jardin:litanies-de-notre-dame-des-sept-douleurs',
+		'lefebvre1870:litanies-de-la-passion',
+		'lefebvre1870:litanies-notre-dame-des-sept-douleurs'
+	], // vendredi : Passion, Sacré-Cœur (et les litanies de Lefebvre, décision du 26 nov.)
 	['paroissien:litanies-sainte-vierge', 'jardin:litanies-de-notre-dame-des-sept-douleurs'] // samedi : sainte Vierge
 ];
 
@@ -149,9 +184,24 @@ async function rouesDesLitanies(): Promise<void> {
 	for (let k = 0; k < 7; k++) {
 		const ids = LITANIES_PAR_JOUR[k];
 		const id = `roue:litanies-${k}`;
-		if (ids.length < 2 || (await db.pratiques.get(id))) continue;
+		if (ids.length < 2) continue;
 		const textes = await Promise.all(ids.map((t) => db.textes.get(t)));
 		if (!textes.every(Boolean)) continue;
+		const existante = await db.pratiques.get(id);
+		if (existante) {
+			// roue livrée que l'utilisateur n'a pas touchée : elle reçoit la nouvelle liste ; une roue modifiée reste la sienne
+			const memes = existante.textes?.length === ids.length && existante.textes.every((t, i) => t === ids[i]);
+			if (memes || existante.supprimeLe || existante.original !== contenu(existante)) continue;
+			const maj = {
+				...existante,
+				textes: ids,
+				elements: ids.map((t, i) => ({ fr: textes[i]?.titre ?? t, texte: t })),
+				modifieLe: new Date().toISOString()
+			} as Pratique;
+			maj.original = contenu(maj);
+			await db.pratiques.put(maj);
+			continue;
+		}
 		const r = {
 			id,
 			origine: 'officielle',

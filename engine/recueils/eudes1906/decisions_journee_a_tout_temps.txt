@@ -1,0 +1,38 @@
+# Œuvres complètes du vénérable Jean Eudes, t. II (Vannes, Lafolye, 1906), Exercice de piété, II à V (journée, soir,
+# confession et communion, exercice utile en tout temps), p. 300-321 (PDF bibliotheque-catholique.com, vues 308-329).
+# Lecture A : couche texte du PDF ; lecture B : Tesseract 5 (fra, psm 6, 300 dpi). Chaque page relue sur l'image ;
+# transcription contrôlée mot à mot contre A et B (seuls restent les écarts ci-dessous, où A et B se trompent toutes
+# deux, et les lettrines O / Q / L / I / E / V / A / P perdues par l'une ou l'autre).
+# forme A | forme B | retenue | raison
+p. 300-321 | (O initial absent) | O | O | lettrine ou O isolé perdu par A ; image
+p. 300 | Veux, Domine Jesu | Veni, Domine Jesu | Veni, Domine Jesu | image (italique)
+p. 300 | prier. Notre-Seigneur | prier. Notre-Seigneur | prier Notre-Seigneur | image : tache sous la ligne, pas de point
+p. 302 | règnez | règnez | règnez | image : accent grave imprimé, gardé
+p. 303 | Confîteor | Confiteor | Confiteor | image
+p. 304 | répandu- le | répandu le | répandu le | image : trait parasite, pas de trait d'union
+p. 304 | dighus | dighus | dignus | image : n abîmé (Domine non sum dignus)
+p. 305 | m avez | m'avez | m'avez | image : apostrophe à peine marquée
+p. 305 | qu'il vous déplaisent | id. | id. | gardé tel qu'imprimé (sic)
+p. 305 | prières suivantes 1 | — | prières suivantes | appel de note des éditeurs non repris
+p. 305 | (note des éditeurs de 1906 sur le § VIII) | — | non reprise | commentaire moderne
+p. 306 | VAve Marin / Proie / Virago | l'Ave Maria / Prole / Virgo | l'Ave Maria / Prole / Virgo | image
+p. 307 | « O Marie … à votre Fils. | id. | id. | guillemet fermant absent, gardé tel qu'imprimé
+p. 309 | repenlance | repentlance | repentance | image
+p. 309 | c^r | cur | car | image
+p. 311 | vout, qu'elle | vous zu'elle | vous qu'elle | image : s abîmé, pas de virgule
+p. 312 | unissez-mon cœur | id. | unissez-mon cœur | trait d'union imprimé, gardé (sic)
+p. 312 | rein | recu | reçu | image
+p. 313 | bénédiction (sans ponctuation) | id. | id. | gardé tel qu'imprimé
+p. 313 | Jélus, û | Jébus, Ô | Jésus, ô | image
+p. 313 | âme , / amours , | — | âme, / amours, | espaces avant la virgule non reprises
+p. 316 | mcnmèine | mai-même | moi-même | image
+p. 316 | joblation | {oblation | oblation | image : trait parasite
+p. 316 | amour. qui est mien | id. | amour qui est mien | image : point parasite en bas de ligne
+p. 317 | ravir a moi-même | id. | ravir a moi-même | image : a sans accent, gardé (sic)
+p. 320 | remis | rends | rends | image
+p. 320 | être tout .et | cuetout,et | être tout et | image : point parasite
+p. 321 | naissai.ee | naissarce | naissance | image
+p. 321 | mon agonie ma mort | id. | mon agonie, ma mort | image : virgule basse en fin de ligne
+p. 321 | Veni. Domine Jesu | Peni. Doinine | Veni, Domine Jesu | image : virgule à queue effacée (cf. « Veni, Domine Jesu » deux lignes plus bas)
+p. 321 | virtulis tuée ; ni sanctUalc | virus tu : an sanctilale | virtutis tuæ ; in sanctitate | image (italique, zoom)
+p. 321 | vertu^ | vertus | vertu, | image : virgule

@@ -5,7 +5,7 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendre } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
-	import { chargerRecueil, choisirAvecMois, NOM_COURT, RECUEIL_DU_MOIS, type Choix, type Recueil } from '#lib/meditations.ts';
+	import { chargerRecueil, choisirAvecMois, NOM_COURT, recueilDuMois as livreDuMois, type Choix, type Recueil } from '#lib/meditations.ts';
 	import {
 		avecSurcharges,
 		choixPerso,
@@ -45,7 +45,7 @@
 		const mois = Number(d.slice(5, 7));
 		const p = recueilDuMoisPerso(perso, mois);
 		if (p) return Promise.resolve(versRecueil(p, meds));
-		const id = RECUEIL_DU_MOIS[mois];
+		const id = livreDuMois(d);
 		return id ? livre(id, meds, masques) : Promise.resolve(null);
 	};
 	$effect(() => {

@@ -63,7 +63,15 @@ describe('« Lectures du jour » : un seul calcul', () => {
 		expect(etatDesLectures(jr, { 'lecture:Mt 5': 1 }, corps).lectures.find((x) => x.lecture.id === 'lec:ecriture')?.lu).toBe(true);
 		expect(etatDesLectures(jr, { 'lec:ecriture': 1 }, corps).lectures.find((x) => x.lecture.id === 'lec:ecriture')?.lu).toBe(true);
 	});
-	it('N = les lectures comptées (office, Évangile, méditation)', () => {
-		expect(etatDesLectures(jr, {}, corps).total).toBe(3);
+	it('N = les lectures comptées (office, Évangile, Somme, méditation ; en Avent, la méditation de saint Alphonse)', () => {
+		expect(etatDesLectures(jr, {}, corps).lectures.map((x) => x.lecture.id)).toEqual([
+			'lec:office',
+			'lec:ecriture',
+			'lec:doctrine',
+			'lec:meditation',
+			'prog:meditations-avent'
+		]);
+		const fevrier = journee(PROGRAMME, { jour: CALENDRIER.find((j) => j.date === '2027-02-10')!, pratiques: PLAN, corps });
+		expect(etatDesLectures(fevrier, {}, corps).total).toBe(4);
 	});
 });

@@ -1,0 +1,27 @@
+1. Notre aimable Rédempteur voyant approcher l'heure de sa mort se rendit au Jardin de Gethsémani, où il commença, par sa propre volonté, sa très-amère passion, permettant à la crainte, au dégoût et à la tristesse de venir le tourmenter¹. Il commença donc à éprouver une grande crainte et un grand dégoût de la mort et des peines qui devaient l'accompagner. En ce moment, les fouets, les épines, les clous et la croix se présentèrent on ne peut plus vivement à son esprit pour le remplir d'affection ; non pas séparément, mais tous ensemble, et avec eux tout spécialement cette mort cruelle qu'il devait souffrir privé de toute consolation et de tout secours, tant de la part de Dieu que de la part des hommes. En sorte qu'abattu à la vue de l'horrible spectacle de tant de tourments et d'ignominies, il pria son Père Éternel de l'en délivrer : Mon père, s'écria-t-il, s'il est possible, que ce calice passe loin de moi². Eh quoi ! n'est-ce pas ce même Jésus qui avait tant désiré de souffrir et de mourir pour les hommes, et qui avait dit : Je dois étre baptisé d'un baptême, et combien il me tarde de le voir s'accomplir³. Et comment donc craint-il maintenant les tourments et la mort ? Ah ! certes, il veut bien encore mourir pour nous ! mais, de peur que nous ne pensassions que par la vertu de la Divinité il était mort sans souffrir, il adresse cette prière à son Père, afin de nous apprendre que non-seulement il meurt pour notre amour, mais qu'il meurt dans des tourments cruels, dont la seule pensée le jette dans l'épouvante.
+
+2. A ce tourment de Notre-Seigneur vint se joindre celui d'une tristesse si grande, qu'il déclare lui-même qu'elle suffisait pour le faire mourir : Mon âme, dit-il, est, triste jusqu'à la mort⁴. Mais, Seigneur, n'êtes-vous pas le maître, si vous le voulez, de vous soustraire à la mort que les hommes vous préparent ? pourquoi donc êtes-vous triste ? Ah ! ce furent plutôt mes péchés que les tourments de la passion qui affligèrent tant le cœur de notre aimable Sauveur. C'est pour ôter les péchés du monde qu'il est venu sur la terre ; mais, voyant que, malgré sa douloureuse passion, les hommes n'en continueraient pas moins à commettre un si grand nombre de crimes, cette prévision fut pour lui un si grand tourment qu'avant de mourir il en fut réduit à une agonie mortelle, qui lui fit suer le sang en si grande abondance que la terre en fut tout arrosée ; et il lui vint une sueur comme de gouttes de sang qui découla jusqu'à terre. Oui, la cause de ce tourment de Jésus fut la vue de tous les péchés que les⁵ hommes devaient commettre après sa mort, de toutes les haines, les impuretés, de tous les vols, les blasphèmes et les sacriléges qui se présentèrent alors à lui revêtus de leur malice, et qui vinrent lui déchirer le cœur comme autant de bêtes féroces. Est-ce donc ainsi, o hommes, dit-il en ce moment, que vous reconnaissez mon amour ? Ah ! si je vous voyais bien reconnaissants, combien volontiers j'irais à la mort ! Mais voir, après tant de souffrances, tant de péchés, après 'tant d'amour, tant d'ingratitude, voilà ce qui me cause une sueur de sang.
+
+## Affections et prières.
+
+Ainsi, mon bien-aimé Jésus, ce sont mes péchés qui vous causèrent alors tant d'afflictions ? Si j'avais moins péché, vous auriez moins souffert ; plus j'ai pris de plaisir en vous offensant, plus vos douleurs s'accrurent en ce moment. Et maintenant, comment puis-je ne pas mourir de douleur en pensant que j'ai payé votre amour en vous causant un surcroît de peine et de tristesse ! J'ai donc affligé ce cœur qui m'a tant aimé ? Je me suis montré plein de reconnaissance envers les créatures, il n'y a qu'envers vous que j'ai usé d'ingratitude. Mon Jésus, pardonnez-moi, je m'en repens de tout mon cœur.
+
+3. Jésus se voyant chargé de nos péchés se prosterna la face contre terre⁶. Comme s'il avait eu honte de lever les yeux au ciel, étant tombé en agonie, il redoublait ses prières⁷. C'est alors, Seigneur, que vous priâtes pour moi votre Père Éternel, afin d'en obtenir mon pardon, et que vous vous offrîtes à mourir en satisfaction de mes offenses.
+
+## Affections et prières.
+
+O mon âme, comment peux-tu résister à tant d'amour ? comment, avec cette croyance, peux-lu aimer autre chose que Jésus ? Allons, jette-toi aux pieds de ton Seigneur agonisant et dis-lui : Mon bien-aimé Rédempteur, comment avez-vous pu aimer celui qui vous a tant offensé ? comment, prévoyant mon ingratitude, avez-vous pu souffrir la mort pour moi ? Ah ! faites-moi participer à la douleur que vous ressentîtes au jardin. Je déteste maintenant tous mes péchés, et j'unis l'horreur que j'en ai à celle que vous en aviez alors. O amour de mon Jésus, vous êtes mon amour. Seigneur, je vous aime ; et par amour pour vous je m'offre à supporter tous les genres de souffrances et de mort. Ah ! par les mérites de l'agonie que vous endurâtes au jardin, donnez-moi la sainte persévérance. Marie, mon espérance, priez Jésus pour moi.
+
+¹ Cœpit pavere, tædere, contristari et mœstus esse. *Marc.* XIV, 33.
+
+² Pater mi, si possibile est, transeat a me calix iste. *Matth.* XXVI, 39.
+
+³ Baptismo habeo baptisari, et quomodo coarctor usquedum perficiatur. *Luc.* XII, 50.
+
+⁴ Tristis est anima mea usque ad mortem. *Matth.* XXVI, 38.
+
+⁵ Et factus est sudor ejus sicut guttæ sanguinis decurrentis in terram. Luc. xxu, 44.
+
+⁶ Procidit in faciem suam, *Matth.* XXXII, 39.
+
+⁷ Et factus in agonia prolixius orabat. *Luc.* XXII, 43.

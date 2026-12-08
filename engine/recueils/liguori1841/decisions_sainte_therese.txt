@@ -1,0 +1,62 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841) : « Neuvaine pour se préparer à la
+# fête de sainte Thérèse » et « Méditation pour le jour de la fête » (p. 561-639, vues 578-656). Même méthode que
+# decisions_enfant_jesus.txt. Refrain en vers de la petite couronne remis en vers (script couronne_post.py du relecteur).
+# Coquille de l'édition gardée : « se re-rer dans un monastère » (p. 600-601).
+# forme A | forme B | retenue | raison
+therese-0-petite-couronne.md | ànous | — | à nous | image
+p. 573 | Thérèsc | Thérèse | Thérèse | deux lectures Tesseract (fra, lat+fra) contre la couche Google
+therese-1.md | afflic · tions | — | afflictions | image
+therese-1.md | devenaitbrillant | — | devenait brillant | image
+therese-1.md | couleurde | — | couleur de | image
+therese-1.md | peutêtre | — | peut-être | image
+p. 579 | v111 | vint | vint | mot inconnu de la couche Google, lu par Tesseract
+p. 579 | ne point se lasser de le faire, | — | ne point se lasser de le faire[appel de note], | image : appel de note perdu par la couche Google
+p. 579 | toujours prièr et | — | toujours prier et | image : appel de note perdu par la couche Google
+therese-3.md | qu'ile mérita | — | qu'elle mérita | image
+therese-3.md | une àme | — | une âme | image
+therese-3.md | Etvous | — | Et vous | image
+therese-3.md | etqui | — | et qui | image
+p. 582 | toute à lui  | — | toute à lui[appel de note]  | image : appel de note perdu par la couche Google
+therese-4.md | attentifà | — | attentif à | image
+therese-4.md | amour, oni, mon | — | amour, oui, mon | image
+p. 590 | altérés de lajustice. | — | altérés de la justice[appel de note]. | image : appel de note perdu par la couche Google
+p. 602 | 1º | 1 | 1 | mot inconnu de la couche Google, lu par Tesseract
+p. 603 | 2º | 2 | 2 | mot inconnu de la couche Google, lu par Tesseract
+p. 603 | 3º | 3 | 3 | mot inconnu de la couche Google, lu par Tesseract
+p. 604 | yous | vous | vous | mot inconnu de la couche Google, lu par Tesseract
+p. 604 | châtimen | châtiment | châtiment | mot inconnu de la couche Google, lu par Tesseract
+therese-5.md | crai gnait | — | craignait | image
+therese-5.md | ré- · putation | — | réputation | image
+p. 601 | se lever
+
+3.4
+
+ | — | se lever  | image : appel de note perdu par la couche Google
+p. 602 | elle-même. 1 Eviter | — | elle-même. 1º Eviter | image : appel de note perdu par la couche Google
+p. 603 | par charité. 2 Ne pas | — | par charité. 2º Ne pas | image : appel de note perdu par la couche Google
+p. 603 | dans le cœur. 3 Se réjouir | — | dans le cœur. 3º Se réjouir | image : appel de note perdu par la couche Google
+therese-6.md | toujoursà | — | toujours à | image
+p. 610 | sur la terre 1 à servir | — | sur la terre à servir | image : appel de note perdu par la couche Google
+p. 616 | contr | contraint | contraint | mot inconnu de la couche Google, lu par Tesseract
+therese-7.md | avee des fleurs | — | avec des fleurs | image
+therese-7.md | serviteur eraint | — | serviteur craint | image
+therese-7.md | de lå faire | — | de la faire | image
+therese-7.md | pensée aint amoureuse | — | pensée amoureuse | image
+therese-7.md | biûlantes | — | brûlantes | image
+therese-7.md | toujour et | — | toujours et | image
+p. 613 | languis d'amour. | — | languis d'amour[appel de note]. | image : appel de note perdu par la couche Google
+p. 619 | notre cœur des • richesses | — | notre cœur des richesses | image : appel de note perdu par la couche Google
+p. 619 | tuo.
+
+Matth. xxx, 37. | — | tuo. Matth. xxx, 37. | image : appel de note perdu par la couche Google
+p. 619 | 
+
+votre cœur.« Faisons | — | 
+
+votre cœur[appel de note]. « Faisons | image : appel de note perdu par la couche Google
+p. 619 | un cœur pur. | — | un cœur pur[appel de note]. | image : appel de note perdu par la couche Google
+therese-8.md | aimę peu | — | aime peu | image
+therese-8.md | impossiblede | — | impossible de | image
+therese-9.md | l'aprèsmidi | — | l'après-midi | image
+therese-9.md | dèslors | — | dès lors | image
+therese-10-fete.md | « Omon Sauveur | — | « O mon Sauveur | image

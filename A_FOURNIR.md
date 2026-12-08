@@ -1,7 +1,7 @@
 # Textes à fournir, à confirmer ou à recopier
 
 Règle : aucun texte de mémoire. Pour chaque point : la décision prise et ce qui reste à faire.
-Les points réglés sont gardés pour l'historique. Dernière mise à jour : 20 novembre 2026.
+Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 novembre 2026.
 
 **Fait le 13 novembre** : Salve Regina (matin) et Sub tuum (soir) avec leurs versets, Beringer 1925, t. I, n° 429, p. 224-225 (et non 294-295 : l'OCR avait mal lu le numéro de page).
 
@@ -18,6 +18,138 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 20 
 | 7 | Propre de France | **Abandonné.** On reste sur le calendrier romain universel. L'utilisateur ajoutera lui-même ses fêtes dans l'app. | — |
 
 ## Restent ouverts
+- **Promesses à récitation quotidienne (4 déc.)** — audit `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md`. À
+  trouver dans une édition ancienne, mot pour mot, avant de compter la promesse ou d'étendre la pratique à chaque jour :
+  les « sept grâces » promises à qui médite chaque jour les douleurs de Marie (notice de `jardin:les-sept-douleurs-de-marie`,
+  attribuée à sainte Brigitte, non retrouvée dans les *Révélations* : audit du corpus R2) ; la promesse du chapelet de
+  saint Michel (point plus bas). Conditions du privilège sabbatin (Office de la sainte Vierge chaque jour, ou ce qui
+  le remplace) : la note de Chaignon (16 juillet) est coupée par l'OCR après « garder la chasteté propre de son état »,
+  à relire sur le scan si l'utilisateur veut la pratique.
+- **Recueils de prières tirées des saints (3 déc.)** — audit `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md`.
+  **Scan intégral à fournir** : P. Saint-Omer, *Les plus belles prières de saint Alphonse de Liguori*, Tournai,
+  Casterman, 1878 ou réimpression (imprimatur vu sur les extraits Saint-Rémi ; seule la traduction anglaise de 1888 est
+  sur archive.org, `stalphonsuspraye00ligu`). **Cherché sans scan trouvé** (archive.org, bibliotheque-catholique.com,
+  recherche web ; Google Books et HathiTrust ont refusé l'outil, Gallica non essayé) : Granger, *Archives de la dévotion
+  au Sacré-Cœur et au Saint-Cœur de Marie* (Ligugé, 1892-1893) ; Kaulen, *Die ewige Anbetung* (1897) ; Leitner,
+  *Himmlisches Vergißmeinnicht* (Manz, 1870 ; un exemplaire anonyme de 1858 existe, `11113261bsb`) ; S. Anselme,
+  *Méditations et prières*, trad. Castel (Pax, 1923) ; Catherine de Sienne, *Oraisons* en traduction de 1919 ;
+  Horstius, *Le Paradis de l'âme chrétienne* (Paris, Nyon, 1802) ; Louis de Blois, *Œuvres spirituelles* (Wisques,
+  Oudin, 1911-1913) ; Suso, *Œuvres mystiques* (trad. Cartier) ; Tauler, *Exercices sur la vie et la Passion* ;
+  Canisius, *Manuale catholicorum*. Le français des *Piae preces* de S. Thomas sur Documenta Catholica Omnia
+  (docteurangelique.free.fr) n'a ni traducteur ni édition : non retenu ; la traduction Sertillanges (1921,
+  `priresdesaintt00thom`) le remplace.
+- **Prières obligatoires sans titre (26 nov.)** — audit `docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md`. Restent sans
+  indulgence, prescription ni promesse, faute de remplaçant ancien trouvé : les parties propres du Paroissien (matin :
+  adoration, remerciement, résolution, demande ; soir : adoration, actions de grâces, lumières, contrition, ferme propos,
+  recommandation, prière pour les vivants et les défunts), l'invocation au saint patron, les cinq « devoirs » du livret
+  (Église, famille, patrie, pauvres, soi-même), la conclusion « Dieu seul » de Montfort au chapelet. **Cherché** :
+  *Enchiridion* 1952 (recherche dans la couche texte, numéros retenus vus sur l'image), *Thésaurisons pour le ciel*
+  (1941, « Aide-mémoire : la journée indulgenciée », p. 187-188), Beringer 1925 t. I. **Recherche du 27 nov.** (audit, § 10) : remplaçants
+  indulgenciés trouvés pour 12 des 24 éléments (*Angele Dei* dans *Thésaurisons* n° 145, saint patron Beringer n° 533,
+  Trinité n° 202 et 208, Esprit-Saint Ench. n° 290 et n° 288, actions de grâces n° 200, vivants et défunts Ench. n° 13,
+  bénédiction de la nuit n° 262, saint Vincent de Paul n° 164, fidélité n° 211, Toute-puissance du Père n° 212) et un
+  titre pour la prière du jour pour les âmes (Ench. n° 594, *Thésaurisons* n° 444) : **à proposer**, rien de branché.
+  Restent sans titre ni remplaçant : matin n° 4, 6, 7, 10, 20, 21 ; chapelet n° 2 et 12 ; soir n° 6 (décidé), 7, 8.
+  **Premier *Pater* et premier *Gloria* du chapelet** : aucune
+  promesse ni indulgence attachée en propre trouvée (Beringer n° 901, Ench. n° 395, *Thésaurisons*, Montfort, Sambucy,
+  Denis 1864, *Livre de la grâce spéciale* 1921, manuels du Rosaire de 1841, 1902, 1903) ; l'audit propose la clause
+  « aux intentions du Souverain Pontife » (S. Pén. Ap., 20 sept. 1933). Pistes : *Secret admirable du très saint
+  Rosaire* (Montfort), manuels de la Confrérie du Rosaire (Dominicains de Lyon, XIXe s.), *Le très-saint rosaire*
+  (1873, archive.org `letressaintrosai00unse`), non ouverts.
+- **Neuvaines, suite (26 nov., `claude/neuvaines-2`)** : faites, S. François d'Assise (Québec 1867) et S. Joseph
+  (Confrérie de Montréal). Sainte Élisabeth (`cihm_29653`, PDF p. 58-71, écrite pour les Sœurs du
+  Tiers-Ordre) : **non retenue** par l'utilisateur (26 nov.), pas ajoutée. **Recherche du 27 nov.** (archive.org, titres français ; Gallica : SRU refusé à l'outil,
+  HTTP 403) : *sainte Anne* — `cihm_11597` (*Prières et exercices pour une neuvaine à sainte Anne*, 1879),
+  `cihm_49455` / `neuvaineenlhonne00mont` (1859), `cihm_46404` (1873), `cihm_38318` (*Le mois de juillet consacré à
+  sainte Anne*, suivi d'une neuvaine, 1878) ; *Fête-Dieu* — `cihm_77294` (*Neuvaine au Très Saint Sacrement*, 1900) ;
+  *Ange gardien* — `dvotionauxsaints00unse` / `cihm_34852` (*Dévotion aux saints-anges gardiens*, 1832 : neuvaine à
+  vérifier) ; *saint Raphaël* et *âmes du purgatoire* : rien d'ancien (seulement une édition de 2011, écartée). À
+  ouvrir : approbation à voir sur l'image avant toute transcription.
+  Triduums des trois fêtes de S. Joseph : **faits** (27 nov.,
+  `claude/neuvaines-3`). Neuvaine pour une grâce particulière (`cihm_61528`, p. 117-126) : **faite** (27 nov., hors
+  programme). **Restent à transcrire** : neuvaine de S. François-Xavier (Québec 1880, `cihm_62891`, approbation vue) : **complète** (27 nov.,
+  `claude/neuvaines-4` : prières p. 41-47, considérations de la veille et des neuf jours p. 30-98, litanies p. 48-59) ;
+  neuvaine du Saint-Esprit de S. Alphonse : **faite** (27 nov., version Tournois 1897, `ledivinsauveurm02ligu` ; le
+  t. XIV des *Œuvres* Vivès, `07430208.1657.emory.edu`, daté 1879 sur la page de titre, n'imprime aucune approbation).
+  **Candidats vérifiés sur l'image (27 nov.)** : sainte Anne (**faite**, 27 nov., 17-25 juillet), `cihm_38318` (*Le mois de juillet consacré à sainte Anne,
+  suivi d'une neuvaine*, Montréal, Rolland, 1878, **imprimatur de Montréal, 25 juin 1878**, neuvaine p. 183 s.) ;
+  Fête-Dieu (**faite**, 27 nov., neuf jours avant la Fête-Dieu), `cihm_77294` (*Neuvaine au Très Saint Sacrement*, Montréal, Bureau des œuvres eucharistiques, s. d.
+  [vers 1900], **imprimatur de Paul [Bruchési], archevêque de Montréal**, p. 16 ; neuf jours de prières, sans date fixe :
+  à placer avant la Fête-Dieu sur décision) ; Ange gardien, `cihm_34852` (*Dévotion aux Saints-Anges gardiens*,
+  Montréal, Fabre, 1832) : **aucune approbation** vue (titre, avis, ch. I) et **pas de neuvaine** (association pour la
+  bonne mort) : écarté. Restent introuvables : S. Raphaël, les âmes du purgatoire.
+- **Neuvaines et dévotions à jours comptés (26 nov.)** — inventaire complet : `docs/audits/NEUVAINES_2026-11-26.md`.
+  **À transcrire sur l'image** (scans repérés) : neuvaines de S. François d'Assise et de sainte Élisabeth (*Notice sur
+  le Tiers-Ordre…*, Québec, 1867, p. 37-60, archive.org `cihm_29653`, PDF p. 43-71 ; OCR médiocre) ; neuvaines, mois
+  et prières des premiers dimanches et des mercredis du *Manuel de la Confrérie de Saint-Joseph*, Montréal (`cihm_61528`,
+  p. 37-117). **Introuvables au corpus** (Beringer ne donne que la concession, prières au choix) :
+  neuvaine « de la grâce » de S. François Xavier (4-12 mars), neuf mardis et neuvaine à sainte Anne, neuvaines à
+  S. Raphaël et à l'Ange gardien, neuvaine avant la Fête-Dieu, neuvaine pour les âmes du purgatoire (chercher le
+  *Livre d'or des âmes du purgatoire*). Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
+  `sources.json`, `jardin.json`, recueils, audits des archiconfréries. **À trancher** : indulgence n° 250 de la neuvaine
+  du premier vendredi (double compte avec S. Alphonse du 26 mai au 3 juin 2027) ; date de la neuvaine de la sainte
+  Face ; date des Sept dimanches de S. Camille.
+- **Neuvaine à la très sainte Trinité, prières propres à chaque jour (26 nov.)** : l'indulgence (Ench. 1952, n° 48 ;
+  Beringer 1925, n° 639) vaut pour des prières quelconques ; la neuvaine du programme (`prog:neuvaine-trinite`, de la
+  vigile de la Pentecôte au dimanche de la Trinité) reprend donc chaque jour les mêmes prières de Beringer (n° 255 a,
+  256, 252), avec la consécration de dom Marmion le 9e jour. **Cherché sans trouver de neuvaine française imprimée jour
+  par jour** : Beringer 1925, 1905, 1893 (seulement la concession) ; *Recueil de prières et d'œuvres pies* (Raccolta
+  française) et *Trésor des âmes pieuses*, Québec, 1869 (`cihm_94226`) : la concession seule ; *Recueil de neuvaines*,
+  Lévis, 1886 (`cihm_29753`) ; *Thésaurisons pour le ciel*, n° 356 : la concession seule ; recherche plein texte
+  d'archive.org (« neuvaine à la très sainte Trinité », « neuvaine en l'honneur de la très sainte Trinité », « de
+  l'adorable Trinité », « neuf jours qui précèdent la fête de la très sainte Trinité ») ; index de
+  bibliotheque-catholique.com (aucun titre) ; Gallica (accès refusé à l'outil). Une seule neuvaine jour par jour
+  repérée, en italien : Riva, *Manuale di Filotea*, « Triduo o novena alla SS. Trinità » (archive.org
+  `giuseppe-riva-manuale-di-filotea`), non traduite (pas de traduction de travail hors manuels d'archiconfréries).
+  Pistes : *Manuel du Tiers-Ordre et de l'Archiconfrérie de la Très Sainte Trinité*, Tours, 1912 (cité par
+  l'*Encyklopedya kościelna*, non numérisé) ; une traduction française ancienne du *Manuel de Philothée* de Riva.
+- **Manuels d'archiconfréries en anglais (22 nov.)** : 21 pièces ajoutées, non branchées
+  (`docs/audits/ARCHICONFRERIES_EN_2026-11-22.md`). **À relire par l'utilisateur** : 9 traductions de travail
+  (`bonamors1896:reflexion-*`, `cordon1878:courtes-prieres`, `saintefamille1875:acte-de-consecration`), à remplacer
+  si un original français ancien est trouvé. **Cherché sans résultat** :
+  - Lenoir, *Manual of the Archconfraternity of Our Lady of Perpetual Help and St Alphonsus*, New York, 1885 : absent
+    d'archive.org (recherche avancée « perpetual help », « Lenoir ») et de la recherche web ; seule une édition
+    [19..] des Rédemptoristes de New York (`manualofconfrate00arch`) ;
+  - *Mother Love* (Archiconfrérie des Mères chrétiennes) : seule l'édition de 1975 est numérisée
+    (`motherloveprayer0000ofmc`, écartée, postérieure à 1962) ; l'édition anglaise de 1888 n'est pas en ligne ; piste :
+    W. Cramer, *The Christian Mother*, Benziger, 1880 (archive.org `TheChristianMother`, domaine public), et le
+    sommaire français de Beringer, t. II, n° 308 ;
+  - manuel français de l'Archiconfrérie de la Sainte-Famille (*Manuel de piété à l'usage des associés*, Bruges et
+    Lille, 12e éd., 1888, cité par Beringer ; Lejeune, *L'Archiconfrérie de la Sainte-Famille établie à Liège*, 1894) :
+    aucun scan libre trouvé (archive.org, recherche web ; un exemplaire sans objet numérique à Madrid) : il donnerait
+    l'acte de consécration en français ;
+  - *The Holy Hour* (archiconfrérie de l'Heure sainte) : pas de section anglaise propre trouvée ; notice française dans
+    Beringer, t. II, n° 230 ; le *Nouveau manuel de l'Archiconfrérie de l'Heure-Sainte* (date lue « 1944 » sur l'OCR de Beringer, sans doute 1914) qu'il cite n'est pas
+    cherché encore.
+  - Équivalents français non trouvés pour : dévotion aux cinq plaies et colloque de S. Pie V (Bona Mors 1896,
+    p. 12-22 ; cherchés dans Lefebvre 1870, le *Petit manuel de l'union de prières et de la bonne mort*, Montréal, 1873,
+    `cihm_04796`, et Beringer t. I-II) ; courtes prières du cordon (notice de Québec 1876, Beringer t. II n° 272).
+- **Indulgences à vérifier sur le scan de l'*Enchiridion* 1952** : n° 594 (prières pour chaque jour de la semaine
+  pour les âmes) et n° 643 (*Fac nos, Domine Iesu*) : numéros et teneur lus sur l'OCR seulement.
+- **Somme théologique (lot 10)** : Iª q. 1-11 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov.). **Suite** : Iª q. 12-13 ont leurs lectures votées (scan de 1880, pages n184-n272) et leur latin (Corpus Thomisticum, contrôlé), mais les lignes restent à relire sur l'image (`engine/somme/planche74.py` ou une planche du scan de 1880, puis `corrections_fr.txt`) et les intitulés latins à relire (`titres_la.json`) ; au-delà de la q. 13 : tomes suivants de Lachat (archive.org, même édition Vivès) à repérer. Mots abîmés à la même
+  place sur les deux exemplaires (1874, 1880 : même planche), complétés par le contexte immédiat et à revoir sur un
+  troisième exemplaire : q. 10 « seulement » (p. 162), « toujours » (p. 168), « si l'on » (p. 169) ; q. 11 « par
+  son » (p. 173). Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
+  isolés de l'alignement et les intitulés).
+- **Bréviaire romain et Officium parvum en français (édition bilingue ancienne)** : recherche du 22 nov.,
+  `docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md`. *Petit office* : retenu **Montréal 1905** (archive.org `cihm_98272`,
+  permis d'imprimer de Mgr Racicot) ; **toutes les heures transcrites** (`data/office/parvum-fr.json`, 201 paragraphes
+  alignés sur 224, non branché) ; **restent 12 paragraphes illisibles sur le scan** (marge droite coupée par la prise de
+  vue ou impression effacée, mots entiers manquants) : ouverture et psaume 92 de Laudes (p. 108, image n112), psaumes 125
+  et 126 de None (pp. 170-172, n174 et n176), oraisons « De la Purification à l'Avent » de Prime (p. 146, n150) et de
+  Sexte (p. 168, n172) ; il faut un autre exemplaire (Canadiana, BAnQ, imprimé). Reste aussi à décider comment
+  représenter un paragraphe latin que l'édition traduit différemment selon l'heure (para. 12 et autres « aligné en
+  partie »). Écartés : Tournai 1875 (latin seul), recueils
+  canadiens de 1873-1915 (latin seul pour l'office). Piste : Dom G. Froment, *Le Petit office de la Sainte Vierge expliqué
+  et commenté*, édition latine-française, Ligugé, 1893 (*imprimatur* de Poitiers), vu seulement sur Scribd (non admis) :
+  scan libre à trouver (Gallica inaccessible depuis l'environnement, quota Google Livres épuisé). *Bréviaire* : décision
+  de l'utilisateur du 22 nov. : **Fillion 1917 pour les psaumes, Hugueny (Labergerie, 1934/1947) pour tout le reste**.
+  Psautier de Fillion **complet** (`data/office/breviaire-fr/psautier-fillion.json`, non branché, 27 nov.) :
+  150 psaumes et 17 cantiques ; Fillion n'imprime pas le symbole *Quicumque* (Prime du dimanche) : à prendre chez
+  Hugueny avec le reste de l'office. Hugueny :
+  rien de transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du dimanche in albis au
+  samedi avant le IVe dimanche après Pâques) manque sur archive.org** : à chercher sur liberius.net (Bibliothèque Saint
+  Libère). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - ~~Mois du Précieux Sang (juillet)~~ : **fait** (14 nov.), Boylesve 1882, autre scan lisible (archive.org `cihm_41458`).
 - **Litanies des défunts (lundi)** : **fait** (14 nov.) avec les textes donnés par l'utilisateur : FSSPX Canada (litanies pour la délivrance des âmes du purgatoire) et salve-regina.com (litanies pour les fidèles défunts) ; en plus, litanies de la bonne mort (Le Petit Sacristain).
 - **Formule de renouvellement de la consécration au cordon de saint Joseph** (demandée le 13 nov., chaque mercredi) : **introuvable** dans Beringer 1925, l'*Enchiridion* 1952, la *Raccolta* 1949 et le *Livre d'or*. Seule existe la bénédiction du cordon, en latin, réservée au prêtre (Beringer, t. II, n° 475). En attendant, le mercredi porte la prière n° 480 « A saint Joseph pour obtenir la vertu de pureté » (Pie IX, 1877), qui répond à la fin du cordon. Piste : un manuel ancien de l'archiconfrérie de Saint-Joseph (Rome, Saint-Roch) ou de Vérone. **14 nov. : à la demande de l'utilisateur, une formule a été composée pour l'app** (`hortus:renouvellement-cordon-saint-joseph`, marquée comme telle) ; à remplacer si une formule ancienne est trouvée.
@@ -99,6 +231,77 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 20 
   Eastview ou Saint-Laurent-sur-Sèvre, 1899-1947) ; litanies et neuvaine du Secrétariat de Marie Médiatrice (Louvain,
   *de consensu Ordinarii*, Malines, 7 janvier 1942) ; oraison propre de la messe du bienheureux (propre des diocèses de
   Luçon ou de Rennes, après 1888).
+- **Manuels d'archiconfréries, lot A (25-26 nov.)** : 77 pièces ajoutées (Lefebvre 1870, Picard 1873, Précieux-Sang
+  1890, Notre-Dame du Chemin 1920, Perpétuel-Secours 1878), non branchées
+  (`docs/audits/ARCHICONFRERIES_LOT_A_2026-11-25.md`). Aucune traduction de travail. Reste :
+  - *Nouveau manuel du Très-Précieux Sang* (Saint-Hyacinthe, 1890, `cihm_92923`) : **faits le 27 nov.** les litanies de
+    Jésus agonisant (p. 371-372, de part et d'autre des mires) et l'amende honorable des adorateurs (p. 233-237) : la
+    microfiche, là, est lisible. Autre exemplaire cherché le 27 nov. : archive.org (titres « précieux sang », « livre des
+    élus », « Jésus agonisant » : seul `cihm_92923`) ; Canadiana `oocihm.92923` (IIIF, 706 images) : **même microfiche**,
+    mêmes défauts (« che[rs] », p. 236) ; Google Livres : API refusée (quota) ; BAnQ numérique : rien trouvé sans
+    recherche par l'outil. Restent : messes pour chaque jour de la semaine, chemins de croix, office du Précieux-Sang
+    (les dévotions à jours comptés relèvent de l'agent des neuvaines).
+  - Lefebvre 1870 : *Prières pendant la messe*, *Messe des morts*, *Adoro te* traduit (colonnes latin-français mêlées
+    par l'OCR), cantiques : laissés, à reprendre si l'utilisateur les veut.
+  - ~~Indulgences imprimées à vérifier dans l'Enchiridion de 1952~~ : **faites le 27 nov.** (vues sur l'image) : amende
+    honorable de Notre-Dame du Chemin, offrande de Léon XII, chapelet de la Divine Miséricorde, chapelet du Précieux-Sang
+    (et le petit chapelet de Boylesve) : **absents de 1952**, non comptés (`indulgences.json` › `sans_compte`) ; voir
+    l'audit du lot A, § 8.
+- **Manuels d'archiconfréries, lot B (25-26 nov.)** : 25 pièces ajoutées, non branchées
+  (`docs/audits/ARCHICONFRERIES_LOT_B_2026-11-25.md`). **À relire par l'utilisateur** : 2 traductions de travail
+  (`bonamors1896:colloque-saint-pie-v`, `purgatorian1868:invocation-trinite-ames-purgatoire`). Reste :
+  - *Notre-Dame des Sept Douleurs*, Allibert, Lyon, 1838 : cherché de nouveau le 26 nov. sur archive.org (titres
+    « sept douleurs », « sept-douleurs », auteur Allibert), HathiTrust (catalogue), Gallica et la recherche web : seules
+    les notices Google Livres `YAkym_DUqF0C` (Lyon) et `F47ut9G1E94C` (Louvain), téléchargement bloqué. **PDF à fournir.**
+  - Litanies, prière et neuvaine de saint François (Cordon 1878) : la *Notice sur le Tiers-Ordre*, Québec, 1867
+    (`cihm_29653`), les contient en français, mais le scan de microfiche n'en donne que la marge (p. 51 environ) :
+    autre exemplaire à trouver.
+  - Manuel de la Confrérie de Saint-Joseph, Montréal, s. d. (`cihm_61528`), mois de saint Joseph, prière du 17e jour
+    (p. 100) : quatre fins de ligne cachées par une tache blanche du microfilm, marquées […] dans
+    `confreriejoseph:mois-saint-joseph` (2 déc.) ; autre exemplaire à trouver.
+  - Manuel de la Confrérie de Saint-Joseph, Montréal, s. d. (`cihm_61528`), « Prière pour connaître sa vocation »
+    (p. 28) : fins de ligne cachées par la page voisine ; autre exemplaire à trouver.
+  - Formule de **renouvellement du cordon de saint Joseph** : absente aussi de *Vertu miraculeuse du cordon de
+    St. Joseph* (1871) et du manuel de Montréal ; `hortus:renouvellement-cordon-saint-joseph` reste composée.
+- **Manuels d'archiconfréries en français** (22 nov., audit `docs/audits/ARCHICONFRERIES_FR_2026-11-22.md`) : 26 pièces
+  transcrites (Janvier 1895, Desgenettes 1852, Garde d'honneur 1886), non branchées. Reste :
+  - *Agonie de N.-S.* (archiconfrérie de Paris, 95 rue de Sèvres) : **aucun manuel trouvé** (archive.org, Canadiana,
+    recherche web ; seule la notice de F. Hernandez, *Siècles*, 12, 2000, en donne la bibliographie, surtout XVIIe-XVIIIe s.).
+  - *Archiconfrérie de Saint-Joseph* (Angers, PP. Jésuites) : **non trouvée** ; seuls des manuels canadiens (Montréal,
+    `cihm_61528`, s. d. ; cordon, `cihm_28660`, 1871).
+  - *Notre-Dame des Sept Douleurs* : Allibert, *Manuel de la Confrérie…*, Lyon, 1838 (Google Livres `YAkym_DUqF0C`) :
+    téléchargement bloqué par un captcha, PDF à fournir.
+  - *Garde d'honneur* : l'« Acte de suprême confiance » du livret n'est pas dans la table du manuel de 1886 : toujours sans
+    édition ancienne. Les éditions Google de 1881 (`yjyjtig3i_IC`) et `xEZv7YdJMYoC` n'ont pas pu être téléchargées.
+  - Desgenettes 1852, « Prière journalière à la sainte Vierge » (p. 444) : le mot après « Vierge » est taché sur le
+    scan (« Vierge … Marie, ma souveraine ») : non transcrite ; autre exemplaire à trouver.
+  - Manuels identifiés à dépouiller au prochain lot : Bonne Mort (Lefebvre 1870, `lasciencedebienm00lefeuoft`),
+    Perpétuel Secours (Montréal 1878, `cihm_52280`), Précieux Sang (Saint-Hyacinthe 1890, `cihm_92923`), Saint Nom de
+    Jésus (1899, `cihm_26544`), Saint-Sacrement (Québec 1920, `cihm_78894`).
+  - Janvier : les invocations à Jésus outragé (p. 151-156) sont le texte de `jardin:litanies-de-la-sainte-face`, dont le
+    livret ne donne pas d'édition : à relire mot à mot sur Janvier pour lui en donner une.
+
+- **Neuvaines de Hammer 1909 en français (28 nov.)** : *Mary, Help of Christians, and the Fourteen Holy Helpers*
+  (New York, Benziger, 1909, imprimatur Farley) donne des neuvaines absentes de l'app : Annonciation, Sept Douleurs,
+  chacun des quatorze saints auxiliaires et les quatorze ensemble. L'utilisateur les veut **en français seulement** :
+  chercher une édition française ancienne approuvée des mêmes neuvaines, sinon une traduction de travail marquée
+  (voir `docs/CONSIGNES_SESSION_SUIVANTE.md`, § 3, point 1 bis).
+  **2 déc.** : saints Auxiliaires (chacun et les quatorze ensemble) **faits en traduction de travail** : aucune édition
+  française ancienne trouvée (archive.org, titres « neuvaine », « saints auxiliaires », « auxiliateurs » ; recherche
+  web) ; **à relire par l'utilisateur** (audit `NEUVAINES_2026-11-26.md`, § 15). Une édition française ancienne
+  approuvée, si on la trouve, remplacera ces traductions. Même chose pour la neuvaine des sept Douleurs (2 déc.,
+  traduction de travail, audit § 18) : Allibert 1838 la remplacerait s'il était fourni.
+- **Octaves de prières après une fête (2 déc.)** : faite, l'octave de l'Immaculée Conception (Québec 1855). Cherché sans
+  résultat daté (archive.org, titres « octave », « neuvaine », manuels déjà téléchargés) : octave des Morts (2-9 nov.),
+  de l'Assomption, du Saint-Sacrement (Beringer n° 652 ne donne qu'une concession, prières au choix). Pistes : *Livre
+  d'or des âmes du purgatoire* ; un manuel de l'Adoration perpétuelle pour l'octave du Saint-Sacrement ; Duquesne,
+  *Les grandeurs de Marie, méditations pour chaque octave des fêtes de la sainte Vierge*, Paris, 1833
+  (`lesgrandeursdem02duqugoog`, t. II ; t. I `lesgrandeursdem00duqugoog`) : **aucune approbation imprimée** dans les
+  trois exemplaires (3 déc.), non transcrit, à soumettre à l'utilisateur ; *Recueil d'exercices pieux en faveur des âmes
+  du purgatoire*, Palatin, Montréal, 1877 (`cihm_04756`, imprimatur Fabre) : trente lectures du mois des morts,
+  **fait** (3 déc. : trente jours), en alternance avec Berlioux (années paires Berlioux, impaires Palatin).
+- **Sept vendredis du Carême et six vendredis avant le Sacré-Cœur** (Précieux-Sang 1890, p. 10-11) : indulgences seulement,
+  sans prière propre (renvoi à la messe du vendredi) ; aucun autre exemplaire du manuel sur archive.org (3 déc.).
 
 ## Traductions approuvées à trouver (20 novembre 2026)
 

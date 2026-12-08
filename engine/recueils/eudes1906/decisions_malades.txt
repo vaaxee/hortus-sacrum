@@ -1,0 +1,45 @@
+# Œuvres complètes du vénérable Jean Eudes, t. II (Vannes, Lafolye, 1906), « Exercice de piété très utile et très
+# important, tant pour les malades et moribonds, que pour ceux qui les assistent » (Dispositions chrétiennes,
+# Protestations chrétiennes I-XXI, Autre manière), p. 245-270 (PDF bibliotheque-catholique.com, vues 253-278).
+# Lecture A : couche texte du PDF ; lecture B : Tesseract 5 (fra, psm 6, 300 dpi). Chaque page lue sur l'image,
+# latin agrandi ; transcription contrôlée mot à mot contre A et B. Restent ici les cas où A et B se trompent toutes
+# deux, les sic gardés et les choix de présentation.
+# forme A | forme B | retenue | raison
+p. 245-270 | (lettrines A, P, O, G, V, J perdues) | — | Au / Pour / O / Grâces / Vous / Je | image
+p. 245 | CHRETIENNES (titre) | — | chrétiennes | titre en capitales sans accent, rendu en bas de casse accentuée (cf. p. 247 « CHRÉTIENNES »)
+p. 247 | Ainsi-soit-il | Arnsi-soit-il | Ainsi soit-il | image (italique, trait d'union au milieu de la ligne absent)
+p. 251 | ô saints Innocent , | id. | ô saints Innocents, | image : blanc à la place du s (caractère tombé), restitué
+p. 251 | Père éternel, e | id. | Père éternel, et | image : t tombé en fin de ligne, restitué
+p. 251 | bien-aimé 1 | — | bien-aimé | appel de note des éditeurs (note sur les SS. Cœurs, 1654) non repris, ni la note
+p. 255-256 | faciunt 1 / fiat 1 | — | (Luc. XXIII, 34) / (Luc. XXII, 24) | références des notes de bas de page mises entre parenthèses après la citation ; « Luc. XXII, 24 » gardé tel qu'imprimé
+p. 257 | ô Jésus Hé, que le ciel | id. | id. | gardé tel qu'imprimé (sic)
+p. 258 | tout les desseins | id. | id. | gardé tel qu'imprimé (sic)
+p. 260 | Marie 1 / tuum 2 | — | — | appel de note des éditeurs sur les indulgences (« Les fidèles qui possèdent… ») non repris, ni la note ; Ps. CXVIII, 137 et Job, XIV, 3 ; Ps. CXLII, 2 ; Gen. XII, 13 mis entre parenthèses
+p. 261 | conspectu'tuo | conspectu'tuo | conspectu tuo | image : point parasite
+p. 261 | deleus | deleus | deleus | image agrandie : u ; gardé tel qu'imprimé (sic, pour deleas)
+p. 261 | Amen (sans point) | id. | id. | gardé tel qu'imprimé
+p. 262 | niihi sii propler | mai sil propter | mihi sit propter | image agrandie
+p. 262 | Malrem ;rhonstra | — | Matrem ; monstra | image
+p. 262 | mei\Domina | met Domina | mei Domina | image : trait parasite
+p. 262 | é^ernelie | é'ernelie | éternelle | image : t et l abîmés
+p. 263 | benignq / Nain m | Natun beniqua vespice | Natum benigna respice, Natum | image agrandie (italique)
+p. 263 | cœlica | cœælica | cælica | image agrandie
+p. 263 | logez-la … pour elle , ornez-la | id. | pour elle, ornez-la | espace avant la virgule non reprise
+p. 263 | couverte :et | converte :et | converte : et | image
+p. 264 | sœcuto. quemuuam | sæculo. quemyuam | sæculo, quemquam | image : point à queue effacée lu comme virgule (cf. la suite de la phrase)
+p. 264 | Vérin / amabilis | Verbi / cœaubilis | Verbi / amabilis | image
+p. 264 | saneti | sanct | sancti | image : i abîmé
+p. 264 | (note des éditeurs sur l'Ave Maria, Filia Dei Patris) | — | non reprise | commentaire moderne
+p. 265 | benedicant | beuedicant | benedicant | image agrandie : a ; gardé tel qu'imprimé (sic, pour benedicunt)
+p. 265 | Jo§£ph | Josgph | Joseph | image : tache
+p. 266 | Et. à cette fin / pour moi. ô mon Sauveur | id. | Et, à cette fin / pour moi, ô mon Sauveur | image : virgules à queue effacée
+p. 266 | meum,. | — | meum. | image
+p. 267 | JÉSUS, MARIA ! (petites capitales) | Jesus, Mar! | Jesus, Maria ! | image ; petites capitales de JÉSUS et MARIE rendues en bas de casse
+p. 268 | Marle / MARIE | — | Mariæ | image (petites capitales MARIÆ)
+p. 268 | gloriticamus | gloriticamus | gloriticamus | image agrandie : t, sans ligature fi (comparer purifica, sanctifica) ; gardé tel qu'imprimé (sic)
+p. 268 | nunc"et | id. | nunc et | image : signe parasite
+p. 268 | (note des éditeurs sur la Salutation) | — | non reprise | commentaire moderne
+p. 269 | parla i-tement / Aine soil | — | parfaitement / âme soit | image
+p. 270 | iniquiètés | id. | iniquiètés | gardé tel qu'imprimé (sic)
+p. 270 | Etes-vous | id. | Etes-vous | gardé sans accent
+p. 270 | « Oui, mon Pére. » (2e réponse) | id. | id. | image : accent aigu imprimé ; gardé tel qu'imprimé (sic)

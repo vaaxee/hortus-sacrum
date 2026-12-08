@@ -1,0 +1,417 @@
+[
+ {
+  "id": "tiersordre1867:neuvaine-saint-francois",
+  "titre": "Neuvaine en l'honneur du séraphique Père saint François d'Assise",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Neuf jours avant la fête de saint François (4 octobre). Chaque jour : l'hymne « Applaudissez » au commencement, la vertu du jour et sa prière, trois Pater, Ave, Gloria, et à la fin le répons des stigmates, le verset et l'oraison (dans le livre, ce bloc est imprimé une fois, après la prière du premier jour ; les jours suivants y renvoient par « page 37 » et « page 39 »).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Notice sur le Tiers-Ordre de la pénitence de Saint-François d'Assise, suivie de neuvaines, litanies, etc.",
+   "edition": "Québec, 1867 (imprimatur du 24 mai 1867)",
+   "page": "37-51 (PDF p. 43-57)",
+   "url": "https://archive.org/details/cihm_29653"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaine-francois.md",
+   "fin-francois.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "confreriejoseph:neuvaine-fetes-saint-joseph",
+  "titre": "Neuvaine pour se préparer aux fêtes de saint Joseph",
+  "partie": "Neuvaines",
+  "categorie": "Mercredi",
+  "usage": "Neuf jours avant une fête de saint Joseph (le 19 mars surtout) : la prière préparatoire, puis la prière du jour, qui demande une vertu. Fautes de l'impression gardées : « qni », « Jèsus » (8e jour).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel de la Confrérie de Saint Joseph, « Neuvaine pour se préparer aux fêtes de St. Joseph »",
+   "edition": "Montréal, se trouve à l’hospice St. Joseph, s. d. [vers 1880-1890] ; aucune approbation imprimée dans le scan",
+   "page": "65-68 (PDF p. 66-69)",
+   "url": "https://archive.org/details/cihm_61528"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaine-joseph-montreal.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "xavier1880:prieres-neuvaine",
+  "titre": "Neuvaine à saint François-Xavier : prières pour tous les jours",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "« La Neuvaine à Saint François-Xavier commence, à la Basilique de Notre-Dame, le premier samedi du carême et finit le second dimanche. » Chaque jour, la considération du jour (pièce « considérations de chaque jour »), puis ces prières : prière à Dieu, oraison à saint François-Xavier, antiennes de la Passion et de l'Immaculée Conception ; puis les litanies du saint.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Neuvaine en l'honneur de saint François-Xavier, contenant des changements dans les prières publiques ; une instruction sur les indulgences… ; une vie abrégée de St. François-Xavier ; aussi, des conseils aux fidèles…",
+   "edition": "Nouvelle édition, Québec, A. F. E. Darveau, libraire-éditeur, 1880 ; approbation de E. A. [Taschereau], archevêque de Québec, 15 décembre 1879 (vue sur l'image, PDF p. 5)",
+   "page": "41-47 (PDF p. 43-49)",
+   "url": "https://archive.org/details/cihm_62891"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaine-xavier-prieres.md"
+  ],
+  "revision": 2
+ },
+ {
+  "id": "confreriejoseph:prieres-fetes-saint-joseph",
+  "titre": "Prières pour les fêtes de saint Joseph (Fiançailles, 19 mars, Patronage)",
+  "partie": "Neuvaines",
+  "categorie": "Mercredi",
+  "usage": "Les trois jours qui précèdent chacune des trois fêtes de la Confrérie, et la prière du jour de la fête. Faute de l'impression gardée : « mriage ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel de la Confrérie de Saint Joseph, « Prières pour les fêtes de St. Joseph »",
+   "edition": "Montréal, se trouve à l’hospice St. Joseph, s. d. [vers 1880-1890] ; aucune approbation imprimée dans le scan",
+   "page": "69-76 (PDF p. 70-77)",
+   "url": "https://archive.org/details/cihm_61528"
+  },
+  "latin": "",
+  "fichiers": [
+   "fetes-joseph-montreal.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "xavier1880:considerations-neuvaine",
+  "titre": "Neuvaine à saint François-Xavier : considérations de chaque jour",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "« Lisez dès ce jour [la veille], et méditez la considération préparatoire pour la Neuvaine » ; puis, chacun des neuf jours, « la Considération propre du jour » (vie et vertus du saint), ses trois réflexions et sa prière, avant les prières pour tous les jours et les litanies. Fautes de l'impression gardées (« aptôtre », « tons », « lenr », « daas », « uous », « ue », « jonrs », « snnctissima », « ie »).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Neuvaine en l'honneur de saint François-Xavier, contenant des changements dans les prières publiques ; une instruction sur les indulgences… ; une vie abrégée de St. François-Xavier ; aussi, des conseils aux fidèles…",
+   "edition": "Nouvelle édition, Québec, A. F. E. Darveau, libraire-éditeur, 1880 ; approbation de E. A. [Taschereau], archevêque de Québec, 15 décembre 1879 (vue sur l'image, PDF p. 5)",
+   "page": "30-98 (PDF p. 32-103 ; PDF p. 94-96 : mire du microfilm, sans texte)",
+   "url": "https://archive.org/details/cihm_62891"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaine-xavier-jours.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "xavier1880:litanies-saint-francois-xavier",
+  "titre": "Litanies de saint François-Xavier",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Pendant la neuvaine, après les prières pour tous les jours (« Vous réciterez des prières et les Litanies du saint »). Le livre imprime en regard le français (pages paires) et le latin (pages impaires) ; suit l'oraison que le saint « composa lui-même, et qu'il disait tous les jours pour demander à Dieu la conversion des infidèles ». Fautes de l'impression gardées (« France-Xavier », « résurrec- des morts », « pchés », « écoutez-nons », « Afiin », « triomphátor »).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Neuvaine en l'honneur de saint François-Xavier, contenant des changements dans les prières publiques ; une instruction sur les indulgences… ; une vie abrégée de St. François-Xavier ; aussi, des conseils aux fidèles…",
+   "edition": "Nouvelle édition, Québec, A. F. E. Darveau, libraire-éditeur, 1880 ; approbation de E. A. [Taschereau], archevêque de Québec, 15 décembre 1879 (vue sur l'image, PDF p. 5)",
+   "page": "48-59 (PDF p. 50-61)",
+   "url": "https://archive.org/details/cihm_62891"
+  },
+  "latin": "",
+  "fichiers": [
+   "litanies-xavier.md"
+  ],
+  "fichiers_latin": [
+   "litanies-xavier-latin.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "confreriejoseph:neuvaine-grace-particuliere",
+  "titre": "Neuvaine à saint Joseph pour demander quelque grâce particulière",
+  "partie": "Neuvaines",
+  "categorie": "Mercredi",
+  "usage": "Neuvaine de circonstance, sans date dans le livre : à commencer quand on a une grâce à demander, « soit temporelle, soit spirituelle ». Chaque jour, la prière préparatoire, puis la prière du jour (saint Joseph père nourricier, époux de Marie, modèle de foi, d'espérance, de charité, de chasteté, de toutes les vertus, de la vie intérieure, d'une bonne mort). Le livre recommande de se mettre en grâce avec Dieu et de faire chaque jour quelque bonne œuvre. Note du livre omise : « Cette Neuvaine se trouve à l'Hospice St. Joseph… et se vend $5 le 100 ». Fautes de l'impression gardées (« particuliers » dans le titre, « favorablenent », « misericorde »).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel de la Confrérie de Saint Joseph, « Neuvaine pour demander quelque grace particuliers »",
+   "edition": "Montréal, se trouve à l’hospice St. Joseph, s. d. [vers 1880-1890] ; aucune approbation imprimée dans le scan",
+   "page": "117-126 (PDF p. 121-130)",
+   "url": "https://archive.org/details/cihm_61528"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaine-joseph-grace.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori:neuvaine-saint-esprit",
+  "titre": "Neuvaine au Saint-Esprit (saint Alphonse de Liguori)",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Avant la Pentecôte : dix méditations sur l'amour divin, chacune suivie de ses affections et prières, à commencer le jour de l'Ascension (« en commençant au jour de l'Ascension », titre de la neuvaine dans les Œuvres, éd. Vivès, t. XIV, p. 373). Traduction abrégée ou adaptée par le P. Tournois : elle ne suit pas mot pour mot celle des Œuvres (Vivès), qui a un avant-propos et des méditations plus longues. Notes de bas de page du livre gardées en fin de partie, avec leur page. Fautes de l'impression gardées (« parce qu'i tempère », « bienfaisante osée », « prendrle a résolution »).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le divin Sauveur, méditations et neuvaines tirées de saint Alphonse de Liguori, par le P. A. Tournois, C.SS.R., t. II, appendice, « Neuvaine au Saint-Esprit »",
+   "edition": "Paris, Douniol (P. Téqui), 1897 ; imprimatur, Paris, 6 juillet 1897 (t. I ; le scan du t. II n'en imprime pas)",
+   "page": "293-317 (PDF p. 315-339)",
+   "url": "https://archive.org/details/ledivinsauveurm02ligu"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaine-saint-esprit.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "juillet1878:neuvaine-sainte-anne",
+  "titre": "Exercices de la neuvaine en l'honneur de sainte Anne, mère de la très-sainte Vierge",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Du 17 au 25 juillet, avant la fête de sainte Anne (26 juillet) : le livre fait commencer la neuvaine le dix-septième jour du mois de juillet (« la neuvaine qui doit commencer aujourd'hui », p. 85-86). Chaque jour, la considération (une vertu de sainte Anne, épouse, mère, maîtresse de maison), les réflexions et la prière ; à la fin, les prières de tous les jours. Écrite pour les femmes, épouses et mères. Fautes de l'impression gardées (« seule-seulement », « à été », « dons nous avons besoin », « colomnie », « d'ailleur », « main droite à donné »).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le mois de juillet consacré à sainte Anne, suivi d'une neuvaine à sainte Anne, des prières de la messe, etc., par M. le chan. H.",
+   "edition": "Nouvelle édition, Montréal, J.-B. Rolland et fils, 1878 ; imprimatur de Montréal, 25 juin 1878 (Édouard-Charles [Fabre], évêque de Montréal), vu sur l'image",
+   "page": "183-223 (PDF p. 196-236)",
+   "url": "https://archive.org/details/cihm_38318"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaine-sainte-anne.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bureaueuch:neuvaine-saint-sacrement",
+  "titre": "Neuvaine au Très Saint Sacrement pour obtenir toutes sortes de grâces",
+  "partie": "Neuvaines",
+  "categorie": "Jeudi",
+  "usage": "Neuf jours de prières devant le Très Saint Sacrement (le livret ne donne pas de date). Le premier jour en entier : « Laudes ac gratiæ », l'hymne *Adoro te* en français, verset et répons, la prière spéciale, Pater, Ave, Gloria, verset, répons et oraison ; les jours suivants, le livret ne donne que la prière spéciale du jour et renvoie au premier jour pour le reste. Le dernier jour, la prière pour la clôture. Fautes de l'impression gardées (« je soit », « Laude ac gratiæ » au 3e jour, « Vième », « pour vous, aimer vous servir », « maitenant »).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Neuvaine au Très Saint Sacrement pour obtenir toutes sortes de grâces",
+   "edition": "Montréal, Bureau des Œuvres eucharistiques, s. d. [vers 1900] ; imprimatur de Paul [Bruchési], archevêque de Montréal (p. 16), vu sur l'image",
+   "page": "5-16 (PDF p. 6-17)",
+   "url": "https://archive.org/details/cihm_77294"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaine-saint-sacrement.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori:meditations-avent",
+  "titre": "Méditations pour le temps de l'Avent (saint Alphonse de Liguori)",
+  "partie": "Méditations",
+  "categorie": "",
+  "usage": "Une méditation par jour, du premier dimanche de l'Avent au troisième mercredi, chacune suivie de ses affections et prières ; la neuvaine de Noël prend la suite le 16 décembre (même livre, p. 56-83). Simple et fidèle traduction des Méditations de saint Alphonse pour le temps de l'Avent, de Noël et de l'Épiphanie (introduction du P. Tournois, p. XII). Notes de bas de page du livre gardées en fin de partie, avec leur page. Orthographe et fautes de l'impression gardées (« commis par nul homme », 1er samedi ; « est dissolvat », note du 1er vendredi ; « Il nous aimés » et « faiblesse, Mais », 2e lundi ; « ex viderant », note du 3e dimanche).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le divin Sauveur, méditations et neuvaines tirées de saint Alphonse de Liguori, par le P. A. Tournois, C.SS.R., t. I, première partie, « Temps de l'Avent »",
+   "edition": "Paris, Douniol (P. Téqui), 1897 ; imprimatur, Paris, 6 juillet 1897",
+   "page": "1-55 (PDF p. 32-86)",
+   "url": "https://archive.org/details/ledivinsauveurm01ligu"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditations-avent.md"
+  ],
+  "revision": 2
+ },
+ {
+  "id": "hammer1909:neuvaine-chacun-des-auxiliaires",
+  "titre": "Neuvaine à chacun des quatorze saints Auxiliaires (traduction de travail)",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Les neuf jours qui précèdent la fête du saint : chaque jour, la prière préparatoire commune, la prière et l'invocation du saint, et la prière commune de la fin (dans le livre, imprimée après la neuvaine de saint Georges, p. 221 ; ici rangée à la fin). Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée ; décision de l'utilisateur du 28 nov.) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais ». Aucune indulgence n'est comptée (can. 934 § 2). Noms des saints en français : Guy (Vitus), Christophe (Christophorus), Denis (Dionysius), Acace (Achatius), Eustache (Eustachius).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers, compiled by Rev. Bonaventure Hammer, O.F.M.",
+   "edition": "New York, Cincinnati, Chicago, Benziger Brothers, 1909 ; imprimi permittitur du 30 mars 1908, nihil obstat de Remy Lafort, imprimatur de John M. Farley, archevêque de New York, 4 mars 1909 (vus sur l'image) ; exemplaire de Harvard numérisé par Google",
+   "url": "https://www.catholickingdom.com/s_Library/Books/M/Mary_Help_of_Christians_HAMMER_OCR_CK.pdf",
+   "page": "219-236 (PDF p. 231-249 ; une planche hors texte, PDF p. 237)"
+  },
+  "latin": "",
+  "traduction": "Hortus Sacrum, traduction de travail du 2 décembre 2026, à relire",
+  "fichiers": [
+   "hammer-auxiliaires-chacun.md"
+  ],
+  "fichiers_anglais": [
+   "hammer-auxiliaires-chacun.en.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "hammer1909:neuvaine-quatorze-auxiliaires",
+  "titre": "Neuvaine à tous les quatorze saints Auxiliaires (traduction de travail)",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Les neuf jours qui précèdent l'anniversaire du baptême (décision de l'utilisateur du 2 déc. : « pour m'aider à avoir plus de grâces »). Chaque jour la prière préparatoire (de saint Alphonse, d'après le livre), la méditation, la pratique et la prière du jour, puis la litanie, les oraisons et l'invocation des saints Auxiliaires (imprimées une fois après le premier jour ; les jours suivants y renvoient, « Litany and Prayers (p. 240) ») ; le dernier jour, la prière de conclusion. La litanie est marquée « pour la dévotion privée » dans le livre ; ses réponses, imprimées en note, sont écrites à chaque ligne. Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée ; décision de l'utilisateur du 28 nov.) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais » (réponses de la litanie entre parenthèses à la place des notes). Aucune indulgence n'est comptée (can. 934 § 2).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers, compiled by Rev. Bonaventure Hammer, O.F.M.",
+   "edition": "New York, Cincinnati, Chicago, Benziger Brothers, 1909 ; imprimi permittitur du 30 mars 1908, nihil obstat de Remy Lafort, imprimatur de John M. Farley, archevêque de New York, 4 mars 1909 (vus sur l'image) ; exemplaire de Harvard numérisé par Google",
+   "url": "https://www.catholickingdom.com/s_Library/Books/M/Mary_Help_of_Christians_HAMMER_OCR_CK.pdf",
+   "page": "237-258 (PDF p. 250-273 ; planches hors texte PDF p. 254 et 271)"
+  },
+  "latin": "",
+  "traduction": "Hortus Sacrum, traduction de travail du 2 décembre 2026, à relire",
+  "fichiers": [
+   "hammer-auxiliaires-ensemble.md"
+  ],
+  "fichiers_anglais": [
+   "hammer-auxiliaires-ensemble.en.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori:meditations-neuvaine-noel",
+  "titre": "Neuvaine de Noël (saint Alphonse de Liguori) : les neuf méditations",
+  "partie": "Méditations",
+  "categorie": "",
+  "usage": "Du 16 au 24 décembre, la méditation du jour de la neuvaine de Noël, sans ses affections et prières, qui sont dans « Neuvaine de Noël : affections et prières » (liguori:neuvaine-de-noel). Fait suite aux méditations de l'Avent du même livre. Notes de bas de page du livre gardées en fin de partie, avec leur page. Fautes de l'impression gardées (« Ma douleur m'est toujours présenté », 4e méditation ; « les patriarches les prophètes », 3e méditation).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le divin Sauveur, méditations et neuvaines tirées de saint Alphonse de Liguori, par le P. A. Tournois, C.SS.R., t. I, première partie, « Neuvaine de Noël »",
+   "edition": "Paris, Douniol (P. Téqui), 1897 ; imprimatur, Paris, 6 juillet 1897",
+   "page": "56-82 (PDF p. 87-113), sans les affections et prières",
+   "url": "https://archive.org/details/ledivinsauveurm01ligu"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditations-noel.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "neuvaines-1886:annonciation",
+  "titre": "Neuvaine pour la fête de l'Annonciation de la sainte Vierge",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Du 16 au 24 mars (« Elle commence le 16 mars »). Les mêmes prières chaque jour. Les renvois aux pages du recueil (Venez, Esprit-Saint, p. 12 ; litanies, p. 16 ; oraison pour le Pape, p. 24) sont remplacés par le nom des prières. Fautes de l'impression gardées : « notre annonciation », « me repenti rdu », « Ave, Marie », « alarmêe », « saluér », « je vous salut », « grâtia », « suprème », « peperuit ». Les notes de bas de page (renvois « (1) ») sont rangées à la fin.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Recueil de neuvaines préparatoires aux cinq principales fêtes de la Sainte Vierge, savoir, la Conception, la Nativité, la Purification et l'Assomption, suivies d'une neuvaine à sainte Anne",
+   "edition": "Lévis (Québec), Mercier, 1886 ; « publié avec l'autorisation épiscopale » ; indulgence : Enchiridion indulgentiarum, 1952, n° 326",
+   "page": "33-38 (archive.org, vues n32-n37)",
+   "url": "https://archive.org/details/cihm_29753"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaines1886-annonciation.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "neuvaines-1886:purification",
+  "titre": "Neuvaine pour la fête de la Purification de la sainte Vierge",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Du 24 janvier au 1er février (« Elle commence le 24 janvier »). Les mêmes prières chaque jour. Les renvois aux pages du recueil (Venez, Esprit-Saint, p. 12 ; litanies, p. 16 ; oraison pour le Pape, p. 24) sont remplacés par le nom des prières. Fautes de l'impression gardées : « et de Fils », « quarante jour », « conconservions », « préservé », « Remettez vous mêmes », « qu'ils les remplisse », « cooporé », « sentites », « présentes » ; la 7e prière n'a pas d'Ave Maria dans le livre.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Recueil de neuvaines préparatoires aux cinq principales fêtes de la Sainte Vierge, savoir, la Conception, la Nativité, la Purification et l'Assomption, suivies d'une neuvaine à sainte Anne",
+   "edition": "Lévis (Québec), Mercier, 1886 ; « publié avec l'autorisation épiscopale » ; indulgence : Enchiridion indulgentiarum, 1952, n° 326",
+   "page": "38-42 (archive.org, vues n37-n41)",
+   "url": "https://archive.org/details/cihm_29753"
+  },
+  "latin": "",
+  "fichiers": [
+   "neuvaines1886-purification.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "immaculee1855:octave-actions-de-graces",
+  "titre": "Exercice pour une octave d'actions de grâces (Immaculée Conception)",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Les huit jours de l'octave de l'Immaculée Conception, du 8 au 15 décembre, après la neuvaine préparatoire du même manuel (« Voy. à la suite des prières, l'Exercice pour une Octave d'actions de grâces », p. 104). Chaque jour, les prières communes (prière de saint Liguori, litanies de l'Immaculée Conception, oraisons jaculatoires), puis la prière du jour (tirée de saint Éphrem) ; le dernier jour, l'hymne d'actions de grâces imitée du Te Deum, imprimée à la suite. Les notes de bas de page sont rangées à la fin ; les renvois de sources de l'hymne (numéros entre parenthèses, Pères et auteurs cités) ne sont pas recopiés. Indulgences imprimées (Pie VI, 1795 : 100 jours) : non comptées. Fautes de l'impression gardées : « Très sainte-Mère », « vclonté », « Mere », « tres-précieuse », « que'lle », « Sainte-Marie ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel de l'Immaculée Conception, comprenant un précis historique sur la définition de l'Immaculée Conception, écrit par Mgr l'Évêque de Montréal, et une neuvaine préparatoire, suivis d'une octave de méditations et de quelques traits historiques, à l'usage des fidèles et des communautés",
+   "edition": "Québec, Typographie d'Augustin Côté et Cie, 1855 ; « approuvé par NN. SS. les administrateurs des diocèses de Québec et de Montréal » (page de titre, vue sur l'image)",
+   "page": "120-134 (archive.org, vues n123-n137)",
+   "url": "https://archive.org/details/cihm_36925"
+  },
+  "latin": "",
+  "fichiers": [
+   "immaculee1855-octave.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "hammer1909:neuvaine-sept-douleurs",
+  "titre": "Neuvaine en l'honneur des sept Douleurs de Marie (traduction de travail)",
+  "partie": "Neuvaines",
+  "categorie": "Vendredi",
+  "usage": "Chaque jour : la prière préparatoire, la méditation et la pratique du jour, l'oraison de l'Église et les litanies de la sainte Vierge, la prière du jour, un Ave Maria et l'oraison jaculatoire. Les prières des 2e-8e jours sont, mot pour mot, les sept parties de l'exercice du Cœur affligé de Marie (Pie VII), déjà dans l'app en français ancien (Beringer 1925, n° 450 ; Jardin de l'âme) : la traduction ne les répète pas, elle y renvoie ; de même l'oraison de l'Église (« Nous vous en supplions, ô Seigneur Jésus-Christ… »). Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée ; Allibert 1838 introuvable) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais ». Aucune indulgence n'est comptée (can. 934 § 2).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers, compiled by Rev. Bonaventure Hammer, O.F.M., « Novena in Honor of the Seven Sorrows of Mary »",
+   "edition": "New York, Cincinnati, Chicago, Benziger Brothers, 1909 ; imprimatur de John M. Farley, archevêque de New York, 4 mars 1909 (vu sur l'image)",
+   "page": "115-132 (PDF p. 121-139 ; une planche hors texte, PDF p. 135)",
+   "url": "https://www.catholickingdom.com/s_Library/Books/M/Mary_Help_of_Christians_HAMMER_OCR_CK.pdf"
+  },
+  "latin": "",
+  "traduction": "Hortus Sacrum, traduction de travail du 2 décembre 2026, à relire",
+  "fichiers": [
+   "hammer-sept-douleurs.md"
+  ],
+  "fichiers_anglais": [
+   "hammer-sept-douleurs.en.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "liguori:meditations-noel-epiphanie",
+  "titre": "Méditations pour le temps de Noël et l'octave de l'Épiphanie (saint Alphonse de Liguori)",
+  "partie": "Méditations",
+  "categorie": "",
+  "usage": "Une méditation par jour, du 25 décembre au 13 janvier, chacune suivie de ses affections et prières ; elles font suite à la neuvaine de Noël du même livre. Notes de bas de page du livre gardées en fin de partie, avec leur page. Orthographe et fautes de l'impression gardées (« Ce Dieu si grand mon souverain Seigneur », 26 déc. ; « par ces mêmes armes », 31 déc. ; guillemet non fermé, 29 déc.).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le divin Sauveur, méditations et neuvaines tirées de saint Alphonse de Liguori, par le P. A. Tournois, C.SS.R., t. I, première partie, « Noël » et « Octave de l'Épiphanie »",
+   "edition": "Paris, Douniol (P. Téqui), 1897 ; imprimatur, Paris, 6 juillet 1897",
+   "page": "83-141 (PDF p. 114-172) : du 25 décembre au 13 janvier",
+   "url": "https://archive.org/details/ledivinsauveurm01ligu"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditations-noel-epiphanie.md"
+  ],
+  "revision": 3
+ },
+ {
+  "id": "confreriejoseph:mois-saint-joseph",
+  "titre": "Prières pour le mois de saint Joseph",
+  "partie": "Neuvaines",
+  "categorie": "Mercredi",
+  "usage": "Chaque jour de mars : la prière préparatoire, puis la prière du jour (31 prières). Note de vente omise (« Ces prières pour le mois de St. Joseph se trouvent à l'Hospice St. Joseph… et se vendent $10 le 100 »). 17e jour : quatre fins de ligne cachées par une tache blanche du microfilm, marquées […] (A_FOURNIR). Fautes de l'impression gardées : « persecuté », « Bienheurenx », « malhenreux », « Joséph », « quels sublimes vertus », « Jèsus », « cèlébrer », « rèclamer », « éternel.. ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel de la Confrérie de Saint Joseph, « Prières pour le mois de St. Joseph »",
+   "edition": "Montréal, se trouve à l’hospice St. Joseph, s. d. [vers 1880-1890] ; aucune approbation imprimée dans le scan",
+   "page": "89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95)",
+   "url": "https://archive.org/details/cihm_61528"
+  },
+  "latin": "",
+  "fichiers": [
+   "mois-saint-joseph-montreal.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "precieuxsang1890:priere-trente-jours",
+  "titre": "Prière à réciter pendant trente jours, pour obtenir quelque grâce particulière",
+  "partie": "Neuvaines",
+  "categorie": "Samedi",
+  "usage": "Trente jours de suite, pour obtenir une grâce ; « pourrait être récitée avec grand profit chacun des jours du mois de Marie ». Au milieu, on spécifie la grâce demandée.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus",
+   "edition": "Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889",
+   "page": "605-609 (archive.org, vues n633-n637)",
+   "url": "https://archive.org/details/cihm_92923"
+  },
+  "latin": "",
+  "fichiers": [
+   "precieuxsang1890-trente-jours.md"
+  ],
+  "revision": 1
+ }
+]

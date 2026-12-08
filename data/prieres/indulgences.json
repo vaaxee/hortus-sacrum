@@ -770,6 +770,32 @@
    "langue": "français",
    "note": "Concession pour des prières quelconques (ou pour l’acte, quelle qu’en soit la formule) : la langue est indifférente."
   },
+  "neuvaines-1886:annonciation": {
+   "ref": "Ench. 1952, n° 326",
+   "frequence": "une fois le jour",
+   "partielles": [
+    {
+     "ans": 5,
+     "texte": "5 ans, une fois le jour"
+    }
+   ],
+   "intention": "En l’honneur de l’Annonciation de la sainte Vierge, avec le propos de prier ainsi neuf jours de suite.",
+   "langue": "français",
+   "note": "Concession pour des prières quelconques (ou pour l’acte, quelle qu’en soit la formule) : la langue est indifférente. Ench. 1952, n° 326 (p. 208) nomme l’Annonciation et la Purification."
+  },
+  "neuvaines-1886:purification": {
+   "ref": "Ench. 1952, n° 326",
+   "frequence": "une fois le jour",
+   "partielles": [
+    {
+     "ans": 5,
+     "texte": "5 ans, une fois le jour"
+    }
+   ],
+   "intention": "En l’honneur de la Purification de la sainte Vierge, avec le propos de prier ainsi neuf jours de suite.",
+   "langue": "français",
+   "note": "Concession pour des prières quelconques (ou pour l’acte, quelle qu’en soit la formule) : la langue est indifférente. Ench. 1952, n° 326 (p. 208) nomme l’Annonciation et la Purification."
+  },
   "neuvaines-1886:assomption": {
    "ref": "Ench. 1952, n° 326",
    "frequence": "une fois le jour",
@@ -1322,6 +1348,125 @@
    "langue": "italien",
    "note": "L’indulgence est attachée à l’exercice entier (℣. Deus, in adiutorium, Gloria, les sept douleurs suivies chacune d’un Ave, ℣. Ora pro nobis et l’oraison).",
    "traduction": "Beringer, Les Indulgences (1925), traduction reconnue fidèle par la S. Pénitencerie (décret du 11 juillet 1925)"
+  },
+  "beringer:trinite-adoration-action-de-graces": {
+   "ref": "Ench. 1952, n° 48",
+   "frequence": "une fois le jour",
+   "partielles": [
+    {
+     "ans": 7,
+     "texte": "7 ans, une fois le jour"
+    }
+   ],
+   "intention": "En l’honneur de la très sainte Trinité, avec le propos de prier ainsi neuf jours de suite.",
+   "note": "Plénière aux conditions habituelles, la neuvaine achevée (non comptée). Concession pour des prières quelconques en l’honneur de la sainte Trinité : la langue est indifférente. L’indulgence est comptée une fois le jour, sur la première prière de la neuvaine.",
+   "langue": "français"
+  },
+  "beringer:trois-ave-immaculee-conception": {
+   "ref": "Ench. 1952, n° 358 (Ave Maria, etc. Per tuam immaculatam Conceptionem), vu sur l'image (p. 239, scan n256)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 300,
+     "texte": "300 jours chaque fois (Ave Maria et invocation)"
+    }
+   ],
+   "note": "L'Enchiridion de 1952 indulgencie chaque Ave suivi de l'invocation ; la pratique des trois Ave matin et soir est celle de saint Alphonse (Beringer 1925, n° 444).",
+   "langue": "latin",
+   "traduction": "Thésaurisons pour le ciel (1941), traduction certifiée fidèle selon le can. 934 § 2 (n° 285) ; Beringer 1925 donne le même français"
+  },
+  "thesaurisons:ma-mere-preservez-moi": {
+   "ref": "Ench. 1952, n° 297 (Mater mea, libera me a peccato mortali. Ter Ave Maria), vu sur l'image (p. 195, scan n212)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 300,
+     "texte": "300 jours"
+    }
+   ],
+   "langue": "latin",
+   "traduction": "Thésaurisons pour le ciel (1941), traduction certifiée fidèle selon le can. 934 § 2 (n° 268)"
+  },
+  "ench1952:entre-vos-mains-saint-edmond": {
+   "ref": "Ench. 1952, n° 55 (concession en français), vu sur l'image (p. 22-23, scan n37-n38)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "ans": 3,
+     "texte": "3 ans"
+    }
+   ],
+   "langue": "français"
+  },
+  "thesaurisons:suscipe": {
+   "ref": "Ench. 1952, n° 52 (Suscipe, Domine), vu sur l'image (p. 21, scan n36)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "ans": 3,
+     "texte": "3 ans"
+    }
+   ],
+   "langue": "latin",
+   "traduction": "Thésaurisons pour le ciel (1941), traduction certifiée fidèle selon le can. 934 § 2 (n° 26)"
+  },
+  "thesaurisons:oraison-de-prime": {
+   "ref": "Ench. 1952, n° 60 (Domine Deus omnipotens, qui ad principium huius diei), vu sur l'image (p. 25, scan n40)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "ans": 5,
+     "texte": "5 ans, le matin"
+    }
+   ],
+   "intention": "le matin",
+   "langue": "latin",
+   "traduction": "Thésaurisons pour le ciel (1941), traduction certifiée fidèle selon le can. 934 § 2 (n° 28)"
+  },
+  "thesaurisons:trois-gloria-privileges-de-marie": {
+   "ref": "Ench. 1952, n° 47 (ter Gloria Patri, mane, meridie et vespere), vu sur l'image (p. 19, scan n34)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 500,
+     "texte": "500 jours pour chacune des trois récitations (matin, midi, soir) des trois Gloria Patri"
+    }
+   ],
+   "intention": "le matin, à midi et le soir, en action de grâces à la très sainte Trinité pour les dons et privilèges de la sainte Vierge",
+   "langue": "latin",
+   "traduction": "Gloria Patri de l'usage courant ; notice : Thésaurisons pour le ciel (1941), traduction certifiée fidèle selon le can. 934 § 2 (n° 355)"
+  },
+  "breviaire-sc:neuvaine": {
+   "ref": "Ench. 1952, n° 250",
+   "frequence": "une fois le jour",
+   "partielles": [
+    {
+     "ans": 7,
+     "texte": "7 ans, une fois le jour (neuvaine du premier vendredi de décembre)",
+     "quand": {
+      "dates": [
+       "11-22",
+       "11-23",
+       "11-24",
+       "11-25",
+       "11-26",
+       "11-27",
+       "11-28",
+       "11-29",
+       "11-30",
+       "12-01",
+       "12-02",
+       "12-03",
+       "12-04",
+       "12-05",
+       "12-06"
+      ]
+     }
+    }
+   ],
+   "intention": "En l’honneur du Sacré-Cœur, avec le propos de prier ainsi neuf jours de suite.",
+   "note": "Vu sur l'image (Ench. 1952, p. 156-157) : « preces ad divinum Cor Iesu privatim … cum proposito idem per novem dies continuos praestandi », neuvaine faite « tum immediate ante festum … tum alio infra annum tempore ». Lecture stricte (décision de l'utilisateur, 26 nov.) : deux neuvaines par an. Celle qui précède immédiatement la fête du Sacré-Cœur est comptée sur la neuvaine de S. Alphonse (liguori:neuvaine-sacre-coeur) ; l'autre est la première neuvaine du premier vendredi de l'année liturgique, celle du premier vendredi de décembre (du 22 novembre au 6 décembre selon les années) : seule comptée ici. Les autres neuvaines du mois restent au programme, sans indulgence comptée. Plénière aux conditions habituelles, la neuvaine achevée (non comptée). Concession pour des prières quelconques : la langue est indifférente.",
+   "langue": "français"
   }
  },
  "sans_compte": {
@@ -1336,6 +1481,11 @@
   "beringer:don-piete": "Une des sept douleurs de l’exercice « Vi compatisco, Addolorata Maria » (Ench. 1952, n° 383 ; Pie VII, 14 janv. 1815) : l’indulgence (5 ans ; 7 ans en septembre) est attachée à l’exercice entier, non à une douleur seule. Non comptée.",
   "beringer:don-crainte": "Une des sept douleurs de l’exercice « Vi compatisco, Addolorata Maria » (Ench. 1952, n° 383 ; Pie VII, 14 janv. 1815) : l’indulgence (5 ans ; 7 ans en septembre) est attachée à l’exercice entier, non à une douleur seule. Non comptée.",
   "thesaurisons:au-christ-roi": "Indulgence plénière une fois le jour, seulement (Ench. 1952, n° 272, concédé en français) : les plénières ne sont pas comptées.",
-  "jardin:chapelet-de-saint-michel-archange": "Indulgence abrogée : chapelet de saint Michel (Pie IX, 8 août 1851) ne figure pas dans l’Enchiridion indulgentiarum de 1952 (décret du 3 mars 1952 : « obrogatis ceteris omnibus generalibus indulgentiarum concessionibus, quae in hoc enchiridion non sint relatae »)."
+  "jardin:chapelet-de-saint-michel-archange": "Indulgence abrogée : chapelet de saint Michel (Pie IX, 8 août 1851) ne figure pas dans l’Enchiridion indulgentiarum de 1952 (décret du 3 mars 1952 : « obrogatis ceteris omnibus generalibus indulgentiarum concessionibus, quae in hoc enchiridion non sint relatae »).",
+  "ndchemin1920:amende-honorable-jesus-present": "Indulgence non comptée : « Indulg., 300 j. » imprimé par le manuel. Vérifié le 27 nov. 2026 : cette amende honorable n’est pas dans l’Enchiridion indulgentiarum de 1952 (actes de réparation au Saint-Sacrement : n° 173-174, 177-179, p. 101-108 ; index, « Reparatio » et « Reparationis actus », p. 633-634, vus sur l’image). Concession non reprise en 1952 : non comptée.",
+  "precieuxsang1890:offrande-pere-eternel-benediction": "Indulgence non comptée : selon le manuel : Léon XII, rescrit du 25 octobre 1823, 100 jours chaque fois et plénière mensuelle, pour cette offrande « en l’honneur de la Très-Sainte Trinité » (p. 239, vu sur l’image). Vérifié le 27 nov. 2026 : absente de l’Enchiridion indulgentiarum de 1952 (Précieux Sang : n° 215-222, p. 138-145 ; index « Sanguis », p. 636, et « Trinitas », vus sur l’image). Concession non reprise en 1952 : non comptée.",
+  "precieuxsang1890:chapelet-divine-misericorde": "Indulgence non comptée : selon le manuel : Pie IX, décret du 26 septembre 1846. Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona » : seulement n° 255, 286, 330, 395, p. 621, vu sur l’image) ; seule la jaculatoire « Mon Jésus, miséricorde » y est (n° 70, p. 32 : 300 jours ; `thesaurisons : jac-33`). Le chapelet comme tel : non compté.",
+  "precieuxsang1890:chapelet-du-precieux-sang": "Indulgence non comptée : selon le manuel : 7 ans et 7 quarantaines, une fois le jour ; 300 jours pour la prière finale ; 40 jours (Mgr de Saint-Hyacinthe). Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; Précieux Sang, n° 215-222, p. 138-145, vus sur l’image). Le verset latin *Te ergo* y est (n° 215, 300 jours), la prière finale (n° 218, 500 jours) et l’oraison (n° 222, 5 ans), mais le français du manuel n’est pas la traduction approuvée (Thésaurisons n° 236, 237 et 81) : non compté.",
+  "boylesve1882:petit-chapelet-precieux-sang": "Indulgence non comptée : selon le livret de 1882 : sept ans et sept quarantaines une fois le jour ; plénière mensuelle ; 300 jours pour l’oraison « O Sang très-précieux ». Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; n° 215-222, p. 138-145, vus sur l’image) : non compté."
  }
 }

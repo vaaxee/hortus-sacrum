@@ -6,7 +6,39 @@
  *   ## Titre            → intertitre
  *   ### Titre           → sous-titre (le jour d'une neuvaine…)
  *   ligne vide          → nouveau paragraphe ; retour simple → retour à la ligne
+ * Renvois déclarés (programme.json › renvois) : une expression exacte du texte (« psaume *De profundis* ») devient un
+ * lien vers la prière nommée, au rendu seulement : le texte sourcé n'est pas touché.
  */
+
+/** Renvoi déclaré : chaque expression, trouvée telle quelle dans un texte, mène à la prière `texte` de la bibliothèque. */
+export interface Renvoi {
+	expressions: string[];
+	texte: string;
+}
+
+// marques internes, absentes des textes : début du lien (suivi de l'indice du renvoi), fin de l'identifiant, fin du lien
+const DEBUT = '\u0001';
+const MILIEU = '\u0002';
+const FIN = '\u0003';
+
+/** Pose les marques des renvois dans le texte brut, avant l'échappement ; la plus longue expression d'abord. */
+function marquer(s: string, renvois: Renvoi[]): string {
+	const liste = renvois
+		.flatMap((r, i) => r.expressions.map((e) => ({ e, i })))
+		.filter((x) => x.e)
+		.sort((a, b) => b.e.length - a.e.length);
+	if (!liste.length) return s;
+	const re = new RegExp(liste.map((x) => x.e.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+	return s.replace(re, (m) => `${DEBUT}${liste.find((x) => x.e === m)!.i}${MILIEU}${m}${FIN}`);
+}
+
+/** Remplace les marques par les liens, une fois le texte échappé et mis en forme. */
+function lier(h: string, renvois: Renvoi[]): string {
+	return h.replace(new RegExp(`${DEBUT}(\\d+)${MILIEU}([^${FIN}]*)${FIN}`, 'g'), (_m, i: string, t: string) => {
+		const id = renvois[Number(i)].texte;
+		return `<a class="renvoi" href="/prieres/${encodeURIComponent(id)}">${t}</a>`;
+	});
+}
 
 function echapper(s: string): string {
 	return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -20,9 +52,12 @@ function enLigne(s: string): string {
 	return h.replace(/\n/g, '<br>');
 }
 
-/** Rend le balisage en HTML sûr (tout le reste est échappé). */
-export function rendre(corps: string): string {
-	return corps
+/**
+ * Rend le balisage en HTML sûr (tout le reste est échappé). `renvois` : liens déclarés vers d'autres prières ; ne pas y
+ * mettre le texte rendu lui-même.
+ */
+export function rendre(corps: string, renvois: Renvoi[] = []): string {
+	const h = marquer(corps, renvois)
 		.replace(/\r\n?/g, '\n')
 		.split(/\n{2,}/)
 		.map((p) => p.trim())
@@ -34,6 +69,7 @@ export function rendre(corps: string): string {
 			return `<p${cls}>${enLigne(p)}</p>`;
 		})
 		.join('\n');
+	return renvois.length ? lier(h, renvois) : h;
 }
 
 /** Texte nu, pour la recherche. */

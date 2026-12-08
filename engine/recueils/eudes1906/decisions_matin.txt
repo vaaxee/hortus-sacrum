@@ -1,0 +1,25 @@
+# Œuvres complètes du vénérable Jean Eudes, t. II (Vannes, Lafolye, 1906), Exercice de piété, I. Exercice pour le
+# matin, p. 291-299 (PDF bibliotheque-catholique.com, vues 299-307). Lecture A : couche texte du PDF (mauvaise :
+# lettrines, colonnes mêlées) ; lecture B : Tesseract 5 (fra, psm 6, 300 dpi). Chaque page relue sur l'image ; mots
+# de la transcription contrôlés contre la lecture B (seuls restent des fautes de B ou les écarts ci-dessous).
+# forme A | forme B | retenue | raison
+p. 291-297 | Vest / tin / En étédisant / Ex etdisant | — | C'est / En / En disant / En disant | lettrines (C, E) mal lues
+p. 291 | c'estle | — | c'est le | espace
+p. 291 | plait (donnez-le s'il vous…) | plait | plaît | image : accent peu marqué ; plaît partout ailleurs (p. 293, 294, 298)
+p. 291 | Au nom du 7V/v, ri du Fils | — | *Au nom du Père, et du Fils, et du Saint-Esprit* | image : italique
+p. 292 | enun / patienee | patienee | en un / patience | image
+p. 293 | Omon / toutmon / Obon | — | O mon / tout mon / O bon | lettrines
+p. 294 | battements démon cœur | — | de mon cœur | image
+p. 294 | parla nôtre / Ta commandé | — | par la nôtre / l'a commandé | image
+p. 295 | cselis / fiât / débita / libéra | — | cælis / fiat / debita / libera | image (latin sans accents)
+p. 295 | es cieux | — | ès cieux | image : accent grave
+p. 296 | nostra ? | — | nostræ | image
+p. 296 | Creatorem cae et terne | Creatorem cæ et terræ | Creatorem cæ et terræ | image : « cæ » en fin de ligne, sans « li » : gardé tel qu'imprimé
+p. 296 | cœlos / seternam | — | cælos / æternam | image
+p. 297 | Ponce-Pilale | — | Ponce-Pilate | image
+p. 297 | Tunique ennemi | — | l'unique | image
+p. 298 | Gonfiteor / beatœ / opère | — | Confiteor / beatæ / opere | image
+p. 298 | te me confesse | — | Je me confesse | lettrine
+p. 298 | in leternum et ultra x | — | in æternum et ultra | appel de note des éditeurs non repris
+p. 299 | Proie pin … Maria* | — | Prole pia … Maria | image ; appel de note non repris
+p. 298-299 | (notes des éditeurs de 1906) | — | non reprises | commentaire moderne, pas le texte de saint Jean Eudes

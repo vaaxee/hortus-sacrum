@@ -1,0 +1,45 @@
+# Livre de prières et de méditations tirées de S. Alphonse (Paris, Gaume, 1841), « Aspirations d'amour à Jésus au
+# Saint-Sacrement », p. 72-101 (PDF bibliotheque-catholique.com, vues 87-116). Lecture A : couche texte Google ;
+# lecture B : Tesseract 5 (fra, --psm 6, 300 dpi) ; chaque page lue sur l'image (italiques, ponctuation, notes).
+# Contrôle final : mots de la transcription comparés à la lecture A (seuls restent les écarts ci-dessous).
+# forme A | forme B | retenue | raison
+p. 72 | aujour | au jour | au jour | image
+p. 72 | Cant, 1, 11 | rrr | Cant. III, 11 | image
+p. 73 | âme le péché | — | âme : le péché | image : deux-points
+p. 73 | non,je / yous | — | non, je / vous | image
+p. 73 | myrrhc / demeurerasur | myrrhe / demeurera sur | myrrhe / demeurera sur | image
+p. 74 | soiftourmente | — | soif tourmente | espace
+p. 74 | (notes 1, 2, 3) | — | Cant. I, 13 ; Cant. I, 11 | image
+p. 76 | Memorfui / cegrand / Injudiciis | — | Memor fui / ce grand / In judiciis | espaces
+p. 76 | Ps. cxvi, 43 | cxvrit | Ps. CXVIII, 43 | image
+p. 76 | Thren. Iit | nt | Thren. III, 25 | image
+p. 77 | etj'y / téte | tête | et j'y / tête | image
+p. 77 | Comme s'il lui disait songe | — | disait : songe | image : deux-points
+p. 78 | sonjardin / goutez | son jardin / goûtez | son jardin / goûtez | image : accent
+p. 80 | cha' issimi | charissimi | charissimi | lettre r à peine marquée, lisible sur l'image
+p. 83 | Tit. 11, 4 | — | Tit. III, 4 | image
+p. 84 | Prov. vi, 17 | — | Prov. VIII, 17 | image
+p. 84 | petit a le | — | petit a te | image
+p. 85 | Ne faites … couleur * | — | appel ² | image
+p. 86 | soyez-en béni à jamais ne | — | à jamais : ne | image : deux-points
+p. 86 | Trahe me postte | — | postte | faute de l'impression gardée (post te)
+p. 87 | Sei – gneur,je | — | Seigneur, je | coupure de ligne
+p. 88 | Détachez moi | — | Détachez-moi | image : trait d'union
+p. 89 | prét | — | prêt | image
+p. 90 | afflueus | — | afflueus | faute de l'impression gardée (affluens)
+p. 91 | bátissons-y | bétissons-y | bâtissons-y | image
+p. 91 | persévérance Le pain | — | persévérance : *Le pain | image : deux-points
+p. 92 | manducal … mauet | — | manducat … mauet | image : « manducat » ; « mauet » (n renversé) gardé
+p. 93 | ui eum, nec d'mittam | — | ui eum, nec dimittam | « ui » gardé (tenui tronqué à l'impression) ; i de dimittam mal encré
+p. 94 | d lectum | — | dilectum | i mal encré, lisible sur l'image
+p. 96 | Job. xi, 15 | x111 | Job. XIII, 15 | image
+p. 97 | moije | moi je | moi je | image
+p. 97 | Ps. v, 13 | — | Ps. V, 13 | image
+p. 98 | volontésoitfaite / àfaire / Monfils | — | volonté soit faite / à faire / Mon fils | espaces
+p. 98 | plait | — | plaît | image : circonflexe
+p. 98 | Prov. xx11 9 26 | xxtr1 | Prov. XXIII, 26 | image
+p. 99 | dúfaire / etjusqu'à / nonfeci | dé faire | dû faire / et jusqu'à / non feci | image
+p. 99 | (références des notes) | — | Job. I, 14 ; Phil. XXVII ; Ps. CCXVII ; Ps. I, 28 ; Job XV, 13 | gardées telles qu'imprimées, même fautives
+p. 100 | en vous disant Mon Jésus | — | disant : Mon Jésus | image : deux-points
+p. 101 | je vous le sacrifie possédez-le | — | sacrifie : possédez-le | image : deux-points
+toutes | (appels de note, 1 à 3 par page) | — | ¹ à ⁶⁷ | notes numérotées de suite dans la pièce, texte inchangé

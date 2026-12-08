@@ -4,12 +4,13 @@
  */
 import { jourDu, type Jour } from '../calendrier.ts';
 import { db } from '../db.ts';
-import type { Pratique, Texte } from '../types.ts';
+import type { FetePerso, Pratique, Texte } from '../types.ts';
 import { vivantSelon } from '../vivant.svelte.ts';
 import { dimensionsEffectives } from '../dimensions.ts';
 import { chargerProgramme } from './charger.ts';
 import { chargerClassements, chargerCycles, chargerVocabulaire } from './dimensions.ts';
 import { journee } from './journee.ts';
+import { datesDuProfil } from './quand.ts';
 import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Vocabulaire } from './types.ts';
 
 export function journeeVivante(date: () => string) {
@@ -32,6 +33,9 @@ export function journeeVivante(date: () => string) {
 	const pratiques = vivantSelon(() => () => db.pratiques.toArray(), [] as Pratique[]);
 	const reglages = vivantSelon(() => () => db.programme.toArray(), [] as ReglageProgramme[]);
 	const textes = vivantSelon(() => () => db.textes.toArray(), [] as Texte[]);
+	// dates du profil spirituel (baptême…) : ancres `{ profil }` des dévotions à jours comptés
+	const fetes = vivantSelon(() => () => db.fetes.toArray(), [] as FetePerso[]);
+	const profil = $derived(datesDuProfil(fetes.v));
 	const parId = $derived(new Map(textes.v.filter((t) => !t.supprimeLe).map((t) => [t.id, t])));
 	const corps = (id: string) => parId.get(id)?.corps;
 	const dimensions = (id: string) => {
@@ -42,7 +46,7 @@ export function journeeVivante(date: () => string) {
 		const d = date();
 		if (!programme || !textes.v.length) return null;
 		const j = jour?.date === d ? jour : { date: d };
-		return journee(programme, { jour: j, pratiques: pratiques.v, corps, reglages: reglages.v, cycles, dimensions, vocabulaire });
+		return journee(programme, { jour: j, pratiques: pratiques.v, corps, reglages: reglages.v, cycles, dimensions, vocabulaire, profil });
 	});
 	return {
 		get jr() {

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { appliquerReglages, journee } from './journee.ts';
-import { vaut } from './quand.ts';
+import { datesDuProfil, vaut } from './quand.ts';
+import type { FetePerso } from '../types.ts';
 import { couper, extraire, fragments, partIncluse } from './texte.ts';
 import type { Journee, Programme } from './types.ts';
 import { CALENDRIER, corps, CYCLES, dimensions, PLAN, PROGRAMME, VOCABULAIRE } from './donnees-de-test.ts';
@@ -48,6 +49,44 @@ describe('quand', () => {
 		expect(vaut({ dates: ['03-27'] }, j)).toBe(true);
 		expect(vaut({ semaines_du_mois: [4] }, j)).toBe(true);
 	});
+	it('autour : jours comptés avant ou après une ancre (premier vendredi, jour du mois, fête fixe)', () => {
+		const vendredi = { ancre: { rang: 1, jour_semaine: 5 }, de: -9, a: -1 };
+		const jours = (q: Parameters<typeof vaut>[0], de: string, a: string) => {
+			const out: string[] = [];
+			for (let d = new Date(de + 'T12:00:00'); d <= new Date(a + 'T12:00:00'); d.setDate(d.getDate() + 1)) {
+				const date = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+				if (vaut(q, { date })) out.push(date);
+			}
+			return out;
+		};
+		// premier vendredi le 1er janvier 2027 : la neuvaine passe d'une année à l'autre
+		expect(jours({ autour: vendredi }, '2026-12-15', '2027-01-10')).toEqual([
+			'2026-12-23',
+			'2026-12-24',
+			'2026-12-25',
+			'2026-12-26',
+			'2026-12-27',
+			'2026-12-28',
+			'2026-12-29',
+			'2026-12-30',
+			'2026-12-31'
+		]);
+		expect(jours({ autour: { ancre: { jour: 1 }, de: 0, a: 8 } }, '2027-02-25', '2027-03-12')[0]).toBe('2027-03-01');
+		expect(jours({ autour: { ancre: { jour: 1 }, de: 0, a: 8 } }, '2027-02-25', '2027-03-12')).toHaveLength(9);
+		// les cinq dimanches avant le 13 août 2027
+		expect(jours({ jours_semaine: [0], autour: { ancre: '08-13', de: -35, a: -1 } }, '2027-06-01', '2027-09-01')).toEqual([
+			'2027-07-11',
+			'2027-07-18',
+			'2027-07-25',
+			'2027-08-01',
+			'2027-08-08'
+		]);
+		// fête fixe au début de janvier : la fenêtre commence l'année civile d'avant
+		expect(jours({ jours_semaine: [0], autour: { ancre: '01-06', de: -14, a: -1 } }, '2026-12-01', '2027-01-10')).toEqual([
+			'2026-12-27',
+			'2027-01-03'
+		]);
+	});
 });
 
 describe('journee()', () => {
@@ -87,17 +126,24 @@ describe('journee()', () => {
 
 	it('prière du matin : Salve après l’invocation à la Vierge, Crux ave et agonisants à la fin', () => {
 		const s = (ligne(calculer('2026-12-01'), 'prog:priere-du-matin')?.sections ?? [])
-			.filter((x) => x.genre !== 'editorial')
+			.filter((x) => x.genre !== 'editorial' && x.genre !== 'partie')
 			.map((x) => x.texte);
 		expect(s).toEqual([
 			'paroissien:priere-du-matin',
+			// décision du 26 nov. : l'oraison de Prime à la place du paragraphe d'offrande du Paroissien
+			'thesaurisons:oraison-de-prime',
+			'paroissien:priere-du-matin',
+			// décision du 2 déc. : les trois Ave de saint Alphonse après l'Ave, comme le soir (Beringer n° 444)
+			'beringer:trois-ave-immaculee-conception',
+			'paroissien:priere-du-matin',
 			'beringer:salve-regina',
 			'paroissien:priere-du-matin',
-			// l'offrande, composée à l'affichage : les actes du livret, chacun sous son titre
-			'jardin:intention-d-indulgences',
-			'jardin:acte-de-soumission-a-la-volonte-de-dieu',
+			// l'offrande, composée à l'affichage, chacun sous son titre ; depuis le 26 nov., des textes indulgenciés ou
+			// prescrits à la place de l'intention d'indulgences, de l'acte de soumission et de la recommandation du livret
+			'desgenettes:acte-d-offrande-pour-les-indulgences',
+			'thesaurisons:suscipe',
 			'jardin:acte-d-intention-de-communion-spirituelle-perpetuelle',
-			'jardin:acte-de-recommandation-des-ames-rencontrees',
+			'ench1952:entre-vos-mains-saint-edmond',
 			'jardin:devoir-envers-l-eglise-et-ses-ministres',
 			'jardin:devoir-envers-la-famille',
 			'jardin:devoir-envers-la-patrie',
@@ -105,7 +151,9 @@ describe('journee()', () => {
 			'jardin:devoir-envers-moi-meme',
 			undefined, // champ des intentions
 			'jahenny:scapulaire-benediction-protection',
-			'jardin:priere-pour-les-agonisants'
+			'jardin:priere-pour-les-agonisants',
+			// du 1er au 9 du mois : l'offrande de la neuvaine de réparation (Beringer n° 671)
+			'beringer:neuvaine-reparation-sacre-coeur'
 		]);
 	});
 
@@ -245,5 +293,742 @@ describe('contexte dévotionnel et couverture (lot « Dimensions »)', () => {
 		const a = calculer('2026-12-04');
 		expect(a.contexte.objets).toEqual([]);
 		expect(a.lignes).toEqual(avec('2026-12-04').lignes);
+	});
+});
+
+describe('prières de sainte Gertrude dans la dévotion du jour (demande du 22 nov.)', () => {
+	const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+	it('une seule par jour, du thème du jour, et toutes reviennent au fil des semaines', () => {
+		const vues = new Map<string, Set<string>>();
+		for (const j of CALENDRIER) {
+			const k = new Date(j.date + 'T12:00:00').getDay();
+			const l = ligne(calculer(j.date), `prog:devotion-${JOURS[k]}`);
+			if (!l) continue;
+			const g = l.sections.filter((s) => s.texte?.startsWith('gertrude:'));
+			expect(g, j.date).toHaveLength(1);
+			if (!vues.has(JOURS[k])) vues.set(JOURS[k], new Set());
+			vues.get(JOURS[k])!.add(g[0].texte!);
+		}
+		expect([...vues.values()].map((v) => v.size)).toEqual([3, 2, 4, 2, 1, 8, 6]);
+		// le salut des plaies est dit chaque jour dans les quinze oraisons (décision du 4 déc.) : il a quitté la roue
+		expect(vues.get('vendredi')).not.toContain('gertrude:salut-plaies');
+		expect(vues.get('vendredi')).toContain('gertrude:autre-salut-plaies');
+		expect(vues.get('samedi')).toContain('gertrude:salutation-d-or');
+	});
+});
+
+describe('salut des plaies de sainte Gertrude chaque jour (décision du 4 déc. 2026)', () => {
+	const CONSIGNE = '*À dire cinq fois par jour (promesse de Notre-Seigneur à sainte Gertrude).*';
+	it('dit les 364 jours, une seule fois, à la fin des quinze oraisons, après la consigne', () => {
+		expect(CALENDRIER).toHaveLength(364);
+		for (const j of CALENDRIER) {
+			const jr = calculer(j.date);
+			const apports = jr.lignes.flatMap((l) => l.sections.filter((s) => s.texte === 'gertrude:salut-plaies').map(() => l.id));
+			expect(apports, j.date).toEqual(['prog:brigitte']);
+			const sections = ligne(jr, 'prog:brigitte')!.sections;
+			const k = sections.findIndex((s) => s.texte === 'gertrude:salut-plaies');
+			expect(k, j.date).toBe(sections.length - 1);
+			expect(sections[k - 1], j.date).toMatchObject({ genre: 'editorial', contenu: CONSIGNE });
+			expect(sections[k - 2]?.texte, j.date).toBe('jardin:les-quinze-oraisons-de-sainte-brigitte');
+		}
+	});
+	it('la consigne n’ajoute aucun mot au texte sourcé : la pièce entière, telle quelle', () => {
+		const s = ligne(calculer('2026-12-04'), 'prog:brigitte')!.sections.find((x) => x.texte === 'gertrude:salut-plaies')!;
+		expect(s.genre).toBe('texte');
+		expect(s.extrait).toBeUndefined();
+		expect(corps('gertrude:salut-plaies')).toContain('dites cinq fois par jour pendant trois ans cette prière');
+		expect(corps('gertrude:salut-plaies')).not.toContain('À dire cinq fois');
+	});
+});
+
+describe('archiconfréries intégrées (décisions du 22 nov.)', () => {
+	const textes = (date: string, id: string) => (ligne(calculer(date), id)?.sections ?? []).map((s) => s.texte);
+	it('âmes du purgatoire : la prière du jour chaque soir, sauf le lundi', () => {
+		expect(textes('2026-12-01', 'prog:priere-du-soir')).toContain('beringer:ames-purgatoire-mardi');
+		expect(textes('2026-11-30', 'prog:priere-du-soir').some((t) => t?.startsWith('beringer:ames-purgatoire'))).toBe(false);
+	});
+	it('premier vendredi : prière réparatrice et rénovation de la Garde d’honneur', () => {
+		expect(textes('2026-12-04', 'prog:devotion-vendredi')).toEqual(
+			expect.arrayContaining(['garde1886:priere-reparatrice', 'garde1886:renovation-enrolement'])
+		);
+		expect(textes('2026-12-11', 'prog:devotion-vendredi')).not.toContain('garde1886:priere-reparatrice');
+	});
+	it('août : la louange du jour (Desgenettes) dans la dévotion du jour', () => {
+		const l = ligne(calculer('2027-08-03'), 'prog:devotion-mardi');
+		expect(l?.sections.find((s) => s.texte === 'desgenettes:louanges-de-la-semaine')?.extrait?.section).toBe('## Le mardi.');
+		expect(textes('2027-07-06', 'prog:devotion-mardi')).not.toContain('desgenettes:louanges-de-la-semaine');
+	});
+	it('février et fête de la Sainte Famille ; consécrations le jour de leur fête', () => {
+		expect(textes('2027-02-03', 'prog:priere-du-soir')).toContain('beringer:a-la-sainte-famille');
+		expect(textes('2027-01-10', 'prog:priere-du-soir')).toContain('beringer:a-la-sainte-famille');
+		expect(textes('2027-06-04', 'prog:priere-du-matin')).toContain('garde1886:consecration-coeur-de-jesus');
+		expect(textes('2027-08-22', 'prog:priere-du-matin')).toContain('desgenettes:oraison-consecration-coeur-de-marie');
+		expect(textes('2027-02-09', 'prog:priere-du-matin')).toContain('janvier:consecration-archiconfrerie');
+		expect(textes('2027-02-10', 'prog:priere-du-matin')).not.toContain('janvier:consecration-archiconfrerie');
+	});
+});
+
+describe('neuvaine à la très sainte Trinité (demande du 26 nov.)', () => {
+	const ID = 'prog:neuvaine-trinite';
+	const ORDINAUX = ['Premier', 'Deuxième', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième', 'Neuvième'];
+	const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+	it('tombe sur neuf jours, du samedi vigile de la Pentecôte au dimanche de la Trinité', () => {
+		expect(jours).toEqual([
+			'2027-05-15',
+			'2027-05-16',
+			'2027-05-17',
+			'2027-05-18',
+			'2027-05-19',
+			'2027-05-20',
+			'2027-05-21',
+			'2027-05-22',
+			'2027-05-23'
+		]);
+		expect(jourDe('2027-05-15').office).toBe('Vigile de la Pentecôte');
+		expect(jourDe('2027-05-23').office).toBe('Très Sainte Trinité');
+	});
+	it('chaque date porte son jour de la neuvaine ; la consécration de dom Marmion le jour de la Trinité seulement', () => {
+		jours.forEach((date, k) => {
+			const sections = ligne(calculer(date), ID)!.sections;
+			const titres = sections.filter((s) => s.genre === 'editorial').map((s) => s.contenu);
+			expect(titres, date).toEqual([expect.stringMatching(new RegExp(`^### ${ORDINAUX[k]} jour de la neuvaine`))]);
+			const textes = sections.map((s) => s.texte);
+			expect(textes, date).toEqual(
+				expect.arrayContaining([
+					'beringer:trinite-adoration-action-de-graces',
+					'beringer:trinite-trois-offrandes',
+					'beringer:trinite-toute-puissance'
+				])
+			);
+			expect(textes.includes('thibaut:marmion-consecration-trinite'), date).toBe(k === 8);
+		});
+	});
+});
+
+const ORDINAUX = ['Premier', 'Deuxième', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième', 'Neuvième'];
+const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+/** Les n jours qui précèdent une date (AAAA-MM-JJ), dans l'ordre. */
+const joursAvant = (date: string, n: number) =>
+	Array.from({ length: n }, (_, k) => {
+		const d = new Date(date + 'T12:00:00');
+		d.setDate(d.getDate() - n + k);
+		return iso(d);
+	});
+
+describe('neuvaine au Sacré-Cœur avant le premier vendredi (Petit bréviaire, demande du 26 nov.)', () => {
+	const ID = 'prog:neuvaine-premier-vendredi';
+	const premiersVendredis = CALENDRIER.filter((j) => {
+		const d = new Date(j.date + 'T12:00:00');
+		return d.getDay() === 5 && d.getDate() <= 7;
+	}).map((j) => j.date);
+	const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+	it('les neuf jours qui finissent le jeudi, veille de chaque premier vendredi de 2026-2027', () => {
+		expect(premiersVendredis).toHaveLength(12);
+		const fin = CALENDRIER[CALENDRIER.length - 1].date;
+		const attendus = [...premiersVendredis, '2027-12-03']
+			.flatMap((v) => joursAvant(v, 9))
+			.filter((d) => d >= CALENDRIER[0].date && d <= fin);
+		expect(jours).toEqual(attendus);
+		expect(jours.slice(0, 5)).toEqual(['2026-11-29', '2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03']);
+		expect(jours.slice(-4)).toEqual(['2027-11-24', '2027-11-25', '2027-11-26', '2027-11-27']);
+	});
+	it('chaque date porte son jour ; amende honorable et consécration le neuvième jour seulement', () => {
+		for (const v of premiersVendredis.slice(1)) {
+			joursAvant(v, 9).forEach((date, k) => {
+				const sections = ligne(calculer(date), ID)!.sections;
+				const titres = sections.filter((s) => s.genre === 'editorial').map((s) => s.contenu);
+				expect(titres[0], date).toMatch(new RegExp(`^### ${ORDINAUX[k]} jour de la neuvaine`));
+				const textes = sections.filter((s) => s.genre === 'texte');
+				expect(textes[0].texte, date).toBe('breviaire-sc:neuvaine');
+				expect(
+					textes.slice(1).map((s) => s.extrait?.section),
+					date
+				).toEqual(k === 8 ? ['## ∗ Amende honorable au Sacré-Cœur', '## ∗ Consécration au Sacré-Cœur de Jésus'] : []);
+				expect(new Date(date + 'T12:00:00').getDay() === 4 || k < 8, date).toBe(true);
+			});
+		}
+	});
+});
+
+describe('neuvaine de la sainte Face (Janvier 1895), avant la fête de saint Pierre', () => {
+	const ID = 'prog:neuvaine-sainte-face';
+	const ROMAINS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'];
+	it('du 20 au 28 juin, chaque jour sa méditation, l’ouverture et les prières du premier jour', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-06-29', 9));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			const jourDuLivre = s.filter((x) => x.extrait?.section?.startsWith('## ')).map((x) => x.extrait!.section);
+			expect(jourDuLivre, date).toEqual([expect.stringMatching(new RegExp(`^## ${ROMAINS[k]}e?r? jour\\. `))]);
+			expect(
+				s.some((x) => x.extrait?.de === 'Seigneur, je veux rechercher votre Face'),
+				date
+			).toBe(k > 0);
+			expect(
+				s.some((x) => x.extrait?.section === '### Prières'),
+				date
+			).toBe(k > 0 && k < 8);
+			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait), date).not.toContain('Voir le Ier jour');
+		});
+	});
+});
+
+describe('dimanches de saint Jean Berchmans et de saint Stanislas Kostka (Jardin de l’âme)', () => {
+	const dimanches = (id: string) => CALENDRIER.filter((j) => ligne(calculer(j.date), id)).map((j) => j.date);
+	const titre = (date: string, id: string) => ligne(calculer(date), id)!.sections.find((s) => s.genre === 'editorial')?.contenu;
+	it('les cinq dimanches avant le 13 août 2027, chacun son rang', () => {
+		const d = dimanches('prog:cinq-dimanches-berchmans');
+		expect(d).toEqual(['2027-07-11', '2027-07-18', '2027-07-25', '2027-08-01', '2027-08-08']);
+		expect(d.map((x) => titre(x, 'prog:cinq-dimanches-berchmans'))).toEqual([
+			'### Premier dimanche',
+			'### Deuxième dimanche',
+			'### Troisième dimanche',
+			'### Quatrième dimanche',
+			'### Cinquième et dernier dimanche'
+		]);
+	});
+	it('les dix dimanches avant le 13 novembre 2027', () => {
+		const d = dimanches('prog:dix-dimanches-stanislas');
+		expect(d).toHaveLength(10);
+		expect(d[0]).toBe('2027-09-05');
+		expect(d[9]).toBe('2027-11-07');
+		expect(d.every((x) => new Date(x + 'T12:00:00').getDay() === 0)).toBe(true);
+		expect(titre(d[0], 'prog:dix-dimanches-stanislas')).toBe('### Premier dimanche');
+		expect(titre(d[9], 'prog:dix-dimanches-stanislas')).toBe('### Dixième et dernier dimanche');
+	});
+});
+
+describe('neuvaine à saint François d’Assise (Québec 1867), du 25 septembre au 3 octobre', () => {
+	const ID = 'prog:neuvaine-saint-francois';
+	it('chaque jour : l’hymne, la vertu du jour sans les renvois, le répons de la fin', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-10-04', 9));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(
+				s.map((x) => x.extrait?.section?.split('.')[0]),
+				date
+			).toEqual(['## Au commencement de chaque exercice', `## ${k + 1}${k ? 'e' : 'er'} jour`, '## A la fin de chaque exercice']);
+			for (const x of s) {
+				const t = extraire(corps(x.texte!)!, x.extrait)!;
+				expect(t, date).toBeTruthy();
+				expect(t, date).not.toMatch(/page 3[79]\./);
+			}
+		});
+	});
+});
+
+describe('neuvaine pour la fête de saint Joseph (Confrérie de Montréal), du 10 au 18 mars', () => {
+	const ID = 'prog:neuvaine-saint-joseph-montreal';
+	const ORD = ['Premier', 'Deuxième', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième', 'Neuvième'];
+	it('la prière préparatoire, puis la vertu du jour', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-03-19', 9));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(
+				s.map((x) => x.extrait?.section?.split('.')[0]),
+				date
+			).toEqual(['## Prière préparatoire', `## ${ORD[k]} jour`]);
+			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait), date).toBeTruthy();
+		});
+	});
+});
+
+describe('neuvaine à saint François-Xavier (Québec 1880), aux dates de Beringer : 4-12 mars, veille le 3', () => {
+	it('la veille, la considération préparatoire ; puis neuf jours (4-12 mars 2027) : considération du jour, prières, litanies', () => {
+		const ID = 'prog:neuvaine-saint-francois-xavier';
+		const JOURS = ['Premier', 'Second', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième', 'Dernier'];
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-03-13', 10));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			const attendu = k === 0 ? ['## Considération pour la veille de la neuvaine'] : [`## ${JOURS[k - 1]} jour`, undefined, undefined];
+			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual(attendu);
+			if (k > 0) expect(s.slice(1).map((x) => x.texte), date).toEqual(['xavier1880:prieres-neuvaine', 'xavier1880:litanies-saint-francois-xavier']);
+			const t = extraire(corps(s[0].texte!)!, s[0].extrait)!;
+			expect(t, date).toBeTruthy();
+			expect(t, date).not.toMatch(/page 41/);
+		});
+	});
+});
+
+describe('neuvaine à saint Joseph pour une grâce particulière (Confrérie de Montréal), sans date', () => {
+	it('recueil de circonstance : la pièce a ses neuf jours, mais n’entre dans aucune journée', () => {
+		const ID = 'confreriejoseph:neuvaine-grace-particuliere';
+		const t = corps(ID)!;
+		expect(t.match(/^## .*$/gm)).toEqual([
+			'## Prière préparatoire',
+			...['Ier', 'IIe', 'IIIe', 'IVe', 'Ve', 'VIe', 'VIIe', 'VIIIe', 'IXe'].map((n) => expect.stringMatching(new RegExp(`^## ${n} jour\\. Saint Joseph`)))
+		]);
+		for (const j of CALENDRIER) {
+			const jr = calculer(j.date);
+			expect([...jr.lignes, ...jr.lectures].some((l) => l.sections.some((x) => x.texte === ID)), j.date).toBe(false);
+		}
+	});
+});
+
+describe('neuvaine au Saint-Esprit de saint Alphonse (Tournois 1897), de l’Ascension à la vigile de la Pentecôte', () => {
+	it('dix jours, 6-15 mai 2027 : une méditation par jour, dans l’ordre', () => {
+		const ID = 'prog:neuvaine-saint-esprit';
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-05-16', 10));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual([`## ${k + 1}${k ? 'e' : 're'} méditation`]);
+			expect(extraire(corps(s[0].texte!)!, s[0].extrait), date).toMatch(/### Affections et prières/);
+		});
+	});
+});
+
+describe('méditations de l’Avent de saint Alphonse (Tournois 1897), demande du 28 nov.', () => {
+	const ID = 'prog:meditations-avent';
+	const JOURS = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
+	const rang = (t: string) => `${t[3]}${t[3] === '1' ? 'er' : 'e'}`;
+	const lecture = (date: string) => calculer(date).lectures.find((l) => l.id === ID);
+	it('une méditation par jour du temporal, dans l’ordre du livre, jusqu’à la neuvaine de Noël', () => {
+		const jours = CALENDRIER.filter((j) => lecture(j.date) && j.date < '2026-12-16');
+		// 2026 : du 1er dimanche (29 nov.) au 3e mardi (15 déc.) ; le 3e mercredi tombe le 16, 1er jour de la neuvaine
+		expect(jours.map((j) => j.date)).toEqual(joursAvant('2026-12-16', 17));
+		for (const j of jours) {
+			const s = lecture(j.date)!.sections.filter((x) => x.genre === 'texte');
+			const attendu = `## ${rang(j.tempora!)} ${JOURS[Number(j.tempora!.slice(-1))]}`;
+			expect(s.map((x) => x.extrait?.section?.split('.')[0]), j.date).toEqual([attendu]);
+			expect(extraire(corps(s[0].texte!)!, s[0].extrait), j.date).toMatch(/### Affections et prières/);
+		}
+	});
+	it('dans Lecture › Spirituel, comptée dans « Lectures du jour », et non dans la liste de la journée (décision du 28 nov.)', () => {
+		const jr = calculer('2026-12-06');
+		const l = jr.lectures.find((x) => x.id === ID)!;
+		expect([l.section, l.compte]).toEqual(['spirituel', true]);
+		expect(decodeURIComponent(l.route)).toBe(`/pratique/${ID}`);
+		expect(ligne(jr, ID)).toBeUndefined();
+	});
+	it('du 16 au 24 décembre, la méditation de la neuvaine de Noël, sans ses affections (déjà dans la neuvaine du plan)', () => {
+		const jours = CALENDRIER.filter((j) => j.date >= '2026-12-16' && lecture(j.date)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2026-12-25', 9));
+		jours.forEach((date, k) => {
+			const s = lecture(date)!.sections.filter((x) => x.genre === 'texte');
+			expect(s.map((x) => [x.texte, x.extrait?.section?.split(',')[0]]), date).toEqual([
+				['liguori:meditations-neuvaine-noel', `## ${k + 1}${k ? 'e' : 're'} Méditation`]
+			]);
+			const m = extraire(corps(s[0].texte!)!, s[0].extrait)!;
+			expect(m, date).not.toMatch(/Affections/);
+			// une citation commune (Is., 9, 6) au plus : aucun texte repris
+			expect(partIncluse(fragments(m), fragments(corps('liguori:neuvaine-de-noel')!)), date).toBeLessThan(0.02);
+		});
+		expect(lecture('2026-12-25')).toBeUndefined();
+	});
+	it('quand l’Avent commence tard, le temporal s’arrête aussi au 16 décembre', () => {
+		const tard = { ...jourDe('2026-12-16'), tempora: 'Adv2-6' };
+		const jr = journee(PROGRAMME, { jour: tard, pratiques: PLAN, corps });
+		const s = jr.lectures.find((l) => l.id === ID)!.sections.filter((x) => x.genre === 'texte');
+		expect(s.map((x) => x.texte)).toEqual(['liguori:meditations-neuvaine-noel']);
+	});
+});
+
+describe('méditations de Noël et de l’Épiphanie de saint Alphonse (Tournois 1897), demande du 2 déc.', () => {
+	const ID = 'prog:meditations-noel-epiphanie';
+	const lecture = (date: string) => calculer(date).lectures.find((l) => l.id === ID);
+	const MOIS: Record<string, string> = { '12': 'décembre', '01': 'janvier' };
+	it('une méditation par jour à partir du 25 décembre, datée comme dans le livre, avec ses affections', () => {
+		const jours = CALENDRIER.filter((j) => lecture(j.date)).map((j) => j.date);
+		expect(jours[0]).toBe('2026-12-25');
+		expect(jours.at(-1)).toBe('2027-01-13');
+		expect(jours).toHaveLength(20);
+		for (const date of jours) {
+			const l = lecture(date)!;
+			expect([l.section, l.compte]).toEqual(['spirituel', true]);
+			const s = l.sections.filter((x) => x.genre === 'texte');
+			const jour = Number(date.slice(8));
+			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual([
+				`## ${jour}${jour === 1 ? 'er' : ''} ${MOIS[date.slice(5, 7)]}`
+			]);
+			expect(extraire(corps(s[0].texte!)!, s[0].extrait), date).toMatch(/### Affections et prières/);
+		}
+		expect(ligne(calculer('2026-12-25'), ID)).toBeUndefined();
+	});
+	it('ne commence qu’après la neuvaine de Noël, sans recouvrir la méditation de l’Avent', () => {
+		expect(lecture('2026-12-24')).toBeUndefined();
+		expect(lecture('2027-01-14')).toBeUndefined();
+		const ids = (date: string) => calculer(date).lectures.map((l) => l.id);
+		expect(ids('2026-12-25')).not.toContain('prog:meditations-avent');
+	});
+});
+
+describe('neuvaine à sainte Anne (Montréal 1878), du 17 au 25 juillet', () => {
+	it('chaque jour sa considération, sans les renvois, puis les prières de la fin', () => {
+		const ID = 'prog:neuvaine-sainte-anne';
+		const ORD = ['Premier', 'Second', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième', 'Neuvième'];
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-07-26', 9));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual([`## ${ORD[k]} jour`, '## Prières que l’on doit faire chaque jour à la fin des Exercices de la Neuvaine'.replace('’', "'")]);
+			for (const x of s) {
+				const t = extraire(corps(x.texte!)!, x.extrait)!;
+				expect(t, date).toBeTruthy();
+				expect(t, date).not.toMatch(/Voir à la fin/i);
+			}
+		});
+	});
+});
+
+describe('neuvaine au Très Saint Sacrement (Montréal), les neuf jours qui finissent la veille de la Fête-Dieu', () => {
+	it('18-26 mai 2027 ; le 1er jour en entier, ensuite le début et la fin du 1er jour autour de la prière du jour', () => {
+		const ID = 'prog:neuvaine-fete-dieu';
+		const ORD = ['Ier', 'IIème', 'IIIème', 'IVème', 'Vième', 'VIème', 'VIIème', 'VIIIème', 'IXème'];
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-05-27', 9));
+		expect(jourDe('2027-05-27').tempora).toBe('Pent01-4');
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			const titres = s.map((x) => x.extrait!.section);
+			if (k === 0) expect(titres, date).toEqual(['## Ier jour']);
+			else
+				expect(titres, date).toEqual([
+					'## Ier jour',
+					`## ${ORD[k]} jour`,
+					'## Ier jour',
+					...(k === 8 ? ['## Prière pour la Cloture de la Neuvaine'] : [])
+				]);
+			for (const x of s) {
+				const t = extraire(corps(x.texte!)!, x.extrait)!;
+				expect(t, date).toBeTruthy();
+				if (k > 0) expect(t, date).not.toMatch(/etc\.\*/);
+			}
+		});
+	});
+});
+
+describe('triduums des trois fêtes de saint Joseph (Confrérie de Montréal)', () => {
+	const ID = 'prog:triduums-saint-joseph';
+	const parties = (date: string) =>
+		ligne(calculer(date), ID)!
+			.sections.filter((s) => s.genre === 'texte')
+			.map((s) => `${s.extrait?.section?.split('.')[0]} ${s.extrait?.de ? 'jour' : 'triduum'}`);
+	it('Fiançailles, 19 mars, Patronage : trois jours, puis la prière du jour de la fête', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual([
+			'2026-12-31',
+			'2027-01-01',
+			'2027-01-02',
+			'2027-01-03',
+			'2027-03-16',
+			'2027-03-17',
+			'2027-03-18',
+			'2027-03-19',
+			'2027-04-11',
+			'2027-04-12',
+			'2027-04-13',
+			'2027-04-14'
+		]);
+		expect(parties('2027-01-01')).toEqual(['## I triduum']);
+		expect(parties('2027-01-03')).toEqual(['## I jour']);
+		expect(parties('2027-03-17')).toEqual(['## II triduum']);
+		expect(parties('2027-03-19')).toEqual(['## II jour']);
+		expect(parties('2027-04-12')).toEqual(['## III triduum']);
+		expect(jourDe('2027-04-14').office).toMatch(/^Patronage de S\. Joseph/);
+		expect(parties('2027-04-14')).toEqual(['## III jour']);
+		for (const d of jours)
+			for (const s of ligne(calculer(d), ID)!.sections.filter((x) => x.genre === 'texte'))
+				expect(extraire(corps(s.texte!)!, s.extrait), d).toBeTruthy();
+	});
+});
+
+describe('neuvaine de réparation au Sacré-Cœur, du 1er au 9 de chaque mois (Beringer n° 671)', () => {
+	it('l’offrande à la fin de la prière du matin, les jours 1 à 9 de chaque mois seulement', () => {
+		const jours = CALENDRIER.filter((j) =>
+			ligne(calculer(j.date), 'prog:priere-du-matin')!.sections.some((s) => s.texte === 'beringer:neuvaine-reparation-sacre-coeur')
+		).map((j) => j.date);
+		expect(jours.length).toBe(12 * 9);
+		expect(jours.every((d) => Number(d.slice(8)) <= 9)).toBe(true);
+		expect(jours.slice(0, 9)).toEqual(Array.from({ length: 9 }, (_, k) => `2026-12-0${k + 1}`));
+	});
+});
+
+describe('lot B des archiconfréries intégré (décisions du 26 nov.)', () => {
+	const sections = (date: string, id: string) => ligne(calculer(date), id)?.sections ?? [];
+	it('chapelet : le fruit propre de chaque mystère après chaque dizaine', () => {
+		const s = sections('2026-11-30', 'prog:chapelet'); // lundi : mystères joyeux
+		const fruits = s.filter((x) => x.texte === 'rosairevivant1841:fruits-des-quinze-mysteres').map((x) => x.extrait?.section);
+		expect(fruits).toEqual([
+			'## Premier mystère joyeux',
+			'## Second mystère joyeux',
+			'## Troisième mystère joyeux',
+			'## Quatrième mystère joyeux',
+			'## Cinquième mystère joyeux'
+		]);
+		// chaque fruit suit sa dizaine : il vient après la prière de fin de dizaine, et avant la dizaine suivante
+		const k = s.findIndex((x) => x.texte === 'rosairevivant1841:fruits-des-quinze-mysteres');
+		expect(s.slice(0, k).some((x) => x.texte === 'fsspx:o-mon-jesus-fatima')).toBe(true);
+		expect(
+			sections('2026-12-01', 'prog:chapelet').find((x) => x.texte === 'rosairevivant1841:fruits-des-quinze-mysteres')?.extrait?.section
+		).toBe('## Premier mystère douloureux');
+	});
+	// Signalement du 3 déc. (« les mystères sont en double ») : Montfort annonce le mystère avant la dizaine ; le fruit du
+	// Rosaire-Vivant, dit après, ne le réannonce pas (ni titre « Premier mystère joyeux », ni intitulé du manuel).
+	it('chapelet : chaque mystère annoncé une seule fois, toute l’année', () => {
+		const ANNONCE = /^#+ (\d+° |\S+ mystère (joyeux|douloureux|glorieux)\b)/;
+		for (const { date } of CALENDRIER) {
+			const s = sections(date, 'prog:chapelet');
+			const lignes = s
+				.map((x) => (x.genre === 'texte' ? extraire(corps(x.texte!)!, x.extrait) : (x.contenu ?? '')) ?? '')
+				.flatMap((t) => t.split('\n'));
+			const annonces = lignes.filter((l) => ANNONCE.test(l));
+			expect(annonces, date).toHaveLength(5);
+			expect(new Set(annonces).size, date).toBe(5);
+			expect(annonces.filter((l) => !/^### \d+° /.test(l)), date).toEqual([]);
+			const fruits = s.filter((x) => x.texte === 'rosairevivant1841:fruits-des-quinze-mysteres');
+			expect(fruits, date).toHaveLength(5);
+			for (const f of fruits) expect(extraire(corps(f.texte!)!, f.extrait), date).toMatch(/^\*Fruit d[eu] [Mm]ystère :\*/);
+		}
+	});
+	it('mercredi, mardi, juillet et fête du saint Nom', () => {
+		const t = (d: string, id: string) => sections(d, id).map((x) => x.texte);
+		expect(t('2026-12-02', 'prog:devotion-mercredi')).toContain('cordonjoseph1871:souvenez-vous-a-saint-joseph');
+		expect(t('2026-12-01', 'prog:devotion-mardi')).toContain('janvier:priere-de-pie-ix-sainte-face');
+		expect(t('2027-07-02', 'prog:devotion-vendredi')).toContain('beringer:offrande-du-precieux-sang');
+		expect(t('2027-06-04', 'prog:devotion-vendredi')).not.toContain('beringer:offrande-du-precieux-sang');
+		expect(t('2027-01-03', 'prog:saint-nom-de-jesus')).toContain('saintnom1899:petit-office-saint-nom-de-jesus');
+		expect(ligne(calculer('2027-01-04'), 'prog:saint-nom-de-jesus')).toBeUndefined();
+	});
+});
+
+describe('lot A des archiconfréries intégré (décisions du 26 nov.)', () => {
+	const t = (date: string, id: string) => (ligne(calculer(date), id)?.sections ?? []).map((s) => s.texte);
+	const PREPARATION = [
+		'lefebvre1870:protestation-pour-bien-mourir',
+		'lefebvre1870:testament-spirituel-saint-charles',
+		'lefebvre1870:priere-saint-vincent-ferrier-bonne-mort',
+		'lefebvre1870:autre-testament-spirituel',
+		'lefebvre1870:priere-sainte-gertrude-ave-candidum'
+	];
+	it('vendredi : les litanies de la Passion et des Sept-Douleurs (Lefebvre) entrent dans la roue, une par semaine', () => {
+		const vendredis = ['2026-12-04', '2026-12-11', '2026-12-18', '2026-12-25', '2027-01-01', '2027-01-08', '2027-01-15', '2027-01-22'];
+		const vues = new Set(vendredis.flatMap((d) => t(d, 'prog:devotion-vendredi')).filter((x) => x?.includes('litanies')));
+		expect(vues).toEqual(
+			new Set([
+				'beringer:litanies-sacre-coeur',
+				'jardin:litanies-de-notre-dame-des-sept-douleurs',
+				'lefebvre1870:litanies-de-la-passion',
+				'lefebvre1870:litanies-notre-dame-des-sept-douleurs'
+			])
+		);
+		for (const d of vendredis) expect(t(d, 'prog:devotion-vendredi').filter((x) => x?.includes('litanies'))).toHaveLength(1);
+	});
+	it('premier vendredi : un texte de préparation à la mort, qui change chaque mois', () => {
+		const premiers = ['2026-12-04', '2027-01-01', '2027-02-05', '2027-03-05', '2027-04-02'];
+		const choisis = premiers.map((d) => t(d, 'prog:devotion-vendredi').filter((x) => PREPARATION.includes(x ?? '')));
+		for (const c of choisis) expect(c).toHaveLength(1);
+		expect(new Set(choisis.flat())).toEqual(new Set(PREPARATION));
+		expect(t('2026-12-11', 'prog:devotion-vendredi').some((x) => PREPARATION.includes(x ?? ''))).toBe(false);
+		expect(t('2026-12-04', 'prog:devotion-vendredi')).toEqual(t('2026-12-04', 'prog:devotion-vendredi')); // déterministe
+	});
+	it('novembre : les âmes les plus oubliées et la délivrance des âmes, une semaine sur deux, le soir', () => {
+		const AMES = ['perpetuelsecours1878:ames-les-plus-oubliees', 'precieuxsang1890:priere-delivrance-ames-purgatoire'];
+		const soirs = ['2027-11-02', '2027-11-09', '2027-11-16', '2027-11-23'].map((d) =>
+			t(d, 'prog:priere-du-soir').filter((x) => AMES.includes(x ?? ''))
+		);
+		for (const s of soirs) expect(s).toHaveLength(1);
+		expect(new Set(soirs.flat())).toEqual(new Set(AMES));
+		expect(t('2026-12-01', 'prog:priere-du-soir').some((x) => AMES.includes(x ?? ''))).toBe(false);
+	});
+	it('1er juillet : consécration au Précieux Sang ; fête de N.-D. du Perpétuel-Secours : consécration de l’Archiconfrérie', () => {
+		expect(t('2027-07-01', 'prog:priere-du-matin')).toContain('precieuxsang1890:consecration-au-precieux-sang');
+		expect(t('2027-07-02', 'prog:priere-du-matin')).not.toContain('precieuxsang1890:consecration-au-precieux-sang');
+		// fête « fixée au dimanche qui précède le 24 juin » (manuel de Montréal, 1878, p. 141) : le 20 juin 2027
+		expect(t('2027-06-20', 'prog:priere-du-matin')).toContain('perpetuelsecours1878:consecration-archiconfrerie');
+		expect(t('2027-06-27', 'prog:priere-du-matin')).not.toContain('perpetuelsecours1878:consecration-archiconfrerie');
+		expect(t('2027-06-22', 'prog:priere-du-matin')).not.toContain('perpetuelsecours1878:consecration-archiconfrerie');
+	});
+});
+
+describe('supplique de la Médaille miraculeuse (texte donné par l’utilisateur, 27 nov. 2026), le 27 de chaque mois', () => {
+	const ID = 'prog:supplique-medaille-miraculeuse';
+	it('le 27 de chaque mois seulement, à 17 h 30, sans la rubrique finale dans le texte compté', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours.length).toBeGreaterThanOrEqual(11);
+		for (const d of jours) expect(d.slice(8), d).toBe('27');
+		const l = ligne(calculer(jours[0]), ID)!;
+		const s = l.sections.filter((x) => x.genre === 'texte');
+		expect(s.map((x) => x.texte)).toEqual(['utilisateur:supplique-medaille-miraculeuse']);
+		const t = extraire(corps(s[0].texte!)!, s[0].extrait)!;
+		expect(t.trimEnd().endsWith('dans le Ciel. Ainsi soit-il.')).toBe(true);
+		expect(l.sections.some((x) => x.genre === 'editorial' && x.contenu?.includes('Salve Regina'))).toBe(true);
+	});
+});
+
+describe('neuvaine aux saints Auxiliaires (Hammer 1909, traduction de travail), une ligne pour les quatorze', () => {
+	const ID = 'prog:neuvaine-saints-auxiliaires';
+	const FETES: [string, string][] = [
+		['2026-12-04', 'sainte Barbe'],
+		['2027-02-03', 'saint Blaise'],
+		['2027-04-23', 'saint Georges'],
+		['2027-05-08', 'saint Acace'],
+		['2027-06-02', 'saint Érasme'],
+		['2027-06-15', 'saint Guy'],
+		['2027-07-20', 'sainte Marguerite'],
+		['2027-07-25', 'saint Christophe'],
+		['2027-07-27', 'saint Pantaléon'],
+		['2027-08-08', 'saint Cyriaque'],
+		['2027-09-01', 'saint Gilles'],
+		['2027-09-20', 'saint Eustache'],
+		['2027-10-09', 'saint Denis'],
+		['2027-11-25', 'sainte Catherine'],
+		['2027-12-04', 'sainte Barbe']
+	];
+	const saints = (date: string) =>
+		ligne(calculer(date), ID)
+			?.sections.filter((s) => s.genre === 'texte')
+			.map((s) => s.extrait!.section!);
+	it('les neuf jours avant chaque fête : prière préparatoire, le saint du moment, prière de la fin', () => {
+		const debut = CALENDRIER[0].date;
+		const fin = CALENDRIER[CALENDRIER.length - 1].date;
+		const attendus = new Set(FETES.flatMap(([f]) => joursAvant(f, 9)).filter((d) => d >= debut && d <= fin));
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual([...attendus].sort());
+		for (const [fete, nom] of FETES)
+			for (const date of joursAvant(fete, 9).filter((d) => attendus.has(d))) {
+				const s = saints(date)!;
+				expect(s[0], date).toMatch(/^## Prière préparatoire/);
+				expect(s.at(-1), date).toMatch(/^## Prière pour la fin/);
+				expect(s.some((x) => x.endsWith(nom)), `${date} ${nom}`).toBe(true);
+			}
+		// Acace (Martyrologe du 8 mai) : du 29 avril au 7 mai (décision du 2 déc.)
+		expect(joursAvant('2027-05-08', 9)[0]).toBe('2027-04-29');
+		// recouvrement gardé : Marguerite, Christophe et Pantaléon le 18 juillet
+		expect(saints('2027-07-18')!.length).toBe(5);
+	});
+});
+
+describe('neuvaine aux quatorze saints Auxiliaires, avant l’anniversaire du baptême (profil)', () => {
+	const ID = 'prog:neuvaine-quatorze-auxiliaires';
+	it('sans date de baptême au profil, elle n’entre dans aucune journée', () => {
+		expect(CALENDRIER.filter((j) => ligne(calculer(j.date), ID))).toEqual([]);
+	});
+	it('avec le baptême au 12 janvier : du 3 au 11 janvier, un jour par méditation, la litanie chaque jour', () => {
+		const profil = { bapteme: '01-12' };
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date, PROGRAMME, { profil }), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-01-12', 9));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date, PROGRAMME, { profil }), ID)!.sections.filter((x) => x.genre === 'texte');
+			const titres = s.map((x) => x.extrait!.section!.split('.')[0]);
+			expect(titres, date).toEqual([
+				'## Prière préparatoire (de saint Alphonse de Liguori)',
+				`## ${ORDINAUX[k]} jour`,
+				'## Litanie des quatorze saints Auxiliaires (pour la dévotion privée)',
+				...(k === 8 ? ['## Prière pour la fin de la neuvaine'] : [])
+			]);
+			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait)!, date).not.toMatch(/page 240/);
+		});
+	});
+	it('quand : ancre du profil, et rien sans elle', () => {
+		const q = { autour: { ancre: { profil: 'bapteme' }, de: -9, a: -1 } };
+		expect(vaut(q, { date: '2027-01-11', profil: { bapteme: '01-12' } })).toBe(true);
+		expect(vaut(q, { date: '2027-01-12', profil: { bapteme: '01-12' } })).toBe(false);
+		expect(vaut(q, { date: '2026-12-31', profil: { bapteme: '01-05' } })).toBe(true);
+		expect(vaut(q, { date: '2027-01-11' })).toBe(false);
+		expect(vaut(q, { date: '2027-01-11', profil: { confirmation: '01-12' } })).toBe(false);
+	});
+	it('datesDuProfil : rubrique → « MM-JJ », sans les fêtes supprimées', () => {
+		const f = (profil: string, mois: number, jour: number, supprimeLe?: string) =>
+			({ id: profil + mois, titre: '', genre: 'anniversaire', mois, jour, rappelVeille: false, notes: '', profil, supprimeLe }) as unknown as FetePerso;
+		expect(datesDuProfil([f('bapteme', 1, 5, '2026-01-01'), f('bapteme', 1, 12), f('patron', 3, 19)])).toEqual({ bapteme: '01-12', patron: '03-19' });
+	});
+});
+
+describe('neuvaines de l’Annonciation et de la Purification (Lévis 1886), jours du livre', () => {
+	it('Annonciation : du 16 au 24 mars, même quand la fête est transférée (5 avril 2027)', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), 'prog:neuvaine-annonciation')).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-03-25', 9));
+		expect(textesDe(calculer('2027-03-16'), 'prog:neuvaine-annonciation')).toEqual(['neuvaines-1886:annonciation']);
+		expect(corps('neuvaines-1886:annonciation')).toMatch(/^\*Elle commence le 16 mars\.\*/);
+	});
+	it('Purification : du 24 janvier au 1er février', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), 'prog:neuvaine-purification')).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-02-02', 9));
+		expect(jours[0]).toBe('2027-01-24');
+		expect(textesDe(calculer('2027-01-24'), 'prog:neuvaine-purification')).toEqual(['neuvaines-1886:purification']);
+	});
+});
+
+describe('octave d’actions de grâces de l’Immaculée Conception (Québec 1855), du 8 au 15 décembre', () => {
+	const ID = 'prog:octave-immaculee-conception';
+	it('les huit jours : prières communes, prière du jour, l’hymne le dernier jour', () => {
+		const ORD = ['Premier', 'Deuxième', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième'];
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2026-12-16', 8));
+		jours.forEach((date, k) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(s.map((x) => x.extrait!.section), date).toEqual([
+				"## Prières communes à chaque jour de l'octave d'actions de grâces",
+				`### ${ORD[k]} Jour.`,
+				...(k === 7 ? ["## Hymne d'actions de grâces, en l'honneur de l'Immaculée Conception"] : [])
+			]);
+			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait), date).toBeTruthy();
+		});
+	});
+});
+
+describe('neuvaine des sept Douleurs (Hammer 1909, traduction de travail), deux placements', () => {
+	const jours = (id: string) => CALENDRIER.filter((j) => ligne(calculer(j.date), id)).map((j) => j.date);
+	const sections = (date: string, id: string) =>
+		ligne(calculer(date), id)!
+			.sections.filter((s) => s.genre === 'texte')
+			.map((s) => (s.texte === 'beringer:coeur-afflige-de-marie' ? 'beringer' : s.extrait!.section!.split('.')[0]));
+	it('septembre : du 6 au 14, le jour de la neuvaine, et l’exercice des sept Douleurs du mois une seule fois', () => {
+		const j = jours('prog:neuvaine-sept-douleurs-septembre');
+		expect(j).toEqual(joursAvant('2027-09-15', 9));
+		j.forEach((date, k) => {
+			expect(sections(date, 'prog:neuvaine-sept-douleurs-septembre'), date).toEqual(['## Prière préparatoire', `## ${ORDINAUX[k]} jour`, '## Oraison jaculatoire']);
+			expect(textesDe(calculer(date), 'prog:sept-douleurs-septembre'), date).toEqual(['jardin:les-sept-douleurs-de-marie']);
+		});
+	});
+	it('Carême : les neuf jours qui finissent le jeudi de la Passion, Beringer n° 450 sauf le samedi', () => {
+		const j = jours('prog:neuvaine-sept-douleurs-careme');
+		expect(j).toEqual(joursAvant('2027-03-19', 9));
+		expect(jourDe('2027-03-19').tempora).toBe('Quad5-5');
+		j.forEach((date, k) => {
+			const samedi = new Date(date + 'T12:00:00').getDay() === 6;
+			expect(sections(date, 'prog:neuvaine-sept-douleurs-careme'), date).toEqual([
+				'## Prière préparatoire',
+				`## ${ORDINAUX[k]} jour`,
+				...(samedi ? [] : ['beringer']),
+				'## Oraison jaculatoire'
+			]);
+			if (samedi) expect(textesDe(calculer(date), 'prog:devotion-samedi'), date).toContain('beringer:coeur-afflige-de-marie');
+			// le don du jour (une partie du même exercice) n'est pas dit en plus
+			expect([...calculer(date).textes.keys()].filter((t) => t.startsWith('beringer:don-')), date).toEqual([]);
+		});
+	});
+});
+
+describe('mois de saint Joseph (Confrérie de Montréal), chaque jour de mars', () => {
+	it('la prière préparatoire et la prière du jour, du 1er au 31 mars', () => {
+		const ID = 'prog:mois-saint-joseph';
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toHaveLength(31);
+		expect(jours[0]).toBe('2027-03-01');
+		expect(jours.at(-1)).toBe('2027-03-31');
+		for (const [date, titre] of [
+			['2027-03-01', '## Prière pour le premier jour'],
+			['2027-03-17', '## Prière pour le dix-septième jour'],
+			['2027-03-31', '## Prière pour le trente-unième jour']
+		]) {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(s.map((x) => x.extrait!.section), date).toEqual(['## Prière préparatoire', titre]);
+			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait), date).toBeTruthy();
+		}
+	});
+});
+
+describe('prière de trente jours à la sainte Vierge (Précieux-Sang 1890), au mois de Marie', () => {
+	it('chaque jour de mai, la prière entière', () => {
+		const ID = 'prog:trentaine-sainte-vierge';
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toHaveLength(31);
+		expect(jours.every((d) => d.slice(5, 7) === '05')).toBe(true);
+		expect(textesDe(calculer('2027-05-12'), ID)).toEqual(['precieuxsang1890:priere-trente-jours']);
 	});
 });

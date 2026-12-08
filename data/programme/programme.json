@@ -6,39 +6,71 @@
       "id": "prog:priere-du-matin",
       "titre": "Prière du matin et offrande",
       "motif": {"fins": ["adoration", "action-de-graces", "demande"], "objets": ["trinite"], "note": "consacrer la journée à Dieu : prière du matin, offrande et intention d'indulgences (LISTE_DU_JOUR, Matin)"},
-      "revision": 2,
+      "revision": 5,
       "rang": "praecipua",
-      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite",
+      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions »)",
       "page": {
         "moment": "matin",
         "ordre": 10,
         "sections": [
           {
+            "partie": "Prière du matin"
+          },
+          {
             "texte": "paroissien:priere-du-matin",
-            "coupures": [
-              {
-                "point": "apres-vierge",
-                "avant": "## Acte de foi"
-              }
-            ]
-          },
-          {
-            "editorial": "## Intention d’indulgences"
-          },
-          {
-            "texte": "jardin:intention-d-indulgences",
             "extrait": {
-              "niveau": 1
+              "a": "Mon Dieu, je vous remercie très humblement"
             }
           },
           {
-            "editorial": "## Acte de soumission à la volonté de Dieu"
+            "texte": "thesaurisons:oraison-de-prime"
           },
           {
-            "texte": "jardin:acte-de-soumission-a-la-volonte-de-dieu",
+            "texte": "paroissien:priere-du-matin",
             "extrait": {
-              "niveau": 1
-            }
+              "de": "*Formons la résolution",
+              "a": "## Le Symbole des Apôtres"
+            },
+            "suite": true
+          },
+          {
+            "texte": "beringer:trois-ave-immaculee-conception"
+          },
+          {
+            "texte": "paroissien:priere-du-matin",
+            "extrait": {
+              "de": "## Le Symbole des Apôtres",
+              "a": "## Acte de foi"
+            },
+            "suite": true
+          },
+          {
+            "point": "apres-vierge"
+          },
+          {
+            "partie": "Actes de foi, d’espérance et de charité"
+          },
+          {
+            "texte": "paroissien:priere-du-matin",
+            "extrait": {
+              "de": "## Acte de foi"
+            },
+            "suite": true
+          },
+          {
+            "partie": "Offrande de la journée"
+          },
+          {
+            "editorial": "## Acte d’offrande pour gagner les indulgences"
+          },
+          {
+            "texte": "desgenettes:acte-d-offrande-pour-les-indulgences"
+          },
+          {
+            "editorial": "## Acte d’abandon à la volonté de Dieu"
+          },
+          {
+            "texte": "thesaurisons:suscipe"
           },
           {
             "editorial": "## Acte d’intention de communion spirituelle perpétuelle"
@@ -50,16 +82,14 @@
             }
           },
           {
-            "editorial": "## Acte de recommandation des âmes rencontrées"
+            "editorial": "## Recommandation de la journée"
           },
           {
-            "texte": "jardin:acte-de-recommandation-des-ames-rencontrees",
-            "extrait": {
-              "niveau": 1
-            }
+            "texte": "ench1952:entre-vos-mains-saint-edmond"
           },
           {
-            "editorial": "## Actes des devoirs de charité"
+            "partie": "Actes des devoirs de charité",
+            "replie": true
           },
           {
             "editorial": "### Devoir envers l’Église et ses ministres"
@@ -105,6 +135,9 @@
             "extrait": {
               "niveau": 2
             }
+          },
+          {
+            "partie": "Intentions et recommandations"
           },
           {
             "point": "intentions"
@@ -183,7 +216,7 @@
     {
       "id": "prog:angelus",
       "titre": "Angélus",
-      "motif": {"fins": ["louange", "intercession"], "objets": ["jesus-christ", "sainte-vierge"], "note": "sanctifier le matin, midi et le soir par le mystère de l'Incarnation ; Regina cæli au temps pascal"},
+      "motif": {"fins": ["louange", "demande"], "objets": ["jesus-christ", "sainte-vierge"], "note": "sanctifier le matin, midi et le soir par le mystère de l'Incarnation ; Regina cæli au temps pascal"},
       "revision": 1,
       "rang": "praecipua",
       "source": "Audit des dévotions, § 2.1 ; Regina cæli au temps pascal, les deux le samedi saint (Beringer 1925, n° 428)",
@@ -316,11 +349,11 @@
     {
       "id": "prog:chapelet",
       "titre": "Chapelet",
-      "motif": {"fins": ["demande", "intercession", "adoration"], "objets": ["sainte-vierge", "jesus-christ"], "note": "méditer les mystères du jour (méthodes de saint Dominique et de Montfort)"},
-      "revision": 2,
+      "motif": {"fins": ["demande", "adoration"], "objets": ["sainte-vierge", "jesus-christ"], "note": "méditer les mystères du jour (méthodes de saint Dominique et de Montfort)"},
+      "revision": 3,
       "rang": "praecipua",
       "duree": 20,
-      "source": "SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-*",
+      "source": "SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17)",
       "page": {
         "moment": "journee",
         "ordre": 40,
@@ -340,8 +373,23 @@
           {
             "texte": "montfort:methode-rosaire",
             "extrait": {
-              "a": "## Mystères joyeux"
+              "a": "*Je crois en Dieu, etc."
             }
+          },
+          {
+            "notice": "thesaurisons:prieres-intentions-souverain-pontife",
+            "titre": "Prières aux intentions du Souverain Pontife"
+          },
+          {
+            "editorial": "*Le Pater, le premier Ave et le Gloria qui suivent se disent aux intentions du Souverain Pontife.*"
+          },
+          {
+            "texte": "montfort:methode-rosaire",
+            "extrait": {
+              "de": "*Je crois en Dieu, etc.",
+              "a": "## Mystères joyeux"
+            },
+            "suite": true
           },
           {
             "editorial": "### Les trois Ave de sainte Mechtilde"
@@ -472,6 +520,271 @@
           ]
         }
       ]
+    },
+    {
+      "id": "prog:fruits-des-mysteres",
+      "titre": "Fruit de chaque mystère du rosaire",
+      "motif": {
+        "fins": [
+          "demande"
+        ],
+        "objets": [
+          "jesus-christ",
+          "sainte-vierge"
+        ],
+        "note": "après chaque dizaine, le fruit et la prière du mystère (Rosaire-Vivant, Montréal 1841)"
+      },
+      "revision": 2,
+      "source": "Décision de l'utilisateur du 26 nov. : après chaque dizaine du chapelet (audit ARCHICONFRERIES_LOT_B) ; correction du 3 déc. (signalement : « les mystères sont en double ») : l’extrait commence au « Fruit du Mystère », sans le titre ni l’intitulé du mystère du manuel, le mystère étant déjà annoncé par Montfort avant la dizaine",
+      "insertions": [
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "sections": [
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Premier mystère joyeux",
+                "de": "*Fruit du Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  1,
+                  4
+                ]
+              }
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Second mystère joyeux",
+                "de": "*Fruit du Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  1,
+                  4
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Troisième mystère joyeux",
+                "de": "*Fruit du mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  1,
+                  4
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Quatrième mystère joyeux",
+                "de": "*Fruit du mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  1,
+                  4
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Cinquième mystère joyeux",
+                "de": "*Fruit du Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  1,
+                  4
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Premier mystère douloureux",
+                "de": "*Fruit du Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  2,
+                  5
+                ]
+              }
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Deuxième mystère douloureux",
+                "de": "*Fruit du Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  2,
+                  5
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Troisième mystère douloureux",
+                "de": "*Fruit du mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  2,
+                  5
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Quatrième mystère douloureux",
+                "de": "*Fruit du mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  2,
+                  5
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Cinquième mystère douloureux",
+                "de": "*Fruit du Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  2,
+                  5
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Premier mystère glorieux",
+                "de": "*Fruit du mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  0,
+                  3,
+                  6
+                ]
+              }
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Deuxième mystère glorieux",
+                "de": "*Fruit du mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  0,
+                  3,
+                  6
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Troisième mystère glorieux",
+                "de": "*Fruit de Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  0,
+                  3,
+                  6
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Quatrième mystère glorieux",
+                "de": "*Fruit du Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  0,
+                  3,
+                  6
+                ]
+              },
+              "suite": true
+            },
+            {
+              "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+              "extrait": {
+                "section": "## Cinquième mystère glorieux",
+                "de": "*Fruit du Mystère :*"
+              },
+              "quand": {
+                "jours_semaine": [
+                  0,
+                  3,
+                  6
+                ]
+              },
+              "suite": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prog:saint-nom-de-jesus",
+      "titre": "Petit office du saint Nom de Jésus",
+      "motif": {
+        "fins": [
+          "louange",
+          "adoration"
+        ],
+        "objets": [
+          "jesus-christ"
+        ],
+        "note": "une fois l'an, à la fête du très saint Nom de Jésus (Confrérie du Saint Nom, Saint-Hyacinthe 1899)"
+      },
+      "revision": 1,
+      "quand": {
+        "office": "^Très Saint Nom de Jésus$"
+      },
+      "source": "Décision de l'utilisateur du 26 nov. : le petit office à la fête du saint Nom (audit ARCHICONFRERIES_LOT_B)",
+      "page": {
+        "moment": "journee",
+        "ordre": 75,
+        "sections": [
+          {
+            "texte": "saintnom1899:petit-office-saint-nom-de-jesus"
+          }
+        ]
+      }
     },
     {
       "id": "prog:triple-couronne",
@@ -713,15 +1026,21 @@
       "id": "prog:brigitte",
       "titre": "Quinze oraisons de sainte Brigitte",
       "motif": {"fins": ["reparation", "action-de-graces"], "objets": ["passion"], "note": "méditation quotidienne de la Passion ; tient lieu de tâche de méditation (SPEC § 11.2)"},
-      "revision": 1,
-      "duree": 20,
-      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion",
+      "revision": 2,
+      "duree": 23,
+      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion ; décision de l'utilisateur du 4 déc. 2026 (audit PROMESSES_QUOTIDIENNES, § 4.1) : le salut des plaies de sainte Gertrude chaque jour, à la fin de la page (Denis, Prières de sainte Gertrude, p. 120-122 : « dites cinq fois par jour pendant trois ans cette prière »)",
       "page": {
         "moment": "journee",
         "ordre": 60,
         "sections": [
           {
             "texte": "jardin:les-quinze-oraisons-de-sainte-brigitte"
+          },
+          {
+            "editorial": "*À dire cinq fois par jour (promesse de Notre-Seigneur à sainte Gertrude).*"
+          },
+          {
+            "texte": "gertrude:salut-plaies"
           }
         ]
       }
@@ -730,7 +1049,7 @@
       "id": "prog:devotion-dimanche",
       "titre": "Dévotion du dimanche : la très sainte Trinité",
       "motif": {"fins": ["louange", "action-de-graces"], "objets": ["trinite"], "note": "dédicace du dimanche : la très sainte Trinité (cycles.json)"},
-      "revision": 1,
+      "revision": 3,
       "quand": {
         "jours_semaine": [0]
       },
@@ -761,6 +1080,29 @@
                 ]
               }
             }
+          },
+          {
+            "texte": {
+              "selon": "rotation",
+              "roue": "roue:gertrude-0",
+              "unite": "semaine",
+              "parmi": [
+                  "gertrude:reconnaitre-bienfaits",
+                  "gertrude:confiance-en-dieu",
+                  "gertrude:amour-de-dieu"
+              ]
+            }
+          },
+          {
+            "texte": "desgenettes:louanges-de-la-semaine",
+            "extrait": {
+              "section": "## Le dimanche."
+            },
+            "quand": {
+              "mois": [
+                8
+              ]
+            }
           }
         ]
       }
@@ -769,7 +1111,7 @@
       "id": "prog:devotion-lundi",
       "titre": "Dévotion du lundi : les âmes du purgatoire",
       "motif": {"fins": ["intercession", "propitiation"], "objets": ["ames-du-purgatoire"], "note": "dédicace du lundi : les âmes du purgatoire (cycles.json)"},
-      "revision": 1,
+      "revision": 3,
       "quand": {
         "jours_semaine": [1]
       },
@@ -795,6 +1137,28 @@
                 "salve-regina:litanies-fideles-defunts"
               ]
             }
+          },
+          {
+            "texte": {
+              "selon": "rotation",
+              "roue": "roue:gertrude-1",
+              "unite": "semaine",
+              "parmi": [
+                  "gertrude:quatre-prieres-morts",
+                  "gertrude:pater-pour-les-morts"
+              ]
+            }
+          },
+          {
+            "texte": "desgenettes:louanges-de-la-semaine",
+            "extrait": {
+              "section": "## Le lundi."
+            },
+            "quand": {
+              "mois": [
+                8
+              ]
+            }
           }
         ]
       }
@@ -802,8 +1166,8 @@
     {
       "id": "prog:devotion-mardi",
       "titre": "Dévotion du mardi : les saints Anges",
-      "motif": {"fins": ["demande", "intercession"], "objets": ["anges"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json)"},
-      "revision": 1,
+      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json)"},
+      "revision": 4,
       "quand": {
         "jours_semaine": [2]
       },
@@ -825,9 +1189,37 @@
               "unite": "semaine",
               "parmi": [
                 "fervent:litanies-ange-gardien",
-                "jardin:litanies-de-la-sainte-face"
+                "jardin:litanies-de-la-sainte-face",
+                "janvier:litanies-sainte-face-ecriture"
               ]
             }
+          },
+          {
+            "texte": {
+              "selon": "rotation",
+              "roue": "roue:gertrude-2",
+              "unite": "semaine",
+              "parmi": [
+                  "gertrude:invocation-tous-les-saints",
+                  "gertrude:a-saint-benoit",
+                  "gertrude:demande-par-sainte-gertrude",
+                  "gertrude:actions-de-graces-sainte-mechtilde"
+              ]
+            }
+          },
+          {
+            "texte": "desgenettes:louanges-de-la-semaine",
+            "extrait": {
+              "section": "## Le mardi."
+            },
+            "quand": {
+              "mois": [
+                8
+              ]
+            }
+          },
+          {
+            "texte": "janvier:priere-de-pie-ix-sainte-face"
           }
         ]
       }
@@ -836,7 +1228,7 @@
       "id": "prog:devotion-mercredi",
       "titre": "Dévotion du mercredi : saint Joseph et le cordon",
       "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "dédicace du mercredi : saint Joseph, avec le renouvellement du cordon (SPEC § 11, décisions)"},
-      "revision": 1,
+      "revision": 4,
       "quand": {
         "jours_semaine": [3]
       },
@@ -873,6 +1265,31 @@
             "quand": {
               "mois": [3]
             }
+          },
+          {
+            "texte": {
+              "selon": "rotation",
+              "roue": "roue:gertrude-3",
+              "unite": "semaine",
+              "parmi": [
+                  "gertrude:caresses-a-jesus",
+                  "gertrude:salut-coeur-de-jesus"
+              ]
+            }
+          },
+          {
+            "texte": "desgenettes:louanges-de-la-semaine",
+            "extrait": {
+              "section": "## Le mercredi."
+            },
+            "quand": {
+              "mois": [
+                8
+              ]
+            }
+          },
+          {
+            "texte": "cordonjoseph1871:souvenez-vous-a-saint-joseph"
           }
         ]
       }
@@ -881,7 +1298,7 @@
       "id": "prog:devotion-jeudi",
       "titre": "Dévotion du jeudi : le Saint-Sacrement",
       "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "dédicace du jeudi : le Saint-Sacrement (cycles.json)"},
-      "revision": 1,
+      "revision": 3,
       "quand": {
         "jours_semaine": [4]
       },
@@ -912,6 +1329,20 @@
                 ]
               }
             }
+          },
+          {
+            "texte": "gertrude:hostie-divine"
+          },
+          {
+            "texte": "desgenettes:louanges-de-la-semaine",
+            "extrait": {
+              "section": "## Le jeudi."
+            },
+            "quand": {
+              "mois": [
+                8
+              ]
+            }
           }
         ]
       }
@@ -919,12 +1350,12 @@
     {
       "id": "prog:devotion-vendredi",
       "titre": "Dévotion du vendredi : la Passion et le Sacré-Cœur",
-      "motif": {"fins": ["reparation", "propitiation"], "objets": ["passion", "sacre-coeur"], "note": "dédicace du vendredi : la Passion et le Sacré-Cœur (cycles.json ; LOT_DIMENSIONS § 3.3)"},
-      "revision": 1,
+      "motif": {"fins": ["reparation", "propitiation"], "objets": ["passion", "sacre-coeur"], "note": "dédicace du vendredi : la Passion et le Sacré-Cœur (cycles.json ; LOT_DIMENSIONS § 3.3) ; le premier vendredi, préparation à la mort (Association de la Bonne Mort), un texte par mois"},
+      "revision": 6,
       "quand": {
         "jours_semaine": [5]
       },
-      "source": "Audit des dévotions, § 2.3 ; en juillet, les sept offrandes du Précieux Sang (§ 2.5)",
+      "source": "Audit des dévotions, § 2.3 ; en juillet, les sept offrandes du Précieux Sang (§ 2.5) ; décision de l'utilisateur du 26 nov. (lot A des archiconfréries, ARCHICONFRERIES_LOT_A § 7) : litanies de la Passion et des Sept-Douleurs de Lefebvre dans la roue, préparation à la mort le premier vendredi (Lefebvre, 1870) ; décision du 4 déc. 2026 (PROMESSES_QUOTIDIENNES § 4.1) : le salut des plaies de sainte Gertrude quitte la roue roue:gertrude-5, il est dit chaque jour dans prog:brigitte",
       "page": {
         "moment": "journee",
         "ordre": 65,
@@ -946,7 +1377,80 @@
               "unite": "semaine",
               "parmi": [
                 "beringer:litanies-sacre-coeur",
-                "jardin:litanies-de-notre-dame-des-sept-douleurs"
+                "jardin:litanies-de-notre-dame-des-sept-douleurs",
+                "lefebvre1870:litanies-de-la-passion",
+                "lefebvre1870:litanies-notre-dame-des-sept-douleurs"
+              ]
+            }
+          },
+          {
+            "texte": {
+              "selon": "rotation",
+              "roue": "roue:gertrude-5",
+              "unite": "semaine",
+              "parmi": [
+                  "gertrude:autre-salut-plaies",
+                  "gertrude:cinq-offrandes-passion",
+                  "gertrude:offrande-passion-courte",
+                  "gertrude:soupirs-ame-compatissante",
+                  "gertrude:priere-jesus-souffrant",
+                  "gertrude:caresses-jesus-blaspheme",
+                  "gertrude:baiser-cinq-plaies",
+                  "gertrude:salut-membres-de-jesus"
+              ]
+            }
+          },
+          {
+            "texte": "garde1886:priere-reparatrice",
+            "quand": {
+              "semaines_du_mois": [
+                1
+              ]
+            }
+          },
+          {
+            "texte": "garde1886:renovation-enrolement",
+            "quand": {
+              "semaines_du_mois": [
+                1
+              ]
+            }
+          },
+          {
+            "texte": {
+              "selon": "rotation",
+              "roue": "roue:preparation-a-la-mort",
+              "unite": "mois",
+              "parmi": [
+                "lefebvre1870:protestation-pour-bien-mourir",
+                "lefebvre1870:testament-spirituel-saint-charles",
+                "lefebvre1870:priere-saint-vincent-ferrier-bonne-mort",
+                "lefebvre1870:autre-testament-spirituel",
+                "lefebvre1870:priere-sainte-gertrude-ave-candidum"
+              ]
+            },
+            "quand": {
+              "semaines_du_mois": [
+                1
+              ]
+            }
+          },
+          {
+            "texte": "desgenettes:louanges-de-la-semaine",
+            "extrait": {
+              "section": "## Le vendredi."
+            },
+            "quand": {
+              "mois": [
+                8
+              ]
+            }
+          },
+          {
+            "texte": "beringer:offrande-du-precieux-sang",
+            "quand": {
+              "mois": [
+                7
               ]
             }
           }
@@ -957,7 +1461,7 @@
       "id": "prog:devotion-samedi",
       "titre": "Dévotion du samedi : la sainte Vierge",
       "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "dédicace du samedi : la sainte Vierge (cycles.json)"},
-      "revision": 1,
+      "revision": 3,
       "quand": {
         "jours_semaine": [6]
       },
@@ -988,6 +1492,32 @@
               "parmi": [
                 "paroissien:litanies-sainte-vierge",
                 "jardin:litanies-de-notre-dame-des-sept-douleurs"
+              ]
+            }
+          },
+          {
+            "texte": {
+              "selon": "rotation",
+              "roue": "roue:gertrude-6",
+              "unite": "semaine",
+              "parmi": [
+                  "gertrude:salutation-d-or",
+                  "gertrude:ave-maria-d-or",
+                  "gertrude:ecce-ancilla",
+                  "gertrude:reparation-sainte-vierge",
+                  "gertrude:offrande-coeur-de-jesus-a-marie",
+                  "gertrude:office-sainte-vierge"
+              ]
+            }
+          },
+          {
+            "texte": "desgenettes:louanges-de-la-semaine",
+            "extrait": {
+              "section": "## Le samedi."
+            },
+            "quand": {
+              "mois": [
+                8
               ]
             }
           }
@@ -1052,21 +1582,689 @@
       }
     },
     {
+      "id": "prog:neuvaine-saint-esprit",
+      "titre": "Neuvaine au Saint-Esprit (saint Alphonse)",
+      "motif": {"fins": ["demande", "adoration"], "objets": ["saint-esprit"], "note": "de l'Ascension à la vigile de la Pentecôte : une méditation de saint Alphonse sur l'amour divin par jour, avec ses affections et prières (Tournois, 1897)"},
+      "revision": 1,
+      "quand": {"code_tempora": ["Pasc5-4", "Pasc5-5", "Pasc5-6", "Pasc6-0", "Pasc6-1", "Pasc6-2", "Pasc6-3", "Pasc6-4", "Pasc6-5", "Pasc6-6"]},
+      "source": "Demande de l'utilisateur du 27 nov. : neuvaine au Saint-Esprit de saint Alphonse dans la version de Tournois, Le divin Sauveur, t. II, Paris, 1897 (imprimatur de Paris, 6 juillet 1897), p. 293-317, relue sur l'image ; dix méditations, de l'Ascension au samedi vigile (« en commençant au jour de l'Ascension », Œuvres, éd. Vivès, t. XIV, p. 373) ; à côté du Veni Creator du plan (9 jours)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 1re méditation. L'amour divin est un feu qui enflamme."}, "quand": {"code_tempora": ["Pasc5-4"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 2e méditation. L'amour est une lumière qui éclaire."}, "quand": {"code_tempora": ["Pasc5-5"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 3e méditation. L'amour est une eau qui désaltère."}, "quand": {"code_tempora": ["Pasc5-6"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 4e méditation. L'amour est une rosée qui féconde."}, "quand": {"code_tempora": ["Pasc6-0"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 5e méditation. L'amour est un repos qui récrée."}, "quand": {"code_tempora": ["Pasc6-1"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 6e méditation. L'amour divin est une force qui triomphe de tout."}, "quand": {"code_tempora": ["Pasc6-2"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 7e méditation. Le saint amour fait de notre âme le temple de Dieu."}, "quand": {"code_tempora": ["Pasc6-3"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 8e méditation. L'amour divin est un lien."}, "quand": {"code_tempora": ["Pasc6-4"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 9e méditation. L'amour divin est un trésor qui renferme tous les biens."}, "quand": {"code_tempora": ["Pasc6-5"]}},
+          {"texte": "liguori:neuvaine-saint-esprit", "extrait": {"section": "## 10e méditation. Moyens à employer pour aimer Dieu et se sanctifier."}, "quand": {"code_tempora": ["Pasc6-6"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:meditations-avent",
+      "titre": "Méditation de l'Avent (saint Alphonse)",
+      "motif": {"fins": ["action-de-graces", "propitiation"], "objets": ["jesus-christ"], "note": "temps de l'Avent : une méditation de saint Alphonse sur l'Incarnation par jour, avec ses affections et prières (Tournois, 1897), du 1er dimanche au 15 décembre au plus tard, puis du 16 au 24 décembre les méditations de la neuvaine de Noël du même livre (ses affections et prières restent dans la neuvaine de Noël du plan)"},
+      "revision": 3,
+      "quand": {"ou": [{"code_tempora": ["Adv1-0", "Adv1-1", "Adv1-2", "Adv1-3", "Adv1-4", "Adv1-5", "Adv1-6", "Adv2-0", "Adv2-1", "Adv2-2", "Adv2-3", "Adv2-4", "Adv2-5", "Adv2-6", "Adv3-0", "Adv3-1", "Adv3-2", "Adv3-3"]}, {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}]},
+      "source": "Demande de l'utilisateur du 28 nov. : une méditation de saint Alphonse par jour, du 1er dimanche de l'Avent à Noël ; Tournois, Le divin Sauveur, t. I, Paris, 1897 (imprimatur de Paris, 6 juillet 1897), « Temps de l'Avent », p. 1-55, relu sur l'image : une méditation par jour du temporal (1er dimanche-3e mercredi), puis la neuvaine de Noël du livre, datée du 16 au 24 décembre (déjà au plan) ; les jours du temporal qui tombent dans la neuvaine sont laissés ; du 16 au 24 décembre, les considérations des neuf méditations de la neuvaine (p. 56-82), dont les affections sont déjà dans liguori:neuvaine-de-noel (demande du 2 déc. : jusqu'à Noël) ; dans Lecture › Spirituel, comptée dans « Lectures du jour » (décision de l'utilisateur du 28 nov.)",
+      "lecture": {
+        "section": "spirituel",
+        "route": "/pratique/prog%3Ameditations-avent",
+        "ordre": 45,
+        "compte": true,
+        "sections": [
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 1er Dimanche. Bonté de Dieu dans l'œuvre de la Rédemption."}, "quand": {"code_tempora": ["Adv1-0"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 1er Lundi. Grandeur du mystère de l'Incarnation."}, "quand": {"code_tempora": ["Adv1-1"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 1er Mardi. Amour de Dieu pour les hommes."}, "quand": {"code_tempora": ["Adv1-2"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 1er Mercredi. Le Verbe s'est fait homme dans la plénitude des temps."}, "quand": {"code_tempora": ["Adv1-3"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 1er Jeudi. L'abaissement de Jésus."}, "quand": {"code_tempora": ["Adv1-4"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 1er Vendredi. Jésus, vraie lumière, éclaire le monde et glorifie Dieu."}, "quand": {"code_tempora": ["Adv1-5"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 1er Samedi. Le Fils de Dieu s'est chargé de toutes nos iniquités."}, "quand": {"code_tempora": ["Adv1-6"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 2e Dimanche. Dieu envoie son Fils à la mort pour nous rendre la vie."}, "quand": {"code_tempora": ["Adv2-0"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 2e Lundi. Amour que le Fils de Dieu nous a témoigné dans la Rédemption."}, "quand": {"code_tempora": ["Adv2-1"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 2e Mardi. Jésus Homme de douleurs dès le sein de sa Mère."}, "quand": {"code_tempora": ["Adv2-2"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 2e Mercredi. Jésus chargé de tous les péchés du monde."}, "quand": {"code_tempora": ["Adv2-3"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 2e Jeudi. Jésus souffrit durant toute sa vie."}, "quand": {"code_tempora": ["Adv2-4"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 2e Vendredi. Jésus a voulu tout souffrir pour gagner nos cœurs."}, "quand": {"code_tempora": ["Adv2-5"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 2e Samedi. La plus grande peine de Jésus."}, "quand": {"code_tempora": ["Adv2-6"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 3e Dimanche. Pauvreté de Jésus naissant."}, "quand": {"code_tempora": ["Adv3-0"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 3e Lundi. Jésus est la source des grâces."}, "quand": {"code_tempora": ["Adv3-1"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 3e Mardi. Jésus charitable médecin de nos âmes."}, "quand": {"code_tempora": ["Adv3-2"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-avent", "extrait": {"section": "## 3e Mercredi. Nous devons tout espérer par les mérites de Jésus-Christ."}, "quand": {"code_tempora": ["Adv3-3"], "sauf": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 1re Méditation, 16 décembre. Dieu nous a donné son Fils unique pour Sauveur."}, "quand": {"dates": ["12-16"]}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 2e Méditation, 17 décembre. Affliction du Cœur de Jésus dans le sein de Marie."}, "quand": {"dates": ["12-17"]}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 3e Méditation, 18 décembre. Jésus s'est fait enfant pour gagner notre confiance et notre amour."}, "quand": {"dates": ["12-18"]}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 4e Méditation, 19 décembre. La Passion de Jésus dura toute sa vie."}, "quand": {"dates": ["12-19"]}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 5e Méditation, 20 décembre. Jésus s'est offert dès le commencement pour notre salut."}, "quand": {"dates": ["12-20"]}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 6e Méditation, 21 décembre. Jésus prisonnier dans le sein de Marie."}, "quand": {"dates": ["12-21"]}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 7e Méditation, 22 décembre. Peine causée à Jésus par l'ingratitude des hommes."}, "quand": {"dates": ["12-22"]}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 8e Méditation, 23 décembre. Amour de Dieu manifesté aux hommes par la naissance de Jésus."}, "quand": {"dates": ["12-23"]}},
+          {"texte": "liguori:meditations-neuvaine-noel", "extrait": {"section": "## 9e Méditation, 24 décembre. Saint Joseph se rend à Bethléem avec sa sainte Épouse."}, "quand": {"dates": ["12-24"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:meditations-noel-epiphanie",
+      "titre": "Méditation de Noël et de l'Épiphanie (saint Alphonse)",
+      "motif": {"fins": ["action-de-graces", "propitiation"], "objets": ["jesus-christ"], "note": "temps de Noël : une méditation de saint Alphonse sur l'Enfance de Jésus par jour, avec ses affections et prières (Tournois, 1897), du 25 décembre au 13 janvier, à la suite de la méditation de l'Avent et de la neuvaine de Noël"},
+      "revision": 3,
+      "quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01", "01-02", "01-03", "01-04", "01-05", "01-06", "01-07", "01-08", "01-09", "01-10", "01-11", "01-12", "01-13"]},
+      "source": "Demande de l'utilisateur du 2 déc. : une méditation de saint Alphonse par jour du 25 décembre au 13 janvier (octave de l'Épiphanie) ; Tournois, Le divin Sauveur, t. I, Paris, 1897 (imprimatur de Paris, 6 juillet 1897), p. 83-141, méditations datées, relues sur l'image ; dans Lecture › Spirituel, comptée dans « Lectures du jour », comme la méditation de l'Avent (décision du 28 nov.)",
+      "lecture": {
+        "section": "spirituel",
+        "route": "/pratique/prog%3Ameditations-noel-epiphanie",
+        "ordre": 46,
+        "compte": true,
+        "sections": [
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 25 décembre. Naissance de Jésus."}, "quand": {"dates": ["12-25"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 26 décembre. Jésus naît petit enfant."}, "quand": {"dates": ["12-26"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 27 décembre. Jésus enveloppé de langes."}, "quand": {"dates": ["12-27"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 28 décembre. Jésus est allaité."}, "quand": {"dates": ["12-28"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 29 décembre. Jésus couché sur la paille."}, "quand": {"dates": ["12-29"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 30 décembre. Jésus dort dans la crèche."}, "quand": {"dates": ["12-30"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 31 décembre. Jésus pleure."}, "quand": {"dates": ["12-31"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 1er janvier. Le saint Nom de Jésus."}, "quand": {"dates": ["01-01"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 2 janvier. Solitude de Jésus dans l'étable de Bethléem."}, "quand": {"dates": ["01-02"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 3 janvier. Occupations de l'Enfant Jésus dans l'étable de Bethléem."}, "quand": {"dates": ["01-03"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 4 janvier. Pauvreté de Jésus Enfant."}, "quand": {"dates": ["01-04"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 5 janvier. L'adoration des bergers."}, "quand": {"dates": ["01-05"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 6 janvier. L'adoration des Mages."}, "quand": {"dates": ["01-06"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 7 janvier. La Présentation de Jésus au temple."}, "quand": {"dates": ["01-07"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 8 janvier. La fuite de Jésus en Égypte."}, "quand": {"dates": ["01-08"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 9 janvier. Le séjour de Jésus en Égypte."}, "quand": {"dates": ["01-09"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 10 janvier. Le retour de Jésus en Palestine."}, "quand": {"dates": ["01-10"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 11 janvier. Jésus demeure à Nazareth."}, "quand": {"dates": ["01-11"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 12 janvier. Jésus croissant en âge."}, "quand": {"dates": ["01-12"]}},
+          {"texte": "liguori:meditations-noel-epiphanie", "extrait": {"section": "## 13 janvier. La perte de Jésus dans le temple."}, "quand": {"dates": ["01-13"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-trinite",
+      "titre": "Neuvaine à la très sainte Trinité",
+      "motif": {"fins": ["adoration", "action-de-graces"], "objets": ["trinite"], "note": "neuf jours, du samedi vigile de la Pentecôte au dimanche de la Trinité ; prières quelconques en l'honneur de la sainte Trinité (Ench. 1952, n° 48) ; le 9e jour, consécration de dom Marmion"},
+      "revision": 1,
+      "quand": {
+        "code_tempora": ["Pasc6-6", "Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6", "Pent01-0"]
+      },
+      "source": "Demande de l'utilisateur du 26 nov. : neuvaine à la très sainte Trinité, indulgenciée, finissant le dimanche de la Trinité ; consécration de dom Marmion le dernier jour",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {
+            "notice": "beringer:neuvaine-trinite"
+          },
+          {"editorial": "### Premier jour de la neuvaine", "quand": {"code_tempora": ["Pasc6-6"]}},
+          {"editorial": "### Deuxième jour de la neuvaine", "quand": {"code_tempora": ["Pasc7-0"]}},
+          {"editorial": "### Troisième jour de la neuvaine", "quand": {"code_tempora": ["Pasc7-1"]}},
+          {"editorial": "### Quatrième jour de la neuvaine", "quand": {"code_tempora": ["Pasc7-2"]}},
+          {"editorial": "### Cinquième jour de la neuvaine", "quand": {"code_tempora": ["Pasc7-3"]}},
+          {"editorial": "### Sixième jour de la neuvaine", "quand": {"code_tempora": ["Pasc7-4"]}},
+          {"editorial": "### Septième jour de la neuvaine", "quand": {"code_tempora": ["Pasc7-5"]}},
+          {"editorial": "### Huitième jour de la neuvaine", "quand": {"code_tempora": ["Pasc7-6"]}},
+          {"editorial": "### Neuvième jour de la neuvaine, fête de la très sainte Trinité", "quand": {"code_tempora": ["Pent01-0"]}},
+          {
+            "texte": "beringer:trinite-adoration-action-de-graces"
+          },
+          {
+            "texte": "beringer:trinite-trois-offrandes"
+          },
+          {
+            "texte": "beringer:trinite-toute-puissance"
+          },
+          {
+            "texte": "thibaut:marmion-consecration-trinite",
+            "quand": {"code_tempora": ["Pent01-0"]}
+          }
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-premier-vendredi",
+      "titre": "Neuvaine au Sacré-Cœur avant le premier vendredi",
+      "motif": {"fins": ["reparation", "demande"], "objets": ["sacre-coeur"], "note": "neuf jours qui finissent le jeudi, veille du premier vendredi du mois (Petit bréviaire du Sacré-Cœur, 1883) ; le dernier jour, amende honorable et consécration au Sacré-Cœur"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 26 nov. : neuvaine du Petit bréviaire du Sacré-Cœur (Nancy, 1883, p. 151-155) avant chaque premier vendredi ; « terminer par une Amende honorable et une Consécration au Sacré-Cœur de Jésus » : celles du même livre, à la fin de l'exercice pour la messe (p. 119-140)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"notice": "breviaire-sc:neuvaine", "extrait": {"de": "## Intentions générales", "a": "## Prières de la neuvaine"}},
+          {"editorial": "### Premier jour de la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -9, "a": -9}}},
+          {"editorial": "### Deuxième jour de la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -8, "a": -8}}},
+          {"editorial": "### Troisième jour de la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -7, "a": -7}}},
+          {"editorial": "### Quatrième jour de la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -6, "a": -6}}},
+          {"editorial": "### Cinquième jour de la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -5, "a": -5}}},
+          {"editorial": "### Sixième jour de la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -4, "a": -4}}},
+          {"editorial": "### Septième jour de la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -3, "a": -3}}},
+          {"editorial": "### Huitième jour de la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -2, "a": -2}}},
+          {"editorial": "### Neuvième jour de la neuvaine, veille du premier vendredi", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -1, "a": -1}}},
+          {"texte": "breviaire-sc:neuvaine", "extrait": {"section": "## Prières de la neuvaine"}},
+          {"editorial": "### Pour terminer la neuvaine", "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -1, "a": -1}}},
+          {"texte": "breviaire-sc:exercice-messe", "extrait": {"section": "## ∗ Amende honorable au Sacré-Cœur", "niveau": 1}, "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -1, "a": -1}}},
+          {"texte": "breviaire-sc:exercice-messe", "extrait": {"section": "## ∗ Consécration au Sacré-Cœur de Jésus", "niveau": 1}, "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -1, "a": -1}}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-reparation-sacre-coeur",
+      "titre": "Neuvaine de réparation au Sacré-Cœur (du 1er au 9 du mois)",
+      "motif": {"fins": ["reparation"], "objets": ["sacre-coeur", "eucharistie"], "note": "du 1er au 9 de chaque mois, offrir chaque jour en réparation des outrages faits au Sacrement de l'Eucharistie (Beringer, n° 671)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": {"jour": 1}, "de": 0, "a": 8}},
+      "source": "Demande de l'utilisateur du 26 nov. (toutes les dévotions à jours comptés des manuels) : Beringer 1925, n° 671, offrande à dire chacun des neuf jours, placée à la fin de la prière du matin",
+      "insertions": [
+        {
+          "hote": "prog:priere-du-matin",
+          "point": "fin",
+          "sections": [
+            {"editorial": "## Neuvaine de réparation au Sacré-Cœur (du 1er au 9 du mois)"},
+            {"texte": "beringer:neuvaine-reparation-sacre-coeur"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prog:neuvaine-sainte-face",
+      "titre": "Neuvaine en l'honneur de la sainte Face",
+      "motif": {"fins": ["reparation", "adoration"], "objets": ["sainte-face"], "note": "neuf méditations de l'abbé Janvier (1895), avant la fête principale de l'Archiconfrérie de la Sainte-Face, saint Pierre (29 juin)"},
+      "revision": 1,
+      "quand": {"dates": ["06-20", "06-21", "06-22", "06-23", "06-24", "06-25", "06-26", "06-27", "06-28"]},
+      "source": "Demande de l'utilisateur du 26 nov. : neuvaine de Janvier, Manuel de l'Archiconfrérie de la Sainte-Face, 1895, p. 112-142, sans date dans le livre ; placée avant la fête principale de l'Archiconfrérie (« la fête de saint Pierre », art. V de l'érection de l'Archiconfrérie, p. 65-66)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"de": "Seigneur, je veux rechercher votre Face", "a": "Entrez dans la grotte de Bethléhem"}, "quand": {"dates": ["06-21", "06-22", "06-23", "06-24", "06-25", "06-26", "06-27", "06-28"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## Ier jour. La sainte Face à Bethléhem."}, "quand": {"dates": ["06-20"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## IIe jour. La sainte Face au milieu des peuples de Judée.", "retirer": ["Seigneur, je veux, etc. *(Voir le Ier jour.)*", "Prières et oraison *(Voir le Ier jour.)*"]}, "quand": {"dates": ["06-21"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## IIIe jour. La sainte Face au Thabor.", "retirer": ["Seigneur, je veux, etc. *(Voir le Ier jour.)*", "Prières et oraison *(Voir le Ier jour.)*"]}, "quand": {"dates": ["06-22"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## IVe jour. La sainte Face au jardin des Oliviers.", "retirer": ["Seigneur, je veux, etc. *(Voir le Ier jour.)*", "Prières et oraison *(Voir le Ier jour.)*"]}, "quand": {"dates": ["06-23"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## Ve jour. La sainte Face dans la cour de Caïphe.", "retirer": ["Seigneur, je veux, etc. *(Voir le Ier jour.)*", "Prières et oraison *(Voir le Ier jour.)*"]}, "quand": {"dates": ["06-24"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## VIe jour. La sainte Face au prétoire de Pilate.", "retirer": ["Seigneur, je veux, etc. *(Voir le Ier jour.)*", "Prières et oraison *(Voir le Ier jour.)*"]}, "quand": {"dates": ["06-25"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## VIIe jour. La sainte Face sur la route du Calvaire.", "retirer": ["Seigneur, je veux, etc. *(Voir le Ier jour.)*", "Prières et oraison *(Voir le Ier jour.)*"]}, "quand": {"dates": ["06-26"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## VIIIe jour. La sainte Face sur la croix.", "retirer": ["Seigneur, je veux, etc. *(Voir le Ier jour.)*", "Prières et oraison *(Voir le Ier jour.)*"]}, "quand": {"dates": ["06-27"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "## IXe jour. La sainte Face au jour de la Résurrection.", "retirer": ["Seigneur, je veux, etc. *(Voir le Ier jour.)*"]}, "quand": {"dates": ["06-28"]}},
+          {"texte": "janvier:neuvaine-meditations-sainte-face", "extrait": {"section": "### Prières"}, "quand": {"dates": ["06-21", "06-22", "06-23", "06-24", "06-25", "06-26", "06-27"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:cinq-dimanches-berchmans",
+      "titre": "Cinq dimanches de saint Jean Berchmans",
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "les cinq dimanches avant sa fête (13 août), en mémoire des cinq années que le saint passa en religion (Jardin de l'âme, p. 63)"},
+      "revision": 1,
+      "quand": {"jours_semaine": [0], "autour": {"ancre": "08-13", "de": -35, "a": -1}},
+      "source": "Demande de l'utilisateur du 26 nov. : toutes les dévotions à jours comptés, même celles qui en recouvrent une autre (ici les Dix dimanches de saint Ignace) ; Jardin de l'âme, p. 63 (Beringer 1905, n° 294)",
+      "page": {
+        "moment": "journee",
+        "ordre": 75,
+        "sections": [
+          {"editorial": "### Premier dimanche", "quand": {"autour": {"ancre": "08-13", "de": -35, "a": -29}}},
+          {"editorial": "### Deuxième dimanche", "quand": {"autour": {"ancre": "08-13", "de": -28, "a": -22}}},
+          {"editorial": "### Troisième dimanche", "quand": {"autour": {"ancre": "08-13", "de": -21, "a": -15}}},
+          {"editorial": "### Quatrième dimanche", "quand": {"autour": {"ancre": "08-13", "de": -14, "a": -8}}},
+          {"editorial": "### Cinquième et dernier dimanche", "quand": {"autour": {"ancre": "08-13", "de": -7, "a": -1}}},
+          {"texte": "jardin:cinq-dimanches-de-saint-jean-berchmans"}
+        ]
+      }
+    },
+    {
+      "id": "prog:dix-dimanches-stanislas",
+      "titre": "Dix dimanches de saint Stanislas Kostka",
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "les dix dimanches avant sa fête (13 novembre) (Jardin de l'âme, p. 66)"},
+      "revision": 1,
+      "quand": {"jours_semaine": [0], "autour": {"ancre": "11-13", "de": -70, "a": -1}},
+      "source": "Demande de l'utilisateur du 26 nov. : toutes les dévotions à jours comptés, même celles qui en recouvrent d'autres (Stigmates de saint François, Sept dimanches de l'Immaculée Conception) ; Jardin de l'âme, p. 66 (Beringer 1905, n° 179)",
+      "page": {
+        "moment": "journee",
+        "ordre": 75,
+        "sections": [
+          {"editorial": "### Premier dimanche", "quand": {"autour": {"ancre": "11-13", "de": -70, "a": -64}}},
+          {"editorial": "### Deuxième dimanche", "quand": {"autour": {"ancre": "11-13", "de": -63, "a": -57}}},
+          {"editorial": "### Troisième dimanche", "quand": {"autour": {"ancre": "11-13", "de": -56, "a": -50}}},
+          {"editorial": "### Quatrième dimanche", "quand": {"autour": {"ancre": "11-13", "de": -49, "a": -43}}},
+          {"editorial": "### Cinquième dimanche", "quand": {"autour": {"ancre": "11-13", "de": -42, "a": -36}}},
+          {"editorial": "### Sixième dimanche", "quand": {"autour": {"ancre": "11-13", "de": -35, "a": -29}}},
+          {"editorial": "### Septième dimanche", "quand": {"autour": {"ancre": "11-13", "de": -28, "a": -22}}},
+          {"editorial": "### Huitième dimanche", "quand": {"autour": {"ancre": "11-13", "de": -21, "a": -15}}},
+          {"editorial": "### Neuvième dimanche", "quand": {"autour": {"ancre": "11-13", "de": -14, "a": -8}}},
+          {"editorial": "### Dixième et dernier dimanche", "quand": {"autour": {"ancre": "11-13", "de": -7, "a": -1}}},
+          {"texte": "jardin:dix-dimanches-de-saint-stanislas-kostka"}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-saint-joseph-montreal",
+      "titre": "Neuvaine pour se préparer à la fête de saint Joseph",
+      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les neuf jours avant le 19 mars : une vertu demandée chaque jour (Confrérie de Saint-Joseph, Montréal)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "03-19", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 26 nov. (suite) : Manuel de la Confrérie de Saint Joseph, Montréal, p. 65-68, relu sur l'image ; à côté de la neuvaine du plan (Douleurs et Allégresses), gardée",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"notice": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"a": "## Prière préparatoire"}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Prière préparatoire"}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Premier jour. Prière pour demander la foi."}, "quand": {"autour": {"ancre": "03-19", "de": -9, "a": -9}}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Deuxième jour. Prière pour demander l'espérance."}, "quand": {"autour": {"ancre": "03-19", "de": -8, "a": -8}}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Troisième jour. Prière pour demander la charité."}, "quand": {"autour": {"ancre": "03-19", "de": -7, "a": -7}}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Quatrième jour. Prière pour demander l'humilité."}, "quand": {"autour": {"ancre": "03-19", "de": -6, "a": -6}}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Cinquième jour. Prière pour demander l'obéissance."}, "quand": {"autour": {"ancre": "03-19", "de": -5, "a": -5}}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Sixième jour. Prière pour demander le recueillement."}, "quand": {"autour": {"ancre": "03-19", "de": -4, "a": -4}}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Septième jour. Prière pour demander la fuite du péché."}, "quand": {"autour": {"ancre": "03-19", "de": -3, "a": -3}}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Huitième jour. Prière pour demander la grace du salut."}, "quand": {"autour": {"ancre": "03-19", "de": -2, "a": -2}}},
+          {"texte": "confreriejoseph:neuvaine-fetes-saint-joseph", "extrait": {"section": "## Neuvième jour. Prière pour se consacrer a St. Joseph."}, "quand": {"autour": {"ancre": "03-19", "de": -1, "a": -1}}}
+        ]
+      }
+    },
+    {
+      "id": "prog:triduums-saint-joseph",
+      "titre": "Triduum avant une fête de saint Joseph",
+      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les trois jours avant les trois fêtes de la Confrérie (Fiançailles, 3 janvier ; 19 mars ; Patronage) et la prière du jour de la fête (Confrérie de Saint-Joseph, Montréal)"},
+      "revision": 1,
+      "quand": {"ou": [
+        {"autour": {"ancre": "01-03", "de": -3, "a": 0}},
+        {"autour": {"ancre": "03-19", "de": -3, "a": 0}},
+        {"code_tempora": ["Pasc2-0", "Pasc2-1", "Pasc2-2", "Pasc2-3"]}
+      ]},
+      "source": "Demande de l'utilisateur du 26 nov. (suite) : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76, relu sur l'image ; le Patronage, que le livre met au 3e dimanche après Pâques, suit le calendrier de 1954 (mercredi de la 2e semaine après l'octave de Pâques, Pasc2-3)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"notice": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"a": "## I. Fête des Fiançailles"}},
+          {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## I. Fête des Fiançailles", "a": "### Prière pour le jour de la fête"}, "quand": {"autour": {"ancre": "01-03", "de": -3, "a": -1}}},
+          {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## I. Fête des Fiançailles", "de": "### Prière pour le jour de la fête"}, "quand": {"dates": ["01-03"]}},
+          {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## II. Fête de saint Joseph", "a": "### Prière pour le jour de la fête"}, "quand": {"autour": {"ancre": "03-19", "de": -3, "a": -1}}},
+          {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## II. Fête de saint Joseph", "de": "### Prière pour le jour de la fête"}, "quand": {"dates": ["03-19"]}},
+          {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## III. Fête du Patronage de saint Joseph", "a": "### Prière pour le jour de la fête"}, "quand": {"code_tempora": ["Pasc2-0", "Pasc2-1", "Pasc2-2"]}},
+          {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## III. Fête du Patronage de saint Joseph", "de": "### Prière pour le jour de la fête"}, "quand": {"code_tempora": ["Pasc2-3"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:supplique-medaille-miraculeuse",
+      "titre": "Supplique de la Médaille miraculeuse",
+      "motif": {"fins": ["action-de-graces", "demande"], "objets": ["sainte-vierge", "coeur-immacule"], "note": "le 27 de chaque mois, vers 17 h 30, heure de l'apparition de la Médaille (27 novembre 1830)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": {"jour": 27}, "de": 0, "a": 0}},
+      "source": "Demande de l'utilisateur du 27 nov. 2026 : texte donné par l'utilisateur, avec sa rubrique (« vers les 17h30 du 27 novembre, du 27 de chaque mois, et en cas d'urgente nécessité ») ; le Salve Regina est déjà dit chaque jour (prog:salve-regina) et l'invocation « O Marie conçue sans péché » à chaque dizaine : la rubrique finale s'affiche comme consigne, pour ne pas compter deux fois les mêmes textes",
+      "page": {
+        "moment": "soir",
+        "ordre": 5,
+        "heures": ["17:30"],
+        "sections": [
+          {"texte": "utilisateur:supplique-medaille-miraculeuse", "extrait": {"a": "*Salve Regina et trois fois :*"}},
+          {"editorial": "*Salve Regina et trois fois :* O Marie conçue sans péché, priez pour nous qui avons recours à Vous."}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-saint-francois-xavier",
+      "titre": "Neuvaine à saint François-Xavier",
+      "motif": {"fins": ["demande"], "objets": ["saints", "trinite"], "note": "la veille (3 mars), la considération préparatoire ; puis du 4 au 12 mars, dates de Beringer (« neuvaine de la grâce ») : la considération du jour, les prières pour tous les jours et les litanies du saint (Neuvaine, Québec, 1880)"},
+      "revision": 3,
+      "quand": {"dates": ["03-03", "03-04", "03-05", "03-06", "03-07", "03-08", "03-09", "03-10", "03-11", "03-12"]},
+      "source": "Demande de l'utilisateur du 26 nov. (suite) : Neuvaine en l'honneur de saint François-Xavier, Québec, 1880 (approbation de l'archevêque de Québec, 15 déc. 1879, vue sur l'image) : considérations p. 30-98, prières p. 41-47, litanies p. 48-59, relues sur l'image ; décision de l'utilisateur du 27 nov. : dates de Beringer, du 4 au 12 mars, la veille le 3 mars (« Lisez dès ce jour, et méditez la considération préparatoire », p. 25), au lieu des jours de la Basilique de Québec (premier samedi du Carême au 2e dimanche)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Considération pour la veille de la neuvaine. Motifs de confiance en saint François-Xavier."}, "quand": {"dates": ["03-03"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Premier jour. Sa conversion et son parfait détachement."}, "quand": {"dates": ["03-04"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Second jour. Sa mortification et son amour pour les souffrances.", "retirer": ["*Les prières pour tous les jours de la Neuvaine, page 41.*"]}, "quand": {"dates": ["03-05"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Troisième jour. Son amour pour Dieu et son zèle pour sa gloire."}, "quand": {"dates": ["03-06"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Quatrième jour. Sa charité envers le prochain, son zèle pour les âmes."}, "quand": {"dates": ["03-07"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Cinquième jour. Sa confiance en Dieu."}, "quand": {"dates": ["03-08"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Sixième jour. Sa douceur."}, "quand": {"dates": ["03-09"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Septième jour. Son humilité."}, "quand": {"dates": ["03-10"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Huitième jour. Sa piété."}, "quand": {"dates": ["03-11"]}},
+          {"texte": "xavier1880:considerations-neuvaine", "extrait": {"section": "## Dernier jour. Son abandon à la Providence. Sa sainte mort."}, "quand": {"dates": ["03-12"]}},
+          {"texte": "xavier1880:prieres-neuvaine", "quand": {"dates": ["03-04", "03-05", "03-06", "03-07", "03-08", "03-09", "03-10", "03-11", "03-12"]}},
+          {"texte": "xavier1880:litanies-saint-francois-xavier", "quand": {"dates": ["03-04", "03-05", "03-06", "03-07", "03-08", "03-09", "03-10", "03-11", "03-12"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-sainte-anne",
+      "titre": "Neuvaine à sainte Anne",
+      "motif": {"fins": ["demande"], "objets": ["saints", "sainte-vierge"], "note": "les neuf jours avant la fête de sainte Anne (26 juillet), du 17 au 25 : une vertu de sainte Anne par jour, et les prières de la fin (Mois de juillet consacré à sainte Anne, Montréal, 1878)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "07-26", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 27 nov. : neuvaine de sainte Anne du Mois de juillet consacré à sainte Anne, Montréal, 1878 (imprimatur de Montréal, 25 juin 1878, vu sur l'image), p. 183-223, relue sur l'image ; jours du livre (commencée le 17 juillet, p. 85-86)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Premier jour. Sainte Anne, épouse de saint Joachim.", "retirer": ["*N. B. Voir à la fin des exercices pour les prières qui doivent se dire tous les jours pendant la neuvaine.*"]}, "quand": {"autour": {"ancre": "07-26", "de": -9, "a": -9}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Second jour. Dieu accorde la très-sainte Vierge à sainte Anne.", "retirer": ["*Prières pour la Neuvaine, voir à la fin des exercices.*"]}, "quand": {"autour": {"ancre": "07-26", "de": -8, "a": -8}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Troisième jour. Nom donné à la sainte Vierge et Purification de sainte Anne.", "retirer": ["*Prières pour la Neuvaine. Voir à la fin des exercices.*"]}, "quand": {"autour": {"ancre": "07-26", "de": -7, "a": -7}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Quatrième jour. Sainte Anne dans l'éducation de Marie.", "retirer": ["*Prières pour la Neuvaine. Voir à la fin des exercices.*"]}, "quand": {"autour": {"ancre": "07-26", "de": -6, "a": -6}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Cinquième jour. Sainte Anne présente Marie au Temple.", "retirer": ["*Prières pour la Neuvaine. Voir à la fin, des exercices.*"]}, "quand": {"autour": {"ancre": "07-26", "de": -5, "a": -5}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Sixième jour. Conduite de sainte Anne dans l'intérieur de sa maison.", "retirer": ["*Prières pour la Neuvaine. Voir à la fin des exercices.*"]}, "quand": {"autour": {"ancre": "07-26", "de": -4, "a": -4}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Septième jour. Soins qu'avait sainte Anne de ses domestiques.", "retirer": ["*Prières pour la Neuvaine. Voir à la fin des exercices.*"]}, "quand": {"autour": {"ancre": "07-26", "de": -3, "a": -3}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Huitième jour. Rapports de sainte Anne avec le prochain.", "retirer": ["*Prières de la Neuvaine. Voir à la fin des exercices.*"]}, "quand": {"autour": {"ancre": "07-26", "de": -2, "a": -2}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Neuvième jour. Mort de sainte Anne."}, "quand": {"autour": {"ancre": "07-26", "de": -1, "a": -1}}},
+          {"texte": "juillet1878:neuvaine-sainte-anne", "extrait": {"section": "## Prières que l'on doit faire chaque jour à la fin des Exercices de la Neuvaine"}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-fete-dieu",
+      "titre": "Neuvaine au Très Saint Sacrement avant la Fête-Dieu",
+      "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "les neuf jours qui finissent la veille de la Fête-Dieu (du mardi de la Pentecôte au mercredi après la Trinité) : la prière spéciale du jour, encadrée des prières du premier jour (Neuvaine au Très Saint Sacrement, Montréal, vers 1900)"},
+      "revision": 1,
+      "quand": {"code_tempora": ["Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6", "Pent01-0", "Pent01-1", "Pent01-2", "Pent01-3"]},
+      "source": "Demande de l'utilisateur du 27 nov. : Neuvaine au Très Saint Sacrement, Montréal, Bureau des Œuvres eucharistiques, s. d. (imprimatur de Mgr Paul Bruchési, vu sur l'image), p. 5-16, relue sur l'image ; décision de l'utilisateur : les neuf jours qui finissent la veille de la Fête-Dieu (calendrier de 1954, jeudi après la Trinité, Pent01-4)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"notice": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## Conseils pratiques pour assurer le succès de la Neuvaine"}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## Ier jour"}, "quand": {"code_tempora": ["Pasc7-2"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## Ier jour", "a": "### Prière spéciale de la Neuvaine"}, "quand": {"code_tempora": ["Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6", "Pent01-0", "Pent01-1", "Pent01-2", "Pent01-3"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## IIème jour", "retirer": ["*Laudes ac gratiæ, Adoro te, etc. Verset et Répons comme le premier jour.*", "*Pater, Ave, Gloria, Verset, Répons et Oraison comme le premier jour.*"]}, "quand": {"code_tempora": ["Pasc7-3"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## IIIème jour", "retirer": ["*Laude ac gratiæ, Adoro te, etc.*", "*Pater, Ave, Gloria, etc.*"]}, "quand": {"code_tempora": ["Pasc7-4"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## IVème jour", "retirer": ["*Laudes ac gratiæ, Adoro te, etc.*", "*Pater, Ave, Gloria, etc.*"]}, "quand": {"code_tempora": ["Pasc7-5"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## Vième jour", "retirer": ["*Laudes ac gratiæ, Adoro te, etc.*", "*Pater, Ave, Gloria, etc.*"]}, "quand": {"code_tempora": ["Pasc7-6"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## VIème jour", "retirer": ["*Laudes ac gratiæ, Adoro te, etc.*", "*Pater, Ave, Gloria, etc.*"]}, "quand": {"code_tempora": ["Pent01-0"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## VIIème jour", "retirer": ["*Laudes ac gratiæ, Adoro te, etc.*", "*Pater, Ave, Gloria, etc.*"]}, "quand": {"code_tempora": ["Pent01-1"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## VIIIème jour", "retirer": ["*Laudes ac gratiæ, Adoro te, etc.*", "*Pater, Ave, Gloria, etc.*"]}, "quand": {"code_tempora": ["Pent01-2"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## IXème jour", "retirer": ["*Laudes ac gratiæ, Adoro te, etc.*", "*Pater, Ave, Gloria, etc.*"]}, "quand": {"code_tempora": ["Pent01-3"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## Ier jour", "de": "*Pater, Ave, Gloria Patri.*"}, "quand": {"code_tempora": ["Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6", "Pent01-0", "Pent01-1", "Pent01-2", "Pent01-3"]}},
+          {"texte": "bureaueuch:neuvaine-saint-sacrement", "extrait": {"section": "## Prière pour la Cloture de la Neuvaine"}, "quand": {"code_tempora": ["Pent01-3"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-saints-auxiliaires",
+      "titre": "Neuvaine aux saints Auxiliaires",
+      "motif": {"fins": ["demande", "intercession"], "objets": ["saints"], "note": "les neuf jours avant la fête de chacun des quatorze saints Auxiliaires (calendrier de 1954 ; Martyrologe pour saint Acace) : la prière préparatoire, la prière et l'invocation du saint du moment, la prière de la fin (Hammer, 1909, traduction de travail)"},
+      "revision": 1,
+      "quand": {"ou": [{"autour": {"ancre": "02-03", "de": -9, "a": -1}}, {"autour": {"ancre": "04-23", "de": -9, "a": -1}}, {"autour": {"ancre": "05-08", "de": -9, "a": -1}}, {"autour": {"ancre": "06-02", "de": -9, "a": -1}}, {"autour": {"ancre": "06-15", "de": -9, "a": -1}}, {"autour": {"ancre": "07-20", "de": -9, "a": -1}}, {"autour": {"ancre": "07-25", "de": -9, "a": -1}}, {"autour": {"ancre": "07-27", "de": -9, "a": -1}}, {"autour": {"ancre": "08-08", "de": -9, "a": -1}}, {"autour": {"ancre": "09-01", "de": -9, "a": -1}}, {"autour": {"ancre": "09-20", "de": -9, "a": -1}}, {"autour": {"ancre": "10-09", "de": -9, "a": -1}}, {"autour": {"ancre": "11-25", "de": -9, "a": -1}}, {"autour": {"ancre": "12-04", "de": -9, "a": -1}}]},
+      "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909, neuvaines nouvelles, en français seulement) et décisions du 2 déc. (une ligne commune qui affiche le saint du moment ; saint Acace du 29 avril au 7 mai, Martyrologe du 8 mai) : Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 219-236, anglais recopié sur l'image, traduction de travail à relire ; jours : les neuf qui finissent la veille de la fête (Blaise 3 févr., Georges 23 avr., Acace 8 mai, Érasme 2 juin, Guy 15 juin, Marguerite 20 juill., Christophe 25 juill., Pantaléon 27 juill., Cyriaque 8 août, Gilles 1er sept., Eustache 20 sept., Denis 9 oct., Catherine 25 nov., Barbe 4 déc.)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## Prière préparatoire pour chacune des neuvaines suivantes"}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## II. Neuvaine en l'honneur de saint Blaise"}, "quand": {"autour": {"ancre": "02-03", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## I. Neuvaine en l'honneur de saint Georges"}, "quand": {"autour": {"ancre": "04-23", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## IX. Neuvaine en l'honneur de saint Acace"}, "quand": {"autour": {"ancre": "05-08", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## III. Neuvaine en l'honneur de saint Érasme"}, "quand": {"autour": {"ancre": "06-02", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## V. Neuvaine en l'honneur de saint Guy"}, "quand": {"autour": {"ancre": "06-15", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## XII. Neuvaine en l'honneur de sainte Marguerite"}, "quand": {"autour": {"ancre": "07-20", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## VI. Neuvaine en l'honneur de saint Christophe"}, "quand": {"autour": {"ancre": "07-25", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## IV. Neuvaine à saint Pantaléon"}, "quand": {"autour": {"ancre": "07-27", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## VIII. Neuvaine en l'honneur de saint Cyriaque"}, "quand": {"autour": {"ancre": "08-08", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## XI. Neuvaine en l'honneur de saint Gilles"}, "quand": {"autour": {"ancre": "09-01", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## X. Neuvaine en l'honneur de saint Eustache"}, "quand": {"autour": {"ancre": "09-20", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## VII. Neuvaine en l'honneur de saint Denis"}, "quand": {"autour": {"ancre": "10-09", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## XIII. Neuvaine en l'honneur de sainte Catherine"}, "quand": {"autour": {"ancre": "11-25", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## XIV. Neuvaine en l'honneur de sainte Barbe"}, "quand": {"autour": {"ancre": "12-04", "de": -9, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-chacun-des-auxiliaires", "extrait": {"section": "## Prière pour la fin de chacune des neuvaines"}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-quatorze-auxiliaires",
+      "titre": "Neuvaine aux quatorze saints Auxiliaires avant l'anniversaire du baptême",
+      "motif": {"fins": ["demande", "intercession"], "objets": ["saints"], "note": "les neuf jours qui finissent la veille de l'anniversaire du baptême inscrit au profil spirituel, « pour avoir plus de grâces » : méditation, pratique et prière du jour, litanie et invocation des saints Auxiliaires (Hammer, 1909, traduction de travail) ; sans date de baptême au profil, la neuvaine reste dans la bibliothèque"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : « les 9 jours d'avant mon baptême, pour m'aider à avoir plus de grâces » ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 237-258, anglais recopié sur l'image, traduction de travail à relire ; le livre ne donne aucune date ; ancre { profil: 'bapteme' } de Quand.autour (date du profil fournie par le contexte)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Prière préparatoire (de saint Alphonse de Liguori)"}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Premier jour. La dévotion aux quatorze saints Auxiliaires"}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -9, "a": -9}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Deuxième jour. La destinée de l'homme", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -8, "a": -8}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Troisième jour. La vertu de foi", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -7, "a": -7}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Quatrième jour. La vertu d'espérance", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -6, "a": -6}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Cinquième jour. L'amour de Dieu", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -5, "a": -5}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Sixième jour. La vertu de charité", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -4, "a": -4}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Septième jour. Le respect humain", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -3, "a": -3}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Huitième jour. La prière", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -2, "a": -2}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Neuvième jour. La persévérance", "retirer": ["*Litanie et prières, page 240.*"]}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -1, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Litanie des quatorze saints Auxiliaires (pour la dévotion privée)"}},
+          {"texte": "hammer1909:neuvaine-quatorze-auxiliaires", "extrait": {"section": "## Prière pour la fin de la neuvaine"}, "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -1, "a": -1}}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-purification",
+      "titre": "Neuvaine pour la fête de la Purification",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "du 24 janvier au 1er février, jours du livre (« Elle commence le 24 janvier ») : neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "02-02", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 déc. (continuer les neuvaines ; Hammer 1909 : Annonciation et Purification en français ancien d'abord) : Recueil de neuvaines préparatoires, Lévis, 1886 (« publié avec l'autorisation épiscopale », même édition que les neuvaines de la Nativité et de l'Assomption), relu sur l'image ; p. 38-42",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "neuvaines-1886:purification"}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-annonciation",
+      "titre": "Neuvaine pour la fête de l'Annonciation",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "du 16 au 24 mars, jours du livre (« Elle commence le 16 mars ») : neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "03-25", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 déc. (continuer les neuvaines ; Hammer 1909 : Annonciation et Purification en français ancien d'abord) : Recueil de neuvaines préparatoires, Lévis, 1886 (« publié avec l'autorisation épiscopale », même édition que les neuvaines de la Nativité et de l'Assomption), relu sur l'image ; p. 33-38 ; jours du livre, même quand la fête est transférée (5 avril 2027, la fête tombant le Jeudi saint)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "neuvaines-1886:annonciation"}
+        ]
+      }
+    },
+    {
+      "id": "prog:octave-immaculee-conception",
+      "titre": "Octave d'actions de grâces de l'Immaculée Conception",
+      "motif": {"fins": ["action-de-graces", "louange"], "objets": ["sainte-vierge", "coeur-immacule"], "note": "du 8 au 15 décembre, pendant l'octave liturgique de la fête (calendrier inchangé) : prières communes, prière du jour, et l'hymne d'actions de grâces le dernier jour (Manuel de l'Immaculée Conception, Québec, 1855)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "12-08", "de": 0, "a": 7}},
+      "source": "Demande de l'utilisateur du 2 déc. (« octave après » une fête) : Manuel de l'Immaculée Conception, Québec, 1855 (approuvé par les administrateurs des diocèses de Québec et de Montréal), « Exercice pour une octave d'actions de grâces », p. 120-134, relu sur l'image ; huit jours, la fête et les sept jours de l'octave liturgique de 1954 (8-15 déc.) ; dévotion privée, le calendrier n'est pas touché",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "## Prières communes à chaque jour de l'octave d'actions de grâces"}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Premier Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 0, "a": 0}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Deuxième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 1, "a": 1}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Troisième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 2, "a": 2}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Quatrième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 3, "a": 3}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Cinquième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 4, "a": 4}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Sixième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 5, "a": 5}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Septième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 6, "a": 6}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "### Huitième Jour."}, "quand": {"autour": {"ancre": "12-08", "de": 7, "a": 7}}},
+          {"texte": "immaculee1855:octave-actions-de-graces", "extrait": {"section": "## Hymne d'actions de grâces, en l'honneur de l'Immaculée Conception"}, "quand": {"autour": {"ancre": "12-08", "de": 7, "a": 7}}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-sept-douleurs-septembre",
+      "titre": "Neuvaine des sept Douleurs (septembre)",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge", "passion"], "note": "du 6 au 14 septembre, avant la fête du 15 : méditation et pratique de Hammer (traduction de travail) ; la prière du jour est celle de l'exercice des sept Douleurs dit chaque jour de septembre, non répétée"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "09-15", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : les deux placements, la même méditation ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 115-132, anglais recopié sur l'image, traduction de travail à relire ; les neuf jours qui finissent la veille de la fête du 15 septembre ; la prière de chaque douleur est celle de prog:sept-douleurs-septembre (Jardin de l'âme), dite le même jour",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Prière préparatoire"}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Premier jour. Dévotion aux sept douleurs de Marie"}, "quand": {"autour": {"ancre": "09-15", "de": -9, "a": -9}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Deuxième jour. Première douleur de Marie : la prophétie de Siméon au temple"}, "quand": {"autour": {"ancre": "09-15", "de": -8, "a": -8}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Troisième jour. Deuxième douleur de Marie : la fuite en Égypte"}, "quand": {"autour": {"ancre": "09-15", "de": -7, "a": -7}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Quatrième jour. Troisième douleur de Marie : Jésus perdu à Jérusalem"}, "quand": {"autour": {"ancre": "09-15", "de": -6, "a": -6}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Cinquième jour. Quatrième douleur de Marie : elle rencontre Jésus portant sa croix"}, "quand": {"autour": {"ancre": "09-15", "de": -5, "a": -5}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Sixième jour. Cinquième douleur de Marie : au pied de la croix"}, "quand": {"autour": {"ancre": "09-15", "de": -4, "a": -4}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Septième jour. Sixième douleur de Marie : le corps de Jésus descendu de la croix"}, "quand": {"autour": {"ancre": "09-15", "de": -3, "a": -3}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Huitième jour. Septième douleur de Marie : Jésus est enseveli"}, "quand": {"autour": {"ancre": "09-15", "de": -2, "a": -2}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Neuvième jour. Pourquoi Marie a dû souffrir"}, "quand": {"autour": {"ancre": "09-15", "de": -1, "a": -1}}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Oraison jaculatoire"}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-sept-douleurs-careme",
+      "titre": "Neuvaine des sept Douleurs (avant le vendredi de la Passion)",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge", "passion"], "note": "les neuf jours qui finissent le jeudi de la Passion, veille de Notre-Dame des Sept Douleurs : méditation et pratique de Hammer (traduction de travail), et l'exercice du Cœur affligé de Marie (Beringer n° 450), sauf le samedi où il est déjà dit"},
+      "revision": 1,
+      "quand": {"code_tempora": ["Quad4-3", "Quad4-4", "Quad4-5", "Quad4-6", "Quad5-0", "Quad5-1", "Quad5-2", "Quad5-3", "Quad5-4"]},
+      "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : les deux placements, la même méditation ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 115-132, anglais recopié sur l'image, traduction de travail à relire ; les neuf jours qui finissent le jeudi de la Passion (Quad4-3 … Quad5-4), veille de la fête du vendredi de la Passion ; prière du jour : Beringer 1925, n° 450, sauf le samedi (Quad4-6), où la dévotion du samedi la dit déjà",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Prière préparatoire"}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Premier jour. Dévotion aux sept douleurs de Marie"}, "quand": {"code_tempora": ["Quad4-3"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Deuxième jour. Première douleur de Marie : la prophétie de Siméon au temple"}, "quand": {"code_tempora": ["Quad4-4"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Troisième jour. Deuxième douleur de Marie : la fuite en Égypte"}, "quand": {"code_tempora": ["Quad4-5"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Quatrième jour. Troisième douleur de Marie : Jésus perdu à Jérusalem"}, "quand": {"code_tempora": ["Quad4-6"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Cinquième jour. Quatrième douleur de Marie : elle rencontre Jésus portant sa croix"}, "quand": {"code_tempora": ["Quad5-0"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Sixième jour. Cinquième douleur de Marie : au pied de la croix"}, "quand": {"code_tempora": ["Quad5-1"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Septième jour. Sixième douleur de Marie : le corps de Jésus descendu de la croix"}, "quand": {"code_tempora": ["Quad5-2"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Huitième jour. Septième douleur de Marie : Jésus est enseveli"}, "quand": {"code_tempora": ["Quad5-3"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Neuvième jour. Pourquoi Marie a dû souffrir"}, "quand": {"code_tempora": ["Quad5-4"]}},
+          {"texte": "beringer:coeur-afflige-de-marie", "quand": {"code_tempora": ["Quad4-3", "Quad4-4", "Quad4-5", "Quad5-0", "Quad5-1", "Quad5-2", "Quad5-3", "Quad5-4"]}},
+          {"texte": "hammer1909:neuvaine-sept-douleurs", "extrait": {"section": "## Oraison jaculatoire"}}
+        ]
+      }
+    },
+    {
+      "id": "prog:mois-saint-joseph",
+      "titre": "Mois de saint Joseph",
+      "motif": {"fins": ["louange", "demande"], "objets": ["saint-joseph"], "note": "chaque jour de mars, la prière préparatoire et la prière du jour (Confrérie de Saint-Joseph, Montréal)"},
+      "revision": 1,
+      "quand": {"mois": [3]},
+      "source": "Demande de l'utilisateur du 2 déc. (continuer les dévotions à jours comptés ; mois de saint Joseph, consigne § 3) : Manuel de la Confrérie de Saint Joseph, Montréal, p. 89-110, relu sur l'image ; « la prière marquée ici pour chaque jour » du mois de mars",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"notice": "confreriejoseph:mois-saint-joseph", "extrait": {"a": "## Prière préparatoire"}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière préparatoire"}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le premier jour"}, "quand": {"dates": ["03-01"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le deuxième jour"}, "quand": {"dates": ["03-02"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le troisième jour"}, "quand": {"dates": ["03-03"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le quatrième jour"}, "quand": {"dates": ["03-04"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le cinquième jour"}, "quand": {"dates": ["03-05"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le sixième jour"}, "quand": {"dates": ["03-06"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le septième jour"}, "quand": {"dates": ["03-07"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le huitième jour"}, "quand": {"dates": ["03-08"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le neuvième jour"}, "quand": {"dates": ["03-09"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le dixième jour"}, "quand": {"dates": ["03-10"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le onzième jour"}, "quand": {"dates": ["03-11"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le douzième jour"}, "quand": {"dates": ["03-12"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le treizième jour"}, "quand": {"dates": ["03-13"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le quatorzième jour"}, "quand": {"dates": ["03-14"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le quinzième jour"}, "quand": {"dates": ["03-15"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le seizième jour"}, "quand": {"dates": ["03-16"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le dix-septième jour"}, "quand": {"dates": ["03-17"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le dix-huitième jour"}, "quand": {"dates": ["03-18"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le dix-neuvième jour"}, "quand": {"dates": ["03-19"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingtième jour"}, "quand": {"dates": ["03-20"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-unième jour"}, "quand": {"dates": ["03-21"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-deuxième jour"}, "quand": {"dates": ["03-22"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-troisième jour"}, "quand": {"dates": ["03-23"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-quatrième jour"}, "quand": {"dates": ["03-24"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-cinquième jour"}, "quand": {"dates": ["03-25"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-sixième jour"}, "quand": {"dates": ["03-26"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-septième jour"}, "quand": {"dates": ["03-27"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-huitième jour"}, "quand": {"dates": ["03-28"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le vingt-neuvième jour"}, "quand": {"dates": ["03-29"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le trentième jour"}, "quand": {"dates": ["03-30"]}},
+          {"texte": "confreriejoseph:mois-saint-joseph", "extrait": {"section": "## Prière pour le trente-unième jour"}, "quand": {"dates": ["03-31"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:trentaine-sainte-vierge",
+      "titre": "Prière de trente jours à la sainte Vierge (mois de Marie)",
+      "motif": {"fins": ["demande"], "objets": ["sainte-vierge", "passion"], "note": "chaque jour du mois de Marie, comme le conseille le livre ; prière de trente jours pour une grâce particulière (Précieux-Sang, Saint-Hyacinthe, 1890)"},
+      "revision": 1,
+      "quand": {"mois": [5]},
+      "source": "Demande de l'utilisateur (dévotions à jours comptés ; prière « pendant trente jours » du Précieux-Sang 1890, consigne § 3) : Nouveau manuel du Très-Précieux Sang, Saint-Hyacinthe, 1890, p. 605-609, relue sur l'image ; placée au mois de Marie, comme le livre le conseille (« chacun des jours du mois de Marie »)",
+      "page": {"moment": "journee", "ordre": 76, "sections": [{"texte": "precieuxsang1890:priere-trente-jours"}]}
+    },
+    {
+      "id": "prog:neuvaine-saint-francois",
+      "titre": "Neuvaine à saint François d'Assise",
+      "motif": {"fins": ["demande", "louange"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint François (4 octobre) : une vertu du saint par jour (Tiers-Ordre, Québec, 1867)"},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "10-04", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 26 nov. (suite) : neuvaine de la Notice sur le Tiers-Ordre, Québec, 1867, p. 37-51, relue sur l'image ; hymne et répons, auxquels le livre renvoie chaque jour, repris à l'affichage",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## Au commencement de chaque exercice"}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 1er jour. Humilité de saint François."}, "quand": {"autour": {"ancre": "10-04", "de": -9, "a": -9}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 2e jour. Pauvreté de St. François.", "retirer": ["*Hymne :* Applaudissez, page 37.", "*Répons :* O St. François, etc. page 39."]}, "quand": {"autour": {"ancre": "10-04", "de": -8, "a": -8}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 3e jour. Pénitence de St. François.", "retirer": ["*Hymne :* Applaudissez, page 37.", "*Répons :* O St. François, etc. page 39."]}, "quand": {"autour": {"ancre": "10-04", "de": -7, "a": -7}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 4e jour. Patience de St. François.", "retirer": ["*Hymne :* Applaudissez, page 37.", "*Répons :* O St. François, etc. page 39."]}, "quand": {"autour": {"ancre": "10-04", "de": -6, "a": -6}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 5e jour. Charité de St. François, son amour pour Dieu.", "retirer": ["*Hymne :* Applaudissez, page 37.", "*Répons :* O St. François, etc. page 39."]}, "quand": {"autour": {"ancre": "10-04", "de": -5, "a": -5}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 6e jour. Amour de St. François pour le prochain.", "retirer": ["*Hymne :* Applaudissez, page 37.", "*Répons :* O St. François etc. page 39."]}, "quand": {"autour": {"ancre": "10-04", "de": -4, "a": -4}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 7e jour. Dévotion de S. François pour les mystères de Jésus.", "retirer": ["*Hymne :* Applaudissez, page 37.", "*Répons :* St. François etc. page 39."]}, "quand": {"autour": {"ancre": "10-04", "de": -3, "a": -3}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 8e jour. Les saints stigmates de S. François.", "retirer": ["*Hymne :* Applaudissez, page 37.", "*Répons :* O St. François etc. page 39."]}, "quand": {"autour": {"ancre": "10-04", "de": -2, "a": -2}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## 9e jour. Heureuse mort de S. François.", "retirer": ["*Hymne :* Applaudissez, page 37.", "*Répons :* O St. François etc. page 39."]}, "quand": {"autour": {"ancre": "10-04", "de": -1, "a": -1}}},
+          {"texte": "tiersordre1867:neuvaine-saint-francois", "extrait": {"section": "## A la fin de chaque exercice"}}
+        ]
+      }
+    },
+    {
       "id": "prog:priere-du-soir",
       "titre": "Prière du soir et examen de conscience",
       "motif": {"fins": ["action-de-graces", "demande", "reparation"], "objets": ["trinite"], "note": "rendre grâces, examiner sa conscience et demander pardon avant la nuit (LISTE_DU_JOUR, Soir)"},
-      "revision": 1,
+      "revision": 3,
       "rang": "praecipua",
-      "source": "Audit des dévotions, § 2.1 ; audit du corpus A14 : l'antienne de la Vierge en dernier",
+      "source": "Audit des dévotions, § 2.1 ; audit du corpus A14 : l'antienne de la Vierge en dernier ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : l'Ave dit trois fois avec l'invocation de saint Alphonse (Beringer 1925, n° 444 ; Ench. 1952, n° 358)",
       "page": {
         "moment": "soir",
         "ordre": 90,
         "sections": [
           {
+            "partie": "Don du Saint-Esprit du jour"
+          },
+          {
             "point": "debut"
           },
           {
-            "texte": "paroissien:priere-du-soir"
+            "partie": "Prière du soir"
+          },
+          {
+            "texte": "paroissien:priere-du-soir",
+            "extrait": {
+              "a": "## Le Symbole des Apôtres"
+            }
+          },
+          {
+            "texte": "beringer:trois-ave-immaculee-conception"
+          },
+          {
+            "texte": "paroissien:priere-du-soir",
+            "extrait": {
+              "de": "## Le Symbole des Apôtres"
+            },
+            "suite": true
+          },
+          {
+            "partie": "Recommandations du soir"
           },
           {
             "point": "fin"
@@ -1078,10 +2276,184 @@
       }
     },
     {
+      "id": "prog:ames-du-soir",
+      "titre": "Prière du jour pour les âmes du purgatoire",
+      "motif": {
+        "fins": [
+          "intercession",
+          "propitiation"
+        ],
+        "objets": [
+          "ames-du-purgatoire"
+        ],
+        "note": "chaque soir, la prière du jour pour les défunts (Beringer, n° 615) ; le lundi a sa dévotion propre ; en novembre, une prière de plus, une semaine sur deux chacune"
+      },
+      "revision": 2,
+      "source": "Décision de l'utilisateur du 22 nov. : chaque soir sauf le lundi, à la fin de la prière du soir (audit ARCHICONFRERIES_EN) ; décision du 26 nov. (lot A) : en novembre, les âmes les plus oubliées (Perpétuel-Secours, 1878) et la délivrance des âmes (Précieux-Sang, 1890)",
+      "insertions": [
+        {
+          "hote": "prog:priere-du-soir",
+          "point": "fin",
+          "sections": [
+            {
+              "texte": {
+                "selon": "jour_semaine",
+                "valeurs": [
+                  "beringer:ames-purgatoire-dimanche",
+                  null,
+                  "beringer:ames-purgatoire-mardi",
+                  "beringer:ames-purgatoire-mercredi",
+                  "beringer:ames-purgatoire-jeudi",
+                  "beringer:ames-purgatoire-vendredi",
+                  "beringer:ames-purgatoire-samedi"
+                ]
+              }
+            },
+            {
+              "texte": {
+                "selon": "rotation",
+                "roue": "roue:ames-novembre",
+                "unite": "semaine",
+                "parmi": [
+                  "perpetuelsecours1878:ames-les-plus-oubliees",
+                  "precieuxsang1890:priere-delivrance-ames-purgatoire"
+                ]
+              },
+              "quand": {
+                "mois": [
+                  11
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prog:sainte-famille",
+      "titre": "A la Sainte Famille",
+      "motif": {
+        "fins": [
+          "demande"
+        ],
+        "objets": [
+          "jesus-christ",
+          "sainte-vierge",
+          "saint-joseph"
+        ],
+        "note": "mois de la Sainte Famille (février) et sa fête"
+      },
+      "revision": 1,
+      "quand": {
+        "ou": [
+          {
+            "mois": [
+              2
+            ]
+          },
+          {
+            "office": "^Sainte Famille"
+          }
+        ]
+      },
+      "source": "Décision de l'utilisateur du 22 nov. : en février et à la fête de la Sainte Famille (Beringer, n° 298)",
+      "insertions": [
+        {
+          "hote": "prog:priere-du-soir",
+          "point": "fin",
+          "sections": [
+            {
+              "texte": "beringer:a-la-sainte-famille"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prog:consecrations-fetes",
+      "titre": "Consécration du jour de la fête",
+      "motif": {
+        "fins": [
+          "adoration",
+          "louange"
+        ],
+        "objets": [
+          "sacre-coeur",
+          "coeur-immacule",
+          "jesus-christ",
+          "precieux-sang",
+          "sainte-vierge"
+        ],
+        "note": "renouveler une fois l'an la consécration propre à la fête (archiconfréries)"
+      },
+      "revision": 2,
+      "source": "Décision de l'utilisateur du 22 nov. : les consécrations des archiconfréries le jour de leur fête (audit ARCHICONFRERIES_FR) ; décision du 26 nov. (lot A) : consécration au Précieux Sang le 1er juillet ; consécration de l'Archiconfrérie de N.-D. du Perpétuel-Secours le jour de sa fête, absente du calendrier de 1954 et « fixée au dimanche qui précède le 24 Juin » (Notre-Dame du Perpétuel-Secours… archiconfrérie et exercices de piété, Montréal, 1878, p. 141), soit le dimanche du 17 au 23 juin",
+      "insertions": [
+        {
+          "hote": "prog:priere-du-matin",
+          "point": "fin",
+          "sections": [
+            {
+              "texte": {
+                "selon": "quand",
+                "cas": [
+                  {
+                    "quand": {
+                      "office": "^Sacré-Cœur de Jésus$"
+                    },
+                    "texte": "garde1886:consecration-coeur-de-jesus"
+                  },
+                  {
+                    "quand": {
+                      "office": "^Cœur Immaculé de Marie$"
+                    },
+                    "texte": "desgenettes:oraison-consecration-coeur-de-marie"
+                  },
+                  {
+                    "quand": {
+                      "code_tempora": [
+                        "Quadp3-2"
+                      ]
+                    },
+                    "texte": "janvier:consecration-archiconfrerie"
+                  },
+                  {
+                    "quand": {
+                      "dates": [
+                        "07-01"
+                      ]
+                    },
+                    "texte": "precieuxsang1890:consecration-au-precieux-sang"
+                  },
+                  {
+                    "quand": {
+                      "jours_semaine": [
+                        0
+                      ],
+                      "dates": [
+                        "06-17",
+                        "06-18",
+                        "06-19",
+                        "06-20",
+                        "06-21",
+                        "06-22",
+                        "06-23"
+                      ]
+                    },
+                    "texte": "perpetuelsecours1878:consecration-archiconfrerie"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "prog:don-du-jour",
       "titre": "Demande du don du Saint-Esprit",
       "motif": {"fins": ["demande"], "objets": ["saint-esprit", "sainte-vierge"], "note": "un don du Saint-Esprit par jour, avec la douleur de Marie correspondante (Ench. 1952, n° 383)"},
-      "revision": 1,
+      "revision": 2,
       "quand": {
         "sauf": {
           "ou": [
@@ -1090,11 +2462,14 @@
             },
             {
               "mois": [9]
+            },
+            {
+              "code_tempora": ["Quad4-3", "Quad4-4", "Quad4-5", "Quad5-0", "Quad5-1", "Quad5-2", "Quad5-3", "Quad5-4"]
             }
           ]
         }
       },
-      "source": "Arbitrage du 19 nov. : don et douleur du jour en une seule rotation, dans la prière du soir ; le samedi et en septembre, la prière entière est déjà dite (Cœur affligé, sept Douleurs)",
+      "source": "Arbitrage du 19 nov. : don et douleur du jour en une seule rotation, dans la prière du soir ; le samedi et en septembre, la prière entière est déjà dite (Cœur affligé, sept Douleurs) ; de même pendant la neuvaine des sept Douleurs avant le vendredi de la Passion (décision du 2 déc., prog:neuvaine-sept-douleurs-careme)",
       "insertions": [
         {
           "hote": "prog:priere-du-soir",
@@ -1165,13 +2540,13 @@
       "id": "lec:doctrine",
       "titre": "Somme théologique",
       "motif": {"note": "instruction doctrinale : Somme théologique, un article par jour (SPEC § 11, décisions)"},
-      "revision": 1,
-      "source": "SPEC § 11 : un article par jour, traduction Lachat ; données à fournir, compté quand elles existeront",
+      "revision": 2,
+      "source": "SPEC § 11 : un article par jour, traduction Lachat, latin en regard ; data/somme (lot 10), marque-page meta marque-somme",
       "lecture": {
         "section": "doctrine",
-        "route": "/lecture",
+        "route": "/lecture/doctrine",
         "ordre": 30,
-        "compte": false
+        "compte": true
       }
     },
     {
@@ -1575,6 +2950,21 @@
     "Au nom du Père, et du Fils, et du Saint-Esprit. Ainsi soit-il.",
     "Gloire au Père, au Fils et au Saint-Esprit, maintenant et toujours, comme dans le commencement et dans les siècles des siècles. Ainsi soit-il."
   ],
+  "repetitions": [
+    {
+      "texte": "beringer:trois-ave-immaculee-conception",
+      "entrees": ["prog:priere-du-matin", "prog:priere-du-soir"],
+      "raison": "Les trois Ave de saint Alphonse se disent matin et soir : saint Alphonse recommandait cette pratique « pour chaque matin et chaque soir » (Beringer 1925, n° 444) ; l'indulgence (Ench. 1952, n° 358, 300 jours) se gagne chaque fois.",
+      "source": "Décision de l'utilisateur du 2 déc. 2026 (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md, § Suite du 2 déc.)"
+    }
+  ],
+  "renvois": [
+    {
+      "expressions": ["psaume *De profundis*", "psaume *De Profundis*"],
+      "texte": "paroissien:de-profundis",
+      "source": "Prière du jour pour les âmes du purgatoire (beringer:ames-purgatoire-*, Beringer 1925, n° 615) : « Notre Père ; Je vous salue, Marie ; psaume De profundis » ; demande de l'utilisateur du 2 déc. 2026 : un lien vers le De profundis du Paroissien"
+    }
+  ],
   "a_fournir": [
     {
       "quoi": "« Cœur immaculé de Marie, priez pour nous… » (scapulaire vert) : source ancienne",
@@ -1609,7 +2999,7 @@
       }
     },
     {
-      "quoi": "Somme théologique, traduction Lachat (1856), latin en regard",
+      "quoi": "Somme théologique, traduction Lachat, latin en regard : la suite après la Iª q. 5 (Iª q. 1-5 livrées, lot 10)",
       "ou": "lec:doctrine"
     }
   ]

@@ -39,6 +39,8 @@ export interface Contexte {
 	/** Dimensions d'un texte (dimensions.ts : réglage de l'utilisateur, classement livré, motifs). */
 	dimensions?: (id: string) => Dimensions | undefined;
 	vocabulaire?: Vocabulaire | null;
+	/** Dates du profil spirituel (rubrique → « MM-JJ », `datesDuProfil`), pour les ancres `{ profil }` de `Quand.autour`. */
+	profil?: Record<string, string>;
 }
 
 type Bloc = SectionResolue | { point: string };
@@ -47,6 +49,11 @@ const ORDRE_MOMENTS: Record<Moment, number> = { matin: 0, journee: 1, soir: 2 };
 
 /** Identifiant d'une pratique du plan sans l'année : « plan:2026:treize-mardis-de-s-antoine » → « treize-mardis-de-s-antoine ». */
 export const cleDuPlan = (id: string) => id.replace(/^plan:(\d{4}:)?/, '');
+
+/** Le texte peut-il être dit par ces deux entrées le même jour ? Seulement si une répétition le déclare (programme.json). */
+export function repetee(programme: Pick<Programme, 'repetitions'>, texte: string, a: string, b: string): boolean {
+	return (programme.repetitions ?? []).some((r) => r.texte === texte && r.entrees.includes(a) && r.entrees.includes(b));
+}
 
 /** Entrées livrées, modifiées par les réglages de l'utilisateur, plus ses ajouts. */
 export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageProgramme[] = []): EntreeProgramme[] {
@@ -68,7 +75,7 @@ export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageP
 }
 
 export function journee(programme: Programme, ctx: Contexte): Journee {
-	const j = ctx.jour;
+	const j = ctx.profil ? { ...ctx.jour, profil: ctx.profil } : ctx.jour;
 	const date = j.date;
 	const pratiques = (ctx.pratiques ?? []).filter((p) => !p.supprimeLe);
 
@@ -110,6 +117,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 			if ('point' in s) out.push({ point: s.point });
 			else if ('champ' in s) out.push({ genre: 'champ', champ: s.champ, origine });
 			else if ('editorial' in s) out.push({ genre: 'editorial', contenu: s.editorial, origine });
+			else if ('partie' in s) out.push({ genre: 'partie', contenu: s.partie, origine, ...(s.replie && { replie: true }) });
 			else if ('notice' in s) {
 				const c = choisir(s.notice);
 				if (c)
@@ -213,12 +221,16 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 				const places: number[] = [];
 				hote.blocs.forEach((b, k) => estPoint(b) && b.point === ins.point && places.push(k));
 				if (!places.length) hote.blocs.push(...avecHeure);
-				// à un même point, les invités se suivent dans l'ordre du programme
-				for (const k of places.reverse()) {
+				// à un même point, les invités se suivent dans l'ordre du programme ; « repartir » : une section par passage
+				const parPassage = (i: number) => (ins.repartir ? avecHeure.slice(i, i + 1) : avecHeure);
+				for (let i = places.length - 1; i >= 0; i--) {
+					const k = places[i];
+					const ajout = parPassage(i);
+					if (!ajout.length) continue;
 					const marque = hote.blocs[k] as { point: string };
 					const deja = dejaPlaces.get(marque) ?? 0;
-					hote.blocs.splice(k + 1 + deja, 0, ...avecHeure);
-					dejaPlaces.set(marque, deja + avecHeure.length);
+					hote.blocs.splice(k + 1 + deja, 0, ...ajout);
+					dejaPlaces.set(marque, deja + ajout.length);
 				}
 				if (!hote.invites.includes(e.id)) hote.invites.push(e.id);
 				continue;
@@ -290,6 +302,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 				return true;
 			}
 			if (deja.origine === b.origine) return true; // même pratique, dite à plusieurs heures ou à chaque dizaine
+			if (repetee(programme, b.texte, deja.origine, b.origine)) return true; // répétition déclarée (programme.json)
 			conflits.push({ texte: b.texte, garde: deja.origine, retire: b.origine });
 			return false;
 		});
