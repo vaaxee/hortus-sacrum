@@ -1,0 +1,51 @@
+# Méditations de S. Anselme, trad. H. Denain, t. I (Paris, Poussielgue-Rusand, 1848). Page = vue − 59.
+# Lecture A : couche texte du PDF (Google, ordre du flux) ; lecture B : Tesseract fra ; lecture C : Tesseract lat+fra.
+# Désaccords et mots inconnus revus sur l'image ; pages relues à 90 dpi pour les alinéas et la ponctuation ;
+# vers de la méditation XIX recopiés sur l'image agrandie (la couche texte les avait pris pour une note).
+# Mots coupés par la couche Google (« favorablemen t ») recollés ; guillemets de continuation en tête de ligne
+# (usage typographique de l'édition pour les citations) ôtés. Coquilles de l'édition gardées (« uue », p. 277).
+# Note du traducteur sur les vers de la méditation XIX reprise dans l'usage de la pièce.
+# meditation-19.md | vers p. 265-266 (vues 324-325) pris pour une note par la couche texte | recopiés sur l'image agrandie | image
+# page ou fichier | forme lue | retenue | raison
+# meditation-08.md (p. 90-97 (vues 149-156))
+p. 96 | envoyez-inoi | envoyez-moi | automatique
+meditation-08.md | "MÉDITATION HUITIÈME.\n\nÉLÉVATION D'UNE AME PÉNITENTE AU PÈRE CÉLESTE." | "## Élévation d'une âme pénitente au Père céleste." | image
+meditation-08.md | 'mise sur · "\n\nmes lèvres' | 'mise sur mes lèvres' | image
+meditation-08.md | 'sur mọi votre' | 'sur moi votre' | image
+meditation-08.md | 'à votre toutepuissance' | 'à votre toute-puissance' | image
+meditation-08.md | 'favorablemen t' | 'favorablement' | image
+meditation-08.md | 'dispensateu r' | 'dispensateur' | image
+meditation-08.md | 'incalculable s' | 'incalculables' | image
+meditation-08.md | 'miséri-– corde' | 'miséricorde' | image
+meditation-08.md | "l'impuissanc e" | "l'impuissance" | image
+meditation-08.md | 'miséricorde s, tournez' | 'miséricordes, tournez' | image
+meditation-08.md | 'surabondant s' | 'surabondants' | image
+meditation-08.md | 'et la honté dont' | 'et la honte dont' | image
+meditation-08.md | "J'appelle dé ce nom" | "J'appelle de ce nom" | image
+# meditation-11.md (p. 161-163 (vues 220-222))
+meditation-11.md | 'MÉDITATION ONZIÈME.\n\nDOUCEUR DE JÉSUS -CHRIST DANS SA PASSION.' | '## Douceur de Jésus-Christ dans sa passion.' | image
+meditation-11.md | 'dire à sa bien-aimée : (( O ma' | 'dire à sa bien-aimée : « O ma' | image
+meditation-11.md | 'Presse done tendrement' | 'Presse donc tendrement' | image
+meditation-11.md | "l'entendre dire « O vous" | "l'entendre dire : « O vous" | image
+meditation-11.md | 'embrasseme nts vòs forces' | 'embrassements vos forces' | image
+meditation-11.md | 'avait pour nous Doux, quand ses deux' | 'avait pour nous\n\nDoux, quand ses deux' | image
+meditation-11.md | 'miséricordieuse. bonté' | 'miséricordieuse bonté' | image
+meditation-11.md | fin de la pièce après « ma parole et mon action. » | image
+# meditation-19.md (p. 265-279 (vues 324-338))
+p. 267 | ǝn | on (T = TL) | deux lectures Tesseract contre la couche Google
+meditation-19.md | 'ma dé< tresse' | 'ma détresse' | image
+meditation-19.md | 'communauté 27\n\navec ce monde' | 'communauté avec ce monde' | image
+meditation-19.md | 'Vous ne pouvez 12*\n\nservir' | 'Vous ne pouvez servir' | image
+meditation-19.md | "n'est pas propre < au royaume" | "n'est pas propre au royaume" | image
+meditation-19.md | '« Souvenezvous de' | '« Souvenez-vous de' | image
+meditation-19.md | 'combien vous êtes doux,, ô' | 'combien vous êtes doux, ô' | image
+meditation-19.md | 'enseigne plus, éloquemment' | 'enseigne plus éloquemment' | image
+meditation-19.md | 'absolument. tous les soucis' | 'absolument tous les soucis' | image
+meditation-19.md | 'embarras de ce monde. pour' | 'embarras de ce monde pour' | image
+meditation-19.md | 'suivant les dis A\n\npositions' | 'suivant les dispositions' | image
+meditation-19.md | 'mon ber10 ceau' | 'mon berceau' | image
+meditation-19.md | 'je vous en conjuré, Seigneur' | 'je vous en conjure, Seigneur' | image
+meditation-19.md | 'vous périrà tout' | 'vous périra tout' | image
+meditation-19.md | 'qui espèrént en vous' | 'qui espèrent en vous' | image
+meditation-19.md | "s'estjamais vu" | "s'est jamais vu" | image
+meditation-19.md | 'compagnes inséparable s' | 'compagnes inséparables' | image
