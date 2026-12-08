@@ -18,6 +18,13 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
 | 7 | Propre de France | **Abandonné.** On reste sur le calendrier romain universel. L'utilisateur ajoutera lui-même ses fêtes dans l'app. | — |
 
 ## Restent ouverts
+- **Promesses à récitation quotidienne (4 déc.)** — audit `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md`. À
+  trouver dans une édition ancienne, mot pour mot, avant de compter la promesse ou d'étendre la pratique à chaque jour :
+  les « sept grâces » promises à qui médite chaque jour les douleurs de Marie (notice de `jardin:les-sept-douleurs-de-marie`,
+  attribuée à sainte Brigitte, non retrouvée dans les *Révélations* : audit du corpus R2) ; la promesse du chapelet de
+  saint Michel (point plus bas). Conditions du privilège sabbatin (Office de la sainte Vierge chaque jour, ou ce qui
+  le remplace) : la note de Chaignon (16 juillet) est coupée par l'OCR après « garder la chasteté propre de son état »,
+  à relire sur le scan si l'utilisateur veut la pratique.
 - **Recueils de prières tirées des saints (3 déc.)** — audit `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md`.
   **Scan intégral à fournir** : P. Saint-Omer, *Les plus belles prières de saint Alphonse de Liguori*, Tournai,
   Casterman, 1878 ou réimpression (imprimatur vu sur les extraits Saint-Rémi ; seule la traduction anglaise de 1888 est
