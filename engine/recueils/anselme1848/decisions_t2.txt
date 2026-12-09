@@ -83,3 +83,36 @@ t2-meditation-15.md | 'disciples, commę vous' | 'disciples, comme vous' | image
 # t2-meditation-16.md (p. 79-86 (vues 90-97))
 t2-meditation-16.md | 'vous régnéz sur' | 'vous régnez sur' | image
 t2-meditation-16.md | 'et parcourtencore' | 'et parcourt encore' | image
+# t2-meditation-17.md (p. 86-94 (vues 97-105))
+t2-meditation-17.md | 'je mérite de des e del\n\nquetra parless de toute œurs dr epos ns dansb plus for epos i pa Le Seign mang e ses ez to ein de der m me dou e ts ur S dés ira sesd me' | 'je mérite de parvenir' | image
+t2-meditation-17.md | 'êtes notrerédemption' | 'êtes notre rédemption' | image
+t2-meditation-17.md | 'le plus puissant, leplusdésiré' | 'le plus puissant, le plus désiré' | image
+t2-meditation-17.md | 'à madispositionleshymnes' | 'à ma disposition les hymnes' | image
+t2-meditation-17.md | 'votre componctionje devienne' | 'votre componction je devienne' | image
+t2-meditation-17.md | 'infinie, ômon Sauveur' | 'infinie, ô mon Sauveur' | image
+# t2-meditation-18.md (p. 94-99 (vues 105-110))
+t2-meditation-18.md | "traces, àl'odeur de" | "traces, à l'odeur de" | image
+t2-meditation-18.md | "parfums ; quej' y courre" | "parfums ; que j'y courre" | image
+t2-meditation-18.md | 'les tourbillonsorageux' | 'les tourbillons orageux' | image
+t2-meditation-18.md | 'rafraîchisse⚫ment' | 'rafraîchissement' | image
+t2-meditation-18.md | 'chrétienne.\n\nCC T Seigneur Jésus' | 'chrétienne.\n\nSeigneur Jésus' | image
+# t2-meditation-19.md (p. 99-105 (vues 110-116))
+t2-meditation-19.md | 'que vousoppose' | 'que vous oppose' | image
+t2-meditation-19.md | 'choisis et adınis' | 'choisis et admis' | image
+t2-meditation-19.md | 'Ainsi soit-il. ·' | 'Ainsi soit-il.' | image
+# t2-meditation-20.md (p. 105-112 (vues 116-123))
+p. 106 | Oma | O ma (lettrine O collée au mot suivant) | automatique
+t2-meditation-20.md | 'soif ! Enattendantcetheureux jour' | 'soif ! En attendant cet heureux jour' | image
+t2-meditation-20.md | 'la chair de ¿ votre chair' | 'la chair de votre chair' | image
+t2-meditation-20.md | 'ne dé>> tournez' | 'ne détournez' | image
+t2-meditation-20.md | 'le ciel, et as א ו ן hors de vous' | 'le ciel, et hors de vous' | image
+t2-meditation-20.md | 'mon ailégresse' | 'mon allégresse' | image
+# t2-meditation-21.md (p. 112-113 (vues 123-124))
+# t2-meditation-22.md (p. 113-115 (vues 124-126))
+# t2-meditation-23.md (p. 115-119 (vues 126-130))
+t2-meditation-23.md | 'sur leslangueurs' | 'sur les langueurs' | image
+t2-meditation-23.md | "autant Cres ז י י ף qu'il" | "autant qu'il" | image
+# t2-meditation-24.md (p. 119-123 (vues 130-134))
+p. 121 | II | IL | automatique
+t2-meditation-24.md | 'ont contractéesenvers moi' | 'ont contractées envers moi' | image
+t2-meditation-24.md | 'aux dispo+\n\nsitions' | 'aux dispositions' | image
