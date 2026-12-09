@@ -4,7 +4,7 @@
 # recollés ou décollés d'après les lectures Tesseract et le dictionnaire ; guillemets de continuation, signatures de
 # cahier, filigrane « Digitized by Google » et ornements ôtés ; notes du traducteur (vues 185, 266) reprises dans l'usage.
 # Contrôle de complétude : chaque ligne de la lecture Tesseract retrouvée dans le texte (coverT).
-# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30), « [v]ierge » (t. II, Méditation XLVI, p. 197), « embra[s]ez » (t. II, Méditation LIV, p. 240 ; imprimé « embra-ezla »).
+# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30), « [v]ierge » (t. II, Méditation XLVI, p. 197), « embra[s]ez » (t. II, Méditation LIV, p. 240 ; imprimé « embra-ezla »), « je [t]'ai montrées » (t. II, Méditation LXIV, p. 274).
 # page ou fichier | forme lue | retenue | raison
 # t2-meditation-01.md (p. 1-10 (vues 12-21))
 p. 1 | II | IL | automatique
@@ -267,3 +267,52 @@ t2-meditation-61.md | 'plongé. }' | 'plongé.' | image
 t2-meditation-61.md | 'nombreux. "' | 'nombreux.' | image
 t2-meditation-61.md | 'pour må patronne' | 'pour ma patronne' | image
 t2-meditation-61.md | 'votre fils je vous le' | 'votre fils : je vous le' | image
+# t2-meditation-62.md (p. 260-262 (vues 271-273))
+# t2-meditation-63.md (p. 262-270 (vues 273-281))
+t2-meditation-63.md | 'vutoi-même' | 'vu toi-même' | image
+t2-meditation-63.md | "J'avaisété conçu etenfanté" | "J'avais été conçu et enfanté" | image
+t2-meditation-63.md | "Détourner' més" | 'Détourner mes' | image
+t2-meditation-63.md | 'Oprévarications' | 'O prévarications' | image
+t2-meditation-63.md | 'enchaînez-vousvotre' | 'enchaînez-vous votre' | image
+t2-meditation-63.md | 'épouvantée. de ton' | 'épouvantée de ton' | image
+t2-meditation-63.md | 'même 11. 12 serait' | 'même serait' | image
+t2-meditation-63.md | 'suppórter' | 'supporter' | image
+t2-meditation-63.md | "qu'ila recours" | "qu'il a recours" | image
+t2-meditation-63.md | "del'archange" | "de l'archange" | image
+# t2-meditation-64.md (p. 270-277 (vues 281-288))
+t2-meditation-64.md | 'empoisonné s' | 'empoisonnés' | image
+t2-meditation-64.md | "tu l'as compris la brebis" | "tu l'as compris : la brebis" | image
+t2-meditation-64.md | 'que je ai montrées' | "que je [t]'ai montrées" | image
+# t2-meditation-65.md (p. 277-294 (vues 288-305))
+p. 279 | is | 18 | automatique
+t2-meditation-65.md | 'w Le pécheur lui' | 'Le pécheur lui' | image
+t2-meditation-65.md | 'se lèvé' | 'se lève' | image
+t2-meditation-65.md | 'Omes déplorables' | 'O mes déplorables' | image
+t2-meditation-65.md | 'retombanttoujours' | 'retombant toujours' | image
+t2-meditation-65.md | 'la mort quì' | 'la mort qui' | image
+t2-meditation-65.md | 'membre sà chaque' | 'membres à chaque' | image
+t2-meditation-65.md | 'si celuilà' | 'si celui-là' | image
+t2-meditation-65.md | 'Oùirai-je' | 'Où irai-je' | image
+t2-meditation-65.md | 'que Faul encore' | 'que Paul encore' | image
+t2-meditation-65.md | 'entraîné de´rechef' | 'entraîné de rechef' | image
+t2-meditation-65.md | 'je rencontre -4 18 M 10 0 TO prend' | 'je rencontre prend' | image
+t2-meditation-65.md | 'si to 18 deviennent' | 'si tous deviennent' | image
+t2-meditation-65.md | 'anéantie.\n\nII. 13\n\nAme' | 'anéantie.\n\nAme' | image
+t2-meditation-65.md | 'Ainsi soit-il..' | 'Ainsi soit-il.' | image
+t2-meditation-65.md | 'Qué ce mort' | 'Que ce mort' | image
+# t2-meditation-66.md (p. 295-300 (vues 306-311))
+t2-meditation-66.md | 'réu– nira' | 'réunira' | image
+t2-meditation-66.md | 'miséricorde me. fût' | 'miséricorde me fût' | image
+t2-meditation-66.md | 'la misère. sont' | 'la misère sont' | image
+t2-meditation-66.md | 'wwwww Le pécheur' | 'Le pécheur' | image
+# t2-meditation-67.md (p. 300-306 (vues 311-317))
+p. 306 | yous | vous | automatique
+t2-meditation-67.md | 'l\'amour" de Dieu' | "l'amour de Dieu" | image
+# t2-meditation-68.md (p. 307-316 (vues 318-327))
+p. 315 | reinets | remets (T = TL) | deux lectures Tesseract contre la couche Google
+t2-meditation-68.md | 'pas dignè que' | 'pas digne que' | image
+t2-meditation-68.md | 'reproa chées' | 'reprochées' | image
+t2-meditation-68.md | 'seigneur, 11. 14 :\n\nest plus' | 'seigneur, est plus' | image
+t2-meditation-68.md | 'débiteurs pour "\n\nun si grand' | 'débiteurs pour un si grand' | image
+t2-meditation-68.md | 'et rois-noi.' | 'et vois-moi.' | image
+t2-meditation-68.md | "amour de D'eu." | 'amour de Dieu.' | image
