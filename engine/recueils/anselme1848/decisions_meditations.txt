@@ -15,6 +15,11 @@
 # joints à leur sommaire (« ### I. — … ») ; titre de la page en casse ordinaire ; notes du traducteur reprises
 # dans l'usage de la pièce, non dans le texte. Coquilles gardées : « cmomis » (p. 328), « intellinence » (p. 329),
 # « cœu ! » (p. 295, r non imprimé), « innaccessible », « rélégués », « jeûn », « posséde ».
+# Notes de bas de page des Méditations XVI-XVIII (vues 282-306) : zone de chaque page repérée à l'interligne
+# (10,5 au lieu de 12,7) et ôtée du texte ; appels « (1) » ôtés ; restes de lignes de note corrigés à la main.
+# Guillemets de continuation : un « dans une citation ouverte est ôté s'il est suivi d'une minuscule ou s'il
+# ouvre une ligne de la lecture Tesseract ; sinon gardé (vrai guillemet ouvrant). « parceque » gardé (graphie
+# de l'édition). Coquilles gardées : « dédéchaînent » (p. 263, « dé- » répété), « éténdez », « entendez-déjà ».
 # page ou fichier | forme lue | retenue | raison
 # meditation-08.md (p. 90-97 (vues 149-156))
 p. 96 | envoyez-inoi | envoyez-moi | automatique
@@ -62,18 +67,23 @@ meditation-19.md | 'compagnes inséparable s' | 'compagnes inséparables' | imag
 p. 281 | II | CI | automatique
 meditation-20.md | "de l'homme.." | "de l'homme." | image
 meditation-20.md | "m'étonné. Je me" | "m'étonne. Je me" | image
-meditation-20.md | "qu'ill'ordonne" | "qu'il l'ordonne" | image
 meditation-20.md | 'conposé' | 'composé' | image
 meditation-20.md | 'fórmée' | 'formée' | image
 meditation-20.md | 'voùs avez' | 'vous avez' | image
 meditation-20.md | "m'êtrè" | "m'être" | image
 meditation-20.md | 'et à re284 -dresser' | 'et à redresser' | image
 meditation-20.md | 'abuse de I 13 son libre' | 'abuse de son libre' | image
+meditation-20.md | 'illedota' | 'il le dota' | image
+meditation-20.md | 'départile' | 'départi le' | image
+meditation-20.md | 'estfoulée' | 'est foulée' | image
 # meditation-21.md (p. 293-306 (vues 352-365))
 p. 294 | infinic clémencè ét | infinie clémence et | automatique
 p. 296 | nouds | nœuds (T = TL) | deux lectures Tesseract contre la couche Google
 meditation-21.md | "s'entretiendra'de" | "s'entretiendra de" | image
 meditation-21.md | 'vos lou anges' | 'vos louanges' | image
+meditation-21.md | 'plusdéplorable' | 'plus déplorable' | image
+meditation-21.md | 'facultésintellectuelles' | 'facultés intellectuelles' | image
+meditation-21.md | "s'élancerà" | "s'élancera" | image
 # meditation-22.md (p. 307-319 (vues 366-378))
 p. 316 | suppɔsc | suppose | automatique
 p. 320 | éloiguée | éloignée | automatique
@@ -87,14 +97,12 @@ meditation-22.md | "puisqu'en lui. 14 résident" | "puisqu'en lui résident" | i
 meditation-22.md | 'ténėbres' | 'ténèbres' | image
 meditation-22.md | 'degrẻ' | 'degré' | image
 meditation-22.md | 'Elelàvez-moi' | 'Elevez-moi' | image
-meditation-22.md | "plusqu'eux-mêmes" | "plus qu'eux-mêmes" | image
 meditation-22.md | "s'aimeronteux-mêmes" | "s'aimeront eux-mêmes" | image
-meditation-22.md | "J'espéraisl'allégresse" | "J'espérais l'allégresse" | image
+meditation-22.md | 'goûtentles angesinnombrables' | 'goûtent les anges innombrables' | image
 # meditation-23.md (p. 320-332 (vues 379-391))
 meditation-23.md | 'abordart' | 'abordant' | image
 meditation-23.md | "éterneletl'éternelle" | "éternel et l'éternelle" | image
 meditation-23.md | 'peuimporte' | 'peu importe' | image
-meditation-23.md | "cen'est" | "ce n'est" | image
 meditation-23.md | 'én elle' | 'en elle' | image
 meditation-23.md | 'en ellé une' | 'en elle une' | image
 meditation-23.md | "nécessaire. d'admettre" | "nécessaire d'admettre" | image
@@ -102,3 +110,65 @@ meditation-23.md | 'puisse. parvenir' | 'puisse parvenir' | image
 meditation-23.md | 'venir. } Je' | 'venir. Je' | image
 meditation-23.md | 'heureuse. (1)\n\nDe ce' | 'heureuse.\n\nDe ce' | image
 meditation-23.md | 'la connaissanc e de' | 'la connaissance de' | image
+meditation-23.md | 'éprouverà' | 'éprouvera' | image
+# meditation-16.md (p. 223-248 (vues 282-307))
+p. 228 | la-ST | la- | automatique
+p. 230 | sen'tence | -sentence | automatique
+p. 233 | doctrinc | doctrine (T = TL) | deux lectures Tesseract contre la couche Google
+p. 234 | scule | seule (T = TL) | deux lectures Tesseract contre la couche Google
+p. 242 | muit | suit (T = TL) | deux lectures Tesseract contre la couche Google
+p. 245 | Lcs | Les (T = TL) | deux lectures Tesseract contre la couche Google
+p. 245 | Rélempteur | Rédempteur (T = TL) | deux lectures Tesseract contre la couche Google
+meditation-16.md | "l'affection (4)\n\nintérieure" | "l'affection intérieure" | image
+meditation-16.md | 'ô vierge (1), que' | 'ô vierge, que' | image
+meditation-16.md | 'la virginité (2) 10*\n\nembrassant' | 'la virginité embrassant' | image
+meditation-16.md | 'à qui bon 1 lui semble' | 'à qui bon lui semble' | image
+meditation-16.md | 'Lazare (1). Que (1) nseigner la doctrine éternelle ;\n\ncela ait' | 'Lazare. Que cela ait' | image
+meditation-16.md | 'à ces douces plus noble, la seule chose néc larmes' | 'à ces douces larmes' | image
+meditation-16.md | "s'é1 criait-il" | "s'écriait-il" | image
+meditation-16.md | 'sur son 11 corps' | 'sur son corps' | image
+meditation-16.md | "ô Zabulon, (1 ) voilà l'homme" | "ô Zabulon, voilà l'homme" | image
+meditation-16.md | 'liberté ? (2) Tu as' | 'liberté ? Tu as' | image
+meditation-16.md | "sans couture (1) 2) suit dernière j'ai beaucoup sou n'est" | "sans couture n'est" | image
+meditation-16.md | "du miel. (1)\n\n(1) ue d'Hippone : « Les plaies de Jé p'aies de mon Rédempteur. Dans ces Mais attendez" | 'du miel.\n\nMais attendez' | image
+meditation-16.md | 'se rompent. (1) Ses' | 'se rompent. Ses' | image
+meditation-16.md | 'point ravi. Allez (1)\n\n« cependant' | 'point ravi. Allez cependant' | image
+meditation-16.md | 'vous aussi, sa +\n\nluer' | 'vous aussi, saluer' | image
+meditation-16.md | 'enfant, `et,' | 'enfant, et,' | image
+meditation-16.md | 'non plus, *» > qui condamnera' | 'non plus, » qui condamnera' | image
+meditation-16.md | 'tous les au"\n\ntres.' | 'tous les autres.' | image
+meditation-16.md | "d'un traître.. Regardez" | "d'un traître. Regardez" | image
+meditation-16.md | 'éternelle.. Là' | 'éternelle. Là' | image
+meditation-16.md | 'la mort,, »' | 'la mort, »' | image
+meditation-16.md | 'tristesse,, ô' | 'tristesse, ô' | image
+meditation-16.md | "la présence. d'une" | "la présence d'une" | image
+meditation-16.md | 'vous h onorerez' | 'vous honorerez' | image
+meditation-16.md | 'contrition laréclamât' | 'contrition la réclamât' | image
+meditation-16.md | "décretssont différents, oùestl'homme" | "décrets sont différents, où est l'homme" | image
+meditation-16.md | "n'arecouru" | "n'a recouru" | image
+meditation-16.md | 'brisale vase' | 'brisa le vase' | image
+meditation-16.md | "je l'aireconnu ; Jean est son nom. Q Jean" | "je l'ai reconnu ; Jean est son nom. O Jean" | image
+meditation-16.md | 'un saintzèle' | 'un saint zèle' | image
+meditation-16.md | 'quiendouterait' | 'qui en douterait' | image
+meditation-16.md | 'un suaireavec' | 'un suaire avec' | image
+meditation-16.md | "n'ou bliez" | "n'oubliez" | image
+meditation-16.md | "droit de 'condamner" | 'droit de condamner' | image
+meditation-16.md | "condam ' née" | 'condamnée' | image
+meditation-16.md | "la fé'licité" | 'la félicité' | image
+meditation-16.md | 'ce qué vous' | 'ce que vous' | image
+meditation-16.md | 'inenarrables' | 'inénarrables' | image
+meditation-16.md | 'A ce mot, a toutes' | 'A ce mot, toutes' | image
+# meditation-17.md (p. 249-256 (vues 308-315))
+meditation-17.md | 'le malet que' | 'le mal et que' | image
+meditation-17.md | 'habitezencore' | 'habitez encore' | image
+meditation-17.md | 'gróssières' | 'grossières' | image
+meditation-17.md | 'envoler au "\n\nciel' | 'envoler au ciel' | image
+meditation-17.md | 'dénué de a e toute' | 'dénué de toute' | image
+meditation-17.md | 'si ce-lui-là' | 'si celui-là' | image
+# meditation-18.md (p. 256-264 (vues 315-323))
+meditation-18.md | 'ceux-ciavec' | 'ceux-ci avec' | image
+meditation-18.md | 'recommand ation' | 'recommandation' | image
+meditation-18.md | 'est aimė' | 'est aimé' | image
+meditation-18.md | 'le Seigneur !» > Aussi' | 'le Seigneur ! » Aussi' | image
+meditation-18.md | 'yeux à 25 droite' | 'yeux à droite' | image
+meditation-18.md | 'ne nous à rien' | 'ne nous a rien' | image
