@@ -1,0 +1,7 @@
+## A Dieu.
+
+Le pécheur s'abandonne sans réserve à la volonté de Dieu.
+
+Dieu tout puissant, Père miséricordieux, et Seigneur débonnaire, ayez pitié de moi, qui suis un pauvre pécheur. Pardonnez-moi mes offenses ;
+
+accordez-moi la grâce de me prémunir contre les piéges, les tentations, les plaisirs coupables et de triompher de leurs assauts ; d'éviter scrupuleusement soit en pensée, soit en action ce que vous défendez ; d'accomplir et de garder vos préceptes ; de croire, d'espérer, d'aimer, de vouloir ce que vous voulez et ce que vous savez, dans la mesure où vous le savez, et le voulez. Donnez-moi la componction de l'humilité et de la piété ; un discernement éclairé et la mortification de la chair. Donnez-moi pour vous aimer, vous prier, vous louer, vous méditer ; pour agir et penser conformément à vos voies, donnez-moi une âme pure, tempérante, dévouée. Donnez-moi une connaissance véritable et efficace de vos commandements ; l'amour du bien, la facilité pour l'opérer et l'exécution de mes bons désirs. Joignez-y, Seigneur, la grâce de marcher constamment dans l'humilité vers des voies meilleures, sans jamais défaillir. Ne me livrez pas, Seigneur, à ma volonté, ni à l'ignorance ou à l'infirmité humaine, ni à mes propres mérites, ni à tout autre conseil qu'aux pieuses dispositions de votre sagesse. Mais réglez dans votre clémence ma personne, mes pensées, mes actes suivant votre bon plaisir, afin que votre volonté seule s'accomplisse par moi, en moi et sur moi. Délivrez-moi de tout mal, et conduisez-moi à la vie éternelle. Ainsi soit-il.

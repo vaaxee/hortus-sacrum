@@ -1,0 +1,9 @@
+## A Dieu.
+
+Pour un père, une mère, des parents et des amis.
+
+O mon Dieu, ô mon Seigneur, souverain absolu de tout ce qui existe, vous qui, après avoir créé tous les êtres dans votre sagesse, les gouvernez conformément aux plans que vous avez établis ; vous qui avez ordonné que la naissance fût le fruit de l'union de l'homme et de la femme, et nous avez prescrit d'aimer ceux de qui nous avons reçu le jour, exaucez-moi, Dieu de miséricorde, lorsque je vous invoque pour le salut du père et de la mère que votre Providence daigna me préparer, à moi qui suis le plus humble de vos serviteurs. Je vous invoque également pour mes frères, pour mes sœurs, pour tous ceux qui me sont unis par les liens du sang, de l'amitié, de la promesse ou de l'alliance, soit qu'ils vivent encore, soit qu'ils aient cessé de vivre, et dont les noms ainsi que les mérites vous sont connus. G mon Dieu, Seigneur, de qui dépendent toutes choses, daignez accorder à ceux qui ne sont plus la vie éternelle. Quant aux vivants, défendez-les contre le mal, et conduisez-les dans la voie du salut. Que par une confession sincère et une réforme véritable, ils obtiennent de vous la rémission de tous leurs péchés, afin qu'après avoir quitté le vêtement de la chair, ils soient mis en possession du céleste héritage. Exaucez, ô Dieu très clément un misérable pécheur qui vous implore pour les âmes de vos serviteurs et de vos servantes qui me veulent ou qui me fon tdu bien, qui m'obéissent, qui ont remis entre mes mains leurs libéralités, de qui j'ai reçu des aumônes. Leurs noms vous sont connus, ô souverain maître de
+
+toutes choses, et ils se recommandent à mes prières. Répandez sur eux les largesses de votre miséricorde, et daignez leur ouvrir le séjour de vos élus, Sauveur du monde qui vivez et régnez avec Dieu, le Père et l'Esprit saint, etc.
+
+monim www

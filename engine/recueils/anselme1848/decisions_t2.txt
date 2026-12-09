@@ -36,3 +36,50 @@ t2-meditation-04.md | 'accroître par. moi' | 'accroître par moi' | image
 t2-meditation-05.md | 'Comment 36 mon cœur' | 'Comment mon cœur' | image
 t2-meditation-05.md | 'son pé lerinage' | 'son pélerinage' | image
 t2-meditation-05.md | 'wwwww A DIEU.\n\n' | '' | image
+# t2-meditation-06.md (p. 37-43 (vues 48-54))
+p. 42 | vous-mêine | vous-même | automatique
+t2-meditation-06.md | 'me reste t-il' | 'me reste-t-il' | image
+t2-meditation-06.md | 'et miséri cordieux, ne veut' | 'et miséricordieux, ne veut' | image
+# t2-meditation-07.md (p. 43-46 (vues 54-57))
+p. 44 | disparaisso ns | disparaissons à | automatique
+# t2-meditation-08.md (p. 46-47 (vues 57-58))
+t2-meditation-08.md | "l'ami de mon 4\n\nsalut" | "l'ami de mon salut" | image
+t2-meditation-08.md | 'wwwmu A DIEU.\n\n' | '' | image
+# t2-meditation-09.md (p. 47-49 (vues 58-60))
+# t2-meditation-10.md (p. 49-63 (vues 60-74))
+p. 53 | II | 11 | automatique
+p. 61 | vic | vie | automatique
+p. 61 | différcz | différez | automatique
+p. 61 | cnfin | enfin (T = TL) | deux lectures Tesseract contre la couche Google
+t2-meditation-10.md | 'ce for5*\n\nmidable' | 'ce formidable' | image
+t2-meditation-10.md | 'je connais´un' | 'je connais un' | image
+t2-meditation-10.md | 'le désir ;` vous cacheż' | 'le désir ; vous cachez' | image
+t2-meditation-10.md | "d'excuse. 11 n'est" | "d'excuse. Il n'est" | image
+t2-meditation-10.md | 'mes actions. coupables' | 'mes actions coupables' | image
+t2-meditation-10.md | "qui m'ont. légué" | "qui m'ont légué" | image
+t2-meditation-10.md | 'enveloppé de n es filets' | 'enveloppé de mes filets' | image
+t2-meditation-10.md | 'un asíle' | 'un asile' | image
+t2-meditation-10.md | 'vous vous ètes tu' | 'vous vous êtes tu' | image
+t2-meditation-10.md | "les largessesde l'aumône" | "les largesses de l'aumône" | image
+t2-meditation-10.md | "sentiments del'amour. Unesainteardeur" | "sentiments de l'amour. Une sainte ardeur" | image
+t2-meditation-10.md | 'dans leprécipiceque' | 'dans le précipice que' | image
+t2-meditation-10.md | 'mais pournouslesgarder' | 'mais pour nous les garder' | image
+t2-meditation-10.md | 'constammentignorées' | 'constamment ignorées' | image
+t2-meditation-10.md | 'ô persévérancebienheureuse' | 'ô persévérance bienheureuse' | image
+# t2-meditation-11.md (p. 63-65 (vues 74-76))
+t2-meditation-11.md | 'dans vos voiés,' | 'dans vos voies,' | image
+# t2-meditation-12.md (p. 65-69 (vues 76-80))
+t2-meditation-12.md | 'grâces.\n\n1 O Dieu, qui' | 'grâces.\n\nO Dieu, qui' | image
+t2-meditation-12.md | 'Seigneur, demeuréz,' | 'Seigneur, demeurez,' | image
+# t2-meditation-13.md (p. 69-71 (vues 80-82))
+t2-meditation-13.md | 'www Pour un père' | 'Pour un père' | image
+# t2-meditation-14.md (p. 71-73 (vues 82-84))
+t2-meditation-14.md | 'plus aucun 72 goût' | 'plus aucun goût' | image
+# t2-meditation-15.md (p. 73-79 (vues 84-90))
+t2-meditation-15.md | 'je metsànudevant vous' | 'je mets à nu devant vous' | image
+t2-meditation-15.md | 'le Saint- Esprit' | 'le Saint-Esprit' | image
+t2-meditation-15.md | 'attentivement les chants les plus' | 'attentivement les penchants les plus' | image
+t2-meditation-15.md | 'disciples, commę vous' | 'disciples, comme vous' | image
+# t2-meditation-16.md (p. 79-86 (vues 90-97))
+t2-meditation-16.md | 'vous régnéz sur' | 'vous régnez sur' | image
+t2-meditation-16.md | 'et parcourtencore' | 'et parcourt encore' | image
