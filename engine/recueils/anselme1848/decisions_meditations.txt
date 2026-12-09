@@ -230,3 +230,29 @@ meditation-15.md | 'sóuillures' | 'souillures' | image
 meditation-15.md | 'la jubi+ lation' | 'la jubilation' | image
 meditation-15.md | 'Dieu motre Seigneur' | 'Dieu notre Seigneur' | image
 meditation-15.md | 'indivisible. ·' | 'indivisible.' | image
+# meditation-09.md (p. 98-124 (vues 157-183))
+p. 109 | volcur | voleur (T = TL) | deux lectures Tesseract contre la couche Google
+p. 125 | errcur | erreur (T = TL) | deux lectures Tesseract contre la couche Google
+p. 125 | suppléc | supplée | automatique
+meditation-09.md | 'Pourquoihaïrun lit' | 'Pourquoi haïr un lit' | image
+meditation-09.md | 'et lerebut du monde' | 'et le rebut du monde' | image
+meditation-09.md | "qu'ilslivrent" | "qu'ils livrent" | image
+meditation-09.md | 'une bénédictiontellequele monde' | 'une bénédiction telle que le monde' | image
+meditation-09.md | "Il s'estsacrifié" | "Il s'est sacrifié" | image
+meditation-09.md | "s'attacheà vous" | "s'attache à vous" | image
+meditation-09.md | 'Vous attacher àla croix' | 'Vous attacher à la croix' | image
+meditation-09.md | 'sans melasser' | 'sans me lasser' | image
+meditation-09.md | 'donnez-moilaforcedetravailler' | 'donnez-moi la force de travailler' | image
+meditation-09.md | 'pour món salut' | 'pour mon salut' | image
+meditation-09.md | 'espérancé des exilés' | 'espérance des exilés' | image
+meditation-09.md | 'je sai– sirai' | 'je saisirai' | image
+meditation-09.md | 'néces saire' | 'nécessaire' | image
+meditation-09.md | 'possi ble' | 'possible' | image
+meditation-09.md | 'les clous rou* 41 gis' | 'les clous rougis' | image
+meditation-09.md | 'd\'É" gypte' | "d'Égypte" | image
+meditation-09.md | 'pour.. Jésus-Christ' | 'pour Jésus-Christ' | image
+meditation-09.md | 'servitude. il ne' | 'servitude. Il ne' | image
+meditation-09.md | 'du Très- Haut' | 'du Très-Haut' | image
+meditation-09.md | 'des mains déicices' | 'des mains déicides' | image
+meditation-09.md | 'qui mange ai les' | 'qui mangeai les' | image
+meditation-09.md | 'Il était envi\n\n« ron la sixième' | 'Il était environ la sixième' | image
