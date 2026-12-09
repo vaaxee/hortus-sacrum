@@ -1,0 +1,32 @@
+# Léon Gautier, Prières à la Vierge (Tours, Mame, 1897), troisième partie « Le Mois de mai », p. 146-297 (page = vue − 10).
+# Même méthode que decisions_semaine.txt, avec un brouillon refait : bande de la page voisine ôtée de la lecture T
+# (colonne.py, puis règle fixe par parité de vue), trois lectures fusionnées, alinéas d'après le retrait de première
+# ligne ; puis chaque page relue sur l'image recadrée (560 px de large, marge basse élargie pour ne perdre aucune
+# dernière ligne) et le brouillon corrigé mot à mot ; chiffres et lettres douteux vus sur l'image agrandie.
+# La note liminaire de la partie (p. 146-147 : « Cette partie de notre Choix de prières est divisée suivant l'ordre
+# chronologique… ») n'est pas reprise. Une pièce par jour (« Le 2 et le 3 mai » : une seule prière, en deux parties).
+# Petites capitales en minuscules (« Une femme viendra qui brisera la tête du serpent », p. 148 ; « second siècle de
+# notre ère », p. 170 ; « est exactement le même », « une source commune », p. 172 ; « Avant tout, en premier lieu »,
+# p. 173) ; capitales de l'édition gardées (« MARIA », p. 169) ; grec de la monnaie byzantine en lettres grecques
+# (« ΜΡΘΥ », p. 199).
+# page | lecture des machines | retenu | raison
+p. 158 | (ligne absente) | effet la Femme par excellence et le Type | image : dernière ligne de la page, perdue par les machines
+p. 162 | 94 ; 37 | 94 ; 37 | image
+p. 165 | 158 ; 199, 157, 163, 147, 240, 105 | idem | image
+p. 173 | Renaudot, II, (chiffre perdu) | Renaudot, II, 163 | image
+p. 175 | I, 141 ; p. 644 ; II, 25 | idem | image
+p. 180 | De Buno conjugali | De Bono conjugali | image : o abîmé
+p. 180 | Matthœi / Matthæi | Matthæi | image agrandie : ligature indiscernable en italique
+p. 180 | XLTI, XI11, XXXVL1 | XLI, XLII, XXXVII | image agrandie
+p. 182 | cap, 11 ; 8 35 ; 1729 | cap. II ; § 35 ; 1729 | image
+p. 188 | 310-403 ; p. 18 ; II, 160, 161 | idem | image
+p. 189 | appelé | appelé | image : ainsi imprimé (« vous aviez été appelé huit fois Theotocos »)
+p. 190 | vôtre sein | vôtre sein | image : ainsi imprimé
+p. 192 | 431 ; 583-586 | idem | image
+p. 199 | MPOY | ΜΡΘΥ | image : lettres grecques
+p. 204 | Amen, amen, | Amen, amen, | image : virgule finale, ainsi imprimé (fin du 10 mai)
+p. 205-215 | (11 mai) | non repris | prière de saint Anselme « Maria, tu illa maxima » = anselme1848:t2-meditation-52 (trad. Denain)
+p. 222 | (parenthèse non fermée) | non fermée | image : ainsi imprimé
+p. 223 | x siècle | XIIe siècle | image
+p. 228 | particulièrè | particulièrè | image : ainsi imprimé
+p. 229 | (marge rognée sur le scan) | […] | lettres perdues au début des six premières lignes ; non restituées (A_FOURNIR.md)
