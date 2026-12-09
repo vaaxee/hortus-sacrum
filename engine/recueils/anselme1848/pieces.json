@@ -55,5 +55,81 @@
    "meditation-19.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-20-douceur-de-la-majeste-divine",
+  "titre": "Douceur de la majesté divine (saint Anselme, Méditation XX)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Méditation en sept points sur la bonté du Créateur et la misère de la créature, l'homme fait à l'image de Dieu, ses deux natures, et prière pour ne pas abuser du libre arbitre. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "279-292 (vues 338-351)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-20.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-21-gemissements-absence-de-dieu",
+  "titre": "Gémissements d'une âme qui se plaint de l'absence de Dieu (saint Anselme, Méditation XXI)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Plainte d'une âme pécheresse éloignée de Dieu, qui s'excite à la pénitence et soupire après la vue de sa face. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "293-306 (vues 352-365)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-21.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-22-chercher-et-trouver-dieu",
+  "titre": "L'âme s'excite à chercher et à trouver Dieu (saint Anselme, Méditation XXII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "« Fuis un peu les occupations de la terre… » : l'âme cherche Dieu, pleure la chute d'Adam et contemple la joie des élus. Note du traducteur : « Cette méditation est tirée du Prologium, le second des traités métaphysiques de S. Anselme » (le Proslogion) ; elle « se trouve dans les plus anciens manuscrits ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "307-319 (vues 366-378)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-22.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-23-ame-miroir-de-la-divinite",
+  "titre": "Notre âme est le miroir de la Divinité (saint Anselme, Méditation XXIII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Méditation philosophique sur l'âme image de la Trinité, son immortalité et sa fin, et sur la foi vivante par l'amour. Note du traducteur : « Cette méditation a été empruntée par le traducteur au Monologium de S. Anselme » ; il s'est servi de la traduction de M. Bouchitté, « en y faisant quelques légères modifications ». Note de la p. 327, non reprise dans le texte : « On voit par là que S. Anselme fait réserve pour l'éternité de la liberté de l'âme humaine, et que l'amour mutuel de la créature et du Créateur lui paraît librement demandé comme librement accordé. »",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "320-332 (vues 379-391)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-23.md"
+  ],
+  "revision": 1
  }
 ]
