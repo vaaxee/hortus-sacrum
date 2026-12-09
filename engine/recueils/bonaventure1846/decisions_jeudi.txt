@@ -1,0 +1,52 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Jeudi (vues 181-214 = p. 174-207)
+182 | dans le royaum des e bienheureux | dans le royaume des bienheureux | image : lettres déplacées dans la couche texte
+182 | Dieu des vengeances mais vous | Dieu des vengeances : mais vous | image
+183 | ô divine Princesse la bassesse | ô divine Princesse ! la bassesse | image
+183 | vos serviteurs et ils vous | vos serviteurs : et ils vous | image
+184 | enfants de Dieupar la Sainte | enfants de Dieu par la Sainte | image (mots serrés)
+185 | vous êtes entré s dans ce commer admira qui ce ble vous fait | vous êtes entrés dans ce commerce admirable qui vous fait | image : mots coupés et déplacés dans la couche texte
+186 | chantez ses louanges Apôtres | chantez ses louanges : Apôtres | image
+190 | #### Prière,. | #### Prière. | image
+190 | votre présence considérez | votre présence : considérez | image
+191 | grande dans Sion, ò aimable | grande dans Sion, ô aimable | image
+191 | les louanges de Marie choeurs des Vierges | les louanges de Marie, chœurs des Vierges | image et les deux lectures
+192 | jusqu'à nous secourez-nous | jusqu'à nous : secourez-nous | image
+193 | aimer et honorer me fait | aimer et honorer, me fait | image
+193 | à votre service ne souffrez | à votre service : ne souffrez | image
+195 | dans le bienheureux. royaume des Ainsi soit-il. | dans le royaume des bienheureux. Ainsi soit-il. | image : mots déplacés dans la couche texte
+196 | de mes ennemis et ne permettez | de mes ennemis : et ne permettez | image
+197 | et an Saint-Esprit, etc. | et au Saint-Esprit, etc. | image (u abîmé)
+199 | jusqu'à moi que mon esprit | jusqu'à moi : que mon esprit | image
+199 | de la nuit que mon cœur | de la nuit : que mon cœur | image
+200 | de grâces et les âmes chastes | de grâces : et les âmes chastes | image
+200 | par les fa veurs qui | par les faveurs qui | image (« fa-veurs »)
+203 | et la justice et c'est vous | et la justice : et c'est vous | image
+204 | comme au commoncement | comme au commencement | image
+205 | mes désirs yous soient | mes désirs vous soient | image
+206 | une cou ronne d'immortalité | une couronne d'immortalité | image
+207 | et vous glo rifier | et vous glorifier | image
+208 | des pécheurs pé nitents | des pécheurs pénitents | image
+208 | l'esprit de sagesse leur partage | l'esprit de sagesse : leur partage | image
+208 | glorieux et admirable ceux qui | glorieux et admirable : ceux qui | image
+209 | la Reine de l'univers heureux le cœur | la Reine de l'univers : heureux le cœur | image
+# Gardés tels qu'imprimés : « agreables » (p. 198), « règnerez », « fites ».
