@@ -1,0 +1,53 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Lundi (vues 85-117 = p. 78-110)
+86 | J'élève Mon cœur vers vous Ô ma divine | J'élève mon cœur vers vous, ô ma divine | image : petites capitales, virgule, « ô » minuscule
+86 | confondu aujugement | confondu au jugement | image (mots serrés)
+88 | Pourdemander les regardsfavorables | Pour demander les regards favorables | image (mots serrés)
+88 | à vos yeux ne retirez | à vos yeux : ne retirez | image
+88 | les șiècles des siècles | les siècles des siècles | image : tache sur le s
+90 | ò Reine des Vierges | ô Reine des Vierges | image
+90 | m'exaucerez je chanterai | m'exaucerez : je chanterai | image
+91 | Ainsi soit-il, | Ainsi soit-il. | image
+92 | avecconfiance | avec confiance | image (mots serrés)
+93 | où lesjoies | où les joies | image (mots serrés)
+94 | Pourrendre grâce | Pour rendre grâce | image (mots serrés)
+94 | ô ma divine Maîtresse de ce que | ô ma divine Maîtresse ! de ce que | image
+94 | je vivrai retirez-moi | je vivrai : retirez-moi | image
+94 | un sacri fice de louanges | un sacrifice de louanges | image (« sacri-fice »)
+95 | *! Confiance en la Sainte Vierge.* | *Confiance en la Sainte Vierge.* | image : point parasite
+97 | à vous vous êtes toute | à vous : vous êtes toute | image
+98 | #### Psaume 32. *:* | #### Psaume 32. | image : psaume sans titre ; signe parasite
+98 | à l'honorer. 1 Offrez-lui | à l'honorer.\n\nOffrez-lui | image : chiffre parasite
+99 | justice, ôgrande Reine | justice, ô grande Reine | image
+101 | pour lagloire | pour la gloire | image (mots serrés)
+106 | ô Reine du ciel avec la grâce | ô Reine du ciel ! avec la grâce | image
+108 | purifiez mon cœur re amour et de votre par le feu de vot charité | purifiez mon cœur par le feu de votre amour et de votre charité | image : lignes mêlées dans la couche texte
+110 | de mon âme je vous dois | de mon âme : je vous dois | image
+114 | admirable sainteté que votre | admirable sainteté : que votre | image
+115 | des cieux 9 et ils pénètrentjusque | des cieux, et ils pénètrent jusque | image
+# Gardés tels qu'imprimés : « o grande Princesse » (p. 83, sans circonflexe), « glorieure » (p. 86), « célèbrerai »,
+# « piége », « Elevée », « Eclat ».
+98 | sacrifice de louanges et rassasiez-vous | sacrifice de louanges : et rassasiez-vous | image
+102 | miséricorde, ôgrande Reine | miséricorde, ô grande Reine | image
+111 | nos pères nous ont appris Que vos | nos pères nous ont appris\n\nQue vos | image : fin de verset sans ponctuation, gardée
+# Aussi gardé : « Ainsi soit-il » sans point (p. 93).
+109 | de nous conduire au royaume des cieux,\n\nAinsi | de nous conduire au royaume des cieux.\n\nAinsi | image
