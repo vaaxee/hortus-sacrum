@@ -1,0 +1,44 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Mercredi (vues 150-181 = p. 143-174)
+151 | par votre miséricorde. ar la Hélas ! je me sens accablé p multitude | par votre miséricorde.\n\nHélas ! je me sens accablé par la multitude | image : mots déplacés dans la couche texte
+156 | votre saint Nom faites que | votre saint Nom : faites que | image
+156 | de sa miséricorde conservez | de sa miséricorde : conservez | image
+156 | sonTrône est inébranlable,. et | son Trône est inébranlable, et | image
+157 | dans le Seigneur j'ai mis | dans le Seigneur : j'ai mis | image
+161 | ses com mandements | ses commandements | image (« com-mandements »)
+161 | de tou péril | de tout péril | image : t final effacé en bout de ligne, lu « tout » par les deux lectures
+163 | une de vos paroles et toute | une de vos paroles : et toute | image
+163 | votre saintẹ Mère | votre sainte Mère | image
+164 | odeur de vie et son cœur | odeur de vie : et son cœur | image
+164 | éclatent en elle car la | éclatent en elle : car la | image
+164 | au Saint-Esprit\n\nMaintenant | au Saint-Esprit,\n\nMaintenant | image
+166 | le ciel est uni ä la terre | le ciel est uni à la terre | image
+166 | ô Mère de miséricor de ! | ô Mère de miséricorde ! | image
+166 | dans la sy nagogue | dans la synagogue | image
+170 | votre temple vous avez | votre temple : vous avez | image
+170 | pubiiez son bonheur Vertus | publiez son bonheur : Vertus | image
+171 | de sa miséri corde | de sa miséricorde | image
+171 | jusqu'à votre trône consolez-moi | jusqu'à votre trône : consolez-moi | image
+# Gardés tels qu'imprimés : numérotation des psaumes (72 suivi de 75 ; 82 et 83 deux fois : p. 148, 157-161),
+# « ames » (p. 164), « roidi ».
+155 | *Pourpresser la Sainte | *Pour presser la Sainte | image (mots serrés)
+167 | Sainte Vierge audessus de | Sainte Vierge au-dessus de | image (« au-dessus » coupé)

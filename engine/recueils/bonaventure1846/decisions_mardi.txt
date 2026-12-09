@@ -1,0 +1,55 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Mardi (vues 118-149 = p. 111-142)
+119 | est admirable, & Reine du monde | est admirable, ô Reine du monde | image
+120 | au plus haut des cieux placez-la | au plus haut des cieux, placez-la | image
+121 | Car nous croyo ns fermement | Car nous croyons fermement | image
+121 | d'amourpourvotre | d'amour pour votre | image (mots serrés)
+122 | Je vous salue, ò la plus aimable | Je vous salue, ô la plus aimable | image
+122 | rapportées sincè rement | rapportées sincèrement | image
+124 | votre cher Fils et faites ma paix | votre cher Fils : et faites ma paix | image
+124 | Carje confesse | Car je confesse | image (mots serrés)
+125 | J'irai à Marie je m'adresserai | J'irai à Marie : je m'adresserai | image
+125 | mon cœur d'amertume,\n\nJ'étois | mon cœur d'amertume.\n\nJ'étois | image
+127 | et répan dez dans mon cœur | et répandez dans mon cœur | image
+127 | håtez-vous | hâtez-vous | image
+128 | les artifices de món ennemi | les artifices de mon ennemi | image
+128 | dans son cœur Je chasserai | dans son cœur : Je chasserai | image
+129 | dans la vue desjugements | dans la vue des jugements | image (mots serrés)
+129 | ma prière, ôgrande Reine | ma prière, ô grande Reine | image
+131 | quelques gouites de vos | quelques gouttes de vos | image agrandie
+133 | Il estjuste d'honorer | Il est juste d'honorer | image (mots serrés)
+135 | Votresein est couvert'd'hyacinthes | Votre sein est couvert d'hyacinthes | image
+136 | de cettejoie sainte | de cette joie sainte | image (mots serrés)
+136 | parquelqu'une de vos paroles | par quelqu'une de vos paroles | image (mots serrés)
+140 | la confiance aujour du jugement | la confiance au jour du jugement | image (mots serrés)
+143 | votre trône audessus des | votre trône au-dessus des | image
+143 | d'un vêtement degloire | d'un vêtement de gloire | image (mots serrés)
+145 | Ceux qui vous aiment illustre | Ceux qui vous aiment, illustre | image
+148 | ô grande Reine éclairez mon âme | ô grande Reine ! éclairez mon âme | image
+# Deux-points omis par la couche texte, vus sur l'image :
+* | votre consolation et dans le temps | votre consolation : et dans le temps | image
+* | sur nous et nous con | sur nous : et nous con | image
+* | grenade et elle | grenade : et elle | image
+* | en vous conservez-moi | en vous : conservez-moi | image
+* | de vos paroles et répandez | de vos paroles : et répandez | image
+# Gardés tels qu'imprimés : « J'étois », « paroître », « viel homme », « diadême », « choeurs » (p. 136).
+131 | I AYEZ pitié de moi | Ayez pitié de moi | image : petites capitales ; « I » parasite
