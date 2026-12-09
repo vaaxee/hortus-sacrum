@@ -1,0 +1,45 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Samedi (vues 250-285 = p. 243-278)
+253 | Ainsi soit-il. A MATINes. 245 | Ainsi soit-il. | image : titre courant mêlé au texte
+253 | Donnez-nous, ò Vierge sainte | Donnez-nous, ô Vierge sainte | image
+256 | Benissez notre souveraine | Bénissez notre souveraine | image : petites capitales
+257 | comme un parfum répandu il exhale | comme un parfum répandu : il exhale | image
+258 | étant devenupar votre | étant devenu par votre | image (mots serrés)
+259 | pleine de ses louanges célébrez | pleine de ses louanges : célébrez | image
+265 | éprouvé mon cœur, grande Reine | éprouvé mon cœur, ô grande Reine | image
+266 | les langues publieft la gloire | les langues publient la gloire | image
+267 | comme lavapeur de l'encens | comme la vapeur de l'encens | image (mots serrés)
+268 | et faites queje règle | et faites que je règle | image (mots serrés)
+268 | ma douleur. 4 L'ennemi cherche àme surprendre | ma douleur.\n\nL'ennemi cherche à me surprendre | image : chiffre parasite, mots serrés
+269 | soit écrasésous mes pieds. 15.. | soit écrasé sous mes pieds. | image (mots serrés) ; signature « 15 »
+269 | glorieuse Maîtresse Trendez-vous | glorieuse Maîtresse ! rendez-vous | image
+269 | de mon âme il la veut rendre | de mon âme : il la veut rendre | image
+271 | au seul sou venir de | au seul souvenir de | image (« sou-venir »)
+271 | afin que, dégoû tée par | afin que, dégoûtée par | image (« dégoû-tée »)
+272 | secours, 8 ô puissante Reine | secours, ô puissante Reine | image : chiffre parasite
+273 | vos louanges, etje vous | vos louanges, et je vous | image (mots serrés)
+275 | tandis quej'habiterai | tandis que j'habiterai | image (mots serrés)
+276 | console les affligés > et qui | console les affligés, et qui | image
+276 | Jerusalem, louez notre Reine ; Sion, glorifiez -la | Jérusalem, louez notre Reine ; Sion, glorifiez-la | image : petites capitales
+278 | et dans le vôtre, afin que,fortifiés | et dans le vôtre, afin que, fortifiés | image
+284 | Vierge, l'objet de notre amour, Vous dont le bel astre du jour N'est qu'une très obscure image ; Digne Mère de l'Eternel, Recevez ce fidèle hommage Que vous offre un faible mortel. Vous passez le miel en douceur ; Votre beauté, votre splendeur Ne cèdent qu'aux bontés divines. De la rose le coloris, Des lis les feuilles argentines Devantvous perdent tout leur prix. Aux serviteurs du Tout-Puissant Vous êtes cet Astre brillant Dont l'aspect réjouit l'Eglise. Doux port des mortels agités, La miséricorde est promise A qui l'attend de vos bontés. Que mon cœur, des plaisirs sevré, Par votre main soit délivré D'un esclavage qu'il déplore. Consolez-moi, divine Aurore, Et pour moi ramenez le jour. Venez, hâtez-vous de verser Un parfum qui fasse cesser Les noirs effets de ma tristesse.\n\nBrillante étoile du matin,\n\nDissipez l'horreur qui me presse,\n\nMontrez-moi votre éclat divin. | Vierge, l'objet de notre amour,\nVous dont le bel astre du jour\nN'est qu'une très obscure image ;\nDigne Mère de l'Eternel,\nRecevez ce fidèle hommage\nQue vous offre un faible mortel.\nVous passez le miel en douceur ;\nVotre beauté, votre splendeur\nNe cèdent qu'aux bontés divines.\nDe la rose le coloris,\nDes lis les feuilles argentines\nDevant vous perdent tout leur prix.\nAux serviteurs du Tout-Puissant\nVous êtes cet Astre brillant\nDont l'aspect réjouit l'Eglise.\nDoux port des mortels agités,\nLa miséricorde est promise\nA qui l'attend de vos bontés.\nQue mon cœur, des plaisirs sevré,\nPar votre main soit délivré\nD'un esclavage qu'il déplore.\nConsolez-moi, divine Aurore,\nEt pour moi ramenez le jour.\nVenez, hâtez-vous de verser\nUn parfum qui fasse cesser\nLes noirs effets de ma tristesse.\nBrillante étoile du matin,\nDissipez l'horreur qui me presse,\nMontrez-moi votre éclat divin. | image : prière en vers, une ligne par vers (romain) ; « Devantvous » en deux mots
+# Gardés tels qu'imprimés : « vtore » (p. 271), « sé fonde » (p. 264), « Eloignez », « Elevez ».

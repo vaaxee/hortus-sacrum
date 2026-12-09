@@ -131,5 +131,24 @@
    "vendredi.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "bonaventure1846:psautier-samedi",
+  "titre": "Psautier de la glorieuse Vierge Marie, pour le samedi : de Matines à Complies (saint Bonaventure, trad. Gallifet)",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Office marial du samedi selon le Psautier attribué à saint Bonaventure, distribué en heures de Matines à Complies : à chaque heure, verset d'ouverture, psaumes (129 à 150), cantiques aux heures où l'édition les donne, et une prière à la Vierge.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "243-278 (vues 250-285)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "samedi.md"
+  ],
+  "revision": 1
  }
 ]
