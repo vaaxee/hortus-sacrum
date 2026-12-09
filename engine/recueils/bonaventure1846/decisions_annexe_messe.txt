@@ -1,0 +1,48 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Prières pendant la Messe (vues 298-309 = p. 291-302)
+298 | + In nomine Patris, et Filii, et Spiritûs Sancti. Amen. | ## Prières pendant la Messe\n\n*† In nomine Patris, et Filii, et Spiritûs Sancti. Amen.* | image : titre de la page omis par la couche texte ; croix ; italique
+298 | j'aurais du avoir | j'aurais dû avoir | image
+298 | devant vous, o mon Dieu ! de tous | devant vous, ô mon Dieu ! de tous | image
+299 | #### Au. Kyrie, eleison. | #### Au Kyrie, eleison. | image : point parasite
+299 | ayez pitis de l'ouvrage | ayez pitié de l'ouvrage | image
+300 | Qu'êtes-vous, o mon Dieu | Qu'êtes-vous, ô mon Dieu | image
+300 | C'est vous qui êtés très | C'est vous qui êtes très | image
+300 | #### A PEpître. | #### A l'Epître. | image
+301 | Ce ne sont plus, o mon Dieu | Ce ne sont plus, ô mon Dieu | image
+301 | Ne me jugez pas, a mon Dieu | Ne me jugez pas, ô mon Dieu | image
+301 | ma con→ duite | ma conduite | image (« con-duite »)
+301 | Créateur de l'univers en Notre-Seigneur | Créateur de l'univers : en Notre-Seigneur | image
+302 | des morts et lá vie éternelle | des morts et la vie éternelle | image
+302 | Pere infiniment saint | Père infiniment saint | image : petites capitales
+302 | que je sois de. paraître | que je sois de paraître | image : point parasite
+302 | présenter celte hostie | présenter cette hostie | image
+303 | Mais en vousoffrant cette adorablevictime | Mais en vous offrant cette adorable victime | image (mots serrés)
+304 | s'unissent pourvous glorifier | s'unissent pour vous glorifier | image (mots serrés)
+305 | Venez, divin Jésus, vcnez | Venez, divin Jésus, venez | image
+305 | et j'espère, o mon Dieu | et j'espère, ô mon Dieu | image
+305 | pour l'amonr de moi | pour l'amour de moi | image
+307 | #### Au Pater noster, | #### Au Pater noster. | image
+307 | Que je suis heureux, à mon Dieu | Que je suis heureux, ô mon Dieu | image
+307 | ô mon aimable Sauveur d'être | ô mon aimable Sauveur ! d'être | image
+308 | très in. digne, suppléez, o mon Dieu | très indigne, suppléez, ô mon Dieu | image
+309 | Bénissez, à mon Dieu | Bénissez, ô mon Dieu | image
+309 | lumière du monde venue | lumière du monde, venue | image

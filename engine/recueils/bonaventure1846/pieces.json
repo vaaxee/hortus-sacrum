@@ -188,5 +188,24 @@
    "oraison-sacre-coeur-de-marie.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "bonaventure1846:prieres-pendant-la-messe",
+  "titre": "Prières pendant la Messe, du signe de la croix au dernier Évangile",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Prières à dire pendant la sainte Messe, partie par partie (Confiteor, Kyrie, Gloria, Épître, Évangile, Credo, Offertoire, Préface, Sanctus, Canon, Élévation, suite du Canon, Pater, Agnus Dei, Communion, dernières oraisons, Bénédiction, dernier Évangile) ; « prières pour entendre la sainte Messe » ajoutées à la nouvelle édition du Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "291-302 (vues 298-309)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "prieres-pendant-la-messe.md"
+  ],
+  "revision": 1
  }
 ]
