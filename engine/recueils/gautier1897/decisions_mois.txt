@@ -44,3 +44,16 @@ p. 251 | Parnasse occitanien, p. 30(2) | p. 302 | image agrandie (2 gras, comme 
 p. 253 | déconsolés | déconsolés | image : ainsi imprimé
 p. 265 | T. L. 33(2) | T. L. 332 | image agrandie
 p. 257 | Rosæ | Rosæ | image : ligature gardée
+# 24-27 mai (vues 276-288) : même méthode ; astérisques entre les couplets de la ballade de Villon (p. 268-269) non repris.
+p. 267 | MARIA (petites capitales) | Maria | petites capitales en minuscules
+p. 273 | III, 86(1/4) | III, 864 | image agrandie : dernier chiffre abîmé, panse à gauche comme un 4 (Tesseract lit 1, confiance 28) ; douteux
+p. 273-274 | ici- / bas | ici-bas | trait d'union de l'édition gardé à la jointure de page
+p. 275-277 | Les trois Ave | non repris | triple salutation de sainte Mechtilde = gertrude:trois-ave-bonne-mort (trad. Denis), autre traduction
+# 28-31 mai (vues 288-306) : même méthode ; fin de la troisième partie.
+p. 278 | monumen | monumen | image agrandie : t tombé à l'impression, ainsi imprimé (comme « particulièrè », p. 228)
+p. 279 | IL NE SORTE PAS DES VOIES DE LA GRACE QUI CONDUISENT A CELLES DE LA GLOIRE (petites capitales) | il ne sorte pas des voies de la grâce qui conduisent à celles de la gloire | petites capitales en minuscules, accents rendus
+p. 282 | Traité de la Police, I, p. 26(2) | p. 262 | image agrandie (2 gras, comme p. 251 et 265) ; douteux
+p. 283 | appuyé● | appuyé[e] | tache du scan sur la dernière lettre ; non restituée sans crochets
+p. 286 | PAR L'INTERCESSION DE SA SAINTE MÈRE (petites capitales) | par l'intercession de sa sainte Mère | petites capitales en minuscules
+p. 286 | benoite | benoite | image : ainsi imprimé
+p. 295 | Conception ?» | Conception ? » | image : point d'interrogation dans les guillemets, ainsi imprimé
