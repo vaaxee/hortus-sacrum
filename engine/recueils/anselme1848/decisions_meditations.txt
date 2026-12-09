@@ -6,6 +6,15 @@
 # (usage typographique de l'édition pour les citations) ôtés. Coquilles de l'édition gardées (« uue », p. 277).
 # Note du traducteur sur les vers de la méditation XIX reprise dans l'usage de la pièce.
 # meditation-19.md | vers p. 265-266 (vues 324-325) pris pour une note par la couche texte | recopiés sur l'image agrandie | image
+# Méditations I-VII, IX-X, XII-XVIII, XX-XXIII (déc. 2026) : mêmes trois lectures ; en plus, mots coupés par la couche
+# Google recollés quand le mot entier est dans les lectures Tesseract des mêmes vues ; mots collés (« vientà »)
+# décollés au dictionnaire (une seule coupure possible, avec un mot-outil) ; signatures de cahier (« 13* ») ôtées ;
+# guillemets de continuation ôtés ; points parasites de la couche Google ôtés quand les deux lectures Tesseract
+# lisent les mots sans point ; « ô » de la couche Google gardé contre « à »/« d » de Tesseract (confusion de
+# Tesseract, vérifiée sur l'image dans tous les cas regardés) ; numéros de section renumérotés dans l'ordre et
+# joints à leur sommaire (« ### I. — … ») ; titre de la page en casse ordinaire ; notes du traducteur reprises
+# dans l'usage de la pièce, non dans le texte. Coquilles gardées : « cmomis » (p. 328), « intellinence » (p. 329),
+# « cœu ! » (p. 295, r non imprimé), « innaccessible », « rélégués », « jeûn », « posséde ».
 # page ou fichier | forme lue | retenue | raison
 # meditation-08.md (p. 90-97 (vues 149-156))
 p. 96 | envoyez-inoi | envoyez-moi | automatique
@@ -49,3 +58,47 @@ meditation-19.md | 'vous périrà tout' | 'vous périra tout' | image
 meditation-19.md | 'qui espèrént en vous' | 'qui espèrent en vous' | image
 meditation-19.md | "s'estjamais vu" | "s'est jamais vu" | image
 meditation-19.md | 'compagnes inséparable s' | 'compagnes inséparables' | image
+# meditation-20.md (p. 279-292 (vues 338-351))
+p. 281 | II | CI | automatique
+meditation-20.md | "de l'homme.." | "de l'homme." | image
+meditation-20.md | "m'étonné. Je me" | "m'étonne. Je me" | image
+meditation-20.md | "qu'ill'ordonne" | "qu'il l'ordonne" | image
+meditation-20.md | 'conposé' | 'composé' | image
+meditation-20.md | 'fórmée' | 'formée' | image
+meditation-20.md | 'voùs avez' | 'vous avez' | image
+meditation-20.md | "m'êtrè" | "m'être" | image
+meditation-20.md | 'et à re284 -dresser' | 'et à redresser' | image
+meditation-20.md | 'abuse de I 13 son libre' | 'abuse de son libre' | image
+# meditation-21.md (p. 293-306 (vues 352-365))
+p. 294 | infinic clémencè ét | infinie clémence et | automatique
+p. 296 | nouds | nœuds (T = TL) | deux lectures Tesseract contre la couche Google
+meditation-21.md | "s'entretiendra'de" | "s'entretiendra de" | image
+meditation-21.md | 'vos lou anges' | 'vos louanges' | image
+# meditation-22.md (p. 307-319 (vues 366-378))
+p. 316 | suppɔsc | suppose | automatique
+p. 320 | éloiguée | éloignée | automatique
+meditation-22.md | 'de tous ses yeux, et' | 'de tous ses vœux, et' | image
+meditation-22.md | 'toutə' | 'toute' | image
+meditation-22.md | 'esloin' | 'es loin' | image
+meditation-22.md | 'tumultueuses,.' | 'tumultueuses,' | image
+meditation-22.md | "aujourd'hui !` ` - Perte" | "aujourd'hui ! Perte" | image
+meditation-22.md | 'suppose`maintenant' | 'suppose maintenant' | image
+meditation-22.md | "puisqu'en lui. 14 résident" | "puisqu'en lui résident" | image
+meditation-22.md | 'ténėbres' | 'ténèbres' | image
+meditation-22.md | 'degrẻ' | 'degré' | image
+meditation-22.md | 'Elelàvez-moi' | 'Elevez-moi' | image
+meditation-22.md | "plusqu'eux-mêmes" | "plus qu'eux-mêmes" | image
+meditation-22.md | "s'aimeronteux-mêmes" | "s'aimeront eux-mêmes" | image
+meditation-22.md | "J'espéraisl'allégresse" | "J'espérais l'allégresse" | image
+# meditation-23.md (p. 320-332 (vues 379-391))
+meditation-23.md | 'abordart' | 'abordant' | image
+meditation-23.md | "éterneletl'éternelle" | "éternel et l'éternelle" | image
+meditation-23.md | 'peuimporte' | 'peu importe' | image
+meditation-23.md | "cen'est" | "ce n'est" | image
+meditation-23.md | 'én elle' | 'en elle' | image
+meditation-23.md | 'en ellé une' | 'en elle une' | image
+meditation-23.md | "nécessaire. d'admettre" | "nécessaire d'admettre" | image
+meditation-23.md | 'puisse. parvenir' | 'puisse parvenir' | image
+meditation-23.md | 'venir. } Je' | 'venir. Je' | image
+meditation-23.md | 'heureuse. (1)\n\nDe ce' | 'heureuse.\n\nDe ce' | image
+meditation-23.md | 'la connaissanc e de' | 'la connaissance de' | image
