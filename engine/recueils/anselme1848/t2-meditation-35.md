@@ -1,0 +1,5 @@
+## A Jésus-Christ.
+
+Acte de foi du prêtre avant de recevoir le corps de Jésus-Christ.
+
+Seigneur Jésus-Christ, fils du Dieu vivant, qui, avec la volonté du Père et la coopération du Saint-Esprit, avez rendu la vie au monde en mourant pour lui, j'adore et je vénère votre corps et votre sang ici présents sur cet autel ; votre corps qui a été livré, votre sang qui a été répandu pour la rémission des péchés d'un grand nombre. Seigneur, dont la miséricorde n'a point de limites, faites par la vertu de ces éléments sacrés que je sois un de ceux auxquels profite votre mort ; faites que je sente par la foi et l'amour la vertu votre sacrement, afin que je la sente par les effets de mon salut. Absolvez, délivrez de tout péché et de la peine du péché vos serviteurs et vos servantes ; tous ceux qui m'ont confessé leurs prévarications, sans m'oublier moi-même ; tous ceux pour lesquels j'ai promis ou pour lesquels je suis tenu de prier ; tous ceux qui m'ont demandé de les aider auprès de vous par le secours de mes prières, ou qui attendent de moi ce soulagement ; faites enfin, que l'Eglise se réjouisse, forte de votre appui et de votre indéfectible consolation.
