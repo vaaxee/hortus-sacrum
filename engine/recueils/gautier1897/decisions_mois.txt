@@ -30,3 +30,17 @@ p. 222 | (parenthèse non fermée) | non fermée | image : ainsi imprimé
 p. 223 | x siècle | XIIe siècle | image
 p. 228 | particulièrè | particulièrè | image : ainsi imprimé
 p. 229 | (marge rognée sur le scan) | […] | lettres perdues au début des six premières lignes ; non restituées (A_FOURNIR.md)
+# 16-19 mai (vues 242-258) : brouillon tenu pour simple aide ; chaque page recopiée sur l'image recadrée d'après l'encre
+# (et non d'après la lecture machine, qui coupait les pages décalées : vues 244, 246, 248) ; page entière vue pour les
+# bandes voisines (vues 247, 251, 252).
+p. 234 | PLEINE DE GRACE ; TOUTES (petites capitales) | pleine de grâce ; toutes | petites capitales en minuscules, accent rendu à « grâce »
+p. 239 | qu'IL (petites capitales) | qu'il | petites capitales en minuscules
+p. 237 | (pli du scan) | […] | lettres perdues au début des huit premières lignes (« dis[…]ble », « […]radis », « […]vez », « […] trouvé », « […]u'Ève », « […]mes », « […]milés », « […]lectation ») ; non restituées (A_FOURNIR.md)
+p. 241 | L'Esguillon d'amour divine, lequel fist Bonne Aventure | idem | image agrandie
+p. 242 | véritab(le), coura(ge), et vi(gueur), invinci(ble) | véritable, courage, et vigueur, invincible | image : fin de ligne pliée, lettres lisibles en partie
+p. 247 | L'autre jor, m'ière rendormi | idem | image agrandie
+# 20-23 mai (vues 258-275) : même méthode ; titre courant de la p. 258 « 23 mai » (pour 22 mai) : faute de l'édition, sans effet sur le texte.
+p. 251 | Parnasse occitanien, p. 30(2) | p. 302 | image agrandie (2 gras, comme p. 265)
+p. 253 | déconsolés | déconsolés | image : ainsi imprimé
+p. 265 | T. L. 33(2) | T. L. 332 | image agrandie
+p. 257 | Rosæ | Rosæ | image : ligature gardée

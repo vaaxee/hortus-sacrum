@@ -43,6 +43,11 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,
   « […]était », « […]ouveaux »). Cherché un autre exemplaire sur archive.org (titre et auteur) : aucun. À compléter
   sur un autre exemplaire (Gallica, Google Books, édition antérieure de Mame) ; ne pas restituer de mémoire.
+- **Gautier, *Prières à la Vierge* (1897), p. 237 (9 déc.)** — même scan (vue 247) : la page est prise dans le pli,
+  la marge gauche des huit premières lignes est perdue ; marqué […] dans `gautier1897:mai-16` (« dis[…]ble »,
+  « […]radis », « […]vez », « […] trouvé », « […]u'Ève », « […]mes », « […]milés », « […]lectation »). Cherché
+  (recherche web, 9 déc.) : aucun autre exemplaire numérisé de l'édition de 1897 ; l'édition Palmé de 1873, citée par
+  dom Cabrol, est antérieure au remaniement de Mame et n'a pas été trouvée en ligne. À compléter sur un autre exemplaire.
 - **Prières obligatoires sans titre (26 nov.)** — audit `docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md`. Restent sans
   indulgence, prescription ni promesse, faute de remplaçant ancien trouvé : les parties propres du Paroissien (matin :
   adoration, remerciement, résolution, demande ; soir : adoration, actions de grâces, lumières, contrition, ferme propos,
