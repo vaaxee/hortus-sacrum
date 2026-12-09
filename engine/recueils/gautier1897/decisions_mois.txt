@@ -44,3 +44,8 @@ p. 251 | Parnasse occitanien, p. 30(2) | p. 302 | image agrandie (2 gras, comme 
 p. 253 | déconsolés | déconsolés | image : ainsi imprimé
 p. 265 | T. L. 33(2) | T. L. 332 | image agrandie
 p. 257 | Rosæ | Rosæ | image : ligature gardée
+# 24-27 mai (vues 276-288) : même méthode ; astérisques entre les couplets de la ballade de Villon (p. 268-269) non repris.
+p. 267 | MARIA (petites capitales) | Maria | petites capitales en minuscules
+p. 273 | III, 86(1/4) | III, 864 | image agrandie : dernier chiffre abîmé, panse à gauche comme un 4 (Tesseract lit 1, confiance 28) ; douteux
+p. 273-274 | ici- / bas | ici-bas | trait d'union de l'édition gardé à la jointure de page
+p. 275-277 | Les trois Ave | non repris | triple salutation de sainte Mechtilde = gertrude:trois-ave-bonne-mort (trad. Denis), autre traduction
