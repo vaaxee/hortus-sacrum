@@ -38,6 +38,11 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   Canisius, *Manuale catholicorum*. Le français des *Piae preces* de S. Thomas sur Documenta Catholica Omnia
   (docteurangelique.free.fr) n'a ni traducteur ni édition : non retenu ; la traduction Sertillanges (1921,
   `priresdesaintt00thom`) le remplace.
+- **Gautier, *Prières à la Vierge* (Tours, Mame, 1897), p. 229 (9 déc.)** — dans le scan Numelyo (PDF de
+  bibliotheque-catholique.com, vue 239), la marge gauche des six premières lignes est rognée : quelques lettres
+  perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,
+  « […]était », « […]ouveaux »). Cherché un autre exemplaire sur archive.org (titre et auteur) : aucun. À compléter
+  sur un autre exemplaire (Gallica, Google Books, édition antérieure de Mame) ; ne pas restituer de mémoire.
 - **Prières obligatoires sans titre (26 nov.)** — audit `docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md`. Restent sans
   indulgence, prescription ni promesse, faute de remplaçant ancien trouvé : les parties propres du Paroissien (matin :
   adoration, remerciement, résolution, demande ; soir : adoration, actions de grâces, lumières, contrition, ferme propos,
