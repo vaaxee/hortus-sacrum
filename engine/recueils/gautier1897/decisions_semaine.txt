@@ -1,0 +1,28 @@
+# Léon Gautier, Prières à la Vierge (Tours, Mame, 1897), deuxième partie « La Semaine », p. 119-142 (page = vue − 10).
+# Même méthode que decisions_journee.txt : brouillon = vote des trois lectures Tesseract (fra psm 6, lat+fra psm 6,
+# fra psm 4), bande de la page voisine ôtée ; puis chaque page relue sur l'image (recadrée, 700 px de large) et le
+# brouillon corrigé mot à mot ; chiffres et lettres douteux vus sur l'image agrandie. Fautes constantes de Tesseract
+# corrigées sans décision (« el » pour « et », « élé », « lous », « voire » pour « votre », t lu l : « loute »,
+# « permetlez », « avail »…), ainsi que les fausses corrections automatiques (« proeurent » → procurent, p. 122 ;
+# « grandément » → grandement, p. 126 ; « Jean-Bap'liste » → Jean-Baptiste, p. 134).
+# Petites capitales rendues en minuscules (« Marie », p. 119 ; « par l'intercession de la sainte mère de Dieu »,
+# p. 141-142) ; italiques de l'édition en *…* ; « † » de l'édition gardé ; espaces avant ; : ! ? normalisés.
+# page | lecture des machines | retenu | raison
+p. 119 | D) Marie | O Marie | lettrine ornée O
+p. 120 | L'Eglise | L'Eglise | image : sans accent (ainsi imprimé ; « l'Église » ailleurs)
+p. 122 | apportes | apportez | image (z surimprimé)
+p. 123 | l'Epoux | l'Époux | image
+p. 124 | Meèrevierge | Mère-vierge | image : trait d'union en fin de ligne, parallèle à « Vierge-mère »
+p. 126 | surcroit | surcroît | image
+p. 127 | tint | tînt | image
+p. 127 | p. 212 | p. 212 | image
+p. 128 | abîme | abîme | image agrandie : circonflexe
+p. 129 | Prœfatio | Prœfatio | image agrandie : ligature œ en italique, ainsi imprimé
+p. 133 | Renandot | Renandot | image agrandie : ainsi imprimé (« Renaudot » p. 135 et 136)
+p. 135 | 305 | 305 | image agrandie : premier chiffre empâté, lu 3
+p. 136 | 506, 507 | 506, 507 | image agrandie
+p. 137 | 525 / 526 | 525 | image agrandie : chiffre du milieu empâté ; dernier chiffre lu 5
+p. 139 | 34 | 24 | image agrandie : premier chiffre à base plate (2), à comparer au 3 de « 30 » juste au-dessus
+p. 140 | tout Immaculée | tout Immaculée | image : ainsi imprimé
+p. 141 | légitimes. | légitimes... | image : points de suspension
+p. 142 | 1677 | 1677 | image (deux fois)

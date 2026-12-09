@@ -131,5 +131,138 @@
    "soir.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "gautier1897:semaine-dimanche",
+  "titre": "Le Dimanche : la liturgie romaine (Léon Gautier, Prières à la Vierge)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Le dimanche : la Vierge dans la liturgie romaine, prière tissée des textes du Missel et du Bréviaire, puis salutations tirées d'une homélie de saint Germain (leçons de l'Office de l'Immaculée Conception). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., deuxième partie : la Semaine",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "119-124 (vues 129-134)"
+  },
+  "latin": "",
+  "fichiers": [
+   "semaine-dimanche.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:semaine-lundi",
+  "titre": "Le Lundi : la liturgie gallicane (Léon Gautier, Prières à la Vierge)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Le lundi : préface de l'Assomption du Missale gothicum (liturgie gallicane ancienne, VIIe-VIIIe siècles), Ève et Marie. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., deuxième partie : la Semaine",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "124-127 (vues 134-137)"
+  },
+  "latin": "",
+  "fichiers": [
+   "semaine-lundi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:semaine-mardi",
+  "titre": "Le Mardi : la liturgie ambrosienne (Léon Gautier, Prières à la Vierge)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Le mardi : préface ambrosienne du sixième dimanche de l'Avent et versets des préfaces de la Nativité et de la Présentation. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., deuxième partie : la Semaine",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "128-129 (vues 138-139)"
+  },
+  "latin": "",
+  "fichiers": [
+   "semaine-mardi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:semaine-mercredi",
+  "titre": "Le Mercredi : la liturgie mozarabe (Léon Gautier, Prières à la Vierge)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Le mercredi : deux prières de la fête de l'Assomption dans la liturgie mozarabe, pour l'Église et pour obtenir la béatitude. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., deuxième partie : la Semaine",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "130-132 (vues 140-142)"
+  },
+  "latin": "",
+  "fichiers": [
+   "semaine-mercredi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:semaine-jeudi",
+  "titre": "Le Jeudi : les liturgies orientales, Jérusalem, Alexandrie, Antioche, Constantinople, Éthiopie (Léon Gautier, Prières à la Vierge)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Le jeudi : mémoire de la Vierge dans les liturgies de saint Jacques, de saint Basile d'Alexandrie, de saint Ignace, de saint Jean Chrysostome et le canon éthiopien (d'après Renaudot). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses (« Renandot », p. 133, ainsi imprimé).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., deuxième partie : la Semaine",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "132-136 (vues 142-146)"
+  },
+  "latin": "",
+  "fichiers": [
+   "semaine-jeudi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:semaine-vendredi",
+  "titre": "Le Vendredi : la liturgie grecque et gréco-slave (Léon Gautier, Prières à la Vierge)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Le vendredi : tropaires des offices des défunts de l'Euchologe de Goar et theotokia de l'office gréco-slave des saints Pierre et Paul, puis prière à Marie immaculée pour le retour de l'Église gréco-russe à l'unité catholique (textes réunis par le P. Tondini). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., deuxième partie : la Semaine",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "137-140 (vues 147-150)"
+  },
+  "latin": "",
+  "fichiers": [
+   "semaine-vendredi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:semaine-samedi",
+  "titre": "Le Samedi : la liturgie arménienne (Léon Gautier, Prières à la Vierge)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Le samedi : prière de la liturgie arménienne par l'intercession de la Mère de Dieu, et louange de son incorruptibilité (d'après le Codex mysterii missæ Armenorum, Rome, 1677). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., deuxième partie : la Semaine",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "141-142 (vues 151-152)"
+  },
+  "latin": "",
+  "fichiers": [
+   "semaine-samedi.md"
+  ],
+  "revision": 1
  }
 ]
