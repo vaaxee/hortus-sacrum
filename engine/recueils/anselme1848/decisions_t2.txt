@@ -151,3 +151,36 @@ t2-meditation-34.md | 'misé-A E ricordieusement' | 'miséricordieusement' | ima
 t2-meditation-34.md | 'mon` chef' | 'mon chef' | image
 # t2-meditation-35.md (p. 160-161 (vues 171-172))
 t2-meditation-35.md | 'de mon d salut' | 'de mon salut' | image
+# t2-meditation-36.md (p. 161-165 (vues 172-176))
+t2-meditation-36.md | "protégez-moiàl'heure" | "protégez-moi à l'heure" | image
+t2-meditation-36.md | 'archangesde' | 'archanges de' | image
+t2-meditation-36.md | 'héri– tage' | 'héritage' | image
+# t2-meditation-37.md (p. 165-169 (vues 176-180))
+t2-meditation-37.md | 'enveloppezmon' | 'enveloppez mon' | image
+t2-meditation-37.md | 'abre ivé' | 'abreuvé' | image
+t2-meditation-37.md | 'Jésus- Christ' | 'Jésus-Christ' | image
+t2-meditation-37.md | 'avec eux réjouissez' | 'avec eux : réjouissez' | image
+# t2-meditation-38.md (p. 169-171 (vues 180-182))
+t2-meditation-38.md | "L'àme" | "L'âme" | image
+t2-meditation-38.md | 'participionsà' | 'participions à' | image
+t2-meditation-38.md | 'résur-II.\n\nrection' | 'résurrection' | image
+# t2-meditation-39.md (p. 171-174 (vues 182-185))
+t2-meditation-39.md | 'Viergé' | 'Vierge' | image
+t2-meditation-39.md | 'compatiss an te' | 'compatissante' | image
+# t2-meditation-40.md (p. 174-181 (vues 185-192))
+t2-meditation-40.md | 'Marie, o reine' | 'Marie, ô reine' | image
+t2-meditation-40.md | 'au suppliant venez' | 'au suppliant : venez' | image
+t2-meditation-40.md | 'sollicite..' | 'sollicite.' | image
+t2-meditation-40.md | '辱 Esprit' | 'Esprit' | image
+t2-meditation-40.md | 'ta soif..' | 'ta soif.' | image
+t2-meditation-40.md | "de l'homme n'oublie pas la nôtre.\n\nen te souvenant de ta chute Qu'à" | "de l'homme : en te souvenant de ta chute n'oublie pas la nôtre.\n\nQu'à" | image
+t2-meditation-40.md | 'sur toita tête' | 'sur toi ta tête' | image
+t2-meditation-40.md | 'quiprésides' | 'qui présides' | image
+t2-meditation-40.md | 'icibas' | 'ici-bas' | image
+t2-meditation-40.md | '* O Christ' | 'O Christ' | image
+t2-meditation-40.md | 'Ainsi soit-il. wwwwwww wwwwwwwwwwww MÉ' | 'Ainsi soit-il.' | image
+# t2-meditation-41.md (p. 181-185 (vues 192-196))
+t2-meditation-41.md | 'terendregrâces' | 'te rendre grâces' | image
+t2-meditation-41.md | 'te convertir en t en gibet' | 'te convertirent en gibet' | image
+t2-meditation-41.md | 'la mort voilà' | 'la mort : voilà' | image
+# t2-meditation-42.md (p. 185-187 (vues 196-198))
