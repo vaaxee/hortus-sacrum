@@ -228,7 +228,9 @@ C'est par vous qu'on reçoit la guérison des péchés, l'esprit de paix et la f
 
 Remplissez -nous de vertu et de sainteté, nous qui avons le bonheur de vous servir : et faites que la colère de Dieu ne s'étende pas sur nous.
 
-Donnez la paix de la victoire à ceux qui mettent leur espérance en vous, et ne les oubliez pas dans le dernier combat de la mort. Gloire soit au Père, et au Fils, et au Saint-Esprit, etc.
+Donnez la paix de la victoire à ceux qui mettent leur espérance en vous, et ne les oubliez pas dans le dernier combat de la mort.
+
+Gloire soit au Père, et au Fils, et au Saint-Esprit, etc.
 
 #### Prière.
 

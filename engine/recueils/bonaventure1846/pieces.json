@@ -4,7 +4,7 @@
   "titre": "Psautier de la glorieuse Vierge Marie, pour le dimanche : Matines, Laudes et Prime (saint Bonaventure, trad. Gallifet)",
   "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
   "categorie": "",
-  "usage": "Office marial du dimanche selon le Psautier attribué à saint Bonaventure, distribué en heures : à Matines, hymne, oraison, psaumes 1-3 et cantique imité du Te Deum ; à Laudes, psaumes 4-5, cantique imité du Benedicite et prière ; à Prime, psaumes 6-8, symbole imité de celui de saint Athanase et prière. Le reste du dimanche (Tierce à Complies) et les autres jours ne sont pas encore transcrits.",
+  "usage": "Office marial du dimanche selon le Psautier attribué à saint Bonaventure, distribué en heures : à Matines, hymne, oraison, psaumes 1-3 et cantique imité du Te Deum ; à Laudes, psaumes 4-5, cantique imité du Benedicite et prière ; à Prime, psaumes 6-8, symbole imité de celui de saint Athanase et prière. Suite du dimanche (Tierce à Complies) et autres jours de la semaine : pièces bonaventure1846:psautier-*.",
   "indulgence": "",
   "source": {
    "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
@@ -16,7 +16,7 @@
   "fichiers": [
    "dimanche-matines-laudes-prime.md"
   ],
-  "revision": 1
+  "revision": 2
  },
  {
   "id": "bonaventure1846:psautier-dimanche-tierce-complies",
@@ -54,7 +54,7 @@
   "fichiers": [
    "lundi.md"
   ],
-  "revision": 1
+  "revision": 2
  },
  {
   "id": "bonaventure1846:psautier-mardi",
@@ -111,7 +111,7 @@
   "fichiers": [
    "jeudi.md"
   ],
-  "revision": 1
+  "revision": 2
  },
  {
   "id": "bonaventure1846:psautier-vendredi",
@@ -148,6 +148,82 @@
   "latin": "",
   "fichiers": [
    "samedi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:invocations-semaine-segneri",
+  "titre": "Prières pour invoquer la sainte Vierge chaque jour de la semaine : comme Mère, Reine, Maîtresse, Avocate, Bienfaitrice, Libératrice, Consolatrice (P. Segneri)",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Une prière par jour de la semaine, du dimanche au samedi, chacune invoquant la sainte Vierge sous un titre (Mère, Reine, Maîtresse, Avocate, Bienfaitrice, Libératrice, Consolatrice). Traduites de l'italien du P. Paul Segneri, s.j., d'après la note de l'édition ; jointes au Psautier de saint Bonaventure.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "278-288 (vues 285-295)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "invocations-semaine-segneri.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:oraison-sacre-coeur-de-marie",
+  "titre": "Oraison au sacré Cœur de la sainte Vierge",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Oraison au sacré Cœur de Marie, précédée d'une courte notice de l'édition sur cette dévotion ; annexe du Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "288-290 (vues 295-297)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "oraison-sacre-coeur-de-marie.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:prieres-pendant-la-messe",
+  "titre": "Prières pendant la Messe, du signe de la croix au dernier Évangile",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Prières à dire pendant la sainte Messe, partie par partie (Confiteor, Kyrie, Gloria, Épître, Évangile, Credo, Offertoire, Préface, Sanctus, Canon, Élévation, suite du Canon, Pater, Agnus Dei, Communion, dernières oraisons, Bénédiction, dernier Évangile) ; « prières pour entendre la sainte Messe » ajoutées à la nouvelle édition du Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "291-302 (vues 298-309)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "prieres-pendant-la-messe.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:office-immaculee-conception",
+  "titre": "L'Office de l'Immaculée Conception de la sainte Vierge (en français)",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Petit office de l'Immaculée Conception, de Matines et Laudes à Complies (hymne, verset, répons et prière à chaque heure), suivi de l'offrande, de l'antienne, du verset et de l'oraison de l'Immaculée Conception ; « corrigé par le Maître du Sacré Palais et approuvé par N. S. P. le Pape Innocent XI, l'an 1678 » (mention de l'édition). Annexe du Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "378-385 (vues 385-392)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "office-immaculee-conception.md"
   ],
   "revision": 1
  }

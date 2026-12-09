@@ -103,13 +103,20 @@ for v in range(a, b + 1):
     import collections
     _c = collections.Counter(len(r) - len(r.lstrip()) for r in L[i:] if len(r.strip()) > 28)
     base = _c.most_common(1)[0][0] if _c else 0
-    for raw in L[i:]:
+    _nz = [k for k in range(i, len(L)) if L[k].strip()]
+    _ind = {k: len(L[k]) - len(L[k].lstrip()) for k in _nz}
+    _prev = {b: a for a, b in zip(_nz, _nz[1:])}
+    _next = {a: b for a, b in zip(_nz, _nz[1:])}
+    for _k, raw in enumerate(L[i:], i):
         s = raw.strip()
         if not s:
             if mode == 'titre':
                 continue
             continue
         ind = len(raw) - len(raw.lstrip()) - base
+        if __import__('os').environ.get('RUBRIQUES') and ind >= 5 and len(s) < 36 and re.match(r"^(Au|Aux|A|À) ", s):
+            flush(); out.append(('h', 4, re.sub(r'\s+([.,])', r'\1', s))); mode = None
+            print(f'v{v} rubrique : {s}', file=sys.stderr); continue
         if re.fullmatch(r'(?i)(prière|cantique|antienne) ?\.?', s) and not caps(s):
             print(f'v{v} titre en minuscules : {s}', file=sys.stderr); s = s.upper()
         if re.fullmatch(r'\d{1,3}', s):
@@ -152,7 +159,9 @@ for v in range(a, b + 1):
             continue
         if mode == 'titre2':
             mode = None; add(s, True); continue
-        add(s, 1 <= ind <= 5)
+        _ab = _ind.get(_k, 0)
+        _saut = (_k in _prev and _ab - _ind[_prev[_k]] >= 2) or (_k in _next and _ab - _ind[_next[_k]] >= 2)
+        add(s, 1 <= ind <= 5 or (_saut and _ab - base < 8))
 flush()
 
 # assemblage

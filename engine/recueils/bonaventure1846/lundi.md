@@ -148,11 +148,17 @@ Faites paraître la puissance et la force de votre droite, en écrasant et dissi
 
 Et moi, je vous offrirai un sacrifice de louanges, et je célèbrerai de tout mon cœur votre gloire.
 
-Cieux, réjouissez-vous ; terre, tressaillez d'allégresse, parce que Marie consolera ses serviteurs, et aura pitié des pauvres qui sont à elle. Gloire soit au Père, et au Fils, et au Saint-Esprit, Maintenant, comme au commencement, et toujours, et dans tous les siècles des siècles. Ainsi soit-il.
+Cieux, réjouissez-vous ; terre, tressaillez d'allégresse, parce que Marie consolera ses serviteurs, et aura pitié des pauvres qui sont à elle.
+
+Gloire soit au Père, et au Fils, et au Saint-Esprit,
+
+Maintenant, comme au commencement, et toujours, et dans tous les siècles des siècles. Ainsi soit-il.
 
 #### Psaume 30. *Confiance en la Sainte Vierge.*
 
-J'ai mis mon espérance en vous, ô ma divine Reine ! Que je ne sois pas éternellement confondu : daignez me recevoir sous votre protection.
+J'ai mis mon espérance en vous, ô ma divine Reine !
+
+Que je ne sois pas éternellement confondu : daignez me recevoir sous votre protection.
 
 Vous êtes ma force et mon refuge : vous êtes ma consolation et mon secours.
 
