@@ -131,5 +131,62 @@
    "meditation-23.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-16-bienfaits-passes",
+  "titre": "Souvenir des premiers bienfaits de Jésus-Christ, première partie (saint Anselme, Méditation XVI)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Méditation adressée à une vierge consacrée : la vie de Jésus-Christ, de l'Annonciation à la Résurrection, parcourue comme suite de bienfaits à aimer et à imiter. Note du traducteur : « S. Anselme a écrit les trois méditations suivantes pour sa sœur » Richéra ; « dans l'original elles n'en formaient primitivement qu'une seule ». Les notes du traducteur (dont de longs extraits de Ludolphe le Chartreux, de S. Ambroise et de S. Augustin) ne sont pas reprises dans le texte. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "223-248 (vues 282-307)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-16.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-17-bienfaits-actuels",
+  "titre": "Bienfaits actuels de Dieu, seconde partie (saint Anselme, Méditation XVII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Suite de la méditation XVI, adressée à sa sœur : les bienfaits présents de Dieu, d'abord communs à tous deux, puis propres à chacun. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "249-256 (vues 308-315)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-17.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-18-bienfaits-futurs",
+  "titre": "Bienfaits futurs de Dieu, troisième partie (saint Anselme, Méditation XVIII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Fin de la méditation adressée à sa sœur : la mort des justes et des impies, le jugement, le sort des réprouvés et la gloire des élus. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "256-264 (vues 315-323)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-18.md"
+  ],
+  "revision": 1
  }
 ]
