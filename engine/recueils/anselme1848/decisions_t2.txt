@@ -4,7 +4,7 @@
 # recollés ou décollés d'après les lectures Tesseract et le dictionnaire ; guillemets de continuation, signatures de
 # cahier, filigrane « Digitized by Google » et ornements ôtés ; notes du traducteur (vues 185, 266) reprises dans l'usage.
 # Contrôle de complétude : chaque ligne de la lecture Tesseract retrouvée dans le texte (coverT).
-# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30), « [v]ierge » (t. II, Méditation XLVI, p. 197).
+# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30), « [v]ierge » (t. II, Méditation XLVI, p. 197), « embra[s]ez » (t. II, Méditation LIV, p. 240 ; imprimé « embra-ezla »).
 # page ou fichier | forme lue | retenue | raison
 # t2-meditation-01.md (p. 1-10 (vues 12-21))
 p. 1 | II | IL | automatique
@@ -221,3 +221,49 @@ t2-meditation-46.md | "ni l'a qu il on, ni" | "ni l'aquilon, ni" | image
 t2-meditation-47.md | 'Ainsi soit-il.\n\nTO' | 'Ainsi soit-il.' | image
 t2-meditation-47.md | 'je viens, parce même' | 'je viens, par ce même' | image
 # t2-meditation-48.md (p. 207-207 (vues 218-218))
+# t2-meditation-50.md (p. 213-216 (vues 224-227))
+p. 214 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+t2-meditation-50.md | 'vousencore' | 'vous encore' | image
+t2-meditation-50.md | 'haletanteet' | 'haletante et' | image
+t2-meditation-50.md | 'les 韶] 洞 21 0 pre des tre 209 souillures' | 'les souillures' | image
+t2-meditation-50.md | 'Ainsi soit-il.\n\n12 C St A' | 'Ainsi soit-il.' | image
+t2-meditation-50.md | 'wwwm Le pécheur' | 'Le pécheur' | image
+# t2-meditation-51.md (p. 217-222 (vues 228-233))
+t2-meditation-51.md | 'De 11. 17 qui' | 'De qui' | image
+t2-meditation-51.md | 'cœurs plus. miséricordieux' | 'cœurs plus miséricordieux' | image
+t2-meditation-51.md | "vous implore ; que ; que l'enfer" | "vous implore ; que l'enfer" | image
+# t2-meditation-52.md (p. 222-236 (vues 233-247))
+p. 228 | yous | vous | automatique
+p. 235 | done | donc | automatique
+t2-meditation-52.md | 'Mériles' | 'Mérites' | image
+t2-meditation-52.md | 'invoquér' | 'invoquer' | image
+t2-meditation-52.md | 'célé20 brer' | 'célébrer' | image
+t2-meditation-52.md | 'puisşant' | 'puissant' | image
+t2-meditation-52.md | 'etornée' | 'et ornée' | image
+t2-meditation-52.md | 'mêre de la justification' | 'mère de la justification' | image
+t2-meditation-52.md | 'vos im10*\n\nmenses' | 'vos immenses' | image
+t2-meditation-52.md | 'Fils.\n\nह ै ं O femme' | 'Fils.\n\nO femme' | image
+# t2-meditation-53.md (p. 236-238 (vues 247-249))
+t2-meditation-53.md | 'Très- Haut' | 'Très-Haut' | image
+t2-meditation-53.md | 'consubstan– tiel' | 'consubstantiel' | image
+t2-meditation-53.md | 'confie à •\n\ntous deux' | 'confie à tous deux' | image
+# t2-meditation-54.md (p. 239-241 (vues 250-252))
+t2-meditation-54.md | 'embraezla' | 'embra[s]ez la' | image
+# t2-meditation-55.md (p. 241-245 (vues 252-256))
+p. 243 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+t2-meditation-55.md | 'esprits Ꮋ. 11 angéliques' | 'esprits angéliques' | image
+# t2-meditation-56.md (p. 245-246 (vues 256-257))
+# t2-meditation-57.md (p. 247-248 (vues 258-259))
+t2-meditation-57.md | 'dn Verb' | 'du Verb' | image
+# t2-meditation-58.md (p. 248-250 (vues 259-261))
+# t2-meditation-59.md (p. 250-252 (vues 261-263))
+t2-meditation-59.md | 'la 21\n\nforce' | 'la force' | image
+t2-meditation-59.md | 'les O Vierge très clémente, accordez-moi par mérites' | 'O Vierge très clémente, accordez-moi par les mérites' | image
+# t2-meditation-60.md (p. 253-255 (vues 264-266))
+t2-meditation-60.md | 'mmm Pour la fête' | 'Pour la fête' | image
+# t2-meditation-61.md (p. 255-260 (vues 266-271))
+t2-meditation-61.md | 'Accueil(1)\n\nlez' | 'Accueillez' | image
+t2-meditation-61.md | 'plongé. }' | 'plongé.' | image
+t2-meditation-61.md | 'nombreux. "' | 'nombreux.' | image
+t2-meditation-61.md | 'pour må patronne' | 'pour ma patronne' | image
+t2-meditation-61.md | 'votre fils je vous le' | 'votre fils : je vous le' | image
