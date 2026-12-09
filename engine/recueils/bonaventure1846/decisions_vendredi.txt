@@ -1,0 +1,49 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Vendredi (vues 215-249 = p. 208-242)
+215 | hâtez-yous | hâtez-vous | image
+216 | les nations louent Marie que tous | les nations louent Marie : que tous | image
+216 | du paradis chan-. teront | du paradis chanteront | image (« chan-teront »)
+216 | sera sanctifié et celui | sera sanctifié : et celui | image
+217 | des cœurs et la grâce | des cœurs : et la grâce | image
+217 | luire lalumièreau milieu | luire la lumière au milieu | image (mots serrés)
+219 | etc Voyezpage 56. | etc *Voyez page 56.* | image : renvoi en italique, « etc » sans point
+221 | tout entier, ò glorieuse | tout entier, ô glorieuse | image
+221 | volonté pour loi je veux | volonté pour loi : je veux | image
+222 | qui sontl'objet | qui sont l'objet | image (mots serrés)
+224 | dans lajoie du ciel | dans la joie du ciel | image (mots serrés)
+224 | mon auguste Maitresse | mon auguste Maîtresse | image agrandie
+226 | votre serviteur. ô grande Reine | votre serviteur, ô grande Reine | image
+226 | levés vers Vous en attendant | levés vers Vous, en attendant | image
+226 | votre sainte ioi | votre sainte loi | image
+227 | *MONâme est tombée en défaillance, | Mon âme est tombée en défaillance, | image : petites capitales ; pas de titre sous « V. Division »
+229 | ' QUE j'ai d'amour pour votre ser▾ vice | Que j'ai d'amour pour votre service | image : signes parasites
+230 | sera en assurance je méditerai | sera en assurance : je méditerai | image
+231 | calomniateurs. 224 Le vendredi,\n\nJe suis | calomniateurs.\n\nJe suis | image : titre courant de la p. 224 mêlé au texte
+231 | à vos lois et les enfants | à vos lois : et les enfants | image
+232 | que 13.. notre indignité | que notre indignité | image : signature « 13 » au bas de la page
+232 | reçus favorablement faites-nous | reçus favorablement : faites-nous | image
+232 | ne sois pas cɔnfondu | ne sois pas confondu | image
+234 | par votre misér icord e, des misère s qui | par votre miséricorde, des misères qui | image : titre courant mêlé au texte
+235 | heures différentes du jour donnez-moi | heures différentes du jour : donnez-moi | image
+240 | une âme qui vous aime conservez | une âme qui vous aime : conservez | image
+# Gardés tels qu'imprimés : « o grande Princesse » (p. 217, 231 : sans circonflexe), « Bátir » (p. 239), « remercîments ».
+227 | péri dans mon infirmité.* | péri dans mon infirmité. | fin de l'italique ôtée (voir ci-dessus)
