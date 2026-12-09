@@ -397,5 +397,24 @@
    "meditation-07.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-01-dignite-et-misere",
+  "titre": "Dignité et misère de la nature humaine (saint Anselme, Méditation I)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Méditation en treize points : l'homme créé à l'image de Dieu et incorporé au Christ, la perte de ces biens par le péché, leur recouvrement par l'Incarnation, les misères de cette vie, la mort, le jugement et la joie des élus. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "3-35 (vues 62-94)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-01.md"
+  ],
+  "revision": 1
  }
 ]

@@ -22,6 +22,10 @@
 # de l'édition). Coquilles gardées : « dédéchaînent » (p. 263, « dé- » répété), « éténdez », « entendez-déjà ».
 # Lettres non venues à l'impression rétablies : « cœu[r] » (p. 295), « Je [l]e demande », « dans [l]e royaume » (p. 183-184).
 # Restes du filigrane « Digitized by Google » lus par la couche texte en bas de page (« S 1077 100 pa sec me ») ôtés.
+# Méditation I : fragments de la marge gauche (débord de la page voisine dans le scan, vues 74, 80, 84, 88, 94) ôtés ;
+# premières lignes des p. 4, 8 et 20 (vues 63, 67, 79), absentes de la couche texte, recopiées sur l'image ;
+# « bourbier » (p. 25) et « attester » (p. 22), coupés dans la couche texte, rétablis d'après l'image. Coquilles gardées :
+# « honheur » (p. 6), « vuc » (p. 23), « soufle » (p. 30), « misécordieux » (p. 44), « dépouvante » (p. 48), « flambeanx » (p. 108).
 # page ou fichier | forme lue | retenue | raison
 # meditation-08.md (p. 90-97 (vues 149-156))
 p. 96 | envoyez-inoi | envoyez-moi | automatique
@@ -308,3 +312,24 @@ meditation-07.md | 'autres. Ilmesera' | 'autres. Il me sera' | image
 meditation-07.md | 'que jerapportasse' | 'que je rapportasse' | image
 meditation-07.md | 'et 88de mes' | 'et de mes' | image
 meditation-07.md | 'Dé-, truisez' | 'Détruisez' | image
+# meditation-01.md (p. 3-35 (vues 62-94))
+p. 15 | -devar | x | automatique
+p. 15 | acca | x | automatique
+p. 15 | Daiser | nier | automatique
+meditation-01.md | 'les immenses bienfaits du de quels priviléges' | 'les immenses bienfaits du Créateur ? Considère donc de quelle grandeur et de quels priviléges' | image
+meditation-01.md | 'le Dieu de gna te créer' | "le Dieu de qui, par qui et en qui tu te réjouiras de ce qu'il daigna te créer" | image
+meditation-01.md | "ne t'excite point à la lir par" | "ne t'excite point à la componction, que ta dureté du moins se laisse amollir par" | image
+meditation-01.md | 'en >nous-mêmes' | 'en nous-mêmes' | image
+meditation-01.md | 'à la droite et 2⭑\n\nles boucs' | 'à la droite et les boucs' | image
+meditation-01.md | 'les humbles.. Il' | 'les humbles. Il' | image
+meditation-01.md | 'la vie s spirituelle' | 'la vie spirituelle' | image
+meditation-01.md | 'suivre tón époux' | 'suivre ton époux' | image
+meditation-01.md | 'aucunealliance' | 'aucune alliance' | image
+meditation-01.md | 'emportéevers' | 'emportée vers' | image
+meditation-01.md | 'pour enseiilt gner' | 'pour enseigner' | image
+meditation-01.md | "nous attesqu'il" | "nous attester qu'il" | image
+meditation-01.md | "l'abtme de" | "l'abîme de" | image
+meditation-01.md | 'sanctifica tion' | 'sanctification' | image
+meditation-01.md | 'heure formida-ble' | 'heure formidable' | image
+meditation-01.md | "l'obéissancea détachée" | "l'obéissance a détachée" | image
+meditation-01.md | 'quellesclameurs' | 'quelles clameurs' | image
