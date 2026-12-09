@@ -1,0 +1,38 @@
+# Méditations de S. Anselme, trad. H. Denain, t. II, « Méditations en forme d'élévations ou de prières » (Paris, Poussielgue-Rusand, 1848). Page = vue − 11.
+# Même méthode que le t. I (decisions_meditations.txt) : couche texte Google, Tesseract fra et lat+fra ; désaccords entre mots
+# français différents, mots inconnus et formes suspectes revus sur l'image ; mots coupés ou collés par la couche Google
+# recollés ou décollés d'après les lectures Tesseract et le dictionnaire ; guillemets de continuation, signatures de
+# cahier, filigrane « Digitized by Google » et ornements ôtés ; notes du traducteur (vues 185, 266) reprises dans l'usage.
+# Contrôle de complétude : chaque ligne de la lecture Tesseract retrouvée dans le texte (coverT).
+# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30).
+# page ou fichier | forme lue | retenue | raison
+# t2-meditation-01.md (p. 1-10 (vues 12-21))
+p. 1 | II | IL | automatique
+t2-meditation-01.md | 'Ne considéréz ni' | 'Ne considérez ni' | image
+t2-meditation-01.md | 'où nul ne IL.\n\nconfessera' | 'où nul ne confessera' | image
+t2-meditation-01.md | 'une › sagesse' | 'une sagesse' | image
+t2-meditation-01.md | 'les chaînes de la et\n\nprévarication' | 'les chaînes de la prévarication' | image
+t2-meditation-01.md | 'delacécité' | 'de la cécité' | image
+t2-meditation-01.md | 'Sccourez les' | 'Secourez les' | image
+# t2-meditation-02.md (p. 10-23 (vues 21-34))
+t2-meditation-02.md | "puissance.\n\nQui, c'est votre" | "puissance.\n\nOui, c'est votre" | image
+t2-meditation-02.md | 'dépouilléè' | 'dépouillée' | image
+t2-meditation-02.md | 'son sáng' | 'son sang' | image
+t2-meditation-02.md | 'jesavoure' | 'je savoure' | image
+t2-meditation-02.md | 'en versantsur' | 'en versant sur' | image
+t2-meditation-02.md | 'écarté,, ô' | 'écarté, ô' | image
+t2-meditation-02.md | 'son amour de là paix' | 'son amour de la paix' | image
+# t2-meditation-03.md (p. 23-29 (vues 34-40))
+p. 25 | pré1 | pré-L | automatique
+t2-meditation-03.md | 'travaille à mè supplanter' | 'travaille à me supplanter' | image
+t2-meditation-03.md | 'dotée duprivilége' | 'dotée du privilége' | image
+t2-meditation-03.md | 'de leursefforts' | 'de leurs efforts' | image
+t2-meditation-03.md | 'celle-cirecourt àsa mère, et, docileà seshomicides' | 'celle-ci recourt à sa mère, et, docile à ses homicides' | image
+t2-meditation-03.md | "m'ontterrassé" | "m'ont terrassé" | image
+# t2-meditation-04.md (p. 29-34 (vues 40-45))
+t2-meditation-04.md | 'le bien ncréé' | 'le bien incréé' | image
+t2-meditation-04.md | 'accroître par. moi' | 'accroître par moi' | image
+# t2-meditation-05.md (p. 34-37 (vues 45-48))
+t2-meditation-05.md | 'Comment 36 mon cœur' | 'Comment mon cœur' | image
+t2-meditation-05.md | 'son pé lerinage' | 'son pélerinage' | image
+t2-meditation-05.md | 'wwwww A DIEU.\n\n' | '' | image
