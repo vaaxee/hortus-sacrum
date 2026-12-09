@@ -116,3 +116,38 @@ t2-meditation-23.md | "autant Cres ז י י ף qu'il" | "autant qu'il" | image
 p. 121 | II | IL | automatique
 t2-meditation-24.md | 'ont contractéesenvers moi' | 'ont contractées envers moi' | image
 t2-meditation-24.md | 'aux dispo+\n\nsitions' | 'aux dispositions' | image
+# t2-meditation-25.md (p. 123-130 (vues 134-141))
+t2-meditation-25.md | 'et je "\n\ntremble' | 'et je tremble' | image
+# t2-meditation-26.md (p. 130-137 (vues 141-148))
+t2-meditation-26.md | 'et régnantsur' | 'et régnant sur' | image
+# t2-meditation-27.md (p. 137-141 (vues 148-152))
+t2-meditation-27.md | 'de touteslessouillures dup éché' | 'de toutes les souillures du péché' | image
+t2-meditation-27.md | "qu'ilte sera" | "qu'il te sera" | image
+t2-meditation-27.md | 'ou dars des' | 'ou dans des' | image
+t2-meditation-27.md | 'qui ne. souille' | 'qui ne souille' | image
+# t2-meditation-28.md (p. 141-145 (vues 152-156))
+p. 145 | II | IL | automatique
+t2-meditation-28.md | "dévouementexcitel'admiration" | "dévouement excite l'admiration" | image
+t2-meditation-28.md | 'la félicité. éternelle' | 'la félicité éternelle' | image
+# t2-meditation-29.md (p. 145-153 (vues 156-164))
+t2-meditation-29.md | 'monde. " Quiconque' | 'monde. « Quiconque' | image
+t2-meditation-29.md | '149 - En effet' | 'En effet' | image
+t2-meditation-29.md | 'laver noș' | 'laver nos' | image
+t2-meditation-29.md | 'ineffablequi' | 'ineffable qui' | image
+t2-meditation-29.md | 'pauvres péchéurs' | 'pauvres pécheurs' | image
+t2-meditation-29.md | "d'une purèté" | "d'une pureté" | image
+t2-meditation-29.md | '» Ômon Sauveur' | '» ô mon Sauveur' | image
+# t2-meditation-30.md (p. 153-155 (vues 164-166))
+t2-meditation-30.md | "A JÉSUS-CHRIT DANS LE SACREMENT DE L'AUTEL. Le prêtre" | 'Le prêtre' | image
+t2-meditation-30.md | 'toute chair″\n\nde à son tribunal' | 'toute chair à son tribunal' | image
+t2-meditation-30.md | 'immolé, ↑ Dieu' | 'immolé, ô Dieu' | image
+# t2-meditation-31.md (p. 155-156 (vues 166-167))
+# t2-meditation-32.md (p. 156-157 (vues 167-168))
+t2-meditation-32.md | 'mais " + TI avec' | 'mais avec' | image
+# t2-meditation-33.md (p. 157-158 (vues 168-169))
+t2-meditation-33.md | 'conjure, omon Sauveur' | 'conjure, ô mon Sauveur' | image
+# t2-meditation-34.md (p. 158-160 (vues 169-171))
+t2-meditation-34.md | 'misé-A E ricordieusement' | 'miséricordieusement' | image
+t2-meditation-34.md | 'mon` chef' | 'mon chef' | image
+# t2-meditation-35.md (p. 160-161 (vues 171-172))
+t2-meditation-35.md | 'de mon d salut' | 'de mon salut' | image
