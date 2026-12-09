@@ -14,12 +14,14 @@
 # Tesseract, vérifiée sur l'image dans tous les cas regardés) ; numéros de section renumérotés dans l'ordre et
 # joints à leur sommaire (« ### I. — … ») ; titre de la page en casse ordinaire ; notes du traducteur reprises
 # dans l'usage de la pièce, non dans le texte. Coquilles gardées : « cmomis » (p. 328), « intellinence » (p. 329),
-# « cœu ! » (p. 295, r non imprimé), « innaccessible », « rélégués », « jeûn », « posséde ».
+# « innaccessible », « rélégués », « jeûn », « posséde ».
 # Notes de bas de page des Méditations XVI-XVIII (vues 282-306) : zone de chaque page repérée à l'interligne
 # (10,5 au lieu de 12,7) et ôtée du texte ; appels « (1) » ôtés ; restes de lignes de note corrigés à la main.
 # Guillemets de continuation : un « dans une citation ouverte est ôté s'il est suivi d'une minuscule ou s'il
 # ouvre une ligne de la lecture Tesseract ; sinon gardé (vrai guillemet ouvrant). « parceque » gardé (graphie
 # de l'édition). Coquilles gardées : « dédéchaînent » (p. 263, « dé- » répété), « éténdez », « entendez-déjà ».
+# Lettres non venues à l'impression rétablies : « cœu[r] » (p. 295), « Je [l]e demande », « dans [l]e royaume » (p. 183-184).
+# Restes du filigrane « Digitized by Google » lus par la couche texte en bas de page (« S 1077 100 pa sec me ») ôtés.
 # page ou fichier | forme lue | retenue | raison
 # meditation-08.md (p. 90-97 (vues 149-156))
 p. 96 | envoyez-inoi | envoyez-moi | automatique
@@ -84,6 +86,7 @@ meditation-21.md | 'vos lou anges' | 'vos louanges' | image
 meditation-21.md | 'plusdéplorable' | 'plus déplorable' | image
 meditation-21.md | 'facultésintellectuelles' | 'facultés intellectuelles' | image
 meditation-21.md | "s'élancerà" | "s'élancera" | image
+meditation-21.md | 'mon cœu ! Ma' | 'mon cœur ! Ma' | image
 # meditation-22.md (p. 307-319 (vues 366-378))
 p. 316 | suppɔsc | suppose | automatique
 p. 320 | éloiguée | éloignée | automatique
@@ -172,3 +175,58 @@ meditation-18.md | 'est aimė' | 'est aimé' | image
 meditation-18.md | 'le Seigneur !» > Aussi' | 'le Seigneur ! » Aussi' | image
 meditation-18.md | 'yeux à 25 droite' | 'yeux à droite' | image
 meditation-18.md | 'ne nous à rien' | 'ne nous a rien' | image
+# meditation-12.md (p. 164-179 (vues 223-238))
+meditation-12.md | 'la justice de\n\nI.\n\nDieu ne' | 'la justice de Dieu ne' | image
+meditation-12.md | "le Christ qui S 1077 100 pa sec me t'a" | "le Christ qui t'a" | image
+meditation-12.md | 'comme FOT TOT Co sex de qu les le éc b un fardeau' | 'comme un fardeau' | image
+meditation-12.md | 'la nature 0 humaine' | 'la nature humaine' | image
+meditation-12.md | 'ô ´mon libérateur' | 'ô mon libérateur' | image
+meditation-12.md | 'autres homme s, par' | 'autres hommes, par' | image
+meditation-12.md | "fortifiantdansl'amour" | "fortifiant dans l'amour" | image
+meditation-12.md | 'arraché parlàdu gouffre' | 'arraché par là du gouffre' | image
+meditation-12.md | 'ta foisera parfaite' | 'ta foi sera parfaite' | image
+meditation-12.md | 'Vous avezéloigné' | 'Vous avez éloigné' | image
+meditation-12.md | 'qui est libré,' | 'qui est libre,' | image
+meditation-12.md | 'seulement SO re tu de affranchi' | 'seulement affranchi' | image
+meditation-12.md | 'ce que je goûté par' | 'ce que je goûte par' | image
+meditation-12.md | "m'entrâînait" | "m'entraînait" | image
+meditation-12.md | 'visà-vis' | 'vis-à-vis' | image
+# meditation-13.md (p. 180-189 (vues 239-248))
+meditation-13.md | 'Je e demande' | 'Je le demande' | image
+meditation-13.md | 'dans e royaume "\n\noù règne' | 'dans le royaume où règne' | image
+meditation-13.md | 'nous mouronsavec lui' | 'nous mourons avec lui' | image
+meditation-13.md | 'nous a aimésle premier' | 'nous a aimés le premier' | image
+meditation-13.md | 'pureté quilavaen lui' | 'pureté qui lava en lui' | image
+meditation-13.md | 'apôtres, quipleura' | 'apôtres, qui pleura' | image
+meditation-13.md | 'en portala première' | 'en porta la première' | image
+meditation-13.md | "d'une D to le re fa S crèche" | "d'une crèche" | image
+meditation-13.md | 'bien davantage.. «' | 'bien davantage. «' | image
+meditation-13.md | 'vous a guidé.. O' | 'vous a guidé. O' | image
+meditation-13.md | 'terrestres abaissement s que' | 'terrestres abaissements que' | image
+meditation-13.md | 'que je vous désiré !' | 'que je vous désire !' | image
+# meditation-14.md (p. 190-205 (vues 249-264))
+meditation-14.md | 'Où habitez-vous, o aimable' | 'Où habitez-vous, ô aimable' | image
+meditation-14.md | "l'améthiste, lesaphir," | "l'améthiste, le saphir," | image
+meditation-14.md | 'abjecte etgrossière' | 'abjecte et grossière' | image
+meditation-14.md | 'jamais faitentendre' | 'jamais fait entendre' | image
+meditation-14.md | 'mots tornants' | 'mots tonnants' | image
+meditation-14.md | "s'inclinerent" | "s'inclinèrent" | image
+meditation-14.md | 'la récómpense' | 'la récompense' | image
+meditation-14.md | 'leur lânce' | 'leur lance' | image
+meditation-14.md | 'et főnt résonner' | 'et font résonner' | image
+meditation-14.md | "l'avare se 40.\n\nréjouit" | "l'avare se réjouit" | image
+meditation-14.md | 'Chantez donc, à mon' | 'Chantez donc, ô mon' | image
+meditation-14.md | 'utilement quelquesunes' | 'utilement quelques-unes' | image
+# meditation-15.md (p. 206-222 (vues 265-281))
+p. 214 | III | HL | automatique
+meditation-15.md | 'pour ennemi. (1)' | 'pour ennemi.' | image
+meditation-15.md | '\n\n(4) ent comment il peut se faire e e Ce 00 P\n\n' | '\n\n' | image
+meditation-15.md | '\n\nJoie indicible du Paradis.\n\n' | '\n\nVI.\n\nJoie indicible du Paradis.\n\n' | image
+meditation-15.md | 'vos chas-I. 10 tes voluptés' | 'vos chastes voluptés' | image
+meditation-15.md | 'connaîtjama is' | 'connaît jamais' | image
+meditation-15.md | 'je seraiheureux' | 'je serai heureux' | image
+meditation-15.md | "jusqu'à voùs" | "jusqu'à vous" | image
+meditation-15.md | 'sóuillures' | 'souillures' | image
+meditation-15.md | 'la jubi+ lation' | 'la jubilation' | image
+meditation-15.md | 'Dieu motre Seigneur' | 'Dieu notre Seigneur' | image
+meditation-15.md | 'indivisible. ·' | 'indivisible.' | image
