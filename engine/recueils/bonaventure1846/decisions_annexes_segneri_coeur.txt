@@ -1,0 +1,44 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Prières pour invoquer la sainte Vierge chaque jour de la semaine (P. Segneri) ; oraison au sacré Cœur de la Vierge
+# (vues 285-297 = p. 278-290)
+285 | Prières pour invoquer la Sainte Vierge chaque jour de la semaine. (1) LE DIMANCHE. -- INVOQUEZ-LA COMME MÈRE. | ## Prières pour invoquer la Sainte Vierge chaque jour de la semaine (1)\n\n*(1) Ces prières ont été traduites de l'italien du P. Ségnery.*\n\n#### Le dimanche. — Invoquez-la comme Mère. | image : titres ; note de bas de page placée sous le titre
+285 | vous re (1) Ces prières ont été traduites de l'italien du P. Ségnery. garder | vous regarder | image : note de bas de page mêlée au texte
+287 | Ainsi soit-il LE LUNDI. INVOQUEZ-LA COMME REINE. | Ainsi soit-il.\n\n#### Le lundi. — Invoquez-la comme Reine. | image
+288 | Lr MARDI. --- INVOQUEZ-LA COMME MAI-O Vierge des vierges ! & Maîtresse | #### Le mardi. — Invoquez-la comme Maîtresse.\n\nO Vierge des vierges ! ô Maîtresse | image
+288 | et ne aans pas rendre | et ne vous pas rendre | image (fin de page abîmée : « ne vous », puis « pas rendre »)
+289 | durant toute l'éternité.\n\nAinsi soit-il.\n\n<<<v 290>>>\n\nIl est donc vrai | durant toute l'éternité.\n\nAinsi soit-il.\n\n#### Le mercredi. — Comme avocate.\n\nIl est donc vrai | image : titre omis par la couche texte
+290 | auprès de luimême | auprès de lui-même | image (« lui-même » coupé)
+290 | Le JEUDI. - COMME BIENFAITRICE. | #### Le jeudi. — Comme bienfaitrice. | image
+291 | que vous m'obtenez mais malgré | que vous m'obtenez : mais malgré | image
+291 | j'y consens, puissante et | j'y consens, ô puissante et | image
+292 | Le VENDREDI. COMME LIBÉRATRICE. | #### Le vendredi. — Comme libératrice. | image
+293 | l'office de liberatrice. Après | l'office de libératrice. Après | image
+293 | conjurée de mê délivrer | conjurée de me délivrer | image
+293 | par Notre entremise | par votre entremise | image
+293 | Le SAMEDI. - COMME CONSOLATRICE. | #### Le samedi. — Comme consolatrice. | image
+294 | que Dieu seul Vous qui êtes | que Dieu seul, vous qui êtes | image
+295 | Oraison AU SACRÉ COEUR La dévotion | ## Oraison au sacré Cœur de la Sainte Vierge\n\nLa dévotion | image : titre
+296 | votre état glorieux lesouffre | votre état glorieux le souffre | image (mots serrés)
+296 | Pros terné devant vous | Prosterné devant vous | image (« Pros-terné »)
+297 | Marie ! qui étes le trône | Marie ! qui êtes le trône | image
+292 | la Mère de mon salut moins vous | la Mère de mon salut : moins vous | image
+296 | tout ce que nous lui devons que c'est | tout ce que nous lui devons : que c'est | image
