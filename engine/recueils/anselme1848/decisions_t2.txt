@@ -4,7 +4,7 @@
 # recollés ou décollés d'après les lectures Tesseract et le dictionnaire ; guillemets de continuation, signatures de
 # cahier, filigrane « Digitized by Google » et ornements ôtés ; notes du traducteur (vues 185, 266) reprises dans l'usage.
 # Contrôle de complétude : chaque ligne de la lecture Tesseract retrouvée dans le texte (coverT).
-# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30).
+# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30), « [v]ierge » (t. II, Méditation XLVI, p. 197).
 # page ou fichier | forme lue | retenue | raison
 # t2-meditation-01.md (p. 1-10 (vues 12-21))
 p. 1 | II | IL | automatique
@@ -151,7 +151,7 @@ t2-meditation-34.md | 'misé-A E ricordieusement' | 'miséricordieusement' | ima
 t2-meditation-34.md | 'mon` chef' | 'mon chef' | image
 # t2-meditation-35.md (p. 160-161 (vues 171-172))
 t2-meditation-35.md | 'de mon d salut' | 'de mon salut' | image
-# t2-meditation-36.md (p. 161-165 (vues 172-176))
+# t2-meditation-36.md (p. 161-164 (vues 172-175))
 t2-meditation-36.md | "protégez-moiàl'heure" | "protégez-moi à l'heure" | image
 t2-meditation-36.md | 'archangesde' | 'archanges de' | image
 t2-meditation-36.md | 'héri– tage' | 'héritage' | image
@@ -160,7 +160,7 @@ t2-meditation-37.md | 'enveloppezmon' | 'enveloppez mon' | image
 t2-meditation-37.md | 'abre ivé' | 'abreuvé' | image
 t2-meditation-37.md | 'Jésus- Christ' | 'Jésus-Christ' | image
 t2-meditation-37.md | 'avec eux réjouissez' | 'avec eux : réjouissez' | image
-# t2-meditation-38.md (p. 169-171 (vues 180-182))
+# t2-meditation-38.md (p. 169-170 (vues 180-181))
 t2-meditation-38.md | "L'àme" | "L'âme" | image
 t2-meditation-38.md | 'participionsà' | 'participions à' | image
 t2-meditation-38.md | 'résur-II.\n\nrection' | 'résurrection' | image
@@ -179,8 +179,45 @@ t2-meditation-40.md | 'quiprésides' | 'qui présides' | image
 t2-meditation-40.md | 'icibas' | 'ici-bas' | image
 t2-meditation-40.md | '* O Christ' | 'O Christ' | image
 t2-meditation-40.md | 'Ainsi soit-il. wwwwwww wwwwwwwwwwww MÉ' | 'Ainsi soit-il.' | image
-# t2-meditation-41.md (p. 181-185 (vues 192-196))
+# t2-meditation-41.md (p. 181-184 (vues 192-195))
 t2-meditation-41.md | 'terendregrâces' | 'te rendre grâces' | image
 t2-meditation-41.md | 'te convertir en t en gibet' | 'te convertirent en gibet' | image
 t2-meditation-41.md | 'la mort voilà' | 'la mort : voilà' | image
 # t2-meditation-42.md (p. 185-187 (vues 196-198))
+# t2-meditation-43.md (p. 187-194 (vues 198-205))
+p. 191 | laient | lient | automatique
+t2-meditation-43.md | 'mon 30 désir' | 'mon désir' | image
+t2-meditation-43.md | 'voilà\n\nKA\n\nvotre fils... Mère' | 'voilà votre fils. » Mère' | image
+t2-meditation-43.md | 'procla mant' | 'proclamant' | image
+t2-meditation-43.md | "avec larmes ❝ d'intercéder" | "avec larmes d'intercéder" | image
+t2-meditation-43.md | 'ômon' | 'ô mon' | image
+t2-meditation-43.md | 'abominable s' | 'abominables' | image
+t2-meditation-43.md | 'pardonnez leur' | 'pardonnez-leur' | image
+t2-meditation-43.md | 'vous immo\n\nlient' | 'vous immolaient' | image
+t2-meditation-43.md | 'adorent ?Après' | 'adorent ? Après' | image
+t2-meditation-43.md | 'votre › miséricorde' | 'votre miséricorde' | image
+t2-meditation-43.md | 'sincèrement attirez-moi' | 'sincèrement : attirez-moi' | image
+t2-meditation-43.md | 'paradis ; »\n\nII.\n\nafin' | 'paradis ; » afin' | image
+# t2-meditation-44.md (p. 194-195 (vues 205-206))
+t2-meditation-44.md | 'ôcroix' | 'ô croix' | image
+# t2-meditation-45.md (p. 195-196 (vues 206-207))
+# t2-meditation-46.md (p. 196-204 (vues 207-215))
+p. 197 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+p. 199 | demeuréz | demeures | automatique
+t2-meditation-46.md | 'plus de PEC re re Fa int S S le vigueur' | 'plus de vigueur' | image
+t2-meditation-46.md | '201 - En effet' | 'En effet' | image
+t2-meditation-46.md | 'demeurée ierge' | 'demeurée [v]ierge' | image
+t2-meditation-46.md | 'constanceinviolable' | 'constance inviolable' | image
+t2-meditation-46.md | 'qui aeu' | 'qui a eu' | image
+t2-meditation-46.md | 'renferiné' | 'renfermé' | image
+t2-meditation-46.md | 'éteindrecomplétement' | 'éteindre complétement' | image
+t2-meditation-46.md | 'parcequé' | 'parceque' | image
+t2-meditation-46.md | 'récueillez' | 'recueillez' | image
+t2-meditation-46.md | 'consolezun' | 'consolez un' | image
+t2-meditation-46.md | 'virginitė' | 'virginité' | image
+t2-meditation-46.md | 'Homme- Dieu' | 'Homme-Dieu' | image
+t2-meditation-46.md | "ni l'a qu il on, ni" | "ni l'aquilon, ni" | image
+# t2-meditation-47.md (p. 204-206 (vues 215-217))
+t2-meditation-47.md | 'Ainsi soit-il.\n\nTO' | 'Ainsi soit-il.' | image
+t2-meditation-47.md | 'je viens, parce même' | 'je viens, par ce même' | image
+# t2-meditation-48.md (p. 207-207 (vues 218-218))

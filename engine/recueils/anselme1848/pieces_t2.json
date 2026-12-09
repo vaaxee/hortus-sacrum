@@ -675,7 +675,7 @@
    "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
    "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
    "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
-   "page": "161-165 (vues 172-176)"
+   "page": "161-164 (vues 172-175)"
   },
   "latin": "",
   "fichiers": [
@@ -713,7 +713,7 @@
    "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
    "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
    "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
-   "page": "169-171 (vues 180-182)"
+   "page": "169-170 (vues 180-181)"
   },
   "latin": "",
   "fichiers": [
@@ -770,7 +770,7 @@
    "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
    "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
    "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
-   "page": "181-185 (vues 192-196)"
+   "page": "181-184 (vues 192-195)"
   },
   "latin": "",
   "fichiers": [
@@ -794,6 +794,120 @@
   "latin": "",
   "fichiers": [
    "t2-meditation-42.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:t2-meditation-43-croix-vierge-bon-larron",
+  "titre": "A la croix du Seigneur : la sainte Croix, la bienheureuse Vierge, le bon larron (saint Anselme, Méditations, livre II, XLIII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Le pécheur prosterné devant la croix médite les paroles du Christ en croix (« Femme, voilà votre fils », « Pardonnez-leur », la promesse au bon larron) et prie comme le larron : « Seigneur, souvenez-vous de moi ». Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "187-194 (vues 198-205)"
+  },
+  "latin": "",
+  "fichiers": [
+   "t2-meditation-43.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:t2-meditation-44-elevation-a-la-croix",
+  "titre": "A la croix du Seigneur : élévation à la sainte Croix (saint Anselme, Méditations, livre II, XLIV)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Courte suite de salutations à la Croix (« Salut, ô croix sainte… »). Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "194-195 (vues 205-206)"
+  },
+  "latin": "",
+  "fichiers": [
+   "t2-meditation-44.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:t2-meditation-45-invocation-a-la-croix",
+  "titre": "A la croix du Seigneur : invocation à la sainte Croix (saint Anselme, Méditations, livre II, XLV)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Courte invocation à la Croix pour obtenir le pardon des péchés. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "195-196 (vues 206-207)"
+  },
+  "latin": "",
+  "fichiers": [
+   "t2-meditation-45.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:t2-meditation-46-merites-de-la-vierge",
+  "titre": "A la sainte Vierge Marie : mérites de la sainte Vierge, grandeur de nos misères (saint Anselme, Méditations, livre II, XLVI)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Le pécheur en larmes devant la Vierge rappelle ses grandeurs et ses propres misères, et implore son secours jusqu'au jugement. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "196-204 (vues 207-215)"
+  },
+  "latin": "",
+  "fichiers": [
+   "t2-meditation-46.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:t2-meditation-47-pour-demander-son-intercession",
+  "titre": "A la sainte Vierge Marie, pour lui demander son intercession (saint Anselme, Méditations, livre II, XLVII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Prière confiante à la Mère de Dieu, mère des pécheurs, pour obtenir son intercession. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "204-206 (vues 215-217)"
+  },
+  "latin": "",
+  "fichiers": [
+   "t2-meditation-47.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:t2-meditation-48-pour-une-bonne-mort",
+  "titre": "A la sainte Vierge Marie, pour lui demander la grâce d'une bonne mort (saint Anselme, Méditations, livre II, XLVIII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Courte prière à la Vierge pour obtenir le pardon, la délivrance de l'enfer et une part de la béatitude éternelle. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. II",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 2 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "207-207 (vues 218-218)"
+  },
+  "latin": "",
+  "fichiers": [
+   "t2-meditation-48.md"
   ],
   "revision": 1
  }
