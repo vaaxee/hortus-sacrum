@@ -1,0 +1,41 @@
+# Psautier de la sainte Vierge (saint Bonaventure, trad. Gallifet), Paris, Lecoffre, 1846 (page = vue − 7).
+# Méthode (à partir du dimanche, Tierce) : brouillon tiré de la couche texte du PDF (outils/gl2md.py : titre courant
+# et signatures ôtés, titres, coupures recollées), comparé mot à mot ET signe à signe à trois lectures Tesseract de
+# l'image 300 dpi (fra psm 6 ; lat+fra psm 6 ; fra psm 4, qui retrouve les lignes pâles) par outils/verif2.py ;
+# chaque endroit où les deux premières lectures s'accordent contre le brouillon, chaque signe ! ? ; : vu par une seule
+# lecture, chaque groupe de mots vu par la lecture psm 4 seule, et chaque mot hors dictionnaire (outils/inconnus.py)
+# a été regardé sur l'image (outils/zc.py, outils/zw.py) ; les décisions ci-dessous sont rejouées par
+# outils/appliquer.py (décisions communes, puis celles du jour). Ce qui n'est pas listé est gardé tel qu'imprimé.
+# « ô » lu « à », « 6 » ou « d » par Tesseract : couche texte gardée (vérifié sur l'image à chaque cas regardé).
+# Petites capitales des initiales en minuscules ; titres des psaumes en italique ; orthographe de l'édition gardée.
+# vue | brouillon | retenu | raison
+# Décisions communes à tous les jours (lu sur l'image à chaque occurrence contrôlée ; voir les fichiers par jour)
+* | Princesse hâtez-vous | Princesse ! hâtez-vous | image : point d'exclamation omis par la couche texte (vu à chaque heure contrôlée) | **
+* | , Ô  | , ô  | image : « ô » minuscule après la virgule (vu à chaque cas contrôlé) | **
+* | comme au commen cement | comme au commencement | image : « commen-cement » | **
+* | O MARIE ! | O Marie ! | petites capitales de l'initiale | **
+* | etc. Voyez page 39. | etc. *Voyez page 39.* | renvoi imprimé en italique | **
+* | etc. Voy. p. 39. | etc. *Voy. p. 39.* | renvoi imprimé en italique | **
+* | etc. voy. p. 39. | etc. *voy. p. 39.* | renvoi imprimé en italique | **
+* | comme au commen-cement | comme au commencement | image : « commen-cement » | **
+# Dimanche, Tierce à Complies (vues 63-84 = p. 56-77)
+64 | Gráces qu'on | Grâces qu'on | image agrandie : circonflexe abîmé
+64 | du pardon guérissez | du pardon : guérissez | image
+65 | Marie 9 ma | Marie, ma | image
+65 | votre bras, Vierge sainte | votre bras, ô Vierge sainte | image
+68 | m'oublierez-vous ma bonne | m'oublierez-vous, ma bonne | image
+68 | que monennemi | que mon ennemi | image (mots serrés)
+69 | dans son cœur Je poursuivrai | dans son cœur : Je poursuivrai | image
+70 | Se tenirfortement | Se tenir fortement | image (mots serrés)
+71 | embrassons sesgenoux | embrassons ses genoux | image (mots serrés)
+71 | fortement embrassés et ne | fortement embrassés, et ne | image
+76 | mon secours ô grande Reine ! hâtez | mon secours, ô grande Reine ! hâtez | image
+79 | O glorieuseReine | O glorieuse Reine | image (mots serrés)
+81 | à votre majesté et que | à votre majesté : et que | image
+82 | miséricordieusement sur sur les les pécheurs | miséricordieusement sur les pécheurs | image (couche texte doublée)
+83 | les rayons du soleil la beauté | les rayons du soleil : la beauté | image
+83 | sortes deperfections | sortes de perfections | image (mots serrés)
+83 | sacrée estplus brillante | sacrée est plus brillante | image (mots serrés)
+# Gardés tels qu'imprimés : « Jusqu'a » (petites capitales sans accent), « Pere » (p. 59, sans accent), « Eclat »,
+# « Elevée » (capitales sans accent), « avec respect, » en fin de verset (p. 62).
+76 | répandue parmi toutes Poussez vos soupirs | répandue parmi toutes les nations.\n\nPoussez vos soupirs | image : ligne « les nations. » absente de la couche texte et de la lecture Tesseract psm 6, lue sur l'image (et par Tesseract psm 4)

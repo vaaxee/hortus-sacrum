@@ -49,7 +49,7 @@ low = lambda z: z.lower()
 M = [low(w) for w, _ in md]
 lu = {}
 ins = {}
-for n, ext in (('T', 't.txt'), ('L', 'l.txt')):
+for n, ext in (('T', 't.txt'), ('L', 'l.txt'), ('P', 'p4.txt')):
     ws = lecture(ext)
     W = [low(w) for w in ws]
     for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, M, W, autojunk=False).get_opcodes():
@@ -70,9 +70,9 @@ for n, ext in (('T', 't.txt'), ('L', 'l.txt')):
 items = []
 for i in range(len(md)):
     d = lu.get(i, {})
-    if len(d) == 2 and d['T'] == d['L'] and d['T'] != M[i] and not d['T'].startswith('?'):
+    if len(d) >= 2 and 'T' in d and 'L' in d and d['T'] == d['L'] and d['T'] != M[i] and not d['T'].startswith('?'):
         items.append((i, md[i][0], d['T']))
-    elif len(d) == 2 and d['T'] == d['L'] and d['T'].startswith('?') and lu.get(i - 1, {}).get('T') != d['T']:
+    elif len(d) >= 2 and 'T' in d and 'L' in d and d['T'] == d['L'] and d['T'].startswith('?') and lu.get(i - 1, {}).get('T') != d['T']:
         j = i
         while lu.get(j + 1, {}).get('T') == d['T']:
             j += 1
@@ -80,6 +80,9 @@ for i in range(len(md)):
         if a1 != b1:
             items.append((i, ' '.join(x for x, _ in md[i:j + 1]), d['T'][1:]))
     g = ins.get(i, {})
+    if len(re.findall(r'\w+', g.get('P', ''))) >= 2 and not (g.get('T') == g.get('L') == g.get('P')):
+        items.append((i, '∅', '+' + g['P'] + ' (p4)'))
+    g = {kk: vv for kk, vv in g.items() if kk != 'P'}
     voisin = lambda k: 0 <= k < len(M) and not re.match(r'\w', M[k])
     if len(g) == 2 and g['T'] == g['L']:
         if g['T'] in ('.', ':', ',', ';') and (voisin(i - 1) or voisin(i)):
@@ -125,11 +128,13 @@ def locate(i, insertion):
     return best
 
 
+SKIP = {('ô', x) for x in ('à', '6', 'd', '∅', 'o', 'ò', 'a', 'é')} | {('?', '')}
+items = [x for x in items if (x[1], x[2]) not in SKIP and x[2] not in ('+.', '+. .', '+_', '+. . .')]
 bands = []
 for n, (i, w, o) in enumerate(items):
     ctx = ' '.join(x for x, _ in md[max(0, i - 6):i + 4])
     print(f'{n} | v{md[i][1]} | {w} | {o} | {ctx}')
-    if PRE:
+    if PRE and (not __import__('os').environ.get('SEL') or str(n) in __import__('os').environ['SEL'].split(',')):
         sc, vv, (x0, y0, x1, y1, t) = locate(i, w == '∅')
         im = Image.open(f'{IMG}/p-{vv:03d}.png')
         k = im.width / float(re.search(r"page width=\"([\d.]+)", subprocess.run(["pdftotext", "-f", str(vv), "-l", str(vv), "-bbox", PDF, "-"], capture_output=True, text=True).stdout).group(1))

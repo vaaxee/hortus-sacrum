@@ -12,12 +12,15 @@ for r in sys.argv[2:]:
     v, w = int(p[0]), p[1]
     n = int(p[2]) if len(p) > 2 else 1
     nl = float(p[3]) if len(p) > 3 else 1.5
-    x = subprocess.run(['pdftotext', '-f', str(v), '-l', str(v), '-bbox', PDF, '-'], capture_output=True, text=True).stdout
-    pw = float(re.search(r'page width="([\d.]+)', x).group(1))
-    ws = [(float(a), float(b), float(c), float(d), html.unescape(t)) for a, b, c, d, t in
-          re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)</word>', x)]
-    hits = [q for q in ws if w in q[4]]
-    if len(hits) < n:
+    for v in (v, v - 1, v + 1):
+        x = subprocess.run(['pdftotext', '-f', str(v), '-l', str(v), '-bbox', PDF, '-'], capture_output=True, text=True).stdout
+        pw = float(re.search(r'page width="([\d.]+)', x).group(1))
+        ws = [(float(a), float(b), float(c), float(d), html.unescape(t)) for a, b, c, d, t in
+              re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)</word>', x)]
+        hits = [q for q in ws if w in q[4]]
+        if len(hits) >= n:
+            break
+    else:
         print('absent', r); continue
     x0, y0, x1, y1, t = hits[n - 1]
     im = Image.open(f'{IMG}/p-{v:03d}.png')

@@ -38,7 +38,7 @@ Maintenant, comme au commencement, et toujours, et dans tous les siècles des si
 
 #### Psaume 11. *Eclat et bonté de la Sainte Vierge.*
 
-SAUVEZ-MOI, Ô Mère du bel amour ! source inépuisable de douceur et de miséricorde.
+Sauvez-moi, ô Mère du bel amour ! source inépuisable de douceur et de miséricorde.
 
 Votre bonté s'étend à toute la terre ; tous ceux qui vous invoquent ressentent votre secours.
 
@@ -120,13 +120,13 @@ Ainsi soit-il.
 
 Venez à mon secours, ô grande Princesse ! hâtez-vous de me secourir.
 
-Gloire vous soit rendue, Mère des orphelins : obtenez-nous par vos prières, les grâces du Père tout- puissant.
+Gloire vous soit rendue, Mère des orphelins : obtenez-nous par vos prières, les grâces du Père tout-puissant.
 
 Ainsi soit-il.
 
 #### Psaume 15. *Pour louer la Sainte Vierge.*
 
-SAUVEZ-MOI, mon auguste Reine ; j'ai mis mon espérance en vous : faites découler sur moi les eaux de la grâce.
+Sauvez-moi, mon auguste Reine ; j'ai mis mon espérance en vous : faites découler sur moi les eaux de la grâce.
 
 C'est de vos chastes entrailles qu'est né le Fils du Très-Haut.
 
@@ -136,7 +136,7 @@ Vous tous qui avez trouvé grâce et miséricorde auprès de Marie, annoncez les
 
 Rendez gloire à son nom, et louez dans la suite des siècles le fruit qu'elle a conçu, et son enfantement virginal.
 
-Gloire soit au Père, et au Fils, et au Saint- Esprit,
+Gloire soit au Père, et au Fils, et au Saint-Esprit,
 
 Maintenant, comme au commencement, et toujours, et dans tous les siècles des siècles. Ainsi soit-il.
 
@@ -182,13 +182,13 @@ Ainsi soit-il.
 
 Venez à mon secours, ô grande Reine ! hâtez-vous de me secourir.
 
-Gloire vous soit rendue, Mère des orphelins, obtenez-nous par vos prières les grâces du Père tout- puissant.
+Gloire vous soit rendue, Mère des orphelins, obtenez-nous par vos prières les grâces du Père tout-puissant.
 
 Ainsi soit-il.
 
 #### Psaume 18. *Les Justes et les Pécheurs doivent louer la Sainte Vierge.*
 
-Les Cieux annoncent votre gloire, ô Vierge Marie ! et l'odeur de vos parfums est répandue parmi toutes
+Les Cieux annoncent votre gloire, ô Vierge Marie ! et l'odeur de vos parfums est répandue parmi toutes les nations.
 
 Poussez vos soupirs vers elle, pécheurs qui êtes sur le bord du précipice : elle obtiendra le pardon de vos crimes, et vous conduira au port du salut.
 
