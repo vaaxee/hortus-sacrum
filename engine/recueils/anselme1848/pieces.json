@@ -73,7 +73,7 @@
   "fichiers": [
    "meditation-20.md"
   ],
-  "revision": 1
+  "revision": 2
  },
  {
   "id": "anselme1848:meditation-21-gemissements-absence-de-dieu",
@@ -92,7 +92,7 @@
   "fichiers": [
    "meditation-21.md"
   ],
-  "revision": 1
+  "revision": 2
  },
  {
   "id": "anselme1848:meditation-22-chercher-et-trouver-dieu",
@@ -111,7 +111,7 @@
   "fichiers": [
    "meditation-22.md"
   ],
-  "revision": 1
+  "revision": 2
  },
  {
   "id": "anselme1848:meditation-23-ame-miroir-de-la-divinite",
@@ -130,7 +130,7 @@
   "fichiers": [
    "meditation-23.md"
   ],
-  "revision": 1
+  "revision": 2
  },
  {
   "id": "anselme1848:meditation-16-bienfaits-passes",
@@ -186,6 +186,82 @@
   "latin": "",
   "fichiers": [
    "meditation-18.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-12-mystere-de-la-redemption",
+  "titre": "Merveilles et profondeur du mystère de la Rédemption (saint Anselme, Méditation XII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "L'âme rachetée considère pourquoi et comment le Christ l'a délivrée, puis rend grâces à son libérateur. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "164-179 (vues 223-238)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-12.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-13-jesus-christ-dans-son-humanite",
+  "titre": "Jésus-Christ considéré dans son humanité (saint Anselme, Méditation XIII)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Méditation affective sur la nativité, l'enfance, la passion et la résurrection du Christ, et sur l'amour qu'il demande en retour. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "180-189 (vues 239-248)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-13.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-14-triomphe-de-jesus-christ",
+  "titre": "Triomphe de Jésus-Christ (saint Anselme, Méditation XIV)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Louange du Christ régnant dans la gloire, au milieu des chœurs des anges et des saints, et désir de l'âme de l'y rejoindre. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "190-205 (vues 249-264)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-14.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "anselme1848:meditation-15-manuel-amour-de-dieu",
+  "titre": "Manuel pour s'exciter à l'amour de Dieu (saint Anselme, Méditation XV)",
+  "partie": "Méditations de saint Anselme",
+  "categorie": "",
+  "usage": "Préface et huit chapitres : l'essence de Dieu, les désirs de l'âme qui le cherche, la joie du Paradis et la consolation de l'âme affligée. Les notes du traducteur (p. 210-212) ne sont pas reprises dans le texte. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Méditations de S. Anselme, traduites intégralement pour la première fois par H. Denain, t. I",
+   "edition": "Paris, Poussielgue-Rusand, 1848 ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (« Méditations de Saint Anselme, archevêque de Cantorbéry et docteur de l'église - Tome 1 », rubrique Docteurs de l'église)",
+   "url": "https://www.bibliotheque-catholique.com/docteurs-de-l-eglise",
+   "page": "206-222 (vues 265-281)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-15.md"
   ],
   "revision": 1
  }
