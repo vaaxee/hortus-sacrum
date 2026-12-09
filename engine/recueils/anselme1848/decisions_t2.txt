@@ -4,7 +4,7 @@
 # recollés ou décollés d'après les lectures Tesseract et le dictionnaire ; guillemets de continuation, signatures de
 # cahier, filigrane « Digitized by Google » et ornements ôtés ; notes du traducteur (vues 185, 266) reprises dans l'usage.
 # Contrôle de complétude : chaque ligne de la lecture Tesseract retrouvée dans le texte (coverT).
-# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30), « [v]ierge » (t. II, Méditation XLVI, p. 197), « embra[s]ez » (t. II, Méditation LIV, p. 240 ; imprimé « embra-ezla »), « je [t]'ai montrées » (t. II, Méditation LXIV, p. 274).
+# Lettre non venue à l'impression rétablie : « [i]ncréé » (Méditation IV, p. 30), « [v]ierge » (t. II, Méditation XLVI, p. 197), « embra[s]ez » (t. II, Méditation LIV, p. 240 ; imprimé « embra-ezla »), « je [t]'ai montrées » (t. II, Méditation LXIV, p. 274), « S. Ben[oît] ! » (t. II, Méditation LXXII, p. 345 ; imprimé « Be- n ! »).
 # page ou fichier | forme lue | retenue | raison
 # t2-meditation-01.md (p. 1-10 (vues 12-21))
 p. 1 | II | IL | automatique
@@ -316,3 +316,51 @@ t2-meditation-68.md | 'seigneur, 11. 14 :\n\nest plus' | 'seigneur, est plus' | 
 t2-meditation-68.md | 'débiteurs pour "\n\nun si grand' | 'débiteurs pour un si grand' | image
 t2-meditation-68.md | 'et rois-noi.' | 'et vois-moi.' | image
 t2-meditation-68.md | "amour de D'eu." | 'amour de Dieu.' | image
+# t2-meditation-69.md (p. 316-325 (vues 327-336))
+t2-meditation-69.md | 'soít arrosée' | 'soit arrosée' | image
+t2-meditation-69.md | 'arrachèrentsous' | 'arrachèrent sous' | image
+t2-meditation-69.md | 'priaisà' | 'priais à' | image
+t2-meditation-69.md | 'Ta jcie' | 'Ta joie' | image
+t2-meditation-69.md | 'ta délec table' | 'ta délectable' | image
+t2-meditation-69.md | 'maux lamertables' | 'maux lamentables' | image
+# t2-meditation-70.md (p. 326-330 (vues 337-341))
+t2-meditation-70.md | 'déploieenversmoita' | 'déploie envers moi ta' | image
+t2-meditation-70.md | ': " Viens' | ': « Viens' | image
+t2-meditation-70.md | 'céleste dou. ceur' | 'céleste douceur' | image
+t2-meditation-70.md | 'renié au ་་' | 'renié au' | image
+# t2-meditation-71.md (p. 330-343 (vues 341-354))
+t2-meditation-71.md | 'vers son sajnt patron' | 'vers son saint patron' | image
+t2-meditation-71.md | 'extrêm e' | 'extrême' | image
+t2-meditation-71.md | 'gémisseme ns' | 'gémissements' | image
+t2-meditation-71.md | 'préci– pite' | 'précipite' | image
+t2-meditation-71.md | 'excitemon' | 'excite mon' | image
+t2-meditation-71.md | 'implorè-je' | 'implore-je' | image
+t2-meditation-71.md | 'de la p terre' | 'de la terre' | image
+t2-meditation-71.md | "jusqu'à lui ? Eh bien ! j'élever ai" | "jusqu'à lui ? — Eh bien ! j'éleverai" | image
+t2-meditation-71.md | 'gémissements ? - Eh bien' | 'gémissements ? — Eh bien' | image
+t2-meditation-71.md | 'rap. peler' | 'rappeler' | image
+t2-meditation-71.md | 'lui, porte 15 avec' | 'lui, porte avec' | image
+t2-meditation-71.md | 'si haut Distribue' | 'si haut ! Distribue' | image
+# t2-meditation-72.md (p. 343-347 (vues 354-358))
+t2-meditation-72.md | "L'ame dans la confusion" | "L'âme dans la confusion" | image
+t2-meditation-72.md | 'doctrinę' | 'doctrine' | image
+t2-meditation-72.md | 'tropintolérables' | 'trop intolérables' | image
+t2-meditation-72.md | 'O infamie !\n\nn Moine' | 'O infamie !\n\nMoine' | image
+t2-meditation-72.md | 'de S. Be↑ Professeur' | 'de S. Ben[oît] ! Professeur' | image
+# t2-meditation-73.md (p. 347-353 (vues 358-364))
+p. 351 | II | Il | automatique
+p. 352 | l'A1 | l'A- | automatique
+t2-meditation-73.md | 'condam:\n\nnable' | 'condamnable' | image
+t2-meditation-73.md | 'quellejubilation' | 'quelle jubilation' | image
+t2-meditation-73.md | 'ses crimes elle ne' | 'ses crimes : elle ne' | image
+t2-meditation-73.md | "mon angoisse il s'agit" | "mon angoisse : il s'agit" | image
+# t2-meditation-74.md (p. 353-359 (vues 364-370))
+p. 354 | ∅ | O (initiale O absente de la couche Google, lue par Tesseract) | automatique
+t2-meditation-74.md | "l'approuvieztoutàla fois" | "l'approuviez tout à la fois" | image
+t2-meditation-74.md | 'sur-lechamp' | 'sur-le-champ' | image
+t2-meditation-74.md | 'Seigneur et ami..' | 'Seigneur et ami.' | image
+t2-meditation-74.md | 'celle-ci : · « Si' | 'celle-ci : « Si' | image
+t2-meditation-74.md | "l'affligée ; ◊ O dame" | "l'affligée ; ô dame" | image
+# t2-meditation-75.md (p. 360-365 (vues 371-376))
+p. 361 | con-II | con-IL | automatique
+t2-meditation-75.md | 'con-IL. 16 duire' | 'conduire' | image
