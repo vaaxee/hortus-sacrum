@@ -256,3 +256,55 @@ meditation-09.md | 'du Très- Haut' | 'du Très-Haut' | image
 meditation-09.md | 'des mains déicices' | 'des mains déicides' | image
 meditation-09.md | 'qui mange ai les' | 'qui mangeai les' | image
 meditation-09.md | 'Il était envi\n\n« ron la sixième' | 'Il était environ la sixième' | image
+# meditation-02.md (p. 36-43 (vues 95-102))
+p. 38 | tese | tes (T = TL) | deux lectures Tesseract contre la couche Google
+meditation-02.md | 'Le péché tes mble' | 'Le péché te semble' | image
+meditation-02.md | 'ne te semble nt pas' | 'ne te semblent pas' | image
+meditation-02.md | "t'appa raîtro nt tout" | "t'apparaîtront tout" | image
+meditation-02.md | 'se dérobentà tes' | 'se dérobent à tes' | image
+meditation-02.md | 'de celugubre tableau ?Est-ce' | 'de ce lugubre tableau ? Est-ce' | image
+meditation-02.md | 'me cacher. et insupportable' | 'me cacher et insupportable' | image
+meditation-02.md | 'le clairón funèbre' | 'le clairon funèbre' | image
+meditation-02.md | 'me sáuver' | 'me sauver' | image
+meditation-02.md | 'selon tes œuvrés' | 'selon tes œuvres' | image
+meditation-02.md | 'deviendraî-je' | 'deviendrai-je' | image
+# meditation-03.md (p. 44-51 (vues 103-110))
+meditation-03.md | 'qui viol as lesserments' | 'qui violas les serments' | image
+meditation-03.md | "d'avoirrépudiéle Seigneur" | "d'avoir répudié le Seigneur" | image
+meditation-03.md | 'quel trônesublime' | 'quel trône sublime' | image
+meditation-03.md | 'immolé machasteté' | 'immolé ma chasteté' | image
+meditation-03.md | "l'angoisse | de" | "l'angoisse de" | image
+meditation-03.md | 'ô frêle i }\n\nDia 1-2 et misérable' | 'ô frêle et misérable' | image
+# meditation-04.md (p. 52-59 (vues 111-118))
+p. 60 | consד | cons (T = TL) | deux lectures Tesseract contre la couche Google
+meditation-04.md | 'avec patiencé que' | 'avec patience que' | image
+meditation-04.md | 'tu avaisirrités' | 'tu avais irrités' | image
+meditation-04.md | 'lui, etdeconsidérer' | 'lui, et de considérer' | image
+meditation-04.md | 'souvenirs deviennententretes mains' | 'souvenirs deviennent entre tes mains' | image
+meditation-04.md | 'te le répétér' | 'te le répéter' | image
+meditation-04.md | "Son amournes'arrêta" | "Son amour ne s'arrêta" | image
+meditation-04.md | "compassion pournousqu'un" | "compassion pour nous qu'un" | image
+meditation-04.md | 'quand, nousapercevantque' | 'quand, nous apercevant que' | image
+meditation-04.md | 'oublie entière3*\n\nment' | 'oublie entièrement' | image
+meditation-04.md | 'te corriges. Qui, ton' | 'te corriges. Oui, ton' | image
+meditation-04.md | 'à la douleur où à quelque' | 'à la douleur ou à quelque' | image
+# meditation-05.md (p. 60-66 (vues 119-125))
+p. 61 | cuvres | œuvres (T = TL) | deux lectures Tesseract contre la couche Google
+meditation-05.md | 'sa grâcé,' | 'sa grâce,' | image
+meditation-05.md | 'abstenez-vous. désormais' | 'abstenez-vous désormais' | image
+meditation-05.md | 'vous cons tamment' | 'vous constamment' | image
+meditation-05.md | 'mûrem ent' | 'mûrement' | image
+# meditation-06.md (p. 67-77 (vues 126-136))
+p. 74 | oscrais-je | oserais-je | automatique
+meditation-06.md | 'ils. ont fini' | 'ils ont fini' | image
+meditation-06.md | 'ne pouvaientrecouvrer' | 'ne pouvaient recouvrer' | image
+meditation-06.md | "le sarg qu'il" | "le sang qu'il" | image
+meditation-06.md | 'ainsi enve68 •\n\nloppé' | 'ainsi enveloppé' | image
+meditation-06.md | 'tant " P P d\'hommes' | "tant d'hommes" | image
+meditation-06.md | 'susse et com.\n\npris se parfaitement' | 'susse et comprisse parfaitement' | image
+# meditation-07.md (p. 78-89 (vues 137-148))
+p. 84 | yous | vous (T = TL) | deux lectures Tesseract contre la couche Google
+meditation-07.md | 'autres. Ilmesera' | 'autres. Il me sera' | image
+meditation-07.md | 'que jerapportasse' | 'que je rapportasse' | image
+meditation-07.md | 'et 88de mes' | 'et de mes' | image
+meditation-07.md | 'Dé-, truisez' | 'Détruisez' | image
