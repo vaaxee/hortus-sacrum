@@ -25,14 +25,16 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:augustin` | IIe partie, *Orationes sancti Augustini* (8 prières) | t. I, 118-132 (126-140) | « parum » de l'édition traduit « pur » ; « potentatuum rapinam », « les rapines des puissants » (sens incertain) |
 | `liberprecum1857:libellus-precum` | IIe partie, *Orationes variae ex libro… Libellus precum* (17 prières) | t. I, 132-147 (140-155) | prière d'Eugène en vers latins, traduite vers pour vers sans rime ; « aerum commoditatem », « la bonne disposition de l'air » ; « sanctæ sapientes », « saintes femmes sages » ; « in moratione atque delectatione », rendu par « l'arrêt et la complaisance aux mauvaises pensées » (interprétation) |
 | `liberprecum1857:usu-psalmorum` | IIe partie, *Orationes ex libro… de usu psalmorum* (13 offices) | t. I, 150-179 (158-187) | versets des psaumes traduits sur le latin de l'édition, non sur Crampon ; « processum do tibi » rendu « je remets ma cause entre vos mains » ; « Tu anima mea catholica », littéral ; « protoplasto Satana », « Satan, le premier formé » (sens incertain) |
+| `liberprecum1857:gualbert` | IIe partie, *Orationes sancti Joannis Gualberti* (2 prières sur 6) | t. I, 180-181 (188-189) | « gradibus », « ordres » (de l'Église) ; « levigamentum pœnarum », « l'allégement de leurs peines » |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
 | Section | Pages | Raison |
 |---|---|---|
 | IIe partie, *Prævia monitio de usu psalmorum* | t. I, 147-149 | instruction sur les neuf usages des psaumes, non une prière |
+| IIe partie, *Orationes sancti Joannis Gualberti*, 4 premières prières | t. I, 179-180 | reprennent des prières déjà versées (De usu psalmorum I, II, X ; saint Jérôme, forme abrégée) |
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir de saint Jean Gualbert,
-p. 179-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir de la 2e partie du *De usu psalmorum*,
+p. 181-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).
