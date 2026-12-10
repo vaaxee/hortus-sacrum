@@ -43,11 +43,11 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   Sampson Low, 1872, `precesveterumsiv00unse`) : le titre complet porte « in usum hodiernorum Ecclesiae Anglicanae
   filiorum accommodatae » ; recueil anglican, textes adaptés : **non retenu** comme source. *Liber precum… ex operibus
   SS. Patrum desumptae* (Paris, Vivès, 1857, 2 vol., `liberprecuminquo01unse` et `…02unse`) : approbation de Pierre,
-  évêque de Saint-Claude, lue au début du t. I (texte d'archive.org, à revoir sur l'image avant usage) ; latin seul.
-  Cherché une traduction française ancienne (recherche web, archive.org) : aucune trouvée. Rien de transcrit :
-  **à décider** (traduction de travail pièce par pièce, marquée comme telle, latin gardé, aucune indulgence ; ou
-  attendre une traduction approuvée ; les prières de saint Anselme et de saint Bernard ont déjà des traductions
-  anciennes dans l'app : Denain, Gautier).
+  évêque de Saint-Claude, **vue sur l'image** (t. I, vue 11) ; latin seul. Cherché une traduction française ancienne
+  (recherche web, archive.org) : aucune trouvée. **Décision du 10 déc.** : traductions de travail (non approuvées, à
+  relire), latin recopié sur l'image, aucune indulgence, une unité par section ; en cours, liste à relire dans
+  `docs/audits/LIBER_PRECUM_TRADUCTIONS_2026-12-10.md`. Une traduction ancienne approuvée, si elle est fournie,
+  remplacera ces traductions de travail.
 - **Gertrude et Mechtilde, *Les Prières*, trad. d'Alcantara (Paris, Lethielleux, 1867) (10 déc.)** — deux défauts de
   l'impression, vus sur l'image du PDF de bibliotheque-catholique.com : (1) p. 105 (vue 117), le 3e alinéa des « Désirs
   d'une âme aimante » (« O Dieu infiniment aimable, je n'ai rien à vous offrir… ») s'arrête sur « bon plaisir, » au bas

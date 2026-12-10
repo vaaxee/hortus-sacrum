@@ -1,0 +1,34 @@
+# Liber precum (Paris, Vivès, 1857) : traductions de travail à relire
+
+Décision de l'utilisateur du 10 déc. 2026 (n° 7 de `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md`) : le *Liber
+precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur* (2 vol., latin seul ;
+approbation de Pierre, évêque de Saint-Claude, **vue sur l'image**, t. I, vue 11) est versé dans la bibliothèque en
+**traductions de travail** françaises.
+
+Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
+
+- le latin est recopié sur l'image de l'édition (champ `latin`) ; méthode et décisions de lecture :
+  `engine/recueils/liberprecum1857/decisions.txt` ;
+- le français (champ `corps`) est une traduction de travail d'Hortus Sacrum, **non approuvée** : mention « traduction
+  de travail, non approuvée, à relire » dans le titre, dans `source.edition`, dans l'usage et dans le champ
+  `traduction` ;
+- Dieu et les saints sont vouvoyés, comme dans les éditions françaises anciennes du corpus (voix du projet) ;
+- aucune indulgence comptée ; bibliothèque seulement (aucune ligne dans `programme.json`, classement deviné) ;
+- ce qui existe déjà dans l'app, même dans une autre traduction, est écarté (comparaison par le sens) ;
+- une unité de travail (commit) par section du livre.
+
+## À relire par l'utilisateur
+
+| Pièce | Section du livre | Pages (vues) | Remarques pour la relecture |
+|---|---|---|---|
+| `liberprecum1857:chrysostome` | IIe partie, *Oratio sancti Joannis Chrysostomi* | t. I, 111-118 (119-126) | « tempus putationis » rendu par « le temps de la taille » (image de la vigne) ; « vibicum stigmata », « les marques des fouets » ; « coryphæi apostolorum », « le chef des apôtres » |
+
+## Écarté (déjà dans l'app ou hors genre)
+
+| Section | Pages | Raison |
+|---|---|---|
+
+## Reste
+
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir de saint Augustin,
+p. 118-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).

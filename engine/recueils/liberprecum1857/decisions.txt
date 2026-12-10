@@ -1,0 +1,26 @@
+# Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri
+# tum regularis tum secularis, Paris, L. Vivès, 1857, 2 vol. ; Besançon, impr. veuve Ch. Deis.
+# Approbation vue sur l'image (t. I, vue 11) : « Les prières des Saints Pères se recommandant assez d'elles-mêmes, nous
+# autorisons la publication de l'ouvrage intitulé : Liber precum, etc. † PIERRE, évêque de Saint-Claude. »
+# Archive.org `liberprecuminquo01unse` (t. I, 534 vues, exemplaire du Boston College) : vue = page imprimée + 8 pour
+# le corps du volume (vérifié sur l'image, p. 111-118 = vues 119-126).
+#
+# Décision de l'utilisateur du 10 déc. 2026 : traductions de travail françaises, non approuvées, à relire ; latin
+# recopié sur l'image (champ `latin`) ; aucune indulgence comptée ; écarter ce qui existe déjà dans l'app, même dans
+# une autre traduction (comparaison par le sens) ; une unité de travail par section du livre.
+#
+# Méthode : chaque page rendue à 200 dpi (PDF d'archive.org) et lue sur l'image ; le latin est recopié à la main ;
+# contrôle mot à mot contre deux lectures OCR (texte ABBYY du djvu.xml d'archive.org et Tesseract lat à 300 dpi) :
+# tout passage où la transcription diffère des deux lectures a été revu sur l'image (écarts restants : coupures de
+# page, ligatures æ/œ mal lues par les deux OCR, lettres abîmées).
+# Mise en forme : ligatures æ et œ gardées comme dans l'édition ; espace avant ; : ! ? selon l'usage de l'app,
+# espaces typographiques avant la virgule supprimées ; citations en italique de l'édition gardées en *italique*.
+# Traduction : Dieu et les saints vouvoyés (voix du projet, comme les éditions françaises anciennes du corpus).
+#
+# Section par section (t. I) :
+#
+# II. Orationes praeclarae sanctorum. 1. Oratio sancti Joannis Chrysostomi, p. 111-118 (vues 119-126) : retenue
+#   (`liberprecum1857:chrysostome`). Rien d'équivalent dans l'app (recherche par le sens : action de grâces depuis le
+#   sein maternel, « gouttes de la pluie », intercession de la Mère de Dieu). Note de l'édition en tête de la IIe partie
+#   (« Sacerdos potest, si placet, inter sequentes orationes, quas voluerit, recitare pro gratiarum actione ») rendue
+#   dans l'usage. Lecture : « ubi compaream » (p. 113), « cahos » (p. 113, orthographe de l'édition) gardés.
