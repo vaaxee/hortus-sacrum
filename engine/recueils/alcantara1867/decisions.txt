@@ -1,0 +1,72 @@
+# Les Prières de sainte Gertrude et de sainte Mechtilde, trad. F. Pierre d'Alcantara, rev. P. Apollinaire, Paris,
+# Lethielleux, 1867 (approbation de l'évêque de Versailles, 31 oct. 1866). PDF Google (bibliotheque-catholique.com).
+# Méthode : couche texte Google (pdftotext -bbox-layout, paragraphes par alinéa, rubriques reconnues au petit corps),
+# seconde lecture Tesseract fra psm 6 (300 dpi), écarts et mots inconnus du vocabulaire relu de l'app revus sur l'image.
+# Vues défectueuses du scan écartées : 40-41 (p. 30-31 refaites aux vues 38-39), 80-81, 346-347, 350-353 (doublons).
+# Page = vue − 8 jusqu'à la p. 31, puis vue − 10 (Ire et IIIe parties) ; IXe partie et Testament : voir pieces.json.
+# Coquilles de l'édition gardées : « incomparabie », « manqne », « recueilir », « manièré », « insomnic », « sé plaignit »
+# (Ire partie) ; « Bienheureusé », « cu ses bons désirs », « bieuheureuse », « mileu », « adorarable », « nonneur » (IIIe) ; « récipiscence »,
+# « uniqnement », « méme », « anxquelles », « mieus », « bienheurcuse », « ignomine » (IXe) ; « dépenderait » (Testament).
+# Le psaume 102 (p. 325-326) est donné par l'édition sans les versets 15 à 19 (p. 325 finit sur « poussière, », p. 326
+# commence par « Anges du Seigneur ») : texte gardé tel quel.
+# partie | ancien | nouveau | raison
+p1 | "T Prières pour les différentes heures\n\nT de la journée." | "" | titre de partie
+p1 | "jem'en" | "je m'en" | image (mots collés par la couche texte)
+p1 | "pendantladitesemaine" | "pendant ladite semaine" | image
+p1 | "T 1 votre Fils" | "T votre Fils" | tache dans la marge
+p1 | "que je suis-ou bien :" | "que je suis — *ou bien* :" | image
+p1 | "quand' il" | "quand il" | image
+p1 | "défants" | "défauts" | image
+p1 | "(SteGert.)" | "(Ste Gert.)" | image
+p1 | "unjour" | "un jour" | image
+p1 | "demême" | "de même" | image
+p1 | "laissejamais" | "laisse jamais" | image
+p1 | "(SteGer.)" | "(Ste Ger.)" | image
+p1 | "œuvres ⚫ très-parfaites" | "œuvres très-parfaites" | point d'encre
+p1 | "reconmmande" | "recommande" | image
+p1 | "cœursfidèles" | "cœurs fidèles" | image
+p3 | "T Les cinq cantiques de sainte Ger-\n\nT trude à la louange de la très-\n\nT sainte Trinité." | "" | titre de partie
+p3 | "R PREMIER CANTIQUE, Emprunté en grande partie à celui des trois enfants dans\n\nR la fournaise." | "H PREMIER CANTIQUE,\n\nR Emprunté en grande partie à celui des trois enfants dans la fournaise." | titre
+p3 | "Qui, vous êtes béni" | "Oui, vous êtes béni" | image
+p3 | "lamière" | "lumière" | image (lu-mière)
+p3 | "dons de la grace," | "dons de la grâce," | image
+p3 | "laVierge" | "la Vierge" | image
+p3 | "forcetriomphante" | "force triomphante" | image
+p3 | "yœux" | "vœux" | image
+p3 | "votre Étre divin" | "votre Être divin" | image
+p3 | "sou-. verainement" | "souverainement" | image
+p3 | "louezla" | "louez-la" | image
+p3 | "sacrosaints" | "sacro-saints" | image (sacro-saints, coupé en fin de ligne ; même forme p. 106)
+p3 | "Je don nerais" | "Je donnerais" | image
+p3 | "toutsi" | "tout si" | image
+p3 | "lapauvreté etl'indigence" | "la pauvreté et l'indigence" | image
+p3 | "T Que Notre-Seigneur a enseignés à la bienheureuse Mechtilde." | "R Que Notre-Seigneur a enseignés à la bienheureuse Mechtilde." | sous-titre en petit corps
+p3 | "T Par là, la Bienheureusé comprit" | "R Par là, la Bienheureusé comprit" | rubrique
+p3 | "Grâces' vous soient" | "Grâces vous soient" | image (tache)
+p3 | "la priène suivante" | "la prière suivante" | image (tache sur le r)
+p3 | "T 800" | "" | fleuron
+p9 | "T Prières pour la confession des\n\nT péchés." | "" | titre de partie
+p9 | "T dans mon Humanité se communique" | "R dans mon Humanité se communique" | rubrique
+p9 | "s'ètre" | "s'être" | image
+p9 | "componetion" | "componction" | image
+p9 | "Tous mes inaux" | "Tous mes maux" | image (m brisé)
+p9 | "oftensée" | "offensée" | image (ligature ff)
+p9 | "Dicu infiniment" | "Dieu infiniment" | image
+p9 | "Saint-Eprit" | "Saint-Esprit" | image (tache sur le s)
+p9 | "représentezlui" | "représentez-lui" | image
+p9 | "qui vtt et" | "qui vit et" | image (i sans point)
+p9 | "gé--néral" | "général" | coupure de page
+p9 | "inten--tions" | "intentions" | coupure de page
+p9 | "dontje" | "dont je" | image
+p9 | "queje" | "que je" | partout ; image
+p9 | "indulgence ple-\n\nR nière." | "indulgence plénière." | image (plé-nière)
+p9 | "T En entrant au confessionnal, dites :" | "R En entrant au confessionnal, dites :" | rubrique
+p9 | "T Après la confession, dites le psaume 102 :" | "R Après la confession, dites le psaume 102 :" | rubrique
+p9 | "T A présent, faites la pénitence" | "R A présent, faites la pénitence" | rubrique
+pt | "T Au nom de la Très-Sainte\n\nT Trinité. Amen." | "T Au nom de la Très-Sainte Trinité. Amen." | une ligne
+pt | "gratitié" | "gratifié" | image
+pt | "qu'elle scit" | "qu'elle soit" | image
+pt | "trèsvolontiers" | "très-volontiers" | image
+pt | "commentje" | "comment je" | image
+pt | "T indigne serviteur de Dieu." | "R indigne serviteur de Dieu." | italique, au bas de la page, sous la place de la signature
+pt | "il n'y a. ni proportion" | "il n'y a ni proportion" | image (point parasite)
