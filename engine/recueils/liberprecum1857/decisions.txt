@@ -32,3 +32,24 @@
 #   « Tu da quærenti vias » (p. 128, signe parasite devant « quæ- »), « Redemptor mei » (p. 126, fin de mot pâle),
 #   « parum » (p. 125, coquille de l'édition pour « purum », gardée), « sœcula sœculorum » (p. 132, œ de l'édition,
 #   gardé).
+#
+# II. 3. Orationes variae ex libro cui titulus : Libellus precum, desumptae, p. 132-147 (vues 140-155), 17 prières
+#   (Hilaire, Jean l'Évangéliste, Martin, Ambroise, Jérôme, Éphrem, Grégoire, Isidore, défunts, invocation des saints,
+#   Eugène en vers, contre l'envie, rémission des péchés, voyageurs) : retenues en une pièce
+#   (`liberprecum1857:libellus-precum`). Rien d'équivalent dans l'app par le sens (le motif « exaucez-moi comme
+#   Jonas… » d'`anselme1848:t2-meditation-01-a-la-sainte-trinite` appartient à une autre prière). Coquilles de
+#   l'édition gardées dans le latin : « quo possi dicere » (p. 135), « sfetivitas » et « nomina nunc recitamur »
+#   (p. 139), « præsbyteri » (p. 140), « œstimo » (p. 142), « surabundanter » (p. 143), « Spirictu » (p. 146),
+#   « ressuscitare » (p. 138). La fin de la p. 132 (« qui ex te per unigenitum est, ») enchaîne sur « promerear » en
+#   tête de la p. 133, pagination continue : texte gardé tel quel.
+#
+# II. 4. Orationes ex libro cui titulus : de usu psalmorum, desumptae, p. 147-179 (vues 155-187). Avertissement
+#   préalable (« Prævia monitio de usu psalmorum », neuf usages des psaumes, p. 147-149) : instruction, écarté.
+#   Treize offices I-XIII (p. 150-179) : retenus en une pièce (`liberprecum1857:usu-psalmorum`, ### par office,
+#   #### pour « Versus », « Oratio », etc.). Aucun équivalent dans l'app. Plusieurs oraisons reparaissent dans la
+#   section suivante (saint Jean Gualbert, p. 179-181) : elles y seront écartées comme doublons internes.
+#   Coquilles gardées dans le latin : « ex hox nunc » (p. 151), « charite » (p. 152), « animæ mæ » (p. 155),
+#   « Sicut servus » (p. 159), « angustia œterna », « vigenti quatuor » (p. 164), « in œternum » (p. 165),
+#   « quœsierunt » (p. 168), « firmitatæ » (p. 169), « nomem tuum » (p. 171), « presentiæ » (p. 178), fin sans point
+#   (« exsolvere possim », p. 179). Corrigé à la mise en forme : « aute msemper » → « autem semper » (p. 172, espace
+#   déplacée) ; « tiososanguine » → « tioso sanguine » (p. 169, mots collés).
