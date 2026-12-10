@@ -24,3 +24,11 @@
 #   sein maternel, « gouttes de la pluie », intercession de la Mère de Dieu). Note de l'édition en tête de la IIe partie
 #   (« Sacerdos potest, si placet, inter sequentes orationes, quas voluerit, recitare pro gratiarum actione ») rendue
 #   dans l'usage. Lecture : « ubi compaream » (p. 113), « cahos » (p. 113, orthographe de l'édition) gardés.
+#
+# II. 2. Orationes sancti Augustini, p. 118-132 (vues 126-140), 8 prières : retenues en une pièce
+#   (`liberprecum1857:augustin`, une section ### par prière, titres de l'édition). Comparées par le sens à l'app :
+#   aucune n'y est ; seules de brèves citations (« Tard je vous ai aimé », « Qui me donnera de me reposer en vous »)
+#   figurent dans des lectures (Guéranger, Liguori), non la prière entière. Lectures sur l'image : « quodque » (p. 118),
+#   « Tu da quærenti vias » (p. 128, signe parasite devant « quæ- »), « Redemptor mei » (p. 126, fin de mot pâle),
+#   « parum » (p. 125, coquille de l'édition pour « purum », gardée), « sœcula sœculorum » (p. 132, œ de l'édition,
+#   gardé).

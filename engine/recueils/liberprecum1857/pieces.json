@@ -16,5 +16,23 @@
   "fichier_latin": "chrysostome.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:augustin",
+  "titre": "Prières de saint Augustin (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Huit prières de saint Augustin réunies par l'éditeur : action de grâces pour la rémission des péchés ; « Qui me donnera de me reposer en vous ? » ; prière à Dieu (« Deus universitatis conditor ») ; invocation pour la réforme des mœurs et de la vie ; prière pour demander la dévotion en traitant les saints mystères ; prière à la sainte Trinité ; « Salva me, Domine » ; prière pour demander le saint amour (« Tard je vous ai aimé »). Les titres sont ceux de l'édition ; l'édition ne donne pas les œuvres d'où elles sont tirées. Dans la prière à Dieu, l'édition imprime « parum » (pour « purum ») : traduit « pur ». Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "118-132 (vues 126-140)"
+  },
+  "fichier": "augustin.md",
+  "fichier_latin": "augustin.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]
