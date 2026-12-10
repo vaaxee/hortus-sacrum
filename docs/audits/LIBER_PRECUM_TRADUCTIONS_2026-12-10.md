@@ -12,6 +12,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 - le français (champ `corps`) est une traduction de travail d'Hortus Sacrum, **non approuvée** : mention « traduction
   de travail, non approuvée, à relire » dans le titre, dans `source.edition`, dans l'usage et dans le champ
   `traduction` ;
+- Dieu et les saints sont vouvoyés, comme dans les éditions françaises anciennes du corpus (voix du projet) ;
 - aucune indulgence comptée ; bibliothèque seulement (aucune ligne dans `programme.json`, classement deviné) ;
 - ce qui existe déjà dans l'app, même dans une autre traduction, est écarté (comparaison par le sens) ;
 - une unité de travail (commit) par section du livre.

@@ -15,6 +15,7 @@
 # page, ligatures æ/œ mal lues par les deux OCR, lettres abîmées).
 # Mise en forme : ligatures æ et œ gardées comme dans l'édition ; espace avant ; : ! ? selon l'usage de l'app,
 # espaces typographiques avant la virgule supprimées ; citations en italique de l'édition gardées en *italique*.
+# Traduction : Dieu et les saints vouvoyés (voix du projet, comme les éditions françaises anciennes du corpus).
 #
 # Section par section (t. I) :
 #
