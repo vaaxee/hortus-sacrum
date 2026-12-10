@@ -151,5 +151,90 @@
   "fichier": "avant-de-dicter-ecrire-precher.md",
   "fichier_latin": "avant-de-dicter-ecrire-precher.la.md",
   "revision": 1
+ },
+ {
+  "id": "thomas1921:office-antiennes-oraisons",
+  "titre": "Office du Saint-Sacrement : antiennes, versets et oraisons (saint Thomas d'Aquin, trad. Sertillanges)",
+  "partie": "Prières de saint Thomas d'Aquin (trad. Sertillanges)",
+  "categorie": "",
+  "usage": "Prières extraites de l'Office du très saint Sacrement : antiennes (O sacrum convivium, O quam suavis est…), versets et les trois oraisons (Deus qui nobis sub sacramento mirabili…), latin en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Prières de saint Thomas d'Aquin, traduites et présentées par M. l'abbé Sertillanges (texte latin en regard)",
+   "edition": "Paris, L'Art catholique, achevé d'imprimer le 25 janvier 1921 ; Imprimi potest, Paris, 21 août 1920, Fr. Raymond Louis ; Imprimatur, Paris, 10 septembre 1920, E. Lapalme, chan. tit. (vue 10, vus sur l'image) ; exemplaire du Pontifical Institute of Mediaeval Studies, Toronto (archive.org) ; traducteur mort en 1948",
+   "url": "https://archive.org/details/priresdesaintt00thom",
+   "page": "16-21 (vues 20-25)"
+  },
+  "fichier": "office-antiennes-oraisons.md",
+  "fichier_latin": "office-antiennes-oraisons.la.md",
+  "revision": 1
+ },
+ {
+  "id": "thomas1921:pange-lingua",
+  "titre": "Pange lingua, hymne de l'Office du Saint-Sacrement (saint Thomas d'Aquin, trad. Sertillanges)",
+  "partie": "Prières de saint Thomas d'Aquin (trad. Sertillanges)",
+  "categorie": "",
+  "usage": "Hymne « Pange, lingua, gloriosi » (avec le Tantum ergo), latin en regard. Le vers « Fitque Sanguis Christi merum » est rendu dans l'édition par « Du vin devient le corps du Christ » : texte gardé tel quel.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Prières de saint Thomas d'Aquin, traduites et présentées par M. l'abbé Sertillanges (texte latin en regard)",
+   "edition": "Paris, L'Art catholique, achevé d'imprimer le 25 janvier 1921 ; Imprimi potest, Paris, 21 août 1920, Fr. Raymond Louis ; Imprimatur, Paris, 10 septembre 1920, E. Lapalme, chan. tit. (vue 10, vus sur l'image) ; exemplaire du Pontifical Institute of Mediaeval Studies, Toronto (archive.org) ; traducteur mort en 1948",
+   "url": "https://archive.org/details/priresdesaintt00thom",
+   "page": "22-26 (vues 26-30)"
+  },
+  "fichier": "pange-lingua.md",
+  "fichier_latin": "pange-lingua.la.md",
+  "revision": 1
+ },
+ {
+  "id": "thomas1921:sacris-solemniis",
+  "titre": "Sacris solemniis, hymne de l'Office du Saint-Sacrement (saint Thomas d'Aquin, trad. Sertillanges)",
+  "partie": "Prières de saint Thomas d'Aquin (trad. Sertillanges)",
+  "categorie": "",
+  "usage": "Hymne « Sacris solemniis juncta sint gaudia » (avec le Panis angelicus), latin en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Prières de saint Thomas d'Aquin, traduites et présentées par M. l'abbé Sertillanges (texte latin en regard)",
+   "edition": "Paris, L'Art catholique, achevé d'imprimer le 25 janvier 1921 ; Imprimi potest, Paris, 21 août 1920, Fr. Raymond Louis ; Imprimatur, Paris, 10 septembre 1920, E. Lapalme, chan. tit. (vue 10, vus sur l'image) ; exemplaire du Pontifical Institute of Mediaeval Studies, Toronto (archive.org) ; traducteur mort en 1948",
+   "url": "https://archive.org/details/priresdesaintt00thom",
+   "page": "26-29 (vues 30-33)"
+  },
+  "fichier": "sacris-solemniis.md",
+  "fichier_latin": "sacris-solemniis.la.md",
+  "revision": 1
+ },
+ {
+  "id": "thomas1921:verbum-supernum",
+  "titre": "Verbum supernum, hymne de l'Office du Saint-Sacrement (saint Thomas d'Aquin, trad. Sertillanges)",
+  "partie": "Prières de saint Thomas d'Aquin (trad. Sertillanges)",
+  "categorie": "",
+  "usage": "Hymne « Verbum supernum prodiens » (avec l'O salutaris Hostia), latin en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Prières de saint Thomas d'Aquin, traduites et présentées par M. l'abbé Sertillanges (texte latin en regard)",
+   "edition": "Paris, L'Art catholique, achevé d'imprimer le 25 janvier 1921 ; Imprimi potest, Paris, 21 août 1920, Fr. Raymond Louis ; Imprimatur, Paris, 10 septembre 1920, E. Lapalme, chan. tit. (vue 10, vus sur l'image) ; exemplaire du Pontifical Institute of Mediaeval Studies, Toronto (archive.org) ; traducteur mort en 1948",
+   "url": "https://archive.org/details/priresdesaintt00thom",
+   "page": "30-33 (vues 34-37)"
+  },
+  "fichier": "verbum-supernum.md",
+  "fichier_latin": "verbum-supernum.la.md",
+  "revision": 1
+ },
+ {
+  "id": "thomas1921:lauda-sion",
+  "titre": "Lauda Sion, séquence de la Fête-Dieu (saint Thomas d'Aquin, trad. Sertillanges)",
+  "partie": "Prières de saint Thomas d'Aquin (trad. Sertillanges)",
+  "categorie": "",
+  "usage": "Séquence « Lauda, Sion, Salvatorem », latin en regard. La strophe « Mors est malis, vita bonis » est rendue dans l'édition par « Il est aux mauvais, aux bons » (mots omis à l'impression) : texte gardé tel quel.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Prières de saint Thomas d'Aquin, traduites et présentées par M. l'abbé Sertillanges (texte latin en regard)",
+   "edition": "Paris, L'Art catholique, achevé d'imprimer le 25 janvier 1921 ; Imprimi potest, Paris, 21 août 1920, Fr. Raymond Louis ; Imprimatur, Paris, 10 septembre 1920, E. Lapalme, chan. tit. (vue 10, vus sur l'image) ; exemplaire du Pontifical Institute of Mediaeval Studies, Toronto (archive.org) ; traducteur mort en 1948",
+   "url": "https://archive.org/details/priresdesaintt00thom",
+   "page": "32-41 (vues 36-45)"
+  },
+  "fichier": "lauda-sion.md",
+  "fichier_latin": "lauda-sion.la.md",
+  "revision": 1
  }
 ]

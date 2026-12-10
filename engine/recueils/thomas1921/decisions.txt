@@ -11,10 +11,22 @@
 # Pièces retenues (9) : avant la communion, après la communion, autre prière après la communion, rémission des péchés,
 # obtenir les vertus, pour les contemplateurs, actions de grâces, à la Vierge, avant de dicter, d'écrire ou de prêcher.
 #
+# Office du Saint-Sacrement (décision de l'utilisateur du 10 déc. 2026 : français dans la bibliothèque, latin en regard),
+# « Prières extraites de l'Office du très saint Sacrement », p. 16-41 (vues 20-45), 5 pièces : antiennes, versets et
+# oraisons (p. 16-21) ; Pange lingua (p. 22-26) ; Sacris solemniis (p. 26-29) ; Verbum supernum (p. 30-33) ; séquence
+# Lauda Sion (p. 32-41). Chaque page lue sur l'image et recopiée ; contrôle mot à mot contre Tesseract (fra, lat) et
+# ABBYY : tous les écarts sont des lettrines ou des fautes d'OCR. Vers : un vers par ligne, strophes séparées ; les
+# vers que l'édition renvoie à la ligne faute de place (p. 27, 35, 37, 39) sont rejoints ; retraits ignorés.
+# Décisions sur l'image :
+# - p. 18 « in se habentem » (espace étroite, ABBYY « sehabentem ») ; p. 19 « le Christ,en » → « le Christ, en ».
+# - p. 19 « Tu leur a donné » : gardé (édition).
+# - p. 25 « Du vin devient le corps du Christ » (pour « Fitque Sanguis Christi merum ») : gardé, signalé dans l'usage.
+# - p. 37 « le sang un breuvage » (n abîmé) ; p. 39 « manducation » (n abîmé).
+# - p. 38 « Vitæ » (ligature de l'édition, seule de l'Office) : gardée.
+# - p. 39 « Il est aux mauvais, aux bons : » (mots omis à l'impression pour « Mors est malis, vita bonis ») : gardé,
+#   signalé dans l'usage ; ne pas restituer.
+#
 # Écartés :
-# - Prières extraites de l'Office du Saint-Sacrement (p. 14-41 : antiennes O sacrum convivium, versets, oraisons,
-#   hymnes Pange lingua, Sacris solemniis, Verbum supernum, séquence Lauda Sion) : liturgie de la Fête-Dieu, déjà dans
-#   le Bréviaire de l'app en latin (communs, 2026-2027) ; traduction française de Sertillanges non reprise (à décider).
 # - Rythme pour le moment de l'élévation (Adoro te, p. 42-45) : l'Adoro te est déjà dans l'app en français
 #   (`bureaueuch:neuvaine-saint-sacrement`, 1er jour, « Hymne : Adoro Te »).
 # - Anima Christi (p. 58-59) : déjà dans l'app (Chaignon, mois du Sacré-Cœur, mois de Marie) et non de saint Thomas.
