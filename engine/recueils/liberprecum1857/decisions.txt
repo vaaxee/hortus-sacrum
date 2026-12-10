@@ -53,3 +53,10 @@
 #   « quœsierunt » (p. 168), « firmitatæ » (p. 169), « nomem tuum » (p. 171), « presentiæ » (p. 178), fin sans point
 #   (« exsolvere possim », p. 179). Corrigé à la mise en forme : « aute msemper » → « autem semper » (p. 172, espace
 #   déplacée) ; « tiososanguine » → « tioso sanguine » (p. 169, mots collés).
+#
+# II. 5. Orationes sancti Joannis Gualberti, p. 179-181 (vues 187-189) : « Gratias tibi ago, infinita misericordia »
+#   (= début de la Gratiarum actio du De usu psalmorum, II), « Domine Deus omnipotens, æterne et ineffabilis » (= De usu
+#   psalmorum, I, avec « tempus » pour « semper »), « Oratio in initio diei, surgendo » (= De usu psalmorum, X, oraison),
+#   « Oratio pro sensuum custodia » (« Mecum esto… mane cum surrexero » : forme abrégée de la prière de saint Jérôme,
+#   `liberprecum1857:libellus-precum`) : écartées, doublons par le sens. Retenues : « Oratio pro se et rectore suo » et
+#   « Oratio pro universis gradibus ecclesiæ » (`liberprecum1857:gualbert`).
