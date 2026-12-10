@@ -38,6 +38,13 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   Canisius, *Manuale catholicorum*. Le français des *Piae preces* de S. Thomas sur Documenta Catholica Omnia
   (docteurangelique.free.fr) n'a ni traducteur ni édition : non retenu ; la traduction Sertillanges (1921,
   `priresdesaintt00thom`) le remplace.
+- **Gertrude et Mechtilde, *Les Prières*, trad. d'Alcantara (Paris, Lethielleux, 1867) (10 déc.)** — deux défauts de
+  l'impression, vus sur l'image du PDF de bibliotheque-catholique.com : (1) p. 105 (vue 117), le 3e alinéa des « Désirs
+  d'une âme aimante » (« O Dieu infiniment aimable, je n'ai rien à vous offrir… ») s'arrête sur « bon plaisir, » au bas
+  de la page, et la p. 106 commence l'acte suivant : alinéa non repris ; (2) p. 111-112 (vues 123-124), un mot manque
+  au début de ligne dans la prière sous la menace de l'adversité (« je l'accepterai de votre / avec une entière bonne
+  volonté ») : gardé tel quel dans `alcantara1867:resignation`. Cherché un autre exemplaire ou une autre édition
+  (archive.org, titre et traducteur) : aucun. À compléter sur un autre exemplaire ; ne pas restituer de mémoire.
 - **Gautier, *Prières à la Vierge* (Tours, Mame, 1897), p. 229 (9 déc.)** — dans le scan Numelyo (PDF de
   bibliotheque-catholique.com, vue 239), la marge gauche des six premières lignes est rognée : quelques lettres
   perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,
