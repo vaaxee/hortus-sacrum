@@ -34,5 +34,23 @@
   "fichier_latin": "augustin.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:libellus-precum",
+  "titre": "Prières tirées du Libellus precum (saints Hilaire, Jean l'Évangéliste, Martin, Ambroise, Jérôme, Éphrem, Grégoire, Isidore, Eugène ; défunts, voyageurs) (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Section « Orationes variae ex libro cui titulus : Libellus precum, desumptae » : prières de saint Hilaire pour conserver la foi, de saint Jean l'Évangéliste, de saint Martin dans le péril, de saint Ambroise, de saint Jérôme pour obtenir les vertus, de saint Éphrem, de saint Grégoire en action de grâces, de saint Isidore pour tous les chrétiens ; pour les proches et les fidèles défunts, pour un défunt (suivie d'une invocation de tous les saints tirée, selon l'édition, du livre de saint Jérôme sur leurs fêtes) ; prière en vers de l'évêque Eugène ; contre l'envie des hommes ; pour la rémission des péchés (longue confession) ; pour les voyageurs. Titres de l'édition. Dans la prière de saint Hilaire, la phrase latine (« qui ex te per unigenitum est, promerear ») est imprimée ainsi entre les p. 132 et 133 ; la traduction suit ce texte. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "132-147 (vues 140-155)"
+  },
+  "fichier": "libellus-precum.md",
+  "fichier_latin": "libellus-precum.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]

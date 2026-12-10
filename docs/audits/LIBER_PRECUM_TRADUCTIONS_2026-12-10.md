@@ -23,6 +23,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 |---|---|---|---|
 | `liberprecum1857:chrysostome` | IIe partie, *Oratio sancti Joannis Chrysostomi* | t. I, 111-118 (119-126) | « tempus putationis » rendu par « le temps de la taille » (image de la vigne) ; « vibicum stigmata », « les marques des fouets » ; « coryphæi apostolorum », « le chef des apôtres » |
 | `liberprecum1857:augustin` | IIe partie, *Orationes sancti Augustini* (8 prières) | t. I, 118-132 (126-140) | « parum » de l'édition traduit « pur » ; « potentatuum rapinam », « les rapines des puissants » (sens incertain) |
+| `liberprecum1857:libellus-precum` | IIe partie, *Orationes variae ex libro… Libellus precum* (17 prières) | t. I, 132-147 (140-155) | prière d'Eugène en vers latins, traduite vers pour vers sans rime ; « aerum commoditatem », « la bonne disposition de l'air » ; « sanctæ sapientes », « saintes femmes sages » ; « in moratione atque delectatione », rendu par « l'arrêt et la complaisance aux mauvaises pensées » (interprétation) |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -31,5 +32,5 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir du *Libellus precum*,
-p. 132-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir du *De usu psalmorum*,
+p. 147-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).
