@@ -1,0 +1,7 @@
+Dieu tout-puissant et éternel, voici que je viens au Sacrement de ton Fils unique, Notre-Seigneur Jésus-Christ. J'y viens comme un infirme au médecin de la vie, comme un impur à la source de miséricorde, comme un aveugle à la lumière de la clarté éternelle, comme un pauvre et un dépourvu au Maître du ciel et de la terre.
+
+J'implore donc l'abondance de ton immense libéralité, afin que tu daignes guérir mon infirmité, purifier mes souillures, illuminer ma cécité, enrichir ma pauvreté, vêtir ma nudité, afin que je reçoive le Pain des anges, Roi des rois et Maître des maîtres avec tout le respect et toute l'humilité, avec toute la contrition et la dévotion, toute la pureté et la foi, avec un propos et une intention qui conviennent au salut de mon âme.
+
+Donne-moi, je t'en prie, de recevoir du Corps et du Sang du Seigneur non seulement le Sacrement, mais la vertu du Sacrement. O Dieu très doux ! donne-moi de recevoir le Corps de ton Fils unique, Notre-Seigneur Jésus-Christ, emprunté à la Vierge Marie, avec de telles dispositions que je mérite d'être incorporé à son corps mystique et d'être compté parmi ses membres.
+
+O Père très aimant ! ce Fils si cher que maintenant, en chemin, je me propose de recevoir sous ses voiles, accorde-moi de le contempler enfin à visage découvert, perpétuellement, Lui qui, étant Dieu, vit et règne avec toi dans l'unité du Saint-Esprit pendant les siècles des siècles. Amen.

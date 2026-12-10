@@ -1,0 +1,26 @@
+# Prières de saint Thomas d'Aquin, traduites et présentées par M. l'abbé Sertillanges, Paris, L'Art catholique, 1921.
+# Approbation vue sur l'image (vue 10) : Imprimi potest, Parisiis, die 21a Augusti 1920, Fr. Raymond Louis ;
+# Imprimatur, Parisiis, die 10a Septembris 1920, E. Lapalme, chan. tit. Traducteur mort en 1948 (domaine public en France).
+# Archive.org `priresdesaintt00thom` (PIMS Toronto, 120 vues) ; page = vue − 4 ; latin page paire, français page impaire.
+# Méthode : chaque page lue sur l'image à 300 dpi et recopiée ; contrôle par deux lectures OCR (Tesseract fra et lat,
+# texte ABBYY du djvu.xml d'archive.org) : tout mot de la transcription démenti par les deux lectures a été revu sur
+# l'image (lettrines, accents des capitales, coupures de page, notes du traducteur : écarts expliqués).
+# Mise en forme : lettrines rattachées au mot ; espaces avant ; : ! ? selon l'usage de l'app ; appels de note ¹ ².
+# Coquille gardée : latin « cum patienta » (p. 94). Lettre abîmée : « je rends grâces » (p. 91, j abîmé).
+#
+# Pièces retenues (9) : avant la communion, après la communion, autre prière après la communion, rémission des péchés,
+# obtenir les vertus, pour les contemplateurs, actions de grâces, à la Vierge, avant de dicter, d'écrire ou de prêcher.
+#
+# Écartés :
+# - Prières extraites de l'Office du Saint-Sacrement (p. 14-41 : antiennes O sacrum convivium, versets, oraisons,
+#   hymnes Pange lingua, Sacris solemniis, Verbum supernum, séquence Lauda Sion) : liturgie de la Fête-Dieu, déjà dans
+#   le Bréviaire de l'app en latin (communs, 2026-2027) ; traduction française de Sertillanges non reprise (à décider).
+# - Rythme pour le moment de l'élévation (Adoro te, p. 42-45) : l'Adoro te est déjà dans l'app en français
+#   (`bureaueuch:neuvaine-saint-sacrement`, 1er jour, « Hymne : Adoro Te »).
+# - Anima Christi (p. 58-59) : déjà dans l'app (Chaignon, mois du Sacré-Cœur, mois de Marie) et non de saint Thomas.
+# - Prière au pied du crucifix (Concede mihi, misericors Deus, p. 78-85) : même prière que la « Prière pour soi »
+#   attribuée à saint Thomas dans `gautier1897:autres-prieres-du-matin` (II).
+# - Prière avant l'étude (p. 98-99) : début de la même prière Concede mihi (avec la mention d'une indulgence de
+#   300 jours de Léon XIII, non comptée).
+# - Seize conseils pour acquérir le trésor de la science (p. 104-109) : lettre de conseils, non une prière.
+# - Avant-propos de Sertillanges (p. 7-13), non repris.

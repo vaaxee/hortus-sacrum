@@ -1,0 +1,7 @@
+Je te loue, je te glorifie, je te bénis, mon Dieu, pour les immenses bienfaits que tu m'as accordés, à moi indigne.
+
+Je loue ta clémence si patiente à m'attendre, ta douceur qui ne fait que simuler la vengeance, ta tendresse qui m'appelle, ta bénignité qui me reçoit, ta miséricorde qui pardonne mes fautes, ta bonté qui me comble au-delà de mes mérites, ta patience qui ne se souvient pas de l'injure, ta condescendance qui me console, ta longanimité qui me protège, ton éternité qui me conserve, ta vérité qui me récompense.
+
+Que dirai-je, mon Dieu, de ta libéralité ineffable ? Fugitif, tu me rappelles ; à mon retour, tu me reçois ; chancelant, tu me secours ; désespérant, tu me consoles ; négligent, tu m'excites ; combattant, tu me donnes des armes ; triomphant, tu me couronnes ; pécheur, tu ne me méprises pas après ma pénitence, tu oublies mon injure. Tu me délivres d'une foule de maux ; tu touches mon cœur pour qu'il se repente ; tu m'effraies des supplices, tu m'attires par des promesses, tu me corriges par tes châtiments ; tu me gardes par le ministère des anges ; tu me procures les biens temporels et me réserves les éternels ; tu m'exhortes par le prix de ma création, tu m'invites par la clémence de ma rédemption, tu me promets les biens de la rémunération.
+
+Pour tout cela, je ne suffis pas à te louer. A ta Majesté je rends grâces pour les largesses de ton immense bonté, afin que toujours tu augmentes en moi ta grâce et, augmentée, que tu la conserves, et, conservée, que tu la récompenses. Amen.
