@@ -40,6 +40,15 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   `priresdesaintt00thom`) le remplace : **fait (10 déc.)**, 9 pièces `thomas1921:*`. Reste à décider :
   la traduction Sertillanges des textes de l'Office du Saint-Sacrement (séquence *Lauda Sion*, *O sacrum convivium*,
   hymnes), dont le latin est déjà au Bréviaire de l'app.
+- **Prières des Pères en latin, n° 7 de l'audit des recueils des saints (10 déc.)** — *Preces veterum* (Londres,
+  Sampson Low, 1872, `precesveterumsiv00unse`) : le titre complet porte « in usum hodiernorum Ecclesiae Anglicanae
+  filiorum accommodatae » ; recueil anglican, textes adaptés : **non retenu** comme source. *Liber precum… ex operibus
+  SS. Patrum desumptae* (Paris, Vivès, 1857, 2 vol., `liberprecuminquo01unse` et `…02unse`) : approbation de Pierre,
+  évêque de Saint-Claude, lue au début du t. I (texte d'archive.org, à revoir sur l'image avant usage) ; latin seul.
+  Cherché une traduction française ancienne (recherche web, archive.org) : aucune trouvée. Rien de transcrit :
+  **à décider** (traduction de travail pièce par pièce, marquée comme telle, latin gardé, aucune indulgence ; ou
+  attendre une traduction approuvée ; les prières de saint Anselme et de saint Bernard ont déjà des traductions
+  anciennes dans l'app : Denain, Gautier).
 - **Gertrude et Mechtilde, *Les Prières*, trad. d'Alcantara (Paris, Lethielleux, 1867) (10 déc.)** — deux défauts de
   l'impression, vus sur l'image du PDF de bibliotheque-catholique.com : (1) p. 105 (vue 117), le 3e alinéa des « Désirs
   d'une âme aimante » (« O Dieu infiniment aimable, je n'ai rien à vous offrir… ») s'arrête sur « bon plaisir, » au bas
