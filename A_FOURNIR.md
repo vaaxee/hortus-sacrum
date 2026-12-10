@@ -37,9 +37,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   Oudin, 1911-1913) ; Suso, *Œuvres mystiques* (trad. Cartier) ; Tauler, *Exercices sur la vie et la Passion* ;
   Canisius, *Manuale catholicorum*. Le français des *Piae preces* de S. Thomas sur Documenta Catholica Omnia
   (docteurangelique.free.fr) n'a ni traducteur ni édition : non retenu ; la traduction Sertillanges (1921,
-  `priresdesaintt00thom`) le remplace : **fait (10 déc.)**, 9 pièces `thomas1921:*`. Reste à décider :
-  la traduction Sertillanges des textes de l'Office du Saint-Sacrement (séquence *Lauda Sion*, *O sacrum convivium*,
-  hymnes), dont le latin est déjà au Bréviaire de l'app.
+  `priresdesaintt00thom`) le remplace : **fait (10 déc.)**, 9 pièces `thomas1921:*`, et l'Office du Saint-Sacrement en
+  français (décision du 10 déc. : 5 pièces, *Lauda Sion*, *O sacrum convivium*, hymnes, latin en regard) : **réglé**.
 - **Prières des Pères en latin, n° 7 de l'audit des recueils des saints (10 déc.)** — *Preces veterum* (Londres,
   Sampson Low, 1872, `precesveterumsiv00unse`) : le titre complet porte « in usum hodiernorum Ecclesiae Anglicanae
   filiorum accommodatae » ; recueil anglican, textes adaptés : **non retenu** comme source. *Liber precum… ex operibus

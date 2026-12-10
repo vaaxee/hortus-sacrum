@@ -2,7 +2,7 @@
 Imprimatur, Paris, 1920). Archive.org `priresdesaintt00thom`.
 Transcription : chaque page relue sur l'image (300 dpi), avec deux lectures OCR en contrôle (Tesseract fra/lat et le
 texte ABBYY d'archive.org) ; voir decisions.txt. Français dans `corps`, latin de l'édition dans `latin`.
-Écartés (déjà dans l'app ou hors du genre) : voir decisions.txt.
+Office du Saint-Sacrement (p. 16-41) repris sur décision de l'utilisateur du 10 déc. 2026. Écartés : voir decisions.txt.
 Bibliothèque (Prières) seulement : aucune ligne dans programme.json, aucune indulgence comptée.
 Usage : python3 -I engine/recueils/thomas1921/inserer.py"""
 import json, pathlib
