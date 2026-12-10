@@ -1,0 +1,1 @@
+Sit, Jesu dulcissime, sacratissimum Corpus tuum et Sanguis dulcedo et suavitas animae, salus et sanctitas in omni tentatione, gaudium et pax in omni tribulatione, lumen et virtus in omni verbo et operatione, et finalis tutela in morte. Amen.
