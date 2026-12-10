@@ -22,6 +22,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | Pièce | Section du livre | Pages (vues) | Remarques pour la relecture |
 |---|---|---|---|
 | `liberprecum1857:chrysostome` | IIe partie, *Oratio sancti Joannis Chrysostomi* | t. I, 111-118 (119-126) | « tempus putationis » rendu par « le temps de la taille » (image de la vigne) ; « vibicum stigmata », « les marques des fouets » ; « coryphæi apostolorum », « le chef des apôtres » |
+| `liberprecum1857:augustin` | IIe partie, *Orationes sancti Augustini* (8 prières) | t. I, 118-132 (126-140) | « parum » de l'édition traduit « pur » ; « potentatuum rapinam », « les rapines des puissants » (sens incertain) |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -30,5 +31,5 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir de saint Augustin,
-p. 118-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir du *Libellus precum*,
+p. 132-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).
