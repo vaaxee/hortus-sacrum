@@ -1,0 +1,20 @@
+# Léon Gautier, Prières à la Vierge (Tours, Mame, 1897), quatrième partie « L'Année », p. 297-341 (vues 307-351 ; page = vue − 10).
+# Titre courant « L'Année liturgique ». Pages 297-299 (titre de partie, gravure « Virgo immaculata ») sans texte.
+# Méthode : chaque page recopiée sur l'image entière (700 px de large) ; brouillon Tesseract tenu pour simple aide ;
+# chiffres et notes vus sur l'image agrandie. Petites capitales en minuscules ; astérisques entre les strophes non repris.
+# page | lecture des machines | retenu | raison
+p. 302 | SUR UNE ANCIENNE ET LOUABLE COUTUME DE L'ÉGLISE ROMAINE ET DES AUTRES ÉGLISES (petites capitales) | sur une ancienne et louable coutume de l'Église romaine et des autres églises | petites capitales en minuscules
+p. 304 | S'EN RAPPORTA SUR CE POINT A L'AUTORITÉ DE L'ÉGLISE ROMAINE | s'en rapporta sur ce point à l'autorité de l'Église romaine | idem, accent rendu à « à »
+p. 305 | MARIE EST IMMACULÉE | Marie est immaculée | idem
+p. 307-308 | IL EST ABSOLUMENT IMPOSSIBLE … DANS LA TRADITION DES SIÈCLES ANTÉRIEURS | il est absolument impossible … dans la tradition des siècles antérieurs | idem
+p. 309 | DE TOUTES PARTS | de toutes parts | idem
+p. 310 | PAR LA GRACE | par la grâce | idem, accent rendu
+p. 311 | ORALEMENT | oralement | idem
+p. 312 | EN VUE DES MÉRITES DE JÉSUS-CHRIST | en vue des mérites de Jésus-Christ | idem
+p. 314-315 | II. Nativité, « Être digne de vous louer » (saint Anselme ?) | non repris | = anselme1848:t2-meditation-56-fete-de-la-nativite-de-marie (trad. Denain), autre traduction
+p. 317-319 | IV. Annonciation, hymne de la Vigile (liturgie grecque, trad. Guéranger) | non repris | déjà dans l'Année liturgique de Guéranger (data/recueils/gueranger/v05.json, « O Arche raisonnable… »)
+p. 319-320 | V. Visitation, « Veni, præcelsa Domina » | non repris | séquence déjà dans Guéranger (data/recueils/gueranger/v12.json), autre traduction
+p. 322-325 | VII. Purification, « Être digne de vous louer… au nom de votre Purification » | non repris | = anselme1848:t2-meditation-59-fete-de-la-purification (trad. Denain), autre traduction
+p. 322 | Lat. 1201 | Lat. 1201 | image agrandie
+p. 331 | Lat. 10528 | Lat. 10528 | image agrandie
+p. 341 | 1677 | 1677 | image (Codex Missæ Armenorum)
