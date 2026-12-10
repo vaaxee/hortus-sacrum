@@ -929,5 +929,81 @@
    "annee-11-assomption.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "gautier1897:vie-douleurs-privees",
+  "titre": "Prières dans les douleurs privées : souffrance, épreuve et tentation, ennemis, maladie, mort subite, pour un malade, pour un mort, après la mort d'un enfant (Léon Gautier, Prières à la Vierge, la Vie)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Prières à la Vierge dans les douleurs privées, tirées de manuscrits (Mazarine, Bibl. nat., Sainte-Geneviève, Xe-XVIe siècles) et du rituel grec (canons pour les malades, les défunts et les enfants morts, d'après l'Euchologe de Goar), traduites par Gautier. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., cinquième partie : la Vie",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "347-355 (vues 357-365)"
+  },
+  "latin": "",
+  "fichiers": [
+   "vie-1-douleurs-privees.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:vie-calamites-publiques",
+  "titre": "Prières dans les calamités publiques : épidémie, guerre, guerre civile, pour la paix, pour la France (Léon Gautier, Prières à la Vierge, la Vie)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Prières à la Vierge dans les calamités publiques : canons du rituel grec (peste, guerre, d'après Goar), prière à Notre-Dame de Recouvrance (Sainte-Geneviève), deux ballades de Charles d'Orléans rendues en prose par Gautier (« Priez pour la paix, douce Vierge Marie » ; « ô très chrétien, ô franc royaume de France », invocations du début et de la fin ajoutées par Gautier).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., cinquième partie : la Vie",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "355-360 (vues 365-370)"
+  },
+  "latin": "",
+  "fichiers": [
+   "vie-2-calamites-publiques.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:vie-vie-chretienne",
+  "titre": "Prières pour obtenir une vie chrétienne et le salut éternel : contre le péché, le désespoir, les sept péchés capitaux ; pour la foi, la vraie joie, le renouvellement de la vie, le salut éternel, la conversion de ses frères (Léon Gautier, Prières à la Vierge, la Vie)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Prières à la Vierge pour la vie chrétienne et le salut, tirées de manuscrits (Bibl. nat., Arsenal, Sainte-Geneviève, XIVe-XVIe siècles), des Exercices de sainte Gertrude (traduction de dom Guéranger, citée par Gautier) et du discours d'ouverture de la deuxième session du concile de Trente (P. Catarino Polito). Un huitain en vers (« Noble mère du Rédempteur ») garde ses lignes.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., cinquième partie : la Vie",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "361-373 (vues 371-383)"
+  },
+  "latin": "",
+  "fichiers": [
+   "vie-3-vie-chretienne.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "gautier1897:vie-actions-de-graces",
+  "titre": "Prières d'actions de grâces : remerciements à la Vierge, dernier salut, dernière prière (Léon Gautier, Prières à la Vierge, la Vie)",
+  "partie": "Prières à la Vierge (Léon Gautier)",
+  "categorie": "",
+  "usage": "Actions de grâces à la Vierge (Bibl. nat., 13285, XVe siècle ; Janicki, poète polonais du XVe siècle ; Bibl. nat., 1201, XIVe siècle), et la courte prière qui clôt le livre, « Résumé de tout ce petit livre » (Arsenal, XVIIIe siècle).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., cinquième partie : la Vie",
+   "edition": "Tours, Alfred Mame et fils, éditeurs pontificaux, 1897 ; permis d'imprimer, Tours, 19 mars 1897, † René-François, arch. de Tours ; exemplaire de la Bibliothèque municipale de Lyon (Numelyo, domaine public), PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mariologie/L%C3%A9on%20Gautier%20-%20Pri%C3%A8res%20%C3%A0%20la%20Vierge%20d%27apr%C3%A8s%20les%20manuscrits%20du%20Moyen-Age%2C%20les%20liturgies%2C%20les%20p%C3%A8res....pdf",
+   "page": "374-377 (vues 384-387)"
+  },
+  "latin": "",
+  "fichiers": [
+   "vie-4-actions-de-graces.md"
+  ],
+  "revision": 1
  }
 ]

@@ -1,0 +1,10 @@
+# Léon Gautier, Prières à la Vierge (Tours, Mame, 1897), cinquième partie « La Vie », p. 346-377 (vues 356-387 ; page = vue − 10).
+# Méthode : chaque page recopiée sur l'image entière (700 px de large) ; brouillon Tesseract tenu pour simple aide ;
+# cotes de manuscrits vues sur l'image agrandie. La note liminaire de la partie (p. 346) n'est pas reprise.
+# Une pièce par chapitre (I-IV), les sous-titres de Gautier en ### ; les huit vers de la p. 362 gardent leurs lignes.
+# page | lecture des machines | retenu | raison
+p. 347 | 10551 | 10551 | image agrandie (1055 suivi d'un 1 ; la p. 367 porte 10561)
+p. 352 | BB. I. 66 | BB. I. 66 | image agrandie (la p. 341 porte « BB. L. 66 » ; chaque page gardée telle qu'imprimée)
+p. 366 | 10528 | 10528 | image agrandie
+p. 375 | 13285 | 13285 | image agrandie ; 2 gras comme « 1201 » ; douteux
+p. 377 | T. F. 27c | T. F. 27c | image agrandie ; 2 gras ; douteux
