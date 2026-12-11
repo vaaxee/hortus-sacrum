@@ -90,8 +90,14 @@ Un test vérifie désormais que la dernière contrainte des migrations couvre `C
 `quand.examen_actif`, fournie par `Contexte.examenActif` ← `combatDuJour`) ; sections de genre `examen` : `matin` au point
 `intentions` de la prière du matin, `midi` après l'oraison de l'Angélus de 12 h, `soir` au point `examen-particulier`
 coupé dans la prière du soir avant « Me voici, Seigneur, tout couvert de confusion » ; tests dans `journee.test.ts`.
-**Suite** : les écrans (lot 6 : choix, sélection, carnet, rendu du genre `examen` dans `/pratique/[id]`), puis (Dexie v5, programme, écrans : lots 4 à 7) ; les autres examens (patience, douceur, mortification…) au
-fil des demandes. `data/examens/` n'est pas encore copié par `app/scripts/seed.mjs`.
+**Lot 6 fait** : page `/examen` (lien depuis Dévotions) : carnet du combat
+en cours (comptes du jour, quatorze derniers jours, semaines, comparaisons, archives, « Passer à un autre examen »,
+« Terminer »), méthode d'Ignace et page du *Manuel* repliées, liste des examens par groupe, page d'un examen (I. Point ;
+II. Point avec une case par question ; III. Point : résolution du livre ou personnelle ; notes latines) ; composant
+`ExamenDuJour.svelte` pour les sections de genre `examen` dans `/pratique/[id]` ; `data/examens` copié par
+`scripts/seed.mjs` ; e2e `tests/e2e/examen-particulier.spec.ts` (3 projets, hors ligne compris).
+**Suite** : lot 7 (examens suggérés selon le tempérament) ; les autres examens de Tronson (patience, douceur,
+mortification…) au fil des demandes.
 
 ## Reste à faire
 

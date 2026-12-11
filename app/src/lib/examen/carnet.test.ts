@@ -195,3 +195,13 @@ describe('combat du jour', () => {
 		expect(combatDuJour([{ ...neuf, supprimeLe: Q }], '2026-12-05')).toBeUndefined();
 	});
 });
+
+describe('libellés', async () => {
+	const { enClair } = await import('./textes.ts');
+	it('la tendance en clair', () => {
+		expect(enClair('baisse')).toBe('moins de chutes');
+		expect(enClair('hausse')).toBe('plus de chutes');
+		expect(enClair('stable')).toBe('autant de chutes');
+		expect(enClair(null)).toBe('');
+	});
+});
