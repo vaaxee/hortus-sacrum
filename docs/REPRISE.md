@@ -73,10 +73,11 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de
-Tronson, t. II de Migne) et lot 2 (CX-CXIX, charité envers le prochain, `data/examens/tronson.json`) faits. **Suite** :
-humilité CXXV-CXXXII, orgueil CXXXIII-CXXXVIII (même chaîne : vues archive.org, Tesseract par colonne, décisions sur
-l'image, `engine/recueils/tronson1857/`), puis la méthode d'Ignace et la page du *Manuel du chrétien*, puis le
-branchement (Dexie v5, programme, écrans : lots 4 à 7). `data/examens/` n'est pas encore copié par `app/scripts/seed.mjs`.
+Tronson, t. II de Migne), lot 2 (CX-CXIX, charité envers le prochain) et lot 3 (CXXV-CXXXII humilité, CXXXIII-CXXXVIII
+orgueil) faits : 24 examens dans `data/examens/tronson.json` (chaîne : vues archive.org, Tesseract par colonne, décisions
+sur l'image, `engine/recueils/tronson1857/`). **Suite** : la méthode d'Ignace et la page du *Manuel du chrétien*, puis
+le branchement (Dexie v5, programme, écrans : lots 4 à 7) ; les autres examens (patience, douceur, mortification…) au
+fil des demandes. `data/examens/` n'est pas encore copié par `app/scripts/seed.mjs`.
 
 ## Reste à faire
 

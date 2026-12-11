@@ -329,6 +329,7 @@ Données : `data/examens/tronson.json`, produit par `engine/recueils/tronson1857
 | Texte | Source | Colonnes | Accès |
 |---|---|---|---|
 | Examens CX à CXIX, « De la charité envers le prochain » I à X (`tronson:charite-*`, 10 examens : adoration, questions, résolution, notes latines), **nouveaux** (11 déc., branche `claude/examen-particulier`) ; double lecture (OCR archive.org + Tesseract 5 par colonne), écarts tranchés sur l'image, chiffres douteux vus au zoom (`engine/recueils/tronson1857/decisions_charite.txt`) ; orthographe et fautes de l'impression gardées (« perperum », « temoigner », « qu'il vous offensent ») | Louis Tronson, *Examens particuliers sur divers sujets*, dans *Œuvres complètes de M. Tronson*, t. II, Paris, Migne, 1857 | 740-753 | archive.org `uvrescompltesd02tron`, vues n377-n384 |
+| Examens CXXV à CXXXII, « De l'humilité » I à VIII, et CXXXIII à CXXXVIII, orgueil I-II, vanité I-II, ambition, présomption (`tronson:humilite-*`, `tronson:orgueil-*`, 14 examens), **nouveaux** (11 déc.), même méthode (`decisions_humilite.txt`, `decisions_orgueil.txt`) ; lettres abîmées rétablies (« quia », « sordida »), coquilles gardées (« Psal. CXVIII, 17 » pour 71, « Deuxième point » imprimé pour le troisième à CXXXII) | même ouvrage | 760-778 | même scan, vues n387-n396 |
 
 ## Indulgences (compteur), 14 novembre 2026
 

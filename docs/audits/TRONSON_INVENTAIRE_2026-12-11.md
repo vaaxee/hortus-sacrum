@@ -60,7 +60,7 @@ Date : 11 décembre 2026. Chantier : `claude/examen-particulier`. Conception : `
 | **CXXXIV** | **Orgueil II** | Des sentiments qu'un chrétien doit avoir de l'orgueil | 772 | L |
 | **CXXXV** | **Vanité I** | De la vanité | 773 | L |
 | **CXXXVI** | **Vanité II** | De la vanité | 774 | L |
-| **CXXXVII** | | De l'ambition | 775 | A |
+| **CXXXVII** | | De l'ambition | 775 | L (lu au lot 3) |
 | **CXXXVIII** | | De la présomption et bonne opinion de soi-même | 776 | L |
 | CXXXIX | Modestie I | De la modestie chrétienne en général | 778 | L |
 | CXL | Modestie II | De l'estime que nous en devons faire | 779 | L |
@@ -146,8 +146,8 @@ Toussaint (1), Commémoration des morts (2), Présentation de la sainte Vierge (
 
 Les 108 examens XCIX-CCVI se répartissent ainsi, sans compter le supplément :
 
-- **L** : 88 (CXVI lu au lot 2), plus les 3 prières finales ;
-- **A** : 14 ;
+- **L** : 89 (CXVI et CXXXVII lus aux lots 2 et 3), plus les 3 prières finales ;
+- **A** : 13 ;
 - **C** : 6 (CXLI, CXLV, CXLIX, CL, CLXXXIX, CXC).
 
 ## Ordre de transcription proposé
@@ -194,6 +194,13 @@ vérifiées sur le scan : CX 740, CXI 741, CXII 742, CXIII 744, CXIV 745, CXV 74
 CXIX 752 (fin col. 753). Les titres du corps diffèrent parfois de la table (CX : « Que nous devons l'aimer comme
 nous-mêmes » ; CXIV : « Comment nous devons supporter ses défauts ») : les données suivent le corps. CXVI parle des
 « frères » au sens des Chrétiens entre eux : statut L. Vues archive.org : n377 = col. 739-740 (deux colonnes par vue).
+
+## Lot 3 (11 décembre 2026)
+
+CXXV à CXXXVIII transcrits et relus sur l'image (`decisions_humilite.txt`, `decisions_orgueil.txt`). Colonnes vérifiées
+sur le scan : CXXV 760, CXXVI 761, CXXVII 762, CXXVIII 764, CXXIX 765, CXXX 766, CXXXI 768, CXXXII 769, CXXXIII 770,
+CXXXIV 772, CXXXV 773, CXXXVI 774, CXXXVII 775, CXXXVIII 776 (fin col. 778). CXXXVII (ambition) lu : il vaut pour tout
+chrétien (honneurs, places, distinctions) : statut L. Vues n387-n396.
 
 ## Étape suivante prévue avant le lot 2 (fait, ci-dessus)
 

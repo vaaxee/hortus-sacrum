@@ -34,8 +34,22 @@ EXAMENS = [
     ('CXVII', 'charite-marques'),
     ('CXVIII', 'charite-defauts'),
     ('CXIX', 'charite-amour-ennemis'),
+    ('CXXV', 'humilite-en-general'),
+    ('CXXVI', 'humilite-estime-amour'),
+    ('CXXVII', 'humilite-connaissance-de-soi'),
+    ('CXXVIII', 'humilite-s-estimer-peu'),
+    ('CXXIX', 'humilite-aimer-son-abjection'),
+    ('CXXX', 'humilite-se-traiter-avec-mepris'),
+    ('CXXXI', 'humilite-abjection-connue'),
+    ('CXXXII', 'humilite-se-plaire-au-mepris'),
+    ('CXXXIII', 'orgueil-en-general'),
+    ('CXXXIV', 'orgueil-sentiments-du-chretien'),
+    ('CXXXV', 'orgueil-vanite-1'),
+    ('CXXXVI', 'orgueil-vanite-2'),
+    ('CXXXVII', 'orgueil-ambition'),
+    ('CXXXVIII', 'orgueil-presomption'),
 ]
-GROUPES = {'charite': 'Charité envers le prochain'}
+GROUPES = {'charite': 'Charité envers le prochain', 'humilite': 'Humilité', 'orgueil': 'Orgueil'}
 ROMAINS = dict(I=1, V=5, X=10, L=50, C=100, D=500, M=1000)
 
 

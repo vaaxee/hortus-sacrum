@@ -1,0 +1,17 @@
+#id CXXVII
+#col 762-763
+#serie IIIᵉ de l'humilité.
+#titre De la connaissance de soi-même, qui est le grand fondement de cette vertu.
+@P1 Adorons Notre-Seigneur Jésus-Christ, qui, tout rempli qu'il est de ses grandeurs, des perfections et des richesses de Dieu son Père, se regarde néanmoins comme un néant, en qualité d'homme, et avoue hautement par son Prophète qu'il n'est rien selon son humanité devant sa Majesté souveraine : *Et substantia mea tanquam nihilum ante te.* (*Psal.* XXXVIII, 6.) Que cette connaissance et cet aveu de son néant sont admirables ! Rien de plus digne de nos respects.
+@P2 Examinons si nous nous connaissons bien nous-mêmes, et si nous faisons assez d'attention à ce que nous sommes dans notre fond.
+@Q Sommes-nous persuadés que notre véritable origine est le néant, et que le néant est notre unique partage ?
+@Q Que l'être que Dieu nous a donné en nous retirant de cet abîme est si fragile, et que nous en sommes si peu les maîtres, que nous retournerions dans ce même néant, si à tous moments sa toute-puissance ne nous soutenait ?
+@Q Que nous sommes dans une indigence universelle, dans la dernière faiblesse, dans un état d'abjection digne de tout mépris ?
+@Q Que de nous-mêmes nous n'avons rien, nous ne sommes rien, nous ne pouvons rien, non pas même avoir une bonne pensée ?
+@Q+ *Non sumus sufficientes cogitare aliquid ex nobis, quasi ex nobis.* (*II Cor.* III, 5.)
+@Q Qu'ayant offensé Dieu, nous avons été réduits par notre péché au-dessous du néant, puisque le péché ajoute au néant la rébellion contre Dieu, et que le pécheur n'est autre chose qu'un néant rebelle et armé contre sa divine Majesté ? *Nihil rebelle et in Deum armatum.* (S. Ambr.)
+@Q Que nous étant révoltés contre notre Souverain, nous méritons d'être privés de toutes ses grâces, et d'être abandonnés aux désirs les plus corrompus, aux passions les plus honteuses, aux crimes les plus abominables, à la plus cruelle persécution des démons ?
+@Q Que la corruption qui est en nous est si grande, nos inclinations si déréglées, nos passions si violentes, et notre pente au mal si universelle, qu'à peine faisons-nous une bonne action où il ne se trouve quelque défaut ?
+@Q Enfin, avons-nous cru avec un célèbre concile, que nous n'avons de nous-mêmes que mensonge et péché [105] ; et que, quelque apparence de richesses que nous ayons, nous ne sommes au fond que des misérables ? *Dicis quod dives sum, et locupletatus, et nullius egeo : et nescis quia tu es miser, et miserabilis, et pauper, et cæcus, et nudus.* (*Apoc.* III, 17.)
+@P3 Mon Dieu, puisque dans le sentiment des saints, il n'y a point de solide humilité sans la connaissance de soi-même, exaucez en ma faveur, la prière que vous faisait autrefois saint Augustin, et que je vous fais aujourd'hui avec instance : *Noverim te, noverim me* (Aug., *Soliloq.*, lib. II) : Mon Dieu, faites que je connaisse ce que vous êtes : mon Dieu, faites que je connaisse ce que je suis.
+@N 105 *Nemo habet de suo nisi mendacium et peccatum.* (*Conc. Arausic.* II, c. 22.)
