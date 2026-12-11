@@ -199,10 +199,14 @@ Fin de chaque lot : mettre à jour `SOURCES_UTILISEES.md`, `docs/REPRISE.md` et 
 
 Le lot 2 est de loin le plus long : environ 340 colonnes de Migne. L'interface (lots 4 à 6) peut avancer dès que la première série est transcrite.
 
-## 9. Questions à trancher
+## 9. Décisions de l'utilisateur (11 décembre 2026)
 
-1. **Édition de base** : Migne 1857 (recommandé), 1811, ou 1730 ?
-2. **Ordre des séries** à transcrire : commencer par la **charité envers le prochain** et l'**humilité / orgueil** (recommandé pour le profil de l'utilisateur), ou suivre l'ordre du livre ?
-3. **Place du soir** : après la rubrique de l'examen général, avant « Me voici, Seigneur » (recommandé), ou en fin de prière du soir ?
-4. **Lien avec Temperamentum** : suggestions par tempérament (§ 7, option 1) ou choix libre ?
-5. **Manuel du chrétien** : ajouter sa page sur l'examen particulier et les pénitences conditionnelles (§ 3.2) ?
+Réponse : « je valide toute tes recommandations / pour le 4 choix libre mais on commence par ceux du tempérament / 5 oui ».
+
+1. **Édition de base** : Migne 1857 (*Œuvres complètes de Tronson*, t. II, col. 581-920), relue contre le scan. Les éditions 1811 et 1730 ne servent qu'au contrôle.
+2. **Ordre des séries** : d'abord la **charité envers le prochain**, puis l'**humilité** et l'**orgueil**. Le reste suit.
+3. **Place du soir** : après la rubrique de l'examen général, avant « Me voici, Seigneur ».
+4. **Choix de l'examen** : libre. L'utilisateur peut prendre n'importe quel examen transcrit. Mais la transcription commence par les examens qui répondent aux défauts du tempérament, et l'écran de choix les propose en tête (§ 7, sans requête réseau).
+5. **Manuel du chrétien** : oui, sa page sur l'examen particulier et les pénitences conditionnelles est ajoutée (§ 3.2).
+
+Lot 1 (inventaire) : `docs/audits/TRONSON_INVENTAIRE_2026-12-11.md`.
