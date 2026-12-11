@@ -83,6 +83,7 @@ Ce sont des textes courts, en tête de la page, repliables.
 
 - **Saint Ignace, *Exercices spirituels*, n° 24-31** (examen particulier : trois temps, deux examens, quatre additions).
   - Traduction Jennesseaux, Paris, Gigord, 1913, archive.org `exercicesspirit00igna`.
+    *Faite le 11 déc. sur une autre traduction* : P. Paul Debuchy, Paris, Lethielleux, imprimatur 1910, archive.org `exercicesspiritu00igna`, p. 31-34 (le scan exploitable).
   - Une transcription existe (livres-mystiques.com, « édition libre de tout droit », 2005). Elle est à **contrôler sur le scan** avant usage, selon la règle « éviter l'OCR quand une transcription propre existe ».
 - **En option** : le *Manuel du chrétien* (Toulouse, 1793 ; réimpr. Québec, 1813, archive.org `manuelduchrtieno00unse`), « VIe remède : l'examen » et « pénitences conditionnelles » (p. 228-229). C'est la pratique de l'examen particulier écrite **pour les laïcs**.
 
