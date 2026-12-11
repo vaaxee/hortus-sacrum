@@ -70,6 +70,14 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
 
+## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
+
+Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de
+Tronson, t. II de Migne) et lot 2 (CX-CXIX, charité envers le prochain, `data/examens/tronson.json`) faits. **Suite** :
+humilité CXXV-CXXXII, orgueil CXXXIII-CXXXVIII (même chaîne : vues archive.org, Tesseract par colonne, décisions sur
+l'image, `engine/recueils/tronson1857/`), puis la méthode d'Ignace et la page du *Manuel du chrétien*, puis le
+branchement (Dexie v5, programme, écrans : lots 4 à 7). `data/examens/` n'est pas encore copié par `app/scripts/seed.mjs`.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.

@@ -1,0 +1,125 @@
+"""Tronson, *Examens particuliers sur divers sujets*, dans *Œuvres complètes de M. Tronson*, t. II, Paris, Migne,
+1857 (archive.org uvrescompltesd02tron). Transcription en double lecture (OCR archive.org + Tesseract), chaque écart
+tranché sur l'image : decisions_*.txt. Inventaire : docs/audits/TRONSON_INVENTAIRE_2026-12-11.md.
+Conception : docs/conception/EXAMEN_PARTICULIER_2026-12-11.md (§ 4.1).
+
+Usage : python3 -I engine/recueils/tronson1857/construire.py
+Lit texte/*.txt et écrit data/examens/tronson.json.
+
+Balisage de texte/<N>.txt (une ligne par paragraphe imprimé, texte mot pour mot, italique entre *…*,
+appels de note [n]) :
+  #id #col #serie #titre   en-tête (numéro, colonnes de Migne, sous-titre de série, titre)
+  @P1                       premier point (adoration)
+  @P2                       entrée du deuxième point ; @P2+ : phrase imprimée après les questions
+  @Q                        paragraphe de questions ; s'il commence par « n. », il ouvre le numéro n du livre
+  @Q+                       paragraphe qui continue la question précédente (même numéro)
+  @P3                       troisième point (résolution)
+  @N n                      note n du bas de colonne
+Un deuxième point sans numéros garde un élément par paragraphe imprimé : on ne découpe jamais au sens.
+"""
+import json, pathlib, re
+
+ICI = pathlib.Path(__file__).resolve().parent
+SORTIE = ICI.parents[2] / 'data/examens/tronson.json'
+
+# ordre du livre, identifiant stable, série
+EXAMENS = [
+    ('CX', 'charite-comme-soi-meme'),
+    ('CXI', 'charite-amour-pur'),
+    ('CXII', 'charite-amour-tendre'),
+    ('CXIII', 'charite-amour-fort'),
+    ('CXIV', 'charite-supporter-defauts'),
+    ('CXV', 'charite-union-chretiens'),
+    ('CXVI', 'charite-entretenir-union'),
+    ('CXVII', 'charite-marques'),
+    ('CXVIII', 'charite-defauts'),
+    ('CXIX', 'charite-amour-ennemis'),
+]
+GROUPES = {'charite': 'Charité envers le prochain'}
+ROMAINS = dict(I=1, V=5, X=10, L=50, C=100, D=500, M=1000)
+
+
+def romain(s):
+    n = 0
+    for a, b in zip(s, s[1:] + ' '):
+        v = ROMAINS[a]
+        n += -v if b != ' ' and ROMAINS[b] > v else v
+    return n
+
+
+def lire(num, slug):
+    tete, p1, p2, apres, questions, p3, notes = {}, [], [], [], [], [], {}
+    for ligne in (ICI / 'texte' / f'{num}.txt').read_text(encoding='utf-8').splitlines():
+        if not ligne.strip():
+            continue
+        balise, _, reste = ligne.partition(' ')
+        if balise.startswith('#'):
+            tete[balise[1:]] = reste
+        elif balise == '@P1':
+            p1.append(reste)
+        elif balise == '@P2':
+            p2.append(reste)
+        elif balise == '@P2+':
+            apres.append(reste)
+        elif balise == '@Q':
+            m = re.match(r'(\d+)\. (.*)', reste)
+            questions.append({'n': int(m[1]) if m else None, 'corps': m[2] if m else reste})
+        elif balise == '@Q+':
+            questions[-1]['corps'] += '\n\n' + reste
+        elif balise == '@P3':
+            p3.append(reste)
+        elif balise == '@N':
+            n, _, t = reste.partition(' ')
+            notes[n] = t
+        else:
+            raise SystemExit(f'{num} : balise inconnue {balise}')
+    assert tete['id'] == num, num
+    numerote = any(q['n'] for q in questions)
+    if numerote:
+        assert all(q['n'] for q in questions), f'{num} : numéros mêlés'
+        assert [q['n'] for q in questions] == list(range(1, len(questions) + 1)), f'{num} : numérotation'
+    else:
+        for i, q in enumerate(questions, 1):
+            q['n'] = i
+    appels = re.findall(r'\[(\d+)\]', ' '.join(p1 + p2 + [q['corps'] for q in questions] + apres + p3))
+    assert sorted(appels) == sorted(notes), f'{num} : appels {appels} / notes {list(notes)}'
+    ex = {
+        'id': f'tronson:{slug}',
+        'numero': num,
+        'rang': romain(num),
+        'titre': tete['titre'],
+        'groupe': GROUPES[slug.split('-')[0]],
+        'serie': tete['serie'],
+        'colonnes': tete['col'],
+        'adoration': '\n\n'.join(p1),
+        'intro_questions': '\n\n'.join(p2),
+        'questions_numerotees': numerote,
+        'questions': questions,
+        'resolution': '\n\n'.join(p3),
+        'notes': notes,
+    }
+    if apres:
+        ex['apres_questions'] = '\n\n'.join(apres)
+    return ex
+
+
+def main():
+    d = {
+        'source': {
+            'auteur': 'Louis Tronson',
+            'ouvrage': 'Examens particuliers sur divers sujets',
+            'edition': 'Œuvres complètes de M. Tronson, t. II, Paris, Migne, 1857',
+            'url': 'https://archive.org/details/uvrescompltesd02tron',
+            'methode': 'Double lecture (OCR archive.org, Tesseract), écarts tranchés sur l’image ; '
+                       'engine/recueils/tronson1857/decisions_*.txt',
+        },
+        'examens': [lire(n, s) for n, s in EXAMENS],
+    }
+    SORTIE.parent.mkdir(parents=True, exist_ok=True)
+    SORTIE.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    for e in d['examens']:
+        print(e['numero'], e['id'], len(e['questions']), 'questions')
+
+
+if __name__ == '__main__':
+    main()

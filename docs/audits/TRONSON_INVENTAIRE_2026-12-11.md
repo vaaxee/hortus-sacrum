@@ -36,10 +36,10 @@ Date : 11 décembre 2026. Chantier : `claude/examen-particulier`. Conception : `
 | **CX** | **Charité envers le prochain I** | Que nous devons aimer notre prochain comme nous-mêmes | 740 | L |
 | **CXI** | **II** | Que nous devons l'aimer d'un amour pur, comme Jésus-Christ nous a aimés | 741 | L |
 | **CXII** | **III** | Que nous devons l'aimer d'un amour tendre, à l'exemple de Notre-Seigneur | 742 | L |
-| **CXIII** | **IV** | Que nous devons l'aimer d'un amour fort, à l'exemple de Notre-Seigneur | 74? | L |
-| **CXIV** | **V** | Comme nous devons supporter ses défauts | 745 ? | L |
+| **CXIII** | **IV** | Que nous devons l'aimer d'un amour fort, à l'exemple de Notre-Seigneur | 744 | L |
+| **CXIV** | **V** | Comme nous devons supporter ses défauts | 745 | L |
 | **CXV** | **VI** | De l'union que la charité doit opérer entre les chrétiens | 746 | L |
-| **CXVI** | **VII** | Que nous devons entretenir l'union entre nos frères | 748 | A |
+| **CXVI** | **VII** | Que nous devons entretenir l'union entre nos frères | 748 | L (lu au lot 2) |
 | **CXVII** | **VIII** | Des véritables marques de cette vertu | 749 | L |
 | **CXVIII** | **IX** | De quelques défauts contre cette vertu | 751 | L |
 | **CXIX** | **X** | De l'amour des ennemis | 752 | L |
@@ -146,8 +146,8 @@ Toussaint (1), Commémoration des morts (2), Présentation de la sainte Vierge (
 
 Les 108 examens XCIX-CCVI se répartissent ainsi, sans compter le supplément :
 
-- **L** : 87, plus les 3 prières finales ;
-- **A** : 15 ;
+- **L** : 88 (CXVI lu au lot 2), plus les 3 prières finales ;
+- **A** : 14 ;
 - **C** : 6 (CXLI, CXLV, CXLIX, CL, CLXXXIX, CXC).
 
 ## Ordre de transcription proposé
@@ -187,7 +187,15 @@ D'après les décisions du 11 décembre (§ 9 de la conception) :
 
 XLII-XLV (examen de conscience, **XLV : de l'examen particulier** lui-même), XLVI-XLIX (sacrement de pénitence), LVIII (assister à la messe), LIX-LXIII (communion), LXIV (visite au saint Sacrement), LXV-LXVII (lecture spirituelle, Écriture, parole de Dieu), LXXII-LXXV (chapelet, sainte Vierge, anges gardiens), LXXVIII-LXXXI (conversations). **XLV** serait une bonne introduction à l'écran de choix, si l'utilisateur étend le périmètre.
 
-## Prochaine étape (lot 2)
+## Lot 2 (11 décembre 2026)
+
+CX à CXIX transcrits et relus sur l'image : `data/examens/tronson.json`, `engine/recueils/tronson1857/`. Colonnes
+vérifiées sur le scan : CX 740, CXI 741, CXII 742, CXIII 744, CXIV 745, CXV 746, CXVI 748, CXVII 749, CXVIII 751,
+CXIX 752 (fin col. 753). Les titres du corps diffèrent parfois de la table (CX : « Que nous devons l'aimer comme
+nous-mêmes » ; CXIV : « Comment nous devons supporter ses défauts ») : les données suivent le corps. CXVI parle des
+« frères » au sens des Chrétiens entre eux : statut L. Vues archive.org : n377 = col. 739-740 (deux colonnes par vue).
+
+## Étape suivante prévue avant le lot 2 (fait, ci-dessus)
 
 1. Télécharger les images des colonnes 740-777 (Migne).
 2. Contrôler titres et colonnes.

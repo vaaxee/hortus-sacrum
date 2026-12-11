@@ -1,0 +1,16 @@
+#id CXIV
+#col 745-746
+#serie Vᵉ de la charité envers le prochain.
+#titre Comment nous devons supporter ses défauts.
+@P1 Adorons Notre-Seigneur, supportant avec une douceur extrême et une patience infatigable les défauts, les imperfections et les grossièretés de ceux avec qui il conversait. Admirons comme il souffre encore tous les jours les nôtres avec tant de bonté. Remercions-le de ce grand amour qu'il a pour nous, et de ce bel exemple de charité qu'il nous donne. *Si sic Deus dilexit nos, et nos debemus alterutrum diligere.* (*I Joan.* IV, 11.)
+@P2 Examinons comment nous supportons les infirmités et les défauts du prochain.
+@Q Les avons-nous supportés avec toute la patience et toute la douceur avec laquelle nous désirons qu'on supporte les nôtres ?
+@Q N'en avons-nous point témoigné quelquefois trop de peine, et cette peine n'a-t-elle point été jusqu'à nous faire retirer de la compagnie de nos frères, et à éviter ensuite les occasions de nous trouver avec eux ?
+@Q Avons-nous tâché de vaincre l'opposition que nous ressentons pour leur humeur trop gaie ou trop mélancolique, pour leur naturel trop facile ou trop austère, pour leur manière d'agir trop lente ou trop brusque ?
+@Q Au lieu d'excuser leurs défauts, de couvrir, autant que nous avons pu, leurs imperfections, et d'agir toujours avec eux comme si nous ne nous en apercevions pas ; ne leur avons-nous point fait confusion devant le monde, jusqu'à les en reprendre hautement et en faire le sujet de nos plaisanteries ?
+@Q Ne leur avons-nous point parlé trop librement de leurs infirmités corporelles ou spirituelles, de leur rusticité, de leur légèreté, de leur zèle indiscret, de leur entêtement, de leur lâcheté et de leur peu de talents ?
+@Q Ne les avons-nous point insultés quand ils ont fait quelques fautes, relevant leurs bévues, faisant remarquer leurs méprises, et contrefaisant ce qu'il y a de défectueux dans leurs gestes, dans leur prononciation, dans leur démarche ?
+@Q N'avons-nous point regardé comme une charge trop pesante de nous voir obligés quelquefois d'écouter les plaintes des affligés, d'essuyer le chagrin des malades, de souffrir les importunités des scrupuleux ?
+@Q Enfin, sommes-nous résolus de suivre inviolablement, en toutes sortes d'occasions, cette grande règle que nous donne l'Apôtre, de supporter les défauts les uns des autres ; ce qu'il appelle la loi de Jésus-Christ ? *Alter alterius onera portate, et sic adimplebitis legem Christi.* (*Galat.* VI, 2.) *Supportantes invicem in charitate.* (*Ephes.* IV, 2.)
+@P3 O mon Dieu, qui me supportez depuis si longtemps, que j'ai grand sujet de craindre que vous ne vous lassiez enfin de mes misères, puisque je me lasse si aisément de celles des autres ! Je vous demande pardon de mon peu de charité [95]. Je fais dessein, secouru de votre grâce, de supporter les défauts de mon prochain, quelque peine et quelque opposition que j'y sente, suivant l'avis que m'en donne votre Apôtre : *Debemus imbecillitates infirmorum sustinere, et non nobis placere.* (*Rom.* XV, 1.)
+@N 95 *Patientiam habe in me.* (*Matth.* XVIII, 26.)
