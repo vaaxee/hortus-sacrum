@@ -24,7 +24,8 @@ export const COLLECTIONS = [
 	'notes',
 	'coches',
 	'faits',
-	'versions'
+	'versions',
+	'examens'
 ] as const;
 export type Collection = (typeof COLLECTIONS)[number];
 

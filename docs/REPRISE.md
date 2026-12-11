@@ -78,6 +78,13 @@ orgueil) faits : 24 examens dans `data/examens/tronson.json` (chaîne : vues arc
 sur l'image, `engine/recueils/tronson1857/`). Méthode d'Ignace (trad. Debuchy 1910, p. 31-34 : `ignace:examen-particulier`,
 `ignace:quatre-additions`) et *Manuel du chrétien* (Québec 1813, p. 228-230 : `manuel1813:examen`,
 `manuel1813:penitences-conditionnelles`) faits, dans `data/prieres/sources.json` (partie « Examen particulier »).
+**Lot 4 fait** : table Dexie v5 `examens` (un combat par
+examen choisi, un seul actif), collection synchronisée `examens`, sauvegarde ; logique pure du carnet
+`app/src/lib/examen/carnet.ts` (comptes midi/soir, + et −, semaines, quatre comparaisons d'Ignace, archivage, questions
+retirées de l'édition) et tests ; migration `supabase/migrations/20261211200000_collections_programme_examens.sql`
+**appliquée** le 11 déc. Elle répare aussi un défaut : la collection `programme`, synchronisée depuis la PR #160,
+était refusée par le serveur, ce qui faisait échouer toute la synchronisation dès qu'un réglage du programme existait.
+Un test vérifie désormais que la dernière contrainte des migrations couvre `COLLECTIONS`.
 **Suite** : le branchement (Dexie v5, programme, écrans : lots 4 à 7) ; les autres examens (patience, douceur, mortification…) au
 fil des demandes. `data/examens/` n'est pas encore copié par `app/scripts/seed.mjs`.
 
