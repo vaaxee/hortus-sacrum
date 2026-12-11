@@ -196,6 +196,12 @@ Il n'y a **pas de liaison réseau** : Temperamentum s'interdit toute requête. D
 | 6 | Écrans (choix, sélection, carnet) ; e2e Playwright (choisir un examen, cocher 3 questions, ma résolution, compter midi et soir, recharger, hors ligne) | chaîne `hortus-qa` |
 | 7 | Suggestions par tempérament (si l'option 1 du § 7 est retenue) | — |
 
+**État (11 déc. 2026)** : lots 1 à 6 faits ; lot 7 en attente (la correspondance tempérament → examens reste à
+valider). Écarts de réalisation : l'Angélus visé est celui de `heure: "12:00"` ; l'entrée est désactivée par le champ
+`inactive_par_defaut` et réactivée par le réglage `actif` de la surcouche, sans nouvelle règle `Quand` ; les insertions
+sont une sorte de section `examen` rendue depuis la surcouche. Pas encore faits : la ligne de l'examen dans
+`/historique` (§ 6.4) et l'essai hors ligne de l'e2e (le rechargement est vérifié).
+
 Fin de chaque lot : mettre à jour `SOURCES_UTILISEES.md`, `docs/REPRISE.md` et `A_FOURNIR.md` (colonnes illisibles).
 
 Le lot 2 est de loin le plus long : environ 340 colonnes de Migne. L'interface (lots 4 à 6) peut avancer dès que la première série est transcrite.

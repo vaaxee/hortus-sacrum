@@ -5,6 +5,8 @@
 	import { etat, regleEnClair, versIso, type Etat } from '#lib/pratiques.ts';
 	import { importerPlan } from '#lib/seed.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
+	import { actif, type CombatExamen } from '#lib/examen/carnet.ts';
+	import { chargerExamens, type Examen } from '#lib/examen/donnees.ts';
 	import type { Programme } from '#lib/programme/types.ts';
 	import type { Fait, Pratique, Texte } from '#lib/types.ts';
 
@@ -73,6 +75,15 @@
 	const quand = (e: Etat) =>
 		!e.prochaine ? '' : e.prochaine.date === aujourdhui ? 'aujourd’hui' : `prochain jour : ${dateCourte(e.prochaine.date)}`;
 
+	// examen particulier (docs/conception/EXAMEN_PARTICULIER_2026-12-11.md) : l'examen en cours, ou de quoi en choisir un
+	const combats = vivant(() => db.examens.toArray(), [] as CombatExamen[]);
+	let examens = $state.raw<Examen[]>([]);
+	chargerExamens().then((r) => (examens = r?.examens ?? []));
+	const examenEnCours = $derived.by(() => {
+		const c = actif($combats);
+		return c ? (examens.find((e) => e.id === c.examenId)?.titre ?? c.examenId) : null;
+	});
+
 	let message = $state('');
 	async function reprendrePlan() {
 		const n = await importerPlan();
@@ -118,6 +129,25 @@
 			{:else}
 				<li class="vide petit">Aucune série en cours.</li>
 			{/each}
+		</ul>
+	</section>
+
+	<section>
+		<div class="tete-section">
+			<Ornement nom="grecque" />
+			<h2>Examen particulier</h2>
+		</div>
+		<ul class="reglee">
+			<li>
+				<a href="/examen">
+					<span class="titre">{examenEnCours ?? 'Choisir un examen'}</span>
+					<span class="detail"
+						>{examenEnCours
+							? 'en cours : résolution le matin, comptes à midi et le soir'
+							: 'saint Ignace et les examens de Tronson : une vertu à acquérir, un défaut à combattre'}</span
+					>
+				</a>
+			</li>
 		</ul>
 	</section>
 

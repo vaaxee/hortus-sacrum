@@ -37,6 +37,11 @@ for (const f of readdirSync(join(racine, 'data', 'ecriture'))) {
 for (const f of readdirSync(join(racine, 'data', 'calendar'))) {
 	compact(join(racine, 'data', 'calendar', f), join(cible, 'calendar', f));
 }
+// examens particuliers de Tronson (engine/recueils/tronson1857, docs/conception/EXAMEN_PARTICULIER_2026-12-11.md)
+mkdirSync(join(cible, 'examens'), { recursive: true });
+for (const f of readdirSync(join(racine, 'data', 'examens'))) {
+	if (f.endsWith('.json')) compact(join(racine, 'data', 'examens', f), join(cible, 'examens', f));
+}
 // recueils de méditations et de lectures, découpés par jour (data/recueils/*.json)
 mkdirSync(join(cible, 'recueils'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'recueils'))) {
