@@ -1032,3 +1032,59 @@ describe('prière de trente jours à la sainte Vierge (Précieux-Sang 1890), au 
 		expect(textesDe(calculer('2027-05-12'), ID)).toEqual(['precieuxsang1890:priere-trente-jours']);
 	});
 });
+
+describe('examen particulier (décisions du 11 déc. 2026)', () => {
+	const DATE = '2027-01-12';
+	const sansCombat = calculer(DATE);
+	const avecCombat = calculer(DATE, PROGRAMME, { examenActif: true });
+	const examens = (jr: Journee, id: string) => (ligne(jr, id)?.sections ?? []).filter((s) => s.genre === 'examen');
+
+	it('rien dans la journée tant qu’aucun examen n’est choisi', () => {
+		for (const l of sansCombat.lignes) {
+			expect(
+				l.sections.some((s) => s.genre === 'examen'),
+				l.id
+			).toBe(false);
+			expect(l.invites, l.id).not.toContain('prog:examen-particulier');
+		}
+		expect(vaut({ examen_actif: true }, { date: DATE })).toBe(false);
+		expect(vaut({ examen_actif: false }, { date: DATE })).toBe(true);
+		expect(vaut({ examen_actif: true }, { date: DATE, examen_actif: true })).toBe(true);
+	});
+
+	it('le matin, la résolution au point des intentions, avant le champ des intentions particulières', () => {
+		const s = ligne(avecCombat, 'prog:priere-du-matin')!.sections;
+		const i = s.findIndex((x) => x.genre === 'examen');
+		expect(s[i]).toMatchObject({ genre: 'examen', examen: 'matin', origine: 'prog:examen-particulier' });
+		expect(s.findIndex((x) => x.genre === 'champ')).toBe(i + 1);
+		expect(ligne(avecCombat, 'prog:priere-du-matin')!.invites).toContain('prog:examen-particulier');
+	});
+
+	it('à midi seulement, le premier compte après l’oraison de l’Angélus', () => {
+		const e = examens(avecCombat, 'prog:angelus');
+		expect(e).toEqual([{ genre: 'examen', examen: 'midi', origine: 'prog:examen-particulier', heure: '12:00' }]);
+	});
+
+	it('le soir, le second compte juste avant « Me voici, Seigneur, tout couvert de confusion », une seule fois', () => {
+		const s = ligne(avecCombat, 'prog:priere-du-soir')!.sections;
+		expect(s.filter((x) => x.genre === 'examen')).toHaveLength(1);
+		const i = s.findIndex((x) => x.genre === 'examen');
+		expect(s[i].examen).toBe('soir');
+		const avant = s[i - 1];
+		const apres = s[i + 1];
+		expect(avant.texte).toBe('paroissien:priere-du-soir');
+		expect(apres.texte).toBe('paroissien:priere-du-soir');
+		expect(apres.suite).toBe(true);
+		expect(extraire(corps('paroissien:priere-du-soir')!, apres.extrait)!.startsWith('Me voici, Seigneur, tout couvert de confusion')).toBe(
+			true
+		);
+		expect(extraire(corps('paroissien:priere-du-soir')!, avant.extrait)).not.toContain('Me voici, Seigneur');
+	});
+
+	it('sans combat, la prière du soir se lit d’un seul tenant jusqu’au Symbole', () => {
+		const s = ligne(sansCombat, 'prog:priere-du-soir')!.sections.filter((x) => x.texte === 'paroissien:priere-du-soir');
+		const texte = s.map((x) => extraire(corps('paroissien:priere-du-soir')!, x.extrait)).join('\n\n');
+		expect(texte).toContain('Me voici, Seigneur, tout couvert de confusion');
+		expect(texte.indexOf('## Le Symbole des Apôtres')).toBeGreaterThan(texte.indexOf('Me voici'));
+	});
+});

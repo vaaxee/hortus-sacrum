@@ -85,7 +85,12 @@ retirées de l'édition) et tests ; migration `supabase/migrations/2026121120000
 **appliquée** le 11 déc. Elle répare aussi un défaut : la collection `programme`, synchronisée depuis la PR #160,
 était refusée par le serveur, ce qui faisait échouer toute la synchronisation dès qu'un réglage du programme existait.
 Un test vérifie désormais que la dernière contrainte des migrations couvre `COLLECTIONS`.
-**Suite** : le branchement (Dexie v5, programme, écrans : lots 4 à 7) ; les autres examens (patience, douceur, mortification…) au
+**Lot 5 fait** : entrée `prog:examen-particulier`
+(`data/programme/programme.json`), présente seulement quand un combat est en cours ce jour-là (condition
+`quand.examen_actif`, fournie par `Contexte.examenActif` ← `combatDuJour`) ; sections de genre `examen` : `matin` au point
+`intentions` de la prière du matin, `midi` après l'oraison de l'Angélus de 12 h, `soir` au point `examen-particulier`
+coupé dans la prière du soir avant « Me voici, Seigneur, tout couvert de confusion » ; tests dans `journee.test.ts`.
+**Suite** : les écrans (lot 6 : choix, sélection, carnet, rendu du genre `examen` dans `/pratique/[id]`), puis (Dexie v5, programme, écrans : lots 4 à 7) ; les autres examens (patience, douceur, mortification…) au
 fil des demandes. `data/examens/` n'est pas encore copié par `app/scripts/seed.mjs`.
 
 ## Reste à faire
