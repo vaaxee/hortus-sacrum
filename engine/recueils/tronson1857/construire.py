@@ -14,7 +14,7 @@ appels de note [n]) :
   @Q                        paragraphe de questions ; s'il commence par « n. », il ouvre le numéro n du livre
   @Q+                       paragraphe qui continue la question précédente (même numéro)
   @P3                       troisième point (résolution)
-  @N n                      note n du bas de colonne
+  @N n                      note n du bas de colonne (« 142∗ » : note étoilée de Migne, imprimée « 142* » ; signe U+2217 pour ne pas ouvrir d'italique)
 Un deuxième point sans numéros garde un élément par paragraphe imprimé : on ne découpe jamais au sens.
 """
 import json, pathlib, re
@@ -48,8 +48,12 @@ EXAMENS = [
     ('CXXXVI', 'orgueil-vanite-2'),
     ('CXXXVII', 'orgueil-ambition'),
     ('CXXXVIII', 'orgueil-presomption'),
+    ('CC', 'paresse-oisivete'),
+    ('CCIII', 'paresse-emploi-du-temps'),
+    ('CCVI', 'paresse-tiedeur'),
 ]
-GROUPES = {'charite': 'Charité envers le prochain', 'humilite': 'Humilité', 'orgueil': 'Orgueil'}
+GROUPES = {'charite': 'Charité envers le prochain', 'humilite': 'Humilité', 'orgueil': 'Orgueil',
+           'paresse': 'Paresse et tiédeur'}
 ROMAINS = dict(I=1, V=5, X=10, L=50, C=100, D=500, M=1000)
 
 
@@ -95,7 +99,7 @@ def lire(num, slug):
     else:
         for i, q in enumerate(questions, 1):
             q['n'] = i
-    appels = re.findall(r'\[(\d+)\]', ' '.join(p1 + p2 + [q['corps'] for q in questions] + apres + p3))
+    appels = re.findall(r'\[(\d+∗?)\]', ' '.join(p1 + p2 + [q['corps'] for q in questions] + apres + p3))
     assert sorted(appels) == sorted(notes), f'{num} : appels {appels} / notes {list(notes)}'
     ex = {
         'id': f'tronson:{slug}',

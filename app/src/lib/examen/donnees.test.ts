@@ -52,7 +52,7 @@ describe('examens de Tronson (data/examens/tronson.json)', () => {
 				...[e.apres_questions ?? []].flat(),
 				e.resolution
 			].join(' ');
-			const appels = new Set([...texte.matchAll(/\[(\d+)\]/g)].map((m) => m[1]));
+			const appels = new Set([...texte.matchAll(/\[(\d+∗?)\]/g)].map((m) => m[1]));
 			expect([...appels].sort(), e.id).toEqual(Object.keys(e.notes).sort());
 		}
 	});

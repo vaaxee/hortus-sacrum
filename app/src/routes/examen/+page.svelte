@@ -152,7 +152,10 @@
 		<section id="choix" class="choix">
 			<p class="petit"><a href="/examen#choisir">← Tous les examens</a></p>
 			<h2>{choisi.titre}</h2>
-			<p class="petit">{choisi.serie} · Tronson, examen {choisi.numero}, col. {choisi.colonnes}</p>
+			<p class="petit">
+				{#if choisi.serie}{choisi.serie} ·
+				{/if}Tronson, examen {choisi.numero}, col. {choisi.colonnes}
+			</p>
 			{#if enCours?.examenId === choisi.id}
 				<p class="petit statut">Examen en cours depuis le {dateLongue(enCours.debut)}.</p>
 			{/if}
@@ -357,8 +360,8 @@
 					<p class="petit">Une pente est une inclination à surveiller, non une faute. Tous les examens restent au choix ci-dessous.</p>
 				{:else}
 					<p class="petit">
-						Les examens qui répondent aux pentes de ce tempérament (paresse, tiédeur, négligence…) ne sont pas encore transcrits. Tous les
-						examens restent au choix ci-dessous.
+						Les examens qui répondent aux pentes de ce tempérament ne sont pas encore transcrits. Tous les examens restent au choix
+						ci-dessous.
 					</p>
 				{/if}
 			{/if}

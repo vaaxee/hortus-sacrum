@@ -1,0 +1,35 @@
+# Tronson, Examens particuliers (Migne, 1857, t. II, archive.org uvrescompltesd02tron). Même méthode que decisions_charite.txt :
+# lecture A archive.org (djvu.txt), lecture B Tesseract 5 (fra, --psm 6) par colonne, écarts tranchés sur l'image (zoom au besoin).
+# Règle commune : une lettre abîmée à l'impression est rétablie ; une vraie coquille est gardée.
+# Examens CC (oisiveté, col. 860-862), CCIII (emploi du temps, col. 865-866), CCVI (tiédeur, col. 869-870), vues n437-n442
+# (n437 = col. 859-860, deux colonnes par vue). Session claude/sweet-sagan-gn07m6, 12 déc. 2026 (partage : docs/REPRISE.md).
+# col. | forme A | forme B | retenue | raison
+860 | personres | personnes | personnes | image (zoom) : n abîmé
+861 | Ezech. xv1, 49 | xv1 | XVI, 49 | image
+861 | c. 25 | c. 25 | c. 23 | image (zoom) : 3 au haut plat, sans hampe
+861 | ambulantos | ambulantos | ambulantos | image (zoom) : o net, coquille de l'édition gardée (Vulgate : ambulantes)
+861 | oisiveité | — | oisiveté | image : pas de i
+861 | devastari | deva-stari | devastari | coupure de ligne
+862 | jéché | pćché | péché | image (zoom) : p abîmé
+862 | Gen. 1,45 | II, 15 | II, 15 | image (zoom) : 5 à hampe
+865 | CCI | CCIII | CCIII | image : titre « EXAMEN CCIII. »
+865 | remerciments | remercîments | remercîments | image : î imprimé
+865 | 4. Lorsqu'on | 1. | 1. | image : premier numéro de la liste
+865 | 5. On perd | 3. | 3. | suite des numéros ; même glyphe que l'appel (139)
+865 | taisant | faisant | faisant | image (zoom) : f abîmé (barre cassée)
+865 | ke passent | le | le | image
+865 (note 139) | c. $ | c. 8 | c. 8 | image
+865 | (159) | (139) | 139 | image (zoom) : même glyphe que le numéro 3 de la liste ; notes précédentes 100-109 (col. 750-778)
+866 | — | — | « Enfin, faire avec une intention… » rattaché au n° 5 (@Q+) | paragraphe non numéroté imprimé après le n° 5 ; on ne découpe ni ne numérote au sens
+866 | prx | prix | prix | image : i abîmé
+866 | restent; | restent ; | restent ; | image
+869 | — | — | « Elle se donne bien de garde… » : paragraphe à part | image : alinéa en retrait (Tesseract l'avait collé au précédent)
+869 | état'; | état ; | état ; | image : apostrophe parasite (tache)
+869 | mortifier, | mortifier; | mortifier ; | image (zoom) : point net au-dessus de la virgule
+869 | aue ce | que ce | que ce | image : q abîmé
+869 (note 142) | irpidus / tepidus | tepidus | tepidus | image (zoom) : t et e abîmés
+869 (note 142) | rec | nec | nec | image : n abîmé
+869 (note 142) | Apoc. 1, 15 | III, 15 | III, 15 | image (zoom) : 5 à hampe
+870 | (142) | (142*) | appel [142∗] | image : astérisque après 142 ; noté U+2217 pour que le rendu n'ouvre pas d'italique
+870 | Rom | Rom | *Rom* sans point | image (zoom, bord de page) : pas de point imprimé, gardé
+870 (note 142*) | Res gs mise-riæ | Res plena miseriæ | Res plena miseriæ | image

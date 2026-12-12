@@ -202,6 +202,15 @@ sur le scan : CXXV 760, CXXVI 761, CXXVII 762, CXXVIII 764, CXXIX 765, CXXX 766,
 CXXXIV 772, CXXXV 773, CXXXVI 774, CXXXVII 775, CXXXVIII 776 (fin col. 778). CXXXVII (ambition) lu : il vaut pour tout
 chrétien (honneurs, places, distinctions) : statut L. Vues n387-n396.
 
+## Examens du flegmatique (12 décembre 2026)
+
+CC (oisiveté), CCIII (emploi du temps) et CCVI (tiédeur) transcrits et relus sur l'image (`decisions_flegmatique.txt`),
+session `claude/sweet-sagan-gn07m6` (partage noté dans `docs/REPRISE.md`). Colonnes vérifiées sur le scan : CC 860
+(fin col. 862), CCIII 865 (fin col. 866), CCVI 869 (fin col. 870). Vues n437-n442. CCIII : cinq manières numérotées de
+perdre le temps, puis un alinéa « Enfin… » non numéroté, gardé avec le n° 5. CCVI : le deuxième point décrit la personne
+tiède en six alinéas (des marques, non des questions) : un élément par alinéa. Les trois sont proposés au flegmatique
+(pentes paresse, tiédeur, négligence de la table ci-dessus).
+
 ## Étape suivante prévue avant le lot 2 (fait, ci-dessus)
 
 1. Télécharger les images des colonnes 740-777 (Migne).

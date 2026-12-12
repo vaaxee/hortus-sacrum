@@ -59,8 +59,8 @@ export function parGroupe(examens: ExamenLivre[]): [string, ExamenLivre[]][] {
 }
 
 /** Retire les appels de note `[n]` d'un passage (les notes s'affichent à part). */
-export const sansAppels = (s: string) => s.replace(/\s*\[\d+\]/g, '');
+export const sansAppels = (s: string) => s.replace(/\s*\[\d+∗?\]/g, '');
 
 /** Appels de note `[n]` (après `rendre`) changés en exposants qui mènent à la note sous l'examen. */
 export const avecAppels = (html: string, examenId: string) =>
-	html.replace(/\[(\d+)\]/g, (_, n) => `<sup class="appel"><a href="#note-${examenId.replace(/\W/g, '-')}-${n}">${n}</a></sup>`);
+	html.replace(/\[(\d+∗?)\]/g, (_, n) => `<sup class="appel"><a href="#note-${examenId.replace(/\W/g, '-')}-${n}">${n}</a></sup>`);

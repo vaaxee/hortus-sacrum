@@ -24,8 +24,12 @@ describe('examens proposés selon le tempérament', () => {
 		expect(ids).toContain('tronson:humilite-aimer-son-abjection');
 		expect(ids).toContain('tronson:orgueil-en-general');
 	});
-	it('flegmatique : rien encore (examens de la paresse et de la tiédeur non transcrits)', () => {
-		expect(suggestions('P')).toEqual([]);
+	it('flegmatique : oisiveté, emploi du temps, tiédeur (CC, CCIII, CCVI)', () => {
+		expect(suggestions('P')).toEqual([
+			{ examenId: 'tronson:paresse-oisivete', pentes: ['Paresse'] },
+			{ examenId: 'tronson:paresse-emploi-du-temps', pentes: ['Paresse', 'Négligence'] },
+			{ examenId: 'tronson:paresse-tiedeur', pentes: ['Tiédeur', 'Négligence'] }
+		]);
 		expect(suggestions(undefined)).toEqual([]);
 	});
 });
