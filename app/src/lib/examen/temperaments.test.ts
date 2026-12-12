@@ -52,10 +52,28 @@ describe('examens proposés selon le tempérament', () => {
 			'tronson:paresse-tiedeur',
 			'tronson:dieu-charite',
 			'tronson:dieu-complaisance',
-			'tronson:dieu-bienveillance'
+			'tronson:dieu-bienveillance',
+			// la recherche du plaisir, commune avec le sanguin, après les pentes propres
+			'tronson:mortification-vue',
+			'tronson:mortification-ouie',
+			'tronson:mortification-odorat',
+			'tronson:mortification-gout',
+			'tronson:mortification-toucher'
 		]);
 		expect(s.find((x) => x.examenId === 'tronson:paresse-emploi-du-temps')?.pentes).toEqual(['Paresse', 'Faiblesse devant l’occasion']);
 		expect(suggestions(undefined)).toEqual([]);
+	});
+});
+
+describe('derniers examens transcrits', () => {
+	it('la prudence contre la précipitation et l’irrésolution, les sens contre la recherche du plaisir', () => {
+		expect(suggestions('C').find((x) => x.examenId === 'tronson:sagesse-prudence')?.pentes).toEqual(['Précipitation']);
+		expect(suggestions('M').find((x) => x.examenId === 'tronson:sagesse-prudence')?.pentes).toEqual(['Irrésolution et pusillanimité']);
+		const s = suggestions('S');
+		expect(s.slice(0, 2).map((x) => x.examenId)).toEqual(['tronson:orgueil-vanite-1', 'tronson:orgueil-vanite-2']);
+		expect(s.find((x) => x.examenId === 'tronson:mortification-imagination')?.pentes).toEqual(['Inconstance', 'Dissipation et curiosité']);
+		expect(s.find((x) => x.examenId === 'tronson:mortification-gout')?.pentes).toEqual(['Recherche du plaisir']);
+		expect(suggestions('M').map((x) => x.examenId)).toContain('tronson:mortification-amour-propre-2');
 	});
 });
 

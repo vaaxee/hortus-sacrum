@@ -5,8 +5,9 @@
  *
  * Les pentes et leurs tempéraments sont ceux de Temperamentum (`temperamentum/src/data/defauts.ts`, d'après Hock,
  * ch. II à V). Une pente est une inclination à surveiller, jamais une faute : rien n'est déduit du tempérament, et le
- * choix de l'examen reste libre. Seuls figurent les examens déjà transcrits (data/examens/tronson.json) ; les autres
- * pentes (précipitation, sensualité, envie…) attendent la transcription de leurs examens.
+ * choix de l'examen reste libre. Seuls figurent les examens transcrits (data/examens/tronson.json). La précipitation et la
+ * recherche du plaisir viennent en dernier, pour que la pente principale de chaque tempérament reste proposée d'abord ;
+ * l'intempérance, qu'aucun tempérament ne signale chez Hock, ne propose rien.
  */
 import type { NoteJour } from '../types.ts';
 
@@ -60,8 +61,18 @@ export const PENTES: Pente[] = [
 		examens: ['tronson:charite-amour-tendre', 'tronson:charite-supporter-defauts']
 	},
 	{ id: 'vanite', nom: 'Vanité', temperaments: ['S'], examens: ['tronson:orgueil-vanite-1', 'tronson:orgueil-vanite-2'] },
-	{ id: 'inconstance', nom: 'Inconstance', temperaments: ['S'], examens: ['tronson:paresse-emploi-du-temps'] },
-	{ id: 'dissipation', nom: 'Dissipation et curiosité', temperaments: ['S'], examens: ['tronson:paresse-emploi-du-temps'] },
+	{
+		id: 'inconstance',
+		nom: 'Inconstance',
+		temperaments: ['S'],
+		examens: ['tronson:paresse-emploi-du-temps', 'tronson:mortification-imagination']
+	},
+	{
+		id: 'dissipation',
+		nom: 'Dissipation et curiosité',
+		temperaments: ['S'],
+		examens: ['tronson:paresse-emploi-du-temps', 'tronson:mortification-imagination']
+	},
 	{
 		id: 'jugement-hatif',
 		nom: 'Jugements hâtifs',
@@ -76,7 +87,9 @@ export const PENTES: Pente[] = [
 			'tronson:humilite-aimer-son-abjection',
 			'tronson:humilite-se-traiter-avec-mepris',
 			'tronson:humilite-abjection-connue',
-			'tronson:humilite-se-plaire-au-mepris'
+			'tronson:humilite-se-plaire-au-mepris',
+			'tronson:mortification-amour-propre-1',
+			'tronson:mortification-amour-propre-2'
 		]
 	},
 	{
@@ -97,7 +110,12 @@ export const PENTES: Pente[] = [
 		temperaments: ['M'],
 		examens: ['tronson:paix-interieure', 'tronson:paix-confiance-en-dieu']
 	},
-	{ id: 'irresolution', nom: 'Irrésolution et pusillanimité', temperaments: ['M'], examens: ['tronson:paix-confiance-en-dieu'] },
+	{
+		id: 'irresolution',
+		nom: 'Irrésolution et pusillanimité',
+		temperaments: ['M'],
+		examens: ['tronson:paix-confiance-en-dieu', 'tronson:sagesse-prudence']
+	},
 	{ id: 'scrupule', nom: 'Scrupule', temperaments: ['M'], examens: ['tronson:paix-confiance-en-dieu', 'tronson:paix-interieure'] },
 	{ id: 'paresse', nom: 'Paresse', temperaments: ['P'], examens: ['tronson:paresse-oisivete', 'tronson:paresse-emploi-du-temps'] },
 	{ id: 'tiedeur', nom: 'Tiédeur', temperaments: ['P'], examens: ['tronson:paresse-tiedeur'] },
@@ -112,6 +130,19 @@ export const PENTES: Pente[] = [
 		nom: 'Faiblesse devant l’occasion',
 		temperaments: ['P', 'S'],
 		examens: ['tronson:paresse-emploi-du-temps', 'tronson:paresse-tiedeur']
+	},
+	{ id: 'precipitation', nom: 'Précipitation', temperaments: ['C', 'S'], examens: ['tronson:sagesse-prudence'] },
+	{
+		id: 'sensualite',
+		nom: 'Recherche du plaisir',
+		temperaments: ['S', 'P'],
+		examens: [
+			'tronson:mortification-vue',
+			'tronson:mortification-ouie',
+			'tronson:mortification-odorat',
+			'tronson:mortification-gout',
+			'tronson:mortification-toucher'
+		]
 	}
 ];
 

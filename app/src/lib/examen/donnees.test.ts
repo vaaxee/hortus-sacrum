@@ -89,6 +89,18 @@ describe('particularités de l’édition', () => {
 		expect(h).toContain('>142*</a>');
 		expect(h).toContain('<em>Rom.</em>');
 	});
+	it('mortification de l’imagination (CLXIII) : « Enfin… » sans numéro ; sens (CLXVI-CLXVII) : notes 127 et 128', () => {
+		const im = examens.find((x) => x.id === 'tronson:mortification-imagination')!;
+		expect(im.questions.map((q) => [q.n, !!q.sans_numero])).toEqual([
+			[1, false],
+			[2, false],
+			[3, true]
+		]);
+		expect(examens.find((x) => x.id === 'tronson:mortification-ouie')!.notes['127']).toContain('Confess.');
+		const od = examens.find((x) => x.id === 'tronson:mortification-odorat')!;
+		expect(od.notes['128']).toContain('Auximan.');
+		expect(od.adoration.split('\n\n')).toHaveLength(2);
+	});
 });
 
 describe('méthode et page du Manuel (data/prieres/sources.json)', () => {
