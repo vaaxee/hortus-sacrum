@@ -104,6 +104,15 @@ paresse, de la tiédeur, de la négligence non transcrits). **Suite** : transcri
 (CCV douceur, CXCV-CXCVI patience, CLIX-CLX jugement et volonté propres, CC oisiveté, CCIII emploi du temps, CCIV paix
 intérieure, CCVI tiédeur, CIII confiance…), en tête ceux du flegmatique ; puis les ajouter à `PENTES`.
 
+**Deux sessions sur l'examen particulier (12 déc.)** : la session de `claude/examen-particulier` (PR #161) et celle de
+`claude/sweet-sagan-gn07m6`. La seconde avait refait les lots 5 et 6 en parallèle ; ce doublon est **abandonné** (commit
+annulé, branche ramenée sur la PR #161, qui fait référence). **Partage décidé pour la suite** :
+- `claude/sweet-sagan-gn07m6` : les trois examens du flegmatique, **CC** (oisiveté), **CCIII** (emploi du temps),
+  **CCVI** (tiédeur), col. 860-871, vues n437-n443, même méthode (`engine/recueils/tronson1857/`,
+  `decisions_flegmatique.txt`), puis leur ajout à `PENTES` (`app/src/lib/examen/temperaments.ts`) ;
+- `claude/examen-particulier` : tout le reste de la liste (CCV, CXCV-CXCVI, CLIX-CLX, CCIV, CIII…), et l'interface.
+Avant de prendre un autre examen, l'inscrire ici pour ne pas le transcrire deux fois.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
