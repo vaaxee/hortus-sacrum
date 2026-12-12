@@ -108,12 +108,14 @@ test('le tempérament du Profil propose d’abord ses examens', async ({ page })
 	const proposes = page.locator('ul.proposes li');
 	await expect(proposes.first()).toContainText('pente : jugements hâtifs');
 	await expect(page.locator('ul.proposes').getByText("De l'amour des ennemis.")).toBeVisible();
-	// flegmatique : rien encore de transcrit, mais le choix reste libre
+	// flegmatique : la paresse et la tiédeur d'abord, le choix restant libre
 	await page.goto('/profil#temperament');
 	await page.getByLabel('Dominante').selectOption({ label: 'Flegmatique' });
 	await page.getByLabel('Composante').selectOption({ label: 'Aucune' });
 	await expect.poll(() => temperamentEnBase(page)).toBe('{"dominante":"P"}');
 	await page.goto('/examen');
-	await expect(page.getByText('ne sont pas encore transcrits')).toBeVisible();
+	await expect(proposes.first()).toContainText("De l'oisiveté.");
+	await expect(proposes.first()).toContainText('pente : paresse');
+	await expect(page.locator('ul.proposes').getByText('De la charité envers Dieu.')).toBeVisible();
 	await expect(page.getByRole('link', { name: 'Comment nous devons supporter ses défauts.' })).toBeVisible();
 });

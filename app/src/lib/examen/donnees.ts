@@ -2,10 +2,13 @@
  * Examens particuliers livrés (data/examens/tronson.json, engine/recueils/tronson1857/construire.py), copiés par
  * scripts/seed.mjs dans static/data/examens. Lecture seule : les choix de l'utilisateur vivent dans la table `examens`.
  */
+import { rendre } from '../markup.ts';
 
 export interface QuestionExamen {
 	n: number;
 	corps: string;
+	/** Paragraphe imprimé sans numéro à la suite d'articles numérotés (« Enfin… ») : son rang sert de clé, sans être affiché. */
+	sans_numero?: true;
 }
 
 export interface ExamenLivre {
@@ -14,7 +17,7 @@ export interface ExamenLivre {
 	numero: string;
 	rang: number;
 	titre: string;
-	/** « Charité envers le prochain », « Humilité », « Orgueil ». */
+	/** « Charité envers Dieu », « Charité envers le prochain », « Humilité », « Orgueil », « Oisiveté et tiédeur ». */
 	groupe: string;
 	/** Rang dans la série, tel qu'imprimé (« Iᵉʳ de la charité envers le prochain. »). */
 	serie: string;
@@ -59,8 +62,18 @@ export function parGroupe(examens: ExamenLivre[]): [string, ExamenLivre[]][] {
 }
 
 /** Retire les appels de note `[n]` d'un passage (les notes s'affichent à part). */
-export const sansAppels = (s: string) => s.replace(/\s*\[\d+\]/g, '');
+export const sansAppels = (s: string) => s.replace(/\s*\[\d+\*?\]/g, '');
 
-/** Appels de note `[n]` (après `rendre`) changés en exposants qui mènent à la note sous l'examen. */
+/** Ancre d'une note sous l'examen ; « 142* » est une note imprimée avec astérisque. */
+export const ancreNote = (examenId: string, n: string) => `note-${examenId.replace(/\W/g, '-')}-${n.replace('*', 'bis')}`;
+
+/** Appels de note `[n]` (après `rendre`) changés en exposants qui mènent à la note sous l'examen ; `[142bis]` est l'appel
+ * « 142* » protégé de l'italique par `rendreExamen`. */
 export const avecAppels = (html: string, examenId: string) =>
-	html.replace(/\[(\d+)\]/g, (_, n) => `<sup class="appel"><a href="#note-${examenId.replace(/\W/g, '-')}-${n}">${n}</a></sup>`);
+	html.replace(/\[(\d+)(\*|bis)?\]/g, (_, n: string, bis?: string) => {
+		const id = bis ? `${n}*` : n;
+		return `<sup class="appel"><a href="#${ancreNote(examenId, id)}">${id}</a></sup>`;
+	});
+
+/** Texte de l'examen en HTML, avec ses appels de note (l'astérisque d'un appel n'ouvre pas d'italique). */
+export const rendreExamen = (s: string, examenId: string) => avecAppels(rendre(s.replace(/\[(\d+)\*\]/g, '[$1bis]')), examenId);

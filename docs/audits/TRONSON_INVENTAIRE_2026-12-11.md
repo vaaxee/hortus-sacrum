@@ -208,3 +208,18 @@ chrétien (honneurs, places, distinctions) : statut L. Vues n387-n396.
 2. Contrôler titres et colonnes.
 3. Transcrire CX à CXIX selon la méthode `hortus-ocr` : double lecture, décision sur l'image.
 4. Lire CXVI pour fixer son statut.
+
+## Lot 8 (12 décembre 2026) : pentes du flegmatique
+
+CIV à CVI (charité envers Dieu I-III), CC (oisiveté), CCIII (emploi du temps) et CCVI (tiédeur) transcrits et relus sur
+l'image (`decisions_flegmatique.txt`). Colonnes vérifiées sur le scan : CIV 732, CV 733, CVI 735 (fin col. 736), CC 860
+(fin col. 862), CCIII 865 (fin col. 866), CCVI 869 (fin col. 870). Vues n373-n375, n437-n438, n440, n442. Groupes de
+l'application : « Charité envers Dieu » (`tronson:dieu-*`), « Oisiveté et tiédeur » (`tronson:paresse-*`).
+
+Deux particularités de l'édition, gardées dans les données : un dernier article sans numéro après des articles
+numérotés (« Enfin… », CIV et CCIII), qui prend le rang suivant sans numéro affiché (`sans_numero`) ; une note
+numérotée « 142* » (CCVI). Les pentes Paresse, Tiédeur, Indifférence, Faiblesse devant l'occasion (négligence),
+Inconstance et Dissipation reçoivent leurs examens selon la table ci-dessus (`app/src/lib/examen/temperaments.ts`).
+Restent à transcrire, pour les autres pentes : CCV (douceur), CXCV-CXCVI (patience), CLIX-CLX (propre jugement et
+propre volonté), CCIV (paix intérieure), CIII (confiance en Dieu), CXXIII (prudence), CLXI-CLXIII (amour-propre,
+imagination), CLXV-CLXIX (mortification des sens).

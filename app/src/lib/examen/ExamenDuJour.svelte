@@ -10,7 +10,7 @@
 	import { vivantSelon } from '../vivant.svelte.ts';
 	import { combatDuJour, comparaisons, questionsRetenues, type CombatExamen } from './carnet.ts';
 	import Compteur from './Compteur.svelte';
-	import { avecAppels, chargerExamens, type ExamenLivre } from './donnees.ts';
+	import { chargerExamens, rendreExamen, type ExamenLivre } from './donnees.ts';
 	import { compter } from './stockage.ts';
 	import { dateCourte, enClair } from './textes.ts';
 
@@ -32,7 +32,7 @@
 	);
 	const questions = $derived(examen && retenues ? examen.questions.filter((q) => retenues.valides.includes(q.n)) : []);
 	const cmp = $derived(combat ? comparaisons(combat, date) : undefined);
-	const html = (s: string) => (examen ? avecAppels(rendre(s), examen.id) : rendre(s));
+	const html = (s: string) => (examen ? rendreExamen(s, examen.id) : rendre(s));
 	const resolution = $derived(
 		!combat ? '' : 'perso' in combat.resolution ? rendre(combat.resolution.perso) : examen ? html(examen.resolution) : ''
 	);
@@ -69,7 +69,7 @@
 					<summary class="petit">{examen.intro_questions || 'Les questions'}</summary>
 					<ol class="lecture">
 						{#each questions as q (q.n)}
-							<li value={q.n}>{@html html(q.corps)}</li>
+							<li value={q.n} class:sans-numero={q.sans_numero}>{@html html(q.corps)}</li>
 						{/each}
 					</ol>
 				</details>
@@ -132,6 +132,9 @@
 	}
 	.questions li {
 		margin-bottom: var(--hs-e2);
+	}
+	.questions li.sans-numero {
+		list-style: none;
 	}
 	.comparaisons {
 		list-style: none;

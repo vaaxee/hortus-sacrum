@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { COLLECTIONS } from '../sync.ts';
+import { avecAppels, rendreExamen, sansAppels } from './donnees.ts';
 
 const racine = new URL('../../../../', import.meta.url);
 const lire = (chemin: string) => readFileSync(new URL(chemin, racine), 'utf-8');
@@ -15,7 +16,8 @@ interface Examen {
 	adoration: string;
 	intro_questions?: string;
 	apres_questions?: string | string[];
-	questions: { n: number; corps: string }[];
+	questions_numerotees: boolean;
+	questions: { n: number; corps: string; sans_numero?: true }[];
 	resolution: string;
 	notes: Record<string, string>;
 }
@@ -52,9 +54,35 @@ describe('examens de Tronson (data/examens/tronson.json)', () => {
 				...[e.apres_questions ?? []].flat(),
 				e.resolution
 			].join(' ');
-			const appels = new Set([...texte.matchAll(/\[(\d+)\]/g)].map((m) => m[1]));
+			const appels = new Set([...texte.matchAll(/\[(\d+\*?)\]/g)].map((m) => m[1]));
 			expect([...appels].sort(), e.id).toEqual(Object.keys(e.notes).sort());
 		}
+	});
+});
+
+describe('particularités de l’édition', () => {
+	const { examens } = JSON.parse(lire('data/examens/tronson.json')) as { examens: Examen[] };
+	it('un article sans numéro après des articles numérotés garde son rang, sans numéro affiché', () => {
+		const e = examens.find((x) => x.id === 'tronson:paresse-emploi-du-temps')!;
+		expect(e.questions_numerotees).toBe(true);
+		expect(e.questions.map((q) => [q.n, !!q.sans_numero])).toEqual([
+			[1, false],
+			[2, false],
+			[3, false],
+			[4, false],
+			[5, false],
+			[6, true]
+		]);
+	});
+	it('la note « 142* » a son appel et une ancre valide', () => {
+		const e = examens.find((x) => x.id === 'tronson:paresse-tiedeur')!;
+		expect(Object.keys(e.notes).sort()).toEqual(['142', '142*']);
+		expect(avecAppels('malheurs [142*] ;', e.id)).toContain('href="#note-tronson-paresse-tiedeur-142bis">142*</a>');
+		expect(sansAppels('malheurs [142*] ;')).toBe('malheurs ;');
+		// l'astérisque de l'appel n'ouvre pas d'italique
+		const h = rendreExamen('malheurs [142*] ; *Spiritu ferventes.* (*Rom.* XII, 11.)', e.id);
+		expect(h).toContain('>142*</a>');
+		expect(h).toContain('<em>Rom.</em>');
 	});
 });
 

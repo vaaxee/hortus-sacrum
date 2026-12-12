@@ -19,7 +19,7 @@
 		type CombatExamen
 	} from '#lib/examen/carnet.ts';
 	import Compteur from '#lib/examen/Compteur.svelte';
-	import { avecAppels, chargerExamens, parGroupe, type ExamenLivre } from '#lib/examen/donnees.ts';
+	import { ancreNote, chargerExamens, rendreExamen, parGroupe, type ExamenLivre } from '#lib/examen/donnees.ts';
 	import { commencerCombat, compter, reglerCombat, terminerCombat } from '#lib/examen/stockage.ts';
 	import { dateCourte, dateLongue, enClair } from '#lib/examen/textes.ts';
 	import { lireTemperament, NOMS, NOTE_TEMPERAMENT, suggestions } from '#lib/examen/temperaments.ts';
@@ -113,8 +113,8 @@
 		await terminerCombat(enCours.id, aujourdhui);
 	}
 
-	const html = (s: string, e: ExamenLivre) => avecAppels(rendre(s), e.id);
-	const ancre = (e: ExamenLivre, n: string) => `note-${e.id.replace(/\W/g, '-')}-${n}`;
+	const html = (s: string, e: ExamenLivre) => rendreExamen(s, e.id);
+	const ancre = (e: ExamenLivre, n: string) => ancreNote(e.id, n);
 
 	// ------------------------------------------------------------------ carnet
 	const jours = $derived(enCours ? derniersJours(enCours, aujourdhui) : []);
@@ -141,7 +141,9 @@
 		{#if Object.keys(e.notes).length}
 			<ol class="notes petit">
 				{#each Object.entries(e.notes) as [n, t] (n)}
-					<li id={ancre(e, n)} value={Number(n)}>{@html rendre(t)}</li>
+					<li id={ancre(e, n)} value={parseInt(n)} class:bis={n.endsWith('*')}>
+						{#if n.endsWith('*')}<span class="num">{n}.</span>{/if}{@html rendre(t)}
+					</li>
 				{/each}
 			</ol>
 		{/if}
@@ -172,7 +174,7 @@
 					<li>
 						<Case libelle="Question {q.n}" bind:cochee={() => cochees.has(q.n), () => basculer(q.n)} />
 						<div class="lecture">
-							{#if choisi.questions_numerotees}<span class="num">{q.n}.</span>{/if}
+							{#if choisi.questions_numerotees && !q.sans_numero}<span class="num">{q.n}.</span>{/if}
 							{@html html(q.corps, choisi)}
 						</div>
 					</li>
@@ -357,8 +359,7 @@
 					<p class="petit">Une pente est une inclination à surveiller, non une faute. Tous les examens restent au choix ci-dessous.</p>
 				{:else}
 					<p class="petit">
-						Les examens qui répondent aux pentes de ce tempérament (paresse, tiédeur, négligence…) ne sont pas encore transcrits. Tous les
-						examens restent au choix ci-dessous.
+						Aucun des examens transcrits ne répond encore aux pentes de ce tempérament. Tous les examens restent au choix ci-dessous.
 					</p>
 				{/if}
 			{/if}
@@ -442,6 +443,18 @@
 	}
 	.notes :global(p) {
 		margin: 0;
+	}
+	/* note imprimée « 142* » : son numéro tient lieu de marqueur */
+	.notes li.bis {
+		list-style: none;
+		position: relative;
+	}
+	.notes li.bis .num {
+		position: absolute;
+		right: 100%;
+		margin-right: 0.3em;
+		font-weight: inherit;
+		white-space: nowrap;
 	}
 	.actions {
 		margin-top: var(--hs-e5);

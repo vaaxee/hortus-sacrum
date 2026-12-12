@@ -74,7 +74,8 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de
 Tronson, t. II de Migne), lot 2 (CX-CXIX, charité envers le prochain) et lot 3 (CXXV-CXXXII humilité, CXXXIII-CXXXVIII
-orgueil) faits : 24 examens dans `data/examens/tronson.json` (chaîne : vues archive.org, Tesseract par colonne, décisions
+orgueil) faits, puis le lot 8 (12 déc. : CIV-CVI charité envers Dieu, CC oisiveté, CCIII emploi du temps, CCVI tiédeur,
+pour les pentes du flegmatique) : 30 examens dans `data/examens/tronson.json` (chaîne : vues archive.org, Tesseract par colonne, décisions
 sur l'image, `engine/recueils/tronson1857/`). Méthode d'Ignace (trad. Debuchy 1910, p. 31-34 : `ignace:examen-particulier`,
 `ignace:quatre-additions`) et *Manuel du chrétien* (Québec 1813, p. 228-230 : `manuel1813:examen`,
 `manuel1813:penitences-conditionnelles`) faits, dans `data/prieres/sources.json` (partie « Examen particulier »).
@@ -99,10 +100,13 @@ II. Point avec une case par question ; III. Point : résolution du livre ou pers
 **Lot 7 fait** : tempérament choisi à la main dans le Profil (dominante et composante ; note synchronisée
 `profil:temperament`) ; `/examen` propose d'abord les examens qui répondent à ses pentes
 (`app/src/lib/examen/temperaments.ts`, d'après la table de l'inventaire, restreinte aux examens transcrits ; pentes et
-tempéraments de Temperamentum `src/data/defauts.ts`, d'après Hock). Rien encore pour le flegmatique (examens de la
-paresse, de la tiédeur, de la négligence non transcrits). **Suite** : transcrire les examens qui manquent à la table
-(CCV douceur, CXCV-CXCVI patience, CLIX-CLX jugement et volonté propres, CC oisiveté, CCIII emploi du temps, CCIV paix
-intérieure, CCVI tiédeur, CIII confiance…), en tête ceux du flegmatique ; puis les ajouter à `PENTES`.
+tempéraments de Temperamentum `src/data/defauts.ts`, d'après Hock).
+**Lot 8 fait** (12 déc.) : CIV-CVI, CC, CCIII, CCVI transcrits (`decisions_flegmatique.txt`) ; pentes Paresse, Tiédeur,
+Indifférence, Faiblesse devant l'occasion, Inconstance, Dissipation ajoutées à `PENTES` : le flegmatique a désormais ses
+propositions. Le format accepte un dernier article sans numéro (« Enfin… » : `sans_numero`, rang suivant, numéro non
+affiché) et un appel « [142*] » (`rendreExamen` le protège de l'italique). **Suite** : CCV douceur, CXCV-CXCVI patience,
+CLIX-CLX jugement et volonté propres (bilieux) ; CCIV paix intérieure, CIII confiance (mélancolique) ; puis CXXIII
+prudence, CLXI-CLXIII, CLXV-CLXIX ; à chaque lot, compléter `PENTES`.
 
 ## Reste à faire
 

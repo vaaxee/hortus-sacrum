@@ -16,6 +16,8 @@ appels de note [n]) :
   @P3                       troisième point (résolution)
   @N n                      note n du bas de colonne
 Un deuxième point sans numéros garde un élément par paragraphe imprimé : on ne découpe jamais au sens.
+Un dernier paragraphe imprimé sans numéro après des articles numérotés (« Enfin… ») prend le rang suivant, marqué
+sans_numero (le numéro n'est pas affiché). Un appel peut porter l'astérisque de l'édition : [142*], @N 142*.
 """
 import json, pathlib, re
 
@@ -24,6 +26,9 @@ SORTIE = ICI.parents[2] / 'data/examens/tronson.json'
 
 # ordre du livre, identifiant stable, série
 EXAMENS = [
+    ('CIV', 'dieu-charite'),
+    ('CV', 'dieu-complaisance'),
+    ('CVI', 'dieu-bienveillance'),
     ('CX', 'charite-comme-soi-meme'),
     ('CXI', 'charite-amour-pur'),
     ('CXII', 'charite-amour-tendre'),
@@ -48,8 +53,12 @@ EXAMENS = [
     ('CXXXVI', 'orgueil-vanite-2'),
     ('CXXXVII', 'orgueil-ambition'),
     ('CXXXVIII', 'orgueil-presomption'),
+    ('CC', 'paresse-oisivete'),
+    ('CCIII', 'paresse-emploi-du-temps'),
+    ('CCVI', 'paresse-tiedeur'),
 ]
-GROUPES = {'charite': 'Charité envers le prochain', 'humilite': 'Humilité', 'orgueil': 'Orgueil'}
+GROUPES = {'dieu': 'Charité envers Dieu', 'charite': 'Charité envers le prochain', 'humilite': 'Humilité', 'orgueil': 'Orgueil',
+           'paresse': 'Oisiveté et tiédeur'}
 ROMAINS = dict(I=1, V=5, X=10, L=50, C=100, D=500, M=1000)
 
 
@@ -90,12 +99,16 @@ def lire(num, slug):
     assert tete['id'] == num, num
     numerote = any(q['n'] for q in questions)
     if numerote:
+        # un paragraphe sans numéro après les articles numérotés (« Enfin… ») prend le rang suivant, non affiché
+        for a, b in zip(questions, questions[1:]):
+            if b['n'] is None and a['n']:
+                b['n'], b['sans_numero'] = a['n'] + 1, True
         assert all(q['n'] for q in questions), f'{num} : numéros mêlés'
         assert [q['n'] for q in questions] == list(range(1, len(questions) + 1)), f'{num} : numérotation'
     else:
         for i, q in enumerate(questions, 1):
             q['n'] = i
-    appels = re.findall(r'\[(\d+)\]', ' '.join(p1 + p2 + [q['corps'] for q in questions] + apres + p3))
+    appels = re.findall(r'\[(\d+\*?)\]', ' '.join(p1 + p2 + [q['corps'] for q in questions] + apres + p3))
     assert sorted(appels) == sorted(notes), f'{num} : appels {appels} / notes {list(notes)}'
     ex = {
         'id': f'tronson:{slug}',

@@ -6,7 +6,7 @@
  * Les pentes et leurs tempéraments sont ceux de Temperamentum (`temperamentum/src/data/defauts.ts`, d'après Hock,
  * ch. II à V). Une pente est une inclination à surveiller, jamais une faute : rien n'est déduit du tempérament, et le
  * choix de l'examen reste libre. Seuls figurent les examens déjà transcrits (data/examens/tronson.json) ; les autres
- * pentes (colère, paresse, tristesse…) attendent la transcription de leurs examens.
+ * pentes (colère, obstination, tristesse…) attendent la transcription de leurs examens.
  */
 import type { NoteJour } from '../types.ts';
 
@@ -48,6 +48,8 @@ export const PENTES: Pente[] = [
 		examens: ['tronson:charite-amour-tendre', 'tronson:charite-supporter-defauts']
 	},
 	{ id: 'vanite', nom: 'Vanité', temperaments: ['S'], examens: ['tronson:orgueil-vanite-1', 'tronson:orgueil-vanite-2'] },
+	{ id: 'inconstance', nom: 'Inconstance', temperaments: ['S'], examens: ['tronson:paresse-emploi-du-temps'] },
+	{ id: 'dissipation', nom: 'Dissipation et curiosité', temperaments: ['S'], examens: ['tronson:paresse-emploi-du-temps'] },
 	{ id: 'jugement-hatif', nom: 'Jugements hâtifs', temperaments: ['S', 'M'], examens: ['tronson:charite-defauts'] },
 	{
 		id: 'susceptibilite',
@@ -66,7 +68,21 @@ export const PENTES: Pente[] = [
 		temperaments: ['M', 'C'],
 		examens: ['tronson:charite-amour-ennemis', 'tronson:charite-supporter-defauts']
 	},
-	{ id: 'critique', nom: 'Esprit critique', temperaments: ['M'], examens: ['tronson:charite-defauts'] }
+	{ id: 'critique', nom: 'Esprit critique', temperaments: ['M'], examens: ['tronson:charite-defauts'] },
+	{ id: 'paresse', nom: 'Paresse', temperaments: ['P'], examens: ['tronson:paresse-oisivete', 'tronson:paresse-emploi-du-temps'] },
+	{ id: 'tiedeur', nom: 'Tiédeur', temperaments: ['P'], examens: ['tronson:paresse-tiedeur'] },
+	{
+		id: 'indifference',
+		nom: 'Indifférence',
+		temperaments: ['P'],
+		examens: ['tronson:dieu-charite', 'tronson:dieu-complaisance', 'tronson:dieu-bienveillance']
+	},
+	{
+		id: 'negligence',
+		nom: 'Faiblesse devant l’occasion',
+		temperaments: ['P', 'S'],
+		examens: ['tronson:paresse-emploi-du-temps', 'tronson:paresse-tiedeur']
+	}
 ];
 
 export interface Suggestion {
