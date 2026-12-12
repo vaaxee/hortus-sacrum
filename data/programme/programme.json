@@ -2231,9 +2231,9 @@
       "id": "prog:priere-du-soir",
       "titre": "Prière du soir et examen de conscience",
       "motif": {"fins": ["action-de-graces", "demande", "reparation"], "objets": ["trinite"], "note": "rendre grâces, examiner sa conscience et demander pardon avant la nuit (LISTE_DU_JOUR, Soir)"},
-      "revision": 4,
+      "revision": 3,
       "rang": "praecipua",
-      "source": "Audit des dévotions, § 2.1 ; audit du corpus A14 : l'antienne de la Vierge en dernier ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : l'Ave dit trois fois avec l'invocation de saint Alphonse (Beringer 1925, n° 444 ; Ench. 1952, n° 358) ; décision du 11 déc. (docs/conception/EXAMEN_PARTICULIER_2026-12-11.md, § 4.2 et § 9.3) : point « examen » après la rubrique de l'examen général, avant « Me voici, Seigneur » (saint Ignace, Exercices, n° 43 : examiner, puis demander pardon), pour l'examen particulier",
+      "source": "Audit des dévotions, § 2.1 ; audit du corpus A14 : l'antienne de la Vierge en dernier ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : l'Ave dit trois fois avec l'invocation de saint Alphonse (Beringer 1925, n° 444 ; Ench. 1952, n° 358)",
       "page": {
         "moment": "soir",
         "ordre": 90,
@@ -2251,13 +2251,7 @@
             "texte": "paroissien:priere-du-soir",
             "extrait": {
               "a": "## Le Symbole des Apôtres"
-            },
-            "coupures": [
-              {
-                "point": "examen",
-                "avant": "Me voici, Seigneur, tout couvert de confusion"
-              }
-            ]
+            }
           },
           {
             "texte": "beringer:trois-ave-immaculee-conception"
@@ -2280,50 +2274,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "prog:examen-particulier",
-      "titre": "Examen particulier",
-      "motif": {"note": "combattre un défaut ou acquérir une vertu par l'examen particulier de saint Ignace : résolution au lever, compte des chutes à midi et le soir, sur un examen de Tronson choisi par l'utilisateur (questions cochées et résolution dans sa surcouche, examen/carnet.ts)"},
-      "revision": 1,
-      "inactive_par_defaut": true,
-      "source": "Conception validée le 11 déc. 2026 (docs/conception/EXAMEN_PARTICULIER_2026-12-11.md, § 4.2 et § 9) : saint Ignace, Exercices spirituels, « Examen particulier et quotidien » (trad. Debuchy, 1910, p. 31-34 : ignace:examen-particulier) ; Tronson, Examens particuliers (Migne, 1857 : data/examens/tronson.json) ; allumée quand un examen est commencé (/examen), éteinte quand il est terminé",
-      "insertions": [
-        {
-          "hote": "prog:priere-du-matin",
-          "point": "intentions",
-          "sections": [
-            {
-              "examen": "resolution"
-            }
-          ]
-        },
-        {
-          "hote": "prog:angelus",
-          "point": "apres-oraison",
-          "heure": "12:00",
-          "sections": [
-            {
-              "examen": "compte-midi"
-            }
-          ]
-        },
-        {
-          "hote": "prog:priere-du-soir",
-          "point": "examen",
-          "sections": [
-            {
-              "examen": "questions"
-            },
-            {
-              "examen": "compte-soir"
-            },
-            {
-              "examen": "resolution"
-            }
-          ]
-        }
-      ]
     },
     {
       "id": "prog:ames-du-soir",

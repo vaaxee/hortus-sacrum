@@ -55,17 +55,13 @@ export function repetee(programme: Pick<Programme, 'repetitions'>, texte: string
 	return (programme.repetitions ?? []).some((r) => r.texte === texte && r.entrees.includes(a) && r.entrees.includes(b));
 }
 
-/** L'entrée est-elle allumée ? Le réglage de l'utilisateur prime ; sans lui, sauf `inactive_par_defaut`. */
-export const estActive = (e: Pick<EntreeProgramme, 'inactive_par_defaut'>, r?: Pick<ReglageProgramme, 'actif'>): boolean =>
-	r?.actif ?? !e.inactive_par_defaut;
-
 /** Entrées livrées, modifiées par les réglages de l'utilisateur, plus ses ajouts. */
 export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageProgramme[] = []): EntreeProgramme[] {
 	const parId = new Map(reglages.map((r) => [r.id, r]));
 	const out: EntreeProgramme[] = [];
 	for (const e of entrees) {
 		const r = parId.get(e.id);
-		if (!estActive(e, r)) continue;
+		if (r?.actif === false) continue;
 		let x = r?.entree ?? e;
 		if (r && x.page)
 			x = { ...x, page: { ...x.page, ...(r.ordre !== undefined && { ordre: r.ordre }), ...(r.heures && { heures: r.heures }) } };
@@ -120,7 +116,6 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 			if (!vaut(s.quand, j)) continue;
 			if ('point' in s) out.push({ point: s.point });
 			else if ('champ' in s) out.push({ genre: 'champ', champ: s.champ, origine });
-			else if ('examen' in s) out.push({ genre: 'examen', examen: s.examen, origine });
 			else if ('editorial' in s) out.push({ genre: 'editorial', contenu: s.editorial, origine });
 			else if ('partie' in s) out.push({ genre: 'partie', contenu: s.partie, origine, ...(s.replie && { replie: true }) });
 			else if ('notice' in s) {

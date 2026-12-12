@@ -2,7 +2,6 @@
 	import { db, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
-	import { estActive } from '#lib/programme/journee.ts';
 	import type { EntreeProgramme, Moment, Programme, ReglageProgramme } from '#lib/programme/types.ts';
 	import type { Texte } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
@@ -35,7 +34,7 @@
 	const momentDe = (e: EntreeProgramme): Moment =>
 		e.page?.moment ?? programme?.entrees.find((x) => x.id === e.insertions?.[0]?.hote)?.page?.moment ?? 'journee';
 	const ordreDe = (e: EntreeProgramme) => parId.get(e.id)?.ordre ?? e.page?.ordre ?? 0;
-	const actif = (e: EntreeProgramme) => estActive(e, parId.get(e.id));
+	const actif = (e: EntreeProgramme) => parId.get(e.id)?.actif !== false;
 	const hote = (e: EntreeProgramme) => {
 		const h = e.insertions?.[0]?.hote;
 		return h ? (programme?.entrees.find((x) => x.id === h)?.titre ?? '') : '';

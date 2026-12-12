@@ -8,7 +8,6 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
-	import SectionExamen from '#lib/examen/SectionExamen.svelte';
 	import { heuresDe } from '#lib/programme/heures.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { avecLeNom } from '#lib/gertrude.ts';
@@ -167,8 +166,6 @@
 					<textarea rows="3" aria-label={s.champ} value={intentions.v?.corps ?? ''} onblur={(ev) => noterIntentions(ev.currentTarget.value)}
 					></textarea>
 				</section>
-			{:else if s.genre === 'examen' && s.examen}
-				<SectionExamen partie={s.examen} {date} />
 			{:else if s.genre === 'editorial'}
 				<div class="editorial lecture">{@html rendre(s.contenu ?? '')}</div>
 			{:else if s.genre === 'notice'}

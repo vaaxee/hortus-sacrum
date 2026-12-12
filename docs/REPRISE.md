@@ -70,7 +70,7 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
 
-## Examen particulier (11 déc., branches `claude/examen-particulier`, PR #161, et `claude/sweet-sagan-gn07m6`)
+## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de
 Tronson, t. II de Migne), lot 2 (CX-CXIX, charité envers le prochain) et lot 3 (CXXV-CXXXII humilité, CXXXIII-CXXXVIII
@@ -85,21 +85,8 @@ retirées de l'édition) et tests ; migration `supabase/migrations/2026121120000
 **appliquée** le 11 déc. Elle répare aussi un défaut : la collection `programme`, synchronisée depuis la PR #160,
 était refusée par le serveur, ce qui faisait échouer toute la synchronisation dès qu'un réglage du programme existait.
 Un test vérifie désormais que la dernière contrainte des migrations couvre `COLLECTIONS`.
-**Lots 5 et 6 faits** (11 déc., branche `claude/sweet-sagan-gn07m6`, partie de la PR #161) : entrée
-`prog:examen-particulier` **inactive par défaut** (nouveau champ `inactive_par_defaut` d'`EntreeProgramme`, lu par
-`estActive()` de `journee.ts` ; commencer un examen écrit le réglage `actif: true`, le terminer le remet à `false`) ;
-nouvelle sorte de section `{ examen: 'resolution' | 'compte-midi' | 'compte-soir' | 'questions' }`, rendue à l'affichage
-depuis la surcouche par `app/src/lib/examen/SectionExamen.svelte` (aucun texte recopié) ; insertions : résolution au
-point `intentions` du matin, compte de midi à l'Angélus de 12:00 (`apres-oraison`), questions, compte du soir et
-résolution au nouveau point `examen` de la prière du soir, posé par `coupures` avant « Me voici, Seigneur, tout couvert
-de confusion » (`prog:priere-du-soir` passe en revision 4). Écrans : `/examen` (méthode d'Ignace et du *Manuel*
-repliées, combat en cours avec comptes du jour, comparaisons, 14 jours et semaines, terminer ; choix avec filtre ;
-archives), `/examen/[id]` (trois points, une case par question, résolution du livre ou personnelle), entrée depuis
-Dévotions. `app/scripts/seed.mjs` copie désormais `data/examens/`. Tests : `journee.test.ts` (absent toute l'année par
-défaut, présent et sans conflit une fois actif, ordre du soir et recomposition mot pour mot), e2e
-`examen-particulier.spec.ts` (choisir, retirer une question, sa résolution, compter midi et soir, recharger, terminer).
-**Suite** : lot 7 (suggestions par tempérament : correspondance tempérament → examens à faire valider) ; la régularité
-de l'examen dans `/historique` ; les autres examens (patience, douceur, mortification…) au fil des demandes.
+**Suite** : le branchement (Dexie v5, programme, écrans : lots 4 à 7) ; les autres examens (patience, douceur, mortification…) au
+fil des demandes. `data/examens/` n'est pas encore copié par `app/scripts/seed.mjs`.
 
 ## Reste à faire
 

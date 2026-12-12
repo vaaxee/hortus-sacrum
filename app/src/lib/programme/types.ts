@@ -108,12 +108,6 @@ export type Section =
 	/** Champ libre (intentions particulières) : ni case ni durée. */
 	| { champ: string; quand?: Quand }
 	/**
-	 * Partie de l'examen particulier en cours (examen/carnet.ts), lue dans la surcouche à l'affichage : la résolution
-	 * (matin), un compte des chutes (midi, soir), les questions cochées de l'examen de Tronson (soir). Jamais un texte :
-	 * ni case, ni durée, ni indulgence (docs/conception/EXAMEN_PARTICULIER_2026-12-11.md, § 4.2).
-	 */
-	| { examen: PartieExamen; quand?: Quand }
-	/**
 	 * Titre ou consigne de mise en page d'une page composée (« ## Mystères », « *On peut dire…* ») : jamais une prière.
 	 * C'est ce qu'écrivait engine/composer/composer.py entre les textes sourcés.
 	 */
@@ -125,9 +119,6 @@ export type Section =
 	| { partie: string; replie?: boolean; quand?: Quand };
 
 export type Moment = 'matin' | 'journee' | 'soir';
-
-/** Ce qu'une section « examen » montre de l'examen particulier en cours. */
-export type PartieExamen = 'resolution' | 'compte-midi' | 'compte-soir' | 'questions';
 
 export interface Insertion {
 	/** Entrée hôte (« prog:angelus ») et point d'insertion. */
@@ -174,11 +165,6 @@ export interface EntreeProgramme {
 	explication?: string[];
 	/** Durée en minutes quand l'estimation par le texte est fausse. */
 	duree?: number;
-	/**
-	 * Éteinte tant que l'utilisateur ne l'allume pas (réglage `actif: true` de la surcouche) : l'examen particulier ne
-	 * vient dans la journée que lorsqu'un examen est commencé.
-	 */
-	inactive_par_defaut?: boolean;
 	/** Décision, audit ou source qui justifie l'entrée. */
 	source: string;
 	/**
@@ -257,7 +243,7 @@ export interface ReglageProgramme {
 // ------------------------------------------------------------------ résultat
 
 export interface SectionResolue {
-	genre: 'texte' | 'notice' | 'champ' | 'editorial' | 'partie' | 'examen';
+	genre: 'texte' | 'notice' | 'champ' | 'editorial' | 'partie';
 	/** Identifiant du texte (absent pour un champ). */
 	texte?: string;
 	extrait?: Extrait;
@@ -271,8 +257,6 @@ export interface SectionResolue {
 	nom?: string;
 	/** Libellé du champ libre. */
 	champ?: string;
-	/** Partie de l'examen particulier (genre « examen »). */
-	examen?: PartieExamen;
 	/** Le texte varie (jour de la semaine, roue, temps) : son titre se montre sous celui de la ligne. */
 	variante?: boolean;
 	/** Suite d'un texte déjà commencé dans la page : compté une seule fois. */
