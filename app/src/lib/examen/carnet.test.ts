@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
 	actif,
 	ajouter,
+	combatDuJour,
 	archives,
 	commencer,
 	comparaisons,
@@ -180,5 +181,27 @@ describe('valider', () => {
 		expect(valider({ ...c, questions: ['1'] })).toBeUndefined();
 		expect(valider({ ...c, resolution: {} })).toBeUndefined();
 		expect(valider({ ...c, comptes: null })).toBeUndefined();
+	});
+});
+
+describe('combat du jour', () => {
+	const ancien = { ...vide('2026-11-01', 'ancien'), fin: '2026-12-01' };
+	const neuf = vide('2026-12-01', 'neuf');
+	it('le combat en cours à chaque date, le jour du changement allant au nouveau', () => {
+		expect(combatDuJour([ancien, neuf], '2026-10-31')).toBeUndefined();
+		expect(combatDuJour([ancien, neuf], '2026-11-30')?.id).toBe('ancien');
+		expect(combatDuJour([ancien, neuf], '2026-12-01')?.id).toBe('neuf');
+		expect(combatDuJour([ancien], '2026-12-01')).toBeUndefined();
+		expect(combatDuJour([{ ...neuf, supprimeLe: Q }], '2026-12-05')).toBeUndefined();
+	});
+});
+
+describe('libellés', async () => {
+	const { enClair } = await import('./textes.ts');
+	it('la tendance en clair', () => {
+		expect(enClair('baisse')).toBe('moins de chutes');
+		expect(enClair('hausse')).toBe('plus de chutes');
+		expect(enClair('stable')).toBe('autant de chutes');
+		expect(enClair(null)).toBe('');
 	});
 });

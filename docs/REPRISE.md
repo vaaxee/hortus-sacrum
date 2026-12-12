@@ -85,8 +85,24 @@ retirées de l'édition) et tests ; migration `supabase/migrations/2026121120000
 **appliquée** le 11 déc. Elle répare aussi un défaut : la collection `programme`, synchronisée depuis la PR #160,
 était refusée par le serveur, ce qui faisait échouer toute la synchronisation dès qu'un réglage du programme existait.
 Un test vérifie désormais que la dernière contrainte des migrations couvre `COLLECTIONS`.
-**Suite** : le branchement (Dexie v5, programme, écrans : lots 4 à 7) ; les autres examens (patience, douceur, mortification…) au
-fil des demandes. `data/examens/` n'est pas encore copié par `app/scripts/seed.mjs`.
+**Lot 5 fait** : entrée `prog:examen-particulier`
+(`data/programme/programme.json`), présente seulement quand un combat est en cours ce jour-là (condition
+`quand.examen_actif`, fournie par `Contexte.examenActif` ← `combatDuJour`) ; sections de genre `examen` : `matin` au point
+`intentions` de la prière du matin, `midi` après l'oraison de l'Angélus de 12 h, `soir` au point `examen-particulier`
+coupé dans la prière du soir avant « Me voici, Seigneur, tout couvert de confusion » ; tests dans `journee.test.ts`.
+**Lot 6 fait** : page `/examen` (lien depuis Dévotions) : carnet du combat
+en cours (comptes du jour, quatorze derniers jours, semaines, comparaisons, archives, « Passer à un autre examen »,
+« Terminer »), méthode d'Ignace et page du *Manuel* repliées, liste des examens par groupe, page d'un examen (I. Point ;
+II. Point avec une case par question ; III. Point : résolution du livre ou personnelle ; notes latines) ; composant
+`ExamenDuJour.svelte` pour les sections de genre `examen` dans `/pratique/[id]` ; `data/examens` copié par
+`scripts/seed.mjs` ; e2e `tests/e2e/examen-particulier.spec.ts` (3 projets, hors ligne compris).
+**Lot 7 fait** : tempérament choisi à la main dans le Profil (dominante et composante ; note synchronisée
+`profil:temperament`) ; `/examen` propose d'abord les examens qui répondent à ses pentes
+(`app/src/lib/examen/temperaments.ts`, d'après la table de l'inventaire, restreinte aux examens transcrits ; pentes et
+tempéraments de Temperamentum `src/data/defauts.ts`, d'après Hock). Rien encore pour le flegmatique (examens de la
+paresse, de la tiédeur, de la négligence non transcrits). **Suite** : transcrire les examens qui manquent à la table
+(CCV douceur, CXCV-CXCVI patience, CLIX-CLX jugement et volonté propres, CC oisiveté, CCIII emploi du temps, CCIV paix
+intérieure, CCVI tiédeur, CIII confiance…), en tête ceux du flegmatique ; puis les ajouter à `PENTES`.
 
 ## Reste à faire
 

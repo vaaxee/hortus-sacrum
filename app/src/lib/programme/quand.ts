@@ -12,6 +12,8 @@ export interface JourDuProgramme {
 	tempora?: string | null;
 	/** Dates du profil spirituel (rubrique → « MM-JJ »), fournies par le contexte (`Contexte.profil`, `datesDuProfil`). */
 	profil?: Record<string, string>;
+	/** Un combat d'examen particulier est en cours (`Contexte.examenActif`). */
+	examen_actif?: boolean;
 }
 
 /** Dates du profil spirituel de l'utilisateur (table `fetes`, champ `profil`) : rubrique → « MM-JJ » ; la première l'emporte. */
@@ -35,6 +37,7 @@ export function vaut(q: Quand | undefined, j: JourDuProgramme): boolean {
 	if (q.code_tempora && !(j.tempora && q.code_tempora.includes(j.tempora))) return false;
 	if (q.autour && !dansLaFenetre(q.autour, j)) return false;
 	if (q.office !== undefined && !(j.office && new RegExp(q.office, 'u').test(j.office))) return false;
+	if (q.examen_actif !== undefined && !!j.examen_actif !== q.examen_actif) return false;
 	if (q.ou && !q.ou.some((x) => vaut(x, j))) return false;
 	if (q.sauf && vaut(q.sauf, j)) return false;
 	return true;

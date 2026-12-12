@@ -1,0 +1,114 @@
+/**
+ * Examens proposés en tête du choix selon le tempérament (décision du 11 déc. 2026, § 9.4 de
+ * docs/conception/EXAMEN_PARTICULIER_2026-12-11.md ; table « défaut → examens » de
+ * docs/audits/TRONSON_INVENTAIRE_2026-12-11.md, validée par l'utilisateur).
+ *
+ * Les pentes et leurs tempéraments sont ceux de Temperamentum (`temperamentum/src/data/defauts.ts`, d'après Hock,
+ * ch. II à V). Une pente est une inclination à surveiller, jamais une faute : rien n'est déduit du tempérament, et le
+ * choix de l'examen reste libre. Seuls figurent les examens déjà transcrits (data/examens/tronson.json) ; les autres
+ * pentes (colère, paresse, tristesse…) attendent la transcription de leurs examens.
+ */
+import type { NoteJour } from '../types.ts';
+
+export type Temperament = 'C' | 'S' | 'M' | 'P';
+
+/** Vocabulaire du projet : « bilieux » (colérique), « flegmatique » (lymphatique). */
+export const NOMS: Record<Temperament, string> = { C: 'Bilieux', S: 'Sanguin', M: 'Mélancolique', P: 'Flegmatique' };
+
+export interface Pente {
+	id: string;
+	nom: string;
+	temperaments: Temperament[];
+	/** Examens de Tronson qui y répondent, dans l'ordre où les proposer. */
+	examens: string[];
+}
+
+export const PENTES: Pente[] = [
+	{
+		id: 'orgueil',
+		nom: 'Orgueil',
+		temperaments: ['C'],
+		examens: [
+			'tronson:orgueil-en-general',
+			'tronson:orgueil-sentiments-du-chretien',
+			'tronson:humilite-en-general',
+			'tronson:humilite-estime-amour'
+		]
+	},
+	{
+		id: 'mepris',
+		nom: 'Impatience et mépris envers les autres',
+		temperaments: ['C'],
+		examens: ['tronson:charite-supporter-defauts', 'tronson:charite-defauts']
+	},
+	{
+		id: 'durete',
+		nom: 'Dureté de cœur',
+		temperaments: ['C'],
+		examens: ['tronson:charite-amour-tendre', 'tronson:charite-supporter-defauts']
+	},
+	{ id: 'vanite', nom: 'Vanité', temperaments: ['S'], examens: ['tronson:orgueil-vanite-1', 'tronson:orgueil-vanite-2'] },
+	{ id: 'jugement-hatif', nom: 'Jugements hâtifs', temperaments: ['S', 'M'], examens: ['tronson:charite-defauts'] },
+	{
+		id: 'susceptibilite',
+		nom: 'Susceptibilité',
+		temperaments: ['M'],
+		examens: [
+			'tronson:humilite-aimer-son-abjection',
+			'tronson:humilite-se-traiter-avec-mepris',
+			'tronson:humilite-abjection-connue',
+			'tronson:humilite-se-plaire-au-mepris'
+		]
+	},
+	{
+		id: 'ressentiment',
+		nom: 'Ressentiment',
+		temperaments: ['M', 'C'],
+		examens: ['tronson:charite-amour-ennemis', 'tronson:charite-supporter-defauts']
+	},
+	{ id: 'critique', nom: 'Esprit critique', temperaments: ['M'], examens: ['tronson:charite-defauts'] }
+];
+
+export interface Suggestion {
+	examenId: string;
+	/** Pentes qui le proposent (noms), dans l'ordre. */
+	pentes: string[];
+}
+
+/** Examens proposés : ceux des pentes de la dominante, puis de la composante ; sans doublon. */
+export function suggestions(dominante: Temperament | undefined, composante?: Temperament): Suggestion[] {
+	const out = new Map<string, string[]>();
+	for (const t of [dominante, composante]) {
+		if (!t) continue;
+		for (const p of PENTES.filter((x) => x.temperaments.includes(t)))
+			for (const id of p.examens) {
+				const deja = out.get(id) ?? [];
+				if (!deja.includes(p.nom)) out.set(id, [...deja, p.nom]);
+			}
+	}
+	return [...out].map(([examenId, pentes]) => ({ examenId, pentes }));
+}
+
+// ------------------------------------------------------------------ stockage (note synchronisée à clé fixe)
+export const NOTE_TEMPERAMENT = 'profil:temperament';
+
+export interface ChoixTemperament {
+	dominante?: Temperament;
+	composante?: Temperament;
+}
+
+const valide = (x: unknown): x is Temperament => x === 'C' || x === 'S' || x === 'M' || x === 'P';
+
+export function lireTemperament(n: Pick<NoteJour, 'corps'> | undefined): ChoixTemperament {
+	if (!n?.corps) return {};
+	try {
+		const o = JSON.parse(n.corps) as Record<string, unknown>;
+		const dominante = valide(o.dominante) ? o.dominante : undefined;
+		const composante = valide(o.composante) && o.composante !== dominante ? o.composante : undefined;
+		return { ...(dominante && { dominante }), ...(dominante && composante && { composante }) };
+	} catch {
+		return {};
+	}
+}
+
+export const ecrireTemperament = (c: ChoixTemperament) => JSON.stringify(lireTemperament({ corps: JSON.stringify(c) }));

@@ -158,6 +158,16 @@ export function actif(combats: CombatExamen[]): CombatExamen | undefined {
 		.sort((a, b) => b.debut.localeCompare(a.debut) || b.creeLe.localeCompare(a.creeLe))[0];
 }
 
+/**
+ * Le combat en cours à une date : commencé ce jour-là ou avant, pas encore terminé (le jour de `fin` appartient au
+ * combat suivant, commencé ce même jour). Sert à la journée (insertions du programme) et à l'historique.
+ */
+export function combatDuJour(combats: CombatExamen[], date: string): CombatExamen | undefined {
+	return combats
+		.filter((c) => !c.supprimeLe && c.debut <= date && (!c.fin || date < c.fin))
+		.sort((a, b) => b.debut.localeCompare(a.debut) || b.creeLe.localeCompare(a.creeLe))[0];
+}
+
 /** Combats terminés, le plus récent d'abord. */
 export function archives(combats: CombatExamen[]): CombatExamen[] {
 	const a = actif(combats);
