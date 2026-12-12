@@ -1,6 +1,6 @@
 // Examen particulier (docs/conception/EXAMEN_PARTICULIER_2026-12-11.md) : choisir un examen de Tronson, garder trois
 // questions, écrire sa résolution, compter à midi et le soir, recharger, retrouver tout ; puis hors ligne.
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 
 const aujourdhui = () => {
 	const d = new Date();
@@ -81,4 +81,39 @@ test('sans examen choisi, rien dans les prières du jour', async ({ page }) => {
 	await page.goto('/pratique/' + encodeURIComponent('prog:priere-du-soir') + '?date=' + aujourdhui());
 	await expect(page.getByRole('heading', { name: 'Prière du soir', exact: true })).toBeVisible();
 	await expect(page.locator('section.examen')).toHaveCount(0);
+});
+
+/** Tempérament enregistré en base (note synchronisée `profil:temperament`). */
+const temperamentEnBase = (page: Page) =>
+	page.evaluate(
+		() =>
+			new Promise<string | undefined>((res) => {
+				const r = indexedDB.open('hebdomada');
+				r.onsuccess = () => {
+					const q = r.result.transaction('notes').objectStore('notes').get('profil:temperament');
+					q.onsuccess = () => res(q.result?.corps);
+				};
+			})
+	);
+
+test('le tempérament du Profil propose d’abord ses examens', async ({ page }) => {
+	await page.goto('/examen');
+	await expect(page.getByRole('link', { name: 'le Profil' })).toBeVisible();
+	await page.goto('/profil#temperament');
+	await page.getByLabel('Dominante').selectOption({ label: 'Mélancolique' });
+	await page.getByLabel('Composante').selectOption({ label: 'Bilieux' });
+	await expect.poll(() => temperamentEnBase(page)).toBe('{"dominante":"M","composante":"C"}');
+	await page.goto('/examen');
+	await expect(page.getByRole('heading', { name: 'Proposés pour un tempérament mélancolique-bilieux' })).toBeVisible();
+	const proposes = page.locator('ul.proposes li');
+	await expect(proposes.first()).toContainText('pente : jugements hâtifs');
+	await expect(page.locator('ul.proposes').getByText("De l'amour des ennemis.")).toBeVisible();
+	// flegmatique : rien encore de transcrit, mais le choix reste libre
+	await page.goto('/profil#temperament');
+	await page.getByLabel('Dominante').selectOption({ label: 'Flegmatique' });
+	await page.getByLabel('Composante').selectOption({ label: 'Aucune' });
+	await expect.poll(() => temperamentEnBase(page)).toBe('{"dominante":"P"}');
+	await page.goto('/examen');
+	await expect(page.getByText('ne sont pas encore transcrits')).toBeVisible();
+	await expect(page.getByRole('link', { name: 'Comment nous devons supporter ses défauts.' })).toBeVisible();
 });

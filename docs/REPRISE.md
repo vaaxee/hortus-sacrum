@@ -96,8 +96,13 @@ en cours (comptes du jour, quatorze derniers jours, semaines, comparaisons, arch
 II. Point avec une case par question ; III. Point : résolution du livre ou personnelle ; notes latines) ; composant
 `ExamenDuJour.svelte` pour les sections de genre `examen` dans `/pratique/[id]` ; `data/examens` copié par
 `scripts/seed.mjs` ; e2e `tests/e2e/examen-particulier.spec.ts` (3 projets, hors ligne compris).
-**Suite** : lot 7 (examens suggérés selon le tempérament) ; les autres examens de Tronson (patience, douceur,
-mortification…) au fil des demandes.
+**Lot 7 fait** : tempérament choisi à la main dans le Profil (dominante et composante ; note synchronisée
+`profil:temperament`) ; `/examen` propose d'abord les examens qui répondent à ses pentes
+(`app/src/lib/examen/temperaments.ts`, d'après la table de l'inventaire, restreinte aux examens transcrits ; pentes et
+tempéraments de Temperamentum `src/data/defauts.ts`, d'après Hock). Rien encore pour le flegmatique (examens de la
+paresse, de la tiédeur, de la négligence non transcrits). **Suite** : transcrire les examens qui manquent à la table
+(CCV douceur, CXCV-CXCVI patience, CLIX-CLX jugement et volonté propres, CC oisiveté, CCIII emploi du temps, CCIV paix
+intérieure, CCVI tiédeur, CIII confiance…), en tête ceux du flegmatique ; puis les ajouter à `PENTES`.
 
 ## Reste à faire
 

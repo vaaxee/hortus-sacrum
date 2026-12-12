@@ -22,6 +22,8 @@
 	import { avecAppels, chargerExamens, parGroupe, type ExamenLivre } from '#lib/examen/donnees.ts';
 	import { commencerCombat, compter, reglerCombat, terminerCombat } from '#lib/examen/stockage.ts';
 	import { dateCourte, dateLongue, enClair } from '#lib/examen/textes.ts';
+	import { lireTemperament, NOMS, NOTE_TEMPERAMENT, suggestions } from '#lib/examen/temperaments.ts';
+	import type { NoteJour } from '#lib/types.ts';
 
 	/**
 	 * Examen particulier (docs/conception/EXAMEN_PARTICULIER_2026-12-11.md, § 6) : la méthode de saint Ignace, le choix
@@ -43,6 +45,20 @@
 
 	const METHODE = ['ignace:examen-particulier', 'ignace:quatre-additions', 'manuel1813:examen', 'manuel1813:penitences-conditionnelles'];
 	const methode = vivantSelon(() => () => db.textes.bulkGet(METHODE), [] as (Texte | undefined)[]);
+
+	// examens proposés d'abord selon le tempérament indiqué dans le Profil (décision du 11 déc., § 9.4)
+	const noteTemperament = vivantSelon(() => () => db.notes.get(NOTE_TEMPERAMENT), undefined as NoteJour | undefined);
+	const temperament = $derived(lireTemperament(noteTemperament.v));
+	const proposes = $derived(
+		suggestions(temperament.dominante, temperament.composante).flatMap((s) =>
+			parId.get(s.examenId) ? [{ ...s, e: parId.get(s.examenId)! }] : []
+		)
+	);
+	const nomDuTemperament = $derived(
+		temperament.dominante
+			? NOMS[temperament.dominante].toLowerCase() + (temperament.composante ? `-${NOMS[temperament.composante].toLowerCase()}` : '')
+			: ''
+	);
 
 	// ------------------------------------------------------------------ choix d'un examen
 	const choisiId = $derived(page.url.searchParams.get('examen'));
@@ -318,6 +334,33 @@
 			</div>
 			{#if !livres.length}
 				<p class="aide">Chargement des examens…</p>
+			{/if}
+			{#if !temperament.dominante}
+				<p class="petit">
+					Indiquez votre tempérament dans <a href="/profil#temperament">le Profil</a> pour voir d’abord les examens qui répondent à ses pentes.
+				</p>
+			{:else if livres.length}
+				<h3 class="groupe">Proposés pour un tempérament {nomDuTemperament}</h3>
+				{#if proposes.length}
+					<ul class="reglee proposes">
+						{#each proposes as { e, pentes } (e.id)}
+							<li>
+								<a href="/examen?examen={encodeURIComponent(e.id)}#choix">
+									<span class="titre">{e.titre}</span>
+									<span class="detail"
+										>{e.groupe} · pente : {pentes.join(', ').toLowerCase()}{enCours?.examenId === e.id ? ' ; en cours' : ''}</span
+									>
+								</a>
+							</li>
+						{/each}
+					</ul>
+					<p class="petit">Une pente est une inclination à surveiller, non une faute. Tous les examens restent au choix ci-dessous.</p>
+				{:else}
+					<p class="petit">
+						Les examens qui répondent aux pentes de ce tempérament (paresse, tiédeur, négligence…) ne sont pas encore transcrits. Tous les
+						examens restent au choix ci-dessous.
+					</p>
+				{/if}
 			{/if}
 			{#each parGroupe(livres) as [groupe, liste] (groupe)}
 				<h3 class="groupe">{groupe}</h3>
