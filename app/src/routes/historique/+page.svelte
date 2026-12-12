@@ -11,6 +11,7 @@
 	import { journee } from '#lib/programme/journee.ts';
 	import { traduireCoche } from '#lib/programme/migration.ts';
 	import type { Ligne, Programme, ReglageProgramme } from '#lib/programme/types.ts';
+	import { combatDuJour, type CombatExamen } from '#lib/examen/carnet.ts';
 
 	/** Historique : régularité de chaque pratique du programme et grille de constance, depuis le premier jour coché. */
 	const coches = vivant(() => db.coches.toArray(), [] as Coche[]);
@@ -30,6 +31,7 @@
 	let programme = $state.raw<Programme | null>(null);
 	chargerProgramme().then((p) => (programme = p));
 	const reglages = vivant(() => db.programme.toArray(), [] as ReglageProgramme[]);
+	const examens = vivant(() => db.examens.toArray(), [] as CombatExamen[]);
 	let personnels = $state.raw(new Set<string>());
 	ancienneListe().then((l) => (personnels = new Set(l.filter((e) => e.origine === 'personnel').map((e) => e.id))));
 	const idsPratiques = $derived(new Set($pratiques.map((p) => p.id)));
@@ -39,7 +41,12 @@
 		if (!programme) return m;
 		for (const d of jours) {
 			if (!compte(d)) continue;
-			const jr = journee(programme, { jour: { date: d }, pratiques: $pratiques, reglages: $reglages });
+			const jr = journee(programme, {
+				jour: { date: d },
+				pratiques: $pratiques,
+				reglages: $reglages,
+				examenActif: !!combatDuJour($examens, d)
+			});
 			m.set(
 				d,
 				jr.lignes.filter((l) => !idsPratiques.has(l.id))

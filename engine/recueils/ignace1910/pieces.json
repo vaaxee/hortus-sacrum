@@ -1,0 +1,34 @@
+[
+ {
+  "id": "ignace:examen-particulier",
+  "titre": "Examen particulier et quotidien (saint Ignace de Loyola)",
+  "partie": "Examen particulier",
+  "categorie": "",
+  "usage": "Méthode de l'examen particulier : résolution au lever, premier examen après le dîner (midi), second après le souper (soir), en comptant les chutes sur un défaut précis. Exercices spirituels, Première semaine.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Exercices spirituels de saint Ignace de Loyola, traduits sur l'Autographe espagnol par le P. Paul Debuchy, S. J., Première semaine, « Examen particulier et quotidien »",
+   "edition": "Paris, P. Lethielleux, imprimatur 1910 ; scan archive.org",
+   "page": "31-32 (vues n34-n35)",
+   "url": "https://archive.org/details/exercicesspiritu00igna"
+  },
+  "latin": "",
+  "fichiers": ["examen-particulier.md"]
+ },
+ {
+  "id": "ignace:quatre-additions",
+  "titre": "Quatre additions à l'examen particulier (saint Ignace de Loyola)",
+  "partie": "Examen particulier",
+  "categorie": "",
+  "usage": "Quatre additions pour ôter plus promptement le défaut particulier : la main à la poitrine à chaque chute, comparaison des deux examens du jour, d'un jour à l'autre, d'une semaine à l'autre.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Exercices spirituels de saint Ignace de Loyola, traduits sur l'Autographe espagnol par le P. Paul Debuchy, S. J., Première semaine, « Quatre additions »",
+   "edition": "Paris, P. Lethielleux, imprimatur 1910 ; scan archive.org",
+   "page": "33-34 (vues n36-n37)",
+   "url": "https://archive.org/details/exercicesspiritu00igna"
+  },
+  "latin": "",
+  "fichiers": ["quatre-additions.md"]
+ }
+]

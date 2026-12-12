@@ -70,6 +70,48 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
 
+## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
+
+Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de
+Tronson, t. II de Migne), lot 2 (CX-CXIX, charité envers le prochain) et lot 3 (CXXV-CXXXII humilité, CXXXIII-CXXXVIII
+orgueil) faits, puis le lot 8 (12 déc. : CIV-CVI charité envers Dieu, CC oisiveté, CCIII emploi du temps, CCVI tiédeur,
+pour les pentes du flegmatique) et le lot 9 (12 déc. : CIII, CLIX-CLX, CXCV-CXCVI, CCIV, CCV, pour le bilieux et le
+mélancolique) : 37 examens dans `data/examens/tronson.json` (chaîne : vues archive.org, Tesseract par colonne, décisions
+sur l'image, `engine/recueils/tronson1857/`). Méthode d'Ignace (trad. Debuchy 1910, p. 31-34 : `ignace:examen-particulier`,
+`ignace:quatre-additions`) et *Manuel du chrétien* (Québec 1813, p. 228-230 : `manuel1813:examen`,
+`manuel1813:penitences-conditionnelles`) faits, dans `data/prieres/sources.json` (partie « Examen particulier »).
+**Lot 4 fait** : table Dexie v5 `examens` (un combat par
+examen choisi, un seul actif), collection synchronisée `examens`, sauvegarde ; logique pure du carnet
+`app/src/lib/examen/carnet.ts` (comptes midi/soir, + et −, semaines, quatre comparaisons d'Ignace, archivage, questions
+retirées de l'édition) et tests ; migration `supabase/migrations/20261211200000_collections_programme_examens.sql`
+**appliquée** le 11 déc. Elle répare aussi un défaut : la collection `programme`, synchronisée depuis la PR #160,
+était refusée par le serveur, ce qui faisait échouer toute la synchronisation dès qu'un réglage du programme existait.
+Un test vérifie désormais que la dernière contrainte des migrations couvre `COLLECTIONS`.
+**Lot 5 fait** : entrée `prog:examen-particulier`
+(`data/programme/programme.json`), présente seulement quand un combat est en cours ce jour-là (condition
+`quand.examen_actif`, fournie par `Contexte.examenActif` ← `combatDuJour`) ; sections de genre `examen` : `matin` au point
+`intentions` de la prière du matin, `midi` après l'oraison de l'Angélus de 12 h, `soir` au point `examen-particulier`
+coupé dans la prière du soir avant « Me voici, Seigneur, tout couvert de confusion » ; tests dans `journee.test.ts`.
+**Lot 6 fait** : page `/examen` (lien depuis Dévotions) : carnet du combat
+en cours (comptes du jour, quatorze derniers jours, semaines, comparaisons, archives, « Passer à un autre examen »,
+« Terminer »), méthode d'Ignace et page du *Manuel* repliées, liste des examens par groupe, page d'un examen (I. Point ;
+II. Point avec une case par question ; III. Point : résolution du livre ou personnelle ; notes latines) ; composant
+`ExamenDuJour.svelte` pour les sections de genre `examen` dans `/pratique/[id]` ; `data/examens` copié par
+`scripts/seed.mjs` ; e2e `tests/e2e/examen-particulier.spec.ts` (3 projets, hors ligne compris).
+**Lot 7 fait** : tempérament choisi à la main dans le Profil (dominante et composante ; note synchronisée
+`profil:temperament`) ; `/examen` propose d'abord les examens qui répondent à ses pentes
+(`app/src/lib/examen/temperaments.ts`, d'après la table de l'inventaire, restreinte aux examens transcrits ; pentes et
+tempéraments de Temperamentum `src/data/defauts.ts`, d'après Hock).
+**Lot 8 fait** (12 déc.) : CIV-CVI, CC, CCIII, CCVI transcrits (`decisions_flegmatique.txt`) ; pentes Paresse, Tiédeur,
+Indifférence, Faiblesse devant l'occasion, Inconstance, Dissipation ajoutées à `PENTES` : le flegmatique a désormais ses
+propositions. Le format accepte un dernier article sans numéro (« Enfin… » : `sans_numero`, rang suivant, numéro non
+affiché) et un appel « [142*] » (`rendreExamen` le protège de l'italique).
+**Lot 9 fait** (12 déc.) : CIII, CLIX-CLX, CXCV-CXCVI, CCIV, CCV (`decisions_bilieux_melancolique.txt`) ; pentes Colère,
+Obstination, Tristesse, Irrésolution, Scrupule ajoutées, CCV joint au Ressentiment, CLIX à la Critique et aux Jugements
+hâtifs. Vers imprimés ligne à ligne : « \n » dans `texte/` (hymne de CCV). **Suite** : CXXIII prudence (précipitation,
+irrésolution), CLXI-CLXIII amour-propre et imagination (susceptibilité, dissipation), CLXV-CLXIX mortification des
+sens (sensualité, intempérance) ; à chaque lot, compléter `PENTES`.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.

@@ -16,6 +16,9 @@ compact(join(racine, 'data', 'roues.json'), join(cible, 'roues.json'));
 // programme unique de la journée (SPEC § 11 ; app/src/lib/programme)
 mkdirSync(join(cible, 'programme'), { recursive: true });
 compact(join(racine, 'data', 'programme', 'programme.json'), join(cible, 'programme', 'programme.json'));
+// examens particuliers de Tronson (engine/recueils/tronson1857/construire.py ; app/src/lib/examen)
+mkdirSync(join(cible, 'examens'), { recursive: true });
+compact(join(racine, 'data', 'examens', 'tronson.json'), join(cible, 'examens', 'tronson.json'));
 // dimensions (lot « Dimensions ») : vocabulaire fermé et classement des textes
 compact(join(racine, 'data', 'programme', 'dimensions.json'), join(cible, 'programme', 'dimensions.json'));
 compact(join(racine, 'data', 'programme', 'cycles.json'), join(cible, 'programme', 'cycles.json'));

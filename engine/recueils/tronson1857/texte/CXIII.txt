@@ -1,0 +1,17 @@
+#id CXIII
+#col 744-745
+#serie IVᵉ de la charité envers le prochain.
+#titre Que nous devons l'aimer d'un amour fort, à l'exemple de Notre-Seigneur.
+@P1 Adorons ce que la force de l'amour a fait souffrir à Jésus-Christ pour nous. Il s'est exposé à toutes sortes d'ignominies, de confusions et de mépris ; il a enduré les persécutions les plus sanglantes et les tourments du monde les plus cruels ; il a même voulu donner jusqu'à la dernière goutte de son sang ; et mourir de la mort la plus honteuse qui fut jamais : rien, en un mot, n'a été capable d'éteindre sa charité pour le prochain [93]. Qui pourrait, dans cette vue, ne lui pas rendre du plus profond de son cœur tous les respects et tous les hommages qui lui sont dus ?
+@P2 Examinons si nous avons aimé fortement le prochain, à l'exemple de Notre-Seigneur.
+@Q Ne nous sommes-nous point rebutés pour les premières difficultés que nous avons trouvées dans le service du prochain, et ne nous ont-elles pas fait perdre ces fortes résolutions que nous avions prises de lui rendre de bons offices ?
+@Q Quand nous nous sommes employés pour lui, ne l'avons-nous point fait avec beaucoup de froideur et de négligence, et ne nous y sommes-nous pas trop épargnés ?
+@Q Avons-nous exposé volontiers et de cœur [94], nos biens, notre santé et notre vie pour le secourir dans ses besoins ?
+@Q Lorsqu'il a fallu le visiter et l'assister dans ses maladies, nous y sommes-nous portés avec courage, et avons-nous surmonté toutes les oppositions et toutes les répugnances que nous pouvait causer la nature du mal ou la qualité du malade ?
+@Q L'affection trop grande pour nos biens et la violence qu'il nous aurait fallu faire pour nous en détacher, ne nous ont-elles point fait négliger de le secourir dans sa pauvreté ?
+@Q La crainte de quelques railleries n'a-t-elle point étouffé souvent les bons mouvements que Dieu nous donnait d'instruire les pauvres, de consoler les misérables, de visiter les prisonniers et de servir les malades dans les hôpitaux ?
+@Q Avons-nous été assez généreux pour faire pénitence pour les pécheurs, à l'exemple de ces grands saints, qui, tout brûlants de charité, ne se lassaient point de gémir et de souffrir pour les péchés de leurs frères ?
+@Q Enfin, pour trop aimer notre repos et avoir trop de tendresse pour nous-mêmes, n'avons-nous pas perdu mille occasions de rendre service au prochain ; bien loin de suivre l'exemple de l'Apôtre, qui se sacrifiait lui-même et tout ce qu'il avait pour l'assister dans sa nécessité ? *Ego autem libentissime impendam et superimpendar ipse pro animabus vestris : licet plus vos diligens, minus diligar.* (*II Cor.* XII, 15.)
+@P3 Mon Dieu, qui, pour nous faire connaître la force de votre amour, avez voulu donner votre vie pour nous, nous vous demandons très-humblement la grâce qui nous est nécessaire pour marcher sur vos pas, et pour employer comme vous tout ce que nous avons, et notre vie même, au service du prochain. *In hoc cognovimus charitatem Dei, quoniam ille animam suam pro nobis posuit : et nos debemus pro fratribus animas ponere.* (*I Joan.* III, 16.)
+@N 93 *Aquæ multæ non potuerunt exstinguere charitatem.* (*Cant.* VIII, 7.)
+@N 94 Corde magno et animo volenti.

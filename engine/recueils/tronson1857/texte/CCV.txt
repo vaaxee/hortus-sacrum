@@ -1,0 +1,17 @@
+#id CCV
+#col 867-869
+#serie De la douceur chrétienne.
+#titre De la douceur chrétienne.
+@P1 Adorons Notre-Seigneur sous cette aimable qualité d'Agneau de Dieu que saint Jean lui donne : *Ecce Agnus Dei* (*Joan.* I, 29) ; et que lui-même a voulu prendre, pour nous faire connaitre son extrême douceur : *Ego quasi Agnus mansuetus.* (*Jerem.* XI, 19.) Cette vertu a paru en lui avec éclat durant sa vie, elle a été admirée par ses ennemis dans sa passion, et elle a fait l'étonnement de tout le monde dans le temps de sa mort. Profitons de cet exemple et de l'avis qu'il nous donne de le suivre : *Discite a me, quia mitis sum et humilis corde.* (*Matth.* XI, 29.)
+@P2 Ceux qui ont la douceur chrétienne, répriment tellement tous les mouvements de la colère, qu'ils ne s'y laissent jamais aller, non pas même par surprise.
+@Q Ils ne donnent nulle marque d'impatience ni d'emportement ; ils ne s'arrêtent point à ces ombrages ni à ces soupçons qui engendrent le dépit et le chagrin ; et ils ne donnent nul accès à tous ces mouvements qui portent dans le cœur le fiel et l'amertume.
+@Q Ils ne sont point de ces gens délicats qui se font peine de tout, ni de ces esprits aigres qui, pour un rien, se laissent aller à la froideur et à l'aversion, et quelquefois même au ressentiment et à la vengeance.
+@Q Ils ne savent ce que c'est que d'user de réparties brusques et piquantes, et beaucoup moins de reproches et de menaces.
+@Q Ils pardonnent aisément et se réconcilient sans peine.
+@Q Ils évitent, autant qu'ils peuvent, toutes sortes de contentions et de disputes ; ils défèrent volontiers aux sentiments des autres, et ils ne les contredisent jamais ; et si quelquefois ils sont obligés de le faire, c'est toujours avec une grande douceur.
+@Q Quelque antipathie et quelque opposition qu'ils sentent pour leurs frères, ils ne les rebutent point, ils les écoutent volontiers, ils leur font toujours un bon accueil.
+@Q Ils ne parlent jamais rudement, non pas même lorsqu'ils doivent corriger et reprendre, si ce n'est qu'ils aient vu que la douceur est inutile ; et encore dans ces circonstances, leur réprimande est toujours tempérée par tant de douceur, qu'elle se ressent plus de la bonté d'un père que de la sévérité d'un maître.
+@Q Enfin, ils sont civils, affables, complaisants, honnêtes, officieux ; et s'ils ont de la dureté et de la rigueur, ce n'est que pour eux-mêmes.
+@P2+ Examinons si nous avons ces marques de la douceur chrétienne.
+@P3 Mon Dieu, quand on lit dans l'Ecriture sainte le bon accueil que reçoivent de vous ceux qui sont doux et débonnaires, les soins que vous en prenez, les faveurs que vous leur faites, et la gloire que vous leur promettez ; il est aisé de connaitre l'estime que vous avez pour cette vertu, et le cas que nous en devons faire. Bénissez, ô mon Dieu, la résolution que nous faisons de la pratiquer fidèlement, et agréez que, pour obtenir cette grâce, nous nous adressions, avec toute l'Eglise, à la Mère de miséricorde et de douceur, la très-sainte Vierge :
+@P3 Virgo singularis,\nInter omnes mitis,\nNos culpis solutos,\nMites fac et castos.\n(*Hymn. Eccl.*)

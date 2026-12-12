@@ -1,0 +1,18 @@
+#id CXII
+#col 742-744
+#serie IIIᵉ de la charité envers le prochain.
+#titre Que nous devons l'aimer d'un amour tendre, à l'exemple de Notre-Seigneur.
+@P1 Admirons avec quelle tendresse et quelle condescendance Jésus-Christ a aimé tous les hommes. Il descend du trône de sa gloire, pour nous donner un libre accès auprès de lui : il s'assujettit aux infirmités de la nature humaine, pour nous délivrer de nos misères. Il se rend semblable à nous, pour être en état de compatir à tous nos maux [91]. Adorons ce divin Sauveur, s'attendrissant ainsi sur nous, et nous ordonnant d'en faire de même à l'égard du prochain.
+@P2 Examinons comment nous avons imité Notre-Seigneur dans l'amour tendre et condescendant qu'il a eu pour le prochain.
+@Q Nous sommes-nous attendris sur les besoins du prochain, et avons-nous été touchés de compassion quand nous l'avons vu dans la misère ?
+@Q Nous sommes-nous attristés avec lui dans ses afflictions ? Avons-nous, à l'exemple de l'Apôtre, mêlé nos larmes avec les siennes ? Lui avons-nous témoigné le désir que nous avions de le soulager ?
+@Q Quand quelques personnes se sont adressées à nous dans leurs peines, les avons-nous reçues charitablement, avec un visage ouvert, et avec des témoignages d'une affection sincère ?
+@Q Ne les avons-nous point quelquefois contristées par notre humeur fâcheuse, par notre air mélancolique, par notre extérieur trop sévère ?
+@Q Ne les avons-nous point même tout à fait rebutées par une façon d'agir hautaine, fière et méprisante ?
+@Q Avons-nous donné un libre accès aux personnes qui avaient affaire à nous, surtout aux pauvres et aux petits ; et avons-nous tâché, selon l'avis de saint Paul, de complaire à tous en tout ce qui était bon ? *Unusquisque proximo suo placeat in bonum.* (*Rom.* XV, 2.)
+@Q Quand nous avons parlé aux personnes sur qui nous croyions avoir quelque avantage ou quelque autorité, ne l'avons-nous pas fait ordinairement d'une manière trop sèche, d'un ton trop impérieux, et qui avait plus l'air d'un maître dur et emporté qui parle à son serviteur, que d'un Chrétien qui parle à son frère ?
+@Q Avons-nous eu pour les pécheurs et pour les personnes affligées de tentations, de scrupules ou autres peines intérieures, toute la tendresse, la douceur et la condescendance qui sont nécessaires pour soulager ceux qui se trouvent dans ces tristes états ?
+@Q Enfin, sommes-nous descendus de notre vaine et prétendue grandeur, pour nous accommoder au prochain, et pour nous faire, à l'exemple de saint Paul, petits avec les petits, pauvres avec les pauvres, infirmes avec les infirmes, comme ignorants avec les ignorants ; en un mot, tout à tous, pour les gagner tous à Jésus-Christ ? *Omnibus omnia factus sum, ut omnes facerem salvos.* (*I Cor.* IX, 22.)
+@P3 Mon Dieu, après le grand exemple que vous me donnez de la tendresse et de la condescendance que je dois avoir pour le prochain, après le commandement exprès que vous m'en faites, après l'assurance que vous me donnez, que vous me traiterez comme je l'aurai traité [92] : pourrais-je bien n'avoir pas pour lui cette charité tendre et condescendante, moi qui, au milieu d'un grand nombre de misères, ai tant besoin de la vôtre : non, mon Dieu, jamais en agissant avec lui je ne prendrai d'autre règle que celle que vous me donnez par votre Apôtre : *Induite vos, sicut electi Dei, viscera misericordiæ, benignitatem, humilitatem, modestiam, patientiam.* (*Col.* III, 12.)
+@N 91 *Non enim habemus Pontificem, qui non possit compati infirmitatibus nostris ; tentatum autem per omnia…* (*Hebr.* IV, 15.)
+@N 92 *Eadem mensura qua mensi fueritis, remetietur vobis.* (*Luc.* VI, 38.)

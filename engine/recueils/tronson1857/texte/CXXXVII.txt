@@ -1,0 +1,15 @@
+#id CXXXVII
+#col 775-776
+#serie De l'ambition.
+#titre De l'ambition.
+@P1 Adorons Notre-Seigneur, dans la conduite qu'il tient à l'égard des enfants de Zébédée. Ils désiraient d'être plus honorés que les autres apôtres, et ils demandaient les premières places dans son royaume. Mais ce divin Sauveur, qui ne peut souffrir ces prétentions ambitieuses, rejette leur demande ; il ne les traite que d'aveugles : *Nescitis quid petatis* (*Marc.* X, 38) ; et il ne leur parle que d'abaissements et de souffrances, pour leur apprendre que c'est en cela que les Chrétiens doivent mettre toute leur gloire. Admirons combien dans cette rencontre Notre-Seigneur fait paraître de mépris pour la grandeur, et d'éloignement pour l'ambition.
+@P2 L'ambition est un désir déréglé de l'honneur [109]. Examinons si nous n'avons point été sujets à ce vice.
+@Q N'avons-nous pas souvent désiré des honneurs que nous savions bien ne nous être pas dus ? Et lorsque nous avons cru qu'ils nous étaient dus, ne les avons-nous pas exigés avec trop de rigueur ?
+@Q Ceux qui nous en ont rendu le plus, n'ont-ils pas eu meilleure part à notre amitié et à nos faveurs ; et n'avons-nous pas eu du ressentiment contre les personnes qui ne répondaient pas sur cela à notre inclination déréglée ?
+@Q N'avons-nous pas aspiré avec ardeur aux charges et aux dignités les plus relevées ; et si nous ne l'avons pas fait, n'est-ce point uniquement par impuissance d'y parvenir, estimant cependant fort heureux ceux qui les possédaient ?
+@Q Notre ambition ne nous a-t-elle point persuadés qu'il n'y avait pas d'emplois ni de bénéfices, quelque grands et considérables qu'ils pussent être, qui fussent au-dessus de nos mérites ?
+@Q N'est-ce pas cette même ambition, qui nous a rendus si délicats sur le point d'honneur, et qui a fait que, dans toutes les occasions, nous avons cherché à nous procurer des distinctions et des honneurs ?
+@Q Ne nous sommes-nous point laissés aller au malheureux désir de la singularité spirituelle, prétendant à des grâces particulières et extraordinaires, aspirant à une oraison sublime et non commune, n'étant point contents de la mesure des lumières et des grâces qu'il plaît à Dieu de nous donner ?
+@Q Enfin, n'est-ce pas ce vain honneur que nous avons eu le plus ordinairement en vue dans notre conduite, et qui a été le grand motif et la principale fin de la plupart de nos actions ?
+@P3 O mon divin Sauveur, qui, pour nous mériter la grâce de résister aux tentations d'ambition, avez voulu en être tenté vous-même extérieurement ; et qui avez souffert que le démon vous présentât des royaumes pour récompense de l'adoration qu'il vous demandait : *Hæc omnia tibi dabo, si cadens adoraveris me* (*Matth.* IV, 9) ; rendez-nous fidèles à votre grâce ; préservez-nous du malheureux désir des grandeurs ; donnez-nous pour l'ambition toute l'horreur que mérite un vice qui conduit à la plus horrible des idolâtries. *Via ambitionis, adoratio diaboli est.* (S. Bern., *in psal.* XC : « *Qui habitat.* »)
+@N 109 Inordinatus honoris appetitus.

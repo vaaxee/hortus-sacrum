@@ -1,0 +1,16 @@
+# Manuel du chrétien, où l'on trouve tout ce qui est nécessaire pour s'instruire de sa religion et se sanctifier,
+# première édition faite à Québec sur celle de Toulouse de 1793 (Québec, Nouvelle Imprimerie, 1813 ; approbation de
+# J. O., évêque de Québec, 22 juin 1813), Section I, chap. III, art. II, VIe et VIIe remèdes, p. 228-230 (vues n253-n255),
+# archive.org manuelduchrtieno00unse. Lecture A : texte djvu ; lecture B : Tesseract 5 (fra, --psm 6). Comparaison mot à
+# mot : écarts tous tranchés sur l'image ; ci-dessous ceux qui ne sont pas de simples fautes d'OCR.
+# page | forme A | forme B | retenue | raison
+p. 228 | appelé v examen | appele l'examen | appele *l'examen particulier* | image : « appele » sans accent (graphie de l'édition, gardée) ; « l'examen particulier » en italique
+p. 228 | ON (lettrine) | #ÆYN | On | lettrine et petites capitales ramenées à la casse courante
+p. 229 | LES (lettrine) | LES | Les | idem
+p. 229 | blasphème | hlasphôme | blasphême | image : accent circonflexe, graphie de l'édition (aussi p. 230)
+p. 229 | jetter | jetter | jetter | graphie de l'édition, gardée
+p. 229 | v/re, Maria^ | Ave, Maria | *Ave, Maria* | italique de l'édition
+p. 230 | audelà Afi rr | audelà de ce à | audelà de ce à | image : « audelà » soudé, graphie de l'édition, gardée
+p. 230 | tout | toute | tout le | image : « tout le » (« le » en bout de ligne)
+tout | ’ | ’ | ' | apostrophe droite, règle des autres recueils
+# Titres « VI. Remède. L'Examen. » et « VII. Remède. Les Pénitences conditionnelles. » portés dans le titre des pièces.

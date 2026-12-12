@@ -1,0 +1,15 @@
+#id CXXXIII
+#col 770-771
+#serie Iᵉʳ de l'orgueil.
+#titre De l'orgueil en général.
+@P1 Adorons Dieu dans le jugement redoutable qu'il porte contre l'orgueil, dans la personne de Lucifer et de tous ceux qui partagèrent son crime. A peine ces rebelles, pleins d'amour-propre et de complaisance pour eux-mêmes, eurent-ils conçu la première pensée de s'élever, que Dieu, jaloux de la gloire qu'il réserve à lui seul, les précipita du plus haut des cieux dans le plus profond des enfers, et les fait passer en un moment d'une extrémité de bonheur à une extrémité de misères. Admirons cette conduite, et tremblons à la vue d'un si terrible châtiment. *Si enim sic actum est cum angelo, quid de me fiet terra et cinere ?* (S. Bern., serm. 54 *in Cant.*)
+@P2 L'orgueil est un amour et un désir déréglé que l'homme a de sa propre excellence. Plusieurs personnes se rendent coupables de ce vice en différentes manières.
+@Q 1. Ceux qui, pour trop aimer leur propre gloire, ne cherchent qu'à paraître et mettent tous leurs soins à s'acquérir de l'estime.
+@Q 2. Ceux qui, par ce même amour de la gloire, imitant les pharisiens, montrent au dehors plus de piété et plus de vertu qu'ils n'en ont dans le cœur.
+@Q 3. Ceux qui parlent d'eux-mêmes en toutes rencontres, et qui n'ont point de plus grande joie que de se louer et de faire continuellement leur éloge.
+@Q 4. Ceux qui n'ont la tête remplie que d'honneurs, de dignités, d'emplois relevés ; et qui, croyant les mériter, ne cherchent que les moyens d'y parvenir.
+@Q 5. Ceux qui, par un excès de bonne opinion d'eux-mêmes, s'appuient trop sur leur propre suffisance, et qui, n'estimant rien au-dessus de leurs forces, embrassent témérairement les plus difficiles entreprises.
+@Q 6. Ceux qui, abondant en leur sens, et qui presumant de leurs propres lumières, ne font nul état de tous les conseils qu'on leur donne, jusqu'à mépriser ceux de leurs supérieurs.
+@Q+ Enfin, ceux qui, pour s'élever, même aux dépens d'autrui, n'approuvent rien de ce que les autres font, ayant pour maxime que : Pour se faire valoir il faut mépriser tout le monde.
+@P2+ Examinons si nous n'avons point été assez malheureux pour nous rendre coupables d'orgueil en quelques-unes de ces manières.
+@P3 Mon Dieu, que la chute des mauvais anges est une grande instruction par rapport à l'orgueil ! Elle nous apprend que ce vice attaque les plus parfaits, qu'il peut triompher des plus forts, et qu'il n'y a point de lieu, quelque saint qu'il soit, où il ne trouve entrée. Faites, je vous supplie, mon Dieu, que nous profitions de ces vérités, et que nous nous rendions sages en considérant la punition de ces malheureux esprits précipités pour leur orgueil dans le fond des abîmes : *Fiat repudiatio angelorum emendatio hominum, cooperetur mihi in bonum etiam diaboli malum, et lavem manus meas in sanguine peccatoris.* (S. Bern., serm. 54 *in Cant.*)

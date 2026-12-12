@@ -1,0 +1,42 @@
+# Tronson, Examens particuliers (Migne, 1857, t. II, archive.org uvrescompltesd02tron). Même méthode que decisions_charite.txt :
+# lecture A archive.org, lecture B Tesseract 5 par colonne, écarts tranchés sur l'image. Règle commune : une lettre abîmée
+# à l'impression (hampe cassée, encre manquante) est rétablie ; une vraie coquille (autre lettre, chiffres intervertis) est gardée.
+# Examens CXXXIII-CXXXVIII (orgueil I-II, vanité I-II, ambition, présomption), col. 770-778, vues n392-n396.
+# col. | forme A | forme B | retenue | raison
+770 | jugemen. | jugemens | jugement | image (zoom) : t abîmé
+770 | parlagèrenJ | partagérené | partagèrent | image (zoom)
+771 | serm. 54 in Cant. | d4 / 54 | serm. 54 | image (zoom) : 5 à hampe (deux fois)
+771 | presumant | presu-mant | presumant | image (zoom) : sans accent, tel qu'imprimé
+771 | manus meus | meus | meas | image (zoom)
+771 (note 108) | — | — | appel [108] à la col. 772 (CXXXIV, « les mauvais anges (108) ») | note imprimée au bas de la col. 771, en romain, sans référence
+772 | vitinm | vilium | vitium | image (zoom) : u abîmé
+772 | spécial i | special: | speciale | image (zoom) : e final abîmé
+772 | in psal. cxviii | cxvII1 | CXVIII | image (zoom)
+772 | — | — | *à la folie ;* | en italique, tel qu'imprimé
+772 | Eccli. x, 15 | x, 415 | X, 15 | image (zoom)
+772 | Isa. ii, 12 | 11, 12 | II, 12 | image (zoom)
+772 | à la terre ! | idem | terre *!* | point d'exclamation en italique, collé à la citation (zoom)
+773 | lib. xxxiv | xxx1v | XXXIV | image (zoom)
+773 (CXXXV) | — | — | titre « De la vanité. » | le corps n'a pas de titre en italique ; titre de la table
+773 | Matth. xxiii, 5 | xxiu, 5 | XXIII, 5 | image (zoom)
+774 | sordiaa | sordiaa | sordida | image (zoom à 4×) : d à hampe cassée ; à revoir si l'on préfère garder la lettre imprimée
+774 | Joan. xii, 42 | xu, 42 | XII, 42 | image (zoom)
+774 | de misé-rables | idem | de misérables | image (zoom)
+774 (CXXXVI) | — | — | titre « De la vanité. » | pas de titre dans le corps ; titre de la table
+774 | epist. 54 | 54 | 54 | image (zoom) : 5 à hampe
+774 | le rendre’ | idem | le rendre | marque parasite
+774 | peuveut | peuveut | peuveut | tel qu'imprimé (n retourné)
+775 | dit (on dît) | dit | dît | image (zoom) : circonflexe
+775 | cocgistis | cocgistis | coegistis | image (zoom) : e à barre cassée
+775 | färe / faïre | färe | faire | tache au-dessus de l'i
+775 | Marc. x, 38 | x, 58 | X, 38 | glyphe du 3 (zoom)
+775 (CXXXVII) | — | — | série et titre « De l'ambition. » | seul intitulé imprimé (petites capitales)
+776 | Matth. iv, 9 | 1, 9 | IV, 9 | image (zoom)
+776 | psal. xo | x | XC | image (zoom)
+776 (CXXXVIII) | — | — | série et titre « De la présomption et bonne opinion de soi-même. » | seul intitulé imprimé
+777 | illitis | fllius | illius | image (zoom)
+777 | serm. g | serm. 6 | 6 | image (zoom)
+777 | grèce | grèce | grâce | image (zoom)
+777 | parait | parait | paraît | image (zoom) : circonflexe faible, à revoir
+777 | H veut / Il | h / ii | Il veut … Il demande | image (zoom) : I et d abîmés
+778 | — | — | fin de CXXXVIII (4 lignes), puis CXXXIX | image

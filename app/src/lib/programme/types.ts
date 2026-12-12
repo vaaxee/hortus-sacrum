@@ -34,6 +34,11 @@ export interface Quand {
 	 * (`Contexte.profil`) : sans cette date, la condition ne vaut jamais.
 	 */
 	autour?: { ancre: string | AncreMensuelle | AncreProfil; de: number; a: number };
+	/**
+	 * Vrai quand l'utilisateur a un combat d'examen particulier en cours (examen/carnet.ts), fourni par le contexte
+	 * (`Contexte.examenActif`) : l'examen particulier n'entre dans la journée qu'une fois un examen choisi.
+	 */
+	examen_actif?: boolean;
 	/** Au moins une des conditions. */
 	ou?: Quand[];
 	/** Exception. */
@@ -108,6 +113,11 @@ export type Section =
 	/** Champ libre (intentions particulières) : ni case ni durée. */
 	| { champ: string; quand?: Quand }
 	/**
+	 * Examen particulier du combat en cours, rempli par la page (examen/carnet.ts) : la résolution au lever ; le compte
+	 * de midi ; le soir, les questions retenues, le compte et les comparaisons. Ni case ni durée propres.
+	 */
+	| { examen: MomentExamen; quand?: Quand }
+	/**
 	 * Titre ou consigne de mise en page d'une page composée (« ## Mystères », « *On peut dire…* ») : jamais une prière.
 	 * C'est ce qu'écrivait engine/composer/composer.py entre les textes sourcés.
 	 */
@@ -119,6 +129,9 @@ export type Section =
 	| { partie: string; replie?: boolean; quand?: Quand };
 
 export type Moment = 'matin' | 'journee' | 'soir';
+
+/** Les trois temps de l'examen particulier (saint Ignace) : résolution au lever, compte à midi, compte le soir. */
+export type MomentExamen = 'matin' | 'midi' | 'soir';
 
 export interface Insertion {
 	/** Entrée hôte (« prog:angelus ») et point d'insertion. */
@@ -243,7 +256,7 @@ export interface ReglageProgramme {
 // ------------------------------------------------------------------ résultat
 
 export interface SectionResolue {
-	genre: 'texte' | 'notice' | 'champ' | 'editorial' | 'partie';
+	genre: 'texte' | 'notice' | 'champ' | 'editorial' | 'partie' | 'examen';
 	/** Identifiant du texte (absent pour un champ). */
 	texte?: string;
 	extrait?: Extrait;
@@ -257,6 +270,8 @@ export interface SectionResolue {
 	nom?: string;
 	/** Libellé du champ libre. */
 	champ?: string;
+	/** Temps de l'examen particulier (genre « examen »). */
+	examen?: MomentExamen;
 	/** Le texte varie (jour de la semaine, roue, temps) : son titre se montre sous celui de la ligne. */
 	variante?: boolean;
 	/** Suite d'un texte déjà commencé dans la page : compté une seule fois. */

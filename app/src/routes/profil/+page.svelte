@@ -5,7 +5,8 @@
 	import { creer, db, enregistrer, mettreALaCorbeille, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
-	import type { FetePerso } from '#lib/types.ts';
+	import type { FetePerso, NoteJour } from '#lib/types.ts';
+	import { ecrireTemperament, lireTemperament, NOMS, NOTE_TEMPERAMENT, type Temperament } from '#lib/examen/temperaments.ts';
 	import Reglages from '#lib/Reglages.svelte';
 
 	/**
@@ -43,6 +44,22 @@
 			'fr-FR',
 			f.annee ? { day: 'numeric', month: 'long', year: 'numeric' } : { day: 'numeric', month: 'long' }
 		);
+
+	// tempérament, choisi à la main (sans test) : sert seulement à proposer d'abord certains examens particuliers
+	const noteTemperament = vivant(() => db.notes.get(NOTE_TEMPERAMENT), undefined as NoteJour | undefined);
+	const temperament = $derived(lireTemperament($noteTemperament));
+	// deux choix rapprochés s'écrivent l'un après l'autre, chacun relu en base : ils ne s'écrasent pas
+	let fileTemperament = Promise.resolve();
+	function choisirTemperament(champ: 'dominante' | 'composante', valeur: string) {
+		const t = valeur ? (valeur as Temperament) : undefined;
+		fileTemperament = fileTemperament.then(async () => {
+			const n = await db.notes.get(NOTE_TEMPERAMENT);
+			const corps = ecrireTemperament({ ...lireTemperament(n), [champ]: t });
+			if (n) await enregistrer('notes', { ...n, corps });
+			else await creer<NoteJour>('notes', { id: NOTE_TEMPERAMENT, origine: 'personnel', date: '', corps });
+		});
+		return fileTemperament;
+	}
 
 	/** Enregistre la date d'un sacrement (une seule ligne par sacrement). */
 	async function sacrement(cle: string, nom: string, valeur: string) {
@@ -176,6 +193,38 @@
 			{/if}
 		</section>
 	{/each}
+
+	<section id="temperament">
+		<h2>Tempérament</h2>
+		<p class="aide">
+			Choisi à la main, sans test. Il sert seulement à proposer d’abord, dans <a href="/examen">l’examen particulier</a>, les examens qui
+			répondent aux pentes de ce tempérament ; aucune faute n’en est déduite, et le choix reste libre.
+		</p>
+		<div class="ligne">
+			<label
+				><span>Dominante</span><select
+					value={temperament.dominante ?? ''}
+					onchange={(ev) => choisirTemperament('dominante', ev.currentTarget.value)}
+				>
+					<option value="">Non indiqué</option>
+					{#each Object.entries(NOMS) as [k, nom] (k)}<option value={k}>{nom}</option>{/each}
+				</select></label
+			>
+		</div>
+		{#if temperament.dominante}
+			<div class="ligne">
+				<label
+					><span>Composante</span><select
+						value={temperament.composante ?? ''}
+						onchange={(ev) => choisirTemperament('composante', ev.currentTarget.value)}
+					>
+						<option value="">Aucune</option>
+						{#each Object.entries(NOMS).filter(([k]) => k !== temperament.dominante) as [k, nom] (k)}<option value={k}>{nom}</option>{/each}
+					</select></label
+				>
+			</div>
+		{/if}
+	</section>
 
 	<p class="petit fin">Toutes ces dates se retrouvent, modifiables, dans <a href="/fetes">les fêtes personnelles</a>.</p>
 

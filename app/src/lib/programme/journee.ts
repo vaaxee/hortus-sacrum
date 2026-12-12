@@ -41,6 +41,8 @@ export interface Contexte {
 	vocabulaire?: Vocabulaire | null;
 	/** Dates du profil spirituel (rubrique → « MM-JJ », `datesDuProfil`), pour les ancres `{ profil }` de `Quand.autour`. */
 	profil?: Record<string, string>;
+	/** Un combat d'examen particulier est en cours ce jour-là (table `examens`, examen/carnet.ts : `combatDuJour`). */
+	examenActif?: boolean;
 }
 
 type Bloc = SectionResolue | { point: string };
@@ -75,7 +77,7 @@ export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageP
 }
 
 export function journee(programme: Programme, ctx: Contexte): Journee {
-	const j = ctx.profil ? { ...ctx.jour, profil: ctx.profil } : ctx.jour;
+	const j = { ...ctx.jour, ...(ctx.profil && { profil: ctx.profil }), ...(ctx.examenActif && { examen_actif: true }) };
 	const date = j.date;
 	const pratiques = (ctx.pratiques ?? []).filter((p) => !p.supprimeLe);
 
@@ -116,6 +118,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 			if (!vaut(s.quand, j)) continue;
 			if ('point' in s) out.push({ point: s.point });
 			else if ('champ' in s) out.push({ genre: 'champ', champ: s.champ, origine });
+			else if ('examen' in s) out.push({ genre: 'examen', examen: s.examen, origine });
 			else if ('editorial' in s) out.push({ genre: 'editorial', contenu: s.editorial, origine });
 			else if ('partie' in s) out.push({ genre: 'partie', contenu: s.partie, origine, ...(s.replie && { replie: true }) });
 			else if ('notice' in s) {

@@ -1,0 +1,17 @@
+# Exercices spirituels de saint Ignace de Loyola, traduits sur l'Autographe espagnol par le P. Paul Debuchy, S. J.
+# (Paris, P. Lethielleux, imprimatur 1910), archive.org exercicesspiritu00igna, p. 31-34 (vues n34-n37).
+# Lecture A : texte djvu d'archive.org ; lecture B : Tesseract 5 (fra, --psm 6) sur page/nNN.jpg?scale=1.
+# Comparaison mot à mot (script cmp) : tous les écarts relevés sont des fautes d'OCR ou des coupures de ligne,
+# chacun vérifié sur l'image. Édition substituée à Jennesseaux 1913, prévue dans la conception, faute d'un scan
+# exploitable de celle-ci (voir SOURCES_UTILISEES.md).
+# page | forme A | forme B | retenue | raison
+p. 31 | (titre) | « Il renferme » lu « T1 » | Il renferme | image ; sous-titre en italique, gardé en italique
+p. 31 | dont on yeut | dont on veut | veut | image
+p. 31 | celle | ceile | celle | image
+p. 32 | du lever | du jever | du lever | image
+p. 32-34 | J zz / J ===== | J ——= | J ═ | la lettre J suivie d'un double trait (figure du carnet) ; rendu par « J ═ » partout, 5 occurrences
+p. 33 | le soir | Île soir | le soir | image
+p. 34 | Il faut noter | 11 faut noter | Il faut noter | image
+p. 34 | (figure) | (bruit) | décrite entre crochets | sept J de taille décroissante, chacun suivi de deux lignes ; figure non reproduite, décrite dans une note entre crochets signalée comme ajout
+tout | « faute; » « désire; » « Dimanche; » « Lundi; » | idem | « faute ; » etc. | espace fine avant le point-virgule rendue par une espace, règle des autres recueils
+tout | ’ | ’ | ' | apostrophe droite, règle des autres recueils

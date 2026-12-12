@@ -208,6 +208,7 @@
 		<a class="bouton principal" href="/devotions/nouvelle">Ajouter une pratique</a>
 		<button onclick={reprendrePlan}>Reprendre le plan de l’année</button>
 		<a class="bouton" href="/roue">La roue symbolique</a>
+		<a class="bouton" href="/examen">L’examen particulier</a>
 	</div>
 	{#if message}<p class="petit" role="status">{message}</p>{/if}
 </main>

@@ -1,0 +1,17 @@
+#id CCIV
+#col 866-867
+#serie De la paix intérieure.
+#titre De la paix intérieure.
+@P1 Adorons la paix profonde et inaltérable dont Dieu jouit de toute éternité, au milieu d'un nombre infini de différentes occupations. Honorons cette paix comme le vrai bien du ciel et le propre apanage des bienheureux, que Dieu seul peut faire descendre sur la terre et communiquer aux hommes. Adorons Jésus-Christ, nous apportant cette paix au jour de sa naissance, et nous la donnant comme le premier gage de son amour [140]. Que nos cœurs se répandent en louanges et en actions de grâces envers sa divine bonté, pour un bienfait si considérable.
+@Q Comme la paix ne se trouve jamais dans les pécheurs : *Non est pax impiis, dicit Dominus* (*Isa.* LVII, 21), avons-nous déraciné entièrement le péché de notre cœur ?
+@Q Avons-nous établi notre paix sur la ruine de nos passions ? Ne nous laissons-nous point surprendre quelquefois ? Quand elles nous attaquent et qu'il les faut combattre, le faisons-nous sans trouble ?
+@Q La vue de nos défauts et de nos imperfections, de nos rechutes et de nos infidélités, de nos besoins et de nos misères, ne nous a-t-elle point donné trop d'inquiétude et de chagrin ?
+@Q Quand on nous a fait trop attendre, qu'on nous a contredits, qu'on nous a obligés de répéter plusieurs fois une même chose, qu'on n'a tenu nul compte de ce que nous disions, qu'on s'est moqué de nous, ou qu'on nous a fait quelque autre traitement de cette nature, n'avons-nous point été de mauvaise humeur, et nous sommes-nous possédés assez pour n'en ressentir point d'émotion dans notre cœur, ou au moins pour ne le point témoigner au dehors ?
+@Q Avons-nous reçu avec un acquiescement paisible et une soumission tranquille, tous les effets de la Providence et sur nous et sur les autres, quoique très-contraires à nos désirs ?
+@Q Quand Dieu a permis qu'il nous soit arrivé quelque maladie, quelque perte de biens, quelque humiliation, les avons-nous supportées sans murmurer et sans nous plaindre de sa conduite ?
+@Q En avons-nous fait de même dans le temps des dégoûts, des sécheresses, des tentations ?
+@Q N'avons-nous point pensé à l'avenir avec trop de sollicitude, craignant de manquer du nécessaire, et de n'avoir pas de quoi fournir à tous nos besoins ?
+@Q Enfin, quand nous avons été en paix, avons-nous examiné si cette paix n'était point fausse et trompeuse, et si elle ne venait point d'une lâche et continuelle complaisance que nous avons pour nos passions, et de ce que nous ne voulons pas nous faire la moindre violence pour les vaincre ? *Jam magna mala pacem appellant.* (*Sap.* XIV, 2.) *Dixerunt pax, pax ; et non erat pax.* (*Jerem.* VIII, 11.)
+@P3 Mon Dieu, que le reproche que vous fîtes autrefois à sainte Marthe pour ses soins trop empressés, quoique ce fût dans une occasion où il s'agissait de s'employer pour vous, nous est un bel exemple pour ne nous jamais troubler [141] ! C'est à quoi nous sommes résolus de travailler désormais ; et afin que nous y soyons plus fidèles, faites-nous bien comprendre quel est le bonheur des hommes vraiment pacifiques, qui seuls méritent de porter le glorieux nom de vos enfants : *Beati pacifici, quoniam filii Dei vocabuntur.* (*Matth.* V, 9.)
+@N 140 *Et in terra pax hominibus bonæ voluntatis.* (*Luc.* II.)
+@N 141 *Martha, Martha, sollicita es, et turbaris erga plurima.* (*Luc.* X, 41.)

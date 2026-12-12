@@ -1,0 +1,45 @@
+# Tronson, Examens particuliers, dans Œuvres complètes de M. Tronson, t. II, Paris, Migne, 1857 (archive.org
+# uvrescompltesd02tron), examens CX-CXIX (charité envers le prochain), col. 740-753, vues n377-n384
+# (https://archive.org/download/uvrescompltesd02tron/page/n<N>.jpg?scale=1, non versionnées).
+# Lecture A : OCR archive.org (djvu.txt). Lecture B : Tesseract 5 (fra, --psm 6), une colonne à la fois.
+# Chaque écart tranché sur l'image, zoom au besoin. Orthographe de l'édition conservée (très-humblement,
+# Ecriture, Etats, déréglements, non-seulement).
+# col. | forme A | forme B | retenue | raison
+— | 5 (dans les références) | 5 | 3 ou 5 selon le glyphe | le 3 de Migne a le haut plat, sans hampe ; le 5 a une hampe à gauche (zoom : « Joan. XIII, 34 », « Hebr. IV, 15 », « Matth. XXII, 39 », « Luc. VI, 31 »)
+— | (95), (93)… appels de note | idem | [93] etc. | appels gardés à leur place, entre crochets ; notes en bas de colonne reprises dans « notes »
+740 | Diliges … (Matth. xxii, 59.) | (Matth. xx, 59.) | XXII, 39 | image (zoom)
+741 | Tob. iv | Tob. 1v | IV | image
+741 | vous fit | vous fit | fît | image (zoom) : circonflexe
+741 | — | — | Luc. VI, 31 | image (zoom)
+741 (note 89) | I Reg. xviii, i | 1 Reg. xvi, 1 | I Reg. XVIII, 1 | image
+742 (note 90) | Joan. xiii, 51 | Jéan. x1n1, 34 | Joan. XIII, 34 | image (zoom)
+743 | — | ignerants | ignorants | image
+743 (note 91) | Hebr. iv, 15 | 1v, 45 | IV, 15 | image (zoom)
+744 (note 92) | Luc. vi, 58 | V1, 58 | VI, 38 | glyphe du 3
+744 (note 93) | (95) | (95) | 93 | glyphe du 3 ; la note 95 est à la col. 745
+744 (note 94) | Corde magno et animo volenti. | idem | sans référence, en romain | tel qu'imprimé (zoom)
+745 | noire vie | noire vie | notre vie | image (zoom) : t écrasé
+745 | II Cor. xii, 15 | xt, 15 | XII, 15 | image
+746 | Joan. x, 50 | x, 50 | X, 30 | glyphe du 3
+747 | Act. iv, 52 | 1V, 32 | IV, 32 | image
+747 | accordez-nous† | accordez-noust | accordez-nous | marque parasite
+748 | Prov. v :, 19 | v:, 19 | VI, 19 | image (zoom) : I écrasé
+748 (note 97) | (unanimes) | (unanimes) | (unanimes) | entre parenthèses, tel qu'imprimé
+749 | reconciliant | reconciliant | reconciliant | image (zoom) : sans accent, tel qu'imprimé
+749 | II Cor. xiii, 11 | x, 11 | XIII, 11 | image
+749 | sans peire | sans peire | sans peine | image
+750 | Non agit perperum | idem | perperum | tel qu'imprimé (zoom) ; la Vulgate a « perperam »
+750 | par la pratique des vertus | idem | sans point final | tel qu'imprimé (zoom)
+750 | Omnia sustinet (sans numéro) | idem | sans numéro | tel qu'imprimé
+750 | I Cor. xiii, -8 | xu1, -8 | XIII, 5-8 | image (zoom) : 5 à hampe
+750 (note 98) | I Cor. xiv, 35 | x1v, 35 | XIV, 33 | glyphe du 3
+751 | la grèce | la grèce | la grâce | image
+751 | Matth. xix, 19 | xx, 19 | XIX, 19 | image (zoom)
+751 | moyèns | moyèns | moyens | image (zoom) : tache au-dessus du e, pas un accent
+752 | temoigner | temoigner | temoigner | image (zoom) : sans accent, tel qu'imprimé
+752 | affenser | affenser | offenser | image
+752 | Ephes. iv, 51 | 1v, 31 | IV, 31 | image (zoom)
+752 | non seulement (fin de ligne) | non / seulement | non seulement | image (zoom) : pas de trait d'union, tel qu'imprimé
+752 (note 100) | Luc. xxiii, 34 | XXI, 54 | XXIII, 34 | image (zoom)
+752 (note 101) | vestram | vestra | vestram | image (zoom)
+753 | qu'il vous offensent | idem | qu'il vous offensent | tel qu'imprimé (zoom)
