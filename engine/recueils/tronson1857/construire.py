@@ -17,7 +17,8 @@ appels de note [n]) :
   @N n                      note n du bas de colonne
 Un deuxième point sans numéros garde un élément par paragraphe imprimé : on ne découpe jamais au sens.
 Un dernier paragraphe imprimé sans numéro après des articles numérotés (« Enfin… ») prend le rang suivant, marqué
-sans_numero (le numéro n'est pas affiché). Un appel peut porter l'astérisque de l'édition : [142*], @N 142*.
+sans_numero (le numéro n'est pas affiché). Des vers imprimés ligne à ligne s'écrivent dans un même paragraphe,
+séparés par « \\n » (retour à la ligne au rendu). Un appel peut porter l'astérisque de l'édition : [142*], @N 142*.
 """
 import json, pathlib, re
 
@@ -26,6 +27,7 @@ SORTIE = ICI.parents[2] / 'data/examens/tronson.json'
 
 # ordre du livre, identifiant stable, série
 EXAMENS = [
+    ('CIII', 'paix-confiance-en-dieu'),
     ('CIV', 'dieu-charite'),
     ('CV', 'dieu-complaisance'),
     ('CVI', 'dieu-bienveillance'),
@@ -53,12 +55,19 @@ EXAMENS = [
     ('CXXXVI', 'orgueil-vanite-2'),
     ('CXXXVII', 'orgueil-ambition'),
     ('CXXXVIII', 'orgueil-presomption'),
+    ('CLIX', 'mortification-propre-jugement'),
+    ('CLX', 'mortification-propre-volonte'),
+    ('CXCV', 'patience-en-general'),
+    ('CXCVI', 'patience-en-particulier'),
     ('CC', 'paresse-oisivete'),
     ('CCIII', 'paresse-emploi-du-temps'),
+    ('CCIV', 'paix-interieure'),
+    ('CCV', 'patience-douceur'),
     ('CCVI', 'paresse-tiedeur'),
 ]
 GROUPES = {'dieu': 'Charité envers Dieu', 'charite': 'Charité envers le prochain', 'humilite': 'Humilité', 'orgueil': 'Orgueil',
-           'paresse': 'Oisiveté et tiédeur'}
+           'paresse': 'Oisiveté et tiédeur', 'paix': 'Confiance et paix intérieure',
+           'mortification': 'Mortification du jugement et de la volonté', 'patience': 'Patience et douceur'}
 ROMAINS = dict(I=1, V=5, X=10, L=50, C=100, D=500, M=1000)
 
 
@@ -76,6 +85,7 @@ def lire(num, slug):
         if not ligne.strip():
             continue
         balise, _, reste = ligne.partition(' ')
+        reste = reste.replace('\\n', '\n')  # vers : « \n » dans le texte, retour à la ligne
         if balise.startswith('#'):
             tete[balise[1:]] = reste
         elif balise == '@P1':

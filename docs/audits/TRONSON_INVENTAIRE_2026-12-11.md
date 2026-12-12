@@ -220,6 +220,15 @@ Deux particularités de l'édition, gardées dans les données : un dernier arti
 numérotés (« Enfin… », CIV et CCIII), qui prend le rang suivant sans numéro affiché (`sans_numero`) ; une note
 numérotée « 142* » (CCVI). Les pentes Paresse, Tiédeur, Indifférence, Faiblesse devant l'occasion (négligence),
 Inconstance et Dissipation reçoivent leurs examens selon la table ci-dessus (`app/src/lib/examen/temperaments.ts`).
-Restent à transcrire, pour les autres pentes : CCV (douceur), CXCV-CXCVI (patience), CLIX-CLX (propre jugement et
-propre volonté), CCIV (paix intérieure), CIII (confiance en Dieu), CXXIII (prudence), CLXI-CLXIII (amour-propre,
-imagination), CLXV-CLXIX (mortification des sens).
+
+## Lot 9 (12 décembre 2026) : pentes du bilieux et du mélancolique
+
+CIII (confiance en Dieu), CLIX-CLX (mortification du propre jugement, de la propre volonté), CXCV-CXCVI (patience I-II),
+CCIV (paix intérieure) et CCV (douceur chrétienne) transcrits et relus sur l'image (`decisions_bilieux_melancolique.txt`).
+Colonnes vérifiées sur le scan : CIII 730 (fin col. 731), CLIX 806, CLX 807 (fin col. 808), CXCV 853, CXCVI 855 (fin
+col. 856), CCIV 866, CCV 867 (fin col. 869). Groupes : « Confiance et paix intérieure » (`tronson:paix-*`),
+« Mortification du jugement et de la volonté » (`tronson:mortification-*`), « Patience et douceur »
+(`tronson:patience-*`). Les titres de série (« IXᵉ de la mortification », « Iᵉʳ de la patience ») viennent du corps.
+
+Restent à transcrire, pour les dernières pentes : CXXIII (prudence), CLXI-CLXIII (amour-propre, imagination), CLXV-CLXIX
+(mortification des sens) ; supplément XXXVI (médisance) à lire.

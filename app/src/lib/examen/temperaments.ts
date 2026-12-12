@@ -6,7 +6,7 @@
  * Les pentes et leurs tempéraments sont ceux de Temperamentum (`temperamentum/src/data/defauts.ts`, d'après Hock,
  * ch. II à V). Une pente est une inclination à surveiller, jamais une faute : rien n'est déduit du tempérament, et le
  * choix de l'examen reste libre. Seuls figurent les examens déjà transcrits (data/examens/tronson.json) ; les autres
- * pentes (colère, obstination, tristesse…) attendent la transcription de leurs examens.
+ * pentes (précipitation, sensualité, envie…) attendent la transcription de leurs examens.
  */
 import type { NoteJour } from '../types.ts';
 
@@ -36,6 +36,18 @@ export const PENTES: Pente[] = [
 		]
 	},
 	{
+		id: 'colere',
+		nom: 'Colère',
+		temperaments: ['C'],
+		examens: ['tronson:patience-douceur', 'tronson:patience-en-general', 'tronson:patience-en-particulier']
+	},
+	{
+		id: 'obstination',
+		nom: 'Obstination et jugement propre',
+		temperaments: ['C'],
+		examens: ['tronson:mortification-propre-jugement', 'tronson:mortification-propre-volonte']
+	},
+	{
 		id: 'mepris',
 		nom: 'Impatience et mépris envers les autres',
 		temperaments: ['C'],
@@ -50,7 +62,12 @@ export const PENTES: Pente[] = [
 	{ id: 'vanite', nom: 'Vanité', temperaments: ['S'], examens: ['tronson:orgueil-vanite-1', 'tronson:orgueil-vanite-2'] },
 	{ id: 'inconstance', nom: 'Inconstance', temperaments: ['S'], examens: ['tronson:paresse-emploi-du-temps'] },
 	{ id: 'dissipation', nom: 'Dissipation et curiosité', temperaments: ['S'], examens: ['tronson:paresse-emploi-du-temps'] },
-	{ id: 'jugement-hatif', nom: 'Jugements hâtifs', temperaments: ['S', 'M'], examens: ['tronson:charite-defauts'] },
+	{
+		id: 'jugement-hatif',
+		nom: 'Jugements hâtifs',
+		temperaments: ['S', 'M'],
+		examens: ['tronson:charite-defauts', 'tronson:mortification-propre-jugement']
+	},
 	{
 		id: 'susceptibilite',
 		nom: 'Susceptibilité',
@@ -66,9 +83,22 @@ export const PENTES: Pente[] = [
 		id: 'ressentiment',
 		nom: 'Ressentiment',
 		temperaments: ['M', 'C'],
-		examens: ['tronson:charite-amour-ennemis', 'tronson:charite-supporter-defauts']
+		examens: ['tronson:charite-amour-ennemis', 'tronson:charite-supporter-defauts', 'tronson:patience-douceur']
 	},
-	{ id: 'critique', nom: 'Esprit critique', temperaments: ['M'], examens: ['tronson:charite-defauts'] },
+	{
+		id: 'critique',
+		nom: 'Esprit critique',
+		temperaments: ['M'],
+		examens: ['tronson:charite-defauts', 'tronson:mortification-propre-jugement']
+	},
+	{
+		id: 'tristesse',
+		nom: 'Tristesse et découragement',
+		temperaments: ['M'],
+		examens: ['tronson:paix-interieure', 'tronson:paix-confiance-en-dieu']
+	},
+	{ id: 'irresolution', nom: 'Irrésolution et pusillanimité', temperaments: ['M'], examens: ['tronson:paix-confiance-en-dieu'] },
+	{ id: 'scrupule', nom: 'Scrupule', temperaments: ['M'], examens: ['tronson:paix-confiance-en-dieu', 'tronson:paix-interieure'] },
 	{ id: 'paresse', nom: 'Paresse', temperaments: ['P'], examens: ['tronson:paresse-oisivete', 'tronson:paresse-emploi-du-temps'] },
 	{ id: 'tiedeur', nom: 'Tiédeur', temperaments: ['P'], examens: ['tronson:paresse-tiedeur'] },
 	{

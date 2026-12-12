@@ -1,0 +1,18 @@
+#id CXCV
+#col 853-855
+#serie Iᵉʳ de la patience.
+#titre De la patience en général.
+@P1 Adorons Notre-Seigneur se proposant lui-même sur le Calvaire pour un modèle de patience : *Inspice et fac secundum exemplar quod tibi in monte monstratum est.* (*Exod.* XXV, 40.) Il y souffre les douleurs les plus violentes qui furent jamais, et il les souffre dans une paix et avec une joie qui ravissent le ciel et la terre [137*]. Quels devoirs et quels hommages ne devons-nous pas rendre à cet aimable Sauveur dans cet état ?
+@P2 Ceux qui sont doués d'une véritable patience, souffrent en paix et sans trouble toutes les afflictions qui se présentent.
+@Q Ils savent si bien modérer la tristesse et toutes les autres passions qui s'élèvent naturellement aux approches et aux premières atteintes du mal, que, quelque émotion qu'ils sentent au dedans d'eux-mêmes, le cœur n'est jamais troublé.
+@Q Ils règlent tellement leur extérieur, qu'on ne voit rien dans leurs paroles, dans leurs gestes ni dans leurs actions, qui marque de l'emportement, de la précipitation, ou de l'aigreur.
+@Q Ils se conservent en cet état de paix au milieu de leurs plus grands maux ; et soit que ces maux soient extérieurs ou intérieurs, soient qu'ils tourmentent le corps ou qu'ils affligent l'esprit, ils se possèdent toujours également.
+@Q+ *Non contristabit justum quidquid ei acciderit.* (*Prov.* XII, 21.)
+@Q Ils ne se contentent pas de souffrir sans murmure et sans ressentiment, ce qui est le premier degré de la patience, qu'ils savent être d'obligation ; mais ils tâchent encore de souffrir avec amour et avec joie ce qui fait le comble de cette vertu.
+@Q Ils regardent tous les maux qui leur peuvent arriver, avec une résolution constante de mourir, plutôt que de rien faire pour les éviter qui puisse déplaire à Dieu.
+@Q S'il leur arrive quelquefois de pleurer, de gémir, de soupirer, c'est toujours avec modération, sans excès et dans une grande tranquillité de cœur,
+@Q Ils ne se flattent pas aisément de la pensée qu'ils sont patients, parce qu'ils n'ignorent pas que souvent on s'y trompe, et que la plupart du monde attribue à la patience ce qui n'est qu'une pure insensibilité, ou l'effet de quelque passion qui étouffe en eux le sentiment de la douleur.
+@Q Enfin, ils ont pour la patience tout l'amour et toute l'estime que demande une vertu que l'Apôtre reconnaît être le premier effet de la charité : *Charitas patiens est* (*I Cor.* XIII, 4) ; et que saint Jacques nous apprend être la consommation de toutes les vertus : *Patientia opus perfectum habet, ut sitis perfecti et integri in nullo deficientes.* (*Jac.* I, 4.)
+@P2+ Examinons par ces marques si nous avons une véritable patience.
+@P3 Mon Dieu, que la patience nous deviendrait aimable, si nous pouvions croire avec les saints qu'elle nous fait vos imitateurs, et qu'elle nous rend semblables à votre Fils : *Quisquis patiens est, Dei Patris imitator est, et assimilatur Christo.* Ouvrez nos yeux sur ces grands avantages, et ne souffrez pas qu'ayant le bonheur d'être vos enfants, et d'être dévoués particulièrement à votre service, nous négligions la pratique d'une vertu que vous nous recommandez comme notre Maître, et dont vous nous donnez l'exemple comme notre Père. *Servos enim oportet esse obsequentes, et filios non decet esse degeneres.* (S. Cypr., *De bono patient.*)
+@N 137* Patientia sua ita passus est, ut doceret patientiam nostram. (S. Aug., serm. 9, *De verb. Apost.*)

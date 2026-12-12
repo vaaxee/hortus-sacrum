@@ -74,6 +74,11 @@ describe('particularités de l’édition', () => {
 			[6, true]
 		]);
 	});
+	it('les vers de l’hymne (CCV) gardent leurs retours à la ligne', () => {
+		const e = examens.find((x) => x.id === 'tronson:patience-douceur')!;
+		expect(e.resolution).toContain('Virgo singularis,\nInter omnes mitis,\nNos culpis solutos,\nMites fac et castos.');
+		expect(rendreExamen(e.resolution, e.id)).toContain('Virgo singularis,<br>Inter omnes mitis,');
+	});
 	it('la note « 142* » a son appel et une ancre valide', () => {
 		const e = examens.find((x) => x.id === 'tronson:paresse-tiedeur')!;
 		expect(Object.keys(e.notes).sort()).toEqual(['142', '142*']);

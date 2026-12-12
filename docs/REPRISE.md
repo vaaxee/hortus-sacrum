@@ -75,7 +75,8 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de
 Tronson, t. II de Migne), lot 2 (CX-CXIX, charité envers le prochain) et lot 3 (CXXV-CXXXII humilité, CXXXIII-CXXXVIII
 orgueil) faits, puis le lot 8 (12 déc. : CIV-CVI charité envers Dieu, CC oisiveté, CCIII emploi du temps, CCVI tiédeur,
-pour les pentes du flegmatique) : 30 examens dans `data/examens/tronson.json` (chaîne : vues archive.org, Tesseract par colonne, décisions
+pour les pentes du flegmatique) et le lot 9 (12 déc. : CIII, CLIX-CLX, CXCV-CXCVI, CCIV, CCV, pour le bilieux et le
+mélancolique) : 37 examens dans `data/examens/tronson.json` (chaîne : vues archive.org, Tesseract par colonne, décisions
 sur l'image, `engine/recueils/tronson1857/`). Méthode d'Ignace (trad. Debuchy 1910, p. 31-34 : `ignace:examen-particulier`,
 `ignace:quatre-additions`) et *Manuel du chrétien* (Québec 1813, p. 228-230 : `manuel1813:examen`,
 `manuel1813:penitences-conditionnelles`) faits, dans `data/prieres/sources.json` (partie « Examen particulier »).
@@ -104,9 +105,12 @@ tempéraments de Temperamentum `src/data/defauts.ts`, d'après Hock).
 **Lot 8 fait** (12 déc.) : CIV-CVI, CC, CCIII, CCVI transcrits (`decisions_flegmatique.txt`) ; pentes Paresse, Tiédeur,
 Indifférence, Faiblesse devant l'occasion, Inconstance, Dissipation ajoutées à `PENTES` : le flegmatique a désormais ses
 propositions. Le format accepte un dernier article sans numéro (« Enfin… » : `sans_numero`, rang suivant, numéro non
-affiché) et un appel « [142*] » (`rendreExamen` le protège de l'italique). **Suite** : CCV douceur, CXCV-CXCVI patience,
-CLIX-CLX jugement et volonté propres (bilieux) ; CCIV paix intérieure, CIII confiance (mélancolique) ; puis CXXIII
-prudence, CLXI-CLXIII, CLXV-CLXIX ; à chaque lot, compléter `PENTES`.
+affiché) et un appel « [142*] » (`rendreExamen` le protège de l'italique).
+**Lot 9 fait** (12 déc.) : CIII, CLIX-CLX, CXCV-CXCVI, CCIV, CCV (`decisions_bilieux_melancolique.txt`) ; pentes Colère,
+Obstination, Tristesse, Irrésolution, Scrupule ajoutées, CCV joint au Ressentiment, CLIX à la Critique et aux Jugements
+hâtifs. Vers imprimés ligne à ligne : « \n » dans `texte/` (hymne de CCV). **Suite** : CXXIII prudence (précipitation,
+irrésolution), CLXI-CLXIII amour-propre et imagination (susceptibilité, dissipation), CLXV-CLXIX mortification des
+sens (sensualité, intempérance) ; à chaque lot, compléter `PENTES`.
 
 ## Reste à faire
 

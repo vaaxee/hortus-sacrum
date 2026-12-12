@@ -8,6 +8,68 @@
  },
  "examens": [
   {
+   "id": "tronson:paix-confiance-en-dieu",
+   "numero": "CIII",
+   "rang": 103,
+   "titre": "De la confiance en Dieu.",
+   "groupe": "Confiance et paix intérieure",
+   "serie": "De la confiance en Dieu.",
+   "colonnes": "730-731",
+   "adoration": "Adorons Dieu nous invitant avec une tendresse de père à mettre en lui toute notre confiance [83]. Il sait que nous avons de grands besoins et de puissants ennemis ; et pour nous délivrer des uns et nous mettre à couvert des autres, il veut être lui-même notre force, notre sûreté et notre espérance [84]. Remercions de tout notre cœur cette divine bonté, et rendons-lui toutes sortes d'hommages.",
+   "intro_questions": "Examinons si nous avons toute la confiance que nous devons avoir en Dieu, et qu'il désire de nous.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "L'âme qui est bien établie dans cette vertu, s'appuie uniquement, soit pour le présent, soit pour l'avenir, sur la bonté de son Père céleste."
+    },
+    {
+     "n": 2,
+     "corps": "Elle ne compte pour rien la faveur des princes, le crédit des grands, l'appui des créatures ; et si quelquefois elle est obligée d'y recourir, elle les regarde si bien comme les instruments de la Providence, qu'elle ne cherche jamais leurs secours avec empressement, et qu'elle ne s'inquiète aussi jamais, lorsqu'elle s'en voit privée."
+    },
+    {
+     "n": 3,
+     "corps": "Elle ne se trouble pas même de se voir abandonnée de ses parents, de ses amis et de ses proches ; et quand tout le monde se soulèverait contre elle, elle demeurerait toujours inébranlable dans sa paix, et dirait avec le Prophète : *Le Seigneur est mon protecteur, qu'est-ce que je pourrais craindre ?* (*Psal.* XXVI, 1.)"
+    },
+    {
+     "n": 4,
+     "corps": "La crainte de manquer de santé, de force ou de talents, ne lui fait point refuser les emplois où elle est appelée ; sachant que Dieu est un bon Père, qui n'abandonne jamais ses enfants dans le besoin, et qui se sert, quand il lui plaît, des personnes les plus grossières pour en faire les instruments de sa gloire."
+    },
+    {
+     "n": 5,
+     "corps": "Elle ne craint pas non plus quand elle ne voit aucun fonds assuré pour sa subsistance, parce qu'elle sait que le nécessaire ne manque point à ceux qui servent Dieu fidèlement."
+    },
+    {
+     "n": 6,
+     "corps": "Dans les pensées qui lui viennent de retrancher quelque chose du temps qu'elle doit donner au service de Dieu, pour l'employer à se procurer quelque établissement, elle est si pénétrée de cette grande maxime de l'Evangile : *Ne vous mettez point en peine pour le lendemain* (*Matth.* VI, 34), qu'elle ne s'inquiète nullement de l'avenir, se reposant sur ce que Dieu connaît tous ses besoins."
+    },
+    {
+     "n": 7,
+     "corps": "Dans ses entreprises, ses affaires et toute sa conduite, elle ne fait aucun fond sur sa naissance, sur ses richesses, sur ses lumières, sur sa prudence ni sur ses talents ; elle agit toujours avec autant de soin que si tout le succès dépendait d'elle ; néanmoins, elle ne l'attend que de la bénédiction que Dieu lui donnera."
+    },
+    {
+     "n": 8,
+     "corps": "Elle ne s'appuie pas même sur les moyens spirituels qu'elle a entre les mains, pour sa perfection et pour son salut ; et, quoiqu'elle reçoive beaucoup de grâces sous la conduite de son directeur, qu'une certaine manière d'oraison lui soit très-avantageuse, qu'elle se perfectionne extraordinairement dans la solitude, que tel secours lui paraisse nécessaire pour se sauver, elle demeure parfaitement en paix lorsqu'elle en est privée, et elle se console en Dieu, qui l'a ainsi permis."
+    },
+    {
+     "n": 9,
+     "corps": "Dans les maladies, les pertes, les disgrâces et les autres adversités, elle ne cherche jamais ailleurs qu'en Notre-Seigneur sa consolation et son appui, sachant que ce n'est qu'en lui seul qu'on les peut trouver."
+    },
+    {
+     "n": 10,
+     "corps": "Enfin, dans quelque état et quelque extrémité qu'elle se trouve, soit pour le corps ou pour l'âme, soit pour elle-même ou pour les autres, elle imite, dans sa confiance, ce grand patriarche qui reçut de Dieu toutes sortes de bénédictions, pour avoir espéré contre toute espérance, *Contra spem in spem.* (*Rom.* IV, 18.)"
+    }
+   ],
+   "resolution": "Mon Dieu, je sais que vous vous complaisez extrêmement dans les âmes qui mettent leur confiance en vous, et que vous versez à pleines mains vos grâces sur elles ; je sais que vous vous retirez de celles qui s'appuient sur la créature, et que vous leur donnez votre bénédiction [85]. Pourrais-je bien, après cette connaissance, m'attirer ce reproche : *Voilà l'homme qui ne s'est pas confié en Dieu* [86] ? Que je m'abandonne donc à vous dès ce moment et pour toujours, ô mon Dieu, et que je ne me repose jamais sur les créatures qui trompent, qui ne font que passer, et qui donnent la mort à ceux qui s'y confient : *Moriuntur, et ad mortem trahunt.* (S. Aug.)",
+   "notes": {
+    "83": "*Jacta super Dominum curam tuam, et ipse te enutriet.* (*Psal.* LIV, 23.)",
+    "84": "*Factus es spes mea, turris fortitudinis a facie inimici.* (*Psal.* LX, 4.)",
+    "85": "*Maledictus homo qui confidit in homine et ponit carnem brachium suum.* (*Jerem.* XVII, 5.)",
+    "86": "*Ecce homo qui non posuit Deum adjutorem suum.* (*Psal.* LI, 9.)"
+   },
+   "apres_questions": "Examinons si nous avons été dans ces dispositions et dans ces sentiments, et si nous avons été fidèles à ces pratiques."
+  },
+  {
    "id": "tronson:dieu-charite",
    "numero": "CIV",
    "rang": 104,
@@ -1290,6 +1352,188 @@
    "apres_questions": "Examinons si la présomption et la trop bonne opinion de nous-mêmes n'ont point causé en nous quelques-uns de ces déréglements."
   },
   {
+   "id": "tronson:mortification-propre-jugement",
+   "numero": "CLIX",
+   "rang": 159,
+   "titre": "De la mortification du propre jugement.",
+   "groupe": "Mortification du jugement et de la volonté",
+   "serie": "IXᵉ de la mortification.",
+   "colonnes": "806-807",
+   "adoration": "Adorons Notre-Seigneur Jésus-Christ dans son enfance, nous donnant un rare exemple de la mortification du propre jugement. Il avait, dans cet âge, un jugement très-parfait ; ses lumières et ses connaissances étaient sans bornes ; sa prudence et sa sagesse étaient consommées : cependant il ne paraît pas, durant tout ce temps-là, avoir jamais jugé de personne, avoir décidé de quoi que ce soit, ni s'être conduit en rien par lui-même. Ne perdons jamais de vue ce divin modèle, et qu'il nous soit un objet continuel de respect et de vénération.",
+   "intro_questions": "Examinons si nous avons travaillé à mortifier notre propre jugement.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Le propre jugement se donne la liberté d'examiner curieusement, et de condamner quelquefois avec beaucoup de légèreté, les actions, les sentiments et la conduite des autres sans épargner personne."
+    },
+    {
+     "n": 2,
+     "corps": "Il rejette sans scrupule les avis qu'on lui donne, et même ceux de ses supérieurs, lorsque ces avis ne sont pas de son goût ; ou bien, avant que de s'y soumettre, il en veut savoir les raisons. *Multas facit quæstiones : cur ? Quare hoc præceptum ? Unde hoc venit ? Quis hoc adinvenit consilium ?* (S. Bern., *De virt. obed.*) *Multos videmus (post præcipientis imperium), multas facere quæstiones : cur, quare, quamobrem (sæpius interrogare, crebras ingeminare querelas), quærere quare hoc præcipit, unde hoc venit, quis hoc adinvenit consilium ?* (S. Bern., *De virt. obed.*, n. 5.)"
+    },
+    {
+     "n": 3,
+     "corps": "Il ne peut croire que la perfection demande une obéissance aveugle ; et se persuadant, contre le sentiment des saints, qu'elle n'est bonne que pour les gens simples et ignorants, il dit toujours en lui-même : *Nisi videro, non credam* (*Joan.* XX, 25), je ne le croirai pas que je n'en sois convaincu par mes propres lumières."
+    },
+    {
+     "n": 4,
+     "corps": "Il présume si fort de lui-même, et abonde tellement en son sens, qu'il croit n'avoir pas besoin de demander d'avis ; et comme il prend ses imaginations pour des raisonnements infaillibles, et toutes ses pensées pour des oracles, il ne veut point d'autre directeur que lui-même pour se conduire."
+    },
+    {
+     "n": 5,
+     "corps": "Il a une telle attache à ses sentiments, qu'il ne veut céder à personne ; il conteste, il pointille, il dispute sans cesse ; et il n'est jamais satisfait, qu'on ne se soumette à ce qu'il dit."
+    },
+    {
+     "n": 6,
+     "corps": "Enfin, il se porte à cet excès de déréglement, qu'il raisonne sur tout, qu'il prononce sur tout, qu'il décide souverainement de tout, comme si toutes choses étaient de sa juridiction et lui étaient soumises."
+    }
+   ],
+   "resolution": "Mon Dieu, puisque vous m'apprenez par vos saints, que s'appuyer sur son propre jugement est un très-grand obstacle à la perfection, et que celui qui s'y attache, se fait plus de tort que ne lui en pourraient faire tous les démons ; bénissez, je vous prie, la résolution que je prends d'y renoncer toute ma vie : car je vois bien que sans cela ma perte est inévitable. *Perniciem æternam evadere impossibile est quemquam judicio proprio confidentem.* (Cassian., coll. 16, c. 1.)",
+   "notes": {},
+   "apres_questions": "Examinons si, pour mortifier notre propre jugement, nous avons tâché de nous corriger de ces défauts"
+  },
+  {
+   "id": "tronson:mortification-propre-volonte",
+   "numero": "CLX",
+   "rang": 160,
+   "titre": "De la mortification de la propre volonté.",
+   "groupe": "Mortification du jugement et de la volonté",
+   "serie": "Xᵉ de la mortification.",
+   "colonnes": "807-808",
+   "adoration": "Adorons Notre-Seigneur, qui nous donne, durant tout le cours de sa vie un exemple continuel de la mortification de la propre volonté. Quoiqu'il ait voulu souffrir en sa nature humaine quelque sorte d'opposition à la volonté de son Père, il n'a néanmoins jamais rien fait que ce que voulait cet adorable Père, qu'en la manière qu'il le voulait, et parce qu'il le voulait. *Non quod ego volo, sed quod tu.* (*Marc.* XIV, 36.) *Non sicut ego volo, sed sicut tu.* (*Matth.* XXVI, 39.) *Non mea voluntas, sed tua fiat.* (*Luc.* XXII, 42.) Remercions-le de cet exemple, et de la grâce qu'il nous a méritée de le pouvoir suivre.",
+   "intro_questions": "Examinons, suivant les règles et la doctrine des saints, si nous avons eu soin de mortifier notre volonté.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Celui dont la volonté est mortifiée, ne recherche point à faire ce qu'il veut, mais il s'attache à bien faire ce qu'on lui dit : *Non quod vult facit, sed quod docetur.* (S. Basil., *Constit.*, cap. 22.)"
+    },
+    {
+     "n": 2,
+     "corps": "Il ne choisit plus ses emplois, ses occupations, ses études, ses divertissements ; il en laisse le choix à la personne qui le conduit, et s'en rapporte uniquement à elle. *Nec sibi ipsi, quid expedit, eligit, qui gubernationem suam alteri tradit.* (Id.)"
+    },
+    {
+     "n": 3,
+     "corps": "Il appréhende si fort de se déterminer par lui-même, qu'il est ravi qu'on lui règle jusqu'à ses moindres actions, et qu'on lui marque le temps et la manière de les faire."
+    },
+    {
+     "n": 4,
+     "corps": "Dans cette vue, il ne se contente pas du règlement général de la communauté, il en désire un plus particulier, qui lui spécifie tout le détail de la conduite qu'il doit tenir, et qui lui apprenne ce qu'il doit faire à chaque heure de la journée."
+    },
+    {
+     "n": 5,
+     "corps": "Il a même cette prévoyance de demander des règles sur lesquelles il puisse agir dans les cas extraordinaires, pour n'y point faire sa propre volonté."
+    },
+    {
+     "n": 6,
+     "corps": "Comme il craint toujours de la faire revivre, il ne dit jamais Je veux : ou Je ne veux pas ; se tenant sans cesse à l'égard de ses supérieurs dans la disposition d'obéissance où se tenait Notre-Seigneur envers son Père ; et, à l'égard de tous les autres, étant toujours prêt à se soumettre à ce qu'ils veulent, selon l'instruction du Prince des apôtres : *Subditi estote omni creaturæ, propter Deum.* (*I Petr.* II, 13.)"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, il n'a point de plus grand attrait que pour l'obéissance, parce qu'il sait que cette vertu est le tombeau de la propre volonté : *Sepulcrum voluntatis obedientia.* (S. Joan. Climac., grad. 4.)"
+    }
+   ],
+   "resolution": "Mon Dieu, puisque la propre volonté ôte tout le mérite à nos bonnes œuvres : *Facit ut bona nostra bona non sint.* (S. Bonav.) Puisqu'elle attire votre colère : *Ipsa bona in peccatum convertit.* (S. Bern., *De ord. vitæ.*) Et qu'elle nous rend dignes des peines éternelles : *Sola quæ deinceps damnare potest animas nostras.* (S. Bern., *De dupl. bapt.*) Rendez efficace le désir que nous avons de la mortifier sans cesse, et de résister à tous ses mouvements.",
+   "notes": {}
+  },
+  {
+   "id": "tronson:patience-en-general",
+   "numero": "CXCV",
+   "rang": 195,
+   "titre": "De la patience en général.",
+   "groupe": "Patience et douceur",
+   "serie": "Iᵉʳ de la patience.",
+   "colonnes": "853-855",
+   "adoration": "Adorons Notre-Seigneur se proposant lui-même sur le Calvaire pour un modèle de patience : *Inspice et fac secundum exemplar quod tibi in monte monstratum est.* (*Exod.* XXV, 40.) Il y souffre les douleurs les plus violentes qui furent jamais, et il les souffre dans une paix et avec une joie qui ravissent le ciel et la terre [137*]. Quels devoirs et quels hommages ne devons-nous pas rendre à cet aimable Sauveur dans cet état ?",
+   "intro_questions": "Ceux qui sont doués d'une véritable patience, souffrent en paix et sans trouble toutes les afflictions qui se présentent.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ils savent si bien modérer la tristesse et toutes les autres passions qui s'élèvent naturellement aux approches et aux premières atteintes du mal, que, quelque émotion qu'ils sentent au dedans d'eux-mêmes, le cœur n'est jamais troublé."
+    },
+    {
+     "n": 2,
+     "corps": "Ils règlent tellement leur extérieur, qu'on ne voit rien dans leurs paroles, dans leurs gestes ni dans leurs actions, qui marque de l'emportement, de la précipitation, ou de l'aigreur."
+    },
+    {
+     "n": 3,
+     "corps": "Ils se conservent en cet état de paix au milieu de leurs plus grands maux ; et soit que ces maux soient extérieurs ou intérieurs, soient qu'ils tourmentent le corps ou qu'ils affligent l'esprit, ils se possèdent toujours également.\n\n*Non contristabit justum quidquid ei acciderit.* (*Prov.* XII, 21.)"
+    },
+    {
+     "n": 4,
+     "corps": "Ils ne se contentent pas de souffrir sans murmure et sans ressentiment, ce qui est le premier degré de la patience, qu'ils savent être d'obligation ; mais ils tâchent encore de souffrir avec amour et avec joie ce qui fait le comble de cette vertu."
+    },
+    {
+     "n": 5,
+     "corps": "Ils regardent tous les maux qui leur peuvent arriver, avec une résolution constante de mourir, plutôt que de rien faire pour les éviter qui puisse déplaire à Dieu."
+    },
+    {
+     "n": 6,
+     "corps": "S'il leur arrive quelquefois de pleurer, de gémir, de soupirer, c'est toujours avec modération, sans excès et dans une grande tranquillité de cœur,"
+    },
+    {
+     "n": 7,
+     "corps": "Ils ne se flattent pas aisément de la pensée qu'ils sont patients, parce qu'ils n'ignorent pas que souvent on s'y trompe, et que la plupart du monde attribue à la patience ce qui n'est qu'une pure insensibilité, ou l'effet de quelque passion qui étouffe en eux le sentiment de la douleur."
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, ils ont pour la patience tout l'amour et toute l'estime que demande une vertu que l'Apôtre reconnaît être le premier effet de la charité : *Charitas patiens est* (*I Cor.* XIII, 4) ; et que saint Jacques nous apprend être la consommation de toutes les vertus : *Patientia opus perfectum habet, ut sitis perfecti et integri in nullo deficientes.* (*Jac.* I, 4.)"
+    }
+   ],
+   "resolution": "Mon Dieu, que la patience nous deviendrait aimable, si nous pouvions croire avec les saints qu'elle nous fait vos imitateurs, et qu'elle nous rend semblables à votre Fils : *Quisquis patiens est, Dei Patris imitator est, et assimilatur Christo.* Ouvrez nos yeux sur ces grands avantages, et ne souffrez pas qu'ayant le bonheur d'être vos enfants, et d'être dévoués particulièrement à votre service, nous négligions la pratique d'une vertu que vous nous recommandez comme notre Maître, et dont vous nous donnez l'exemple comme notre Père. *Servos enim oportet esse obsequentes, et filios non decet esse degeneres.* (S. Cypr., *De bono patient.*)",
+   "notes": {
+    "137*": "Patientia sua ita passus est, ut doceret patientiam nostram. (S. Aug., serm. 9, *De verb. Apost.*)"
+   },
+   "apres_questions": "Examinons par ces marques si nous avons une véritable patience."
+  },
+  {
+   "id": "tronson:patience-en-particulier",
+   "numero": "CXCVI",
+   "rang": 196,
+   "titre": "De la patience en particulier.",
+   "groupe": "Patience et douceur",
+   "serie": "IIᵉ de la patience.",
+   "colonnes": "855-856",
+   "adoration": "Adorons la patience de Notre-Seigneur, dont celle de Job a été une admirable figure. Ce saint homme souffrait avec une soumission parfaite et un entier abandon à la volonté de Dieu, la perte de ses richesses, de son honneur, de ses plaisirs [138]. Et c'est dans ces mêmes dispositions, mais infiniment plus parfaites, que Notre-Seigneur souffre au jardin des Oliviers la plus violente de toutes les agonies : *Pater, non mea voluntas, sed tua fiat.* (*Luc.* XXII, 42.) Oh ! que cette patience mérite bien nos hommages !",
+   "intro_questions": "Examinons si nous avons été patients dans tous les maux que nous avons soufferts.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Si nous sommes pauvres, et que Dieu nous ait laissés vivre dans cet état, exposés à toutes sortes de besoins ; n'en avons-nous point fait des plaintes, et n'avons-nous point murmuré contre sa providence ?"
+    },
+    {
+     "n": 2,
+     "corps": "Si nous avons eu des biens par notre naissance ou par quelque autre voie, et qu'on nous les ait enlevés, en avons-nous supporté la perte avec joie ; comme faisaient ces Chrétiens dont parle saint Paul, qui étaient ravis de se voir dépouillés de tous leurs biens, dans l'espérance d'en posséder un jour d'infiniment plus grands ?\n\n*Rapinam bonorum vestrorum cum gaudio suscepistis, cognoscentes vos habere meliorem et manentem substantiam.* (*Hebr.* X, 34.)"
+    },
+    {
+     "n": 3,
+     "corps": "Si, par quelque autre conduite de Dieu sur nous, nous n'avons pas eu toutes nos commodités, et que nous ayons manqué quelquefois du nécessaire ; ne nous en sommes-nous point fait un sujet d'inquiétude, de mauvaise humeur, et peut-être de colère ou de ressentiment contre ceux que nous croyions en être les auteurs ?"
+    },
+    {
+     "n": 4,
+     "corps": "Ne nous sommes-nous point laissés aller à ces mêmes sentiments d'impatience, lorsqu'il nous a fallu essuyer quelque affront, quelque mépris, quelques médisances, quelques calomnies, et quelque autre atteinte à notre honneur ?"
+    },
+    {
+     "n": 5,
+     "corps": "Ne nous sommes-nous point trop affligés de la mort de nos parents, de nos amis, des personnes d'autorité et de crédit que nous regardions comme notre appui, et en qui nous mettions toutes nos espérances ; au lieu de prier pour eux, de nous soumettre à la volonté de Dieu, et d'adorer sa conduite toujours pleine de sagesse et de bonté ?"
+    },
+    {
+     "n": 6,
+     "corps": "Ne nous sommes-nous point encore impatientés dans le temps des dégoûts, des craintes, des sécheresses, des tentations, et des autres peines ou de l'esprit ou du corps dont Dieu a permis que nous ayons été exercés, au lieu de recourir alors à la prière et à la pratique des bonnes œuvres, de nous appliquer soigneusement à éviter les moindres péchés, et de mettre plus que jamais notre confiance en Dieu ?"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, quelque tribulation qui nous soit arrivée, sommes-nous demeurés dans la paix et dans le calme, à l'exemple du Prophète, qui, au plus fort de ses afflictions, ne perdait point Dieu de vue, et ne s'occupait que de ses adorables volontés ? *Tribulatio et angustia invenerunt me, mandata tua meditatio mea est.* (*Psal.* CXVIII, 143.)"
+    }
+   ],
+   "resolution": "Que celui-là est heureux, ô mon Dieu ! qui a trouvé le secret d'être martyr dans la paix de l'Eglise : *Habet et pax Ecclesiæ martyres suos.* (S. Aug., serm. 230, *De temp.*) C'est là le privilége de la patience dans les adversités. Et c'est de vous, mon Jésus, que nous attendons cette vertu ; de vous, qui nous l'avez enseignée et méritée par votre exemple, et qui en voulez être vous-même la récompense : *Utrumque es mihi, o Domine Jesu, et speculum patiendi, et meritum patienti ; utrumque fortiter provocat, utrumque vehementer accendit.* (S. Laurent., *De lign. vit.*, tract. 5.)",
+   "notes": {
+    "138": "*Dominus dedit, Dominus abstulit : sicut Domino placuit, ita factum est. Sit nomen Domini benedictum.* (*Job* I, 21.)"
+   }
+  },
+  {
    "id": "tronson:paresse-oisivete",
    "numero": "CC",
    "rang": 200,
@@ -1380,6 +1624,110 @@
     "139": "*Quodcunque agit homo, quod propter hoc non agit, scilicet ut Deo serviatur, in eo quod agit otiatur.* (S. Bern., *Ad frat. de Monte Dei*, c. 8.)"
    },
    "apres_questions": "Ne l'avons-nous point perdu en quelqu'une de ces manières ?"
+  },
+  {
+   "id": "tronson:paix-interieure",
+   "numero": "CCIV",
+   "rang": 204,
+   "titre": "De la paix intérieure.",
+   "groupe": "Confiance et paix intérieure",
+   "serie": "De la paix intérieure.",
+   "colonnes": "866-867",
+   "adoration": "Adorons la paix profonde et inaltérable dont Dieu jouit de toute éternité, au milieu d'un nombre infini de différentes occupations. Honorons cette paix comme le vrai bien du ciel et le propre apanage des bienheureux, que Dieu seul peut faire descendre sur la terre et communiquer aux hommes. Adorons Jésus-Christ, nous apportant cette paix au jour de sa naissance, et nous la donnant comme le premier gage de son amour [140]. Que nos cœurs se répandent en louanges et en actions de grâces envers sa divine bonté, pour un bienfait si considérable.",
+   "intro_questions": "",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Comme la paix ne se trouve jamais dans les pécheurs : *Non est pax impiis, dicit Dominus* (*Isa.* LVII, 21), avons-nous déraciné entièrement le péché de notre cœur ?"
+    },
+    {
+     "n": 2,
+     "corps": "Avons-nous établi notre paix sur la ruine de nos passions ? Ne nous laissons-nous point surprendre quelquefois ? Quand elles nous attaquent et qu'il les faut combattre, le faisons-nous sans trouble ?"
+    },
+    {
+     "n": 3,
+     "corps": "La vue de nos défauts et de nos imperfections, de nos rechutes et de nos infidélités, de nos besoins et de nos misères, ne nous a-t-elle point donné trop d'inquiétude et de chagrin ?"
+    },
+    {
+     "n": 4,
+     "corps": "Quand on nous a fait trop attendre, qu'on nous a contredits, qu'on nous a obligés de répéter plusieurs fois une même chose, qu'on n'a tenu nul compte de ce que nous disions, qu'on s'est moqué de nous, ou qu'on nous a fait quelque autre traitement de cette nature, n'avons-nous point été de mauvaise humeur, et nous sommes-nous possédés assez pour n'en ressentir point d'émotion dans notre cœur, ou au moins pour ne le point témoigner au dehors ?"
+    },
+    {
+     "n": 5,
+     "corps": "Avons-nous reçu avec un acquiescement paisible et une soumission tranquille, tous les effets de la Providence et sur nous et sur les autres, quoique très-contraires à nos désirs ?"
+    },
+    {
+     "n": 6,
+     "corps": "Quand Dieu a permis qu'il nous soit arrivé quelque maladie, quelque perte de biens, quelque humiliation, les avons-nous supportées sans murmurer et sans nous plaindre de sa conduite ?"
+    },
+    {
+     "n": 7,
+     "corps": "En avons-nous fait de même dans le temps des dégoûts, des sécheresses, des tentations ?"
+    },
+    {
+     "n": 8,
+     "corps": "N'avons-nous point pensé à l'avenir avec trop de sollicitude, craignant de manquer du nécessaire, et de n'avoir pas de quoi fournir à tous nos besoins ?"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, quand nous avons été en paix, avons-nous examiné si cette paix n'était point fausse et trompeuse, et si elle ne venait point d'une lâche et continuelle complaisance que nous avons pour nos passions, et de ce que nous ne voulons pas nous faire la moindre violence pour les vaincre ? *Jam magna mala pacem appellant.* (*Sap.* XIV, 2.) *Dixerunt pax, pax ; et non erat pax.* (*Jerem.* VIII, 11.)"
+    }
+   ],
+   "resolution": "Mon Dieu, que le reproche que vous fîtes autrefois à sainte Marthe pour ses soins trop empressés, quoique ce fût dans une occasion où il s'agissait de s'employer pour vous, nous est un bel exemple pour ne nous jamais troubler [141] ! C'est à quoi nous sommes résolus de travailler désormais ; et afin que nous y soyons plus fidèles, faites-nous bien comprendre quel est le bonheur des hommes vraiment pacifiques, qui seuls méritent de porter le glorieux nom de vos enfants : *Beati pacifici, quoniam filii Dei vocabuntur.* (*Matth.* V, 9.)",
+   "notes": {
+    "140": "*Et in terra pax hominibus bonæ voluntatis.* (*Luc.* II.)",
+    "141": "*Martha, Martha, sollicita es, et turbaris erga plurima.* (*Luc.* X, 41.)"
+   }
+  },
+  {
+   "id": "tronson:patience-douceur",
+   "numero": "CCV",
+   "rang": 205,
+   "titre": "De la douceur chrétienne.",
+   "groupe": "Patience et douceur",
+   "serie": "De la douceur chrétienne.",
+   "colonnes": "867-869",
+   "adoration": "Adorons Notre-Seigneur sous cette aimable qualité d'Agneau de Dieu que saint Jean lui donne : *Ecce Agnus Dei* (*Joan.* I, 29) ; et que lui-même a voulu prendre, pour nous faire connaitre son extrême douceur : *Ego quasi Agnus mansuetus.* (*Jerem.* XI, 19.) Cette vertu a paru en lui avec éclat durant sa vie, elle a été admirée par ses ennemis dans sa passion, et elle a fait l'étonnement de tout le monde dans le temps de sa mort. Profitons de cet exemple et de l'avis qu'il nous donne de le suivre : *Discite a me, quia mitis sum et humilis corde.* (*Matth.* XI, 29.)",
+   "intro_questions": "Ceux qui ont la douceur chrétienne, répriment tellement tous les mouvements de la colère, qu'ils ne s'y laissent jamais aller, non pas même par surprise.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ils ne donnent nulle marque d'impatience ni d'emportement ; ils ne s'arrêtent point à ces ombrages ni à ces soupçons qui engendrent le dépit et le chagrin ; et ils ne donnent nul accès à tous ces mouvements qui portent dans le cœur le fiel et l'amertume."
+    },
+    {
+     "n": 2,
+     "corps": "Ils ne sont point de ces gens délicats qui se font peine de tout, ni de ces esprits aigres qui, pour un rien, se laissent aller à la froideur et à l'aversion, et quelquefois même au ressentiment et à la vengeance."
+    },
+    {
+     "n": 3,
+     "corps": "Ils ne savent ce que c'est que d'user de réparties brusques et piquantes, et beaucoup moins de reproches et de menaces."
+    },
+    {
+     "n": 4,
+     "corps": "Ils pardonnent aisément et se réconcilient sans peine."
+    },
+    {
+     "n": 5,
+     "corps": "Ils évitent, autant qu'ils peuvent, toutes sortes de contentions et de disputes ; ils défèrent volontiers aux sentiments des autres, et ils ne les contredisent jamais ; et si quelquefois ils sont obligés de le faire, c'est toujours avec une grande douceur."
+    },
+    {
+     "n": 6,
+     "corps": "Quelque antipathie et quelque opposition qu'ils sentent pour leurs frères, ils ne les rebutent point, ils les écoutent volontiers, ils leur font toujours un bon accueil."
+    },
+    {
+     "n": 7,
+     "corps": "Ils ne parlent jamais rudement, non pas même lorsqu'ils doivent corriger et reprendre, si ce n'est qu'ils aient vu que la douceur est inutile ; et encore dans ces circonstances, leur réprimande est toujours tempérée par tant de douceur, qu'elle se ressent plus de la bonté d'un père que de la sévérité d'un maître."
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, ils sont civils, affables, complaisants, honnêtes, officieux ; et s'ils ont de la dureté et de la rigueur, ce n'est que pour eux-mêmes."
+    }
+   ],
+   "resolution": "Mon Dieu, quand on lit dans l'Ecriture sainte le bon accueil que reçoivent de vous ceux qui sont doux et débonnaires, les soins que vous en prenez, les faveurs que vous leur faites, et la gloire que vous leur promettez ; il est aisé de connaitre l'estime que vous avez pour cette vertu, et le cas que nous en devons faire. Bénissez, ô mon Dieu, la résolution que nous faisons de la pratiquer fidèlement, et agréez que, pour obtenir cette grâce, nous nous adressions, avec toute l'Eglise, à la Mère de miséricorde et de douceur, la très-sainte Vierge :\n\nVirgo singularis,\nInter omnes mitis,\nNos culpis solutos,\nMites fac et castos.\n(*Hymn. Eccl.*)",
+   "notes": {},
+   "apres_questions": "Examinons si nous avons ces marques de la douceur chrétienne."
   },
   {
    "id": "tronson:paresse-tiedeur",

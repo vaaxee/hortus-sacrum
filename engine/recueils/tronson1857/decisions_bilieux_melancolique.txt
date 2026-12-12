@@ -1,0 +1,58 @@
+# Tronson, Examens particuliers (Migne, 1857, t. II, archive.org uvrescompltesd02tron). Même méthode que decisions_charite.txt :
+# lecture A archive.org, lecture B Tesseract 5 par colonne, écarts tranchés sur l'image. Règle commune : une lettre abîmée
+# à l'impression est rétablie ; une vraie coquille (autre lettre, ponctuation absente ou autre) est gardée.
+# Examens CIII (confiance en Dieu), col. 730-731, vues n372-n373 ; CLIX-CLX (propre jugement, propre volonté),
+# col. 806-808, vues n410-n411 ; CXCV-CXCVI (patience I-II), col. 853-856, vues n434-n435 ; CCIV (paix intérieure),
+# CCV (douceur chrétienne), col. 866-869, vues n440-n442.
+# Balisage : les vers de l'hymne de CCV, imprimés ligne à ligne, sont séparés par « \n » (retour à la ligne au rendu) ;
+# la note « 137* » de CXCV garde son astérisque. Le deuxième point de CCIV commence par sa première question : pas
+# d'intro_questions (rien n'est ajouté au texte).
+# col. | forme A | forme B | retenue | raison
+729 | (80) Jacla super Dominum | (82) Jacta super Dominum | note 83 | image : « (83) » au 3 abîmé, imprimé au bas de la colonne 729 ; aucun appel 80 ni 82 aux alentours, l'appel (83) est dans CIII (col. 730)
+730 | avons tout la confiance | avons tout: la confiance | toute la confiance | e final abîmé
+730 | Le Seigneur est mon protecteur… | id. | en italique | image
+730 | quand elle me voit au cun | quand elle ne voit aucun | ne voit aucun | image
+730 | retranche quelque | retranche:: quelque | retrancher quelque | fin de ligne abîmée
+731 | Matth. vi, 34 | Matth. v1, 54 | Matth. VI, 34 | image ; « Ne vous mettez point en peine pour le lendemain » en italique
+731 | s'mquiète nullement de avenir | id. | s'inquiète nullement de l'avenir | image
+731 | sur es moyens | sur es moyens | sur les moyens | l abîmé
+731 | Rom. iv, 18 | Rom. 1v, 18 | Rom. IV, 18 | image
+731 | votre bénédiction (85) | id. | bénédiction | image : « bénédiction » imprimé (la note 85 porte Maledictus) : coquille gardée
+806 | h avait | Il avait | Il avait | image
+806 | consommées : Ce-pendant | id. | : cependant | image : minuscule
+807 | (S. Berx., De virt. obed.) | id. | S. Bern. | n abîmé
+807 | prœæcipientis | præcipientis | præcipientis | image
+807 | défauts | défauts | défauts | aucun point imprimé : gardé
+807 | coll. 16, c. 4 | coll. 16, c. 1 | c. 1 | image
+807 | souniises | soumises | soumises | image
+808 | Marc. x1v, 56 | Marc. xiv, 36 | Marc. XIV, 36 | image
+808 | Matth. xxv1, 39 ; Luc. xxn, 42 | id. | XXVI, 39 ; XXII, 42 | image
+808 | (S. Basi., Constit.) | id. | S. Basil. | image
+808 | ({n.) | (Id.) | (Id.) | image : petites capitales, romain
+808 | I Petr. 11, 15 | I Petr. ii, 13 | I Petr. II, 13 | image
+808 | (S. Boav.) | (S. Bonav.) | S. Bonav. | image
+808 | mouvements, | mouvements. | mouvements. | image
+853 | (437) / (137') | (137*) | 137* | image : astérisque
+854 | evil les souffre | et il les souffre | et il les souffre | image ; « Il y souffre » en tête de phrase
+854 | Non contristabit… (Prov. xu, 21.) | id. | alinéa propre, Prov. XII, 21 | image : paragraphe à part, rattaché à l'article précédent (@Q+)
+854 | tranquillité de cœur, | id. | virgule gardée | image : virgule imprimée en fin d'alinéa
+854 | (Jac. LR #) | (Jac. i, 4.) | Jac. I, 4 | image
+855 | imitalor | imitalor | imitator | t italique abîmé
+855 | (S. Cyrr.) | (S. Cypr.) | S. Cypr. | image
+855 | meliorem: et | meliorem et | meliorem et | image : pas de deux-points
+856 | ca.omnies | calomnies | calomnies | l abîmé
+856 | Psal. cxvin, 1453 | Psal. cxviii, 143 | Psal. CXVIII, 143 | image
+856 | meritum patienti ; | id. | patienti | image : coquille gardée (patientis)
+856 | Job 1, 21 | Job i, 21 | Job I, 21 | image (note 138)
+866 | H paix | la paix | la paix | image
+866 | Isa. lv, 21 | Isa. lvii, 21 | Isa. LVII, 21 | image
+866 | descendre-snr | descendre sur | descendre sur | image : pas de trait d'union
+867 | nous à fait ; nous à obligés | nous a fait | a | image
+867 | Jerem. vi, 41 | Jerem. viii, 11 | Jerem. VIII, 11 | image
+867 | (140) Et in terra pax… (Luc. n.) | id. | Luc. II | image (note 140, col. 866)
+867 | Jerem. xx, 19 | Jerem. xi, 19 | Jerem. XI, 19 | image
+867 | connaitre (deux fois, CCV) | connaitre | connaitre | image : sans accent dans les deux cas, gardé
+868 | réparties | réparties | réparties | image : orthographe de l'édition
+868 | reprendre ;, | reprendre , | reprendre, | image : virgule
+868 | eux-mêmes. . | eux-mêmes. | eux-mêmes. | image
+869 | Virgo singularis… | id. | romain, un vers par ligne | image : l'hymne n'est pas en italique

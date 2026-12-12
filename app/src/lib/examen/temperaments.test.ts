@@ -24,6 +24,26 @@ describe('examens proposés selon le tempérament', () => {
 		expect(ids).toContain('tronson:humilite-aimer-son-abjection');
 		expect(ids).toContain('tronson:orgueil-en-general');
 	});
+	it('bilieux : orgueil, puis colère (douceur, patience) et obstination (jugement et volonté propres)', () => {
+		const ids = suggestions('C').map((x) => x.examenId);
+		expect(ids.slice(0, 4)).toEqual([
+			'tronson:orgueil-en-general',
+			'tronson:orgueil-sentiments-du-chretien',
+			'tronson:humilite-en-general',
+			'tronson:humilite-estime-amour'
+		]);
+		expect(ids).toContain('tronson:patience-douceur');
+		expect(ids).toContain('tronson:mortification-propre-volonte');
+		expect(suggestions('C').find((x) => x.examenId === 'tronson:patience-douceur')?.pentes).toEqual(['Colère', 'Ressentiment']);
+	});
+	it('mélancolique : la paix intérieure et la confiance en Dieu contre la tristesse et le scrupule', () => {
+		const s = suggestions('M');
+		expect(s.find((x) => x.examenId === 'tronson:paix-confiance-en-dieu')?.pentes).toEqual([
+			'Tristesse et découragement',
+			'Irrésolution et pusillanimité',
+			'Scrupule'
+		]);
+	});
 	it('flegmatique : paresse, tiédeur, indifférence, faiblesse devant l’occasion', () => {
 		const s = suggestions('P');
 		expect(s.map((x) => x.examenId)).toEqual([
