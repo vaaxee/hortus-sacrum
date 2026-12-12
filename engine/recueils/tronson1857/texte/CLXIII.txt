@@ -1,0 +1,14 @@
+#id CLXIII
+#col 811-812
+#serie XIIIᵉ de la mortification.
+#titre De la mortification de l'imagination.
+@P1 Adorons Notre-Seigneur dans le divin usage qu'il fait de son imagination. Il ne l'occupait jamais de représentations vaines et superflues ; il la remplissait toujours de choses saintes et utiles ; il la tenait soumise aux volontés de son Père, et ne la faisait servir qu'à ses adorables desseins. Rendons nos devoirs à ce divin Sauveur, et profitons de son exemple.
+@P2 Examinons quel usage nous faisons de notre imagination.
+@Q 1. Avons-nous soin de la tenir vide des idées du monde et de toutes ses vanités ?
+@Q+ Au lieu de nous en vider et de les rejeter quand elles se présentent, ne sommes-nous point assez infidèles pour nous y arrêter, pour les rappeler quand elles s'échappent, et même pour en former de nouvelles et de plus vives, ce qui est toujours dangereux et souvent criminel ?
+@Q+ N'est-ce pas ce déréglement qui nous fait perdre la plus grande partie de notre temps, et qui nous cause tant de distractions dans nos prières, dans nos oraisons et dans tous nos autres exercices ?
+@Q 2. Avons-nous tâché de remplir notre imagination des choses qui pouvaient servir à notre perfection et à notre salut, comme seraient la beauté de la vertu, la laideur du vice, les peines de l'enfer, les joies du paradis ?
+@Q+ Bien loin de graver en nous profondément ces saintes idées, n'avons-nous pas tâché au contraire d'en détourner notre esprit, pour le porter sur des objets plus agréables à la nature ?
+@Q+ N'est-ce point parce que ces idées nous déplaisent et qu'elles nous paraissent importunes, que nous avons écarté tous les discours qui les pouvaient rappeler et les faire renaître dans notre imagination ?
+@Q Enfin, avons-nous fait de notre imagination tout l'usage que Dieu demande de nous, en la privant de tout ce qui la pouvait satisfaire, en ne suivant point ses préventions et ses caprices ; en supportant avec patience et en esprit de pénitence ses égarements, ses extravagances et ses légèretés ; en un mot, en la faisant servir à la justice, comme elle a servi à l'iniquité ? *Sicut exhibuistis servire iniquitati ad iniquitatem, ita nunc exhibete servire justitiæ in sanctificationem.* (*Rom.* VI, 19.)
+@P3 Mon Dieu, qui savez combien notre imagination est difficile à gouverner ; qui voyez les idées fausses, vaines et inutiles qui nous affligent, qui nous assiégent, et qui nous désolent, et qui connaissez d'ailleurs notre faiblesse, assistez-nous de vos grâces particulières, afin que nous puissions nous rendre fidèles à cette instruction du sage : ne vous laissez point aller à vos imaginations : *Nec dederis in phantasiis cor tuum.* (*Eccli.* XXXIV, 6.)

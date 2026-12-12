@@ -1,0 +1,31 @@
+# Tronson, Examens particuliers (Migne, 1857, t. II, archive.org uvrescompltesd02tron). Même méthode que decisions_charite.txt :
+# lecture A archive.org, lecture B Tesseract 5 par colonne, écarts tranchés sur l'image. Règle commune : une lettre abîmée
+# à l'impression est rétablie ; une vraie coquille (autre lettre, ponctuation doublée ou absente) est gardée.
+# Examens CXXIII (règles de la sagesse ou prudence chrétienne), col. 757-758, vue n386 ; CLXI-CLXIII (amour-propre I-II,
+# imagination), col. 809-812, vues n412-n413 ; CLXV-CLXIX (mortification de la vue, de l'ouïe, de l'odorat, du goût,
+# du toucher), col. 813-819, vues n414-n417. CLXIV (mémoire) n'est pas du lot.
+# Balisage : les paragraphes latins imprimés à part, entre deux articles, suivent l'article qu'ils appuient (@Q+) ; le
+# second paragraphe de l'adoration de CLXVII est gardé à part ; dans CLXIII, « Enfin… » suit deux articles numérotés
+# (sans_numero). CLXV, CLXVI et CLXIX entrent dans leur deuxième point par le premier article : pas d'intro_questions.
+# col. | forme A | forme B | retenue | raison
+757-758 | — | — | Isa. XI, 2 ; Hebr. XII, 2 ; Matth. XXV, 13 ; « Maître » ; « ô mon Dieu » ; « prodiisti » | relus au zoom sur l'image
+809 | Je n'ai garde , 6 mon Dieu | idem | ô mon Dieu | accent circonflexe lu comme un 6
+810 | ils ne s mettent guère | idem | ils ne se mettent guère | e final abîmé (image)
+811 | il a tenait soumise | idem | il la tenait soumise | l abîmé, l'espace est vide (image)
+813 | Specula plena | Specula plena | Specula plena | coquille gardée (Augustin écrit Spectacula)
+813 | Confess. lib. III, c. 4 | c. 1, n. 1 | c. 1, n. 1 | image
+813 | (Eccli. IX, 5. )Il se prive | idem | (Eccli. IX, 5.) Il se prive | même paragraphe à l'impression ; espace mal placée rétablie
+814 | Form. honn. vit. | idem | Form. honn. vit. | abréviation de l'édition gardée
+814 | Eccli. xt, 16 | Eccli. XIII, 16 | Eccli. XIII, 16 | image
+815 | S. Ernrex ; S. Niz. ; Curysosr. ; Amwros., Ofic. | idem | S. Ephrem ; S. Nil. ; Chrysost. ; Ambros., Offic. | petites capitales mal lues (image)
+815 | abstineant.. (Con. Cabil. | idem | abstineant.. (Con. Cabil. | double point et « Con. » gardés (coquilles)
+815 | melioremaue reddit | melioremaue reddit | melioremaue | les deux lectures et l'image s'accordent : coquille gardée
+815 | Isa. 1, 24 | Isa. III, 24 | Isa. III, 24 | image
+816 | sous de vai.s prétextes | sous de vai | vains | n abîmé (image)
+816 | à exemple | à-Texemple | à l'exemple | apostrophe et l abîmés
+816 | (Synod. Auximatu., | (Synod. Auximan. | Synod. Auximan. | lettres finales abîmées ; même abréviation ailleurs dans le volume
+816 | Donnez-m'en, à mon Dieu | idem | ô mon Dieu | image
+816 | Lact., Instit., lib. vu | idem | lib. VII | petites capitales romaines
+817 | giandes délicates | idem | viandes délicates | lecture B fautive, A juste
+818 | À planta pedis | A planta pedis | A planta pedis | image (italique sans accent)
+819 | soufffir | souffrir | souffrir | lecture B fautive

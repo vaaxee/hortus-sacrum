@@ -1,0 +1,20 @@
+#id CXXIII
+#col 757-758
+#serie Des règles de la sagesse ou prudence chrétienne.
+#titre Des règles de la sagesse ou prudence chrétienne.
+@P1 Adorons Notre-Seigneur rempli de l'esprit de Dieu, qui est un esprit de sagesse, d'intelligence et de conseil : *Requiescet super eum spiritus Domini, spiritus sapientiæ et intellectus, spiritus consilii.* (*Isa.* XI, 2.) Admirons la fidélité de ce divin Sauveur à régler toute sa vie par les lumières de cette divine sagesse. Rendons-lui mille actions de grâces de ce qu'il nous donne cette même règle de conduite, et qu'il veut bien nous en instruire par des discours, après nous y avoir portés par son exemple.
+@P2 Examinons si nous nous conduisons selon les règles de la sagesse et de la prudence chrétienne.
+@Q 1. Celui qui se conduit par les règles de cette divine sagesse se propose, avant toutes choses, la gloire de Dieu, et en fait la première et la principale de toutes ses actions : *Quærite primum regnum Dei et justitiam ejus.* (*Matth.* VI, 33.)
+@Q+ Il considère toutes les créatures comme un néant ; et hors l'amour et le service de Dieu, tout ne lui paraît que vanité : *Vanitas vanitatum et omnia vanitas, præter amare Deum et illi soli servire.* (*De imit. Chr.*, lib. I, c. 1.)
+@Q+ Il regarde l'affaire de son salut comme sa grande et unique affaire ; et il ne compte pour rien de gagner tout le monde, s'il est assez malheureux pour perdre son âme : *Quid prodest homini si universum mundum lucretur, animæ vero suæ detrimentum patiatur ?* (*Matth.* XVI, 26.)
+@Q 2. Les moyens dont il use pour arriver à la fin qu'il s'est proposée sont les mêmes dont s'est servi Notre-Seigneur. Il ne consulte point là-dessus ses sens ni ses propres lumières, la foi est la grande règle à laquelle il s'arrête pour en faire le choix : *Fides cooperatur operibus illius.* (*Jac.* II, 22.)
+@Q+ Dans les choses où la volonté de Dieu lui paraît égale, il préfère toujours, à l'exemple de son divin Maître, le mépris aux honneurs, la pauvreté aux richesses, les souffrances aux plaisirs : *Proposito sibi gaudio sustinuit crucem.* (*Hebr.* XII, 2.)
+@Q+ Comme il sait que toute la perfection consiste à faire la volonté de Dieu, et qu'on ne la fait jamais plus sûrement que lorsqu'on obéit, il met toute sa joie à vivre dans l'obéissance, et il n'y a point d'emplois où il se porte plus volontiers qu'à ceux où il y a plus d'occasions d'obéir.
+@Q 3. Pour se rendre fidèle aux moyens qu'il a choisis et qui doivent le conduire à sa fin, il veille continuellement, suivant le conseil que lui en donne Notre-Seigneur dans l'Evangile : *Vigilate et orate.* (*Matth.* XXV, 13.)
+@Q+ Il veille pour ne pas laisser échapper les occasions de réduire en pratique les moyens qu'il a pris.
+@Q+ Il veille sur les petites occasions aussi bien que sur les grandes, voulant être en toutes également fidèle.
+@Q+ Il veille enfin, de peur que l'ennemi ne le surprenne.
+@P2+ Examinons si nous nous sommes conduits par ces maximes et par ces règles de la sagesse chrétienne.
+@P3 Quelle confusion pour vos enfants, ô mon Dieu, d'avoir moins de prudence pour l'affaire de leur salut, que les enfants du siècle n'en ont pour leurs affaires temporelles ! Vous savez de quelle importance il nous est de vous plaire, quels ennemis nous avons à combattre, à quels dangers nous sommes à tous moments exposés.
+@P3 Donnez-nous, ô Sagesse éternelle, la prudence chrétienne qui nous est nécessaire pour nous conduire. *O sapientia quæ ex ore Altissimi prodiisti, veni ad docendum nos viam prudentiæ* [102].
+@N 102 *Da mihi, Domine, sedium tuarum assistricem sapientiam… ut mecum sit et mecum laboret.* (*Sap.* IX, 4.)

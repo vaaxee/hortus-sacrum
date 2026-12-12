@@ -232,3 +232,16 @@ col. 856), CCIV 866, CCV 867 (fin col. 869). Groupes : « Confiance et paix int�
 
 Restent à transcrire, pour les dernières pentes : CXXIII (prudence), CLXI-CLXIII (amour-propre, imagination), CLXV-CLXIX
 (mortification des sens) ; supplément XXXVI (médisance) à lire.
+
+## Lot 10 (12 décembre 2026) : précipitation, amour-propre, recherche du plaisir
+
+CXXIII (règles de la sagesse ou prudence chrétienne), CLXI-CLXII (mortification de l'amour-propre I-II), CLXIII
+(imagination) et CLXV-CLXIX (mortification de la vue, de l'ouïe, de l'odorat, du goût, du toucher) transcrits et relus
+sur l'image (`decisions_dernier_lot.txt`). Colonnes : CXXIII 757-758, CLXI 809-810, CLXII 810-811, CLXIII 811-812, CLXV
+813-814, CLXVI 814-815, CLXVII 815-817 (note 128 répartie sur deux colonnes), CLXVIII 817-818, CLXIX 818-819. Groupes :
+« Sagesse chrétienne » (`tronson:sagesse-prudence`) ; le groupe `tronson:mortification-*` s'appelle désormais
+« Mortification » (jugement, volonté, amour-propre, imagination, sens). Pentes : Précipitation (bilieux, sanguin) →
+CXXIII ; Irrésolution → + CXXIII ; Susceptibilité → + CLXI-CLXII ; Inconstance et Dissipation → + CLXIII ; Recherche du
+plaisir (sanguin, flegmatique) → CLXV-CLXIX, placée après les pentes propres pour que la principale reste proposée
+d'abord. L'Intempérance, qu'aucun tempérament ne signale chez Hock, ne propose rien : CLXVIII reste au libre choix.
+Toute la table « défaut → examens » est ainsi couverte (46 examens) ; reste le supplément XXXVI (médisance), hors table.

@@ -689,6 +689,37 @@
    }
   },
   {
+   "id": "tronson:sagesse-prudence",
+   "numero": "CXXIII",
+   "rang": 123,
+   "titre": "Des règles de la sagesse ou prudence chrétienne.",
+   "groupe": "Sagesse chrétienne",
+   "serie": "Des règles de la sagesse ou prudence chrétienne.",
+   "colonnes": "757-758",
+   "adoration": "Adorons Notre-Seigneur rempli de l'esprit de Dieu, qui est un esprit de sagesse, d'intelligence et de conseil : *Requiescet super eum spiritus Domini, spiritus sapientiæ et intellectus, spiritus consilii.* (*Isa.* XI, 2.) Admirons la fidélité de ce divin Sauveur à régler toute sa vie par les lumières de cette divine sagesse. Rendons-lui mille actions de grâces de ce qu'il nous donne cette même règle de conduite, et qu'il veut bien nous en instruire par des discours, après nous y avoir portés par son exemple.",
+   "intro_questions": "Examinons si nous nous conduisons selon les règles de la sagesse et de la prudence chrétienne.",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Celui qui se conduit par les règles de cette divine sagesse se propose, avant toutes choses, la gloire de Dieu, et en fait la première et la principale de toutes ses actions : *Quærite primum regnum Dei et justitiam ejus.* (*Matth.* VI, 33.)\n\nIl considère toutes les créatures comme un néant ; et hors l'amour et le service de Dieu, tout ne lui paraît que vanité : *Vanitas vanitatum et omnia vanitas, præter amare Deum et illi soli servire.* (*De imit. Chr.*, lib. I, c. 1.)\n\nIl regarde l'affaire de son salut comme sa grande et unique affaire ; et il ne compte pour rien de gagner tout le monde, s'il est assez malheureux pour perdre son âme : *Quid prodest homini si universum mundum lucretur, animæ vero suæ detrimentum patiatur ?* (*Matth.* XVI, 26.)"
+    },
+    {
+     "n": 2,
+     "corps": "Les moyens dont il use pour arriver à la fin qu'il s'est proposée sont les mêmes dont s'est servi Notre-Seigneur. Il ne consulte point là-dessus ses sens ni ses propres lumières, la foi est la grande règle à laquelle il s'arrête pour en faire le choix : *Fides cooperatur operibus illius.* (*Jac.* II, 22.)\n\nDans les choses où la volonté de Dieu lui paraît égale, il préfère toujours, à l'exemple de son divin Maître, le mépris aux honneurs, la pauvreté aux richesses, les souffrances aux plaisirs : *Proposito sibi gaudio sustinuit crucem.* (*Hebr.* XII, 2.)\n\nComme il sait que toute la perfection consiste à faire la volonté de Dieu, et qu'on ne la fait jamais plus sûrement que lorsqu'on obéit, il met toute sa joie à vivre dans l'obéissance, et il n'y a point d'emplois où il se porte plus volontiers qu'à ceux où il y a plus d'occasions d'obéir."
+    },
+    {
+     "n": 3,
+     "corps": "Pour se rendre fidèle aux moyens qu'il a choisis et qui doivent le conduire à sa fin, il veille continuellement, suivant le conseil que lui en donne Notre-Seigneur dans l'Evangile : *Vigilate et orate.* (*Matth.* XXV, 13.)\n\nIl veille pour ne pas laisser échapper les occasions de réduire en pratique les moyens qu'il a pris.\n\nIl veille sur les petites occasions aussi bien que sur les grandes, voulant être en toutes également fidèle.\n\nIl veille enfin, de peur que l'ennemi ne le surprenne."
+    }
+   ],
+   "resolution": "Quelle confusion pour vos enfants, ô mon Dieu, d'avoir moins de prudence pour l'affaire de leur salut, que les enfants du siècle n'en ont pour leurs affaires temporelles ! Vous savez de quelle importance il nous est de vous plaire, quels ennemis nous avons à combattre, à quels dangers nous sommes à tous moments exposés.\n\nDonnez-nous, ô Sagesse éternelle, la prudence chrétienne qui nous est nécessaire pour nous conduire. *O sapientia quæ ex ore Altissimi prodiisti, veni ad docendum nos viam prudentiæ* [102].",
+   "notes": {
+    "102": "*Da mihi, Domine, sedium tuarum assistricem sapientiam… ut mecum sit et mecum laboret.* (*Sap.* IX, 4.)"
+   },
+   "apres_questions": "Examinons si nous nous sommes conduits par ces maximes et par ces règles de la sagesse chrétienne."
+  },
+  {
    "id": "tronson:humilite-en-general",
    "numero": "CXXV",
    "rang": 125,
@@ -1356,7 +1387,7 @@
    "numero": "CLIX",
    "rang": 159,
    "titre": "De la mortification du propre jugement.",
-   "groupe": "Mortification du jugement et de la volonté",
+   "groupe": "Mortification",
    "serie": "IXᵉ de la mortification.",
    "colonnes": "806-807",
    "adoration": "Adorons Notre-Seigneur Jésus-Christ dans son enfance, nous donnant un rare exemple de la mortification du propre jugement. Il avait, dans cet âge, un jugement très-parfait ; ses lumières et ses connaissances étaient sans bornes ; sa prudence et sa sagesse étaient consommées : cependant il ne paraît pas, durant tout ce temps-là, avoir jamais jugé de personne, avoir décidé de quoi que ce soit, ni s'être conduit en rien par lui-même. Ne perdons jamais de vue ce divin modèle, et qu'il nous soit un objet continuel de respect et de vénération.",
@@ -1397,7 +1428,7 @@
    "numero": "CLX",
    "rang": 160,
    "titre": "De la mortification de la propre volonté.",
-   "groupe": "Mortification du jugement et de la volonté",
+   "groupe": "Mortification",
    "serie": "Xᵉ de la mortification.",
    "colonnes": "807-808",
    "adoration": "Adorons Notre-Seigneur, qui nous donne, durant tout le cours de sa vie un exemple continuel de la mortification de la propre volonté. Quoiqu'il ait voulu souffrir en sa nature humaine quelque sorte d'opposition à la volonté de son Père, il n'a néanmoins jamais rien fait que ce que voulait cet adorable Père, qu'en la manière qu'il le voulait, et parce qu'il le voulait. *Non quod ego volo, sed quod tu.* (*Marc.* XIV, 36.) *Non sicut ego volo, sed sicut tu.* (*Matth.* XXVI, 39.) *Non mea voluntas, sed tua fiat.* (*Luc.* XXII, 42.) Remercions-le de cet exemple, et de la grâce qu'il nous a méritée de le pouvoir suivre.",
@@ -1434,6 +1465,374 @@
     }
    ],
    "resolution": "Mon Dieu, puisque la propre volonté ôte tout le mérite à nos bonnes œuvres : *Facit ut bona nostra bona non sint.* (S. Bonav.) Puisqu'elle attire votre colère : *Ipsa bona in peccatum convertit.* (S. Bern., *De ord. vitæ.*) Et qu'elle nous rend dignes des peines éternelles : *Sola quæ deinceps damnare potest animas nostras.* (S. Bern., *De dupl. bapt.*) Rendez efficace le désir que nous avons de la mortifier sans cesse, et de résister à tous ses mouvements.",
+   "notes": {}
+  },
+  {
+   "id": "tronson:mortification-amour-propre-1",
+   "numero": "CLXI",
+   "rang": 161,
+   "titre": "I. De la mortification de l'amour-propre.",
+   "groupe": "Mortification",
+   "serie": "XIᵉ de la mortification.",
+   "colonnes": "809-810",
+   "adoration": "Adorons Notre-Seigneur, rempli de tous les trésors de la sagesse et de la science de Dieu, considéré avec respect et avec admiration par les anges, regardé par son Père comme le digne objet de son amour. Quelque grands que soient ces avantages, il n'a jamais eu le moindre retour de complaisance, ni d'amour-propre sur lui-même ; *Christus non sibi placuit.* (*Rom.* XV, 3.) Oh ! que nos respects et nos hommages lui sont bien dus pour ce bel exemple qu'il nous donne !",
+   "intro_questions": "Examinons si nous sommes fidèles à mortifier notre amour-propre.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Celui qui ne mortifie pas son amour-propre, s'occupe sans cesse de soi, ne parle que de soi, n'agit que pour soi."
+    },
+    {
+     "n": 2,
+     "corps": "Il est tout plein de la bonne opinion de lui-même, il se flatte d'avoir mille bonnes qualités, il se considère avec complaisance, et croit aisément que tout le monde pense à lui et doit s'en occuper."
+    },
+    {
+     "n": 3,
+     "corps": "Il s'estime autant et plus que les autres : il se loue, il se vante, il ne cesse de publier son mérite, et il n'approuve jamais que ce qu'il fait. Il se mêle de tout, tâche d'avoir part à tout, il veut paraître auteur de tout."
+    },
+    {
+     "n": 4,
+     "corps": "Il a toutes les peines du monde à se soumettre, il n'estime l'obéissance que dans les autres, il ne peut souffrir qu'on le contredise, il veut tout ce qu'il veut, et il s'imagine avoir un grand talent pour commander, parce qu'il en a un grand désir."
+    },
+    {
+     "n": 5,
+     "corps": "Il est ravi qu'on lui donne des louanges, et il n'oublie rien pour se les procurer, prenant néanmoins un grand soin de ne pas faire connaître qu'il les désire."
+    },
+    {
+     "n": 6,
+     "corps": "Il ne souffre qu'avec peine qu'on loue les autres : il les loue pourtant quelquefois lui-même, mais ce n'est que par flatterie ou pour quelque intérêt particulier."
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, comme il craint beaucoup le mépris, il cache finement ses imperfections ; il a mille détours pour couvrir ses fautes ; il se sert de toutes sortes d'artifices pour amoindrir ses défauts, et il a une adresse merveilleuse pour faire paraître ce qui peut le faire considérer."
+    }
+   ],
+   "resolution": "Mon Dieu, les saints m'apprennent qu'il faut renoncer à l'amour-propre pour vous aimer. Vous me dites vous-même que sans cela on ne peut être du nombre de vos disciples, ni se trouver digne de vous. Je n'ai garde, ô mon Dieu, de m'exposer à ce malheur. Je renonce de bon cœur à tout amour-propre, et je me propose de le combattre et de le mortifier en toute rencontre, puisqu'il est impossible de s'aimer soi-même et de vous plaire. *Totus displiceas tibi, ut totus possis Deo placere. Nemo enim illi placet nisi qui sibimetipsi displicet.* (S. Bern., *Serm. De mis. hum.*)",
+   "notes": {},
+   "apres_questions": "Examinons si nous ne nous laissons point aller à quelques-uns de ces déréglements de l'amour-propre."
+  },
+  {
+   "id": "tronson:mortification-amour-propre-2",
+   "numero": "CLXII",
+   "rang": 162,
+   "titre": "II. De la mortification de l'amour-propre.",
+   "groupe": "Mortification",
+   "serie": "XIIᵉ de la mortification.",
+   "colonnes": "810-811",
+   "adoration": "Adorons le Saint-Esprit, répandant dans nos cœurs son divin amour pour les purifier de tout amour-propre, et pour nous remplir de cette sainte haine de nous-mêmes, que le Fils de Dieu nous recommande si fort dans l'Evangile : *Qui odit animam suam in hoc mundo, in vitam æternam custodit eam.* (*Joan.* XII, 25.)",
+   "intro_questions": "Ceux qui n'ont pas mortifié leur amour-propre ne pensent qu'à se contenter et se satisfaire.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ils cherchent partout ce qui leur est le plus commode, et ne font nulle difficulté d'incommoder les autres."
+    },
+    {
+     "n": 2,
+     "corps": "Ils ont beaucoup de tendresse et de compassion pour eux-mêmes dans les moindres peines qu'ils souffrent, mais ils sont durs et insensibles à celles de leurs frères."
+    },
+    {
+     "n": 3,
+     "corps": "Ils se traitent avec délicatesse et s'épargnent autant qu'ils peuvent, craignant toujours de trop se charger et n'ayant aucun ménagement pour les autres qu'ils voient accablés de travail."
+    },
+    {
+     "n": 4,
+     "corps": "Ils se déchargent volontiers sur autrui, et ils ne se mettent guère en peine de soulager personne."
+    },
+    {
+     "n": 5,
+     "corps": "Ils aiment à être toujours dans l'abondance, et ne veulent manquer jamais de rien."
+    },
+    {
+     "n": 6,
+     "corps": "Ils croient que tout le monde est obligé de les servir, sans qu'ils soient eux-mêmes obligés de servir qui que ce soit."
+    },
+    {
+     "n": 7,
+     "corps": "Ils veulent qu'on leur prête ou qu'on leur donne tout ce qu'ils demandent, sans vouloir jamais ni donner ni prêter à leur tour : et ils s'imaginent encore avoir droit de se plaindre, si on leur refuse la moindre chose au monde."
+    },
+    {
+     "n": 8,
+     "corps": "Ils ne savent ce que c'est que de vaincre leur inclination et de se faire violence."
+    },
+    {
+     "n": 9,
+     "corps": "Ils ne conversent qu'avec les personnes qui sont de leur humeur, ils n'embrassent que les emplois qui leur reviennent, et ils ne font cas des exercices les plus saints, qu'autant qu'ils y trouvent de goût et de plaisir."
+    },
+    {
+     "n": 10,
+     "corps": "Enfin, ils ont tant d'attachement et de complaisance pour eux-mêmes, que, négligeant les intérêts de Dieu aussi bien que ceux du prochain pour se satisfaire, ils se font une idole de leur amour-propre, et ils tombent dans ce déréglement que saint Paul remarque être la source d'une infinité d'autres : *Et erunt homines seipsos amantes, cupidi, elati, superbi, blasphemi, etc.* (*II Tim.* III, 2.)"
+    }
+   ],
+   "resolution": "Mon Dieu, il n'y a que votre amour tout-puissant qui puisse étouffer mon amour-propre, et m'apprendre à m'aimer saintement en me haïssant moi-même. Venez donc, ô mon Dieu, triompher de nos cœurs par votre divin amour ; et afin d'éteindre en nous les maudites flammes de l'amour corrompu de nous-mêmes, venez y allumer le feu céleste de votre charité : *Reple tuorum corda fidelium, et tui amoris in eis ignem accende.*",
+   "notes": {},
+   "apres_questions": "Examinons par toutes ces marques, si nous avons fait quelques progrès dans la mortification de l'amour-propre."
+  },
+  {
+   "id": "tronson:mortification-imagination",
+   "numero": "CLXIII",
+   "rang": 163,
+   "titre": "De la mortification de l'imagination.",
+   "groupe": "Mortification",
+   "serie": "XIIIᵉ de la mortification.",
+   "colonnes": "811-812",
+   "adoration": "Adorons Notre-Seigneur dans le divin usage qu'il fait de son imagination. Il ne l'occupait jamais de représentations vaines et superflues ; il la remplissait toujours de choses saintes et utiles ; il la tenait soumise aux volontés de son Père, et ne la faisait servir qu'à ses adorables desseins. Rendons nos devoirs à ce divin Sauveur, et profitons de son exemple.",
+   "intro_questions": "Examinons quel usage nous faisons de notre imagination.",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Avons-nous soin de la tenir vide des idées du monde et de toutes ses vanités ?\n\nAu lieu de nous en vider et de les rejeter quand elles se présentent, ne sommes-nous point assez infidèles pour nous y arrêter, pour les rappeler quand elles s'échappent, et même pour en former de nouvelles et de plus vives, ce qui est toujours dangereux et souvent criminel ?\n\nN'est-ce pas ce déréglement qui nous fait perdre la plus grande partie de notre temps, et qui nous cause tant de distractions dans nos prières, dans nos oraisons et dans tous nos autres exercices ?"
+    },
+    {
+     "n": 2,
+     "corps": "Avons-nous tâché de remplir notre imagination des choses qui pouvaient servir à notre perfection et à notre salut, comme seraient la beauté de la vertu, la laideur du vice, les peines de l'enfer, les joies du paradis ?\n\nBien loin de graver en nous profondément ces saintes idées, n'avons-nous pas tâché au contraire d'en détourner notre esprit, pour le porter sur des objets plus agréables à la nature ?\n\nN'est-ce point parce que ces idées nous déplaisent et qu'elles nous paraissent importunes, que nous avons écarté tous les discours qui les pouvaient rappeler et les faire renaître dans notre imagination ?"
+    },
+    {
+     "n": 3,
+     "corps": "Enfin, avons-nous fait de notre imagination tout l'usage que Dieu demande de nous, en la privant de tout ce qui la pouvait satisfaire, en ne suivant point ses préventions et ses caprices ; en supportant avec patience et en esprit de pénitence ses égarements, ses extravagances et ses légèretés ; en un mot, en la faisant servir à la justice, comme elle a servi à l'iniquité ? *Sicut exhibuistis servire iniquitati ad iniquitatem, ita nunc exhibete servire justitiæ in sanctificationem.* (*Rom.* VI, 19.)",
+     "sans_numero": true
+    }
+   ],
+   "resolution": "Mon Dieu, qui savez combien notre imagination est difficile à gouverner ; qui voyez les idées fausses, vaines et inutiles qui nous affligent, qui nous assiégent, et qui nous désolent, et qui connaissez d'ailleurs notre faiblesse, assistez-nous de vos grâces particulières, afin que nous puissions nous rendre fidèles à cette instruction du sage : ne vous laissez point aller à vos imaginations : *Nec dederis in phantasiis cor tuum.* (*Eccli.* XXXIV, 6.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:mortification-vue",
+   "numero": "CLXV",
+   "rang": 165,
+   "titre": "De la mortification de la vue.",
+   "groupe": "Mortification",
+   "serie": "XVᵉ de la mortification.",
+   "colonnes": "813-814",
+   "adoration": "Adorons le Saint-Esprit qui, pour nous faire connaître combien nous sommes obligés de mortifier notre vue, nous dit par la bouche du Sage : Qu'il n'y a rien sur la terre qui nous puisse faire plus de tort. *Nequius oculo quid creatum est ?* (*Eccli.* XXXI, 15.) Faisons attention à cet avis important, et rendons toutes sortes de devoirs à celui qui nous le donne.",
+   "intro_questions": "",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Celui qui est fidèle à mortifier sa vue, a un grand soin de la détourner non-seulement des objets défendus, mais encore de ceux qu'on ne peut regarder sans quelque péril."
+    },
+    {
+     "n": 2,
+     "corps": "Il ne s'amuse point à ce qui tient du spectacle ou des représentations curieuses, ni à tous ces divertissements profanes qui ne laissent d'ordinaire dans l'esprit que des idées dangereuses, et qui ne servent qu'à entretenir le feu des passions : *Specula plena imaginibus miseriarum nostrarum et fomitibus ignis nostri.* (S. Aug., *Confess.* lib. III, c. 1, n. 1.)"
+    },
+    {
+     "n": 3,
+     "corps": "Il évite, autant qu'il peut, d'envisager les personnes de différent sexe. Que s'il y est obligé en quelque rencontre, il ne le fait qu'avec de grandes précautions. Surtout il est fidèle à n'arrêter point ses yeux sur leur visage, selon l'avis du Saint-Esprit : *Virginem ne conspicias, ne forte scandalizeris in decore illius.* (*Eccli.* IX, 5.) Il se prive même de la vue des choses licites et indifférentes, lorsqu'il n'y a que la seule curiosité qui le porte à les regarder : *Quaquaversum nulla curiositate, quin potius necessitate, aspicit. — Noli circumspicere in vicis civitatis, nec aberraveris in plateis illius.* (S. Bern., *Form. honn. vit.* c. 9.)"
+    },
+    {
+     "n": 4,
+     "corps": "Il ne cherche point les occasions de voir les belles maisons, les beaux jardins, les belles peintures : il les fuit même ; et lorsqu'il s'en présente, il tâche adroitement de détourner sa vue de ces objets, qu'il sait n'être propres qu'à le dissiper et à le distraire."
+    },
+    {
+     "n": 5,
+     "corps": "Il ne lui arrive point de perdre le temps à une porte ou à une fenêtre, en regardant ceux qui vont et qui viennent."
+    },
+    {
+     "n": 6,
+     "corps": "Enfin, il règle tellement sa vue que, de toutes les choses qui se présentent, il n'arrête ses yeux que sur celles qui peuvent lui servir pour s'élever à Dieu : *Ne forte videat unde tentetur postmodum.* (S. Bonav., *Instit. novit.*, part. I, c. 14.)"
+    }
+   ],
+   "resolution": "Divin Jésus, je vous consacre, je vous livre, je vous abandonne mes yeux. Donnez-moi part, je vous supplie, à la grâce que vous avez faite autrefois à votre saint précurseur ; et ne permettez pas que mes yeux, destinés aussi bien que les siens à vous voir un jour, soient jamais profanés par le regard d'aucune créature. *Oculis Christum spectaturis, nihil dignatus est aspicere.* (S. Hier., epist. 4.)",
+   "notes": {},
+   "apres_questions": "Examinons si nous avons été fidèles à ces pratiques que nous proposent les saints pour la mortification de la vue."
+  },
+  {
+   "id": "tronson:mortification-ouie",
+   "numero": "CLXVI",
+   "rang": 166,
+   "titre": "De la mortification de l'ouïe.",
+   "groupe": "Mortification",
+   "serie": "XVIᵉ de la mortification.",
+   "colonnes": "814-815",
+   "adoration": "Adorons le Saint-Esprit, nous donnant cette belle instruction : *Cave tibi, et attende diligenter auditui tuo.* (*Eccli.* XIII, 16.) Prenez garde, mais avec un grand soin, de ne vous pas donner la liberté d'écouter toutes sortes de discours ; surtout ne prêtez point l'oreille aux paroles vaines, inutiles et qui ne servent de rien pour le salut : *Auditum vanum ne accipias.* O l'admirable leçon pour la mortification de l'ouïe !",
+   "intro_questions": "",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "La mortification de l'ouïe demande qu'on n'écoute point les murmures, les médisances, les railleries, les paroles déshonnêtes, ou les mots couverts et à double entente, et généralement tous les discours où la conscience pourrait être en quelque manière intéressée."
+    },
+    {
+     "n": 2,
+     "corps": "Elle exige qu'on évite de tout son possible les entretiens qui peuvent donner de l'estime pour soi-même, ou que, si l'on est obligé de les entendre, ce ne soit qu'avec peine et avec répugnance."
+    },
+    {
+     "n": 3,
+     "corps": "Elle donne du dégoût pour les nouvelles du siècle, et elle fait que, bien loin d'en demander, ni de courir de côté et d'autre pour en apprendre, on évite adroitement la conversation des personnes qui pourraient nous en dire.\n\n*Sit tibi amarus sapor mundanarum fabularum narratio.* (S. Ephrem.) — *Sæcularia loquentes declina.* (S. Nil., *paræn.* 88.)"
+    },
+    {
+     "n": 4,
+     "corps": "Elle n'entend parler qu'avec peine de romans, de comédies, et de toutes ces aventures fabuleuses qui semblent n'être inventées que pour faire passer plus agréablement le venin dans notre cœur.\n\n*Aures diligenter sepiamus, ne vanas fabulas audiamus.* (S. Chrysost., hom. 5, *in Gen.*) — *Quid enim nobis cum fabulis ?* (S. Ambros., *Offic.*, c. 20.)"
+    },
+    {
+     "n": 5,
+     "corps": "Elle veut que l'on se prive d'ouïr toutes ces chansons profanes, tous ces airs du siècle, et tous ces concerts, qui ne sont que pour le seul plaisir et pour le seul divertissement."
+    },
+    {
+     "n": 6,
+     "corps": "Elle souhaite que, si l'on se trouve dans quelque église où l'on chante en musique et où quelque belle voix se fait entendre, on soit moins touché et moins occupé du chant, que des louanges de Dieu que l'on y chante. *Non cantu moveantur, sed rebus quæ cantantur.* (S. Aug.)"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, la mortification de l'ouïe porte tous les Chrétiens, et particulièrement les ecclésiastiques, à ne point écouter tout ce qui ne peut servir qu'à satisfaire l'oreille. *Ab omnibus oculorum atque aurium illecebris se abstineant..* (*Con. Cabil.*, sub Carolo Magno.)"
+    }
+   ],
+   "resolution": "Mon Dieu, vous fîtes autrefois la grâce à saint Augustin de le délivrer du grand attachement qu'il avait au plaisir de l'ouïe [127]. Cette grâce ne m'est pas moins nécessaire qu'à lui, puisque je ne suis pas moins que lui sujet à ce défaut. Fermez mon cœur aussi bien que mes oreilles à la voix et aux entretiens des créatures, et ne me permettez de les ouvrir qu'au doux son de votre parole, et qu'aux vérités solides de votre Evangile. Faites enfin, ô mon Dieu, que tout ce que je pourrais entendre de plus agréable à mes sens, me devienne insupportable, s'il ne contribue à me rendre meilleur. *Nil audiam suave, nisi quod alit animam melioremaue reddit.* (Lact., lib. IV *Instit.*, c. 2.)",
+   "notes": {
+    "127": "Voluptates aurium tenacius me implicaverant et subjugaverant, sed resolvisti et liberasti me. (S. Aug., *Confess.*, lib. X, c. 1.)"
+   }
+  },
+  {
+   "id": "tronson:mortification-odorat",
+   "numero": "CLXVII",
+   "rang": 167,
+   "titre": "De la mortification de l'odorat.",
+   "groupe": "Mortification",
+   "serie": "XVIIᵉ de la mortification.",
+   "colonnes": "815-817",
+   "adoration": "Adorons Dieu, dans le jugement qu'il portera un jour contre ceux qui n'ont pas mortifié leur odorat : *In illa die*, dit le prophète, *erit pro suavi odore fœtor.* (*Isa.* III, 24.) Il punira alors par des puanteurs horribles le plaisir déréglé qu'on aura pris en cette vie dans les bonnes odeurs.\n\nUne infinité de malheureux l'ont déjà éprouvé. Faisons-nous sages aux dépens des autres.",
+   "intro_questions": "Examinons si nous avons mortifié notre odorat suivant les règles que les saints nous en donnent.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Celui qui a l'odorat mortifié, ne cherche point à se satisfaire par l'usage des eaux de senteur, ni par aucune sorte de parfums."
+    },
+    {
+     "n": 2,
+     "corps": "Il renonce de bon cœur à tout le plaisir qu'il pourrait quelquefois prendre même innocemment dans ces bonnes odeurs, parce qu'il sait bien qu'elles ne tendent qu'à rendre l'âme efféminée, et qu'elles ne sont que des amorces pour la volupté.\n\n*Ad libidines et voluptates impellunt, ac generosos mores effeminant.* (S. Clem. Alex.)"
+    },
+    {
+     "n": 3,
+     "corps": "Il en est tellement persuadé, qu'il se donne bien de garde de porter des habits, des gants, ni d'autres choses parfumées, que les saints estiment n'être propres que pour des gens qui n'auraient pas les premières teintures de la vertu.\n\n*Quos ne odor quidem virtutis attigerit.* (Lact., *Instit.*, lib. VII, c. 2.)"
+    },
+    {
+     "n": 4,
+     "corps": "Quelque commun que soit l'usage de la poudre de senteur, il ne veut pas s'en servir sous de vains prétextes de quelque légère nécessité."
+    },
+    {
+     "n": 5,
+     "corps": "Il ne lui arrive pas de cueillir des fleurs, ni d'en porter aucune, pour avoir seulement le plaisir de les flairer."
+    },
+    {
+     "n": 6,
+     "corps": "Il ne recherche point de se trouver parmi les bonnes odeurs ; et s'il s'en présente de mauvaises, il ne s'en plaint nullement, et n'en témoigne pas la moindre peine, quelque aversion naturelle qu'il en ait."
+    },
+    {
+     "n": 7,
+     "corps": "Il visite avec plaisir les hôpitaux, il se plaît à parler aux malades, il leur rend toutes sortes de services, sans que la puanteur extraordinaire qui s'y rencontre quelquefois l'en puisse tant soit peu détourner."
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, il se prive volontiers de toutes les bonnes odeurs [128], et à l'exemple de saint Arsène, il supporte avec patience toutes les mauvaises, pour faire pénitence des parfums dont il avait usé dans le monde, pour éviter les puanteurs insupportables dont Isaïe dit que les damnés seront affligés dans l'enfer, et pour se rendre digne de porter partout, comme saint Paul, la bonne odeur de Jésus-Christ. *Christi bonus odor sumus.* (*II Cor.* II, 15.)"
+    }
+   ],
+   "resolution": "Mon Dieu, je reconnais par ma propre expérience le péril qu'il y a de se plaire dans les bonnes odeurs, que les saints ont évitées comme des piéges de l'ennemi. Donnez-m'en, ô mon Dieu, une véritable aversion, afin que je sois plus en état d'imiter l'Epouse de vos divins Cantiques, et de ne courir désormais qu'après vous, attiré par la douceur de vos parfums et par la bonne odeur de vos vertus : *Post te curremus in odorem unguentorum tuorum.* (*Cant.* I, 3.)",
+   "notes": {
+    "128": "Sudariola, chirothecæ, vestes, aut alia odoribus delibuta clericali modestiæ non conveniunt. Has igitur vanitates vitando odorem illum habere studeant, de quo D. Paulus scribit : Christi bonus odor sumus in omni loco. (*Synod. Auximan.*, ann. 1593.)"
+   }
+  },
+  {
+   "id": "tronson:mortification-gout",
+   "numero": "CLXVIII",
+   "rang": 168,
+   "titre": "De la mortification du goût.",
+   "groupe": "Mortification",
+   "serie": "XVIIIᵉ de la mortification.",
+   "colonnes": "817-818",
+   "adoration": "Adorons Notre-Seigneur, nous donnant un bel exemple de la mortification du goût. Pour ne le point satisfaire, il se prive souvent du boire et du manger. Quand il boit ou qu'il mange, il ne le fait jamais pour le plaisir qu'il y trouve ; et dans le temps de sa Passion, où il souffre la plus ardente soif qui fut jamais, il ne veut être abreuvé que de fiel et de vinaigre. Oh ! que cet exemple de mortification, qu'il pratique pour notre amour, mérite bien que nous lui rendions toutes sortes de devoirs !",
+   "intro_questions": "Examinons si nous avons eu soin de mortifier notre goût.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Celui qui veut mortifier son goût, ne recherche point les aliments exquis, les morceaux friands, les viandes délicates, que les saints appellent la nourriture de l'incontinence et de la volupté : *Cibi deliciarum atque luxuriæ.* (S. Ambros.)"
+    },
+    {
+     "n": 2,
+     "corps": "Il ne cherche point à faire bonne chère, il fuit les grandes tables, et il évite, autant qu'il peut, tous les festins."
+    },
+    {
+     "n": 3,
+     "corps": "Il n'use que de viandes communes et ordinaires. Il prend sans réflexion celles qu'on lui présente, et quelque mal apprêtées qu'elles soient, il n'en a point de peine, il ne s'en plaint et n'en murmure jamais, il est ravi d'avoir cette occasion de se faire violence."
+    },
+    {
+     "n": 4,
+     "corps": "Comme il est extrêmement ingénieux à ne se point satisfaire, il a toujours quelque moyen de se priver du plaisir qu'il pourrait trouver dans les aliments."
+    },
+    {
+     "n": 5,
+     "corps": "Tantôt il les prend comme on les lui sert, sans user ni de vinaigre, ni de sel, ni d'aucun autre assaisonnement ; tantôt il les mange ou trop chauds ou trop froids ; tantôt il y mêle quelque chose de dégoûtant ; d'autres fois, il retranche les meilleurs morceaux et qui seraient le plus à son goût ; et quelquefois il s'occupe avec tant de plaisir à quelque sainte considération, que tout ce qu'il mange, quelque bon qu'il soit, lui est tout à fait insipide."
+    },
+    {
+     "n": 6,
+     "corps": "Il se fait une règle de ne rien manger hors de ses repas, quand ce ne serait qu'un peu de fruit, ou quelqu'une de ces friandises qui sont si ordinaires à la plupart des gens du monde ; et il craindrait de donner par là quelque chose à la sensualité."
+    },
+    {
+     "n": 7,
+     "corps": "C'est l'obliger que de lui présenter des choses de mauvais goût : plus elles sont amères, plus il y trouve de douceur, et il prend plaisir à les avaler lentement pour en sentir mieux l'amertume, et pour rendre hommage à celle que Notre-Seigneur a voulu goûter sur l'arbre de la croix."
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, il s'observe tellement sur ce qui le pourrait satisfaire touchant le boire et le manger, qu'il n'en parle et ne s'en entretient jamais avec personne : il rejette même les premières pensées qui lui en viennent, les regardant comme de véritables tentations."
+    }
+   ],
+   "resolution": "Mon Dieu, qu'il est déplorable de voir que des Chrétiens, qui ont le bonheur de se nourrir souvent du pain des anges, ne songent qu'à boire et à manger, et mettent tout leur plaisir à goûter des mets qui leur sont communs avec les bêtes ! Ne permettez pas que je tombe jamais dans un tel désordre, et donnez-moi la grâce d'imiter ces grands saints, qui ont toujours regardé les aliments comme des médicaments, et le temps du repas comme un temps de peine et de souffrance. *Ad alimenta tanquam ad medicamenta ; ad cœnam tanquam ad tormentum.* (S. Bern., *Form. honest. vitæ.*)\n\n*Hoc me docuisti, ut quemadmodum medicamenta, sic alimenta sumpturus accedam.* (S. Aug., *Confess.*, lib. X.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:mortification-toucher",
+   "numero": "CLXIX",
+   "rang": 169,
+   "titre": "De la mortification du toucher.",
+   "groupe": "Mortification",
+   "serie": "XIXᵉ de la mortification.",
+   "colonnes": "818-819",
+   "adoration": "Adorons Jésus-Christ, flagellé cruellement, couronné d'épines, meurtri de coups, tout couvert de sang et de plaies : *A planta pedis usque ad verticem, non est in eo sanitas.* (*Isa.* I, 6.) Oh ! que ce pitoyable état où le Prophète le représente, nous est un beau modèle de la mortification du toucher ! Que cet exemple condamne hautement notre délicatesse !",
+   "intro_questions": "",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Celui qui est fidèle à se mortifier dans le sens du toucher, ne se touche jamais lui-même ni les autres sans nécessité."
+    },
+    {
+     "n": 2,
+     "corps": "Il ne se laisse point aller à cette délicatesse efféminée, qui cherche toujours les lits mollets, les choses commodes, les linges doux, les étoffes fines, et qui ne peut souffrir que rien de rude ni de grossier touche sa chair."
+    },
+    {
+     "n": 3,
+     "corps": "Il ne se sert point de ces divers moyens qu'on invente tous les jours, et dont les personnes délicates usent ordinairement dans le monde pour se satisfaire dans le sens du toucher."
+    },
+    {
+     "n": 4,
+     "corps": "Il souffre avec joie, ou au moins avec patience, le froid, le chaud et les autres incommodités de l'air et des saisons ; ne se mettant à couvert de leurs rigueurs, qu'autant que sa santé le demande."
+    },
+    {
+     "n": 5,
+     "corps": "Quelque fâcheuses qu'elles soient, il n'en fait aucune plainte ; jamais elles ne l'empêchent de s'acquitter de ses emplois ; et s'il croit quelquefois devoir se soulager, il le fait toujours avec modération et sans empressement."
+    },
+    {
+     "n": 6,
+     "corps": "Il ne s'inquiète point pour toutes les maladies qui lui arrivent, ni pour tout ce qui peut faire souffrir son corps ; parce qu'il sait que ce sont des moyens de le rendre plus pur, d'amortir ses passions, de faire pénitence, et de donner à Dieu des marques solides de son amour."
+    },
+    {
+     "n": 7,
+     "corps": "Il ne se contente pas des souffrances que la Providence lui envoie ; il s'en procure lui-même de volontaires."
+    },
+    {
+     "n": 8,
+     "corps": "Il emploie pour cela les cilices, les disciplines, les haires, les ceintures, ou d'autres instruments de pénitence : et bien loin de croire, avec les gens du siècle, que ces mortifications ne sont que pour les cloîtres, il est très-persuadé qu'elles sont d'un grand secours à tout le monde, pour empêcher les révoltes de la chair et la contenir dans son devoir."
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, considérant que le sens du toucher étant répandu par tout le corps, ses attaques sont plus fréquentes, et qu'il est difficile de n'y pas succomber quelquefois, il lui fait une guerre continuelle, et ne cesse point d'affliger sa chair par quelque mortification extérieure."
+    }
+   ],
+   "resolution": "Mon Dieu, quand je considère que les saints ont regardé le sens du toucher comme le plus dangereux et le plus à craindre de tous les sens : *Nihil sensu isto periculosius* (S. Joan. Clim., grad. 15) ; qu'ils ont eu un attrait tout particulier à le mortifier ; que cette mortification leur a paru la plus propre à faire souffrir notre corps, le plus cruel de nos ennemis, je me détermine aisément à suivre leur sentiment et leur exemple. Faites-moi la grâce, ô mon Dieu, de me rendre fidèle à cette résolution, afin que je puisse dire aussi véritablement que l'Apôtre : Je traite durement mon corps et le réduis en servitude, de peur que je ne sois réprouvé. *Castigo corpus meum et in servitutem redigo, ne ipse reprobus efficiar.* (*I Cor.* IX, 27.)",
    "notes": {}
   },
   {

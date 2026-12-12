@@ -41,6 +41,7 @@ EXAMENS = [
     ('CXVII', 'charite-marques'),
     ('CXVIII', 'charite-defauts'),
     ('CXIX', 'charite-amour-ennemis'),
+    ('CXXIII', 'sagesse-prudence'),
     ('CXXV', 'humilite-en-general'),
     ('CXXVI', 'humilite-estime-amour'),
     ('CXXVII', 'humilite-connaissance-de-soi'),
@@ -57,6 +58,14 @@ EXAMENS = [
     ('CXXXVIII', 'orgueil-presomption'),
     ('CLIX', 'mortification-propre-jugement'),
     ('CLX', 'mortification-propre-volonte'),
+    ('CLXI', 'mortification-amour-propre-1'),
+    ('CLXII', 'mortification-amour-propre-2'),
+    ('CLXIII', 'mortification-imagination'),
+    ('CLXV', 'mortification-vue'),
+    ('CLXVI', 'mortification-ouie'),
+    ('CLXVII', 'mortification-odorat'),
+    ('CLXVIII', 'mortification-gout'),
+    ('CLXIX', 'mortification-toucher'),
     ('CXCV', 'patience-en-general'),
     ('CXCVI', 'patience-en-particulier'),
     ('CC', 'paresse-oisivete'),
@@ -67,7 +76,7 @@ EXAMENS = [
 ]
 GROUPES = {'dieu': 'Charité envers Dieu', 'charite': 'Charité envers le prochain', 'humilite': 'Humilité', 'orgueil': 'Orgueil',
            'paresse': 'Oisiveté et tiédeur', 'paix': 'Confiance et paix intérieure',
-           'mortification': 'Mortification du jugement et de la volonté', 'patience': 'Patience et douceur'}
+           'mortification': 'Mortification', 'sagesse': 'Sagesse chrétienne', 'patience': 'Patience et douceur'}
 ROMAINS = dict(I=1, V=5, X=10, L=50, C=100, D=500, M=1000)
 
 

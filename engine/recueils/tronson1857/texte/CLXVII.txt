@@ -1,0 +1,19 @@
+#id CLXVII
+#col 815-817
+#serie XVIIᵉ de la mortification.
+#titre De la mortification de l'odorat.
+@P1 Adorons Dieu, dans le jugement qu'il portera un jour contre ceux qui n'ont pas mortifié leur odorat : *In illa die*, dit le prophète, *erit pro suavi odore fœtor.* (*Isa.* III, 24.) Il punira alors par des puanteurs horribles le plaisir déréglé qu'on aura pris en cette vie dans les bonnes odeurs.
+@P1 Une infinité de malheureux l'ont déjà éprouvé. Faisons-nous sages aux dépens des autres.
+@P2 Examinons si nous avons mortifié notre odorat suivant les règles que les saints nous en donnent.
+@Q Celui qui a l'odorat mortifié, ne cherche point à se satisfaire par l'usage des eaux de senteur, ni par aucune sorte de parfums.
+@Q Il renonce de bon cœur à tout le plaisir qu'il pourrait quelquefois prendre même innocemment dans ces bonnes odeurs, parce qu'il sait bien qu'elles ne tendent qu'à rendre l'âme efféminée, et qu'elles ne sont que des amorces pour la volupté.
+@Q+ *Ad libidines et voluptates impellunt, ac generosos mores effeminant.* (S. Clem. Alex.)
+@Q Il en est tellement persuadé, qu'il se donne bien de garde de porter des habits, des gants, ni d'autres choses parfumées, que les saints estiment n'être propres que pour des gens qui n'auraient pas les premières teintures de la vertu.
+@Q+ *Quos ne odor quidem virtutis attigerit.* (Lact., *Instit.*, lib. VII, c. 2.)
+@Q Quelque commun que soit l'usage de la poudre de senteur, il ne veut pas s'en servir sous de vains prétextes de quelque légère nécessité.
+@Q Il ne lui arrive pas de cueillir des fleurs, ni d'en porter aucune, pour avoir seulement le plaisir de les flairer.
+@Q Il ne recherche point de se trouver parmi les bonnes odeurs ; et s'il s'en présente de mauvaises, il ne s'en plaint nullement, et n'en témoigne pas la moindre peine, quelque aversion naturelle qu'il en ait.
+@Q Il visite avec plaisir les hôpitaux, il se plaît à parler aux malades, il leur rend toutes sortes de services, sans que la puanteur extraordinaire qui s'y rencontre quelquefois l'en puisse tant soit peu détourner.
+@Q Enfin, il se prive volontiers de toutes les bonnes odeurs [128], et à l'exemple de saint Arsène, il supporte avec patience toutes les mauvaises, pour faire pénitence des parfums dont il avait usé dans le monde, pour éviter les puanteurs insupportables dont Isaïe dit que les damnés seront affligés dans l'enfer, et pour se rendre digne de porter partout, comme saint Paul, la bonne odeur de Jésus-Christ. *Christi bonus odor sumus.* (*II Cor.* II, 15.)
+@P3 Mon Dieu, je reconnais par ma propre expérience le péril qu'il y a de se plaire dans les bonnes odeurs, que les saints ont évitées comme des piéges de l'ennemi. Donnez-m'en, ô mon Dieu, une véritable aversion, afin que je sois plus en état d'imiter l'Epouse de vos divins Cantiques, et de ne courir désormais qu'après vous, attiré par la douceur de vos parfums et par la bonne odeur de vos vertus : *Post te curremus in odorem unguentorum tuorum.* (*Cant.* I, 3.)
+@N 128 Sudariola, chirothecæ, vestes, aut alia odoribus delibuta clericali modestiæ non conveniunt. Has igitur vanitates vitando odorem illum habere studeant, de quo D. Paulus scribit : Christi bonus odor sumus in omni loco. (*Synod. Auximan.*, ann. 1593.)

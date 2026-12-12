@@ -1,0 +1,16 @@
+#id CLXVI
+#col 814-815
+#serie XVIᵉ de la mortification.
+#titre De la mortification de l'ouïe.
+@P1 Adorons le Saint-Esprit, nous donnant cette belle instruction : *Cave tibi, et attende diligenter auditui tuo.* (*Eccli.* XIII, 16.) Prenez garde, mais avec un grand soin, de ne vous pas donner la liberté d'écouter toutes sortes de discours ; surtout ne prêtez point l'oreille aux paroles vaines, inutiles et qui ne servent de rien pour le salut : *Auditum vanum ne accipias.* O l'admirable leçon pour la mortification de l'ouïe !
+@Q La mortification de l'ouïe demande qu'on n'écoute point les murmures, les médisances, les railleries, les paroles déshonnêtes, ou les mots couverts et à double entente, et généralement tous les discours où la conscience pourrait être en quelque manière intéressée.
+@Q Elle exige qu'on évite de tout son possible les entretiens qui peuvent donner de l'estime pour soi-même, ou que, si l'on est obligé de les entendre, ce ne soit qu'avec peine et avec répugnance.
+@Q Elle donne du dégoût pour les nouvelles du siècle, et elle fait que, bien loin d'en demander, ni de courir de côté et d'autre pour en apprendre, on évite adroitement la conversation des personnes qui pourraient nous en dire.
+@Q+ *Sit tibi amarus sapor mundanarum fabularum narratio.* (S. Ephrem.) — *Sæcularia loquentes declina.* (S. Nil., *paræn.* 88.)
+@Q Elle n'entend parler qu'avec peine de romans, de comédies, et de toutes ces aventures fabuleuses qui semblent n'être inventées que pour faire passer plus agréablement le venin dans notre cœur.
+@Q+ *Aures diligenter sepiamus, ne vanas fabulas audiamus.* (S. Chrysost., hom. 5, *in Gen.*) — *Quid enim nobis cum fabulis ?* (S. Ambros., *Offic.*, c. 20.)
+@Q Elle veut que l'on se prive d'ouïr toutes ces chansons profanes, tous ces airs du siècle, et tous ces concerts, qui ne sont que pour le seul plaisir et pour le seul divertissement.
+@Q Elle souhaite que, si l'on se trouve dans quelque église où l'on chante en musique et où quelque belle voix se fait entendre, on soit moins touché et moins occupé du chant, que des louanges de Dieu que l'on y chante. *Non cantu moveantur, sed rebus quæ cantantur.* (S. Aug.)
+@Q Enfin, la mortification de l'ouïe porte tous les Chrétiens, et particulièrement les ecclésiastiques, à ne point écouter tout ce qui ne peut servir qu'à satisfaire l'oreille. *Ab omnibus oculorum atque aurium illecebris se abstineant..* (*Con. Cabil.*, sub Carolo Magno.)
+@P3 Mon Dieu, vous fîtes autrefois la grâce à saint Augustin de le délivrer du grand attachement qu'il avait au plaisir de l'ouïe [127]. Cette grâce ne m'est pas moins nécessaire qu'à lui, puisque je ne suis pas moins que lui sujet à ce défaut. Fermez mon cœur aussi bien que mes oreilles à la voix et aux entretiens des créatures, et ne me permettez de les ouvrir qu'au doux son de votre parole, et qu'aux vérités solides de votre Evangile. Faites enfin, ô mon Dieu, que tout ce que je pourrais entendre de plus agréable à mes sens, me devienne insupportable, s'il ne contribue à me rendre meilleur. *Nil audiam suave, nisi quod alit animam melioremaue reddit.* (Lact., lib. IV *Instit.*, c. 2.)
+@N 127 Voluptates aurium tenacius me implicaverant et subjugaverant, sed resolvisti et liberasti me. (S. Aug., *Confess.*, lib. X, c. 1.)
