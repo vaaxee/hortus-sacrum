@@ -1,0 +1,58 @@
+# Tronson, Examens particuliers (Migne, 1857, t. II, archive.org uvrescompltesd02tron). Même méthode que decisions_charite.txt :
+# lecture A archive.org, lecture B Tesseract 5 par colonne, écarts tranchés sur l'image. Règle commune : une lettre abîmée
+# à l'impression (hampe cassée, encre manquante) est rétablie ; une vraie coquille (autre lettre, ponctuation absente) est gardée.
+# Examens CIV-CVI (charité envers Dieu I-III), col. 732-736, vues n373-n375 ; CC (oisiveté), col. 860-862, vues n437-n438 ;
+# CCIII (emploi du temps), col. 865-866, vue n440 ; CCVI (tiédeur), col. 869-870, vue n442.
+# Balisage : un article imprimé sans numéro après des articles numérotés (« Enfin… », CIV et CCIII) prend le rang suivant,
+# sans numéro affiché (sans_numero) ; la note « (142*) » de CCVI garde son astérisque.
+# col. | forme A | forme B | retenue | raison
+732 | lib. ii. | lib. 11. | lib. II. | image : ii en petites capitales (et non i)
+732 | Marc. x, 30 | Marc. x, 50 | Marc. XII, 30 | image : xii, 30
+732 | ai mions | ai- mions | aimions | coupure de ligne
+733 | répoudre | répoudre | répondre | n retourné, lettre abîmée rétablie
+733 | Matth. xxn, 38 | Matth. xxn, 58 | Matth. XXII, 38 | image
+733 | Soliloq. | Soliloqg. | Soliloq. | image
+734 | S: Bonav. | S: Boxav. | S. Bonav. | point empâté rétabli
+734 | Apocalypse (vu, 12) | Apwcalypse (vu, 19) | Apocalypse (VII, 12) | image
+734 | ‘ortitudo Dev | ortitudo Dev | fortitudo Deo | hampe du f cassée, o abîmé
+734 | inexprimables | inexprimables | inexprimables | aucun point imprimé : gardé
+735 | (tous les) bjens | bjens | biens | i abîmé
+736 | Elle à aussi | Elle à aussi | Elle a aussi | image : a sans accent, à la suite de « gloire. » dans le même paragraphe (pas d'alinéa)
+736 | qu'elle y saurait | qu'elle y saurait | qu'elle n'y saurait | image : n' présent, empâté
+736 | perter | perter | porter | o abîmé
+736 | son amour | son amour | son amour | aucun point imprimé : gardé
+736 | sæcula..... (Dan., 57.) | sæcula..… (Dan., 57.) | sæcula…. (Dan. III, 57.) | image : quatre points, iii présent
+736 | Psal. xxx, 4 | Psal. xxx, 4 | Psal. XXXIII, 4 | image
+736 | voire service | voire service | votre service | image : t abîmé
+860 | Notre-Scigneur | Notre-Seigneur | Notre-Seigneur | image
+860 | abimes | abimes | abîmes | image : accent présent
+860 | personres | personnes | personnes | image : n abîmé
+861 | Eccli. xxx, 29 | Eccli. xxx, 29 | Eccli. XXXIII, 29 | image : xxxiii
+861 | Hec fuit | Hæc fuit | Hæc fuit | image
+861 | (Ad fratr. erem., serm. 6, int. Op. S. Aug.) | id. | id. | image : seul « Ad fratr. erem. » en italique
+861 | il y en à cent | il y en a cent | il y en a cent | image : a
+861 | devaslari | devastari | devastari | image
+861 | c. 25 | c. 25 | c. 23 | image : 23
+861 | ambulantos | ambulantes | ambulantos | image : « ambulantos » imprimé, coquille gardée (Vulgate : ambulantes)
+861 | II Thess. u1, 11 | II Thess. III, 11 | II Thess. III, 11 | image
+861 | pigrilia ... vilium | pigritia ... vitium | pigritia ... vitium | image : t abîmés
+861 | Ja perdre | la perdre | la perdre | image
+862 | jéché | péché | péché | image
+862 | Gen. n,15 | Gen. ii, 15 | Gen. II, 15 | image
+865 | remerciments | remercîments | remercîments | image : accent circonflexe imprimé (orthographe de l'édition)
+865 | 4. / 5. (numéros 1 et 3) | 1. / 3. | 1. / 3. | image : 1 et 3, suite 1 à 5
+865 | ke passent | le passent | le passent | image
+865 | taisant | faisant | faisant | image : hampe du f cassée
+865 | c. $. | c. 8. | c. 8. | image (note 139)
+866 | circunstances | circonstances | circonstances | image
+866 | Ô mon Dieu | ô mon Dieu | ô mon Dieu | image : minuscule
+866 | au pr | au prix | au prix | image : fin de ligne abîmée
+869 | diflicile | difficile | difficile | image
+869 | irpidus es, et rec | tepidus es, et nec | tepidus es, et nec | image (note 142)
+869 | Apoc. 1, 15 | Apoc. iii, 15 | Apoc. III, 15 | image
+869 | il n'y à rien ; elle à ses | il n'y a rien ; elle a ses | a | image : sans accent
+870 | verilatem | veritatem | veritatem | image
+870 | II Tim. in, à | II Tim. iii, 5 | II Tim. III, 5 | image
+870 | Rom x, 11 | Rom. xii, 11 | Rom. XII, 11 | image : xii ; point d'abréviation dans la marge, rétabli
+870 | Res ges miseriæ | Res plena miseriæ | Res plena miseriæ | image (note 142*)
+870 | Serm. de A-scens. | Serm. de Ascens. | Serm. de Ascens. | coupure de ligne

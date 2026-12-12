@@ -1,0 +1,1777 @@
+{
+ "source": {
+  "auteur": "Louis Tronson",
+  "ouvrage": "Examens particuliers sur divers sujets",
+  "edition": "Œuvres complètes de M. Tronson, t. II, Paris, Migne, 1857",
+  "url": "https://archive.org/details/uvrescompltesd02tron",
+  "methode": "Double lecture (OCR archive.org, Tesseract), écarts tranchés sur l’image ; engine/recueils/tronson1857/decisions_*.txt"
+ },
+ "examens": [
+  {
+   "id": "tronson:paix-confiance-en-dieu",
+   "numero": "CIII",
+   "rang": 103,
+   "titre": "De la confiance en Dieu.",
+   "groupe": "Confiance et paix intérieure",
+   "serie": "De la confiance en Dieu.",
+   "colonnes": "730-731",
+   "adoration": "Adorons Dieu nous invitant avec une tendresse de père à mettre en lui toute notre confiance [83]. Il sait que nous avons de grands besoins et de puissants ennemis ; et pour nous délivrer des uns et nous mettre à couvert des autres, il veut être lui-même notre force, notre sûreté et notre espérance [84]. Remercions de tout notre cœur cette divine bonté, et rendons-lui toutes sortes d'hommages.",
+   "intro_questions": "Examinons si nous avons toute la confiance que nous devons avoir en Dieu, et qu'il désire de nous.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "L'âme qui est bien établie dans cette vertu, s'appuie uniquement, soit pour le présent, soit pour l'avenir, sur la bonté de son Père céleste."
+    },
+    {
+     "n": 2,
+     "corps": "Elle ne compte pour rien la faveur des princes, le crédit des grands, l'appui des créatures ; et si quelquefois elle est obligée d'y recourir, elle les regarde si bien comme les instruments de la Providence, qu'elle ne cherche jamais leurs secours avec empressement, et qu'elle ne s'inquiète aussi jamais, lorsqu'elle s'en voit privée."
+    },
+    {
+     "n": 3,
+     "corps": "Elle ne se trouble pas même de se voir abandonnée de ses parents, de ses amis et de ses proches ; et quand tout le monde se soulèverait contre elle, elle demeurerait toujours inébranlable dans sa paix, et dirait avec le Prophète : *Le Seigneur est mon protecteur, qu'est-ce que je pourrais craindre ?* (*Psal.* XXVI, 1.)"
+    },
+    {
+     "n": 4,
+     "corps": "La crainte de manquer de santé, de force ou de talents, ne lui fait point refuser les emplois où elle est appelée ; sachant que Dieu est un bon Père, qui n'abandonne jamais ses enfants dans le besoin, et qui se sert, quand il lui plaît, des personnes les plus grossières pour en faire les instruments de sa gloire."
+    },
+    {
+     "n": 5,
+     "corps": "Elle ne craint pas non plus quand elle ne voit aucun fonds assuré pour sa subsistance, parce qu'elle sait que le nécessaire ne manque point à ceux qui servent Dieu fidèlement."
+    },
+    {
+     "n": 6,
+     "corps": "Dans les pensées qui lui viennent de retrancher quelque chose du temps qu'elle doit donner au service de Dieu, pour l'employer à se procurer quelque établissement, elle est si pénétrée de cette grande maxime de l'Evangile : *Ne vous mettez point en peine pour le lendemain* (*Matth.* VI, 34), qu'elle ne s'inquiète nullement de l'avenir, se reposant sur ce que Dieu connaît tous ses besoins."
+    },
+    {
+     "n": 7,
+     "corps": "Dans ses entreprises, ses affaires et toute sa conduite, elle ne fait aucun fond sur sa naissance, sur ses richesses, sur ses lumières, sur sa prudence ni sur ses talents ; elle agit toujours avec autant de soin que si tout le succès dépendait d'elle ; néanmoins, elle ne l'attend que de la bénédiction que Dieu lui donnera."
+    },
+    {
+     "n": 8,
+     "corps": "Elle ne s'appuie pas même sur les moyens spirituels qu'elle a entre les mains, pour sa perfection et pour son salut ; et, quoiqu'elle reçoive beaucoup de grâces sous la conduite de son directeur, qu'une certaine manière d'oraison lui soit très-avantageuse, qu'elle se perfectionne extraordinairement dans la solitude, que tel secours lui paraisse nécessaire pour se sauver, elle demeure parfaitement en paix lorsqu'elle en est privée, et elle se console en Dieu, qui l'a ainsi permis."
+    },
+    {
+     "n": 9,
+     "corps": "Dans les maladies, les pertes, les disgrâces et les autres adversités, elle ne cherche jamais ailleurs qu'en Notre-Seigneur sa consolation et son appui, sachant que ce n'est qu'en lui seul qu'on les peut trouver."
+    },
+    {
+     "n": 10,
+     "corps": "Enfin, dans quelque état et quelque extrémité qu'elle se trouve, soit pour le corps ou pour l'âme, soit pour elle-même ou pour les autres, elle imite, dans sa confiance, ce grand patriarche qui reçut de Dieu toutes sortes de bénédictions, pour avoir espéré contre toute espérance, *Contra spem in spem.* (*Rom.* IV, 18.)"
+    }
+   ],
+   "resolution": "Mon Dieu, je sais que vous vous complaisez extrêmement dans les âmes qui mettent leur confiance en vous, et que vous versez à pleines mains vos grâces sur elles ; je sais que vous vous retirez de celles qui s'appuient sur la créature, et que vous leur donnez votre bénédiction [85]. Pourrais-je bien, après cette connaissance, m'attirer ce reproche : *Voilà l'homme qui ne s'est pas confié en Dieu* [86] ? Que je m'abandonne donc à vous dès ce moment et pour toujours, ô mon Dieu, et que je ne me repose jamais sur les créatures qui trompent, qui ne font que passer, et qui donnent la mort à ceux qui s'y confient : *Moriuntur, et ad mortem trahunt.* (S. Aug.)",
+   "notes": {
+    "83": "*Jacta super Dominum curam tuam, et ipse te enutriet.* (*Psal.* LIV, 23.)",
+    "84": "*Factus es spes mea, turris fortitudinis a facie inimici.* (*Psal.* LX, 4.)",
+    "85": "*Maledictus homo qui confidit in homine et ponit carnem brachium suum.* (*Jerem.* XVII, 5.)",
+    "86": "*Ecce homo qui non posuit Deum adjutorem suum.* (*Psal.* LI, 9.)"
+   },
+   "apres_questions": "Examinons si nous avons été dans ces dispositions et dans ces sentiments, et si nous avons été fidèles à ces pratiques."
+  },
+  {
+   "id": "tronson:dieu-charite",
+   "numero": "CIV",
+   "rang": 104,
+   "titre": "De la charité envers Dieu.",
+   "groupe": "Charité envers Dieu",
+   "serie": "Iᵉʳ de la charité.",
+   "colonnes": "732-733",
+   "adoration": "Adorons Dieu donnant à l'homme le doux précepte de l'amour : *Diliges Dominum Deum tuum.* (*Deut.* VI, 5 ; *Marc.* XII, 30.) Ce parfait et souverain Etre trouve toute sa félicité à s'aimer soi-même, et cependant il veut encore être aimé de ses créatures. Les anges l'aiment ; tous ces esprits bienheureux ne sont occupés que de son amour ; les séraphins, qui l'approchent de plus près, brûlent de ses ardeurs ; mais ce ne lui est pas assez, il faut que la terre ait part au bonheur du ciel : il veut que nous l'aimions ; et non-seulement il nous le permet, non-seulement il nous le commande, mais il nous menace même de sa colère si nous ne l'aimons pas. Admirons avec saint Augustin l'excès de cet amour. *Quis tibi sum ipse, ut amari te jubeas a me, et nisi faciam, irascaris mihi ?* (S. Aug., *Conf.*, lib. II.)",
+   "intro_questions": "La charité veut que nous aimions Dieu purement, par-dessus toutes choses, de tout notre cœur, de tout notre esprit, de toute notre âme et de toutes nos forces. Examinons si nous l'avons aimé de la sorte.",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "L'avons-nous aimé purement pour l'amour de lui-même, c'est-à-dire parce qu'il est infiniment bon, infiniment parfait, et qu'il mérite infiniment d'être aimé ?\n\nQuand nous l'avons aimé parce qu'il est bon, n'a-ce point été seulement parce qu'il est bon à notre égard, parce qu'il nous fait du bien, qu'il nous promet de grandes récompenses, et que nous attendons de lui le paradis ?\n\nAvons-nous eu soin de faire de temps en temps des actes du pur amour de Dieu ? Et lorsque nous lui avons dit que nous l'aimions pour l'amour de lui-même, ne nous sommes-nous point contentés de le dire de bouche et d'en avoir la pensée dans l'esprit, sans nous mettre en peine d'en avoir le sentiment dans le cœur ?"
+    },
+    {
+     "n": 2,
+     "corps": "L'avons-nous aimé par-dessus toutes choses, c'est-à-dire plus que tous les biens du monde, plus que toutes sortes de personnes, plus que nous-mêmes ?\n\nAvons-nous préféré la gloire d'être à lui, de le servir et de lui plaire, à toutes les richesses, à toutes les grandeurs et à tous les plaisirs de la terre ?\n\nAvons-nous été disposés à nous séparer de nos parents et de nos amis, et à rompre avec tous ceux avec qui nous sommes le plus liés, plutôt que de manquer de fidélité à nos emplois, à notre vocation et à ce que Dieu demande de nous ?\n\nAvons-nous été prêts à lui sacrifier notre propre satisfaction, notre santé, jusqu'à notre propre vie, plutôt que de perdre sa grâce et que de l'offenser ?"
+    },
+    {
+     "n": 3,
+     "corps": "L'avons-nous aimé de tout notre cœur, lui donnant toutes nos affections, et ne partageant point notre amour ; en sorte que nous n'aimions que Dieu, et rien qu'en Dieu et pour Dieu ?"
+    },
+    {
+     "n": 4,
+     "corps": "De tout notre esprit, nous plaisant à penser à lui et aux moyens de répondre parfaitement à ses desseins ?"
+    },
+    {
+     "n": 5,
+     "corps": "De toute notre âme, lui assujettissant nos passions dans l'unique vue de lui plaire, et n'usant de nos sens, soit intérieurs, soit extérieurs, que pour son service et pour sa gloire ?"
+    },
+    {
+     "n": 6,
+     "corps": "De toutes nos forces, les employant sans nulle réserve à le servir, et ne nous épargnant point, quand il s'agit d'accomplir sa volonté ?"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, nous sommes-nous abandonnés au Saint-Esprit, afin qu'il grave bien avant dans nos cœurs cette loi d'amour, et qu'il nous fasse accomplir, avec toute la perfection qu'il désire, ce premier et ce plus grand de tous les commandements ? *Hoc est maximum et primum mandatum.* (*Matth.* XXII, 38.)",
+     "sans_numero": true
+    }
+   ],
+   "resolution": "Mon Dieu, vous êtes infiniment aimable, vous voulez que je vous aime, vous me demandez pour cela mon cœur ; vous me comblez de vos bienfaits, vous m'environnez de votre amour, et cependant je n'ai point su jusqu'à cette heure ce que c'était que vous aimer [87]. Que j'ai de confusion de me voir si insensible à votre divine charité ! Seigneur, accordez-moi la grâce que vous demandait autrefois saint Augustin, faites que je brûle comme lui de vos divines flammes. *O ignis, qui semper ardes et nunquam exstingueris ! o amor qui semper ferves, et nunquam tepescis ! accende me, accendar totus a te, ut totus diligam te.* (S. Aug., *Conf.*, lib. X, c. 29 ; *Soliloq.*, c. 29.)",
+   "notes": {
+    "87": "*Undique circumdat me amor, et nescio quid sit amor.* (S. Bonav., *Stim. amor.*)"
+   }
+  },
+  {
+   "id": "tronson:dieu-complaisance",
+   "numero": "CV",
+   "rang": 105,
+   "titre": "De l'amour de complaisance.",
+   "groupe": "Charité envers Dieu",
+   "serie": "IIᵉ de la charité.",
+   "colonnes": "733-735",
+   "adoration": "Adorons Notre-Seigneur contemplant avec une souveraine joie les perfections immenses et incompréhensibles de Dieu son Père. Il s'en occupe sans cesse, il en parle dans toutes les occasions, il ne cherche qu'à les faire estimer, et il fait connaître par toutes ces marques jusqu'où va son amour de complaisance envers la divine Majesté. Bénissons cet aimable Sauveur de la grande gloire qu'il rend à son Père par la pureté de son amour, et rendons-lui mille remerciements pour nous avoir mérité la grâce de suivre son exemple.",
+   "intro_questions": "L'âme qui a pour Dieu un véritable amour de complaisance n'a point de plus grande joie que de penser souvent à lui.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Elle se fait un singulier plaisir de méditer sur ses perfections, de s'occuper de ses bontés, de s'entretenir de ses grandeurs."
+    },
+    {
+     "n": 2,
+     "corps": "Lorsqu'elle considère son immensité, sa toute-puissance et tous ses autres attributs, elle trouve son repos à se perdre elle-même dans ces sacrés abîmes, et elle admire combien il est grand et élevé au-dessus de tout être."
+    },
+    {
+     "n": 3,
+     "corps": "Elle a une inconcevable satisfaction de penser qu'il trouve en soi-même sa propre béatitude, et qu'il possède la plénitude de tous les biens."
+    },
+    {
+     "n": 4,
+     "corps": "Elle est, au reste, si charmée des beautés adorables que la foi lui découvre dans ce divin objet, qu'elle ne peut plus rien aimer sur la terre, que tout ne lui paraît que vanité dans le monde, et qu'elle ne trouve plus rien de solide en cette vie que le divin amour."
+    },
+    {
+     "n": 5,
+     "corps": "Elle ne veut alors que ce qu'il veut ; elle ne désire que ce qu'il désire ; elle n'aime que ce qu'il aime ; elle ne hait que ce qu'il hait."
+    },
+    {
+     "n": 6,
+     "corps": "Elle est même si attachée à son bon plaisir qu'elle désire mille fois plus l'accomplissement de la volonté de Dieu que tout ce que son amour-propre lui ferait souhaiter. Ainsi elle vit toujours en paix, abandonnée à tous les desseins d'un si bon Père, se soumettant avec joie à tous les ordres de sa providence, et mettant en cela sa souveraine félicité."
+    },
+    {
+     "n": 7,
+     "corps": "Qu'elle soit en maladie ou en santé, pauvre ou riche, qu'elle vive ou qu'elle meure, elle se tient toujours trop heureuse de savoir que son bien-aimé vit éternellement, et qu'il est comblé de toutes sortes de biens. Elle ne se lasse jamais de parler des beautés de celui qui occupe uniquement son cœur ; elle ne se lasse point aussi qu'on lui en parle ; et si elle fait quelque lecture, elle n'y prend jamais plus de goût que quand elle y trouve quelque chose de Dieu et de ses perfections."
+    },
+    {
+     "n": 8,
+     "corps": "Lorsqu'elle pense qu'il est honoré par tant de saints et dans le ciel et sur la terre, que toute l'Eglise retentit de ses louanges, et que son Fils l'honore autant qu'il mérite d'être honoré, elle entre dans une joie et des ravissements inexprimables"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, elle s'occupe avec tant de plaisir des perfections et des louanges de Dieu, qu'elle désirerait répéter cent et cent fois le jour ces paroles de l'Apocalypse (VII, 12) : *Benedictio, et claritas, et sapientia, et gratiarum actio, honor, virtus et fortitudo Deo nostro in sæcula sæculorum. Amen.*"
+    }
+   ],
+   "resolution": "Mon Dieu, qu'heureuse est l'âme qui vous aime purement, et qui fait tout son plaisir de connaître que vous êtes infiniment parfait ! Elle a trouvé le grand secret de mourir aux créatures et de ne vivre qu'à vous : ce qui fait la félicité des bienheureux dans le ciel. Je vous offre, Seigneur, le désir que j'ai de brûler désormais de cet amour. Remplissez-en, s'il vous plaît, mon cœur, afin que j'éprouve par ma propre expérience, que le moyen le plus sûr de vous plaire est de se plaire uniquement en vous. *Ille placet Deo, cui placet Deus.* (S. Aug., *in psal.* XXXII.)",
+   "notes": {},
+   "apres_questions": "Examinons si nous avons été dans ces saintes dispositions, que l'amour de complaisance envers Dieu demande de nous."
+  },
+  {
+   "id": "tronson:dieu-bienveillance",
+   "numero": "CVI",
+   "rang": 106,
+   "titre": "De l'amour de bienveillance.",
+   "groupe": "Charité envers Dieu",
+   "serie": "IIIᵉ de la charité.",
+   "colonnes": "735-736",
+   "adoration": "Adorons Notre-Seigneur faisant paraître dans tout le cours de sa vie un amour de parfaite bienveillance envers son Père. Comme il ne saurait accroître la gloire que son Père possède de toute éternité au dedans de lui-même, il n'oublie rien dans le temps pour l'augmenter au dehors. Il descend sur la terre sous la forme d'un serviteur, pour y détruire tous ses ennemis, pour le faire connaître par tout le monde, pour y établir son royaume, pour lui procurer toutes sortes d'honneurs ; et après avoir employé pour cela jusqu'à la dernière goutte de son sang, il désirerait en faire davantage, si c'était la volonté de son Père. Admirons cet amour de bienveillance de Jésus, et remercions-le de ce bel exemple qu'il nous donne.",
+   "intro_questions": "L'amour de bienveillance envers Dieu, donne à l'âme qui en est remplie, un désir continuel et très-ardent qu'il soit connu, aimé et servi, et que son nom soit béni et exalté par toute la terre.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Elle se plaît à rechercher et à trouver mille inventions pour le faire honorer."
+    },
+    {
+     "n": 2,
+     "corps": "Le désir qu'elle en a n'est jamais affaibli, ni par la diversité de ses emplois, ni par la multiplicité de ses occupations ; et en tout temps, elle cherche les occasions de lui gagner des âmes qui puissent le louer et le glorifier éternellement."
+    },
+    {
+     "n": 3,
+     "corps": "Elle souhaiterait, dans l'ardeur de son zèle, de le faire régner par tout le monde ; et bien loin de craindre la perte de ses biens, de sa réputation, de son repos ou de sa vie, lorsqu'il y va du service de son maître, elle expose tout pour augmenter sa gloire. Elle a aussi un soin extrême de tout ce qui regarde l'extérieur du culte de Dieu et de sa religion ; et sachant que c'est par là que l'on maintient le respect pour sa divine Majesté parmi les peuples, elle procure, autant qu'elle peut, la décoration des églises, l'ornement des autels et la propreté des vases sacrés."
+    },
+    {
+     "n": 4,
+     "corps": "Elle n'omet rien encore de ce qui est en son pouvoir, afin que les sacrements soient administrés avec respect, les Offices divins chantés avec modestie, toutes les choses saintes traitées avec décence et avec religion."
+    },
+    {
+     "n": 5,
+     "corps": "Elle est, au reste, si jalouse de l'honneur et la gloire de Dieu, qu'elle ne peut voir qu'avec une douleur extrême combien il est offensé dans le monde. Elle ne peut souffrir qu'on lui fasse la moindre injure : et lorsqu'on le déshonore et qu'elle n'y saurait apporter du remède, elle tâche du moins, par des actes d'amour, d'humilité et de pénitence, de réparer l'honneur qu'on lui ravit."
+    },
+    {
+     "n": 6,
+     "corps": "Elle s'offre même à lui de si grand cœur, pour porter toutes les confusions et toutes les croix qui pourraient contribuer à sa gloire, qu'elle souffre quelquefois beaucoup, en attendant que les occasions se présentent de souffrir quelque chose pour son amour"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, dans l'impuissance où elle se trouve de louer Dieu autant qu'elle le désirerait, elle invite toutes les créatures à se joindre à elle pour publier ses louanges, disant de tout son cœur : *Benedicite, omnia opera Domini, Domino, laudate et superexaltate eum in sæcula….* (*Dan.* III, 57.) *Magnificate Dominum mecum, et exaltemus nomen ejus in idipsum.* (*Psal.* XXXIII, 4.)"
+    }
+   ],
+   "resolution": "Mon Dieu, qui nous aimez jusqu'à ce point, que de vous donner vous-même à nous, après nous avoir donné avec votre Fils tout ce que nous avons de biens ; comment pourrai-je jamais reconnaître un amour si bienfaisant ? Ah ! Seigneur, je ne sais ce que je ferai. L'amour ne se peut reconnaître que par l'amour. Je veux donc, moyennant votre sainte grâce, ne soupirer désormais qu'après vous, ne respirer que pour vous, sacrifier le reste de ma vie à votre service, et comme une hostie d'amour, me consumer entièrement à votre gloire. *Amati amabimus, ut amantes amplius amari mereamur.* (S. Bern.)",
+   "notes": {},
+   "apres_questions": "Examinons si, au lieu d'avoir été dans ces dispositions, nous n'avons pas eu très-peu de zèle pour glorifier Dieu ; et si la crainte de recevoir quelque confusion, de souffrir quelque légère peine, de perdre quelque avantage temporel, ne nous a point fait préférer, en beaucoup de rencontres, nos propres intérêts à ceux de son honneur et de sa gloire."
+  },
+  {
+   "id": "tronson:charite-comme-soi-meme",
+   "numero": "CX",
+   "rang": 110,
+   "titre": "Que nous devons l'aimer comme nous-mêmes.",
+   "groupe": "Charité envers le prochain",
+   "serie": "Iᵉʳ de la charité envers le prochain.",
+   "colonnes": "740-741",
+   "adoration": "Adorons la sagesse infinie de notre Dieu qui paraît avec éclat dans la manière dont il nous ordonne de nous aimer les uns les autres. Il sait les grands avantages que nous devons tirer de cet amour ; mais comme il prévoit que la chair et le démon feront tous leurs efforts pour le détruire, ou du moins pour le diminuer beaucoup en nous, non-seulement il nous en fait un commandement exprès, mais il veut encore que l'amour que nous avons pour nous-mêmes soit la règle de celui que nous aurons pour le prochain.\n\n*Diliges*, dit-il, *proximum tuum sicut teipsum.* (*Matth.* XXII, 39.) Rendons nos hommages à ce Dieu de bonté et d'amour.",
+   "intro_questions": "Examinons si nous avons aimé notre prochain comme nous-mêmes.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Sommes-nous entrés cordialement dans tous ses intérêts, et en avons-nous fait nos propres affaires ?"
+    },
+    {
+     "n": 2,
+     "corps": "Nous sommes-nous réjouis de ses avantages, et avons-nous pris autant de part aux biens qui lui arrivent, que s'ils nous arrivaient à nous-mêmes ?"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous été aussi sensibles à ses maux et à ses déplaisirs, que nous le sommes à nos propres afflictions ?"
+    },
+    {
+     "n": 4,
+     "corps": "Prenons-nous autant de soin de lui que nous en prenons de nous-mêmes ? Cherchons-nous les moyens de le pouvoir secourir ? Le prévenons-nous dans ses besoins ? Sommes-nous toujours prêts à lui rendre service ?"
+    },
+    {
+     "n": 5,
+     "corps": "Avons-nous pour lui, dans nos conversations, dans nos emplois, dans nos affaires, et dans toutes les rencontres où nous sommes obligés d'agir avec lui, une grande déférence, une complaisance chrétienne, et évitons-nous avec soin tout ce qui lui peut déplaire ?"
+    },
+    {
+     "n": 6,
+     "corps": "Sa réputation nous est-elle aussi chère que la nôtre ? Avons-nous eu soin, toutes les fois que nous le pouvions faire sans manquer à notre devoir, de couvrir ses fautes, de les excuser, de les diminuer, et d'en détourner le discours quand les autres en parlaient ?"
+    },
+    {
+     "n": 7,
+     "corps": "Nous intéressons-nous avec charité et avec zèle à sa santé et à tout ce qui le regarde ?"
+    },
+    {
+     "n": 8,
+     "corps": "Avons-nous à cœur son salut ; faisons-nous des vœux et des prières en sa faveur ; versons-nous des larmes sur les fautes et sur les péchés qu'il commet ; voyons-nous avec joie les grâces qu'il reçoit, et la fidélité qu'il y apporte ?"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, avons-nous suivi ces deux grandes règles que nous donne l'Ecriture : Ne faites point à autrui ce que vous ne voudriez pas vous être fait, et faites-lui ce que vous voudriez qu'il vous fît ?\n\n*Quod ab alio oderis fieri tibi, vide ne tu alteri aliquando facias.* (*Tob.* IV, 16.)\n\n*Prout vultis ut faciant vobis homines, et vos facite illis similiter.* (*Luc.* VI, 31.)"
+    }
+   ],
+   "resolution": "Mon Dieu, que ce que dit l'Ecriture sainte de l'amour de Jonathas pour David, nous exprime bien la manière dont vous voulez que nous aimions le prochain ! Le cœur de Jonathas était collé au cœur de David, et il l'aimait comme son âme [89]. C'est ainsi que nous voulons désormais aimer notre prochain : nous vous en demandons très-humblement la grâce, ô mon Dieu, et nous vous la demandons par le grand amour que vous avez eu vous-même pour nous.",
+   "notes": {
+    "89": "*Anima Jonathæ conglutinata est animæ David, et dilexit eum Jonathas quasi animam suam.* (*I Reg.* XVIII, 1.)"
+   }
+  },
+  {
+   "id": "tronson:charite-amour-pur",
+   "numero": "CXI",
+   "rang": 111,
+   "titre": "Que nous devons l'aimer d'un amour pur, comme Jésus-Christ nous a aimés.",
+   "groupe": "Charité envers le prochain",
+   "serie": "IIᵉ de la charité envers le prochain.",
+   "colonnes": "741-742",
+   "adoration": "Adorons Notre-Seigneur, qui nous propose pour modèle de notre amour envers le prochain, l'amour incomparable dont lui-même nous a aimés. Il appelle ce commandement un commandement nouveau, parce qu'il n'y a rien que de nouveau et d'extraordinaire dans la pureté, la tendresse et la force dont il a aimé tous les hommes, et dont il veut que nous les aimions [90]. Quels devoirs et quels hommages ne devons-nous pas rendre à ce souverain Maître, après un commandement si plein d'amour ?",
+   "intro_questions": "Examinons si nous avons aimé purement notre prochain, comme Notre-Seigneur nous a aimés.\n\nIl nous a aimés sans intérêt, pour notre salut et pour la gloire de son Père. Est-ce ainsi que nous avons aimé le prochain ?",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ne l'avons-nous point aimé pour nos propres intérêts, ne lui rendant aucun service, n'ayant nulle complaisance pour lui, et ne lui témoignant de l'estime et de l'amitié que lorsque nous y trouvions notre avantage ?\n\nN'est-ce pas seulement dans cette vue que nous avons eu pour lui mille assiduités et mille déférences, que nous lui avons fait tant d'honnêtetés, que nous nous sommes accommodés et assujettis à ses humeurs et à ses inclinations, que nous lui avons applaudi et que nous l'avons loué en toutes sortes de rencontres ?\n\nN'est-ce pas encore sur ce fondement que nous avons cherché à converser avec lui, que nous sommes entrés dans ses sentiments, que nous avons approuvé ses maximes, lors même qu'elles n'ont pu inspirer que le relâchement et la tiédeur ?"
+    },
+    {
+     "n": 2,
+     "corps": "Avons-nous aimé le prochain dans la seule vue de son salut, ne désirant rien avec plus d'ardeur que de le porter à se donner à Dieu et à travailler à sa perfection, ne perdant pour cela aucune des occasions qui peuvent servir à le dégoûter du monde et à le faire penser à l'éternité, ne cultivant son amitié que pour être plus en état de lui insinuer les vérités chrétiennes et la pratique de l'Evangile ?"
+    },
+    {
+     "n": 3,
+     "corps": "L'avons-nous aimé pour Dieu, sans avoir égard à ses talents, à son esprit, à sa naissance, à ses bonnes manières, à la sympathie d'humeur et la conformité d'inclinations qui se trouvent entre lui et nous ; mais l'aimant seulement dans la vue de la foi, parce qu'il est l'image de Dieu, un membre de Jésus-Christ, le temple du Saint-Esprit, et l'enfant de l'Eglise ; parce qu'il est capable de glorifier Dieu dans l'éternité ; parce que Dieu lui-même nous le commande ? *Hoc est præceptum meum, ut diligatis invicem, sicut dilexi vos.* (*Joan.* XV, 12.)"
+    }
+   ],
+   "resolution": "Mon Dieu, je reconnais avoir manqué souvent contre la charité du prochain, pour ne l'avoir pas aimé avec assez de pureté. Que je ne l'aime désormais, ô mon Dieu, que pour son salut et pour votre gloire ; car c'est le moyen de l'aimer sans excès, sans danger, sans attache, sans inconstance, et sans acception de personnes ; en un mot, *digne Deo in Christo Jesu.* (*Col.* I, 10.)",
+   "notes": {
+    "90": "*Mandatum novum do vobis, ut diligatis invicem, sicut dilexi vos.* (*Joan.* XIII, 34.)"
+   }
+  },
+  {
+   "id": "tronson:charite-amour-tendre",
+   "numero": "CXII",
+   "rang": 112,
+   "titre": "Que nous devons l'aimer d'un amour tendre, à l'exemple de Notre-Seigneur.",
+   "groupe": "Charité envers le prochain",
+   "serie": "IIIᵉ de la charité envers le prochain.",
+   "colonnes": "742-744",
+   "adoration": "Admirons avec quelle tendresse et quelle condescendance Jésus-Christ a aimé tous les hommes. Il descend du trône de sa gloire, pour nous donner un libre accès auprès de lui : il s'assujettit aux infirmités de la nature humaine, pour nous délivrer de nos misères. Il se rend semblable à nous, pour être en état de compatir à tous nos maux [91]. Adorons ce divin Sauveur, s'attendrissant ainsi sur nous, et nous ordonnant d'en faire de même à l'égard du prochain.",
+   "intro_questions": "Examinons comment nous avons imité Notre-Seigneur dans l'amour tendre et condescendant qu'il a eu pour le prochain.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Nous sommes-nous attendris sur les besoins du prochain, et avons-nous été touchés de compassion quand nous l'avons vu dans la misère ?"
+    },
+    {
+     "n": 2,
+     "corps": "Nous sommes-nous attristés avec lui dans ses afflictions ? Avons-nous, à l'exemple de l'Apôtre, mêlé nos larmes avec les siennes ? Lui avons-nous témoigné le désir que nous avions de le soulager ?"
+    },
+    {
+     "n": 3,
+     "corps": "Quand quelques personnes se sont adressées à nous dans leurs peines, les avons-nous reçues charitablement, avec un visage ouvert, et avec des témoignages d'une affection sincère ?"
+    },
+    {
+     "n": 4,
+     "corps": "Ne les avons-nous point quelquefois contristées par notre humeur fâcheuse, par notre air mélancolique, par notre extérieur trop sévère ?"
+    },
+    {
+     "n": 5,
+     "corps": "Ne les avons-nous point même tout à fait rebutées par une façon d'agir hautaine, fière et méprisante ?"
+    },
+    {
+     "n": 6,
+     "corps": "Avons-nous donné un libre accès aux personnes qui avaient affaire à nous, surtout aux pauvres et aux petits ; et avons-nous tâché, selon l'avis de saint Paul, de complaire à tous en tout ce qui était bon ? *Unusquisque proximo suo placeat in bonum.* (*Rom.* XV, 2.)"
+    },
+    {
+     "n": 7,
+     "corps": "Quand nous avons parlé aux personnes sur qui nous croyions avoir quelque avantage ou quelque autorité, ne l'avons-nous pas fait ordinairement d'une manière trop sèche, d'un ton trop impérieux, et qui avait plus l'air d'un maître dur et emporté qui parle à son serviteur, que d'un Chrétien qui parle à son frère ?"
+    },
+    {
+     "n": 8,
+     "corps": "Avons-nous eu pour les pécheurs et pour les personnes affligées de tentations, de scrupules ou autres peines intérieures, toute la tendresse, la douceur et la condescendance qui sont nécessaires pour soulager ceux qui se trouvent dans ces tristes états ?"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, sommes-nous descendus de notre vaine et prétendue grandeur, pour nous accommoder au prochain, et pour nous faire, à l'exemple de saint Paul, petits avec les petits, pauvres avec les pauvres, infirmes avec les infirmes, comme ignorants avec les ignorants ; en un mot, tout à tous, pour les gagner tous à Jésus-Christ ? *Omnibus omnia factus sum, ut omnes facerem salvos.* (*I Cor.* IX, 22.)"
+    }
+   ],
+   "resolution": "Mon Dieu, après le grand exemple que vous me donnez de la tendresse et de la condescendance que je dois avoir pour le prochain, après le commandement exprès que vous m'en faites, après l'assurance que vous me donnez, que vous me traiterez comme je l'aurai traité [92] : pourrais-je bien n'avoir pas pour lui cette charité tendre et condescendante, moi qui, au milieu d'un grand nombre de misères, ai tant besoin de la vôtre : non, mon Dieu, jamais en agissant avec lui je ne prendrai d'autre règle que celle que vous me donnez par votre Apôtre : *Induite vos, sicut electi Dei, viscera misericordiæ, benignitatem, humilitatem, modestiam, patientiam.* (*Col.* III, 12.)",
+   "notes": {
+    "91": "*Non enim habemus Pontificem, qui non possit compati infirmitatibus nostris ; tentatum autem per omnia…* (*Hebr.* IV, 15.)",
+    "92": "*Eadem mensura qua mensi fueritis, remetietur vobis.* (*Luc.* VI, 38.)"
+   }
+  },
+  {
+   "id": "tronson:charite-amour-fort",
+   "numero": "CXIII",
+   "rang": 113,
+   "titre": "Que nous devons l'aimer d'un amour fort, à l'exemple de Notre-Seigneur.",
+   "groupe": "Charité envers le prochain",
+   "serie": "IVᵉ de la charité envers le prochain.",
+   "colonnes": "744-745",
+   "adoration": "Adorons ce que la force de l'amour a fait souffrir à Jésus-Christ pour nous. Il s'est exposé à toutes sortes d'ignominies, de confusions et de mépris ; il a enduré les persécutions les plus sanglantes et les tourments du monde les plus cruels ; il a même voulu donner jusqu'à la dernière goutte de son sang ; et mourir de la mort la plus honteuse qui fut jamais : rien, en un mot, n'a été capable d'éteindre sa charité pour le prochain [93]. Qui pourrait, dans cette vue, ne lui pas rendre du plus profond de son cœur tous les respects et tous les hommages qui lui sont dus ?",
+   "intro_questions": "Examinons si nous avons aimé fortement le prochain, à l'exemple de Notre-Seigneur.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ne nous sommes-nous point rebutés pour les premières difficultés que nous avons trouvées dans le service du prochain, et ne nous ont-elles pas fait perdre ces fortes résolutions que nous avions prises de lui rendre de bons offices ?"
+    },
+    {
+     "n": 2,
+     "corps": "Quand nous nous sommes employés pour lui, ne l'avons-nous point fait avec beaucoup de froideur et de négligence, et ne nous y sommes-nous pas trop épargnés ?"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous exposé volontiers et de cœur [94], nos biens, notre santé et notre vie pour le secourir dans ses besoins ?"
+    },
+    {
+     "n": 4,
+     "corps": "Lorsqu'il a fallu le visiter et l'assister dans ses maladies, nous y sommes-nous portés avec courage, et avons-nous surmonté toutes les oppositions et toutes les répugnances que nous pouvait causer la nature du mal ou la qualité du malade ?"
+    },
+    {
+     "n": 5,
+     "corps": "L'affection trop grande pour nos biens et la violence qu'il nous aurait fallu faire pour nous en détacher, ne nous ont-elles point fait négliger de le secourir dans sa pauvreté ?"
+    },
+    {
+     "n": 6,
+     "corps": "La crainte de quelques railleries n'a-t-elle point étouffé souvent les bons mouvements que Dieu nous donnait d'instruire les pauvres, de consoler les misérables, de visiter les prisonniers et de servir les malades dans les hôpitaux ?"
+    },
+    {
+     "n": 7,
+     "corps": "Avons-nous été assez généreux pour faire pénitence pour les pécheurs, à l'exemple de ces grands saints, qui, tout brûlants de charité, ne se lassaient point de gémir et de souffrir pour les péchés de leurs frères ?"
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, pour trop aimer notre repos et avoir trop de tendresse pour nous-mêmes, n'avons-nous pas perdu mille occasions de rendre service au prochain ; bien loin de suivre l'exemple de l'Apôtre, qui se sacrifiait lui-même et tout ce qu'il avait pour l'assister dans sa nécessité ? *Ego autem libentissime impendam et superimpendar ipse pro animabus vestris : licet plus vos diligens, minus diligar.* (*II Cor.* XII, 15.)"
+    }
+   ],
+   "resolution": "Mon Dieu, qui, pour nous faire connaître la force de votre amour, avez voulu donner votre vie pour nous, nous vous demandons très-humblement la grâce qui nous est nécessaire pour marcher sur vos pas, et pour employer comme vous tout ce que nous avons, et notre vie même, au service du prochain. *In hoc cognovimus charitatem Dei, quoniam ille animam suam pro nobis posuit : et nos debemus pro fratribus animas ponere.* (*I Joan.* III, 16.)",
+   "notes": {
+    "93": "*Aquæ multæ non potuerunt exstinguere charitatem.* (*Cant.* VIII, 7.)",
+    "94": "Corde magno et animo volenti."
+   }
+  },
+  {
+   "id": "tronson:charite-supporter-defauts",
+   "numero": "CXIV",
+   "rang": 114,
+   "titre": "Comment nous devons supporter ses défauts.",
+   "groupe": "Charité envers le prochain",
+   "serie": "Vᵉ de la charité envers le prochain.",
+   "colonnes": "745-746",
+   "adoration": "Adorons Notre-Seigneur, supportant avec une douceur extrême et une patience infatigable les défauts, les imperfections et les grossièretés de ceux avec qui il conversait. Admirons comme il souffre encore tous les jours les nôtres avec tant de bonté. Remercions-le de ce grand amour qu'il a pour nous, et de ce bel exemple de charité qu'il nous donne. *Si sic Deus dilexit nos, et nos debemus alterutrum diligere.* (*I Joan.* IV, 11.)",
+   "intro_questions": "Examinons comment nous supportons les infirmités et les défauts du prochain.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Les avons-nous supportés avec toute la patience et toute la douceur avec laquelle nous désirons qu'on supporte les nôtres ?"
+    },
+    {
+     "n": 2,
+     "corps": "N'en avons-nous point témoigné quelquefois trop de peine, et cette peine n'a-t-elle point été jusqu'à nous faire retirer de la compagnie de nos frères, et à éviter ensuite les occasions de nous trouver avec eux ?"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous tâché de vaincre l'opposition que nous ressentons pour leur humeur trop gaie ou trop mélancolique, pour leur naturel trop facile ou trop austère, pour leur manière d'agir trop lente ou trop brusque ?"
+    },
+    {
+     "n": 4,
+     "corps": "Au lieu d'excuser leurs défauts, de couvrir, autant que nous avons pu, leurs imperfections, et d'agir toujours avec eux comme si nous ne nous en apercevions pas ; ne leur avons-nous point fait confusion devant le monde, jusqu'à les en reprendre hautement et en faire le sujet de nos plaisanteries ?"
+    },
+    {
+     "n": 5,
+     "corps": "Ne leur avons-nous point parlé trop librement de leurs infirmités corporelles ou spirituelles, de leur rusticité, de leur légèreté, de leur zèle indiscret, de leur entêtement, de leur lâcheté et de leur peu de talents ?"
+    },
+    {
+     "n": 6,
+     "corps": "Ne les avons-nous point insultés quand ils ont fait quelques fautes, relevant leurs bévues, faisant remarquer leurs méprises, et contrefaisant ce qu'il y a de défectueux dans leurs gestes, dans leur prononciation, dans leur démarche ?"
+    },
+    {
+     "n": 7,
+     "corps": "N'avons-nous point regardé comme une charge trop pesante de nous voir obligés quelquefois d'écouter les plaintes des affligés, d'essuyer le chagrin des malades, de souffrir les importunités des scrupuleux ?"
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, sommes-nous résolus de suivre inviolablement, en toutes sortes d'occasions, cette grande règle que nous donne l'Apôtre, de supporter les défauts les uns des autres ; ce qu'il appelle la loi de Jésus-Christ ? *Alter alterius onera portate, et sic adimplebitis legem Christi.* (*Galat.* VI, 2.) *Supportantes invicem in charitate.* (*Ephes.* IV, 2.)"
+    }
+   ],
+   "resolution": "O mon Dieu, qui me supportez depuis si longtemps, que j'ai grand sujet de craindre que vous ne vous lassiez enfin de mes misères, puisque je me lasse si aisément de celles des autres ! Je vous demande pardon de mon peu de charité [95]. Je fais dessein, secouru de votre grâce, de supporter les défauts de mon prochain, quelque peine et quelque opposition que j'y sente, suivant l'avis que m'en donne votre Apôtre : *Debemus imbecillitates infirmorum sustinere, et non nobis placere.* (*Rom.* XV, 1.)",
+   "notes": {
+    "95": "*Patientiam habe in me.* (*Matth.* XVIII, 26.)"
+   }
+  },
+  {
+   "id": "tronson:charite-union-chretiens",
+   "numero": "CXV",
+   "rang": 115,
+   "titre": "De l'union qu'elle doit opérer entre les Chrétiens.",
+   "groupe": "Charité envers le prochain",
+   "serie": "VIᵉ de la charité envers le prochain.",
+   "colonnes": "746-748",
+   "adoration": "Adorons l'unité parfaite qui est de toute éternité entre Dieu le Père et son Fils bien-aimé : *Ego et Pater unum sumus.* (*Joan.* X, 30.) Quoique leurs personnes soient réellement distinctes, ils ne sont néanmoins qu'un en essence ; ils ont les mêmes pensées, les mêmes intentions et les mêmes desseins. Ils n'ont qu'un même esprit, une même volonté et un même terme de leur amour, qu'ils produisent tous deux en unité de principe. Voilà le modèle de l'union que Jésus-Christ désire d'établir entre les Chrétiens : *Ut sint unum*, dit-il, *sicut tu, Pater, in me, et ego in te.* (*Joan.* XVII, 21.) Tâchons de répondre à ce désir.",
+   "intro_questions": "Examinons si nous vivons dans une parfaite union avec le prochain.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Cette union est-elle assez grande pour pouvoir dire qu'il n'y a entre nous et nos frères qu'un cœur et qu'une âme, comme on le disait des premiers Chrétiens ? *Erat credentium cor unum et anima una.* (*Act.* IV, 32.)"
+    },
+    {
+     "n": 2,
+     "corps": "Pour parvenir à cette désirable union, avons-nous tâché de conformer notre esprit au leur, écoutant leurs raisons, entrant dans leurs sentiments, et nous soumettant à leurs vues autant que la conscience nous l'a permis ?"
+    },
+    {
+     "n": 3,
+     "corps": "N'avons-nous point été tellement entêtés de nos pensées, que nous ayons voulu y assujettir les autres ?"
+    },
+    {
+     "n": 4,
+     "corps": "N'avons-nous point pour cela passé une grande partie de nos conversations dans de vaines disputes, soutenant avec chaleur nos sentiments, et résistant même quelquefois à la vérité connue, par attache à ce que nous avions avancé auparavant ?"
+    },
+    {
+     "n": 5,
+     "corps": "Avons-nous aussi tâché d'avoir une même volonté avec le prochain, ne résistant jamais à ses inclinations ni à ses désirs, à moins que notre devoir et les intérêts de Dieu ne nous y obligent ?"
+    },
+    {
+     "n": 6,
+     "corps": "Quand la Providence nous a associés avec quelques personnes pour travailler ensemble à une même œuvre, avons-nous agi de concert avec elles ? Et, au lieu de nous accommoder à leurs manières, n'avons-nous point trop insisté pour les faire entrer dans les nôtres ?"
+    },
+    {
+     "n": 7,
+     "corps": "N'avons-nous point voulu quelquefois tout régler et déterminer par nous-mêmes, sans attendre leur avis et leur consentement ?"
+    },
+    {
+     "n": 8,
+     "corps": "Ne nous laissons-nous point aller tellement à notre humeur, qu'il faille ou que les autres se rangent à notre volonté, quoique moins raisonnable, ou qu'ils s'exposent à nous mécontenter et à rompre avec nous ?"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, n'avons-nous point eu un certain esprit de contradiction, qui méprise tout, qui condamne tout, et qui trouve à redire à tout ce que les autres font et ne font pas ?"
+    }
+   ],
+   "resolution": "Mon Dieu, afin que nous puissions vivre désormais dans une grande union avec le prochain, accordez-nous, je vous prie, la grâce qui nous est nécessaire pour pratiquer la charité, la douceur, la déférence, l'humilité et le désintéressement, que votre Apôtre nous propose comme des moyens sûrs pour rendre cette union parfaite et inviolable : *Idem sapiatis, eamdem charitatem habentes, unanimes, idipsum sentientes : nihil per contentionem, neque per inanem gloriam ; sed in humilitate superiores sibi invicem arbitrantes, non quæ sua sunt singuli considerantes ; sed ea quæ aliorum.* (*Philip.* II, 2 seq.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:charite-entretenir-union",
+   "numero": "CXVI",
+   "rang": 116,
+   "titre": "Que nous devons entretenir l'union entre nos frères.",
+   "groupe": "Charité envers le prochain",
+   "serie": "VIIᵉ de la charité envers le prochain.",
+   "colonnes": "748-749",
+   "adoration": "Adorons Notre-Seigneur Jésus-Christ, sous cette mystérieuse qualité, que l'Apôtre lui donne, de pierre angulaire [96]. C'est lui qui unit les choses les plus divisées : le ciel avec la terre, les Juifs avec les gentils, et qui réconcilie les ennemis les plus aigris et les plus passionnés. C'est un roi qui ne veut point de trouble ni de partialité dans ses Etats : *Rex pacificus.* C'est un père de famille, qui veut la paix et la concorde dans sa maison [97]. C'est un chef qui ne veut point de division entre ses membres. *Multa quidem membra, unum autem corpus : singuli autem alter alterius membra.* (*I Cor.* XII, 20 seq.)",
+   "intro_questions": "Examinons si nous contribuons, autant qu'il nous est possible, à entretenir la paix et l'union entre nos frères.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Lorsque nous remarquons qu'il y a quelque froideur entre eux, travaillons-nous à les réunir et à les réconcilier, et nous appliquons-nous particulièrement à en rechercher les moyens !"
+    },
+    {
+     "n": 2,
+     "corps": "Quand ils nous communiquent les peines qu'ils ont les uns contre les autres, tâchons-nous de dissiper leurs soupçons, de guérir leur défiance, d'apaiser doucement leurs plaintes ?"
+    },
+    {
+     "n": 3,
+     "corps": "Au lieu de profiter de cette ouverture de cœur qu'ils ont pour nous, et de nous en servir pour les adoucir, n'avons-nous point, par notre silence ou quelquefois même par quelque mot de complaisance pour eux, approuvé leurs peines et nourri leurs petites aversions ?"
+    },
+    {
+     "n": 4,
+     "corps": "N'avons-nous point été assez malheureux pour semer la discorde entre nos frères : ce qui est un crime énorme et détestable devant Dieu ? *Dominus detestatur eum qui seminat discordias.* (*Prov.* VI, 19.)"
+    },
+    {
+     "n": 5,
+     "corps": "Ne nous sommes-nous point laissés aller quelquefois par légèreté, par indiscrétion, ou par une certaine démangeaison de parler, à faire des rapports qui ont été causes de grandes divisions ; et si par malheur cela nous est arrivé, avons-nous tâché d'y remédier avec la sincérité, la promptitude et la prudence que demande un véritable repentir ?"
+    },
+    {
+     "n": 6,
+     "corps": "N'avons-nous point même donné lieu, par notre mauvais exemple, à cet esprit de division, ne voulant rien souffrir des autres, nous choquant de la moindre parole, nous offensant pour le plus petit manquement, et ne nous reconciliant qu'avec peine ?"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, comme de vrais enfants de Dieu, avons-nous tellement aimé la paix, que non contents de l'avoir en nous-mêmes et avec les autres, nous ayons tâché de répandre partout ce même esprit de paix ? *Beati pacifici, quoniam filii Dei vocabuntur.* (*Matth.* V, 9.)"
+    }
+   ],
+   "resolution": "Mon Dieu, qui n'êtes pas un Dieu de dissension, mais un Dieu de paix ; vous, ô mon Dieu, que les saints appellent *Amator pacis, Inhabitator pacis, Auctor pacis* [98], donnez-nous quelque part à ces glorieuses qualités ; afin que n'aimant rien tant que la paix, la portant toujours avec nous, et la procurant partout, nous nous rendions dignes de la promesse de votre Apôtre : *Pacem habete, et Deus pacis et dilectionis erit vobiscum.* (*II Cor.* XIII, 11.)",
+   "notes": {
+    "96": "*Lapis angularis… Qui facit utraque unum.* (*Ephes.* II, 14.)",
+    "97": "*Qui habitare facit unius moris (unanimes) in domo.* (*Psal.* LXVII, 7.)",
+    "98": "*Non enim est dissensionis Deus, sed pacis.* (*I Cor.* XIV, 33.)"
+   }
+  },
+  {
+   "id": "tronson:charite-marques",
+   "numero": "CXVII",
+   "rang": 117,
+   "titre": "Des véritables marques de cette vertu.",
+   "groupe": "Charité envers le prochain",
+   "serie": "VIIIᵉ de la charité envers le prochain.",
+   "colonnes": "749-751",
+   "adoration": "Adorons Notre-Seigneur nous réitérant plusieurs fois le précepte de la charité du prochain. Il nous le donne souvent par lui-même : il nous le répète par son bien-aimé disciple, par ses apôtres et par ses évangélistes ; et il n'y a rien dans toute l'Ecriture sainte qui nous soit plus recommandé. N'est-ce pas une preuve bien évidente du désir qu'il a que cet amour règne dans nos cœurs, et que nous en donnions de sincères marques ? Remercions-le de nous avoir donné dans ce seul précepte le moyen de satisfaire pleinement à tous les autres : *Qui enim diligit proximum, legem implevit.* (*Rom.* XIII, 8.)",
+   "intro_questions": "Examinons si nous avons les qualités de la véritable charité, telles que les demande saint Paul.",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "La véritable charité est patiente : *Charitas patiens est.* Elle supporte sans chagrin et sans peine les humeurs, les faiblesses et les imperfections du prochain."
+    },
+    {
+     "n": 2,
+     "corps": "Elle est douce : *Benigna est.* Elle ne se laisse jamais échapper à des paroles dures et piquantes ; et quoiqu'elle sache que les personnes à qui elle parle, ayant de l'esprit et de la vertu, ne s'offenseraient pas aisément, elle les ménage néanmoins, et en use toujours avec beaucoup de réserve et de circonspection.\n\nOn ne la voit aussi jamais, ni leur parler sèchement, ni les reprendre avec aigreur, ni leur commander avec empire."
+    },
+    {
+     "n": 3,
+     "corps": "Elle n'est point jalouse, ni envieuse : *Non æmulatur.* Et bien loin d'envier le bonheur du prochain, ou de s'affliger de ses succès, elle lui en souhaite autant qu'à soi-même, elle ne s'en réjouit pas moins que de ses propres avantages."
+    },
+    {
+     "n": 4,
+     "corps": "*Non agit perperum* ; elle n'agit point par caprice et par humeur. Elle ne sait ce que c'est que feinte, que dissimulation, que flatterie. Elle n'est point légère, inconstante, ni téméraire."
+    },
+    {
+     "n": 5,
+     "corps": "*Non inflatur* ; elle ne s'enfle point d'orgueil ; elle fait que chacun ayant plus d'estime de son prochain que de soi-même, on a beaucoup de déférence les uns pour les autres. (*I Cor.* XIII, 4.)\n\n*Honore invicem prævenientes.* (*Rom.* XII, 10.)"
+    },
+    {
+     "n": 6,
+     "corps": "*Non est ambitiosa* ; elle a si peu d'ambition, qu'il n'y a rien, quelque vil, abject et humiliant qu'il puisse être, qu'elle n'embrasse de tout son cœur pour l'amour du prochain."
+    },
+    {
+     "n": 7,
+     "corps": "*Non quærit quæ sua sunt* ; elle n'est point intéressée, et comme elle fait tout son bonheur des avantages du prochain, elle est infiniment éloignée de tout propre intérêt."
+    },
+    {
+     "n": 8,
+     "corps": "*Non irritatur* ; elle ne s'aigrit et ne se pique jamais contre personne ; conservant toujours des sentiments de tendresse et de bienveillance pour tout le monde, quelque sujet de mécontentement qu'elle en reçoive."
+    },
+    {
+     "n": 9,
+     "corps": "*Non cogitat malum* ; elle ne pense pas au mal qu'on a pu lui faire ; et bien loin de le regarder comme une injure qu'elle a reçue, et d'en rechercher la vengeance, elle le dissimule, elle l'excuse, elle le pardonne, elle l'oublie."
+    },
+    {
+     "n": 10,
+     "corps": "*Non gaudet super iniquitate, congaudet autem veritati* ; elle ne se réjouit point de l'iniquité, de la mauvaise vie et des déréglements du prochain, mais elle met toute sa joie à le voir avancer dans les sentiers de la vérité et dans les voies de la justice, par la pratique des vertus"
+    },
+    {
+     "n": 11,
+     "corps": "*Omnia suffert* ; elle endure tout, et sa constance à servir le prochain est si grande, qu'elle ne peut être ébranlée ni par le mépris, ni par les souffrances, ni par aucune tentation."
+    },
+    {
+     "n": 12,
+     "corps": "*Omnia credit* ; elle croit tout le bien qui se peut croire du prochain, et elle défère sans peine à ses sentiments."
+    },
+    {
+     "n": 13,
+     "corps": "*Omnia sperat* ; elle ne désespère de la conversion de qui que ce soit, et comme elle ne perd jamais la bonne opinion qu'elle a de son prochain, elle espère toujours qu'il se rendra fidèle à Dieu, et qu'il en obtiendra de nouvelles grâces.\n\n*Omnia sustinet* ; elle porte avec courage toutes sortes de charges, étant infatigable dans ses emplois, et ne succombant jamais sous la pesanteur des fardeaux qu'on lui impose. (*I Cor.* XIII, 5-8.)"
+    }
+   ],
+   "resolution": "O mon Dieu, que nous serions heureux si, à l'exemple de votre Apôtre bien-aimé, nous avions toujours dans la bouche et dans le cœur le précepte de l'amour du prochain ! Faites-nous-en la grâce, ô mon Dieu, et ne permettez pas que nous oubliions jamais l'admirable réponse qu'il fit à ses disciples sur ce sujet : C'est le commandement du Seigneur, et c'est assez pour lui plaire que de l'accomplir. *Præceptum Domini est, et si solum hoc fiat, sufficit.* (S. Hier., in *Com. Galat.*)",
+   "notes": {},
+   "apres_questions": "Examinons si ce sont là nos sentiments, et si nous sommes dans ces dispositions."
+  },
+  {
+   "id": "tronson:charite-defauts",
+   "numero": "CXVIII",
+   "rang": 118,
+   "titre": "De quelques défauts contre cette vertu.",
+   "groupe": "Charité envers le prochain",
+   "serie": "IXᵉ de la charité envers le prochain.",
+   "colonnes": "751-752",
+   "adoration": "Adorons la bonté ineffable de Dieu dans le précepte qu'il nous donne de l'amour du prochain : *Diliges proximum tuum.* (*Matth.* XIX, 19.) Ce souverain Seigneur veut que nous nous aimions les uns les autres ; il nous le commande sous les mêmes peines et sous les mêmes récompenses qu'il nous commande de l'aimer lui-même : et il l'exige de tous si absolument, qu'il n'est point satisfait de tout l'amour qu'on a pour lui, si l'on en manque pour le prochain. Admirons ce Dieu d'amour, qui semble oublier, pour ainsi dire, ses propres intérêts pour entrer dans les nôtres.",
+   "intro_questions": "Examinons en quoi nous avons manqué contre la charité envers le prochain.",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "N'avons-nous point conçu légèrement quelques mauvais soupçons de ses intentions, de ses desseins et de sa conduite ? N'en avons-nous pas même formé quelquefois des jugements peu favorables ? Et ne nous est-il point arrivé de communiquer aux autres ces impressions malignes ?"
+    },
+    {
+     "n": 2,
+     "corps": "N'avons-nous point ressenti contre lui des mouvements d'aversion, de colère ou de haine, auxquels nous nous soyons arrêtés ? Ces mouvements n'ont-ils pas fait que nous avons évité quelquefois de lui parler, de le fréquenter, de le saluer, de lui rendre service dans l'occasion ? Ou bien si nous avons conversé avec lui, n'avons-nous pas témoigné notre peine par des paroles rudes, par un ton aigre, par une contenance froide, par un ton affecté ?"
+    },
+    {
+     "n": 3,
+     "corps": "Quand nous avons cru que quelqu'un nous avait désobligés, n'en avons-nous pas eu du ressentiment, et peut-être même durant plusieurs jours ? N'avons-nous pas désiré de nous en venger ? N'en avons-nous point cherché les moyens ? N'avons-nous point été bien aises qu'il échouât dans ses desseins, qu'on le tournât en ridicule, et qu'on parlât de lui en des termes désavantageux ?\n\nN'en avons-nous pas nous-mêmes mal parlé, d'une manière peu favorable, et peut-être de sang-froid et sans aucun sujet, n'en faisant nul scrupule, sous prétexte que le mal que nous en disions n'était pas considérable, et qu'il était vrai et assez connu ?\n\nEnfin, avons-nous évité avec soin de rien faire, de rien dire et de rien temoigner par notre extérieur, qui pût faire peine au prochain, suivant cette belle instruction de saint Jérôme : *Nolite lædere invicem, non facto, non verbo, non signo qualicunque.*"
+    }
+   ],
+   "resolution": "Mon Dieu, puisqu'on ne saurait vous aimer sans aimer le prochain, ni offenser le prochain sans vous offenser vous-même [99], que ne doivent pas craindre ceux qui ne s'aiment pas les uns les autres, et qui se laissent aller sans scrupule à des mouvements qui blessent leur amour ! Je reconnais, ô mon Dieu, que j'ai failli souvent en ce point, je vous en demande mille pardons, et je me propose, suivant l'avis de votre Apôtre, d'étouffer désormais jusqu'aux moindres mouvements d'aigreur et d'aversion qui pourraient me venir contre le prochain. *Omnis amaritudo et ira et indignatio tollatur a vobis.* (*Ephes.* IV, 31.)",
+   "notes": {
+    "99": "*Quod uni ex fratribus meis minimis fecistis, mihi fecistis.* (*Matth.* XXV, 40.)"
+   }
+  },
+  {
+   "id": "tronson:charite-amour-ennemis",
+   "numero": "CXIX",
+   "rang": 119,
+   "titre": "De l'amour des ennemis.",
+   "groupe": "Charité envers le prochain",
+   "serie": "Xᵉ de la charité envers le prochain.",
+   "colonnes": "752-753",
+   "adoration": "Adorons Notre-Seigneur Jésus-Christ attaché à la croix, et priant pour ceux qui le font mourir [100]. Il est tout couvert de plaies, son sang coule de toutes parts, il est accablé de douleur, il est dans les agonies de la mort : et dans cet état il emploie ce qui lui reste de force et de vie pour solliciter son Père de pardonner à ses persécuteurs. O le bel exemple pour le pardon des ennemis ! Rendons nos hommages à ce charitable Sauveur, qui nous donne une si sainte instruction.",
+   "intro_questions": "Examinons si nous avons eu la charité que Jésus-Christ nous a ordonné d'avoir pour nos ennemis.\n\nCette charité demande que nous les aimions, que nous en parlions avantageusement, que nous priions pour eux, que nous leur fassions du bien : *Diligite, benedicite, orate, benefacite.* (*Matth.* V, 44 ; *Luc.* VI, 28.) Avons-nous été fidèles à ces pratiques ?",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Les avons-nous aimés ; et pour cela avons-nous ôté de notre cœur et de notre esprit, non seulement tout désir et toute pensée de vengeance, mais encore toute sorte d'animosité, ne conservant pas le moindre mouvement d'aversion pour eux ?\n\nNous sommes-nous fait toute la violence nécessaire pour les aimer cordialement et avec tendresse ? Leur avons-nous donné des témoignages d'affection, ne nous contentant pas de dire que nous ne leur voulions point de mal ?\n\nAvons-nous cherché l'occasion de nous réconcilier promptement avec eux, suivant l'avis que nous donne l'Apôtre, de n'attendre jamais jusqu'au lendemain [101] ? Les avons-nous même prévenus, sans nous arrêter à cette pensée, qu'ayant plus de tort que nous, ou qu'étant nos inférieurs, c'était à eux à faire les premières démarches, et à rechercher notre amitié ?"
+    },
+    {
+     "n": 2,
+     "corps": "En parlons-nous avantageusement, nous donnant bien de garde, non-seulement d'exagérer le tort qu'ils nous ont fait, de nous en plaindre jamais, et d'en rien témoigner ; mais encore prenant soin de les excuser quand on en parle mal ; d'en dire tout le bien que nous pouvons, et de nous comporter d'une manière qui fasse voir au moins qu'il ne nous reste aucun ressentiment contre eux ?"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous prié pour eux, nous ressouvenant devant Dieu de leurs besoins, le sollicitant en leur faveur, employant pour cela, non-seulement nos prières, mais encore nos bonnes œuvres et celles de nos amis, et embrassant leurs intérêts auprès de sa divine Majesté, avec autant de zèle que nous pourrions faire pour nous-mêmes ?"
+    },
+    {
+     "n": 4,
+     "corps": "Leur avons-nous fait du bien, prenant part à tout ce qui les intéresse, les aidant de nos avis, de notre crédit et de notre bourse, s'il est nécessaire, les prévenant même dans leurs besoins, et leur rendant, soit pour le corps, soit pour l'âme, tous les services que nous rendrions à nos meilleurs amis ?"
+    }
+   ],
+   "resolution": "Mon Dieu, comment pourrais-je haïr ceux qui m'ont offensé, après que vous m'avez aimé lorsque j'étais votre ennemi ? Mais comment ne les aimerais-je pas, voyant que vous recherchez leur amitié lors même qu'il vous offensent ? Je fais résolution, ô mon Dieu, d'aimer mes ennemis, et de ne conserver désormais aucun ressentiment de toutes les injures qu'on pourrait me faire ; afin de pouvoir vous demander avec confiance que vous oubliiez toutes celles que je vous ai faites. *Dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris.* (*Matth.* VI, 12.)",
+   "notes": {
+    "100": "*Pater, ignosce illis : nesciunt enim quid faciunt.* (*Luc.* XXIII, 34.)",
+    "101": "*Sol non occidat super iracundiam vestram.* (*Ephes.* IV, 26.)"
+   }
+  },
+  {
+   "id": "tronson:humilite-en-general",
+   "numero": "CXXV",
+   "rang": 125,
+   "titre": "De l'humilité en général.",
+   "groupe": "Humilité",
+   "serie": "Iᵉʳ de l'humilité.",
+   "colonnes": "760-761",
+   "adoration": "Adorons Notre-Seigneur qui, voyant le grand amour que son Père a pour l'humilité, descend sur la terre et se fait homme comme nous, cache son Etre divin, voile toutes ses perfections, s'assujettit à nos infirmités, et se couvre de l'apparence du péché, ce que saint Paul appelle s'abaisser jusqu'au néant. *Semetipsum exinanivit, formam servi accipiens.* (*Philip.* II, 7.)\n\nRendons nos hommages à ce divin Sauveur dans cet état ; plus il s'abaisse pour nous, plus nous lui devons témoigner d'amour et de respect : *Quanto pro me vilior, tanto mihi charior.* (S. Bern., serm. 1, *De Epiph. Dom.*)",
+   "intro_questions": "L'humilité est une vertu qui fait que l'homme, connaissant ses propres misères, ne se traite qu'avec mépris, et est bien aise que les autres le connaissent et le traitent de même. Examinons quelles ont été sur cela nos dispositions.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Avons-nous pensé souvent, comme le Saint-Esprit nous y exhorte, que nous n'étions que cendre et poussière ; et n'avons-nous point évité de faire attention sur nous-mêmes, de peur de connaître cette vérité ?"
+    },
+    {
+     "n": 2,
+     "corps": "Dans la vue de notre propre abjection et de ce que nous sommes dans notre fond, avons-nous conçu de bas sentiments de nous-mêmes, et nous sommes-nous traités d'une manière conforme à notre misère ?"
+    },
+    {
+     "n": 3,
+     "corps": "Quand les autres ont connu ce que nous sommes, et qu'ensuite ils n'ont eu que du mépris pour nous, en avons-nous eu de la joie, ou au moins avons-nous conservé la paix, à l'exemple des saints, qui ne se troublent jamais dans les humiliations ?"
+    },
+    {
+     "n": 4,
+     "corps": "Quand nous les avons souffertes en paix, l'avons-nous fait dans la vue qu'on nous rendait justice, et que c'était là tout ce que nous méritions ?"
+    },
+    {
+     "n": 5,
+     "corps": "N'est-ce point par une espèce d'insensibilité, par bassesse d'âme ou par défaut de courage, que nous paraissons patients dans les mépris et dans les mauvais traitements ?"
+    },
+    {
+     "n": 6,
+     "corps": "N'est-ce point aussi par hypocrisie, pour acquérir la réputation d'être humbles, et pour être estimés plus vertueux que nous ne sommes ?"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, l'amour de notre propre abjection et le désir de plaire à Dieu et de nous rendre conformes à Jésus-Christ, nous ont-ils fait embrasser de grand cœur toutes les humiliations qui nous sont arrivées par l'ordre de la Providence ?"
+    }
+   ],
+   "resolution": "Mon Dieu, quand je pense que l'humilité est la propre vertu de votre Fils, qu'elle est sa chère, son unique et sa bien-aimée, que j'estime heureux ceux qui la possèdent ! Faites, ô mon Dieu, que j'aime tellement les abjections, et que je me plaise si fort dans mes infirmités, que je puisse dire avec l'Apôtre : *Libenter gloriabor in infirmitatibus meis, ut inhabitet in me virtus Christi.* (*II Cor.* XII, 9.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:humilite-estime-amour",
+   "numero": "CXXVI",
+   "rang": 126,
+   "titre": "De l'estime et de l'amour que nous devons avoir de cette vertu.",
+   "groupe": "Humilité",
+   "serie": "IIᵉ de l'humilité.",
+   "colonnes": "761-762",
+   "adoration": "Adorons le cœur de Jésus tout pénétré d'estime et d'amour pour la sainte humilité. Les marques qu'il nous en donne sont admirables. Il naît dans la bassesse, il vit dans l'abjection, il meurt dans l'ignominie, il ne se plaît qu'avec les humbles, et c'est à eux seuls qu'il promet sa gloire. Enfin, il semble n'être descendu sur la terre que pour apprendre l'humilité. *Discite a me quia mitis sum et humilis corde.* (*Matth.* XI, 29.)",
+   "intro_questions": "Examinons quelle estime et quel amour nous avons pour l'humilité.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "L'avons-nous regardée, avec les saints, comme la source, le fondement et la racine de toutes les vertus, comme le véritable siége de la grâce, comme la semence de la gloire et le caractère des élus ?"
+    },
+    {
+     "n": 2,
+     "corps": "En avons-nous fait plus de cas que de la santé, que des talents, que de la réputation, que de tous les biens du monde ?"
+    },
+    {
+     "n": 3,
+     "corps": "En avons-nous ressenti dans le cœur quelques désirs, comme nous en ressentons pour les choses que nous aimons et dont nous avons beaucoup d'estime ?"
+    },
+    {
+     "n": 4,
+     "corps": "Avons-nous fait volontiers nos oraisons et nos lectures spirituelles sur cette vertu ?"
+    },
+    {
+     "n": 5,
+     "corps": "L'avons-nous demandée à Dieu avec instance, et avons-nous recherché sincèrement les moyens de l'acquérir."
+    },
+    {
+     "n": 6,
+     "corps": "Au lieu de nous laisser aller aux sentiments du monde, lequel méprise et fuit les personnes qui sont dans les humiliations, qui aiment la vie cachée, et qui sont ravies d'avoir part aux opprobres de Jésus-Christ ; les avons-nous estimées bienheureuses, comme étant celles qui, sur la terre, sont les plus favorisées de ses grâces, et qui, dans le ciel, auront plus de part à la gloire des saints ?"
+    },
+    {
+     "n": 7,
+     "corps": "Dans les occasions qui se présentent de converser avec le prochain ou de lui rendre service, avons-nous préféré quelquefois, par amour et par estime pour l'humilité, les plus petits et les moins considérables, aux plus grands et à ceux qui paraissent le plus aux yeux du monde ?"
+    },
+    {
+     "n": 8,
+     "corps": "N'est-ce point par ce défaut d'amour et d'estime pour l'humilité, que nous ne recherchons que la compagnie et l'amitié des personnes qui sont distinguées par leur naissance, leur condition, leurs talents, ou par quelque autre avantage qui les met au-dessus des autres ?"
+    },
+    {
+     "n": 9,
+     "corps": "Avons-nous pris plaisir à nous entretenir de cette vertu dans les conversations ?"
+    },
+    {
+     "n": 10,
+     "corps": "Avons-nous tâché d'en inspirer l'amour ? En avons-nous fait remarquer la beauté, et tout ce qui pouvait la rendre aimable ? *Omnes autem invicem humilitatem insinuate.* (*I Petr.* V, 5.)"
+    },
+    {
+     "n": 11,
+     "corps": "Enfin, n'avons-nous point pensé que l'humilité n'était que pour les cloîtres, qu'elle était opposée à la grandeur du courage, et incompatible avec la plupart des emplois ?"
+    }
+   ],
+   "resolution": "Mon Dieu, il faut que vous trouviez de grands attraits et de puissants charmes dans l'humilité, pour vous plaire si fort à regarder les humbles [103], et pour être descendu dans le sein de Marie, attiré par les beautés de cette vertu [104]. Vous montrez bien par là l'amour que vous avez pour l'humilité, et l'estime que vous en faites. Remplissez-moi, ô mon Dieu, de ces sentiments et de ces dispositions, afin que, regardant désormais comme un grand bonheur et une grâce singulière, les occasions de m'humilier, je les embrasse avec joie, et en fasse toujours un saint usage : *Per omnia sentiens humiliter, humilibusque consentiens.* (Petr. Bles., *De instit. episc.*)",
+   "notes": {
+    "103": "*Humilia respicit.* (*Psal.* CXXXVII, 6.)",
+    "104": "*Quia respexit humilitatem ancillæ suæ.* (*Luc.* I, 48.) — Humilitate concepit. (S. Bern., *Hom. de laudibus Mariæ.*)"
+   }
+  },
+  {
+   "id": "tronson:humilite-connaissance-de-soi",
+   "numero": "CXXVII",
+   "rang": 127,
+   "titre": "De la connaissance de soi-même, qui est le grand fondement de cette vertu.",
+   "groupe": "Humilité",
+   "serie": "IIIᵉ de l'humilité.",
+   "colonnes": "762-763",
+   "adoration": "Adorons Notre-Seigneur Jésus-Christ, qui, tout rempli qu'il est de ses grandeurs, des perfections et des richesses de Dieu son Père, se regarde néanmoins comme un néant, en qualité d'homme, et avoue hautement par son Prophète qu'il n'est rien selon son humanité devant sa Majesté souveraine : *Et substantia mea tanquam nihilum ante te.* (*Psal.* XXXVIII, 6.) Que cette connaissance et cet aveu de son néant sont admirables ! Rien de plus digne de nos respects.",
+   "intro_questions": "Examinons si nous nous connaissons bien nous-mêmes, et si nous faisons assez d'attention à ce que nous sommes dans notre fond.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Sommes-nous persuadés que notre véritable origine est le néant, et que le néant est notre unique partage ?"
+    },
+    {
+     "n": 2,
+     "corps": "Que l'être que Dieu nous a donné en nous retirant de cet abîme est si fragile, et que nous en sommes si peu les maîtres, que nous retournerions dans ce même néant, si à tous moments sa toute-puissance ne nous soutenait ?"
+    },
+    {
+     "n": 3,
+     "corps": "Que nous sommes dans une indigence universelle, dans la dernière faiblesse, dans un état d'abjection digne de tout mépris ?"
+    },
+    {
+     "n": 4,
+     "corps": "Que de nous-mêmes nous n'avons rien, nous ne sommes rien, nous ne pouvons rien, non pas même avoir une bonne pensée ?\n\n*Non sumus sufficientes cogitare aliquid ex nobis, quasi ex nobis.* (*II Cor.* III, 5.)"
+    },
+    {
+     "n": 5,
+     "corps": "Qu'ayant offensé Dieu, nous avons été réduits par notre péché au-dessous du néant, puisque le péché ajoute au néant la rébellion contre Dieu, et que le pécheur n'est autre chose qu'un néant rebelle et armé contre sa divine Majesté ? *Nihil rebelle et in Deum armatum.* (S. Ambr.)"
+    },
+    {
+     "n": 6,
+     "corps": "Que nous étant révoltés contre notre Souverain, nous méritons d'être privés de toutes ses grâces, et d'être abandonnés aux désirs les plus corrompus, aux passions les plus honteuses, aux crimes les plus abominables, à la plus cruelle persécution des démons ?"
+    },
+    {
+     "n": 7,
+     "corps": "Que la corruption qui est en nous est si grande, nos inclinations si déréglées, nos passions si violentes, et notre pente au mal si universelle, qu'à peine faisons-nous une bonne action où il ne se trouve quelque défaut ?"
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, avons-nous cru avec un célèbre concile, que nous n'avons de nous-mêmes que mensonge et péché [105] ; et que, quelque apparence de richesses que nous ayons, nous ne sommes au fond que des misérables ? *Dicis quod dives sum, et locupletatus, et nullius egeo : et nescis quia tu es miser, et miserabilis, et pauper, et cæcus, et nudus.* (*Apoc.* III, 17.)"
+    }
+   ],
+   "resolution": "Mon Dieu, puisque dans le sentiment des saints, il n'y a point de solide humilité sans la connaissance de soi-même, exaucez en ma faveur, la prière que vous faisait autrefois saint Augustin, et que je vous fais aujourd'hui avec instance : *Noverim te, noverim me* (Aug., *Soliloq.*, lib. II) : Mon Dieu, faites que je connaisse ce que vous êtes : mon Dieu, faites que je connaisse ce que je suis.",
+   "notes": {
+    "105": "*Nemo habet de suo nisi mendacium et peccatum.* (*Conc. Arausic.* II, c. 22.)"
+   }
+  },
+  {
+   "id": "tronson:humilite-s-estimer-peu",
+   "numero": "CXXVIII",
+   "rang": 128,
+   "titre": "Du premier degré de cette vertu, qui est de s'estimer peu.",
+   "groupe": "Humilité",
+   "serie": "IVᵉ de l'humilité.",
+   "colonnes": "764-765",
+   "adoration": "Adorons Notre-Seigneur, dans les bas sentiments qu'il a eus de lui-même en se considérant comme homme. Il s'estime si peu qu'il se regarde comme l'opprobre du monde et le dernier de tous les hommes. *Opprobrium hominum et abjectio plebis.* (*Psal.* XXI, 7.) Il semble même qu'il n'ose prendre la qualité d'homme, se donnant par son Prophète celle d'un ver de terre, qui n'est propre qu'à être foulé aux pieds : *Ego autem sum vermis et non homo.* (*Ibid.*) Admirons cette disposition surprenante du cœur de Jésus, et rendons-lui toutes sortes d'hommages.",
+   "intro_questions": "Dans la vue que nous ne sommes que néant et que péché, n'avons-nous conçu que des sentiments de mépris pour nous-mêmes ?",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Les avons-nous conservés dans le temps que Dieu nous a fait plus de grâces, à l'exemple de la très-sainte Vierge, qui n'a jamais eu de sentiments plus profonds de sa bassesse, que dans le moment qu'elle fut élevée au-dessus de toutes les créatures ? *Ancillam se dicit Domini, quæ Mater eligitur.* (S. Ambr., lib. II *in Luc.*)"
+    },
+    {
+     "n": 2,
+     "corps": "Ne les avons-nous point perdus lorsqu'on nous applaudissait, et ne nous sommes-nous point laissé éblouir par l'éclat des louanges, au lieu de nous en humilier et de dire avec les saints : *Qui me laudant, me flagellant ?* (S. Ignat., *Ad Trallian.*)"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous eu compassion de ceux qui ont témoigné avoir de l'estime pour nous, voyant combien ils s'abusaient sur notre compte, en nous prenant pour tout autres que nous ne sommes ?"
+    },
+    {
+     "n": 4,
+     "corps": "Sommes-nous fortement persuadés que le péché étant quelque chose de plus vil que le néant, il n'y a rien de si abject ni de si méprisable que le pécheur ; et que quelque mépris que nous ayons de nous-mêmes, nous n'en saurions jamais avoir assez, après avoir offensé la divine Majesté ?"
+    },
+    {
+     "n": 5,
+     "corps": "L'expérience que nous avons de notre faiblesse, nous tient-elle dans des sentiments d'abjection et de défiance continuelle de nous-mêmes ; étant bien convaincus qu'il n'y a point de tentation, quelque petite qu'elle puisse être, qui ne soit capable de nous perdre ?"
+    },
+    {
+     "n": 6,
+     "corps": "Quand nous nous sommes trouvés abattus et découragés à la vue de nos misères, n'avons-nous point tâché, pour sortir de cet abattement, de nous tromper nous-mêmes, en retirant nos yeux de dessus nos défauts, pour ne les arrêter que sur ce qui nous semblait être en nous digne de quelque estime ?"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, quelques talents de nature ou de grâce que Dieu nous ait donnés, sommes-nous assez affermis dans les bas sentiments de nous-mêmes pour n'en jamais sortir, et pour regarder toujours ces talents comme un bien, qui n'étant pas à nous, parce que nous ne les avons qu'en dépôt, ne peut nous être un sujet légitime de nous estimer d'avantage ?"
+    }
+   ],
+   "resolution": "Mon Dieu, j'ai bien assez de quoi m'humilier sans sortir de moi-même, comme vous me l'apprenez par le prophète : *Humiliatio tua in medio tui.* (*Mich.* VI, 14.) Mais si je puis être humilié par mes misères, je ne puis être humble que par vos miséricordes. Faites-moi cette grâce, ô mon Dieu, afin que, détrompé des vaines idées qui m'ont rempli jusqu'à présent de ma propre estime, je n'aie à l'avenir que du mépris pour moi-même : *Omnis propria reputatio, omnis æstimatio quantulacunque minima, in valle nihilitatis meæ submergatur et pereat in æternum.* (*De imit. Christ.*, lib. III, c. 8.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:humilite-aimer-son-abjection",
+   "numero": "CXXIX",
+   "rang": 129,
+   "titre": "Du second degré de cette vertu, qui est d'aimer sa propre abjection.",
+   "groupe": "Humilité",
+   "serie": "Vᵉ de l'humilité.",
+   "colonnes": "765-766",
+   "adoration": "Adorons Notre-Seigneur remplissant tellement saint Paul de son esprit d'humilité, que cet apôtre prend un plaisir singulier dans ce qu'il y a en soi de plus humiliant, et qu'il trouve sa joie en ses propres infirmités : *Placeo mihi in infirmitatibus meis.* (*II Cor.* XII, 10.) C'est ce qui le portait à en parler si souvent dans ses Epîtres, et à reconnaître que, bien qu'il eût reçu des grâces fort extraordinaires et en très-grand nombre, il ne voyait néanmoins nul autre sujet de se glorifier en lui-même, que ses propres misères [106]. Admirons ces sentiments, et bénissons Jésus-Christ qui les lui donne.",
+   "intro_questions": "Le peu d'estime que nous avons eu de nous-mêmes en regardant notre propre abjection, a-t-il été accompagné de patience, et avons-nous vu sans chagrin tous les sujets de mépris qui sont en nous ?",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Cette vue ne nous a-t-elle point rendus mélancoliques, et ne nous a-t-elle point servi à nous entretenir dans une humeur triste et sombre, qui fait que l'on est à charge aux autres et à soi-même ?"
+    },
+    {
+     "n": 2,
+     "corps": "N'est-ce point cette même vue qui nous a fait quitter le monde, fuir les compagnies, rechercher la retraite ; nous imaginant faussement que, pour être humble, il fallait être solitaire et peu sociable ?"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous regardé le mépris que l'on fait de nous comme une grâce qui mérite le plus d'être désirée et demandée à Dieu, et pour laquelle on ne pouvait jamais assez le remercier ?"
+    },
+    {
+     "n": 4,
+     "corps": "Nous sommes-nous estimés bienheureux de connaître en nous de quoi nous humilier, disant de bon cœur à Dieu avec le Prophète : *Bonum mihi quia humiliasti me.* (*Psal.* CXVIII, 17.)"
+    },
+    {
+     "n": 5,
+     "corps": "Avons-nous mis notre grande gloire à reconnaître nos infirmités et nos misères, à l'exemple de l'Apôtre ; considérant que plus le Chrétien, à la vue de son néant, se plaît à s'abaisser devant Dieu, plus il excite sa divine Majesté à lui communiquer abondamment ses grâces ?"
+    },
+    {
+     "n": 6,
+     "corps": "Quand nous avons fait réflexion que les autres avaient plus de talents que nous, qu'ils étaient dans les honneurs, et nous dans l'obscurité, en avons-nous béni Dieu, et nous en sommes-nous réjouis ?"
+    },
+    {
+     "n": 7,
+     "corps": "Notre inclination à nous mépriser nous-mêmes a-t-elle été assez grande pour nous tenir disposés à préférer, dans les occasions, les emplois humiliants à ceux qui seraient honorables ?"
+    },
+    {
+     "n": 8,
+     "corps": "Ne nous sommes-nous point affligés de ces sortes de fautes et d'imperfections où Dieu n'est point offensé, et qui, ne pouvant nous être qu'un sujet de nous humilier, doivent nous donner de la joie plutôt que de la tristesse ?"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, nous sommes-nous complus dans cette humiliante réflexion, que par nous-mêmes nous ne sommes que néant, et que nous dépendons si essentiellement de Dieu en toutes choses, que nous ne pouvons ni subsister un seul moment, ni faire la moindre action sans son secours ? *Sine me nihil potestis facere.* (*Joan.* XV, 5.)"
+    }
+   ],
+   "resolution": "Mon Dieu, puisque la vraie humilité consiste à s'abîmer dans son néant, à n'en sortir jamais, et à trouver dans cet état son centre et ses délices, donnez-moi part, je vous supplie, à la grâce du Roi-Prophète, qui mettait tout son plaisir et toute sa joie à se mépriser lui-même, et à se rendre méprisable aux autres pour l'amour de vous. *Ludam et vilior fiam plus quam factus sum, et ero humilis in oculis meis.* (*II Reg.* VI, 22.)",
+   "notes": {
+    "106": "*Pro me autem nihil gloriabor nisi in infirmitatibus meis.* (*II Cor.* XII, 5.)"
+   }
+  },
+  {
+   "id": "tronson:humilite-se-traiter-avec-mepris",
+   "numero": "CXXX",
+   "rang": 130,
+   "titre": "Du troisième degré de cette vertu, qui est de ne se traiter qu'avec mépris.",
+   "groupe": "Humilité",
+   "serie": "VIᵉ de l'humilité.",
+   "colonnes": "766-767",
+   "adoration": "Adorons Notre-Seigneur se traitant avec le dernier mépris dans la vie abjecte et humiliée qu'il mène aux yeux des hommes. A peine est-il né dans une étable, qu'il passe en Egypte comme dans un lieu d'exil. S'il revient en sa patrie, ce n'est que pour y vivre en pauvre artisan ; et s'il va à Jérusalem sur ses dernières années, c'est pour s'y exposer à toutes sortes d'ignominies et être rassasié d'opprobres. *Sic abbreviavit se, sic humiliavit se, sic exinanivit se Deus majestatis, ut et vos similiter faciatis.* (S. Bern., serm. 2 *in Nat. Dom.*)",
+   "intro_questions": "Examinons si nous nous sommes traités d'une manière qui réponde au peu d'estime que nous devons faire de nous-mêmes, et à l'amour que nous devons avoir de notre propre abjection.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Nous sommes-nous fait une règle de ne parler jamais avantageusement de nous, ni de tout ce qui nous regarde, sans nécessité ? Que s'il a été nécessaire d'en parler, avons-nous eu soin d'y mêler quelque chose qui fût capable d'effacer l'idée avantageuse qu'on aurait pu prendre de nous ?"
+    },
+    {
+     "n": 2,
+     "corps": "Avons-nous évité toutes les occasions de paraître, travaillant volontiers dans les lieux les plus cachés, et nous estimant trop honorés des emplois les plus vils et que tout le monde fuit ?"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous recherché la compagnie de ceux qui ne font pas grand état de nous ?"
+    },
+    {
+     "n": 4,
+     "corps": "Avons-nous cru, avec saint Grégoire, qu'on se moque de nous quand on nous donne des louanges, et avons-nous appréhendé comme lui, que Dieu ne permette qu'on nous les donne en punition de nos péchés ?"
+    },
+    {
+     "n": 5,
+     "corps": "Avons-nous éloigné de notre façon de parler, d'agir, de converser, et de notre extérieur, tout ce qui a quelque air d'élévation et de grandeur ? En avons-nous fait de même à l'égard des vêtements, des aliments, des ameublements ?"
+    },
+    {
+     "n": 6,
+     "corps": "N'avons-nous point eu honte de paraître avec des habits usés, ou d'étoffe grossière, craignant de passer pour des personnes qui étaient de basse naissance, ou qui n'avaient pas le moyen d'en avoir de meilleurs ?"
+    },
+    {
+     "n": 7,
+     "corps": "Avons-nous prévenu d'honneur et de respect tous nos frères ? Les avons-nous regardés comme étant au-dessus de nous ? Nous sommes-nous abaissés jusqu'à nous estimer les moindres de tous ?"
+    },
+    {
+     "n": 8,
+     "corps": "Quelque fidélité que nous ayons eue à faire ce que Dieu demandait de nous, nous sommes-nous traités, suivant l'avis de Notre-Seigneur, comme des serviteurs inutiles, qui n'ont point sujet de se plaindre si l'on use quelquefois envers eux de rigueur, et qui reçoivent toujours comme une pure grâce la récompense qu'on leur donne ?"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, avons-nous eu pour nous cette dureté, cette indifférence ou cet oubli que l'on a ordinairement pour les gens de néant, et pour ceux que l'on méprise ?"
+    }
+   ],
+   "resolution": "Mon Dieu, quel sujet de confusion pour un pécheur d'avoir tant de complaisance sur soi-même, après que tous les saints se sont traités avec le dernier mépris ! Je fais la résolution, ô mon Dieu, de profiter de leur exemple, et de m'appliquer sérieusement à acquérir, par la pratique des actions les plus humiliantes, cette divine et très-utile science qui consiste à savoir se mépriser soi-même : *Hæc est altissima et utilissima lectio, vera sui ipsius despectio.* (*De imit. Chr.*, lib. I, cap. 2.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:humilite-abjection-connue",
+   "numero": "CXXXI",
+   "rang": 131,
+   "titre": "Du quatrième degré de cette vertu, qui est d'être bien aise que notre abjection soit connue.",
+   "groupe": "Humilité",
+   "serie": "VIIᵉ de l'humilité.",
+   "colonnes": "768-769",
+   "adoration": "Adorons Notre-Seigneur Jésus-Christ, paraissant sur la terre dans un état qui ne pouvait lui attirer que du mépris. Il lui était bien aisé de relever, par quelque éclat extraordinaire, la vie obscure et commune qu'il avait choisie : cependant il a tant d'amour pour l'humiliation et l'abjection, qu'il ne veut être connu, pendant sa vie, que sous un extérieur humilié et sous des qualités abjectes : *Formam servi accipiens.* (*Philip.* II, 7.) *Vidimus eum non habentem speciem neque decorem.* (*Isa.* LIII, 2.) Rendons-lui nos hommages, et remercions-le de ce bel exemple qu'il nous donne.",
+   "intro_questions": "Examinons si nous sommes bien aises que l'on connaisse notre abjection, et tout ce qui nous peut donner de la confusion devant le monde.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Quand on s'est aperçu que nous n'avions pas tant d'esprit et de jugement, tant de prudence et de conduite, tant de science et de talents qu'on se l'était imaginé, et que nous avions peut-être tâché de le persuader, ne l'avons-nous point souffert avec beaucoup de peine et de chagrin ?"
+    },
+    {
+     "n": 2,
+     "corps": "Ne perdons-nous point la paix lorsque nos faiblesses, nos imperfections et les saillies de notre amour-propre paraissent aux yeux des hommes, et font connaître ce que nous sommes ?"
+    },
+    {
+     "n": 3,
+     "corps": "Quand nous avons été assez malheureux pour offenser Dieu, avons-nous été fidèles, en détestant souverainement le péché, à nous réjouir de l'humiliation et de la confusion qui nous en revenait, et n'avons-nous point été au contraire du nombre de ceux dont parle saint Augustin : *Qui non erubuerunt de iniquitate et erubescunt de humilitate ?* (S. Aug., lib. L, hom. 40, c. 4.)"
+    },
+    {
+     "n": 4,
+     "corps": "N'avons-nous point cherché de vaines excuses pour couvrir nos fautes, contre la coutume des âmes véritablement humbles qui ne s'excusent jamais, et sont toujours les premières à s'accuser ? *Qui non excusationem ruinosa elatione inquirunt, sed salubri humilitate suscipiunt accusationem sui.*"
+    },
+    {
+     "n": 5,
+     "corps": "N'avons-nous point tâché souvent de faire passer ces fautes pour des actions de surprise, d'inadvertance, de premier mouvement ?"
+    },
+    {
+     "n": 6,
+     "corps": "Ne les avons-nous point rejetées sur les autres, afin de leur en faire porter toute la confusion ; et, pour y mieux réussir, n'avons-nous point usé de duplicité, de déguisements, d'artifices, et peut-être même de mensonges ?"
+    },
+    {
+     "n": 7,
+     "corps": "Cette tristesse, cette impatience et ce découragement, que nous avons ressentis quelquefois après nos chutes, ne sont-ils point venus de ce que nous ne saurions souffrir que l'on connaisse nos faiblesses ? Et n'est-ce pas la honte dont elles nous couvrent, plutôt que le regret d'avoir offensé Dieu, qui nous en a fait témoigner tant de douleur ?"
+    },
+    {
+     "n": 8,
+     "corps": "Si quelques-uns, même par mégarde et sans y penser, viennent à parler à notre désavantage, et à faire connaître quelque chose qui puisse nous donner de la confusion, n'en avons-nous pas eu du ressentiment, au lieu d'être bien aises qu'ils nous aient donné occasion de nous humilier ?"
+    },
+    {
+     "n": 9,
+     "corps": "N'avons-nous pas eu quelque peine à leur pardonner, bien qu'ils n'en aient parlé qu'à nos supérieurs, et qu'ils ne l'aient fait que par charité et avec une bonne intention ?"
+    },
+    {
+     "n": 10,
+     "corps": "Enfin, dans la crainte d'être connus pour tels que nous sommes, n'avons-nous pas apporté mille fois plus de soin et de précaution pour cacher nos fautes que pour les éviter ?"
+    }
+   ],
+   "resolution": "Mon Dieu, qui nous apprenez par un grand saint, que l'âme véritablement humble doit être ravie que son humiliation paraisse, et non pas son humilité : *Verus humilis vilis vult reputari, non humilis prædicari.* (S. Bern., serm. 16 *in Cant.*) Faites, je vous conjure, que j'apporte tous mes soins pour entrer dans cette disposition, et pour voir sans peine et sans chagrin que mes misères soient connues.",
+   "notes": {}
+  },
+  {
+   "id": "tronson:humilite-se-plaire-au-mepris",
+   "numero": "CXXXII",
+   "rang": 132,
+   "titre": "Du cinquième degré de cette vertu, qui est de se plaire à être traité avec mépris.",
+   "groupe": "Humilité",
+   "serie": "VIIIᵉ de l'humilité.",
+   "colonnes": "769-770",
+   "adoration": "Adorons Notre-Seigneur Jésus-Christ se plaisant dans les mépris, les confusions et les ignominies. Le désir qu'il en avait le faisait soupirer sans cesse après les derniers moments de sa vie, où il devait être rassasié d'opprobres [107]. Et quand ces heureux moments furent arrivés, il conçut tant de joie, qu'il ne compta pour rien de souffrir les traitements les plus honteux qui furent jamais, pour consommer son sacrifice : *Cum gaudio sustinuit crucem, confusione contempta.* (*Hebr.* XII, 2.) Oh ! que cet exemple mérite bien que nous lui rendions nos devoirs ?",
+   "intro_questions": "L'humilité parfaite demande qu'on se plaise dans les mépris, et qu'on les souffre avec joie quand ils arrivent. Comment nous y sommes-nous comportés ?",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ne nous laissons-nous point aller à des mouvements d'impatience et de colère, lorsque nous recevons quelques mauvais traitements et que nous voyons qu'on nous méprise ?\n\nNe nous sommes-nous point même emportés quelquefois jusqu'à rendre injure pour injure, mépris pour mépris, raillerie pour raillerie ?\n\nQuand nous n'avons point fait paraître nos ressentiments, ne les avons-nous pas presque toujours conservés dans le cœur, entretenant une animosité secrète, quelquefois même durant un temps considérable ?"
+    },
+    {
+     "n": 2,
+     "corps": "Si nous avons eu assez de fidélité pour étouffer entièrement nos ressentiments, ne nous est-il point resté en nous-mêmes beaucoup de chagrin, de tristesse et de mélancolie ; surtout lorsque nous n'avons pu nous relever de l'abjection que nous causait le mépris qu'on avait fait de nous ?\n\nQuand on n'a pas écouté ce que nous disions, qu'on nous a refusé ce qu'on accordait indifféremment à tout le monde, qu'on n'a eu nul égard pour nous, pendant qu'on ménageait beaucoup les autres, qu'on pensait continuellement à eux, et qu'on nous oubliait ; n'avons-nous pas eu de peine à souffrir ces sortes de traitements ?\n\nN'avons-nous pas même murmuré intérieurement contre nos supérieurs, lorsque, voulant nous éprouver par des commandements impérieux, par de sèches réprimandes ou par des avis humiliants, ils nous ont paru ne pas faire grand état de nous ?"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous été assez humbles, non-seulement pour n'avoir point de peine de tous ces mépris, mais encore pour les aimer et les souffrir en paix et avec joie ? *Ama nesciri et pro nihilo reputari.* (*Imit. Chr.*, lib. I, c. 2.)\n\nAfin de les endurer dans ces dispositions, avons-nous considéré que les affronts, les injures et les calomnies étaient un grand remède contre notre orgueil ; qu'étant pécheurs, nous ne méritions pas d'autres traitements, et qu'il fallait passer par ces épreuves pour être conformes à Jésus-Christ ?\n\nEnfin, pour avoir une entière conformité à Notre-Seigneur, et pour imiter plus parfaitement son humilité, avons-nous désiré comme lui les confusions et les mépris ? Les avons-nous reçus comme venant de la main de Dieu, qui les permet pour notre bien et pour sa gloire ; et avons-nous prié pour ceux qui en étaient les auteurs ?"
+    }
+   ],
+   "resolution": "Mon Dieu, bénissez la résolution sincère que je prends de me plaire désormais dans les mépris, de les embrasser avec amour, et de les supporter avec joie, suivant l'exemple que vous m'en avez donné, et par vous-même et par vos saints : *Ibant gaudentes…. quoniam digni habiti sunt pro nomine Jesu contumeliam pati.* (*Act.* V, 41.)",
+   "notes": {
+    "107": "*Saturabitur opprobriis.* (*Thren.* III, 30.) — *Quomodo coarctor usque dum perficiatur.* (*Luc.* XII, 50.)"
+   }
+  },
+  {
+   "id": "tronson:orgueil-en-general",
+   "numero": "CXXXIII",
+   "rang": 133,
+   "titre": "De l'orgueil en général.",
+   "groupe": "Orgueil",
+   "serie": "Iᵉʳ de l'orgueil.",
+   "colonnes": "770-771",
+   "adoration": "Adorons Dieu dans le jugement redoutable qu'il porte contre l'orgueil, dans la personne de Lucifer et de tous ceux qui partagèrent son crime. A peine ces rebelles, pleins d'amour-propre et de complaisance pour eux-mêmes, eurent-ils conçu la première pensée de s'élever, que Dieu, jaloux de la gloire qu'il réserve à lui seul, les précipita du plus haut des cieux dans le plus profond des enfers, et les fait passer en un moment d'une extrémité de bonheur à une extrémité de misères. Admirons cette conduite, et tremblons à la vue d'un si terrible châtiment. *Si enim sic actum est cum angelo, quid de me fiet terra et cinere ?* (S. Bern., serm. 54 *in Cant.*)",
+   "intro_questions": "L'orgueil est un amour et un désir déréglé que l'homme a de sa propre excellence. Plusieurs personnes se rendent coupables de ce vice en différentes manières.",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ceux qui, pour trop aimer leur propre gloire, ne cherchent qu'à paraître et mettent tous leurs soins à s'acquérir de l'estime."
+    },
+    {
+     "n": 2,
+     "corps": "Ceux qui, par ce même amour de la gloire, imitant les pharisiens, montrent au dehors plus de piété et plus de vertu qu'ils n'en ont dans le cœur."
+    },
+    {
+     "n": 3,
+     "corps": "Ceux qui parlent d'eux-mêmes en toutes rencontres, et qui n'ont point de plus grande joie que de se louer et de faire continuellement leur éloge."
+    },
+    {
+     "n": 4,
+     "corps": "Ceux qui n'ont la tête remplie que d'honneurs, de dignités, d'emplois relevés ; et qui, croyant les mériter, ne cherchent que les moyens d'y parvenir."
+    },
+    {
+     "n": 5,
+     "corps": "Ceux qui, par un excès de bonne opinion d'eux-mêmes, s'appuient trop sur leur propre suffisance, et qui, n'estimant rien au-dessus de leurs forces, embrassent témérairement les plus difficiles entreprises."
+    },
+    {
+     "n": 6,
+     "corps": "Ceux qui, abondant en leur sens, et qui presumant de leurs propres lumières, ne font nul état de tous les conseils qu'on leur donne, jusqu'à mépriser ceux de leurs supérieurs.\n\nEnfin, ceux qui, pour s'élever, même aux dépens d'autrui, n'approuvent rien de ce que les autres font, ayant pour maxime que : Pour se faire valoir il faut mépriser tout le monde."
+    }
+   ],
+   "resolution": "Mon Dieu, que la chute des mauvais anges est une grande instruction par rapport à l'orgueil ! Elle nous apprend que ce vice attaque les plus parfaits, qu'il peut triompher des plus forts, et qu'il n'y a point de lieu, quelque saint qu'il soit, où il ne trouve entrée. Faites, je vous supplie, mon Dieu, que nous profitions de ces vérités, et que nous nous rendions sages en considérant la punition de ces malheureux esprits précipités pour leur orgueil dans le fond des abîmes : *Fiat repudiatio angelorum emendatio hominum, cooperetur mihi in bonum etiam diaboli malum, et lavem manus meas in sanguine peccatoris.* (S. Bern., serm. 54 *in Cant.*)",
+   "notes": {},
+   "apres_questions": "Examinons si nous n'avons point été assez malheureux pour nous rendre coupables d'orgueil en quelques-unes de ces manières."
+  },
+  {
+   "id": "tronson:orgueil-sentiments-du-chretien",
+   "numero": "CXXXIV",
+   "rang": 134,
+   "titre": "Des sentiments qu'un Chrétien en doit avoir.",
+   "groupe": "Orgueil",
+   "serie": "IIᵉ de l'orgueil.",
+   "colonnes": "772-773",
+   "adoration": "Adorons Notre-Seigneur faisant paraître en divers endroits de l'Evangile les sentiments qu'il a de l'orgueil, par la manière dont il traite les orgueilleux. Il condamne leur conduite, il n'use envers eux que de menaces et de reproches, et il fait voir manifestement combien ce vice lui est odieux, par la guerre ouverte et spéciale qu'il lui déclare. *Superbis resistit, veluti quoddam contra illud vitium suscipiens speciale certamen.* (Cassian. ; Ambros., *in psal.* CXVIII.) Rendons nos hommages à ce divin Maître, et tâchons d'entrer dans ses sentiments.",
+   "intro_questions": "Examinons quels sentiments nous avons eus de l'orgueil, et si nous avons bien compris jusqu'où va sa malignité.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Avons-nous cru, avec les saints, que ce vice est un poison subtil, qui, se glissant insensiblement dans l'âme, corrompt les plus solides vertus ? *Secretum virus, pestiferum malum, ærugo virtutum, tinea sanctitatis.* (S. Bern., *in psal.* XC : *Qui habitat.*, serm. 6.)"
+    },
+    {
+     "n": 2,
+     "corps": "L'avons-nous regardé comme une maladie qui fait perdre l'esprit, qui conduit *à la folie ;* n'y ayant pas de plus grands fous que les orgueilleux, qui se repaissent de vent et de fumée, qui perdent une gloire éternelle pour celle d'un moment, et qui, pour éviter quelques humiliations passagères, s'en attirent qui ne finiront jamais ? *Quæ hominem infatuat ac stultum demonstrat.* (S. Chrysost.)"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous considéré l'orgueil comme un très-grand péché, qui est la source et le principe de tous les autres ? *Initium omnis peccati, superbia.* (*Eccli.* X, 15.)"
+    },
+    {
+     "n": 4,
+     "corps": "Avons-nous fait assez de réflexion, que c'était l'orgueil qui avait perdu les mauvais anges [108], et qui fait encore tous les jours que l'homme devient le sujet et l'esclave du démon : *Quasi mancipium et miser captivus diaboli ?* (S. Chrysost., *Hom. de superbia.*)"
+    },
+    {
+     "n": 5,
+     "corps": "Sommes-nous assez persuadés que Dieu, tout miséricordieux qu'il est, se plaît à confondre les superbes ; et en ce monde, permettant qu'ils tombent en des péchés honteux ; et en l'autre, les précipitant au plus profond des enfers, pour y être insultés éternellement par les démons ? *Dies Domini super omnem superbum, et super omnem arrogantem ; et humiliabitur.* (*Isa.* II, 12.)"
+    },
+    {
+     "n": 6,
+     "corps": "Enfin, pensons-nous que l'orgueil est un monstre dont la fureur n'a point de bornes ; qu'il tend à détrôner Dieu, et à le détruire en lui ravissant sa gloire ; et que, s'attaquant directement à sa propre personne, il est en exécration au ciel et à la terre *!* *Odibilis coram Deo est et hominibus superbia.* (*Eccli.* X, 7.)"
+    }
+   ],
+   "resolution": "Mon Dieu, comment se peut-il faire qu'on se laisse aller à l'orgueil, sachant que vous le regardez comme un monstre d'iniquité, et que vous n'avez pour lui que de l'horreur ? Donnez-moi, ô mon Dieu, quelque part à vos lumières, afin que j'en porte le même jugement que vous et que je puisse le détester, autant que le mérite un vice que les saints ont toujours regardé comme le propre caractère des réprouvés. *Evidentissimum reproborum signum est superbia.* (Greg., lib. XXXIV *Moral.*)",
+   "notes": {
+    "108": "Angelus per superbiam diabolus effectus."
+   }
+  },
+  {
+   "id": "tronson:orgueil-vanite-1",
+   "numero": "CXXXV",
+   "rang": 135,
+   "titre": "De la vanité.",
+   "groupe": "Orgueil",
+   "serie": "Iᵉʳ de la vanité.",
+   "colonnes": "773-774",
+   "adoration": "Adorons Notre-Seigneur reprenant les scribes et les pharisiens de ce qu'ils faisaient toutes leurs actions pour être regardés des hommes et pour en être plus estimés. *Omnia opera sua faciunt ut videantur ab hominibus.* (*Matth.* XXIII, 5.) Il leur en fait de rudes reproches, et il recommande fortement aux peuples et à ses disciples de ne les pas imiter, s'ils ne veulent voir en l'autre monde leurs meilleures actions sans récompenses : *Alioquin mercedem non habebitis apud Patrem vestrum.* (*Matth.* VI, 1.) Admirons l'éloignement qu'il témoigne avoir de la vaine gloire, et rendons-lui grâces du désir qu'il a de nous la faire éviter.",
+   "intro_questions": "La vanité est un désir déréglé de recevoir de l'honneur et des louanges, et de paraître avec estime devant le monde. Examinons si nous ne sommes point sujets à ce déréglement.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "N'est-ce point par ce principe que nous désirons les emplois les plus relevés et les plus éclatants ; que nous aimons mieux prêcher que de faire le catéchisme, servir les riches que les pauvres, travailler dans les villes que dans les villages ?"
+    },
+    {
+     "n": 2,
+     "corps": "N'est-ce point encore par ce même principe, que nous nous sommes livrés à l'étude, et que nous avons témoigné tant d'ardeur pour nous avancer dans les sciences ?"
+    },
+    {
+     "n": 3,
+     "corps": "N'avons-nous point cherché à nous distinguer par quelque singularité, affectant des opinions particulières, de nous entretenir des choses relevées, et d'avoir des façons de parler et d'agir extraordinaires ?"
+    },
+    {
+     "n": 4,
+     "corps": "Notre grande application n'a-t-elle point été à faire croire que nous avions de la vertu, sans nous mettre beaucoup en peine de l'acquérir ?"
+    },
+    {
+     "n": 5,
+     "corps": "N'est-ce pas là ce qui nous a fait garder tant de douceur, de retenue et de modération dans notre conduite, et ce qui nous a fait mener extérieurement une vie si réglée ?"
+    },
+    {
+     "n": 6,
+     "corps": "N'est-ce pas dans cet esprit que nous avons été assidus à l'oraison, mais sans dessein de prier ; que nous avons fréquenté les sacrements, mais sans désir de changer de vie ; que nous avons été fidèles à tous nos exercices, mais seulement pour y être vus et en être plus estimés ?"
+    },
+    {
+     "n": 7,
+     "corps": "Quand nous avons dit que nous étions de misérables et de grands pécheurs, que nous n'avions ni conduite, ni esprit, ni talents ; ne l'avons-nous point dit plutôt pour insinuer que nous étions bien humbles, que pour nous faire passer pour tels que nous disions ?"
+    },
+    {
+     "n": 8,
+     "corps": "Quelque fausses que soient les louanges que l'on nous donne, ne sommes-nous pas ravis de les entendre ; nous souciant peu de ce que nous sommes en apparence et dans l'opinion du monde ?"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, au lieu de nous servir des talents que Dieu nous a donnés pour procurer sa gloire, ne nous en sommes-nous pas servis souvent pour établir la nôtre ? *Diligentes gloriam hominum magis quam gloriam Dei.* (*Joan.* XII, 42.)"
+    }
+   ],
+   "resolution": "Mon Dieu, qu'il y a d'aveuglement dans les âmes qui courent après la gloire de ce monde ! Elle n'est qu'un peu de vent et de fumée, et cependant il faut souvent s'épuiser pour l'acquérir. Détrompez-moi d'une illusion si commune et si damnable. Ouvrez mes yeux, ô mon Dieu, afin que je règle mieux désormais mon amour et mon estime, et que je ne les donne pas à la chose du monde qui le mérite le moins : *Quid est inanis gloria, quam musca vilissima, murmurosa, sordida, pungitiva ?* (Petr. Bles.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:orgueil-vanite-2",
+   "numero": "CXXXVI",
+   "rang": 136,
+   "titre": "De la vanité.",
+   "groupe": "Orgueil",
+   "serie": "IIᵉ de la vanité.",
+   "colonnes": "774-775",
+   "adoration": "Adorons Notre-Seigneur dans le jugement qu'il porte du pharisien qui priait dans le temple. Plein de soi-même, il rendait grâces à Dieu de ce qu'il n'était point sujet aux mêmes désordres que les autres ; de ce qu'il jeûnait assidûment deux fois la semaine ; de ce qu'il payait exactement les dîmes. Mais, parce qu'il ne faisait que parler de soi et se louer soi-même, Notre-Seigneur condamne et rejette sa prière, qui ne lui servait qu'à le rendre plus coupable : *Illo reportante sarcinam peccatorum de jactantia sanctitatis.* (S. Paulin., epist. 54.)",
+   "intro_questions": "Examinons si nous ne sommes pas sujets à la vanité, et s'il ne nous est pas arrivé très-souvent de nous donner à nous-mêmes des louanges.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "N'avons-nous pas pris souvent un plaisir singulier à parler de nous, et des choses que nous prévoyions devoir être tournées à notre avantage ?"
+    },
+    {
+     "n": 2,
+     "corps": "N'avons-nous pas nous-mêmes publié nos grâces et nos bonnes œuvres, souvent avec exagération, et quelquefois peut-être aux dépens de la vérité ?"
+    },
+    {
+     "n": 3,
+     "corps": "Ne nous laissons-nous pas aller facilement à parler de nos parents, de nos amis, de nos connaissances, de notre condition, de nos biens, de notre pays, de nos emplois, prenant un grand soin de relever les moindres circonstances qui peuveut nous faire estimer ?"
+    },
+    {
+     "n": 4,
+     "corps": "Quand nous avons fait quelque action publique, où nous croyions avoir réussi, et dont on ne nous dit mot, ne nous sommes-nous point servis de détours et d'adresse pour satisfaire notre vanité ; priant ceux qui en ont été les témoins, de nous marquer en quoi nous avions manqué ; témoignant nous-mêmes, les premiers, que nous n'étions pas contents de ce que nous avions fait : blâmant aussi quelquefois ce qui nous y paraissait de meilleur : et tout cela, pour nous attirer quelques louanges et faire parler à notre avantage ?"
+    },
+    {
+     "n": 5,
+     "corps": "Ne nous est-il point arrivé d'avouer nous-mêmes les fautes que nous ne pouvions pas cacher, de peur que d'autres ne nous les reprochassent ; et ne les avons-nous point exagérées, afin qu'au moins on dît de nous que nous étions bien humbles ?"
+    },
+    {
+     "n": 6,
+     "corps": "Enfin, n'avons-nous point été du nombre de ceux qui, n'osant se louer eux-mêmes, paraissent empressés de louer les autres, afin de les obliger par là à leur payer à leur tour quelques tributs d'éloges ?"
+    }
+   ],
+   "resolution": "Mon Dieu, que saint Paul nous fait bien connaître le danger qu'il y a à se louer soi-même, lorsque étant obligé, pour vos intérêts, de se donner quelques louanges, il assure qu'il ne l'a fait que par pure nécessité ! *Factus sum insipiens, vos me coegistis.* (*II Cor.* XII, 11.)\n\nCombien, après un tel exemple, ne me dois-je pas tenir sur mes gardes, moi qui suis si sujet à me louer, et à parler avantageusement de ce qui me touche ! Faites-moi, je vous supplie, ô mon Dieu, éviter avec soin ce désordre, que les saints regardent comme un extrême égarement : *Extremæ dementiæ est propriis laudibus velle decorari.* (S. Chrysost.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:orgueil-ambition",
+   "numero": "CXXXVII",
+   "rang": 137,
+   "titre": "De l'ambition.",
+   "groupe": "Orgueil",
+   "serie": "De l'ambition.",
+   "colonnes": "775-776",
+   "adoration": "Adorons Notre-Seigneur, dans la conduite qu'il tient à l'égard des enfants de Zébédée. Ils désiraient d'être plus honorés que les autres apôtres, et ils demandaient les premières places dans son royaume. Mais ce divin Sauveur, qui ne peut souffrir ces prétentions ambitieuses, rejette leur demande ; il ne les traite que d'aveugles : *Nescitis quid petatis* (*Marc.* X, 38) ; et il ne leur parle que d'abaissements et de souffrances, pour leur apprendre que c'est en cela que les Chrétiens doivent mettre toute leur gloire. Admirons combien dans cette rencontre Notre-Seigneur fait paraître de mépris pour la grandeur, et d'éloignement pour l'ambition.",
+   "intro_questions": "L'ambition est un désir déréglé de l'honneur [109]. Examinons si nous n'avons point été sujets à ce vice.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "N'avons-nous pas souvent désiré des honneurs que nous savions bien ne nous être pas dus ? Et lorsque nous avons cru qu'ils nous étaient dus, ne les avons-nous pas exigés avec trop de rigueur ?"
+    },
+    {
+     "n": 2,
+     "corps": "Ceux qui nous en ont rendu le plus, n'ont-ils pas eu meilleure part à notre amitié et à nos faveurs ; et n'avons-nous pas eu du ressentiment contre les personnes qui ne répondaient pas sur cela à notre inclination déréglée ?"
+    },
+    {
+     "n": 3,
+     "corps": "N'avons-nous pas aspiré avec ardeur aux charges et aux dignités les plus relevées ; et si nous ne l'avons pas fait, n'est-ce point uniquement par impuissance d'y parvenir, estimant cependant fort heureux ceux qui les possédaient ?"
+    },
+    {
+     "n": 4,
+     "corps": "Notre ambition ne nous a-t-elle point persuadés qu'il n'y avait pas d'emplois ni de bénéfices, quelque grands et considérables qu'ils pussent être, qui fussent au-dessus de nos mérites ?"
+    },
+    {
+     "n": 5,
+     "corps": "N'est-ce pas cette même ambition, qui nous a rendus si délicats sur le point d'honneur, et qui a fait que, dans toutes les occasions, nous avons cherché à nous procurer des distinctions et des honneurs ?"
+    },
+    {
+     "n": 6,
+     "corps": "Ne nous sommes-nous point laissés aller au malheureux désir de la singularité spirituelle, prétendant à des grâces particulières et extraordinaires, aspirant à une oraison sublime et non commune, n'étant point contents de la mesure des lumières et des grâces qu'il plaît à Dieu de nous donner ?"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, n'est-ce pas ce vain honneur que nous avons eu le plus ordinairement en vue dans notre conduite, et qui a été le grand motif et la principale fin de la plupart de nos actions ?"
+    }
+   ],
+   "resolution": "O mon divin Sauveur, qui, pour nous mériter la grâce de résister aux tentations d'ambition, avez voulu en être tenté vous-même extérieurement ; et qui avez souffert que le démon vous présentât des royaumes pour récompense de l'adoration qu'il vous demandait : *Hæc omnia tibi dabo, si cadens adoraveris me* (*Matth.* IV, 9) ; rendez-nous fidèles à votre grâce ; préservez-nous du malheureux désir des grandeurs ; donnez-nous pour l'ambition toute l'horreur que mérite un vice qui conduit à la plus horrible des idolâtries. *Via ambitionis, adoratio diaboli est.* (S. Bern., *in psal.* XC : « *Qui habitat.* »)",
+   "notes": {
+    "109": "Inordinatus honoris appetitus."
+   }
+  },
+  {
+   "id": "tronson:orgueil-presomption",
+   "numero": "CXXXVIII",
+   "rang": 138,
+   "titre": "De la présomption et bonne opinion de soi-même.",
+   "groupe": "Orgueil",
+   "serie": "De la présomption et bonne opinion de soi-même.",
+   "colonnes": "776-778",
+   "adoration": "Adorons la conduite de Notre-Seigneur envers saint Pierre, permettant que ce premier apôtre le renie honteusement à la voix d'une servante. Cet apôtre proteste par un serment solennel qu'il sera fidèle à son Maître au péril de sa vie ; mais, parce que, présumant trop de soi-même, il ne se confie qu'en ses propres forces, il tombe dans une infidélité qui doit faire trembler toutes les âmes présomptueuses. *Quis non contremiscet ad illius columnæ casum ?… Si Petrus lapsus est, quis alius de se jure præsumat ?* (S. Bern., serm. 6, *De Cœna Dom.*) Rendons nos devoirs à Jésus-Christ, et demandons-lui la grâce de profiter d'une chute si étonnante.",
+   "intro_questions": "Le présomptueux met sa principale confiance en ses propres forces, et a toujours trop bonne opinion de lui-même.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Il ne saurait se persuader qu'il doive rien craindre pour ses faiblesses, tout lui paraît possible ; et pour peu de talent qu'il ait, il croit toujours en avoir assez pour réussir dans ses entreprises."
+    },
+    {
+     "n": 2,
+     "corps": "Il s'estime ordinairement plus éclairé que les autres ; et comme il se flatte d'avoir beaucoup de jugement et de conduite, il ne prend avis de personne, et se détermine hardiment dans les affaires les plus difficiles."
+    },
+    {
+     "n": 3,
+     "corps": "Dans celles mêmes qui regardent le salut, il croit se suffire à lui-même : et de quelque manière qu'on lui représente le sentiment des saints sur la nécessité d'avoir un directeur, il ne saurait se persuader que les directeurs soient faits pour lui."
+    },
+    {
+     "n": 4,
+     "corps": "Quand il reçoit de Dieu quelques grâces, il les attribue ordinairement à ses propres mérites ; il se croit même digne d'en recevoir de nouvelles, et s'il voit que tous ne reçoivent pas la même faveur que lui, il s'imagine que cela vient de ce qu'il vaut beaucoup mieux que les autres."
+    },
+    {
+     "n": 5,
+     "corps": "S'il n'est pas dans les derniers déréglements, il s'en fait un continuel sujet de propre complaisance ; et au lieu de se confondre, de se voir encore sujet à mille faiblesses et rempli de mille imperfections, il n'a nulle crainte des jugements de Dieu, et il se tient en paix comme s'il avait une entière assurance de son salut."
+    },
+    {
+     "n": 6,
+     "corps": "S'il remarque dans quelqu'un de ses frères des talents qu'il n'a pas, il se flatte toujours d'avoir de certaines qualités qui l'élèvent au-dessus d'eux ; et s'il est obligé de reconnaître qu'ils sont plus parfaits que lui, il ne manque point de l'attribuer à ce qu'ils ont plus de grâces, et jamais il ne l'attribue à ses infidélités."
+    },
+    {
+     "n": 7,
+     "corps": "Il veut qu'on ait pour lui de grands égards. Il demande toujours des distinctions et des préférences."
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, il est tellement rempli de lui-même qu'il paraît en être idolâtre. Il n'approuve que ce qu'il fait, il n'estime que ce qu'il dit, il ne cède presque jamais à personne, et il se rend par sa fierté et son entêtement insupportable à tout le monde."
+    }
+   ],
+   "resolution": "Mon Dieu, qui humiliez les âmes présomptueuses, et qui prenez plaisir à confondre tous ceux qui se confient en leurs propres forces : *Deus qui præsumentes de se et de sua virtute gloriantes humilias* (*Orat. Eccl.*), nous faisons un ferme propos de mettre toujours en vous notre appui, et de ne jamais présumer de nous-mêmes, moyennant votre sainte grâce.",
+   "notes": {},
+   "apres_questions": "Examinons si la présomption et la trop bonne opinion de nous-mêmes n'ont point causé en nous quelques-uns de ces déréglements."
+  },
+  {
+   "id": "tronson:mortification-propre-jugement",
+   "numero": "CLIX",
+   "rang": 159,
+   "titre": "De la mortification du propre jugement.",
+   "groupe": "Mortification du jugement et de la volonté",
+   "serie": "IXᵉ de la mortification.",
+   "colonnes": "806-807",
+   "adoration": "Adorons Notre-Seigneur Jésus-Christ dans son enfance, nous donnant un rare exemple de la mortification du propre jugement. Il avait, dans cet âge, un jugement très-parfait ; ses lumières et ses connaissances étaient sans bornes ; sa prudence et sa sagesse étaient consommées : cependant il ne paraît pas, durant tout ce temps-là, avoir jamais jugé de personne, avoir décidé de quoi que ce soit, ni s'être conduit en rien par lui-même. Ne perdons jamais de vue ce divin modèle, et qu'il nous soit un objet continuel de respect et de vénération.",
+   "intro_questions": "Examinons si nous avons travaillé à mortifier notre propre jugement.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Le propre jugement se donne la liberté d'examiner curieusement, et de condamner quelquefois avec beaucoup de légèreté, les actions, les sentiments et la conduite des autres sans épargner personne."
+    },
+    {
+     "n": 2,
+     "corps": "Il rejette sans scrupule les avis qu'on lui donne, et même ceux de ses supérieurs, lorsque ces avis ne sont pas de son goût ; ou bien, avant que de s'y soumettre, il en veut savoir les raisons. *Multas facit quæstiones : cur ? Quare hoc præceptum ? Unde hoc venit ? Quis hoc adinvenit consilium ?* (S. Bern., *De virt. obed.*) *Multos videmus (post præcipientis imperium), multas facere quæstiones : cur, quare, quamobrem (sæpius interrogare, crebras ingeminare querelas), quærere quare hoc præcipit, unde hoc venit, quis hoc adinvenit consilium ?* (S. Bern., *De virt. obed.*, n. 5.)"
+    },
+    {
+     "n": 3,
+     "corps": "Il ne peut croire que la perfection demande une obéissance aveugle ; et se persuadant, contre le sentiment des saints, qu'elle n'est bonne que pour les gens simples et ignorants, il dit toujours en lui-même : *Nisi videro, non credam* (*Joan.* XX, 25), je ne le croirai pas que je n'en sois convaincu par mes propres lumières."
+    },
+    {
+     "n": 4,
+     "corps": "Il présume si fort de lui-même, et abonde tellement en son sens, qu'il croit n'avoir pas besoin de demander d'avis ; et comme il prend ses imaginations pour des raisonnements infaillibles, et toutes ses pensées pour des oracles, il ne veut point d'autre directeur que lui-même pour se conduire."
+    },
+    {
+     "n": 5,
+     "corps": "Il a une telle attache à ses sentiments, qu'il ne veut céder à personne ; il conteste, il pointille, il dispute sans cesse ; et il n'est jamais satisfait, qu'on ne se soumette à ce qu'il dit."
+    },
+    {
+     "n": 6,
+     "corps": "Enfin, il se porte à cet excès de déréglement, qu'il raisonne sur tout, qu'il prononce sur tout, qu'il décide souverainement de tout, comme si toutes choses étaient de sa juridiction et lui étaient soumises."
+    }
+   ],
+   "resolution": "Mon Dieu, puisque vous m'apprenez par vos saints, que s'appuyer sur son propre jugement est un très-grand obstacle à la perfection, et que celui qui s'y attache, se fait plus de tort que ne lui en pourraient faire tous les démons ; bénissez, je vous prie, la résolution que je prends d'y renoncer toute ma vie : car je vois bien que sans cela ma perte est inévitable. *Perniciem æternam evadere impossibile est quemquam judicio proprio confidentem.* (Cassian., coll. 16, c. 1.)",
+   "notes": {},
+   "apres_questions": "Examinons si, pour mortifier notre propre jugement, nous avons tâché de nous corriger de ces défauts"
+  },
+  {
+   "id": "tronson:mortification-propre-volonte",
+   "numero": "CLX",
+   "rang": 160,
+   "titre": "De la mortification de la propre volonté.",
+   "groupe": "Mortification du jugement et de la volonté",
+   "serie": "Xᵉ de la mortification.",
+   "colonnes": "807-808",
+   "adoration": "Adorons Notre-Seigneur, qui nous donne, durant tout le cours de sa vie un exemple continuel de la mortification de la propre volonté. Quoiqu'il ait voulu souffrir en sa nature humaine quelque sorte d'opposition à la volonté de son Père, il n'a néanmoins jamais rien fait que ce que voulait cet adorable Père, qu'en la manière qu'il le voulait, et parce qu'il le voulait. *Non quod ego volo, sed quod tu.* (*Marc.* XIV, 36.) *Non sicut ego volo, sed sicut tu.* (*Matth.* XXVI, 39.) *Non mea voluntas, sed tua fiat.* (*Luc.* XXII, 42.) Remercions-le de cet exemple, et de la grâce qu'il nous a méritée de le pouvoir suivre.",
+   "intro_questions": "Examinons, suivant les règles et la doctrine des saints, si nous avons eu soin de mortifier notre volonté.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Celui dont la volonté est mortifiée, ne recherche point à faire ce qu'il veut, mais il s'attache à bien faire ce qu'on lui dit : *Non quod vult facit, sed quod docetur.* (S. Basil., *Constit.*, cap. 22.)"
+    },
+    {
+     "n": 2,
+     "corps": "Il ne choisit plus ses emplois, ses occupations, ses études, ses divertissements ; il en laisse le choix à la personne qui le conduit, et s'en rapporte uniquement à elle. *Nec sibi ipsi, quid expedit, eligit, qui gubernationem suam alteri tradit.* (Id.)"
+    },
+    {
+     "n": 3,
+     "corps": "Il appréhende si fort de se déterminer par lui-même, qu'il est ravi qu'on lui règle jusqu'à ses moindres actions, et qu'on lui marque le temps et la manière de les faire."
+    },
+    {
+     "n": 4,
+     "corps": "Dans cette vue, il ne se contente pas du règlement général de la communauté, il en désire un plus particulier, qui lui spécifie tout le détail de la conduite qu'il doit tenir, et qui lui apprenne ce qu'il doit faire à chaque heure de la journée."
+    },
+    {
+     "n": 5,
+     "corps": "Il a même cette prévoyance de demander des règles sur lesquelles il puisse agir dans les cas extraordinaires, pour n'y point faire sa propre volonté."
+    },
+    {
+     "n": 6,
+     "corps": "Comme il craint toujours de la faire revivre, il ne dit jamais Je veux : ou Je ne veux pas ; se tenant sans cesse à l'égard de ses supérieurs dans la disposition d'obéissance où se tenait Notre-Seigneur envers son Père ; et, à l'égard de tous les autres, étant toujours prêt à se soumettre à ce qu'ils veulent, selon l'instruction du Prince des apôtres : *Subditi estote omni creaturæ, propter Deum.* (*I Petr.* II, 13.)"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, il n'a point de plus grand attrait que pour l'obéissance, parce qu'il sait que cette vertu est le tombeau de la propre volonté : *Sepulcrum voluntatis obedientia.* (S. Joan. Climac., grad. 4.)"
+    }
+   ],
+   "resolution": "Mon Dieu, puisque la propre volonté ôte tout le mérite à nos bonnes œuvres : *Facit ut bona nostra bona non sint.* (S. Bonav.) Puisqu'elle attire votre colère : *Ipsa bona in peccatum convertit.* (S. Bern., *De ord. vitæ.*) Et qu'elle nous rend dignes des peines éternelles : *Sola quæ deinceps damnare potest animas nostras.* (S. Bern., *De dupl. bapt.*) Rendez efficace le désir que nous avons de la mortifier sans cesse, et de résister à tous ses mouvements.",
+   "notes": {}
+  },
+  {
+   "id": "tronson:patience-en-general",
+   "numero": "CXCV",
+   "rang": 195,
+   "titre": "De la patience en général.",
+   "groupe": "Patience et douceur",
+   "serie": "Iᵉʳ de la patience.",
+   "colonnes": "853-855",
+   "adoration": "Adorons Notre-Seigneur se proposant lui-même sur le Calvaire pour un modèle de patience : *Inspice et fac secundum exemplar quod tibi in monte monstratum est.* (*Exod.* XXV, 40.) Il y souffre les douleurs les plus violentes qui furent jamais, et il les souffre dans une paix et avec une joie qui ravissent le ciel et la terre [137*]. Quels devoirs et quels hommages ne devons-nous pas rendre à cet aimable Sauveur dans cet état ?",
+   "intro_questions": "Ceux qui sont doués d'une véritable patience, souffrent en paix et sans trouble toutes les afflictions qui se présentent.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ils savent si bien modérer la tristesse et toutes les autres passions qui s'élèvent naturellement aux approches et aux premières atteintes du mal, que, quelque émotion qu'ils sentent au dedans d'eux-mêmes, le cœur n'est jamais troublé."
+    },
+    {
+     "n": 2,
+     "corps": "Ils règlent tellement leur extérieur, qu'on ne voit rien dans leurs paroles, dans leurs gestes ni dans leurs actions, qui marque de l'emportement, de la précipitation, ou de l'aigreur."
+    },
+    {
+     "n": 3,
+     "corps": "Ils se conservent en cet état de paix au milieu de leurs plus grands maux ; et soit que ces maux soient extérieurs ou intérieurs, soient qu'ils tourmentent le corps ou qu'ils affligent l'esprit, ils se possèdent toujours également.\n\n*Non contristabit justum quidquid ei acciderit.* (*Prov.* XII, 21.)"
+    },
+    {
+     "n": 4,
+     "corps": "Ils ne se contentent pas de souffrir sans murmure et sans ressentiment, ce qui est le premier degré de la patience, qu'ils savent être d'obligation ; mais ils tâchent encore de souffrir avec amour et avec joie ce qui fait le comble de cette vertu."
+    },
+    {
+     "n": 5,
+     "corps": "Ils regardent tous les maux qui leur peuvent arriver, avec une résolution constante de mourir, plutôt que de rien faire pour les éviter qui puisse déplaire à Dieu."
+    },
+    {
+     "n": 6,
+     "corps": "S'il leur arrive quelquefois de pleurer, de gémir, de soupirer, c'est toujours avec modération, sans excès et dans une grande tranquillité de cœur,"
+    },
+    {
+     "n": 7,
+     "corps": "Ils ne se flattent pas aisément de la pensée qu'ils sont patients, parce qu'ils n'ignorent pas que souvent on s'y trompe, et que la plupart du monde attribue à la patience ce qui n'est qu'une pure insensibilité, ou l'effet de quelque passion qui étouffe en eux le sentiment de la douleur."
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, ils ont pour la patience tout l'amour et toute l'estime que demande une vertu que l'Apôtre reconnaît être le premier effet de la charité : *Charitas patiens est* (*I Cor.* XIII, 4) ; et que saint Jacques nous apprend être la consommation de toutes les vertus : *Patientia opus perfectum habet, ut sitis perfecti et integri in nullo deficientes.* (*Jac.* I, 4.)"
+    }
+   ],
+   "resolution": "Mon Dieu, que la patience nous deviendrait aimable, si nous pouvions croire avec les saints qu'elle nous fait vos imitateurs, et qu'elle nous rend semblables à votre Fils : *Quisquis patiens est, Dei Patris imitator est, et assimilatur Christo.* Ouvrez nos yeux sur ces grands avantages, et ne souffrez pas qu'ayant le bonheur d'être vos enfants, et d'être dévoués particulièrement à votre service, nous négligions la pratique d'une vertu que vous nous recommandez comme notre Maître, et dont vous nous donnez l'exemple comme notre Père. *Servos enim oportet esse obsequentes, et filios non decet esse degeneres.* (S. Cypr., *De bono patient.*)",
+   "notes": {
+    "137*": "Patientia sua ita passus est, ut doceret patientiam nostram. (S. Aug., serm. 9, *De verb. Apost.*)"
+   },
+   "apres_questions": "Examinons par ces marques si nous avons une véritable patience."
+  },
+  {
+   "id": "tronson:patience-en-particulier",
+   "numero": "CXCVI",
+   "rang": 196,
+   "titre": "De la patience en particulier.",
+   "groupe": "Patience et douceur",
+   "serie": "IIᵉ de la patience.",
+   "colonnes": "855-856",
+   "adoration": "Adorons la patience de Notre-Seigneur, dont celle de Job a été une admirable figure. Ce saint homme souffrait avec une soumission parfaite et un entier abandon à la volonté de Dieu, la perte de ses richesses, de son honneur, de ses plaisirs [138]. Et c'est dans ces mêmes dispositions, mais infiniment plus parfaites, que Notre-Seigneur souffre au jardin des Oliviers la plus violente de toutes les agonies : *Pater, non mea voluntas, sed tua fiat.* (*Luc.* XXII, 42.) Oh ! que cette patience mérite bien nos hommages !",
+   "intro_questions": "Examinons si nous avons été patients dans tous les maux que nous avons soufferts.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Si nous sommes pauvres, et que Dieu nous ait laissés vivre dans cet état, exposés à toutes sortes de besoins ; n'en avons-nous point fait des plaintes, et n'avons-nous point murmuré contre sa providence ?"
+    },
+    {
+     "n": 2,
+     "corps": "Si nous avons eu des biens par notre naissance ou par quelque autre voie, et qu'on nous les ait enlevés, en avons-nous supporté la perte avec joie ; comme faisaient ces Chrétiens dont parle saint Paul, qui étaient ravis de se voir dépouillés de tous leurs biens, dans l'espérance d'en posséder un jour d'infiniment plus grands ?\n\n*Rapinam bonorum vestrorum cum gaudio suscepistis, cognoscentes vos habere meliorem et manentem substantiam.* (*Hebr.* X, 34.)"
+    },
+    {
+     "n": 3,
+     "corps": "Si, par quelque autre conduite de Dieu sur nous, nous n'avons pas eu toutes nos commodités, et que nous ayons manqué quelquefois du nécessaire ; ne nous en sommes-nous point fait un sujet d'inquiétude, de mauvaise humeur, et peut-être de colère ou de ressentiment contre ceux que nous croyions en être les auteurs ?"
+    },
+    {
+     "n": 4,
+     "corps": "Ne nous sommes-nous point laissés aller à ces mêmes sentiments d'impatience, lorsqu'il nous a fallu essuyer quelque affront, quelque mépris, quelques médisances, quelques calomnies, et quelque autre atteinte à notre honneur ?"
+    },
+    {
+     "n": 5,
+     "corps": "Ne nous sommes-nous point trop affligés de la mort de nos parents, de nos amis, des personnes d'autorité et de crédit que nous regardions comme notre appui, et en qui nous mettions toutes nos espérances ; au lieu de prier pour eux, de nous soumettre à la volonté de Dieu, et d'adorer sa conduite toujours pleine de sagesse et de bonté ?"
+    },
+    {
+     "n": 6,
+     "corps": "Ne nous sommes-nous point encore impatientés dans le temps des dégoûts, des craintes, des sécheresses, des tentations, et des autres peines ou de l'esprit ou du corps dont Dieu a permis que nous ayons été exercés, au lieu de recourir alors à la prière et à la pratique des bonnes œuvres, de nous appliquer soigneusement à éviter les moindres péchés, et de mettre plus que jamais notre confiance en Dieu ?"
+    },
+    {
+     "n": 7,
+     "corps": "Enfin, quelque tribulation qui nous soit arrivée, sommes-nous demeurés dans la paix et dans le calme, à l'exemple du Prophète, qui, au plus fort de ses afflictions, ne perdait point Dieu de vue, et ne s'occupait que de ses adorables volontés ? *Tribulatio et angustia invenerunt me, mandata tua meditatio mea est.* (*Psal.* CXVIII, 143.)"
+    }
+   ],
+   "resolution": "Que celui-là est heureux, ô mon Dieu ! qui a trouvé le secret d'être martyr dans la paix de l'Eglise : *Habet et pax Ecclesiæ martyres suos.* (S. Aug., serm. 230, *De temp.*) C'est là le privilége de la patience dans les adversités. Et c'est de vous, mon Jésus, que nous attendons cette vertu ; de vous, qui nous l'avez enseignée et méritée par votre exemple, et qui en voulez être vous-même la récompense : *Utrumque es mihi, o Domine Jesu, et speculum patiendi, et meritum patienti ; utrumque fortiter provocat, utrumque vehementer accendit.* (S. Laurent., *De lign. vit.*, tract. 5.)",
+   "notes": {
+    "138": "*Dominus dedit, Dominus abstulit : sicut Domino placuit, ita factum est. Sit nomen Domini benedictum.* (*Job* I, 21.)"
+   }
+  },
+  {
+   "id": "tronson:paresse-oisivete",
+   "numero": "CC",
+   "rang": 200,
+   "titre": "De l'oisiveté.",
+   "groupe": "Oisiveté et tiédeur",
+   "serie": "De l'oisiveté.",
+   "colonnes": "860-862",
+   "adoration": "Adorons Notre-Seigneur, qui, pour nous donner une grande aversion de l'oisiveté, nous montre dans l'Ecriture sainte, par trois exemples remarquables, le châtiment qu'il en fait, et que nous devons craindre. Il jette dans les abîmes le serviteur inutile ; il coupe l'arbre stérile et le condamne au feu ; il maudit par son apôtre la terre qui ne produit rien. C'est ainsi qu'il traite les personnes qui vivent dans l'oisiveté. Craignons de paraître à ses yeux dans cet état.",
+   "intro_questions": "Examinons si nous avons eu pour l'oisiveté toute l'aversion qui lui est due.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Avons-nous eu soin de la fuir comme un vice que le Saint-Esprit nous apprend être la source d'une infinité de péchés ? *Multam malitiam docuit otiositas.* (*Eccli.* XXXIII, 29.)"
+    },
+    {
+     "n": 2,
+     "corps": "Avons-nous considéré qu'elle a été un des principaux déréglements de Sodome, et qu'ayant été la cause des crimes infâmes et de la malheureuse destruction de cette ville, il n'y a point d'abomination qu'elle ne soit capable de nous faire commettre, et point de supplice qu'elle ne puisse attirer sur nous ? *Hæc fuit iniquitas Sodomæ, otium illius et filiarum ejus.* (*Ezech.* XVI, 49.)"
+    },
+    {
+     "n": 3,
+     "corps": "Avons-nous pensé quelquefois que les plus grands hommes, après avoir évité une infinité d'écueils, ont fait naufrage à celui-ci ; et que David, Samson et Salomon, après avoir été si saints dans le travail, se sont malheureusement perdus dans l'oisiveté ? *In occupationibus sancti, in otio perierunt.* (*Ad fratr. erem.*, serm. 6, int. Op. S. Aug.)"
+    },
+    {
+     "n": 4,
+     "corps": "Avons-nous cru que cet état est celui de tous le plus sujet aux tentations ; qu'elles y sont plus fréquentes, plus fortes et plus dangereuses, et que, selon le sentiment commun des saints Pères du désert, pour un démon qui tente une personne qui travaille, il y en a cent qui font cruellement la guerre à celui qui est dans l'oisiveté ? *Operantem dæmone uno pulsari ; otiosum vero innumeris devastari.* (Cassian., lib. X *Inst.*, c. 23.)"
+    },
+    {
+     "n": 5,
+     "corps": "Si nous avons eu de la peine à nous convaincre que l'oisiveté eût de si funestes effets, avons-nous cru au moins que ceux qui sont oisifs, sont féconds en pensées inutiles, en résolutions inconstantes, en changements indiscrets, en distractions continuelles, et en mille vaines curiosités ? *Inquiete ambulantos, nihil operantes, sed curiose agentes.* (*II Thess.* III, 11.)"
+    },
+    {
+     "n": 6,
+     "corps": "Au lieu de faire ces réflexions qui nous détourneraient de l'oisiveté, ne l'avons-nous point regardée comme un grand bien, estimant heureux ceux qui n'ont rien à faire, et qui peuvent se dispenser de travailler ?"
+    },
+    {
+     "n": 7,
+     "corps": "N'avons-nous point même désiré de nous trouver quelquefois dans cet état d'oisiveté, et pour en pouvoir un peu jouir à notre aise, ne nous sommes-nous pas dispensés de nos obligations les plus pressantes, différant quelque temps de nous en acquitter, ou nous y faisant suppléer par quelque autre personne ?"
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, avons-nous pensé sérieusement que c'est le propre de l'oisiveté d'affaiblir et d'engourdir l'âme, d'étouffer en elle les vertus, de fortifier les vices, enfin de la perdre entièrement, et la conduire à des supplices éternels : *Effeminari otio et torpere pigritia, nihil aliud est quam suffocare virtutem, nutrire vitium, viam construere ad gehennam.* (Petr. Bles., epist. 9.)"
+    }
+   ],
+   "resolution": "Mon Dieu, rien de si fréquent dans l'Ecriture et dans les saints Pères, que les motifs de haine et d'aversion que nous devons avoir pour l'oisiveté ; cependant rien de plus rare dans la pratique, que de trouver des personnes qui n'aient point d'inclination pour ce vice, et qui s'efforcent sincèrement de l'éviter. Pour remédier à ce déréglement, donnez-nous, s'il vous plaît, ô mon Dieu, l'amour du travail ; et faites-nous bien comprendre que nous aurions grand tort de nous en vouloir dispenser après le péché, puisque nous y aurions été obligés même dans l'état d'innocence : *Posuit Deus hominem in paradiso ut operaretur.* (*Gen.* II, 15.)",
+   "notes": {}
+  },
+  {
+   "id": "tronson:paresse-emploi-du-temps",
+   "numero": "CCIII",
+   "rang": 203,
+   "titre": "De l'emploi du temps.",
+   "groupe": "Oisiveté et tiédeur",
+   "serie": "De l'emploi du temps.",
+   "colonnes": "865-866",
+   "adoration": "Adorons Notre-Seigneur Jésus-Christ, qui a bien voulu nous mériter par sa mort le temps dont nous devions être privés pour nos péchés. Rendons-lui avec joie mille remercîments d'une telle grâce ; mais craignons la sévérité extraordinaire avec laquelle il examinera l'usage que nous en aurons fait : puisqu'il nous demandera compte non-seulement des années, des mois, des semaines et des jours, mais de tous les moments de notre vie : *Tempus impensum qualiter expensum fuerit exigetur.* Quel sujet de crainte et d'épouvante pour nous !",
+   "intro_questions": "Examinons quel emploi nous faisons du temps, et si nous n'en perdons pas une grande partie.\n\nOn le perd en différentes manières :",
+   "questions_numerotees": true,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Lorsqu'on ne fait rien, et qu'on vit dans une oisiveté extérieure et intérieure ; comme ceux qui ne pensent à quoi que ce soit, ou qui, ne s'occupant que de pensées inutiles, de vains projets et de desseins chimériques, demeurent en repos sans se mettre en peine de rien faire."
+    },
+    {
+     "n": 2,
+     "corps": "On perd le temps lorsqu'on l'emploie à mal faire ; comme font ceux qui le passent dans les médisances, dans les mauvais commerces, dans les vengeances, dans les injustices, dans les impiétés et dans mille autres actions défendues par la loi de Dieu ou de l'Eglise."
+    },
+    {
+     "n": 3,
+     "corps": "On perd le temps en faisant des actions indifférentes sans les rapporter à Dieu, comme sont nos repas, le sommeil, les conversations, les visites, les divertissements et plusieurs autres actions semblables où l'on n'aurait que des vues humaines et purement naturelles."
+    },
+    {
+     "n": 4,
+     "corps": "Nous perdons le temps lors même que nous faisons de bonnes actions, mais que Dieu ne demande pas de nous : comme ferait un pasteur des âmes, qui voudrait vivre en Chartreux et demeurer dans la solitude ; un magistrat qui, au lieu de rendre la justice, emploierait tout son temps à secourir les malades et visiter les hôpitaux ; un serviteur qui, au lieu de servir son maître, passerait tout le jour à l'église ; un jeune séminariste, qui, au lieu de s'instruire et de s'affermir dans la piété par la retraite et par l'exactitude à ses exercices, voudrait aller de côté et d'autre dans les missions, courir tous les prédicateurs, monter lui-même en chaire et ne s'occuper qu'à enseigner les autres [139]."
+    },
+    {
+     "n": 5,
+     "corps": "On perd encore le temps, quoique l'on fasse les bonnes œuvres que Dieu demande de nous, si on ne les fait pas avec une sainte intention ; comme serait de prier, de se mortifier, de donner l'aumône, de pratiquer d'autres bonnes œuvres, pour des fins qui n'auraient nul rapport au salut."
+    },
+    {
+     "n": 6,
+     "corps": "Enfin, faire avec une intention le bien que Dieu demande de nous, si on manque à le faire dans le temps, dans le lieu, et dans les autres circonstances qu'il désire ; selon le sentiment des saints et au jugement de Dieu même, c'est aussi perdre son temps.",
+     "sans_numero": true
+    }
+   ],
+   "resolution": "Je sais, ô mon Dieu, que le temps est bien court, que sa durée est incertaine, que sa perte est irréparable. Quel sujet de gémir pour le mauvais usage que j'en ai fait jusqu'à présent ! Je fais une ferme résolution, ô mon Dieu, de mieux employer les moments de vie qui me restent ; moments précieux que vous m'avez achetés au prix de votre sang, et que votre miséricorde me donne pour faire pénitence, pour obtenir le pardon de mes péchés, pour attirer la grâce, pour mériter la gloire : *Ad agendam pœnitentiam, ad obtinendam veniam, ad gratiam acquirendam, ad gloriam promerendam.* (S. Bern., *Serm. de tripl. custod.*)",
+   "notes": {
+    "139": "*Quodcunque agit homo, quod propter hoc non agit, scilicet ut Deo serviatur, in eo quod agit otiatur.* (S. Bern., *Ad frat. de Monte Dei*, c. 8.)"
+   },
+   "apres_questions": "Ne l'avons-nous point perdu en quelqu'une de ces manières ?"
+  },
+  {
+   "id": "tronson:paix-interieure",
+   "numero": "CCIV",
+   "rang": 204,
+   "titre": "De la paix intérieure.",
+   "groupe": "Confiance et paix intérieure",
+   "serie": "De la paix intérieure.",
+   "colonnes": "866-867",
+   "adoration": "Adorons la paix profonde et inaltérable dont Dieu jouit de toute éternité, au milieu d'un nombre infini de différentes occupations. Honorons cette paix comme le vrai bien du ciel et le propre apanage des bienheureux, que Dieu seul peut faire descendre sur la terre et communiquer aux hommes. Adorons Jésus-Christ, nous apportant cette paix au jour de sa naissance, et nous la donnant comme le premier gage de son amour [140]. Que nos cœurs se répandent en louanges et en actions de grâces envers sa divine bonté, pour un bienfait si considérable.",
+   "intro_questions": "",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Comme la paix ne se trouve jamais dans les pécheurs : *Non est pax impiis, dicit Dominus* (*Isa.* LVII, 21), avons-nous déraciné entièrement le péché de notre cœur ?"
+    },
+    {
+     "n": 2,
+     "corps": "Avons-nous établi notre paix sur la ruine de nos passions ? Ne nous laissons-nous point surprendre quelquefois ? Quand elles nous attaquent et qu'il les faut combattre, le faisons-nous sans trouble ?"
+    },
+    {
+     "n": 3,
+     "corps": "La vue de nos défauts et de nos imperfections, de nos rechutes et de nos infidélités, de nos besoins et de nos misères, ne nous a-t-elle point donné trop d'inquiétude et de chagrin ?"
+    },
+    {
+     "n": 4,
+     "corps": "Quand on nous a fait trop attendre, qu'on nous a contredits, qu'on nous a obligés de répéter plusieurs fois une même chose, qu'on n'a tenu nul compte de ce que nous disions, qu'on s'est moqué de nous, ou qu'on nous a fait quelque autre traitement de cette nature, n'avons-nous point été de mauvaise humeur, et nous sommes-nous possédés assez pour n'en ressentir point d'émotion dans notre cœur, ou au moins pour ne le point témoigner au dehors ?"
+    },
+    {
+     "n": 5,
+     "corps": "Avons-nous reçu avec un acquiescement paisible et une soumission tranquille, tous les effets de la Providence et sur nous et sur les autres, quoique très-contraires à nos désirs ?"
+    },
+    {
+     "n": 6,
+     "corps": "Quand Dieu a permis qu'il nous soit arrivé quelque maladie, quelque perte de biens, quelque humiliation, les avons-nous supportées sans murmurer et sans nous plaindre de sa conduite ?"
+    },
+    {
+     "n": 7,
+     "corps": "En avons-nous fait de même dans le temps des dégoûts, des sécheresses, des tentations ?"
+    },
+    {
+     "n": 8,
+     "corps": "N'avons-nous point pensé à l'avenir avec trop de sollicitude, craignant de manquer du nécessaire, et de n'avoir pas de quoi fournir à tous nos besoins ?"
+    },
+    {
+     "n": 9,
+     "corps": "Enfin, quand nous avons été en paix, avons-nous examiné si cette paix n'était point fausse et trompeuse, et si elle ne venait point d'une lâche et continuelle complaisance que nous avons pour nos passions, et de ce que nous ne voulons pas nous faire la moindre violence pour les vaincre ? *Jam magna mala pacem appellant.* (*Sap.* XIV, 2.) *Dixerunt pax, pax ; et non erat pax.* (*Jerem.* VIII, 11.)"
+    }
+   ],
+   "resolution": "Mon Dieu, que le reproche que vous fîtes autrefois à sainte Marthe pour ses soins trop empressés, quoique ce fût dans une occasion où il s'agissait de s'employer pour vous, nous est un bel exemple pour ne nous jamais troubler [141] ! C'est à quoi nous sommes résolus de travailler désormais ; et afin que nous y soyons plus fidèles, faites-nous bien comprendre quel est le bonheur des hommes vraiment pacifiques, qui seuls méritent de porter le glorieux nom de vos enfants : *Beati pacifici, quoniam filii Dei vocabuntur.* (*Matth.* V, 9.)",
+   "notes": {
+    "140": "*Et in terra pax hominibus bonæ voluntatis.* (*Luc.* II.)",
+    "141": "*Martha, Martha, sollicita es, et turbaris erga plurima.* (*Luc.* X, 41.)"
+   }
+  },
+  {
+   "id": "tronson:patience-douceur",
+   "numero": "CCV",
+   "rang": 205,
+   "titre": "De la douceur chrétienne.",
+   "groupe": "Patience et douceur",
+   "serie": "De la douceur chrétienne.",
+   "colonnes": "867-869",
+   "adoration": "Adorons Notre-Seigneur sous cette aimable qualité d'Agneau de Dieu que saint Jean lui donne : *Ecce Agnus Dei* (*Joan.* I, 29) ; et que lui-même a voulu prendre, pour nous faire connaitre son extrême douceur : *Ego quasi Agnus mansuetus.* (*Jerem.* XI, 19.) Cette vertu a paru en lui avec éclat durant sa vie, elle a été admirée par ses ennemis dans sa passion, et elle a fait l'étonnement de tout le monde dans le temps de sa mort. Profitons de cet exemple et de l'avis qu'il nous donne de le suivre : *Discite a me, quia mitis sum et humilis corde.* (*Matth.* XI, 29.)",
+   "intro_questions": "Ceux qui ont la douceur chrétienne, répriment tellement tous les mouvements de la colère, qu'ils ne s'y laissent jamais aller, non pas même par surprise.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Ils ne donnent nulle marque d'impatience ni d'emportement ; ils ne s'arrêtent point à ces ombrages ni à ces soupçons qui engendrent le dépit et le chagrin ; et ils ne donnent nul accès à tous ces mouvements qui portent dans le cœur le fiel et l'amertume."
+    },
+    {
+     "n": 2,
+     "corps": "Ils ne sont point de ces gens délicats qui se font peine de tout, ni de ces esprits aigres qui, pour un rien, se laissent aller à la froideur et à l'aversion, et quelquefois même au ressentiment et à la vengeance."
+    },
+    {
+     "n": 3,
+     "corps": "Ils ne savent ce que c'est que d'user de réparties brusques et piquantes, et beaucoup moins de reproches et de menaces."
+    },
+    {
+     "n": 4,
+     "corps": "Ils pardonnent aisément et se réconcilient sans peine."
+    },
+    {
+     "n": 5,
+     "corps": "Ils évitent, autant qu'ils peuvent, toutes sortes de contentions et de disputes ; ils défèrent volontiers aux sentiments des autres, et ils ne les contredisent jamais ; et si quelquefois ils sont obligés de le faire, c'est toujours avec une grande douceur."
+    },
+    {
+     "n": 6,
+     "corps": "Quelque antipathie et quelque opposition qu'ils sentent pour leurs frères, ils ne les rebutent point, ils les écoutent volontiers, ils leur font toujours un bon accueil."
+    },
+    {
+     "n": 7,
+     "corps": "Ils ne parlent jamais rudement, non pas même lorsqu'ils doivent corriger et reprendre, si ce n'est qu'ils aient vu que la douceur est inutile ; et encore dans ces circonstances, leur réprimande est toujours tempérée par tant de douceur, qu'elle se ressent plus de la bonté d'un père que de la sévérité d'un maître."
+    },
+    {
+     "n": 8,
+     "corps": "Enfin, ils sont civils, affables, complaisants, honnêtes, officieux ; et s'ils ont de la dureté et de la rigueur, ce n'est que pour eux-mêmes."
+    }
+   ],
+   "resolution": "Mon Dieu, quand on lit dans l'Ecriture sainte le bon accueil que reçoivent de vous ceux qui sont doux et débonnaires, les soins que vous en prenez, les faveurs que vous leur faites, et la gloire que vous leur promettez ; il est aisé de connaitre l'estime que vous avez pour cette vertu, et le cas que nous en devons faire. Bénissez, ô mon Dieu, la résolution que nous faisons de la pratiquer fidèlement, et agréez que, pour obtenir cette grâce, nous nous adressions, avec toute l'Eglise, à la Mère de miséricorde et de douceur, la très-sainte Vierge :\n\nVirgo singularis,\nInter omnes mitis,\nNos culpis solutos,\nMites fac et castos.\n(*Hymn. Eccl.*)",
+   "notes": {},
+   "apres_questions": "Examinons si nous avons ces marques de la douceur chrétienne."
+  },
+  {
+   "id": "tronson:paresse-tiedeur",
+   "numero": "CCVI",
+   "rang": 206,
+   "titre": "De la tiédeur.",
+   "groupe": "Oisiveté et tiédeur",
+   "serie": "De la tiédeur.",
+   "colonnes": "869-870",
+   "adoration": "Adorons les sentiments du cœur de Jésus, exprimés dans ces terribles paroles : *Je désirerais que vous fussiez ou froid ou chaud ; mais parce que vous êtes tiède, je suis prêt à vous vomir de ma bouche* [142]. Quel sujet de crainte pour les âmes tièdes ! Dieu menace de les vomir, c'est-à-dire qu'elles lui font mal au cœur, qu'il les rejettera, et qu'il sera ensuite très-difficile qu'il les reprenne, comme il est très-difficile qu'on reprenne les aliments qu'on a une fois vomis. Craignons beaucoup un état si funeste.",
+   "intro_questions": "Examinons si nous ne sommes point de ces personnes tièdes que Dieu menace de vomir.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "Une personne tiède est celle qui n'est ni absolument bonne ni absolument mauvaise. Elle n'est pas assez bonne pour être dans toute la perfection que demande son état ; mais aussi elle n'est pas assez méchante, qu'elle ait perdu la conscience, et qu'elle veuille se laisser aller à de grands crimes."
+    },
+    {
+     "n": 2,
+     "corps": "Elle se donne bien de garde de jurer, de dérober, de calomnier ; elle abhorre l'impudicité, l'ivrognerie et tous les péchés mortels ; mais pour une légère médisance, pour une petite raillerie, pour tout ce qui ne sera que péché véniel, elle n'en fait pas grand scrupule, et elle s'y laisse aisément aller, parce qu'elle ne veut pas se contraindre."
+    },
+    {
+     "n": 3,
+     "corps": "Comme elle borne ordinairement sa perfection, elle se met peu en peine d'y faire beaucoup de progrès ; elle néglige les petites choses, elle ne tient nul compte des avis qu'on lui donne de s'avancer ; et comme s'il n'y avait rien à craindre pour son salut, elle demeure en paix dans son état, parce qu'elle n'y voit pas de grands déréglements."
+    },
+    {
+     "n": 4,
+     "corps": "Elle s'applique assez souvent à des exercices de piété, elle entend la sainte Messe, elle communie, elle fait oraison, elle y prend quelquefois de grandes résolutions, que même elle exécute par intervalle ; mais elle a ses inclinations et ses fantaisies qu'elle suit assez volontiers, et qu'elle se soucie fort peu de mortifier, à moins qu'il n'y aille de sa damnation."
+    },
+    {
+     "n": 5,
+     "corps": "Elle est humble quand on ne la méprise point, douce et affable pour ceux qui reviennent à son humeur, patiente quand il n'y a rien à souffrir, obéissante pourvu qu'on ne lui ordonne que ce qu'elle veut ; elle dévore quand elle lit un bon livre qui lui plaît et qui lui fait éprouver quelque attrait intérieur de piété ; elle témoigne alors qu'elle aime Dieu, par des soupirs, par de belles paroles, par des affections tendres ; mais si on la méprise, si on lui résiste, si elle est incommodée, si elle a quelques dégoûts, on voit qu'elle n'a ni humilité, ni douceur, ni patience, ni charité."
+    },
+    {
+     "n": 6,
+     "corps": "Enfin, sans vouloir être ni hypocrite ni dissimulée, elle tient une conduite qui ne laisse pas de lui donner la réputation d'être dévote et spirituelle, quoiqu'elle n'en ait que l'apparence, et qu'elle ne le soit nullement en effet : *Habentes speciem quidem pietatis, veritatem autem ejus abnegantes.* (*II Tim.* III, 5.)"
+    }
+   ],
+   "resolution": "Mon Dieu, puisque être tiède à votre service, c'est être dans un état qui est si odieux, si périlleux pour l'âme, et qui est la source de toutes sortes de malheurs [142*] ; allumez le feu de votre divin amour dans nos âmes, afin que la tiédeur étant bannie pour jamais, nous soyons en état de vous servir avec toute la ferveur que désire l'Apôtre : *Spiritu ferventes, Domino servientes.* (*Rom.* XII, 11.)",
+   "notes": {
+    "142": "*Utinam frigidus esses aut calidus, sed quia tepidus es, et nec frigidus nec calidus, incipiam te evomere ex ore meo.* (*Apoc.* III, 15.)",
+    "142*": "Deo vomitum provocat… Res plena miseriæ, et inferno proxima. (S. Bern., *Serm. de Ascens.*)"
+   },
+   "apres_questions": "Examinons par ces marques, si nous n'avons point été jusqu'à cette heure dans ce malheureux état de tiédeur."
+  }
+ ]
+}

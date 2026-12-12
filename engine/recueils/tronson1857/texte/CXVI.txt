@@ -1,0 +1,17 @@
+#id CXVI
+#col 748-749
+#serie VIIᵉ de la charité envers le prochain.
+#titre Que nous devons entretenir l'union entre nos frères.
+@P1 Adorons Notre-Seigneur Jésus-Christ, sous cette mystérieuse qualité, que l'Apôtre lui donne, de pierre angulaire [96]. C'est lui qui unit les choses les plus divisées : le ciel avec la terre, les Juifs avec les gentils, et qui réconcilie les ennemis les plus aigris et les plus passionnés. C'est un roi qui ne veut point de trouble ni de partialité dans ses Etats : *Rex pacificus.* C'est un père de famille, qui veut la paix et la concorde dans sa maison [97]. C'est un chef qui ne veut point de division entre ses membres. *Multa quidem membra, unum autem corpus : singuli autem alter alterius membra.* (*I Cor.* XII, 20 seq.)
+@P2 Examinons si nous contribuons, autant qu'il nous est possible, à entretenir la paix et l'union entre nos frères.
+@Q Lorsque nous remarquons qu'il y a quelque froideur entre eux, travaillons-nous à les réunir et à les réconcilier, et nous appliquons-nous particulièrement à en rechercher les moyens !
+@Q Quand ils nous communiquent les peines qu'ils ont les uns contre les autres, tâchons-nous de dissiper leurs soupçons, de guérir leur défiance, d'apaiser doucement leurs plaintes ?
+@Q Au lieu de profiter de cette ouverture de cœur qu'ils ont pour nous, et de nous en servir pour les adoucir, n'avons-nous point, par notre silence ou quelquefois même par quelque mot de complaisance pour eux, approuvé leurs peines et nourri leurs petites aversions ?
+@Q N'avons-nous point été assez malheureux pour semer la discorde entre nos frères : ce qui est un crime énorme et détestable devant Dieu ? *Dominus detestatur eum qui seminat discordias.* (*Prov.* VI, 19.)
+@Q Ne nous sommes-nous point laissés aller quelquefois par légèreté, par indiscrétion, ou par une certaine démangeaison de parler, à faire des rapports qui ont été causes de grandes divisions ; et si par malheur cela nous est arrivé, avons-nous tâché d'y remédier avec la sincérité, la promptitude et la prudence que demande un véritable repentir ?
+@Q N'avons-nous point même donné lieu, par notre mauvais exemple, à cet esprit de division, ne voulant rien souffrir des autres, nous choquant de la moindre parole, nous offensant pour le plus petit manquement, et ne nous reconciliant qu'avec peine ?
+@Q Enfin, comme de vrais enfants de Dieu, avons-nous tellement aimé la paix, que non contents de l'avoir en nous-mêmes et avec les autres, nous ayons tâché de répandre partout ce même esprit de paix ? *Beati pacifici, quoniam filii Dei vocabuntur.* (*Matth.* V, 9.)
+@P3 Mon Dieu, qui n'êtes pas un Dieu de dissension, mais un Dieu de paix ; vous, ô mon Dieu, que les saints appellent *Amator pacis, Inhabitator pacis, Auctor pacis* [98], donnez-nous quelque part à ces glorieuses qualités ; afin que n'aimant rien tant que la paix, la portant toujours avec nous, et la procurant partout, nous nous rendions dignes de la promesse de votre Apôtre : *Pacem habete, et Deus pacis et dilectionis erit vobiscum.* (*II Cor.* XIII, 11.)
+@N 96 *Lapis angularis… Qui facit utraque unum.* (*Ephes.* II, 14.)
+@N 97 *Qui habitare facit unius moris (unanimes) in domo.* (*Psal.* LXVII, 7.)
+@N 98 *Non enim est dissensionis Deus, sed pacis.* (*I Cor.* XIV, 33.)

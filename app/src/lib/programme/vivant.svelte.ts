@@ -11,6 +11,7 @@ import { chargerProgramme } from './charger.ts';
 import { chargerClassements, chargerCycles, chargerVocabulaire } from './dimensions.ts';
 import { journee } from './journee.ts';
 import { datesDuProfil } from './quand.ts';
+import { combatDuJour, type CombatExamen } from '../examen/carnet.ts';
 import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Vocabulaire } from './types.ts';
 
 export function journeeVivante(date: () => string) {
@@ -36,6 +37,8 @@ export function journeeVivante(date: () => string) {
 	// dates du profil spirituel (baptême…) : ancres `{ profil }` des dévotions à jours comptés
 	const fetes = vivantSelon(() => () => db.fetes.toArray(), [] as FetePerso[]);
 	const profil = $derived(datesDuProfil(fetes.v));
+	// examen particulier : ses insertions n'entrent dans la journée que si un combat est en cours ce jour-là
+	const examens = vivantSelon(() => () => db.examens.toArray(), [] as CombatExamen[]);
 	const parId = $derived(new Map(textes.v.filter((t) => !t.supprimeLe).map((t) => [t.id, t])));
 	const corps = (id: string) => parId.get(id)?.corps;
 	const dimensions = (id: string) => {
@@ -46,7 +49,18 @@ export function journeeVivante(date: () => string) {
 		const d = date();
 		if (!programme || !textes.v.length) return null;
 		const j = jour?.date === d ? jour : { date: d };
-		return journee(programme, { jour: j, pratiques: pratiques.v, corps, reglages: reglages.v, cycles, dimensions, vocabulaire, profil });
+		const examenActif = !!combatDuJour(examens.v, d);
+		return journee(programme, {
+			jour: j,
+			pratiques: pratiques.v,
+			corps,
+			reglages: reglages.v,
+			cycles,
+			dimensions,
+			vocabulaire,
+			profil,
+			examenActif
+		});
 	});
 	return {
 		get jr() {

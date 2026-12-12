@@ -1,0 +1,34 @@
+[
+ {
+  "id": "manuel1813:examen",
+  "titre": "L'Examen, sixième remède contre la rechute (Manuel du chrétien)",
+  "partie": "Examen particulier",
+  "categorie": "",
+  "usage": "L'examen particulier pour les fidèles : un demi-quart d'heure le soir sur une seule mauvaise habitude, deux fois par jour (midi et soir) quand on y est fort sujet ; actes de contrition, petite pénitence, résolution renouvelée.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel du chrétien, où l'on trouve tout ce qui est nécessaire pour s'instruire de sa religion et se sanctifier, Section I, chap. III, art. II, « VI. Remède. L'Examen »",
+   "edition": "Première édition faite à Québec sur celle de Toulouse de 1793, Québec, Nouvelle Imprimerie, 1813 ; approbation de l'évêque de Québec du 22 juin 1813 ; scan archive.org (Université de Toronto)",
+   "page": "228-229 (vues n253-n254)",
+   "url": "https://archive.org/details/manuelduchrtieno00unse"
+  },
+  "latin": "",
+  "fichiers": ["examen.md"]
+ },
+ {
+  "id": "manuel1813:penitences-conditionnelles",
+  "titre": "Les pénitences conditionnelles, septième remède contre la rechute (Manuel du chrétien)",
+  "partie": "Examen particulier",
+  "categorie": "",
+  "usage": "Pénitences qu'on se fixe d'avance en cas de chute, ou dès que la tentation se présente ; faire le contraire de ce que la tentation inspire. À joindre à la résolution de l'examen particulier.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Manuel du chrétien, où l'on trouve tout ce qui est nécessaire pour s'instruire de sa religion et se sanctifier, Section I, chap. III, art. II, « VII. Remède. Les Pénitences conditionnelles »",
+   "edition": "Première édition faite à Québec sur celle de Toulouse de 1793, Québec, Nouvelle Imprimerie, 1813 ; approbation de l'évêque de Québec du 22 juin 1813 ; scan archive.org (Université de Toronto)",
+   "page": "229-230 (vues n254-n255)",
+   "url": "https://archive.org/details/manuelduchrtieno00unse"
+  },
+  "latin": "",
+  "fichiers": ["penitences-conditionnelles.md"]
+ }
+]

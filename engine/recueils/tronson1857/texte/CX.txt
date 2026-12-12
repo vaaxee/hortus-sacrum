@@ -1,0 +1,20 @@
+#id CX
+#col 740-741
+#serie Iᵉʳ de la charité envers le prochain.
+#titre Que nous devons l'aimer comme nous-mêmes.
+@P1 Adorons la sagesse infinie de notre Dieu qui paraît avec éclat dans la manière dont il nous ordonne de nous aimer les uns les autres. Il sait les grands avantages que nous devons tirer de cet amour ; mais comme il prévoit que la chair et le démon feront tous leurs efforts pour le détruire, ou du moins pour le diminuer beaucoup en nous, non-seulement il nous en fait un commandement exprès, mais il veut encore que l'amour que nous avons pour nous-mêmes soit la règle de celui que nous aurons pour le prochain.
+@P1 *Diliges*, dit-il, *proximum tuum sicut teipsum.* (*Matth.* XXII, 39.) Rendons nos hommages à ce Dieu de bonté et d'amour.
+@P2 Examinons si nous avons aimé notre prochain comme nous-mêmes.
+@Q Sommes-nous entrés cordialement dans tous ses intérêts, et en avons-nous fait nos propres affaires ?
+@Q Nous sommes-nous réjouis de ses avantages, et avons-nous pris autant de part aux biens qui lui arrivent, que s'ils nous arrivaient à nous-mêmes ?
+@Q Avons-nous été aussi sensibles à ses maux et à ses déplaisirs, que nous le sommes à nos propres afflictions ?
+@Q Prenons-nous autant de soin de lui que nous en prenons de nous-mêmes ? Cherchons-nous les moyens de le pouvoir secourir ? Le prévenons-nous dans ses besoins ? Sommes-nous toujours prêts à lui rendre service ?
+@Q Avons-nous pour lui, dans nos conversations, dans nos emplois, dans nos affaires, et dans toutes les rencontres où nous sommes obligés d'agir avec lui, une grande déférence, une complaisance chrétienne, et évitons-nous avec soin tout ce qui lui peut déplaire ?
+@Q Sa réputation nous est-elle aussi chère que la nôtre ? Avons-nous eu soin, toutes les fois que nous le pouvions faire sans manquer à notre devoir, de couvrir ses fautes, de les excuser, de les diminuer, et d'en détourner le discours quand les autres en parlaient ?
+@Q Nous intéressons-nous avec charité et avec zèle à sa santé et à tout ce qui le regarde ?
+@Q Avons-nous à cœur son salut ; faisons-nous des vœux et des prières en sa faveur ; versons-nous des larmes sur les fautes et sur les péchés qu'il commet ; voyons-nous avec joie les grâces qu'il reçoit, et la fidélité qu'il y apporte ?
+@Q Enfin, avons-nous suivi ces deux grandes règles que nous donne l'Ecriture : Ne faites point à autrui ce que vous ne voudriez pas vous être fait, et faites-lui ce que vous voudriez qu'il vous fît ?
+@Q+ *Quod ab alio oderis fieri tibi, vide ne tu alteri aliquando facias.* (*Tob.* IV, 16.)
+@Q+ *Prout vultis ut faciant vobis homines, et vos facite illis similiter.* (*Luc.* VI, 31.)
+@P3 Mon Dieu, que ce que dit l'Ecriture sainte de l'amour de Jonathas pour David, nous exprime bien la manière dont vous voulez que nous aimions le prochain ! Le cœur de Jonathas était collé au cœur de David, et il l'aimait comme son âme [89]. C'est ainsi que nous voulons désormais aimer notre prochain : nous vous en demandons très-humblement la grâce, ô mon Dieu, et nous vous la demandons par le grand amour que vous avez eu vous-même pour nous.
+@N 89 *Anima Jonathæ conglutinata est animæ David, et dilexit eum Jonathas quasi animam suam.* (*I Reg.* XVIII, 1.)

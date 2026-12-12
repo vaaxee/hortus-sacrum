@@ -1,0 +1,43 @@
+# Tronson, Examens particuliers (Migne, 1857, t. II, archive.org uvrescompltesd02tron), examens CXXV-CXXXII (humilité
+# I-VIII), col. 760-770, vues n387-n392. Lecture A archive.org, lecture B Tesseract 5 par colonne, écarts tranchés sur
+# l'image. Règle commune : une lettre abîmée à l'impression est rétablie ; une vraie coquille est gardée.
+# col. | forme A | forme B | retenue | raison
+760 | serm. 4 | serm. 4 | serm. 1 | image (zoom)
+761 | l'acquérir. | idem | l'acquérir. | point final au lieu de « ? », tel qu'imprimé (zoom)
+761 | Math. xx, 29 | Math. xx, 29 | Matth. XI, 29 | image
+761 (note 103) | Psal. cxxxvii, 6 | cxxxvu | CXXXVII, 6 | image (zoom)
+762 (note 104) | Luc. i, 43 | 1, 48 | I, 48 | image (zoom à 4×) : 8
+762 (note 104) | Humilitate concepit. | idem | en romain | tel qu'imprimé (zoom)
+762 | I Petr. v, 5 | 1 Petr. v, 5 | I Petr. V, 5 | image (zoom) : 5 à hampe
+762 | Perr. Bles. | Perr. | Petr. Bles. | image
+763 | Psal. xxxviii, 6 | xxxvur | XXXVIII, 6 | image
+763 | II Cor. iii, 5 | 1, 5 | III, 5 | image (zoom)
+763 | S. Ame. | S. Ame. | S. Ambr. | image (zoom)
+763 | célébre | célébre | célèbre | image
+763 | cœcus | cœcus | cæcus | image (zoom à 3×) : æ italique
+763 | Apoc. iii, 17 | 11, 17 | III, 17 | image (zoom)
+763 | Soliloq., lib. 1 | lib. 1 | lib. II | image (zoom)
+763 (note 105) | Conc. Arausic, 11, €. 22 | idem | Conc. Arausic. II, c. 22 | image (zoom)
+764 | S. Aur. / S. Icxar. | idem | S. Ambr. / S. Ignat. | image
+765 | d'avantage | idem | d'avantage | tel qu'imprimé (zoom)
+765 | Mich. vi, 14 | idem | VI, 14 | image (zoom)
+765 | grèce, à mon | idem | grâce, ô mon | image
+765 | œstimatio | œstimatio | æstimatio | image (zoom à 3×) : æ italique
+765 | De imit. Christ, lib. 11, C. 8 | idem | *De imit. Christ.*, lib. III, c. 8 | image
+765 | a-til | a-til | a-t-il | image (zoom) : trait d'union bas
+765 | tes lui donne, | idem | les lui donne. | image (zoom)
+765 (note 106) | iifirmita-tibus | idem | infirmitatibus | image (zoom) : n abîmé
+766 | Bonum mihi auia | idem | quia | image (zoom) : q dont la queue manque, lettre abîmée
+766 | Psal. cxviii, 17 | exvim, 17 | CXVIII, 17 | tel qu'imprimé (zoom) : coquille de l'édition pour 71, gardée
+766 | Troisième point. Mon Dieu | idem | — | sans tiret dans l'imprimé ; les intitulés des points ne sont pas transcrits
+766 | serm. 2 in Nat. Dom. | idem | serm. 2 | image (zoom)
+767 | lib. 5, cap. 2 | lib. 5 | lib. I, cap. 2 | image (zoom)
+768 | Isa. in, 2 | Isa. in | Isa. LIII, 2 | image (zoom)
+768 | lib. L, hom. 40, c. 4 | idem | lib. L, hom. 40, c. 4 | image (zoom)
+769 | prœdicari | prœdicari | prædicari | image (zoom à 3×) : æ italique
+769 | serm. 16 in Cant. | idem | 16 | image
+769 (note 107) | Qu / omodo | idem | Quomodo | mot coupé par la gouttière ; ligne lue sur la page entière (zoom)
+769 | Hebr. xu, 2 | idem | XII, 2 | image
+770 | Imit. Chr., lib. x, c. 2 | mit. Ghr. | lib. I, c. 2 | image
+770 | Deuxième point. — Mon Dieu, bénissez | idem | troisième point | l'édition imprime « Deuxième point » pour le troisième : coquille ; donné comme résolution
+770 | Ibant gaudentes…. | idem | quatre points, tel qu'imprimé | image (zoom)
