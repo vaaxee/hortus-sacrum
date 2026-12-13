@@ -13,9 +13,38 @@
 	let { children } = $props();
 	let pret = $state(false);
 	let erreur = $state('');
+	let nouvelleVersion = $state(false);
+
+	/**
+	 * Mise à jour : le service worker sert d'abord la version gardée sur l'appareil (hors ligne), et la nouvelle s'installe
+	 * en arrière-plan. Quand elle prend la main, l'app se recharge d'elle-même si elle vient de s'ouvrir ou est cachée ;
+	 * sinon un bandeau propose de recharger (jamais au milieu d'une saisie). À chaque retour sur l'app, on vérifie.
+	 */
+	function suivreLesMisesAJour() {
+		if (!('serviceWorker' in navigator)) return;
+		const ouverture = Date.now();
+		const avaitUneVersion = !!navigator.serviceWorker.controller;
+		let fait = false;
+		navigator.serviceWorker.addEventListener('controllerchange', () => {
+			if (!avaitUneVersion || fait) return;
+			fait = true;
+			if (Date.now() - ouverture < 20_000 || document.visibilityState === 'hidden') location.reload();
+			else nouvelleVersion = true;
+		});
+		const verifier = () =>
+			navigator.serviceWorker
+				.getRegistration()
+				.then((r) => r?.update())
+				.catch(() => undefined);
+		document.addEventListener('visibilitychange', () => {
+			if (document.visibilityState === 'visible' && navigator.onLine) verifier();
+		});
+		if (navigator.onLine) verifier();
+	}
 
 	onMount(async () => {
 		initialiserApparence();
+		suivreLesMisesAJour();
 		// demander au navigateur de ne pas effacer l'app et ses données quand la place manque : sur un téléphone sans
 		// réseau, le cache est la seule copie des prières
 		navigator.storage?.persist?.().catch(() => false);
@@ -71,6 +100,11 @@
 		<a class="profil-haut" href="/profil" aria-label="Profil et réglages" class:actif={profilActif}><Icone nom="profil" taille={22} /></a>
 		<div class="contenu">
 			{#if erreur}<p class="page erreur" role="alert">{erreur}</p>{/if}
+			{#if nouvelleVersion}
+				<p class="page nouvelle-version" role="status">
+					Une nouvelle version de l’app est prête. <button class="brut" onclick={() => location.reload()}>Recharger</button>
+				</p>
+			{/if}
 			{#if pret}{@render children()}{/if}
 		</div>
 	</div>
@@ -96,6 +130,14 @@
 </div>
 
 <style>
+	.nouvelle-version {
+		font-family: var(--hs-interface);
+		font-size: var(--hs-t0);
+	}
+	.nouvelle-version button {
+		text-decoration: underline;
+		color: inherit;
+	}
 	.barre-etat {
 		position: fixed;
 		top: 0;
