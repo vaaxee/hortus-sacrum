@@ -11,7 +11,10 @@
 	import {
 		actif,
 		archives,
+		avancement,
 		comparaisons,
+		DUREE_PAR_DEFAUT,
+		DUREES,
 		derniersJours,
 		questionsRetenues,
 		semaines,
@@ -20,7 +23,7 @@
 	} from '#lib/examen/carnet.ts';
 	import Compteur from '#lib/examen/Compteur.svelte';
 	import { ancreNote, chargerExamens, pagesMethode, rendreExamen, parGroupe, type ExamenLivre } from '#lib/examen/donnees.ts';
-	import { commencerCombat, compter, reglerCombat, terminerCombat } from '#lib/examen/stockage.ts';
+	import { commencerCombat, compter, prolongerCombat, reglerCombat, terminerCombat } from '#lib/examen/stockage.ts';
 	import { dateCourte, dateLongue, enClair } from '#lib/examen/textes.ts';
 	import { lireTemperament, NOMS, NOTE_TEMPERAMENT, suggestions } from '#lib/examen/temperaments.ts';
 	import type { NoteJour } from '#lib/types.ts';
@@ -79,6 +82,8 @@
 	let cochees = $state<Set<number>>(new Set());
 	let maResolution = $state(false);
 	let resolutionPerso = $state('');
+	/** Semaines pendant lesquelles garder le même examen. */
+	let duree = $state<number>(DUREE_PAR_DEFAUT);
 	let message = $state('');
 	$effect(() => {
 		const e = choisi;
@@ -95,6 +100,7 @@
 		);
 		maResolution = !!c && 'perso' in c.resolution;
 		resolutionPerso = c && 'perso' in c.resolution ? c.resolution.perso : '';
+		duree = c?.semaines ?? DUREE_PAR_DEFAUT;
 		message = '';
 	});
 	function basculer(n: number) {
@@ -111,12 +117,12 @@
 
 	async function commencer() {
 		if (!choisi || !pret) return;
-		await commencerCombat({ examenId: choisi.id, questions: selection(), resolution: resolution() }, aujourdhui);
+		await commencerCombat({ examenId: choisi.id, questions: selection(), resolution: resolution(), semaines: duree }, aujourdhui);
 		await goto('/examen#suivi', { replaceState: true });
 	}
 	async function enregistrer() {
 		if (!enCours || !pret) return;
-		await reglerCombat(enCours.id, { questions: selection(), resolution: resolution() });
+		await reglerCombat(enCours.id, { questions: selection(), resolution: resolution(), semaines: duree });
 		message = 'Choix enregistrés.';
 	}
 	async function terminer() {
@@ -129,6 +135,8 @@
 	const ancre = (e: ExamenLivre, n: string) => ancreNote(e.id, n);
 
 	// ------------------------------------------------------------------ carnet
+	const ou = $derived(enCours ? avancement(enCours, aujourdhui) : undefined);
+	const enSemaines = (n: number) => `${n} semaine${n > 1 ? 's' : ''}`;
 	const jours = $derived(enCours ? derniersJours(enCours, aujourdhui) : []);
 	const lesSemaines = $derived(enCours ? semaines(enCours, aujourdhui).reverse() : []);
 	const cmp = $derived(enCours ? comparaisons(enCours, aujourdhui) : undefined);
@@ -214,6 +222,17 @@
 
 			{@render notes(choisi)}
 
+			<h3 class="pc">Durée</h3>
+			<p class="petit">Le même examen chaque jour, pendant :</p>
+			<div class="segments" role="radiogroup" aria-label="Durée">
+				{#each DUREES as n (n)}
+					<button class="bouton" role="radio" aria-checked={duree === n} class:actif={duree === n} onclick={() => (duree = n)}
+						>{enSemaines(n)}</button
+					>
+				{/each}
+			</div>
+			<p class="petit">À la fin, vous choisirez de continuer une semaine de plus ou de passer à un autre examen.</p>
+
 			<div class="rangee actions">
 				{#if enCours?.examenId === choisi.id}
 					<button class="principal" disabled={!pret} onclick={enregistrer}>Enregistrer les choix</button>
@@ -239,7 +258,34 @@
 					{#if examenEnCours}<a href="/examen?examen={encodeURIComponent(examenEnCours.id)}#choix">{examenEnCours.titre}</a>
 					{:else}Examen choisi{/if}
 				</p>
-				<p class="petit">Depuis le {dateLongue(enCours.debut)}.</p>
+				{#if ou}
+					<p class="petit avancement">
+						Semaine {ou.semaine} sur {ou.sur} · depuis le {dateLongue(enCours.debut)}, jusqu’au {dateLongue(ou.dernierJour)}.
+					</p>
+				{:else}
+					<p class="petit">Depuis le {dateLongue(enCours.debut)}.</p>
+				{/if}
+				{#if ou?.atteint}
+					<div class="echeance" role="status">
+						<p class="petit">
+							La durée prévue ({enSemaines(ou.sur)}) est atteinte depuis le {dateLongue(ou.dernierJour)}. Le même examen continue tant que
+							vous ne changez pas.
+						</p>
+						<div class="rangee petite-rangee">
+							<button class="bouton" onclick={() => prolongerCombat(enCours.id, aujourdhui)}>Une semaine de plus</button>
+							<a class="bouton" href="#choisir">Choisir le suivant</a>
+						</div>
+					</div>
+				{:else if !ou}
+					<div class="echeance">
+						<p class="petit">Garder cet examen, à compter du {dateLongue(enCours.debut)}, pendant :</p>
+						<div class="rangee petite-rangee">
+							{#each DUREES as n (n)}
+								<button class="bouton" onclick={() => reglerCombat(enCours.id, { semaines: n })}>{enSemaines(n)}</button>
+							{/each}
+						</div>
+					</div>
+				{/if}
 				{#if 'perso' in enCours.resolution}
 					<div class="lecture resolution">{@html rendre(enCours.resolution.perso)}</div>
 				{:else if examenEnCours}
@@ -407,6 +453,11 @@
 	#suivi h3 {
 		margin: var(--hs-e5) 0 var(--hs-e2);
 		color: var(--hs-lapis);
+	}
+	.echeance {
+		margin: var(--hs-e3) 0;
+		padding-left: var(--hs-e3);
+		border-left: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
 	.statut,
 	.sujet {

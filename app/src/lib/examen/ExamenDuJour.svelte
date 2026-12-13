@@ -8,7 +8,7 @@
 	import { rendre } from '../markup.ts';
 	import type { MomentExamen } from '../programme/types.ts';
 	import { vivantSelon } from '../vivant.svelte.ts';
-	import { combatDuJour, comparaisons, questionsRetenues, type CombatExamen } from './carnet.ts';
+	import { avancement, combatDuJour, comparaisons, questionsRetenues, type CombatExamen } from './carnet.ts';
 	import Compteur from './Compteur.svelte';
 	import { chargerExamens, rendreExamen, type ExamenLivre } from './donnees.ts';
 	import { compter } from './stockage.ts';
@@ -32,6 +32,7 @@
 	);
 	const questions = $derived(examen && retenues ? examen.questions.filter((q) => retenues.valides.includes(q.n)) : []);
 	const cmp = $derived(combat ? comparaisons(combat, date) : undefined);
+	const ou = $derived(combat ? avancement(combat, date) : undefined);
 	const html = (s: string) => (examen ? rendreExamen(s, examen.id) : rendre(s));
 	const resolution = $derived(
 		!combat ? '' : 'perso' in combat.resolution ? rendre(combat.resolution.perso) : examen ? html(examen.resolution) : ''
@@ -49,7 +50,11 @@
 		<p class="sujet interface">
 			{#if examen}<a href="/examen">{examen.titre}</a>{:else}<a href="/examen">Examen choisi</a>{/if}
 			{#if examen}<span class="petit"> · {examen.groupe}</span>{/if}
+			{#if ou}<span class="petit"> · semaine {ou.semaine} sur {ou.sur}</span>{/if}
 		</p>
+		{#if ou?.atteint && moment === 'soir'}
+			<p class="petit">Durée prévue atteinte : <a href="/examen#suivi">continuer une semaine de plus ou choisir le suivant</a>.</p>
+		{/if}
 
 		{#if moment === 'matin'}
 			<p class="petit consigne">Aussitôt levé, se tenir en garde contre ce défaut tout le jour.</p>

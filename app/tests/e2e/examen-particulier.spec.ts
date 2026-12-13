@@ -27,9 +27,13 @@ test('choisir un examen, trois questions, ma résolution, compter midi et soir, 
 	await page.getByRole('radio', { name: 'Ma résolution' }).click();
 	await expect(page.getByRole('button', { name: 'Commencer cet examen' })).toBeDisabled();
 	await page.getByLabel('Ma résolution, en une ou deux phrases').fill('Ne rien dire des défauts d’autrui.');
+	// le même examen pendant trois semaines (deux par défaut)
+	await expect(page.getByRole('radio', { name: '2 semaines' })).toHaveAttribute('aria-checked', 'true');
+	await page.getByRole('radio', { name: '3 semaines' }).click();
 	await page.getByRole('button', { name: 'Commencer cet examen' }).click();
 
 	await expect(page.getByRole('heading', { name: 'En cours' })).toBeVisible();
+	await expect(page.getByText(/Semaine 1 sur 3/)).toBeVisible();
 	await expect(page.getByText('Ne rien dire des défauts d’autrui.')).toBeVisible();
 
 	// midi : dans l'Angélus ; soir : dans la prière du soir, avec les trois questions seulement

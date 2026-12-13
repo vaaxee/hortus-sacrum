@@ -16,7 +16,7 @@
 	import { occurrenceDu } from '#lib/pratiques.ts';
 	import type { Coche, Fait, FetePerso, NoteJour, Rang } from '#lib/types.ts';
 	import Icone from '#lib/design/Icone.svelte';
-	import { actif, type CombatExamen } from '#lib/examen/carnet.ts';
+	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
 	import { actionsDeGraces } from '#lib/anniversaires.ts';
 	import Accueil from '#lib/design/Accueil.svelte';
@@ -247,7 +247,10 @@
 	});
 	const examenEnCours = $derived.by(() => {
 		const c = actif(combatsExamen.v);
-		return c ? (titresExamens.get(c.examenId) ?? 'en cours') : undefined;
+		if (!c) return undefined;
+		const ou = avancement(c, iso(new Date()));
+		const titre = titresExamens.get(c.examenId) ?? 'en cours';
+		return ou ? `${titre} (${ou.atteint ? 'durée atteinte' : `semaine ${ou.semaine} sur ${ou.sur}`})` : titre;
 	});
 
 	// écran d'accueil : une fois par ouverture de l'app (mémorisé pour la session de l'onglet)

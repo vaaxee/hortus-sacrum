@@ -7,6 +7,8 @@
  * précédent, chaque semaine à la précédente.
  *
  * Un combat par examen choisi ; un seul actif à la fois, les autres archivés (`fin` rempli), jamais effacés sans le dire.
+ * Le même examen se garde plusieurs semaines (durée choisie au départ, 1 à 3) : à l'échéance, rien ne change seul ; l'app
+ * propose de continuer une semaine de plus ou de choisir le suivant.
  * Logique reprise de Temperamentum (src/examen/journal.ts), réécrite pour le modèle d'Hortus. Module pur : ni Dexie ni DOM.
  */
 
@@ -30,6 +32,8 @@ export interface CombatExamen {
 	debut: string;
 	/** Rempli à l'archivage. */
 	fin?: string;
+	/** Durée prévue en semaines (1 à 3 au choix, prolongeable) ; absente sur les combats d'avant ce réglage. */
+	semaines?: number;
 	comptes: Record<string, Compte>;
 	creeLe: string;
 	modifieLe: string;
@@ -168,6 +172,30 @@ export function combatDuJour(combats: CombatExamen[], date: string): CombatExame
 		.sort((a, b) => b.debut.localeCompare(a.debut) || b.creeLe.localeCompare(a.creeLe))[0];
 }
 
+/** Durées proposées au départ, en semaines. */
+export const DUREES = [1, 2, 3] as const;
+export const DUREE_PAR_DEFAUT = 2;
+const dureeValide = (n: number) => Math.min(52, Math.max(1, Math.round(n)));
+
+/** Où en est le combat par rapport à sa durée prévue ; undefined sans durée. `atteint` : la durée est écoulée. */
+export function avancement(
+	c: Pick<CombatExamen, 'debut' | 'semaines'>,
+	aujourdhui: string
+): { semaine: number; sur: number; dernierJour: string; atteint: boolean } | undefined {
+	if (!c.semaines) return;
+	const sur = c.semaines;
+	const dernierJour = decaler(c.debut, sur * 7 - 1);
+	const semaine = Math.floor(Math.max(0, ecart(c.debut, aujourdhui)) / 7) + 1;
+	return { semaine: Math.min(semaine, sur), sur, dernierJour, atteint: aujourdhui > dernierJour };
+}
+
+/** Une semaine de plus (ou une durée fixée, si le combat n'en avait pas : jusqu'à la fin de la semaine en cours). */
+export function prolonger(c: CombatExamen, aujourdhui: string, quand: string): CombatExamen {
+	const ecoulees = Math.floor(Math.max(0, ecart(c.debut, aujourdhui)) / 7) + 1;
+	const semaines = c.semaines ? Math.max(c.semaines, ecoulees - 1) + 1 : ecoulees;
+	return { ...c, semaines: dureeValide(semaines), modifieLe: quand };
+}
+
 /** Combats terminés, le plus récent d'abord. */
 export function archives(combats: CombatExamen[]): CombatExamen[] {
 	const a = actif(combats);
@@ -180,7 +208,7 @@ export function archives(combats: CombatExamen[]): CombatExamen[] {
  */
 export function commencer(
 	combats: CombatExamen[],
-	choix: { id: string; examenId: string; questions: number[]; resolution: Resolution },
+	choix: { id: string; examenId: string; questions: number[]; resolution: Resolution; semaines?: number },
 	aujourdhui: string,
 	quand: string
 ): { nouveau: CombatExamen; archives: CombatExamen[] } {
@@ -193,6 +221,7 @@ export function commencer(
 			examenId: choix.examenId,
 			questions,
 			resolution,
+			...(choix.semaines && { semaines: dureeValide(choix.semaines) }),
 			debut: aujourdhui,
 			comptes: {},
 			creeLe: quand,
@@ -227,5 +256,6 @@ export function valider(x: unknown): CombatExamen | undefined {
 	if (!c.resolution || typeof c.resolution !== 'object') return;
 	if (!('livre' in c.resolution) && typeof (c.resolution as { perso?: unknown }).perso !== 'string') return;
 	if (!c.comptes || typeof c.comptes !== 'object') return;
+	if (c.semaines !== undefined && !(Number.isInteger(c.semaines) && c.semaines >= 1)) return;
 	return c;
 }
