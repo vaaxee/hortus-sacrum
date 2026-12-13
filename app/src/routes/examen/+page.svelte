@@ -19,7 +19,7 @@
 		type CombatExamen
 	} from '#lib/examen/carnet.ts';
 	import Compteur from '#lib/examen/Compteur.svelte';
-	import { ancreNote, chargerExamens, rendreExamen, parGroupe, type ExamenLivre } from '#lib/examen/donnees.ts';
+	import { ancreNote, chargerExamens, pagesMethode, rendreExamen, parGroupe, type ExamenLivre } from '#lib/examen/donnees.ts';
 	import { commencerCombat, compter, reglerCombat, terminerCombat } from '#lib/examen/stockage.ts';
 	import { dateCourte, dateLongue, enClair } from '#lib/examen/textes.ts';
 	import { lireTemperament, NOMS, NOTE_TEMPERAMENT, suggestions } from '#lib/examen/temperaments.ts';
@@ -45,6 +45,18 @@
 
 	const METHODE = ['ignace:examen-particulier', 'ignace:quatre-additions', 'manuel1813:examen', 'manuel1813:penitences-conditionnelles'];
 	const methode = vivantSelon(() => () => db.textes.bulkGet(METHODE), [] as (Texte | undefined)[]);
+	// un texte de la méthode absent de la base (jamais livré sur cet appareil) se lit dans les données du site
+	let livresMethode = $state.raw<Texte[]>([]);
+	let livresDemandes = false;
+	$effect(() => {
+		if (livresDemandes || !methode.v.length || methode.v.every(Boolean)) return;
+		livresDemandes = true;
+		fetch('/data/prieres/sources.json')
+			.then((r) => (r.ok ? (r.json() as Promise<{ pieces: Texte[] }>) : { pieces: [] }))
+			.then((d) => (livresMethode = d.pieces.filter((t) => METHODE.includes(t.id))))
+			.catch(() => {});
+	});
+	const pagesDeLaMethode = $derived(pagesMethode(METHODE, methode.v, livresMethode));
 
 	// examens proposés d'abord selon le tempérament indiqué dans le Profil (décision du 11 déc., § 9.4)
 	const noteTemperament = vivantSelon(() => () => db.notes.get(NOTE_TEMPERAMENT), undefined as NoteJour | undefined);
@@ -317,14 +329,12 @@
 				<Ornement nom="grecque" />
 				<h2>La méthode</h2>
 			</div>
-			{#each methode.v as t (t?.id)}
-				{#if t}
-					<details class="methode">
-						<summary>{t.titre}</summary>
-						<div class="lecture">{@html rendre(t.corps)}</div>
-						<p class="seule petit"><a href="/prieres/{encodeURIComponent(t.id)}">sa source</a></p>
-					</details>
-				{/if}
+			{#each pagesDeLaMethode as { texte: t, enBase } (t.id)}
+				<details class="methode">
+					<summary>{t.titre}</summary>
+					<div class="lecture">{@html rendre(t.corps)}</div>
+					{#if enBase}<p class="seule petit"><a href="/prieres/{encodeURIComponent(t.id)}">sa source</a></p>{/if}
+				</details>
 			{/each}
 		</section>
 

@@ -77,3 +77,19 @@ export const avecAppels = (html: string, examenId: string) =>
 
 /** Texte de l'examen en HTML, avec ses appels de note (l'astérisque d'un appel n'ouvre pas d'italique). */
 export const rendreExamen = (s: string, examenId: string) => avecAppels(rendre(s.replace(/\[(\d+)\*\]/g, '[$1bis]')), examenId);
+
+/** Pages de la méthode à afficher, dans l'ordre de `ids` : le texte en base s'il y est (l'utilisateur a pu le
+ * supprimer : rien alors), sinon celui de data/prieres/sources.json (`livres`), marqué hors base (pas de lien vers sa
+ * page). Une page introuvable des deux côtés est omise : jamais d'élément vide dans la liste. */
+export function pagesMethode<T extends { id: string; supprimeLe?: string }>(
+	ids: readonly string[],
+	enBase: readonly (T | undefined)[],
+	livres: readonly T[]
+): { texte: T; enBase: boolean }[] {
+	return ids.flatMap((id, i): { texte: T; enBase: boolean }[] => {
+		const b = enBase[i];
+		if (b) return b.supprimeLe ? [] : [{ texte: b, enBase: true }];
+		const l = livres.find((x) => x.id === id);
+		return l ? [{ texte: l, enBase: false }] : [];
+	});
+}

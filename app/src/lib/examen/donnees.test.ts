@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { COLLECTIONS } from '../sync.ts';
-import { avecAppels, rendreExamen, sansAppels } from './donnees.ts';
+import { avecAppels, pagesMethode, rendreExamen, sansAppels } from './donnees.ts';
 
 const racine = new URL('../../../../', import.meta.url);
 const lire = (chemin: string) => readFileSync(new URL(chemin, racine), 'utf-8');
@@ -107,6 +107,19 @@ describe('particularités de l’édition', () => {
 		expect(e.groupe).toBe('Charité envers le prochain');
 		expect(Math.max(...examens.map((x) => x.rang))).toBe(e.rang);
 		expect(e.questions).toHaveLength(3);
+	});
+});
+
+describe('pages de la méthode', () => {
+	const ids = ['a', 'b', 'c', 'd'];
+	it('absentes de la base : lues dans les données du site, sans clé vide ni doublon', () => {
+		const r = pagesMethode(ids, [undefined, undefined, { id: 'c' }, { id: 'd', supprimeLe: 'x' }], [{ id: 'a' }, { id: 'b' }]);
+		expect(r.map((x) => [x.texte.id, x.enBase])).toEqual([
+			['a', false],
+			['b', false],
+			['c', true]
+		]);
+		expect(pagesMethode(ids, [undefined, undefined, undefined, undefined], [])).toEqual([]);
 	});
 });
 
