@@ -16,6 +16,8 @@
 	import { occurrenceDu } from '#lib/pratiques.ts';
 	import type { Coche, Fait, FetePerso, NoteJour, Rang } from '#lib/types.ts';
 	import Icone from '#lib/design/Icone.svelte';
+	import { actif, type CombatExamen } from '#lib/examen/carnet.ts';
+	import { chargerExamens } from '#lib/examen/donnees.ts';
 	import { actionsDeGraces } from '#lib/anniversaires.ts';
 	import Accueil from '#lib/design/Accueil.svelte';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
@@ -237,6 +239,17 @@
 	};
 	const estAujourdhui = $derived(date === iso(new Date()));
 
+	// accès direct à l'examen particulier : l'examen en cours, ou l'invitation à en choisir un
+	const combatsExamen = vivantSelon(() => () => db.examens.toArray(), [] as CombatExamen[]);
+	let titresExamens = $state.raw(new Map<string, string>());
+	$effect(() => {
+		chargerExamens().then((x) => (titresExamens = new Map((x?.examens ?? []).map((e) => [e.id, e.titre]))));
+	});
+	const examenEnCours = $derived.by(() => {
+		const c = actif(combatsExamen.v);
+		return c ? (titresExamens.get(c.examenId) ?? 'en cours') : undefined;
+	});
+
 	// écran d'accueil : une fois par ouverture de l'app (mémorisé pour la session de l'onglet)
 	let accueil = $state(false);
 	$effect(() => {
@@ -439,6 +452,11 @@
 			{#if !jr}
 				<p class="aide attente">Le programme du jour se prépare…</p>
 			{/if}
+			<p class="acces-examen">
+				<a href="/examen"
+					>{examenEnCours ? `Examen particulier : ${examenEnCours}` : 'Choisir son examen particulier (questions et résolution du jour)'}</a
+				>
+			</p>
 			{#each MOMENTS as [moment, nom] (moment)}
 				{@const elements = lignes.filter((l) => l.moment === moment)}
 				{#if elements.length || (moment === 'journee' && lectures.length)}
@@ -747,6 +765,12 @@
 	}
 	.note-jour textarea {
 		margin-bottom: var(--hs-e4);
+	}
+	.acces-examen {
+		margin: var(--hs-e3) 0;
+		font-family: var(--hs-interface);
+		font-size: var(--hs-t0);
+		letter-spacing: var(--hs-chasse-interface);
 	}
 	.regler {
 		margin: var(--hs-e2) 0 0;

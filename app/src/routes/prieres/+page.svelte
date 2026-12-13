@@ -108,6 +108,7 @@
 				{/each}
 			</span>
 			<span class="espace"></span>
+			<a class="bouton" href="/examen">L’examen particulier</a>
 			<a class="bouton principal" href="/prieres/nouveau">Ajouter une prière</a>
 		</div>
 		<div class="pastilles" role="group" aria-label="Thème">
