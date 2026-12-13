@@ -7,7 +7,8 @@
  * ch. II à V). Une pente est une inclination à surveiller, jamais une faute : rien n'est déduit du tempérament, et le
  * choix de l'examen reste libre. Seuls figurent les examens transcrits (data/examens/tronson.json). La précipitation et la
  * recherche du plaisir viennent en dernier, pour que la pente principale de chaque tempérament reste proposée d'abord ;
- * l'intempérance, qu'aucun tempérament ne signale chez Hock, ne propose rien.
+ * l'intempérance et la médisance, qu'aucun tempérament ne signale chez Hock, ne proposent rien (CLXVIII, CXVIII et
+ * le supplément XXXVI restent au libre choix).
  */
 import type { NoteJour } from '../types.ts';
 

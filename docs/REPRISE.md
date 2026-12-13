@@ -77,7 +77,7 @@ Tronson, t. II de Migne), lot 2 (CX-CXIX, charité envers le prochain) et lot 3 
 orgueil) faits, puis le lot 8 (12 déc. : CIV-CVI charité envers Dieu, CC oisiveté, CCIII emploi du temps, CCVI tiédeur,
 pour les pentes du flegmatique) et le lot 9 (12 déc. : CIII, CLIX-CLX, CXCV-CXCVI, CCIV, CCV, pour le bilieux et le
 mélancolique), enfin le lot 10 (12 déc. : CXXIII prudence, CLXI-CLXIII amour-propre et imagination, CLXV-CLXIX
-mortification des sens) : 46 examens dans `data/examens/tronson.json` (chaîne : vues archive.org, Tesseract par colonne, décisions
+mortification des sens) et le supplément XXXVI (13 déc. : médisance) : 47 examens dans `data/examens/tronson.json` (chaîne : vues archive.org, Tesseract par colonne, décisions
 sur l'image, `engine/recueils/tronson1857/`). Méthode d'Ignace (trad. Debuchy 1910, p. 31-34 : `ignace:examen-particulier`,
 `ignace:quatre-additions`) et *Manuel du chrétien* (Québec 1813, p. 228-230 : `manuel1813:examen`,
 `manuel1813:penitences-conditionnelles`) faits, dans `data/prieres/sources.json` (partie « Examen particulier »).
@@ -116,6 +116,8 @@ sens (sensualité, intempérance) ; à chaque lot, compléter `PENTES`.
 Recherche du plaisir ajoutées (en fin de liste), CXXIII jointe à l'Irrésolution, CLXI-CLXII à la Susceptibilité, CLXIII à
 l'Inconstance et à la Dissipation ; groupe `mortification` renommé « Mortification ». La table « défaut → examens » est
 entièrement transcrite ; l'Intempérance (aucun tempérament) ne propose rien.
+**Supplément XXXVI fait** (13 déc.) : médisance (`texte/S-XXXVI.txt`, `decisions_supplement.txt`) ; le Supplément garde sa
+numérotation (« XXXVI du Supplément », rang 1000 + n).
 
 ## Reste à faire
 

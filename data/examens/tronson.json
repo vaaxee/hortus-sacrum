@@ -2171,6 +2171,34 @@
     "142*": "Deo vomitum provocat… Res plena miseriæ, et inferno proxima. (S. Bern., *Serm. de Ascens.*)"
    },
    "apres_questions": "Examinons par ces marques, si nous n'avons point été jusqu'à cette heure dans ce malheureux état de tiédeur."
+  },
+  {
+   "id": "tronson:charite-medisance",
+   "numero": "XXXVI du Supplément",
+   "rang": 1036,
+   "titre": "Y éviter la médisance.",
+   "groupe": "Charité envers le prochain",
+   "serie": "IVᵉ des choses à éviter dans les récréations.",
+   "colonnes": "913-914",
+   "adoration": "Considérez les sentiments de Dieu à l'égard de la médisance, et adorez-le dans la haine qu'il fait paraître contre ceux qui sont coupables de ce vice : *Detractores Deo odibiles… maledici regnum Dei non possidebunt.* (*Rom.* I, 30 ; *I Cor.* VI, 10.) Adorez aussi les sentiments du cœur de Jésus à l'égard de ce vice ; et rendez-lui vos devoirs ordinaires, pour obtenir la grâce d'entrer dans ses dispositions.",
+   "intro_questions": "Examinez si vous n'êtes pas souvent coupable de médisance dans les récréations.",
+   "questions_numerotees": false,
+   "questions": [
+    {
+     "n": 1,
+     "corps": "N'y parlez-vous pas souvent des vices et des imperfections de votre prochain ? Ne prenez-vous pas du moins grand plaisir à en entendre parler ? N'allez-vous pas de même quelquefois jusqu'à les exagérer ?"
+    },
+    {
+     "n": 2,
+     "corps": "Ne cherchez-vous pas ordinairement la compagnie de ceux qui ont une langue envenimée, et qui ne passent guère de récréations sans donner quelque atteinte à la réputation de leurs frères ?"
+    },
+    {
+     "n": 3,
+     "corps": "Ne leur avez-vous pas même souvent applaudi ? Ne les avez-vous pas loués hautement, comme des gens de bonne humeur et de bonne compagnie ?"
+    }
+   ],
+   "resolution": "Mon Dieu, je sais combien la médisance vous est odieuse, et combien elle est contraire à l'esprit d'union et de charité, qui fait le caractère de vos vrais enfants. Mettez donc, je vous en supplie, une garde à ma bouche, et le sceau de la circonspection sur mes lèvres, afin que je ne les emploie jamais à des paroles de médisance : *Pone, Domine, custodiam ori meo, et ostium circumstantiæ labiis meis ; non declines cor meum in verba malitiæ.* (*Psal.* CXL, 3.)",
+   "notes": {}
   }
  ]
 }
