@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
 	actif,
 	ajouter,
+	avancement,
 	combatDuJour,
 	archives,
 	commencer,
@@ -11,6 +12,7 @@ import {
 	ecart,
 	jourPrecedent,
 	noter,
+	prolonger,
 	questionsRetenues,
 	semaines,
 	tendance,
@@ -203,5 +205,33 @@ describe('libellés', async () => {
 		expect(enClair('hausse')).toBe('plus de chutes');
 		expect(enClair('stable')).toBe('autant de chutes');
 		expect(enClair(null)).toBe('');
+	});
+});
+
+describe('durée : le même examen 1 à 3 semaines', () => {
+	it('se choisit au départ et se suit semaine par semaine', () => {
+		const { nouveau } = commencer([], { id: 'n', examenId: 'x', questions: [], resolution: { livre: true }, semaines: 3 }, '2026-12-13', Q);
+		expect(nouveau.semaines).toBe(3);
+		expect(avancement(nouveau, '2026-12-13')).toEqual({ semaine: 1, sur: 3, dernierJour: '2027-01-02', atteint: false });
+		expect(avancement(nouveau, '2026-12-20')?.semaine).toBe(2);
+		expect(avancement(nouveau, '2027-01-02')?.atteint).toBe(false);
+		expect(avancement(nouveau, '2027-01-03')).toMatchObject({ semaine: 3, atteint: true });
+	});
+	it('à l’échéance rien ne change seul ; « une semaine de plus » prolonge depuis aujourd’hui', () => {
+		const c = { ...vide('2026-12-01'), semaines: 1 };
+		expect(actif([c])).toBe(c);
+		expect(prolonger(c, '2026-12-08', Q).semaines).toBe(2);
+		// reprise longtemps après l'échéance : une semaine à partir de la semaine en cours
+		const p = prolonger(c, '2026-12-25', Q);
+		expect(avancement(p, '2026-12-25')?.atteint).toBe(false);
+		expect(avancement(p, '2026-12-25')?.dernierJour).toBe('2026-12-28');
+	});
+	it('sans durée (combats d’avant) : pas d’avancement ; une durée invalide est refusée à la relecture', () => {
+		expect(avancement(vide(), '2026-12-13')).toBeUndefined();
+		expect(
+			commencer([], { id: 'n', examenId: 'x', questions: [], resolution: { livre: true } }, '2026-12-13', Q).nouveau.semaines
+		).toBeUndefined();
+		expect(valider({ ...vide(), semaines: 2 })).toBeDefined();
+		expect(valider({ ...vide(), semaines: 0 })).toBeUndefined();
 	});
 });

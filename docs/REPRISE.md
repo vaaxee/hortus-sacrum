@@ -118,6 +118,10 @@ l'Inconstance et à la Dissipation ; groupe `mortification` renommé « Mortific
 entièrement transcrite ; l'Intempérance (aucun tempérament) ne propose rien.
 **Supplément XXXVI fait** (13 déc.) : médisance (`texte/S-XXXVI.txt`, `decisions_supplement.txt`) ; le Supplément garde sa
 numérotation (« XXXVI du Supplément », rang 1000 + n).
+**Durée de l'examen** (13 déc., demande de l'utilisateur : « choisir un examen qui reste le même 1 à 3 semaines au lieu de
+tous les jours ») : `semaines` sur le combat (1, 2 ou 3 au départ, 2 par défaut ; `avancement`, `prolonger` dans
+`carnet.ts`). À l'échéance rien ne change seul : « Une semaine de plus » ou « Choisir le suivant ». Les combats d'avant
+n'ont pas de durée : la page propose d'en fixer une.
 
 ## Reste à faire
 
