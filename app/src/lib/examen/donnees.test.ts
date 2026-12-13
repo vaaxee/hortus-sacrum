@@ -101,6 +101,13 @@ describe('particularités de l’édition', () => {
 		expect(od.notes['128']).toContain('Auximan.');
 		expect(od.adoration.split('\n\n')).toHaveLength(2);
 	});
+	it('le Supplément garde sa propre numérotation, après la suite principale', () => {
+		const e = examens.find((x) => x.id === 'tronson:charite-medisance')!;
+		expect(e.numero).toBe('XXXVI du Supplément');
+		expect(e.groupe).toBe('Charité envers le prochain');
+		expect(Math.max(...examens.map((x) => x.rang))).toBe(e.rang);
+		expect(e.questions).toHaveLength(3);
+	});
 });
 
 describe('méthode et page du Manuel (data/prieres/sources.json)', () => {

@@ -19,6 +19,8 @@ Un deuxième point sans numéros garde un élément par paragraphe imprimé : on
 Un dernier paragraphe imprimé sans numéro après des articles numérotés (« Enfin… ») prend le rang suivant, marqué
 sans_numero (le numéro n'est pas affiché). Des vers imprimés ligne à ligne s'écrivent dans un même paragraphe,
 séparés par « \\n » (retour à la ligne au rendu). Un appel peut porter l'astérisque de l'édition : [142*], @N 142*.
+Les examens du Supplément (numérotation propre, I à XXXIX) s'écrivent texte/S-<N>.txt : numéro « <N> du
+Supplément », rangés après la suite principale.
 """
 import json, pathlib, re
 
@@ -73,6 +75,8 @@ EXAMENS = [
     ('CCIV', 'paix-interieure'),
     ('CCV', 'patience-douceur'),
     ('CCVI', 'paresse-tiedeur'),
+    # Supplément aux examens particuliers (numérotation propre, I à XXXIX) : « S- » devant le numéro
+    ('S-XXXVI', 'charite-medisance'),
 ]
 GROUPES = {'dieu': 'Charité envers Dieu', 'charite': 'Charité envers le prochain', 'humilite': 'Humilité', 'orgueil': 'Orgueil',
            'paresse': 'Oisiveté et tiédeur', 'paix': 'Confiance et paix intérieure',
@@ -116,6 +120,7 @@ def lire(num, slug):
         else:
             raise SystemExit(f'{num} : balise inconnue {balise}')
     assert tete['id'] == num, num
+    supplement = num.startswith('S-')
     numerote = any(q['n'] for q in questions)
     if numerote:
         # un paragraphe sans numéro après les articles numérotés (« Enfin… ») prend le rang suivant, non affiché
@@ -131,8 +136,8 @@ def lire(num, slug):
     assert sorted(appels) == sorted(notes), f'{num} : appels {appels} / notes {list(notes)}'
     ex = {
         'id': f'tronson:{slug}',
-        'numero': num,
-        'rang': romain(num),
+        'numero': f'{num[2:]} du Supplément' if supplement else num,
+        'rang': 1000 + romain(num[2:]) if supplement else romain(num),
         'titre': tete['titre'],
         'groupe': GROUPES[slug.split('-')[0]],
         'serie': tete['serie'],

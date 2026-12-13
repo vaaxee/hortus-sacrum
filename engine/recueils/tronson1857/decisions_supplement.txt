@@ -1,0 +1,10 @@
+# Tronson, Supplément aux examens particuliers (Migne, 1857, t. II, archive.org uvrescompltesd02tron). Même méthode que
+# decisions_charite.txt : lecture A archive.org, lecture B Tesseract 5 par colonne, écarts tranchés sur l'image.
+# Examen XXXVI du Supplément (« IVᵉ des choses à éviter dans les récréations. Y éviter la médisance. »), col. 913-914,
+# vue n464. Le Supplément a sa propre numérotation : fichier texte/S-XXXVI.txt, identifiant tronson:charite-medisance.
+# Les trois paragraphes de questions sont gardés tels qu'imprimés (plusieurs questions par paragraphe, sans numéros).
+# col. | forme A | forme B | retenue | raison
+913 | i\* des choses | w® des choses | IVᵉ des choses | image (« IVᵉ », XXXVII porte « Vᵉ »)
+913 | Rom. i , 50 ; / Cor. VI, 10 | Rom. 1, 30 ; I Cor. vi, 40 | Rom. I, 30 ; I Cor. VI, 10 | image
+914 | Psal. cxL, 5 | Psal. cxL, 5 | Psal. CXL, 3 | image (3 net au zoom)
+914 | circumstanlio! | circumstantiæ | circumstantiæ | image ; pas de virgule en fin de ligne

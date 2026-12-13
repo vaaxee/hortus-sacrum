@@ -180,7 +180,7 @@ D'après les décisions du 11 décembre (§ 9 de la conception) :
 | Indifférence | CIV-CVI (charité envers Dieu) |
 | Négligence | CCIII, CCVI |
 | Envie | CXVIII, CXI |
-| Médisance | CXVIII ; supplément XXXVI (à lire) |
+| Médisance | CXVIII ; supplément XXXVI (transcrit le 13 déc.) |
 | Intempérance | CLXVIII (goût) |
 
 ## Examens de l'ancien t. I utiles à un laïc (pour mémoire, hors périmètre)
@@ -244,4 +244,11 @@ sur l'image (`decisions_dernier_lot.txt`). Colonnes : CXXIII 757-758, CLXI 809-8
 CXXIII ; Irrésolution → + CXXIII ; Susceptibilité → + CLXI-CLXII ; Inconstance et Dissipation → + CLXIII ; Recherche du
 plaisir (sanguin, flegmatique) → CLXV-CLXIX, placée après les pentes propres pour que la principale reste proposée
 d'abord. L'Intempérance, qu'aucun tempérament ne signale chez Hock, ne propose rien : CLXVIII reste au libre choix.
-Toute la table « défaut → examens » est ainsi couverte (46 examens) ; reste le supplément XXXVI (médisance), hors table.
+Toute la table « défaut → examens » est ainsi couverte (46 examens).
+
+## Supplément XXXVI (13 décembre 2026) : médisance
+
+« Y éviter la médisance » (IVᵉ des choses à éviter dans les récréations), col. 913-914, vue n464, transcrit et relu sur
+l'image (`decisions_supplement.txt`) : `tronson:charite-medisance`, dans « Charité envers le prochain », affiché
+« examen XXXVI du Supplément » et rangé après la suite principale (47 examens). Écrit pour les récréations du séminaire,
+il vaut pour toute conversation. La médisance n'étant liée à aucun tempérament chez Hock, il reste au libre choix.
