@@ -34,6 +34,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:elevations-augustin-2` | IIIe partie, *Orationes S. Augustino adscriptæ*, XIV-XXV | t. I, 403-427 (411-435) | « qui altum voluerit possidere » de l'édition traduit « celui qui voudra posséder l'un perde l'autre » (pour « alterum ») ; « draco… ad illudendum huic mari magno » (Ps. CIII), « pour se jouer dans cette mer » ; « Jubes te diligi, da quod jubes, et jube quod vis », « Vous ordonnez qu'on vous aime : donnez ce que vous ordonnez, et ordonnez ce que vous voulez » ; « pulicem unum », « une seule puce » |
 | `liberprecum1857:elevations-augustin-3` | IIIe partie, *Orationes S. Augustino adscriptæ*, XXVI-XXXI | t. I, 427-442 (435-450) | « non securatur homo vivens super terram » de l'édition traduit « l'homme vivant sur la terre n'est point en sûreté » ; « accinctus æque ut discinctus » (III Reg. XX, 11), « celui qui ceint ses armes… comme celui qui les dépose » ; série des « super- » (XXXI) rendue par « au-dessus de tout… » ; « Sero te amavi », « Je vous ai aimée tard » (la beauté) |
 | `liberprecum1857:elevations-augustin-4` | IIIe partie, *Orationes S. Augustino adscriptæ*, XXXII-XXXVII | t. I, 442-459 (450-467) | « Sero te cognovi, lumen verum », « Je vous ai connue tard, vraie lumière » ; « irreverberatis obtutibus », « sans que mes regards soient repoussés » ; « inter Scyllam et Charibdim » gardé (Scylla et Charybde) ; « coronator es et corona », « celui qui couronne et la couronne » |
+| `liberprecum1857:bede` | IIIe partie, *Orationes Bedæ venerabilis* (3), *Sex formulæ orationis Bedæ venerabilis* (1re-4e, 6e), *De septem verbis Christi in cruce* | t. I, 459-470 (467-478) | « O beata Trinitas », « Ô bienheureuse Trinité » ; « comæ flammæ », « flammes chevelues » (littéral, à revoir) ; « Gloria tibi pater, qui es frater et mater » rendu tel quel ; « acedia », « paresse » ; 1re formule (« Jacobus atro prostratro agmine ») obscure, traduite au plus près |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -45,7 +46,8 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | IIe partie, saint Pierre Damien, prières 13 et 15 | t. I, 253-255 | mêmes prières que les deux prières au Crucifix de `liberprecum1857:usu-psalmorum-2` (XI) |
 | IIe partie, *Orationes sancti Anselmi*, 30 prières | t. I, 255-357 | Méditations I-XXVI et XXXVI-XXXIX du t. II de Denain, déjà dans l'app en français ancien approuvé (`anselme1848:t2-*`) |
 | IIe partie, De usu psalmorum (seconde partie), XII, prière de Prime « Domine Deus, qui ad principium hujus diei » | t. I, 203 | oraison de Prime du Bréviaire romain (Office de l'app) |
+| IIIe partie, *Sex formulæ orationis Bedæ*, 5e formule « In nomine Patris… Gabriel, esto mihi lorica » | t. I, 467 | invoque, à côté de Gabriel, Michel et Raphaël, des anges nommés Uriel, Rumiel, Paniel, noms que l'Église ne reçoit pas (concile de Rome de 745) : écartée, à trancher par l'utilisateur |
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIIe partie, p. 459-512 : Bède, dialogue, Pro anima…) et le t. II (`liberprecuminquo02unse`).
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIIe partie, p. 470-512 : dialogue d'Innocent III, Pro anima…, saint Bernard) et le t. II (`liberprecuminquo02unse`).

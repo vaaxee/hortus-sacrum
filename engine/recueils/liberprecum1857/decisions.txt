@@ -174,3 +174,18 @@
 #   (p. 443, espace étroite), « irreverberatis » (p. 446), « De gloriæ lumine » (titre de XXXV), « Hæc est plena
 #   beatitudo » (p. 451), « hæreditas » (p. 451), « Charibdim » (p. 450 ; ABBYY « Gharibdim »). Supprimée : signature
 #   « 29 t. i. » (p. 449). Vocatifs : virgule de l'image avant « Domine », « Pater ».
+#
+# III. 5. Bède, p. 459-470 (vues 467-478) : « Orationes Bedæ venerabilis » (1a, 2a, 3a « In laudem Dei oratio pura »),
+#   « Sex formulæ orationis Bedæ venerabilis » (1a-6a), « De septem verbis Christi in cruce » ; une pièce
+#   (`liberprecum1857:bede`). Rien d'équivalent dans l'app (5-grammes latins < 2 % ; « Rectorem mundi » de
+#   `officia-per-ferias` est une autre phrase). ÉCARTÉE : 5e formule (« In nomine Patris… Gabriel, esto mihi lorica…
+#   Uriel… Rumiel… Paniel »), qui invoque des anges sous des noms non reçus par l'Église (concile de Rome, 745) ; à
+#   trancher par l'utilisateur. Fautes de l'édition vues sur l'image et gardées : « Jacobus atro prostratro agmine »
+#   (p. 463, coupure « prostra-tro »), « quia Deus meus meus es tu » (p. 467), « Gloria tibi pater, qui es frater et
+#   mater » (p. 465, tel qu'imprimé), guillemet de « Recipe me venientem ad te » non fermé. Lu sur l'image :
+#   « Mariæ, » (p. 464), « comæ flammæ » (p. 464 ; tache avant « flammæ »), « pœnæ », « tantæ, o mi sancte Martine »
+#   (p. 464 ; Tesseract « tantz:e »), « Alphæus », « Aggæus », « nostri » (lettre abîmée), « beatitudo » (un mot),
+#   « ORATIO 4a » (« O » abîmé), « tribulationis meæ, » (p. 469), « ORATIO 1a » (p. 459). Supprimée : signature
+#   « t. i. 30 » (p. 465). Vocatifs : virgule de l'image avant « Domine ».
+#   Correction : `usage` de `hugues-saint-victor`, `elevations-augustin-1` à `-4` portait deux fois la mention
+#   « Traduction de travail… en regard » ; dédoublée (revision 2 pour les deux pièces déjà dans main).
