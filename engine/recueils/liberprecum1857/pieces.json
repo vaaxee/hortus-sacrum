@@ -250,5 +250,23 @@
   "fichier_latin": "bede.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:dialogue-innocent",
+  "titre": "Dialogue entre Dieu et le pécheur, attribué au pape Innocent III (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "IIIe partie, « Innocentii III papæ. Dialogus inter Deum et peccatorem, qui legentium pietatem excitat morumque emendationem suadet » (titre de l'édition) : dix-neuf répliques alternées du pécheur et de Dieu sur la prière, la contrition et les empêchements de la confession (honte, crainte de la pénitence, attache aux biens temporels, rechutes et désespoir). Attribution de l'édition. Précède : liberprecum1857:bede. Fautes de l'édition gardées dans le latin : « gastrimasgus », « injustiam meam » (Ps. XXXI), « dolet crimina » (pour « delet », traduit « efface »), « que te revocet », « per æstimabilem gratiam », « occuppari », « qui tribulato sunt corde » ; une phrase lacunaire dans l'édition (« et arbor si ad aquilonem… ceciderit, prius ut reor eligeret ab ipso luto extrahi ») traduite telle quelle. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "470-488 (vues 478-496)"
+  },
+  "fichier": "dialogue-innocent.md",
+  "fichier_latin": "dialogue-innocent.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]

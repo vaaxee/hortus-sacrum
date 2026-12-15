@@ -189,3 +189,15 @@
 #   « t. i. 30 » (p. 465). Vocatifs : virgule de l'image avant « Domine ».
 #   Correction : `usage` de `hugues-saint-victor`, `elevations-augustin-1` à `-4` portait deux fois la mention
 #   « Traduction de travail… en regard » ; dédoublée (revision 2 pour les deux pièces déjà dans main).
+#
+# III. 6. « Innocentii III papæ. Dialogus inter Deum et peccatorem », p. 470-488 (vues 478-496) : une pièce
+#   (`liberprecum1857:dialogue-innocent`), un paragraphe par réplique (« Peccator ad Deum », « Deus ad peccatorem »).
+#   Rien d'équivalent dans l'app (5-grammes latins : 0 %). Fautes de l'édition vues sur l'image et gardées :
+#   « gastrimasgus » (p. 473), « injustiam meam » (p. 475), « qui tribulato sunt corde » (p. 475), « relaxat et dolet
+#   crimina » (p. 476 ; traduit comme « delet »), « id ipsum Apostolo » (p. 476), « per æstimabilem gratiam » (p. 477),
+#   « que te revocet » (p. 479), « occuppari » (p. 482), « En Deus a longinquo » (p. 472), « incœptum » (p. 472) ;
+#   phrase lacunaire de l'édition « et arbor si ad aquilonem vel ad austrum ceciderit, prius ut reor eligeret… »
+#   (p. 486), gardée et traduite telle quelle. Lu sur l'image : « mel et favum » (p. 482 ; ABBYY « mei »), « coegisti »
+#   (p. 475), « tentaris et » (p. 479), « interpolatim » (p. 486), « si de me desperes » (p. 485), « animæ dicuntur »
+#   (p. 483), « juxta sanctum » (p. 488, minuscule), « tuæ vilissimum » (p. 483). Supprimés : signature « t. i. 31 »
+#   (p. 481), folios. Vocatifs : virgule de l'image avant « Domine ».
