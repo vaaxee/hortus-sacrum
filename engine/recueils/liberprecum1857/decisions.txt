@@ -60,3 +60,27 @@
 #   « Oratio pro sensuum custodia » (« Mecum esto… mane cum surrexero » : forme abrégée de la prière de saint Jérôme,
 #   `liberprecum1857:libellus-precum`) : écartées, doublons par le sens. Retenues : « Oratio pro se et rectore suo » et
 #   « Oratio pro universis gradibus ecclesiæ » (`liberprecum1857:gualbert`).
+#
+# Méthode à partir de la p. 181 (agent du 15 déc. 2026) : pages rendues à 300 dpi (PDF d'archive.org) ; texte de base =
+#   lecture ABBYY d'archive.org (NNN.txt), alignée mot à mot (forme repliée : æ/ae/œ/oe, j/i, u/v) sur une lecture
+#   Tesseract lat indépendante ; les désaccords sont tranchés par un lexique latin (Bréviaire et Missel de Divinum
+#   Officium, `vendor/do`) quand une seule des deux lectures est un mot latin attesté, sinon **sur l'image** (planches
+#   de lignes) ; la ponctuation en désaccord est toujours tranchée sur l'image. Les mots où les deux lectures
+#   s'accordent mais absents du lexique sont relus sur l'image quand ils paraissent fautifs. Ligatures : ABBYY rend
+#   æ et œ par « ae », « oe » ; rétablies (æ, œ) sauf dans aer-, Israel, Michael, Raphael ; les œ fautifs de
+#   l'édition (« sœpe », « prœcepit »…) vus sur l'image et gardés. Italiques de l'édition (citations de l'Écriture)
+#   rétablies là où elles ont été vues sur l'image.
+#
+# II. 6. Orationes per ordinem e libri, de usu psalmorum, secunda parte desumptæ, p. 181-205 (vues 189-213),
+#   prières I-XII : retenues en une pièce (`liberprecum1857:usu-psalmorum-2`). Écartées : la prière de Prime de XII
+#   (« Domine Deus, qui ad principium hujus diei nos pervenire fecisti »), oraison de Prime du Bréviaire romain
+#   (Office de l'app) ; la prière de saint Jean Gualbert pour tous les ordres de l'Église, en tête de la p. 181 (déjà
+#   `liberprecum1857:gualbert`). Gardées malgré un recouvrement partiel avec `liberprecum1857:gualbert` : V (forme
+#   longue de la prière pour tous les ordres) et la seconde prière de IV (forme longue de « pro se et rectore suo »).
+#   Rien d'autre d'équivalent dans l'app par le sens (recherche dans sources.json, jardin.json, data/recueils).
+#   Fautes et formes de l'édition vues sur l'image et gardées : « Abatte » (p. 184), « prœmia » (p. 187), « prœteritorum »
+#   (p. 188), « sœpe », « cœteris » (p. 192), « prœcepit », « prœbui » (p. 193-194), « contaria » (p. 198),
+#   « prœcipit » (p. 200), « errans ; sciens atque contemnens ; » (p. 196, point-virgule de l'édition), fin de la
+#   dernière prière « regnat in sæcula » sans « sæculorum » ni point (p. 205). Lettres abîmées lues sur l'image :
+#   « ,aus » → « laus » (p. 191), « i« fide » → « in fide » (p. 185), « semper |; » → « semper ; » (p. 203, signe
+#   parasite). Corrigé à la mise en forme : « debuibona » → « debui bona » (p. 195, espace manquante).
