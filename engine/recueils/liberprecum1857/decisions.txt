@@ -101,3 +101,18 @@
 #   (« T. I. 13 », « 15 ») et folios supprimés. Coupures de ligne rejointes : « beati-tudine » (p. 231), « Saulis et »
 #   (p. 211, espace étroite). Les deux vers de Jean de Fécamp (« Dissice terrenæ nebulas… ; Siste vagam mentem… »,
 #   p. 234, composés en retrait dans l'édition) sont gardés dans le paragraphe.
+#
+# II. 8. Sancti Petri Damiani preces, p. 235-255 (vues 243-263), prières 1-15 : 13 retenues en une pièce
+#   (`liberprecum1857:pierre-damien`). Écartées, doublons internes : 13 (« Christe, qui pro nobis patibulum crucis et
+#   mortem subiisti ») et 15 (« Domine Jesu Christe, qui es et qui eras ») = les deux prières au Crucifix de
+#   `liberprecum1857:usu-psalmorum-2`, XI. Rien d'autre d'équivalent dans l'app par le sens. Fautes de l'édition vues
+#   sur l'image et gardées : « nissus es » (p. 241), « spurcida » (p. 242, coupé « spur-cida »), « propio mercatus es »
+#   et « protector invitus » (p. 250), « protestatem » (p. 253, prière écartée). Lu sur l'image : « et ego colo te »
+#   (p. 236), « tamque cruenta », « idololatriæ deditus » (p. 237), « de rore cœli » (p. 246), « coessentialis » (p. 242,
+#   sans ligature), « 4. » et « 14. » (numéros mal lus par les deux OCR), « Veni tu » (p. 244). Titre de 7 gardé tel quel
+#   (« … dicendas »).
+#
+# II. 9. Orationes sancti Anselmi, p. 255-357 (vues 263-365), 30 prières : toutes écartées. Ce sont, dans l'ordre, les
+#   Méditations I-XXVI, XXXVI, XXXVII, XXXVIII et XXXIX du t. II de Denain (`anselme1848:t2-meditation-01` à `-26`,
+#   `-36` à `-39`), déjà dans l'app en français ancien approuvé. Comparaison par le sens des titres et des premières
+#   phrases (lecture ABBYY, sans transcription) : I, III, IV, V, IX, X, XI, XVIII, XXI, XXV-XXX vérifiées une à une.
