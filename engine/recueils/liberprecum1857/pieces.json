@@ -196,5 +196,23 @@
   "fichier_latin": "elevations-augustin-2.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:elevations-augustin-3",
+  "titre": "Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XXVI-XXXI (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "IIIe partie, « Orationes S. Augustino adscriptæ » (titre de l'édition), XXVI-XXXI : XXVI. Les bienfaits reçus relèvent l'espérance ; XXVII. Les Anges gardiens ; XXVIII. Du mystère de la prédestination et de la prescience de Dieu ; XXIX. De la profondeur des jugements de Dieu ; XXX. L'âme humaine et sa béatitude ; XXXI. Où Dieu habite ; le témoignage des créatures (« Interrogavi terram… ») ; « Sero te amavi, pulchritudo tam antiqua et tam nova ». Numéros et sommaires de l'édition. Précède : liberprecum1857:elevations-augustin-2. Une phrase voisine (« que je vous ai aimé tard, beauté si ancienne et si nouvelle ») se lit dans une autre prière de liberprecum1857:augustin. Fautes de l'édition gardées dans le latin : « non securatur homo » (XXIX, traduit « n'est point en sûreté »), « in aniversa terra » (XXX), « corpolentus » (XXXI). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "427-442 (vues 435-450)"
+  },
+  "fichier": "elevations-augustin-3.md",
+  "fichier_latin": "elevations-augustin-3.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]

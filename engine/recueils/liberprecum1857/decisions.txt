@@ -156,3 +156,12 @@
 #   ipse gustaverat » (p. 423 ; ABBYY « ct »), « draco » (p. 409), « Hæc », « hæc », « tuæ » (ABBYY « Hsec », « heec »,
 #   « tuze »). Supprimés : signature « t. i. 27 », folios, apostrophe parasite avant « Et quidem » (p. 424), coupure
 #   « insidia-tur » rejointe. Vocatifs : virgule de l'image avant « Domine ».
+#
+# III. 3. Même section, XXVI-XXXI, p. 427-442 (vues 435-450) : toutes retenues en une pièce
+#   (`liberprecum1857:elevations-augustin-3`). Rien d'équivalent dans l'app (5-grammes latins < 2 % ; seule la phrase
+#   « sero te amavi… » se retrouve, abrégée, dans une prière de `liberprecum1857:augustin`). Fautes de l'édition vues
+#   sur l'image et gardées : « non securatur homo » (p. 433), « in aniversa terra » (p. 435), « corpolentus »
+#   (p. 436). Lu sur l'image : « ancillæ tuæ, Domine spes mea » (p. 427, virgule), « circuit » (p. 428, minuscule),
+#   « adforet mihi » (p. 427, deux mots), « manus tuæ » (p. 439), « superinscrutabilis » (p. 440). Supprimés :
+#   signature « 28 T. I. » (p. 433), astérisque de signature en tête de la p. 435, morceau de coupure « — serunt »
+#   (p. 427). Vocatifs : virgule de l'image avant « Domine », « Trinitas ».
