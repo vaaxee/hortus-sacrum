@@ -116,3 +116,19 @@
 #   Méditations I-XXVI, XXXVI, XXXVII, XXXVIII et XXXIX du t. II de Denain (`anselme1848:t2-meditation-01` à `-26`,
 #   `-36` à `-39`), déjà dans l'app en français ancien approuvé. Comparaison par le sens des titres et des premières
 #   phrases (lecture ABBYY, sans transcription) : I, III, IV, V, IX, X, XI, XVIII, XXI, XXV-XXX vérifiées une à une.
+#
+# II. 10. Orationes ab Hugone a Sancto Victore collectæ, p. 357-376 (vues 365-384), prières I-IX : toutes retenues en
+#   une pièce (`liberprecum1857:hugues-saint-victor`). Recouvrements partiels gardés (pièce distincte, passages communs
+#   aux Méditations dites de saint Augustin dont Hugues s'inspire) : IV (« Angusta est mihi domus animæ meæ… ») et VI
+#   (« Amor qui semper ardes… sacerdos immaculate… Panis vitæ… ») partagent des passages avec `liberprecum1857:augustin` ;
+#   VIII partage de longs passages avec une leçon du Bréviaire (breviaire.json, latin seul, sans traduction) ; II reprend
+#   quelques phrases de la « Laus Dei » d'un office de `liberprecum1857:officia-per-ferias`. Aucun doublon entier.
+#   Fautes de l'édition vues sur l'image et gardées : « de ocultis tuis » et « Reposet in te cor meum » (p. 361),
+#   « ut cum crescere faciat » (titre de VI, pour « eum », traduit « afin que Dieu le fasse croître »), « fragrant corpus
+#   jejunia » (p. 371, pour « frangant », traduit « brisent »). Gardé tel qu'imprimé : « Quia felicitas, ut legitur, illa
+#   non egebit lumine solis » (p. 373 ; la leçon courante porte « civitas » ; traduit littéralement). Lu sur l'image :
+#   « et nunquam amisisti » (p. 358 ; ABBYY « eR »), « Væ miseræ animæ » (p. 361), « elegantiæ jugiter » (p. 363),
+#   « mel dulce » (p. 368 ; ABBYY « mei »), « ærumnas » (p. 366), « fiduciæ suæ » (titre de VII), numéro « III » (ABBYY
+#   « In »). Supprimés : signature « T. I. 24 * », appel « * » après « faciem » (p. 363, sans note), bruit « a y ue »,
+#   virgule doublée « cruce,, ». Le dernier vers de IV (« Nobile perpetua caput amplectente corona. ») est gardé dans le
+#   paragraphe.

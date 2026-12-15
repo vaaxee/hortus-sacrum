@@ -142,5 +142,23 @@
   "fichier_latin": "pierre-damien.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:hugues-saint-victor",
+  "titre": "Prières recueillies par Hugues de Saint-Victor (« Orationes ab Hugone a Sancto Victore collectæ ») (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Section « Orationes ab Hugone a Sancto Victore collectæ » : I. Invocation à Dieu (« Nunc adesto mihi, Deus meus ») ; II. Louange de Dieu ; III. Pieuse invocation de Dieu ; IV. Pour que la maison de l'âme soit élargie, et de la félicité de l'âme reçue au ciel ; V. Désir des biens célestes ; VI. Protestation d'amour (avec la préparation à la messe : « dum sacris altaribus, licet indignus, assisto ») ; VII. Motifs de l'espérance ; VIII. De la gloire céleste ; IX. Du repos dans les plaies du Christ. Numéros de l'édition. Passages communs, gardés, avec les Méditations dites de saint Augustin (liberprecum1857:augustin, en IV et VI) et avec une leçon du Bréviaire (en VIII). Fautes de l'édition gardées dans le latin : « ocultis », « Reposet » (III), « ut cum crescere faciat » (titre de VI, pour « eum »), « fragrant » (VII, pour « frangant », traduit « brisent ») ; « felicitas, ut legitur » (VIII) traduit tel qu'imprimé. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "357-376 (vues 365-384)"
+  },
+  "fichier": "hugues-saint-victor.md",
+  "fichier_latin": "hugues-saint-victor.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]
