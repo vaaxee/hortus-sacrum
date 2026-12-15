@@ -132,3 +132,16 @@
 #   « In »). Supprimés : signature « T. I. 24 * », appel « * » après « faciem » (p. 363, sans note), bruit « a y ue »,
 #   virgule doublée « cruce,, ». Le dernier vers de IV (« Nobile perpetua caput amplectente corona. ») est gardé dans le
 #   paragraphe.
+#
+# III. 1. Mentis ad Deum elevationes piæ et devotæ. Orationes S. Augustino adscriptæ, I-XIII, p. 377-403 (vues 385-411) :
+#   toutes retenues en une pièce (`liberprecum1857:elevations-augustin-1`). Rien d'équivalent dans l'app (5-grammes
+#   latins < 3 % ; recherche des incipit français « Que je vous connaisse, Seigneur… », « lumière que voyait Tobie » :
+#   seules des citations isolées chez Hamon). Les sommaires imprimés sous chaque numéro sont gardés comme titres.
+#   Fautes de l'édition vues sur l'image et gardées : « resuscitatisti » (p. 390), « Laus eterna » (p. 396). Lu sur
+#   l'image : « vita animæ mea » (p. 378, accord avec « vita »), « ego malus » (p. 381 ; « « » parasite du folio),
+#   « manus tuæ » (p. 381), « viam vitæ ; » (p. 383), « tenebræ, via sine qua error » (p. 385), « vera via vitæ »
+#   (p. 385), « voluerunt, » (p. 388), « prævidisti » (p. 391 ; Tesseract « providisti »), « coegerunt », « coegit »
+#   (p. 398, sans ligature), « coæternum », « fœcibus » (p. 389, 393), « quæ hodie », « animæ meæ » (p. 397),
+#   « superbia vitæ (I Joan. ii, 16) » (p. 400, petites capitales rendues en romain), « lux a qua » (p. 401). Signe
+#   abîmé « · » après « non sunt » (p. 387) rendu « ; ». Supprimés : signatures « T. I. 25 », « t. i. 26 », apostrophe
+#   parasite après « Deus meus » (p. 400). Vocatifs : virgule de l'image avant « Domine » partout où ABBYY lisait un point.
