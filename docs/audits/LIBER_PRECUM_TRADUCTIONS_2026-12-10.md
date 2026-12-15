@@ -31,6 +31,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:pierre-damien` | IIe partie, *Sancti Petri Damiani preces* (13 prières sur 15) | t. I, 235-255 (243-263) | « protector invitus » de l'édition traduit « protecteur invincible » (pour « invictus ») ; « judex apostolorum senatus », « le sénat des apôtres, juge » ; « candidatus martyrum chorus », « le chœur blanc des martyrs » ; « irriguum inferius et irriguum superius » (Jos. XV, 19), « la terre arrosée en bas et en haut » |
 | `liberprecum1857:hugues-saint-victor` | IIe partie, *Orationes ab Hugone a Sancto Victore collectæ* (9 prières sur 9) | t. I, 357-376 (365-384) | « ut cum crescere faciat » (titre de VI) traduit comme « eum » ; « fragrant corpus jejunia », « que les jeûnes brisent le corps » (pour « frangant ») ; « felicitas, ut legitur » (VIII) traduit tel qu'imprimé ; « Regnum cœlorum… Tanti valet, quantum es », tutoiement gardé (adressé à l'homme) ; passages communs avec `liberprecum1857:augustin` (IV, VI) |
 | `liberprecum1857:elevations-augustin-1` | IIIe partie, *Orationes S. Augustino adscriptæ*, I-XIII | t. I, 377-403 (385-411) | « Agnoscam te, Domine cognitor meus », « Que je vous connaisse, Seigneur, vous qui me connaissez » ; « invium », « le lieu sans chemin » ; « lunaticam hanc vitam meam », « cette vie changeante comme la lune » ; « Mater pupillorum tuorum » (XII), « Mère de vos petits orphelins », gardé ; sommaires de l'édition traduits comme titres |
+| `liberprecum1857:elevations-augustin-2` | IIIe partie, *Orationes S. Augustino adscriptæ*, XIV-XXV | t. I, 403-427 (411-435) | « qui altum voluerit possidere » de l'édition traduit « celui qui voudra posséder l'un perde l'autre » (pour « alterum ») ; « draco… ad illudendum huic mari magno » (Ps. CIII), « pour se jouer dans cette mer » ; « Jubes te diligi, da quod jubes, et jube quod vis », « Vous ordonnez qu'on vous aime : donnez ce que vous ordonnez, et ordonnez ce que vous voulez » ; « pulicem unum », « une seule puce » |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -45,4 +46,4 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIIe partie, p. 403-512) et le t. II (`liberprecuminquo02unse`).
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIIe partie, p. 427-512) et le t. II (`liberprecuminquo02unse`).

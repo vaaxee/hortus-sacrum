@@ -145,3 +145,14 @@
 #   « superbia vitæ (I Joan. ii, 16) » (p. 400, petites capitales rendues en romain), « lux a qua » (p. 401). Signe
 #   abîmé « · » après « non sunt » (p. 387) rendu « ; ». Supprimés : signatures « T. I. 25 », « t. i. 26 », apostrophe
 #   parasite après « Deus meus » (p. 400). Vocatifs : virgule de l'image avant « Domine » partout où ABBYY lisait un point.
+#
+# III. 2. Même section, XIV-XXV, p. 403-427 (vues 411-435) : toutes retenues en une pièce
+#   (`liberprecum1857:elevations-augustin-2`). Rien d'équivalent dans l'app (5-grammes latins < 3 %). Fautes de
+#   l'édition vues sur l'image et gardées : « qui facto » et la phrase « et illud quidquid est quod facio, ante te
+#   facio : » imprimée deux fois (p. 405), « hæc que fuerunt » (p. 405), « Num, ut dixi » (p. 406), « cui cuncta
+#   facimus » (p. 406), « cedidit » (p. 412), « Ingratudinis » (p. 414), « babet » (p. 415), « lumem » (p. 416),
+#   « qui altum voluerit » (p. 421), « Andræas » (p. 422), « dextruxeris » (p. 424), « Qucd » (p. 426). Espace
+#   rétablie : « sedetiam » (p. 405) → « sed etiam ». Lu sur l'image : « sine tempore » (p. 404, lettre abîmée), « et
+#   ipse gustaverat » (p. 423 ; ABBYY « ct »), « draco » (p. 409), « Hæc », « hæc », « tuæ » (ABBYY « Hsec », « heec »,
+#   « tuze »). Supprimés : signature « t. i. 27 », folios, apostrophe parasite avant « Et quidem » (p. 424), coupure
+#   « insidia-tur » rejointe. Vocatifs : virgule de l'image avant « Domine ».
