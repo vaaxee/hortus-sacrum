@@ -165,3 +165,12 @@
 #   « adforet mihi » (p. 427, deux mots), « manus tuæ » (p. 439), « superinscrutabilis » (p. 440). Supprimés :
 #   signature « 28 T. I. » (p. 433), astérisque de signature en tête de la p. 435, morceau de coupure « — serunt »
 #   (p. 427). Vocatifs : virgule de l'image avant « Domine », « Trinitas ».
+#
+# III. 4. Même section, XXXII-XXXVII, p. 442-459 (vues 450-467) : toutes retenues en une pièce
+#   (`liberprecum1857:elevations-augustin-4`). Rien d'équivalent dans l'app (5-grammes latins < 4 % : quelques
+#   formules communes avec `liberprecum1857:officia-per-ferias`). Faute de l'édition vue sur l'image et gardée : point
+#   dans « O beatæ nimium illæ cœlorum. Virtutes » (p. 457). Gardé tel qu'imprimé : guillemet ouvrant sans fermant
+#   (« Hæc est, inquit Sapientia tua… », p. 452), « extingueris » (p. 445). Lu sur l'image : « et ecce video »
+#   (p. 443, espace étroite), « irreverberatis » (p. 446), « De gloriæ lumine » (titre de XXXV), « Hæc est plena
+#   beatitudo » (p. 451), « hæreditas » (p. 451), « Charibdim » (p. 450 ; ABBYY « Gharibdim »). Supprimée : signature
+#   « 29 t. i. » (p. 449). Vocatifs : virgule de l'image avant « Domine », « Pater ».
