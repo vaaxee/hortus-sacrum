@@ -27,6 +27,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:usu-psalmorum` | IIe partie, *Orationes ex libro… de usu psalmorum* (13 offices) | t. I, 150-179 (158-187) | versets des psaumes traduits sur le latin de l'édition, non sur Crampon ; « processum do tibi » rendu « je remets ma cause entre vos mains » ; « Tu anima mea catholica », littéral ; « protoplasto Satana », « Satan, le premier formé » (sens incertain) |
 | `liberprecum1857:gualbert` | IIe partie, *Orationes sancti Joannis Gualberti* (2 prières sur 6) | t. I, 180-181 (188-189) | « gradibus », « ordres » (de l'Église) ; « levigamentum pœnarum », « l'allégement de leurs peines » |
 | `liberprecum1857:usu-psalmorum-2` | IIe partie, *Orationes per ordinem e libri, de usu psalmorum, secunda parte desumptæ* (I-XII, 23 prières) | t. I, 181-205 (189-213) | prières pour une communauté monastique ; « Abatte » (pour « abbate ») et « contaria » (pour « contraria ») de l'édition ; « peremptione » rendu « la fin » (des tribulations) ; « hujus modi nervis » (X), rendu « de ces liens » (sens incertain ; peut-être coquille pour « nævis », taches) ; « jure dijudicavi » (IX), « jugé à bon droit » chez les autres (littéral) |
+| `liberprecum1857:officia-per-ferias` | IIe partie, *Orationes excerptæ ex libro veteri, cui titulus : Officia per ferias* (22 prières sur 25) | t. I, 205-235 (213-243) | « Deus saluter noster » de l'édition, traduit « notre salut » ; « Appropiat » traduit « s'approche » ; Gélase : « hostilis ærumna », « la détresse causée par l'ennemi » ; Grégoire : « qui inhabitas sæculum », « qui habitez l'éternité » ; « supererogas ut debeas », sens repris des Confessions (I, 4) ; Jean de Fécamp : « ad quietem et salutem Francorum » littéral |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -34,9 +35,10 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 |---|---|---|
 | IIe partie, *Prævia monitio de usu psalmorum* | t. I, 147-149 | instruction sur les neuf usages des psaumes, non une prière |
 | IIe partie, *Orationes sancti Joannis Gualberti*, 4 premières prières | t. I, 179-180 | reprennent des prières déjà versées (De usu psalmorum I, II, X ; saint Jérôme, forme abrégée) |
+| IIe partie, *Officia per ferias* : « Pro defuncto », « Oratio sancti Benedicti », « Gratiarum actio » | t. I, 207-210 | recommandation de l'âme (`lefebvre1870:priere-pour-les-agonisants`) ; prière de saint Ambroise et prière de saint Grégoire déjà versées (`liberprecum1857:libellus-precum`) |
 | IIe partie, De usu psalmorum (seconde partie), XII, prière de Prime « Domine Deus, qui ad principium hujus diei » | t. I, 203 | oraison de Prime du Bréviaire romain (Office de l'app) |
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir des *Officia per ferias*,
-p. 205-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIe partie à partir de saint Pierre Damien,
+p. 235-376 ; IIIe partie, p. 377-512) et le t. II (`liberprecuminquo02unse`).

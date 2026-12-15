@@ -84,3 +84,20 @@
 #   dernière prière « regnat in sæcula » sans « sæculorum » ni point (p. 205). Lettres abîmées lues sur l'image :
 #   « ,aus » → « laus » (p. 191), « i« fide » → « in fide » (p. 185), « semper |; » → « semper ; » (p. 203, signe
 #   parasite). Corrigé à la mise en forme : « debuibona » → « debui bona » (p. 195, espace manquante).
+#
+# II. 7. Orationes excerptæ ex libro veteri, cui titulus : Officia per ferias, p. 205-235 (vues 213-243), 25 prières
+#   (jusqu'à Jean de Fécamp) : 22 retenues en une pièce (`liberprecum1857:officia-per-ferias`). Écartées, doublons par
+#   le sens : « Pro defuncto » (« Libera, Domine, animam servi tui… sicut liberasti Abraham… », recommandation de l'âme,
+#   `lefebvre1870:priere-pour-les-agonisants`) ; « Oratio sancti Benedicti » (« Digneris mihi donare… intellectum qui
+#   te intelligat », = prière de saint Ambroise de `liberprecum1857:libellus-precum`) ; « Gratiarum actio » (« Tibi ago
+#   laudes et gratias… », = prière de saint Grégoire de `liberprecum1857:libellus-precum`). Recouvrement partiel gardé :
+#   « Oratio contra diabolum » partage un passage avec l'oraison du VIIe office du De usu psalmorum. Contrôle des
+#   doublons : 5-grammes latins comparés au champ `latin` de sources.json et à data/recueils, puis lecture.
+#   Fautes de l'édition vues sur l'image et gardées : « Deus saluter noster » (p. 206), « aminam fratris nostri »
+#   (p. 207, prière écartée), « auditam qui te audiat » (p. 209, coupé « audi-tam », prière écartée), « Appropiat oratio
+#   mea » (p. 226). Lu sur l'image : « Jonam de ventre ceti » (p. 207 ; Tesseract « celi »), « amor vitæ æternæ ; »
+#   (p. 209 ; ABBYY « vitae s »), « accendat ; » (p. 225), « circuit » (p. 231, minuscule), italiques « Memento mei… »,
+#   « Amen dico tibi… » (p. 226) et « Aquæ multæ non potuerunt exstinguere charitatem » (p. 215). Signatures de cahier
+#   (« T. I. 13 », « 15 ») et folios supprimés. Coupures de ligne rejointes : « beati-tudine » (p. 231), « Saulis et »
+#   (p. 211, espace étroite). Les deux vers de Jean de Fécamp (« Dissice terrenæ nebulas… ; Siste vagam mentem… »,
+#   p. 234, composés en retrait dans l'édition) sont gardés dans le paragraphe.
