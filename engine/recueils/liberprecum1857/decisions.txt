@@ -610,6 +610,24 @@
 #   quelles : « demostrant », « aerearum », « et omnes nequitias, et diabolicarum falsitatum » (p. 442-443),
 #   « perpetuæ virilitatis » (p. 443), « cicumtecta » (p. 446) ; la numérotation des places de l'édition :
 #   « vigesimo » au ch. XX et « vicesimo » au ch. XXI (p. 445, 449), toutes deux rendues « vingtième ».
+# II. 26. `liberprecum1857:corona-8` : chapitres XXII-XXV et conclusion de la *Corona*, p. 450-461 (vues 456-467) ;
+#   le livret est entièrement versé (il s'arrête avant l'hymne d'Innocent III, p. 461, déjà versé). « Oratio. » aux
+#   ch. XXII et XXIII seulement ; les ch. XXIV et XXV n'en ont pas. La conclusion « Igitur de hac corona… » est un
+#   alinéa à part (p. 461). Italique : « Una mulier hebræa fecit confusionem in domo Nabuchodonosor » (p. 450 ;
+#   l'œ/æ de « hebræa » en italique est indistinct à l'agrandissement, lu « æ » comme le mot romain qui suit),
+#   « Dixit Deus, fiat lux, et facta est lux » (p. 456), « Facies candelabrum de auro purissimo » (p. 456),
+#   « Fecit rex Salomon… sex gradus » (p. 458), « Ave, gratia plena » et « In principio erat Verbum » (p. 459) ;
+#   « Vidi speciosam sicut columbam… » (p. 454) est en romain dans l'édition et reste en romain. Lu sur l'image :
+#   « lucerna justitiæ, doctrina » (p. 451, la couche texte donne « ; e, »), « Dei sapientiam » et « O lux
+#   revelans » (p. 455-456 : la marque est une tache de marge), « clara et splendida, nulla macula » (p. 458).
+#   Signe d'imprimerie abîmé : « quorum unus ait · Ave » (p. 459), un seul point haut ; rendu « : », comme le
+#   « Alius dicit : » qui suit. Leçons gardées et traduites telles quelles : « chyrographum » (cédule), « timorosa »,
+#   « qua facta es in Scripturis educata » (relatif féminin après « dono »), « quam totam incanduerat amor
+#   æternitatis » (p. 457, accusatif avec un verbe intransitif ; rendu « que l'amour de l'éternité avait embrasée
+#   tout entière »), « Duo Cherubim obumbrantia », « elefante » (p. 459), titre « Camamilla, flos decorus corona
+#   Virginis in ultimo loco » (« corona » et non « coronæ », rendu « de la couronne ») ; la numérotation des places :
+#   « vicesimo primo » (ch. XXII), « vicesimo secundo » (ch. XXIII), « vigesimo tertio » (ch. XXIV), traduite telle
+#   quelle (vingt et unième, vingt-deuxième, vingt-troisième), bien que le ch. XXI dise déjà « vicesimo ».
 #
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /

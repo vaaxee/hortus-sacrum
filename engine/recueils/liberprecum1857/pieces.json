@@ -826,5 +826,23 @@
   "fichier_latin": "corona-7.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:corona-8",
+  "titre": "Livret de la couronne de la Vierge, attribué à saint Ildefonse, 8 (chapitres XXII-XXV et conclusion) (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XXII (la chrysoprase), XXIII (l'étoile Orion), chacun suivi de sa prière, XXIV (le béryl) et XXV (la camomille), puis la conclusion de l'auteur qui achève le livret. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. II",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo02unse",
+   "page": "450-461 (vues 456-467)"
+  },
+  "fichier": "corona-8.md",
+  "fichier_latin": "corona-8.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]
