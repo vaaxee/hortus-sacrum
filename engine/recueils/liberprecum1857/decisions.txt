@@ -228,3 +228,16 @@
 #   coupure « deli-nirem »), « super mel dulcis » (p. 101 ; ABBYY « mei »), « Væ animæ te non quærenti » (p. 101),
 #   « libera me ab » (p. 103, tache). Supprimés : apostrophe parasite avant « tuis » (p. 100), chiffre « 3 » doublé.
 #   Tri provisoire du reste de la Ire partie : voir l'audit LIBER_PRECUM_TRADUCTIONS.
+#
+# I. 2. Ire partie, avant la messe, « Secunda precatio sancti Ambrosii. Item in præparatione ad missam », p. 37-53
+#   (vues 45-61) : une pièce (`liberprecum1857:ambroise-secunda-precatio`), un paragraphe par numéro (1-19). Rien
+#   d'équivalent dans l'app (recherche de l'incipit). Les citations sont en italique dans l'édition : les deux
+#   lectures s'y trompent, relues sur l'image : « Væ vobis divitibus… Et væ vobis, qui ridetis » (p. 46 ; ABBYY « Ve »,
+#   « videtis »), « Dies iræ… angustiæ… miseriæ… nebulæ… tubæ » (p. 49), « gehennæ ignis » (p. 43), « Tristatur »
+#   (p. 44). Références : chiffres romains de l'édition rétablis sur l'image (« Eccl., vii, 10 », « Joan., iii, 13 »,
+#   « Rom., xii, 15 », « Hebr., xii, 6 », « Matth., vii, 22 », « Matth. » pour « Mattu. », « Matta. »). Fautes de
+#   l'édition vues sur l'image et gardées : « exinavit » (p. 39), « avaratia » (p. 39), « eum in creaturis » (p. 38),
+#   « mœstititiam » (p. 42), « sublimate » (p. 47), « cibarum » (p. 46), « obsecratis vitæ januis », « dominationemque »
+#   (p. 49), « ubi parebunt » (p. 50), « II Cor., vii, 9 » (p. 47), « II Joan., iv, 18 » (p. 51). Lu sur l'image :
+#   « 12. Luxuria » (p. 47 ; ABBYY « 49 »), « linguæ » (p. 42), « virtutum » (p. 41, coupure). Supprimés : signature
+#   « t. i. 4 » (p. 49), apostrophes parasites (p. 40, 48).
