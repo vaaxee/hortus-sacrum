@@ -466,5 +466,23 @@
   "fichier_latin": "guillaume-2.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:guillaume-3",
+  "titre": "Oraisons méditatives de Guillaume de Saint-Thierry, VII-IX (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : le désir de voir la face de Dieu ; la face multiple de l'homme, le baiser et l'embrassement de l'Époux et de l'épouse ; l'âme cite en jugement ses pensées et ses affections. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. II",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo02unse",
+   "page": "45-60 (vues 51-66)"
+  },
+  "fichier": "guillaume-3.md",
+  "fichier_latin": "guillaume-3.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]

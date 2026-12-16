@@ -352,6 +352,19 @@
 #   marques parasites (« ’ », « ( ») de l'ABBYY. « Hortaris nos, Domine, et tu, et per tuos Spiritus Sanctus
 #   tuus » (p. 23) : phrase elliptique de l'édition, traduite mot à mot (« par les vôtres »), sans compléter.
 #
+# II. 3. Guillaume de Saint-Thierry, oraisons VII-IX, p. 45-60 (vues 51-66 ; l'oraison VII commence au bas de la
+#   p. 45, l'oraison X en haut de la p. 60, exclue) : une pièce (`liberprecum1857:guillaume-3`). Paragraphes au
+#   retrait de première ligne. Fautes de l'édition vues sur l'image et gardées : « comtemptum » (p. 45),
+#   « contrabescam » (p. 46, pour « contabescam » ; traduit « je me consume »), « apellatur » (p. 49),
+#   « propriis privatorum malorum suorum faciemus » (p. 53, pour « faciebus » ; traduit « les faces »), « quin potuis »
+#   (p. 54, pour « potius »), « deffinientes » (p. 59). « Restituisti in antiquum, et ampliorem quam prius salutaris
+#   tui mihi reddidisti » (p. 58) : un mot paraît manquer (cf. Ps. L, « lætitiam ») ; non suppléé, traduit « ce qui
+#   est de votre salut ». Lu sur l'image contre l'ABBYY : « faciei tuæ, Domine » (p. 45), « tu eam excipis » (p. 50),
+#   « Numquid hoc » (p. 55), « et excutiens me » (p. 56), « princeps eorum amor » (p. 57 ; ABBYY et Tesseract
+#   « famor » : tache d'encre devant « amor »), « si non spero » (p. 59), « ea quæ », « manibus, Domine, quæ »
+#   (Tesseract « quas »), « « Dilata » (p. 52), « Ideo » (p. 55, marque parasite devant). Supprimée : signature
+#   « T. II. 3 » (p. 49).
+#
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
 #   119-189), cas douteux vus sur l'image (p. ex. « filiis exterius », « contractione », « Heu, heu », « alius pro
