@@ -261,3 +261,15 @@
 #   « sacrosancti communionem » (p. 64), « in evum » (deux fois, p. 69), « Filii tui Domine nostri » (p. 69). Lu sur
 #   l'image : « Nolo mortem… et vivat » en italique (p. 65 ; Tesseract « Volo »), « ut sumus viventes » (p. 69).
 #   Supprimés : signature « t. i. 5 » (p. 65), virgule doublée après « miserere mihi » (p. 69).
+#
+# I. 5. Ire partie, avant la messe, *Quinta præparatio*, p. 70-75 (vues 78-83) : une pièce
+#   (`liberprecum1857:quinta-praeparatio`), un sous-titre par prière : *Confessio peccatorum* « Domine sancte, Pater
+#   omnipotens » ; *Alia confessio* « Deus inæstimabilis misericordiæ » ; saint Ambroise « Ignosce, Domine » ; saint
+#   Pierre Damien « Mediator Dei et hominum » ; *Oratio excellentissima (ex liturgia sancti Chrisostomi)* « Credo,
+#   Domine, et confiteor » ; saint Jean Gualbert « Domine sancte Pater… da mihi corpus » (proche, dans sa seconde
+#   moitié, de la prière mozarabe de `quarta-praeparatio`, mais pièce distincte de l'édition : gardée). Rien
+#   d'équivalent dans l'app (recherche des incipit latins et français). Écartée : *Gratiarum actio post missam (ex
+#   Missali)*, cantique des trois enfants, psaume 150 et oraisons (p. 76-79), du Missel. Fautes de l'édition vues
+#   sur l'image et gardées : « Chrisostomi » (p. 74), « hodie meum eris in paradiso » (p. 74), « sanctœ crucis »
+#   (p. 74), « abhoruisti » (p. 75), « cognitionum mearum » (p. 73). Lu sur l'image : « te, æternæ salutis
+#   auctorem » (p. 72), « corrui in delictis. » (p. 72), « matris tuæ. Indemnatum » (p. 75 ; ABBYY « tuæ : e. »).
