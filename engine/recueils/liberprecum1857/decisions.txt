@@ -289,3 +289,15 @@
 #   tuis » (verbe manquant, p. 85), « Recti participes » (p. 85), « Dei paræ » (p. 85). Lu sur l'image :
 #   « in sæcula sæculorum » (p. 86 ; ABBYY « secula seculorum »), « tuæ » (p. 84, 86 ; ABBYY « tuse »), ℣ et ℟
 #   (p. 83). Supprimé : astérisque après le ℟ (p. 83), « 0 » parasite entre « Deus » et « noster » (p. 87-88).
+#
+# I. 7. Ire partie, après la messe, *Aliæ orationes pro gratiarum actione*, « Oratio sancti Anselmi » « Spes mea,
+#   Christe Deus », p. 88-97 (vues 96-105) : une pièce (`liberprecum1857:anselme-spes-mea`), huit vers (un par
+#   ligne) puis les paragraphes de l'édition (fins de paragraphe vues sur l'image). Comparaison : environ 10 % de
+#   5-grammes communs avec la prière de Jean de Fécamp « Spes mea, Christe Deus, te deprecor » de
+#   `liberprecum1857:officia-per-ferias` (litanie des titres du Christ, action de grâces du baptême, demandes du
+#   pasteur) ; le reste (vers, foi et vertus, loisir spirituel, frein dans les mâchoires, providence) n'y est pas :
+#   recension beaucoup plus longue, gardée, attribution de l'édition conservée. Rien dans Denain. Fautes de
+#   l'édition vues sur l'image et gardées : « dulcedo mea santa » (p. 89), « pulchritudinis carum » (p. 90),
+#   « emundatis dilectis » (p. 95), « ab ipsis cunabilis » (p. 96). Lu sur l'image : « Gratias, tibi ago » (p. 90),
+#   « Gratias tibi ago, Domine » (p. 93 ; ABBYY « ago. »), « multi illorum » (p. 97, lettre abîmée), « dereliquisti »,
+#   « providentiam ». Supprimés : « S m » parasite (bas de la p. 88), signature « t. i. 7 » (p. 97).
