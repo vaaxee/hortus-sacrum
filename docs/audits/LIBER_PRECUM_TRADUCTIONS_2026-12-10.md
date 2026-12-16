@@ -45,6 +45,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:oratio-augustini-liturgia` | Ire partie (après la messe), saint Augustin « Ante oculos tuos », « Obsecro te », prières d'action de grâces de la liturgie de saint Jean Chrysostome | t. I, 82-88 (90-96) | « si vindicas, non duramus », « si vous punissez, nous ne tenons pas » ; « œconomiam », « économie (du salut) » ; « Recti participes » (faute probable pour « Recte »), « ayant justement participé » ; « dignatus es nos… mysteriis » (verbe manquant), « vous nous avez jugés dignes » |
 | `liberprecum1857:anselme-spes-mea` | Ire partie (après la messe), *Aliæ orationes pro gratiarum actione*, « Oratio sancti Anselmi » « Spes mea, Christe Deus » | t. I, 88-97 (96-105) | vers rendus vers à vers, sans mètre ; « idiotam », « ignorant » ; « Vacate », « Vaquez » ; « qui minoratur actu », « celui qui est moins occupé d'action » ; « emundatis dilectis » (faute de l'édition pour « delictis »), « mes fautes étant lavées » |
 | `liberprecum1857:gratiarum-actio-innocent` | Ire partie (après la messe), *Gratiarum actio* « Amantissime, benignissime » et *Innocentii III papæ orationes tres* | t. I, 104-110 (112-118) | « vinum quod germinat virgines », « le vin qui fait germer les vierges » ; psaume 102 traduit sur le latin de l'édition ; « Domine Deus de Deo, lumen de lumine », « Seigneur, Dieu né de Dieu, lumière née de la lumière » |
+| `liberprecum1857:guillaume-1` | t. II, IVe partie, *Beati Guillelmi abbatis sancti Theodorici meditativæ orationes*, I-III | t. II, 5-22 (11-28) | « plaster » (faute pour « plastes »), « potier » ; « vas contumeliæ », « vase d'opprobre » ; « Sentite de Domino in bonitate », « Ayez du Seigneur des sentiments de bonté » ; « calculus », « caillou » (Apoc. ii, 17) ; « medium quid », « quelque chose d'intermédiaire » |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -67,7 +68,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 
 ## Reste
 
-Le t. II (`liberprecuminquo02unse`). Le t. I est entièrement versé ou écarté (tri de la Ire partie ci-dessous).
+Le t. II (`liberprecuminquo02unse`, vue = page + 6), commencé : tri provisoire ci-dessous. Le t. I est entièrement versé ou écarté (tri de la Ire partie ci-dessous).
 
 ### Tri de la Ire partie du t. I (p. 21-110, vues 29-118)
 
@@ -87,3 +88,22 @@ Repérage sur le texte ABBYY et comparaison des 5-grammes latins, puis vérifica
 | 104 | *Oratio sancti Joannis Gualberti* « Tibi, Domine, ago laudes » | **écartée** : forme abrégée de la prière de De usu psalmorum VIII (`liberprecum1857:usu-psalmorum`) |
 | 104-110 | *Gratiarum actio* « Amantissime, benignissime » ; *Innocentii III papæ orationes tres* | **versées** (`liberprecum1857:gratiarum-actio-innocent`) ; le « 87 % » du premier repérage était faux (≈ 1 %) |
 | 110 | *Anima Christi* | déjà dans l'app : **écartée** |
+
+### Tri provisoire du t. II (p. 5-536, vues 11-542)
+
+D'après l'index de l'édition (t. II, p. 537-540) et les pièces déjà dans l'app ; à vérifier pièce par pièce.
+
+| Pages | Section | Tri provisoire |
+|---|---|---|
+| 5-86 | IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes* I-XII | I-III **versées** (`liberprecum1857:guillaume-1`) ; IV-XII à verser |
+| 86-96 | *Viri docti et sancti contemplationes* (6) | à verser après vérification |
+| 96-158 | Saint Anselme, *Meditatio super Miserere* | à comparer avec Denain, puis à verser |
+| 158-320 | Saint Anselme, prologue et *Meditationes* 1-21 | Denain, t. I, Méditations I-XXIII (`anselme1848:meditation-*`) : à écarter après vérification |
+| 321-332 | Ve partie, saint Anselme, prières à la croix (5) | Denain, t. II, XLI-XLV : à écarter après vérification |
+| 332-376 | Saint Anselme, prières à Marie (16) | Denain, t. II, XLVI-LXI : à écarter après vérification |
+| 376-387 | Saint Pierre Damien, office de la Vierge et autres prières | à comparer (Gautier, office de l'app), puis à verser |
+| 387-461 | *Libellus de corona Virginis*, attribué à saint Ildefonse | à verser |
+| 461-468 | Innocent III, hymne du Christ et de la Vierge | à verser |
+| 468-471 | *Meditatio in Salve Regina* (opuscules de saint Bonaventure) | à comparer avec `bonaventure1846`, puis à verser |
+| 471-473 | Saint Jean Gualbert à la Vierge et à saint Michel ; aux anges gardiens ; saint Augustin aux saints | à verser après vérification |
+| 474-536 | Saint Anselme, prières aux saints ; prière d'un prélat au patron de son Église | Denain, t. II, LXII-LXXV : à écarter après vérification |
