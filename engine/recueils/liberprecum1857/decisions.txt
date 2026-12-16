@@ -379,6 +379,15 @@
 #   te » (p. 67), « eam adipiscetur » (p. 71), « fas est, ut æstimamus » (p. 70), « Medullæ. Heu, heu » (p. 72,
 #   ABBYY « Medulice. Heu, lieu »), « infirmam » (p. 61). Supprimée : signature « T. ii. 5 » (p. 65).
 #
+# II. 5. Guillaume de Saint-Thierry, oraison XII, p. 74-86 (vues 80-92 ; jusqu'à la doxologie « per omnia sæcula
+#   sæculorum », p. 86, avant les *Viri docti et sancti contemplationes*) : une pièce (`liberprecum1857:guillaume-5`).
+#   Les douze oraisons sont ainsi versées (`guillaume-1` à `-5`). Fautes de l'édition vues sur l'image et gardées :
+#   « nullus exageret » (p. 76), « ad consumendum me in peccatis præteritæ meæ » (p. 76-77 ; un mot paraît manquer,
+#   non suppléé, traduit « de mon passé »). Lu sur l'image contre l'ABBYY : « gravius feriens » (p. 77 ; ABBYY
+#   « gratius »), « Ægypti, quæ in Ægypto … in Ægypto in Ægypto » (p. 75), « aspicies in me » (p. 77), « hoc est in
+#   quo » (p. 78, marque parasite), « ego scio » (p. 81, ABBYY « Scio »), « in eo discernat et » (p. 80),
+#   « manifestationis tuæ copiosiorem » (p. 86). Supprimée : signature « t. ii. 6 » (p. 81).
+#
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
 #   119-189), cas douteux vus sur l'image (p. ex. « filiis exterius », « contractione », « Heu, heu », « alius pro
