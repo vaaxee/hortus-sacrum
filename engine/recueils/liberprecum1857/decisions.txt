@@ -549,6 +549,19 @@
 #   « pygmentum », « quæ dejectæ mentis ruinas erigit, et ardenter restringis » (p. 407, passage de la troisième à
 #   la deuxième personne, rendu tel quel).
 #
+# II. 21. `liberprecum1857:corona-3` : chapitres VII-IX de la *Corona*, p. 408-416 (vues 414-422). Le chant
+#   « Salve, flumen misericordiæ » (25 vers, p. 414-415, un seul bloc) est gardé en vers ; la suite « Sacra mater
+#   Dei… » est imprimée en prose. Italique : la citation de la Genèse (p. 413). Lu sur l'image : « solatium »
+#   (p. 409, coupure), « charitatem », « munditiæ tuæ », « deglutiat », « degustem », « involvamur », « sanctum »
+#   (p. 410-411, coupure), « pulchritudine augmentatur », « nobis » (p. 412), « ægritudo prævalida »,
+#   « prærogativas », « vere » (minuscule, p. 413), « ex tua pietate » (p. 414), « jubilus », « pro tuæ gloriæ ».
+#   Lettre déplacée au-dessus de la ligne, remise à sa place : « melliflu‹i› » (p. 409), « virgine‹i› uteri »
+#   (p. 413). Accents typographiques non gardés : « máter », « Laudès » (p. 415). Marques parasites ôtées
+#   (p. 408, 412, 414, 415). Leçons gardées : « Huic ; Domina » (p. 408, ponctuation, rendue par une virgule) ;
+#   « virginate lucida » (p. 408) gardé au latin, traduit « par la virginité » comme « ser-cundo » en II. 18 ;
+#   « fortudinem » ; « sinceriter » ; « tum spes mea ampliori pulchritudine augmentatur » (p. 411, traduit tel
+#   quel : « mon espérance ») ; « gratulemur… exsultabimus… jucundamur » (p. 414, temps mêlés, rendus tels quels).
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
