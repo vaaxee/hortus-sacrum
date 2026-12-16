@@ -201,3 +201,12 @@
 #   (p. 475), « tentaris et » (p. 479), « interpolatim » (p. 486), « si de me desperes » (p. 485), « animæ dicuntur »
 #   (p. 483), « juxta sanctum » (p. 488, minuscule), « tuæ vilissimum » (p. 483). Supprimés : signature « t. i. 31 »
 #   (p. 481), folios. Vocatifs : virgule de l'image avant « Domine ».
+#
+# III. 7. « Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente et infirmitates suas cum gemitibus
+#   inenarrabilibus deplorante », I-IV, p. 488-500 (vues 496-508) : une pièce (`liberprecum1857:bernard-pro-anima-1`).
+#   Rien d'équivalent dans l'app (5-grammes latins ≈ 1 %). Fautes de l'édition vues sur l'image et gardées :
+#   « familior » (p. 490), « iniquinatus » (p. 497), « veram etiam » (p. 496), « apellationes virtutum meis vitiis »
+#   (p. 496, sans verbe), « Pudet qui sic vixerim » (p. 499), « bidelli », « gastellum » (V-X). Lu sur l'image :
+#   « munditiæ auctor » (p. 490), « Immersi » (p. 492), « Omnia membra mea velut » (p. 493-494, sans ponctuation),
+#   « lætus ad prospera » (p. 496 ; ABBYY « letus »), « negligentias meas », « pejus est », « pœniteat me » (espaces),
+#   « Hæc invitus » (p. 489). Supprimés : signature « 32 T. I. » (p. 497), barre parasite « / » (p. 499).
