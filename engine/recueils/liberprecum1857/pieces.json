@@ -340,5 +340,41 @@
   "fichier_latin": "ambroise-secunda-precatio.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:quarta-praeparatio",
+  "titre": "Quatrième préparation à la messe, et prières de saint Ambroise, de saint Anselme et de la liturgie mozarabe (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Prières de préparation à la messe recueillies dans la Ire partie du Liber precum : la Quarta præparatio, la prière de saint Ambroise pour le pardon de ses péchés, la seconde partie de l'Oratio ante Eucharistiæ perceptionem (la première, tirée du Missel, est omise), la salutation en vers de saint Anselme, la prière de saint Ambroise ante missam et une prière de la liturgie mozarabe. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "64-70 (vues 72-78)"
+  },
+  "fichier": "quarta-praeparatio.md",
+  "fichier_latin": "quarta-praeparatio.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
+ },
+ {
+  "id": "liberprecum1857:quinta-praeparatio",
+  "titre": "Cinquième préparation à la messe : confessions, prières de saint Ambroise, de saint Pierre Damien, de la liturgie de saint Jean Chrysostome et de saint Jean Gualbert (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Prières de préparation à la messe recueillies dans la Ire partie du Liber precum : deux formules de confession des péchés, la prière de saint Ambroise « Ignosce, Domine », la prière de saint Pierre Damien devant la croix, la prière avant la communion de la liturgie de saint Jean Chrysostome et la prière de saint Jean Gualbert. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "70-75 (vues 78-83)"
+  },
+  "fichier": "quinta-praeparatio.md",
+  "fichier_latin": "quinta-praeparatio.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]
