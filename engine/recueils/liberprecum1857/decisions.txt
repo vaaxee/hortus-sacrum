@@ -521,6 +521,18 @@
 #   parasite entre les mots ôtée), « ita et nos » (p. 468), « interiorem » (p. 465-466). Supprimée : signature
 #   « T. II. 30 » (p. 465). Pas d'italique.
 #
+# II. 19. *Libellus de corona Virginis*, attribué à saint Ildefonse, p. 387-461 (vues 393-467) : rien d'équivalent
+#   dans l'app (seule une courte citation de saint Ildefonse dans `gautier1897:mai-09`, d'un autre ouvrage). Versé
+#   en plusieurs pièces (`liberprecum1857:corona-1`…). corona-1 : note de l'éditeur, prologue, chapitres I-III,
+#   p. 387-397 (vues 393-403). Italique : la citation de l'Ecclésiastique au début du prologue. Le chant
+#   « Conditor alme siderum » (p. 396) est gardé en vers. Lu sur l'image : « (Eccl. XLV, 14) », « in decimo nono »
+#   (p. 388, coupure), « Camamillam », « hæc », « velut rosa », « placidam », « præconia », « prærogativæ »,
+#   « prædicantur », « tuæ laudes » (p. 389-390), « hostis sæviat » (p. 390), « lætitia, apostolorum », « mel
+#   dulcoris » (p. 392-393), « confœderas », « calcas », « præsentes », « invitas » (p. 395), « In corpore Mariæ »
+#   (p. 396) ; marques parasites ôtées (p. 387, 391, 395). Accent typographique « deaurátis » (p. 387) non gardé,
+#   comme « altàre » en I. 8. Leçons gardées et traduites telles quelles : « in merito liberas » (p. 392),
+#   « Mariæ lato de cœlis » (p. 396, « apporté du ciel à Marie »), « prout hic unitur » (p. 393).
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues

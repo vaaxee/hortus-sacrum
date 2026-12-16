@@ -60,6 +60,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:rythmes-vierge` | t. II, Ve partie, rythmes et vers à la Vierge (sans nom d'auteur) | t. II, 381-386 (387-392) | « post virginum Virgo », « plagam sanæ mentis », traduits tels quels |
 | `liberprecum1857:innocent-hymne` | t. II, Ve partie, Innocent III, hymne « Ave mundi spes Maria » | t. II, 461-464 (467-470) | mention d'indulgence du titre non recopiée |
 | `liberprecum1857:salve-regina` | t. II, Ve partie, *Meditatio in Salve Regina* (opuscules de saint Bonaventure) | t. II, 464-471 (470-477) | « sercundo », « cum lætitiæ » gardés dans le latin, traduits « secondement », « avec joie » |
+| `liberprecum1857:corona-1` | t. II, Ve partie, *Libellus de corona Virginis* (saint Ildefonse), prologue et chapitres I-III | t. II, 387-397 (393-403) | « in merito liberas », traduit tel quel |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -116,7 +117,7 @@ D'après l'index de l'édition (t. II, p. 537-540) et les pièces déjà dans l'
 | 321-332 | Ve partie, saint Anselme, prières à la croix (5) | **écartées** : = Denain, t. II, XLI-XLV (décisions II.12) |
 | 332-376 | Saint Anselme, prières à Marie (16) | **écartées** : = Denain, t. II, XLVI-LXI (XLIX : Gautier) (décisions II.12) |
 | 376-387 | Saint Pierre Damien, office de la Vierge et autres prières | office (p. 376-381) **versé** (`liberprecum1857:pierre-damien-office`) ; rythmes et vers (p. 381-386) **versés** (`liberprecum1857:rythmes-vierge`) : terminé |
-| 387-461 | *Libellus de corona Virginis*, attribué à saint Ildefonse | à verser |
+| 387-461 | *Libellus de corona Virginis*, attribué à saint Ildefonse | prologue et chapitres I-III **versés** (`liberprecum1857:corona-1`, p. 387-397) ; chapitres IV-XXV à verser |
 | 461-464 | Innocent III, hymne du Christ et de la Vierge | **versé** (`liberprecum1857:innocent-hymne`) |
 | 464-471 | *Meditatio in Salve Regina* (opuscules de saint Bonaventure) | **versée** (`liberprecum1857:salve-regina`) ; rien dans `bonaventure1846` |
 | 471-474 | Saint Jean Gualbert à la Vierge et à saint Michel ; aux anges gardiens ; saint Augustin aux saints | Gualbert et Augustin **versés** (`liberprecum1857:gualbert-augustin-saints`) ; anges gardiens (déjà dans `usu-psalmorum`) et Anselme à l'ange gardien (Denain LXII) écartés |
