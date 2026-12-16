@@ -46,10 +46,11 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   évêque de Saint-Claude, **vue sur l'image** (t. I, vue 11) ; latin seul. Cherché une traduction française ancienne
   (recherche web, archive.org) : aucune trouvée. **Décision du 10 déc.** : traductions de travail (non approuvées, à
   relire), latin recopié sur l'image, aucune indulgence, une unité par section ; t. I, IIe et IIIe parties versées
-  (p. 111-514 : 17 pièces) ; reste la Ire partie du t. I (p. 21-110) et le t. II ; liste à relire dans
+  (p. 111-514 : 17 pièces), et la *Lamentatio* de saint Bernard (Ire partie, p. 98-104) ; reste la Ire partie du
+  t. I (p. 21-110, tri provisoire dans l'audit) et le t. II ; liste à relire dans
   `docs/audits/LIBER_PRECUM_TRADUCTIONS_2026-12-10.md`. À trancher : la 5e des *Sex formulæ orationis Bedæ*
-  (t. I, p. 467), qui invoque des anges nommés Uriel, Rumiel, Paniel, est écartée en attendant la décision. Une traduction ancienne approuvée, si elle est fournie,
-  remplacera ces traductions de travail.
+  (t. I, p. 467), qui invoque des anges nommés Uriel, Rumiel, Paniel, est écartée en attendant la décision. Une
+  traduction ancienne approuvée, si elle est fournie, remplacera ces traductions de travail.
 - **Gertrude et Mechtilde, *Les Prières*, trad. d'Alcantara (Paris, Lethielleux, 1867) (10 déc.)** — deux défauts de
   l'impression, vus sur l'image du PDF de bibliotheque-catholique.com : (1) p. 105 (vue 117), le 3e alinéa des « Désirs
   d'une âme aimante » (« O Dieu infiniment aimable, je n'ai rien à vous offrir… ») s'arrête sur « bon plaisir, » au bas

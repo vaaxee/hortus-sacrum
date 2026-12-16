@@ -219,3 +219,12 @@
 #   l'image). Lu sur l'image : « Ægyptium » (p. 507), « actionum » (p. 507, coupure « actio-num »), « lætificavi »,
 #   « quæ cum multis pugnat » (p. 511). Gardé sans ponctuation : tache entre « cerebrum turbetur » et « nec arguitur »
 #   (p. 510). Supprimée : signature « t. i. 33 » (p. 513).
+#
+# I. 1. Ire partie, après la messe, « Lamentatio in passionem Christi. Ex sancto Bernardo », p. 98-104 (vues 106-112) :
+#   une pièce (`liberprecum1857:bernard-lamentation`), un paragraphe par partie numérotée (2°, 3°, 4° ; la 1re sans
+#   numéro). Rien d'équivalent dans l'app (5-grammes latins ≈ 1 %). Impression abîmée, lue sur l'image : « Quanto Deus
+#   superior… tanto mea malitia » (p. 100 ; ABBYY « Quinto », « teato »), « crudeli » (p. 100), « pœnam » (p. 100 ;
+#   lettre effacée), « Quando satiabor » (p. 100 ; « b » abîmé), « quod majus esset » (p. 102), « delinirem » (p. 98,
+#   coupure « deli-nirem »), « super mel dulcis » (p. 101 ; ABBYY « mei »), « Væ animæ te non quærenti » (p. 101),
+#   « libera me ab » (p. 103, tache). Supprimés : apostrophe parasite avant « tuis » (p. 100), chiffre « 3 » doublé.
+#   Tri provisoire du reste de la Ire partie : voir l'audit LIBER_PRECUM_TRADUCTIONS.
