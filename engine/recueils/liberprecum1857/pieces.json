@@ -268,5 +268,41 @@
   "fichier_latin": "dialogue-innocent.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:bernard-pro-anima-1",
+  "titre": "Prières attribuées à saint Bernard pour l'âme qui a d'elle-même d'humbles sentiments, I-IV (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "IIIe partie, « Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente et infirmitates suas cum gemitibus inenarrabilibus deplorante » (titre de l'édition), I-IV : I. L'homme déplore ses misères, les inquiétudes de son cœur et son penchant au mal ; II. Pensées amères, abus des membres et des choses extérieures ; III. Envie, haine, vanterie ; IV. Il gémit encore sur ses misères et ses vices. Numéros et sommaires de l'édition ; attribution de l'édition. Précède : liberprecum1857:dialogue-innocent. Fautes de l'édition gardées dans le latin : « familior » (I), « iniquinatus », « veram etiam », « apellationes virtutum meis vitiis » (verbe manquant, III), « Pudet qui sic vixerim » (IV). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "488-500 (vues 496-508)"
+  },
+  "fichier": "bernard-pro-anima-1.md",
+  "fichier_latin": "bernard-pro-anima-1.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
+ },
+ {
+  "id": "liberprecum1857:bernard-pro-anima-2",
+  "titre": "Prières attribuées à saint Bernard pour l'âme qui a d'elle-même d'humbles sentiments, V-X (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "IIIe partie, « Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente… » (titre de l'édition), V-X : V. Confession devant Dieu (adressée à un père spirituel) ; VI. Instabilité du cœur, confession et réponse ; VII. Pensées sur le soin du corps ; VIII. Soin de la chair et gourmandise ; IX. Défauts des confessions, envie ; X. Résolution du pénitent qui aspire à la familiarité de Dieu (« Ecce adsum, piissime Domine… »). Numéros et sommaires de l'édition ; les réponses du père spirituel (VI à VIII) sont données comme dans l'édition. Précède : liberprecum1857:bernard-pro-anima-1. Fautes de l'édition gardées dans le latin : « apponitur albus » (VIII, mot manquant, traduit « du blanc »), « bidelli », « gastellum » (VIII), « Redemtpor » (X). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "500-514 (vues 508-522)"
+  },
+  "fichier": "bernard-pro-anima-2.md",
+  "fichier_latin": "bernard-pro-anima-2.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]
