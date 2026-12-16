@@ -505,6 +505,22 @@
 #   n'est pas rétabli). Lu sur l'image : « Ærarium » (p. 383), « ævum » (p. 384), « viæ » (p. 384), « genitæ sit
 #   gloria Proli » (p. 386, « proles » féminin). Supprimée : signature « T. II. 25 » (p. 385).
 #
+# II. 17. Innocent III, hymne « Ave mundi spes Maria », p. 461-464 (vues 467-470 ; le tri provisoire disait
+#   p. 461-468) : une pièce (`liberprecum1857:innocent-hymne`), avec verset et oraison. Rien d'équivalent dans
+#   l'app. Comme en I. 8, la phrase du titre « Ad quem certas et magnas contulit remissiones et indulgentias » n'est
+#   pas recopiée, aucune indulgence comptée. 84 vers (tercets), sans séparation de strophes comme dans l'édition.
+#   Lu sur l'image : « Deum interpella » (p. 463, lettre tachée), « fetentem, » et « a reatu. » (p. 462), ℣. et ℟.
+#   (p. 464) ; tiret parasite après « salutare » ôté.
+#
+# II. 18. *Meditatio in Salve Regina*, « inter opuscula S. Bonaventuræ », p. 464-471 (vues 470-477 ; le tri
+#   provisoire disait p. 468-471) : une pièce (`liberprecum1857:salve-regina`). Rien d'équivalent dans l'app, ni
+#   dans le Psautier de la Vierge (`bonaventure1846`), ni ailleurs (recherche « Salve Regina » dans sources.json :
+#   seulement l'antienne elle-même et des mentions). Fautes de l'édition vues sur l'image et gardées dans le latin :
+#   « ser-cundo » (p. 466-467, pour « secundo », traduit « secondement »), « cum lætitiæ perpetramus » (p. 468,
+#   traduit « avec joie »). Lu sur l'image : « « Dulcedo. » » (p. 465, ABBYY « a »), « « Ad te. » » (p. 467, marque
+#   parasite entre les mots ôtée), « ita et nos » (p. 468), « interiorem » (p. 465-466). Supprimée : signature
+#   « T. II. 30 » (p. 465). Pas d'italique.
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
