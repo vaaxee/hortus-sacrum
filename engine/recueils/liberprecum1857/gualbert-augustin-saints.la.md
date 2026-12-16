@@ -1,0 +1,15 @@
+### Sancti Joannis Gualberti abbatis oratio ad beatam Mariam Virginem.
+
+Te supplico, virgo sancta Maria, Mater Christi immaculata, puerpera, stella maris splendida, regina cœlorum digna, aula Dei munda, porta Christi conclusa, in mulieribus benedicta, super cœlos exaltata, Genitrix Christi, apud Filium tuum Dominum pro peccatis meis intervenire digneris : nullus est enim in creaturis dignior te, quia ipse, qui creavit te, natus est, et perinde nullum libentius exaudit quam te. Sub tuis ergo visceribus confugio. Amen.
+
+### Sancti Joannis Gualberti preces ad sanctum Michaelem Archangelum.
+
+Obsecro te, gloriosissime Michael, princeps exercitus Angelorum, quem Jesus Dominus noster ideo voluit mortalibus manifestum fieri, ut quos ille de sub jugo dæmoniacæ servitutis, sanguinem suum fundendo eripuit, tu eos ab illius insidiis angelica potestate protegas et virtute orationis defendas : funde pro me quotidie preces tuas, ut donet mihi Dominus contra vulneratum superbum humilitatis fortissima arma, quibus et illi fortiter resistere valeam et Domino nostro suppliciter obedire, et societatem angelicæ beatitudinis, quam ille superbiendo perdidit, dignis ego obediendo apprehendere valeam. Amen.
+
+### Sancti Augustini invocatio ad sanctos.
+
+Felices sancti Dei omnes, qui jam pertransistis hujus mortalitatis pelagus, et pervenire meruistis ad portum perpetuæ quietis, securitatis et pacis : securi et tranquilli, semperque festivi atque gaudentes estis.
+
+Obsecro vos per matrem charitatem, securi estis de vobis, solliciti estote de nobis : securi estis de vestra immarcessibili gloria, solliciti estote de nostra multiplici miseria. Per ipsum vos rogo, qui vos elegit, qui vos tales facit, de cujus pulchritudine jam satiamini, de cujus immortalitate immortales facti estis, de cujus beatissima visione semper gaudetis, estote jugiter memores nostri ; subvenite nobis miseris, qui adhuc in salo hujus vitæ circumstantibus agitamur procellis.
+
+Vos portæ pulcherrimæ, quæ in magnam surrexistis altitudinem, adjuvate nos vile pavimentum, longe inferius jacens. Date manum, et erigite jacentes super pedes : ut convalescentes de infirmitate, fortes efficiamur in bello. Intercedite atque orate constanter atque indesinenter pro nobis miseris multumque negligentibus peccatoribus, ut per vestras orationes vestro sancto consortio conjungamur : quia aliter salvi esse non possumus. Sumus namque valde fragiles et nullius virtutis homunciones : animalia ventris et carnis mancipia, in quibus vix aliquod probitatis vestigium apparet. Et tamen sub Christi confessione positi, ligno crucis ferimur, navigantes per hoc mare magnum et spatiosum ubi sunt reptilia quorum non est numerus, ubi sunt animalia pusilla cum magnis, ubi est draco sævissimus, semper paratus ad devorandum, ubi sunt loca periculosa Scylla et Charybdis, et alia innumerabilia, in quibus naufragantur incauti, et in fide dubii. Orate Deum, orate piissimi, orate, omnia agmina sanctorum et universi cœtus beatorum, ut vestris precibus meritisque adjuti, salva nave et integris mercibus pervenire mereamur ad portum perpetuæ quietis, continuæ pacis, et nunquam finiendæ securitatis.
