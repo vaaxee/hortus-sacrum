@@ -322,3 +322,17 @@
 #   une erreur : il concernait la prière suivante) ; saint Thomas « Omnipotens sempiterne Deus, ecce accedo »
 #   (`thomas1921:avant-la-communion`, 65 % de 5-grammes communs) ; *Alia oratio* « Ego volo celebrare missam » (son
 #   indulgence n'est pas comptée) et « Gaudium cum pace » : Missel. Le t. I est ainsi entièrement versé ou écarté.
+#
+# Tome II (`liberprecuminquo02unse`, vue = page + 6). Texte ABBYY tiré du PDF d'archive.org (pdftotext -raw),
+#   seconde lecture Tesseract (lat). Contrôles ajoutés pour ce tome : liste de tous les désaccords tranchés
+#   automatiquement (relus un à un), et comparaison mot à mot du texte établi avec l'ABBYY (`diffab`).
+#
+# II. 1. IVe partie, *Beati Guillelmi abbatis sancti Theodorici meditativæ orationes*, I-III, p. 5-22 (vues 11-28) :
+#   une pièce (`liberprecum1857:guillaume-1`), un sous-titre par oraison (numéro et sommaire de l'édition). Rien
+#   d'équivalent dans l'app. Paragraphes : fins de ligne courtes de l'édition. Fautes de l'édition vues sur l'image
+#   et gardées : « tu plaster noster » (p. 6, pour « plastes »), « forsitam » (p. 16), « raciotinatione » (p. 15),
+#   « sommiet » (p. 14), « in verbo tua vita est » (p. 8), « non dividat. Trinitas, non confundat unitas » (p. 22,
+#   ponctuation), « in gaudio Sanctus Spiritus exhilarescit » (p. 22). Lu sur l'image : « O æterna sapientia »
+#   (p. 6), « contumeliæ » (p. 6), « coest » (p. 7, et non « cœst »), « ab eo quod es » (p. 22), « in omnibus his »
+#   (p. 10 ; ABBYY « bis »), « fatua animæ meæ » (p. 13 ; Tesseract « animo mes »), « exhilarescit » (p. 22,
+#   coupure), « « Gloriam » (p. 20). Supprimée : signature « t. ii. 2 » (p. 18).
