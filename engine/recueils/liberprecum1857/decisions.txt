@@ -413,6 +413,18 @@
 #   lecture « t. 1 ». Dans la traduction, le Christ parlant à l'âme (p. 107) la tutoie, comme ailleurs dans
 #   l'unité ; l'âme vouvoie Dieu.
 #
+# II. 8. Même méditation, § 12-21, p. 110-124 (vues 116-130 ; jusqu'à « fullo facere super terram », avant le § 22) :
+#   une pièce (`liberprecum1857:miserere-2`), mots du psaume en italique relevés sur l'image. Fautes de l'édition
+#   vues sur l'image et gardées : « in baptismo ;, sic » (p. 114, les deux signes imprimés), « incerta est et
+#   occculta » (p. 121), « tu propitus remisisti » (p. 121), « sapienti modetione » (p. 119), « Et proptera tibi »
+#   (p. 115), « ita e converso » (p. 118), « hæc hyssopus … hac hyssopo » (p. 123), « O vera charitas, et non chara
+#   veritas » (p. 121, traduit tel quel). Lu sur l'image contre l'ABBYY : « coram te feci » (p. 111), « singula »
+#   (p. 112-113), « mundum » (p. 114, marque parasite), « fœditate suæ » (p. 114), « luctantem » (p. 116-117),
+#   « illo », « hoc », « carnalis », « adhuc » (p. 117-118), « meæ conturbaverunt » (p. 118), « sagittæ tuæ, Domine »
+#   (p. 119), « dilexisti » (p. 121), « hyssopus » (p. 122-123), « humilitatis tuæ librum », « humilis » (p. 123),
+#   « radicitus adhærerent » (p. 123), « constanter valeam » (p. 119), « quomodo » (p. 117, o mal venu, lu
+#   « quomcdo »). Supprimées : signature « T. II. 8 » (p. 113) et le point parasite après « tenemur, » (p. 113).
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
