@@ -562,6 +562,33 @@
 #   « fortudinem » ; « sinceriter » ; « tum spes mea ampliori pulchritudine augmentatur » (p. 411, traduit tel
 #   quel : « mon espérance ») ; « gratulemur… exsultabimus… jucundamur » (p. 414, temps mêlés, rendus tels quels).
 #
+# II. 22. `liberprecum1857:corona-4` : chapitres X-XII de la *Corona*, p. 416-423 (vues 422-429). Italique : le
+#   verset du psaume CXLIV (p. 417). La prière du ch. XI (« In periculis… respice Stellam, invoca Mariam », p. 420)
+#   est le passage de saint Bernard que l'auteur cite ; Guéranger (`data/recueils/gueranger/v14.json`) en donne une
+#   autre traduction dans un autre ensemble : ce n'est pas un doublon de pièce, la prière fait partie du chapitre.
+#   Lu sur l'image : « tuæ coronæ » (p. 416), « somniculosi », « gratiosum » (p. 417-418, coupure et signature
+#   « T. II. 27 » ôtée), « tentamentis », « ærumnis » (p. 418), « laudabile » (p. 420-421, coupure),
+#   « transcendis », « virtuosa » (p. 421-422), « tuæ charitatis », « inhæream » (p. 422-423), « cæcus » (p. 423).
+#   Marques parasites ôtées (p. 416-419, 421). Accent typographique « pià » (p. 423) non gardé. Leçons gardées :
+#   « perornatum » (p. 417, espacé « per ornatum » dans la ligne justifiée) ; « servitus tuus » (p. 420) gardé
+#   au latin, traduit « un de vos serviteurs » ; « Tu autem, Domine » (p. 422, au masculin au milieu de la prière à
+#   la Vierge) gardé et traduit tel quel « Seigneur » ; « Te ergo venerabilem virginem… ut hanc animam… reddas »
+#   (p. 418, sans verbe principal) traduit tel quel, sans suppléer de verbe.
+#
+# II. 23. `liberprecum1857:corona-5` : chapitres XIII-XV de la *Corona*, p. 423-432 (vues 429-438). Chant « Sol luna
+#   lucidior » (10 vers, p. 425, un seul bloc) gardé en vers. Italique : le Cantique (« Quæ est ista… ordinata »,
+#   p. 423-424, le point d'interrogation en romain ; « Terribilis ut castrorum acies », p. 424). Note de l'éditeur
+#   au bas de la p. 431 (« (*) Forte : generalem, vel generosam. », sur « generandam ») : l'appel « (*) » reste dans
+#   le texte, la note est donnée à la fin de la pièce ; un seul astérisque par ligne, sans effet sur l'italique.
+#   Lu sur l'image : « inhæream » (p. 423), « exstitisti », « lætantibus, Angelis » (virgule, p. 424), « auroræ »,
+#   « cœli », « tanquam a » (p. 424), « Præparans » (p. 425), « tantæ », « de te loquenti », « reverendissima »,
+#   « tuæ nobilis » (p. 427), « cinnamomo », « contremiscit », « aperuerit » (p. 427-428, coupure), « tuæ
+#   coronæ », « luminositatem », « degustans », « viscerosæ », « arentia », « superioritatem », « coercibilem »,
+#   « fulgentis », « animæ meæ », « tripudium » (p. 429-432) ; signature et marques parasites ôtées (p. 423-424).
+#   Leçons gardées et traduites telles quelles : « merituorum » (p. 425-426, coupure « meri-tuorum »), « specluetur »
+#   (p. 426, coupure « speclue-tur », vérifiée à l'agrandissement) rendu « qu'elle contemple », « dictator devotus »
+#   (p. 425), « incircunscriptum », « si quidem » (p. 430), « subvenis » après « ut » (p. 430), « generandam ».
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
