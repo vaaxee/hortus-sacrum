@@ -574,5 +574,23 @@
   "fichier_latin": "miserere-2.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:miserere-3",
+  "titre": "Méditation de saint Anselme sur le Miserere, 3 (§ 22-32 : Auditui meo dabis gaudium … Exsultabit lingua mea justitiam tuam) (traduction de travail, non approuvée, à relire) (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Suite de la méditation attribuée par l'édition à saint Anselme sur le psaume Miserere (t. II, IVe partie) : § 22-32, versets Auditui meo dabis gaudium à Libera me de sanguinibus … exsultabit lingua mea justitiam tuam (le cœur pur, la virginité perdue et pleurée, l'esprit principal, la délivrance des sangs). Les mots du psaume sont en italique comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. II",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo02unse",
+   "page": "124-140 (vues 130-146)"
+  },
+  "fichier": "miserere-3.md",
+  "fichier_latin": "miserere-3.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]

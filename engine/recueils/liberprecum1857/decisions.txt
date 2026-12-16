@@ -425,6 +425,22 @@
 #   « radicitus adhærerent » (p. 123), « constanter valeam » (p. 119), « quomodo » (p. 117, o mal venu, lu
 #   « quomcdo »). Supprimées : signature « T. II. 8 » (p. 113) et le point parasite après « tenemur, » (p. 113).
 #
+# II. 9. Même méditation, § 22-32, p. 124-140 (vues 130-146 ; jusqu'à « de liberatione mea indubia », avant le
+#   § 33) : une pièce (`liberprecum1857:miserere-3`), mots du psaume en italique relevés sur l'image. Fautes ou
+#   leçons difficiles de l'édition vues sur l'image et gardées, traduites telles quelles : « matri filiorum et et
+#   filiis Zebedæi » (p. 127), « omnis fœdatio non est digna animæ continentis » (p. 130), « redde mihi lætitiam,
+#   quem prius habui » (p. 135), « te videbunt Et Spiritum sanctum tuum » (p. 135, sans point), « ad hoc ut rectus
+#   Dominus Deus noster, et non est iniquitas in eo » (p. 136, phrase sans verbe), « procedebant ,) » (p. 137),
+#   « ab errore vitæ tuæ » (p. 137), « audi afficaciter » (p. 137), « non illam justitiarum justitiam non possem »
+#   (p. 139). Lu sur l'image contre l'ABBYY : « quæ adhuc est » (p. 124-125), « Cherub » (p. 125), « lavares »
+#   (p. 126), « contemplatur » (p. 126), « Zebedæi », « vere », « nescivi », « revertendo », « prævaricator »
+#   (p. 127-128), « tu es cor » (p. 127), « constituendæ » (p. 130), « bonæ conscientiæ », « Væ, quia » (p. 131-132),
+#   « justitiæ tuæ solius » (p. 133), « futurum » (p. 135), « sic cor meum » (p. 137), « qui es firmamentum »
+#   (p. 138), « me de sanguinibus », « incorruptionem » (p. 138-139), « Vere tunc satiabor » (p. 139), « ago de »
+#   (p. 140). Points hauts « consedere · non illam » et « timens · sed » (p. 139) lus comme deux-points (le second
+#   ainsi lu par l'ABBYY). Supprimées : signature « T. II. 9 » (p. 129), marques parasites « notitiam.denegaret »
+#   (p. 138) et en marge (p. 135, 136).
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues

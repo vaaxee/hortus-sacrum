@@ -47,7 +47,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   (recherche web, archive.org) : aucune trouvée. **Décision du 10 déc.** : traductions de travail (non approuvées, à
   relire), latin recopié sur l'image, aucune indulgence, une unité par section. **T. I terminé** (24 pièces) :
   IIe et IIIe parties (p. 111-514, 17 pièces) et Ire partie (p. 37-110, 7 pièces), le reste écarté (Missel, Denain,
-  doublons ; détail dans l'audit). T. II commencé : Guillaume de Saint-Thierry, oraisons I-XII (p. 5-86, terminées), *Viri docti et sancti contemplationes* (p. 86-96), saint Anselme, *Meditatio super Miserere* § 1-21 (p. 96-124) ; tri provisoire du reste dans l'audit. Deux pièces absentes de l'app laissées de côté, à fournir dans
+  doublons ; détail dans l'audit). T. II commencé : Guillaume de Saint-Thierry, oraisons I-XII (p. 5-86, terminées), *Viri docti et sancti contemplationes* (p. 86-96), saint Anselme, *Meditatio super Miserere* § 1-32 (p. 96-140) ; tri provisoire du reste dans l'audit. Deux pièces absentes de l'app laissées de côté, à fournir dans
   une traduction française ancienne approuvée : le *Rhythmus* de saint Thomas « Adoro te devote » (t. I,
   p. 81-82) et la prière de saint Ambroise « Summe sacerdos » de la préparation à la messe du Missel (t. I,
   p. 29-36). Liste à relire dans
