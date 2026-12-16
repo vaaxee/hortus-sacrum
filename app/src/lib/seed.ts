@@ -240,20 +240,26 @@ export async function amorcerSources(fetchFn: typeof fetch = fetch): Promise<voi
 	const rep = await fetchFn('/data/prieres/sources.json');
 	if (!rep.ok) return;
 	const doc = (await rep.json()) as { pieces: Omit<Texte, 'origine' | 'ordre' | 'creeLe' | 'modifieLe'>[] };
-	const livres = new Set(((await db.meta.get('sources'))?.valeur as string[] | undefined) ?? []);
-	await reviser(doc.pieces as (Texte & { revision?: number })[]);
-	const nouveaux = doc.pieces.filter((p) => !livres.has(p.id));
-	if (!nouveaux.length) return;
-	const dernier = await db.textes.orderBy('ordre').last();
-	let ordre = (dernier?.ordre ?? 0) + 1;
-	for (const brut of nouveaux) {
-		livres.add(brut.id);
-		if (await db.textes.get(brut.id)) continue;
-		const x = { ...brut, origine: 'officielle', ordre: ordre++, creeLe: DEPART, modifieLe: DEPART } as Texte;
-		x.original = contenu(x);
-		await db.textes.put(x);
-	}
-	await db.meta.put({ cle: 'sources', valeur: [...livres] });
+	// une seule transaction et des lectures/écritures groupées : au premier lancement, plusieurs centaines de pièces
+	await db.transaction('rw', db.textes, db.meta, async () => {
+		const livres = new Set(((await db.meta.get('sources'))?.valeur as string[] | undefined) ?? []);
+		await reviser(doc.pieces as (Texte & { revision?: number })[]);
+		const nouveaux = doc.pieces.filter((p) => !livres.has(p.id));
+		if (!nouveaux.length) return;
+		const presents = await db.textes.bulkGet(nouveaux.map((p) => p.id));
+		const dernier = await db.textes.orderBy('ordre').last();
+		let ordre = (dernier?.ordre ?? 0) + 1;
+		const aEcrire: Texte[] = [];
+		nouveaux.forEach((brut, i) => {
+			livres.add(brut.id);
+			if (presents[i]) return;
+			const x = { ...brut, origine: 'officielle', ordre: ordre++, creeLe: DEPART, modifieLe: DEPART } as Texte;
+			x.original = contenu(x);
+			aEcrire.push(x);
+		});
+		if (aEcrire.length) await db.textes.bulkPut(aEcrire);
+		await db.meta.put({ cle: 'sources', valeur: [...livres] });
+	});
 }
 
 /**
@@ -262,19 +268,21 @@ export async function amorcerSources(fetchFn: typeof fetch = fetch): Promise<voi
  */
 async function reviser(pieces: (Texte & { revision?: number })[]): Promise<void> {
 	const faites = ((await db.meta.get('revisions'))?.valeur as Record<string, number> | undefined) ?? {};
-	let change = false;
-	for (const p of pieces) {
-		if (!p.revision || (faites[p.id] ?? 0) >= p.revision) continue;
-		faites[p.id] = p.revision;
-		change = true;
-		const t = await db.textes.get(p.id);
-		if (!t || !(t.modifieLe === DEPART || t.original === contenu(t))) continue;
+	const aFaire = pieces.filter((p) => p.revision && (faites[p.id] ?? 0) < p.revision);
+	if (!aFaire.length) return;
+	const enBase = await db.textes.bulkGet(aFaire.map((p) => p.id));
+	const aEcrire: Texte[] = [];
+	aFaire.forEach((p, i) => {
+		faites[p.id] = p.revision!;
+		const t = enBase[i];
+		if (!t || !(t.modifieLe === DEPART || t.original === contenu(t))) return;
 		const { revision: _r, ...brut } = p;
 		const x = { ...t, ...brut } as Texte;
 		x.original = contenu(x);
-		await db.textes.put(x);
-	}
-	if (change) await db.meta.put({ cle: 'revisions', valeur: faites });
+		aEcrire.push(x);
+	});
+	if (aEcrire.length) await db.textes.bulkPut(aEcrire);
+	await db.meta.put({ cle: 'revisions', valeur: faites });
 }
 
 /**
