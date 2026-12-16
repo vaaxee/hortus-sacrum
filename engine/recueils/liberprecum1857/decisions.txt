@@ -458,6 +458,35 @@
 #   « traduction de travail » (ajoutée par ajouter.py à un titre qui la contenait déjà) ; doublon retiré, textes
 #   inchangés ; `miserere-1` et `-2` (déjà dans main) passent à `revision` 2, `-3` (pas encore dans main) reste à 1.
 #
+# II. 11. Saint Anselme, prologue et Meditationes, p. 158-320 (vues 164-326) : tout écarté. Le prologue (« Meditationes
+#   seu orationes quæ subscriptæ sunt… ») est un avis au lecteur, non une prière. Les Méditations de l'édition sont,
+#   dans l'ordre, celles du t. I de Denain, déjà dans l'app en français ancien approuvé (`anselme1848:meditation-*`) :
+#   I, III-IX = Denain I, III-IX ; X (« Dulcis Jesus », Passion) = XI ; XI (rédemption) = XII ; XII (« Jucunditate,
+#   pietate… ») = XIII ; XIII (« Verbum secretum mihi est ad te ») = XIV ; XV-XVII (bienfaits passés, présents,
+#   futurs) = XVI-XVIII ; XIX (douceur de la majesté divine) = XX ; XX (absence de Dieu) = XXI ; XXI (« … homuncio, fuge
+#   paululum… ») = XXII. L'édition omet elle-même II (terreur du jugement, « inter præcedentes orationes »), XIV
+#   (« sub nomine Hugonis Victorini ») et XVIII (« Tu es Deus meus vivus », déjà donnée). Comparaison par les titres
+#   et les premières phrases (lecture ABBYY, sans transcription).
+#
+# II. 12. Ve partie, saint Anselme, prières à la croix (5) et à Marie (16), p. 321-376 (vues 327-382) : toutes
+#   écartées. Croix 1-5 = Denain, t. II, XLI-XLV ; Marie 1-3 = XLVI-XLVIII ; 4 (« Singularis meriti ») = XLIX, écartée
+#   par Denain comme déjà dans `gautier1897:prieres-confession-communion` ; 5-15 = L-LX ; 16 (hymne « Maria templum
+#   Domini ») = LXI. Même méthode.
+#
+# II. 13. p. 471-474 (vues 477-480) : une pièce (`liberprecum1857:gualbert-augustin-saints`), prière de saint Jean
+#   Gualbert à la Vierge, sa prière à saint Michel, invocation de saint Augustin aux saints (« Felices sancti Dei
+#   omnes »), rien d'équivalent dans l'app (recherche des incipits latins et de tournures françaises dans
+#   sources.json, jardin.json et data/recueils/). Écartées : « Ad sanctos Angelos custodes » (deux courtes prières,
+#   « Adsit, quæso, mihi beatorum Angelorum tuorum pia custodia… » et « Angelum tuum sanctum nobis hic et ubique
+#   largire… », déjà dans `liberprecum1857:usu-psalmorum`) et la prière de saint Anselme à l'ange gardien (Denain,
+#   t. II, LXII). Lu sur l'image : « deviare » (ABBYY « dexiare »), « gaudetis , estote » (marque parasite ôtée),
+#   « Gualberti » ; pas d'italique. Signature de page « — 474 — » ôtée.
+#
+# II. 14. Saint Anselme, prières aux saints et prière d'un prélat au patron de son Église, p. 474-536 (vues
+#   480-542) : toutes écartées, = Denain, t. II, LXIII-LXXII, LXXIV, LXXV (saint Jean-Baptiste, saint Pierre, saint
+#   Paul, saint André, saint Jean deux fois, saint Étienne, saint Laurent, saint Martin, saint Benoît, sainte
+#   Madeleine, prélat) ; Denain LXXIII (saint Dunstan) n'est pas dans l'édition. Même méthode.
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues

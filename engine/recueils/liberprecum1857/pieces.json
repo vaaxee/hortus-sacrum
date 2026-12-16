@@ -610,5 +610,23 @@
   "fichier_latin": "miserere-4.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:gualbert-augustin-saints",
+  "titre": "Prières de saint Jean Gualbert à la Vierge et à saint Michel ; invocation de saint Augustin aux saints (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Ve partie (t. II) : prière de saint Jean Gualbert à la Vierge (fin des prières à Marie), sa prière à saint Michel (« Preces ad sanctos Angelos ») et l'invocation de saint Augustin aux saints (« Preces ad sanctos », attribution de l'édition). Les deux courtes prières « Ad sanctos Angelos custodes » (déjà dans liberprecum1857:usu-psalmorum) et la prière de saint Anselme à l'ange gardien (Denain, t. II, Méditation LXII, déjà dans l'app) ne sont pas répétées. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. II",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo02unse",
+   "page": "471-474 (vues 477-480)"
+  },
+  "fichier": "gualbert-augustin-saints.md",
+  "fichier_latin": "gualbert-augustin-saints.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]
