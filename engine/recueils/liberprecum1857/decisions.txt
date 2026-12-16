@@ -533,6 +533,35 @@
 #   comme « altàre » en I. 8. Leçons gardées et traduites telles quelles : « in merito liberas » (p. 392),
 #   « Mariæ lato de cœlis » (p. 396, « apporté du ciel à Marie »), « prout hic unitur » (p. 393).
 #
+# II. 20. `liberprecum1857:corona-2` : chapitres IV-VI de la *Corona*, p. 397-408 (vues 403-414). Chants gardés en
+#   vers, chacun d'un seul bloc comme dans l'édition : « Ave, Virgo cælibata » (18 vers, p. 399), « Mariæ nomen
+#   aureum » (8 vers, p. 402), « Tu es cella custos unguentorum » (24 vers, p. 405-406), « Tu convallis humilis »
+#   (12 vers, p. 406-407) ; la prière « Ave, plena cœlesti gratia » (p. 404) est imprimée en prose et reste en prose.
+#   Italique : la citation de la Genèse (p. 402). Lu sur l'image : « sanctius » (p. 398, coupure), « recalescunt »,
+#   « sponsæ », « filiæque amantissimæ », « exstinguis », « præcellis », « nutristi », « castificata »,
+#   « conscientia » (p. 401-402, coupure et signature « T. II. 26 » ôtée), « verborum », « es mater », « casta
+#   puerpera » (p. 403), « sol et luna » (p. 405), « sustentas », « mœrentibus », « et immarcessibilis », « ægros
+#   medicans », « mœstos consolans », « lætificans », « quæ dejectæ », « æstuantium », « inflamma ». Lettres
+#   abîmées à l'impression, lues d'après le mot : « magis-r a » (p. 401) lu « magistra », « humil's » (p. 406) lu
+#   « humilis ». Marques parasites ôtées (« i » devant « Christus », p. 406-407). « Ut sol est luce fulgidum » :
+#   la ponctuation finale, douteuse, lue comme virgule. Leçons gardées et traduites telles quelles : « singularis
+#   integritate, excellens integritate » (p. 400, le même mot deux fois), « Amigdalus », « ante lucanum »,
+#   « pygmentum », « quæ dejectæ mentis ruinas erigit, et ardenter restringis » (p. 407, passage de la troisième à
+#   la deuxième personne, rendu tel quel).
+#
+# II. 21. `liberprecum1857:corona-3` : chapitres VII-IX de la *Corona*, p. 408-416 (vues 414-422). Le chant
+#   « Salve, flumen misericordiæ » (25 vers, p. 414-415, un seul bloc) est gardé en vers ; la suite « Sacra mater
+#   Dei… » est imprimée en prose. Italique : la citation de la Genèse (p. 413). Lu sur l'image : « solatium »
+#   (p. 409, coupure), « charitatem », « munditiæ tuæ », « deglutiat », « degustem », « involvamur », « sanctum »
+#   (p. 410-411, coupure), « pulchritudine augmentatur », « nobis » (p. 412), « ægritudo prævalida »,
+#   « prærogativas », « vere » (minuscule, p. 413), « ex tua pietate » (p. 414), « jubilus », « pro tuæ gloriæ ».
+#   Lettre déplacée au-dessus de la ligne, remise à sa place : « melliflu‹i› » (p. 409), « virgine‹i› uteri »
+#   (p. 413). Accents typographiques non gardés : « máter », « Laudès » (p. 415). Marques parasites ôtées
+#   (p. 408, 412, 414, 415). Leçons gardées : « Huic ; Domina » (p. 408, ponctuation, rendue par une virgule) ;
+#   « virginate lucida » (p. 408) gardé au latin, traduit « par la virginité » comme « ser-cundo » en II. 18 ;
+#   « fortudinem » ; « sinceriter » ; « tum spes mea ampliori pulchritudine augmentatur » (p. 411, traduit tel
+#   quel : « mon espérance ») ; « gratulemur… exsultabimus… jucundamur » (p. 414, temps mêlés, rendus tels quels).
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues

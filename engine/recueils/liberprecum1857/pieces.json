@@ -718,5 +718,41 @@
   "fichier_latin": "corona-1.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:corona-2",
+  "titre": "Livret de la couronne de la Vierge, attribué à saint Ildefonse, 2 (chapitres IV-VI) (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre IV (la sarde, avec le chant « Ave, Virgo cælibata »), V (le lis, avec le chant « Mariæ nomen aureum »), VI (la calcédoine, avec les chants « Tu es cella custos unguentorum » et « Tu convallis humilis »), chacun suivi de sa prière. Les chants sont gardés en vers comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. II",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo02unse",
+   "page": "397-408 (vues 403-414)"
+  },
+  "fichier": "corona-2.md",
+  "fichier_latin": "corona-2.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
+ },
+ {
+  "id": "liberprecum1857:corona-3",
+  "titre": "Livret de la couronne de la Vierge, attribué à saint Ildefonse, 3 (chapitres VII-IX) (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre VII (l'Arcture), VIII (le saphir), IX (le safran, avec le chant « Salve, flumen misericordiæ » dans la prière), chacun suivi de sa prière. Le chant est gardé en vers comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. II",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo02unse",
+   "page": "408-416 (vues 414-422)"
+  },
+  "fichier": "corona-3.md",
+  "fichier_latin": "corona-3.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]
