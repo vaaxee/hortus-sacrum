@@ -40,6 +40,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:bernard-pro-anima-2` | même section, V-X | t. I, 500-514 (508-522) | « Pater » de V à IX = le père spirituel (« mon père »), non Dieu ; « apponitur albus » (mot manquant), « on sert du blanc » ; « bidelli », « appariteur » ; « gastellum », « gâteau » ; « Ægyptium tuum », « votre Égyptien » |
 | `liberprecum1857:bernard-lamentation` | Ire partie (après la messe), *Lamentatio in passionem Christi. Ex sancto Bernardo* | t. I, 98-104 (106-112) | « causa tuæ culpæ », « la cause de votre faute imputée » (à revoir) ; « quod majus esset cum magis esset gaudentium », passage obscur, à revoir ; « hominis Dei conspice pœnam », « la peine de l'Homme-Dieu » |
 | `liberprecum1857:ambroise-secunda-precatio` | Ire partie (avant la messe), *Secunda precatio sancti Ambrosii* | t. I, 37-53 (45-61) | « patrator », « auteur » ; « ostium circumstantiæ », « porte de circonspection » ; références bibliques de l'édition gardées (chiffres romains en capitales) ; « Ira viri », « colère de l'homme » |
+| `liberprecum1857:quarta-praeparatio` | Ire partie (avant la messe), *Quarta præparatio*, saint Ambroise (deux prières), *Oratio ante Eucharistiæ perceptionem* (seconde partie), salutation de saint Anselme, prière mozarabe | t. I, 64-70 (72-78) | « ut sumus viventes », « de vivre comme nous vivons » ; « in evum » (fautes de l'édition gardées), « à jamais » ; salutation en vers rendue vers à vers |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -51,11 +52,14 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | IIe partie, saint Pierre Damien, prières 13 et 15 | t. I, 253-255 | mêmes prières que les deux prières au Crucifix de `liberprecum1857:usu-psalmorum-2` (XI) |
 | IIe partie, *Orationes sancti Anselmi*, 30 prières | t. I, 255-357 | Méditations I-XXVI et XXXVI-XXXIX du t. II de Denain, déjà dans l'app en français ancien approuvé (`anselme1848:t2-*`) |
 | IIe partie, De usu psalmorum (seconde partie), XII, prière de Prime « Domine Deus, qui ad principium hujus diei » | t. I, 203 | oraison de Prime du Bréviaire romain (Office de l'app) |
+| Ire partie, *Tertia præparatio* (saint Anselme, prières « pro sacerdote ») | t. I, 53-64 | méditations XXVII-XXXV du t. II de Denain, déjà dans l'app en français ancien approuvé (`anselme1848:t2-meditation-27-*` à `-35-*`) |
+| Ire partie, *Quarta præparatio* : saint Grégoire « Da mihi, Domine, confessionem », Isidore « Misericordiam tuam, Domine, deprecor » | t. I, 66-67 | déjà versées dans `liberprecum1857:officia-per-ferias` |
+| Ire partie, *Oratio ante Eucharistiæ perceptionem*, première partie « Domine Jesu Christe, fili Dei vivi, qui ex voluntate Patris » | t. I, 68 | prière du Missel (et `anselme1848:t2-meditation-35-*`) |
 | IIIe partie, *Sex formulæ orationis Bedæ*, 5e formule « In nomine Patris… Gabriel, esto mihi lorica » | t. I, 467 | invoque, à côté de Gabriel, Michel et Raphaël, des anges nommés Uriel, Rumiel, Paniel, noms que l'Église ne reçoit pas (concile de Rome de 745) : écartée, à trancher par l'utilisateur |
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110, hors p. 37-53 et 98-104 ; tri provisoire ci-dessous) et le t. II (`liberprecuminquo02unse`). La IIIe partie du t. I (p. 377-514) est entièrement versée ou écartée.
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110, hors p. 37-70 et 98-104 ; tri provisoire ci-dessous) et le t. II (`liberprecuminquo02unse`). La IIIe partie du t. I (p. 377-514) est entièrement versée ou écartée.
 
 ### Tri provisoire de la Ire partie du t. I (p. 21-110, vues 29-118)
 
@@ -67,8 +71,8 @@ Repérage sur le texte ABBYY et comparaison des 5-grammes latins ; à confirmer 
 | 29-36 | *Oratio sancti Ambrosii* « Summe sacerdos » (par jours) | Missel, et 76 % commun avec `thomas1921:avant-la-communion` : à écarter |
 | 36-37 | *Oratio sancti Thomæ* « Omnipotens sempiterne Deus, ecce accedo » | Missel / `thomas1921:*` : à écarter après vérification |
 | 37-53 | *Secunda precatio sancti Ambrosii* « Summa et incomprehensibilis natura » | **versée** (`liberprecum1857:ambroise-secunda-precatio`) |
-| 53-64 | *Tertia præparatio* : prières de saint Anselme, prières « pro sacerdote » | Anselme à comparer à Denain t. II (`anselme1848:t2-*`) ; « pro sacerdote » : à verser |
-| 64-70 | *Quarta præparatio* : saint Ambroise ; saint Grégoire « Da mihi, Domine, confessionem » ; Isidore « Misericordiam tuam, Domine, deprecor » ; « Ante Eucharistiæ perceptionem » ; salutation de saint Anselme | Grégoire = `liberprecum1857:officia-per-ferias` (70 %) : à écarter ; Isidore (26 % commun avec la même pièce) : à vérifier ; le reste : à verser ou comparer à Denain |
+| 53-64 | *Tertia præparatio* : prières de saint Anselme, prières « pro sacerdote » | **écartée** : méditations XXVII-XXXV du t. II de Denain (`anselme1848:t2-meditation-27-*` à `-35-*`) |
+| 64-70 | *Quarta præparatio* : saint Ambroise ; saint Grégoire « Da mihi, Domine, confessionem » ; Isidore « Misericordiam tuam, Domine, deprecor » ; « Ante Eucharistiæ perceptionem » ; salutation de saint Anselme ; saint Ambroise *ante missam* ; prière mozarabe | **versée** (`liberprecum1857:quarta-praeparatio`), sauf Grégoire et Isidore (déjà dans `liberprecum1857:officia-per-ferias`) et la première partie de l'*Oratio ante Eucharistiæ perceptionem* (Missel) : écartés |
 | 70-79 | *Quinta præparatio* : confession, saint Ambroise, saint Pierre Damien, « Oratio excellentissima », saint Jean Gualbert ; *Canticum trium puerorum* | cantique et ses oraisons : Missel, à écarter ; le reste : à verser après vérification |
 | 79-98 | Après la messe : saint Thomas « Gratias tibi ago », saint Bonaventure « Transfige », *Adoro te*, « Obsecro te, dulcissime » ; extraits de la liturgie de saint Jean Chrysostome ; *Canticum Simeonis* et suite | Missel (action de grâces) : à écarter ; liturgie de saint Jean Chrysostome et suite : à vérifier |
 | 98-104 | *Lamentatio in passionem Christi, ex sancto Bernardo* | **versée** (`liberprecum1857:bernard-lamentation`) |

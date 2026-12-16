@@ -46,8 +46,9 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   évêque de Saint-Claude, **vue sur l'image** (t. I, vue 11) ; latin seul. Cherché une traduction française ancienne
   (recherche web, archive.org) : aucune trouvée. **Décision du 10 déc.** : traductions de travail (non approuvées, à
   relire), latin recopié sur l'image, aucune indulgence, une unité par section ; t. I, IIe et IIIe parties versées
-  (p. 111-514 : 17 pièces), et la *Lamentatio* de saint Bernard (Ire partie, p. 98-104) ; reste la Ire partie du
-  t. I (p. 21-110, tri provisoire dans l'audit) et le t. II ; liste à relire dans
+  (p. 111-514 : 17 pièces) ; Ire partie : *Lamentatio* de saint Bernard (p. 98-104), *Secunda precatio* de saint
+  Ambroise (p. 37-53), *Quarta præparatio* et prières suivantes (p. 64-70), *Tertia præparatio* écartée (= Denain) ;
+  reste la Ire partie du t. I (p. 21-37, 70-98, 104-110, tri provisoire dans l'audit) et le t. II ; liste à relire dans
   `docs/audits/LIBER_PRECUM_TRADUCTIONS_2026-12-10.md`. À trancher : la 5e des *Sex formulæ orationis Bedæ*
   (t. I, p. 467), qui invoque des anges nommés Uriel, Rumiel, Paniel, est écartée en attendant la décision. Une
   traduction ancienne approuvée, si elle est fournie, remplacera ces traductions de travail.
