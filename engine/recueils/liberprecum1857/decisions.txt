@@ -210,3 +210,12 @@
 #   « munditiæ auctor » (p. 490), « Immersi » (p. 492), « Omnia membra mea velut » (p. 493-494, sans ponctuation),
 #   « lætus ad prospera » (p. 496 ; ABBYY « letus »), « negligentias meas », « pejus est », « pœniteat me » (espaces),
 #   « Hæc invitus » (p. 489). Supprimés : signature « 32 T. I. » (p. 497), barre parasite « / » (p. 499).
+#
+# III. 8. Même section, V-X, p. 500-514 (vues 508-522) : une pièce (`liberprecum1857:bernard-pro-anima-2`). Rien
+#   d'équivalent dans l'app (5-grammes latins ≈ 0 %). Le « Pater » de V à IX est le père spirituel à qui le pénitent
+#   se confesse (« Advocabo aliquem de amicis tuis », fin de IV) ; ses réponses (VI-VIII) sont gardées. Fautes de
+#   l'édition vues sur l'image et gardées : « apponitur albus et vinum bonum » (p. 509, mot manquant), « bidelli »
+#   (p. 510), « gastellum » (p. 509), « Redemtpor » (p. 514, dernière ligne : Tesseract ne l'a pas lue, vue sur
+#   l'image). Lu sur l'image : « Ægyptium » (p. 507), « actionum » (p. 507, coupure « actio-num »), « lætificavi »,
+#   « quæ cum multis pugnat » (p. 511). Gardé sans ponctuation : tache entre « cerebrum turbetur » et « nec arguitur »
+#   (p. 510). Supprimée : signature « t. i. 33 » (p. 513).

@@ -37,6 +37,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:bede` | IIIe partie, *Orationes Bedæ venerabilis* (3), *Sex formulæ orationis Bedæ venerabilis* (1re-4e, 6e), *De septem verbis Christi in cruce* | t. I, 459-470 (467-478) | « O beata Trinitas », « Ô bienheureuse Trinité » ; « comæ flammæ », « flammes chevelues » (littéral, à revoir) ; « Gloria tibi pater, qui es frater et mater » rendu tel quel ; « acedia », « paresse » ; 1re formule (« Jacobus atro prostratro agmine ») obscure, traduite au plus près |
 | `liberprecum1857:dialogue-innocent` | IIIe partie, *Innocentii III papæ. Dialogus inter Deum et peccatorem* | t. I, 470-488 (478-496) | « de congruo », « par mode de convenance » ; « habilitas », « disposition » ; « dolet crimina » rendu comme « delet » (« efface ») ; « quanto clementius potentiam meam exstinguere », passage obscur, à revoir ; phrase lacunaire de l'arbre tombé, traduite telle quelle |
 | `liberprecum1857:bernard-pro-anima-1` | IIIe partie, *Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente…*, I-IV | t. I, 488-500 (496-508) | « Utinam sola cœnobia fugiat », « Plût à Dieu qu'elle fuie du moins les monastères » (sens à revoir) ; « apellationes virtutum meis vitiis » (verbe manquant dans l'édition), traduit mot à mot ; « Semper eram ei amarus », « toujours amer envers lui » |
+| `liberprecum1857:bernard-pro-anima-2` | même section, V-X | t. I, 500-514 (508-522) | « Pater » de V à IX = le père spirituel (« mon père »), non Dieu ; « apponitur albus » (mot manquant), « on sert du blanc » ; « bidelli », « appariteur » ; « gastellum », « gâteau » ; « Ægyptium tuum », « votre Égyptien » |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -52,4 +53,4 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIIe partie, p. 500-514 : *Orationes sancto Bernardo adscriptæ*, V-X) et le t. II (`liberprecuminquo02unse`).
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110) et le t. II (`liberprecuminquo02unse`). La IIIe partie du t. I (p. 377-514) est entièrement versée ou écartée.
