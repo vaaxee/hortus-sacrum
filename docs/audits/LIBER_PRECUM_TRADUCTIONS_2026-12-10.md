@@ -50,6 +50,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:guillaume-3` | t. II, IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes*, VII-IX | t. II, 45-60 (51-66) | « faciemus » (faute pour « faciebus »), « les faces » ; « ampliorem quam prius salutaris tui » (mot manquant, non suppléé), « ce qui est de votre salut » ; « inter medios cleros », « entre les deux parts » ; « princeps eorum amor » (ABBYY « famor ») |
 | `liberprecum1857:guillaume-4` | t. II, IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes*, X-XI | t. II, 60-74 (66-80) | dialogue final : *Intentiones*, *Compages*, *Medullæ* (Hébr. iv, 12), « Les intentions », « Les jointures », « Les moelles » ; « Cum enim actum exigit necessitas charitatis ; » (sans principale), traduit tel quel ; « sagorum cilicinorum », « des sayons de poil » |
 | `liberprecum1857:guillaume-5` | t. II, IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes*, XII | t. II, 74-86 (80-92) | « in peccatis præteritæ meæ » (mot manquant, non suppléé), « de mon passé » ; « voluntas magna, illuminata, affecta », « une volonté grande, éclairée, touchée » ; « quodammodo tres sunt affectionum personæ », « trois personnes des affections » |
+| `liberprecum1857:viri-docti` | t. II, IVe partie, *Viri docti et sancti contemplationes*, I-VI | t. II, 86-96 (92-102) | « ut cas acquirerem » (faute pour « eas »), « à les acquérir » ; « mel felleum », « un miel plein de fiel » ; « Quod diligere Deum est summe leve », « Qu'aimer Dieu est souverainement léger » |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -100,7 +101,7 @@ D'après l'index de l'édition (t. II, p. 537-540) et les pièces déjà dans l'
 | Pages | Section | Tri provisoire |
 |---|---|---|
 | 5-86 | IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes* I-XII | I-III **versées** (`liberprecum1857:guillaume-1`), IV-VI **versées** (`liberprecum1857:guillaume-2`, p. 23-45), VII-IX **versées** (`liberprecum1857:guillaume-3`, p. 45-60), X-XI **versées** (`liberprecum1857:guillaume-4`, p. 60-74), XII **versée** (`liberprecum1857:guillaume-5`, p. 74-86) : **terminé** |
-| 86-96 | *Viri docti et sancti contemplationes* (6) | à verser après vérification |
+| 86-96 | *Viri docti et sancti contemplationes* (6) | **versées** (`liberprecum1857:viri-docti`) ; rien d'équivalent dans l'app |
 | 96-158 | Saint Anselme, *Meditatio super Miserere* | à comparer avec Denain, puis à verser |
 | 158-320 | Saint Anselme, prologue et *Meditationes* 1-21 | Denain, t. I, Méditations I-XXIII (`anselme1848:meditation-*`) : à écarter après vérification |
 | 321-332 | Ve partie, saint Anselme, prières à la croix (5) | Denain, t. II, XLI-XLV : à écarter après vérification |

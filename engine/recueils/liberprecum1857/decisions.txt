@@ -388,6 +388,15 @@
 #   quo » (p. 78, marque parasite), « ego scio » (p. 81, ABBYY « Scio »), « in eo discernat et » (p. 80),
 #   « manifestationis tuæ copiosiorem » (p. 86). Supprimée : signature « t. ii. 6 » (p. 81).
 #
+# II. 6. *Viri docti et sancti contemplationes*, I-VI, p. 86-96 (vues 92-102) : une pièce
+#   (`liberprecum1857:viri-docti`), un sous-titre par contemplation. Auteur non nommé par l'édition ; rien
+#   d'équivalent dans l'app (incipit et titres cherchés dans data/ et engine/recueils/). Fautes de l'édition vues
+#   sur l'image et gardées : « magnificentissimæ benignatis tuæ » (p. 86), « Sucurre mihi » (p. 87), « ut cas
+#   acquirerem » (p. 92, pour « eas »), « amicum et delectum tuum » (p. 95). Lu sur l'image contre l'ABBYY :
+#   « labentibus » (p. 91, ABBYY « tabentibus »), « mel felleum » (p. 93, ABBYY « mei »), « et Evam » (p. 93),
+#   « præmium, quod » (p. 87), « V » (p. 92, ABBYY « Y »), « non ob aliud » (p. 96), « veræ inimicitiæ inimicus »
+#   (p. 93, traduit tel quel). La *Sancti Anselmi meditatio super Miserere* commence p. 96 (hors de cette pièce).
+#
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
 #   119-189), cas douteux vus sur l'image (p. ex. « filiis exterius », « contractione », « Heu, heu », « alius pro
