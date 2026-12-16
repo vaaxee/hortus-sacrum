@@ -396,6 +396,23 @@
 #   « labentibus » (p. 91, ABBYY « tabentibus »), « mel felleum » (p. 93, ABBYY « mei »), « et Evam » (p. 93),
 #   « præmium, quod » (p. 87), « V » (p. 92, ABBYY « Y »), « non ob aliud » (p. 96), « veræ inimicitiæ inimicus »
 #   (p. 93, traduit tel quel). La *Sancti Anselmi meditatio super Miserere* commence p. 96 (hors de cette pièce).
+# II. 7. Saint Anselme, *Meditatio super Miserere*, § 1-11, p. 96-110 (vues 102-116) : une pièce
+#   (`liberprecum1857:miserere-1`). Méditation absente des *Méditations* trad. Denain (t. I, Méditations I-XXIII ;
+#   t. II, I-LXXV : aucune sur le Miserere) ; incipit et phrases cherchés dans data/ et engine/recueils/, sans
+#   doublon. Les mots du psaume, en italique dans l'édition, sont en italique (relevés page par page sur l'image).
+#   Fautes ou leçons difficiles de l'édition vues sur l'image et gardées, traduites telles quelles : « quibus imago
+#   Dei asseritur » (p. 98), « Hæc enim tibi blandiens, sive mihi, audeo dicere » (p. 98-99 ; le sens attendrait
+#   une négation, non suppléée), « judicium damnatio accumulans » et « divinarum bonitatis tuæ » (p. 100),
+#   « et mundares. cum, inquam » (p. 99, minuscule), « dic : Volo ; mundare » (p. 106), « Adeo igitur cum fiducia
+#   gratiæ tuæ thronum » (p. 97). Lu sur l'image contre l'ABBYY : « asseritur » (p. 98), « peto » (p. 100, Tesseract
+#   « pelo »), « amplius » (p. 99), « melle » (p. 102), « 7. » (p. 102, fusion « 1. »), « ægyptiaca in » (p. 102),
+#   « Ægypti » (p. 103), « humilis » (p. 105), « medice » (p. 105-106, coupé par la page), « Volo » (p. 106),
+#   « carnis tuæ; sub » et « animæ meæ, et » (p. 107), « quæris quæ ad pacem » (p. 107), « es tanquam » (p. 99),
+#   « in anima mea » (p. 105), « quoniam » (p. 106, « quo- niam » sans trait d'union), « animæ meæ » (p. 110),
+#   « Samaritana » (p. 99, marque parasite sur le a final). Supprimées : signature « T. ii. 7 » (p. 97) et sa
+#   lecture « t. 1 ». Dans la traduction, le Christ parlant à l'âme (p. 107) la tutoie, comme ailleurs dans
+#   l'unité ; l'âme vouvoie Dieu.
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
