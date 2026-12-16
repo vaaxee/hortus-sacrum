@@ -495,6 +495,16 @@
 #   l'image : « sæculum, » (p. 376, pas de point), « filii. » (p. 378), « Virgine : » (p. 379, guillemet parasite de
 #   l'OCR ôté) ; marques parasites ôtées (p. 376, 379, 380). Pas d'italique.
 #
+# II. 16. Rythmes et vers à la Vierge, p. 381-386 (vues 387-392), sans nom d'auteur à la suite de l'office de saint
+#   Pierre Damien : une pièce (`liberprecum1857:rythmes-vierge`). Rien d'équivalent dans l'app ni dans vendor/do
+#   (« Genitrix æterni », « David filia, sancta », « miseratrix, o dominatrix », « thronusque Dei », « Fasciis
+#   membra cinge »). Vers et strophes comme dans l'édition (strophes de quatre vers marquées par le retrait ; vers
+#   contre l'orage et distiques du chant paractérique sans séparation), disposition reprise des lignes Tesseract et
+#   vue sur l'image. Leçons de l'édition gardées, traduites telles quelles : « Sed post virginum Virgo » (p. 382,
+#   « Vierge des vierges »), « plagam sanæ mentis » (p. 384, « la plaie de l'âme saine » ; l'impératif « sana »
+#   n'est pas rétabli). Lu sur l'image : « Ærarium » (p. 383), « ævum » (p. 384), « viæ » (p. 384), « genitæ sit
+#   gloria Proli » (p. 386, « proles » féminin). Supprimée : signature « T. II. 25 » (p. 385).
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues

@@ -56,7 +56,8 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:miserere-3` | t. II, IVe partie, saint Anselme, *Meditatio super Miserere*, § 22-32 | t. II, 124-140 (130-146) | « libera me de sanguinibus », « délivrez-moi des sangs » (pluriel commenté par l'auteur, gardé) ; « omnis fœdatio non est digna animæ continentis », traduit tel quel |
 | `liberprecum1857:miserere-4` | t. II, IVe partie, saint Anselme, *Meditatio super Miserere*, § 33-45 (fin) | t. II, 140-158 (146-164) | « imposuerunt omnes animæ meæ vitulos », « toutes mes âmes ont posé » (nom absent dans l'édition, rien suppléé) ; titres et usages de `miserere-1` à `-3` débarrassés d'une mention « traduction de travail » doublée (`miserere-1`, `-2` : `revision` 2) |
 | `liberprecum1857:gualbert-augustin-saints` | t. II, Ve partie, saint Jean Gualbert à la Vierge et à saint Michel ; saint Augustin, invocation aux saints | t. II, 471-474 (477-480) | « per matrem charitatem », « par la charité mère » (rien suppléé) |
-| `liberprecum1857:pierre-damien-office` | t. II, Ve partie, saint Pierre Damien, office de la Vierge pour les jours ordinaires | t. II, 376-381 (382-387) | hymnes en vers, rendus vers pour vers ; « Concede nos… sublevari », traduit tel quel |
+| `liberprecum1857:pierre-damien-office` | t. II, Ve partie, saint Pierre Damien, office de la Vierge pour les jours ordinaires | t. II, 376-381 (382-387) | hymnes en vers, rendus vers pour vers |
+| `liberprecum1857:rythmes-vierge` | t. II, Ve partie, rythmes et vers à la Vierge (sans nom d'auteur) | t. II, 381-386 (387-392) | « post virginum Virgo », « plagam sanæ mentis », traduits tels quels |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -112,7 +113,7 @@ D'après l'index de l'édition (t. II, p. 537-540) et les pièces déjà dans l'
 | 158-320 | Saint Anselme, prologue et *Meditationes* 1-21 | **écartées** après vérification : = Denain, t. I (`anselme1848:meditation-*`) ; prologue, avis au lecteur (décisions II.11) |
 | 321-332 | Ve partie, saint Anselme, prières à la croix (5) | **écartées** : = Denain, t. II, XLI-XLV (décisions II.12) |
 | 332-376 | Saint Anselme, prières à Marie (16) | **écartées** : = Denain, t. II, XLVI-LXI (XLIX : Gautier) (décisions II.12) |
-| 376-387 | Saint Pierre Damien, office de la Vierge et autres prières | office (p. 376-381) **versé** (`liberprecum1857:pierre-damien-office`) ; rythmes et vers (p. 381-387) à verser |
+| 376-387 | Saint Pierre Damien, office de la Vierge et autres prières | office (p. 376-381) **versé** (`liberprecum1857:pierre-damien-office`) ; rythmes et vers (p. 381-386) **versés** (`liberprecum1857:rythmes-vierge`) : terminé |
 | 387-461 | *Libellus de corona Virginis*, attribué à saint Ildefonse | à verser |
 | 461-468 | Innocent III, hymne du Christ et de la Vierge | à verser |
 | 468-471 | *Meditatio in Salve Regina* (opuscules de saint Bonaventure) | à comparer avec `bonaventure1846`, puis à verser |
