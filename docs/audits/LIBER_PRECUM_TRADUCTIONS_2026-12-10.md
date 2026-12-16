@@ -38,6 +38,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:dialogue-innocent` | IIIe partie, *Innocentii III papæ. Dialogus inter Deum et peccatorem* | t. I, 470-488 (478-496) | « de congruo », « par mode de convenance » ; « habilitas », « disposition » ; « dolet crimina » rendu comme « delet » (« efface ») ; « quanto clementius potentiam meam exstinguere », passage obscur, à revoir ; phrase lacunaire de l'arbre tombé, traduite telle quelle |
 | `liberprecum1857:bernard-pro-anima-1` | IIIe partie, *Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente…*, I-IV | t. I, 488-500 (496-508) | « Utinam sola cœnobia fugiat », « Plût à Dieu qu'elle fuie du moins les monastères » (sens à revoir) ; « apellationes virtutum meis vitiis » (verbe manquant dans l'édition), traduit mot à mot ; « Semper eram ei amarus », « toujours amer envers lui » |
 | `liberprecum1857:bernard-pro-anima-2` | même section, V-X | t. I, 500-514 (508-522) | « Pater » de V à IX = le père spirituel (« mon père »), non Dieu ; « apponitur albus » (mot manquant), « on sert du blanc » ; « bidelli », « appariteur » ; « gastellum », « gâteau » ; « Ægyptium tuum », « votre Égyptien » |
+| `liberprecum1857:bernard-lamentation` | Ire partie (après la messe), *Lamentatio in passionem Christi. Ex sancto Bernardo* | t. I, 98-104 (106-112) | « causa tuæ culpæ », « la cause de votre faute imputée » (à revoir) ; « quod majus esset cum magis esset gaudentium », passage obscur, à revoir ; « hominis Dei conspice pœnam », « la peine de l'Homme-Dieu » |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -53,4 +54,22 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110) et le t. II (`liberprecuminquo02unse`). La IIIe partie du t. I (p. 377-514) est entièrement versée ou écartée.
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110, hors p. 98-104 ; tri provisoire ci-dessous) et le t. II (`liberprecuminquo02unse`). La IIIe partie du t. I (p. 377-514) est entièrement versée ou écartée.
+
+### Tri provisoire de la Ire partie du t. I (p. 21-110, vues 29-118)
+
+Repérage sur le texte ABBYY et comparaison des 5-grammes latins ; à confirmer pièce par pièce sur l'image et par le sens.
+
+| Pages | Section | Tri provisoire |
+|---|---|---|
+| 21-29 | *Præparatio ad missam… ex Missali* ; prières en revêtant les ornements | Missel : à écarter |
+| 29-36 | *Oratio sancti Ambrosii* « Summe sacerdos » (par jours) | Missel, et 76 % commun avec `thomas1921:avant-la-communion` : à écarter |
+| 36-37 | *Oratio sancti Thomæ* « Omnipotens sempiterne Deus, ecce accedo » | Missel / `thomas1921:*` : à écarter après vérification |
+| 37-53 | *Secunda precatio sancti Ambrosii* « Summa et incomprehensibilis natura » | rien de commun trouvé : à verser |
+| 53-64 | *Tertia præparatio* : prières de saint Anselme, prières « pro sacerdote » | Anselme à comparer à Denain t. II (`anselme1848:t2-*`) ; « pro sacerdote » : à verser |
+| 64-70 | *Quarta præparatio* : saint Ambroise ; saint Grégoire « Da mihi, Domine, confessionem » ; Isidore « Misericordiam tuam, Domine, deprecor » ; « Ante Eucharistiæ perceptionem » ; salutation de saint Anselme | Grégoire = `liberprecum1857:officia-per-ferias` (70 %) : à écarter ; Isidore (26 % commun avec la même pièce) : à vérifier ; le reste : à verser ou comparer à Denain |
+| 70-79 | *Quinta præparatio* : confession, saint Ambroise, saint Pierre Damien, « Oratio excellentissima », saint Jean Gualbert ; *Canticum trium puerorum* | cantique et ses oraisons : Missel, à écarter ; le reste : à verser après vérification |
+| 79-98 | Après la messe : saint Thomas « Gratias tibi ago », saint Bonaventure « Transfige », *Adoro te*, « Obsecro te, dulcissime » ; extraits de la liturgie de saint Jean Chrysostome ; *Canticum Simeonis* et suite | Missel (action de grâces) : à écarter ; liturgie de saint Jean Chrysostome et suite : à vérifier |
+| 98-104 | *Lamentatio in passionem Christi, ex sancto Bernardo* | **versée** (`liberprecum1857:bernard-lamentation`) |
+| 104-108 | *Oratio sancti Joannis Gualberti* « Tibi, Domine, ago laudes » | à verser après comparaison avec `liberprecum1857:gualbert` |
+| 108-110 | *Innocentii III papæ orationes tres* ; *Anima Christi* | 87 % commun avec `liberprecum1857:chrysostome` ; *Anima Christi* déjà dans l'app : à écarter |

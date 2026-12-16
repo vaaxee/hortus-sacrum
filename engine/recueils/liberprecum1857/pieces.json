@@ -304,5 +304,23 @@
   "fichier_latin": "bernard-pro-anima-2.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:bernard-lamentation",
+  "titre": "Lamentation sur la Passion du Christ, tirée de saint Bernard (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Ire partie, prières après la messe, « Lamentatio in passionem Christi. Ex sancto Bernardo » (titre de l'édition), en quatre parties numérotées (« Quis me consolabitur » ; 2° « Attende, anima mea » ; 3° « O dilectissime Pater, quando te videbo ? » ; 4° « O quam dulciter, Jesu Christe »). Attribution de l'édition. Première pièce versée de la Ire partie du t. I. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "98-104 (vues 106-112)"
+  },
+  "fichier": "bernard-lamentation.md",
+  "fichier_latin": "bernard-lamentation.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]
