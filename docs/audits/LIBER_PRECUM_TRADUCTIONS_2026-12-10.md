@@ -35,6 +35,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:elevations-augustin-3` | IIIe partie, *Orationes S. Augustino adscriptæ*, XXVI-XXXI | t. I, 427-442 (435-450) | « non securatur homo vivens super terram » de l'édition traduit « l'homme vivant sur la terre n'est point en sûreté » ; « accinctus æque ut discinctus » (III Reg. XX, 11), « celui qui ceint ses armes… comme celui qui les dépose » ; série des « super- » (XXXI) rendue par « au-dessus de tout… » ; « Sero te amavi », « Je vous ai aimée tard » (la beauté) |
 | `liberprecum1857:elevations-augustin-4` | IIIe partie, *Orationes S. Augustino adscriptæ*, XXXII-XXXVII | t. I, 442-459 (450-467) | « Sero te cognovi, lumen verum », « Je vous ai connue tard, vraie lumière » ; « irreverberatis obtutibus », « sans que mes regards soient repoussés » ; « inter Scyllam et Charibdim » gardé (Scylla et Charybde) ; « coronator es et corona », « celui qui couronne et la couronne » |
 | `liberprecum1857:bede` | IIIe partie, *Orationes Bedæ venerabilis* (3), *Sex formulæ orationis Bedæ venerabilis* (1re-4e, 6e), *De septem verbis Christi in cruce* | t. I, 459-470 (467-478) | « O beata Trinitas », « Ô bienheureuse Trinité » ; « comæ flammæ », « flammes chevelues » (littéral, à revoir) ; « Gloria tibi pater, qui es frater et mater » rendu tel quel ; « acedia », « paresse » ; 1re formule (« Jacobus atro prostratro agmine ») obscure, traduite au plus près |
+| `liberprecum1857:dialogue-innocent` | IIIe partie, *Innocentii III papæ. Dialogus inter Deum et peccatorem* | t. I, 470-488 (478-496) | « de congruo », « par mode de convenance » ; « habilitas », « disposition » ; « dolet crimina » rendu comme « delet » (« efface ») ; « quanto clementius potentiam meam exstinguere », passage obscur, à revoir ; phrase lacunaire de l'arbre tombé, traduite telle quelle |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -50,4 +51,4 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIIe partie, p. 470-512 : dialogue d'Innocent III, Pro anima…, saint Bernard) et le t. II (`liberprecuminquo02unse`).
+Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110 ; IIIe partie, p. 488-514 : *Orationes sancto Bernardo adscriptæ* (« Pro anima de se humiliter sentiente… », I-X)) et le t. II (`liberprecuminquo02unse`).
