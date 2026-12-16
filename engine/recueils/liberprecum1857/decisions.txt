@@ -365,6 +365,20 @@
 #   (Tesseract « quas »), « « Dilata » (p. 52), « Ideo » (p. 55, marque parasite devant). Supprimée : signature
 #   « T. II. 3 » (p. 49).
 #
+# II. 4. Guillaume de Saint-Thierry, oraisons X-XI, p. 60-74 (vues 66-80 ; l'oraison XII commence au bas de la
+#   p. 74, exclue) : une pièce (`liberprecum1857:guillaume-4`). Paragraphes au retrait de première ligne. Fin de
+#   l'oraison XI en dialogue : noms des interlocuteurs en italique dans l'édition (*Intentiones*, *Compages*,
+#   *Medullæ*, *Spiritus*, *Anima*), gardés en italique et traduits (« Les intentions », « Les jointures »,
+#   « Les moelles », « L'esprit », « L'âme »). Fautes de l'édition vues sur l'image et gardées : « suavitatate »
+#   (p. 63), « in primo ingresso limine » (p. 64, pour « ingressu »), « cum tuam cæco porrexisi » (p. 66, coupure
+#   « porrexis-i »), « multplicat » (p. 73), « exspostulat », « exspostulet » (p. 72). « Cum enim actum exigit
+#   necessitas charitatis ; si non exigitur… » (p. 72) : phrase sans principale, traduite telle quelle, sans
+#   compléter. Lu sur l'image contre l'ABBYY : « tuæ majestatem, quæ » et « præsens æternitatis suæ » (p. 61),
+#   « animas : quæ » (p. 61), « humanæ dispensationis tuæ » (p. 61), « passionis tuæ ut » (p. 63), « vende omnia »
+#   (p. 64), « gratiæ tuæ, Domine » (p. 65), « illac » (p. 66, deux fois), « in voluntate tua » (p. 66), « transeunte
+#   te » (p. 67), « eam adipiscetur » (p. 71), « fas est, ut æstimamus » (p. 70), « Medullæ. Heu, heu » (p. 72,
+#   ABBYY « Medulice. Heu, lieu »), « infirmam » (p. 61). Supprimée : signature « T. ii. 5 » (p. 65).
+#
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
 #   119-189), cas douteux vus sur l'image (p. ex. « filiis exterius », « contractione », « Heu, heu », « alius pro
