@@ -66,6 +66,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:corona-4` | t. II, Ve partie, *Libellus de corona Virginis* (saint Ildefonse), chapitres X-XII | t. II, 416-423 (422-429) | « Tu autem, Domine » traduit « Seigneur » ; phrase sans verbe (p. 418) gardée |
 | `liberprecum1857:corona-5` | t. II, Ve partie, *Libellus de corona Virginis* (saint Ildefonse), chapitres XIII-XV | t. II, 423-432 (429-438) | note de l'éditeur (p. 431) donnée en fin de pièce ; « specluetur », « merituorum » gardés |
 | `liberprecum1857:corona-6` | t. II, Ve partie, *Libellus de corona Virginis* (saint Ildefonse), chapitres XVI-XVIII | t. II, 432-441 (438-447) | « tuorum filiorum » traduit tel quel ; deux chants en vers |
+| `liberprecum1857:corona-7` | t. II, Ve partie, *Libellus de corona Virginis* (saint Ildefonse), chapitres XIX-XXI | t. II, 442-450 (448-456) | « vigesimo » et « vicesimo » de l'édition gardés ; « virilitatis » gardé |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -122,7 +123,7 @@ D'après l'index de l'édition (t. II, p. 537-540) et les pièces déjà dans l'
 | 321-332 | Ve partie, saint Anselme, prières à la croix (5) | **écartées** : = Denain, t. II, XLI-XLV (décisions II.12) |
 | 332-376 | Saint Anselme, prières à Marie (16) | **écartées** : = Denain, t. II, XLVI-LXI (XLIX : Gautier) (décisions II.12) |
 | 376-387 | Saint Pierre Damien, office de la Vierge et autres prières | office (p. 376-381) **versé** (`liberprecum1857:pierre-damien-office`) ; rythmes et vers (p. 381-386) **versés** (`liberprecum1857:rythmes-vierge`) : terminé |
-| 387-461 | *Libellus de corona Virginis*, attribué à saint Ildefonse | prologue et chapitres I-III **versés** (`liberprecum1857:corona-1`, p. 387-397), chapitres IV-VI **versés** (`liberprecum1857:corona-2`, p. 397-408), chapitres VII-IX **versés** (`liberprecum1857:corona-3`, p. 408-416), chapitres X-XII **versés** (`liberprecum1857:corona-4`, p. 416-423), chapitres XIII-XV **versés** (`liberprecum1857:corona-5`, p. 423-432), chapitres XVI-XVIII **versés** (`liberprecum1857:corona-6`, p. 432-441) ; chapitres XIX-XXV à verser |
+| 387-461 | *Libellus de corona Virginis*, attribué à saint Ildefonse | prologue et chapitres I-III **versés** (`liberprecum1857:corona-1`, p. 387-397), chapitres IV-VI **versés** (`liberprecum1857:corona-2`, p. 397-408), chapitres VII-IX **versés** (`liberprecum1857:corona-3`, p. 408-416), chapitres X-XII **versés** (`liberprecum1857:corona-4`, p. 416-423), chapitres XIII-XV **versés** (`liberprecum1857:corona-5`, p. 423-432), chapitres XVI-XVIII **versés** (`liberprecum1857:corona-6`, p. 432-441), chapitres XIX-XXI **versés** (`liberprecum1857:corona-7`, p. 442-450) ; chapitres XXII-XXV à verser |
 | 461-464 | Innocent III, hymne du Christ et de la Vierge | **versé** (`liberprecum1857:innocent-hymne`) |
 | 464-471 | *Meditatio in Salve Regina* (opuscules de saint Bonaventure) | **versée** (`liberprecum1857:salve-regina`) ; rien dans `bonaventure1846` |
 | 471-474 | Saint Jean Gualbert à la Vierge et à saint Michel ; aux anges gardiens ; saint Augustin aux saints | Gualbert et Augustin **versés** (`liberprecum1857:gualbert-augustin-saints`) ; anges gardiens (déjà dans `usu-psalmorum`) et Anselme à l'ange gardien (Denain LXII) écartés |

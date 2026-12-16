@@ -600,6 +600,17 @@
 #   « foliorum ») ; « necessarior » (p. 433) ; la répétition « tu vero fecundaris… ; tu vero fecundaris » (p. 435) ;
 #   « dulcoratur. nostra sterilitas » (point et minuscule, p. 437) ; « patriarcas », « afluentia » (p. 440).
 #
+# II. 25. `liberprecum1857:corona-7` : chapitres XIX-XXI de la *Corona*, p. 442-450 (vues 448-456). Chant « Ave
+#   thronus majestatis » (24 vers, p. 444, un seul bloc, sous « Oratio. ») gardé en vers. Italique : « tuam ipsius
+#   animam pertransibit gladius » (p. 446). Lu sur l'image : « lætare », « præferunt », « tuæ coronæ situo »,
+#   « prædetegis », « diabolicarum », « ac virginea », « constipata », « delinitus » (p. 442-443, non
+#   « definitus »), « Ave, terra », « gratum » (p. 444), « contemplando », « torrente », « potando » (p. 446),
+#   « romphæa », « cœlica », « stellarum » (p. 448-449, coupure), « supernæ majestatis » (p. 449),
+#   « placentissima », « Angelis » (p. 449-450, signature « T. II. 29 » ôtée). Leçons gardées et traduites telles
+#   quelles : « demostrant », « aerearum », « et omnes nequitias, et diabolicarum falsitatum » (p. 442-443),
+#   « perpetuæ virilitatis » (p. 443), « cicumtecta » (p. 446) ; la numérotation des places de l'édition :
+#   « vigesimo » au ch. XX et « vicesimo » au ch. XXI (p. 445, 449), toutes deux rendues « vingtième ».
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
