@@ -628,5 +628,23 @@
   "fichier_latin": "gualbert-augustin-saints.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:pierre-damien-office",
+  "titre": "Office de saint Pierre Damien en l'honneur de la sainte Vierge, pour les jours ordinaires (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Ve partie (t. II) : petit office de la Vierge attribué par l'édition à saint Pierre Damien, hymnes de Vêpres, de Prime, Tierce, Sexte, None et Complies, trois leçons de Matines et quatre oraisons pour les heures du jour. Distinct de l'Officium parvum B.M.V. de l'app (autres hymnes et leçons). Les hymnes sont en vers, comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. II",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo02unse",
+   "page": "376-381 (vues 382-387)"
+  },
+  "fichier": "pierre-damien-office.md",
+  "fichier_latin": "pierre-damien-office.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]

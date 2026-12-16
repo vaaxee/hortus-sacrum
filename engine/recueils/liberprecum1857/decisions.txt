@@ -487,6 +487,14 @@
 #   Paul, saint André, saint Jean deux fois, saint Étienne, saint Laurent, saint Martin, saint Benoît, sainte
 #   Madeleine, prélat) ; Denain LXXIII (saint Dunstan) n'est pas dans l'édition. Même méthode.
 #
+# II. 15. Saint Pierre Damien, office de la Vierge, p. 376-381 (vues 382-387) : une pièce
+#   (`liberprecum1857:pierre-damien-office`). Rien d'équivalent dans l'app ni dans vendor/do (recherche de « Sidus,
+#   Maria », « Nitor humani generis », « Regis æterni solium », « vitiatæ stirpis », « degenerem exuere
+#   vetustatem ») ; distinct de l'Officium parvum. Hymnes gardés en vers, strophes de quatre vers comme dans
+#   l'édition (retrait de la première ligne), disposition reprise des lignes Tesseract et vue sur l'image. Lu sur
+#   l'image : « sæculum, » (p. 376, pas de point), « filii. » (p. 378), « Virgine : » (p. 379, guillemet parasite de
+#   l'OCR ôté) ; marques parasites ôtées (p. 376, 379, 380). Pas d'italique.
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
