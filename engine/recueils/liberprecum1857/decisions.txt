@@ -336,3 +336,24 @@
 #   (p. 6), « contumeliæ » (p. 6), « coest » (p. 7, et non « cœst »), « ab eo quod es » (p. 22), « in omnibus his »
 #   (p. 10 ; ABBYY « bis »), « fatua animæ meæ » (p. 13 ; Tesseract « animo mes »), « exhilarescit » (p. 22,
 #   coupure), « « Gloriam » (p. 20). Supprimée : signature « t. ii. 2 » (p. 18).
+#
+# II. 2. Guillaume de Saint-Thierry, oraisons IV-VI, p. 23-45 (vues 29-51 ; l'oraison VII commence au bas de la
+#   p. 45, exclue) : une pièce (`liberprecum1857:guillaume-2`), un sous-titre par oraison. Paragraphes : retrait de
+#   première ligne mesuré sur les positions Tesseract (les fins de ligne courtes seules donnaient de faux départs,
+#   p. ex. « Domino Deo nostro », p. 24). Fautes de l'édition vues sur l'image et gardées : « Tecum babeo causam »
+#   (p. 35, pour « habeo » ; traduit « j'ai ma cause »), « cujus pars ima humiliatis nostræ natura est » (p. 34 ;
+#   traduit « la nature de notre humilité »), « En autem cœlum cœli es » (p. 40, pour « Tu » ; traduit « c'est
+#   vous »), « legitur : » Dominus in cœlo » (p. 38, guillemet fermant à l'ouverture), « latus corporis fui »
+#   (p. 43, pour « tui »), « ut de te usque ad nos manet tua suavitas » (p. 43 ; traduit « demeurant »).
+#   Lu sur l'image contre l'ABBYY : « vultus tui » (p. 34, ABBYY « vul-gus »), « Eva mea, carne mea » (p. 24),
+#   « Ex tunc » (p. 33), « ungo etiam » (p. 34), « hæc confessio » (p. 33), « quæ sit voluntas » et « sæculi »
+#   (p. 29, deux fois), « sapientiæ Dei plenitudo » (p. 41), « cœpit » (p. 42), « Ægypti » (p. 29), « est, quandiu
+#   licet » (p. 44-45), « (Heb. x). » Vere » (p. 32). Supprimées : signatures « 4 » (p. 31) et « T. ii. 3 » (p. 33),
+#   marques parasites (« ’ », « ( ») de l'ABBYY. « Hortaris nos, Domine, et tu, et per tuos Spiritus Sanctus
+#   tuus » (p. 23) : phrase elliptique de l'édition, traduite mot à mot (« par les vôtres »), sans compléter.
+#
+# Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
+#   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues
+#   119-189), cas douteux vus sur l'image (p. ex. « filiis exterius », « contractione », « Heu, heu », « alius pro
+#   virtutum », « vera via vitæ », « Negavit », « studium », « Satanæ »). Aucune faute trouvée : aucune pièce du
+#   t. I corrigée, aucune `revision` changée.

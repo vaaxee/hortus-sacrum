@@ -46,6 +46,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:anselme-spes-mea` | Ire partie (après la messe), *Aliæ orationes pro gratiarum actione*, « Oratio sancti Anselmi » « Spes mea, Christe Deus » | t. I, 88-97 (96-105) | vers rendus vers à vers, sans mètre ; « idiotam », « ignorant » ; « Vacate », « Vaquez » ; « qui minoratur actu », « celui qui est moins occupé d'action » ; « emundatis dilectis » (faute de l'édition pour « delictis »), « mes fautes étant lavées » |
 | `liberprecum1857:gratiarum-actio-innocent` | Ire partie (après la messe), *Gratiarum actio* « Amantissime, benignissime » et *Innocentii III papæ orationes tres* | t. I, 104-110 (112-118) | « vinum quod germinat virgines », « le vin qui fait germer les vierges » ; psaume 102 traduit sur le latin de l'édition ; « Domine Deus de Deo, lumen de lumine », « Seigneur, Dieu né de Dieu, lumière née de la lumière » |
 | `liberprecum1857:guillaume-1` | t. II, IVe partie, *Beati Guillelmi abbatis sancti Theodorici meditativæ orationes*, I-III | t. II, 5-22 (11-28) | « plaster » (faute pour « plastes »), « potier » ; « vas contumeliæ », « vase d'opprobre » ; « Sentite de Domino in bonitate », « Ayez du Seigneur des sentiments de bonté » ; « calculus », « caillou » (Apoc. ii, 17) ; « medium quid », « quelque chose d'intermédiaire » |
+| `liberprecum1857:guillaume-2` | t. II, IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes*, IV-VI | t. II, 23-45 (29-51) | « babeo » (faute pour « habeo »), « j'ai ma cause » ; « En autem cœlum cœli es » (pour « Tu »), « c'est vous » ; « per tuos Spiritus Sanctus tuus » (elliptique), « par les vôtres, votre Esprit-Saint » ; « in regione dissimilitudinis », « dans la région de la dissemblance » ; « coessendo », « en étant avec eux » |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -95,7 +96,7 @@ D'après l'index de l'édition (t. II, p. 537-540) et les pièces déjà dans l'
 
 | Pages | Section | Tri provisoire |
 |---|---|---|
-| 5-86 | IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes* I-XII | I-III **versées** (`liberprecum1857:guillaume-1`) ; IV-XII à verser |
+| 5-86 | IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes* I-XII | I-III **versées** (`liberprecum1857:guillaume-1`), IV-VI **versées** (`liberprecum1857:guillaume-2`, p. 23-45) ; VII-XII à verser |
 | 86-96 | *Viri docti et sancti contemplationes* (6) | à verser après vérification |
 | 96-158 | Saint Anselme, *Meditatio super Miserere* | à comparer avec Denain, puis à verser |
 | 158-320 | Saint Anselme, prologue et *Meditationes* 1-21 | Denain, t. I, Méditations I-XXIII (`anselme1848:meditation-*`) : à écarter après vérification |
