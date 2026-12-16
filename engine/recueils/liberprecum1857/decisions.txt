@@ -441,6 +441,23 @@
 #   ainsi lu par l'ABBYY). Supprimées : signature « T. II. 9 » (p. 129), marques parasites « notitiam.denegaret »
 #   (p. 138) et en marge (p. 135, 136).
 #
+# II. 10. Même méditation, § 33-45, p. 140-158 (vues 146-164 ; de « Quare, o Domine, labia mea » à la fin, avant le
+#   prologue des Méditations de saint Anselme) : une pièce (`liberprecum1857:miserere-4`), mots du psaume en italique
+#   relevés sur l'image ; la méditation est ainsi entière (§ 1-45, `miserere-1` à `-4`). Fautes ou leçons difficiles de
+#   l'édition vues sur l'image et gardées, traduites telles quelles : « quod cum peccato non ignovisti » et
+#   « recepisse » (p. 141), « ita pacis patiens mitigat » (p. 142), « solet vicere » (p. 144), « Hiericho » et
+#   « charitate , non ficta » (p. 148, virgule gardée), « cricumcinge » (p. 148), « infamis desiderat gloriam tibi »
+#   (p. 146), « imposuerunt omnes animæ meæ vitulos » (p. 152, sans nom pour « omnes » : traduit « toutes mes âmes »,
+#   rien n'est suppléé ; cf. « animæ meæ vires », p. 150), « vineam animæ meæ, qui in baptismo plasmasti » (p. 153),
+#   « mineris », « Parvane et miseria mea », « qui amores » (p. 155). Lu sur l'image contre l'ABBYY : « Hæ sunt
+#   laudes » (p. 141), « Michæa » (p. 144), « ut in me ædifices » (p. 148-149, « La » parasite de l'OCR), « in bona
+#   voluntate tua » en italique (p. 147), « animæ meæ vitulos » sans deux-points (p. 152), « dulcedinem sunt
+#   conversæ » (p. 151), « omnes nos » (p. 153), « super mel dulcis » et « honor et imperium » (p. 155), « 44. O rex »
+#   (p. 156), « sæcula sæculorum » et « hebræum » (p. 157). Supprimée : signature « T. II. 9 » (p. 145).
+#   Correction de métadonnées : les titres et usages de `miserere-1`, `-2` et `-3` portaient deux fois la mention
+#   « traduction de travail » (ajoutée par ajouter.py à un titre qui la contenait déjà) ; doublon retiré, textes
+#   inchangés ; `miserere-1` et `-2` (déjà dans main) passent à `revision` 2, `-3` (pas encore dans main) reste à 1.
+#
 #
 # Contrôle repassé sur tout le t. I (16 déc.) : pour chaque pièce, relecture de tous les désaccords ABBYY /
 #   Tesseract tranchés automatiquement où les deux lectures sont des mots connus (Tesseract refait pour les vues

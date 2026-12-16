@@ -54,6 +54,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:miserere-1` | t. II, IVe partie, saint Anselme, *Meditatio super Miserere*, § 1-11 | t. II, 96-110 (102-116) | « mundissima lotrix nostra », « notre laveuse très pure » ; « Hæc enim tibi blandiens, sive mihi, audeo dicere », « j'ose dire » (négation attendue, non suppléée) ; mots du psaume en italique comme dans l'édition |
 | `liberprecum1857:miserere-2` | t. II, IVe partie, saint Anselme, *Meditatio super Miserere*, § 12-21 | t. II, 110-124 (116-130) | « hæc hyssopus est inflatis omnibus nobis opus », « cette hysope nous est nécessaire à nous tous qui sommes enflés » ; « O vera charitas, et non chara veritas », traduit tel quel |
 | `liberprecum1857:miserere-3` | t. II, IVe partie, saint Anselme, *Meditatio super Miserere*, § 22-32 | t. II, 124-140 (130-146) | « libera me de sanguinibus », « délivrez-moi des sangs » (pluriel commenté par l'auteur, gardé) ; « omnis fœdatio non est digna animæ continentis », traduit tel quel |
+| `liberprecum1857:miserere-4` | t. II, IVe partie, saint Anselme, *Meditatio super Miserere*, § 33-45 (fin) | t. II, 140-158 (146-164) | « imposuerunt omnes animæ meæ vitulos », « toutes mes âmes ont posé » (nom absent dans l'édition, rien suppléé) ; titres et usages de `miserere-1` à `-3` débarrassés d'une mention « traduction de travail » doublée (`miserere-1`, `-2` : `revision` 2) |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -105,7 +106,7 @@ D'après l'index de l'édition (t. II, p. 537-540) et les pièces déjà dans l'
 |---|---|---|
 | 5-86 | IVe partie, Guillaume de Saint-Thierry, *Meditativæ orationes* I-XII | I-III **versées** (`liberprecum1857:guillaume-1`), IV-VI **versées** (`liberprecum1857:guillaume-2`, p. 23-45), VII-IX **versées** (`liberprecum1857:guillaume-3`, p. 45-60), X-XI **versées** (`liberprecum1857:guillaume-4`, p. 60-74), XII **versée** (`liberprecum1857:guillaume-5`, p. 74-86) : **terminé** |
 | 86-96 | *Viri docti et sancti contemplationes* (6) | **versées** (`liberprecum1857:viri-docti`) ; rien d'équivalent dans l'app |
-| 96-158 | Saint Anselme, *Meditatio super Miserere* | absente de Denain ; § 1-32 **versés** (`liberprecum1857:miserere-1` à `-3`, p. 96-140) ; § 33-45 à verser |
+| 96-158 | Saint Anselme, *Meditatio super Miserere* | absente de Denain ; § 1-45 **versés** (`liberprecum1857:miserere-1` à `-4`, p. 96-158) : terminé |
 | 158-320 | Saint Anselme, prologue et *Meditationes* 1-21 | Denain, t. I, Méditations I-XXIII (`anselme1848:meditation-*`) : à écarter après vérification |
 | 321-332 | Ve partie, saint Anselme, prières à la croix (5) | Denain, t. II, XLI-XLV : à écarter après vérification |
 | 332-376 | Saint Anselme, prières à Marie (16) | Denain, t. II, XLVI-LXI : à écarter après vérification |
