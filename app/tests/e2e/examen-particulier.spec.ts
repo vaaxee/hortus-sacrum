@@ -2,10 +2,8 @@
 // questions, écrire sa résolution, compter à midi et le soir, recharger, retrouver tout ; puis hors ligne.
 import { expect, test, type Page } from '@playwright/test';
 
-const aujourdhui = () => {
-	const d = new Date();
-	return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-};
+// le jour civil du navigateur (playwright.config.ts › timezoneId), et non celui de la machine qui lance les tests
+const aujourdhui = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
 
 test('choisir un examen, trois questions, ma résolution, compter midi et soir, recharger', async ({ page, context }) => {
 	test.setTimeout(120_000);
