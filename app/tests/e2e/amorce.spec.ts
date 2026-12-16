@@ -37,8 +37,11 @@ test('les textes sourcés sont livrés une fois, et une révision épargne le te
 	expect(revises).toHaveLength(2);
 	const [touche, intact] = revises;
 
-	await page.goto('/');
-	await expect.poll(() => base<number>(page, LIVRES), { timeout: 60_000 }).toBe(pieces.length);
+	// la page ne s'affiche qu'une fois amorcer() achevé (+layout.svelte › pret) : avant, l'app écrit encore dans la base
+	// (meta « revisions » notamment) et pourrait effacer ce que le test y change
+	await page.goto('/prieres');
+	await expect(page.getByRole('heading', { level: 1 }).first()).toBeVisible({ timeout: 60_000 });
+	expect(await base<number>(page, LIVRES)).toBe(pieces.length);
 	const ids = pieces.map((p) => p.id);
 	const presents = await base<number>(
 		page,
@@ -59,8 +62,9 @@ test('les textes sourcés sont livrés une fois, et une révision épargne le te
 		{ touche: touche.id, intact: intact.id }
 	);
 	await page.reload();
+	await expect(page.getByRole('heading', { level: 1 }).first()).toBeVisible({ timeout: 60_000 });
 	const lireCorps = (id: string) => base<string>(page, `return (await req(db.transaction('textes').objectStore('textes').get(arg))).corps;`, id);
-	await expect.poll(() => lireCorps(intact.id), { timeout: 60_000 }).toBe(intact.corps);
+	expect(await lireCorps(intact.id)).toBe(intact.corps);
 	expect(await lireCorps(touche.id)).toBe('Ma version.');
 	// rien n'a été livré deux fois
 	expect(await base<number>(page, LIVRES)).toBe(pieces.length);
