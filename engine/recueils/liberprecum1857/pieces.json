@@ -376,5 +376,41 @@
   "fichier_latin": "quinta-praeparatio.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:oratio-augustini-liturgia",
+  "titre": "Prière de saint Augustin « Ante oculos tuos », prière « Obsecro te » et prières d'action de grâces de la liturgie de saint Jean Chrysostome (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Prières d'action de grâces après la messe recueillies dans la Ire partie du Liber precum : la prière de saint Augustin publiée par ordre d'Urbain VIII, avec son verset et son oraison, la prière « Obsecro te, dulcissime Domine Jesu Christe » (l'indulgence que l'édition rapporte n'est pas comptée) et des prières d'action de grâces tirées de la liturgie de saint Jean Chrysostome (le psaume 33 qui s'y insère est omis). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "82-88 (vues 90-96)"
+  },
+  "fichier": "oratio-augustini-liturgia.md",
+  "fichier_latin": "oratio-augustini-liturgia.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
+ },
+ {
+  "id": "liberprecum1857:anselme-spes-mea",
+  "titre": "Prière de saint Anselme « Spes mea, Christe Deus » (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Prière d'action de grâces après la messe recueillie dans la Ire partie du Liber precum sous le nom de saint Anselme : huit vers au Christ, puis action de grâces pour les bienfaits reçus et demandes du pasteur pour lui-même et pour son troupeau. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "88-97 (vues 96-105)"
+  },
+  "fichier": "anselme-spes-mea.md",
+  "fichier_latin": "anselme-spes-mea.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]

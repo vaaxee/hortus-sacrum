@@ -47,9 +47,11 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   (recherche web, archive.org) : aucune trouvée. **Décision du 10 déc.** : traductions de travail (non approuvées, à
   relire), latin recopié sur l'image, aucune indulgence, une unité par section ; t. I, IIe et IIIe parties versées
   (p. 111-514 : 17 pièces) ; Ire partie : *Lamentatio* de saint Bernard (p. 98-104), *Secunda precatio* de saint
-  Ambroise (p. 37-53), *Quarta* et *Quinta præparatio* (p. 64-75), *Tertia præparatio* écartée (= Denain), action de
-  grâces du Missel écartée (p. 76-79) ; reste la Ire partie du t. I (p. 21-37, 79-98, 104-110, tri provisoire dans
-  l'audit) et le t. II ; liste à relire dans
+  Ambroise (p. 37-53), *Quarta* et *Quinta præparatio* (p. 64-75), saint Augustin « Ante oculos tuos », « Obsecro te » et
+  liturgie de saint Jean Chrysostome (p. 82-88), saint Anselme « Spes mea » (p. 88-97), *Tertia præparatio* écartée (= Denain), action de grâces du Missel
+  écartée (p. 76-81) ; reste la Ire partie du t. I (p. 21-37, 104-110, tri provisoire dans l'audit) et le
+  t. II ; le *Rhythmus* de saint Thomas « Adoro te devote » (t. I, p. 81-82), absent de l'app, est laissé de côté :
+  à prendre dans une traduction française ancienne approuvée (paroissien), à fournir ; liste à relire dans
   `docs/audits/LIBER_PRECUM_TRADUCTIONS_2026-12-10.md`. À trancher : la 5e des *Sex formulæ orationis Bedæ*
   (t. I, p. 467), qui invoque des anges nommés Uriel, Rumiel, Paniel, est écartée en attendant la décision. Une
   traduction ancienne approuvée, si elle est fournie, remplacera ces traductions de travail.
