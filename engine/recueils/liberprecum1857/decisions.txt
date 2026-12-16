@@ -301,3 +301,24 @@
 #   « emundatis dilectis » (p. 95), « ab ipsis cunabilis » (p. 96). Lu sur l'image : « Gratias, tibi ago » (p. 90),
 #   « Gratias tibi ago, Domine » (p. 93 ; ABBYY « ago. »), « multi illorum » (p. 97, lettre abîmée), « dereliquisti »,
 #   « providentiam ». Supprimés : « S m » parasite (bas de la p. 88), signature « t. i. 7 » (p. 97).
+#
+# I. 8. Ire partie, après la messe, fin des *Aliæ orationes pro gratiarum actione*, p. 104-110 (vues 112-118) :
+#   une pièce (`liberprecum1857:gratiarum-actio-innocent`) : *Gratiarum actio* « Amantissime, benignissime » (le
+#   psaume 102, inséré dans la prière, est gardé, un verset par ligne comme dans l'édition) ; *Innocentii III papæ
+#   orationes tres efficacissimæ* (titre abrégé : la suite « qui contrite et devote eas legentibus plurimas
+#   contulit remissiones et indulgentias » n'est pas recopiée, aucune indulgence comptée). Le tri provisoire les
+#   donnait pour 87 % communes avec `liberprecum1857:chrysostome` : vérification faite sur le texte, rien de commun
+#   (5-grammes ≈ 1 %) ; rien d'équivalent dans l'app. Écartées : saint Jean Gualbert « Tibi, Domine, ago laudes »
+#   (p. 104 ; forme abrégée de la prière de De usu psalmorum VIII, `liberprecum1857:usu-psalmorum`) ; *Anima
+#   Christi* (p. 110 ; déjà dans l'app). Fautes de l'édition vues sur l'image et gardées : « supersubtantialem »,
+#   « circundant » (p. 104). Lu sur l'image : « altare » (p. 104, accent typographique « altàre » non gardé),
+#   « Deus meus, Redemptor meus, Salvator meus » et « anima mea, Domino » (p. 104-105 ; ABBYY « . »), « et
+#   charitatem » (p. 108 ; lettre abîmée), « cœli » (p. 105 ; deux lectures « cceli »), « Oratio 1ª, 2ª, 3ª »
+#   (p. 109-110, écrits « 1a », « 2a », « 3a »).
+#
+# I. 9. Ire partie, avant la messe, p. 21-37 (vues 29-45) : écartée. *Præparatio ad missam pro opportunitate
+#   sacerdotis facienda (ex Missali)* et prières en revêtant les ornements ; saint Ambroise « Summe sacerdos » (par
+#   jours de la semaine) : préparation à la messe du Missel, absente de l'app (le « 76 % » du tri provisoire était
+#   une erreur : il concernait la prière suivante) ; saint Thomas « Omnipotens sempiterne Deus, ecce accedo »
+#   (`thomas1921:avant-la-communion`, 65 % de 5-grammes communs) ; *Alia oratio* « Ego volo celebrare missam » (son
+#   indulgence n'est pas comptée) et « Gaudium cum pace » : Missel. Le t. I est ainsi entièrement versé ou écarté.

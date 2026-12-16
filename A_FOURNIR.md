@@ -45,13 +45,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   SS. Patrum desumptae* (Paris, Vivès, 1857, 2 vol., `liberprecuminquo01unse` et `…02unse`) : approbation de Pierre,
   évêque de Saint-Claude, **vue sur l'image** (t. I, vue 11) ; latin seul. Cherché une traduction française ancienne
   (recherche web, archive.org) : aucune trouvée. **Décision du 10 déc.** : traductions de travail (non approuvées, à
-  relire), latin recopié sur l'image, aucune indulgence, une unité par section ; t. I, IIe et IIIe parties versées
-  (p. 111-514 : 17 pièces) ; Ire partie : *Lamentatio* de saint Bernard (p. 98-104), *Secunda precatio* de saint
-  Ambroise (p. 37-53), *Quarta* et *Quinta præparatio* (p. 64-75), saint Augustin « Ante oculos tuos », « Obsecro te » et
-  liturgie de saint Jean Chrysostome (p. 82-88), saint Anselme « Spes mea » (p. 88-97), *Tertia præparatio* écartée (= Denain), action de grâces du Missel
-  écartée (p. 76-81) ; reste la Ire partie du t. I (p. 21-37, 104-110, tri provisoire dans l'audit) et le
-  t. II ; le *Rhythmus* de saint Thomas « Adoro te devote » (t. I, p. 81-82), absent de l'app, est laissé de côté :
-  à prendre dans une traduction française ancienne approuvée (paroissien), à fournir ; liste à relire dans
+  relire), latin recopié sur l'image, aucune indulgence, une unité par section. **T. I terminé** (24 pièces) :
+  IIe et IIIe parties (p. 111-514, 17 pièces) et Ire partie (p. 37-110, 7 pièces), le reste écarté (Missel, Denain,
+  doublons ; détail dans l'audit) ; reste le t. II. Deux pièces absentes de l'app laissées de côté, à fournir dans
+  une traduction française ancienne approuvée : le *Rhythmus* de saint Thomas « Adoro te devote » (t. I,
+  p. 81-82) et la prière de saint Ambroise « Summe sacerdos » de la préparation à la messe du Missel (t. I,
+  p. 29-36). Liste à relire dans
   `docs/audits/LIBER_PRECUM_TRADUCTIONS_2026-12-10.md`. À trancher : la 5e des *Sex formulæ orationis Bedæ*
   (t. I, p. 467), qui invoque des anges nommés Uriel, Rumiel, Paniel, est écartée en attendant la décision. Une
   traduction ancienne approuvée, si elle est fournie, remplacera ces traductions de travail.

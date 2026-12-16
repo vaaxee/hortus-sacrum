@@ -412,5 +412,23 @@
   "fichier_latin": "anselme-spes-mea.la.md",
   "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
   "revision": 1
+ },
+ {
+  "id": "liberprecum1857:gratiarum-actio-innocent",
+  "titre": "Action de grâces après la messe « Amantissime, benignissime », et trois prières du pape Innocent III (traduction de travail, non approuvée, à relire)",
+  "partie": "Liber precum, prières des saints Pères (traduction de travail)",
+  "categorie": "",
+  "usage": "Prières d'action de grâces après la messe recueillies dans la Ire partie du Liber precum : une action de grâces du prêtre après la communion, qui insère le psaume 102 « Benedic, anima mea, Domino », puis trois prières sur la Passion attribuées au pape Innocent III (les indulgences que l'édition leur attribue ne sont pas comptées). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Liber precum, in quo variae et multae egregiae preces ex operibus SS. Patrum desumptae continentur, ad usum cleri tum regularis tum secularis, t. I",
+   "edition": "Paris (Lutetiae), Louis Vivès, 1857 ; Besançon, impr. veuve Charles Deis ; approbation « † Pierre, évêque de Saint-Claude » (vue sur l'image, t. I, vue 11) ; exemplaire du Boston College (archive.org). Latin seul dans l'édition ; français : Traduction de travail (non approuvée), à relire (Hortus Sacrum, 10 déc. 2026)",
+   "url": "https://archive.org/details/liberprecuminquo01unse",
+   "page": "104-110 (vues 112-118)"
+  },
+  "fichier": "gratiarum-actio-innocent.md",
+  "fichier_latin": "gratiarum-actio-innocent.la.md",
+  "traduction": "Hortus Sacrum, traduction de travail du 10 décembre 2026 (non approuvée), à relire",
+  "revision": 1
  }
 ]

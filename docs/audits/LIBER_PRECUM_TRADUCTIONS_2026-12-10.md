@@ -44,6 +44,7 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | `liberprecum1857:quinta-praeparatio` | Ire partie (avant la messe), *Quinta præparatio* : deux confessions, saint Ambroise, saint Pierre Damien, *Oratio excellentissima* (liturgie de saint Jean Chrysostome), saint Jean Gualbert | t. I, 70-75 (78-83) | « hodie meum eris » (faute de l'édition pour « mecum »), « vous serez avec moi » ; « Libet », « il me plaît » ; « debiti nostri chirographum », « la cédule de notre dette » ; « in præsepium animæ meæ rationis expertis », « la crèche de mon âme privée de raison » |
 | `liberprecum1857:oratio-augustini-liturgia` | Ire partie (après la messe), saint Augustin « Ante oculos tuos », « Obsecro te », prières d'action de grâces de la liturgie de saint Jean Chrysostome | t. I, 82-88 (90-96) | « si vindicas, non duramus », « si vous punissez, nous ne tenons pas » ; « œconomiam », « économie (du salut) » ; « Recti participes » (faute probable pour « Recte »), « ayant justement participé » ; « dignatus es nos… mysteriis » (verbe manquant), « vous nous avez jugés dignes » |
 | `liberprecum1857:anselme-spes-mea` | Ire partie (après la messe), *Aliæ orationes pro gratiarum actione*, « Oratio sancti Anselmi » « Spes mea, Christe Deus » | t. I, 88-97 (96-105) | vers rendus vers à vers, sans mètre ; « idiotam », « ignorant » ; « Vacate », « Vaquez » ; « qui minoratur actu », « celui qui est moins occupé d'action » ; « emundatis dilectis » (faute de l'édition pour « delictis »), « mes fautes étant lavées » |
+| `liberprecum1857:gratiarum-actio-innocent` | Ire partie (après la messe), *Gratiarum actio* « Amantissime, benignissime » et *Innocentii III papæ orationes tres* | t. I, 104-110 (112-118) | « vinum quod germinat virgines », « le vin qui fait germer les vierges » ; psaume 102 traduit sur le latin de l'édition ; « Domine Deus de Deo, lumen de lumine », « Seigneur, Dieu né de Dieu, lumière née de la lumière » |
 
 ## Écarté (déjà dans l'app ou hors genre)
 
@@ -60,26 +61,29 @@ Règles suivies (voir aussi `docs/REPRISE.md`, « traduction de travail ») :
 | Ire partie, *Oratio ante Eucharistiæ perceptionem*, première partie « Domine Jesu Christe, fili Dei vivi, qui ex voluntate Patris » | t. I, 68 | prière du Missel (et `anselme1848:t2-meditation-35-*`) |
 | Ire partie, *Gratiarum actio post missam (ex Missali)* : cantique des trois enfants, psaume 150, versets et oraisons | t. I, 76-79 | action de grâces du Missel |
 | Ire partie, après la messe : saint Thomas « Gratias tibi ago » ; saint Bonaventure « Transfige » ; *Adoro te devote* ; *Canticum Simeonis* | t. I, 79-82, 88 | `thomas1921:apres-la-communion` ; action de grâces du Missel ; hymne à prendre en traduction ancienne approuvée (A_FOURNIR) ; cantique de Complies (Office) |
+| Ire partie, saint Jean Gualbert « Tibi, Domine, ago laudes » ; *Anima Christi* | t. I, 104, 110 | forme abrégée de la prière de De usu psalmorum VIII (`liberprecum1857:usu-psalmorum`) ; *Anima Christi* déjà dans l'app |
+| Ire partie, préparation à la messe : *Præparatio ad missam ex Missali*, prières des ornements, saint Ambroise « Summe sacerdos », saint Thomas « Omnipotens sempiterne Deus, ecce accedo », « Ego volo celebrare missam », « Gaudium cum pace » | t. I, 21-37 | Missel (saint Thomas aussi `thomas1921:avant-la-communion`) ; « Summe sacerdos » absente de l'app, à prendre dans le Missel ou une traduction ancienne |
 | IIIe partie, *Sex formulæ orationis Bedæ*, 5e formule « In nomine Patris… Gabriel, esto mihi lorica » | t. I, 467 | invoque, à côté de Gabriel, Michel et Raphaël, des anges nommés Uriel, Rumiel, Paniel, noms que l'Église ne reçoit pas (concile de Rome de 745) : écartée, à trancher par l'utilisateur |
 
 ## Reste
 
-Le reste du t. I (Ire partie, prières avant et après la messe, p. 21-110, hors p. 37-104 ; tri provisoire ci-dessous) et le t. II (`liberprecuminquo02unse`). La IIIe partie du t. I (p. 377-514) est entièrement versée ou écartée.
+Le t. II (`liberprecuminquo02unse`). Le t. I est entièrement versé ou écarté (tri de la Ire partie ci-dessous).
 
-### Tri provisoire de la Ire partie du t. I (p. 21-110, vues 29-118)
+### Tri de la Ire partie du t. I (p. 21-110, vues 29-118)
 
-Repérage sur le texte ABBYY et comparaison des 5-grammes latins ; à confirmer pièce par pièce sur l'image et par le sens.
+Repérage sur le texte ABBYY et comparaison des 5-grammes latins, puis vérification pièce par pièce sur l'image et par le sens (décisions I. 1 à I. 9 de `decisions.txt`).
 
 | Pages | Section | Tri provisoire |
 |---|---|---|
-| 21-29 | *Præparatio ad missam… ex Missali* ; prières en revêtant les ornements | Missel : à écarter |
-| 29-36 | *Oratio sancti Ambrosii* « Summe sacerdos » (par jours) | Missel, et 76 % commun avec `thomas1921:avant-la-communion` : à écarter |
-| 36-37 | *Oratio sancti Thomæ* « Omnipotens sempiterne Deus, ecce accedo » | Missel / `thomas1921:*` : à écarter après vérification |
+| 21-29 | *Præparatio ad missam… ex Missali* ; prières en revêtant les ornements | Missel : **écartée** |
+| 29-36 | *Oratio sancti Ambrosii* « Summe sacerdos » (par jours) | préparation à la messe du Missel : **écartée** (absente de l'app ; le « 76 % » du premier repérage concernait la prière de saint Thomas) |
+| 36-37 | *Oratio sancti Thomæ* « Omnipotens sempiterne Deus, ecce accedo » ; *Alia oratio* « Ego volo celebrare missam » et « Gaudium cum pace » | **écartées** : saint Thomas = `thomas1921:avant-la-communion` (65 %) ; formule d'intention et « Gaudium cum pace » : Missel |
 | 37-53 | *Secunda precatio sancti Ambrosii* « Summa et incomprehensibilis natura » | **versée** (`liberprecum1857:ambroise-secunda-precatio`) |
 | 53-64 | *Tertia præparatio* : prières de saint Anselme, prières « pro sacerdote » | **écartée** : méditations XXVII-XXXV du t. II de Denain (`anselme1848:t2-meditation-27-*` à `-35-*`) |
 | 64-70 | *Quarta præparatio* : saint Ambroise ; saint Grégoire « Da mihi, Domine, confessionem » ; Isidore « Misericordiam tuam, Domine, deprecor » ; « Ante Eucharistiæ perceptionem » ; salutation de saint Anselme ; saint Ambroise *ante missam* ; prière mozarabe | **versée** (`liberprecum1857:quarta-praeparatio`), sauf Grégoire et Isidore (déjà dans `liberprecum1857:officia-per-ferias`) et la première partie de l'*Oratio ante Eucharistiæ perceptionem* (Missel) : écartés |
 | 70-79 | *Quinta præparatio* : confession, saint Ambroise, saint Pierre Damien, « Oratio excellentissima », saint Jean Gualbert ; *Canticum trium puerorum* | **versée** (`liberprecum1857:quinta-praeparatio`, p. 70-75) ; *Gratiarum actio post missam (ex Missali)* (p. 76-79) : Missel, écartée |
 | 79-98 | Après la messe : saint Thomas « Gratias tibi ago », saint Bonaventure « Transfige », *Adoro te*, saint Augustin « Ante oculos tuos », « Obsecro te, dulcissime » ; extraits de la liturgie de saint Jean Chrysostome ; *Canticum Simeonis* ; saint Anselme « Spes mea, Christe Deus » | p. 82-88 **versées** (`liberprecum1857:oratio-augustini-liturgia`) ; saint Thomas (`thomas1921`), *Transfige* (Missel), *Adoro te* (traduction ancienne à chercher), *Nunc dimittis* (Office) : écartés ; saint Anselme **versé** (`liberprecum1857:anselme-spes-mea`, p. 88-97 ; 10 % commun avec la prière de Jean de Fécamp de `officia-per-ferias`, recension beaucoup plus longue) |
 | 98-104 | *Lamentatio in passionem Christi, ex sancto Bernardo* | **versée** (`liberprecum1857:bernard-lamentation`) |
-| 104-108 | *Oratio sancti Joannis Gualberti* « Tibi, Domine, ago laudes » | à verser après comparaison avec `liberprecum1857:gualbert` |
-| 108-110 | *Innocentii III papæ orationes tres* ; *Anima Christi* | 87 % commun avec `liberprecum1857:chrysostome` ; *Anima Christi* déjà dans l'app : à écarter |
+| 104 | *Oratio sancti Joannis Gualberti* « Tibi, Domine, ago laudes » | **écartée** : forme abrégée de la prière de De usu psalmorum VIII (`liberprecum1857:usu-psalmorum`) |
+| 104-110 | *Gratiarum actio* « Amantissime, benignissime » ; *Innocentii III papæ orationes tres* | **versées** (`liberprecum1857:gratiarum-actio-innocent`) ; le « 87 % » du premier repérage était faux (≈ 1 %) |
+| 110 | *Anima Christi* | déjà dans l'app : **écartée** |
