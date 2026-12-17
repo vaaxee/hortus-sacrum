@@ -141,10 +141,10 @@ Le texte de Doronzo est désormais lu [L] sur le PDF à couche texte d'isidore.c
 
 ---
 
-## Question 3. Les autres auteurs à compléter : Dalmau, Franzelin (th. XV), Galtier, Penido, de Régnon, Lonergan, Lépicier, Paquet, Hurter, Pohle, Kleutgen et les manuels non atteints
+## Question 3. Les autres auteurs à compléter : Dalmau, Franzelin (th. XV), Galtier, Penido, de Régnon, Lonergan (écarté), Lépicier, Paquet, Hurter, Pohle, Kleutgen et les manuels non atteints
 
 ### Takeaway
-Dalmau (BAC, 1964) a été lu : il adopte la solution de Suárez pour l'identité comparée et admet trois perfections relatives infinies. Franzelin est dépouillé à la Question 6. Sur la conscience, Janssens, Pesch, Hurter, Pohle et Hugon réfutent tous Günther par le même dilemme (une seule personne, ou trois consciences et trois dieux), sans jamais dire positivement comment trois personnes disent « je » avec une seule intellection ; Lonergan, lu seulement par extraits, est le seul à en faire une thèse (« per unam conscientiam realem tria subiecta conscia »). Galtier, Penido, Kleutgen, Diekamp, Hervé, Daffara et les autres n'ont pas pu être lus.
+Dalmau (BAC, 1964) a été lu : il adopte la solution de Suárez pour l'identité comparée et admet trois perfections relatives infinies. Franzelin est dépouillé à la Question 6. Sur la conscience, Janssens, Pesch, Hurter, Pohle et Hugon réfutent tous Günther par le même dilemme (une seule personne, ou trois consciences et trois dieux), sans jamais dire positivement comment trois personnes disent « je » avec une seule intellection (Lonergan : écarté, nouvelle théologie). Galtier, Penido, Kleutgen, Diekamp, Hervé, Daffara et les autres n'ont pas pu être lus.
 
 ### Cited Findings
 
@@ -161,15 +161,7 @@ Dalmau (BAC, 1964) a été lu : il adopte la solution de Suárez pour l'identit�
 
 **3.2. Franzelin, thèses XV et XX [L].** Dépouillées en entier : voir la Question 6.
 
-**3.3. Lonergan S.J., *De Deo Trino*, II. *Pars systematica*, 3e éd., Rome, Université grégorienne, 1964 [P : extraits seulement].** L'exemplaire d'archive.org ([dedeotrino0000blon](https://archive.org/details/dedeotrino0000blon)) est en prêt contrôlé ; la recherche plein texte du site ne rend que des fragments. Fragments lus par ce moyen (pp. 186-193 de l'édition de 1964, titre courant « Tria subiecta conscia ») :
-- Énoncé de l'*assertum* XII : « Pater, Filius, et Spiritus Sanctus per unam conscientiam realem sunt tria subiecta conscia tum sui tum cuiusque alterius tum actus sui tam notionalis quam essentialis. » (« Le Père, le Fils et le Saint-Esprit sont, par une seule conscience réelle, trois sujets conscients tant d'eux-mêmes que de chacun des autres et de leur acte tant notionnel qu'essentiel. ») Énoncé confirmé par la table de l'édition bilingue *The Triune God: Systematics* (Collected Works 12, Toronto, 2007, p. 376), qui donne aussi les questions annexes : « Quaestio XIX : Utrum Pater, Filius, et Spiritus convenientius modi essendi (*Seinsweisen*) quam personae nominarentur » ; « Quaestio XX : Utrum personae divinae ad intra dicant, Ego, Tu » ; « Quaestio XXI : Quaenam sit analogia subiecti temporalis et subiecti aeterni » ; « Assertum XIII : Pater, Filius, et Spiritus Sanctus tam psychologice quam ontologice circumincedunt ». — [table reproduite sur vdoc.pub](https://vdoc.pub/documents/the-triune-god-systematics-collected-works-of-bernard-lonergan-3cgsb20dl8n0)
-- Fragments (p. 187) : « Conscientiae ratio. "Conscium" dicitur tripliciter […] » ; (p. 189) : « Respondetur : non est sermo de obiecto […] » ; ailleurs : « […] intra eamdem conscientiam constituuntur tres conscii […] ». Définition de la personne par l'interlocution : « cui dicitur "tu", sane persona est ; de quo autem dicitur "id", non persona est sed res tantum ». Sur Günther : « Propter idem principium, Günther et Rosmini demonstrationem Verbi divini sese invenisse […] ». — [recherche plein texte archive.org](https://archive.org/details/dedeotrino0000blon)
-- Passage continu obtenu par la même édition bilingue (page non relevée ; section sur la notion de personne, chap. IV) :
-
-> « Quae cum ita sint, de conscientia personae divinae tamquam de ente per verum cognito disseramus necesse est. Quod si fit, nullo fere negotio tota res peragitur. Nam "intelligere inconscium" sensu caret ; pariter "intelligere inconscie" sensu caret. At divinum esse est divinum intelligere ; divinum ergo esse et conscium et conscie est. Praeterea, divinae processiones, divinae relationes subsistentes, et quidquid aliud realiter in Deo esse dicitur, etiam realiter cum divino esse identificantur ; pariter ergo et conscia et conscie sunt. Quare, si divinae relationes reales, subsistentes, realiter inter se distinctae sunt personae, et consciae sunt personae et conscie inter se distinguuntur. »
-
-Trad. : « Cela étant, il faut traiter de la conscience de la personne divine comme d'un être connu par le vrai. Si on le fait, toute l'affaire se règle presque sans peine. Car "une intellection inconsciente" n'a pas de sens ; de même "connaître inconsciemment" n'a pas de sens. Or l'être divin est l'intellection divine ; donc l'être divin est conscient et est consciemment. De plus, les processions divines, les relations divines subsistantes et tout ce qu'on dit être réellement en Dieu s'identifient réellement à l'être divin ; ils sont donc pareillement conscients et consciemment. Par conséquent, si les relations divines réelles, subsistantes, réellement distinctes entre elles sont des personnes, ces personnes sont conscientes et se distinguent consciemment entre elles. » Le contexte immédiat met en garde contre l'abandon de la « ratio veri et entis » au profit d'une analyse du sujet, qui conduirait à l'immanentisme. — [vdoc.pub, même document](https://vdoc.pub/documents/the-triune-god-systematics-collected-works-of-bernard-lonergan-3cgsb20dl8n0)
-- Paraphrase de l'argument central d'après une source secondaire qui cite la traduction anglaise (p. 391 de l'éd. de Toronto), à contrôler sur le texte : un seul acte, donc une seule conscience ; plusieurs sujets, donc plusieurs sujets conscients ; les trois sont conscients les uns des autres par une seule conscience, possédée de trois manières distinctes. — [Serroul, thèse, pp. 166-170](https://lonerganresource.com/media/pdf/dissertations/Serroul-A_New_Divine_Perfection.pdf)
+**3.3. Lonergan S.J., *De Deo Trino*, II. *Pars systematica* (1964) : écarté (nouvelle théologie).** Sur consigne de l'utilisateur, cet auteur est écarté : il ne doit être ni cité ni utilisé comme appui dans l'étude. Les extraits relevés lors de ce passage ont été retirés du fichier. Pour mémoire seulement : l'ouvrage est en prêt contrôlé sur archive.org et n'avait été atteint que par fragments.
 
 **3.4. Janssens O.S.B., *Summa theologica ad modum commentarii*, t. III (*De Deo Trino*), 1900 : contre Günther (pp. 387-388) et contre Schell (pp. 495-498) [L sur OCR].** [archive.org/details/summatheologicaa0003jans](https://archive.org/details/summatheologicaa0003jans)
 - Trois fautes initiales de Günther (p. 387) : « a) a cognito spiritu nostro etiam perfecte, non potest concludi ad cognitum ipsum Deum uti in se est : imago enim non involvit aequalitatem. b) Formale personalitatis non est conscientia sui ; sed distinctum in nobiliori natura. c) Ad conscientiam nostri acquirendam non necessario indigemus moveri ab alio […]. »
@@ -197,11 +189,11 @@ Trad. : « Cela étant, il faut traiter de la conscience de la personne divine c
 
 ### Inferences
 - Deux réfutations de Günther coexistent dans les manuels et se contredisent en apparence. Hurter, Pohle, Janssens et Dalmau tirent de sa définition qu'il n'y aurait en Dieu qu'*une* personne (une nature, une intellection, une conscience) et deux dans le Christ ; Pesch, Hugon, Garrigou-Lagrange, Doronzo et Scheeben en tirent trois consciences, donc trois intellects et trois dieux. Les deux sont les deux cornes d'un même dilemme, que Scheeben (n. 908) et Hugon énoncent ensemble : ou une seule personne, ou trois substances.
-- Aucun manuel lu ne dépasse ce dilemme pour dire positivement ce que sont trois « je » d'une seule conscience. Les amorces sont : Scheeben (*Mysterien* § 13), Garrigou-Lagrange (« tres conscientes », non « tres conscientiae »), et, en sens inverse, Schell (« ein dreieiniges Ich »), que Janssens juge sabellianisant. Lonergan est le seul à en faire une thèse (*assertum* XII), avec une question expresse sur le « Ego, Tu » *ad intra*.
+- Aucun manuel lu ne dépasse ce dilemme pour dire positivement ce que sont trois « je » d'une seule conscience. Les amorces sont : Scheeben (*Mysterien* § 13), Garrigou-Lagrange (« tres conscientes », non « tres conscientiae »), et, en sens inverse, Schell (« ein dreieiniges Ich »), que Janssens juge sabellianisant. Dans le corpus retenu, la question reste donc sans traitement positif développé.
 - Dalmau est un témoin tardif (1964) de la solution suarézienne de l'identité comparée, que Garrigou-Lagrange déclare impuissante.
 
 ### Gaps
-- Lonergan : seul l'énoncé de l'*assertum* XII, un paragraphe et des fragments ont été lus ; l'argument, la définition de la conscience (« conscium dicitur tripliciter ») et la question XX restent à lire sur l'édition de 1964 (pp. 186-196) ou sur l'édition de Toronto (pp. 376-399).
+- Lonergan : écarté (nouvelle théologie) ; non poursuivi.
 - Galtier, Penido, Kleutgen, Diekamp, Hervé, Daffara, Lercher, d'Alès, Boyer, Zigliara, Stentrup, Heinrich : non lus (voir 3.9).
 - Les citations des sections 3.4 à 3.8 viennent des OCR d'archive.org, sans collation sur image ; l'allemand de Schell et de Günther est cité à travers Janssens et Pesch.
 
@@ -275,7 +267,7 @@ Trad. : « Il en va des constructions récentes de la Trinité à partir de la c
 ### Inferences
 - Correction au fichier 04 : la « coquille probable de la traduction » au n. 1085 n'en est pas une ; le lapsus (« relativen » pour « absoluten ») est dans l'édition allemande de 1873 elle-même (lu sur l'image de la p. 901). Le sens ne fait pas de doute, la parenthèse latine le rectifie.
 - Scheeben est, avant Billot, le témoin d'une réponse unique aux deux difficultés ouvertes (a) et (c) : c'est la *nature commune* qui « tend à subsister en trois », et sa puissance productive est en chaque personne sous un mode propre ; donc ni perfection propre, ni inégalité du fait que l'Esprit ne produit pas.
-- Sur (b), Scheeben donne les deux pièces de la réponse classique : la conscience de soi relève de la nature (donc une en Dieu), et la personne se définit par la possession relative de cette nature ; le dilemme « une personne ou trois substances » est retourné contre Günther. Mais il accorde (*Mysterien* § 13) que la distinction des personnes est « connue » dans la conscience de soi du Père : amorce d'une doctrine des trois sujets d'une unique conscience, que Lonergan systématisera.
+- Sur (b), Scheeben donne les deux pièces de la réponse classique : la conscience de soi relève de la nature (donc une en Dieu), et la personne se définit par la possession relative de cette nature ; le dilemme « une personne ou trois substances » est retourné contre Günther. Mais il accorde (*Mysterien* § 13) que la distinction des personnes est « connue » dans la conscience de soi du Père : amorce d'une doctrine de trois sujets d'une unique conscience, non développée dans le corpus retenu.
 - Sur (c), les *Mysterien* montrent pourquoi aucun argument de raison ne fixe le nombre : tout argument tiré d'un attribut commun (activité, puissance, bonté, béatitude) prouve trop (régression à l'infini) ou trop peu (pas « deux personnes déterminées »). Le nombre trois ne se justifie qu'à partir des deux productions *révélées*.
 
 ### Gaps
@@ -440,11 +432,10 @@ Le bref *Eximiam tuam* (15 juin 1857) ne formule aucune proposition : il dit seu
 | Dalmau | notion « exitialis » : une personne en Dieu, deux dans le Christ | n. 508 (3.1) |
 | Doronzo | « tres deos, imo tres trinitates » | n. 15 (1.8) |
 | Billot, Lépicier, Paquet | silence | (2.6 ; 3.9) |
-| Lonergan | une conscience réelle, trois sujets conscients | *assertum* XII (3.3) |
 
 ### Inferences
 - Pour l'étude : il faut éviter d'écrire que Pie IX a condamné « les trois consciences ». Le magistère a condamné les livres et signalé le défaut sur l'unité de substance ; l'explicitation est théologique.
-- La réponse des manuels établit que la conscience n'est pas le *constitutif* de la personne ; elle n'établit pas que les personnes ne sont pas, chacune, conscientes. De l'unité de l'intellection et de l'identité réelle de chaque relation subsistante avec elle, il suit au contraire que chacune est consciente, et consciente comme distincte : c'est ce que Scheeben concède (*Mysterien* § 13) et que Lonergan formule. La difficulté ouverte (b) est donc résolue en principe par les prémisses scolastiques elles-mêmes, mais n'est thématisée qu'à partir de 1957-1964.
+- La réponse des manuels établit que la conscience n'est pas le *constitutif* de la personne ; elle n'établit pas que les personnes ne sont pas, chacune, conscientes. De l'unité de l'intellection et de l'identité réelle de chaque relation subsistante avec elle, il suit au contraire que chacune est consciente, et consciente comme distincte : c'est ce que Scheeben concède (*Mysterien* § 13) et que les prémisses scolastiques permettent de conclure. La difficulté ouverte (b) est donc résolue en principe par ces prémisses, sans être thématisée par les manuels lus.
 - L'argument de Pesch (« le Fils et l'Esprit se connaissent sans rien produire ») et celui de Scheeben (quinternité) sont le même : ils relient (b) à (c).
 
 ### Gaps
@@ -482,7 +473,7 @@ Aucun auteur lu ne prétend démontrer le nombre. Tous procèdent en deux temps 
 ## Question 9. Bilan du second passage : statuts, documents introuvables, corrections à apporter au fichier 04
 
 ### Takeaway
-Sur les lacunes du premier passage : cinq sont comblées par lecture directe (Doronzo II, Billot 1910 th. V-VI-XII et Epilogus, Scheeben en allemand, Garrigou-Lagrange 1943 sur image, Franzelin th. XV et XX), une l'est en plus sans avoir été demandée nommément (Dalmau), une ne l'est que par extraits (Lonergan), et le reste demeure introuvable ou seulement localisé (Galtier, Penido, Kleutgen, Billot 7e éd., Diekamp, Hervé, Daffara, Lercher et autres). Cinq corrections sont à reporter dans le fichier 04.
+Sur les lacunes du premier passage : cinq sont comblées par lecture directe (Doronzo II, Billot 1910 th. V-VI-XII et Epilogus, Scheeben en allemand, Garrigou-Lagrange 1943 sur image, Franzelin th. XV et XX), une l'est en plus sans avoir été demandée nommément (Dalmau), un auteur est écarté (Lonergan, nouvelle théologie), et le reste demeure introuvable ou seulement localisé (Galtier, Penido, Kleutgen, Billot 7e éd., Diekamp, Hervé, Daffara, Lercher et autres). Cinq corrections sont à reporter dans le fichier 04.
 
 ### Cited Findings
 **9.1. Statuts.**
@@ -498,7 +489,7 @@ Sur les lacunes du premier passage : cinq sont comblées par lecture directe (Do
 | Garrigou-Lagrange, *De Deo Trino et Creatore* (1943), pp. 70-73, 88-95, 128-137, 206 | [L] sur image ; q. 39-40 [P] | [isidore.co, id 3084](https://isidore.co/calibre/get/PDF/3084/) |
 | Franzelin, *De Deo Trino* (1895), th. XV et XX | [L] sur OCR | [archive.org](https://archive.org/details/tractatusdedeotr00joha) |
 | Janssens III (pp. 387-388, 495-498), Pesch II (nn. 494-495), Hurter II (n. 537), Pohle (pp. 224-226), Hugon | [L] sur OCR, pour Günther | archive.org (liens en 3.4-3.8) |
-| Lonergan, *De Deo Trino* II (1964), *assertum* XII | [P] : énoncé, un paragraphe, fragments | archive.org (prêt), vdoc.pub |
+| Lonergan, *De Deo Trino* II (1964) | écarté (nouvelle théologie) | — |
 | Pie IX, *Eximiam tuam* | [L] | [vatican.va](http://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-eximiam-tuam-15-iunii-1857.html) |
 | Kleutgen, *Theologie der Vorzeit* I | [I] | [digitale-sammlungen.de](https://www.digitale-sammlungen.de/de/view/bsb11774907) |
 | Penido, *Le rôle de l'analogie* ; articles *RT* 1930, *ETL* 1931 et 1935/1937 | [I] | Google Books sans texte ; Persée : recensions seulement |
@@ -518,9 +509,9 @@ Sur les lacunes du premier passage : cinq sont comblées par lecture directe (Do
 Les numéros de thèse de Billot cités dans le fichier 04 d'après l'édition de 1910 ont été retrouvés tels quels (th. V, VI, XII) ; la « thèse 27 » reste introuvable.
 
 ### Inferences
-- Les trois difficultés ouvertes reçoivent, dans le corpus néoscolastique, des réponses de solidité inégale : (a) est tranchée par les thomistes (Billot, Garrigou-Lagrange, Scheeben, Doronzo) avec des arguments auxquels Franzelin avait déjà concédé l'essentiel, Dalmau restant seul sur la ligne de Suárez ; (c) est expliquée *ex suppositione fidei* et non démontrée, de l'aveu de tous ; (b) n'est traitée que négativement avant Lonergan.
+- Les trois difficultés ouvertes reçoivent, dans le corpus néoscolastique, des réponses de solidité inégale : (a) est tranchée par les thomistes (Billot, Garrigou-Lagrange, Scheeben, Doronzo) avec des arguments auxquels Franzelin avait déjà concédé l'essentiel, Dalmau restant seul sur la ligne de Suárez ; (c) est expliquée *ex suppositione fidei* et non démontrée, de l'aveu de tous ; (b) n'est traitée que négativement.
 - Les trois difficultés sont liées par un même principe : la relation ne distingue qu'en s'opposant et n'ajoute pas de perfection. De là : pas de perfection manquante (a), pas de conscience propre mais une conscience possédée relativement (b), pas de fécondité manquante au Saint-Esprit (c).
 
 ### Gaps
-- Documents à obtenir en priorité : Lonergan, *De Deo Trino* II, pp. 186-196 ; Kleutgen I, § 4 ; Penido (*Revue thomiste* 1930 ; *ETL* 1931) ; Galtier ; Billot 7e éd. (pour collation seulement).
+- Documents à obtenir en priorité : Kleutgen I, § 4 ; Penido (*Revue thomiste* 1930 ; *ETL* 1931) ; Galtier ; Billot 7e éd. (pour collation seulement).
 - Aucune des citations faites « sur OCR » n'a été collationnée sur l'image, sauf mention contraire dans la section.
