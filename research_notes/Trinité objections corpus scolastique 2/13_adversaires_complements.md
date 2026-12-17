@@ -276,7 +276,7 @@ Familles : 5, 10.
 
 #### 3.3 Ḥasdai Crescas, *Biṭṭul ʿIqqarei ha-Noṣrim*, ch. 3 (trad. D. Lasker, *The Refutation of the Christian Principles*, SUNY 1992, p. 37-48) et Profiat Duran, *Kelimat ha-Goyim* — statut [A] pour le texte, [I] pour le contenu
 
-Cherché : Project MUSE (accès restreint), archive.org (Lasker 1992 absent ; Lasker, *Jewish Philosophical Polemics against Christianity in the Middle Ages*, 1977, id. `jewishphilosophi0000lask`, en prêt contrôlé). La recherche plein texte dans Lasker 1977 confirme seulement le plan du chapitre IV sur la Trinité : « Trinity Implies Matter », « The Divine Attributes Are Not … » (titre tronqué par le moteur), « … the Son » (titre tronqué), « Syllogistic Logic Refutes the Trinity », « Images of the Trinity », « Conclusions » ; et que Duran a consacré un chapitre de *Kelimat ha-Goyim* aux corruptions du texte. [Source](https://archive.org/details/jewishphilosophi0000lask)
+Cherché : Project MUSE (accès restreint), archive.org (Lasker 1992 absent ; Lasker, *Jewish Philosophical Polemics against Christianity in the Middle Ages*, 1977, id. `jewishphilosophi0000lask`, en prêt contrôlé). La recherche plein texte dans Lasker 1977 confirme seulement le plan du chapitre IV sur la Trinité : « Trinity Implies Matter », « The Divine Attributes Are Not Persons », « Generation Disproves Unity », « Syllogistic Logic Refutes the Trinity », « Images of the Trinity », « Conclusions » (titres confirmés par une seconde série de requêtes ; voir aussi les fragments sur Crescas au § 8.3) ; et que Duran a consacré un chapitre de *Kelimat ha-Goyim* aux corruptions du texte. [Source](https://archive.org/details/jewishphilosophi0000lask)
 
 Aucune citation de Crescas ou de Duran n'a pu être copiée d'un texte ouvert ; rien ne leur est donc attribué ici au-delà de ce que le fichier 06 portait déjà sous statut [I].
 
@@ -397,3 +397,230 @@ Les deux prédicateurs les plus diffusés n'ont pas d'argument philosophique pro
 - Kairanawi en français (Carletti 1880) ; ouvrages arabes contemporains (par ex. réfutations issues d'al-Azhar) non cherchés en arabe.
 
 ---
+
+## 6. Sociniens latins (Raków, Crell, Wissowatius), Bayle, Leibniz
+
+### Takeaway
+
+Quatre textes sont atteints. (a) Le catéchisme de Raków en latin (éd. de 1609 rééditée par Oeder, 1739) pour sa question centrale sur l'unique personne divine [P, OCR médiocre]. (b) Crell, *De uno Deo Patre*, livre II, section I, dans la traduction anglaise de 1665 (*The Two Books of John Crellius… touching One God the Father*) : sept arguments rationnels généraux contre la Trinité, puis une série contre la génération éternelle [L pour les chapitres 61-65 et les débuts de 67-71 ; le latin de 1631 reste [A]]. (c) Les sept arguments de Wissowatius et la *Responsio* de Leibniz (*Defensio Trinitatis*, 1669) en latin, dans Gerhardt IV, p. 111-125 [L]. (d) Bayle, « Pyrrhon », rem. B, dans l'édition Beuchot de 1820 (texte net) et contrôlé sur le folio de 1730, dont l'édition de 1740 reproduit la pagination [L ; l'édition de 1740 elle-même : [A], accessible seulement aux abonnés d'ARTFL] ; Leibniz, *Théodicée*, Discours préliminaire, § 22 et §§ 54-62 [P]. Crell est le plus fort : il prévient explicitement la réponse scolastique (« idem uni tertio *incommunicabili* ») et la déclare pétition de principe.
+
+### Cited Findings
+
+#### 6.1 *Catechesis Racoviensis* (1609), éd. G. L. Oeder, Francfort et Leipzig, 1739 — statut [P]
+
+[Source](https://archive.org/details/catechesisracov00oedegoog). L'OCR (s long, scan Google) est très dégradé ; je restitue les coquilles manifestes et le signale. Questions 71-73 de la numérotation d'Oeder :
+- « […] ut cognoscamus in essentia Dei unam tantum personam esse. »
+- « 72. Demonstra hoc ipsum. Hoc sane vel hinc patere potest, quod essentia Dei sit una numero, quapropter plures numero personae in ea esse nullo pacto possunt, cum persona nihil aliud sit, nisi essentia individua intelligens. »
+- « 73. Quaenam est haec una persona divina? Est ille Deus unus Domini nostri Jesu Christi pater. »
+
+Reconstruction :
+1. L'essence de Dieu est une numériquement.
+2. Une personne n'est rien d'autre qu'une essence individuelle intelligente (définition).
+3. Donc compter des personnes, c'est compter des essences individuelles intelligentes.
+4. Donc plusieurs personnes en nombre exigeraient plusieurs essences en nombre.
+5. Donc, l'essence étant une, il n'y a qu'une personne ; et l'Écriture nomme cette personne : le Père.
+Présupposé : la définition (2), qui identifie personne et nature individuelle. Familles : 3, 4. C'est la prémisse que la doctrine catholique nie : la personne ajoute à la nature le mode de subsistance incommunicable (*S. th.* I, q. 29, a. 1-4 ; III, q. 2, a. 2).
+
+#### 6.2 Johann Crell (Crellius), *De uno Deo Patre libri duo* (Raków, 1631), livre II, section I — lu dans *The Two Books of John Crellius Francus, touching One God the Father* (1665) — statut [L] pour l'anglais ; latin : [A]
+
+[Source](https://archive.org/details/THETWOBOOKSOFJOHNCRELLIUS). Latin : l'item archive.org `ned-kbn-all-00001433-002` (*Operum tomus quartus*, 1668) a été repéré mais non ouvert. La numérotation des chapitres (LXI et s.) est celle de la transcription anglaise en ligne.
+
+Plan annoncé du livre II : « In the first we shall in general discourse of those three Persons of supreme Divinity which are maintained, and shall shew that that Doctrine doth oppose it self and also other Suppositions of the Adversaries. In the second of the second Person […]. In the third […] the holy Spirit. »
+
+**C-1 (ch. LXI), « One and three Gods at once ».** « where there are three persons, really distinct from among themselves, each of which is the most high God, there are three most high Gods. Reckon up now those Persons, and you will have three most high Gods ». Le dilemme : « from this Opinion it doth altogether follow, that either the Father is the Son and holy Spirit; and reciprocally, or the Father is one God in number, another the Son, another the holy Spirit: the former of which takes away the real distinction of the persons; the latter overthrows the Unity of God ». Le syllogisme expositoire : « That one God is the Father […]. But the Son, according to the Adversaries Opinion, is that one God, that same even in number, who was now called the Father, Therefore the Son is the Father. » La parité : « do I not rightly argue thus; The Father is a divine Person, the Son is a divine Person, the holy Spirit is a divine Person; therefore there are three divine Persons, not one? […] Why then do I not likewise rightly argue, The Father is the most high God, the Son is the most high God, the holy Spirit is the most high God; therefore there are three most high Gods, not one? » Le principe général : « wheresoever subjects are in very deed multiplied, those things also are multiplied, which are said distinctly of each ».
+Reconstruction : (1) chaque personne est le Dieu très-haut ; (2) les personnes sont réellement distinctes ; (3) un prédicat substantif dit distinctement de plusieurs sujets réellement distincts se multiplie selon leur nombre (comme « personne divine » se multiplie de l'aveu même de l'adversaire) ; (4) donc trois dieux ; (5) si l'on nie (4) en disant que c'est le même Dieu numériquement, alors par le syllogisme expositoire le Fils est le Père. Familles : 1, 2, 3. Prémisse visée par la réponse catholique : (3), car les termes substantifs se nombrent selon la forme signifiée et non selon les suppôts (*S. th.* I, q. 39, a. 3).
+
+**C-2 (ch. LXII), « Each Person three in Persons ».** « so say the Adversaries, that that one God is three in persons. The same again […] affirm that each divine person is that one God. Whence it follows, that each divine Person is three in persons. » Il prévient la réponse : « Neither indeed may you say, that the Major is particular. For it is singular which here answers to an universal » ; et la distinction essentialiter / personaliter : « each divine person [is] God essentially taken: because it hath the whole Essence of God ».
+Reconstruction : (1) ce Dieu un est trine ; (2) le Père est ce Dieu un ; (3) une majeure singulière vaut une universelle ; (4) donc le Père est trine : absurde. Familles : 2, 4. (C'est la triade que Brancatella attribue à Mooney : § 4.2, B-2.)
+
+**C-3 (ch. LXIII), « Divine Persons the same, and diverse ».** « those things which are the same really with some one thing, are really the same among themselves also. But the three divine Persons, really distinct among themselves, are really the same with some one thing, namely, the divine Essence. Therefore the three persons really distinct among themselves, are really the same among themselves. » Preuve de la majeure : « those things which are one and the same with one third, it is necessary that they be the same thing also among themselves: otherwise that third thing […] should at once be both one thing, and more things. » Argument ad hominem : les adversaires prouvent par ce même axiome que les attributs divins ne sont pas réellement distincts entre eux. Réponse prévenue : « others […] say […] that common Axiome […] ought thus to be understood, Those things which are the same with one third thing incommunicable, are the same among themselves. But […] the divine Essence is not incommunicable ». Réplique : « Neither indeed can the Adversaries bring any other instance, by which they may invalid that Axiome, besides that thing, of which is here the controversie » ; « this will be a mere begging of that which ought to be proved » ; et le communicable ainsi entendu est contradictoire : « it is individuum because it is one in number, not individuum, because it may be so divided into more things of the same name, that yet the whole may be in each of them ».
+Reconstruction : (1) axiome d'identité, sans restriction ; (2) chaque personne est réellement identique à l'essence ; (3) donc les personnes sont réellement identiques entre elles ; (4) or elles sont réellement distinctes ; contradiction. (5) Restreindre (1) aux tiers « incommunicables » n'a d'autre exemple que le cas disputé : pétition de principe. (6) Un singulier communicable à plusieurs en restant tout entier en chacun est à la fois individu et non-individu. Familles : 1, 4, 6, 8. C'est la forme la plus achevée de l'objection ; elle vise nommément la solution par l'identité inadéquate (Gonet, Bellarmin : § 4.3).
+
+**C-4 (ch. LXIV), « One and three Substances ».** « if a person be no other thing than an ultimate intelligent Substance; where there are more persons, it is necessary that there be more ultimate intelligent substances. For the Definitum […] being multiplied […] the whole definition is also multiplied ». Familles : 3, 4. Même prémisse que Raków (6.1).
+
+**C-5 (ch. LXV), « Three Subsistences of one and the same thing ».** « of one thing there cannot be more forms of the same nature […] because the same thing cannot twice or more times, be that which it is, but once only » ; sinon « there would be a progress in infinitum. For who shall here set a bound? »
+Reconstruction : (1) la subsistance est ce par quoi une substance est un suppôt ; (2) une même chose n'a pas plusieurs formes de même raison en même temps et sous le même rapport ; (3) donc une substance numériquement une n'a qu'une subsistance ; (4) sinon aucune raison de s'arrêter à trois. Familles : 6, 10.
+
+**C-7 (ch. LXVII), l'analogie des créatures et la réponse par l'infinité.** « they say that there is a different consideration of a substance created and uncreated: for that is finite, this infinite. […] But this difference is of no moment […] if a person uncreated should not as well be infinite, as the Essence ». Si l'infinité de l'essence permettait plusieurs suppôts, elle en permettrait une infinité. Famille : 10.
+
+**Contre la génération éternelle (section II).**
+- C-8 (ch. LXVIII) : « out of whose Essence any one is generated, he is his Son. But […] the Son is begotten out of his own Essence, wherefore the Son shall be his own Son; and moreover, the Father of himself ». Familles : 7, 8.
+- C-9 (ch. LXIX) : « there is no cause, why the Son also hath not begotten another Son again, and in like manner the holy Spirit another […] and so in infinitum. For what? Cannot the Son and holy Spirit do what the Father could? Then they are not the same God with him, since they have not the same faculty and power ». Familles : 9, 10. (C'est l'objection de I, q. 41, a. 6 et q. 42, a. 6, ad 3.)
+- C-10 (ch. LXX) : « a Generation properly so called, is a change from not being, to being. Therefore if the Son of God was properly generated, he was sometime no being ». Famille : 7.
+- C-11 (ch. LXXI) : « if God have begotten the Son out of his Essence from eternity, he doth also now beget the same, and shall beget him unto eternity […] if God begat the Son from eternity, and now begets him not any more, he is made of a begetter, a not begetter » ; et : « either the Son is not the most high God, or was begotten of the Father by necessity of nature. For if the Father had not begotten him by necessity of nature, he had begotten him freely and contingently. But he is not the most high God, who exists contingently ». Familles : 7, 9. (Source lointaine du dilemme B-4 de Brancatella.)
+- Aussi (livre I, cité en passant) : contre l'unité d'opération, « it is absurd, yea, impossible, that any one should be the Mediator of himself » si volonté et opérations sont numériquement les mêmes. Famille : 11.
+
+#### 6.3 Andreas Wissowatius, lettre au baron de Boineburg (« m. Octob. 1665 ») et Leibniz, *Defensio Trinitatis per nova reperta logica* (1669) — Gerhardt, *Die philosophischen Schriften* IV, p. 111-125 — statut [L] (latin ; coquilles d'OCR manifestes corrigées)
+
+[Source](https://archive.org/details/11172345bsb). Version anglaise des passages principaux et contexte : M. R. Antognazza, *Leibniz on the Trinity and the Incarnation* (Yale 2007), p. 22-24.
+
+Les sept arguments de Wissowatius :
+1. « Unus DEUS altissimus est Pater ille ex quo omnia, Filius DEI IESUS CHRISTUS non est pater ille ex quo omnia, Erg. Filius DEI IESUS CHRISTUS non est unus DEUS altissimus » (majeure tirée de 1 Co 8, 6). Familles : 2, 12.
+2. « Qui nescivit diem judicii, is non est DEus altissimus; Filius nescivit diem judicii, Ergo Filius non est DEus altissimus » (Mc 13, 32) ; contre la distinction des natures : « DEus et homo sunt disparata, at disparata non possunt et de alio tertio et de se invicem praedicari proprie ». Famille : 12.
+3. « Unicum numero et singulare Ens non praedicatur de multis. […] Atqui DEus altissimus est unicum numero et singulare Ens. Ergo DEus altissimus non praedicatur de multis. » Et : « At ut ter unum sunt tria, sic ter unus sunt tres. Ergo ubi est ter unus DEus, ibi sunt tres dii. » Familles : 2, 3.
+4. « Ex regula illa infallibili: quae duo in uno tertio singulari conveniunt, ita ut de eo praedicentur, ea etiam inter se conveniunt […] DEus ille altissimus unicus individuus est Pater Filii DEI […], DEUS ille altissimus unicus individuus est filius DEI […], Ergo Filius DEI […] est pater filii DEI ». Familles : 1, 2, 4.
+5. Le dilemme de l'aséité : « Filius DEi aut est ab alio adeoque non est absolute primum principium, sed principiatum, aut non ab alio est sed a se ipso. Si prius eligatur, tunc sequetur filium non esse DEUM altissimum, nam huic repugnat esse ab alio, et habere ullo modo principium existendi. Sin posterius, tunc sequetur Filium Dei, si non ab alio est, non esse filium ». Contre la distinction « a se quoad essentiam, ab alio quoad personam » : « hic de filio est quaestio, quatenus is est filius DEI seu persona secunda, non autem quatenus est essentia divina […] quae essentia non est filius, quia ab istis negatur essentiam DEI generari. » Familles : 7, 9.
+6. Trois inconvénients de la génération : (a) « Sempiterna substantia non generatur. Nam generari necessario infert produci ab alio et habere principium aliquod saltem originis, et fieri ac proinde dependere ab alio […] At omnis generans pater est prior genito filio » ; (b) « aut generat eundem numero DEum, qui ipse est, aut alium. Non eundem quia generans et generatus sunt opposita […]. Sin autem alium DEum generat, sequetur non unum numero esse DEum altissimum » ; (c) « aut jam desiit generari, aut non desiit. […] Si desiit, habet finem temporis ista generatio, ergo […] principium temporis […]. Sin autem non desiit, sequetur filium DEi […] etiam nunc generari […]. Nam quod generatur, id fit, nondum perfecte est. » Familles : 7, 8, 9.
+7. L'incarnation : « aut tota Trinitas […] est incarnata, aut non tota » ; syllogisme : « Illa DEitas quae est in DEO patre non descendit de coelo et non est incarnata, Haec DEitas quae est in DEO filio descendit de coelo et est incarnata, Ergo Haec DEitas quae est in DEO filio non est illa DEitas quae est in DEO Patre. » Familles : 4, 11.
+Défi final : « Si quis mihi hos nodos bene dissolverit, tum demum ego istam opinionem non esse absurdam confitebor. »
+
+La réponse de Leibniz (*Responsio ad Objectiones Wissowatii*), principe général (lettre c) : « copulas in syllogismorum praemissis vulgo non recte concipi » ; il faut dire non « Omnis homo est albus » mais « omnis qui est homo, est albus » ; et « omnes propositiones singulares esse virtute latentis signi universales ». Application :
+- à l'arg. 1 : « Omnis qui est unus DEus Altissimus est Pater ille ex quo omnia » : la majeure ainsi quantifiée est niée si « omnia » inclut le Fils ;
+- à l'arg. 3 (lettre x) : « respondeo concedendo totum: DEUS altissimus est singulare, nec praedicatur de multis. Sed hoc nihil officit Trinitati. Nam is qui est DEUS altissimus (seu persona DEI altissimi) potest nihilominus de multis praedicari […] Non est enim ter unus DEUS ab altero distinctus, sed est ter unus, quorum quilibet est id quod est DEus […] Igitur nec tres dii sunt, sed tres personae » ;
+- à l'arg. 4 (lettre z) : « Quicunque est DEUS ille altissimus, unicus, individuus, est pater Filii DEI […] Nego majorem » ;
+- à l'arg. 5 (lettres u, aa) : « Potest esse DEus altissimus etiam qui omnia ab alio habet, quando nimirum in alterius potestate non est ipsi denegare. Et non minus filius patri, quam pater filio necessarius est » ; « Nego DEo altissimo aut potius ei qui est DEus altissimus repugnare, esse ab alio » ;
+- à l'arg. 6 (lettres bb, cc, dd) : « DEo altissimo […] potest quis prior esse natura, non tempore […]. Nam non datur alius et alius DEus, sed alius et alius qui est DEus » ; « Non generat eundem numero DEum, sed eum qui est idem numero DEus, licet sit alia persona » ; « desiit generari. Et tamen generatio illa non habet finem temporis […]. Simul enim generari incepit et desiit » ;
+- à l'arg. 7 (lettres ee, ff) : « Nego Minorem. Non DEitas, sed personalitas potius filii DEI incarnata est » ;
+- sur la simplicité (lettre y) : « multitudo et compositio per se imperfecta non est, nisi quatenus continet separabilitatem et ita corruptibilitatem totius » ; modèle de l'esprit réfléchi : « una sit mens quae quando reflectitur in se ipsam, est id quod intelligit, id quod intelligitur, et id quod intelligit et intelligitur ».
+- Conclusion (gg) : « Nodos TE proposuisse non nego […]. Reperto semel principio fili, id est natura copulae propositionis in syllogismo, videmur nobis eos perfecte solvisse. »
+
+Remarques critiques (pour l'usage scolastique) : (i) la reformulation « omnis qui est Deus » équivaut à la distinction de supposition (*Deus* supposant pour la personne ou pour l'essence), comme Leibniz le dit lui-même : « Scholasticorum taediosis circa suppositiones praeceptis carere possumus » ; (ii) deux réponses de Leibniz ne sont pas thomistes : la lettre y admet en Dieu une composition non imparfaite (contre I, q. 3, a. 7) et parle de trois « fundamenta realiter distincta » pour *posse, scire, velle* ; la lettre u fonde l'égalité du Fils sur la nécessité réciproque plutôt que sur l'identité numérique de l'essence communiquée ; la lettre dd (« simul generari incepit et desiit ») diffère de la réponse de I, q. 42, a. 2, ad 4.
+
+#### 6.4 Pierre Bayle, *Dictionnaire historique et critique*, art. « Pyrrhon », rem. B — statut [L] (éd. Beuchot, 1820, t. 12 ; même texte repéré dans le folio de 1730, t. III, dont l'édition de 1740 reproduit la pagination, art. p. 731 et s.) ; édition de 1740 : [A] (ARTFL réservé aux abonnés)
+
+[Source](https://fr.wikisource.org/wiki/Dictionnaire_historique_et_critique/11e_%C3%A9d.,_1820/Pyrrhon) ; folio de 1730 (OCR très dégradé, sert seulement de contrôle) : [Source](https://archive.org/details/bub_gb_JorjY5yNiTEC).
+
+L'abbé philosophe : « Vous lui soutiendrez avec raison que l'évidence est le caractère sûr de la vérité ; car si l'évidence n'était pas ce caractère, rien ne le serait. Soit, vous dira-t-il ; c'est là où je vous attends ; je vous ferai voir des choses que vous rejetez comme fausses, qui sont de la dernière évidence. 1°. Il est évident que les choses qui ne sont pas différentes d'une troisième ne diffèrent point entre elles : c'est la base de tous nos raisonnemens, c'est sur cela que nous fondons tous nos syllogismes, et néanmoins la révélation du mystère de la trinité nous assure que cet axiome est faux. Inventez tant de distinctions qu'il vous plaira, vous ne montrerez jamais que cette maxime ne soit pas démentie par ce grand mystère. 2°. Il est évident qu'il n'y a nulle différence entre individu, nature, personne : cependant le même mystère nous a convaincus que les personnes peuvent être multipliées sans que les individus et les natures cessent d'être uniques. »
+
+Reconstruction :
+1. L'évidence est le critère de la vérité (sinon il n'y en a aucun).
+2. Il est évident que deux choses identiques à une troisième sont identiques entre elles ; et qu'individu, nature et personne ne diffèrent pas.
+3. La Trinité, tenue pour vraie par les deux interlocuteurs, rend fausses ces deux propositions.
+4. Donc des propositions de la dernière évidence sont fausses.
+5. Donc l'évidence n'est pas le critère de la vérité : pyrrhonisme.
+Portée : l'argument n'est pas une réfutation de la Trinité mais une réduction sceptique ; la *Vie de M. Bayle* (même édition) rapporte que Bayle le précisa contre Jaquelot : « Le but de ses objections est seulement de montrer que ces dogmes sont combattus par des propositions évidentes ». [Source](https://fr.wikisource.org/wiki/Dictionnaire_historique_et_critique/11e_%C3%A9d.,_1820/La_vie_de_M._Bayle). La force propre de Bayle est le défi « Inventez tant de distinctions qu'il vous plaira » : il soutient que toute distinction est moins évidente que l'axiome qu'elle limite. Familles : 1, 4.
+
+#### 6.5 Leibniz, *Essais de Théodicée* (1710), « Discours de la conformité de la foi avec la raison » — statut [P] (§ 22 et extraits des §§ 5, 54-62, 72 lus sur Wikisource, éd. P. Janet)
+
+[Source](https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Discours_pr%C3%A9liminaire_de_la_conformit%C3%A9_de_la_foi_avec_la_raison)
+
+- § 22 : « certains auteurs ont été trop faciles à accorder que la sainte Trinité est contraire à ce grand principe, qui porte que deux choses, qui sont les mêmes avec une troisième, sont aussi les mêmes entre elles ; c'est-à-dire, si A est le même avec B, et si C est le même avec B, qu'il faut qu'A et C soient aussi les mêmes entre eux. Car ce principe est une suite immédiate de celui de la contradiction, et fait le fondement de toute la logique ; et s'il cesse, il n'y a pas moyen de raisonner avec certitude. Ainsi lorsqu'on dit que le Père est Dieu, que le fils est Dieu, que le Saint-Esprit est Dieu, et que cependant il n'y a qu'un Dieu, quoique ces trois personnes diffèrent entre elles ; il faut juger que ce mot Dieu n'a pas la même signification au commencement et à la fin de cette expression. En effet, il signifie tantôt la substance divine, tantôt une personne de la divinité. »
+- § 5 : ceux qui opposent foi et raison « confondent expliquer, comprendre, prouver, soutenir ».
+- distinction au-dessus / contre la raison : « Une vérité est au-dessus de la raison, quand notre esprit (ou même tout esprit créé), ne la saurait comprendre : et telle est, à mon avis, la sainte Trinité […]. Mais une vérité ne saurait jamais être contre la raison ».
+- § 54 et s. : « Il suffit que nous ayons quelque intelligence analogique d'un mystère, tel que la Trinité et que l'Incarnation, afin qu'en les recevant nous ne prononcions pas des paroles entièrement destituées de sens ».
+- § 59 : « On blâmera donc ceux qui voudront rendre raison de ce mystère et le rendre compréhensible, mais on louera ceux qui travailleront à le soutenir contre les objections des adversaires. »
+- § 72 (objection de Bayle citée par Leibniz) : « si elle [la raison] pouvait fournir des réponses aux objections qui combattent le dogme de la Trinité et celui de l'union hypostatique, elle atteindrait à ces deux mystères […]. Il faut donc dire qu'elle ne saurait fournir des réponses à ses propres objections ».
+
+Remarque : Leibniz refuse donc expressément la restriction de l'axiome d'identité (c'est la voie de Gonet et Bellarmin selon Wagner, § 4.3) et résout par l'équivocité contrôlée de « Dieu » (substance / personne). Cela donne deux stratégies de réponse distinctes à l'objection de Crell C-3, qu'un traité doit distinguer.
+
+### Inferences
+
+- Généalogie établie sur pièces : Crell C-3 (1631) → Wissowatius 4 (1665) → Bayle 1° (1697) → Craig, Hijab H-1, Brancatella B-1 ; Crell C-2 → triade de Mooney ; Wissowatius 5 et 6 / Crell C-11 → Mullins, Craig 2019, Brancatella B-3 et B-4.
+- Crell est le seul adversaire lu qui réponde d'avance à la solution scolastique ; sa réplique (pétition de principe : aucun autre exemple d'un singulier communicable) est l'objection à laquelle un traité thomiste doit répondre nommément. La réponse disponible dans les textes ouverts ici est double : Leibniz (l'axiome vaut sans exception, mais la forme logique des prémisses est « is qui est Deus ») et Gonet-Bellarmin relayés par Wagner (l'axiome ne vaut que pour l'identité adéquate, ce dont le rapport de l'âme aux membres donne un exemple indépendant du mystère).
+
+### Gaps
+
+- Latin de Crell (1631 ou *Opera* 1668) et de Raków dans une édition lisible ; les chapitres LXVI et LXXII-LXXV de Crell non lus.
+- Bayle : édition de 1740 non ouverte ; *Éclaircissement sur les pyrrhoniens* et *Réponse aux questions d'un provincial* non lus.
+- Théodicée : §§ 23, 55-58, 60-61 lus seulement par extraits.
+
+---
+
+## 7. Nouveau classement : les quinze arguments les plus forts, avec la prémisse exacte que la doctrine catholique nie
+
+### Takeaway
+
+Après lecture des textes, le classement de la première passe se resserre : presque tout se ramène à cinq nœuds (identité et transitivité ; nombre et prédication ; relation, perfection et simplicité ; origine et aséité ; pourquoi trois). Les arguments qui ne visent que les modèles sociaux (trois volontés) sortent du classement. Les renvois à saint Thomas ci-dessous sont des localisations données de connaissance générale, sans citation, et doivent être contrôlés sur le corpus scolastique du projet ; ce sont des inférences de ma part, non des constats tirés des textes adverses.
+
+### Cited Findings
+
+Les formulations renvoient aux sections où les citations exactes et les URL sont données. Notation : « Crell C-n » = § 6.2 ; « W-n » = al-Warrāq, § 2.1 ; « K-n » = Kairanawi, § 2.3 ; « T-n » = Ibn Taymiyya, § 2.2 ; « Wiss. n » = Wissowatius, § 6.3 ; « H-n », « B-n » = § 4.
+
+| Rang | Argument (forme la plus forte) | Meilleur texte lu | Famille | Prémisse niée par la doctrine catholique |
+|---|---|---|---|---|
+| 1 | Transitivité : les personnes sont réellement identiques à l'essence, donc entre elles ; restreindre l'axiome est une pétition de principe | Crell C-3 ; W-1 ; Wiss. 4 ; Bayle 1° ; Hughes ch. 6 (§ 1.2) ; Hasker ch. 7 (§ 1.1) | 1, 4, 6 | Que l'identité réelle de la personne à l'essence soit une identité adéquate (ou « de raison identique ») : paternité et essence sont une même réalité mais diffèrent par la raison, et l'opposition relative n'est pas transmise par l'essence (I, q. 28, a. 3, ad 1 ; q. 39, a. 1) |
+| 2 | Indiscernabilité : la substance est indifférenciée, les hypostases différenciées ; si substance = hypostases, le différencié est l'indifférencié | W-1 ; Hasker (§ 1.1) ; Leftow 2004 (§ 1.3) | 1, 4 | Que tout prédicat vrai de la personne se transporte à l'essence : les prédicats notionnels et relatifs (engendrer, être engendré) ne se disent pas de l'essence prise formellement (Latran IV, DS 804 ; I, q. 39, a. 5) |
+| 3 | Dilemme attribut / essence : l'hypostase est un attribut (qui ne crée ni ne s'incarne, et il y en a plus de trois) ou une essence (trois dieux) | T-1 à T-6 ; Saadia (§ 3.2) ; Albo (§ 3.1) | 4, 6, 10 | L'exhaustivité de la disjonction : la relation subsistante n'est ni un attribut absolu inhérent ni une seconde essence (I, q. 29, a. 4 ; q. 40, a. 1) |
+| 4 | Le propre distinctif est une perfection (alors elle manque aux autres) ou non (alors la personne est imparfaite) | K-3 ; Hughes (§ 1.2) | 6, 9 | Que la relation, en tant que rapport à l'autre, ajoute une perfection absolue distincte : toute sa perfection est celle de l'essence, qu'elle possède par identité (I, q. 28, a. 2 ; q. 42, a. 4, ad 2) |
+| 5 | Composition : chaque personne = le commun + le propre, donc composée et dépendante ; ou Dieu = trois, donc composé | K-2, K-5 ; W-3 ; Mullins 2013 (§ 1.8) ; Brancatella B-5 | 5, 6 | Que le propre soit réellement autre que le commun dans la personne : la relation ne se distingue de l'essence que selon la raison ; il n'y a de distinction réelle qu'entre relations opposées (I, q. 28, a. 2 ; q. 40, a. 1 ; DS 1330) |
+| 6 | Aséité : être Dieu exige d'être *a se* ; le Fils est *ab alio* ; la distinction « a se quant à l'essence, ab alio quant à la personne » ne sauve pas la personne | Wiss. 5 ; Mullins IP1-IP13 (§ 8.2) ; Craig 2019 (§ 1.9) ; H-2 ; B-3 | 7, 9 | Que « avoir un principe d'origine » implique « avoir une cause » et dépendre dans l'être : l'aséité exclut la causalité et la dépendance, non la réception de la même nature numérique par origine ; l'innascibilité est une notion du Père, non un attribut de la nature (I, q. 33, a. 1 et a. 4) |
+| 7 | Nombre : un prédicat substantif dit de trois sujets réellement distincts se multiplie (« trois personnes divines » se dit bien) | Crell C-1 ; Wiss. 3 ; B-1 ; Naik (§ 5) | 2, 3 | Le principe « sujets multipliés, prédicat multiplié » pour les noms substantifs : ils se nombrent selon la forme signifiée, qui est une, non selon les suppôts (I, q. 39, a. 3) |
+| 8 | Substitution : Dieu est trine ; le Père est Dieu ; donc le Père est trine (majeure singulière = universelle) | Crell C-2 ; Mooney via B-2 | 2 | Que « Dieu » suppose de la même manière dans les deux prémisses (pour l'essence commune dans l'une, pour une personne dans l'autre) (I, q. 39, a. 4-6) ; Leibniz, § 6.3 et 6.5 |
+| 9 | Définition de la personne : personne = essence individuelle intelligente ; donc une essence, une personne ; trois personnes, trois substances | Raków q. 72 (§ 6.1) ; Crell C-4 ; Bayle 2° ; Albo | 3, 4 | La définition : la personne dit la nature avec son mode de subsistance incommunicable ; en Dieu elle signifie la relation comme subsistante (I, q. 29, a. 3-4) |
+| 10 | Génération libre ou nécessaire : libre, le Fils est contingent ; nécessaire, le Père n'est pas libre | Crell C-11 ; B-4 ; Mullins 2017 (§ 1.8) | 7, 9 | La dichotomie : ce qui procède par nécessité de nature n'est pas contraint, et la volonté accompagne sans être principe électif (I, q. 41, a. 2) |
+| 11 | Génération continue ou achevée : si elle a cessé elle a commencé ; si elle dure, le Fils est toujours en devenir | Wiss. 6c ; Crell C-10, C-11 | 7 | Que la génération soit un mouvement successif du non-être à l'être : elle est sans devenir, dans le « maintenant » de l'éternité (I, q. 27, a. 2 ; q. 42, a. 2) |
+| 12 | Fécondité : si le Fils a la même puissance, il engendre un autre Fils, et ainsi à l'infini ; sinon il n'est pas égal ; et pourquoi trois plutôt que n | Crell C-9, C-5, C-7 ; T-1 ; Albo ; B-5 | 9, 10 | Que la puissance d'engendrer soit un attribut absolu qui manquerait au Fils : elle est la même nature, possédée par le Père avec la relation de paternité et par le Fils avec celle de filiation (I, q. 41, a. 6 ; q. 42, a. 6, ad 3) ; le nombre suit les deux seules processions immanentes (I, q. 27, a. 5 ; q. 30, a. 2) |
+| 13 | Engendre-t-il le même Dieu ou un autre ? Le même : l'engendrant est l'engendré (ou le Fils est fils de lui-même, étant engendré de sa propre essence) ; un autre : deux dieux | Wiss. 6b ; Crell C-8 | 7, 8 | Que « le même Dieu » implique « la même personne » : *alius* (masculin, suppôt), non *aliud* (neutre, nature) (I, q. 31, a. 2 ; q. 39, a. 4-5 ; Latran IV : l'essence n'engendre ni n'est engendrée) |
+| 14 | Incarnation du seul Fils : la déité est inséparable et commune, donc toute la Trinité s'est incarnée, ou la déité du Fils n'est pas celle du Père | Wiss. 7 ; T-4 ; K-6 | 4, 11 | Que l'union se fasse dans la nature : elle se fait dans la personne ; la nature divine est unie en tant que possédée par le Verbe (III, q. 2, a. 2 ; q. 3, a. 1-4) |
+| 15 | Réduction sceptique : toute distinction qui sauve la Trinité est moins évidente que l'axiome qu'elle limite ; donc l'évidence n'est plus critère | Bayle (§ 6.4) ; Bayle cité par Leibniz, Théodicée § 72 | 1 | Que répondre à une objection exige de comprendre le mystère : il suffit de montrer que la contradiction n'est pas prouvée (Leibniz, § 59 : « soutenir contre les objections ») ; et l'axiome n'est pas démenti mais mal appliqué (§ 22) |
+
+Sortent du classement, parce qu'ils ne portent que contre les modèles à trois volontés ou trois centres de conscience : H-3, H-4, H-5, H-6 (§ 4.1) ; l'argument d'indexicaux de Williams (§ 1.4), qui est au contraire un argument en faveur d'un modèle latin. Ils se retournent en confirmation de la doctrine d'une volonté et d'une opération.
+
+### Inferences
+
+- Les rangs 1 et 2 sont les seuls où un adversaire (Crell) a prévu la réponse scolastique et y a répliqué ; c'est là que le traité doit être le plus long.
+- Le rang 4 (Kairanawi K-3) est peu traité par les analytiques et pourtant classique chez les scolastiques ; il mérite une question à part.
+- Le rang 6 est aujourd'hui l'argument le plus répandu (Mullins, Craig, Hijab, Brancatella) et se trouve déjà entier chez Wissowatius 5, y compris la réplique à la distinction essence / personne.
+
+### Gaps
+
+- Les localisations thomistes de la colonne de droite n'ont pas été rouvertes dans cette session ; à contrôler article par article.
+
+---
+
+## 8. Compléments, corrections aux fichiers 06 et 07, bilan
+
+### Takeaway
+
+Cette section rassemble trois compléments au § 1 et au § 3 obtenus tardivement, la liste des corrections à porter aux fichiers de la première passe, et le bilan lu / partiel / introuvable.
+
+### Cited Findings
+
+#### 8.1 Hughes, *On a Complex Theory of a Simple God* : fragments supplémentaires (recherche plein texte, sans numéro de page sauf ceux de la table) — [P]
+
+[Source](https://archive.org/details/oncomplextheoryo00hugh)
+Table : IIe partie « The God of Faith » ; ch. 5 « Is the Doctrine of the Trinity Inconsistent? » (« The Apparent Inconsistency », « Relative Identity? 156 », « Different Kinds of Difference? », « Essence 192 », « Real Relations 194 », « Relations That Individuate? 197 », « Co-essential but Relationally Distinct ») ; ch. 6 « Identity and the Trinity » (« … Secundum Rationem 218 », « Identity Secundum Rem and Indiscernibility 223 », « Identity Secundum Rem as a Non-Euclidean… »).
+Fragments : « Paternity is the same as the divine essence secundum rem, and Filiation is the same as the divine… » ; « then Paternity and Filiation must be the same as each other secundum rem, in which case » ; « in which case those relations cannot ground the real distinctness of the divine persons from one » ; « the principle that identity secundum rem is transitive. It is hard to see how he could have » ; « is that Aquinas thinks of identity secundum rem as in no way falling short of identity » ; « suggests that he accepts the indiscernibility of identicals secundum rem, while rejecting » ; « that a teaching and a learning are the same motion » ; « The reason Aquinas cannot hold on both to divine simplicity and ».
+Ce que ces fragments ajoutent à la reconstruction Hu1-Hu6 du § 1.2 : Hughes examine explicitement la sortie par l'exemple aristotélicien de l'action et de la passion (enseigner / apprendre : un même mouvement, deux raisons) et la juge insuffisante parce que Thomas tient l'identité *secundum rem* pour une identité sans défaut, transitive et « euclidienne ». Les pages 187-240 demandées couvrent donc la fin du ch. 5 et le ch. 6.
+
+#### 8.2 R. T. Mullins, « Trinity, Subordination, and Heresy: A Reply to Mark Edwards », *TheoLogica* — [P]
+
+[Source](https://ojs.uclouvain.be/index.php/theologica/article/download/52323/51073/79903)
+L'article donne la forme numérotée du « Inconsistency Problem » (IP1-IP13), dont les pivots relevés sont : IP6, l'aséité est une perfection (« great-making ») ; IP10, si x a une cause de son existence, x n'a pas l'aséité ; IP11, le Fils a une cause de son existence ; IP13, contradiction ; et un second argument, « Ontological Subordination Problem ». Les treize prémisses n'ont pas été recopiées une à une : statut [P]. C'est la version formelle du rang 6 du § 7.
+
+#### 8.3 Crescas et la tradition juive d'après D. Lasker, *Jewish Philosophical Polemics against Christianity in the Middle Ages* (1977), ch. IV — fragments par recherche plein texte — [P] pour Lasker, [I] pour Crescas
+
+[Source](https://archive.org/details/jewishphilosophi0000lask)
+Plan du chapitre : « (1) Trinity implies matter. (2) The divine attributes are not Persons. (3) Generation disproves unity. (4) … » ; sous-titres « Jewish Kalamic Refutations of the Trinity », « Aristotelian Refutations », « Generation Disproves Unity », « The Specific Generation of Jesus ».
+Fragments de Lasker sur Crescas (paraphrases de Lasker, non la lettre de Crescas) : « The positing of such Persons in God, Crescas argued, was irreconcilable with His unity and simplicity » ; « presented by Hasdai Crescas in his Tratado (Bittul ʿIqqare Ha-Nozrim) » ; citation de Crescas par Lasker : « divine essence includes three attributes, personas in their language, but one essence » ; « God's essence is one in all aspects, if the attributes were His essence or part of His essence, it would… » ; sur la réponse chrétienne : « distinctions of relation, which did not imply a plurality in God » ; « 5. The last of Crescas' arguments was… » ; « differing only in relation, other Persons did not proceed ».
+Autres fragments du même chapitre (auteurs non identifiés par le moteur) : « If the Persons were exactly identical with the substance, … » ; « yet still something other than the substance? » ; « If the Persons of God were many in number, they would have… » ; « Since knowledge is generated from the knower, as a son is generated from his father, God's knowledge… » ; « Abelard himself questioned why, if the Persons were really attributes, there were not more than three Persons ».
+Ce qu'on peut en tirer sans surinterpréter : Crescas a au moins cinq arguments numérotés par Lasker ; il discute la réponse par la distinction de relation et objecte (dernier argument) que, les personnes ne différant que par la relation, on ne voit pas pourquoi d'autres personnes ne procèdent pas (famille 10). Le détail reste [I].
+
+#### 8.4 Corrections à porter aux fichiers de la première passe
+
+Fichier `06_objections_musulmanes_juives_tj.md` :
+1. Hijab et « le papier de Scott Williams » : Hijab cite bien Williams, mais contre le modèle à trois volontés de Craig ; Williams 2013 défend un modèle latin à une volonté. L'argument ne peut pas être présenté comme une objection à la doctrine catholique (§§ 1.4 et 4.1, H-3).
+2. Hijab n'a pas, dans le débat du 20 septembre 2024, d'argument propre contre la doctrine latine : il endosse le syllogisme d'identité qu'il attribue à Craig (H-1) et l'argument d'aséité (H-2). Toute attribution plus riche doit être retirée ou marquée [I].
+3. Le podcast de Reasonable Faith « A Muslim's Four Objections to the Trinity » (4 novembre 2024) concerne Khalil Andani, non Hijab.
+4. Brancatella : l'argument « des quatre personnes » n'est attesté que par le souvenir d'un adversaire (Slick, CARM) ; la forme écrite est de Tuggy (« Quaternity Argument », 2019). Marquer [I] pour Brancatella, [L] pour Tuggy.
+5. Brancatella : ses arguments d'aséité et le dilemme libre / nécessaire sont explicitement repris de Mullins ; le signaler.
+6. Kairanawi : la traduction anglaise Ta-Ha est faite sur l'ourdou ; les sept arguments sont au vol. 3, p. 253-258 ; la citation d'al-Rāzī (« The Christian faith is unintelligible ») est relayée, non vérifiée.
+7. al-Warrāq : références de pages Thomas 1992 désormais disponibles pour trois passages (p. 76/77 ; 106.24-108.1 ; p. 66/67) ; le relais muhammadanism.org n'est qu'une réponse chrétienne avec plan.
+8. Ibn Taymiyya : lu seulement dans l'abrégé Islamhouse ; ne pas citer Michel 1984 comme lu.
+9. Albo III, 25 : texte lu ; préciser que l'expression « distintos en personas » est dans le texte (Husik) et qu'Albo écarte d'avance l'analogie *intellectus / intelligens / intelligibile*.
+10. Crescas, Duran : toujours [I] ; plan de Lasker confirmé.
+11. Sociniens : le catéchisme de Raków définit la personne comme « essentia individua intelligens » (q. 72, éd. Oeder) ; Crell, livre II, section I, donne sept arguments rationnels numérotés, non un seul ; Wissowatius en donne sept, dont le cinquième est le dilemme de l'aséité.
+12. Bayle : la remarque B ne conclut pas à la fausseté de la Trinité mais à la ruine du critère d'évidence ; édition lue : 1820 (Beuchot), contrôlée sur le folio de 1730 ; non 1740.
+13. « aequivalenter universalis » : Wagner l'attribue à Gonet, *Manuale Thomistarum*, tract. IV, cap. 2 ; la première passe ne l'avait trouvé que chez Billuart. À vérifier sur le texte de Gonet avant toute citation.
+
+Fichier `07_objections_analytiques.md` :
+1. Brower et Rea, « Material Constitution and the Trinity » : *Faith and Philosophy* 22/1 (2005), p. 57-76 (et non p. 487-505).
+2. Craig, « Is God the Son Begotten in His Divine Nature? » : article lu en entier (*TheoLogica*, 2019) ; lever la lacune correspondante du § 5.
+3. Hasker ch. 7, Leftow 2004, Molto 2017, Williams 2013 : passer de [I] ou [P] à [L] selon le § 1.
+4. Hughes : la section visée est le ch. 6 « Identity and the Trinity » ; l'argument porte sur la transitivité et le caractère euclidien de l'identité *secundum rem* (§§ 1.2 et 8.1) ; statut [P].
+5. Tuggy sur l'aséité : toujours [A] ; en revanche son « Quaternity Argument » est lu.
+6. Mullins : ajouter la forme IP1-IP13 (§ 8.2).
+
+#### 8.5 Bilan
+
+**Lu [L]** : Hasker ch. 7 ; Leftow 2004 ; Williams 2013 ; Brower-Rea 2005 ; Molto 2017 ; Craig 2019 ; Albo III, 25 (Husik) ; Kairanawi, sept arguments (anglais) ; débat Hijab–Craig (transcription automatique entière) ; diapositives de Brancatella ; Tuggy, « Quaternity Argument » ; Wagner 2025 ; Naik (transcription de son site) ; Crell, livre II, ch. 61-65 et débuts de 67-71 (anglais 1665) ; Wissowatius et Leibniz, *Defensio Trinitatis* (latin, Gerhardt IV) ; Bayle, « Pyrrhon » rem. B (éd. 1820).
+**Partiel [P]** : Hughes (fragments) ; Koons ; Mullins (trois articles par extraits) ; Cross ; al-Warrāq (trois passages avec pages) ; Ibn Taymiyya (abrégé) ; Saadia (fragments) ; Lasker 1977 (fragments) ; Raków latin (trois questions, OCR) ; Théodicée, Discours préliminaire (§ 22 et extraits) ; Deedat ; article academia.edu de Brancatella (résumé).
+**Introuvable [A]** (avec lieu de recherche) : Thomas 2008 (archive.org, Google Books, Brill) ; Michel 1984 (archive.org) ; al-Qarāfī, al-Rāzī (aucune traduction libre) ; Crescas dans Lasker 1992 et Duran (MUSE, archive.org) ; Kairanawi en français, Carletti 1880 (Gallica, archive.org par moteur) ; latin de Crell ; Bayle éd. 1740 (ARTFL sur abonnement) ; Leftow 1999 ; Mullins, *The End of the Timeless God* ; Tuggy sur l'aséité ; transcriptions des débats Hijab–Dyer et Hijab–Wood ; tout écrit de Hijab sur la Trinité ; réponses écrites de Ybarra, Horn, Pine à Brancatella ; auteurs francophones et arabophones contemporains.
+
+### Inferences
+
+- Le second passage confirme la thèse de travail de la première passe : il n'existe pas d'objection contemporaine qui ne soit déjà chez Crell, Wissowatius, al-Warrāq ou Kairanawi ; mais il la précise : les meilleurs textes adverses pour un traité scolastique sont Crell II, 61-71 et Wissowatius, parce qu'ils sont écrits dans la langue de l'École et contre elle.
+
+### Gaps
+
+- Voir les listes [P] et [A] ci-dessus ; priorité pour un troisième passage : Crell en latin, Thomas 1992 et 2008 en bibliothèque, Lasker 1992 (Crescas ch. 3), Hughes ch. 5-6 en continu, Gonet *Manuale* tract. IV pour contrôler Wagner.
