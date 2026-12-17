@@ -976,3 +976,225 @@ Obj. 6. De la trinité des personnes il suit que la même réalité est unique e
 
 - OCR seul, sans collation sur image ; numérotation des disputes et questions du traité de la Trinité non relevée avec certitude (titre courant lu : « Quaest. II. An detur Processio etc. », p. 77).
 - La réponse « ad P. Gonet » à laquelle Henno renvoie (plus haut dans la même dispute) n'a pas été transcrite.
+
+---
+
+## 13. Suárez, *Disputationes metaphysicae* XLVII (relation réelle) ; Hurter, *Compendium* t. II, th. CXVIII (non-répugnance)
+
+Statut : DM 47 **[P]** (sect. 1 n. 8-13 lus ; sondages en sect. 5, 11, 17) ; Hurter **[L]** pour la *Demonstratio* p. III de la th. CXVIII et le n. 239 (pp. 182-185), **OCR seul**.
+
+### Takeaway
+
+DM 47 n'apporte pas de solution nouvelle aux objections antitrinitaires : Suárez y use du mystère comme d'un **argument théologique en faveur de l'existence de relations réelles** dans les créatures (la foi enseigne trois relations réelles en Dieu ; donc le concept de relation n'est pas fictif), puis en limite lui-même la portée : les relations divines sont hors de tout prédicament, constitutives et non résultantes, « quasi transcendentales ». C'est la contrepartie métaphysique de la position de *De Trin.* IV : on ne transpose pas sans précaution de la paternité créée à la paternité divine, ni inversement. Hurter (1891) offre la formulation scolaire la plus compacte de la réponse jésuite tardive à l'axiome : distinction en forme à trois étages (identité *simpliciter* re et ratione ; identité seulement réelle dans les créatures, « conc. vel trans. » ; en Dieu, identité « sub ea ratione sub qua idem sunt cum uno tertio »), appuyée sur la communicabilité révélée de la nature divine, et règles de résolution des sophismes sociniens par *id quod / is qui* ; ces derniers pèchent « vel quia quatuor constant terminis, vel duabus praemissis particularibus ». Il ajoute que le mystère est doublement mystère (existence et mode), que sa possibilité ne se démontre pas plus que son impossibilité, et il s'appuie sur la condamnation de la proposition 25 de Rosmini.
+
+### Cited Findings
+
+**Suárez, DM XLVII, sect. 1, n. 10-11 : l'argument théologique.** « Iam vero recepta sententia, et quasi philosophicum et commune axioma est, dari in rebus creatis relationes reales, proprium ac speciale praedicamentum constituentes. […] Non solum propter rationes philosophicas, sed etiam quod illa sententia aptior sit ad mysterium Trinitatis declarandum, et ex illo plurimum confirmari videatur. Docet enim fides Catholica esse in Deo tres relationes reales, constituentes et distinguentes divinas personas ; ex quo fit evidens argumentum, conceptum relationis ut sic, non addendo quod creata sit vel increata, non esse fictitium, et rem aliquam referri non esse denominationem extrinsecam provenientem ex sola comparatione mentis, sed esse aliquid rei, quandoquidem in Deo aliquid rei est. […] si relatio non repugnat summae perfectioni Dei, cur repugnabit perfectioni creaturae ? […] Nec vero repugnare potest ob imperfectionem, quia relatio ut relatio non dicit imperfectionem ». Traduction : « C'est désormais la sentence reçue, et comme un axiome philosophique et commun, qu'il y a dans les choses créées des relations réelles constituant un prédicament propre et spécial. […] Non seulement pour des raisons philosophiques, mais aussi parce que cette sentence est plus apte à éclaircir le mystère de la Trinité et paraît en recevoir une très grande confirmation. La foi catholique enseigne en effet qu'il y a en Dieu trois relations réelles, constituant et distinguant les personnes divines ; d'où un argument évident que le concept de relation comme telle, sans ajouter qu'elle est créée ou incréée, n'est pas fictif, et que le fait pour une réalité d'être référée n'est pas une dénomination extrinsèque provenant de la seule comparaison de l'esprit, mais quelque chose de réel, puisqu'en Dieu c'est quelque chose de réel. […] si la relation ne répugne pas à la souveraine perfection de Dieu, pourquoi répugnerait-elle à la perfection de la créature ? […] Et elle ne peut répugner à raison de l'imperfection, car la relation comme relation ne dit pas imperfection. » — [Suárez, DM XLVII, édition numérique de M. Renemann, texte de l'éd. de Salamanque 1597 collationné avec Vivès t. 25-26 ; sect. 1, n. 10-11 (A 539b ; B 784)](https://homepage.ruhr-uni-bochum.de/Michael.Renemann/suarez/DM_Disp_47.pdf). **Édition numérique seule** (ni image de 1597 ni Vivès ouverts).
+
+**Ibid., n. 13 : limite de l'argument.** « Argumentum autem Theologicum aliquibus non videtur satis efficax ad ostendendas relationes praedicamentales, quia relationes divinae extra omne praedicamentum sunt ; quod si Deus esset in praedicamento substantiae, ad illud idem pertinerent vel reducerentur illae relationes, eo quod sint personalitates divinae naturae. […] Unde neque argumentum a simili, a paternitate, verbi gratia, divina ad creatam, est multum efficax, quia paternitas divina non est resultans, neque consequens generationem, sed potius constituit personam, quae est generationis principium. Et ideo illa paternitas increata, sicut substantialis est, ita existimari potest quasi transcendentalis, id est, intime inclusa in conceptu adaequato talis entis, seu substantiae personalis. » Traduction : « L'argument théologique, toutefois, ne paraît pas à certains assez efficace pour montrer des relations prédicamentales, parce que les relations divines sont hors de tout prédicament ; et si Dieu était dans le prédicament de la substance, ces relations y appartiendraient ou s'y réduiraient, étant les personnalités de la nature divine. […] D'où l'argument par similitude, par exemple de la paternité divine à la paternité créée, n'est pas non plus très efficace, parce que la paternité divine n'est pas résultante ni consécutive à la génération, mais constitue plutôt la personne qui est le principe de la génération. Et c'est pourquoi cette paternité incréée, de même qu'elle est substantielle, peut être estimée comme transcendantale, c'est-à-dire intimement incluse dans le concept adéquat d'un tel être, ou substance personnelle. » — [même source, sect. 1, n. 13 (B 785a)](https://homepage.ruhr-uni-bochum.de/Michael.Renemann/suarez/DM_Disp_47.pdf)
+
+**Ibid., sect. 5, n. 9 et sect. 17, n. 28 (sondages).** Suárez rapporte que « Theologi aiunt, in divinis concipi paternitatem ut constituentem primam personam et quasi adhaerentem illi, prius quam referentem » (objection, à laquelle il répond que l'effet formel propre de la relation est « actu referre ») ; et que « Theologi simpliciter vocant paternitatem et spirationem activam in divinis duas relationes propter distinctionem terminorum, etiamsi in se ratione tantum distinguantur ». Traduction : « les théologiens disent qu'en Dieu la paternité est conçue comme constituant la première personne et comme adhérant à elle, avant d'être conçue comme la référant » ; « les théologiens appellent simplement la paternité et la spiration active, en Dieu, deux relations à cause de la distinction des termes, bien qu'en elles-mêmes elles ne se distinguent que par la raison. » — [même source](https://homepage.ruhr-uni-bochum.de/Michael.Renemann/suarez/DM_Disp_47.pdf)
+
+**Hurter S.J., *Theologiae dogmaticae compendium*, t. II, 7e éd. (Innsbruck, 1891), tract. V *De Deo trino*, th. CXVIII « Mysterium Trinitatis non repugnat », n. 238 (pp. 182-183).**
+
+> « Demonstratio p. III. Sequitur iam praecipua difficultas : nam cum tanta simplicitate consistere non posse videtur reale personarum discrimen. Quae enim eadem sunt uni tertio, sunt etiam eadem inter se. Atqui personae divinae secundum fidem catholicam sunt unum idemque cum divina natura. Ergo idem inter se. Quare vel negandum est reale personarum discrimen, vel hoc admisso defendi amplius nequit aut summa simplicitas aut unitas Dei. Ad quam difficultatem, si non clare solvendam, saltem infringendam, haec advertantur : 1. ingens esse, imo infinitum discrimen inter naturam divinam et naturas creatas ; ideoque harum ad illam defectus transferre non licere. 2. Inter discriminis capita etiam illud secundum revelationem esse, quod divina natura, licet re una, simul tamen pluribus sit communicabilis et in sua entitatis opulentia pluribus suppositis constituendis par : proinde virtute aequivalet distinctis re substantiis ; dum contra naturae creatae utpote finitae ob inopiam [τοῦ] esse unum tantum suppositum constituere possint. Ergo 3. ex identitate divinarum personarum cum una divina natura eaque pluribus communicabili non sequitur absoluta personarum identitas inter se.
+>
+> Quare 4. ad argumentum ex identitatis principio petitum ita in forma respondemus : Quae sunt eadem cum uno tertio, eadem sunt inter se, dist. : si sunt eadem simpliciter, scil. tum re, tum ratione, conc. ; quae sunt eadem solum realiter, ratione autem et virtualiter ab eo distinguuntur, sunt eadem inter se, subdist. : in rebus creatis, conc. vel trans. ; quando agitur de personis divinis, iterum dist. : sunt idem inter se, sub ea ratione, sub qua idem sunt cum uno tertio scil. secundum divinam essentiam, conc. ; sub omni ratione, nego. Nam licet in rebus creatis nulla reperiatur substantia, quae manens una, sit pluribus communicabilis, ut aequivaleat pluribus re distinctis : revelatio tamen divina nos docet, essentiam divinam citra ullam multiplicationem tribus re distinctis posse esse communem. »
+
+Traduction : « Démonstration de la troisième partie. Vient maintenant la difficulté principale : car avec une si grande simplicité la distinction réelle des personnes semble ne pouvoir subsister. Les choses identiques à un même tiers sont en effet identiques aussi entre elles. Or les personnes divines, selon la foi catholique, sont une seule et même chose avec la nature divine. Donc identiques entre elles. C'est pourquoi ou bien il faut nier la distinction réelle des personnes, ou bien, celle-ci admise, on ne peut plus défendre soit la souveraine simplicité, soit l'unité de Dieu. Pour, sinon résoudre clairement, du moins briser cette difficulté, que l'on remarque ceci : 1. il y a une différence immense, bien plus, infinie, entre la nature divine et les natures créées ; il n'est donc pas permis de transférer à celle-là les défauts de celles-ci. 2. Parmi les chefs de différence il y a aussi, selon la révélation, celui-ci : la nature divine, quoique réellement une, est en même temps communicable à plusieurs et, dans l'opulence de son entité, suffit à constituer plusieurs suppôts ; elle équivaut donc virtuellement à des substances réellement distinctes ; tandis qu'au contraire les natures créées, étant finies, ne peuvent, par indigence d'être, constituer qu'un seul suppôt. Donc 3. de l'identité des personnes divines avec une nature divine une, et communicable à plusieurs, il ne suit pas une identité absolue des personnes entre elles.
+
+C'est pourquoi 4. à l'argument tiré du principe d'identité nous répondons ainsi en forme : les choses identiques à un même tiers sont identiques entre elles, je distingue : si elles sont identiques purement et simplement, c'est-à-dire réellement et selon la raison, je l'accorde ; celles qui sont identiques seulement réellement, mais s'en distinguent par la raison et virtuellement, sont identiques entre elles, je sous-distingue : dans les choses créées, je l'accorde ou le laisse passer ; quand il s'agit des personnes divines, je distingue encore : elles sont identiques entre elles sous la raison sous laquelle elles sont identiques au tiers, c'est-à-dire selon l'essence divine, je l'accorde ; sous toute raison, je le nie. Car bien que dans les choses créées on ne trouve aucune substance qui, demeurant une, soit communicable à plusieurs de manière à équivaloir à plusieurs réellement distincts, la révélation divine nous enseigne cependant que l'essence divine peut, sans aucune multiplication, être commune à trois réellement distincts. »
+
+— [Hurter, *Compendium*, t. II (1891), pp. 182-183, texte OCR archive.org](https://archive.org/download/theologiaedogmat02hurt/theologiaedogmat02hurt_djvu.txt) ; [notice](https://archive.org/details/theologiaedogmat02hurt). **OCR seul.** La note 2 de la p. 182 illustre la « multiplicité substantielle » par la présence de l'âme spirituelle tout entière en plusieurs parties du corps.
+
+**Ibid. (p. 183) : les règles *id quod / is qui*.**
+
+> « Quod si quis exciperet : Pater est Deus, Filius est Deus ; ergo Pater est Filius ; respondendum esset : Dist. membrum 1 : Pater est omne id quod est Deus, conc., est omnis is, qui est Deus, nego. Idem dicatur de altero membro ; et dist. cons. : Pater est omne id, quod est Filius seu idem (genere neutro) quod Filius, scil. Deus, conc. ; Pater est is qui est Filius, vel idem (genere masculino) ac Filius, vel eadem persona quae Filius, nego. Pariter si quis ita argueret : Filius est essentia divina ; atqui essentia divina non est genita ; ergo Filius non est genitus : respondendum est : Dist. mai. Filius est id quod essentia divina, conc. ; est omnis is, qui est essentia divina, neg. Dist. min. : id quod est essentia divina non est genitum, conc. ; is qui est essentia divina non est genitus, subd. non omnis, conc. unus ex tribus, qui sunt essentia divina, non est genitus, nego. Quae si 5. prae oculis habeantur, pleraque argumenta socinianorum et rationalistarum sophistica esse deprehendentur, vel quia quatuor constant terminis, vel duabus praemissis particularibus. »
+
+Traduction : « Que si l'on objectait : le Père est Dieu, le Fils est Dieu ; donc le Père est le Fils ; il faudrait répondre : je distingue le premier membre : le Père est tout *ce qu'*est Dieu, je l'accorde ; il est tout *celui qui* est Dieu, je le nie. Qu'on dise de même de l'autre membre ; et je distingue la conséquence : le Père est tout ce qu'est le Fils, ou la même chose (au neutre) que le Fils, à savoir Dieu, je l'accorde ; le Père est celui qui est le Fils, ou le même (au masculin) que le Fils, ou la même personne que le Fils, je le nie. Pareillement, si l'on argumentait ainsi : le Fils est l'essence divine ; or l'essence divine n'est pas engendrée ; donc le Fils n'est pas engendré ; il faut répondre : je distingue la majeure : le Fils est ce qu'est l'essence divine, je l'accorde ; il est tout celui qui est l'essence divine, je le nie. Je distingue la mineure : ce qui est l'essence divine n'est pas engendré, je l'accorde ; celui qui est l'essence divine n'est pas engendré, je sous-distingue : non pas tout [celui qui l'est], je l'accorde ; l'un des trois qui sont l'essence divine n'est pas engendré, je le nie. Si 5. l'on garde cela sous les yeux, on reconnaîtra que la plupart des arguments des sociniens et des rationalistes sont sophistiques, soit parce qu'ils comportent quatre termes, soit parce qu'ils ont deux prémisses particulières. » La note renvoie : « Plura eiusmodi exempla dabunt Petavius III, 9 ; Becanus c. 3 q. 3. Cf. Franzelin th. 20. » — [même source, p. 183](https://archive.org/download/theologiaedogmat02hurt/theologiaedogmat02hurt_djvu.txt). (Le dernier membre, « unus ex tribus, qui sunt essentia divina, non est genitus, nego », est traduit littéralement ; la formule est elliptique, et son sens obvie, dans le contexte, est qu'il est faux qu'aucun des trois ne soit engendré ; à contrôler sur l'image avant citation.)
+
+**Ibid., n. 239 (pp. 183-185) : le mystère est suprarationnel ; ni démontrable ni réfutable.** Hurter établit que le mystère dépasse la raison « non solum quoad modum, sed et quoad exsistentiam » (Mt 11, 27 ; les Pères ; « teste Suarez de Trin. I, 11, omnes theologi cum divo Thoma 1 p. q. 32 a. 1 » ; concile provincial de Cologne de 1860), puis : « Imo 5. facta etiam revelatione huius mysterii, manet ipsum indemonstrabile : reprobata siquidem fuit propositio (25) Rosmini […]. Duplici ergo titulo et ratione dogma Trinitatis est mysterium. […] Sicut autem ratione nequit demonstrari veritas huius mysterii, ita neque eiusdem impossibilitas. Quod sicut sponte sua sequitur ex principio generali, revelationem nunquam adversari posse rationi : ita quoque suadetur ex infinita Dei perfectione, vi cuius eius natura adeo est supra omnem nostram comprehensionem, ut temerarium foret eiusmodi repugnantiam affirmare. » Traduction : « Bien plus, 5. même une fois faite la révélation de ce mystère, il demeure indémontrable : car la proposition (25) de Rosmini a été réprouvée […]. C'est donc à un double titre que le dogme de la Trinité est un mystère. […] Or de même que la raison ne peut démontrer la vérité de ce mystère, de même elle n'en peut démontrer l'impossibilité. Cela découle de soi du principe général que la révélation ne peut jamais s'opposer à la raison ; et cela est aussi persuadé par l'infinie perfection de Dieu, en vertu de laquelle sa nature est tellement au-dessus de toute notre compréhension qu'il serait téméraire d'affirmer une telle répugnance. » Renvois de Hurter en note : « Valentia disp. 2 in 1 p. q. 6 p. 1 ; Kleutgen q. 3 c. 3 ; Scheeben » ; Pierre Lombard, I, d. 2, citant saint Augustin, *De Trin.* I (« c. 11 » d'après l'OCR, non vérifié). — [même source, pp. 183-185](https://archive.org/download/theologiaedogmat02hurt/theologiaedogmat02hurt_djvu.txt)
+
+### Inferences
+
+- Hurter réunit les trois lignées : la première distinction est celle de saint Thomas (*re et ratione*), la dernière est la troisième exposition de Capreolus (« sub ea ratione sub qua »), et le fond de la réponse (communicabilité révélée, différence infinie entre nature divine et natures créées, « conc. vel trans. » pour le créé) est celui de Valentia, Becanus et Pétau. À la fin du XIXe siècle la réponse jésuite scolaire est donc une synthèse, non plus la restriction nue de Suárez.
+- L'aveu « si non clare solvendam, saltem infringendam » marque le statut épistémique que les jésuites tardifs (Franzelin th. XX, fichier 03) donnent à ces réponses : on brise l'objection, on ne fait pas voir la possibilité intrinsèque.
+- DM 47 confirme que, pour Suárez, la relation divine n'est pas un cas de la relation prédicamentale : toute objection qui raisonne de la paternité créée (résultante, accidentelle, postérieure à la génération) à la paternité divine est récusable à ce titre.
+
+### Gaps
+
+- DM 47 : sect. 2-18 non lues en continu ; l'édition numérique utilisée déclare avoir été préparée avec une assistance automatique (version 0.9.4) : à citer avec la référence aux pages A/B, et à contrôler sur Vivès t. 26 pour toute citation destinée à l'étude finale.
+- Hurter : th. CXVIII, *Demonstratio* p. I-II et th. CXVII non transcrites ; les renvois « Valentia disp. 2 q. 6 p. 1 » et « Kleutgen q. 3 c. 3 » non vérifiés.
+
+---
+
+## 14. Auteurs et lieux demandés qui n'ont pas pu être lus : statuts et recherches faites
+
+### Takeaway
+
+Molina, Kleutgen, Stentrup (traité trinitaire), Witasse, Collet, Antoine (théologie spéculative), L'Herminier et Bailly restent sans numérisation ouvrable dans cette session. Pour Molina, le seul témoignage disponible est de seconde main (Ruiz). Ruiz, disp. IX-XI, XIV, XXIX-XXX et XXXIV sont localisées dans la numérisation de Munich mais non lues.
+
+### Cited Findings
+
+- **Luis de Molina S.J., *Commentaria in primam D. Thomae partem*, q. 28, a. 3, disp. II-III : [A].** Recherches : archive.org (recherche avancée par auteur et par titre : aucun volume du commentaire) ; Bibliothèque d'État de Bavière (sondage des cotes voisines de celles de Ruiz et de Vázquez, et recherche du catalogue en ligne, qui ne renvoie pas de résultat exploitable hors navigateur) ; deux exemplaires Google Livres repérés (identifiants `vD1TAAAAcAAJ`, `FddJAAAAcAAJ`) dont les images de pages ne sont pas accessibles. Témoignage indirect : Ruiz range Molina (« q. 28. art. 3. disput. 2 ») avec Capreolus et Bellarmin parmi ceux qui répondent par l'identité **adéquate**, et (« disput. 3 ») avec Cajétan et Vázquez parmi ceux qui **nient** que la forme syllogistique soit fondée sur l'axiome (section 3 de ce fichier). D'après Ruiz, donc, Molina ne limite pas l'axiome au créé ; à ne pas affirmer sans lecture directe. — [Ruiz, *De Trinitate*, disp. XV, sect. 3-4, numérisation de Munich](https://www.digitale-sammlungen.de/en/view/bsb10325674?page=176)
+- **Joseph Kleutgen S.J., *Institutiones theologicae in usum scholarum*, vol. I *De ipso Deo* (1881) : [A].** Recherches : archive.org par auteur (seuls *Die Theologie der Vorzeit* et *Die Philosophie der Vorzeit* remontent) et par auteur + titre (zéro résultat). Hurter y renvoie (« Kleutgen q. 3 c. 3 ») pour la suprarationalité du mystère (section 13).
+- **Ferdinand Stentrup S.J. : [A] pour un traité de la Trinité.** archive.org ne donne que *Synopsis tractatus scholastici de Deo uno* (1895) et un *De fide* (1898), tous deux en prêt contrôlé ; aucun *De Trinitate*.
+- **Charles Witasse, *Tractatus de SS. Trinitate* : [A].** Le seul volume des *Tractatus theologici* présent sur archive.org (`bub_gb_Rk8AZaR0DA4C`, 1738) a été ouvert : il traite des sacrements (ordre, baptême), non de la Trinité.
+- **Pierre Collet, *Institutiones theologicae* ; Paul-Gabriel Antoine S.J., *Theologia universa speculativa et dogmatica* ; Nicolas L'Herminier, *Summa theologiae* ; Louis Bailly, *Theologia dogmatica et moralis* : [A].** Recherches archive.org par auteur et titre : zéro résultat pour Collet, L'Herminier et Bailly ; pour Antoine, seule la *Theologia moralis universa* (éd. 1749-1770) remonte.
+- **Ruiz de Montoya, disp. IX-XI, XIV, XXIX-XXX, XXXIV : [I].** Localisées dans [la numérisation de Munich](https://www.digitale-sammlungen.de/en/view/bsb10325674) (page imprimée N = vue N + 34 : disp. IX pp. 83-95 ; X pp. 96-101 ; XI pp. 102-112 ; XIV pp. 129-138 ; XXIX pp. 245-255 ; XXX pp. 256-269 ; XXXIV p. 296 et suiv.) ; non lues.
+- **Billuart, *De Trinitate* diss. V a. 4 (Filioque) et objections scripturaires (pp. 456-457) : [I]** (cf. section 5).
+- **Réfutation de Crellius de 1695** (« De uno Deo, Patre, Filio ac Spiritu Sancto… contra Johannis Crellii De uno Deo Patre », archive.org `ned-kbn-all-00005283-001`) : repérée, non ouverte ; l'auteur et la confession n'ont pas été établis : [I].
+
+### Inferences
+
+- L'absence de Collet, Bailly, Witasse et L'Herminier laisse la lignée francophone représentée, pour le XVIIIe siècle, par Habert, Tournely et Billuart seulement ; or Tournely est la source avouée de plusieurs d'entre eux (Collet le continue), de sorte que la perte porte surtout sur la diffusion scolaire, non sur des solutions originales. Cette remarque est une conjecture d'histoire littéraire, non vérifiée sur les textes.
+
+### Gaps
+
+- Ces volumes existent très probablement dans Google Livres, la Bibliothèque d'État de Bavière, Gallica ou la Bibliothèque numérique de Lyon ; aucune de ces voies n'a abouti ici (pages Google inaccessibles ; catalogue de Munich non interrogeable sans navigateur ; Gallica non essayé pour ces titres dans cette session).
+
+---
+
+## 15. Références citées par les auteurs
+
+Relevé des auteurs et ouvrages que les auteurs lus dans ce fichier citent eux-mêmes sur les difficultés du mystère. Ne figurent ici que des renvois **vus dans les textes ouverts pendant cette session** (ou dans le fichier 03 quand c'est indiqué). Colonne « Numérisation » : *lue* = ouverte et dépouillée (section indiquée) ; *repérée* = identifiant trouvé, non ouverte ; *non cherchée* ; *introuvable* = cherchée sans succès. Aucun auteur de la « nouvelle théologie » ni de sa descendance n'est cité ni utilisé dans ce fichier ; toutes les autorités sont antérieures à 1900 ou relèvent de la scolastique traditionnelle.
+
+### Takeaway
+
+Trois références citées se sont révélées décisives et ont été lues : **Capreolus** (source commune des « trois expositions », de l'argument d'Auriol et de la solution par l'identité adéquate, section 10), **Becanus** (source du « tertio incommunicabili » que Crellius attaque, section 11) et **Henno** (l'adversaire scotiste de Billuart, section 12). Les plus prometteuses parmi celles qui restent à lire sont : Auriol (*Scriptum* I, d. 2), Cajétan sur Ia q. 28 a. 3, Marsile d'Inghen (In I, q. 6 a. 3 : défaut du moyen terme commun « Deus »), Bellarmin (*De Christo* II, 18), Molina, Contenson et Bancel (perfections relatives), les Salmanticenses, Gonet, et Durand (In I d. 2 ; In III d. 1 q. 2).
+
+### Cited Findings
+
+**A. Sur l'axiome d'identité, le syllogisme expositoire et les contradictoires (familles 1-2)**
+
+| Auteur cité | Ouvrage / lieu | Cité par (où) | Pour quelle thèse | Numérisation |
+|---|---|---|---|---|
+| Aristote | *Physique* III (t. c. 19-21) ; *Premiers Analytiques* I (c. 4) ; *Topiques* VII, 1 | Capreolus p. 151-152 ; S. Thomas Ia q. 28 a. 3 ad 1 ; Ruiz disp. XV sect. 4 ; Vázquez disp. 123 | Origine de la maxime ; exemple action/passion ; le vrai fondement du syllogisme est le *dici de omni / de nullo* | non cherchée |
+| S. Thomas | Ia q. 28 a. 3 ad 1 ; *De potentia* q. 8 a. 2 ad 6 et ad 10 ; In I Sent. d. 33 q. 1 a. 1 ad 2 ; *De fallaciis* c. 10 | Capreolus pp. 151-153 ; Valentia col. 569 ; Suárez IV, 3 | Les trois expositions « secundum mentem S. Thomae » ; *fallacia accidentis* | non cherchée dans cette session |
+| Capreolus O.P. | *Defensiones*, In I Sent. d. 2 q. 3 a. 1-3 | Valentia col. 569-570 ; Suárez IV, 3 ; Ruiz disp. XV sect. 3 ; Vázquez disp. 123 (« Capreolus… in fine ») ; Billuart (perfection relative) | Trois expositions ; conditions « per se » et « adaequate et convertibiliter » | **lue** (section 10) : [archive.org](https://archive.org/details/defensionestheol01capr) |
+| Pierre Auriol O.F.M. | *Scriptum super I Sent.*, d. 2 (q. 3 a. 3-4 selon Capreolus) | Capreolus p. 152 ; Valentia col. 570 ; Ruiz disp. XV sect. 2 et 4 | Instance « talis identitas extremorum inter se qualis in medio » ; glose par l'identité « per repetitionem eiusdem rei » | repérée (éd. Buytaert, `scriptumsuperpri0001aure`, `…0002aure`, prêt contrôlé), non ouverte |
+| Cajétan O.P. | In Iam, q. 28 a. 3 (« § ultimo ») ; In IIIam q. 3 a. 2 | Valentia col. 569-570 et 572 ; Vázquez disp. 123 ; Ruiz disp. XV sect. 4 | Troisième exposition ; forme syllogistique non fondée sur l'axiome ; trois subsistances relatives | non cherchée |
+| Ferrariensis O.P. | In *Contra Gentiles* II, c. 9 (début) | Vázquez disp. 123 ; Suárez IV, 3 (cf. section 1) | Même solution « eadem ratione qua cum tertio sunt idem » | non cherchée |
+| Durand de Saint-Pourçain O.P. | In I Sent. d. 2 q. 4 (fin) ; In III d. 1 q. 2 a. 7 | Ruiz disp. XV sect. 2 ; Valentia col. 569 (« Durandum, qui falso censuit distingui actu ante omnem operationem intellectus ») ; Billuart diss. IV a. 4 ; Franzelin th. XXIV (fichier 03) | Distinction antérieure à l'opération de l'intellect ; subsistance absolue unique | introuvable sur archive.org par auteur + titre ; non cherchée ailleurs |
+| Jean Duns Scot O.F.M. | In I Sent. d. 2 q. 4 (selon Ruiz) | Ruiz disp. XV sect. 2 et 4 ; Becanus c. 1 q. 1 n. 1-3 ; Henno ; Billuart | Distinction formelle *ex natura rei* ; forme syllogistique | non cherchée |
+| Marsile d'Inghen | In I Sent. q. 6 a. 3 ad 4 ; q. 36 a. 2 | Vázquez disp. 123 c. 3 ; Ruiz disp. XV sect. 1 et 4 | Le syllogisme a pour moyen un terme commun (« Deus ») ; aveu d'ignorance de la solution | non cherchée |
+| « Canariensis » (probablement Bartolomé Torres, évêque des Canaries ; identification conjecturale) | commentaire sur Ia q. 27-43 (lieu non précisé) | Vázquez disp. 123 c. 3 | Moyen terme non distribué | non cherchée |
+| S. Bonaventure, Denys le Chartreux | In I Sent. (lieu non précisé par Ruiz) | Ruiz disp. XV sect. 3 | Le principe « deficit ubi est convenientia plurium ut in aliquo communi » | non cherchée |
+| Luis de Molina S.J. | In Iam q. 28 a. 3 disp. 2-3 | Ruiz disp. XV sect. 3-4 | Identité adéquate ; forme syllogistique non fondée sur l'axiome | introuvable (section 14) |
+| S. Robert Bellarmin S.J. | *De Christo* II, 18 | Ruiz disp. XV sect. 3 | Identité adéquate / tiers incommunicable | non cherchée |
+| Martin Becanus S.J. | *Tractatus de Deo* c. 1 (cité « sect. 1 partic. 8 ») ; « c. 3 q. 3 » | Crellius l. II sect. 1 c. 3 ; Hurter p. 183 n. | « uni tertio incommunicabili » ; exemples de sophismes | **lue** pour c. 1 q. 1 n. 5-6 (section 11) : [archive.org](https://archive.org/details/bub_gb_YXCzlyDsj9UC) |
+| Pierre Lombard | *Sent.* I, d. 33 (c. « Horum », « Sed forte ») ; I, d. 2 | Ruiz disp. XV sect. 1 ; Hurter p. 184 n. | Soumission de l'intellect ; ordre : autorité puis raisons et similitudes | non cherchée |
+| Denys Pétau S.J. | *De Trinitate* III, 9 ; VII, 14 | Hurter p. 183 n. ; Tournely | Sophismes sociniens ; pour VII, 14, objet du renvoi non noté au moment de la lecture | lue pour III, 9-10 (fichier 03 et section 7) ; VII, 14 non lu |
+| Jean Crell (Crellius), adversaire socinien | *De uno Deo Patre* l. II sect. 1 c. 3 | Pétau III, 9 ; Tournely ; Henno (obi. 4-5) | Texte de l'objection | **lue** (section 8) |
+
+**B. Sur la distinction essence / relations et la simplicité (familles 4-5)**
+
+| Auteur cité | Ouvrage / lieu | Cité par (où) | Pour quelle thèse | Numérisation |
+|---|---|---|---|---|
+| Concile de Reims (1148) contre Gilbert de la Porrée ; S. Bernard, *De consideratione* V, 7 | — | Becanus c. 1 q. 1 n. 4 ; Henno *De Deo* disp. II ; Billuart diss. II a. 3 | Pas de distinction réelle essence/relations ; portée de la condamnation | non cherchée |
+| Concile de Florence (sess. 18-19 selon Henno) | — | Henno ; Billuart | « non re, sed tantum ratione » | non cherchée |
+| François Henno O.F.M. Rec. | *Theologia dogmatica, moralis et scholastica*, *De Deo uno* disp. II ; *De Trinitate* | Billuart *De Deo* diss. II a. 3 | Distinction formelle nécessaire à la défense du mystère | **lue** (section 12) : [archive.org](https://archive.org/details/bub_gb_4y6tfZOoGIUC) |
+| Jean-Baptiste Gonet O.P. | *Clypeus theologiae thomisticae* (lieu non précisé) | Henno *De Deo* disp. II (« ad P. Gonet ») | Distinction virtuelle | repérée (`bub_gb_23KJCET4giAC` et autres, 1671-1677), non ouverte |
+| « Platellius » (Jacques Platel S.J., identification probable) | lieu non précisé | Henno *De Deo* disp. II (« Replicabis cum Platellio ») | Le Père s'identifie « toti essentiae, non totaliter » | non cherchée |
+| S. Grégoire de Nysse, *Contra Eunomium* XII ; S. Grégoire de Nazianze ; S. Augustin, *De Trin.* VII, 4 ; S. Jean Damascène, *De fide* I, 4 et 12 | — | Henno *De Deo* disp. II | Pluralité des raisons en Dieu | non cherchée |
+| Gabriel Vázquez S.J. | In Iam disp. 120-125 | Ruiz disp. XV ; Henno (« turpiter erravit Vasquez ») ; Franzelin th. XXIV | Axiome ; rapprochement Scot/Gilbert ; subsistances relatives | **lue** pour disp. 123 (section 4) |
+| Alexandre de Halès, S. Bonaventure | — | Henno *De Deo* disp. II obi. 1 | Sens de la condamnation de Gilbert | non cherchée |
+
+**C. Sur la perfection relative, l'égalité et les subsistances (familles 6 et 9)**
+
+| Auteur cité | Ouvrage / lieu | Cité par (où) | Pour quelle thèse | Numérisation |
+|---|---|---|---|---|
+| Vincent Contenson O.P. | *Theologia mentis et cordis* (lieu non précisé par Billuart) | Billuart *De Trin.* diss. III a. 5 | Perfections relatives ; égalité selon les absolus | repérée (`bub_gb_CUwXh_qAKi0C`, 1681, et autres), non ouverte |
+| Louis Bancel O.P. | (lieu non précisé) | Billuart diss. III a. 5 | Compensation (« constitutive / terminative ») | non cherchée |
+| Dominique Bañez O.P. | In Iam (lieu non précisé) | Billuart diss. III a. 5 | Perfection relative | non cherchée |
+| Salmanticenses O.C.D. | *Cursus theologicus*, *De Trinitate* | Billuart diss. III a. 5 | Contre la perfection relative | repérée (éd. Palmé 1870, `collegiisalmanti01anto` et suiv.), non ouverte |
+| François de Lugo S.J., Aguirre O.S.B. | *De Trin.* disp. XI ; (Aguirre : lieu non précisé) | Franzelin th. XV et XXIV (fichier 03) | Trois subsistances relatives ; pas de *praecisio obiectiva* | non cherchée |
+| Rufin, *Hist. eccl.* X, 29 ; concile de Tolède ; Ve concile œcuménique, c. 1 | — | Valentia col. 572 (q. III, punct. I, lu sur l'image du feuillet 0325) | « tres subsistentiae » : usage conciliaire | non cherchée |
+| Honoré Tournely | *Praelectiones de Trinitate* | Billuart diss. II a. 5 (« cum Honorato Tournelio ») | Objections au *discrimen* thomiste génération/procession | **lue** (section 6) |
+
+**D. Sur l'incompréhensibilité du mystère et la valeur des raisons (famille 1)**
+
+| Auteur cité | Ouvrage / lieu | Cité par (où) | Pour quelle thèse | Numérisation |
+|---|---|---|---|---|
+| Concile provincial de Cologne (1860), p. 1 tit. 2 c. 9 | — | Hurter p. 183 | La création, commune aux trois, ne manifeste que l'unité | non cherchée |
+| Proposition 25 de Rosmini (réprouvée) | — | Hurter p. 184 | Le mystère reste indémontrable même révélé | non cherchée |
+| Thomassin, *De Trinitate* c. 1 s. ; S. Grégoire de Nazianze, or. theol. 5 | — | Hurter p. 183 n. | Témoignages des Pères | non cherchée |
+| Kleutgen S.J., *Institutiones* (« q. 3 c. 3 ») ; Scheeben, *Mysterien* c. 2 § 5 ; *Dogmatik* § 64 | — | Hurter pp. 183-184 n. | Suprarationalité ; critique des « démonstrations » | Kleutgen introuvable (section 14) ; Scheeben non cherché dans cette session |
+| Averroès (*Metaph.* XII, comm. 19), Avicenne (*Metaph.* III, 10), Auriol (apud Capreolum, I d. 30 q. 1), Grégoire de Rimini (I d. 28 q. 1), Henri de Gand (*Quodl.* III q. 4 ; IX q. 3) | — | Suárez DM 47 sect. 1 n. 8-10 | Réalité des relations | non cherchée |
+
+Sources des tableaux : sections 1 à 14 de ce fichier, où chaque renvoi est donné avec son URL ; pour Franzelin, [fichier 03, texte de Franzelin](https://archive.org/download/tractatusdedeotr00joha/tractatusdedeotr00joha_djvu.txt).
+
+### Inferences
+
+- La chaîne des autorités sur l'axiome est courte et fermée : Aristote, saint Thomas, Auriol, Capreolus, Cajétan, puis les jésuites. Lire Auriol et Cajétan fermerait le dossier médiéval ; lire Molina et Bellarmin fermerait le dossier jésuite.
+- Pour la perfection relative, Billuart ne précise pas les lieux de Contenson, Bancel et Bañez : il faudra les retrouver par les tables de ces ouvrages.
+
+### Gaps
+
+- Les colonnes « lieu » marquées « non précisé » reproduisent le silence de l'auteur citant ; elles n'ont pas été complétées de mémoire.
+- Les références patristiques données par Billuart, Tournely et Pétau dans les sections 5 à 7 (saint Augustin, saint Hilaire, saint Ambroise, saint Fulgence, saint Athanase, saint Jean Damascène, Richard de Saint-Victor) n'ont pas été reprises une à une dans ces tableaux faute d'un relevé systématique au moment de la lecture ; elles se trouvent dans les citations de ces sections.
+
+---
+
+## 16. Corrections à apporter aux fichiers 02 et 03, et bilan des statuts
+
+### Takeaway
+
+Les deux fichiers du premier passage n'ont pas été modifiés. Les corrections ci-dessous sont à reporter par le rédacteur. Les plus importantes : (1) Vázquez ne dit pas la maxime « fausse » mais « non in universum veram », et il la maintient en Dieu pour l'identité de raison et de prédication ; (2) la solution par l'identité adéquate remonte à Capreolus ; (3) le passage de Valentia clôt la q. II et se lit maintenant sans lacune ; (4) chez Billuart les missions sont en diss. VI a. 4.
+
+### Cited Findings
+
+**Corrections au fichier 03 (jésuites).**
+
+1. *Valentia.* Le passage est en « disp. II, q. II, à la fin » (col. 569-570), immédiatement avant « Quaestio tertia. De Personis divinis » ; le titre courant de la page porte déjà « Quaest. III… Punct. I ». La fin de phrase donnée pour illisible se lit : « Est enim essentia divina tertium alterius rationis, ut diximus. » Le texte restitué est confirmé (section 9). Ajouter que Valentia attribue l'instance décisive à Auriol « apud Capreolum » et renvoie deux fois à ses *Prolegomena*. — [image](https://iiif.archive.org/image/iiif/3/bub_gb_a-_csgiBs6gC%2fbub_gb_a-_csgiBs6gC_jp2.zip%2fbub_gb_a-_csgiBs6gC_jp2%2fbub_gb_a-_csgiBs6gC_0324.jp2/full/max/0/default.jpg)
+2. *Suárez, De Trin. IV, c. 3, n. 3 et 7.* Leçons confirmées sur l'image (« esse falsum ») ; voir section 1 pour le détail et la référence à saint Hilaire (« lib. 1 »).
+3. *Vázquez.* Supprimer toute formule lui attribuant la « fausseté » de l'axiome ou sa limitation pure et simple au créé : il écrit « non esse in universum veram », la restreint au fini pour l'identité **réelle**, la maintient en Dieu pour l'identité de raison et de prédication, et combat ceux qui limitent la forme syllogistique au créé (section 4).
+4. *Ruiz de Montoya.* N'est plus connu « seulement par Franzelin » : disp. XV lue (section 3). Le renvoi de Franzelin à « disp. XV sect. 4 » pour l'immanence des perfections relatives ne correspond pas à la sect. 4 de la disp. XV (qui traite du fondement de la forme syllogistique) ; les développements utiles sont en sect. 2-3 et 7-8.
+5. *Molina.* Statut [A] maintenu ; ajouter le témoignage de Ruiz (identité adéquate ; forme syllogistique non fondée sur l'axiome), en le signalant comme indirect (section 14).
+6. *Généalogie.* La phrase du fichier 03 selon laquelle Valentia « précède et probablement inspire » Suárez peut être maintenue comme conjecture ; ajouter que tous deux dépendent de Capreolus pour l'état de la question, et que la restriction « tertio incommunicabili » est attestée chez Becanus avant Pétau (section 11).
+7. *Crellius.* Le texte latin est désormais ouvert (section 8) ; la citation qu'en fait Pétau (III, 9, XIV) est littéralement exacte ; Tournely résume.
+8. *DM 47.* N'est plus « non lu » : sect. 1 n. 8-13 lus (section 13).
+9. *Familles 10-11 (appropriations, missions).* Le tableau du fichier 03 les donnait « non traitées » : Pétau VIII, c. 1 (section 7) et Billuart diss. VI a. 4 (section 5) fournissent maintenant un premier dossier sur les missions ; les appropriations restent non traitées.
+
+**Corrections au fichier 02 (Billuart, Habert, francophones).**
+
+1. *Habert.* Voir section 2 : leçons du cap. XII collationnées ; lieux d'impression lus sur les pages de titre ; dans l'édition in-folio de 1751 le passage est aux pp. 166-168.
+2. *Billuart.* Les missions sont en *De Trinitate* diss. VI a. 4 (et non « diss. VII ») ; l'article contre Henno est *De Deo* diss. II a. 3 (pp. 52-60 du t. I Palmé), et non diss. I a. 3.
+3. *Tournely.* Sa première réponse à l'axiome est restrictive (« absolute falsum esse, et locum dumtaxat habere in creatis », p. 10) ; les trois objections que Billuart lui attribue contre le *discrimen* thomiste sont bien dans son texte (pp. 70-71) (section 6).
+4. *Witasse.* Confirmation : le volume `bub_gb_Rk8AZaR0DA4C` porte sur les sacrements. Collet, Antoine, L'Herminier, Bailly : toujours [A] (section 14).
+
+**Bilan des statuts.**
+
+| Question | Texte | Statut | Collation |
+|---|---|---|---|
+| a | Suárez, *De Trin.* IV c. 3 n. 3 et 7 | [L] | sur image |
+| a | Valentia, disp. II q. 2 (fin) | [L] | sur image, entier |
+| a | Habert, cap. XII (1736 / 1751 ; pages de titre) | [L] | sur image |
+| b | Ruiz, disp. XV | [L] | OCR, passages clés sur image (détail en section 3) |
+| b | Ruiz, disp. IX-XI, XIV, XXIX-XXX, XXXIV | [I] | — |
+| c | Vázquez, disp. CXXIII | [L] | c. 2 sur image, reste OCR |
+| c | Vázquez, disp. CXX-CXXII, CXXIV-CXXV | [P]/[I] | OCR |
+| c | Molina, q. 28 a. 3 | [A] | — |
+| d | Suárez, DM 47 | [P] | édition numérique seule |
+| e | Kleutgen ; Stentrup | [A] | — |
+| e | Hurter, th. CXVIII et n. 239 | [L] | OCR seul |
+| f | Pétau III c. 10 | [L] | OCR seul |
+| f | Pétau VIII c. 1 (missions) | [P] | OCR seul |
+| f | Pétau l. II, IV-VII | [I] | — |
+| g | Crellius, l. II sect. 1 c. 3 (latin) | [L] | sur image |
+| h | Billuart, *De Deo* II a. 3 ; *De Trin.* II a. 5, III a. 5, IV a. 4, VI a. 4 | [L] | OCR seul |
+| h | Billuart, *De Trin.* V a. 4 ; objections scripturaires | [I] | — |
+| i | Tournely 1731 (axiome, quatre chefs, Crellius, existences relatives) | [L] | OCR seul |
+| i | Witasse, Collet, Antoine, L'Herminier, Bailly | [A] | — |
+| réf. | Capreolus, I d. 2 q. 3 a. 1 | [L] | OCR seul |
+| réf. | Becanus, *Tract. de Deo* c. 1 q. 1 n. 5-6 | [L] | sur image |
+| réf. | Henno, *De Deo* disp. II ; *De Trin.* objections | [P] | OCR seul |
+
+### Inferences
+
+- Après ce second passage, la carte des réponses à l'axiome compte quatre positions documentées sur texte : (i) identité *re et ratione* et conditions « per se » / « adaequate » (saint Thomas, Capreolus, Ruiz, Henno, Billuart) ; (ii) maxime fausse pour un tiers infini ou réellement un et plusieurs (Valentia, Suárez, Tournely) ; (iii) glose « tertio incommunicabili » (Becanus, Pétau) ; (iv) maxime non universellement vraie pour l'identité réelle, mais valable pour l'identité de raison, le syllogisme reposant sur le *dici de omni* (Vázquez). Hurter combine (i), (ii) et (iii).
+
+### Gaps
+
+- Restent sans lecture directe : Molina, Kleutgen, Cajétan, Auriol, les francophones mineurs ; restent en OCR seul : Billuart, Tournely, Pétau, Capreolus, Henno, Hurter.
+- Les liens IIIF d'archive.org et les liens de la Bibliothèque d'État de Bavière ont été ouverts pendant la session au moment des lectures ; ils n'ont pas tous été retestés à la fin ; les liens des sections 9 à 13 (images de Valentia et de Becanus, notices de Capreolus, Hurter et Henno, DM 47, Ruiz) ont répondu (code 200) au dernier contrôle.
