@@ -296,9 +296,9 @@ n. 11 : « Dieu est, par nature, séparé de l'univers sensible qui nous est dir
 - **Ch. 0 § 0.2** : connaissance des principes « par immédiation et primitivité » (p. 89) ; *separatio* positive pour Dieu (n. 11).
 
 ---
-## E. « L'ordre implique, par essence, le caractère transcendental » (ORD), *Zeitschrift für philosophische Forschung* 14 (1960), H. 4, pp. 505-525 [L, JSTOR-txt]
+## E. « L'ordre implique, par essence, le caractère transcendental » (ORD), *Zeitschrift für philosophische Forschung* 14 (1960), H. 4, pp. 505-525 [L, JSTOR-txt ; citations collationnées sur l'image du PDF JSTOR : L, image]
 
-Source : fichier JSTOR (stable 20481150) ; texte lu en entier pp. 505-525. **Fiabilité** : la couche texte JSTOR **brouille l'ordre des mots** dans de nombreuses lignes du corps (non dans toutes). Les citations ci-dessous sont recopiées avec l'ordre des mots **rétabli** là où la syntaxe l'impose (marque [ordre rétabli]) ; **toutes à collationner sur l'image** avant citation dans l'étude. Les citations sans marque sont lisibles telles quelles dans le fichier.
+Source : PDF JSTOR (stable 20481150), 22 p. ; texte lu en entier pp. 505-525. La couche texte JSTOR brouille l'ordre des mots dans de nombreuses lignes ; **toutes les citations ci-dessous ont été collationnées sur l'image des pages (rendu PNG 110-200 dpi) le 18-12-2026** : pp. 505 (n. 1), 507 (texte et n. 4), 508 (n. 5), 510 (n. 8), 515 (texte et n. 16), 522 (texte, n. 29, 31), 524, 525. Statut : [L, image]. La collation a **corrigé la n. 4** (texte trinitaire), mal reconstituée d'après l'OCR dans la première version de ce fichier.
 
 ### E.1 Plan
 Position de la question (l'ordre n'est ni prédicament ni transcendental de la liste ; relève-t-il de la « catégorie ontologique » ? — le nom vient du P. **Krempel**, appliqué à la relation, p. 506) ; méthode : deux acceptions de la convertibilité avec l'être (identité objective : un, vrai, bien ; concomitance nécessaire et réciproque : essence, *res*, *aliquid*) ; arguments pour la transcendentalité (degrés extrêmes : Dieu Ordre, matière ; immanence mutuelle quantité-qualité « selon l'ordre ») ; argument contre : le suppôt exclut « ordre à » ; résolution : l'ordre n'est pas un transcendental au sens propre, mais un **« transcendental subalterné »**, immanent à l'unité des deux « transcendentaux majeurs » (être et essence) ; « ordre à » et « un ordre » ; distinction ordre/relation (« différentiable ») ; conclusion.
@@ -309,25 +309,27 @@ Position de la question (l'ordre n'est ni prédicament ni transcendental de la l
 
 > « Ordre peut être pris au sens de « ordre à » : et, ainsi entendu, l'ordre est l'essence même de la relation, il lui est antérieur et permet de la définir. Ordre peut être pris au sens de « un ordre », « tel ordre de choses » : et alors l'ordre est postérieur à la relation, puisqu'il consiste en l'unité, en vertu d'un principe, d'un ensemble de relations ayant pour sujets les éléments de l'ordre et pour terme le principe. » — ORD, p. 505, n. 1.
 
-> « L'enchaînement des notions au point de vue de la primitivité est le suivant : « ordre à », relation, ordre au sens de « un ordre ». Un ordre est constitué par des relations dont chacune dit, par nature, « ordre à ». » — ORD, p. 508, n. 5.
+> « L'enchaînement des notions au point de vue de la primitivité est le suivant : « ordre à », relation, ordre au sens de « un ordre ». Un ordre est constitué par des relations dont chacune dit, par nature, « orde à » [*sic*]. » — ORD, p. 508, n. 5 [L, image] (début de la note : « On pourrait, évidemment, dire : relation de l'une à l'autre. Mais la relation se définit elle-même par « ordre à ». »).
 
 **(2) Dieu est Ordre ; en Trinité, l'ordre récapitule ce que la relation analyse (p. 507 et n. 4) — texte trinitaire explicite.**
 
-> « Or d'une part, l'Être par excellence, Dieu, est Ordre (4) : c'est une donnée non philosophique cependant, dont le philosophe croyant peut faire état ; nous ne pouvons, ici, y insister davantage. » — ORD, p. 507 [ordre rétabli].
+> « Or d'une part, l'Etre par excellence, Dieu, est Ordre⁴) : c'est une donnée non philosophique dont le philosophe croyant peut faire état ; cependant, nous ne pouvons, ici, y insister davantage. » — ORD, p. 507 [L, image].
 
-> n. 4 : « La relation est l'instrument propre mis en œuvre au traité de la Trinité, au point de vue analytique ; mais c'est à la notion d'ordre qu'il faut recourir pour récapituler l'ensemble des données : non seulement la réalité de chaque Personne, mais également les Personnes et leurs mutuels rapports, et ultimement l'Ordre incluant l'Essence, par la Personne. On saisit ainsi, au maximum, la valeur éminente à la fois intelligible et réelle de l'ordre. » — ORD, p. 507, n. 4 [ordre rétabli ; à collationner impérativement].
+> n. 4 : « La relation est l'instrument propre mis en œuvre au traité de la Trinité, au point de vue analytique ; mais c'est à la notion d'ordre qu'il faut recourir pour récapituler l'ensemble des données : non seulement la réalité de chaque Personne, mais également l'Ordre constitué par la Personne, et ultimément l'Ordre incluant l'Essence, les Personnes et leurs mutuels rapports. On saisit ainsi, au maximum, la valeur éminente à la fois intelligible et réelle de l'ordre. » — ORD, p. 507, n. 4 [L, image]. (*Ordre* est espacé dans l'imprimé : « l'o r d r e », italique de l'auteur, cf. n. 1.)
+>
+> *Correction* : la première version (d'après l'OCR) portait « […] mais également les Personnes et leurs mutuels rapports, et ultimement l'Ordre incluant l'Essence, par la Personne » : **leçon fautive, à ne pas utiliser**. Trois degrés dans l'imprimé : (a) la réalité de chaque Personne ; (b) « l'Ordre constitué par la Personne » ; (c) « l'Ordre incluant l'Essence, les Personnes et leurs mutuels rapports ».
 
 **(3) Nombre : pas de genre « nombre », une *essence* du nombre réalisée adéquatement dans l'unité ; ne pas confondre l'un numérique et l'un métaphysique (pp. 510-511).**
 
-> n. 8 : « La mesure par le maximum dont il est ici question ne doit pas être confondue avec la mesure au sens ordinaire : au moyen d'une grandeur choisie pour unité et qui est un minimum. La confusion entre ces deux types de mesure équivaut à la confusion entre l'un numérique et l'un métaphysique. » — ORD, p. 510, n. 8 [ordre rétabli].
+> n. 8 : « La mesure par le maximum dont il est ici question ne doit pas être confondue avec la mesure au sens ordinaire : au moyen d'une grandeur choisie pour unité et qui est un minimum. La confusion entre ces deux types de mesure équivaut à la consusion [*sic*] entre l'un numérique et l'un métaphysique. » — ORD, p. 510, n. 8 [L, image].
 
 > « Il n'y a pas de genre nombre ; mais il y a une essence du nombre, réalisée de la manière la plus simple mais adéquatement dans l'unité : c'est ce qui permet que l'unité soit mesure, tandis qu'un genre ne l'est pas de ses espèces. » — ORD, p. 511.
 
 **(4) Le suppôt, principe concret de l'unité de l'être et de l'essence, terme de l'« ordre à » ; il exclut « ordre à » immédiatement et l'exige médiatement (pp. 515-516).**
 
-> « L'être et l'essence, réellement distincts, ne sont un que dans le suppôt et en vertu du suppôt. Le suppôt se présente donc comme le principe concret de l'unité de l'être et de l'essence, et partant de l'unité de l'existant, parce qu'il est simultanément le terme de l'ordre qu'ont respectivement à lui et l'être et l'essence. Et on comprend bien ainsi pourquoi le suppôt comme tel exclut « ordre à » : c'est qu'il est lui-même le terme spécifiant l'« ordre à » qui est intime à tout existant créé […]. Si le suppôt comme tel pouvait inclure « ordre à », il faudrait aller à l'infini et l'existant créé deviendrait contradictoire. » — ORD, p. 515 [ordre partiellement rétabli].
+> « L'être et l'essence, réellement distincts, ne sont un que dans le suppôt et en vertu du suppôt. Le suppôt se présente donc comme le principe concret de l'unité de l'être et de l'essence, et partant de l'unité de l'existant, parce qu'il est simultanément le terme de l'ordre qu'ont respectivement à lui et l'être et l'essence. Et on comprend bien ainsi pourquoi le suppôt comme tel exclut « ordre à » : c'est qu'il est lui-même le terme spécifiant l'« ordre à » qui est intime à tout existant créé […]. Si le suppôt comme tel pouvait inclure « ordre à », il faudrait aller à l'infini et l'existant créé deviendrait contradictoire. » — ORD, p. 515 [L, image].
 
-> n. 16 : « Il y a donc trois distinctions réelles différentes, au moins quant au mode de signifier et à la formulation. Au vrai, ce sont trois formes d'ailleurs elles-mêmes réellement distinctes de la même dualité inhérente à l'être créé. On montre que ces trois formes sont convertibles, c'est-à-dire que l'une quelconque d'entre elles entraîne les deux autres comme conséquences nécessaires. » (renvoi à RT 1959, pp. 32-78) — ORD, p. 515, n. 16 [ordre rétabli].
+> n. 16 : « Il y a donc trois distinctions réelles différentes, au moins quant au mode de signifier et à la formulation. Au vrai, ce sont trois formes d'ailleurs elles-mêmes réellement distinctes de la même dualité inhérente à l'être créé. On montre que ces trois formes sont convertibles, c'est-à-dire que l'une quelconque d'entre elles entraîne les deux autres comme conséquences nécessaires. » (renvoi à RT 1959, pp. 32-78) — ORD, p. 515, n. 16 [L, image].
 
 **(5) Distinction « terminative » des transcendentaux convertibles (n. 19, p. 517).**
 
@@ -335,26 +337,26 @@ Position de la question (l'ordre n'est ni prédicament ni transcendental de la l
 
 **(6) L'ordre se distingue de la relation : un ordre à un seul élément n'est pas identique à son unique relation (p. 522 et n. 29).**
 
-> « Cette référence, normalement, consiste en une relation. Mais cette relation, comme telle, n'est pas différentiable. Elle est ce qu'elle est. Et c'est ainsi que l'ordre se distingue de la relation : celle-ci, considérée comme constitutive de l'ordre, doit être différentiable, tandis que la relation elle-même ne l'est pas. » — ORD, p. 522 [ordre rétabli].
+> « Cette référence, normalement, consiste en une relation. Mais cette relation, comme telle, n'est pas différentiable. Elle est ce qu'elle est. Et c'est ainsi que l'ordre se distingue de la relation : celle-ci, considérée comme costitutive [*sic*] de l'ordre doit être différentiable, tandis que la relation elle-même ne l'est pas. » — ORD, p. 522 [L, image].
 
-> n. 29 : « Il est d'ailleurs bien connu en logistique qu'une classe qui ne comprend qu'un seul membre ne doit pas lui être identifiée. Il y a ici quelque chose de semblable, mais au point de vue des rapports, non à celui des termes. Si un ordre ne comprend qu'une seule relation, il n'est cependant pas identique à cette relation. » — ORD, p. 522, n. 29 [ordre rétabli].
+> n. 29 : « Puisque c'est une distinction formelle. Il est d'ailleurs bien connu en logistique, qu'une classe qui ne comprend qu'un seul membre ne doit pas lui être identifiée. Il y a ici quelque chose de semblable, mais au point de vue des rapports, non à celui des termes. Si un ordre ne comprend qu'une seule relation, il n'est cependant pas identique à cette relation. » — ORD, p. 522, n. 29 [L, image].
 
 > n. 31 : « […] à la condition toutefois d'entendre la relation analogiquement, puisque la structure de la relation prédicamentale ne se retrouve pas dans le rapport entre l'être et l'essence. » — ORD, p. 522, n. 31.
 
 **(7) L'ordre ne fait pas nombre avec ce qu'il ordonne (p. 524).**
 
-> « L'ordre n'ajoute pas à la réalité des transcendentaux : il est simplement un aspect de leur unité, réellement distinct il est vrai, mais par mode de dérivation immanente et non comme constituant une troisième réalité faisant nombre avec l'être et avec l'essence. » — ORD, p. 524 [ordre rétabli].
+> « L'ordre n'ajoute pas à la réalité des transcendentaux : il est simplement un aspect de leur unité, réellement distinct il est vrai, mais par mode de dérivation immanente et non comme constituant une troisième réalité faisant nombre avec l'être et avec l'essence. » — ORD, p. 524 [L, image].
 
 **(8) Conclusion (p. 525).**
 
-> « L'ordre est un transcendental subalterné aux transcendentaux, notamment à l'être et à l'essence, « transcendentaux majeurs ». Nécessairement immanent à leur unité, l'ordre est la condition concomitante de leur achèvement. » — ORD, p. 525 [ordre rétabli].
+> « L'ordre est un transcendental subalterné aux transcendentaux, notamment à l'être et à l'essence, « transcendentaux majeurs ». Nécessairement immanent à leur unité, l'ordre est la condition concomitante de leur achèvement. » — ORD, p. 525 [L, image].
 
 *Auteurs nommés* : Pascal (*Pensées*, éd. Brunschvicg 22, 460, 793, 15, 383 ; « réalisme de l'ordre »), S. Augustin (*De ordine*), P. Krempel (« catégorie ontologique » pour la relation : accord), Russell (théorie des classes, le « singulier quelconque », n. 12), la « logistique » (n. 29). Renvoi à soi-même : RT 1959.
 
 *Lexique.* « ordre à » / « un ordre » ; « transcendentaux majeurs » (être, essence) ; « transcendental subalterné » ; « différentiable » (orthographe voulue : réalité potentielle, n. 30) ; « relationalité à l'incréé » (n. 25 : « hors » la Cause, réalisation la plus éminente de l'*ad*) ; « visualisation » (degré d'abstraction choisi) ; *natura secundum se*.
 
 ### E.3 Rattachements
-- **Ch. 4 et ch. 7 (relation, ordre, Personne)** : n. 4 p. 507 est un texte *trinitaire* explicite : la relation est l'instrument analytique du traité, l'**ordre** en est la récapitulation (« l'Ordre incluant l'Essence, par la Personne »). À citer après collation. Rejoint l'« unité d'ordre » de PD et DF (fichier 16).
+- **Ch. 4 et ch. 7 (relation, ordre, Personne)** : n. 4 p. 507 est un texte *trinitaire* explicite : la relation est l'instrument analytique du traité, l'**ordre** en est la récapitulation (« l'Ordre constitué par la Personne, et ultimément l'Ordre incluant l'Essence, les Personnes et leurs mutuels rapports », collationné sur l'image). À citer après collation. Rejoint l'« unité d'ordre » de PD et DF (fichier 16).
 - **Ch. 6 (dénombrement)** : « confusion entre l'un numérique et l'un métaphysique » (n. 8) ; pas de genre « nombre » (p. 511) ; l'ordre ne fait pas « nombre » avec ses termes (p. 524). *Application (nôtre)* : l'objection qui additionne essence et personnes (« quaternité ») est exactement celle qui fait de l'ordre ou de la relation une « troisième réalité faisant nombre ». GdL le dit de l'être créé (être/essence/ordre), non de Dieu.
 - **Ch. 2 et ch. 3 (distinctions)** : trois distinctions réelles convertibles (n. 16) ; distinction « terminative » des transcendentaux (n. 19). Utile pour le tableau des distinctions `[[SCHEMA:distinctions]]`.
 - **Ch. 4.1 (la relation divine n'est pas un accident)** : n. 31 : la relation se dit analogiquement ; la structure prédicamentale ne se retrouve pas partout. *Application (nôtre)* pour le transfert à Dieu.
@@ -583,7 +585,7 @@ Ces articles relèvent de l'épistémologie des mathématiques, débattue contre
 13. La relation ne se *définit* qu'en fonction de ses extrêmes (mode « dualistique » de la *ratio definiendi*), mais son *être* est un : elle « ne peut avoir d'unité et partant de réalité » que selon une modalité « la même pour les deux extrêmes » (QV, pp. 65, 78).
 14. La relation n'a de réalité que « terminée », et la *terminatio* lui vient du terme (PD, p. 185) ; il n'y a pas de « relation de relation selon l'essence » (MU, p. 27).
 15. L'ordre n'est pas un transcendental au sens propre, mais « un transcendental subalterné », « immanent à l'unité » de l'être et de l'essence ; il « n'ajoute pas à la réalité des transcendentaux », il n'est pas « une troisième réalité faisant nombre » avec eux (ORD, pp. 524-525).
-16. **Dieu est Ordre** — « donnée non philosophique » ; au traité de la Trinité, la relation est l'instrument analytique, l'ordre récapitule « les Personnes et leurs mutuels rapports, et ultimement l'Ordre incluant l'Essence, par la Personne » (ORD, p. 507 et n. 4, à collationner).
+16. **Dieu est Ordre** — « une donnée non philosophique dont le philosophe croyant peut faire état » ; au traité de la Trinité, la relation est « l'instrument propre […] au point de vue analytique », l'ordre récapitule « non seulement la réalité de chaque Personne, mais également l'Ordre constitué par la Personne, et ultimément l'Ordre incluant l'Essence, les Personnes et leurs mutuels rapports » (ORD, p. 507 et n. 4 ; collationné sur l'image).
 
 ### K.4 Un, nombre, distinction
 17. Unité et multitude sont des transcendentaux, donc des analogues ; le nombre est « unité d'une pluralité d'unités » (PDA, pp. 300, 303 n.).
@@ -627,7 +629,7 @@ Ces articles relèvent de l'épistémologie des mathématiques, débattue contre
 | « Ordre à » = essence de la relation (ORD n. 1, 5) | L | ch. 4, ch. 7 | relation |
 | Relation « terminée » par le terme (PD 185) ; pas de relation de relation (MU 27) | P / L | ch. 4 | régression des relations |
 | Relation « catégorie ontologique originale » (ED I 33) ; réalité ténue (PD 203) | L / P | ch. 4.1 | perfection relative |
-| Dieu Ordre ; relation instrument du traité, ordre récapitulation (ORD 507 n. 4) | L (à collationner) | ch. 4, ch. 7, chapitre propre | perfection relative ; personne |
+| Dieu Ordre ; relation instrument du traité, ordre récapitulation (ORD 507 n. 4) | L, image | ch. 4, ch. 7, chapitre propre | perfection relative ; personne |
 | Perséité ≠ aséité ; *per se / a se* relationnel (DR 36 n. 1, 41 ; ST 460-461) | L | ch. 5 | aséité du Fils |
 | Verbe « termine et participe la Communication » (QV 92) | L | ch. 5, ch. 7 | aséité du Fils ; procession |
 | « Personne » : hypothèse confirmée ; *quid tres* (SIT 37-38) ; réserve SIT 38 | L | ch. 7.3 | nom de personne |
@@ -649,7 +651,7 @@ Ces articles relèvent de l'épistémologie des mathématiques, débattue contre
 
 ## N. Passages à collationner sur l'image avant citation
 
-1. **ORD p. 507 et n. 4** (Dieu Ordre ; texte trinitaire) — ordre des mots rétabli : collation **impérative**. Idem ORD n. 8 (p. 510), n. 16 (p. 515), pp. 522, 524, 525.
+1. ~~ORD p. 507 n. 4 et autres citations d'ORD~~ : **fait** (voir section P.1) ; n. 4 corrigée.
 2. **ST pp. 446-449** : triade « posto / ultimo / determinato » → « posto / misurato / terminato » (leçon de l'OCR) ; **ST p. 455** : schéma I désordonné.
 3. **DR** : notes pp. 56, 64, 66, 78 (OCR altéré, grec).
 4. **QV notes 10-11** (p. 92 ; pagination des notes à vérifier).
@@ -667,3 +669,36 @@ Ces articles relèvent de l'épistémologie des mathématiques, débattue contre
 - PDA hors chap. V (notamment pp. 151-163 contre Maritain ; pp. 181-200 sur l'Ange qui « infère la Nature intime de Dieu ») : [P].
 - « Précédent article » sur l'induction auquel renvoie SIT p. 33 : [I] (probablement *RSPT* 1939-1940 ; non identifié).
 - *Cahiers de Cassiciacum* et écrits post-1969 : balayés au fichier 16 ; aucun texte métaphysique nouveau sur la Trinité repéré dans ce qui a été lu ici.
+
+---
+
+# P. COMPLÉMENTS (seconde passe, 18-12-2026)
+
+## P.1 Collations sur l'image
+
+**ORD (ZphF 1960)** : PDF JSTOR (isidore.co, Zotero `X58GBTA6`) ; pages rendues en PNG (110 dpi ; notes à 200 dpi) et lues. Collationnés : p. 505 n. 1 ; p. 507 texte et n. 4 ; p. 508 n. 5 ; p. 510 n. 8 ; p. 515 texte et n. 16 ; p. 522 texte, n. 29, n. 31 ; pp. 524, 525. Statut : **[L, image]**. Résultat : **la n. 4 était fautive** dans la première version (corrigée en E.2 (2)) ; texte exact :
+
+> « Or d'une part, l'Etre par excellence, Dieu, est Ordre⁴) : c'est une donnée non philosophique dont le philosophe croyant peut faire état ; cependant, nous ne pouvons, ici, y insister davantage. » — ORD, p. 507.
+>
+> n. 4 : « La relation est l'instrument propre mis en œuvre au traité de la Trinité, au point de vue analytique ; mais c'est à la notion d'o r d r e qu'il faut recourir pour récapituler l'ensemble des données : non seulement la réalité de chaque Personne, mais également l'Ordre constitué par la Personne, et ultimément l'Ordre incluant l'Essence, les Personnes et leurs mutuels rapports. On saisit ainsi, au maximum, la valeur éminente à la fois intelligible et réelle de l'o r d r e. » — ORD, p. 507, n. 4 [L, image].
+
+Autres retouches : n. 5 et p. 522 portent les coquilles de l'imprimé « orde à », « costitutive » ; n. 8 « consusion » (*sic*) ; n. 29 commence par « Puisque c'est une distinction formelle. » Le reste des citations d'ORD est conforme.
+
+**ST (Renovatio 9, 1974, n° 4)** : PDF archive.org `siri-renovatio-1974-09-04` (`Renovatio-1974-09-04.pdf`, 160 p. ; page imprimée = page PDF + 432). Pages rendues et lues : 446, 447, 448, 449, 454, 455. Statut : **[L, image]** pour ces pages.
+- **Triade** : la variation est **dans l'imprimé**, non dans l'OCR : p. 446 « essere posto, essere ultimo, essere determinato » ; p. 447 et p. 448 « posto, determinato, terminato » / « Essere posto », « essere determinato », « essere terminato » ; p. 449 « essere posto » … « essere misurato » … « essere terminato » et « porre, misurare, terminare » ; p. 454 « dal supposto per il « sussistere », dall'essenza per l'« essere misurato », dall'essere per « essere terminato » ».
+- **Schéma I (p. 455)**, lu sur l'image (remplace la reconstitution de A.2 (7)) :
+
+| Ternarietà costituente (ciò di cui l'atto è atto) | Essere posto | Essere misurato | Essere terminato |
+|---|---|---|---|
+| **Supposto** — ciò che è posto | Ciò che è posto « di per sé » (Atto) | Sostanza (ousia) | Ente (on), ciò che ha l'essere |
+| **Essenza misurante** — ciò che misura | Essenza sussistente | Ciò che misura « di per sé » (Atto) | essenza misurata |
+| **Essere** — ciò che termina | Singolarità individuale | Forma ultima, forma formarum | ciò che termina « di per sé » (Atto) |
+
+Suite du texte (p. 455) : « Le tre colonne di questa tavola corrispondono alle tre « funzioni » che sono inerenti all'ente e grazie alle quali esso ha di « essere posto », « essere misurato », « essere terminato ». […] Le tre linee della stessa tavola corrispondono rispettivamente alle tre costituenti dell'ente, cioè : il supposto, l'essenza e l'essere. Abbiamo introdotto nella seconda riga tre denominazioni dell'essenza che giustificano un'analisi alla quale rinviamo (« La distinzione reale tra l'essenza e l'atto d'essere ». Revue thomiste 1959, pp. 32-78). » — « Les trois colonnes de ce tableau correspondent aux trois « fonctions » inhérentes à l'étant, grâce auxquelles il a d'« être posé », d'« être mesuré », d'« être terminé ». […] Les trois lignes correspondent respectivement aux trois constituants de l'étant : le suppôt, l'essence et l'être. Nous avons introduit à la deuxième ligne trois dénominations de l'essence que justifie une analyse à laquelle nous renvoyons (RT 1959, pp. 32-78). »
+- **Texte trinitaire p. 447** (déjà cité au fichier 16, § 2.2, désormais **[L, image]**) : « La SS. Trinità sussiste distintamente grazie a relazioni il cui « numero » è Mistero. L'« unità » dell'Essere Increato è, se si può dire, l'« insieme » di queste relazioni. Ora l'« ordine » è la manifestazione intelligibile della relazione, come l'« unità » è quella dell'essere. Ne segue che l'unità dell'Essere Increato è manifesta nell'ordine : più precisamente, nell'ordine d'origine che è concomitante alle processioni divine. E' in questo senso che l'unità dell'Essere Increato è un'« unità d'ordine ». » Et, même page : « Il « come » ricopre, l'abbiamo visto, una differenza concernente la relazione, poiché questa non è perfettamente reciproca se non nell'Increato. » — « Le « comme » recouvre, nous l'avons vu, une différence concernant la relation, puisque celle-ci n'est parfaitement réciproque que dans l'Incréé. » (trad. de travail).
+
+**DR (RT 1959)** : le seul PDF accessible (isidore.co, `ITOPL_OCR-layer-only`) **ne contient aucune image** (vérifié : `pdfimages -list` vide ; couche texte seule). **Collation sur image impossible** ; les notes pp. 56, 64, 66, 78 restent [L, OCR]. Le dossier « ITOPL » non-OCR correspondant renvoie 404.
+
+## P.2 Recherche des suites de ST dans *Renovatio*
+
+Recherche archive.org `identifier:siri-renovatio-197*` : 40 fascicules (1970-1979). Textes OCR téléchargés pour 1970-1979 (1977-1979 ajoutés) et interrogés (« Lauriers », « struttura ternaria », « ente creato », variantes OCR du nom) : **aucune autre partie** de « La struttura ternaria dell'ente creato » ni aucun autre article de l'auteur dans *Renovatio* 1970-1979 hors 1974 n° 4. Le fascicule 1974 n° 4 se termine (p. 479) par « (Traduzione dal francese di Mario Caselli) » sans mention « continua ». Les parties [12], [13], [2], [3] annoncées dans le plan **n'ont pas paru dans *Renovatio*** : [A] ailleurs (original français ?).

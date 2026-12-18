@@ -111,7 +111,7 @@ Notes IV 835-839, p. 169 [L, OCR] :
 - IV 839 : « En ce qui concerne l'élaboration qu'il convient de faire subir à la notion de nombre pour qu'on puisse parler d'un Nombre de Dieu, nous nous permettons de renvoyer à la « Revue des Sciences philosophiques et théologiques » 1940 ».
 
 DF I, p. 398 (PDF 386) [L, OCR] : le nombre et la sagesse ; Aristote, « en les posant dans le nombre » (note IV 841). Augustin, *De lib. arb.* II, 32 (IV 837).
-- Rattachement : ch1 (dénombrement des Personnes : le nombre en Dieu n'est pas quantitatif ; cf. I q. 30 a. 3, à rapprocher dans l'étude). Le renvoi IV 839 identifie l'article de *RSPT* 1940 sur le nombre (cf. notes 16 et le dossier MND) comme le lieu propre de la doctrine : à **obtenir** [A] et à exploiter dans ch1.
+- Rattachement : ch1 (dénombrement des Personnes : le nombre en Dieu n'est pas quantitatif ; cf. I q. 30 a. 3, à rapprocher dans l'étude). Le renvoi IV 839 identifie l'article de *RSPT* 1940 sur le nombre (cf. notes 16 et le dossier MND) comme le lieu propre de la doctrine : c'est « Le mystère du nombre de Dieu », *RSPT* 29 (1940), pp. 59-83, déjà lu et exploité dans les notes 16 (§ 2.11). Rapprochement au § 8.3 ci-dessous.
 - Hamelin n'est cité que comme témoin du « renouvellement moderne » ; ce n'est pas une adhésion.
 
 ### 2.3 Simplicité et statut des distinctions en Dieu (→ ch3)
@@ -326,7 +326,7 @@ DF II, note IV 31 range « La Sainte Vierge est médiatrice universelle » parmi
 | ch0, ch1 | Principes du créé appliqués à Dieu | Acte/puissance : vérité « extraite du monde créé », analogique | I p. 162 | [L, OCR] |
 | ch0, ch4 | Graduation des certitudes | « Les personnes sont des relations subsistantes » = connexion rationnelle avec le révélé | II IV 31 | [L, OCR] |
 | ch0 | Historicisme des formules | Substance/nature/subsistance ; progrès par intégration ; Garrigou, Gardeil | II IV 601, 604 | [L, OCR] |
-| ch1 | Dénombrer trois = trois dieux | Le nombre en Dieu intégré en sagesse ; renvoi *RSPT* 1940 | II IV 604, 835-839 | [L, OCR] ; article [A] |
+| ch1 | Dénombrer trois = trois dieux | Le nombre en Dieu intégré en sagesse ; renvoi *RSPT* 1940 | II IV 604, 835-839 ; MND (notes 16 § 2.11) | [L, OCR] |
 | ch2 | Quaternité | « l'existence de Dieu ne fait pas nombre avec la réalité de la Trinité » | I p. 275 ; II IV 422-423 | [L, OCR] |
 | ch3 | Distinction réelle ⇒ composition | Le Verbe n'est pas réellement distinct de la Vérité divine ni de Dieu | I p. 349 | [L, OCR] |
 | ch3 | Statut des distinctions | Fondement réel, origine dans notre état *in via* ; acte premier/second « virtuelle » | I pp. 558, 272 | [L, OCR] |
@@ -417,8 +417,178 @@ Rappel : le PDF d'isidore n'offre qu'une couche OCR. Un collationnement sur imag
 - **Non lus intégralement** :
   - DF I N 10 (pp. 71-77) ; N 41 en entier (pp. 378-404, seulement pp. 382-384 lues) ; N 56 (virginité) ;
   - DF II, notes du ch. II (115, 208, 294) ; IV 252-253, 270 (analogie), 425, 547, 591, 606, 719, 741, 762 ; V 186, V 449 ;
-  - Exc. VIII (Incarnation, PDF 278-280) ; occurrences mariales de DF II.
+  - Exc. VIII ; occurrences mariales de DF II.
+  - **Mise à jour :** N 10, N 41, N 56, Exc. VIII (en réalité « Magistère et prophétisme »), IV 252-270, 425, 547, 719, 741 et les occurrences mariales ont depuis été lus : voir § 8.
   - Ces lieux sont repérés (table analytique, § 1) ; leur dépouillement complèterait surtout ch0 (analogie) et ch7 (Incarnation).
 - **Perfection relative** (ch4) : DF ne la traite pas dans les passages repérés. Le relevé par mots-clés n'a pas trouvé « perfection » en contexte trinitaire. À chercher dans les autres écrits de GdL.
 - **Théologie du sacrifice** : DF n'en contient que l'amorce (IV 800 ; N 41). Le chapitre propre doit s'appuyer sur d'autres écrits.
-- **À obtenir [A]** : article *RSPT* 1940 sur le nombre (s'il n'est pas déjà au dossier MND) ; contribution *Le Saint Esprit* (Cerf, 1942).
+- **À obtenir [A]** : contribution *Le Saint Esprit* (Cerf, 1942). L'article *RSPT* 1940 est disponible et lu (notes 16, § 2.11).
+
+---
+
+## 8. Compléments : passages lus en seconde campagne
+
+Même méthode et même statut ([L, OCR] ; texte isidore). Pages imprimées déduites des en-têtes courants ; numéro PDF entre parenthèses.
+
+### 8.1 Recherche d'une numérisation avec images (pour collationnement)
+
+Résultat : **aucune numérisation en mode image n'a été trouvée.**
+- archive.org, *advancedsearch* (titre « dimensions de la foi », et phrase exacte) : 0 résultat. Les 62 notices « Guérard des Lauriers » sont des écrits postérieurs (*Sous la bannière*, dossiers, etc.), pas DF.
+- isidore.co : DF n'existe que dans le dossier `ITOPL_OCR-layer-only` (PDF et TXT). Il n'y a pas de version image parallèle (le dossier `ITOPL/` sans suffixe n'existe pas ; `Dominican/` et `Sede/` ne contiennent pas DF).
+- Google Books API : refusée (quota épuisé, HTTP 429). HathiTrust : catalogue refusé par le proxy (HTTP 403). Ces deux pistes restent **non vérifiées**.
+- Recherche web générale : seules les notices bibliographiques (BnF, LC, Wikipédia, biographies) et le PDF isidore apparaissent.
+
+Conséquence : les 5 passages prioritaires (I p. 164 ; I p. 275 ; I p. 349 ; II IV 31 ; Exc. IV) **restent à collationner** sur l'édition imprimée (Cerf, 1952 ; BnF notice 32203188) ou sur une numérisation Google Books ou HathiTrust si l'on peut l'interroger depuis un autre accès. Pour ces passages, l'OCR est par ailleurs propre (peu de coquilles), ce qui limite le risque.
+
+### 8.2 DF I, N 10 « Nature de la foi : structure et fonction » (pp. 70-77 ; PDF 69-76)
+
+N 10 appartient au ch. II, « La foi au livre de l'Écriture ». C'est une synthèse **descriptive** des données bibliques ; les notes II (DF II, pp. 20-32) ne donnent que les textes scripturaires, sans glose doctrinale.
+
+**T32. La foi calquée sur la relation du Christ à son Père ; « le Père est plus grand que lui ».** p. 71 (PDF 70) :
+> « La foi, par une parole dont elle discerne l'identité divine (55), assimile le comportement de l'âme croyante à celui du Christ (56) ; elle l'établit dans une vivante relation à Dieu, tout comme le Christ est vivante relation à son Père (57). Il en résulte une série de conséquences aussi immédiates qu'importantes. Cette relation du Christ à son Père connote soumission et obéissance (58), parce que « le Père est plus grand que lui » (59) ; la relation établie par la foi implique semblablement soumission et obéissance vis-à-vis de celui qui l'a instituée : c'est ici et là une question de nature, le degré seul diffère. »
+
+Les notes II 58-59 (DF II pp. 21-22) donnent : Rm 5, 19 ; He 5, 5-8 (« il apprit … à obéir, tout Fils qu'il était ») ; Jn 6, 38 ; Lc 22, 42 ; Jn 14, 28 ; Jn 12, 49-50.
+- **Analyse et précaution (ch8).**
+  - Les textes réunis en II 58 portent tous sur l'obéissance **humaine** du Verbe incarné (passion, « volonté » distincte en Lc 22, 42). Jn 14, 28 est donc lu ici dans l'économie de l'Incarnation.
+  - Mais GdL ne précise pas « selon l'humanité » dans ce passage. La formule « c'est ici et là une question de nature » vise la nature de la *relation de soumission* (commune au Christ et au croyant), non une infériorité de nature divine du Fils.
+  - À **ne pas** citer seule dans le ch8 sans la clé de lecture de I p. 84 (T19 : « vestige sensible de l'éternelle relation ») et de II p. 279 (T34 ci-dessous : témoins « avec qui il est substantiellement un »). L'objection subordinatianiste pourrait sinon s'en emparer.
+
+**T33. Les rapports de l'homme avec Dieu « calqués » sur ceux du Fils par nature avec le Père.** p. 77 (PDF 76) :
+> « les rapports de l'homme avec Dieu sont calqués sur ceux du Fils par nature avec son Père : qu'il s'agisse de vie (164), de connaissance (165), d'unité (166), de mission (167), on doit, dans les manifestations différentiées de cette similitude (168), retrouver toujours la même réalité substantielle : la paternité divine (169). Etant de type cognitif la foi ne pourra être qu'une communion intelligible (195) semblable à celle du Père et du Verbe (170), puisqu'elle enveloppe d'ailleurs l'un et l'autre d'une même étreinte (171). »
+
+Notes II 164-171 : Jn 6, 57 ; 10, 14-15 ; 17, 21-22 ; 17, 18 ; II 168 souligne le *kathôs* (« comme ») ; Jn 20, 17 ; Mt 11, 27 ; Lc 10, 22 ; Jn 14, 1 ; 10, 38.
+- Lexique : « Fils par nature » / fils adoptifs. Le *kathôs* johannique marque une similitude, non une égalité. C'est la réponse à l'objection qui lit Jn 17, 21 (« qu'ils soient un comme nous ») comme une unité seulement morale du Père et du Fils : l'unité des fidèles est l'image ; celle du Père et du Fils, le modèle substantiel.
+- Rattachement : ch8 (Jn 17, 21-22 ; Mt 11, 27) ; ch7 (adoption, « paternité divine » appropriée et paternité notionnelle).
+
+**T21 complété.** p. 73-74 (PDF 72-73) : parmi « les deux grands faits consignés et affirmés dans la révélation néo-testamentaire », le premier est « Dieu est Père Fils et Saint Esprit, et il est père des hommes ». GdL refuse d'aligner les références (« à n'en citer que quelques unes on trahirait le témoignage qui résulte précisément de leur accumulation convergente »). C'est un argument de méthode pour ch8 : la preuve scripturaire de la Trinité est cumulative.
+
+### 8.3 DF I, N 41 « La foi et le sacrement » (pp. 378-404 ; PDF 366-392), lu en entier
+
+**Plan.**
+1. Foi et baptême (« sacrement de la foi » ; Augustin, *In Jo.* tr. 80 : « Accedit verbum ad elementum »).
+2. Foi et Eucharistie (homologie de contenant à contenu, T30).
+3. Point de vue du sujet : l'*accedit* ; unité de l'acte de foi.
+4. Conclusion : l'« ordre de la Vérité », nombre et sagesse, les Anges.
+
+**Constat pour le sacrifice.** N 41 traite l'Eucharistie comme **sacrement** (présence, espèces, communion), jamais comme **sacrifice**. Le seul lien au sacrifice est la note IV 800 (T29). DF ne contient donc pas de théologie du sacrifice.
+
+**T30 complété : pas de « transsubstantiation sémantique ».** pp. 385-386 env. (PDF 373-374) :
+> « A la transubstantiation réelle, reposant sur une permanence accidentelle à base de quantité, ne correspond-il pas une transubstantiation sémantique cachée sous la permanence des mots ? Nous avons déjà suggéré qu'un pareil rapprochement appelle d'importantes réserves : la hiérarchie des sens que comporte l'énoncé de foi (801) est une hiérarchie liée (810) […] tandis que le Corps du Christ ne coexiste en aucune façon avec la substance du pain (85) : il lui succède, absolument, encore qu'il n'en procède pas ».
+
+- Le passage affirme nettement la conversion totale de la substance, contre toute consubstantiation. C'est un point utile au chapitre propre GdL.
+- Il ajoute que « la communion intelligible avec la Parole du Christ établie dans la foi est le fondement et le terme de la communion réelle avec le Corps du Christ réalisée dans l'Eucharistie ».
+
+**T35. L'ordre parfait « est Dieu même dans l'intimité de ses personnes » ; structure ternaire principe-relation-terme.** pp. 394-395 (PDF 382-383) :
+> « on peut, dans le second cas, discerner trois choses : les éléments de l'ordre (espèces), le principe de l'ordre (genre), les relations que soutiennent les éléments avec le principe (propriété spécifique) : dans le premier cas cette trilogie se réduit parce que ses deux derniers termes coïncident […] or il est clair que la structure ternaire, celle qui correspond à la trilogie complète, réalise une unité beaucoup plus riche que l'autre : mais elle est affectée, dans tous ses cas créés, d'imperfections […] Si en effet le principe de l'ordre est réel […] la relation qui relie chacun de ces éléments au principe de l'ordre leur demeure extérieure à l'un et à l'autre : du fait que les êtres sont constitués en eux-mêmes, les rapports qui s'établissent entre eux leur sont postérieurs et les concernent du dehors : on ne peut demeurer parfaitement soi-même, c'est-à-dire parfaitement indépendant, et se livrer d'une manière parfaitement intime : telle est du moins la loi qui préside aux échanges créés. […] La notion d'ordre est en quelque sorte trop riche pour l'univers créé […] c'est Dieu et lui seul qui, lorsqu'il est inclus dans l'ordre, concilie ces exigences antinomiques. […] Laissons de côté l'ordre absolument parfait, parfaitement inclus en Dieu, puisqu'il est Dieu même dans l'intimité de ses personnes ; bornons nous à cet ordre constitué par le Créateur et les créatures […] Dieu est, les créatures sont, par la relation qu'elles soutiennent avec lui : c'est la relation qui est ici logiquement antécédente au terme dans lequel elle s'achève […] principe, relation, terme ».
+
+- **Analyse.** C'est le passage le plus spéculatif de N 41 pour la Trinité.
+  - Dans le créé, la relation est postérieure aux termes et leur est « extérieure » : on ne peut être « parfaitement soi-même » et « se livrer d'une manière parfaitement intime ».
+  - L'ordre « absolument parfait », où ces deux exigences se concilient, « est Dieu même dans l'intimité de ses personnes ».
+  - Implicitement, c'est le statut de la **relation subsistante** : une relation qui n'est pas postérieure à ses termes ni extérieure à eux, où la subsistance (« parfaitement soi-même ») et la pure relativité (« se livrer parfaitement ») coïncident.
+- Rattachement :
+  - **ch4** (objection : « une relation ne peut subsister, elle est l'être le plus faible ») ;
+  - **ch1** (l'ordre, non le nombre quantitatif, est la catégorie qui convient) ;
+  - **ch2** (l'unité de l'essence n'est pas un « principe d'ordre » extérieur aux Personnes).
+- **Rapprochement avec MND** (*RSPT* 1940 ; notes 16, § 2.11). MND pp. 61-62 : « Dieu est nombre, or le nombre est essentiellement relation, ordre, terme. Donc Dieu... », sans valeur démonstrative. DF reprend en 1952 la même triade (« principe, relation, terme ») et la même clause de non-démonstration (T2, T3). DF est donc la **reprise mûre** de MND, appliquée à l'ordre de la création, avec l'ordre trinitaire mis « de côté » comme modèle.
+- Précaution : GdL dit « laissons de côté » l'ordre trinitaire ; l'application à la relation subsistante est **notre** explicitation, à présenter comme telle.
+
+**T36. Dieu Nombre et Sagesse ; « Nombre de Dieu ».** p. 397 (PDF 385) :
+> « C'est qu'en effet Dieu lui-même est Nombre et Sagesse, Nombre en tant qu'il est sa propre mesure (838), Sagesse en tant qu'il en a conscience : le nombre et la sagesse s'identifient en Dieu, ils réalisent ainsi la perfection adéquate de la vérité (835). […] le nombre matériel et complexe est bien éloigné de ce Nombre qui est le Nombre de Dieu (839) ».
+
+p. 398 (PDF 386) : le nombre propre à la raison humaine est « bien modeste, c'est celui-là même qui est issu du monde matériel et successif familier à nos sens » ; nous comprenons en divisant et en composant (IV 425), « en les posant dans le nombre » (Aristote, IV 841).
+- Rapprochement avec MND p. 67 (notes 16) : « Dieu est Nombre, parce qu'il est Sagesse et que la Sagesse est Nombre […] il n'y a là aucune démonstration ». Même doctrine, ici condensée ; IV 839 renvoie expressément à MND.
+- Avec I p. 275 (T7 : « l'existence de Dieu ne fait pas nombre avec la réalité de la Trinité »), la position d'ensemble se dessine :
+  - le **nombre prédicamental** (quantité, « nombre matériel et complexe ») n'a pas cours en Dieu ; rien ne « fait nombre » avec Dieu ni en Dieu au sens de ce nombre ;
+  - le **Nombre de Dieu** est la mesure que Dieu est à lui-même, identique à la Sagesse ;
+  - c'est ce qui permet de dire « trois » sans additionner des substances. Comparer I q. 30 a. 3 : les termes numéraux en Dieu ne posent rien, ils excluent seulement.
+- Rattachement : **ch1** (dénombrement) ; **ch2** (quaternité).
+
+**T37. L'unité de l'acte de foi vient de son pôle divin ; « objet principal » et « objet conjoint » ne font qu'un.** p. 392 (PDF 380) :
+> « les démarches qui tendent vers cette réalité non seulement ne posent aucun élément qui puisse faire nombre avec elle, mais sont unies en elle comme dans leur cause ; en termes plus nets, mais plus circonscrits : l'« objet principal » et l'« objet conjoint » ne font qu'un. »
+
+Même usage technique de « faire nombre » qu'en T7. C'est un appui supplémentaire pour ch2.
+
+**T38. Procession et retour ; la théologie scrute la seule branche du retour.** p. 393 (PDF 381) :
+> « l'objet propre de l'enquête théologique, c'est la branche ascendante, celle du retour : la raison très simple en est qu'elle seule (825) peut comporter, entre Dieu et la créature intelligente, des intermédiaires […] Nous ne devons donc pas tenter de scruter la branche descendante, puisque la procession de l'univers créé à partir de Dieu nous demeure un mystère à jamais inaccessible ».
+
+p. 404 (PDF 392) : l'ordre de la Vérité comporte « procession et retour : et Dieu sait […] que l'ordre de la Vérité est procédant à partir de lui et convergent vers lui ; et comme il n'y a pour lui ni antériorité ni postériorité, les phases que nous observons […] lui sont simultanément présentes ».
+- Rattachement : ch0 (limite du savoir théologique) ; ch7 (*exitus-reditus* : à combiner avec IV 823, T25).
+
+**Autres lieux de N 41.**
+- p. 378 (PDF 366) : « C'est parce que la Vérité divine est simple (687), encore qu'elle soit subsistante, procédante et révélante, que l'acte de foi est la plus simple de toutes nos activités de connaissance ». « Procédante » vise le Verbe : simplicité de l'essence et procession sont affirmées ensemble (ch3).
+- p. 376 (PDF 364) : « le croyant ne possède pas en lui cette spiration plénière du Vrai qui, en Dieu, s'épanouit nécessairement en intellection parfaite ; mais il la possède en Dieu ». « Spiration » est employé ici au sens large (souffle, élan), non au sens notionnel : à ne pas citer pour ch5.
+
+### 8.4 DF I, N 56 « L'unité de la foi mesurée par celle de la virginité » (pp. 568-580 ; PDF 556-568), lu
+
+- **Contenu.** La virginité est spirituelle (2 Co 11, 2). Elle se définit ainsi : « être vierge, c'est, pour un être ou même pour une faculté déterminée, être parfaitement soi-même ; c'est sacrifier à l'aspiration la plus haute […] d'autres aspirations concomitantes » (p. 569, PDF 557). La foi « virginise » l'entendement en l'ouvrant sur l'infini.
+- **Conclusion** (p. 579, PDF 567) : la foi « virginise l'entendement tout entier, le faisant être simultanément position absolue participant à l'unité divine, et relation à l'absolu intégrant sa propre unité ».
+- **Aucun contenu trinitaire ni marial.** Le relevé de « Vierge », « Marie », « Trinité », « Verbe », « procession », « fécondité » ne donne rien d'autre que la citation paulinienne. La formule « position absolue … et relation à l'absolu » est seulement analogue au couple subsistance/relation : à ne pas exploiter comme thèse trinitaire.
+
+### 8.5 DF II, Excursus VIII « Magistère et prophétisme » (pp. 279-284 ; PDF 275-281), lu
+
+(Correction : l'Exc. VIII n'est pas un excursus sur l'Incarnation.)
+
+**T34. Le Christ renvoie au Père et à l'Esprit, « les deux témoins avec qui il est substantiellement un ».** p. 279 (PDF 275) :
+> « Tout autre est le cas du Christ lui-même. Il doit rendre témoignage de lui-même (Jo. 8, 14 ; 8, 18... passim). Parce que cela est à bon droit réputé impossible, Jésus renvoie au Père, ou ce qui revient au même aux œuvres qu'il accomplit au nom du Père, ou bien à l'Esprit : c'est-à-dire aux deux témoins avec qui il est substantiellement un. Autrement dit, en ce qui concerne le Christ, signifiant et signifié ne sont plus substantiellement distincts. […] ce signe concret qu'est l'humanité de Jésus est une référence immédiate et selon l'« esse » à sa Personne ».
+
+- Rattachement :
+  - **ch8**, Jn 8, 14-18 (objection : le Fils se donne le Père comme témoin distinct, donc il en est séparé). Les deux témoins sont personnellement distincts et « substantiellement un » avec lui. C'est la clé de lecture de T32.
+  - **ch4 et ch7** : l'humanité référée « selon l'*esse* » à la Personne, ce qui confirme T22.
+
+**T39. Missions visible et invisible après le Christ.** p. 283 (PDF 280) : « la « mission invisible » l'emporte actuellement sur la mission visible, à l'inverse de ce qui se passait avant le Christ ». p. 283-284 :
+> « La prédication est en quelque sorte une mission visible, produisant une mission invisible qui en est l'effet, en vertu d'une mission invisible qui en est la cause. »
+
+- Rattachement : ch7 (missions ; usage analogique du vocabulaire des missions pour la prédication).
+- Note de l'Exc. VIII (p. 282, PDF 279) : « Le Verbe incarné, tel qu'il est depuis la résurrection, est une réalité éternelle, qui est d'ailleurs objet de la contemplation éternelle (Jo. XVII, 3) ».
+
+### 8.6 DF II, notes IV 252-270, 425, 547, 719, 724, 741
+
+- **IV 252-253** (p. 101, PDF 98) portent sur l'**analogie du mot *visio*** (*De ver.* II, 1 ; *In III Sent.* d. 24 a. 2 sol. 1 ; Aristote, *Éth. Nic.* I, 6, 1096 b 28-29). Ce n'est pas l'analogie de l'être. Leçon de méthode : « Il faut donc conserver aux mots videre, visio appliqués au domaine intelligible toute leur amplitude […] la distinction de S. Thomas rappelle le principe qui commande toute transposition, elle n'est pas exhaustive. »
+- **IV 270** (p. 102, PDF 99) :
+  > « l'analogie, en structure, relève de la raison. Elle doit conduire à une perception simple qui appartient à l'intelligence ».
+
+  Rattachement : ch0 (l'analogie psychologique de la Trinité n'est pas une déduction : elle conduit à une saisie simple). IV 254-269 portent sur la crédibilité et l'évidence des signes (Vatican I, Mansi 51) : sans portée trinitaire.
+- **IV 425** (p. 119, PDF 116) : II-II q. 1 a. 2 et *De ver.* XIV, 8 ad 5.
+  > « Il est propre à l'intelligence humaine de connaître la vérité par composition et par division. Voilà pourquoi, des choses simples en soi, l'intelligence humaine les connaît suivant une certaine complexité, de même qu'à l'inverse l'intelligence divine connaît d'une manière incomplexe des choses qui, en soi, sont complexes (Cf. C. G. I, 36). »
+
+  C'est le texte de base de T9 (« réalité simple » saisie « d'une manière complexe »). Rattachement : ch1 et ch3 (la multiplicité des énoncés trinitaires ne pose pas de composition dans l'objet).
+- **IV 547** (p. 136, PDF 133) : *De ver.* II, 1 ad 3, avec l'exemple de la diagonale incommensurable.
+  > « nous saisissons Dieu non totaliter totum. Nous saisissons Dieu totum, « tout Dieu », parce que Dieu est simple et qu'il est impossible de n'en saisir qu'une partie. Mais nous ne saisissons pas Dieu totaliter […] Ainsi les noms que nous attribuons à Dieu le signifient lui-même, totum, mais non pas totaliter. »
+
+  Rattachement : **ch3 et ch2** (objection : « si l'on connaît l'essence, on connaît tout, donc pas de mystère de distinction » ; ou à l'inverse : « connaître une Personne sans l'autre divise Dieu ») ; ch0.
+- **IV 719** (p. 156, PDF 153) : *In III Sent.* d. 24 a. 1 sol. 2 ad 3 : « complexum est objectum fidei, quamvis incomplexum sit objectum caritatis ».
+- **IV 724** (p. 156) : renvoie à I q. 32 a. 4. Ce qui appartient « directement » à la foi : « ce qui nous est révélé principalement et divinement, comme la Trinité et l'unité de Dieu, l'incarnation » (ch0 : la Trinité au premier rang des *credibilia per se*).
+- **IV 741** (p. 157, PDF 154) : II-II q. 1 a. 2 corps.
+  > « On peut le prendre du côté de la réalité même à laquelle on croit, et à cet égard il est quelque chose d'incomplexe : il est la réalité même à laquelle est fixée la foi. Autrement, on le prend du côté du croyant, et à cet égard l'objet de foi est quelque chose de complexe à la manière d'un énoncé. »
+
+### 8.7 Occurrences mariales (maternité divine et économie trinitaire)
+
+Relevé complet de « Marie », « Sainte Vierge », « Mère de Dieu », « maternité », « Theotokos » dans DF I et DF II :
+- **DF II n. II 21** (p. 17 env., PDF 14) cite Lc 1, 34-36 : « L'Esprit Saint viendra sur toi et la vertu du très Haut te couvrira de son ombre ». GdL ne s'y intéresse qu'au **signe** qui accompagne l'annonce (la conception d'Élisabeth), avec Ambroise, *Expos. Ev. sec. Luc.* II, 19 (PL 15, 1559-1560). Aucune exploitation de la conception par l'Esprit ni de la relation de Marie aux Personnes.
+- **DF II n. II 77** (p. 24 env., PDF 21) : « la Sainte Vierge est la première qui ait possédé la foi telle que nous l'avons sous la nouvelle Alliance ».
+- **DF II n. V 39** (PDF 171) : « Il était réservé à la Sainte Vierge de répondre parfaitement à la grâce de la foi parfaite ».
+- **DF II n. IV 781** (p. 162 env., PDF 159) : secrète de l'Avent, « celui qui a été conçu par la Vierge est vraiment Dieu et homme » ; citée pour le sens de *sacramenta fidei*.
+- **DF II IV 31** : « La Sainte Vierge est médiatrice universelle », comme exemple de proposition théologiquement connexe (T5).
+- **DF I p. 417 env.** (PDF 405) : la foi de la Sainte Vierge et celle de Jean-Baptiste, en passant.
+- Les autres occurrences (Marie-Madeleine ; Marie de l'Incarnation, la mystique) sont hors sujet.
+
+**Conclusion.** DF **ne traite pas** la maternité divine dans l'économie trinitaire. Pour ce thème, il faut se tourner vers les articles mariologiques de GdL, présents au même dossier isidore (non lus ici) [I] :
+- « L'Immaculée-Conception, clé des privilèges de Marie », *Revue thomiste* 63 (1955) et 64 (1956) ;
+- « Mariologie et Économie. À propos de la virginité *in partu* », *RT* 70 (1962) ;
+- « Chronique de mariologie. Méthode en théologie mariale », *RT* 1959.
+
+### 8.8 Tableau complémentaire « apport → chapitre »
+
+| Chap. | Objection | Apport | Lieu | Statut |
+|---|---|---|---|---|
+| ch0 | L'analogie démontre ou ne vaut rien | L'analogie relève de la raison et conduit à une perception simple de l'intelligence | II IV 270 | [L, OCR] |
+| ch0 | Rang de la Trinité dans le *credibile* | Révélée « principalement et divinement » (I q. 32 a. 4) | II IV 724 | [L, OCR] |
+| ch0, ch7 | Prétention de scruter la procession des créatures | Seule la branche du retour est objet d'enquête | I p. 393 | [L, OCR] |
+| ch1, ch2 | Dénombrement et quaternité | Dieu Nombre et Sagesse ; le nombre matériel est exclu ; « faire nombre » ; reprise de MND | I pp. 392, 397-398 ; MND pp. 61-67 | [L, OCR] / [L, texte] |
+| ch1, ch3 | Multiplicité des énoncés ⇒ composition | Composition et division propres à l'intelligence humaine ; *totum non totaliter* | II IV 425, 547, 741 | [L, OCR] |
+| ch4 | La relation ne peut subsister | Dans le créé, la relation est postérieure et extérieure ; l'ordre parfait « est Dieu même dans l'intimité de ses personnes » | I pp. 394-395 | [L, OCR] |
+| ch8 | Jn 14, 28 | Obéissance du Verbe incarné (textes de II 58) ; à lire avec I p. 84 et II p. 279 | I p. 71 ; II pp. 21-22 | [L, OCR] |
+| ch8 | Jn 17, 21-22 | *kathôs* : similitude ; la « paternité divine » est la réalité substantielle | I p. 77 ; II n. 164-171 | [L, OCR] |
+| ch8 | Jn 8, 14-18 (deux témoins) | Le Père et l'Esprit, témoins « avec qui il est substantiellement un » | II p. 279 | [L, OCR] |
+| ch7 | Missions | La mission invisible l'emporte après le Christ ; la prédication est une mission visible entre deux missions invisibles | II p. 283 | [L, OCR] |
+| propre | Eucharistie | Conversion totale (« ne coexiste en aucune façon ») ; pas de sacrifice dans DF | I pp. 385-386 env. ; II IV 800 | [L, OCR] |
