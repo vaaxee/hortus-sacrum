@@ -189,6 +189,7 @@ Le résidu est exact. Il s'agit de ce qui, dans l'unique réalité divine, répo
 [^g3-4]: « Mariologie et Économie. À propos de la virginité *in partu* », *Revue thomiste* 62 (1962), p. 221, n. 1 [P, OCR] ; texte : note 20, G.4.a. La suite distingue les questions qui n'ont pas de sens hors du mystère, celles dont le sens est transformé par lui et celles qui gardent un sens propre (Annexe, T-1.G6).
 
 <!-- BIBLIO:
+
 - Thomas d'Aquin, Summa contra Gentiles IV, c. 10 et 14 ; De potentia q. 8, a. 2 ; Summa theologiae I, q. 28, a. 2 ; q. 39, a. 1 — [L] Corpus Thomisticum https://www.corpusthomisticum.org
 - Al-Kindī (via Yaḥyā ibn ʿAdī), trad. Escobar Gómez et González López, Anales del Seminario de Historia de la Filosofía 23 (2006) 75-97 — [P] https://www.redalyc.org/pdf/3611/361133107006.pdf
 - Al-Warrāq, Radd ʿalā al-thalāth firaq, éd. D. Thomas, Cambridge, 1992 — [P] par relais (IVP excerpt)

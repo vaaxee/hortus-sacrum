@@ -149,6 +149,7 @@ Il faut remarquer, d'après *De pot.*, q. 9, a. 9, ad 4, que l'opération qui pa
 [Source](https://archive.org/details/11172345bsb). Version anglaise des passages principaux et contexte : M. R. Antognazza, *Leibniz on the Trinity and the Incarnation* (Yale 2007), p. 22-24.
 
 Les sept arguments de Wissowatius :
+
 1. « Unus DEUS altissimus est Pater ille ex quo omnia, Filius DEI IESUS CHRISTUS non est pater ille ex quo omnia, Erg. Filius DEI IESUS CHRISTUS non est unus DEUS altissimus » (majeure tirée de 1 Co 8, 6). Familles : 2, 12.
 2. « Qui nescivit diem judicii, is non est DEus altissimus; Filius nescivit diem judicii, Ergo Filius non est DEus altissimus » (Mc 13, 32) ; contre la distinction des natures : « DEus et homo sunt disparata, at disparata non possunt et de alio tertio et de se invicem praedicari proprie ». Famille : 12.
 3. « Unicum numero et singulare Ens non praedicatur de multis. […] Atqui DEus altissimus est unicum numero et singulare Ens. Ergo DEus altissimus non praedicatur de multis. » Et : « At ut ter unum sunt tria, sic ter unus sunt tres. Ergo ubi est ter unus DEus, ibi sunt tres dii. » Familles : 2, 3.
@@ -159,6 +160,7 @@ Les sept arguments de Wissowatius :
 Défi final : « Si quis mihi hos nodos bene dissolverit, tum demum ego istam opinionem non esse absurdam confitebor. »
 
 La réponse de Leibniz (*Responsio ad Objectiones Wissowatii*), principe général (lettre c) : « copulas in syllogismorum praemissis vulgo non recte concipi » ; il faut dire non « Omnis homo est albus » mais « omnis qui est homo, est albus » ; et « omnes propositiones singulares esse virtute latentis signi universales ». Application :
+
 - à l'arg. 1 : « Omnis qui est unus DEus Altissimus est Pater ille ex quo omnia » : la majeure ainsi quantifiée est niée si « omnia » inclut le Fils ;
 - à l'arg. 3 (lettre x) : « respondeo concedendo totum: DEUS altissimus est singulare, nec praedicatur de multis. Sed hoc nihil officit Trinitati. Nam is qui est DEUS altissimus (seu persona DEI altissimi) potest nihilominus de multis praedicari […] Non est enim ter unus DEUS ab altero distinctus, sed est ter unus, quorum quilibet est id quod est DEus […] Igitur nec tres dii sunt, sed tres personae » ;
 - à l'arg. 4 (lettre z) : « Quicunque est DEUS ille altissimus, unicus, individuus, est pater Filii DEI […] Nego majorem » ;

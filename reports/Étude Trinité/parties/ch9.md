@@ -7,6 +7,7 @@ Les chapitres précédents ont confronté les objections aux écoles. Celui-ci e
 Guérard des Lauriers (1898-1988), dominicain sous le nom de L.-B., a d'abord publié des études de philosophie des mathématiques et de théorie du jugement dans la *Revue des sciences philosophiques et théologiques* (1933-1936). Il a enseigné au Saulchoir, puis à l'Université du Latran. Ses grands articles métaphysiques paraissent dans la *Revue thomiste*, dans *Divinitas*, revue romaine qui lui consacra en 1968 un volume d'hommage avec sa bibliographie, et dans *Renovatio*, la revue du cardinal Siri. Les *Cahiers de Cassiciacum* (1979-1981) et ses écrits sur le rite de 1969 appartiennent à la dernière période. L'étude n'en retient que le contenu spéculatif. Elle n'expose pas la thèse ecclésiologique qui en fait l'objet principal et ne prend pas parti sur elle. Un témoin rapporte qu'il avait inscrit au mur de sa cellule : *O Beata Trinitas, stat Veritas dum volvitur orbis*[^g9-1].
 
 Le corpus lu comprend les textes suivants :
+
 - « Le mystère du nombre de Dieu » (1940), seul article proprement trinitaire retrouvé ;
 - « Statut inductif de la théologie » (1941-1942) ;
 - « Ce qui est mû est mû par un autre » (1950) ;
@@ -22,6 +23,7 @@ Le corpus lu comprend les textes suivants :
 - les *Cahiers de Cassiciacum* 1 à 6.
 
 Les statuts de lecture ne sont pas uniformes :
+
 - *Dimensions de la foi* et l'article de 1959 n'existent qu'en couche OCR : aucune collation sur l'image n'a été possible.
 - L'article de 1960 et plusieurs pages de 1974 ont été collationnés sur l'image.
 - L'article de 1940 présente des fins de ligne tronquées.
@@ -29,6 +31,7 @@ Les statuts de lecture ne sont pas uniformes :
 - L'*Analyse du nouveau rite* de 1969 ne lui est qu'attribuée.
 
 Plusieurs textes manquent :
+
 - « Le mystère du salut », *Divinitas* 12 (1968), pp. 375-474, qui serait l'exposé sotériologique principal ;
 - le cours du Saulchoir sur les principes de la théologie du sacrifice ;
 - *La Présence réelle* (1987) ;
@@ -168,6 +171,7 @@ Le lien entre la Trinité et la création est un argument « de Sagesse », que 
 > — Guérard des Lauriers, *La preuve de Dieu et les cinq voies*, pp. 171-172 et n. 90 [L, OCR] (T-9.12)
 
 Deux précautions s'imposent :
+
 - « Identité entre la Déité et la Trinité » est la prémisse d'un argument que l'auteur dit lui-même ne pas être « une démonstration contraignante » (p. 172). Ce n'est pas une thèse isolée sur l'identité de l'essence et des relations, même si elle l'implique.
 - La n. 90 distingue deux niveaux. Au niveau de l'effet créé, il n'y a qu'appropriation. Au niveau de l'Acte créateur considéré comme Acte, qui est Dieu même, il y a « la même formalité ».
 
@@ -180,6 +184,7 @@ L'Incarnation reçoit une analyse plus précise, qui s'appuie sur la structure t
 > — Guérard des Lauriers, « La distinction réelle entre l'essence et l'acte d'être », *Revue thomiste* 59 (1959), p. 70 [L, OCR] (T-9.13)
 
 « Marie est co-Rédemptrice » (1974) précise ce partage :
+
 - « Être terminé » appartient à l'Humanité « exclusivement dans l'Être du Verbe Incréé, et exclusivement en vertu de la Personne du Verbe ».
 - « Être mesuré » et « subsister » lui viennent « d'une opération commune à Toute Trinité ».
 - Un caractère qui appartient à l'Humanité en elle-même « résulte nécessairement d'un produire » ; l'opération assomptive n'a pour effet que de « terminer »[^g9-29].
@@ -213,6 +218,7 @@ On notera une réserve. Pour expliquer l'unité du sacrifice de l'homme et de ce
 > — Guérard des Lauriers, « L'Immaculée-Conception, clé des privilèges de Marie », *Revue thomiste* 55 (1955), pp. 503-504 [P, OCR] (T-9.15)
 
 Ce texte contient trois thèses :
+
 - *Destinataire.* Le Christ s'offre en tant qu'homme à toute la Trinité. L'adresse au Père est une référence personnelle fondée sur la filiation. Elle ne restreint pas le destinataire.
 - *Causalité.* L'efficience est commune aux Trois. Le Verbe seul opère « distinctement », comme cause formelle et exemplaire, en raison de l'union hypostatique.
 - *Volonté.* Le vouloir humain est conforme au vouloir divin *ex parte objecti*. Cette « unité d'ordre » des deux vouloirs n'en fait pas un seul (cf. ch. 7). Elle fonde la liberté du Christ, au lieu de la menacer.
@@ -228,6 +234,7 @@ Les écrits liturgiques donnent la même structure. Le *Breve esame* de 1969 ran
 > — Guérard des Lauriers, « Marie est co-Rédemptrice », *La Pensée catholique* 152 (1974), [21] 3 [L, HTML non collationné] (T-9.16)
 
 Il faut le dire nettement : cette « Satisfaction » n'est pas celle de III, q. 48, a. 2, la compensation offerte à l'offensé. C'est un sens propre à l'auteur, qu'il présente comme une appropriation. Il ne remplace pas la satisfaction thomiste ; il en donne le fondement trinitaire. Par la proportion de la procession et du retour, l'œuvre créée devient « une image de l'Égal immanent à l'Ordre incréé des Processions » ([221]). Les définitions de [33] 1 fixent le lexique :
+
 - l'Anaphore est l'acte « en tant que celui-ci procède du Christ offrant » ;
 - l'« Oblation » est le même acte « en tant que celui-ci s'achève dans l'Agrément de Celui à qui il est offert » ;
 - l'immolation est « la séparation de l'âme et du corps qui continuent de subsister, respectivement et distinctement, en la Personne du Verbe » ;
@@ -240,6 +247,7 @@ L'agrément est donné « exclusivement *ratione Personæ* » : la Complaisance 
 ## 9.7 Portée pour les objections et jugement
 
 **Tableau.** Le statut de chaque apport est l'un des trois suivants :
+
 - *texte* : thèse explicite de l'auteur ;
 - *application* : transfert fait par l'étude ;
 - *silence* : rien dans le corpus lu.
@@ -265,6 +273,7 @@ L'agrément est donné « exclusivement *ratione Personæ* » : la Complaisance 
 **Ce qu'il déplace.** Sur la méthode, il est plus strict que plusieurs écoles du chapitre 3. La question de l'unité de la substance et de la relation est « sans contenu réel » hors du mystère, et sa résolution ne fonde pas même un argument de non-impossibilité. Les réponses aux objections ne sont donc pas des preuves de possibilité : elles montrent seulement que les objections ne concluent pas. C'est le jugement que l'étude a porté (ch. 10, § 10.3). Guérard des Lauriers le fonde explicitement, au prix d'un renoncement : il n'y a pas de réponse en lumière naturelle à l'objection de contradiction, il n'y a qu'une réfutation.
 
 **Où il diverge de la formulation thomiste classique.** Trois points :
+
 - *Le nombre.* Il juge « peu organique » le rôle du nombre dans le traité de saint Thomas et propose, en 1940, un schéma Principe / Non-Principe. Il en reconnaît le défaut, mais relève que la construction par les processions a un « inconvénient symétrique » : elle distingue d'abord la génération et la spiration active, puis doit les identifier réellement. La critique est juste dans les termes : saint Thomas tient la spiration active non réellement distincte de la paternité ni de la filiation (I, q. 30, a. 2). Mais elle ne vaut que contre l'ordre de l'exposé, non contre la doctrine. On ne retrouve pas ce schéma dans les textes ultérieurs lus.
 - *L'assomption.* Il parle d'« opération propre » au Verbe là où saint Thomas parle d'action commune et de terme propre. On a vu que la clause « termine sans produire » réduit l'écart.
 - *La Satisfaction.* Le mot prend chez lui un sens qui n'est pas celui de la *Somme*.
@@ -272,6 +281,7 @@ L'agrément est donné « exclusivement *ratione Personæ* » : la Complaisance 
 Aucune de ces divergences ne touche le dogme. Toutes trois relèvent de la construction.
 
 **Où d'autres écoles le contesteraient.** On peut en prévoir quatre :
+
 - Un scotiste lui reprocherait de nier la distinction réelle de la Personne et de l'essence sans qualifier positivement la distinction qui demeure. « Fondement réel » ne dit pas si elle est formelle *a parte rei*. Le reproche est fondé : il n'a pas traité la question dans les textes lus.
 - Un thomiste de stricte observance pourrait trouver suspect le langage de l'« ouverture au Distinct ». On peut y lire un dynamisme. Mais l'auteur l'exclut en disant l'Acte incréé « puramente Atto » et la réciprocité « parfaite ».
 - La structure ternaire de l'étant suppose la distinction réelle de l'essence et de l'être, que les suaréziens refusent. Pour eux, tout l'édifice de 1974 tombe avec la prémisse. Ils ne pourraient en garder que les thèses trinitaires, qui ne dépendent pas de cette prémisse.
@@ -354,6 +364,7 @@ Aucune de ces divergences ne touche le dogme. Toutes trois relèvent de la const
 [^g9-37]: *Réflexions*, [151]-[153] [L, HTML] ; ce dernier point s'appuie sur IV *Sent.* d. 8, q. 2, a. 2 et III, q. 78, a. 3.
 
 <!-- BIBLIO:
+
 - Guérard des Lauriers, « Le mystère du nombre de Dieu », RSPT 29 (1940), pp. 59-83 — https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/FTQRSXRP/des%20Lauriers%20-%201940%20-%20LE%20MYST%c3%88RE%20DU%20NOMBRE%20DE%20DIEU.pdf — [L, texte PDF ; fins de ligne tronquées pp. 60, 66-67, 70-71, 74, 80-82]
 - Guérard des Lauriers, « L'activité de jugement » III, RSPT 25 (1936), pp. 269-298 — isidore.co, Zotero GQYT83RZ — [L, texte JSTOR ; lignes tronquées]
 - Guérard des Lauriers, « Statut inductif de la théologie », RSPT 1941-1942, pp. 28-51 — isidore.co, Zotero URYXSH5Y — [L, texte JSTOR]

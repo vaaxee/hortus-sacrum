@@ -121,6 +121,7 @@ Deux contestations sont à prévoir. Un thomiste de l'école jugerait imprudente
 [^g2-4]: ORD = « L'ordre implique, par essence, le caractère transcendental », *ZphF* 14 (1960), pp. 505-525, JSTOR 20481150, https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/X58GBTA6/ [L, sur image ; collation : note 19, P.1].
 
 <!-- BIBLIO:
+
 - Al-Warrāq, Abū ʿĪsā, Radd ʿalā al-thalāth firaq min al-Naṣārā, éd. et trad. D. Thomas, Anti-Christian Polemic in Early Islam, Cambridge UP, 1992 — [P] par relais : Intellectual Discourse (IIUM) https://journals.iium.edu.my/intdiscourse/index.php/id/article/download/1762/965/3449 ; muhammadanism.org http://muhammadanism.org/Trinity/al-warraq_trinity.pdf ; Husseini, thèse Birmingham 2011 https://etheses.bham.ac.uk//id/eprint/2799/1/Husseini_11_PhD.pdf
 - Auriol, Pierre, Scriptum super primum Sententiarum, d. 2, q. 3, éd. Friedman, Nielsen, Schabel, 2004, peterauriol.net (SCR-2-3.pdf) — [L] n. 51-104 ; n. 9 [leçon du premier passage, non recollationnée]
 - Bellarmin, Robert, De Christo, l. II, c. 7-8, Opera omnia, t. I — [L, OCR seul] https://archive.org/details/operaomnia01bell_0

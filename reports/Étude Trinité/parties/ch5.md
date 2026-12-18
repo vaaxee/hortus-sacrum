@@ -131,6 +131,7 @@ Ces réponses ne démontrent pas la génération : elles valent « *Trinitate po
 [^g5-5]: DR, RT 59 (1959), p. 36, n. 1 ; voir p. 35 (essence mesurante, *per se* non *a se*) et ST, *Renovatio* 9 (1974), pp. 460-461 (Annexe, T-5.G5) [L, OCR ; DR sans image] (dossier, note 19, B.2).
 
 <!-- BIBLIO:
+
 - Concile du Latran IV (1215), c. 2 Damnamus, DS 803-807 / DB 431-433 ; Denzinger latin, http://patristica.net/denzinger/ — [L]
 - Concile de Florence, bulle Cantate Domino (décret pour les Jacobites, 1442), DS 1331 / anc. 704 — [L] (texte intégral de DS 1330-1332 : Annexe, T-0.3)
 - Thomas d'Aquin, Summa theologiae I, q. 27, 32, 33, 39, 41, 42, corpusthomisticum.org, https://www.corpusthomisticum.org/sth1015.html et https://www.corpusthomisticum.org/sth1028.html — [L, texte électronique]

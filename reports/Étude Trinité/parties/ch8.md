@@ -155,6 +155,7 @@ R1 : *forma servi* ; R2 : *de Patre* ; R3 : exclusive ; R4 : appropriation.
 [^g8-6]: DF I, p. 71 (PDF 70) ; notes II, 58-59, DF II, pp. 21-22 [L, OCR ; même réserve]. Texte entier : Annexe, T-8.G2. Ce passage ne doit pas être cité hors de ce contexte.
 
 <!-- BIBLIO:
+
 - Augustin, De Trinitate I-II ; Contra Maximinum II — augustinus.it, https://www.augustinus.it/latino/trinita/trinita_01_libro.htm ; https://www.augustinus.it/latino/trinita/trinita_02_libro.htm ; https://www.augustinus.it/latino/contro_massimino/contro_massimino_2_libro.htm — [L]
 - Hilaire, De Trinitate IX, PL 10 — https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/9 — [L], non collationné sur image
 - Grégoire de Nazianze, Or. 30, PG 36 — http://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/De%20filio%20orat%2030.pdf — [L]

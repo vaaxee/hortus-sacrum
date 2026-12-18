@@ -139,6 +139,7 @@ Repris à la lumière de Guérard des Lauriers, ce jugement se précise ainsi. L
 [^g7-14]: CdC 3-4 (1980), n. 36, p. 41 [L, OCR] ; « Marie est co-Rédemptrice », [332] [L, HTML]. Annexe, T-7.G6 et T-7.G5.
 
 <!-- BIBLIO:
+
 - Concile de Sens (1140/1141), Capitula errorum Petri Abaelardi, Denz. 368 (num. récente 721), http://patristica.net/denzinger/ — [L, texte électronique ; non collationné sur Mansi]
 - VIe concile de Tolède (638), Denz. 491 ; XIe concile de Tolède (675), symbole, §§ 28-29, 44, 50-52, 54-55, Denz. 531-538, http://patristica.net/denzinger/ — [L, texte électronique]
 - Concile du Latran IV (1215), Firmiter — [P] ; Concile de Florence, Cantate Domino (décret pour les Jacobites), DS 1331 — [L] (texte intégral de DS 1330-1332 : Annexe, T-0.3)
