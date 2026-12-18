@@ -29,3 +29,11 @@ Un paragraphe d'explication, dans la voix de l'étude, qui fait ce qui s'appliqu
 - **Aucune citation nouvelle.** Aucune thèse nouvelle sur le fond. On ne change aucun verdict.
 - **Les degrés de certitude** restent tels qu'ils sont : probable, commun, certain, de foi.
 - **La longueur** n'est pas plafonnée, mais pas de délayage : chaque phrase doit apprendre quelque chose au lecteur. La prose suit le style de STYLE_BOSSUET.md.
+
+## 5. Gloses et extrapolations (décision du lecteur, 18 décembre 2026)
+
+Les gloses et les extrapolations sont permises, et même souhaitées. L'étude peut aller au-delà de la lettre d'un texte : en tirer les conséquences, le rapprocher d'autres textes, montrer où il mène, proposer une interprétation, donner des exemples.
+
+Deux conditions :
+- ce prolongement est dit au nom de l'étude (« on peut aller plus loin… », « l'étude en tire… »), jamais attribué à l'auteur cité ;
+- son degré de certitude est marqué (certain, probable, proposé par l'étude).
