@@ -26,11 +26,24 @@ def extract(t):
     m = re.search(r'<!-- BIBLIO.*?-->', t, re.S)
     d['BIBLIO'] = collections.Counter([m.group(0)] if m else [])
     return d
-a, b = extract(load(sys.argv[1])), extract(load(sys.argv[2]))
+import difflib
+def insertions_seules(old, new):
+    ow, nw = old.split(), new.split()
+    sm = difflib.SequenceMatcher(None, ow, nw, autojunk=False)
+    return all(op in ('equal', 'insert') for op, *_ in sm.get_opcodes())
+A_TXT, B_TXT = load(sys.argv[1]), load(sys.argv[2])
+a, b = extract(A_TXT), extract(B_TXT)
+# une note dont l'ancien texte se retrouve entier dans le nouveau (ajout d'une traduction) est conservée
+na, nb = body_notes(A_TXT), body_notes(B_TXT)
+for k in na:
+    if k in nb and na[k] != nb[k] and insertions_seules(na[k], nb[k]):
+        a['notes définies'][f'{k}: {na[k]}'] -= 1; b['notes définies'][f'{k}: {nb[k]}'] -= 1
+        print(f'  note {k} : ajout seulement (accepté)')
+a['notes définies'] += collections.Counter(); b['notes définies'] += collections.Counter()
 ok = True
 for k in a:
     lost = a[k] - b[k]; added = b[k] - a[k]
-    if lost or (added and k not in ('citations «»',)):
+    if lost or (added and k not in ('citations «»', 'blocs >')):
         ok = False
         print(f'== {k}')
         for x in lost: print('  PERDU   :', x[:160])

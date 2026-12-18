@@ -156,7 +156,10 @@ blockquote {
 }
 blockquote p { text-indent: 0 !important; }
 blockquote p + p { margin-top: 1.6mm; }
-blockquote p:first-child { color: #2b2623; }              /* texte original, en italique dans la source */
+blockquote p:first-child { color: #2b2623; }
+/* texte original (latin, grec…) : en rouge, la traduction restant à l'encre */
+blockquote p.orig, .orig { color: var(--rouge); }
+blockquote p.orig { font-size: 0.97em; }
 blockquote em em, blockquote i em { font-style: normal; }
 blockquote blockquote { margin-left: 4mm; }
 

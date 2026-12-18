@@ -167,6 +167,52 @@ def pretraiter(texte, stem, figs):
     return texte
 
 
+# ------------------------------------------------------------------ texte original en couleur
+_FRW = set("le la les des du une dans pour sur au aux ce cette elle nous pas qui il est et que".split())
+_OTH = set(("quod ad cum sed enim ergo autem ut sicut quia vel nec ab ex per sunt etiam igitur "
+            "non in est et esse quae qui hoc eius sive tamen nisi neque "
+            "the of and is that della che è degli il el los las del una "
+            "der die das und ist nicht ein eine zu den dem von").split())
+
+
+def _est_original(html_frag):
+    """Vrai si le fragment n'est pas en français (latin, grec, allemand, anglais, italien, espagnol)."""
+    t = re.sub(r"<[^>]+>", " ", html_frag)
+    if re.search(r"[\u0370-\u03ff\u1f00-\u1fff]{3,}", t):
+        return True
+    w = re.findall(r"[a-zàâäéèêëîïôöûüçòß]+", t.lower().replace("'", " ").replace("’", " "))
+    if len(w) < 1:
+        return False
+    fr = sum(x in _FRW for x in w) - 0.5 * sum(x in ("et", "est", "il", "que") for x in w)
+    oth = sum(x in _OTH for x in w) - 0.5 * sum(x in ("et", "est", "il", "in", "non") for x in w)
+    if re.search(r"[éèêàùç]", t) and fr >= oth:
+        return False
+    return oth > fr
+
+
+def marquer_originaux(h):
+    """Met en couleur le texte original (non français) des citations, sans toucher au texte :
+    paragraphes de blocs de citation, et « original » des couples « original » (« traduction »)."""
+    def bloc(m):
+        def par(pm):
+            attrs, corps = pm.group(1), pm.group(2)
+            nu = re.sub(r"<[^>]+>", "", corps).strip()
+            if nu.startswith("—") or not _est_original(corps):
+                return pm.group(0)
+            return f'<p class="orig"{attrs}>{corps}</p>'
+        return re.sub(r"<p([^>]*)>(.*?)</p>", par, m.group(0), flags=re.S)
+    h = re.sub(r"<blockquote>.*?</blockquote>", bloc, h, flags=re.S)
+
+    def couple(m):
+        orig = m.group(1)
+        if _est_original(orig) or not _est_original(m.group(3)):
+            if _est_original(orig):
+                return f'«<span class="orig">{orig}</span>»{m.group(2)}(«'
+        return m.group(0)
+    h = re.sub(r"«((?:(?!«|»|</?p\b).){1,1500}?)»([ \u00a0]?)\(«(?=((?:(?!»).){1,1500})»)", couple, h, flags=re.S)
+    return h
+
+
 # ------------------------------------------------------------------ post-traitement HTML
 def typo_fr(h):
     """Espaces fines insécables et apostrophes, sur les seuls nœuds texte (hors svg, script, style)."""
@@ -410,6 +456,7 @@ def main():
         h = notes_en_bas_de_page(h)
     h = sommaire(h)
     h = titres_courants(h)
+    h = marquer_originaux(h)
     h = typo_fr(h)
     h, info_ix = appareils_de_consultation(h, a.mode, [(os.path.splitext(os.path.basename(f))[0], textes[f]) for f in corps],
                                            next((textes[f] for f in appareil if "apparat" in os.path.basename(f)),

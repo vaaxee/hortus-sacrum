@@ -65,3 +65,13 @@ Ce n'est pas un pastiche : ni archaïsmes (« icelui », graphies du XVIIe sièc
 - Lancer `python3 outils/invariants.py AVANT APRES` : il doit répondre « OK : appareil intact » (les seuls
   écarts admis sont des citations « … » de la prose déplacées sans changement de lettre — à justifier).
 - Comparer le nombre de mots : égal ou moindre.
+
+## 5. Décisions du 18 décembre 2026
+
+- **Longueur.** La prose de l'étude peut croître de 5 % au plus par chapitre (hors traductions ajoutées), pour laisser à la période son mouvement.
+- **Traduction partout.** Toute citation, formule ou expression non française (latin, grec, allemand, italien, espagnol, anglais), dans le corps comme dans les notes, est suivie de sa traduction française. L'ordre reste : original d'abord, traduction ensuite.
+  - En ligne : « original » (« traduction ») ; pour un mot technique isolé (*suppositum*, *esse ad*…), traduction entre parenthèses à sa première occurrence dans le chapitre.
+  - En bloc : le paragraphe original, puis le paragraphe « traduction » — source.
+  - Une traduction publiée identifiée dans les notes de recherche est reprise ; sinon, la traduction est faite sur l'original donné, au plus près de la lettre, et marquée « (trad. de l'étude) » une fois par bloc ou par note.
+  - L'original n'est jamais retouché.
+- **Couleur.** À la composition, le texte original est imprimé en rouge (classe `orig`, posée par `build.py`), la traduction à l'encre. Aucun balisage n'est à écrire dans les sources.
