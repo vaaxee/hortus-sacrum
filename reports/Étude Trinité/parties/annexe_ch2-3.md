@@ -84,7 +84,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-2.11 — Cajetan, *In Iam*, q. 39, a. 1, n. VII-VIII (texte complet du dossier)
 
-*Source et statut :* Cajetan, *Commentaria in Iam*, éd. Léonine, t. IV, Rome, 1888, p. 397-398, https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt [L, OCR]. Texte et traduction du dossier 1 (fichier 01, § 1 (c)). Renvoi : ch. 2, § 2.4 ; ch. 3, § 3.4.
+*Source et statut :* Cajetan, *Commentaria in Iam*, éd. Léonine, t. IV, Rome, 1888, p. 397-398, https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt [L, OCR]. Texte et traduction du dossier 1 (fichier 01, § 1 (c)). Renvoi : ch. 2, § 2.4 ; ch. 3, § 3.5.
 
 > « VII. Ad evidentiam horum, scito quod, sicut in Deo, secundum rem sive in ordine reali, est una res non pure absoluta nec pure respectiva, nec mixta aut composita aut resultans ex utraque ; sed eminentissime et formaliter habens quod est respectivi (imo multarum rerum respectivarum) et quod est absoluti : ita in ordine formali seu rationum formalium, secundum se, non quoad nos loquendo, est in Deo unica ratio formalis, non pure absoluta nec pure respectiva, non pure communicabilis nec pure incommunicabilis ; sed eminentissime ac formaliter continens et quidquid absolutae perfectionis est, et quidquid trinitas respectiva exigit. Oportet autem sic esse, quia oportet cuilibet simplicissimae rei secundum se maxime uni, respondere unam adaequatam rationem formalem : alioquin non esset per se primo unum intelligibile a quovis intellectu. — Et confirmatur : quia Verbum Dei unicum tantum est. Constat enim verbum, si perfectum est, adaequare id cuius est.
 >
@@ -188,7 +188,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.12 — Cajetan, *In Iam*, q. 39, a. 1, n. IX-XII (texte complet du dossier : la cause équivoque)
 
-*Source et statut :* Cajetan, *Commentaria in Iam*, éd. Léonine, t. IV, Rome, 1888, p. 398, https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt [L, OCR seul ; appels de notes marginales de l'OCR conservés tels que le dossier les donne]. Texte et traduction du dossier 2 (fichier 09). Renvoi : ch. 2, § 2.4 ; ch. 3, § 3.4.
+*Source et statut :* Cajetan, *Commentaria in Iam*, éd. Léonine, t. IV, Rome, 1888, p. 398, https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt [L, OCR seul ; appels de notes marginales de l'OCR conservés tels que le dossier les donne]. Texte et traduction du dossier 2 (fichier 09). Renvoi : ch. 2, § 2.4 ; ch. 3, § 3.5.
 
 N. IX : « In responsione ad primum, adverte quod summa responsionis consistit in hoc, quod illa maxima non tenet ubi natura est absoluta, et suppositum respectivum : et hoc propter oppositionem relativam ». Puis :
 
