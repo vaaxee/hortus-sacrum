@@ -122,7 +122,7 @@ nav.sommaire a .toc-dots { flex: 1 1 auto; border-bottom: 0.7pt dotted var(--fil
 
 /* ------------------------------------------------------------ titres */
 h1, h2, h3, h4 { font-weight: 400; color: var(--rouge); hyphens: manual; text-align: left; }
-section.level1 > h1 { break-before: page; }
+section.level1, section.level1 > h1 { break-before: page; }   /* les deux : évite la page vide quand la page précédente est pleine (paged.js) */
 h1 {
   font-size: 19pt; line-height: 1.2;
   font-variant: small-caps; letter-spacing: 0.02em;
@@ -238,3 +238,55 @@ blockquote .footnote { font-size: 8.6pt; }
   .simple body, body.simple { max-width: 165mm; margin: 10mm auto; }
 }
 
+
+/* ------------------------------------------------------------ repères */
+.repere + p, .repere-partie + p { text-indent: 0; }
+
+/* ------------------------------------------------------------ sigles (liminaire, après la table) */
+section.sigles, section.sigles * { page: liminaire; }
+section.sigles h1::after { display: block; }
+h2.sigles-h { font-size: 11.5pt; margin: 6mm 0 2mm; }
+.sigles-note { font-style: italic; font-size: 9.5pt; color: var(--gris); margin-bottom: 1.5mm; }
+dl.sigles-dl {
+  display: grid; grid-template-columns: 24mm 1fr; column-gap: 4mm; row-gap: 0.8mm;
+  margin: 0; font-size: 9.8pt; line-height: 1.28;
+}
+dl.sigles-dl dt { color: var(--rouge); text-align: right; break-after: avoid; }
+dl.sigles-dl dd { margin: 0; text-align: left; hyphens: auto; }
+.sigles-amb { color: var(--gris); font-size: 9pt; }
+
+/* ------------------------------------------------------------ index (fin de l'appareil) */
+section.index { font-size: 9pt; line-height: 1.24; }
+section.index h1 { margin-bottom: 7mm; }
+.ix-intro { font-style: italic; color: var(--gris); text-align: left; margin-bottom: 3mm; font-size: 9pt; }
+h2.ix-h { font-size: 11pt; margin: 5mm 0 2mm; }
+.ix-liste { column-count: 2; column-gap: 7mm; column-fill: auto; }
+p.ix-e {
+  text-indent: -4mm !important; padding-left: 4mm; text-align: left; hyphens: none;
+  margin: 0 0 0.5mm; break-inside: avoid;
+}
+.ix-k { color: var(--encre); }
+.ix-r { white-space: nowrap; }
+.ix-p { font-variant-numeric: lining-nums; }
+p.ix-lettre {
+  font-variant: small-caps; color: var(--rouge); font-size: 10.5pt; text-indent: 0 !important;
+  margin: 2.4mm 0 0.8mm; break-after: avoid;
+}
+p.ix-lettre:first-child { margin-top: 0; }
+
+/* ------------------------------------------------------------ table des textes de l'annexe */
+section.table-annexe { font-size: 9.3pt; line-height: 1.25; }
+ul.tx-liste { list-style: none; padding: 0; margin: 0; }
+ul.tx-liste li { text-align: left; margin: 0 0 0.7mm; break-inside: avoid; }
+ul.tx-liste li.tx-groupe { margin: 3.5mm 0 1.2mm; font-variant: small-caps; letter-spacing: 0.02em; break-after: avoid; }
+ul.tx-liste li.tx-groupe a { color: var(--rouge); }
+ul.tx-liste a { display: flex; align-items: baseline; }
+ul.tx-liste .tx-n { flex: 0 0 15mm; color: var(--rouge); font-variant-numeric: lining-nums; }
+ul.tx-liste .toc-t { flex: 0 1 auto; padding-right: 1.5mm; }
+ul.tx-liste .tx-a { font-variant: small-caps; letter-spacing: 0.02em; }
+ul.tx-liste .toc-dots { flex: 1 1 auto; border-bottom: 0.7pt dotted var(--filet); min-width: 6mm; transform: translateY(-0.9mm); }
+.paged ul.tx-liste a::after {
+  content: target-counter(attr(href), page);
+  flex: 0 0 auto; padding-left: 1.5mm; min-width: 7mm; text-align: right; color: var(--encre);
+  font-variant: normal;
+}

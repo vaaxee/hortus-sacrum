@@ -36,13 +36,35 @@ const fs = require('fs');
       const total = pages.length;
       const dc = idx('debut-corps'), fc = idx('fin-corps');
       const da = idx('debut-appareil'), dx = idx('debut-annexes');
+      const ds = idx('debut-sigles'), di = idx('debut-index');
+      const dt = idx('debut-table-annexe');
       const finCorps = fc || (da ? da - 1 : (dx ? dx - 1 : total));
+      // pages par partie (fichier) : du titre de la partie au début de la suivante ;
+      // la dernière partie du corps s'arrête à fin-corps, la dernière de l'appareil avant
+      // l'index, la dernière de l'annexe à la fin du volume.
+      const marques = Array.from(document.querySelectorAll('.pagedjs_pages .repere-partie[id]'))
+        .map((el) => ({ id: el.id.replace(/^partie-/, ''), p: pages.indexOf(el.closest('.pagedjs_page')) + 1 }));
+      const premAnnexe = marques.find((m) => m.id.startsWith('annexe'));
+      const dtx = premAnnexe ? premAnnexe.p : null;
+      const bornes = [fc ? fc + 1 : null, di, dt, dtx, dx, total + 1].filter((x) => x);
+      const parPartie = {};
+      marques.forEach((m, i) => {
+        let fin = i + 1 < marques.length ? marques[i + 1].p : total + 1;
+        for (const b of bornes) if (b > m.p && b < fin) fin = b;
+        // une partie qui commence sur une page nouvelle : la suivante commence page fin
+        parPartie[m.id] = Math.max(1, fin - m.p);
+      });
       return {
         pages_total: total,
         pages_liminaires: dc ? dc - 1 : null,
+        pages_sigles: ds && dc ? dc - ds : 0,
         pages_corps: dc ? finCorps - dc + 1 : null,
         pages_appareil: da ? ((dx || total + 1) - da) : 0,
+        pages_index: di ? ((dx || total + 1) - di) : 0,
         pages_annexes: dx ? total - dx + 1 : 0,
+        pages_table_annexe: dt && dtx ? dtx - dt : 0,
+        pages_par_partie: parPartie,
+        index_folios: window.__indexStats || null,
         notes_debordantes: document.querySelectorAll('.pagedjs_footnote_area .footnote').length,
       };
     }));

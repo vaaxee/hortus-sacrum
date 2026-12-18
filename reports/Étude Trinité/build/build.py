@@ -31,7 +31,10 @@ import re
 import subprocess
 import sys
 
+import index_build as IX
+
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 ROOT = os.path.dirname(HERE)                       # …/reports/Étude Trinité
 OUTDIR = os.path.join(HERE, "out")
 
@@ -156,6 +159,9 @@ def pretraiter(texte, stem, figs):
     texte = re.sub(r"^[ \t]*\[\[SCHEMA:([^\]\s]+)\]\][ \t]*$", figs.figure, texte, flags=re.M)
     texte = re.sub(r"\[\[SCHEMA:([^\]\s]+)\]\]", figs.renvoi, texte)      # renvois au fil du texte
     texte = re.sub(r"\[\^([^\]\s]+)\]", lambda m: f"[^{stem}-{m.group(1)}]", texte)  # notes : ids uniques
+    # repère de partie (comptes de pages par fichier) : juste après le premier titre de niveau 1
+    texte = re.sub(r"^(#[ \t][^\n]*\n)", lambda m: m.group(1) + "\n```{=html}\n"
+                   f'<div class="repere-partie" id="partie-{stem}"></div>\n```\n', texte, count=1, flags=re.M)
     if not texte.endswith("\n"):
         texte += "\n"
     return texte
@@ -264,6 +270,61 @@ def titres_courants(h):
     return re.sub(r"<h1([^>]*)>(.*?)</h1>", court, h, flags=re.S)
 
 
+# ------------------------------------------------------------------ sigles, index, table de l'annexe
+def _entree_toc(href, titre, sous=""):
+    return (f'<li><a href="#{href}"><span class="toc-t">{titre}</span><span class="toc-dots"></span></a>{sous}</li>')
+
+
+def appareils_de_consultation(h, mode, textes_corps, apparat):
+    """Liste des sigles (après la table des matières), index du corps (fin de l'appareil, avant
+    l'annexe) et table des pièces de l'annexe. Index et table : mode paged seulement (folios)."""
+    info = {}
+    d, f = h.find('id="debut-corps"'), h.find('id="fin-corps"')
+    corps_html = h[d:f] if 0 <= d < f else ""
+    toc_ajouts = []
+    if mode == "paged":
+        h, ix = IX.indexer(h, textes_corps, apparat, avertir=lambda m: print("index :", m))
+        bloc = typo_fr(IX.html_index(ix))
+        info["index_entrees"] = {k: len(v) for k, v in ix.entrees.items()}
+        info["index_ancres"] = ix.n
+        if bloc:
+            # avant la page de partie de l'annexe (sinon en fin de volume)
+            m = re.search(r'<section id="[^"]*" class="level1 page-partie">', h)
+            k = m.start() if m else h.rfind("</body>")
+            h = h[:k] + bloc + "\n" + h[k:]
+            for sid, titre in (("index-des-auteurs", "Index des auteurs"), ("index-des-references", "Index des références"),
+                               ("index-des-notions", "Index des notions")):
+                if f'id="{sid}"' in bloc:
+                    toc_ajouts.append(_entree_toc(sid, titre))
+        auteurs = IX.auteurs_index(textes_corps, apparat, avertir=lambda m: None)
+        h, n = IX.table_annexe(h, auteurs)
+        if n:
+            info["table_annexe_pieces"] = n
+    sig = typo_fr(IX.html_sigles(textes_corps, apparat, corps_html))
+    k = h.find("</nav>")
+    if k >= 0:
+        h = h[:k + 6] + "\n" + sig + h[k + 6:]
+    # table des matières
+    nav_d = h.find('<nav class="sommaire"')
+    nav_f = h.find("</nav>", nav_d)
+    if nav_d >= 0:
+        nav = h[nav_d:nav_f]
+        m = re.search(r'<section id="([^"]*)" class="level1 page-partie">', h)
+        li = nav.rfind(f'<li><a href="#{m.group(1)}"') if m else -1
+        if 'id="table-des-textes-de-lannexe"' in h and li >= 0:
+            fin_a = nav.find("</a>", li) + 4
+            nav = nav[:fin_a] + '\n<ul>\n' + _entree_toc("table-des-textes-de-lannexe",
+                                                         "Table des textes de l’annexe") + "\n</ul>" + nav[fin_a:]
+        if toc_ajouts:
+            if li >= 0:
+                nav = nav[:li] + "\n".join(toc_ajouts) + "\n" + nav[li:]
+            else:
+                k2 = nav.rfind("</ul>")
+                nav = nav[:k2] + "\n".join(toc_ajouts) + "\n" + nav[k2:]
+        h = h[:nav_d] + nav + h[nav_f:]
+    return h, info
+
+
 # ------------------------------------------------------------------ compte de mots
 def mots(texte):
     t = re.sub(r"<!--.*?-->", "", texte, flags=re.S)
@@ -350,6 +411,13 @@ def main():
     h = sommaire(h)
     h = titres_courants(h)
     h = typo_fr(h)
+    h, info_ix = appareils_de_consultation(h, a.mode, [(os.path.splitext(os.path.basename(f))[0], textes[f]) for f in corps],
+                                           next((textes[f] for f in appareil if "apparat" in os.path.basename(f)),
+                                                "\n".join(textes[f] for f in appareil)))
+    stats.update(info_ix)
+    # pas de nœud texte blanc entre l'ouverture d'une section et son titre : paged.js le
+    # composerait seul sur une page avant le saut de page du titre (page blanche numérotée)
+    h = re.sub(r"(<section\b[^>]*>)\s+(?=<h[1-6]\b)", r"\1", h)
     open(html_path, "w", encoding="utf-8").write(h)
     print("HTML :", html_path)
     if a.html_only:
@@ -380,8 +448,9 @@ def main():
     print(f"Figures : {figs.n} ({', '.join(n for _, n in figs.liste)})")
     print("Mots par fichier :", ", ".join(f"{k} {v}" for k, v in stats["mots"].items()))
     print(f"Mots du corps (ch0-ch10) : {corps_mots}")
-    for k in ("pages_total", "pages_liminaires", "pages_corps", "pages_appareil", "pages_annexes",
-              "pages_corps_avec_liminaires"):
+    for k in ("pages_total", "pages_liminaires", "pages_sigles", "pages_corps", "pages_appareil", "pages_index",
+              "pages_annexes", "pages_table_annexe", "pages_corps_avec_liminaires", "pages_par_partie",
+              "index_entrees", "index_ancres", "index_folios"):
         if k in stats:
             print(f"{k} : {stats[k]}")
     json.dump(stats, open(os.path.join(OUTDIR, "stats.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
