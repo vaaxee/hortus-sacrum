@@ -1,0 +1,6 @@
+{
+  "name": "sources-anciennes",
+  "version": "0.1.0",
+  "description": "Recherche, téléchargement et OCR de sources anciennes sur archive.org (CLI officiel internetarchive, documents publics seulement) et sur isidore.co (répertoires listables).",
+  "author": { "name": "Étude Trinité" }
+}
