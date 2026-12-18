@@ -300,7 +300,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 >
 > « On peut énoncer brièvement cette différence ainsi : les autres catégories disent réalité en raison de la note propre de leur genre ; la relation, seulement en raison d'une autre note, distincte. […] Dès lors, chaque fois que la relation est une véritable raison réelle d'être, elle ne l'est pas parce qu'elle dit *ad aliquid* précisivement, mais parce qu'elle dit un *ad aliquid* qui a l'être dans le sujet même auquel il est attribué, plutôt que dans la seule appréhension de l'intellect. On distingue donc, dans la relation réelle, la note de la relation en tant que relation (*esse ad*) et la note qui est le titre ou la raison de sa réalité (*esse in*). » — Louis Billot, *De Deo uno et trino*, 5e éd., Rome, 1910, prolégomène à la q. 28, p. 383-384 [L]
 
-## T-2.12 — Chapitre 2 : citations brèves et analyses de la rédaction développée
+## T-2.12 — Dossier développé du chapitre 2 (version longue)
 
 *Statut :* paragraphes de la rédaction développée du chapitre, conservés ici sans changement pour ne rien perdre des citations brèves et des renvois du dossier ; les longues citations de cette rédaction figurent ci-dessus sous leur propre numéro, et les renvois internes « Annexe, T-… » ont été mis à la numérotation de la présente annexe. Les notes sont renumérotées (a2-n).
 
@@ -310,7 +310,7 @@ Le chapitre précédent a examiné la forme logique de la difficulté : l'axiome
 
 ##### Le compte des « éternels » : al-Warrāq
 
-La version la plus nette, parce que la plus arithmétique, est celle d'Abū ʿĪsā al-Warrāq (IXe siècle). Son traité contre la Trinité ne nous est accessible que par la traduction anglaise de D. Thomas, citée par relais ; tout ce qui suit est donc de statut partiel. Al-Warrāq s'adresse d'abord aux nestoriens et aux jacobites, qui disent la substance identique aux hypostases :
+La version la plus nette, parce que la plus arithmétique, est celle d'Abū ʿĪsā al-Warrāq (IXe siècle). Son traité contre la Trinité ne nous est accessible que par la traduction anglaise de D. Thomas, citée par relais ; tout ce qui suit est donc de statut partiel. Al-Warrāq s'adresse d'abord aux nestoriens et aux jacobites, qui disent la substance identique aux hypostases (texte du § 16 : T-2.1)[^a2-1].
 
 Le § 19 resserre l'argument en un dilemme : « Tell us about the differentiation between the hypostases. Is this due to the substance or to something else? If they say: It is due to the substance, then they have claimed that the substance is differentiated. And if they say: It is due to something else, then they have claimed that the hypostases are other than the substance » (« La différenciation des hypostases vient-elle de la substance ou d'autre chose ? Si de la substance, la substance est différenciée ; si d'autre chose, les hypostases sont autres que la substance »)[^a2-2]. Contre les melkites, qui tiennent la substance autre que les hypostases, le compte devient une addition : « …is one in substantiality and not in number. And if it is one thing and the hypostases three things in number, then three things in number and one thing in number are without a doubt four things » (« si elle est une chose, et les hypostases trois choses en nombre, trois choses en nombre et une chose en nombre font sans aucun doute quatre choses »)[^a2-3]. Selon le résumé que D. Thomas donne de l'ensemble, al-Warrāq « typically arrives at four eternals – the substance and the three hypostases » ; et dès qu'on attribue à chaque personne une propriété, le compte monte encore : « they postulate three properties in addition to the hypostases, so that there will be six eternal things » (« ils posent trois propriétés en plus des hypostases, de sorte qu'il y aura six choses éternelles », § 90)[^a2-4]. Le présupposé est explicite : tout ce qui est *autre que* se *compte avec*, et tout ce qui est éternel est une chose éternelle de plus.
 
@@ -434,7 +434,7 @@ L'objection se trouve ainsi *dissoute* dans sa forme arithmétique, mais *dépla
 
 
 
-## T-3.26 — Chapitre 3 : citations brèves et analyses de la rédaction développée
+## T-3.26 — Dossier développé du chapitre 3 (version longue)
 
 *Statut :* paragraphes de la rédaction développée du chapitre, conservés ici sans changement pour ne rien perdre des citations brèves et des renvois du dossier ; les longues citations de cette rédaction figurent ci-dessus sous leur propre numéro, et les renvois internes « Annexe, T-… » ont été mis à la numérotation de la présente annexe. Les notes sont renumérotées (a3-n).
 

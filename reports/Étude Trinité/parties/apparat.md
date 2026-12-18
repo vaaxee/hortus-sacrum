@@ -1,0 +1,408 @@
+# Appareil
+
+L'appareil comprend trois parties : la bibliographie des ouvrages effectivement consultés (A), le répertoire des textes en ligne (B) et le répertoire des documents restant à obtenir (C). La bibliographie est établie à partir des blocs BIBLIO des ch. 0 à 9, dédoublonnés ; les répertoires B et C complètent ces blocs par les notes de recherche (dossiers 01-08 et 09-14, le second primant en cas de conflit).
+
+Statuts : [L] lu en entier pour les lieux indiqués ; [P] lu en partie ; [I] repéré, non lu ; [A] à obtenir (introuvable ou inaccessible). « OCR seul » signale une lecture sur la couche texte, non collationnée ; « sur image » une collation sur la photographie de l'imprimé ; « texte électronique » une édition numérique sans image. Les chiffres entre parenthèses renvoient aux chapitres où l'ouvrage est utilisé.
+
+## A. Bibliographie des ouvrages consultés
+
+### I. Magistère
+
+*Enchiridion symbolorum* (Denzinger), texte latin à double numérotation (DS / DB), en ligne sur patristica.net [L pour les lieux cités, texte électronique ; fautes de transcription corrigées tacitement] (0-9). Lieux lus : symbole *Quicumque*, DS 75 ; XIe concile de Tolède (675), DS 525-532 / DB 275-281 ; concile de Reims (1148), DB 389-392 (sans numéro DS dans l'édition consultée) ; IVe concile du Latran (1215), c. 1 *Firmiter* et c. 2 *Damnamus*, DS 800, 803-807 / DB 431-433 (*Firmiter* [P] au ch. 7) ; IIe concile de Lyon, DS 850-851 ; concile de Florence, *Laetentur caeli* et *Cantate Domino*, DS 1300-1302, 1330-1332 (DS 1331 noté [P] aux ch. 5 et 7) ; Pie VI, *Auctorem fidei*, DS 2697-2698 ; concile du Vatican, *Dei Filius*, DS 3015-3017, 3041 ; DS 3225-3226.
+
+Concile de Sens (1140/1141), *Capitula errorum Petri Abaelardi*, Denz. 368 (num. récente 721) [L, texte électronique ; non collationné sur Mansi] (7).
+
+VIe concile de Tolède (638), Denz. 491 ; XIe concile de Tolède, §§ 28-29, 44, 50-52, 54-55, Denz. 531-538 [L, texte électronique] (7).
+
+Pie IX, bref *Eximiam tuam* au cardinal de Geissel, 15 juin 1857 (Denz. 1655 ; DS 2828), texte de vatican.va [L ; leçon « sinceraque » retenue contre « sincereque »] (6).
+
+Saint-Office, décrets du 13 janvier 1897 et déclaration du 2 juin 1927 sur 1 Jn 5, 7 (D 2198 anc.) [L, texte électronique] (8).
+
+### II. Traités scolastiques
+
+#### 1. Saint Thomas d'Aquin
+
+*Summa theologiae*, texte léonin, Corpus Thomisticum : I, q. 15-27, 27-43, 44-49 ; III, q. 2-15, 16-26 [L, texte électronique ; III, q. 3, a. 8 [P] ; I, q. 28, a. 3 lu en ligne, absent des notes] (0-8).
+
+*Summa contra Gentiles* IV, c. 8, 10, 14, 26, Corpus Thomisticum [L, texte électronique] (2, 3, 5, 7).
+
+*Quaestiones disputatae de potentia*, q. 8, a. 2, Corpus Thomisticum [L ; corps de l'article [P]] (1, 3).
+
+*Quaestiones disputatae de veritate*, q. 7, a. 3, Corpus Thomisticum [L] (7).
+
+*Scriptum super Sententiis* I, d. 31, q. 1, a. 2 et q. 2, a. 1, Corpus Thomisticum [L] (7).
+
+Commentaires bibliques (*Super Ioannem* 1, 5, 8, 10, 14, 17 ; *Super I ad Corinthios* ; *Super ad Philippenses* ; *Super ad Colossenses* ; *Super ad Hebraeos*), Corpus Thomisticum [L, texte électronique ; *Super Col.* par extraits ; *Super Heb.* [P]] (8).
+
+#### 2. Thomistes
+
+Jean Capréolus O.P., *Defensiones theologiae divi Thomae Aquinatis*, éd. C. Paban et Th. Pègues, t. I, Tours, Cattier, 1900 : I, d. 2, q. 3, pp. 150-164 ; I, d. 7, q. 1, pp. 270-280 [L, OCR seul ; OCR médiocre pour d. 7] (1-3, 5).
+
+Thomas de Vio Cajetan O.P., *Commentaria in Primam partem*, dans *S. Thomae Opera omnia*, éd. léonine, t. IV, Rome, 1888 : q. 28, a. 2-3 ; q. 39, a. 1, n. VII-XII ; q. 41, a. 5 ; q. 43, a. 3 [L, OCR seul ; q. 43, a. 3 [P]] (1-5, 7).
+
+François Silvestri de Ferrare O.P., *Commentaria in Summam contra Gentiles* IV, c. 13, n. V, transcription Vetera Novis [L ; non collationné sur l'imprimé] (5).
+
+Domingo Báñez O.P., *Scholastica commentaria in Primam partem*, Salamanque, 1584 : q. 28, a. 2-3 ; q. 41, a. 5, transcription Vetera Novis [L ; pagination non relevée ; leçon « secundum » corrigée en « fecundum »] (0, 1, 4, 5).
+
+Pedro de Ledesma O.P., *Tractatus de divina perfectione, infinitate et magnitudine*, Salamanque, 1596, q. 3, a. 2, pp. 99-100 [L, OCR Google Books seul, colonnes entremêlées] (4).
+
+Jean de Saint-Thomas O.P., *Cursus theologicus*, In Iam, disp. XII, a. 3 ; disp. XIII, a. 1 et 3 ; disp. XIV, a. 2, éd. Vivès, t. IV, Paris, 1884-1885, tapuscrit de l'exemplaire d'Indiana [L, sur image ; disp. XIV [P]] (1, 3, 4, 6).
+
+Jean-Baptiste Gonet O.P., *Clypeus theologiae thomisticae*, t. II, 1671, *De Trinitate*, disp. III, a. 1 [L, sur image] (3) ; *Manuale Thomistarum*, t. II, Bologne, 1681, tract. VI, c. II, pp. 20-21 [L, sur image ; [P] au ch. 4] (0, 1, 4).
+
+Pedro de Godoy O.P., *Disputationes theologicae in primam partem D. Thomae*, t. I, Venise, Hertz, 1696 [L, OCR seul] (3).
+
+Vincent Contenson O.P., *Theologia mentis et cordis*, t. I, éd. 1722, *De relationibus divinis*, specul. III, pp. 175-177 [L ; p. 175 sur image, le reste OCR seul] (4) ; même ouvrage, l. III, diss. II, c. I, éd. Vivès, Paris, 1875, t. I, pp. 315-316 [L, OCR seul] (5).
+
+Salmanticenses, *Cursus theologicus*, t. III, tract. VI *De SS. Trinitatis mysterio*, disp. V, dub. I ; disp. VI, éd. Palmé [P pour disp. V ; L, OCR seul pour disp. VI] (2, 4).
+
+Charles-René Billuart O.P., *Summa sancti Thomae hodiernis academiarum moribus accommodata*, éd. nova, Paris, Palmé, t. I : *De Deo*, diss. II, a. 3 ; *De Trinitate*, diss. prooem., a. 3 ; diss. I ; II, a. 2 ; III, a. 2-5 ; IV, a. 3-4 ; VI, a. 3-4 [L, OCR seul ; diss. III, a. 2 [P]] (2-8).
+
+#### 3. Jésuites
+
+Grégoire de Valence S.J., *Commentariorum theologicorum tomi quatuor*, t. I, 1619, disp. II, q. 2, punct. 4, col. 569-570 [L, sur image] (1).
+
+Gabriel Vázquez S.J., *Commentariorum ac disputationum in primam partem S. Thomae tomus secundus*, Ingolstadt, 1609, disp. 117, 120, 123 [L ; disp. 123, c. 2 sur image, le reste OCR seul] (1, 3).
+
+Robert Bellarmin S.J., *De Christo*, l. I, c. 4-19 ; l. II, c. 6-19, dans *Opera omnia*, t. I, Paris, Vivès, 1870 [L, OCR seul ; II, c. 14 et IV, c. 5 [P]] (2, 4-8).
+
+Francisco Suárez S.J., *De Trinitate*, l. II, c. 2 ; III, c. 4, 9-10 ; IV, c. 3-4, dans *Opera omnia*, éd. Vivès, t. I, Paris, 1856 [L ; IV, c. 3 et p. 609 sur image, le reste OCR seul] (1, 3-5) ; *Disputationes metaphysicae*, disp. 7, éd. numérique S. Castellote et M. Renemann [L pour les sections citées] (3).
+
+Martin Becanus S.J., *Tractatus de Deo et attributis divinis*, 1620, c. 1, q. 1, n. 5-6, pp. 3-4 [L, sur image] (1).
+
+Diego Ruiz de Montoya S.J., *Commentaria ac disputationes in primam partem S. Thomae de Trinitate*, Lyon, 1625, disp. XV ; disp. 29-30 [L ; disp. 29-30 OCR seul] (1, 4).
+
+Francisco de Lugo S.J., *Theologia scholastica in 1. p. D. Thomae*, l. II *De Deo trino*, Lyon, 1647, disp. XI, c. 1-3, pp. 719-722 [L, OCR seul] (4).
+
+Rodrigo de Arriaga S.J., *Disputationum theologicarum in primam partem D. Thomae tomi duo*, t. I, éd. 1669, disp. XLII, sect. I, pp. 439-441 [L, OCR seul] (0, 3).
+
+Denis Pétau S.J., *Dogmata theologica*, *De Trinitate*, éd. Fournials, Paris, Vivès, 1865 : t. II (l. II, c. 2-5 ; l. III, c. 10) ; t. III (l. VI, c. 11 ; l. VIII, c. 1 et 6) [L pour III, c. 10 et VIII, c. 6 ; P pour le reste ; OCR seul, grec à collationner] (5-8).
+
+Jacques Platel S.J., *Synopsis totius cursus theologici*, Douai, 1694, p. I, c. 1, § 2, pp. 29-32 [L ; p. 31 sur image] (1, 3).
+
+Domenico Viva S.J., *Cursus theologicus ad usum tyronum*, Pars I, 1726, disp. V, prooem., p. 122 [L, OCR seul] (1).
+
+#### 4. Scotistes
+
+Jean Duns Scot O.F.M., *Ordinatio* I, d. 2, p. 2, q. 1-4 (n. 389-417) ; d. 5 ; d. 8, p. 1, q. 4, éd. Vaticane, texte du Logic Museum [L pour les numéros cités] (0, 1, 3).
+
+Claude Frassen O.F.M., *Scotus Academicus*, t. III, tract. I, disp. I, a. I, q. II-IV, transcription scholathomistica.com [L] (0, 1).
+
+Franciscus Henno O.F.M. Rec., *Theologia dogmatica, moralis et scholastica*, t. I, Venise, Bortoli, 1719 : *De Deo uno*, disp. II, q. II, concl. III, pp. 15-17 ; *De Deo trino*, disp. I-II [L ; pp. 15-16 sur image, p. 17 et *De Deo trino* OCR seul, pagination approximative] (1-3).
+
+#### 5. Autres scolastiques
+
+Pierre Auriol O.F.M., *Scriptum super primum Sententiarum*, d. 2, q. 3, éd. électronique R. L. Friedman, L. O. Nielsen et C. Schabel, 2004 (peterauriol.net) [L pour n. 51-104 ; n. 9-14 connus par une leçon non recollationnée] (1-3).
+
+Bonaventure, *Breviloquium* I, c. 6, dans *Tria opuscula*, Quaracchi, 3e éd., 1911, pp. 47-49 [L, OCR fortement dégradé] (7).
+
+Bartolomé de Torres, *Commentaria in 17 quaestiones primae partis S. Thomae : De ineffabili Trinitatis mysterio*, Venise, Giunta, 1588, q. 28, a. 3, pp. 67-68 [L, OCR Google Books seul] (1).
+
+Louis Habert, *Theologia dogmatica et moralis*, t. I, *De Deo Trino*, c. XII, éd. 1736 [L] (4).
+
+Honoré Tournely, *Praelectiones theologicae de mysterio SS. Trinitatis*, éd. 1731, pp. 10-13, 80-81, 134-136 [L, OCR seul] (0, 1, 4).
+
+### III. Néoscolastiques et manuels
+
+Joseph Kleutgen S.J., *Die Theologie der Vorzeit*, t. I, 2e éd., Münster, Theissing, 1867, n. 250-256, pp. 397-406 [L, OCR seul] (2, 3, 6).
+
+Jean-Baptiste Franzelin S.J., *Tractatus de Deo Trino secundum personas*, 4e éd., Rome, Propaganda, 1895 : th. III, IV, VII, XI-XIII, XV, XX-XXI, XXIV-XXV, XXXIII, XLV-XLVII [L pour th. XII, XIII §§ I-II, XV, XX-XXI, XXIV, XLV ; P pour les autres ; OCR seul] (1, 3-8) ; *Tractatus de Verbo incarnato*, éd. 1893, th. XLII [L pour les formules citées] (8).
+
+Matthias Joseph Scheeben, *Handbuch der katholischen Dogmatik*, t. I, Fribourg-en-Brisgau, Herder, 1873, n. 908 [L, OCR seul] (6) ; *Die Mysterien des Christenthums*, 2e éd. (L. Küpper), Fribourg, Herder, 1898, §§ 6-7, 13 [L ; p. 26 sur image] (6) ; *La Dogmatique*, trad. P. Bélet, t. II, § 125, n. 1071-1077, pp. 716-720 [P ; traduction seule, allemand non collationné] (7).
+
+Hugo Hurter S.J., *Theologiae dogmaticae compendium*, t. II, 1900, n. 537 [L, OCR seul] (6).
+
+Laurent Janssens O.S.B., *Summa theologica ad modum commentarii in Aquinatis Summam*, t. III *De Deo Trino*, Fribourg, Herder, 1900 [L, OCR seul] (1, 6).
+
+Théodore de Régnon, *Études de théologie positive sur la Sainte Trinité*, t. IV (3e série, II), 1898, Étude XXVII, pp. 521-536 [P, OCR seul] (7).
+
+Louis Billot S.J., *De Deo uno et trino*, 5e éd., Prato-Rome, 1910 : prolégomène à la q. 28 ; th. V-VIII, XI-XII, XXXIII (énoncé), XXXIX ; *Epilogus* [L ; th. XXXIII [P] ; dans la th. VIII, l'OCR porte « E et E' », lecture R, R' retenue] (0-6).
+
+Édouard Hugon O.P., *Le mystère de la Très Sainte Trinité*, 5e éd., Paris, Téqui [P] (6).
+
+Christian Pesch S.J., *Praelectiones dogmaticae*, t. II, 5e-6e éd., Fribourg-en-Brisgau, Herder, 1925, n. 494-504, 631, prop. LXXXIII [L, OCR seul] (0, 1, 3-6).
+
+Réginald Garrigou-Lagrange O.P., *De Deo Trino et Creatore*, Turin-Paris, Marietti-Desclée, 1943 [L ; pp. 89, 95-96, 206 sur image (isidore.co), le reste OCR ; auteur sous droits, citations brèves] (0-4, 6).
+
+José Dalmau S.J., *Sacrae Theologiae Summa* II, *De Deo uno et trino*, Madrid, BAC, 4e éd., 1964, th. 30, n. 508 [L ; sous droits, citation brève] (6).
+
+Emmanuel Doronzo O.M.I., *Theologia dogmatica*, vol. II, Washington, 1968 [L ; sous droits, citations brèves] (3, 4, 6).
+
+### IV. Exégètes (Pères commentateurs compris)
+
+Augustin, *De Trinitate* I-II ; *Contra Maximinum* II, texte d'augustinus.it [L] (8).
+
+Hilaire de Poitiers, *De Trinitate* IX, PL 10, texte de Wikisource latin [L ; non collationné sur image] (8).
+
+Grégoire de Nazianze, *Discours* 30, PG 36, PDF de la Patrologie grecque [L ; traduction française faite sur le grec] (8).
+
+Juan Maldonado (Maldonat), *Commentarii in quatuor Evangelistas*, éd. Mayence, 1840-1844, t. IV-V [L/P, OCR seul] (7, 8).
+
+Cornelius a Lapide, *Commentaria in Scripturam Sacram*, éd. Vivès, t. V (Proverbes), XVI (Jean), XIX (Colossiens), XXI (Apocalypse) [L ; Pr 8 [P] ; OCR seul] (8).
+
+Guillaume Estius, *In omnes D. Pauli epistolas commentarii*, t. I-II [L/P, OCR seul] (8).
+
+Joseph Knabenbauer, *Commentarius in Evangelium secundum Marcum* ; *In Ioannem* (1898) [L, OCR seul] ; *Commentarii in S. Pauli epistolas ad Ephesios, Philippenses et Colossenses* [P, OCR seul] (8).
+
+Rudolf Cornely, *Commentarius in S. Pauli priorem epistolam ad Corinthios* [L, OCR seul] (8).
+
+### V. Littérature adverse
+
+#### 1. Sociniens, antitrinitaires et auteurs protestants
+
+Johann Crell, *De uno Deo Patre*, l. II, sect. 1, c. 3, dans *Opera*, t. IV, [Amsterdam], 1668, p. 91 [L, sur image] (1) ; trad. anglaise *The Two Books of John Crellius Francus, touching One God the Father*, Londres, 1665 [L pour l'anglais ; latin de 1631 non vu] (2, 4-8).
+
+Andreas Wissowatius, lettre à Boineburg (1665), et G. W. Leibniz, *Defensio Trinitatis per nova reperta logica* (1669), dans *Die philosophischen Schriften*, éd. C. I. Gerhardt, t. IV, pp. 111-125 [L] (1, 5, 7, 8).
+
+Jean Calvin, *Institutio christianae religionis* (1559), I, 13, §§ 23-26, éd. A. Tholuck, t. I, pp. 105-109 [L, OCR seul ; grec altéré] (5, 8).
+
+*Doit-on croire à la Trinité ?*, Watch Tower, 1989, pp. 16-20 [P] (8).
+
+#### 2. Auteurs musulmans
+
+Abū ʿĪsā al-Warrāq, *Radd ʿalā al-thalāth firaq min al-Naṣārā*, éd. et trad. D. Thomas, *Anti-Christian Polemic in Early Islam*, Cambridge UP, 1992, §§ 16, 19, 90, 129 [P, par relais : *Intellectual Discourse* (IIUM), muhammadanism.org, extrait IVP, thèse Husseini] (2-6).
+
+Al-Kindī, d'après la réfutation de Yaḥyā ibn ʿAdī, trad. espagnole, *Anales del Seminario de Historia de la Filosofía* 23 (2006), pp. 75-97 [P] (3).
+
+Al-Nāshiʾ et al-Bāqillānī (*Kitāb al-Tamhīd*, ch. 4, § 8), dans D. Thomas, *Christian Doctrines in Islamic Theology*, Leyde, Brill, 2008 [P] (6, 7).
+
+ʿAbd al-Jabbār, d'après S. Husseini, thèse, Birmingham, 2011, p. 257 [P] (5).
+
+Ibn Taymiyya, *al-Jawāb al-ṣaḥīḥ*, abrégé anglais (Islamhouse) [P] (7).
+
+Ṣāliḥ b. al-Ḥusayn al-Jaʿfarī, *Takhjīl*, d'après Nasiłowski et Sarrió Cucarella, *Islamochristiana* 42 (2016) [P, par relais] (7).
+
+Mohammed Hijab et W. L. Craig, débat « Is the Trinity coherent? », 20 septembre 2024, transcription automatique [P, fiabilité moyenne] (5, 7).
+
+Jake Brancatella, *Testing the Trinity*, diapositives, Sapience Institute, 1er avril 2022 [L] (5-7).
+
+#### 3. Auteurs juifs
+
+Saadia Gaon, *Kitāb al-Amānāt wa-l-Iʿtiqādāt*, traité II, 5-7, trad. S. Rosenblatt, Yale UP, 1948 [P, fragments] (6, 7).
+
+Ḥasdai Crescas, *Bittul ʿiqqarei ha-Notsrim*, trad. D. J. Lasker, SUNY, 1992, ch. 3, pp. 37-40 [I, cité par TheTorah.com] (5).
+
+#### 4. Rationalistes
+
+Pierre Bayle, *Dictionnaire historique et critique*, art. « Pyrrhon », rem. B, 11e éd., 1820, texte de Wikisource [L pour le passage] (1).
+
+Immanuel Kant, *Der Streit der Facultäten*, 1798, I, Anhang, Projekt Gutenberg-DE [L pour le passage] (6).
+
+#### 5. Philosophie analytique
+
+Richard Cartwright, « On the Logical Problem of the Trinity », *Philosophical Essays*, 1987, pp. 187-200 [L] (1).
+
+Christopher Hughes, *On a Complex Theory of a Simple God*, Cornell UP, 1989, ch. 6 [P, fragments ; non cité] (3).
+
+William Lane Craig et J. P. Moreland, *Philosophical Foundations for a Christian Worldview*, IVP, 2003, ch. 29 (texte en ligne) [P] (4).
+
+Dale Tuggy, « The Unfinished Business of Trinitarian Theorizing », *Religious Studies* 39/2 (2003), preprint [P] (4).
+
+Brian Leftow, « A Latin Trinity », *Faith and Philosophy* 21/3 (2004) [L] (6).
+
+William Hasker, *Metaphysics and the Tri-Personal God*, Oxford UP, 2013, ch. 7, pp. 59-61 [L ; exemplaire déposé par un tiers, citation brève] (3).
+
+R. T. Mullins, « Simply Impossible », *Journal of Reformed Theology* 7 (2013), pp. 181-203 [P] (3, 7) ; « Hasker on the Divine Processions of the Trinitarian Persons », *European Journal for Philosophy of Religion* 9 (2017), pp. 181-216 [P] (5, 6) ; « Trinity, Subordination, and Heresy: A Reply to Mark Edwards », *TheoLogica* [P] (5).
+
+William Lane Craig, « Is God the Son Begotten in His Divine Nature? », *TheoLogica* (2019), pp. 22-32 [L] (4-6).
+
+John-Mark L. Miravalle, « Taking the Transitivity of Identity Seriously », *Journal of Analytic Theology* 13 (2025), pp. 110-126 [L] (3).
+
+### VI. Études secondaires et relais
+
+David Thomas, *Anti-Christian Polemic in Early Islam* (1992) et *Christian Doctrines in Islamic Theology* (2008) : éditions connues seulement par relais (voir V, 2) [P].
+
+Article d'*Intellectual Discourse* (IIUM) citant al-Warrāq, § 16 [P, relais] (2).
+
+Samir Husseini, thèse de doctorat, Université de Birmingham, 2011 [P, relais] (2, 5).
+
+TheTorah.com, « The Trinity and Medieval Jewish and Muslim Critiques » (relais pour Crescas, al-Jaʿfarī et D. J. Lasker, 1977) [I/P] (5, 7).
+
+Christian B. Wagner, « The Logical Problem of the Trinity: Brief Considerations », 4 juin 2025 [L ; ne traite pas l'aséité] (5).
+
+## B. Répertoire des textes en ligne
+
+Les liens ci-dessous sont ceux des blocs BIBLIO et des notes de recherche ; seuls sont retenus ceux qui donnent accès à un ouvrage identifié. Les numérisations repérées mais non dépouillées sont signalées [I].
+
+### 1. Magistère
+
+| Ouvrage | Lien |
+|---|---|
+| Denzinger, *Enchiridion symbolorum* (latin, DS / DB) | http://patristica.net/denzinger/enchiridion-symbolorum.html |
+| Pie IX, *Eximiam tuam* (1857) | http://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-eximiam-tuam-15-iunii-1857.html |
+| *Acta et decreta* du concile provincial de Cologne (1860) [I] | https://archive.org/details/bub_gb_r_3DjkygTgEC |
+
+### 2. Saint Thomas d'Aquin (Corpus Thomisticum)
+
+| Ouvrage | Lien |
+|---|---|
+| *Summa theologiae* I, q. 15-27 | https://www.corpusthomisticum.org/sth1015.html |
+| *Summa theologiae* I, q. 28-43 | https://www.corpusthomisticum.org/sth1028.html |
+| *Summa theologiae* I, q. 44-49 | https://www.corpusthomisticum.org/sth1044.html |
+| *Summa theologiae* III, q. 2-15 | https://www.corpusthomisticum.org/sth4002.html |
+| *Summa theologiae* III, q. 16-26 | https://www.corpusthomisticum.org/sth4016.html |
+| *Summa contra Gentiles* IV | https://www.corpusthomisticum.org/scg4001.html |
+| *De potentia*, q. 7-10 | https://www.corpusthomisticum.org/qdp8.html |
+| *De veritate*, q. 5-7 | https://www.corpusthomisticum.org/qdv05.html |
+| *Super Sententiis* I, d. 26-32 ; d. 33-34 | https://www.corpusthomisticum.org/snp1026.html ; https://www.corpusthomisticum.org/snp1033.html |
+| *Super Ioannem* 1 ; 5 ; 7-10 ; 13-17 | https://www.corpusthomisticum.org/cih01.html ; https://www.corpusthomisticum.org/cih05.html ; https://www.corpusthomisticum.org/cih07.html ; https://www.corpusthomisticum.org/cih13.html |
+| *Super I ad Corinthios* (deux recensions) | https://www.corpusthomisticum.org/c1r.html ; https://www.corpusthomisticum.org/c1v.html |
+| *Super ad Philippenses* | https://www.corpusthomisticum.org/cpl.html |
+| *Super ad Colossenses* | https://www.corpusthomisticum.org/ccl.html |
+| *Super ad Hebraeos* | https://www.corpusthomisticum.org/che01.html |
+
+### 3. Scolastiques
+
+| Ouvrage | Lien |
+|---|---|
+| Scot, *Ordinatio* I (index) | https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I |
+| Scot, *Ordinatio* I, d. 2, p. 2, q. 1 ; q. 4 (n. 377-387 ; 388-395 ; 411-417) | https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D2/P2Q1 ; https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D2/P2Q4H ; https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D2/P2Q4I ; https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D2/P2Q4J |
+| Scot, *Ordinatio* I, d. 5 ; d. 8, q. 4 ; d. 26 | https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D5 ; https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D8/Q4 ; https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D26 |
+| Auriol, *Scriptum* I, d. 2, q. 3 | https://www.peterauriol.net/auriol-pdf/SCR-2-3.pdf |
+| Bonaventure, *In I Sententiarum* (latin de Quaracchi et anglais) [P] | https://bonaventure.wrootpress.com/browse/1 |
+| Bonaventure, *Tria opuscula* (*Breviloquium*) | https://archive.org/details/triaopusculaseraphici3ed |
+| Ockham, *Summa logicae* III-1, c. 16 ; II, c. 27 | https://www.logicmuseum.com/wiki/Authors/Ockham/Summa_Logicae/Book_III-1/Chapter_16 ; https://www.logicmuseum.com/wiki/Authors/Ockham/Summa_Logicae/Book_II/Chapter_27 |
+| Capréolus, *Defensiones*, t. I ; t. II | https://archive.org/details/defensionestheol01capr ; https://archive.org/details/defensionestheol02capr |
+| Cajetan, dans *S. Thomae Opera omnia*, éd. léonine, t. IV | https://archive.org/details/operaomniaiussui04thom |
+| Cajetan, *In Primam partem*, transcription | https://veteranovis.org/works/caietani-commentaria-in-primam-partem |
+| Ferrarais, *In Contra Gentiles* IV (c. 10-13) | https://veteranovis.org/works/ferrariensis-commentaria-in-contra-gentiles-liber-quartus?sec=8392 |
+| Báñez, *Scholastica commentaria*, q. 28 ; q. 39 ; q. 41 | https://veteranovis.org/works/scholastica-commentaria-in-primam-partem?sec=36754 ; https://veteranovis.org/works/scholastica-commentaria-in-primam-partem?sec=36765 ; https://veteranovis.org/works/scholastica-commentaria-in-primam-partem?sec=36767 |
+| Báñez, éd. de Salamanque, 1584 (images) | https://archive.org/details/bub_gb_zfg5aTxA5AEC |
+| Bartolomé de Torres, *Commentaria*, Venise, 1588 | https://books.google.com/books?id=PK9oOBg5-wMC&pg=PA67 |
+| Pedro de Ledesma, *De divina perfectione*, 1596 | https://books.google.com/books?id=SqNuoHriM0YC&pg=PA100 |
+| Grégoire de Valence, *Commentariorum theologicorum* t. I (1619) | https://archive.org/details/bub_gb_a-_csgiBs6gC |
+| Vázquez, *In primam partem* t. II (Ingolstadt, 1609) | https://www.digitale-sammlungen.de/view/bsb10325801 |
+| Vázquez, même tome, autre exemplaire (Biscaye) [I] | https://liburutegibiltegi.bizkaia.eus/handle/20.500.11938/71825 |
+| Suárez, *Opera omnia*, éd. Vivès, t. I (*De Trinitate*) | https://archive.org/details/rpfranciscisuare01suar ; doublon : https://archive.org/details/rpfranciscisuare01su |
+| Suárez, *Disputationes metaphysicae* 7 et 47 (éd. Castellote-Renemann) | https://homepage.ruhr-uni-bochum.de/Michael.Renemann/suarez/DM_Disp_07.pdf ; https://homepage.ruhr-uni-bochum.de/Michael.Renemann/suarez/DM_Disp_47.pdf |
+| Bellarmin, *Opera omnia*, t. I (*De Christo*) | https://archive.org/details/operaomnia01bell_0 |
+| Becanus, *Tractatus de Deo et attributis divinis* (1620) | https://archive.org/details/bub_gb_YXCzlyDsj9UC |
+| Ruiz de Montoya, *De Trinitate* (Lyon, 1625) | https://www.digitale-sammlungen.de/view/bsb10325674 (disp. XV : ?page=173 ; disp. 29-30 : ?page=280) |
+| Francisco de Lugo, *Theologia scholastica* (1647) | https://archive.org/details/bub_gb_BImUA5Av020C |
+| Arriaga, *Disputationes theologicae*, t. I (1669) | https://archive.org/details/bub_gb_o0OLuGfV-4cC |
+| Godoy, *Disputationes theologicae*, t. I (1696) | https://archive.org/details/bub_gb_cusiXxSJcDkC |
+| Jean de Saint-Thomas, *Cursus theologicus* (éd. Vivès, t. IV) | https://archive.org/details/CursusTheologicus |
+| Gonet, *Clypeus*, t. II (1671) | https://archive.org/details/bub_gb_ZLcGH8GZYVgC |
+| Gonet, *Clypeus*, éd. Vivès, t. I seul [I] | https://archive.org/details/clypeustheologia01gone |
+| Gonet, *Manuale Thomistarum*, t. II (1681) | https://archive.org/details/bub_gb_FpBVYHDVbVsC |
+| Contenson, *Theologia mentis et cordis* (éd. 1722 ; éd. Vivès 1875) | https://archive.org/details/bub_gb_FMiJimvKjGUC ; https://archive.org/details/theologiamentise0001vinc |
+| Salmanticenses, *Cursus theologicus*, t. III | https://archive.org/details/collegiisalmanti03anto |
+| Billuart, *Summa sancti Thomae*, t. I ; t. II | https://archive.org/details/summasanctithoma01bill ; https://archive.org/details/summasanctithoma02bill |
+| Billuart, *Summa Summae* (transcription) | https://scholathomistica.com/works/summa-summae-s-thomae-sive-compendium-theologiae?sec=1 |
+| Frassen, *Scotus Academicus* III, q. I-IV | https://scholathomistica.com/works/scotus-academicus-iii?sec=5797 ; ?sec=5798 ; ?sec=5799 ; ?sec=5800 |
+| Henno, *Theologia dogmatica*, t. I (1719) | https://archive.org/details/bub_gb_1D9JytRD3w4C |
+| Platel, *Synopsis* (Douai, 1694) | https://archive.org/details/bub_gb_V8laV1fFuk4C ; autre exemplaire [I] : https://archive.org/details/bub_gb_70zaqbAvAtwC |
+| Viva, *Cursus theologicus*, Pars I (1726) | https://archive.org/details/bub_gb_WwEBD9eqo8oC |
+| Habert, *Theologia dogmatica et moralis*, t. I (1736) ; *Compendium* (1751) [I] | https://archive.org/details/bub_gb__MEECOK0QtQC ; https://archive.org/details/bub_gb_WFRfSIhgSAcC |
+| Tournely, *De mysterio SS. Trinitatis* (éd. 1731 ; éd. 1755) | https://archive.org/details/bub_gb_mDsgHYmuzOoC ; https://archive.org/details/bub_gb_Fc7T7ze6u2YC |
+| Juénin, *Institutiones theologicae*, t. I (1736) [P] | https://archive.org/details/bub_gb_l0Lf_EGJZaYC |
+| Thomas de Charmes, *Theologia universa*, t. I (1845) [P] | https://archive.org/details/bub_gb_oV4iop_DXHYC |
+| *Theologia Wirceburgensis*, t. II (1852) [P] | https://archive.org/details/theologiadogmati0002unse |
+| Gotti, *Theologia scholastico-dogmatica*, tome trinitaire (1727) [P] | https://archive.org/details/bub_gb_ydt3s9HiNB8C |
+
+### 4. Néoscolastiques et manuels
+
+| Ouvrage | Lien |
+|---|---|
+| Kleutgen, *Die Theologie der Vorzeit*, t. I (MDZ) | https://www.digitale-sammlungen.de/view/bsb11774907?page=399 |
+| Franzelin, *De Deo Trino* (1895) | https://archive.org/details/tractatusdedeotr00joha |
+| Franzelin, *De Verbo incarnato* (1893) | https://archive.org/details/tractatusdeverbo0000unse |
+| Scheeben, *Handbuch* I (1873) | https://isidore.co/calibre/get/PDF/7733/ |
+| Scheeben, *Die Mysterien des Christenthums* (1898) | https://isidore.co/calibre/get/PDF/7737/ ; https://archive.org/details/DieMysterienDesChristenthums |
+| Scheeben, *La Dogmatique*, trad. Bélet | https://archive.org/details/lathologiedogm02sche |
+| Hurter, *Compendium*, t. II | https://archive.org/details/theologiaedogmat02hurt |
+| Janssens, *Summa theologica*, t. III | https://archive.org/details/summatheologicaa0003jans |
+| de Régnon, *Études de théologie positive*, t. I-IV | https://archive.org/details/tudesdetholo31rg ; https://archive.org/details/tudesdetholo02rg ; https://archive.org/details/tudesdetholo32rg |
+| Billot, *De Deo uno et trino*, 5e éd. (1910) | https://archive.org/details/dedeounoettrinoc00bill |
+| Billot, 7e éd. (1935), pour collation [I] | https://archive.org/details/dedeounoettrinoc0000bill |
+| Hugon, *Le mystère de la Très Sainte Trinité* | https://archive.org/details/hugon-trinite |
+| Hugon, *Tractatus dogmatici* I [I] | https://archive.org/details/tractatus-dogmatici-iii-hugon |
+| Pesch, *Praelectiones dogmaticae*, t. II | https://archive.org/details/praelectionesdog0002pesc |
+| Garrigou-Lagrange, *De Deo Trino et Creatore* (OCR ; image) | https://archive.org/details/GarrigouLagrangeLatin ; https://isidore.co/calibre/get/PDF/3084/ |
+| Dalmau, *Sacrae Theologiae Summa* II | https://isidore.co/calibre/get/PDF_OCR/7453/ |
+| Doronzo, *Theologia dogmatica* II | https://isidore.co/calibre/get/PDF_OCR/9643/ |
+| Lépicier, *Tractatus de Sanctissima Trinitate* (1902) [I] | https://archive.org/details/tractatusdesanct00lepi |
+| Paquet, *Disputationes theologicae… De Deo uno et trino* (1905) [I] | https://archive.org/details/disputationesthe00thom |
+| Pohle, *The Divine Trinity* (1912) [I] | https://archive.org/details/divinetrinitydog00pohluoft |
+| Tanquerey, *Synopsis theologiae dogmaticae* t. II (1907 ; 1921) [I] | https://archive.org/details/synopsis-theologiae-dogmaticae-ed.-11-t.-2-de-fide-1907 ; https://archive.org/details/synopsistheologi02tanq |
+| Van Noort, *Tractatus de Deo uno et trino* (1920) [I] | https://archive.org/details/tractatusdedeoun0000gvan |
+| Buonpensiere, *Commentaria in I P.*, q. 27-43 (1930) [I] | https://archive.org/details/commentariainips0000unse |
+
+### 5. Pères et exégètes
+
+| Ouvrage | Lien |
+|---|---|
+| Augustin, *De Trinitate* I ; II | https://www.augustinus.it/latino/trinita/trinita_01_libro.htm ; https://www.augustinus.it/latino/trinita/trinita_02_libro.htm |
+| Augustin, *Contra Maximinum* II | https://www.augustinus.it/latino/contro_massimino/contro_massimino_2_libro.htm |
+| Hilaire, *De Trinitate* IX | https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/9 |
+| Grégoire de Nazianze, *Discours* 30 (PG 36) | http://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/De%20filio%20orat%2030.pdf |
+| Maldonat, *Commentarii in quatuor Evangelistas* | https://archive.org/details/commentarii_in_quatuor_evangelistas_i-v_1668-joannis_maldonati |
+| Cornelius a Lapide, t. V, XVI, XIX, XXI | https://archive.org/details/commentariainscr05lapi_0 ; https://archive.org/details/commentariainscr16lapi ; https://archive.org/details/commentariainscr19lapi ; https://archive.org/details/commentariainscr21lapi |
+| Estius, *In omnes D. Pauli epistolas*, t. I ; t. II | https://archive.org/details/guilielmiestiii00estigoog ; https://archive.org/details/guilielmiestiii01estigoog |
+| Knabenbauer, *In Marcum* ; *In Ioannem* ; *In Eph., Phil., Col.* | https://archive.org/details/commentariusinq01knabgoog ; https://archive.org/details/commentariusinq00knabgoog ; https://archive.org/details/commentariusinsp0000iose |
+| Cornely, *In priorem ad Corinthios* | https://archive.org/details/commentariusins00corngoog |
+
+### 6. Littérature adverse
+
+| Ouvrage | Lien |
+|---|---|
+| Crell, *Opera*, t. IV (1668) | https://archive.org/details/ned-kbn-all-00001433-002 |
+| Crell, *The Two Books* (1665) | https://archive.org/details/THETWOBOOKSOFJOHNCRELLIUS ; texte EEBO : https://quod.lib.umich.edu/e/eebo2/A34958.0001.001?view=toc |
+| Réfutation de Crell, *De uno Deo, Patre, Filio ac Spiritu Sancto…* (1695), auteur non établi [I] | https://archive.org/details/ned-kbn-all-00005283-001 |
+| *Catéchisme de Raków* (1609 ; trad. T. Rees, Londres, 1818) [P ; non cité dans le corps] | https://archive.org/details/racoviancatechis00rees |
+| Wissowatius et Leibniz, dans Gerhardt IV | https://archive.org/details/11172345bsb |
+| Leibniz, *Essais de Théodicée*, Discours préliminaire | https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Discours_pr%C3%A9liminaire_de_la_conformit%C3%A9_de_la_foi_avec_la_raison |
+| Calvin, *Institutio*, éd. Tholuck | https://archive.org/details/joanniscalviniin01calv |
+| Bayle, *Dictionnaire*, art. « Pyrrhon » | https://fr.wikisource.org/wiki/Dictionnaire_historique_et_critique/11e_%C3%A9d.,_1820/Pyrrhon |
+| Kant, *Der Streit der Facultäten* | https://www.projekt-gutenberg.org/kant/streit/streit.html |
+| Watch Tower, *Doit-on croire à la Trinité ?* | https://wol.jw.org/fr/wol/d/r30/lp-f/1101989305 |
+| Al-Warrāq (relais) | https://journals.iium.edu.my/intdiscourse/index.php/id/article/download/1762/965/3449 ; http://muhammadanism.org/Trinity/al-warraq_trinity.pdf ; https://ivpress.org/Media/Default/Downloads/Excerpts-and-Samples/A0884-excerpt.pdf |
+| Al-Kindī, via Yaḥyā ibn ʿAdī | https://www.redalyc.org/pdf/3611/361133107006.pdf |
+| Saadia Gaon, trad. Rosenblatt | https://archive.org/details/saadiagaonbookof0000samu_c7j3 |
+| Husseini, thèse (relais pour al-Warrāq et ʿAbd al-Jabbār) | https://etheses.bham.ac.uk//id/eprint/2799/1/Husseini_11_PhD.pdf |
+| TheTorah.com (relais pour Crescas et al-Jaʿfarī) | https://www.thetorah.com/article/the-trinity-and-medieval-jewish-and-muslim-critiques |
+| Hijab et Craig, débat de 2024 | https://muslimcentral.com/mohammed-hijab-is-the-trinity-coherent-vs-dr-william-lane-craig |
+| Brancatella, *Testing the Trinity* | https://learn.sapienceinstitute.org/courses/testing-the-trinity-tradition-or-taught-by-jesus |
+| Cartwright, « On the Logical Problem of the Trinity » | https://andrewmbailey.com/trinity/Cartwright.html |
+| Hughes, *On a Complex Theory of a Simple God* (prêt) | https://archive.org/details/oncomplextheoryo00hugh |
+| Craig et Moreland, ch. 29 (texte en ligne) | https://www.reasonablefaith.org/writings/scholarly-articles/christian-doctrines/a-formulation-and-defense-of-the-doctrine-of-the-trinity |
+| Tuggy, « The Unfinished Business… » | https://trinities.org/dale/unfinished.pdf |
+| Leftow, « A Latin Trinity » | https://place.asburyseminary.edu/cgi/viewcontent.cgi?article=2267&context=faithandphilosophy |
+| Mullins, « Simply Impossible » (2013) | https://philarchive.org/archive/MULSIA-2 |
+| Mullins, article de 2017 ; réponse à M. Edwards | https://philpapers.org/archive/MULHOT-2.pdf ; https://ojs.uclouvain.be/index.php/theologica/article/download/52323/51073/79903 |
+| Craig, *TheoLogica* (2019) | https://ojs.uclouvain.be/index.php/theologica/article/download/16583/15603/29473 |
+| Miravalle, *Journal of Analytic Theology* (2025) | https://jat-ojs-baylor.tdl.org/jat/article/download/606/691 |
+| Wagner, « The Logical Problem of the Trinity » (2025) | https://www.christianbwagner.com/post/the-logical-problem-of-the-trinity-brief-considerations |
+
+## C. Documents restant à obtenir
+
+Les documents suivants n'ont pu être lus : ils sont introuvables en ligne, inaccessibles (prêt contrôlé, page de vérification, images non servies), ou seulement repérés. Aucune thèse ne leur est attribuée dans l'étude, sinon de seconde main et sous cette forme. La colonne de droite dit ce qu'on en attend, d'après les auteurs qui les citent (notes 09-14).
+
+| Document | Statut et recherches | Ce qui en est attendu |
+|---|---|---|
+| Diego Granado S.J., *Commentarii in primam partem*, t. III (*De Trinitate*), Pont-à-Mousson, 1624 (éd. de Séville, 1623) | [A] : notice BDCM sans objet numérique ; exemplaire de l'UNAM non numérisé ; volumes Google Books = autres parties ; fiches PRDL non dépouillées | Sa doctrine de la distinction de raison, de la perfection relative et du *principium quo*, citée par les Salmanticenses, Gonet et Godoy |
+| Joannes Paulus Nazarius O.P., *In Primam partem*, q. 28, controv. 2 | [A] : le volume IA de 1620 est le t. III | Le refus de la perfection relative, la spiration active, le *principium quo* (selon les Salmanticenses et Gonet) |
+| Antoine Goudin O.P., théologie | [A] : PRDL ne recense que la *Philosophia thomistica* | Un traité trinitaire thomiste du XVIIe siècle, non repéré |
+| Vincenzo Lodovico Gotti O.P., *Theologia scholastico-dogmatica*, éd. Venise, 1781, t. I-III | [I] : PDF de la Bibliothèque forale de Biscaye derrière un captcha ; seul le tome trinitaire de 1727 a été lu en partie (Dub. I, n. XLVII-XLIX) | Le reste du traité trinitaire, la pagination et le numéro du tome |
+| Bartolomé de Alarcón S.J., *Prima pars theologiae scholasticae*, Lyon, 1633, tract. V *De Trinitate*, disp. II | [I] : fiche PRDL (2 volumes) non ouverte | La « distinctio virtualis a modernis inventa » visée par Jean de Saint-Thomas, et la censure jésuite de la distinction formelle |
+| Luis de Molina S.J., *Commentaria in Primam partem*, q. 28, a. 3, disp. II-III | [A] : rien sur archive.org ; deux exemplaires Google Livres sans images accessibles | Sa réponse par l'identité adéquate, connue seulement par Ruiz de Montoya, et la censure de la distinction formelle « in fide parum tutam » rapportée par Godoy |
+| Charles Witasse, *Tractatus de SS. Trinitate* | [A] : le seul volume trouvé (1738) traite des sacrements | La lignée francophone du XVIIIe siècle à côté de Tournely |
+| Pierre Collet, *Institutiones theologicae* ; P.-G. Antoine, *Theologia universa speculativa* ; N. L'Herminier, *Summa theologiae* ; L. Bailly, *Theologia dogmatica et moralis* | [A] : aucune numérisation exploitable | Même attente ; Collet continue Tournely |
+| Melchior Cano O.P., leçons sur I, q. 28, a. 2 | [A] : référence nouvelle, signalée par Ledesma | Sa position sur la perfection relative, que Ledesma invoque |
+| Bartolomeo Mastri O.F.M. Conv., *Disputationes in I Sent.* | [A] : seul le livre III est sur IA | Le scotisme du XVIIe siècle sur la distinction formelle |
+| Pedro Hurtado de Mendoza S.J., *Disputationes metaphysicae*, disp. 6 | [A] | La distinction virtuelle intrinsèque (selon Godoy) |
+| Pedro de Godoy O.P., volume trinitaire de la *Prima pars* | [A] : seul le t. I (1696) est repéré | La suite de sa doxographie de la distinction virtuelle |
+| Card. J. Sáenz de Aguirre O.S.B., *S. Anselmi theologia* | [A] | La perfection relative (cité par Franzelin, th. XV) |
+| Zumel, Arrubal, Luis de Torres (Turrianus), Martinon, Jean de Portugal | [I] : références seules, non cherchées | Distinction de raison, perfection relative, *principium quo* (selon les Salmanticenses et Godoy) |
+| Jean Crell, *De uno Deo Patre*, Raków, 1631 (texte latin original) | [A] : seule l'édition des *Opera* (1668) et la traduction anglaise (1665) ont été lues | Collation du ch. LXI, l. II, et des chapitres cités d'après l'anglais |
+| Actes du concile provincial de Cologne (1860) | [I] : numérisation repérée sur archive.org, non ouverte | Le texte cité par Scheeben et Hurter contre les arguments günthériens |
+| P. Galtier S.J., *L'habitation en nous des trois Personnes* (1928) ; *De SS. Trinitate in se et in nobis* (1953) | [A] : prêt contrôlé, texte intégral vide | Le débat sur l'inhabitation propre (ch. 7) et sur la conscience des personnes (ch. 6) |
+| M.-T.-L. Penido, articles de la *Revue thomiste* (1930) et des *ETL* (1931) ; *Le rôle de l'analogie en théologie dogmatique* (1931) | [A] : notice Google Books seule | Le débat du XXe siècle sur la conscience des personnes divines (ch. 6) |
+| B. Froget O.P., *De l'habitation du Saint-Esprit dans les âmes justes* | [A] : aucun résultat sur archive.org | L'inhabitation (ch. 7) |
+| Fr. Diekamp, J.-M. Hervé, M. Daffara, L. Lercher, A. d'Alès (*De Deo trino*), Ch. Boyer | [A] : prêt contrôlé ou introuvables | Les manuels du XXe siècle sur la perfection relative et la conscience |
+| J. Kleutgen, *Institutiones theologicae*, vol. I (1881) ; F. Stentrup, traité de la Trinité | [A] | La suprarationalité du mystère (Hurter y renvoie) ; un traité jésuite de la fin du XIXe siècle |
+| Henri de Gand, *Summa*, a. 53-56 | [A] : exemplaire en prêt contrôlé | Les positions du XIIIe siècle discutées par Scot et Auriol |
+| Billot, *De Deo uno et trino*, 7e éd. (1935) | [I] : repéré, pour collation seulement | Vérification des numéros de thèses et des leçons de l'OCR |
+| Al-Warrāq, éd. et trad. D. Thomas (Cambridge, 1992) ; Ḥasdai Crescas, trad. Lasker (1992) ; texte d'Abélard condamné à Sens | [P] / [I] : connus par relais | Lecture directe des textes adverses cités de seconde main |
+| Collations sur image restant à faire | Torres (Google Books) ; Billuart, Vázquez, Ruiz, Lugo, Arriaga, Godoy, Contenson pp. 176-177 ; Pétau, Maldonat, a Lapide, Estius, Knabenbauer, Cornely (OCR seul) ; Auriol, n. 9-14 (leçon du premier passage) ; Jean de Saint-Thomas sur l'imprimé Vivès ou Solesmes | Confirmation des leçons citées « OCR seul » |
+| Lieux repérés non lus | Ruiz de Montoya, disp. IX-XI, XIV, XXXIV et disp. 30, sect. 7-8 ; Vázquez, disp. 120, c. 4-5 ; Torres, q. 28, a. 2 ; Tournely, articles sur les subsistances et existences relatives ; Henno, *De Deo trino* (pagination) ; lettre d'Agathon (colonne de Hardouin incertaine) ; Thomas, III, q. 3, a. 8 | Compléments aux ch. 1, 4, 5 et 7 |

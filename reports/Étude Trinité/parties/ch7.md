@@ -2,19 +2,19 @@
 
 Si le Père est puissance, le Fils sagesse et l'Esprit bonté, pourquoi trois plutôt que dix ? Si les trois n'ont qu'une volonté, le Fils s'envoie, s'obéit et se prie lui-même ; et pourquoi s'est-il incarné seul ? Le dossier complet des citations est en annexe (T-7.10).
 
-## 1. Les objections
+## 7.1 Les objections
 
 Sens condamne chez Abélard la répartition réelle de la triade : « *Quod Pater sit plena potentia, Filius quaedam potentia, Spiritus Sanctus nulla potentia* » (Denz. 368 [L])[^c7-1]. Al-Bāqillānī demande : « *Why do you deny that the hypostases are four?* » [P]. Ibn Taymiyya pose un dilemme : attributs, ils sont plus de trois et « *an attribute does not create* » ; essences, ce sont trois dieux [P]. Saint Thomas formule lui-même l'argument d'une infinité de processions (q. 30, a. 2, arg. 3) et le risque de l'appropriation (q. 39, a. 7, arg. 1).
 
 Sur l'unité de volonté, Crell juge « *impossible, that any one should be the Mediator of himself* » [L, anglais]. Sur l'Incarnation, Wissowatius conclut que la déité du Fils « *non est illa DEitas quae est in DEO Patre* » (arg. 7 [L]) ; Ibn Taymiyya, que l'uni au Christ serait le Père [P] ; al-Jaʿfarī parle de « *utmost contradiction* » [P] ; Mullins, d'« *an unactualized potential in God* » [P]. Hijab (« *necessary agreement* ») et Brancatella (indexicaux) ne visent que les modèles à trois volontés (Annexe, T-7.10, § 1).
 
-## 2. Les présupposés
+## 7.2 Les présupposés
 
 Ces objections présupposent que la distinction des personnes est du même ordre que celle des attributs, et que le nombre des personnes suit celui des perfections. Elles supposent aussi que mission, obéissance et prière sont des actes d'une volonté divine envers une autre, et que l'union hypostatique est une opération *ad extra* comme la création.
 
-## 3. Les réponses
+## 7.3 Les réponses
 
-### 3.1 L'appropriation et le nombre des personnes
+### 7.3.1 L'appropriation et le nombre des personnes
 
 La définition technique se lit dans le *De veritate* :
 
@@ -28,7 +28,7 @@ Le Commentaire des Sentences précise la différence : « *in personis est disti
 >
 > « Aucun attribut n'a d'origine réelle ni d'un autre attribut ni de l'essence : autrement il ne serait plus absolu (délié de relation), mais, procédant, il serait relatif à son principe de procession, et par là même il y aurait autant de relatifs réellement distincts entre eux, c'est-à-dire autant de personnes, que l'on compterait d'attributs. [...] Ce n'est donc pas seulement parce que les attributs sont réellement l'essence divine, mais parce qu'ils n'ont aucune origine réelle, ni de l'essence ni les uns des autres, et qu'ainsi "aucune opposition de relations ne fait obstacle", que l'essence considérée sous la raison formelle de n'importe quel attribut absolu est nécessairement une et non multipliable. » — Franzelin, *De Deo Trino*, th. XII, § I, pp. 187-188 [L, OCR seul]
 
-### 3.2 Une seule opération ; les missions
+### 7.3.2 Une seule opération ; les missions
 
 Florence enseigne que les trois sont « *non tria principia creaturae, sed unum principium* » (DS 1331). Créer convient à Dieu selon son essence ; les processions en sont pourtant les « *rationes* », « *inquantum includunt essentialia attributa* ». La vertu créatrice convient aux personnes « *ordine quodam* » : au Père « *ut ei qui non habet virtutem creandi ab alio* », au Fils « *per quem* » (q. 45, a. 6 et ad 2). Cela répond à al-Jaʿfarī. Franzelin tire des conciles l'axiome « *operationes non sunt hypostaticae sed naturales* » ; la lettre d'Agathon en déduit que trois volontés personnelles seraient « *absurdum [...] et profanum* » (th. XII, § II ; Annexe, T-7.7). Tolède XI a confessé la conséquence que l'objection croit ruineuse :
 
@@ -38,7 +38,7 @@ Florence enseigne que les trois sont « *non tria principia creaturae, sed unum 
 
 Saint Thomas (q. 43, a. 8) distingue les deux rapports signifiés par *mittere*. Comme principe de la personne envoyée, seul le Père envoie le Fils ; comme principe de l'effet temporel, « *tota Trinitas mittit personam missam* » (Annexe, T-7.4). La mission ne comporte de minoration que « *secundum imperium, aut secundum consilium* » ; en Dieu elle n'implique qu'une « *processionem originis ; quae est secundum aequalitatem* » (q. 43, a. 1 ad 1). Billuart, Pétau et Franzelin concordent (Annexe, T-7.10, § 3.3).
 
-### 3.3 L'obéissance et la prière
+### 7.3.3 L'obéissance et la prière
 
 La prière du Christ n'est pas l'acte d'une volonté divine envers une autre :
 
@@ -48,21 +48,21 @@ La prière du Christ n'est pas l'acte d'une volonté divine envers une autre :
 
 Dans le sens nestorien, le Christ ne s'obéit pas à lui-même ; il s'obéit « *secundum diversitatem naturarum* » (III, q. 20, a. 2 ; Tolède XI, § 50 : « *maior et minor seipso* »). Bellarmin applique la même règle à la médiation : le Christ est médiateur « *etiam sui ipsius, quatenus ipse Deus est* » (*De Christo* I, c. 17). Le Christ n'est pas « *filius totius Trinitatis, sicut nos* » (III, q. 23, a. 2 ad 2 ; Annexe, T-7.6).
 
-### 3.4 L'incarnation du seul Verbe
+### 7.3.4 L'incarnation du seul Verbe
 
 Tolède VI répond par avance : la Trinité a coopéré, mais le Fils seul a pris l'homme « *in singularitate personae, non in unitate divinae naturae* » (Denz. 491). Saint Thomas distingue l'acte, commun, et le terme, propre : « *Tres enim personae fecerunt ut humana natura uniretur uni personae filii* » (III, q. 3, a. 4). La nature est dite incarnée « *non quia sit incarnata in omnibus personis* », mais parce que rien ne manque à la personne incarnée (ad 2) ; Leibniz répond de même à Wissowatius. Maldonat, sur Jn 5, 19, oppose « *efficientem causam* » et « *terminum* » (Annexe, T-7.9). Franzelin en donne la raison : « *hoc habere naturam non est operatio effectrix, sed est hypostatica terminatio* », selon l'analogie de la cause formelle ; toute l'efficience y est « *Dei unius et trini* » ; l'hypostase est le sujet *quod*, la nature le principe *quo* (th. XII, § II ; Annexe, T-7.7). À Mullins, on répond que la possibilité d'une autre incarnation (III, q. 3, a. 5) est celle d'une puissance active commune, non d'une puissance passive. Le choix du Fils est une convenance : il est « *similitudo exemplaris totius creaturae* » (a. 8 [P]).
 
-### 3.5 L'inhabitation, question disputée
+### 7.3.5 L'inhabitation, question disputée
 
 Par la grâce, Dieu est dans l'âme « *sicut cognitum in cognoscente et amatum in amante* », « *sicut in templo suo* » ; la personne même est donnée « *ut ipsa divina persona fruatur* », et pourtant « *tota Trinitas inhabitat mentem* ». Les missions se distinguent par l'assimilation : au Fils par une « *sapida scientia* », à l'Esprit par la charité (q. 43, a. 3-5 ; Cajetan : « *Deus ipse attingitur* » ; Annexe, T-7.5). Pétau soutient, à titre de conjecture, un mode propre à l'Esprit, « *quasi forma [...] sanctificans* ». Il voit lui-même l'objection : il y aurait « *tot [...] hypostaticae conjunctiones, quot justi sunt homines* ». Franzelin le rejette, car seule une fonction hypostatique peut être propre ; il concède toutefois une « *peculiaris ratio [...] in radice* » (th. XLV-XLVII). De Régnon nie que le juste soit « fils de la Trinité », contre III, q. 23, a. 2 ad 2 (Annexe, T-7.8).
 
-## 4. Confrontation
+## 7.4 Confrontation
 
 Sur l'appropriation et les missions, Thomas, Bonaventure, Billuart et Franzelin s'accordent : seul l'usage du mot varie (« *diversimode locuti* », q. 43, a. 8). La solution de l'obéissance est christologique ; une « obéissance éternelle » selon une volonté divine distincte tomberait sous l'argument d'Agathon. Sur l'inhabitation, le principe de Franzelin commande sa critique de Pétau ; mais la thèse de Pétau a souvent été durcie, et Thomas admet une assimilation propre à chaque personne envoyée par des dons créés distincts (Annexe, T-7.10, § 4).
 
-## 5. Jugement
+## 7.5 Jugement
 
-L'objection des attributs personnifiés est résolue. L'approprié reste commun (*De veritate* q. 7, a. 3) ; la distinction réelle ne vient que des relations d'origine opposées (q. 30, a. 2) ; un attribut qui procéderait ne serait plus un attribut (Franzelin). Le dilemme d'Ibn Taymiyya est incomplet : la personne est une relation subsistante, ni attribut ni seconde essence (voir ch. 4). L'objection touche cependant une lecture naïve de la triade, que Sens a condamnée. L'appropriation reste un langage réglé, non univoque, et elle ne prouve rien. « Le Fils s'envoie lui-même » est plus que résolu : Tolède XI l'assume, et q. 43, a. 8 distingue deux rapports réels. L'obéissance et la prière sont résolues par la christologie, et la difficulté se reporte sur la manière dont une personne commande et obéit (III, q. 20, a. 2). L'incarnation du seul Verbe est résolue par la distinction entre efficience et terminaison ; le « pourquoi le Fils ? » reste une convenance. Les arguments de Hijab et de Brancatella sur les volontés ne touchent pas la doctrine d'une seule volonté ; ils la confirment plutôt. L'argument des indexicaux relève du ch. 4. L'inhabitation, enfin, est contournée plutôt que tranchée. La distinction des personnes y est placée du côté de l'objet connu et aimé, non de la causalité. C'est cohérent, sans satisfaire entièrement l'argument patristique de Pétau. Aucun texte magistériel consulté ne le condamne : la question reste libre.
+L'objection des attributs personnifiés est résolue. L'approprié reste commun (*De veritate* q. 7, a. 3) ; la distinction réelle ne vient que des relations d'origine opposées (q. 30, a. 2) ; un attribut qui procéderait ne serait plus un attribut (Franzelin). Le dilemme d'Ibn Taymiyya est incomplet : la personne est une relation subsistante, ni attribut ni seconde essence (voir ch. 4). L'objection touche cependant une lecture naïve de la triade, que Sens a condamnée. L'appropriation reste un langage réglé, non univoque, et elle ne prouve rien. « Le Fils s'envoie lui-même » est plus que résolu : Tolède XI l'assume, et q. 43, a. 8 distingue deux rapports réels. L'obéissance et la prière sont résolues par la christologie, et la difficulté se reporte sur la manière dont une personne commande et obéit (III, q. 20, a. 2). L'incarnation du seul Verbe est résolue par la distinction entre efficience et terminaison ; le « pourquoi le Fils ? » reste une convenance. Les arguments de Hijab et de Brancatella sur les volontés ne touchent pas la doctrine d'une seule volonté ; ils la confirment plutôt. L'argument des indexicaux relève du ch. 6 (§ 6.4). L'inhabitation, enfin, est contournée plutôt que tranchée. La distinction des personnes y est placée du côté de l'objet connu et aimé, non de la causalité. C'est cohérent, sans satisfaire entièrement l'argument patristique de Pétau. Aucun texte magistériel consulté ne le condamne : la question reste libre.
 
 [^c7-1]: Cité d'après le Denzinger en ligne, sans collation sur Mansi ; le texte d'Abélard n'a pas été ouvert [I]. Les références complètes et les statuts de chaque citation résumée ici sont en Annexe, T-7.10.
 

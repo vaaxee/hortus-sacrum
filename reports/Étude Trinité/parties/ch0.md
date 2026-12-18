@@ -1,6 +1,6 @@
 # Chapitre 0 — Introduction doctrinale et méthodologique
 
-## 1. Ce que l'Église définit et ce qu'elle interdit
+## 0.1 Ce que l'Église définit et ce qu'elle interdit
 
 Les objections examinées ici ne portent pas sur une construction d'école, mais sur des propositions imposées à la foi ; et les adversaires les plus sérieux (Crell, Wissowatius, Cartwright) ont construit leurs arguments en confrontant entre elles les formules mêmes du magistère. Le *Quicumque* fixe la double interdiction, « neque confundentes personas, neque substantiam separantes », et la règle de prédication qui sera le premier objet de l'objection logique : chaque personne est éternelle, « et tamen non tres aeterni, sed unus aeternus » (DS 75)[^c0-1]. Le XIe concile de Tolède donne la clé grammaticale et métaphysique : le nombre se voit dans la relation, non dans la substance ; le Père n'est pas *celui qui* est le Fils, mais il est *ce qu'est* le Fils.
 
@@ -24,13 +24,13 @@ Il ajoute qu'il ne peut y avoir « inter fidem et rationem vera dissensio » (DS
 
 [[SCHEMA:processions]]
 
-## 2. Le statut de la raison devant le mystère
+## 0.2 Le statut de la raison devant le mystère
 
 Le mystère est *supra*, non *contra rationem* : la raison n'en peut démontrer ni l'existence ni l'impossibilité, mais seulement montrer que les arguments d'impossibilité ne concluent pas. Les théologiens de toutes les écoles le posent comme limite de leur propre travail. Saint Thomas compare les raisons de convenance à l'hypothèse des épicycles, qui sauve les apparences sans être prouvée, « quia etiam forte alia positione facta salvari possent » (I, q. 32, a. 1, ad 2). Frassen énonce la symétrie : « Sicut ratione naturali probari non potest divina Trinitatis existentia, ita nec demonstrari potest illius impossibilitas » (q. II)[^c0-5]. Báñez : « sufficit nobis respondere ad argumentum […] quod non convincit paternitatem esse filiationem » (q. 28, a. 2, dub. 3). Pesch : « Hanc virtualem distinctionem, in qua vertitur cardo totius mysterii, nemo intellegit », il s'agit seulement de montrer « non enuntiari contradictionem » (p. 321, note)[^c0-6]. Garrigou-Lagrange : la possibilité de la Trinité « nec potest probari, nec improbari, sed solum suadetur » (p. 61).
 
 D'où l'échelle de verdicts appliquée à chaque chapitre : une réponse *résout* l'objection si elle montre l'argument invalide ou une prémisse fausse ; elle la *contourne* si elle restreint un principe sans dire pourquoi ; elle laisse une *difficulté résiduelle* si elle la déplace vers un point qu'aucune école ne rend évident. Au mieux, elle prouve que la contradiction n'est pas démontrée, non que la Trinité est positivement possible.
 
-## 3. Méthode, sources et statuts de lecture
+## 0.3 Méthode, sources et statuts de lecture
 
 L'étude repose exclusivement sur les textes ouverts et transcrits dans les notes de recherche (fichiers 01 à 14) ; le second dossier (09 à 14) prime en cas de conflit. Chaque citation est recopiée des notes, latin puis traduction, avec un statut : [L] lu en entier, [P] lu en partie ; « sur image » signale une collation sur la photographie de l'imprimé, « OCR » une lecture sur la seule couche texte. Une thèse connue par un tiers est dite « selon X, rapportée par Y ». Les textes intégraux sont donnés en annexe (T-0.x, T-1.x).
 
@@ -38,11 +38,11 @@ Le corpus est la théologie catholique d'avant le second concile du Vatican : Th
 
 [[SCHEMA:ecoles]]
 
-## 4. Corrections apportées aux passages antérieurs
+## 0.4 Corrections apportées aux passages antérieurs
 
 La lecture directe a rectifié plusieurs attributions de seconde main : la place de la solution d'Auriol (n. 89-104, non n. 51-88), la distinction *pari identitate* de Frassen (q. IV), l'origine de *aequivalenter universalis* (le *Manuale* de Gonet, non le *Clypeus*), le numéro de la thèse de Billot (VIII, non 27), la leçon « esse falsum » de Suárez, la première réponse de Tournely (restrictive). Inversement, les thèses de Platel et de Torres, connues par Henno et Vázquez, se sont vérifiées sur leurs textes. Détail : Annexe, T-0.6[^c0-7].
 
-## 5. Lexique
+## 0.5 Lexique
 
 Les termes sont pris au sens des auteurs. *Essentia*, *natura*, *substantia* désignent en Dieu la même réalité sous des raisons diverses. La *relatio* comporte un *esse in* et un *esse ad* ; selon Billot, la note *ad aliquid* n'est pas le titre de la réalité de la relation, qui est son identité avec la substance. La distinction est *realis*, *rationis ratiocinantis* ou *rationis ratiocinatae* (virtuelle), cette dernière ayant un fondement dans la chose ; la *distinctio formalis ex natura rei* de Scot se tient entre deux *realitates* d'une même *res*. Gonet définit l'identité inadéquate : « Illud enim dicitur identificari inadaequate cum aliquo, quod non est idem cum omni eo cum quo illud identificatur, nec identificans est idem cum solo identificato. » Définitions complètes : Annexe, T-0.7.
 
@@ -68,7 +68,7 @@ Domingo Báñez O.P., Scholastica commentaria in primam partem, Salamanque, 1584
 Christian Pesch S.J., Praelectiones dogmaticae, t. II, 5e-6e éd., Fribourg-en-Br., Herder, 1925 — https://archive.org/details/praelectionesdog0002pesc — [L] nn. 500-504, OCR.
 Réginald Garrigou-Lagrange O.P., De Deo Trino et Creatore, Turin-Rome, Marietti, 1943 — https://archive.org/details/GarrigouLagrangeLatin (OCR) ; isidore.co (image) — [L] pp. 61, 94-97, 127-136, 225-226 ; auteur sous droits, citations brèves.
 Rodrigo de Arriaga S.J., Disputationes theologicae in primam partem D. Thomae, t. I, éd. 1669, disp. XLII, sect. I — https://archive.org/details/bub_gb_o0OLuGfV-4cC — [L], OCR.
-Vincent Gonet O.P., Manuale Thomistarum, t. II, Bologne, 1681, tract. VI, c. II, pp. 20-21 — https://archive.org/details/bub_gb_FpBVYHDVbVsC — [L], sur image.
+Jean-Baptiste Gonet O.P., Manuale Thomistarum, t. II, Bologne, 1681, tract. VI, c. II, pp. 20-21 — https://archive.org/details/bub_gb_FpBVYHDVbVsC — [L], sur image.
 Honoré Tournely, Praelectiones theologicae de mysterio SS. Trinitatis, 1731 — https://archive.org/details/bub_gb_mDsgHYmuzOoC — [L] pp. 10-13, 134-136, OCR.
 Louis Billot S.J., De Deo uno et trino, 5e éd., Prato, 1910 — https://archive.org/details/dedeounoettrinoc00bill — [L] th. VI-VIII, XI, XXXIX.
 Jean Duns Scot, Ordinatio I, d. 2, p. 2, q. 1-4 (éd. Vaticane), Logic Museum — https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D2/P2Q4J — [L].

@@ -2,7 +2,7 @@
 
 Si le Fils est engendré, il reçoit ; s'il reçoit, il dépend ; s'il dépend, il n'est pas Dieu, l'être qui est par soi. Suárez range cet argument parmi les *rationes infidelium* ; la philosophie analytique et l'apologétique musulmane l'ont remis au premier plan. Le dossier complet des citations est en annexe (T-5.6).
 
-## 1. L'objection sous sa forme la plus forte
+## 5.1 L'objection sous sa forme la plus forte
 
 Les docteurs catholiques l'ont formulée eux-mêmes avec rigueur. Saint Thomas aligne en *Contra Gentiles* IV, c. 10 trois objections : le passage de la puissance à l'acte (n. 3) ; le dilemme de la partie ou du tout, où le Père « *generando corrumpitur* » (n. 4) ; et la règle « *nihil recipit seipsum* » (n. 5). Suárez ajoute la dépendance, qui « *intrinsece dicit imperfectionem* » (*De Trin.* II, c. 2, n. 1). Bellarmin ajoute la postériorité « *si non tempore, certe natura* » (*De Christo* II, c. 10 ; textes : Annexe, T-5.6, § 1.1).
 
@@ -14,13 +14,13 @@ Wissowatius (1665) en tire un dilemme : *ab alio*, le Fils n'est pas le Dieu tr�
 
 Mullins le formalise : IP10, « si x a une cause de son existence, x n'a pas l'aséité » ; IP11, « le Fils a une cause de son existence » [P][^c5-1]. Brancatella en conclut que la Troisième voie ne mène qu'au Père et que la génération est soit contingente, soit contraire à la liberté (2022 [L]) ; Hijab l'a popularisé [P]. Crescas objecte que « Dieu serait engendré » (rapporté par Lasker [I]). Al-Warrāq et ʿAbd al-Jabbār tirent de la fécondité une régression : le Fils devrait avoir un fils [P] (Annexe, T-5.6, §§ 1.2-1.4).
 
-## 2. Les présupposés
+## 5.2 Les présupposés
 
 Ces objections reposent sur quatre thèses. Principe et cause seraient identiques, et l'effet inférieur à la cause. L'aséité serait un attribut absolu de la nature, ou bien, chez Brancatella, une propriété du seul Père qui définirait la divinité. La communication se ferait sur le modèle physique, où l'engendré reçoit une autre nature numérique. La liberté serait le pouvoir de faire autrement. Les arguments de fécondité ajoutent que la puissance d'engendrer serait une perfection absolue.
 
-## 3. Les réponses
+## 5.3 Les réponses
 
-### 3.1 La règle conciliaire
+### 5.3.1 La règle conciliaire
 
 Latran IV fixe les bornes de toute solution :
 
@@ -30,7 +30,7 @@ Latran IV fixe les bornes de toute solution :
 
 DS 805 exclut la partition (la substance est « *simplex omnino* ») et le transfert : « *sine ulla diminutione Filius nascendo substantiam Patris accepit* » (Annexe, T-5.6, § 3.1). Saint Thomas en donne la logique : « Dieu » signifie l'essence « *ut in habente* » et peut supposer pour la personne, « essence » non (q. 39, a. 5). « Dieu est engendré » (Crescas) est donc vrai du Fils ; et Crell fait à tort de l'essence le sujet de la génération : « *persona est, quae gignit, essentia principium, quo gignit* » (Pétau, III, c. 10, n. I [L, OCR]).
 
-### 3.2 *Principium*, non *causa*
+### 5.3.2 *Principium*, non *causa*
 
 Contre le premier présupposé, saint Thomas écrit :
 
@@ -40,7 +40,7 @@ Contre le premier présupposé, saint Thomas écrit :
 
 Il ne s'agit pas d'un choix de vocabulaire. Suárez établit que la production *ad intra* est « *sine ulla vera causalitate* ». L'efficient produit en effet une autre chose, « *persona autem producta non est aliud a producente* » (n. 7-8). Contenson conclut : « *quia eamdem numero dat, ideo non est causa, sed principium ejus* » (*Theol. mentis et cordis* III, diss. II, c. I [L, OCR] ; Annexe, T-5.6, § 3.3).
 
-### 3.3 Recevoir sans dépendre
+### 5.3.3 Recevoir sans dépendre
 
 L'*esse receptum* ne vaut que d'une réception dans un sujet. Le Fils « *accipit esse* » sans que cet être soit « *receptum in aliqua materia vel subiecto* » (q. 27, a. 2 ad 3). La génération divine est intelligible : il n'y a donc ni passage de la puissance à l'acte, mais « *sicut oritur actus ex actu, ut splendor ex luce* », ni partition (« *stulte iam dubitatur si pater totam naturam dedit aut partem* »), ni récepteur préalable (« *non est assignare recipiens et receptum* ») (*CG* IV, c. 14, n. 3-5 ; Annexe, T-5.1). Contre la dépendance relationnelle, le texte décisif est celui-ci :
 
@@ -50,11 +50,11 @@ L'*esse receptum* ne vaut que d'une réception dans un sujet. Le Fils « *accipi
 
 Bellarmin répond de même que le fils créé dépend parce qu'il reçoit « *aliam numero naturam* », et que la production requiert un ordre, non une priorité (*De Christo* II, c. 10). Suárez distingue « *esse ab alio Deo* » et « *esse ab alio, qui sit idem Deus* ». Il nie IP10 avant la lettre : une production qui communique un être « *quod causatum non est, nec dependens* » n'emporte aucune dépendance (n. 5-6). Pesch concède le mot de dépendance *latiore sensu*, mais il en écarte toute imperfection (n. 631 ; Annexe, T-5.6, § 3.4).
 
-### 3.4 *Natura, non voluntate*
+### 5.3.4 *Natura, non voluntate*
 
 Le dilemme de la liberté tombe devant q. 41, a. 2. « Par volonté » peut marquer une concomitance : le Père veut engendrer comme il veut être Dieu. Ou un principe, et alors seulement de ce qui « *possunt sic vel aliter esse* ». En ce second sens, « *pater genuit filium non voluntate, sed natura* », contre les ariens ; et la nécessité en cause est celle de ce qui « *non potest non esse* » (ad 5). D'où l'éternité : « *filius fuit, quandocumque fuit pater* », « *semper natus* » (q. 42, a. 2 et ad 4). Leibniz concède plus que la tradition (Annexe, T-5.6, § 3.5).
 
-### 3.5 Deux sens de l'aséité
+### 5.3.5 Deux sens de l'aséité
 
 Pour saint Thomas, n'être d'aucun autre est la propriété personnelle du Père, l'innascibilité. C'est une négation, et poser deux innascibles reviendrait à poser deux dieux (q. 33, a. 4 et ad 4). Florence le confirme : le Père est « *principium sine principio* », le Fils « *principium de principio* » (DS 1331 [P]). Calvin a attribué l'aséité à l'essence : « *filium, quatenus Deus est, fatemur ex se ipso esse, sublato personae respectu* » (*Inst.* I, 13, § 25 [L, OCR] ; Annexe, T-5.2). Bellarmin juge l'erreur verbale. Pétau la juge doctrinale. Franzelin rapporte que le mot *autotheos* vient d'Origène, chez qui il est réservé au Père. Bellarmin fixe une terminologie qui ôte toute prise au dilemme de Wissowatius.
 
@@ -66,7 +66,7 @@ Suárez admet un sens orthodoxe, purement négatif, dans lequel la personne du F
 
 Leibniz répond dans le même sens (« *alius et alius qui est DEus* »), mais il fonde l'égalité sur une nécessité réciproque (Annexe, T-5.6, § 3.6).
 
-### 3.6 Pourquoi le Fils n'engendre pas
+### 5.3.6 Pourquoi le Fils n'engendre pas
 
 Contre les arguments de fécondité, saint Thomas détermine ce qu'est la puissance d'engendrer :
 
@@ -74,13 +74,13 @@ Contre les arguments de fécondité, saint Thomas détermine ce qu'est la puissa
 >
 > « On appelle proprement puissance, en tout agent, ce par quoi l'agent agit. Or tout ce qui produit quelque chose par son action produit son semblable quant à la forme par laquelle il agit [...]. Le Fils de Dieu ressemble au Père qui l'engendre dans la nature divine. Aussi la nature divine dans le Père est-elle en lui la puissance d'engendrer. [...] La forme individuelle, dans les choses créées, constitue la personne qui engendre ; elle n'est pas ce par quoi celui qui engendre engendre, autrement Socrate engendrerait Socrate. Aussi la paternité ne peut-elle être comprise comme ce par quoi le Père engendre, mais comme ce qui constitue la personne qui engendre, autrement le Père engendrerait un père. Ce par quoi le Père engendre, c'est la nature divine, dans laquelle le Fils lui devient semblable. [...] C'est pourquoi la puissance d'engendrer signifie au cas direct la nature divine, mais au cas oblique la relation. » — *ST* I, q. 41, a. 5 co. [L, texte électronique]
 
-Le Fils a donc toute la puissance du Père, « *cum alia relatione* » : le Père l'a « *ut dans* », le Fils « *ut accipiens* » (q. 42, a. 6 ad 3 ; q. 41, a. 6 ad 1). L'école converge sur ce point. Capréolus refuse à la relation, qui constitue l'incommunicable, d'être principe de production. Cajetan voit en q. 41, a. 5 la rétractation de I *Sent.* d. 7, ce que Billuart juge inutile ; il pose aussi que la distinction est condition, l'assimilation raison (Annexe, T-5.3). Báñez tient la paternité, prise formellement, pour « *nullam perfectionem aut imperfectionem* ». Le Ferrarais nie qu'on puisse conclure de « pas la puissance *cum tali relatione* » à « pas la puissance » (Annexe, T-5.4). Billuart construit lui-même la régression de Crell (« *Filius generabit alium Filium* ») contre ceux qui mettent le principe dans l'essence seule. Il répond au dilemme de la partie et du tout : le Père « *det totam essentiam Filio, non tamen dat totum quod est sua essentia* », car il ne communique pas la paternité (diss. II, a. 2 ; III, a. 3 [L, OCR] ; Annexe, T-5.6, § 3.7). Pour Pétau, le Père n'est « *nihilo perfectior* » d'engendrer (voir ch. 6). La réponse thomiste récente de Wagner (2025) porte sur le « problème logique », non sur l'aséité (voir ch. 2 ; Annexe, T-5.6, §§ 3.7-3.8).
+Le Fils a donc toute la puissance du Père, « *cum alia relatione* » : le Père l'a « *ut dans* », le Fils « *ut accipiens* » (q. 42, a. 6 ad 3 ; q. 41, a. 6 ad 1). L'école converge sur ce point. Capréolus refuse à la relation, qui constitue l'incommunicable, d'être principe de production. Cajetan voit en q. 41, a. 5 la rétractation de I *Sent.* d. 7, ce que Billuart juge inutile ; il pose aussi que la distinction est condition, l'assimilation raison (Annexe, T-5.3). Báñez tient la paternité, prise formellement, pour « *nullam perfectionem aut imperfectionem* ». Le Ferrarais nie qu'on puisse conclure de « pas la puissance *cum tali relatione* » à « pas la puissance » (Annexe, T-5.4). Billuart construit lui-même la régression de Crell (« *Filius generabit alium Filium* ») contre ceux qui mettent le principe dans l'essence seule. Il répond au dilemme de la partie et du tout : le Père « *det totam essentiam Filio, non tamen dat totum quod est sua essentia* », car il ne communique pas la paternité (diss. II, a. 2 ; III, a. 3 [L, OCR] ; Annexe, T-5.6, § 3.7). Pour Pétau, le Père n'est « *nihilo perfectior* » d'engendrer (voir ch. 6). La réponse thomiste récente de Wagner (2025) porte sur le « problème logique », non sur l'aséité (voir ch. 1 ; Annexe, T-5.6, §§ 3.7-3.8).
 
-## 4. Confrontation
+## 5.4 Confrontation
 
 Sur la non-causalité, thomistes et jésuites s'accordent ; le *latiore sensu* de Pesch donne seulement prise à l'adversaire. Sur l'aséité, la tension est réelle : Calvin la place dans l'essence, Bellarmin et Pétau se divisent sur son orthodoxie, Suárez admet pour le Fils un *a se* négatif, Franzelin réserve la formule au Père. Seule la terminologie stricte de Bellarmin ôte son équivoque au dilemme de Wissowatius. Sur la puissance d'engendrer, l'école converge, et Pétau ne s'en écarte qu'en apparence. Seul Leibniz s'éloigne de saint Thomas, sur l'éternité de la génération (Annexe, T-5.6, § 4).
 
-## 5. Jugement
+## 5.5 Jugement
 
 L'objection d'aséité, sous ses formes les plus fortes, est réellement résolue pour la doctrine qui pose la communication d'une essence numériquement une. La résolution ne tient pas à un mot, *principium* au lieu de *causa*. Elle tient à une thèse donnée avec sa raison : là où la nature communiquée est la même, il n'y a pas d'effet distinct, donc pas de causalité (Suárez, n. 7-8). IP10 de Mullins peut être accordée ; IP11 est niée. La prémisse de Craig, « *the Father alone exists a se* », est équivoque. Au sens de l'innascibilité, elle est vraie mais ne nomme aucune perfection absolue. Au sens de la nature non produite, elle est fausse. Son analogie arithmétique présuppose deux natures comparables (voir ch. 6). Les arguments de fécondité n'atteignent que la thèse du principe d'engendrer placé dans l'essence seule, que l'école avait réfutée pour ce motif. Le dilemme de la liberté ne pose pas vraiment la question : il applique à ce que Dieu est une notion de liberté qui ne vaut que pour ce qu'il fait.
 

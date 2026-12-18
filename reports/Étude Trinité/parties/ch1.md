@@ -1,6 +1,6 @@
 # Chapitre 1 — La contradiction apparente : l'axiome « quae sunt eadem uni tertio », le syllogisme expositoire, la prédication et le dénombrement
 
-## 1. La difficulté et l'objection sous sa forme la plus forte
+## 1.1 La difficulté et l'objection sous sa forme la plus forte
 
 Si chaque personne est la *summa res* qu'est l'essence (Latran IV), et si les choses identiques à un même troisième sont identiques entre elles, le Père est le Fils. Capréolus en donne trois visages : l'axiome, le syllogisme expositoire (« haec res est Pater, et haec eadem res est Filius »), les contradictoires vérifiés du même (*Defensiones* I, d. 2, q. 3, p. 150 ; Annexe, T-1.4)[^c1-1]. Les contradictoires relèvent du ch. 3.
 
@@ -8,13 +8,13 @@ L'objection la plus dure vient d'un catholique, Pierre Auriol, qui vise les solu
 
 Crell prévient la réponse par le tiers *incommunicable* et la taxe de pétition de principe : on n'en peut donner « ullam aliam instantiam […] praeter id, de quo hic controvertitur » ; un singulier communicable « simul erit res una, et plures » (*De uno Deo Patre* II, sect. 1, c. 3 ; Annexe, T-1.9). Il recopie presque mot pour mot Becanus (n. 5), mais omet le n. 6, où Becanus donne la raison : l'opposition relative (Annexe, T-1.16)[^c1-3]. Wissowatius y joint le dénombrement (« ut ter unum sunt tria, sic ter unus sunt tres »), Bayle un défi sceptique (« Inventez tant de distinctions qu'il vous plaira ») (Annexe, T-1.21), Cartwright un principe de comptage : « if every A is a B then there cannot be fewer B's than A's » (Annexe, T-1.22)[^c1-4].
 
-## 2. Les présupposés
+## 1.2 Les présupposés
 
 L'objection suppose : (1) que l'axiome vaille sous toute raison, alors que Franzelin montre que la foi l'emploie « sub hac formali ratione, sub qua non sunt distincta ab illo dicto tertio », sans quoi « non intelligeremus unam indistinctam divinitatem »[^c1-5] ; (2) qu'il fonde toute la syllogistique, ce que Vázquez et Ruiz de Montoya nient (Annexe, T-1.10, T-1.18) ; (3) que « le Père est Dieu » soit une prédication formelle ; (4) que l'essence soit un moyen singulier comme un individu créé.
 
-## 3. Les réponses
+## 1.3 Les réponses
 
-### 3.1. Saint Thomas : la règle *re et ratione* et le nombre des substantifs
+### 1.3.1 Saint Thomas : la règle *re et ratione* et le nombre des substantifs
 
 > *Ad primum ergo dicendum quod, secundum philosophum in III Physic., argumentum illud tenet, quod quaecumque uni et eidem sunt eadem, sibi invicem sunt eadem, in his quae sunt idem re et ratione, sicut tunica et indumentum, non autem in his quae differunt ratione. Unde ibidem dicit quod, licet actio sit idem motui, similiter et passio, non tamen sequitur quod actio et passio sint idem, quia in actione importatur respectus ut a quo est motus in mobili, in passione vero ut qui est ab alio. Et similiter, licet paternitas sit idem secundum rem cum essentia divina, et similiter filiatio, tamen haec duo in suis propriis rationibus important oppositos respectus. Unde distinguuntur ab invicem.*
 >
@@ -26,7 +26,7 @@ Le *De potentia* nomme le vice, une fallacie de l'accident, et la conclusion lé
 >
 > « Voilà pourquoi nous disons que Socrate, Platon et Cicéron sont trois hommes, mais ne disons pas que le Père, le Fils et l'Esprit Saint sont trois dieux, mais un seul Dieu : dans trois supposita de la nature humaine il y a trois humanités ; dans les trois personnes il y a une seule essence divine. Les noms qui signifient l'essence adjectivement se prédiquent au pluriel des trois, à cause de la pluralité des supposita : nous disons trois existants, trois sages, ou trois éternels, incréés et immenses, s'ils sont pris adjectivement ; pris substantivement, nous disons un seul incréé, immense et éternel, comme dit Athanase. » — Thomas d'Aquin, *Summa theologiae* I, q. 39, a. 3, co., Corpus Thomisticum [L]
 
-### 3.2. Capréolus et Cajetan : l'identité et la qualité de l'identité
+### 1.3.2 Capréolus et Cajetan : l'identité et la qualité de l'identité
 
 Capréolus propose trois expositions de l'axiome, dont « aliquid idem Patri est Filius », puis, contre Auriol, l'identité *adéquate* : chaque personne est identique à l'essence, « non tamen adaequate, et convertibiliter » (pp. 151-153 ; Annexe, T-1.4). Cajetan en donne la formule la plus nette :
 
@@ -36,7 +36,7 @@ Capréolus propose trois expositions de l'axiome, dont « aliquid idem Patri est
 
 Báñez préfère le tiers « singulari et incommunicabili », en avouant qu'on n'en peut produire dans les créatures « aliquod exemplum simile » (Annexe, T-1.2) : c'est l'aveu qu'exploitera Crell.
 
-### 3.3. Scot et Frassen : la double condition
+### 1.3.3 Scot et Frassen : la double condition
 
 Scot exige que les extrêmes soient identiques au moyen par la même identité et que le moyen soit un en lui-même :
 
@@ -46,7 +46,7 @@ Scot exige que les extrêmes soient identiques au moyen par la même identité e
 
 Frassen en fait une distinction de la majeure (« pari identitate sunt eadem inter se, concedo »), d'où les personnes sont identiques « tantum essentialiter » (q. IV ; Annexe, T-1.12)[^c1-6]. Auriol restreint lui-même l'axiome au cas où « quodlibet repetit rem tertii » (n. 92, 103 ; Annexe, T-1.6, T-1.7).
 
-### 3.4. La solution restrictive : Valentia
+### 1.3.4 La solution restrictive : Valentia
 
 Jugeant l'instance d'Auriol non résolue par Cajetan ni par Capréolus, Valentia nie que l'axiome, pris de l'identité réelle, vaille universellement :
 
@@ -56,11 +56,11 @@ Jugeant l'instance d'Auriol non résolue par Cajetan ni par Capréolus, Valentia
 
 Vázquez la fonde sur le tiers commun « secundum rem », donc non distribué (Annexe, T-1.10) ; Suárez dit l'axiome universel « esse falsum » (IV, c. 3, n. 7 ; Annexe, T-1.17) ; Tournely le tient « absolute falsum esse, et locum dumtaxat habere in creatis » (Annexe, T-1.11)[^c1-8]. Ruiz de Montoya le maintient « absolute verum […] dummodo distinctione limitetur » (Annexe, T-1.18) ; Billot demande, si on le nie, « quid amplius de Deo superest ratiocinandum ? » ; Garrigou-Lagrange y voit un « agnosticismus purus »[^c1-9].
 
-### 3.5. Le moyen non distribué
+### 1.3.5 Le moyen non distribué
 
 Torres déclare nul le syllogisme expositoire « quia medio non distributo procedit, etiam si addas hoc essentia » (Annexe, T-1.20)[^c1-10]. Gonet unit l'identité inadéquate et le moyen *aequivalenter universalis* (Annexe, T-1.19) ; Platel pousse jusqu'à « Pater est tota essentia, sed non totaliter », et Henno lui oppose un dilemme qui atteint toute inadéquation (Annexe, T-1.13, T-1.20) ; Viva : « non enim est verum, quod quicquid est Deus sit Pater » (Annexe, T-1.20). Leibniz retrouve le diagnostic sans restreindre l'axiome : « Quicunque est DEUS ille altissimus […] est pater Filii DEI […] Nego majorem » (Annexe, T-1.21).
 
-### 3.6. Billot : les trois degrés
+### 1.3.6 Billot : les trois degrés
 
 Pour Billot, un tiers réellement identique aux extrêmes n'est pas une troisième *res* : la comparaison se fait « secundum conceptus sive rationes formales » (p. 410). Il nie ensuite que les extrêmes doivent se distinguer entre eux comme du tiers (pp. 412-413), puis affronte l'instance d'Auriol :
 
@@ -70,7 +70,7 @@ Pour Billot, un tiers réellement identique aux extrêmes n'est pas une troisiè
 
 D'où la réponse en forme : « Si inter se opponantur ut relatio principii et relatio eius quod est a principio, *neg. mai.* » ; l'apparence de contradiction vient de ce que « modus concipiendi non respondet rei ut est in se » (pp. 414-415 ; Annexe, T-1.14)[^c1-11].
 
-## 4. Confrontation
+## 1.4 Confrontation
 
 [[SCHEMA:axiome]]
 
@@ -78,9 +78,7 @@ Les écoles (voir le schéma) concèdent toutes ce que l'axiome conclut, l'ident
 
 La restriction prise seule ne répond pas à Crell : invoquer l'infinité sans dire pourquoi elle exempte, c'est donner pour instance le cas litigieux, et Becanus réduit au n. 5 tombe sous la même charge. La charge porte moins contre qui fonde la restriction sur la relation (Becanus n. 6, Tournely, Henno, Ruiz, Billot), car elle découle alors d'une thèse générale sur l'*esse ad*, examinable pour elle-même (ch. 4). L'instance d'Auriol survit aux solutions purement logiques ; seul Billot l'affronte sur son terrain, en la déplaçant vers la nature de la relation (ch. 3). Quant au comptage, la règle de q. 39 a. 3 montre que Cartwright nombre un substantif comme un adjectif, par les suppôts.
 
-[[SCHEMA:triangle]]
-
-## 5. Jugement
+## 1.5 Jugement
 
 Le syllogisme expositoire est résolu au sens strict : fallacie de l'accident ou moyen non distribué, il est invalide par des règles qui valent hors du mystère. Sur l'axiome, l'acquis est que, dans sa forme légitime, l'identité sous la même raison, il conclut à l'identité essentielle que la foi professe ; la distinction invoquée n'est pas forgée pour le cas, et le défi de Bayle tombe. Reste une difficulté exacte : comment une *res* très simple est-elle identique à des termes réellement opposés sans inégalité en elle ? Chaque école y répond et chacune est attaquée par l'instance d'Auriol. La réponse obtient ce que le concile du Vatican exige (ch. 0) : la contradiction n'est pas démontrée ; aucun auteur lu ne prétend démontrer positivement la non-contradiction.
 
@@ -123,7 +121,7 @@ François Suárez S.J., De Trinitate IV, c. 3, éd. Vivès, t. I, pp. 623-624 �
 Martin Becanus S.J., Tractatus de Deo et attributis divinis, 1620, c. 1, q. 1, n. 5-6 — https://archive.org/details/bub_gb_YXCzlyDsj9UC — [L], sur image.
 Diego Ruiz de Montoya S.J., De Trinitate, Lyon, 1625, disp. XV — https://www.digitale-sammlungen.de/en/view/bsb10325674?page=173 — [L].
 Jean de Saint-Thomas O.P., Cursus theologicus, in Iam q. 27, disp. XII, a. 3, n. XXVIII-XXXII — https://archive.org/details/CursusTheologicus — [L], sur image.
-Vincent Gonet O.P., Manuale Thomistarum, t. II, Bologne, 1681, tract. VI, c. II — https://archive.org/details/bub_gb_FpBVYHDVbVsC — [L], sur image.
+Jean-Baptiste Gonet O.P., Manuale Thomistarum, t. II, Bologne, 1681, tract. VI, c. II — https://archive.org/details/bub_gb_FpBVYHDVbVsC — [L], sur image.
 Jacques Platel S.J., Synopsis totius cursus theologici, Douai, 1694 — https://archive.org/details/bub_gb_V8laV1fFuk4C — [L].
 Franciscus Henno O.F.M. Rec., Theologia dogmatica, moralis et scholastica, t. I, Venise, 1719 — https://archive.org/details/bub_gb_1D9JytRD3w4C — [L].
 Domenico Viva S.J., Cursus theologicus ad usum tyronum, Pars I, 1726 — https://archive.org/details/bub_gb_WwEBD9eqo8oC — [L], OCR.
