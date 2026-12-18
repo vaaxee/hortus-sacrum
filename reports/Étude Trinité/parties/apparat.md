@@ -1,6 +1,6 @@
 # Appareil
 
-L'appareil comprend trois parties : la bibliographie des ouvrages effectivement consultés (A), le répertoire des textes en ligne (B) et le répertoire des documents restant à obtenir (C). La bibliographie est établie à partir des blocs BIBLIO des ch. 0 à 9, dédoublonnés ; les répertoires B et C complètent ces blocs par les notes de recherche (dossiers 01-08 et 09-14, le second primant en cas de conflit ; pour Guérard des Lauriers, référence directrice, notes 15-20, les notes 18 et 19 primant sur la note 16 et la note 20 sur la note 17).
+L'appareil comprend quatre parties : la bibliographie des ouvrages effectivement consultés (A), le répertoire des textes en ligne (B), le répertoire des documents restant à obtenir (C) et un lexique (D). La bibliographie est établie à partir des blocs BIBLIO des ch. 0 à 9, dédoublonnés ; les répertoires B et C complètent ces blocs par les notes de recherche (dossiers 01-08 et 09-14, le second primant en cas de conflit ; pour Guérard des Lauriers, référence directrice, notes 15-20, les notes 18 et 19 primant sur la note 16 et la note 20 sur la note 17).
 
 Statuts : [L] lu en entier pour les lieux indiqués ; [P] lu en partie ; [I] repéré, non lu ; [A] à obtenir (introuvable ou inaccessible). « OCR seul » signale une lecture sur la couche texte, non collationnée ; « sur image » une collation sur la photographie de l'imprimé ; « texte électronique » une édition numérique sans image. Les chiffres entre parenthèses renvoient aux chapitres où l'ouvrage est utilisé.
 
@@ -8,15 +8,15 @@ Statuts : [L] lu en entier pour les lieux indiqués ; [P] lu en partie ; [I] rep
 
 ### I. Magistère
 
-*Enchiridion symbolorum* (Denzinger), texte latin à double numérotation (DS / DB), en ligne sur patristica.net [L pour les lieux cités, texte électronique ; fautes de transcription corrigées tacitement] (0-9). Lieux lus : symbole *Quicumque*, DS 75 ; XIe concile de Tolède (675), DS 525-532 / DB 275-281 ; concile de Reims (1148), DB 389-392 (sans numéro DS dans l'édition consultée) ; IVe concile du Latran (1215), c. 1 *Firmiter* et c. 2 *Damnamus*, DS 800, 803-807 / DB 431-433 (*Firmiter* [P] au ch. 7) ; IIe concile de Lyon, DS 850-851 ; concile de Florence, *Laetentur caeli* et *Cantate Domino* (décret pour les Jacobites), DS 1300-1302, 1330-1332 (texte intégral : Annexe, T-0.3) ; Pie VI, *Auctorem fidei*, DS 2697-2698 ; concile du Vatican, *Dei Filius*, DS 3015-3017, 3041 ; DS 3225-3226.
+*Enchiridion symbolorum* (Denzinger), texte latin à double numérotation (DS / DB), en ligne sur patristica.net [L pour les lieux cités, texte électronique ; fautes de transcription corrigées tacitement] (0-9). Lieux lus : symbole *Quicumque*, DS 75 ; XIe concile de Tolède (675), DS 525-532 / DB 275-281 ; concile de Reims (1148), DB 389-392 (la profession de Reims n'a pas de numéro propre dans DS : DS 745 ne donne que la définition d'Eugène III rapportée par Otton de Freising ; vérifié sur l'édition électronique) ; IVe concile du Latran (1215), c. 1 *Firmiter* et c. 2 *Damnamus*, DS 800, 803-807 / DB 431-433 (*Firmiter* [P] au ch. 7) ; IIe concile de Lyon, DS 850-851 ; concile de Florence, *Laetentur caeli* et *Cantate Domino* (décret pour les Jacobites), DS 1300-1302, 1330-1332 (texte intégral : Annexe, T-0.3) ; Pie VI, *Auctorem fidei*, DS 2697-2698 ; concile du Vatican, *Dei Filius*, DS 3015-3017, 3041 ; DS 3225-3226.
 
-Concile de Sens (1140/1141), *Capitula errorum Petri Abaelardi*, Denz. 368 (num. récente 721) [L, texte électronique ; non collationné sur Mansi] (7).
+Concile de Sens (1140/1141), *Capitula errorum Petri Abaelardi*, DS 721 / DB 368 (numéros vérifiés) [L, texte électronique ; non collationné sur Mansi] (7).
 
-VIe concile de Tolède (638), Denz. 491 ; XIe concile de Tolède, §§ 28-29, 44, 50-52, 54-55, Denz. 531-538 [L, texte électronique] (7).
+VIe concile de Tolède (638), Denz. 491 ; XIe concile de Tolède, §§ 28-29, 44, 50-52, 54-55, DS 531-538 (texte entier : Annexe, T-0.1 ; la mission du Fils, §§ 54-56, est en DS 538, numéro DB correspondant à vérifier : DB 284 ou 286-287 selon les éditions) [L, texte électronique] (7).
 
-Pie IX, bref *Eximiam tuam* au cardinal de Geissel, 15 juin 1857 (Denz. 1655 ; DS 2828), texte de vatican.va [L ; leçon « sinceraque » retenue contre « sincereque »] (6).
+Pie IX, bref *Eximiam tuam* au cardinal de Geissel, 15 juin 1857 (DS 2828 / DB 1655 ; numéros vérifiés), texte de vatican.va [L ; leçon « sinceraque » retenue contre « sincereque »] (6).
 
-Saint-Office, décrets du 13 janvier 1897 et déclaration du 2 juin 1927 sur 1 Jn 5, 7 (D 2198 anc.) [L, texte électronique] (8).
+Saint-Office, décrets du 13 janvier 1897 et déclaration du 2 juin 1927 sur 1 Jn 5, 7 (DS 3681-3682 / DB 2198 ; numéros vérifiés) [L, texte électronique] (8).
 
 ### II. Traités scolastiques
 
@@ -296,7 +296,7 @@ Consultés sans résultat pour l'étude : « Le péché et la causalité », *Bu
 
 Bibliographie de l'auteur jusqu'en 1968, *Divinitas* 12 (1968), fasc. 3, pp. I-VI [A : numérisée sur archive.org en accès restreint (prêt) ; non consultée] (9).
 
-Études et relais : G. Murro, « Vie de Monseigneur Guérard des Lauriers », *Sodalitium* n° 18 (avril 1989) [L selon la note 15 ; noté P au ch. 9] (9) ; J. de Massia F.S.S.P., « L'offertoire de la messe et le sacrifice », *Tu es Petrus* XIV (2017) [P ; thèses « rapportées par Massia »] (9) ; Cl. Barthe, recension de Massia 2022, *L'Homme nouveau*, 8 mai 2023 [L pour la recension] (9) ; Th. Marschler, notice du *Biographisch-Bibliographisches Kirchenlexikon* (PDF Augsburg OPUS 51004) [L pour l'extrait bibliographique] (9) ; L.-M. de Blignières, *Le mystère de l'être. L'approche thomiste de Guérard des Lauriers*, Paris, Vrin, 2007 [A ; la recension de Vijgen porte « L'itinéraire thomiste » et 2008 : écart non tranché] (0, 9) ; J. Vijgen, recension de Blignières, *The Thomist* 72, n° 4 (2008), pp. 681-684 [L ; p. 684 sur image] (9).
+Études et relais : G. Murro, « Vie de Monseigneur Guérard des Lauriers », *Sodalitium* n° 18 (avril 1989) [L selon la note 15 ; noté P au ch. 9] (9) ; J. de Massia F.S.S.P., « L'offertoire de la messe et le sacrifice », *Tu es Petrus* XIV (2017) [P ; thèses « rapportées par Massia »] (9) ; Cl. Barthe, recension de Massia 2022, *L'Homme nouveau*, 8 mai 2023 [L pour la recension] (9) ; Th. Marschler, notice du *Biographisch-Bibliographisches Kirchenlexikon* (PDF Augsburg OPUS 51004) [L pour l'extrait bibliographique] (9) ; L.-M. de Blignières, *Le mystère de l'être. L'itinéraire thomiste de Guérard des Lauriers*, préface de S.-Th. Bonino, Paris, Vrin (Bibliothèque thomiste 60), 2007 [paru en mars 2008 selon le catalogue Vrin], 454 p., ISBN 978-2-7116-1965-8 [A ; titre, préface et pagination confirmés par la recension de Vijgen et la notice Vrin ; certaines notices de bibliothèque portent le sous-titre « L'approche thomiste », avec la mention « avec la traduction de tous les textes où saint Thomas traite de la "nature de l'être" »] (0, 9) ; J. Vijgen, recension de Blignières, *The Thomist* 72, n° 4 (2008), pp. 681-684 [L ; p. 684 sur image] (9).
 
 ## B. Répertoire des textes en ligne
 
@@ -501,68 +501,136 @@ Les liens ci-dessous sont ceux des blocs BIBLIO et des notes de recherche ; seul
 | Massia, « L'offertoire de la messe et le sacrifice » | https://fsspversailles.org/wp-content/uploads/2019/02/6-Abb%C3%A9-de-Massia-Loffertoire-de-la-messe-et-le-sacrifice-TEP-XIV1.pdf |
 | Marschler, notice BBKL | https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/51004/file/51004.pdf |
 
+### 8. Documents restant à obtenir : accès repérés
+
+Liens des documents de la partie C (accès restreint, OCR inutilisable ou lecture à faire).
+
+| Ouvrage | Lien |
+|---|---|
+| Henri de Gand, *Summa quaestionum ordinariarum* (Paris, Badius, 1520) | https://archive.org/details/bub_gb_5Q_a_itqo4EC |
+| Henri de Gand, *Quodlibeta* (1613) | https://archive.org/details/bub_gb_F_D6Tamw-bkC |
+| Durand de Saint-Pourçain, *In Sententias* (vue 151 pour I, d. 15) ; éditions de Venise (1560, 1569) | https://archive.org/details/ARes19106 ; https://archive.org/details/bub_gb_pFmqwQK7ckQC ; https://archive.org/details/ARes10206 |
+| S. Mauro, *Quaestionum theologicarum de Deo trino et uno* l. II (1676) | https://archive.org/details/bub_gb_KBQpHJf1KGQC |
+| P. Conti, *Tractatus de Sanctissima Trinitate*, t. 2 (1680) | https://archive.org/details/bub_gb_783pk54iQUgC |
+| C. Brancasio, *De Deo trino et uno*, t. 2 (1640) | https://archive.org/details/bub_gb_o5kREpP_4mYC |
+| P. Galtier, *De SS. Trinitate in se et in nobis* (1953) [prêt contrôlé] | https://archive.org/details/bwb_P9-BTZ-055 |
+| Fr. Diekamp, *Katholische Dogmatik*, Bd 1 (1938) | https://archive.org/details/diekamp-dogmatik-band-1 |
+| *Dictionnaire de théologie catholique*, t. 1 (et suivants jusqu'au t. 9) | https://archive.org/details/dictionnairedet01vaca |
+| A. Gardeil, *La structure de l'âme et l'expérience mystique*, t. II (1927) | https://archive.org/details/lastructuredelam0002lepe |
+| *Divinitas* 12 (1968), fasc. 2 et 3 [prêt aux lecteurs empêchés] | https://archive.org/details/divinitas_1968-04_12_2 ; https://archive.org/details/divinitas_1968-11_12_3 |
+| *Augustinus magister* (1954) ; *Le Saint-Esprit* (1942) et relais [prêt contrôlé] | https://archive.org/details/augustinusmagist0002cong ; https://archive.org/details/bwb_S0-EKT-051_2 ; https://archive.org/details/levisageduressus0000mjle |
+| Miethe et Bourke, *Thomistic Bibliography 1940-1978* [prêt contrôlé] | https://archive.org/details/thomisticbibliog0000miet |
+| *Renovatio et reformatio* [prêt contrôlé] | https://archive.org/details/isbn_3402036525 |
+| Autres répertoires en accès restreint (identifiants archive.org) | biographischbibl0020baut ; philosophieetsci0000jean ; repertoiregenera0000vari_c4e8 ; gtu_32400002530446_64 ; bulletinsignalti0000unse_g8j7 |
+
 ## C. Documents restant à obtenir
 
-Les documents suivants n'ont pu être lus : ils sont introuvables en ligne, inaccessibles (prêt contrôlé, page de vérification, images non servies), ou seulement repérés. Aucune thèse ne leur est attribuée dans l'étude, sinon de seconde main et sous cette forme. La colonne de droite dit ce qu'on en attend, d'après les auteurs qui les citent (notes 09-14).
+Les documents suivants n'ont pu être lus : ils sont introuvables en ligne, inaccessibles (prêt contrôlé, page de vérification, images non servies), ou seulement repérés. Aucune thèse ne leur est attribuée dans l'étude, sinon de seconde main et sous cette forme. Un document par ligne, classé par auteur ; la colonne « Piste » dit où le chercher et ce qu'on en attend, d'après les auteurs qui le citent (notes 09-14) ; les liens sont dans la table B, § 8.
 
-| Document | Statut et recherches | Ce qui en est attendu |
+### 1. Scolastiques et théologiens des XIIIe-XVIIIe siècles
+
+| Document | Statut | Piste |
 |---|---|---|
-| Diego Granado S.J., *Commentarii in primam partem*, t. III (*De Trinitate*), Pont-à-Mousson, 1624 (éd. de Séville, 1623) | [A] : notice BDCM sans objet numérique ; exemplaire de l'UNAM non numérisé ; volumes Google Books = autres parties ; fiches PRDL non dépouillées | Sa doctrine de la distinction de raison, de la perfection relative et du *principium quo*, citée par les Salmanticenses, Gonet et Godoy |
-| Joannes Paulus Nazarius O.P., *In Primam partem*, q. 28, controv. 2 | [A] : le volume IA de 1620 est le t. III | Le refus de la perfection relative, la spiration active, le *principium quo* (selon les Salmanticenses et Gonet) |
-| Antoine Goudin O.P., théologie | [A] : PRDL ne recense que la *Philosophia thomistica* | Un traité trinitaire thomiste du XVIIe siècle, non repéré |
-| Vincenzo Lodovico Gotti O.P., *Theologia scholastico-dogmatica*, éd. Venise, 1781, t. I-III | [I] : PDF de la Bibliothèque forale de Biscaye derrière un captcha ; seul le tome trinitaire de 1727 a été lu en partie (Dub. I, n. XLVII-XLIX) | Le reste du traité trinitaire, la pagination et le numéro du tome |
-| Bartolomé de Alarcón S.J., *Prima pars theologiae scholasticae*, Lyon, 1633, tract. V *De Trinitate*, disp. II | [I] : fiche PRDL (2 volumes) non ouverte | La « distinctio virtualis a modernis inventa » visée par Jean de Saint-Thomas, et la censure jésuite de la distinction formelle |
-| Luis de Molina S.J., *Commentaria in Primam partem*, q. 28, a. 3, disp. II-III | [A] : rien sur archive.org ; deux exemplaires Google Livres sans images accessibles | Sa réponse par l'identité adéquate, connue seulement par Ruiz de Montoya, et la censure de la distinction formelle « in fide parum tutam » rapportée par Godoy |
-| Charles Witasse, *Tractatus de SS. Trinitate* | [A] : le seul volume trouvé (1738) traite des sacrements | La lignée francophone du XVIIIe siècle à côté de Tournely |
-| Pierre Collet, *Institutiones theologicae* ; P.-G. Antoine, *Theologia universa speculativa* ; N. L'Herminier, *Summa theologiae* ; L. Bailly, *Theologia dogmatica et moralis* | [A] : aucune numérisation exploitable | Même attente ; Collet continue Tournely |
-| Melchior Cano O.P., leçons sur I, q. 28, a. 2 | [A] : référence nouvelle, signalée par Ledesma | Sa position sur la perfection relative, que Ledesma invoque |
-| Bartolomeo Mastri O.F.M. Conv., *Disputationes in I Sent.* | [A] : seul le livre III est sur IA | Le scotisme du XVIIe siècle sur la distinction formelle |
-| Pedro Hurtado de Mendoza S.J., *Disputationes metaphysicae*, disp. 6 | [A] | La distinction virtuelle intrinsèque (selon Godoy) |
-| Pedro de Godoy O.P., volume trinitaire de la *Prima pars* | [A] : seul le t. I (1696) est repéré | La suite de sa doxographie de la distinction virtuelle |
-| Card. J. Sáenz de Aguirre O.S.B., *S. Anselmi theologia* | [A] | La perfection relative (cité par Franzelin, th. XV) |
-| Zumel, Arrubal, Luis de Torres (Turrianus), Martinon, Jean de Portugal | [I] : références seules, non cherchées | Distinction de raison, perfection relative, *principium quo* (selon les Salmanticenses et Godoy) |
-| Jean Crell, *De uno Deo Patre*, Raków, 1631 (texte latin original) | [A] : seule l'édition des *Opera* (1668) et la traduction anglaise (1665) ont été lues | Collation du ch. LXI, l. II, et des chapitres cités d'après l'anglais |
-| Actes du concile provincial de Cologne (1860) | [I] : numérisation repérée sur archive.org, non ouverte | Le texte cité par Scheeben et Hurter contre les arguments günthériens |
-| P. Galtier S.J., *L'habitation en nous des trois Personnes* (1928) ; *De SS. Trinitate in se et in nobis* (1953) | [A] : 1928 introuvable sur archive.org et sur isidore ; 1953 sur archive.org en accès restreint (prêt contrôlé), https://archive.org/details/bwb_P9-BTZ-055 | Le débat sur l'inhabitation propre (ch. 7) et sur la conscience des personnes (ch. 6) |
-| M.-T.-L. Penido, articles de la *Revue thomiste* (1930) et des *ETL* (1931) ; *Le rôle de l'analogie en théologie dogmatique* (1931) | [A] : notice Google Books seule | Le débat du XXe siècle sur la conscience des personnes divines (ch. 6) |
-| B. Froget O.P., *De l'habitation du Saint-Esprit dans les âmes justes*, appendice sur Pétau, pp. 447-472 | [I] : l'ouvrage est désormais obtenu (https://archive.org/details/delhabitationdus00frog, public) et lu pour les pp. 206-208, 210 (ch. 7, § 7.3.5 ; Appareil, A, III) ; l'appendice reste à lire | La critique détaillée de Pétau (ch. 7) |
-| Fr. Diekamp, *Katholische Dogmatik nach den Grundsätzen des hl. Thomas*, Bd 1 (1938) ; J.-M. Hervé, *Manuale theologiae dogmaticae*, t. II ; M. Daffara, L. Lercher, A. d'Alès (*De Deo trino*), Ch. Boyer | Diekamp : [I], public sur archive.org (https://archive.org/details/diekamp-dogmatik-band-1), OCR Fraktur illisible, à lire sur image ; son *Theologiae dogmaticae manuale* latin est en accès restreint sur archive.org. Hervé, t. II : [I], couche texte sur isidore.co (dossier ITOPL, « 5a. Dogmatic/Herve »), restreint sur archive.org. Lercher : [A], accès restreint sur archive.org. Daffara, d'Alès, Boyer : [A] | Les manuels du XXe siècle sur la perfection relative et la conscience |
-| J. Kleutgen, *Institutiones theologicae*, vol. I (1881) ; F. Stentrup, traité de la Trinité | [A] | La suprarationalité du mystère (Hurter y renvoie) ; un traité jésuite de la fin du XIXe siècle |
-| Henri de Gand, *Summa quaestionum ordinariarum*, a. 53-56 | [I] : exemplaire public de 1520 (Paris, Badius), https://archive.org/details/bub_gb_5Q_a_itqo4EC ; OCR gothique inutilisable, lecture sur image à faire (a. 53 et a. 56, q. 3 en priorité) ; *Quodlibeta* (1613), https://archive.org/details/bub_gb_F_D6Tamw-bkC [I] | Les positions du XIIIe siècle discutées par Scot et Auriol |
-| Billot, *De Deo uno et trino*, 7e éd. (1935) | [I] : repéré, pour collation seulement | Vérification des numéros de thèses et des leçons de l'OCR |
-| Al-Warrāq, éd. et trad. D. Thomas (Cambridge, 1992) ; Ḥasdai Crescas, trad. Lasker (1992) ; texte d'Abélard condamné à Sens | [P] / [I] : connus par relais | Lecture directe des textes adverses cités de seconde main |
-| Guérard des Lauriers, « Le mystère du salut », *Divinitas* 12 (1968), fasc. 2, pp. 375-474 ; tiré à part : *Quaderni di Divinitas* 6, Rome, Libreria editrice della Pontificia Università Lateranense, 1968, 100 p. (SBN IT\ICCU\PBE\0151289) | [A] : page confirmée par le sommaire du fasc. 1 et par la notice de Marschler ; numérisation archive.org `divinitas_1968-04_12_2` en accès restreint (prêt aux lecteurs empêchés) ; connu par une recension (*ETR* 43, 1968) | La sotériologie de l'auteur et son rapport au mystère trinitaire (ch. 7, ch. 9) |
-| Bibliographie de Guérard des Lauriers jusqu'en 1968, *Divinitas* 12 (1968), fasc. 3, pp. I-VI | [A] : archive.org `divinitas_1968-11_12_3`, accès restreint (prêt officiel ou bibliothèque) ; OCLC 312528412 | Bibliographie complète de l'auteur |
-| Guérard des Lauriers, *Le sacrifice : Exposés bibliques et principes de la théologie du sacrifice*, polycopié du Saulchoir (2e partie) ; cité par Massia sous le titre « Principes de la théologie du Sacrifice », p. 28 | [A] : inédit, dactylographié | Sa théologie systématique du sacrifice, connue seulement par Massia (ch. 9, § 9.6) |
-| *Itinéraires* : supplément au n° 141 (mars 1970, 65 p. : texte français du *Breve esame*) ; n° 143 (mai 1970, « Note sur la messe ») ; n° 146 (septembre-octobre 1970 : une « Note sur le Sacrifice » selon Sodalitium, titre à vérifier) ; n° 158 (décembre 1971, pp. 29-69 : original de « L'Offertoire de la Messe ») | [A] : papier seulement (Chiré ; CD-ROM intégral) ; le n° 158 n'est lu que dans la reproduction de 1977 ; sa date est confirmée par l'index de la revue et par Massia | Collation de « L'Offertoire » ; texte français du *Breve esame* ; la note sur le sacrifice de 1970 |
-| « Christus novum instituit Pascha… », édition française d'août 1980 (imprimé d'origine) | [A] : le texte est lu dans la traduction allemande et dans la réimpression de 1987 (Appareil, A, VII) ; reste la pagination de l'édition de 1980 | Pagination et collation |
-| *La concelebración* : original français, *Forts dans la Foi*, supplément au n° 26 (1972) | [A] | Le texte français de la déclaration du 7 août 1972, lue en traduction espagnole (ch. 9, § 9.6) |
-| *La Présence réelle du Verbe incarné dans les espèces consacrées*, Villegenon, 1987 | [A] : annonce de l'éditeur dans *Sous la bannière* n° 16 (1988 : 160 p.) ; compte rendu de F. Ricossa dans *Sodalitium* (éd. fr.) ; aucune numérisation | L'eucharistie et la relation de l'espèce au Verbe |
-| J. de Massia, *Théologie du sacrifice : la doctrine de saint Thomas d'Aquin et ses prolongements dans l'œuvre du P. Guérard des Lauriers*, Téqui, 2022 (ISBN 978-2-7403-2479-0) ; mémoire de licence d'origine, *Du sacrifice naturel au sacrifice sacramentel*, ISTA Toulouse, 2021 | [A] : connu par des recensions (Barthe ; Claves) ; aucun aperçu | Exposé d'ensemble de la doctrine du sacrifice |
-| « Mater Ecclesiae », *Divinitas* 8 (1964), pp. 350-416 ; « L'Église enseignée », *Divinitas* 8 (1964), pp. 97-130 ; « Maria, Mère de l'Église », Rome, 1968, pp. 7-19 | [A] : aucun volume de *Divinitas* 1964 sur archive.org ; prêt entre bibliothèques | Mariologie et ecclésiologie |
-| « La struttura ternaria dell'ente creato », parties [2], [3], [12] et [13] ; originaux français de « La struttura ternaria » et de « L'essere e Dio » | [A] : seule la partie [11] a paru dans *Renovatio* 1974 ; rien dans les fascicules de 1970-1979 | La partie qui devait « situer les plus hauts mystères » (ch. 3, § 3.3.3 ; ch. 10, § 10.4) |
-| *Divinitas* 12 (1968), fasc. 2 et 3, numérisés sur archive.org | [A] : accès restreint (« printdisabled ») ; consultables par le prêt aux lecteurs empêchés ou en bibliothèque | « Le mystère du salut » et la fin de la bibliographie |
-| *Sous la bannière* n° 16 (mars-avril 1988), fac-similé d'un manuscrit de l'auteur | [I] : l'OCR, très altéré, laisse lire « L'ESPRIT DE VERITE » et « la SAINTE TRINITE » ; image non examinée | Un éventuel texte sur l'Esprit Saint et la Trinité |
-| A. Bertuletti, *La presenza di Cristo nel sacramento dell'Eucaristia*, Rome, Libreria editrice della Pontificia Università Lateranense, 1969 (« Corona Lateranensis » 19), 255 p., avec une préface de Guérard des Lauriers | [A] : le livre est de Bertuletti, non de Guérard des Lauriers, qui n'en signe que la préface (SBN IT\ICCU\TO0\0586243) ; non numérisé | La préface seule |
-| *Réflexion sur le Novus Ordo Missæ* (Sodalitium, 2019) : lecture intégrale | [P] : lecture ciblée ; couche OCR médiocre ; rapport avec les *Réflexions* de 1977 non établi | Le reste de l'ouvrage, sur le sacrifice et l'intention |
-| Autres écrits de Guérard des Lauriers : « Le Saint-Esprit, âme de l'Église » (fascicule du Saulchoir : vers 1948 selon la note 22) ; contribution à *Le Saint Esprit* (Cerf, 1942) ; conférences d'Écône (1977), « Misereor super sacrificium » ; inédits publiés par Sodalitium (2023-2026) ; la plupart des autres articles de la *Revue thomiste* | [A] / [I] | Compléments sur l'Esprit Saint, l'eucharistie et le sacrifice |
-| Études sur Guérard des Lauriers : L.-M. de Blignières, *Le mystère de l'être* (Vrin, 2007 ou 2008 : voir ch. 9, n. g9-48), en priorité pp. 308-315 ; Th. Marschler, *Thomistenlexikon* ; Gilliot, *RSPT* (2020) | [A] / [I] ; pour Blignières, seule la recension de J. Vijgen (*The Thomist* 72, 2008) est lue | Lecture d'ensemble de sa métaphysique, pour contrôle ; pp. 308-315 : la triade suppôt, essence, *esse* et les raisons du subsistant, de l'essence et de l'être (*ScG* IV, 11 et 13), d'après la recension (ch. 9, § 9.4) |
-| Guérard des Lauriers (signé M.L.-B.), « Comptes rendus », *Bulletin thomiste* 12 (1963-1965), pp. 5-168 : critique d'A. Patfoort, *L'unité d'être dans le Christ d'après S. Thomas* (1964) | [A] : signalé par *The Thomist* 66 (2002) ; ni sur archive.org ni sur isidore.co en accès libre ; à chercher en bibliothèque (Saulchoir) | L'*esse* du Christ, la relation et l'unité d'être (ch. 9, §§ 9.4-9.5) |
-| Guérard des Lauriers, « Le droit de croire librement et la grâce d'être libre en croyant », *Divinitas* 14 (1970), pp. 235-303 ; « Un nouvel ouvrage de Mons. Piolanti : *Dio Uomo* », *Divus Thomas* (Plaisance) 68 (1965), pp. 275-281 ; « Marie, Mère de l'Église », *Lateranum* 43 (1968), pp. 7-19 ; « L'intelligence humaine atteint la plénitude de sa perfection dans la connaissance de Dieu », *RP* 3-4 (1958), pp. 365-395 (revue à identifier) | [I] : notices de l'*Elenchus bibliographicus* et de la *Freiburger Zeitschrift* (note de recherche 23) | Épistémologie de la foi, christologie, mariologie |
-| Guérard des Lauriers, *La Vie spirituelle*, novembre 1935, avril 1953 (recension de *Dimensions de la foi*), décembre 1960 ; *Sapienza* 12 (1959), pp. 324-343 et 344-346 (discussion de la relation de Gallarate) | [I] : repérés sur archive.org, non lus | Compléments au corpus du ch. 9 |
-| Contribution de Guérard des Lauriers à *Augustinus magister* (1954), vers la p. 1057 ; « La liberté spirituelle », dans *Le Saint-Esprit* (1942), cité par un ouvrage de seconde main | [A] : accès restreint sur archive.org (prêt contrôlé), https://archive.org/details/augustinusmagist0002cong ; https://archive.org/details/bwb_S0-EKT-051_2 ; https://archive.org/details/levisageduressus0000mjle | La théologie de l'Esprit et l'augustinisme de l'auteur |
-| Répertoires en accès restreint sur archive.org : Miethe et Bourke, *Thomistic Bibliography 1940-1978* ; *Renovatio et reformatio* (cite la recension de Patfoort) ; autres items | [A] : URL et statut seulement ; https://archive.org/details/thomisticbibliog0000miet ; https://archive.org/details/isbn_3402036525 ; biographischbibl0020baut, philosophieetsci0000jean, repertoiregenera0000vari_c4e8, gtu_32400002530446_64, bulletinsignalti0000unse_g8j7 | Compléments bibliographiques |
-| Fonds Guérard des Lauriers, Archives de la province dominicaine de France (APDF, cote V. 799 et autres) | [A] : signalé, sous le sigle BHT n° 1, par la note de recherche 23 | Manuscrits, dont peut-être le « manuscrit inédit » utilisé par Blignières |
-| Recueil « Mgr GUERARD des LAURIERS-textes.pdf » (a-c-r-f.com) | [A] : lien mort (404) | Inconnu |
-| Th. Pègues, articles de la *Revue thomiste* sur « l'idée de Dieu en nous » et « la Trinité des Personnes en Dieu » (novembre 1900 ; janvier 1902) | [A] : introuvables sur archive.org et sur isidore.co ; Pègues y renvoie lui-même (*Commentaire*, t. II, p. 101) | Le développement de la distinction de raison fondée (ch. 3, § 3.6) |
-| *Dictionnaire de théologie catholique*, articles « Appropriation » (t. 1), « Missions divines » (t. 10), « Relations divines » (t. 13), « Trinité » (t. 15) | [I] : t. 1-9 publics sur archive.org (https://archive.org/details/dictionnairedet01vaca et suivants) ; t. 10-15 en accès restreint sur archive.org, complets en couche texte sur isidore.co (dossier ITOPL, 12a-12b) ; à lire, de préférence sur image | La synthèse néoscolastique sur l'appropriation, les missions et les relations (ch. 3, 4, 7) |
-| A. Krempel, *La doctrine de la relation chez saint Thomas*, Vrin, 1952 | [I] : PDF sur isidore.co (Calibre 8936), non lu | La relation (ch. 4) |
-| A. Gardeil O.P., *La structure de l'âme et l'expérience mystique*, t. II, Gabalda, 1927, pp. 41-46 | [P, OCR] : public, https://archive.org/details/lastructuredelam0002lepe ; passage repéré, non relu sur image, donc non cité | L'inhabitation (ch. 7) ; Ciappi le range avec Froget (t. II, p. 75) |
-| Durand de Saint-Pourçain, *In Sententias* I, d. 15 ; éditions de Venise (1560, 1569) pour collation | [I] : https://archive.org/details/ARes19106 (vue 151 pour d. 15) ; https://archive.org/details/bub_gb_pFmqwQK7ckQC ; https://archive.org/details/ARes10206 | Les missions selon Durand (ch. 7) ; collation de d. 33, q. 1 |
-| S. Mauro S.J., *Quaestionum theologicarum de Deo trino et uno* l. II (Rome, 1676) ; P. Conti O.S.A., *Tractatus de Sanctissima Trinitate*, t. 2 (Venise, 1680) ; C. Brancasio O.F.M., *De Deo trino et uno*, t. 2 (Naples, 1640) | [I] : publics, https://archive.org/details/bub_gb_KBQpHJf1KGQC ; https://archive.org/details/bub_gb_783pk54iQUgC ; https://archive.org/details/bub_gb_o5kREpP_4mYC ; non dépouillés | La distinction de l'essence et de la relation et les relations subsistantes dans des écoles non encore représentées (ch. 3-4) |
-| Collations sur image restant à faire (Guérard des Lauriers) | *Dimensions de la foi* entier ; « La distinction réelle » (1959) ; « Le mystère du nombre de Dieu » (fins de ligne, p. 82, n. 1) ; *La preuve de Dieu* (n. 89, pp. 157-159, 163, 171-172) ; *Dimensions de la foi*, t. II, p. 171, n. 7 ; pagination des articles de la *Revue thomiste* | Vérification des leçons de l'OCR avant citation définitive |
-| Collations sur image restant à faire | Torres (Google Books) ; Billuart, Vázquez, Ruiz, Lugo, Arriaga, Godoy, Contenson pp. 176-177 ; Pétau, Maldonat, a Lapide, Estius, Knabenbauer, Cornely (OCR seul) ; Auriol, n. 9-14 (leçon du premier passage) ; Jean de Saint-Thomas sur l'imprimé Vivès ou Solesmes | Confirmation des leçons citées « OCR seul » |
-| Lieux repérés non lus | Ruiz de Montoya, disp. IX-XI, XIV, XXXIV et disp. 30, sect. 7-8 ; Vázquez, disp. 120, c. 4-5 ; Torres, q. 28, a. 2 ; Tournely, articles sur les subsistances et existences relatives ; Henno, *De Deo trino* (pagination) ; lettre d'Agathon (colonne de Hardouin incertaine) ; Thomas, III, q. 3, a. 8 | Compléments aux ch. 1, 4, 5 et 7 |
+| B. de Alarcón S.J., *Prima pars theologiae scholasticae* (Lyon, 1633), tract. V, disp. II | [I] | Fiche PRDL non ouverte ; la « distinctio virtualis a modernis inventa » visée par Jean de Saint-Thomas |
+| P.-G. Antoine, *Theologia universa speculativa* | [A] | Aucune numérisation exploitable |
+| L. Bailly, *Theologia dogmatica et moralis* | [A] | Aucune numérisation exploitable ; lignée francophone du XVIIIe s. |
+| C. Brancasio O.F.M., *De Deo trino et uno*, t. 2 (Naples, 1640) | [I] | Public (B, § 8), non dépouillé ; essence, relation, relations subsistantes (ch. 3-4) |
+| M. Cano O.P., leçons sur I, q. 28, a. 2 | [A] | Signalé par Ledesma (T-4.8) ; la perfection relative |
+| P. Collet, *Institutiones theologicae* | [A] | Aucune numérisation exploitable ; continue Tournely |
+| P. Conti O.S.A., *Tractatus de Sanctissima Trinitate*, t. 2 (Venise, 1680) | [I] | Public (B, § 8), non dépouillé ; comme Brancasio |
+| Durand de Saint-Pourçain, *In Sententias* I, d. 15 | [I] | Public (B, § 8) ; les missions (ch. 7) ; collation de d. 33, q. 1 |
+| P. de Godoy O.P., volume trinitaire de la *Prima pars* | [A] | Seul le t. I (1696) repéré ; suite de sa doxographie de la distinction virtuelle |
+| A. Goudin O.P., théologie | [A] | PRDL ne recense que la *Philosophia thomistica* ; traité trinitaire non repéré |
+| V. L. Gotti O.P., *Theologia scholastico-dogmatica* (Venise, 1781), t. I-III | [I] | PDF de la Bibliothèque forale de Biscaye derrière un captcha ; seul le tome de 1727 lu en partie (Dub. I, n. XLVII-XLIX) |
+| D. Granado S.J., *Commentarii in primam partem*, t. III (Pont-à-Mousson, 1624) | [A] | Notice BDCM sans objet numérique ; distinction de raison, perfection relative, *principium quo* (Salmanticenses, Gonet, Godoy) |
+| Henri de Gand, *Summa quaestionum ordinariarum*, a. 53-56 | [I] | Public (B, § 8), OCR gothique inutilisable : lire sur image a. 53 et a. 56, q. 3 ; positions discutées par Scot et Auriol |
+| Henri de Gand, *Quodlibeta* (1613) | [I] | Public (B, § 8) ; même attente |
+| N. L'Herminier, *Summa theologiae* | [A] | Aucune numérisation exploitable |
+| P. Hurtado de Mendoza S.J., *Disputationes metaphysicae*, disp. 6 | [A] | La distinction virtuelle intrinsèque (selon Godoy) |
+| B. Mastri O.F.M. Conv., *Disputationes in I Sent.* | [A] | Seul le livre III sur archive.org ; scotisme du XVIIe s. |
+| S. Mauro S.J., *Quaestionum theologicarum de Deo trino et uno* l. II (Rome, 1676) | [I] | Public (B, § 8), non dépouillé ; comme Brancasio |
+| L. de Molina S.J., *Commentaria in Primam partem*, q. 28, a. 3, disp. II-III | [A] | Rien sur archive.org ; Google Livres sans images ; l'identité adéquate (Ruiz de Montoya) et la censure « in fide parum tutam » (Godoy) |
+| J. P. Nazarius O.P., *In Primam partem*, q. 28, controv. 2 | [A] | Le volume de 1620 est le t. III ; refus de la perfection relative (Salmanticenses, Gonet) |
+| J. Sáenz de Aguirre O.S.B., *S. Anselmi theologia* | [A] | La perfection relative (Franzelin, th. XV) |
+| Ch. Witasse, *Tractatus de SS. Trinitate* | [A] | Seul un volume sur les sacrements (1738) trouvé |
+| Zumel, Arrubal, L. de Torres, Martinon, Jean de Portugal | [I] | Références seules, non cherchées (Salmanticenses, Godoy) |
+
+### 2. Néoscolastiques, manuels et usuels (XIXe-XXe siècles)
+
+| Document | Statut | Piste |
+|---|---|---|
+| L. Billot, *De Deo uno et trino*, 7e éd. (1935) | [I] | Pour collation des numéros de thèses et de l'OCR |
+| Ch. Boyer ; A. d'Alès, *De Deo trino* ; M. Daffara | [A] | Manuels du XXe s. : perfection relative, conscience |
+| Concile provincial de Cologne (1860), actes | [I] | Numérisation repérée sur archive.org, non ouverte ; texte cité par Scheeben et Hurter contre Günther |
+| *Dictionnaire de théologie catholique*, art. « Appropriation », « Missions divines », « Relations divines », « Trinité » | [I] | T. 1-9 publics (B, § 8) ; t. 10-15 restreints, couche texte sur isidore.co (ITOPL, 12a-12b) ; ch. 3, 4, 7 |
+| Fr. Diekamp, *Katholische Dogmatik*, Bd 1 (1938) | [I] | Public (B, § 8), OCR Fraktur illisible : lire sur image ; le *Manuale* latin est restreint |
+| B. Froget O.P., *De l'habitation du Saint-Esprit*, appendice sur Pétau, pp. 447-472 | [I] | Ouvrage obtenu (B, § 4), lu pp. 206-208, 210 (ch. 7, § 7.3.6) ; reste l'appendice |
+| P. Galtier S.J., *L'habitation en nous des trois Personnes* (1928) | [A] | Introuvable (archive.org, isidore.co) ; inhabitation (ch. 7) |
+| P. Galtier S.J., *De SS. Trinitate in se et in nobis* (1953) | [A] | Prêt contrôlé (B, § 8) ; inhabitation, conscience des personnes (ch. 6-7) |
+| A. Gardeil O.P., *La structure de l'âme et l'expérience mystique*, t. II, pp. 41-46 | [P, OCR] | Public (B, § 8) ; à relire sur image avant citation ; inhabitation (ch. 7), rangé avec Froget par Ciappi |
+| J.-M. Hervé, *Manuale theologiae dogmaticae*, t. II | [I] | Couche texte sur isidore.co (ITOPL, « 5a. Dogmatic/Herve ») ; restreint sur archive.org |
+| J. Kleutgen, *Institutiones theologicae*, vol. I (1881) | [A] | La suprarationalité du mystère (Hurter y renvoie) |
+| A. Krempel, *La doctrine de la relation chez saint Thomas* (Vrin, 1952) | [I] | PDF sur isidore.co (Calibre 8936), non lu ; la relation (ch. 4) |
+| L. Lercher, *Institutiones theologiae dogmaticae* | [A] | Accès restreint sur archive.org |
+| Th. Pègues, articles de la *Revue thomiste* (novembre 1900 ; janvier 1902) | [A] | Introuvables ; Pègues y renvoie (*Commentaire*, t. II, p. 101) ; distinction de raison fondée (ch. 3, § 3.6) |
+| M.-T.-L. Penido, articles (*RT* 1930 ; *ETL* 1931) ; *Le rôle de l'analogie* (1931) | [A] | Notice Google Books seule ; conscience des personnes (ch. 6) |
+| F. Stentrup, traité de la Trinité | [A] | Traité jésuite de la fin du XIXe s. |
+
+### 3. Littérature adverse
+
+| Document | Statut | Piste |
+|---|---|---|
+| Abélard, texte condamné à Sens | [I] | Connu par les *Capitula* (DS 721) |
+| J. Crell, *De uno Deo Patre* (Raków, 1631), texte latin original | [A] | Lus : *Opera* (1668) et trad. anglaise (1665) ; collation du l. II, ch. LXI |
+| Ḥasdai Crescas, trad. D. Lasker (1992) | [I] | Connu par relais |
+| Al-Warrāq, éd. et trad. D. Thomas (Cambridge, 1992) | [P] | Connu par relais ; lecture directe |
+
+### 4. Œuvres du P. Guérard des Lauriers
+
+| Document | Statut | Piste |
+|---|---|---|
+| « Le mystère du salut », *Divinitas* 12 (1968), fasc. 2, pp. 375-474 ; tiré à part *Quaderni di Divinitas* 6 (SBN IT\ICCU\PBE\0151289) | [A] | Prêt aux lecteurs empêchés (B, § 8) ; recension *ETR* 43 (1968) ; sotériologie (ch. 7, ch. 9) |
+| Bibliographie jusqu'en 1968, *Divinitas* 12 (1968), fasc. 3, pp. I-VI | [A] | Accès restreint (B, § 8) ; OCLC 312528412 |
+| « La struttura ternaria dell'ente creato », parties [2], [3], [12], [13] ; originaux français de « La struttura ternaria » et de « L'essere e Dio » | [A] | Seule la partie [11] a paru (*Renovatio* 1974) ; la partie sur « les plus hauts mystères » (ch. 3, § 3.3.3 ; ch. 10) |
+| « Mater Ecclesiae » et « L'Église enseignée », *Divinitas* 8 (1964) | [A] | Prêt entre bibliothèques ; mariologie, ecclésiologie |
+| « Marie, Mère de l'Église », *Lateranum* 43 (1968), pp. 7-19 | [I] | Mariologie |
+| « Le droit de croire librement… », *Divinitas* 14 (1970), pp. 235-303 | [I] | Épistémologie de la foi |
+| « L'intelligence humaine atteint la plénitude… », *RP* 3-4 (1958), pp. 365-395 | [I] | Revue à identifier |
+| Recension de Piolanti, *Dio Uomo*, *Divus Thomas* (Plaisance) 68 (1965) | [I] | Christologie |
+| Comptes rendus (signés M.L.-B.), *Bulletin thomiste* 12 (1963-1965), dont la critique de Patfoort, *L'unité d'être dans le Christ* | [A] | Signalé par *The Thomist* 66 (2002) ; bibliothèque du Saulchoir ; l'*esse* du Christ (ch. 9, §§ 9.4-9.5) |
+| *La Vie spirituelle*, nov. 1935, avril 1953, déc. 1960 ; *Sapienza* 12 (1959), pp. 324-346 | [I] | Repérés sur archive.org, non lus ; compléments au ch. 9 |
+| Contribution à *Augustinus magister* (1954), vers la p. 1057 | [A] | Prêt contrôlé (B, § 8) |
+| « La liberté spirituelle », dans *Le Saint-Esprit* (Cerf, 1942) | [A] | Prêt contrôlé (B, § 8) ; théologie de l'Esprit |
+| « Le Saint-Esprit, âme de l'Église », fascicule du Saulchoir (vers 1948) | [A] | Selon la note 22 |
+| *Le sacrifice : Exposés bibliques et principes…*, polycopié du Saulchoir | [A] | Inédit ; connu par Massia (ch. 9, § 9.6) |
+| *Itinéraires*, suppl. au n° 141 (1970 : texte français du *Breve esame*) ; n° 143 ; n° 146 (titre à vérifier) ; n° 158 (1971, original de « L'Offertoire ») | [A] | Papier (Chiré ; CD-ROM intégral) ; collation de « L'Offertoire » |
+| « Christus novum instituit Pascha… », éd. française d'août 1980 | [A] | Pagination ; lu en trad. allemande et réimpression de 1987 |
+| *La concelebración*, original français, *Forts dans la Foi*, suppl. au n° 26 (1972) | [A] | Lu en trad. espagnole (ch. 9, § 9.6) |
+| *La Présence réelle du Verbe incarné…* (Villegenon, 1987) | [A] | Annonce dans *Sous la bannière* n° 16 ; compte rendu Ricossa ; aucune numérisation |
+| *Sous la bannière* n° 16 (1988), fac-similé d'un manuscrit | [I] | Image non examinée ; l'OCR laisse lire « L'ESPRIT DE VERITE », « la SAINTE TRINITE » |
+| *Réflexion sur le Novus Ordo Missæ* (2019), lecture intégrale | [P] | Lecture ciblée ; rapport avec les *Réflexions* de 1977 non établi |
+| Préface à A. Bertuletti, *La presenza di Cristo nel sacramento dell'Eucaristia* (1969) | [A] | Le livre est de Bertuletti (SBN IT\ICCU\TO0\0586243) ; non numérisé |
+| Conférences d'Écône (1977), « Misereor super sacrificium » ; inédits publiés par Sodalitium (2023-2026) ; autres articles de la *Revue thomiste* | [A] / [I] | Esprit Saint, eucharistie, sacrifice |
+| Fonds Guérard des Lauriers, Archives de la province dominicaine de France (APDF, V. 799 et autres) | [A] | Sigle BHT n° 1 (note 23) ; manuscrits, peut-être le « manuscrit inédit » de Blignières |
+| Recueil « Mgr GUERARD des LAURIERS-textes.pdf » (a-c-r-f.com) | [A] | Lien mort (404) |
+
+### 5. Études sur Guérard des Lauriers
+
+| Document | Statut | Piste |
+|---|---|---|
+| L.-M. de Blignières, *Le mystère de l'être. L'itinéraire thomiste de Guérard des Lauriers* (Vrin, 2007 [mars 2008] : A, VII) | [A] | Seule la recension de Vijgen est lue ; en priorité pp. 308-315 (triade suppôt, essence, *esse* ; ch. 9, § 9.4) |
+| J. de Massia, *Théologie du sacrifice* (Téqui, 2022 ; ISBN 978-2-7403-2479-0) ; mémoire *Du sacrifice naturel au sacrifice sacramentel* (ISTA, 2021) | [A] | Connu par des recensions (Barthe ; Claves) |
+| Th. Marschler, *Thomistenlexikon* | [I] | Notice |
+| Gilliot, *RSPT* (2020) | [I] | Article |
+| Répertoires : Miethe et Bourke, *Thomistic Bibliography 1940-1978* ; *Renovatio et reformatio* ; autres | [A] | Accès restreint (B, § 8) ; compléments bibliographiques |
+
+### 6. Collations et lieux repérés non lus
+
+| Document | Statut | Piste |
+|---|---|---|
+| Guérard des Lauriers : *Dimensions de la foi* entier (et t. II, p. 171, n. 7) ; « La distinction réelle » (1959) ; « Le mystère du nombre de Dieu » (p. 82, n. 1) ; *La preuve de Dieu* (n. 89, pp. 157-159, 163, 171-172) ; pagination des articles de la *Revue thomiste* | Collation sur image | Vérifier les leçons de l'OCR avant citation définitive |
+| Torres ; Billuart, Vázquez, Ruiz, Lugo, Arriaga, Godoy, Contenson pp. 176-177 ; Pétau, Maldonat, a Lapide, Estius, Knabenbauer, Cornely ; Auriol, n. 9-14 ; Jean de Saint-Thomas (Vivès ou Solesmes) | Collation sur image | Confirmer les leçons citées « OCR seul » |
+| Ruiz de Montoya, disp. IX-XI, XIV, XXXIV, 30 (sect. 7-8) ; Vázquez, disp. 120, c. 4-5 ; Torres, q. 28, a. 2 ; Tournely (subsistances et existences relatives) ; Henno (pagination) ; lettre d'Agathon (colonne de Hardouin) ; Thomas, III, q. 3, a. 8 | [I] | Compléments aux ch. 1, 4, 5 et 7 |
 
 ## D. Lexique
 
@@ -576,4 +644,4 @@ Une distinction est *realis* lorsqu'elle est entre choses (*res*) indépendammen
 
 L'*identitas adaequata* et l'*identitas inadaequata* sont définies par Gonet : « Illud enim dicitur identificari inadaequate cum aliquo, quod non est idem cum omni eo cum quo illud identificatur, nec identificans est idem cum solo identificato. » Le terme *aequivalenter universalis* est de Gonet : le terme *Deus*, bien qu'absolument singulier, est équivalemment universel à cause de la communicabilité réelle de la nature divine aux trois personnes (ch. 1). Le *principium quo* est ce par quoi le suppôt agit (en Dieu, la nature), le *principium quod* le suppôt qui agit (la personne). La puissance d'engendrer signifie *in recto* la nature et *in obliquo* la relation (Thomas, I, q. 41, a. 5). La *notio* est la raison propre par laquelle on connaît une personne divine ; la *proprietas* est la notion qui convient à une seule personne ; l'*appropriatio* attribue à une personne un nom essentiel commun, en raison d'une ressemblance avec son propre (ch. 7). La *circumincessio* est la présence mutuelle des personnes : « Pater est totus in Filio, totus in Spiritu Sancto… » (Florence, DS 1331).
 
-Termes propres au P. Guérard des Lauriers (ch. 0 à 3 ; exposé en système au ch. 9). *Simplicité conclue / Simplicité crue* : le même énoncé « Dieu est simple », pris par le philosophe comme « éviction de toutes les formes de complexité observables dans le monde créé », et par le croyant comme comportant « primordialement, l'ouverture positive […] à l'ineffable « Distinct » immanent à l'Etre Incréé » (*La preuve de Dieu*, 1966, p. 14). *Le Distinct*, *l'Un-Distinct* : la distinction immanente à l'Être incréé, tenue pour une perfection de l'Un (« L'Un subsistant est Distinct par soi ; c'est là sa perfection », *Renovatio* 1974, p. 474). *Co-essentiels* : en Dieu, « l'Un et le Distinct sont mystérieusement co-essentiels » (*Le péché et la durée de l'Ange*, 1965, p. 5). *Faire nombre* : entrer avec un autre terme dans un dénombrement univoque ; « l'existence de Dieu ne fait pas nombre avec la réalité de la Trinité » (*Dimensions de la foi*, t. I, p. 275). *Un numérique / un métaphysique* : l'unité-minimum qui mesure une collection et l'unité-maximum qui mesure par éminence (*ZphF* 1960, p. 510, n. 8). *Ratio numeri* : la raison formelle du nombre, en deçà de ses catégories (*RSPT* 1940, p. 64). *Opposition dans l'identité* : la définition analogique de la Relation, transposant celle de Cajetan (*RSPT* 1940, p. 73). *Réciprocité* : « la perfection propre de la relation » (*Le péché et la durée de l'Ange*, p. 43), parfaite dans l'Incréé seul. *Ordre* : au sens de « ordre à », l'essence de la relation ; au sens de « un ordre », l'unité d'un ensemble de relations en vertu d'un principe (*ZphF* 1960, p. 505, n. 1) ; « Dieu est Ordre » (p. 507). *Unité d'ordre* : l'unité de l'Être incréé en tant qu'elle se manifeste dans l'ordre d'origine (*Renovatio* 1974, p. 447). *Désunivociser* : refuser à la distinction réelle un sens unique (*ibid.*, pp. 470-472). *Totum non totaliter* : nous saisissons Dieu tout entier, non totalement (*Dimensions de la foi*, t. II, IV 547). *Révélé / révélable* : le donné de foi et la conclusion théologique (« Statut inductif de la théologie », p. 34).
+Termes propres au P. Guérard des Lauriers (ch. 0 à 3 ; exposé en système au ch. 9). *Simplicité conclue / Simplicité crue* : le même énoncé « Dieu est simple », pris par le philosophe comme « éviction de toutes les formes de complexité observables dans le monde créé », et par le croyant comme comportant « primordialement, l'ouverture positive […] à l'ineffable « Distinct » immanent à l'Etre Incréé » (*La preuve de Dieu*, 1966, p. 14). *Le Distinct*, *l'Un-Distinct* : la distinction immanente à l'Être incréé, tenue pour une perfection de l'Un (« L'Un subsistant est Distinct par soi ; c'est là sa perfection », *Renovatio* 1974, p. 474). Seule lecture recevable : le « Distinct » désigne les Personnes, et « l'Un » Dieu en tant que Trinité (*Deus unus*), non l'essence, qui est « in se prorsus indistincta » ; « l'Un-Distinct » paraphrase alors *Deus unus in tribus personis distinctis, non distinctus* (*Auctorem fidei*, DS 2697). Prise de l'essence, la formule tomberait sous cette censure. *Co-essentiels* : en Dieu, « l'Un et le Distinct sont mystérieusement co-essentiels » (*Le péché et la durée de l'Ange*, 1965, p. 5). *Faire nombre* : entrer avec un autre terme dans un dénombrement univoque ; « l'existence de Dieu ne fait pas nombre avec la réalité de la Trinité » (*Dimensions de la foi*, t. I, p. 275). *Un numérique / un métaphysique* : l'unité-minimum qui mesure une collection et l'unité-maximum qui mesure par éminence (*ZphF* 1960, p. 510, n. 8). *Ratio numeri* : la raison formelle du nombre, en deçà de ses catégories (*RSPT* 1940, p. 64). *Opposition dans l'identité* : la définition analogique de la Relation, transposant celle de Cajetan (*RSPT* 1940, p. 73). *Réciprocité* : « la perfection propre de la relation » (*Le péché et la durée de l'Ange*, p. 43), parfaite dans l'Incréé seul. *Ordre* : au sens de « ordre à », l'essence de la relation ; au sens de « un ordre », l'unité d'un ensemble de relations en vertu d'un principe (*ZphF* 1960, p. 505, n. 1) ; « Dieu est Ordre » (p. 507). *Unité d'ordre* : l'unité de l'Être incréé en tant qu'elle se manifeste dans l'ordre d'origine (*Renovatio* 1974, p. 447). *Désunivociser* : refuser à la distinction réelle un sens unique (*ibid.*, pp. 470-472). *Totum non totaliter* : nous saisissons Dieu tout entier, non totalement (*Dimensions de la foi*, t. II, IV 547). *Révélé / révélable* : le donné de foi et la conclusion théologique (« Statut inductif de la théologie », p. 34).

@@ -4,7 +4,7 @@ Textes du P. Michel-Louis Guérard des Lauriers O.P. (plus tard Mgr), reproduits
 
 ## T-7.G1 — *La preuve de Dieu et les cinq voies* (1966), pp. 171-172, n. 90
 
-*Source :* notes de recherche, fichier 19_GdL_metaphysique_lecture_integrale.md, l. 921-925 et 927. *Lien :* https://archive.org/details/divinitas_1966-02_10_1_1. *Statut :* [L, OCR ; image non collationnée]. Renvoi : ch. 7, § 7.3.0.
+*Source :* notes de recherche, fichier 19_GdL_metaphysique_lecture_integrale.md, l. 921-925 et 927. *Lien :* https://archive.org/details/divinitas_1966-02_10_1_1. *Statut :* [L, OCR ; image non collationnée]. Renvoi : ch. 7, § 7.3.1.
 
 > p. 171 : « L'Acte de création étant gratuit, il n'est certes pas nécessaire que le rapport de la créature au Créateur réfléchisse ce qui est intime à Dieu Lui-Même. Cependant, s'il convient éminemment, pour la Gloire de Dieu, que la créature constituée en elle-même, disons la créature créée, montre par similitude quelque chose de la Perfection de Dieu, cette convenance s'impose plus impérieusement, voire même nécessairement, s'il s'agit, non de la créature créée et posée « hors » sa Cause, mais de l'Opération immanente à Dieu, en vertu de laquelle la créature est « en train d'être créée ». »
 
@@ -20,7 +20,7 @@ Textes du P. Michel-Louis Guérard des Lauriers O.P. (plus tard Mgr), reproduits
 
 ## T-7.G2 — *Dimensions de la foi*, t. I, p. 329 ; t. II, note IV, 662, p. 151, et note IV, 823, p. 168
 
-*Source :* notes de recherche, fichier 18_GdL_dimensions_de_la_foi.md, l. 273, 281 et 285. *Lien :* https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/. *Statut :* [L, OCR ; aucune collation sur image possible (PDF « OCR-layer-only »)]. Renvoi : ch. 7, § 7.3.0.
+*Source :* notes de recherche, fichier 18_GdL_dimensions_de_la_foi.md, l. 273, 281 et 285. *Lien :* https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/. *Statut :* [L, OCR ; aucune collation sur image possible (PDF « OCR-layer-only »)]. Renvoi : ch. 7, § 7.3.1.
 
 > t. I, p. 329 : « la fécondité divine trouvant son achèvement adéquat dans les processions et les relations intratrinitaires, c'est à la personne du Verbe qu'il revient de l'exprimer dans l'ordre de la Vérité. Or la fécondité divine se manifestant également par la création, il est convenable que nous trouvions en celle-ci une sorte de projection ou de dédoublement de la procession intelligible. C'est la personne du Verbe qui s'est incarnée, déposant ainsi dans la nature humaine, et par là dans la création tout entière, le terme subsistant de la fécondité propre à l'intelligence divine ; semblablement l'énoncé révélé est comme une trace subsistante de la divine Vérité […] Il y a une sorte d'extension de l'incarnation au domaine de la pure intelligibilité […] C'est cette relation que, par assimilation à la procession du Verbe, et en tant qu'elle a Dieu pour principe, nous désignons sous le nom de révélation »
 
@@ -30,7 +30,7 @@ Textes du P. Michel-Louis Guérard des Lauriers O.P. (plus tard Mgr), reproduits
 
 ## T-7.G3 — « La distinction réelle entre l'essence et l'acte d'être », *Revue thomiste* 59 (1959), pp. 68-71
 
-*Source :* notes de recherche, fichier 16_GdL_metaphysique_trinite.md, l. 167 et 169. *Lien :* https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/. *Statut :* [L, OCR]. Renvoi : ch. 7, §§ 7.3.0 et 7.4.
+*Source :* notes de recherche, fichier 16_GdL_metaphysique_trinite.md, l. 167 et 169. *Lien :* https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/. *Statut :* [L, OCR]. Renvoi : ch. 7, § 7.3.1.
 
 > p. 70 : « Il est vrai de tout existant qu'il est créé par toute la Trinité et « conçu » dans le Verbe ou mesuré par l'idée divine à laquelle il correspond. La production de l'être est attribuée à toute la Trinité, la mesure est simplement appropriée au Verbe : parce qu'à la distinction réelle dans la créature entre l'être et la mesure ne correspond pas de distinction réelle du côté incréé : ni entre la Trinité et le Verbe, ni même entre l'opération créatrice de toute la Trinité et une opération de « conception » qui serait propre au Verbe. Celui-ci ne communique la mesure que dans l'opération créatrice qui ne lui est point propre. En ce qui concerne l'Humanité, le Verbe, comme dans tout autre cas, ne communique que la mesure ; mais il le fait en vertu d'une opération propre à la fois inséparable et réellement distincte de l'opération créatrice. Il n'y a donc pas seulement appropriation de la distinction réelle créée à la Réalité incréée ; à deux aspects réellement distincts de l'Humanité correspondent deux opérations réellement distinctes. L'Humanité n'est pas créature à la manière ordinaire : nous le vérifions une fois de plus ; mais le rapprochement que nous venons de rappeler montre bien, par ce qu'il inclut de similitude, que le Verbe, en assumant, « termine » sans « produire ». »
 
@@ -38,7 +38,7 @@ Textes du P. Michel-Louis Guérard des Lauriers O.P. (plus tard Mgr), reproduits
 
 ## T-7.G4 — « Marie est co-Rédemptrice », *La Pensée catholique* 152 (1974), [322] 1-3 et note (2)
 
-*Source :* notes de recherche, fichier 17_GdL_sacrifice.md, l. 149-155. *Lien :* https://www.caritasveritatis.com/marieestco-redemptrice. *Statut :* [L, texte HTML, non collationné sur image]. Renvoi : ch. 7, § 7.3.0.
+*Source :* notes de recherche, fichier 17_GdL_sacrifice.md, l. 149-155. *Lien :* https://www.caritasveritatis.com/marieestco-redemptrice. *Statut :* [L, texte HTML, non collationné sur image]. Renvoi : ch. 7, § 7.3.1.
 
 > [322] 1 : « En résulterait-il, entre le Rédempteur et la co-Rédemptrice, une dualité qui irait à l'encontre de l'affirmation « unus mediator » (I Tim. II, 5) [...] ? Observons d'emblée qu'il est dit un : « un », et non pas « unique ». Quelle est cette « unité » ? C'est celle d'une opération dont le principe ne laisse pas de comporter distinction. / Que la chose ne soit pas impossible, la Spiration du Saint-Esprit suffit à le prouver. Mais l'explication positive ne peut procéder que de principes propres. »
 
@@ -50,7 +50,7 @@ Textes du P. Michel-Louis Guérard des Lauriers O.P. (plus tard Mgr), reproduits
 
 ## T-7.G5 — « Marie est co-Rédemptrice », [21] 3, [221], [233] 1-2, [332]
 
-*Source :* notes de recherche, fichier 17_GdL_sacrifice.md, l. 117, 119, 141, 143 et 157. *Lien :* https://www.caritasveritatis.com/marieestco-redemptrice. *Statut :* [L, texte HTML, non collationné sur image]. Renvoi : ch. 7, § 7.3.0.
+*Source :* notes de recherche, fichier 17_GdL_sacrifice.md, l. 117, 119, 141, 143 et 157. *Lien :* https://www.caritasveritatis.com/marieestco-redemptrice. *Statut :* [L, texte HTML, non collationné sur image]. Renvoi : ch. 7, § 7.3.1.
 
 > [21] 3 : « Or lorsqu'un projet aboutit à une réalisation parfaite, celui qui agit doit, s'il est sage, s'estimer satisfait. Il peut être « satisfait de soi », mais c'est par concomitance et indirectement. Primordialement, il jouit de cette satisfaction pour ainsi dire objective qui consiste en la fruition d'une proportion, et qui réfléchit dans l'ordre créé la Béatitude de l'Égal intime à la très Sainte Trinité. On peut donc dire que, en vertu du Sacrifice du Christ, Dieu est « satisfait » de l'opération créatrice : celle-ci réalise, par celui-là, la mesure dans laquelle Se complaît la Sagesse. / Cette manière de s'exprimer ne fait que mettre en œuvre la plus haute des « appropriations », celle qui consiste à référer l'un à l'autre un caractère propre de Dieu Créateur d'une part, une donnée intime à Dieu en Lui-Même d'autre part : la seconde constituant le mystérieux fondement du premier. En l'occurrence, c'est la Béatitude de l'Égal, subsistant dans l'Un-Trine, qui justifie le fait d'attribuer à Dieu la « Satisfaction » conçue comme étant la fruition d'une proportion. / Cela étant, il convient donc de dire que le Sacrifice du Christ s'est accompli par mode de satisfaction. »
 
@@ -64,7 +64,7 @@ Textes du P. Michel-Louis Guérard des Lauriers O.P. (plus tard Mgr), reproduits
 
 ## T-7.G6 — *Revue thomiste* 55 (1955), pp. 503-504 ; 56 (1956), pp. 69-70 et 81 ; *Cahiers de Cassiciacum* 3-4 (1980), n. 36 et § 92, n. 75
 
-*Source :* notes de recherche, fichier 20_GdL_cassiciacum_mariologie_sacrifice.md, l. 175, 199, 272, 284, 286 et 292. *Lien :* *Revue thomiste* : PDF OCR fourni à l'étude, sans lien public (édition : revuethomiste.fr) ; *Cahiers* : https://archive.org/details/cahiers_de_cassiciacum. *Statut :* *Revue thomiste* [P, OCR ; lecture ciblée, pagination à collationner sur image] ; *Cahiers* [L, OCR]. Renvoi : ch. 7, § 7.3.0.
+*Source :* notes de recherche, fichier 20_GdL_cassiciacum_mariologie_sacrifice.md, l. 175, 199, 272, 284, 286 et 292. *Lien :* *Revue thomiste* : PDF OCR fourni à l'étude, sans lien public (édition : revuethomiste.fr) ; *Cahiers* : https://archive.org/details/cahiers_de_cassiciacum. *Statut :* *Revue thomiste* [P, OCR ; lecture ciblée, pagination à collationner sur image] ; *Cahiers* [L, OCR]. Renvoi : ch. 7, § 7.3.1.
 
 > RT 55, pp. 503-504 : « En cela, qui se tient *ex parte objecti*, la volonté humaine du Christ n'est pas autonomie : elle ne peut, quant aux objets qu'elle poursuit, qu'être conforme à la volonté ou Sagesse divine : Sagesse du Père, du Fils, du Saint Esprit opérant dans le Christ par mode de causalité efficiente, Sagesse du Verbe opérant distinctement par mode de causalité formelle et exemplaire. Mais cette non-autonomie *ex parte objecti* n'ôte pas que le Christ est éminemment libre en tant qu'il exerce, au service de Dieu le Père, une activité humaine : liberté de choix, puisqu'il se soumet librement […], et par amour ; liberté de spontanéité, puisque celle-ci est portée habituellement dans le Christ à une mesure suprahumaine, en vertu de la motion constante des dons […]. C'est Dieu […] ou l'Esprit-Saint (6°) qui ont l'initiative du décret de Rédemption. Cela n'ôte pas que Jésus agisse librement […] ; et c'est ce qu'exprime éminemment le fait que le Christ s'offre lui-même : le vouloir humain étant parfaitement conforme (*ex parte objecti voluntatis*) au vouloir divin, on peut attribuer au vouloir humain le fait que le Christ s'offre comme homme à toute la Trinité, *Deo*, bien que, lorsque le Christ parle lui-même, il réfère d'ordinaire cette offrande au Père, parce qu'il est Fils. On voit ici que c'est l'absence d'autonomie qui fonde dans le Christ la plénitude de la liberté. Aucune créature en effet ne peut disposer d'elle-même, de sa vie et de son être. En tant qu'« elle est quelque chose de créé », l'Humanité sainte du Christ n'a pas qualité pour s'offrir ; […] Cependant le Christ s'offre lui-même, et cela activement même en tant qu'homme, par la médiation de son vouloir divin auquel le vouloir humain se conforme, et pour autant s'identifie *ex parte objecti*. »
 
@@ -80,7 +80,7 @@ Textes du P. Michel-Louis Guérard des Lauriers O.P. (plus tard Mgr), reproduits
 
 ## T-7.G7 — *Dimensions de la foi*, t. I, p. 140 ; t. II, notes III, 7, IV, 29, IV, 825, et Exc. VIII, pp. 282-284
 
-*Source :* notes de recherche, fichier 18_GdL_dimensions_de_la_foi.md, l. 161, 252, 255, 266, 538, 539 et 542. *Lien :* https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/. *Statut :* [L, OCR ; aucune collation sur image possible (PDF « OCR-layer-only »)]. Renvoi : ch. 7, § 7.3.0.
+*Source :* notes de recherche, fichier 18_GdL_dimensions_de_la_foi.md, l. 161, 252, 255, 266, 538, 539 et 542. *Lien :* https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/. *Statut :* [L, OCR ; aucune collation sur image possible (PDF « OCR-layer-only »)]. Renvoi : ch. 7, § 7.3.1.
 
 > t. I, p. 140 : « Dieu, incarné, demeure Dieu : l'humanité du Christ … le chemin qui y conduit : à tel point que cette humanité n'aurait, séparée de la personne du Verbe en laquelle elle subsiste, aucune consistance ontologique, c'est-à-dire qu'elle n'existerait pas … un ordre nécessaire dont notre lecture humaine remonte le cours ; mais qu'il ne faudrait pas, pour autant, inverser »
 

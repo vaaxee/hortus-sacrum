@@ -2,7 +2,9 @@
 
 Les textes sont reproduits tels que le dossier préparatoire les a transcrits (latin ou grec, puis traduction française du dossier), dans l'ordre où le chapitre les appelle. Les crochets carrés et les « […] » sont ceux du dossier. Les statuts de lecture sont donnés en fin de référence : [L] lu, [P] partiel ; « OCR seul » signale un texte tiré de la reconnaissance optique d'un exemplaire numérisé, non collationné sur l'image de la page ; les mots grecs et hébreux illisibles dans l'OCR ont été restitués par le dossier d'après les gloses latines des auteurs, et sont signalés comme tels.
 
-### T-8.1 — Augustin, *De Trinitate* I, 7, 14 et I, 11, 22 : la règle *forma Dei / forma servi*
+## T-8.1 — Augustin, *De Trinitate* I, 7, 14 et I, 11, 22 : la règle *forma Dei / forma servi*
+
+*Renvoi : ch. 8, § 8.3.*
 
 > « Et haec nobis regula per omnes sacras Scripturas dissolvendae huius quaestionis ex uno capitulo Epistulae Pauli apostoli promitur […] Est ergo Dei Filius Deo Patri natura aequalis, habitu minor. »
 >
@@ -12,7 +14,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Augustin, *De Trinitate* I, 7, 14 ; I, 11, 22, texte latin d'augustinus.it (https://www.augustinus.it/latino/trinita/trinita_01_libro.htm) [L]
 
-### T-8.2 — Augustin, *De Trinitate* II, 1, 2-3 et II, 3, 5 : la règle *de Patre* (« non inaequalitas sed nativitas »)
+## T-8.2 — Augustin, *De Trinitate* II, 1, 2-3 et II, 3, 5 : la règle *de Patre* (« non inaequalitas sed nativitas »)
+
+*Renvoi : ch. 8, § 8.3.*
 
 > « Quamobrem quamquam firmissime teneamus de Domino nostro Iesu Christo et per Scripturas disseminatam et a doctis catholicis earumdem Scripturarum tractatoribus demonstratam tamquam canonicam regulam quomodo intellegatur Dei Filius et aequalis Patri secundum Dei formam in qua est et minor Patre secundum servi formam quam accepit, in qua forma non solum Patre sed etiam Spiritu Sancto, neque hoc tantum sed etiam se ipso minor inventus est, non se ipso qui fuit sed se ipso qui est quia forma servi accepta formam Dei non amisit […] ; sunt tamen quaedam in divinis eloquiis ita posita ut ambiguum sit ad quam potius regulam referantur, utrum ad eam qua intellegimus minorem Filium in assumpta creatura, an ad eam qua intellegimus non quidem minorem esse Filium sed aequalem Patri, tamen ab illo hunc esse Deum de Deo, lumen de lumine. Filium quippe dicimus Deum de Deo; Patrem autem Deum tantum, non "de Deo". Unde manifestum est quod Filius habeat alium de quo sit et cui Filius sit; Pater autem non Filium de quo sit habeat sed tantum cui Pater sit. »
 >
@@ -26,7 +30,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Augustin, *De Trinitate* II, 1, 2-3 ; II, 3, 5, augustinus.it (https://www.augustinus.it/latino/trinita/trinita_02_libro.htm) [L]
 
-### T-8.3 — Hilaire de Poitiers, *De Trinitate* IX, n. 14 : la règle des deux formes
+## T-8.3 — Hilaire de Poitiers, *De Trinitate* IX, n. 14 : la règle des deux formes
+
+*Renvoi : ch. 8, § 8.3.*
 
 > « Haec igitur demonstranda a me paucis fuerunt, ut utriusque naturae personam tractari in Domino Jesu Christo meminissemus: quia qui in forma Dei manebat, 269 formam servi accepit, per quam obediens usque ad mortem fuit. Obedientia enim mortis non est in Dei forma, sicuti nec Dei forma inest in forma servi. Per sacramentum autem evangelicae dispensationis non alius est in forma servi, quam qui in forma Dei est: cum tamen servi formam accipere, et in forma Dei manere non idem sit; cumque accipere formam servi, nisi per evacuationem suam, non potuerit qui manebat in Dei forma, non conveniente sibi formae utriusque concursu. Sed non alius atque diversus est, qui se exinanivit, et qui formam servi accepit. Accepisse enim non potest ejus esse qui non sit; quia ejus sit, qui subsistat, accipere. Ergo evacuatio formae non est abolitio naturae: quia qui se evacuat, non caret sese; et qui accipit, manet. Et cum (idem) ipse sit evacuans et accipiens, habet quidem in eo sacramentum, quod se evacuat et accipit; non tamen habet interitum, ne non exstet evacuans, et ne non sit accipiens. Itaque evacuatio eo proficit, ut proficiat forma servi, non ut Christus, qui in forma Dei erat, Christus esse non maneat; cum formam servi non nisi Christus acceperit. Qui cum se evacuaverit, ut manens Spiritus Christus idem Christus homo esset; in corpore demutatio habitus et assumptio naturae, naturam manentis divinitatis non peremit: quia unus atque idem Christus sit, et demutans habitum, et assumens. »
 >
@@ -34,7 +40,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Hilaire, *De Trinitate* IX, 14, PL 10, texte de Wikisource latin (https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/9), non collationné sur image [L]
 
-### T-8.4 — Grégoire de Nazianze, *Discours* 30, § 13 : Jn 17, 3 et Mc 10, 18
+## T-8.4 — Grégoire de Nazianze, *Discours* 30, § 13 : Jn 17, 3 et Mc 10, 18
+
+*Renvoi : ch. 8, § 8.3.*
 
 > « Ὄγδοόν ἐστιν αὐτοῖς τό· Ἵνα γινώσκωσι σὲ τὸν μόνον ἀληθινὸν θεὸν καὶ ὃν ἀπέστειλας Ἰησοῦν Χριστόν· καὶ τό· Οὐδεὶς ἀγαθός, εἰ μὴ εἶς ὁ θεός. τοῦτο δὲ καὶ πάντῃ ῥᾴστην ἔχειν τὴν λύσιν μοι φαίνεται. εἰ γὰρ τὸ μόνον ἀληθινὸν ἐπὶ τοῦ πατρὸς θήσεις, ποῦ θήσεις τὴν αὐτοαλήθειαν; καὶ γὰρ εἰ Τῷ μόνῳ σοφῷ θεῷ, ἢ Τῷ μόνῳ ἔχοντι ἀθανασίαν, φῶς οἰκοῦντι ἀπρόσιτον, ἢ Βασιλεῖ τῶν αἰώνων ἀφθάρτῳ, ἀοράτῳ, Καὶ μόνῳ σοφῷ θεῷ νοήσεις οὕτως, οἰχήσεταί σοι θάνατον κατακριθεὶς ὁ υἱός, ἢ σκότος, ἢ τὸ μὴ σοφὸς εἶναι, μηδὲ βασιλεύς, μηδὲ ἀόρατος, μηδὲ ὅλως θεός, ὃ τῶν εἰρημένων κεφάλαιον. πῶς δαὶ οὐκ ἀπολεῖ μετὰ τῶν ἄλλων καὶ τὴν ἀγαθότητα, ἢ μάλιστα μόνου θεοῦ; ἀλλ' οἶμαι τὸ μέν· Ἵνα γινώσ κωσι σὲ τὸν μόνον ἀληθινὸν θεόν, ἐπ' ἀναιρέσει λέγεσθαι τῶν οὐκ ὄντων μὲν θεῶν, λεγομένων δέ. οὐ γὰρ ἂν προσέκειτο· Καὶ ὃν ἀπέστειλας Ἰησοῦν Χριστόν, εἰ πρὸς ἐκεῖνον ἀντιδιῄρητο τὸ μόνον ἀληθινόν, ἀλλὰ μὴ κατὰ κοινοῦ τῆς θεότητος ἦν ὁ λόγος. »
 >
@@ -42,7 +50,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Grégoire de Nazianze, *Or.* 30 (quatrième discours théologique), § 13, PG 36, texte grec en PDF (http://khazarzar.skeptik.net/pgm/PG_Migne/Gregory%20of%20Nazianzus_PG%2035-38/De%20filio%20orat%2030.pdf) ; traduction faite sur le grec dans le dossier préparatoire [L]
 
-### T-8.5 — Augustin, *Contra Maximinum* II, 15, 4 ; 18, 4 ; 23, 5 ; 23, 7
+## T-8.5 — Augustin, *Contra Maximinum* II, 15, 4 ; 18, 4 ; 23, 5 ; 23, 7
+
+*Renvoi : ch. 8, §§ 8.3 et 8.4.*
 
 > (II, 15, 4, sur Jn 17, 3) « Dicit quidem Filius ad Patrem: Haec est autem vita aeterna, ut cognoscant te solum verum Deum, et quem misisti Iesum Christum 77; id est, te et quem misisti Iesum Christum, cognoscant solum verum Deum. In quibus verbis vos solum Patrem non cum Filio verum accipientes Deum, quid aliud quam Filium negatis verum Deum? Quia vero Pater et Filius, non duo dii, sed unus est Deus; sine dubio et Filius verus est Deus, et adiuncto Spiritu Sancto solus est Deus. Neque enim movere nos debet, quod nominatus non est hoc loco Spiritus Sanctus, tamquam non sit Deus, aut non sit verus Deus. Tale est enim hoc quale si quis dicat, nescire Christum ea quae Dei sunt; quoniam dixit Apostolus sic: Et quae Dei sunt, nemo scit, nisi Spiritus Dei 78. Hoc est enim: Nemo scit, nisi Spiritus Dei; quod est: Solus ea scit Spiritus Dei. Sicut ergo ab hac scientia, quam non habere nisi Spiritus Dei dictus est, non excluditur Christus; sic ab eo quod Pater et Christus dictus est solus verus Deus, non excluditur Spiritus Sanctus. »
 >
@@ -56,7 +66,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Augustin, *Contra Maximinum Arianum* II, augustinus.it (https://www.augustinus.it/latino/contro_massimino/contro_massimino_2_libro.htm) ; les appels de note chiffrés du site sont conservés [L]
 
-### T-8.6 — Thomas d'Aquin, *Summa theologiae* I, q. 31, a. 4, co. et ad 1 : l'exclusive « solus »
+## T-8.6 — Thomas d'Aquin, *Summa theologiae* I, q. 31, a. 4, co. et ad 1 : l'exclusive « solus »
+
+*Renvoi : ch. 8, § 8.3.*
 
 > « Respondeo dicendum quod, cum dicimus, solus pater est Deus, haec propositio potest habere multiplicem intellectum. Si enim solus ponat solitudinem circa patrem, sic est falsa, secundum quod sumitur categorematice. Secundum vero quod sumitur syncategorematice, sic iterum potest intelligi multipliciter. Quia si excludat a forma subiecti, sic est vera, ut sit sensus, solus pater est Deus, idest, ille cum quo nullus alius est pater, est Deus. Et hoc modo exponit Augustinus, in VI de Trin., cum dicit, solum patrem dicimus, non quia separatur a filio vel spiritu sancto; sed hoc dicentes, significamus quod illi simul cum eo non sunt pater. Sed hic sensus non habetur ex consueto modo loquendi, nisi intellecta aliqua implicatione, ut si dicatur, ille qui solus dicitur pater, est Deus. Secundum vero proprium sensum, excludit a consortio praedicati. Et sic haec propositio est falsa, si excludit alium masculine, est autem vera, si excludit aliud neutraliter tantum, quia filius est alius a patre, non tamen aliud; similiter et spiritus sanctus. Sed quia haec dictio solus respicit proprie subiectum, ut dictum est, magis se habet ad excludendum alium quam aliud. Unde non est extendenda talis locutio; sed pie exponenda, sicubi inveniatur in authentica Scriptura. »
 >
@@ -66,19 +78,14 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Thomas d'Aquin, *ST* I, q. 31, a. 4, Corpus Thomisticum (https://www.corpusthomisticum.org/sth1028.html) [L]
 
-### T-8.7 — Calvin, *Institutio christianae religionis* I, 13, §§ 23, 25, 26 : l'*autotheos*, Jn 17, 3, Jn 14, 28, 1 Co 15, 24
+## T-8.7 — Calvin, *Institutio christianae religionis* I, 13, §§ 23, 25, 26 : l'*autotheos*, Jn 17, 3, Jn 14, 28, 1 Co 15, 24
 
-> (§ 23) « Ex hac lacuna prodiit aliud non dissimile monstrum. Nebulones enim quidam, ut serveticae impietatis invidiam ac dedecus effugerent, tres quidem personas esse confessi sunt, sed ratione addita, quod pater, qui vere et proprie unicus est Deus, filium et spiritum formando, suam in eos deitatem transfudit. Nec vero abstinent ab horrendo loquendi genere, patrem hac nota distingui a filio et spiritu, quia sit solus essentiator. Colorem hunc primo obtendunt, passim Christum vocari Dei filium; unde colligunt non alium proprie Deum esse nisi patrem. Atqui non observant, quamvis Dei nomen filio quoque sit commune, tamen [κατ' ἐξοχήν, grec altéré dans l'OCR] patri interdum adscribi, quia fons est ac principium deitatis; idque ut notetur simplex essentiae unitas. Excipiunt, si vere est Dei filius, absurdum esse censeri personae filium. Ego utrumque verum esse respondeo, Dei nempe esse filium, quia sermo est a patre ante saecula genitus (nondum enim de mediatoris persona nobis sermo est), et tamen explicandi causa habendam esse rationem personae, ut nomen Dei non simpliciter sumatur, sed pro patre. Nam si non alium censemus Deum quam patrem, non obscure dejicitur filius ab hoc gradu. Ergo quoties deitatis fit mentio, minime admitti debet antithesis inter filium et patrem, quasi huic tantum conveniat nomen veri Dei. […] Nec valet cavillum illud, transferri ad Christum quod Dei proprium est, quia sit relucentia gloriae ipsius. Nam quum ubique ponatur nomen Jehovae, sequitur deitatis respectu ex se ipso esse. Nam si est Jehovah, negari non potest quin idem sit ille Deus qui per Jesaiam alibi (44, 6) clamat: ego, ego sum, et praeter me non est Deus. […] Quomodo autem creator qui omnibus esse dat, non erit ex se ipso, sed essentiam aliunde mutuabitur? Nam quisquis essentiatum a patre filium esse dicit, a se ipso negat esse. Reclamat autem spiritus sanctus, illum Jehovah nominans. »
->
-> (§ 25) « […] quia et pater, nisi Deus esset, non poterat esse pater; et filius non aliter filius nisi quia Deus. Deitatem ergo absolute ex se ipsa esse dicimus. Unde et filium, quatenus Deus est, fatemur ex se ipso esse, sublato personae respectu; quatenus vero filius est, dicimus esse ex patre. Ita essentia ejus principio caret; personae vero principium est ipse Deus. Et quidem orthodoxi scriptores, quicunque olim de trinitate loquuti sunt, ad personas tantum retulerunt hoc nomen; quando non modo absurdus esset error, in ipsa distinctione complecti essentiam, sed nimis crassa impietas. […] Denique si pater et Deus synonyma essent, sic deificator esset pater; nihil in filio residuum esset praeter umbram; nec aliud esset trinitas quam conjunctio Dei unius cum duabus rebus creatis. »
->
-> (§ 26) « Quod objiciunt, Christum, si proprie sit Deus, filium Dei perperam vocari, jam responsum est, quia fit unius personae ad alteram comparatio, nomen Dei non sumi indefinite, sed restringi ad patrem, quatenus deitatis est principium, non essentiando, ut fanatici nugantur, sed ratione ordinis. Hoc sensu accipitur sermo ille Christi ad patrem (Joann. 17, 3): haec est vita aeterna ut credant te unum verum Deum, et quem misisti Jesum Christum. Nam in mediatoris persona loquens, medium gradum tenet inter Deum et homines, neque tamen ideo imminuitur ejus majestas. […] Tenendum igitur est, quoties Christus in persona mediatoris patrem compellat, sub hoc Dei nomine divinitatem complecti, quae ipsius quoque est. Sic quum apostolis diceret (Joann. 14, 28 et 16, 7): expedit me ascendere ad patrem, quia pater major me est, non secundam divinitatem tantum sibi tribuit, ut sit quoad aeternam essentiam patre inferior; sed quia coelesti gloria potitus fideles colligit in ejus participationem. In superiore gradu patrem locat, quatenus differt conspicua splendoris perfectio, quae in coelo apparet, ab ea gloriae mensura quae conspecta fuit in ipso carne vestito. Eadem ratione alibi (1 Cor. 15, 24) Paulus Christum dicit redditurum Deo et patri regnum, ut sit Deus omnia in omnibus. Nihil absurdius quam auferre perpetuitatem Christi deitati. Quod si nunquam desinet esse Dei filius, sed idem manebit semper qui fuit ab initio, sequitur, sub patris nomine unicam Dei essentiam, quae utriusque communis est, comprehendi. »
->
-> (§ 23) « De ce bourbier est sorti un autre monstre semblable. Certains vauriens, pour échapper à l'odieux et à la honte de l'impiété de Servet, ont bien confessé qu'il y a trois personnes, mais en ajoutant cette raison : que le Père, qui est vraiment et proprement l'unique Dieu, en formant le Fils et l'Esprit, a transfusé en eux sa déité. Et ils ne s'abstiennent pas de cette horrible façon de parler : le Père se distingue du Fils et de l'Esprit par cette marque qu'il est seul "essentiateur". Ils couvrent d'abord cela de ce prétexte que le Christ est partout appelé Fils de Dieu ; d'où ils concluent que nul autre n'est proprement Dieu que le Père. Or ils n'observent pas que, bien que le nom de Dieu soit commun aussi au Fils, il est cependant parfois attribué par excellence au Père, parce qu'il est la source et le principe de la déité ; et cela pour marquer la simple unité de l'essence. Ils objectent : s'il est vraiment Fils de Dieu, il est absurde de le tenir pour fils d'une personne. Je réponds que les deux sont vrais : il est Fils de Dieu, parce qu'il est la Parole engendrée du Père avant les siècles (car nous ne parlons pas encore de la personne du médiateur), et pourtant, pour s'expliquer, il faut tenir compte de la personne, de sorte que le nom de Dieu ne soit pas pris absolument, mais pour le Père. Car si nous ne tenons pour Dieu nul autre que le Père, le Fils est clairement précipité de ce rang. Donc, chaque fois qu'il est fait mention de la déité, il ne faut nullement admettre d'antithèse entre le Fils et le Père, comme si le nom de vrai Dieu ne convenait qu'à celui-ci. […] Et cette chicane ne vaut pas, que ce qui est propre à Dieu est transféré au Christ parce qu'il est le reflet de sa gloire. Car puisque partout est posé le nom de Jéhovah, il s'ensuit qu'au regard de la déité il est de lui-même. S'il est Jéhovah, on ne peut nier qu'il soit ce même Dieu qui crie ailleurs par Isaïe : "Moi, moi je suis, et hors de moi il n'y a pas de Dieu." […] Et comment le créateur, qui donne l'être à toutes choses, ne sera-t-il pas de lui-même, mais empruntera-t-il son essence d'ailleurs ? Car quiconque dit le Fils "essentié" par le Père nie qu'il soit de lui-même. Or l'Esprit Saint réclame, en le nommant Jéhovah. » (§ 25) « […] parce que le Père, s'il n'était Dieu, ne pouvait être Père ; et le Fils n'est Fils que parce qu'il est Dieu. Nous disons donc que la déité, absolument, est d'elle-même. D'où nous confessons aussi que le Fils, en tant qu'il est Dieu, est de lui-même, abstraction faite de la personne ; mais en tant qu'il est Fils, nous disons qu'il est du Père. Ainsi son essence est sans principe ; mais le principe de la personne est Dieu même. Et de fait les écrivains orthodoxes qui ont jadis parlé de la Trinité ont rapporté ce nom [de principe] aux seules personnes ; car ce serait non seulement une erreur absurde, mais une impiété par trop grossière, de comprendre l'essence dans la distinction même. […] Enfin, si "Père" et "Dieu" étaient synonymes, le Père serait ainsi "déificateur" ; il ne resterait dans le Fils qu'une ombre ; et la Trinité ne serait rien d'autre que la conjonction d'un Dieu unique avec deux choses créées. » (§ 26) « Quant à ce qu'ils objectent, que le Christ, s'il est proprement Dieu, est appelé à tort Fils de Dieu, il a déjà été répondu : puisqu'il se fait une comparaison d'une personne à l'autre, le nom de Dieu n'est pas pris indéfiniment, mais restreint au Père, en tant qu'il est le principe de la déité, non en "essentiant", comme radotent ces fanatiques, mais en raison de l'ordre. C'est en ce sens que se prend cette parole du Christ au Père (Jn 17, 3) : "La vie éternelle, c'est qu'ils croient que tu es le seul vrai Dieu, et celui que tu as envoyé, Jésus-Christ." Car, parlant en la personne du médiateur, il tient un rang intermédiaire entre Dieu et les hommes, et pourtant sa majesté n'en est pas diminuée. […] Il faut donc tenir que, chaque fois que le Christ, en la personne du médiateur, s'adresse au Père, il comprend sous ce nom de Dieu la divinité, qui est aussi la sienne. Ainsi, quand il disait aux apôtres (Jn 14, 28 et 16, 7) : "Il vous est bon que je monte vers le Père, car le Père est plus grand que moi", il ne s'attribue pas seulement une divinité seconde, de sorte qu'il serait inférieur au Père quant à l'essence éternelle ; mais c'est que, mis en possession de la gloire céleste, il rassemble les fidèles pour y avoir part. Il place le Père à un rang supérieur, en tant que la perfection visible de la splendeur qui paraît au ciel diffère de cette mesure de gloire qui a été vue en lui revêtu de chair. Pour la même raison Paul dit ailleurs (1 Co 15, 24) que le Christ rendra le royaume à Dieu le Père, afin que Dieu soit tout en tous. Rien de plus absurde que d'ôter la perpétuité à la déité du Christ. Que s'il ne cessera jamais d'être Fils de Dieu, mais demeurera toujours le même qu'il fut dès le commencement, il s'ensuit que sous le nom de Père est comprise l'unique essence de Dieu, qui est commune à l'un et à l'autre. »
->
-> — Calvin, *Institutio* (éd. 1559), éd. Tholuck, t. I, p. 105-109 (https://archive.org/details/joanniscalviniin01calv), OCR seul, non collationné sur image ; texte d'un adversaire, cité pour sa formulation [L]
+*Renvoi : ch. 8, § 8.5.* Pièce fusionnée avec T-5.2 : le même texte de Calvin (*Institutio*, éd. 1559, I, 13, §§ 23, 25, 26 : l'*autotheos*, Jn 17, 3, Jn 14, 28, 1 Co 15, 24), latin et traduction, est donné en **Annexe, T-5.2** (éd. Tholuck, t. I, pp. 105-109 [L, OCR seul]). Le numéro T-8.7 est conservé pour les renvois du corps.
 
-### T-8.8 — Maldonat, *Commentarii in quatuor Evangelistas*, sur Jn 17, 3
+
+## T-8.8 — Maldonat, *Commentarii in quatuor Evangelistas*, sur Jn 17, 3
+
+*Renvoi : ch. 8, § 8.4.*
 
 > « Majus hic nobis negotium Ariani facessebant, solum hic Patrem verum Deum appellari, Filium ab ea excludi appellatione: Ut cognoscant Te solum Deum verum, et postea: et, quem misisti, Jesum Christum. […] Quia magnum hoc loco praesidium erroris sui Ariani collocabant, magno contra studio Catholici utebantur, ut eos inde deturbarent; itaque multis modis respondebant, sive Tertullianus, sive aliquis et Tertulliano, et Arii aetate posterior is auctor est, cui de Trinitate inter Tertulliani opera liber inscribitur, et Hilarius, et Ambrosius, et Augustinus et Beda respondent, tria illa verba: solum Deum verum, non solum Patri, sed Filio etiam attribui per conjunctionem illam: et, quem misisti, Jesum Christum, quasi is sit, ut Augustinus ait, ordo verborum: Haec est vita aeterna, ut Te et, quem misisti, Jesum Christum cognoscant solum verum Deum; nam ut ita loquamur, sermo etiam Latinus patitur. Si noluisset, se, inquit Tertullianus, etiam Deum intelligi, cur addidit: Et, quem misisti, Jesum Christum, nisi quoniam et Deum accipi voluit? quoniam, si se Deum nollet intelligi, addidisset: Et, quem misisti, hominem Jesum Christum; nunc autem nec addidit, nec se nobis hominem tantummodo Christus tradidit, sed Deo junxit, ut et Deum per hanc conjunctionem, sicut est, intelligi vellet. Nescio, an haec interpretatio ab iis, quibus non placet, refutari possit; ego enim, qua ratione possit, non invenio.
 >
@@ -94,7 +101,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Jean Maldonat, *Commentarii in quatuor Evangelistas*, éd. Mayence 1840-1844, t. V, p. 804-806 (https://archive.org/details/commentarii_in_quatuor_evangelistas_i-v_1668-joannis_maldonati), OCR seul, non collationné sur image ; grec altéré dans l'OCR ; la fin du lieu (les deux « questions » restantes) n'est pas lue [L, fin : P]
 
-### T-8.9 — Thomas d'Aquin, *Super Ioannem*, cap. 17, lect. 1 (Jn 17, 3)
+## T-8.9 — Thomas d'Aquin, *Super Ioannem*, cap. 17, lect. 1 (Jn 17, 3)
+
+*Renvoi : ch. 8, § 8.4 (pièce non appelée dans le corps : lieu auquel elle se rapporte).*
 
 > « Secundo exponendum est hoc quod dicit te solum verum Deum. Manifestum est enim quod Christus loquebatur ad patrem, cum ergo dicat te solum verum Deum, videtur quod solus Deus pater sit Deus verus. Quod quidem concedunt Ariani dicentes, filium differre a patre per essentiam, cum sit substantia creata, magis tamen et perfectius inter omnes creaturas patris divinitatem participans, intantum quod dicatur Deus, sed non verus, quia non est Deus per naturam, sed solus pater. Sed contra hoc arguit Hilarius. Constat enim quod cum volumus scire de re aliqua utrum sit vera, ex duobus scire possumus: scilicet ex natura et ex virtute eius. Verum enim aurum est quod habet veri auri speciem; quod quidem scimus, si facit veri auri operationem. Si ergo habemus de filio quod habeat veram Dei naturam, et hoc per veram operationem divinitatis, quam exercet, manifestum est quod est verus Deus. Quod autem exerceat filius vera opera divinitatis, patet supra V, 19: quaecumque pater facit, haec et filius similiter facit. Et iterum dicit: sicut pater habet vitam in semetipso, non quidem participatam, ita et filio dedit vitam habere in semetipso; I Io. ult., v. 20: ut simus in vero filio eius Iesu Christo. Hic est verus Deus et vita aeterna. Dicit autem te solum Deum, secundum Hilarium, non excludens aliquid. Unde non dicit absolute te solum, sed addit et quem misisti Iesum Christum; quasi diceret ut cognoscant te et quem misisti Iesum Christum, esse unum solum et verum Deum: secundum illum modum loquendi: tu solus altissimus, Iesu Christe, cum sancto spiritu. Nec facit mentionem de spiritu sancto: quia ubicumque ponuntur pater et filius, et praecipue in his quae ad maiestatem divinitatis pertinent, cointelligitur spiritus sanctus, qui est nexus amborum. »
 >
@@ -102,7 +111,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Thomas d'Aquin, *Super Evangelium S. Ioannis lectura* 17, l. 1, Corpus Thomisticum (https://www.corpusthomisticum.org/cih13.html) ; la seconde lecture, d'après Augustin, n'est pas recopiée [L]
 
-### T-8.10 — Hilaire de Poitiers, *De Trinitate* IX, n. 33-34 (Jn 17, 3 et 1 Co 8, 6)
+## T-8.10 — Hilaire de Poitiers, *De Trinitate* IX, n. 33-34 (Jn 17, 3 et 1 Co 8, 6)
+
+*Renvoi : ch. 8, § 8.4.*
 
 > « 33. Objecto loco Christus innuitur verus Deus. --Quamquam igitur sciam morosas difficilium quaestionum absolutiones legentium desideriis graves esse; tamen dilata ad modicum totius veritatis demonstratione, indulgeri mihi existimo non sine aliquo fidei profectu, his ipsis dictis evangelicis tecum, haeretice, luctanti. Audis professionem Domini 283 dicentis: Haec est autem vita aeterna, ut sciant te solum verum Deum, et quem misisti Jesum Christum. Quaero, quid sit quod sensum moveat, ne verus Deus Christus sit? Non enim tibi nunc quid de Christo crederes, significatio aliqua alia subjecta demonstrat. Non habes quidquam praeter quam Jesum Christum; non filium hominis, ut de se solet dicere; non filium Dei, ut profiteri ei de se usitatum est; non descendentem panem vivum de coelis, quod cum multorum scandalo de se frequentat (Joan. VI, 61). Sed dicens: te solum verum Deum, et quem misisti Jesum Christum (Joan. XVII, 3), omnem praenominum et cognominum suorum, vel naturalium, vel assumptorum consuetudinem praetermisit: ut cum confitendus solus verus Deus et Christus Jesus aeternitatem praestarent, sine dubio in ea Jesus Christus esset significatione, qua Deus est. 34. Nec repugnat quod Pater dicatur solus verus. --Sed forte quod ait te solum, communionem atque unitatem suam a Deo separat. Separet sane, si non ad id quod ait, te solum verum Deum, continuo subjecit, et quem misisti Jesum Christum. Et sensum audientis interrogo, quid credendus sit Jesus Christus; cum ad id, quod Pater solus Deus verus credendus sit, credendus et Christus sit? Sed solus forte Pater Deus verus Christo non relinquit ut Deus sit. Non relinquat sane, si unus Deus pater Christo, ut unus sit Dominus, non reliquit (I Cor. VIII, 6). Quod si unus Deus pater Christo non adimit ut unus sit Dominus, ita solus Deus pater verus Christo Jesu non aufert ut Deus verus sit: cum ad vitae aeternae meritum hoc proficiat, ut cum credatur solus verus Deus, credatur et Christus. »
 >
@@ -110,7 +121,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Hilaire, *De Trinitate* IX, 33-34, PL 10, Wikisource latin (titres de numéros de l'édition compris), non collationné sur image [L]
 
-### T-8.11 — Estius, *In omnes D. Pauli epistolas commentarii*, sur 1 Co 8, 6
+## T-8.11 — Estius, *In omnes D. Pauli epistolas commentarii*, sur 1 Co 8, 6
+
+*Renvoi : ch. 8, § 8.4 (pièce non appelée dans le corps : lieu auquel elle se rapporte).*
 
 > « Et sensus est: Attamen nobis, id est, fidelibus qui de Deo per fidem recte sentimus, ideoque et secundum veritatem, unus tantum est Deus, scilicet pater, ex quo vel a quo tanquam primo autore seu principio sunt omnia, id est, res omnes a Deo diversae; nimirum per creationem. Non enim Filium intendit Apostolus hac voce omnia comprehendere, nihilo magis quam in eo, quod statim post dicit, per quem omnia: quemadmodum nec Joannes comprehendere voluit aut potuit dicens: Omnia per ipsum facta sunt. Neque enim per seipsum fieri quicquam potest. Ita locum hunc expendit Ambros. lib. 1. de Spiritu sancto cap. 2. Caeterum et illud observa, Paulum sic asseverare Dei unitatem, ut tamen etiam innuat numerum personarum. Nam Patrem nominando consequenter et Filium in divinis esse significat. Itaque perverse ex hoc loco colligebant olim Ariani, Filium non esse Deum: cum oporteat utique Filium ejusdem esse naturae cum Patre. »
 >
@@ -118,7 +131,9 @@ Les textes sont reproduits tels que le dossier préparatoire les a transcrits (l
 >
 > — Guillaume Estius, *In omnes D. Pauli epistolas commentarii*, t. I, p. 519-520 (https://archive.org/details/guilielmiestiii00estigoog), OCR seul, non collationné sur image ; « recte sentimus » restitué d'après une leçon OCR corrompue [P]
 
-### T-8.12 — Mc 10, 18 / Mt 19, 17 : Maldonat sur Mt 19, 17 ; Thomas, *ST* III, q. 20, a. 1 ; Pétau, *De Trinitate* II, c. 5
+## T-8.12 — Mc 10, 18 / Mt 19, 17 : Maldonat sur Mt 19, 17 ; Thomas, *ST* III, q. 20, a. 1 ; Pétau, *De Trinitate* II, c. 5
+
+*Renvoi : ch. 8, § 8.4.*
 
 > « Objiciebant Ariani Catholicis hunc locum, ut probarent, Christum non esse Deum, quod videtur his verbis a bonitate divinitateque se ipsum excludere, ut scribit Epiphanius, et Cyrillus Alexandrinus, et D. Basilius, et D. Ambrosius et D. Augustinus. Omnes respondent, Christum non negare, se bonum esse ac Deum. Nam et homines, et Angelos, et multa alia praeter Deum, suo quodam modo bona esse manifestum est, et multis Scripturae exemplis probat Epiphanius; sed dicit, neminem bonum esse praeter Deum eo modo, quo Deus est, id est, per se, et natura sua; quemadmodum dixit D. Paulus, solum Deum habere immortalitatem, cum et Angelos et animas nostras immortales esse constet; quia nemo praeter Deum natura sua, id est, non alterius participatione, immortalis est, quemadmodum Justinus explicavit. Itaque, etsi Christus Deus non fuisset, bonus tamen fuisset; et quemadmodum se a bonitate non excludit dicendo: Unus est bonus Deus, ita non excludit a divinitate; quinimo his verbis, ut paulo post explicabimus, maxime indicat, se esse Deum.
 >
@@ -138,7 +153,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 
 > « À quiconque possède une nature conviennent les choses propres à cette nature. Or la nature humaine a par sa condition une triple sujétion à Dieu. La première selon le degré de bonté : la nature divine est l'essence même de la bonté, la nature créée a une participation de la bonté divine [...]. La deuxième quant à la puissance de Dieu : la nature humaine, comme toute créature, est soumise à l'opération de la disposition divine. La troisième, spécialement, par son acte propre : par sa volonté propre elle obéit à ses commandements. Et le Christ confesse de lui-même cette triple sujétion au Père. La première en Mt 19 : "Pourquoi m'interroges-tu sur ce qui est bon ? Un seul est bon, Dieu" ; Jérôme dit que, parce que [le jeune homme] l'avait appelé bon maître sans le confesser Dieu ou Fils de Dieu, il répondit qu'un homme, si saint soit-il, n'est pas bon en comparaison de Dieu. Il donnait ainsi à entendre que lui-même, selon la nature humaine, n'atteignait pas au degré de la bonté divine. Et parce que, dans ce qui n'est pas grand par la masse, être plus grand c'est être meilleur (Augustin, *De Trin.* VI), **pour cette raison le Père est dit plus grand que le Christ selon la nature humaine**. La deuxième sujétion est attribuée au Christ en tant que tout ce qui s'est accompli touchant son humanité l'a été par disposition divine [...] : c'est la sujétion de servitude [...], et selon elle le Fils de Dieu est dit "prendre la forme d'esclave" (Ph 2). La troisième, il se l'attribue en Jn 8 : "je fais toujours ce qui lui plaît" : c'est la sujétion d'obéissance ; d'où Ph 2 : "s'étant fait obéissant au Père jusqu'à la mort". »
 
-### T-8.13 — Thomas d'Aquin, *Super Ioannem*, cap. 14, lect. 8 (Jn 14, 28)
+## T-8.13 — Thomas d'Aquin, *Super Ioannem*, cap. 14, lect. 8 (Jn 14, 28)
+
+*Renvoi : ch. 8, § 8.5.*
 
 > « Sed ex hoc Arius insultat dicens patrem maiorem esse filio. Cuius error ex ipsis verbis domini excluditur. Nam ex intellectu eius, quomodo intelligitur vado ad patrem, ex eodem intelligitur pater maior me est. Filius autem non vadit ad patrem nec venit ad nos inquantum est filius Dei, secundum quod cum patre fuit ab aeterno; supra I: in principio erat verbum, et verbum erat apud Deum. Sed dicitur ire ad patrem, secundum humanam naturam. Sic ergo hoc quod dicit maior me est, non dicit inquantum filius Dei, sed inquantum filius hominis, secundum quod non solum est minor patre et spiritu sancto, sed etiam ipsis Angelis; Hebr. II, 9: eum autem qui modico quam Angeli minoratus est, videmus Iesum propter passionem mortis, gloria et honore coronatum. Item quibusdam hominibus, scilicet parentibus, subditus erat quantum ad aliquid, ut legitur Lc. II, 51. Sic ergo minor est patre secundum humanitatem, aequalis secundum divinitatem; Phil. II, 6: non rapinam arbitratus est esse se aequalem Deo: sed semetipsum exinanivit, formam servi accipiens. Potest etiam dici, secundum Hilarium, quod pater etiam secundum divinitatem maior est filio, sed tamen filius non est minor, sed aequalis. Est enim pater maior filio non potestate, aeternitate et magnitudine: sed donantis seu principii auctoritate. Nam pater nihil ab alio accipit, filius autem naturam, ut ita dicam, a patre accipit per aeternam generationem. Est ergo pater maior, quia dat; sed filius non est minor, sed aequalis, quia totum quod pater habet, accipit; Phil. II, 9: dedit ei nomen quod est super omne nomen. Minor enim iam non est donante, cui unum esse donatur. Chrysostomus autem ita exponit dicens, quod dominus loquitur secundum suspicionem apostolorum, qui nondum noverant quid sit resurrectio, nec eum aequalem patri existimabant. Et ideo dicit eis: et si non creditis mihi quod non possum mihi assistere, nec confiditis quod post crucem rursus vos videbo; tamen credatis mihi, quia vado ad patrem, qui maior me est. »
 >
@@ -146,7 +163,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Thomas d'Aquin, *Super Ioannem* 14, l. 8, Corpus Thomisticum (https://www.corpusthomisticum.org/cih13.html) [L]
 
-### T-8.14 — Hilaire de Poitiers, *De Trinitate* IX, n. 54 (Jn 14, 28)
+## T-8.14 — Hilaire de Poitiers, *De Trinitate* IX, n. 54 (Jn 14, 28)
+
+*Renvoi : ch. 8, § 8.5.*
 
 > « Audis itaque: Pater major me est (Joan. XIV, 28)? Scito eum, de quo ob meritum obedientiae dictum est: Et donavit ei nomen quod est super omne nomen (Phil. II, 9). Audi rursum: Ego et Pater unum sumus (Joan. X, 30); et, Qui me vidit, vidit et Patrem (Joan. XIV, 9); et, Ego in Patre, et Pater in me (Ibid. 11). Honorem donatae confessionis intellige, quia Dominus Jesus in gloria Dei Patris. Quando igitur illud est, Pater major me est? Nempe tum, cum donatur ei nomen super 301 omne nomen. At contra quando est, Ego et Pater unum sumus? Nempe cum omnis lingua confiteatur, quia Dominus Jesus in gloria Dei Patris. Si igitur donantis auctoritate Pater major est, numquid per doni confessionem minor Filius est? Major itaque donans est; sed minor jam non est, cui unum esse donatur. Si non hoc donatur Jesu, ut confitendus sit in gloria Dei patris; minor Patre est. Si autem in ea gloria donatur ei esse, qua Pater est; habes et in donantis auctoritate quia major est, et in donati confessione quia unum sunt. Major itaque Pater Filio est: et plane major, qui tantum donat esse, quantus ipse est; cui innascibilitatis esse imaginem sacramento nativitatis impertit, quem ex se in formam suam generat, quem rursum de forma servi in formam Dei renovat […] »
 >
@@ -154,7 +173,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Hilaire, *De Trinitate* IX, 54, PL 10, Wikisource latin, non collationné sur image [L]
 
-### T-8.15 — Grégoire de Nazianze, *Discours* 30, § 7 (Jn 14, 28 ; Jn 20, 17)
+## T-8.15 — Grégoire de Nazianze, *Discours* 30, § 7 (Jn 14, 28 ; Jn 20, 17)
+
+*Renvoi : ch. 8, § 8.3.*
 
 > « Τρίτον ἀρίθμει τό· μεῖζον· τέταρτον τό· θεόν μου καὶ θεὸν ὑμῶν. εἰ μὲν οὖν μείζων μὲν ἐλέγετο, μὴ ἴσος δέ, τάχα ἂν ἦν τι τοῦτο αὐτοῖς· εἰ δὲ ἀμφότερα σαφῶς εὑρίσκομεν, τί φήσουσιν οἱ γεννάδαι; τί τὸ ἰσχυρὸν αὐτοῖς; πῶς συμβήσεται τὰ ἀσύμβατα; τὸ γὰρ αὐτὸ τοῦ αὐτοῦ ὁμοίως μεῖζον καὶ ἴσον εἶναι τῶν ἀδυνάτων· ἢ δῆλον ὅτι τὸ μεῖζον μέν ἐστι τῆς αἰτίας, τὸ δὲ ἴσον τῆς φύσεως; καὶ τοῦτο ὑπὸ πολλῆς εὐγνωμοσύνης ὁμολογοῦμεν ἡμεῖς. τάχα δ' ἂν εἴποι τις ἄλλος τῷ ἡμετέρῳ λόγῳ προσφιλονεικῶν, μὴ ἔλαττον εἶναι τὸ ἐκ τοιαύτης αἰτίας εἶναι τοῦ ἀναιτίου. τῆς τε γὰρ τοῦ ἀνάρχου δόξης μετέχοι ἄν, ὅτι ἐκ τοῦ ἀνάρχου· καὶ πρόσεστιν ἡ γέννησις, πρᾶγμα τοσοῦτον, τοῖς γε νοῦν ἔχουσι, καὶ οὕτω σε βάσμιον. τὸ γὰρ δὴ λέγειν, ὅτι τοῦ κατὰ τὸν ἄνθρωπον νοουμένου μείζων, ἀληθὲς μέν, οὐ μέγα δέ. τί γὰρ τὸ θαυμαστόν, εἰ μείζων ἀνθρώπου θεός; ταῦτα μὲν οὖν ἡμῖν εἰρήσθω πρὸς τοὺς τὸ μεῖζον κομπάζοντας. »
 >
@@ -162,7 +183,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Grégoire de Nazianze, *Or.* 30, § 7, PG 36, PDF grec ; traduction du dossier faite sur le grec [L]
 
-### T-8.16 — Pétau, *De Trinitate* II, c. 2 : les deux explications catholiques de Jn 14, 28
+## T-8.16 — Pétau, *De Trinitate* II, c. 2 : les deux explications catholiques de Jn 14, 28
+
+*Renvoi : ch. 8, § 8.5 (pièce non appelée dans le corps : lieu auquel elle se rapporte).*
 
 > « Duplex adversus hanc haereticorum calumniam a catholicis opposita est loci illius explicatio. Nam alii Christum de seipso, qua Dei Filius est, loqui fatentes, gradum illum majoris, ac minoris aliorsum trahunt ; alii ad assumptam hominis naturam referunt. »
 >
@@ -172,7 +195,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Denis Pétau, *Dogmata theologica*, De Trinitate II, c. 2, éd. Vivès, t. II, p. 391-411 env. (https://archive.org/details/dogmatatheologic02peta), OCR seul, non collationné sur image ; grec des notes illisible [P]
 
-### T-8.17 — Thomas d'Aquin, *Super Ioannem*, cap. 5, lect. 3 (Jn 5, 19)
+## T-8.17 — Thomas d'Aquin, *Super Ioannem*, cap. 5, lect. 3 (Jn 5, 19)
+
+*Renvoi : ch. 8, § 8.5.*
 
 > « Considerandum autem circa primum, quod Ariani ex his verbis quae hic dominus dicit non potest filius a se facere quidquam etc., errorem suum confirmare nituntur, scilicet quod filius minor sit patre, quia, secundum quod Evangelista dixit, Iudaei persequebantur Christum, quia faciebat se aequalem Deo. Quod videns dominus, Iudaeos ex hoc moveri, volens hoc excludere, ut Ariani dicunt, talia verba subiunxit, ut se aequalem patri non esse monstraret, dicens: amen, amen dico vobis, non potest filius a se facere quidquam, nisi quod viderit patrem facientem; quasi dicat: non intelligatis me per hoc quod dixi pater meus operatur, et ego operor, sic operari quasi ego sim ei aequalis, quia nihil possum facere a meipso. Quia ergo filius non potest facere quidquam, nisi quod viderit patrem facientem, utique minor est patre, ut ipsi dicunt. Sed hic intellectus falsus est et erroneus: quia si filius non esset aequalis patri, tunc non esset filius idem cum patre, quod est contra illud, infra X, 30: ego et pater unum sumus. Nam aequalitas attenditur secundum magnitudinem, quae in divinis est ipsa essentia. Unde si esset patri inaequalis, differret ab eo secundum essentiam. Ad verum autem huius intellectum, sciendum est, quod in his quae in filio minorationem importare videntur, posset dici ab aliquibus haec de Christo dicta esse secundum naturam assumptam, sicut dicitur infra XIV, v. 28: pater maior me est. Unde secundum hoc vellent dicere, quod hoc quod dominus dicit non potest filius a se facere quidquam, intelligendum est de filio secundum naturam assumptam. Quod quidem stare non potest, quia secundum hoc oporteret dicere quod omnia quae filius Dei fecit in natura assumpta, pater ante eum fecisset; puta quod siccis pedibus super mare ambulasset, sicut Christus ambulavit, alias non diceretur nisi quod viderit patrem facientem. Sed si dicatur, quod quaecumque Christus in carne fecit, etiam Deus pater fecit, inquantum in eo pater operatur, secundum illud, infra XIV, 10: pater autem in me manens ipse facit opera; ut sit sensus: non potest filius a se facere quidquam, nisi quod viderit patrem facientem, in seipso, scilicet filio. Sed nec hoc stare potest, quia secundum hoc ea quae sequuntur, non possent ei adaptari, scilicet quaecumque ille fecerit, haec et filius similiter facit. Numquam enim secundum naturam assumptam filius creavit mundum, sicut pater creavit. Non ergo ad naturam assumptam referendum est quod dicitur. Secundum Augustinum autem, alius modus est intelligendi ea quae videntur in filio minorationem importare, licet non importent: ut scilicet referantur ad originem filii a patre. Quia licet filius sit aequalis patri per omnia, tamen hoc ipsum habet a patre per aeternam generationem; sed pater a nullo habet, cum sit ingenitus. Unde secundum hoc continuatur sic. Quid scandalizati estis, quia patrem meum dixi Deum, et quia aequalem me feci Deo? Amen, amen dico vobis, non potest filius a seipso facere quidquam; quasi dicat: ita sum aequalis patri, ut ab illo sim, non ille a me; et quidquid ego habeo ut faciam, est mihi a patre. Secundum hunc ergo modum in his verbis fit mentio de potestate filii, per hoc verbum potest, et de eius operatione per hoc verbum facere. Et ideo utrumque potest hic intelligi: ut scilicet ostendatur primo derivatio potestatis filii a patre; secundo vero ut ostendatur conformitas operationis filii ad operationem patris. Quantum ad primum, exponit Hilarius hoc modo. Supra dominus dixit se esse aequalem patri. Sed aliqui haeretici propter auctoritates Scripturae, quae dicunt unitatem et aequalitatem filii ad patrem, attribuunt filio quod sit ingenitus, sicut Sabelliani, dicentes filium esse idem cum patre in persona. Ne ergo hoc intelligas, dicit: non potest filius a se facere quidquam, nam potentia filii idem est quod natura eius. Ab eo ergo filius habet posse a quo habet esse; esse autem habet a patre, infra XVI, 28: exivi a patre, et veni in mundum: a quo etiam habet naturam, quia Deus est de Deo, ergo ab eo habet posse. Sic ergo hoc quod dicit: non potest filius facere quidquam, nisi quod patrem viderit facientem, tantum valet ac si dicatur: filius, sicut non habet esse nisi a patre, ita nec posse facere aliquid nisi a patre. In naturalibus enim ab eodem aliquid accipit posse operari a quo recipit esse, sicut ignis ab eo recipit quod possit ascendere sursum a quo recipit formam et esse. Nec tamen per hoc quod dicit non potest filius a se facere quidquam, importatur inaequalitas: quia hoc pertinet ad relationem; quaestio autem aequalitatis et inaequalitatis pertinet ad quantitatem. Per hoc autem quod dicit nisi quod viderit patrem facientem, posset alicui falsus intellectus subintrare, ut crederet filium hoc modo facere, quia vidit patrem facientem; scilicet, quod pater primo fecit, hoc viso, filius postea inceperit facere; ad modum duorum fabrorum, magistri scilicet et discipuli, qui arcam facit secundum modum quem viderit magistrum facere. Quod quidem non est verum de verbo; nam supra dicitur: omnia per ipsum facta sunt. Ergo pater non fecit aliquid, ita quod filius videret fieri, et addisceret. Sed hoc dictum est ut designetur communicatio paternitatis filio per generationem, quae convenienter designatur hoc verbo viderit, quia per visum et auditum in nos ab alio scientia transfunditur. Nam per visum quidem scientiam a rebus accipimus, per auditum vero a sermonibus. Filius autem non est aliud quam sapientia, secundum illud Eccli. XXIV, 5: ego ex ore altissimi prodii primogenita ante omnem creaturam. Et sic derivatio filii a patre nihil aliud est quam derivatio divinae sapientiae. Quia ergo visio designat derivationem cognitionis et sapientiae ab alio, recte per visionem generatio filii a patre designatur, ut sic nihil aliud sit filium videre patrem facientem, quam procedere intelligibili processione a patre operante. »
 >
@@ -180,7 +205,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Thomas d'Aquin, *Super Ioannem* 5, l. 3, Corpus Thomisticum (https://www.corpusthomisticum.org/cih05.html) ; « communicatio paternitatis » est la leçon du site [L]
 
-### T-8.18 — Grégoire de Nazianze, *Discours* 30, § 10-11 (Jn 5, 19)
+## T-8.18 — Grégoire de Nazianze, *Discours* 30, § 10-11 (Jn 5, 19)
+
+*Renvoi : ch. 8, § 8.5.*
 
 > (§ 10) « Ἕκτον τιθέσθω τὸ μὴ δύνασθαι τὸν υἱὸν ἀφ' ἑαυτοῦ ποιεῖν μηδέν, ἐὰν μή τι βλέπῃ τὸν πατέρα ποιοῦντα. τοῦτο δὲ τοιοῦτόν ἐστιν· οὐ τῶν καθ' ἕνα τρόπον λεγομένων τὸ δύνασθαι ἢ μὴ δύνα σθαι· πολύσημον δέ. τὸ μὲν γάρ τι λέγεται κατὰ δυνάμεως ἔλλειψιν, καί ποτε, καὶ πρός τι, ὡς τὸ μὴ δύνασθαι τὸ παιδίον ἀθλεῖν, ἢ τὸ σκυλάκιον βλέπειν, ἢ πρὸς τόνδε διαγωνίζεσθαι. ἀθλήσει γὰρ ἴσως ποτέ, καὶ ὄψεται, καὶ διαγωνιεῖται πρὸς τόνδε, κἂν πρὸς ἕτερον ἀδυνάτως ἔχῃ. τὸ δέ, ὡς ἐπὶ πλεῖστον, ὡς τό· Οὐ δύναται πόλις κρυβῆναι ἐπ' ἄνω ὄρους κειμένη. τάχα γὰρ ἂν καὶ κρυφθείη τις, ἐπιπροσθοῦντος μείζονος. τὸ δέ, ὡς οὐκ εὔλογον· Οὐ δύνανται οἱ υἱοὶ τοῦ νυμφῶνος νηστεύειν, ἐφ' ὅσον ἔνδημος ὁ νυμφίος· εἴτε ὁ σωματικῶς ὁρώμενος· οὐ γὰρ κακοπαθείας, ἀλλ' εὐφροσύνης καιρὸς ὁ τῆς ἐπιδημίας· εἴτε ὡς ὁ λόγος νοούμενος. τί γὰρ δεῖ νηστεύειν σωματικῶς τοὺς λόγῳ καθαιρομένους; τὸ δέ, ὡς ἀβούλητον, ὡς τὸ μὴ δύνασθαι ἐκεῖ σημεῖα ποιῆσαι, διὰ τὴν ἀπιστίαν τῶν δεχο μένων. ἐπειδὴ γὰρ τοῦ συναμφοτέρου χρεία πρὸς τὰς ἰάσεις, καὶ τῆς τῶν θεραπευομένων πίστεως, καὶ τῆς τοῦ θεραπευτοῦ δυνά μεως, οὐκ ἐνεδέχετο τὸ ἕτερον τοῦ συζύγου ἐλλείποντος. οὐκ οἶδα δέ, εἰ μὴ καὶ τοῦτο τῷ εὐλόγῳ προσθετέον· οὐ γὰρ εὔλογος ἴασις τοῖς βλαβησομένοις ἐξ ἀπιστίας. τοῦ δὲ αὐτοῦ λόγου καὶ τό· Οὐ δύναται ὁ κόσμος μὴ μισεῖν ὑμᾶς· καί, Πῶς δύνασθε ἀγαθὰ λαλεῖν, πονηροὶ ὄντες; πῶς γὰρ ἀδύνατόν τι τούτων, ἢ ὅτι ἀβούλη τον; ἔστι δέ τι καὶ τοιοῦτον ἐν τοῖς λεγομένοις, ὃ τῇ φύσει μὲν ἀδύνατον, θεῷ δὲ δυνατὸν βουληθέντι, ὡς τὸ μὴ δύνασθαι τὸν αὐτὸν γεννηθῆναι δεύτερον· καὶ ῥαφὶς οὐκ εἰσδεχομένη κάμηλον. τί γὰρ ἂν καὶ κωλύσειε γενέσθαι ταῦτα θεοῦ θελήσαντος; »
 >
@@ -190,27 +217,14 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Grégoire de Nazianze, *Or.* 30, § 10-11, PG 36, PDF grec (césures conservées) ; traduction du dossier faite sur le grec [L]
 
-### T-8.19 — Maldonat, *Commentarii*, sur Jn 5, 19
+## T-8.19 — Maldonat, *Commentarii*, sur Jn 5, 19
 
-> « Primum videndum quorsum hoc dicat Christus. Haud dubium, quin confirmare voluerit, quod dixerat supra: Pater meus usque modo operatur, et ego operor, id est, quidquid Pater operatur, et ego operor, et contra, quidquid ego operor, et Pater operatur, ut illic explicavimus. Hoc ergo confirmat, quia etiamsi vellet, quod velle nullo modo potest, aliud facere, quam Pater facit, nequaquam posset, adeo unum se cum Patre esse, quo sensu Leo Magnus in sermone de Transfiguratione interpretatur. […]
->
-> Objiciebant Catholicis Ariani Filium non esse aequalem Patri, quando nihil posset facere, nisi quod Patrem facientem vidisset […]. Cui objectioni tribus modis auctores illi, quos modo nominavimus, responderunt, quae totidem sunt hujus loci explicationes. Alii in verbo viderit, alii in verbo potest, alii in verbo facere vim esse putantes.
->
-> Epiphanius et Caesarius in verbo, viderit, respondent non posse sensum esse, Filium nihil posse facere, nisi quod ante viderit Patrem facientem. Quin vero mundum fecisse, quia omnia per ipsum facta sunt, et sine ipso factum est nihil, tamen non vidisse ante Patrem mundum alium facientem, quia mundus alius non est. Necesse igitur est, ut sensus sit, Patrem et Filium, unum semper et idem facere, neque posse res facere diversas, cum natura et voluntate idem sint.
->
-> Gregorius vero Nazianzenus et Cyrillus in verbo potest vim hujus sententiae sitam esse putaverunt. Dixerunt ergo, non qualemcumque, sed divinam etiam potentiam significare, sensumque esse, non posse, non solum non licere, non solum nolle, non solum naturae vi, sed ne divina quidem potestate fieri posse, ut quidquam aliud Filius faciat, quam quod viderit Patrem facientem. Quaedam enim esse, quae ne Deus quidem ipse facere possit, quia si posset, omnipotens non esset, ut ait Augustinus, sicut dixit D. Paulus: impossibile est mentiri Deum, et: negare seipsum non posse. Hinc ergo colligi, Christum esse Deum. Nam si Deus non esset, posset profecto aliquid facere, quod Deus facere non potest, posset peccare, posset mentiri, posset seipsum negare. Quod illi non solum impie, sed imprudenter etiam et parum caute concedebant […]. Nec enim animadvertebant, hac ratione se non modo nostram, sed suam etiam ipsorum religionem funditus evertere. Si enim peccare Christus potuit, mentiri potuit, si mentiri potuit, omnis prorsus et nostra et ipsorum religio concidit, quae hac una nititur basi, quod quidquid nobis a Christo traditum est non possit non esse verum.
->
-> Ambrosius, Augustinus et Idacius haerebant in verbo faciendi, quod dicebant non posse veram et propriam actionem significare, multa enim fecisse Filium, quae numquam eadem Patrem facientem vidisset. Quando enim vidisset nascentem Patrem? quando humanam sumentem naturam? quando patientem? quando morientem? quando resurgentem? atqui haec omnia fecisse Filium. Necesse igitur esse, ut verbum illud faciendi non externam significet actionem, sed consensum et voluntatem. Itaque sensum esse, filium non posse facere quicquam, nisi quod Patrem velle intellexerit. […]
->
-> Poterant dicere, quod scholastici postea Theologi subtiliter docuerunt, Patrem non solum volendo, sed vere etiam agendo fecisse, quidquid fecit filius, fecisse tamen, ut efficientem causam, non ut terminum. Filius natus est, Pater generavit: Filius naturam humanam sumpsit, Pater dedit: Filius mortuus est, Pater eum tradidit: Filius resurrexit, Pater eum suscitavit. Itaque in omnibus his rebus eadem a Patre et Filio actio edita est: sed propterea Filius non Pater genitus, incarnatus, mortuus, suscitatus esse dicitur, quia haec omnia non solum actiones, sed actionum etiam terminos significant, qui Filio propter personae distinctionem, quae terminus est, non Patri conveniunt.
->
-> Vere haec omnia dicta sunt, sed quaeso, cur non dixit: non potest filius a se facere quicquam, nisi quod facit Pater? cur potius dixit: nisi quod viderit Patrem facientem? In eo enim verbo haerebant Ariani, quasi Christus significasset, se discipulum esse Patris, ejus artem, manumque imitari, quae Patrem prius facientem viderit, ea se facere. »
->
-> « Il faut voir d'abord à quelle fin le Christ dit cela. Nul doute qu'il ait voulu confirmer ce qu'il avait dit plus haut : "Mon Père opère jusqu'à présent, et moi j'opère", c'est-à-dire : tout ce que le Père opère, je l'opère aussi, et inversement tout ce que j'opère, le Père l'opère, comme nous l'avons expliqué là. Il le confirme donc ainsi : quand bien même il voudrait (ce qu'il ne peut vouloir d'aucune manière) faire autre chose que ce que fait le Père, il ne le pourrait nullement, tant il est un avec le Père ; c'est en ce sens que Léon le Grand l'interprète dans le sermon sur la Transfiguration. […] Les ariens objectaient aux catholiques que le Fils n'est pas égal au Père, puisqu'il ne pourrait rien faire que ce qu'il aurait vu faire au Père […]. À cette objection les auteurs que nous venons de nommer ont répondu de trois manières, qui sont autant d'explications de ce lieu, les uns plaçant la force de la phrase dans le mot "voit", d'autres dans le mot "peut", d'autres dans le mot "faire". Épiphane et Césaire, sur le mot "voit", répondent que le sens ne peut être que le Fils ne peut rien faire qu'il n'ait vu auparavant faire au Père. Bien plus : il a fait le monde, puisque tout a été fait par lui et que rien n'a été fait sans lui, et pourtant il n'a pas vu auparavant le Père faire un autre monde, puisqu'il n'y a pas d'autre monde. Il faut donc que le sens soit que le Père et le Fils font toujours une seule et même chose, et ne peuvent faire des choses diverses, puisqu'ils sont identiques par la nature et la volonté. Grégoire de Nazianze et Cyrille ont pensé que la force de cette sentence réside dans le mot "peut". Ils ont dit qu'il signifie non une puissance quelconque, mais même la puissance divine, et que le sens est : il ne se peut, non seulement qu'il ne soit pas permis, non seulement qu'il ne veuille pas, non seulement par la force de la nature, mais pas même par la puissance divine, que le Fils fasse quoi que ce soit d'autre que ce qu'il voit faire au Père. Il y a en effet des choses que Dieu lui-même ne peut faire, parce que, s'il le pouvait, il ne serait pas tout-puissant, comme dit Augustin, ainsi que saint Paul a dit : "il est impossible que Dieu mente", et : "il ne peut se renier lui-même". De là donc on conclut que le Christ est Dieu. Car s'il n'était pas Dieu, il pourrait assurément faire quelque chose que Dieu ne peut faire : il pourrait pécher, il pourrait mentir, il pourrait se renier lui-même. Ce que ceux-là concédaient, non seulement avec impiété, mais encore avec imprudence et peu de précaution […]. Ils ne remarquaient pas que par là ils renversaient de fond en comble non seulement notre religion, mais la leur propre. Car si le Christ a pu pécher, il a pu mentir ; s'il a pu mentir, toute religion, la nôtre et la leur, s'écroule, elle qui repose sur cette seule base : que tout ce qui nous a été transmis par le Christ ne peut pas ne pas être vrai. Ambroise, Augustin et Idace s'arrêtaient au mot "faire", dont ils disaient qu'il ne peut signifier une action vraie et propre : le Fils a fait beaucoup de choses qu'il n'a jamais vu le Père faire, les mêmes. Quand aurait-il vu le Père naître ? prendre la nature humaine ? souffrir ? mourir ? ressusciter ? Or le Fils a fait tout cela. Il faut donc que ce mot "faire" signifie non l'action extérieure, mais le consentement et la volonté. Le sens est donc que le Fils ne peut rien faire que ce qu'il a compris que le Père veut. […] Ils auraient pu dire ce que les théologiens scolastiques ont ensuite subtilement enseigné : le Père a fait, non seulement en voulant mais en agissant véritablement, tout ce qu'a fait le Fils ; il l'a fait cependant comme cause efficiente, non comme terme. Le Fils est né, le Père a engendré ; le Fils a pris la nature humaine, le Père l'a donnée ; le Fils est mort, le Père l'a livré ; le Fils est ressuscité, le Père l'a ressuscité. Ainsi, en toutes ces choses, une même action est sortie du Père et du Fils ; mais si c'est le Fils et non le Père qui est dit engendré, incarné, mort, ressuscité, c'est que tous ces mots signifient non seulement des actions, mais aussi les termes des actions, lesquels conviennent au Fils, à cause de la distinction de la personne qui est le terme, et non au Père. Tout cela est dit avec vérité ; mais, je le demande, pourquoi n'a-t-il pas dit : "le Fils ne peut rien faire de lui-même, sinon ce que fait le Père" ? pourquoi a-t-il dit plutôt : "sinon ce qu'il voit faire au Père" ? C'est à ce mot que s'accrochaient les ariens, comme si le Christ avait signifié qu'il est le disciple du Père, qu'il imite son art et sa main, et qu'il fait ce qu'il a vu le Père faire d'abord. »
->
-> — Maldonat, *Commentarii*, t. IV, p. 487-488, OCR seul, non collationné sur image ; la suite du lieu et le commentaire de Jn 5, 26 ne sont pas lus [L pour ce passage]
+*Renvoi : ch. 8, § 8.5 (pièce non appelée dans le corps).* Pièce fusionnée avec T-7.9 : le même passage de Maldonat sur Jn 5, 19 (t. IV, pp. 487-488 [L, OCR seul]), latin et traduction, est donné en **Annexe, T-7.9**.
 
-### T-8.20 — Hilaire de Poitiers, *De Trinitate* IX, n. 45 (Jn 5, 19)
+
+## T-8.20 — Hilaire de Poitiers, *De Trinitate* IX, n. 45 (Jn 5, 19)
+
+*Renvoi : ch. 8, § 8.5 (pièce non appelée dans le corps : lieu auquel elle se rapporte).*
 
 > « Non enim ad infirmitatem retulit, non potest, sed ad auctoritatem; 294 nam ab se non potest, nisi viderit. Neque enim praestat vidisse virtutem: et cum non praestet visus virtutem, naturam non infirmat non posse sine visu, sed auctoritatem ostendit ex visu. Id enim quod ait, nisi videat, conscientiam significat in visu, sicuti ad Apostolos ait: Ecce dico vobis, levate oculos vestros, et videte regiones, quoniam albae sunt ad messem (Joan. IV, 35). Conscientia igitur in se naturae paternae, quae in se operatur operante, ne violasse sabbatum Dominus sabbati crederetur, ait: Non potest filius ab se facere quidquam, nisi quod viderit Patrem facientem (Joan. V, 19): ut id quod operaretur, ex conscientia naturae in se operantis ostenderet […] »
 >
@@ -218,7 +232,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Hilaire, *De Trinitate* IX, 45, PL 10, Wikisource latin, non collationné sur image [L]
 
-### T-8.21 — Thomas d'Aquin, *Super Ioannem*, cap. 5, lect. 5 (Jn 5, 26)
+## T-8.21 — Thomas d'Aquin, *Super Ioannem*, cap. 5, lect. 5 (Jn 5, 26)
+
+*Renvoi : ch. 8, § 8.5.*
 
 > « Circa quod sciendum est, quod aliqui vivunt, sed non habent vitam in semetipsis sicut Paulus Gal. II, 20: quod autem nunc vivo, in fide filii Dei vivo. Et iterum: vivo ego, iam non ego, vivit vero in me Christus. Vivebat ergo, sed non in semetipso, sed in alio per quem vivebat; sicut et corpus vivit, sed non habet vitam in semetipso, sed in anima per quam vivit. Illud ergo in semetipso vitam habet, quod habet vitam essentialem non participatam, idest quod ipsum est vita. In quolibet autem genere rerum, quod est per essentiam, est causa eorum quae sunt per participationem, sicut ignis est causa omnium ignitorum. Quod ergo est per essentiam vita, est causa et principium omnis vitae in viventibus. Et ideo ad hoc quod aliquod sit principium vitae requiritur quod sit per essentiam vita. Et ideo congrue manifestat dominus se totius vitae principium, dicens se habere vitam in semetipso, idest per essentiam, cum dicit sicut pater habet vitam in semetipso, idest sicut est vivens per essentiam, ita et filius. Ideo sicut pater est causa vitae, ita filius suus. Ostendit autem aequalitatem filii ad patrem, cum dicit sicut pater habet vitam in semetipso; et distinctionem, cum dicit dedit filio. Sunt enim aequales in vita pater et filius; sed distinguuntur, quia pater dat, filius accipit. Nec est intelligendum, quod filius a patre dante accipiat vitam, quasi praeexistat eam non habens, sicut in istis inferioribus materia prima existens accipit formam, et subiectum subiicitur accidenti: quia nihil in filio praeexistens est acceptioni vitae. Nam, sicut Hilarius dicit, filius nihil habet nisi natum, idest quod per nativitatem accepit. Et cum sit ipsa vita, ideo intelligendum est dedit filio vitam, idest, produxit filium vitam. Sicut si dicatur: mens dat verbo vitam, non quasi verbum praeexistat et postea vitam recipiat, sed quia produxit verbum in eadem vita qua ipsa vivit. »
 >
@@ -226,7 +242,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Thomas d'Aquin, *Super Ioannem* 5, l. 5, Corpus Thomisticum (https://www.corpusthomisticum.org/cih05.html) [L]
 
-### T-8.22 — Thomas d'Aquin, *Super I ad Corinthios*, sur 11, 3 et 15, 28
+## T-8.22 — Thomas d'Aquin, *Super I ad Corinthios*, sur 11, 3 et 15, 28
+
+*Renvoi : ch. 8, § 8.5.*
 
 > « Quod autem dicit quod Deus est caput Christi potest intelligi dupliciter: nam Christus nominat suppositum in duabus naturis, scilicet divina et humana. Si ergo loquatur de Christo secundum naturam divinam tantum, tunc li Deus supponit pro persona patris, et tunc dicitur caput Christi Deus, idest (patris) pater, non quod li caput importet maioritatem, sed originem tantum, Io. XV (XVI 28): exivi a patre et veni in mundum. Si vero accipiatur hic li Christus secundum humanam naturam tantum, sic li Deus supponit pro tota Trinitate, et tunc dicitur caput Christi Deus, idest tota Trinitas, quia Christus inquantum est homo est minor patre, et seipso inquantum est verbum, et spiritu sancto, et tota Trinitate. »
 >
@@ -238,7 +256,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Thomas d'Aquin, *Super I Cor.* 11, v. 3 (https://www.corpusthomisticum.org/c1r.html) et 15, l. 3, *reportatio vulgata* (https://www.corpusthomisticum.org/c1v.html) [L]
 
-### T-8.23 — Maldonat, *Commentarii*, sur Mt 28, 18
+## T-8.23 — Maldonat, *Commentarii*, sur Mt 28, 18
+
+*Renvoi : ch. 8, § 8.5.*
 
 > « Illud durius videri potest, quod sibi datam omnem potestatem dicat, cum eam ipse per se habeat. Non praeteribant hoc negligenter Ariani, sed contra Christi divinitatem, inter alia Scripturae testimonia, hoc etiam Catholicis objiciebant, quasi Deus esse non posset, cui potestas non innata, sed data esset; et Athanasius, et Cyrillus auctores sunt. Duobus modis veteres illi Patres respondebant. Primum, datam sibi omnem potestatem dixisse Christum, quia, cum homo factus est, eam cum natura humana accepisset, ut nobiscum communicaret. Itaque non tam sibi, quam nobis datam esse, significare. Sic Athanasius. Deinde, accepisse quidem potestatem, quatenus homo erat, quam, quatenus erat Deus, naturaliter habebat. Sic Gregorius Nyssenus et Cyrillus Alexandrinus. Poterant sine ulla absurditate concedere, etiam, quatenus Deus erat, potestatem omnem sicut et naturam ipsam divinam a Patre per aeternam generationem accepisse, ut iidem auctores illud interpretari solent: Omnia mihi tradita sunt a Patre meo.
 >
@@ -248,7 +268,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Maldonat, *Commentarii*, t. II, p. 475-476, OCR seul, non collationné sur image [L]
 
-### T-8.24 — Maldonat, *Commentarii*, sur Mt 24, 36 (Mc 13, 32)
+## T-8.24 — Maldonat, *Commentarii*, sur Mt 24, 36 (Mc 13, 32)
+
+*Renvoi : ch. 8, § 8.6.*
 
 > « Omnes istae interpretationes mihi videntur esse non adeo accommodatae. Nam illi, qui aut semper, aut ad tempus Christo ignorantiam tribuerunt, rejiciendi omnino sunt, quia tota Scriptura sacra refelluntur, illoque maxime D. Pauli testimonio: In quo sunt omnes thesauri sapientiae et scientiae absconditi. Illa vero receptissima interpretatio eorum, qui existimant, ideo Christum dici diem judicii ignorare, quod nobis eum non revelaverit, non admodum magna niti videtur probabilitate, quia isto modo etiam Pater ignoraret, quia nobis non revelavit; qua etiam ratione illa altera Origenis et Epiphanii interpretatio refelli potest, ideo Christum ignorare diem judicii, quia expertus non est. Nam neque Pater expertus est.
 >
@@ -262,7 +284,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Maldonat, *Commentarii*, t. II, p. 201-203, OCR seul, non collationné sur image [L]
 
-### T-8.25 — Thomas d'Aquin, *Summa theologiae* III, q. 10, a. 2, ad 1 (Mc 13, 32)
+## T-8.25 — Thomas d'Aquin, *Summa theologiae* III, q. 10, a. 2, ad 1 (Mc 13, 32)
+
+*Renvoi : ch. 8, § 8.6.*
 
 > « Ad primum ergo dicendum quod illud verbum intellexerunt Arius et Eunomius, non quantum ad scientiam animae, quam in Christo non ponebant, ut supra dictum est, sed quantum ad divinam cognitionem filii, quem ponebant esse minorem patre quantum ad scientiam. Sed istud stare non potest. Quia per verbum Dei facta sunt omnia, ut dicitur Ioan. I, et, inter alia, facta sunt etiam per ipsum omnia tempora. Nihil autem per ipsum factum est quod ab eo ignoretur. Dicitur ergo nescire diem et horam iudicii, quia non facit scire, interrogatus enim ab apostolis super hoc, Act. I, hoc eis noluit revelare. Sicut e contrario legitur Gen. XXII, nunc cognovi quod timeas Deum, idest, nunc cognoscere feci. Dicitur autem pater scire, eo quod huiusmodi cognitionem tradidit filio. Unde in hoc ipso quod dicitur, nisi pater, datur intelligi quod filius cognoscat, non solum quantum ad divinam naturam, sed etiam quantum ad humanam. Quia, ut Chrysostomus argumentatur, si Christo homini datum est ut sciat qualiter oporteat iudicare, quod est maius; multo magis datum est ei scire quod est minus, scilicet tempus iudicii. Origenes tamen hoc exponit de Christo secundum corpus eius, quod est Ecclesia, quae hoc ipsum tempus ignorat. Quidam autem dicunt hoc esse intelligendum de filio Dei adoptivo, non de naturali. »
 >
@@ -270,7 +294,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Thomas d'Aquin, *ST* III, q. 10, a. 2, ad 1, Corpus Thomisticum (https://www.corpusthomisticum.org/sth4002.html) [L]
 
-### T-8.26 — Hilaire de Poitiers, *De Trinitate* IX, n. 63-64, 66 et 71 : le « ne pas savoir » divin
+## T-8.26 — Hilaire de Poitiers, *De Trinitate* IX, n. 63-64, 66 et 71 : le « ne pas savoir » divin
+
+*Renvoi : ch. 8, § 8.6.*
 
 > « 63. Deus qui nescire aut jam scire quid dicatur. --In omnibus enim, quae ignorare se Deus loquitur, ignorantiam quidem profitetur, sed ignoratione tamen non detinetur: dum ad id quod nescit, non nesciendi infirmitas est, sed aut tempus est non loquendi, aut dispensatio est non agendi. Loquitur ad Abraham Deus dicens: Clamor Sodomae et Gomorrhae impletus est, et peccata eorum magna valde. Descendam ergo et videbo, si secundum clamorem eorum consummantur; quod si non, ut sciam (Gen. XVIII, 20 et 21). Habemus ergo nescientem Deum, quod tamen non nesciat. Nam cum peccata magna valde sciat esse, et rursum descendit ut videat an consummata sint, et si nondum consummata sunt, ut sciat: intelligimus eum non nescire, quia nesciat; sed tum scire, quia tempus ad agendum sit. Scire ergo Deum, non est ignorantiae demutatio, sed temporis plenitudo. Exspectatur enim adhuc ut sciat: et cum non possimus id de eo intelligere quod nesciat; cum tamen adhuc exspectet ut sciat, necesse est, ut id quod sciens nescit, et nesciens scit, nihil aliud quam vel loquendi dispensatio sit, vel gerendi. 64. Deus dicitur id modo scire, quod modo profert. --Non ergo ambigi licet, Dei scientiam ex tempore potius esse quam ex demutatione, cum ad id quod Deus scit, profitendae 308 potius scientiae tempus sit, quam adeptae: ut etiam ex hoc docemur, quod ad Abraham dictum est: Ne injicias manum tuam in puerum, et ne facias illi quidquam: nunc enim cognovi quia times Deum tuum, et non pepercisti filio tuo dilecto propter me (Gen. XXII, 12). Deus itaque modo scit: modo autem scire, anterioris ignorantiae professio est. Quod cum in Deum non cadat, neque ut ignoraverit antea fidelem sibi esse Abraham, de quo dictum est, Credidit Abraham Deo, et deputatum est ei ad justitiam (Gen. XV, 6; et Rom. IV, 3): hoc quod nunc cognovit, tempus est quo Abraham testimonium accepit, non etiam (quo) scire Deus coepit. Abraham enim, holocausto filii, dilectionem quam ad Deum habebat docuerat: Deus tum cognovit, cum loquitur. Et quia ante nescire non intelligendus est; necesse est idcirco tunc intelligatur cognosse, quia loquitur. Et de plurimis quidem, quae de scientia Dei Testamento Veteri continentur, haec tantum exempli causa demonstrata a nobis sunt: ut id, quod nescit Deus, non ignorationis causa intelligeretur esse, sed temporis. »
 >
@@ -286,7 +312,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Hilaire, *De Trinitate* IX, 63-64, 66, 71, PL 10, Wikisource latin, non collationné sur image ; les n. 58-62, 65, 67-70 ne sont pas lus [L pour ces numéros]
 
-### T-8.27 — Grégoire de Nazianze, *Discours* 30, § 15-16 (Mc 13, 32)
+## T-8.27 — Grégoire de Nazianze, *Discours* 30, § 15-16 (Mc 13, 32)
+
+*Renvoi : ch. 8, § 8.6 (pièce non appelée dans le corps : lieu auquel elle se rapporte).*
 
 > « ∆έκατον αὐτοῖς ἐστιν ἡ ἄγνοια, καὶ τὸ μηδένα γινώσκειν τὴν τελευταίαν ἡμέραν ἢ ὥραν, μηδὲ τὸν υἱὸν αὐτόν, εἰ μὴ τὸν πατέρα. καίτοι πῶς ἀγνοεῖ τι τῶν ὄντων ἡ σοφία, ὁ ποιητὴς τῶν αἰώνων, ὁ συντελεστὴς καὶ μεταποιητής, τὸ πέρας τῶν γενομένων; ὁ οὕτω τὰ τοῦ θεοῦ γινώσκων, ὡς τὸ πνεῦμα τοῦ ἀνθρώπου τὰ ἐν αὐτῷ; τί γὰρ ταύτης τῆς γνώσεως τελεώτερον; πῶς δαὶ τὰ μὲν πρὸ τῆς ὥρας ἀκριβῶς ἐπίσταται, καὶ τὰ οἷον ἐν χρῷ τοῦ τέλους, αὐτὴν δὲ ἀγνοεῖ τὴν ὥραν; αἰνίγματι γὰρ τὸ πρᾶγμα ὅμοιον, ὥσπερ ἂν εἴ τις τὰ μὲν πρὸ τοῦ τείχους ἀκριβῶς ἐπίστασθαι λέγοι, αὐτὸ δὲ ἀγνοεῖν τὸ τεῖχος· ἢ τὸ τῆς ἡμέρας τέλος εὖ ἐπιστάμενος, τὴν ἀρχὴν τῆς νυκτὸς μὴ γινώσκειν· ἔνθα ἡ τοῦ ἑτέρου γνῶσις ἀναγκαίως συνεισάγει τὸ ἕτερον. ἢ πᾶσιν εὔδηλον, ὅτι γινώσκει μέν, ὡς θεός, ἀγνοεῖν δέ φησιν, ὡς ἄνθρωπος, ἄν τις τὸ φαινόμενον χωρίσῃ τοῦ νοουμένου; τὸ γὰρ ἀπόλυτον εἶναι τοῦ υἱοῦ τὴν προσηγορίαν καὶ ἄσχετον, οὐ προσκειμένου τῷ υἱῷ τοῦ τίνος, ταύτην ἡμῖν δίδωσι τὴν ὑπόνοιαν, ὥστε τὴν ἄγνοιαν ὑπολαμβάνειν ἐπὶ τὸ εὐσεβέστερον, τῷ ἀνθρωπίνῳ, μὴ τῷ θείῳ, ταύτην λογιζομένους. Εἰ μὲν οὖν οὗτος αὐτάρκης ὁ λόγος, ἐνταῦθα στησόμεθα, καὶ μηδὲν πλέον ἐπιζητείσθω· εἰ δὲ μή, τό γε δεύτερον, ὥσπερ τῶν ἄλλων ἕκαστον, οὕτω δὲ καὶ ἡ γνῶσις τῶν μεγίστων ἐπὶ τὴν αἰτίαν ἀναφερέσθω τιμῇ τοῦ γεννήτορος. δοκεῖ δέ μοί τις, μηδ' ἂν ἐκείνως ἀναγνούς, ὡς τῶν καθ' ἡμᾶς φιλολόγων τις, μικρὸν ἐννοῆσαι, ὅτι οὐδὲ ὁ υἱὸς ἄλλως οἶδε τὴν ἡμέραν ἢ τὴν ὥραν, ἢ ὡς ὅτι ὁ πατήρ. τὸ γὰρ συναγόμενον ὁποῖον; ἐπειδὴ ὁ πατὴρ γινώσκει, διὰ τοῦτο καὶ ὁ υἱός, ὡς δῆλον, ὅτι μηδενὶ γνωστὸν τοῦτο μηδὲ ληπτόν, πλὴν τῆς πρώτης φύσεως. »
 >
@@ -294,7 +322,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Grégoire de Nazianze, *Or.* 30, § 15 et début du § 16, PG 36, PDF grec ; traduction du dossier faite sur le grec [L]
 
-### T-8.28 — Pétau, *De Trinitate* II, c. 3 : inventaire des solutions de Mc 13, 32, critique de Maldonat, solution propre
+## T-8.28 — Pétau, *De Trinitate* II, c. 3 : inventaire des solutions de Mc 13, 32, critique de Maldonat, solution propre
+
+*Renvoi : ch. 8, § 8.6.*
 
 > « Tres porro, quatuorve dissolvendae quaestionis illius rationes apud antiquos Patres invenio. Nam aliqui Filium, qua homo est, sive secundum carnem, ignorasse judicii diem existimant. […] Hinc apparet in ea fuisse sententia Athanasium, ut Christum existimaret, secundum humanam naturam, et intellectum humanum, nescisse judicii diem, neque sic interpretari posse, quomodo putavit Maldonatus ad illum Matthaei locum, Christum ab eo dici, quatenus hominem, ignorasse judicii diem, non quod humano intellectu nesciret, sed quod non sciret, quia homo est, verum quia homo Deus ; nam si homo tantum fuisset, quantumvis perfectus, non scivisset illum. Atqui perspicue assumptam ab illo hanc ignorantiam asserit, perinde ac cseteras humanse infirmitatis affectiones, veluti sitim, famem, perpessionesque corporis reliquas, quse in humanitate ipsa revera inerant. »
 >
@@ -308,7 +338,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Pétau, *Dogmata theologica*, De Trinitate II, c. 3, n. V-VI et IX-XII, éd. Vivès, t. II, OCR seul, non collationné sur image ; coquilles laissées telles quelles [P]
 
-### T-8.29 — Knabenbauer, *Commentarius in Evangelium secundum Marcum*, sur Mc 13, 32
+## T-8.29 — Knabenbauer, *Commentarius in Evangelium secundum Marcum*, sur Mc 13, 32
+
+*Renvoi : ch. 8, § 8.6 (pièce non appelée dans le corps : lieu auquel elle se rapporte).*
 
 > « Verbum divinum omnia scientia sua complecti evidens est. Sed num fortasse dici potest Christum ut hominem i. e. animam eius humanam, cui omniscientia neutiquam communicari potest, ignorare diem illum? Neque id dici posse tum ex hoc ipso loco tum aliunde conficitur. Se enim loquentem scire iam satis indicat, cum statim subdat v. 33 videte, vigilate, nescitis enim quando tempus sit; "neque enim dixit: [οὐκ οἶδα], sed [οὐκ οἴδατε]" (Vict.) "et non dixit quia nescimus, sed nescitis" (Beda). Praeterea provocant ad Act. 1,7: "quando dicit non est vestrum scire, ostendit quod ipse sciat, sed non expediat nosse apostolis ut semper incerti de adventu iudicis sic quotidie vivant quasi die alia iudicandi sint" (S. Hier. ad Matth. 24,36; Bed. Alb. etc.). Insuper cum Christus dicat: omnia mihi tradita sunt a Patre meo (Matth. 11,27), certe nequit dici quidquam quod ad munus eius qui est iudex pertineat ei non fuisse communicatum.
 >
@@ -320,7 +352,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 >
 > — Joseph Knabenbauer, *Commentarius in quatuor S. Evangelia*, II : *Marcus* (Cursus Scripturae Sacrae), p. 355-356 env. (https://archive.org/details/commentariusinq01knabgoog), OCR seul, non collationné sur image ; mots grecs restitués d'après la glose de Bède [L pour le passage]
 
-### T-8.30 — Estius, *In omnes D. Pauli epistolas commentarii*, sur 1 Co 15, 28
+## T-8.30 — Estius, *In omnes D. Pauli epistolas commentarii*, sur 1 Co 15, 28
+
+*Renvoi : ch. 8, § 8.6.*
 
 > « Sed his omissis, quae sanae fidei repugnant, orthodoxorum sensus adferamus. Chrysostomus dicit, Apostolum his verbis velut per hyperbolen ostendere voluisse magnam Filii cum Patre concordiam; et quod is est principium bonorum et causa prima, qui eum genuit, qui tam multa potest. Subscribunt Chrysostomo Theophylactus et Oecumenius; nec dissentit Ambrosiaster, cujus verba sunt: Tunc et Christus propter univocam autoritatem Patris Deum quidem se ostendit, sed de Deo, ut unius principii sublimis et ineffabilis autoritas maneat. Horum igitur sententia Filius Patri subjectus esse dicitur secundum naturam divinam, eo, quod esse et posse et omnia habeat a Patre gignente, tamquam Deus de Deo. Verum hic sermo, Filium esse subjectum Patri secundum naturam divinam, quamvis catholice exponatur, offendit non minus, quam si secundum divinam naturam Filius minor Patre dicatur; quod et Hugo Victorinus fatetur in quaestionibus hujus loci. Deinde nec convenit ille sensus instituto. Nam Apostolus agit in toto contextu de vera proprieque dicta subjectione.
 >
@@ -334,7 +368,9 @@ Traduction du dossier pour *ST* III, q. 20, a. 1, co. (les « [...] » sont du d
 
 La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », sur la soumission « sibi ipsi ut Verbo ») n'est connue que par formules isolées, dont le dossier demande la collation sur image avant toute citation ; elle n'est donc pas reproduite ici.
 
-### T-8.31 — Cornely, *Commentarius in S. Pauli priorem epistolam ad Corinthios*, sur 1 Co 15, 28
+## T-8.31 — Cornely, *Commentarius in S. Pauli priorem epistolam ad Corinthios*, sur 1 Co 15, 28
+
+*Renvoi : ch. 8, § 8.6.*
 
 > « Quibus verbis id unum addamus oportet, procul quidem dubio etiam nunc Filium, i. e. Verbum incarnatum , secundum humanam naturam subiectum esse Patri, sed eum tunc, quando regnum Patri tradet, novo quasi modo subiectum iri; nunc enim tamquam rex mz/itantis Ecclesiae est subiectus, tunc autem tamquam caput et rex Ecclesiae glortficatae et iam ad perfectionem adductae erit subiectus Patri de perfecto regno continuas gratias agens »
 >
@@ -346,7 +382,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Rudolf Cornely, *Commentarius in S. Pauli priorem epistolam ad Corinthios* (Cursus Scripturae Sacrae), p. 479-481 (https://archive.org/details/commentariusins00corngoog), OCR seul, non collationné sur image [L]
 
-### T-8.32 — Thomas d'Aquin, *Summa theologiae* III, q. 26, a. 2 : le Christ médiateur en tant qu'homme
+## T-8.32 — Thomas d'Aquin, *Summa theologiae* III, q. 26, a. 2 : le Christ médiateur en tant qu'homme
+
+*Renvoi : ch. 8, § 8.6.*
 
 > « Respondeo dicendum quod in mediatore duo possumus considerare, primo quidem, rationem medii; secundo, officium coniungendi. Est autem de ratione medii quod distet ab utroque extremorum, coniungit autem mediator per hoc quod ea quae unius sunt, defert ad alterum. Neutrum autem horum potest convenire Christo secundum quod Deus, sed solum secundum quod homo. Nam secundum quod Deus, non differt a patre et spiritu sancto in natura et potestate dominii, nec etiam pater et spiritus sanctus aliquid habent quod non sit filii, ut sic possit id quod est patris vel spiritus sancti, quasi quod est aliorum, ad alios deferre. Sed utrumque convenit ei inquantum est homo. Quia, secundum quod est homo, distat et a Deo in natura, et ab hominibus in dignitate et gratiae et gloriae. Inquantum etiam est homo, competit ei coniungere homines Deo, praecepta et dona hominibus exhibendo, et pro hominibus ad Deum satisfaciendo et interpellando. Et ideo verissime dicitur mediator secundum quod homo. »
 >
@@ -354,7 +392,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Thomas d'Aquin, *ST* III, q. 26, a. 2, co., Corpus Thomisticum (https://www.corpusthomisticum.org/sth4016.html) [L]
 
-### T-8.33 — Grégoire de Nazianze, *Discours* 30, § 2 (Pr 8, 22)
+## T-8.33 — Grégoire de Nazianze, *Discours* 30, § 2 (Pr 8, 22)
+
+*Renvoi : ch. 8, § 8.7.*
 
 > (§ 2) « Ἔστι γὰρ ἓν μὲν αὐτοῖς ἐκεῖνο καὶ λίαν πρόχειρον τό· Κύριος ἔκτισέ με ἀρχὴν ὁδῶν αὐτοῦ εἰς ἔργα αὐτοῦ. πρὸς ὃ πῶς ἀπαν τησόμεθα; οὐ Σολομῶντος κατηγορήσομεν; οὐ τὰ πρὶν ἀθετήσο μεν διὰ τὴν τελευταίαν παράπτωσιν; οὐχὶ τῆς σοφίας αὐτῆς ἐροῦμεν εἶναι τὸν λόγον, τῆς οἷον ἐπιστήμης καὶ τοῦ τεχνίτου λόγου, καθ' ὃν τὰ πάντα συνέστη; πολλὰ γὰρ ἡ γραφὴ προσωποποιεῖν οἶδε καὶ τῶν ἀψύχων, ὡς τό· Ἡ θάλασσα εἶπε τάδε καὶ τάδε· καί, Ἡ ἄβυσσος εἶπεν, οὐκ ἔστιν ἐν ἐμοί· καί, Οἱ οὐρανοὶ διηγούμενοι δόξαν θεοῦ. καὶ πάλιν ῥομφαία τι διακελεύεται, καὶ ὄρη καὶ βουνοὶ λόγους ἐρωτῶνται σκιρτήσεως. τούτων οὐδέν φαμεν, εἰ καί τισι τῶν πρὸ ἡμῶν ὡς ἰσχυρὰ τέθειται. ἀλλ' ἔστω τοῦ σωτῆρος αὐτοῦ, τῆς ἀλη θινῆς σοφίας, ὁ λόγος. μικρὸν δὲ συνδιασκεψώμεθα. τί τῶν ὄντων ἀναίτιον; θεότης. οὐδεὶς γὰρ αἰτίαν εἰπεῖν ἔχει θεοῦ· ἢ τοῦτο ἂν εἴη θεοῦ πρεσβύτερον. τίς δὲ τῆς ἀνθρωπότητος, ἣν δι' ἡμᾶς ὑπέστη θεός, αἰτία; τὸ σωθῆναι πάντως ἡμᾶς. τί γὰρ ἕτερον; ἐπειδὴ τοίνυν ἐνταῦθα καὶ τὸ Ἔκτισε καὶ τὸ Γεννᾷ με σαφῶς εὑρίσκομεν, ἁπλοῦς ὁ λόγος. ὃ μὲν ἂν μετὰ τῆς αἰτίας εὑρίσκωμεν, προσθῶμεν τῇ ἀνθρωπότητι· ὃ δὲ ἁπλοῦν καὶ ἀναίτιον, τῇ θεότητι λογισώ μεθα. ἆρ' οὖν οὐ τὸ μὲν Ἔκτισεν εἴρηται μετὰ τῆς αἰτίας; Ἔκτισε γάρ μέ, φησιν, ἀρχὴν ὁδῶν αὐτοῦ εἰς ἔργα αὐτοῦ. ἔργα δὲ χειρῶν αὐτοῦ ἀλήθεια καὶ κρίσις, ὧν ἕνεκεν ἐχρίσθη θεότητι. χρίσις γὰρ αὕτη τῆς ἀνθρωπότητος. τὸ δὲ Γεννᾷ με χωρὶς αἰτίας· ἢ δεῖξόν τι τούτῳ προσκείμενον. τίς οὖν ἀντερεῖ λόγος, κτίσμα μὲν λέγεσθαι τὴν σοφίαν κατὰ τὴν κάτω γέννησιν, γέννημα δὲ κατὰ τὴν πρώτην καὶ πλέον ἄληπτον; »
 >
@@ -362,7 +402,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Grégoire de Nazianze, *Or.* 30, § 2, PG 36, PDF grec (césures conservées) ; traduction du dossier faite sur le grec [L]
 
-### T-8.34 — Cornelius a Lapide, *Commentaria in Proverbia*, sur Pr 8, 22
+## T-8.34 — Cornelius a Lapide, *Commentaria in Proverbia*, sur Pr 8, 22
+
+*Renvoi : ch. 8, § 8.7 (pièce non appelée dans le corps : lieu auquel elle se rapporte).*
 
 > « Syrus, Dominus creavit me in initio creationis. Sic et Chaldaeus […] id est creavit me; et Septuaginta, Dominus [ἔκτισε], id est condidit, vel creavit, me initium viarum suarum in opera sua; […] Arabicus, Dominus creavit me in principio viarum suarum in operibus suis. Pro possedit me, hebraice est [קנני] kanani, id est possedit vel acquisivit me; hic tamen melius vertas, possedit me, quia sapientia aeterna est increata aeque ac ipse Deus; ac proinde acquisita non fuit, sed semper exstitit in Deo ipsi connaturalis et coaeva. […] Unde Aquila vertit, Dominus possedit me ab initio opificiorum suorum; Symmachus, Dominus possedit me principium viarum suarum ante opificium suum; Theodotion, ante opificium ejus […].
 >
@@ -374,7 +416,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Cornelius a Lapide, *Commentaria in Scripturam Sacram*, éd. Vivès, t. V (https://archive.org/details/commentariainscr05lapi_0), OCR seul et dégradé ; hébreu et grec restitués d'après les gloses latines ; numéro du chapitre de Tertullien (17 ou 18) à collationner [P]
 
-### T-8.35 — Franzelin, *Tractatus de Deo Trino*, th. VII, n. I (fin) : Pr 8, 22
+## T-8.35 — Franzelin, *Tractatus de Deo Trino*, th. VII, n. I (fin) : Pr 8, 22
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Patres eis ultro concedebant, esse h. 1. sermonem de Filio Dei, sed negabant Verbum dici creatum proprio sensu. Vel enim ex aliis interpretibus ostendebant, pro l'/CTi(7£ legendum esse ky.T7)Gix.TQ « possedit me » (cf. Basil. cont. Eunom. 1. II. n. 20) (i); vel aiebant, ad significandam generationem Verbi a Patre adhiberi vocem creavit, ut excludatur suspicio passionis et imperfectionis in Patre (s. Hilar. de Synod. anathem. 5. cf. S. Th. contr. gent. 1. IV. c. 8); vel etiam frequentius respondebant, Filium creatum dici ratione humanitatis assumptae. Vide Patres apud Petavium 1. II. c. i., quamvis vir doctissimus aliam deinde proponat totius huius loci interpretationem parum commodam et ex dictis non probabilem. »
 >
@@ -382,7 +426,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Jean-Baptiste Franzelin, *Tractatus de Deo Trino secundum personas*, th. VII, p. 103 env. (https://archive.org/details/tractatusdedeotr00joha), OCR seul, non collationné sur image ; mots grecs brouillés [P]
 
-### T-8.36 — Col 1, 15 : Cornelius a Lapide sur Col 1, 15 ; Thomas, *Super ad Colossenses* 1, lect. 4
+## T-8.36 — Col 1, 15 : Cornelius a Lapide sur Col 1, 15 ; Thomas, *Super ad Colossenses* 1, lect. 4
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Primogenitus omnis creaturae. — Ergo, inquiunt Ariani, Christus est creatura, omnisque creatura Christi soror est. Primogenitus enim inter fratres et sorores dicitur, qui ante omnes fratres et sorores genitus est; sive qui primus est frater.
 >
@@ -400,7 +446,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — a Lapide, *Commentaria*, éd. Vivès, t. XIX (https://archive.org/details/commentariainscr19lapi), OCR seul, non collationné sur image ; « ante omnes » corrigé de « ante nos » d'après la Vulgate [L] ; Thomas, *Super Col.* 1, l. 4, Corpus Thomisticum (https://www.corpusthomisticum.org/ccl.html) [L, extraits]
 
-### T-8.37 — Col 1, 15 : Knabenbauer ; Pétau, *De Trinitate* II, c. 4
+## T-8.37 — Col 1, 15 : Knabenbauer ; Pétau, *De Trinitate* II, c. 4
+
+*Renvoi : ch. 8, § 8.7.*
 
 > (Col 1, 15) « Estne in voce ea notio originis quoque? Hoc quidem lóco posset rite explicari, uti Theod. ait: est primogenitus creaturae, non quod sororem habeat creaturam, sed quod ante omnem creaturam sit genitus (sim. Est. Lap.); at oportet attendere mox eum vocari primogenitum ex mortuis et Rom. 8,29 primogenitum in multis fratribus, ubi de notione generationis sermo fieri nequit. Unde praestat eliam hic significationem efferre dignitatis; « ila et ecclesiam primogenitorum sanctorum coetum appellavit apostolus, ad eorum excellentiam hoc nomine designandam, quia maior quidam honor priñogenilis lege tribuebatur » (Nat.). Dein ratione Dei Christus seu Filius non tam primogenitus est, sed unigenitus. Quare recte dicit Zust. in paraphrasi : Christus, si cum rebus creatis conferatur, omnium primogenitus vel potius princeps iure optimo nuncupabitur. »
 >
@@ -414,7 +462,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Knabenbauer, *Commentarius in S. Pauli epistolas ad Ephesios, Philippenses et Colossenses* (Cursus Scripturae Sacrae), p. 296-298 (https://archive.org/details/commentariusinsp0000iose), OCR seul, non collationné sur image [P] ; Pétau, De Trinitate II, c. 4, n. I, OCR seul, non collationné sur image [P]
 
-### T-8.38 — Cornelius a Lapide, *Commentaria in Apocalypsin*, sur Ap 3, 14
+## T-8.38 — Cornelius a Lapide, *Commentaria in Apocalypsin*, sur Ap 3, 14
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Qui est principium creaturae Dei. — q. d. Qui, scilicet Christus, est causa efficiens et exemplaris rerum creatarum (a qua scilicet principium ducunt omnes res conditae), et maxime reparatarum, puta hominum redemptorum per suam mortem. Unde Isaiae IX, 6, vocatur "Pater futuri saeculi." Et Apostolus […] fideles vocat novam creaturam, Christi scilicet. Sic enim ait ad Ephes.: "Ipsius factura sumus, creati in Christo Jesu, in operibus bonis, quae praeparavit Deus, ut in illis ambulemus." Fideles enim in baptismo, vel poenitentia, quasi regenerantur a Christo, fiuntque novi homines, et novum quasi esse divinum accipiunt, ut dicantur et vere sint nova creatura Dei […]. Ita Ribera, Rupertus et Alcazar […].
 >
@@ -426,7 +476,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — a Lapide, *Commentaria*, éd. Vivès, t. XXI (https://archive.org/details/commentariainscr21lapi), OCR seul, non collationné sur image ; *archè* illisible dans l'OCR [L]
 
-### T-8.39 — He 1, 4-5 : Thomas, *Super ad Hebraeos* 1, lect. 3 ; Estius sur He 1, 5
+## T-8.39 — He 1, 4-5 : Thomas, *Super ad Hebraeos* 1, lect. 3 ; Estius sur He 1, 5
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Sed tunc oritur quaestio quomodo apostolus hoc intelligit, utrum secundum divinam naturam, vel humanam, quia secundum divinam non videtur verum, quia secundum illam genitus est, non factus; secundum vero humanam non est melior Angelis, ut infra, II cap.: eum autem, qui modico quam Angeli, et cetera. Sed dicendum est, quod Christus secundum humanam naturam duo habuit in vita ista, scilicet infirmitatem carnis, et sic fuit minoratus ab Angelis. Infra II cap.: eum qui modico, et cetera. Item, habuit gratiae plenitudinem, et sic etiam in humanitate maior fuit Angelis in gratia et gloria. Io. I, 14: vidimus eum quasi unigenitum a patre, plenum gratiae et veritatis. Sed hic non est intellectus. Apostolus enim non intelligit, quod melior fuerit quantum ad gratiam, sed propter unionem humanae naturae ad divinam: et sic dicitur factus, inquantum per illius unionis factionem pervenit ad hoc quod esset melior Angelis, et diceretur et esset filius Dei. »
 >
@@ -438,7 +490,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Thomas, *Super Heb.* 1, l. 3, Corpus Thomisticum (https://www.corpusthomisticum.org/che01.html) [P] ; Estius, *Commentarii*, t. II, p. 39-41 (https://archive.org/details/guilielmiestiii01estigoog), OCR seul, de mauvaise qualité, fautes laissées telles quelles [P]
 
-### T-8.40 — Thomas d'Aquin, *Super Ioannem*, cap. 1, lect. 1 : l'article absent en Jn 1, 1
+## T-8.40 — Thomas d'Aquin, *Super Ioannem*, cap. 1, lect. 1 : l'article absent en Jn 1, 1
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « ideo, cum in hoc quod dicitur verbum erat Deus, non apponatur articulus huic nomini Deus, quod supponit pro persona filii, blasphemavit Origenes quod verbum non esset Deus per essentiam, licet sit essentialiter verbum; sed dicitur per participationem Deus: solus vero pater est Deus per suam essentiam. Et sic ponebat filium patre minorem. Quod autem non sit verum, probat Chrysostomus per hoc quod si articulus positus huic nomini Deus, importaret maioritatem in patre respectu filii, numquam apponeretur huic nomini Deus, cum de alio praedicatur, sed solum quando praedicatur de patre, et semper cum dicitur de patre, apponeretur articulus. Invenimus autem contrarium per duas auctoritates apostoli, qui notat Christum Deum cum appositione articuli, dicens in Epist. ad Titum, II, 13: expectantes beatam spem, et adventum gloriae magni Dei. Ibi enim Deus supponit pro filio, et apponitur ei articulus in Graeco; ergo Christus est Deus magnus. Item idem apostolus, Rom. IX, 5, dicit: ex quibus Christus, qui est super omnia Deus benedictus in saecula. Ibi similiter ad ly Deus ponitur in Graeco articulus. Praeterea I Io. ult., 20: ut simus in vero filio eius Christo Iesu; hic est verus Deus, et vita aeterna. Christus ergo non est Deus per participationem, sed verus. Patet igitur esse falsum quod Origenes finxit. Ratio autem quare Evangelista non apposuit articulum huic nomini Deus, assignatur a Chrysostomo; scilicet quia iam bis nominaverat Deum cum appositione articuli, et ideo non oportebat reiterare tertio, sed subintelligitur. Vel dicendum est et melius, quod Deus ponitur hic in praedicato, et tenetur formaliter; consuetum est autem quod nominibus in praedicato positis non ponitur articulus, cum discretionem importet. Si vero Deus poneretur hic ex parte subiecti, pro quacumque persona supponeret, sive pro filio sive pro spiritu sancto; et tunc non est dubium quod in Graeco ibi apponeretur articulus. »
 >
@@ -446,7 +500,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Thomas d'Aquin, *Super Ioannem* 1, l. 1, Corpus Thomisticum (https://www.corpusthomisticum.org/cih01.html) [L]
 
-### T-8.41 — Franzelin, *De Deo Trino*, th. XI : les formules « subordinatiennes » des Pères ; Origène et l'article
+## T-8.41 — Franzelin, *De Deo Trino*, th. XI : les formules « subordinatiennes » des Pères ; Origène et l'article
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Non potest negari apud Patres antenicaenos occurrere mo(.ios loquendi de Filio, et vel diserte vel per consequentiani de Spiritu Sancto, in comparatione cum Patre, qui per se et seorsuni sumpti possent significare , et sensu obvio revera signiticarent Filium natura a Patre distinctum ac inferiorem. Imo locutiones geminae occurrunt non raro penes Patres etiam post Nicaenum Concilium eos ipsos , qui consubstantialitatem Filii cum Patre adversus Arianos studiosissime vindicabant. Unde apud hos posteriores nemo prudens dubitat, quin duriores illae formulae in sensum orthodoxum expiicandae sint. Hoc vero ipsum iam praeiudicium est gravissimum , easdem etiam ab antiquioribus hoc tantummodo sensu catholico adhibitas fuisse. At non coarctamur ad hanc solum comparationem cura Patribus posterioris aetatis ; sed ut iam indicavimus inter principia generalia, de quibus dictum est in fine thesis antecedentis, Patres illi antenicaeni ipsi tradunt doctrinam disertissimam de unitate divinae naturae non multiplicabilis , et de Filio qui cum Patre est unus verus Deus. Quare ea omnia, quae proferunt de distinctione Patris et Filii, non possunt habere sensum illum, quo ipsum principium fundamentale subverteretur ; non possunt inquam intelligi de distinctione, eoque niinus de diversitate naturae, sed necessario I 52 intelliguntur tantummodo de distinctione Patris et Filii, formaliter ut est Pater principium, Filius procedens a principio, h. e. de distinctione personarum , salva ac integra manente unitate deitatis sive naturae divinae. »
 >
@@ -458,7 +514,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Franzelin, *De Deo Trino*, th. XI, préambule et n. I, p. 151-155, OCR seul, non collationné sur image ; grec restitué d'après la phrase latine de Franzelin [P]
 
-### T-8.42 — Thomas d'Aquin, *Super ad Philippenses*, cap. 2, lect. 2 (Ph 2, 6-7)
+## T-8.42 — Thomas d'Aquin, *Super ad Philippenses*, cap. 2, lect. 2 (Ph 2, 6-7)
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Dicit ergo qui, scilicet Christus, cum in forma, et cetera. Unumquodque enim dicitur in natura generis vel speciei per suam formam, unde forma dicitur natura rei. Et sic esse in forma Dei est esse in natura Dei, per quod intelligitur quod sit verus Deus. I Io. ult.: ut simus in vero filio eius Iesu Christo. Sed non est intelligendum quod aliud sit forma Dei et aliud ipse Deus: quia in simplicibus et materialibus idem est forma et id cuius est, maxime in Deo. Sed quare potius dicit in forma, quam in natura? Quia hoc competit nominibus propriis filii tripliciter. Dicitur enim et filius, et verbum, et imago. Filius enim est qui generatur, et finis generationis est forma. Et ideo, ut ostendatur perfectus Dei filius, dicit in forma, quasi habens perfecte formam patris. Similiter verbum non est perfectum nisi quando ducit in cognitionem naturae rei; et sic verbum Dei in forma Dei dicitur, quia habet totam naturam patris. Similiter nec imago dicitur perfecta, nisi habeat formam cuius est imago. Hebr. I, 3: cum sit splendor gloriae, et figura substantiae eius, et cetera. Sed numquid habet eam perfecte? Sic, quia non rapinam, et cetera. Quod posset dupliciter intelligi. Uno modo de humanitate, et ita non intelligebat Paulus, quia hoc esset haereticum; quia hoc esset rapina, si referretur ad humanitatem. Ideo exponendum est alio modo, scilicet de divinitate, secundum quam dicitur de Christo. Repugnat etiam rationi aliter dicere, quia natura Dei non est receptibilis in materia; quod autem aliquis existens in natura aliqua magis vel minus participet eam, est ex materia, sed ibi non est; ergo dicendum est, quod arbitratus est non esse rapinam, scilicet se esse aequalem Deo, quia est in forma Dei, et cognoscit bene naturam suam. Et quia cognoscit hoc, ideo dicitur Io. V, 18: aequalem se Deo facit; sed hoc non fuit rapina: sicut quando Diabolus et homo volebat ei aequari. Is. XIV, 14: ero similis altissimo, etc., et Gen. c. III, 5: eritis sicut dii. Haec autem fuit rapina; ideo pro hac Christus venit satisfacere. Ps. LXVIII, 5: quae non rapui, tunc exsolvebam. Deinde cum dicit sed semetipsum, etc., humilitatem Christi commendat. Primo quantum ad mysterium incarnationis; secundo quantum ad mysterium passionis, ibi humiliavit se, et cetera. Circa primum ponit humilitatem; secundo eius modum et formam. Dicit ergo sed semetipsum, et cetera. Sed quia erat plenus divinitate, numquid ergo evacuavit se divinitate? Non, quia quod erat permansit et quod non erat, assumpsit. Sed hoc est intelligendum secundum assumptionem eius quod non habuit, sed non secundum assumptionem eius quod habuit. Sicut enim descendit de caelo, non quod desineret esse in caelo, sed quia incepit esse novo modo in terris, sic etiam se exinanivit, non deponendo divinam naturam, sed assumendo naturam humanam. Pulchre autem dicit exinanivit. Inane enim opponitur pleno. Natura autem divina satis plena est, quia ibi est omnis bonitatis perfectio. Ex. XXXIII, 19: ostendam tibi omne bonum. Natura autem humana, et anima non est plena, sed in potentia ad plenitudinem; quia est facta quasi tabula rasa. »
 >
@@ -466,7 +524,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Thomas d'Aquin, *Super Phil.* 2, l. 2, Corpus Thomisticum (https://www.corpusthomisticum.org/cpl.html) ; « materialibus » et « assumptionem eius quod habuit » sont des leçons fautives du site, à vérifier sur l'édition Marietti [L]
 
-### T-8.43 — Knabenbauer sur Ph 2, 6 (*harpagmos*) et Ph 2, 7
+## T-8.43 — Knabenbauer sur Ph 2, 6 (*harpagmos*) et Ph 2, 7
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Quae vero praeexsistentia significetur, apparet ex verbis [ἐν μορφῇ θεοῦ ὑπάρχων], quibus Christi divinitatem enuntiari veteres Patres graeci et latini et Doctores ecclesiastici recte censent. […] Vox [μορφή], forma, si de Deo dicitur, etsi quis velit explicare de modo exsistendi, iterum significaret ipsam naturam seu essentiam Dei. Nam modus exsistendi Dei est ipsa eius natura; neque enim habet modum aliquem praeter naturam. Christus igitur, persona divina, Deus verus non rapinam arbitratus est esse se aequalem Deo […]. Quare hac quoque locutione natura divina Christo attribuitur. […]
 >
@@ -480,7 +540,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Knabenbauer, *Commentarius in S. Pauli epistolas ad Ephesios, Philippenses et Colossenses*, p. 210-213, OCR seul, non collationné sur image ; grec illisible [P]
 
-### T-8.44 — Estius sur He 1, 8 (« Thronus tuus, Deus »)
+## T-8.44 — Estius sur He 1, 8 (« Thronus tuus, Deus »)
+
+*Renvoi : ch. 8, § 8.7.*
 
 > (He 1, 8) « Continet autem haec pars manifestam assertionem divinitatis Christi. Qnaaqnam hoc eludere volentee Jndaei et Ariani, qui Christnm proprie Denm negant, varia commenti sunt efiugia. Qnidam enim dicunt vocabulum Deut non esse vocativi casus, sed nominativi; at sensus sit: 0 Christe, throuus, id est, sedes ac solium tuum aetemnm est Deus. Verum nimis contorta est haec expositio et a consuetndine Scriptnrae aliena. Nam saepe quidem legimns coelom, tarram, angelos, homines justos esse sedem Dei ; nt Jes. 66. Coelum mihi ude$ eet, Col. 1. ^ive throni, eive dominationet, et illnd apod veteres freqoentatum : Anima juiti sedee sapientiae. At Deom esse sedem hominis, nulla Scriptnra prodidit […] Qnartnm ac postremum efftiginm est, qno dicnnt Messiam sic appellari, qnomodo Jndicefi et Angeli in Scripturis interdnm Elohimy id est Dii, nominantur. Sed neqne boc valet: liuet enim de plnribns angelis ant bominibns interdum Seriptnra sic loqnatur, nt eos vocet ElO" him : id tamen nusqnam obtinet, nbi nomen illnd legitnr nni alicni simpliciter attribntnm. Sic enim non de alio qnam de vero Deo dictum invenitnr. »
 >
@@ -488,7 +550,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Estius, *Commentarii*, t. II, p. 39-41 (https://archive.org/details/guilielmiestiii01estigoog), OCR seul, de mauvaise qualité, fautes laissées telles quelles [P]
 
-### T-8.45 — Cornelius a Lapide sur Jn 20, 17 ; Jn 20, 28 ; Ap 3, 12
+## T-8.45 — Cornelius a Lapide sur Jn 20, 17 ; Jn 20, 28 ; Ap 3, 12
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Dicit autem, "Patrem meum, et Patrem vestrum:" "meum natura, ait S. Augustinus, vestrum gratia," ut ostendat se esse fratrem eorum, utpote qui communem cum eis habeat Deum Patrem, sed hic naturalem, illi adoptivum. Ita S. Ambrosius, lib. III De Virginitate. Porro S. Hilarius, lib. XI De Trinit.: "Est ei Pater, ait, ut caeteris ex ea parte qua homo est, et Deus ei ut cunctis, ex ea natura qua servus est. Unde ait: Vade ad fratres meos; unigenitus enim Deus sine fratribus est." Planius dicas Christum vocare "Patrem" et simul "Deum," ut per "Patrem meum" suam naturam divinam, per "Deum meum" naturam humanam a se assumptam ostendat, quodque idem ipse verus Deus sit et verus homo. Ita S. Ambrosius loco citato […] »
 >
@@ -504,7 +568,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — a Lapide, *Commentaria*, éd. Vivès, t. XVI, p. 629-630 (https://archive.org/details/commentariainscr16lapi) et t. XXI (https://archive.org/details/commentariainscr21lapi), OCR seul, non collationné sur image ; référence au Ve concile non contrôlée dans les actes [L]
 
-### T-8.46 — Jn 10, 30 : Thomas, *Super Ioannem* 10, lect. 5 ; Maldonat sur Jn 10, 30
+## T-8.46 — Jn 10, 30 : Thomas, *Super Ioannem* 10, lect. 5 ; Maldonat sur Jn 10, 30
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Per hoc autem excluditur duplex error: scilicet Arii, qui dividebat essentiam, et Sabellii, qui confundebat personas, ut sic et a Charybdi et a Scilla liberemur. Nam per hoc quod dicit unum, liberat te ab Ario; nam si unum, non ergo diversum. Per hoc autem quod dicit sumus, liberat a Sabellio; si enim sumus, ergo pater et filius est alius et alius. Sed hoc Ariani, impietatis suae mendacio, negare contendunt, dicentes, quod creatura aliquo modo est unum cum Deo: unde et hoc modo filius potest esse unum cum patre. Sed hoc patet esse falsum ex tribus. Primo ipso modo loquendi. Manifestum est enim quod unum dicitur sicut ens; unde sicut aliquid non dicitur ens simpliciter nisi secundum substantiam, ita nec unum nisi secundum substantiam vel naturam. Simpliciter autem dicitur aliquid quo nullo addito dicitur. Quia erga hoc simpliciter dicitur ego et pater unum sumus, nullo alio addito, manifestum est quod sunt unum secundum substantiam et naturam. Numquam autem invenitur quod Deus et creatura sint unum sine aliquo addito, sicut illud I Cor. VI, 17: qui adhaeret Deo, unus spiritus est. Ergo patet quod filius Dei non est unum cum patre, ut creatura. Secundo ex his quae supra dixerat, scilicet, quod dedit mihi pater, maius omnibus est, et postea concludit ego et pater unum sumus, quasi dicat: intantum unum sumus inquantum dedit mihi id quod maius est omnibus. Tertio patet ex sua intentione: nam dominus probat quod non rapiet eas quisquam de manu sua, per hoc quod nemo potest rapere de manu patris eius. Quod non sequeretur, si potestas eius esset minor quam potestas patris. Unum ergo sunt pater et filius natura, honore et virtute. »
 >
@@ -520,7 +586,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Thomas, *Super Ioannem* 10, l. 5, Corpus Thomisticum (https://www.corpusthomisticum.org/cih07.html) [L] ; Maldonat, *Commentarii*, t. V, p. 961-962, OCR seul, non collationné sur image [P]
 
-### T-8.47 — Jn 8, 17-18 : Thomas, *Super Ioannem* 8, lect. 2 ; Bellarmin, *De Christo* II, c. 6
+## T-8.47 — Jn 8, 17-18 : Thomas, *Super Ioannem* 8, lect. 2 ; Bellarmin, *De Christo* II, c. 6
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Hoc autem verbum excludit errorem Sabellii dicentis unam esse personam patris et filii, nec differre nisi secundum nomina. Si enim hoc esset, non dixisset non sum solus, sed ego, et qui misit me, sed dixisset: ego sum pater, et ego ipse sum filius. Distingue ergo personas, et cognosce filium esse alium a patre. »
 >
@@ -534,7 +602,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 >
 > — Thomas, *Super Ioannem* 8, l. 2, Corpus Thomisticum (https://www.corpusthomisticum.org/cih07.html) [L] ; Bellarmin, *Opera omnia*, t. I, *De Christo* II, c. 6 (https://archive.org/details/operaomnia01bell_0), OCR seul, non collationné sur image [L]
 
-### T-8.48 — Franzelin, *De Deo Trino*, th. III, n. I : Mt 28, 19
+## T-8.48 — Franzelin, *De Deo Trino*, th. III, n. I : Mt 28, 19
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « 1°. Enuntiari hic distinctionem Patris et Filii , ut alius sit Pater, alius Filius , non autem sit tantummodo unius personae duplex appellatio secundum diversam sui raanifestationem aut operationem ad extra, vel secundum duplex adtributum absolutum, est omnino evidens a) ex ipsis nominibus Pater et Filius. Neque enim haec nomina dicuntur in relatione ad aliquem alium terminum sed ad se invicem, ut Pater sit ipsius Filii, et Filius sit ipsius Patris. Tum vero necessario intelligitur Pater persona alia quam suus Filius , et vicissim. […] Connumerantur ergo in hac initiationis forma et fidei christianae professione ab ipso Christo Doraino instituta tres distincti, seu tres hypostases Pater et Filius et Spiritus Sanctus. »
 >
@@ -548,7 +618,9 @@ La suite de la p. 741 (sur *tunc*, sur « subjectus erit re et confessione », s
 
 Franzelin cite en outre Augustin, *In Ioannem* tract. 6, n. 9 : « Iste unus Deus est, quia non in nominibus Patris et Filii et Spiritus Sancti, sed in nomine Patris et Filii et Spiritus Sancti. Ubi unum nomen audis, unus est Deus » (« Celui-ci est un seul Dieu, parce que ce n'est pas "aux noms" du Père, du Fils et de l'Esprit Saint, mais "au nom" du Père, du Fils et de l'Esprit Saint. Là où tu entends un seul nom, il y a un seul Dieu »), et Jérôme sur Mt 28, 19 : « Quorum una divinitas, una largitio, nomenque Trinitatis, unus Deus est ».
 
-### T-8.49 — 1 Jn 5, 7 : Franzelin, *De Deo Trino*, th. IV (énoncé) ; Saint-Office, 13 janvier 1897 et déclaration du 2 juin 1927
+## T-8.49 — 1 Jn 5, 7 : Franzelin, *De Deo Trino*, th. IV (énoncé) ; Saint-Office, 13 janvier 1897 et déclaration du 2 juin 1927
+
+*Renvoi : ch. 8, § 8.7.*
 
 > « Secundum priiicipia catholica de munere Ecclesiae sub assistentia « Spiritus Sancti Scripturas sacras velut publica revelationis instrumenta « custodiendi et discernend; a textibus humanis, locus i lo. V. 7. genuinus « censeri debet. Ad modum conservationis quod spectat, suppetunt monu« menta, quae lectionis immemorabilem antiquitatem demonstrant et sutfi« ciens sunt praesidium historicum, ut a legitimis iudicibus de textus aposto« lica origine decerni potuerit. Documenta vero contraria quae obiiciuntur, « interpolationem non demonstrant; quamvis ex illis pateat , omissionem « textus in transcriptione codicum iam antiquitus plus minusve late propa« gatam fuisse »
 >

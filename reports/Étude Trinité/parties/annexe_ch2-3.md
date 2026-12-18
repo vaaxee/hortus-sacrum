@@ -1,18 +1,18 @@
 # Annexe aux chapitres 2 et 3 — Textes intégraux complémentaires
 
-Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dépouillement (dossiers 1 et 2), où ils ont été copiés sur l'édition indiquée ; les traductions françaises sont celles des notes, sauf mention « trad. pers. ». Les signes [...] et […] marquent des coupures déjà présentes dans les notes ; les crochets droits à l'intérieur d'un mot sont des restitutions du dossier. Les statuts suivent la charte : [L] lu en entier, [P] lu partiellement ; « OCR seul » signale un texte non collationné sur l'image. Les chapitres citent ces textes en abrégé et y renvoient par leur numéro.
+Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dépouillement (dossiers 1 et 2), où ils ont été copiés sur l'édition indiquée ; les traductions françaises sont celles des notes, sauf mention « trad. de l'étude ». Les signes [...] et […] marquent des coupures déjà présentes dans les notes ; les crochets droits à l'intérieur d'un mot sont des restitutions du dossier. Les statuts suivent la charte : [L] lu en entier, [P] lu partiellement ; « OCR seul » signale un texte non collationné sur l'image. Les chapitres citent ces textes en abrégé et y renvoient par leur numéro.
 
 ## T-2.1 — al-Warrāq, *Radd ʿalā al-thalāth firaq*, § 16 (l'argument des quatre éternels)
 
-*Source et statut :* al-Warrāq, *Radd ʿalā al-thalāth firaq min al-Naṣārā*, § 16, éd. et trad. D. Thomas, *Anti-Christian Polemic in Early Islam*, Cambridge, 1992, p. 76-77, cité par *Intellectual Discourse* (IIUM) [P]. Renvoi : ch. 2.
+*Source et statut :* al-Warrāq, *Radd ʿalā al-thalāth firaq min al-Naṣārā*, § 16, éd. et trad. D. Thomas, *Anti-Christian Polemic in Early Islam*, Cambridge, 1992, p. 76-77, cité par *Intellectual Discourse* (IIUM) [P]. Renvoi : ch. 2, § 2.1.
 
 > « Then if you claim that the substance is the hypostases you are claiming that what is differentiated is what is not, which is contradictory. If they say that the hypostases are differentiated as individuals and as properties though not in substantiality, say: The argument against you stands as long as you claim that they are differentiated in any way and the one substance is not. »
 >
-> « Si donc vous prétendez que la substance est les hypostases, vous prétendez que ce qui est différencié est ce qui ne l'est pas, ce qui est contradictoire. S'ils disent que les hypostases sont différenciées comme individus et comme propriétés, mais non en substantialité, dites : l'argument contre vous tient aussi longtemps que vous prétendez qu'elles sont différenciées de quelque manière et que la substance une ne l'est pas. » (trad. pers.) — al-Warrāq, *Radd ʿalā al-thalāth firaq min al-Naṣārā*, § 16, éd. et trad. D. Thomas, *Anti-Christian Polemic in Early Islam*, Cambridge, 1992, p. 76-77, cité par *Intellectual Discourse* (IIUM) [P]
+> « Si donc vous prétendez que la substance est les hypostases, vous prétendez que ce qui est différencié est ce qui ne l'est pas, ce qui est contradictoire. S'ils disent que les hypostases sont différenciées comme individus et comme propriétés, mais non en substantialité, dites : l'argument contre vous tient aussi longtemps que vous prétendez qu'elles sont différenciées de quelque manière et que la substance une ne l'est pas. » (trad. de l'étude) — al-Warrāq, *Radd ʿalā al-thalāth firaq min al-Naṣārā*, § 16, éd. et trad. D. Thomas, *Anti-Christian Polemic in Early Islam*, Cambridge, 1992, p. 76-77, cité par *Intellectual Discourse* (IIUM) [P]
 
 ## T-2.2 — Pierre Auriol, *Scriptum* I, d. 2, q. 3, n. 85 (la quaternité)
 
-*Source et statut :* Pierre Auriol, *Scriptum super primum Sententiarum*, d. 2, q. 3, n. 85, éd. Friedman, Nielsen, Schabel, 2004, peterauriol.net [L]. Renvoi : ch. 2.
+*Source et statut :* Pierre Auriol, *Scriptum super primum Sententiarum*, d. 2, q. 3, n. 85, éd. Friedman, Nielsen, Schabel, 2004, peterauriol.net [L]. Renvoi : ch. 2, § 2.1.
 
 > *Praeterea, non solum personarum quaternitas reprobatur in capitulo illo « Damnamus », immo etiam quaternitas quarumcumque rerum. Dicit enim Concilium ibidem quod ideo non est quaternitas, quia illa res communis est veraciter quaelibet simul et singillatim quaelibet trium. Sed iste modus dicendi ponit quaternitatem rerum, et ideo non tenendus.*
 >
@@ -20,7 +20,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-2.3 — Bellarmin, *De Christo* II, c. 8 (l'objection de Gentile et des Transylvains)
 
-*Source et statut :* Bellarmin, *De Christo* II, c. 8, *Opera omnia*, t. I, p. 321-333 de l'éd. [L, OCR seul]. Renvoi : ch. 2.
+*Source et statut :* Bellarmin, *De Christo* II, c. 8, *Opera omnia*, t. I, p. 321-333 de l'éd. [L, OCR seul]. Renvoi : ch. 2, § 2.1.
 
 > *Si tres personae sint unum in essentia, erit in Deo quaternitas, non Trinitas : nam Essentia, Pater, Filius, et Spiritus sanctus sunt quatuor nomina, et non synonyma ; ergo quatuor res significant. Item Pater, Filius, Spiritus sanctus sunt tres : sed Essentia nihil est horum, nam essentia non est Pater, quia non genuit, nec Filius, quia non est res genita, nec Spiritus, quia non processit ; est igitur quartum aliquid. Praeterea Essentia est fons personarum, ab illa enim emanant relationes, et proinde personae, quae relationibus constituuntur : at fons, et rivuli distinguuntur realiter ; ergo Essentia distinguitur realiter a tribus personis ; ergo cum illis facit numerum quaternarium.*
 >
@@ -28,23 +28,17 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-2.4 — XIe concile de Tolède, *Symbole* (DS 530)
 
-*Source et statut :* XIe concile de Tolède, *Symbole*, DS 530, Denzinger, patristica.net [L]. Renvoi : ch. 2.
+*Renvoi : ch. 2, § 2.3.* Pièce fusionnée avec T-0.1 : le texte latin de DS 530 (al. 22-26), avec sa traduction, est donné dans la profession de foi complète du XIe concile de Tolède, **Annexe, T-0.1** (DS 525-532 / DB 275-281). Le numéro T-2.4 est conservé pour les renvois du corps.
 
-> *Haec ergo sancta Trinitas, quae unus et verus est Deus, nec recedit a numero, nec capitur numero. In relatione enim personarum numerus cernitur; in divinitatis vero substantia, quid numeratum sit, non comprehenditur. Ergo (in) hoc solum numerum insinuant, quod ad invicem sunt et in hoc numero carent, quod ad se sunt.*
->
-> « Cette sainte Trinité, qui est le seul et vrai Dieu, ne s'écarte pas du nombre et n'est pas saisie par le nombre. C'est dans la relation des personnes que le nombre se discerne ; mais dans la substance de la divinité on ne comprend pas ce qui serait nombré. Elles n'indiquent donc un nombre qu'en ce qu'elles sont l'une à l'égard de l'autre, et sont sans nombre en ce qu'elles sont à l'égard d'elles-mêmes. » — XIe concile de Tolède, *Symbole*, DS 530, Denzinger, patristica.net [L]
 
 ## T-2.5 — IVe concile du Latran, c. 2 *Damnamus* (DS 804-805)
 
-*Source et statut :* IVe concile du Latran, c. 2 *Damnamus*, DS 804-805, Denzinger, patristica.net [L]. Renvoi : ch. 2.
+*Renvoi : ch. 2, § 2.3.* Pièce fusionnée avec T-0.2 : le texte latin de DS 804-805 (*Nos autem… unitas in natura* ; *Licet igitur… idem omnino*), avec sa traduction, est donné dans le chapitre *Damnamus* complet, **Annexe, T-0.2** (DS 803-807 / DB 431-433). Le numéro T-2.5 est conservé pour les renvois du corps.
 
-> *Nos autem, sacro approbante Concilio, credimus et confitemur cum Petro Lombardo, quod una quaedam summa res est, incomprehensibilis quidem et ineffabilis, quae veraciter est Pater, et Filius, et Spiritus Sanctus; tres simul personae, ac singillatim quaelibet earundem: et ideo in Deo solummodo Trinitas est, non quaternitas quia quaelibet trium personarum est illa res, videlicet substantia, essentia seu natura divina […] et illa res non est generans, neque genita, nec procedens, sed est Pater, qui generat, et Filius, qui gignitur, et Spiritus Sanctus, qui procedit: ut distinctiones sint in personis, et unitas in natura. Licet igitur « alius sit Pater, alius Filius, alius Spiritus Sanctus, non tamen aliud »: sed id quod est Pater, est Filius et Spiritus Sanctus idem omnino.*
->
-> « Pour nous, avec l'approbation du saint concile, nous croyons et confessons avec Pierre Lombard qu'il y a une certaine réalité suprême, incompréhensible et ineffable, qui est véritablement le Père, le Fils et le Saint-Esprit, les trois personnes ensemble et chacune d'elles en particulier ; et c'est pourquoi en Dieu il n'y a que Trinité, non quaternité, parce que chacune des trois personnes est cette réalité, à savoir la substance, l'essence ou nature divine […] ; et cette réalité n'est ni engendrante, ni engendrée, ni procédante, mais c'est le Père qui engendre, le Fils qui est engendré, le Saint-Esprit qui procède : en sorte que les distinctions soient dans les personnes et l'unité dans la nature. Bien donc que "autre soit le Père, autre le Fils, autre le Saint-Esprit, ils ne sont pas pourtant autre chose" : ce qui est le Père est le Fils et le Saint-Esprit, absolument le même. » — IVe concile du Latran, c. 2 *Damnamus*, DS 804-805, Denzinger, patristica.net [L]
 
 ## T-2.6 — Thomas d'Aquin, *Summa contra Gentiles* IV, c. 14, n. 6
 
-*Source et statut :* Thomas d'Aquin, *Summa contra Gentiles* IV, c. 14, n. 6, Corpus Thomisticum [L]. Renvoi : ch. 2.
+*Source et statut :* Thomas d'Aquin, *Summa contra Gentiles* IV, c. 14, n. 6, Corpus Thomisticum [L]. Renvoi : ch. 2, § 2.4.2.
 
 > *Huiusmodi autem relationes non sunt accidentia in Deo, sed res subsistentes: Deo enim nihil accidere potest, ut supra probatum est. Sunt igitur plures res subsistentes, si relationes considerentur: est autem una res subsistens, si consideretur essentia. Et propter hoc dicimus unum Deum, quia est una essentia subsistens: et plures personas, propter distinctionem subsistentium relationum.*
 >
@@ -52,7 +46,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-2.7 — Bellarmin, *De Christo* II, c. 8 (la réponse)
 
-*Source et statut :* Bellarmin, *De Christo* II, c. 8, *Opera omnia*, t. I [L, OCR seul]. Renvoi : ch. 2.
+*Source et statut :* Bellarmin, *De Christo* II, c. 8, *Opera omnia*, t. I [L, OCR seul]. Renvoi : ch. 2, § 2.4.2.
 
 > *Respondeo: nullam nos quaternitatem in Deo constituere; quin potius anathema dicere iis, qui quaternitatem pro Trinitate colunt. […] Respondemus enim ad primam rationem: illa nomina non esse synonyma, nec tamen significare quatuor res, sed unam tantum, si de re absoluta dicatur: vel tres tantum, si de relativis: id quod indicare videtur Augustinus lib. I de doctr. Christ. c. 5 cum ait: « Res, quibus fruendum est, Pater, et Filius, et Spiritus est, eademque Trinitas una quaedam summa res. » Sed apertius Anselmus lib. de Incarnat. Verb. cap. 3 docet, tres personas esse tres res, et unam rem: tres res relativas, et unam absolutam. Nec est insolitum plura nomina non synonyma significare unum, sed diverso modo. Dices: si ista nomina significant unam rem absolutam, et tres relativas; ergo significant quatuor res. Respondeo: nullam esse consequentiam, nam res illa absoluta non distinguitur re, sed ratione tantum ab illis tribus relativis; proinde in Deo est unitas essentiae, est Trinitas personarum, nulla vero quaternitas est. Ad secundam dico: Essentiam esse illa tria, et illa tria esse Essentiam. Quod autem Essentia non generet, et Pater generet, non arguit distinctionem realem, sed rationis tantum. Nam etiam homo et humanitas sunt una res, et tamen homo generat, humanitas non generat. Ad tertiam, nego Essentiam esse fontem personarum, aut relationum: nam personae a personis producuntur, relationes autem non producuntur, ut relationes sunt, sed per se consequuntur ad productionem suppositorum.*
 >
@@ -60,7 +54,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-2.8 — Jean Capréolus, *Defensiones* I, d. 2, q. 3, ad 6
 
-*Source et statut :* Jean Capréolus, *Defensiones theologiae divi Thomae*, I, d. 2, q. 3, ad 6, éd. Paban-Pègues, t. I, Tours, 1900, p. 163 [L]. Renvoi : ch. 2.
+*Source et statut :* Jean Capréolus, *Defensiones theologiae divi Thomae*, I, d. 2, q. 3, ad 6, éd. Paban-Pègues, t. I, Tours, 1900, p. 163 [L]. Renvoi : ch. 2, § 2.4.2.
 
 > *Dico quod in esse rationis vel secundum rationem sunt quatuor, sed non sunt quatuor secundum rem.*
 >
@@ -68,7 +62,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-2.9 — Billuart, *De Trinitate*, diss. III, a. 2
 
-*Source et statut :* Charles-René Billuart, *Summa sancti Thomae hodiernis academiarum moribus accommodata*, *De Trinitate*, diss. III, a. 2, éd. Palmé, t. I, p. 510 [P]. Renvoi : ch. 2.
+*Source et statut :* Charles-René Billuart, *Summa sancti Thomae hodiernis academiarum moribus accommodata*, *De Trinitate*, diss. III, a. 2, éd. Palmé, t. I, p. 510 [P]. Renvoi : ch. 2, § 2.4.2.
 
 > *Hinc inferes 1°, quamvis sint in Deo quatuor relationes reales, non esse tamen quatuor res relativas, neque quaternitatem, sicut definitum est cap. Damnamus, de summa Trinitate ; 2° non esse quatuor personas, quia Personae constituuntur per relationes oppositas et non per disparatas ; unde spiratio activa non constituit personam aliam a persona Patris et persona Filii.*
 >
@@ -76,7 +70,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-2.10 — Franciscus Henno, *De Deo trino* (la quaternité)
 
-*Source et statut :* Franciscus Henno, *Theologia dogmatica, moralis et scholastica*, t. I, Venise, Bortoli, 1719, *De Deo trino*, disp. I-II, p. 77-89 env. [L, OCR seul ; pagination à vérifier]. Renvoi : ch. 2.
+*Source et statut :* Franciscus Henno, *Theologia dogmatica, moralis et scholastica*, t. I, Venise, Bortoli, 1719, *De Deo trino*, disp. I-II, p. 77-89 env. [L, OCR seul ; pagination à vérifier]. Renvoi : ch. 2, § 2.4.2.
 
 > *Resp. Quòd licèt Pater realiter distinguatur à Filio, non tamen Pater ut Filius ab essentia, quam includunt tanquam sui constitutivum : & sic sicut Pater non est Deus quasi seorsim ab essentia, ità nec essentia quasi seorsim à Patre est Deus : unde concludenda est trinitas non quaternitas.*
 >
@@ -84,7 +78,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-2.11 — Cajetan, *In Iam*, q. 39, a. 1, n. VII-VIII (texte complet du dossier)
 
-*Source et statut :* Cajetan, *Commentaria in Iam*, éd. Léonine, t. IV, Rome, 1888, p. 397-398, https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt [L, OCR]. Texte et traduction du dossier 1 (fichier 01, § 1 (c)). Renvoi : ch. 2, § 2.4 ; ch. 3, § 3.5.
+*Source et statut :* Cajetan, *Commentaria in Iam*, éd. Léonine, t. IV, Rome, 1888, p. 397-398, https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt [L, OCR]. Texte et traduction du dossier 1 (fichier 01, § 1 (c)). Renvoi : ch. 2, § 2.4.2 ; ch. 3, § 3.4.
 
 > « VII. Ad evidentiam horum, scito quod, sicut in Deo, secundum rem sive in ordine reali, est una res non pure absoluta nec pure respectiva, nec mixta aut composita aut resultans ex utraque ; sed eminentissime et formaliter habens quod est respectivi (imo multarum rerum respectivarum) et quod est absoluti : ita in ordine formali seu rationum formalium, secundum se, non quoad nos loquendo, est in Deo unica ratio formalis, non pure absoluta nec pure respectiva, non pure communicabilis nec pure incommunicabilis ; sed eminentissime ac formaliter continens et quidquid absolutae perfectionis est, et quidquid trinitas respectiva exigit. Oportet autem sic esse, quia oportet cuilibet simplicissimae rei secundum se maxime uni, respondere unam adaequatam rationem formalem : alioquin non esset per se primo unum intelligibile a quovis intellectu. — Et confirmatur : quia Verbum Dei unicum tantum est. Constat enim verbum, si perfectum est, adaequare id cuius est.
 >
@@ -100,7 +94,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.1 — Pierre Auriol, *Scriptum* I, d. 2, q. 3, n. 89 (les cinq exigences)
 
-*Source et statut :* Pierre Auriol, *Scriptum super primum Sententiarum*, d. 2, q. 3, n. 89, éd. Friedman, Nielsen, Schabel, 2004 [L]. Renvoi : ch. 3.
+*Source et statut :* Pierre Auriol, *Scriptum super primum Sententiarum*, d. 2, q. 3, n. 89, éd. Friedman, Nielsen, Schabel, 2004 [L]. Renvoi : ch. 3 (introduction).
 
 > *Ubi considerandum quod veritas trinitatis beatae difficilis est ad intelligendum propter quinque quae oportet salvare: primum quidem omnimodam identitatem et nullam distinctionem penitus proprietatum cum essentia, et tamen inter se veram realem distinctionem; secundum vero quaternitatis exclusionem; tertium quoque vitare omnem compositionem; quartum autem non relinquere aliquam additionem ad divinam essentiam; quintum quoque servare mutuam praedicationem proprietatis de essentia, et e converso.*
 >
@@ -108,15 +102,15 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.2 — Thomas d'Aquin, *Summa contra Gentiles* IV, c. 10, n. 8 (l'objection de composition)
 
-*Source et statut :* Thomas d'Aquin, *Summa contra Gentiles* IV, c. 10, n. 8, Corpus Thomisticum [L] (trad. pers.). Renvoi : ch. 3.
+*Source et statut :* Thomas d'Aquin, *Summa contra Gentiles* IV, c. 10, n. 8, Corpus Thomisticum [L] (trad. de l'étude). Renvoi : ch. 3, § 3.1.
 
 > *Si pater et filius sunt duo supposita, sive duae personae, et tamen sunt in essentia unum, oportet in eis esse aliquid praeter essentiam per quod distinguantur: nam essentia communis utrique ponitur; quod autem commune est, non potest esse distinctionis principium. Oportet igitur id quo distinguuntur pater et filius, esse aliud ab essentia divina. Est ergo persona filii composita ex duobus, et similiter persona patris: scilicet ex essentia communi, et ex principio distinguente. Uterque igitur est compositus. Neuter ergo est verus Deus.*
 >
-> « Si le Père et le Fils sont deux suppôts ou deux personnes, et sont pourtant un en essence, il faut qu'il y ait en eux quelque chose en dehors de l'essence par quoi ils se distinguent ; car l'essence est posée commune à l'un et à l'autre, et ce qui est commun ne peut être principe de distinction. Il faut donc que ce par quoi se distinguent le Père et le Fils soit autre que l'essence divine. La personne du Fils est donc composée de deux choses, et de même celle du Père : de l'essence commune et du principe distinctif. L'un et l'autre est donc composé ; aucun des deux n'est donc vrai Dieu. » — Thomas d'Aquin, *Summa contra Gentiles* IV, c. 10, n. 8, Corpus Thomisticum [L] (trad. pers.)
+> « Si le Père et le Fils sont deux suppôts ou deux personnes, et sont pourtant un en essence, il faut qu'il y ait en eux quelque chose en dehors de l'essence par quoi ils se distinguent ; car l'essence est posée commune à l'un et à l'autre, et ce qui est commun ne peut être principe de distinction. Il faut donc que ce par quoi se distinguent le Père et le Fils soit autre que l'essence divine. La personne du Fils est donc composée de deux choses, et de même celle du Père : de l'essence commune et du principe distinctif. L'un et l'autre est donc composé ; aucun des deux n'est donc vrai Dieu. » — Thomas d'Aquin, *Summa contra Gentiles* IV, c. 10, n. 8, Corpus Thomisticum [L] (trad. de l'étude)
 
 ## T-3.3 — Pierre Auriol, *Scriptum* I, d. 2, q. 3, n. 84 (Averroès et la composition)
 
-*Source et statut :* Auriol, *Scriptum* I, d. 2, q. 3, n. 84 [L]. Renvoi : ch. 3.
+*Source et statut :* Auriol, *Scriptum* I, d. 2, q. 3, n. 84 [L]. Renvoi : ch. 3, § 3.1.
 
 > *Praeterea, impossibile est coniungi plures res non subsistentes distincte absque compositione aliquali. Compositio namque non est aliud quam simul positio aliquorum. Et Commentator dicit, XII Metaphysicae, commento 39, quod impossibile est intentionem aliquam esse additam essentiae divinae, quin accidat sibi compositio. Sed secundum istum modum dicendi paternitas additur deitati sicut res rei. Ergo est ibi aliqualis compositio saltem sui generis relativi. Hoc autem est contra determinationem Concilii dicentis: « Simplex omnino ».*
 >
@@ -124,7 +118,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.4 — L'instance d'Auriol, rapportée par Cajetan (*In Iam*, q. 39, a. 1, n. X) d'après Capréolus
 
-*Source et statut :* Auriol, rapporté par Cajetan, *In Iam*, q. 39, a. 1, n. X, éd. Léonine, t. IV, p. 398 [L, OCR], d'après Capréolus, *Defensiones* I, d. 2, q. 3, p. 156 [L]. Renvoi : ch. 3.
+*Source et statut :* Auriol, rapporté par Cajetan, *In Iam*, q. 39, a. 1, n. X, éd. Léonine, t. IV, p. 398 [L, OCR], d'après Capréolus, *Defensiones* I, d. 2, q. 3, p. 156 [L]. Renvoi : ch. 3, § 3.1.
 
 > *Effectus in actu habet causam in actu : sed non contradicere communicabile et incommunicabile, distingui et non distingui, est effectus in actu, ante omnem actum intellectus : ergo habet causam in actu. Sed causa eius est distinctio : ergo est ibi distinctio ante omnem actum intellectus. Nec sufficit respondere quod ibi est distinctio fundamentaliter. Sic enim causa non esset in actu, et tamen effectus esset in actu ; contra Philosophum, V Metaphys. et II Physic.*
 >
@@ -132,7 +126,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.5 — Franciscus Henno, *De Deo uno*, disp. II, q. II, concl. III, preuve 4 (« talis distinctio, qualis contradictio »)
 
-*Source et statut :* Franciscus Henno, *Theologia dogmatica, moralis et scholastica*, t. I, Venise, Bortoli, 1719, *De Deo uno*, disp. II, q. II, concl. III, preuve 4, p. 15-16 [L, sur image]. Renvoi : ch. 3.
+*Source et statut :* Franciscus Henno, *Theologia dogmatica, moralis et scholastica*, t. I, Venise, Bortoli, 1719, *De Deo uno*, disp. II, q. II, concl. III, preuve 4, p. 15-16 [L, sur image]. Renvoi : ch. 3, § 3.1.
 
 > *Talis est distinctio, qualis est contradictio : sed ante omnem mentis operam de allatis in Conclusione affirmatur quaedam contradictio, seu potiùs verificantur quaedam contradictoria : ergo. […] Essentia divina est quid absolutum, non respectivum ; Paternitas quid respectivum, non absolutum : essentia divina non generat, ut Fides docet, Pater generat : essentia divina est communicata Filio, identificata Filio : Paternitas nec communicata, nec identificata : essentia divina nec constituit Patrem ut Patrem, nec distinguit ipsum à Filio : Paternitas & constituit Patrem & distinguit ipsum à Filio. [...] Quae omnia de illis verificantur verè, propriè, à parte rei, adeoque independenter ab omni actu intellectus.*
 >
@@ -140,7 +134,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.6 — Jean Duns Scot, *Ordinatio* I, d. 2, p. 2, q. 1-4, n. 389-391
 
-*Source et statut :* Jean Duns Scot, *Ordinatio* I, d. 2, p. 2, q. 1-4, n. 389-391, éd. Vaticane, Logic Museum [L]. Renvoi : ch. 3.
+*Source et statut :* Jean Duns Scot, *Ordinatio* I, d. 2, p. 2, q. 1-4, n. 389-391, éd. Vaticane, Logic Museum [L]. Renvoi : ch. 3, § 3.4.
 
 > *Et dico sine assertione et praeiudicio melioris sententiae quod ratio qua formaliter suppositum est incommunicabile (sit a) et ratio essentiae ut essentia (sit b) habent aliquam distinctionem praecedentem omnem actum intellectus creati et increati. Hoc probo sic: primum suppositum formaliter vel realiter habet entitatem communicabilem, alioquin non posset eam communicare; habet etiam realiter entitatem incommunicabilem, alioquin non posset esse positive in entitate reali suppositum. […] Non est autem aliqua entitas ante omnem actum intellectus ita quod non per actum intellectus, communicabilis, et alia entitas de se sit incommunicabilis, ita scilicet quod sibi contradicat communicari, nisi ante actum intellectus, hoc est, non praecise per intelligere, sit aliqua distinctio inter hanc entitatem et illam; ergo etc. Si dicas quod ante omnem actum intellectus Patris non est ibi aliqua distinctio, sed est entitas omnino unius rationis, et ita nullam entitatem positivam in se habet Pater quam non communicat Filio: ergo communicat ei paternitatem sicut essentiam!*
 >
@@ -148,7 +142,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.7 — Jean Duns Scot, *Ordinatio* I, d. 2, p. 2, q. 1-4, n. 400, 402-404 (la non-identité formelle)
 
-*Source et statut :* Scot, *Ord.* I, d. 2, p. 2, q. 1-4, n. 400, 402-404 [L]. Renvoi : ch. 3.
+*Source et statut :* Scot, *Ord.* I, d. 2, p. 2, q. 1-4, n. 400, 402-404 [L]. Renvoi : ch. 3, § 3.4.
 
 > *Sed numquid haec distinctio dicetur realis? Respondeo: non est realis actualis, intelligendo sicut communiter dicitur, 'differentia realis actualis' illa quae est differentia rerum et in actu, quia in una persona non est aliqua differentia rerum, propter simplicitatem divinam […]. Vel, alio modo, potest vocari 'differentia virtualis', quia illud quod habet talem distinctionem in se non habet rem et rem, sed est una res, habens virtualiter sive praeeminenter quasi duas realitates […]. Vel, ut propriissime, dicatur: sicut possumus invenire in unitate multos gradus […] in quinto est unitas simplicitatis, quae est vere identitas […] ita, adhuc ultra, non omnis identitas est formalis. Voco autem identitatem formalem, ubi illud quod dicitur sic idem, includit illud cui sic est idem, in ratione sua formali quiditativa et per se primo modo. In proposito autem essentia non includit in ratione sua formali quiditativa proprietatem suppositi, nec e converso. […] Numquid igitur debet concedi aliqua 'distinctio'? Melius est uti ista negativa 'hoc non est formaliter idem', quam, hoc est sic et sic 'distinctum'.*
 >
@@ -156,7 +150,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.8 — Jean Duns Scot, *Ordinatio* I, d. 8, p. 1, q. 4, n. 209 et 215 (identité et infinité)
 
-*Source et statut :* Scot, *Ordinatio* I, d. 8, p. 1, q. 4, n. 209 et 215, éd. Vaticane, Logic Museum [L]. Renvoi : ch. 3.
+*Source et statut :* Scot, *Ordinatio* I, d. 8, p. 1, q. 4, n. 209 et 215, éd. Vaticane, Logic Museum [L]. Renvoi : ch. 3, § 3.4.
 
 > *Ista autem non identitas formalis stat cum simplicitate Dei, quia hanc differentiam necesse est esse inter essentiam et proprietatem, sicut supra distinctione 2 quaestione ultima ostensum est, et tamen propter hoc non ponitur compositio in persona. […] paternitas et deitas non sunt eadem sic mutuo, quia unum eorum non est formaliter infinitum, sed tantum deitas est formaliter infinita, et propter istam infinitatem paternitas est sibi idem; […] non sic paternitas habet ad deitatem identitatem adaequatam, quia non est infinita.*
 >
@@ -164,7 +158,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.9 — Pierre Auriol, *Scriptum* I, d. 2, q. 3, n. 74, 77, 81 (contre la distinction formelle)
 
-*Source et statut :* Auriol, *Scriptum* I, d. 2, q. 3, n. 74, 77, 81 [L]. Renvoi : ch. 3.
+*Source et statut :* Auriol, *Scriptum* I, d. 2, q. 3, n. 74, 77, 81 [L]. Renvoi : ch. 3, § 3.4.
 
 > *Sed hic modus dicendi penitus non evadit. Distinctio namque formalis in nullo iuvat propositum. Pater enim et Filius et paternitas et filiatio non solum formaliter distinguuntur, immo realiter. […] Quandocumque enim aliqua transeunt in identitatem realem simpliciter, quantumcumque retineant suas formalitates, quamvis distingui possint penes formalitates quas retinent, non tamen penes realitatem simplicem in quam omnimode transeunt et sunt idem. […] et per consequens Pater et Filius et Spiritus Sanctus non erunt tres res, sed tres rationes tantum ex natura rei existentes in Deo, et redibit error Sabellii ponentis trinitatem rationis. […] Difficultas autem est hic, non qualiter personae distinguantur formaliter et sint idem realiter, sed qualiter distinguantur realiter realitate subsistentiae, et tamen identitentur in una simplici re deitatis. […] Unde si formalitates sunt, bene quidem. Sed evidenter apparet quod nihil prosunt ad hoc pro quo inventae sunt, sicut de ideis dicit Philosophus, I Posteriorum, quod gaudeant si sunt, nihil tamen prosunt.*
 >
@@ -172,7 +166,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.10 — Thomas d'Aquin, *De potentia*, q. 8, a. 2, ad 2-3
 
-*Source et statut :* Thomas d'Aquin, *De potentia*, q. 8, a. 2, ad 2-3, Corpus Thomisticum [L]. Renvoi : ch. 3.
+*Source et statut :* Thomas d'Aquin, *De potentia*, q. 8, a. 2, ad 2-3, Corpus Thomisticum [L]. Renvoi : ch. 3, § 3.5.
 
 > *Ad secundum dicendum, quod alia est ratio substantiae et relationis, et utrique respondet aliquid in re, quae Deus est; non tamen aliqua res diversa, sed una et eadem. Et hoc praecipue convenit quod duabus rationibus respondet una res, quando natura perfecte comprehendit ipsam rem; et sic est in proposito. Ad tertium dicendum, quod licet relatio non addat supra essentiam aliquam rem, sed solum rationem, tamen relatio est aliqua res, sicut etiam bonitas est aliqua res in Deo, licet non differat ab essentia nisi ratione […]. Et ideo sicut ea quae pertinent ad bonitatem vel sapientiam, realiter Deo conveniunt, ut intelligere et alia huiusmodi, ita etiam id quod est proprium realis relationis, scilicet opponi et distingui, realiter in divinis invenitur.*
 >
@@ -180,7 +174,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.11 — Jean Capréolus, *Defensiones* I, d. 2, q. 3, a. 3 (réponse à l'instance d'Auriol)
 
-*Source et statut :* Capréolus, *Defensiones* I, d. 2, q. 3, a. 3, éd. Paban-Pègues, t. I, Tours, 1900, p. 159 [L]. Renvoi : ch. 3.
+*Source et statut :* Capréolus, *Defensiones* I, d. 2, q. 3, a. 3, éd. Paban-Pègues, t. I, Tours, 1900, p. 159 [L]. Renvoi : ch. 3, § 3.5.
 
 > *Dico secundo quod nulla incomplexorum contradictio est aliqua habitudo positiva vel realis quae sit aliquid, quia entis ad non ens non potest esse habitudo realis [...] ; talis ergo contradictio non est aliquid actu proprie extra intellectum ; licet sit in re fundamentaliter ; nam cessante omni consideratione intellectus creati, adhuc ita est in re unde intellectus possit affirmare vel negare de aliquibus, nam quia ita est in re quod essentia non generat et Pater generat, intellectus potest aliquid affirmare de Patre, quod negat de essentia. Dico tertio quod [...] non oportet ponere distinctionem aliquam actualem inter Patrem et essentiam, quasi illa distinctio sit causa illius effectus, scilicet non contradictio, vel sublatio contradictionis. Cum enim ille effectus sit quaedam negatio [...], non requirit causam positivam in actu, sed sufficienter datur sibi pro causa, una alia negatio, scilicet non identitas rationis inter Patrem et essentiam, vel non adaequatio. [...] Potest etiam sibi dari pro causa distinctio rationis inter essentiam et Patrem, quae quidem distinctio est in re virtualiter, et ut in fundamento ; ita quod talis distinctio est ante actum intellectus, non solum in potentia, nec in actu completo, sed in fundamento, sicut universale est extra animam illo modo. [...] distinctio rationis fundata in plenitudine divinae perfectionis, in qua unum sunt, secundum rem, absolutum et relativum.*
 >
@@ -188,7 +182,7 @@ Les textes ci-dessous sont reproduits tels qu'ils figurent dans les notes de dé
 
 ## T-3.12 — Cajetan, *In Iam*, q. 39, a. 1, n. IX-XII (texte complet du dossier : la cause équivoque)
 
-*Source et statut :* Cajetan, *Commentaria in Iam*, éd. Léonine, t. IV, Rome, 1888, p. 398, https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt [L, OCR seul ; appels de notes marginales de l'OCR conservés tels que le dossier les donne]. Texte et traduction du dossier 2 (fichier 09). Renvoi : ch. 2, § 2.4 ; ch. 3, § 3.5.
+*Source et statut :* Cajetan, *Commentaria in Iam*, éd. Léonine, t. IV, Rome, 1888, p. 398, https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt [L, OCR seul ; appels de notes marginales de l'OCR conservés tels que le dossier les donne]. Texte et traduction du dossier 2 (fichier 09). Renvoi : ch. 3, § 3.5.
 
 N. IX : « In responsione ad primum, adverte quod summa responsionis consistit in hoc, quod illa maxima non tenet ubi natura est absoluta, et suppositum respectivum : et hoc propter oppositionem relativam ». Puis :
 
@@ -198,7 +192,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.13 — Jean-Baptiste Gonet, *Clypeus*, *De Trinitate*, disp. III, a. 1, n. 40-41 (l'équivalence)
 
-*Source et statut :* Jean-Baptiste Gonet, *Clypeus theologiae thomisticae*, t. II, 1671, *De Trinitate*, disp. III, a. 1, n. 40-41, p. 182 [L, sur image ; leçon « non aeque » nette sur l'image, de construction incertaine]. Renvoi : ch. 3.
+*Source et statut :* Jean-Baptiste Gonet, *Clypeus theologiae thomisticae*, t. II, 1671, *De Trinitate*, disp. III, a. 1, n. 40-41, p. 182 [L, sur image ; leçon « non aeque » nette sur l'image, de construction incertaine]. Renvoi : ch. 3, § 3.5.
 
 > *Huic argumento (quod est praecipuum fundamentum Adversariorum) omissis variis solutionibus […] breviter respondeo, negando Majorem : sufficit enim distinctio virtualis, ut de aliqua re actu una, possint verificari extrema opposita contradictorie, et consequenter ut non sint formaliter contradictoria respectu ipsius. Cum enim distinctio virtualis, quoad hoc aequivaleat distinctioni actuali […]. Cur ergo similiter simplicissima Dei entitas, ratione infinitae amplitudinis et eminentiae qua gaudet, et qua aequivalet absoluto et respectivo non aeque, poterit secundum diversas aequivalentias diversa, et contraria praedicata suscipere ; ac de illa verificari, quod sit communicabilis secundum quod aequivalet absoluto, et incommunicabilis prout aequivalet relationi et personalitati. Unde ad probationem in contrarium dicendum est, quod de eodem formaliter non potest simul verificari esse et non esse ; bene tamen de eodem materialiter, et secundum diversas rationes et formalitates, seu aequivalentias.*
 >
@@ -206,7 +200,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.14 — Jean de Saint-Thomas, *Cursus theologicus*, disp. XII, a. 3, n. XXIX-XXX (sens formel et sens identique)
 
-*Source et statut :* Jean de Saint-Thomas, *Cursus theologicus*, In Iam, q. 27, disp. XII, a. 3, n. XXIX-XXX, éd. Vivès, t. IV, p. 54-55 [L, sur image]. Renvoi : ch. 3.
+*Source et statut :* Jean de Saint-Thomas, *Cursus theologicus*, In Iam, q. 27, disp. XII, a. 3, n. XXIX-XXX, éd. Vivès, t. IV, p. 54-55 [L, sur image]. Renvoi : ch. 3, § 3.5.
 
 > *Ad primum respondetur illud principium naturale quod duo contradictoria non possunt verificari de eodem manere illaesum in hoc mysterio : quia ly de eodem intelligitur formalissime in quantum idem. […] Contradictio ergo est affirmatio et negatio ejusdem de eodem in quantum idem, seu secundum idem. […] Ad replicam primam contra hoc dicitur, quod nulla eminentia facere potest quod contradictoria verificentur, si semper fiant sub eadem ratione, ita quod formaliter sint ejusdem de eodem. Et ita si absolute, et in sensu etiam identico dicatur res, quae est essentia, est communicabilis, res quae est essentia non est communicabilis, contradictoriae sunt, et haec secunda est falsa, quia negatio illa facit sensum, quod nullo modo essentia est communicabilis, quod est falsum : aliquo enim modo, scilicet ut absoluta communicabilis est. […] Ad aliam vero replicam dicitur, quod illae formalitates sub quibus fit affirmatio et negatio, etiam in ipsa re inveniuntur, licet non actualiter distinctae in re, sed virtualiter, et intellectu actualiter. Sed tamen negatio quae fertur in rem, non est necesse quod feratur secundum omnem rationem repertam in tali re, sed aliquando potest ferri in totam rem absolute, et negando totum sub omni respectu, aliquando sub respectu alicujus formalitatis tantum, et non alterius, et sub praecisione.*
 >
@@ -214,7 +208,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.15 — Jean de Saint-Thomas, *Cursus theologicus*, disp. XIII, a. 1, n. XXII (contre la distinction virtuelle « moderne »)
 
-*Source et statut :* Jean de Saint-Thomas, *Cursus theologicus*, disp. XIII, a. 1, n. XXII, éd. Vivès, t. IV, p. 175-185 [L, sur image ; « [non] » restitué par le dossier]. Renvoi : ch. 3.
+*Source et statut :* Jean de Saint-Thomas, *Cursus theologicus*, disp. XIII, a. 1, n. XXII, éd. Vivès, t. IV, p. 175-185 [L, sur image ; « [non] » restitué par le dossier]. Renvoi : ch. 3, § 3.5.
 
 > *Cum inquirimus, quid est virtualis distinctio in Deo ante operationem intellectus, dicunt, non esse aliud, quam Deum secundum se, et ante operationem intellectus aequivalere pluribus, et distinctis […]. Bene. Hoc ipsum non negant Thomistae. […] Sed premimus ulterius. In hac eminentia remanet ne unica, et indivisibilis ratio, seu entitas ante operationem intellectus, super quam cadat illa affirmatio, et negatio, an aliquid est actu distinctum a parte rei […] ? Si a parte rei est aliquid actu distinctum […], jam non est sola distinctio virtualis, sed actualis ante operationem intellectus, et illa actualis distinctio vel debet esse formalis, sicut est apud Scotum, vel modalis ut apud Durandum, vel realis ut apud Gilbertum, nec alio modo. Quod si dicant a parte rei nullam esse actualem distinctionem nec actu esse plura, sed virtualiter plura et actu unum, insto semper, quid sit illud virtualiter plura […], ultra hoc quod est esse fundamentum distinctionis rationis. […] Quare nos distinctionem virtualem, quae non est aliud quam distinctio rationis cum fundamento a parte rei, admittimus, quae est sententia Thomistarum : distinctionem autem virtualem mediam inter distinctionem istam rationis, quae ratione sui fundamenti virtualis dicitur, et distinctionem actualem ante opus intellectus, sive formalem, sive realem, [non] intelligimus, nec video quid explicet in his difficultatibus nisi pura verba.*
 >
@@ -222,7 +216,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.16 — Billuart, *De Deo*, diss. II, a. 3, obj. 2 (réponse à Henno : rétorsion et distinction)
 
-*Source et statut :* Billuart, *Summa sancti Thomae*, *De Deo*, diss. II, a. 3, obj. 2, éd. Palmé, t. I, p. 57 [L, OCR seul]. Renvoi : ch. 3.
+*Source et statut :* Billuart, *Summa sancti Thomae*, *De Deo*, diss. II, a. 3, obj. 2, éd. Palmé, t. I, p. 57 [L, OCR seul]. Renvoi : ch. 3, § 3.4.
 
 > *Resp. 1° retorquendo argumentum. Talis est distinctio qualis est contradictio: atqui inter essentiam divinam et relationes non solum est contradictio formalis seu quoad formalitates, sed realis entitativa seu quoad entitates, vere enim essentia non solum formaliter, sed realiter entitative communicatur filio, non paternitas, alioquin pater distingueretur a filio formaliter tantum et non realiter entitative, quod admitti non potest: ergo. Resp. 2° directe ad argumentum quod ex omni parte nutat, et 1° potest negari major, quamvis certam dicat P. Henno. Etenim de re simpliciter et formaliter una, sed virtualiter distincta et multiplici potest idem affirmari et negari, sicque verificari quae videntur contradictoria; quia vere et proprie non sunt contradictoria, nisi quae affirmantur et negantur de eodem sub eadem ratione […]. Sed claritatis majoris gratia, dist. maj. Talis est distinctio formaliter vel virtualiter, qualis est contradictio, conc. maj. Talis est distinctio semper formaliter qualis est contradictio, neg. maj. Sufficit enim, ut dictum est, distinctio virtualis quae actuali reali aequivalet, qualis est eminentia seu virtualis multiplicitas divinae entitatis. […] Hinc inferes ipsam distinctionem formalem quam tantopere jactitant Scotistae, non sufficere ad verificandam contradictionem stricte realem in divinis.*
 >
@@ -230,7 +224,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.17 — Franciscus Henno, *De Deo uno*, disp. II, q. II, concl. III (le dilemme contre l'équivalence)
 
-*Source et statut :* Henno, *Theologia dogmatica*, t. I, *De Deo uno*, disp. II, q. II, concl. III, p. 16 [L, sur image]. Renvoi : ch. 3.
+*Source et statut :* Henno, *Theologia dogmatica*, t. I, *De Deo uno*, disp. II, q. II, concl. III, p. 16 [L, sur image]. Renvoi : ch. 3, § 3.5.
 
 > *Vel illa aequivalentia multis, relinquit à parte rei independenter ab intellectu omnimodam identitatem inter illa, de quibus verificantur contradictoria praefata ; vel non relinquit : si non ; ergo inter illa datur aliqua distinctio à parte rei, & habemus intentum. Si relinquit : ergo sequitur 1. Quòd à parte rei Paternitas non minùs sit communicabilis quàm essentia, cùm sint omninò idem […]. 2. Quòd à parte rei non minùs essentia generet quàm Pater […]. 3. Quòd Filius non minùs procedat à parte rei per voluntatem, quàm per intellectum […]. 4. Quòd à parte rei Pater & Filius nullo modo distinguantur ; quandoquidem Pater nihil sit aliud quàm essentia divina, & Filius nihil sit aliud quàm essentia divina prorsus eadem […]. Dicere autem propositiones Fidei circà praefata, esse juxta modum nostrum concipiendi, & non de illis prout sunt à parte rei, videtur mihi sanè periculosum ; si, saltem circa aliqua, non sit haereticum.*
 >
@@ -238,7 +232,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.18 — Billuart, *De Deo*, diss. II, a. 3 (réponse au dilemme de Henno)
 
-*Source et statut :* Billuart, *Summa sancti Thomae*, *De Deo*, diss. II, a. 3, p. 58 [L, OCR seul]. Renvoi : ch. 3.
+*Source et statut :* Billuart, *Summa sancti Thomae*, *De Deo*, diss. II, a. 3, p. 58 [L, OCR seul]. Renvoi : ch. 3, § 3.5.
 
 > *Resp. 2° directe: concesso antecedente pro prima parte, scilicet distinctionem virtualem relinquere a parte rei omnimodam identitatem inter essentiam, relationes et attributa; nego sequelas. Quia […] hoc ipso quo res una et eadem a parte rei differt ratione, seu est virtualiter distincta et multiplex, potest in re communicari sub una ratione et non sub altera, generare sub una ratione et non sub altera, non secus ac si esset realiter distincta et multiplex; quia rationes realiter distinctae in inferioribus, identificantur in superiori, salvis earum naturis et proprietatibus: unde praestat haec virtualis multiplicitas quod praestaret realis […]. Sic ergo in Deo eadem omnino entitas ratione suae eminentiae virtualiter multiplex communicatur in re sub ratione absoluti, non communicatur sub ratione relativi; generat ut relativa, non generat ut absoluta.*
 >
@@ -246,7 +240,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.19 — Gabriel Vázquez, *In Iam*, disp. 120, c. 6 (la raison suffit, même avec « ex natura rei »)
 
-*Source et statut :* Gabriel Vázquez, *Commentariorum ac disputationum in primam partem S. Thomae tomus secundus*, disp. 120, c. 6, p. 76-77, MDZ bsb10325801 [L, OCR seul]. Renvoi : ch. 3.
+*Source et statut :* Gabriel Vázquez, *Commentariorum ac disputationum in primam partem S. Thomae tomus secundus*, disp. 120, c. 6, p. 76-77, MDZ bsb10325801 [L, OCR seul]. Renvoi : ch. 3, § 3.6.
 
 > *Ego quidem cum hoc authore existimo, solam distinctionem rationis sufficere, ut tam diversa, imo contradictoria de essentia et relatione praedicentur, non solum simpliciter, sed etiam cum illo additamento, Ex natura rei […]. Quantumvis addamus illud, Ex natura rei [...] semper in nostris praedicationibus includatur aliqua distinctio, et ordo rationis, ob quem de eadem re ex natura rei omnino individua [...] alterum affirmare, alterum negare non modo possimus, sed etiam debeamus. Quod si Deum, ut est, nominaremus, et intelligeremus [...] uno verbo, aut nomine alijs beatis exprimeremus, in quo nulli essent termini contradictorij.*
 >
@@ -254,7 +248,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.20 — Jacques Platel, *Synopsis*, p. I, c. 1, § 2 (l'identité réelle inadéquate)
 
-*Source et statut :* Jacques Platel, *Synopsis totius cursus theologici*, Douai, 1694, p. I, c. 1, § 2, p. 31 [L, sur image ; crochets du dossier, d'après la couche texte]. Renvoi : ch. 3.
+*Source et statut :* Jacques Platel, *Synopsis totius cursus theologici*, Douai, 1694, p. I, c. 1, § 2, p. 31 [L, sur image ; crochets du dossier, d'après la couche texte]. Renvoi : ch. 3, § 3.6.
 
 > *Contradictoria notionalia salvantur per connotationem intrinsecam seu per identitatem [cum] personis inter se realiter distinctis ratione cujus [essen]tia divina distinguitur a singulis personis eaque proprietatibus relativis non solum ratione, [sed e]tiam realiter inadaequate, quatenus singulas in[cludit] per identitatem et aliquid amplius nempe [alia]s duas alias. Unde Pater identificatur toti essen[tiae h]oc est omnibus praedicatis absolutis, non tamen [total]iter, quia non identificatur omnibus relativis, [quib]us ipsa identificatur. […] in quibus [q]uod vere affirmatur de Patre vere negatur de [essen]tia, non propter distinctionem formalem ex na[tura r]ei, sed propter realem inadaequatam inter Pa[trem] et essentiam.*
 >
@@ -262,7 +256,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.21 — Rodrigo de Arriaga, *Disputationes theologicae*, disp. XLII, sect. I (« valde difficile »)
 
-*Source et statut :* Rodrigo de Arriaga, *Disputationum theologicarum in primam partem D. Thomae* t. I, éd. 1669, disp. XLII, sect. I, p. 441 [L, OCR seul]. Renvoi : ch. 3.
+*Source et statut :* Rodrigo de Arriaga, *Disputationum theologicarum in primam partem D. Thomae* t. I, éd. 1669, disp. XLII, sect. I, p. 441 [L, OCR seul]. Renvoi : ch. 3, § 3.6.
 
 > *Hoc argumentum est in se valde difficile, non tamen tam contra explicationem, quàm absolutè contra hanc distinctionem virtualem. Nec mirum, si non claram ei possimus adhibere solutionem : consistit enim in eo tota abstrusissimi sanctissimae Trinitatis mysterii difficultas, quae sola ad hanc distinctionem ponendam nos cogit necessario.*
 >
@@ -270,15 +264,15 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.22 — Francisco Suárez, *Disputationes metaphysicae*, disp. 7, sect. 2 (la règle ne vaut pas pour l'infini)
 
-*Source et statut :* Francisco Suárez, *Disputationes metaphysicae*, disp. 7, sect. 2, éd. M. Renemann en ligne [L] (trad. pers.). Renvoi : ch. 3.
+*Source et statut :* Francisco Suárez, *Disputationes metaphysicae*, disp. 7, sect. 2, éd. M. Renemann en ligne [L] (trad. de l'étude). Renvoi : ch. 3, § 3.6.
 
 > *…esse illo modo communicabile multis inter se distinctis realiter, sine distinctione ab eo quod illis commune est, nisi sola ratione seu virtualiter, esse proprium rei infinitae simpliciter ; et ideo, quamvis… in creaturis optimum argumentum sit, quidquid coniungitur cum alio realiter distincto esse etiam ipsum in re distinctum ab altero extremo, quia non potest una res finita eadem numero per identitatem coniungi cum rebus realiter distinctis, tamen in re infinita hoc nullum argumentum est, propter summam eius simplicitatem et perfectionem ; et hoc est mysterium Trinitatis, quod sola ac certissima fide tenemus.*
 >
-> « Être ainsi communicable à plusieurs réellement distincts entre eux, sans distinction d'avec ce qui leur est commun sinon par la seule raison ou virtuellement, est le propre de la chose infinie *simpliciter*. C'est pourquoi, bien que dans les créatures ce soit un excellent argument que tout ce qui est conjoint à un autre réellement distinct est lui-même distinct dans la chose de l'autre extrême (car une chose finie, une en nombre, ne peut être conjointe par identité à des choses réellement distinctes), dans la chose infinie ce n'est aucun argument, à cause de sa souveraine simplicité et perfection ; et c'est là le mystère de la Trinité, que nous tenons par la seule foi, très certaine. » — Francisco Suárez, *Disputationes metaphysicae*, disp. 7, sect. 2, éd. M. Renemann en ligne [L] (trad. pers.)
+> « Être ainsi communicable à plusieurs réellement distincts entre eux, sans distinction d'avec ce qui leur est commun sinon par la seule raison ou virtuellement, est le propre de la chose infinie *simpliciter*. C'est pourquoi, bien que dans les créatures ce soit un excellent argument que tout ce qui est conjoint à un autre réellement distinct est lui-même distinct dans la chose de l'autre extrême (car une chose finie, une en nombre, ne peut être conjointe par identité à des choses réellement distinctes), dans la chose infinie ce n'est aucun argument, à cause de sa souveraine simplicité et perfection ; et c'est là le mystère de la Trinité, que nous tenons par la seule foi, très certaine. » — Francisco Suárez, *Disputationes metaphysicae*, disp. 7, sect. 2, éd. M. Renemann en ligne [L] (trad. de l'étude)
 
 ## T-3.23 — Pierre Auriol, *Scriptum* I, d. 2, q. 3, n. 102 (sa propre solution)
 
-*Source et statut :* Auriol, *Scriptum* I, d. 2, q. 3, n. 102 [L]. Renvoi : ch. 3.
+*Source et statut :* Auriol, *Scriptum* I, d. 2, q. 3, n. 102 [L]. Renvoi : ch. 3, § 3.6.
 
 > *Ad sextum dicendum quod de fundantibus eandem unitatem contradictoria possunt verificari, contradictoria inquam non exigentia in subiecto praecisam unitatem. Et quia communicabilitas potest competere rei non habenti solitudinem et unitatem, idcirco essentia quae est in Patre potest communicari Filio, ut sit in utroque indistincta a proprietate cuiuslibet, et tamen proprietas non erit communicata. […] Consimiliter etiam non est contradictio quod res indistincta non generet, et quod constitutum ex illa et ex re alia indistincta generet. Et sic Pater generat, essentia non generat.*
 >
@@ -286,7 +280,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.24 — Jean-Baptiste Franzelin, *De Deo Trino*, th. XX (*conditio sine qua non*)
 
-*Source et statut :* Jean-Baptiste Franzelin, *Tractatus de Deo Trino secundum personas*, 4e éd., Rome, 1895, th. XX, p. 301-302 [L]. Renvoi : ch. 3.
+*Source et statut :* Jean-Baptiste Franzelin, *Tractatus de Deo Trino secundum personas*, 4e éd., Rome, 1895, th. XX, p. 301-302 [L]. Renvoi : ch. 3, § 3.6.
 
 > *Videlicet non ideo distinguuntur inter se realiter, quia ab essentia distinguuntur secundum rationem ; ita enim etiam attributa absoluta distinguuntur tum ab essentia tum inter se invicem solum ratione. Sed quod infinita divina natura habet rationes diversas absoluti et relativi, seu quod natura et hypostasis in Deo ratione et virtualiter distinguuntur, haec est conditio, sine qua non posset esse distinctio realis hypostasium inter se. Actu autem existentis huius distinctionis ratio formalis est, quia hypostases divinae sunt relativae relationibus originis, et ideo sibi invicem opponuntur ut principium et realiter procedens a principio.*
 >
@@ -294,7 +288,7 @@ N. IX : « In responsione ad primum, adverte quod summa responsionis consistit i
 
 ## T-3.25 — Louis Billot, *De Deo uno et trino*, prolégomène à la q. 28 (*esse in* / *esse ad*)
 
-*Source et statut :* Louis Billot, *De Deo uno et trino*, 5e éd., Rome, 1910, prolégomène à la q. 28, p. 383-384 [L]. Renvoi : ch. 3.
+*Source et statut :* Louis Billot, *De Deo uno et trino*, 5e éd., Rome, 1910, prolégomène à la q. 28, p. 383-384 [L]. Renvoi : ch. 3, § 3.6.
 
 > *Potest autem praefata differentia breviter enuntiari hoc modo : aliae categoriae realitatem dicunt ratione propriae notae sui generis ; relatio autem nonnisi ratione alterius notae distinctae. […] Hinc quoties relatio est quaedam realis ratio essendi, non ideo talis est, quia dicit ad aliquid praecisive, sed quia dicit ad aliquid quod habet esse in ipso subiecto cui attribuitur, potius quam in mera apprehensione intellectus considerantis. Distinguitur ergo in relatione reali, nota relationis in quantum relatio est (esse ad), a nota quae est titulus seu ratio realitatis eius (esse in).*
 >

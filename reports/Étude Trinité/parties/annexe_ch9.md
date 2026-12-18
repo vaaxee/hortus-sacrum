@@ -2,7 +2,9 @@
 
 Les textes sont reproduits tels que les notes de recherche 16 à 23 les ont transcrits (pour les pièces T-9.17 à T-9.24, relus en outre dans les fichiers téléchargés), dans l'ordre où le chapitre les appelle ; les pièces T-9.21 à T-9.24, ajoutées ensuite, sont placées à la fin ; les textes italiens sont suivis de la traduction de l'étude. Les crochets et les « […] » sont ceux des notes. Statuts : [L] lu, [P] partiel ; « OCR » : couche texte non collationnée sur l'image ; « image » : collationné sur l'image de la page ; « HTML » : transcription en ligne non collationnée ; « trad. espagnole » : texte connu seulement en traduction, l'original français n'ayant pas été retrouvé. Chaque pièce indique le fichier de notes et les lignes d'où elle est tirée.
 
-### T-9.1 — La Trinité inaccessible au fait et à l'explication ; *totum non totaliter* (*Dimensions de la foi*, 1952)
+## T-9.1 — La Trinité inaccessible au fait et à l'explication ; *totum non totaliter* (*Dimensions de la foi*, 1952)
+
+*Renvoi : ch. 9, § 9.2.*
 
 > « absolument inaccessible aux prises de la raison humaine aussi bien au point de vue du fait affirmé qu'à celui de son explication : ainsi le mystère de la Sainte Trinité (34) ».
 >
@@ -12,7 +14,9 @@ Références : DF I, p. 164 ; DF II, n. IV 547, p. 136.
 
 Source : `18_GdL_dimensions_de_la_foi.md`, l. 46; `18_GdL_dimensions_de_la_foi.md`, l. 556. Lien : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP »), « Dimensions de la Foi 1_OCR » et « 2_OCR ». Statut : [L, OCR] ; collation sur image impossible (couche texte seule).
 
-### T-9.2 — *Secunda* et *quinta via* : la preuve n'implique rien de la Trinité (*La preuve de Dieu et les cinq voies*, 1966)
+## T-9.2 — *Secunda* et *quinta via* : la preuve n'implique rien de la Trinité (*La preuve de Dieu et les cinq voies*, 1966)
+
+*Renvoi : ch. 9, § 9.2.*
 
 > « Ce qu'il faut nier de l'Etant par Soi, ce n'est donc pas la « raison » de communication — tandis qu'on devait en nier la « raison » de mouvement c'est-à-dire d'acte imparfait —, mais c'est ce en vertu de quoi la communication observée dans telle cause efficiente en acte de causer n'est pas « par soi ». Ce qu'il faut nier de l'Etant par Soi, c'est donc que la communication Lui appartienne en étant inhérente dans un sujet. Et comme la communication observée dans l'actuation est par nature médiatrice entre le sujet et l'acte, on doit affirmer de l'Etant par Soi que la communication a en Lui « raison » de sujet et « raison » d'acte. L'Etant par Soi est donc simultanément Communication subsistante et Communication-Acte. » — PD, pp. 82-83.
 >
@@ -24,7 +28,9 @@ Source : `18_GdL_dimensions_de_la_foi.md`, l. 46; `18_GdL_dimensions_de_la_foi.m
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 77, 81, 83, 87. Lien : https://archive.org/details/divinitas_1966-02_10_1_1. Statut : [L, OCR].
 
-### T-9.3 — L'étant créé ternaire (« La struttura ternaria dell'ente creato », 1974)
+## T-9.3 — L'étant créé ternaire (« La struttura ternaria dell'ente creato », 1974)
+
+*Renvoi : ch. 9, § 9.3.*
 
 > *« La distinzione reale tra l'essenza da una parte e l'esistenza dall'altra (o l'essere o l'atto d'essere) costituisce, dal punto di vista analitico, il principio più primitivo tra quelli che regolano la metafisica. Questa distinzione è in effetti convertibile con quella che esiste tra il creato e l'Increato. L'essere e l'essenza, in quanto sono realmente distinti, sottendono tra loro un rapporto. Questo rapporto è palesemente del genere « relazione », poiché non appartiene a nessun'altra categoria. Occorre anche precisare che questo rapporto tra l'essere e l'essenza ha carattere trascendentale, poiché gli estremi non sono dissociabili dal rapporto stesso. […] L'essere creato ha in effetti una struttura ternaria ; cosicché non è possibile descriverne l'economia operando una dicotomia. »*
 >
@@ -54,7 +60,9 @@ Références : ST, pp. 443-444, 445-446, 448-449, 449-450, 453-454, 455.
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 149, 151; `19_GdL_metaphysique_lecture_integrale.md`, l. 39-67, 711-717. Lien : https://archive.org/details/siri-renovatio-1974-09-04. Statut : [L, OCR] ; pp. 446-449, 454-455 [L, image] ; trad. ital. de M. Caselli, original français non retrouvé ; traductions françaises : trad. de l'étude (reprises des notes).
 
-### T-9.4 — Trois classes de questions ; l'unité substance-relation « sans contenu réel » (« Mariologie et Économie », 1962)
+## T-9.4 — Trois classes de questions ; l'unité substance-relation « sans contenu réel » (« Mariologie et Économie », 1962)
+
+*Renvoi : ch. 9, § 9.2.*
 
 > « Tout mystère soulève des questions. Celles-ci se distinguent de l'énoncé dogmatique, à tout le moins comme le jeu de la raison se distingue de l'acte de l'intelligence. Ces questions, leur résolution éventuelle, jouent un rôle bien différent par rapport au mystère selon qu'elles ont ou non un sens indépendamment de lui. Les questions qui n'ont de sens et pour autant de réalité qu'en fonction du mystère ne peuvent pas même être à l'origine d'un argument de non-impossibilité. Par exemple la théologie de la Trinité soulève la question de l'unité entre la substance et la relation ; cette question est, en lumière naturelle, une question possible, mais sans contenu réel : devenant réelle en vertu du mystère, elle ne peut aucunement en induire la réalité. D'autres questions, par exemple celle de la connaissance naturelle de Dieu, acquièrent en fonction du mystère… un sens tout autre : leur résolution montre tout au plus une non-contradiction, à savoir entre leurs deux acceptions analogiquement semblables. Enfin il est des questions qui ont par elles-mêmes un sens qu'elles conservent dans leur rapport au mystère : tel est le fait physique de la virginité *in partu*. […] Dans un pareil cas, la résolution de la question est requise à la possibilité du mystère, ou même peut constituer en sa faveur un argument de convenance. »
 
@@ -62,7 +70,9 @@ Référence : *RT* 62 (1962), p. 221, n. 1 (renvoi de l'auteur : III q. 28 a. 2)
 
 Source : `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 318. Lien : isidore.co, Zotero 9XRR9GID. Statut : [P, OCR].
 
-### T-9.5 — Les distinctions de l'étant créé ; relation, réciprocité, ordre (1950-1974)
+## T-9.5 — Les distinctions de l'étant créé ; relation, réciprocité, ordre (1950-1974)
+
+*Renvoi : ch. 9, § 9.3.*
 
 > *« la distinzione detta potenziale, tra le due ternarietà ; la distinzione detta costituente tra le componenti della ternarietà costituente, cioè supposto, essenza ed essere ; la distinzione detta funzionale tra le componenti della ternarietà funzionale cioè : « essere posto », « essere misurato », « essere terminato ». […] Queste tre distinzioni sono reali, nel senso che sono obiettivamente incluse nella realtà dell'ente creato, mentre non esistono nell'Ente che è puramente Atto. »* (p. 471)
 >
@@ -86,7 +96,9 @@ Source : `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 318. Lien : isidore.co
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 155-159; `19_GdL_metaphysique_lecture_integrale.md`, l. 310, 340-352, 388, 1009. Lien : ST : https://archive.org/details/siri-renovatio-1974-09-04 ; PDA : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP ») ; MU : isidore.co, Zotero AY74GPQD ; ORD : isidore.co, Zotero X58GBTA6. Statut : ST [L, OCR, trad. ital.] ; PDA [L, OCR] ; MU [L, texte JSTOR] ; ORD [L, image].
 
-### T-9.6 — L'Un et le Distinct co-essentiels ; simplicité conclue et simplicité crue (1965-1974)
+## T-9.6 — L'Un et le Distinct co-essentiels ; simplicité conclue et simplicité crue (1965-1974)
+
+*Renvoi : ch. 9, § 9.4.*
 
 > « L'Ange, et avec lui tout ce qui le concerne, pose pour l'homme le type de question qui est le plus difficile ; car la raison, maîtresse dans l'« intermédiaire », dans le « royaume du donc », se trouve exténuée par les extrêmes : les principes simples, l'ultime contingence. Dieu est simple ; Il est, absolument, le Simple : c'est-à-dire qu'en Lui, l'Un et le Distinct sont mystérieusement co-essentiels. Les créatures sont plus ou moins simples, l'Ange plus que l'homme : c'est-à-dire que les distinctions observables dans l'homme, ou bien n'existent pas dans l'Ange ou bien se réalisent en lui autrement : il suit que, d'une part l'analogie est le seul instrument d'investigation, et que d'autre part la mise en oeuvre en est fort difficile […]. » — *Le péché et la durée de l'Ange*, 1965, Avant-propos, p. 5.
 >
@@ -108,7 +120,9 @@ Source : `16_GdL_metaphysique_trinite.md`, l. 155-159; `19_GdL_metaphysique_lect
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 33-51, 61-63; `19_GdL_metaphysique_lecture_integrale.md`, l. 741. Lien : PDA : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP ») ; PD : https://archive.org/details/divinitas_1966-02_10_1_1 ; ST : https://archive.org/details/siri-renovatio-1974-09-04. Statut : PDA, PD [L, OCR] ; ST [L, OCR, trad. ital. ; trad. de l'étude].
 
-### T-9.7 — L'« unité d'ordre » de l'Être incréé (« La struttura ternaria », 1974)
+## T-9.7 — L'« unité d'ordre » de l'Être incréé (« La struttura ternaria », 1974)
+
+*Renvoi : ch. 9, § 9.4.*
 
 > *« Poiché le processioni divine sono in effetti, non solo la « causa », ma pure la « ratio » della processione delle creature, l'Atto Increato è ontologicamente il paradigma dell'ente creato. Cosicché l'unità dell'atto è dello stesso tipo, tanto nell'effetto quanto nella Causa : è un'« unità d'ordine ». C'è, è vero, ordine e ordine, poiché le relazioni che integrano l'ordine godono, esclusivamente nell'Increato, della perfetta reciprocità che è ontologicamente convertibile con la semplicità. Non è dunque inopportuno ricordare che ogni somiglianza tra la creatura e il Creatore è « intrinsecamente » intaccata da una differenza che supera la somiglianza stessa. In ciò consiste l'analogia […]. La SS. Trinità sussiste distintamente grazie a relazioni il cui « numero » è Mistero. L'« unità » dell'Essere Increato è, se si può dire, l'« insieme » di queste relazioni. Ora l'« ordine » è la manifestazione intelligibile della relazione, come l'« unità » è quella dell'essere. Ne segue che l'unità dell'Essere Increato è manifesta nell'ordine : più precisamente, nell'ordine d'origine che è concomitante alle processioni divine. E' in questo senso che l'unità dell'Essere Increato è un'« unità d'ordine ». »* (pp. 446-447)
 >
@@ -118,7 +132,9 @@ Source : `16_GdL_metaphysique_trinite.md`, l. 33-51, 61-63; `19_GdL_metaphysique
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 65-67; `19_GdL_metaphysique_lecture_integrale.md`, l. 718. Lien : https://archive.org/details/siri-renovatio-1974-09-04. Statut : [L, image] (pp. 446-447) ; trad. de l'étude.
 
-### T-9.8 — « Le mystère du nombre de Dieu » (1940)
+## T-9.8 — « Le mystère du nombre de Dieu » (1940)
+
+*Renvoi : ch. 9, § 9.4.*
 
 > « Un lecteur attentif du traité théologique du mystère de la Sainte Trinité - et nous nous référons plus spécialement à celui de saint Thomas - ne peut pas n'être pas frappé du rôle peu organique qu'y jouent les questions de nombre. Il s'agit cependant d'une réalité essentiellement surnaturelle que l'Église, seule maîtresse dans le cas, désigne universellement par le mot « Trinité ». Or ce mot, et le contenu de pensée qu'il évoque, semble n'être pour le théologien qu'une norme régulatrice avec laquelle il faut bien être d'accord, tandis que le sens chrétien attribue généralement à la « regula fidei » et même à son expression une portée beaucoup plus profonde. […] processions et des relations a abouti aux personnes une question reste à régler. Combien y en a-t-il? Le nombre intervient post factum ; il fait normalement figure d'[…] » (p. 59-60).
 >
@@ -152,7 +168,9 @@ Références : *RSPT* 29 (1940), pp. 59-60, 61-62, 63, 64, 67, 72, 73, 75, 77-78
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 205-253. Lien : https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/FTQRSXRP/des%20Lauriers%20-%201940%20-%20LE%20MYST%c3%88RE%20DU%20NOMBRE%20DE%20DIEU.pdf. Statut : [L, texte PDF, non collationné sur image ; fins de ligne tronquées pp. 60, 66-67, 70-71, 74, 80-82, signalées par « […] »] ; p. 82, n. 1 [P, lacunaire].
 
-### T-9.9 — « Dieu est Ordre » (« L'ordre implique, par essence, le caractère transcendental », 1960)
+## T-9.9 — « Dieu est Ordre » (« L'ordre implique, par essence, le caractère transcendental », 1960)
+
+*Renvoi : ch. 9, § 9.4.*
 
 > « Or d'une part, l'Etre par excellence, Dieu, est Ordre⁴) : c'est une donnée non philosophique dont le philosophe croyant peut faire état ; cependant, nous ne pouvons, ici, y insister davantage. » — ORD, p. 507.
 >
@@ -160,7 +178,9 @@ Source : `16_GdL_metaphysique_trinite.md`, l. 205-253. Lien : https://isidore.co
 
 Source : `19_GdL_metaphysique_lecture_integrale.md`, l. 701-703 (§ P.1 ; seule leçon valable). Lien : isidore.co, Zotero X58GBTA6 (ZphF 14, 1960, pp. 505-525). Statut : [L, image].
 
-### T-9.10 — La Personne divine toute relative par essence (1956) ; le Verbe non réellement distinct de la Vérité divine (1952)
+## T-9.10 — La Personne divine toute relative par essence (1956) ; le Verbe non réellement distinct de la Vérité divine (1952)
+
+*Renvoi : ch. 9, § 9.4.*
 
 > « Essayons de préciser davantage, en mettant à profit l'expression, accréditée croyons-nous par saint Louis de Montfort : « Marie toute relative au Verbe. » « Relatif à » s'applique : entre créatures, dans l'ordre accidentel ; entre la créature et Dieu, dans l'ordre de l'être. Quand on dit « toute relative », on veut signifier, entre Marie et Dieu, un type spécial de rapport dans l'ordre de l'être, consécutif à la maternité divine et à la plénitude de grâce. Mais si on prend en rigueur métaphysique l'expression « toute relative à », elle ne convient qu'à cette ineffable réalité qu'est une Personne divine : elle conduirait donc à une impasse ? Voici ce qu'il nous semble possible de dire pour résoudre cette difficulté. La Personne divine est toute relative (à chacune des Personnes autre que soi), par essence : et donc dans son être, puisque pour une telle Personne qui est Dieu l'essence est d'être. L'Humanité du Christ est toute relative (au Verbe) dans son être, mais non par essence : et cela est possible puisqu'elle est une réalité créée dont l'essence est donc distincte de l'être. Marie est toute relative (au Verbe) dans son opération, non dans son être, encore moins par essence. Ainsi, la « totale relationalité » peut se réaliser selon trois degrés : essence, être, opération ; chacun entraîne les suivants, mais non inversement. » (p. 81)
 >
@@ -172,7 +192,9 @@ Références : *RT* 56 (1956), p. 81 et n. 1-2 ; DF I, p. 349.
 
 Source : `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 284-286; `18_GdL_dimensions_de_la_foi.md`, l. 141. Lien : RT 1956 : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP ») ; DF : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP »). Statut : RT 1956 [P, OCR] ; DF I, p. 349 [L, OCR].
 
-### T-9.11 — Génération, Verbe de Dieu, Esprit-Retour, nécessité infiniment libre (1952-1980)
+## T-9.11 — Génération, Verbe de Dieu, Esprit-Retour, nécessité infiniment libre (1952-1980)
+
+*Renvoi : ch. 9, § 9.4.*
 
 > « Dieu est pensée subsistante, c'est-à-dire que tout ce qu'intègre l'exercice normal de la pensée, et notamment la réflexion, est affecté en lui du même coefficient d'actuation pure ou de subsistance absolue : ce qui revient à dire que Dieu est pensée de la pensée. Cette conclusion n'est pas neuve, et le Credo l'exprime autrement dans un symbolisme qui l'a rendue familière à tous les chrétiens : le Verbe « monogène », l'unique engendré est Dieu de Dieu, lumière de lumière, vrai Dieu de vrai Dieu, engendré et non créé, consubstantiel au Père ; c'est par le biais de la lumière que s'introduit ici l'idée d'une procession intelligible aboutissant à un terme substantiel comme son principe, c'est-à-dire identique à lui de tout point, exception faite de la relation de génération qui les distingue et les unit tout à la fois. […] La procession intelligible mérite le nom de génération parce qu'elle comporte, conformément à la nature de l'activité intellectuelle, similitude ; la lumière a la même couleur et la même qualité sur l'écran qui la reçoit que dans la source qui la rayonne : ainsi le Verbe de Dieu est lumière de lumière, ou pensée de la pensée, image du Principe qui l'engendre et « empreinte de sa substance ».
 >
@@ -202,7 +224,9 @@ Source : `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 284-286; `18_GdL_dimen
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 111-137; `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 175; `18_GdL_dimensions_de_la_foi.md`, l. 212-218. Lien : DF : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP ») ; CdC 3-4 : https://archive.org/details/cahiers_de_cassiciacum_3-4. Statut : DF I, § 19-20 [L, OCR] ; DF II, Exc. XII, p. 309 [L, OCR ; texte et notes entremêlés, ordre reconstitué] ; DF II, Exc. IV, pp. 235-236 [L, OCR] ; CdC 3-4, n. 36, p. 41 [L].
 
-### T-9.12 — Processions *ratio* de la création ; le Dieu cause, adéquatement le Dieu Trinité (1952, 1966)
+## T-9.12 — Processions *ratio* de la création ; le Dieu cause, adéquatement le Dieu Trinité (1952, 1966)
+
+*Renvoi : ch. 9, § 9.5.*
 
 > « L'Acte de création étant gratuit, il n'est certes pas nécessaire que le rapport de la créature au Créateur réfléchisse ce qui est intime à Dieu Lui-Même. Cependant, s'il convient éminemment, pour la Gloire de Dieu, que la créature constituée en elle-même, disons la créature créée, montre par similitude quelque chose de la Perfection de Dieu, cette convenance s'impose plus impérieusement, voire même nécessairement, s'il s'agit, non de la créature créée et posée « hors » sa Cause, mais de l'Opération immanente à Dieu, en vertu de laquelle la créature est « en train d'être créée ». Or S. Thomas n'hésite pas à assigner les Processions Elles-Mêmes, Processions intimes à la très Sainte Trinité, comme constituant « ratio et causa exitus creaturarum a Deo ; et, pariter, ratio et causa reditus creaturarum ad Deum » (89) ; c'est dire que l'Ordre intime de Dieu se manifeste dans le rapport que la créature « en train d'être créée » soutient avec Lui. La même chose va évidemment de soi, concernant l'Etre ; puisque la relation de l'être à l'Etre est constituante, quoique non pas constitutive de l'étant créé. Ainsi l'Etre et l'Ordre intimes à la Déité se manifestent eux-mêmes dans l'Acte Créateur ; eux-mêmes, c'est-à-dire tels qu'Ils sont. […] Et comme il y a, à l'intime de Dieu, Identité entre l'Etre et l'Ordre, entre la Déité et la Trinité, il suit qu'il y a, dans l'Acte Créateur en tant qu'Acte, identité entre le mode de la production de l'être et le mode de la production de l'ordre. » — PD, pp. 171-172 ; n. 89 : « I S, d14, q2, a2 ; d32, q1, a3 » (= *In I Sent.*).
 >
@@ -212,7 +236,9 @@ Source : `16_GdL_metaphysique_trinite.md`, l. 111-137; `20_GdL_cassiciacum_mario
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 97-99, 268. Lien : PD : https://archive.org/details/divinitas_1966-02_10_1_1 ; DF : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP »). Statut : [L, OCR].
 
-### T-9.13 — Le Verbe « termine sans produire » (1959, 1974)
+## T-9.13 — Le Verbe « termine sans produire » (1959, 1974)
+
+*Renvoi : ch. 9, § 9.5.*
 
 > « Il est vrai de tout existant qu'il est créé par toute la Trinité et « conçu » dans le Verbe ou mesuré par l'idée divine à laquelle il correspond. La production de l'être est attribuée à toute la Trinité, la mesure est simplement appropriée au Verbe : parce qu'à la distinction réelle dans la créature entre l'être et la mesure ne correspond pas de distinction réelle du côté incréé : ni entre la Trinité et le Verbe, ni même entre l'opération créatrice de toute la Trinité et une opération de « conception » qui serait propre au Verbe. Celui-ci ne communique la mesure que dans l'opération créatrice qui ne lui est point propre. En ce qui concerne l'Humanité, le Verbe, comme dans tout autre cas, ne communique que la mesure ; mais il le fait en vertu d'une opération propre à la fois inséparable et réellement distincte de l'opération créatrice. Il n'y a donc pas seulement appropriation de la distinction réelle créée à la Réalité incréée ; à deux aspects réellement distincts de l'Humanité correspondent deux opérations réellement distinctes. L'Humanité n'est pas créature à la manière ordinaire : nous le vérifions une fois de plus ; mais le rapprochement que nous venons de rappeler montre bien, par ce qu'il inclut de similitude, que le Verbe, en assumant, « termine » sans « produire ». » — « La distinction réelle entre l'essence et l'acte d'être. Note épistémologique », *Revue thomiste* 59 (1959), p. 70.
 >
@@ -222,7 +248,9 @@ Source : `16_GdL_metaphysique_trinite.md`, l. 97-99, 268. Lien : PD : https://ar
 
 Source : `16_GdL_metaphysique_trinite.md`, l. 167; `17_GdL_sacrifice.md`, l. 149-151. Lien : DR : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP ») ; S4 : https://www.caritasveritatis.com/marieestco-redemptrice. Statut : DR [L, OCR ; sans image] ; S4 [L, HTML non collationné].
 
-### T-9.14 — L'unité du sacrifice et sa perfection (« L'Offertoire de la Messe et le Nouvel Ordo Missæ »)
+## T-9.14 — L'unité du sacrifice et sa perfection (« L'Offertoire de la Messe et le Nouvel Ordo Missæ »)
+
+*Renvoi : ch. 9, § 9.6.*
 
 > « Le Sacrifice de la Messe, substantiellement identique au Sacrifice du Calvaire, est, en même temps que celui-ci, ordonné : ultimement à la Gloire de Dieu, immédiatement au salut de l'homme. Or ces deux finalités, aussi bien chacune par soi qu'en vertu de l'unité d'ordre qu'elles soutiennent entre elles, requièrent nous l'allons voir la même condition : à savoir qu'en l'Acte même où la Messe est le Sacrifice du Christ, elle soit, *conjointement et uniment, offerte comme étant également un sacrifice qui procède en propre de l'homme*, en tant que celui-ci est d'une part un être raisonnable créé dans le Verbe, d'autre part un pécheur racheté par le Christ. » — GdL, « L'Offertoire de la Messe et le Nouvel Ordo Missæ », I (S1) [L, HTML]
 >
@@ -236,7 +264,9 @@ Source : `16_GdL_metaphysique_trinite.md`, l. 167; `17_GdL_sacrifice.md`, l. 149
 
 Source : `17_GdL_sacrifice.md`, l. 29-51. Lien : http://virgo-maria.org/articles_HTML/2007/007_2007/VM-2007-07-10/Reflexions_NOM_Mgr_Guerard_1977.htm. Statut : [L, HTML non collationné].
 
-### T-9.15 — À qui le sacrifice est offert : « à toute la Trinité, *Deo* » (1955, 1969 : *Breve esame* et « L'Ordo Missae »)
+## T-9.15 — À qui le sacrifice est offert : « à toute la Trinité, *Deo* » (1955, 1969 : *Breve esame* et « L'Ordo Missae »)
+
+*Renvoi : ch. 9, § 9.6.*
 
 > « En cela, qui se tient *ex parte objecti*, la volonté humaine du Christ n'est pas autonomie : elle ne peut, quant aux objets qu'elle poursuit, qu'être conforme à la volonté ou Sagesse divine : Sagesse du Père, du Fils, du Saint Esprit opérant dans le Christ par mode de causalité efficiente, Sagesse du Verbe opérant distinctement par mode de causalité formelle et exemplaire. Mais cette non-autonomie *ex parte objecti* n'ôte pas que le Christ est éminemment libre en tant qu'il exerce, au service de Dieu le Père, une activité humaine : liberté de choix, puisqu'il se soumet librement […], et par amour ; liberté de spontanéité, puisque celle-ci est portée habituellement dans le Christ à une mesure suprahumaine, en vertu de la motion constante des dons […]. C'est Dieu […] ou l'Esprit-Saint (6°) qui ont l'initiative du décret de Rédemption. Cela n'ôte pas que Jésus agisse librement […] ; et c'est ce qu'exprime éminemment le fait que le Christ s'offre lui-même : le vouloir humain étant parfaitement conforme (*ex parte objecti voluntatis*) au vouloir divin, on peut attribuer au vouloir humain le fait que le Christ s'offre comme homme à toute la Trinité, *Deo*, bien que, lorsque le Christ parle lui-même, il réfère d'ordinaire cette offrande au Père, parce qu'il est Fils. On voit ici que c'est l'absence d'autonomie qui fonde dans le Christ la plénitude de la liberté. Aucune créature en effet ne peut disposer d'elle-même, de sa vie et de son être. En tant qu'« elle est quelque chose de créé », l'Humanité sainte du Christ n'a pas qualité pour s'offrir ; […] Cependant le Christ s'offre lui-même, et cela activement même en tant qu'homme, par la médiation de son vouloir divin auquel le vouloir humain se conforme, et pour autant s'identifie *ex parte objecti*. »
 >
@@ -258,7 +288,9 @@ S6 = « L'Ordo Missae », *La Pensée catholique* 122 (1969), publié sans nom d
 
 Source : `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 272 ; `17_GdL_sacrifice.md`, l. 202-216 ; `22_GdL_textes_retrouves_B.md`, § 4a ; S6 relu dans `nouveaux_B/sr_promulgation.txt`, l. 41. Lien : RT 1955 : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP ») ; S3 : PDF gianfrancobertagni.it (lien complet, note 17, l. 17) ; S6 : https://www.regence-christ-roi.fr/doctrine-et-histoire/analyse-du-nouveau-rite-de-la-messe-de-1969-sous-la-direction-du-p%C3%A8re-gu%C3%A9rard-des-lauriers ; http://salve-regina.com/index.php?title=Le_texte_de_promulgation_du_Novus_Ordo_Missae. Statut : RT 1955, pp. 503-504 [P, OCR] ; *Breve esame*, III, pp. 17-18 et V, p. 23 [L, OCR ; rédaction italienne de V. C. Guerrini sur notes de l'auteur] ; « L'Ordo Missae » (1969) [L, HTML non collationné ; pagination de l'imprimé inconnue, sauf p. 18].
 
-### T-9.16 — Anaphore, Satisfaction, agrément *ratione Personæ*, *terminatio* (« Marie est co-Rédemptrice », 1974)
+## T-9.16 — Anaphore, Satisfaction, agrément *ratione Personæ*, *terminatio* (« Marie est co-Rédemptrice », 1974)
+
+*Renvoi : ch. 9, § 9.6.*
 
 > « Or lorsqu'un projet aboutit à une réalisation parfaite, celui qui agit doit, s'il est sage, s'estimer satisfait. Il peut être « satisfait de soi », mais c'est par concomitance et indirectement. Primordialement, il jouit de cette satisfaction pour ainsi dire objective qui consiste en la fruition d'une proportion, et qui réfléchit dans l'ordre créé la Béatitude de l'Égal intime à la très Sainte Trinité. On peut donc dire que, en vertu du Sacrifice du Christ, Dieu est « satisfait » de l'opération créatrice : celle-ci réalise, par celui-là, la mesure dans laquelle Se complaît la Sagesse. / Cette manière de s'exprimer ne fait que mettre en œuvre la plus haute des « appropriations », celle qui consiste à référer l'un à l'autre un caractère propre de Dieu Créateur d'une part, une donnée intime à Dieu en Lui-Même d'autre part : la seconde constituant le mystérieux fondement du premier. En l'occurrence, c'est la Béatitude de l'Égal, subsistant dans l'Un-Trine, qui justifie le fait d'attribuer à Dieu la « Satisfaction » conçue comme étant la fruition d'une proportion. / Cela étant, il convient donc de dire que le Sacrifice du Christ s'est accompli par mode de satisfaction. » — S4, [21] 3 [L]
 >
@@ -284,11 +316,13 @@ Références : S4, [21] 3, [221], [33] 1, [231] 1, [232], [233] 1, [322] 3, [322
 
 Source : `17_GdL_sacrifice.md`, l. 117-155. Lien : https://www.caritasveritatis.com/marieestco-redemptrice. Statut : [L, HTML non collationné ; paragraphes numérotés de l'auteur].
 
-### T-9.17 — Le Verbe de Dieu, « expression subsistante de Toute la Très Sainte Trinité » (« Saint Joseph », 1986)
+## T-9.17 — Le Verbe de Dieu, « expression subsistante de Toute la Très Sainte Trinité » (« Saint Joseph », 1986)
+
+*Renvoi : ch. 5, § 5.3.1 ; ch. 9, § 9.4.*
 
 > « Le Verbe de Dieu(34) étant Ce en Qui tout est créé, il convient que ce qui Le concerne Lui-Même, se trouve manifesté en celles des créatures qui sont les plus proches de Lui. Or le Verbe est le Fils engendré par le Père(35), Lui-Même subsistant en l'Essence-Trine qui est Amour. Et, en vertu de cette Génération éternelle, le Verbe est, par Lui-même, subsistant dans la même Essence Trine qui est Amour, le Verbe de Dieu. Voilà donc trois choses, qui sont un, et que cependant la précision exige de distinguer :
 >
-> a) Le Verbe en la Génération éternelle, laquelle est Communication de la Nature divine [ Être, Vie, Lumière, Amour... ](36) ; qui est comparable à la *prolation* du verbe mental.
+> a) Le Verbe en la Génération éternelle, laquelle est Communication de la Nature divine \[ Être, Vie, Lumière, Amour... \](36) ; qui est comparable à la *prolation* du verbe mental.
 >
 > b) Le Verbe en Lui-Même, subsistant dans l'Essence-Trine qui est Amour ; et qui est comparable au verbe mental *proféré*, non à la prolation, mais au TERME qui termine cette prolation.
 >
@@ -314,7 +348,9 @@ Références : « Saint Joseph Saint par excellence, Saint du Silence », *Sous 
 
 Source : `21_GdL_textes_retrouves_A.md`, § 8 ; `22_GdL_textes_retrouves_B.md`, § 4e ; relu dans `nouveaux_B/slb06_saint_joseph.txt`, l. 445-519 et 895-898, et sur l'image des pp. 6 et 9 (pp. 3 et 6 du PDF). Lien : https://archive.org/details/sous-la-banniere-n.-06-juillet-aout-1986-mgr-guerard-des-lauriers-saint-joseph. Statut : [L, OCR ; passages cités relus sur l'image].
 
-### T-9.18 — *Réflexion sur le Novus Ordo Missæ* (inédit, Sodalitium, 2019) : autocitation de 1969 ; Trinité, Verbe, oblation
+## T-9.18 — *Réflexion sur le Novus Ordo Missæ* (inédit, Sodalitium, 2019) : autocitation de 1969 ; Trinité, Verbe, oblation
+
+*Renvoi : ch. 5, § 5.3.1 ; ch. 9, §§ 9.1, 9.4, 9.5 et 9.6.*
 
 > « Nous nous permettons de reproduire ce que nous écrivions en juin 1969 : "L'épiclèse étant présentée comme l'ensemble des "invocations particulières par lesquelles l'Eglise invoque la vertu divine, en sorte que les dons offerts (oblata) par les hommes soient consacrés, c'est-à-dire soient changés dans le Corps et dans le Sang du Christ" (*ibid.* c), il faut entendre que la partie principale de l'épiclèse c'est la Narratio institutionis. Dès lors le texte de l'Ecriture, qui est repris à la lettre, a la portée d'une "narratio" ; le n.o.m. déclare donc explicitement que les paroles censées chargées d'une "vertu divine" sont prononcées selon le mode récitatif. De cette manière, cette "Sainte Cène" peut être admise même par ceux qui ne croient pas à la Présence réelle. Des protestants anglais, dont nous taisons les noms par discrétion, l'ont spontanément observé, prévenant ainsi les déclarations du Prieur de Taizé" (*La Pensée catholique*, N° 122, p. 18). » — p. 76 [P, image]
 >
@@ -344,7 +380,9 @@ Références : *Réflexion sur le Novus Ordo Missæ*, Verrua Savoia, Centro libr
 
 Source : `22_GdL_textes_retrouves_B.md`, §§ 4a-4b ; relu dans `nouveaux_B/reflexion_NOM.txt` (l. 4180-4196 pour la p. 76), dans les OCR de `ocrwork/refl/` (p0151, p0176, p0297, p0300, p0314, p0328) et sur l'image des pages du PDF 84, 151, 176, 297, 300, 314, 328. Lien : https://lib.undercaffeinated.xyz/get/pdf/9292. Statut : [P, lecture ciblée ; passages cités relus sur l'image].
 
-### T-9.19 — « Christus novum instituit Pascha… » (1980) : le Christ Prêtre et Victime ; le sacrifice offert à Dieu
+## T-9.19 — « Christus novum instituit Pascha… » (1980) : le Christ Prêtre et Victime ; le sacrifice offert à Dieu
+
+*Renvoi : ch. 9 (introduction).*
 
 > « Or cette nomenclature est hypothéquée de deux omissions. Car, outre les cinq "dogmes fondamentaux" énoncés par Mgr Lefebvre, le Concile de Trente stipule deux autres données dogmatiques non moins "fondamentales". Elles sont même principales, en ce sens qu'elles ont valeur de principe par rapport à toutes les autres, en l'acte du Sacrifice. D'une part, c'est le Christ qui S'offre Lui-Même ; c'est Lui qui est, non seulement "la Victime", mais d'abord "Le Prêtre" ; "[Ipse] semetipsum obtulit" (Heb IX.14), et cela à la Messe comme à la Croix. D'autre part, à la Messe, le Christ renouvelle Son Sacrifice dans l'ordre sacramentel, "dans l'intimation de l'Église" : AB ECCLESIA. » — p. 3 [L, OCR]
 >
@@ -364,7 +402,9 @@ Références : original français daté « En la fête de la Pentecôte, 25/05/1
 
 Source : `21_GdL_textes_retrouves_A.md`, § 5 ; `22_GdL_textes_retrouves_B.md`, §§ 5b-c ; relu dans `nouveaux_A/GdL_Christus_novum_FR_SLB11suppl_OCR.txt`, l. 40-52, 95-106, 230-253, 283-290, dans `nouveaux_B/slb11_una_cum.pdf` (couche texte, pp. 3, 4, 6) et dans `nouveaux_A/einsicht/GdL_Christus_novum_Einsicht1980_de_OCR.txt`, l. 212-214. Liens : https://archive.org/details/sous-la-banniere-n.-11-mai-juin-1987-supplement-mgr-guerard-des-lauriers-la-ques ; https://archive.org/details/5-revista-einsich. Statut : [L, OCR].
 
-### T-9.20 — *La concelebración* (déclaration de 1972, trad. espagnole, 1979) : sacrifice « para la Gloria del Padre » et « Gloria para la TRINIDAD »
+## T-9.20 — *La concelebración* (déclaration de 1972, trad. espagnole, 1979) : sacrifice « para la Gloria del Padre » et « Gloria para la TRINIDAD »
+
+*Renvoi : ch. 9, § 9.6.*
 
 > *Pero, mientras el valor meritorio depende del "contenido" del acto y de la calidad del Oferente, el valor latréutico está ligado a la manera de ofrecer. Ello está mostrado claramente, e incluso revelado, en el Sacrificio de la Cruz. En efecto, si Cristo es el Objeto de la complacencia del Padre, es porque, sacrificándose, cumple un acto perfecto y terminado, incluso humanamente: "Por eso mi Padre me ama, porque doy mi alma [mi vida] para tomarla otra vez. Nadie me la quita, sino que yo la doy por mí mismo. Y tengo el poder de darla y tengo el poder de retomarla otra vez" (Juan 10,17-18).* — pp. 32-33 [P, OCR ; p. 33 image]
 >
@@ -386,7 +426,9 @@ Références : « La práctica de la concelebración, ¿"renovación" o subversi
 
 Source : `22_GdL_textes_retrouves_B.md`, § 5d ; relu dans `nouveaux_B/concelebracion.txt`, l. 498-520, 655-672, 700-710, dans la couche texte des pp. 22, 27, 28 du PDF et sur l'image de la p. 23 du PDF. Lien : https://lib.undercaffeinated.xyz/get/pdf/7386. Statut : [P ; trad. espagnole ; trad. de l'étude].
 
-### T-9.21 — La relation, seul « interposé » entre le Père et le Fils ; le Père « adéquat à soi-même » en son Fils (« Immaculée Conception », 1949)
+## T-9.21 — La relation, seul « interposé » entre le Père et le Fils ; le Père « adéquat à soi-même » en son Fils (« Immaculée Conception », 1949)
+
+*Renvoi : ch. 5, § 5.3.1 ; ch. 6, § 6.2 ; ch. 9, § 9.4.*
 
 > « Dieu veut se donner. Il se communique à son Verbe. Il se donne à ses créatures. On ne remonte pas plus avant dans les voies de Dieu; au-delà, il n'est plus que le mystère de la Déité. On n'interpose rien entre le Père qui est Dieu et le Fils qui est Dieu; au-delà de cette relation qui les unit, il n'est plus que l'identité de leur nature. Marie est possédée de Dieu jusqu'en ce principe des voies de Dieu. En ce double épanchement de la déité, créé et incréé, Marie est le répondant du Verbe son Fils. Son privilège est comme le reflet créé de l'égalité du Père et de son Verbe. En son Fils, le Père est adéquat à soi-même; identiquement en Marie, il se fait adéquat au dessein qu'il a conçu d'elle, c'est une joie qu'en nous il n'a pas. » — p. 499 [P, OCR ; passage relu sur l'image]
 
@@ -394,7 +436,9 @@ Références : « Immaculée Conception », *La Vie spirituelle* 81, n° 346 (d�
 
 Source : `23_GdL_isidore_archive_deep.md`, §§ (b) 1 et (c) 1 ; relu dans `nouveaux_C/textes/VS1949-12_Immaculee_Conception_p494.txt` et sur l'image de la p. 51 du PDF (`nouveaux_C/ia_dl/la-vie-spirituelle_1949-12_81_346/`). Lien : https://archive.org/details/la-vie-spirituelle_1949-12_81_346. Statut : [P, OCR ; p. 499 sur image].
 
-### T-9.22 — « Tout son être est d'être du Père » ; l'Esprit, principe immédiat de la sanctification (« Charité de la vérité », 1951)
+## T-9.22 — « Tout son être est d'être du Père » ; l'Esprit, principe immédiat de la sanctification (« Charité de la vérité », 1951)
+
+*Renvoi : ch. 5, § 5.3.1 ; ch. 7, § 7.3.1 ; ch. 9, § 9.5.*
 
 > « Alors il montrera Dieu, comme Jés[us] montrait son Père : avec le même naturel. On rayonne p[ar] sa vie ce dont précisément on vit. Plus profondément, [on ré]alise parce que l'on est cela même en fonction de quoi [o]n est; Jésus tient lieu du Père auprès de ses disciples, [pa]rce que tout son être est d'être du Père. Il *est* plus vérita[b]lement la Vérité qu'il ne le dit ou ne le vit, et c'est cela [m]ême qu'il vient offrir à ceux qui l'entourent. » — p. 484 [L, OCR ; image]
 >
@@ -406,7 +450,9 @@ Références : « Charité de la vérité », *La Vie spirituelle* 84, n° 362 (
 
 Source : `23_GdL_isidore_archive_deep.md`, §§ (b) 4 et (c) 2 ; relu dans `nouveaux_C/textes/VS1951-05_Charite_de_la_verite_p472-488.txt` et sur les images des pp. 36-37 du PDF. Lien : https://archive.org/details/la-vie-spirituelle_1951-05_84_362. Statut : [L, OCR ; pp. 484-485 sur image].
 
-### T-9.23 — Le Fils « envoyé comme victime » ; l'assomption « opérée par la Personne du Verbe » (« Originalité de la foi chrétienne », 1961)
+## T-9.23 — Le Fils « envoyé comme victime » ; l'assomption « opérée par la Personne du Verbe » (« Originalité de la foi chrétienne », 1961)
+
+*Renvoi : ch. 7, § 7.3.1 ; ch. 9, § 9.5.*
 
 > « « Et cet amour consiste en ce que Dieu a envoyé son Fils comme victime de propitiation pour nos péchés. » Ces versets contiennent toute la doctrine de la foi. La foi s'adresse à Dieu qui est amour, qui est Personne; elle s'adresse au Fils, à l'Envoyé, conjointement à lui et au Père, puisqu'ils sont un, au Seigneur en personne, *Dominus est*! Or, croire au Fils requiert de le connaître comme Fils, et partant d'adhérer au mystère intime de Dieu; et croire le Fils envoyé comme victime requiert d'adhérer au mystère de la Croix. » — p. 672 [L, OCR ; image]
 >
@@ -418,7 +464,9 @@ Références : « Originalité de la foi chrétienne. Foi humaine et foi chréti
 
 Source : `23_GdL_isidore_archive_deep.md`, §§ (b) 5 et (c) 3 ; relu dans `nouveaux_C/textes/VS1961-06_Originalite_de_la_foi_chretienne.txt` (l. 1600-1606, 1928-1937) et sur les images des pp. 92 et 98 du PDF. Lien : https://archive.org/details/la-vie-spirituelle_1961-06_104_473. Statut : [L, OCR ; pp. 672, 678 sur image].
 
-### T-9.24 — Le « nombre » de la créature, procession et retour ; le Christ prêtre porte les intentions « à son Père » (sermons de 1983 et 1987)
+## T-9.24 — Le « nombre » de la créature, procession et retour ; le Christ prêtre porte les intentions « à son Père » (sermons de 1983 et 1987)
+
+*Renvoi : ch. 9 (introduction).*
 
 > « Et bien une fête ne fait que reprendre ces 3 données fondamentales de la création ; la mesure qui assigne à chaque chose sa juste place dans l'ordre universel ; le nombre qui est la procession et le retour de chaque créature à Dieu ; et le poids qui est l'entrainement intime qui bâtit chaque créature parce qu'elle désire, qu'elle gémit comme dans les souffrances de l'enfantement, pour que gloire et adoration soient rendues au créateur. » — n° 18, p. 23 [L, OCR ; image]
 >

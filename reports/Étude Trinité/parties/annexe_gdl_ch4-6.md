@@ -2,17 +2,17 @@
 
 Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, les textes du P. Michel-Louis Guérard des Lauriers O.P. (plus tard Mgr) que les sections « La voie de Guérard des Lauriers » des chapitres 4, 5 et 6 citent en extrait ou résument. On n'y met que des textes de l'auteur, recopiés sans retouche à partir du dossier de lecture (notes 16 à 20) ; les lignes indiquées sont celles des fichiers de notes. Les crochets droits signalent les coupures et les lacunes. Statuts : [L] lu, [P] partiel, « OCR » lu sur la reconnaissance de caractères seulement, « image » collationné sur la page imprimée. Pour *Dimensions de la foi*, aucune collation sur image n'a été possible.
 
-## Partie I — Chapitre 4
-
-### T-4.G1 — La « totale relationalité » en trois degrés
+## T-4.G1 — La « totale relationalité » en trois degrés
 
 > « Essayons de préciser davantage, en mettant à profit l'expression, accréditée croyons-nous par saint Louis de Montfort : « Marie toute relative au Verbe. » « Relatif à » s'applique : entre créatures, dans l'ordre accidentel ; entre la créature et Dieu, dans l'ordre de l'être. Quand on dit « toute relative », on veut signifier, entre Marie et Dieu, un type spécial de rapport dans l'ordre de l'être, consécutif à la maternité divine et à la plénitude de grâce. Mais si on prend en rigueur métaphysique l'expression « toute relative à », elle ne convient qu'à cette ineffable réalité qu'est une Personne divine : elle conduirait donc à une impasse ? Voici ce qu'il nous semble possible de dire pour résoudre cette difficulté. La Personne divine est toute relative (à chacune des Personnes autre que soi), par essence : et donc dans son être, puisque pour une telle Personne qui est Dieu l'essence est d'être. L'Humanité du Christ est toute relative (au Verbe) dans son être, mais non par essence : et cela est possible puisqu'elle est une réalité créée dont l'essence est donc distincte de l'être. Marie est toute relative (au Verbe) dans son opération, non dans son être, encore moins par essence. Ainsi, la « totale relationalité » peut se réaliser selon trois degrés : essence, être, opération ; chacun entraîne les suivants, mais non inversement. » (p. 81)
 >
 > n. 1 : « L'*esse* du Verbe incarné inclut en lui la totale relationalité à l'*esse* du Verbe de l'*esse* de la nature humaine concrète subsistant dans le Verbe. Mais cette totale relationalité n'appartient pas à cette nature en vertu de son essence. » n. 2 : « Si, en effet, l'« opération suit à l'être », ce qui concerne l'opération peut rejaillir sur l'être. Traiter cette question nous entraînerait beaucoup trop loin : cela exige l'étude approfondie de la métaphysique de la relation. »
 
-*Source et statut :* « L'Immaculée-Conception, clé des privilèges de Marie » (suite), *Revue thomiste* 56 (1956), p. 81 et n. 1-2 ; dossier, note 20, G.2.a, l. 284-286 ; https://revuethomiste.fr/lien-vers-les-auteurs/category/michel-louis-guerard-des-lauriers-o-p (article payant ; copie OCR du dossier) [P, OCR ; lecture ciblée ; pagination déduite des en-têtes]. Renvoi : ch. 4, § 4.2.0.
+*Source et statut :* « L'Immaculée-Conception, clé des privilèges de Marie » (suite), *Revue thomiste* 56 (1956), p. 81 et n. 1-2 ; dossier, note 20, G.2.a, l. 284-286 ; https://revuethomiste.fr/lien-vers-les-auteurs/category/michel-louis-guerard-des-lauriers-o-p (article payant ; copie OCR du dossier) [P, OCR ; lecture ciblée ; pagination déduite des en-têtes]. Renvoi : ch. 4, § 4.2.
 
-### T-4.G2 — Les deux spécifications de la relation ; la *terminatio*
+## T-4.G2 — Les deux spécifications de la relation ; la *terminatio*
+
+*Renvoi : ch. 4, § 4.2.*
 
 > « La relation est spécifiée par son terme. C'est l'une de ces vérités « usées », dont le sens primitif s'est trouvé par là même aliéné. La ténuité ontologique de la relation, le caractère médiateur par quoi elle se trouve assimilable à une opération, ont fait que la « spécification » a été comprise comme ce qui peut distinguer une relation d'une autre relation, et non comme ce qui caractérise en propre l'être de la relation. Il convient donc de distinguer, pour toute relation en tant que relation, deux types de spécification. »
 >
@@ -22,9 +22,11 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > p. 185 : « Saisir une relation dans son sujet, et partant selon son fondement réel et formel, c'est bien la connaître […] selon sa « spécification formelle », ce n'est pas cependant en connaître la nature adéquatement. Car la relation, comme toute autre chose d'ailleurs, n'a de réalité que « terminée ». Or la « terminatio » de la relation lui appartient, non dans son sujet, mais en vertu de son terme. » Application à Dieu : « La « terminatio » de cette relation à est donc elle-même inconnaissable » ; la relation est connue « quant à son « exister » absolument, quant à sa nature inchoativement » (p. 186).
 
-*Source et statut :* *La preuve de Dieu et les cinq voies*, *Divinitas* 10 (1966), pp. 182-185 ; dossier, note 19, P.3, l. 942-945 ; https://archive.org/details/divinitas_1966-02_10_1_1 [L, OCR]. Renvoi : ch. 4, § 4.2.0.
+*Source et statut :* *La preuve de Dieu et les cinq voies*, *Divinitas* 10 (1966), pp. 182-185 ; dossier, note 19, P.3, l. 942-945 ; https://archive.org/details/divinitas_1966-02_10_1_1 [L, OCR]. Renvoi : ch. 4, § 4.2.
 
-### T-4.G3 — « Ordre à », relation, « un ordre » ; « Dieu est Ordre »
+## T-4.G3 — « Ordre à », relation, « un ordre » ; « Dieu est Ordre »
+
+*Renvoi : ch. 4, § 4.2.*
 
 > « Ordre peut être pris au sens de « ordre à » : et, ainsi entendu, l'ordre est l'essence même de la relation, il lui est antérieur et permet de la définir. Ordre peut être pris au sens de « un ordre », « tel ordre de choses » : et alors l'ordre est postérieur à la relation, puisqu'il consiste en l'unité, en vertu d'un principe, d'un ensemble de relations ayant pour sujets les éléments de l'ordre et pour terme le principe. » (p. 505, n. 1)
 >
@@ -34,15 +36,17 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > n. 4 : « La relation est l'instrument propre mis en œuvre au traité de la Trinité, au point de vue analytique ; mais c'est à la notion d'ordre qu'il faut recourir pour récapituler l'ensemble des données : non seulement la réalité de chaque Personne, mais également l'Ordre constitué par la Personne, et ultimément l'Ordre incluant l'Essence, les Personnes et leurs mutuels rapports. On saisit ainsi, au maximum, la valeur éminente à la fois intelligible et réelle de l'ordre. » (p. 507, n. 4)
 
-*Source et statut :* « L'ordre implique, par essence, le caractère transcendental », *Zeitschrift für philosophische Forschung* 14 (1960), p. 505 n. 1, p. 507 et n. 4, p. 508 n. 5 ; dossier, note 19, E.2, l. 310-318 (seule la leçon collationnée sur image fait foi pour la n. 4) ; https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/X58GBTA6/ (JSTOR 20481150) [L, image]. Renvoi : ch. 4, § 4.2.0 ; ch. 6, § 6.2.0.
+*Source et statut :* « L'ordre implique, par essence, le caractère transcendental », *Zeitschrift für philosophische Forschung* 14 (1960), p. 505 n. 1, p. 507 et n. 4, p. 508 n. 5 ; dossier, note 19, E.2, l. 310-318 (seule la leçon collationnée sur image fait foi pour la n. 4) ; https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/X58GBTA6/ (JSTOR 20481150) [L, image]. Renvoi : ch. 4, § 4.2 ; ch. 6, § 6.2.
 
-### T-4.G4 — Structure ternaire de l'ordre ; l'ordre parfait « est Dieu même dans l'intimité de ses personnes »
+## T-4.G4 — Structure ternaire de l'ordre ; l'ordre parfait « est Dieu même dans l'intimité de ses personnes »
 
 > « on peut, dans le second cas, discerner trois choses : les éléments de l'ordre (espèces), le principe de l'ordre (genre), les relations que soutiennent les éléments avec le principe (propriété spécifique) : dans le premier cas cette trilogie se réduit parce que ses deux derniers termes coïncident […] or il est clair que la structure ternaire, celle qui correspond à la trilogie complète, réalise une unité beaucoup plus riche que l'autre : mais elle est affectée, dans tous ses cas créés, d'imperfections […] Si en effet le principe de l'ordre est réel […] la relation qui relie chacun de ces éléments au principe de l'ordre leur demeure extérieure à l'un et à l'autre : du fait que les êtres sont constitués en eux-mêmes, les rapports qui s'établissent entre eux leur sont postérieurs et les concernent du dehors : on ne peut demeurer parfaitement soi-même, c'est-à-dire parfaitement indépendant, et se livrer d'une manière parfaitement intime : telle est du moins la loi qui préside aux échanges créés. […] La notion d'ordre est en quelque sorte trop riche pour l'univers créé […] c'est Dieu et lui seul qui, lorsqu'il est inclus dans l'ordre, concilie ces exigences antinomiques. […] Laissons de côté l'ordre absolument parfait, parfaitement inclus en Dieu, puisqu'il est Dieu même dans l'intimité de ses personnes ; bornons nous à cet ordre constitué par le Créateur et les créatures […] Dieu est, les créatures sont, par la relation qu'elles soutiennent avec lui : c'est la relation qui est ici logiquement antécédente au terme dans lequel elle s'achève […] principe, relation, terme ».
 
-*Source et statut :* *Dimensions de la foi*, Paris, Cerf, 1952, t. I, N 41, pp. 394-395 ; dossier, note 18, T35, l. 482 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 4, § 4.2.0.
+*Source et statut :* *Dimensions de la foi*, Paris, Cerf, 1952, t. I, N 41, pp. 394-395 ; dossier, note 18, T35, l. 482 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 4, § 4.2.
 
-### T-4.G5 — La structure ternaire de l'étant créé ; l'Un et le Distinct
+## T-4.G5 — La structure ternaire de l'étant créé ; l'Un et le Distinct
+
+*Renvoi : ch. 4, § 4.2.*
 
 > *« Ora la natura dell'unità è funzione del rapporto che questa ha con la distinzione. E' ciò che mostra eminentemente il Paradigma increato. L'Uno che è proprio della Divinità, cioè della Trinità, è in effetti Semplicità perché è apertura al Distinto ; la Semplicità è l'Uno-Trino, l'Uno-Distinto. Determinare quale sia il « come » dell'unità richiede dunque di qualificare la distinzione, relativamente al rapporto che essa ha con la realtà. »* (p. 470)
 >
@@ -56,19 +60,19 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > « la distinction dite potentielle, entre les deux ternarités ; la distinction dite constituante, entre les composantes de la ternarité constituante, à savoir suppôt, essence et être ; la distinction dite fonctionnelle, entre les composantes de la ternarité fonctionnelle, à savoir « être posé », « être mesuré », « être terminé ». […] Ces trois distinctions sont réelles, au sens où elles sont objectivement incluses dans la réalité de l'étant créé, alors qu'elles n'existent pas dans l'Étant qui est purement Acte. » (trad. de l'étude)
 
-*Source et statut :* « La struttura ternaria dell'ente creato », *Renovatio* 9 (1974), n° 4, p. 470, p. 471 et p. 474 ; dossier, note 16, § 2.1 d, l. 45-51, et § 2.7, l. 155-157. Texte italien, puis traduction de l'étude ; https://archive.org/details/siri-renovatio-1974-09-04 [L, OCR]. Renvoi : ch. 4, § 4.2.0 et § 4.5.
+*Source et statut :* « La struttura ternaria dell'ente creato », *Renovatio* 9 (1974), n° 4, p. 470, p. 471 et p. 474 ; dossier, note 16, § 2.1 d, l. 45-51, et § 2.7, l. 155-157. Texte italien, puis traduction de l'étude ; https://archive.org/details/siri-renovatio-1974-09-04 [L, OCR]. Renvoi : ch. 4, § 4.2 et § 4.5.
 
-### T-4.G6 — Un seul exister dans le Christ
+## T-4.G6 — Un seul exister dans le Christ
 
 > « Dieu, incarné, demeure Dieu : l'humanité du Christ … le chemin qui y conduit : à tel point que cette humanité n'aurait, séparée de la personne du Verbe en laquelle elle subsiste, aucune consistance ontologique, c'est-à-dire qu'elle n'existerait pas … un ordre nécessaire dont notre lecture humaine remonte le cours ; mais qu'il ne faudrait pas, pour autant, inverser ».
 >
 > « l'humanité du Christ est bien « quelque chose de créé » mais n'est pas une créature : que si en effet on la considère dans l'état de distinction d'avec Dieu … elle est alors privée de subsistance propre et par conséquent inexistante ».
 
-*Source et statut :* *Dimensions de la foi*, t. I, p. 140, et t. II, n. IV 29, p. 62 ; dossier, note 18, T22, l. 252 et 255 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%202_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 4, § 4.2.0 et § 4.5.
+*Source et statut :* *Dimensions de la foi*, t. I, p. 140, et t. II, n. IV 29, p. 62 ; dossier, note 18, T22, l. 252 et 255 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%202_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 4, § 4.2.
 
-## Partie II — Chapitre 5
+## T-5.G1 — La génération du Verbe ; la similitude, « nom intelligible de la relation »
 
-### T-5.G1 — La génération du Verbe ; la similitude, « nom intelligible de la relation »
+*Renvoi : ch. 5, §§ 5.3.1 et 5.5 ; ch. 6, § 6.2.*
 
 > « Dieu est pensée subsistante, c'est-à-dire que tout ce qu'intègre l'exercice normal de la pensée, et notamment la réflexion, est affecté en lui du même coefficient d'actuation pure ou de subsistance absolue : ce qui revient à dire que Dieu est pensée de la pensée. Cette conclusion n'est pas neuve, et le Credo l'exprime autrement dans un symbolisme qui l'a rendue familière à tous les chrétiens : le Verbe « monogène », l'unique engendré est Dieu de Dieu, lumière de lumière, vrai Dieu de vrai Dieu, engendré et non créé, consubstantiel au Père ; c'est par le biais de la lumière que s'introduit ici l'idée d'une procession intelligible aboutissant à un terme substantiel comme son principe, c'est-à-dire identique à lui de tout point, exception faite de la relation de génération qui les distingue et les unit tout à la fois. […] La procession intelligible mérite le nom de génération parce qu'elle comporte, conformément à la nature de l'activité intellectuelle, similitude ; la lumière a la même couleur et la même qualité sur l'écran qui la reçoit que dans la source qui la rayonne : ainsi le Verbe de Dieu est lumière de lumière, ou pensée de la pensée, image du Principe qui l'engendre et « empreinte de sa substance ».
 >
@@ -78,9 +82,11 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > « Le Père et le Verbe ne sont point similitude l'un de l'autre comme deux termes marqués disjonctivement de la même effigie, ni même en ce sens qu'ils penseraient simultanément leur commune essence ; la similitude c'est le nom intelligible de la relation même qui les distingue et dans laquelle ils subsistent : elle est si intimement liée à leur existence qu'elle n'est point séparable de leur personne. » (t. I, § 20, p. 113)
 
-*Source et statut :* *Dimensions de la foi*, t. I, § 19, pp. 110-113, et § 20, p. 113 ; dossier, note 16, § 2.5, l. 111-119 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 5, § 5.3.0 et § 5.5 ; ch. 6, § 6.2.0.
+*Source et statut :* *Dimensions de la foi*, t. I, § 19, pp. 110-113, et § 20, p. 113 ; dossier, note 16, § 2.5, l. 111-119 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 5, § 5.3.1 et § 5.5 ; ch. 6, § 6.2.
 
-### T-5.G2 — La « complaisance » de Dieu, principe des processions
+## T-5.G2 — La « complaisance » de Dieu, principe des processions
+
+*Renvoi : ch. 5, § 5.3.1.*
 
 > « la vie divine, qu'on l'envisage au point de vue essentiel ou bien au point de vue personnel, s'offre à nous selon la même économie : de l'amour à l'amour par l'intelligibilité. Dieu a, par nature, une complaisance (428) pour sa propre nature ; cette nature est Intellection subsistante et amour subsistant ; cette complaisance ne peut être postérieure à l'exercice de cette Intellection et de cet amour parce qu'il y aurait dans ce cas une finalité en Dieu qui ne serait plus Acte pur … l'Amour étant logiquement postérieur à l'intellection, la complaisance est logiquement antécédente à l'Amour … Cette complaisance absolument inconditionnée qui est le principe même du mystère de la vie divine, elle s'appelle vouloir libre de Dieu, en tant précisément que libre, si on considère l'ordre essentiel ; et elle s'appelle procession, procession procédante, procession pure, procession par antonomase si on envisage l'ordre personnel. Nous ne pouvons nous attarder à ces sublimes mystères … c'est une nécessité dialectique résultant de la faiblesse de la raison qui nous impose de concevoir la complaisance comme antécédente à l'intellection et à l'Amour, alors qu'en réalité elle leur est concomitante, à la fois les enveloppant et jaillissant d'eux : en un mot elle se trouve avec eux en relation d'immanence réciproque ».
 >
@@ -90,9 +96,11 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > « C'est ce qui fait la particulière difficulté de tout ce qui concerne, en Dieu, le principe des processions : soit qu'on l'envisage au point de vue de la position personnelle, soit qu'on cherche à y insérer une nécessaire distinction répondant à celle du Fils et du Saint Esprit … La complaisance est hétérogène à l'Intellection, tandis qu'elle ressortit à l'Amour … la complaisance ou repos se distinguant du mouvement direct ».
 
-*Source et statut :* *Dimensions de la foi*, t. I, N 55, pp. 564-565, et t. II, n. V 428-429, p. 208 ; dossier, note 18, T15, l. 195-203 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%202_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 5, § 5.3.0.
+*Source et statut :* *Dimensions de la foi*, t. I, N 55, pp. 564-565, et t. II, n. V 428-429, p. 208 ; dossier, note 18, T15, l. 195-203 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%202_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 5, § 5.3.1.
 
-### T-5.G3 — « Le Verbe de Dieu » ; le Père, « fécondité même de Dieu »
+## T-5.G3 — « Le Verbe de Dieu » ; le Père, « fécondité même de Dieu »
+
+*Renvoi : ch. 5, § 5.3.1.*
 
 > « En retour, et ce sera notre seconde précision, qui fait d'ailleurs intervenir plus expressément l'ordre intra trinitaire, le Verbe qui demeure dans le principe qui le produit, à savoir Dieu le Père, puisqu'il demeure en Dieu (Jo. I, 1, 2) et demeure dans le Père (Jo. X, 38 ; XIV, 10), ce Verbe donc n'est pas le Verbe du Père (1), mais le Verbe de Dieu. S'il était possible d'employer ici le mot « pour » (2), nous dirions que le Verbe n'est ni pour le Père ni pour lui-même, mais qu'il est pour Dieu (3). »
 >
@@ -102,9 +110,11 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > n. (3) : « On en dirait autant de chacune des divines Personnes. L'Esprit Saint est Esprit du Père et du Fils (II, 208), parce qu'il procède de l'un et de l'autre ; mais il est Esprit de Dieu : il est « cri vers le Père » (Gal. IV, 6), c'est-à-dire retour vers le Principe, et par là même achèvement en Dieu et « pour » Dieu de la Vie. Enfin, en ce qui concerne le Père, on ne peut dire qu'il est « Père de Dieu », car on suggérerait ainsi une précision qui n'a pas de sens ; mais il est vrai que la personne du Père n'est rien autre que la fécondité même de Dieu, en tant qu'elle subsiste personnellement, fécondité qui appartient, selon l'ordre et les distinctions d'origine, à toutes les trois Personnes divines. » (t. II, Exc. XII, p. 309)
 
-*Source et statut :* *Dimensions de la foi*, t. II, Excursus XII, p. 309 et n. 1-3 ; dossier, note 16, § 2.6, l. 131-137 (texte et notes mêlés par l'OCR, ordre reconstitué par le dossier) ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%202_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 5, § 5.3.0.
+*Source et statut :* *Dimensions de la foi*, t. II, Excursus XII, p. 309 et n. 1-3 ; dossier, note 16, § 2.6, l. 131-137 (texte et notes mêlés par l'OCR, ordre reconstitué par le dossier) ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%202_OCR.pdf [L, OCR ; collation sur image impossible]. Renvoi : ch. 5, § 5.3.1.
 
-### T-5.G4 — « Communication subsistant en Acte » ; limites de la preuve
+## T-5.G4 — « Communication subsistant en Acte » ; limites de la preuve
+
+*Renvoi : ch. 5, § 5.3.1 ; ch. 6, § 6.2.*
 
 > « Ce qu'il faut nier de l'Etant par Soi, ce n'est donc pas la « raison » de communication — tandis qu'on devait en nier la « raison » de mouvement c'est-à-dire d'acte imparfait —, mais c'est ce en vertu de quoi la communication observée dans telle cause efficiente en acte de causer n'est pas « par soi ». Ce qu'il faut nier de l'Etant par Soi, c'est donc que la communication Lui appartienne en étant inhérente dans un sujet. Et comme la communication observée dans l'actuation est par nature médiatrice entre le sujet et l'acte, on doit affirmer de l'Etant par Soi que la communication a en Lui « raison » de sujet et « raison » d'acte. L'Etant par Soi est donc simultanément Communication subsistante et Communication-Acte. » (pp. 82-83)
 >
@@ -114,9 +124,11 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > « La Pensée pensante Se complaisant en Elle-Même, l'Etant par Soi Béatitude subsistante, tel est le sommet atteint par l'esprit humain en chemin vers la Déité. Le croyant peut même se demander si affirmer ces choses n'est pas trop affirmer ; n'est-ce pas déjà découvrir quelque chose de la Sainte Trinité ? Aristote non croyant est, en l'occurrence, rassurant. Dieu est Vie, Béatitude subsistante. Mais, de cela, il faudrait connaître le « comment », pour qu'il fût possible d'en faire le point de départ d'une inférence, si modeste soit-elle, concluant positivement. Or ce « comment », on l'ignore ; parce que ces Attributs [A] sont seulement conclus à partir de la réalité observée [b2], et par la médiation d'une double négation. La « quinta via » n'implique donc positivement quoi que ce soit de la Sainte Trinité ; pas plus que la « secunda via » n'implique positivement quoi que ce soit de la Création active. La possibilité de telles affirmations doit cependant rester « ouverte ». A cet égard, S. Thomas se sépare d'Aristote. » (pp. 157-158)
 
-*Source et statut :* *La preuve de Dieu et les cinq voies*, pp. 82-83, 87-88, 157-158 ; dossier, note 16, § 2.3, l. 77-87 ; https://archive.org/details/divinitas_1966-02_10_1_1 [L, OCR]. Renvoi : ch. 5, § 5.3.0 ; ch. 6, § 6.2.0.
+*Source et statut :* *La preuve de Dieu et les cinq voies*, pp. 82-83, 87-88, 157-158 ; dossier, note 16, § 2.3, l. 77-87 ; https://archive.org/details/divinitas_1966-02_10_1_1 [L, OCR]. Renvoi : ch. 5, § 5.3.1 ; ch. 6, § 6.2.
 
-### T-5.G5 — *Per se* et *a se*
+## T-5.G5 — *Per se* et *a se*
+
+*Renvoi : ch. 5, § 5.3.1.*
 
 > « *Essence subsistante* signifie l'essence concrète en tant qu'elle est, dans l'existant, une certaine réalité : subsistant en vertu de l'acte d'être. […] *Essence mesurante* signifie l'essence concrète en tant que, dans l'existant, elle mesure l'acte d'être : elle circonscrit l'être qui, de sa nature, n'est pas limité ; elle fait que tel acte d'être est déterminé de telle façon qu'il est lui-même et non aucun autre acte d'être. Encore faut-il ajouter que l'essence exerce cette fonction mesurante dans l'acte d'être : l'essence est bien mesurante elle-même et par elle-même, mais non en vertu d'elle-même. L'essence concrète exerce *per se* cette fonction qui est de mesurer l'existant en son ultime détermination qui est l'acte d'être, mais elle ne l'exerce pas *a se*. » (« La distinction réelle… », p. 35)
 >
@@ -126,17 +138,17 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > « « Être par soi » n'appartient « absolument » à aucune entité créée ; car son unité est composée. Si donc on attribue d'être « par soi » à l'étant créé, il faut le considérer au point de vue selon lequel il est au maximum semblable à Celui qui est nécessairement « par soi ». Or ce point de vue est celui de l'acte. Dieu est « a Se » parce que l'Acte pur exclut par Soi toute composition. L'étant créé ne peut être « par soi » qu'en tant qu'il est actué. » (« La struttura ternaria… », pp. 460-461, trad. de l'étude)
 
-*Source et statut :* « La distinction réelle entre l'essence et l'acte d'être », *Revue thomiste* 59 (1959), p. 35 et p. 36, n. 1 ; « La struttura ternaria dell'ente creato », pp. 460-461 (italien, puis traduction de l'étude) ; dossier, note 19, B.2, l. 137-139, et A.2, l. 71-73 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/ ; https://archive.org/details/siri-renovatio-1974-09-04 [L, OCR ; DR sans image]. Renvoi : ch. 5, § 5.3.0.
+*Source et statut :* « La distinction réelle entre l'essence et l'acte d'être », *Revue thomiste* 59 (1959), p. 35 et p. 36, n. 1 ; « La struttura ternaria dell'ente creato », pp. 460-461 (italien, puis traduction de l'étude) ; dossier, note 19, B.2, l. 137-139, et A.2, l. 71-73 ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/ ; https://archive.org/details/siri-renovatio-1974-09-04 [L, OCR ; DR sans image]. Renvoi : ch. 5, § 5.3.1.
 
-### T-5.G6 — L'Esprit, « Retour »
+## T-5.G6 — L'Esprit, « Retour »
 
 > « C'est l'Esprit de Vérité Lui-Même qui le fait Chemin vivant, et qui ainsi fait pénétrer en toute la Vérité. C'est-à-dire qu'Il reconduit, parce qu'il est Retour en étant « lui » (Gal. IV, 6), en la Personne dont il procède en même temps que du Père, savoir le Verbe qui est toute Vérité. »
 
-*Source et statut :* *Cahiers de Cassiciacum* n° 3-4 (1980), n. 36, p. 41 ; dossier, note 20, C.3, l. 175 ; https://archive.org/details/cahiers_de_cassiciacum_3-4 [L, OCR]. Renvoi : ch. 5, § 5.3.0.
+*Source et statut :* *Cahiers de Cassiciacum* n° 3-4 (1980), n. 36, p. 41 ; dossier, note 20, C.3, l. 175 ; https://archive.org/details/cahiers_de_cassiciacum_3-4 [L, OCR]. Renvoi : ch. 5, § 5.3.1.
 
-## Partie III — Chapitre 6
+## T-6.G1 — Le nombre de Dieu : statut, construction, réalité des relations
 
-### T-6.G1 — Le nombre de Dieu : statut, construction, réalité des relations
+*Renvoi : ch. 6, § 6.2.*
 
 > « « Dieu est nombre, or le nombre est essentiellement relation, ordre, terme. Donc Dieu... » […] Les réflexions que nous proposons ne prétendent nullement à cette valeur démonstrative. Elles valent parce que leurs conclusions sont déjà établies par ailleurs ; elles peuvent simplement contribuer à mettre celles-ci en une plus vive lumière. » (pp. 61-62)
 >
@@ -152,9 +164,11 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > « (1) Le mot « deux » tout comme le mot « autre » sont tout à fait i[…] à cause de la résonance prédicamentale qu'ils évoquent, mais il semb[le …] d'en éliminer complètement l'usage. A plus forte raison ne do[it-on pas] « compter » les termes. On en trouverait trois. Et on croirait mêm[e …] en faveur du nombre trois une raison de convenance, car si la str[ucture de] l'ordre veut que chaque terme corresponde à l'inclusion de de[ux …] termes, c'est-à-dire à un ensemble de deux autres termes, leur no[mbre …] tel que C n2 = n et partant n = 3. Mais alors il ne s'agit plus du No[mbre de] l'Ordre, immanent à l'Ordre comme tout ce qu'il contient. […] cette convenance n'a pas plus de portée que la représentation. En c[e sens] il n'y a pas de nombre en Dieu. Du trois au Trois il y a le double é[cart …] mode à une ratio et puis d'une ratio à son propre achèvement m[…] manière qui dépasse tout mode. Inutile de souligner que pour ce Tr[ois] l'équation Cn2 = n n'est ni vraie ni fausse, elle n'a plus de sens. » (p. 82, n. 1)
 
-*Source et statut :* « Le mystère du nombre de Dieu », *Revue des sciences philosophiques et théologiques* 29 (1940), pp. 61-62, 67, 77-78, 79, 80, 82 n. 1 ; dossier, note 16, § 2.11, l. 209, 221, 235, 239, 243-245, 249 ; https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/FTQRSXRP/des%20Lauriers%20-%201940%20-%20LE%20MYST%C3%88RE%20DU%20NOMBRE%20DE%20DIEU.pdf [L ; fins de ligne tronquées pp. 62, 80-82 ; p. 82 n. 1 P]. Renvoi : ch. 6, § 6.2.0 et § 6.5.
+*Source et statut :* « Le mystère du nombre de Dieu », *Revue des sciences philosophiques et théologiques* 29 (1940), pp. 61-62, 67, 77-78, 79, 80, 82 n. 1 ; dossier, note 16, § 2.11, l. 209, 221, 235, 239, 243-245, 249 ; https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/FTQRSXRP/des%20Lauriers%20-%201940%20-%20LE%20MYST%C3%88RE%20DU%20NOMBRE%20DE%20DIEU.pdf [L ; fins de ligne tronquées pp. 62, 80-82 ; p. 82 n. 1 P]. Renvoi : ch. 6, § 6.2 et § 6.5.
 
-### T-6.G2 — L'argument « de Sagesse »
+## T-6.G2 — L'argument « de Sagesse »
+
+*Renvoi : ch. 6, § 6.2.*
 
 > « L'Acte de création étant gratuit, il n'est certes pas nécessaire que le rapport de la créature au Créateur réfléchisse ce qui est intime à Dieu Lui-Même. Cependant, s'il convient éminemment, pour la Gloire de Dieu, que la créature constituée en elle-même, disons la créature créée, montre par similitude quelque chose de la Perfection de Dieu, cette convenance s'impose plus impérieusement, voire même nécessairement, s'il s'agit, non de la créature créée et posée « hors » sa Cause, mais de l'Opération immanente à Dieu, en vertu de laquelle la créature est « en train d'être créée ». »
 >
@@ -170,9 +184,9 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > « L'argument « de Sagesse » que nous venons d'esquisser n'est pas, lui non plus, une démonstration contraignante » (p. 172)
 
-*Source et statut :* *La preuve de Dieu et les cinq voies*, pp. 171-172 et n. 90 ; dossier, note 19, P.3, l. 921-925, et pour les deux dernières phrases l. 926-927 (la référence de la n. 89, lue sur l'OCR, reste à vérifier sur l'image) ; https://archive.org/details/divinitas_1966-02_10_1_1 [L, OCR]. Renvoi : ch. 6, § 6.2.0 et § 6.5.
+*Source et statut :* *La preuve de Dieu et les cinq voies*, pp. 171-172 et n. 90 ; dossier, note 19, P.3, l. 921-925, et pour les deux dernières phrases l. 926-927 (la référence de la n. 89, lue sur l'OCR, reste à vérifier sur l'image) ; https://archive.org/details/divinitas_1966-02_10_1_1 [L, OCR]. Renvoi : ch. 6, § 6.2 et § 6.5.
 
-### T-6.G3 — La personne créée : le « référer » et la relation constitutive
+## T-6.G3 — La personne créée : le « référer » et la relation constitutive
 
 > (pp. 36-37) : « cela est vrai de la personne comme suppôt, non de la personne comme personne » […] « De même que la personne n'est pas un second suppôt, mais désigne le suppôt sous la formalité de l'intelligere réellement distinct de l'esse, ainsi le « référer » dont il est question n'est pas double » (p. 37) […] « d'ordre ontologique » […] « en deçà de toute prise de conscience » […] « porterait à méconnaître le caractère ontologique de la distinction entre l'esse et l'intelligere, entre la personne et la nature »
 >
@@ -180,12 +194,12 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > (pp. 13-14, n.) : « Pour Dieu seul, esse est intelligere. Voilà ce qui rend compte de la distinction entre le sujet et l'intelligence, pour toute créature même purement spirituelle. »
 
-*Source et statut :* *Le péché et la durée de l'Ange*, Rome, Desclée, 1965, pp. 36-37 et 111-112 ; dossier, note 19, P.4, l. 1006, 1036 et 995 (fragments recopiés par le dossier, coupures marquées […]) ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/ [L, OCR]. Renvoi : ch. 6, § 6.2.0.
+*Source et statut :* *Le péché et la durée de l'Ange*, Rome, Desclée, 1965, pp. 36-37 et 111-112 ; dossier, note 19, P.4, l. 1006, 1036 et 995 (fragments recopiés par le dossier, coupures marquées […]) ; https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/ [L, OCR]. Renvoi : ch. 6, § 6.2.
 
-### T-6.G4 — L'intellection « relationnelle par essence » ; la présence
+## T-6.G4 — L'intellection « relationnelle par essence » ; la présence
 
 > « La charité suppose la Foi, comme le rapport qui est propre à l'amour suppose la relation en laquelle consiste la vérité. L'amour vise en effet à s'achever dans une possession qui requiert la présence de l'aimé dans l'aimant, chacun demeurant soi-même en exerçant l'acte de l'amour. Et comme la présence consiste en une actuation commune, elle requiert, si chacun doit demeurer soi-même, que chacun devienne l'autre sans devenir autre. Or cette condition n'est réalisée, dans l'ordre créé, que par l'esprit et par lui seul. Ainsi la charité requiert, comme en étant la mesure : la Foi *in via*, la vision *in patria*. » (§ 47, p. 12 ; renvoi à *C. G.* III, 40 : « *In cognitione autem fidei, principalitatem habet voluntas* »).
 >
 > « L'acte de l'intelligence, l'« *intus legere* », est relationnel par essence ; il peut, en tant qu'il a objectivement l'économie d'une relation, être assumé dans l'ordre surnaturel… Tandis que l'acte d'aimer est extase et possession ; il s'achève par nature dans l'immanence d'une fruition. Il est impossible qu'un tel acte soit gratuitement assumé dans l'ordre surnaturel, sans que le soit également le principe propre… Dieu Lui-Même ne pourrait communiquer à la volonté un seul acte de charité surnaturelle, sans lui communiquer la disposition du même nom… Ainsi, point d'acte sans habitus. » (p. [56])
 
-*Source et statut :* *Cahiers de Cassiciacum* n° 3-4 (1980), § 47, p. 12, et § 72, pp. 55-56 ; dossier, note 20, C.1, l. 160, et C.5, l. 189 ; https://archive.org/details/cahiers_de_cassiciacum_3-4 [L, OCR]. Renvoi : ch. 6, § 6.2.0.
+*Source et statut :* *Cahiers de Cassiciacum* n° 3-4 (1980), § 47, p. 12, et § 72, pp. 55-56 ; dossier, note 20, C.1, l. 160, et C.5, l. 189 ; https://archive.org/details/cahiers_de_cassiciacum_3-4 [L, OCR]. Renvoi : ch. 6, § 6.2.
