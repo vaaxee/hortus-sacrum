@@ -2,7 +2,7 @@
 
 ## 1. La difficulté et l'objection sous sa forme la plus forte
 
-Mise en syllogisme, la formule du dogme semble se détruire : si chaque personne est la *summa res* qu'est l'essence (Latran IV), et si les choses identiques à un même troisième sont identiques entre elles, le Père est le Fils. Capréolus en donne trois visages : l'axiome, le syllogisme expositoire (« haec res est Pater, et haec eadem res est Filius »), les contradictoires vérifiés du même (*Defensiones* I, d. 2, q. 3, p. 150 ; Annexe, T-1.4) ; Jean de Saint-Thomas range l'axiome parmi six principes de la lumière naturelle, « super quod tota ratio syllogisticae artis fundatur » (disp. XII, a. 3, n. XXVIII ; Annexe, T-1.5)[^c1-1]. Les contradictoires relèvent du ch. 3.
+Si chaque personne est la *summa res* qu'est l'essence (Latran IV), et si les choses identiques à un même troisième sont identiques entre elles, le Père est le Fils. Capréolus en donne trois visages : l'axiome, le syllogisme expositoire (« haec res est Pater, et haec eadem res est Filius »), les contradictoires vérifiés du même (*Defensiones* I, d. 2, q. 3, p. 150 ; Annexe, T-1.4)[^c1-1]. Les contradictoires relèvent du ch. 3.
 
 L'objection la plus dure vient d'un catholique, Pierre Auriol, qui vise les solutions et non le mystère : « Talis namque identitas est extremorum inter se qualis est eorum identitas in medio; vel tollitur omnis forma syllogistica » ; si les relations ne diffèrent de l'essence que par la raison, « redit error Sabellii » (n. 53) ; l'inadéquation échoue, car « Impossibile est enim quin aequalem et eandem et illius modi unitatem extrema habeant inter se, quam habent in medio » (n. 71) ; la distinction formelle « in nullo iuvat propositum » (n. 74) (Annexe, T-1.15)[^c1-2].
 
@@ -74,7 +74,7 @@ D'où la réponse en forme : « Si inter se opponantur ut relatio principii et r
 
 [[SCHEMA:axiome]]
 
-Quatre positions : *restrictive* (Valentia, Vázquez, Suárez) ; *par la raison* (Thomas, Cajetan, Jean de Saint-Thomas, Ruiz, Billot) ; *par l'adéquation ou la communicabilité du tiers* (Capréolus, Báñez, Becanus, Gonet, Platel) ; *scotiste* (Scot, Frassen, Henno). Toutes concèdent ce que l'axiome conclut, l'identité essentielle : « aliquid idem Patri est Filius » (Capréolus), « Filius est illud quod est Pater » (Scot), lettre même de Tolède XI et du *Damnamus* (« id quod est Pater, est Filius »).
+Les écoles (voir le schéma) concèdent toutes ce que l'axiome conclut, l'identité essentielle : « aliquid idem Patri est Filius » (Capréolus), « Filius est illud quod est Pater » (Scot), lettre même de Tolède XI et du *Damnamus* (« id quod est Pater, est Filius »).
 
 La restriction prise seule ne répond pas à Crell : invoquer l'infinité sans dire pourquoi elle exempte, c'est donner pour instance le cas litigieux, et Becanus réduit au n. 5 tombe sous la même charge. La charge porte moins contre qui fonde la restriction sur la relation (Becanus n. 6, Tournely, Henno, Ruiz, Billot), car elle découle alors d'une thèse générale sur l'*esse ad*, examinable pour elle-même (ch. 4). L'instance d'Auriol survit aux solutions purement logiques ; seul Billot l'affronte sur son terrain, en la déplaçant vers la nature de la relation (ch. 3). Quant au comptage, la règle de q. 39 a. 3 montre que Cartwright nombre un substantif comme un adjectif, par les suppôts.
 
@@ -82,9 +82,9 @@ La restriction prise seule ne répond pas à Crell : invoquer l'infinité sans d
 
 ## 5. Jugement
 
-Le syllogisme expositoire est résolu au sens strict : il est invalide par des règles qui valent hors du mystère, fallacie de l'accident (l'action, le mouvement et la passion de Báñez) ou moyen non distribué. Sur l'axiome, l'acquis est que, dans sa forme légitime, l'identité sous la même raison, il conclut à l'identité essentielle que la foi professe ; la distinction invoquée n'est pas forgée pour le cas, et le défi de Bayle tombe. Reste une difficulté exacte : comment une *res* très simple est-elle identique à des termes réellement opposés sans inégalité en elle ? Chaque école y répond et chacune est attaquée par l'instance d'Auriol. La réponse obtient ce que le concile du Vatican exige (ch. 0) : la contradiction n'est pas démontrée ; aucun auteur lu ne prétend démontrer positivement la non-contradiction.
+Le syllogisme expositoire est résolu au sens strict : fallacie de l'accident ou moyen non distribué, il est invalide par des règles qui valent hors du mystère. Sur l'axiome, l'acquis est que, dans sa forme légitime, l'identité sous la même raison, il conclut à l'identité essentielle que la foi professe ; la distinction invoquée n'est pas forgée pour le cas, et le défi de Bayle tombe. Reste une difficulté exacte : comment une *res* très simple est-elle identique à des termes réellement opposés sans inégalité en elle ? Chaque école y répond et chacune est attaquée par l'instance d'Auriol. La réponse obtient ce que le concile du Vatican exige (ch. 0) : la contradiction n'est pas démontrée ; aucun auteur lu ne prétend démontrer positivement la non-contradiction.
 
-[^c1-1]: Dactylographie de l'éd. Vivès, t. IV (archive.org `CursusTheologicus`), pp. 41-42 (Vivès pp. 52-54) [L, sur image].
+[^c1-1]: Jean de Saint-Thomas range de même l'axiome parmi six principes de la lumière naturelle, « super quod tota ratio syllogisticae artis fundatur » (*Cursus theologicus*, in Iam q. 27, disp. XII, a. 3, n. XXVIII ; dactylographie de l'éd. Vivès, t. IV, pp. 41-42, Vivès pp. 52-54 [L, sur image] ; Annexe, T-1.5).
 
 [^c1-2]: Auriol, *Scriptum super primum Sententiarum*, d. 2, q. 3, éd. Friedman, Nielsen et Schabel, 2004 (peterauriol.net) [L]. Ses objections propres (n. 15-16) ne sont pas transcrites en latin dans les notes ; on les connaît par les réponses des n. 100-104.
 
