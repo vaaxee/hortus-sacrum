@@ -186,6 +186,19 @@ def _typo_seg(seg):
     return "".join(parts)
 
 
+def placer_reperes(h):
+    """Loge les repères de comptage dans les sections voisines, pour qu'un repère
+    isolé entre deux sauts de page ne crée pas de page blanche (paged.js)."""
+    # repère de fin : à la fin de la section précédente
+    h = re.sub(r'(</section>)(\s*)(<div class="repere" id="fin-corps"></div>)', r'\3\1\2', h)
+    # repères de début : juste après le titre de la section suivante
+    def apres_titre(m):
+        return m.group(2) + m.group(3) + m.group(1)
+    h = re.sub(r'(<div class="repere" id="debut-[a-z]+"></div>)\s*(<section[^>]*>\s*<h1[^>]*>.*?</h1>)(\s*)',
+               apres_titre, h, flags=re.S)
+    return h
+
+
 def notes_en_bas_de_page(h):
     """Déplace le contenu des notes pandoc à l'appel (pour float: footnote de paged.js)."""
     notes = {}
@@ -321,6 +334,7 @@ def main():
     # page de partie pour l'annexe
     h = re.sub(r'<section id="([^"]*)" class="level1 partie-titre-md">\s*<h1 class="partie-titre-md">(.*?)</h1>',
                r'<section id="\1" class="level1 page-partie"><h1 class="partie-titre">\2</h1>', h, flags=re.S)
+    h = placer_reperes(h)
     if a.mode == "paged":
         h = notes_en_bas_de_page(h)
     h = sommaire(h)

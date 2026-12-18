@@ -7,7 +7,7 @@ const fs = require('fs');
 
 (async () => {
   const [, , entree, sortie, mode = 'paged'] = process.argv;
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args: ['--allow-file-access-from-files'] });
   const page = await browser.newPage();
   const erreurs = [];
   page.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });

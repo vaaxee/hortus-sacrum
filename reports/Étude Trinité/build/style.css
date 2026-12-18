@@ -28,7 +28,7 @@
 /* ------------------------------------------------------------ pages */
 @page {
   size: A4;
-  margin: 24mm 25mm 26mm 25mm;
+  margin: 20mm 21mm 22mm 21mm;
 }
 @page {
   @top-center {
@@ -44,26 +44,27 @@
     border-top: 0.4pt solid var(--rouge);
     padding-top: 2.2mm;
     margin-top: 4mm;
-    max-height: 60%;
   }
 }
 @page :left {
   @top-center { content: "Le mystère de la Sainte Trinité devant ses objections"; }
 }
 @page titre {
+  counter-increment: page 0;
   @top-center { content: none; }
   @bottom-center { content: none; }
 }
 @page liminaire {
+  counter-increment: page 0;   /* le corps commence au folio 1 */
   @top-center { content: none; }
-  @bottom-center { content: counter(page, lower-roman); }
+  @bottom-center { content: none; }
 }
 
 /* ------------------------------------------------------------ texte */
 html { font-family: var(--serif); color: var(--encre); }
 body {
-  font-size: 11pt;
-  line-height: 1.35;
+  font-size: 10.5pt;
+  line-height: 1.3;
   font-kerning: normal;
   font-variant-ligatures: common-ligatures;
   margin: 0;
@@ -85,7 +86,7 @@ sup { line-height: 0; }
 .page-titre {
   page: titre;
   break-after: page;
-  height: 245mm;
+  height: 228mm;
   display: flex; flex-direction: column; justify-content: center; align-items: center;
   text-align: center;
 }
@@ -93,7 +94,7 @@ sup { line-height: 0; }
 .titre-principal {
   font-size: 27pt; line-height: 1.2; font-weight: 400; color: var(--rouge);
   font-variant: small-caps; letter-spacing: 0.03em; margin: 8mm 6mm; max-width: 140mm;
-  string-set: none;
+  string-set: none; break-before: auto;
 }
 .sous-titre { font-style: italic; font-size: 13pt; margin-top: 2mm; }
 .titre-pied { margin-top: 40mm; font-size: 10.5pt; letter-spacing: 0.1em; color: var(--gris); }
@@ -102,7 +103,7 @@ sup { line-height: 0; }
 .titre-orn i { width: 2.4mm; height: 2.4mm; background: var(--rouge); transform: rotate(45deg); display: block; }
 
 /* ------------------------------------------------------------ sommaire */
-nav.sommaire { page: liminaire; break-after: page; }
+nav.sommaire { page: liminaire; }
 nav.sommaire > h1.sommaire-titre { margin-top: 10mm; }
 nav.sommaire ul { list-style: none; padding: 0; margin: 0; }
 nav.sommaire > ul > li { margin-top: 2.6mm; }
@@ -121,8 +122,8 @@ nav.sommaire a .toc-dots { flex: 1 1 auto; border-bottom: 0.7pt dotted var(--fil
 
 /* ------------------------------------------------------------ titres */
 h1, h2, h3, h4 { font-weight: 400; color: var(--rouge); hyphens: manual; text-align: left; }
+section.level1 > h1 { break-before: page; }
 h1 {
-  break-before: page;
   font-size: 19pt; line-height: 1.2;
   font-variant: small-caps; letter-spacing: 0.02em;
   text-align: center;
@@ -150,8 +151,8 @@ blockquote {
   margin: 3mm 0 3.5mm 8mm;
   padding: 0 0 0 3.5mm;
   border-left: 0.6pt solid var(--rouge);
-  font-size: 10.2pt;
-  line-height: 1.32;
+  font-size: 9.7pt;
+  line-height: 1.28;
 }
 blockquote p { text-indent: 0 !important; }
 blockquote p + p { margin-top: 1.6mm; }
@@ -207,8 +208,10 @@ figure.schema.manquant .svgwrap {
 
 /* ------------------------------------------------------------ notes */
 /* mode paged : notes en bas de page */
-.paged .footnote {
+.footnote {
   float: footnote;
+  footnote-policy: line;
+  break-inside: avoid;
   font-size: 8.6pt; line-height: 1.25; text-align: justify; hyphens: auto;
   font-style: normal; font-weight: 400; color: var(--encre); text-indent: 0;
 }
@@ -217,7 +220,7 @@ figure.schema.manquant .svgwrap {
   color: var(--rouge); padding-left: 0.08em;
 }
 .paged .footnote::footnote-marker {
-  content: counter(footnote) ".\00a0"; color: var(--rouge);
+  content: counter(footnote-marker) ".\00a0"; color: var(--rouge);
 }
 .paged section.level1 { counter-reset: footnote; }
 blockquote .footnote { font-size: 8.6pt; }
@@ -234,3 +237,4 @@ blockquote .footnote { font-size: 8.6pt; }
 @media screen {
   .simple body, body.simple { max-width: 165mm; margin: 10mm auto; }
 }
+
