@@ -2,7 +2,7 @@
 """Chaîne de production PDF de l'étude « Le mystère de la Sainte Trinité devant ses objections ».
 
 Étapes :
-  1. concatène dans l'ordre : page de titre, table des matières, ch0 … ch9, appareil
+  1. concatène dans l'ordre : page de titre, table des matières, ch0 … ch10, appareil
      (bibliographie, répertoires…), puis annexes (annexe_*.md) ;
   2. remplace chaque ligne `[[SCHEMA:nom]]` par une figure numérotée (SVG de ../schemas/,
      inséré dans la page) avec légende ; une balise `[[SCHEMA:nom]]` au fil du texte devient
@@ -14,7 +14,7 @@
                                 numéros de page dans la table des matières ;
        --mode simple          : impression Chromium directe, notes en fin de chapitre,
                                 folio par displayHeaderFooter ;
-  6. affiche le compte de pages (corps ch0-ch9 hors annexes, appareil, annexes) et de mots.
+  6. affiche le compte de pages (corps ch0-ch10 hors annexes, appareil, annexes) et de mots.
 
 Les fichiers des chapitres ne sont jamais modifiés : tout se fait sur des copies en mémoire.
 
@@ -65,7 +65,7 @@ def lister(parties):
     fichiers = sorted(glob.glob(os.path.join(parties, "*.md")))
     base = {os.path.basename(f): f for f in fichiers}
     corps, annexes, appareil = [], [], []
-    for n in range(0, 10):
+    for n in range(0, 20):
         cand = [f for b, f in base.items() if re.match(rf"ch{n}(\D.*)?\.md$", b)]
         corps += sorted(cand)
     for b, f in base.items():
@@ -369,7 +369,7 @@ def main():
     print(f"PDF : {a.out}")
     print(f"Figures : {figs.n} ({', '.join(n for _, n in figs.liste)})")
     print("Mots par fichier :", ", ".join(f"{k} {v}" for k, v in stats["mots"].items()))
-    print(f"Mots du corps (ch0-ch9) : {corps_mots}")
+    print(f"Mots du corps (ch0-ch10) : {corps_mots}")
     for k in ("pages_total", "pages_liminaires", "pages_corps", "pages_appareil", "pages_annexes",
               "pages_corps_avec_liminaires"):
         if k in stats:
