@@ -1,6 +1,6 @@
 # 16 — M.-L. Guérard des Lauriers O.P. : métaphysique et Trinité (référence directrice)
 
-Chercheur : métaphysique et théologie trinitaire du P. Michel-Louis Guérard des Lauriers (1898-1988). *(Version 1 — complétée ensuite.)*
+Chercheur : métaphysique et théologie trinitaire du P. Michel-Louis Guérard des Lauriers (1898-1988). *(Version 2 : ajout de l'article RSPT 1940 et des missions dans DF II.)*
 Statuts selon la CHARTE : [L] lu (passage lu en entier dans la source indiquée), [P] partiel, [I] identifié seulement, [A] à obtenir. « OCR » = texte lu sur la couche OCR (non collationné sur image) ; « OCR-col » = OCR dont l'ordre des colonnes ou des notes a dû être reconstitué (leçon à collationner sur image avant citation dans le corps).
 Toutes les citations ci-dessous sont recopiées des fichiers téléchargés (aucune de mémoire). Les traductions françaises de l'italien sont des traductions de travail du chercheur (« trad. de travail »).
 
@@ -11,12 +11,13 @@ Toutes les citations ci-dessous sont recopiées des fichiers téléchargés (auc
 | Sigle | Œuvre | Édition | Lien (texte) | Statut |
 |---|---|---|---|---|
 | **PD** | *La preuve de Dieu et les cinq voies* (« Sanctus Thomas contra atheismum ») | *Divinitas* 10 (1966), fasc. 1 (tiré à part, pp. 1-230 env. + table), Rome, Pontificia Academia Theologica Romana | archive.org : https://archive.org/details/divinitas_1966-02_10_1_1 (texte : https://archive.org/download/divinitas_1966-02_10_1_1/divinitas_1966-02_10_1_1_djvu.txt) ; aussi isidore.co (ci-dessous) | table [L] ; pp. 14-17, 82-89, 148-149, 157-159, 163, 170-173 [L, OCR] ; reste [P] |
-| **DF I / DF II** | *Dimensions de la foi*, 2 t. | Paris, Cerf, 1952 (nihil obstat H.-F. Dondaine, L.-B. Geiger) | isidore.co, dossier : https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/ (« Dimensions de la Foi 1/2_OCR ») | t. I §§ 19-21, pp. 110-116 [L, OCR] ; t. II, Exc. XII « Dieu est Intellection subsistante », pp. 304-309 [L, OCR-col] ; table analytique t. II [L] ; reste [P] |
+| **DF I / DF II** | *Dimensions de la foi*, 2 t. | Paris, Cerf, 1952 (nihil obstat H.-F. Dondaine, L.-B. Geiger) | isidore.co, dossier : https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/ (« Dimensions de la Foi 1/2_OCR ») | t. I §§ 19-21, pp. 110-116 [L, OCR] ; t. II, Exc. XII « Dieu est Intellection subsistante », pp. 304-309 [L, OCR-col] ; t. II, notes du ch. V, p. 211 [L, OCR] (§ 2.12) ; table analytique t. II [L] ; reste [P] |
 | **DR** | « La distinction réelle entre l'essence et l'acte d'être. Note épistémologique » | *Revue thomiste* 59 (1959), pp. 32-78 (pagination donnée par l'auteur, ST p. 455) | même dossier isidore.co | pp. 32, 66-71 [L, OCR] ; reste [P] |
 | **PDA** | *Le péché et la durée de l'Ange* | Collectio philosophica Lateranensis 10, Rome-Paris, Desclée, 1965 | même dossier isidore.co | Avant-propos p. 5 [L, OCR] ; pp. 190-191 [L, OCR] ; reste [P] |
 | **ED I / ED II** | « L'essere e Dio » (I) et (II) (trad. ital. de F. Garrone ; original français non retrouvé) | *Renovatio* 4 (1969), n° 1, pp. 11-37 ; n° 2, pp. 217 sq. | https://archive.org/details/siri-renovatio-1969-04-01 ; https://archive.org/details/siri-renovatio-1969-04-02 | I : pp. 11-14, 28-37 [L, OCR] ; II [P] |
 | **ST** | « La struttura ternaria dell'ente creato » (trad. ital. de M. Caselli ; original français non retrouvé) | *Renovatio* 9 (1974), n° 4, pp. 443-479 (1re partie seulement) | https://archive.org/details/siri-renovatio-1974-09-04 | pp. 443-479 [L, OCR] |
 | **QV** | « Question et vérité » | *Renovatio* 2 (1967), n° 1, pp. 63-94 (renvoi de l'auteur, ED I p. 11 n. 1) | archive.org `siri-renovatio-1967-02-01` | [P] |
+| **MND** | « Le mystère du nombre de Dieu » (signé L.-B. Guérard des Lauriers, o. p.) | *Revue des sciences philosophiques et théologiques* 29 (1940), pp. 59-83 (JSTOR 44410562) | https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/FTQRSXRP/des%20Lauriers%20-%201940%20-%20LE%20MYST%C3%88RE%20DU%20NOMBRE%20DE%20DIEU.pdf | pp. 59-83 [L, texte PDF ; fins de ligne tronquées pp. 60, 66-67, 70-71, 74, 80-82] ; voir § 2.11 |
 | **CdC** | *Cahiers de Cassiciacum* n° 1-6 (1979-1981) | Nice, Association Saint-Herménégilde | https://archive.org/details/cahiers_de_cassiciacum | balayage par mots-clés [P] ; voir § 2.9 |
 
 Bibliographie de l'auteur jusqu'en 1968 : *Divinitas* 12 (1968), pp. I-VI [A] (signalée par https://profidecatholica.canalblog.com/archives/2007/02/17/4038580.html). Étude d'ensemble : L.-M. de Blignières, *Le mystère de l'être. L'approche thomiste de Guérard des Lauriers*, Paris, Vrin, 2007 [A] (c.r. : https://www.persee.fr/doc/phlou_0035-3841_2010_num_108_2_8129_t1_0372_0000_2). Voir aussi le fichier 15.
@@ -195,19 +196,94 @@ ED I (1969), p. 30 [L, OCR ; trad. ital.] :
 
 *Rattachement.* **Ch. 7 § 7.3.5** : appui sur l'expérience mystique (S. Jean de la Croix, S. Thérèse d'Avila, B. Marie de l'Incarnation, cités p. 190) ; perception de la Trinité « une et distincte » dans l'essence de l'âme, par une opération « qui est Dieu Lui-Même ». Il ne tranche pas, dans les pages lues, entre les théories de l'inhabitation.
 
+### 2.11 « Le mystère du nombre de Dieu » (RSPT 1940) : Ordre, Relation, Terme ; « il y a en Dieu distinction et unité » ; « il n'y a pas de nombre en Dieu » (au sens prédicamental)
+
+**Source.** L.-B. Guérard des Lauriers, o. p. (Le Saulchoir, Étiolles), « Le mystère du nombre de Dieu », *Revue des sciences philosophiques et théologiques* 29 (1940), pp. 59-83 (JSTOR, stable URL 44410562). Lu en entier sur la copie PDF (texte JSTOR) : https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/FTQRSXRP/des%20Lauriers%20-%201940%20-%20LE%20MYST%C3%88RE%20DU%20NOMBRE%20DE%20DIEU.pdf — **[L, texte PDF ; plusieurs fins de ligne tronquées au bord droit pp. 60, 66-67, 70-71, 74, 80-82 : « […] » marque ces coupures ; à collationner sur l'image JSTOR avant citation dans le corps]**. C'est le **seul article proprement trinitaire** de l'auteur trouvé à ce jour.
+
+**(a) Point de départ : le nombre, réalité « essentiellement surnaturelle », traité « post factum » — p. 59-60 [L] :**
+
+> « Un lecteur attentif du traité théologique du mystère de la Sainte Trinité - et nous nous référons plus spécialement à celui de saint Thomas - ne peut pas n'être pas frappé du rôle peu organique qu'y jouent les questions de nombre. Il s'agit cependant d'une réalité essentiellement surnaturelle que l'Église, seule maîtresse dans le cas, désigne universellement par le mot « Trinité ». Or ce mot, et le contenu de pensée qu'il évoque, semble n'être pour le théologien qu'une norme régulatrice avec laquelle il faut bien être d'accord, tandis que le sens chrétien attribue généralement à la « regula fidei » et même à son expression une portée beaucoup plus profonde. […] processions et des relations a abouti aux personnes une question reste à régler. Combien y en a-t-il? Le nombre intervient post factum ; il fait normalement figure d'[…] » (p. 59-60).
+
+**(b) Statut épistémologique : une explication, non une démonstration — pp. 61-62 [L, quelques fins de ligne tronquées p. 62] :**
+
+> « « Dieu est nombre, or le nombre est essentiellement relation, ordre, terme. Donc Dieu... » […] Les réflexions que nous proposons ne prétendent nullement à cette valeur démonstrative. Elles valent parce que leurs conclusions sont déjà établies par ailleurs ; elles peuvent simplement contribuer à mettre celles-ci en une plus vive lumière. » (pp. 61-62)
+
+Il distingue (p. 62) le syllogisme qui part de la notion de personne (« il y a en Dieu des P[ersonnes], or la personne possède telle propriété ; donc... ») de celui qui part du donné évangélique (« il existe dans l'essence divine une réalité dési[gnée par] le mot « Père ». Or la notion de père implique form[ellement] tel caractère. Donc... ») : ce dernier « constitue l'unique recours que nous ay[ons pour] affirmer l'existence de la Personne du Père ».
+
+**(c) Le donné évangélique : distinction dans la réciprocité des relations, avant la notion de personne — p. 63 [L] :**
+
+> « Le comment de cette distinction, indiqué d'ailleurs par les mêmes textes, appelle une élaboration beaucoup plus délicate. Mais elle pourrait être conduite sans faire appel à la notion de personne. Formellement, père et fils sont distincts dans la réciprocité de leurs relations, et non pas en tant qu'ils sont deux personnes différentes. Explicitement, les textes évangéliques affirment seulement que c'est à ces distinctions formelles, père-fils, et autres semblables, que l'esprit humain doit se référer pour tenter de s'élever jusqu'aux distinctions qui sont affirmées comme propres à Dieu. Le recours spontané à la notion de personne procure, au travers des difficultés qui lui sont inhérentes, une explicitation qui demeure acquise, fondamentale. Mais on traduit d'une manière plus simple, plus adéquate, plus pure, moins embarrassée d'implications créées le donné évangélique en disant simplement : « il y a en Dieu distinction et unité ». » (p. 63)
+
+**(d) Le nombre comme « ratio numeri », non catégorie — p. 64 [L] ; Dieu Nombre parce que Sagesse, « aucune démonstration » — p. 67 [L] :**
+
+> « Le nombre que nous considérons se trouvera évidemment en équation ontologique avec l'ordre de réalité par ailleurs envisagé, mais il faut y voir la signification formelle du nombre, la « ratio numeri », et non pas telle ou telle catégorie métaphysique du nombre. » (p. 64, avec renvoi à Aristote, *Anal. Post.* II, leç. 1)
+
+> « Concluons encore une fois que Dieu est Nombre, parce qu'il est Sagesse et que la Sagesse est Nombre. Et notons encore une fois qu'en dépit de l'apparence, il n'y a là aucune démonstration, parce que la Sagesse, attribut essentiel, n'implique en aucune façon ni que l'essence divine fasse acte de sagesse vis-à-vis d'elle-même, ni par conséquent que cet exercice introduise avec lui les distinctions qui lui sont concomitantes. Enfin notons que, si la Sagesse est Nombre, il est particulièrement convenable que la Sagesse divine ait fait choix du nombre pour nous révéler le suprême mystère dont elle conserve, dans son Nombre à elle, l'impénétrable secret. » (p. 67)
+
+**(e) Ordre et relation ; accord explicite avec Cajetan ; « opposition dans l'identité » — pp. 72-73 [L] :**
+
+> « C'est toujours dans un ordre que les relations nous sont données. « Specifica ratio relativi consistit in hoc : esse ad aliud proportionale sibi » (Cajetan, Ia Pars, 32, 2 n° 13). L'ordre constitue ce contexte de proportionalité requis pour qu'il y ait relation et non pas seulement diversité. » (p. 72)
+
+> « D'autre part l'élaboration analogique qui conduit des relations à la Relation, assigne pour définition de celle-ci : opposition dans l'identité. Nous ne concevons aisément la relation que jouant entre des termes. En tant qu'ils jouent le rôle de terme, l'un et l'autre terme sont identiques, et cette identité formelle ne peut laisser subsister leur distinction qu'en vertu de […] » (p. 73)
+
+**(f) Intégration des théologies grecque et latine ; « Les termes sont déjà des relations » — p. 75 [L] :**
+
+> « […] d'emblée comme deux concepts s'excluant les désignations d'ailleurs relatives par rapport l'une à l'autre par lesquelles l'évangile suggère de pures distinctions. Les termes sont déjà des relations. La place jouée dans cette théologie par la circumincession le démontre mieux que des mots qui toujours trahissent. » (p. 75)
+
+**(g) Le schéma Principe / Non-Principe et l'« inconvénient symétrique » de la construction classique — pp. 77-78 [L] :**
+
+> « Rien de réel ne correspond au « Non-Principe b » : c'est logiquement seulement que la filiation et la spiration passive s'identifient en tant qu'elles sont « références à ». On notera que, par contre, la construction classique comporte un inconvénient symétrique, puisqu'il faut, a posteriori, ne voir qu'une seule et même réalité dans la génération et la spiration active d'abord distinguées ; on les atteint l'une ou l'autre comme réelles, mais il n'en résulte pas qu'on puisse les conclure réellement distinctes. Tandis que dans le schéma précédent, la filiation et la spiration passive sont d'abord désignées « per modum unius » ; mais la distinction ultérieure a - ß interdit d'accorder réalité à cet un. » (pp. 77-78)
+
+**(g bis) La réalité des quatre relations ne vient que de la Révélation — p. 79 [L] :**
+
+> « Que les quatre relations ainsi explicitées soient effectivement réelles ne peut évidemment, en ce qui concerne le mystère de la Sainte Trinité, résulter de notre enquête, mais seulement de la Révélation. Inutile d'y insister. Indiquons plutôt comment ce qui précède prépare également l'affirmation de la non distinction de R 1 et de R 2. » (p. 79)
+
+**(h) Processions ou nombre : indifférent si la relation reste l'« ultime médium » — p. 80 [L, lignes tronquées] ; le terme comme inclusion — p. 80 [L] :**
+
+> « […] partir des processions ou partir d[u nombre] est indifférent si dans l'un et l'autre cas on retient comme ultime médium rationnel la relation. » (p. 80)
+
+> « […] nous atteindrons le terme comme réel à partir de la relation conçue elle-même comme telle. Or la relation est, nous l'avons vu, opposition dans l'identité, et l'opposition n'est elle-même que l'impossibilité d'effectuer une position (idéale ou réelle) qui n'inclue pas une position (idéale ou réelle) se distinguant d'elle. Au niveau de la relation « secundum se » l'identité dans la distinction n'est rien autre qu'une inclusion […] » (p. 80 ; il précise juste avant que le caractère réel du terme « ne relève évidemment pas de la métaphysique de l'Ordre mais de la Révélation »)
+
+**(i) « Il n'y a pas de nombre en Dieu » ; refus de l'argument de convenance C(n,2) = n ⇒ n = 3 — p. 82, n. 1 [P : fins de ligne tronquées, texte lacunaire] :**
+
+> « (1) Le mot « deux » tout comme le mot « autre » sont tout à fait i[…] à cause de la résonance prédicamentale qu'ils évoquent, mais il semb[le …] d'en éliminer complètement l'usage. A plus forte raison ne do[it-on pas] « compter » les termes. On en trouverait trois. Et on croirait mêm[e …] en faveur du nombre trois une raison de convenance, car si la str[ucture de] l'ordre veut que chaque terme corresponde à l'inclusion de de[ux …] termes, c'est-à-dire à un ensemble de deux autres termes, leur no[mbre …] tel que C n2 = n et partant n = 3. Mais alors il ne s'agit plus du No[mbre de] l'Ordre, immanent à l'Ordre comme tout ce qu'il contient. […] cette convenance n'a pas plus de portée que la représentation. En c[e sens] il n'y a pas de nombre en Dieu. Du trois au Trois il y a le double é[cart …] mode à une ratio et puis d'une ratio à son propre achèvement m[…] manière qui dépasse tout mode. Inutile de souligner que pour ce Tr[ois] l'équation Cn2 = n n'est ni vraie ni fausse, elle n'a plus de sens. » (p. 82, n. 1)
+
+**(j) Conclusion : la théologie du Nombre intègre grecs et latins — p. 83 [L] :**
+
+> « Mais elles se nouent dans le Nombre qui est, lui aussi, Relation, Terme, Ordre, sans qu'il soit possible d'attribuer à aucun de ces éléments une priorité absolue. Pouvons-nous voir là une des raisons qui ont inspiré à la Sagesse divine de faire choix du Nombre pour se révéler? Toujours est-il que la théologie du Nombre intègre avec une égale aisance en accord avec la position grecque, le souci d'un recours très immédiat et surtout très dépouillé aux passages scripturaires, avec les latins, saint Thomas en particulier, l'incomparable assise rationnelle que constitue la Relation. Par contre, cette voie passe à côté de certains aspects : ceux-là surtout que signalent les dénominations évangéliques et qui prendraient en théologie spirituelle une importance prépondérante. Cela, le Nombre ne l'atteint que d'une manière détournée, mais à coup sûr authentique : « Clé du chiffre : veri adoratores ». » (p. 83)
+
+*Lexique.* « *ratio numeri* » : la raison formelle du nombre, distincte du nombre prédicamental (quantité discrète) et du nombre transcendantal. « Ordre » / « Principe d'Ordre » : ensemble de relations sous un critère d'appartenance. « Non-Principe » (b), dédoublé en « a - ß » : ce qui procède, d'abord désigné « per modum unius », puis distingué. « Opposition dans l'identité » : la définition de la Relation obtenue par élaboration analogique. « Inclusion » : le terme comme position qui inclut nécessairement la position distincte (base de la circumincession). « Le trois / le Trois » : le nombre de quantité contre le Nombre de l'Ordre, qui « dépasse tout mode ».
+
+*Rattachement.*
+- **Ch. 1** (compter en Dieu ; « deux », « autre », « trois » ; prédication). La note p. 82 n. 1 donne une règle : ne pas « compter » les termes ; « il n'y a pas de nombre en Dieu » au sens prédicamental. Cela répond à l'objection « trois est un nombre, le nombre est une quantité, il n'y a pas de quantité en Dieu ».
+- **Ch. 6** (« pourquoi trois et non deux ou quatre »). L'argument C(n,2) = n ⇒ n = 3 est explicitement réduit à une convenance « représentative », sans portée démonstrative. L'auteur tient aussi que les quatre relations ne sont réelles que par la Révélation.
+- **Ch. 2-4** (relation, opposition, distinction des personnes). Il pose la relation comme « opposition dans l'identité », avec accord explicite sur la définition de Cajetan (*In Iam*, q. 32, a. 2, n. 13). Il propose le schéma Principe / Non-Principe comme alternative à la construction par les processions, et signale l'« inconvénient symétrique » (génération / spiration active). Les termes sont « déjà des relations ».
+- **Ch. 0** (statut des raisons) : « aucune démonstration » ; « Elles valent parce que leurs conclusions sont déjà établies par ailleurs ».
+- **Ch. 8** (circumincession) : pp. 75, 80-82.
+
+### 2.12 *Dimensions de la foi* : missions — « les « processions temporelles » sont, substantiellement, les « processions éternelles » »
+
+**DF II, Notes du chapitre V, p. 211 (note sur la lumière de foi et le Verbe) [L, OCR]** :
+
+> « Le sujet créé qui a la grâce se distingue de tout autre par le fait qu'il reçoit l'efficience divine adéquatement : c'est-à-dire telle qu'elle est en elle-même, incluant les distinctions constitutives de la Trinité ; le sujet gracié reçoit, simultanément, l'être et la grâce qui demeurent, bien entendu, formellement distincts. On voit que, de ce point de vue qui est celui de la production, on ne doit pas attribuer distinctement au Verbe la lumière de foi. Il est vrai cependant que la personne du Verbe intervient dans cette production distinctement, tout comme le Père et le Saint Esprit interviennent distinctement : parce que les « processions temporelles » sont, substantiellement, les «processions éternelles» ; autrement dit, relativement à un effet substantiellement surnaturel, le Dieu cause est, adéquatement, le Dieu Trinité. Mais, si la lumière de foi est distincte, par exemple de la charité, cela ne tient pas à une référence réelle au Verbe isolément, cela tient à ce que la grâce est spécifiée conformément à la structure intime du mens-sujet : cette structure est, il est vrai, à l'image du Dieu Trinité, et c'est pour cela que le sujet gracié peut recevoir adéquatement une efficience qui inclut les distinctions trinitaires, mais l'économie du mens est en deçà de toute expérience. » — *Dimensions de la foi*, t. II, p. 211 (page déduite des en-têtes « 210 » et « 212 » des pages voisines ; OCR, « ^efficience » corrigé en « l'efficience »).
+
+**DF II, Notes du chapitre V, p. [171], n. 7 [P, OCR-col illisible]** : fragments « (7) Ainsi les relations sont, […] sonnes divines, […] qu'elles […] constituent. » (texte à rétablir sur image ; ne pas citer). Table analytique de DF II : « sont, en Dieu, réellement identiques : Exc. XII, p. 303-310 ; II, 115 ; IV, 128 » [L, OCR].
+
+*Rattachement.* **Ch. 7** (missions et inhabitation ; « opera ad extra indivisa »). La cause d'un effet substantiellement surnaturel est « adéquatement, le Dieu Trinité ». Chaque Personne « intervient distinctement », sans que l'effet créé (la lumière de foi) soit référé « réellement au Verbe isolément ». Cela articule l'indivisibilité de l'efficience et la distinction des processions dans les missions.
+
 ---
 
 ## 3. Rattachement aux chapitres (synthèse)
 
-- **Ch. 0** : PD pp. 14, 87-88, 157-158 ; ED I p. 30.
-- **Ch. 1** : aucun texte lu sur l'axiome ni sur le syllogisme expositoire ; indirectement PD p. 163 (« identité dans l'ordre ontologique, convertibilité dans le champ sémiologique ») et ST p. 474 (refus d'une échelle univoque des distinctions).
-- **Ch. 2** : ST pp. 446-447 ; PD p. 172.
+- **Ch. 0** : PD pp. 14, 87-88, 157-158 ; ED I p. 30 ; MND pp. 61-62, 67 (statut non démonstratif des raisons).
+- **Ch. 1** : MND p. 82 n. 1 (ne pas « compter » les termes ; « il n'y a pas de nombre en Dieu » au sens prédicamental ; « deux », « autre » à éliminer) ; MND p. 63 (« il y a en Dieu distinction et unité ») ; aucun texte lu sur l'axiome ni sur le syllogisme expositoire ; indirectement PD p. 163 (« identité dans l'ordre ontologique, convertibilité dans le champ sémiologique ») et ST p. 474 (refus d'une échelle univoque des distinctions).
+- **Ch. 2** : ST pp. 446-447 ; PD p. 172 ; MND pp. 72-73 (relation = « opposition dans l'identité » ; définition de Cajetan), p. 75 (« Les termes sont déjà des relations »), pp. 77-78 (schéma Principe / Non-Principe).
 - **Ch. 3** : 2.1 (thèse-mère) ; ST p. 445 ; ST pp. 470-474 (typologie).
 - **Ch. 4** : DF I p. 113 ; DF II p. 309 ; ST p. 474 (« L'Un subsistant est Distinct par soi ; c'est là sa perfection » — piste, à titre d'interprétation, pour la *perfection relative* : la distinction comme perfection de l'Un) ; DR pp. 66-71.
 - **Ch. 5** : DF I pp. 110-113 ; DF II p. 309 ; PD pp. 82-89.
-- **Ch. 6** : DF I pp. 112-113 ; DF II p. 309 ; ST p. 447 ; PD pp. 157-158.
-- **Ch. 7** : PD p. 172 n. 90 ; DR pp. 68-71 ; PDA pp. 190-191.
-- **Ch. 8** : DF II p. 309 n. 1 (2 Jn 3 ; Jn 1, 1-2 ; 10, 38 ; 14, 10 ; Ga 4, 6) ; ED I p. 30.
+- **Ch. 6** : DF I pp. 112-113 ; DF II p. 309 ; ST p. 447 ; PD pp. 157-158 ; MND p. 79 (réalité des quatre relations par la seule Révélation), p. 82 n. 1 (C(n,2) = n ⇒ n = 3 : convenance « représentative » seulement).
+- **Ch. 7** : PD p. 172 n. 90 ; DR pp. 68-71 ; PDA pp. 190-191 ; DF II p. 211 (processions temporelles = processions éternelles « substantiellement » ; « le Dieu cause est, adéquatement, le Dieu Trinité »).
+- **Ch. 8** : MND pp. 75, 80-82 (circumincession ; le terme comme « inclusion ») ; DF II p. 309 n. 1 (2 Jn 3 ; Jn 1, 1-2 ; 10, 38 ; 14, 10 ; Ga 4, 6) ; ED I p. 30.
 
 ## 4. Ce qu'il apporte de propre
 
@@ -218,11 +294,17 @@ ED I (1969), p. 30 [L, OCR ; trad. ital.] :
 5. **Similitude = nom intelligible de la relation subsistante** ; **Verbe de Dieu, non du seul Père** ; **Père = fécondité de Dieu subsistant personnellement** (ch. 4-6, 8).
 6. **Opération assomptive propre au Verbe qui « termine sans produire »** (ch. 7 ; à confronter à III, q. 3, a. 4).
 7. **Métaphysique ternaire de l'étant créé** et typologie non univoque des distinctions réelles créées, vestige de l'Un-Distinct (ch. 3, 6).
+8. **Théologie du Nombre (1940)** : relation = « opposition dans l'identité » ; schéma Principe / Non-Principe ; « il n'y a pas de nombre en Dieu » au sens prédicamental ; refus de toute preuve du « trois » ; intégration des voies grecque et latine (ch. 1, 2, 6).
+9. **Missions** : « relativement à un effet substantiellement surnaturel, le Dieu cause est, adéquatement, le Dieu Trinité » (DF II p. 211 ; ch. 7).
 
-Accords/divergences explicites (seulement ce que ses textes disent) : **S. Thomas** — *In I Sent.* d. 14, q. 2, a. 2 ; d. 32, q. 1, a. 3 (PD p. 171 n. 89) ; IIIa, q. 19, a. 1, ad 4 (DR p. 66 n. 3) ; *In Boet. De Trin.* (ED II) ; **Cajetan** — accord sur la structure de la subsistence « par mode de terme », réserve sur la limitation « dans la ligne de l'essence » (DR p. 66 n. 3) ; **Maritain** — accord explicite (« La distinction que nous proposons reprend celle de M. Maritain », DR, p. à relever ≈ 40, renvoyant à « Sur la notion de subsistence », RT 54, 1954, pp. 242-256, et « Sur la doctrine de l'aséité divine », *Mediaeval Studies* 5, 1943) ; **Gilson** — « L'être et Dieu », RT 62 (1962) discuté (ED I p. 28 n. 2) ; critique du « participationnisme » (ED I pp. 11-13). **Aucune** mention de Jean de Saint-Thomas, Billot ou Garrigou-Lagrange sur ces questions dans les pages lues.
+Accords/divergences explicites (seulement ce que ses textes disent) : **S. Thomas** — le traité trinitaire de S. Thomas est jugé « peu organique » quant au nombre, qui y « intervient post factum » (MND pp. 59-60), tout en louant chez les latins « l'incomparable assise rationnelle que constitue la Relation » (MND p. 83) ; *In I Sent.* d. 14, q. 2, a. 2 ; d. 32, q. 1, a. 3 (PD p. 171 n. 89) ; IIIa, q. 19, a. 1, ad 4 (DR p. 66 n. 3) ; *In Boet. De Trin.* (ED II) ; **Cajetan** — accord explicite sur la définition de la relation (« Specifica ratio relativi consistit in hoc : esse ad aliud proportionale sibi », *In Iam*, q. 32, a. 2, n. 13 : MND p. 72) ; accord sur la structure de la subsistence « par mode de terme », réserve sur la limitation « dans la ligne de l'essence » (DR p. 66 n. 3) ; **Maritain** — accord explicite (« La distinction que nous proposons reprend celle de M. Maritain », DR, p. à relever ≈ 40, renvoyant à « Sur la notion de subsistence », RT 54, 1954, pp. 242-256, et « Sur la doctrine de l'aséité divine », *Mediaeval Studies* 5, 1943) ; **Gilson** — « L'être et Dieu », RT 62 (1962) discuté (ED I p. 28 n. 2) ; critique du « participationnisme » (ED I pp. 11-13). **Aucune** mention de Jean de Saint-Thomas, Billot ou Garrigou-Lagrange sur ces questions dans les pages lues.
 
 ## 5. Références citées par lui (à vérifier)
 
+- Cajetan, *In Iam*, q. 32, a. 2, n. 13 — MND p. 72.
+- Aristote, *Anal. Post.* II, 1 (89 b 25 : « eis arithmon thentes ») — MND p. 64 ; DF II notes du ch. IV, p. 170, n. 841.
+- Newman (formule « to and fro ») — MND p. 83 (référence non précisée par l'auteur).
+- Jn 4, 23 (« veri adoratores ») — MND p. 83.
 - S. Thomas, *In I Sent.*, d. 14, q. 2, a. 2 ; d. 32, q. 1, a. 3 — PD p. 171 n. 89.
 - S. Thomas, IIIa, q. 19, a. 1, ad 4 — DR p. 66 n. 3 ; *De Potentia* q. 7 — DR p. 32.
 - S. Thomas, *In Boethii De Trinitate*, q. 5, a. 3 ; q. 1, a. 4 — ED II.
@@ -236,10 +318,11 @@ Accords/divergences explicites (seulement ce que ses textes disent) : **S. Thoma
 
 ## 6. Lacunes
 
-- **Aucun traité trinitaire de GdL** n'a été trouvé. Bibliographie complète (*Divinitas* 12, 1968, pp. I-VI) [A].
+- **Aucun traité trinitaire de GdL** n'a été trouvé ; un seul article proprement trinitaire : MND (RSPT 1940), à collationner sur l'image JSTOR pour les fins de ligne tronquées (surtout p. 82 n. 1). Bibliographie complète (*Divinitas* 12, 1968, pp. I-VI) [A].
 - **Statut de la distinction relation/essence** (virtuelle, formelle, instance d'Auriol) : aucune prise de position explicite trouvée ; ne pas lui en prêter.
 - **Perfection relative ; subsistance absolue / relatives ; existences** : non traitées dans les pages lues.
-- **Missions** : nombreuses occurrences dans DF non dépouillées [P].
+- **Missions** : DF II p. 211 lu ; autres occurrences dans DF non dépouillées [P]. DF II notes du ch. V, p. [171] n. 7 (relations et personnes) illisible en OCR [A sur image].
+- Non obtenus : « Le Saint-Esprit, âme de l'Église » (vers 1948) ; *Le mystère du salut* (*Divinitas* 12, 1968, pp. 375-474) ; « Saint Joseph » (*Sous la bannière*, juillet-août 1986 ; le Verbe « expression subsistante » de toute la Trinité, connu seulement par une traduction anglaise : non cité) [A]. Littérature secondaire non lue : Blignières 2007 ; Contat, *Espíritu* 2013 (dialnet indisponible) ; Marschler, BBKL (PDF OPUS indisponible) [A].
 - **Originaux français** de ED (1969) et ST (1974) [A] ; suite de ST (parties [12], [13], [2], [3]) [A].
 - **Collationnement sur image** : citations sur OCR ; DF II Exc. XII p. 309 en OCR à colonnes entremêlées (ordre reconstitué). Paginations : ST/ED/PD/DF I d'après les en-têtes (sûres) ; PDA p. 5 (déduite de l'en-tête « 6 » de la page suivante).
 - *Cahiers de Cassiciacum* : balayage par mots-clés seulement.
