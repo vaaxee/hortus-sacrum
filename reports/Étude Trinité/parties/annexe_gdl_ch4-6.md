@@ -120,9 +120,13 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 >
 > « Il faut, pour écarter cette erreur, rejeter l'hypothèse fausse dont elle est la conséquence. Il faut par conséquent nier l'assertion H : *La Communication subsistante et en Acte est constitutive de la communication créée dont Elle est la Cause.* […] La « secunda via » ne permet ni d'affirmer en droit comme étant vraie, ni de nier en droit comme étant fausse l'assertion H. Car celle-ci est en dehors du champ d'apodicticité propre à la preuve. Il est faux d'affirmer l'assertion [H] ; puisque, entendue en droit, elle doit être niée en raison de la révélation. Mais il est pareillement erroné d'affirmer en vertu de la preuve que l'assertion [H] est, soit vraie, soit fausse ; parce que la preuve exclut, en vertu de son économie, que H puisse en être une conséquence. On doit ajouter que, fausse en droit, l'assertion H est vraie en fait. Elle est vraie, supposé le fait de la création libre. » (pp. 87-88)
 >
+> (Trad. de l'étude : « secunda via », « deuxième voie ».)
+>
 > « L'Etant par Soi est Communication subsistant en Acte, parce qu'Il est Cause de toute communication dans l'ordre créé. Mais il ne s'en suit pas que l'Etant par Soi cause toute communication en tant qu'Il est Lui-Même Communication. » (p. 88)
 >
 > « La Pensée pensante Se complaisant en Elle-Même, l'Etant par Soi Béatitude subsistante, tel est le sommet atteint par l'esprit humain en chemin vers la Déité. Le croyant peut même se demander si affirmer ces choses n'est pas trop affirmer ; n'est-ce pas déjà découvrir quelque chose de la Sainte Trinité ? Aristote non croyant est, en l'occurrence, rassurant. Dieu est Vie, Béatitude subsistante. Mais, de cela, il faudrait connaître le « comment », pour qu'il fût possible d'en faire le point de départ d'une inférence, si modeste soit-elle, concluant positivement. Or ce « comment », on l'ignore ; parce que ces Attributs [A] sont seulement conclus à partir de la réalité observée [b2], et par la médiation d'une double négation. La « quinta via » n'implique donc positivement quoi que ce soit de la Sainte Trinité ; pas plus que la « secunda via » n'implique positivement quoi que ce soit de la Création active. La possibilité de telles affirmations doit cependant rester « ouverte ». A cet égard, S. Thomas se sépare d'Aristote. » (pp. 157-158)
+>
+> (Trad. de l'étude : « quinta via », « cinquième voie » ; « secunda via », « deuxième voie ».)
 
 *Source et statut :* *La preuve de Dieu et les cinq voies*, pp. 82-83, 87-88, 157-158 ; dossier, note 16, § 2.3, l. 77-87 ; https://archive.org/details/divinitas_1966-02_10_1_1 [L, OCR]. Renvoi : ch. 5, § 5.3.1 ; ch. 6, § 6.2.
 
@@ -155,6 +159,8 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 > « Concluons encore une fois que Dieu est Nombre, parce qu'il est Sagesse et que la Sagesse est Nombre. Et notons encore une fois qu'en dépit de l'apparence, il n'y a là aucune démonstration, parce que la Sagesse, attribut essentiel, n'implique en aucune façon ni que l'essence divine fasse acte de sagesse vis-à-vis d'elle-même, ni par conséquent que cet exercice introduise avec lui les distinctions qui lui sont concomitantes. Enfin notons que, si la Sagesse est Nombre, il est particulièrement convenable que la Sagesse divine ait fait choix du nombre pour nous révéler le suprême mystère dont elle conserve, dans son Nombre à elle, l'impénétrable secret. » (p. 67)
 >
 > « Rien de réel ne correspond au « Non-Principe b » : c'est logiquement seulement que la filiation et la spiration passive s'identifient en tant qu'elles sont « références à ». On notera que, par contre, la construction classique comporte un inconvénient symétrique, puisqu'il faut, a posteriori, ne voir qu'une seule et même réalité dans la génération et la spiration active d'abord distinguées ; on les atteint l'une ou l'autre comme réelles, mais il n'en résulte pas qu'on puisse les conclure réellement distinctes. Tandis que dans le schéma précédent, la filiation et la spiration passive sont d'abord désignées « per modum unius » ; mais la distinction ultérieure a - ß interdit d'accorder réalité à cet un. » (pp. 77-78)
+>
+> (Trad. de l'étude : « par mode d'un seul ».)
 >
 > « Que les quatre relations ainsi explicitées soient effectivement réelles ne peut évidemment, en ce qui concerne le mystère de la Sainte Trinité, résulter de notre enquête, mais seulement de la Révélation. Inutile d'y insister. Indiquons plutôt comment ce qui précède prépare également l'affirmation de la non distinction de R 1 et de R 2. » (p. 79)
 >
@@ -200,6 +206,10 @@ Cette annexe recueille, en entier ou dans leur plus grande longueur disponible, 
 
 > « La charité suppose la Foi, comme le rapport qui est propre à l'amour suppose la relation en laquelle consiste la vérité. L'amour vise en effet à s'achever dans une possession qui requiert la présence de l'aimé dans l'aimant, chacun demeurant soi-même en exerçant l'acte de l'amour. Et comme la présence consiste en une actuation commune, elle requiert, si chacun doit demeurer soi-même, que chacun devienne l'autre sans devenir autre. Or cette condition n'est réalisée, dans l'ordre créé, que par l'esprit et par lui seul. Ainsi la charité requiert, comme en étant la mesure : la Foi *in via*, la vision *in patria*. » (§ 47, p. 12 ; renvoi à *C. G.* III, 40 : « *In cognitione autem fidei, principalitatem habet voluntas* »).
 >
+> (Trad. de l'étude de la citation latine : « dans la connaissance de foi, c'est la volonté qui a le rôle principal ».)
+>
 > « L'acte de l'intelligence, l'« *intus legere* », est relationnel par essence ; il peut, en tant qu'il a objectivement l'économie d'une relation, être assumé dans l'ordre surnaturel… Tandis que l'acte d'aimer est extase et possession ; il s'achève par nature dans l'immanence d'une fruition. Il est impossible qu'un tel acte soit gratuitement assumé dans l'ordre surnaturel, sans que le soit également le principe propre… Dieu Lui-Même ne pourrait communiquer à la volonté un seul acte de charité surnaturelle, sans lui communiquer la disposition du même nom… Ainsi, point d'acte sans habitus. » (p. [56])
+>
+> (Trad. de l'étude : « lire au-dedans ».)
 
 *Source et statut :* *Cahiers de Cassiciacum* n° 3-4 (1980), § 47, p. 12, et § 72, pp. 55-56 ; dossier, note 20, C.1, l. 160, et C.5, l. 189 ; https://archive.org/details/cahiers_de_cassiciacum_3-4 [L, OCR]. Renvoi : ch. 6, § 6.2.
