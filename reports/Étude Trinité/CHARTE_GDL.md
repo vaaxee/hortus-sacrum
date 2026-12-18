@@ -15,7 +15,7 @@ La charte générale (`CHARTE.md`) reste en vigueur. Elle fixe notamment :
 
 ## 1. Sources
 
-Seules les notes `research_notes/Trinité objections corpus scolastique 3/15` à `20` servent de sources pour Guérard des Lauriers (GdL). Les copies locales des textes sont dans `/tmp/claude-0/s/781832737366/scratchpad/gdl/`. On peut les relire pour **élargir une citation déjà repérée** dans les notes, jamais pour en inventer une.
+Seules les notes `research_notes/Trinité objections corpus scolastique 3/15` à `22` servent de sources pour Guérard des Lauriers (GdL). Les notes 21 et 22 (textes retrouvés) renvoient à des copies locales dans `/tmp/claude-0/s/781832737366/scratchpad/gdl/nouveaux_A/` et `nouveaux_B/` ; toute citation qui en est tirée est relue mot pour mot dans le fichier local, contexte compris. Les copies locales des textes sont dans `/tmp/claude-0/s/781832737366/scratchpad/gdl/`. On peut les relire pour **élargir une citation déjà repérée** dans les notes, jamais pour en inventer une.
 
 En cas de désaccord entre les notes :
 - 18 et 19 (lectures intégrales) priment sur 16 ;
@@ -46,7 +46,9 @@ Le **jugement** du chapitre est repris à la lumière de GdL : il dit ce que sa 
   - « Statut inductif » p. 38, qui range « personne = relation » parmi les hypothèses : c'est un statut épistémologique, non une négation ;
   - DF II IV 31, qui range les relations subsistantes parmi les conclusions et non parmi les dogmes ;
   - DF I p. 71, où il emploie Jn 14,28 sans préciser « selon l'humanité ».
-- Attribution douteuse : l'*Analyse du nouveau rite* (1969, S6) est seulement « attribuée ». Ce qui vient de Massia se note « rapporté par Massia ».
+- Attribution établie : l'étude de 1969 dite S6, reproduite en ligne sous le titre « Analyse du nouveau rite de la messe de 1969 », est « L'Ordo Missae », *La Pensée catholique* n° 122 (1969), publiée sans nom d'auteur. GdL en cite un passage comme « ce que nous écrivions en juin 1969 », avec la référence « La Pensée catholique, N° 122, p. 18 » (*Réflexion sur le Novus Ordo Missæ*, Sodalitium, 2019, p. 76 ; la note 22 indique par erreur p. 88). On la cite donc comme texte de GdL, sans la mention « attribué », avec cette preuve en note ; l'autocitation n'établit pas la part d'éventuels collaborateurs (salve-regina.com : « rédigé pour sa plus grande partie » par GdL).
+- *La presenza di Cristo nel sacramento dell'Eucaristia* (1969) est d'A. Bertuletti ; GdL n'en signe que la préface.
+- Ce qui vient de Massia se note « rapporté par Massia ».
 - Les statuts sont repris tels quels des notes : [L, OCR], [L, image], [P], [I], [A]. Pour *Dimensions de la foi*, aucune collation sur image n'a été possible : il faut le dire.
 - Les textes italiens (*Renovatio*, *Breve esame*) se donnent en italien, puis en français. Les traductions faites par l'étude portent la mention « trad. de l'étude ».
 

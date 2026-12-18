@@ -90,7 +90,7 @@ Source : index http://soleil151.free.fr/itineraires/numeros.htm (B/itin_numeros.
 ### 4a. *La Pensée catholique* n° 122 (1969) = « L'ORDO MISSAE » — [L], HTML
 
 - **URL** : http://salve-regina.com/index.php?title=Le_texte_de_promulgation_du_Novus_Ordo_Missae (B/sr_promulgation.txt).
-- **Attribution prouvée** : en 2019, GdL se cite lui-même : « Nous nous permettons de reproduire ce que nous écrivions en juin 1969 : … (La Pensée catholique, N° 122, p. 18) » (*Réflexion*, p. 88). Le passage cité, sur l'épiclèse et le « mode récitatif », figure dans le texte de salve-regina (ligne 210). S6 (note 17) est donc PC 122.
+- **Attribution prouvée** : en 2019, GdL se cite lui-même : « Nous nous permettons de reproduire ce que nous écrivions en juin 1969 : … (La Pensée catholique, N° 122, p. 18) » (*Réflexion*, p. 76 ; p. 84 du PDF, folio lu sur image). Le passage cité, sur l'épiclèse et le « mode récitatif », figure dans le texte de salve-regina (ligne 210). S6 (note 17) est donc PC 122.
 - **Pagination** : seule la p. 18 est connue.
 - **Notes utiles pour l'offrande trinitaire** : Suscipe Sancta Trinitas (origine gallicane), Placeat tibi Sancta Trinitas (Ordo de Ratoldus), Testamentum Domini (« Offerimus tibi … aeterna Trinitas »).
 

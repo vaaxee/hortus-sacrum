@@ -1,6 +1,6 @@
 # Annexe du chapitre 9 — Textes de Guérard des Lauriers
 
-Les textes sont reproduits tels que les notes de recherche 16 à 20 les ont transcrits, dans l'ordre où le chapitre les appelle ; les textes italiens sont suivis de la traduction de l'étude. Les crochets et les « […] » sont ceux des notes. Statuts : [L] lu, [P] partiel ; « OCR » : couche texte non collationnée sur l'image ; « image » : collationné sur l'image de la page ; « HTML » : transcription en ligne non collationnée ; « attribué » : texte dont la paternité n'est pas établie. Chaque pièce indique le fichier de notes et les lignes d'où elle est tirée.
+Les textes sont reproduits tels que les notes de recherche 16 à 22 les ont transcrits (pour les pièces T-9.17 à T-9.20, relus en outre dans les fichiers téléchargés), dans l'ordre où le chapitre les appelle ; les textes italiens sont suivis de la traduction de l'étude. Les crochets et les « […] » sont ceux des notes. Statuts : [L] lu, [P] partiel ; « OCR » : couche texte non collationnée sur l'image ; « image » : collationné sur l'image de la page ; « HTML » : transcription en ligne non collationnée ; « trad. espagnole » : texte connu seulement en traduction, l'original français n'ayant pas été retrouvé. Chaque pièce indique le fichier de notes et les lignes d'où elle est tirée.
 
 ### T-9.1 — La Trinité inaccessible au fait et à l'explication ; *totum non totaliter* (*Dimensions de la foi*, 1952)
 
@@ -236,7 +236,7 @@ Source : `16_GdL_metaphysique_trinite.md`, l. 167; `17_GdL_sacrifice.md`, l. 149
 
 Source : `17_GdL_sacrifice.md`, l. 29-51. Lien : http://virgo-maria.org/articles_HTML/2007/007_2007/VM-2007-07-10/Reflexions_NOM_Mgr_Guerard_1977.htm. Statut : [L, HTML non collationné].
 
-### T-9.15 — À qui le sacrifice est offert : « à toute la Trinité, *Deo* » (1955, 1969)
+### T-9.15 — À qui le sacrifice est offert : « à toute la Trinité, *Deo* » (1955, 1969 : *Breve esame* et « L'Ordo Missae »)
 
 > « En cela, qui se tient *ex parte objecti*, la volonté humaine du Christ n'est pas autonomie : elle ne peut, quant aux objets qu'elle poursuit, qu'être conforme à la volonté ou Sagesse divine : Sagesse du Père, du Fils, du Saint Esprit opérant dans le Christ par mode de causalité efficiente, Sagesse du Verbe opérant distinctement par mode de causalité formelle et exemplaire. Mais cette non-autonomie *ex parte objecti* n'ôte pas que le Christ est éminemment libre en tant qu'il exerce, au service de Dieu le Père, une activité humaine : liberté de choix, puisqu'il se soumet librement […], et par amour ; liberté de spontanéité, puisque celle-ci est portée habituellement dans le Christ à une mesure suprahumaine, en vertu de la motion constante des dons […]. C'est Dieu […] ou l'Esprit-Saint (6°) qui ont l'initiative du décret de Rédemption. Cela n'ôte pas que Jésus agisse librement […] ; et c'est ce qu'exprime éminemment le fait que le Christ s'offre lui-même : le vouloir humain étant parfaitement conforme (*ex parte objecti voluntatis*) au vouloir divin, on peut attribuer au vouloir humain le fait que le Christ s'offre comme homme à toute la Trinité, *Deo*, bien que, lorsque le Christ parle lui-même, il réfère d'ordinaire cette offrande au Père, parce qu'il est Fils. On voit ici que c'est l'absence d'autonomie qui fonde dans le Christ la plénitude de la liberté. Aucune créature en effet ne peut disposer d'elle-même, de sa vie et de son être. En tant qu'« elle est quelque chose de créé », l'Humanité sainte du Christ n'a pas qualité pour s'offrir ; […] Cependant le Christ s'offre lui-même, et cela activement même en tant qu'homme, par la médiation de son vouloir divin auquel le vouloir humain se conforme, et pour autant s'identifie *ex parte objecti*. »
 >
@@ -248,11 +248,15 @@ Source : `17_GdL_sacrifice.md`, l. 29-51. Lien : http://virgo-maria.org/articles
 >
 > « « Le prêtre célébrant [...] s'associe le peuple pour offrir le sacrifice par le Christ dans l'Esprit Saint à Dieu le Père » (n. 60), au lieu d'associer le peuple au Christ qui s'offre lui-même « par l'Esprit Saint à Dieu le Père ». » (trad. de l'étude)
 >
-> « C'est à Dieu Lui-Même qu'est offert le Sacrifice : « Suscipe Sancta Trinitas. » C'est Dieu Lui-Même qui agrée le Sacrifice : « Placeat Tibi Sancta Trinitas. » C'est l'adoration de Dieu Lui-Même, Un et Trine, qui constitue la fin suprême du Sacrifice : « adoretur Aequalitas ». Tout cela n'a de sens et de réalité qu'au point de vue de Dieu. [...] Le Sacrifice de Jésus, tout comme la Parole, tout comme la foi, va de Dieu à Dieu en passant par l'homme. La synaxe va de l'homme à l'homme en passant par Dieu. [...] Quant à atteindre Dieu en Lui-Même, le vrai Dieu, Celui qui témoigne de Sa propre Nature en Se sacrifiant par Amour, cela la synaxe y échoue. [...] S'adresser à TRINITÉ se savoir agréé de TRINITÉ, adorer TRINITÉ, tout cela est pour l'homme préoccupé de soi seul hors portée. » — S6 [L, attribué]
+> « Le Sacrifice de la Messe est, comme tout sacrifice de la religion naturelle, offert à Dieu. Mais, conformément à l'ordre révélé par le Verbe incarné, le Sacrifice de la Messe est offert à la très Sainte Trinité distinctement à la Personne du Père car tout l'être du Fils est d'« être du Père ». » — S6 [L, HTML]
+>
+> « C'est à Dieu Lui-Même qu'est offert le Sacrifice : « Suscipe Sancta Trinitas. » C'est Dieu Lui-Même qui agrée le Sacrifice : « Placeat Tibi Sancta Trinitas. » C'est l'adoration de Dieu Lui-Même, Un et Trine, qui constitue la fin suprême du Sacrifice : « adoretur Aequalitas ». Tout cela n'a de sens et de réalité qu'au point de vue de Dieu. [...] Le Sacrifice de Jésus, tout comme la Parole, tout comme la foi, va de Dieu à Dieu en passant par l'homme. La synaxe va de l'homme à l'homme en passant par Dieu. [...] Quant à atteindre Dieu en Lui-Même, le vrai Dieu, Celui qui témoigne de Sa propre Nature en Se sacrifiant par Amour, cela la synaxe y échoue. [...] S'adresser à TRINITÉ se savoir agréé de TRINITÉ, adorer TRINITÉ, tout cela est pour l'homme préoccupé de soi seul hors portée. » — S6 [L, HTML]
 
 La traduction française du passage du *Breve esame* (III) est celle des notes ; la mention « (trad. du chercheur) » des notes vaut « trad. de l'étude ».
 
-Source : `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 272; `17_GdL_sacrifice.md`, l. 202-216. Lien : RT 1955 : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP ») ; S3 : PDF gianfrancobertagni.it (lien complet, note 17, l. 17) ; S6 : https://www.regence-christ-roi.fr/doctrine-et-histoire/analyse-du-nouveau-rite-de-la-messe-de-1969-sous-la-direction-du-p%C3%A8re-gu%C3%A9rard-des-lauriers. Statut : RT 1955, pp. 503-504 [P, OCR] ; *Breve esame*, III, pp. 17-18 et V, p. 23 [L, OCR ; rédaction italienne de V. C. Guerrini sur notes de l'auteur] ; *Analyse* de 1969 [L, HTML ; attribué].
+S6 = « L'Ordo Missae », *La Pensée catholique* 122 (1969), publié sans nom d'auteur ; l'auteur en cite un passage comme sien dans la *Réflexion sur le Novus Ordo Missæ* (2019), p. 76 (voir T-9.18).
+
+Source : `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 272 ; `17_GdL_sacrifice.md`, l. 202-216 ; `22_GdL_textes_retrouves_B.md`, § 4a ; S6 relu dans `nouveaux_B/sr_promulgation.txt`, l. 41. Lien : RT 1955 : https://isidore.co/misc/ (dossier ITOPL_OCR-layer-only, « Des Lauriers, OP ») ; S3 : PDF gianfrancobertagni.it (lien complet, note 17, l. 17) ; S6 : https://www.regence-christ-roi.fr/doctrine-et-histoire/analyse-du-nouveau-rite-de-la-messe-de-1969-sous-la-direction-du-p%C3%A8re-gu%C3%A9rard-des-lauriers ; http://salve-regina.com/index.php?title=Le_texte_de_promulgation_du_Novus_Ordo_Missae. Statut : RT 1955, pp. 503-504 [P, OCR] ; *Breve esame*, III, pp. 17-18 et V, p. 23 [L, OCR ; rédaction italienne de V. C. Guerrini sur notes de l'auteur] ; « L'Ordo Missae » (1969) [L, HTML non collationné ; pagination de l'imprimé inconnue, sauf p. 18].
 
 ### T-9.16 — Anaphore, Satisfaction, agrément *ratione Personæ*, *terminatio* (« Marie est co-Rédemptrice », 1974)
 
@@ -279,3 +283,105 @@ Source : `20_GdL_cassiciacum_mariologie_sacrifice.md`, l. 272; `17_GdL_sacrifice
 Références : S4, [21] 3, [221], [33] 1, [231] 1, [232], [233] 1, [322] 3, [322] 1. Leçons douteuses de la transcription : « Matth. VII, 5 » pour le « Fils bien-aimé », « Jo. III, 55 » pour 3, 35.
 
 Source : `17_GdL_sacrifice.md`, l. 117-155. Lien : https://www.caritasveritatis.com/marieestco-redemptrice. Statut : [L, HTML non collationné ; paragraphes numérotés de l'auteur].
+
+### T-9.17 — Le Verbe de Dieu, « expression subsistante de Toute la Très Sainte Trinité » (« Saint Joseph », 1986)
+
+> « Le Verbe de Dieu(34) étant Ce en Qui tout est créé, il convient que ce qui Le concerne Lui-Même, se trouve manifesté en celles des créatures qui sont les plus proches de Lui. Or le Verbe est le Fils engendré par le Père(35), Lui-Même subsistant en l'Essence-Trine qui est Amour. Et, en vertu de cette Génération éternelle, le Verbe est, par Lui-même, subsistant dans la même Essence Trine qui est Amour, le Verbe de Dieu. Voilà donc trois choses, qui sont un, et que cependant la précision exige de distinguer :
+>
+> a) Le Verbe en la Génération éternelle, laquelle est Communication de la Nature divine [ Être, Vie, Lumière, Amour... ](36) ; qui est comparable à la *prolation* du verbe mental.
+>
+> b) Le Verbe en Lui-Même, subsistant dans l'Essence-Trine qui est Amour ; et qui est comparable au verbe mental *proféré*, non à la prolation, mais au TERME qui termine cette prolation.
+>
+> c) Le Verbe en tant qu'Il est le Verbe de *Dieu*, c'est-à-dire l'expression subsistante de Toute la Très Sainte Trinité ; et Marie est comparable, à cet égard, au verbe mental exprimant la réalité qui est saisie par l'intelligence dans ce verbe qu'elle profère.
+>
+> Cela étant rappelé, l'analogie du verbe mental induit la triple portée que voici.
+>
+> 1. La troisième modalité, savoir le verbe—expression (c), est la seule qui n'implique aucune imperfection. Car l'existence même du verbe, la prolation que DOIT en faire, pour pouvoir comprendre, l'intelligence créée, tiennent, pour celle-ci, à une congénitale imperfection, savoir de n'être pas Acte pur, et de requérir par conséquent *actuation*.
+>
+> La troisième modalité [ verbe—expression ] est donc, si l'on peut dire, dans l'analogie du verbe mental, la part propre du Verbe Lui-Même. Il procède, Lui, non en raison d'une nécessité inhérente à l'imperfection de la nature, mais dans la vie et dans la liberté ; Son nom à lui est VERBE DE DIEU expression subséquente et parfaite de TOUT DIEU QUI EST AMOUR. A cet égard, aucun verbe créé n'est comparable au VERBE DE DIEU.
+>
+> 2. Les deux premières modalités du verbe mental, auxquelles est inhérente la radicale inperfection qui affecte… pour proclamer la Gloire de Dieu, tout le créé, sont donc, la troisième étant, on vient de l'observer, « réservée », les deux premières modalités donc, sont à partager entre les deux créatures, entre toutes, privilégiées.
+>
+> Le Verbe est engendré, « Il est dans le Sein du Père(37). A Celle qui l'engendre humainement, Il donne en partage ce qu'implique Sa propre Génération. Son Nom à Elle est CONCEPTION(38)
+>
+> Le Verbe est Parole DITE, Parole proférée, TERME de la *Dictio* ; et non pas « dictio » : en ce sens, Il est Silence. A celui qui sur terre l'accueillit dans l'héroïcité du silence mental, le Verbe donne en partage ce qu'implique Son propre mode de subsister. Son Nom à lui, Joseph, est SILENCE. »
+>
+> n. 34 : « Le Verbe est dit par le Père. Cependant : "Son nom se dit 'le Verbe de Dieu' [ Verbe de Dieu et non Verbe du Père ; parce qu'il est Expression de TOUT DIEU, de l'UN-TRINE ]" (Apoc XIX.13). »
+>
+> n. 36 : « "Ce qui a été fait, en lui, est Vie ; et la Vie est la lumière des hommes" (Jn I.3-4). La Vie est lumière, parce que cette Vie-là est au Principe (Jn I.2) ; et parce que, pour toute chose, la lumière découle du principe. »
+
+Références : « Saint Joseph Saint par excellence, Saint du Silence », *Sous la bannière* n° 6 (juillet-août 1986), p. 6 (corps) et p. 9 (notes). Les guillemets de second niveau de la n. 34 sont ceux de l'imprimé ; « inperfection » est la leçon de l'imprimé ; « accueillit » corrige la coquille de l'OCR (« accucillit »).
+
+Source : `21_GdL_textes_retrouves_A.md`, § 8 ; `22_GdL_textes_retrouves_B.md`, § 4e ; relu dans `nouveaux_B/slb06_saint_joseph.txt`, l. 445-519 et 895-898, et sur l'image des pp. 6 et 9 (pp. 3 et 6 du PDF). Lien : https://archive.org/details/sous-la-banniere-n.-06-juillet-aout-1986-mgr-guerard-des-lauriers-saint-joseph. Statut : [L, OCR ; passages cités relus sur l'image].
+
+### T-9.18 — *Réflexion sur le Novus Ordo Missæ* (inédit, Sodalitium, 2019) : autocitation de 1969 ; Trinité, Verbe, oblation
+
+> « Nous nous permettons de reproduire ce que nous écrivions en juin 1969 : "L'épiclèse étant présentée comme l'ensemble des "invocations particulières par lesquelles l'Eglise invoque la vertu divine, en sorte que les dons offerts (oblata) par les hommes soient consacrés, c'est-à-dire soient changés dans le Corps et dans le Sang du Christ" (*ibid.* c), il faut entendre que la partie principale de l'épiclèse c'est la Narratio institutionis. Dès lors le texte de l'Ecriture, qui est repris à la lettre, a la portée d'une "narratio" ; le n.o.m. déclare donc explicitement que les paroles censées chargées d'une "vertu divine" sont prononcées selon le mode récitatif. De cette manière, cette "Sainte Cène" peut être admise même par ceux qui ne croient pas à la Présence réelle. Des protestants anglais, dont nous taisons les noms par discrétion, l'ont spontanément observé, prévenant ainsi les déclarations du Prieur de Taizé" (*La Pensée catholique*, N° 122, p. 18). » — p. 76 [P, image]
+>
+> « L'Humanité du Christ est, d'une part, produite quant au corps par la Sainte Vierge, et créée quant à l'âme par "Toute Trinité" ; elle subsiste d'autre part en vertu de l'opération assomptive terminalement exercée par la Personne du Verbe Incréé. Le rapport qui existe entre l'Humanité assumée et la Personne qui assume, peut être désigné comme étant : dans l'Humanité, une ordination transcendentale au Verbe Incréé ; dans le Verbe Incréé, un *Respectus* vers l'Humanité assumée. Ce *respectus* n'est pas une relation réelle ; mais il est, formellement et mystérieusement, ce qui constitue la réalité propre de l'Humanité assumée. Ce *Respectus* est ontologiquement intime au Christ, puisqu'il consiste pour ainsi dire en la dérivation de la Divinité dans l'Humanité. » — p. 143 [P, image]
+>
+> « Le Verbe Incréé assume une nature humaine qu'Il rend toute relative à Lui, et dont Il est le *terminari*.
+>
+> Il n'exerce cependant le *Respectus* personnel qui assure l'un et l'autre que concomitamment à l'acquiescement libre que l'Esprit suscite en Marie. En sorte que c'est la *même* entité créée qui, d'une part, en tant qu'elle est produite par Marie, est la condition pour que le *Respectus* soit exercé ; et qui, d'autre part, en tant qu'elle est assumée, mesure l'effet du *Respectus* qui la fait subsister.
+>
+> Le Verbe incarné est Rédempteur, en tant que, Prêtre et Victime, Il accomplit, de Soi-Même, une Oblation qui est nécessairement agréée. Le Verbe incarné, en Acte d'oblation, communique à Marie d'être toute relative à Lui ; et, à l'acte de Marie, d'avoir ainsi le *terminari*. Et comme le Rédempteur est uniment Prêtre et Victime, Il constitue ainsi Marie uniment co-Rédemptrice en Lui qui S'offre, et "mirabiliori modo Redempta" en Lui qui est Oblation agréée. » — p. 168 [P, image]
+>
+> « […] puisqu'il n'est dans l'ordre créé aucune finalité à laquelle puisse être subordonnée celle qui consiste à offrir à la très Sainte Trinité l'Oblation même du Verbe incarné. » — p. 289 [P, image]
+>
+> « "Entrer dans le royaume des cieux", c'est en effet devenir fils dans le Fils ; et c'est être en Lui, en acte d'oblation. C'est donc, effectivement, dire : "Seigneur, Seigneur", mais à la manière dont l'exprime Celui dont le Nom est "Verbe de Dieu" (Apoc. 19.13).
+>
+> Or le Verbe, qui est Vérité (Jean 14.6) en procédant du Père, spire l'Amour en aimant le Père (Jean 14.38) et en étant aimé du Père (Jean 5.20).
+>
+> Dire : "Seigneur, Seigneur", à la manière dont l'exprime le Verbe de Dieu, c'est donc le proférer, uniment dans la Lumière de la Vérité et dans la spiration de l'Amour ; et, partant, dans l'identité de vouloir qui est, en acte, l'expression de l'amour. » — p. 292 [P, image]
+>
+> « S'il est un acte qui puisse et doive assurer la véritable liberté, c'est bien l'oblation du Sacrifice qui est certainement agréé : "libertas qua liberavit nos Christus" (Gal. 4.31). […] Le seul fait de supposer que puisse être posé, au cours de la célébration et intrinsèquement à la célébration, un acte de libre arbitre ayant pour objet *le rite même qui est cependant en droit la norme da la célébration*, ce seul fait donc est insolite et aberrant ; il est, dans l'ordre sacré, une monstruosité. Car seule a droit de cité, au sein du Sacrifice qui est Saint, la liberté qui est parfaitement conforme à ce qu'en exige la nature, liberté que communique l'Esprit-Saint qui est l'Esprit de Vérité ; tandis que la liberté de choix est seulement le prodrome ou la dégradation de la véritable liberté. » — p. 306 [P, OCR ; à partir de « Le seul fait », relu sur l'image]
+>
+> « 34. Concluons. La mémoire, l'intelligence, la volonté, sont à l'image de Dieu qui est Simple, "unité" ouverte au "distinct". […] Et c'est par la structure au point de vue métaphysique que se différencient la saisie intelligible et l'appréhension volontaire. La seconde est fondée sur la première. Car deux termes ne peuvent être immanents l'un à l'autre que dans la mesure où ils sont, selon l'être même, relatifs l'un à l'autre.
+>
+> On ne pourrait parfaitement, et uniment, comprendre et le "distinct" et l'"un" entre l'intelligence et la volonté, qu'en les considérant dans leur Cause, c'est-à-dire dans le Mystère de TRINITE. L'Identité incréée entre la Relationalité et l'Aséité, se réfracte, dans le mens-image, en ce rapport originel que soutiennent entre elles l'intelligence et la volonté. De même que l'Aséité est, pour chacun des Trois, l'Immanence de Chacun en Chacun, en vertu de la Relationalité qui est co-essentielle à Toute Trinité ; ainsi la mutuelle immanence de l'aimant et de l'aimé, qui ressortit à la volonté, est-elle entée dans la relationalité qui est enclose dans l'intelligibilité. » — p. 320 [P, image]
+
+Références : *Réflexion sur le Novus Ordo Missæ*, Verrua Savoia, Centro librario Sodalitium, 2019 (lettre-préface de Mgr Lefebvre, Écône, 2 février 1977 ; préface de F. Ricossa, 4 août 2019), pp. 76, 143, 168, 289, 292, 306, 320. Page imprimée = page du PDF moins 8 (folios « 76 » et « 320 » lus sur l'image). Leçons de l'imprimé conservées : « Jean 14.38 », « norme da la célébration », « Gal. 4.31 ».
+
+Source : `22_GdL_textes_retrouves_B.md`, §§ 4a-4b ; relu dans `nouveaux_B/reflexion_NOM.txt` (l. 4180-4196 pour la p. 76), dans les OCR de `ocrwork/refl/` (p0151, p0176, p0297, p0300, p0314, p0328) et sur l'image des pages du PDF 84, 151, 176, 297, 300, 314, 328. Lien : https://lib.undercaffeinated.xyz/get/pdf/9292. Statut : [P, lecture ciblée ; passages cités relus sur l'image].
+
+### T-9.19 — « Christus novum instituit Pascha… » (1980) : le Christ Prêtre et Victime ; le sacrifice offert à Dieu
+
+> « Or cette nomenclature est hypothéquée de deux omissions. Car, outre les cinq "dogmes fondamentaux" énoncés par Mgr Lefebvre, le Concile de Trente stipule deux autres données dogmatiques non moins "fondamentales". Elles sont même principales, en ce sens qu'elles ont valeur de principe par rapport à toutes les autres, en l'acte du Sacrifice. D'une part, c'est le Christ qui S'offre Lui-Même ; c'est Lui qui est, non seulement "la Victime", mais d'abord "Le Prêtre" ; "[Ipse] semetipsum obtulit" (Heb IX.14), et cela à la Messe comme à la Croix. D'autre part, à la Messe, le Christ renouvelle Son Sacrifice dans l'ordre sacramentel, "dans l'intimation de l'Église" : AB ECCLESIA. » — p. 3 [L, OCR]
+>
+> « 1. "Le Christ institua la Pâque nouvelle, Se [constituant] Lui-Même comme devant être immolé sous des signes visibles, par les prêtres, dans l'intimation de l'Eglise".
+>
+> Le Sacrifice, dont le Christ est le Prêtre et la Victime, est offert par les prêtres validement ordonnés dans l'Église ; mais il est impéré par l'Église : "Christus.. se ipsum AB ECCLESIA immolandum". » — p. 3 [L, OCR]
+>
+> « Le Sacrifice étant offert à Dieu, il en résulte que Dieu instaure gracieusement un rapport nouveau entre Lui-Même et celui qui offre le sacrifice. Considéré "avec l'œil de Dieu", ce rapport fonde l'imputation, et de soi l'application, d'un fruit surnaturel. Cette imputation gratuite est consécutive à la satisfaction que Dieu reçoit du sacrifice ; et cette "application" constitue, venant de Dieu, la grâce de la rédemption. Considéré comme étant inhérent à celui qui offre le sacrifice, ce même rapport, nouvellement instauré par Dieu, fonde l'attribution d'un mérite. Telles sont d'ailleurs, selon S. Thomas (3a pars, q48), les quatre modalités selon lesquelles la passion du Christ a été consommée : "per modum meriti", "per modum satisfactionis", "per modum redemptionis", "per modum sacrificii". » — p. 4 [L, OCR]
+>
+> « Tout membre du Christ, posant un acte de charité, mérite "de condigno" pour soi-même. Le Christ mérite "de condigno", pour Lui-Même et pour chacun de Ses membres ; car nul ne mérite qu'en étant enté dans le Christ : en sorte que le de condigno, qui concerne formellement le rapport que soutient l'acte avec la personne qui le pose, concerne ipso facto et primordialement le rapport que soutient ce même acte avec le Christ Lui-Même. » — p. 4 [L, OCR]
+>
+> « Le Sacrifice de la Messe est en effet propitiatoire. […] Le Te igitur exprimant l'oblation et implorant l'agrément, il doit donc mentionner quels sont les sujets à qui, en droit de par la nature du Sacrifice, le fruit surnaturel concomitant à l'agrément divin est nécessairement communiqué. » — p. 6 [L, OCR]
+>
+> Traduction allemande : « Da das Opfer Gott dargebracht wird, ergibt sich daraus als Folge, daß Gott zwischen sich und der Person, die das Opfer darbringt, eine neue gnadenhafte Beziehung aufnimmt. » — *Einsicht* X, n° 3 (1980) [L, OCR]
+
+Références : original français daté « En la fête de la Pentecôte, 25/05/1980 », « édition en français, août 1980 », réimprimé dans *Sous la bannière*, supplément au n° 11 (mai-juin 1987), « La question dite de l'"una cum" », pp. 3, 4, 6 (page du PDF = page imprimée, d'après les folios 3 et 8). Coquilles évidentes de l'OCR corrigées (« Dicu », « gracicuscment », « snérite », « 32 pars », « cordigno », « Päâque », « “ ans » pour « dans ») d'après le contexte et la traduction allemande. Traduction allemande de P. Schoonbroodt : *Einsicht* X, n° 3 (septembre 1980), pp. 93-98, et n° 4 (octobre 1980), pp. 164-183.
+
+Source : `21_GdL_textes_retrouves_A.md`, § 5 ; `22_GdL_textes_retrouves_B.md`, §§ 5b-c ; relu dans `nouveaux_A/GdL_Christus_novum_FR_SLB11suppl_OCR.txt`, l. 40-52, 95-106, 230-253, 283-290, dans `nouveaux_B/slb11_una_cum.pdf` (couche texte, pp. 3, 4, 6) et dans `nouveaux_A/einsicht/GdL_Christus_novum_Einsicht1980_de_OCR.txt`, l. 212-214. Liens : https://archive.org/details/sous-la-banniere-n.-11-mai-juin-1987-supplement-mgr-guerard-des-lauriers-la-ques ; https://archive.org/details/5-revista-einsich. Statut : [L, OCR].
+
+### T-9.20 — *La concelebración* (déclaration de 1972, trad. espagnole, 1979) : sacrifice « para la Gloria del Padre » et « Gloria para la TRINIDAD »
+
+> *Pero, mientras el valor meritorio depende del "contenido" del acto y de la calidad del Oferente, el valor latréutico está ligado a la manera de ofrecer. Ello está mostrado claramente, e incluso revelado, en el Sacrificio de la Cruz. En efecto, si Cristo es el Objeto de la complacencia del Padre, es porque, sacrificándose, cumple un acto perfecto y terminado, incluso humanamente: "Por eso mi Padre me ama, porque doy mi alma [mi vida] para tomarla otra vez. Nadie me la quita, sino que yo la doy por mí mismo. Y tengo el poder de darla y tengo el poder de retomarla otra vez" (Juan 10,17-18).* — pp. 32-33 [P, OCR ; p. 33 image]
+>
+> « Mais, tandis que la valeur méritoire dépend du « contenu » de l'acte et de la qualité de l'Offrant, la valeur latreutique est liée à la manière d'offrir. Cela est montré clairement, et même révélé, dans le Sacrifice de la Croix. En effet, si le Christ est l'Objet de la complaisance du Père, c'est parce que, en se sacrifiant, il accomplit un acte parfait et terminé, même humainement : « C'est pour cela que mon Père m'aime, parce que je donne mon âme [ma vie] pour la reprendre. Personne ne me l'ôte, mais je la donne de moi-même. Et j'ai le pouvoir de la donner et j'ai le pouvoir de la reprendre » (Jean 10, 17-18). » (trad. de l'étude)
+>
+> *Si Cristo tiene poder sobre Su propia Humanidad porque Él es Dios, el ejercicio de ese poder está especificado por un objeto preciso, a saber, la oblación de la vida. Cristo, porque Él es Dios, puede, incluso humanamente, ofrecer totalmente esta vida que es Su vida. […] Es pues porque Cristo realiza y termina el acto, cuya intención Él lleva en Sí Mismo, a la vez divina y humanamente, en una materia que Le está expresamente apropiada en el ejercicio mismo de este acto, es por ello, pues, que Cristo es "amado por el Padre" y que, por consiguiente, Su Sacrificio es para la Gloria del Padre.* — p. 33 [P, image]
+>
+> « Si le Christ a pouvoir sur sa propre Humanité parce qu'il est Dieu, l'exercice de ce pouvoir est spécifié par un objet précis, à savoir l'oblation de la vie. Le Christ, parce qu'il est Dieu, peut, même humainement, offrir totalement cette vie qui est Sa vie. […] C'est donc parce que le Christ réalise et termine l'acte, dont il porte l'intention en Lui-Même, à la fois divinement et humainement, dans une matière qui Lui est expressément appropriée dans l'exercice même de cet acte, c'est pour cela, donc, que le Christ est « aimé du Père » et que, par conséquent, Son Sacrifice est pour la Gloire du Père. » (trad. de l'étude)
+>
+> *La celebración individual del Sacrificio de la Misa no está solamente en íntima armonía con la realización misma del Sacrificio que Cristo ofreció a Dios Su Padre de Su propia Humanidad; está igualmente fundada sobre el hecho de que el Sacrificio de la Misa es un "memorial" siempre actual, destinado a cubrir toda la extensión de la temporalidad.* — p. 37 [P, OCR]
+>
+> « La célébration individuelle du Sacrifice de la Messe n'est pas seulement en intime harmonie avec la réalisation même du Sacrifice que le Christ offrit à Dieu son Père de sa propre Humanité ; elle est également fondée sur le fait que le Sacrifice de la Messe est un « mémorial » toujours actuel, destiné à couvrir toute l'étendue de la temporalité. » (trad. de l'étude)
+>
+> *El sacerdote que verdaderamente es sacerdote arde ante todo del deseo de actuar totalmente, allí donde se encuentre en el espacio-tiempo, el Sacrificio de Jesús, que es Gloria para la TRINIDAD eternamente.* — p. 38 [P, OCR]
+>
+> « Le prêtre qui est vraiment prêtre brûle avant tout du désir d'actuer totalement, là où il se trouve dans l'espace-temps, le Sacrifice de Jésus, qui est Gloire pour la TRINITÉ éternellement. » (trad. de l'étude)
+
+Références : « La práctica de la concelebración, ¿"renovación" o subversión? », déclaration à la réunion sacerdotale du 7 août 1972, dans *La concelebración*, trad. G. Corbi, Buenos Aires, Iction, 1979, pp. 32-33, 37, 38 (page imprimée = page du PDF plus 10 ; folio « 33 » lu sur l'image). Original français : *Forts dans la Foi*, supplément au n° 26 [A]. Les espaces parasites de l'OCR (« m e », « e s ») sont supprimés.
+
+Source : `22_GdL_textes_retrouves_B.md`, § 5d ; relu dans `nouveaux_B/concelebracion.txt`, l. 498-520, 655-672, 700-710, dans la couche texte des pp. 22, 27, 28 du PDF et sur l'image de la p. 23 du PDF. Lien : https://lib.undercaffeinated.xyz/get/pdf/7386. Statut : [P ; trad. espagnole ; trad. de l'étude].

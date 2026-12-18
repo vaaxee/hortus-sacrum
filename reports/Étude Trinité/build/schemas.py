@@ -920,7 +920,7 @@ def gdl_sacrifice():
     """Commentaire SCHEMA gdl_sacrifice de ch9.md (§ 9.6) ; note 20. Sigles du commentaire :
     S1 = « L'Offertoire de la Messe et le Nouvel Ordo Missæ » ; S3 = Breve esame critico (1969) ;
     S4 = « Marie est co-Rédemptrice », La Pensée catholique 152 (1974) ; S6 = Analyse du nouveau
-    rite de la messe de 1969 (attribuée) ; RT 1955 = « L'Immaculée-Conception, clé des privilèges
+    rite de la messe de 1969 (« L'Ordo Missae », La Pensée catholique 122) ; RT 1955 = « L'Immaculée-Conception, clé des privilèges
     de Marie », Revue thomiste 55 (1955) ; Réflexions = Réflexions sur le nouvel ordo missæ (1977)."""
     n = "gdl_sacrifice"
     b = []
@@ -982,7 +982,7 @@ def gdl_sacrifice():
     b.append(s_)
     y = max(hy + hh, hy + 4 + hm) + 12
     s_, hv = block(20, y, 600, [("« va de Dieu à Dieu en passant par l'homme »", 10.5, C),
-                                ("*Analyse du nouveau rite de la messe de 1969* (attribuée)", 8.6, GC)],
+                                ("« L'Ordo Missae », *La Pensée catholique* 122 (1969)", 8.6, GC)],
                    fill=PAPER, stroke=RULE)
     b.append(s_)
     y += hv + 10
