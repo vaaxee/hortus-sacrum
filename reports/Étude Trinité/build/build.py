@@ -189,7 +189,7 @@ def _typo_seg(seg):
 def notes_en_bas_de_page(h):
     """Déplace le contenu des notes pandoc à l'appel (pour float: footnote de paged.js)."""
     notes = {}
-    sec = re.search(r'<section[^>]*class="footnotes[^"]*"[^>]*>.*?</section>', h, flags=re.S)
+    sec = re.search(r"<(section|aside)[^>]*class=\"footnotes[^\"]*\"[^>]*>.*?</\1>", h, flags=re.S)
     if not sec:
         return h
     for m in re.finditer(r'<li id="(fn\d+)">(.*?)</li>', sec.group(0), flags=re.S):
@@ -321,8 +321,6 @@ def main():
     # page de partie pour l'annexe
     h = re.sub(r'<section id="([^"]*)" class="level1 partie-titre-md">\s*<h1 class="partie-titre-md">(.*?)</h1>',
                r'<section id="\1" class="level1 page-partie"><h1 class="partie-titre">\2</h1>', h, flags=re.S)
-    h = re.sub(r'(<section id="[^"]*" class="level1 page-partie">.*?</p>)', r"\1</section><section class=\"suite-partie\">",
-               h, count=1, flags=re.S) if False else h
     if a.mode == "paged":
         h = notes_en_bas_de_page(h)
     h = sommaire(h)

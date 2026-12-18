@@ -127,7 +127,7 @@ h1 {
   font-variant: small-caps; letter-spacing: 0.02em;
   text-align: center;
   margin: 18mm 8mm 12mm;
-  string-set: chapitre content(text);
+  string-set: chapitre attr(data-court);
 }
 h1::after {
   content: ""; display: block; width: 26mm; height: 0; margin: 6mm auto 0;
@@ -196,7 +196,7 @@ figure.schema.manquant .svgwrap {
 }
 .page-partie .partie-titre {
   font-size: 22pt; font-variant: small-caps; color: var(--rouge); letter-spacing: 0.04em;
-  break-before: auto; margin: 0; string-set: chapitre content(text);
+  break-before: auto; margin: 0; string-set: chapitre attr(data-court);
 }
 .page-partie .partie-titre::after { margin-top: 7mm; }
 .page-partie .partie-note { font-style: italic; margin-top: 6mm; color: var(--gris); }
