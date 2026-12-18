@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 523" width="640" height="523" role="img" aria-labelledby="auriol-t auriol-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-auriol">
+<title id="auriol-t">L'instance d'Auriol et les réponses</title>
+<desc id="auriol-d">L'argument d'Auriol « effectus in actu habet causam in actu » ; la voie de Scot et de Henno ; les réponses de Capréolus, Cajetan, Gonet, Jean de Saint-Thomas, Billuart.</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="auriol-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="auriol-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="523" fill="#ffffff"/>
+<rect x="40.0" y="12.0" width="560.0" height="92.2" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="320.0" y="31.6" font-size="11.5" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">L’instance d’Auriol</tspan><tspan> (rapportée par Capréolus,</tspan><tspan font-style="italic"> Defensiones</tspan><tspan> I, d. 2, q. 3)</tspan></text>
+<text x="320.0" y="50.7" font-size="14" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic">effectus in actu habet causam in actu</tspan></text>
+<text x="320.0" y="66.8" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan>Que communicable et incommunicable, distingué et non distingué ne se contredisent pas, c’est un effet en acte, antérieur à tout acte de</tspan></text>
+<text x="320.0" y="79.6" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan>l’intellect ; il lui faut une cause en acte : une distinction actuelle</tspan><tspan font-style="italic"> a parte rei</tspan><tspan>. Majeure jointe :</tspan><tspan font-style="italic"> talis est identitas extremorum inter se, qualis est</tspan></text>
+<text x="320.0" y="92.4" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic">eorum identitas in medio</tspan><tspan>.</tspan></text>
+<text x="125.0" y="128.2" font-size="10.5" text-anchor="middle" fill="#7a1f1f" ><tspan font-variant="small-caps" letter-spacing="0.04em">on accorde la distinction actuelle</tspan></text>
+<text x="428.0" y="128.2" font-size="10.5" text-anchor="middle" fill="#7a1f1f" ><tspan font-variant="small-caps" letter-spacing="0.04em">on la refuse : réponses thomistes</tspan></text>
+<line x1="250.0" y1="104.2" x2="125.0" y2="114.2" stroke="#7a1f1f" stroke-width="0.8" marker-end="url(#auriol-r)"/>
+<line x1="390.0" y1="104.2" x2="428.0" y2="114.2" stroke="#7a1f1f" stroke-width="0.8" marker-end="url(#auriol-r)"/>
+<rect x="20.0" y="138.2" width="210.0" height="80.2" rx="3" fill="#fbf8f3" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="27.0" y="155.8" font-size="11.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Scot</tspan></text>
+<text x="27.0" y="171.0" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>Non-identité formelle</tspan><tspan font-style="italic"> ex natura rei</tspan><tspan> entre l’essence et</tspan></text>
+<text x="27.0" y="183.6" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>la propriété personnelle, prouvée par les</tspan></text>
+<text x="27.0" y="196.1" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>contradictoires</tspan><tspan font-style="italic"> communicabile / incommunicabile</tspan></text>
+<text x="27.0" y="208.6" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>(</tspan><tspan font-style="italic">Ordinatio</tspan><tspan> I, d. 2), « </tspan><tspan font-style="italic">sine assertione</tspan><tspan> ».</tspan></text>
+<rect x="20.0" y="230.4" width="210.0" height="67.6" rx="3" fill="#fbf8f3" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="27.0" y="248.0" font-size="11.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Henno</tspan></text>
+<text x="27.0" y="263.2" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>La distinction formelle est requise contre l’anoméen</tspan></text>
+<text x="27.0" y="275.8" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>et le patripassien ; la virtuelle n’est « </tspan><tspan font-style="italic">in tua mente,</tspan></text>
+<text x="27.0" y="288.3" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">non in re</tspan><tspan> ».</tspan></text>
+<rect x="255.0" y="138.2" width="345.0" height="67.6" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="262.0" y="155.8" font-size="11.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Capréolus</tspan></text>
+<text x="262.0" y="171.0" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>La non-contradiction est une négation, non un effet positif : elle ne demande pas de</tspan></text>
+<text x="262.0" y="183.6" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>cause positive en acte ; ou distinction</tspan><tspan font-style="italic"> in fundamento</tspan><tspan>. Contre la majeure : la règle ne vaut</tspan></text>
+<text x="262.0" y="196.1" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>que</tspan><tspan font-style="italic"> per se</tspan><tspan> et</tspan><tspan font-style="italic"> adaequate et convertibiliter</tspan><tspan>.</tspan></text>
+<rect x="255.0" y="217.8" width="345.0" height="67.6" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="262.0" y="235.4" font-size="11.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Cajetan</tspan><tspan> (</tspan><tspan font-style="italic">In I</tspan><tspan>, q. 39, a. 1, n. IX-XII)</tspan></text>
+<text x="262.0" y="250.7" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>Écarte la réponse par la négation. La non-contradiction vient soit de la distinction,</tspan></text>
+<text x="262.0" y="263.2" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>comme d’une cause quasi univoque, soit de ce qui</tspan><tspan font-style="italic"> contient virtuellement</tspan><tspan> la distinction,</tspan></text>
+<text x="262.0" y="275.8" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>comme d’une</tspan><tspan font-weight="600"> cause équivoque</tspan><tspan>.</tspan></text>
+<rect x="255.0" y="297.5" width="345.0" height="55.1" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="262.0" y="315.1" font-size="11.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Gonet</tspan><tspan> (</tspan><tspan font-style="italic">Clypeus</tspan><tspan>, De Trin. disp. III)</tspan></text>
+<text x="262.0" y="330.3" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>Reprend Cajetan en durcissant :</tspan><tspan font-style="italic"> distinctio virtualis in actu</tspan><tspan>, qui « équivaut » à la</tspan></text>
+<text x="262.0" y="342.9" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>distinction actuelle.</tspan></text>
+<rect x="255.0" y="364.6" width="345.0" height="55.1" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="262.0" y="382.2" font-size="11.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Jean de Saint-Thomas</tspan><tspan> (disp. XIII, a. 1, n. XXI-XXIII)</tspan></text>
+<text x="262.0" y="397.4" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>Le « virtuel » n’est que le fondement de la distinction de raison ; une distinction</tspan></text>
+<text x="262.0" y="410.0" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>virtuelle « </tspan><tspan font-style="italic">a modernis inventa</tspan><tspan> » qui ferait davantage n’est que</tspan><tspan font-style="italic"> pura verba</tspan><tspan>.</tspan></text>
+<path d="M600,251.67200000000003 C618,251.67200000000003 618,172.024 602,172.024" fill="none" stroke="#7a1f1f" stroke-width="0.8" stroke-dasharray="3 2" marker-end="url(#auriol-r)"/>
+<g transform="rotate(90 624 211.8)"><text x="624.0" y="214.8" font-size="8.5" text-anchor="middle" fill="#7a1f1f" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>rejette</tspan></text></g>
+<path d="M600,392.15200000000004 C618,392.15200000000004 618,325.048 602,325.048" fill="none" stroke="#7a1f1f" stroke-width="0.8" stroke-dasharray="3 2" marker-end="url(#auriol-r)"/>
+<g transform="rotate(90 624 358.6)"><text x="624.0" y="361.6" font-size="8.5" text-anchor="middle" fill="#7a1f1f" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>critique</tspan></text></g>
+<rect x="20.0" y="437.7" width="600.0" height="55.1" rx="3" fill="#fbf8f3" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="27.0" y="455.3" font-size="11.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Billuart</tspan><tspan> contre Henno (</tspan><tspan font-style="italic">De Deo</tspan><tspan>, diss. II, a. 3)</tspan></text>
+<text x="27.0" y="470.5" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>La distinction virtuelle suffit à vérifier les contradictoires, qui ne sont pas dits du même sous le même rapport ; les raisons scotistes, si elles prouvaient,</tspan></text>
+<text x="27.0" y="483.1" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>prouveraient une distinction réelle entitative,</tspan><tspan font-style="italic"> nimium et contra fidem</tspan><tspan>.</tspan></text>
+<line x1="125.0" y1="437.7" x2="125.0" y2="300.0" stroke="#7a1f1f" stroke-width="0.8" stroke-dasharray="3 2" marker-end="url(#auriol-r)"/>
+<text x="20.0" y="510.9" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Capréolus et Cajetan ne donnent pas la même solution : Cajetan rejette expressément la réponse par la négation. Voir ch. 3.</tspan></text>
+</svg>

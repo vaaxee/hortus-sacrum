@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 639" width="640" height="639" role="img" aria-labelledby="objections-t objections-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-objections">
+<title id="objections-t">Matrice des objections</title>
+<desc id="objections-d">Douze familles d'objections, leurs principaux adversaires, la réponse catholique et le verdict des notes : résout, résout sous condition, difficulté résiduelle.</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="objections-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="objections-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="639" fill="#ffffff"/>
+<rect x="20.0" y="12.0" width="600.0" height="24.0" rx="2" fill="#7a1f1f" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="26.0" y="28.0" font-size="10.5" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Famille</tspan></text>
+<text x="158.0" y="28.0" font-size="10.5" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Principaux adversaires</tspan></text>
+<text x="290.0" y="28.0" font-size="10.5" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Réponse catholique (clé)</tspan></text>
+<text x="508.0" y="28.0" font-size="10.5" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Verdict des notes</tspan></text>
+<rect x="20.0" y="36.0" width="600.0" height="45.1" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="36.0" width="128.0" height="45.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="50.4" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">1.</tspan><tspan> Contradiction logique</tspan></text>
+<text x="25.0" y="62.3" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>communicable /</tspan></text>
+<text x="25.0" y="73.6" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>incommunicable ; un et trois</tspan></text>
+<rect x="152.0" y="36.0" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="49.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>al-Warrāq ; Crell ; Bayle ; Hijab ;</tspan></text>
+<text x="157.0" y="61.2" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Cartwright</tspan></text>
+<rect x="284.0" y="36.0" width="214.0" height="44.6" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="49.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>les contradictoires ne sont pas dits du même sous le même</tspan></text>
+<text x="289.0" y="61.2" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>rapport ; distinction virtuelle (thomistes) ou formelle</tspan></text>
+<text x="289.0" y="73.0" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>(Scot)</tspan></text>
+<rect x="516.0" y="36.0" width="104.0" height="43.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="49.3" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>contradiction non</tspan></text>
+<text x="521.0" y="60.8" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>prouvée ; le résidu passe à</tspan></text>
+<text x="521.0" y="72.3" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>la famille 5</tspan></text>
+<circle cx="512" cy="48" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="81.1" x2="620.0" y2="81.1" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="81.1" width="600.0" height="55.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="81.1" width="128.0" height="45.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="95.4" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">2.</tspan><tspan> Identité et prédication</tspan></text>
+<text x="25.0" y="107.4" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan font-style="italic">quae sunt eadem uni tertio</tspan><tspan> ;</tspan></text>
+<text x="25.0" y="118.7" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>syllogisme expositoire</tspan></text>
+<rect x="152.0" y="81.1" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="94.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Crescas ; Crell ; Wissowatius ;</tspan></text>
+<text x="157.0" y="106.3" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Bayle ; Mooney ; Branson</tspan></text>
+<rect x="284.0" y="81.1" width="214.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="94.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>identité adéquate ou</tspan><tspan font-style="italic"> re et ratione</tspan><tspan> ; supposition de</tspan></text>
+<text x="289.0" y="106.3" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>« Deus » ; terme</tspan><tspan font-style="italic"> aequivalenter universalis</tspan><tspan> (Gonet)</tspan></text>
+<rect x="516.0" y="81.1" width="104.0" height="55.4" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="94.3" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout formellement ;</tspan></text>
+<text x="521.0" y="105.9" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>écoles divergentes ;</tspan></text>
+<text x="521.0" y="117.4" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>répondre à Crell (pétition</tspan></text>
+<text x="521.0" y="128.9" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>de principe)</tspan></text>
+<circle cx="512" cy="93.064" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<path d="M512,88.86399999999999 A4.2,4.2 0 0 1 512,97.264 z" fill="#1c1a17"/>
+<line x1="20.0" y1="136.4" x2="620.0" y2="136.4" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="136.4" width="600.0" height="33.8" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="136.4" width="128.0" height="33.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="150.8" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">3.</tspan><tspan> Unité numérique</tspan></text>
+<text x="25.0" y="162.8" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>quaternité ; nombre des dieux</tspan></text>
+<rect x="152.0" y="136.4" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="149.9" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Raków ; Crell ; Ibn Taymiyya ;</tspan></text>
+<text x="157.0" y="161.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Zawadi ; Cartwright</tspan></text>
+<rect x="284.0" y="136.4" width="214.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="149.9" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Latran IV :</tspan><tspan font-style="italic"> quaelibet trium personarum est illa res</tspan><tspan> ; les</tspan></text>
+<text x="289.0" y="161.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>substantifs se nombrent selon la forme signifiée</tspan></text>
+<rect x="516.0" y="136.4" width="104.0" height="20.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="149.7" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout</tspan></text>
+<circle cx="512" cy="148.42399999999998" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="170.2" x2="620.0" y2="170.2" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="170.2" width="600.0" height="45.1" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="170.2" width="128.0" height="45.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="184.6" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">4.</tspan><tspan> Distinction réelle</tspan></text>
+<text x="25.0" y="196.6" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>dilemme attribut / essence ;</tspan></text>
+<text x="25.0" y="207.8" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>opposition relative</tspan></text>
+<rect x="152.0" y="170.2" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="183.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>al-Warrāq ; ʿAbd al-Jabbār ; Ibn</tspan></text>
+<text x="157.0" y="195.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Taymiyya ; Saadia ; Albo</tspan></text>
+<rect x="284.0" y="170.2" width="214.0" height="44.6" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="183.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>seule l’opposition relative distingue (Florence :</tspan><tspan font-style="italic"> ubi non</tspan></text>
+<text x="289.0" y="195.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">obviat relationis oppositio</tspan><tspan>) ; la relation subsistante n’est ni</tspan></text>
+<text x="289.0" y="207.2" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>attribut ni seconde essence</tspan></text>
+<rect x="516.0" y="170.2" width="104.0" height="32.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="183.5" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout : la disjonction n’est</tspan></text>
+<text x="521.0" y="195.0" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>pas exhaustive</tspan></text>
+<circle cx="512" cy="182.224" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="215.3" x2="620.0" y2="215.3" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="215.3" width="600.0" height="45.1" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="215.3" width="128.0" height="45.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="229.7" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">5.</tspan><tspan> Simplicité</tspan></text>
+<text x="25.0" y="241.6" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>essence et propriété :</tspan></text>
+<text x="25.0" y="252.9" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>composition ?</tspan></text>
+<rect x="152.0" y="215.3" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="228.8" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>al-Kindī ; Maïmonide ; Crescas ;</tspan></text>
+<text x="157.0" y="240.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Mullins ; Brancatella</tspan></text>
+<rect x="284.0" y="215.3" width="214.0" height="44.6" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="228.8" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>la relation ne se distingue de l’essence que selon la raison</tspan></text>
+<text x="289.0" y="240.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>(virtuellement), ou formellement selon Scot : pas de</tspan></text>
+<text x="289.0" y="252.3" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>composition réelle</tspan></text>
+<rect x="516.0" y="215.3" width="104.0" height="43.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="228.6" font-size="9" text-anchor="start" fill="#7a1f1f"><tspan>résidu principal : la nature</tspan></text>
+<text x="521.0" y="240.1" font-size="9" text-anchor="start" fill="#7a1f1f"><tspan>de cette distinction (Ruiz ;</tspan></text>
+<text x="521.0" y="251.6" font-size="9" text-anchor="start" fill="#7a1f1f"><tspan>Arriaga :</tspan><tspan font-style="italic"> tota difficultas</tspan><tspan>)</tspan></text>
+<circle cx="512" cy="227.288" r="4.2" fill="#ffffff" stroke="#7a1f1f" stroke-width="1.6"/>
+<line x1="20.0" y1="260.4" x2="620.0" y2="260.4" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="260.4" width="600.0" height="45.1" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="260.4" width="128.0" height="45.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="274.7" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">6.</tspan><tspan> Relations subsistantes</tspan></text>
+<text x="25.0" y="286.7" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>personne et relation ; perfection</tspan></text>
+<text x="25.0" y="298.0" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>relative</tspan></text>
+<rect x="152.0" y="260.4" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="273.8" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>al-Warrāq ; Kairanawi ; Crell ;</tspan></text>
+<text x="157.0" y="285.6" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Hughes</tspan></text>
+<rect x="284.0" y="260.4" width="214.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="273.8" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>la personne divine signifie la relation comme subsistante ;</tspan></text>
+<text x="289.0" y="285.6" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>la relation n’ajoute pas de perfection absolue</tspan></text>
+<rect x="516.0" y="260.4" width="104.0" height="32.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="273.6" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout dans le cadre</tspan></text>
+<text x="521.0" y="285.2" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>thomiste ; écoles divisées</tspan></text>
+<circle cx="512" cy="272.35200000000003" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<path d="M512,268.15200000000004 A4.2,4.2 0 0 1 512,276.552 z" fill="#1c1a17"/>
+<line x1="20.0" y1="305.4" x2="620.0" y2="305.4" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="305.4" width="600.0" height="45.1" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="305.4" width="128.0" height="45.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="319.8" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">7.</tspan><tspan> Génération et procession</tspan></text>
+<text x="25.0" y="331.8" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>causalité ; nécessaire ou libre ;</tspan></text>
+<text x="25.0" y="343.0" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>achevée ou continue</tspan></text>
+<rect x="152.0" y="305.4" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="318.9" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Crell ; Wissowatius ; Crescas ;</tspan></text>
+<text x="157.0" y="330.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Hijab ; Mullins ; Craig</tspan></text>
+<rect x="284.0" y="305.4" width="214.0" height="44.6" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="318.9" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>principe, non cause : ni nature</tspan><tspan font-style="italic"> alia numero</tspan><tspan> ni</tspan></text>
+<text x="289.0" y="330.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>dépendance ; nécessité de nature non contrainte ;</tspan></text>
+<text x="289.0" y="342.4" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>génération sans devenir</tspan></text>
+<rect x="516.0" y="305.4" width="104.0" height="43.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="318.7" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout sous condition :</tspan></text>
+<text x="521.0" y="330.2" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>unité numérique de l’</tspan><tspan font-style="italic">esse</tspan></text>
+<text x="521.0" y="341.7" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>communiqué (de foi)</tspan></text>
+<circle cx="512" cy="317.41600000000005" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<path d="M512,313.21600000000007 A4.2,4.2 0 0 1 512,321.61600000000004 z" fill="#1c1a17"/>
+<line x1="20.0" y1="350.5" x2="620.0" y2="350.5" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="350.5" width="600.0" height="58.1" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="350.5" width="128.0" height="58.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="364.9" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">8.</tspan><tspan> Communication de</tspan></text>
+<text x="25.0" y="377.9" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan>l’essence</tspan></text>
+<text x="25.0" y="389.9" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>partition ou transfert ; le Fils</tspan></text>
+<text x="25.0" y="401.1" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>peut-il engendrer ?</tspan></text>
+<rect x="152.0" y="350.5" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="363.9" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>ʿAbd al-Jabbār ; al-Warrāq ;</tspan></text>
+<text x="157.0" y="375.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Crell ; Mooney</tspan></text>
+<rect x="284.0" y="350.5" width="214.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="363.9" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>communication totale sans aliénation (Latran IV) ;</tspan></text>
+<text x="289.0" y="375.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">essentia non generat</tspan><tspan> ;</tspan><tspan font-style="italic"> deitas ut Patris</tspan><tspan> (Cajetan)</tspan></text>
+<rect x="516.0" y="350.5" width="104.0" height="32.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="363.8" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout le dilemme ; le</tspan></text>
+<text x="521.0" y="375.3" font-size="9" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">comment</tspan><tspan> n’est pas établi</tspan></text>
+<circle cx="512" cy="362.4800000000001" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="408.6" x2="620.0" y2="408.6" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="408.6" width="600.0" height="55.4" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="408.6" width="128.0" height="45.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="423.0" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">9.</tspan><tspan> Égalité, nombre, conscience</tspan></text>
+<text x="25.0" y="434.9" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>perfection de la paternité ;</tspan></text>
+<text x="25.0" y="446.2" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>pourquoi trois ; Günther</tspan></text>
+<rect x="152.0" y="408.6" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="422.1" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Hijab ; al-Nāshiʾ ; Crell ;</tspan></text>
+<text x="157.0" y="433.8" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Kairanawi ; Günther</tspan></text>
+<rect x="284.0" y="408.6" width="214.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="422.1" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>égalité par l’identité de l’essence ; trois</tspan><tspan font-style="italic"> ex suppositione</tspan></text>
+<text x="289.0" y="433.8" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">fidei</tspan><tspan> ; une intellection possédée relativement</tspan></text>
+<rect x="516.0" y="408.6" width="104.0" height="55.4" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="421.9" font-size="9" text-anchor="start" fill="#7a1f1f"><tspan>« pourquoi trois »</tspan></text>
+<text x="521.0" y="433.4" font-size="9" text-anchor="start" fill="#7a1f1f"><tspan>expliqué, non démontré ;</tspan></text>
+<text x="521.0" y="444.9" font-size="9" text-anchor="start" fill="#7a1f1f"><tspan>conscience traitée</tspan></text>
+<text x="521.0" y="456.4" font-size="9" text-anchor="start" fill="#7a1f1f"><tspan>négativement</tspan></text>
+<circle cx="512" cy="420.6000000000001" r="4.2" fill="#ffffff" stroke="#7a1f1f" stroke-width="1.6"/>
+<line x1="20.0" y1="464.0" x2="620.0" y2="464.0" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="464.0" width="600.0" height="43.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="464.0" width="128.0" height="33.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="478.3" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">10.</tspan><tspan> Attributs et appropriation</tspan></text>
+<text x="25.0" y="490.3" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>attributs personnifiés ?</tspan></text>
+<rect x="152.0" y="464.0" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="477.4" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>al-Bāqillānī ; Saadia ; Ibn</tspan></text>
+<text x="157.0" y="489.2" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Taymiyya ; Kant</tspan></text>
+<rect x="284.0" y="464.0" width="214.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="477.4" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>l’approprié reste commun (</tspan><tspan font-style="italic">De ver.</tspan><tspan> q. 7, a. 3) ; seule</tspan></text>
+<text x="289.0" y="489.2" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>l’opposition d’origine distingue</tspan></text>
+<rect x="516.0" y="464.0" width="104.0" height="43.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="477.2" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout ; résidu mineur :</tspan></text>
+<text x="521.0" y="488.8" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>l’arbitraire apparent de</tspan></text>
+<text x="521.0" y="500.3" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>l’appropriation</tspan></text>
+<circle cx="512" cy="475.9600000000001" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<path d="M512,471.7600000000001 A4.2,4.2 0 0 1 512,480.1600000000001 z" fill="#1c1a17"/>
+<line x1="20.0" y1="507.8" x2="620.0" y2="507.8" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="507.8" width="600.0" height="45.1" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="507.8" width="128.0" height="45.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="522.2" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">11.</tspan><tspan> Opérations et missions</tspan></text>
+<text x="25.0" y="534.1" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>le Fils s’envoie, s’obéit ;</tspan></text>
+<text x="25.0" y="545.4" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>incarnation du seul Verbe</tspan></text>
+<rect x="152.0" y="507.8" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="521.3" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Ibn Taymiyya ; Wissowatius ;</tspan></text>
+<text x="157.0" y="533.0" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Hijab ; al-Jaʿfarī</tspan></text>
+<rect x="284.0" y="507.8" width="214.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="521.3" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>principe commun, terme personnel ; deux volontés dans</tspan></text>
+<text x="289.0" y="533.0" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>le Christ ; Tolède XI</tspan></text>
+<rect x="516.0" y="507.8" width="104.0" height="43.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="521.1" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout ; résidu : le propre</tspan></text>
+<text x="521.0" y="532.6" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>d’une personne dans</tspan></text>
+<text x="521.0" y="544.1" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>l’inhabitation</tspan></text>
+<circle cx="512" cy="519.8000000000001" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<path d="M512,515.6 A4.2,4.2 0 0 1 512,524.0000000000001 z" fill="#1c1a17"/>
+<line x1="20.0" y1="552.9" x2="620.0" y2="552.9" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="552.9" width="600.0" height="43.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="552.9" width="128.0" height="33.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="567.2" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">12.</tspan><tspan> Exégèse</tspan></text>
+<text x="25.0" y="579.2" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>versets « subordinatiens »</tspan></text>
+<rect x="152.0" y="552.9" width="128.0" height="32.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="157.0" y="566.3" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Témoins de Jéhovah ; Buzzard ;</tspan></text>
+<text x="157.0" y="578.1" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>Tuggy ; Crell</tspan></text>
+<rect x="284.0" y="552.9" width="214.0" height="21.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="289.0" y="566.3" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>quatre règles de lecture (figure correspondante)</tspan></text>
+<rect x="516.0" y="552.9" width="104.0" height="43.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="521.0" y="566.1" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>résout la plupart ; résidus :</tspan></text>
+<text x="521.0" y="577.7" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>Mc 13, 32 ; Pr 8, 22 ; 1</tspan></text>
+<text x="521.0" y="589.2" font-size="9" text-anchor="start" fill="#1c1a17"><tspan>Co 15, 28</tspan></text>
+<circle cx="512" cy="564.864" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<path d="M512,560.664 A4.2,4.2 0 0 1 512,569.0640000000001 z" fill="#1c1a17"/>
+<line x1="20.0" y1="596.7" x2="620.0" y2="596.7" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="149.0" y1="36.0" x2="149.0" y2="596.7" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="281.0" y1="36.0" x2="281.0" y2="596.7" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="499.0" y1="36.0" x2="499.0" y2="596.7" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="12.0" width="600.0" height="584.7" rx="2" fill="none" stroke="#1c1a17" stroke-width="0.8"/>
+<circle cx="25" cy="609.7040000000001" r="4.2" fill="#1c1a17"/>
+<text x="34.0" y="612.7" font-size="9.5" text-anchor="start" fill="#1c1a17" ><tspan>résout</tspan></text>
+<circle cx="87.6385" cy="609.7040000000001" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<path d="M87.6385,605.504 A4.2,4.2 0 0 1 87.6385,613.9040000000001 z" fill="#1c1a17"/>
+<text x="96.6" y="612.7" font-size="9.5" text-anchor="start" fill="#1c1a17" ><tspan>résout sous condition ou avec réserve</tspan></text>
+<circle cx="261.294" cy="609.7040000000001" r="4.2" fill="#ffffff" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="270.3" y="612.7" font-size="9.5" text-anchor="start" fill="#1c1a17" ><tspan>difficulté résiduelle</tspan></text>
+<text x="20.0" y="628.8" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Le verdict résume les évaluations des notes ; il est discuté famille par famille aux ch. 1 à 8 et récapitulé au ch. 9.</tspan></text>
+</svg>

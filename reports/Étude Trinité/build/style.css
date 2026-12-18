@@ -1,0 +1,236 @@
+/* Feuille de style d'édition — « Le mystère de la Sainte Trinité devant ses objections »
+   A4, EB Garamond 11 pt, interligne 1,35 ; noir et rouge sombre (#7a1f1f).
+   Mode « paged » : paged.js (en-têtes, folios, notes en bas de page, renvois de table).
+   Mode « simple » : impression Chromium directe, notes en fin de chapitre. */
+
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; src: url('fonts/eb-garamond-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; src: url('fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2'); unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; src: url('fonts/eb-garamond-greek-400-normal.woff2') format('woff2'); unicode-range: U+0370-03FF; }
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; src: url('fonts/eb-garamond-greek-ext-400-normal.woff2') format('woff2'); unicode-range: U+1F00-1FFF; }
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; src: url('fonts/eb-garamond-latin-400-italic.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; src: url('fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2'); unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; src: url('fonts/eb-garamond-greek-400-italic.woff2') format('woff2'); unicode-range: U+0370-03FF; }
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; src: url('fonts/eb-garamond-greek-ext-400-italic.woff2') format('woff2'); unicode-range: U+1F00-1FFF; }
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 500; src: url('fonts/eb-garamond-latin-500-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F; }
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 600; src: url('fonts/eb-garamond-latin-600-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 600; src: url('fonts/eb-garamond-latin-ext-600-normal.woff2') format('woff2'); unicode-range: U+0100-02AF, U+1E00-1E9F, U+1EF2-1EFF; }
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 600; src: url('fonts/eb-garamond-latin-600-italic.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F; }
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 600; src: url('fonts/eb-garamond-latin-ext-600-italic.woff2') format('woff2'); unicode-range: U+0100-02AF, U+1E00-1E9F, U+1EF2-1EFF; }
+
+:root {
+  --rouge: #7a1f1f;
+  --encre: #1c1a17;
+  --gris: #5f5a55;
+  --filet: #b3a89c;
+  --serif: 'EB Garamond', 'DejaVu Serif', Georgia, serif;
+}
+
+/* ------------------------------------------------------------ pages */
+@page {
+  size: A4;
+  margin: 24mm 25mm 26mm 25mm;
+}
+@page {
+  @top-center {
+    content: string(chapitre, first-except);
+    font-family: var(--serif); font-size: 8.5pt; font-variant: small-caps; letter-spacing: 0.06em;
+    color: var(--rouge); vertical-align: bottom; padding-bottom: 5mm;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-family: var(--serif); font-size: 9.5pt; color: var(--encre); vertical-align: top; padding-top: 6mm;
+  }
+  @footnote {
+    border-top: 0.4pt solid var(--rouge);
+    padding-top: 2.2mm;
+    margin-top: 4mm;
+    max-height: 60%;
+  }
+}
+@page :left {
+  @top-center { content: "Le mystère de la Sainte Trinité devant ses objections"; }
+}
+@page titre {
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+@page liminaire {
+  @top-center { content: none; }
+  @bottom-center { content: counter(page, lower-roman); }
+}
+
+/* ------------------------------------------------------------ texte */
+html { font-family: var(--serif); color: var(--encre); }
+body {
+  font-size: 11pt;
+  line-height: 1.35;
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+  margin: 0;
+}
+p {
+  margin: 0;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  orphans: 2; widows: 2;
+}
+p + p { text-indent: 1.4em; }
+em, i { font-style: italic; }
+strong, b { font-weight: 600; }
+a { color: inherit; text-decoration: none; }
+sup { line-height: 0; }
+
+/* ------------------------------------------------------------ page de titre */
+.page-titre {
+  page: titre;
+  break-after: page;
+  height: 245mm;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center;
+}
+.titre-haut { font-variant: small-caps; letter-spacing: 0.18em; font-size: 10.5pt; color: var(--gris); margin-bottom: 14mm; }
+.titre-principal {
+  font-size: 27pt; line-height: 1.2; font-weight: 400; color: var(--rouge);
+  font-variant: small-caps; letter-spacing: 0.03em; margin: 8mm 6mm; max-width: 140mm;
+  string-set: none;
+}
+.sous-titre { font-style: italic; font-size: 13pt; margin-top: 2mm; }
+.titre-pied { margin-top: 40mm; font-size: 10.5pt; letter-spacing: 0.1em; color: var(--gris); }
+.titre-orn { display: flex; align-items: center; gap: 3mm; width: 70mm; }
+.titre-orn span { flex: 1; border-top: 0.6pt solid var(--rouge); }
+.titre-orn i { width: 2.4mm; height: 2.4mm; background: var(--rouge); transform: rotate(45deg); display: block; }
+
+/* ------------------------------------------------------------ sommaire */
+nav.sommaire { page: liminaire; break-after: page; }
+nav.sommaire > h1.sommaire-titre { margin-top: 10mm; }
+nav.sommaire ul { list-style: none; padding: 0; margin: 0; }
+nav.sommaire > ul > li { margin-top: 2.6mm; }
+nav.sommaire > ul > li > a { font-variant: small-caps; letter-spacing: 0.02em; color: var(--rouge); }
+nav.sommaire ul ul { padding-left: 6mm; font-size: 10pt; }
+nav.sommaire ul ul li { margin-top: 0.6mm; }
+nav.sommaire a { display: flex; align-items: baseline; }
+nav.sommaire a .toc-t { flex: 0 1 auto; padding-right: 1.5mm; }
+nav.sommaire a .toc-dots { flex: 1 1 auto; border-bottom: 0.7pt dotted var(--filet); min-width: 8mm; transform: translateY(-0.9mm); }
+.paged nav.sommaire a::after {
+  content: target-counter(attr(href), page);
+  flex: 0 0 auto; padding-left: 1.5mm; min-width: 7mm; text-align: right; color: var(--encre);
+  font-variant: normal;
+}
+.simple nav.sommaire a .toc-dots { display: none; }
+
+/* ------------------------------------------------------------ titres */
+h1, h2, h3, h4 { font-weight: 400; color: var(--rouge); hyphens: manual; text-align: left; }
+h1 {
+  break-before: page;
+  font-size: 19pt; line-height: 1.2;
+  font-variant: small-caps; letter-spacing: 0.02em;
+  text-align: center;
+  margin: 18mm 8mm 12mm;
+  string-set: chapitre content(text);
+}
+h1::after {
+  content: ""; display: block; width: 26mm; height: 0; margin: 6mm auto 0;
+  border-top: 0.6pt solid var(--rouge);
+}
+.page-titre h1::after, nav.sommaire h1::after { display: none; }
+nav.sommaire h1 { break-before: auto; page: liminaire; }
+h2 {
+  font-size: 13pt; font-variant: small-caps; letter-spacing: 0.03em;
+  margin: 7mm 0 2.5mm; break-after: avoid;
+}
+h3 {
+  font-size: 11.5pt; font-style: italic; margin: 5mm 0 1.8mm; break-after: avoid;
+}
+h4 { font-size: 11pt; font-style: italic; color: var(--encre); margin: 4mm 0 1.5mm; break-after: avoid; }
+h2 + p, h3 + p, h4 + p, h1 + p { text-indent: 0; }
+
+/* ------------------------------------------------------------ citations */
+blockquote {
+  margin: 3mm 0 3.5mm 8mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 0.6pt solid var(--rouge);
+  font-size: 10.2pt;
+  line-height: 1.32;
+}
+blockquote p { text-indent: 0 !important; }
+blockquote p + p { margin-top: 1.6mm; }
+blockquote p:first-child { color: #2b2623; }              /* texte original, en italique dans la source */
+blockquote em em, blockquote i em { font-style: normal; }
+blockquote blockquote { margin-left: 4mm; }
+
+/* ------------------------------------------------------------ listes, tableaux */
+ul, ol { margin: 1.5mm 0 2mm; padding-left: 7mm; }
+li { text-align: justify; hyphens: auto; }
+table {
+  border-collapse: collapse; width: 100%; margin: 3mm 0 4mm;
+  font-size: 9pt; line-height: 1.25; break-inside: auto;
+}
+th { font-weight: 600; text-align: left; border-bottom: 0.7pt solid var(--rouge); padding: 1.2mm 1.4mm; color: var(--rouge); }
+td { border-bottom: 0.3pt solid var(--filet); padding: 1mm 1.4mm; vertical-align: top; text-align: left; hyphens: auto; }
+tr { break-inside: avoid; }
+hr { border: none; text-align: center; margin: 5mm 0; }
+hr::before { content: "⁂"; color: var(--rouge); font-size: 11pt; }
+code { font-family: 'DejaVu Sans Mono', monospace; font-size: 8.5pt; }
+
+/* ------------------------------------------------------------ figures */
+figure.schema {
+  margin: 5mm 0 6mm;
+  break-inside: avoid;
+  text-align: center;
+}
+figure.schema svg { width: 100%; height: auto; max-height: 218mm; display: block; margin: 0 auto; }
+figure.schema figcaption {
+  font-size: 9.5pt; line-height: 1.3; margin-top: 2.5mm; text-align: center;
+  padding: 0 6mm;
+}
+figure.schema .fignum { font-variant: small-caps; letter-spacing: 0.04em; color: var(--rouge); }
+figure.schema.manquant .svgwrap {
+  border: 0.6pt dashed var(--rouge); padding: 8mm; color: var(--rouge); font-style: italic;
+}
+
+/* ------------------------------------------------------------ pages intermédiaires */
+.page-partie {
+  break-before: page; break-after: page; page: titre;
+  height: 240mm; display: flex; flex-direction: column; justify-content: center; text-align: center;
+}
+.page-partie .partie-titre {
+  font-size: 22pt; font-variant: small-caps; color: var(--rouge); letter-spacing: 0.04em;
+  break-before: auto; margin: 0; string-set: chapitre content(text);
+}
+.page-partie .partie-titre::after { margin-top: 7mm; }
+.page-partie .partie-note { font-style: italic; margin-top: 6mm; color: var(--gris); }
+
+/* annexes : texte plus serré */
+.annexes { font-size: 10.2pt; line-height: 1.3; }
+.annexes blockquote { font-size: 9.8pt; }
+
+/* ------------------------------------------------------------ notes */
+/* mode paged : notes en bas de page */
+.paged .footnote {
+  float: footnote;
+  font-size: 8.6pt; line-height: 1.25; text-align: justify; hyphens: auto;
+  font-style: normal; font-weight: 400; color: var(--encre); text-indent: 0;
+}
+.paged .footnote::footnote-call {
+  content: counter(footnote); font-size: 0.68em; vertical-align: super; line-height: 0;
+  color: var(--rouge); padding-left: 0.08em;
+}
+.paged .footnote::footnote-marker {
+  content: counter(footnote) ".\00a0"; color: var(--rouge);
+}
+.paged section.level1 { counter-reset: footnote; }
+blockquote .footnote { font-size: 8.6pt; }
+
+/* mode simple : notes en fin de chapitre */
+.simple section.footnotes {
+  font-size: 9pt; line-height: 1.28; margin-top: 6mm; border-top: 0.4pt solid var(--rouge); padding-top: 2mm;
+}
+.simple section.footnotes hr { display: none; }
+.simple section.footnotes ol { padding-left: 6mm; }
+.simple a.footnote-ref sup { color: var(--rouge); font-size: 0.7em; }
+
+/* ------------------------------------------------------------ écran */
+@media screen {
+  .simple body, body.simple { max-width: 165mm; margin: 10mm auto; }
+}

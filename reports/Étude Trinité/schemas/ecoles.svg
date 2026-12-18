@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 553" width="640" height="553" role="img" aria-labelledby="ecoles-t ecoles-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-ecoles">
+<title id="ecoles-t">Frise des auteurs et des écoles</title>
+<desc id="ecoles-d">Théologiens catholiques par école et adversaires, du XIIIe au XXIe siècle.</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="ecoles-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="ecoles-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="553" fill="#ffffff"/>
+<text x="153.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Thomistes</tspan></text>
+<text x="269.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Scot et</tspan></text>
+<text x="269.0" y="36.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">franciscains</tspan></text>
+<text x="386.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Jésuites</tspan></text>
+<text x="495.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Autres</tspan></text>
+<text x="495.0" y="36.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">catholiques</tspan></text>
+<text x="588.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Adversaires et</tspan></text>
+<text x="588.0" y="36.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">interlocuteurs</tspan></text>
+<line x1="20.0" y1="46.0" x2="620.0" y2="46.0" stroke="#7a1f1f" stroke-width="0.8"/>
+<rect x="20.0" y="50.0" width="600.0" height="27.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="65.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">antérieurs</tspan></text>
+<circle cx="551" cy="61.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="65.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>al-Warrāq</tspan></text>
+<text x="26.0" y="92.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XIIIᵉ s.</tspan></text>
+<circle cx="101" cy="88.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="92.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Thomas d’Aquin</tspan></text>
+<rect x="20.0" y="104.0" width="600.0" height="42.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="119.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XIVᵉ s.</tspan></text>
+<circle cx="223" cy="115.5" r="1.8" fill="#1c1a17"/>
+<text x="229.0" y="119.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Duns Scot</tspan></text>
+<circle cx="223" cy="130.5" r="1.8" fill="#1c1a17"/>
+<text x="229.0" y="134.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Pierre Auriol</tspan></text>
+<circle cx="551" cy="115.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="119.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Crescas (v. 1398)</tspan></text>
+<text x="26.0" y="161.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XVᵉ s.</tspan></text>
+<circle cx="101" cy="157.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="161.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Capréolus</tspan></text>
+<rect x="20.0" y="173.0" width="600.0" height="57.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="188.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XVIᵉ s.</tspan></text>
+<circle cx="101" cy="184.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="188.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Cajetan</tspan></text>
+<circle cx="101" cy="199.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="203.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>le Ferrarais</tspan></text>
+<circle cx="101" cy="214.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="218.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Báñez</tspan></text>
+<circle cx="333" cy="184.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="188.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Valentia</tspan></text>
+<circle cx="333" cy="199.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="203.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Vázquez</tspan></text>
+<text x="26.0" y="245.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XVIIᵉ s.</tspan></text>
+<circle cx="101" cy="241.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="245.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Jean de Saint-Thomas</tspan></text>
+<circle cx="101" cy="256.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="260.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Gonet</tspan></text>
+<circle cx="101" cy="271.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="275.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Contenson</tspan></text>
+<circle cx="101" cy="286.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="290.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Salmanticenses</tspan></text>
+<circle cx="223" cy="241.5" r="1.8" fill="#1c1a17"/>
+<text x="229.0" y="245.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Frassen</tspan></text>
+<circle cx="333" cy="241.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="245.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Suárez</tspan></text>
+<circle cx="333" cy="256.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="260.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Becanus (1620)</tspan></text>
+<circle cx="333" cy="271.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="275.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Ruiz de Montoya (1625)</tspan></text>
+<circle cx="333" cy="286.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="290.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Pétau</tspan></text>
+<circle cx="551" cy="241.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="245.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Crell (1631)</tspan></text>
+<circle cx="551" cy="256.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="260.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Wissowatius (1665)</tspan></text>
+<circle cx="551" cy="271.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="275.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Leibniz (1669)¹</tspan></text>
+<circle cx="551" cy="286.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="290.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Bayle (1697)</tspan></text>
+<rect x="20.0" y="302.0" width="600.0" height="42.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="317.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XVIIIᵉ s.</tspan></text>
+<circle cx="101" cy="313.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="317.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Billuart</tspan></text>
+<circle cx="223" cy="313.5" r="1.8" fill="#1c1a17"/>
+<text x="229.0" y="317.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Henno</tspan></text>
+<circle cx="457" cy="313.5" r="1.8" fill="#1c1a17"/>
+<text x="463.0" y="317.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Habert</tspan></text>
+<circle cx="457" cy="328.5" r="1.8" fill="#1c1a17"/>
+<text x="463.0" y="332.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Tournely</tspan></text>
+<text x="26.0" y="359.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XIXᵉ s.</tspan></text>
+<circle cx="333" cy="355.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="359.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Franzelin</tspan></text>
+<circle cx="333" cy="370.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="374.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Pesch</tspan></text>
+<circle cx="457" cy="355.5" r="1.8" fill="#1c1a17"/>
+<text x="463.0" y="359.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Scheeben</tspan></text>
+<rect x="20.0" y="386.0" width="600.0" height="42.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="401.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XXᵉ s.</tspan></text>
+<circle cx="101" cy="397.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="401.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Garrigou-Lagrange</tspan></text>
+<circle cx="101" cy="412.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="416.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Doronzo</tspan></text>
+<circle cx="333" cy="397.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="401.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Billot</tspan></text>
+<circle cx="333" cy="412.5" r="1.8" fill="#1c1a17"/>
+<text x="339.0" y="416.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Dalmau (1964)</tspan></text>
+<text x="26.0" y="443.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XXIᵉ s.</tspan></text>
+<circle cx="551" cy="439.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="443.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Tuggy (2003)</tspan></text>
+<circle cx="551" cy="454.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="458.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Mullins (2013)</tspan></text>
+<circle cx="551" cy="469.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="473.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Craig (2019)²</tspan></text>
+<circle cx="551" cy="484.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="488.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Branson (2019)</tspan></text>
+<circle cx="551" cy="499.5" r="1.8" fill="#7a1f1f"/>
+<text x="557.0" y="503.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan>Hijab (2024)</tspan></text>
+<line x1="92.0" y1="46.0" x2="92.0" y2="515.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="214.0" y1="46.0" x2="214.0" y2="515.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="324.0" y1="46.0" x2="324.0" y2="515.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="448.0" y1="46.0" x2="448.0" y2="515.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="542.0" y1="46.0" x2="542.0" y2="515.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="20.0" y1="515.0" x2="620.0" y2="515.0" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="20.0" y="531.1" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Placement par siècle d’activité, à titre indicatif ; les années entre parenthèses sont celles d’œuvres citées dans l’étude. ¹ Leibniz défend la Trinité contre Wissowatius. ² Craig,</tspan></text>
+<text x="20.0" y="542.4" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>trinitaire, concède la prémisse de l’argument d’aséité.</tspan></text>
+</svg>

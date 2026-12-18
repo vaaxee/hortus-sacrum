@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 448" width="640" height="448" role="img" aria-labelledby="perfection-t perfection-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-perfection">
+<title id="perfection-t">Positions sur la perfection relative</title>
+<desc id="perfection-d">Arbre des positions : négative thomiste, voie moyenne de Jean de Saint-Thomas, affirmative suarézienne, perfection possédée par immanence (Franzelin, Pesch).</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="perfection-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="perfection-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="448" fill="#ffffff"/>
+<rect x="40.0" y="12.0" width="560.0" height="46.6" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="320.0" y="32.0" font-size="13" text-anchor="middle" fill="#1c1a17"><tspan>Les relations divines apportent-elles une</tspan><tspan font-weight="600"> perfection relative</tspan><tspan> propre ?</tspan></text>
+<text x="320.0" y="47.8" font-size="10" text-anchor="middle" fill="#5f5a55"><tspan>Objection : si la paternité est une perfection, le Fils en manque ; sinon, ce qui constitue la personne n’est aucune perfection.</tspan></text>
+<g><rect x="20.0" y="78.6" width="116.0" height="65.1" rx="3" fill="#fbf8f3" stroke="#7a1f1f" stroke-width="0.8"/></g>
+<g transform="translate(0,11.5)"><text x="78.0" y="96.6" font-size="12" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">Négative</tspan></text>
+<text x="78.0" y="111.3" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>l’école thomiste commune</tspan></text></g>
+<rect x="146.0" y="78.6" width="474.0" height="65.1" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="153.0" y="94.8" font-size="10" text-anchor="start" fill="#1c1a17"><tspan>La relation, selon son</tspan><tspan font-style="italic"> esse ad</tspan><tspan>, n’ajoute aucune perfection : toute la perfection de la personne est celle de l’essence, qu’elle</tspan></text>
+<text x="153.0" y="107.6" font-size="10" text-anchor="start" fill="#1c1a17"><tspan>possède par identité. Sinon « trois bons, trois parfaits » et l’égalité ôtée (Billuart,</tspan><tspan font-style="italic"> De Trin.</tspan><tspan> diss. III, a. 5).</tspan></text>
+<text x="153.0" y="122.0" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan>Capréolus, le Ferrarais, Cajetan, Báñez¹, Nazarius, Salmanticenses, Gonet (</tspan><tspan font-style="italic">Manuale</tspan><tspan>), Billuart ; Billot (forme stricte) ;</tspan></text>
+<text x="153.0" y="134.1" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan>Garrigou-Lagrange ; Doronzo (la perfection de la relation est prise de l’</tspan><tspan font-style="italic">esse in</tspan><tspan>).</tspan></text>
+<line x1="136.0" y1="111.2" x2="146.0" y2="111.2" stroke="#7a1f1f" stroke-width="0.8"/>
+<g><rect x="20.0" y="153.7" width="116.0" height="42.2" rx="3" fill="#fbf8f3" stroke="#7a1f1f" stroke-width="0.8"/></g>
+<g transform="translate(0,-1.0)"><text x="78.0" y="171.8" font-size="12" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">Voie moyenne</tspan></text>
+<text x="78.0" y="186.4" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>« probabilior »</tspan></text></g>
+<rect x="146.0" y="153.7" width="474.0" height="40.3" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="153.0" y="169.9" font-size="10" text-anchor="start" fill="#1c1a17"><tspan>Les relations disent perfection, mais par ordre au fondement, et cette perfection ne se multiplie pas.</tspan></text>
+<text x="153.0" y="184.4" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan>Jean de Saint-Thomas,</tspan><tspan font-style="italic"> Cursus</tspan><tspan>, disp. XII, a. 3.</tspan></text>
+<line x1="136.0" y1="173.9" x2="146.0" y2="173.9" stroke="#7a1f1f" stroke-width="0.8"/>
+<g><rect x="20.0" y="204.0" width="116.0" height="65.1" rx="3" fill="#fbf8f3" stroke="#7a1f1f" stroke-width="0.8"/></g>
+<g transform="translate(0,11.5)"><text x="78.0" y="222.0" font-size="12" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">Affirmative</tspan></text>
+<text x="78.0" y="236.7" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>trois perfections relatives</tspan></text></g>
+<rect x="146.0" y="204.0" width="474.0" height="65.1" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="153.0" y="220.2" font-size="10" text-anchor="start" fill="#1c1a17"><tspan>Chaque relation dit une perfection relative propre :</tspan><tspan font-style="italic"> perfectiones simplices, non simpliciter simplices</tspan><tspan> (Dalmau) ; rien n’est</tspan></text>
+<text x="153.0" y="233.0" font-size="10" text-anchor="start" fill="#1c1a17"><tspan>ajouté à la perfection</tspan><tspan font-style="italic"> simpliciter</tspan><tspan>.</tspan></text>
+<text x="153.0" y="247.4" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan>Suárez (</tspan><tspan font-style="italic">De Trin.</tspan><tspan> III, c. 9-10) ; Valentia, Zumel, Ledesma, Granado (selon les Salmanticenses) ; Ruiz de Montoya (perfection</tspan></text>
+<text x="153.0" y="259.5" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan>« quidditative », non trois perfections</tspan><tspan font-style="italic"> simpliciter</tspan><tspan>) ; Contenson, thomiste ; Tournely ; Dalmau (1964).</tspan></text>
+<line x1="136.0" y1="236.5" x2="146.0" y2="236.5" stroke="#7a1f1f" stroke-width="0.8"/>
+<g><rect x="20.0" y="279.1" width="116.0" height="65.1" rx="3" fill="#fbf8f3" stroke="#7a1f1f" stroke-width="0.8"/></g>
+<g transform="translate(0,18.4)"><text x="78.0" y="297.1" font-size="12" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic" font-weight="600" fill="#7a1f1f">Per immanentiam</tspan></text></g>
+<rect x="146.0" y="279.1" width="474.0" height="65.1" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="153.0" y="295.3" font-size="10" text-anchor="start" fill="#1c1a17"><tspan>Chaque personne a formellement la perfection relative qui la constitue, et celles des deux autres</tspan><tspan font-style="italic"> non quidem ut</tspan></text>
+<text x="153.0" y="308.1" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">constituens sed per immanentiam necessariam</tspan><tspan> ; perfections relatives dites</tspan><tspan font-style="italic"> improprie</tspan><tspan>.</tspan></text>
+<text x="153.0" y="322.6" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan>Franzelin (</tspan><tspan font-style="italic">De Deo Trino</tspan><tspan>, th. XV) ; Pesch. —</tspan><tspan fill="#7a1f1f"> Critiques</tspan><tspan> : Doronzo (n. 289 : l’immanence ne transfère pas une perfection) ;</tspan></text>
+<text x="153.0" y="334.6" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan>Scheeben.</tspan></text>
+<line x1="136.0" y1="311.7" x2="146.0" y2="311.7" stroke="#7a1f1f" stroke-width="0.8"/>
+<rect x="20.0" y="358.2" width="600.0" height="50.1" rx="3" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="27.0" y="374.0" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Bilan des notes</tspan><tspan> : la négative résout l’objection d’égalité au prix d’une thèse coûteuse (ce qui constitue les personnes n’est, comme tel, aucune perfection) ;</tspan></text>
+<text x="27.0" y="386.3" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>l’affirmative concède une inégalité formelle de contenu relatif et doit expliquer pourquoi elle ne nuit pas ; la voie</tspan><tspan font-style="italic"> per immanentiam</tspan><tspan> frôle l’idée qu’une personne</tspan></text>
+<text x="27.0" y="398.6" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>est perfectionnée par une autre.</tspan></text>
+<text x="20.0" y="424.4" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>¹ Billuart range Báñez, avec Contenson et Bancel, parmi les tenants d’une perfection relative ; les notes sur les thomistes le placent dans la négative : leçon à vérifier. Voir ch. 4 et</tspan></text>
+<text x="20.0" y="435.7" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>ch. 6.</tspan></text>
+</svg>

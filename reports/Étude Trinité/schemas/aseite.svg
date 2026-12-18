@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img" aria-labelledby="aseite-t aseite-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-aseite">
+<title id="aseite-t">L'argument d'aséité et la réponse</title>
+<desc id="aseite-d">Le Fils reçoit l'être, donc n'est pas a se, donc n'est pas Dieu : prémisses, réponses (aséité de l'essence, principe non cause, Latran IV) et filiation de l'argument de Wissowatius à Hijab.</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="aseite-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="aseite-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="440" fill="#ffffff"/>
+<text x="170.0" y="22.0" font-size="12" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">L’argument</tspan></text>
+<text x="470.0" y="22.0" font-size="12" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">La réponse</tspan></text>
+<line x1="20.0" y1="30.0" x2="310.0" y2="30.0" stroke="#7a1f1f" stroke-width="0.6"/>
+<line x1="330.0" y1="30.0" x2="620.0" y2="30.0" stroke="#7a1f1f" stroke-width="0.6"/>
+<rect x="20.0" y="40.0" width="290.0" height="53.1" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="27.0" y="56.4" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">1.</tspan><tspan> Être Dieu, c’est être</tspan><tspan font-style="italic"> a se</tspan><tspan> : n’avoir aucun principe d’exister ; ce qui a</tspan></text>
+<text x="27.0" y="69.4" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan>une cause de son existence n’a pas l’aséité.</tspan></text>
+<text x="27.0" y="83.6" font-size="9" text-anchor="start" fill="#5f5a55"><tspan>Wissowatius, arg. 5 ; Mullins IP6, IP10</tspan></text>
+<line x1="165.0" y1="93.1" x2="165.0" y2="107.1" stroke="#1c1a17" stroke-width="0.8" marker-end="url(#aseite-a)"/>
+<rect x="20.0" y="109.1" width="290.0" height="53.1" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="27.0" y="125.5" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">2.</tspan><tspan> Le Fils est</tspan><tspan font-style="italic"> ab alio</tspan><tspan> : il reçoit l’être du Père, il a une cause de son</tspan></text>
+<text x="27.0" y="138.5" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan>existence.</tspan></text>
+<text x="27.0" y="152.7" font-size="9" text-anchor="start" fill="#5f5a55"><tspan>Mullins IP11</tspan></text>
+<line x1="165.0" y1="162.2" x2="165.0" y2="176.2" stroke="#1c1a17" stroke-width="0.8" marker-end="url(#aseite-a)"/>
+<rect x="20.0" y="178.2" width="290.0" height="40.0" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="27.0" y="194.6" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">3.</tspan><tspan> Donc le Fils n’est pas Dieu ; ou, s’il est</tspan><tspan font-style="italic"> a se</tspan><tspan>, il n’est pas Fils.</tspan></text>
+<text x="27.0" y="208.7" font-size="9" text-anchor="start" fill="#5f5a55"><tspan font-style="italic">aut est ab alio… aut non ab alio est sed a se ipso</tspan><tspan> (Wissowatius)</tspan></text>
+<rect x="20.0" y="234.2" width="290.0" height="37.3" rx="3" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="27.0" y="249.9" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan>Réplique anticipée : la question porte sur le Fils</tspan><tspan font-style="italic"> quatenus est filius</tspan><tspan>, non</tspan></text>
+<text x="27.0" y="261.9" font-size="9.4" text-anchor="start" fill="#5f5a55"><tspan font-style="italic">quatenus est essentia divina</tspan><tspan>.</tspan></text>
+<rect x="330.0" y="40.0" width="290.0" height="50.8" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="337.0" y="56.0" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">(a)</tspan><tspan> L’aséité est un attribut de l’essence : la même essence numérique,</tspan></text>
+<text x="337.0" y="68.6" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>possédée par le Fils, est</tspan><tspan font-style="italic"> a se</tspan><tspan>.</tspan><tspan font-style="italic"> In ratione deitatis Filius et Spiritus non minus</tspan></text>
+<text x="337.0" y="81.1" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">sunt a se quam Pater</tspan><tspan> (Pesch).</tspan></text>
+<path d="M330,65.424 C320,65.424 322,66.548 312,66.548" fill="none" stroke="#7a1f1f" stroke-width="0.7" stroke-dasharray="3 2" marker-end="url(#aseite-r)"/>
+<rect x="330.0" y="100.8" width="290.0" height="38.3" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="337.0" y="116.9" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">(b)</tspan><tspan> L’innascibilité est une notion du Père, non un attribut de la nature</tspan></text>
+<text x="337.0" y="129.4" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>(</tspan><tspan font-style="italic">ST</tspan><tspan> I, q. 33, a. 1 et 4).</tspan></text>
+<path d="M330,120.0 C320,120.0 322,66.548 312,66.548" fill="none" stroke="#7a1f1f" stroke-width="0.7" stroke-dasharray="3 2" marker-end="url(#aseite-r)"/>
+<rect x="330.0" y="149.2" width="290.0" height="50.8" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="337.0" y="165.2" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">(c)</tspan><tspan> Principe n’est pas cause : la dépendance suit de la nouveauté d’une</tspan></text>
+<text x="337.0" y="177.7" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>nature</tspan><tspan font-style="italic"> alia numero</tspan><tspan>, non de l’origine comme telle (Bellarmin, Suárez) ; ni</tspan></text>
+<text x="337.0" y="190.3" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">actio</tspan><tspan> ni</tspan><tspan font-style="italic"> dependentia</tspan><tspan>, mais un</tspan><tspan font-style="italic"> influxus substantivus</tspan><tspan> (Pesch).</tspan></text>
+<path d="M330,174.576 C320,174.576 322,135.644 312,135.644" fill="none" stroke="#7a1f1f" stroke-width="0.7" stroke-dasharray="3 2" marker-end="url(#aseite-r)"/>
+<rect x="330.0" y="210.0" width="290.0" height="38.3" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="337.0" y="226.0" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">(d)</tspan><tspan> Latran IV,</tspan><tspan font-style="italic"> Damnamus</tspan><tspan> (DS 804-805) :</tspan><tspan font-style="italic"> illa res non est generans, neque</tspan></text>
+<text x="337.0" y="238.6" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">genita</tspan><tspan> ; le Fils reçoit la substance du Père</tspan><tspan font-style="italic"> sine ulla diminutione</tspan><tspan>.</tspan></text>
+<path d="M330,229.152 C320,229.152 322,198.21200000000002 312,198.21200000000002" fill="none" stroke="#7a1f1f" stroke-width="0.7" stroke-dasharray="3 2" marker-end="url(#aseite-r)"/>
+<rect x="20.0" y="289.5" width="600.0" height="38.3" rx="3" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="27.0" y="305.6" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Évaluation</tspan><tspan> : la réponse résout sous une condition explicite — que ce qui est communiqué soit numériquement l’</tspan><tspan font-style="italic">esse</tspan><tspan> du Père (prémisse de foi, non</tspan></text>
+<text x="27.0" y="318.1" font-size="9.8" text-anchor="start" fill="#1c1a17"><tspan>démontrée) ; contre qui nie l’unité numérique, elle renvoie à la preuve positive de la consubstantialité.</tspan></text>
+<text x="20.0" y="351.8" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Filiation de l’argument</tspan></text>
+<line x1="20.0" y1="356.8" x2="620.0" y2="356.8" stroke="#7a1f1f" stroke-width="0.6"/>
+<rect x="20.0" y="367.8" width="88.0" height="44.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="64.0" y="381.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Crell</tspan></text>
+<text x="64.0" y="394.8" font-size="8.6" text-anchor="middle" fill="#5f5a55"><tspan>1631</tspan></text>
+<rect x="122.4" y="367.8" width="88.0" height="44.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="166.4" y="381.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Wissowatius</tspan></text>
+<text x="166.4" y="394.8" font-size="8.6" text-anchor="middle" fill="#5f5a55"><tspan>1665, lettre à Boineburg</tspan></text>
+<line x1="109.0" y1="389.8" x2="120.4" y2="389.8" stroke="#5f5a55" stroke-width="0.8" marker-end="url(#aseite-a)"/>
+<rect x="224.8" y="367.8" width="88.0" height="44.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="268.8" y="381.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Mullins</tspan></text>
+<text x="268.8" y="394.8" font-size="8.6" text-anchor="middle" fill="#5f5a55"><tspan>2013, 2017</tspan></text>
+<line x1="211.4" y1="389.8" x2="222.8" y2="389.8" stroke="#5f5a55" stroke-width="0.8" marker-end="url(#aseite-a)"/>
+<rect x="327.2" y="367.8" width="88.0" height="44.3" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="371.2" y="381.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Craig</tspan></text>
+<text x="371.2" y="394.8" font-size="8.6" text-anchor="middle" fill="#5f5a55"><tspan>2019 : concède la</tspan></text>
+<text x="371.2" y="405.8" font-size="8.6" text-anchor="middle" fill="#5f5a55"><tspan>prémisse</tspan></text>
+<line x1="313.8" y1="389.8" x2="325.2" y2="389.8" stroke="#5f5a55" stroke-width="0.8" marker-end="url(#aseite-a)"/>
+<rect x="429.6" y="367.8" width="88.0" height="44.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="473.6" y="381.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Brancatella</tspan></text>
+<text x="473.6" y="394.8" font-size="8.6" text-anchor="middle" fill="#5f5a55"><tspan>2022</tspan></text>
+<line x1="416.2" y1="389.8" x2="427.6" y2="389.8" stroke="#5f5a55" stroke-width="0.8" marker-end="url(#aseite-a)"/>
+<rect x="532.0" y="367.8" width="88.0" height="44.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="576.0" y="381.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Hijab</tspan></text>
+<text x="576.0" y="394.8" font-size="8.6" text-anchor="middle" fill="#5f5a55"><tspan>2024, débat avec Craig</tspan></text>
+<line x1="518.6" y1="389.8" x2="530.0" y2="389.8" stroke="#5f5a55" stroke-width="0.8" marker-end="url(#aseite-a)"/>
+<text x="20.0" y="429.9" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Les flèches rouges indiquent la prémisse que chaque élément de réponse distingue ou nie. Voir ch. 5.</tspan></text>
+</svg>
