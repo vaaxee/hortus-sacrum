@@ -64,7 +64,7 @@ Ruiz juge insuffisante la contenance éminente de Suárez (« formaliter et expl
 
 ## 4.5 Confrontation et jugement
 
-Les classements des manuels se contredisent, et il faut les corriger. Jean de Saint-Thomas, que Garrigou-Lagrange range dans le camp affirmatif, défend une voie moyenne. Báñez est négatif. Franzelin n'est pas suarézien. Ruiz conclut à une perfection unique. La « réplique d'un recentior Thomista » réfutée par Gonet se lit en termes identiques chez Contenson ; l'identification est probable, non certaine. Ruiz avertissait déjà que, sur cette question plus que sur aucune autre, les docteurs sont « falso citari » (T-4.0, § 4.7).
+Les classements des manuels se contredisent, et il faut les corriger. Jean de Saint-Thomas, que Garrigou-Lagrange range dans le camp affirmatif, défend une voie moyenne. Báñez est négatif. Franzelin n'est pas suarézien. Ruiz conclut à une perfection unique. La « réplique d'un recentior Thomista » réfutée par Gonet se lit en termes identiques chez Contenson ; l'identification est probable, non certaine. Ruiz avertissait déjà que, sur cette question plus que sur aucune autre, les docteurs sont « falso citari » (T-4.7).
 
 Tous les auteurs lus tiennent cinq points. La relation, prise concrètement, est infiniment parfaite. La perfection absolue est entière en chacun. Les trois ensemble ne sont pas plus que chacun. Aucune personne n'est plus parfaite qu'une autre. La Trinité appartient à la perfection de Dieu. Ils ne divergent que sur la valeur formelle de l'*esse ad*.
 

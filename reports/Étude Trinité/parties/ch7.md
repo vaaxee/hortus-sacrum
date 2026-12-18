@@ -1,12 +1,12 @@
 # Chapitre 7 — Attributs et appropriation ; opérations *ad extra*, volonté, missions, inhabitation
 
-Si le Père est puissance, le Fils sagesse et l'Esprit bonté, pourquoi trois plutôt que dix ? Si les trois n'ont qu'une volonté, le Fils s'envoie, s'obéit et se prie lui-même ; et pourquoi s'est-il incarné seul ? Le dossier complet des citations est en annexe (T-7.10).
+Si le Père est puissance, le Fils sagesse et l'Esprit bonté, pourquoi trois plutôt que dix ? Si les trois n'ont qu'une volonté, le Fils s'envoie, s'obéit et se prie lui-même ; et pourquoi s'est-il incarné seul ? Les textes complets sont en annexe (T-7.1 à T-7.10).
 
 ## 7.1 Les objections
 
 Sens condamne chez Abélard la répartition réelle de la triade : « *Quod Pater sit plena potentia, Filius quaedam potentia, Spiritus Sanctus nulla potentia* » (Denz. 368 [L])[^c7-1]. Al-Bāqillānī demande : « *Why do you deny that the hypostases are four?* » [P]. Ibn Taymiyya pose un dilemme : attributs, ils sont plus de trois et « *an attribute does not create* » ; essences, ce sont trois dieux [P]. Saint Thomas formule lui-même l'argument d'une infinité de processions (q. 30, a. 2, arg. 3) et le risque de l'appropriation (q. 39, a. 7, arg. 1).
 
-Sur l'unité de volonté, Crell juge « *impossible, that any one should be the Mediator of himself* » [L, anglais]. Sur l'Incarnation, Wissowatius conclut que la déité du Fils « *non est illa DEitas quae est in DEO Patre* » (arg. 7 [L]) ; Ibn Taymiyya, que l'uni au Christ serait le Père [P] ; al-Jaʿfarī parle de « *utmost contradiction* » [P] ; Mullins, d'« *an unactualized potential in God* » [P]. Hijab (« *necessary agreement* ») et Brancatella (indexicaux) ne visent que les modèles à trois volontés (Annexe, T-7.10, § 1).
+Sur l'unité de volonté, Crell juge « *impossible, that any one should be the Mediator of himself* » [L, anglais]. Sur l'Incarnation, Wissowatius conclut que la déité du Fils « *non est illa DEitas quae est in DEO Patre* » (arg. 7 [L]) ; Ibn Taymiyya, que l'uni au Christ serait le Père [P] ; al-Jaʿfarī parle de « *utmost contradiction* » [P] ; Mullins, d'« *an unactualized potential in God* » [P]. Hijab (« *necessary agreement* ») et Brancatella (indexicaux) ne visent que les modèles à trois volontés.
 
 ## 7.2 Les présupposés
 
@@ -36,7 +36,7 @@ Florence enseigne que les trois sont « *non tria principia creaturae, sed unum 
 >
 > « Il faut croire que le Fils a été envoyé non seulement par le Père mais par l'Esprit Saint, d'après ce qu'il dit lui-même par le prophète : "Et maintenant le Seigneur m'a envoyé, et son Esprit". On entend aussi qu'il a été envoyé par lui-même, parce que l'on reconnaît inséparable non seulement la volonté, mais l'opération de toute la Trinité. » — XIe concile de Tolède, §§ 54-55, Denz. 531-538 [L]
 
-Saint Thomas (q. 43, a. 8) distingue les deux rapports signifiés par *mittere*. Comme principe de la personne envoyée, seul le Père envoie le Fils ; comme principe de l'effet temporel, « *tota Trinitas mittit personam missam* » (Annexe, T-7.4). La mission ne comporte de minoration que « *secundum imperium, aut secundum consilium* » ; en Dieu elle n'implique qu'une « *processionem originis ; quae est secundum aequalitatem* » (q. 43, a. 1 ad 1). Billuart, Pétau et Franzelin concordent (Annexe, T-7.10, § 3.3).
+Saint Thomas (q. 43, a. 8) distingue les deux rapports signifiés par *mittere*. Comme principe de la personne envoyée, seul le Père envoie le Fils ; comme principe de l'effet temporel, « *tota Trinitas mittit personam missam* » (Annexe, T-7.4). La mission ne comporte de minoration que « *secundum imperium, aut secundum consilium* » ; en Dieu elle n'implique qu'une « *processionem originis ; quae est secundum aequalitatem* » (q. 43, a. 1 ad 1). Billuart, Pétau et Franzelin concordent (Annexe, T-7.4 et T-7.5).
 
 ### 7.3.3 L'obéissance et la prière
 
@@ -58,13 +58,13 @@ Par la grâce, Dieu est dans l'âme « *sicut cognitum in cognoscente et amatum 
 
 ## 7.4 Confrontation
 
-Sur l'appropriation et les missions, Thomas, Bonaventure, Billuart et Franzelin s'accordent : seul l'usage du mot varie (« *diversimode locuti* », q. 43, a. 8). La solution de l'obéissance est christologique ; une « obéissance éternelle » selon une volonté divine distincte tomberait sous l'argument d'Agathon. Sur l'inhabitation, le principe de Franzelin commande sa critique de Pétau ; mais la thèse de Pétau a souvent été durcie, et Thomas admet une assimilation propre à chaque personne envoyée par des dons créés distincts (Annexe, T-7.10, § 4).
+Sur l'appropriation et les missions, Thomas, Bonaventure, Billuart et Franzelin s'accordent : seul l'usage du mot varie (« *diversimode locuti* », q. 43, a. 8). La solution de l'obéissance est christologique ; une « obéissance éternelle » selon une volonté divine distincte tomberait sous l'argument d'Agathon. Sur l'inhabitation, le principe de Franzelin commande sa critique de Pétau ; mais la thèse de Pétau a souvent été durcie, et Thomas admet une assimilation propre à chaque personne envoyée par des dons créés distincts (Annexe, T-7.5 et T-7.8).
 
 ## 7.5 Jugement
 
 L'objection des attributs personnifiés est résolue. L'approprié reste commun (*De veritate* q. 7, a. 3) ; la distinction réelle ne vient que des relations d'origine opposées (q. 30, a. 2) ; un attribut qui procéderait ne serait plus un attribut (Franzelin). Le dilemme d'Ibn Taymiyya est incomplet : la personne est une relation subsistante, ni attribut ni seconde essence (voir ch. 4). L'objection touche cependant une lecture naïve de la triade, que Sens a condamnée. L'appropriation reste un langage réglé, non univoque, et elle ne prouve rien. « Le Fils s'envoie lui-même » est plus que résolu : Tolède XI l'assume, et q. 43, a. 8 distingue deux rapports réels. L'obéissance et la prière sont résolues par la christologie, et la difficulté se reporte sur la manière dont une personne commande et obéit (III, q. 20, a. 2). L'incarnation du seul Verbe est résolue par la distinction entre efficience et terminaison ; le « pourquoi le Fils ? » reste une convenance. Les arguments de Hijab et de Brancatella sur les volontés ne touchent pas la doctrine d'une seule volonté ; ils la confirment plutôt. L'argument des indexicaux relève du ch. 6 (§ 6.4). L'inhabitation, enfin, est contournée plutôt que tranchée. La distinction des personnes y est placée du côté de l'objet connu et aimé, non de la causalité. C'est cohérent, sans satisfaire entièrement l'argument patristique de Pétau. Aucun texte magistériel consulté ne le condamne : la question reste libre.
 
-[^c7-1]: Cité d'après le Denzinger en ligne, sans collation sur Mansi ; le texte d'Abélard n'a pas été ouvert [I]. Les références complètes et les statuts de chaque citation résumée ici sont en Annexe, T-7.10.
+[^c7-1]: Cité d'après le Denzinger en ligne, sans collation sur Mansi ; le texte d'Abélard n'a pas été ouvert [I]. Les références complètes et les statuts de chaque citation résumée ici sont dans les pièces T-7.1 à T-7.10 de l'annexe et dans l'appareil.
 
 <!-- BIBLIO:
 - Concile de Sens (1140/1141), Capitula errorum Petri Abaelardi, Denz. 368 (num. récente 721), http://patristica.net/denzinger/ — [L, texte électronique ; non collationné sur Mansi]
