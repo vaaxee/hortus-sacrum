@@ -48,7 +48,7 @@ Trad. « [803] Nous condamnons donc et réprouvons le libelle ou traité que l'a
 
 ## T-0.3 — Concile de Florence : *Laetentur caeli* (1439), DS 1300-1302 ; *Cantate Domino* (1442), DS 1330-1332
 
-*Renvoi : ch. 0, § 0.1 ; ch. 5, § 5.5 ; ch. 7, § 7.5. Provenance : notes de recherche, fichier 05 (dossier 1), l. 99-107 ; notes de recherche, fichier 05 (dossier 1), l. 111-119.*
+*Renvoi : ch. 0, § 0.1 ; ch. 5, § 5.5 ; ch. 7, § 7.4. Provenance : notes de recherche, fichier 05 (dossier 1), l. 99-107 ; notes de recherche, fichier 05 (dossier 1), l. 111-119.*
 
 **A7. Florence, *Laetentur caeli* (1439) — DS 1300-1302 / DB 691 **[L]****
 
