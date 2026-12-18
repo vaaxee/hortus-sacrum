@@ -34,7 +34,6 @@ Les statuts de lecture ne sont pas uniformes :
 Plusieurs textes manquent :
 
 - « Le mystère du salut », *Divinitas* 12 (1968), pp. 375-474, qui serait l'exposé sotériologique principal : le sommaire de la revue en confirme la page, mais la numérisation est en accès restreint ;
-- le long compte rendu de l'ouvrage de Dom Chambat sur les missions divines, *Bulletin thomiste* VII (1946), pp. 196-214, connu par la bibliographie de 1968 ;
 - le cours du Saulchoir sur les principes de la théologie du sacrifice ;
 - *La Présence réelle* (1987) ;
 - les originaux français des articles de *Renovatio* ;
@@ -456,6 +455,6 @@ Aucun de ces points ne touche le dogme. Tous relèvent de la construction.
 - Guérard des Lauriers, Réflexion sur le Novus Ordo Missæ, Verrua Savoia, Centro librario Sodalitium, 2019 — https://lib.undercaffeinated.xyz/get/pdf/9292 — [P, lecture ciblée ; pages citées sur image]
 - Cahiers de Cassiciacum 1 — https://liguesaintamedee.ch/doc/Cahiers_de_Cassiciacum_1.pdf ; 3-4 — https://archive.org/details/cahiers_de_cassiciacum_3-4 — [L]
 - Interview, Sodalitium 13 (1988) — https://www.sodalitium.eu/interview-de-monseigneur-guerard-lauriers/ — [L, q. 5-6]
-- À obtenir : « Le mystère du salut », Divinitas 12 (1968) 375-474 ; compte rendu de Dom Chambat sur les missions divines, Bulletin thomiste VII (1946) 196-214 ; Le sacrifice. Exposés bibliques et principes de la théologie du sacrifice (Saulchoir) ; La Présence réelle (1987) ; originaux français de ED et ST — [A]
+- À obtenir : « Le mystère du salut », Divinitas 12 (1968) 375-474 ; Le sacrifice. Exposés bibliques et principes de la théologie du sacrifice (Saulchoir) ; La Présence réelle (1987) ; originaux français de ED et ST — [A]
 - Thomas d'Aquin, ST I q. 28-30, q. 29 a. 4 ; q. 34 a. 1 ad 3, a. 2 ad 4 ; III q. 3 a. 4 ; q. 48 ; q. 78 a. 3 ; De pot. X, 2 ad 5 ; De ver. II, 1 ad 3 — https://www.corpusthomisticum.org — [L]
 -->

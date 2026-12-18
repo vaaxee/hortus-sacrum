@@ -30,7 +30,10 @@ def main():
             if f.get("private") == "true": continue
             if ("pdf" in want and n.lower().endswith(".pdf") and "_encrypted" not in n) or \
                ("txt" in want and n.endswith("_djvu.txt")):
-                it.get_file(n).download(file_path=os.path.join(d, os.path.basename(n)), silent=True)
+                dst = os.path.join(d, os.path.basename(n))
+                if not os.path.exists(dst):
+                    # destdir + files : évite le DirectoryTraversalError des versions récentes
+                    it.download(files=[n], destdir=a.dest, no_directory=False, ignore_existing=True)
                 got.append(n)
         print(f"{ident}\t{'; '.join(got) if got else 'aucun fichier public pdf/txt'}\t{md.get('title','')}")
 

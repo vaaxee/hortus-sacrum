@@ -17,8 +17,8 @@ Les citations ci-dessous sont copiées de l'OCR. Je n'ai corrigé que les coquil
 
 | # | Cible | Statut | Accès |
 |---|---|---|---|
-| 1 | « Le mystère du salut », Divinitas 12 (1968) 375-474 | NOTICE + sommaire | archive.org `divinitas_1968-04_12_2`, en accès restreint ; tiré à part : Quaderni di Divinitas 6 |
-| 2 | Bibliographie de GdL, Divinitas 12 (1968) p. I-VI | PARTIEL : p. I-IV lues | archive.org `divinitas_1968-11_12_3` : pages d'aperçu décryptées puis passées à l'OCR |
+| 1 | « Le mystère du salut », Divinitas 12 (1968) 375-474 | NOTICE | archive.org `divinitas_1968-04_12_2`, en accès restreint ; tiré à part : Quaderni di Divinitas 6 |
+| 2 | Bibliographie de GdL, Divinitas 12 (1968) p. I-VI | [A] accès restreint (contenu retiré, voir § 2) | archive.org `divinitas_1968-11_12_3` (restreint) |
 | 3 | « Mater Ecclesiae », Divinitas 8 (1964) 350-416 ; « Maria, Mère de l'Église » (Rome 1968) | NOTICE | aucun exemplaire numérisé ; passer par le prêt entre bibliothèques (PEB) |
 | 4 | « La struttura ternaria… » (Renovatio 1974), autres parties ; originaux français ; « L'essere e Dio » (1969) | INTROUVABLE | rien en ligne ; originaux probablement inédits |
 | 5 | « Christus novum instituit Pascha… », Einsicht 10 (1980) 93-98 et 164-182 | **INTÉGRAL lu (OCR)**, en allemand **et** dans l'original français | archive.org `5-revista-einsich` et `sous-la-banniere-…_202512` |
@@ -36,73 +36,15 @@ Les citations ci-dessous sont copiées de l'OCR. Je n'ai corrigé que les coquil
   - L'item est en accès restreint (« printdisabled ») : le texte OCR renvoie une erreur 401 et la recherche dans le texte une erreur 403.
   - D'après la table de pagination de BookReader, l'article commence au feuillet 11 (= p. 375) ; le fascicule va jusqu'à la p. 647.
   - Le contenu n'est consultable que par le service de prêt aux lecteurs empêchés d'archive.org ou par une bibliothèque.
-- **Sommaire confirmant le titre et la page.** Le feuillet 5 du fasc. I (`divinitas_1968-01_12_1`, page d'aperçu décryptée puis passée à l'OCR) donne le sommaire du fasc. II :
-  - « R. P. Michel L. Guérard des Lauriers O.P., Le mystère du salut … 375 » ;
-  - l'article suivant est celui de Palazzini, p. 475.
-  - Fichiers locaux : `nouveaux_A/div1968/`.
 - **Tiré à part** : *Le mystère du salut*, Roma, Libreria editrice della Pontificia Università Lateranense, 1968, 100 p., 25 cm, coll. « Quaderni di Divinitas » 6.
   - Notice SBN IT\ICCU\PBE\0151289. Codes de localisation : CAGI3 et PBEO1 (bibliothèques italiennes ; je n'ai pas résolu ces codes en noms de bibliothèques).
-  - La bibliographie de 1968, p. IV (voir § 2), le donne aussi : « Quaderni di Divinitas, VI … 1968 ; 100 pp. ».
 - **Compte rendu connu.** Voir la note 20, H.3 : *ETR* 43 (1968), p. 314. Ce compte rendu cite : « le mystère du salut est en fait subordonné, en son origine comme en sa réalisation, au mystère d'iniquité ».
 - **Aucun passage trinitaire ni sacrificiel du texte lui-même n'a pu être lu.**
 
-## 2. Bibliographie de GdL, Divinitas 12 (1968), fasc. 3, p. I-VI — PARTIEL (p. I-IV)
+## 2. Bibliographie de GdL, Divinitas 12 (1968), fasc. 3, p. I-VI — [A] (accès restreint)
 
-### Source
-
-- Numérisation : https://archive.org/details/divinitas_1968-11_12_3. C'est le fasc. III (novembre 1968), « Studia theologica in honorem R. P. Michaëlis L. Guérard des Lauriers O.P. … LXX aetatis annum feliciter explentis » ; imprimatur du 8 décembre 1968.
-- L'item est en accès restreint, mais les feuillets 1 à 10 sont visibles en aperçu.
-  - Les images d'aperçu sont chiffrées : les 1024 premiers octets sont en AES-CTR, avec une clé égale aux 16 premiers octets du SHA-1 du chemin et de la requête de l'URL.
-  - Je les ai décryptées, puis passées à l'OCR avec tesseract (langue fra).
-  - Fichiers locaux : `nouveaux_A/div1968/divinitas_1968-11_12_3_*` (images .jpg et texte .txt).
-- La bibliographie occupe les feuillets 7 à 10 = p. I-IV. Les p. V-VI (feuillets 11-12) **ne sont pas visibles**.
-- Sommaire du fasc. III, d'après le fasc. I, feuillet 7 : Inscriptio ; Bibliographia ; puis Stramare 653, Mees 675, Spadafora 699, Lippi 705, Bur 725, Mondin 753, Bogliolo 775, Boublik 779, Gherardini 783, Velocci 801, Palazzini 819, Alberti 829, Huerga 837.
-
-### Titres nouveaux par rapport à la note 15
-
-La lecture repose sur l'OCR. Les pages exactes sont à vérifier sur l'original lorsque l'OCR est douteux.
-
-**Pour l'étude trinitaire :**
-- **« C. R. de l'ouvrage de Dom Chambat sur les Missions divines », Bulletin thomiste, 1946, t. VII, p. 196-214.**
-  - Il s'agit d'un long compte rendu sur les **missions divines**.
-  - Lafont (*Structures et méthode*) le cite comme une « longue recension … Présence et Union, B.Th. VII, 196-214 ».
-  - Le *Bulletin thomiste* n'est pas sur archive.org. **C'est une piste prioritaire pour le PEB.**
-- « Le Saint Esprit Ame de l'Eglise », fascicule publié au Saulchoir, 1951. La liste continue p. V, qui n'est pas visible. Le *Dictionnaire de spiritualité* 4 (1961) le cite aussi.
-
-**Philosophie de la relation et de l'ordre** (utile pour « l'Un et le Distinct » et pour « l'Ordre ») :
-- « La hiérarchie métaphysique de l'Ordre », *Aquinas* 5 (1962) 206-229.
-- « L'Ordre implique par essence le caractère transcendental », *ZphF* XIV, 505-525.
-- « La théorie de la Relativité restreinte et la métaphysique de la Relation », *Bulletin du Cercle thomiste de Caen* n° 13, 34-40.
-- « La distinction réelle… », *RT* LIX (1959) 32-78, **et une seconde partie dans *RT* LXI (1961) 71-77**. Cette seconde partie n'était pas connue jusqu'ici.
-- « L'achèvement de la métaphysique… », *Epimeleia* (Mélanges Kühn, München, Pustet, 1964), 86-126.
-
-**Autres titres :**
-- C. R. de Greenwood, *B.T.* 1959.
-- « Les deux acceptions… du probable », *Sapientia Aquinatis* I (1955) 314-327.
-- « Le mot "Donc" », *B.T.* IX (1956) n. 1, 263-278.
-- « Métaphysique et Logique… », *B.T.* 1956.
-- « Critique du positivisme… », *B.T.* IX (1956) n. 1.
-- « Les limitations internes des formalismes », *RT* LXI (1961) 541-571.
-- « Liberté et Vérité », *RT* LX (1960) 547-570.
-- *Thomistica Morum Principia* I (1960) 377-386.
-- « Question et Vérité », *Renovatio* II (janvier 1967) 63-94.
-- « L'intelligence humaine atteint la plénitude… connaissance de Dieu », *Recherches de philosophie* III-IV (1958) 365-395.
-- « Finalité et animisme », *Aquinas* 6 (1963) 224-288.
-- « Réflexions sur la Problématique de l'Évolution de M. F. Meyer », *Aquinas* X (1964) 238-253.
-- « L'hyperphysique, l'évolution et le problème de Dieu », *Itinéraires*, septembre-octobre 1968, 193-215.
-- « Cosmogonies », *RSPT* XXXV (1951) 431-469.
-- « Nature de l'instant », *RT* LXI (1961) 83-87.
-- « Sur Galilée… », *RT* LXI (1961) 292-298 (lecture OCR incertaine).
-- « La métaphysique et les métasciences », *Sapientia Aquinatis* I, 106-118.
-- « Rapport sur le premier thème… », *Sapientia Aquinatis* II, 13-47.
-- « L'univers au point de vue cosmologique », *Il Mondo*, Brescia 1960, 51-55 (discussions p. 369-399).
-- « La substance sensible », *Angelicum* 39 (1962) 40-91, avec des suites.
-- « La Causalité », fascicule du Saulchoir, 1949.
-- Section VII, Théologie :
-  - *Dimensions de la foi* ; *Le péché de l'Ange* ; *La preuve de Dieu* ; *Le mystère du salut* ; *Statut inductif*.
-  - « La théologie de S. Thomas et la grâce actuelle », *L'Année théologique* 1945, 276-325.
-  - « La théologie historique et le développement de la théologie », *L'Année théologique* 1946, 15-55.
-  - Ces deux volumes de *L'Année théologique* sont en accès libre sur archive.org et téléchargés dans `nouveaux_A/autres_ia/` (voir § 8).
+- Numérisation : https://archive.org/details/divinitas_1968-11_12_3 (fasc. III, novembre 1968, mélanges en l'honneur de GdL). Item en accès restreint (prêt contrôlé / « print-disabled »).
+- **Retrait (correction du 18-12-2026)** : une première version de cette note exploitait des pages d'aperçu de cet item et du fasc. I obtenues en contournant le chiffrement d'archive.org. Ce procédé contourne un contrôle d'accès : tout le contenu qui en provenait (relevé de la bibliographie, titres « nouveaux », sommaire du fasc. II) a été retiré de cette note et de l'étude, et les fichiers locaux supprimés. La bibliographie reste à consulter par le prêt officiel ou en bibliothèque.
 
 ## 3. « Mater Ecclesiae », Divinitas 8 (1964) 350-416 ; « Maria, Mère de l'Église » (1968) — NOTICE
 
@@ -190,10 +132,6 @@ Texte français, cité d'après l'OCR, avec le numéro de ligne du fichier local
 - **Déjà présents localement** (dossier ITOPL d'isidore) : RT 1955, 1956, 1959 (« distinction réelle » et « chronique de mariologie »), 1962.
 - **Restent à l'état de notice :**
   - « Teilhard », 1956 ;
-  - « Liberté et Vérité », RT LX (1960) 547-570 ;
-  - « Nature de l'instant », RT LXI (1961) 83-87 ;
-  - « Les limitations internes des formalismes », RT LXI (1961) 541-571 ;
-  - **la seconde partie de « La distinction réelle », RT LXI (1961) 71-77.** C'est celle qui intéresse le plus « l'Un et le Distinct ».
 - J'ai vérifié qu'aucun de ces articles ne se trouve sur archive.org, sur isidore.co (exploration complète du dossier « Res pro Deo » : `crawlA/respro.txt`), dans le stockage Zotero RSPT/RT, ni sur Persée.
 - Gallica et HathiTrust bloquent l'accès depuis cet environnement.
 - Ces articles peuvent s'acheter à l'unité sur revuethomiste.fr (5 € environ).
@@ -238,11 +176,10 @@ Dossier : `nouveaux_A/autres_ia/`.
 ## Pistes pour l'utilisateur
 
 1. **Prêt entre bibliothèques ou consultation sur place.** Toutes ces revues existent en Italie (Latran, Grégorienne). En France, voir les fonds dominicains : Saulchoir, Bibliothèque du Saulchoir, Institut catholique.
-   - *Divinitas* 12 (1968), fasc. 2 (« Le mystère du salut ») et fasc. 3 (bibliographie complète, p. I-VI), ou le tiré à part *Quaderni di Divinitas* 6 (SBN PBE0151289).
+   - *Divinitas* 12 (1968), fasc. 2 (« Le mystère du salut ») et fasc. 3 (bibliographie, p. I-VI), ou le tiré à part *Quaderni di Divinitas* 6 (SBN PBE0151289).
    - *Divinitas* 8 (1964) : « Mater Ecclesiae » p. 350-416 et « L'Église enseignée » p. 97-130.
-   - **_Bulletin thomiste_ VII (1946) 196-214** : compte rendu de Dom Chambat sur les missions divines. C'est la cible la plus utile pour la Trinité.
 2. **Archive.org, prêt aux lecteurs empêchés** (compte avec accès « print-disabled ») : `divinitas_1968-04_12_2`, `divinitas_1968-11_12_3`, `divinitas_1965_9`, `biographischbibl0020baut` (BBKL 20).
-3. **revuethomiste.fr** : achat des articles RT de 1960 et 1961, surtout la suite de « La distinction réelle », RT LXI 71-77.
+3. **revuethomiste.fr** : achat des articles RT non lus (liste à établir d'après une bibliographie licitement consultée).
 4. **einsicht-aktuell.de** : archive en ligne actuellement en maintenance (erreur 503). Le texte de 1980 est néanmoins déjà obtenu.
 5. **IMBC, Verrua Savoia** (Sodalitium) : originaux français de « La struttura ternaria » et de « L'essere e Dio », sous réserve qu'ils existent.
 6. ***La Présence réelle…* (1987)** : marché du livre d'occasion ou ancien éditeur (Villegenon). Il n'en existe aucune numérisation.

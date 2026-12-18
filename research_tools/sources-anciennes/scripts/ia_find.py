@@ -24,11 +24,21 @@ def main():
     n = 0
     for r in s:
         if n >= a.max: break
+        if a.fts and "fields" in r:  # l'API plein texte renvoie les champs imbriqués (listes)
+            f = r["fields"]
+            one = lambda k: (f.get(k) or [None])[0] if isinstance(f.get(k), list) else f.get(k)
+            r = {"identifier": one("identifier"), "title": one("meta_title"),
+                 "date": one("meta_date") or one("meta_year"),
+                 "collection": f.get("meta_collection", []),
+                 "highlight": (r.get("highlight") or {}).get("text"),
+                 "page": one("page_num")}
         restr = str(r.get("access-restricted-item", "")).lower() == "true" or "inlibrary" in str(r.get("collection", ""))
         rec = {"identifier": r.get("identifier"), "title": r.get("title"), "date": r.get("date"),
                "access": "restreint (prêt)" if restr else "public",
                "url": f"https://archive.org/details/{r.get('identifier')}"}
-        if a.fts: rec["extrait"] = r.get("highlight") or r.get("text", "")
+        if a.fts:
+            rec["extrait"] = r.get("highlight") or r.get("text", "")
+            rec["page"] = r.get("page")
         print(json.dumps(rec, ensure_ascii=False), file=out); n += 1
     print(f"# {n} résultats", file=sys.stderr)
 
