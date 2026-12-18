@@ -819,8 +819,187 @@ def regles_exegetiques():
                                "versets types, et les résidus avoués.")
 
 
+# ---------------------------------------------------------------- Guérard des Lauriers : étant ternaire
+def gdl_ternaire():
+    """Commentaire SCHEMA gdl_ternaire de ch9.md ; note 19, § P.1 (schéma I de « La struttura
+    ternaria dell'ente creato », Renovatio 9, 1974, p. 455, lu sur image ; gloses françaises
+    de A.2 (7)) ; ST pp. 470, 471, 474 ; Le péché et la durée de l'Ange, p. 5."""
+    n = "gdl_ternaire"
+    b = []
+    x0, cw0, cw = 20, 132, 156          # colonne des constituants, puis trois fonctions
+    cols = [("*essere posto*", "être posé"), ("*essere misurato*", "être mesuré"),
+            ("*essere terminato*", "être terminé")]
+    rows = [("*Supposto*", "ce qui est posé — suppôt"),
+            ("*Essenza misurante*", "ce qui mesure — essence"),
+            ("*Essere*", "ce qui termine — être")]
+    cells = [
+        [None, ("*Sostanza* (*ousia*)", "substance"), ("*Ente* (*on*), *ciò che ha l'essere*", "ce qui a l'être")],
+        [("*Essenza sussistente*", "essence subsistante"), None, ("*essenza misurata*", "essence mesurée")],
+        [("*Singolarità individuale*", "singularité individuelle"),
+         ("*Forma ultima*, *forma formarum*", "forme ultime"), None],
+    ]
+    diag = ["*Ciò che è posto « di per sé »*", "*Ciò che misura « di per sé »*",
+            "*Ciò che termina « di per sé »*"]
+    # en-tête
+    b.append(label(x0 + cw0 / 2, 20, "constituants", 9.2, fill=GREY))
+    b.append(label(x0 + cw0 / 2, 31, "(*ternarietà costituente*)", 8.6, fill=GREY))
+    b.append(text(x0 + cw0 + 1.5 * cw, 14, "~^Les trois fonctions de l'acte^~", 10.5, "middle"))
+    hy = 22
+    for j, (it, fr) in enumerate(cols):
+        cx = x0 + cw0 + j * cw + cw / 2
+        b.append(text(cx, hy + 12, it, 11, "middle"))
+        b.append(text(cx, hy + 24, fr, 9, "middle", GREY))
+    top = hy + 32
+    b.append(line(x0, top, x0 + cw0 + 3 * cw, top, stroke=RED, sw=0.8))
+    rh = 58
+    for i, (it, fr) in enumerate(rows):
+        y = top + i * rh
+        s_, _ = block(x0, y + 4, cw0 - 6, [(it, 11.5), (fr, 9, G)], fill="#ffffff", stroke=RULE,
+                      minh=rh - 8)
+        b.append(s_)
+        for j in range(3):
+            x = x0 + cw0 + j * cw
+            if i == j:
+                s_, _ = block(x + 3, y + 4, cw - 6, [(diag[i], 10.2, C), ("~¤(*Atto*)¤~", 10, C)],
+                              fill=ROSE, stroke=RED, minh=rh - 8)
+            else:
+                it2, fr2 = cells[i][j]
+                s_, _ = block(x + 3, y + 4, cw - 6, [(it2, 10.2, C), (fr2, 9, GC)], fill="#ffffff",
+                              stroke=RULE, minh=rh - 8)
+            b.append(s_)
+    bot = top + 3 * rh + 2
+    b.append(label(x0 + cw0 + 1.5 * cw, bot + 12,
+                   "diagonale : attribution « formelle » ; hors diagonale : désignations usuelles "
+                   "(attribution « non formelle »)", 8.8, fill=GREY))
+    # les deux flèches de marge
+    y = bot + 34
+    bw = 290
+    s_l, hl = block(20, y, bw, [
+        ("~*Ipsum Esse*~", 12, C),
+        ("l'Un ouvert au Distinct : *Uno-Distinto*, *Semplicità*", 10, C),
+        ("« Struttura ternaria », p. 470 ; *Le péché et la durée de l'Ange*, p. 5", 8.8, GC)],
+        fill=ROSE, stroke=RED)
+    s_r, hr = block(330, y, bw, [
+        ("^Étant créé^", 11.5, C),
+        ("l'unité résout en elle la distinction ; trois distinctions réelles (potentielle, constituante, "
+         "fonctionnelle), qui n'existent pas dans l'Acte pur", 10, C),
+        ("« Struttura ternaria », pp. 471, 474", 8.8, GC)], fill="#ffffff")
+    hh = max(hl, hr)
+    s_l, _ = block(20, y, bw, [
+        ("~*Ipsum Esse*~", 12, C),
+        ("l'Un ouvert au Distinct : *Uno-Distinto*, *Semplicità*", 10, C),
+        ("« Struttura ternaria », p. 470 ; *Le péché et la durée de l'Ange*, p. 5", 8.8, GC)],
+        fill=ROSE, stroke=RED, minh=hh)
+    s_r, _ = block(330, y, bw, [
+        ("^Étant créé^", 11.5, C),
+        ("l'unité résout en elle la distinction ; trois distinctions réelles (potentielle, constituante, "
+         "fonctionnelle), qui n'existent pas dans l'Acte pur", 10, C),
+        ("« Struttura ternaria », pp. 471, 474", 8.8, GC)], fill="#ffffff", minh=hh)
+    b += [s_l, s_r]
+    b.append(path(f"M165,{y} L165,{bot + 20}", stroke=RED, marker=f"{n}-r"))
+    b.append(path(f"M475,{y} L475,{bot + 20}", marker=f"{n}-a"))
+    y += hh + 12
+    s_, hv = block(20, y, 600, [
+        ("¤Vestige, non image adéquate¤ : l'application à la Trinité n'est pas faite par l'auteur "
+         "dans les textes lus.", 10, C)], fill=PAPER, stroke=RED, dash="3 2")
+    b.append(s_)
+    y += hv + 10
+    s_, h = source(y, "Schéma I de « La struttura ternaria dell'ente creato », *Renovatio* 9 (1974), p. 455 "
+                      "(trad. ital. M. Caselli, lu sur image) ; gloses françaises de l'étude. Voir ch. 9, § 9.3.")
+    b.append(s_)
+    H = y + h + 8
+    return n, H, "\n".join(b), ("La structure ternaire de l'étant créé (Guérard des Lauriers, schéma I)",
+                               "Tableau trois sur trois : constituants (suppôt, essence mesurante, être) "
+                               "croisés avec les fonctions de l'acte (être posé, mesuré, terminé) ; en "
+                               "regard, l'Ipsum Esse, Un ouvert au Distinct, et l'étant créé, où l'unité "
+                               "résout la distinction. Vestige, non image adéquate.")
+
+
+# ---------------------------------------------------------------- Guérard des Lauriers : sacrifice
+def gdl_sacrifice():
+    """Commentaire SCHEMA gdl_sacrifice de ch9.md (§ 9.6) ; note 20. Sigles du commentaire :
+    S1 = « L'Offertoire de la Messe et le Nouvel Ordo Missæ » ; S3 = Breve esame critico (1969) ;
+    S4 = « Marie est co-Rédemptrice », La Pensée catholique 152 (1974) ; S6 = Analyse du nouveau
+    rite de la messe de 1969 (attribuée) ; RT 1955 = « L'Immaculée-Conception, clé des privilèges
+    de Marie », Revue thomiste 55 (1955) ; Réflexions = Réflexions sur le nouvel ordo missæ (1977)."""
+    n = "gdl_sacrifice"
+    b = []
+    L, M, R = (20, 132), (170, 300), (488, 132)   # colonnes : x, largeur
+    mx = M[0] + M[1] / 2
+    # haut : Deo
+    y = 12
+    s_, hd = block(M[0], y, M[1], [
+        ("~*Deo*~ : ¤toute la Trinité¤, destinataire", 12, C),
+        ("*Suscipe, Sancta Trinitas* / *Placeat tibi, Sancta Trinitas*", 10, C),
+        ("RT 1955, pp. 503-504 ; *Breve esame*, III, pp. 17-18", 8.6, GC)], fill=ROSE, stroke=RED)
+    b.append(s_)
+    s_, hs = block(R[0], y, R[1], [
+        ("¤Satisfaction¤ = fruition d'une proportion, reflet de l'Égal intime à Toute Trinité "
+         "(appropriation)", 9.4, C),
+        ("Co-Réd., [21] 3", 8.4, GC)], fill="#ffffff", stroke=RULE)
+    b.append(s_)
+    b.append(line(R[0], y + hs / 2, M[0] + M[1] + 2, y + hs / 2, stroke=RULE, dash="2 2"))
+    c1, h1 = block(L[0], y, L[1], [("« référé au Père, parce qu'il est Fils »", 9.4, C),
+                                    ("RT 1955", 8.4, GC)], fill="#ffffff", stroke=RED, dash="3 2")
+    c2, h2 = block(L[0], y + h1 + 8, L[1], [("agrément *ratione Personae* : Complaisance du Père", 9.4, C),
+                                             ("Co-Réd., [233] 1", 8.4, GC)], fill="#ffffff", stroke=RED,
+                   dash="3 2")
+    b += [c1, c2]
+    for cy in (y + h1 / 2, y + h1 + 8 + h2 / 2):
+        b.append(line(L[0] + L[1], cy, M[0] - 2, min(cy, y + hd - 6), stroke=RED, sw=0.6, dash="2 2"))
+    top_bottom = max(y + hd, y + h1 + 8 + h2, y + hs)
+    # centre : le Christ
+    cy0 = top_bottom + 58
+    s_, hc = block(M[0], cy0, M[1], [
+        ("^Le Christ^ offrant = oblat (He 9, 14)", 12, C),
+        ("Anaphore (*ex parte offerentis*, cause formelle) ; immolation (Humanité seule) ; "
+         "*terminatio* par le Verbe", 10, C),
+        ("Co-Réd., [33] 1, [322]", 8.6, GC)], fill="#ffffff", stroke=INK, sw=1)
+    b.append(s_)
+    b.append(line(mx, cy0 - 2, mx, top_bottom + 2, stroke=RED, marker=f"{n}-r", sw=1.1))
+    b.append(label(mx + 8, top_bottom + 25, "~*per Spiritum Sanctum*~", 11, "start"))
+    b.append(label(mx + 8, top_bottom + 38, "*Breve esame*, V, p. 23 ; He 9, 14", 8.6, "start", GREY))
+    # côtés
+    e1, he1 = block(L[0], cy0, L[1], [("¤efficience¤ : Père, Fils, Esprit (commune)", 9.6, C),
+                                       ("RT 1955", 8.4, GC)], fill=PAPER, stroke=RULE)
+    e2, he2 = block(R[0], cy0, R[1], [("¤cause formelle et exemplaire¤ : le Verbe distinctement", 9.6, C),
+                                       ("RT 1955", 8.4, GC)], fill=PAPER, stroke=RULE)
+    b += [e1, e2]
+    b.append(line(L[0] + L[1], cy0 + he1 / 2, M[0] - 2, cy0 + he1 / 2, stroke=RULE, dash="2 2"))
+    b.append(line(R[0], cy0 + he2 / 2, M[0] + M[1] + 2, cy0 + he2 / 2, stroke=RULE, dash="2 2"))
+    # bas : l'homme
+    hy = cy0 + max(hc, he1, he2) + 58
+    s_, hh = block(M[0], hy, M[1], [
+        ("^L'homme^ : sacrifice de la religion naturelle (*sacrum facere*)", 11, C),
+        ("offrande du pain et du vin", 10, C),
+        ("Offertoire, I, 1-4", 8.6, GC)], fill="#ffffff")
+    b.append(s_)
+    b.append(line(mx, hy - 2, mx, cy0 + hc + 2, marker=f"{n}-a", sw=1.1))
+    b.append(label(mx + 8, cy0 + hc + 30, "conversion / assomption", 10.5, "start"))
+    s_, hm = block(R[0], hy + 4, R[1], [("Marie : oblation propre, en vertu de sa relation au Verbe", 8.8, C),
+                                         ("Réflexions, 1977 ; Co-Réd., [331]", 8, GC)],
+                   fill="#ffffff", stroke=RULE, dash="2 2", pad=5)
+    b.append(s_)
+    y = max(hy + hh, hy + 4 + hm) + 12
+    s_, hv = block(20, y, 600, [("« va de Dieu à Dieu en passant par l'homme »", 10.5, C),
+                                ("*Analyse du nouveau rite de la messe de 1969* (attribuée)", 8.6, GC)],
+                   fill=PAPER, stroke=RULE)
+    b.append(s_)
+    y += hv + 10
+    s_, h = source(y, "Offertoire = « L'Offertoire de la Messe et le Nouvel Ordo Missæ » ; Co-Réd. = « Marie est "
+                      "co-Rédemptrice », *La Pensée catholique* 152 (1974) ; *Breve esame critico del Novus Ordo "
+                      "Missae* (1969) ; RT 1955 = « L'Immaculée-Conception, clé des privilèges de Marie », *Revue "
+                      "thomiste* 55 ; Réflexions = *Réflexions sur le nouvel ordo missæ*. Voir ch. 9, § 9.6.")
+    b.append(s_)
+    H = y + h + 8
+    return n, H, "\n".join(b), ("Le sacrifice offert à la Trinité (Guérard des Lauriers)",
+                               "De l'homme au Christ offrant et oblat, puis, par l'Esprit Saint, à Dieu, "
+                               "toute la Trinité, destinataire ; référé au Père parce qu'il est Fils.")
+
+
 SCHEMAS = {f.__name__: f for f in (processions, distinctions, axiome, triangle, perfection, auriol,
-                                       objections, ecoles, aseite, regles_exegetiques)}
+                                       objections, ecoles, aseite, regles_exegetiques,
+                                       gdl_ternaire, gdl_sacrifice)}
 
 
 def main(names):

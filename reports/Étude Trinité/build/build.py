@@ -50,6 +50,13 @@ LEGENDES = {
     "ecoles": "Frise des auteurs et des écoles.",
     "aseite": "L’argument d’aséité et la distinction de l’essence et de la personne.",
     "regles_exegetiques": "Les quatre règles de lecture des textes de subordination.",
+    "gdl_ternaire": "La structure ternaire de l’étant créé selon Guérard des Lauriers (schéma I de "
+                    "« La struttura ternaria dell’ente creato », <i>Renovatio</i> 9, 1974, p. 455, "
+                    "et pp. 470-474) : vestige, non image adéquate ; l’application à la Trinité n’est "
+                    "pas faite par l’auteur dans les textes lus.",
+    "gdl_sacrifice": "Le sacrifice offert à la Trinité selon Guérard des Lauriers (« L’Immaculée-Conception, "
+                     "clé des privilèges de Marie », <i>Revue thomiste</i> 55, 1955 ; <i>Breve esame critico</i>, "
+                     "1969 ; « Marie est co-Rédemptrice », 1974).",
 }
 NOMS_LIBRES = {  # libellé de renvoi lorsque le schéma n'a pas (encore) de figure numérotée
     "distinctions": "le schéma des distinctions",
@@ -192,9 +199,12 @@ def placer_reperes(h):
     # repère de fin : à la fin de la section précédente
     h = re.sub(r'(</section>)(\s*)(<div class="repere" id="fin-corps"></div>)', r'\3\1\2', h)
     # repères de début : juste après le titre de la section suivante
+    # (pandoc peut avoir laissé le repère dans la section précédente : les fermetures
+    # de section qui le suivent sont remontées avant lui)
     def apres_titre(m):
-        return m.group(2) + m.group(3) + m.group(1)
-    h = re.sub(r'(<div class="repere" id="debut-[a-z]+"></div>)\s*(<section[^>]*>\s*<h1[^>]*>.*?</h1>)(\s*)',
+        return m.group(2) + "\n" + m.group(3) + m.group(1)
+    h = re.sub(r'(<div class="repere" id="debut-[a-z]+"></div>)((?:\s*</section>)*)\s*'
+               r'(<section[^>]*>\s*<h1[^>]*>.*?</h1>)',
                apres_titre, h, flags=re.S)
     return h
 
