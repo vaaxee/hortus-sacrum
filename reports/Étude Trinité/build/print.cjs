@@ -16,7 +16,15 @@ const fs = require('fs');
   await page.evaluate(() => document.fonts.ready);
   const info = {};
   if (mode === 'paged') {
-    await page.waitForFunction(() => window.__pagedDone, null, { timeout: 900000, polling: 1000 });
+    const t0 = Date.now();
+    let last = -1;
+    for (;;) {
+      const st = await page.evaluate(() => [!!window.__pagedDone, document.querySelectorAll('.pagedjs_page').length]);
+      if (st[0]) break;
+      if (st[1] !== last && process.env.PAGED_PROGRESS) { console.error(`paged.js : ${st[1]} pages (${Math.round((Date.now() - t0) / 1000)} s)`); last = st[1]; }
+      if (Date.now() - t0 > 3600000) throw new Error('paged.js : délai dépassé');
+      await new Promise((r) => setTimeout(r, 2000));
+    }
     Object.assign(info, await page.evaluate(() => {
       const pages = Array.from(document.querySelectorAll('.pagedjs_page'));
       const idx = (id) => {
