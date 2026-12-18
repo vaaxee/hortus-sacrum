@@ -101,7 +101,7 @@ L'article de 1974 en donne la forme ontologique :
 >
 > — Guérard des Lauriers, « La struttura ternaria dell'ente creato », pp. 470 et 474 [L, OCR] ; trad. de l'étude (T-9.6)
 
-L'« ouverture » n'est pas une potentialité : le même article de 1974 dit l'Acte incréé « puramente Atto » et, pour cette raison, « perfettamente, reciprocità » (p. 445). « Co-essentiels » signifie que ni l'Un ni le Distinct n'est antérieur à l'autre. Une précision de lecture : la phrase de 1966 selon laquelle « le « simple » est, par nature, compatible avec le « distinct » » (PD, p. 159) concerne l'immanence de l'opération divine, non la Trinité. La transférer aux Personnes est une application de l'étude[^g9-20].
+L'« ouverture » n'est pas une potentialité : le même article de 1974 dit l'Acte incréé « puramente Atto » et, pour cette raison, « perfettamente, reciprocità » (p. 445). « Co-essentiels » signifie que ni l'Un ni le Distinct n'est antérieur à l'autre. Une précision de lecture : la phrase de 1966 selon laquelle « le « simple » est, par nature, compatible avec le « distinct » » (*La preuve de Dieu*, p. 159) concerne l'immanence de l'opération divine, non la Trinité. La transférer aux Personnes est une application de l'étude[^g9-20].
 
 Il en tire l'« unité d'ordre » de l'Incréé. Les processions sont la *ratio* de la procession des créatures, et l'unité de l'acte est donc du même type, à l'analogie près, dans l'effet et dans la Cause :
 
@@ -111,7 +111,7 @@ Il en tire l'« unité d'ordre » de l'Incréé. Les processions sont la *ratio*
 >
 > — Guérard des Lauriers, « La struttura ternaria dell'ente creato », pp. 446-447 [L, image] ; trad. de l'étude (T-9.7)
 
-Le « si l'on peut dire » est de l'auteur. Il interdit de lire « ensemble » comme une collection, en accord avec PD, p. 14 : ce qui intègre l'Ordre de la Simplicité ne fait pas nombre. Même page : la relation « n'est parfaitement réciproque que dans l'Incréé ».
+Le « si l'on peut dire » est de l'auteur. Il interdit de lire « ensemble » comme une collection, en accord avec *La preuve de Dieu*, p. 14 : ce qui intègre l'Ordre de la Simplicité ne fait pas nombre. Même page : la relation « n'est parfaitement réciproque que dans l'Incréé ».
 
 **Le nombre de Dieu (1940).** L'article de 1940 part d'une remarque sur saint Thomas : on ne peut « n'être pas frappé du rôle peu organique qu'y jouent les questions de nombre ». Le nombre y intervient « post factum », une fois les processions et les relations établies[^g9-21]. Guérard des Lauriers propose de partir du nombre, sans prétendre démontrer : « Les réflexions que nous proposons ne prétendent nullement à cette valeur démonstrative. Elles valent parce que leurs conclusions sont déjà établies par ailleurs » (pp. 61-62). Il formule ainsi le donné évangélique :
 
@@ -235,7 +235,7 @@ Il faut le dire nettement : cette « Satisfaction » n'est pas celle de III, q. 
 
 L'agrément est donné « exclusivement *ratione Personæ* » : la Complaisance du Père porte sur l'Humanité assumée « inconditionnellement dans l'Amour même dont le Fils est aimé » (Jn 3, 35 ; 14, 31). L'Agonie est décrite comme la tension, « psychologiquement éprouvée », entre l'Anaphore et la Satisfaction. Cette tension ne se résout que par « l'unité d'être du Verbe incarné »[^g9-34]. Enfin, l'unité de l'acte rédempteur, mesuré à la fois par le vouloir divin et par le vouloir humain, est fondée sur la *terminatio* : l'acte a d'« être terminé » exclusivement dans l'Être du Verbe. On retrouve ici, appliquée à l'agir, la thèse de 1959 sur l'assomption[^g9-35].
 
-**Marie et le sacerdoce.** Dans cette économie, Marie offre « la première et d'une manière propre, en vertu de la relation personnelle » qui l'unit au Verbe (1977). Le Christ, en se sacrifiant, assume l'acte de Marie qui l'offre, comme le Verbe, en s'incarnant, a assumé ce qui procède de Marie qui le conçoit[^g9-36]. Guérard des Lauriers répond à l'objection tirée de *unus mediator* (1 Tm 2, 5) par un exemple trinitaire : une opération une peut avoir un principe qui comporte distinction, et « la Spiration du Saint-Esprit suffit à le prouver » (S4, [322] 1). C'est la seule mention de la spiration dans ce texte. Elle sert d'exemplaire, non de preuve, et l'auteur ajoute que « l'explication positive ne peut procéder que de principes propres ». Sur la messe elle-même, il tient deux points. La consécration du pain réalise la Présence, qui est « pour le Sacrifice ». Le sacrifice est accompli « formellement » par la seconde consécration[^g9-37]. Il ne nomme ni Lugo, ni de la Taille, ni Billot dans les textes lus. On ne peut donc le classer parmi les théories de l'immolation sans application de l'étude.
+**Marie et le sacerdoce.** Dans cette économie, Marie offre « la première et d'une manière propre, en vertu de la relation personnelle » qui l'unit au Verbe (1977). Le Christ, en se sacrifiant, assume l'acte de Marie qui l'offre, comme le Verbe, en s'incarnant, a assumé ce qui procède de Marie qui le conçoit[^g9-36]. Guérard des Lauriers répond à l'objection tirée de *unus mediator* (1 Tm 2, 5) par un exemple trinitaire : une opération une peut avoir un principe qui comporte distinction, et « la Spiration du Saint-Esprit suffit à le prouver » (« Marie est co-Rédemptrice », [322] 1). C'est la seule mention de la spiration dans ce texte. Elle sert d'exemplaire, non de preuve, et l'auteur ajoute que « l'explication positive ne peut procéder que de principes propres ». Sur la messe elle-même, il tient deux points. La consécration du pain réalise la Présence, qui est « pour le Sacrifice ». Le sacrifice est accompli « formellement » par la seconde consécration[^g9-37]. Il ne nomme ni Lugo, ni de la Taille, ni Billot dans les textes lus. On ne peut donc le classer parmi les théories de l'immolation sans application de l'étude.
 
 ## 9.7 Portée pour les objections et jugement
 
@@ -246,19 +246,19 @@ L'agrément est donné « exclusivement *ratione Personæ* » : la Complaisance 
 
 | Famille de difficulté (ch. 10) | Apport de Guérard des Lauriers | Statut |
 |---|---|---|
-| 1. Contradiction logique (ch. 1) | Univocité / analogie : l'univocité ne connaît qu'identité ou opposition (1936) ; un aspect réellement distinct qui « ne fait pas nombre » (ORD, p. 524) | texte (principes) ; application à l'axiome *quae sunt eadem* |
+| 1. Contradiction logique (ch. 1) | Univocité / analogie : l'univocité ne connaît qu'identité ou opposition (1936) ; un aspect réellement distinct qui « ne fait pas nombre » (« L'ordre implique… », p. 524) | texte (principes) ; application à l'axiome *quae sunt eadem* |
 | 2. Identité et prédication (ch. 1) | *totum non totaliter* ; saisie complexe du simple | texte |
-| 3. Unité numérique (ch. 2) | « l'existence de Dieu ne fait pas nombre avec la réalité de la Trinité » ; « il n'y a pas de nombre en Dieu » au sens prédicamental ; « Du trois au Trois » | texte (DF I, p. 275 ; MND, p. 82, n. 1, lacunaire) |
+| 3. Unité numérique (ch. 2) | « l'existence de Dieu ne fait pas nombre avec la réalité de la Trinité » ; « il n'y a pas de nombre en Dieu » au sens prédicamental ; « Du trois au Trois » | texte (*Dimensions de la foi*, t. I, p. 275 ; « Le mystère du nombre de Dieu », p. 82, n. 1, lacunaire) |
 | 4. Distinction réelle (ch. 2) | « il y a en Dieu distinction et unité » ; distinction « dans la réciprocité des relations » | texte |
 | 5. Simplicité (ch. 3) | Simplicité « crue » ouverte au Distinct ; l'Un et le Distinct co-essentiels ; Personne / essence : pas de distinction réelle | texte (thèse de foi) ; aucune qualification de la distinction formelle / virtuelle |
 | 6. Relations subsistantes (ch. 4) | Personne « toute relative par essence et donc dans son être » ; réciprocité, réalité de la relation ; pas de relation de relation | texte ; transfert du « pas de relation de relation » : application |
 | — Perfection relative ; existences (ch. 4) | — | silence |
 | 7. Génération et procession (ch. 5) | Intellection subsistante ; génération « sous le régime de l'amour essentiel » ; le Père, « fécondité de Dieu » subsistant personnellement | texte |
-| 8. Communication de l'essence (ch. 5) | Le Verbe « Conformité à l'Essence Trine », qui « termine et participe la Communication » (QV, p. 92) | texte (une formule) |
+| 8. Communication de l'essence (ch. 5) | Le Verbe « Conformité à l'Essence Trine », qui « termine et participe la Communication » (« Question et vérité », p. 92) | texte (une formule) |
 | 9. Égalité, « pourquoi trois », conscience (ch. 6) | « nécessité infiniment libre » ; C(n,2) = n réduit à une représentation ; quinta via sans portée trinitaire ; intellection non « monopolisée » par le Verbe | texte |
 | 10. Attributs et appropriation (ch. 7) | Appropriation au niveau de l'effet ; « même formalité » au niveau de l'Acte créateur ; Satisfaction, « plus haute des appropriations » | texte |
 | 11. Opérations et missions (ch. 7) | « Le Dieu cause est, adéquatement, le Dieu Trinité » ; assomption : « termine sans produire » ; offrande à « toute la Trinité », référée au Père « parce qu'il est Fils » | texte ; lecture de « opération propre » comme terme propre : application |
-| 12. Exégèse (ch. 8) | 2 Jn 3, seul lieu où le Fils est « du Père » ; l'Écriture évite l'appropriation exclusive du Fils par le Père | texte (DF II, p. 309, n. 1) |
+| 12. Exégèse (ch. 8) | 2 Jn 3, seul lieu où le Fils est « du Père » ; l'Écriture évite l'appropriation exclusive du Fils par le Père | texte (*Dimensions de la foi*, t. II, p. 309, n. 1) |
 
 **Ce qu'il résout.** Sa contribution la plus nette porte sur la simplicité (famille 5). L'objection suppose que la simplicité est l'exclusion de toute distinction. Guérard des Lauriers répond par la distinction des deux saisies : la simplicité « conclue » est l'éviction du complexe, la simplicité « crue » est ouverte au Distinct. L'étude en tire une application : la simplicité que la raison démontre est négative, et elle ne peut donc exclure ce que seule la foi fait connaître. L'objection prend pour l'essence de la simplicité ce qui n'en est que le concept philosophique. L'auteur ne formule pas lui-même ce raisonnement contre une objection précise, mais il en donne toutes les prémisses. La même distinction éclaire la famille 3 : qu'il « n'y a pas de nombre en Dieu » au sens prédicamental, cela ne dispense pas de confesser « trois », mais cela ôte au compte la portée que lui prête l'objection de quaternité. Enfin, la définition de la Personne divine par la relation « par essence et donc dans son être » fournit au chapitre 4 un critère simple. Une relation ne peut être personne que là où l'essence est l'être. L'objection selon laquelle une relation n'est pas une personne est vraie de toute relation créée, et la gradation « essence, être, opération » montre pourquoi.
 
@@ -281,7 +281,7 @@ Aucune de ces divergences ne touche le dogme. Toutes trois relèvent de la const
 
 [^g9-1]: Bibliographie : *Divinitas* 12 (1968), pp. I-VI [A]. Inscription de la cellule rapportée par Murro (note 15) [P].
 
-[^g9-2]: Corpus et statuts : notes 15, 19 (§§ N, O, P.1), 20 (§ H). « Le mystère du salut », *Divinitas* 12 (1968), pp. 375-474 [A] ; annonce de la suite de ST, p. 444 [A].
+[^g9-2]: Sigles employés dans les notes de ce chapitre : DF = *Dimensions de la foi* (1952) ; PD = *La preuve de Dieu et les cinq voies* (1966) ; PDA = *Le péché et la durée de l'Ange* (1965) ; DR = « La distinction réelle entre l'essence et l'acte d'être » (1959) ; ORD = « L'ordre implique, par essence, le caractère transcendental » (1960) ; NDD = « Le mystère du nombre de Dieu » (1940) ; ST = « La struttura ternaria dell'ente creato » (1974) ; QV = « Question et vérité » (1967) ; ED = « L'essere e Dio » (1969) ; SIT = « Statut inductif de la théologie » (1941-1942) ; MU = « Ce qui est mû est mû par un autre » (1950) ; RT = *Revue thomiste* ; CdC = *Cahiers de Cassiciacum* (1979-1981). Corpus et statuts : notes 15, 19 (§§ N, O, P.1), 20 (§ H). « Le mystère du salut », *Divinitas* 12 (1968), pp. 375-474 [A] ; annonce de la suite de ST, p. 444 [A].
 
 [^g9-3]: SIT, pp. 34, 37, 40, 45 [L, texte JSTOR]. La réserve de SIT, p. 38, sur la « personne-relation » parmi les hypothèses porte sur le statut épistémologique de cette notion ; elle ne la nie pas.
 
@@ -303,7 +303,7 @@ Aucune de ces divergences ne touche le dogme. Toutes trois relèvent de la const
 
 [^g9-12]: DR, pp. 35, 41, 45-46 [L, OCR ; collation sur image impossible].
 
-[^g9-13]: MND, pp. 72-73 [L, texte PDF] ; Cajetan, *In Iam*, q. 32, a. 2, n. 13.
+[^g9-13]: NDD, pp. 72-73 [L, texte PDF] ; Cajetan, *In Iam*, q. 32, a. 2, n. 13.
 
 [^g9-14]: PDA, p. 43 [L, OCR] ; MU, p. 27 [L, texte JSTOR] ; ORD, p. 505, n. 1 [L, image] (T-9.5).
 
@@ -313,15 +313,15 @@ Aucune de ces divergences ne touche le dogme. Toutes trois relèvent de la const
 
 [^g9-17]: « L'activité de jugement » III, *RSPT* 25 (1936), pp. 282, 298 [L, texte JSTOR ; p. 282 ligne tronquée].
 
-[^g9-18]: DF I, pp. 275, 397 [L, OCR] ; DF II, n. IV 604, 835-839 (renvoi à MND).
+[^g9-18]: DF I, pp. 275, 397 [L, OCR] ; DF II, n. IV 604, 835-839 (renvoi à NDD).
 
 [^g9-19]: PDA, pp. 7, 298-300 [L, OCR].
 
 [^g9-20]: PDA, p. 5 ; PD, pp. 14, 159, 163 [L, OCR] ; ST, p. 445 [L, OCR] (T-9.6).
 
-[^g9-21]: MND, pp. 59-60 [L, texte PDF ; fin de ligne tronquée p. 60] (T-9.8).
+[^g9-21]: NDD, pp. 59-60 [L, texte PDF ; fin de ligne tronquée p. 60] (T-9.8).
 
-[^g9-22]: MND, p. 82, n. 1 [P : texte lacunaire, fins de ligne tronquées ; les crochets du dossier ne sont pas reproduits ici] (T-9.8).
+[^g9-22]: NDD, p. 82, n. 1 [P : texte lacunaire, fins de ligne tronquées ; les crochets du dossier ne sont pas reproduits ici] (T-9.8).
 
 [^g9-23]: DF I, pp. 349, 558 [L, OCR] (T-9.10). DF II, n. IV 31, qui donne les relations subsistantes comme conclusion théologique, en qualifie le statut épistémologique : il ne la met pas en doute.
 
@@ -333,9 +333,9 @@ Aucune de ces divergences ne touche le dogme. Toutes trois relèvent de la const
 
 [^g9-27]: DF II, Exc. IV, pp. 235-236 [L, OCR] (T-9.11).
 
-[^g9-28]: DF II, Exc. XII, p. 309 ; Exc. VIII, p. 283 [L, OCR] ; PDA, pp. 190-191 [L, OCR] ; S4, [332] [L, HTML].
+[^g9-28]: DF II, Exc. XII, p. 309 ; Exc. VIII, p. 283 [L, OCR] ; PDA, pp. 190-191 [L, OCR] ; « Marie est co-Rédemptrice », [332] [L, HTML].
 
-[^g9-29]: S4, [322] 2 et n. 2 [L, HTML] ; CdC 3-4, § 92, n. 75 [L] (T-9.13).
+[^g9-29]: « Marie est co-Rédemptrice », [322] 2 et n. 2 [L, HTML] ; CdC 3-4, § 92, n. 75 [L] (T-9.13).
 
 [^g9-30]: CdC 2 (1979), § 13 [L].
 
@@ -345,11 +345,11 @@ Aucune de ces divergences ne touche le dogme. Toutes trois relèvent de la const
 
 [^g9-33]: *Analyse du nouveau rite de la messe de 1969*, « sous la direction du P. Guérard des Lauriers » [L, HTML ; attribué] (T-9.15).
 
-[^g9-34]: S4, [221], [232], [233] 1, [33] 1 [L, HTML ; « Jo. III, 55 » imprimé pour 3, 35] (T-9.16).
+[^g9-34]: « Marie est co-Rédemptrice », [221], [232], [233] 1, [33] 1 [L, HTML ; « Jo. III, 55 » imprimé pour 3, 35] (T-9.16).
 
-[^g9-35]: S4, [322] 3 [L, HTML] (T-9.16).
+[^g9-35]: « Marie est co-Rédemptrice », [322] 3 [L, HTML] (T-9.16).
 
-[^g9-36]: *Réflexions sur le nouvel ordo missæ* (1977), ch. II, 1, c [L, HTML] ; S4, [322], [331] [L, HTML].
+[^g9-36]: *Réflexions sur le nouvel ordo missæ* (1977), ch. II, 1, c [L, HTML] ; « Marie est co-Rédemptrice », [322], [331] [L, HTML].
 
 [^g9-37]: *Réflexions*, [151]-[153] [L, HTML] ; ce dernier point s'appuie sur IV *Sent.* d. 8, q. 2, a. 2 et III, q. 78, a. 3.
 

@@ -90,7 +90,7 @@ Le dilemme de la liberté tombe devant q. 41, a. 2. « Par volonté » peut marq
 
 ### 5.3.5 Deux sens de l'aséité
 
-Pour saint Thomas, n'être d'aucun autre est la propriété personnelle du Père, l'innascibilité. C'est une négation, et poser deux innascibles reviendrait à poser deux dieux (q. 33, a. 4 et ad 4). Florence le confirme : le Père est « *principium sine principio* », le Fils « *principium de principio* » (DS 1331 [P]). Calvin a attribué l'aséité à l'essence : « *filium, quatenus Deus est, fatemur ex se ipso esse, sublato personae respectu* » (*Inst.* I, 13, § 25 [L, OCR] ; Annexe, T-5.2). Bellarmin juge l'erreur verbale. Pétau la juge doctrinale. Franzelin rapporte que le mot *autotheos* vient d'Origène, chez qui il est réservé au Père. Bellarmin fixe une terminologie qui ôte toute prise au dilemme de Wissowatius.
+Pour saint Thomas, n'être d'aucun autre est la propriété personnelle du Père, l'innascibilité. C'est une négation, et poser deux innascibles reviendrait à poser deux dieux (q. 33, a. 4 et ad 4). Florence le confirme : le Père est « *principium sine principio* », le Fils « *principium de principio* » (DS 1331 [L]). Calvin a attribué l'aséité à l'essence : « *filium, quatenus Deus est, fatemur ex se ipso esse, sublato personae respectu* » (*Inst.* I, 13, § 25 [L, OCR] ; Annexe, T-5.2). Bellarmin juge l'erreur verbale. Pétau la juge doctrinale. Franzelin rapporte que le mot *autotheos* vient d'Origène, chez qui il est réservé au Père. Bellarmin fixe une terminologie qui ôte toute prise au dilemme de Wissowatius.
 
 Le Fils est Dieu *ad se*, puisque le nom de Dieu n'est pas relatif. Il n'est pas Dieu *a se*, ce qui signifierait « être produit par soi », mais *a Patre* ; le Père lui-même n'est pas *a se* mais *a nullo* ; quant à *autotheos*, le mot peut signifier « *verissime Deus* » (*De Christo* II, c. 19, pp. 333-336 [L, OCR] ; texte : Annexe, T-5.6, § 3.6).
 
@@ -132,7 +132,7 @@ Ces réponses ne démontrent pas la génération : elles valent « *Trinitate po
 
 <!-- BIBLIO:
 - Concile du Latran IV (1215), c. 2 Damnamus, DS 803-807 / DB 431-433 ; Denzinger latin, http://patristica.net/denzinger/ — [L]
-- Concile de Florence, bulle Cantate Domino (1442), DS 1331 / anc. 704 — [P]
+- Concile de Florence, bulle Cantate Domino (décret pour les Jacobites, 1442), DS 1331 / anc. 704 — [L] (texte intégral de DS 1330-1332 : Annexe, T-0.3)
 - Thomas d'Aquin, Summa theologiae I, q. 27, 32, 33, 39, 41, 42, corpusthomisticum.org, https://www.corpusthomisticum.org/sth1015.html et https://www.corpusthomisticum.org/sth1028.html — [L, texte électronique]
 - Thomas d'Aquin, Summa contra Gentiles IV, c. 10 et 14, https://www.corpusthomisticum.org/scg4001.html — [L, texte électronique]
 - Jean Capréolus, Defensiones theologiae divi Thomae, I, d. 7, q. 1, éd. Paban-Pègues, Tours, Cattier, 1900, t. I, pp. 270-280, https://archive.org/details/defensionestheol01capr — [L, OCR médiocre]

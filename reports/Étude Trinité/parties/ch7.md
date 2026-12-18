@@ -141,7 +141,7 @@ Repris à la lumière de Guérard des Lauriers, ce jugement se précise ainsi. L
 <!-- BIBLIO:
 - Concile de Sens (1140/1141), Capitula errorum Petri Abaelardi, Denz. 368 (num. récente 721), http://patristica.net/denzinger/ — [L, texte électronique ; non collationné sur Mansi]
 - VIe concile de Tolède (638), Denz. 491 ; XIe concile de Tolède (675), symbole, §§ 28-29, 44, 50-52, 54-55, Denz. 531-538, http://patristica.net/denzinger/ — [L, texte électronique]
-- Concile du Latran IV (1215), Firmiter — [P] ; Concile de Florence, Cantate Domino, DS 1331 — [P]
+- Concile du Latran IV (1215), Firmiter — [P] ; Concile de Florence, Cantate Domino (décret pour les Jacobites), DS 1331 — [L] (texte intégral de DS 1330-1332 : Annexe, T-0.3)
 - Thomas d'Aquin, Summa theologiae I, q. 30 a. 2 ; q. 32 a. 1 ; q. 39 a. 7-8 ; q. 42 a. 6 ; q. 43 a. 1-8, https://www.corpusthomisticum.org/sth1028.html ; I, q. 45 a. 6-7, https://www.corpusthomisticum.org/sth1044.html ; III, q. 3, https://www.corpusthomisticum.org/sth4002.html ; III, q. 20-23, https://www.corpusthomisticum.org/sth4016.html — [L, texte électronique ; III q. 3 a. 8 P]
 - Thomas d'Aquin, Quaestiones disputatae de veritate, q. 7 a. 3, https://www.corpusthomisticum.org/qdv05.html — [L] ; Scriptum super Sententiis I, d. 31, q. 1 a. 2 et q. 2 a. 1, https://www.corpusthomisticum.org/snp1026.html — [L] ; Summa contra Gentiles IV, c. 8, https://www.corpusthomisticum.org/scg4001.html — [L]
 - Bonaventure, Breviloquium I, c. 6, dans Tria opuscula, Quaracchi, 3e éd., 1911, pp. 47-49, https://archive.org/details/triaopusculaseraphici3ed — [L, OCR fortement dégradé] ; In I Sent. d. 34, q. 3 (via Franzelin) — [I]

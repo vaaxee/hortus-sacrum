@@ -1,6 +1,6 @@
 # Appareil
 
-L'appareil comprend trois parties : la bibliographie des ouvrages effectivement consultés (A), le répertoire des textes en ligne (B) et le répertoire des documents restant à obtenir (C). La bibliographie est établie à partir des blocs BIBLIO des ch. 0 à 9, dédoublonnés ; les répertoires B et C complètent ces blocs par les notes de recherche (dossiers 01-08 et 09-14, le second primant en cas de conflit).
+L'appareil comprend trois parties : la bibliographie des ouvrages effectivement consultés (A), le répertoire des textes en ligne (B) et le répertoire des documents restant à obtenir (C). La bibliographie est établie à partir des blocs BIBLIO des ch. 0 à 9, dédoublonnés ; les répertoires B et C complètent ces blocs par les notes de recherche (dossiers 01-08 et 09-14, le second primant en cas de conflit ; pour Guérard des Lauriers, référence directrice, notes 15-20, les notes 18 et 19 primant sur la note 16 et la note 20 sur la note 17).
 
 Statuts : [L] lu en entier pour les lieux indiqués ; [P] lu en partie ; [I] repéré, non lu ; [A] à obtenir (introuvable ou inaccessible). « OCR seul » signale une lecture sur la couche texte, non collationnée ; « sur image » une collation sur la photographie de l'imprimé ; « texte électronique » une édition numérique sans image. Les chiffres entre parenthèses renvoient aux chapitres où l'ouvrage est utilisé.
 
@@ -8,7 +8,7 @@ Statuts : [L] lu en entier pour les lieux indiqués ; [P] lu en partie ; [I] rep
 
 ### I. Magistère
 
-*Enchiridion symbolorum* (Denzinger), texte latin à double numérotation (DS / DB), en ligne sur patristica.net [L pour les lieux cités, texte électronique ; fautes de transcription corrigées tacitement] (0-9). Lieux lus : symbole *Quicumque*, DS 75 ; XIe concile de Tolède (675), DS 525-532 / DB 275-281 ; concile de Reims (1148), DB 389-392 (sans numéro DS dans l'édition consultée) ; IVe concile du Latran (1215), c. 1 *Firmiter* et c. 2 *Damnamus*, DS 800, 803-807 / DB 431-433 (*Firmiter* [P] au ch. 7) ; IIe concile de Lyon, DS 850-851 ; concile de Florence, *Laetentur caeli* et *Cantate Domino*, DS 1300-1302, 1330-1332 (DS 1331 noté [P] aux ch. 5 et 7) ; Pie VI, *Auctorem fidei*, DS 2697-2698 ; concile du Vatican, *Dei Filius*, DS 3015-3017, 3041 ; DS 3225-3226.
+*Enchiridion symbolorum* (Denzinger), texte latin à double numérotation (DS / DB), en ligne sur patristica.net [L pour les lieux cités, texte électronique ; fautes de transcription corrigées tacitement] (0-9). Lieux lus : symbole *Quicumque*, DS 75 ; XIe concile de Tolède (675), DS 525-532 / DB 275-281 ; concile de Reims (1148), DB 389-392 (sans numéro DS dans l'édition consultée) ; IVe concile du Latran (1215), c. 1 *Firmiter* et c. 2 *Damnamus*, DS 800, 803-807 / DB 431-433 (*Firmiter* [P] au ch. 7) ; IIe concile de Lyon, DS 850-851 ; concile de Florence, *Laetentur caeli* et *Cantate Domino* (décret pour les Jacobites), DS 1300-1302, 1330-1332 (texte intégral : Annexe, T-0.3) ; Pie VI, *Auctorem fidei*, DS 2697-2698 ; concile du Vatican, *Dei Filius*, DS 3015-3017, 3041 ; DS 3225-3226.
 
 Concile de Sens (1140/1141), *Capitula errorum Petri Abaelardi*, Denz. 368 (num. récente 721) [L, texte électronique ; non collationné sur Mansi] (7).
 
@@ -220,6 +220,54 @@ TheTorah.com, « The Trinity and Medieval Jewish and Muslim Critiques » (relais
 
 Christian B. Wagner, « The Logical Problem of the Trinity: Brief Considerations », 4 juin 2025 [L ; ne traite pas l'aséité] (5).
 
+### VII. Œuvres du P. Guérard des Lauriers (référence directrice) et études
+
+Les œuvres sont rangées par date. Les sigles sont ceux des notes des chapitres : DF = *Dimensions de la foi* ; PD = *La preuve de Dieu et les cinq voies* ; DR = « La distinction réelle entre l'essence et l'acte d'être » ; ORD = « L'ordre implique, par essence, le caractère transcendental » ; NDD = « Le mystère du nombre de Dieu » ; ST = « La struttura ternaria dell'ente creato » ; QV = « Question et vérité » ; ED = « L'essere e Dio » ; SIT = « Statut inductif de la théologie » ; MU = « Ce qui est mû est mû par un autre » ; RT = *Revue thomiste* ; CdC = *Cahiers de Cassiciacum*. Sources : notes de recherche 15-20.
+
+« L'activité de jugement. III. De l'unité idéale à l'un existant », *Revue des sciences philosophiques et théologiques* 25 (1936), pp. 269-298 [L, texte JSTOR ; lignes tronquées] (9).
+
+« Le mystère du nombre de Dieu » (signé L.-B.), *RSPT* 29 (1940), pp. 59-83 (JSTOR 44410562) [L, texte PDF ; fins de ligne tronquées pp. 60, 66-67, 70-71, 74, 80-82 ; p. 82, n. 1, lacunaire] (1, 2, 4, 6, 9).
+
+« Statut inductif de la théologie », *Les sciences philosophiques et théologiques* 1 (1941-1942), pp. 28-51 (JSTOR 44412710) [L, texte JSTOR] (0, 9).
+
+« Ce qui est mû est mû par un autre », *RSPT* 34 (1950), pp. 9-29 (JSTOR 44413483) [L, texte JSTOR] (4, 9).
+
+*Dimensions de la foi*, 2 vol., Paris, Cerf, 1952 [L, OCR ; aucune collation sur image possible] (0-9).
+
+« L'Immaculée-Conception, clé des privilèges de Marie », *RT* 55 (1955), pp. 477-518, et 56 (1956), pp. 43-87 [P, OCR ; lecture ciblée ; pagination à collationner] (4, 7, 9).
+
+« La distinction réelle entre l'essence et l'acte d'être. Note épistémologique », *RT* 59 (1959), pp. 32-78 [L, OCR ; collation sur image impossible] (0, 1, 3-5, 7, 9).
+
+« Chronique de mariologie. Méthode en théologie mariale », *RT* 59 (1959), pp. 738-781 [P, OCR ; pp. 741-742] (0, 9).
+
+« L'ordre implique, par essence, le caractère transcendental », *Zeitschrift für philosophische Forschung* 14 (1960), pp. 505-525 (JSTOR 20481150) [L, sur image pour les pages citées] (1-4, 6, 9).
+
+« Mariologie et Économie. À propos de la virginité *in partu* », *RT* 62 (1962), pp. 203-233 [P, OCR] (0, 1, 3, 9).
+
+*Le péché et la durée de l'Ange*, Rome, Desclée, 1965 (Collectio philosophica Lateranensis 10) [L, OCR ; pp. 5-126 et ch. V] (0-4, 6, 9).
+
+*La preuve de Dieu et les cinq voies*, *Divinitas* 10 (1966), fasc. 1, pp. 5-235 [L, OCR] (0, 2-7, 9).
+
+« Question et vérité », *Renovatio* 2 (1967), n° 1, pp. 63-94 [L, OCR] (9).
+
+« L'essere e Dio » I-II, *Renovatio* 4 (1969), n° 1, pp. 11-37, et n° 2, pp. 217-234, trad. ital. F. Garrone [L, OCR ; original français non obtenu] (0, 9).
+
+*Breve esame critico del Novus Ordo Missae* (1969), partie doctrinale ; rédaction italienne de V. C. Guerrini ; éd. Verrua Savoia, Sodalitium, 2009 [L, OCR ; sections III-V et *Avvertenza*] (7, 9). Texte français dans *Itinéraires* 141 (1970) [I].
+
+(Attribué) « Analyse du nouveau rite de la messe de 1969 » [L, HTML ; attribution non établie] (9).
+
+« L'Offertoire de la Messe et le Nouvel Ordo Missæ », *Itinéraires* 158 (1971, selon Massia), pp. 29-69, lu dans la reproduction de *Réflexions sur le nouvel ordo missæ* (1977) [L, HTML non collationné] (7, 9).
+
+« La struttura ternaria dell'ente creato », *Renovatio* 9 (1974), n° 4, pp. 443-479, trad. ital. M. Caselli [L, OCR ; pp. 446-449 et 454-455 sur image ; seule la partie [11] a paru] (2-5, 9).
+
+« Marie est co-Rédemptrice », *La Pensée catholique* 152 (1974), pp. 17-57 [L, HTML non collationné] (7, 9).
+
+*Cahiers de Cassiciacum* 1-6 (1979-1981) [L, OCR pour le n° 1, pp. 1-91, et le n° 3-4, ch. I et §§ 92-97 ; P pour les autres] (0, 5-7, 9).
+
+Interview, *Sodalitium*, éd. française, n° 13 (mars 1988), pp. 18-34 [L, q. 5-6] (9).
+
+Études et relais : G. Murro, « Vie de Monseigneur Guérard des Lauriers », *Sodalitium* n° 18 (avril 1989) [L selon la note 15 ; noté P au ch. 9] (9) ; J. de Massia F.S.S.P., « L'offertoire de la messe et le sacrifice », *Tu es Petrus* XIV (2017) [P ; thèses « rapportées par Massia »] (9) ; Cl. Barthe, recension de Massia 2022, *L'Homme nouveau*, 8 mai 2023 [L pour la recension] (9) ; Th. Marschler, notice du *Biographisch-Bibliographisches Kirchenlexikon* (PDF Augsburg OPUS 51004) [L pour l'extrait bibliographique] (9) ; L.-M. de Blignières, *Le mystère de l'être. L'approche thomiste de Guérard des Lauriers*, Paris, Vrin, 2007 [A] (0).
+
 ## B. Répertoire des textes en ligne
 
 Les liens ci-dessous sont ceux des blocs BIBLIO et des notes de recherche ; seuls sont retenus ceux qui donnent accès à un ouvrage identifié. Les numérisations repérées mais non dépouillées sont signalées [I].
@@ -374,6 +422,31 @@ Les liens ci-dessous sont ceux des blocs BIBLIO et des notes de recherche ; seul
 | Miravalle, *Journal of Analytic Theology* (2025) | https://jat-ojs-baylor.tdl.org/jat/article/download/606/691 |
 | Wagner, « The Logical Problem of the Trinity » (2025) | https://www.christianbwagner.com/post/the-logical-problem-of-the-trinity-brief-considerations |
 
+### 7. Guérard des Lauriers
+
+| Ouvrage | Lien |
+|---|---|
+| « L'activité de jugement » III (1936) | isidore.co, Zotero GQYT83RZ |
+| « Le mystère du nombre de Dieu » (1940) | https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/FTQRSXRP/des%20Lauriers%20-%201940%20-%20LE%20MYST%C3%88RE%20DU%20NOMBRE%20DE%20DIEU.pdf |
+| « Statut inductif de la théologie » (1941-1942) | https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/URYXSH5Y/ |
+| « Ce qui est mû est mû par un autre » (1950) | https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/AY74GPQD/ |
+| *Dimensions de la foi*, t. I ; t. II | https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/15.%20Supplementum%20-%20Dogma%20&%20Moral/Dogma/Articles/Des%20Lauriers,%20OP/Des%20Lauriers,%20OP%20-%20Dimensions%20de%20la%20Foi%201_OCR.pdf ; même dossier, « …Foi%202_OCR.pdf » |
+| Articles de la *Revue thomiste* (1955-1956, 1959, 1962) | isidore.co, dossier ITOPL_OCR-layer-only, « Des Lauriers, OP » (« Mariologie et Économie » : Zotero 9XRR9GID) ; revuethomiste.fr |
+| « L'ordre implique, par essence, le caractère transcendental » (1960) | isidore.co, Zotero X58GBTA6 (JSTOR 20481150) |
+| *La preuve de Dieu et les cinq voies* (1966) | https://archive.org/details/divinitas_1966-02_10_1_1 |
+| « Question et vérité » (1967) | https://archive.org/details/siri-renovatio-1967-02-01 |
+| « L'essere e Dio » I-II (1969) | https://archive.org/details/siri-renovatio-1969-04-01 ; https://archive.org/details/siri-renovatio-1969-04-02 |
+| « La struttura ternaria dell'ente creato » (1974) | https://archive.org/details/siri-renovatio-1974-09-04 |
+| *Breve esame critico* (éd. 2009) | http://www.gianfrancobertagni.it (PDF ; lien complet dans la note 17) |
+| (Attribué) « Analyse du nouveau rite de la messe de 1969 » | https://www.regence-christ-roi.fr/doctrine-et-histoire/analyse-du-nouveau-rite-de-la-messe-de-1969-sous-la-direction-du-p%C3%A8re-gu%C3%A9rard-des-lauriers |
+| « L'Offertoire de la Messe » (reproduction de 1977) | http://virgo-maria.org/articles_HTML/2007/007_2007/VM-2007-07-10/Reflexions_NOM_Mgr_Guerard_1977.htm |
+| « Marie est co-Rédemptrice » (1974) | https://www.caritasveritatis.com/marieestco-redemptrice |
+| *Cahiers de Cassiciacum* 1 ; 3-4 | https://liguesaintamedee.ch/doc/Cahiers_de_Cassiciacum_1.pdf ; https://archive.org/details/cahiers_de_cassiciacum_3-4 |
+| Interview, *Sodalitium* 13 (1988) | https://www.sodalitium.eu/interview-de-monseigneur-guerard-lauriers/ |
+| Murro, « Vie de Mgr Guérard des Lauriers » | https://www.sodalitium.eu/vie-de-monseigneur-guerard-des-lauriers/ |
+| Massia, « L'offertoire de la messe et le sacrifice » | https://fsspversailles.org/wp-content/uploads/2019/02/6-Abb%C3%A9-de-Massia-Loffertoire-de-la-messe-et-le-sacrifice-TEP-XIV1.pdf |
+| Marschler, notice BBKL | https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/51004/file/51004.pdf |
+
 ## C. Documents restant à obtenir
 
 Les documents suivants n'ont pu être lus : ils sont introuvables en ligne, inaccessibles (prêt contrôlé, page de vérification, images non servies), ou seulement repérés. Aucune thèse ne leur est attribuée dans l'étude, sinon de seconde main et sous cette forme. La colonne de droite dit ce qu'on en attend, d'après les auteurs qui les citent (notes 09-14).
@@ -404,6 +477,18 @@ Les documents suivants n'ont pu être lus : ils sont introuvables en ligne, inac
 | Henri de Gand, *Summa*, a. 53-56 | [A] : exemplaire en prêt contrôlé | Les positions du XIIIe siècle discutées par Scot et Auriol |
 | Billot, *De Deo uno et trino*, 7e éd. (1935) | [I] : repéré, pour collation seulement | Vérification des numéros de thèses et des leçons de l'OCR |
 | Al-Warrāq, éd. et trad. D. Thomas (Cambridge, 1992) ; Ḥasdai Crescas, trad. Lasker (1992) ; texte d'Abélard condamné à Sens | [P] / [I] : connus par relais | Lecture directe des textes adverses cités de seconde main |
+| Guérard des Lauriers, « Le mystère du salut », *Divinitas* 12 (1968), pp. 375-474 | [A] : pagination confirmée par la notice de Marschler (BBKL) ; *Divinitas* 1968 absent d'archive.org ; connu par une recension (*ETR* 43, 1968) | La sotériologie de l'auteur et son rapport au mystère trinitaire (ch. 7, ch. 9) |
+| Bibliographie de Guérard des Lauriers jusqu'en 1968, *Divinitas* 12 (1968), pp. I-VI | [A] : OCLC 312528412 ; non numérisée | Bibliographie complète ; références des écrits signalés par Murro sans revue ni pages |
+| Guérard des Lauriers, *Le sacrifice : Exposés bibliques et principes de la théologie du sacrifice*, polycopié du Saulchoir (2e partie) ; cité par Massia sous le titre « Principes de la théologie du Sacrifice », p. 28 | [A] : inédit, dactylographié | Sa théologie systématique du sacrifice, connue seulement par Massia (ch. 9, § 9.6) |
+| *Itinéraires* 143 (« Note sur la messe », 1970) ; 141 (texte français du *Breve esame*) ; 146 ; 158 (original de « L'Offertoire de la Messe ») | [A] : non retrouvés en ligne ; le n° 158 n'est lu que dans la reproduction de 1977 ; année 1971 donnée par Massia seul | Collation de « L'Offertoire » ; texte français du *Breve esame* |
+| « Christus novum instituit Pascha… », *Einsicht* 10 (1980), pp. 93-98 et 164-182 | [A] | Le sacrifice et le terme propre du Verbe en 1980 (ch. 7, ch. 9) |
+| *La Présence réelle du Verbe incarné dans les espèces consacrées*, Villegenon, 1987 | [A] : sommaire connu par la notice d'un libraire | L'eucharistie et la relation de l'espèce au Verbe |
+| J. de Massia, *Théologie du sacrifice : la doctrine de saint Thomas d'Aquin et ses prolongements dans l'œuvre du P. Guérard des Lauriers*, Téqui, 2022 (ISBN 978-2-7403-2479-0) | [A] : connu par des recensions (Barthe ; Claves) | Exposé d'ensemble de la doctrine du sacrifice |
+| « Mater Ecclesiae », *Divinitas* 8 (1964), pp. 350-416 ; « Maria, Mère de l'Église », Rome, 1968, pp. 7-19 | [A] | Mariologie et ecclésiologie |
+| « La struttura ternaria dell'ente creato », parties [2], [3], [12] et [13] ; originaux français de « La struttura ternaria » et de « L'essere e Dio » | [A] : seule la partie [11] a paru dans *Renovatio* 1974 ; rien dans les fascicules de 1970-1979 | La partie qui devait « situer les plus hauts mystères » (ch. 3, § 3.3.3 ; ch. 10, § 10.4) |
+| Autres écrits de Guérard des Lauriers : « Le Saint-Esprit, âme de l'Église » (vers 1948) ; contribution à *Le Saint Esprit* (Cerf, 1942) ; *La presenza di Cristo nel sacramento dell'Eucaristia* (1969) ; *Réflexion sur le Novus Ordo Missæ* (Sodalitium, 2019 ; rapport avec 1977 non établi) ; « Le Nouvel Ordo Missae », *La Pensée catholique* 122 ; « Saint Joseph », *Sous la bannière* (1986) ; inédits publiés par Sodalitium (2023-2026) ; la plupart des autres articles de la *Revue thomiste* | [A] / [I] | Compléments sur l'Esprit Saint, l'eucharistie et le sacrifice |
+| Études sur Guérard des Lauriers : L.-M. de Blignières, *Le mystère de l'être* (Vrin, 2007) ; Th. Marschler, *Thomistenlexikon* ; Gilliot, *RSPT* (2020) | [A] / [I] | Lecture d'ensemble de sa métaphysique, pour contrôle |
+| Collations sur image restant à faire (Guérard des Lauriers) | *Dimensions de la foi* entier ; « La distinction réelle » (1959) ; « Le mystère du nombre de Dieu » (fins de ligne, p. 82, n. 1) ; *La preuve de Dieu* (n. 89, pp. 157-159, 163, 171-172) ; *Dimensions de la foi*, t. II, p. 171, n. 7 ; pagination des articles de la *Revue thomiste* | Vérification des leçons de l'OCR avant citation définitive |
 | Collations sur image restant à faire | Torres (Google Books) ; Billuart, Vázquez, Ruiz, Lugo, Arriaga, Godoy, Contenson pp. 176-177 ; Pétau, Maldonat, a Lapide, Estius, Knabenbauer, Cornely (OCR seul) ; Auriol, n. 9-14 (leçon du premier passage) ; Jean de Saint-Thomas sur l'imprimé Vivès ou Solesmes | Confirmation des leçons citées « OCR seul » |
 | Lieux repérés non lus | Ruiz de Montoya, disp. IX-XI, XIV, XXXIV et disp. 30, sect. 7-8 ; Vázquez, disp. 120, c. 4-5 ; Torres, q. 28, a. 2 ; Tournely, articles sur les subsistances et existences relatives ; Henno, *De Deo trino* (pagination) ; lettre d'Agathon (colonne de Hardouin incertaine) ; Thomas, III, q. 3, a. 8 | Compléments aux ch. 1, 4, 5 et 7 |
 

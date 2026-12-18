@@ -1,10 +1,10 @@
 # Annexe aux chapitres 0 et 1 : textes intégraux
 
-Les pièces qui suivent reproduisent sans retouche les blocs latins et les traductions des notes de recherche (dossiers « Trinité objections corpus scolastique » 1 et 2). Les statuts ([L] lu en entier, [P] lu en partie), les mentions « sur image » ou « OCR seul », les notes de collation et les liens de numérisation sont ceux des notes. Les crochets […] marquent les coupures déjà présentes dans les notes ; aucune coupure n'a été ajoutée. Le dossier 2 prime sur le dossier 1 en cas de conflit (voir ch. 0, § 4). Les textes de Crell, d'Auriol et des sociniens sont produits comme pièces de l'objection, non comme autorités.
+Les pièces qui suivent reproduisent sans retouche les blocs latins et les traductions des notes de recherche (dossiers « Trinité objections corpus scolastique » 1 et 2). Les statuts ([L] lu en entier, [P] lu en partie), les mentions « sur image » ou « OCR seul », les notes de collation et les liens de numérisation sont ceux des notes. Les crochets […] marquent les coupures déjà présentes dans les notes ; aucune coupure n'a été ajoutée. Le dossier 2 prime sur le dossier 1 en cas de conflit (voir ch. 0, § 0.4). Les textes de Crell, d'Auriol et des sociniens sont produits comme pièces de l'objection, non comme autorités.
 
 ## T-0.1. XIe concile de Tolède (675), profession de foi, DS 525-532 / DB 275-281
 
-*Renvoi : ch. 0, § 1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 33-51.*
+*Renvoi : ch. 0, § 0.1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 33-51.*
 
 **A2. XIe concile de Tolède (675), profession de foi — DS 525-532 / DB 275-281 **[L]****
 
@@ -29,7 +29,7 @@ Trad. des alinéas décisifs. « (3) […] le Père […] a engendré ineffablem
 
 ## T-0.2. IVe concile du Latran (1215), c. 2 *Damnamus*, DS 803-807 / DB 431-433
 
-*Renvoi : ch. 0, § 1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 73-85.*
+*Renvoi : ch. 0, § 0.1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 73-85.*
 
 **A5. Latran IV, c. 2 *Damnamus* (contre Joachim de Flore) — DS 803-807 / DB 431-433 **[L]** (texte intégral de la partie doctrinale)**
 
@@ -48,7 +48,7 @@ Trad. « [803] Nous condamnons donc et réprouvons le libelle ou traité que l'a
 
 ## T-0.3. Concile de Florence : *Laetentur caeli* (1439), DS 1300-1302 ; *Cantate Domino* (1442), DS 1330-1332
 
-*Renvoi : ch. 0, § 1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 99-107 ; notes de recherche, fichier 05 (dossier 1), l. 111-119.*
+*Renvoi : ch. 0, § 0.1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 99-107 ; notes de recherche, fichier 05 (dossier 1), l. 111-119.*
 
 **A7. Florence, *Laetentur caeli* (1439) — DS 1300-1302 / DB 691 **[L]****
 
@@ -75,7 +75,7 @@ Trad. « [1330] La sacro-sainte Église romaine […] croit fermement, professe 
 
 ## T-0.4. Ier concile du Vatican, *Dei Filius*, c. 4 et canon, DS 3015-3016, 3041
 
-*Renvoi : ch. 0, § 1-2. Provenance : notes de recherche, fichier 05 (dossier 1), l. 147-155.*
+*Renvoi : ch. 0, §§ 0.1-0.2. Provenance : notes de recherche, fichier 05 (dossier 1), l. 147-155.*
 
 **A12. Vatican I, *Dei Filius*, ch. 4 et canon — DS 3015-3016, 3041 / DB 1795-1796, 1816 **[L]****
 
@@ -90,7 +90,7 @@ Trad. « [3015] […] outre ce que la raison naturelle peut atteindre, nous sont
 
 ## T-0.5. Textes du ch. 0 résumés dans le corps : *Quicumque*, Reims, Latran IV *Firmiter*, saint Thomas (I, q. 32, a. 1, ad 2), Báñez, Pesch, Garrigou-Lagrange, Arriaga
 
-*Renvoi : ch. 0, § 1-2. Provenance : première rédaction du ch. 0 (citations recopiées des notes), l. 9-11 ; première rédaction du ch. 0 (citations recopiées des notes), l. 21-23 ; première rédaction du ch. 0 (citations recopiées des notes), l. 27-29 ; première rédaction du ch. 0 (citations recopiées des notes), l. 59-61 ; première rédaction du ch. 0 (citations recopiées des notes), l. 65-67 ; première rédaction du ch. 0 (citations recopiées des notes), l. 69-69.*
+*Renvoi : ch. 0, §§ 0.1-0.2. Provenance : première rédaction du ch. 0 (citations recopiées des notes), l. 9-11 ; première rédaction du ch. 0 (citations recopiées des notes), l. 21-23 ; première rédaction du ch. 0 (citations recopiées des notes), l. 27-29 ; première rédaction du ch. 0 (citations recopiées des notes), l. 59-61 ; première rédaction du ch. 0 (citations recopiées des notes), l. 65-67 ; première rédaction du ch. 0 (citations recopiées des notes), l. 69-69.*
 
 > *(4) neque confundentes personas, neque substantiam separantes: (5) alia est enim persona Patris, alia (persona) Filii, alia (persona) Spiritus Sancti; (6) sed Patris et Filii et Spiritus Sancti una est divinitas, aequalis gloria, coaeterna maiestas. […] (11) et tamen non tres aeterni, sed unus aeternus.*
 >
@@ -127,7 +127,7 @@ Le jésuite Pesch, au début du XXe siècle, dit de même que la preuve de non-r
 
 ## T-1.1. Saint Thomas, *De potentia*, q. 8, a. 2 : les objections d'identité (arg. 6, 7, 10) et leurs réponses
 
-*Renvoi : ch. 1, § 3.1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 633-683.*
+*Renvoi : ch. 1, § 1.3.1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 633-683.*
 
 - ***De potentia*, q. 8, a. 2 : *Utrum relatio in Deo sit eius substantia*** — quatorze objections ; a. 2 : arg. 6, 7, 10 et ad 6, 7, 10 **[L]** en entier ; corps **[P]** (début lu : critique des « Porretani ») ; autres arguments et réponses **[P]** (incipit) — [Corpus Thomisticum, De potentia q. 7-10](https://www.corpusthomisticum.org/qdp8.html) :
 
@@ -184,7 +184,7 @@ Trad. « [ad 2] Autre est la raison de substance et celle de relation, et **à l
 
 ## T-1.2. Cajetan, *In Iam*, q. 28 a. 3, n. V-VI ; Báñez, *Scholastica commentaria*, q. 28 a. 3
 
-*Renvoi : ch. 1, § 3.2. Provenance : notes de recherche, fichier 01 (dossier 1), l. 19-24 ; notes de recherche, fichier 01 (dossier 1), l. 124-130.*
+*Renvoi : ch. 1, § 1.3.2. Provenance : notes de recherche, fichier 01 (dossier 1), l. 19-24 ; notes de recherche, fichier 01 (dossier 1), l. 124-130.*
 
 **(a) In I, q. 28 a. 3, comm. n. V-VI (p. 325) [L].** — [Source](https://archive.org/download/operaomniaiussui04thom/operaomniaiussui04thom_djvu.txt)
 
@@ -206,7 +206,7 @@ Trad. : « [...] Remarque cependant que saint Thomas n'affirme pas que cette max
 
 ## T-1.3. Jean Duns Scot, *Ordinatio* I, d. 2, p. 2, q. 1-4, n. 411-417
 
-*Renvoi : ch. 1, § 3.3. Provenance : notes de recherche, fichier 05 (dossier 1), l. 270-286.*
+*Renvoi : ch. 1, § 1.3.3. Provenance : notes de recherche, fichier 05 (dossier 1), l. 270-286.*
 
 - **Réponse au principe « quaecumque uni et eidem »** (n. 411-417) — [Logic Museum, P2Q4J](https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D2/P2Q4J) :
 
@@ -229,7 +229,7 @@ Trad. « [411] Au premier argument principal je dis que la majeure doit s'entend
 
 ## T-1.4. Capréolus, *Defensiones* I, d. 2, q. 3, a. 1-3
 
-*Renvoi : ch. 1, § 1 et § 3.2. Provenance : notes de recherche, fichier 01 (dossier 1), l. 65-104.*
+*Renvoi : ch. 1, § 1.1 et § 1.3.2. Provenance : notes de recherche, fichier 01 (dossier 1), l. 65-104.*
 
 **Édition.** *Johannis Capreoli Tholosani ... Defensiones theologiae divi Thomae Aquinatis*, éd. C. Paban et Th. Pègues, t. I, Tours, A. Cattier, 1900. [Internet Archive, defensionestheol01capr](https://archive.org/details/defensionestheol01capr) ; [OCR](https://archive.org/download/defensionestheol01capr/defensionestheol01capr_djvu.txt). I Sent., d. 2, q. 3 « Utrum unus Deus in divinis sit tres personae » = **pp. 150-164** (numéros de page lus dans l'OCR : 151, [1]52, 153 … 164). **[L] intégralement.** Tomes II à VII : identifiants `defensionestheol02capr` … `07capr` (t. II téléchargé ; d. 26 y commence vers la ligne 30693 de l'OCR, **non lue**).
 
@@ -275,7 +275,7 @@ Capréolus cite comme lieux thomasiens de la doctrine : I Sent. d. 34 q. 1 a. 1 
 
 ## T-1.5. Jean de Saint-Thomas, *Cursus theologicus*, In Iam q. 27, disp. XII, a. 3, n. XXVIII et XXXI-XXXII
 
-*Renvoi : ch. 1, § 1 et § 3.5. Provenance : notes de recherche, fichier 09 (dossier 2), l. 29-40 ; notes de recherche, fichier 09 (dossier 2), l. 52-64.*
+*Renvoi : ch. 1, § 1.1 et § 1.3.5. Provenance : notes de recherche, fichier 09 (dossier 2), l. 29-40 ; notes de recherche, fichier 09 (dossier 2), l. 52-64.*
 
 **(b) N. XXVIII : les six principes de la lumière naturelle objectés au mystère. [L, sur image ; dactyl. pp. 41-42 ; Vivès pp. 52-54]** — [Source](https://archive.org/details/CursusTheologicus)
 
@@ -309,7 +309,7 @@ On répond en concédant toutes ces instances, mais nous disons qu'elles ne vont
 
 ## T-1.6. Pierre Auriol, *Scriptum* I, d. 2, q. 3 : la première difficulté, n. 91-92
 
-*Renvoi : ch. 1, § 3.3. Provenance : notes de recherche, fichier 05 (dossier 1), l. 506-514.*
+*Renvoi : ch. 1, § 1.3.3. Provenance : notes de recherche, fichier 05 (dossier 1), l. 506-514.*
 
 - **Première difficulté (identité totale et distinction mutuelle) ; restriction du principe d'identité comparée**, n. 91-92 :
 
@@ -324,7 +324,7 @@ Trad. du n. 92 : « Cela posé, il apparaît que les propriétés peuvent se dis
 
 ## T-1.7. Pierre Auriol, *Scriptum* I, d. 2, q. 3 : *Responsio ad obiecta*, n. 100-104
 
-*Renvoi : ch. 1, § 3.3. Provenance : notes de recherche, fichier 05 (dossier 1), l. 534-548.*
+*Renvoi : ch. 1, § 1.3.3. Provenance : notes de recherche, fichier 05 (dossier 1), l. 534-548.*
 
 - ***Responsio ad obiecta*** (réponses aux dix objections), n. 100-104 — texte complet :
 
@@ -345,7 +345,7 @@ Trad. « [100] *Au premier* : de la trinité des personnes ne suit aucune quater
 
 ## T-1.8. Grégoire de Valence, *Commentariorum theologicorum* t. I, disp. II, q. 2, punct. 4 (col. 569-570)
 
-*Renvoi : ch. 1, § 3.4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 739-777.*
+*Renvoi : ch. 1, § 1.3.4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 739-777.*
 
 **Cited Findings**
 
@@ -390,7 +390,7 @@ Traduction : « Nous pouvons donc répondre plus facilement et plus commodément
 
 ## T-1.9. Jean Crell (Crellius), *De uno Deo Patre*, l. II, sect. 1, c. 3 (texte de l'adversaire)
 
-*Renvoi : ch. 1, § 1. Provenance : notes de recherche, fichier 10 (dossier 2), l. 685-713.*
+*Renvoi : ch. 1, § 1.1. Provenance : notes de recherche, fichier 10 (dossier 2), l. 685-713.*
 
 **Cited Findings**
 
@@ -425,7 +425,7 @@ Traduction : « La raison que nous avons proposée est donc solide ; on peut aus
 
 ## T-1.10. Gabriel Vázquez, *In Iam partem*, t. II, disp. CXXIII, c. 2-3
 
-*Renvoi : ch. 1, § 2 et § 3.4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 159-163 ; notes de recherche, fichier 10 (dossier 2), l. 199-253.*
+*Renvoi : ch. 1, § 1.2 et § 1.3.4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 159-163 ; notes de recherche, fichier 10 (dossier 2), l. 199-253.*
 
 **4.1. Titre et plan** (p. 92, vue 104 ; OCR seul) [Source](https://www.digitale-sammlungen.de/en/view/bsb10325801?page=104)
 
@@ -494,7 +494,7 @@ Traduction : « D'où l'on recueille que la forme syllogistique ne s'oppose abso
 
 ## T-1.11. Honoré Tournely, *Praelectiones de mysterio Sanctissimae Trinitatis* (1731) : l'axiome et les sophismes de Crellius
 
-*Renvoi : ch. 1, § 3.4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 469-479 ; notes de recherche, fichier 10 (dossier 2), l. 523-561.*
+*Renvoi : ch. 1, § 1.3.4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 469-479 ; notes de recherche, fichier 10 (dossier 2), l. 523-561.*
 
 **6.1. L'objection de l'axiome et la réponse (art. I, p. 10)** [Source](https://archive.org/details/bub_gb_mDsgHYmuzOoC)
 
@@ -553,7 +553,7 @@ Traduction : « Je dis 1° que cet adage est purement philosophique et ne doit s
 
 ## T-1.12. Claude Frassen, *Scotus Academicus*, t. III, tract. I, disp. I, a. I, q. II (*Conclusio secunda*) et q. IV
 
-*Renvoi : ch. 0, § 2 ; ch. 1, § 3.3. Provenance : notes de recherche, fichier 05 (dossier 1), l. 375-417.*
+*Renvoi : ch. 0, § 0.2 ; ch. 1, § 1.3.3. Provenance : notes de recherche, fichier 05 (dossier 1), l. 375-417.*
 
 Source : Claude Frassen O.F.M., *Scotus Academicus*, t. III, tract. I *De adorando divinae Trinitatis mysterio*, disp. I, a. I. Transcription de scholathomistica.com. Statuts : q. II, *Notanda*, *Conclusio prima* et *secunda* **[L]** ; q. III **[L]** ; q. IV, *Notanda*, *Conclusio prima* avec les neuf *Obiciunt* et l'*Instabis* **[L]** ; q. IV, *Conclusio secunda* et *tertia* **[I]** ; q. I et q. V **[I]** (ouvertes, sondées par mots-clés seulement).
 
@@ -602,7 +602,7 @@ Trad. « *Ils objectent 7.* Les choses identiques à un même troisième sont id
 
 ## T-1.13. François Henno, *Theologia dogmatica, moralis et scholastica*, t. I (1719) : distinction formelle et identité comparée
 
-*Renvoi : ch. 1, § 3.5. Provenance : notes de recherche, fichier 14 (dossier 2), l. 74-110.*
+*Renvoi : ch. 1, § 1.3.5. Provenance : notes de recherche, fichier 14 (dossier 2), l. 74-110.*
 
 **3.1 Franciscus Henno O.F.M. Rec., *Theologia dogmatica, moralis et scholastica in duos tomos divisa*, t. I, Venise, Antonio Bortoli, 1719, Tract. I *De Deo uno*, Disp. II, Quaest. II « Quomodo distinguantur », Concl. III, pp. 15-16 [L ; collationné sur image pp. 15-16 ; p. 17 OCR seul]**
 
@@ -645,7 +645,7 @@ Couche texte des § 3.1-3.2 : [djvu.txt](https://archive.org/download/bub_gb_1D9
 
 ## T-1.14. Louis Billot, *De Deo uno et trino* (5e éd., 1910), thèse VIII et corollaires
 
-*Renvoi : ch. 1, § 3.6. Provenance : notes de recherche, fichier 04 (dossier 1), l. 63-83.*
+*Renvoi : ch. 1, § 1.3.6. Provenance : notes de recherche, fichier 04 (dossier 1), l. 63-83.*
 
 **1.4. Thèse VIII (a. 3), pp. 407-414.** Énoncé : « Relationes divinae, secundum oppositionem quam inter se habent, inter se invicem realiter distinguuntur. » Preuves : Latran IV *Firmiter*, Tolède XI, Florence ; argument de raison : « relatio subsistens est id quod refertur ad terminum […] unaquaeque est formaliter ipsum alterum quod ab opposito respicitur » (p. 408). Puis la « celebris difficultas » de l'identité comparée.
 - **Solutions rejetées** (pp. 408-410). (a) Suárez (*De Trin.* l. 4, c. 3, n. 7) et Molina (*In Iam*, q. 28, a. 2 [OCR : « quaest. 28 »?], disp. 2), qui nient la majeure prise dans toute l'abstraction de l'être ; Billot cite Suárez textuellement en note et répond : « evidenter apparet dictum principium esse a priori, et comparari, non experientia, non inductione, sed ipsa immediata analysi conceptuum, imo esse basim ac fundamentum omnium regularum syllogismi. […] Alioquin, quid amplius de Deo superest ratiocinandum ? » (b) La réponse (qu'une note rattache à Scot) par le « singulare incommunicabile » : elle « relinquit integram difficultatem », car la question renaît sur ce singulier communicable par identité. La distinction scotiste *ex natura rei* est écartée en une phrase comme « divinae simplicitati contraria ». — [Billot 1910, pp. 408-410](https://archive.org/details/dedeounoettrinoc00bill)
@@ -672,7 +672,7 @@ Trad. : « Je dis enfin, troisièmement, qu'il y aurait répugnance évidente si
 
 ## T-1.15. Pierre Auriol, *Scriptum* I, d. 2, q. 3, n. 52-81 : critiques de saint Thomas, d'Hervé, de l'identité inadéquate et de Scot
 
-*Renvoi : ch. 1, § 1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 446-489.*
+*Renvoi : ch. 1, § 1.1. Provenance : notes de recherche, fichier 05 (dossier 1), l. 446-489.*
 
 - **Critique de saint Thomas (ST I, q. 28, a. 3, ad 1)**, n. 52-53 :
 
@@ -721,7 +721,7 @@ Trad. « [74] Mais cette manière de dire n'échappe nullement. **La distinction
 
 ## T-1.16. Martin Becanus, *Tractatus de Deo et attributis divinis* (1620), c. 1, q. 1, n. 5-6
 
-*Renvoi : ch. 1, § 1 et § 4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 884-900.*
+*Renvoi : ch. 1, § 1.1 et § 1.4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 884-900.*
 
 **Cited Findings**
 
@@ -744,7 +744,7 @@ Traduction : « 6. Il faut donc prendre la vraie raison de la différence entre 
 
 ## T-1.17. François Suárez, *De Trinitate* IV, c. 3, n. 3, 6-7
 
-*Renvoi : ch. 1, § 3.4. Provenance : première rédaction du ch. 1 (citations recopiées des notes), l. 177-179 ; notes de recherche, fichier 10 (dossier 2), l. 12-15.*
+*Renvoi : ch. 1, § 1.3.4. Provenance : première rédaction du ch. 1 (citations recopiées des notes), l. 177-179 ; notes de recherche, fichier 10 (dossier 2), l. 12-15.*
 
 > *Hoc ergo posito respondeo : Principium illud, Quaecumque, etc., si in tota abstractione et analogia, entis sumatur, abstrahendo ab ente creato et increato, seu finito et infinito, esse falsum, neque directe demonstrari, aut probari posse, sed ad summum inductione posse a nobis ostendi in creaturis. Negamus autem inde recte concludi in tota illa universitate. Quia in rigore [f]it argumentum ex puris particularibus, et quia in creaturis potest illud oriri ex limitatione earum : et ideo non recte [f]it illatio ad rem illimitatam. Supposita autem hac veritate et fundamento, accommodari possunt aliquae responsiones ex dictis, et praesertim illa ultima est consentanea Patribus et Conciliis. Quarta vero de identitate adaequata, et inadaequata est accommodata ad respondendum in forma difficultatibus occurrentibus.*
 >
@@ -760,7 +760,7 @@ Traduction : « 6. Il faut donc prendre la vraie raison de la différence entre 
 
 ## T-1.18. Diego Ruiz de Montoya, *De Trinitate* (Lyon, 1625), disp. XV
 
-*Renvoi : ch. 1, § 2, § 3.4 et § 4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 50-136.*
+*Renvoi : ch. 1, § 1.2, § 1.3.4 et § 1.4. Provenance : notes de recherche, fichier 10 (dossier 2), l. 50-136.*
 
 **Cited Findings**
 
@@ -853,7 +853,7 @@ Trad. : « Les adversaires pressent ainsi : réellement, avant l'opération de l
 
 ## T-1.19. Jean-Baptiste Gonet, *Manuale Thomistarum*, t. II, tract. VI, c. II (« aequivalenter universalis »)
 
-*Renvoi : ch. 1, § 3.5. Provenance : notes de recherche, fichier 09 (dossier 2), l. 203-217.*
+*Renvoi : ch. 1, § 1.3.5. Provenance : notes de recherche, fichier 09 (dossier 2), l. 203-217.*
 
 **(a) *Manuale Thomistarum*, t. II, tract. VI « De sacro et ineffabili mysterio Sanctissimae Trinitatis », cap. II : seconde solution de l'axiome d'identité et syllogisme expositoire. [L, sur image ; pp. 20-21]** Édition : *Manuale Thomistarum, seu brevis theologiae cursus*, tomus secundus, Bononiae, typis Iosephi Longi, 1681 (titre lu dans l'OCR ; l'index porte « TRACTATUS VI. De Sacro et ineffabili Mysterio Sanctissimae Trinitatis […] CAPUT I. De veritate Mysterii Sanctissimae Trinitatis ») : [Internet Archive, bub_gb_FpBVYHDVbVsC](https://archive.org/details/bub_gb_FpBVYHDVbVsC) ; images : `https://archive.org/download/bub_gb_FpBVYHDVbVsC/page/n31.jpg` (p. 20) et `…/n32.jpg` (p. 21). Le passage clôt le cap. II (la réclame « CA- » au bas de la p. 21 annonce le « CAPUT III »). Le fichier `page_numbers.json` de l'item est faux (la p. 21 est à la vue n32).
 
@@ -874,7 +874,7 @@ De ce qui a été dit tu comprendras pourquoi ce syllogisme ne vaut pas : *Ce Di
 
 ## T-1.20. Bartolomé de Torres (1588), Jacques Platel (1694), Domenico Viva (1726) : moyen non distribué et identité inadéquate
 
-*Renvoi : ch. 1, § 3.5. Provenance : première rédaction du ch. 1 (citations recopiées des notes), l. 129-131 ; première rédaction du ch. 1 (citations recopiées des notes), l. 215-217 ; notes de recherche, fichier 14 (dossier 2), l. 318-335.*
+*Renvoi : ch. 1, § 1.3.5. Provenance : première rédaction du ch. 1 (citations recopiées des notes), l. 129-131 ; première rédaction du ch. 1 (citations recopiées des notes), l. 215-217 ; notes de recherche, fichier 14 (dossier 2), l. 318-335.*
 
 > *respondemus, primo, quod divus Thom. per ea quae sunt idem re, et ratione, solummodo intelligit illa, quae terminis synonymis significantur, ut vestis et indumentum : et consequenter fatemur, quod, ut illa maxima in universum sit vera, oportet ea assumere in terminis synonymis, esto quod in pluribus aliis sit vera. [...] Vel si haec responsio non placet, secundo respondemus, quod per eadem re et ratione, intelligit D. Thom. illa quae re sunt idem, et non habent diversas et oppositas rationes formales, quarum una excludat aliam : et per diversa ratione, intelligit ea quae habent oppositas rationes formales, quarum una excludit aliam, ut actio et passio, pater[nitas] et filiatio.*
 >
@@ -909,7 +909,7 @@ C'est la première lecture directe du « Canariensis ».
 
 ## T-1.21. Wissowatius (1665), Leibniz, *Defensio Trinitatis* (1669) et *Théodicée* ; Bayle, art. « Pyrrhon », rem. B
 
-*Renvoi : ch. 1, § 1 et § 3.5. Provenance : notes de recherche, fichier 13 (dossier 2), l. 453-505.*
+*Renvoi : ch. 1, § 1.1 et § 1.3.5. Provenance : notes de recherche, fichier 13 (dossier 2), l. 453-505.*
 
 **6.3 Andreas Wissowatius, lettre au baron de Boineburg (« m. Octob. 1665 ») et Leibniz, *Defensio Trinitatis per nova reperta logica* (1669) — Gerhardt, *Die philosophischen Schriften* IV, p. 111-125 — statut [L] (latin ; coquilles d'OCR manifestes corrigées)**
 
@@ -967,7 +967,7 @@ Remarque : Leibniz refuse donc expressément la restriction de l'axiome d'identi
 
 ## T-1.22. Richard Cartwright (1987) et la discussion analytique (identité relative)
 
-*Renvoi : ch. 1, § 1 et § 4. Provenance : notes de recherche, fichier 07 (dossier 1), l. 76-95.*
+*Renvoi : ch. 1, § 1.1 et § 1.4. Provenance : notes de recherche, fichier 07 (dossier 1), l. 76-95.*
 
 **3. Identité relative et « mêmeté sans identité » : Cartwright (texte fondateur), Geach, van Inwagen, Martinich, Cain, Rea, Brower & Rea, Hughes, Pawl, Williams, Cross, Sijuwade, Molto, Jedwab, Baber, Hasker, Leftow, Koons**
 
@@ -989,3 +989,9 @@ Cartwright (1987) fixe la forme canonique du problème (sept propositions tirée
 - **Molto** : Daniel Molto, « The Logical Problem of the Trinity and the Strong Theory of Relative Identity », *Sophia* 56 (2017) 227-245, accès libre [P : résumé]. Il part de l'exigence (Leftow) que les personnes soient divines au même sens que la divinité, tient que la théorie qui la capte le mieux est la « Strong Theory of Relative Identity » de Geach, puis développe l'objection qu'elle « cannot be supplemented with a coherent model-theoretic semantics ». Familles : (1), (2). — [Molto 2017](https://link.springer.com/article/10.1007/s11841-017-0612-y)
 - **Rea ; Brower & Rea** : Michael Rea, « Relative Identity and the Doctrine of the Trinity », *Philosophia Christi* 5/2 (2003) 431-445 [I] ; Jeffrey Brower & Michael Rea, « Material Constitution and the Trinity », *Faith and Philosophy* 22/1 (2005) 57-76 [P : début] ; « Understanding the Trinity », *Logos* 8/1 (2005) 145-157 [I]. Idée directrice : « the Aristotelian idea that it is possible for an object *a* and an object *b* to be “one in number”—that is, numerically the same—without being strictly identical ». SEP : les personnes sont trois quasi-composés forme-matière ; l'essence « plays the role of matter ». Miravalle note que Rea reconnaît que la stratégie implique de nier l'identité absolue d'une personne avec Dieu (Rea 2009, 250). — [Brower & Rea 2005](https://place.asburyseminary.edu/cgi/viewcontent.cgi?article=1991&context=faithandphilosophy) ; [SEP § 2.1.3](https://plato.stanford.edu/entries/trinity/) ; [Miravalle 2025, p. 115, n. 5](https://jat-ojs-baylor.tdl.org/jat/article/download/606/691)
 - **Brower sur Abélard** : Jeffrey Brower, « Trinity », dans *The Cambridge Companion to Abelard* (2004) [I] : la SEP dit seulement que Brower « finds a similar account in the works of Peter Abelard » et que Brower-Rea invoquent Augustin, Anselme, Thomas. — [SEP § 2.1.1 et 2.1.3](https://plato.stanford.edu/entries/trinity/)
+
+[^c0-1]: Note reprise du ch. 0. Texte de l'*Enchiridion* en ligne (patristica.net), dont les fautes de transcription (« Spintus », « Simililer ») sont corrigées tacitement. Les textes du *Quicumque*, de Reims, du *Firmiter*, de saint Thomas (I, q. 32, a. 1, ad 2), de Báñez et d'Arriaga, résumés dans ce chapitre, sont donnés en entier : Annexe, T-0.5 ; Lyon II, Günther et Rosmini : notes, fichier 05, A6, A10, A11.
+[^c0-2]: Note reprise du ch. 0. Le même concile tenait à ce qu'« aucune raison en théologie ne divise entre la nature et la personne » (« ne aliqua ratio in theologia inter naturam et personam divideret »). Aucun numéro DS n'est affiché pour Reims dans l'édition consultée.
+[^c0-6]: Note reprise du ch. 0. Christian Pesch S.J., *Praelectiones dogmaticae*, t. II, Fribourg-en-Brisgau, 1925, nn. 500-504, pp. 319-321 [L, OCR]. Garrigou-Lagrange, *De Deo Trino et Creatore*, 1943, p. 61 et pp. 225-226 [L, OCR et sur image ; auteur sous droits, citations brèves]. Báñez, *Scholastica commentaria*, transcription Vetera Novis, pagination non relevée [L].
+[^c1-8]: Note reprise du ch. 1. Suárez, *Opera omnia*, éd. Vivès, t. I, pp. 623-624 [L, sur image]. Vázquez : Ingolstadt, 1609, `bsb10325801` [L ; c. 2 sur image, c. 1 et 3 OCR seul].
+[^c1-10]: Note reprise du ch. 1. Venise, Giunta, 1588, Google Books `PK9oOBg5-wMC` [L, OCR seul : à collationner sur image]. Platel : *Synopsis*, Douai, 1694, p. 31 [L, sur image] ; Henno : *Theologia*, t. I, Venise, 1719, p. 16 [L, sur image] ; Viva : *Cursus*, Pars I, 1726, p. 122 [L, OCR].
