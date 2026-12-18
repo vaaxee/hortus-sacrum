@@ -96,6 +96,24 @@ Vázquez la fonde sur le tiers commun « secundum rem », donc non distribué (A
 
 Torres déclare nul le syllogisme expositoire « quia medio non distributo procedit, etiam si addas hoc essentia » (Annexe, T-1.20)[^c1-10]. Gonet unit l'identité inadéquate et le moyen *aequivalenter universalis* (Annexe, T-1.19) ; Platel pousse jusqu'à « Pater est tota essentia, sed non totaliter », et Henno lui oppose un dilemme qui atteint toute inadéquation (Annexe, T-1.13, T-1.20) ; Viva : « non enim est verum, quod quicquid est Deus sit Pater » (Annexe, T-1.20). Leibniz retrouve le diagnostic sans restreindre l'axiome : « Quicunque est DEUS ille altissimus […] est pater Filii DEI […] Nego majorem » (Annexe, T-1.21).
 
+Durand de Saint-Pourçain avait donné à l'argument sa forme scolaire de syllogisme expositoire, pour en tirer une conclusion contraire à l'école thomiste :
+
+> *Secundò sic per syllogismum expositorium. Haec essentia est paternitas, & nullo modo ab ea realiter differens. Haec essentia est filiatio, & nullo modo ab ea realiter differens, ergo paternitas est filiatio nullo modo ab ea realiter differens, conclusio est falsa, ergo aliqua praemissarum & qua ratione una & altera, igitur dicere oportet quòd quaelibet relatio differat aliquo modo realiter ab essentia.*
+>
+> « Deuxièmement, par syllogisme expositoire. Cette essence est la paternité, et n'en diffère réellement en aucune manière. Cette essence est la filiation, et n'en diffère réellement en aucune manière. Donc la paternité est la filiation et n'en diffère réellement en aucune manière. La conclusion est fausse ; donc l'une des prémisses l'est, et, pour la même raison, l'une et l'autre. Il faut donc dire que chaque relation diffère de quelque manière réellement de l'essence. » (trad. de l'étude)
+>
+> — Durand de Saint-Pourçain, *In Sententias*, I, d. 33, q. 1, obj. 2, Lyon, 1563, fol. 76r [P ; image] (Annexe, T-1.23)
+
+Sa réponse (n. 31) nie les deux prémisses en tant qu'elles excluent toute différence réelle. Pour l'argument dépouillé de cette clause (« haec essentia est paternitas, haec essentia est filiatio, ergo filiatio est paternitas »), il donne deux solutions :
+
+> *[…] uno modo quod argumentum non includit quia essentia diuina licet sit quaedam simplex natura, est tamen propter suam infinitatem communis communitate reali pluribus inter se differentibus scilicet cuilibet relationi diuinae : propter quod sicut in creaturis, si in subiecto poneretur terminus communis respectu suorum singularium non teneret consequentia, ut dicendo homo est sortes, homo est Plato, ergo est sortes. Sic in proposito propter communitatem realem essentiae ad relationes non tenet consequentia, & hoc est singulare in diuinis propter infinitatem essentiae diuinae. Vel posset dici aliter quòd non propriè dicitur essentia est paternitas vel econuerso proprietate formali, quia non sunt idem formaliter, sed paternitas est modus essendi vel habendi essentiam […].*
+>
+> « […] d'une première manière, que l'argument ne conclut pas : l'essence divine, bien qu'elle soit une nature simple, est pourtant, à cause de son infinité, commune d'une communauté réelle à plusieurs termes différents entre eux, c'est-à-dire à chaque relation divine. Comme dans les créatures, si l'on mettait en sujet un terme commun par rapport à ses singuliers, la conséquence ne tiendrait pas (ainsi : l'homme est Socrate, l'homme est Platon, donc [Platon] est Socrate), de même ici, à cause de la communauté réelle de l'essence aux relations, la conséquence ne tient pas ; et cela est propre aux réalités divines, à cause de l'infinité de l'essence divine. Ou l'on pourrait dire autrement que l'on ne dit pas proprement, par une prédication formelle, que l'essence est la paternité ou inversement, parce qu'elles ne sont pas formellement identiques, mais que la paternité est un mode d'être ou d'avoir l'essence […]. » (trad. de l'étude)
+>
+> — *Ibid.*, n. 31, fol. 77r-v [P ; image] (Annexe, T-1.23)
+
+La première solution est celle que reprendront Valentia et Vázquez : le moyen, commun « secundum rem », n'est pas distribué. La seconde dépend de la thèse propre de Durand, une différence réelle « secundum quid » entre l'essence et la relation (ch. 3, § 3.6). La réponse thomiste garde les prémisses, que Durand nie : l'essence est réellement identique à chaque relation (ch. 3). Elle n'a pas besoin de la seconde solution ; elle rejoint la première, et la formule par le sophisme de l'accident (Cajetan, § 1.3.2) ou par le moyen non distribué (Torres, Viva, ci-dessus)[^c1-12].
+
 ### 1.3.6 Billot : les trois degrés
 
 Pour Billot, un tiers réellement identique aux extrêmes n'est pas une troisième *res* : la comparaison se fait « secundum conceptus sive rationes formales » (p. 410). Il nie ensuite que les extrêmes doivent se distinguer entre eux comme du tiers (pp. 412-413), puis affronte l'instance d'Auriol :
@@ -143,6 +161,8 @@ D'autres auteurs le contesteraient, d'après leurs propres textes cités plus ha
 [^c1-10]: Venise, Giunta, 1588, Google Books `PK9oOBg5-wMC` [L, OCR seul : à collationner sur image]. Platel : *Synopsis*, Douai, 1694, p. 31 [L, sur image] ; Henno : *Theologia*, t. I, Venise, 1719, p. 16 [L, sur image] ; Viva : *Cursus*, Pars I, 1726, p. 122 [L, OCR].
 
 [^c1-11]: Billot, th. VIII, pp. 407-417 [L ; dans le passage cité, l'OCR porte « E et E' », lecture R, R' retenue]. Pesch formule la même règle dans le vocabulaire de la supposition (*Praelectiones dogmaticae* II, nn. 502-504, pp. 320-321) [L, OCR].
+
+[^c1-12]: Durand de Saint-Pourçain, *In Petri Lombardi Sententias theologicas commentariorum libri IIII*, Lyon, G. Rouillé, 1563, I, d. 33, q. 1 : obj. 2, fol. 76r ; n. 31, fol. 77r-v (numérisation ARes19106, vues 216, 218 et 219 ; les versos ne sont pas foliotés) [P ; passages cités lus sur l'image ; reste de la question OCR]. Graphie normalisée : *s* long, ligatures *æ* et *ę* résolues en *ae*, abréviations développées ; *&*, *u/v* et accents de l'imprimé conservés. L'imprimé porte « non includit », sans doute pour *non concludit* ; la traduction suit ce sens. Le dossier ne contient aucune réfutation de Durand nommément faite par un thomiste sur ce point : la réponse thomiste donnée ici est la thèse contraire de saint Thomas et des thomistes lus (ch. 3, §§ 3.5-3.6). Note de recherche 24.
 
 [^g1-1]: NDD = « Le mystère du nombre de Dieu », *Revue des sciences philosophiques et théologiques* 29 (1940), pp. 59-83, signé L.-B. Guérard des Lauriers, JSTOR 44410562, https://isidore.co/misc/Physics%20papers%20and%20books/Zotero/storage/FTQRSXRP/des%20Lauriers%20-%201940%20-%20LE%20MYST%C3%88RE%20DU%20NOMBRE%20DE%20DIEU.pdf [L, texte PDF ; fins de ligne tronquées pp. 60, 66-67, 70-71, 74, 80-82]. Textes : note 16, § 2.11 (a)-(j).
 

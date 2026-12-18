@@ -54,6 +54,8 @@ Deux usages d'*a se* sont ainsi distingués : l'absolu, qui « n'appartient qu'�
 
 Parmi les textes lus, un seul rapporte l'aséité aux Personnes divines. C'est un passage incident de la *Réflexion sur le Novus Ordo Missæ*, inédit publié en 2019 : « De même que l'Aséité est, pour chacun des Trois, l'Immanence de Chacun en Chacun, en vertu de la Relationalité qui est co-essentielle à Toute Trinité ; ainsi la mutuelle immanence de l'aimant et de l'aimé […] est-elle entée dans la relationalité qui est enclose dans l'intelligibilité. » La même page pose une « Identité incréée entre la Relationalité et l'Aséité ». L'aséité y est donc dite de chacun des Trois et rapportée à la circumincession, non à l'absence de principe. L'auteur ne dit pas comment cette formule s'accorde avec l'innascibilité propre du Père, ni s'il l'entend de l'aséité essentielle ; son rapport aux positions de Bellarmin, de Suárez et de Franzelin (§ 5.3.5) reste une question[^g5-7].
 
+Deux articles de *La Vie spirituelle*, antérieurs à *Dimensions de la foi* ou contemporains, disent la même chose en langage de méditation. En 1949 : « On n'interpose rien entre le Père qui est Dieu et le Fils qui est Dieu; au-delà de cette relation qui les unit, il n'est plus que l'identité de leur nature » (T-9.21). En 1951, le Fils « tient lieu du Père auprès de ses disciples, parce que tout son être est d'être du Père » (T-9.22). La première phrase exclut tout intermédiaire entre le principe et l'engendré ; la seconde fait de l'origine la mesure de « tout » l'être du Fils. L'auteur ne les écrit pas contre l'objection de dépendance. Les lire ensemble comme une réponse (le Fils reçoit tout, mais ne reçoit rien d'autre que la nature même du Père, sans rien d'interposé qui le ferait dépendre) est une *application de l'étude*[^g5-8].
+
 Les réponses des écoles suivent ; elles établissent par les textes conciliaires et scolastiques ce que la voie de Guérard des Lauriers éclaire par l'immanence.
 
 ### 5.3.1 La règle conciliaire
@@ -134,6 +136,8 @@ Ces réponses ne démontrent pas la génération : elles valent « *Trinitate po
 
 [^g5-6]: « Saint Joseph Saint par excellence, Saint du Silence », *Sous la bannière* n° 6 (juillet-août 1986), p. 6 et n. 34, p. 9 [L, OCR ; passages cités relus sur l'image], https://archive.org/details/sous-la-banniere-n.-06-juillet-aout-1986-mgr-guerard-des-lauriers-saint-joseph (Annexe, T-9.17). *ST* I, q. 34, a. 1 ad 3 [L] : « sola persona quae profert verbum, est dicens in divinis, cum tamen singula personarum sit intelligens et intellecta, et per consequens verbo dicta » (dossier, note 08 ; voir ch. 9, § 9.4).
 [^g5-7]: *Réflexion sur le Novus Ordo Missæ*, Verrua Savoia, Centro librario Sodalitium, 2019, p. 320 [P, image], https://lib.undercaffeinated.xyz/get/pdf/9292 (Annexe, T-9.18 ; note de recherche 22, § 4b). Le contexte est l'image de Dieu dans la mémoire, l'intelligence et la volonté.
+
+[^g5-8]: « Immaculée Conception », *La Vie spirituelle* 81, n° 346 (décembre 1949), p. 499 [P, OCR ; passage relu sur l'image], https://archive.org/details/la-vie-spirituelle_1949-12_81_346 (Annexe, T-9.21) ; « Charité de la vérité », *La Vie spirituelle* 84, n° 362 (mai 1951), p. 484 [L, OCR ; image], https://archive.org/details/la-vie-spirituelle_1951-05_84_362 (Annexe, T-9.22). Voir ch. 9, §§ 9.4 et 9.5 ; note de recherche 23, § (c) 1-2.
 
 <!-- BIBLIO:
 

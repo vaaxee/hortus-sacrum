@@ -1,6 +1,6 @@
 # Annexe du chapitre 9 — Textes de Guérard des Lauriers
 
-Les textes sont reproduits tels que les notes de recherche 16 à 22 les ont transcrits (pour les pièces T-9.17 à T-9.20, relus en outre dans les fichiers téléchargés), dans l'ordre où le chapitre les appelle ; les textes italiens sont suivis de la traduction de l'étude. Les crochets et les « […] » sont ceux des notes. Statuts : [L] lu, [P] partiel ; « OCR » : couche texte non collationnée sur l'image ; « image » : collationné sur l'image de la page ; « HTML » : transcription en ligne non collationnée ; « trad. espagnole » : texte connu seulement en traduction, l'original français n'ayant pas été retrouvé. Chaque pièce indique le fichier de notes et les lignes d'où elle est tirée.
+Les textes sont reproduits tels que les notes de recherche 16 à 23 les ont transcrits (pour les pièces T-9.17 à T-9.24, relus en outre dans les fichiers téléchargés), dans l'ordre où le chapitre les appelle ; les pièces T-9.21 à T-9.24, ajoutées ensuite, sont placées à la fin ; les textes italiens sont suivis de la traduction de l'étude. Les crochets et les « […] » sont ceux des notes. Statuts : [L] lu, [P] partiel ; « OCR » : couche texte non collationnée sur l'image ; « image » : collationné sur l'image de la page ; « HTML » : transcription en ligne non collationnée ; « trad. espagnole » : texte connu seulement en traduction, l'original français n'ayant pas été retrouvé. Chaque pièce indique le fichier de notes et les lignes d'où elle est tirée.
 
 ### T-9.1 — La Trinité inaccessible au fait et à l'explication ; *totum non totaliter* (*Dimensions de la foi*, 1952)
 
@@ -385,3 +385,51 @@ Source : `21_GdL_textes_retrouves_A.md`, § 5 ; `22_GdL_textes_retrouves_B.md`, 
 Références : « La práctica de la concelebración, ¿"renovación" o subversión? », déclaration à la réunion sacerdotale du 7 août 1972, dans *La concelebración*, trad. G. Corbi, Buenos Aires, Iction, 1979, pp. 32-33, 37, 38 (page imprimée = page du PDF plus 10 ; folio « 33 » lu sur l'image). Original français : *Forts dans la Foi*, supplément au n° 26 [A]. Les espaces parasites de l'OCR (« m e », « e s ») sont supprimés.
 
 Source : `22_GdL_textes_retrouves_B.md`, § 5d ; relu dans `nouveaux_B/concelebracion.txt`, l. 498-520, 655-672, 700-710, dans la couche texte des pp. 22, 27, 28 du PDF et sur l'image de la p. 23 du PDF. Lien : https://lib.undercaffeinated.xyz/get/pdf/7386. Statut : [P ; trad. espagnole ; trad. de l'étude].
+
+### T-9.21 — La relation, seul « interposé » entre le Père et le Fils ; le Père « adéquat à soi-même » en son Fils (« Immaculée Conception », 1949)
+
+> « Dieu veut se donner. Il se communique à son Verbe. Il se donne à ses créatures. On ne remonte pas plus avant dans les voies de Dieu; au-delà, il n'est plus que le mystère de la Déité. On n'interpose rien entre le Père qui est Dieu et le Fils qui est Dieu; au-delà de cette relation qui les unit, il n'est plus que l'identité de leur nature. Marie est possédée de Dieu jusqu'en ce principe des voies de Dieu. En ce double épanchement de la déité, créé et incréé, Marie est le répondant du Verbe son Fils. Son privilège est comme le reflet créé de l'égalité du Père et de son Verbe. En son Fils, le Père est adéquat à soi-même; identiquement en Marie, il se fait adéquat au dessein qu'il a conçu d'elle, c'est une joie qu'en nous il n'a pas. » — p. 499 [P, OCR ; passage relu sur l'image]
+
+Références : « Immaculée Conception », *La Vie spirituelle* 81, n° 346 (décembre 1949), pp. 494 s., attribué à « M.-L. G. DES LAURIERS, O. P. » par la table du fascicule ; p. 499 (p. 51 du PDF).
+
+Source : `23_GdL_isidore_archive_deep.md`, §§ (b) 1 et (c) 1 ; relu dans `nouveaux_C/textes/VS1949-12_Immaculee_Conception_p494.txt` et sur l'image de la p. 51 du PDF (`nouveaux_C/ia_dl/la-vie-spirituelle_1949-12_81_346/`). Lien : https://archive.org/details/la-vie-spirituelle_1949-12_81_346. Statut : [P, OCR ; p. 499 sur image].
+
+### T-9.22 — « Tout son être est d'être du Père » ; l'Esprit, principe immédiat de la sanctification (« Charité de la vérité », 1951)
+
+> « Alors il montrera Dieu, comme Jés[us] montrait son Père : avec le même naturel. On rayonne p[ar] sa vie ce dont précisément on vit. Plus profondément, [on ré]alise parce que l'on est cela même en fonction de quoi [o]n est; Jésus tient lieu du Père auprès de ses disciples, [pa]rce que tout son être est d'être du Père. Il *est* plus vérita[b]lement la Vérité qu'il ne le dit ou ne le vit, et c'est cela [m]ême qu'il vient offrir à ceux qui l'entourent. » — p. 484 [L, OCR ; image]
+>
+> n. 19 : « Le Père est témoin, principe, terme... c'est sur quoi revient consta[m]ment l'Évangile de saint Jean. » — p. 484 [L, OCR ; image]
+>
+> « *Sanctifiez-les dans la vérité. Votre parole est vérité* (Jn, 17, [1]7), dit Jésus à son Père. Le principe immédiat de cette sanc[t]ification, c'est l'Esprit-Saint. *Esprit de Jésus*, *Esprit de [v]érité, qui procède du Père*. *Esprit de vérité que le monde [n]e peut recevoir* (Jn, 14, 17). *Esprit de vérité qui guide dans [t]oute la vérité* (Jn, 16, 13). Il ne s'agit plus ici d'une recti[t]ude parlée ou vécue, mais de cette *vérité qui transcende les [c]ieux*, qui *demeure éternellement*, qui est Dieu même. » — p. 485 [L, OCR ; image]
+
+Références : « Charité de la vérité », *La Vie spirituelle* 84, n° 362 (mai 1951), pp. 472-488, signé « L. GUÉRARD DES LAURIERS, O. P. » à la table du fascicule ; pp. 484-485 (pp. 36-37 du PDF). La numérisation rogne la marge intérieure : les lettres entre crochets sont restituées. Appels de note omis ; la n. 23 de la p. 485 renvoie à Jn 15, 26-27 ; Mt 10, 20 ; Rm 8, 9-11.
+
+Source : `23_GdL_isidore_archive_deep.md`, §§ (b) 4 et (c) 2 ; relu dans `nouveaux_C/textes/VS1951-05_Charite_de_la_verite_p472-488.txt` et sur les images des pp. 36-37 du PDF. Lien : https://archive.org/details/la-vie-spirituelle_1951-05_84_362. Statut : [L, OCR ; pp. 484-485 sur image].
+
+### T-9.23 — Le Fils « envoyé comme victime » ; l'assomption « opérée par la Personne du Verbe » (« Originalité de la foi chrétienne », 1961)
+
+> « « Et cet amour consiste en ce que Dieu a envoyé son Fils comme victime de propitiation pour nos péchés. » Ces versets contiennent toute la doctrine de la foi. La foi s'adresse à Dieu qui est amour, qui est Personne; elle s'adresse au Fils, à l'Envoyé, conjointement à lui et au Père, puisqu'ils sont un, au Seigneur en personne, *Dominus est*! Or, croire au Fils requiert de le connaître comme Fils, et partant d'adhérer au mystère intime de Dieu; et croire le Fils envoyé comme victime requiert d'adhérer au mystère de la Croix. » — p. 672 [L, OCR ; image]
+>
+> « La foi chrétienne n'est donc, et nous l'observions déjà, ni un personnalisme ni un dogmatisme ni un collectivisme; mais elle concerne une personne, une doctrine, un collectif : la Personne de Dieu, la Parole de Dieu, l'Église de Dieu. » — p. 672 [L, OCR ; image]
+>
+> « Ce qui, d'autre part, fonde la communication de la Vérité, c'est le principe de hiérarchie dont la réalisation éminente est, dans le Christ, l'unité des deux natures divine et humaine : c'est en définitive l'assomption opérée par la Personne du Verbe de l'Humanité qui porte le témoignage de ce que « le Fils voit chez son Père ». Ainsi l'unité trine de la foi chrétienne vient, comme on pouvait l'attendre, de son Auteur. » — p. 678 [L, OCR ; image]
+
+Références : « Originalité de la foi chrétienne. Foi humaine et foi chrétienne », *La Vie spirituelle* 104, n° 473 (juin 1961), pp. 642-678, signé « M.-L. GUÉRARD DES LAURIERS, O. P. » (p. 678) ; pp. 672 et 678 (pp. 92 et 98 du PDF). Appels de note omis ; la n. 130 de la p. 678 renvoie à Jn 8, 38.
+
+Source : `23_GdL_isidore_archive_deep.md`, §§ (b) 5 et (c) 3 ; relu dans `nouveaux_C/textes/VS1961-06_Originalite_de_la_foi_chretienne.txt` (l. 1600-1606, 1928-1937) et sur les images des pp. 92 et 98 du PDF. Lien : https://archive.org/details/la-vie-spirituelle_1961-06_104_473. Statut : [L, OCR ; pp. 672, 678 sur image].
+
+### T-9.24 — Le « nombre » de la créature, procession et retour ; le Christ prêtre porte les intentions « à son Père » (sermons de 1983 et 1987)
+
+> « Et bien une fête ne fait que reprendre ces 3 données fondamentales de la création ; la mesure qui assigne à chaque chose sa juste place dans l'ordre universel ; le nombre qui est la procession et le retour de chaque créature à Dieu ; et le poids qui est l'entrainement intime qui bâtit chaque créature parce qu'elle désire, qu'elle gémit comme dans les souffrances de l'enfantement, pour que gloire et adoration soient rendues au créateur. » — n° 18, p. 23 [L, OCR ; image]
+>
+> « C'est en Lui que notre propre nombre, que cette identification entre notre procession à partir de Dieu dont Lui, le Verbe, en qui nous sommes créés, est le Fils et l'aboutissement et la consommation de la foi ; c'est en lui, oui, que nous devons accomplir reprendre conscience de ce qu'est notre nombre à nous, c'est-à-dire notre destinée d'homme et de chrétien. » — n° 18, p. 23 [L, OCR ; image]
+>
+> « Cela Jésus l'opère ; C'est lui qui est le prêtre éternel, c'est lui qui, en la messe que nous allons célébrer, que lui-même va célébrer par mes soins et en votre présence, c'est lui qui prendra dans son cœur toutes les intentions que vous avez, pour les porter à son Père. » — n° 18, p. 23 [L, OCR ; image]
+>
+> « Ces plaies sont, sur le calvaire, l'accomplissement de l'immolation ; elles sont significatives des grâces qui sont données par la mission spirituelle. » — n° 15 [L, OCR]
+>
+> « L'oblation pure, la messe, n'est pas possible sans l'amour crucifié, sans que nous ayons le culte vivant des plaies de Jésus. » — n° 15 [L, OCR]
+
+Références : sermon pour la bénédiction de la chapelle des trois Saints Cœurs (« les Guillots », Villegenon), prononcé le 11 juin 1983, publié d'après l'enregistrement dans *Sous la bannière* n° 18 (juillet-août 1988), pp. 22-24, ici p. 23 (p. 2 du PDF) ; syntaxe orale et graphie de l'imprimé conservées. Sermon pour le sacre de l'abbé Munari (25 novembre 1987), *Sous la bannière* n° 15 (janvier-février 1988).
+
+Source : `23_GdL_isidore_archive_deep.md`, §§ (b) 9-10 et (c) 4-5 ; relu dans `nouveaux_A/slb/slb_13.txt` (l. 154-160, 186-192, 279-284) et sur l'image de la p. 2 de `nouveaux_C/ia_dl/sous-la-banniere-n.-18-juillet-aout-1988-mgr-guerard-des-lauriers-sermon-pour-la/slb18.pdf` ; `nouveaux_A/slb/slb_11.txt` (l. 257-260, 379-381). Liens : https://archive.org/details/sous-la-banniere-n.-18-juillet-aout-1988-mgr-guerard-des-lauriers-sermon-pour-la ; https://archive.org/details/sous-la-banniere-n.-15-janvier-fevrier-1988-mgr-guerard-des-lauriers-sermon-pour-un-sacre. Statut : [L, OCR ; n° 18 p. 23 sur image ; n° 15 OCR seul].
