@@ -1,0 +1,75 @@
+# Les Soliloques, le Manuel, et les Meditations de S. Augustin, traduction nouuelle, par le sieur D.L.C.C.
+# ecclesiastique, tome I, Paris, Charles Savreux, au pied de la Tour de Nostre-Dame, à l'enseigne des trois Vertus,
+# M. DC. LXIV. archive.org « bub_gb_qhnQF4ObHP4C » (numérisation Google, domaine public), images jpg pleine taille.
+# Vues « nN » = page/nN.jpg d'archive.org. Soliloques : p. 1 = n14 ; p. 2-5 = n15-n18 ; p. 6 MANQUE ; dès n19,
+# page = vue − 12. Manuel : p. 285 = n294 (chiffrée 215 par erreur) ; page = vue − 9 jusqu'à n308 (p. 299) ; p. 300
+# MANQUE ; n309 = p. 301 (chiffrée 310) ; la suite selon les numéros imprimés, relevés page par page (« #p= »).
+# Approbation (vue n11, lue sur l'image) : « Approbation des Docteurs », en Sorbonne, 28 juin 1662, N. Gobillon,
+# docteur de la Maison et Société de Sorbonne, curé de saint Laurent, et N. Petitpied, docteur de la Maison et Société
+# de Sorbonne ; extrait du privilège, Paris, 6 juillet 1662 (vue n12). L'« Avis au lecteur » dit que Possidius et Bède
+# ne citent pas ces ouvrages (attribution incertaine).
+# Méthode : lecture de chaque page sur les images (deux pages côte à côte, 700 px par page), transcription ligne à
+# ligne ; comparaison automatique à la couche ABBYY d'archive.org et à Tesseract (fra, demi-taille) : sont signalés
+# les mots où les deux OCR s'accordent contre la lecture, et les écarts d'accent ; chaque cas revu sur un recadrage
+# du mot à pleine définition. Outils dans le scratchpad, non versionnés (duo.py, cmp3.py, zoom.py, assemble.py,
+# gen_aug.py).
+#
+# Règles générales
+# - ſ long rendu par s ; u/v, i/j, &, voyelles tildées (cõnoisse, dãs, mouuemẽt, Quãd, attẽdrirez, dõt, cõ-solé)
+#   gardés tels qu'imprimés ; accents exactement comme à l'image (lumiere, eternelle, répanduë, joüissance).
+# - « iusques » partout imprimé avec i (la couche ABBYY le confirme) : la première lecture « jusques » corrigée.
+# - Titres courants (« Le Manuel / de saint Augustin »), numéros de page, signatures (S iij…) et réclames supprimés.
+# - Césures de fin de ligne réunies ; traits d'union réels gardés (IESVS-CHRIST, Homme-Dieu, tres-grand, sur-éminente,
+#   donnez-moy, vous-mesme, goustera-t-elle) ; liste des 605 jonctions revue (assemble.py).
+# - Noms en petites capitales rendus en capitales (IESVS, IESVS-CHRIST) ; lettrine et capitales du premier mot de
+#   chapitre gardées telles qu'imprimées (SEIGNEVR, QVAND, IE, MALHEVR, MON, HA, O VIE, LE, QVelles, DIVIN IESVS,
+#   O IOYE, QVOY, O MON ame, MON Seigneur).
+# - Espaces de ponctuation selon l'usage de l'app (espace avant ; : ! ?), sans incidence sur le texte ; « Ha!mon »
+#   (p. 326, point d'exclamation serré) rendu « Ha ! mon » ; « secreuer » (p. 409, sans espace) rendu « se creuer ».
+# - Italique de l'édition gardée : *Saint, Saint, Saint* (p. 380).
+# - Lettres coupées par la marge intérieure de la numérisation : rétablies entre crochets seulement quand il en manque
+#   une et qu'elle est certaine (p. 27 : « [q]u'elle », « [I]e », « [é]leuer », précédent Huguet « très-[h]umblement »).
+#
+# Coquilles de l'édition gardées
+# p. 14 « n'y assez », « adultaire », « se cœur » (ch. I, non retenu) ; p. 22 « Ques-tu » ; p. 23 « dignorance » ;
+# p. 24 « soir eternelle » ; p. 27 « de le tribulation » ; p. 289 « de qni » ; p. 293 « qu'on à deu » ; p. 294
+# « vous à offert » ; p. 305 « langeur » ; p. 328 « voste Souueraine » ; p. 333 « de toutes la force » ; p. 336
+# « il me smeble » ; p. 371 « ne nie t il » (sans traits d'union) ; p. 379 « que ces Epouses » ; p. 381 « vne
+# comprehensible source » ; p. 408 « lœil » ; p. 409 « auiez », « tout ces grands biens » ; p. 410 « ttempé »
+# (ch. XXXI, non retenu).
+#
+# Pièces non retenues
+# - Doublons d'une traduction ancienne déjà dans l'app (comparaison par le sens, chapitre par chapitre) :
+#   Manuel, préface et ch. I à IX = anselme1848:meditation-15-manuel-amour-de-dieu (H. Denain, 1848 : préface et
+#   ch. I-VIII, découpés autrement) ; Manuel, ch. XXXII, XXXIII, XXXVI (et XXXI, XXXIV, non retenus par ailleurs)
+#   = anselme1848:meditation-22-chercher-et-trouver-dieu (Proslogion : « vous avez créé en moi cette image »,
+#   « Si la vie créée est bonne », « Mon Seigneur et mon Dieu, mon espérance et la joie de mon cœur, dites à mon
+#   âme »). Transcrits (scratchpad) mais exclus.
+# - Recoupements partiels gardés et signalés : ch. X (second alinéa) et XI (fin) avec anselme1848:t2-meditation-17 ;
+#   ch. X, XII-XIII, XIV, XV, XVII, XXII avec la traduction de travail liberprecum1857:hugues-saint-victor ;
+#   Soliloques ch. II avec liberprecum1857:elevations-augustin-1 (traduction de travail).
+# - Soliloques, ch. I : p. 6 absente de la numérisation (lacune au milieu du chapitre).
+# - Soliloques, ch. III et suivants : marge intérieure rognée sur les rectos (jusqu'à trois lettres par ligne,
+#   p. 29, 31, 33, 35…) ; ch. IV à XXXVII non transcrits. Un autre exemplaire est à fournir.
+# - Manuel, ch. II : p. 300 absente de la numérisation (fin du chapitre).
+# - Manuel, ch. XXXI : p. 412 floue, illisible (vue n419 ; ABBYY vide).
+# - Manuel, ch. XVI (« Vous demandez par quel art… Ie vous répons ») et XXXIV (« Pourquoy, ô homme ! »),
+#   ch. XXXV (« O Cœur humain ! », la charité des saints au Ciel) : exhortations au lecteur, non des prières.
+# - Manuel, ch. XVIII à XXI, XXV à XXX : exposés à la troisième personne (l'amour divin, la paix du cœur, l'oraison) ;
+#   la fin du ch. XXI (« O playes ! ô sources d'amour… », p. 367) et celle du ch. XXX (« Ie vous cherche, ô Essence
+#   admirable… », p. 404-407) contiennent une prière : à décider par l'utilisateur.
+#
+# vue (page) | lecture OCR | gardé | raison
+n16 (3) | concupiscences | concupissances | image : « concupiſſances »
+n298 (289) | qui | qni | coquille de l'édition, image
+n302 (293) | auoit | auoit | image
+n313 (305) | langueur | langeur | image
+n315 (307) | « terre ; » sous une tache | « terre ; » | point-virgule visible sous la tache
+n324 (316) | « Celestẽ » | « Celeste » | marque sur l'e final = défaut d'impression, pas un tilde
+n334 (326) | « Ha mon » | « Ha ! mon » | point d'exclamation serré contre « mon »
+n336 (328) | vostre | voste | image
+n344 (336) | semble (2e occurrence) | smeble | image
+n378 (371) | nie-t-il | nie t il | aucun trait d'union visible
+n378 (371) | ners (T+A) | uers | « en-uers », image
+n417 (410) | trempé | ttempé | image (ch. non retenu)
+n420-n439 | iusques/jusques | iusques | image et ABBYY

@@ -39,6 +39,13 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   (docteurangelique.free.fr) n'a ni traducteur ni édition : non retenu ; la traduction Sertillanges (1921,
   `priresdesaintt00thom`) le remplace : **fait (10 déc.)**, 9 pièces `thomas1921:*`, et l'Office du Saint-Sacrement en
   français (décision du 10 déc. : 5 pièces, *Lauda Sion*, *O sacrum convivium*, hymnes, latin en regard) : **réglé**.
+  **S. Augustin (attribution), trad. D.L.C.C., 1664** (n° 12, `bub_gb_qhnQF4ObHP4C`, seul exemplaire sur archive.org ;
+  20 déc.) : le scan ne contient que le t. I (Soliloques, Manuel). **À fournir** : le t. II (*Méditations*), cherché
+  sur archive.org (titres « Soliloques », « Manuel », « Méditations » + Augustin, 1600-1720) sans résultat ; un autre
+  exemplaire du t. I pour les pages absentes ou abîmées du scan : Soliloques p. 6 (ch. I), marge intérieure rognée des
+  rectos p. 29 sqq. (ch. III et suivants, une à trois lettres par ligne), Manuel p. 300 (fin du ch. II) et p. 412
+  (ch. XXXI, floue). Autres éditions repérées, non vérifiées : Paris, Desprez, 1691 (« traduction nouvelle, revûë »),
+  Google Books `yA2blPnpd0gC` (non téléchargeable par l'outil) ; trad. Ceriziers, 1639 ; Le Petit, 1684 ; Du Bois, 1745.
 - **Prières des Pères en latin, n° 7 de l'audit des recueils des saints (10 déc.)** — *Preces veterum* (Londres,
   Sampson Low, 1872, `precesveterumsiv00unse`) : le titre complet porte « in usum hodiernorum Ecclesiae Anglicanae
   filiorum accommodatae » ; recueil anglican, textes adaptés : **non retenu** comme source. *Liber precum… ex operibus
