@@ -1,4 +1,4 @@
-/* Feuille de style d'édition — « Le mystère de la Sainte Trinité devant ses objections »
+/* Feuille de style d'édition — « La morale des relations conjugales devant ses objections »
    A4, EB Garamond 11 pt, interligne 1,35 ; noir et rouge sombre (#7a1f1f).
    Mode « paged » : paged.js (en-têtes, folios, notes en bas de page, renvois de table).
    Mode « simple » : impression Chromium directe, notes en fin de chapitre. */
@@ -47,7 +47,7 @@
   }
 }
 @page :left {
-  @top-center { content: "Le mystère de la Sainte Trinité devant ses objections"; }
+  @top-center { content: "La morale des relations conjugales devant ses objections"; }
 }
 @page titre {
   counter-increment: page 0;

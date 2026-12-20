@@ -75,7 +75,7 @@ const fs = require('fs');
       path: sortie, format: 'A4', printBackground: true, timeout: 0,
       margin: { top: '24mm', bottom: '26mm', left: '25mm', right: '25mm' },
       displayHeaderFooter: true,
-      headerTemplate: `<div style="${style}color:#7a1f1f;font-variant:small-caps;letter-spacing:.06em;font-size:8pt">Le mystère de la Sainte Trinité devant ses objections</div>`,
+      headerTemplate: `<div style="${style}color:#7a1f1f;font-variant:small-caps;letter-spacing:.06em;font-size:8pt">La morale des relations conjugales devant ses objections</div>`,
       footerTemplate: `<div style="${style}"><span class="pageNumber"></span></div>`,
     });
     const buf = fs.readFileSync(sortie);

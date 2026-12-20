@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Chaîne de production PDF de l'étude « Le mystère de la Sainte Trinité devant ses objections ».
+"""Chaîne de production PDF de l'étude « La morale des relations conjugales devant ses objections ».
 
 Étapes :
-  1. concatène dans l'ordre : page de titre, table des matières, ch0 … ch10, appareil
+  1. concatène dans l'ordre : page de titre, table des matières, ch0 … ch13, appareil
      (bibliographie, répertoires…), puis annexes (annexe_*.md) ;
   2. remplace chaque ligne `[[SCHEMA:nom]]` par une figure numérotée (SVG de ../schemas/,
      inséré dans la page) avec légende ; une balise `[[SCHEMA:nom]]` au fil du texte devient
@@ -14,7 +14,7 @@
                                 numéros de page dans la table des matières ;
        --mode simple          : impression Chromium directe, notes en fin de chapitre,
                                 folio par displayHeaderFooter ;
-  6. affiche le compte de pages (corps ch0-ch10 hors annexes, appareil, annexes) et de mots.
+  6. affiche le compte de pages (corps ch0-ch13 hors annexes, appareil, annexes) et de mots.
 
 Les fichiers des chapitres ne sont jamais modifiés : tout se fait sur des copies en mémoire.
 
@@ -35,35 +35,21 @@ import index_build as IX
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-ROOT = os.path.dirname(HERE)                       # …/reports/Étude Trinité
+ROOT = os.path.dirname(HERE)                       # …/reports/Étude Morale conjugale
 OUTDIR = os.path.join(HERE, "out")
 
-TITRE = "Le mystère de la Sainte Trinité devant ses objections"
+TITRE = "La morale des relations conjugales devant ses objections"
 
 LEGENDES = {
-    "processions": "Deux processions, quatre relations réelles, trois personnes, une seule essence.",
-    "distinctions": "Typologie des distinctions et place assignée par les écoles à la distinction "
-                    "entre l’essence et les relations.",
-    "axiome": "L’axiome d’identité comparée (<i>quae sunt eadem uni tertio, sunt eadem inter se</i>) : "
-              "les quatre positions documentées et leurs tenants.",
-    "triangle": "Le triangle « est / n’est pas » (<i>Scutum fidei</i>), figure didactique.",
-    "perfection": "Les positions sur la perfection relative des personnes divines.",
-    "auriol": "L’instance d’Auriol : la voie scotiste et les réponses thomistes.",
-    "objections": "Matrice des douze familles d’objections : adversaires, réponse, verdict.",
-    "ecoles": "Frise des auteurs et des écoles.",
-    "aseite": "L’argument d’aséité et la distinction de l’essence et de la personne.",
-    "regles_exegetiques": "Les quatre règles de lecture des textes de subordination.",
-    "gdl_ternaire": "La structure ternaire de l’étant créé selon Guérard des Lauriers (schéma I de "
-                    "« La struttura ternaria dell’ente creato », <i>Renovatio</i> 9, 1974, p. 455, "
-                    "et pp. 470-474) : vestige, non image adéquate ; l’application à la Trinité n’est "
-                    "pas faite par l’auteur dans les textes lus.",
-    "gdl_sacrifice": "Le sacrifice offert à la Trinité selon Guérard des Lauriers (« L’Immaculée-Conception, "
-                     "clé des privilèges de Marie », <i>Revue thomiste</i> 55, 1955 ; <i>Breve esame critico</i>, "
-                     "1969 ; « Marie est co-Rédemptrice », 1974).",
+    "fins": "Les fins du mariage et leur ordre (<i>Casti connubii</i> ; décret du Saint-Office du 1er avril 1944).",
+    "sources_moralite": "Les sources de la moralité appliquées à l’acte conjugal : objet, fin, circonstances.",
+    "objections": "Matrice des familles d’objections : adversaires, réponse, verdict.",
+    "ecoles": "Frise des auteurs, des écoles et des documents (jusqu’en 1958).",
+    "cooperation": "La coopération du conjoint innocent : conditions de la coopération matérielle licite.",
+    "continence": "La continence périodique : conditions de licéité selon Pie XII (1951).",
+    "pratique": "Tableau des actes entre époux selon les manuels : licite, véniel, mortel.",
 }
-NOMS_LIBRES = {  # libellé de renvoi lorsque le schéma n'a pas (encore) de figure numérotée
-    "distinctions": "le schéma des distinctions",
-    "axiome": "le schéma de l’axiome",
+NOMS_LIBRES = {
     "objections": "la matrice des objections",
 }
 
@@ -384,10 +370,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--mode", choices=["paged", "simple"], default="paged")
     ap.add_argument("--parties", default=os.path.join(ROOT, "parties"))
-    ap.add_argument("--out", default=os.path.join(ROOT, "Etude_Trinite.pdf"))
+    ap.add_argument("--out", default=os.path.join(ROOT, "Etude_Morale_conjugale.pdf"))
     ap.add_argument("--html-only", action="store_true")
     ap.add_argument("--schemas", action="store_true", help="régénérer d'abord les SVG")
-    ap.add_argument("--sous-titre", default="Étude de théologie")
+    ap.add_argument("--sous-titre", default="Étude de théologie morale")
     ap.add_argument("--surtitre", default="")
     ap.add_argument("--date", default="2026")
     a = ap.parse_args()
@@ -494,7 +480,7 @@ def main():
     print(f"PDF : {a.out}")
     print(f"Figures : {figs.n} ({', '.join(n for _, n in figs.liste)})")
     print("Mots par fichier :", ", ".join(f"{k} {v}" for k, v in stats["mots"].items()))
-    print(f"Mots du corps (ch0-ch10) : {corps_mots}")
+    print(f"Mots du corps (ch0-ch13) : {corps_mots}")
     for k in ("pages_total", "pages_liminaires", "pages_sigles", "pages_corps", "pages_appareil", "pages_index",
               "pages_annexes", "pages_table_annexe", "pages_corps_avec_liminaires", "pages_par_partie",
               "index_entrees", "index_ancres", "index_folios"):
