@@ -1,0 +1,34 @@
+# R. P. Huguet, Les Perles de S. François de Sales… avec un choix de prières, 2e éd., Paris, Périsse frères (Régis
+# Ruffet), 1869. PDF Google (bibliotheque-catholique.com, rubrique piete/). Page = vue − 3 (p. 295 = vue 298).
+# Approbation vue sur l'image (vue 5) : lettre de « † Jean, évêque de Langres » à l'auteur, « Le 6 décembre 1865 »,
+# début masqué par deux cachets (Bibliotheca S. J., Enghien ; Les Fontaines, Chantilly).
+# Méthode : lecture de chaque page sur l'image 300 dpi ; couche texte Google (pdftotext) et Tesseract fra psm 6
+# comparées mot à mot à la transcription (outils dans le scratchpad, non versionnés : cmp.py, cmpg.py) ; chaque écart
+# revu sur l'image (agrandissements). Espaces avant la ponctuation de la couche Google non reprises (usage de l'app).
+# vue | lu par Google / Tesseract | gardé | raison
+299 | « très. umblement » / « trèsumblement » | « très-[h]umblement » | h non imprimé en début de ligne (encrage), crochets comme pour Gautier 1897
+299 | « très -au uste » / « au uste » | « très-au[g]uste » | g à peine marqué en début de ligne
+299 | « càite » / « saite » | « [f]aite » | f à demi imprimé en début de ligne
+299 | « en l'union de divin » (Google) | « de ce divin » | image : « ce » présent (Tesseract)
+299 | « cour » (Google) | « cœur » | image
+300 | « liv, III » / « liv. II » | « liv. III » | image
+300 | « Faîtes » (Tesseract) | « Faites » | image
+302 | « soufflete » (Google) | « souffleté » | image
+303 | « Epître » (Google, note) | « Epitre » | image, sans accent dans les trois occurrences (p. 300, 301 et la note)
+303 | note (1) au bas de la p. 300 | paragraphe en italique après la prière de l'Épître | mise en page
+304 | « ſes injures » / « fes » | « les injures » | l abîmé
+305 | « moqué est ramené » | gardé | coquille de l'édition (« et »)
+308 | « fáce » (Google) / « fäce » | « face » | trait parasite sur le a (italique), pas un accent de l'orthographe
+309 | « péches » | gardé | image : second e sans accent (coquille de l'édition)
+309 | « soil » (Google) | « soit » | image
+310 | « au larron qui , se repentait » | « qui, se repentait » | virgule imprimée, gardée
+311 | « (Jésus meurt en croix. » | gardé sans parenthèse fermante | image
+311 | « salut,' avez » | « salut, avez » | point d'encre
+311 | « ames » (Google) | « âmes » | image
+313 | « Nicodème > » / « Nicodème , » | « Nicodème, » | image
+313 | « dignement , » (Google) / « dignement _ » | « dignement » sans virgule | trait bas, au ras de la ligne : tache, non une virgule (à revoir)
+313 | « d ses disciples » (Google) | « à ses disciples » | image
+313 | « gráce » (Google) | « grâce » | image
+314 | « quarante jours ) » / « jours✱) » | « jours.) » | point écrasé avant la parenthèse
+314 | « converse » (Tesseract) | « converser » | image
+315 | « our la » / « oufla » | « ouï la » | image (ï)
