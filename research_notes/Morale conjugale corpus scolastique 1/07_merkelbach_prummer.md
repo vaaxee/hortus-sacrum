@@ -670,8 +670,8 @@ Trad. de l'étude :
 
 ## D. Prümmer, *Manuale* II (même édition)
 
-Tome II, éd. 6-7, approbations févr. 1928, tirage 1933, Herder ; fichier archive.org de la même série que C. L'URL
-précise du tome II est à reporter depuis les métadonnées : voir « Références à vérifier ».
+Tome II, éd. 6-7, approbations févr. 1928, tirage 1933, Herder : https://archive.org/details/manualetheologia0002domi
+(métadonnées : « date 1928 »).
 
 ### D1. Stérilisation artificielle (n. 116, pp. 109-110)
 
@@ -793,7 +793,7 @@ Abréviations : *M* = Merkelbach, *Quaestiones* I (1936) ; *P* = Prümmer, *Manu
   - vérifier si la réécriture date de l'édition posthume ;
   - vérifier nn. 769-771 sur les fins (le décret du 1er avr. 1944 est-il ajouté avant 1958 ?).
 - Prümmer, éditions de 1935 à 1955 : vérifier le maintien de la formule « finis principalis… bonum spirituale coniugum » (n. 690) après *Casti connubii* et le décret de 1944.
-- Prümmer, *Manuale* II, éd. 6-7 : reporter l'URL archive.org exacte du tome II (fichier lu : Pr1928_II), et collationner p. 110 sur l'image.
+- Prümmer, *Manuale* II, éd. 6-7 : collationner p. 110 sur l'image.
 - Merkelbach 1936, art. III, II 2° (« etiam omnino turpia ») : collationner sur l'image avant citation.
 - Prümmer, *Vademecum theologiae moralis* (Herder 1921 : https://archive.org/details/vademecumtheolog0000domi ; texte téléchargé, **non lu**) : relever les numéros *De usu matrimonii*. [I]
 - Merkelbach, *Summa* II (editio altera, imprimatur Paris 6 déc. 1935 ; texte téléchargé, **non lu**) : *De castitate*, *De virginitate*, *De luxuria*. [I]
@@ -807,5 +807,5 @@ Abréviations : *M* = Merkelbach, *Quaestiones* I (1936) ; *P* = Prümmer, *Manu
 - [A] Merkelbach, *Quaestiones de castitate et luxuria* (même scan, prêt restreint) : https://archive.org/details/quaestionespasto0001merk. Le texte a été lu dans la copie publique d'isidore.co.
 - [A] *Periodica de re morali, canonica, liturgica* 1925, fasc. II (rétractation de Vermeersch sur le pessaire, citée par Merkelbach).
 
-**Décompte.** [L] 12 pièces (A1-A7, B1, C1-C6, D1-D2 regroupées en 12 unités citées) ; [P] 1 (reste du traité IIbis) ;
-[I] 2 (Vademecum, *Summa* II) ; [A] 3.
+**Décompte.** [L] 16 pièces (A1-A7, B1, C1-C6, D1-D2) ; [P] 1 (reste du traité IIbis) ; [I] 2 (Vademecum, *Summa* II) ;
+[A] 3.
