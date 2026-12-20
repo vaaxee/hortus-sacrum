@@ -1,0 +1,36 @@
+[
+ {
+  "id": "huguet1869:courte-methode-messe",
+  "titre": "Courte méthode pour entendre la sainte Messe (R. P. Huguet, Les Perles de S. François de Sales)",
+  "partie": "Les Perles de saint François de Sales (R. P. Huguet)",
+  "categorie": "",
+  "usage": "Pendant la messe : dix points, de l'arrivée à l'église à la bénédiction du prêtre (présence de Dieu, contrition au Confiteor, chapelet, profession de foi au Credo, adoration et offrande à l'Élévation, communion réelle ou spirituelle). Méthode sans formule de prière, gardée parce que l'édition la range dans le « choix de prières » (livre troisième). Trois lettres manquent à l'impression en début de ligne, p. 296 : « très-[h]umblement », « très-au[g]uste », « [f]aite ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "R. P. Huguet, Les Perles de S. François de Sales, ou les plus belles pensées du bienheureux sur l'amour de Dieu, avec un choix de prières, livre troisième : De la sainte Messe",
+   "edition": "Deuxième édition améliorée, Paris, Librairie catholique de Périsse frères, nouvelle maison Régis Ruffet et Cie, successeurs, 1869 ; lettre de † Jean, évêque de Langres, à l'auteur, 6 décembre 1865, en tête du volume (vue 5, en partie couverte par des cachets de bibliothèque) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique piété)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/piete/R%c3%a9v%c3%a9rend%20P%c3%a8re%20Jean-Joseph%20Huguet%20-%20Les%20perles%20de%20S.%20Fran%c3%a7ois%20de%20Sales%20ou%20Les%20plus%20belles%20pens%c3%a9es%20du%20bienheureux%20sur%20l'amour%20de%20Dieu%20avec%20un%20choix%20de%20pri%c3%a8res.pdf",
+   "page": "295-296 (vues 298-299)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "courte-methode-messe.md"
+ },
+ {
+  "id": "huguet1869:meditations-pendant-la-messe",
+  "titre": "Méditations de saint François de Sales pendant la sainte Messe, et action de grâces après la Messe (R. P. Huguet, Les Perles de S. François de Sales)",
+  "partie": "Les Perles de saint François de Sales (R. P. Huguet)",
+  "categorie": "",
+  "usage": "Pendant la messe : petite préface tirée d'Alcuin, puis, à chaque partie de la messe (de l'entrée du prêtre à la bénédiction), une prière à Jésus-Christ sur le mystère correspondant de la Passion, de la Résurrection, de l'Ascension et de la Pentecôte ; action de grâces après la messe. L'édition donne deux fois la rubrique « A l'Epitre ». Gardé tel qu'imprimé : « Jésus est moqué est ramené », « au larron qui, se repentait », « mes péches », parenthèse non fermée après « Jésus meurt en croix. ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "R. P. Huguet, Les Perles de S. François de Sales, ou les plus belles pensées du bienheureux sur l'amour de Dieu, avec un choix de prières, livre troisième : De la sainte Messe",
+   "edition": "Deuxième édition améliorée, Paris, Librairie catholique de Périsse frères, nouvelle maison Régis Ruffet et Cie, successeurs, 1869 ; lettre de † Jean, évêque de Langres, à l'auteur, 6 décembre 1865, en tête du volume (vue 5, en partie couverte par des cachets de bibliothèque) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique piété)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/piete/R%c3%a9v%c3%a9rend%20P%c3%a8re%20Jean-Joseph%20Huguet%20-%20Les%20perles%20de%20S.%20Fran%c3%a7ois%20de%20Sales%20ou%20Les%20plus%20belles%20pens%c3%a9es%20du%20bienheureux%20sur%20l'amour%20de%20Dieu%20avec%20un%20choix%20de%20pri%c3%a8res.pdf",
+   "page": "297-312 (vues 300-315)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "meditations-pendant-la-messe.md"
+ }
+]
