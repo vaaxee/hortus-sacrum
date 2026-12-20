@@ -15,7 +15,7 @@ Adresse des fichiers téléchargés (non versés au dépôt) : `/tmp/claude-0/s/
 
 ## A. Thomas Robert Malthus, *An Essay on the Principle of Population*
 
-**Biographie (sûre).** Né le 13/14 février 1766 à The Rookery, près de Dorking (Surrey) ; mort le 29 décembre 1834 près de Bath. Jesus College, Cambridge (B.A. 1788, fellow 1793) ; ordonné dans l'Église d'Angleterre en 1797 ; professeur d'histoire et d'économie politique au collège de la Compagnie des Indes à Haileybury (1805). *Essay* anonyme en 1798, refondu et augmenté de 1803 à 1826 (6e éd.) ; *Principles of Political Economy* (1820). Source : Britannica en ligne, art. « Thomas Malthus » (lu dans un extrait de recherche, session du 20 déc. 2026). Position d'ensemble : pasteur anglican, adversaire des moyens artificiels ; il n'admet que la « contrainte morale » (abstention du mariage et chasteté).
+**Biographie (sûre).** Né les 13/14 février 1766 près de Dorking (Surrey) ; mort le 29 décembre 1834 près de Bath. Jesus College, Cambridge ; ordres sacrés dans l'Église d'Angleterre en 1797 ; professeur au collège de la Compagnie des Indes à Haileybury (1805). *Essay* anonyme en 1798, refondu et augmenté de 1803 à 1826 (6e éd.). Source : Britannica en ligne, art. « Thomas Malthus » (lu dans un extrait de recherche, session du 20 déc. 2026). Position d'ensemble : pasteur anglican, adversaire des moyens artificiels ; il n'admet que la « contrainte morale » (abstention du mariage et chasteté).
 
 ### A1. 1re éd. (1798), ch. IV — le « preventive check » est la crainte de fonder une famille **[L, non collationné]**
 
@@ -63,7 +63,7 @@ Source : *ibid.*, Appendix [II, 1817], réponse à Graham — Econlib, chapter_n
 
 ## B. Francis Place, *Illustrations and Proofs of the Principle of Population* (1822)
 
-**Biographie (sûre).** Né le 3 novembre 1771 à Londres, mort le 1er janvier 1854 à Londres ; culottier puis tailleur, membre de la London Corresponding Society (1794-1797), artisan de l'abrogation des Combination Acts (1824). Source : Britannica en ligne, art. « Francis Place » (extrait lu en session). Position : radical utilitaire (cercle de Bentham et de James Mill), premier à recommander en livre la prévention de la conception aux gens mariés.
+**Biographie (sûre).** Né le 3 novembre 1771 à Londres, mort le 1er janvier 1854 ; tailleur, réformateur radical ; obtient l'abrogation des Combination Acts (1824). Source : Britannica en ligne, art. « Francis Place » (extrait lu en session). Position : radical ; recommande en livre (1822) la prévention de la conception aux gens mariés.
 
 ### B1. Ch. VI, sect. III, p. 165 — les « precautionary means » **[L, OCR, non collationné sur l'image]**
 
@@ -79,7 +79,7 @@ Source : *Illustrations and Proofs of the Principle of Population: including an 
 
 ## C. Charles Knowlton, *Fruits of Philosophy* (1832) et le procès Bradlaugh-Besant (1877)
 
-**Biographie (sûre).** Charles Knowlton, né le 10 mai 1800 à Templeton (Massachusetts), mort le 20 février 1850 à Winchendon ; M.D. de Dartmouth (1824) ; publie anonymement *The Fruits of Philosophy, or the Private Companion of Young Married People* (1832), 2e éd. signée en 1833 ; condamné à une amende à Taunton (1832) et à trois mois de prison à Cambridge (Mass.). Source : Britannica en ligne, art. « Charles Knowlton » (extrait lu en session). Charles Bradlaugh (26 sept. 1833 – 30 janv. 1891), libre-penseur et athée, éditeur du *National Reformer*, associé à Annie Besant de 1874 à 1885 environ (Britannica, art. « Charles Bradlaugh », extrait lu).
+**Biographie (sûre).** Charles Knowlton, né le 10 mai 1800 à Templeton (Massachusetts), mort le 20 février 1850 ; M.D. de Dartmouth (1824) ; publie anonymement *The Fruits of Philosophy, or the Private Companion of Young Married People* (1832), 2e éd. signée en 1833 ; condamné à une amende à Taunton (1832) et à trois mois de prison à Cambridge (Mass.). Source : Britannica en ligne, art. « Charles Knowlton » (extrait lu en session). Charles Bradlaugh (26 sept. 1833 – 30 janv. 1891), libre-penseur, associé d'Annie Besant (Britannica, art. « Charles Bradlaugh », extrait lu).
 
 Édition lue : réimpression Bradlaugh-Besant, *Fruits of Philosophy: A Treatise on the Population Question*, « Edited by Charles Bradlaugh and Annie Besant », [London, Freethought Publishing Company, 1877], avec notes de « G. R. » [= George Drysdale, selon la préface des éditeurs] — Project Gutenberg n° 38185 (https://www.gutenberg.org/ebooks/38185), sans pagination. **[L, non collationné]**. Le ch. III (« Of promoting and checking conception ») décrit les moyens : **non recopié** (registre).
 
@@ -125,7 +125,7 @@ Source : *In the High Court of Justice, Queen's Bench Division, June 18th, 1877.
 
 > *The Foreman: We are unanimously of opinion that the book in question is calculated to deprave public morals, but at the same time we entirely exonerate the defendants from any corrupt motives in publishing it.*
 >
-> *The Lord Chief Justice: I am afraid, gentlemen I must direct you, on that finding, to return a verdict of guilty under this indictment against the defendants. As I have already explained to you the motive and intention of the defendants cannot, in this case, be taken into account at all. If you find that the book is calculated to corrupt and deprave public morals, you must, although you did not think they had a motive to corrupt public morality, yet as their intention to publish was deliberate, you must find that as it is calculated to do so they had a corrupt motive in publishing it.*
+> *The Lord Chief Justice : I am afraid, gentlemen I [OCR « nmst »] must direct you, on that finding, to return a verdict of guilty under this indictment against the defendants. As I have already explained to you the motive and inten[t]ion [OCR « intendon »] of the defendants cannot, in this case, be taken into account at all. If you find that the book is calculated to corrupt and deprave public morals, you must, although you did not think they had a motive to corrupt public morality, yet as their intention to publish was deliberate, you must find that as it is calculated to do so they had a corrupt motive in publishing it.*
 
 « Le président du jury : Nous sommes unanimement d'avis que le livre en question est de nature à dépraver les mœurs publiques, mais en même temps nous disculpons entièrement les prévenus de tout motif de corruption dans sa publication. — Le Lord Chief Justice [Cockburn] : Je crains, messieurs, de devoir vous enjoindre, sur ce constat, de rendre un verdict de culpabilité sur cet acte d'accusation. Comme je vous l'ai déjà expliqué, le motif et l'intention des prévenus ne peuvent en l'espèce entrer en ligne de compte. Si vous trouvez que le livre est de nature à corrompre et dépraver les mœurs publiques, vous devez, bien que vous ne leur ayez pas prêté le motif de corrompre la moralité publique, puisque leur intention de publier était délibérée, conclure qu'ils avaient un motif de corruption en le publiant. » (trad. de l'étude)
 
@@ -137,7 +137,7 @@ Préface des prévenus (même volume) : le livre est condamné « because it adv
 
 ## D. Annie Besant, *The Law of Population* (1877)
 
-**Biographie (sûre).** Née le 1er octobre 1847 à Londres, morte le 20 septembre 1933 à Adyar (Inde). Séparée de son mari, le Rév. Frank Besant ; libre-penseuse avec Bradlaugh (National Secular Society, 1874) ; coprévenue de 1877 ; publie *The Law of Population* ; devenue théosophe (présidente de la Société théosophique), elle **renonce au malthusianisme en 1891 et retire le livre de la circulation**. Source : EBSCO Research Starters, « Annie Besant » (extrait lu) ; *Annie Besant: An Autobiography* (Project Gutenberg n° 12085) **[I]** pour vérification.
+**Biographie (sûre).** Née le 1er octobre 1847 à Londres, morte le 20 septembre 1933 à Adyar (Inde). Libre-penseuse associée à Bradlaugh (National Secular Society) ; coprévenue de 1877 ; publie *The Law of Population* ; devenue théosophe, elle **renonce au malthusianisme en 1891 et retire le livre de la circulation**. Source : EBSCO Research Starters, « Annie Besant » (extrait lu) ; son autobiographie (1893) **[I]**, à consulter.
 
 Édition lue : *The Law of Population: its consequences, and its bearing upon human conduct and morals*, London, Freethought Publishing Company, [1877] (printed by A. Besant and C. Bradlaugh, 28 Stonecutter Street), dédiée « To the poor in great cities and agricultural districts ». https://archive.org/details/lawofpopulationi00besarich **[L, OCR, non collationné]**.
 
@@ -175,7 +175,7 @@ Préface des prévenus (même volume) : le livre est condamné « because it adv
 
 ## E. George Drysdale, *The Elements of Social Science* (1854 ; 13e éd. citée)
 
-**Biographie.** Né le 27 décembre 1824 à Édimbourg, mort en 1904 ; médecin ; frère de Charles Robert Drysdale (fondateur de la Malthusian League, 1877). Publie anonymement en 1854 *Physical, Sexual and Natural Religion, by a Student of Medicine*, devenu *The Elements of Social Science* (35 éditions). Source : Wikipédia suédoise, « George Drysdale » (extrait lu) — **source faible, à vérifier** (ODNB). Les notes « G. R. » de l'édition Bradlaugh-Besant de Knowlton sont attribuées par les éditeurs à « the author of the “Elements of Social Science” » (préface lue, C1).
+**Biographie.** Né le 27 décembre 1824 à Édimbourg, mort en 1904 ; médecin ; frère de Charles Robert Drysdale. 1re éd. anonyme en 1854 (titre exact à vérifier), devenue *The Elements of Social Science*. Source : Wikipédia suédoise, « George Drysdale » (extrait lu) — **source faible, à vérifier** (ODNB). Les notes « G. R. » de l'édition Bradlaugh-Besant de Knowlton sont attribuées par les éditeurs à « the author of the “Elements of Social Science” » (préface lue, C1).
 
 Édition lue : *The Elements of Social Science; or, Physical, Sexual, and Natural Religion. An Exposition of the true Cause and only Cure of The Three Primary Social Evils: Poverty, Prostitution, and Celibacy. By a Doctor of Medicine*, 13th ed., enlarged (21st thousand), London, E. Truelove, [vers 1875 selon le catalogue ; annonces de 1876], préface datée « November 1859 ». https://archive.org/details/b21777512 **[P, OCR mauvais, pages non lisibles dans l'OCR, non collationné]**.
 
@@ -199,7 +199,7 @@ Table des matières (même éd.) : Partie II « Sexual Religion » comprend un c
 
 ## F. Margaret Sanger, *Family Limitation* (1914) et *Woman and the New Race* (1920)
 
-**Biographie (sûre).** Née Margaret Higgins le 14 septembre 1879 à Corning (New York), morte le 6 septembre 1966 à Tucson (Arizona) ; sixième de onze enfants d'une mère catholique ; infirmière ; fonde *The Woman Rebel* (1914), ouvre une clinique à Brooklyn (1916), fonde l'American Birth Control League (1921), ancêtre de la Planned Parenthood Federation of America (1942). Sources : Britannica en ligne, « Margaret Sanger » ; *American National Biography*, notice d'Esther Katz (extraits lus). **Bornes** : seuls ses écrits antérieurs à 1958 sont retenus.
+**Biographie (sûre).** Née le 14 septembre 1879 à Corning (New York), morte le 6 septembre 1966 à Tucson (Arizona) ; fonde *The Woman Rebel* (1914), où elle défend le droit de la femme à être « absolute mistress of her own body » (selon l'ANB), puis l'American Birth Control League (1921). Sources : Britannica en ligne, « Margaret Sanger » ; *American National Biography*, notice d'Esther Katz (extraits lus). **Bornes** : seuls ses écrits antérieurs à 1958 sont retenus.
 
 ### F1. *Family Limitation*, « Introduction » (6e éd. revue, 1917) **[L, non collationné]**
 
@@ -237,7 +237,7 @@ Source : Margaret Sanger, *Woman and the New Race*, with a preface by Havelock E
 
 ## G. Marie Stopes, *Married Love* (1918) et *Wise Parenthood* (1918)
 
-**Biographie (sûre).** Marie Charlotte Carmichael Stopes, née le 15 octobre 1880 à Édimbourg, morte le 2 octobre 1958 près de Dorking (Surrey) ; paléobotaniste (doctorat à Munich, 1904) ; épouse en 1918 H. V. Roe ; fonde en 1921 la première clinique de contraception du Royaume-Uni et la Society for Constructive Birth Control ; partisane déclarée de l'eugénisme. Source : Britannica en ligne, « Marie Stopes » (extrait lu). **Droits** : morte en 1958 ; œuvre protégée au Royaume-Uni jusqu'à fin 2028 ; les éditions de 1918-1919 sont dans le domaine public aux États-Unis (Gutenberg). Extraits seulement.
+**Biographie (sûre).** Marie Charlotte Carmichael Stopes, née le 15 octobre 1880 à Édimbourg, morte le 2 octobre 1958 ; paléobotaniste (doctorat à Munich, 1904) ; épouse en 1918 H. V. Roe ; fonde en 1921 la première clinique de contraception du Royaume-Uni et la Society for Constructive Birth Control ; partisane déclarée de l'eugénisme. Source : Britannica en ligne, « Marie Stopes » (extrait lu). **Droits** : morte en 1958 ; œuvre protégée au Royaume-Uni jusqu'à fin 2028 ; les éditions de 1918-1919 sont dans le domaine public aux États-Unis (Gutenberg). Extraits seulement.
 
 ### G1. *Married Love*, lettre du P. Stanislaus St John, S.J. (11 déc. 1917) et réponse de Stopes (12 déc. 1917) **[L, non collationné]**
 
@@ -369,7 +369,7 @@ Rapport du Committee on Marriage and the Home, « Moral Aspects of Birth Control
 
 ## I. Bertrand Russell, *Marriage and Morals* (1929) — extraits seulement (sous droits)
 
-**Biographie (sûre).** Bertrand Arthur William Russell, né le 18 mai 1872 à Trelleck, mort le 2 février 1970 ; Trinity College, Cambridge ; *Principia mathematica* (avec Whitehead, 1910-1913) ; prix Nobel de littérature 1950 ; *Marriage and Morals* (1929). Source : NobelPrize.org, « Bertrand Russell — Biographical » (lu en session). **Bornes** : seul l'ouvrage de 1929 est retenu.
+**Biographie (sûre).** Bertrand Russell, né le 18 mai 1872, mort le 2 février 1970 ; philosophe ; *Marriage and Morals* (1929). Source : NobelPrize.org, « Bertrand Russell — Biographical » (lu en session). **Bornes** : seul l'ouvrage de 1929 est retenu.
 
 Édition lue : *Marriage and Morals*, London, George Allen & Unwin, 1929 (first published October 1929 ; fourth impression December 1930). https://archive.org/details/in.ernet.dli.2015.200401 **[P, OCR, non collationné ; extraits brefs]**.
 
@@ -427,9 +427,8 @@ Rapport du Committee on Marriage and the Home, « Moral Aspects of Birth Control
 
 - Federal Council of Churches, rapport de mars 1931 : *Current History* 34 (1931) 97-100 **[A]** ; *Moral Aspects of Birth Control* (1934) **[A]**.
 - Malthus, *Essay*, 2e éd. (1803) — première apparition des « improper arts » **[I]**.
-- R. D. Owen, *Moral Physiology* (1830 ; Gutenberg n° 65293, téléchargé, non dépouillé) **[I]**.
+- R. D. Owen, *Moral Physiology* (Gutenberg n° 65293, téléchargé, non dépouillé ; date de 1re éd. à vérifier) **[I]**.
 - Drysdale, 1re éd. 1854 (*Physical, Sexual and Natural Religion*) **[I]**.
-- Besant, *Autobiography* (1893), sur la rétractation de 1891 (Gutenberg n° 12085) **[I]**.
-- Sanger, *The Pivot of Civilization* (1922 ; Gutenberg n° 1689, téléchargé, non dépouillé) — eugénisme **[I]**.
-- Stopes, *Radiant Motherhood* (1920 ; Gutenberg n° 45711) **[I]**.
+- Besant, autobiographie (1893), sur la rétractation de 1891 **[I]**.
+- Sanger, *The Pivot of Civilization* (Gutenberg n° 1689) et *The Case for Birth Control* (Gutenberg n° 54599), téléchargés, non dépouillés **[I]**.
 - Lambeth 1958 : hors bornes (postérieur à octobre 1958 ? la conférence s'est tenue en juillet-août 1958 : **à décider** par le rédacteur ; non dépouillée).
