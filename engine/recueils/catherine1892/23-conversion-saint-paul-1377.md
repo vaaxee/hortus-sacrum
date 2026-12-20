@@ -1,0 +1,15 @@
+## XXIII. — Prière faite par sainte Catherine pendant l'extase qui suivit sa Communion, le jour de la Conversion de saint Paul, en 1377. Elle fut recueillie par le bienheureux Raymond, son confesseur (1).
+
+1. — O Trinité éternelle, Dieu unique, Dieu un en essence et trine en personnes, permettez-moi de vous comparer à une vigne qui a trois rameaux. Vous avez fait l'homme à votre image et ressemblance. Par les trois puissances qu'il a en son âme, il ressemble à votre Trinité et à votre unité. Et pour ajouter à cette ressemblance, par la mémoire, il ressemble et s'unit au Père, auquel on attribue la puissance ; par l'intelligence, il ressemble et s'unit au Fils, auquel on attribue la sagesse ; par la volonté, il ressemble et s'unit au Saint Esprit, auquel on attribue la clémence, et qui est l'amour du Père et du Fils.
+
+2. — O Paul, saint Apôtre, vous avez bien connu cette vérité. Vous saviez parfaitement d'où vous veniez, où vous alliez ; non seulement où vous alliez, mais par quel chemin vous alliez : car vous avez connu votre principe et votre fin, et par quelle voie vous alliez à votre fin. Aussi, vous avez uni les puissances de votre âme aux personnes divines. Vous avez uni votre mémoire au Père, en vous rappelant parfaitement qu'il est le principe d'où procède toutes choses, non seulement les choses créées, mais encore, en leur manière, les personnes divines. Et par conséquent, vous n'avez pas douté qu'il ne fût votre principe.
+
+3. — Vous avez uni la puissance de votre intelligence au Fils, le Verbe, en comprenant parfaitement l'ordre qui ramène les choses créées à leur fin, qui est le même principe réglé par la sagesse du Verbe. Et pour que cela fût plus clairement manifesté, le Verbe s'est fait chair, et il a habité parmi nous, afin qu'étant la Vérité, il traçât par ses œuvres la voie qui conduit à la vie pour laquelle nous étions créés, et dont nous étions privés.
+
+4. — Vous avez uni votre volonté au Saint Esprit, en aimant parfaitement cet amour, cette clémence que vous voyiez être la cause de votre création et de tous les dons gratuits que vous aviez reçu ; et vous saviez que cette divine clémence agissait toujours uniquement pour votre bonheur et votre sanctification.
+
+5. — En ce jour le Verbe vous convertit de l'erreur à la vérité ; vous avez reçu la grâce d'un ravissement où vous avez vu la divine Essence en trois personnes. Lorsque cette vision finit, et que vous êtes revenu à votre corps ou à vos sens, vous êtes resté revêtu seulement de la vision du Verbe incarné, et en la méditant vous avez compris que ce Verbe incarné, par ses souffrances continuelles, avait été la gloire de son Père et notre salut.
+
+6. — Alors vous êtes devenu avide et affamé de souffrances ; vous oubliiez tout le reste, et vous confessiez que vous ne saviez autre chose que Jésus, et Jésus crucifié. Comme dans le Père et dans l'Esprit Saint ne peut se trouver la souffrance, vous paraissiez oublier ces deux Personnes divines, et vous disiez que vous ne connaissiez que le Fils Jésus, qui souffrit de si grands tourments ; vous ajoutiez : Jésus crucifié.
+
+*(1) Cette prière ne se trouve pas dans la version latine.*

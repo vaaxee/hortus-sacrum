@@ -32,7 +32,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   recherche web ; Google Books et HathiTrust ont refusé l'outil, Gallica non essayé) : Granger, *Archives de la dévotion
   au Sacré-Cœur et au Saint-Cœur de Marie* (Ligugé, 1892-1893) ; Kaulen, *Die ewige Anbetung* (1897) ; Leitner,
   *Himmlisches Vergißmeinnicht* (Manz, 1870 ; un exemplaire anonyme de 1858 existe, `11113261bsb`) ; S. Anselme,
-  *Méditations et prières*, trad. Castel (Pax, 1923) ; Catherine de Sienne, *Oraisons* en traduction de 1919 ;
+  *Méditations et prières*, trad. Castel (Pax, 1923) ; Catherine de Sienne, *Oraisons* en traduction de 1919 (les vingt-six prières sont versées dans la traduction Cartier, Lethielleux, 3e éd. 1892, `dialoguedesainte00cath` : **fait (20 déc.)**, 26 pièces `catherine1892:*` ; l'exemplaire `8DSUP1002` est incomplet) ;
   Horstius, *Le Paradis de l'âme chrétienne* (Paris, Nyon, 1802) ; Louis de Blois, *Œuvres spirituelles* (Wisques,
   Oudin, 1911-1913) ; Suso, *Œuvres mystiques* (trad. Cartier) ; Tauler, *Exercices sur la vie et la Passion* ;
   Canisius, *Manuale catholicorum*. Le français des *Piae preces* de S. Thomas sur Documenta Catholica Omnia
