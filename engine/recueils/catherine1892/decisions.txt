@@ -1,0 +1,264 @@
+# Dialogue de sainte Catherine de Sienne, trad. E. Cartier, suivi des Prières de sainte Catherine de Sienne, 3e éd.,
+# Paris, P. Lethielleux, 1892. archive.org « dialoguedesainte00cath » (Université de Toronto). Page = vue − 28
+# (p. 373 = vue 401 = page/n400.jpg). Prières p. 373-430.
+# Approbation : aucune n'est imprimée ; la préface du traducteur rappelle seulement l'approbation des œuvres par le
+# Saint-Siège. L'exemplaire 8DSUP1002 d'archive.org est incomplet (non utilisé) ; les images du PDF MRC perdent les
+# accents, d'où l'usage des jpg pleine définition.
+# Méthode : couche texte ABBYY d'archive.org et Tesseract (fra) sur les jpg, fusionnées mot à mot ; 204 écarts marqués
+# et tranchés sur l'image (section A) ; puis lecture intégrale de chaque page sur l'image agrandie (section B).
+# Outils dans le scratchpad, non versionnés (merge.py, fix.py, norm.py, scan.py).
+#
+# Règles générales
+# - Titres courants et signatures de cahier supprimés (« DIALOGUE de Ste Catherine. — 25 », 26, 27).
+# - « 0 » lu pour « O » rétabli ; « àme » rétabli « âme » (accent écrasé dans la couche texte).
+# - Chiffres romains en petites capitales rendus en capitales (XIV, VII, XXIV…).
+# - Espaces de ponctuation selon l'usage de l'app (espace avant ; : ! ?, guillemets « x »), sans incidence sur le texte.
+# - Césures de fin de ligne réunies (purifiez-les, exaucez-nous, contemplant).
+# - Notes de bas de page reportées en fin de prière, en italique *(1) …* ; citations latines et italiennes hors des
+#   astérisques (romain dans la note). Appels de note gardés dans le texte.
+# - L'ABBYY avait fondu XXI dans XX et XXIII dans XXII : séparées selon les titres imprimés.
+#
+# B. Lecture page par page
+# vue (page) | lecture OCR | gardé | raison
+401 (373) | marque après « ressemblance » (Genèse) | omise | tache, pas un signe
+401 (373) | « fiat » | *fiat* | italique à l'image
+409 (381) | « O amour, incompréhensible » | virgule gardée | virgule pâle mais imprimée
+419 (391) | « souffrit » | « souffrît » | accent à l'image
+419 (391) | « cœur .n'échappe » | « cœur n'échappe » | point = tache
+420 (392) | « au dessus de de tous » | gardé | coquille de l'édition
+420 (392) | « audessus » | gardé | image
+422 (394) | « cette arbre » | gardé | coquille de l'édition
+424 (396) | « moelle » | « moëlle » | image
+424 (396) | « pauvre créatures » | gardé | coquille de l'édition
+426 (398) | « votre cl mence » | « votre clémence » | lettre cassée, trace visible
+426 (398) | « Je ne connais pas d'homme » » | guillemet fermant gardé sans ouvrant | image
+427 (399) | « put » | « pût » | accent à l'image
+427 (399) | « jouit » | gardé sans circonflexe | image
+428 (400) | « du prochain » | « dû prochain » | image (glyphe proche de ú) : coquille de l'édition gardée
+429 (401) | « qui videbimus » (note latine) | gardé | image
+432 (404) | « satisfit » | « satisfît » | accent à l'image
+433 (405) | note de XV (fin de la version latine) | gardée en note | mise en page
+437 (409) | « vertu. j'ai péché » | gardé (minuscule) | image
+439 (411) | « dn Père » | gardé | coquille de l'édition
+440 (412) | « réprocité », « lorqu'elle » | gardés | coquilles de l'édition
+443 (415) | « qni garde », « rendrez-le » | gardés | coquilles de l'édition
+443 (415) | « Il succesore di questo tuo vecchiacciuolo di Petro » (note italienne) | gardé | image
+444 (416) | « put » | « pût » | accent à l'image
+450 (422) | « souffrit », « suivit » | « souffrît », « suivît » | accent à l'image (subjonctif imprimé)
+451 (423) | « indi ne » | « indigne » | lettre cassée, trace visible
+452 (424) | « unit » | « unité » | lettre cassée, trace visible
+453 (425) | « fut » | « fût » | accent à l'image
+453 (425) | « procède toutes », « aviez reçu » | gardés | image
+457 (429) | « unissez-vous mon cœur » | gardé | image
+457 (429) | « sincé ité » | « sincérité » | lettre cassée, trace visible
+457 (429) | note (2) « Les deux dernières prières… » | placée avec XXV | appel dans le titre de XXV
+458 (430) | « je vons recommande » | gardé | coquille de l'édition
+# Ponctuation rétablie sur l'image en de nombreux endroits où la couche texte confondait point et virgule
+# (ex. « J'ai péché, Seigneur », « Je le confesse, Dieu ») ; chaque cas vérifié sur l'agrandissement.
+#
+# A. Écarts de la fusion ABBYY / Tesseract (n° d'ordre de la fusion)
+# vue | ABBYY / Tesseract | gardé | raison
+401 | ABBYY «  » / Tesseract « DE SAINTE CATHERINE DE SIENNE » | "" | titre général, repris à part
+401 | ABBYY « i » / Tesseract « 1 » | "I" | petite capitale
+402 | ABBYY «  » / Tesseract « È » | "" | blanc
+402 | ABBYY « l obscu PK i i ij iu s » / Tesseract « lobscu ne ie ac Ce EEE pi Pare PRIÈRES DE » | "l'obscu" | coupure de page, voir corrections
+403 | ABBYY « catiikium i 375 rite » / Tesseract « CATHERINE 1 379 rité » | "rité" | en-tête courant mêlé
+403 | ABBYY « fraL ilité » / Tesseract « fra gilité » | "fragilité" | image
+403 | ABBYY « ui » / Tesseract « qui » | "qui" | image
+403 | ABBYY « I » / Tesseract « 1 » | "1" | appel de note
+403 | ABBYY « éternelle I onté » / Tesseract « Cternelle Bonté » | "éternelle Bonté" | image
+403 | ABBYY « l égard » / Tesseract « regard » | "regard" | image
+404 | ABBYY « c » / Tesseract « e » | "c" | ABBYY
+404 | ABBYY « mère rÉglise » / Tesseract « mêre l Église » | "mère l'Église" | image
+404 | ABBYY « Us » / Tesseract « ils » | "ils" | image
+404 | ABBYY « bontés » / Tesseract « bonté » | "bonté," | image
+405 | ABBYY «  » / Tesseract « A TE se Rs VAT RS s PRIÈRES DE SAINTE CATHERINE III 971 » | "" | blanc
+405 | ABBYY « i 0 » / Tesseract « 4 O » | "1. — O" | image
+405 | ABBYY « do » / Tesseract « de » | "de" | image
+405 | ABBYY « i » / Tesseract « à » | "à" | image
+405 | ABBYY « 378 DIALOGLE DE SAINTE CATHERINE » / Tesseract «  » | "" | en-tête courant
+406 | ABBYY « Si » / Tesseract « 51 » | "Si" | image
+407 | ABBYY « PIIIÈRES » / Tesseract « LUE RÉ 3 2 PRIÈRES » | "" | en-tête courant
+407 | ABBYY « Tamour » / Tesseract « l a mour » | "l'amour" | image
+407 | ABBYY « attache » / Tesseract « at _ tache » | "attache" | image
+407 | ABBYY « éternelle 0 » / Tesseract « éter nelle O » | "éternelle. O" | image
+408 | ABBYY « 0 » / Tesseract « 4 O » | "O" | image
+408 | ABBYY « xv » / Tesseract « x » | "xv" | petites capitales
+408 | ABBYY « do » / Tesseract « de » | "de" | image
+409 | ABBYY «  » / Tesseract « HE Ë pRIÈRES DE SAINTE CATHERINE V 381 » | "" | en-tête courant
+409 | ABBYY « chal ité » / Tesseract « cha rité » | "charité" | image
+409 | ABBYY « VII » / Tesseract « vit » | "VII" | petites capitales
+410 | ABBYY « AH l DIALOGll » / Tesseract « 5 TRE ARE 2 Z SEE ont wi 382 DIALOGUE » | "" | en-tête courant
+410 | ABBYY « il » / Tesseract « 11 » | "11" | image
+410 | ABBYY « connaître » / Tesseract « con naitre » | "connaître" | image (jp2)
+410 | ABBYY « delà » / Tesseract « de la » | "de la" | image
+410 | ABBYY « l HltRES DK SAINTK ATHr iUNK VI ÎS83 » / Tesseract «  » | "" | en-tête courant
+411 | ABBYY « voti e » / Tesseract « votre » | "votre" | image
+412 | ABBYY «  » / Tesseract « lintention et » | "l'intention et " | image (mots sautés par ABBYY)
+412 | ABBYY « grefTes » / Tesseract « greffes » | "greffes" | image
+413 | ABBYY « er » / Tesseract « ber » | "ber" | image
+413 | ABBYY « 380 DIALOGLE DE SAIXÏE CATHERINE » / Tesseract «  » | "" | en-tête courant
+414 | ABBYY « y » / Tesseract « v » | "y" | image
+414 | ABBYY « 5 » / Tesseract « o » | "5" | image
+414 | ABBYY « delà » / Tesseract « de la » | "de la" | image
+414 | ABBYY « l » / Tesseract « J » | "J" | image
+414 | ABBYY « ous » / Tesseract « vous » | "vous" | image
+415 | ABBYY «  » / Tesseract « PE PR AO PRIÈRES DE SAINTE CATHERINE VIT 387 » | "" | en-tête courant
+415 | ABBYY « l i » / Tesseract « la » | "la" | image
+415 | ABBYY « coeurs » / Tesseract « cœurs » | "cœurs" | image
+415 | ABBYY « qu » / Tesseract « que » | "que" | image
+416 | ABBYY « 1 0 » / Tesseract « 4 O » | "1. — O" | image
+417 | ABBYY «  » / Tesseract « __ » | "" | blanc
+417 | ABBYY « 6 » / Tesseract « à » | "ô" | image
+417 | ABBYY « l » / Tesseract « J » | "l" | image
+417 | ABBYY « 390 DIALOGUE D1 SAINTE CATHERINE » / Tesseract «  » | "" | en-tête courant
+418 | ABBYY « A ous » / Tesseract « Vous » | "Vous" | image
+418 | ABBYY « Gomme » / Tesseract « Comme » | "Comme" | image
+418 | ABBYY « Je » / Tesseract « de » | "de" | image
+418 | ABBYY « 10 0 » / Tesseract « 19 O » | "10. — O" | image
+418 | ABBYY « PUlfcnKS DE SAINTE CATHKI INE VII 301 » / Tesseract «  » | "" | en-tête courant
+419 | ABBYY « savaient » / Tesseract « sa _ vaient » | "savaient" | image
+419 | ABBYY « M » / Tesseract « 11 » | "11" | image
+420 | ABBYY « Thomme » / Tesseract « l homme » | "l'homme" | image
+420 | ABBYY « 6 » / Tesseract « à » | "ô" | image
+420 | ABBYY « l r » / Tesseract « 17 » | "1er" | image (er en exposant)
+420 | ABBYY « PRIKRES DE SAINTE CATHERINE IX 39 î l » / Tesseract «  » | "l" | en-tête courant
+421 | ABBYY « 11 » / Tesseract « Il » | "Il" | image
+421 | ABBYY « sanrjue » / Tesseract « sançgue » | "sangue" | image
+422 | ABBYY « 4 0 » / Tesseract « 1 O » | "1. — O" | image
+422 | ABBYY « seterna redsmpr one inyenfa » / Tesseract « æterna redemp tione inventa » | "æterna redemptione inventa" | image (fin de la note p. 395, revue à la relecture)
+422 | ABBYY « PRIKHES E SAINTE CATHERINE X VX » / Tesseract «  » | "" | en-tête courant
+423 | ABBYY « les » / Tesseract « des » | "des" | image
+423 | ABBYY « ç reffe » / Tesseract « sreffe » | "greffe" | image
+423 | ABBYY « Uni » / Tesseract « fini » | "fini" | image
+423 | ABBYY « i end » / Tesseract « rend » | "rend" | image
+423 | ABBYY « 3 » / Tesseract « à » | "ô" | image
+423 | ABBYY « 39C DIALOGUE DE SAINTE CATHERINE » / Tesseract «  » | "" | en-tête courant
+424 | ABBYY « 5 0 » / Tesseract « o O » | "5. — O" | image
+424 | ABBYY « s échapperait démon » / Tesseract « Ssé chapperait de mon » | "s'échapperait de mon" | image
+424 | ABBYY « dévie » / Tesseract « de vie » | "de vie" | image
+424 | ABBYY « grefi é » / Tesseract « greffé » | "greffé" | image
+424 | ABBYY « des » / Tesseract « ces » | "des" | image
+425 | ABBYY «  » / Tesseract « MT NIUE ie Ë Lo is L PRIÈRES DE SAINTE CATHERINE XI 397 LS » | "" | en-tête courant
+425 | ABBYY « 1 0 » / Tesseract « 4 O » | "1. — O" | image
+425 | ABBYY « Cl » / Tesseract « 1 » | "(1" | appel de note
+425 | ABBYY « etadimpleo » / Tesseract « et adimplea » | "et adimpleo" | image
+425 | ABBYY « quse » / Tesseract « quæ » | "quæ" | image
+425 | ABBYY « I 24 008 DIALOGLE » / Tesseract « T c Lé El SAS us 598 DIALOGUE » | "I, 24)." | image
+426 | ABBYY « i » / Tesseract « 1 » | "I" | petite capitale
+426 | ABBYY « range » / Tesseract « l ange » | "l'ange" | image
+426 | ABBYY « A erbe » / Tesseract « Verbe » | "Verbe" | image
+426 | ABBYY « A ous » / Tesseract « Vous » | "Vous" | image
+426 | ABBYY « revotant » / Tesseract « revé tant » | "revêtant" | image
+426 | ABBYY « PIUKRES DE SAINTE CATHEIUNK XI J » / Tesseract «  » | "" | en-tête courant
+427 | ABBYY « pleinement » / Tesseract « pleine _ ment » | "pleinement" | image
+427 | ABBYY « i » / Tesseract « si » | "si" | image
+427 | ABBYY « lu » / Tesseract « la » | "la" | image
+427 | ABBYY « ï ils » / Tesseract « Fils » | "Fils" | image
+427 | ABBYY « il » / Tesseract « 1l » | "il" | image
+427 | ABBYY « Luc i SS » / Tesseract « Lue 1 38 » | "Luc, I, 38" | image
+428 | ABBYY « porte » / Tesseract « por 4 te » | "porte" | image
+428 | ABBYY « y » / Tesseract « v » | "y" | image
+429 | ABBYY « PHIÈRES » / Tesseract « it cie ééii dort PRIÈRES » | "" | en-tête courant
+429 | ABBYY « 1 » / Tesseract « le » | "le" | image
+429 | ABBYY « môme » / Tesseract « même » | "même" | image
+429 | ABBYY « Ils » / Tesseract « 1 Is » | "Ils" | image
+429 | ABBYY « auteni adhœret » / Tesseract « autem adhæret » | "autem adhæret" | image
+429 | ABBYY « Soi mus quuniam cnm » / Tesseract « Scimus quu niam cum » | "Scimus quoniam cum" | image
+429 | ABBYY « ci » / Tesseract « ei » | "ei" | image
+429 | ABBYY « ewn » / Tesseract « euwm » | "eum" | image
+429 | ABBYY « m » / Tesseract « ui » | "III" | petites capitales
+430 | ABBYY « 1 0 » / Tesseract « 4 O » | "1. — O" | image
+430 | ABBYY « en » / Tesseract « em » | "en" | image
+430 | ABBYY « l Église » / Tesseract « V É glise » | "l'Église" | image
+430 | ABBYY « PRIKRES DK » / Tesseract « 3 D ee ee RO R PRIÈRES DE » | "" | en-tête courant
+431 | ABBYY « 403 » / Tesseract « 408 1 » | "" | en-tête courant
+431 | ABBYY « rarnoui propre » / Tesseract « l amour pro pre » | "l'amour-propre" | image
+431 | ABBYY « on » / Tesseract « en » | "en" | image
+431 | ABBYY « delà » / Tesseract « de la » | "de la" | image
+432 | ABBYY « 11 » / Tesseract « Il » | "Il" | image
+432 | ABBYY « 4 0 » / Tesseract « 14 O » | "1. — O" | image
+432 | ABBYY « pauvres » / Tesseract « pau É vres » | "pauvres" | image
+432 | ABBYY «  » / Tesseract « j À PRIÈRES DE SAINTE CATHERINE XVI 405 » | "" | en-tête courant
+433 | ABBYY « vu » / Tesseract « vit » | "VII" | petites capitales
+434 | ABBYY «  » / Tesseract « sis Éd RE PR en sed PRE 2 PA HS D à 406 DIALOGUE DE SAINTE CATHERINE de » | "" | en-tête courant
+434 | ABBYY « iiin » / Tesseract « min » | "min" | image
+434 | ABBYY « ast » / Tesseract « est » | "est" | image
+434 | ABBYY «  » / Tesseract « ESS k » | "" | blanc
+434 | ABBYY « ardeur » / Tesseract « ar c deur » | "ardeur" | image
+434 | ABBYY «  » / Tesseract « È » | "" | blanc
+434 | ABBYY « boue » / Tesseract « bone » | "boue" | image
+435 | ABBYY « créature » / Tesseract « créa L ture » | "créature" | image
+435 | ABBYY « Tous » / Tesseract « Vous » | "Vous" | image
+435 | ABBYY « f u » / Tesseract « qu » | "qu" | image
+435 | ABBYY « satisfît » / Tesseract « satisfit » | "satisfît" | à revoir à la relecture
+435 | ABBYY « ui » / Tesseract « qui » | "qui" | image
+435 | ABBYY « îniséricordieux » / Tesseract « miséricordieux Rd CE 408 DIALOGUE DE SAINTE CATHERINE » | "miséricordieux" | image
+436 | ABBYY « 1 0 » / Tesseract « 4 O » | "1. — O" | image
+436 | ABBYY « Thomme » / Tesseract « l homme » | "l'homme" | image
+437 | ABBYY «  » / Tesseract « Jéféoisss PRIÈRES DE SAINTE CATHERINE XVII 409 » | "" | en-tête courant
+437 | ABBYY « 5 » / Tesseract « o » | "5" | image
+438 | ABBYY « l enfei » / Tesseract « lenfer » | "l'enfer" | image
+438 | ABBYY « douce » / Tesseract « doute » | "douce" | image
+439 | ABBYY « mol » / Tesseract « moi » | "moi" | image
+441 | ABBYY « PRIÈHES » / Tesseract « dat Fr NT MR Tee Mr p 4 At PRIÈRES DE SAINTE CATHERINE XVIII 415 » | "" | en-tête courant
+441 | ABBYY « K SAiNTi CATHKniNK WIII AV i » / Tesseract «  » | "" | en-tête courant
+442 | ABBYY « sollicitude liarticiilière » / Tesseract « sollieitude particulière » | "sollicitude particulière" | image
+442 | ABBYY « i » / Tesseract « 5 1 » | "1" | image
+442 | ABBYY « le » / Tesseract « ie » | "le" | image
+443 | ABBYY « jcélébrons » / Tesseract « cé lébrons » | "célébrons" | image
+443 | ABBYY «  » / Tesseract « __ » | "" | blanc
+444 | ABBYY « 4iG » / Tesseract « PHEEX Hs 2 16 » | "" | en-tête courant
+444 | ABBYY « vo » / Tesseract « vos » | "vos" | image
+444 | ABBYY « Tàme » / Tesseract « l âme » | "l'âme" | image
+444 | ABBYY « Épître m 46 » / Tesseract « Epitre 11 16 » | "Épître, III, 16" | image
+444 | ABBYY « cogiwvimiis chavitatem » / Tesseract « co gnovimus charitatem » | "cognovimus charitatem" | image
+444 | ABBYY « ille animant siiam » / Tesseract « îille animam suam » | "ille animam suam" | image
+444 | ABBYY « nobi jyosuit PRltRKS DE SAINTE CATHERINE 417 iiérosité » / Tesseract « nobis posuit uérosité » | "nobis posuit. [en-tête] générosité" | image, à reprendre à la relecture
+445 | ABBYY « Ou » / Tesseract « Qu » | "Qu" | image
+446 | ABBYY « Thomme » / Tesseract « l homme » | "l'homme" | image
+446 | ABBYY « delà » / Tesseract « de la » | "de la" | image
+446 | ABBYY « afiections » / Tesseract « aflections » | "affections" | image
+446 | ABBYY « ô Abîme » / Tesseract « à Abime » | "ô Abîme" | image
+446 | ABBYY « PIUKHKS DE SAINTE CATHERINE 419 » / Tesseract «  » | "" | en-tête courant
+447 | ABBYY « lui » / Tesseract « Jui » | "lui" | image
+447 | ABBYY « il » / Tesseract « 11 » | "11" | image
+447 | ABBYY « mo » / Tesseract « mon » | "mon" | image
+448 | ABBYY «  » / Tesseract « n RS Sr Er 2 D 490 DIALOGUE DE SAINTE CATHÉRINE » | "" | en-tête courant
+448 | ABBYY « 0 Rédempteur » / Tesseract « O Ré dempteur » | "O Rédempteur" | image
+448 | ABBYY « Ce » / Tesseract « Ge » | "Ce" | image
+448 | ABBYY «  » / Tesseract « mir s HE 2 SRE F5 A H DR TT ee Pr à ne del e PRIÈRES DE SAINTE CATHERINE 421 Ô » | "" | en-tête courant
+449 | ABBYY « ô Trinité » / Tesseract « à Tri nité » | "ô Trinité" | image
+450 | ABBYY «  » / Tesseract « RE AR RS Re Sr à 7 FPE TRS ER 7 AR ERA DIALOGUE DE SAINTE CATHERINE » | "" | en-tête courant
+450 | ABBYY « 1 0 » / Tesseract « Le 4 O » | "1. — O" | image
+451 | ABBYY « ô » / Tesseract « ù » | "ô" | image
+451 | ABBYY « do » / Tesseract « de » | "de" | image
+451 | ABBYY « G » / Tesseract « 6 » | "6" | image
+451 | ABBYY « l incirconcision » / Tesseract « Pin circoncision » | "l'incirconcision" | image
+452 | ABBYY « XXlll » / Tesseract « XXIIL » | "XXIII." | image
+452 | ABBYY « 1 0 » / Tesseract « O » | "1. — O" | image
+452 | ABBYY « Tous » / Tesseract « Vous » | "Vous" | image
+452 | ABBYY « la puissance » / Tesseract « Ia puis sance » | "la puissance" | image
+452 | ABBYY « l GcUe prièi enete » / Tesseract « 1 Cette prière ne se » | "1) Cette prière ne se" | image (note)
+453 | ABBYY « priêrp s » / Tesseract « sause PRIÈRES » | "" | en-tête courant
+453 | ABBYY « traçât » / Tesseract « traçàt » | "traçât" | image
+453 | ABBYY « soufi rances » / Tesseract « souffran ces » | "souffrances" | image
+453 | ABBYY « Gomme » / Tesseract « Comme » | "Comme" | image
+453 | ABBYY « 1 26 DIALOGL E DE SAINTE CATHERINE » / Tesseract «  » | "" | en-tête courant
+454 | ABBYY « lésus » / Tesseract « Jésus » | "Jésus" | image
+454 | ABBYY « Flamma » / Tesseract « Flamme » | "Flamme" | image
+455 | ABBYY « PHIKRES » / Tesseract « NSP PRO 7 3 EURE Gi ia pas PRIÈRES » | "" | en-tête courant
+455 | ABBYY « i » / Tesseract « l » | "l" | image
+456 | ABBYY «  » / Tesseract « RE see CE die re De Le 498 DIALOGUE DE SAINTE CATHERINE 2 » | "" | en-tête courant
+456 | ABBYY « besoin » / Tesseract « besoins » | "besoins" | image
+456 | ABBYY « rame » / Tesseract « l âme » | "l'âme" | image
+456 | ABBYY « nme » / Tesseract « âme » | "âme" | image
+456 | ABBYY « Dieu » / Tesseract « Dien » | "Dieu" | image
+457 | ABBYY « M » / Tesseract « s 11 » | "11" | image
+457 | ABBYY « ù » / Tesseract « É à » | "à" | image
+457 | ABBYY « Saint » / Tesseract « Sant » | "Saint" | image
+458 | ABBYY «  » / Tesseract « LR EE RE an EE te NES a ARS APR RE RDe os 0 DIALOGUE DE SAINTE CATHERINE LA » | "" | en-tête courant
+458 | ABBYY « luidi » / Tesseract « luadi » | "lundi" | image (n mal venu)
+458 | ABBYY « i » / Tesseract « 4 » | "1" | image
+458 | ABBYY « le » / Tesseract « les » | "les" | image
+458 | ABBYY « i avi » / Tesseract « ravi » | "ravi" | image

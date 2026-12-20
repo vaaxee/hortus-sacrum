@@ -1,0 +1,7 @@
+## XIV. — Prière faite à Rome.
+
+1. — O Dieu éternel, délivrez-moi des chaînes de mon corps, afin que je puisse voir votre Vérité ; car maintenant la mémoire ne peut vous saisir, l'intelligence vous comprendre, et la volonté vous aimer comme vous le méritez. O Nature divine, qui ressuscitez les morts, et qui seule donnez la vie, comment vous êtes-vous unie à notre nature mortelle, pour lui rendre la vie ? O Verbe éternel ! cette union était si parfaite, que rien n'a pu la rompre. Sur la Croix, la nature mortelle souffrait, mais la nature divine vivifiait, et vous étiez à la fois dans la béatitude et la douleur : le tombeau même n'a pu séparer vos deux natures.
+
+2. — O Père éternel ! vous avez revêtu votre Verbe de notre nature, afin qu'en elle il satisfît pour nous ; vous avez voulu punir le Fils véritable pour la faute du fils adoptif. O Père éternel ! que vos jugements sont profonds et ineffables ! L'homme insensé peut-il les comprendre ? Il juge d'après les apparences vos œuvres et celles de vos serviteurs, au lieu de les juger d'après la charité que vous répandez dans les âmes.
+
+3. — Homme ignorant et grossier, puisque Dieu t'a fait homme pourquoi te faire animal et abaisser ton jugement au dessous de celui de la brute ? Tu sais que ceux qui sont ainsi tombent dans les peines éternelles de l'enfer ; et là, l'homme est anéanti, non pas quant à la nature, mais quant à la grâce qui perfectionne la nature, et sans laquelle tout n'est rien.

@@ -1,0 +1,7 @@
+## XXV. — Prière faite à Rocca di Tentennano, chez la comtesse de Salimbeni, le 26 octobre 1378 (2).
+
+1. — O Puissance du Père, aidez-moi ; Sagesse du Fils, éclairez mon intelligence ; douce Clémence du Saint Esprit, embrasez-moi et unissez-vous mon cœur. Je confesse, ô Dieu éternel, que votre puissance est toute puissante pour délivrer l'Église, pour sauver votre peuple et le retirer des mains du démon, pour faire cesser la persécution contre la sainte Église, et me donner la victoire et la force contre tous mes ennemis. Je confesse que la sagesse de votre Fils, qui est une même chose avec vous, peut éclairer mon intelligence et celle de votre peuple, et dissiper les ténèbres de votre douce Épouse. Je confesse, ineffable Bonté de Dieu, que la Clémence du Saint Esprit, que votre ardente charité veut unir et enflammer en vous mon cœur et les cœurs de toutes les créatures raisonnables.
+
+2. — Puisque vous le savez, le voulez et le pouvez, je vous adjure, par votre puissance, ô Père éternel, par la sagesse de votre Fils unique et par son précieux Sang, par la clémence du Saint Esprit, le feu, l'abîme de la charité qui a cloué et percé votre Fils sur la Croix, je vous adjure de faire miséricorde au monde et de renouveler dans votre sainte Église l'union, la paix et l'ardeur de la charité. Oui, je ne veux pas que vous tardiez davantage. Je vous demande que votre infinie Bonté vous force à ne pas fermer l'œil de votre miséricorde sur votre sainte Épouse, doux Jésus, Jésus Amour.
+
+*(2) Les deux dernières prières ne se trouvent pas dans la version latine.*
