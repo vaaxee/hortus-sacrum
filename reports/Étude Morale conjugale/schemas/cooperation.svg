@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 347" width="640" height="347" role="img" aria-labelledby="cooperation-t cooperation-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-cooperation">
+<title id="cooperation-t">La coopération du conjoint innocent</title>
+<desc id="cooperation-d">Coopération formelle et matérielle à l'onanisme : retrait, instrument, usage contre nature, et les quatre conditions de Prümmer.</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="cooperation-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="cooperation-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="347" fill="#ffffff"/>
+<text x="330.0" y="26.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Formelle ou matérielle ; nature de l’acte posé</tspan></text>
+<line x1="330.0" y1="32.0" x2="620.0" y2="32.0" stroke="#7a1f1f" stroke-width="0.6"/>
+<rect x="20.0" y="42.0" width="290.0" height="26.4" rx="3" fill="#fbf8f3" stroke="#1c1a17" stroke-width="0.7"/>
+<text x="26.0" y="59.0" font-size="12" text-anchor="start" fill="#1c1a17"><tspan font-variant="small-caps" letter-spacing="0.04em">Le conjoint innocent</tspan><tspan> devant l’abus de l’autre</tspan></text>
+<line x1="312.0" y1="97.0" x2="326.0" y2="97.0" stroke="#7a1f1f" stroke-width="0.6" stroke-dasharray="1.5 2"/>
+<rect x="42.0" y="78.4" width="268.0" height="37.3" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.9"/>
+<text x="48.0" y="93.8" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Coopération formelle</tspan><tspan> : il consent au péché, le veut ou s’y</tspan></text>
+<text x="48.0" y="106.8" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan>complaît</tspan></text>
+<text x="330.0" y="90.0" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>« </tspan><tspan font-style="italic">Numquam licita</tspan><tspan> » (Prümmer, n. 701, 2) : c’est faire sien le péché d’autrui.</tspan></text>
+<path d="M30,68.4 V97.048 H42" fill="none" stroke="#5f5a55" stroke-width="0.7"/>
+<rect x="42.0" y="125.7" width="268.0" height="37.3" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.7"/>
+<text x="48.0" y="141.1" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Coopération matérielle</tspan><tspan> : il pose un acte bon en soi dont l’autre</tspan></text>
+<text x="48.0" y="154.1" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan>abuse</tspan></text>
+<path d="M30,68.4 V144.344 H42" fill="none" stroke="#5f5a55" stroke-width="0.7"/>
+<line x1="312.0" y1="191.6" x2="326.0" y2="191.6" stroke="#7a1f1f" stroke-width="0.6" stroke-dasharray="1.5 2"/>
+<rect x="70.0" y="173.0" width="240.0" height="37.3" rx="3" fill="#ffffff" stroke="#1c1a17" stroke-width="0.7"/>
+<text x="76.0" y="188.4" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Retrait</tspan><tspan> (</tspan><tspan font-style="italic">onanismus stricte dictus</tspan><tspan>) : l’acte posé par</tspan></text>
+<text x="76.0" y="201.4" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan>l’innocent reste naturel</tspan></text>
+<text x="330.0" y="184.6" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Licite à quatre conditions (Prümmer, n. 702) : 1. cause</tspan><tspan font-style="italic"> proportionate gravis</tspan></text>
+<text x="330.0" y="196.7" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>(Merkelbach :</tspan><tspan font-style="italic"> mediocriter gravis</tspan><tspan>) ; 2. attitude passive ; 3. effort pour détourner le</tspan></text>
+<text x="330.0" y="208.7" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>conjoint ; 4. refus de toute complaisance intérieure. « </tspan><tspan font-style="italic">Communis et vera</tspan><tspan> »,</tspan></text>
+<text x="330.0" y="220.7" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Pénitencerie 1916 (DS 3634) ; Casti connubii : « </tspan><tspan font-style="italic">pati potius quam patrare</tspan><tspan> ».</tspan></text>
+<path d="M52,162.992 V191.64 H70" fill="none" stroke="#5f5a55" stroke-width="0.7"/>
+<line x1="312.0" y1="255.0" x2="326.0" y2="255.0" stroke="#7a1f1f" stroke-width="0.6" stroke-dasharray="1.5 2"/>
+<rect x="70.0" y="236.4" width="240.0" height="37.3" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.9"/>
+<text x="76.0" y="251.8" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Instrument</tspan><tspan> (</tspan><tspan font-style="italic">congressus praeservativus</tspan><tspan>) : l’acte est vicié dès</tspan></text>
+<text x="76.0" y="264.8" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan>son début</tspan></text>
+<text x="330.0" y="248.0" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Jamais licite ; résistance positive, « </tspan><tspan font-style="italic">non sufficere resistentiam mere passivam</tspan><tspan> »</tspan></text>
+<text x="330.0" y="260.0" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>(Prümmer, n. 701, sentence</tspan><tspan font-style="italic"> communissime</tspan><tspan>). Saint-Office 1853 (DS 2795) ;</tspan></text>
+<text x="330.0" y="272.1" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Pénitencerie, 3 juin 1916 (DS 3638-3640).</tspan></text>
+<path d="M52,162.992 V255.016 H70" fill="none" stroke="#5f5a55" stroke-width="0.7"/>
+<line x1="312.0" y1="299.8" x2="326.0" y2="299.8" stroke="#7a1f1f" stroke-width="0.6" stroke-dasharray="1.5 2"/>
+<rect x="70.0" y="287.7" width="240.0" height="24.2" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.9"/>
+<text x="76.0" y="303.1" font-size="10.2" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Usage contre nature</tspan><tspan> (</tspan><tspan font-style="italic">sodomia</tspan><tspan>)</tspan></text>
+<text x="330.0" y="299.4" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Refus absolu (Pénitencerie, 3 avril 1916, DS 3634).</tspan></text>
+<path d="M52,162.992 V299.832 H70" fill="none" stroke="#5f5a55" stroke-width="0.7"/>
+<text x="20.0" y="334.0" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>En rouge : coopération toujours illicite. La différence entre retrait et instrument tient à l’acte que pose l’innocent lui-même, non à l’intention de l’autre. Voir ch. 5.</tspan></text>
+</svg>

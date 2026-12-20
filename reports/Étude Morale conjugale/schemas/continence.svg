@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 386" width="640" height="386" role="img" aria-labelledby="continence-t continence-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-continence">
+<title id="continence-t">La continence périodique</title>
+<desc id="continence-d">Les réponses romaines de 1853 à 1951 et les conditions de licéité.</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="continence-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="continence-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="386" fill="#ffffff"/>
+<text x="20.0" y="24.0" font-size="10.5" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Les réponses romaines</tspan></text>
+<line x1="20.0" y1="30.0" x2="620.0" y2="30.0" stroke="#7a1f1f" stroke-width="0.6"/>
+<circle cx="78" cy="46" r="3.4" fill="#7a1f1f"/>
+<text x="24.0" y="50.0" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">1853</tspan></text>
+<text x="94.0" y="48.8" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Pénitencerie (à l’évêque d’Amiens)</tspan><tspan> — ne pas inquiéter ceux qui n’usent du mariage qu’aux jours inféconds, « </tspan><tspan font-style="italic">dummodo nihil agant per quod</tspan></text>
+<text x="94.0" y="61.1" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">conceptio impediatur</tspan><tspan> »</tspan></text>
+<circle cx="78" cy="78.80799999999999" r="3.4" fill="#7a1f1f"/>
+<text x="24.0" y="82.8" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">1880</tspan></text>
+<text x="94.0" y="81.6" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Pénitencerie, DS 3148</tspan><tspan> — « </tspan><tspan font-style="italic">inquietandos non esse</tspan><tspan> » ; le confesseur peut,</tspan><tspan font-style="italic"> caute</tspan><tspan>, insinuer cette pratique à ceux qu’il n’a pu autrement détourner</tspan></text>
+<text x="94.0" y="93.9" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>de l’onanisme</tspan></text>
+<circle cx="78" cy="111.61599999999999" r="3.4" fill="#7a1f1f"/>
+<text x="24.0" y="115.6" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">1930</tspan></text>
+<text x="94.0" y="114.4" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-style="italic" font-weight="600">Casti connubii</tspan><tspan> — n’agissent pas contre l’ordre de la nature ceux qui usent de leur droit « </tspan><tspan font-style="italic">etsi ob naturales sive temporis […] causas nova inde</tspan></text>
+<text x="94.0" y="126.7" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">vita oriri non possit</tspan><tspan> »</tspan></text>
+<circle cx="78" cy="144.42399999999998" r="3.4" fill="#7a1f1f"/>
+<text x="24.0" y="148.4" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">1932</tspan></text>
+<text x="94.0" y="147.3" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Pénitencerie, DS 3748 (Ogino-Knaus)</tspan><tspan> — « </tspan><tspan font-style="italic">Provisum est</tspan><tspan> » par la réponse de 1880</tspan></text>
+<circle cx="78" cy="167.42399999999998" r="3.4" fill="#7a1f1f"/>
+<text x="24.0" y="171.4" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">1951</tspan></text>
+<text x="94.0" y="170.3" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Pie XII aux sages-femmes (29 oct.)</tspan><tspan> — licite si de « </tspan><tspan font-style="italic">seri motivi</tspan><tspan> » — indication médicale, eugénique, économique et sociale — exemptent de la</tspan></text>
+<text x="94.0" y="182.5" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>prestation positive ; sans eux, la volonté d’éviter habituellement la fécondité « </tspan><tspan font-style="italic">non può derivare che da un falso apprezzamento della vita</tspan><tspan> »</tspan></text>
+<circle cx="78" cy="200.23199999999997" r="3.4" fill="#7a1f1f"/>
+<text x="24.0" y="204.2" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">1951</tspan></text>
+<text x="94.0" y="203.1" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Pie XII (26 nov.)</tspan><tspan> — espoir que la science médicale donne à cette méthode « </tspan><tspan font-style="italic">una base sufficientemente sicura</tspan><tspan> »</tspan></text>
+<line x1="78.0" y1="44.0" x2="78.0" y2="205.2" stroke="#7a1f1f" stroke-width="0.7"/>
+<rect x="20.0" y="221.2" width="600.0" height="24.0" rx="2" fill="#7a1f1f" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="26.0" y="237.2" font-size="10.2" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Ce qui est jugé</tspan></text>
+<text x="228.0" y="237.2" font-size="10.2" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Condition</tspan></text>
+<text x="430.0" y="237.2" font-size="10.2" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Si elle manque</tspan></text>
+<rect x="20.0" y="245.2" width="600.0" height="33.8" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="245.2" width="196.0" height="21.5" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="259.1" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>l’acte accompli aux jours inféconds</tspan></text>
+<rect x="222.0" y="245.2" width="196.0" height="33.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="227.0" y="259.1" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>acte naturel,</tspan><tspan font-style="italic"> debito modo</tspan><tspan> : rien n’empêche la</tspan></text>
+<text x="227.0" y="271.4" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>conception</tspan></text>
+<rect x="424.0" y="245.2" width="196.0" height="33.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="429.0" y="259.1" font-size="9.6" text-anchor="start" fill="#7a1f1f"><tspan>ce n’est plus la continence périodique, mais</tspan></text>
+<text x="429.0" y="271.4" font-size="9.6" text-anchor="start" fill="#7a1f1f"><tspan>l’onanisme</tspan></text>
+<line x1="20.0" y1="279.0" x2="620.0" y2="279.0" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="279.0" width="600.0" height="33.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="279.0" width="196.0" height="21.5" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="292.9" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>le propos d’éviter l’enfant</tspan></text>
+<rect x="222.0" y="279.0" width="196.0" height="33.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="227.0" y="292.9" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>motif grave et proportionné (Pie XII) ; durée selon</tspan></text>
+<text x="227.0" y="305.2" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>la cause</tspan></text>
+<rect x="424.0" y="279.0" width="196.0" height="33.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="429.0" y="292.9" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>péché contre la fin de l’état (gravité discutée par les</tspan></text>
+<text x="429.0" y="305.2" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>auteurs)</tspan></text>
+<line x1="20.0" y1="312.8" x2="620.0" y2="312.8" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="312.8" width="600.0" height="33.8" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="312.8" width="196.0" height="21.5" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="326.7" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>les circonstances</tspan></text>
+<rect x="222.0" y="312.8" width="196.0" height="21.5" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="227.0" y="326.7" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>accord des deux ; pas de danger d’incontinence</tspan></text>
+<rect x="424.0" y="312.8" width="196.0" height="33.8" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="429.0" y="326.7" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>injustice envers le conjoint ; péché du fait du</tspan></text>
+<text x="429.0" y="339.0" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>danger</tspan></text>
+<line x1="20.0" y1="346.7" x2="620.0" y2="346.7" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="219.0" y1="245.2" x2="219.0" y2="346.7" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="421.0" y1="245.2" x2="421.0" y2="346.7" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="221.2" width="600.0" height="125.4" rx="2" fill="none" stroke="#1c1a17" stroke-width="0.8"/>
+<text x="20.0" y="362.8" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Voir ch. 7. Les conditions du tableau sont celles de Pie XII (1951) et des manuels ; la question de 1932 les formulait (« </tspan><tspan font-style="italic">iustas et graves causas</tspan><tspan> », « </tspan><tspan font-style="italic">mutuo consensu</tspan><tspan> »), la réponse se</tspan></text>
+<text x="20.0" y="374.0" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>borne à renvoyer à 1880.</tspan></text>
+</svg>
