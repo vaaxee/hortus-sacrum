@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>$pagetitle$</title>
+<link rel="stylesheet" href="../style.css">
+$if(paged)$
+<script>
+window.PagedConfig = { auto: true, after: (flow) => { window.__pagedDone = flow.total || true; } };
+</script>
+<script src="../vendor/paged.polyfill.js"></script>
+<script src="../index_pages.js"></script>
+$endif$
+</head>
+<body class="$mode$">
+<section class="page-titre">
+  <div class="titre-haut">$surtitre$</div>
+  <div class="titre-orn"><span></span><i></i><span></span></div>
+  <h1 class="titre-principal">$title$</h1>
+  <div class="sous-titre">$soustitre$</div>
+  <div class="titre-orn bas"><span></span><i></i><span></span></div>
+  <div class="titre-pied">$date$</div>
+</section>
+<nav class="sommaire" id="sommaire">
+  <h1 class="sommaire-titre">Table des matières</h1>
+$table-of-contents$
+</nav>
+$body$
+</body>
+</html>
