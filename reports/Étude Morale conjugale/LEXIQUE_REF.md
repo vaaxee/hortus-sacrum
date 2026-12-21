@@ -779,7 +779,7 @@ Règle : une fois choisi, l'équivalent français ne varie plus d'un chapitre à
 | Plaisir seul | véniel (commun ; Alphonse n. 912) / sans faute *per se* (Pontius) ; plaisir ordonné sans faute (Concina) / fautif (Habert) | 3 | Rigorisme |
 | *Situs* insolite | « gravem venialem » (Sanchez) / véniel ou nul avec juste cause (Alphonse) | 8, 9 | *Vas debitum* ; *situs* |
 | Refus du devoir une fois | mortel / non mortel (« non … improbabilis », Alphonse n. 940) | 2 | *Debitum* |
-| Nombre d'enfants, juste cause de refus | non (Laymann, Roncaglia, Sporer) / oui (Sanchez, Pontius, Bonacina ; « magis mihi arridet », Alphonse n. 941) | 2, 7 | *Debitum* |
+| Nombre d'enfants, juste cause de refus | non (Laymann, Roncaglia, Sporer ; Alphonse n. 941 : « prima sententia magis mihi arridet ») / oui (Sanchez, Pontius, Bonacina) | 2, 7 | *Debitum* |
 | Pauvreté | « probabiliter excusantur » (Noldin-Heinzel n. 92) / n'excuse pas l'onanisme (Alphonse n. 954) — objets différents, à ne pas confondre | 2, 4 | *Debitum* |
 | Temps (menstrues, grossesse) | véniel / sans faute | 9 | Temps de l'union |
 | Actes solitaires d'un époux | mortels, « probabilior et in praxi omnino suadenda » (Alphonse n. 936) / autres sentences | 8 | Actes incomplets |
