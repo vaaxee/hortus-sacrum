@@ -533,7 +533,7 @@ Forme d'une fiche : **Nom** (dates), ordre ou école. *Œuvre principale*. Posit
 - **Bertrand Russell** (18 mai 1872 – 2 févr. 1970). *Marriage and Morals* (1929) : ch. V (présentation erronée de la doctrine catholique) ; ch. XII (« purely private affair »). ch. 1, 4. [n. 09]
 - **Conférences de Lambeth** (épiscopat anglican) : 1908, rés. 41-43 (condamnation de la contraception) ; 1920, rés. 68 (condamnation) ; 1930, rés. 15, votée par 193 voix contre 67 (« other methods may be used ») et rés. 13 (« primary purpose … procreation ») ; rapport, p. 89-92 (fin secondaire seule quand la primaire est écartée). CC (31 déc. 1930) vise Lambeth 1930 sans le nommer : identification à établir par une source d'époque. ch. 4. [n. 09, n. 01]
 - **Federal Council of Churches** (1931) : [A]. [n. 09]
-- **Van de Velde**, « ancien directeur de la clinique gynécologique de Haarlem » : *Het volkomen huwelijk*, mis à l'Index les 11/12 mars 1931 (AAS 23, 117-119 ; DB 2251-2253). Prénoms et dates non donnés par les notes : à vérifier. ch. 3, 8. [n. 01]
+- **Van de Velde**, « ancien directeur de la clinique gynécologique de Haarlem » : *Het volkomen huwelijk*, mis à l'Index les 11/12 mars 1931 (AAS 23, 117-118 ; la note 01 range sous DB 2251-2253 les deux décrets de mars 1931, sans numéro propre pour celui-ci : à vérifier). Prénoms et dates non donnés par les notes : à vérifier. ch. 3, 8. [n. 01]
 
 ### 11. Adversaires modernes : féminisme et socialisme
 
