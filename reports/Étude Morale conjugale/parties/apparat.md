@@ -446,3 +446,65 @@ M.-L. Guérard des Lauriers, « L'Immaculée-Conception, clé des privilèges de
 ### VI. Guérard des Lauriers
 
 - Aucune entrée [A] ou [I] dans les blocs ; pour l'article de la *Revue thomiste* 55 (1955) 477-518, seule la pagination reste à collationner [P] (11, 12).
+
+## D. Références et faits à vérifier
+
+Cette section recueille ce que la rédaction, l'annexe et la relecture critique ont laissé ouvert. Aucun de ces points ne porte sur un verdict ; tous portent sur l'état de la lecture (voir ch. 13, § 13.3.4).
+
+### 1. Dates, numéros et pages des documents romains
+
+- Saint-Office, décret de 1944 sur les fins du mariage : 1er avril (AAS 36, 103) ; Noldin-Heinzel imprime « 20. 4. 1944 », Pie XII (AAS 43) « 10 marzo 1944 » ; cités tels quels, avec [sic] (ch. 0, 1, 13).
+- Saint-Office, décret sur la stérilisation directe : délibéré le 21 février 1940, approuvé le 22, publié le 24 (note 01, E4) ; harmonisé aux ch. 0, 6, 12.
+- Pie XII, discours sur le principe de totalité : 14 septembre 1952 selon l'AAS, 13 selon Kelly (ch. 0, 6).
+- Pie XII, allocution aux sages-femmes : la date fautive « 20 octobre 1951 » imprimée dans l'AAS 50 est citée telle quelle (ch. 0, 4, 7) ; pas de numéro DS vérifié pour l'allocution.
+- *Monitum* du 30 juin 1952 : page 546 ou 548 de l'AAS 44 (en-tête courant de l'OCR « 548 »).
+- *Casti connubii* : leçons d'OCR « recta / recte » (AAS 22, 561 contre AAS 50, 736), « maius » pour *malus*, « eorum … licebit » (AAS) contre « reorum … sed » (Denzinger) au passage sur la stérilisation ; numéros DB 2245-2246 ; D9 sans numéro DS ; *notandum* de l'AAS 22, 604 non lu.
+- Pénitencerie : réponse de 1816, 15 ou 16 novembre [I] ; réponse de 1847 lue seulement en anglais [P] ; supplique de Bouvier (1842), latin [A] ; réponse de 1853 connue par Matharan (NRT 13, p. 459 [A]) ; réponse de 1901 connue par Gaudé et Bucceroni [P].
+- Saint-Office, 1851 : censure « erroneam » absente du Denzinger en ligne ; DS 2791-2793 à collationner.
+- Saint-Office, « 22 Nov. 1922 » (AAS) / « 23 nov. 1922 » (Merkelbach) : acte non identifié ; réponse sur la *copula dimidiata* connue seulement par Merkelbach.
+- Mise à l'Index de Van de Velde (mars 1931) : AAS 23, 117-118 ; numéro DB propre à vérifier sur un Denzinger imprimé.
+- Alexandre VII : censure finale de DS 2065 à compléter ; la proposition 40 est du 18 mars 1666.
+- *Arcanum* : texte des ASS non ouvert [I].
+- Dates imprimées chez Merkelbach, citées telles quelles : « 20 maii 1851 », « 26 mart. 1897 », « S. Poen. 16 apr. 1853 », « 16 iun. 1889 » (pour 1880).
+
+### 2. Éditions et collations
+
+- Saint Alphonse, éd. Gaudé : seuls les n. 912-913, 932 et la note *a)* du n. 954 sont collationnés sur l'image ; n. 882 (pp. 63-64) et suite du n. 883 (p. 65) [A] ; nn. 927-931, 935-937, 945-946, 948-953 donnés en partie d'après les résumés des notes ; note *g)* de Gaudé au n. 954 non collationnée ; date du t. IV (1912) et réimpression de 1953 (divergence entre chapitres).
+- Sanchez : édition de 1712 à contrôler (intégrité ; t. III mis à l'Index en 1627) ; disp. 11, 16, 17, 19, 44 non collationnées.
+- Gury-Ballerini : numéro d'édition (« decima septima », 1866), prénom et dates de Gury ; « prohibitus » restitué dans une lacune.
+- Merkelbach : *Quaestiones* (1936-1937) lues ; *Summa theologiae moralis* antérieure à 1958 [A] ; l'édition posthume de 1962 est hors bornes et n'est jamais citée comme sa doctrine ; numérotation de l'a. III (II, III ou concl.).
+- Prümmer : éditions de 1935 à 1955 non vues pour la formule du n. 690 (verdict *au sens probable* du § 1.8) ; *Vademecum* [I] ; n. 691, 1-4 et 6, et nn. 695-697 donnés d'après les résumés.
+- Noldin-Heinzel (éd. 36, tirage de 1958) : OCR bruité au n. 74, 3 ; nn. 89-92 d'après les résumés.
+- Lehmkuhl : renvoi « 933 » ou « 983 » au n. 836 ; n. 853.
+- Génicot : prénom et dates ; maintien du n. 546, I dans les éditions ultérieures.
+- Vermeersch : n. 224 et n. 226 (« nec veniale excedit ») sur OCR très bruité ; n. 262 non transcrit ; *Periodica* 1934 [A] ; original français de *What is Marriage?* [I].
+- Habert : OCR très fautif ; date « 1675 » [sic].
+- Concina, Habert : dates (DTC non lu).
+- Thomas d'Aquin : correspondances *Scriptum* / *Supplementum* (d. 26 = q. 41 ; d. 31 = q. 49 ; d. 32 = q. 64) données « à vérifier » ; II-II q. 151 et q. 152 a. 2 ad 1, a. 3 ad 4 non lus ; une citation de Thomas faite par Prümmer non identifiée ; éditions de base du *Contra Gentiles* et du *De malo*.
+- Augustin : numérotation « 7, 6 » du *De bono coniugali* et colonnes de PL 40 ; leçons d'OCR d'augustinus.it corrigées par l'étude.
+- Grégoire le Grand, *Libellus responsionum* (par Bède) : authenticité discutée ; leçon « uoluntas » ou « uoluptas » à collationner sur Plummer (1896).
+- Gratien : colonnes de Friedberg ; place de C. 32 q. 4 c. 5.
+- Jérôme, *Adversus Iovinianum* : extraits à collationner sur PL 23.
+- Luther, *Vom ehelichen Leben* : lu en allemand modernisé, à remplacer par WA 10/II ; lignes de la WA 8.
+- Confession d'Augsbourg : pagination de BSLK ; Calvin, *Institution* (1560), sections IV, xiii, 3 et 17.
+- Guérard des Lauriers, *Dimensions de la foi* (1952) : OCR seul, sans image ; *Revue thomiste* 1955, p. 496 probable.
+- Pie XII, 1958 (AAS 50, 734) : rappel de « temporanea » à contrôler.
+
+### 3. Personnes
+
+- Dates et prénoms non sourcés : Gury, Génicot, Busenbaum, Bucceroni, Hürth, Krempel, Van de Velde, Salsmans, Le Comte (l'abbé Lecomte ?), Gousset (le cardinal ?), Craisson ; Melanchthon, Mill, Engels, Jérôme, Drysdale (source faible) ; Kelly, Ford, Capellmann.
+- Titre de « patron des moralistes » donné à saint Alphonse : non documenté dans les notes.
+- Pontius identifié à Basilio Ponce de León : à confirmer.
+- Viva : contradiction entre Lindner et Alphonse, non résolue.
+- Annie Besant : rétractation de 1891 rapportée par une seule source secondaire.
+- Sanger, *Woman and the New Race* : éditeur de 1920.
+
+### 4. Textes non lus ou d'accès restreint
+
+- Doms, *Vom Sinn und Zweck der Ehe* et sa traduction française ; Krempel, *Die Zweckfrage der Ehe* (connu par Wernz-Vidal) [A].
+- Beauvoir, *Le Deuxième Sexe* : [I] ; rien ne lui est attribué.
+- Ogino, Knaus [I] ; Latz [A] (prêt restreint, non contourné).
+- Capellmann, brochure de 1882 [A] ; 1re édition de 1877 non vue.
+- Sources de 1873-1874 (Le Comte, Gousset, Craisson), Eschbach, Salsmans, Ter Haar, *L'Ami du clergé* : connues par Griese.
+- Lambeth 1958 : non consulté (hors bornes de fait).
+- Opinion qui tient pour infaillible le passage de *Casti connubii* contre l'onanisme : rapportée, sans texte de ses tenants au dossier [I].
