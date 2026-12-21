@@ -279,7 +279,64 @@ def continence():
 
 
 
-SCHEMAS = {f.__name__: f for f in (fins, sources_moralite, cooperation, continence)}
+# ---------------------------------------------------------------- écoles
+def ecoles():
+    """Placement par siècle d'activité ; années = dates d'œuvres données par LEXIQUE_REF II
+    (fiches des auteurs, d'après les notes 03-14) : Decretum v. 1140 ; Sanchez 1602 ; Busenbaum 1650 ;
+    Concina 1751 ; Malthus 1798 ; Knowlton 1832 ; Capellmann 1877 ; Besant 1877 ; Bebel 1879 ;
+    Engels 1884 ; Lehmkuhl 1902 ; Sanger 1920 ; Prümmer 1928 ; Russell 1929 ; Hildebrand 1929 ;
+    Lambeth 1930 ; Doms 1935 ; Merkelbach 1936 ; Griese 1942 ; Beauvoir 1949 ; GdL 1952."""
+    n = "ecoles"
+    b = []
+    lanes = [("Pères et scolastiques", 98, 108), ("Casuistes et saint Alphonse", 212, 110),
+             ("Rigoristes", 328, 92), ("Manuels et moralistes", 426, 100), ("Adversaires", 532, 88)]
+    pe, ca, ri, ma, ad = range(5)
+    rows = [
+        ("IVᵉ-Vᵉ s.", {pe: ["Augustin", "Jérôme"], ad: ["Jovinien", "manichéens"]}),
+        ("VIᵉ-XIIᵉ s.", {pe: ["Grégoire le Grand"], ri: ["Gratien (v. 1140)", "Huguccio"]}),
+        ("XIIIᵉ s.", {pe: ["Thomas d'Aquin", "Albert", "Bonaventure"]}),
+        ("XVIᵉ s.", {ca: ["Sanchez (1602)"], ad: ["Luther", "Calvin"]}),
+        ("XVIIᵉ s.", {ca: ["Busenbaum (1650)", "Lessius", "Salmanticenses"], ri: ["Habert"]}),
+        ("XVIIIᵉ s.", {ca: ["Alphonse de Liguori"], ri: ["Concina (1751)"], ad: ["Malthus (1798)"]}),
+        ("XIXᵉ s.", {ma: ["Gury", "Capellmann (1877)¹", "Génicot", "Noldin"],
+                     ad: ["Knowlton (1832)", "Mill", "Besant (1877)", "Bebel (1879)", "Engels (1884)"]}),
+        ("1900-1958", {ma: ["Lehmkuhl (1902)", "Vermeersch", "Prümmer (1928)", "Merkelbach (1936)",
+                            "Griese (1942)", "Ford, Kelly", "Guérard des Lauriers²"],
+                       ad: ["Sanger (1920)", "Stopes", "Russell (1929)", "Hildebrand (1929)³",
+                            "Lambeth (1930)", "Doms (1935)³", "Beauvoir (1949)"]}),
+    ]
+    y = 14
+    for name, x, w in lanes:
+        s_, h = para(x, y, w, "~^" + name + "^~", 10, anchor="middle")
+        b.append(s_)
+    y = 50
+    b.append(line(20, y - 4, 620, y - 4, stroke=RED, sw=0.8))
+    lh = 15
+    for i, (cent, cells) in enumerate(rows):
+        rh = max(len(v) for v in cells.values()) * lh + 12
+        if i % 2 == 0:
+            b.append(rect(20, y, 600, rh, fill=PAPER, stroke="none", rx=0))
+        b.append(text(26, y + 15, "~" + cent + "~", 10))
+        for k, names in cells.items():
+            _, x, w = lanes[k]
+            for j, nm in enumerate(names):
+                ty = y + 15 + j * lh
+                b.append(f'<circle cx="{x + 3}" cy="{ty - 3.5}" r="1.8" fill="{RED if k == ad else INK}"/>')
+                b.append(text(x + 9, ty, nm, 9.6))
+        y += rh
+    for _, x, _w in lanes:
+        b.append(line(x - 6, 46, x - 6, y, stroke=RULE, sw=0.5))
+    b.append(line(20, y, 620, y, stroke=RED, sw=0.8))
+    s_, h = source(y + 8, "Placement indicatif ; les années sont celles d'œuvres citées dans l'étude. Rien après 1958. "
+                          "¹ Médecin, non moraliste. ² *Dimensions de la foi* (1952), sur la virginité seulement. "
+                          "³ Catholiques personnalistes, rangés parmi les adversaires pour la seule thèse des fins.")
+    b.append(s_)
+    return n, y + 8 + h + 8, "\n".join(b), ("Frise des auteurs et des écoles",
+                                           "Pères, scolastiques, casuistes, rigoristes, manuels et adversaires, "
+                                           "du IVe siècle à 1958.")
+
+
+SCHEMAS = {f.__name__: f for f in (fins, sources_moralite, cooperation, continence, ecoles)}
 
 
 def main(names):

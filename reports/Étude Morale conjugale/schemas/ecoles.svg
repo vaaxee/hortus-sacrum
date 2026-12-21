@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 559" width="640" height="559" role="img" aria-labelledby="ecoles-t ecoles-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-ecoles">
+<title id="ecoles-t">Frise des auteurs et des écoles</title>
+<desc id="ecoles-d">Pères, scolastiques, casuistes, rigoristes, manuels et adversaires, du IVe siècle à 1958.</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="ecoles-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="ecoles-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="559" fill="#ffffff"/>
+<text x="152.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Pères et scolastiques</tspan></text>
+<text x="267.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Casuistes et saint</tspan></text>
+<text x="267.0" y="36.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Alphonse</tspan></text>
+<text x="374.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Rigoristes</tspan></text>
+<text x="476.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Manuels et</tspan></text>
+<text x="476.0" y="36.0" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">moralistes</tspan></text>
+<text x="576.0" y="23.2" font-size="10" text-anchor="middle" fill="#1c1a17"><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">Adversaires</tspan></text>
+<line x1="20.0" y1="46.0" x2="620.0" y2="46.0" stroke="#7a1f1f" stroke-width="0.8"/>
+<rect x="20.0" y="50.0" width="600.0" height="42.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="65.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">IVᵉ-Vᵉ s.</tspan></text>
+<circle cx="101" cy="61.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="65.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Augustin</tspan></text>
+<circle cx="101" cy="76.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="80.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Jérôme</tspan></text>
+<circle cx="535" cy="61.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="65.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Jovinien</tspan></text>
+<circle cx="535" cy="76.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="80.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>manichéens</tspan></text>
+<text x="26.0" y="107.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">VIᵉ-XIIᵉ s.</tspan></text>
+<circle cx="101" cy="103.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="107.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Grégoire le Grand</tspan></text>
+<circle cx="331" cy="103.5" r="1.8" fill="#1c1a17"/>
+<text x="337.0" y="107.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Gratien (v. 1140)</tspan></text>
+<circle cx="331" cy="118.5" r="1.8" fill="#1c1a17"/>
+<text x="337.0" y="122.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Huguccio</tspan></text>
+<rect x="20.0" y="134.0" width="600.0" height="57.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="149.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XIIIᵉ s.</tspan></text>
+<circle cx="101" cy="145.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="149.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Thomas d’Aquin</tspan></text>
+<circle cx="101" cy="160.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="164.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Albert</tspan></text>
+<circle cx="101" cy="175.5" r="1.8" fill="#1c1a17"/>
+<text x="107.0" y="179.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Bonaventure</tspan></text>
+<text x="26.0" y="206.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XVIᵉ s.</tspan></text>
+<circle cx="215" cy="202.5" r="1.8" fill="#1c1a17"/>
+<text x="221.0" y="206.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Sanchez (1602)</tspan></text>
+<circle cx="535" cy="202.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="206.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Luther</tspan></text>
+<circle cx="535" cy="217.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="221.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Calvin</tspan></text>
+<rect x="20.0" y="233.0" width="600.0" height="57.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="248.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XVIIᵉ s.</tspan></text>
+<circle cx="215" cy="244.5" r="1.8" fill="#1c1a17"/>
+<text x="221.0" y="248.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Busenbaum (1650)</tspan></text>
+<circle cx="215" cy="259.5" r="1.8" fill="#1c1a17"/>
+<text x="221.0" y="263.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Lessius</tspan></text>
+<circle cx="215" cy="274.5" r="1.8" fill="#1c1a17"/>
+<text x="221.0" y="278.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Salmanticenses</tspan></text>
+<circle cx="331" cy="244.5" r="1.8" fill="#1c1a17"/>
+<text x="337.0" y="248.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Habert</tspan></text>
+<text x="26.0" y="305.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XVIIIᵉ s.</tspan></text>
+<circle cx="215" cy="301.5" r="1.8" fill="#1c1a17"/>
+<text x="221.0" y="305.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Alphonse de Liguori</tspan></text>
+<circle cx="331" cy="301.5" r="1.8" fill="#1c1a17"/>
+<text x="337.0" y="305.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Concina (1751)</tspan></text>
+<circle cx="535" cy="301.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="305.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Malthus (1798)</tspan></text>
+<rect x="20.0" y="317.0" width="600.0" height="87.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<text x="26.0" y="332.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">XIXᵉ s.</tspan></text>
+<circle cx="429" cy="328.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="332.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Gury</tspan></text>
+<circle cx="429" cy="343.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="347.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Capellmann (1877)¹</tspan></text>
+<circle cx="429" cy="358.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="362.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Génicot</tspan></text>
+<circle cx="429" cy="373.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="377.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Noldin</tspan></text>
+<circle cx="535" cy="328.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="332.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Knowlton (1832)</tspan></text>
+<circle cx="535" cy="343.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="347.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Mill</tspan></text>
+<circle cx="535" cy="358.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="362.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Besant (1877)</tspan></text>
+<circle cx="535" cy="373.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="377.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Bebel (1879)</tspan></text>
+<circle cx="535" cy="388.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="392.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Engels (1884)</tspan></text>
+<text x="26.0" y="419.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f">1900-1958</tspan></text>
+<circle cx="429" cy="415.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="419.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Lehmkuhl (1902)</tspan></text>
+<circle cx="429" cy="430.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="434.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Vermeersch</tspan></text>
+<circle cx="429" cy="445.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="449.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Prümmer (1928)</tspan></text>
+<circle cx="429" cy="460.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="464.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Merkelbach (1936)</tspan></text>
+<circle cx="429" cy="475.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="479.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Griese (1942)</tspan></text>
+<circle cx="429" cy="490.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="494.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Ford, Kelly</tspan></text>
+<circle cx="429" cy="505.5" r="1.8" fill="#1c1a17"/>
+<text x="435.0" y="509.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Guérard des Lauriers²</tspan></text>
+<circle cx="535" cy="415.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="419.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Sanger (1920)</tspan></text>
+<circle cx="535" cy="430.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="434.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Stopes</tspan></text>
+<circle cx="535" cy="445.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="449.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Russell (1929)</tspan></text>
+<circle cx="535" cy="460.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="464.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Hildebrand (1929)³</tspan></text>
+<circle cx="535" cy="475.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="479.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Lambeth (1930)</tspan></text>
+<circle cx="535" cy="490.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="494.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Doms (1935)³</tspan></text>
+<circle cx="535" cy="505.5" r="1.8" fill="#7a1f1f"/>
+<text x="541.0" y="509.0" font-size="9.6" text-anchor="start" fill="#1c1a17" ><tspan>Beauvoir (1949)</tspan></text>
+<line x1="92.0" y1="46.0" x2="92.0" y2="521.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="206.0" y1="46.0" x2="206.0" y2="521.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="322.0" y1="46.0" x2="322.0" y2="521.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="420.0" y1="46.0" x2="420.0" y2="521.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="526.0" y1="46.0" x2="526.0" y2="521.0" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="20.0" y1="521.0" x2="620.0" y2="521.0" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="20.0" y="537.1" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Placement indicatif ; les années sont celles d’œuvres citées dans l’étude. Rien après 1958. ¹ Médecin, non moraliste. ²</tspan><tspan font-style="italic"> Dimensions de la foi</tspan><tspan> (1952), sur la virginité seulement. ³</tspan></text>
+<text x="20.0" y="548.4" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Catholiques personnalistes, rangés parmi les adversaires pour la seule thèse des fins.</tspan></text>
+</svg>
