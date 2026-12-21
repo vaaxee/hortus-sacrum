@@ -71,7 +71,7 @@ Variante : Denzinger « 21 (24) février 1940 » ; l'AAS a délibération 21, ap
 *Remarque de la note 02 (B1 d) : suit la citation de Trente, sess. VI, c. 11 (non recopiée dans la note). Le passage 846-847 se termine dans l'allocution sur « Dunque in questi casi l'astinenza è possibile » ; les points de suspension […] sont ceux de la note.*
 
 
-## T-6.5 — Pie XII, allocution au Ier Congrès international d'histopathologie du système nerveux, 14 sept. 1952, AAS 44 (1952) 782, 786-788
+## T-6.5 — Pie XII, allocution au Ier Congrès international d'histopathologie du système nerveux, 13 sept. 1952, AAS 44 (1952) 782, 786-788
 
 *Renvoi : ch. 6, § 6.3. Source et statut : AAS 44 (1952) 779-789, OCR recomposé de vatican.va, français original [L] ; provenance : note 14, A.4. Texte original français : pas de traduction.*
 
@@ -90,7 +90,7 @@ Variante : Denzinger « 21 (24) février 1940 » ; l'AAS a délibération 21, ap
 >
 > — Pie XII, allocution au Ier Congrès international d'histopathologie du système nerveux, AAS 44 (1952) 782, 786-788 [L, français original]
 
-Date : AAS 44, p. 789, note « * Datus die 14 Septembris mensis a. 1952 » ; Kelly : « Sept. 13, 1952 » (discordance signalée par la note 14).
+Date : AAS 44, p. 779, note de l'allocution : « * Habita die IS Septembris mensis a. 1952 » (OCR de l'AAS ; « IS » pour 13, avec Kelly : « Sept. 13, 1952 ») ; la note « Datus die 14 Septembris » de la p. 789 appartient au document suivant, le radiomessage au Katholikentag autrichien.
 
 
 ## T-6.6 — Pie XII, allocution au XXVIe Congrès de la Société italienne d'urologie, 8 oct. 1953, AAS 45 (1953) 673-675

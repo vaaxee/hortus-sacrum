@@ -478,7 +478,7 @@ Voir T-12.34 (art. IV, III, 4-5 : rupture de l'union, rejet de l'« inchoatio co
 
 Voir T-0.5 (les trois textes du Saint-Office, dont le *Monitum*, en entier, signature de Marinus Marani comprise) et T-12.54, qui renvoie à T-0.5. Texte (« Gravi cum sollicitudine Apostolica Sedes animadvertit… nihil esset obiiciendum ») conforme au fichier AAS 44 téléchargé (`AAS44.txt`).
 
-Page : dans ce fichier, le *Monitum* suit l'en-tête courant « 548 Acta Apostolicae Sedis » (la note 01 l'a vu : « page PDF vatican.va n° 546, en-tête OCR « 548 »), et l'en-tête de la page suivante est lu « 547 » ; DS 3907 et le dossier citent « 546 ». La pagination (546 ou 548) reste à vérifier sur l'image [A].
+Page : dans ce fichier, le *Monitum* suit l'en-tête courant « 548 Acta Apostolicae Sedis » (la note 01 l'a vu : « page PDF vatican.va n° 546, en-tête OCR « 548 »), et l'en-tête de la page suivante est lu « 547 » ; DS 3907 et le dossier citent « 546 ». La page précédente porte l'en-tête « 545 » : la page est donc la p. 546, et l'en-tête « 548 » est fautif (vérifié en fin de travail sur le PDF de l'AAS, sans image de l'imprimé).
 
 ## T-9.34 — Noldin-Heinzel, *De castitate*, éd. 36 (1955-1958), *Supplementum* (*amplexus reservatus*), après n. 104
 

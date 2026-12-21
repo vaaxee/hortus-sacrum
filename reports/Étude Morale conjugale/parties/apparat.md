@@ -54,9 +54,9 @@ Pie XII, allocution aux sages-femmes (Unione Cattolica Italiana Ostetriche), 29 
 
 Pie XII, allocution au Fronte della Famiglia et aux associations de familles nombreuses, 26 nov. 1951, AAS 43 (1951) 859 (ch. 7) ; pp. 855-860 (ch. 0). [L, OCR de l'AAS] (0, 7).
 
-Saint-Office, *Monitum* du 30 juin 1952 sur l'*amplexus reservatus*, AAS 44 (1952) 546 ; DS 3907 / DB 2335. [L, OCR] ; page 546 / en-tête OCR « 548 » à vérifier (0, 8, 9, 12).
+Saint-Office, *Monitum* du 30 juin 1952 sur l'*amplexus reservatus*, AAS 44 (1952) 546 ; DS 3907 / DB 2335. [L, OCR] ; p. 546 ; l'en-tête courant porte par erreur « 548 », entre les p. 545 et 547 (0, 8, 9, 12).
 
-Pie XII, allocution au Ier congrès international d'histopathologie du système nerveux, 14 sept. 1952 (Kelly : 13 septembre — divergence entre sources, ch. 6), AAS 44 (1952) 779-789 (original français). Lieux lus : pp. 782, 786-788. [L, OCR de l'AAS] (0, 4, 6).
+Pie XII, allocution au Ier congrès international d'histopathologie du système nerveux, 13 sept. 1952 (AAS 44, 779, note « Habita die IS [13] Septembris » ; Kelly : 13 septembre ; le « 14 » d'abord retenu vient de la note du document suivant, p. 789), AAS 44 (1952) 779-789 (original français). Lieux lus : pp. 782, 786-788. [L, OCR de l'AAS] (0, 4, 6).
 
 Pie XII, allocution au XXVIe congrès de la Société italienne d'urologie, 8 oct. 1953, AAS 45 (1953) 673-679. Lieux lus : pp. 673-675. [L, OCR de l'AAS ; français] (0, 6).
 
@@ -453,12 +453,11 @@ Cette section recueille ce que la rédaction, l'annexe et la relecture critique 
 
 ### 1. Dates, numéros et pages des documents romains
 
-- Saint-Office, décret de 1944 sur les fins du mariage : 1er avril (AAS 36, 103) ; Noldin-Heinzel imprime « 20. 4. 1944 », Pie XII (AAS 43) « 10 marzo 1944 » ; cités tels quels, avec [sic] (ch. 0, 1, 13).
+- Saint-Office, décret de 1944 sur les fins du mariage : le texte même de l'AAS (36, 103) porte la séance plénière du 29 mars, l'approbation du pape le 30 et « Datum Romae… die 1 Aprilis 1944 » (vérifié en fin de travail) ; Noldin-Heinzel imprime « 20. 4. 1944 », Pie XII (AAS 43) « 10 marzo 1944 » ; cités tels quels, avec [sic] (ch. 0, 1, 13).
 - Saint-Office, décret sur la stérilisation directe : délibéré le 21 février 1940, approuvé le 22, publié le 24 (note 01, E4) ; harmonisé aux ch. 0, 6, 12.
-- Pie XII, discours sur le principe de totalité : 14 septembre 1952 selon l'AAS, 13 selon Kelly (ch. 0, 6).
-- Pie XII, allocution aux sages-femmes : la date fautive « 20 octobre 1951 » imprimée dans l'AAS 50 est citée telle quelle (ch. 0, 4, 7) ; pas de numéro DS vérifié pour l'allocution.
-- *Monitum* du 30 juin 1952 : page 546 ou 548 de l'AAS 44 (en-tête courant de l'OCR « 548 »).
-- *Casti connubii* : leçons d'OCR « recta / recte » (AAS 22, 561 contre AAS 50, 736), « maius » pour *malus*, « eorum … licebit » (AAS) contre « reorum … sed » (Denzinger) au passage sur la stérilisation ; numéros DB 2245-2246 ; D9 sans numéro DS ; *notandum* de l'AAS 22, 604 non lu.
+- Pie XII, discours sur le principe de totalité : 13 septembre 1952 (AAS 44, 779, OCR « IS » ; Kelly : 13) ; vérifié sur l'AAS en fin de travail, la date du 14 venant de la note du document suivant (p. 789). Le « 13 » repose sur la lecture de « IS » et sur Kelly : à confirmer sur l'imprimé.
+- Pie XII, allocution aux sages-femmes : la date fautive « 20 octobre 1951 » de l'AAS 50, 736 est citée telle quelle (ch. 0, 4, 7) ; la leçon est confirmée sur le texte de l'AAS, qui donne d'ailleurs la bonne date, « 29 octobre 1951 », deux pages plus haut (p. 734) ; pas de numéro DS vérifié pour l'allocution.
+- *Casti connubii* : leçons « recta » (AAS 22, 561) et « recte » (citation de Pie XII, AAS 50, 736), toutes deux confirmées sur le texte recomposé de l'AAS, non sur l'imprimé ; « maius » pour *malus*, « eorum … licebit » (AAS) contre « reorum … sed » (Denzinger) au passage sur la stérilisation ; numéros DB 2245-2246 ; D9 sans numéro DS ; *notandum* de l'AAS 22, 604 non lu.
 - Pénitencerie : réponse de 1816, 15 ou 16 novembre [I] ; réponse de 1847 lue seulement en anglais [P] ; supplique de Bouvier (1842), latin [A] ; réponse de 1853 connue par Matharan (NRT 13, p. 459 [A]) ; réponse de 1901 connue par Gaudé et Bucceroni [P].
 - Saint-Office, 1851 : censure « erroneam » absente du Denzinger en ligne ; DS 2791-2793 à collationner.
 - Saint-Office, « 22 Nov. 1922 » (AAS) / « 23 nov. 1922 » (Merkelbach) : acte non identifié ; réponse sur la *copula dimidiata* connue seulement par Merkelbach.

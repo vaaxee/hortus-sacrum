@@ -824,7 +824,7 @@ Congrégation du Concile, décret Cum ad aures, 12 févr. 1679 — DS 2092 / DB 
 Sacrée Pénitencerie, réponses du 1er févr. 1823, du 8 juin 1842 (DS 2758-2760), du 14 déc. 1876 et 10 mars 1886 (DS 3185-3187), du 16 juin 1880 (DS 3148), du 13 nov. 1901 (via Gaudé et Bucceroni), du 3 avr. 1916 (DS 3634) et du 3 juin 1916 (DS 3638-3640) — Denzinger, patristica.net ; Bucceroni, Institutiones IV (1915), appendice — [L, Denzinger ; 1823 et 1901 : P, via Bucceroni et Gaudé] ; supplique de 1842 connue seulement en traduction anglaise (moralsofthechurch.com) [P].
 Saint-Office, décrets du 21 mai 1851 (DS 2791-2793) et du 6 avr. 1853 (DS 2795) — Denzinger, patristica.net ; Bucceroni — [L] ; variantes de DS 2792-2793 à collationner sur un Denzinger imprimé.
 Saint-Office, réponse du 23 nov.-1er déc. 1922 aux évêques des Pays-Bas (copula dimidiata) — connue par Merkelbach, 1936, p. 99 — [P] ; texte non lu.
-Saint-Office, Monitum du 30 juin 1952 — AAS 44 (1952) 546 ; DS 3907 / DB 2335 — vatican.va (PDF de l'AAS) — [L] ; en-tête de page « 548 » à vérifier.
+Saint-Office, Monitum du 30 juin 1952 — AAS 44 (1952) 546 ; DS 3907 / DB 2335 — vatican.va (PDF de l'AAS) — [L] ; en-tête de page fautif « 548 », entre les p. 545 et 547.
 Pie XI, encyclique Casti connubii, 31 décembre 1930, AAS 22 (1930) 559-562 — DS 3716-3718 / DB 2239-2241 — vatican.va — [L, AAS].
 Pie XII, allocution aux sages-femmes, 29 octobre 1951, AAS 43 (1951) 851-853 — vatican.va (PDF de l'AAS) — [L, OCR recomposé] ; pas de numéro DS établi.
 Pie XII, allocution au IIe congrès mondial de la fertilité et de la stérilité, 19 mai 1956, AAS 48 (1956) 467-474 — vatican.va — [L, AAS, p. 472-473].
