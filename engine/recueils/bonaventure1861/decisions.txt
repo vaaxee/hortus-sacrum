@@ -1,0 +1,371 @@
+# Élixir de l'amour divin extrait de la Passion de Jésus-Christ par le feu de l'oraison, traduit du texte latin de
+# saint Bonaventure, Bruxelles, H. Goemaere, imprimeur-éditeur, rue de la Montagne, 52 ; Bois-le-Duc, G. Mosmans ;
+# Paris, J. B. Pélagaud ; 1861. Exemplaire de la Bibliothèque S.J. Les Fontaines (Chantilly), numérisation Google,
+# PDF de bibliotheque-catholique.com (rubrique Docteurs de l'église). Vue N = page N du PDF ; page imprimée = vue − 3.
+# Approbation (vue 5, lue sur l'image) : « Approbation de l'Archevêché de Malines. Imprimatur. Mechliniæ, 12 decembris
+# 1860. J. B. Van Hemel, Vic. Gen. »
+# Préface du traducteur (p. XV-XVI) : traduction faite sur l'édition de Douai, Balthazar Beller, 1637, « Amoris divini
+# Elixir, ex passione Christi per orationis ignem extractum », livre « intitulé Stimulus divini amoris dans les œuvres
+# de ce Saint » (attribution discutée).
+#
+# Méthode : rendu des pages à 300 dpi ; Tesseract (fra, psm 6, avec positions) fusionné mot à mot avec la couche texte
+# Google ; chaque écart, chaque mot rare (fréquence ≤ 2 dans le livre) et chaque mot perdu par l'une ou l'autre lecture
+# revu sur l'image (recadrage de la ligne) ; puis relecture visuelle complète de chaque page contre le texte fusionné.
+# Outils dans le scratchpad, non versionnés (bmerge.py, bassemble.py, bzoom.py, brares.py, bperte.py, bperteB.py).
+#
+# Règles générales
+# - Titres courants (ÉLIXIR / DE L'AMOUR DIVIN), numéros de page, signatures (19., 49.) supprimés ; sommaires des
+#   chapitres omis (ils résument, ils ne prient pas) ; « CHAPITRE … » remplacé par le titre de la pièce.
+# - Alinéas d'après le retrait de première ligne mesuré sur l'image ; numéros « 1. — » gardés.
+# - Césures de fin de ligne réunies ; traits d'union réels gardés (très-réelle, non-seulement, lui-même, Jésus-Christ,
+#   restaure-t-elle, recueillez-moi) ; chaque jonction gardée revue.
+# - Mots serrés sans espace par le compositeur rendus avec l'espace (p. 147 « demon cœur », p. 229 « votreamour »,
+#   « existemême unamour », « quece » ; p. 297 « m'avez faite » ; p. 319 « aujourd'hui; il » ; etc.).
+# - Signes parasites de l'impression non rendus : p. 226 « cœur -ni » ; p. 140 point après « larron » ; p. 299
+#   « le. dos » ; p. 306 « que .le » ; p. 320 point sur le u de « suave ». Lettre usée lue d'après le contexte et la
+#   forme : p. 337 « cu » lu « eu ».
+# - Le n° 1 gras lu « 4 » par les deux OCR (vue 138, vue 227) : « 1. — » d'après l'image ; « 8. — » lu pour « 3. — »
+#   (vues 315, 336) corrigé.
+# - Petites capitales rendues en capitales initiales : « ## Prière a Notre-Seigneur Jésus. » (p. 146).
+# - Italique de l'édition gardée : *Notre Père qui est aux cieux,* (p. 309) ; *Notre Père,* *Notre père qui êtes au
+#   ciel,* (p. 311) ; *Notre père qui êtes aux cieux, que votre nom soit sanctifié.* (p. 312) ; *que votre nom soit
+#   sanctifié*, *Notre père qui êtes aux cieux.* (p. 313) ; *Ave!* *ave?* *ave* (p. 301) ; *Salve.* *Salve Regina.*
+#   (p. 332) ; *Dulcedo.* (p. 335) ; *Salve.* (p. 337) ; *Ad te.* *Ad te clamamus.* (p. 338) ; *Filii Evæ.* (p. 341) ;
+#   *Ad te suspiramus.* (p. 342) ; *Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte.* (p. 344).
+# - p. 141 « le plus haut degré d'innocence » : « le » omis par la fusion, rétabli d'après l'image.
+#
+# Numérotation de l'édition : I, ch. XII saute le n° 5 (le paragraphe « Elle est, en effet, la plus belle de toutes
+# les femmes… », p. 141, n'a pas de numéro) ; gardé tel quel.
+#
+# Graphies et coquilles de l'édition gardées
+# I, 12 : p. 137 « clot » ; p. 141 « empèche » ; p. 142 « nourissiez » ; p. 146 « Prière a » ; p. 148
+#   « inébralablement ».
+# II, 12 : p. 226 « reserrez-moi » ; p. 228 « Evéille-toi » (puis « Eveille-toi ») ; p. 229 « m'éleverai » ; p. 230
+#   « rejeterai ».
+# III, 13 : p. 299 « coupâbles » ; p. 302 « vraimant », « rassassie » ; p. 304 « replendissante ».
+# III, 14 : p. 310 « s'élevera », « égoûts » ; p. 311 « Pourqnoi » ; p. 315 « qui je fasse » ; p. 317 « autant que
+#   cela est incompatible avec notre force » (le sens demande « compatible ») ; p. 326 « Ainsi soit-il, ».
+# III, 16 : p. 339 « Pouquoi ».
+#
+# Pièces retenues (prières adressées à Dieu, au Christ, à la Vierge)
+# I, ch. XII, p. 135-148 : oraison-devote-passion ; II, ch. XII, p. 224-230 : demande-amour-bon-jesus ;
+# III, ch. XIII, p. 296-308 : meditation-ave-maria ; III, ch. XIV, p. 309-326 : meditation-oraison-dominicale ;
+# III, ch. XVI, p. 331-347 : meditation-salve-regina.
+#
+# Non retenu
+# - Vie de saint Bonaventure, préface du traducteur, prologue (p. V-XXVI) : hors genre.
+# - I, ch. III, « Méditation sympathique sur la douleur éprouvée par la sainte Vierge le jour de la mort de son fils »
+#   (p. 49-53) : déjà dans l'app, ancienne traduction de « L'Esguillon d'amour divine » rendue par Léon Gautier
+#   (gautier1897:mai-17, Mame, 1897, approuvée) ; exclu comme doublon.
+# - I, ch. I-II, IV-XI ; II, ch. I-XI ; III, ch. I-XI : traités et instructions (méditation de la Passion, degrés,
+#   vertus, contemplation, tentations, prédestination…), à la troisième personne ou en enseignement, non des prières.
+# - III, ch. XII, « Plainte de la chair à Dieu le Père, touchant le Christ » (p. 290-295) : dialogue, non une prière.
+# - III, ch. XV, « Deux autres manières d'expliquer l'oraison dominicale » (p. 327-330) : explication.
+# - III, ch. XVII, « De l'état des bienheureux dans la Jérusalem céleste » (p. 348-352) : traité.
+# - Table des matières.
+#
+# Doublons cherchés (5-grammes contre data/prieres/sources.json, et sens) : III, ch. XVI recoupe en 207 5-grammes
+# liberprecum1857:salve-regina, qui est la même méditation sur le latin du Liber precum (1857) en traduction de
+# travail non approuvée : la traduction de 1861 est ajoutée, signalée dans l'usage, la pièce existante intacte. Les
+# autres recoupements (≤ 26 5-grammes) sont des citations du Pater, de l'Ave, de l'Écriture.
+#
+# Écarts tranchés sur l'image (vue, lecture fusionnée → texte retenu ; vides = rien)
+# vue 138 (p. 135) [correction] « 4. — 0 Seigneur » → « 1. — O Seigneur »
+# vue 138 (p. 135) [correction] « 4. — O Seigneur Jésus-Christ, véritable » → « 1. — O Seigneur Jésus-Christ, véritable »
+# vue 139 (p. 136) [choix] « présenterat-elle » → « présentera-t-elle »
+# vue 139 (p. 136) [choix] « k » → «  »
+# vue 139 (p. 136) [choix] « très-insensé, » → « très-insensé; »
+# vue 140 (p. 137) [choix] « - » → «  »
+# vue 141 (p. 138) [choix] « : » → «  »
+# vue 141 (p. 138) [choix] « rien: » → « rien »
+# vue 141 (p. 138) [choix] « c'està-dire » → « c'est-à-dire »
+# vue 142 (p. 139) [choix] « précieuses, » → « précieuses; »
+# vue 142 (p. 139) [correction] « etéclairent » → « et éclairent »
+# vue 143 (p. 140) [choix] « Ù » → «  »
+# vue 143 (p. 140) [choix] « cherchez1 TT » → « cherchez- »
+# vue 143 (p. 140) [correction] « eifié » → « cifié »
+# vue 143 (p. 140) [correction] « intimeset » → « intimes et »
+# vue 143 (p. 140) [correction] « monumentassez » → « monument assez »
+# vue 143 (p. 140) [correction] « donnez la » → « donnez-la »
+# vue 143 (p. 140) [correction] « avec le larron: » → « avec le larron »
+# vue 144 (p. 141) [choix] « c'est-à-dire celte » → « c'est-à-dire cette »
+# vue 144 (p. 141) [choix] « con42 | » → « con- »
+# vue 144 (p. 141) [choix] « con42 » → « con- »
+# vue 144 (p. 141) [correction] « qu'enelles'est » → « qu'en elle s'est »
+# vue 144 (p. 141) [correction] « transportéde » → « transporté de »
+# vue 144 (p. 141) [correction] « plus haut degré d'innocence » → « le plus haut degré d'innocence »
+# vue 145 (p. 142) [choix] « À » → « A »
+# vue 145 (p. 142) [choix] « Ô » → « ô »
+# vue 145 (p. 142) [choix] « {lest » → « Il est »
+# vue 145 (p. 142) [choix] « - » → «  »
+# vue 145 (p. 142) [choix] « i ” » → «  »
+# vue 145 (p. 142) [choix] « lest » → « Il est »
+# vue 145 (p. 142) [choix] « i » → «  »
+# vue 145 (p. 142) [correction] « Elle même » → « Elle-même »
+# vue 146 (p. 143) [choix] « m''enrichissiez » → « m'enrichissiez »
+# vue 146 (p. 143) [choix] « royaume, » → « royaume; »
+# vue 147 (p. 144) [choix] « ù » → «  »
+# vue 147 (p. 144) [choix] « donc.: ” » → « donc »
+# vue 147 (p. 144) [choix] « Notre-Seigneur! » → « Notre-Seigneur »
+# vue 147 (p. 144) [choix] « = » → «  »
+# vue 147 (p. 144) [choix] « . + » → «  »
+# vue 147 (p. 144) [choix] « donc.: » → « donc »
+# vue 147 (p. 144) [correction] « 7. —Mais » → « 7. — Mais »
+# vue 148 (p. 145) [choix] « 445 partageät » → « 445 partageât »
+# vue 148 (p. 145) [choix] « a » → « la »
+# vue 148 (p. 145) [choix] « el » → « et »
+# vue 148 (p. 145) [correction] « 445 partageât » → « partageât »
+# vue 149 (p. 146) [choix] « RSR AIRRERE ASE. | RDS RER SS SR ES CT l L., » → «  »
+# vue 149 (p. 146) [choix] « PRièRE À NOTRE-SEIGNEUR JÉSUus. » → « PRIÈRE A NOTRE-SEIGNEUR JÉSUS. »
+# vue 149 (p. 146) [choix] « 5 » → «  »
+# vue 149 (p. 146) [choix] « RSR AIRRERE ASE. RDS RER SS SR ES CT l L., » → «  »
+# vue 150 (p. 147) [choix] « unique-. » → « unique- »
+# vue 150 (p. 147) [choix] « avéc » → « avec »
+# vue 150 (p. 147) [choix] « Ja | » → « la »
+# vue 150 (p. 147) [choix] « côfiseil, » → « conseil, »
+# vue 150 (p. 147) [choix] « Ja » → « la »
+# vue 150 (p. 147) [correction] « demon cœur » → « de mon cœur »
+# vue 227 (p. 224) [choix] « O0 » → « O »
+# vue 228 (p. 225) [choix] « - » → «  »
+# vue 228 (p. 225) [choix] « Ô » → « ô »
+# vue 228 (p. 225) [choix] « grandeur,; » → « grandeur; »
+# vue 228 (p. 225) [choix] « mes. » → « mes »
+# vue 228 (p. 225) [choix] « m''abandonnez-vous? » → « m'abandonnez-vous? »
+# vue 229 (p. 226) [choix] « eœur -ni » → « cœur ni »
+# vue 229 (p. 226) [choix] « done, » → « donc, »
+# vue 229 (p. 226) [choix] « miséricorde, » → « miséricorde »
+# vue 229 (p. 226) [choix] « ai. » → « ai- »
+# vue 229 (p. 226) [correction] « vous ai. » → « vous ai- »
+# vue 229 (p. 226) [correction] « 226 ?? » → «  »
+# vue 230 (p. 227) [choix] « lanneau » → « l'anneau »
+# vue 230 (p. 227) [choix] « cet » → « et »
+# vue 230 (p. 227) [choix] « Ô » → « ô »
+# vue 230 (p. 227) [choix] « - » → «  »
+# vue 230 (p. 227) [choix] « Dieu.: » → « Dieu. »
+# vue 230 (p. 227) [choix] « Dicu, » → « Dieu, »
+# vue 230 (p. 227) [correction] « Dicu, » → « Dieu, »
+# vue 231 (p. 228) [choix] « e » → «  »
+# vue 231 (p. 228) [choix] « pleuré?: » → « pleuré? »
+# vue 231 (p. 228) [choix] « JésusChrist » → « Jésus-Christ »
+# vue 231 (p. 228) [choix] « Eveéille-toi, » → « Evéille-toi, »
+# vue 231 (p. 228) [correction] « mon ?? devienne » → « mon cœur devienne »
+# vue 232 (p. 229) [choix] « existemèmeunamour, » → « existe même un amour, »
+# vue 232 (p. 229) [choix] « m'avez lant » → « m'avez tant »
+# vue 232 (p. 229) [choix] « attentifet » → « attentif et »
+# vue 232 (p. 229) [choix] « verrais'ilyaun » → « verrai s'il y a un »
+# vue 232 (p. 229) [choix] « votreamour, » → « votre amour, »
+# vue 232 (p. 229) [choix] « quece » → « que ce »
+# vue 232 (p. 229) [correction] « quece » → « que ce »
+# vue 232 (p. 229) [correction] « votreamour, » → « votre amour, »
+# vue 233 (p. 230) [choix] « Ô » → « ô »
+# vue 233 (p. 230) [choix] « Dieu,. » → « Dieu, »
+# vue 233 (p. 230) [choix] « repose- t » → « repose- »
+# vue 233 (p. 230) [choix] « mon, » → « mon »
+# vue 233 (p. 230) [choix] « L » → «  »
+# vue 299 (p. 296) [choix] « charité, 4. » → « charité. 1. »
+# vue 299 (p. 296) [correction] « charité. 1. » → « charité. »
+# vue 299 (p. 296) [correction] « — Je vous salue » → « 1. — Je vous salue »
+# vue 300 (p. 297) [choix] « ètre » → « être »
+# vue 300 (p. 297) [choix] « j'ose: » → « j'ose »
+# vue 300 (p. 297) [choix] « faites-vous. » → « faites-vous »
+# vue 300 (p. 297) [correction] « 2.— Seigneur » → « 2. — Seigneur »
+# vue 300 (p. 297) [correction] « vous n'avez faite » → « vous m'avez faite »
+# vue 300 (p. 297) [correction] « les avez vous » → « les avez-vous »
+# vue 301 (p. 298) [choix] « Ô » → « ô »
+# vue 301 (p. 298) [correction] « et du sien. - » → « et du sien. »
+# vue 302 (p. 299) [choix] « se. » → « se »
+# vue 302 (p. 299) [choix] « je: » → « je »
+# vue 302 (p. 299) [choix] « O0 » → « O »
+# vue 302 (p. 299) [correction] « etineffable » → « et ineffable »
+# vue 303 (p. 300) [choix] « irès-suaye, » → « très-suave, »
+# vue 303 (p. 300) [choix] « dans. » → « dans »
+# vue 303 (p. 300) [choix] « fruit.. » → « fruit. »
+# vue 303 (p. 300) [choix] « etdes'ignorer, ô » → « et de s'ignorer, ô »
+# vue 303 (p. 300) [choix] « À » → « A »
+# vue 303 (p. 300) [choix] « LD » → «  »
+# vue 303 (p. 300) [correction] « ellerépand » → « elle répand »
+# vue 304 (p. 301) [choix] « Ô » → « ô »
+# vue 304 (p. 301) [choix] « pour: » → « pour »
+# vue 304 (p. 301) [choix] « OÔ » → « O »
+# vue 304 (p. 301) [correction] « 4. — Ave! Prenez » → « 4. — *Ave!* Prenez »
+# vue 304 (p. 301) [correction] « que votre ave? O merveilleux ave, » → « que votre *ave?* O merveilleux *ave*, »
+# vue 305 (p. 302) [choix] « à » → « ô »
+# vue 305 (p. 302) [choix] « Ô » → « ô »
+# vue 305 (p. 302) [correction] « les pé-cheurs » → « les pécheurs »
+# vue 306 (p. 303) [choix] « Ô » → « ô »
+# vue 306 (p. 303) [choix] « aime.. » → « aime. »
+# vue 306 (p. 303) [choix] « s''empécherait » → « s'empêcherait »
+# vue 306 (p. 303) [correction] « jamais oui dire » → « jamais ouï dire »
+# vue 307 (p. 304) [choix] « l'acquiescement.. 6. — » → « l'acquiescement. 6. — »
+# vue 307 (p. 304) [choix] « Ô » → « ô »
+# vue 307 (p. 304) [choix] « deschæurs » → « des chœurs »
+# vue 307 (p. 304) [correction] « l'acquiescement. 6. — » → « l'acquiescement. »
+# vue 307 (p. 304) [correction] « Et tout cela pour vous » → « 6. — Et tout cela pour vous »
+# vue 308 (p. 305) [choix] « en: » → « en »
+# vue 308 (p. 305) [choix] « m'afiligeant » → « m'affligeant »
+# vue 308 (p. 305) [choix] « vous.êtes » → « vous êtes »
+# vue 308 (p. 305) [choix] « moi, » → « moi; »
+# vue 308 (p. 305) [correction] « de ténèbres, - » → « de ténèbres, »
+# vue 309 (p. 306) [choix] « que.le » → « que le »
+# vue 310 (p. 307) [choix] « tes » → « êtes »
+# vue 310 (p. 307) [choix] « c'est-à-dire en.compatissant » → « c'est-à-dire en compatissant »
+# vue 310 (p. 307) [correction] « fils. 11 est » → « fils. Il est »
+# vue 311 (p. 308) [choix] « Ja » → « la »
+# vue 312 (p. 309) [correction] « 1. — Notre Père qui est aux cieux, etc. » → « 1. — *Notre Père qui est aux cieux,* etc. »
+# vue 313 (p. 310) [choix] « ESS me CE Re » → «  »
+# vue 313 (p. 310) [correction] « - le Seigneur des seigneurs » → « le Seigneur des seigneurs »
+# vue 313 (p. 310) [correction] « ? 11 serait » → « ? Il serait »
+# vue 314 (p. 311) [choix] « 2 ET » → «  »
+# vue 314 (p. 311) [choix] « verslui.1l » → « vers lui. Il »
+# vue 314 (p. 311) [choix] « Ctesvous? » → « êtes-vous? »
+# vue 314 (p. 311) [choix] « les » → « êtes »
+# vue 314 (p. 311) [correction] « Il mesuffit » → « Il me suffit »
+# vue 314 (p. 311) [correction] « mon esprit. Notre Père, etc. » → « mon esprit. *Notre Père,* etc. »
+# vue 314 (p. 311) [correction] « disions: Notre père qui êtes au ciel, pour » → « disions: *Notre père qui êtes au ciel,* pour »
+# vue 315 (p. 312) [choix] « de- - » → « de- »
+# vue 315 (p. 312) [choix] « 8. — » → « 3. — »
+# vue 315 (p. 312) [choix] « éles » → « êtes »
+# vue 315 (p. 312) [correction] « 3. — Notre père qui êtes aux cieux, que votre » → « 3. — *Notre père qui êtes aux cieux, que votre »
+# vue 315 (p. 312) [correction] « nom soit sanctifié. Il y a » → « nom soit sanctifié.* Il y a »
+# vue 316 (p. 313) [choix] « éles » → « êtes »
+# vue 316 (p. 313) [correction] « mots que votre nom soit sanctifié, et ceux-ci: Notre » → « mots *que votre nom soit sanctifié*, et ceux-ci: *Notre »
+# vue 316 (p. 313) [correction] « père qui êtes aux cieux. Comme » → « père qui êtes aux cieux.* Comme »
+# vue 317 (p. 314) [choix] « cu! » → « ou »
+# vue 317 (p. 314) [choix] « de » → «  »
+# vue 318 (p. 315) [choix] « LL, » → «  »
+# vue 318 (p. 315) [choix] « me: » → « me »
+# vue 319 (p. 316) [correction] « puis-je, à Seigneur » → « puis-je, ô Seigneur »
+# vue 319 (p. 316) [correction] « passionset » → « passions et »
+# vue 320 (p. 317) [choix] « voire » → « votre »
+# vue 320 (p. 317) [choix] « el » → « et »
+# vue 321 (p. 318) [choix] « Ja » → « la »
+# vue 321 (p. 318) [correction] « yaunordre » → « y a un ordre »
+# vue 321 (p. 318) [correction] « quicherche » → « qui cherche »
+# vue 321 (p. 318) [correction] « cetteexpression » → « cette expression »
+# vue 321 (p. 318) [correction] « donnez-nousaujourd'hui » → « donnez-nous aujourd'hui »
+# vue 322 (p. 319) [correction] « aujourd'hui, il » → « aujourd'hui; il »
+# vue 322 (p. 319) [correction] « réfection, je veux » → « réfection; je veux »
+# vue 323 (p. 320) [choix] « süave » → « suave »
+# vue 323 (p. 320) [choix] « cœur nese liqué- » → « cœur ne se liqué- »
+# vue 323 (p. 320) [choix] « j » → «  »
+# vue 323 (p. 320) [choix] « merestaure- » → « me restaure- »
+# vue 323 (p. 320) [choix] « remeltez-vous » → « remettez-vous »
+# vue 323 (p. 320) [choix] « en: nous? Quesentez-vous » → « en nous? Que sentez-vous »
+# vue 323 (p. 320) [choix] « reconnaissezvous » → « reconnaissez-vous »
+# vue 323 (p. 320) [correction] « motde » → « mot de »
+# vue 323 (p. 320) [correction] « quenousl'ayons » → « que nous l'ayons »
+# vue 324 (p. 321) [choix] « aujourd'hui. Cen'est » → « aujourd'hui. Ce n'est »
+# vue 324 (p. 321) [choix] « d''embrassements » → « d'embrassements »
+# vue 324 (p. 321) [correction] « vousmanifestez » → « vous manifestez »
+# vue 324 (p. 321) [correction] « tardivecomme » → « tardive comme »
+# vue 324 (p. 321) [correction] « fervour » → « ferveur »
+# vue 325 (p. 322) [choix] « conjure, Ô » → « conjure, ô »
+# vue 325 (p. 322) [choix] « l'abîimeen » → « l'abîme en »
+# vue 325 (p. 322) [choix] « de- Ù » → « de- »
+# vue 325 (p. 322) [choix] « auD » → « au »
+# vue 325 (p. 322) [correction] « estgrand » → « est grand »
+# vue 325 (p. 322) [correction] « esclaves, cet au » → « esclaves, cet au- »
+# vue 326 (p. 323) [choix] « trailez-moi » → « traitez-moi »
+# vue 326 (p. 323) [choix] « contre.un » → « contre un »
+# vue 326 (p. 323) [correction] « dela faute » → « de la faute »
+# vue 326 (p. 323) [correction] « serai-jechangé » → « serai-je changé »
+# vue 327 (p. 324) [choix] « à » → «  »
+# vue 327 (p. 324) [choix] « grande: » → « grande »
+# vue 327 (p. 324) [choix] « débiteurs: » → « débiteurs; »
+# vue 328 (p. 325) [choix] « « » → «  »
+# vue 328 (p. 325) [choix] « péché, » → « péché. »
+# vue 328 (p. 325) [choix] « que,.me » → « que, me »
+# vue 328 (p. 325) [choix] « avons mé-: » → « avons mé- »
+# vue 328 (p. 325) [correction] « noussom- » → « nous som- »
+# vue 329 (p. 326) [choix] « À » → « A »
+# vue 334 (p. 331) [choix] « 4.— » → « 1. — »
+# vue 335 (p. 332) [choix] « votrepeti- » → « votre peti- »
+# vue 335 (p. 332) [choix] « ct » → « et »
+# vue 335 (p. 332) [choix] « k » → «  »
+# vue 335 (p. 332) [choix] « el » → « et »
+# vue 335 (p. 332) [correction] « d'al- légresse » → « d'allégresse »
+# vue 335 (p. 332) [correction] « elle et dire: Salve. » → « elle et dire: *Salve.* »
+# vue 335 (p. 332) [correction] « Donc, Salve Regina. » → « Donc, *Salve Regina.* »
+# vue 336 (p. 333) [choix] « vousétes » → « vous êtes »
+# vue 336 (p. 333) [choix] « 8. — » → « 3. — »
+# vue 336 (p. 333) [choix] « el » → « et »
+# vue 336 (p. 333) [correction] « vous, Ô illustre » → « vous, ô illustre »
+# vue 337 (p. 334) [choix] « lobtiendra-t-il » → « l'obtiendra-t-il »
+# vue 337 (p. 334) [choix] « miséricorde, 4, » → « miséricorde. 4. »
+# vue 337 (p. 334) [choix] « 0 » → « O »
+# vue 337 (p. 334) [correction] « miséricorde. 4. » → « miséricorde. »
+# vue 337 (p. 334) [correction] « — Nous donc » → « 4. — Nous donc »
+# vue 337 (p. 334) [correction] « votreempire » → « votre empire »
+# vue 337 (p. 334) [correction] « sereconnaissant » → « se reconnaissant »
+# vue 337 (p. 334) [correction] « lessuperbes » → « les superbes »
+# vue 337 (p. 334) [correction] « malheureux,ne » → « malheureux, ne »
+# vue 337 (p. 334) [correction] « Vous êtes, » → « Vous êtes »
+# vue 337 (p. 334) [correction] « viequi » → « vie qui »
+# vue 338 (p. 335) [choix] « divine.et » → « divine et »
+# vue 338 (p. 335) [choix] « l'œitintérieur! » → « l'œil intérieur! »
+# vue 338 (p. 335) [correction] « jejouisse » → « je jouisse »
+# vue 338 (p. 335) [correction] « 5. — Dulcedo. » → « 5. — *Dulcedo.* »
+# vue 339 (p. 336) [choix] « 336 ELIXIR » → «  »
+# vue 339 (p. 336) [choix] « vôtre.. » → « vôtre. »
+# vue 339 (p. 336) [choix] « qui: » → « qui »
+# vue 339 (p. 336) [choix] « À » → « A »
+# vue 339 (p. 336) [choix] « ct » → « et »
+# vue 339 (p. 336) [correction] « rentréen » → « rentré en »
+# vue 339 (p. 336) [correction] « ilsaurontle » → « ils auront le »
+# vue 339 (p. 336) [correction] « courrontsansse » → « courront sans se »
+# vue 339 (p. 336) [correction] « quin'espérera » → « qui n'espérera »
+# vue 339 (p. 336) [correction] « ontétéexaucées » → « ont été exaucées »
+# vue 339 (p. 336) [correction] « patriarcheset » → « patriarches et »
+# vue 340 (p. 337) [choix] « vous; » → « vous, »
+# vue 340 (p. 337) [choix] « À » → « à »
+# vue 340 (p. 337) [choix] « quel- - » → « quel- »
+# vue 340 (p. 337) [choix] « empécher » → « empêcher »
+# vue 340 (p. 337) [choix] « s » → «  »
+# vue 340 (p. 337) [correction] « cu cela par vous, comment » → « eu cela par vous; comment »
+# vue 340 (p. 337) [correction] « en disant Salve. » → « en disant *Salve.* »
+# vue 341 (p. 338) [choix] « par: » → « par »
+# vue 341 (p. 338) [choix] « 8. —— » → « 8. — »
+# vue 341 (p. 338) [choix] « qui.de » → « qui de »
+# vue 341 (p. 338) [correction] « 8. — Ad te. C'est » → « 8. — *Ad te.* C'est »
+# vue 341 (p. 338) [correction] « 9. — Ad te clamamus. Comment » → « 9. — *Ad te clamamus.* Comment »
+# vue 342 (p. 339) [choix] « À » → « A »
+# vue 342 (p. 339) [choix] « moilQue ferai-jealors, » → « moi! Que ferai-je alors, »
+# vue 342 (p. 339) [correction] « dorénavant, malheur » → « dorénavant; malheur »
+# vue 342 (p. 339) [correction] « N'yeût-il » → « N'y eût-il »
+# vue 343 (p. 340) [choix] « cat » → « car »
+# vue 343 (p. 340) [choix] « ta maitresse? » → « la maîtresse? »
+# vue 343 (p. 340) [choix] « chose, » → « chose »
+# vue 343 (p. 340) [choix] « confiné! » → « confiné »
+# vue 343 (p. 340) [choix] « ct » → « et »
+# vue 343 (p. 340) [correction] « délivrez-nous, Ô » → « délivrez-nous, ô »
+# vue 343 (p. 340) [correction] « de la maîtresse? » → « de ta maîtresse? »
+# vue 343 (p. 340) [correction] « pas, Ô reine, » → « pas, ô reine, »
+# vue 343 (p. 340) [correction] « nepossédions » → « ne possédions »
+# vue 343 (p. 340) [correction] « Pourquoine » → « Pourquoi ne »
+# vue 343 (p. 340) [correction] « tantsaprès » → « tants après »
+# vue 344 (p. 341) [choix] « 40. — » → « 10. — »
+# vue 344 (p. 341) [correction] « Filii Evæ. Nous » → « *Filii Evæ.* Nous »
+# vue 345 (p. 342) [choix] « assistance, Ô » → « assistance, ô »
+# vue 345 (p. 342) [choix] « motif, Ô » → « motif, ô »
+# vue 345 (p. 342) [choix] « d'honnèêteté, » → « d'honnêteté, »
+# vue 345 (p. 342) [correction] « 41. — Ad te suspiramus. » → « 11. — *Ad te suspiramus.* »
+# vue 346 (p. 343) [choix] « : » → «  »
+# vue 346 (p. 343) [correction] « sujet delarmes » → « sujet de larmes »
+# vue 346 (p. 343) [correction] « oùafflue » → « où afflue »
+# vue 346 (p. 343) [correction] « sujetdepleurs » → « sujet de pleurs »
+# vue 347 (p. 344) [choix] « - 42. — Æïia » → « 12. — Eia »
+# vue 347 (p. 344) [choix] « converlte. » → « converte. »
+# vue 347 (p. 344) [choix] « malheureux ct » → « malheureux et »
+# vue 347 (p. 344) [correction] « cette vallée. 12. — Eia » → « cette vallée. ¶ 12. — *Eia »
+# vue 347 (p. 344) [correction] « sontrépandusles » → « sont répandus les »
+# vue 347 (p. 344) [correction] « ergo, advocala nostra » → « ergo, advocata nostra »
+# vue 347 (p. 344) [correction] « ad nos converte. Merveilleuse » → « ad nos converte.* Merveilleuse »
+# vue 348 (p. 345) [choix] « Ô Reine; » → « ô Reine; »
+# vue 348 (p. 345) [choix] « Û 43. » → « 13. »
+# vue 348 (p. 345) [choix] « 44. — » → « 14. — »
+# vue 348 (p. 345) [choix] « 29, BE » → «  »
+# vue 348 (p. 345) [correction] « ô Reine; » → « ô Reine, »
+# vue 349 (p. 346) [choix] « votre. ventre,Ô » → « votre ventre, ô »
+# vue 349 (p. 346) [choix] « O0 » → « O »
+# vue 349 (p. 346) [correction] « rédemption, Ô ventre » → « rédemption, ô ventre »
+# vue 349 (p. 346) [correction] « Oventre, » → « O ventre, »
