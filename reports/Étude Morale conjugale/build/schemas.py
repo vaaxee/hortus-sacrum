@@ -336,7 +336,67 @@ def ecoles():
                                            "du IVe siècle à 1958.")
 
 
-SCHEMAS = {f.__name__: f for f in (fins, sources_moralite, cooperation, continence, ecoles)}
+# ---------------------------------------------------------------- pratique
+def pratique():
+    """Synthèse du tableau du ch. 9, § 9.7 (lui-même tiré des notes 05, 06, 07, 08 : Alphonse
+    l. 6 nn. 900-954 ; Sanchez disp. 11, 16, 17, 44 ; Lehmkuhl ; Génicot ; Merkelbach 1936 ;
+    Prümmer ; Noldin-Heinzel ; Pénitencerie 1916 ; monitum 1952). Chaque case renvoie au §."""
+    n = "pratique"
+    b = []
+    cols = [(20, 196, "Licite", INK), (222, 196, "Véniel de soi", INK), (424, 196, "Mortel", RED)]
+    items = [
+        ["union *per se apta*, avec une fin honnête ou sans exclure la fin primaire (9.1.1)",
+         "temps de grossesse, d'allaitement, sauf danger grave (9.2.1)",
+         "*situs* changé avec juste cause (9.2.3)",
+         "simple désir de ne pas concevoir, sans moyen positif (9.2.5)",
+         "baisers, étreintes, actes ordonnés à l'union (9.4.2-3)",
+         "union aux temps agénésiques avec motif suffisant (9.6.2)",
+         "union des époux stériles ou âgés (9.6.3)",
+         "refus à la demande immodérée, de l'*amens*, de l'ivre (9.3.3)"],
+        ["union pour le seul plaisir, les autres fins exclues (9.1.3)",
+         "union pendant les règles ; relevailles sans cause (9.2.1)",
+         "*situs* changé sans cause (9.2.3)",
+         "fréquence immodérée (9.2.4)",
+         "actes incomplets pour le seul plaisir, sans danger (9.4.3)",
+         "refus rare, délai court, demande molle — ou rien (9.3.2)"],
+        ["onanisme, par retrait ou instrument (9.5.1)",
+         "*situs* rendant la conception impossible (9.2.3)",
+         "union in *vas indebitum* (9.5.4)",
+         "refus du devoir à une demande sérieuse et pressante (9.3.2)",
+         "actes avec danger prochain de pollution, sans cause grave (9.4.4)",
+         "union *mente adultera* ; en lieu sacré ou avec scandale (9.2.2, 9.2.5)",
+         "se prêter au mari qui use d'un instrument (9.6.1)"],
+    ]
+    y = 12
+    hs = []
+    for (x, w, hd, col), lst in zip(cols, items):
+        parts = [("~^" + hd + "^~" if col == RED else "^" + hd + "^", 12, C)]
+        parts += [("· " + it, 9.4) for it in lst]
+        hs.append(block(x, y, w, parts, pad=7, gap=4)[1])
+    H0 = max(hs)
+    for (x, w, hd, col), lst in zip(cols, items):
+        parts = [("~^" + hd + "^~" if col == RED else "^" + hd + "^", 12, C)]
+        parts += [("· " + it, 9.4) for it in lst]
+        b.append(block(x, y, w, parts, pad=7, gap=4, minh=H0, fill=ROSE if col == RED else PAPER,
+                       stroke=col, sw=1 if col == RED else 0.8)[0])
+    y += H0 + 12
+    s, h = block(20, y, 600, [
+        ("^Questions disputées^ (§ 9.7, *disputé*)", 11),
+        ("achèvement de l'épouse après l'onanisme du mari (Génicot / Lehmkuhl, Noldin-Heinzel) ; attouchements "
+         "sur soi-même, le conjoint absent (Alphonse n. 936 / Sanchez, Génicot) ; *amplexus reservatus* "
+         "(disputé en thèse, fermé en pratique par le *monitum* de 1952) ; refus pour la pauvreté et le "
+         "nombre des enfants (Alphonse n. 941 / Noldin-Heinzel n. 92).", 9.4)], fill="#ffffff", stroke=RULE)
+    b.append(s)
+    y += h + 8
+    s_, hs_ = source(y, "Qualification *de soi* : une circonstance (danger, scandale, vœu, mépris) peut aggraver. Le "
+                        "détail, la certitude et les auteurs de chaque cas sont au tableau du § 9.7.")
+    b.append(s_)
+    return n, y + hs_ + 10, "\n".join(b), ("La pratique : licite, véniel, mortel",
+                                           "Classement par les manuels des principaux cas de la vie conjugale, "
+                                           "avec les questions disputées.")
+
+
+SCHEMAS = {f.__name__: f for f in (fins, sources_moralite, cooperation, continence, ecoles, pratique)}
 
 
 def main(names):
