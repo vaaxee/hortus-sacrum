@@ -1,0 +1,43 @@
+# Le Livre de la grâce spéciale, révélations de sainte Mechtilde, vierge de l'Ordre de saint Benoît, traduites sur
+# l'édition latine des Pères Bénédictins de Solesmes, nouvelle édition, revue et corrigée, Tours et Paris, Maison Alfred
+# Mame et fils, 1921. archive.org « lelivredelagrace00mech » (Kelly Library, University of St. Michael's College,
+# Toronto, numérisé en 2009). « Vue N » = page N du PDF d'archive.org ; page imprimée = vue − 32.
+# Approbations (vue 8, lues sur l'image) : « Permis de réimprimer : Saint-Paul-de-Wisques, le 27 juillet 1920. † Fr. Paul
+# Delatte, Abbé de Solesmes. » ; « Permis d'imprimer : Tours, le 2 septembre 1920. H. Pasquier, vic. gén. »
+#
+# Méthode : pages rendues depuis le PDF (300 dpi), lues sur l'image et transcrites ; comparaison mot à mot avec la couche
+# texte d'archive.org et avec Tesseract (fra, psm 6) ; chaque écart revu sur un recadrage de la ligne (outils dans le
+# scratchpad, non versionnés : tools_cmp.py, mzoom.py).
+#
+# Choix des pièces. Le livre est un recueil de révélations (récits, dialogues, enseignements). Retenues : les prières
+# données comme texte complet à réciter (titre de l'édition, ou paroles explicitement données « à dire »). Les prières
+# dites dans le cours d'un récit (offrandes, versets, demandes de la sainte au Seigneur) ne sont pas reprises.
+#
+# Pièces
+# - I, ch. XIX, § 35, p. 78-80 : louange-cinq-joies-resurrection (strophes 3 et 4 sans Amen, comme imprimé).
+# - I, ch. XLVI, § 9, p. 158-159 : salutation-vierge-douce-rosee (la salutation seule, de « Salut, ô Vierge très
+#   illustre » à « Amen. »). Lu « dès l'éternité » (les deux OCR : « dés ») sur un recadrage.
+# - III, ch. XVII, p. 258-260 : salut-matin-coeur-divin (l'enseignement entre guillemets, de « Le matin » à
+#   « présentes. » ; la vision de la lampe qui suit n'est pas reprise). « saluele » (p. 258, composé serré) rendu
+#   « salue le » ; « sans fin, au ciel » (p. 258 : signe réduit à un point, minuscule à la suite) ; « vous l absorbiez »
+#   et « diriger aujourd hui » (p. 259, apostrophes non encrées) rendus avec l'apostrophe ; « A la messe » sans accent,
+#   comme imprimé.
+# - VII, ch. XIII, p. 481 : priere-par-les-merites-de-mechtilde (« Dévote prière à réciter souvent… »).
+# - Lettrines et petites capitales du premier mot rendues en minuscules (LOUANGE, LE, PAR) ; guillemets ouvrants de chaque
+#   alinéa gardés comme dans l'édition.
+#
+# Écartées, déjà dans l'app en traduction ancienne approuvée (P. A. Denis, Prières de sainte Gertrude, gertrude:*) :
+# - I, ch. XLII (l'Ave Maria expliqué par la Vierge) = gertrude:ave-maria-d-or ;
+# - I, ch. XLVII, trois Ave pour l'heure de la mort = gertrude:trois-ave-bonne-mort ;
+# - III, ch. VIII, salut au Cœur divin = gertrude:salut-coeur-de-jesus ;
+# - IV, ch. LVI, invocation jointe aux cinq Pater (« Seigneur Jésus-Christ, Fils du Dieu vivant, recevez cette
+#   prière… ») = offrande de gertrude:salut-plaies ;
+# - V, ch. XVIII, Pater pour les âmes (ici en exposé, non en prière) = gertrude:pater-pour-les-morts ;
+# - V, ch. XXVI, actions de grâces pour les faveurs de la sainte : le texte de prière est celui de
+#   gertrude:actions-de-graces-sainte-mechtilde (le livre ne donne ici que la promesse).
+# Écartées, hors genre : V, ch. XVIII « Fons vivus » (le psaume 118 avec son oraison, non imprimés) ; V, ch. XIX (cinq
+# Pater, pratique) ; I, ch. XLIII (cinq Ave avant la communion, intentions décrites) ; I, ch. XLV (salutation avec les
+# chœurs des anges, décrite) ; I, ch. XVIII, § 29 (pratique du vendredi, psaume XXIX) ; III, ch. VI (confession de
+# louange, instruction) ; III, ch. XVIII (trois Laudate, pratique) ; le reste du livre (révélations, récits).
+# Doublons cherchés (5-grammes contre data/prieres/sources.json, et sens) : rien au-delà des formules communes (signe
+# de croix).
