@@ -1,6 +1,6 @@
 # Appareil
 
-La bibliographie est établie à partir des blocs BIBLIO des ch. 0 à 13, dédoublonnés (au moment de l'établissement, les blocs des ch. 0 à 12 existent ; celui du ch. 13 reste à verser). Rien n'y figure qui ne soit dans un bloc : ni ouvrage, ni date, ni page. Lorsque deux blocs divergent (édition, statut, URL), les deux indications sont conservées et l'entrée est marquée « (divergence entre chapitres) ». Les chiffres entre parenthèses renvoient aux chapitres où l'ouvrage est utilisé ; « lieux lus » reprend les indications de passage des blocs. Le répertoire B regroupe les adresses en ligne, le répertoire C les documents à obtenir.
+La bibliographie est établie à partir des blocs BIBLIO des ch. 0 à 13, dédoublonnés. Le ch. 13, chapitre de synthèse, ne cite que des ouvrages déjà recensés ici ; les chiffres de chapitres ne le mentionnent pas. Rien n'y figure qui ne soit dans un bloc : ni ouvrage, ni date, ni page. Lorsque deux blocs divergent (édition, statut, URL), les deux indications sont conservées et l'entrée est marquée « (divergence entre chapitres) ». Les chiffres entre parenthèses renvoient aux chapitres où l'ouvrage est utilisé ; « lieux lus » reprend les indications de passage des blocs. Le répertoire B regroupe les adresses en ligne, le répertoire C les documents à obtenir, la section D les références et faits qui restent à vérifier.
 
 Statuts : [L] lu en entier pour les lieux indiqués ; [P] lu en partie ; [I] repéré, non lu ; [A] à obtenir (introuvable ou inaccessible). « OCR seul » signale une lecture sur la couche texte, non collationnée. Les AAS de vatican.va sont un texte recomposé à partir de l'OCR.
 
@@ -489,6 +489,9 @@ Cette section recueille ce que la rédaction, l'annexe et la relecture critique 
 - Confession d'Augsbourg : pagination de BSLK ; Calvin, *Institution* (1560), sections IV, xiii, 3 et 17.
 - Guérard des Lauriers, *Dimensions de la foi* (1952) : OCR seul, sans image ; *Revue thomiste* 1955, p. 496 probable.
 - Pie XII, 1958 (AAS 50, 734) : rappel de « temporanea » à contrôler.
+- Noldin-Heinzel, éd. 36, millésimée 1958 : parution antérieure au 9 octobre 1958 à confirmer.
+- Formules lemmatisées aux ch. 11-13 : « per se aptus generationi » (Alphonse n. 925 : « per se sit aptus generationi ») ; « instans necessitas » (texte : « propter instantem necessitatem »).
+- Alphonse nn. 935-937 : statut [P] aux ch. 8, 9 et 13, sans statut au ch. 12.
 
 ### 3. Personnes
 
