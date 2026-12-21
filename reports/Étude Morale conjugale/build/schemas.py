@@ -396,7 +396,107 @@ def pratique():
                                            "avec les questions disputées.")
 
 
-SCHEMAS = {f.__name__: f for f in (fins, sources_moralite, cooperation, continence, ecoles, pratique)}
+# ---------------------------------------------------------------- objections
+def _pastille(cx, cy, v):
+    if v == "R":
+        return f'<circle cx="{cx}" cy="{cy}" r="4.2" fill="{INK}"/>'
+    if v == "P":
+        return (f'<circle cx="{cx}" cy="{cy}" r="4.2" fill="#ffffff" stroke="{INK}" stroke-width="0.9"/>'
+                f'<path d="M{cx},{cy - 4.2} A4.2,4.2 0 0 1 {cx},{cy + 4.2} z" fill="{INK}"/>')
+    if v == "D":
+        return f'<circle cx="{cx}" cy="{cy}" r="4" fill="#ffffff" stroke="{GREY}" stroke-width="1.2"/>'
+    return f'<circle cx="{cx}" cy="{cy}" r="4.2" fill="#ffffff" stroke="{RED}" stroke-width="1.6"/>'
+
+
+def objections():
+    """Verdicts repris des tableaux « Confrontation et jugement » des ch. 1-12 (§ 1.10, 2.10, 3.9,
+    4.9, 5.8, 6.10, 7.10, 8.9, 9.9, 10.8, 11.11, 12.6.4). Un verdict double (« résout ; difficulté
+    résiduelle sur … ») est marqué par sa pastille principale suivie d'un point rouge."""
+    n = "objections"
+    b = []
+    cols = [(20, 150), (173, 196), (372, 248)]
+    heads = ["Chapitre", "Principaux adversaires", "Verdicts (une pastille par objection)"]
+    rows = [
+        ("¤1.¤ Fins du mariage", "Doms, Krempel ; Stopes, Key, Russell ; Lambeth 1930",
+         "R R R R P R", ""),
+        ("¤2.¤ Devoir conjugal", "Wollstonecraft, Mill, Bebel, Engels, Key ; Jérôme",
+         "R R R P R+", "charge des enfants comme excuse"),
+        ("¤3.¤ Licéité et plaisir", "Huguccio, Habert, Concina ; laxistes (prop. 9) ; Stopes",
+         "R P R R P R", ""),
+        ("¤4.¤ Onanisme", "Malthus, Knowlton, Besant, Sanger, Stopes ; Lambeth ; Russell",
+         "R R+D R P R D R", ""),
+        ("¤5.¤ Coopération", "rigoristes ; laxistes ; querelle des causes",
+         "R R P R X R", "achèvement de l'épouse"),
+        ("¤6.¤ Stérilisation", "eugénistes ; partisans d'une totalité élargie",
+         "R R X R R D", "stérilisation pénale"),
+        ("¤7.¤ Continence périodique", "Salsmans, Ter Haar, Griese ; Stopes, Besant, Sanger",
+         "R P R R R X", "mesure des motifs graves"),
+        ("¤8.¤ Actes annexes", "rigoristes ; « tout est permis » ; *amplexus reservatus*",
+         "R R X P R P", "*amplexus reservatus* (thèse)"),
+        ("¤9.¤ Pratique", "Key, Stopes ; scrupule ; critiques rigoristes",
+         "D R P+", "Alphonse n. 916, 936 ; achèvement"),
+        ("¤10.¤ Virginité et mariage", "Jovinien ; Luther, Augsbourg, Calvin ; Knowlton, Sanger, Key",
+         "R R R R R R R", ""),
+        ("¤11.¤ Écriture", "Calvin, Luther ; Russell, Mill, Key, Engels ; lecture du lévirat",
+         "R P R P R R R R R R R R P R R", ""),
+        ("¤12.¤ Références", "objections contre Alphonse, Merkelbach, Prümmer",
+         "P R+ D R", "physiologie d'Alphonse"),
+    ]
+    b2 = [rect(20, 12, 600, 24, fill=RED, stroke=RED, rx=2)]
+    for (x, w), hd in zip(cols, heads):
+        b2.append(text(x + 6, 28, "^" + hd + "^", 10, fill="#ffffff"))
+    b += b2
+    y = 36
+    for i, (ch, adv, vs, res) in enumerate(rows):
+        c1 = [(ch, 10)]
+        c2 = [(adv, 8.9)]
+        toks = vs.split()
+        per_line = 15
+        nlines = (len(toks) + per_line - 1) // per_line
+        hres = block(cols[2][0], y, cols[2][1], [(res, 8.6, {"fill": RED})], pad=5)[1] if res else 0
+        rh = max(block(cols[0][0], y, cols[0][1], c1, pad=5)[1], block(cols[1][0], y, cols[1][1], c2, pad=5)[1],
+                 14 * nlines + 10 + (hres - 6 if res else 0))
+        b.append(rect(20, y, 600, rh, fill=PAPER if i % 2 == 0 else "#ffffff", stroke="none", rx=0))
+        b.append(block(cols[0][0], y, cols[0][1], c1, pad=5, fill="none", stroke="none")[0])
+        b.append(block(cols[1][0], y, cols[1][1], c2, pad=5, fill="none", stroke="none")[0])
+        x0 = cols[2][0] + 10
+        for k, t in enumerate(toks):
+            cx = x0 + (k % per_line) * 15
+            cy = y + 11 + (k // per_line) * 14
+            mixed = t.endswith("+")
+            parts = t.rstrip("+").split("+")
+            b.append(_pastille(cx, cy, parts[0]))
+            if len(parts) > 1:
+                b.append(f'<circle cx="{cx + 6}" cy="{cy - 4}" r="2.2" fill="{GREY}"/>')
+            if mixed:
+                b.append(f'<circle cx="{cx + 6}" cy="{cy - 4}" r="2.2" fill="{RED}"/>')
+        if res:
+            b.append(block(cols[2][0], y + 14 * nlines + 2, cols[2][1], [("résidu : " + res, 8.6, {"fill": RED})],
+                           pad=5, fill="none", stroke="none")[0])
+        b.append(line(20, y + rh, 620, y + rh, stroke=RULE, sw=0.5))
+        y += rh
+    for x, _ in cols[1:]:
+        b.append(line(x - 3, 36, x - 3, y, stroke=RULE, sw=0.5))
+    b.append(rect(20, 12, 600, y - 12, fill="none", stroke=INK, sw=0.8, rx=2))
+    y += 16
+    lx = 20
+    for v, lab in (("R", "résout"), ("P", "résout au sens probable"), ("D", "déplace"),
+                   ("X", "difficulté résiduelle")):
+        b.append(_pastille(lx + 5, y - 3, v))
+        b.append(text(lx + 14, y, lab, 9.4))
+        lx += 14 + width(lab, 9.4) + 22
+    b.append(f'<circle cx="{lx + 4}" cy="{y - 4}" r="2.2" fill="{RED}"/>')
+    b.append(text(lx + 11, y, "avec résidu", 9.4))
+    s_, h = source(y + 8, "Petit point gris : verdict partagé (ch. 4 : résout pour la santé, déplace pour la liberté). Aucun verdict "
+                          "*contourne*. Les verdicts sont ceux des tableaux de chaque chapitre, récapitulés au § 13.2.")
+    b.append(s_)
+    return n, y + 8 + h + 8, "\n".join(b), ("Matrice des objections",
+                                           "Les objections des chapitres 1 à 12, leurs principaux adversaires et "
+                                           "les verdicts : résout, résout au sens probable, déplace, difficulté "
+                                           "résiduelle.")
+
+
+SCHEMAS = {f.__name__: f for f in (fins, sources_moralite, cooperation, continence, ecoles, pratique, objections)}
 
 
 def main(names):

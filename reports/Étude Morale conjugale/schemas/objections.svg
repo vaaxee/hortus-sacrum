@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 510" width="640" height="510" role="img" aria-labelledby="objections-t objections-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-objections">
+<title id="objections-t">Matrice des objections</title>
+<desc id="objections-d">Les objections des chapitres 1 à 12, leurs principaux adversaires et les verdicts : résout, résout au sens probable, déplace, difficulté résiduelle.</desc>
+<style class="fonts-standalone">
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;src:url('../build/fonts/eb-garamond-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF;}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:600;src:url('../build/fonts/eb-garamond-latin-600-italic.woff2') format('woff2');}
+</style>
+<defs>
+  <marker id="objections-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="objections-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="510" fill="#ffffff"/>
+<rect x="20.0" y="12.0" width="600.0" height="24.0" rx="2" fill="#7a1f1f" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="26.0" y="28.0" font-size="10" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Chapitre</tspan></text>
+<text x="179.0" y="28.0" font-size="10" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Principaux adversaires</tspan></text>
+<text x="378.0" y="28.0" font-size="10" text-anchor="start" fill="#ffffff" ><tspan font-variant="small-caps" letter-spacing="0.04em">Verdicts (une pastille par objection)</tspan></text>
+<rect x="20.0" y="36.0" width="600.0" height="24.0" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="36.0" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="50.2" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">1.</tspan><tspan> Fins du mariage</tspan></text>
+<rect x="173.0" y="36.0" width="196.0" height="20.7" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="49.2" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Doms, Krempel ; Stopes, Key, Russell ; Lambeth 1930</tspan></text>
+<circle cx="382" cy="47" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="47" r="4.2" fill="#1c1a17"/>
+<circle cx="412" cy="47" r="4.2" fill="#1c1a17"/>
+<circle cx="427" cy="47" r="4.2" fill="#1c1a17"/>
+<circle cx="442" cy="47" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M442,42.8 A4.2,4.2 0 0 1 442,51.2 z" fill="#1c1a17"/>
+<circle cx="457" cy="47" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="60.0" x2="620.0" y2="60.0" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="60.0" width="600.0" height="38.3" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="60.0" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="74.2" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">2.</tspan><tspan> Devoir conjugal</tspan></text>
+<rect x="173.0" y="60.0" width="196.0" height="20.7" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="73.2" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Wollstonecraft, Mill, Bebel, Engels, Key ; Jérôme</tspan></text>
+<circle cx="382" cy="71" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="71" r="4.2" fill="#1c1a17"/>
+<circle cx="412" cy="71" r="4.2" fill="#1c1a17"/>
+<circle cx="427" cy="71" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M427,66.8 A4.2,4.2 0 0 1 427,75.2 z" fill="#1c1a17"/>
+<circle cx="442" cy="71" r="4.2" fill="#1c1a17"/>
+<circle cx="448" cy="67" r="2.2" fill="#7a1f1f"/>
+<rect x="372.0" y="76.0" width="248.0" height="20.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="377.0" y="88.9" font-size="8.6" text-anchor="start" fill="#7a1f1f"><tspan>résidu : charge des enfants comme excuse</tspan></text>
+<line x1="20.0" y1="98.3" x2="620.0" y2="98.3" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="98.3" width="600.0" height="32.1" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="98.3" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="112.5" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">3.</tspan><tspan> Licéité et plaisir</tspan></text>
+<rect x="173.0" y="98.3" width="196.0" height="32.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="111.5" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Huguccio, Habert, Concina ; laxistes (prop. 9) ;</tspan></text>
+<text x="178.0" y="122.9" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Stopes</tspan></text>
+<circle cx="382" cy="109.32" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="109.32" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M397,105.11999999999999 A4.2,4.2 0 0 1 397,113.52 z" fill="#1c1a17"/>
+<circle cx="412" cy="109.32" r="4.2" fill="#1c1a17"/>
+<circle cx="427" cy="109.32" r="4.2" fill="#1c1a17"/>
+<circle cx="442" cy="109.32" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M442,105.11999999999999 A4.2,4.2 0 0 1 442,113.52 z" fill="#1c1a17"/>
+<circle cx="457" cy="109.32" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="130.4" x2="620.0" y2="130.4" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="130.4" width="600.0" height="32.1" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="130.4" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="144.6" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">4.</tspan><tspan> Onanisme</tspan></text>
+<rect x="173.0" y="130.4" width="196.0" height="32.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="143.6" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Malthus, Knowlton, Besant, Sanger, Stopes ;</tspan></text>
+<text x="178.0" y="155.0" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Lambeth ; Russell</tspan></text>
+<circle cx="382" cy="141.392" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="141.392" r="4.2" fill="#1c1a17"/>
+<circle cx="403" cy="137.392" r="2.2" fill="#5f5a55"/>
+<circle cx="412" cy="141.392" r="4.2" fill="#1c1a17"/>
+<circle cx="427" cy="141.392" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M427,137.192 A4.2,4.2 0 0 1 427,145.59199999999998 z" fill="#1c1a17"/>
+<circle cx="442" cy="141.392" r="4.2" fill="#1c1a17"/>
+<circle cx="457" cy="141.392" r="4" fill="#ffffff" stroke="#5f5a55" stroke-width="1.2"/>
+<circle cx="472" cy="141.392" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="162.5" x2="620.0" y2="162.5" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="162.5" width="600.0" height="38.3" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="162.5" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="176.7" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">5.</tspan><tspan> Coopération</tspan></text>
+<rect x="173.0" y="162.5" width="196.0" height="20.7" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="175.7" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>rigoristes ; laxistes ; querelle des causes</tspan></text>
+<circle cx="382" cy="173.464" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="173.464" r="4.2" fill="#1c1a17"/>
+<circle cx="412" cy="173.464" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M412,169.264 A4.2,4.2 0 0 1 412,177.664 z" fill="#1c1a17"/>
+<circle cx="427" cy="173.464" r="4.2" fill="#1c1a17"/>
+<circle cx="442" cy="173.464" r="4.2" fill="#ffffff" stroke="#7a1f1f" stroke-width="1.6"/>
+<circle cx="457" cy="173.464" r="4.2" fill="#1c1a17"/>
+<rect x="372.0" y="178.5" width="248.0" height="20.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="377.0" y="191.4" font-size="8.6" text-anchor="start" fill="#7a1f1f"><tspan>résidu : achèvement de l’épouse</tspan></text>
+<line x1="20.0" y1="200.8" x2="620.0" y2="200.8" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="200.8" width="600.0" height="38.3" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="200.8" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="215.0" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">6.</tspan><tspan> Stérilisation</tspan></text>
+<rect x="173.0" y="200.8" width="196.0" height="20.7" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="214.0" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>eugénistes ; partisans d’une totalité élargie</tspan></text>
+<circle cx="382" cy="211.784" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="211.784" r="4.2" fill="#1c1a17"/>
+<circle cx="412" cy="211.784" r="4.2" fill="#ffffff" stroke="#7a1f1f" stroke-width="1.6"/>
+<circle cx="427" cy="211.784" r="4.2" fill="#1c1a17"/>
+<circle cx="442" cy="211.784" r="4.2" fill="#1c1a17"/>
+<circle cx="457" cy="211.784" r="4" fill="#ffffff" stroke="#5f5a55" stroke-width="1.2"/>
+<rect x="372.0" y="216.8" width="248.0" height="20.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="377.0" y="229.7" font-size="8.6" text-anchor="start" fill="#7a1f1f"><tspan>résidu : stérilisation pénale</tspan></text>
+<line x1="20.0" y1="239.1" x2="620.0" y2="239.1" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="239.1" width="600.0" height="38.3" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="239.1" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="253.3" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">7.</tspan><tspan> Continence périodique</tspan></text>
+<rect x="173.0" y="239.1" width="196.0" height="20.7" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="252.3" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Salsmans, Ter Haar, Griese ; Stopes, Besant, Sanger</tspan></text>
+<circle cx="382" cy="250.10399999999998" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="250.10399999999998" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M397,245.904 A4.2,4.2 0 0 1 397,254.30399999999997 z" fill="#1c1a17"/>
+<circle cx="412" cy="250.10399999999998" r="4.2" fill="#1c1a17"/>
+<circle cx="427" cy="250.10399999999998" r="4.2" fill="#1c1a17"/>
+<circle cx="442" cy="250.10399999999998" r="4.2" fill="#1c1a17"/>
+<circle cx="457" cy="250.10399999999998" r="4.2" fill="#ffffff" stroke="#7a1f1f" stroke-width="1.6"/>
+<rect x="372.0" y="255.1" width="248.0" height="20.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="377.0" y="268.0" font-size="8.6" text-anchor="start" fill="#7a1f1f"><tspan>résidu : mesure des motifs graves</tspan></text>
+<line x1="20.0" y1="277.4" x2="620.0" y2="277.4" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="277.4" width="600.0" height="38.3" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="277.4" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="291.6" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">8.</tspan><tspan> Actes annexes</tspan></text>
+<rect x="173.0" y="277.4" width="196.0" height="20.7" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="290.6" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>rigoristes ; « tout est permis » ;</tspan><tspan font-style="italic"> amplexus reservatus</tspan></text>
+<circle cx="382" cy="288.424" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="288.424" r="4.2" fill="#1c1a17"/>
+<circle cx="412" cy="288.424" r="4.2" fill="#ffffff" stroke="#7a1f1f" stroke-width="1.6"/>
+<circle cx="427" cy="288.424" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M427,284.224 A4.2,4.2 0 0 1 427,292.62399999999997 z" fill="#1c1a17"/>
+<circle cx="442" cy="288.424" r="4.2" fill="#1c1a17"/>
+<circle cx="457" cy="288.424" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M457,284.224 A4.2,4.2 0 0 1 457,292.62399999999997 z" fill="#1c1a17"/>
+<rect x="372.0" y="293.4" width="248.0" height="20.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="377.0" y="306.3" font-size="8.6" text-anchor="start" fill="#7a1f1f"><tspan>résidu :</tspan><tspan font-style="italic"> amplexus reservatus</tspan><tspan> (thèse)</tspan></text>
+<line x1="20.0" y1="315.7" x2="620.0" y2="315.7" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="315.7" width="600.0" height="38.3" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="315.7" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="329.9" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">9.</tspan><tspan> Pratique</tspan></text>
+<rect x="173.0" y="315.7" width="196.0" height="20.7" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="328.9" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Key, Stopes ; scrupule ; critiques rigoristes</tspan></text>
+<circle cx="382" cy="326.74399999999997" r="4" fill="#ffffff" stroke="#5f5a55" stroke-width="1.2"/>
+<circle cx="397" cy="326.74399999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="412" cy="326.74399999999997" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M412,322.544 A4.2,4.2 0 0 1 412,330.94399999999996 z" fill="#1c1a17"/>
+<circle cx="418" cy="322.74399999999997" r="2.2" fill="#7a1f1f"/>
+<rect x="372.0" y="331.7" width="248.0" height="20.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="377.0" y="344.7" font-size="8.6" text-anchor="start" fill="#7a1f1f"><tspan>résidu : Alphonse n. 916, 936 ; achèvement</tspan></text>
+<line x1="20.0" y1="354.1" x2="620.0" y2="354.1" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="354.1" width="600.0" height="32.1" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="354.1" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="368.3" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">10.</tspan><tspan> Virginité et mariage</tspan></text>
+<rect x="173.0" y="354.1" width="196.0" height="32.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="367.3" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Jovinien ; Luther, Augsbourg, Calvin ; Knowlton,</tspan></text>
+<text x="178.0" y="378.6" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Sanger, Key</tspan></text>
+<circle cx="382" cy="365.06399999999996" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="365.06399999999996" r="4.2" fill="#1c1a17"/>
+<circle cx="412" cy="365.06399999999996" r="4.2" fill="#1c1a17"/>
+<circle cx="427" cy="365.06399999999996" r="4.2" fill="#1c1a17"/>
+<circle cx="442" cy="365.06399999999996" r="4.2" fill="#1c1a17"/>
+<circle cx="457" cy="365.06399999999996" r="4.2" fill="#1c1a17"/>
+<circle cx="472" cy="365.06399999999996" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="386.1" x2="620.0" y2="386.1" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="386.1" width="600.0" height="32.1" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="386.1" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="400.3" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">11.</tspan><tspan> Écriture</tspan></text>
+<rect x="173.0" y="386.1" width="196.0" height="32.1" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="399.3" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>Calvin, Luther ; Russell, Mill, Key, Engels ; lecture du</tspan></text>
+<text x="178.0" y="410.7" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>lévirat</tspan></text>
+<circle cx="382" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="397" cy="397.13599999999997" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M397,392.936 A4.2,4.2 0 0 1 397,401.33599999999996 z" fill="#1c1a17"/>
+<circle cx="412" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="427" cy="397.13599999999997" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M427,392.936 A4.2,4.2 0 0 1 427,401.33599999999996 z" fill="#1c1a17"/>
+<circle cx="442" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="457" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="472" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="487" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="502" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="517" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="532" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="547" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="562" cy="397.13599999999997" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M562,392.936 A4.2,4.2 0 0 1 562,401.33599999999996 z" fill="#1c1a17"/>
+<circle cx="577" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="592" cy="397.13599999999997" r="4.2" fill="#1c1a17"/>
+<line x1="20.0" y1="418.2" x2="620.0" y2="418.2" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="418.2" width="600.0" height="38.3" rx="0" fill="#ffffff" stroke="none" stroke-width="0.8"/>
+<rect x="20.0" y="418.2" width="150.0" height="22.0" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="25.0" y="432.4" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">12.</tspan><tspan> Références</tspan></text>
+<rect x="173.0" y="418.2" width="196.0" height="20.7" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="178.0" y="431.4" font-size="8.9" text-anchor="start" fill="#1c1a17"><tspan>objections contre Alphonse, Merkelbach, Prümmer</tspan></text>
+<circle cx="382" cy="429.20799999999997" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M382,425.008 A4.2,4.2 0 0 1 382,433.40799999999996 z" fill="#1c1a17"/>
+<circle cx="397" cy="429.20799999999997" r="4.2" fill="#1c1a17"/>
+<circle cx="403" cy="425.20799999999997" r="2.2" fill="#7a1f1f"/>
+<circle cx="412" cy="429.20799999999997" r="4" fill="#ffffff" stroke="#5f5a55" stroke-width="1.2"/>
+<circle cx="427" cy="429.20799999999997" r="4.2" fill="#1c1a17"/>
+<rect x="372.0" y="434.2" width="248.0" height="20.3" rx="3" fill="none" stroke="none" stroke-width="0.8"/>
+<text x="377.0" y="447.1" font-size="8.6" text-anchor="start" fill="#7a1f1f"><tspan>résidu : physiologie d’Alphonse</tspan></text>
+<line x1="20.0" y1="456.5" x2="620.0" y2="456.5" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="170.0" y1="36.0" x2="170.0" y2="456.5" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="369.0" y1="36.0" x2="369.0" y2="456.5" stroke="#b3a89c" stroke-width="0.5"/>
+<rect x="20.0" y="12.0" width="600.0" height="444.5" rx="2" fill="none" stroke="#1c1a17" stroke-width="0.8"/>
+<circle cx="25" cy="469.52799999999996" r="4.2" fill="#1c1a17"/>
+<text x="34.0" y="472.5" font-size="9.4" text-anchor="start" fill="#1c1a17" ><tspan>résout</tspan></text>
+<circle cx="83.4002" cy="469.52799999999996" r="4.2" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/><path d="M83.4002,465.328 A4.2,4.2 0 0 1 83.4002,473.72799999999995 z" fill="#1c1a17"/>
+<text x="92.4" y="472.5" font-size="9.4" text-anchor="start" fill="#1c1a17" ><tspan>résout au sens probable</tspan></text>
+<circle cx="202.87220000000002" cy="469.52799999999996" r="4" fill="#ffffff" stroke="#5f5a55" stroke-width="1.2"/>
+<text x="211.9" y="472.5" font-size="9.4" text-anchor="start" fill="#1c1a17" ><tspan>déplace</tspan></text>
+<circle cx="265.6716" cy="469.52799999999996" r="4.2" fill="#ffffff" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="274.7" y="472.5" font-size="9.4" text-anchor="start" fill="#1c1a17" ><tspan>difficulté résiduelle</tspan></text>
+<circle cx="369.2446" cy="468.52799999999996" r="2.2" fill="#7a1f1f"/>
+<text x="376.2" y="472.5" font-size="9.4" text-anchor="start" fill="#1c1a17" ><tspan>avec résidu</tspan></text>
+<text x="20.0" y="488.6" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Petit point gris : verdict partagé (ch. 4 : résout pour la santé, déplace pour la liberté). Aucun verdict</tspan><tspan font-style="italic"> contourne</tspan><tspan>. Les verdicts sont ceux des tableaux de chaque chapitre, récapitulés au</tspan></text>
+<text x="20.0" y="499.9" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>§ 13.2.</tspan></text>
+</svg>
