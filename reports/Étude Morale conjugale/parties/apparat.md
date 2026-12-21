@@ -292,7 +292,7 @@ Dominikus Lindner, *Der usus matrimonii. Eine Untersuchung über seine sittliche
 
 BnF, notice d'autorité Guérard des Lauriers. [L] (12).
 
-moralsofthechurch.com — index de repérage, non cité comme source (0) ; mais les ch. 5 et 9 y lisent une traduction anglaise (Bucceroni, *Enchiridion morale* ; supplique de 1842) [P], et le ch. 0 y renvoie pour 1847 [P] (divergence entre chapitres) (0, 5, 9).
+moralsofthechurch.com — index de repérage des manuels (traductions anglaises modernes), jamais cité comme original. Quand l'original latin n'était pas accessible, quelques traductions anglaises y ont été lues, toujours sous le statut [P], non collationné : supplique de Bouvier (1842) et réponse de 1847, d'après Bucceroni, *Enchiridion morale* (ch. 0, 4, 5, 9).
 
 ### XI. Guérard des Lauriers
 
