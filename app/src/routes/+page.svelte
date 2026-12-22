@@ -16,6 +16,7 @@
 	import { occurrenceDu } from '#lib/pratiques.ts';
 	import type { Coche, Fait, FetePerso, NoteJour, Rang } from '#lib/types.ts';
 	import Icone from '#lib/design/Icone.svelte';
+	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
 	import { actionsDeGraces } from '#lib/anniversaires.ts';
@@ -552,6 +553,7 @@
 				<span class="pc">Martyrologe</span>
 				<span class="etiquette">{jour.martyrologe.length} éloge{jour.martyrologe.length > 1 ? 's' : ''} · les saints de ce jour</span>
 			</summary>
+			<SaintDuJour {date} {jour} />
 			{#each jour.martyrologe as m, i (i)}
 				{@const inv = invocation(m.texte)}
 				{@const la = invocationLatine(m.texte_la)?.texte ?? nomLatin(m.texte_la)}

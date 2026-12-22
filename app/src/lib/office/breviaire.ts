@@ -46,6 +46,24 @@ export function jourDuBreviaire(c: CommunsBreviaire, j: FichierJour): JourBrevia
 	return { date: j.date, office: j.office, corps };
 }
 
+/**
+ * L'oraison du jour, telle que Laudes la donne (paragraphe « ### Oratio », après « Orémus. »), conclusion comprise ; sans
+ * les versets « Dómine, exáudi » ni les commémoraisons. Un jour de fête d'un saint, c'est la collecte de sa messe : les
+ * rubriques font dire à l'office l'oraison de la messe du jour (noms des communs déjà remplis par Divinum Officium).
+ */
+export function oraisonDe(c: CommunsBreviaire, j: FichierJour): string | null {
+	const laudes = j.heures[1] ?? [];
+	for (const r of laudes) {
+		const p = paragraphe(c, j, r);
+		if (!p.startsWith('### Oratio')) continue;
+		const lignes = p.split('\n');
+		const i = lignes.findIndex((l) => /^Or[ée]mus\.?$/u.test(l.trim()));
+		const corps = lignes.slice(i >= 0 ? i + 1 : 1).filter((l) => l.trim() && !/omittitur/u.test(l));
+		return corps.length ? corps.join('\n') : null;
+	}
+	return null;
+}
+
 const dossier = (annee: number) => `/data/office/breviaire/${annee}-${annee + 1}`;
 const communs = new Map<number, Promise<CommunsBreviaire | null>>();
 const lire = <T>(url: string, fetchFn: typeof fetch) =>
@@ -73,6 +91,18 @@ export async function breviaireDuJour(date: string, fetchFn: typeof fetch = fetc
 		if (!c || date < c.jours.debut || date > c.jours.fin) continue;
 		const j = await lire<FichierJour>(`${dossier(annee)}/${date.slice(5)}.json`, fetchFn);
 		return j ? jourDuBreviaire(c, j) : null;
+	}
+	return null;
+}
+
+/** L'oraison du jour (AAAA-MM-JJ) prise à Laudes, ou null hors des années calculées. */
+export async function oraisonDuJour(date: string, fetchFn: typeof fetch = fetch): Promise<string | null> {
+	if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
+	for (const annee of ANNEES_CALCULEES) {
+		const c = await chargerCommuns(annee, fetchFn);
+		if (!c || date < c.jours.debut || date > c.jours.fin) continue;
+		const j = await lire<FichierJour>(`${dossier(annee)}/${date.slice(5)}.json`, fetchFn);
+		return j ? oraisonDe(c, j) : null;
 	}
 	return null;
 }

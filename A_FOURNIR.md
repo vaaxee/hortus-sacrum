@@ -186,7 +186,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   de l'utilisateur du 22 nov. : **Fillion 1917 pour les psaumes, Hugueny (Labergerie, 1934/1947) pour tout le reste**.
   Psautier de Fillion **complet** (`data/office/breviaire-fr/psautier-fillion.json`, non branché, 27 nov.) :
   150 psaumes et 17 cantiques ; Fillion n'imprime pas le symbole *Quicumque* (Prime du dimanche) : à prendre chez
-  Hugueny avec le reste de l'office. Hugueny :
+  Hugueny avec le reste de l'office. **Oraison de la messe du saint du jour** (22 déc.) : affichée en latin seul (page du
+  saint et Martyrologe) ; sa traduction viendra d'Hugueny, Propre des saints. Hugueny :
   rien de transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org** : à chercher sur liberius.net (Bibliothèque Saint
   Libère). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
