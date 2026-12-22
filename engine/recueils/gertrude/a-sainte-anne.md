@@ -1,0 +1,1 @@
+Je vous salue, pleine de grâce, le Seigneur est avec vous : que votre grâce soit avec moi, vous êtes bénie entre les femmes, et bénie soit sainte Anne votre Mère, de laquelle vous êtes née immaculée ; et de vous, ô Vierge, est né Jésus-Christ, Fils du Dieu vivant. Ainsi soit-il.

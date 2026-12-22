@@ -1,6 +1,8 @@
 /**
- * Prière de sainte Gertrude au saint du jour, selon sa catégorie (P. Denis, « Prières de sainte Gertrude », p. 234-242 ;
- * SPEC § 11) : martyr, confesseur, vierge et martyre, vierge ; à défaut, « Au Saint ou à la Sainte dont on célèbre la fête ».
+ * Prière de sainte Gertrude au saint du jour (P. Denis, « Prières de sainte Gertrude », VIIe partie ; SPEC § 11) : la
+ * prière propre du saint quand le livre en donne une (p. 223-231 : saint Michel, l'ange gardien, saint Jean, saint Benoît,
+ * sainte Anne, sainte Madeleine, sainte Gertrude) ; sinon selon sa catégorie (p. 234-242) : martyr, confesseur, vierge
+ * et martyre, vierge ; à défaut, « Au Saint ou à la Sainte dont on célèbre la fête ».
  * Le « N... » de la prière reçoit le nom du saint, tiré de l'office du calendrier (« S. André, Apôtre » → « André »).
  */
 
@@ -33,9 +35,22 @@ export function feteDeSaints(office: string): boolean {
 	return /(^|\s)(S\.|Ss\.|SS\.|Ste|Stes|[Ss]aints?|Martyrs)(\s|$)/u.test(office);
 }
 
+/** Fêtes dont le livre donne une prière propre (titre de l'office au calendrier → prière). */
+export const PRIERES_PROPRES: [RegExp, string][] = [
+	[/^(Dédicace de S\. Michel Archange|L’Apparition de S\. Michel Archange)$/u, 'gertrude:a-saint-michel'],
+	[/^Les Saints Anges gardiens$/u, 'gertrude:a-l-ange-gardien'],
+	[/^(S\. Jean, Apôtre et Évangéliste|Octave de saint Jean, Apôtre et Évangéliste)$/u, 'gertrude:a-saint-jean-evangeliste'],
+	[/^S\. Benoît, Abbé$/u, 'gertrude:a-saint-benoit'],
+	[/^Ste Anne, Mère de la Bienheureuse Vierge Marie$/u, 'gertrude:a-sainte-anne'],
+	[/^Ste Marie-Madeleine, pénitente$/u, 'gertrude:a-sainte-marie-madeleine'],
+	[/^Ste Gertrude, Vierge$/u, 'gertrude:demande-par-sainte-gertrude']
+];
+
 /** La prière de sainte Gertrude qui convient au saint de cet office, ou null (fête du Seigneur, de la sainte Vierge…). */
 export function priereDuSaint(office: string, estFeteSanctorale: boolean): PriereDuSaint | null {
 	if (!estFeteSanctorale) return null;
+	const propre = PRIERES_PROPRES.find(([r]) => r.test(office.trim()));
+	if (propre) return { id: propre[1], nom: '' };
 	const generique = { id: 'gertrude:saint-du-jour', nom: '' };
 	const a = analyser(office);
 	if (!a) return feteDeSaints(office) ? generique : null;

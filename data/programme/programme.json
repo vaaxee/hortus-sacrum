@@ -1166,8 +1166,8 @@
     {
       "id": "prog:devotion-mardi",
       "titre": "Dévotion du mardi : les saints Anges",
-      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json)"},
-      "revision": 4,
+      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json) ; le jour de S. Benoît ou de Ste Gertrude, leur prière est dite au saint du jour, la roue donne l'invocation de tous les Saints (22 déc. 2026)"},
+      "revision": 5,
       "quand": {
         "jours_semaine": [2]
       },
@@ -1196,15 +1196,26 @@
           },
           {
             "texte": {
-              "selon": "rotation",
-              "roue": "roue:gertrude-2",
-              "unite": "semaine",
-              "parmi": [
+              "selon": "quand",
+              "cas": [
+                {
+                  "quand": {
+                    "office": "^(S\\. Benoît, Abbé|Ste Gertrude, Vierge)$"
+                  },
+                  "texte": "gertrude:invocation-tous-les-saints"
+                }
+              ],
+              "sinon": {
+                "selon": "rotation",
+                "roue": "roue:gertrude-2",
+                "unite": "semaine",
+                "parmi": [
                   "gertrude:invocation-tous-les-saints",
                   "gertrude:a-saint-benoit",
                   "gertrude:demande-par-sainte-gertrude",
                   "gertrude:actions-de-graces-sainte-mechtilde"
-              ]
+                ]
+              }
             }
           },
           {

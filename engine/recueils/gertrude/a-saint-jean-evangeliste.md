@@ -1,0 +1,3 @@
+*Saint Jean fut le patron spécial de sainte Gertrude : Jésus le lui avait assigné, l'engageant à réciter chaque jour un Pater en son honneur, en lui rappelant sa fidélité, etc., comme suit : L. 4, c. 4.*
+
+O bienheureux Evangéliste saint Jean, je vous rappelle cette affectueuse et très-douce fidélité que vous avez éprouvée dans votre cœur, lorsque Jésus vous a enseigné, ainsi qu'aux autres Apôtres, l'oraison dominicale, et je vous prie de daigner m'obtenir la grâce de mériter de lui rester toujours fidèlement attaché, avec une persévérance assurée jusqu'à la fin de ma vie. Ainsi soit-il. *Notre Père qui êtes aux cieux*, etc.

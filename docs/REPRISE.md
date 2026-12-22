@@ -142,6 +142,13 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
   S. Paul », « Les Saints Innocents ») : prière générale ; toujours rien pour les fêtes du Seigneur, de la sainte Vierge,
   de la Croix, des anges, les dédicaces, la Toussaint, les défunts et les vigiles.
 - E2E : `tests/e2e/saint-du-jour.spec.ts`.
+- **Prières propres** (demande du 22 déc.) : le livre de Denis (VIIe partie, p. 223-231) donne une prière propre à
+  saint Michel (29 sept., 8 mai), l'ange gardien (2 oct.), saint Jean (27 déc. et son octave), saint Benoît, sainte
+  Anne, sainte Madeleine et sainte Gertrude (la « Demande à Jésus-Christ par les mérites de sainte Gertrude ») : elles
+  remplacent la prière par catégorie ce jour-là (`PRIERES_PROPRES`). Cinq transcrites le 22 déc. (scan archive.org
+  de la même 11e édition), avec la prière à sainte Gertrude dans la tentation (bibliothèque). Saint Benoît et sainte
+  Gertrude étaient déjà dans la roue `roue:gertrude-2` du mardi : ces deux jours, la roue donne l'invocation de tous les
+  Saints (`prog:devotion-mardi`, révision 5), testé sur chaque cran de la roue (`journee.test.ts`).
 
 ## Reste à faire
 

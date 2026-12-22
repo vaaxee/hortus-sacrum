@@ -1,8 +1,10 @@
 /** Inventaire du programme : tous les textes qu'il peut donner, sans calculer de journée. */
+import { PRIERES_PROPRES } from '../gertrude.ts';
 import type { Choix, Programme, Section } from './types.ts';
 
-/** Les cinq prières de sainte Gertrude au saint du jour (gertrude.ts). */
+/** Les prières de sainte Gertrude au saint du jour (gertrude.ts) : par catégorie, et propres à quelques fêtes. */
 const GERTRUDE = [
+	...new Set(PRIERES_PROPRES.map(([, id]) => id)),
 	'gertrude:a-une-vierge',
 	'gertrude:a-une-vierge-et-martyre',
 	'gertrude:a-un-martyr',

@@ -39,3 +39,13 @@ test('la page du saint donne l’oraison de la messe avant la prière de sainte 
 	const [yo, yg] = await Promise.all([oraison.boundingBox(), gertrude.boundingBox()]);
 	expect(yo!.y).toBeLessThan(yg!.y);
 });
+
+test('29 septembre : la prière propre à saint Michel, tirée du livre de sainte Gertrude', async ({ page }) => {
+	await page.goto('/?date=2027-09-29');
+	await page.waitForLoadState('networkidle');
+	const martyrologe = page.locator('details.martyrologe');
+	await martyrologe.locator(':scope > summary').click();
+	const saint = martyrologe.getByRole('region', { name: 'Le saint du jour' });
+	await saint.locator('summary', { hasText: 'Prière de sainte Gertrude' }).click();
+	await expect(saint).toContainText('Je vous salue, Prince très-glorieux, Archange saint Michel.');
+});

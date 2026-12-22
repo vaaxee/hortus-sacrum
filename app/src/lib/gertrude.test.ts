@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { avecLeNom, priereDuSaint } from './gertrude.ts';
+import { readFileSync } from 'node:fs';
+import { avecLeNom, PRIERES_PROPRES, priereDuSaint } from './gertrude.ts';
 
 describe('prière de sainte Gertrude au saint du jour', () => {
 	it('choisit la prière selon la catégorie', () => {
@@ -26,8 +27,6 @@ describe('prière de sainte Gertrude au saint du jour', () => {
 		])
 			expect(priereDuSaint(o, true)?.id, o).toBe('gertrude:saint-du-jour');
 		for (const o of [
-			'Dédicace de S. Michel Archange',
-			'Les Saints Anges gardiens',
 			'Dédicace des Basiliques des Ss. Pierre et Paul',
 			'Vigile de S. Jacques, Apôtre',
 			'Toussaint',
@@ -47,5 +46,40 @@ describe('prière de sainte Gertrude au saint du jour', () => {
 		expect(avecLeNom('Je vous salue, saint N..., illustre Confesseur', 'François-Xavier')).toBe(
 			'Je vous salue, saint François-Xavier, illustre Confesseur'
 		);
+	});
+	it('la prière propre quand le livre en donne une', () => {
+		const cas: [string, string][] = [
+			['Dédicace de S. Michel Archange', 'gertrude:a-saint-michel'],
+			['L’Apparition de S. Michel Archange', 'gertrude:a-saint-michel'],
+			['Les Saints Anges gardiens', 'gertrude:a-l-ange-gardien'],
+			['S. Jean, Apôtre et Évangéliste', 'gertrude:a-saint-jean-evangeliste'],
+			['S. Benoît, Abbé', 'gertrude:a-saint-benoit'],
+			['Ste Anne, Mère de la Bienheureuse Vierge Marie', 'gertrude:a-sainte-anne'],
+			['Ste Marie-Madeleine, pénitente', 'gertrude:a-sainte-marie-madeleine'],
+			['Ste Gertrude, Vierge', 'gertrude:demande-par-sainte-gertrude']
+		];
+		for (const [o, id] of cas) expect(priereDuSaint(o, true), o).toEqual({ id, nom: '' });
+		// Ste Marie-Madeleine de Pazzi n'est pas la pénitente
+		expect(priereDuSaint('Ste Marie-Madeleine de Pazzi, Vierge', true)?.id).toBe('gertrude:a-une-vierge');
+		expect(priereDuSaint('S. Benoît, Abbé', false)).toBeNull();
+	});
+
+	it('chaque fête propre existe au calendrier, et chaque prière propre dans les textes', () => {
+		// toutes les années livrées : une fête peut manquer une année (S. Benoît, dimanche de la Passion 2027)
+		const cal = ['2025-2026', '2026-2027', '2027-2028', '2028-2029', '2029-2030', '2030-2031'].flatMap(
+			(a) => JSON.parse(readFileSync(new URL(`../../../data/calendar/${a}.json`, import.meta.url), 'utf-8')) as { office: string }[]
+		);
+		const ids = new Set(
+			(
+				JSON.parse(readFileSync(new URL('../../../data/prieres/sources.json', import.meta.url), 'utf-8')) as { pieces: { id: string }[] }
+			).pieces.map((p) => p.id)
+		);
+		for (const [r, id] of PRIERES_PROPRES) {
+			expect(
+				cal.some((j) => r.test(j.office)),
+				String(r)
+			).toBe(true);
+			expect(ids.has(id), id).toBe(true);
+		}
 	});
 });
