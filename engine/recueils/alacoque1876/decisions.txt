@@ -25,3 +25,13 @@ et mis au masculin) : à la sainte Vierge 51 % (samedi) ; acte de contrition 55 
 amende honorable 31 % ; aspirations pour la communion 62 % (exercice pour la messe, dimanche) ; consécration 16 % ;
 oraison au sacré Cœur 21 % ; trente-trois salutations 20 %. Aucune pièce entière : le Petit bréviaire en tire des
 extraits, coupés et recomposés. Les sept pièces sont gardées entières, dans la bibliothèque seulement.
+
+Masculin (décision de l'utilisateur du 22 déc. 2026, réponse « oui » à la question posée dans la PR #198) : même méthode
+que pour le Petit bréviaire (engine/recueils/breviaire_sc/masculin.py, 2 déc.). Texte imprimé gardé dans corps_source ;
+35 règles dans inserer.py (REGLES), chacune vérifiée sur le texte imprimé. Changé : ce qui désigne la personne qui prie
+(participes et adjectifs, « pécheresse » → « pécheur », « criminelle » → « criminel », « Celle que vous aimez » →
+« Celui ») et, dans les deux consécrations faites en commun, la communauté (« toutes dévouées » → « tous dévoués »,
+« filles, servantes » → « fils, serviteurs », « constantes », « soutenues »). Note de l'éditeur « Pour rendez-moi
+meilleure » → « meilleur » (glose du mot de la prière). Gardé : ce qui désigne l'âme (« languissante »), la Vierge
+(« Maîtresse et Avocate »), une chose (« la divine colère … irritée », « désordonnées distributions », « image …
+achevée »), « Époux » dit du Christ.
