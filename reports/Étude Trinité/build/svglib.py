@@ -22,6 +22,13 @@ GREY = "#5f5a55"
 RULE = "#b3a89c"
 FONT = "'EB Garamond', 'DejaVu Serif', Georgia, serif"
 
+# Largeurs des signes logiques absents d'EB Garamond : rendus par la police de
+# repli (DejaVu Serif), métriques relevées dans DejaVuSerif.ttf.
+MATH = {'≐': 0.838, '≡': 0.838, '→': 0.838, '⇒': 0.838, '∀': 0.604, '∃': 0.542, '∧': 0.732,
+        '∨': 0.732, '⊢': 0.86, '⊬': 0.86, '⊥': 0.94, '∈': 0.74, '∉': 0.74, '≠': 0.838, '↛': 0.838,
+        '⊆': 0.838, '⟨': 0.39, '⟩': 0.39, '₁': 0.401, '₂': 0.401, '₃': 0.401, '⇔': 0.838,
+        '↔': 0.838, '∘': 0.49, '⊨': 0.86}
+
 MARKS = {"*": "it", "¤": "b", "~": "red", "^": "sc"}
 NBSP = "\u00a0"
 NNBSP = "\u202f"
@@ -71,7 +78,7 @@ def run_width(text, style, size):
         if "sc" in style and c.islower():
             w += table.get(c.upper(), 0.6) * 0.78
         else:
-            w += table.get(c, 0.25 if c in (NBSP, NNBSP) else 0.55)
+            w += table.get(c, 0.25 if c in (NBSP, NNBSP) else MATH.get(c, 0.55))
     if "sc" in style:
         w += 0.04 * len(text)  # léger interlettrage des petites capitales
     return w * size

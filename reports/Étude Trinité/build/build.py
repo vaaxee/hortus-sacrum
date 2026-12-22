@@ -60,6 +60,12 @@ LEGENDES = {
     "gdl_sacrifice": "Le sacrifice offert à la Trinité selon Guérard des Lauriers (« L’Immaculée-Conception, "
                      "clé des privilèges de Marie », <i>Revue thomiste</i> 55, 1955 ; <i>Breve esame critico</i>, "
                      "1969 ; « Marie est co-Rédemptrice », 1974).",
+    "formalisation_structure": "Planche I. Formalisation de la thèse : des articles de foi (Tolède XI, "
+                               "Latran IV, Florence) au nombre des Personnes, des relations et des notions ; "
+                               "matrice de l’identité et de la distinction. Notation de l’étude.",
+    "formalisation_logique": "Planche II. Formalisation de la thèse : l’axiome d’identité comparée en forme, "
+                             "les prémisses rationnelles des objections, le statut de la défense et l’échelle "
+                             "des verdicts. Notation de l’étude.",
 }
 NOMS_LIBRES = {  # libellé de renvoi lorsque le schéma n'a pas (encore) de figure numérotée
     "distinctions": "le schéma des distinctions",

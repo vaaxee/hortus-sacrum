@@ -15,6 +15,8 @@ import sys
 from svglib import (GREY, INK, PAPER, RED, ROSE, RULE, block, label, line, para, path,
                     rect, svg, text, width)
 
+from schemas_formel import formalisation_logique, formalisation_structure
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), "schemas")
 W = 640
@@ -999,7 +1001,8 @@ def gdl_sacrifice():
 
 SCHEMAS = {f.__name__: f for f in (processions, distinctions, axiome, triangle, perfection, auriol,
                                        objections, ecoles, aseite, regles_exegetiques,
-                                       gdl_ternaire, gdl_sacrifice)}
+                                       gdl_ternaire, gdl_sacrifice,
+                                       formalisation_structure, formalisation_logique)}
 
 
 def main(names):

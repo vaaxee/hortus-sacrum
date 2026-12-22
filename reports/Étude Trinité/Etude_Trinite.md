@@ -3674,6 +3674,449 @@ Sur ces principes, les écoles s'accordent. Même sur la perfection relative, c'
 
 Le rapport des principes aux objections peut donc se dire en une phrase : chaque objection repose sur un des cinq gestes énumérés en tête de cette section, et chaque principe défait un geste. Compter en Dieu comme on compte des choses, le premier l'interdit ; tenir la relation pour un accident entre termes constitués, le deuxième le corrige ; penser l'origine comme une production, le troisième ; supposer une essence neutre qui agirait ou que les Personnes diviseraient, le quatrième ; lire l'Écriture sans règle, le cinquième. Ce qui reste après ces corrections n'est plus une objection, mais une question : comment l'unique réalité divine est-elle identique à des termes opposés ?
 
+Cet ordre peut se mettre en forme, et les deux planches qui suivent le font. Elles sont un instrument de lecture que l'étude se donne ; aucun des auteurs lus n'écrit en symboles, et nul ne doit prendre la notation pour une thèse de plus. Mais la logique a ici un office précis : elle oblige à dire quelles prémisses on emploie, et elle fait voir d'un coup d'œil où une inférence se rompt. Quelques mots suffisent à la lire. Un *axiome* est une proposition que l'on pose sans la démontrer : ici, chaque axiome est un texte du magistère ou de saint Thomas déjà cité, et la planche le donne en regard. Un *graphe* est un ensemble de points reliés par des flèches ; la flèche *x* → *y* se lit « *y* procède de *x* ». Une relation est *transitive* quand, liant *a* à *b* et *b* à *c*, elle lie aussi *a* à *c* ; elle est une *équivalence* quand elle est de plus réflexive et symétrique, comme l'égalité.
+
+La première planche part de sept axiomes (A0-A6) et en tire, *ex suppositione fidei*, le nombre des Personnes. La règle de Florence (A3) veut que deux Personnes distinctes soient toujours liées par une origine ; trois points liés deux à deux admettent huit orientations ; deux sont circulaires et n'ont pas de point sans principe, ce que le Père doit être (A4) ; des six autres, une seule laisse au Fils de tout tenir du Père : l'ordre P → F → S. On voit alors naître, comme d'eux-mêmes, les quatre relations, les cinq notions et les trois Personnes du schéma des processions (ch. 0), et l'on voit pourquoi la spiration active, commune au Père et au Fils, ne fait pas de quatrième Personne : elle n'est opposée ni à l'un ni à l'autre. Que la procession de l'Esprit à partir du Fils soit la seule issue laissée par la règle de Florence est une glose de l'étude, que la planche signale comme telle. La matrice qui termine la planche montre le nœud de toute la matière : l'identité réelle (≐) n'y est pas transitive. L'essence est réellement identique au Père et au Fils, qui sont réellement distincts ; la spiration active l'est de même. C'est la même figure, en deux colonnes, que la « relation, opposition dans l'identité » de Guérard des Lauriers.
+
+La seconde planche prend les objections dans leur forme. Toute objection prétend une dérivation qui, des articles de foi (Φ) et de quelques principes de raison (Π), conduirait à la contradiction (⊥). L'axiome *quae sunt eadem uni tertio* y devient un schéma d'inférence, valide si et seulement si la relation employée est une équivalence ; les trois manières de le recevoir (restreindre la relation, restreindre le tiers, garder l'axiome et lire sa conclusion) y sont rangées sous leurs auteurs. Les autres prémisses (substitution, dénombrement, distinction, origine, action) y sont prises une à une, avec ce qu'elles ont de valide et ce que l'objection y ajoute. La dernière bande dit le statut de la défense : la raison ne démontre pas la Trinité, ni son impossibilité, ni sa possibilité positive ; elle répond à chaque argument proposé en montrant la prémisse qui ne vaut pas. Ainsi la forme confirme le bilan : aucune objection ne conclut ; il reste le *comment*, qui n'est pas une contradiction, mais un mystère.
+
+
+```{=html}
+<figure class="schema" id="fig-12"><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 944" role="img" aria-labelledby="formalisation_structure12-t formalisation_structure12-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-formalisation_structure">
+<title id="formalisation_structure12-t">Planche I — Des articles de foi au nombre trois</title>
+<desc id="formalisation_structure12-d">Formalisation : langage et axiomes tirés du magistère ; dérivation du graphe d'origine P → F → S parmi les huit orientations possibles ; dénombrement des relations, notions et Personnes ; matrice d'identité et de distinction.</desc>
+
+<defs>
+  <marker id="formalisation_structure12-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="formalisation_structure12-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="944" fill="#ffffff"/>
+<rect x="20.0" y="10.0" width="600.0" height="56.5" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="320.0" y="29.4" font-size="13.5" text-anchor="middle" fill="#1c1a17"><tspan font-variant="small-caps" letter-spacing="0.04em">Planche I — Des articles de foi au nombre trois</tspan></text>
+<text x="320.0" y="44.8" font-size="9.4" text-anchor="middle" fill="#5f5a55"><tspan>Formalisation de l’étude : les symboles sont un instrument de lecture, non une thèse des auteurs ; chaque axiome est un texte déjà cité, chaque dérivation une glose</tspan></text>
+<text x="320.0" y="56.9" font-size="9.4" text-anchor="middle" fill="#5f5a55"><tspan>de l’étude.</tspan></text>
+<text x="20.0" y="86.5" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">I. Langage et axiomes</tspan></text>
+<line x1="20.0" y1="91.5" x2="620.0" y2="91.5" stroke="#7a1f1f" stroke-width="0.6"/>
+<text x="20.0" y="113.7" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Langage</tspan></text>
+<text x="95.0" y="113.7" font-size="10" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">E</tspan><tspan> : l’essence (</tspan><tspan font-style="italic">illa res</tspan><tspan>) ; P, F, S : les Personnes ;</tspan><tspan font-style="italic"> x</tspan><tspan> ≐</tspan><tspan font-style="italic"> y</tspan><tspan> : identité réelle (</tspan><tspan font-style="italic">secundum rem</tspan><tspan>) ;</tspan><tspan font-style="italic"> x</tspan><tspan> ≡</tspan><tspan font-style="italic"> y</tspan><tspan> : identité adéquate (</tspan><tspan font-style="italic">re et ratione</tspan><tspan>) ;</tspan><tspan font-style="italic"> x</tspan><tspan> →</tspan><tspan font-style="italic"> y</tspan><tspan> : « </tspan><tspan font-style="italic">y</tspan></text>
+<text x="95.0" y="126.5" font-size="10" text-anchor="start" fill="#1c1a17"><tspan>procède de</tspan><tspan font-style="italic"> x</tspan><tspan> » ; Opp(</tspan><tspan font-style="italic">x</tspan><tspan>,</tspan><tspan font-style="italic"> y</tspan><tspan>) ⇔</tspan><tspan font-style="italic"> x</tspan><tspan> →</tspan><tspan font-style="italic"> y</tspan><tspan> ∨</tspan><tspan font-style="italic"> y</tspan><tspan> →</tspan><tspan font-style="italic"> x</tspan><tspan> (opposition relative d’origine).</tspan></text>
+<line x1="20.0" y1="133.3" x2="620.0" y2="133.3" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="146.0" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">A0</tspan></text>
+<text x="58.0" y="146.0" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan>P ≠ F ∧ F ≠ S ∧ P ≠ S</tspan></text>
+<text x="246.0" y="145.0" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Florence, DS 1332 : Sabellius condamné pour avoir supprimé « </tspan><tspan font-style="italic">ipsarum distinctionem realem</tspan><tspan> ».</tspan></text>
+<line x1="20.0" y1="151.9" x2="620.0" y2="151.9" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="164.6" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">A1</tspan></text>
+<text x="58.0" y="164.6" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan>∀</tspan><tspan font-style="italic">x</tspan><tspan> ∈ {P, F, S} :</tspan><tspan font-style="italic"> x</tspan><tspan> ≐</tspan><tspan font-style="italic"> E</tspan></text>
+<text x="246.0" y="163.6" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Latran IV, DS 804 : « </tspan><tspan font-style="italic">quaelibet trium personarum est illa res</tspan><tspan> ».</tspan></text>
+<line x1="20.0" y1="170.5" x2="620.0" y2="170.5" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="183.2" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">A2</tspan></text>
+<text x="58.0" y="183.2" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan>¬(</tspan><tspan font-style="italic">E</tspan><tspan> →</tspan><tspan font-style="italic"> x</tspan><tspan>) ∧ ¬(</tspan><tspan font-style="italic">x</tspan><tspan> →</tspan><tspan font-style="italic"> E</tspan><tspan>)</tspan></text>
+<text x="246.0" y="182.2" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Latran IV, DS 804-805 : « </tspan><tspan font-style="italic">illa res non est generans, neque genita, nec procedens</tspan><tspan> ».</tspan></text>
+<line x1="20.0" y1="189.1" x2="620.0" y2="189.1" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="201.8" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">A3</tspan></text>
+<text x="58.0" y="201.8" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan>¬Opp(</tspan><tspan font-style="italic">x</tspan><tspan>,</tspan><tspan font-style="italic"> y</tspan><tspan>) ⇒</tspan><tspan font-style="italic"> x</tspan><tspan> =</tspan><tspan font-style="italic"> y</tspan></text>
+<text x="246.0" y="200.8" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Florence, DS 1330 : « </tspan><tspan font-style="italic">omniaque sunt unum, ubi non obviat relationis oppositio</tspan><tspan> » (règle de foi ;</tspan></text>
+<text x="246.0" y="212.8" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>contraposée : toute distinction est une opposition d’origine).</tspan></text>
+<line x1="20.0" y1="218.4" x2="620.0" y2="218.4" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="231.1" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">A4</tspan></text>
+<text x="58.0" y="231.1" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan>¬(</tspan><tspan font-style="italic">y</tspan><tspan> → P) ; F reçoit de P seul</tspan></text>
+<text x="246.0" y="230.1" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Tolède XI, DS 525 : « </tspan><tspan font-style="italic">ipse enim a nullo originem ducit</tspan><tspan> » ; Florence, DS 1331 : P « </tspan><tspan font-style="italic">principium sine</tspan></text>
+<text x="246.0" y="242.1" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">principio</tspan><tspan> », « </tspan><tspan font-style="italic">Filius quidquid est aut habet, habet a Patre</tspan><tspan> ».</tspan></text>
+<line x1="20.0" y1="247.7" x2="620.0" y2="247.7" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="260.4" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">A5</tspan></text>
+<text x="58.0" y="260.4" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan>deux processions, un terme chacune</tspan></text>
+<text x="246.0" y="259.4" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">ST</tspan><tspan> I, q. 27, a. 5 : « </tspan><tspan font-style="italic">non sunt nisi duae, scilicet intelligere et velle</tspan><tspan> » ; ad 3 : « </tspan><tspan font-style="italic">unum verbum perfectum, et</tspan></text>
+<text x="246.0" y="271.4" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">unus amor perfectus</tspan><tspan> ».</tspan></text>
+<line x1="20.0" y1="277.0" x2="620.0" y2="277.0" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="289.7" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">A6</tspan></text>
+<text x="58.0" y="289.7" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan>P → S et F → S par une seule spiration</tspan></text>
+<text x="246.0" y="288.7" font-size="9.4" text-anchor="start" fill="#1c1a17"><tspan>Florence, DS 1300 : « </tspan><tspan font-style="italic">tamquam ab uno principio et unica spiratione</tspan><tspan> ».</tspan></text>
+<line x1="20.0" y1="295.6" x2="620.0" y2="295.6" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="317.6" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">II. Le graphe d’origine : dérivation</tspan></text>
+<line x1="20.0" y1="322.6" x2="620.0" y2="322.6" stroke="#7a1f1f" stroke-width="0.6"/>
+<rect x="20.0" y="331.6" width="600.0" height="40.3" rx="3" fill="#ffffff" stroke="#7a1f1f" stroke-width="0.9"/>
+<text x="27.0" y="348.4" font-size="10.6" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Théorème</tspan><tspan> (</tspan><tspan font-style="italic">ex suppositione fidei</tspan><tspan>). Sous A0-A6, l’origine est l’ordre total P → F → S ; il y a 1 + 2 = 3 Personnes, 4 relations réelles, 5 notions, et ni</tspan></text>
+<text x="27.0" y="362.0" font-size="10.6" text-anchor="start" fill="#1c1a17"><tspan>plus ni moins.</tspan></text>
+<rect x="22.0" y="383.9" width="58.0" height="48.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="33.8" y1="417.8" x2="47.6" y2="397.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="68.2" y1="417.8" x2="54.4" y2="397.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="66.0" y1="421.9" x2="37.0" y2="421.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<text x="51.0" y="396.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="31.0" y="425.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="71.0" y="425.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<rect x="84.0" y="383.9" width="58.0" height="48.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="110.2" y1="397.1" x2="96.4" y2="417.0" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="130.2" y1="417.8" x2="116.4" y2="397.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="128.0" y1="421.9" x2="99.0" y2="421.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<text x="113.0" y="396.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="93.0" y="425.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="133.0" y="425.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<rect x="146.0" y="383.9" width="58.0" height="48.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="157.8" y1="417.8" x2="171.6" y2="397.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="177.8" y1="397.1" x2="191.6" y2="417.0" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="190.0" y1="421.9" x2="161.0" y2="421.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<text x="175.0" y="396.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="155.0" y="425.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="195.0" y="425.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<line x1="149.0" y1="386.9" x2="201.0" y2="428.9" stroke="#7a1f1f" stroke-width="1.1"/>
+<line x1="201.0" y1="386.9" x2="149.0" y2="428.9" stroke="#7a1f1f" stroke-width="1.1"/>
+<rect x="208.0" y="383.9" width="58.0" height="48.0" rx="3" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="234.2" y1="397.1" x2="220.4" y2="417.0" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="239.8" y1="397.1" x2="253.6" y2="417.0" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="252.0" y1="421.9" x2="223.0" y2="421.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<text x="237.0" y="396.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="217.0" y="425.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="257.0" y="425.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<rect x="22.0" y="437.9" width="58.0" height="48.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="33.8" y1="471.8" x2="47.6" y2="451.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="68.2" y1="471.8" x2="54.4" y2="451.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="36.0" y1="475.9" x2="65.0" y2="475.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<text x="51.0" y="450.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="31.0" y="479.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="71.0" y="479.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<rect x="84.0" y="437.9" width="58.0" height="48.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="110.2" y1="451.1" x2="96.4" y2="471.0" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="130.2" y1="471.8" x2="116.4" y2="451.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="98.0" y1="475.9" x2="127.0" y2="475.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<text x="113.0" y="450.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="93.0" y="479.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="133.0" y="479.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<line x1="87.0" y1="440.9" x2="139.0" y2="482.9" stroke="#7a1f1f" stroke-width="1.1"/>
+<line x1="139.0" y1="440.9" x2="87.0" y2="482.9" stroke="#7a1f1f" stroke-width="1.1"/>
+<rect x="146.0" y="437.9" width="58.0" height="48.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<line x1="157.8" y1="471.8" x2="171.6" y2="451.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="177.8" y1="451.1" x2="191.6" y2="471.0" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="160.0" y1="475.9" x2="189.0" y2="475.9" stroke="#5f5a55" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<text x="175.0" y="450.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="155.0" y="479.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="195.0" y="479.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<rect x="208.0" y="437.9" width="58.0" height="48.0" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.9"/>
+<line x1="234.2" y1="451.1" x2="220.4" y2="471.0" stroke="#1c1a17" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="239.8" y1="451.1" x2="253.6" y2="471.0" stroke="#1c1a17" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="222.0" y1="475.9" x2="251.0" y2="475.9" stroke="#1c1a17" stroke-width="0.7" marker-end="url(#formalisation_structure12-a)"/>
+<text x="237.0" y="450.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="217.0" y="479.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="257.0" y="479.1" font-size="8.5" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<text x="22.0" y="504.4" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan fill="#7a1f1f">(1)</tspan><tspan> A0 et A3 : deux Personnes distinctes sont toujours reliées par une</tspan></text>
+<text x="22.0" y="516.2" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>origine ; le graphe est une orientation complète de trois sommets : 2³</tspan></text>
+<text x="22.0" y="528.0" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>= 8 cas.</tspan></text>
+<text x="22.0" y="542.0" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan fill="#7a1f1f">(2)</tspan><tspan> A4 (</tspan><tspan font-style="italic">a nullo</tspan><tspan>) : P est source. Les 2 orientations cycliques (barrées)</tspan></text>
+<text x="22.0" y="553.8" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>n’ont pas de source ; des 6 ordres totaux, 2 ont P pour source (fond</tspan></text>
+<text x="22.0" y="565.5" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>crème).</tspan></text>
+<text x="22.0" y="579.6" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan fill="#7a1f1f">(3)</tspan><tspan> A4 (</tspan><tspan font-style="italic">habet a Patre</tspan><tspan>) exclut S → F ; A3 exige une origine entre F et</tspan></text>
+<text x="22.0" y="591.4" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>S : donc F → S (case rouge). Le</tspan><tspan font-style="italic"> Filioque</tspan><tspan>, que Florence définit (DS</tspan></text>
+<text x="22.0" y="603.1" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>1300), est ici la seule issue (glose de l’étude).</tspan></text>
+<text x="22.0" y="617.2" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan fill="#7a1f1f">(4)</tspan><tspan> A5 : un principe sans principe et un terme par procession ; un</tspan></text>
+<text x="22.0" y="629.0" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>quatrième sommet n’aurait aucune procession dont il soit le terme :</tspan></text>
+<text x="22.0" y="640.7" font-size="9.2" text-anchor="start" fill="#1c1a17"><tspan>|{P, F, S}| = 1 + 2 = 3.</tspan></text>
+<circle cx="455.0" cy="407.9" r="17" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<text x="455.0" y="412.9" font-size="14" text-anchor="middle" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">P</tspan></text>
+<circle cx="318.0" cy="561.9" r="17" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<text x="318.0" y="566.9" font-size="14" text-anchor="middle" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">F</tspan></text>
+<circle cx="590.0" cy="561.9" r="17" fill="#ffffff" stroke="#1c1a17" stroke-width="0.9"/>
+<text x="590.0" y="566.9" font-size="14" text-anchor="middle" fill="#1c1a17" ><tspan font-variant="small-caps" letter-spacing="0.04em">S</tspan></text>
+<line x1="443.7" y1="420.6" x2="330.0" y2="548.5" stroke="#1c1a17" stroke-width="1" marker-end="url(#formalisation_structure12-a)"/>
+<line x1="459.8" y1="424.2" x2="487.7" y2="519.0" stroke="#1c1a17" stroke-width="1"/>
+<line x1="334.5" y1="557.9" x2="487.0" y2="520.2" stroke="#1c1a17" stroke-width="1"/>
+<line x1="488.0" y1="519.9" x2="573.4" y2="555.1" stroke="#7a1f1f" stroke-width="1.1" marker-end="url(#formalisation_structure12-r)"/>
+<circle cx="488" cy="519.936" r="3.4" fill="#7a1f1f"/>
+<text x="372.0" y="475.9" font-size="10" text-anchor="end" fill="#1c1a17" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>génération</tspan></text>
+<text x="372.0" y="487.9" font-size="9" text-anchor="end" fill="#5f5a55" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>(intellect)</tspan></text>
+<text x="496.0" y="509.9" font-size="9.5" text-anchor="start" fill="#1c1a17" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan font-style="italic" fill="#7a1f1f">spa</tspan><tspan> : une seule (A6)</tspan></text>
+<text x="496.0" y="522.9" font-size="9.2" text-anchor="start" fill="#5f5a55" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>spiration (volonté)</tspan></text>
+<text x="415.0" y="439.9" font-size="10.5" text-anchor="middle" fill="#1c1a17" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan font-style="italic">pat</tspan></text>
+<text x="320.0" y="531.9" font-size="10.5" text-anchor="middle" fill="#1c1a17" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan font-style="italic">fil</tspan></text>
+<text x="584.0" y="531.9" font-size="10.5" text-anchor="middle" fill="#1c1a17" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan font-style="italic">spp</tspan></text>
+<text x="479.0" y="403.9" font-size="9.2" text-anchor="start" fill="#1c1a17" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>in(P) = ∅ ⇒ </tspan><tspan font-style="italic">innascibilitas</tspan></text>
+<text x="479.0" y="416.9" font-size="9.2" text-anchor="start" fill="#5f5a55" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>out(P) = {F, S}</tspan></text>
+<text x="302.0" y="593.9" font-size="9.2" text-anchor="start" fill="#5f5a55" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>in(F) = {P}, out(F) = {S}</tspan></text>
+<text x="582.0" y="593.9" font-size="9.2" text-anchor="end" fill="#5f5a55" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>in(S) = {P, F} ≐ un principe</tspan></text>
+<text x="582.0" y="605.9" font-size="9.2" text-anchor="end" fill="#5f5a55" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><tspan>out(S) = ∅</tspan></text>
+<rect x="20.0" y="654.3" width="108.0" height="51.9" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="74.0" y="669.0" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">3 arêtes</tspan></text>
+<text x="74.0" y="683.2" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>P → F, P → S, F → S</tspan></text>
+<rect x="143.0" y="654.3" width="108.0" height="51.9" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="197.0" y="669.0" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">3 couples opposés</tspan></text>
+<text x="197.0" y="683.2" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>actif / passif à chaque arête</tspan></text>
+<line x1="129.0" y1="680.3" x2="141.0" y2="680.3" stroke="#1c1a17" stroke-width="0.8" marker-end="url(#formalisation_structure12-a)"/>
+<rect x="266.0" y="654.3" width="108.0" height="51.9" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="320.0" y="669.0" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">4 relations réelles</tspan></text>
+<text x="320.0" y="683.2" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan font-style="italic">pat</tspan><tspan>,</tspan><tspan font-style="italic"> fil</tspan><tspan>,</tspan><tspan font-style="italic"> spa</tspan><tspan>,</tspan><tspan font-style="italic"> spp</tspan><tspan> : A6 fond les</tspan></text>
+<text x="320.0" y="694.7" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>deux</tspan><tspan font-style="italic"> spa</tspan></text>
+<line x1="252.0" y1="680.3" x2="264.0" y2="680.3" stroke="#1c1a17" stroke-width="0.8" marker-end="url(#formalisation_structure12-a)"/>
+<rect x="389.0" y="654.3" width="108.0" height="51.9" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="443.0" y="669.0" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">5 notions</tspan></text>
+<text x="443.0" y="683.2" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>+</tspan><tspan font-style="italic"> innascibilitas</tspan><tspan> : in(P) = ∅,</tspan></text>
+<text x="443.0" y="694.7" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>notion négative</tspan></text>
+<line x1="375.0" y1="680.3" x2="387.0" y2="680.3" stroke="#1c1a17" stroke-width="0.8" marker-end="url(#formalisation_structure12-a)"/>
+<rect x="512.0" y="654.3" width="108.0" height="51.9" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="566.0" y="669.0" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">3 Personnes</tspan></text>
+<text x="566.0" y="683.2" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan font-style="italic">spa</tspan><tspan>, commune à P et F,</tspan></text>
+<text x="566.0" y="694.7" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>n’oppose ni l’un ni l’autre</tspan></text>
+<line x1="498.0" y1="680.3" x2="510.0" y2="680.3" stroke="#1c1a17" stroke-width="0.8" marker-end="url(#formalisation_structure12-a)"/>
+<text x="20.0" y="724.2" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">III. Identité et distinction : la matrice</tspan></text>
+<line x1="20.0" y1="729.2" x2="620.0" y2="729.2" stroke="#7a1f1f" stroke-width="0.6"/>
+<text x="91.0" y="753.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan font-style="italic">E</tspan></text>
+<text x="58.0" y="777.7" font-size="11" text-anchor="end" fill="#1c1a17" ><tspan font-style="italic">E</tspan></text>
+<text x="141.0" y="753.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="58.0" y="804.7" font-size="11" text-anchor="end" fill="#1c1a17" ><tspan>P</tspan></text>
+<text x="191.0" y="753.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="58.0" y="831.7" font-size="11" text-anchor="end" fill="#1c1a17" ><tspan>F</tspan></text>
+<text x="241.0" y="753.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan>S</tspan></text>
+<text x="58.0" y="858.7" font-size="11" text-anchor="end" fill="#1c1a17" ><tspan>S</tspan></text>
+<text x="291.0" y="753.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan font-style="italic">spa</tspan></text>
+<text x="58.0" y="885.7" font-size="11" text-anchor="end" fill="#1c1a17" ><tspan font-style="italic">spa</tspan></text>
+<rect x="66.0" y="760.2" width="50.0" height="27.0" rx="0" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="91.0" y="778.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≡</tspan></text>
+<rect x="116.0" y="760.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="141.0" y="778.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="166.0" y="760.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="191.0" y="778.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="216.0" y="760.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="241.0" y="778.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="266.0" y="760.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="291.0" y="778.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="66.0" y="787.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="91.0" y="805.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="116.0" y="787.2" width="50.0" height="27.0" rx="0" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="141.0" y="805.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≡</tspan></text>
+<rect x="166.0" y="787.2" width="50.0" height="27.0" rx="0" fill="#f6ecea" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="191.0" y="799.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f">≠</tspan></text>
+<text x="191.0" y="810.2" font-size="8" text-anchor="middle" fill="#5f5a55" ><tspan font-style="italic">pat</tspan><tspan>/</tspan><tspan font-style="italic">fil</tspan></text>
+<rect x="216.0" y="787.2" width="50.0" height="27.0" rx="0" fill="#f6ecea" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="241.0" y="799.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f">≠</tspan></text>
+<text x="241.0" y="810.2" font-size="8" text-anchor="middle" fill="#5f5a55" ><tspan font-style="italic">spa</tspan><tspan>/</tspan><tspan font-style="italic">spp</tspan></text>
+<rect x="266.0" y="787.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="291.0" y="805.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="66.0" y="814.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="91.0" y="832.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="116.0" y="814.2" width="50.0" height="27.0" rx="0" fill="#f6ecea" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="141.0" y="826.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f">≠</tspan></text>
+<text x="141.0" y="837.2" font-size="8" text-anchor="middle" fill="#5f5a55" ><tspan font-style="italic">pat</tspan><tspan>/</tspan><tspan font-style="italic">fil</tspan></text>
+<rect x="166.0" y="814.2" width="50.0" height="27.0" rx="0" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="191.0" y="832.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≡</tspan></text>
+<rect x="216.0" y="814.2" width="50.0" height="27.0" rx="0" fill="#f6ecea" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="241.0" y="826.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f">≠</tspan></text>
+<text x="241.0" y="837.2" font-size="8" text-anchor="middle" fill="#5f5a55" ><tspan font-style="italic">spa</tspan><tspan>/</tspan><tspan font-style="italic">spp</tspan></text>
+<rect x="266.0" y="814.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="291.0" y="832.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="66.0" y="841.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="91.0" y="859.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="116.0" y="841.2" width="50.0" height="27.0" rx="0" fill="#f6ecea" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="141.0" y="853.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f">≠</tspan></text>
+<text x="141.0" y="864.2" font-size="8" text-anchor="middle" fill="#5f5a55" ><tspan font-style="italic">spa</tspan><tspan>/</tspan><tspan font-style="italic">spp</tspan></text>
+<rect x="166.0" y="841.2" width="50.0" height="27.0" rx="0" fill="#f6ecea" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="191.0" y="853.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f">≠</tspan></text>
+<text x="191.0" y="864.2" font-size="8" text-anchor="middle" fill="#5f5a55" ><tspan font-style="italic">spa</tspan><tspan>/</tspan><tspan font-style="italic">spp</tspan></text>
+<rect x="216.0" y="841.2" width="50.0" height="27.0" rx="0" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="241.0" y="859.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≡</tspan></text>
+<rect x="266.0" y="841.2" width="50.0" height="27.0" rx="0" fill="#f6ecea" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="291.0" y="853.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f">≠</tspan></text>
+<text x="291.0" y="864.2" font-size="8" text-anchor="middle" fill="#5f5a55" ><tspan font-style="italic">spa</tspan><tspan>/</tspan><tspan font-style="italic">spp</tspan></text>
+<rect x="66.0" y="868.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="91.0" y="886.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="116.0" y="868.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="141.0" y="886.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="166.0" y="868.2" width="50.0" height="27.0" rx="0" fill="#ffffff" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="191.0" y="886.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≐</tspan></text>
+<rect x="216.0" y="868.2" width="50.0" height="27.0" rx="0" fill="#f6ecea" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="241.0" y="880.2" font-size="11" text-anchor="middle" fill="#1c1a17" ><tspan fill="#7a1f1f">≠</tspan></text>
+<text x="241.0" y="891.2" font-size="8" text-anchor="middle" fill="#5f5a55" ><tspan font-style="italic">spa</tspan><tspan>/</tspan><tspan font-style="italic">spp</tspan></text>
+<rect x="266.0" y="868.2" width="50.0" height="27.0" rx="0" fill="#fbf8f3" stroke="#b3a89c" stroke-width="0.5"/>
+<text x="291.0" y="886.2" font-size="13" text-anchor="middle" fill="#1c1a17" ><tspan>≡</tspan></text>
+<text x="330.0" y="750.8" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">≡</tspan><tspan> identité adéquate : une équivalence, mais réduite à la diagonale.</tspan></text>
+<text x="330.0" y="766.9" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">≐</tspan><tspan> identité réelle, raisons distinctes (distinction virtuelle des thomistes, formelle</tspan></text>
+<text x="330.0" y="778.8" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>des scotistes, « </tspan><tspan font-style="italic">ratione tantum</tspan><tspan> » de Bellarmin : ch. 3, § 3.8). Réflexive,</tspan></text>
+<text x="330.0" y="790.7" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>symétrique,</tspan><tspan fill="#7a1f1f"> mais non transitive</tspan><tspan> :</tspan><tspan font-style="italic"> E</tspan><tspan> ≐ P et</tspan><tspan font-style="italic"> E</tspan><tspan> ≐ F, et pourtant P ≠ F ; de même</tspan></text>
+<text x="330.0" y="802.7" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">spa</tspan><tspan> ≐ P,</tspan><tspan font-style="italic"> spa</tspan><tspan> ≐ F (Habert : la spiration active ne se distingue que virtuellement de</tspan></text>
+<text x="330.0" y="814.6" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>la paternité et de la filiation).</tspan></text>
+<text x="330.0" y="830.7" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">≠</tspan><tspan> distinction réelle : elle ne naît que d’un couple opposé (A3), indiqué dans la</tspan></text>
+<text x="330.0" y="842.6" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>case. Les deux colonnes</tspan><tspan font-style="italic"> E</tspan><tspan> et</tspan><tspan font-style="italic"> spa</tspan><tspan> ont la même forme : ce qui n’est opposé à rien est</tspan></text>
+<text x="330.0" y="854.5" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>réellement identique à tout.</tspan></text>
+<text x="330.0" y="870.7" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>C’est, en figure, la « relation, opposition dans l’identité » de Guérard des Lauriers</tspan></text>
+<text x="330.0" y="882.6" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>(ch. 2, § 2.5), et toute la matière de l’axiome</tspan><tspan font-style="italic"> quae sunt eadem uni tertio</tspan><tspan> (Planche</tspan></text>
+<text x="330.0" y="894.5" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>II).</tspan></text>
+<text x="20.0" y="920.2" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Sources : Tolède XI, DS 525 ; Latran IV, DS 804-805 ; Florence, DS 1300, 1330-1332 ; S. Thomas,</tspan><tspan font-style="italic"> ST</tspan><tspan> I, q. 27, a. 5 ; q. 32, a. 1, ad 2 ; Habert,</tspan><tspan font-style="italic"> De Deo Trino</tspan><tspan>, cap. IX. Les étapes</tspan></text>
+<text x="20.0" y="931.5" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>(1)-(4), le compte des orientations et la matrice sont de l’étude.</tspan></text>
+</svg>
+</div><figcaption><span class="fignum">Figure 12.</span> Planche I. Formalisation de la thèse : des articles de foi (Tolède XI, Latran IV, Florence) au nombre des Personnes, des relations et des notions ; matrice de l’identité et de la distinction. Notation de l’étude.</figcaption></figure>
+```
+
+
+
+```{=html}
+<figure class="schema" id="fig-13"><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 851" role="img" aria-labelledby="formalisation_logique13-t formalisation_logique13-d" font-family="'EB Garamond', 'DejaVu Serif', Georgia, serif" class="schema schema-formalisation_logique">
+<title id="formalisation_logique13-t">Planche II — Pourquoi aucune objection ne conclut</title>
+<desc id="formalisation_logique13-d">L'axiome d'identité comparée mis en forme ; les prémisses rationnelles des objections, leur forme valide et leur application univoque ; le statut épistémique de la défense et l'échelle des verdicts.</desc>
+
+<defs>
+  <marker id="formalisation_logique13-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#1c1a17"/></marker>
+  <marker id="formalisation_logique13-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#7a1f1f"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="851" fill="#ffffff"/>
+<rect x="20.0" y="10.0" width="600.0" height="57.0" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="320.0" y="29.4" font-size="13.5" text-anchor="middle" fill="#1c1a17"><tspan font-variant="small-caps" letter-spacing="0.04em">Planche II — Pourquoi aucune objection ne conclut</tspan></text>
+<text x="320.0" y="45.0" font-size="9.6" text-anchor="middle" fill="#5f5a55"><tspan>Toute objection prétend une dérivation Φ ∪ Π ⊢ ⊥ : les articles de foi Φ (A0-A6, Planche I) et des principes de raison Π mènent à la contradiction. L’analyse</tspan></text>
+<text x="320.0" y="57.3" font-size="9.6" text-anchor="middle" fill="#5f5a55"><tspan>cherche dans Π la prémisse qui ne vaut de Dieu que prise univoquement.</tspan></text>
+<text x="20.0" y="87.0" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">IV. L’axiome d’identité comparée, en forme</tspan></text>
+<line x1="20.0" y1="92.0" x2="620.0" y2="92.0" stroke="#7a1f1f" stroke-width="0.6"/>
+<text x="20.0" y="115.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan font-weight="600">Majeure</tspan></text>
+<text x="128.0" y="115.0" font-size="12" text-anchor="start" fill="#1c1a17" ><tspan>P ≐ </tspan><tspan font-style="italic">E</tspan></text>
+<text x="190.0" y="115.0" font-size="9.4" text-anchor="start" fill="#5f5a55" ><tspan>« le Père est cette réalité »</tspan></text>
+<text x="20.0" y="134.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan font-weight="600">Mineure</tspan></text>
+<text x="128.0" y="134.0" font-size="12" text-anchor="start" fill="#1c1a17" ><tspan>F ≐ </tspan><tspan font-style="italic">E</tspan></text>
+<text x="190.0" y="134.0" font-size="9.4" text-anchor="start" fill="#5f5a55" ><tspan>« le Fils est cette même réalité »</tspan></text>
+<text x="20.0" y="153.0" font-size="10" text-anchor="start" fill="#1c1a17" ><tspan font-weight="600">Conclusion visée</tspan></text>
+<text x="128.0" y="153.0" font-size="12" text-anchor="start" fill="#1c1a17" ><tspan>P = F</tspan></text>
+<text x="190.0" y="153.0" font-size="9.4" text-anchor="start" fill="#5f5a55" ><tspan>« donc le Père est le Fils » (Auriol, Crell)</tspan></text>
+<line x1="120.0" y1="139.0" x2="180.0" y2="139.0" stroke="#1c1a17" stroke-width="0.6"/>
+<rect x="360.0" y="101.0" width="260.0" height="66.5" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="490.0" y="117.7" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan>Schéma T :</tspan><tspan font-style="italic"> x</tspan><tspan> R</tspan><tspan font-style="italic"> z</tspan><tspan>,</tspan><tspan font-style="italic"> y</tspan><tspan> R</tspan><tspan font-style="italic"> z</tspan><tspan> ⊢</tspan><tspan font-style="italic"> x</tspan><tspan> R</tspan><tspan font-style="italic"> y</tspan></text>
+<text x="490.0" y="132.1" font-size="9.2" text-anchor="middle" fill="#5f5a55"><tspan>valide si et seulement si R est une équivalence</tspan></text>
+<text x="490.0" y="146.1" font-size="9.2" text-anchor="middle" fill="#5f5a55"><tspan>pour R = ≡ : valide ; pour R = ≐ : la matrice (Planche I) en est le</tspan></text>
+<text x="490.0" y="157.9" font-size="9.2" text-anchor="middle" fill="#5f5a55"><tspan>contre-exemple</tspan></text>
+<rect x="20.0" y="179.5" width="192.0" height="102.1" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="27.0" y="196.1" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">(i)</tspan><tspan font-weight="600"> Restreindre R à ≡</tspan></text>
+<text x="27.0" y="210.6" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>T vaut des identiques</tspan><tspan font-style="italic"> re et ratione</tspan><tspan> ; P et F ne sont</tspan></text>
+<text x="27.0" y="222.5" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>identiques à</tspan><tspan font-style="italic"> E</tspan><tspan> que</tspan><tspan font-style="italic"> re</tspan><tspan>. Exemple de la</tspan><tspan font-style="italic"> Physique</tspan><tspan> :</tspan></text>
+<text x="27.0" y="234.4" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">actio</tspan><tspan> ≐</tspan><tspan font-style="italic"> motus</tspan><tspan> ≐</tspan><tspan font-style="italic"> passio</tspan><tspan>, et</tspan><tspan font-style="italic"> actio</tspan><tspan> ≠</tspan><tspan font-style="italic"> passio</tspan><tspan> (</tspan><tspan font-style="italic">ST</tspan><tspan> I,</tspan></text>
+<text x="27.0" y="246.3" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>q. 28, a. 3, ad 1).</tspan></text>
+<text x="27.0" y="260.1" font-size="8.9" text-anchor="start" fill="#5f5a55"><tspan>Valentia : l’exemple ne suffit pas, l’action et la</tspan></text>
+<text x="27.0" y="271.5" font-size="8.9" text-anchor="start" fill="#5f5a55"><tspan>passion étant réellement une (T-1.8).</tspan></text>
+<rect x="224.0" y="179.5" width="192.0" height="102.1" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="231.0" y="196.1" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">(ii)</tspan><tspan font-weight="600"> Restreindre</tspan><tspan font-style="italic" font-weight="600"> z</tspan></text>
+<text x="231.0" y="210.6" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>T, pris de l’identité réelle, « n’est pas</tspan></text>
+<text x="231.0" y="222.5" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>universellement vrai » : il ne répugne pas, dans</tspan></text>
+<text x="231.0" y="234.4" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>l’</tspan><tspan font-style="italic">ens infinitum</tspan><tspan>, que des termes identiques à un</tspan></text>
+<text x="231.0" y="246.3" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>tiers diffèrent réellement entre eux.</tspan></text>
+<text x="231.0" y="260.1" font-size="8.9" text-anchor="start" fill="#5f5a55"><tspan>Vázquez (T-1.10) ; Valentia, Suárez (</tspan><tspan font-style="italic">esse falsum</tspan><tspan>).</tspan></text>
+<text x="231.0" y="271.5" font-size="8.9" text-anchor="start" fill="#5f5a55"><tspan>Prise seule :</tspan><tspan font-style="italic"> contourne</tspan><tspan> (§ 1.5).</tspan></text>
+<rect x="428.0" y="179.5" width="192.0" height="102.1" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="435.0" y="196.1" font-size="10.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600" fill="#7a1f1f">(iii)</tspan><tspan font-weight="600"> Garder T, lire la conclusion</tspan></text>
+<text x="435.0" y="210.6" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>De P ≐</tspan><tspan font-style="italic"> E</tspan><tspan> et F ≐</tspan><tspan font-style="italic"> E</tspan><tspan> suit P ≐ F :</tspan><tspan font-weight="600"> la même réalité</tspan><tspan>,</tspan></text>
+<text x="435.0" y="222.5" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>ce que la foi confesse. Le pas de P ≐ F à P = F (le</tspan></text>
+<text x="435.0" y="234.4" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>même quelqu’un) est la fallacie de l’accident ; le</tspan></text>
+<text x="435.0" y="246.3" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>moyen</tspan><tspan font-style="italic"> E</tspan><tspan>, singulier mais commun, n’est pas</tspan></text>
+<text x="435.0" y="258.2" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>distribué.</tspan></text>
+<text x="435.0" y="272.0" font-size="8.9" text-anchor="start" fill="#5f5a55"><tspan>Cajetan, Scot, Billot ; § 1.3.2, § 1.3.6 :</tspan><tspan font-style="italic"> résout</tspan><tspan>.</tspan></text>
+<text x="20.0" y="305.5" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">V. Les prémisses de Π : forme valide et application univoque</tspan></text>
+<line x1="20.0" y1="310.5" x2="620.0" y2="310.5" stroke="#7a1f1f" stroke-width="0.6"/>
+<text x="20.0" y="332.3" font-size="9.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Prémisse de l’objection</tspan></text>
+<text x="160.0" y="332.3" font-size="9.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Ce qui vaut (raison formelle)</tspan></text>
+<text x="328.0" y="332.3" font-size="9.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Ce que l’objection y ajoute</tspan></text>
+<text x="506.0" y="332.3" font-size="9.5" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Familles, verdict</tspan></text>
+<line x1="20.0" y1="338.9" x2="620.0" y2="338.9" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="351.5" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>Substitution : ψ(</tspan><tspan font-style="italic">x</tspan><tspan>) ∧</tspan><tspan font-style="italic"> x</tspan><tspan> ≐</tspan><tspan font-style="italic"> y</tspan><tspan> ⇒ ψ(</tspan><tspan font-style="italic">y</tspan><tspan>)</tspan></text>
+<text x="160.0" y="351.3" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>pour un prédicat absolu (</tspan><tspan font-style="italic">omnipotens</tspan><tspan>,</tspan></text>
+<text x="160.0" y="362.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">aeternus</tspan><tspan>) : vaut de</tspan><tspan font-style="italic"> E</tspan><tspan>, P, F, S</tspan></text>
+<text x="328.0" y="351.3" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>pour un prédicat relatif : P</tspan><tspan font-style="italic"> generat</tspan><tspan>, P ≐</tspan><tspan font-style="italic"> E</tspan><tspan>, et</tspan></text>
+<text x="328.0" y="362.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>« </tspan><tspan font-style="italic">illa res non est generans</tspan><tspan> » (DS 804)</tspan></text>
+<text x="506.0" y="351.3" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>1, 5 ; contradictoires :</tspan><tspan font-style="italic"> résout</tspan></text>
+<text x="506.0" y="362.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>quant à la forme</tspan></text>
+<line x1="20.0" y1="369.5" x2="620.0" y2="369.5" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="382.0" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>Dénombrement : #{</tspan><tspan font-style="italic">x</tspan><tspan> :</tspan><tspan font-style="italic"> x</tspan><tspan> est Dieu} =</tspan></text>
+<text x="20.0" y="393.9" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>3 ⇒ trois dieux</tspan></text>
+<text x="160.0" y="381.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>le substantif se nombre par la forme :</tspan></text>
+<text x="160.0" y="393.5" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>#divinité = 1 ; « trois » =</tspan><tspan font-style="italic"> x</tspan><tspan> ≠</tspan><tspan font-style="italic"> y</tspan><tspan> ∧</tspan><tspan font-style="italic"> y</tspan><tspan> ≠</tspan><tspan font-style="italic"> z</tspan><tspan> ∧</tspan><tspan font-style="italic"> x</tspan></text>
+<text x="160.0" y="405.2" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>≠</tspan><tspan font-style="italic"> z</tspan><tspan>, multitude transcendantale (q. 30, a. 3, ad</tspan></text>
+<text x="160.0" y="416.8" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>2)</tspan></text>
+<text x="328.0" y="381.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>compter comme des individus d’une espèce ;</tspan></text>
+<text x="328.0" y="393.5" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>poser</tspan><tspan font-style="italic"> E</tspan><tspan> ≠ P pour faire quatre, contre A1</tspan></text>
+<text x="506.0" y="381.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>2, 3 :</tspan><tspan font-style="italic"> résout</tspan></text>
+<line x1="20.0" y1="423.4" x2="620.0" y2="423.4" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="435.9" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>Distinction :</tspan><tspan font-style="italic"> x</tspan><tspan> ≠</tspan><tspan font-style="italic"> y</tspan><tspan> ⇒ autre chose ⇒</tspan></text>
+<text x="20.0" y="447.8" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>composition</tspan></text>
+<text x="160.0" y="435.7" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>l’</tspan><tspan font-style="italic">esse in</tspan><tspan> de la relation est l’être de l’essence</tspan></text>
+<text x="160.0" y="447.4" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>(q. 28, a. 2) ; rien ne compose « </tspan><tspan font-style="italic">secundum</tspan></text>
+<text x="160.0" y="459.0" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">rationem</tspan><tspan> » (Capréolus)</tspan></text>
+<text x="328.0" y="435.7" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>la distinction réelle prise partout comme</tspan></text>
+<text x="328.0" y="447.4" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>distinction de choses</tspan></text>
+<text x="506.0" y="435.7" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>4 :</tspan><tspan font-style="italic"> déplace</tspan><tspan> ; 5, 6 :</tspan><tspan font-style="italic"> résout</tspan></text>
+<line x1="20.0" y1="465.6" x2="620.0" y2="465.6" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="478.1" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>Origine :</tspan><tspan font-style="italic"> x</tspan><tspan> →</tspan><tspan font-style="italic"> y</tspan><tspan> ⇒</tspan><tspan font-style="italic"> y</tspan><tspan> dépend de</tspan><tspan font-style="italic"> x</tspan></text>
+<text x="160.0" y="477.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">principium</tspan><tspan>, non</tspan><tspan font-style="italic"> causa</tspan><tspan> : « </tspan><tspan font-style="italic">persona producta</tspan></text>
+<text x="160.0" y="489.6" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan font-style="italic">non est aliud a producente</tspan><tspan> » (Suárez) ;</tspan></text>
+<text x="160.0" y="501.2" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>génération « </tspan><tspan font-style="italic">natura</tspan><tspan> », non « </tspan><tspan font-style="italic">voluntate</tspan><tspan> »</tspan></text>
+<text x="160.0" y="512.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>(q. 41, a. 2)</tspan></text>
+<text x="328.0" y="477.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>l’origine pensée comme causalité ou comme</tspan></text>
+<text x="328.0" y="489.6" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>choix</tspan></text>
+<text x="506.0" y="477.9" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>7-9 :</tspan><tspan font-style="italic"> résout</tspan></text>
+<line x1="20.0" y1="519.4" x2="620.0" y2="519.4" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="532.0" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>Agir : une action commune n’a pas</tspan></text>
+<text x="20.0" y="543.9" font-size="9.3" text-anchor="start" fill="#1c1a17"><tspan>de terme propre</tspan></text>
+<text x="160.0" y="531.8" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>une seule opération</tspan><tspan font-style="italic"> ad extra</tspan><tspan> (DS 1331) ;</tspan></text>
+<text x="160.0" y="543.5" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>appropriation ; terminaison propre (III, q. 3,</tspan></text>
+<text x="160.0" y="555.1" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>a. 4)</tspan></text>
+<text x="328.0" y="531.8" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>l’action et son terme confondus</tspan></text>
+<text x="506.0" y="531.8" font-size="9.1" text-anchor="start" fill="#1c1a17"><tspan>10, 11 :</tspan><tspan font-style="italic"> résout</tspan><tspan> pour l’essentiel</tspan></text>
+<line x1="20.0" y1="561.6" x2="620.0" y2="561.6" stroke="#b3a89c" stroke-width="0.4"/>
+<text x="20.0" y="583.6" font-size="11" text-anchor="start" fill="#1c1a17" ><tspan fill="#7a1f1f" font-variant="small-caps" letter-spacing="0.04em">VI. Ce que la raison prouve, et ce qu’elle ne prouve pas</tspan></text>
+<line x1="20.0" y1="588.6" x2="620.0" y2="588.6" stroke="#7a1f1f" stroke-width="0.6"/>
+<rect x="20.0" y="597.6" width="141.0" height="103.9" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="90.5" y="613.3" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Elle ne démontre pas Φ</tspan></text>
+<text x="90.5" y="631.2" font-size="13" text-anchor="middle" fill="#1c1a17"><tspan>Π ⊬ Φ</tspan></text>
+<text x="90.5" y="646.1" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>mystères « </tspan><tspan font-style="italic">vera et proprie dicta</tspan><tspan> » (DS</tspan></text>
+<text x="90.5" y="657.6" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>3041) ; raisons de convenance</tspan></text>
+<text x="90.5" y="669.2" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>« </tspan><tspan font-style="italic">Trinitate posita</tspan><tspan> », comme les</tspan></text>
+<text x="90.5" y="680.7" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>épicycles (q. 32, a. 1, ad 2)</tspan></text>
+<rect x="173.0" y="597.6" width="141.0" height="103.9" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="243.5" y="613.3" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Ni l’impossibilité</tspan></text>
+<text x="243.5" y="631.2" font-size="13" text-anchor="middle" fill="#1c1a17"><tspan>Φ ∪ Π ⊬ ⊥</tspan></text>
+<text x="243.5" y="646.1" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>« </tspan><tspan font-style="italic">nec demonstrari potest illius</tspan></text>
+<text x="243.5" y="657.6" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan font-style="italic">impossibilitas</tspan><tspan> » (Frassen) : une</tspan></text>
+<text x="243.5" y="669.2" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>prémisse sur les termes serait</tspan></text>
+<text x="243.5" y="680.7" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>univoque, ou ne conclurait pas</tspan></text>
+<rect x="326.0" y="597.6" width="141.0" height="103.9" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="396.5" y="613.3" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Ni la possibilité positive</tspan></text>
+<text x="396.5" y="631.2" font-size="13" text-anchor="middle" fill="#1c1a17"><tspan>aucun modèle</tspan></text>
+<text x="396.5" y="646.1" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>il faudrait concevoir les termes : des</tspan></text>
+<text x="396.5" y="657.6" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>relations divines, « </tspan><tspan font-style="italic">nullum proprium</tspan></text>
+<text x="396.5" y="669.2" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan font-style="italic">conceptum</tspan><tspan> » (Billot, § 3.6)</tspan></text>
+<rect x="479.0" y="597.6" width="141.0" height="103.9" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="549.5" y="613.3" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-weight="600">Elle défend</tspan></text>
+<text x="549.5" y="630.3" font-size="12" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic">d</tspan><tspan> : Φ ∪ Π ⊢ ⊥ ?</tspan></text>
+<text x="549.5" y="644.9" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>pour chaque</tspan><tspan font-style="italic"> d</tspan><tspan> proposée, on montre</tspan></text>
+<text x="549.5" y="656.4" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>la prémisse univoque ou équivoque :</tspan></text>
+<text x="549.5" y="668.0" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>défense « </tspan><tspan font-style="italic">negative et probabiliter</tspan><tspan> »</tspan></text>
+<text x="549.5" y="679.5" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>(Billuart) ; pas de « </tspan><tspan font-style="italic">vera dissensio</tspan><tspan> »</tspan></text>
+<text x="549.5" y="691.0" font-size="9" text-anchor="middle" fill="#5f5a55"><tspan>(DS 3017)</tspan></text>
+<rect x="20.0" y="717.5" width="112.0" height="47.4" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="76.0" y="732.2" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic">résout</tspan></text>
+<text x="76.0" y="746.2" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>la prémisse fautive est</tspan></text>
+<text x="76.0" y="757.5" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>montrée</tspan></text>
+<rect x="142.0" y="717.5" width="112.0" height="47.4" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="198.0" y="732.2" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic">au sens probable</tspan></text>
+<text x="198.0" y="746.2" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>par une thèse d’école ou de</tspan></text>
+<text x="198.0" y="757.5" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>l’étude</tspan></text>
+<line x1="133.0" y1="740.5" x2="141.0" y2="740.5" stroke="#1c1a17" stroke-width="0.7" marker-end="url(#formalisation_logique13-a)"/>
+<rect x="264.0" y="717.5" width="112.0" height="47.4" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="320.0" y="732.2" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic">contourne</tspan></text>
+<text x="320.0" y="746.2" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>prémisse restreinte, univocité</tspan></text>
+<text x="320.0" y="757.5" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>non montrée</tspan></text>
+<line x1="255.0" y1="740.5" x2="263.0" y2="740.5" stroke="#1c1a17" stroke-width="0.7" marker-end="url(#formalisation_logique13-a)"/>
+<rect x="386.0" y="717.5" width="112.0" height="46.0" rx="3" fill="#ffffff" stroke="#b3a89c" stroke-width="0.8"/>
+<text x="442.0" y="732.2" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic">déplace</tspan></text>
+<text x="442.0" y="746.2" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>renvoyée à une autre question</tspan></text>
+<line x1="377.0" y1="740.5" x2="385.0" y2="740.5" stroke="#1c1a17" stroke-width="0.7" marker-end="url(#formalisation_logique13-a)"/>
+<rect x="508.0" y="717.5" width="112.0" height="47.4" rx="3" fill="#f6ecea" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="564.0" y="732.2" font-size="10.5" text-anchor="middle" fill="#1c1a17"><tspan font-style="italic">difficulté résiduelle</tspan></text>
+<text x="564.0" y="746.2" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>pas de prémisse fautive, mais</tspan></text>
+<text x="564.0" y="757.5" font-size="8.8" text-anchor="middle" fill="#5f5a55"><tspan>pas de modèle</tspan></text>
+<line x1="499.0" y1="740.5" x2="507.0" y2="740.5" stroke="#1c1a17" stroke-width="0.7" marker-end="url(#formalisation_logique13-a)"/>
+<rect x="20.0" y="773.5" width="600.0" height="37.8" rx="3" fill="#fbf8f3" stroke="#7a1f1f" stroke-width="0.8"/>
+<text x="27.0" y="789.4" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan font-weight="600">Le résidu</tspan><tspan> : l’instance d’Auriol ne dérive pas ⊥ ; elle demande un modèle, le</tspan><tspan font-style="italic"> comment</tspan><tspan> : « comment une</tspan><tspan font-style="italic"> res</tspan><tspan> très simple est-elle identique à des termes réellement</tspan></text>
+<text x="27.0" y="801.6" font-size="9.6" text-anchor="start" fill="#1c1a17"><tspan>opposés ? » (§ 10.3). C’est le mystère au sens strict ; la raison y garde la non-contradiction, non l’intelligence.</tspan></text>
+<text x="20.0" y="827.4" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>Les familles sont numérotées comme au ch. 10, § 10.2, dont le tableau donne le détail des verdicts. Sources : Vatican I, DS 3015-3017, 3041 ; Latran IV, DS 804 ; Florence, DS</tspan></text>
+<text x="20.0" y="838.7" font-size="8.8" text-anchor="start" fill="#5f5a55"><tspan>1331 ; S. Thomas,</tspan><tspan font-style="italic"> ST</tspan><tspan> I, q. 28, a. 2 et a. 3, ad 1 ; q. 30, a. 3, ad 2 ; q. 32, a. 1, ad 2 ; q. 41, a. 2 ; III, q. 3, a. 4. La notation est de l’étude.</tspan></text>
+</svg>
+</div><figcaption><span class="fignum">Figure 13.</span> Planche II. Formalisation de la thèse : l’axiome d’identité comparée en forme, les prémisses rationnelles des objections, le statut de la défense et l’échelle des verdicts. Notation de l’étude.</figcaption></figure>
+```
+
+
 ## 10.2 Bilan des verdicts
 
 Le tableau reproduit, dans les termes de l'échelle (ch. 0, § 0.2.3), les verdicts des paragraphes de jugement des ch. 1 à 8, en distinguant dans une famille les objections jugées différemment. Le verdict propre à la voie de Guérard des Lauriers n'y figure que là où le chapitre en porte un ; ailleurs, elle confirme celui des écoles[^ch10-c10-2]. Les objections y sont désignées par leurs principaux tenants : outre ceux qu'on a nommés, les philosophes al-Kindī (IXe siècle), pour qui toute addition compose, et Averroès (XIIe siècle) ; R. T. Mullins et Jake Brancatella, auteurs contemporains, le premier philosophe analytique, le second apologète musulman ; Anton Günther (1783-1863), philosophe viennois qui définissait la personne par la conscience de soi et dont les livres furent condamnés en 1857 ; Brian Leftow, philosophe contemporain, qui objecte l'usage du « je » par le Fils ; al-Bāqillānī (m. 1013), théologien musulman, qui demandait pourquoi trois et non quatre.

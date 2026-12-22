@@ -10,7 +10,7 @@
   "ch7": 17403,
   "ch8": 14356,
   "ch9": 23712,
-  "ch10": 9296,
+  "ch10": 9834,
   "annexe_ch0-1": 72392,
   "annexe_gdl_ch0-3": 8668,
   "annexe_ch2-3": 12717,
@@ -30,12 +30,12 @@
   "thomas": 16,
   "notions": 44
  },
- "index_ancres": 4564,
+ "index_ancres": 4573,
  "table_annexe_pieces": 228,
- "pages_total": 538,
+ "pages_total": 541,
  "pages_liminaires": 5,
  "pages_sigles": 2,
- "pages_corps": 194,
+ "pages_corps": 197,
  "pages_appareil": 26,
  "pages_index": 5,
  "pages_annexes": 313,
@@ -51,7 +51,7 @@
   "ch7": 19,
   "ch8": 16,
   "ch9": 28,
-  "ch10": 11,
+  "ch10": 14,
   "apparat": 21,
   "annexe_ch0-1": 78,
   "annexe_gdl_ch0-3": 12,
@@ -66,7 +66,7 @@
  "index_folios": {
   "entrees": 281,
   "ancres_introuvables": 0,
-  "ancres_placees": 4564
+  "ancres_placees": 4573
  },
  "notes_debordantes": 226,
  "erreurs_console": []
