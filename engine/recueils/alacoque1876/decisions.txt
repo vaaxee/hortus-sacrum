@@ -1,0 +1,27 @@
+Vie et œuvres de Marguerite-Marie, t. II (1876), section Ire des prières, p. 536-549 (vues 542-555).
+Méthode : chaque page lue sur l'image (pdftoppm, 130 dpi, niveaux de gris) ; couche texte archive.org
+(vieetoeuvres02alac_djvu.txt) en contrôle. Décisions :
+
+p. 537  « que je, considère » (couche texte) : l'image n'a pas de virgule → « que je considère ».
+p. 538  appel « meilleurez-moi ¹ » : note « Pour rendez-moi meilleure. » ; « soulas ² » : note « Soulagement. »
+        Notes reportées en fin de pièce, en italique, avec leurs appels ¹ ².
+p. 538-539  Le titre dit « Trente-trois salutations » ; l'édition en imprime 35 (2 p. 537, 30 p. 538, 3 p. 539).
+        Gardé tel quel ; signalé dans « usage ».
+p. 540  « vous nous offriiez, dédiiez, consacriez et immoliez » : graphies de l'édition (subjonctif), gardées.
+p. 542  appels de note dans la litanie : « (possédé du démon) ¹ » et « (mis après) ² » ; notes :
+        « La parenthèse remplace endiablé, expression surannée et qui n'offre plus le même sens. » ;
+        « Il y a prostposé. » (« prostposé » tel qu'imprimé, en italique dans l'édition) ; reportées en fin de pièce.
+        « [de vos vêtements] » : crochets de l'éditeur, gardés.
+p. 543  « une infinité d'opprobre set d'humiliations » : espace mal placé à l'impression → « d'opprobres et ».
+        « est-il possible [que] » : crochets de l'éditeur, gardés.
+p. 545  « ce qui manque [à] ¹ mon indigence » : note « Par. » ; reportée en fin de pièce.
+        « que je ne sache pas ce que suis sans vous » : tel qu'imprimé (sans « je »).
+p. 546  « [de] m'abîmer », « [¹] mettez en place » (note « Et. ») : gardés.
+p. 547, 548  « [¹] » (note « Et. ») deux fois : gardés, notes en fin de pièce.
+p. 549  « et [ce] vous en sera une grande » : crochets gardés.
+
+Doublons (7-grammes, part des mots couverts par le Petit bréviaire du Sacré-Cœur, 13e éd., Nancy 1883, déjà dans l'app
+et mis au masculin) : à la sainte Vierge 51 % (samedi) ; acte de contrition 55 % (exercice pour la messe) ;
+amende honorable 31 % ; aspirations pour la communion 62 % (exercice pour la messe, dimanche) ; consécration 16 % ;
+oraison au sacré Cœur 21 % ; trente-trois salutations 20 %. Aucune pièce entière : le Petit bréviaire en tire des
+extraits, coupés et recomposés. Les sept pièces sont gardées entières, dans la bibliothèque seulement.
