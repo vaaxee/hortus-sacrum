@@ -1,7 +1,8 @@
 """Vie et œuvres de la bienheureuse Marguerite-Marie Alacoque, publication de la Visitation de Paray-le-Monial,
 2e éd., Paris, Poussielgue frères, 1876 (approbation de l'évêque d'Autun en tête du t. I). Archive.org
 `vieetoeuvres02alac` (t. II) ; page imprimée = vue − 6.
-Pièces : t. II, « Prières composées par la Bienheureuse », section Ire, le Petit livret (p. 536-549), sept pièces.
+Pièces : t. II, « Prières composées par la Bienheureuse », section Ire, le Petit livret (p. 536-549), sept pièces ;
+section II (p. 549-565), quinze pièces (l'oraison à Notre-Seigneur victime, p. 555, déjà entière dans breviaire-sc:exercice-messe, est exclue).
 Doublons cherchés (7-grammes, contre sources.json, jardin.json et les recueils) : aucune pièce entière dans l'app ;
 le Petit bréviaire du Sacré-Cœur (breviaire-sc:*) en reprend des passages épars, mis au masculin (decisions.txt).
 Transcription : lue sur l'image page par page (150 dpi), couche texte archive.org en contrôle (decisions.txt).
@@ -51,6 +52,45 @@ REGLES = [
 	('acte-de-contrition', 'assez punie', 'assez puni'),
 	('acte-de-contrition', "m'ont déjà précipitée", "m'ont déjà précipité"),
 	('acte-de-contrition', 'une si misérable pécheresse', 'un si misérable pécheur'),
+	# Section II
+	('exercice-du-matin', 'Aussitôt que je suis éveillée', 'Aussitôt que je suis éveillé'),
+	('exercice-du-matin', 'je suis plus sujette', 'je suis plus sujet'),
+	('exercice-du-matin', "de m'avoir préservée cette nuit", "de m'avoir préservé cette nuit"),
+	('exercice-du-matin', 'Humblement prosternée à vos pieds', 'Humblement prosterné à vos pieds'),
+	('exercice-du-matin', "qu'une misérable pécheresse", "qu'un misérable pécheur"),
+	('exercice-du-matin', 'et suis tellement marrie', 'et suis tellement marri'),
+	('exercice-du-matin', 'je suis obligée de faire', 'je suis obligé de faire'),
+	('pour-la-sainte-messe', "j'aimerais mieux être privée que", "j'aimerais mieux être privé que"),
+	('pour-la-sainte-messe', 'et ainsi unie je me présente', 'et ainsi uni je me présente'),
+	('pour-la-sainte-messe', 'comme cachée dans ses plaies, couverte de son sang et chargée de ses mérites', 'comme caché dans ses plaies, couvert de son sang et chargé de ses mérites'),
+	('pour-la-sainte-messe', 'et me transformez toute en vous', 'et me transformez tout en vous'),
+	('pour-la-sainte-messe', 'Je me donne aussi toute à vous', 'Je me donne aussi tout à vous'),
+	('oraison-a-jesus-roi', 'votre esclave et votre sujette', 'votre esclave et votre sujet'),
+	('oraison-a-jesus-roi', "après m'avoir vidée", "après m'avoir vidé"),
+	('oraison-a-jesus-roi', 'comme liée et enchaînée', 'comme lié et enchaîné'),
+	('autre-oraison-prodigue', "Voici cette prodigue, ô Père pitoyable, qui a péché contre vous en dissipant les biens dont vous l'avez enrichie.", "Voici ce prodigue, ô Père pitoyable, qui a péché contre vous en dissipant les biens dont vous l'avez enrichi."),
+	('autre-oraison-prodigue', "l'aimable qualité de fille de votre Cœur", "l'aimable qualité de fils de votre Cœur"),
+	('oraison-a-jesus-medecin', 'comme une malade désespérée', 'comme un malade désespéré'),
+	('oraison-a-jesus-medecin', 'car je suis prête à tout souffrir', 'car je suis prêt à tout souffrir'),
+	('oraison-a-jesus-medecin', 'que je sois sauvée', 'que je sois sauvé'),
+	('oraison-a-jesus-medecin', "je suis prête d'employer", "je suis prêt d'employer"),
+	('acte-amour-contrition-parfaite', 'Humblement prosternée devant vous', 'Humblement prosterné devant vous'),
+	('acte-amour-contrition-parfaite', "m'auriez vomie et rejetée", "m'auriez vomi et rejeté"),
+	('acte-amour-contrition-parfaite', 'pauvre misérable pécheresse', 'pauvre misérable pécheur'),
+	('acte-amour-contrition-parfaite', "d'être abandonnée à moi-même", "d'être abandonné à moi-même"),
+	('acte-amour-contrition-parfaite', 'être privée de votre amour', 'être privé de votre amour'),
+	('acte-amour-contrition-parfaite', 'indigne chétive pécheresse', 'indigne chétif pécheur'),
+	('acte-amour-contrition-parfaite', "d'être abîmée dans l'enfer", "d'être abîmé dans l'enfer"),
+	('acte-amour-contrition-parfaite', 'être transformée en vous', 'être transformé en vous'),
+	('acte-amour-contrition-parfaite', "m'être aimée désordonnément", "m'être aimé désordonnément"),
+	('oraison-amour-sacre-coeur', 'anéantie devant vous', 'anéanti devant vous'),
+	('acte-adoration-saint-sacrement', 'que je sois séparée de vous', 'que je sois séparé de vous'),
+	('acte-adoration-sacre-coeur', "qu'étant toute à vous, puisque vous m'avez enfantée", "qu'étant tout à vous, puisque vous m'avez enfanté"),
+	('acte-adoration-sacre-coeur', "Je m'offre donc toute à vous", "Je m'offre donc tout à vous"),
+	('convention-amour-obeissance', "d'être une bonne religieuse", "d'être un bon religieux"),
+	('convention-amour-obeissance', 'humble et obéissante', 'humble et obéissant'),
+	('pacte-avec-le-sacre-coeur', 'humblement prosternée devant vous', 'humblement prosterné devant vous'),
+	('pacte-avec-le-sacre-coeur', 'veux être toute à vous', 'veux être tout à vous'),
 ]
 
 ICI = pathlib.Path(__file__).resolve().parent
