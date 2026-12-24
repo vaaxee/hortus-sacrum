@@ -22,6 +22,8 @@ compact(join(racine, 'data', 'examens', 'tronson.json'), join(cible, 'examens', 
 // dimensions (lot « Dimensions ») : vocabulaire fermé et classement des textes
 compact(join(racine, 'data', 'programme', 'dimensions.json'), join(cible, 'programme', 'dimensions.json'));
 compact(join(racine, 'data', 'programme', 'cycles.json'), join(cible, 'programme', 'cycles.json'));
+// cartes de communion : renvois vers les textes livrés (app/src/lib/communion.ts)
+compact(join(racine, 'data', 'programme', 'communion.json'), join(cible, 'programme', 'communion.json'));
 compact(join(racine, 'data', 'prieres', 'dimensions-textes.json'), join(cible, 'prieres', 'dimensions-textes.json'));
 // Officium parvum B.M.V. (engine/office/parvum.py, d'après Divinum Officium)
 mkdirSync(join(cible, 'office'), { recursive: true });

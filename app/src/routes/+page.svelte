@@ -21,6 +21,8 @@
 	import { actionsDeGraces } from '#lib/anniversaires.ts';
 	import Accueil from '#lib/design/Accueil.svelte';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
+	import CarteCommunion from '#lib/design/CarteCommunion.svelte';
+	import type { GenreDeCarte } from '#lib/communion.ts';
 	import { couronnesDeLaBase, marquerVue, vues, type Couronne } from '#lib/couronnes.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { chargerIndulgences, enClair, enJours, type Indulgences } from '#lib/indulgences.ts';
@@ -270,6 +272,8 @@
 			/* stockage indisponible */
 		}
 	}
+	// cartes de communion : les intentions du jour affiché, plein écran
+	let carte = $state<GenreDeCarte | null>(null);
 	// couronnes : une quête achevée s'annonce une fois, par une carte (recalculée quand on coche)
 	let nouvelle = $state<Couronne | null>(null);
 	$effect(() => {
@@ -307,6 +311,21 @@
 	<div class="voile-couronne" role="dialog" aria-modal="true" aria-label="Couronne achevée : {nouvelle.titre}">
 		<CarteCouronne c={nouvelle} fermer={rendreGrace} />
 	</div>
+{/if}
+{#if jour && carte}
+	{#key carte}
+		<CarteCommunion
+			genre={carte}
+			{jour}
+			{jr}
+			programme={vie.programme}
+			pratiques={vie.pratiques}
+			textes={vie.textes}
+			vocabulaire={vie.vocabulaire}
+			partielles={indulgences && enJours(indulgences.possibles) > 0 ? enClair(indulgences.possibles) : ''}
+			fermer={() => (carte = null)}
+		/>
+	{/key}
 {/if}
 {#if jour}
 	<div class="bandeau" style="background: {teinte(jour)}"></div>
@@ -372,6 +391,11 @@
 				</span>
 			</button>
 		{/if}
+
+		<div class="cartes" role="group" aria-label="Cartes de communion">
+			<button onclick={() => (carte = 'communion')}>Communion</button>
+			<button onclick={() => (carte = 'spirituelle')}>Communion spirituelle</button>
+		</div>
 
 		<section class="liste" aria-label="Liste du jour">
 			<details class="bilan">
@@ -697,6 +721,13 @@
 		margin: 0 0 var(--hs-e4);
 	}
 
+	.cartes {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: var(--hs-e3);
+		margin-top: var(--hs-e5);
+	}
 	.liste {
 		margin-top: var(--hs-e7);
 	}

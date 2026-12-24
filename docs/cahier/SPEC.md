@@ -347,6 +347,11 @@ l'architecture si elle est mauvaise.
   données incomplètes, et ajouter une page d'erreur qui affiche le message réel.
 - **Sub tuum** : la traduction française des invocations n'a pas de source. On garde le latin seul.
 
+### Cartes de communion (24 décembre 2026)
+Sur Aujourd'hui, « Communion » et « Communion spirituelle » ouvrent une carte plein écran, en triptyque : motifs du jour, fins,
+intentions personnelles, prière qui tourne, indulgences et conditions. Prières tirées des seuls textes livrés. Détail :
+`docs/conception/CARTE_COMMUNION_2026-12-24.md`.
+
 ### Méthode de travail
 Les agents spécialisés sont mobilisés :
 - audit des dévotions et de leur organisation ;
