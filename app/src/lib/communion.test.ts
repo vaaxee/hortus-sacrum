@@ -6,7 +6,10 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
 	corpsDeLaPriere,
+	finPrincipale,
+	finsDuJour,
 	motifsDuJour,
+	passageDuMotif,
 	plenieresDuJour,
 	prieresDuJour,
 	type DonneesCommunion,
@@ -16,6 +19,7 @@ import {
 import type { Recueil } from './meditations.ts';
 import { CALENDRIER, corps, CYCLES, dimensions, PLAN, PROGRAMME, TEXTES, VOCABULAIRE } from './programme/donnees-de-test.ts';
 import { journee } from './programme/journee.ts';
+import { vaut } from './programme/quand.ts';
 import { normaliser } from './programme/texte.ts';
 
 const lire = (c: string) => readFileSync(new URL(`../../../${c}`, import.meta.url), 'utf-8');
@@ -67,9 +71,9 @@ describe('prières de la carte', () => {
 });
 
 describe('citations', () => {
-	it('fins, exergue et intentions sont mot pour mot dans leur texte', () => {
-		expect(Object.keys(D.fins).sort()).toEqual([...VOCABULAIRE.fins_principales].sort());
-		for (const c of [D.exergue, D.intentions, ...Object.values(D.fins)]) expect(corps(c.texte), c.phrase).toContain(c.phrase);
+	it('motifs des fins, exergue et intentions sont mot pour mot dans leur texte', () => {
+		for (const c of [D.exergue, D.intentions, D.de_qui, ...Object.values(D.motifs).flat()])
+			expect(corps(c.texte), c.phrase).toContain(c.phrase);
 		expect(TEXTES.get(D.indulgence_spirituelle)?.indulgence).toContain('Acte de communion spirituelle, quelle qu’en soit la formule');
 	});
 	it('les conditions sont celles de l’avis du livret', () => {
@@ -82,6 +86,73 @@ describe('citations', () => {
 			''
 		);
 		expect(nu(sansRenvoi)).toContain(nu(D.conditions.etat));
+	});
+});
+
+describe('fins du jour', () => {
+	const FINS = VOCABULAIRE.fins_principales;
+	const libelles = (date: string) => Object.fromEntries(finsDuJour(D, FINS, jourDe(date)).map((f) => [f.fin, f.motif.libelle]));
+
+	it('chaque passage contient sa phrase, sans titre, consigne ni appel de note', () => {
+		expect(Object.keys(D.motifs).sort()).toEqual([...FINS].sort());
+		for (const [fin, l] of Object.entries(D.motifs)) {
+			expect(new Set(l.map((m) => m.id)).size, fin).toBe(l.length);
+			for (const m of l) {
+				const t = passageDuMotif(m, corps(m.texte));
+				expect(t, m.id).toContain(m.phrase);
+				expect(corps(m.texte), m.id).toContain(t);
+				expect(t, m.id).toMatch(/^\p{Lu}/u);
+				expect(t, m.id).not.toMatch(/^#|Pater, Ave|Or\. jac|[¹²³⁴⁵⁶]/m);
+				expect(t!.length, m.id).toBeLessThan(1500);
+			}
+		}
+	});
+	it('toute l’année : les cinq fins ont un motif, le même pour la même date, et tous servent', () => {
+		const vus = new Set<string>();
+		for (const j of CALENDRIER) {
+			const f = finsDuJour(D, FINS, j);
+			expect(
+				f.map((x) => x.fin),
+				j.date
+			).toEqual(FINS);
+			expect(finsDuJour(D, FINS, j)).toEqual(f);
+			expect(FINS).toContain(finPrincipale(f, new Set(), j.date));
+			for (const x of f) vus.add(`${x.fin}/${x.motif.id}${x.deQui ? ` ${x.deQui}` : ''}`);
+		}
+		for (const fin of FINS)
+			for (const m of D.motifs[fin])
+				for (const q of m.de_qui ? D.de_qui.valeurs : ['']) expect(vus, `${fin} ${m.id} ${q}`).toContain(`${fin}/${m.id}${q && ` ${q}`}`);
+	});
+	it('aucun motif propre à un temps ou une fête hors de sa règle', () => {
+		for (const j of CALENDRIER)
+			for (const { motif: m } of finsDuJour(D, FINS, j))
+				if (m.quand && !m.roulement) expect(vaut(m.quand, j), `${j.date} ${m.id}`).toBe(true);
+	});
+	it('la fête, puis le temps, puis le jour de la semaine', () => {
+		expect(libelles('2026-12-25')).toMatchObject({
+			adoration: 'l’Enfant couché dans la crèche',
+			'action-de-graces': 'pour la naissance de Jésus',
+			reparation: 'pour les cœurs indifférents à l’Enfant Jésus'
+		});
+		// un jeudi : l'Ascension passe avant le Saint-Sacrement
+		expect(libelles('2027-05-06')['action-de-graces']).toBe('pour Jésus qui intercède au ciel');
+		// « Époux de la Bienheureuse Vierge Marie » : la fête est de saint Joseph ; une sainte vierge n'est pas la sainte Vierge
+		expect(libelles('2027-03-19').demande).toBe('vivre et mourir avec saint Joseph');
+		expect(libelles('2026-12-02')['action-de-graces']).not.toBe('pour les grâces reçues par Marie');
+		// les dimanches après la Pentecôte ne sont pas la Pentecôte
+		expect(libelles('2027-07-11')['action-de-graces']).not.toBe('pour les dons du Saint-Esprit');
+	});
+	it('dans un long temps, le motif du temps vient un jour sur deux', () => {
+		const careme = CALENDRIER.filter((j) => j.temps === 'Temps du Carême');
+		const n = careme.filter((j) => libelles(j.date).demande === 'la contrition').length;
+		expect(n).toBeGreaterThan(careme.length / 3);
+		expect(n).toBeLessThan((careme.length * 2) / 3);
+	});
+	it('la principale : la plus propre au jour, et d’abord celle que le jour demande', () => {
+		const f = finsDuJour(D, FINS, jourDe('2027-07-13'));
+		expect(finPrincipale(f, new Set(['reparation']), '2027-07-13')).toBe('action-de-graces'); // mardi, les Anges
+		const n = finsDuJour(D, FINS, jourDe('2026-12-25'));
+		expect(finPrincipale(n, new Set(['reparation']), '2026-12-25')).toBe('reparation');
 	});
 });
 

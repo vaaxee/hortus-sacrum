@@ -1,67 +1,19 @@
-# Carte de communion : motifs et citations, à relire
+# Carte de communion : motifs et citations
 
-Proposition du 24 décembre 2026, **non codée**. Le motif (en gras) est un titre de l’application. La phrase entre guillemets est recopiée mot pour mot d’un texte déjà présent dans la bibliothèque ; le numéro renvoie à la liste des livres en fin de page.
+Tableau relu et approuvé par l’utilisateur le 24 décembre 2026, puis codé (`data/programme/communion.json › motifs`, `finsDuJour()` de `communion.ts`). Le motif (en gras) est un titre de l’application. La phrase entre guillemets est recopiée mot pour mot d’un texte déjà présent dans la bibliothèque ; le numéro renvoie à la liste des livres en fin de page.
 
 Décisions du 24 décembre 2026 : roulement automatique de la réparation (il amende, pour cette carte seulement, le « pas de roue des intentions » du 21 novembre) ; péchés personnels sous « les miens », sans détail ; prière du motif principal visible, les autres à déplier ; intentions personnelles dans leur volet, inchangé.
 
 ## Comment le motif est choisi
 
 1. la fête du jour, son octave, ou une date précise ;
-2. sinon, le temps liturgique ;
+2. sinon, le temps liturgique ; dans les longs temps (Avent, Septuagésime, Carême, temps pascal), un jour sur deux seulement, l’autre jour suivant les règles 3 et 4 ;
 3. sinon, le jour de la semaine ;
 4. sinon, un motif « à tour de rôle ». Le même jour donne toujours le même motif.
 
-Toucher un motif ouvre le passage du livre d’où vient la phrase.
+Toucher un motif ouvre le passage du livre d’où vient la phrase. Au verso, la prière avant la communion (ou la formule de communion spirituelle) reste en tête ; dessous, « Selon les fins du jour » : le passage de la fin principale est ouvert, les autres se déplient. La fin principale est celle dont le motif est le plus propre au jour ; à égalité, une fin que demande le jour, puis à tour de rôle.
 
-## Exemples
-
-**24 décembre 2026, Vigile de la Nativité de Notre-Seigneur**
-
-- Adoration : Jésus qui vient, encore caché
-- Action de grâces : pour la naissance de Jésus
-- Réparation : pour les cœurs indifférents à l'Enfant Jésus
-- Demande : bien préparer mon cœur à Noël
-- Intercession : pour les prêtres et les pasteurs
-
-**25 décembre 2026, Nativité de Notre-Seigneur Jésus-Christ**
-
-- Adoration : l'Enfant couché dans la crèche
-- Action de grâces : pour la naissance de Jésus
-- Réparation : pour les cœurs indifférents à l'Enfant Jésus
-- Demande : le détachement des biens de la terre
-- Intercession : pour les pécheurs
-
-**16 février 2027, Férie de Carême**
-
-- Adoration : Jésus, Roi d'amour et de miséricorde
-- Action de grâces : pour le secours de mon Ange gardien
-- Réparation : pour les haines et les rancunes (de mes amis)
-- Demande : la contrition
-- Intercession : pour les prêtres et les pasteurs
-
-**26 mars 2027, Vendredi saint**
-
-- Adoration : Jésus crucifié
-- Action de grâces : pour la mort de Jésus sur la croix
-- Réparation : pour mes péchés, au souvenir de la Passion
-- Demande : m'unir aux douleurs de Jésus
-- Intercession : pour les pécheurs
-
-**16 mai 2027, Dimanche de la Pentecôte**
-
-- Adoration : la très sainte Trinité, le Saint-Esprit avec le Père et le Fils
-- Action de grâces : pour les dons du Saint-Esprit
-- Réparation : pour les dimanches profanés
-- Demande : la force et la douceur du Saint-Esprit
-- Intercession : pour les peuples qui ne connaissent pas Dieu
-
-**13 juillet 2027, S. Anaclet, Pape et Martyr**
-
-- Adoration : Jésus, Roi d'amour et de miséricorde
-- Action de grâces : pour le secours de mon Ange gardien
-- Réparation : pour les fautes dans les familles
-- Demande : la pureté et la force
-- Intercession : pour les égarés
+Les titres du tableau s’écrivent avec le même texte dans l’application ; un motif présent deux fois (à une fête et à tour de rôle) n’y est déclaré qu’une fois (`roulement`).
 
 ## Adoration : j’adore…
 
@@ -210,9 +162,9 @@ Les péchés marqués ✛ tournent aussi avec « de qui » : les miens, ceux de 
 30. *Chanoine A. Weber, Notre Mère ou le trésor du fervent serviteur de Marie*, « Prière à Notre-Dame du Perpétuel Secours », p. 456-457 (`weber:priere-notre-dame-du-perpetuel-secours`)
 31. *Léon Gautier, Prières à la Vierge d'après les manuscrits du moyen âge, les liturgies, les Pères, etc., cinquième partie : la Vie*, « Prières dans les calamités publiques : épidémie, guerre, guerre civile, pour la paix, pour la France (Léon Gautier, Prières à la Vierge, la Vie) », p. 355-360 (`gautier1897:vie-calamites-publiques`)
 
-## Points à trancher à la relecture
+## Points tranchés et limites
 
-- **Temps longs.** Le temps passe avant le jour de la semaine : la demande reste « la contrition » pendant presque tout le Carême, et l’action de grâces « pour notre rachat » pendant presque tout le temps pascal.
-- **Réparation « de qui ».** Le livre dit « nos frères », pas « le prochain ». Le titre suit le livre.
-- **Neuvaines.** Une neuvaine en cours continue de s’afficher dans les motifs du jour, mais aucun motif de ce tableau ne lui est propre, sauf celle de Noël.
-- **Pentecôte, adoration.** Aucune phrase d’adoration adressée au Saint-Esprit seul n’a été trouvée dans la bibliothèque : la phrase s’adresse à la Trinité.
+- **Longs temps** : alterner (décision du 24 décembre 2026).
+- **Réparation « de qui »** : « mes frères », le mot du livre, et non « le prochain » (même décision).
+- **Neuvaines** : aucune n’a de motif propre ici, sauf celle de Noël ; elles restent dans les motifs du jour.
+- **Pentecôte, adoration** : aucune phrase d’adoration adressée au Saint-Esprit seul n’a été trouvée dans la bibliothèque (A_FOURNIR.md) ; la phrase s’adresse à la Trinité.

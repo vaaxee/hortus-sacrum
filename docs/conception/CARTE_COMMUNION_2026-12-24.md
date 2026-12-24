@@ -33,7 +33,8 @@ mouvement. Échap replie le volet, puis ferme la carte.
 - **Motifs**, dans l'ordre : fête ou octave, mémoires, neuvaines et séries en cours, anniversaires, temps, semaine, mois.
   Une férie simple n'est pas un motif. Le jour d'une neuvaine du programme n'est dit que si sa règle couvre exactement neuf
   jours ; sinon il est omis. Un même objet porté par le programme et par le plan n'apparaît qu'une fois.
-- **Fins** : celles que demande le jour (`Journee.contexte`) sont marquées d'une croix, avec leur raison.
+- **Fins** : chacune a son motif du jour, avec une citation et le passage d'où elle vient
+  (`MOTIFS_DE_COMMUNION_2026-12-24.md`) ; celles que demande le jour (`Journee.contexte`) sont marquées d'une croix, avec leur raison.
 - **Indulgences** : seulement les plénières de l'Enchiridion de 1952 attachées aux prières du jour ; pour la communion
   spirituelle, le n° 164.
 - **Conditions** : « Avis sur les indulgences » du livret, mot pour mot, sauf le renvoi entre parenthèses à l'*Intention
