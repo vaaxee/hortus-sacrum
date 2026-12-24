@@ -163,3 +163,5 @@ n'ont pas de durée : la page propose d'en fixer une.
     régénérer avec les scripts s'ils sont perdus. App : `app/src/lib/somme.ts` (article du jour d'après le marque-page
     de l'appareil, meta `marque-somme`), `/lecture/doctrine` (latin en regard comme l'Évangile), `lec:doctrine` comptée
     dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; reste q. 12-13 (pages n184-n272), puis les ajouter à `pages.json`.  Points douteux : `SOURCES_UTILISEES.md` (Somme).
+14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
+    Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.

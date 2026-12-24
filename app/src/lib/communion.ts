@@ -1,0 +1,229 @@
+/**
+ * Cartes de communion et de communion spirituelle (docs/conception/CARTE_COMMUNION_2026-12-24.md) : les intentions du
+ * jour, réunies pour s'en souvenir avant de communier. Fonctions pures : même date, même contexte → même carte.
+ * La carte décrit la journée (journee(), calendrier, pratiques) ; elle n'y ajoute ni n'en retire rien. Les prières sont
+ * des extraits de textes livrés (data/programme/communion.json), jamais des textes écrits pour elle.
+ */
+import { iso, RANG, type Jour } from './calendrier.ts';
+import { mentionDuTexte } from './indulgences.ts';
+import { occurrenceDu } from './pratiques.ts';
+import { datesDuProfil, vaut, type JourDuProgramme } from './programme/quand.ts';
+import { extraire } from './programme/texte.ts';
+import type { Cycles, Extrait, Journee, Programme, Quand } from './programme/types.ts';
+import { pas } from './roues-calcul.ts';
+import type { FetePerso, Pratique, Texte } from './types.ts';
+
+export type GenreDeCarte = 'communion' | 'spirituelle';
+
+export interface PriereDeCarte {
+	id: string;
+	titre: string;
+	auteur: string;
+	/** Texte de la bibliothèque, ou entrée d'un recueil livré (`recueil` + `cle`). */
+	texte?: string;
+	recueil?: string;
+	cle?: string;
+	extrait?: Extrait;
+	/** Jours où elle passe avant les autres (samedi : à la sainte Vierge…). */
+	quand?: Quand;
+}
+interface Citation {
+	texte: string;
+	phrase: string;
+}
+export interface DonneesCommunion {
+	communion: PriereDeCarte[];
+	spirituelle: PriereDeCarte[];
+	exergue: Citation;
+	fins: Record<string, Citation>;
+	source_fins: string;
+	intentions: Citation;
+	indulgence_spirituelle: string;
+	conditions: { etat: string; ordinaires: string[]; source: string };
+}
+
+let donnees: Promise<DonneesCommunion | null> | undefined;
+export function chargerCommunion(fetchFn: typeof fetch = fetch): Promise<DonneesCommunion | null> {
+	donnees ??= fetchFn('/data/programme/communion.json')
+		.then((r) => (r.ok ? (r.json() as Promise<DonneesCommunion>) : null))
+		.catch(() => null)
+		.then((d) => {
+			if (!d) donnees = undefined; // hors ligne au premier lancement : on réessaiera
+			return d;
+		});
+	return donnees;
+}
+
+// ------------------------------------------------------------------ prière du jour
+
+/**
+ * Les prières de la carte, celle du jour en tête : les prières propres au jour (`quand`) d'abord, sinon une autre chaque
+ * jour, dans l'ordre. Les suivantes servent si la première manque (texte supprimé, recueil non chargé hors ligne).
+ */
+export function prieresDuJour(liste: PriereDeCarte[], j: JourDuProgramme): PriereDeCarte[] {
+	const tourner = (l: PriereDeCarte[]) => {
+		const k = l.length ? pas(j.date, 'jour') % l.length : 0;
+		return [...l.slice(k), ...l.slice(0, k)];
+	};
+	return [...tourner(liste.filter((p) => p.quand && vaut(p.quand, j))), ...tourner(liste.filter((p) => !p.quand))];
+}
+
+/** Le corps d'une prière de la carte, mot pour mot ; null si le texte ou l'ancre manque. */
+export function corpsDeLaPriere(p: PriereDeCarte, corps: string | undefined): string | null {
+	return corps ? extraire(corps, p.extrait) : null;
+}
+
+// ------------------------------------------------------------------ motifs du jour
+
+export interface Motif {
+	genre: string;
+	texte: string;
+	/** « 3e jour », « double de 1re classe »… */
+	detail?: string;
+}
+
+const MOTS_VIDES = new Set(
+	(
+		'a au aux avant d de des du en et l la le les pour par s se son sa ses dans sur un une saint sainte saints saintes ss ste tres ' +
+		'neuvaine octave fete jour jours mois honneur preparer actions graces'
+	).split(' ')
+);
+const mots = (s: string) =>
+	new Set(
+		s
+			.normalize('NFD')
+			.replace(/[̀-ͯ]/g, '')
+			.toLowerCase()
+			.replace(/œ/g, 'oe')
+			.split(/[^a-z]+/)
+			.filter((m) => m && !MOTS_VIDES.has(m))
+	);
+const seRecoupent = (a: string, b: string) => {
+	const x = mots(a);
+	return [...mots(b)].some((m) => x.has(m));
+};
+
+export const ordinal = (n: number) => (n === 1 ? '1er' : `${n}e`);
+const majuscule = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+/** Titre d'une dévotion sans son mot de genre ni son rang : « Neuvaine de Noël — 9e jour » → « Neuvaine de Noël ». */
+const sansRang = (s: string) => s.replace(/\s+—\s+(\d+\s*\/\s*\d+|\d+(er|e) jour)$/, '');
+
+/**
+ * Jour d'une neuvaine du programme (1 à 9), d'après sa règle ; rien si la règle ne couvre pas exactement neuf jours (une
+ * neuvaine livrée avec un jour d'ouverture ou de clôture ne se compte pas ici, plutôt que de se compter mal).
+ */
+function jourDeNeuvaine(regle: Quand | undefined, j: JourDuProgramme): number | undefined {
+	const q = regle?.ou?.find((x) => vaut(x, j)) ?? regle;
+	const place = (l: string[], v: string | null | undefined) => (l.length === 9 && v ? l.indexOf(v) + 1 || undefined : undefined);
+	if (q?.code_tempora) return place(q.code_tempora, j.tempora);
+	if (q?.dates) return place(q.dates, j.date.slice(5));
+	if (q?.autour && q.autour.a - q.autour.de === 8) {
+		const d = new Date(j.date + 'T12:00:00');
+		for (let n = 1; n <= 9; n++) {
+			d.setDate(d.getDate() - 1);
+			if (!vaut({ autour: q.autour }, { date: iso(d), profil: j.profil })) return n;
+		}
+	}
+	return undefined;
+}
+
+export interface EntreesDesMotifs {
+	jour: Jour;
+	jr?: Journee | null;
+	programme?: Pick<Programme, 'entrees'> | null;
+	pratiques?: Pratique[];
+	cycles?: Cycles | null;
+	/** Fêtes et anniversaires de l'utilisateur (tous : le jour est cherché ici ; le baptême ancre une neuvaine). */
+	fetes?: FetePerso[];
+}
+
+/**
+ * Les motifs d'une communion ce jour-là, du plus propre au plus général : la fête, l'octave, les mémoires, les neuvaines et
+ * séries en cours, les anniversaires de l'utilisateur, le temps, le jour de la semaine, le mois.
+ */
+export function motifsDuJour({ jour, jr, programme, pratiques = [], cycles, fetes = [] }: EntreesDesMotifs): Motif[] {
+	const out: Motif[] = [];
+	const rang = RANG[jour.rang] ?? jour.rang;
+	const octave = (s: string) => /octave/i.test(s);
+	const ferie = /^fér/i.test(jour.rang) || /^Férie/.test(jour.office);
+	if (octave(jour.office)) out.push({ genre: 'Octave', texte: jour.office });
+	else if (!ferie) {
+		const genre = /^vigile/i.test(rang) ? 'Vigile' : /^dim/.test(jour.rang) ? 'Dimanche' : 'Fête';
+		// « Vigile · de 1re classe », et non « Vigile · vigile de 1re classe »
+		const detail = rang.toLowerCase().startsWith(genre.toLowerCase()) ? rang.slice(genre.length).trim() : rang;
+		out.push({ genre, texte: jour.office, ...(detail && { detail }) });
+	}
+	for (const c of jour.commemoraisons) if (octave(c)) out.push({ genre: 'Octave', texte: majuscule(c) });
+	for (const c of jour.commemoraisons) if (!octave(c) && !/^Férie/.test(c)) out.push({ genre: 'Mémoire', texte: c });
+
+	// neuvaines et octaves du programme en cours ce jour-là (lignes, ou insérées dans une page)
+	const devotions: Motif[] = [];
+	const dejaOctave = out.filter((m) => m.genre === 'Octave').map((m) => m.texte);
+	if (jr && programme) {
+		const actives = new Set([...jr.lignes, ...jr.lectures].flatMap((l) => [l.id, ...l.invites]));
+		for (const ids of jr.textes.values()) for (const id of ids) actives.add(id);
+		for (const e of programme.entrees) {
+			if (!actives.has(e.id) || !/^(neuvaine|octave)/i.test(e.titre)) continue;
+			if (octave(e.titre) && dejaOctave.some((t) => seRecoupent(t, e.titre))) continue;
+			const n = jourDeNeuvaine(e.quand, { ...jour, profil: datesDuProfil(fetes) });
+			devotions.push({ genre: 'Neuvaine', texte: e.titre, ...(n && { detail: `${ordinal(n)} jour` }) });
+		}
+	}
+	// séries du plan de l'utilisateur, puis premiers vendredi et samedi du calendrier
+	const neuvaine = (s: string) => /^neuvaine/i.test(s);
+	const ajouter = (texte: string, detail?: string) => {
+		const meme = devotions.find((d) => seRecoupent(d.texte, texte));
+		if (meme) meme.detail ??= detail;
+		else devotions.push({ genre: neuvaine(texte) ? 'Neuvaine' : 'Dévotion', texte, ...(detail && { detail }) });
+	};
+	for (const p of pratiques) {
+		if (!p.active || p.supprimeLe || p.type === 'roue' || p.type === 'mois' || p.type === 'jour_semaine') continue;
+		const o = occurrenceDu(p, jour.date);
+		if (o && (o.total || p.regle.genre === 'mensuel'))
+			ajouter(p.titre, !o.total ? undefined : neuvaine(p.titre) ? `${ordinal(o.rang)} jour` : `${o.rang} / ${o.total}`);
+	}
+	for (const d of jour.devotions) {
+		const serie = d.cle === 'vendredi1' ? /premiers? vendredis?/i : d.cle === 'samedi1' ? /premiers? samedis?/i : null;
+		if (serie && !devotions.some((x) => x.genre === 'Dévotion' && serie.test(x.texte)))
+			devotions.push({ genre: 'Dévotion', texte: sansRang(d.libelle) });
+	}
+	out.push(...devotions);
+
+	const [mm, jj] = [Number(jour.date.slice(5, 7)), Number(jour.date.slice(8))];
+	for (const f of fetes) if (!f.supprimeLe && f.mois === mm && f.jour === jj) out.push({ genre: 'Anniversaire', texte: f.titre });
+
+	const d = new Date(jour.date + 'T12:00:00');
+	out.push({ genre: 'Temps', texte: jour.temps });
+	const semaine = cycles?.jour_semaine[String(d.getDay())]?.note;
+	if (semaine) out.push({ genre: 'Semaine', texte: majuscule(semaine) });
+	const mois = cycles?.mois[String(d.getMonth() + 1)]?.note;
+	if (mois) out.push({ genre: 'Mois', texte: majuscule(mois) });
+	return out;
+}
+
+// ------------------------------------------------------------------ indulgences plénières
+
+export interface Pleniere {
+	id: string;
+	titre: string;
+	mention: string;
+}
+
+/**
+ * Indulgences plénières attachées aux prières du jour (la communion en est une condition) : la part de la mention qui
+ * parle de la plénière, telle qu'elle est imprimée sous le texte ; seulement l'Enchiridion de 1952 (mentionDuTexte).
+ */
+export function plenieresDuJour(ids: Iterable<string>, textes: ReadonlyMap<string, Texte>): Pleniere[] {
+	const out: Pleniere[] = [];
+	for (const id of ids) {
+		const t = textes.get(id);
+		const m = t && mentionDuTexte(t);
+		if (!t || !m) continue;
+		const mention = m
+			.split(/\s+—\s+/)
+			.filter((x) => /pl[ée]ni[èe]re/i.test(x))
+			.join(' — ');
+		if (mention) out.push({ id, titre: t.titre, mention });
+	}
+	return out;
+}

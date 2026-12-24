@@ -389,3 +389,14 @@ mis au masculin (« pécheresse » → « pécheur », accords). Le texte imprim
 champ `corps_source` ; `source.edition` porte « adapté au masculin à la demande de l'utilisateur (2 déc. 2026) ».
 Liste des 92 changements (paroles du Christ et cas douteux tranchés le même jour compris), de ce qui est laissé et de D3 (tranché : solution mixte) : `docs/audits/MASCULIN_BREVIAIRE_SC_2026-12-02.md` ;
 script : `engine/recueils/breviaire_sc/masculin.py`.
+
+## Cartes de communion : images et textes (24 déc. 2026)
+
+| Usage | Source |
+|---|---|
+| Vantaux et lunette de la carte de communion (`app/static/communion/rubens-*`) | Peter Paul Rubens, *The Adoration of the Eucharist*, v. 1626, Art Institute of Chicago, 1937.1012, Mr. and Mrs. Martin A. Ryerson Collection, domaine public : https://www.artic.edu/artworks/25790 |
+| Vantaux et bandeau « LOCHVS SACTVS » de la carte de communion spirituelle (`app/static/communion/lombardo-*`) | Tullio Lombardo, *Tabernacle Relief with Flanking Angels*, v. 1480-1500, Cleveland Museum of Art, 1975.105, J. H. Wade Fund, CC0 : https://clevelandart.org/art/1975.105 |
+
+Images recadrées et réduites, sans retouche. Les prières des cartes sont des extraits de textes déjà livrés, sans texte
+nouveau (`data/programme/communion.json`). Deux coquilles d'OCR corrigées au passage dans `mois-purgatoire`, J:22 :
+« « Mon Jésus » (guillemet lu « ce ») et « souffrantes » (coupé en deux).

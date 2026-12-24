@@ -1,0 +1,276 @@
+{
+	"description": "Cartes de communion et de communion spirituelle (docs/conception/CARTE_COMMUNION_2026-12-24.md). Rien n'est écrit ici : chaque prière est un extrait, par ancres exactes, d'un texte déjà livré (bibliothèque ou recueil), vérifié par communion.test.ts. Le jour choisit : d'abord les prières dont « quand » vaut ce jour-là, sinon une autre chaque jour, dans l'ordre.",
+	"communion": [
+		{
+			"id": "gertrude",
+			"titre": "Prière avant la communion",
+			"auteur": "Sainte Gertrude",
+			"texte": "gertrude:communion-a-jesus-christ",
+			"extrait": {
+				"de": "O très-aimant Seigneur Jésus",
+				"a": "\n\n*L. 5, c. 29.*"
+			}
+		},
+		{
+			"id": "thomas",
+			"titre": "Prière avant la communion",
+			"auteur": "Saint Thomas d'Aquin",
+			"texte": "thomas1921:avant-la-communion"
+		},
+		{
+			"id": "liguori-desir",
+			"titre": "Acte de désir",
+			"auteur": "Saint Alphonse de Liguori",
+			"texte": "liguori1841:preparation-communion",
+			"extrait": {
+				"section": "## Acte de Désir.",
+				"paras": [
+					1,
+					3
+				]
+			}
+		},
+		{
+			"id": "marguerite-marie",
+			"titre": "Quand on doit communier",
+			"auteur": "Sainte Marguerite-Marie",
+			"texte": "breviaire-sc:exercice-messe",
+			"extrait": {
+				"de": "O mon aimable Sauveur, puisque il y va",
+				"a": "\n\nVenez, ô charitable médecin"
+			}
+		},
+		{
+			"id": "eudes",
+			"titre": "Élévation pour se disposer à la communion",
+			"auteur": "Saint Jean Eudes",
+			"texte": "eudes1905:elevation-avant-la-communion",
+			"extrait": {
+				"de": "Mais puisqu'il vous plaît, ô mon Sauveur",
+				"a": "\n\nO mon cher Jésus, je vous offre toute l'humilité"
+			}
+		},
+		{
+			"id": "liguori-amour",
+			"titre": "Acte d'amour",
+			"auteur": "Saint Alphonse de Liguori",
+			"texte": "liguori1841:preparation-communion",
+			"extrait": {
+				"section": "## Acte d'Amour.",
+				"paras": [
+					1,
+					9
+				]
+			}
+		},
+		{
+			"id": "gertrude-desir",
+			"titre": "Prière avant la communion",
+			"auteur": "Sainte Gertrude",
+			"texte": "gertrude:priere-avant-la-communion",
+			"extrait": {
+				"de": "O Jésus, mille et mille fois"
+			}
+		},
+		{
+			"id": "liguori-humilite",
+			"titre": "Acte d'humilité",
+			"auteur": "Saint Alphonse de Liguori",
+			"texte": "liguori1841:preparation-communion",
+			"extrait": {
+				"section": "## Acte d'Humilité.",
+				"paras": [
+					1,
+					9
+				]
+			}
+		},
+		{
+			"id": "quotidienne",
+			"titre": "Prière pour la communion quotidienne",
+			"auteur": "Manuel des adorateurs, Notre-Dame du Chemin",
+			"texte": "ndchemin1920:priere-pour-la-communion-quotidienne"
+		},
+		{
+			"id": "liguori-marie",
+			"titre": "À la sainte Vierge, avant de communier",
+			"auteur": "Saint Alphonse de Liguori",
+			"texte": "liguori1841:preparation-communion",
+			"extrait": {
+				"de": "Très-sainte Vierge Marie, ma mère, voici que je m'approche",
+				"a": "\n\n¹ Qui manducat"
+			},
+			"quand": {
+				"jours_semaine": [
+					6
+				]
+			}
+		},
+		{
+			"id": "liguori-douleur",
+			"titre": "Acte de douleur",
+			"auteur": "Saint Alphonse de Liguori",
+			"texte": "liguori1841:preparation-communion",
+			"extrait": {
+				"section": "## Acte de Douleur.",
+				"paras": [
+					1,
+					9
+				]
+			},
+			"quand": {
+				"jours_semaine": [
+					5
+				]
+			}
+		},
+		{
+			"id": "tous-les-saints",
+			"titre": "À tous les saints, avant la communion",
+			"auteur": "Sainte Gertrude",
+			"texte": "gertrude:communion-a-tous-les-saints",
+			"extrait": {
+				"de": "O vous tous, Saints et Saintes de Dieu",
+				"a": "\n\n*Pour obtenir cette grâce"
+			},
+			"quand": {
+				"dates": [
+					"11-01"
+				]
+			}
+		}
+	],
+	"spirituelle": [
+		{
+			"id": "liguori",
+			"titre": "Acte pour la communion spirituelle",
+			"auteur": "Saint Alphonse de Liguori",
+			"recueil": "liguori-visites",
+			"cle": "I:0",
+			"extrait": {
+				"section": "### Acte pour la communion spirituelle",
+				"paras": [
+					1,
+					2
+				]
+			}
+		},
+		{
+			"id": "marguerite-marie",
+			"titre": "Quand on n'a pas le bonheur de communier",
+			"auteur": "Sainte Marguerite-Marie",
+			"texte": "breviaire-sc:exercice-messe",
+			"extrait": {
+				"de": "Mon divin Jésus, puisque mes péchés me rendent indigne",
+				"a": "\n\nMon aimable Jésus, par la plaie sacrée"
+			}
+		},
+		{
+			"id": "leonard",
+			"titre": "À la communion du prêtre",
+			"auteur": "Saint Léonard de Port-Maurice",
+			"texte": "liguori1841:messe-leonard-port-maurice",
+			"extrait": {
+				"de": "Venez, mon cher Jésus, venez dans mon pauvre cœur",
+				"a": "\n\nAprès cette Communion spirituelle"
+			}
+		},
+		{
+			"id": "eudes",
+			"titre": "Veni, Domine Jesu",
+			"auteur": "Saint Jean Eudes",
+			"texte": "eudes1906:exercice-durant-la-journee",
+			"extrait": {
+				"de": "Venez, Seigneur Jésus, venez dans mon esprit",
+				"a": " »"
+			}
+		},
+		{
+			"id": "marguerite-marie-desir",
+			"titre": "Quand on n'a pas le bonheur de communier",
+			"auteur": "Sainte Marguerite-Marie",
+			"texte": "breviaire-sc:exercice-messe",
+			"extrait": {
+				"de": "Venez donc, unique objet qui me contente",
+				"a": "\n\n« *Mon fils"
+			}
+		},
+		{
+			"id": "gertrude",
+			"titre": "Communion spirituelle",
+			"auteur": "Sainte Gertrude et sainte Mechtilde",
+			"texte": "gertrude:messe-domine-non-sum-dignus",
+			"extrait": {
+				"de": "O source vivifiante des eaux vives",
+				"a": "\n\n*Si vous en avez le temps"
+			}
+		},
+		{
+			"id": "purgatoire",
+			"titre": "Communion spirituelle pour les âmes du purgatoire",
+			"auteur": "Abbé Berlioux, Mois des âmes du Purgatoire",
+			"recueil": "mois-purgatoire",
+			"cle": "J:22",
+			"extrait": {
+				"de": "Mon Jésus ! je vous crois ici présent",
+				"a": " »\n\nEXEMPLE"
+			},
+			"quand": {
+				"ou": [
+					{
+						"jours_semaine": [
+							1
+						]
+					},
+					{
+						"dates": [
+							"11-02"
+						]
+					}
+				]
+			}
+		}
+	],
+	"exergue": {
+		"texte": "liguori1841:preparation-communion",
+		"phrase": "Saint François de Sales nous enseigne que la principale intention d'une âme en communiant doit être de faire des progrès dans l'amour de Dieu, car il convient de recevoir par amour celui qui s'est donné à nous uniquement par amour."
+	},
+	"fins": {
+		"adoration": {
+			"texte": "bonaventure1846:prieres-pendant-la-messe",
+			"phrase": "pour reconnaître votre souverain domaine sur moi et sur toutes les créatures"
+		},
+		"action-de-graces": {
+			"texte": "bonaventure1846:prieres-pendant-la-messe",
+			"phrase": "en actions de grâces de tous les bienfaits dont vous m'avez comblé"
+		},
+		"reparation": {
+			"texte": "bonaventure1846:prieres-pendant-la-messe",
+			"phrase": "pour l'expiation de mes péchés"
+		},
+		"demande": {
+			"texte": "bonaventure1846:prieres-pendant-la-messe",
+			"phrase": "afin d'obtenir de votre infinie bonté, pour moi, pour mes parents, pour mes bienfaiteurs, mes amis et mes ennemis, ces grâces précieuses de salut"
+		},
+		"intercession": {
+			"texte": "bonaventure1846:prieres-pendant-la-messe",
+			"phrase": "je vous recommande, ô mon Dieu ! toute l'Eglise catholique, notre saint Père le Pape, notre Evêque, tous les pasteurs des ames"
+		}
+	},
+	"source_fins": "Prières pendant la messe, Psautier de saint Bonaventure (Gallifet), 1846",
+	"intentions": {
+		"texte": "breviaire-sc:exercice-messe",
+		"phrase": "je m'unis à toutes les intentions que vous avez eues en instituant ce saint sacrifice"
+	},
+	"indulgence_spirituelle": "jardin:acte-d-intention-de-communion-spirituelle-perpetuelle",
+	"conditions": {
+		"etat": "Pour gagner une indulgence, il faut être baptisé, en état de grâce au moins à la fin des œuvres prescrites, et avoir l’intention, au moins générale, de la gagner. L’indulgence plénière demande en outre le détachement de toute affection au péché, même véniel ; à défaut, elle n’est gagnée qu’en partie.",
+		"ordinaires": [
+			"la confession sacramentelle, dans les huit jours qui précèdent ou suivent (ceux qui se confessent deux fois le mois en sont dispensés, sauf pour le jubilé)",
+			"la sainte communion, la veille, le jour même ou dans l’octave",
+			"la visite d’une église ou d’un oratoire public",
+			"des prières aux intentions du Souverain Pontife (cinq Pater, Ave et Gloria, ou toute autre prière)"
+		],
+		"source": "Livret, « Avis sur les indulgences », d’après l’Enchiridion de 1952"
+	}
+}
