@@ -35,6 +35,8 @@ test('un saint sans image ancienne sûre n’en a pas', async ({ page }) => {
 
 test('l’ancien choix « gravure à l’or » de l’accueil revient à l’œuvre du jour', async ({ page }) => {
 	await page.addInitScript(() => localStorage.setItem('accueil-image', 'gravure'));
+	// l'accueil ne s'ouvre que sur le jour même
+	await page.clock.setFixedTime(new Date('2026-12-24T09:00:00+01:00'));
 	await page.goto('/?date=2026-12-24');
 	const accueil = page.getByRole('dialog', { name: 'Accueil' });
 	await expect(accueil.locator('.illustration img')).toBeVisible({ timeout: 60_000 });
