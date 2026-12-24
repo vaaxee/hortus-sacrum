@@ -454,14 +454,6 @@
 		},
 		{
 			"sujets": [
-				"saint-eustache"
-			],
-			"quand": {
-				"office": "^S\\. Eustache"
-			}
-		},
-		{
-			"sujets": [
 				"saint-matthieu"
 			],
 			"quand": {
@@ -634,6 +626,134 @@
 			],
 			"quand": {
 				"office": "Notre-Dame|Sainte-Marie-aux-Neiges|Cœur Immaculé|Nom de Marie|Maternité de la Bienheureuse|Office de la Sainte Vierge"
+			}
+		},
+		{
+			"sujets": [
+				"saint-vincent"
+			],
+			"quand": {
+				"office": "^Ss\\. Vincent et Anastase"
+			}
+		},
+		{
+			"sujets": [
+				"saint-blaise"
+			],
+			"quand": {
+				"office": "^S\\. Blaise"
+			}
+		},
+		{
+			"sujets": [
+				"saint-matthias"
+			],
+			"quand": {
+				"office": "S\\. Matthias, Apôtre$"
+			}
+		},
+		{
+			"sujets": [
+				"saint-thomas-aquin"
+			],
+			"quand": {
+				"office": "^S\\. Thomas d’Aquin"
+			}
+		},
+		{
+			"sujets": [
+				"saint-benoit"
+			],
+			"quand": {
+				"office": "^S\\. Benoît, Abbé"
+			}
+		},
+		{
+			"sujets": [
+				"saint-francois-paule"
+			],
+			"quand": {
+				"office": "^S\\. François de Paule"
+			}
+		},
+		{
+			"sujets": [
+				"saint-jacques-mineur"
+			],
+			"quand": {
+				"office": "^Ss\\. Philippe et Jacques"
+			}
+		},
+		{
+			"sujets": [
+				"saint-bernardin"
+			],
+			"quand": {
+				"office": "^S\\. Bernardin de Sienne"
+			}
+		},
+		{
+			"sujets": [
+				"saint-philippe-neri"
+			],
+			"quand": {
+				"office": "^S\\. Philippe Neri"
+			}
+		},
+		{
+			"sujets": [
+				"saint-barnabe"
+			],
+			"quand": {
+				"office": "^S\\. Barnabé"
+			}
+		},
+		{
+			"sujets": [
+				"saint-antoine-padoue"
+			],
+			"quand": {
+				"office": "^S\\. Antoine de Padoue"
+			}
+		},
+		{
+			"sujets": [
+				"sainte-claire"
+			],
+			"quand": {
+				"office": "^Ste Claire"
+			}
+		},
+		{
+			"sujets": [
+				"saints-come-damien"
+			],
+			"quand": {
+				"office": "^Ss\\. Côme et Damien"
+			}
+		},
+		{
+			"sujets": [
+				"saints-simon-jude"
+			],
+			"quand": {
+				"office": "Ss\\. Simon et Jude"
+			}
+		},
+		{
+			"sujets": [
+				"saint-clement"
+			],
+			"quand": {
+				"office": "^S\\. Clément Ier"
+			}
+		},
+		{
+			"sujets": [
+				"saint-thomas-becket"
+			],
+			"quand": {
+				"office": "^S\\. Thomas, Évêque et Martyr"
 			}
 		}
 	],
@@ -814,7 +934,8 @@
 			"douleurs"
 		],
 		"10": [
-			"rosaire"
+			"rosaire",
+			"vierge"
 		],
 		"11": [
 			"purgatoire"
@@ -950,14 +1071,14 @@
 		"prog:neuvaine-saints-auxiliaires": [
 			"auxiliaires",
 			"saint-georges",
-			"saint-eustache",
-			"sainte-catherine"
+			"sainte-catherine",
+			"saint-blaise"
 		],
 		"prog:neuvaine-quatorze-auxiliaires": [
 			"auxiliaires",
 			"saint-georges",
-			"saint-eustache",
-			"sainte-catherine"
+			"sainte-catherine",
+			"saint-blaise"
 		],
 		"prog:neuvaine-purification": [
 			"presentation"
@@ -986,23 +1107,6 @@
 	},
 	"oeuvres": [
 		{
-			"id": "annonciation-durer",
-			"genre": "gravure",
-			"sujets": [
-				"annonciation"
-			],
-			"titre": "L’Annonciation",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1503-1505",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.8",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.8",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.8/1959.99.8_web.jpg",
-			"l": 560,
-			"h": 771
-		},
-		{
 			"id": "annonciation-bouts",
 			"genre": "tableau",
 			"sujets": [
@@ -1017,7 +1121,8 @@
 			"page": "https://clevelandart.org/art/1942.635",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1942.635/1942.635_web.jpg",
 			"l": 560,
-			"h": 676
+			"h": 676,
+			"couleur": 24.4
 		},
 		{
 			"id": "annonciation-heures",
@@ -1040,24 +1145,8 @@
 				14
 			],
 			"l": 560,
-			"h": 802
-		},
-		{
-			"id": "visitation-durer",
-			"genre": "gravure",
-			"sujets": [
-				"visitation"
-			],
-			"titre": "La Visitation",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1504",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.9",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.9",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.9/1959.99.9_web.jpg",
-			"l": 560,
-			"h": 783
+			"h": 802,
+			"couleur": 21.9
 		},
 		{
 			"id": "visitation-boucicaut",
@@ -1080,64 +1169,8 @@
 				36
 			],
 			"l": 560,
-			"h": 805
-		},
-		{
-			"id": "visitation-vrelant",
-			"genre": "enluminure",
-			"sujets": [
-				"visitation"
-			],
-			"titre": "La Visitation, livre d’heures",
-			"auteur": "Guillaume Vrelant",
-			"date": "v. 1470-1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1954.140.3",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1954.140.3",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1954.140.3/1954.140.3_print.jpg",
-			"recadrage": [
-				22,
-				7,
-				8,
-				20
-			],
-			"l": 560,
-			"h": 796
-		},
-		{
-			"id": "nativite-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"nativite"
-			],
-			"titre": "La Nativité",
-			"auteur": "Martin Schongauer",
-			"date": "1470-1475",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1939.448",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1939.448",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1939.448/1939.448_web.jpg",
-			"l": 557,
-			"h": 839
-		},
-		{
-			"id": "nativite-david",
-			"genre": "tableau",
-			"sujets": [
-				"nativite"
-			],
-			"titre": "La Nativité",
-			"auteur": "Gérard David",
-			"date": "v. 1485-1490",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1958.320",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1958.320",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1958.320/1958.320_web.jpg",
-			"l": 560,
-			"h": 806
+			"h": 805,
+			"couleur": 31.4
 		},
 		{
 			"id": "nativite-orquevaulx",
@@ -1160,7 +1193,8 @@
 				20
 			],
 			"l": 560,
-			"h": 738
+			"h": 738,
+			"couleur": 22.3
 		},
 		{
 			"id": "bergers-dolci",
@@ -1177,41 +1211,8 @@
 			"page": "https://clevelandart.org/art/1968.22",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1968.22/1968.22_web.jpg",
 			"l": 560,
-			"h": 701
-		},
-		{
-			"id": "circoncision-durer",
-			"genre": "gravure",
-			"sujets": [
-				"circoncision"
-			],
-			"titre": "La Circoncision",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1504-1505",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.11",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.11",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.11/1959.99.11_web.jpg",
-			"l": 560,
-			"h": 777
-		},
-		{
-			"id": "mages-durer",
-			"genre": "gravure",
-			"sujets": [
-				"mages"
-			],
-			"titre": "L’Adoration des mages",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1501-1503",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.12",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.12",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.12/1959.99.12_web.jpg",
-			"l": 560,
-			"h": 786
+			"h": 701,
+			"couleur": 19.9
 		},
 		{
 			"id": "mages-geertgen",
@@ -1228,7 +1229,8 @@
 			"page": "https://clevelandart.org/art/1951.353",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1951.353/1951.353_web.jpg",
 			"l": 537,
-			"h": 840
+			"h": 840,
+			"couleur": 23.7
 		},
 		{
 			"id": "mages-hoo",
@@ -1251,81 +1253,8 @@
 				30
 			],
 			"l": 560,
-			"h": 755
-		},
-		{
-			"id": "presentation-durer",
-			"genre": "gravure",
-			"sujets": [
-				"presentation"
-			],
-			"titre": "La Présentation au Temple",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1504-1505",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.13",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.13",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.13/1959.99.13_web.jpg",
-			"l": 560,
-			"h": 779
-		},
-		{
-			"id": "presentation-vrelant",
-			"genre": "enluminure",
-			"sujets": [
-				"presentation"
-			],
-			"titre": "La Présentation au Temple, livre d’heures",
-			"auteur": "Guillaume Vrelant",
-			"date": "v. 1470-1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1954.140.4",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1954.140.4",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1954.140.4/1954.140.4_print.jpg",
-			"recadrage": [
-				22,
-				7,
-				8,
-				20
-			],
-			"l": 560,
-			"h": 818
-		},
-		{
-			"id": "recouvrement-durer",
-			"genre": "gravure",
-			"sujets": [
-				"recouvrement"
-			],
-			"titre": "Jésus parmi les docteurs",
-			"auteur": "Albrecht Dürer",
-			"date": "1504-1505",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1922.299",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1922.299",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1922.299/1922.299_web.jpg",
-			"l": 560,
-			"h": 780
-		},
-		{
-			"id": "fuite-durer",
-			"genre": "gravure",
-			"sujets": [
-				"fuite"
-			],
-			"titre": "La Fuite en Égypte",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1503-1505",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.14",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.14",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.14/1959.99.14_web.jpg",
-			"l": 560,
-			"h": 778
+			"h": 755,
+			"couleur": 19.4
 		},
 		{
 			"id": "fuite-psautier",
@@ -1342,24 +1271,8 @@
 			"page": "https://clevelandart.org/art/1953.145.6",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1953.145.6/1953.145.6_web.jpg",
 			"l": 560,
-			"h": 751
-		},
-		{
-			"id": "famille-durer",
-			"genre": "gravure",
-			"sujets": [
-				"famille"
-			],
-			"titre": "La Sainte Famille",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1495",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1989.231",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1989.231",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1989.231/1989.231_web.jpg",
-			"l": 560,
-			"h": 703
+			"h": 751,
+			"couleur": 19.6
 		},
 		{
 			"id": "famille-rubens",
@@ -1376,110 +1289,8 @@
 			"page": "https://www.artic.edu/artworks/27310",
 			"fichier": "https://www.artic.edu/iiif/2/caac7478-b78f-a94d-a36c-fc5dde17e7c9/full/843,/0/default.jpg",
 			"l": 560,
-			"h": 702
-		},
-		{
-			"id": "bapteme-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"bapteme"
-			],
-			"titre": "Le Baptême du Christ",
-			"auteur": "Martin Schongauer",
-			"date": "v. 1480-1490",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1952.78",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1952.78",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1952.78/1952.78_web.jpg",
-			"l": 560,
-			"h": 557
-		},
-		{
-			"id": "transfiguration-altdorfer",
-			"genre": "gravure",
-			"sujets": [
-				"transfiguration"
-			],
-			"titre": "La Transfiguration",
-			"auteur": "Albrecht Altdorfer",
-			"date": "v. 1515",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1932.330.15",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1932.330.15",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1932.330.15/1932.330.15_web.jpg",
-			"l": 557,
-			"h": 839
-		},
-		{
-			"id": "rameaux-pencz",
-			"genre": "gravure",
-			"sujets": [
-				"rameaux"
-			],
-			"titre": "L’Entrée à Jérusalem",
-			"auteur": "Georg Pencz",
-			"date": "v. 1534-1535",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1946.398",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1946.398",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1946.398/1946.398_web.jpg",
-			"l": 560,
-			"h": 389
-		},
-		{
-			"id": "cene-durer",
-			"genre": "gravure",
-			"sujets": [
-				"cene",
-				"eucharistie"
-			],
-			"titre": "La Cène",
-			"auteur": "Albrecht Dürer",
-			"date": "1510",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1926.112",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1926.112",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1926.112/1926.112_web.jpg",
-			"l": 560,
-			"h": 755
-		},
-		{
-			"id": "lavement-durer",
-			"genre": "gravure",
-			"sujets": [
-				"cene"
-			],
-			"titre": "Le Lavement des pieds",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1509-1510",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1960.229",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1960.229",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1960.229/1960.229_web.jpg",
-			"l": 560,
-			"h": 723
-		},
-		{
-			"id": "agonie-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"agonie"
-			],
-			"titre": "L’Agonie au jardin des Oliviers",
-			"auteur": "Martin Schongauer",
-			"date": "v. 1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1922.91",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1922.91",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1922.91/1922.91_web.jpg",
-			"l": 560,
-			"h": 784
+			"h": 702,
+			"couleur": 24.1
 		},
 		{
 			"id": "agonie-viti",
@@ -1496,24 +1307,8 @@
 			"page": "https://clevelandart.org/art/1927.161",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1927.161/1927.161_web.jpg",
 			"l": 560,
-			"h": 703
-		},
-		{
-			"id": "flagellation-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"flagellation"
-			],
-			"titre": "La Flagellation",
-			"auteur": "Martin Schongauer",
-			"date": "v. 1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1923.276",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1923.276",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1923.276/1923.276_web.jpg",
-			"l": 560,
-			"h": 769
+			"h": 703,
+			"couleur": 22.6
 		},
 		{
 			"id": "flagellation-veneziano",
@@ -1530,58 +1325,8 @@
 			"page": "https://clevelandart.org/art/1950.374",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1950.374/1950.374_web.jpg",
 			"l": 560,
-			"h": 788
-		},
-		{
-			"id": "epines-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"epines"
-			],
-			"titre": "Le Couronnement d’épines",
-			"auteur": "Martin Schongauer",
-			"date": "1470-1482",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1922.89",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1922.89",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1922.89/1922.89_web.jpg",
-			"l": 560,
-			"h": 782
-		},
-		{
-			"id": "epines-bible",
-			"genre": "enluminure",
-			"sujets": [
-				"epines"
-			],
-			"titre": "Le Couronnement d’épines, Bible des pauvres",
-			"auteur": "Bavière",
-			"date": "v. 1410",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1958.255.a",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1958.255.a",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1958.255.a/1958.255.a_web.jpg",
-			"l": 560,
-			"h": 787
-		},
-		{
-			"id": "portement-durer",
-			"genre": "gravure",
-			"sujets": [
-				"portement"
-			],
-			"titre": "Le Portement de croix",
-			"auteur": "Albrecht Dürer",
-			"date": "1512",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1921.1170",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1921.1170",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1921.1170/1921.1170_web.jpg",
-			"l": 551,
-			"h": 839
+			"h": 788,
+			"couleur": 30.1
 		},
 		{
 			"id": "portement-tarleton",
@@ -1604,42 +1349,8 @@
 				22
 			],
 			"l": 560,
-			"h": 760
-		},
-		{
-			"id": "sudarium-durer",
-			"genre": "gravure",
-			"sujets": [
-				"face"
-			],
-			"titre": "La sainte Face portée par deux anges",
-			"auteur": "Albrecht Dürer",
-			"date": "1513",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1974.19",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1974.19",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1974.19/1974.19_web.jpg",
-			"l": 560,
-			"h": 411
-		},
-		{
-			"id": "crucifixion-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"crucifixion",
-				"precieux-sang"
-			],
-			"titre": "La Crucifixion aux quatre anges",
-			"auteur": "Martin Schongauer",
-			"date": "v. 1475",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1947.483",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1947.483",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1947.483/1947.483_web.jpg",
-			"l": 560,
-			"h": 819
+			"h": 760,
+			"couleur": 26.8
 		},
 		{
 			"id": "crucifixion-weyden",
@@ -1656,7 +1367,8 @@
 			"page": "https://clevelandart.org/art/1931.449",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1931.449/1931.449_web.jpg",
 			"l": 560,
-			"h": 757
+			"h": 757,
+			"couleur": 16.0
 		},
 		{
 			"id": "crucifixion-bologna",
@@ -1674,42 +1386,8 @@
 			"page": "https://clevelandart.org/art/1924.1013",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1924.1013/1924.1013_web.jpg",
 			"l": 560,
-			"h": 755
-		},
-		{
-			"id": "homme-douleurs-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"sacre-coeur",
-				"precieux-sang"
-			],
-			"titre": "Le Christ de douleurs entre la Vierge et saint Jean",
-			"auteur": "Martin Schongauer",
-			"date": "1470-1475",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1939.67",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1939.67",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1939.67/1939.67_web.jpg",
-			"l": 560,
-			"h": 700
-		},
-		{
-			"id": "pieta-goltzius",
-			"genre": "gravure",
-			"sujets": [
-				"douleurs"
-			],
-			"titre": "La Pietà",
-			"auteur": "Hendrick Goltzius",
-			"date": "1596",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1926.439",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1926.439",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1926.439/1926.439_web.jpg",
-			"l": 560,
-			"h": 786
+			"h": 755,
+			"couleur": 36.0
 		},
 		{
 			"id": "pieta-libri",
@@ -1726,7 +1404,8 @@
 			"page": "https://clevelandart.org/art/1951.394",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1951.394/1951.394_web.jpg",
 			"l": 557,
-			"h": 840
+			"h": 840,
+			"couleur": 22.4
 		},
 		{
 			"id": "douleurs-cornelisz",
@@ -1743,58 +1422,8 @@
 			"page": "https://www.artic.edu/artworks/25787",
 			"fichier": "https://www.artic.edu/iiif/2/4a17bb4f-36a8-e032-506f-77f8a214877b/full/843,/0/default.jpg",
 			"l": 560,
-			"h": 718
-		},
-		{
-			"id": "tombeau-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"tombeau"
-			],
-			"titre": "La Mise au tombeau",
-			"auteur": "Martin Schongauer",
-			"date": "v. 1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1925.27",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1925.27",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1925.27/1925.27_web.jpg",
-			"l": 560,
-			"h": 786
-		},
-		{
-			"id": "tombeau-bassano",
-			"genre": "tableau",
-			"sujets": [
-				"tombeau"
-			],
-			"titre": "La Mise au tombeau",
-			"auteur": "Leandro Bassano",
-			"date": "v. 1580",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1916.806",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1916.806",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1916.806/1916.806_web.jpg",
-			"l": 560,
-			"h": 716
-		},
-		{
-			"id": "resurrection-durer",
-			"genre": "gravure",
-			"sujets": [
-				"resurrection"
-			],
-			"titre": "La Résurrection",
-			"auteur": "Albrecht Dürer",
-			"date": "1510",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1926.122",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1926.122",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1926.122/1926.122_web.jpg",
-			"l": 560,
-			"h": 777
+			"h": 718,
+			"couleur": 23.8
 		},
 		{
 			"id": "resurrection-konig",
@@ -1811,7 +1440,8 @@
 			"page": "https://clevelandart.org/art/2017.192",
 			"fichier": "https://openaccess-cdn.clevelandart.org/2017.192/2017.192_web.jpg",
 			"l": 560,
-			"h": 744
+			"h": 744,
+			"couleur": 23.1
 		},
 		{
 			"id": "resurrection-cherico",
@@ -1828,24 +1458,8 @@
 			"page": "https://clevelandart.org/art/1955.76",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1955.76/1955.76_web.jpg",
 			"l": 560,
-			"h": 618
-		},
-		{
-			"id": "ascension-durer",
-			"genre": "gravure",
-			"sujets": [
-				"ascension"
-			],
-			"titre": "L’Ascension",
-			"auteur": "Albrecht Dürer",
-			"date": "1509-1511",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1962.392",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1962.392",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1962.392/1962.392_web.jpg",
-			"l": 560,
-			"h": 726
+			"h": 618,
+			"couleur": 20.4
 		},
 		{
 			"id": "ascension-orquevaulx",
@@ -1868,24 +1482,8 @@
 				25
 			],
 			"l": 519,
-			"h": 840
-		},
-		{
-			"id": "pentecote-campagnola",
-			"genre": "gravure",
-			"sujets": [
-				"pentecote"
-			],
-			"titre": "La Descente du Saint-Esprit",
-			"auteur": "Domenico Campagnola",
-			"date": "1518",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1924.215",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1924.215",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1924.215/1924.215_web.jpg",
-			"l": 560,
-			"h": 614
+			"h": 840,
+			"couleur": 25.1
 		},
 		{
 			"id": "pentecote-poyet",
@@ -1902,7 +1500,8 @@
 			"page": "https://clevelandart.org/art/1924.426",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1924.426/1924.426_web.jpg",
 			"l": 560,
-			"h": 809
+			"h": 809,
+			"couleur": 27.5
 		},
 		{
 			"id": "pentecote-psautier",
@@ -1919,58 +1518,8 @@
 			"page": "https://clevelandart.org/art/1953.145.3",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1953.145.3/1953.145.3_web.jpg",
 			"l": 560,
-			"h": 775
-		},
-		{
-			"id": "assomption-durer",
-			"genre": "gravure",
-			"sujets": [
-				"assomption"
-			],
-			"titre": "L’Assomption et le Couronnement de la Vierge",
-			"auteur": "Albrecht Dürer",
-			"date": "1510",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.19",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.19",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.19/1959.99.19_web.jpg",
-			"l": 560,
-			"h": 773
-		},
-		{
-			"id": "assomption-valdes",
-			"genre": "tableau",
-			"sujets": [
-				"assomption"
-			],
-			"titre": "L’Assomption de la Vierge",
-			"auteur": "Juan de Valdés Leal",
-			"date": "v. 1670-1672",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1987.7",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1987.7",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1987.7/1987.7_web.jpg",
-			"l": 559,
-			"h": 840
-		},
-		{
-			"id": "dormition-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"dormition"
-			],
-			"titre": "La Mort de la Vierge",
-			"auteur": "Martin Schongauer",
-			"date": "1470-1475",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1956.744",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1956.744",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1956.744/1956.744_web.jpg",
-			"l": 560,
-			"h": 833
+			"h": 775,
+			"couleur": 19.5
 		},
 		{
 			"id": "dormition-heiligenkreuz",
@@ -1987,7 +1536,8 @@
 			"page": "https://clevelandart.org/art/1936.496",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1936.496/1936.496_web.jpg",
 			"l": 560,
-			"h": 693
+			"h": 693,
+			"couleur": 15.8
 		},
 		{
 			"id": "couronnement-angelico",
@@ -2004,30 +1554,8 @@
 			"page": "https://clevelandart.org/art/1944.79",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1944.79/1944.79_web.jpg",
 			"l": 560,
-			"h": 403
-		},
-		{
-			"id": "couronnement-vrelant",
-			"genre": "enluminure",
-			"sujets": [
-				"couronnement"
-			],
-			"titre": "Le Couronnement de la Vierge, livre d’heures",
-			"auteur": "Guillaume Vrelant",
-			"date": "v. 1470-1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1954.140.2",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1954.140.2",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1954.140.2/1954.140.2_print.jpg",
-			"recadrage": [
-				22,
-				7,
-				8,
-				20
-			],
-			"l": 560,
-			"h": 780
+			"h": 403,
+			"couleur": 23.3
 		},
 		{
 			"id": "immaculee-murillo",
@@ -2044,24 +1572,8 @@
 			"page": "https://clevelandart.org/art/1959.189",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1959.189/1959.189_web.jpg",
 			"l": 482,
-			"h": 840
-		},
-		{
-			"id": "vierge-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"vierge"
-			],
-			"titre": "La Vierge à l’Enfant",
-			"auteur": "Martin Schongauer",
-			"date": "v. 1475",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1924.224",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1924.224",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1924.224/1924.224_web.jpg",
-			"l": 427,
-			"h": 839
+			"h": 840,
+			"couleur": 13.6
 		},
 		{
 			"id": "vierge-lippi",
@@ -2078,150 +1590,8 @@
 			"page": "https://clevelandart.org/art/1916.802",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1916.802/1916.802_web.jpg",
 			"l": 491,
-			"h": 840
-		},
-		{
-			"id": "vierge-vrelant",
-			"genre": "enluminure",
-			"sujets": [
-				"vierge"
-			],
-			"titre": "La Vierge à l’Enfant, livre d’heures",
-			"auteur": "Guillaume Vrelant",
-			"date": "v. 1470-1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1954.140.5",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1954.140.5",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1954.140.5/1954.140.5_print.jpg",
-			"recadrage": [
-				22,
-				7,
-				8,
-				20
-			],
-			"l": 560,
-			"h": 787
-		},
-		{
-			"id": "rosaire-canuti",
-			"genre": "gravure",
-			"sujets": [
-				"rosaire"
-			],
-			"titre": "Notre-Dame du Rosaire",
-			"auteur": "Domenico Maria Canuti",
-			"date": "1645-1684",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1973.112",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1973.112",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1973.112/1973.112_web.jpg",
-			"l": 560,
-			"h": 795
-		},
-		{
-			"id": "naissance-vierge-durer",
-			"genre": "gravure",
-			"sujets": [
-				"naissance-vierge"
-			],
-			"titre": "La Naissance de la Vierge",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1503-1504",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.5",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.5",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.5/1959.99.5_web.jpg",
-			"l": 560,
-			"h": 779
-		},
-		{
-			"id": "presentation-vierge-durer",
-			"genre": "gravure",
-			"sujets": [
-				"presentation-vierge"
-			],
-			"titre": "La Présentation de la Vierge au Temple",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1502-1503",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.6",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.6",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.6/1959.99.6_web.jpg",
-			"l": 560,
-			"h": 786
-		},
-		{
-			"id": "joachim-durer",
-			"genre": "gravure",
-			"sujets": [
-				"joachim"
-			],
-			"titre": "Saint Joachim et l’ange",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1504",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.3",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.3",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.3/1959.99.3_web.jpg",
-			"l": 560,
-			"h": 783
-		},
-		{
-			"id": "porte-doree-durer",
-			"genre": "gravure",
-			"sujets": [
-				"anne",
-				"joachim"
-			],
-			"titre": "Saint Joachim et sainte Anne à la Porte dorée",
-			"auteur": "Albrecht Dürer",
-			"date": "1504",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1959.99.4",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1959.99.4",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.4/1959.99.4_web.jpg",
-			"l": 560,
-			"h": 792
-		},
-		{
-			"id": "anne-wechtlin",
-			"genre": "gravure",
-			"sujets": [
-				"anne"
-			],
-			"titre": "Sainte Anne, la Vierge et l’Enfant",
-			"auteur": "Hans Wechtlin",
-			"date": "v. 1505",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1971.10",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1971.10",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1971.10/1971.10_web.jpg",
-			"l": 560,
-			"h": 732
-		},
-		{
-			"id": "trinite-durer",
-			"genre": "gravure",
-			"sujets": [
-				"trinite"
-			],
-			"titre": "La Sainte Trinité",
-			"auteur": "Albrecht Dürer",
-			"date": "1511",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1926.106",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1926.106",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1926.106/1926.106_web.jpg",
-			"l": 560,
-			"h": 770
+			"h": 840,
+			"couleur": 22.9
 		},
 		{
 			"id": "trinite-girardin",
@@ -2238,7 +1608,8 @@
 			"page": "https://clevelandart.org/art/1960.79",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1960.79/1960.79_web.jpg",
 			"l": 560,
-			"h": 672
+			"h": 672,
+			"couleur": 20.4
 		},
 		{
 			"id": "trinite-boheme",
@@ -2255,41 +1626,8 @@
 			"page": "https://clevelandart.org/art/1949.537",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1949.537/1949.537_web.jpg",
 			"l": 560,
-			"h": 659
-		},
-		{
-			"id": "joseph-durer",
-			"genre": "gravure",
-			"sujets": [
-				"joseph"
-			],
-			"titre": "Le Mariage de la Vierge et de saint Joseph",
-			"auteur": "Albrecht Dürer",
-			"date": "1504-1505",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1922.290",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1922.290",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1922.290/1922.290_web.jpg",
-			"l": 560,
-			"h": 783
-		},
-		{
-			"id": "agneau-durer",
-			"genre": "gravure",
-			"sujets": [
-				"toussaint"
-			],
-			"titre": "L’Adoration de l’Agneau",
-			"auteur": "Albrecht Dürer",
-			"date": "1511",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1922.94.8",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1922.94.8",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1922.94.8/1922.94.8_web.jpg",
-			"l": 560,
-			"h": 821
+			"h": 659,
+			"couleur": 33.2
 		},
 		{
 			"id": "majeste-peterborough",
@@ -2306,7 +1644,8 @@
 			"page": "https://clevelandart.org/art/1945.132",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1945.132/1945.132_web.jpg",
 			"l": 560,
-			"h": 751
+			"h": 751,
+			"couleur": 29.2
 		},
 		{
 			"id": "jugement-guillebert",
@@ -2329,24 +1668,8 @@
 				14
 			],
 			"l": 530,
-			"h": 840
-		},
-		{
-			"id": "purgatoire-allemagne",
-			"genre": "gravure",
-			"sujets": [
-				"purgatoire"
-			],
-			"titre": "Le Purgatoire",
-			"auteur": "Allemagne",
-			"date": "XVe siècle",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1923.266",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1923.266",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1923.266/1923.266_web.jpg",
-			"l": 560,
-			"h": 725
+			"h": 840,
+			"couleur": 27.9
 		},
 		{
 			"id": "messe-gregoire-baldung",
@@ -2365,25 +1688,8 @@
 			"page": "https://clevelandart.org/art/1952.112",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1952.112/1952.112_web.jpg",
 			"l": 560,
-			"h": 400
-		},
-		{
-			"id": "michel-durer",
-			"genre": "gravure",
-			"sujets": [
-				"saint-michel",
-				"anges"
-			],
-			"titre": "Saint Michel combattant le dragon",
-			"auteur": "Albrecht Dürer",
-			"date": "1511",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1922.94.13",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1922.94.13",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1922.94.13/1922.94.13_web.jpg",
-			"l": 560,
-			"h": 777
+			"h": 400,
+			"couleur": 29.2
 		},
 		{
 			"id": "raphael-botticini",
@@ -2407,41 +1713,8 @@
 				16
 			],
 			"l": 540,
-			"h": 840
-		},
-		{
-			"id": "innocents-altdorfer",
-			"genre": "gravure",
-			"sujets": [
-				"innocents"
-			],
-			"titre": "Le Massacre des Innocents",
-			"auteur": "Albrecht Altdorfer",
-			"date": "1511",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1932.315",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1932.315",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1932.315/1932.315_web.jpg",
-			"l": 560,
-			"h": 736
-		},
-		{
-			"id": "jean-baptiste-campagnola",
-			"genre": "gravure",
-			"sujets": [
-				"saint-jean-baptiste"
-			],
-			"titre": "Saint Jean-Baptiste",
-			"auteur": "Giulio Campagnola",
-			"date": "v. 1505",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1934.247",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1934.247",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1934.247/1934.247_web.jpg",
-			"l": 560,
-			"h": 798
+			"h": 840,
+			"couleur": 22.6
 		},
 		{
 			"id": "jean-baptiste-campin",
@@ -2458,25 +1731,8 @@
 			"page": "https://clevelandart.org/art/1966.238",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1966.238/1966.238_web.jpg",
 			"l": 560,
-			"h": 821
-		},
-		{
-			"id": "pierre-beccafumi",
-			"genre": "gravure",
-			"sujets": [
-				"saint-pierre"
-			],
-			"titre": "Saint Pierre",
-			"auteur": "Domenico Beccafumi",
-			"date": "v. 1547",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "2002.9",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/2002.9",
-			"fichier": "https://openaccess-cdn.clevelandart.org/2002.9/2002.9_web.jpg",
-			"l": 446,
-			"h": 839,
-			"papier": 8
+			"h": 821,
+			"couleur": 13.8
 		},
 		{
 			"id": "pierre-andre-graduel",
@@ -2494,58 +1750,8 @@
 			"page": "https://clevelandart.org/art/1952.87",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1952.87/1952.87_web.jpg",
 			"l": 560,
-			"h": 512
-		},
-		{
-			"id": "andre-reni",
-			"genre": "tableau",
-			"sujets": [
-				"saint-andre"
-			],
-			"titre": "Le Martyre de saint André",
-			"auteur": "Guido Reni",
-			"date": "XVIIe siècle",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1916.784",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1916.784",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1916.784/1916.784_web.jpg",
-			"l": 560,
-			"h": 670
-		},
-		{
-			"id": "paul-baldung",
-			"genre": "gravure",
-			"sujets": [
-				"saint-paul"
-			],
-			"titre": "La Conversion de saint Paul",
-			"auteur": "Hans Baldung",
-			"date": "v. 1515-1517",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1930.540",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1930.540",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1930.540/1930.540_web.jpg",
-			"l": 560,
-			"h": 816
-		},
-		{
-			"id": "jean-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"saint-jean"
-			],
-			"titre": "Saint Jean à Patmos",
-			"auteur": "Martin Schongauer",
-			"date": "1475-1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1952.36",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1952.36",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1952.36/1952.36_web.jpg",
-			"l": 560,
-			"h": 778
+			"h": 512,
+			"couleur": 29.2
 		},
 		{
 			"id": "jean-hey",
@@ -2562,24 +1768,8 @@
 			"page": "https://www.artic.edu/artworks/25749",
 			"fichier": "https://www.artic.edu/iiif/2/266ebd5c-bc67-1e1e-9696-5a8e40e6de80/full/843,/0/default.jpg",
 			"l": 560,
-			"h": 779
-		},
-		{
-			"id": "jacques-maitre-fp",
-			"genre": "gravure",
-			"sujets": [
-				"saint-jacques"
-			],
-			"titre": "Saint Jacques le Majeur",
-			"auteur": "Maître F. P.",
-			"date": "s. d.",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1887.316",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/42",
-			"fichier": "https://www.artic.edu/iiif/2/6d0943bb-e4b6-102e-4742-0d1533f54c97/full/843,/0/default.jpg",
-			"l": 412,
-			"h": 840
+			"h": 779,
+			"couleur": 26.8
 		},
 		{
 			"id": "jacques-heures",
@@ -2602,41 +1792,8 @@
 				24
 			],
 			"l": 556,
-			"h": 840
-		},
-		{
-			"id": "thomas-beham",
-			"genre": "gravure",
-			"sujets": [
-				"saint-thomas"
-			],
-			"titre": "Saint Thomas",
-			"auteur": "Hans Sebald Beham",
-			"date": "1545-1546",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1987.114",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1987.114",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1987.114/1987.114_web.jpg",
-			"l": 560,
-			"h": 811
-		},
-		{
-			"id": "barthelemy-beham",
-			"genre": "gravure",
-			"sujets": [
-				"saint-barthelemy"
-			],
-			"titre": "Saint Barthélemy",
-			"auteur": "Hans Sebald Beham",
-			"date": "1545-1546",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1987.113",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1987.113",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1987.113/1987.113_web.jpg",
-			"l": 560,
-			"h": 827
+			"h": 840,
+			"couleur": 22.0
 		},
 		{
 			"id": "barthelemy-heures",
@@ -2659,7 +1816,8 @@
 				24
 			],
 			"l": 515,
-			"h": 840
+			"h": 840,
+			"couleur": 24.7
 		},
 		{
 			"id": "matthieu-byzance",
@@ -2682,41 +1840,8 @@
 				8,
 				10,
 				8
-			]
-		},
-		{
-			"id": "marc-lion-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"saint-marc"
 			],
-			"titre": "Le Lion de saint Marc",
-			"auteur": "Martin Schongauer",
-			"date": "v. 1490",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1944.169",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/50155",
-			"fichier": "https://www.artic.edu/iiif/2/5e28dbdc-8672-e435-c3cf-f7ab98b9794a/full/843,/0/default.jpg",
-			"l": 560,
-			"h": 555
-		},
-		{
-			"id": "luc-leyden",
-			"genre": "gravure",
-			"sujets": [
-				"saint-luc"
-			],
-			"titre": "Saint Luc",
-			"auteur": "Lucas de Leyde",
-			"date": "v. 1508",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1930.529",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1930.529",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1930.529/1930.529_web.jpg",
-			"l": 560,
-			"h": 726
+			"couleur": 26.1
 		},
 		{
 			"id": "luc-byzance",
@@ -2739,7 +1864,8 @@
 				3,
 				10,
 				7
-			]
+			],
+			"couleur": 28.8
 		},
 		{
 			"id": "etienne-bologna",
@@ -2762,110 +1888,8 @@
 				10,
 				50,
 				34
-			]
-		},
-		{
-			"id": "etienne-tiepolo",
-			"genre": "gravure",
-			"sujets": [
-				"saint-etienne"
 			],
-			"titre": "Le Martyre de saint Étienne",
-			"auteur": "Giovanni Domenico Tiepolo",
-			"date": "années 1750",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1923.236",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1923.236",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1923.236/1923.236_web.jpg",
-			"l": 469,
-			"h": 840
-		},
-		{
-			"id": "laurent-raimondi",
-			"genre": "gravure",
-			"sujets": [
-				"saint-laurent"
-			],
-			"titre": "Le Martyre de saint Laurent",
-			"auteur": "Marcantonio Raimondi",
-			"date": "v. 1520-1525",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1935.136",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/21369",
-			"fichier": "https://www.artic.edu/iiif/2/9a268f96-983a-172b-516f-3739ac7f4206/full/843,/0/default.jpg",
-			"l": 560,
-			"h": 423,
-			"papier": 8
-		},
-		{
-			"id": "sebastien-modena",
-			"genre": "gravure",
-			"sujets": [
-				"saint-sebastien"
-			],
-			"titre": "Saint Sébastien",
-			"auteur": "Nicoletto da Modena",
-			"date": "v. 1500-1510",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1956.1046",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/4379",
-			"fichier": "https://www.artic.edu/iiif/2/96bc6ac0-006b-ea6d-7b71-a380b6b99251/full/843,/0/default.jpg",
-			"l": 560,
-			"h": 802
-		},
-		{
-			"id": "georges-durer",
-			"genre": "gravure",
-			"sujets": [
-				"saint-georges"
-			],
-			"titre": "Saint Georges et le dragon",
-			"auteur": "Albrecht Dürer",
-			"date": "années 1500",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1922.248",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1922.248",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1922.248/1922.248_web.jpg",
-			"l": 560,
-			"h": 810
-		},
-		{
-			"id": "georges-martorell",
-			"genre": "tableau",
-			"sujets": [
-				"saint-georges"
-			],
-			"titre": "Saint Georges et le dragon",
-			"auteur": "Bernat Martorell",
-			"date": "1434-1435",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1933.786",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/15468",
-			"fichier": "https://www.artic.edu/iiif/2/8a0e4ac9-43ea-bc3e-884b-ee27f8a10501/full/843,/0/default.jpg",
-			"l": 525,
-			"h": 840
-		},
-		{
-			"id": "martin-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"saint-martin"
-			],
-			"titre": "Saint Martin",
-			"auteur": "Martin Schongauer",
-			"date": "1485-1490",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1924.509",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1924.509",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1924.509/1924.509_web.jpg",
-			"l": 560,
-			"h": 813
+			"couleur": 23.7
 		},
 		{
 			"id": "martin-greco",
@@ -2882,24 +1906,8 @@
 			"page": "https://www.artic.edu/artworks/67362",
 			"fichier": "https://www.artic.edu/iiif/2/52098776-6e2e-9683-e258-7b1cec8660dd/full/843,/0/default.jpg",
 			"l": 481,
-			"h": 840
-		},
-		{
-			"id": "nicolas-crivelli",
-			"genre": "tableau",
-			"sujets": [
-				"saint-nicolas"
-			],
-			"titre": "Saint Nicolas de Bari",
-			"auteur": "Carlo Crivelli",
-			"date": "1472",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1952.111",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1952.111",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1952.111/1952.111_web.jpg",
-			"l": 280,
-			"h": 840
+			"h": 840,
+			"couleur": 17.1
 		},
 		{
 			"id": "antoine-lippi",
@@ -2922,58 +1930,8 @@
 				8,
 				11,
 				6
-			]
-		},
-		{
-			"id": "jerome-durer",
-			"genre": "gravure",
-			"sujets": [
-				"saint-jerome"
 			],
-			"titre": "Saint Jérôme pénitent",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1497",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1966.175",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1966.175",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1966.175/1966.175_web.jpg",
-			"l": 560,
-			"h": 770
-		},
-		{
-			"id": "jerome-ribera",
-			"genre": "tableau",
-			"sujets": [
-				"saint-jerome"
-			],
-			"titre": "Saint Jérôme",
-			"auteur": "Jusepe de Ribera",
-			"date": "v. 1638-1640",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1961.219",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1961.219",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_web.jpg",
-			"l": 560,
-			"h": 722
-		},
-		{
-			"id": "augustin-nuremberg",
-			"genre": "gravure",
-			"sujets": [
-				"saint-augustin"
-			],
-			"titre": "Saint Augustin et l’enfant au bord de la mer",
-			"auteur": "Maître de la Passion de Nuremberg",
-			"date": "v. 1465-1469",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1984.55",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1984.55",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1984.55/1984.55_web.jpg",
-			"l": 560,
-			"h": 836
+			"couleur": 20.7
 		},
 		{
 			"id": "augustin-murano",
@@ -2990,7 +1948,8 @@
 			"page": "https://clevelandart.org/art/1954.257",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1954.257/1954.257_web.jpg",
 			"l": 560,
-			"h": 620
+			"h": 620,
+			"couleur": 27.2
 		},
 		{
 			"id": "ambroise-goya",
@@ -3007,7 +1966,8 @@
 			"page": "https://clevelandart.org/art/1969.23",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1969.23/1969.23_web.jpg",
 			"l": 496,
-			"h": 840
+			"h": 840,
+			"couleur": 11.9
 		},
 		{
 			"id": "gregoire-bologne",
@@ -3024,93 +1984,8 @@
 			"page": "https://clevelandart.org/art/1924.1010",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1924.1010/1924.1010_web.jpg",
 			"l": 547,
-			"h": 840
-		},
-		{
-			"id": "bernard-vellert",
-			"genre": "gravure",
-			"sujets": [
-				"saint-bernard"
-			],
-			"titre": "La Vision de saint Bernard",
-			"auteur": "Dirk Vellert",
-			"date": "1524",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1947.118",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1947.118",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1947.118/1947.118_web.jpg",
-			"l": 560,
-			"h": 779
-		},
-		{
-			"id": "francois-mellan",
-			"genre": "gravure",
-			"sujets": [
-				"saint-francois"
-			],
-			"titre": "Saint François",
-			"auteur": "Claude Mellan",
-			"date": "1638",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "2023.159",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/2023.159",
-			"fichier": "https://openaccess-cdn.clevelandart.org/2023.159/2023.159_web.jpg",
-			"l": 560,
-			"h": 830,
-			"papier": 8
-		},
-		{
-			"id": "francois-rubens",
-			"genre": "tableau",
-			"sujets": [
-				"saint-francois"
-			],
-			"titre": "Saint François",
-			"auteur": "Pierre Paul Rubens",
-			"date": "v. 1615",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1983.372",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/100342",
-			"fichier": "https://www.artic.edu/iiif/2/fa4dd0f2-382c-076c-ff20-c59a2774400c/full/843,/0/default.jpg",
-			"l": 560,
-			"h": 780
-		},
-		{
-			"id": "dominique-leyden",
-			"genre": "gravure",
-			"sujets": [
-				"saint-dominique"
-			],
-			"titre": "Saint Dominique",
-			"auteur": "Lucas de Leyde",
-			"date": "v. 1514",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1920.2311",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/148691",
-			"fichier": "https://www.artic.edu/iiif/2/136e893f-fc2b-828f-bcf8-e1b0336df731/full/843,/0/default.jpg",
-			"l": 556,
-			"h": 840
-		},
-		{
-			"id": "xavier-bolswert",
-			"genre": "gravure",
-			"sujets": [
-				"saint-francois-xavier"
-			],
-			"titre": "La Vierge à l’Enfant apparaissant à saint François-Xavier",
-			"auteur": "Schelte a Bolswert",
-			"date": "1610-1659",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "2014.1157",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/223265",
-			"fichier": "https://www.artic.edu/iiif/2/5dcd50b9-8439-251c-b099-94130a88306d/full/843,/0/default.jpg",
-			"l": 560,
-			"h": 810
+			"h": 840,
+			"couleur": 19.6
 		},
 		{
 			"id": "louis-gonzague-stern",
@@ -3127,41 +2002,8 @@
 			"page": "https://www.artic.edu/artworks/49439",
 			"fichier": "https://www.artic.edu/iiif/2/4bf91735-17c3-2065-1686-20d6adcc3e6f/full/843,/0/default.jpg",
 			"l": 560,
-			"h": 339
-		},
-		{
-			"id": "eustache-durer",
-			"genre": "gravure",
-			"sujets": [
-				"saint-eustache"
-			],
-			"titre": "Saint Eustache",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1501",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1958.109",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1958.109",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1958.109/1958.109_web.jpg",
-			"l": 560,
-			"h": 758
-		},
-		{
-			"id": "madeleine-cort",
-			"genre": "gravure",
-			"sujets": [
-				"sainte-marie-madeleine"
-			],
-			"titre": "Le Christ apparaît à sainte Marie-Madeleine",
-			"auteur": "Cornelis Cort",
-			"date": "1567",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1979.131",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1979.131",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1979.131/1979.131_web.jpg",
-			"l": 560,
-			"h": 754
+			"h": 339,
+			"couleur": 20.1
 		},
 		{
 			"id": "madeleine-vouet",
@@ -3178,24 +2020,8 @@
 			"page": "https://clevelandart.org/art/1988.108",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1988.108/1988.108_web.jpg",
 			"l": 560,
-			"h": 708
-		},
-		{
-			"id": "catherine-durer",
-			"genre": "gravure",
-			"sujets": [
-				"sainte-catherine"
-			],
-			"titre": "Le Martyre de sainte Catherine d’Alexandrie",
-			"auteur": "Albrecht Dürer",
-			"date": "v. 1497",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1928.635",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1928.635",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1928.635/1928.635_web.jpg",
-			"l": 560,
-			"h": 754
+			"h": 708,
+			"couleur": 13.3
 		},
 		{
 			"id": "catherine-saint-sang",
@@ -3212,41 +2038,8 @@
 			"page": "https://clevelandart.org/art/1942.633.1",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1942.633.1/1942.633.1_web.jpg",
 			"l": 289,
-			"h": 840
-		},
-		{
-			"id": "catherine-sienne-paolo",
-			"genre": "tableau",
-			"sujets": [
-				"sainte-catherine-sienne"
-			],
-			"titre": "Sainte Catherine de Sienne et le mendiant",
-			"auteur": "Giovanni di Paolo",
-			"date": "années 1460",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1966.3",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1966.3",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1966.3/1966.3_web.jpg",
-			"l": 560,
-			"h": 557
-		},
-		{
-			"id": "lucie-bellange",
-			"genre": "gravure",
-			"sujets": [
-				"sainte-lucie"
-			],
-			"titre": "Le Martyre de sainte Lucie",
-			"auteur": "Jacques Bellange",
-			"date": "v. 1613-1616",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1950.214",
-			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1950.214",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1950.214/1950.214_web.jpg",
-			"l": 560,
-			"h": 731
+			"h": 840,
+			"couleur": 22.7
 		},
 		{
 			"id": "lucie-vergos",
@@ -3263,7 +2056,8 @@
 			"page": "https://www.artic.edu/artworks/35226",
 			"fichier": "https://www.artic.edu/iiif/2/de6ea525-c0a3-b5ec-6061-d65d3ed0e5a8/full/843,/0/default.jpg",
 			"l": 420,
-			"h": 840
+			"h": 840,
+			"couleur": 21.9
 		},
 		{
 			"id": "agathe-vergos",
@@ -3280,75 +2074,4041 @@
 			"page": "https://www.artic.edu/artworks/35229",
 			"fichier": "https://www.artic.edu/iiif/2/0aaa4cff-d1d8-8241-d230-0cecc9956f39/full/843,/0/default.jpg",
 			"l": 424,
-			"h": 840
+			"h": 840,
+			"couleur": 29.1
 		},
 		{
-			"id": "cecile-trento",
-			"genre": "gravure",
+			"id": "annonciation-eyck",
+			"genre": "tableau",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Jan van Eyck",
+			"date": "v. 1434-1436",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.39",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46.html",
+			"fichier": "https://api.nga.gov/iiif/46633bd6-4834-40fb-8ce0-fb975c731dc1/pct:0,38,100,62/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 513,
+			"h": 840,
+			"couleur": 30.0
+		},
+		{
+			"id": "annonciation-masolino",
+			"genre": "tableau",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Masolino da Panicale",
+			"date": "v. 1423-1424",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.16",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.18.html",
+			"fichier": "https://api.nga.gov/iiif/e6497b39-66a9-4b6b-bf2b-c1633d20c0b6/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 724,
+			"couleur": 32.2
+		},
+		{
+			"id": "annonciation-carnevale",
+			"genre": "tableau",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Fra Carnevale",
+			"date": "v. 1445-1450",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.218",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.359.html",
+			"fichier": "https://api.nga.gov/iiif/4de6830b-c1f3-4508-a360-bfcd9e441904/pct:0,35,100,65/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 511,
+			"couleur": 22.0
+		},
+		{
+			"id": "annonciation-flandes",
+			"genre": "tableau",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Jean de Flandre",
+			"date": "v. 1508-1519",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.22",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46121.html",
+			"fichier": "https://api.nga.gov/iiif/17cb936f-4fe7-429d-ad14-d9c003da5bef/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 789,
+			"couleur": 20.9
+		},
+		{
+			"id": "annonciation-fra-lippi",
+			"genre": "tableau",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Fra Filippo Lippi",
+			"date": "v. 1435-1440",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1943.4.35",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.12133.html",
+			"fichier": "https://api.nga.gov/iiif/663949e0-a99e-497e-8f26-b337eaaea9de/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 345,
+			"couleur": 22.6
+		},
+		{
+			"id": "visitation-cosimo",
+			"genre": "tableau",
+			"sujets": [
+				"visitation"
+			],
+			"titre": "La Visitation, avec saint Nicolas et saint Antoine abbé",
+			"auteur": "Piero di Cosimo",
+			"date": "v. 1489-1490",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.361",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.505.html",
+			"fichier": "https://api.nga.gov/iiif/53a3d42d-c211-4df6-b199-88086fdbd5a9/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 538,
+			"couleur": 29.9
+		},
+		{
+			"id": "visitation-chicago",
+			"genre": "enluminure",
+			"sujets": [
+				"visitation"
+			],
+			"titre": "La Visitation, livre d’heures",
+			"auteur": "France, Paris ou Bretagne (?)",
+			"date": "années 1440",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "RX20769/1963",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/151849",
+			"fichier": "https://www.artic.edu/iiif/2/3ab22d9d-27af-7ccd-fcc0-14b32e989acd/full/1686,/0/default.jpg",
+			"recadrage": [
+				22.0,
+				4.0,
+				30.0,
+				47.0
+			],
+			"l": 560,
+			"h": 773,
+			"couleur": 31.7
+		},
+		{
+			"id": "visitation-orquevaulx",
+			"genre": "enluminure",
+			"sujets": [
+				"visitation"
+			],
+			"titre": "La Visitation, livre d’heures",
+			"auteur": "Henri d’Orquevaulx",
+			"date": "v. 1420",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2003.172",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2003.172",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2003.172/2003.172_print.jpg",
+			"recadrage": [
+				26.0,
+				15.0,
+				22.0,
+				26.0
+			],
+			"l": 560,
+			"h": 800,
+			"couleur": 20.6
+		},
+		{
+			"id": "nativite-christus",
+			"genre": "tableau",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité",
+			"auteur": "Petrus Christus",
+			"date": "v. 1450",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.40",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.47.html",
+			"fichier": "https://api.nga.gov/iiif/23e1898b-a329-460e-a791-c69663f7539d/pct:10,20,80,78/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 736,
+			"couleur": 22.1
+		},
+		{
+			"id": "nativite-lotto",
+			"genre": "tableau",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité",
+			"auteur": "Lorenzo Lotto",
+			"date": "1523",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.288",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.431.html",
+			"fichier": "https://api.nga.gov/iiif/d33bbc5c-8152-4af1-9778-c3fc63020877/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 733,
+			"couleur": 25.4
+		},
+		{
+			"id": "nativite-flandes",
+			"genre": "tableau",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité",
+			"auteur": "Jean de Flandre",
+			"date": "v. 1508-1519",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.23",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46122.html",
+			"fichier": "https://api.nga.gov/iiif/dd9974c4-961f-42fc-97ce-18b07547579d/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 777,
+			"couleur": 23.8
+		},
+		{
+			"id": "nativite-martini",
+			"genre": "tableau",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité, avec Dieu le Père entouré d’anges",
+			"auteur": "Francesco di Giorgio Martini",
+			"date": "v. 1470",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.8.combined",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.154657.html",
+			"fichier": "https://api.nga.gov/iiif/63e63e4a-a133-4353-be44-6ec3e73f2e19/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 811,
+			"couleur": 27.6
+		},
+		{
+			"id": "nativite-imola",
+			"genre": "enluminure",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité, avec six dominicains",
+			"auteur": "Maître d’Imola",
+			"date": "1265-1274",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1946.21.12",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.33268.html",
+			"fichier": "https://api.nga.gov/iiif/948b71ff-cd94-4604-8aa3-2985d49d81f9/pct:10,20,86,77/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 642,
+			"couleur": 34.7
+		},
+		{
+			"id": "mages-benvenuto",
+			"genre": "tableau",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des Mages",
+			"auteur": "Benvenuto di Giovanni",
+			"date": "v. 1470-1475",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.10",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.12.html",
+			"fichier": "https://api.nga.gov/iiif/c747c66d-a38d-4cdc-a0a3-9c55930303b8/pct:4,38,92,61/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 487,
+			"couleur": 31.3
+		},
+		{
+			"id": "mages-botticelli",
+			"genre": "tableau",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des Mages",
+			"auteur": "Sandro Botticelli",
+			"date": "v. 1478-1482",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.22",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.24.html",
+			"fichier": "https://api.nga.gov/iiif/0fd27212-b70a-4a0b-9e7c-ed0d8bbe7ebf/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 373,
+			"couleur": 26.8
+		},
+		{
+			"id": "mages-flandes",
+			"genre": "tableau",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des Mages",
+			"auteur": "Jean de Flandre",
+			"date": "v. 1508-1519",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.24",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46123.html",
+			"fichier": "https://api.nga.gov/iiif/cec0d2f6-ba96-43b4-8156-a235554f7e13/full/!560,840/0/default.jpg",
+			"l": 538,
+			"h": 840,
+			"couleur": 27.7
+		},
+		{
+			"id": "mages-angelico",
+			"genre": "tableau",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des Mages",
+			"auteur": "Fra Angelico et Fra Filippo Lippi",
+			"date": "v. 1440-1460",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.2.2",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41581.html",
+			"fichier": "https://api.nga.gov/iiif/bdb650b1-c025-4f56-8fb3-0d781346fc5f/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 560,
+			"couleur": 27.7
+		},
+		{
+			"id": "circoncision-noh",
+			"genre": "enluminure",
+			"sujets": [
+				"circoncision"
+			],
+			"titre": "La Circoncision, livre de prières",
+			"auteur": "Atelier de Valentin Noh",
+			"date": "v. 1470-1480",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "87.ML.60.83v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TDA",
+			"fichier": "https://media.getty.edu/iiif/image/1ab4bfd7-e5ef-4774-a730-dcfd9f323841/pct:30,10,50,34/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 533,
+			"couleur": 29.0
+		},
+		{
+			"id": "circoncision-heures",
+			"genre": "enluminure",
+			"sujets": [
+				"circoncision"
+			],
+			"titre": "La Circoncision, livre d’heures",
+			"auteur": "Flandre",
+			"date": "après 1460",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.105.45",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VQ0",
+			"fichier": "https://media.getty.edu/iiif/image/68f8e294-88c8-4cd3-9224-fc8f1da03d4b/pct:10,17,39,22/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 457,
+			"couleur": 25.9
+		},
+		{
+			"id": "presentation-prado",
+			"genre": "tableau",
+			"sujets": [
+				"presentation"
+			],
+			"titre": "La Présentation au Temple",
+			"auteur": "Maître de l’Adoration des Mages du Prado",
+			"date": "v. 1470-1480",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.28",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46127.html",
+			"fichier": "https://api.nga.gov/iiif/a1871fb3-fa75-4868-ab25-8870b9e833c7/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 676,
+			"couleur": 22.1
+		},
+		{
+			"id": "fuite-butinone",
+			"genre": "tableau",
+			"sujets": [
+				"fuite"
+			],
+			"titre": "La Fuite en Égypte",
+			"auteur": "Bernardino Butinone",
+			"date": "v. 1485",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1933.1003",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/16134",
+			"fichier": "https://www.artic.edu/iiif/2/660278f5-2186-0999-3846-fd88a2071ce0/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 636,
+			"couleur": 25.8
+		},
+		{
+			"id": "repos-poerson",
+			"genre": "tableau",
+			"sujets": [
+				"fuite",
+				"famille"
+			],
+			"titre": "Le Repos pendant la fuite en Égypte",
+			"auteur": "Charles Poërson",
+			"date": "v. 1640",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1973.32",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1973.32",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1973.32/1973.32_web.jpg",
+			"l": 560,
+			"h": 429,
+			"couleur": 16.1
+		},
+		{
+			"id": "recouvrement-rois",
+			"genre": "tableau",
+			"sujets": [
+				"recouvrement"
+			],
+			"titre": "Le Christ parmi les docteurs",
+			"auteur": "Maître des Rois catholiques",
+			"date": "v. 1495-1497",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.43",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41656.html",
+			"fichier": "https://api.nga.gov/iiif/a3148763-333a-4e64-ae77-bd37a93b4a34/full/!560,840/0/default.jpg",
+			"l": 505,
+			"h": 840,
+			"couleur": 24.7
+		},
+		{
+			"id": "recouvrement-orley",
+			"genre": "tableau",
+			"sujets": [
+				"recouvrement"
+			],
+			"titre": "Le Christ parmi les docteurs",
+			"auteur": "Bernard van Orley",
+			"date": "v. 1513",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.47.a",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41661.html",
+			"fichier": "https://api.nga.gov/iiif/d81bc3eb-69f6-4fdc-be42-e0ed3ef0dae0/pct:0,25,100,75/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 698,
+			"couleur": 20.4
+		},
+		{
+			"id": "recouvrement-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"recouvrement"
+			],
+			"titre": "L’Enfant Jésus retrouvé au Temple, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.49v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DM9",
+			"fichier": "https://media.getty.edu/iiif/image/cb007778-1a9b-47fb-84f8-806248b69013/pct:10,6,82,78/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 769,
+			"couleur": 34.3
+		},
+		{
+			"id": "famille-giorgione",
+			"genre": "tableau",
+			"sujets": [
+				"famille",
+				"joseph"
+			],
+			"titre": "La Sainte Famille",
+			"auteur": "Giorgione",
+			"date": "v. 1500",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.2.8",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41590.html",
+			"fichier": "https://api.nga.gov/iiif/cb225bd2-9148-4095-886c-5a2687bcb9e8/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 454,
+			"couleur": 32.0
+		},
+		{
+			"id": "famille-greco",
+			"genre": "tableau",
+			"sujets": [
+				"famille",
+				"anne"
+			],
+			"titre": "La Sainte Famille, avec sainte Anne et le petit saint Jean-Baptiste",
+			"auteur": "Le Greco",
+			"date": "v. 1595-1600",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1959.9.4",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.45889.html",
+			"fichier": "https://api.nga.gov/iiif/57c9e253-fe58-47fb-ab1f-80176b9f65ed/full/!560,840/0/default.jpg",
+			"l": 539,
+			"h": 840,
+			"couleur": 20.9
+		},
+		{
+			"id": "famille-cleve",
+			"genre": "tableau",
+			"sujets": [
+				"famille",
+				"joseph"
+			],
+			"titre": "La Sainte Famille",
+			"auteur": "Atelier de Joos van Cleve",
+			"date": "v. 1525",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1933.1038",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/16253",
+			"fichier": "https://www.artic.edu/iiif/2/fe9b9d07-5f4e-c9ea-95a7-816f2b85d20e/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 737,
+			"couleur": 21.0
+		},
+		{
+			"id": "bapteme-bordone",
+			"genre": "tableau",
+			"sujets": [
+				"bapteme"
+			],
+			"titre": "Le Baptême du Christ",
+			"auteur": "Paris Bordone",
+			"date": "v. 1535-1540",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1942.9.5",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.1142.html",
+			"fichier": "https://api.nga.gov/iiif/438b0fa2-4c5b-4993-ba89-d91a9d37fc39/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 552,
+			"couleur": 22.8
+		},
+		{
+			"id": "bapteme-flandes",
+			"genre": "tableau",
+			"sujets": [
+				"bapteme"
+			],
+			"titre": "Le Baptême du Christ",
+			"auteur": "Jean de Flandre",
+			"date": "v. 1508-1519",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.25",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46124.html",
+			"fichier": "https://api.nga.gov/iiif/66fecc33-883c-4cee-b7d3-0633dd17dfd6/full/!560,840/0/default.jpg",
+			"l": 535,
+			"h": 840,
+			"couleur": 25.5
+		},
+		{
+			"id": "bapteme-bening",
+			"genre": "enluminure",
+			"sujets": [
+				"bapteme"
+			],
+			"titre": "Le Baptême du Christ, livre de prières",
+			"auteur": "Simon Bening",
+			"date": "v. 1525-1530",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.115.58v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S8D",
+			"fichier": "https://media.getty.edu/iiif/image/04c185bb-a536-4099-bb93-bbbc7d02c8ec/pct:7,9,88,83/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 837,
+			"couleur": 33.2
+		},
+		{
+			"id": "transfiguration-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"transfiguration"
+			],
+			"titre": "La Transfiguration, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.45v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S26",
+			"fichier": "https://media.getty.edu/iiif/image/0178f6de-7943-4df2-9308-d9d710c05f5a/pct:18,8,78,83/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 840,
+			"couleur": 19.9
+		},
+		{
+			"id": "rameaux-benedictionnaire",
+			"genre": "enluminure",
+			"sujets": [
+				"rameaux"
+			],
+			"titre": "L’Entrée à Jérusalem, bénédictionnaire",
+			"auteur": "Allemagne, art ottonien",
+			"date": "v. 1030-1040",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MI.90.36",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S5C",
+			"fichier": "https://media.getty.edu/iiif/image/613d8346-5345-4c9c-ae2c-1955c78d866f/pct:5,12,80,66/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 690,
+			"couleur": 23.6
+		},
+		{
+			"id": "cene-thuison",
+			"genre": "tableau",
+			"sujets": [
+				"cene",
+				"eucharistie"
+			],
+			"titre": "La Cène, retable de la chartreuse de Thuison-lès-Abbeville",
+			"auteur": "Picardie",
+			"date": "v. 1495",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1933.1056",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/16312",
+			"fichier": "https://www.artic.edu/iiif/2/3d42b252-b768-765a-7c0a-5b430e06c276/full/1686,/0/default.jpg",
+			"recadrage": [
+				0.0,
+				22.0,
+				0.0,
+				18.0
+			],
+			"l": 560,
+			"h": 787,
+			"couleur": 26.0
+		},
+		{
+			"id": "cene-bening",
+			"genre": "enluminure",
+			"sujets": [
+				"cene",
+				"eucharistie"
+			],
+			"titre": "La Cène, livre de prières",
+			"auteur": "Simon Bening",
+			"date": "v. 1525-1530",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.115.83v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S8F",
+			"fichier": "https://media.getty.edu/iiif/image/cb339638-4856-498d-97ed-aa7ad283ae5e/pct:15,9,72,61/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 730,
+			"couleur": 32.3
+		},
+		{
+			"id": "cene-crivelli",
+			"genre": "enluminure",
+			"sujets": [
+				"cene",
+				"eucharistie"
+			],
+			"titre": "La Cène, livre d’heures",
+			"auteur": "Taddeo Crivelli",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.162v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S73",
+			"fichier": "https://media.getty.edu/iiif/image/d43a70cb-2b15-46db-b1e7-87ec8e49e5f2/pct:18,20,68,66/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 761,
+			"couleur": 31.2
+		},
+		{
+			"id": "cene-lathem",
+			"genre": "enluminure",
+			"sujets": [
+				"cene",
+				"eucharistie"
+			],
+			"titre": "La Cène, livre de prières",
+			"auteur": "Lieven van Lathem",
+			"date": "1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.23v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105T09",
+			"fichier": "https://media.getty.edu/iiif/image/f95330d4-069f-485f-b62a-612af994e797/pct:32,5,58,56/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 766,
+			"couleur": 34.9
+		},
+		{
+			"id": "adoration-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"eucharistie"
+			],
+			"titre": "L’Adoration de l’Eucharistie, livre d’heures",
+			"auteur": "Guillaume Vrelant",
+			"date": "v. 1460-1465",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.104.144",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S6S",
+			"fichier": "https://media.getty.edu/iiif/image/6a0318a8-3e2b-47de-8b5f-ad6d930dcb35/pct:15,8,49,41/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 733,
+			"couleur": 28.5
+		},
+		{
+			"id": "messe-gregoire-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"eucharistie",
+				"purgatoire",
+				"saint-gregoire"
+			],
+			"titre": "La Messe de saint Grégoire, livre d’heures",
+			"auteur": "Guillaume Vrelant ou son atelier",
+			"date": "1460-1470",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1984.1524",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/103419",
+			"fichier": "https://www.artic.edu/iiif/2/65430d24-f2ef-f0dd-a33a-c7c57598c36a/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 502,
+			"h": 840,
+			"couleur": 29.9
+		},
+		{
+			"id": "messe-gregoire-horenbout",
+			"genre": "enluminure",
+			"sujets": [
+				"eucharistie",
+				"purgatoire",
+				"saint-gregoire"
+			],
+			"titre": "La Messe de saint Grégoire, livre d’heures",
+			"auteur": "Atelier de Gérard Horenbout",
+			"date": "v. 1500",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.113.102v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VVG",
+			"fichier": "https://media.getty.edu/iiif/image/c7c4074b-7902-42a1-af0f-615204570561/pct:30,9,58,61/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 797,
+			"couleur": 32.3
+		},
+		{
+			"id": "agonie-benvenuto",
+			"genre": "tableau",
+			"sujets": [
+				"agonie"
+			],
+			"titre": "L’Agonie au jardin",
+			"auteur": "Benvenuto di Giovanni",
+			"date": "v. 1491",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.318",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.460.html",
+			"fichier": "https://api.nga.gov/iiif/7cb81e27-9f59-43de-829c-dff8edd3a609/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 502,
+			"couleur": 21.8
+		},
+		{
+			"id": "agonie-vanni",
+			"genre": "tableau",
+			"sujets": [
+				"agonie"
+			],
+			"titre": "L’Agonie au jardin",
+			"auteur": "Andrea Vanni",
+			"date": "années 1380",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "2014.79.711.a",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.198423.html",
+			"fichier": "https://api.nga.gov/iiif/d525e201-d47c-40ed-9309-1d44ed1ff1ab/pct:9,12,82,76/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 467,
+			"h": 840,
+			"couleur": 24.7
+		},
+		{
+			"id": "flagellation-bachiacca",
+			"genre": "tableau",
+			"sujets": [
+				"flagellation"
+			],
+			"titre": "La Flagellation du Christ",
+			"auteur": "Bachiacca",
+			"date": "v. 1512-1515",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.81",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41696.html",
+			"fichier": "https://api.nga.gov/iiif/618a3d88-ccc6-4fbd-8fbd-0e1d671ace07/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 666,
+			"couleur": 25.5
+		},
+		{
+			"id": "epines-styrie",
+			"genre": "tableau",
+			"sujets": [
+				"epines"
+			],
+			"titre": "Le Couronnement d’épines",
+			"auteur": "Autriche, Styrie",
+			"date": "v. 1400",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1945.115.b",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1945.115.b",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1945.115.b/1945.115.b_print.jpg",
+			"recadrage": [
+				11.0,
+				9.0,
+				10.0,
+				51.0
+			],
+			"l": 560,
+			"h": 445,
+			"couleur": 17.3
+		},
+		{
+			"id": "portement-benvenuto",
+			"genre": "tableau",
+			"sujets": [
+				"portement"
+			],
+			"titre": "Le Christ portant sa croix",
+			"auteur": "Benvenuto di Giovanni",
+			"date": "v. 1491",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.52",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41667.html",
+			"fichier": "https://api.nga.gov/iiif/64271c45-2acc-4011-a59f-0b79efc613db/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 486,
+			"couleur": 27.2
+		},
+		{
+			"id": "portement-piombo",
+			"genre": "tableau",
+			"sujets": [
+				"portement"
+			],
+			"titre": "Le Christ portant sa croix",
+			"auteur": "Sebastiano del Piombo",
+			"date": "v. 1515-1517",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "2016.15",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/234781",
+			"fichier": "https://www.artic.edu/iiif/2/13a251ba-2c7a-2d0c-3f65-820c0e1f1a39/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 720,
+			"couleur": 13.9
+		},
+		{
+			"id": "portement-bretagne",
+			"genre": "enluminure",
+			"sujets": [
+				"portement"
+			],
+			"titre": "Le Christ portant sa croix, livre d’heures",
+			"auteur": "France, Bretagne (?)",
+			"date": "v. 1410-1420",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1999.127",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1999.127",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1999.127/1999.127_print.jpg",
+			"recadrage": [
+				25.0,
+				5.0,
+				20.0,
+				45.0
+			],
+			"l": 560,
+			"h": 710,
+			"couleur": 35.2
+		},
+		{
+			"id": "face-calvaire",
+			"genre": "enluminure",
+			"sujets": [
+				"face",
+				"portement"
+			],
+			"titre": "La montée au Calvaire et sainte Véronique au voile, livre d’heures",
+			"auteur": "Maître de Jacques IV d’Écosse",
+			"date": "v. 1510-1520",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.114.8v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VVW",
+			"fichier": "https://media.getty.edu/iiif/image/0ad244d4-9c9b-42a4-8a90-60c1d5f078ad/pct:17,7,79,44/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 472,
+			"couleur": 27.1
+		},
+		{
+			"id": "face-fetti",
+			"genre": "tableau",
+			"sujets": [
+				"face"
+			],
+			"titre": "Le Voile de Véronique",
+			"auteur": "Domenico Fetti",
+			"date": "v. 1618-1622",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.7",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41617.html",
+			"fichier": "https://api.nga.gov/iiif/0081f8a0-feea-4145-a1d2-4ed411660188/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 679,
+			"couleur": 10.4
+		},
+		{
+			"id": "face-memling",
+			"genre": "tableau",
+			"sujets": [
+				"face"
+			],
+			"titre": "Sainte Véronique",
+			"auteur": "Hans Memling",
+			"date": "v. 1470-1475",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.46.a",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41659.html",
+			"fichier": "https://api.nga.gov/iiif/8788f9a6-142d-40b7-953b-a9a208ff2eef/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 746,
+			"couleur": 27.6
+		},
+		{
+			"id": "face-lathem",
+			"genre": "enluminure",
+			"sujets": [
+				"face"
+			],
+			"titre": "Sainte Véronique, livre de prières",
+			"auteur": "Lieven van Lathem",
+			"date": "v. 1471",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.2",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105SZZ",
+			"fichier": "https://media.getty.edu/iiif/image/9ff29387-bce7-41d4-bf36-cd967dd4f17c/pct:20,3,48,55/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 516,
+			"h": 840,
+			"couleur": 18.0
+		},
+		{
+			"id": "face-mets",
+			"genre": "enluminure",
+			"sujets": [
+				"face"
+			],
+			"titre": "Sainte Véronique montrant le Suaire, livre d’heures",
+			"auteur": "Maître de Guillebert de Mets",
+			"date": "v. 1450-1455",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.67.13v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S18",
+			"fichier": "https://media.getty.edu/iiif/image/7ba2ac09-a30c-4664-a032-2f512daaf702/pct:44,11,46,55/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 462,
+			"h": 840,
+			"couleur": 20.0
+		},
+		{
+			"id": "crucifixion-benvenuto",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Benvenuto di Giovanni",
+			"date": "v. 1491",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.53",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41668.html",
+			"fichier": "https://api.nga.gov/iiif/b54422f0-2996-4b60-a3bb-61c7af7655e8/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 437,
+			"couleur": 29.4
+		},
+		{
+			"id": "crucifixion-cologne",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion",
+				"precieux-sang"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Maître de sainte Véronique",
+			"date": "v. 1400-1410",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.29",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46128.html",
+			"fichier": "https://api.nga.gov/iiif/c8b1d4e8-28ab-4794-9fed-c9af978cb818/pct:8,6,84,88/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 542,
+			"h": 840,
+			"couleur": 27.2
+		},
+		{
+			"id": "crucifixion-paolo",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Paolo Veneziano",
+			"date": "v. 1340-1345",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.143",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.284.html",
+			"fichier": "https://api.nga.gov/iiif/b546eb51-99f0-4986-9706-0e3c618bc51f/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 467,
+			"couleur": 32.4
+		},
+		{
+			"id": "crucifixion-france",
+			"genre": "enluminure",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "France",
+			"date": "v. 1290-1295",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1949.5.84",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.36525.html",
+			"fichier": "https://api.nga.gov/iiif/fe84ed37-2203-4a4b-9e80-a6fb3274620e/pct:6,3,88,77/max/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 699,
+			"couleur": 28.0
+		},
+		{
+			"id": "pieta-lippi",
+			"genre": "tableau",
+			"sujets": [
+				"douleurs"
+			],
+			"titre": "Le Christ mort pleuré par Nicodème et deux anges",
+			"auteur": "Filippino Lippi",
+			"date": "v. 1500",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.86",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41701.html",
+			"fichier": "https://api.nga.gov/iiif/dd6589b3-550f-4d77-8628-422fa53430b1/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 296,
+			"couleur": 19.9
+		},
+		{
+			"id": "deploration-solario",
+			"genre": "tableau",
+			"sujets": [
+				"douleurs"
+			],
+			"titre": "La Déploration du Christ",
+			"auteur": "Andrea Solario",
+			"date": "v. 1505-1507",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.40",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46139.html",
+			"fichier": "https://api.nga.gov/iiif/fb19ae9c-898c-44e8-b907-b3b02c3867e5/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 622,
+			"couleur": 38.6
+		},
+		{
+			"id": "deploration-clovio",
+			"genre": "enluminure",
+			"sujets": [
+				"douleurs"
+			],
+			"titre": "La Déploration du Christ",
+			"auteur": "Giulio Clovio",
+			"date": "v. 1550",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "2006.111.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.121047.html",
+			"fichier": "https://api.nga.gov/iiif/fc6cbd15-6cd0-4f17-8808-c563c808613f/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 809,
+			"couleur": 33.7
+		},
+		{
+			"id": "tombeau-angelico",
+			"genre": "tableau",
+			"sujets": [
+				"tombeau"
+			],
+			"titre": "La Mise au tombeau",
+			"auteur": "Attribué à Fra Angelico",
+			"date": "v. 1450",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.260",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.401.html",
+			"fichier": "https://api.nga.gov/iiif/45fa82c0-494f-489b-9062-9b62c842008c/pct:0,25,100,75/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 685,
+			"couleur": 27.0
+		},
+		{
+			"id": "sacre-coeur-bening",
+			"genre": "enluminure",
+			"sujets": [
+				"sacre-coeur"
+			],
+			"titre": "L’Adoration des cinq plaies, livre de prières",
+			"auteur": "Simon Bening",
+			"date": "v. 1525-1530",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.115.335v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S9A",
+			"fichier": "https://media.getty.edu/iiif/image/25d6f246-fa51-4481-b985-a52dfea9e57e/pct:6,11,88,83/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 549,
+			"h": 840,
+			"couleur": 33.5
+		},
+		{
+			"id": "plaies-bening",
+			"genre": "enluminure",
+			"sujets": [
+				"sacre-coeur",
+				"precieux-sang"
+			],
+			"titre": "Le Christ montrant ses plaies, livre de prières",
+			"auteur": "Simon Bening",
+			"date": "v. 1525-1530",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.115.202v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S92",
+			"fichier": "https://media.getty.edu/iiif/image/af47a73f-1a42-48c8-bfa4-b8e2a701fde4/pct:29,7,58,65/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 487,
+			"h": 840,
+			"couleur": 38.4
+		},
+		{
+			"id": "resurrection-bergognone",
+			"genre": "tableau",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "Le Christ ressuscité",
+			"auteur": "Bergognone",
+			"date": "v. 1490",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41611.html",
+			"fichier": "https://api.nga.gov/iiif/8d4d3401-5d6a-4ab1-9542-6d2886519a29/pct:0,0,100,75/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 788,
+			"couleur": 20.8
+		},
+		{
+			"id": "resurrection-benvenuto",
+			"genre": "tableau",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "La Résurrection",
+			"auteur": "Benvenuto di Giovanni",
+			"date": "v. 1491",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.55",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41670.html",
+			"fichier": "https://api.nga.gov/iiif/f1218b9a-8b6d-4936-9fd9-3066f1951443/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 494,
+			"couleur": 24.8
+		},
+		{
+			"id": "resurrection-bening",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "La Résurrection",
+			"auteur": "Simon Bening",
+			"date": "v. 1530",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1964.8.12",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.47220.html",
+			"fichier": "https://api.nga.gov/iiif/4f6c61fb-f863-46ae-bfec-342aeae1ac84/pct:4,3,92,94/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 824,
+			"couleur": 26.8
+		},
+		{
+			"id": "ascension-koerbecke",
+			"genre": "tableau",
+			"sujets": [
+				"ascension"
+			],
+			"titre": "L’Ascension",
+			"auteur": "Johann Koerbecke",
+			"date": "1456-1457",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1959.9.5",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.45890.html",
+			"fichier": "https://api.nga.gov/iiif/644d2492-3c7c-4f1e-ab33-c837edc019c2/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 828,
+			"couleur": 36.3
+		},
+		{
+			"id": "ascension-thuison",
+			"genre": "tableau",
+			"sujets": [
+				"ascension"
+			],
+			"titre": "L’Ascension, retable de la chartreuse de Thuison-lès-Abbeville",
+			"auteur": "Picardie",
+			"date": "v. 1495",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1933.1057",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/16313",
+			"fichier": "https://www.artic.edu/iiif/2/c7bdf016-c678-e0f0-13d0-eb8196d5159f/full/1686,/0/default.jpg",
+			"recadrage": [
+				0.0,
+				0.0,
+				0.0,
+				42.0
+			],
+			"l": 560,
+			"h": 741,
+			"couleur": 19.1
+		},
+		{
+			"id": "pentecote-thuison",
+			"genre": "tableau",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte, retable de la chartreuse de Thuison-lès-Abbeville",
+			"auteur": "Picardie",
+			"date": "v. 1495",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1933.1058",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/16316",
+			"fichier": "https://www.artic.edu/iiif/2/568d739d-9879-f0f0-8a4c-9e655d0ecce4/full/1686,/0/default.jpg",
+			"recadrage": [
+				0.0,
+				20.0,
+				0.0,
+				8.0
+			],
+			"l": 500,
+			"h": 840,
+			"couleur": 28.1
+		},
+		{
+			"id": "pentecote-orley",
+			"genre": "tableau",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte",
+			"auteur": "Atelier de Bernard van Orley",
+			"date": "v. 1520",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1972.1136",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/41217",
+			"fichier": "https://www.artic.edu/iiif/2/3c7ee4ec-96a8-553a-1010-06b1619c01d2/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 714,
+			"couleur": 19.0
+		},
+		{
+			"id": "pentecote-allemagne",
+			"genre": "enluminure",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte",
+			"auteur": "Allemagne",
+			"date": "milieu du XIIIe siècle",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.17.4",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46308.html",
+			"fichier": "https://api.nga.gov/iiif/9ae561f1-2930-488e-bed7-55962e442199/pct:10,12,82,80/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 786,
+			"couleur": 39.3
+		},
+		{
+			"id": "pentecote-noh",
+			"genre": "enluminure",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte, livre de prières",
+			"auteur": "Atelier de Valentin Noh",
+			"date": "v. 1470-1480",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "87.ML.60.180",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TDM",
+			"fichier": "https://media.getty.edu/iiif/image/fe6afceb-f9cd-4b57-a48e-d5f7663bff1c/pct:13,11,45,35/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 609,
+			"couleur": 39.1
+		},
+		{
+			"id": "assomption-fei",
+			"genre": "tableau",
+			"sujets": [
+				"assomption"
+			],
+			"titre": "L’Assomption de la Vierge",
+			"auteur": "Paolo di Giovanni Fei",
+			"date": "v. 1400-1405",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.71",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46170.html",
+			"fichier": "https://api.nga.gov/iiif/40067869-f92c-459c-9808-2d3ae3009311/pct:9,10,82,87/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 510,
+			"h": 840,
+			"couleur": 19.9
+		},
+		{
+			"id": "assomption-sittow",
+			"genre": "tableau",
+			"sujets": [
+				"assomption"
+			],
+			"titre": "L’Assomption de la Vierge",
+			"auteur": "Michel Sittow",
+			"date": "v. 1500",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1965.1.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.50280.html",
+			"fichier": "https://api.nga.gov/iiif/7b1264b8-bb06-4d2a-992b-75bf1a3a5126/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 722,
+			"couleur": 18.8
+		},
+		{
+			"id": "assomption-poussin",
+			"genre": "tableau",
+			"sujets": [
+				"assomption"
+			],
+			"titre": "L’Assomption de la Vierge",
+			"auteur": "Nicolas Poussin",
+			"date": "v. 1630-1632",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1963.5.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46470.html",
+			"fichier": "https://api.nga.gov/iiif/c77f8b64-98a2-4b3c-b270-1863ece147c5/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 767,
+			"couleur": 15.0
+		},
+		{
+			"id": "dormition-josue",
+			"genre": "enluminure",
+			"sujets": [
+				"dormition"
+			],
+			"titre": "La Mort de la Vierge",
+			"auteur": "Attribué au Maître de Josué",
+			"date": "v. 1410",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1951.10.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.39792.html",
+			"fichier": "https://api.nga.gov/iiif/e6609e17-1a03-4ba4-8318-d7c129cc8489/pct:8,3,84,94/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 594,
+			"couleur": 38.0
+		},
+		{
+			"id": "couronnement-washington",
+			"genre": "tableau",
+			"sujets": [
+				"couronnement"
+			],
+			"titre": "Le Couronnement de la Vierge",
+			"auteur": "Maître du Couronnement de Washington",
+			"date": "1324",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.87",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41702.html",
+			"fichier": "https://api.nga.gov/iiif/24a4d6e0-31fa-400c-8f8a-44da96af4857/pct:5,8,90,89/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 750,
+			"couleur": 28.1
+		},
+		{
+			"id": "couronnement-boheme",
+			"genre": "enluminure",
+			"sujets": [
+				"couronnement"
+			],
+			"titre": "Le Christ et la Vierge en gloire",
+			"auteur": "Bohême",
+			"date": "v. 1410-1420",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1964.8.10",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.47218.html",
+			"fichier": "https://api.nga.gov/iiif/8ae0ee1f-5557-4c12-ae04-3de576d4274e/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 640,
+			"couleur": 30.8
+		},
+		{
+			"id": "couronnement-olivetain",
+			"genre": "enluminure",
+			"sujets": [
+				"couronnement",
+				"toussaint"
+			],
+			"titre": "Le Couronnement de la Vierge, avec la Trinité et les saints",
+			"auteur": "Maître olivétain",
+			"date": "v. 1440",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1950.17.2",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.39233.html",
+			"fichier": "https://api.nga.gov/iiif/003b2cee-af6e-47a4-86eb-cb49d0e58eb8/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 612,
+			"couleur": 30.3
+		},
+		{
+			"id": "toussaint-dominicain",
+			"genre": "enluminure",
+			"sujets": [
+				"toussaint"
+			],
+			"titre": "Le Christ et la Vierge en gloire avec quarante saints",
+			"auteur": "Maître des Effigies dominicaines",
+			"date": "v. 1340",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1959.16.2",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.45988.html",
+			"fichier": "https://api.nga.gov/iiif/057b070c-706e-4991-8bc0-c191f18ba370/pct:19,10,67,63/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 697,
+			"couleur": 32.9
+		},
+		{
+			"id": "toussaint-boucicaut",
+			"genre": "enluminure",
+			"sujets": [
+				"toussaint"
+			],
+			"titre": "Tous les saints, livre d’heures",
+			"auteur": "Maître de Boucicaut",
+			"date": "v. 1415-1420",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "86.ML.571.257",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RZY",
+			"fichier": "https://media.getty.edu/iiif/image/b23911c5-0181-4316-8ce4-34637e59b030/pct:9,17,50,41/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 690,
+			"couleur": 40.6
+		},
+		{
+			"id": "vierge-angelico",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge d’humilité",
+			"auteur": "Fra Angelico",
+			"date": "v. 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.5",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.5.html",
+			"fichier": "https://api.nga.gov/iiif/e64daf38-38e8-4d0c-acb2-8ff370cc188c/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 751,
+			"couleur": 36.5
+		},
+		{
+			"id": "vierge-memling",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant avec des anges",
+			"auteur": "Hans Memling",
+			"date": "après 1479",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.41",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.48.html",
+			"fichier": "https://api.nga.gov/iiif/c4823e40-c213-4d32-a42b-56bd2330a6c5/pct:15,12,70,85/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 556,
+			"h": 840,
+			"couleur": 27.8
+		},
+		{
+			"id": "vierge-raphael",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge d’Albe",
+			"auteur": "Raphaël",
+			"date": "v. 1510",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.24",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.26.html",
+			"fichier": "https://api.nga.gov/iiif/f033a552-2901-4c21-95ed-93d13e598632/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 560,
+			"couleur": 24.2
+		},
+		{
+			"id": "vierge-crivelli",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant",
+			"auteur": "Carlo Crivelli",
+			"date": "v. 1490",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.264",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.407.html",
+			"fichier": "https://api.nga.gov/iiif/d03d911a-9d6d-4eb5-ab44-298db3d40c10/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 714,
+			"couleur": 22.8
+		},
+		{
+			"id": "vierge-campin",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge d’humilité",
+			"auteur": "D’après Robert Campin",
+			"date": "v. 1450-1470",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "77.PB.28",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RDA",
+			"fichier": "https://media.getty.edu/iiif/image/19ed2445-4c72-4c0a-a669-dd15386e7bae/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 738,
+			"couleur": 20.1
+		},
+		{
+			"id": "vierge-botticelli",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant avec un ange",
+			"auteur": "Sandro Botticelli",
+			"date": "1475-1485",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1954.283",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/80530",
+			"fichier": "https://www.artic.edu/iiif/2/b59cc3e9-a7c0-5aa1-1a22-bb472bb2e6d4/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 813,
+			"couleur": 18.9
+		},
+		{
+			"id": "vierge-memling-cleveland",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant",
+			"auteur": "Hans Memling",
+			"date": "v. 1470-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1934.29",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1934.29",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1934.29/1934.29_web.jpg",
+			"l": 560,
+			"h": 799,
+			"couleur": 16.0
+		},
+		{
+			"id": "vierge-lochner",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge couronnée par les anges",
+			"auteur": "Stefan Lochner",
+			"date": "v. 1450",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1968.20",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1968.20",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1968.20/1968.20_print.jpg",
+			"recadrage": [
+				0.0,
+				5.0,
+				0.0,
+				20.0
+			],
+			"l": 560,
+			"h": 729,
+			"couleur": 22.7
+		},
+		{
+			"id": "vierge-sano",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant avec saint Jérôme, saint Bernardin de Sienne et des anges",
+			"auteur": "Sano di Pietro",
+			"date": "v. 1455",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1933.1027",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/16212",
+			"fichier": "https://www.artic.edu/iiif/2/2563126c-ce54-2c5d-b41c-89eaebaf4ef7/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 771,
+			"couleur": 20.3
+		},
+		{
+			"id": "rosaire-tiepolo",
+			"genre": "tableau",
+			"sujets": [
+				"rosaire",
+				"saint-dominique"
+			],
+			"titre": "La Vierge à l’Enfant avec saint Dominique et saint Hyacinthe",
+			"auteur": "Giambattista Tiepolo",
+			"date": "1730-1735",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1933.1099",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/16434",
+			"fichier": "https://www.artic.edu/iiif/2/19f0e672-2924-b42b-70af-d28ff46f23cc/full/1686,/0/default.jpg",
+			"recadrage": [
+				3.0,
+				3.0,
+				3.0,
+				3.0
+			],
+			"l": 447,
+			"h": 840,
+			"couleur": 19.8
+		},
+		{
+			"id": "naissance-bartolo",
+			"genre": "tableau",
+			"sujets": [
+				"naissance-vierge"
+			],
+			"titre": "La Nativité de la Vierge",
+			"auteur": "Andrea di Bartolo",
+			"date": "v. 1400-1405",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.42",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.183.html",
+			"fichier": "https://api.nga.gov/iiif/789d7bcb-9bb2-4fdc-b049-1c9e8ebcce51/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 757,
+			"couleur": 26.5
+		},
+		{
+			"id": "naissance-besancon",
+			"genre": "enluminure",
+			"sujets": [
+				"naissance-vierge"
+			],
+			"titre": "La Nativité de la Vierge, antiphonaire",
+			"auteur": "Entourage du Maître de Jacques de Besançon",
+			"date": "v. 1500",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1931.24",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/7582",
+			"fichier": "https://www.artic.edu/iiif/2/41e63141-5319-d003-d1da-59381113f742/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 537,
+			"couleur": 30.9
+		},
+		{
+			"id": "naissance-hesdin",
+			"genre": "enluminure",
+			"sujets": [
+				"naissance-vierge"
+			],
+			"titre": "La Nativité de la Vierge, recueil de messes",
+			"auteur": "Pseudo-Jacquemart de Hesdin",
+			"date": "v. 1410",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.3.71v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RY9",
+			"fichier": "https://media.getty.edu/iiif/image/81934012-ddea-4de0-8232-843f487a91c4/pct:41,16,49,53/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 526,
+			"h": 840,
+			"couleur": 37.6
+		},
+		{
+			"id": "presentation-vierge-bartolo",
+			"genre": "tableau",
+			"sujets": [
+				"presentation-vierge"
+			],
+			"titre": "La Présentation de la Vierge au Temple",
+			"auteur": "Andrea di Bartolo",
+			"date": "v. 1400-1405",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.41",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.182.html",
+			"fichier": "https://api.nga.gov/iiif/c9c0f26e-a559-43ab-b517-0384e347ade8/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 758,
+			"couleur": 28.4
+		},
+		{
+			"id": "presentation-vierge-fei",
+			"genre": "tableau",
+			"sujets": [
+				"presentation-vierge"
+			],
+			"titre": "La Présentation de la Vierge au Temple",
+			"auteur": "Paolo di Giovanni Fei",
+			"date": "1398-1399",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.4",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46103.html",
+			"fichier": "https://api.nga.gov/iiif/2714014d-4f30-40d1-861e-76ad75b798ca/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 586,
+			"couleur": 23.2
+		},
+		{
+			"id": "joachim-bartolo",
+			"genre": "tableau",
+			"sujets": [
+				"joachim"
+			],
+			"titre": "Joachim et Anne font l’aumône aux pauvres et leurs offrandes au Temple",
+			"auteur": "Andrea di Bartolo",
+			"date": "v. 1400-1405",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.43",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.184.html",
+			"fichier": "https://api.nga.gov/iiif/650a41a5-07b7-4e38-ad6c-668c64b919d3/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 758,
+			"couleur": 24.5
+		},
+		{
+			"id": "joachim-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"joachim"
+			],
+			"titre": "Joachim et sainte Anne devant le grand prêtre, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.18v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKE",
+			"fichier": "https://media.getty.edu/iiif/image/cc52eeec-f302-46d0-8748-0434bc8fb09c/pct:12,4,81,77/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 764,
+			"couleur": 31.6
+		},
+		{
+			"id": "anne-david",
+			"genre": "tableau",
+			"sujets": [
+				"anne"
+			],
+			"titre": "Sainte Anne, la Vierge et l’Enfant",
+			"auteur": "Gérard David et son atelier",
+			"date": "v. 1500-1520",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1942.9.17.b",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.1155.html",
+			"fichier": "https://api.nga.gov/iiif/072919d5-cf19-4605-8c9c-a85267f9ca96/pct:0,14,100,56/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 773,
+			"couleur": 30.4
+		},
+		{
+			"id": "anne-baldung",
+			"genre": "tableau",
+			"sujets": [
+				"anne"
+			],
+			"titre": "Sainte Anne, l’Enfant Jésus, la Vierge et saint Jean-Baptiste",
+			"auteur": "Hans Baldung Grien",
+			"date": "v. 1511",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.62",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46161.html",
+			"fichier": "https://api.nga.gov/iiif/accd2462-9fd6-4941-a3b6-a5a87006b223/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 640,
+			"couleur": 23.4
+		},
+		{
+			"id": "anne-francfort",
+			"genre": "tableau",
+			"sujets": [
+				"anne"
+			],
+			"titre": "Sainte Anne, la Vierge et l’Enfant",
+			"auteur": "Maître de Francfort",
+			"date": "v. 1511-1515",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1976.67.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.56148.html",
+			"fichier": "https://api.nga.gov/iiif/92c3ca05-2878-4152-856e-5ce764defe51/full/!560,840/0/default.jpg",
+			"l": 560,
+			"h": 724,
+			"couleur": 23.1
+		},
+		{
+			"id": "anne-fastolf",
+			"genre": "enluminure",
+			"sujets": [
+				"anne"
+			],
+			"titre": "Sainte Anne apprenant à lire à la Vierge, livre d’heures",
+			"auteur": "Maître de sir John Fastolf",
+			"date": "v. 1430-1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.723.45v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S1H",
+			"fichier": "https://media.getty.edu/iiif/image/60edbf2e-b270-4cd3-b803-845785ded106/pct:33,12,48,47/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 768,
+			"couleur": 32.9
+		},
+		{
+			"id": "joseph-kupelwieser",
+			"genre": "tableau",
+			"sujets": [
+				"joseph"
+			],
+			"titre": "Saint Joseph et l’Enfant Jésus",
+			"auteur": "Leopold Kupelwieser",
+			"date": "1840",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1982.1670",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/99652",
+			"fichier": "https://www.artic.edu/iiif/2/630c7f1e-1b6e-0485-37ae-91ff0a1e1b0c/full/1686,/0/default.jpg",
+			"recadrage": [
+				24.0,
+				14.0,
+				24.0,
+				16.0
+			],
+			"l": 401,
+			"h": 840,
+			"couleur": 19.1
+		},
+		{
+			"id": "joseph-orley",
+			"genre": "tableau",
+			"sujets": [
+				"joseph"
+			],
+			"titre": "Le Mariage de la Vierge",
+			"auteur": "Bernard van Orley",
+			"date": "v. 1513",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.48",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41663.html",
+			"fichier": "https://api.nga.gov/iiif/b067c452-c429-4dc5-b90c-ae15901544d7/pct:0,30,100,70/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 645,
+			"couleur": 24.3
+		},
+		{
+			"id": "joseph-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"joseph"
+			],
+			"titre": "Le Mariage de la Vierge, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.25v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKP",
+			"fichier": "https://media.getty.edu/iiif/image/176db468-9c05-4ddc-826d-7a4561c98495/pct:13,6,78,73/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 766,
+			"couleur": 29.5
+		},
+		{
+			"id": "trinite-balen",
+			"genre": "tableau",
+			"sujets": [
+				"trinite"
+			],
+			"titre": "La Trinité",
+			"auteur": "Hendrik van Balen",
+			"date": "v. 1620",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1996.26",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1996.26",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1996.26/1996.26_print.jpg",
+			"recadrage": [
+				12.0,
+				3.0,
+				12.0,
+				5.0
+			],
+			"l": 555,
+			"h": 840,
+			"couleur": 16.2
+		},
+		{
+			"id": "trinite-boucicaut",
+			"genre": "enluminure",
+			"sujets": [
+				"trinite"
+			],
+			"titre": "La Trinité, livre d’heures",
+			"auteur": "Maître de Boucicaut et son atelier",
+			"date": "v. 1415-1420",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "86.ML.571.212v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TJ0",
+			"fichier": "https://media.getty.edu/iiif/image/8a03c324-f870-422b-9d8e-de83b85e3df6/pct:42,17,48,43/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 753,
+			"couleur": 39.1
+		},
+		{
+			"id": "trinite-gerone",
+			"genre": "enluminure",
+			"sujets": [
+				"trinite"
+			],
+			"titre": "La Trinité",
+			"auteur": "Atelier du Maître du Martyrologe de Gérone",
+			"date": "1414",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1946.21.2",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.33258.html",
+			"fichier": "https://api.nga.gov/iiif/ed66dbbb-6d0c-4077-bccd-c5875d459f87/pct:20,3,76,94/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 605,
+			"couleur": 31.2
+		},
+		{
+			"id": "majeste-pacino",
+			"genre": "enluminure",
+			"sujets": [
+				"majeste"
+			],
+			"titre": "Le Christ en majesté avec les douze Apôtres",
+			"auteur": "Atelier de Pacino di Bonaguida",
+			"date": "v. 1320",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.8.277",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.42010.html",
+			"fichier": "https://api.nga.gov/iiif/a3558075-cb8a-4515-a5e9-35cfc1151fcc/pct:6,5,88,91/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 779,
+			"couleur": 39.7
+		},
+		{
+			"id": "tobie-lippi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-raphael",
+				"anges"
+			],
+			"titre": "Tobie et l’ange",
+			"auteur": "Filippino Lippi",
+			"date": "v. 1475-1480",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.229",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.370.html",
+			"fichier": "https://api.nga.gov/iiif/17b4aa42-79e9-4356-8231-9299f1c3a279/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 771,
+			"couleur": 22.4
+		},
+		{
+			"id": "michel-lathem",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-michel"
+			],
+			"titre": "Saint Michel, livre de prières",
+			"auteur": "Lieven van Lathem",
+			"date": "1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.15v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RXW",
+			"fichier": "https://media.getty.edu/iiif/image/3ac35952-c285-4783-af2c-f17108d15e1c/pct:32,4,52,57/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 536,
+			"h": 840,
+			"couleur": 30.9
+		},
+		{
+			"id": "michel-fastolf",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-michel"
+			],
+			"titre": "Saint Michel et le dragon, livre d’heures",
+			"auteur": "Maître de sir John Fastolf",
+			"date": "v. 1430-1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.723.27v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S1F",
+			"fichier": "https://media.getty.edu/iiif/image/5d1a231b-0433-4496-99db-6d38cba93531/pct:36,12,51,59/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 533,
+			"h": 840,
+			"couleur": 45.5
+		},
+		{
+			"id": "michel-lippi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-michel"
+			],
+			"titre": "Saint Michel archange",
+			"auteur": "Fra Filippo Lippi",
+			"date": "1458",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1964.150.1",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1964.150.1",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1964.150.1/1964.150.1_print.jpg",
+			"recadrage": [
+				22.0,
+				9.0,
+				20.0,
+				10.0
+			],
+			"l": 324,
+			"h": 840,
+			"couleur": 20.9
+		},
+		{
+			"id": "innocents-flandre",
+			"genre": "enluminure",
+			"sujets": [
+				"innocents"
+			],
+			"titre": "Le Massacre des Innocents, livre d’heures",
+			"auteur": "Nord-est de la France ou Flandre",
+			"date": "v. 1300-1330",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1999.126",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1999.126",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1999.126/1999.126_print.jpg",
+			"recadrage": [
+				20.0,
+				10.0,
+				39.0,
+				56.0
+			],
+			"l": 560,
+			"h": 642,
+			"couleur": 20.7
+		},
+		{
+			"id": "innocents-lee",
+			"genre": "enluminure",
+			"sujets": [
+				"innocents"
+			],
+			"titre": "Le Massacre des Innocents, livre d’heures",
+			"auteur": "Maître des Heures Lee",
+			"date": "v. 1450-1455",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.67.102",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TXZ",
+			"fichier": "https://media.getty.edu/iiif/image/02a052dd-bd64-4239-b316-47879db625a5/pct:7,18,35,21/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 513,
+			"couleur": 25.1
+		},
+		{
+			"id": "paul-daddi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-paul"
+			],
+			"titre": "Saint Paul et un groupe de fidèles",
+			"auteur": "Bernardo Daddi",
+			"date": "1333",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.3",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.1.html",
+			"fichier": "https://api.nga.gov/iiif/7bbcfd01-e774-46e7-96d1-a3b03598cd8a/pct:8,6,84,56/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 487,
+			"h": 840,
+			"couleur": 29.2
+		},
+		{
+			"id": "paul-armenie",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-paul"
+			],
+			"titre": "Saint Paul et le proconsul Sergius, Bible arménienne",
+			"auteur": "Malnazar et Aghap’ir",
+			"date": "1637-1638",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.63.582v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V5S",
+			"fichier": "https://media.getty.edu/iiif/image/3fa1b2c6-94cc-4d74-9444-3b88f5309f92/pct:25,8,66,80/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 509,
+			"h": 840,
+			"couleur": 30.6
+		},
+		{
+			"id": "paul-conversion",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-paul"
+			],
+			"titre": "Le Christ apparaît à saint Pierre ; la Conversion de saint Paul",
+			"auteur": "Lieven van Lathem",
+			"date": "1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.19v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105T05",
+			"fichier": "https://media.getty.edu/iiif/image/bfd65a43-8e41-4fa4-8bca-524ec258334a/pct:35,6,49,54/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 542,
+			"h": 840,
+			"couleur": 43.5
+		},
+		{
+			"id": "pierre-grifo",
+			"genre": "tableau",
+			"sujets": [
+				"saint-pierre"
+			],
+			"titre": "Saint Pierre",
+			"auteur": "Grifo di Tancredi",
+			"date": "v. 1310",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.2.a",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.34.html",
+			"fichier": "https://api.nga.gov/iiif/6c812e1a-db84-4ec1-98cf-ad67e177a4fc/pct:9,8,82,89/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 431,
+			"h": 840,
+			"couleur": 32.3
+		},
+		{
+			"id": "pierre-giambono",
+			"genre": "tableau",
+			"sujets": [
+				"saint-pierre"
+			],
+			"titre": "Saint Pierre",
+			"auteur": "Michele Giambono",
+			"date": "v. 1445-1450",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.80",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.221.html",
+			"fichier": "https://api.nga.gov/iiif/ccb186ea-d5ac-44e1-966c-766dc0a4f023/pct:0,0,100,60/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 536,
+			"h": 840,
+			"couleur": 50.0
+		},
+		{
+			"id": "thomas-bedford",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-thomas"
+			],
+			"titre": "Saint Thomas avec un livre, livre d’heures",
+			"auteur": "Atelier du Maître de Bedford",
+			"date": "v. 1440-1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.102.205",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VJK",
+			"fichier": "https://media.getty.edu/iiif/image/11bb3856-a859-4121-b491-b650063a689b/pct:17,43.5,19,12.5/max/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 565,
+			"couleur": 33.1
+		},
+		{
+			"id": "marc-france",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-marc"
+			],
+			"titre": "Saint Marc, feuillet enluminé",
+			"auteur": "France",
+			"date": "v. 1425-1435",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1948.11.7",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.34648.html",
+			"fichier": "https://api.nga.gov/iiif/71d7eec5-6f34-4e19-a8d2-b6a3e951efe9/pct:36,6,41,46/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 537,
+			"h": 840,
+			"couleur": 29.6
+		},
+		{
+			"id": "matthieu-france",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-matthieu"
+			],
+			"titre": "Saint Matthieu, feuillet enluminé",
+			"auteur": "France",
+			"date": "v. 1425-1435",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1948.11.8",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.34649.html",
+			"fichier": "https://api.nga.gov/iiif/0e214a06-a5d0-44c7-9e2e-f4d1d4a97df4/pct:23,6,40,44/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 554,
+			"h": 840,
+			"couleur": 26.1
+		},
+		{
+			"id": "matthieu-martini",
+			"genre": "tableau",
+			"sujets": [
+				"saint-matthieu"
+			],
+			"titre": "Saint Matthieu",
+			"auteur": "Simone Martini",
+			"date": "v. 1315-1320",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.23",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41633.html",
+			"fichier": "https://api.nga.gov/iiif/7582d319-a8e3-461e-9386-9bbf0d1deb48/pct:10,8,80,87/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 552,
+			"h": 840,
+			"couleur": 24.1
+		},
+		{
+			"id": "luc-france",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-luc"
+			],
+			"titre": "Saint Luc, feuillet enluminé",
+			"auteur": "France",
+			"date": "v. 1425-1435",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1948.11.6",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.34647.html",
+			"fichier": "https://api.nga.gov/iiif/dc286e6e-0762-4b0e-a463-753e8b453efb/pct:23,6,42,44/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 805,
+			"couleur": 15.6
+		},
+		{
+			"id": "simon-martini",
+			"genre": "tableau",
+			"sujets": [
+				"saints-simon-jude"
+			],
+			"titre": "Saint Simon",
+			"auteur": "Simone Martini",
+			"date": "v. 1315-1320",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.24",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41634.html",
+			"fichier": "https://api.nga.gov/iiif/1d4fe135-def0-4a61-89a5-ffa8b9ffa852/pct:10,8,80,87/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 554,
+			"h": 840,
+			"couleur": 21.0
+		},
+		{
+			"id": "jude-martini",
+			"genre": "tableau",
+			"sujets": [
+				"saints-simon-jude"
+			],
+			"titre": "Saint Jude Thaddée",
+			"auteur": "Simone Martini",
+			"date": "v. 1315-1320",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.26",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41636.html",
+			"fichier": "https://api.nga.gov/iiif/ce6b3e55-a43c-4555-949d-f6bf60600bce/pct:10,8,80,87/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 840,
+			"couleur": 22.3
+		},
+		{
+			"id": "jacques-martini",
+			"genre": "tableau",
+			"sujets": [
+				"saint-jacques"
+			],
+			"titre": "Saint Jacques le Majeur",
+			"auteur": "Simone Martini",
+			"date": "v. 1315-1320",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.25",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41635.html",
+			"fichier": "https://api.nga.gov/iiif/c05d6828-ce1c-4333-8ec6-b79ba3472fef/pct:10,8,80,87/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 838,
+			"couleur": 23.1
+		},
+		{
+			"id": "jacques-grifo",
+			"genre": "tableau",
+			"sujets": [
+				"saint-jacques"
+			],
+			"titre": "Saint Jacques le Majeur",
+			"auteur": "Grifo di Tancredi",
+			"date": "v. 1310",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.2.c",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.0.html",
+			"fichier": "https://api.nga.gov/iiif/7b170a4c-9d44-475c-b294-cee6f43d88af/pct:9,8,82,89/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 428,
+			"h": 840,
+			"couleur": 25.3
+		},
+		{
+			"id": "jacques-mineur",
+			"genre": "tableau",
+			"sujets": [
+				"saint-jacques-mineur"
+			],
+			"titre": "Saint Jacques le Mineur",
+			"auteur": "Maître de saint François",
+			"date": "v. 1272",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.15",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41625.html",
+			"fichier": "https://api.nga.gov/iiif/b21ae2a3-8f77-47d9-ac02-04fce864c313/pct:0,3,100,67/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 798,
+			"couleur": 29.1
+		},
+		{
+			"id": "matthias-egerton",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-matthias"
+			],
+			"titre": "Saint Matthias, livre d’heures",
+			"auteur": "Suiveur du Maître d’Egerton",
+			"date": "v. 1410",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.101.187",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VGJ",
+			"fichier": "https://media.getty.edu/iiif/image/8e54db58-0603-4b3e-be10-c5eff56de4eb/pct:17,14,44,35/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 626,
+			"couleur": 29.5
+		},
+		{
+			"id": "barnabe-bedford",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-barnabe"
+			],
+			"titre": "Saint Barnabé lisant, livre d’heures",
+			"auteur": "Atelier du Maître de Bedford",
+			"date": "v. 1440-1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.102.208",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VJQ",
+			"fichier": "https://media.getty.edu/iiif/image/5072872b-e39c-4659-b24b-5b8fef16a8e6/pct:18.5,16.5,16,12/max/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 646,
+			"couleur": 39.1
+		},
+		{
+			"id": "barthelemy-getty",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-barthelemy"
+			],
+			"titre": "Saint Barthélemy, avec un roi et une reine en prière, livre d’heures",
+			"auteur": "Italie",
+			"date": "v. 1460",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.108.309v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VT3",
+			"fichier": "https://media.getty.edu/iiif/image/9a78a420-ea5f-44ad-8c60-5e6567656c82/pct:33,21,51,47/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 786,
+			"couleur": 38.5
+		},
+		{
+			"id": "jean-baptiste-memmi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-jean-baptiste"
+			],
+			"titre": "Saint Jean-Baptiste",
+			"auteur": "Lippo Memmi",
+			"date": "v. 1325",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.291",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.434.html",
+			"fichier": "https://api.nga.gov/iiif/3c95ac77-d680-46b1-bdeb-2add2b0c34e0/pct:8,10,84,62/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 537,
+			"h": 840,
+			"couleur": 19.5
+		},
+		{
+			"id": "etienne-besancon",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-etienne"
+			],
+			"titre": "La Lapidation de saint Étienne, graduel",
+			"auteur": "Entourage du Maître de Jacques de Besançon",
+			"date": "v. 1500",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1931.23",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/7579",
+			"fichier": "https://www.artic.edu/iiif/2/79eb0de3-be72-f565-fb5e-1eaeb06d60c4/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 535,
+			"couleur": 37.7
+		},
+		{
+			"id": "etienne-maximilien",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-etienne"
+			],
+			"titre": "Saint Étienne, livre d’heures",
+			"auteur": "Atelier du Maître du premier livre de prières de Maximilien",
+			"date": "v. 1510-1520",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.114.253v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VXH",
+			"fichier": "https://media.getty.edu/iiif/image/be0a513a-ef12-41a8-897f-6181697b9e90/pct:41,8,43,35/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 682,
+			"couleur": 31.0
+		},
+		{
+			"id": "laurent-etienne",
+			"genre": "tableau",
+			"sujets": [
+				"saint-laurent",
+				"saint-etienne"
+			],
+			"titre": "Saint Laurent et saint Étienne",
+			"auteur": "Mariotto di Nardo",
+			"date": "1408",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "69.PB.30",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RA6",
+			"fichier": "https://media.getty.edu/iiif/image/9c4e3747-eb47-4fd8-8940-0c948bdaa1ca/pct:12,27,76,63/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 752,
+			"couleur": 27.3
+		},
+		{
+			"id": "laurent-luxembourg",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-laurent"
+			],
+			"titre": "Saint Laurent avec un livre et le gril, livre d’heures",
+			"auteur": "Maître de Jacques de Luxembourg",
+			"date": "v. 1466-1470",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.107.130",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VRG",
+			"fichier": "https://media.getty.edu/iiif/image/3043edfb-22bd-4178-8987-d798c8de7a3d/pct:12,4,56,52/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 779,
+			"couleur": 24.6
+		},
+		{
+			"id": "sebastien-maximilien",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-sebastien"
+			],
+			"titre": "Saint Sébastien, livre d’heures",
+			"auteur": "Atelier du Maître du premier livre de prières de Maximilien",
+			"date": "v. 1510-1520",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.114.254v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VXG",
+			"fichier": "https://media.getty.edu/iiif/image/48e761ed-e123-4ce0-8254-c58b7a57c0d0/pct:40,8,46,36/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 654,
+			"couleur": 29.4
+		},
+		{
+			"id": "vincent-bedford",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-vincent"
+			],
+			"titre": "Saint Vincent avec un livre et une palme, livre d’heures",
+			"auteur": "Atelier du Maître de Bedford",
+			"date": "v. 1440-1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.102.211",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VJW",
+			"fichier": "https://media.getty.edu/iiif/image/53300d4f-068f-4eb4-85a7-6395fd3e2bab/pct:15,30,20,15/max/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 614,
+			"couleur": 33.9
+		},
+		{
+			"id": "blaise-murano",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-blaise"
+			],
+			"titre": "Saint Blaise, graduel",
+			"auteur": "Maître du Graduel de Murano",
+			"date": "v. 1450-1460",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2003.87.recto",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/1096PZ",
+			"fichier": "https://media.getty.edu/iiif/image/1260708a-3278-48f9-b76c-b76cb13b6b77/full/!560,840/0/default.jpg",
+			"l": 538,
+			"h": 689,
+			"couleur": 30.3
+		},
+		{
+			"id": "clement-bedford",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-clement"
+			],
+			"titre": "Saint Clément avec une ancre, livre d’heures",
+			"auteur": "Atelier du Maître de Bedford",
+			"date": "v. 1440-1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.102.210v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VJV",
+			"fichier": "https://media.getty.edu/iiif/image/cd90fe67-f91d-4429-ac90-ea9fcfc7fd17/pct:40.5,22.5,18.5,12.5/max/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 568,
+			"couleur": 29.1
+		},
+		{
+			"id": "thomas-becket",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-thomas-becket"
+			],
+			"titre": "Le Martyre de saint Thomas Becket, livre d’heures",
+			"auteur": "Maître de sir John Fastolf",
+			"date": "v. 1430-1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.723.29v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TYB",
+			"fichier": "https://media.getty.edu/iiif/image/b5dee033-3b8e-4fc5-87b7-6bb93aa5b289/pct:37,12,50,60/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 513,
+			"h": 840,
+			"couleur": 41.4
+		},
+		{
+			"id": "come-damien-angelico",
+			"genre": "tableau",
+			"sujets": [
+				"saints-come-damien"
+			],
+			"titre": "La guérison de Palladia par saint Côme et saint Damien",
+			"auteur": "Fra Angelico",
+			"date": "v. 1438-1440",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.3",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41613.html",
+			"fichier": "https://api.nga.gov/iiif/3d44d981-1d36-446d-a6ac-e755be3f7c5e/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 431,
+			"couleur": 17.0
+		},
+		{
+			"id": "georges-weyden",
+			"genre": "tableau",
+			"sujets": [
+				"saint-georges"
+			],
+			"titre": "Saint Georges et le dragon",
+			"auteur": "Rogier van der Weyden",
+			"date": "v. 1432-1435",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1966.1.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.50662.html",
+			"fichier": "https://api.nga.gov/iiif/f7d5354b-f6bc-44a3-8403-07f609a4c743/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 765,
+			"couleur": 15.6
+		},
+		{
+			"id": "georges-raphael",
+			"genre": "tableau",
+			"sujets": [
+				"saint-georges"
+			],
+			"titre": "Saint Georges et le dragon",
+			"auteur": "Raphaël",
+			"date": "v. 1506",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.26",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.28.html",
+			"fichier": "https://api.nga.gov/iiif/a6a8ceef-d4ab-4318-a6d1-9d369737156e/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 719,
+			"couleur": 16.6
+		},
+		{
+			"id": "christophe-lathem",
+			"genre": "enluminure",
+			"sujets": [
+				"auxiliaires"
+			],
+			"titre": "Saint Christophe, livre de prières",
+			"auteur": "Lieven van Lathem",
+			"date": "1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.26",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105T0A",
+			"fichier": "https://media.getty.edu/iiif/image/34d9af7c-11fa-447c-9b38-cea935b2d716/pct:14,6,53,54/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 837,
+			"couleur": 33.3
+		},
+		{
+			"id": "christophe-fastolf",
+			"genre": "enluminure",
+			"sujets": [
+				"auxiliaires"
+			],
+			"titre": "Saint Christophe portant l’Enfant Jésus, livre d’heures",
+			"auteur": "Maître de sir John Fastolf",
+			"date": "v. 1430-1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.723.31v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TYA",
+			"fichier": "https://media.getty.edu/iiif/image/0ae6199d-7fbc-493f-ae46-6b570ea084d7/pct:34,12,52,63/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 508,
+			"h": 840,
+			"couleur": 43.7
+		},
+		{
+			"id": "denis-fastolf",
+			"genre": "enluminure",
+			"sujets": [
+				"auxiliaires"
+			],
+			"titre": "Saint Denis portant sa tête, livre d’heures",
+			"auteur": "Maître de sir John Fastolf",
+			"date": "v. 1430-1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.723.35v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S1G",
+			"fichier": "https://media.getty.edu/iiif/image/5f58bae2-9bb6-4f79-80fa-af0674c59cf3/pct:37,13,49,62/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 486,
+			"h": 840,
+			"couleur": 45.9
+		},
+		{
+			"id": "barbe-getty",
+			"genre": "enluminure",
+			"sujets": [
+				"auxiliaires"
+			],
+			"titre": "Sainte Barbe, livre de prières",
+			"auteur": "France",
+			"date": "v. 1480-1490",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.151",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105T11",
+			"fichier": "https://media.getty.edu/iiif/image/5103cabb-6054-413c-bba8-ff3e338bfa00/pct:16,9,36,43/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 485,
+			"h": 840,
+			"couleur": 28.3
+		},
+		{
+			"id": "marguerite-cesari",
+			"genre": "tableau",
+			"sujets": [
+				"auxiliaires"
+			],
+			"titre": "Le Martyre de sainte Marguerite",
+			"auteur": "Le Cavalier d’Arpin",
+			"date": "v. 1608-1611",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1984.4.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.63055.html",
+			"fichier": "https://api.nga.gov/iiif/eb807a2b-ff3f-4113-8617-d2575a2b4f2d/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 756,
+			"couleur": 29.4
+		},
+		{
+			"id": "martin-boeckhorst",
+			"genre": "tableau",
+			"sujets": [
+				"saint-martin"
+			],
+			"titre": "Saint Martin partageant son manteau",
+			"auteur": "Attribué à Jan Boeckhorst",
+			"date": "v. 1640-1645",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1970.17.107",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.52251.html",
+			"fichier": "https://api.nga.gov/iiif/974b5ba2-dbe1-4167-bf51-e069624fbb70/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 771,
+			"couleur": 21.4
+		},
+		{
+			"id": "nicolas-david",
+			"genre": "tableau",
+			"sujets": [
+				"saint-nicolas"
+			],
+			"titre": "Saint Nicolas",
+			"auteur": "Gérard David et son atelier",
+			"date": "v. 1500-1520",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1942.9.17.a",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.1154.html",
+			"fichier": "https://api.nga.gov/iiif/8d5e54e2-78be-4d80-b526-700e9746916e/pct:0,10,100,46/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 834,
+			"couleur": 29.5
+		},
+		{
+			"id": "nicolas-egerton",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-nicolas"
+			],
+			"titre": "Saint Nicolas, livre d’heures",
+			"auteur": "Suiveur du Maître d’Egerton",
+			"date": "v. 1410",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.101.193",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VGQ",
+			"fichier": "https://media.getty.edu/iiif/image/aeac3e00-7655-4f7f-899d-9c6cbb199e78/pct:18,14,46,34/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 592,
+			"couleur": 26.7
+		},
+		{
+			"id": "antoine-crivelli",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-antoine-abbe"
+			],
+			"titre": "Saint Antoine abbé, livre d’heures",
+			"auteur": "Taddeo Crivelli",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.204v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S7K",
+			"fichier": "https://media.getty.edu/iiif/image/cb165195-d4e5-40df-b544-c4d61fc061ba/pct:17,10,72,73/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 815,
+			"couleur": 28.8
+		},
+		{
+			"id": "antoine-fastolf",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-antoine-abbe"
+			],
+			"titre": "Saint Antoine abbé, livre d’heures",
+			"auteur": "Maître de sir John Fastolf",
+			"date": "v. 1430-1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.723.41v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TYF",
+			"fichier": "https://media.getty.edu/iiif/image/e21010dd-b550-4bb6-9d23-e39481be3c46/pct:34,12,49,48/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 749,
+			"couleur": 39.4
+		},
+		{
+			"id": "benoit-crivelli",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-benoit"
+			],
+			"titre": "Saint Benoît en prière, livre d’heures",
+			"auteur": "Taddeo Crivelli",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.180v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S77",
+			"fichier": "https://media.getty.edu/iiif/image/c6cd7e1c-317c-46df-91a6-81b0c5b48df6/pct:35,12,49,57/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 497,
+			"h": 840,
+			"couleur": 23.9
+		},
+		{
+			"id": "benoit-bartolomeo",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-benoit"
+			],
+			"titre": "Saint Benoît donnant sa Règle aux moines, livre de chœur",
+			"auteur": "Martino di Bartolomeo",
+			"date": "1394-1395",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1923.1682",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/10927",
+			"fichier": "https://www.artic.edu/iiif/2/54f0b704-7108-5b91-1d0f-585758267fb4/full/1686,/0/default.jpg",
+			"recadrage": [
+				8.0,
+				20.0,
+				8.0,
+				8.0
+			],
+			"l": 560,
+			"h": 582,
+			"couleur": 33.0
+		},
+		{
+			"id": "bernard-crivelli",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-bernard"
+			],
+			"titre": "Saint Bernard, livre d’heures",
+			"auteur": "Taddeo Crivelli",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.183v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S78",
+			"fichier": "https://media.getty.edu/iiif/image/6aa8274e-dfe5-4c59-b336-2be548efa7bd/pct:31,19,51,59/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 498,
+			"h": 840,
+			"couleur": 32.7
+		},
+		{
+			"id": "bernard-marmion",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-bernard"
+			],
+			"titre": "La Vision de saint Bernard : la Vierge à l’Enfant",
+			"auteur": "Simon Marmion",
+			"date": "v. 1475-1480",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "88.MS.14.recto",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/108E4F",
+			"fichier": "https://media.getty.edu/iiif/image/511262fe-f3a1-4c16-b547-ff6f590520fa/pct:9,22,84,72/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 830,
+			"couleur": 28.4
+		},
+		{
+			"id": "dominique-crivelli",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-dominique"
+			],
+			"titre": "Saint Dominique, livre d’heures",
+			"auteur": "Taddeo Crivelli",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.188v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S7A",
+			"fichier": "https://media.getty.edu/iiif/image/b4551636-8c6d-4601-b85b-43cf8dbf884e/pct:32,15,48,62/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 451,
+			"h": 840,
+			"couleur": 24.7
+		},
+		{
+			"id": "dominique-bologna",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-dominique"
+			],
+			"titre": "Saint Dominique, registre de la corporation des cordonniers",
+			"auteur": "Niccolò di Giacomo da Bologna",
+			"date": "v. 1386",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2003.113.recto",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/1096Q8",
+			"fichier": "https://media.getty.edu/iiif/image/3b732871-0254-4591-b0a7-1d6c2af69fd4/pct:11,8.5,25,23.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 753,
+			"couleur": 29.5
+		},
+		{
+			"id": "thomas-aquin-daddi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-thomas-aquin"
+			],
+			"titre": "Saint Thomas d’Aquin, volet d’un triptyque",
+			"auteur": "Bernardo Daddi",
+			"date": "v. 1335",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "93.PB.16",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103QS4",
+			"fichier": "https://media.getty.edu/iiif/image/789dc4ba-fd41-4a32-b2a5-58dccb1a8c05/pct:3,35,21,27/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 772,
+			"couleur": 21.3
+		},
+		{
+			"id": "francois-tura",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-francois"
+			],
+			"titre": "Saint François recevant les stigmates",
+			"auteur": "Cosmè Tura",
+			"date": "années 1470",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1946.21.14",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.33270.html",
+			"fichier": "https://api.nga.gov/iiif/d341c21b-a731-4a4e-b840-7cc7538cef93/pct:3,4,94,93/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 588,
+			"couleur": 35.2
+		},
+		{
+			"id": "francois-crivelli",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-francois"
+			],
+			"titre": "Saint François recevant les stigmates, livre d’heures",
+			"auteur": "Taddeo Crivelli",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.201v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S7G",
+			"fichier": "https://media.getty.edu/iiif/image/68334655-e4a3-4355-aca7-86145cda7c00/pct:15,11,75,73/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 786,
+			"couleur": 33.0
+		},
+		{
+			"id": "francois-fastolf",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-francois"
+			],
+			"titre": "Saint François, livre d’heures",
+			"auteur": "Maître de sir John Fastolf",
+			"date": "v. 1430-1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.723.44v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S1J",
+			"fichier": "https://media.getty.edu/iiif/image/45ad87dd-889a-4072-bd00-ede1ada51b58/pct:34,12,50,63/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 488,
+			"h": 840,
+			"couleur": 41.9
+		},
+		{
+			"id": "claire-maximilien",
+			"genre": "enluminure",
+			"sujets": [
+				"sainte-claire"
+			],
+			"titre": "Sainte Claire, livre d’heures",
+			"auteur": "Atelier du Maître du premier livre de prières de Maximilien",
+			"date": "v. 1510-1520",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.114.267v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VXW",
+			"fichier": "https://media.getty.edu/iiif/image/f963a6f7-6908-4749-8ecc-ce5319e80bf5/pct:37,7,47,35/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 628,
+			"couleur": 20.2
+		},
+		{
+			"id": "antoine-padoue-david",
+			"genre": "tableau",
+			"sujets": [
+				"saint-antoine-padoue"
+			],
+			"titre": "Saint Antoine de Padoue",
+			"auteur": "Gérard David et son atelier",
+			"date": "v. 1500-1520",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1942.9.17.c",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.1156.html",
+			"fichier": "https://api.nga.gov/iiif/5ef4c2b2-4df1-43d0-aaac-21ee5bef1fcd/pct:0,14,100,48/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 839,
+			"couleur": 17.5
+		},
+		{
+			"id": "antoine-padoue-ecosse",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-antoine-padoue"
+			],
+			"titre": "Saint Antoine de Padoue, livre d’heures",
+			"auteur": "Maître de Jacques IV d’Écosse",
+			"date": "v. 1510-1520",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.114.259v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VXP",
+			"fichier": "https://media.getty.edu/iiif/image/8d458606-c972-44a5-9d7f-2937633da7c1/pct:37,8,47,35/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 620,
+			"couleur": 26.9
+		},
+		{
+			"id": "bernardin-crivelli",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-bernardin"
+			],
+			"titre": "Saint Bernardin de Sienne, livre d’heures",
+			"auteur": "Taddeo Crivelli",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.195v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S7F",
+			"fichier": "https://media.getty.edu/iiif/image/a64e1786-7262-4ca6-9fa5-ac11c4e5ed39/pct:36,14,50,60/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 481,
+			"h": 840,
+			"couleur": 34.2
+		},
+		{
+			"id": "francois-paule-rubens",
+			"genre": "tableau",
+			"sujets": [
+				"saint-francois-paule"
+			],
+			"titre": "Les miracles de saint François de Paule",
+			"auteur": "Pierre Paul Rubens",
+			"date": "v. 1627-1628",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "91.PB.50",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RJK",
+			"fichier": "https://media.getty.edu/iiif/image/0f47f765-c556-40dc-a765-b720cd08b7f7/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 761,
+			"couleur": 16.1
+		},
+		{
+			"id": "philippe-neri-piazzetta",
+			"genre": "tableau",
+			"sujets": [
+				"saint-philippe-neri"
+			],
+			"titre": "La Vierge à l’Enfant apparaît à saint Philippe Neri",
+			"auteur": "Giovanni Battista Piazzetta",
+			"date": "v. 1725",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.82",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46181.html",
+			"fichier": "https://api.nga.gov/iiif/ab699663-84d5-4b25-a392-061bc992b30f/pct:0,0,100,85/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 550,
+			"h": 840,
+			"couleur": 21.8
+		},
+		{
+			"id": "francois-xavier-stern",
+			"genre": "tableau",
+			"sujets": [
+				"saint-francois-xavier"
+			],
+			"titre": "La Mort de saint François-Xavier",
+			"auteur": "Attribué à Veronica Stern, d’après Gaulli",
+			"date": "v. 1750",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1975.587",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/49436",
+			"fichier": "https://www.artic.edu/iiif/2/82ebb537-935c-eb38-1183-71290c889b0b/full/843,/0/default.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				1
+			],
+			"l": 560,
+			"h": 343,
+			"couleur": 21.3
+		},
+		{
+			"id": "cecile-gentileschi",
+			"genre": "tableau",
 			"sujets": [
 				"sainte-cecile"
 			],
-			"titre": "Sainte Cécile",
-			"auteur": "Antonio da Trento",
-			"date": "v. 1530",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1957.341",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/6117",
-			"fichier": "https://www.artic.edu/iiif/2/0f239c00-3aad-9bd3-6e9c-ff395d7252f1/full/843,/0/default.jpg",
-			"l": 560,
-			"h": 568
-		},
-		{
-			"id": "christophe-schongauer",
-			"genre": "gravure",
-			"sujets": [
-				"auxiliaires"
-			],
-			"titre": "Saint Christophe",
-			"auteur": "Martin Schongauer",
-			"date": "1475-1480",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1930.574",
+			"titre": "Sainte Cécile et un ange",
+			"auteur": "Orazio Gentileschi et Giovanni Lanfranco",
+			"date": "v. 1617-1627",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.73",
 			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1930.574",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1930.574/1930.574_web.jpg",
-			"l": 560,
-			"h": 791
+			"page": "https://www.nga.gov/collection/art-object-page.46172.html",
+			"fichier": "https://api.nga.gov/iiif/d8d0df0b-2006-41f0-b111-b3981ac66be5/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 446,
+			"couleur": 20.0
 		},
 		{
-			"id": "barbe-cranach",
-			"genre": "gravure",
+			"id": "lucie-cossa",
+			"genre": "tableau",
 			"sujets": [
-				"auxiliaires"
+				"sainte-lucie"
 			],
-			"titre": "Sainte Barbe",
-			"auteur": "Lucas Cranach l’Ancien",
-			"date": "1487-1553",
-			"musee": "Cleveland Museum of Art",
-			"inventaire": "1925.1287",
+			"titre": "Sainte Lucie",
+			"auteur": "Francesco del Cossa",
+			"date": "v. 1473-1474",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.228",
 			"licence": "CC0",
-			"page": "https://clevelandart.org/art/1925.1287",
-			"fichier": "https://openaccess-cdn.clevelandart.org/1925.1287/1925.1287_web.jpg",
-			"l": 519,
-			"h": 839
+			"page": "https://www.nga.gov/collection/art-object-page.369.html",
+			"fichier": "https://api.nga.gov/iiif/2c9db5b0-7ce2-4772-abc6-9f3a417bfc2f/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 781,
+			"couleur": 25.4
 		},
 		{
-			"id": "croix-tintoret",
+			"id": "lucie-zurbaran",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-lucie"
+			],
+			"titre": "Sainte Lucie",
+			"auteur": "Francisco de Zurbarán",
+			"date": "v. 1625-1630",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1943.7.11",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.12209.html",
+			"fichier": "https://api.nga.gov/iiif/5074f3fc-e181-4c76-9c36-247d7c0978fa/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 740,
+			"couleur": 15.6
+		},
+		{
+			"id": "helene-cima",
 			"genre": "tableau",
 			"sujets": [
 				"croix"
 			],
-			"titre": "Sainte Hélène éprouvant la vraie Croix",
-			"auteur": "Le Tintoret",
-			"date": "v. 1545",
-			"musee": "Art Institute of Chicago",
-			"inventaire": "1932.44",
-			"licence": "domaine public (CC0)",
-			"page": "https://www.artic.edu/artworks/10509",
-			"fichier": "https://www.artic.edu/iiif/2/90a2969d-542a-e97f-09dd-fa1310d91acf/full/843,/0/default.jpg",
+			"titre": "Sainte Hélène avec la vraie Croix",
+			"auteur": "Cima da Conegliano",
+			"date": "v. 1495",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1961.9.12",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.46111.html",
+			"fichier": "https://api.nga.gov/iiif/db1970bc-095f-413e-ad7e-437e105fc401/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 685,
+			"couleur": 28.5
+		},
+		{
+			"id": "jerome-murano",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-jerome"
+			],
+			"titre": "Saint Jérôme retirant l’épine de la patte du lion",
+			"auteur": "Maître du Graduel de Murano",
+			"date": "second quart du XVe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2010.21.recto",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109F1Y",
+			"fichier": "https://media.getty.edu/iiif/image/16cef16a-0cbd-42fb-955f-e1063c1fb77f/full/!560,840/0/default.jpg",
+			"l": 538,
+			"h": 709,
+			"couleur": 33.0
+		},
+		{
+			"id": "jerome-cima",
+			"genre": "tableau",
+			"sujets": [
+				"saint-jerome"
+			],
+			"titre": "Saint Jérôme au désert",
+			"auteur": "Cima da Conegliano",
+			"date": "v. 1500-1505",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.168",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.309.html",
+			"fichier": "https://api.nga.gov/iiif/5ad6aa5a-2908-4db6-96f3-2866e0a2c754/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 658,
+			"couleur": 28.3
+		},
+		{
+			"id": "ambroise-olivetain",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-ambroise"
+			],
+			"titre": "Saint Ambroise",
+			"auteur": "Maître olivétain",
+			"date": "v. 1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2025.61",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/1GCBCB",
+			"fichier": "https://media.getty.edu/iiif/image/c79ad508-ab72-4817-909a-dd5fc8b3b92a/pct:6,4,88,92/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
 			"l": 560,
-			"h": 241
+			"h": 649,
+			"couleur": 34.6
+		},
+		{
+			"id": "gregoire-crivelli",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-gregoire"
+			],
+			"titre": "Saint Grégoire, livre d’heures",
+			"auteur": "Taddeo Crivelli",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.172v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S74",
+			"fichier": "https://media.getty.edu/iiif/image/6d027e8c-2c9a-41f4-895e-8c6cd782d8f5/pct:31,11,60,62/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 822,
+			"couleur": 28.6
+		},
+		{
+			"id": "limbes-benvenuto",
+			"genre": "tableau",
+			"sujets": [
+				"purgatoire"
+			],
+			"titre": "Le Christ aux limbes",
+			"auteur": "Benvenuto di Giovanni",
+			"date": "v. 1491",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.54",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41669.html",
+			"fichier": "https://api.nga.gov/iiif/60ea795a-ca3d-44db-9d51-cb24794c8247/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 495,
+			"couleur": 16.1
+		},
+		{
+			"id": "catherine-sienne-chicago",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine-sienne"
+			],
+			"titre": "Sainte Catherine de Sienne",
+			"auteur": "Lo Spagna",
+			"date": "1510-1515",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1937.1008",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/25778",
+			"fichier": "https://www.artic.edu/iiif/2/0457fe58-3a6e-155e-5185-e121db1e0bfd/full/1686,/0/default.jpg",
+			"recadrage": [
+				0.0,
+				3.0,
+				0.0,
+				40.0
+			],
+			"l": 560,
+			"h": 692,
+			"couleur": 21.1
 		}
 	]
 }

@@ -4,17 +4,22 @@ Demande de l'utilisateur : « ce serait bien d'avoir plus d'illustrations, sur l
 
 ## Décisions (24 déc., sur pièces)
 
-- **Style** : les trois, gravures, tableaux et enluminures (68, 34 et 30 œuvres livrées).
+- **Style** : d'abord les trois, gravures, tableaux et enluminures. **Amendé le même jour, sur pièces** : « ne pas utiliser les
+  illustrations bichromiques, genre en noir et blanc ou en rouge et blanc, parce qu'on voit rien. Le but, c'est de mettre de la
+  couleur ». Donc **des œuvres en couleur seulement**. Retirées : les 68 gravures, et 15 peintures ou enluminures presque sans couleur
+  ou trop sombres en petit. Ajoutées : 182. Total : 231 (124 tableaux, 107 enluminures).
 - **Où** : cartes de communion ; écran d'accueil et Aujourd'hui ; pages de prière et méditation ; saint, mois et calendrier.
 - **Discrétion** : une image par page, en tête, jamais au milieu du texte.
 
 ## Règles tenues
 
-- **Provenance** : œuvres du domaine public, diffusées comme telles par le Cleveland Museum of Art (CC0) et l'Art Institute of
-  Chicago. Aucune image générée. Auteur, date et numéro d'inventaire viennent de la notice du musée, jamais de mémoire.
+- **Provenance** : œuvres du domaine public, diffusées comme telles par le Cleveland Museum of Art, l'Art Institute of
+  Chicago, la National Gallery of Art de Washington et le J. Paul Getty Museum (CC0). Aucune image générée. Auteur, date et numéro d'inventaire viennent de la notice du musée, jamais de mémoire.
 - **Exactitude** : un saint n'a d'image que si une œuvre le montre lui, d'après sa notice. Les homonymes sont testés (S. Thomas de
-  Cantorbéry n'a pas l'image de l'Apôtre). Écartées : deux gravures de Beham où le nom gravé contredit la notice.
-- **Convenance** : nus inutiles écartés (« ange gardien » de Barbari, Flagellation de Dürer de 1512).
+  Cantorbéry a la sienne, jamais celle de l'Apôtre).
+- **Convenance** : nus inutiles écartés.
+- **Lisibilité** : l'image se voit en petit ; les feuillets de manuscrit sont donc cadrés sur la miniature, et les panneaux étroits sur
+  les figures. `construire.py` mesure la couleur de chaque fichier (`couleur`), et un test refuse toute œuvre sans couleur.
 - **Crédit** : titre, auteur et date sous chaque image, avec un lien vers la notice. Liste entière dans
   `docs/notes_sources/illustrations.md`.
 - Les images ne changent **ni la liste du jour ni aucun texte** : elles ne passent pas par `journee()`.
@@ -33,7 +38,7 @@ décalées, pour ne pas montrer la même.
 
 | Écran | Image |
 |---|---|
-| Écran d'accueil | celle du jour ; Velázquez et sa gravure restent au choix dans Profil › Apparence |
+| Écran d'accueil | celle du jour ; Velázquez reste au choix dans Profil › Apparence (sa « gravure à l'or », en deux tons, est retirée : qui l'avait choisie retrouve l'œuvre du jour) |
 | Aujourd'hui | le jour, dans l'arche |
 | Pratique | ses sujets propres, sinon le jour |
 | Méditation | le mois si le livre du mois est lu, sinon le jour |
@@ -43,20 +48,21 @@ décalées, pour ne pas montrer la même.
 
 ## Présentation
 
-`Illustration.svelte` : niche en plein cintre à filet d'or (cadre droit pour une œuvre en largeur). Les gravures sont livrées en gris et
-teintées par CSS (`--hs-gravure-encre`, `--hs-gravure-papier`) : rubis ou outremer, toujours sur papier clair, car une encre claire
-sur fond sombre donnerait un négatif. Masquées en mode église et à l'impression ; si le fichier manque, la niche disparaît.
+`Illustration.svelte` : niche en plein cintre à filet d'or (cadre droit pour une œuvre en largeur), dans ses couleurs, de jour comme de nuit. Masquées en mode église et à l'impression ; si le fichier manque, la niche disparaît.
 
 ## Hors ligne
 
-11 Mo, hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
-refaite doit donc **changer de nom** (`id`), sinon les appareils gardent l'ancienne.
+13 Mo, hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
+refaite doit donc **changer de nom** (`id`), sinon les appareils gardent l'ancienne. Celles qui ne sont plus livrées sont effacées
+de l'appareil au téléchargement suivant.
 
 ## Ajouter une œuvre
 
 Une entrée dans `oeuvres` (notice, `fichier`, `recadrage` en % : gauche, haut, droite, bas), puis
-`python engine/illustrations/construire.py`, qui télécharge, recadre, réduit et écrit les dimensions.
+`python engine/illustrations/construire.py`, qui télécharge, recadre, réduit, et écrit les dimensions et la
+mesure de la couleur. Les serveurs de Washington et du Getty donnent directement le détail voulu (`pct:` dans `fichier`).
 
 ## Manques
 
-Pas d'œuvre du Sacré-Cœur proprement dit (le Christ de douleurs en tient lieu), et beaucoup de saints sans image : `A_FOURNIR.md`.
+Le Sacré-Cœur est montré par l'« Adoration des cinq plaies » de Simon Bening, avec le Cœur au centre. S. Eustache a perdu sa
+gravure sans remplaçante en couleur, et beaucoup de saints n'ont pas d'image : `A_FOURNIR.md`.
