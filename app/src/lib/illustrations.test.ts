@@ -46,6 +46,12 @@ describe('œuvres', () => {
 			for (const x of o.centre ?? []) expect(x >= 0 && x <= 100, o.id).toBe(true);
 		}
 	});
+	it('le cadrage est un point de l’image ; une œuvre très large garde sa niche dans l’arche', () => {
+		for (const o of d.oeuvres) {
+			for (const x of o.centre ?? []) expect(x >= 0 && x <= 100, o.id).toBe(true);
+			if (o.l > o.h * 1.5) expect(o.niche, o.id).toBe(true);
+		}
+	});
 	it('que des œuvres en couleur : ni gravure, ni grisaille', () => {
 		for (const o of d.oeuvres) {
 			expect(['tableau', 'enluminure'], o.id).toContain(o.genre);

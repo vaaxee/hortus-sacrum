@@ -18,7 +18,15 @@
 	import type { Coche, Fait, FetePerso, NoteJour, Rang } from '#lib/types.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
-	import { chargerIllustrations, illustrationDeLEcran, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import {
+		cadrage,
+		chargerIllustrations,
+		fichier,
+		illustrationDeLEcran,
+		oeuvreDeLaCarte,
+		RETABLES,
+		type DonneesIllustrations
+	} from '#lib/illustrations.ts';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
@@ -68,6 +76,10 @@
 	const d = $derived(new Date(date + 'T12:00:00'));
 	const dateLongue = $derived(d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
 	const solennel = $derived(jour?.rang === '1re cl.' || jour?.rang === 'dim. 1re cl.');
+	const CARTES: [GenreDeCarte, string][] = [
+		['communion', 'Communion'],
+		['spirituelle', 'Communion spirituelle']
+	];
 	const MOMENTS: [Moment, string][] = [
 		['matin', 'Matin'],
 		['journee', 'Au fil du jour'],
@@ -371,19 +383,37 @@
 				<a class="pas" href="/?date={decaler(1)}" aria-label="Jour suivant"><Icone nom="chevron" taille={16} /></a>
 			</p>
 			{#if !estAujourdhui}<p class="revenir"><a href="/">Revenir à aujourd’hui</a></p>{/if}
-			<p class="temps etiquette">{jour.temps}</p>
-			{#if ligneDeContexte}<p class="contexte" title={sourcesDuContexte}>{ligneDeContexte}</p>{/if}
+			<p class="temps">
+				<span class="etiquette">{jour.temps}</span>
+				{#if ligneDeContexte}<span class="contexte" title={sourcesDuContexte}>{ligneDeContexte}</span>{/if}
+			</p>
 
-			<Arche {solennel}>
-				{#snippet tympan()}<Illustration {oeuvre} taille="9.5rem" attendre={false} />{/snippet}
-				<span class="pastille" style="--pastille: {teinte(jour)}" title="Couleur liturgique : {jour.couleur}"></span>
+			<Arche {solennel} couleur={jour.couleur}>
+				{#snippet tympan()}<Illustration {oeuvre} taille="min(100vw, 26rem)" attendre={false} grande pleine />{/snippet}
 				<h1 class:fete={solennel}>{jour.office}</h1>
-				<p class="rang pc">{RANG[jour.rang] ?? jour.rang}</p>
+				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{RANG[jour.rang] ?? jour.rang} · {jour.couleur}</p>
 				{#if jour.commemoraisons.length}
 					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join(' ; ')}</p>
 				{/if}
 				{#if jour.jeune_abstinence}<p class="jeune rub pc">{jour.jeune_abstinence.libelle}</p>{/if}
 			</Arche>
+
+			<div class="cartes" role="group" aria-label="Cartes de communion">
+				{#each CARTES as [genre, nom] (genre)}
+					{@const o = illustrations && oeuvreDeLaCarte(illustrations, genre, jour)}
+					<button class="brut vers-carte" onclick={() => ouvrirCarte(genre)}>
+						<img
+							src={o ? fichier(o) : RETABLES[genre].image}
+							alt=""
+							width="48"
+							height="62"
+							style:object-position={o ? cadrage(o) : null}
+							style:background={o?.fond}
+						/>
+						<span>{nom}</span>
+					</button>
+				{/each}
+			</div>
 
 			{#each fetesDuJour as f (f.id)}
 				<p class="perso"><span class="rub">✠</span> {f.titre}{anniversaire(f)}</p>
@@ -426,11 +456,6 @@
 				</span>
 			</button>
 		{/if}
-
-		<div class="cartes" role="group" aria-label="Cartes de communion">
-			<button onclick={() => ouvrirCarte('communion')}>Communion</button>
-			<button onclick={() => ouvrirCarte('spirituelle')}>Communion spirituelle</button>
-		</div>
 
 		<section class="liste" aria-label="Liste du jour">
 			<details class="bilan">
@@ -514,11 +539,6 @@
 			{#if !jr}
 				<p class="aide attente">Le programme du jour se prépare…</p>
 			{/if}
-			<p class="acces-examen">
-				<a href="/examen"
-					>{examenEnCours ? `Examen particulier : ${examenEnCours}` : 'Choisir son examen particulier (questions et résolution du jour)'}</a
-				>
-			</p>
 			{#each MOMENTS as [moment, nom] (moment)}
 				{@const elements = lignes.filter((l) => l.moment === moment)}
 				{#if elements.length || (moment === 'journee' && lectures.length)}
@@ -591,6 +611,11 @@
 					</ul>
 				{/if}
 			{/each}
+			<p class="acces-examen">
+				<a href="/examen"
+					>{examenEnCours ? `Examen particulier : ${examenEnCours}` : 'Choisir son examen particulier (questions et résolution du jour)'}</a
+				>
+			</p>
 		</section>
 
 		<details class="note-jour" open={!!note.v?.corps}>
@@ -661,10 +686,12 @@
 		color: var(--hs-encre-douce);
 	}
 	.contexte {
-		margin: -2px 0 var(--hs-e4);
 		font-size: 0.9375rem;
 		font-style: italic;
 		color: var(--hs-encre-douce);
+	}
+	.contexte::before {
+		content: '· ';
 	}
 	ul.manques {
 		margin: 0 0 var(--hs-e2);
@@ -690,7 +717,9 @@
 		text-decoration: none;
 	}
 	.temps {
-		margin: 2px 0 var(--hs-e5);
+		margin: 0 0 var(--hs-e3);
+		line-height: 1.35;
+		text-wrap: balance;
 	}
 	h1 {
 		font-size: var(--hs-t3);
@@ -715,12 +744,12 @@
 		color: var(--hs-encre-douce);
 	}
 	.jeune {
-		margin: var(--hs-e2) 0 0;
+		margin: 0;
 		font-size: 1.0625rem;
 	}
 
 	.introit {
-		margin-top: var(--hs-e5);
+		margin-top: var(--hs-e4);
 		border-block: var(--hs-cheveu) solid var(--hs-filet);
 		text-align: left;
 	}
@@ -756,15 +785,48 @@
 		margin: 0 0 var(--hs-e4);
 	}
 
+	/* les deux cartes, côte à côte sous l'arche : une vignette en plein cintre et le nom */
 	.cartes {
-		display: flex;
-		flex-wrap: wrap;
-		justify-content: center;
+		display: grid;
+		grid-template-columns: 1fr 1fr;
 		gap: var(--hs-e3);
-		margin-top: var(--hs-e5);
+		max-width: 26rem;
+		margin: var(--hs-e4) auto 0;
+	}
+	.vers-carte {
+		display: flex;
+		align-items: center;
+		gap: var(--hs-e3);
+		min-width: 0;
+		padding: 6px var(--hs-e2) 6px 6px;
+		border: var(--hs-trait) solid var(--hs-lapis);
+		box-shadow:
+			inset 0 0 0 2px var(--hs-fond),
+			inset 0 0 0 2.75px var(--hs-or-trait);
+		background: none;
+		color: var(--hs-lapis);
+		text-align: left;
+		cursor: pointer;
+	}
+	.vers-carte:hover {
+		background: color-mix(in srgb, var(--hs-lapis) 8%, transparent);
+	}
+	.vers-carte img {
+		flex: none;
+		object-fit: cover;
+		border-radius: 1000px 1000px 0 0;
+		outline: 1px solid var(--hs-or);
+		outline-offset: 1px;
+	}
+	.vers-carte span {
+		min-width: 0;
+		line-height: 1.2;
+		font-variant-caps: all-small-caps;
+		letter-spacing: 0.05em;
+		font-size: 1.0625rem;
 	}
 	.liste {
-		margin-top: var(--hs-e7);
+		margin-top: var(--hs-e2);
 	}
 	.avancement {
 		display: flex;
@@ -855,6 +917,10 @@
 		display: grid;
 		justify-items: center;
 		gap: 2px;
+	}
+	/* le premier moment suit le bilan de près : la première prière reste haut sur l'écran */
+	.bilan + .tete {
+		margin-top: var(--hs-e3);
 	}
 	.filet-moment {
 		display: flex;
@@ -1050,7 +1116,7 @@
 		display: grid;
 		gap: 4px;
 		width: 100%;
-		margin: var(--hs-e5) 0 0;
+		margin: var(--hs-e2) 0 0;
 		padding: var(--hs-e3) var(--hs-e2);
 		background: none;
 		border: 0;
@@ -1059,6 +1125,11 @@
 		cursor: pointer;
 		color: var(--hs-encre);
 		font: inherit;
+	}
+	/* un seul filet entre l'introït et la jaculatoire */
+	header:has(.introit) + .jaculatoire {
+		margin-top: 0;
+		border-top: 0;
 	}
 	.jac-texte {
 		font-style: italic;

@@ -43,7 +43,7 @@ choix. Testé sur toutes les années.
 | Écran | Image |
 |---|---|
 | Écran d'accueil | celle du jour ; Velázquez reste au choix dans Profil › Apparence (sa « gravure à l'or », en deux tons, est retirée : qui l'avait choisie retrouve l'œuvre du jour) |
-| Aujourd'hui | le jour, dans l'arche |
+| Aujourd'hui | le jour, remplissant l'arche (`ARCHE_DU_JOUR_2026-12-24.md`) ; en vignettes, l'œuvre des deux cartes |
 | Pratique | ses sujets propres, sinon le jour |
 | Méditation | le mois si le livre du mois est lu, sinon le jour |
 | Saint | le saint ou la fête, sinon aucune |

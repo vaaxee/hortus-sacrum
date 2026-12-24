@@ -1355,7 +1355,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "agonie-viti",
@@ -1457,7 +1458,8 @@
 			"grand": [
 				1200,
 				1621
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "crucifixion-bologna",
@@ -1481,7 +1483,8 @@
 			"grand": [
 				1200,
 				1618
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "pieta-libri",
@@ -1554,7 +1557,8 @@
 			"grand": [
 				1200,
 				1594
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "resurrection-cherico",
@@ -1714,7 +1718,8 @@
 			"centre": [
 				100,
 				30
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "immaculee-murillo",
@@ -1787,7 +1792,8 @@
 			"grand": [
 				1200,
 				1441
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "trinite-boheme",
@@ -1921,7 +1927,8 @@
 			"grand": [
 				1157,
 				1800
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "jean-baptiste-campin",
@@ -2300,7 +2307,8 @@
 			"grand": [
 				1176,
 				712
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "madeleine-vouet",
@@ -2437,7 +2445,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "annonciation-masolino",
@@ -2493,7 +2502,8 @@
 			"centre": [
 				100,
 				30
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "annonciation-flandes",
@@ -2516,7 +2526,8 @@
 			"grand": [
 				1200,
 				1692
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "annonciation-fra-lippi",
@@ -2539,7 +2550,8 @@
 			"grand": [
 				1200,
 				739
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "visitation-cosimo",
@@ -2742,7 +2754,8 @@
 			"centre": [
 				50,
 				100
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "nativite-imola",
@@ -2800,7 +2813,8 @@
 			"grand": [
 				1200,
 				1042
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "mages-botticelli",
@@ -2823,7 +2837,8 @@
 			"grand": [
 				1200,
 				797
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "mages-flandes",
@@ -2873,7 +2888,8 @@
 			"grand": [
 				1200,
 				1200
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "circoncision-noh",
@@ -3178,7 +3194,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "bapteme-bordone",
@@ -3201,7 +3218,8 @@
 			"grand": [
 				1200,
 				1183
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "bapteme-flandes",
@@ -3224,7 +3242,8 @@
 			"grand": [
 				1147,
 				1800
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "bapteme-bening",
@@ -3573,7 +3592,8 @@
 			"centre": [
 				70,
 				30
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "agonie-vanni",
@@ -3654,7 +3674,8 @@
 			"grand": [
 				1200,
 				954
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "portement-benvenuto",
@@ -3706,7 +3727,8 @@
 			"grand": [
 				1176,
 				1514
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "portement-bretagne",
@@ -3769,7 +3791,8 @@
 			"grand": [
 				1200,
 				1010
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "face-fetti",
@@ -3881,7 +3904,8 @@
 			"grand": [
 				991,
 				1800
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "crucifixion-benvenuto",
@@ -3904,7 +3928,8 @@
 			"grand": [
 				1200,
 				937
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "crucifixion-cologne",
@@ -3934,7 +3959,8 @@
 			"grand": [
 				1162,
 				1800
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "crucifixion-paolo",
@@ -3957,7 +3983,8 @@
 			"grand": [
 				1200,
 				999
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "crucifixion-france",
@@ -4009,7 +4036,8 @@
 			"grand": [
 				1200,
 				634
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "deploration-solario",
@@ -4184,7 +4212,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "resurrection-benvenuto",
@@ -4612,7 +4641,8 @@
 			"grand": [
 				1200,
 				1314
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "toussaint-dominicain",
@@ -4670,7 +4700,8 @@
 			"grand": [
 				1200,
 				1477
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "vierge-angelico",
@@ -4753,7 +4784,8 @@
 			"grand": [
 				1200,
 				1200
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "vierge-crivelli",
@@ -4896,7 +4928,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "vierge-sano",
@@ -6341,7 +6374,8 @@
 			"grand": [
 				1200,
 				1611
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "laurent-luxembourg",
@@ -6548,7 +6582,8 @@
 			"grand": [
 				1200,
 				941
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "georges-weyden",
@@ -7181,7 +7216,8 @@
 			"grand": [
 				1200,
 				1685
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "francois-fastolf",
@@ -7214,7 +7250,8 @@
 			"centre": [
 				50,
 				60
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "claire-maximilien",
@@ -7272,7 +7309,8 @@
 			"grand": [
 				1200,
 				1797
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "antoine-padoue-ecosse",
@@ -7305,7 +7343,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "bernardin-crivelli",
@@ -7427,7 +7466,8 @@
 			"grand": [
 				1176,
 				721
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "cecile-gentileschi",
@@ -7450,7 +7490,8 @@
 			"grand": [
 				1200,
 				976
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "lucie-cossa",
@@ -7531,7 +7572,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "jerome-murano",
@@ -7581,7 +7623,8 @@
 			"grand": [
 				1200,
 				1438
-			]
+			],
+			"niche": true
 		},
 		{
 			"id": "ambroise-olivetain",

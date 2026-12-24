@@ -28,6 +28,8 @@ export interface Oeuvre {
 	fond: string;
 	/** Point à garder au milieu quand l'image est recadrée, en % de la largeur et de la hauteur (sinon CENTRE). */
 	centre?: [number, number];
+	/** Trop haute, trop large ou ronde : l'arche lui couperait une croix ou une tête ; elle garde sa niche. */
+	niche?: true;
 	/** Écart des teintes du fichier livré, mesuré par construire.py : 0 pour une image en un ton. */
 	couleur: number;
 }
@@ -118,6 +120,14 @@ export function illustrationDeLEcran(d: DonneesIllustrations, ecran: Ecran, j: J
 	const o = oeuvresDuJour(d, j);
 	return o.length ? o[RANGS[ecran] % o.length] : null;
 }
+
+/** L'œuvre d'une carte de communion ; null les jours du Saint-Sacrement, où la carte garde son propre retable. */
+export const oeuvreDeLaCarte = (d: DonneesIllustrations, genre: 'communion' | 'spirituelle', j: JourIllustre): Oeuvre | null =>
+	sujetsDuJour(d, j).includes('eucharistie') ? null : illustrationDeLEcran(d, genre, j);
+export const RETABLES = {
+	communion: { base: 'rubens', image: '/communion/rubens-ostensoir.jpg' },
+	spirituelle: { base: 'lombardo', image: '/communion/lombardo-inscription.jpg' }
+};
 
 /** Le saint ou la fête du jour, seulement s'il existe une image de lui. */
 export function illustrationDuSaint(d: DonneesIllustrations, j: JourIllustre): Oeuvre | null {
