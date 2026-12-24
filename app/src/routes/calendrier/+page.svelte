@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, RANG, teinte, type Jour } from '#lib/calendrier.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -10,7 +11,7 @@
 	import type { FetePerso } from '#lib/types.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 
-	const maintenant = new Date();
+	const maintenant = $derived(new Date(jourCourant.date + 'T12:00:00'));
 	const cle = $derived(
 		page.url.searchParams.get('m') ?? `${maintenant.getFullYear()}-${String(maintenant.getMonth() + 1).padStart(2, '0')}`
 	);
