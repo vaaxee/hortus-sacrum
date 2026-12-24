@@ -1,0 +1,37 @@
+Révélations de sainte Mechtilde, Le Livre de la grâce spéciale, Tours et Paris, Maison Alfred Mame et fils, 1921.
+Titre (vue 8) : « traduites sur l'édition latine des Pères bénédictins de Solesmes », « nouvelle édition, revue et
+corrigée ». Approbations vues sur l'image (vue 7) : « Permis de réimprimer », Saint-Paul-de-Wisques, 27 juillet 1920,
+Fr. Paul Delatte, abbé de Solesmes ; « Permis d'imprimer », Tours, 2 septembre 1920, H. Pasquier, vic. gén.
+archive.org lelivredelagrace00mech ; page imprimée = vue − 31.
+Méthode : couche texte entière parcourue pour trouver les prières, puis chaque page retenue lue sur l'image ; couche
+texte en contrôle (comparaison mot à mot, controle.py). Le livre est un récit : on ne prend que les prières et les
+pratiques, avec les phrases du livre qui les introduisent (en italique, mot pour mot). Les guillemets qui ouvrent et
+ferment les prières ne sont pas repris ; les renvois « 1 » deviennent ¹, notes en fin de pièce.
+
+Signes tombés ou usés à l'impression, rétablis (points pour virgules, apostrophes absentes) :
+p. 40   « du ciel et de a terre » → « de la terre » ; « ceux qui vous aiment [ ] Le Seigneur » → point ;
+        « Fils. je vous salue » → virgule.
+p. 67   « qui l a fait » → « qui l'a fait ».
+p. 68   « répand l odeur » → « l'odeur ». p. 69 « so[n] pied droit » : lettre récrite à la main sur l'exemplaire ; l'extrait
+        s'arrête à « la rémission de tes péchés » (guillemet fermant ajouté ; suite : allégorie des parfums).
+p. 78   « d une allégresse » → « d'une ». « reçut du Père, la glorification » : virgule telle qu'imprimée.
+p. 79   « cette prière si bienveillante : qui vous faisait dire : » : premier deux-points tel qu'imprimé, gardé.
+        Troisième et quatrième joies sans « Amen » dans l'édition : gardé.
+p. 153  « la sincère humilité » : point final tombé → rétabli.
+p. 283  « du Saint-Esprit le suppliant » : virgule tombée → rétablie ; « l âme » → « l'âme ».
+p. 333  « doit agir Est-elle » → point rétabli ; « l espérance » → « l'espérance ».
+p. 335  « cet événement Ensuite » → point ; « adversités » → point ; « Envoyez, Seigneur la » → virgule ;
+        « etc ; puis » → « etc. ; puis » ; guillemet ouvrant du répons et de l'antienne laissé avec le latin (en italique).
+p. 348  « ô Dieu. je vous rends » → virgule ; p. 349 « les siècles » → point rétabli.
+p. 481  « de vos élus. ou dont » → virgule.
+
+Écartées, déjà dans l'app sous une autre traduction (comparées par le sens) :
+p. 22 (I, ch. V, postcommunion) = gertrude:messe-communion ; p. 151-152 (I, ch. XLII) = gertrude:ave-maria-d-or ; p. 159-160 = gertrude:trois-ave-bonne-mort ;
+p. 236 et 364-365 = gertrude:salut-plaies (louange et offrande) et alcantara1867:actes-de-louange ;
+p. 281-282 (avant et après les Heures) = alcantara1867:office-et-actions-du-jour ; p. 332-333 (« Je vous loue, ô bon
+Jésus », « Je vous aime ») = alcantara1867:actes-de-louange ; p. 384 (« O plaies salutaires ») =
+gertrude:autre-salut-plaies ; p. 410-412 = gertrude:pater-pour-les-morts.
+Écartées, sans formule de prière : p. 253 (offrir ses prières et ses œuvres), p. 341 (Pater offert en union).
+
+Masculin (décision de l'utilisateur du 22 déc. 2026) : une seule forme, p. 334, « votre servante, pour laquelle » →
+« votre serviteur, pour lequel » ; texte imprimé gardé dans corps_source.
