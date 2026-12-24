@@ -92,7 +92,12 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 			j?.jeune_abstinence?.libelle,
 			...pratiques.map(({ p, o }) => (o!.total ? `${p.titre} ${o!.rang}/${o!.total}` : p.titre))
 		].filter(Boolean);
-		out.push({ quand: a(date, r.matin), titre: `Aujourd’hui, ${longue(date)}`, corps: morceaux.join(' — '), url: `/?date=${date}` });
+		out.push({
+			quand: a(date, r.matin),
+			titre: `Aujourd’hui, ${longue(date)}`,
+			corps: morceaux.join(' — '),
+			url: `/?date=${date}&rappel=1`
+		});
 	}
 	if (r.heuresFixes && ctx.programme) {
 		// heures des pratiques de la journée calculée (Angélus, vendredi à 15 h, ajouts personnels…)
@@ -105,7 +110,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 					quand: a(date, h),
 					titre: l.titre,
 					corps: premier && premier !== l.titre ? (ctx.titres[premier] ?? '') : '',
-					url: `/pratique/${encodeURIComponent(l.id)}?date=${date}`
+					url: `/pratique/${encodeURIComponent(l.id)}?date=${date}&rappel=1`
 				});
 			}
 		}
@@ -115,7 +120,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 			quand: a(date, r.soir),
 			titre: 'Prière du soir',
 			corps: 'Prière du soir et examen de conscience, et ce qui reste de la liste du jour.',
-			url: `/?date=${date}`
+			url: `/?date=${date}&rappel=1`
 		});
 
 	// la veille, pour demain
@@ -137,7 +142,12 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 				veille.push(f.titre);
 		}
 		if (veille.length)
-			out.push({ quand: a(date, r.veille), titre: `Demain, ${longue(demain)}`, corps: veille.join(' — '), url: `/?date=${demain}` });
+			out.push({
+				quand: a(date, r.veille),
+				titre: `Demain, ${longue(demain)}`,
+				corps: veille.join(' — '),
+				url: `/?date=${demain}&rappel=1`
+			});
 	}
 	// le jour même des fêtes et anniversaires personnels
 	if (r.fetesPerso && r.matin) {
@@ -146,7 +156,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 				quand: a(date, r.matin),
 				titre: f.titre,
 				corps: f.genre === 'anniversaire' ? 'Anniversaire spirituel' : 'Fête',
-				url: `/?date=${date}`
+				url: `/?date=${date}&rappel=1`
 			});
 		}
 	}

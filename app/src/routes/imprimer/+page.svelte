@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import { iso } from '#lib/calendrier.ts';
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
@@ -19,8 +19,8 @@
 	const visible = (t: Texte) => !filtre.trim() || t.titre.toLowerCase().includes(filtre.trim().toLowerCase());
 	let titreLivret = $state('Mon livret de prières');
 
-	let date = $state(iso(new Date()));
-	let mois = $state(iso(new Date()).slice(0, 7));
+	let date = $derived(jourCourant.date);
+	let mois = $derived(jourCourant.date.slice(0, 7));
 
 	function composer() {
 		const q = new URLSearchParams({ t: choisis.join(','), titre: titreLivret });

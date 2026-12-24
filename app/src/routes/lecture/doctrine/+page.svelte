@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { iso } from '#lib/calendrier.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendre } from '#lib/markup.ts';
@@ -21,7 +21,8 @@
 	 * Doctrine (lot 10 ; SPEC § 11, REFONTE § 5.6) : la Somme théologique, un article par jour à la suite. Français de
 	 * Lachat, latin léonin en regard sur demande (comme l'Évangile). « ?ref=Iª q. 2 a. 3 » ouvre un article précis.
 	 */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
+	const laDate = dateDeLaPage({ priere: true });
+	const date = $derived(laDate.date);
 	const demande = $derived(page.url.searchParams.get('ref'));
 
 	let index = $state<IndexSomme | null>(null);

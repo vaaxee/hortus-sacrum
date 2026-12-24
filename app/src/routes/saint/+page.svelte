@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { page } from '$app/state';
-	import { iso, jourDu, type Jour } from '#lib/calendrier.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
+	import { jourDu, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, illustrationDuSaint, type DonneesIllustrations } from '#lib/illustrations.ts';
@@ -17,7 +17,8 @@
 	import type { Texte } from '#lib/types.ts';
 
 	/** Office du jour et vie du saint : leçons du IIe nocturne du Bréviaire (Divino Afflatu), français et latin. */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
+	const laDate = dateDeLaPage({ priere: true });
+	const date = $derived(laDate.date);
 	let jour: Jour | undefined = $state();
 	let breviaire = $state<Recueil | null>(null);
 	let charge = $state(false);
@@ -63,7 +64,7 @@
 <svelte:head><title>Office du jour — Hortus Sacrum</title></svelte:head>
 
 <main class="ecran entree">
-	<a class="retour interface" href="/?date={date}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+	<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 	<header>
 		<p class="etiquette">Office du jour · {dateLongue}</p>
 		{#if jour}

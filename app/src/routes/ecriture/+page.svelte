@@ -1,10 +1,10 @@
 <script lang="ts">
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { page } from '$app/state';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { ecrireRef, enClair, LIVRES, lireRef, passage } from '#lib/ecriture.ts';
-	import { iso } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import type { Coche } from '#lib/types.ts';
 
@@ -41,6 +41,7 @@
 	);
 	const livre = $derived(LIVRES[ref.livre]);
 	/** « J'ai lu ce chapitre » : une coche « lecture:Mt 5 », qui compte pour les couronnes de lecture. */
+	const laDate = dateDeLaPage({ priere: true });
 	const cleLecture = $derived(`lecture:${ref.livre} ${ref.chapitre}`);
 	const lectures = vivantSelon(() => {
 		const k = cleLecture;
@@ -54,7 +55,7 @@
 	const luLe = $derived(lectures.v.map((c) => c.date).sort()[0]);
 	async function marquerLu() {
 		if (luLe) return;
-		await db.coches.add({ date: iso(new Date()), elementId: cleLecture, rang: 0, horodatage: new Date().toISOString() });
+		await db.coches.add({ date: laDate.date, elementId: cleLecture, rang: 0, horodatage: new Date().toISOString() });
 	}
 	const voisin = (d: number) => {
 		const c = ref.chapitre + d;

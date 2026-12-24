@@ -1,7 +1,7 @@
 <script lang="ts">
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
 	import { couronnesDeLaBase, type Couronne } from '#lib/couronnes.ts';
-	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer, mettreALaCorbeille, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
@@ -32,7 +32,7 @@
 	};
 	const du = (cle: string) => $fetes.filter((f) => f.profil === cle).sort((a, b) => a.mois - b.mois || a.jour - b.jour);
 	const versDate = (f: FetePerso) => (f.annee ? `${f.annee}-${String(f.mois).padStart(2, '0')}-${String(f.jour).padStart(2, '0')}` : '');
-	const auj = new Date();
+	const auj = $derived(new Date(jourCourant.date + 'T12:00:00'));
 	function depuis(f: FetePerso): string {
 		if (!f.annee) return '';
 		const n =
@@ -107,7 +107,7 @@
 	}
 	let tresor = $state<Couronne[]>([]);
 	$effect(() => {
-		couronnesDeLaBase(iso(new Date())).then((c) => (tresor = c));
+		couronnesDeLaBase(jourCourant.date).then((c) => (tresor = c));
 	});
 	let ouverte = $state('');
 	const GENRES: [Couronne['genre'], string][] = [

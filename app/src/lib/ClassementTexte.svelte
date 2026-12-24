@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { jourCourant } from './jour.svelte.ts';
 	import { basculerValeur, dimensionsEffectives, marquerRelu } from './dimensions.ts';
 	import { chargerClassements, chargerVocabulaire } from './programme/dimensions.ts';
 	import { DIMENSIONS, type ClassementTexte, type Vocabulaire } from './programme/types.ts';
@@ -17,7 +18,7 @@
 		chargerClassements().then((c) => (livre = c?.[id]));
 	});
 	const effectives = $derived(dimensionsEffectives(texte, livre));
-	const aujourdhui = () => new Date().toISOString().slice(0, 10);
+	const aujourdhui = () => jourCourant.date;
 	const dateFr = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 </script>
 

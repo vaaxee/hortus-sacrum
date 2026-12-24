@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { dateDeLaPage, jourCourant, jourTenu } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { page } from '$app/state';
 	import { introitVersCorps, iso, RANG, teinte } from '#lib/calendrier.ts';
@@ -47,7 +48,15 @@
 	 * Aujourd'hui (SPEC § 11) : la journée calculée par le programme unique. Une page par pratique, une seule fois par
 	 * jour ; ce qui se lit est résumé en une ligne ; jauges et bilan derrière un bouton ; une jaculatoire à chaque ouverture.
 	 */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
+	const laDate = dateDeLaPage();
+	// une carte ouverte ou une note en cours d'écriture gardent leur jour à minuit ; la liste, elle, passe au lendemain
+	const tenu = jourTenu();
+	let occupe = $state(false);
+	const date = $derived(page.url.searchParams.has('date') || !occupe ? laDate.date : tenu.date);
+	function garderLeJour() {
+		tenu.commencer();
+		occupe = true;
+	}
 	const vie = journeeVivante(() => date);
 	const jour = $derived(vie.jour);
 	let illustrations = $state.raw<DonneesIllustrations | null>(null);
@@ -180,6 +189,12 @@
 			/* stockage indisponible */
 		}
 	});
+	// l'app restée ouverte jusqu'au lendemain : une autre jaculatoire, à dire de nouveau
+	$effect(() => {
+		void jourCourant.date;
+		jaculatoire = undefined;
+		ditePourCetteOuverture = false;
+	});
 	async function dire() {
 		if (!jaculatoire || ditePourCetteOuverture) return;
 		ditePourCetteOuverture = true;
@@ -237,16 +252,19 @@
 		undefined as NoteJour | undefined
 	);
 	async function noter(corps: string) {
-		const existante = await db.notes.get(`note:${date}`);
+		const jour = date;
+		occupe = false;
+		const existante = await db.notes.get(`note:${jour}`);
 		if (existante) await enregistrer('notes', { ...existante, corps });
-		else if (corps.trim()) await creer<NoteJour>('notes', { id: `note:${date}`, origine: 'personnel', date, corps });
+		else if (corps.trim()) await creer<NoteJour>('notes', { id: `note:${jour}`, origine: 'personnel', date: jour, corps });
 	}
 	const decaler = (n: number) => {
 		const x = new Date(d);
 		x.setDate(x.getDate() + n);
 		return iso(x);
 	};
-	const estAujourdhui = $derived(date === iso(new Date()));
+	const suffixe = $derived(laDate.suffixe);
+	const estAujourdhui = $derived(date === jourCourant.date);
 
 	// accès direct à l'examen particulier : l'examen en cours, ou l'invitation à en choisir un
 	const combatsExamen = vivantSelon(() => () => db.examens.toArray(), [] as CombatExamen[]);
@@ -257,7 +275,7 @@
 	const examenEnCours = $derived.by(() => {
 		const c = actif(combatsExamen.v);
 		if (!c) return undefined;
-		const ou = avancement(c, iso(new Date()));
+		const ou = avancement(c, jourCourant.date);
 		const titre = titresExamens.get(c.examenId) ?? 'en cours';
 		return ou ? `${titre} (${ou.atteint ? 'durée atteinte' : `semaine ${ou.semaine} sur ${ou.sur}`})` : titre;
 	});
@@ -281,6 +299,10 @@
 	}
 	// cartes de communion : les intentions du jour affiché, plein écran
 	let carte = $state<GenreDeCarte | null>(null);
+	function ouvrirCarte(g: GenreDeCarte) {
+		garderLeJour();
+		carte = g;
+	}
 	// couronnes : une quête achevée s'annonce une fois, par une carte (recalculée quand on coche)
 	let nouvelle = $state<Couronne | null>(null);
 	$effect(() => {
@@ -332,7 +354,10 @@
 			textes={vie.textes}
 			vocabulaire={vie.vocabulaire}
 			partielles={indulgences && enJours(indulgences.possibles) > 0 ? enClair(indulgences.possibles) : ''}
-			fermer={() => (carte = null)}
+			fermer={() => {
+				carte = null;
+				occupe = false;
+			}}
 		/>
 	{/key}
 {/if}
@@ -403,8 +428,8 @@
 		{/if}
 
 		<div class="cartes" role="group" aria-label="Cartes de communion">
-			<button onclick={() => (carte = 'communion')}>Communion</button>
-			<button onclick={() => (carte = 'spirituelle')}>Communion spirituelle</button>
+			<button onclick={() => ouvrirCarte('communion')}>Communion</button>
+			<button onclick={() => ouvrirCarte('spirituelle')}>Communion spirituelle</button>
 		</div>
 
 		<section class="liste" aria-label="Liste du jour">
@@ -516,7 +541,7 @@
 							<li class:fini={fait >= n} id="ligne-{l.id}">
 								<Case libelle={l.titre} bind:cochee={() => fait >= n, () => cocher(l, date, fait, idsPratiques)} />
 								<div class="corps">
-									<a class="titre" href="/pratique/{encodeURIComponent(l.id)}?date={date}"><span class="fil">{l.titre}</span></a>
+									<a class="titre" href="/pratique/{encodeURIComponent(l.id)}{suffixe}"><span class="fil">{l.titre}</span></a>
 									{#if sous}<span class="sous">{sous}</span>{/if}
 									{#if l.heures?.length || m > 0}
 										<span class="meta chiffres-alignes">
@@ -541,14 +566,12 @@
 							<li class="lectures" class:fini={lues === lectures.length}>
 								<span class="compte pc chiffres-alignes" aria-hidden="true">{lues}/{lectures.length}</span>
 								<div class="corps">
-									<a class="titre" href="/lecture{estAujourdhui ? '' : `?date=${date}`}"
-										><span class="fil">Lectures du jour ({lues}/{lectures.length})</span></a
-									>
+									<a class="titre" href="/lecture{suffixe}"><span class="fil">Lectures du jour ({lues}/{lectures.length})</span></a>
 									<details class="a-lire">
 										<summary class="sous">{lectures.map((x) => x.lecture.titre).join(' · ')}</summary>
 										{#each lectures as x (x.lecture.id)}
 											{@const l = x.lecture}
-											{@const lien = `${l.route}${estAujourdhui ? '' : `?date=${date}`}`}
+											{@const lien = `${l.route}${suffixe}`}
 											<p class="lu">
 												{#if x.heures}
 													<span class="heures-dites pc chiffres-alignes" aria-hidden="true">{x.faites}/{x.total}</span>
@@ -576,6 +599,7 @@
 				rows="3"
 				aria-label="Note du jour"
 				value={note.v?.corps ?? ''}
+				onfocus={garderLeJour}
 				onblur={(ev) => noter(ev.currentTarget.value)}
 				placeholder="Une intention, une résolution, une grâce reçue"
 			></textarea>

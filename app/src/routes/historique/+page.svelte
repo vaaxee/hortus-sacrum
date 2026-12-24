@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -20,9 +21,9 @@
 
 	let semaines = $state(12);
 	const J = 86400000;
-	const auj = new Date(iso(new Date()) + 'T12:00:00');
+	const auj = $derived(new Date(jourCourant.date + 'T12:00:00'));
 	// la grille finit le dimanche de la semaine en cours ; on remonte de N semaines
-	const finGrille = new Date(auj.getTime() + ((7 - auj.getDay()) % 7) * J);
+	const finGrille = $derived(new Date(auj.getTime() + ((7 - auj.getDay()) % 7) * J));
 	const jours = $derived(Array.from({ length: semaines * 7 }, (_, i) => iso(new Date(finGrille.getTime() - (semaines * 7 - 1 - i) * J))));
 	const premier = $derived([...$coches.map((c) => c.date), ...$faits.map((f) => f.date)].sort()[0]);
 	const compte = (d: string) => !!premier && d >= premier && d <= iso(auj);
