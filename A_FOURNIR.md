@@ -419,7 +419,10 @@ la carte cite une adoration de la Trinité. À trouver : une prière ancienne, a
 Olier, neuvaines de la Pentecôte).
 
 ### Illustrations (24 décembre 2026)
-- **Sacré-Cœur** : aucune image ancienne libre de droits trouvée (Cleveland, Chicago) ; le Christ de douleurs de Schongauer en tient lieu.
-- **Cœur immaculé de Marie** et **Anges gardiens** : même manque ; une Vierge à l'Enfant, et saint Michel ou saint Raphaël.
-- **Saints sans image** (leur page n'en montre pas) : entre autres S. Benoît, S. Thomas d'Aquin, S. Antoine de Padoue, S. François de
-  Sales, Ste Thérèse, S. Louis, Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.
+En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons.
+- **Sacré-Cœur** : pas de tableau moderne du Sacré-Cœur libre de droits trouvé ; l'« Adoration des cinq plaies » de Simon Bening (le Cœur
+  au centre) en tient lieu.
+- **Cœur immaculé de Marie** et **Anges gardiens** : même manque ; une Vierge à l'Enfant, et saint Raphaël avec Tobie.
+- **S. Eustache** : sa gravure est retirée, pas de peinture en couleur trouvée.
+- **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Louis, S. Bruno,
+  Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.

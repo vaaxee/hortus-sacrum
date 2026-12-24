@@ -387,7 +387,7 @@ symboles chrétiens (le Profil est une fleur de lys).
 - **Do** dessiner chaque ornement dans les deux directions (`da-latine` / `da-grecque`) quand il est propre à l'une.
 - **Do** garder l'or au trait et les angles vifs ; l'arche est la seule courbe de structure.
 - **Do** composer le texte liturgique au fer à gauche dès qu'il porte ℣/℟ ou des retours de ligne.
-- **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page, créditée, gravures teintées sur papier clair.
+- **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page, créditée, en couleur (ni gravure, ni image en deux tons).
 - **Do** vérifier chaque écran dans les quatre combinaisons (latine/grecque × jour/nuit), au téléphone et au bureau.
 
 ### Don't:

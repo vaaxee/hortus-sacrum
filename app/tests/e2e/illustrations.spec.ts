@@ -17,20 +17,28 @@ test('aujourd’hui, chapelet, calendrier et saint : une image et son crédit', 
 	page.on('pageerror', (e) => erreurs.push(e.message));
 	await chargee(page, '/?date=2026-12-24');
 	await expect(page.locator('.illustration')).toHaveCount(1);
-	await expect(page.locator('.illustration figcaption')).toContainText('La Nativité');
+	await expect(page.locator('.illustration figcaption')).toContainText('L’Adoration des bergers');
 	await chargee(page, '/pratique/prog%3Achapelet?date=2026-12-24');
 	await expect(page.locator('.illustration')).toHaveCount(1);
 	await chargee(page, '/calendrier?m=2027-05');
-	await expect(page.locator('.illustration figcaption')).toContainText('La Vierge');
+	await expect(page.locator('.illustration figcaption')).toContainText('Vierge');
 	await chargee(page, '/saint?date=2026-12-26');
-	await expect(page.locator('.illustration figcaption')).toContainText('saint Étienne');
+	await expect(page.locator('.illustration figcaption')).toContainText(/saint Étienne/i);
 	expect(erreurs).toEqual([]);
 });
 
 test('un saint sans image ancienne sûre n’en a pas', async ({ page }) => {
-	await page.goto('/saint?date=2026-12-29');
-	await expect(page.getByRole('heading', { name: 'S. Thomas, Évêque et Martyr' })).toBeVisible({ timeout: 60_000 });
+	await page.goto('/saint?date=2027-09-20');
+	await expect(page.getByRole('heading', { name: 'S. Eustache et ses compagnons, Martyrs' })).toBeVisible({ timeout: 60_000 });
 	await expect(page.locator('.illustration')).toHaveCount(0);
+});
+
+test('l’ancien choix « gravure à l’or » de l’accueil revient à l’œuvre du jour', async ({ page }) => {
+	await page.addInitScript(() => localStorage.setItem('accueil-image', 'gravure'));
+	await page.goto('/?date=2026-12-24');
+	const accueil = page.getByRole('dialog', { name: 'Accueil' });
+	await expect(accueil.locator('.illustration img')).toBeVisible({ timeout: 60_000 });
+	await expect(accueil.locator('.credit')).toContainText('L’Adoration des bergers');
 });
 
 test('mode église : le texte seul', async ({ page }) => {

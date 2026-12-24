@@ -26,10 +26,10 @@ test('sans réseau, l’app s’ouvre et chaque onglet se lit', async ({ page, c
 	await page.goto('/');
 	await expect(page.getByRole('link', { name: 'Prières' }).first()).toBeVisible();
 	await attendreLeCache(page);
-	// recueils, jours du Bréviaire et illustrations téléchargés d'avance (34 + 365 + 132 fichiers en 2026-2027)
+	// recueils, jours du Bréviaire et illustrations téléchargés d'avance (34 + 365 + 231 fichiers en 2026-2027)
 	await expect
 		.poll(() => page.evaluate(async () => (await (await caches.open('hortus-donnees')).keys()).length), { timeout: 90_000 })
-		.toBeGreaterThan(520);
+		.toBeGreaterThan(619);
 
 	await context.setOffline(true);
 	for (const chemin of ['/', '/prieres', '/devotions', '/calendrier', '/lecture']) {
