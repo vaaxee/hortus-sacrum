@@ -9,7 +9,7 @@
 	import { partieDe, rangDeLaPartie } from '#lib/parties.ts';
 	import { chargerClassements, chargerVocabulaire } from '#lib/programme/dimensions.ts';
 	import type { ClassementTexte, Vocabulaire } from '#lib/programme/types.ts';
-	import { chercher, extrait, preparer, type Lieu } from '#lib/recherche.ts';
+	import { chercher, extrait, preparer, preparerDAvance, type Lieu } from '#lib/recherche.ts';
 	import { etiquetteSource } from '#lib/sources.ts';
 	import type { Texte } from '#lib/types.ts';
 	import { tick } from 'svelte';
@@ -72,7 +72,9 @@
 		})
 	);
 	const enRecherche = $derived(!!recherche.trim());
-	// préparées une fois, à la première lettre, et non à chaque lettre
+	// préparées une fois, dès que le champ est touché, et non à chaque lettre
+	let touche = $state(false);
+	$effect(() => (touche ? preparerDAvance($textes) : undefined));
 	const fiches = $derived(enRecherche ? preparer(retenus) : []);
 	const resultats = $derived(chercher(fiches, recherche));
 	const LIEUX: [Lieu, string][] = [
@@ -166,6 +168,7 @@
 			placeholder="Un titre, un auteur, un mot"
 			bind:value={recherche}
 			oninput={() => (entiers = {})}
+			onfocus={() => (touche = true)}
 			aria-label="Chercher une prière"
 		/>
 		<div class="rangee" role="group" aria-label="Filtre">
