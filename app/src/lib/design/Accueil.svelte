@@ -155,6 +155,8 @@
 	}
 	.niche {
 		position: relative;
+		/* place de la croix, posée au-dessus du cadre */
+		margin-top: var(--hs-e4);
 		display: grid;
 		justify-items: center;
 	}

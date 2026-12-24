@@ -357,6 +357,7 @@ body {
 	color: var(--hs-encre-douce);
 	margin-bottom: 2px;
 }
+.hs input:not([type]),
 .hs input[type='text'],
 .hs input[type='search'],
 .hs input[type='url'],
