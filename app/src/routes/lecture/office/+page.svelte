@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { iso } from '#lib/calendrier.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -22,8 +22,9 @@
 	 * heures complètes d'après le moteur de Divinum Officium, lot 9), le français de Fillion (1917) en regard des psaumes
 	 * et des cantiques, sur demande ; le latin reste le texte de l'office (CLAUDE.md § 15).
 	 */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
-	const q = $derived(page.url.searchParams.get('date') ? `?date=${date}` : '');
+	const laDate = dateDeLaPage({ priere: true });
+	const date = $derived(laDate.date);
+	const q = $derived(laDate.suffixe);
 	const vie = journeeVivante(() => date);
 	const lecture = $derived(vie.jr?.lectures.find((l) => l.id === 'lec:office'));
 	const texte = $derived.by(() => {

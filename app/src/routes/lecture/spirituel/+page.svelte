@@ -1,6 +1,5 @@
 <script lang="ts">
-	import { page } from '$app/state';
-	import { iso } from '#lib/calendrier.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -14,8 +13,9 @@
 	 * Lecture › Spirituel (REFONTE § 4.4) : la méditation du jour (comptée dans « Lectures du jour »), l'office et la vie du
 	 * saint avec la prière de sainte Gertrude à la fin, Guéranger, le verset des roues ; les Visites en avril.
 	 */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
-	const q = $derived(page.url.searchParams.get('date') ? `?date=${date}` : '');
+	const laDate = dateDeLaPage({ priere: true });
+	const date = $derived(laDate.date);
+	const q = $derived(laDate.suffixe);
 	const vie = journeeVivante(() => date);
 	const cochesDuJour = vivantSelon(() => {
 		const k = date;

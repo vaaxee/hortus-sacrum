@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { jourCourant } from './jour.svelte.ts';
 	import { db } from './db.ts';
 	import { vivant } from './live.ts';
 	import { sansAccents } from './markup.ts';
@@ -36,7 +37,7 @@
 	];
 	const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 	const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-	const aujourdhui = new Date().toLocaleDateString('sv');
+	const aujourdhui = $derived(jourCourant.date);
 
 	/** Change de genre de règle en gardant ce qui peut l'être. */
 	function changerGenre(g: Regle['genre']) {

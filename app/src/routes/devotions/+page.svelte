@@ -1,8 +1,9 @@
 <script lang="ts">
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
-	import { etat, regleEnClair, versIso, type Etat } from '#lib/pratiques.ts';
+	import { etat, regleEnClair, type Etat } from '#lib/pratiques.ts';
 	import { importerPlan } from '#lib/seed.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import type { Programme } from '#lib/programme/types.ts';
@@ -11,7 +12,7 @@
 	// les roues symboliques ont leur page (/roue)
 	const pratiques = vivant(async () => (await db.pratiques.toArray()).filter((p) => p.type !== 'roue'), [] as Pratique[]);
 	const faits = vivant(() => db.faits.toArray(), [] as Fait[]);
-	const aujourdhui = versIso(new Date());
+	const aujourdhui = $derived(jourCourant.date);
 
 	const parPratique = $derived.by(() => {
 		const m = new Map<string, Set<string>>();
@@ -25,7 +26,7 @@
 			.sort((a, b) => (a.e.prochaine?.date ?? '9').localeCompare(b.e.prochaine?.date ?? '9'))
 	);
 	// En cours ; ce mois-ci (prochain jour avant la fin du mois) ; plus tard, groupé par mois (REFONTE § 4.6)
-	const finDuMois = aujourdhui.slice(0, 8) + '31';
+	const finDuMois = $derived(aujourdhui.slice(0, 8) + '31');
 	const enCours = $derived(lignes.filter((l) => l.e.phase === 'en_cours'));
 	// ouvertes à une date passée sans aucune coche : pas « en cours » (audit du 20 nov.)
 	const nonCommencees = $derived(lignes.filter((l) => l.e.phase === 'non_commencee'));

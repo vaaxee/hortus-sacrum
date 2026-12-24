@@ -1,8 +1,9 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { datesPerso, ecart, moisCivils, plusJours, series, superpositions, temps, type Serie } from '#lib/annee.ts';
-	import { anneeLiturgique, iso, MOIS_DEVOTION, NOMS_MOIS, type Jour } from '#lib/calendrier.ts';
+	import { anneeLiturgique, MOIS_DEVOTION, NOMS_MOIS, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -11,7 +12,7 @@
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/** Vue d'ensemble de l'année liturgique : frise des mois, ou roue de l'année. Toucher un jour l'ouvre. */
-	const aujourdhui = iso(new Date());
+	const aujourdhui = $derived(jourCourant.date);
 	const an = $derived(Number(page.url.searchParams.get('a') ?? debutAnnee(aujourdhui).getFullYear()));
 	let jours = $state<Jour[]>([]);
 	let charge = $state(false);

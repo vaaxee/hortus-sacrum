@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { page } from '$app/state';
-	import { iso, MOIS_DEVOTION } from '#lib/calendrier.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
+	import { MOIS_DEVOTION } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, illustrationDuMois, type DonneesIllustrations } from '#lib/illustrations.ts';
@@ -9,7 +9,8 @@
 	import { chargerRecueil, NOM_COURT, recueilDuMois as livreDuMois, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 
 	/** Dévotion du mois : son nom, son indulgence (Ench. 1952), et la page du jour du recueil du mois s'il y en a un. */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
+	const laDate = dateDeLaPage();
+	const date = $derived(laDate.date);
 	const mois = $derived(Number(date.slice(5, 7)));
 	const jourDuMois = $derived(Number(date.slice(8, 10)));
 	const dev = $derived(MOIS_DEVOTION[mois]);
@@ -37,7 +38,7 @@
 <svelte:head><title>{dev?.nom ?? 'Dévotion du mois'} — Hortus Sacrum</title></svelte:head>
 
 <main class="page entree">
-	<a class="retour interface" href="/?date={date}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+	<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 	<div class="tete-page">
 		<h1>{dev?.nom}</h1>
 		<Ornement nom="fleuron" />
@@ -45,7 +46,7 @@
 	<Illustration {oeuvre} attendre={false} />
 	<p class="petit">Indulgence : {dev?.reference}.</p>
 	{#if entree}
-		<p>Aujourd’hui, {NOM_COURT[recueil?.id ?? ''] ?? ''} : <a href="/meditation?date={date}">{entree.titre}</a></p>
+		<p>Aujourd’hui, {NOM_COURT[recueil?.id ?? ''] ?? ''} : <a href="/meditation{laDate.suffixe}">{entree.titre}</a></p>
 		{#if pratique}
 			<h2>Pour la pratique de ce jour</h2>
 			<div class="lecture">{@html rendre(pratique)}</div>

@@ -16,7 +16,7 @@
 		ligne,
 		date,
 		coches,
-		maintenant = new Date(),
+		maintenant,
 		rendu = rendre
 	}: {
 		corps: string;
@@ -32,7 +32,16 @@
 	} = $props();
 
 	let choisie = $state<string | undefined>();
-	const heure = $derived(heures.find((h) => h.cle === choisie) ?? heureCourante(heures, maintenant) ?? heures[0]);
+	// un autre jour (l'app restée ouverte la nuit) : l'heure courante, et non plus celle choisie la veille
+	const instant = $derived.by(() => {
+		void date;
+		return maintenant ?? new Date();
+	});
+	$effect(() => {
+		void date;
+		choisie = undefined;
+	});
+	const heure = $derived(heures.find((h) => h.cle === choisie) ?? heureCourante(heures, instant) ?? heures[0]);
 	const dite = (h: Heure) => (coches[cocheDeLHeure(ligne, h.cle)] ?? 0) > 0;
 	async function basculer(h: Heure) {
 		const id = cocheDeLHeure(ligne, h.cle);
