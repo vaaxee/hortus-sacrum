@@ -83,17 +83,18 @@ export const sujetsDeLaFete = (d: DonneesIllustrations, j: JourIllustre): string
 export const sujetsDuJour = (d: DonneesIllustrations, j: JourIllustre): string[] =>
 	sujetsDeLaFete(d, j) ?? premiere(d.temps, j) ?? premiere(d.semaine, j) ?? [];
 
-/**
- * Une œuvre parmi celles de ces sujets : une autre chaque jour, à tour de rôle.
- * `decalage` : pour que deux pages du même jour ne montrent pas la même, quand le sujet en a plusieurs.
- */
-export function choisir(d: DonneesIllustrations, sujets: string[], date: string, decalage = 0): Oeuvre | null {
-	const o = sujets.flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s)));
-	const uniques = [...new Set(o)];
-	if (!uniques.length) return null;
-	const rang = Math.round(Date.parse(date + 'T12:00:00Z') / 864e5) + decalage;
-	return uniques[((rang % uniques.length) + uniques.length) % uniques.length];
+/** Les œuvres de ces sujets, dans l'ordre où elles passent à partir de cette date : une autre en tête chaque jour. */
+function aTourDeRole(d: DonneesIllustrations, sujets: string[], date: string): Oeuvre[] {
+	const o = [...new Set(sujets.flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s))))];
+	const rang = o.length && Math.round(Date.parse(date + 'T12:00:00Z') / 864e5) % o.length;
+	return [...o.slice(rang), ...o.slice(0, rang)];
 }
+
+/** L'œuvre du jour parmi celles de ces sujets ; `decalage` : celle d'un autre rang, pour une autre page du même jour. */
+export const choisir = (d: DonneesIllustrations, sujets: string[], date: string, decalage = 0): Oeuvre | null => {
+	const o = aTourDeRole(d, sujets, date);
+	return o.length ? o[((decalage % o.length) + o.length) % o.length] : null;
+};
 
 export const illustrationDuJour = (d: DonneesIllustrations, j: JourIllustre) => choisir(d, sujetsDuJour(d, j), j.date);
 
@@ -107,10 +108,9 @@ const PRATIQUES: Record<string, Ecran> = { 'prog:priere-du-matin': 'matin', 'pro
  * pour tous, celles du temps et de la dévotion du jour de la semaine. La première est celle d'Aujourd'hui.
  */
 export function oeuvresDuJour(d: DonneesIllustrations, j: JourIllustre): Oeuvre[] {
-	const suite = [sujetsDuJour(d, j), premiere(d.temps, j) ?? [], premiere(d.semaine, j) ?? []].flatMap((sujets) => {
-		const n = d.oeuvres.filter((o) => o.sujets.some((s) => sujets.includes(s))).length;
-		return Array.from({ length: n }, (_, k) => choisir(d, sujets, j.date, k)!);
-	});
+	const suite = [sujetsDuJour(d, j), premiere(d.temps, j) ?? [], premiere(d.semaine, j) ?? []].flatMap((sujets) =>
+		aTourDeRole(d, sujets, j.date)
+	);
 	return [...new Set(suite)];
 }
 
