@@ -2,7 +2,8 @@
 2e éd., Paris, Poussielgue frères, 1876 (approbation de l'évêque d'Autun en tête du t. I). Archive.org
 `vieetoeuvres02alac` (t. II) ; page imprimée = vue − 6.
 Pièces : t. II, « Prières composées par la Bienheureuse », section Ire, le Petit livret (p. 536-549), sept pièces ;
-section II (p. 549-565), quinze pièces (l'oraison à Notre-Seigneur victime, p. 555, déjà entière dans breviaire-sc:exercice-messe, est exclue).
+section II (p. 549-565), quinze pièces (l'oraison à Notre-Seigneur victime, p. 555, déjà entière dans breviaire-sc:exercice-messe, est exclue) ;
+cantiques (p. 567-580), six pièces, gardées au féminin (vers rimés).
 Doublons cherchés (7-grammes, contre sources.json, jardin.json et les recueils) : aucune pièce entière dans l'app ;
 le Petit bréviaire du Sacré-Cœur (breviaire-sc:*) en reprend des passages épars, mis au masculin (decisions.txt).
 Transcription : lue sur l'image page par page (150 dpi), couche texte archive.org en contrôle (decisions.txt).
