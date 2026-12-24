@@ -9,6 +9,8 @@ test('la prière du matin se lit par parties, une intention et un devoir par jou
 	const partie = (nom: string) => page.locator('details.partie').filter({ has: page.getByRole('heading', { name: nom, exact: true }) });
 	await expect(partie('Prière du matin')).toHaveAttribute('open', '');
 	await expect(partie('Offrande et intention du jour')).toHaveAttribute('open', '');
+	// le Confiteor se dit le soir seulement
+	await expect(page.getByText(/Confiteor Deo|La Confession des péchés/)).toHaveCount(0);
 	// l'offrande pour gagner les indulgences se dit chaque jour
 	await expect(page.getByRole('heading', { name: 'Acte d’offrande pour gagner les indulgences' })).toBeVisible();
 	// lundi : les pauvres, les persécutés, les affligés
@@ -31,6 +33,7 @@ test('la prière du soir se lit par parties', async ({ page }) => {
 	for (const nom of ['Don du Saint-Esprit du jour', 'Prière du soir', 'Recommandations du soir'])
 		await expect(page.getByRole('heading', { name: nom, exact: true })).toBeVisible();
 	await expect(page.getByText('qui avez eu le bonheur de parvenir à la gloire').first()).toBeVisible();
+	await expect(page.getByText('Je confesse à Dieu tout-puissant').first()).toBeVisible();
 });
 
 test('mardi : litanies de l’humilité dans la prière du matin', async ({ page }) => {

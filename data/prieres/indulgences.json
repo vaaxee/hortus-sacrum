@@ -430,17 +430,12 @@
    "note": "Concession pour des prières quelconques (ou pour l’acte, quelle qu’en soit la formule) : la langue est indifférente."
   },
   "paroissien:priere-du-matin": {
-   "ref": "Ench. 1952, n° 36, 43 et 691",
+   "ref": "Ench. 1952, n° 36 et 43",
    "frequence": "une fois le jour",
-   "intention": "pour le Confiteor : se reconnaître pécheur devant Dieu avec un cœur contrit",
    "partielles": [
     {
      "ans": 5,
      "texte": "5 ans (Symbole des Apôtres, n° 43)"
-    },
-    {
-     "jours": 300,
-     "texte": "300 jours (Confiteor, n° 691, avec contrition)"
     },
     {
      "ans": 3,
@@ -456,7 +451,7 @@
     }
    ],
    "langue": "latin",
-   "note": "Le Credo et le Confiteor y sont en latin, langue de la concession ; les actes des vertus théologales valent quelle qu’en soit la formule d’un catéchisme approuvé (n° 36)."
+   "note": "Le Credo y est en latin, langue de la concession ; le Confiteor (n° 691, 300 jours) n’est pas compté : depuis le 24 déc. 2026, il ne se dit plus que le soir ; les actes des vertus théologales valent quelle qu’en soit la formule d’un catéchisme approuvé (n° 36)."
   },
   "paroissien:priere-du-soir": {
    "ref": "Ench. 1952, n° 43 et 691",
@@ -473,7 +468,7 @@
     }
    ],
    "langue": "latin",
-   "note": "Le Credo et le Confiteor y sont en français : aucune traduction approuvée n’a été trouvée pour ces textes ; pour l’indulgence, les dire en latin (comme dans la prière du matin)."
+   "note": "Le Credo et le Confiteor y sont en français : aucune traduction approuvée n’a été trouvée pour ces textes ; pour l’indulgence, les dire en latin (la pièce entière « Prière du matin », dans la bibliothèque, donne les deux)."
   },
   "sambucy:chapelet-saint-dominique": {
    "ref": "Ench. 1952, n° 395",

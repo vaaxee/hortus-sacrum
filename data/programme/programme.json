@@ -8,7 +8,7 @@
       "motif": {"fins": ["adoration", "action-de-graces", "demande"], "objets": ["trinite"], "note": "consacrer la journée à Dieu : prière du matin, offrande et intention d'indulgences (LISTE_DU_JOUR, Matin)"},
       "revision": 6,
       "rang": "praecipua",
-      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions ») ; décision du 24 déc. (docs/audits/PRIERE_DU_MATIN_2026-12-24.md) : l'offrande pour gagner les indulgences chaque jour, une intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi et samedi ; litanies de la bonne mort en trois parties lundi, mercredi et vendredi), invocation de la sainte Vierge, de saint Joseph et de tous les saints, prière pour les personnes et les âmes du purgatoire (Ench. 1952, n° 13)",
+      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions ») ; décision du 24 déc. (docs/audits/PRIERE_DU_MATIN_2026-12-24.md) : l'offrande pour gagner les indulgences chaque jour, une intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi et samedi ; litanies de la bonne mort en trois parties lundi, mercredi et vendredi), invocation de la sainte Vierge, de saint Joseph et de tous les saints, prière pour les personnes et les âmes du purgatoire (Ench. 1952, n° 13), Confiteor le soir seulement",
       "page": {
         "moment": "matin",
         "ordre": 10,
@@ -40,6 +40,14 @@
             "texte": "paroissien:priere-du-matin",
             "extrait": {
               "de": "## Le Symbole des Apôtres",
+              "a": "## La Confession des péchés"
+            },
+            "suite": true
+          },
+          {
+            "texte": "paroissien:priere-du-matin",
+            "extrait": {
+              "de": "*Invoquons la sainte Vierge",
               "a": "## Acte de foi"
             },
             "suite": true

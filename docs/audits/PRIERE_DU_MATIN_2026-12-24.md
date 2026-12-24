@@ -7,7 +7,7 @@ fidèles… tous les saints ») ; proposer d'autres améliorations. La prière d
 
 Précisions du même jour : **une supplique chaque jour**, les litanies de l'humilité en alternance avec celles de la bonne mort ;
 l'**offrande pour gagner les indulgences se dit chaque
-jour**, en plus de l'intention du jour.
+jour**, en plus de l'intention du jour ; le **Confiteor se dit le soir seulement** (seul allègement retenu parmi ceux du § 5).
 
 Cette décision remplace, pour l'offrande et les devoirs, SPEC § 11 (« les cinq actes de l'offrande restent chaque
 jour ») et la demande du 15 nov. (devoirs « tous ensemble »).
@@ -96,6 +96,16 @@ n° 13 tient sa place.
 La Porte Latine ajoute aussi le matin « Très saint patriarche saint Joseph, par cette sollicitude pleine d'amour… » :
 aucune édition ancienne n'a été trouvée ; non repris.
 
+### Confiteor le soir seulement
+
+Le matin, « La Confession des péchés » du Paroissien (*Confiteor*, *Misereatur*, *Indulgentiam*, 94 mots) est sautée par deux extraits
+bornés par des ancres : « Le Symbole des Apôtres », puis « Invoquons la sainte Vierge ». Le texte de la pièce n'est pas touché ; la
+bibliothèque la donne entière. Le soir, le Paroissien donne les trois prières en entier, en français (« Je confesse à Dieu… »).
+
+**Ce que cela fait perdre** : les **300 jours du Confiteor** (Ench. 1952, n° 691), concédés en latin. Le Confiteor latin n'était que le
+matin ; celui du soir est en français, sans traduction approuvée connue. Pour gagner l'indulgence, le dire en latin le soir. La
+première version de cet audit disait à tort que rien d'indulgencié n'était perdu. La fiche du matin ne compte plus ces 300 jours.
+
 ## 4. Durée, avant et après
 
 Estimation de l'app (120 mots par minute, une demi-minute au moins par morceau), semaine du 17 oct. 2027 :
@@ -103,23 +113,27 @@ Estimation de l'app (120 mots par minute, une demi-minute au moins par morceau),
 | | dim. | lun. | mar. | mer. | jeu. | ven. | sam. |
 |---|---|---|---|---|---|---|---|
 | matin, avant | 18,6 | 18,6 | 18,6 | 18,6 | 18,6 | 18,6 | 18,6 |
-| matin, après | 14,0 | 13,7 | 13,5 | 13,7 | **15,4** | 13,2 | 14,7 |
+| matin, après | 13,2 | 12,9 | 12,7 | 13,0 | 14,6 | 12,4 | 13,9 |
 | soir, avant | 10,9 | 10,4 | 10,9 | 10,9 | 11,2 | 11,1 | 10,5 |
 | soir, après | 12,0 | 11,6 | 12,0 | 12,1 | 12,3 | 12,2 | 11,6 |
 
-Par partie, le matin (mots comptés) : Prière du matin 786 → 906 ; actes de foi, d'espérance et de charité 106 ; offrande 582
+Par partie, le matin (mots comptés) : Prière du matin 786 → 812 ; actes de foi, d'espérance et de charité 106 ; offrande 582
 → 168 à 391 ; devoirs 637 → 90 à 194 ; supplique 0 → 194 à 220 ; intentions et recommandations 121.
-**Au-delà de 15 min** : le jeudi, à cause de la communion spirituelle (2,4 min) ; tout le mois d'avril et l'octave de la Fête-Dieu, pour la
-même raison (15,1 à 16,2 min) ; quelques jours où une autre prière s'insère (le plus long de l'année : 18,4 min, le 1er juillet).
+**Au-delà de 15 min** : aucun jour de la semaine ordinaire ; 30 jours sur 364, presque tous à 15 ou 15,5 min : des jeudis du début du
+mois (neuvaine de réparation), des samedis et dimanches d'avril et l'octave de la Fête-Dieu (communion spirituelle), quelques jours où
+une autre prière s'insère. Le plus long est le 1er juillet, 17,7 min.
 Avant, les devoirs étaient repliés à l'ouverture : sans eux, la page faisait déjà 13,3 min. Le devoir du jour est maintenant
 ouvert.
 
-## 5. Suggestions (non codées, à décider)
+## 5. Suggestions
+
+Réponse de l'utilisateur (24 déc.) : **seul le n° 2 est retenu, et fait** (§ 3) ; les autres ne le sont pas.
 
 1. **Crux ave et prière pour les agonisants le soir seulement** : 1 min de moins le matin. Perdu : une récitation sur trois
    de la prière pour les agonisants (rappel voulu matin, midi et soir), avec ses
    300 jours, et les 5 × 500 jours de l'*O Crux ave* du matin.
-2. **Confiteor le soir seulement** : 0,8 min. Perdu : rien d'indulgencié, mais le Paroissien l'imprime aux deux prières.
+2. **Confiteor le soir seulement** : 0,8 min. **Retenu.** Perdu : les 300 jours du
+   Confiteor latin (n° 691) ; le Paroissien l'imprime aux deux prières.
 3. **Une seule prière à la sainte Vierge** : retirer « Sainte Vierge, Mère de Dieu, ma mère et ma patronne » et garder le
    Salve Regina et les trois Ave : 0,5 min. Perdu : un paragraphe sans indulgence du Paroissien.
 4. **« Mon Dieu, vous connaissez ma faiblesse »** : l'oraison de Prime demande déjà la grâce de la journée : 0,5 min. Perdu : un
@@ -127,4 +141,4 @@ ouvert.
 5. **Prière au Saint-Ange plus courte** : « Ange de Dieu » (Ench. n° 452, 300 jours) à la place de celle du Paroissien :
    quelques secondes, mais une indulgence en plus.
 6. **Communion spirituelle du jeudi** : la dire sur la carte de communion spirituelle plutôt que le matin : 2,4 min le jeudi et en
-   avril ; aucun jour ordinaire ne dépasserait alors 15 min. Perdu : l'indulgence de cet acte (3 ans ; plénière en avril).
+   avril. Perdu : l'indulgence de cet acte (3 ans ; plénière en avril).

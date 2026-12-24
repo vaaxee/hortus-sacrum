@@ -137,6 +137,8 @@ describe('journee()', () => {
 			// décision du 2 déc. : les trois Ave de saint Alphonse après l'Ave, comme le soir (Beringer n° 444)
 			'beringer:trois-ave-immaculee-conception',
 			'paroissien:priere-du-matin',
+			// décision du 24 déc. : le Confiteor le soir seulement ; le Paroissien reprend à « Invoquons la sainte Vierge »
+			'paroissien:priere-du-matin',
 			'beringer:salve-regina',
 			// décision du 24 déc. : Vierge, saint Joseph, tous les saints (Tournai, 1893) ; les âmes (Ench. 1952, n° 13)
 			'tournai1893:sainte-marie-saint-joseph-tous-les-saints',

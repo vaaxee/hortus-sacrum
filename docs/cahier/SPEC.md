@@ -442,6 +442,7 @@ Audits : `docs/audits/AUDIT_DEVOTIONS_2026-11-18.md` et `docs/audits/AUDIT_CORPU
   **Exception du 24 déc. 2026** (demande de l'utilisateur) : à la prière du matin, une
   supplique chaque jour :
   litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi.
+  Le **Confiteor** (avec *Misereatur* et *Indulgentiam*) se dit le soir seulement.
 - **Temps liturgique** : chemin de croix de saint Alphonse et Miserere en Carême ; Adoro te et Lauda Sion à la Fête-Dieu ;
   Te Deum le 31 décembre ; Veni Creator le 1ᵉʳ janvier ; Christ-Roi. On les ajoute à mesure que des textes sourcés
   sont transcrits.

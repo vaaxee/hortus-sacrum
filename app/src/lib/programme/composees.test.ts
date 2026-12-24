@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { contenuDe } from './bilan.ts';
 import { journee } from './journee.ts';
+import { extraire } from './texte.ts';
 import type { Ligne } from './types.ts';
 import { CALENDRIER, corps, PLAN, PROGRAMME } from './donnees-de-test.ts';
 
@@ -81,14 +82,21 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 			'Recommandations du soir'
 		]);
 		// la prière du Paroissien, coupée en parties, reste entière (sauf le paragraphe d'offrande, remplacé le 26 nov. par
-		// l'oraison de Prime) et comptée une fois
+		// l'oraison de Prime, et le Confiteor) et comptée une fois
 		const matin = ligneDu(1, 'prog:priere-du-matin');
 		const morceaux = matin.sections.filter((s) => s.texte === 'paroissien:priere-du-matin');
 		const offrande = corps('paroissien:priere-du-matin')!
 			.split(/\n\s*\n/)
 			.find((p) => p.startsWith('Mon Dieu, je vous remercie très humblement'))!;
+		// le Confiteor, le Misereatur et l'Indulgentiam ne se disent plus que le soir (décision du 24 déc.)
+		const confession = extraire(corps('paroissien:priere-du-matin')!, {
+			section: '## La Confession des péchés',
+			a: '*Invoquons la sainte Vierge'
+		})!;
+		expect(confession).toMatch(/^## La Confession des péchés\n\nConfiteor Deo[\s\S]*Misereatur[\s\S]*Indulgentiam[\s\S]*Amen\.$/);
+		expect(matin.sections.map((s) => contenuDe(s, corps)).join('\n')).not.toMatch(/Confiteor|Je confesse à Dieu/);
 		expect(morceaux.map((s) => contenuDe(s, corps)).join('\n\n')).toBe(
-			corps('paroissien:priere-du-matin')!.trim().replace(`\n\n${offrande}`, '')
+			corps('paroissien:priere-du-matin')!.trim().replace(`\n\n${offrande}`, '').replace(`\n\n${confession}`, '')
 		);
 		expect(morceaux.filter((s) => !s.suite)).toHaveLength(1);
 		const iPrime = matin.sections.findIndex((s) => s.texte === 'thesaurisons:oraison-de-prime');
@@ -104,6 +112,19 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 		const morceauxSoir = soir.sections.filter((s) => s.texte === 'paroissien:priere-du-soir');
 		expect(morceauxSoir.map((s) => contenuDe(s, corps)).join('\n\n')).toBe(corps('paroissien:priere-du-soir')!.trim());
 		expect(morceauxSoir.filter((s) => !s.suite)).toHaveLength(1);
+		// le soir donne la confession en entier
+		for (const debut of [
+			'Je confesse à Dieu tout-puissant',
+			'Que le Dieu tout-puissant nous fasse miséricorde',
+			'Que le Seigneur tout-puissant et miséricordieux'
+		])
+			expect(
+				morceauxSoir
+					.map((s) => contenuDe(s, corps))
+					.join('\n')
+					.split(debut),
+				debut
+			).toHaveLength(2);
 		const iAve = soir.sections.findIndex((s) => s.texte === 'beringer:trois-ave-immaculee-conception');
 		expect(contenuDe(soir.sections[iAve - 1], corps)).toMatch(/Ainsi soit-il\.$/);
 		expect(contenuDe(soir.sections[iAve - 1], corps)).toContain('## La Salutation angélique');
