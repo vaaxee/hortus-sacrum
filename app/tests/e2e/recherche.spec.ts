@@ -25,16 +25,18 @@ test('le texte donne un extrait, et la recherche se retrouve au retour de la fic
 	const ligne = texte.locator('li').nth(12);
 	await expect(ligne.locator('mark').first()).toHaveText(/^miséricorde/i);
 	await ligne.scrollIntoViewIfNeeded();
-	const y = await page.evaluate(() => window.scrollY);
-	expect(y).toBeGreaterThan(300);
+	expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(300);
+	const haut = async () => (await ligne.boundingBox())!.y;
 
 	for (const revenir of [() => page.locator('a.retour').first().click(), () => page.goBack()]) {
+		await ligne.locator('a').hover();
+		const avant = await haut();
 		await ligne.locator('a').click();
 		await expect(page).toHaveURL(/\/prieres\/.+/);
 		await expect(page.locator('a.retour').first()).toBeVisible();
 		await revenir();
 		await expect(champ(page)).toHaveValue('misericorde');
-		await expect.poll(async () => Math.abs((await page.evaluate(() => window.scrollY)) - y)).toBeLessThan(40);
+		await expect.poll(async () => Math.abs((await haut()) - avant)).toBeLessThan(40);
 	}
 });
 

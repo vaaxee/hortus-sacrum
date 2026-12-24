@@ -117,10 +117,21 @@
 
 	// l'état de la page, gardé le temps d'ouvrir une fiche et d'en revenir (ou d'un rechargement)
 	const CLE = 'prieres-recherche';
-	let place = $state<number | null>(null);
+	/** La première prière sous les yeux et sa hauteur (les hauteurs changent quand les polices arrivent) ; `y`, à défaut. */
+	interface Place {
+		y: number;
+		lien?: string;
+		haut?: number;
+	}
+	let place = $state.raw<Place | null>(null);
+	const liens = () => [...document.querySelectorAll<HTMLAnchorElement>('main ul.reglee li > a')];
+	function placeActuelle(): Place {
+		const a = liens().find((e) => e.getBoundingClientRect().top >= 0);
+		return { y: window.scrollY, lien: a?.getAttribute('href') ?? undefined, haut: a?.getBoundingClientRect().top };
+	}
 	function garder(vers: string) {
 		try {
-			const x = { recherche, filtre, theme, type, ouvertes, entiers, vers, y: window.scrollY };
+			const x = { recherche, filtre, theme, type, ouvertes, entiers, vers, place: placeActuelle() };
 			sessionStorage.setItem(CLE, JSON.stringify(x));
 		} catch {
 			/* stockage indisponible */
@@ -137,7 +148,7 @@
 			const x = JSON.parse(sessionStorage.getItem(CLE) ?? 'null');
 			if (!x || (deLaFiche && n.type !== 'popstate' && !x.vers.startsWith('/prieres/'))) return;
 			({ recherche, filtre, theme, type, ouvertes, entiers } = x);
-			place = x.y;
+			place = x.place;
 		} catch {
 			/* rien de gardé */
 		}
@@ -145,9 +156,12 @@
 	// la place se retrouve une fois la liste rendue
 	$effect(() => {
 		if (place === null || !$textes.length || ((theme || type) && !classements)) return;
-		const y = place;
+		const p = place;
 		place = null;
-		tick().then(() => window.scrollTo(0, y));
+		tick().then(() => {
+			const a = p.y > 0 ? liens().find((e) => e.getAttribute('href') === p.lien) : undefined;
+			window.scrollTo(0, a ? window.scrollY + a.getBoundingClientRect().top - p.haut! : p.y);
+		});
 	});
 	const libelleObjet = (v: string) => vocabulaire?.dimensions.objet.valeurs[v] ?? v;
 </script>
