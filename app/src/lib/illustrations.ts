@@ -22,6 +22,12 @@ export interface Oeuvre {
 	/** Dimensions du fichier livré, en pixels. */
 	l: number;
 	h: number;
+	/** Largeur et hauteur du grand fichier (celles du petit quand le musée n'en donne pas de plus grand). */
+	grand: [number, number];
+	/** Teinte moyenne : le fond de la niche pendant le chargement. */
+	fond: string;
+	/** Point à garder au milieu quand l'image est recadrée, en % de la largeur et de la hauteur (sinon CENTRE). */
+	centre?: [number, number];
 	/** Écart des teintes du fichier livré, mesuré par construire.py : 0 pour une image en un ton. */
 	couleur: number;
 }
@@ -60,6 +66,12 @@ export function chargerIllustrations(fetchFn: typeof fetch = fetch): Promise<Don
 }
 
 export const fichier = (o: Oeuvre) => `/illustrations/${o.id}.webp`;
+/** Le même, en grand : chargé seulement là où l'image est montrée en grand (hors du téléchargement d'avance). */
+export const fichierGrand = (o: Oeuvre) => `/oeuvres/${o.id}.webp`;
+export const srcset = (o: Oeuvre) => (o.grand[0] > o.l ? `${fichier(o)} ${o.l}w, ${fichierGrand(o)} ${o.grand[0]}w` : undefined);
+const CENTRE = [50, 30];
+/** Cadrage d'une image qui remplit son cadre, en `object-position`. */
+export const cadrage = (o: Oeuvre) => (o.centre ?? CENTRE).map((x) => `${x}%`).join(' ');
 export const credit = (o: Oeuvre) => `${o.auteur}, ${o.date}`;
 
 const premiere = (regles: Regle[], j: JourIllustre) => regles.find((r) => vaut(r.quand, j))?.sujets;
@@ -83,20 +95,48 @@ export function choisir(d: DonneesIllustrations, sujets: string[], date: string,
 	return uniques[((rang % uniques.length) + uniques.length) % uniques.length];
 }
 
-export const illustrationDuJour = (d: DonneesIllustrations, j: JourIllustre, decalage = 0) =>
-	choisir(d, sujetsDuJour(d, j), j.date, decalage);
+export const illustrationDuJour = (d: DonneesIllustrations, j: JourIllustre) => choisir(d, sujetsDuJour(d, j), j.date);
+
+/** Les écrans d'un même jour, chacun à son rang : aucun ne montre l'œuvre d'un autre. */
+const RANGS = { jour: 0, matin: 1, soir: 2, communion: 3, accueil: 4, meditation: 5, spirituelle: 6 } as const;
+export type Ecran = keyof typeof RANGS;
+const PRATIQUES: Record<string, Ecran> = { 'prog:priere-du-matin': 'matin', 'prog:priere-du-soir': 'soir' };
+
+/**
+ * Les œuvres du jour dans l'ordre où les écrans se les partagent : celles de la fête, puis, quand elle n'en a pas assez
+ * pour tous, celles du temps et de la dévotion du jour de la semaine. La première est celle d'Aujourd'hui.
+ */
+export function oeuvresDuJour(d: DonneesIllustrations, j: JourIllustre): Oeuvre[] {
+	const suite = [sujetsDuJour(d, j), premiere(d.temps, j) ?? [], premiere(d.semaine, j) ?? []].flatMap((sujets) => {
+		const n = d.oeuvres.filter((o) => o.sujets.some((s) => sujets.includes(s))).length;
+		return Array.from({ length: n }, (_, k) => choisir(d, sujets, j.date, k)!);
+	});
+	return [...new Set(suite)];
+}
+
+export function illustrationDeLEcran(d: DonneesIllustrations, ecran: Ecran, j: JourIllustre): Oeuvre | null {
+	const o = oeuvresDuJour(d, j);
+	return o.length ? o[RANGS[ecran] % o.length] : null;
+}
 
 /** Le saint ou la fête du jour, seulement s'il existe une image de lui. */
-export function illustrationDuSaint(d: DonneesIllustrations, j: JourIllustre, decalage = 0): Oeuvre | null {
+export function illustrationDuSaint(d: DonneesIllustrations, j: JourIllustre): Oeuvre | null {
 	const s = sujetsDeLaFete(d, j);
-	return s && choisir(d, s, j.date, decalage);
+	return s && choisir(d, s, j.date, -1);
+}
+
+/** Une œuvre de ces sujets, autre que celles des écrans du jour s'il en reste. */
+export function choisirAPart(d: DonneesIllustrations, sujets: string[], j: JourIllustre): Oeuvre | null {
+	const prises = new Set(oeuvresDuJour(d, j).slice(0, Object.keys(RANGS).length));
+	return choisir({ ...d, oeuvres: d.oeuvres.filter((o) => !prises.has(o)) }, sujets, j.date) ?? choisir(d, sujets, j.date);
 }
 
 /** Une pratique du programme : ses sujets propres, sinon ceux du jour. */
 export function illustrationDePage(d: DonneesIllustrations, id: string, sousTitre: string | undefined, j: JourIllustre): Oeuvre | null {
 	const p = d.pages[id];
 	const propres = Array.isArray(p) ? p : p?.[sousTitre ?? ''];
-	return choisir(d, propres ?? sujetsDuJour(d, j), j.date, 1);
+	if (propres) return choisirAPart(d, propres, j);
+	return PRATIQUES[id] ? illustrationDeLEcran(d, PRATIQUES[id], j) : choisirAPart(d, sujetsDuJour(d, j), j);
 }
 
 /** Le mois : la même image du premier au dernier jour, une autre l'année suivante. */

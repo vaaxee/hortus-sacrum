@@ -38,7 +38,9 @@ test('l’ancien choix « gravure à l’or » de l’accueil revient à l’œu
 	await page.goto('/?date=2026-12-24');
 	const accueil = page.getByRole('dialog', { name: 'Accueil' });
 	await expect(accueil.locator('.illustration img')).toBeVisible({ timeout: 60_000 });
-	await expect(accueil.locator('.credit')).toContainText('L’Adoration des bergers');
+	await expect(accueil.locator('.credit')).toContainText('Nativité');
+	// l'image d'Aujourd'hui, derrière l'accueil, n'est pas la même
+	await expect(accueil.locator('.credit')).not.toContainText('L’Adoration des bergers');
 });
 
 test('mode église : le texte seul', async ({ page }) => {
@@ -51,9 +53,34 @@ test('image introuvable : la niche disparaît, la page reste', async ({ browser 
 	// sans service worker, pour que la requête passe par la page
 	const contexte = await browser.newContext({ serviceWorkers: 'block' });
 	const page = await contexte.newPage();
-	await page.route('**/illustrations/*.webp', (r) => r.abort());
+	await page.route(/\/(illustrations|oeuvres)\/.*\.webp/, (r) => r.abort());
 	await page.goto('/calendrier?m=2027-05');
 	await expect(page.getByRole('heading', { name: 'Mois de Marie' })).toBeVisible({ timeout: 60_000 });
 	await expect(page.locator('.illustration')).toHaveCount(0);
 	await contexte.close();
+});
+
+test('toucher l’image : l’œuvre en plein écran, agrandie, refermée par le bouton retour et par Échap', async ({ page }) => {
+	await chargee(page, '/calendrier?m=2027-05');
+	const voir = page.getByRole('button', { name: /tableau|enluminure/ }).first();
+	const titre = (await page.locator('.illustration figcaption em').textContent()) ?? '';
+	await voir.click();
+	const salle = page.locator('dialog.contempler');
+	await expect(salle).toBeVisible();
+	await expect(salle.locator('.notice')).toContainText(titre);
+	await expect(salle.locator('.notice a')).toHaveAttribute('href', /^https:/);
+	const img = salle.locator('img');
+	await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(100);
+	const entiere = (await img.boundingBox())!.width;
+	await salle.getByRole('button', { name: 'Agrandir l’œuvre' }).click();
+	expect((await img.boundingBox())!.width).toBeGreaterThan(entiere * 1.5);
+	await page.goBack();
+	await expect(salle).toHaveCount(0);
+	await expect(page).toHaveURL(/calendrier\?m=2027-05/);
+	await expect(voir).toBeFocused();
+	await page.keyboard.press('Enter');
+	await expect(salle).toBeVisible();
+	await page.keyboard.press('Escape');
+	await expect(salle).toHaveCount(0);
+	await expect(page).toHaveURL(/calendrier\?m=2027-05/);
 });
