@@ -6,15 +6,19 @@
 	import { dimensionsEffectives } from '#lib/dimensions.ts';
 	import { TYPES, typesDe } from '#lib/etiquettes.ts';
 	import { vivant } from '#lib/live.ts';
-	import { nu, sansAccents } from '#lib/markup.ts';
 	import { partieDe, rangDeLaPartie } from '#lib/parties.ts';
 	import { chargerClassements, chargerVocabulaire } from '#lib/programme/dimensions.ts';
 	import type { ClassementTexte, Vocabulaire } from '#lib/programme/types.ts';
+	import { chercher, extrait, preparer, type Lieu } from '#lib/recherche.ts';
+	import { etiquetteSource } from '#lib/sources.ts';
 	import type { Texte } from '#lib/types.ts';
+	import { tick } from 'svelte';
+	import { afterNavigate, beforeNavigate } from '$app/navigation';
 
 	/**
 	 * Prières (REFONTE § 4.5) : recherche ; filtres par thème (objets) et par type (forme), corrigeables dans la fiche de
 	 * chaque prière ; parties repliées, avec leur nombre, rendues seulement une fois ouvertes.
+	 * Une recherche rend une seule liste, titres d'abord (recherche.ts) ; elle est gardée au retour d'une fiche.
 	 */
 	const textes = vivant(() => db.textes.orderBy('ordre').toArray(), [] as Texte[]);
 	let vocabulaire = $state.raw<Vocabulaire | null>(null);
@@ -56,40 +60,97 @@
 		)
 	);
 
-	const visibles = $derived.by(() => {
-		const q = sansAccents(recherche.trim());
-		return $textes.filter((t) => {
+	/** Textes retenus par les filtres, hors recherche. */
+	const retenus = $derived(
+		$textes.filter((t) => {
 			if (t.supprimeLe) return false;
 			if (filtre === 'favoris' && !t.favori) return false;
 			if (filtre === 'personnel' && t.origine !== 'personnel') return false;
 			const c = classement.get(t.id);
 			if (theme && !c?.objets.has(theme)) return false;
-			if (type && !c?.types.has(type)) return false;
-			if (!q) return true;
-			return sansAccents(`${t.titre} ${t.usage} ${nu(t.corps)} ${t.latin}`).includes(q);
-		});
-	});
+			return !type || !!c?.types.has(type);
+		})
+	);
+	const enRecherche = $derived(!!recherche.trim());
+	// préparées une fois, à la première lettre, et non à chaque lettre
+	const fiches = $derived(enRecherche ? preparer(retenus) : []);
+	const resultats = $derived(chercher(fiches, recherche));
+	const LIEUX: [Lieu, string][] = [
+		['titre', 'Dans le titre'],
+		['ouvrage', 'Auteur, ouvrage ou partie'],
+		['texte', 'Dans le texte']
+	];
+	/** Lignes montrées par lieu avant « Voir les autres ». */
+	const PREMIERS = 40;
+	let entiers = $state<Partial<Record<Lieu, boolean>>>({});
+	const parLieu = $derived(
+		LIEUX.map(([lieu, nom]) => {
+			const liste = resultats.filter((r) => r.lieu === lieu);
+			return { lieu, nom, liste, montres: entiers[lieu] ? liste : liste.slice(0, PREMIERS) };
+		}).filter((x) => x.liste.length)
+	);
+
 	const groupes = $derived.by(() => {
 		const g = new Map<string, Texte[]>();
-		for (const t of visibles) {
+		for (const t of enRecherche ? [] : retenus) {
 			const k = partieDe(t);
 			g.set(k, [...(g.get(k) ?? []), t]);
 		}
 		return [...g.entries()].sort((a, b) => rangDeLaPartie(a[0]) - rangDeLaPartie(b[0]) || a[0].localeCompare(b[0]));
 	});
-	/** Une recherche ou un filtre ouvre les parties ; sinon elles sont repliées et ne s'ouvrent qu'au toucher. */
-	const tout = $derived(!!recherche.trim() || !!theme || !!type || filtre !== 'tous');
+	/** Un filtre ouvre les parties ; sinon elles sont repliées et ne s'ouvrent qu'au toucher. */
+	const tout = $derived(!!theme || !!type || filtre !== 'tous');
 	let ouvertes = $state<Record<string, boolean>>({});
 	const ouverte = (p: string) => tout || !!ouvertes[p];
+	const nombre = $derived(enRecherche ? resultats.length : retenus.length);
 	const vide = $derived(
-		(filtre as string) === 'favoris'
-			? 'Aucun favori pour l’instant. Ouvrez une prière et ajoutez-la aux favoris.'
-			: (filtre as string) === 'personnel'
-				? 'Vous n’avez encore rien ajouté. « Ajouter une prière » ouvre la saisie.'
-				: 'Aucune prière ne répond à cette recherche.'
+		enRecherche
+			? 'Aucune prière ne répond à cette recherche.'
+			: (filtre as string) === 'favoris'
+				? 'Aucun favori pour l’instant. Ouvrez une prière et ajoutez-la aux favoris.'
+				: (filtre as string) === 'personnel'
+					? 'Vous n’avez encore rien ajouté. « Ajouter une prière » ouvre la saisie.'
+					: 'Aucune prière ne répond à cette recherche.'
 	);
+
+	// l'état de la page, gardé le temps d'ouvrir une fiche et d'en revenir (ou d'un rechargement)
+	const CLE = 'prieres-recherche';
+	let place = $state<number | null>(null);
+	function garder(vers: string) {
+		try {
+			const x = { recherche, filtre, theme, type, ouvertes, entiers, vers, y: window.scrollY };
+			sessionStorage.setItem(CLE, JSON.stringify(x));
+		} catch {
+			/* stockage indisponible */
+		}
+	}
+	beforeNavigate((n) => {
+		if (!n.willUnload) garder(n.to?.route.id ?? '');
+	});
+	afterNavigate((n) => {
+		const recharge = n.type === 'enter' && performance.getEntriesByType('navigation')[0]?.toJSON().type === 'reload';
+		const deLaFiche = !!n.from?.route.id?.startsWith('/prieres/');
+		if (!recharge && !deLaFiche && n.type !== 'popstate') return;
+		try {
+			const x = JSON.parse(sessionStorage.getItem(CLE) ?? 'null');
+			if (!x || (deLaFiche && n.type !== 'popstate' && !x.vers.startsWith('/prieres/'))) return;
+			({ recherche, filtre, theme, type, ouvertes, entiers } = x);
+			place = x.y;
+		} catch {
+			/* rien de gardé */
+		}
+	});
+	// la place se retrouve une fois la liste rendue
+	$effect(() => {
+		if (place === null || !$textes.length || ((theme || type) && !classements)) return;
+		const y = place;
+		place = null;
+		tick().then(() => window.scrollTo(0, y));
+	});
 	const libelleObjet = (v: string) => vocabulaire?.dimensions.objet.valeurs[v] ?? v;
 </script>
+
+<svelte:window onpagehide={() => garder('')} />
 
 <svelte:head><title>Prières — Hortus Sacrum</title></svelte:head>
 
@@ -100,7 +161,13 @@
 	</div>
 
 	<div class="barre">
-		<input type="search" placeholder="Chercher un titre, un mot" bind:value={recherche} aria-label="Chercher une prière" />
+		<input
+			type="search"
+			placeholder="Un titre, un auteur, un mot"
+			bind:value={recherche}
+			oninput={() => (entiers = {})}
+			aria-label="Chercher une prière"
+		/>
 		<div class="rangee" role="group" aria-label="Filtre">
 			<span class="segments">
 				{#each filtres as [v, nom] (v)}
@@ -126,10 +193,36 @@
 			{/each}
 		</div>
 		<p class="petit compte">
-			{visibles.length} prière{visibles.length > 1 ? 's' : ''}{tout ? '' : ` en ${groupes.length} parties`} ; les méditations sont dans
+			{nombre} prière{nombre > 1 ? 's' : ''}{tout || enRecherche ? '' : ` en ${groupes.length} parties`} ; les méditations sont dans
 			<a href="/lecture/spirituel">Lecture</a>.
 		</p>
 	</div>
+
+	{#each parLieu as { lieu, nom, liste, montres } (lieu)}
+		<section class="lieu" aria-labelledby="lieu-{lieu}">
+			<h2 class="etiquette" id="lieu-{lieu}">{nom} <span class="nombre chiffres-alignes">{liste.length}</span></h2>
+			<ul class="reglee">
+				{#each montres as { t } (t.id)}
+					{@const passage = lieu === 'texte' ? extrait(t, recherche) : null}
+					<li>
+						<a href="/prieres/{encodeURIComponent(t.id)}">
+							<span class="titre">
+								{#if t.favori}<span class="etoile" title="Favori"><Icone nom="etoile" taille={14} /></span>{/if}{t.titre}
+							</span>
+							{#if passage}<span class="passage"
+									>{#each passage as m, i (i)}{#if m.trouve}<mark>{m.s}</mark>{:else}{m.s}{/if}{/each}</span
+								>{/if}
+							<span class="origine">{partieDe(t)} · {etiquetteSource(t)}</span>
+						</a>
+					</li>
+				{/each}
+			</ul>
+			{#if montres.length < liste.length}
+				<button type="button" class="discret" onclick={() => (entiers[lieu] = true)}>Voir les {liste.length - montres.length} autres</button
+				>
+			{/if}
+		</section>
+	{/each}
 
 	{#each groupes as [partie, liste] (partie)}
 		<details class="partie" open={ouverte(partie)} ontoggle={(e) => (ouvertes[partie] = e.currentTarget.open)}>
@@ -153,9 +246,8 @@
 				</ul>
 			{/if}
 		</details>
-	{:else}
-		<p class="petit vide">{vide}</p>
 	{/each}
+	{#if !nombre}<p class="petit vide">{vide}</p>{/if}
 </main>
 
 <style>
@@ -232,6 +324,30 @@
 	}
 	.usage .pc {
 		color: var(--hs-rubrique);
+	}
+	.lieu {
+		margin-top: var(--hs-e5);
+	}
+	.lieu h2 {
+		margin: 0;
+	}
+	.lieu .nombre {
+		margin-left: 6px;
+		font-size: 0.875rem;
+	}
+	.passage {
+		font-size: 1rem;
+		line-height: 1.35;
+		color: var(--hs-encre-douce);
+		overflow-wrap: anywhere;
+	}
+	.passage mark {
+		background: none;
+		color: var(--hs-rubrique);
+	}
+	.origine {
+		font-size: 0.875rem;
+		color: var(--hs-encre-douce);
 	}
 	.vide {
 		margin-top: var(--hs-e6);
