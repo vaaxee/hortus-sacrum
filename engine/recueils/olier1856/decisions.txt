@@ -1,0 +1,48 @@
+Œuvres complètes de M. Olier, fondateur de la Compagnie et du séminaire de Saint-Sulpice, « réunies pour la première fois
+en collection », publiées par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; archive.org uvrescompltesru00oliegoog.
+Pièces tirées de La Journée chrétienne, seconde partie, col. 227-282 (vues 122-149 ; colonnes 2v − 17 et 2v − 16).
+Approbation : NON VUE. Cherchée dans la couche texte des pages liminaires et finales (aucune approbation, aucun
+imprimatur) ; le titre (vue 9) n'en porte pas.
+Méthode : chaque page lue et transcrite sur l'image, puis comparée mot à mot à deux lectures automatiques indépendantes
+(couche texte de Google et Tesseract ; controle.py). Les mots qu'aucune des deux ne confirme ont été passés en revue :
+fautes de lecture automatique (accents, « ô » lu « 6 », mots coupés), aucune faute de transcription restante connue.
+Orthographe de l'édition gardée : Eglise, Epouse, O (majuscule sans accent), privilége, assiége, remercîments,
+très-saint, non-seulement. Chiffres romains des renvois en minuscules. Notes 237 à 242 rendues par ¹, en fin de pièce.
+
+Retenu : 28 pièces, les « actes », « exercices » et « occupations » qui se disent à Dieu.
+Écarté (instructions, pas des prières) :
+col. 227-229  Premier exercice pour le réveil (explication sur le sommeil et la résurrection) ;
+col. 237      début de l'Esprit de sacrifice, jusqu'à « Par exemple » ;
+col. 239-244  Exercice du repas, en esprit de sacrifice ;
+col. 244-245  Autre exercice pour le repas, avant les actes ;
+col. 253-255  Exercice pour le coucher, jusqu'à « Il faut donc en nous couchant » (sur l'Extrême-Onction) ;
+col. 255-256  Exercice plus court pour le coucher (même matière) ;
+col. 256-258  Diverses rencontres de pénitence ;
+col. 279-281  De la vie de Jésus en Marie, avant l'exercice.
+Non examiné : la première partie de La Journée chrétienne (col. 167-226).
+
+Titres : ceux du livre ; complétés quand le livre dit seulement « Autre exercice pour le réveil » ou « Autres actes ».
+
+Signes tombés, usés ou fautifs à l'impression, rétablis :
+col. 230  « il à eus » → « a eus » ; « régén.rant » → « régénérant » ;
+col. 231  « le, désirs injustes » → « les désirs injustes » ; « en tout vous même » → « vous-même » ;
+col. 233  point absent après « très-sainte personne » ;
+col. 234  « mais au moins. souffrez-moi » → virgule ;
+col. 237  « Par exemple, lorsque » → « Lorsque » (début de la pièce, en italique) ; point absent après « mes péchés » ;
+col. 238  « le cracher. le moucher » → virgule ;
+col. 245  points absents après « le manger » et « comme lui » ;
+col. 246-247  points absents après « je jouirai de vous » et « animée » ;
+col. 247  « en se donnant à à moi » → « à moi » ;
+col. 248  « que ae mon côté » → « de mon côté » ;
+col. 250  point absent après « sainte présence » ;
+col. 251  « si sensible. qui la récrée » → virgule ; point absent après « recevoir » ;
+col. 262  « souffrez donc ô mon bien » : sans virgule dans l'édition, gardé ;
+col. 265  « revevenir » → « revenir » (syllabe doublée au passage de la ligne) ;
+col. 269  titre « où à la promenade » → « ou » ;
+col. 271  « la source de tout . et qui » → virgule ;
+col. 276  « tout le monde toute la créature » : tel quel dans l'édition ;
+col. 273  parenthèse absente à la fin de la note 242.
+
+Masculin : rien à changer. « une petite misérable et malheureuse pécheresse » (col. 267) se rapporte à « cette
+créature » ; « l'âme votre épouse » (col. 233) à l'âme.
+Doublons : aucun (comparaison par suites de sept mots avec sources.json et les recueils ; seuls des versets communs).
