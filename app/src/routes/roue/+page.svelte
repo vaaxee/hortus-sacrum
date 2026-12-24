@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { page } from '$app/state';
+	import { dateDeLaPage, jourCourant } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { db, enregistrer, estModifie, restaurerOriginal } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -10,7 +10,8 @@
 	import { debutAnnee, elementDu, grandCycle, pas, position, uniteDe } from '#lib/roues.ts';
 	import type { Pratique, Texte, UniteRoue } from '#lib/types.ts';
 
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
+	const laDate = dateDeLaPage();
+	const date = $derived(laDate.date);
 	const d = $derived(new Date(date + 'T12:00:00'));
 	const dateLongue = $derived(d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
 	const decaler = (n: number) => {
@@ -100,7 +101,7 @@
 			{dateLongue}
 			<a class="pas" href="/roue?date={decaler(1)}" aria-label="Jour suivant"><Icone nom="chevron" taille={16} /></a>
 		</p>
-		{#if date !== iso(new Date())}<p><a href="/roue">Revenir à aujourd’hui</a></p>{/if}
+		{#if date !== jourCourant.date}<p><a href="/roue">Revenir à aujourd’hui</a></p>{/if}
 	</div>
 
 	{#if anneaux.length}

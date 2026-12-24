@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { page } from '$app/state';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { anneeLiturgique, iso, jourDu, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -20,7 +20,8 @@
 	import type { Meditation, Recueil as RecueilPerso } from '#lib/types.ts';
 
 	/** Méditation du jour : Hamon les dimanches et aux temps forts, le parcours de Chaignon les jours ordinaires. */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
+	const laDate = dateDeLaPage({ priere: true });
+	const date = $derived(laDate.date);
 	const lendemain = $derived(iso(new Date(new Date(date + 'T12:00:00').getTime() + 864e5)));
 	const veille = $derived(iso(new Date(new Date(date + 'T12:00:00').getTime() - 864e5)));
 
@@ -109,7 +110,7 @@
 <svelte:head><title>Méditation — Hortus Sacrum</title></svelte:head>
 
 <main class="ecran entree">
-	<a class="retour interface" href="/?date={date}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+	<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 
 	<header>
 		<p class="etiquette">Méditation · {dateLongue}</p>

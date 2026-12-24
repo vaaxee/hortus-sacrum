@@ -1,13 +1,14 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { iso, MOIS_DEVOTION, moisDu, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
+	import { jourCourant } from '#lib/jour.svelte.ts';
+	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { occurrences } from '#lib/pratiques.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/** Calendrier d'un mois (A4 en largeur) : office, couleur, jeûne, fêtes personnelles et pratiques de chaque jour. */
-	const m = $derived(page.url.searchParams.get('m') ?? iso(new Date()).slice(0, 7));
+	const m = $derived(page.url.searchParams.get('m') ?? jourCourant.date.slice(0, 7));
 	const an = $derived(Number(m.slice(0, 4)));
 	const mois = $derived(Number(m.slice(5, 7)));
 	let jours = $state<Jour[]>([]);

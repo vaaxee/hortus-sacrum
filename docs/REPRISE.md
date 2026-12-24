@@ -27,6 +27,13 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 - Données : `data/prieres/sources.json`, `data/recueils/` (hamon, chaignon, breviaire, mois-*, gueranger/index + vNN), `data/calendar/*.json` généré par `engine/hebdo` (champ `tempora`).
 - Livraison des textes aux appareils existants : étapes de migration dans `app/src/lib/seed.ts` (une méta par étape ; ne pas écraser ce que l'utilisateur a modifié, comparer `modifieLe === DEPART`).
 - Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire ; Guéranger = lecture).
+- **Le jour courant** (24 déc., branche `claude/date-du-jour`) : une seule source, `app/src/lib/jour.svelte.ts` (règles pures dans
+  `jour.ts`) ; ne plus écrire `iso(new Date())` dans une page, mais `dateDeLaPage()` ou `jourCourant.date`. La liste, les
+  calendriers et les dévotions changent à minuit (heure locale) et au retour sur l'app. Une page où l'on prie ou lit
+  (`dateDeLaPage({ priere: true })` : pratique, lectures, office, saint, méditation, examen, prière seule) garde le jour où elle a
+  été ouverte ; sa coche va à ce jour. Elle passe au jour nouveau après deux heures sans présence (app cachée, appareil en
+  veille ou sans aucun geste). `?date=` choisi ne bouge jamais ; seuls s'effacent, au même retour, celui que l'app a posé
+  en quittant après minuit une page gardée et celui d'un rappel (`&rappel=1`). Tests : `jour.test.ts`, `e2e/date-du-jour.spec.ts`.
 - Rappels push : Supabase `jlbcpkmysmdehjocqzmb`, `supabase/functions/*`, sans compte (identifiant d'appareil).
 - Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
@@ -204,3 +211,7 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :
     `docs/audits/PRIERE_DU_MATIN_2026-12-24.md` (attribution des litanies, durées, suggestions à décider au § 5).
+17. **Compteur d'indulgences : corrigé (24 déc., branche `claude/compteur-indulgences`).** Une fiche latine compte quand le texte
+    livré porte la formule de la concession, ou une formule qu'elle admet (`formule_originale` dans `indulgences.json`). Ajoutés :
+    prière du matin (Credo latin et trois actes, 14 ans), oraison à saint Gabriel (3 ans). Les textes livrés en français seul restent
+    hors du compte : `docs/audits/COMPTEUR_INDULGENCES_2026-12-24.md`.
