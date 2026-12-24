@@ -17,9 +17,9 @@
 		versions: 0
 	});
 
-	let imageAccueil = $state('tableau');
+	let imageAccueil = $state('jour');
 	try {
-		imageAccueil = localStorage.getItem('accueil-image') || 'tableau';
+		imageAccueil = localStorage.getItem('accueil-image') || 'jour';
 	} catch {
 		/* stockage indisponible */
 	}
@@ -264,6 +264,7 @@
 					}
 				}}
 			>
+				<option value="jour">L’œuvre du jour</option>
 				<option value="tableau">Le tableau de Velázquez</option>
 				<option value="gravure">Sa gravure à l’or</option>
 			</select>

@@ -417,3 +417,9 @@ Script rejouable : `engine/indulgences/beringer1925.py` (après `composer.py`, `
 Aucune phrase d'adoration adressée au Saint-Esprit seul dans la bibliothèque (cherché dans `sources.json`). À la Pentecôte,
 la carte cite une adoration de la Trinité. À trouver : une prière ancienne, adoration du Saint-Esprit (saint Jean Eudes,
 Olier, neuvaines de la Pentecôte).
+
+### Illustrations (24 décembre 2026)
+- **Sacré-Cœur** : aucune image ancienne libre de droits trouvée (Cleveland, Chicago) ; le Christ de douleurs de Schongauer en tient lieu.
+- **Cœur immaculé de Marie** et **Anges gardiens** : même manque ; une Vierge à l'Enfant, et saint Michel ou saint Raphaël.
+- **Saints sans image** (leur page n'en montre pas) : entre autres S. Benoît, S. Thomas d'Aquin, S. Antoine de Padoue, S. François de
+  Sales, Ste Thérèse, S. Louis, Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.

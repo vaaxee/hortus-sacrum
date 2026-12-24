@@ -634,7 +634,7 @@ body {
 	font-size: calc(var(--hs-echelle-eglise) * 1em);
 	max-width: calc(var(--hs-echelle-eglise) * var(--hs-mesure));
 }
-:root[data-eglise] .hs :is(nav.onglets, .profil-haut, .seule),
+:root[data-eglise] .hs :is(nav.onglets, .profil-haut, .seule, .illustration),
 :root[data-eglise] .hs .bandeau-haut > * {
 	display: none;
 }

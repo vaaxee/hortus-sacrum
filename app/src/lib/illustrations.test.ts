@@ -1,0 +1,112 @@
+// Illustrations : chaque œuvre a son fichier et son crédit, chaque jour a une image, et un saint n'a jamais celle d'un homonyme.
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import type { Jour } from './calendrier.ts';
+import {
+	choisir,
+	illustrationDePage,
+	illustrationDuJour,
+	illustrationDuMois,
+	illustrationDuSaint,
+	sujetsDeLaFete,
+	sujetsDuJour,
+	type DonneesIllustrations
+} from './illustrations.ts';
+
+const racine = join(import.meta.dirname, '..', '..', '..');
+const lire = <T>(...c: string[]) => JSON.parse(readFileSync(join(racine, 'data', ...c), 'utf-8')) as T;
+const d = lire<DonneesIllustrations>('programme', 'illustrations.json');
+const programme = lire<{ entrees: { id: string; page?: { sous_titre?: { valeurs?: string[] } } }[] }>('programme', 'programme.json');
+const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
+const fichiers = join(racine, 'app', 'static', 'illustrations');
+
+describe('œuvres', () => {
+	it('chacune a son fichier, ses dimensions, son musée et sa notice ; aucun fichier orphelin', () => {
+		for (const o of d.oeuvres) {
+			expect(existsSync(join(fichiers, `${o.id}.webp`)), o.id).toBe(true);
+			expect(o.l * o.h, o.id).toBeGreaterThan(0);
+			for (const c of [o.titre, o.auteur, o.date, o.musee, o.inventaire, o.licence]) expect(c, o.id).toBeTruthy();
+			expect(o.page, o.id).toMatch(/^https:\/\/(clevelandart\.org|www\.artic\.edu)\//);
+		}
+		expect(new Set(d.oeuvres.map((o) => o.id)).size).toBe(d.oeuvres.length);
+		expect(readdirSync(fichiers).length).toBe(d.oeuvres.length);
+	});
+	it('chaque sujet nommé par une règle a au moins une œuvre', () => {
+		const pages = Object.values(d.pages).flatMap((p) => (Array.isArray(p) ? p : Object.values(p).flat()));
+		const nommes = [...d.fetes, ...d.temps, ...d.semaine].flatMap((r) => r.sujets).concat(pages, Object.values(d.mois).flat());
+		for (const s of new Set(nommes)) expect(choisir(d, [s], '2026-12-24'), s).not.toBeNull();
+	});
+	it('les pages illustrées existent au programme, et les mystères du chapelet portent les sous-titres du programme', () => {
+		const ids = new Set(programme.entrees.map((e) => e.id));
+		for (const id of Object.keys(d.pages)) expect(ids.has(id), id).toBe(true);
+		const st = programme.entrees.find((e) => e.id === 'prog:chapelet')?.page?.sous_titre?.valeurs ?? [];
+		expect(new Set(Object.keys(d.pages['prog:chapelet']))).toEqual(new Set(st));
+	});
+});
+
+describe('choix', () => {
+	const du = (date: string) => jours.find((j) => j.date === date)!;
+	const office = (o: string) => jours.find((j) => j.office === o)!;
+	it('chaque jour du calendrier a une image, toujours la même', () => {
+		for (const j of jours) {
+			const o = illustrationDuJour(d, j);
+			expect(o, `${j.date} ${j.office}`).not.toBeNull();
+			expect(illustrationDuJour(d, j)).toBe(o);
+		}
+	});
+	it('chaque règle de fête sert au moins un jour', () => {
+		for (const r of d.fetes)
+			expect(
+				jours.some((j) => sujetsDeLaFete(d, j) === r.sujets),
+				r.quand.office
+			).toBe(true);
+	});
+	it('les fêtes et les temps', () => {
+		expect(sujetsDuJour(d, du('2026-12-24'))).toEqual(['nativite']);
+		expect(sujetsDuJour(d, office('Vendredi saint'))).toEqual(['crucifixion']);
+		expect(sujetsDuJour(d, office('Dimanche de Pâques'))).toEqual(['resurrection']);
+		expect(sujetsDuJour(d, office('Octave de l’Épiphanie (Baptême du Seigneur)'))).toEqual(['bapteme']);
+		expect(sujetsDuJour(d, office('Notre-Seigneur Jésus-Christ Roi'))).toEqual(['majeste']);
+	});
+	it('un saint sans image n’en a pas, et surtout pas celle d’un homonyme', () => {
+		for (const o of [
+			'S. Thomas, Évêque et Martyr',
+			'S. Thomas d’Aquin, Confesseur et Docteur de l’Église',
+			'S. Martin Ier, Pape et Martyr',
+			'S. Antoine de Padoue, Confesseur',
+			'S. Augustin de Cantorbéry, Évêque et Confesseur',
+			'S. Jean-Baptiste de La Salle, Confesseur',
+			'S. Joseph Calasanz, Confesseur',
+			'S. Jérôme Émilien, Confesseur',
+			'S. François de Sales, Évêque, Confesseur et Docteur de l’Église',
+			'S. Étienne, Roi et Confesseur',
+			'S. Nicolas de Tolentino, Confesseur',
+			'S. Grégoire VII, Pape et Confesseur',
+			'S. André Avellin, Confesseur',
+			'S. Pierre, Martyr',
+			'S. Laurent Justinien, Évêque et Confesseur',
+			'Ste Marie-Madeleine de Pazzi, Vierge',
+			'S. Gabriel de l’Addolorata (de N.-D. des Douleurs), Confesseur',
+			'S. Bernardin de Sienne, Confesseur'
+		]) {
+			expect(office(o), o).toBeTruthy();
+			expect(illustrationDuSaint(d, office(o)), o).toBeNull();
+		}
+		expect(illustrationDuSaint(d, office('S. Thomas, Apôtre'))?.id).toBe('thomas-beham');
+	});
+	it('le chapelet suit les mystères du jour ; une page sans sujet propre suit le jour', () => {
+		const j = du('2026-12-24');
+		expect(illustrationDePage(d, 'prog:chapelet', 'Mystères douloureux', j)?.sujets.join()).toMatch(
+			/agonie|flagellation|epines|portement|crucifixion/
+		);
+		expect(illustrationDePage(d, 'prog:priere-du-matin', undefined, j)?.sujets).toContain('nativite');
+	});
+	it('deux pages du même jour montrent deux images quand le sujet en a plusieurs', () => {
+		const j = du('2026-12-24');
+		expect(illustrationDuJour(d, j)).not.toBe(illustrationDuJour(d, j, 1));
+	});
+	it('chaque mois a son image', () => {
+		for (let m = 1; m <= 12; m++) expect(illustrationDuMois(d, 2027, m), String(m)).not.toBeNull();
+	});
+});

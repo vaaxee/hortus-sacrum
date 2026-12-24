@@ -5,12 +5,14 @@
 	/**
 	 * Cadre en arc plein cintre (arc roman) pour la fête du jour et les ouvertures de mois.
 	 * « solennel » : double filet d'or et pièces d'angle, pour les grandes fêtes.
+	 * « tympan » : une image en tête, sous la clé.
 	 */
-	let { solennel = false, children }: { solennel?: boolean; children: Snippet } = $props();
+	let { solennel = false, tympan, children }: { solennel?: boolean; tympan?: Snippet; children: Snippet } = $props();
 </script>
 
 <div class="arche" class:solennel>
-	<div class="interieur">
+	<div class="interieur" class:orne={tympan}>
+		{@render tympan?.()}
 		{@render children()}
 		<!-- rameau de laurier sous le nom, dans les deux directions -->
 		<span class="rameau" aria-hidden="true"><Ornement nom="laurier" /></span>
@@ -63,6 +65,9 @@
 		display: grid;
 		justify-items: center;
 		gap: var(--hs-e3);
+	}
+	.interieur.orne {
+		padding-top: 2.75rem;
 	}
 	.cle {
 		position: absolute;

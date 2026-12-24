@@ -404,3 +404,9 @@ script : `engine/recueils/breviaire_sc/masculin.py`.
 Images recadrées et réduites, sans retouche. Les prières des cartes sont des extraits de textes déjà livrés, sans texte
 nouveau (`data/programme/communion.json`). Deux coquilles d'OCR corrigées au passage dans `mois-purgatoire`, J:22 :
 « « Mon Jésus » (guillemet lu « ce ») et « souffrantes » (coupé en deux).
+
+## Illustrations anciennes (24 déc. 2026)
+
+132 gravures, tableaux et enluminures du domaine public (`app/static/illustrations/`), images diffusées par le Cleveland Museum of Art
+(CC0) et l'Art Institute of Chicago (domaine public). Œuvre par œuvre, avec le numéro d'inventaire et le lien :
+`docs/notes_sources/illustrations.md`. Recadrées et réduites, sans retouche.

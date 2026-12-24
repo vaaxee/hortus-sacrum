@@ -16,6 +16,8 @@
 	import { occurrenceDu } from '#lib/pratiques.ts';
 	import type { Coche, Fait, FetePerso, NoteJour, Rang } from '#lib/types.ts';
 	import Icone from '#lib/design/Icone.svelte';
+	import Illustration from '#lib/design/Illustration.svelte';
+	import { chargerIllustrations, illustrationDuJour, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
@@ -48,6 +50,9 @@
 	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
 	const vie = journeeVivante(() => date);
 	const jour = $derived(vie.jour);
+	let illustrations = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrations = d));
+	const oeuvre = $derived(illustrations && jour ? illustrationDuJour(illustrations, jour) : null);
 	const jr = $derived(vie.jr);
 
 	const d = $derived(new Date(date + 'T12:00:00'));
@@ -306,6 +311,7 @@
 		introitFr={jour.introit?.fr?.[0] ?? ''}
 		invocation={jour.martyrologe.map((m) => invocation(m.texte)?.texte).find(Boolean) ?? ''}
 		avancement={total ? faits / total : 0}
+		{oeuvre}
 		{entrer}
 	/>
 {:else if nouvelle && estAujourdhui}
@@ -319,6 +325,7 @@
 			genre={carte}
 			{jour}
 			{jr}
+			{illustrations}
 			programme={vie.programme}
 			pratiques={vie.pratiques}
 			textes={vie.textes}
@@ -342,6 +349,7 @@
 			{#if ligneDeContexte}<p class="contexte" title={sourcesDuContexte}>{ligneDeContexte}</p>{/if}
 
 			<Arche {solennel}>
+				{#snippet tympan()}<Illustration {oeuvre} taille="9.5rem" attendre={false} />{/snippet}
 				<span class="pastille" style="--pastille: {teinte(jour)}" title="Couleur liturgique : {jour.couleur}"></span>
 				<h1 class:fete={solennel}>{jour.office}</h1>
 				<p class="rang pc">{RANG[jour.rang] ?? jour.rang}</p>

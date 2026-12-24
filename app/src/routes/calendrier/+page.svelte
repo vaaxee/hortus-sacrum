@@ -3,6 +3,8 @@
 	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, RANG, teinte, type Jour } from '#lib/calendrier.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Icone from '#lib/design/Icone.svelte';
+	import Illustration from '#lib/design/Illustration.svelte';
+	import { chargerIllustrations, illustrationDuMois, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import { db } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
 	import type { FetePerso } from '#lib/types.ts';
@@ -17,8 +19,11 @@
 		return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}`;
 	};
 	let charge = $state(false);
+	let illustrations = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrations = d));
 	const an = $derived(Number(cle.slice(0, 4)));
 	const mois = $derived(Number(cle.slice(5, 7)));
+	const oeuvre = $derived(illustrations && illustrationDuMois(illustrations, an, mois));
 	let jours: Jour[] = $state([]);
 	$effect(() => {
 		charge = false;
@@ -95,7 +100,8 @@
 		</header>
 
 		<Arche solennel>
-			<span class="lis"><Ornement nom="lis" taille={30} /></span>
+			{#snippet tympan()}<Illustration {oeuvre} attendre={false} />{/snippet}
+			{#if !oeuvre}<span class="lis"><Ornement nom="lis" taille={30} /></span>{/if}
 			<h2 class="devotion">{MOIS_DEVOTION[mois].nom}</h2>
 			<p class="ref imprime">{MOIS_DEVOTION[mois].reference}</p>
 		</Arche>

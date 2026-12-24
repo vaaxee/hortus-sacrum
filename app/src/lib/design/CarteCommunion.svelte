@@ -23,12 +23,14 @@
 		type PriereDeCarte
 	} from '../communion.ts';
 	import { db } from '../db.ts';
+	import { credit, fichier, illustrationDuJour, sujetsDuJour, type DonneesIllustrations } from '../illustrations.ts';
 	import { rendre } from '../markup.ts';
 	import { chargerRecueil } from '../meditations.ts';
 	import { chargerCycles } from '../programme/dimensions.ts';
 	import type { Cycles, Journee, Programme, Vocabulaire } from '../programme/types.ts';
 	import type { FetePerso, Pratique, Texte } from '../types.ts';
 	import { vivantSelon } from '../vivant.svelte.ts';
+	import Illustration from './Illustration.svelte';
 	import Ornement from './Ornement.svelte';
 
 	let {
@@ -39,6 +41,7 @@
 		pratiques,
 		textes,
 		vocabulaire,
+		illustrations = null,
 		partielles = '',
 		fermer
 	}: {
@@ -49,6 +52,7 @@
 		pratiques: Pratique[];
 		textes: ReadonlyMap<string, Texte>;
 		vocabulaire: Vocabulaire | null;
+		illustrations?: DonneesIllustrations | null;
 		/** Total des indulgences partielles du jour, en clair. */
 		partielles?: string;
 		fermer: () => void;
@@ -56,7 +60,12 @@
 
 	const spirituelle = $derived(genre === 'spirituelle');
 	const nom = $derived(spirituelle ? 'Communion spirituelle' : 'Communion');
-	const image = $derived(
+	// l'œuvre de la fête ou du temps ; les jours du Saint-Sacrement, le retable de la carte elle-même
+	const oeuvre = $derived.by(() => {
+		if (!illustrations || sujetsDuJour(illustrations, jour).includes('eucharistie')) return null;
+		return illustrationDuJour(illustrations, jour, spirituelle ? 2 : 1);
+	});
+	const retable = $derived(
 		spirituelle
 			? { base: 'lombardo', credit: 'Tullio Lombardo, tabernacle aux anges, v. 1480-1500 (Cleveland)' }
 			: { base: 'rubens', credit: 'Rubens, L’Adoration de l’Eucharistie, v. 1626 (Art Institute of Chicago)' }
@@ -294,9 +303,13 @@
 				<!-- recto : pourquoi je communie aujourd'hui -->
 				<div class="face recto" inert={!ouvert || verso}>
 					<div class="centre" tabindex="-1" role="group" aria-label="Motifs du jour">
-						<div class="retable {image.base}" aria-hidden="true">
-							<img src="/communion/{image.base}-{spirituelle ? 'inscription' : 'ostensoir'}.jpg" alt="" />
-						</div>
+						{#if oeuvre}
+							<div class="petite"><Illustration {oeuvre} legende={false} taille="8.5rem" /></div>
+						{:else}
+							<div class="retable {retable.base}" aria-hidden="true">
+								<img src="/communion/{retable.base}-{spirituelle ? 'inscription' : 'ostensoir'}.jpg" alt="" />
+							</div>
+						{/if}
 						<h2>Motifs de cette communion</h2>
 						<ul class="motifs">
 							{#each motifs as m, i (m.genre + m.texte)}
@@ -379,8 +392,16 @@
 
 			<!-- les deux vantaux de l'image, devant la carte fermée -->
 			<div class="vantaux" aria-hidden="true">
-				<div class="vantail gauche"><img src="/communion/{image.base}-gauche.jpg" alt="" /></div>
-				<div class="vantail droite"><img src="/communion/{image.base}-droite.jpg" alt="" /></div>
+				{#each ['gauche', 'droite'] as cote (cote)}
+					<div class="vantail {cote}">
+						{#if oeuvre}
+							<!-- la même image, dont chaque vantail montre une moitié -->
+							<div class="moitie" class:gravure={oeuvre.genre === 'gravure'}><img src={fichier(oeuvre)} alt="" /></div>
+						{:else}
+							<img src="/communion/{retable.base}-{cote}.jpg" alt="" />
+						{/if}
+					</div>
+				{/each}
 			</div>
 			{#if !ouvert}
 				<button class="brut ouvrir" onclick={ouvrir} aria-label="Ouvrir la carte">
@@ -391,7 +412,7 @@
 				</button>
 			{/if}
 		</div>
-		<p class="credit">{image.credit}</p>
+		<p class="credit">{oeuvre ? `${oeuvre.titre}, ${credit(oeuvre)} (${oeuvre.musee})` : retable.credit}</p>
 	</div>
 </dialog>
 
@@ -449,6 +470,7 @@
 	}
 	.credit {
 		margin: 0;
+		text-wrap: balance;
 		font-size: 0.8125rem;
 		line-height: 1.3;
 		text-align: center;
@@ -844,6 +866,41 @@
 		height: 100%;
 		object-fit: cover;
 		display: block;
+	}
+	.moitie {
+		position: relative;
+		height: 100%;
+		overflow: hidden;
+		isolation: isolate;
+	}
+	.moitie img {
+		position: absolute;
+		inset-block: 0;
+		left: 0;
+		width: 200%;
+		max-width: none;
+	}
+	.droite .moitie img {
+		left: -100%;
+	}
+	.moitie.gravure::before,
+	.moitie.gravure::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+	}
+	.moitie.gravure::before {
+		z-index: 1;
+		background: var(--hs-gravure-encre);
+		mix-blend-mode: screen;
+	}
+	.moitie.gravure::after {
+		z-index: 2;
+		background: var(--hs-gravure-papier);
+		mix-blend-mode: multiply;
+	}
+	.petite {
+		margin-bottom: var(--hs-e4);
 	}
 	.vantail.gauche {
 		left: 0;
