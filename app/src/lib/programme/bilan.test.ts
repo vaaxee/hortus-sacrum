@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { enJours, type Indulgences } from '../indulgences.ts';
 import { JACULATOIRES } from '../liste.ts';
 import {
+	contenuDe,
 	ficheValable,
 	indulgencesDuJour,
 	jaculatoireAOuvrir,
@@ -67,6 +68,66 @@ describe('indulgences', () => {
 		const gagne = (id: string, ind: Indulgences) => enJours(indulgencesDuJour(jr, (l) => (l.id === id ? 1 : 0), new Map(), ind).gagnees);
 		expect(gagne('prog:priere-du-soir', IND) - gagne('prog:priere-du-soir', sans)).toBe(300);
 		expect(gagne('prog:priere-du-matin', IND) - gagne('prog:priere-du-matin', sans)).toBe(0);
+	});
+	it('n° 43 et 36 : le Credo latin (5 ans) et les trois actes (3 ans chacun) comptent le matin, une fois', () => {
+		const sans = { ...IND, fiches: { ...IND.fiches } };
+		delete sans.fiches['paroissien:priere-du-matin'];
+		const tout = (l: { heures?: string[] }) => l.heures?.length ?? 1;
+		const total = (ind: Indulgences) => indulgencesDuJour(jr, tout, new Map(), ind).gagnees;
+		expect(total(IND).ans - total(sans).ans).toBe(14);
+		expect(total(IND).jours).toBe(total(sans).jours);
+		// le soir, le Credo est en français, sans traduction approuvée : rien
+		expect(ficheValable(IND.fiches['paroissien:priere-du-soir'])).toBe(false);
+	});
+	it('toute l’année : une fiche latine ou italienne n’est écartée que si sa formule n’est pas dans le texte livré', () => {
+		// sans accents ni ponctuation ; « cœlum » et « cælum », « Jesum » et « Iesum » : même mot, autre graphie
+		const lettres = (t: string) => {
+			const nu = t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+			return nu
+				.toLowerCase()
+				.replace(/æ|œ|ae|oe/g, 'e')
+				.replace(/j/g, 'i')
+				.replace(/[^a-z]+/g, ' ');
+		};
+		const dit = new Map<string, string>();
+		for (const j of CALENDRIER) {
+			for (const l of journee(PROGRAMME, { jour: j, pratiques: PLAN, corps }).lignes)
+				for (const s of l.sections)
+					if (s.genre === 'texte' && s.texte && IND.fiches[s.texte]) {
+						const t = lettres(contenuDe(s, corps));
+						if (!dit.get(s.texte)?.includes(t)) dit.set(s.texte, `${dit.get(s.texte) ?? ''} ${t}`);
+					}
+		}
+		// premiers mots des concessions (Ench. 1952) dont la fiche est écartée : le texte livré est en français seulement
+		const ECARTEES: Record<string, string> = {
+			'paroissien:priere-du-soir': 'Credo in Deum',
+			'beringer:litanies-saint-joseph': 'Kyrie, eleison',
+			'beringer:litanies-sacre-coeur': 'Kyrie, eleison',
+			'paroissien:litanies-des-saints': 'Kyrie, eleison',
+			'jardin:veni-creator-spiritus': 'Veni, Creator Spiritus',
+			'jardin:te-joseph-celebrent': 'Te, Ioseph, celebrent',
+			'paroissien:te-deum': 'Te Deum laudamus'
+		};
+		expect([...dit.keys()].filter((id) => !ficheValable(IND.fiches[id])).sort()).toEqual(Object.keys(ECARTEES).sort());
+		for (const [id, debut] of Object.entries(ECARTEES)) expect(dit.get(id), id).not.toContain(lettres(debut).trim());
+		// et les formules comptées sont celles de la concession, mot pour mot (vues sur l'image)
+		expect(dit.get('paroissien:priere-du-matin')).toContain(
+			lettres(
+				'Credo in Deum, Patrem omnipotentem, Creatorem caeli et terrae. Et in Iesum Christum, Filium eius unicum, Dominum nostrum: qui conceptus est de Spiritu Sancto, natus ex Maria Virgine, passus sub Pontio Pilato, crucifixus, mortuus et sepultus; descendit ad inferos; tertia die resurrexit a mortuis; ascendit ad caelos; sedet ad dexteram Dei Patris omnipotentis; inde venturus est iudicare vivos et mortuos. Credo in Spiritum Sanctum, sanctam Ecclesiam catholicam, Sanctorum communionem, remissionem peccatorum, carnis resurrectionem, vitam aeternam. Amen'
+			)
+		);
+		// n° 36 : la formule d'un catéchisme approuvé (Catéchisme théologique complet, Lille, 1888, p. 11)
+		for (const acte of [
+			'Mon Dieu, je crois fermement tout ce que croit et enseigne votre sainte Église catholique, parce que c’est vous qui le lui avez révélé, et que vous ne pouvez ni vous tromper ni nous tromper',
+			'J’espère, ô mon Dieu, que vous me donnerez la vie éternelle et les grâces pour y arriver, par Notre-Seigneur Jésus-Christ, parce que vous l’avez promis, et que vous êtes infiniment bon, et fidèle à tenir vos promesses',
+			'Oui, mon Dieu, je vous aime de tout mon cœur, de toute mon âme, de tout mon esprit, de toutes mes forces ; je vous promets d’aimer mon prochain comme moi-même pour l’amour de vous'
+		])
+			expect(dit.get('paroissien:priere-du-matin')).toContain(lettres(acte));
+		expect(dit.get('jardin:a-saint-gabriel-archange')).toContain(
+			lettres(
+				'Deus, qui inter ceteros Angelos, ad annuntiandum incarnationis tuae mysterium, Gabrielem Archangelum elegisti ; concede propitius, ut, qui festum eius celebramus in terris, ipsius patrocinium sentiamus in caelis: qui vivis et regnas'
+			)
+		);
 	});
 	it('n° 250 : la neuvaine du premier vendredi compte, une seule fois le jour où tombe aussi celle de S. Alphonse', () => {
 		const jour = (date: string) => journee(PROGRAMME, { jour: CALENDRIER.find((j) => j.date === date)!, pratiques: PLAN, corps });

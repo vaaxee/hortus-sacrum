@@ -114,10 +114,11 @@ tibi, Pater) » et « (et te, Pater) », entre parenthèses dans le Paroissien.
 
 L'app compte maintenant ces 300 jours le soir. Elle ne les comptait pas le matin : `bilan.ts` écartait toute fiche latine sans
 traduction approuvée, même quand le texte est en latin. Le champ `formule_originale` d'une fiche dit que le texte livré est la formule
-même de la concession ; seule la fiche du Confiteor le porte.
+même de la concession.
 
-**Reste à voir** : pour la même raison, la fiche de la prière du matin (*Credo* latin, 5 ans ; actes de foi, d'espérance et de charité,
-3 ans chacun) n'est pas comptée dans le total du jour. Défaut antérieur, laissé tel quel.
+**Même défaut ailleurs : corrigé** (24 déc., branche `claude/compteur-indulgences`). Inventaire :
+`docs/audits/COMPTEUR_INDULGENCES_2026-12-24.md`. La prière du matin compte désormais 14 ans (*Credo* latin, 5 ans ; trois actes, 3 ans
+chacun).
 
 ## 4. Durée, avant et après
 
