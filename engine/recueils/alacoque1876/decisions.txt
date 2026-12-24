@@ -1,0 +1,74 @@
+Vie et œuvres de Marguerite-Marie, t. II (1876), section Ire des prières, p. 536-549 (vues 542-555).
+Méthode : chaque page lue sur l'image (pdftoppm, 130 dpi, niveaux de gris) ; couche texte archive.org
+(vieetoeuvres02alac_djvu.txt) en contrôle. Décisions :
+
+p. 537  « que je, considère » (couche texte) : l'image n'a pas de virgule → « que je considère ».
+p. 538  appel « meilleurez-moi ¹ » : note « Pour rendez-moi meilleure. » ; « soulas ² » : note « Soulagement. »
+        Notes reportées en fin de pièce, en italique, avec leurs appels ¹ ².
+p. 538-539  Le titre dit « Trente-trois salutations » ; l'édition en imprime 35 (2 p. 537, 30 p. 538, 3 p. 539).
+        Gardé tel quel ; signalé dans « usage ».
+p. 540  « vous nous offriiez, dédiiez, consacriez et immoliez » : graphies de l'édition (subjonctif), gardées.
+p. 542  appels de note dans la litanie : « (possédé du démon) ¹ » et « (mis après) ² » ; notes :
+        « La parenthèse remplace endiablé, expression surannée et qui n'offre plus le même sens. » ;
+        « Il y a prostposé. » (« prostposé » tel qu'imprimé, en italique dans l'édition) ; reportées en fin de pièce.
+        « [de vos vêtements] » : crochets de l'éditeur, gardés.
+p. 543  « une infinité d'opprobre set d'humiliations » : espace mal placé à l'impression → « d'opprobres et ».
+        « est-il possible [que] » : crochets de l'éditeur, gardés.
+p. 545  « ce qui manque [à] ¹ mon indigence » : note « Par. » ; reportée en fin de pièce.
+        « que je ne sache pas ce que suis sans vous » : tel qu'imprimé (sans « je »).
+p. 546  « [de] m'abîmer », « [¹] mettez en place » (note « Et. ») : gardés.
+p. 547, 548  « [¹] » (note « Et. ») deux fois : gardés, notes en fin de pièce.
+p. 549  « et [ce] vous en sera une grande » : crochets gardés.
+
+Doublons (7-grammes, part des mots couverts par le Petit bréviaire du Sacré-Cœur, 13e éd., Nancy 1883, déjà dans l'app
+et mis au masculin) : à la sainte Vierge 51 % (samedi) ; acte de contrition 55 % (exercice pour la messe) ;
+amende honorable 31 % ; aspirations pour la communion 62 % (exercice pour la messe, dimanche) ; consécration 16 % ;
+oraison au sacré Cœur 21 % ; trente-trois salutations 20 %. Aucune pièce entière : le Petit bréviaire en tire des
+extraits, coupés et recomposés. Les sept pièces sont gardées entières, dans la bibliothèque seulement.
+
+Masculin (décision de l'utilisateur du 22 déc. 2026, réponse « oui » à la question posée dans la PR #198) : même méthode
+que pour le Petit bréviaire (engine/recueils/breviaire_sc/masculin.py, 2 déc.). Texte imprimé gardé dans corps_source ;
+35 règles dans inserer.py (REGLES), chacune vérifiée sur le texte imprimé. Changé : ce qui désigne la personne qui prie
+(participes et adjectifs, « pécheresse » → « pécheur », « criminelle » → « criminel », « Celle que vous aimez » →
+« Celui ») et, dans les deux consécrations faites en commun, la communauté (« toutes dévouées » → « tous dévoués »,
+« filles, servantes » → « fils, serviteurs », « constantes », « soutenues »). Note de l'éditeur « Pour rendez-moi
+meilleure » → « meilleur » (glose du mot de la prière). Gardé : ce qui désigne l'âme (« languissante »), la Vierge
+(« Maîtresse et Avocate »), une chose (« la divine colère … irritée », « désordonnées distributions », « image …
+achevée »), « Époux » dit du Christ.
+
+Section II, p. 549-565 (vues 555-571) : quinze pièces, lues sur l'image (pdftoppm 130 dpi) ; couche texte
+(pdftotext page par page) comparée mot à mot à la transcription (difflib) : tous les écarts relevés sont des fautes
+de la couche texte (« môme », « pratiquera », « Aïs », « repenlance », « Chantai », « celte », « files », « tene »…).
+Décisions :
+p. 550  « Je dis les Angelus » : Angelus en italique dans l'édition, sans accent, gardé.
+p. 552-554  CONFITEOR, CREDO, SANCTUS, PATER, « A L'ÉVANGILE », « A L'ÉLÉVATION » : petites capitales de
+        l'édition ; les mots latins rendus en italique, les rubriques en intertitres (###).
+p. 553  « notre digne mère [de Chantal] » : crochets de l'éditeur, gardés. « N. S.-P. le Pape » : tel quel.
+p. 554  « tous vos bénéfices [¹] » : note « Bienfaits. », reportée en fin de pièce.
+p. 555  Oraison à Notre-Seigneur victime : EXCLUE, déjà entière dans breviaire-sc:exercice-messe (« Oraison à
+        Notre-Seigneur victime sur l'autel », 89 % des 7-grammes, écarts de détail seulement) ; sa note de l'éditeur
+        (Cant. II, 16 ; Rom. XIV, 8) part avec elle.
+p. 555-556  « Autre oraison » : titre complété par l'incipit pour être distinguable dans la bibliothèque ;
+        « dans lequel je désir mourir » (sic), gardé ; « Jesus autem tacebat ¹ » (italique) : note « Matth. XXVI, 63. ».
+p. 556  « mon épithème d'amour » : mot de l'édition, gardé.
+p. 558  « je me repends » et « répandre tout mon sang par par tous les tourments » : tels qu'imprimés, gardés.
+p. 562  « seul digne de l'amour de tous les cœurs » : « cœurs » sur l'image (la couche texte lit « cœur »).
+p. 564  « remercîments », « duquel je dépens », « Otez » : graphies de l'édition, gardées.
+p. 565  « Observations » de l'éditeur (litanies du P. de La Colombière et pièces de Languet non reproduites) : non
+        prières, non reprises.
+Masculin : 38 règles de plus dans REGLES, même principe que la section I (« sujette » → « sujet », « cette prodigue »
+→ « ce prodigue » et « fille de votre Cœur » → « fils », comme pour le Petit bréviaire ; « une bonne religieuse » →
+« un bon religieux »). Gardés : l'âme (« l'a enfantée », « âme étonnée »), la Vierge (« mon aimable maîtresse »),
+la volonté (« liée à la vôtre »), « mon divin Époux » dit du Christ, « notre digne mère [de Chantal] », la chair
+(« chair criminelle et maudite »).
+Doublons (part des mots couverts, 7-grammes) : exercice de la messe 60 % (breviaire-sc:exercice-messe), acte
+d'adoration au saint Sacrement 70 %, acte d'amour au sacré Cœur 54 %, oraison d'amour 49 %, convention 48 %, les
+autres de 14 à 38 % : aucune entière, gardées entières.
+
+Cantiques, p. 567-580 (vues 573-586) : six pièces, vers relus sur l'image. Numéros des strophes en sous-titres (###).
+Gardés au féminin tels qu'imprimés : ce sont des vers rimés (« ravie / vie », « heureuse / amoureuse ») ; pas de
+corps_source. Les deux derniers ne viennent pas des manuscrits de Paray (note p. 578, reportée dans « usage »).
+p. 571  « A tout autre qu'au pur amour. » : point de l'édition, gardé.   p. 573  « donnez-moi l'amour. » : idem.
+p. 579  « De grandenr » : coquille de l'édition, gardée ; « que de beautés ensemble » sans ponctuation : gardé.
+Notes p. 575 et 576 reportées en fin de pièce.
+p. 571  « possèdera » : graphie de l'édition (la couche texte lit « possédera »).
