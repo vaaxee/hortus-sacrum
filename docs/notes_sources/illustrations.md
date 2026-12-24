@@ -1,138 +1,238 @@
 # Illustrations livrées
 
-Données : `data/programme/illustrations.json`. Fichiers : `app/static/illustrations/`, recadrés et réduits, sans retouche ; gravures en gris.
+Données : `data/programme/illustrations.json`. Fichiers : `app/static/illustrations/`, recadrés et réduits, sans retouche. Peintures et
+enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 
 | Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
 |---|---|---|---|---|
-| `annonciation-durer` | L’Annonciation | Albrecht Dürer, v. 1503-1505 | [Cleveland Museum of Art, 1959.99.8](https://clevelandart.org/art/1959.99.8) | CC0 |
 | `annonciation-bouts` | L’Annonciation | Albert Bouts, v. 1480 | [Cleveland Museum of Art, 1942.635](https://clevelandart.org/art/1942.635) | CC0 |
 | `annonciation-heures` | L’Annonciation, livre d’heures | Flandre, Gand (?), années 1470 | [Cleveland Museum of Art, 2014.24.a](https://clevelandart.org/art/2014.24.a) | CC0 |
-| `visitation-durer` | La Visitation | Albrecht Dürer, v. 1504 | [Cleveland Museum of Art, 1959.99.9](https://clevelandart.org/art/1959.99.9) | CC0 |
 | `visitation-boucicaut` | La Visitation, livre d’heures | Maître de Boucicaut, v. 1415 | [Cleveland Museum of Art, 1953.366.1](https://clevelandart.org/art/1953.366.1) | CC0 |
-| `visitation-vrelant` | La Visitation, livre d’heures | Guillaume Vrelant, v. 1470-1480 | [Cleveland Museum of Art, 1954.140.3](https://clevelandart.org/art/1954.140.3) | CC0 |
-| `nativite-schongauer` | La Nativité | Martin Schongauer, 1470-1475 | [Cleveland Museum of Art, 1939.448](https://clevelandart.org/art/1939.448) | CC0 |
-| `nativite-david` | La Nativité | Gérard David, v. 1485-1490 | [Cleveland Museum of Art, 1958.320](https://clevelandart.org/art/1958.320) | CC0 |
 | `nativite-orquevaulx` | La Nativité, livre d’heures | Henri d’Orquevaulx, v. 1420-1430 | [Cleveland Museum of Art, 2001.75](https://clevelandart.org/art/2001.75) | CC0 |
 | `bergers-dolci` | L’Adoration des bergers | Carlo Dolci, v. 1670 | [Cleveland Museum of Art, 1968.22](https://clevelandart.org/art/1968.22) | CC0 |
-| `circoncision-durer` | La Circoncision | Albrecht Dürer, v. 1504-1505 | [Cleveland Museum of Art, 1959.99.11](https://clevelandart.org/art/1959.99.11) | CC0 |
-| `mages-durer` | L’Adoration des mages | Albrecht Dürer, v. 1501-1503 | [Cleveland Museum of Art, 1959.99.12](https://clevelandart.org/art/1959.99.12) | CC0 |
 | `mages-geertgen` | L’Adoration des mages | Gérard de Saint-Jean, années 1480 | [Cleveland Museum of Art, 1951.353](https://clevelandart.org/art/1951.353) | CC0 |
 | `mages-hoo` | L’Adoration des mages, livre d’heures | Maître de Thomas Hoo, v. 1440-1450 | [Cleveland Museum of Art, 2011.60](https://clevelandart.org/art/2011.60) | CC0 |
-| `presentation-durer` | La Présentation au Temple | Albrecht Dürer, v. 1504-1505 | [Cleveland Museum of Art, 1959.99.13](https://clevelandart.org/art/1959.99.13) | CC0 |
-| `presentation-vrelant` | La Présentation au Temple, livre d’heures | Guillaume Vrelant, v. 1470-1480 | [Cleveland Museum of Art, 1954.140.4](https://clevelandart.org/art/1954.140.4) | CC0 |
-| `recouvrement-durer` | Jésus parmi les docteurs | Albrecht Dürer, 1504-1505 | [Cleveland Museum of Art, 1922.299](https://clevelandart.org/art/1922.299) | CC0 |
-| `fuite-durer` | La Fuite en Égypte | Albrecht Dürer, v. 1503-1505 | [Cleveland Museum of Art, 1959.99.14](https://clevelandart.org/art/1959.99.14) | CC0 |
 | `fuite-psautier` | La Fuite en Égypte, psautier | Flandre, Liège (?), v. 1260 | [Cleveland Museum of Art, 1953.145.6](https://clevelandart.org/art/1953.145.6) | CC0 |
-| `famille-durer` | La Sainte Famille | Albrecht Dürer, v. 1495 | [Cleveland Museum of Art, 1989.231](https://clevelandart.org/art/1989.231) | CC0 |
 | `famille-rubens` | La Sainte Famille, avec sainte Élisabeth et saint Jean-Baptiste | Pierre Paul Rubens, v. 1615 | [Art Institute of Chicago, 1967.229](https://www.artic.edu/artworks/27310) | domaine public (CC0) |
-| `bapteme-schongauer` | Le Baptême du Christ | Martin Schongauer, v. 1480-1490 | [Cleveland Museum of Art, 1952.78](https://clevelandart.org/art/1952.78) | CC0 |
-| `transfiguration-altdorfer` | La Transfiguration | Albrecht Altdorfer, v. 1515 | [Cleveland Museum of Art, 1932.330.15](https://clevelandart.org/art/1932.330.15) | CC0 |
-| `rameaux-pencz` | L’Entrée à Jérusalem | Georg Pencz, v. 1534-1535 | [Cleveland Museum of Art, 1946.398](https://clevelandart.org/art/1946.398) | CC0 |
-| `cene-durer` | La Cène | Albrecht Dürer, 1510 | [Cleveland Museum of Art, 1926.112](https://clevelandart.org/art/1926.112) | CC0 |
-| `lavement-durer` | Le Lavement des pieds | Albrecht Dürer, v. 1509-1510 | [Cleveland Museum of Art, 1960.229](https://clevelandart.org/art/1960.229) | CC0 |
-| `agonie-schongauer` | L’Agonie au jardin des Oliviers | Martin Schongauer, v. 1480 | [Cleveland Museum of Art, 1922.91](https://clevelandart.org/art/1922.91) | CC0 |
 | `agonie-viti` | L’Agonie au jardin des Oliviers, miniature | Timoteo Viti, 1490-1500 | [Cleveland Museum of Art, 1927.161](https://clevelandart.org/art/1927.161) | CC0 |
-| `flagellation-schongauer` | La Flagellation | Martin Schongauer, v. 1480 | [Cleveland Museum of Art, 1923.276](https://clevelandart.org/art/1923.276) | CC0 |
 | `flagellation-veneziano` | La Flagellation, miniature | Lorenzo Veneziano, v. 1365-1375 | [Cleveland Museum of Art, 1950.374](https://clevelandart.org/art/1950.374) | CC0 |
-| `epines-schongauer` | Le Couronnement d’épines | Martin Schongauer, 1470-1482 | [Cleveland Museum of Art, 1922.89](https://clevelandart.org/art/1922.89) | CC0 |
-| `epines-bible` | Le Couronnement d’épines, Bible des pauvres | Bavière, v. 1410 | [Cleveland Museum of Art, 1958.255.a](https://clevelandart.org/art/1958.255.a) | CC0 |
-| `portement-durer` | Le Portement de croix | Albrecht Dürer, 1512 | [Cleveland Museum of Art, 1921.1170](https://clevelandart.org/art/1921.1170) | CC0 |
 | `portement-tarleton` | Le Portement de croix, livre d’heures | Normandie, Rouen (?), v. 1430 | [Cleveland Museum of Art, 2001.77](https://clevelandart.org/art/2001.77) | CC0 |
-| `sudarium-durer` | La sainte Face portée par deux anges | Albrecht Dürer, 1513 | [Cleveland Museum of Art, 1974.19](https://clevelandart.org/art/1974.19) | CC0 |
-| `crucifixion-schongauer` | La Crucifixion aux quatre anges | Martin Schongauer, v. 1475 | [Cleveland Museum of Art, 1947.483](https://clevelandart.org/art/1947.483) | CC0 |
 | `crucifixion-weyden` | La Crucifixion | Rogier van der Weyden, 1460 | [Cleveland Museum of Art, 1931.449](https://clevelandart.org/art/1931.449) | CC0 |
 | `crucifixion-bologna` | La Crucifixion, missel | Nicolò da Bologna, v. 1390 | [Cleveland Museum of Art, 1924.1013](https://clevelandart.org/art/1924.1013) | CC0 |
-| `homme-douleurs-schongauer` | Le Christ de douleurs entre la Vierge et saint Jean | Martin Schongauer, 1470-1475 | [Cleveland Museum of Art, 1939.67](https://clevelandart.org/art/1939.67) | CC0 |
-| `pieta-goltzius` | La Pietà | Hendrick Goltzius, 1596 | [Cleveland Museum of Art, 1926.439](https://clevelandart.org/art/1926.439) | CC0 |
 | `pieta-libri` | La Pietà, livre d’heures | Francesco dai Libri, v. 1475-1485 | [Cleveland Museum of Art, 1951.394](https://clevelandart.org/art/1951.394) | CC0 |
 | `douleurs-cornelisz` | La Vierge et saint Jean | Atelier de Jacob Cornelisz. van Oostsanen, v. 1520 | [Art Institute of Chicago, 1937.1011](https://www.artic.edu/artworks/25787) | domaine public (CC0) |
-| `tombeau-schongauer` | La Mise au tombeau | Martin Schongauer, v. 1480 | [Cleveland Museum of Art, 1925.27](https://clevelandart.org/art/1925.27) | CC0 |
-| `tombeau-bassano` | La Mise au tombeau | Leandro Bassano, v. 1580 | [Cleveland Museum of Art, 1916.806](https://clevelandart.org/art/1916.806) | CC0 |
-| `resurrection-durer` | La Résurrection | Albrecht Dürer, 1510 | [Cleveland Museum of Art, 1926.122](https://clevelandart.org/art/1926.122) | CC0 |
 | `resurrection-konig` | La Résurrection | Johann König, 1622 | [Cleveland Museum of Art, 2017.192](https://clevelandart.org/art/2017.192) | CC0 |
 | `resurrection-cherico` | La Résurrection, antiphonaire | Francesco d’Antonio del Cherico, v. 1470-1475 | [Cleveland Museum of Art, 1955.76](https://clevelandart.org/art/1955.76) | CC0 |
-| `ascension-durer` | L’Ascension | Albrecht Dürer, 1509-1511 | [Cleveland Museum of Art, 1962.392](https://clevelandart.org/art/1962.392) | CC0 |
 | `ascension-orquevaulx` | L’Ascension, livre d’heures | Henri d’Orquevaulx, v. 1420-1430 | [Cleveland Museum of Art, 2001.76](https://clevelandart.org/art/2001.76) | CC0 |
-| `pentecote-campagnola` | La Descente du Saint-Esprit | Domenico Campagnola, 1518 | [Cleveland Museum of Art, 1924.215](https://clevelandart.org/art/1924.215) | CC0 |
 | `pentecote-poyet` | La Pentecôte, livre d’heures | Jean Poyet, v. 1500 | [Cleveland Museum of Art, 1924.426](https://clevelandart.org/art/1924.426) | CC0 |
 | `pentecote-psautier` | La Pentecôte, psautier | Flandre, Liège (?), v. 1260 | [Cleveland Museum of Art, 1953.145.3](https://clevelandart.org/art/1953.145.3) | CC0 |
-| `assomption-durer` | L’Assomption et le Couronnement de la Vierge | Albrecht Dürer, 1510 | [Cleveland Museum of Art, 1959.99.19](https://clevelandart.org/art/1959.99.19) | CC0 |
-| `assomption-valdes` | L’Assomption de la Vierge | Juan de Valdés Leal, v. 1670-1672 | [Cleveland Museum of Art, 1987.7](https://clevelandart.org/art/1987.7) | CC0 |
-| `dormition-schongauer` | La Mort de la Vierge | Martin Schongauer, 1470-1475 | [Cleveland Museum of Art, 1956.744](https://clevelandart.org/art/1956.744) | CC0 |
 | `dormition-heiligenkreuz` | La Mort de la Vierge | Maître de Heiligenkreuz, v. 1400 | [Cleveland Museum of Art, 1936.496](https://clevelandart.org/art/1936.496) | CC0 |
 | `couronnement-angelico` | Le Couronnement de la Vierge | Fra Angelico, années 1420 | [Cleveland Museum of Art, 1944.79](https://clevelandart.org/art/1944.79) | CC0 |
-| `couronnement-vrelant` | Le Couronnement de la Vierge, livre d’heures | Guillaume Vrelant, v. 1470-1480 | [Cleveland Museum of Art, 1954.140.2](https://clevelandart.org/art/1954.140.2) | CC0 |
 | `immaculee-murillo` | L’Immaculée Conception | Bartolomé Esteban Murillo, v. 1680 | [Cleveland Museum of Art, 1959.189](https://clevelandart.org/art/1959.189) | CC0 |
-| `vierge-schongauer` | La Vierge à l’Enfant | Martin Schongauer, v. 1475 | [Cleveland Museum of Art, 1924.224](https://clevelandart.org/art/1924.224) | CC0 |
 | `vierge-lippi` | La Vierge et l’Enfant avec des anges | Fra Filippo Lippi, v. 1460 | [Cleveland Museum of Art, 1916.802](https://clevelandart.org/art/1916.802) | CC0 |
-| `vierge-vrelant` | La Vierge à l’Enfant, livre d’heures | Guillaume Vrelant, v. 1470-1480 | [Cleveland Museum of Art, 1954.140.5](https://clevelandart.org/art/1954.140.5) | CC0 |
-| `rosaire-canuti` | Notre-Dame du Rosaire | Domenico Maria Canuti, 1645-1684 | [Cleveland Museum of Art, 1973.112](https://clevelandart.org/art/1973.112) | CC0 |
-| `naissance-vierge-durer` | La Naissance de la Vierge | Albrecht Dürer, v. 1503-1504 | [Cleveland Museum of Art, 1959.99.5](https://clevelandart.org/art/1959.99.5) | CC0 |
-| `presentation-vierge-durer` | La Présentation de la Vierge au Temple | Albrecht Dürer, v. 1502-1503 | [Cleveland Museum of Art, 1959.99.6](https://clevelandart.org/art/1959.99.6) | CC0 |
-| `joachim-durer` | Saint Joachim et l’ange | Albrecht Dürer, v. 1504 | [Cleveland Museum of Art, 1959.99.3](https://clevelandart.org/art/1959.99.3) | CC0 |
-| `porte-doree-durer` | Saint Joachim et sainte Anne à la Porte dorée | Albrecht Dürer, 1504 | [Cleveland Museum of Art, 1959.99.4](https://clevelandart.org/art/1959.99.4) | CC0 |
-| `anne-wechtlin` | Sainte Anne, la Vierge et l’Enfant | Hans Wechtlin, v. 1505 | [Cleveland Museum of Art, 1971.10](https://clevelandart.org/art/1971.10) | CC0 |
-| `trinite-durer` | La Sainte Trinité | Albrecht Dürer, 1511 | [Cleveland Museum of Art, 1926.106](https://clevelandart.org/art/1926.106) | CC0 |
 | `trinite-girardin` | La Sainte Trinité | Laurent Girardin, v. 1460 | [Cleveland Museum of Art, 1960.79](https://clevelandart.org/art/1960.79) | CC0 |
 | `trinite-boheme` | La Sainte Trinité, antiphonaire | Bohême, Prague, v. 1410 | [Cleveland Museum of Art, 1949.537](https://clevelandart.org/art/1949.537) | CC0 |
-| `joseph-durer` | Le Mariage de la Vierge et de saint Joseph | Albrecht Dürer, 1504-1505 | [Cleveland Museum of Art, 1922.290](https://clevelandart.org/art/1922.290) | CC0 |
-| `agneau-durer` | L’Adoration de l’Agneau | Albrecht Dürer, 1511 | [Cleveland Museum of Art, 1922.94.8](https://clevelandart.org/art/1922.94.8) | CC0 |
 | `majeste-peterborough` | Le Christ en majesté, psautier | Angleterre, abbaye de Peterborough (?), v. 1235 | [Cleveland Museum of Art, 1945.132](https://clevelandart.org/art/1945.132) | CC0 |
 | `jugement-guillebert` | Le Jugement dernier, livre d’heures | Maître de Guillebert de Mets, années 1430 | [Cleveland Museum of Art, 1999.130](https://clevelandart.org/art/1999.130) | CC0 |
-| `purgatoire-allemagne` | Le Purgatoire | Allemagne, XVe siècle | [Cleveland Museum of Art, 1923.266](https://clevelandart.org/art/1923.266) | CC0 |
 | `messe-gregoire-baldung` | La Messe de saint Grégoire | Hans Baldung, 1511 | [Cleveland Museum of Art, 1952.112](https://clevelandart.org/art/1952.112) | CC0 |
-| `michel-durer` | Saint Michel combattant le dragon | Albrecht Dürer, 1511 | [Cleveland Museum of Art, 1922.94.13](https://clevelandart.org/art/1922.94.13) | CC0 |
 | `raphael-botticini` | La Vierge à l’Enfant, avec Tobie et l’archange Raphaël | Francesco Botticini, v. 1470 | [Cleveland Museum of Art, 1916.789](https://clevelandart.org/art/1916.789) | CC0 |
-| `innocents-altdorfer` | Le Massacre des Innocents | Albrecht Altdorfer, 1511 | [Cleveland Museum of Art, 1932.315](https://clevelandart.org/art/1932.315) | CC0 |
-| `jean-baptiste-campagnola` | Saint Jean-Baptiste | Giulio Campagnola, v. 1505 | [Cleveland Museum of Art, 1934.247](https://clevelandart.org/art/1934.247) | CC0 |
 | `jean-baptiste-campin` | Saint Jean-Baptiste | Robert Campin, v. 1410 | [Cleveland Museum of Art, 1966.238](https://clevelandart.org/art/1966.238) | CC0 |
-| `pierre-beccafumi` | Saint Pierre | Domenico Beccafumi, v. 1547 | [Cleveland Museum of Art, 2002.9](https://clevelandart.org/art/2002.9) | CC0 |
 | `pierre-andre-graduel` | Saint Pierre et saint André, graduel | Maître d’Isaac et d’Ésaü, v. 1320-1340 | [Cleveland Museum of Art, 1952.87](https://clevelandart.org/art/1952.87) | CC0 |
-| `andre-reni` | Le Martyre de saint André | Guido Reni, XVIIe siècle | [Cleveland Museum of Art, 1916.784](https://clevelandart.org/art/1916.784) | CC0 |
-| `paul-baldung` | La Conversion de saint Paul | Hans Baldung, v. 1515-1517 | [Cleveland Museum of Art, 1930.540](https://clevelandart.org/art/1930.540) | CC0 |
-| `jean-schongauer` | Saint Jean à Patmos | Martin Schongauer, 1475-1480 | [Cleveland Museum of Art, 1952.36](https://clevelandart.org/art/1952.36) | CC0 |
 | `jean-hey` | Saint Jean l’Évangéliste, fragment d’un Portement de croix | Jean Hey, v. 1500 | [Art Institute of Chicago, 1937.1000](https://www.artic.edu/artworks/25749) | domaine public (CC0) |
-| `jacques-maitre-fp` | Saint Jacques le Majeur | Maître F. P., s. d. | [Art Institute of Chicago, 1887.316](https://www.artic.edu/artworks/42) | domaine public (CC0) |
 | `jacques-heures` | Saint Jacques le Majeur, livre d’heures | Maître aux rinceaux d’or, v. 1440-1450 | [Cleveland Museum of Art, 2011.59](https://clevelandart.org/art/2011.59) | CC0 |
-| `thomas-beham` | Saint Thomas | Hans Sebald Beham, 1545-1546 | [Cleveland Museum of Art, 1987.114](https://clevelandart.org/art/1987.114) | CC0 |
-| `barthelemy-beham` | Saint Barthélemy | Hans Sebald Beham, 1545-1546 | [Cleveland Museum of Art, 1987.113](https://clevelandart.org/art/1987.113) | CC0 |
 | `barthelemy-heures` | Saint Barthélemy, livre d’heures | Flandre, Bruges (?), v. 1440-1460 | [Cleveland Museum of Art, 2006.11](https://clevelandart.org/art/2006.11) | CC0 |
 | `matthieu-byzance` | Saint Matthieu, lectionnaire | Constantinople, 1057-1063 | [Cleveland Museum of Art, 1942.1512](https://clevelandart.org/art/1942.1512) | CC0 |
-| `marc-lion-schongauer` | Le Lion de saint Marc | Martin Schongauer, v. 1490 | [Art Institute of Chicago, 1944.169](https://www.artic.edu/artworks/50155) | domaine public (CC0) |
-| `luc-leyden` | Saint Luc | Lucas de Leyde, v. 1508 | [Cleveland Museum of Art, 1930.529](https://clevelandart.org/art/1930.529) | CC0 |
 | `luc-byzance` | Saint Luc, lectionnaire | Constantinople, 1057-1063 | [Cleveland Museum of Art, 1942.1511](https://clevelandart.org/art/1942.1511) | CC0 |
 | `etienne-bologna` | La Lapidation de saint Étienne, antiphonaire | Nicolò da Bologna, v. 1370-1372 | [Cleveland Museum of Art, 1951.446](https://clevelandart.org/art/1951.446) | CC0 |
-| `etienne-tiepolo` | Le Martyre de saint Étienne | Giovanni Domenico Tiepolo, années 1750 | [Cleveland Museum of Art, 1923.236](https://clevelandart.org/art/1923.236) | CC0 |
-| `laurent-raimondi` | Le Martyre de saint Laurent | Marcantonio Raimondi, v. 1520-1525 | [Art Institute of Chicago, 1935.136](https://www.artic.edu/artworks/21369) | domaine public (CC0) |
-| `sebastien-modena` | Saint Sébastien | Nicoletto da Modena, v. 1500-1510 | [Art Institute of Chicago, 1956.1046](https://www.artic.edu/artworks/4379) | domaine public (CC0) |
-| `georges-durer` | Saint Georges et le dragon | Albrecht Dürer, années 1500 | [Cleveland Museum of Art, 1922.248](https://clevelandart.org/art/1922.248) | CC0 |
-| `georges-martorell` | Saint Georges et le dragon | Bernat Martorell, 1434-1435 | [Art Institute of Chicago, 1933.786](https://www.artic.edu/artworks/15468) | domaine public (CC0) |
-| `martin-schongauer` | Saint Martin | Martin Schongauer, 1485-1490 | [Cleveland Museum of Art, 1924.509](https://clevelandart.org/art/1924.509) | CC0 |
 | `martin-greco` | Saint Martin et le pauvre | Le Greco, v. 1597-1600 | [Art Institute of Chicago, 1949.1093](https://www.artic.edu/artworks/67362) | domaine public (CC0) |
-| `nicolas-crivelli` | Saint Nicolas de Bari | Carlo Crivelli, 1472 | [Cleveland Museum of Art, 1952.111](https://clevelandart.org/art/1952.111) | CC0 |
 | `antoine-lippi` | Saint Antoine, abbé | Fra Filippo Lippi, 1458 | [Cleveland Museum of Art, 1964.150.2](https://clevelandart.org/art/1964.150.2) | CC0 |
-| `jerome-durer` | Saint Jérôme pénitent | Albrecht Dürer, v. 1497 | [Cleveland Museum of Art, 1966.175](https://clevelandart.org/art/1966.175) | CC0 |
-| `jerome-ribera` | Saint Jérôme | Jusepe de Ribera, v. 1638-1640 | [Cleveland Museum of Art, 1961.219](https://clevelandart.org/art/1961.219) | CC0 |
-| `augustin-nuremberg` | Saint Augustin et l’enfant au bord de la mer | Maître de la Passion de Nuremberg, v. 1465-1469 | [Cleveland Museum of Art, 1984.55](https://clevelandart.org/art/1984.55) | CC0 |
 | `augustin-murano` | Saint Augustin, graduel | Maître du graduel de Murano, v. 1420 | [Cleveland Museum of Art, 1954.257](https://clevelandart.org/art/1954.257) | CC0 |
 | `ambroise-goya` | Saint Ambroise | Francisco de Goya, v. 1796-1799 | [Cleveland Museum of Art, 1969.23](https://clevelandart.org/art/1969.23) | CC0 |
 | `gregoire-bologne` | Saint Grégoire, livre de chœur | Bologne (?), v. 1300 | [Cleveland Museum of Art, 1924.1010](https://clevelandart.org/art/1924.1010) | CC0 |
-| `bernard-vellert` | La Vision de saint Bernard | Dirk Vellert, 1524 | [Cleveland Museum of Art, 1947.118](https://clevelandart.org/art/1947.118) | CC0 |
-| `francois-mellan` | Saint François | Claude Mellan, 1638 | [Cleveland Museum of Art, 2023.159](https://clevelandart.org/art/2023.159) | CC0 |
-| `francois-rubens` | Saint François | Pierre Paul Rubens, v. 1615 | [Art Institute of Chicago, 1983.372](https://www.artic.edu/artworks/100342) | domaine public (CC0) |
-| `dominique-leyden` | Saint Dominique | Lucas de Leyde, v. 1514 | [Art Institute of Chicago, 1920.2311](https://www.artic.edu/artworks/148691) | domaine public (CC0) |
-| `xavier-bolswert` | La Vierge à l’Enfant apparaissant à saint François-Xavier | Schelte a Bolswert, 1610-1659 | [Art Institute of Chicago, 2014.1157](https://www.artic.edu/artworks/223265) | domaine public (CC0) |
 | `louis-gonzague-stern` | La Vierge à l’Enfant apparaissant à saint Louis de Gonzague | Veronica Stern, v. 1750 | [Art Institute of Chicago, 1975.588](https://www.artic.edu/artworks/49439) | domaine public (CC0) |
-| `eustache-durer` | Saint Eustache | Albrecht Dürer, v. 1501 | [Cleveland Museum of Art, 1958.109](https://clevelandart.org/art/1958.109) | CC0 |
-| `madeleine-cort` | Le Christ apparaît à sainte Marie-Madeleine | Cornelis Cort, 1567 | [Cleveland Museum of Art, 1979.131](https://clevelandart.org/art/1979.131) | CC0 |
 | `madeleine-vouet` | Sainte Marie-Madeleine | Simon Vouet, v. 1630 | [Cleveland Museum of Art, 1988.108](https://clevelandart.org/art/1988.108) | CC0 |
-| `catherine-durer` | Le Martyre de sainte Catherine d’Alexandrie | Albrecht Dürer, v. 1497 | [Cleveland Museum of Art, 1928.635](https://clevelandart.org/art/1928.635) | CC0 |
 | `catherine-saint-sang` | Sainte Catherine | Maître du Saint-Sang, v. 1520 | [Cleveland Museum of Art, 1942.633.1](https://clevelandart.org/art/1942.633.1) | CC0 |
-| `catherine-sienne-paolo` | Sainte Catherine de Sienne et le mendiant | Giovanni di Paolo, années 1460 | [Cleveland Museum of Art, 1966.3](https://clevelandart.org/art/1966.3) | CC0 |
-| `lucie-bellange` | Le Martyre de sainte Lucie | Jacques Bellange, v. 1613-1616 | [Cleveland Museum of Art, 1950.214](https://clevelandart.org/art/1950.214) | CC0 |
 | `lucie-vergos` | Sainte Lucie | Atelier des Vergós, v. 1500 | [Art Institute of Chicago, 1970.1023](https://www.artic.edu/artworks/35226) | domaine public (CC0) |
 | `agathe-vergos` | Sainte Agathe | Atelier des Vergós, v. 1500 | [Art Institute of Chicago, 1970.1024](https://www.artic.edu/artworks/35229) | domaine public (CC0) |
-| `cecile-trento` | Sainte Cécile | Antonio da Trento, v. 1530 | [Art Institute of Chicago, 1957.341](https://www.artic.edu/artworks/6117) | domaine public (CC0) |
-| `christophe-schongauer` | Saint Christophe | Martin Schongauer, 1475-1480 | [Cleveland Museum of Art, 1930.574](https://clevelandart.org/art/1930.574) | CC0 |
-| `barbe-cranach` | Sainte Barbe | Lucas Cranach l’Ancien, 1487-1553 | [Cleveland Museum of Art, 1925.1287](https://clevelandart.org/art/1925.1287) | CC0 |
-| `croix-tintoret` | Sainte Hélène éprouvant la vraie Croix | Le Tintoret, v. 1545 | [Art Institute of Chicago, 1932.44](https://www.artic.edu/artworks/10509) | domaine public (CC0) |
+| `annonciation-eyck` | L’Annonciation | Jan van Eyck, v. 1434-1436 | [National Gallery of Art, Washington, 1937.1.39](https://www.nga.gov/collection/art-object-page.46.html) | CC0 |
+| `annonciation-masolino` | L’Annonciation | Masolino da Panicale, v. 1423-1424 | [National Gallery of Art, Washington, 1937.1.16](https://www.nga.gov/collection/art-object-page.18.html) | CC0 |
+| `annonciation-carnevale` | L’Annonciation | Fra Carnevale, v. 1445-1450 | [National Gallery of Art, Washington, 1939.1.218](https://www.nga.gov/collection/art-object-page.359.html) | CC0 |
+| `annonciation-flandes` | L’Annonciation | Jean de Flandre, v. 1508-1519 | [National Gallery of Art, Washington, 1961.9.22](https://www.nga.gov/collection/art-object-page.46121.html) | CC0 |
+| `annonciation-fra-lippi` | L’Annonciation | Fra Filippo Lippi, v. 1435-1440 | [National Gallery of Art, Washington, 1943.4.35](https://www.nga.gov/collection/art-object-page.12133.html) | CC0 |
+| `visitation-cosimo` | La Visitation, avec saint Nicolas et saint Antoine abbé | Piero di Cosimo, v. 1489-1490 | [National Gallery of Art, Washington, 1939.1.361](https://www.nga.gov/collection/art-object-page.505.html) | CC0 |
+| `visitation-chicago` | La Visitation, livre d’heures | France, Paris ou Bretagne (?), années 1440 | [Art Institute of Chicago, RX20769/1963](https://www.artic.edu/artworks/151849) | domaine public (CC0) |
+| `visitation-orquevaulx` | La Visitation, livre d’heures | Henri d’Orquevaulx, v. 1420 | [Cleveland Museum of Art, 2003.172](https://clevelandart.org/art/2003.172) | CC0 |
+| `nativite-christus` | La Nativité | Petrus Christus, v. 1450 | [National Gallery of Art, Washington, 1937.1.40](https://www.nga.gov/collection/art-object-page.47.html) | CC0 |
+| `nativite-lotto` | La Nativité | Lorenzo Lotto, 1523 | [National Gallery of Art, Washington, 1939.1.288](https://www.nga.gov/collection/art-object-page.431.html) | CC0 |
+| `nativite-flandes` | La Nativité | Jean de Flandre, v. 1508-1519 | [National Gallery of Art, Washington, 1961.9.23](https://www.nga.gov/collection/art-object-page.46122.html) | CC0 |
+| `nativite-martini` | La Nativité, avec Dieu le Père entouré d’anges | Francesco di Giorgio Martini, v. 1470 | [National Gallery of Art, Washington, 1952.5.8.combined](https://www.nga.gov/collection/art-object-page.154657.html) | CC0 |
+| `nativite-imola` | La Nativité, avec six dominicains | Maître d’Imola, 1265-1274 | [National Gallery of Art, Washington, 1946.21.12](https://www.nga.gov/collection/art-object-page.33268.html) | CC0 |
+| `mages-benvenuto` | L’Adoration des Mages | Benvenuto di Giovanni, v. 1470-1475 | [National Gallery of Art, Washington, 1937.1.10](https://www.nga.gov/collection/art-object-page.12.html) | CC0 |
+| `mages-botticelli` | L’Adoration des Mages | Sandro Botticelli, v. 1478-1482 | [National Gallery of Art, Washington, 1937.1.22](https://www.nga.gov/collection/art-object-page.24.html) | CC0 |
+| `mages-flandes` | L’Adoration des Mages | Jean de Flandre, v. 1508-1519 | [National Gallery of Art, Washington, 1961.9.24](https://www.nga.gov/collection/art-object-page.46123.html) | CC0 |
+| `mages-angelico` | L’Adoration des Mages | Fra Angelico et Fra Filippo Lippi, v. 1440-1460 | [National Gallery of Art, Washington, 1952.2.2](https://www.nga.gov/collection/art-object-page.41581.html) | CC0 |
+| `circoncision-noh` | La Circoncision, livre de prières | Atelier de Valentin Noh, v. 1470-1480 | [J. Paul Getty Museum, Los Angeles, 87.ML.60.83v](https://www.getty.edu/art/collection/object/105TDA) | CC0 |
+| `circoncision-heures` | La Circoncision, livre d’heures | Flandre, après 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.105.45](https://www.getty.edu/art/collection/object/105VQ0) | CC0 |
+| `presentation-prado` | La Présentation au Temple | Maître de l’Adoration des Mages du Prado, v. 1470-1480 | [National Gallery of Art, Washington, 1961.9.28](https://www.nga.gov/collection/art-object-page.46127.html) | CC0 |
+| `fuite-butinone` | La Fuite en Égypte | Bernardino Butinone, v. 1485 | [Art Institute of Chicago, 1933.1003](https://www.artic.edu/artworks/16134) | domaine public (CC0) |
+| `repos-poerson` | Le Repos pendant la fuite en Égypte | Charles Poërson, v. 1640 | [Cleveland Museum of Art, 1973.32](https://clevelandart.org/art/1973.32) | CC0 |
+| `recouvrement-rois` | Le Christ parmi les docteurs | Maître des Rois catholiques, v. 1495-1497 | [National Gallery of Art, Washington, 1952.5.43](https://www.nga.gov/collection/art-object-page.41656.html) | CC0 |
+| `recouvrement-orley` | Le Christ parmi les docteurs | Bernard van Orley, v. 1513 | [National Gallery of Art, Washington, 1952.5.47.a](https://www.nga.gov/collection/art-object-page.41661.html) | CC0 |
+| `recouvrement-angleterre` | L’Enfant Jésus retrouvé au Temple, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.49v](https://www.getty.edu/art/collection/object/109DM9) | CC0 |
+| `famille-giorgione` | La Sainte Famille | Giorgione, v. 1500 | [National Gallery of Art, Washington, 1952.2.8](https://www.nga.gov/collection/art-object-page.41590.html) | CC0 |
+| `famille-greco` | La Sainte Famille, avec sainte Anne et le petit saint Jean-Baptiste | Le Greco, v. 1595-1600 | [National Gallery of Art, Washington, 1959.9.4](https://www.nga.gov/collection/art-object-page.45889.html) | CC0 |
+| `famille-cleve` | La Sainte Famille | Atelier de Joos van Cleve, v. 1525 | [Art Institute of Chicago, 1933.1038](https://www.artic.edu/artworks/16253) | domaine public (CC0) |
+| `bapteme-bordone` | Le Baptême du Christ | Paris Bordone, v. 1535-1540 | [National Gallery of Art, Washington, 1942.9.5](https://www.nga.gov/collection/art-object-page.1142.html) | CC0 |
+| `bapteme-flandes` | Le Baptême du Christ | Jean de Flandre, v. 1508-1519 | [National Gallery of Art, Washington, 1961.9.25](https://www.nga.gov/collection/art-object-page.46124.html) | CC0 |
+| `bapteme-bening` | Le Baptême du Christ, livre de prières | Simon Bening, v. 1525-1530 | [J. Paul Getty Museum, Los Angeles, 83.ML.115.58v](https://www.getty.edu/art/collection/object/103S8D) | CC0 |
+| `transfiguration-byzance` | La Transfiguration, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.45v](https://www.getty.edu/art/collection/object/103S26) | CC0 |
+| `rameaux-benedictionnaire` | L’Entrée à Jérusalem, bénédictionnaire | Allemagne, art ottonien, v. 1030-1040 | [J. Paul Getty Museum, Los Angeles, 83.MI.90.36](https://www.getty.edu/art/collection/object/103S5C) | CC0 |
+| `cene-thuison` | La Cène, retable de la chartreuse de Thuison-lès-Abbeville | Picardie, v. 1495 | [Art Institute of Chicago, 1933.1056](https://www.artic.edu/artworks/16312) | domaine public (CC0) |
+| `cene-bening` | La Cène, livre de prières | Simon Bening, v. 1525-1530 | [J. Paul Getty Museum, Los Angeles, 83.ML.115.83v](https://www.getty.edu/art/collection/object/103S8F) | CC0 |
+| `cene-crivelli` | La Cène, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.162v](https://www.getty.edu/art/collection/object/103S73) | CC0 |
+| `cene-lathem` | La Cène, livre de prières | Lieven van Lathem, 1469 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.23v](https://www.getty.edu/art/collection/object/105T09) | CC0 |
+| `adoration-vrelant` | L’Adoration de l’Eucharistie, livre d’heures | Guillaume Vrelant, v. 1460-1465 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.144](https://www.getty.edu/art/collection/object/103S6S) | CC0 |
+| `messe-gregoire-vrelant` | La Messe de saint Grégoire, livre d’heures | Guillaume Vrelant ou son atelier, 1460-1470 | [Art Institute of Chicago, 1984.1524](https://www.artic.edu/artworks/103419) | domaine public (CC0) |
+| `messe-gregoire-horenbout` | La Messe de saint Grégoire, livre d’heures | Atelier de Gérard Horenbout, v. 1500 | [J. Paul Getty Museum, Los Angeles, 83.ML.113.102v](https://www.getty.edu/art/collection/object/105VVG) | CC0 |
+| `agonie-benvenuto` | L’Agonie au jardin | Benvenuto di Giovanni, v. 1491 | [National Gallery of Art, Washington, 1939.1.318](https://www.nga.gov/collection/art-object-page.460.html) | CC0 |
+| `agonie-vanni` | L’Agonie au jardin | Andrea Vanni, années 1380 | [National Gallery of Art, Washington, 2014.79.711.a](https://www.nga.gov/collection/art-object-page.198423.html) | CC0 |
+| `flagellation-bachiacca` | La Flagellation du Christ | Bachiacca, v. 1512-1515 | [National Gallery of Art, Washington, 1952.5.81](https://www.nga.gov/collection/art-object-page.41696.html) | CC0 |
+| `epines-styrie` | Le Couronnement d’épines | Autriche, Styrie, v. 1400 | [Cleveland Museum of Art, 1945.115.b](https://clevelandart.org/art/1945.115.b) | CC0 |
+| `portement-benvenuto` | Le Christ portant sa croix | Benvenuto di Giovanni, v. 1491 | [National Gallery of Art, Washington, 1952.5.52](https://www.nga.gov/collection/art-object-page.41667.html) | CC0 |
+| `portement-piombo` | Le Christ portant sa croix | Sebastiano del Piombo, v. 1515-1517 | [Art Institute of Chicago, 2016.15](https://www.artic.edu/artworks/234781) | domaine public (CC0) |
+| `portement-bretagne` | Le Christ portant sa croix, livre d’heures | France, Bretagne (?), v. 1410-1420 | [Cleveland Museum of Art, 1999.127](https://clevelandart.org/art/1999.127) | CC0 |
+| `face-calvaire` | La montée au Calvaire et sainte Véronique au voile, livre d’heures | Maître de Jacques IV d’Écosse, v. 1510-1520 | [J. Paul Getty Museum, Los Angeles, 83.ML.114.8v](https://www.getty.edu/art/collection/object/105VVW) | CC0 |
+| `face-fetti` | Le Voile de Véronique | Domenico Fetti, v. 1618-1622 | [National Gallery of Art, Washington, 1952.5.7](https://www.nga.gov/collection/art-object-page.41617.html) | CC0 |
+| `face-memling` | Sainte Véronique | Hans Memling, v. 1470-1475 | [National Gallery of Art, Washington, 1952.5.46.a](https://www.nga.gov/collection/art-object-page.41659.html) | CC0 |
+| `face-lathem` | Sainte Véronique, livre de prières | Lieven van Lathem, v. 1471 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.2](https://www.getty.edu/art/collection/object/105SZZ) | CC0 |
+| `face-mets` | Sainte Véronique montrant le Suaire, livre d’heures | Maître de Guillebert de Mets, v. 1450-1455 | [J. Paul Getty Museum, Los Angeles, 84.ML.67.13v](https://www.getty.edu/art/collection/object/103S18) | CC0 |
+| `crucifixion-benvenuto` | La Crucifixion | Benvenuto di Giovanni, v. 1491 | [National Gallery of Art, Washington, 1952.5.53](https://www.nga.gov/collection/art-object-page.41668.html) | CC0 |
+| `crucifixion-cologne` | La Crucifixion | Maître de sainte Véronique, v. 1400-1410 | [National Gallery of Art, Washington, 1961.9.29](https://www.nga.gov/collection/art-object-page.46128.html) | CC0 |
+| `crucifixion-paolo` | La Crucifixion | Paolo Veneziano, v. 1340-1345 | [National Gallery of Art, Washington, 1939.1.143](https://www.nga.gov/collection/art-object-page.284.html) | CC0 |
+| `crucifixion-france` | La Crucifixion | France, v. 1290-1295 | [National Gallery of Art, Washington, 1949.5.84](https://www.nga.gov/collection/art-object-page.36525.html) | CC0 |
+| `pieta-lippi` | Le Christ mort pleuré par Nicodème et deux anges | Filippino Lippi, v. 1500 | [National Gallery of Art, Washington, 1952.5.86](https://www.nga.gov/collection/art-object-page.41701.html) | CC0 |
+| `deploration-solario` | La Déploration du Christ | Andrea Solario, v. 1505-1507 | [National Gallery of Art, Washington, 1961.9.40](https://www.nga.gov/collection/art-object-page.46139.html) | CC0 |
+| `deploration-clovio` | La Déploration du Christ | Giulio Clovio, v. 1550 | [National Gallery of Art, Washington, 2006.111.1](https://www.nga.gov/collection/art-object-page.121047.html) | CC0 |
+| `tombeau-angelico` | La Mise au tombeau | Attribué à Fra Angelico, v. 1450 | [National Gallery of Art, Washington, 1939.1.260](https://www.nga.gov/collection/art-object-page.401.html) | CC0 |
+| `sacre-coeur-bening` | L’Adoration des cinq plaies, livre de prières | Simon Bening, v. 1525-1530 | [J. Paul Getty Museum, Los Angeles, 83.ML.115.335v](https://www.getty.edu/art/collection/object/103S9A) | CC0 |
+| `plaies-bening` | Le Christ montrant ses plaies, livre de prières | Simon Bening, v. 1525-1530 | [J. Paul Getty Museum, Los Angeles, 83.ML.115.202v](https://www.getty.edu/art/collection/object/103S92) | CC0 |
+| `resurrection-bergognone` | Le Christ ressuscité | Bergognone, v. 1490 | [National Gallery of Art, Washington, 1952.5.1](https://www.nga.gov/collection/art-object-page.41611.html) | CC0 |
+| `resurrection-benvenuto` | La Résurrection | Benvenuto di Giovanni, v. 1491 | [National Gallery of Art, Washington, 1952.5.55](https://www.nga.gov/collection/art-object-page.41670.html) | CC0 |
+| `resurrection-bening` | La Résurrection | Simon Bening, v. 1530 | [National Gallery of Art, Washington, 1964.8.12](https://www.nga.gov/collection/art-object-page.47220.html) | CC0 |
+| `ascension-koerbecke` | L’Ascension | Johann Koerbecke, 1456-1457 | [National Gallery of Art, Washington, 1959.9.5](https://www.nga.gov/collection/art-object-page.45890.html) | CC0 |
+| `ascension-thuison` | L’Ascension, retable de la chartreuse de Thuison-lès-Abbeville | Picardie, v. 1495 | [Art Institute of Chicago, 1933.1057](https://www.artic.edu/artworks/16313) | domaine public (CC0) |
+| `pentecote-thuison` | La Pentecôte, retable de la chartreuse de Thuison-lès-Abbeville | Picardie, v. 1495 | [Art Institute of Chicago, 1933.1058](https://www.artic.edu/artworks/16316) | domaine public (CC0) |
+| `pentecote-orley` | La Pentecôte | Atelier de Bernard van Orley, v. 1520 | [Art Institute of Chicago, 1972.1136](https://www.artic.edu/artworks/41217) | domaine public (CC0) |
+| `pentecote-allemagne` | La Pentecôte | Allemagne, milieu du XIIIe siècle | [National Gallery of Art, Washington, 1961.17.4](https://www.nga.gov/collection/art-object-page.46308.html) | CC0 |
+| `pentecote-noh` | La Pentecôte, livre de prières | Atelier de Valentin Noh, v. 1470-1480 | [J. Paul Getty Museum, Los Angeles, 87.ML.60.180](https://www.getty.edu/art/collection/object/105TDM) | CC0 |
+| `assomption-fei` | L’Assomption de la Vierge | Paolo di Giovanni Fei, v. 1400-1405 | [National Gallery of Art, Washington, 1961.9.71](https://www.nga.gov/collection/art-object-page.46170.html) | CC0 |
+| `assomption-sittow` | L’Assomption de la Vierge | Michel Sittow, v. 1500 | [National Gallery of Art, Washington, 1965.1.1](https://www.nga.gov/collection/art-object-page.50280.html) | CC0 |
+| `assomption-poussin` | L’Assomption de la Vierge | Nicolas Poussin, v. 1630-1632 | [National Gallery of Art, Washington, 1963.5.1](https://www.nga.gov/collection/art-object-page.46470.html) | CC0 |
+| `dormition-josue` | La Mort de la Vierge | Attribué au Maître de Josué, v. 1410 | [National Gallery of Art, Washington, 1951.10.1](https://www.nga.gov/collection/art-object-page.39792.html) | CC0 |
+| `couronnement-washington` | Le Couronnement de la Vierge | Maître du Couronnement de Washington, 1324 | [National Gallery of Art, Washington, 1952.5.87](https://www.nga.gov/collection/art-object-page.41702.html) | CC0 |
+| `couronnement-boheme` | Le Christ et la Vierge en gloire | Bohême, v. 1410-1420 | [National Gallery of Art, Washington, 1964.8.10](https://www.nga.gov/collection/art-object-page.47218.html) | CC0 |
+| `couronnement-olivetain` | Le Couronnement de la Vierge, avec la Trinité et les saints | Maître olivétain, v. 1440 | [National Gallery of Art, Washington, 1950.17.2](https://www.nga.gov/collection/art-object-page.39233.html) | CC0 |
+| `toussaint-dominicain` | Le Christ et la Vierge en gloire avec quarante saints | Maître des Effigies dominicaines, v. 1340 | [National Gallery of Art, Washington, 1959.16.2](https://www.nga.gov/collection/art-object-page.45988.html) | CC0 |
+| `toussaint-boucicaut` | Tous les saints, livre d’heures | Maître de Boucicaut, v. 1415-1420 | [J. Paul Getty Museum, Los Angeles, 86.ML.571.257](https://www.getty.edu/art/collection/object/103RZY) | CC0 |
+| `vierge-angelico` | La Vierge d’humilité | Fra Angelico, v. 1430 | [National Gallery of Art, Washington, 1937.1.5](https://www.nga.gov/collection/art-object-page.5.html) | CC0 |
+| `vierge-memling` | La Vierge à l’Enfant avec des anges | Hans Memling, après 1479 | [National Gallery of Art, Washington, 1937.1.41](https://www.nga.gov/collection/art-object-page.48.html) | CC0 |
+| `vierge-raphael` | La Vierge d’Albe | Raphaël, v. 1510 | [National Gallery of Art, Washington, 1937.1.24](https://www.nga.gov/collection/art-object-page.26.html) | CC0 |
+| `vierge-crivelli` | La Vierge à l’Enfant | Carlo Crivelli, v. 1490 | [National Gallery of Art, Washington, 1939.1.264](https://www.nga.gov/collection/art-object-page.407.html) | CC0 |
+| `vierge-campin` | La Vierge d’humilité | D’après Robert Campin, v. 1450-1470 | [J. Paul Getty Museum, Los Angeles, 77.PB.28](https://www.getty.edu/art/collection/object/103RDA) | CC0 |
+| `vierge-botticelli` | La Vierge à l’Enfant avec un ange | Sandro Botticelli, 1475-1485 | [Art Institute of Chicago, 1954.283](https://www.artic.edu/artworks/80530) | domaine public (CC0) |
+| `vierge-memling-cleveland` | La Vierge à l’Enfant | Hans Memling, v. 1470-1480 | [Cleveland Museum of Art, 1934.29](https://clevelandart.org/art/1934.29) | CC0 |
+| `vierge-lochner` | La Vierge couronnée par les anges | Stefan Lochner, v. 1450 | [Cleveland Museum of Art, 1968.20](https://clevelandart.org/art/1968.20) | CC0 |
+| `vierge-sano` | La Vierge à l’Enfant avec saint Jérôme, saint Bernardin de Sienne et des anges | Sano di Pietro, v. 1455 | [Art Institute of Chicago, 1933.1027](https://www.artic.edu/artworks/16212) | domaine public (CC0) |
+| `rosaire-tiepolo` | La Vierge à l’Enfant avec saint Dominique et saint Hyacinthe | Giambattista Tiepolo, 1730-1735 | [Art Institute of Chicago, 1933.1099](https://www.artic.edu/artworks/16434) | domaine public (CC0) |
+| `naissance-bartolo` | La Nativité de la Vierge | Andrea di Bartolo, v. 1400-1405 | [National Gallery of Art, Washington, 1939.1.42](https://www.nga.gov/collection/art-object-page.183.html) | CC0 |
+| `naissance-besancon` | La Nativité de la Vierge, antiphonaire | Entourage du Maître de Jacques de Besançon, v. 1500 | [Art Institute of Chicago, 1931.24](https://www.artic.edu/artworks/7582) | domaine public (CC0) |
+| `naissance-hesdin` | La Nativité de la Vierge, recueil de messes | Pseudo-Jacquemart de Hesdin, v. 1410 | [J. Paul Getty Museum, Los Angeles, 89.ML.3.71v](https://www.getty.edu/art/collection/object/103RY9) | CC0 |
+| `presentation-vierge-bartolo` | La Présentation de la Vierge au Temple | Andrea di Bartolo, v. 1400-1405 | [National Gallery of Art, Washington, 1939.1.41](https://www.nga.gov/collection/art-object-page.182.html) | CC0 |
+| `presentation-vierge-fei` | La Présentation de la Vierge au Temple | Paolo di Giovanni Fei, 1398-1399 | [National Gallery of Art, Washington, 1961.9.4](https://www.nga.gov/collection/art-object-page.46103.html) | CC0 |
+| `joachim-bartolo` | Joachim et Anne font l’aumône aux pauvres et leurs offrandes au Temple | Andrea di Bartolo, v. 1400-1405 | [National Gallery of Art, Washington, 1939.1.43](https://www.nga.gov/collection/art-object-page.184.html) | CC0 |
+| `joachim-angleterre` | Joachim et sainte Anne devant le grand prêtre, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.18v](https://www.getty.edu/art/collection/object/109DKE) | CC0 |
+| `anne-david` | Sainte Anne, la Vierge et l’Enfant | Gérard David et son atelier, v. 1500-1520 | [National Gallery of Art, Washington, 1942.9.17.b](https://www.nga.gov/collection/art-object-page.1155.html) | CC0 |
+| `anne-baldung` | Sainte Anne, l’Enfant Jésus, la Vierge et saint Jean-Baptiste | Hans Baldung Grien, v. 1511 | [National Gallery of Art, Washington, 1961.9.62](https://www.nga.gov/collection/art-object-page.46161.html) | CC0 |
+| `anne-francfort` | Sainte Anne, la Vierge et l’Enfant | Maître de Francfort, v. 1511-1515 | [National Gallery of Art, Washington, 1976.67.1](https://www.nga.gov/collection/art-object-page.56148.html) | CC0 |
+| `anne-fastolf` | Sainte Anne apprenant à lire à la Vierge, livre d’heures | Maître de sir John Fastolf, v. 1430-1440 | [J. Paul Getty Museum, Los Angeles, 84.ML.723.45v](https://www.getty.edu/art/collection/object/103S1H) | CC0 |
+| `joseph-kupelwieser` | Saint Joseph et l’Enfant Jésus | Leopold Kupelwieser, 1840 | [Art Institute of Chicago, 1982.1670](https://www.artic.edu/artworks/99652) | domaine public (CC0) |
+| `joseph-orley` | Le Mariage de la Vierge | Bernard van Orley, v. 1513 | [National Gallery of Art, Washington, 1952.5.48](https://www.nga.gov/collection/art-object-page.41663.html) | CC0 |
+| `joseph-angleterre` | Le Mariage de la Vierge, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.25v](https://www.getty.edu/art/collection/object/109DKP) | CC0 |
+| `trinite-balen` | La Trinité | Hendrik van Balen, v. 1620 | [Cleveland Museum of Art, 1996.26](https://clevelandart.org/art/1996.26) | CC0 |
+| `trinite-boucicaut` | La Trinité, livre d’heures | Maître de Boucicaut et son atelier, v. 1415-1420 | [J. Paul Getty Museum, Los Angeles, 86.ML.571.212v](https://www.getty.edu/art/collection/object/105TJ0) | CC0 |
+| `trinite-gerone` | La Trinité | Atelier du Maître du Martyrologe de Gérone, 1414 | [National Gallery of Art, Washington, 1946.21.2](https://www.nga.gov/collection/art-object-page.33258.html) | CC0 |
+| `majeste-pacino` | Le Christ en majesté avec les douze Apôtres | Atelier de Pacino di Bonaguida, v. 1320 | [National Gallery of Art, Washington, 1952.8.277](https://www.nga.gov/collection/art-object-page.42010.html) | CC0 |
+| `tobie-lippi` | Tobie et l’ange | Filippino Lippi, v. 1475-1480 | [National Gallery of Art, Washington, 1939.1.229](https://www.nga.gov/collection/art-object-page.370.html) | CC0 |
+| `michel-lathem` | Saint Michel, livre de prières | Lieven van Lathem, 1469 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.15v](https://www.getty.edu/art/collection/object/103RXW) | CC0 |
+| `michel-fastolf` | Saint Michel et le dragon, livre d’heures | Maître de sir John Fastolf, v. 1430-1440 | [J. Paul Getty Museum, Los Angeles, 84.ML.723.27v](https://www.getty.edu/art/collection/object/103S1F) | CC0 |
+| `michel-lippi` | Saint Michel archange | Fra Filippo Lippi, 1458 | [Cleveland Museum of Art, 1964.150.1](https://clevelandart.org/art/1964.150.1) | CC0 |
+| `innocents-flandre` | Le Massacre des Innocents, livre d’heures | Nord-est de la France ou Flandre, v. 1300-1330 | [Cleveland Museum of Art, 1999.126](https://clevelandart.org/art/1999.126) | CC0 |
+| `innocents-lee` | Le Massacre des Innocents, livre d’heures | Maître des Heures Lee, v. 1450-1455 | [J. Paul Getty Museum, Los Angeles, 84.ML.67.102](https://www.getty.edu/art/collection/object/105TXZ) | CC0 |
+| `paul-daddi` | Saint Paul et un groupe de fidèles | Bernardo Daddi, 1333 | [National Gallery of Art, Washington, 1937.1.3](https://www.nga.gov/collection/art-object-page.1.html) | CC0 |
+| `paul-armenie` | Saint Paul et le proconsul Sergius, Bible arménienne | Malnazar et Aghap’ir, 1637-1638 | [J. Paul Getty Museum, Los Angeles, 83.MA.63.582v](https://www.getty.edu/art/collection/object/105V5S) | CC0 |
+| `paul-conversion` | Le Christ apparaît à saint Pierre ; la Conversion de saint Paul | Lieven van Lathem, 1469 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.19v](https://www.getty.edu/art/collection/object/105T05) | CC0 |
+| `pierre-grifo` | Saint Pierre | Grifo di Tancredi, v. 1310 | [National Gallery of Art, Washington, 1937.1.2.a](https://www.nga.gov/collection/art-object-page.34.html) | CC0 |
+| `pierre-giambono` | Saint Pierre | Michele Giambono, v. 1445-1450 | [National Gallery of Art, Washington, 1939.1.80](https://www.nga.gov/collection/art-object-page.221.html) | CC0 |
+| `thomas-bedford` | Saint Thomas avec un livre, livre d’heures | Atelier du Maître de Bedford, v. 1440-1450 | [J. Paul Getty Museum, Los Angeles, 83.ML.102.205](https://www.getty.edu/art/collection/object/105VJK) | CC0 |
+| `marc-france` | Saint Marc, feuillet enluminé | France, v. 1425-1435 | [National Gallery of Art, Washington, 1948.11.7](https://www.nga.gov/collection/art-object-page.34648.html) | CC0 |
+| `matthieu-france` | Saint Matthieu, feuillet enluminé | France, v. 1425-1435 | [National Gallery of Art, Washington, 1948.11.8](https://www.nga.gov/collection/art-object-page.34649.html) | CC0 |
+| `matthieu-martini` | Saint Matthieu | Simone Martini, v. 1315-1320 | [National Gallery of Art, Washington, 1952.5.23](https://www.nga.gov/collection/art-object-page.41633.html) | CC0 |
+| `luc-france` | Saint Luc, feuillet enluminé | France, v. 1425-1435 | [National Gallery of Art, Washington, 1948.11.6](https://www.nga.gov/collection/art-object-page.34647.html) | CC0 |
+| `simon-martini` | Saint Simon | Simone Martini, v. 1315-1320 | [National Gallery of Art, Washington, 1952.5.24](https://www.nga.gov/collection/art-object-page.41634.html) | CC0 |
+| `jude-martini` | Saint Jude Thaddée | Simone Martini, v. 1315-1320 | [National Gallery of Art, Washington, 1952.5.26](https://www.nga.gov/collection/art-object-page.41636.html) | CC0 |
+| `jacques-martini` | Saint Jacques le Majeur | Simone Martini, v. 1315-1320 | [National Gallery of Art, Washington, 1952.5.25](https://www.nga.gov/collection/art-object-page.41635.html) | CC0 |
+| `jacques-grifo` | Saint Jacques le Majeur | Grifo di Tancredi, v. 1310 | [National Gallery of Art, Washington, 1937.1.2.c](https://www.nga.gov/collection/art-object-page.0.html) | CC0 |
+| `jacques-mineur` | Saint Jacques le Mineur | Maître de saint François, v. 1272 | [National Gallery of Art, Washington, 1952.5.15](https://www.nga.gov/collection/art-object-page.41625.html) | CC0 |
+| `matthias-egerton` | Saint Matthias, livre d’heures | Suiveur du Maître d’Egerton, v. 1410 | [J. Paul Getty Museum, Los Angeles, 83.ML.101.187](https://www.getty.edu/art/collection/object/105VGJ) | CC0 |
+| `barnabe-bedford` | Saint Barnabé lisant, livre d’heures | Atelier du Maître de Bedford, v. 1440-1450 | [J. Paul Getty Museum, Los Angeles, 83.ML.102.208](https://www.getty.edu/art/collection/object/105VJQ) | CC0 |
+| `barthelemy-getty` | Saint Barthélemy, avec un roi et une reine en prière, livre d’heures | Italie, v. 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.108.309v](https://www.getty.edu/art/collection/object/105VT3) | CC0 |
+| `jean-baptiste-memmi` | Saint Jean-Baptiste | Lippo Memmi, v. 1325 | [National Gallery of Art, Washington, 1939.1.291](https://www.nga.gov/collection/art-object-page.434.html) | CC0 |
+| `etienne-besancon` | La Lapidation de saint Étienne, graduel | Entourage du Maître de Jacques de Besançon, v. 1500 | [Art Institute of Chicago, 1931.23](https://www.artic.edu/artworks/7579) | domaine public (CC0) |
+| `etienne-maximilien` | Saint Étienne, livre d’heures | Atelier du Maître du premier livre de prières de Maximilien, v. 1510-1520 | [J. Paul Getty Museum, Los Angeles, 83.ML.114.253v](https://www.getty.edu/art/collection/object/105VXH) | CC0 |
+| `laurent-etienne` | Saint Laurent et saint Étienne | Mariotto di Nardo, 1408 | [J. Paul Getty Museum, Los Angeles, 69.PB.30](https://www.getty.edu/art/collection/object/103RA6) | CC0 |
+| `laurent-luxembourg` | Saint Laurent avec un livre et le gril, livre d’heures | Maître de Jacques de Luxembourg, v. 1466-1470 | [J. Paul Getty Museum, Los Angeles, 83.ML.107.130](https://www.getty.edu/art/collection/object/105VRG) | CC0 |
+| `sebastien-maximilien` | Saint Sébastien, livre d’heures | Atelier du Maître du premier livre de prières de Maximilien, v. 1510-1520 | [J. Paul Getty Museum, Los Angeles, 83.ML.114.254v](https://www.getty.edu/art/collection/object/105VXG) | CC0 |
+| `vincent-bedford` | Saint Vincent avec un livre et une palme, livre d’heures | Atelier du Maître de Bedford, v. 1440-1450 | [J. Paul Getty Museum, Los Angeles, 83.ML.102.211](https://www.getty.edu/art/collection/object/105VJW) | CC0 |
+| `blaise-murano` | Saint Blaise, graduel | Maître du Graduel de Murano, v. 1450-1460 | [J. Paul Getty Museum, Los Angeles, 2003.87.recto](https://www.getty.edu/art/collection/object/1096PZ) | CC0 |
+| `clement-bedford` | Saint Clément avec une ancre, livre d’heures | Atelier du Maître de Bedford, v. 1440-1450 | [J. Paul Getty Museum, Los Angeles, 83.ML.102.210v](https://www.getty.edu/art/collection/object/105VJV) | CC0 |
+| `thomas-becket` | Le Martyre de saint Thomas Becket, livre d’heures | Maître de sir John Fastolf, v. 1430-1440 | [J. Paul Getty Museum, Los Angeles, 84.ML.723.29v](https://www.getty.edu/art/collection/object/105TYB) | CC0 |
+| `come-damien-angelico` | La guérison de Palladia par saint Côme et saint Damien | Fra Angelico, v. 1438-1440 | [National Gallery of Art, Washington, 1952.5.3](https://www.nga.gov/collection/art-object-page.41613.html) | CC0 |
+| `georges-weyden` | Saint Georges et le dragon | Rogier van der Weyden, v. 1432-1435 | [National Gallery of Art, Washington, 1966.1.1](https://www.nga.gov/collection/art-object-page.50662.html) | CC0 |
+| `georges-raphael` | Saint Georges et le dragon | Raphaël, v. 1506 | [National Gallery of Art, Washington, 1937.1.26](https://www.nga.gov/collection/art-object-page.28.html) | CC0 |
+| `christophe-lathem` | Saint Christophe, livre de prières | Lieven van Lathem, 1469 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.26](https://www.getty.edu/art/collection/object/105T0A) | CC0 |
+| `christophe-fastolf` | Saint Christophe portant l’Enfant Jésus, livre d’heures | Maître de sir John Fastolf, v. 1430-1440 | [J. Paul Getty Museum, Los Angeles, 84.ML.723.31v](https://www.getty.edu/art/collection/object/105TYA) | CC0 |
+| `denis-fastolf` | Saint Denis portant sa tête, livre d’heures | Maître de sir John Fastolf, v. 1430-1440 | [J. Paul Getty Museum, Los Angeles, 84.ML.723.35v](https://www.getty.edu/art/collection/object/103S1G) | CC0 |
+| `barbe-getty` | Sainte Barbe, livre de prières | France, v. 1480-1490 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.151](https://www.getty.edu/art/collection/object/105T11) | CC0 |
+| `marguerite-cesari` | Le Martyre de sainte Marguerite | Le Cavalier d’Arpin, v. 1608-1611 | [National Gallery of Art, Washington, 1984.4.1](https://www.nga.gov/collection/art-object-page.63055.html) | CC0 |
+| `martin-boeckhorst` | Saint Martin partageant son manteau | Attribué à Jan Boeckhorst, v. 1640-1645 | [National Gallery of Art, Washington, 1970.17.107](https://www.nga.gov/collection/art-object-page.52251.html) | CC0 |
+| `nicolas-david` | Saint Nicolas | Gérard David et son atelier, v. 1500-1520 | [National Gallery of Art, Washington, 1942.9.17.a](https://www.nga.gov/collection/art-object-page.1154.html) | CC0 |
+| `nicolas-egerton` | Saint Nicolas, livre d’heures | Suiveur du Maître d’Egerton, v. 1410 | [J. Paul Getty Museum, Los Angeles, 83.ML.101.193](https://www.getty.edu/art/collection/object/105VGQ) | CC0 |
+| `antoine-crivelli` | Saint Antoine abbé, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.204v](https://www.getty.edu/art/collection/object/103S7K) | CC0 |
+| `antoine-fastolf` | Saint Antoine abbé, livre d’heures | Maître de sir John Fastolf, v. 1430-1440 | [J. Paul Getty Museum, Los Angeles, 84.ML.723.41v](https://www.getty.edu/art/collection/object/105TYF) | CC0 |
+| `benoit-crivelli` | Saint Benoît en prière, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.180v](https://www.getty.edu/art/collection/object/103S77) | CC0 |
+| `benoit-bartolomeo` | Saint Benoît donnant sa Règle aux moines, livre de chœur | Martino di Bartolomeo, 1394-1395 | [Art Institute of Chicago, 1923.1682](https://www.artic.edu/artworks/10927) | domaine public (CC0) |
+| `bernard-crivelli` | Saint Bernard, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.183v](https://www.getty.edu/art/collection/object/103S78) | CC0 |
+| `bernard-marmion` | La Vision de saint Bernard : la Vierge à l’Enfant | Simon Marmion, v. 1475-1480 | [J. Paul Getty Museum, Los Angeles, 88.MS.14.recto](https://www.getty.edu/art/collection/object/108E4F) | CC0 |
+| `dominique-crivelli` | Saint Dominique, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.188v](https://www.getty.edu/art/collection/object/103S7A) | CC0 |
+| `dominique-bologna` | Saint Dominique, registre de la corporation des cordonniers | Niccolò di Giacomo da Bologna, v. 1386 | [J. Paul Getty Museum, Los Angeles, 2003.113.recto](https://www.getty.edu/art/collection/object/1096Q8) | CC0 |
+| `thomas-aquin-daddi` | Saint Thomas d’Aquin, volet d’un triptyque | Bernardo Daddi, v. 1335 | [J. Paul Getty Museum, Los Angeles, 93.PB.16](https://www.getty.edu/art/collection/object/103QS4) | CC0 |
+| `francois-tura` | Saint François recevant les stigmates | Cosmè Tura, années 1470 | [National Gallery of Art, Washington, 1946.21.14](https://www.nga.gov/collection/art-object-page.33270.html) | CC0 |
+| `francois-crivelli` | Saint François recevant les stigmates, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.201v](https://www.getty.edu/art/collection/object/103S7G) | CC0 |
+| `francois-fastolf` | Saint François, livre d’heures | Maître de sir John Fastolf, v. 1430-1440 | [J. Paul Getty Museum, Los Angeles, 84.ML.723.44v](https://www.getty.edu/art/collection/object/103S1J) | CC0 |
+| `claire-maximilien` | Sainte Claire, livre d’heures | Atelier du Maître du premier livre de prières de Maximilien, v. 1510-1520 | [J. Paul Getty Museum, Los Angeles, 83.ML.114.267v](https://www.getty.edu/art/collection/object/105VXW) | CC0 |
+| `antoine-padoue-david` | Saint Antoine de Padoue | Gérard David et son atelier, v. 1500-1520 | [National Gallery of Art, Washington, 1942.9.17.c](https://www.nga.gov/collection/art-object-page.1156.html) | CC0 |
+| `antoine-padoue-ecosse` | Saint Antoine de Padoue, livre d’heures | Maître de Jacques IV d’Écosse, v. 1510-1520 | [J. Paul Getty Museum, Los Angeles, 83.ML.114.259v](https://www.getty.edu/art/collection/object/105VXP) | CC0 |
+| `bernardin-crivelli` | Saint Bernardin de Sienne, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.195v](https://www.getty.edu/art/collection/object/103S7F) | CC0 |
+| `francois-paule-rubens` | Les miracles de saint François de Paule | Pierre Paul Rubens, v. 1627-1628 | [J. Paul Getty Museum, Los Angeles, 91.PB.50](https://www.getty.edu/art/collection/object/103RJK) | CC0 |
+| `philippe-neri-piazzetta` | La Vierge à l’Enfant apparaît à saint Philippe Neri | Giovanni Battista Piazzetta, v. 1725 | [National Gallery of Art, Washington, 1961.9.82](https://www.nga.gov/collection/art-object-page.46181.html) | CC0 |
+| `francois-xavier-stern` | La Mort de saint François-Xavier | Attribué à Veronica Stern, d’après Gaulli, v. 1750 | [Art Institute of Chicago, 1975.587](https://www.artic.edu/artworks/49436) | domaine public (CC0) |
+| `cecile-gentileschi` | Sainte Cécile et un ange | Orazio Gentileschi et Giovanni Lanfranco, v. 1617-1627 | [National Gallery of Art, Washington, 1961.9.73](https://www.nga.gov/collection/art-object-page.46172.html) | CC0 |
+| `lucie-cossa` | Sainte Lucie | Francesco del Cossa, v. 1473-1474 | [National Gallery of Art, Washington, 1939.1.228](https://www.nga.gov/collection/art-object-page.369.html) | CC0 |
+| `lucie-zurbaran` | Sainte Lucie | Francisco de Zurbarán, v. 1625-1630 | [National Gallery of Art, Washington, 1943.7.11](https://www.nga.gov/collection/art-object-page.12209.html) | CC0 |
+| `helene-cima` | Sainte Hélène avec la vraie Croix | Cima da Conegliano, v. 1495 | [National Gallery of Art, Washington, 1961.9.12](https://www.nga.gov/collection/art-object-page.46111.html) | CC0 |
+| `jerome-murano` | Saint Jérôme retirant l’épine de la patte du lion | Maître du Graduel de Murano, second quart du XVe siècle | [J. Paul Getty Museum, Los Angeles, 2010.21.recto](https://www.getty.edu/art/collection/object/109F1Y) | CC0 |
+| `jerome-cima` | Saint Jérôme au désert | Cima da Conegliano, v. 1500-1505 | [National Gallery of Art, Washington, 1939.1.168](https://www.nga.gov/collection/art-object-page.309.html) | CC0 |
+| `ambroise-olivetain` | Saint Ambroise | Maître olivétain, v. 1440 | [J. Paul Getty Museum, Los Angeles, 2025.61](https://www.getty.edu/art/collection/object/1GCBCB) | CC0 |
+| `gregoire-crivelli` | Saint Grégoire, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.172v](https://www.getty.edu/art/collection/object/103S74) | CC0 |
+| `limbes-benvenuto` | Le Christ aux limbes | Benvenuto di Giovanni, v. 1491 | [National Gallery of Art, Washington, 1952.5.54](https://www.nga.gov/collection/art-object-page.41669.html) | CC0 |
+| `catherine-sienne-chicago` | Sainte Catherine de Sienne | Lo Spagna, 1510-1515 | [Art Institute of Chicago, 1937.1008](https://www.artic.edu/artworks/25778) | domaine public (CC0) |

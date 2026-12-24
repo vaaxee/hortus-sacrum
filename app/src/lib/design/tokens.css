@@ -627,23 +627,6 @@
 	color: var(--hs-lapis);
 }
 
-/* gravures anciennes (Illustration.svelte) : encre de la direction sur papier clair, papier assourdi la nuit */
-:root {
-	--hs-gravure-papier: #fbf5ea;
-	--hs-gravure-encre: #7a1f2b;
-}
-:root[data-da='grecque'] {
-	--hs-gravure-encre: #1a1a8f;
-}
-:root[data-theme='nuit'] {
-	--hs-gravure-papier: #e6d9c6;
-}
-@media (prefers-color-scheme: dark) {
-	:root:not([data-theme='jour']) {
-		--hs-gravure-papier: #e6d9c6;
-	}
-}
-
 /* motifs propres à chaque direction (les deux sont dessinés, un seul est montré) */
 :root[data-da='grecque'] .da-latine {
 	display: none !important;

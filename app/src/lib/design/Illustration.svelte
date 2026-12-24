@@ -2,8 +2,7 @@
 	import { credit, fichier, type Oeuvre } from '../illustrations.ts';
 
 	/**
-	 * Une œuvre ancienne dans une niche en plein cintre, à filet d'or. Les gravures prennent l'encre de la direction
-	 * (rubis ou outremer) sur un papier clair, de jour comme de nuit : l'encre claire sur fond sombre donnerait un négatif.
+	 * Une œuvre ancienne dans une niche en plein cintre, à filet d'or, dans ses couleurs.
 	 * Fichier absent (hors ligne, pas encore gardé) : la niche disparaît, la page reste entière.
 	 */
 	let {
@@ -19,7 +18,7 @@
 	{@const large = oeuvre.l > oeuvre.h * 1.15}
 	<figure class="illustration" class:large style="--taille: {taille}">
 		<div class="niche" style="aspect-ratio: {large ? oeuvre.l / oeuvre.h : 3 / 4}">
-			<div class="oeuvre" class:gravure={oeuvre.genre === 'gravure'}>
+			<div class="oeuvre">
 				<img
 					src={fichier(oeuvre)}
 					alt="{oeuvre.titre} ({oeuvre.genre}, {credit(oeuvre)})"
@@ -64,7 +63,6 @@
 		overflow: hidden;
 		isolation: isolate;
 		border-radius: 1000px 1000px 0 0;
-		background: var(--hs-gravure-papier);
 		line-height: 0;
 	}
 	.oeuvre img {
@@ -72,24 +70,6 @@
 		height: 100%;
 		object-fit: cover;
 		object-position: center 30%;
-	}
-	/* deux tons : l'encre remplace le noir (screen), le papier remplace le blanc (multiply) */
-	.gravure::before,
-	.gravure::after {
-		content: '';
-		position: absolute;
-		inset: 0;
-		pointer-events: none;
-	}
-	.gravure::before {
-		z-index: 1;
-		background: var(--hs-gravure-encre);
-		mix-blend-mode: screen;
-	}
-	.gravure::after {
-		z-index: 2;
-		background: var(--hs-gravure-papier);
-		mix-blend-mode: multiply;
 	}
 	figcaption {
 		font-size: 0.875rem;

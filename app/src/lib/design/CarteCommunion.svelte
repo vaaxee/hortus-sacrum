@@ -396,7 +396,7 @@
 					<div class="vantail {cote}">
 						{#if oeuvre}
 							<!-- la même image, dont chaque vantail montre une moitié -->
-							<div class="moitie" class:gravure={oeuvre.genre === 'gravure'}><img src={fichier(oeuvre)} alt="" /></div>
+							<div class="moitie"><img src={fichier(oeuvre)} alt="" /></div>
 						{:else}
 							<img src="/communion/{retable.base}-{cote}.jpg" alt="" />
 						{/if}
@@ -882,22 +882,6 @@
 	}
 	.droite .moitie img {
 		left: -100%;
-	}
-	.moitie.gravure::before,
-	.moitie.gravure::after {
-		content: '';
-		position: absolute;
-		inset: 0;
-	}
-	.moitie.gravure::before {
-		z-index: 1;
-		background: var(--hs-gravure-encre);
-		mix-blend-mode: screen;
-	}
-	.moitie.gravure::after {
-		z-index: 2;
-		background: var(--hs-gravure-papier);
-		mix-blend-mode: multiply;
 	}
 	.petite {
 		margin-bottom: var(--hs-e4);
