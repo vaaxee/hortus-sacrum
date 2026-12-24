@@ -14019,6 +14019,22 @@
    "corps": "*Dévote prière à réciter souvent pour remercier Dieu des faveurs accordées à cette vierge.*\n\nPar l'amour qui vous a fait combler de tant de bienfaits Mechtilde votre bien-aimée (ou même qui que ce soit de vos élus, ou dont vous auriez comblé tout homme capable de les recevoir), par toutes les faveurs que vous accorderez encore sur la terre ou dans les cieux, exaucez-moi, ô très bénin Seigneur Jésus-Christ, par ses mérites et par ceux de tous vos élus."
   },
   {
+   "id": "paroissien:confiteor",
+   "titre": "Confiteor, Misereatur et Indulgentiam (latin)",
+   "partie": "Prières du matin et du soir",
+   "categorie": "",
+   "usage": "« La Confession des péchés » de la prière du matin du Paroissien, mot pour mot ; se dit en latin à la prière du soir depuis le 24 déc. 2026, pour l’indulgence du Confiteor. Le français est dans la « Prière du soir » du même livre.",
+   "indulgence": "Ench. 1952, n° 691 : 300 jours (Confiteor, avec contrition).",
+   "latin": "",
+   "source": {
+    "ouvrage": "Paroissien romain, contenant les offices de tous les dimanches et des principales fêtes de l’année",
+    "edition": "Tours, A. Mame et fils, 1890",
+    "page": "7-12",
+    "url": "https://archive.org/details/paroissienromain00tour"
+   },
+   "corps": "Confiteor Deo omnipotenti, beatæ Mariæ semper virgini, beato Michaeli Archangelo, beato Joanni Baptistæ, sanctis Apostolis Petro et Paulo, omnibus Sanctis (et tibi, Pater), quia peccavi nimis cogitatione, verbo et opere : mea culpa, mea culpa, mea maxima culpa. Ideo precor beatam Mariam semper virginem, beatum Michaelem Archangelum, beatum Joannem Baptistam, sanctos Apostolos Petrum et Paulum, omnes Sanctos (et te, Pater), orare pro me ad Dominum Deum nostrum.\n\nMisereatur nostri omnipotens Deus, et, dimissis peccatis nostris, perducat nos ad vitam æternam. Amen.\n\nIndulgentiam, absolutionem et remissionem peccatorum nostrorum tribuat nobis omnipotens et misericors Dominus. Amen."
+  },
+  {
    "id": "sylvain1873:litanies-de-l-humilite",
    "titre": "Litanies de l'humilité",
    "partie": "Litanies",

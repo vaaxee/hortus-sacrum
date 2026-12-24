@@ -50,6 +50,7 @@ describe('indulgences : Enchiridion de 1952 seulement', () => {
 		expect(latinEnPremier({ ...f, langue: 'latin' })).toBe(true);
 		expect(latinEnPremier({ ...f, langue: 'italien' })).toBe(true);
 		expect(latinEnPremier({ ...f, langue: 'latin', traduction: 'Thésaurisons' })).toBe(false);
+		expect(latinEnPremier({ ...f, langue: 'latin', formule_originale: true })).toBe(false);
 		expect(latinEnPremier({ ...f, langue: 'français' })).toBe(false);
 		expect(latinEnPremier(undefined)).toBe(false);
 	});
@@ -138,6 +139,7 @@ describe('indulgences : Enchiridion de 1952 seulement', () => {
 		const f: Fiche = { ref: 'Ench. 1952, n° 1', frequence: 'chaque fois', partielles: [] };
 		expect(noteDeTraduction({ ...f, langue: 'français' })).toBeNull();
 		expect(noteDeTraduction({ ...f, langue: 'latin', traduction: 'Thésaurisons' })).toMatch(/approuvée/);
+		expect(noteDeTraduction({ ...f, langue: 'latin', formule_originale: true })).toMatch(/langue de la concession \(latin\)/);
 		expect(noteDeTraduction(f)).toMatch(/934/);
 	});
 });

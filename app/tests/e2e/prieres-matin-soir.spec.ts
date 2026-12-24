@@ -33,7 +33,9 @@ test('la prière du soir se lit par parties', async ({ page }) => {
 	for (const nom of ['Don du Saint-Esprit du jour', 'Prière du soir', 'Recommandations du soir'])
 		await expect(page.getByRole('heading', { name: nom, exact: true })).toBeVisible();
 	await expect(page.getByText('qui avez eu le bonheur de parvenir à la gloire').first()).toBeVisible();
-	await expect(page.getByText('Je confesse à Dieu tout-puissant').first()).toBeVisible();
+	// la confession des péchés en latin (Ench. 1952, n° 691)
+	await expect(page.getByText('Confiteor Deo omnipotenti').first()).toBeVisible();
+	await expect(page.getByText('Je confesse à Dieu tout-puissant')).toHaveCount(0);
 });
 
 test('mardi : litanies de l’humilité dans la prière du matin', async ({ page }) => {

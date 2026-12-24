@@ -41,9 +41,9 @@ export function minutesDUneRecitation(l: Ligne, corps: Corps): number {
 
 // ------------------------------------------------------------------ indulgences
 
-/** Une fiche ne compte que si elle cite l'Enchiridion de 1952 et, hors du français, a une traduction approuvée. */
+/** Une fiche ne compte que si elle cite l'Enchiridion de 1952 et, hors du français, a une traduction approuvée ou donne la formule même de la concession. */
 export const ficheValable = (f: Fiche | undefined): f is Fiche =>
-	!!f && /Ench\. 1952/.test(f.ref) && (f.langue === undefined || f.langue === 'français' || !!f.traduction);
+	!!f && /Ench\. 1952/.test(f.ref) && (f.langue === undefined || f.langue === 'français' || !!f.traduction || !!f.formule_originale);
 
 /** Récitations de chaque texte : `faites` donne le nombre de récitations faites de chaque ligne. */
 function compter(lignes: Ligne[], faites: (l: Ligne) => number): Map<string, number> {

@@ -107,24 +107,22 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 		const iAveMatin = matin.sections.findIndex((s) => s.texte === 'beringer:trois-ave-immaculee-conception');
 		expect(contenuDe(matin.sections[iAveMatin - 1], corps)).toMatch(/## La Salutation angélique\n[^#]*Amen\.$/);
 		expect(contenuDe(matin.sections[iAveMatin + 1], corps)).toMatch(/^## Le Symbole des Apôtres/);
-		// le soir : le Paroissien entier, l'invocation de saint Alphonse après l'Ave (décision du 26 nov.)
+		// le soir : le Paroissien, l'invocation de saint Alphonse après l'Ave (décision du 26 nov.) et la confession en latin,
+		// celle du matin mot pour mot, sous le titre du soir (décision du 24 déc.) ; rien d'autre ne manque
 		const soir = ligneDu(1, 'prog:priere-du-soir');
 		const morceauxSoir = soir.sections.filter((s) => s.texte === 'paroissien:priere-du-soir');
-		expect(morceauxSoir.map((s) => contenuDe(s, corps)).join('\n\n')).toBe(corps('paroissien:priere-du-soir')!.trim());
+		const francais = extraire(corps('paroissien:priere-du-soir')!, {
+			de: 'Je confesse à Dieu tout-puissant',
+			a: '*Recommandons-nous à Dieu'
+		})!;
+		expect(morceauxSoir.map((s) => contenuDe(s, corps)).join('\n\n')).toBe(
+			corps('paroissien:priere-du-soir')!.trim().replace(`${francais}\n\n`, '')
+		);
 		expect(morceauxSoir.filter((s) => !s.suite)).toHaveLength(1);
-		// le soir donne la confession en entier
-		for (const debut of [
-			'Je confesse à Dieu tout-puissant',
-			'Que le Dieu tout-puissant nous fasse miséricorde',
-			'Que le Seigneur tout-puissant et miséricordieux'
-		])
-			expect(
-				morceauxSoir
-					.map((s) => contenuDe(s, corps))
-					.join('\n')
-					.split(debut),
-				debut
-			).toHaveLength(2);
+		const iConfiteor = soir.sections.findIndex((s) => s.texte === 'paroissien:confiteor');
+		expect(`## La Confession des péchés\n\n${contenuDe(soir.sections[iConfiteor], corps)}`).toBe(confession);
+		expect(contenuDe(soir.sections[iConfiteor - 1], corps)).toMatch(/\n## La Confession des péchés$/);
+		expect(contenuDe(soir.sections[iConfiteor + 1], corps)).toMatch(/^\*Recommandons-nous à Dieu/);
 		const iAve = soir.sections.findIndex((s) => s.texte === 'beringer:trois-ave-immaculee-conception');
 		expect(contenuDe(soir.sections[iAve - 1], corps)).toMatch(/Ainsi soit-il\.$/);
 		expect(contenuDe(soir.sections[iAve - 1], corps)).toContain('## La Salutation angélique');

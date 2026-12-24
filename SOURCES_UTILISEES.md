@@ -414,6 +414,7 @@ nouveau (`data/programme/communion.json`). Deux coquilles d'OCR corrigées au pa
 | Sainte Marie, saint Joseph, mon bon Ange, tous les saints (`tournai1893:sainte-marie-saint-joseph-tous-les-saints`) | *Catéchisme du diocèse de Tournay*, Tournai, Casterman, 1893 | 8 ; 1-2 | Google Livres `SPaD8NNNjHQC` |
 | Sainte Marie, saint Joseph, tous les Saints, âmes des fidèles trépassés (`malines1871:sainte-marie-saint-joseph-ames-trepassees`) | *Le catéchisme de Malines*, trad. publiée par le cardinal Sterckx, Gand, Poelman, 1871 | 6 | Google Livres `HdFLUN-C_WEC` |
 | Prière à tous les saints (`mame1895:priere-a-tous-les-saints`) | *Missel romain, orné de compositions tirées de la vie de Jeanne d'Arc*, Tours, Mame, 1895 | 27 | Google Livres `C5iyd3KU2DIC` |
+| Confiteor, Misereatur, Indulgentiam en latin (`paroissien:confiteor`), extrait mot pour mot de la prière du matin | *Paroissien romain*, Tours, Mame, 1890 ; indulgence : *Enchiridion indulgentiarum*, 1952, n° 691, p. 528-529 | 7-12 | archive.org `paroissienromain00tour` ; `enchiridion_indulgentiarum_1952` (n547-n548) |
 
 Pages lues sur l'image. Consulté pour l'attribution des litanies : *Catéchisme de l'humilité*, Nîmes, Baldy, 1865, p. 124-125
 (`kAOoaU0Ve2sC`).

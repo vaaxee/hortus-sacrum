@@ -724,6 +724,13 @@
       "forme": ["litanie"],
       "releve": "2026-11-22"
     },
+    "paroissien:confiteor": {
+      "fin": ["propitiation", "demande"],
+      "objet": ["sainte-vierge", "anges", "saints"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
     "paroissien:priere-du-matin": {
       "fin": ["adoration", "action-de-graces", "propitiation", "demande"],
       "objet": ["trinite", "sainte-vierge", "anges"],

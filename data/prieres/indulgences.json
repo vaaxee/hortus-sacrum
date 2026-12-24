@@ -451,24 +451,33 @@
     }
    ],
    "langue": "latin",
-   "note": "Le Credo y est en latin, langue de la concession ; le Confiteor (n° 691, 300 jours) n’est pas compté : depuis le 24 déc. 2026, il ne se dit plus que le soir ; les actes des vertus théologales valent quelle qu’en soit la formule d’un catéchisme approuvé (n° 36)."
+   "note": "Le Credo y est en latin, langue de la concession ; le Confiteor (n° 691, 300 jours) n’est pas compté : depuis le 24 déc. 2026, il se dit le soir (fiche « Confiteor ») ; les actes des vertus théologales valent quelle qu’en soit la formule d’un catéchisme approuvé (n° 36)."
   },
   "paroissien:priere-du-soir": {
-   "ref": "Ench. 1952, n° 43 et 691",
+   "ref": "Ench. 1952, n° 43",
    "frequence": "une fois le jour",
-   "intention": "pour le Confiteor : se reconnaître pécheur devant Dieu avec un cœur contrit",
    "partielles": [
     {
      "ans": 5,
      "texte": "5 ans (Symbole des Apôtres, n° 43)"
-    },
-    {
-     "jours": 300,
-     "texte": "300 jours (Confiteor, n° 691, avec contrition)"
     }
    ],
    "langue": "latin",
-   "note": "Le Credo et le Confiteor y sont en français : aucune traduction approuvée n’a été trouvée pour ces textes ; pour l’indulgence, les dire en latin (la pièce entière « Prière du matin », dans la bibliothèque, donne les deux)."
+   "note": "Le Credo et le Confiteor y sont en français : aucune traduction approuvée n’a été trouvée pour ces textes ; pour l’indulgence, les dire en latin. À la prière du soir, le Confiteor se dit en latin depuis le 24 déc. 2026 (fiche « Confiteor », n° 691)."
+  },
+  "paroissien:confiteor": {
+   "ref": "Ench. 1952, n° 691 (S. Pén. Ap., 30 déc. 1940), vu sur l'image (p. 528-529, scan n547-n548)",
+   "frequence": "chaque fois",
+   "intention": "se reconnaître sincèrement pécheur devant Dieu, d’un cœur vraiment contrit, et se recommander aux prières de la sainte Vierge et de toute la cour céleste",
+   "partielles": [
+    {
+     "jours": 300,
+     "texte": "300 jours (Confiteor, avec contrition)"
+    }
+   ],
+   "langue": "latin",
+   "formule_originale": true,
+   "note": "500 jours (au lieu de 300) quand on le dit avant la sainte communion : non comptés ici. Le Misereatur et l’Indulgentiam ne sont pas dans la concession."
   },
   "sambucy:chapelet-saint-dominique": {
    "ref": "Ench. 1952, n° 395",

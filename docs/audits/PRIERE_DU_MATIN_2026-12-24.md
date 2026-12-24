@@ -100,11 +100,24 @@ aucune édition ancienne n'a été trouvée ; non repris.
 
 Le matin, « La Confession des péchés » du Paroissien (*Confiteor*, *Misereatur*, *Indulgentiam*, 94 mots) est sautée par deux extraits
 bornés par des ancres : « Le Symbole des Apôtres », puis « Invoquons la sainte Vierge ». Le texte de la pièce n'est pas touché ; la
-bibliothèque la donne entière. Le soir, le Paroissien donne les trois prières en entier, en français (« Je confesse à Dieu… »).
+bibliothèque la donne entière.
 
-**Ce que cela fait perdre** : les **300 jours du Confiteor** (Ench. 1952, n° 691), concédés en latin. Le Confiteor latin n'était que le
-matin ; celui du soir est en français, sans traduction approuvée connue. Pour gagner l'indulgence, le dire en latin le soir. La
-première version de cet audit disait à tort que rien d'indulgencié n'était perdu. La fiche du matin ne compte plus ces 300 jours.
+**Le soir, en latin** (décision de l'utilisateur, même jour). Sous le titre du soir, les trois prières latines du matin remplacent la
+version française, elle aussi sautée par des ancres. Le français reste lisible dans la pièce entière du soir, à la bibliothèque.
+Elles forment une pièce à part, `paroissien:confiteor`, copie mot pour mot du passage du matin (`composees.test.ts` le vérifie) :
+réemployer la pièce du matin aurait répété un même texte matin et soir et compté les indulgences du *Credo* et des trois actes le soir.
+
+**Indulgence** : **300 jours**, Ench. 1952, n° 691, vu sur l'image (p. 528-529). Conditions : se reconnaître sincèrement pécheur devant
+Dieu, d'un cœur vraiment contrit, et se recommander à la sainte Vierge et à toute la cour céleste. Aucune limite d'une fois par jour.
+500 jours avant la sainte communion : non comptés. *Misereatur* et *Indulgentiam* n'y sont pas compris. La concession omet « (et
+tibi, Pater) » et « (et te, Pater) », entre parenthèses dans le Paroissien.
+
+L'app compte maintenant ces 300 jours le soir. Elle ne les comptait pas le matin : `bilan.ts` écartait toute fiche latine sans
+traduction approuvée, même quand le texte est en latin. Le champ `formule_originale` d'une fiche dit que le texte livré est la formule
+même de la concession ; seule la fiche du Confiteor le porte.
+
+**Reste à voir** : pour la même raison, la fiche de la prière du matin (*Credo* latin, 5 ans ; actes de foi, d'espérance et de charité,
+3 ans chacun) n'est pas comptée dans le total du jour. Défaut antérieur, laissé tel quel.
 
 ## 4. Durée, avant et après
 
@@ -115,7 +128,7 @@ Estimation de l'app (120 mots par minute, une demi-minute au moins par morceau),
 | matin, avant | 18,6 | 18,6 | 18,6 | 18,6 | 18,6 | 18,6 | 18,6 |
 | matin, après | 13,2 | 12,9 | 12,7 | 13,0 | 14,6 | 12,4 | 13,9 |
 | soir, avant | 10,9 | 10,4 | 10,9 | 10,9 | 11,2 | 11,1 | 10,5 |
-| soir, après | 12,0 | 11,6 | 12,0 | 12,1 | 12,3 | 12,2 | 11,6 |
+| soir, après | 11,7 | 11,2 | 11,7 | 11,7 | 11,9 | 11,8 | 11,3 |
 
 Par partie, le matin (mots comptés) : Prière du matin 786 → 812 ; actes de foi, d'espérance et de charité 106 ; offrande 582
 → 168 à 391 ; devoirs 637 → 90 à 194 ; supplique 0 → 194 à 220 ; intentions et recommandations 121.
@@ -132,8 +145,8 @@ Réponse de l'utilisateur (24 déc.) : **seul le n° 2 est retenu, et fait** (§
 1. **Crux ave et prière pour les agonisants le soir seulement** : 1 min de moins le matin. Perdu : une récitation sur trois
    de la prière pour les agonisants (rappel voulu matin, midi et soir), avec ses
    300 jours, et les 5 × 500 jours de l'*O Crux ave* du matin.
-2. **Confiteor le soir seulement** : 0,8 min. **Retenu.** Perdu : les 300 jours du
-   Confiteor latin (n° 691) ; le Paroissien l'imprime aux deux prières.
+2. **Confiteor le soir seulement** : 0,8 min. **Retenu.** Dit en latin le soir,
+   il garde ses 300 jours (n° 691). Perdu : une des deux récitations du Paroissien.
 3. **Une seule prière à la sainte Vierge** : retirer « Sainte Vierge, Mère de Dieu, ma mère et ma patronne » et garder le
    Salve Regina et les trois Ave : 0,5 min. Perdu : un paragraphe sans indulgence du Paroissien.
 4. **« Mon Dieu, vous connaissez ma faiblesse »** : l'oraison de Prime demande déjà la grâce de la journée : 0,5 min. Perdu : un

@@ -61,6 +61,13 @@ describe('indulgences', () => {
 		const deux = ['prog:priere-du-matin', 'prog:priere-du-soir'];
 		expect(gagne(deux, IND) - gagne(deux, sans)).toBe(600);
 	});
+	it('n° 691 : le Confiteor latin compte 300 jours le soir, rien le matin (décision du 24 déc.)', () => {
+		const sans = { ...IND, fiches: { ...IND.fiches } };
+		delete sans.fiches['paroissien:confiteor'];
+		const gagne = (id: string, ind: Indulgences) => enJours(indulgencesDuJour(jr, (l) => (l.id === id ? 1 : 0), new Map(), ind).gagnees);
+		expect(gagne('prog:priere-du-soir', IND) - gagne('prog:priere-du-soir', sans)).toBe(300);
+		expect(gagne('prog:priere-du-matin', IND) - gagne('prog:priere-du-matin', sans)).toBe(0);
+	});
 	it('n° 250 : la neuvaine du premier vendredi compte, une seule fois le jour où tombe aussi celle de S. Alphonse', () => {
 		const jour = (date: string) => journee(PROGRAMME, { jour: CALENDRIER.find((j) => j.date === date)!, pratiques: PLAN, corps });
 		const sans = { ...IND, fiches: { ...IND.fiches } };
