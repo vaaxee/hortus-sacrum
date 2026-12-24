@@ -37,7 +37,7 @@ test('la prière du matin quittée se reprend où on l’a laissée', async ({ p
 		.first()
 		.evaluate((a: HTMLElement) => a.click());
 	await page.locator('#ligne-prog\\:priere-du-matin a.titre').click();
-	await expect(bouton(page)).toHaveText(/^Reprendre\sà : \S+/);
+	await expect(bouton(page)).toHaveText(/^Reprendre à : \S+/);
 	expect(await defiler(page)).toBeLessThan(5);
 	await bouton(page).click();
 	await expect.poll(async () => (await lu(page)).texte).toBe(avant.texte);

@@ -226,7 +226,7 @@
 			<Ornement nom="fleuron" />
 			{#if proposee}
 				<button type="button" class="reprendre" onclick={reprendre}
-					>Reprendre{#if proposee.nom}<span class="ou">&nbsp;à : {proposee.nom}</span>{/if}</button
+					><span class="ou">Reprendre{proposee.nom ? ` à : ${proposee.nom}` : ''}</span></button
 				>
 			{/if}
 		</div>
