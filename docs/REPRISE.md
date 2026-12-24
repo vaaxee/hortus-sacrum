@@ -211,3 +211,7 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :
     `docs/audits/PRIERE_DU_MATIN_2026-12-24.md` (attribution des litanies, durées, suggestions à décider au § 5).
+17. **Compteur d'indulgences : corrigé (24 déc., branche `claude/compteur-indulgences`).** Une fiche latine compte quand le texte
+    livré porte la formule de la concession, ou une formule qu'elle admet (`formule_originale` dans `indulgences.json`). Ajoutés :
+    prière du matin (Credo latin et trois actes, 14 ans), oraison à saint Gabriel (3 ans). Les textes livrés en français seul restent
+    hors du compte : `docs/audits/COMPTEUR_INDULGENCES_2026-12-24.md`.

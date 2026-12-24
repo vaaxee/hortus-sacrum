@@ -25,8 +25,11 @@ export interface Fiche {
 	langue?: 'latin' | 'italien' | 'français';
 	/** Traduction française approuvée selon le can. 934 § 2, quand la concession n'est pas en français. */
 	traduction?: string;
-	/** Le texte livré est la formule même de la concession, dans sa langue : aucune traduction n'est à approuver. */
-	formule_originale?: boolean;
+	/**
+	 * Le texte livré porte la formule même de la concession, dans sa langue, ou une formule que la concession admet : aucune
+	 * traduction n'est à approuver. Une phrase, quand la note ordinaire ne suffit pas à le dire.
+	 */
+	formule_originale?: boolean | string;
 }
 
 /**
@@ -55,6 +58,7 @@ export function mentionDuTexte(t: { indulgence?: string; original?: string }): s
 /** Note sur la langue (can. 934 § 2) : l'indulgence d'une prière concédée en latin ou en italien suit sa traduction approuvée. */
 export function noteDeTraduction(f: Fiche): string | null {
 	if (f.langue === 'français') return null;
+	if (typeof f.formule_originale === 'string') return f.formule_originale;
 	if (f.formule_originale) return `Texte dans la langue de la concession (${f.langue}).`;
 	if (f.traduction) return `Traduction approuvée : ${f.traduction}.`;
 	return "En français, l'indulgence n'est gagnée qu'avec une traduction approuvée (can. 934 § 2) ; sinon, dire la formule de la concession.";

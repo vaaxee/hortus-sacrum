@@ -278,7 +278,7 @@
    "traduction": "Beringer, Les Indulgences (1925), traduction reconnue fidèle par la S. Pénitencerie (décret du 11 juillet 1925) ; Pater, Ave, Gloria usuels : fidélité notoire (L’Ami du clergé, 9 avril 1931, p. 252-253)"
   },
   "jardin:a-saint-gabriel-archange": {
-   "ref": "Ench. 1952, n° 449 (Deus, qui inter ceteros Angelos)",
+   "ref": "Ench. 1952, n° 449 (Deus, qui inter ceteros Angelos ; S. Pén. Ap., 25 avr. 1949), vu sur l'image (p. 327, scan n346)",
    "frequence": "chaque fois",
    "partielles": [
     {
@@ -286,8 +286,9 @@
      "texte": "3 ans"
     }
    ],
-   "note": "Neuvaine de prières quelconques à saint Gabriel : 5 ans une fois le jour (n° 448), non comptée ici.",
-   "langue": "latin"
+   "langue": "latin",
+   "formule_originale": "La dire en latin, langue de la concession ; le français qui suit n’est là que pour l’intelligence du texte.",
+   "note": "La conclusion, abrégée ici, se dit en entier : « Qui vivis et regnas in sæcula sæculorum. Amen. » Neuvaine de prières quelconques à saint Gabriel : 5 ans une fois le jour (n° 448), non comptée ici."
   },
   "jardin:les-sept-douleurs-de-marie": {
    "ref": "Ench. 1952, n° 383",
@@ -430,8 +431,8 @@
    "note": "Concession pour des prières quelconques (ou pour l’acte, quelle qu’en soit la formule) : la langue est indifférente."
   },
   "paroissien:priere-du-matin": {
-   "ref": "Ench. 1952, n° 36 et 43",
-   "frequence": "une fois le jour",
+   "ref": "Ench. 1952, n° 36 (S. Pén. Ap., 17 févr. 1932) et 43 (S. Pén. Ap., 12 avr. 1940), vus sur l'image (p. 12 et 14-15, scan n27 et n29-n30)",
+   "frequence": "chaque fois",
    "partielles": [
     {
      "ans": 5,
@@ -451,11 +452,12 @@
     }
    ],
    "langue": "latin",
-   "note": "Le Credo y est en latin, langue de la concession ; le Confiteor (n° 691, 300 jours) n’est pas compté : depuis le 24 déc. 2026, il se dit le soir (fiche « Confiteor ») ; les actes des vertus théologales valent quelle qu’en soit la formule d’un catéchisme approuvé (n° 36)."
+   "formule_originale": "Le Credo est dit dans la langue de la concession (latin) ; pour les trois actes, la concession admet toute formule d’un catéchisme approuvé.",
+   "note": "Actes de foi, d’espérance et de charité : « quavis adhibita formula, dummodo haec proposita sit in aliquo ex catechismis a legitima ecclesiastica Auctoritate approbatis » (n° 36). Les trois formules du Paroissien sont, mot pour mot, celles du Catéchisme théologique complet (Lille, Société de Saint-Charles Borromée, 1888, p. 11 ; permis d’imprimer, Cambrai, 19 déc. 1887). Le Confiteor (n° 691, 300 jours) n’est pas compté ici : depuis le 24 déc. 2026, il se dit le soir (fiche « Confiteor »)."
   },
   "paroissien:priere-du-soir": {
    "ref": "Ench. 1952, n° 43",
-   "frequence": "une fois le jour",
+   "frequence": "chaque fois",
    "partielles": [
     {
      "ans": 5,
