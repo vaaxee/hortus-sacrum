@@ -5,7 +5,15 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { heuresDe } from '../programme/heures.ts';
-import { breviaireDuJour, chargerCommuns, jourDuBreviaire, type CommunsBreviaire, type FichierJour } from './breviaire.ts';
+import {
+	breviaireDuJour,
+	chargerCommuns,
+	jourDuBreviaire,
+	oraisonDe,
+	oraisonDuJour,
+	type CommunsBreviaire,
+	type FichierJour
+} from './breviaire.ts';
 
 const racine = new URL('../../../../data/office/breviaire/2026-2027/', import.meta.url);
 const lire = <T>(f: string) => JSON.parse(readFileSync(new URL(f, racine), 'utf-8')) as T;
@@ -47,5 +55,26 @@ describe('Bréviaire romain 2026-2027', () => {
 		expect((await breviaireDuJour('2026-12-25', fetchLocal))?.office).toMatch(/Nativitate/);
 		expect(await breviaireDuJour('2026-11-28', fetchLocal)).toBeNull();
 		expect(await breviaireDuJour('2030-01-01', fetchLocal)).toBeNull();
+	});
+
+	it('l’oraison du saint : celle de sa messe, nom du commun rempli, sans versets ni commémoraison', async () => {
+		const xavier = oraisonDe(communs, lire<FichierJour>('12-03.json'))!;
+		expect(xavier.startsWith('Deus, qui Indiárum gentes beáti Francísci prædicatióne')).toBe(true);
+		expect(xavier).toContain('℟. Amen.');
+		expect(xavier).not.toContain('Dómine, exáudi');
+		expect(xavier).not.toContain('Excita'); // commémoraison de la férie de l’Avent, à part
+		expect(oraisonDe(communs, lire<FichierJour>('12-07.json'))).toContain('beátum Ambrósium minístrum');
+		expect(await oraisonDuJour('2027-01-15', fetchLocal)).toMatch(/^Deus, qui nos beáti Pauli Confessóris tui/);
+		expect(await oraisonDuJour('2030-01-01', fetchLocal)).toBeNull();
+	});
+
+	it('chaque fête de saint de l’année a son oraison', () => {
+		const cal = JSON.parse(readFileSync(new URL('../../../../data/calendar/2026-2027.json', import.meta.url), 'utf-8')) as {
+			date: string;
+			est_fete_sanctorale: boolean;
+		}[];
+		const jours = cal.filter((j) => j.est_fete_sanctorale && j.date >= communs.jours.debut && j.date <= communs.jours.fin);
+		expect(jours.length).toBeGreaterThan(200);
+		for (const j of jours) expect(oraisonDe(communs, lire<FichierJour>(`${j.date.slice(5)}.json`)), j.date).toMatch(/℟\. Amen\.$/u);
 	});
 });

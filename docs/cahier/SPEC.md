@@ -334,7 +334,11 @@ l'architecture si elle est mauvaise.
     les morts, culte des saints, Passion, sainte Vierge, Trinité, Notre-Seigneur ; de même pour celles de sainte
     Mechtilde ;
   - à la fin de l'office du saint du jour, on ajoute la prière de sainte Gertrude propre à sa catégorie (vierge, vierge et
-    martyre, confesseur…), avec le nom du saint à la place du « N. ».
+    martyre, confesseur…), avec le nom du saint à la place du « N. » ; la prière propre du saint quand le livre en
+    donne une (saint Michel, ange gardien, saint Jean, saint Benoît, sainte Anne, sainte Madeleine, sainte Gertrude) ;
+  - (22 déc. 2026) avant elle, l'**oraison de la messe** du saint (collecte de la fête, la même qu'à Laudes) ; et le saint
+    dont on fait l'office (lui seul, non les saints commémorés ni les autres éloges) a sa vie, son oraison et cette
+    prière **en tête du Martyrologe** sur Aujourd'hui.
 - **Refonte de la liste** : la liste actuelle est **remplacée** par le programme. On garde les ajouts personnels, les
   durées et les rappels ; l'ancienne liste reste dans l'historique des versions.
 - **Filtres** par thème et par type sur les prières, et sur les autres contenus quand c'est utile.

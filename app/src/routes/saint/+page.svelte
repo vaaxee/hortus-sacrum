@@ -8,6 +8,10 @@
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 	import { db } from '#lib/db.ts';
 	import { avecLeNom, priereDuSaint } from '#lib/gertrude.ts';
+	import { oraisonDuJour } from '#lib/office/breviaire.ts';
+
+	/** « 235 » → « p. 235 » ; « p. 235-237 (PDF …) » tel quel. */
+	const pages = (p: string) => (p.startsWith('p.') ? p : `p. ${p}`);
 	import type { Texte } from '#lib/types.ts';
 
 	/** Office du jour et vie du saint : leçons du IIe nocturne du Bréviaire (Divino Afflatu), français et latin. */
@@ -39,6 +43,14 @@
 			return;
 		}
 		db.textes.get(p.id).then((t) => (texteGertrude = t && !t.supprimeLe ? t : undefined));
+	});
+	// l'oraison de la messe du saint (collecte, la même à Laudes), avant la prière de sainte Gertrude (décision du 22 déc.)
+	let oraison = $state<string | null>(null);
+	$effect(() => {
+		const d = date;
+		oraison = null;
+		if (!priere) return;
+		oraisonDuJour(d).then((o) => (oraison = o));
 	});
 	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 </script>
@@ -83,6 +95,25 @@
 	{/if}
 	<LectureGueranger {date} {jour} titre="Dom Guéranger, L’Année liturgique" />
 
+	{#if priere && oraison}
+		<section class="page oraison" aria-label="Oraison de la messe du saint">
+			<article class="texte">
+				<p class="pc rub centre">Oraison de la messe</p>
+				<div class="lecture" lang="la">
+					<p class="rub">Orémus.</p>
+					{@html rendre(oraison)}
+				</div>
+			</article>
+			<aside class="marge" aria-label="Source">
+				<details open>
+					<summary><span class="pc">Source</span></summary>
+					<p class="imprime"><em>Missale Romanum</em>, collecte de la fête ; la même oraison à Laudes (rubriques de 1954)</p>
+					<p>Texte latin de Divinum Officium ; le français attend la transcription d’Hugueny (1934).</p>
+				</details>
+			</aside>
+		</section>
+	{/if}
+
 	{#if priere && texteGertrude}
 		<section class="page gertrude" aria-label="Prière de sainte Gertrude au saint du jour">
 			<article class="texte">
@@ -93,7 +124,7 @@
 				<details open>
 					<summary><span class="pc">Source</span></summary>
 					<p class="imprime">
-						{texteGertrude.source.ouvrage}{#if texteGertrude.source.page}, p. {texteGertrude.source.page}{/if}
+						{texteGertrude.source.ouvrage}{#if texteGertrude.source.page}, {pages(texteGertrude.source.page)}{/if}
 					</p>
 					<p><a href="/prieres/{encodeURIComponent(texteGertrude.id)}">Ouvrir la prière</a></p>
 				</details>

@@ -544,8 +544,15 @@ describe('neuvaine à saint François-Xavier (Québec 1880), aux dates de Bering
 		jours.forEach((date, k) => {
 			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
 			const attendu = k === 0 ? ['## Considération pour la veille de la neuvaine'] : [`## ${JOURS[k - 1]} jour`, undefined, undefined];
-			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual(attendu);
-			if (k > 0) expect(s.slice(1).map((x) => x.texte), date).toEqual(['xavier1880:prieres-neuvaine', 'xavier1880:litanies-saint-francois-xavier']);
+			expect(
+				s.map((x) => x.extrait?.section?.split('.')[0]),
+				date
+			).toEqual(attendu);
+			if (k > 0)
+				expect(
+					s.slice(1).map((x) => x.texte),
+					date
+				).toEqual(['xavier1880:prieres-neuvaine', 'xavier1880:litanies-saint-francois-xavier']);
 			const t = extraire(corps(s[0].texte!)!, s[0].extrait)!;
 			expect(t, date).toBeTruthy();
 			expect(t, date).not.toMatch(/page 41/);
@@ -559,11 +566,16 @@ describe('neuvaine à saint Joseph pour une grâce particulière (Confrérie de 
 		const t = corps(ID)!;
 		expect(t.match(/^## .*$/gm)).toEqual([
 			'## Prière préparatoire',
-			...['Ier', 'IIe', 'IIIe', 'IVe', 'Ve', 'VIe', 'VIIe', 'VIIIe', 'IXe'].map((n) => expect.stringMatching(new RegExp(`^## ${n} jour\\. Saint Joseph`)))
+			...['Ier', 'IIe', 'IIIe', 'IVe', 'Ve', 'VIe', 'VIIe', 'VIIIe', 'IXe'].map((n) =>
+				expect.stringMatching(new RegExp(`^## ${n} jour\\. Saint Joseph`))
+			)
 		]);
 		for (const j of CALENDRIER) {
 			const jr = calculer(j.date);
-			expect([...jr.lignes, ...jr.lectures].some((l) => l.sections.some((x) => x.texte === ID)), j.date).toBe(false);
+			expect(
+				[...jr.lignes, ...jr.lectures].some((l) => l.sections.some((x) => x.texte === ID)),
+				j.date
+			).toBe(false);
 		}
 	});
 });
@@ -575,7 +587,10 @@ describe('neuvaine au Saint-Esprit de saint Alphonse (Tournois 1897), de l’Asc
 		expect(jours).toEqual(joursAvant('2027-05-16', 10));
 		jours.forEach((date, k) => {
 			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
-			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual([`## ${k + 1}${k ? 'e' : 're'} méditation`]);
+			expect(
+				s.map((x) => x.extrait?.section?.split('.')[0]),
+				date
+			).toEqual([`## ${k + 1}${k ? 'e' : 're'} méditation`]);
 			expect(extraire(corps(s[0].texte!)!, s[0].extrait), date).toMatch(/### Affections et prières/);
 		});
 	});
@@ -593,7 +608,10 @@ describe('méditations de l’Avent de saint Alphonse (Tournois 1897), demande d
 		for (const j of jours) {
 			const s = lecture(j.date)!.sections.filter((x) => x.genre === 'texte');
 			const attendu = `## ${rang(j.tempora!)} ${JOURS[Number(j.tempora!.slice(-1))]}`;
-			expect(s.map((x) => x.extrait?.section?.split('.')[0]), j.date).toEqual([attendu]);
+			expect(
+				s.map((x) => x.extrait?.section?.split('.')[0]),
+				j.date
+			).toEqual([attendu]);
 			expect(extraire(corps(s[0].texte!)!, s[0].extrait), j.date).toMatch(/### Affections et prières/);
 		}
 	});
@@ -609,9 +627,10 @@ describe('méditations de l’Avent de saint Alphonse (Tournois 1897), demande d
 		expect(jours).toEqual(joursAvant('2026-12-25', 9));
 		jours.forEach((date, k) => {
 			const s = lecture(date)!.sections.filter((x) => x.genre === 'texte');
-			expect(s.map((x) => [x.texte, x.extrait?.section?.split(',')[0]]), date).toEqual([
-				['liguori:meditations-neuvaine-noel', `## ${k + 1}${k ? 'e' : 're'} Méditation`]
-			]);
+			expect(
+				s.map((x) => [x.texte, x.extrait?.section?.split(',')[0]]),
+				date
+			).toEqual([['liguori:meditations-neuvaine-noel', `## ${k + 1}${k ? 'e' : 're'} Méditation`]]);
 			const m = extraire(corps(s[0].texte!)!, s[0].extrait)!;
 			expect(m, date).not.toMatch(/Affections/);
 			// une citation commune (Is., 9, 6) au plus : aucun texte repris
@@ -641,9 +660,10 @@ describe('méditations de Noël et de l’Épiphanie de saint Alphonse (Tournois
 			expect([l.section, l.compte]).toEqual(['spirituel', true]);
 			const s = l.sections.filter((x) => x.genre === 'texte');
 			const jour = Number(date.slice(8));
-			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual([
-				`## ${jour}${jour === 1 ? 'er' : ''} ${MOIS[date.slice(5, 7)]}`
-			]);
+			expect(
+				s.map((x) => x.extrait?.section?.split('.')[0]),
+				date
+			).toEqual([`## ${jour}${jour === 1 ? 'er' : ''} ${MOIS[date.slice(5, 7)]}`]);
 			expect(extraire(corps(s[0].texte!)!, s[0].extrait), date).toMatch(/### Affections et prières/);
 		}
 		expect(ligne(calculer('2026-12-25'), ID)).toBeUndefined();
@@ -664,7 +684,13 @@ describe('neuvaine à sainte Anne (Montréal 1878), du 17 au 25 juillet', () => 
 		expect(jours).toEqual(joursAvant('2027-07-26', 9));
 		jours.forEach((date, k) => {
 			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
-			expect(s.map((x) => x.extrait?.section?.split('.')[0]), date).toEqual([`## ${ORD[k]} jour`, '## Prières que l’on doit faire chaque jour à la fin des Exercices de la Neuvaine'.replace('’', "'")]);
+			expect(
+				s.map((x) => x.extrait?.section?.split('.')[0]),
+				date
+			).toEqual([
+				`## ${ORD[k]} jour`,
+				'## Prières que l’on doit faire chaque jour à la fin des Exercices de la Neuvaine'.replace('’', "'")
+			]);
 			for (const x of s) {
 				const t = extraire(corps(x.texte!)!, x.extrait)!;
 				expect(t, date).toBeTruthy();
@@ -778,7 +804,10 @@ describe('lot B des archiconfréries intégré (décisions du 26 nov.)', () => {
 			const annonces = lignes.filter((l) => ANNONCE.test(l));
 			expect(annonces, date).toHaveLength(5);
 			expect(new Set(annonces).size, date).toBe(5);
-			expect(annonces.filter((l) => !/^### \d+° /.test(l)), date).toEqual([]);
+			expect(
+				annonces.filter((l) => !/^### \d+° /.test(l)),
+				date
+			).toEqual([]);
 			const fruits = s.filter((x) => x.texte === 'rosairevivant1841:fruits-des-quinze-mysteres');
 			expect(fruits, date).toHaveLength(5);
 			for (const f of fruits) expect(extraire(corps(f.texte!)!, f.extrait), date).toMatch(/^\*Fruit d[eu] [Mm]ystère :\*/);
@@ -893,7 +922,10 @@ describe('neuvaine aux saints Auxiliaires (Hammer 1909, traduction de travail), 
 				const s = saints(date)!;
 				expect(s[0], date).toMatch(/^## Prière préparatoire/);
 				expect(s.at(-1), date).toMatch(/^## Prière pour la fin/);
-				expect(s.some((x) => x.endsWith(nom)), `${date} ${nom}`).toBe(true);
+				expect(
+					s.some((x) => x.endsWith(nom)),
+					`${date} ${nom}`
+				).toBe(true);
 			}
 		// Acace (Martyrologe du 8 mai) : du 29 avril au 7 mai (décision du 2 déc.)
 		expect(joursAvant('2027-05-08', 9)[0]).toBe('2027-04-29');
@@ -933,8 +965,21 @@ describe('neuvaine aux quatorze saints Auxiliaires, avant l’anniversaire du ba
 	});
 	it('datesDuProfil : rubrique → « MM-JJ », sans les fêtes supprimées', () => {
 		const f = (profil: string, mois: number, jour: number, supprimeLe?: string) =>
-			({ id: profil + mois, titre: '', genre: 'anniversaire', mois, jour, rappelVeille: false, notes: '', profil, supprimeLe }) as unknown as FetePerso;
-		expect(datesDuProfil([f('bapteme', 1, 5, '2026-01-01'), f('bapteme', 1, 12), f('patron', 3, 19)])).toEqual({ bapteme: '01-12', patron: '03-19' });
+			({
+				id: profil + mois,
+				titre: '',
+				genre: 'anniversaire',
+				mois,
+				jour,
+				rappelVeille: false,
+				notes: '',
+				profil,
+				supprimeLe
+			}) as unknown as FetePerso;
+		expect(datesDuProfil([f('bapteme', 1, 5, '2026-01-01'), f('bapteme', 1, 12), f('patron', 3, 19)])).toEqual({
+			bapteme: '01-12',
+			patron: '03-19'
+		});
 	});
 });
 
@@ -961,7 +1006,10 @@ describe('octave d’actions de grâces de l’Immaculée Conception (Québec 18
 		expect(jours).toEqual(joursAvant('2026-12-16', 8));
 		jours.forEach((date, k) => {
 			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
-			expect(s.map((x) => x.extrait!.section), date).toEqual([
+			expect(
+				s.map((x) => x.extrait!.section),
+				date
+			).toEqual([
 				"## Prières communes à chaque jour de l'octave d'actions de grâces",
 				`### ${ORD[k]} Jour.`,
 				...(k === 7 ? ["## Hymne d'actions de grâces, en l'honneur de l'Immaculée Conception"] : [])
@@ -981,7 +1029,11 @@ describe('neuvaine des sept Douleurs (Hammer 1909, traduction de travail), deux 
 		const j = jours('prog:neuvaine-sept-douleurs-septembre');
 		expect(j).toEqual(joursAvant('2027-09-15', 9));
 		j.forEach((date, k) => {
-			expect(sections(date, 'prog:neuvaine-sept-douleurs-septembre'), date).toEqual(['## Prière préparatoire', `## ${ORDINAUX[k]} jour`, '## Oraison jaculatoire']);
+			expect(sections(date, 'prog:neuvaine-sept-douleurs-septembre'), date).toEqual([
+				'## Prière préparatoire',
+				`## ${ORDINAUX[k]} jour`,
+				'## Oraison jaculatoire'
+			]);
 			expect(textesDe(calculer(date), 'prog:sept-douleurs-septembre'), date).toEqual(['jardin:les-sept-douleurs-de-marie']);
 		});
 	});
@@ -999,7 +1051,10 @@ describe('neuvaine des sept Douleurs (Hammer 1909, traduction de travail), deux 
 			]);
 			if (samedi) expect(textesDe(calculer(date), 'prog:devotion-samedi'), date).toContain('beringer:coeur-afflige-de-marie');
 			// le don du jour (une partie du même exercice) n'est pas dit en plus
-			expect([...calculer(date).textes.keys()].filter((t) => t.startsWith('beringer:don-')), date).toEqual([]);
+			expect(
+				[...calculer(date).textes.keys()].filter((t) => t.startsWith('beringer:don-')),
+				date
+			).toEqual([]);
 		});
 	});
 });
@@ -1017,7 +1072,10 @@ describe('mois de saint Joseph (Confrérie de Montréal), chaque jour de mars', 
 			['2027-03-31', '## Prière pour le trente-unième jour']
 		]) {
 			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
-			expect(s.map((x) => x.extrait!.section), date).toEqual(['## Prière préparatoire', titre]);
+			expect(
+				s.map((x) => x.extrait!.section),
+				date
+			).toEqual(['## Prière préparatoire', titre]);
 			for (const x of s) expect(extraire(corps(x.texte!)!, x.extrait), date).toBeTruthy();
 		}
 	});
@@ -1087,4 +1145,27 @@ describe('examen particulier (décisions du 11 déc. 2026)', () => {
 		expect(texte).toContain('Me voici, Seigneur, tout couvert de confusion');
 		expect(texte.indexOf('## Le Symbole des Apôtres')).toBeGreaterThan(texte.indexOf('Me voici'));
 	});
+});
+
+describe('prière propre du saint du jour et rotation du mardi', () => {
+	// un mardi où tomberait S. Benoît ou Ste Gertrude (16 nov. 2027, 21 mars 2028) : quatre mardis de suite, pour
+	// passer par chaque cran de la roue « roue:gertrude-2 »
+	const mardis = ['2026-12-01', '2026-12-08', '2026-12-15', '2026-12-22'];
+	for (const [office, id] of [
+		['Ste Gertrude, Vierge', 'gertrude:demande-par-sainte-gertrude'],
+		['S. Benoît, Abbé', 'gertrude:a-saint-benoit']
+	])
+		it(`${office} un mardi : sa prière au saint du jour, une seule fois, sans conflit`, () => {
+			for (const date of mardis) {
+				const jour = { ...jourDe(date), office, est_fete_sanctorale: true };
+				const jr = journee(PROGRAMME, { jour, pratiques: PLAN, corps });
+				expect(jr.conflits, date).toEqual([]);
+				const saint = jr.lectures.find((l) => l.id === 'lec:saint');
+				expect(
+					saint?.sections.map((s) => s.texte),
+					date
+				).toContain(id);
+				expect(textesDe(jr, 'prog:devotion-mardi'), date).not.toContain(id);
+			}
+		});
 });

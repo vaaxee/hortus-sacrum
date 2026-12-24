@@ -227,6 +227,45 @@
       "forme": ["oraison"],
       "releve": "2026-11-22"
     },
+    "gertrude:a-l-ange-gardien": {
+      "fin": ["action-de-graces", "louange", "propitiation", "demande"],
+      "objet": ["anges", "sacre-coeur"],
+      "grace": ["salut", "preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gertrude:a-saint-jean-evangeliste": {
+      "fin": ["demande"],
+      "objet": ["saints", "jesus-christ"],
+      "grace": ["perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gertrude:a-saint-michel": {
+      "fin": ["louange", "demande"],
+      "objet": ["anges"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gertrude:a-sainte-anne": {
+      "fin": ["louange", "demande"],
+      "objet": ["saints", "sainte-vierge", "jesus-christ"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "gertrude:a-sainte-marie-madeleine": {
+      "fin": ["action-de-graces", "demande"],
+      "objet": ["jesus-christ", "saints"],
+      "grace": ["charite", "preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
     "gertrude:a-un-martyr": {
       "fin": ["adoration", "demande", "louange"],
       "objet": ["trinite", "saints"],

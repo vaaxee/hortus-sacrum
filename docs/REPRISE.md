@@ -123,6 +123,33 @@ tous les jours ») : `semaines` sur le combat (1, 2 ou 3 au départ, 2 par défa
 `carnet.ts`). À l'échéance rien ne change seul : « Une semaine de plus » ou « Choisir le suivant ». Les combats d'avant
 n'ont pas de durée : la page propose d'en fixer une.
 
+## Saint du jour (22 déc., branche `claude/saint-du-jour-1797923350`)
+
+Demande de l'utilisateur : avec la prière de sainte Gertrude, l'oraison de la messe du saint ; et le tout, avec la vie du
+saint, sous le bouton « Martyrologe », pour le saint principal seulement.
+
+- **Oraison** : celle de Laudes dans le Bréviaire déjà calculé (`oraisonDe()` / `oraisonDuJour()`,
+  `app/src/lib/office/breviaire.ts`) : selon les rubriques, l'office d'un saint prend la collecte de sa messe, et Divinum
+  Officium a déjà rempli le nom des communs (« beátum Ambrósium »). Aucune donnée nouvelle. **Latin seul** (REFONTE
+  § 5.5) ; le français attend Hugueny (A_FOURNIR.md). Tests : `breviaire.test.ts` (chaque fête de saint de l'année a la
+  sienne).
+- **Martyrologe** : composant `app/src/lib/SaintDuJour.svelte` en tête du `<details class="martyrologe">`, trois parties
+  repliées (sa vie = leçons du IIe nocturne ; oraison ; prière de sainte Gertrude avec le nom). Affiché quand
+  `priereDuSaint()` répond : fête sanctorale d'un saint, non les commémoraisons ni les autres éloges. Aucune ligne
+  ajoutée à la journée (même textes que `/saint`, second accès) : `journee()` et l'unicité ne bougent pas.
+- **`priereDuSaint()`** reconnaît aussi « Ss. » (le calendrier écrit « Ss. Philippe et Jacques ») et les fêtes de saints
+  au titre sans « S. » en tête (« Les Ss. Apôtres Pierre et Paul », « Nativité de Saint Jean-Baptiste », « Conversion de
+  S. Paul », « Les Saints Innocents ») : prière générale ; toujours rien pour les fêtes du Seigneur, de la sainte Vierge,
+  de la Croix, des anges, les dédicaces, la Toussaint, les défunts et les vigiles.
+- E2E : `tests/e2e/saint-du-jour.spec.ts`.
+- **Prières propres** (demande du 22 déc.) : le livre de Denis (VIIe partie, p. 223-231) donne une prière propre à
+  saint Michel (29 sept., 8 mai), l'ange gardien (2 oct.), saint Jean (27 déc. et son octave), saint Benoît, sainte
+  Anne, sainte Madeleine et sainte Gertrude (la « Demande à Jésus-Christ par les mérites de sainte Gertrude ») : elles
+  remplacent la prière par catégorie ce jour-là (`PRIERES_PROPRES`). Cinq transcrites le 22 déc. (scan archive.org
+  de la même 11e édition), avec la prière à sainte Gertrude dans la tentation (bibliothèque). Saint Benoît et sainte
+  Gertrude étaient déjà dans la roue `roue:gertrude-2` du mardi : ces deux jours, la roue donne l'invocation de tous les
+  Saints (`prog:devotion-mardi`, révision 5), testé sur chaque cran de la roue (`journee.test.ts`).
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
