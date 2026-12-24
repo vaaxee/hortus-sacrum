@@ -19,7 +19,7 @@
 
 	let imageAccueil = $state('jour');
 	try {
-		imageAccueil = localStorage.getItem('accueil-image') || 'jour';
+		imageAccueil = localStorage.getItem('accueil-image') === 'tableau' ? 'tableau' : 'jour';
 	} catch {
 		/* stockage indisponible */
 	}
@@ -266,7 +266,6 @@
 			>
 				<option value="jour">L’œuvre du jour</option>
 				<option value="tableau">Le tableau de Velázquez</option>
-				<option value="gravure">Sa gravure à l’or</option>
 			</select>
 		</label>
 		<p class="aide">Thème</p>

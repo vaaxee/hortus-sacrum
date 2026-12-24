@@ -8,7 +8,8 @@ import { vaut } from './programme/quand.ts';
 
 export interface Oeuvre {
 	id: string;
-	genre: 'gravure' | 'tableau' | 'enluminure';
+	/** En couleur seulement : ni gravure, ni grisaille. */
+	genre: 'tableau' | 'enluminure';
 	sujets: string[];
 	titre: string;
 	auteur: string;
@@ -21,6 +22,8 @@ export interface Oeuvre {
 	/** Dimensions du fichier livré, en pixels. */
 	l: number;
 	h: number;
+	/** Écart des teintes du fichier livré, mesuré par construire.py : 0 pour une image en un ton. */
+	couleur: number;
 }
 interface Regle {
 	sujets: string[];
@@ -69,7 +72,7 @@ export const sujetsDuJour = (d: DonneesIllustrations, j: JourIllustre): string[]
 	sujetsDeLaFete(d, j) ?? premiere(d.temps, j) ?? premiere(d.semaine, j) ?? [];
 
 /**
- * Une œuvre parmi celles de ces sujets : une autre chaque jour, à tour de rôle (gravure, tableau, enluminure).
+ * Une œuvre parmi celles de ces sujets : une autre chaque jour, à tour de rôle.
  * `decalage` : pour que deux pages du même jour ne montrent pas la même, quand le sujet en a plusieurs.
  */
 export function choisir(d: DonneesIllustrations, sujets: string[], date: string, decalage = 0): Oeuvre | null {

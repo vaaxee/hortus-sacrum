@@ -27,10 +27,17 @@ describe('œuvres', () => {
 			expect(existsSync(join(fichiers, `${o.id}.webp`)), o.id).toBe(true);
 			expect(o.l * o.h, o.id).toBeGreaterThan(0);
 			for (const c of [o.titre, o.auteur, o.date, o.musee, o.inventaire, o.licence]) expect(c, o.id).toBeTruthy();
-			expect(o.page, o.id).toMatch(/^https:\/\/(clevelandart\.org|www\.artic\.edu)\//);
+			expect(o.page, o.id).toMatch(/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu)\//);
 		}
 		expect(new Set(d.oeuvres.map((o) => o.id)).size).toBe(d.oeuvres.length);
 		expect(readdirSync(fichiers).length).toBe(d.oeuvres.length);
+	});
+	it('que des œuvres en couleur : ni gravure, ni grisaille', () => {
+		for (const o of d.oeuvres) {
+			expect(['tableau', 'enluminure'], o.id).toContain(o.genre);
+			// mesurée sur le fichier livré par engine/illustrations/construire.py : 0 pour une gravure, 10 à 40 pour une peinture
+			expect(o.couleur, o.id).toBeGreaterThan(9);
+		}
 	});
 	it('chaque sujet nommé par une règle a au moins une œuvre', () => {
 		const pages = Object.values(d.pages).flatMap((p) => (Array.isArray(p) ? p : Object.values(p).flat()));
@@ -71,10 +78,14 @@ describe('choix', () => {
 	});
 	it('un saint sans image n’en a pas, et surtout pas celle d’un homonyme', () => {
 		for (const o of [
-			'S. Thomas, Évêque et Martyr',
-			'S. Thomas d’Aquin, Confesseur et Docteur de l’Église',
+			'S. Thomas de Villeneuve, Évêque et Confesseur',
 			'S. Martin Ier, Pape et Martyr',
-			'S. Antoine de Padoue, Confesseur',
+			'S. Antoine Marie Zaccaria, Confesseur',
+			'S. Eustache et ses compagnons, Martyrs',
+			'S. Vincent Ferrier, Confesseur',
+			'S. Vincent de Paul, Confesseur',
+			'S. Philippe Benizi, Confesseur',
+			'S. François de Borgia, Confesseur',
 			'S. Augustin de Cantorbéry, Évêque et Confesseur',
 			'S. Jean-Baptiste de La Salle, Confesseur',
 			'S. Joseph Calasanz, Confesseur',
@@ -87,13 +98,14 @@ describe('choix', () => {
 			'S. Pierre, Martyr',
 			'S. Laurent Justinien, Évêque et Confesseur',
 			'Ste Marie-Madeleine de Pazzi, Vierge',
-			'S. Gabriel de l’Addolorata (de N.-D. des Douleurs), Confesseur',
-			'S. Bernardin de Sienne, Confesseur'
+			'S. Gabriel de l’Addolorata (de N.-D. des Douleurs), Confesseur'
 		]) {
 			expect(office(o), o).toBeTruthy();
 			expect(illustrationDuSaint(d, office(o)), o).toBeNull();
 		}
-		expect(illustrationDuSaint(d, office('S. Thomas, Apôtre'))?.id).toBe('thomas-beham');
+		expect(illustrationDuSaint(d, office('S. Thomas, Apôtre'))?.id).toBe('thomas-bedford');
+		expect(illustrationDuSaint(d, office('S. Thomas, Évêque et Martyr'))?.id).toBe('thomas-becket');
+		expect(illustrationDuSaint(d, office('S. Antoine de Padoue, Confesseur'))?.sujets).toEqual(['saint-antoine-padoue']);
 	});
 	it('le chapelet suit les mystères du jour ; une page sans sujet propre suit le jour', () => {
 		const j = du('2026-12-24');

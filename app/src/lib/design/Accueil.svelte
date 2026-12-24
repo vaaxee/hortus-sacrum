@@ -22,11 +22,12 @@
 		entrer: () => void;
 	} = $props();
 	let traduction = $state(false);
-	// image d'accueil : l'œuvre du jour (par défaut), le tableau de Velázquez ou sa gravure à l'or ; réglage gardé sur l'appareil
-	let image = $state<'jour' | 'tableau' | 'gravure'>('jour');
+	// image d'accueil : l'œuvre du jour (par défaut), ou le tableau de Velázquez ; réglage gardé sur l'appareil
+	// (l'ancien choix « gravure à l'or », retiré, revient à l'œuvre du jour)
+	let image = $state<'jour' | 'tableau'>('jour');
 	$effect(() => {
 		try {
-			image = (localStorage.getItem('accueil-image') as 'jour' | 'tableau' | 'gravure') || 'jour';
+			image = localStorage.getItem('accueil-image') === 'tableau' ? 'tableau' : 'jour';
 		} catch {
 			/* stockage indisponible */
 		}
@@ -54,12 +55,11 @@
 			<span class="cherub g"><Ornement nom="cherubin" taille={18} /></span>
 			<span class="cherub d"><Ornement nom="cherubin" taille={18} /></span>
 			<div class="arche" class:nue={image === 'jour' && !!oeuvre} aria-hidden="true">
-				{#if image === 'gravure'}<div class="gravure"></div>{:else if image === 'jour' && oeuvre}<Illustration
-						{oeuvre}
-						legende={false}
-						taille="100%"
-						attendre={false}
-					/>{:else}<img class="tableau" src="/accueil/velazquez.jpg" alt="" />{/if}
+				{#if image === 'jour' && oeuvre}<Illustration {oeuvre} legende={false} taille="100%" attendre={false} />{:else}<img
+						class="tableau"
+						src="/accueil/velazquez.jpg"
+						alt=""
+					/>{/if}
 			</div>
 			<div class="socle"><Ornement nom="perles" /></div>
 		</div>
@@ -78,7 +78,7 @@
 		{#if image === 'jour' && oeuvre}
 			<p class="credit"><em>{oeuvre.titre}</em>, {credit(oeuvre)}</p>
 		{:else}
-			<p class="credit">{image === 'gravure' ? 'D’après ' : ''}Velázquez, <em>Le Couronnement de la Vierge</em>, v. 1635</p>
+			<p class="credit">Velázquez, <em>Le Couronnement de la Vierge</em>, v. 1635</p>
 		{/if}
 	</div>
 </div>
@@ -213,14 +213,6 @@
 		aspect-ratio: auto;
 		padding: 0;
 		border: 0;
-	}
-	.gravure {
-		width: 100%;
-		height: 100%;
-		border-radius: 50% 50% 0 0 / 34% 34% 0 0;
-		background: var(--hs-or-texte); /* or sombre le jour, or clair la nuit */
-		-webkit-mask: url('/accueil/vierge.png') center 12% / cover no-repeat;
-		mask: url('/accueil/vierge.png') center 12% / cover no-repeat;
 	}
 	.tableau {
 		width: 100%;

@@ -28,7 +28,7 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 		!f.startsWith('/data/office/breviaire/') &&
 		!f.startsWith('/illustrations/')
 );
-// Ces mêmes fichiers (~37 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
+// Ces mêmes fichiers (~39 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
 // lancement avec réseau, puis à chaque ouverture : seuls les fichiers manquants sont pris) : sur un appareil sans
 // carte SIM, l'app doit tout avoir avant de quitter le wifi.
 const D_AVANCE = assets
@@ -50,6 +50,11 @@ function reseau(req: Request, ms: number): Promise<Response> {
 
 async function toutGarder() {
 	const donnees = await caches.open(DONNEES);
+	// les illustrations qui ne sont plus livrées sont effacées de l'appareil
+	for (const r of await donnees.keys()) {
+		const { pathname } = new URL(r.url);
+		if (pathname.startsWith('/illustrations/') && !D_AVANCE.includes(pathname)) await donnees.delete(r);
+	}
 	for (const f of D_AVANCE) {
 		if (await donnees.match(f)) continue;
 		try {
