@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { contenuDe } from './bilan.ts';
 import { journee } from './journee.ts';
+import { extraire } from './texte.ts';
 import type { Ligne } from './types.ts';
 import { CALENDRIER, corps, PLAN, PROGRAMME } from './donnees-de-test.ts';
 
@@ -23,6 +24,7 @@ function page(l: Ligne, de?: (s: Ligne['sections'][number]) => boolean): string 
 			.join('\n\n')
 	);
 }
+const blocs = (t: string) => t.split(/\n\s*\n/);
 const jourDeSemaine = (k: number) => CALENDRIER.find((j) => new Date(j.date + 'T12:00:00').getDay() === k)!;
 const ligneDu = (k: number, id: string) =>
 	journee(PROGRAMME, { jour: jourDeSemaine(k), pratiques: PLAN, corps }).lignes.find((l) => l.id === id)!;
@@ -42,37 +44,59 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 			expect(page(ligneDu(k, 'prog:triple-couronne'))).toContain('[Doux Cœur de mon Jésus, faites que je vous aime de plus en plus.]');
 		});
 
-	it('offrande du matin (dans la page de la prière du matin)', () => {
-		const l = ligneDu(1, 'prog:priere-du-matin');
-		const debut = l.sections.findIndex((s) => s.genre === 'editorial');
-		const fin = l.sections.findIndex((s) => s.genre === 'partie' && s.contenu === 'Intentions et recommandations');
-		const offrande = { ...l, sections: l.sections.slice(debut, fin) };
-		expect(page(offrande)).toBe(REF.pages['hortus:offrande-du-matin'].corps);
+	it('offrande du matin : chaque intention et chaque devoir du jour, mot pour mot ; toute la page livrée dans la semaine', () => {
+		const reference = REF.pages['hortus:offrande-du-matin'].corps;
+		const reste = new Set(blocs(reference));
+		for (let k = 0; k < 7; k++) {
+			const l = ligneDu(k, 'prog:priere-du-matin');
+			const debut = l.sections.findIndex((s) => s.genre === 'editorial');
+			const fin = l.sections.findIndex((s, i) => i > debut && s.genre === 'partie' && s.contenu !== 'Devoir de charité du jour');
+			const dits = blocs(page({ ...l, sections: l.sections.slice(debut, fin) })).filter((b) => b !== '## Devoir de charité du jour');
+			// l'offrande des indulgences, l'intention et le devoir, chacun sous son titre
+			expect(dits.filter((b) => /^#{2,3} /.test(b)).length, String(k)).toBeGreaterThanOrEqual(3);
+			expect(dits, String(k)).toContain('## Acte d’offrande pour gagner les indulgences');
+			for (const b of dits) {
+				expect(blocs(reference), b).toContain(b);
+				reste.delete(b);
+			}
+		}
+		// décision du 24 déc. : le titre des devoirs est devenu « Devoir de charité du jour » ; rien d'autre ne manque
+		expect([...reste]).toEqual(['## Actes des devoirs de charité']);
 	});
 
-	it('prière du matin et du soir : en parties titrées, les devoirs de charité repliés', () => {
+	it('prière du matin et du soir : en parties titrées, une intention et un devoir par jour', () => {
 		const parties = (l: Ligne) => l.sections.filter((s) => s.genre === 'partie').map((s) => (s.replie ? `(${s.contenu})` : s.contenu));
 		expect(parties(ligneDu(1, 'prog:priere-du-matin'))).toEqual([
 			'Prière du matin',
 			'Actes de foi, d’espérance et de charité',
-			'Offrande de la journée',
-			'(Actes des devoirs de charité)',
+			'Offrande et intention du jour',
+			'Devoir de charité du jour',
+			'Litanies de la bonne mort (1re partie)',
 			'Intentions et recommandations'
 		]);
+		expect(parties(ligneDu(5, 'prog:priere-du-matin'))).toContain('Litanies de la bonne mort (3e partie)');
+		expect(parties(ligneDu(2, 'prog:priere-du-matin'))).toContain('Litanies de l’humilité');
 		expect(parties(ligneDu(1, 'prog:priere-du-soir'))).toEqual([
 			'Don du Saint-Esprit du jour',
 			'Prière du soir',
 			'Recommandations du soir'
 		]);
 		// la prière du Paroissien, coupée en parties, reste entière (sauf le paragraphe d'offrande, remplacé le 26 nov. par
-		// l'oraison de Prime) et comptée une fois
+		// l'oraison de Prime, et le Confiteor) et comptée une fois
 		const matin = ligneDu(1, 'prog:priere-du-matin');
 		const morceaux = matin.sections.filter((s) => s.texte === 'paroissien:priere-du-matin');
 		const offrande = corps('paroissien:priere-du-matin')!
 			.split(/\n\s*\n/)
 			.find((p) => p.startsWith('Mon Dieu, je vous remercie très humblement'))!;
+		// le Confiteor, le Misereatur et l'Indulgentiam ne se disent plus que le soir (décision du 24 déc.)
+		const confession = extraire(corps('paroissien:priere-du-matin')!, {
+			section: '## La Confession des péchés',
+			a: '*Invoquons la sainte Vierge'
+		})!;
+		expect(confession).toMatch(/^## La Confession des péchés\n\nConfiteor Deo[\s\S]*Misereatur[\s\S]*Indulgentiam[\s\S]*Amen\.$/);
+		expect(matin.sections.map((s) => contenuDe(s, corps)).join('\n')).not.toMatch(/Confiteor|Je confesse à Dieu/);
 		expect(morceaux.map((s) => contenuDe(s, corps)).join('\n\n')).toBe(
-			corps('paroissien:priere-du-matin')!.trim().replace(`\n\n${offrande}`, '')
+			corps('paroissien:priere-du-matin')!.trim().replace(`\n\n${offrande}`, '').replace(`\n\n${confession}`, '')
 		);
 		expect(morceaux.filter((s) => !s.suite)).toHaveLength(1);
 		const iPrime = matin.sections.findIndex((s) => s.texte === 'thesaurisons:oraison-de-prime');
@@ -83,18 +107,33 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 		const iAveMatin = matin.sections.findIndex((s) => s.texte === 'beringer:trois-ave-immaculee-conception');
 		expect(contenuDe(matin.sections[iAveMatin - 1], corps)).toMatch(/## La Salutation angélique\n[^#]*Amen\.$/);
 		expect(contenuDe(matin.sections[iAveMatin + 1], corps)).toMatch(/^## Le Symbole des Apôtres/);
-		// le soir : le Paroissien entier, l'invocation de saint Alphonse après l'Ave (décision du 26 nov.)
+		// le soir : le Paroissien, l'invocation de saint Alphonse après l'Ave (décision du 26 nov.) et la confession en latin,
+		// celle du matin mot pour mot, sous le titre du soir (décision du 24 déc.) ; rien d'autre ne manque
 		const soir = ligneDu(1, 'prog:priere-du-soir');
 		const morceauxSoir = soir.sections.filter((s) => s.texte === 'paroissien:priere-du-soir');
-		expect(morceauxSoir.map((s) => contenuDe(s, corps)).join('\n\n')).toBe(corps('paroissien:priere-du-soir')!.trim());
+		const francais = extraire(corps('paroissien:priere-du-soir')!, {
+			de: 'Je confesse à Dieu tout-puissant',
+			a: '*Recommandons-nous à Dieu'
+		})!;
+		expect(morceauxSoir.map((s) => contenuDe(s, corps)).join('\n\n')).toBe(
+			corps('paroissien:priere-du-soir')!.trim().replace(`${francais}\n\n`, '')
+		);
 		expect(morceauxSoir.filter((s) => !s.suite)).toHaveLength(1);
+		const iConfiteor = soir.sections.findIndex((s) => s.texte === 'paroissien:confiteor');
+		expect(`## La Confession des péchés\n\n${contenuDe(soir.sections[iConfiteor], corps)}`).toBe(confession);
+		expect(contenuDe(soir.sections[iConfiteor - 1], corps)).toMatch(/\n## La Confession des péchés$/);
+		expect(contenuDe(soir.sections[iConfiteor + 1], corps)).toMatch(/^\*Recommandons-nous à Dieu/);
 		const iAve = soir.sections.findIndex((s) => s.texte === 'beringer:trois-ave-immaculee-conception');
 		expect(contenuDe(soir.sections[iAve - 1], corps)).toMatch(/Ainsi soit-il\.$/);
 		expect(contenuDe(soir.sections[iAve - 1], corps)).toContain('## La Salutation angélique');
 		expect(contenuDe(soir.sections[iAve + 1], corps)).toMatch(/^## Le Symbole des Apôtres/);
 		// le Salve Regina reste après « Invoquons la sainte Vierge », à la fin de la première partie
 		const k = matin.sections.findIndex((s) => s.origine === 'prog:salve-regina');
-		expect(matin.sections[k + 1]?.contenu).toBe('Actes de foi, d’espérance et de charité');
+		expect(matin.sections.slice(k + 1, k + 4).map((s) => s.texte ?? s.contenu)).toEqual([
+			'tournai1893:sainte-marie-saint-joseph-tous-les-saints',
+			'ench1952:repandez-vos-benedictions',
+			'Actes de foi, d’espérance et de charité'
+		]);
 	});
 
 	// Correction du 3 déc. : après chaque dizaine, le fruit et la prière du Rosaire-Vivant, mot pour mot, sans le titre ni

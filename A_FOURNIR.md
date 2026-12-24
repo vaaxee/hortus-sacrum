@@ -371,7 +371,7 @@ note du can. 934 ; le latin, quand la pièce le donne, porte l'indulgence. **Dé
 | Sept Douleurs et Allégresses de saint Joseph (livret) | n° 470 | italien | **Fait (21 nov.)** : Thésaurisons n° 150 (p. 55-57), reporté dans le livret (`revision`), avec Pater, Ave et Gloria après chaque prière, antienne, verset et oraison comme dans l'Enchiridion. Thésaurisons garde les gloses de Beringer (« ami intime », « qu'il reçut alors », « celui qui était votre vie ») : traduction certifiée par l'Ordinaire, retenue telle quelle |
 | Litanies du Sacré-Cœur ; de saint Joseph | n° 245, 462 | latin | Latin d'abord |
 | Litanies des Saints (Paroissien) | n° 687 | latin | Latin d'abord ; latin à fournir |
-| Credo et Confiteor de la prière du soir | n° 43, 691 | latin | Latin d'abord (latin dans la prière du matin) |
+| Credo et Confiteor de la prière du soir | n° 43, 691 | latin | Latin d'abord (Credo latin dans la prière du matin ; Confiteor : **fait** (24 déc.), dit en latin à la prière du soir, `paroissien:confiteor`) |
 | Prière pour les agonisants (livret) | n° 671 | latin | **Fait (21 nov.)** : texte exact de Thésaurisons n° 498 (p. 168 : « en ce moment », « Sang ») reporté dans le livret (`revision`) ; l'invocation « Cœur agonisant de Jésus, ayez pitié des mourants. » d'une ligne, comme dans Thésaurisons |
 | Oraison à saint Gabriel | n° 449 | latin | Latin d'abord |
 | Veni Creator ; Ave maris stella ; Te Joseph celebrent (livret) | n° 283, 321, 463 | latin | Latin d'abord (hymnes : les traductions de Beringer sont en vers) |

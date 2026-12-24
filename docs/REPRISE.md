@@ -200,3 +200,7 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     **en couleur seulement** (décision du 24 déc. : ni gravure, ni image en deux tons ; branche `claude/illustrations-couleur`),
     choisies d'après la fête, le temps, le jour de la semaine ou la pratique :
     `docs/conception/ILLUSTRATIONS_2026-12-24.md`.
+16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
+    indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
+    Confiteor le soir seulement, en latin :
+    `docs/audits/PRIERE_DU_MATIN_2026-12-24.md` (attribution des litanies, durées, suggestions à décider au § 5).

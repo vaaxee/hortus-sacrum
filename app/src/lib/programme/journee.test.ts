@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { contenuDe } from './bilan.ts';
 import { appliquerReglages, journee } from './journee.ts';
 import { datesDuProfil, vaut } from './quand.ts';
 import type { FetePerso } from '../types.ts';
@@ -136,25 +137,72 @@ describe('journee()', () => {
 			// décision du 2 déc. : les trois Ave de saint Alphonse après l'Ave, comme le soir (Beringer n° 444)
 			'beringer:trois-ave-immaculee-conception',
 			'paroissien:priere-du-matin',
-			'beringer:salve-regina',
+			// décision du 24 déc. : le Confiteor le soir seulement ; le Paroissien reprend à « Invoquons la sainte Vierge »
 			'paroissien:priere-du-matin',
-			// l'offrande, composée à l'affichage, chacun sous son titre ; depuis le 26 nov., des textes indulgenciés ou
-			// prescrits à la place de l'intention d'indulgences, de l'acte de soumission et de la recommandation du livret
+			'beringer:salve-regina',
+			// décision du 24 déc. : Vierge, saint Joseph, tous les saints (Tournai, 1893) ; les âmes (Ench. 1952, n° 13)
+			'tournai1893:sainte-marie-saint-joseph-tous-les-saints',
+			'ench1952:repandez-vos-benedictions',
+			'paroissien:priere-du-matin',
+			// décision du 24 déc. : une intention et un devoir par jour ; le mardi, l'abandon, moi-même et les litanies
 			'desgenettes:acte-d-offrande-pour-les-indulgences',
 			'thesaurisons:suscipe',
-			'jardin:acte-d-intention-de-communion-spirituelle-perpetuelle',
-			'ench1952:entre-vos-mains-saint-edmond',
-			'jardin:devoir-envers-l-eglise-et-ses-ministres',
-			'jardin:devoir-envers-la-famille',
-			'jardin:devoir-envers-la-patrie',
-			'jardin:devoir-envers-les-pauvres-les-persecutes-les-affliges',
 			'jardin:devoir-envers-moi-meme',
+			'sylvain1873:litanies-de-l-humilite',
 			undefined, // champ des intentions
 			'jahenny:scapulaire-benediction-protection',
 			'jardin:priere-pour-les-agonisants',
 			// du 1er au 9 du mois : l'offrande de la neuvaine de réparation (Beringer n° 671)
 			'beringer:neuvaine-reparation-sacre-coeur'
 		]);
+	});
+
+	it('prière du matin : l’offrande des indulgences chaque jour, une intention et un devoir par jour, tous vus dans la semaine ; une supplique chaque jour', () => {
+		const INDULGENCES = 'desgenettes:acte-d-offrande-pour-les-indulgences';
+		const INTENTIONS = [
+			'thesaurisons:suscipe',
+			'jardin:acte-d-intention-de-communion-spirituelle-perpetuelle',
+			'ench1952:entre-vos-mains-saint-edmond'
+		];
+		const vues: string[] = [];
+		const litanies: string[] = [];
+		const devoirs = new Set<string>();
+		// du dimanche 6 au samedi 12 décembre 2026
+		for (const d of ['06', '07', '08', '09', '10', '11', '12']) {
+			const s = ligne(calculer(`2026-12-${d}`), 'prog:priere-du-matin')!.sections;
+			const t = s.map((x) => x.texte ?? '');
+			const i = t.filter((x) => INTENTIONS.includes(x));
+			const v = t.filter((x) => x.startsWith('jardin:devoir-envers-'));
+			expect([t.filter((x) => x === INDULGENCES).length, i.length, v.length], d).toEqual([1, 1, 1]);
+			// chaque texte sous son seul titre
+			expect(s.filter((x) => x.genre === 'editorial' && x.origine === 'prog:priere-du-matin').length, d).toBe(3);
+			// jamais deux jours de suite la même (et du samedi au dimanche)
+			expect(vues.at(-1), d).not.toBe(i[0]);
+			vues.push(i[0]);
+			devoirs.add(v[0]);
+			if (t.includes('sylvain1873:litanies-de-l-humilite')) litanies.push(d);
+		}
+		expect(new Set(vues).size).toBe(3);
+		expect(vues[0]).not.toBe(vues[6]);
+		expect(devoirs.size).toBe(5);
+		expect(litanies).toEqual(['06', '08', '10', '12']);
+		// les autres jours, la bonne mort en trois parties : lue dans l'ordre, elle est entière
+		const parties = ['07', '09', '11'].map((d) => {
+			const x = ligne(calculer(`2026-12-${d}`), 'prog:priere-du-matin')!.sections.filter((y) => y.texte === 'beringer:pour-une-bonne-mort');
+			expect(x, d).toHaveLength(1);
+			return contenuDe(x[0], corps);
+		});
+		expect(parties.join('\n\n')).toBe(corps('beringer:pour-une-bonne-mort')!.trim());
+		// mois eucharistique (avril) et octave de la Fête-Dieu : l'intention est la communion spirituelle (n° 164 : plénière
+		// si l'acte est récité chaque jour pendant un mois) ; une seule intention quand même
+		for (const d of ['2027-04-13', '2027-04-17', '2027-05-28', '2027-05-31']) {
+			const t = ligne(calculer(d), 'prog:priere-du-matin')!.sections.map((x) => x.texte ?? '');
+			expect(
+				t.filter((x) => INTENTIONS.includes(x)),
+				d
+			).toEqual([INTENTIONS[1]]);
+			expect(t, d).toContain(INDULGENCES);
+		}
 	});
 
 	it('samedi : pas de don séparé (il est dans le Cœur affligé) ; une seule litanie', () => {
