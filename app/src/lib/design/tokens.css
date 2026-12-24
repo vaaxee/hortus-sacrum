@@ -41,11 +41,11 @@
 	--hs-lit-or: #d9b66d;
 
 	/* ---- typographie ---- */
-	--hs-lecture: 'EB Garamond', Garamond, 'Times New Roman', serif;
-	--hs-interface: 'Manrope', 'Helvetica Neue', sans-serif;
-	--hs-titre: 'Cormorant Garamond', 'EB Garamond', serif;
-	--hs-accent: 'Almendra', 'Cormorant Garamond', serif;
-	--hs-imprime: 'IM Fell English', 'EB Garamond', serif;
+	--hs-lecture: 'EB Garamond', 'Croix', Garamond, 'Times New Roman', serif;
+	--hs-interface: 'Manrope', 'Croix', 'Helvetica Neue', sans-serif;
+	--hs-titre: 'Cormorant Garamond', 'EB Garamond', 'Croix', serif;
+	--hs-accent: 'Almendra', 'Cormorant Garamond', 'Croix', serif;
+	--hs-imprime: 'IM Fell English', 'EB Garamond', 'Croix', serif;
 
 	/* échelle 1,25 ancrée sur 18 px */
 	--hs-t0: 0.8125rem; /* 13 : interface */
@@ -296,6 +296,10 @@
 }
 .hs [lang='la'] {
 	font-style: italic;
+}
+/* un paragraphe latin au milieu d'une prière française (Pater, Ave, Credo) garde l'allure de sa page */
+.hs .lecture > p[lang='la'] {
+	font-style: inherit;
 }
 .hs .lecture.vers p {
 	text-align: center;

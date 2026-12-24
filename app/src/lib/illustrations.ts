@@ -45,6 +45,7 @@ export interface JourIllustre {
 	date: string;
 	temps?: string;
 	office?: string;
+	tempora?: string | null;
 }
 
 let donnees: Promise<DonneesIllustrations | null> | undefined;

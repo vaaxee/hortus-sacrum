@@ -285,6 +285,12 @@ body {
 	color: inherit;
 	-webkit-tap-highlight-color: transparent;
 }
+/* sans l'habit gris du navigateur ; la règle est faible exprès : le style d'un composant l'emporte */
+:where(.hs) button.brut {
+	background: none;
+	border: 0;
+	padding: 0;
+}
 
 /* puces de filtre : petits cartouches de petites capitales ; choisies, un losange d'or et le cadre rubis */
 .hs .puce,
@@ -356,6 +362,8 @@ body {
 .hs input[type='url'],
 .hs input[type='number'],
 .hs input[type='time'],
+.hs input[type='date'],
+.hs input[type='month'],
 .hs textarea,
 .hs select {
 	width: 100%;
@@ -386,6 +394,21 @@ body {
 .hs input::placeholder,
 .hs textarea::placeholder {
 	color: var(--hs-encre-douce);
+	opacity: 1;
+}
+/* dates : le calendrier du navigateur suit le jour et la nuit */
+.hs input[type='date'],
+.hs input[type='month'],
+.hs input[type='time'] {
+	min-height: 44px;
+	-webkit-appearance: none;
+	appearance: none;
+}
+.hs input::-webkit-date-and-time-value {
+	text-align: left;
+}
+.hs input::-webkit-calendar-picker-indicator {
+	cursor: pointer;
 	opacity: 0.7;
 }
 .hs fieldset {
@@ -489,6 +512,11 @@ body {
 /* ---- lettrine : la première lettre d'une prière, en rubrique, sur deux lignes ----
    Seulement sur la page d'une prière (premier bloc de texte, hors vers et hors latin en regard)
    et sur la première prière d'une pratique ; jamais devant un ℣/℟. */
+/* le paragraphe contient sa lettrine : trop court, il ne laisse pas le suivant passer à côté d'elle */
+.hs article.texte:not(.vers):not(.bilingue) > .lecture:not(.lecture ~ .lecture):not(.strophe ~ .lecture) > p:first-child:not(.verset),
+.hs section.priere:not(.priere ~ .priere) > .lecture > p:first-child:not(.verset) {
+	display: flow-root;
+}
 .hs
 	article.texte:not(.vers):not(.bilingue)
 	> .lecture:not(.lecture ~ .lecture):not(.strophe ~ .lecture)

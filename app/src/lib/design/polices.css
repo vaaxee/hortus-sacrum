@@ -1,0 +1,114 @@
+/*
+ * Polices livrées avec l'app (static/polices, licence OFL : static/polices/OFL.txt) : aucune demande à un autre site, et le
+ * bon texte dès la première ouverture hors ligne. Les croix (✠ ☩ ✙), absentes d'EB Garamond, viennent de Noto Sans Symbols.
+ */
+@font-face {
+	font-family: 'EB Garamond';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/polices/ebgaramond-400-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'EB Garamond';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('/polices/ebgaramond-500-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'EB Garamond';
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url('/polices/ebgaramond-600-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'EB Garamond';
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/polices/ebgaramond-400-italic.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'EB Garamond';
+	font-style: italic;
+	font-weight: 500;
+	font-display: swap;
+	src: url('/polices/ebgaramond-500-italic.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Cormorant Garamond';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('/polices/cormorantgaramond-500-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Cormorant Garamond';
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url('/polices/cormorantgaramond-600-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Cormorant Garamond';
+	font-style: italic;
+	font-weight: 500;
+	font-display: swap;
+	src: url('/polices/cormorantgaramond-500-italic.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Manrope';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('/polices/manrope-500-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Manrope';
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url('/polices/manrope-600-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Almendra';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/polices/almendra-400-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Almendra';
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/polices/almendra-400-italic.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'IM Fell English';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/polices/imfellenglish-400-normal.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'IM Fell English';
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/polices/imfellenglish-400-italic.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Croix';
+	font-display: swap;
+	src: url('/polices/notosanssymbols-croix.woff2') format('woff2');
+	unicode-range: U+2720, U+2629;
+}
+@font-face {
+	font-family: 'Croix';
+	font-display: swap;
+	src: url('/polices/notosanssymbols2-croix.woff2') format('woff2');
+	unicode-range: U+2719;
+}

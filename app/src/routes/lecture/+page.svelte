@@ -94,10 +94,14 @@
 				</a>
 			</li>
 			<li class="sans-case">
-				<a href="/lecture/office{q}"><strong>Bréviaire romain</strong><span>heures complètes en préparation ; leçons du jour</span></a>
+				<a href="/lecture/office{q}{q ? '&' : '?'}breviaire=romain"
+					><strong>Bréviaire romain</strong><span>les heures complètes, en latin ; psaumes en français en regard</span></a
+				>
 			</li>
 			<li class="sans-case">
-				<a href="/lecture/office{q}"><strong>Officium parvum de la sainte Vierge</strong><span>en préparation</span></a>
+				<a href="/lecture/office{q}{q ? '&' : '?'}breviaire=parvum"
+					><strong>Officium parvum de la sainte Vierge</strong><span>le petit office, en latin</span></a
+				>
 			</li>
 		</ul>
 	</section>

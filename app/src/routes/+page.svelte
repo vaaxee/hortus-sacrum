@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { dateDeLaPage, jourCourant, jourTenu } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
+	import { pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { introitVersCorps, iso, RANG, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
@@ -205,9 +206,10 @@
 	// journée, ils ne la changent pas
 	const libelle = (d: string, v: string) =>
 		vie.vocabulaire?.dimensions[d as keyof NonNullable<typeof vie.vocabulaire>['dimensions']]?.valeurs[v] ?? v;
+	const de = (nom: string, tete: string) => `${tete} ${/^[aeiouyhàâéèêîôû]/i.test(nom) ? 'd’' : 'de '}${nom}`;
 	const ligneDeContexte = $derived(
 		jr
-			? [...jr.contexte.objets.map((o) => libelle('objet', o)), ...jr.contexte.fins.map((f) => `temps de ${libelle('fin', f)}`)].join(' · ')
+			? [...jr.contexte.objets.map((o) => libelle('objet', o)), ...jr.contexte.fins.map((f) => de(libelle('fin', f), 'temps'))].join(' · ')
 			: ''
 	);
 	const sourcesDuContexte = $derived(jr ? jr.contexte.sources.map((s) => `${libelle(s.dimension, s.valeur)} ← ${s.de}`).join(' ; ') : '');
@@ -297,10 +299,13 @@
 		}
 	}
 	// cartes de communion : les intentions du jour affiché, plein écran
-	let carte = $state<GenreDeCarte | null>(null);
+	// (l'état est dans l'historique : le bouton retour du téléphone ferme la carte, et ne quitte pas l'app)
+	const carte = $derived(page.state.carte ?? null);
+	$effect(() => {
+		if (carte) return (garderLeJour(), () => (occupe = false));
+	});
 	function ouvrirCarte(g: GenreDeCarte) {
-		garderLeJour();
-		carte = g;
+		pushState('', { carte: g });
 	}
 	// couronnes : une quête achevée s'annonce une fois, par une carte (recalculée quand on coche)
 	let nouvelle = $state<Couronne | null>(null);
@@ -353,10 +358,7 @@
 			textes={vie.textes}
 			vocabulaire={vie.vocabulaire}
 			partielles={indulgences && enJours(indulgences.possibles) > 0 ? enClair(indulgences.possibles) : ''}
-			fermer={() => {
-				carte = null;
-				occupe = false;
-			}}
+			fermer={() => history.back()}
 		/>
 	{/key}
 {/if}
@@ -552,8 +554,9 @@
 								{#if n > 1}
 									<button
 										class="medaillon brut"
-										onclick={() => cocher(l, date, fait, idsPratiques)}
-										aria-label="{fait} sur {n} : compter une récitation de plus"
+										onclick={() => fait < n && cocher(l, date, fait, idsPratiques)}
+										aria-disabled={fait >= n}
+										aria-label={fait < n ? `${fait} sur ${n} : compter une récitation de plus` : `${n} sur ${n} : tout est dit`}
 									>
 										<Ornement nom="medaillon" taille={34} />
 										<span class="pc">{ROMAINS[fait] || '·'}<i>/</i>{ROMAINS[n]}</span>
@@ -970,7 +973,8 @@
 		color: var(--hs-encre);
 		border-bottom-color: currentColor;
 	}
-	.medaillon {
+	/* un touché de trop n'efface rien : pour décocher, la case */
+	button.brut.medaillon {
 		position: relative;
 		flex: none;
 		width: 34px;
@@ -998,7 +1002,7 @@
 		color: var(--hs-encre-douce);
 		margin: 0 1px;
 	}
-	li.fini .medaillon {
+	li.fini button.brut.medaillon {
 		color: var(--hs-vert);
 	}
 

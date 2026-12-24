@@ -159,7 +159,7 @@
 </main>
 
 <style>
-	.tete-page :global(.filet) {
+	.tete-page :global(.trait-fleuron) {
 		max-width: 16rem;
 	}
 	.barre {

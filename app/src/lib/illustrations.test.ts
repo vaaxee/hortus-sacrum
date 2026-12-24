@@ -75,6 +75,9 @@ describe('choix', () => {
 		expect(sujetsDuJour(d, office('Dimanche de Pâques'))).toEqual(['resurrection']);
 		expect(sujetsDuJour(d, office('Octave de l’Épiphanie (Baptême du Seigneur)'))).toEqual(['bapteme']);
 		expect(sujetsDuJour(d, office('Notre-Seigneur Jésus-Christ Roi'))).toEqual(['majeste']);
+		expect(sujetsDuJour(d, office('Dimanche de la Quinquagésime'))).toEqual(['agonie', 'face']);
+		// le Carême commence aux Cendres, même si le calendrier compte ces jours dans la Septuagésime
+		expect(sujetsDuJour(d, office('Mercredi des Cendres'))).toEqual(['agonie', 'flagellation', 'epines', 'portement']);
 	});
 	it('un saint sans image n’en a pas, et surtout pas celle d’un homonyme', () => {
 		for (const o of [
