@@ -53,7 +53,7 @@
 			<span class="cle"><Ornement nom="croix-pattee" taille={22} /></span>
 			<span class="cherub g"><Ornement nom="cherubin" taille={18} /></span>
 			<span class="cherub d"><Ornement nom="cherubin" taille={18} /></span>
-			<div class="arche" aria-hidden="true">
+			<div class="arche" class:nue={image === 'jour' && !!oeuvre} aria-hidden="true">
 				{#if image === 'gravure'}<div class="gravure"></div>{:else if image === 'jour' && oeuvre}<Illustration
 						{oeuvre}
 						legende={false}
@@ -207,6 +207,12 @@
 		padding: 10px;
 		border: var(--hs-trait) solid var(--hs-or-trait);
 		border-radius: 50% 50% 0 0 / 34% 34% 0 0;
+	}
+	/* l'œuvre du jour apporte sa propre niche, en arche ou en largeur : pas de second cadre */
+	.arche.nue {
+		aspect-ratio: auto;
+		padding: 0;
+		border: 0;
 	}
 	.gravure {
 		width: 100%;
