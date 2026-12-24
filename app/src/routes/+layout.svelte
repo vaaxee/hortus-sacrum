@@ -1,7 +1,9 @@
 <script lang="ts">
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import '#lib/design/tokens.css';
 	import '../app.css';
 	import { onMount } from 'svelte';
+	import { beforeNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { direction, initialiserApparence } from '#lib/apparence.ts';
 	import Icone from '#lib/design/Icone.svelte';
@@ -42,6 +44,19 @@
 		if (navigator.onLine) verifier();
 	}
 
+	beforeNavigate((n) => {
+		if (n.to) jourCourant.partir(n.to.url.searchParams, n.type === 'popstate');
+	});
+	onMount(() => jourCourant.suivre());
+	// rappels : les 14 prochains jours, replanifiés à l'ouverture et à chaque jour nouveau (en arrière-plan)
+	$effect(() => {
+		void jourCourant.date;
+		if (!pret) return;
+		lireReglages()
+			.then((r) => (r.actif ? planifier() : 0))
+			.catch((e) => console.error('rappels', e));
+	});
+
 	onMount(async () => {
 		initialiserApparence();
 		suivreLesMisesAJour();
@@ -56,10 +71,6 @@
 			// le compte et la synchronisation ne retiennent jamais l'ouverture : sans réseau, la session Supabase peut
 			// attendre jusqu'à 30 s le serveur ; la prière, elle, est déjà sur l'appareil
 			initialiserCompte().catch((e) => console.error('compte', e));
-			// rappels : replanifier les 14 prochains jours à chaque ouverture (en arrière-plan)
-			lireReglages()
-				.then((r) => (r.actif ? planifier() : 0))
-				.catch((e) => console.error('rappels', e));
 		} catch (e) {
 			erreur = 'Les prières du livret n’ont pas pu être chargées. Rechargez la page.';
 			console.error(e);

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
-	import { iso } from '#lib/calendrier.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -33,7 +33,8 @@
 	 * d'un examen de Tronson (questions cochées, résolution du livre ou personnelle), le carnet du combat en cours et les
 	 * archives. Les comptes du jour se font aussi dans la prière du matin, l'Angélus de midi et la prière du soir.
 	 */
-	const aujourdhui = iso(new Date());
+	const laDate = dateDeLaPage({ priere: true });
+	const aujourdhui = $derived(laDate.date);
 	let livres = $state.raw<ExamenLivre[]>([]);
 	let source = $state.raw<{ ouvrage: string; edition: string; url: string } | null>(null);
 	chargerExamens().then((x) => {

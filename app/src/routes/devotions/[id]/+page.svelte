@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
@@ -20,7 +21,7 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import FichePratique from '#lib/FichePratique.svelte';
 	import { vivant } from '#lib/live.ts';
-	import { etat, recommencer, regleEnClair, versIso } from '#lib/pratiques.ts';
+	import { etat, recommencer, regleEnClair } from '#lib/pratiques.ts';
 	import { basculerFait, marquerFaits } from '#lib/suivi.ts';
 	import { SOURCE_VIDE, type Fait, type Pratique, type Texte } from '#lib/types.ts';
 
@@ -38,7 +39,7 @@
 		return () => db.faits.where('pratiqueId').equals(k).toArray();
 	}, [] as Fait[]);
 	const textes = vivant(() => db.textes.toArray(), [] as Texte[]);
-	const aujourdhui = versIso(new Date());
+	const aujourdhui = $derived(jourCourant.date);
 
 	const dates = $derived(new Set(faits.v.map((f) => f.date)));
 	const e = $derived(pratique.v ? etat(pratique.v, aujourdhui, dates) : undefined);
@@ -50,7 +51,7 @@
 	let aSupprimer = $state(false);
 
 	// création : quatre points de départ courants
-	const MODELES: [string, Partial<Pratique>][] = [
+	const MODELES: [string, Partial<Pratique>][] = $derived([
 		['Neuvaine', { titre: 'Neuvaine', type: 'neuvaine', regle: { genre: 'consecutifs', nombre: 9, jourSemaine: null, debut: aujourdhui } }],
 		[
 			'Trentain',
@@ -68,7 +69,7 @@
 			'Consécration',
 			{ titre: 'Consécration', type: 'consecration', regle: { genre: 'fixe', mois: new Date().getMonth() + 1, jour: new Date().getDate() } }
 		]
-	];
+	]);
 	function partirDe(m: Partial<Pratique>) {
 		brouillon = {
 			id: nouvelId(),

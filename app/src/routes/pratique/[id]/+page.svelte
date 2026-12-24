@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
@@ -27,7 +28,8 @@
 	 * textes sourcés ; les petites pratiques insérées à leur place ; notices et heures repliées.
 	 */
 	const id = $derived(decodeURIComponent(page.params.id ?? ''));
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
+	const laDate = dateDeLaPage({ priere: true });
+	const date = $derived(laDate.date);
 	const vie = journeeVivante(() => date);
 	const ligne = $derived(vie.jr?.lignes.find((l) => l.id === id));
 	const lecture = $derived(vie.jr?.lectures.find((l) => l.id === id));
@@ -50,7 +52,8 @@
 		}
 		return [...vus];
 	});
-	const lienVariante = (d: string) => (d === date ? `?date=${date}` : `?date=${date}&voir=${d}`);
+	const lienVariante = (d: string) =>
+		page.url.pathname + (d === date ? laDate.suffixe : `${laDate.suffixe ? `${laDate.suffixe}&` : '?'}voir=${d}`);
 	let illustrations = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrations = d));
 	const oeuvre = $derived(illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour) : null);
@@ -117,15 +120,17 @@
 		undefined as NoteJour | undefined
 	);
 	async function noterIntentions(corps: string) {
-		const k = `intentions:${date}`;
+		const jour = date;
+		const k = `intentions:${jour}`;
 		const existante = await db.notes.get(k);
 		if (existante) await enregistrer('notes', { ...existante, corps });
-		else if (corps.trim()) await creer<NoteJour>('notes', { id: k, origine: 'personnel', date, corps });
+		else if (corps.trim()) await creer<NoteJour>('notes', { id: k, origine: 'personnel', date: jour, corps });
 	}
 	/** « Fait » : la ligne cochée, puis retour à la liste du jour, à cette ligne (décision du 22 nov.). */
 	async function faire(l: Ligne, f: number, n: number) {
+		const suffixe = laDate.suffixe;
 		await cocher(l, date, f, idsPratiques);
-		if (f + 1 >= n) await goto(`/${date === iso(new Date()) ? '' : `?date=${date}`}#ligne-${l.id}`);
+		if (f + 1 >= n) await goto(`/${suffixe}#ligne-${l.id}`);
 	}
 	const dateFr = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 </script>
@@ -134,7 +139,7 @@
 
 <main class="page entree">
 	<div class="barre-page">
-		<a class="retour" href="/{date === iso(new Date()) ? '' : `?date=${date}`}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+		<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 		<ModeEglise />
 	</div>
 	{#if !vie.jr}

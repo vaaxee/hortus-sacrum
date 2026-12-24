@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { page } from '$app/state';
-	import { iso, jourDu, RANG, teinte, type Jour } from '#lib/calendrier.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
+	import { jourDu, RANG, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { invocation } from '#lib/invocations.ts';
@@ -10,7 +10,8 @@
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 
 	/** Fiche du jour (A5) : propre, liste à cocher, roue, saints du martyrologe, place pour une note. */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
+	const laDate = dateDeLaPage();
+	const date = $derived(laDate.date);
 	const d = $derived(new Date(date + 'T12:00:00'));
 	const dateLongue = $derived(d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
 

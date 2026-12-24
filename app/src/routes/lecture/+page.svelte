@@ -1,6 +1,5 @@
 <script lang="ts">
-	import { page } from '$app/state';
-	import { iso } from '#lib/calendrier.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -17,8 +16,9 @@
 	 * « Lectures du jour (n/N) » se calcule ici comme sur Aujourd'hui (programme/lectures.ts) ; chaque lecture se coche,
 	 * l'office heure par heure.
 	 */
-	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
-	const q = $derived(page.url.searchParams.get('date') ? `?date=${date}` : '');
+	const laDate = dateDeLaPage({ priere: true });
+	const date = $derived(laDate.date);
+	const q = $derived(laDate.suffixe);
 	const vie = journeeVivante(() => date);
 
 	const cochesDuJour = vivantSelon(() => {

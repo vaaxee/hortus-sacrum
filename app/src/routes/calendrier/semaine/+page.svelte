@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { iso, jourDu, RANG, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
@@ -9,7 +10,7 @@
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/** Semaine liturgique, du dimanche au samedi, comme le calendrier papier. */
-	const ref = $derived(new Date((page.url.searchParams.get('d') ?? iso(new Date())) + 'T12:00:00'));
+	const ref = $derived(new Date((page.url.searchParams.get('d') ?? jourCourant.date) + 'T12:00:00'));
 	const dimanche = $derived(new Date(ref.getFullYear(), ref.getMonth(), ref.getDate() - ref.getDay(), 12));
 	const dates = $derived(
 		Array.from({ length: 7 }, (_, i) => iso(new Date(dimanche.getFullYear(), dimanche.getMonth(), dimanche.getDate() + i, 12)))
@@ -47,7 +48,7 @@
 			new Date(s + 'T12:00:00').toLocaleDateString('fr-FR', mois ? { day: 'numeric', month: 'long' } : { day: 'numeric' });
 		return `Du ${f(dates[0])} au ${f(dates[6])}`;
 	});
-	const aujourdhui = iso(new Date());
+	const aujourdhui = $derived(jourCourant.date);
 </script>
 
 <svelte:head><title>Semaine — Hortus Sacrum</title></svelte:head>

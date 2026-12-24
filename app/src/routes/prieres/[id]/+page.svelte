@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
@@ -21,7 +22,7 @@
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource } from '#lib/sources.ts';
 	import type { Texte, Version } from '#lib/types.ts';
-	import { iso, jourDu } from '#lib/calendrier.ts';
+	import { jourDu } from '#lib/calendrier.ts';
 	import {
 		chargerIndulgences,
 		enClair,
@@ -46,13 +47,16 @@
 	// indulgence (partielle) d'aujourd'hui, annoncée avant la prière, avec son intention éventuelle
 	let ind = $state<Indulgences | null>(null);
 	let tempora = $state<string | null>(null);
-	const aujourdhui = iso(new Date());
+	const laDate = dateDeLaPage({ priere: true });
+	const aujourdhui = $derived(laDate.date);
 	chargerIndulgences().then((x) => (ind = x));
 	// renvois déclarés (programme.json › renvois) : liens vers une autre prière, jamais vers celle-ci
 	let tousRenvois = $state<Renvoi[]>([]);
 	chargerProgramme().then((p) => (tousRenvois = p?.renvois ?? []));
 	const renvois = $derived(tousRenvois.filter((r) => r.texte !== id));
-	jourDu(aujourdhui).then((j) => (tempora = j?.tempora ?? null));
+	$effect(() => {
+		jourDu(aujourdhui).then((j) => (tempora = j?.tempora ?? null));
+	});
 	const fiche = $derived(ind?.fiches[id]);
 	const latinIndulgencie = $derived(latinEnPremier(fiche));
 	$effect(() => {
