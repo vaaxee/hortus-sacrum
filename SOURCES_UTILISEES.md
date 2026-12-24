@@ -405,6 +405,18 @@ Images recadrées et réduites, sans retouche. Les prières des cartes sont des 
 nouveau (`data/programme/communion.json`). Deux coquilles d'OCR corrigées au passage dans `mois-purgatoire`, J:22 :
 « « Mon Jésus » (guillemet lu « ce ») et « souffrantes » (coupé en deux).
 
+## Prière du matin et du soir : litanies et invocations (24 déc. 2026)
+
+| Pièce | Ouvrage | Pages | Exemplaire |
+|---|---|---|---|
+| Litanies de l'humilité (`sylvain1873:litanies-de-l-humilite`), mises au masculin, imprimé gardé dans `corps_source` | [Adrien Sylvain], *Le petit livre des novices*, Avignon, Aubanel frères, 1873 ; même texte : *Paillettes d'or*, 1re série, 1868-69-70, p. 71-72 | 105-106 | Google Livres `2wxemAAS2jsC` ; `gkH-T_9ElvsC` |
+| Sainte Marie, saint Joseph, mon bon Ange, tous les saints (`tournai1893:sainte-marie-saint-joseph-tous-les-saints`) | *Catéchisme du diocèse de Tournay*, Tournai, Casterman, 1893 | 8 ; 1-2 | Google Livres `SPaD8NNNjHQC` |
+| Sainte Marie, saint Joseph, tous les Saints, âmes des fidèles trépassés (`malines1871:sainte-marie-saint-joseph-ames-trepassees`) | *Le catéchisme de Malines*, trad. publiée par le cardinal Sterckx, Gand, Poelman, 1871 | 6 | Google Livres `HdFLUN-C_WEC` |
+| Prière à tous les saints (`mame1895:priere-a-tous-les-saints`) | *Missel romain, orné de compositions tirées de la vie de Jeanne d'Arc*, Tours, Mame, 1895 | 27 | Google Livres `C5iyd3KU2DIC` |
+
+Pages lues sur l'image. Consulté pour l'attribution des litanies : *Catéchisme de l'humilité*, Nîmes, Baldy, 1865, p. 124-125
+(`kAOoaU0Ve2sC`).
+
 ## Illustrations anciennes (24 déc. 2026)
 
 132 gravures, tableaux et enluminures du domaine public (`app/static/illustrations/`), images diffusées par le Cleveland Museum of Art

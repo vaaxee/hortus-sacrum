@@ -1387,6 +1387,17 @@
    "langue": "latin",
    "traduction": "Thésaurisons pour le ciel (1941), traduction certifiée fidèle selon le can. 934 § 2 (n° 268)"
   },
+  "ench1952:repandez-vos-benedictions": {
+   "ref": "Ench. 1952, n° 13 (concession en français, p. 6 ; Bref, 13 déc. 1922)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 300,
+     "texte": "300 jours"
+    }
+   ],
+   "langue": "français"
+  },
   "ench1952:entre-vos-mains-saint-edmond": {
    "ref": "Ench. 1952, n° 55 (concession en français), vu sur l'image (p. 22-23, scan n37-n38)",
    "frequence": "chaque fois",

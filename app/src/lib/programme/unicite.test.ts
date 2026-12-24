@@ -134,7 +134,8 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 	it('chaque jour a sa prière du matin, son chapelet, sa prière du soir et une seule litanie', () => {
 		const LITANIES = /litanies/;
 		// décision de l'utilisateur du 27 nov. : les litanies de S. François-Xavier s'ajoutent, dans sa neuvaine, à celle du jour
-		const AJOUTEES = new Set(['xavier1880:litanies-saint-francois-xavier']);
+		// décision du 24 déc. : les litanies de l'humilité, un jour sur deux, à la prière du matin
+		const AJOUTEES = new Set(['xavier1880:litanies-saint-francois-xavier', 'sylvain1873:litanies-de-l-humilite']);
 		for (const j of JOURS) {
 			const ids = j.lignes.map((l) => l.id);
 			expect(ids, j.date).toEqual(expect.arrayContaining(['prog:priere-du-matin', 'prog:chapelet', 'prog:priere-du-soir', 'prog:angelus']));

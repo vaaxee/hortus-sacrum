@@ -1632,6 +1632,43 @@
       "personne": ["defunts"],
       "forme": ["oraison"],
       "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "sylvain1873:litanies-de-l-humilite": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "tournai1893:sainte-marie-saint-joseph-tous-les-saints": {
+      "fin": ["intercession"],
+      "objet": ["sainte-vierge", "saint-joseph", "anges", "saints"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "malines1871:sainte-marie-saint-joseph-ames-trepassees": {
+      "fin": ["intercession"],
+      "objet": ["sainte-vierge", "saint-joseph", "anges", "saints", "ames-du-purgatoire"],
+      "personne": ["soi-meme", "defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "ench1952:repandez-vos-benedictions": {
+      "fin": ["intercession"],
+      "objet": ["ames-du-purgatoire"],
+      "personne": ["famille", "defunts"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
+    "mame1895:priere-a-tous-les-saints": {
+      "fin": ["intercession"],
+      "objet": ["saints"],
+      "grace": ["preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "grace", "personne", "forme"]
     }
   }
 }

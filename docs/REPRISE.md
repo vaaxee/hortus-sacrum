@@ -199,3 +199,6 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
 15. **Illustrations anciennes : faites (24 déc., branche `claude/illustrations`).** 132 œuvres du domaine public, une par page,
     choisies d'après la fête, le temps, le jour de la semaine ou la pratique :
     `docs/conception/ILLUSTRATIONS_2026-12-24.md`.
+16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
+    indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir :
+    `docs/audits/PRIERE_DU_MATIN_2026-12-24.md` (attribution des litanies, durées, suggestions à décider au § 5).

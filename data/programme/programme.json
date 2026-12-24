@@ -6,9 +6,9 @@
       "id": "prog:priere-du-matin",
       "titre": "Prière du matin et offrande",
       "motif": {"fins": ["adoration", "action-de-graces", "demande"], "objets": ["trinite"], "note": "consacrer la journée à Dieu : prière du matin, offrande et intention d'indulgences (LISTE_DU_JOUR, Matin)"},
-      "revision": 5,
+      "revision": 6,
       "rang": "praecipua",
-      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions »)",
+      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions ») ; décision du 24 déc. (docs/audits/PRIERE_DU_MATIN_2026-12-24.md) : l'offrande pour gagner les indulgences chaque jour, une intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi et samedi ; litanies de la bonne mort en trois parties lundi, mercredi et vendredi), invocation de la sainte Vierge, de saint Joseph et de tous les saints, prière pour les personnes et les âmes du purgatoire (Ench. 1952, n° 13)",
       "page": {
         "moment": "matin",
         "ordre": 10,
@@ -48,6 +48,12 @@
             "point": "apres-vierge"
           },
           {
+            "texte": "tournai1893:sainte-marie-saint-joseph-tous-les-saints"
+          },
+          {
+            "texte": "ench1952:repandez-vos-benedictions"
+          },
+          {
             "partie": "Actes de foi, d’espérance et de charité"
           },
           {
@@ -58,7 +64,7 @@
             "suite": true
           },
           {
-            "partie": "Offrande de la journée"
+            "partie": "Offrande et intention du jour"
           },
           {
             "editorial": "## Acte d’offrande pour gagner les indulgences"
@@ -67,74 +73,124 @@
             "texte": "desgenettes:acte-d-offrande-pour-les-indulgences"
           },
           {
-            "editorial": "## Acte d’abandon à la volonté de Dieu"
+            "editorial": "## Acte d’abandon à la volonté de Dieu",
+            "quand": {"jours_semaine": [0, 2, 5], "sauf": {"ou": [{"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
           },
           {
-            "texte": "thesaurisons:suscipe"
+            "texte": "thesaurisons:suscipe",
+            "quand": {"jours_semaine": [0, 2, 5], "sauf": {"ou": [{"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
           },
           {
-            "editorial": "## Acte d’intention de communion spirituelle perpétuelle"
+            "editorial": "## Acte d’intention de communion spirituelle perpétuelle",
+            "quand": {"ou": [{"jours_semaine": [4]}, {"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}
           },
           {
             "texte": "jardin:acte-d-intention-de-communion-spirituelle-perpetuelle",
             "extrait": {
               "niveau": 1
-            }
+            },
+            "quand": {"ou": [{"jours_semaine": [4]}, {"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}
           },
           {
-            "editorial": "## Recommandation de la journée"
+            "editorial": "## Recommandation de la journée",
+            "quand": {"jours_semaine": [1, 3, 6], "sauf": {"ou": [{"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
           },
           {
-            "texte": "ench1952:entre-vos-mains-saint-edmond"
+            "texte": "ench1952:entre-vos-mains-saint-edmond",
+            "quand": {"jours_semaine": [1, 3, 6], "sauf": {"ou": [{"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
           },
           {
-            "partie": "Actes des devoirs de charité",
-            "replie": true
+            "partie": "Devoir de charité du jour"
           },
           {
-            "editorial": "### Devoir envers l’Église et ses ministres"
+            "editorial": "### Devoir envers l’Église et ses ministres",
+            "quand": {"jours_semaine": [0]}
           },
           {
             "texte": "jardin:devoir-envers-l-eglise-et-ses-ministres",
             "extrait": {
               "niveau": 2
-            }
+            },
+            "quand": {"jours_semaine": [0]}
           },
           {
-            "editorial": "### Devoir envers la famille"
+            "editorial": "### Devoir envers la famille",
+            "quand": {"jours_semaine": [3]}
           },
           {
             "texte": "jardin:devoir-envers-la-famille",
             "extrait": {
               "niveau": 2
-            }
+            },
+            "quand": {"jours_semaine": [3]}
           },
           {
-            "editorial": "### Devoir envers la patrie"
+            "editorial": "### Devoir envers la patrie",
+            "quand": {"jours_semaine": [6]}
           },
           {
             "texte": "jardin:devoir-envers-la-patrie",
             "extrait": {
               "niveau": 2
-            }
+            },
+            "quand": {"jours_semaine": [6]}
           },
           {
-            "editorial": "### Devoir envers les pauvres, les persécutés, les affligés"
+            "editorial": "### Devoir envers les pauvres, les persécutés, les affligés",
+            "quand": {"jours_semaine": [1, 5]}
           },
           {
             "texte": "jardin:devoir-envers-les-pauvres-les-persecutes-les-affliges",
             "extrait": {
               "niveau": 2
-            }
+            },
+            "quand": {"jours_semaine": [1, 5]}
           },
           {
-            "editorial": "### Devoir envers moi-même"
+            "editorial": "### Devoir envers moi-même",
+            "quand": {"jours_semaine": [2, 4]}
           },
           {
             "texte": "jardin:devoir-envers-moi-meme",
             "extrait": {
               "niveau": 2
-            }
+            },
+            "quand": {"jours_semaine": [2, 4]}
+          },
+          {
+            "partie": "Litanies de l’humilité",
+            "quand": {"jours_semaine": [0, 2, 4, 6]}
+          },
+          {
+            "texte": "sylvain1873:litanies-de-l-humilite",
+            "quand": {"jours_semaine": [0, 2, 4, 6]}
+          },
+          {
+            "partie": "Litanies de la bonne mort (1re partie)",
+            "quand": {"jours_semaine": [1]}
+          },
+          {
+            "texte": "beringer:pour-une-bonne-mort",
+            "extrait": {"a": "Quand mon imagination, agitée"},
+            "quand": {"jours_semaine": [1]}
+          },
+          {
+            "partie": "Litanies de la bonne mort (2e partie)",
+            "quand": {"jours_semaine": [3]}
+          },
+          {
+            "texte": "beringer:pour-une-bonne-mort",
+            "extrait": {"de": "Quand mon imagination, agitée", "a": "Quand les derniers soupirs"},
+            "quand": {"jours_semaine": [3]}
+          },
+          {
+            "partie": "Litanies de la bonne mort (3e partie)",
+            "quand": {"jours_semaine": [5]}
+          },
+          {
+            "texte": "beringer:pour-une-bonne-mort",
+            "extrait": {"de": "Quand les derniers soupirs"},
+            "quand": {"jours_semaine": [5]}
           },
           {
             "partie": "Intentions et recommandations"
@@ -2242,9 +2298,9 @@
       "id": "prog:priere-du-soir",
       "titre": "Prière du soir et examen de conscience",
       "motif": {"fins": ["action-de-graces", "demande", "reparation"], "objets": ["trinite"], "note": "rendre grâces, examiner sa conscience et demander pardon avant la nuit (LISTE_DU_JOUR, Soir)"},
-      "revision": 4,
+      "revision": 5,
       "rang": "praecipua",
-      "source": "Audit des dévotions, § 2.1 ; audit du corpus A14 : l'antienne de la Vierge en dernier ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : l'Ave dit trois fois avec l'invocation de saint Alphonse (Beringer 1925, n° 444 ; Ench. 1952, n° 358) ; examen particulier inséré avant « Me voici, Seigneur, tout couvert de confusion » (décision du 11 déc. 2026, docs/conception/EXAMEN_PARTICULIER_2026-12-11.md § 9)",
+      "source": "Audit des dévotions, § 2.1 ; audit du corpus A14 : l'antienne de la Vierge en dernier ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : l'Ave dit trois fois avec l'invocation de saint Alphonse (Beringer 1925, n° 444 ; Ench. 1952, n° 358) ; examen particulier inséré avant « Me voici, Seigneur, tout couvert de confusion » (décision du 11 déc. 2026, docs/conception/EXAMEN_PARTICULIER_2026-12-11.md § 9) ; décision du 24 déc. (docs/audits/PRIERE_DU_MATIN_2026-12-24.md) : prière à tous les saints, invocation de saint Joseph et de tous les saints, âmes des fidèles trépassés",
       "page": {
         "moment": "soir",
         "ordre": 90,
@@ -2279,6 +2335,12 @@
               "de": "## Le Symbole des Apôtres"
             },
             "suite": true
+          },
+          {
+            "texte": "mame1895:priere-a-tous-les-saints"
+          },
+          {
+            "texte": "malines1871:sainte-marie-saint-joseph-ames-trepassees"
           },
           {
             "partie": "Recommandations du soir"

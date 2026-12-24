@@ -415,7 +415,8 @@ Après chaque implémentation :
 ### Arbitrages des audits du 19 novembre (tranchés par les principes du § 11 ; l'utilisateur peut les reprendre)
 Audits : `docs/audits/AUDIT_DEVOTIONS_2026-11-18.md` et `docs/audits/AUDIT_CORPUS_2026-11-18.md`.
 - **Matin** : la prière du matin d'abord, l'offrande ensuite (l'usage de l'offrande dit « à la suite »). Les cinq actes
-  de l'offrande restent chaque jour, en une seule page.
+  de l'offrande restent chaque jour, en une seule page. **Remplacé le 24 déc. 2026** (décision de l'utilisateur) :
+  l'offrande pour gagner les indulgences chaque jour ; une autre intention et un devoir par jour de la semaine (`docs/audits/PRIERE_DU_MATIN_2026-12-24.md`).
 - **Antiennes mariales** : la structure voulue par l'utilisateur est gardée (Salve Regina le matin, Sub tuum le soir).
   Au temps pascal, le Regina cæli remplace déjà l'Angélus : pas de doublon.
 - **Flèche d'or** : une fois à chaque Angélus, insérée dans sa page, dans la forme de Janvier 1895 (source ancienne
@@ -438,6 +439,9 @@ Audits : `docs/audits/AUDIT_DEVOTIONS_2026-11-18.md` et `docs/audits/AUDIT_CORPU
 - **Prière du cardinal Mercier**, dont l'intention est périmée (définition du dogme de Marie Médiatrice) : gardée dans la
   bibliothèque, retirée de la liste du jour.
 - **Litanies** : une seule litanie par jour, celle de la roue. Les litanies disparaissent des pages de dévotion du jour.
+  **Exception du 24 déc. 2026** (demande de l'utilisateur) : à la prière du matin, une
+  supplique chaque jour :
+  litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi.
 - **Temps liturgique** : chemin de croix de saint Alphonse et Miserere en Carême ; Adoro te et Lauda Sion à la Fête-Dieu ;
   Te Deum le 31 décembre ; Veni Creator le 1ᵉʳ janvier ; Christ-Roi. On les ajoute à mesure que des textes sourcés
   sont transcrits.

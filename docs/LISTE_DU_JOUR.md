@@ -11,7 +11,9 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 ## Matin
 | Élément | Étiquette | Texte | État des sources |
 |---|---|---|---|
-| Offrande du matin (une seule ligne, ouvre la Ire partie du *Jardin*) | ordinaire | *Jardin*, p. 1-6 | livret ✔ — choix révisable |
+| Offrande du matin : depuis le 24 déc., l'offrande pour gagner les indulgences chaque jour, une autre intention et un devoir par jour de la semaine (`docs/audits/PRIERE_DU_MATIN_2026-12-24.md`) | ordinaire | *Jardin*, p. 1-6 | livret ✔ |
+| Litanies de l'humilité, dimanche, mardi, jeudi et samedi | ordinaire | *Le petit livre des novices*, Avignon, 1873, p. 105-106 | ✔ |
+| Litanies de la bonne mort, en trois parties, lundi, mercredi et vendredi | ordinaire | Beringer 1925, t. I, n° 582, p. 310-312 | ✔ |
 | Prière du matin | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
 | Salve Regina **avec ses versets**, « le matin » | ordinaire | Beringer 1925, t. I, n° 429 (Pie VI, 5 avril 1786) | source trouvée ✔ |
 | Intentions particulières du jour | ordinaire | champ libre | — |

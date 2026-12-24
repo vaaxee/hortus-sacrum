@@ -23,6 +23,7 @@ function page(l: Ligne, de?: (s: Ligne['sections'][number]) => boolean): string 
 			.join('\n\n')
 	);
 }
+const blocs = (t: string) => t.split(/\n\s*\n/);
 const jourDeSemaine = (k: number) => CALENDRIER.find((j) => new Date(j.date + 'T12:00:00').getDay() === k)!;
 const ligneDu = (k: number, id: string) =>
 	journee(PROGRAMME, { jour: jourDeSemaine(k), pratiques: PLAN, corps }).lignes.find((l) => l.id === id)!;
@@ -42,23 +43,38 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 			expect(page(ligneDu(k, 'prog:triple-couronne'))).toContain('[Doux Cœur de mon Jésus, faites que je vous aime de plus en plus.]');
 		});
 
-	it('offrande du matin (dans la page de la prière du matin)', () => {
-		const l = ligneDu(1, 'prog:priere-du-matin');
-		const debut = l.sections.findIndex((s) => s.genre === 'editorial');
-		const fin = l.sections.findIndex((s) => s.genre === 'partie' && s.contenu === 'Intentions et recommandations');
-		const offrande = { ...l, sections: l.sections.slice(debut, fin) };
-		expect(page(offrande)).toBe(REF.pages['hortus:offrande-du-matin'].corps);
+	it('offrande du matin : chaque intention et chaque devoir du jour, mot pour mot ; toute la page livrée dans la semaine', () => {
+		const reference = REF.pages['hortus:offrande-du-matin'].corps;
+		const reste = new Set(blocs(reference));
+		for (let k = 0; k < 7; k++) {
+			const l = ligneDu(k, 'prog:priere-du-matin');
+			const debut = l.sections.findIndex((s) => s.genre === 'editorial');
+			const fin = l.sections.findIndex((s, i) => i > debut && s.genre === 'partie' && s.contenu !== 'Devoir de charité du jour');
+			const dits = blocs(page({ ...l, sections: l.sections.slice(debut, fin) })).filter((b) => b !== '## Devoir de charité du jour');
+			// l'offrande des indulgences, l'intention et le devoir, chacun sous son titre
+			expect(dits.filter((b) => /^#{2,3} /.test(b)).length, String(k)).toBeGreaterThanOrEqual(3);
+			expect(dits, String(k)).toContain('## Acte d’offrande pour gagner les indulgences');
+			for (const b of dits) {
+				expect(blocs(reference), b).toContain(b);
+				reste.delete(b);
+			}
+		}
+		// décision du 24 déc. : le titre des devoirs est devenu « Devoir de charité du jour » ; rien d'autre ne manque
+		expect([...reste]).toEqual(['## Actes des devoirs de charité']);
 	});
 
-	it('prière du matin et du soir : en parties titrées, les devoirs de charité repliés', () => {
+	it('prière du matin et du soir : en parties titrées, une intention et un devoir par jour', () => {
 		const parties = (l: Ligne) => l.sections.filter((s) => s.genre === 'partie').map((s) => (s.replie ? `(${s.contenu})` : s.contenu));
 		expect(parties(ligneDu(1, 'prog:priere-du-matin'))).toEqual([
 			'Prière du matin',
 			'Actes de foi, d’espérance et de charité',
-			'Offrande de la journée',
-			'(Actes des devoirs de charité)',
+			'Offrande et intention du jour',
+			'Devoir de charité du jour',
+			'Litanies de la bonne mort (1re partie)',
 			'Intentions et recommandations'
 		]);
+		expect(parties(ligneDu(5, 'prog:priere-du-matin'))).toContain('Litanies de la bonne mort (3e partie)');
+		expect(parties(ligneDu(2, 'prog:priere-du-matin'))).toContain('Litanies de l’humilité');
 		expect(parties(ligneDu(1, 'prog:priere-du-soir'))).toEqual([
 			'Don du Saint-Esprit du jour',
 			'Prière du soir',
@@ -94,7 +110,11 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 		expect(contenuDe(soir.sections[iAve + 1], corps)).toMatch(/^## Le Symbole des Apôtres/);
 		// le Salve Regina reste après « Invoquons la sainte Vierge », à la fin de la première partie
 		const k = matin.sections.findIndex((s) => s.origine === 'prog:salve-regina');
-		expect(matin.sections[k + 1]?.contenu).toBe('Actes de foi, d’espérance et de charité');
+		expect(matin.sections.slice(k + 1, k + 4).map((s) => s.texte ?? s.contenu)).toEqual([
+			'tournai1893:sainte-marie-saint-joseph-tous-les-saints',
+			'ench1952:repandez-vos-benedictions',
+			'Actes de foi, d’espérance et de charité'
+		]);
 	});
 
 	// Correction du 3 déc. : après chaque dizaine, le fruit et la prière du Rosaire-Vivant, mot pour mot, sans le titre ni

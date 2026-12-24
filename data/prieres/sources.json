@@ -3298,7 +3298,7 @@
    "titre": "Pour une bonne mort (Jésus, mon Seigneur, Dieu de bonté…)",
    "partie": "Bonne mort",
    "categorie": "",
-   "usage": "« Ces prières ont été composées par une pieuse convertie, saintement décédée dans le Seigneur à l’âge de dix-huit ans. » (Beringer, note 1 de la p. 310.) Même prière que les « Invocations for a Good Death » du Manual of the Bona Mors Confraternity (New York, 1896, p. 35-37) et que les « Litanies de la bonne mort » données d’après Le Petit Sacristain.",
+   "usage": "« Ces prières ont été composées par une pieuse convertie, saintement décédée dans le Seigneur à l’âge de dix-huit ans. » (Beringer, note 1 de la p. 310.) A la prière du matin depuis le 24 déc. 2026, en trois parties (lundi, mercredi, vendredi). Même prière que les « Invocations for a Good Death » du Manual of the Bona Mors Confraternity (New York, 1896, p. 35-37) et que les « Litanies de la bonne mort » données d’après Le Petit Sacristain.",
    "indulgence": "100 jours, une fois par jour, quand on récite ces prières et qu’on prie aux intentions du Souverain Pontife. — Indulgence plénière, une fois par mois, au jour de leur choix pour ceux qui les auront récitées et auront prié comme ci-dessus, tous les jours du mois. — Conditions : confession, communion et visite d’une église. — Léon XII, 11 août 1824. — Racc. 577. (Concession absente de l’Enchiridion de 1952 : non comptée.)",
    "source": {
     "edition": "trad. Ph. Mazoyer, 4e éd. française, Paris, P. Lethielleux, 1925",
@@ -6349,7 +6349,7 @@
    "titre": "Mon Dieu, répandez vos bénédictions et vos miséricordes",
    "partie": "Pour les vivants et les défunts",
    "categorie": "",
-   "usage": "Candidat des prières obligatoires (audit PRIERES_OBLIGATOIRES_2026-11-26.md, § 10) : proposé à l’utilisateur, non branché. Soir n° 13 (prière pour les vivants et les défunts).",
+   "usage": "Pour les personnes et les âmes du purgatoire ; à la prière du matin depuis le 24 déc. 2026 (docs/audits/PRIERE_DU_MATIN_2026-12-24.md).",
    "indulgence": "Ench. 1952, n° 13 : 300 jours (Bref, 13 déc. 1922).",
    "source": {
     "ouvrage": "Enchiridion indulgentiarum. Preces et pia opera (S. Pénitencerie apostolique)",
@@ -14017,6 +14017,72 @@
     "page": "481 (vue 512)"
    },
    "corps": "*Dévote prière à réciter souvent pour remercier Dieu des faveurs accordées à cette vierge.*\n\nPar l'amour qui vous a fait combler de tant de bienfaits Mechtilde votre bien-aimée (ou même qui que ce soit de vos élus, ou dont vous auriez comblé tout homme capable de les recevoir), par toutes les faveurs que vous accorderez encore sur la terre ou dans les cieux, exaucez-moi, ô très bénin Seigneur Jésus-Christ, par ses mérites et par ceux de tous vos élus."
+  },
+  {
+   "id": "sylvain1873:litanies-de-l-humilite",
+   "titre": "Litanies de l'humilité",
+   "partie": "Litanies",
+   "categorie": "",
+   "usage": "Litanies de dévotion privée, connues sous le nom du cardinal Merry del Val (1865-1930), qui les récitait ; il n'en est pas l'auteur : elles sont imprimées sans nom d'auteur dès les Paillettes d'or de 1868-1870. Le texte imprimé s'adresse à des novices : il est mis au masculin, l'imprimé reste dans le texte source.",
+   "indulgence": "",
+   "source": {
+    "ouvrage": "[Adrien Sylvain], Le petit livre des novices",
+    "edition": "Avignon, Aubanel frères, 1873 ; approuvé par le cardinal Donnet, archevêque de Bordeaux, et Mgr Dubreil, archevêque d'Avignon (vu sur l'image) ; même texte dans les Paillettes d'or du même auteur, 1re série, recueil des années 1868-69-70, Avignon, Aubanel, p. 71-72 ; adapté au masculin",
+    "url": "https://books.google.com/books?id=2wxemAAS2jsC&pg=PA105",
+    "page": "105-106"
+   },
+   "latin": "",
+   "corps": "O Jésus, doux et humble de cœur, Jésus, exaucez-moi !\n\nDu désir d'être estimé, délivrez-moi, Jésus.\nDu désir d'être aimé, délivrez-moi, Jésus.\nDu désir d'être recherché, délivrez-moi, Jésus.\nDu désir d'être honoré, délivrez-moi, Jésus.\nDu désir d'être loué, délivrez-moi, Jésus.\nDu désir d'être préféré, délivrez-moi, Jésus.\nDu désir d'être consulté, délivrez-moi, Jésus.\nDu désir d'être approuvé, délivrez-moi, Jésus.\nDu désir d'être ménagé, délivrez-moi, Jésus.\n\nDe la crainte d'être humilié, délivrez-moi, Jésus.\nDe la crainte d'être méprisé, délivrez-moi, Jésus.\nDe la crainte d'être rebuté, délivrez-moi, Jésus.\nDe la crainte d'être calomnié, délivrez-moi, Jésus.\nDe la crainte d'être oublié, délivrez-moi, Jésus.\nDe la crainte d'être raillé, délivrez-moi, Jésus.\nDe la crainte d'être injurié, délivrez-moi, Jésus.\nDe la crainte d'être soupçonné, délivrez-moi, Jésus.\n\nQue d'autres soient plus aimés que moi, accordez-moi de le vouloir, Jésus.\nQue d'autres soient plus estimés que moi, accordez-moi de le vouloir, Jésus.\nQue d'autres grandissent dans l'opinion et que je diminue, accordez-moi de le vouloir, Jésus.\nQue d'autres soient employés et que je sois mis de côté, accordez-moi de le vouloir, Jésus.\nQue d'autres soient loués et que je sois oublié, accordez-moi de le vouloir, Jésus.\nQue d'autres soient préférés en tout, accordez-moi de le vouloir, Jésus.\nQue d'autres soient plus saints que moi, pourvu que je le sois autant que je puis l'être, accordez-moi de le vouloir, Jésus.",
+   "corps_source": "O Jésus, doux et humble de cœur, Jésus, exaucez-moi !\n\nDu désir d'être estimée, délivrez-moi, Jésus.\nDu désir d'être aimée, délivrez-moi, Jésus.\nDu désir d'être recherchée, délivrez-moi, Jésus.\nDu désir d'être honorée, délivrez-moi, Jésus.\nDu désir d'être louée, délivrez-moi, Jésus.\nDu désir d'être préférée, délivrez-moi, Jésus.\nDu désir d'être consultée, délivrez-moi, Jésus.\nDu désir d'être approuvée, délivrez-moi, Jésus.\nDu désir d'être ménagée, délivrez-moi, Jésus.\n\nDe la crainte d'être humiliée, délivrez-moi, Jésus.\nDe la crainte d'être méprisée, délivrez-moi, Jésus.\nDe la crainte d'être rebutée, délivrez-moi, Jésus.\nDe la crainte d'être calomniée, délivrez-moi, Jésus.\nDe la crainte d'être oubliée, délivrez-moi, Jésus.\nDe la crainte d'être raillée, délivrez-moi, Jésus.\nDe la crainte d'être injuriée, délivrez-moi, Jésus.\nDe la crainte d'être soupçonnée, délivrez-moi, Jésus.\n\nQue d'autres soient plus aimées que moi, accordez-moi de le vouloir, Jésus.\nQue d'autres soient plus estimées que moi, accordez-moi de le vouloir, Jésus.\nQue d'autres grandissent dans l'opinion et que je diminue, accordez-moi de le vouloir, Jésus.\nQue d'autres soient employées et que je sois mise de côté, accordez-moi de le vouloir, Jésus.\nQue d'autres soient louées et que je sois oubliée, accordez-moi de le vouloir, Jésus.\nQue d'autres soient préférées en tout, accordez-moi de le vouloir, Jésus.\nQue d'autres soient plus saintes que moi, pourvu que je le sois autant que je puis l'être, accordez-moi de le vouloir, Jésus."
+  },
+  {
+   "id": "tournai1893:sainte-marie-saint-joseph-tous-les-saints",
+   "titre": "Sainte Marie, Mère de Dieu, saint Joseph, mon bon Ange, tous les saints",
+   "partie": "Prières du matin et du soir",
+   "categorie": "",
+   "usage": "Le catéchisme de Tournai donne cette invocation aux deux prières (p. 1-2 et p. 8), à la fin de l'acte de bon propos. Texte du soir ; celui du matin n'en diffère que par la ponctuation, « patrons » et « saints NN… ».",
+   "indulgence": "",
+   "source": {
+    "ouvrage": "Catéchisme du diocèse de Tournay",
+    "edition": "Paris, Leipzig, Tournai, H. & L. Casterman, 1893 ; mandement de Mgr Isidore-Joseph Du Roussaux, évêque de Tournai, en tête (vu sur l'image) ; exemplaire numérisé par Google (domaine public)",
+    "url": "https://books.google.com/books?id=SPaD8NNNjHQC&pg=RA1-PA8",
+    "page": "8 (soir) ; 1-2 (matin)"
+   },
+   "latin": "",
+   "corps": "Sainte Marie, Mère de Dieu, priez pour moi ; saint Joseph, priez pour moi ; mon bon Ange Gardien, mes saints Patrons, saints N…, priez pour moi. Tous les saints et saintes du paradis, priez pour moi."
+  },
+  {
+   "id": "malines1871:sainte-marie-saint-joseph-ames-trepassees",
+   "titre": "Sainte Marie, saint Joseph, tous les Saints ; les âmes des fidèles trépassés",
+   "partie": "Prières du matin et du soir",
+   "categorie": "",
+   "usage": "Fin de la prière du soir, « après l'acte de contrition ». Le texte imprimé porte « S....... mon Patron (ma Patronne) » : la forme féminine reste dans le texte source.",
+   "indulgence": "",
+   "source": {
+    "ouvrage": "Le catéchisme de Malines, nouvelle traduction publiée par Son Éminence le cardinal Sterckx, archevêque de Malines, avec le supplément pour la première communion, à l'usage du diocèse de Gand",
+    "edition": "Gand, C. Poelman, imprimeur de l'Évêché, 1871 ; autorisé par Mgr Henri Bracq, évêque de Gand (vu sur l'image) ; même texte dans l'édition de 1866 ; exemplaire numérisé par Google (domaine public)",
+    "url": "https://books.google.com/books?id=HdFLUN-C_WEC&pg=PA6",
+    "page": "6"
+   },
+   "latin": "",
+   "corps": "Seigneur ! je remets mon âme entre vos mains ; Sainte Marie, priez pour moi. Saint Joseph, priez pour moi. Mon Saint Ange Gardien, priez pour moi. S… mon Patron, priez pour moi. Tous les Anges et tous les Saints du Paradis, priez pour moi, assistez-moi à l'heure de la mort, afin que mon âme avec vous repose en paix.\n\nQue les âmes des fidèles trépassés, par la miséricorde de Dieu, reposent en paix. Ainsi soit-il.",
+   "corps_source": "Seigneur ! je remets mon âme entre vos mains ; Sainte Marie, priez pour moi. Saint Joseph, priez pour moi. Mon Saint Ange Gardien, priez pour moi. S… mon Patron (ma Patronne), priez pour moi. Tous les Anges et tous les Saints du Paradis, priez pour moi, assistez-moi à l'heure de la mort, afin que mon âme avec vous repose en paix.\n\nQue les âmes des fidèles trépassés, par la miséricorde de Dieu, reposent en paix. Ainsi soit-il."
+  },
+  {
+   "id": "mame1895:priere-a-tous-les-saints",
+   "titre": "Prière à tous les saints",
+   "partie": "Prières du matin et du soir",
+   "categorie": "",
+   "usage": "Prière du soir, à la fin. Prière commune de l'ancien usage français : catéchismes et paroissiens la donnent depuis au moins 1818 (« qui avez eu la grâce » ou « le bonheur de parvenir à la gloire »).",
+   "indulgence": "",
+   "source": {
+    "ouvrage": "Missel romain, orné de compositions tirées de la vie de Jeanne d'Arc",
+    "edition": "Tours, Alfred Mame et fils, 1895 ; exemplaire numérisé par Google (domaine public)",
+    "url": "https://books.google.com/books?id=C5iyd3KU2DIC&pg=PA27",
+    "page": "27"
+   },
+   "latin": "",
+   "corps": "Ames très heureuses, qui avez eu le bonheur de parvenir à la gloire, obtenez-moi deux choses de celui qui est notre Dieu et notre Père : que je ne l'offense jamais mortellement, et qu'il ôte de moi tout ce qui lui déplaît. Ainsi soit-il."
   }
  ]
 }
