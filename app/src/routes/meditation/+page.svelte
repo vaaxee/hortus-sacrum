@@ -2,6 +2,8 @@
 	import { page } from '$app/state';
 	import { anneeLiturgique, iso, jourDu, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
+	import Illustration from '#lib/design/Illustration.svelte';
+	import { chargerIllustrations, choisir, sujetsDuJour, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendre } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
@@ -24,6 +26,8 @@
 
 	let jour: Jour | undefined = $state();
 	let jourDemain: Jour | undefined = $state();
+	let illustrations = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrations = d));
 	let hamon: Recueil | null = $state(null);
 	let chaignon: Recueil | null = $state(null);
 	let annee: Jour[] = $state([]);
@@ -92,6 +96,12 @@
 	const c = $derived(entrees[choix]);
 	const m = $derived(c?.entree);
 	const recueil = $derived(c?.recueil);
+	// une méditation tirée du livre du mois (mois de saint Joseph, du Purgatoire…) prend une image du mois
+	const oeuvre = $derived.by(() => {
+		if (!illustrations || !jour) return null;
+		const sujets = mois && recueil?.id === mois.id ? illustrations.mois[Number(date.slice(5, 7))] : sujetsDuJour(illustrations, jour);
+		return choisir(illustrations, sujets, date, 2);
+	});
 	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 	const edition = (x: Choix) => x.recueil.editions[String(x.entree.tome)] ?? '';
 </script>
@@ -114,6 +124,7 @@
 			<a href="/meditation?date={lendemain}">lendemain ›</a>
 		</nav>
 		<Ornement nom="fleuron" />
+		<Illustration {oeuvre} taille="14rem" attendre={false} />
 	</header>
 
 	{#if entrees.length > 1}

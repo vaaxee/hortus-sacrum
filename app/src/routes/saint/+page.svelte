@@ -2,6 +2,8 @@
 	import { page } from '$app/state';
 	import { iso, jourDu, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
+	import Illustration from '#lib/design/Illustration.svelte';
+	import { chargerIllustrations, illustrationDuSaint, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendre } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
@@ -19,6 +21,9 @@
 	let jour: Jour | undefined = $state();
 	let breviaire = $state<Recueil | null>(null);
 	let charge = $state(false);
+	let illustrations = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrations = d));
+	const oeuvre = $derived(illustrations && jour ? illustrationDuSaint(illustrations, jour, 1) : null);
 	let latin = $state(false);
 	$effect(() => {
 		const d = date;
@@ -66,6 +71,7 @@
 			<p class="usage"><em>{jour.rang}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em></p>
 		{/if}
 		<Ornement nom="fleuron" />
+		<Illustration {oeuvre} taille="14rem" attendre={false} />
 	</header>
 
 	{#if lecons}

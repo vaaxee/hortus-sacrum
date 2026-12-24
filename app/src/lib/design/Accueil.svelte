@@ -4,19 +4,29 @@
 	 * de Velázquez, v. 1635, Prado, domaine public), l'introït du jour, une invocation et l'avancement du jour en trois fleurons.
 	 */
 	import Ornement from './Ornement.svelte';
+	import Illustration from './Illustration.svelte';
+	import { credit, type Oeuvre } from '../illustrations.ts';
 	let {
 		introit = '',
 		introitFr = '',
 		invocation = '',
 		avancement = 0,
+		oeuvre = null,
 		entrer
-	}: { introit?: string; introitFr?: string; invocation?: string; avancement?: number; entrer: () => void } = $props();
+	}: {
+		introit?: string;
+		introitFr?: string;
+		invocation?: string;
+		avancement?: number;
+		oeuvre?: Oeuvre | null;
+		entrer: () => void;
+	} = $props();
 	let traduction = $state(false);
-	// image d'accueil : le tableau (par défaut) ou sa gravure à l'or ; réglage gardé sur l'appareil
-	let image = $state<'tableau' | 'gravure'>('tableau');
+	// image d'accueil : l'œuvre du jour (par défaut), le tableau de Velázquez ou sa gravure à l'or ; réglage gardé sur l'appareil
+	let image = $state<'jour' | 'tableau' | 'gravure'>('jour');
 	$effect(() => {
 		try {
-			image = (localStorage.getItem('accueil-image') as 'tableau' | 'gravure') || 'tableau';
+			image = (localStorage.getItem('accueil-image') as 'jour' | 'tableau' | 'gravure') || 'jour';
 		} catch {
 			/* stockage indisponible */
 		}
@@ -44,7 +54,12 @@
 			<span class="cherub g"><Ornement nom="cherubin" taille={18} /></span>
 			<span class="cherub d"><Ornement nom="cherubin" taille={18} /></span>
 			<div class="arche" aria-hidden="true">
-				{#if image === 'gravure'}<div class="gravure"></div>{:else}<img class="tableau" src="/accueil/velazquez.jpg" alt="" />{/if}
+				{#if image === 'gravure'}<div class="gravure"></div>{:else if image === 'jour' && oeuvre}<Illustration
+						{oeuvre}
+						legende={false}
+						taille="100%"
+						attendre={false}
+					/>{:else}<img class="tableau" src="/accueil/velazquez.jpg" alt="" />{/if}
 			</div>
 			<div class="socle"><Ornement nom="perles" /></div>
 		</div>
@@ -60,7 +75,11 @@
 			{#each [0, 1, 2] as i (i)}<span class:allume={i < allumes}><Ornement nom="lis" taille={18} /></span>{/each}
 		</div>
 		<button class="entrer" onclick={entrer}>Entrer au jardin</button>
-		<p class="credit">{image === 'gravure' ? 'D’après ' : ''}Velázquez, <em>Le Couronnement de la Vierge</em>, v. 1635</p>
+		{#if image === 'jour' && oeuvre}
+			<p class="credit"><em>{oeuvre.titre}</em>, {credit(oeuvre)}</p>
+		{:else}
+			<p class="credit">{image === 'gravure' ? 'D’après ' : ''}Velázquez, <em>Le Couronnement de la Vierge</em>, v. 1635</p>
+		{/if}
 	</div>
 </div>
 

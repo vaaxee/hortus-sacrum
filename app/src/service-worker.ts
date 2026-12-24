@@ -22,14 +22,18 @@ const PAGE = '/';
 // les recueils de méditations et de lectures (~20 Mo) et les jours du Bréviaire romain ne sont pas préchargés : chaque
 // fichier est gardé dès sa première lecture (la page Office précharge la semaine qui vient)
 const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.path).replace(/^\//, ''))].filter(
-	(f) => !f.includes('/essai/') && !f.startsWith('/data/recueils/') && !f.startsWith('/data/office/breviaire/')
+	(f) =>
+		!f.includes('/essai/') &&
+		!f.startsWith('/data/recueils/') &&
+		!f.startsWith('/data/office/breviaire/') &&
+		!f.startsWith('/illustrations/')
 );
-// Ces mêmes fichiers (~26 Mo) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
+// Ces mêmes fichiers (~37 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
 // lancement avec réseau, puis à chaque ouverture : seuls les fichiers manquants sont pris) : sur un appareil sans
 // carte SIM, l'app doit tout avoir avant de quitter le wifi.
 const D_AVANCE = assets
 	.map((f) => '/' + String(f.path).replace(/^\//, ''))
-	.filter((f) => f.startsWith('/data/recueils/') || f.startsWith('/data/office/breviaire/'));
+	.filter((f) => f.startsWith('/data/recueils/') || f.startsWith('/data/office/breviaire/') || f.startsWith('/illustrations/'));
 const A_LA_DEMANDE = (url: URL) =>
 	(url.origin === sw.location.origin && url.pathname.startsWith('/data/')) || /^fonts\.g(oogleapis|static)\.com$/.test(url.hostname);
 
@@ -132,6 +136,15 @@ sw.addEventListener('fetch', (e) => {
 			if (url.origin === sw.location.origin && A_GARDER.includes(url.pathname)) {
 				const enCache = await cache.match(url.pathname);
 				if (enCache) return enCache;
+			}
+			// illustrations : le cache d'abord, sans les redemander (une image refaite change de nom)
+			if (url.origin === sw.location.origin && url.pathname.startsWith('/illustrations/')) {
+				const donnees = await caches.open(DONNEES);
+				const garde = await donnees.match(url.pathname);
+				if (garde) return garde;
+				const rep = await fetch(req);
+				if (rep.ok) e.waitUntil(donnees.put(url.pathname, rep.clone()));
+				return rep;
 			}
 			// données lues à la demande et polices : le cache s'il les a (rafraîchi en arrière-plan), sinon le réseau
 			if (A_LA_DEMANDE(url)) {

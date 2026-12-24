@@ -5,6 +5,8 @@
 	import { creer, db, enregistrer } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
 	import Icone from '#lib/design/Icone.svelte';
+	import Illustration from '#lib/design/Illustration.svelte';
+	import { chargerIllustrations, illustrationDePage, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import ExamenDuJour from '#lib/examen/ExamenDuJour.svelte';
@@ -49,6 +51,9 @@
 		return [...vus];
 	});
 	const lienVariante = (d: string) => (d === date ? `?date=${date}` : `?date=${date}&voir=${d}`);
+	let illustrations = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrations = d));
+	const oeuvre = $derived(illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour) : null);
 	const titre = $derived(ligne?.titre ?? lecture?.titre ?? '');
 
 	const coches = vivantSelon(() => {
@@ -147,6 +152,7 @@
 				</p>{/if}
 			<Ornement nom="fleuron" />
 		</div>
+		<Illustration {oeuvre} attendre={false} />
 		{#if variantes.length > 1}
 			<p class="variantes interface">
 				{#each variantes as [nom, d] (nom)}

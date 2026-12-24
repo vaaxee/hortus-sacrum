@@ -1,0 +1,3354 @@
+{
+	"description": "Illustrations anciennes (docs/conception/ILLUSTRATIONS_2026-12-24.md) : œuvres du domaine public, d'après les notices des musées ; fichiers recadrés et réduits, sans retouche, par engine/illustrations/construire.py. `fetes` : la première règle qui vaut donne les sujets du jour ; sinon `temps`, sinon `semaine` (mêmes dévotions que cycles.json).",
+	"fetes": [
+		{
+			"sujets": [
+				"jugement"
+			],
+			"quand": {
+				"office": "^24e dimanche|^1er dimanche de l’Avent"
+			}
+		},
+		{
+			"sujets": [
+				"circoncision"
+			],
+			"quand": {
+				"office": "^Circoncision|^Très Saint Nom de Jésus"
+			}
+		},
+		{
+			"sujets": [
+				"saint-etienne"
+			],
+			"quand": {
+				"office": "^S\\. Étienne, Protomartyr|^Octave de saint Étienne|^Invention de S\\. Étienne"
+			}
+		},
+		{
+			"sujets": [
+				"saint-jean"
+			],
+			"quand": {
+				"office": "^S\\. Jean, Apôtre|^Octave de saint Jean|^S\\. Jean devant la Porte"
+			}
+		},
+		{
+			"sujets": [
+				"innocents"
+			],
+			"quand": {
+				"office": "Innocents"
+			}
+		},
+		{
+			"sujets": [
+				"bapteme"
+			],
+			"quand": {
+				"office": "Baptême du Seigneur"
+			}
+		},
+		{
+			"sujets": [
+				"mages"
+			],
+			"quand": {
+				"office": "^(Vigile de l’)?Épiphanie|dans l’octave de l’Épiphanie"
+			}
+		},
+		{
+			"sujets": [
+				"famille"
+			],
+			"quand": {
+				"office": "^Sainte Famille"
+			}
+		},
+		{
+			"sujets": [
+				"saint-antoine-abbe"
+			],
+			"quand": {
+				"office": "^S\\. Antoine, Abbé"
+			}
+		},
+		{
+			"sujets": [
+				"saint-sebastien"
+			],
+			"quand": {
+				"office": "Sébastien, Martyrs"
+			}
+		},
+		{
+			"sujets": [
+				"saint-paul"
+			],
+			"quand": {
+				"office": "^Conversion de S\\. Paul|Commémoraison de l’Apôtre S\\. Paul"
+			}
+		},
+		{
+			"sujets": [
+				"presentation"
+			],
+			"quand": {
+				"office": "^Purification"
+			}
+		},
+		{
+			"sujets": [
+				"sainte-agathe"
+			],
+			"quand": {
+				"office": "^Ste Agathe"
+			}
+		},
+		{
+			"sujets": [
+				"immaculee"
+			],
+			"quand": {
+				"office": "Immaculée"
+			}
+		},
+		{
+			"sujets": [
+				"saint-gregoire"
+			],
+			"quand": {
+				"office": "^S\\. Grégoire le Grand"
+			}
+		},
+		{
+			"sujets": [
+				"joseph"
+			],
+			"quand": {
+				"office": "S\\. Joseph, [Éé]poux|[Oo]ctave de S\\. Joseph"
+			}
+		},
+		{
+			"sujets": [
+				"annonciation"
+			],
+			"quand": {
+				"office": "^Annonciation|^S\\. Gabriel, Archange"
+			}
+		},
+		{
+			"sujets": [
+				"transfiguration"
+			],
+			"quand": {
+				"office": "^Transfiguration|^2e dimanche de Carême"
+			}
+		},
+		{
+			"sujets": [
+				"rameaux"
+			],
+			"quand": {
+				"office": "^Dimanche des Rameaux"
+			}
+		},
+		{
+			"sujets": [
+				"agonie"
+			],
+			"quand": {
+				"office": "^Lundi saint"
+			}
+		},
+		{
+			"sujets": [
+				"flagellation",
+				"epines"
+			],
+			"quand": {
+				"office": "^Mardi saint"
+			}
+		},
+		{
+			"sujets": [
+				"portement"
+			],
+			"quand": {
+				"office": "^Mercredi saint"
+			}
+		},
+		{
+			"sujets": [
+				"cene"
+			],
+			"quand": {
+				"office": "^Jeudi saint"
+			}
+		},
+		{
+			"sujets": [
+				"crucifixion"
+			],
+			"quand": {
+				"office": "^Vendredi saint"
+			}
+		},
+		{
+			"sujets": [
+				"tombeau"
+			],
+			"quand": {
+				"office": "^Samedi saint"
+			}
+		},
+		{
+			"sujets": [
+				"resurrection"
+			],
+			"quand": {
+				"office": "^(Dimanche|Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi) de Pâques|in Albis"
+			}
+		},
+		{
+			"sujets": [
+				"ascension"
+			],
+			"quand": {
+				"office": "Ascension"
+			}
+		},
+		{
+			"sujets": [
+				"pentecote"
+			],
+			"quand": {
+				"office": "^(Vigile de la|Dimanche de la|Lundi de|Mardi de|Jeudi de) Pentecôte|Quatre-Temps de Pentecôte"
+			}
+		},
+		{
+			"sujets": [
+				"trinite"
+			],
+			"quand": {
+				"office": "Sainte Trinité"
+			}
+		},
+		{
+			"sujets": [
+				"eucharistie"
+			],
+			"quand": {
+				"office": "Saint-Sacrement"
+			}
+		},
+		{
+			"sujets": [
+				"sacre-coeur"
+			],
+			"quand": {
+				"office": "^Sacré-Cœur|[Oo]ctave du Sacré-Cœur"
+			}
+		},
+		{
+			"sujets": [
+				"precieux-sang"
+			],
+			"quand": {
+				"office": "Précieux Sang"
+			}
+		},
+		{
+			"sujets": [
+				"saint-georges"
+			],
+			"quand": {
+				"office": "^S\\. Georges"
+			}
+		},
+		{
+			"sujets": [
+				"saint-marc"
+			],
+			"quand": {
+				"office": "^S\\. Marc, Évangéliste"
+			}
+		},
+		{
+			"sujets": [
+				"sainte-catherine-sienne"
+			],
+			"quand": {
+				"office": "^Ste Catherine de Sienne"
+			}
+		},
+		{
+			"sujets": [
+				"croix",
+				"crucifixion"
+			],
+			"quand": {
+				"office": "Sainte Croix"
+			}
+		},
+		{
+			"sujets": [
+				"saint-michel"
+			],
+			"quand": {
+				"office": "S\\. Michel Archange"
+			}
+		},
+		{
+			"sujets": [
+				"saint-jean-baptiste"
+			],
+			"quand": {
+				"office": "S(\\.|aint) Jean-Baptiste$"
+			}
+		},
+		{
+			"sujets": [
+				"saint-louis-gonzague"
+			],
+			"quand": {
+				"office": "^S\\. Louis de Gonzague"
+			}
+		},
+		{
+			"sujets": [
+				"saint-pierre",
+				"saint-paul"
+			],
+			"quand": {
+				"office": "Apôtres Pierre et Paul|Basiliques des Ss\\. Pierre et Paul"
+			}
+		},
+		{
+			"sujets": [
+				"saint-pierre"
+			],
+			"quand": {
+				"office": "^Chaire de S\\. Pierre|^S\\. Pierre aux Liens"
+			}
+		},
+		{
+			"sujets": [
+				"visitation"
+			],
+			"quand": {
+				"office": "^Visitation"
+			}
+		},
+		{
+			"sujets": [
+				"sainte-marie-madeleine"
+			],
+			"quand": {
+				"office": "^Ste Marie-Madeleine, pénitente"
+			}
+		},
+		{
+			"sujets": [
+				"saint-jacques"
+			],
+			"quand": {
+				"office": "S\\. Jacques, Apôtre$"
+			}
+		},
+		{
+			"sujets": [
+				"anne"
+			],
+			"quand": {
+				"office": "^Ste Anne"
+			}
+		},
+		{
+			"sujets": [
+				"saint-dominique"
+			],
+			"quand": {
+				"office": "^S\\. Dominique"
+			}
+		},
+		{
+			"sujets": [
+				"saint-laurent"
+			],
+			"quand": {
+				"office": "^S\\. Laurent, Martyr"
+			}
+		},
+		{
+			"sujets": [
+				"dormition"
+			],
+			"quand": {
+				"office": "^Vigile de l’Assomption"
+			}
+		},
+		{
+			"sujets": [
+				"assomption"
+			],
+			"quand": {
+				"office": "^Assomption|l’octave de l’Assomption"
+			}
+		},
+		{
+			"sujets": [
+				"joachim"
+			],
+			"quand": {
+				"office": "^S\\. Joachim"
+			}
+		},
+		{
+			"sujets": [
+				"saint-bernard"
+			],
+			"quand": {
+				"office": "^S\\. Bernard, Abbé"
+			}
+		},
+		{
+			"sujets": [
+				"saint-barthelemy"
+			],
+			"quand": {
+				"office": "^S\\. Barthélemy"
+			}
+		},
+		{
+			"sujets": [
+				"saint-augustin"
+			],
+			"quand": {
+				"office": "^S\\. Augustin, Évêque, Confesseur et Docteur"
+			}
+		},
+		{
+			"sujets": [
+				"naissance-vierge"
+			],
+			"quand": {
+				"office": "^Nativité de la Bienheureuse Vierge|Nativité de la Sainte Vierge"
+			}
+		},
+		{
+			"sujets": [
+				"douleurs"
+			],
+			"quand": {
+				"office": "Sept Douleurs"
+			}
+		},
+		{
+			"sujets": [
+				"saint-francois"
+			],
+			"quand": {
+				"office": "^S\\. François d’Assise|Stigmates de Saint François"
+			}
+		},
+		{
+			"sujets": [
+				"saint-eustache"
+			],
+			"quand": {
+				"office": "^S\\. Eustache"
+			}
+		},
+		{
+			"sujets": [
+				"saint-matthieu"
+			],
+			"quand": {
+				"office": "^S\\. Matthieu"
+			}
+		},
+		{
+			"sujets": [
+				"saint-jerome"
+			],
+			"quand": {
+				"office": "^S\\. Jérôme, Confesseur et Docteur"
+			}
+		},
+		{
+			"sujets": [
+				"anges"
+			],
+			"quand": {
+				"office": "Anges gardiens"
+			}
+		},
+		{
+			"sujets": [
+				"rosaire"
+			],
+			"quand": {
+				"office": "Saint Rosaire"
+			}
+		},
+		{
+			"sujets": [
+				"couronnement"
+			],
+			"quand": {
+				"office": "Vierge Marie, Reine"
+			}
+		},
+		{
+			"sujets": [
+				"saint-luc"
+			],
+			"quand": {
+				"office": "^S\\. Luc,"
+			}
+		},
+		{
+			"sujets": [
+				"majeste"
+			],
+			"quand": {
+				"office": "Jésus-Christ Roi"
+			}
+		},
+		{
+			"sujets": [
+				"saint-raphael"
+			],
+			"quand": {
+				"office": "^S\\. Raphaël"
+			}
+		},
+		{
+			"sujets": [
+				"toussaint"
+			],
+			"quand": {
+				"office": "Toussaint|tous les Saints"
+			}
+		},
+		{
+			"sujets": [
+				"purgatoire"
+			],
+			"quand": {
+				"office": "fidèles défunts"
+			}
+		},
+		{
+			"sujets": [
+				"saint-martin"
+			],
+			"quand": {
+				"office": "^S\\. Martin, Évêque"
+			}
+		},
+		{
+			"sujets": [
+				"presentation-vierge"
+			],
+			"quand": {
+				"office": "^Présentation de la Bienheureuse Vierge"
+			}
+		},
+		{
+			"sujets": [
+				"sainte-cecile"
+			],
+			"quand": {
+				"office": "^Ste Cécile"
+			}
+		},
+		{
+			"sujets": [
+				"sainte-catherine"
+			],
+			"quand": {
+				"office": "^Ste Catherine d’Alexandrie"
+			}
+		},
+		{
+			"sujets": [
+				"saint-andre"
+			],
+			"quand": {
+				"office": "S\\. André, Apôtre$"
+			}
+		},
+		{
+			"sujets": [
+				"saint-francois-xavier"
+			],
+			"quand": {
+				"office": "^S\\. François-Xavier"
+			}
+		},
+		{
+			"sujets": [
+				"saint-nicolas"
+			],
+			"quand": {
+				"office": "^S\\. Nicolas, Évêque"
+			}
+		},
+		{
+			"sujets": [
+				"saint-ambroise"
+			],
+			"quand": {
+				"office": "^S\\. Ambroise"
+			}
+		},
+		{
+			"sujets": [
+				"sainte-lucie"
+			],
+			"quand": {
+				"office": "^Ste Lucie"
+			}
+		},
+		{
+			"sujets": [
+				"saint-thomas"
+			],
+			"quand": {
+				"office": "^S\\. Thomas, Apôtre"
+			}
+		},
+		{
+			"sujets": [
+				"nativite"
+			],
+			"quand": {
+				"office": "Nativité de Notre-Seigneur|Noël|octave de la Nativité$"
+			}
+		},
+		{
+			"sujets": [
+				"vierge"
+			],
+			"quand": {
+				"office": "Notre-Dame|Sainte-Marie-aux-Neiges|Cœur Immaculé|Nom de Marie|Maternité de la Bienheureuse|Office de la Sainte Vierge"
+			}
+		}
+	],
+	"temps": [
+		{
+			"sujets": [
+				"annonciation",
+				"visitation"
+			],
+			"quand": {
+				"tempora": [
+					"Temps de l’Avent"
+				]
+			}
+		},
+		{
+			"sujets": [
+				"nativite"
+			],
+			"quand": {
+				"tempora": [
+					"Temps de Noël"
+				]
+			}
+		},
+		{
+			"sujets": [
+				"mages",
+				"recouvrement",
+				"fuite"
+			],
+			"quand": {
+				"tempora": [
+					"Temps de l’Épiphanie"
+				]
+			}
+		},
+		{
+			"sujets": [
+				"agonie",
+				"flagellation",
+				"epines",
+				"portement"
+			],
+			"quand": {
+				"tempora": [
+					"Temps du Carême"
+				]
+			}
+		},
+		{
+			"sujets": [
+				"portement",
+				"face",
+				"crucifixion",
+				"douleurs"
+			],
+			"quand": {
+				"tempora": [
+					"Temps de la Passion"
+				]
+			}
+		},
+		{
+			"sujets": [
+				"resurrection"
+			],
+			"quand": {
+				"tempora": [
+					"Temps pascal"
+				]
+			}
+		}
+	],
+	"semaine": [
+		{
+			"sujets": [
+				"trinite"
+			],
+			"quand": {
+				"jours_semaine": [
+					0
+				]
+			}
+		},
+		{
+			"sujets": [
+				"purgatoire"
+			],
+			"quand": {
+				"jours_semaine": [
+					1
+				]
+			}
+		},
+		{
+			"sujets": [
+				"anges",
+				"saint-michel"
+			],
+			"quand": {
+				"jours_semaine": [
+					2
+				]
+			}
+		},
+		{
+			"sujets": [
+				"joseph",
+				"famille",
+				"fuite"
+			],
+			"quand": {
+				"jours_semaine": [
+					3
+				]
+			}
+		},
+		{
+			"sujets": [
+				"eucharistie"
+			],
+			"quand": {
+				"jours_semaine": [
+					4
+				]
+			}
+		},
+		{
+			"sujets": [
+				"crucifixion",
+				"sacre-coeur",
+				"face"
+			],
+			"quand": {
+				"jours_semaine": [
+					5
+				]
+			}
+		},
+		{
+			"sujets": [
+				"vierge"
+			],
+			"quand": {
+				"jours_semaine": [
+					6
+				]
+			}
+		}
+	],
+	"mois": {
+		"1": [
+			"circoncision"
+		],
+		"2": [
+			"famille"
+		],
+		"3": [
+			"joseph"
+		],
+		"4": [
+			"eucharistie"
+		],
+		"5": [
+			"vierge"
+		],
+		"6": [
+			"sacre-coeur"
+		],
+		"7": [
+			"precieux-sang"
+		],
+		"8": [
+			"vierge"
+		],
+		"9": [
+			"douleurs"
+		],
+		"10": [
+			"rosaire"
+		],
+		"11": [
+			"purgatoire"
+		],
+		"12": [
+			"immaculee"
+		]
+	},
+	"pages": {
+		"prog:salve-regina": [
+			"vierge"
+		],
+		"prog:angelus": [
+			"annonciation"
+		],
+		"prog:veni-creator-1er-janvier": [
+			"pentecote"
+		],
+		"prog:cordon-gloria": [
+			"joseph"
+		],
+		"prog:agonisants": [
+			"dormition",
+			"crucifixion"
+		],
+		"prog:chapelet": {
+			"Mystères joyeux": [
+				"annonciation",
+				"visitation",
+				"nativite",
+				"presentation",
+				"recouvrement"
+			],
+			"Mystères douloureux": [
+				"agonie",
+				"flagellation",
+				"epines",
+				"portement",
+				"crucifixion"
+			],
+			"Mystères glorieux": [
+				"resurrection",
+				"ascension",
+				"pentecote",
+				"assomption",
+				"couronnement"
+			]
+		},
+		"prog:brigitte": [
+			"crucifixion"
+		],
+		"prog:devotion-dimanche": [
+			"trinite"
+		],
+		"prog:devotion-lundi": [
+			"purgatoire"
+		],
+		"prog:devotion-mardi": [
+			"anges"
+		],
+		"prog:devotion-mercredi": [
+			"joseph"
+		],
+		"prog:devotion-jeudi": [
+			"eucharistie"
+		],
+		"prog:devotion-vendredi": [
+			"crucifixion",
+			"sacre-coeur"
+		],
+		"prog:devotion-samedi": [
+			"vierge"
+		],
+		"prog:sept-douleurs-septembre": [
+			"douleurs"
+		],
+		"prog:te-deum-31-decembre": [
+			"trinite"
+		],
+		"prog:christ-roi": [
+			"majeste"
+		],
+		"prog:neuvaine-saint-esprit": [
+			"pentecote"
+		],
+		"prog:don-du-jour": [
+			"pentecote"
+		],
+		"prog:meditations-avent": [
+			"annonciation",
+			"visitation"
+		],
+		"prog:meditations-noel-epiphanie": [
+			"nativite",
+			"mages"
+		],
+		"prog:neuvaine-trinite": [
+			"trinite"
+		],
+		"prog:neuvaine-premier-vendredi": [
+			"sacre-coeur"
+		],
+		"prog:neuvaine-reparation-sacre-coeur": [
+			"sacre-coeur"
+		],
+		"prog:neuvaine-sainte-face": [
+			"face"
+		],
+		"prog:neuvaine-saint-joseph-montreal": [
+			"joseph"
+		],
+		"prog:triduums-saint-joseph": [
+			"joseph"
+		],
+		"prog:mois-saint-joseph": [
+			"joseph"
+		],
+		"prog:supplique-medaille-miraculeuse": [
+			"immaculee"
+		],
+		"prog:octave-immaculee-conception": [
+			"immaculee"
+		],
+		"prog:neuvaine-saint-francois-xavier": [
+			"saint-francois-xavier"
+		],
+		"prog:neuvaine-sainte-anne": [
+			"anne"
+		],
+		"prog:neuvaine-fete-dieu": [
+			"eucharistie"
+		],
+		"prog:neuvaine-saints-auxiliaires": [
+			"auxiliaires",
+			"saint-georges",
+			"saint-eustache",
+			"sainte-catherine"
+		],
+		"prog:neuvaine-quatorze-auxiliaires": [
+			"auxiliaires",
+			"saint-georges",
+			"saint-eustache",
+			"sainte-catherine"
+		],
+		"prog:neuvaine-purification": [
+			"presentation"
+		],
+		"prog:neuvaine-annonciation": [
+			"annonciation"
+		],
+		"prog:neuvaine-sept-douleurs-septembre": [
+			"douleurs"
+		],
+		"prog:neuvaine-sept-douleurs-careme": [
+			"douleurs"
+		],
+		"prog:trentaine-sainte-vierge": [
+			"vierge"
+		],
+		"prog:neuvaine-saint-francois": [
+			"saint-francois"
+		],
+		"prog:ames-du-soir": [
+			"purgatoire"
+		],
+		"prog:sainte-famille": [
+			"famille"
+		]
+	},
+	"oeuvres": [
+		{
+			"id": "annonciation-durer",
+			"genre": "gravure",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1503-1505",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.8",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.8",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.8/1959.99.8_web.jpg",
+			"l": 560,
+			"h": 771
+		},
+		{
+			"id": "annonciation-bouts",
+			"genre": "tableau",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Albert Bouts",
+			"date": "v. 1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1942.635",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1942.635",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1942.635/1942.635_web.jpg",
+			"l": 560,
+			"h": 676
+		},
+		{
+			"id": "annonciation-heures",
+			"genre": "enluminure",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation, livre d’heures",
+			"auteur": "Flandre, Gand (?)",
+			"date": "années 1470",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2014.24.a",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2014.24.a",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2014.24.a/2014.24.a_print.jpg",
+			"recadrage": [
+				10,
+				4,
+				10,
+				14
+			],
+			"l": 560,
+			"h": 802
+		},
+		{
+			"id": "visitation-durer",
+			"genre": "gravure",
+			"sujets": [
+				"visitation"
+			],
+			"titre": "La Visitation",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1504",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.9",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.9",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.9/1959.99.9_web.jpg",
+			"l": 560,
+			"h": 783
+		},
+		{
+			"id": "visitation-boucicaut",
+			"genre": "enluminure",
+			"sujets": [
+				"visitation"
+			],
+			"titre": "La Visitation, livre d’heures",
+			"auteur": "Maître de Boucicaut",
+			"date": "v. 1415",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1953.366.1",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1953.366.1",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1953.366.1/1953.366.1_print.jpg",
+			"recadrage": [
+				25,
+				10,
+				25,
+				36
+			],
+			"l": 560,
+			"h": 805
+		},
+		{
+			"id": "visitation-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"visitation"
+			],
+			"titre": "La Visitation, livre d’heures",
+			"auteur": "Guillaume Vrelant",
+			"date": "v. 1470-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1954.140.3",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1954.140.3",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1954.140.3/1954.140.3_print.jpg",
+			"recadrage": [
+				22,
+				7,
+				8,
+				20
+			],
+			"l": 560,
+			"h": 796
+		},
+		{
+			"id": "nativite-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité",
+			"auteur": "Martin Schongauer",
+			"date": "1470-1475",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1939.448",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1939.448",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1939.448/1939.448_web.jpg",
+			"l": 557,
+			"h": 839
+		},
+		{
+			"id": "nativite-david",
+			"genre": "tableau",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité",
+			"auteur": "Gérard David",
+			"date": "v. 1485-1490",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1958.320",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1958.320",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1958.320/1958.320_web.jpg",
+			"l": 560,
+			"h": 806
+		},
+		{
+			"id": "nativite-orquevaulx",
+			"genre": "enluminure",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité, livre d’heures",
+			"auteur": "Henri d’Orquevaulx",
+			"date": "v. 1420-1430",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2001.75",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2001.75",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2001.75/2001.75_print.jpg",
+			"recadrage": [
+				14,
+				6,
+				14,
+				20
+			],
+			"l": 560,
+			"h": 738
+		},
+		{
+			"id": "bergers-dolci",
+			"genre": "tableau",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "L’Adoration des bergers",
+			"auteur": "Carlo Dolci",
+			"date": "v. 1670",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1968.22",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1968.22",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1968.22/1968.22_web.jpg",
+			"l": 560,
+			"h": 701
+		},
+		{
+			"id": "circoncision-durer",
+			"genre": "gravure",
+			"sujets": [
+				"circoncision"
+			],
+			"titre": "La Circoncision",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1504-1505",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.11",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.11",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.11/1959.99.11_web.jpg",
+			"l": 560,
+			"h": 777
+		},
+		{
+			"id": "mages-durer",
+			"genre": "gravure",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des mages",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1501-1503",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.12",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.12",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.12/1959.99.12_web.jpg",
+			"l": 560,
+			"h": 786
+		},
+		{
+			"id": "mages-geertgen",
+			"genre": "tableau",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des mages",
+			"auteur": "Gérard de Saint-Jean",
+			"date": "années 1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1951.353",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1951.353",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1951.353/1951.353_web.jpg",
+			"l": 537,
+			"h": 840
+		},
+		{
+			"id": "mages-hoo",
+			"genre": "enluminure",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des mages, livre d’heures",
+			"auteur": "Maître de Thomas Hoo",
+			"date": "v. 1440-1450",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2011.60",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2011.60",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2011.60/2011.60_print.jpg",
+			"recadrage": [
+				22,
+				12,
+				18,
+				30
+			],
+			"l": 560,
+			"h": 755
+		},
+		{
+			"id": "presentation-durer",
+			"genre": "gravure",
+			"sujets": [
+				"presentation"
+			],
+			"titre": "La Présentation au Temple",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1504-1505",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.13",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.13",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.13/1959.99.13_web.jpg",
+			"l": 560,
+			"h": 779
+		},
+		{
+			"id": "presentation-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"presentation"
+			],
+			"titre": "La Présentation au Temple, livre d’heures",
+			"auteur": "Guillaume Vrelant",
+			"date": "v. 1470-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1954.140.4",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1954.140.4",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1954.140.4/1954.140.4_print.jpg",
+			"recadrage": [
+				22,
+				7,
+				8,
+				20
+			],
+			"l": 560,
+			"h": 818
+		},
+		{
+			"id": "recouvrement-durer",
+			"genre": "gravure",
+			"sujets": [
+				"recouvrement"
+			],
+			"titre": "Jésus parmi les docteurs",
+			"auteur": "Albrecht Dürer",
+			"date": "1504-1505",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1922.299",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1922.299",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1922.299/1922.299_web.jpg",
+			"l": 560,
+			"h": 780
+		},
+		{
+			"id": "fuite-durer",
+			"genre": "gravure",
+			"sujets": [
+				"fuite"
+			],
+			"titre": "La Fuite en Égypte",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1503-1505",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.14",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.14",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.14/1959.99.14_web.jpg",
+			"l": 560,
+			"h": 778
+		},
+		{
+			"id": "fuite-psautier",
+			"genre": "enluminure",
+			"sujets": [
+				"fuite"
+			],
+			"titre": "La Fuite en Égypte, psautier",
+			"auteur": "Flandre, Liège (?)",
+			"date": "v. 1260",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1953.145.6",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1953.145.6",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1953.145.6/1953.145.6_web.jpg",
+			"l": 560,
+			"h": 751
+		},
+		{
+			"id": "famille-durer",
+			"genre": "gravure",
+			"sujets": [
+				"famille"
+			],
+			"titre": "La Sainte Famille",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1495",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1989.231",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1989.231",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1989.231/1989.231_web.jpg",
+			"l": 560,
+			"h": 703
+		},
+		{
+			"id": "famille-rubens",
+			"genre": "tableau",
+			"sujets": [
+				"famille"
+			],
+			"titre": "La Sainte Famille, avec sainte Élisabeth et saint Jean-Baptiste",
+			"auteur": "Pierre Paul Rubens",
+			"date": "v. 1615",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1967.229",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/27310",
+			"fichier": "https://www.artic.edu/iiif/2/caac7478-b78f-a94d-a36c-fc5dde17e7c9/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 702
+		},
+		{
+			"id": "bapteme-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"bapteme"
+			],
+			"titre": "Le Baptême du Christ",
+			"auteur": "Martin Schongauer",
+			"date": "v. 1480-1490",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1952.78",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1952.78",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1952.78/1952.78_web.jpg",
+			"l": 560,
+			"h": 557
+		},
+		{
+			"id": "transfiguration-altdorfer",
+			"genre": "gravure",
+			"sujets": [
+				"transfiguration"
+			],
+			"titre": "La Transfiguration",
+			"auteur": "Albrecht Altdorfer",
+			"date": "v. 1515",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1932.330.15",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1932.330.15",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1932.330.15/1932.330.15_web.jpg",
+			"l": 557,
+			"h": 839
+		},
+		{
+			"id": "rameaux-pencz",
+			"genre": "gravure",
+			"sujets": [
+				"rameaux"
+			],
+			"titre": "L’Entrée à Jérusalem",
+			"auteur": "Georg Pencz",
+			"date": "v. 1534-1535",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1946.398",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1946.398",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1946.398/1946.398_web.jpg",
+			"l": 560,
+			"h": 389
+		},
+		{
+			"id": "cene-durer",
+			"genre": "gravure",
+			"sujets": [
+				"cene",
+				"eucharistie"
+			],
+			"titre": "La Cène",
+			"auteur": "Albrecht Dürer",
+			"date": "1510",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1926.112",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1926.112",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1926.112/1926.112_web.jpg",
+			"l": 560,
+			"h": 755
+		},
+		{
+			"id": "lavement-durer",
+			"genre": "gravure",
+			"sujets": [
+				"cene"
+			],
+			"titre": "Le Lavement des pieds",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1509-1510",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1960.229",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1960.229",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1960.229/1960.229_web.jpg",
+			"l": 560,
+			"h": 723
+		},
+		{
+			"id": "agonie-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"agonie"
+			],
+			"titre": "L’Agonie au jardin des Oliviers",
+			"auteur": "Martin Schongauer",
+			"date": "v. 1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1922.91",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1922.91",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1922.91/1922.91_web.jpg",
+			"l": 560,
+			"h": 784
+		},
+		{
+			"id": "agonie-viti",
+			"genre": "enluminure",
+			"sujets": [
+				"agonie"
+			],
+			"titre": "L’Agonie au jardin des Oliviers, miniature",
+			"auteur": "Timoteo Viti",
+			"date": "1490-1500",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1927.161",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1927.161",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1927.161/1927.161_web.jpg",
+			"l": 560,
+			"h": 703
+		},
+		{
+			"id": "flagellation-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"flagellation"
+			],
+			"titre": "La Flagellation",
+			"auteur": "Martin Schongauer",
+			"date": "v. 1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1923.276",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1923.276",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1923.276/1923.276_web.jpg",
+			"l": 560,
+			"h": 769
+		},
+		{
+			"id": "flagellation-veneziano",
+			"genre": "enluminure",
+			"sujets": [
+				"flagellation"
+			],
+			"titre": "La Flagellation, miniature",
+			"auteur": "Lorenzo Veneziano",
+			"date": "v. 1365-1375",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1950.374",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1950.374",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1950.374/1950.374_web.jpg",
+			"l": 560,
+			"h": 788
+		},
+		{
+			"id": "epines-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"epines"
+			],
+			"titre": "Le Couronnement d’épines",
+			"auteur": "Martin Schongauer",
+			"date": "1470-1482",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1922.89",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1922.89",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1922.89/1922.89_web.jpg",
+			"l": 560,
+			"h": 782
+		},
+		{
+			"id": "epines-bible",
+			"genre": "enluminure",
+			"sujets": [
+				"epines"
+			],
+			"titre": "Le Couronnement d’épines, Bible des pauvres",
+			"auteur": "Bavière",
+			"date": "v. 1410",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1958.255.a",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1958.255.a",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1958.255.a/1958.255.a_web.jpg",
+			"l": 560,
+			"h": 787
+		},
+		{
+			"id": "portement-durer",
+			"genre": "gravure",
+			"sujets": [
+				"portement"
+			],
+			"titre": "Le Portement de croix",
+			"auteur": "Albrecht Dürer",
+			"date": "1512",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1921.1170",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1921.1170",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1921.1170/1921.1170_web.jpg",
+			"l": 551,
+			"h": 839
+		},
+		{
+			"id": "portement-tarleton",
+			"genre": "enluminure",
+			"sujets": [
+				"portement"
+			],
+			"titre": "Le Portement de croix, livre d’heures",
+			"auteur": "Normandie, Rouen (?)",
+			"date": "v. 1430",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2001.77",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2001.77",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2001.77/2001.77_print.jpg",
+			"recadrage": [
+				14,
+				6,
+				14,
+				22
+			],
+			"l": 560,
+			"h": 760
+		},
+		{
+			"id": "sudarium-durer",
+			"genre": "gravure",
+			"sujets": [
+				"face"
+			],
+			"titre": "La sainte Face portée par deux anges",
+			"auteur": "Albrecht Dürer",
+			"date": "1513",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1974.19",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1974.19",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1974.19/1974.19_web.jpg",
+			"l": 560,
+			"h": 411
+		},
+		{
+			"id": "crucifixion-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"crucifixion",
+				"precieux-sang"
+			],
+			"titre": "La Crucifixion aux quatre anges",
+			"auteur": "Martin Schongauer",
+			"date": "v. 1475",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1947.483",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1947.483",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1947.483/1947.483_web.jpg",
+			"l": 560,
+			"h": 819
+		},
+		{
+			"id": "crucifixion-weyden",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Rogier van der Weyden",
+			"date": "1460",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1931.449",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1931.449",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1931.449/1931.449_web.jpg",
+			"l": 560,
+			"h": 757
+		},
+		{
+			"id": "crucifixion-bologna",
+			"genre": "enluminure",
+			"sujets": [
+				"crucifixion",
+				"precieux-sang"
+			],
+			"titre": "La Crucifixion, missel",
+			"auteur": "Nicolò da Bologna",
+			"date": "v. 1390",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1924.1013",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1924.1013",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1924.1013/1924.1013_web.jpg",
+			"l": 560,
+			"h": 755
+		},
+		{
+			"id": "homme-douleurs-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"sacre-coeur",
+				"precieux-sang"
+			],
+			"titre": "Le Christ de douleurs entre la Vierge et saint Jean",
+			"auteur": "Martin Schongauer",
+			"date": "1470-1475",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1939.67",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1939.67",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1939.67/1939.67_web.jpg",
+			"l": 560,
+			"h": 700
+		},
+		{
+			"id": "pieta-goltzius",
+			"genre": "gravure",
+			"sujets": [
+				"douleurs"
+			],
+			"titre": "La Pietà",
+			"auteur": "Hendrick Goltzius",
+			"date": "1596",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1926.439",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1926.439",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1926.439/1926.439_web.jpg",
+			"l": 560,
+			"h": 786
+		},
+		{
+			"id": "pieta-libri",
+			"genre": "enluminure",
+			"sujets": [
+				"douleurs"
+			],
+			"titre": "La Pietà, livre d’heures",
+			"auteur": "Francesco dai Libri",
+			"date": "v. 1475-1485",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1951.394",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1951.394",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1951.394/1951.394_web.jpg",
+			"l": 557,
+			"h": 840
+		},
+		{
+			"id": "douleurs-cornelisz",
+			"genre": "tableau",
+			"sujets": [
+				"douleurs"
+			],
+			"titre": "La Vierge et saint Jean",
+			"auteur": "Atelier de Jacob Cornelisz. van Oostsanen",
+			"date": "v. 1520",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1937.1011",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/25787",
+			"fichier": "https://www.artic.edu/iiif/2/4a17bb4f-36a8-e032-506f-77f8a214877b/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 718
+		},
+		{
+			"id": "tombeau-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"tombeau"
+			],
+			"titre": "La Mise au tombeau",
+			"auteur": "Martin Schongauer",
+			"date": "v. 1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1925.27",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1925.27",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1925.27/1925.27_web.jpg",
+			"l": 560,
+			"h": 786
+		},
+		{
+			"id": "tombeau-bassano",
+			"genre": "tableau",
+			"sujets": [
+				"tombeau"
+			],
+			"titre": "La Mise au tombeau",
+			"auteur": "Leandro Bassano",
+			"date": "v. 1580",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1916.806",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1916.806",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1916.806/1916.806_web.jpg",
+			"l": 560,
+			"h": 716
+		},
+		{
+			"id": "resurrection-durer",
+			"genre": "gravure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "La Résurrection",
+			"auteur": "Albrecht Dürer",
+			"date": "1510",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1926.122",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1926.122",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1926.122/1926.122_web.jpg",
+			"l": 560,
+			"h": 777
+		},
+		{
+			"id": "resurrection-konig",
+			"genre": "tableau",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "La Résurrection",
+			"auteur": "Johann König",
+			"date": "1622",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2017.192",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2017.192",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2017.192/2017.192_web.jpg",
+			"l": 560,
+			"h": 744
+		},
+		{
+			"id": "resurrection-cherico",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "La Résurrection, antiphonaire",
+			"auteur": "Francesco d’Antonio del Cherico",
+			"date": "v. 1470-1475",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1955.76",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1955.76",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1955.76/1955.76_web.jpg",
+			"l": 560,
+			"h": 618
+		},
+		{
+			"id": "ascension-durer",
+			"genre": "gravure",
+			"sujets": [
+				"ascension"
+			],
+			"titre": "L’Ascension",
+			"auteur": "Albrecht Dürer",
+			"date": "1509-1511",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1962.392",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1962.392",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1962.392/1962.392_web.jpg",
+			"l": 560,
+			"h": 726
+		},
+		{
+			"id": "ascension-orquevaulx",
+			"genre": "enluminure",
+			"sujets": [
+				"ascension"
+			],
+			"titre": "L’Ascension, livre d’heures",
+			"auteur": "Henri d’Orquevaulx",
+			"date": "v. 1420-1430",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2001.76",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2001.76",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2001.76/2001.76_print.jpg",
+			"recadrage": [
+				14,
+				6,
+				30,
+				25
+			],
+			"l": 519,
+			"h": 840
+		},
+		{
+			"id": "pentecote-campagnola",
+			"genre": "gravure",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Descente du Saint-Esprit",
+			"auteur": "Domenico Campagnola",
+			"date": "1518",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1924.215",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1924.215",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1924.215/1924.215_web.jpg",
+			"l": 560,
+			"h": 614
+		},
+		{
+			"id": "pentecote-poyet",
+			"genre": "enluminure",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte, livre d’heures",
+			"auteur": "Jean Poyet",
+			"date": "v. 1500",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1924.426",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1924.426",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1924.426/1924.426_web.jpg",
+			"l": 560,
+			"h": 809
+		},
+		{
+			"id": "pentecote-psautier",
+			"genre": "enluminure",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte, psautier",
+			"auteur": "Flandre, Liège (?)",
+			"date": "v. 1260",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1953.145.3",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1953.145.3",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1953.145.3/1953.145.3_web.jpg",
+			"l": 560,
+			"h": 775
+		},
+		{
+			"id": "assomption-durer",
+			"genre": "gravure",
+			"sujets": [
+				"assomption"
+			],
+			"titre": "L’Assomption et le Couronnement de la Vierge",
+			"auteur": "Albrecht Dürer",
+			"date": "1510",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.19",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.19",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.19/1959.99.19_web.jpg",
+			"l": 560,
+			"h": 773
+		},
+		{
+			"id": "assomption-valdes",
+			"genre": "tableau",
+			"sujets": [
+				"assomption"
+			],
+			"titre": "L’Assomption de la Vierge",
+			"auteur": "Juan de Valdés Leal",
+			"date": "v. 1670-1672",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1987.7",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1987.7",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1987.7/1987.7_web.jpg",
+			"l": 559,
+			"h": 840
+		},
+		{
+			"id": "dormition-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"dormition"
+			],
+			"titre": "La Mort de la Vierge",
+			"auteur": "Martin Schongauer",
+			"date": "1470-1475",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1956.744",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1956.744",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1956.744/1956.744_web.jpg",
+			"l": 560,
+			"h": 833
+		},
+		{
+			"id": "dormition-heiligenkreuz",
+			"genre": "tableau",
+			"sujets": [
+				"dormition"
+			],
+			"titre": "La Mort de la Vierge",
+			"auteur": "Maître de Heiligenkreuz",
+			"date": "v. 1400",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1936.496",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1936.496",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1936.496/1936.496_web.jpg",
+			"l": 560,
+			"h": 693
+		},
+		{
+			"id": "couronnement-angelico",
+			"genre": "tableau",
+			"sujets": [
+				"couronnement"
+			],
+			"titre": "Le Couronnement de la Vierge",
+			"auteur": "Fra Angelico",
+			"date": "années 1420",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1944.79",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1944.79",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1944.79/1944.79_web.jpg",
+			"l": 560,
+			"h": 403
+		},
+		{
+			"id": "couronnement-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"couronnement"
+			],
+			"titre": "Le Couronnement de la Vierge, livre d’heures",
+			"auteur": "Guillaume Vrelant",
+			"date": "v. 1470-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1954.140.2",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1954.140.2",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1954.140.2/1954.140.2_print.jpg",
+			"recadrage": [
+				22,
+				7,
+				8,
+				20
+			],
+			"l": 560,
+			"h": 780
+		},
+		{
+			"id": "immaculee-murillo",
+			"genre": "tableau",
+			"sujets": [
+				"immaculee"
+			],
+			"titre": "L’Immaculée Conception",
+			"auteur": "Bartolomé Esteban Murillo",
+			"date": "v. 1680",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.189",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.189",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.189/1959.189_web.jpg",
+			"l": 482,
+			"h": 840
+		},
+		{
+			"id": "vierge-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant",
+			"auteur": "Martin Schongauer",
+			"date": "v. 1475",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1924.224",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1924.224",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1924.224/1924.224_web.jpg",
+			"l": 427,
+			"h": 839
+		},
+		{
+			"id": "vierge-lippi",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge et l’Enfant avec des anges",
+			"auteur": "Fra Filippo Lippi",
+			"date": "v. 1460",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1916.802",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1916.802",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1916.802/1916.802_web.jpg",
+			"l": 491,
+			"h": 840
+		},
+		{
+			"id": "vierge-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant, livre d’heures",
+			"auteur": "Guillaume Vrelant",
+			"date": "v. 1470-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1954.140.5",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1954.140.5",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1954.140.5/1954.140.5_print.jpg",
+			"recadrage": [
+				22,
+				7,
+				8,
+				20
+			],
+			"l": 560,
+			"h": 787
+		},
+		{
+			"id": "rosaire-canuti",
+			"genre": "gravure",
+			"sujets": [
+				"rosaire"
+			],
+			"titre": "Notre-Dame du Rosaire",
+			"auteur": "Domenico Maria Canuti",
+			"date": "1645-1684",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1973.112",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1973.112",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1973.112/1973.112_web.jpg",
+			"l": 560,
+			"h": 795
+		},
+		{
+			"id": "naissance-vierge-durer",
+			"genre": "gravure",
+			"sujets": [
+				"naissance-vierge"
+			],
+			"titre": "La Naissance de la Vierge",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1503-1504",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.5",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.5",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.5/1959.99.5_web.jpg",
+			"l": 560,
+			"h": 779
+		},
+		{
+			"id": "presentation-vierge-durer",
+			"genre": "gravure",
+			"sujets": [
+				"presentation-vierge"
+			],
+			"titre": "La Présentation de la Vierge au Temple",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1502-1503",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.6",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.6",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.6/1959.99.6_web.jpg",
+			"l": 560,
+			"h": 786
+		},
+		{
+			"id": "joachim-durer",
+			"genre": "gravure",
+			"sujets": [
+				"joachim"
+			],
+			"titre": "Saint Joachim et l’ange",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1504",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.3",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.3",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.3/1959.99.3_web.jpg",
+			"l": 560,
+			"h": 783
+		},
+		{
+			"id": "porte-doree-durer",
+			"genre": "gravure",
+			"sujets": [
+				"anne",
+				"joachim"
+			],
+			"titre": "Saint Joachim et sainte Anne à la Porte dorée",
+			"auteur": "Albrecht Dürer",
+			"date": "1504",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.99.4",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.99.4",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.99.4/1959.99.4_web.jpg",
+			"l": 560,
+			"h": 792
+		},
+		{
+			"id": "anne-wechtlin",
+			"genre": "gravure",
+			"sujets": [
+				"anne"
+			],
+			"titre": "Sainte Anne, la Vierge et l’Enfant",
+			"auteur": "Hans Wechtlin",
+			"date": "v. 1505",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1971.10",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1971.10",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1971.10/1971.10_web.jpg",
+			"l": 560,
+			"h": 732
+		},
+		{
+			"id": "trinite-durer",
+			"genre": "gravure",
+			"sujets": [
+				"trinite"
+			],
+			"titre": "La Sainte Trinité",
+			"auteur": "Albrecht Dürer",
+			"date": "1511",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1926.106",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1926.106",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1926.106/1926.106_web.jpg",
+			"l": 560,
+			"h": 770
+		},
+		{
+			"id": "trinite-girardin",
+			"genre": "tableau",
+			"sujets": [
+				"trinite"
+			],
+			"titre": "La Sainte Trinité",
+			"auteur": "Laurent Girardin",
+			"date": "v. 1460",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1960.79",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1960.79",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1960.79/1960.79_web.jpg",
+			"l": 560,
+			"h": 672
+		},
+		{
+			"id": "trinite-boheme",
+			"genre": "enluminure",
+			"sujets": [
+				"trinite"
+			],
+			"titre": "La Sainte Trinité, antiphonaire",
+			"auteur": "Bohême, Prague",
+			"date": "v. 1410",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1949.537",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1949.537",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1949.537/1949.537_web.jpg",
+			"l": 560,
+			"h": 659
+		},
+		{
+			"id": "joseph-durer",
+			"genre": "gravure",
+			"sujets": [
+				"joseph"
+			],
+			"titre": "Le Mariage de la Vierge et de saint Joseph",
+			"auteur": "Albrecht Dürer",
+			"date": "1504-1505",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1922.290",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1922.290",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1922.290/1922.290_web.jpg",
+			"l": 560,
+			"h": 783
+		},
+		{
+			"id": "agneau-durer",
+			"genre": "gravure",
+			"sujets": [
+				"toussaint"
+			],
+			"titre": "L’Adoration de l’Agneau",
+			"auteur": "Albrecht Dürer",
+			"date": "1511",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1922.94.8",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1922.94.8",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1922.94.8/1922.94.8_web.jpg",
+			"l": 560,
+			"h": 821
+		},
+		{
+			"id": "majeste-peterborough",
+			"genre": "enluminure",
+			"sujets": [
+				"majeste"
+			],
+			"titre": "Le Christ en majesté, psautier",
+			"auteur": "Angleterre, abbaye de Peterborough (?)",
+			"date": "v. 1235",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1945.132",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1945.132",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1945.132/1945.132_web.jpg",
+			"l": 560,
+			"h": 751
+		},
+		{
+			"id": "jugement-guillebert",
+			"genre": "enluminure",
+			"sujets": [
+				"jugement"
+			],
+			"titre": "Le Jugement dernier, livre d’heures",
+			"auteur": "Maître de Guillebert de Mets",
+			"date": "années 1430",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1999.130",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1999.130",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1999.130/1999.130_print.jpg",
+			"recadrage": [
+				12,
+				6,
+				16,
+				14
+			],
+			"l": 530,
+			"h": 840
+		},
+		{
+			"id": "purgatoire-allemagne",
+			"genre": "gravure",
+			"sujets": [
+				"purgatoire"
+			],
+			"titre": "Le Purgatoire",
+			"auteur": "Allemagne",
+			"date": "XVe siècle",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1923.266",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1923.266",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1923.266/1923.266_web.jpg",
+			"l": 560,
+			"h": 725
+		},
+		{
+			"id": "messe-gregoire-baldung",
+			"genre": "tableau",
+			"sujets": [
+				"purgatoire",
+				"eucharistie",
+				"saint-gregoire"
+			],
+			"titre": "La Messe de saint Grégoire",
+			"auteur": "Hans Baldung",
+			"date": "1511",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1952.112",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1952.112",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1952.112/1952.112_web.jpg",
+			"l": 560,
+			"h": 400
+		},
+		{
+			"id": "michel-durer",
+			"genre": "gravure",
+			"sujets": [
+				"saint-michel",
+				"anges"
+			],
+			"titre": "Saint Michel combattant le dragon",
+			"auteur": "Albrecht Dürer",
+			"date": "1511",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1922.94.13",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1922.94.13",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1922.94.13/1922.94.13_web.jpg",
+			"l": 560,
+			"h": 777
+		},
+		{
+			"id": "raphael-botticini",
+			"genre": "tableau",
+			"sujets": [
+				"saint-raphael",
+				"anges"
+			],
+			"titre": "La Vierge à l’Enfant, avec Tobie et l’archange Raphaël",
+			"auteur": "Francesco Botticini",
+			"date": "v. 1470",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1916.789",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1916.789",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1916.789/1916.789_print.jpg",
+			"recadrage": [
+				20,
+				14,
+				20,
+				16
+			],
+			"l": 540,
+			"h": 840
+		},
+		{
+			"id": "innocents-altdorfer",
+			"genre": "gravure",
+			"sujets": [
+				"innocents"
+			],
+			"titre": "Le Massacre des Innocents",
+			"auteur": "Albrecht Altdorfer",
+			"date": "1511",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1932.315",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1932.315",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1932.315/1932.315_web.jpg",
+			"l": 560,
+			"h": 736
+		},
+		{
+			"id": "jean-baptiste-campagnola",
+			"genre": "gravure",
+			"sujets": [
+				"saint-jean-baptiste"
+			],
+			"titre": "Saint Jean-Baptiste",
+			"auteur": "Giulio Campagnola",
+			"date": "v. 1505",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1934.247",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1934.247",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1934.247/1934.247_web.jpg",
+			"l": 560,
+			"h": 798
+		},
+		{
+			"id": "jean-baptiste-campin",
+			"genre": "tableau",
+			"sujets": [
+				"saint-jean-baptiste"
+			],
+			"titre": "Saint Jean-Baptiste",
+			"auteur": "Robert Campin",
+			"date": "v. 1410",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1966.238",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1966.238",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1966.238/1966.238_web.jpg",
+			"l": 560,
+			"h": 821
+		},
+		{
+			"id": "pierre-beccafumi",
+			"genre": "gravure",
+			"sujets": [
+				"saint-pierre"
+			],
+			"titre": "Saint Pierre",
+			"auteur": "Domenico Beccafumi",
+			"date": "v. 1547",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2002.9",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2002.9",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2002.9/2002.9_web.jpg",
+			"l": 446,
+			"h": 839,
+			"papier": 8
+		},
+		{
+			"id": "pierre-andre-graduel",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-pierre",
+				"saint-andre"
+			],
+			"titre": "Saint Pierre et saint André, graduel",
+			"auteur": "Maître d’Isaac et d’Ésaü",
+			"date": "v. 1320-1340",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1952.87",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1952.87",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1952.87/1952.87_web.jpg",
+			"l": 560,
+			"h": 512
+		},
+		{
+			"id": "andre-reni",
+			"genre": "tableau",
+			"sujets": [
+				"saint-andre"
+			],
+			"titre": "Le Martyre de saint André",
+			"auteur": "Guido Reni",
+			"date": "XVIIe siècle",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1916.784",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1916.784",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1916.784/1916.784_web.jpg",
+			"l": 560,
+			"h": 670
+		},
+		{
+			"id": "paul-baldung",
+			"genre": "gravure",
+			"sujets": [
+				"saint-paul"
+			],
+			"titre": "La Conversion de saint Paul",
+			"auteur": "Hans Baldung",
+			"date": "v. 1515-1517",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1930.540",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1930.540",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1930.540/1930.540_web.jpg",
+			"l": 560,
+			"h": 816
+		},
+		{
+			"id": "jean-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"saint-jean"
+			],
+			"titre": "Saint Jean à Patmos",
+			"auteur": "Martin Schongauer",
+			"date": "1475-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1952.36",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1952.36",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1952.36/1952.36_web.jpg",
+			"l": 560,
+			"h": 778
+		},
+		{
+			"id": "jean-hey",
+			"genre": "tableau",
+			"sujets": [
+				"saint-jean"
+			],
+			"titre": "Saint Jean l’Évangéliste, fragment d’un Portement de croix",
+			"auteur": "Jean Hey",
+			"date": "v. 1500",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1937.1000",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/25749",
+			"fichier": "https://www.artic.edu/iiif/2/266ebd5c-bc67-1e1e-9696-5a8e40e6de80/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 779
+		},
+		{
+			"id": "jacques-maitre-fp",
+			"genre": "gravure",
+			"sujets": [
+				"saint-jacques"
+			],
+			"titre": "Saint Jacques le Majeur",
+			"auteur": "Maître F. P.",
+			"date": "s. d.",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1887.316",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/42",
+			"fichier": "https://www.artic.edu/iiif/2/6d0943bb-e4b6-102e-4742-0d1533f54c97/full/843,/0/default.jpg",
+			"l": 412,
+			"h": 840
+		},
+		{
+			"id": "jacques-heures",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-jacques"
+			],
+			"titre": "Saint Jacques le Majeur, livre d’heures",
+			"auteur": "Maître aux rinceaux d’or",
+			"date": "v. 1440-1450",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2011.59",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2011.59",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2011.59/2011.59_print.jpg",
+			"recadrage": [
+				22,
+				8,
+				18,
+				24
+			],
+			"l": 556,
+			"h": 840
+		},
+		{
+			"id": "thomas-beham",
+			"genre": "gravure",
+			"sujets": [
+				"saint-thomas"
+			],
+			"titre": "Saint Thomas",
+			"auteur": "Hans Sebald Beham",
+			"date": "1545-1546",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1987.114",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1987.114",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1987.114/1987.114_web.jpg",
+			"l": 560,
+			"h": 811
+		},
+		{
+			"id": "barthelemy-beham",
+			"genre": "gravure",
+			"sujets": [
+				"saint-barthelemy"
+			],
+			"titre": "Saint Barthélemy",
+			"auteur": "Hans Sebald Beham",
+			"date": "1545-1546",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1987.113",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1987.113",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1987.113/1987.113_web.jpg",
+			"l": 560,
+			"h": 827
+		},
+		{
+			"id": "barthelemy-heures",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-barthelemy"
+			],
+			"titre": "Saint Barthélemy, livre d’heures",
+			"auteur": "Flandre, Bruges (?)",
+			"date": "v. 1440-1460",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2006.11",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2006.11",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2006.11/2006.11_print.jpg",
+			"recadrage": [
+				22,
+				8,
+				18,
+				24
+			],
+			"l": 515,
+			"h": 840
+		},
+		{
+			"id": "matthieu-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-matthieu"
+			],
+			"titre": "Saint Matthieu, lectionnaire",
+			"auteur": "Constantinople",
+			"date": "1057-1063",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1942.1512",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1942.1512",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1942.1512/1942.1512_print.jpg",
+			"l": 560,
+			"h": 685,
+			"recadrage": [
+				10,
+				8,
+				10,
+				8
+			]
+		},
+		{
+			"id": "marc-lion-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"saint-marc"
+			],
+			"titre": "Le Lion de saint Marc",
+			"auteur": "Martin Schongauer",
+			"date": "v. 1490",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1944.169",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/50155",
+			"fichier": "https://www.artic.edu/iiif/2/5e28dbdc-8672-e435-c3cf-f7ab98b9794a/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 555
+		},
+		{
+			"id": "luc-leyden",
+			"genre": "gravure",
+			"sujets": [
+				"saint-luc"
+			],
+			"titre": "Saint Luc",
+			"auteur": "Lucas de Leyde",
+			"date": "v. 1508",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1930.529",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1930.529",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1930.529/1930.529_web.jpg",
+			"l": 560,
+			"h": 726
+		},
+		{
+			"id": "luc-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-luc"
+			],
+			"titre": "Saint Luc, lectionnaire",
+			"auteur": "Constantinople",
+			"date": "1057-1063",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1942.1511",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1942.1511",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1942.1511/1942.1511_print.jpg",
+			"l": 560,
+			"h": 770,
+			"recadrage": [
+				8,
+				3,
+				10,
+				7
+			]
+		},
+		{
+			"id": "etienne-bologna",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-etienne"
+			],
+			"titre": "La Lapidation de saint Étienne, antiphonaire",
+			"auteur": "Nicolò da Bologna",
+			"date": "v. 1370-1372",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1951.446",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1951.446",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1951.446/1951.446_print.jpg",
+			"l": 560,
+			"h": 756,
+			"recadrage": [
+				9,
+				10,
+				50,
+				34
+			]
+		},
+		{
+			"id": "etienne-tiepolo",
+			"genre": "gravure",
+			"sujets": [
+				"saint-etienne"
+			],
+			"titre": "Le Martyre de saint Étienne",
+			"auteur": "Giovanni Domenico Tiepolo",
+			"date": "années 1750",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1923.236",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1923.236",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1923.236/1923.236_web.jpg",
+			"l": 469,
+			"h": 840
+		},
+		{
+			"id": "laurent-raimondi",
+			"genre": "gravure",
+			"sujets": [
+				"saint-laurent"
+			],
+			"titre": "Le Martyre de saint Laurent",
+			"auteur": "Marcantonio Raimondi",
+			"date": "v. 1520-1525",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1935.136",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/21369",
+			"fichier": "https://www.artic.edu/iiif/2/9a268f96-983a-172b-516f-3739ac7f4206/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 423,
+			"papier": 8
+		},
+		{
+			"id": "sebastien-modena",
+			"genre": "gravure",
+			"sujets": [
+				"saint-sebastien"
+			],
+			"titre": "Saint Sébastien",
+			"auteur": "Nicoletto da Modena",
+			"date": "v. 1500-1510",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1956.1046",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/4379",
+			"fichier": "https://www.artic.edu/iiif/2/96bc6ac0-006b-ea6d-7b71-a380b6b99251/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 802
+		},
+		{
+			"id": "georges-durer",
+			"genre": "gravure",
+			"sujets": [
+				"saint-georges"
+			],
+			"titre": "Saint Georges et le dragon",
+			"auteur": "Albrecht Dürer",
+			"date": "années 1500",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1922.248",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1922.248",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1922.248/1922.248_web.jpg",
+			"l": 560,
+			"h": 810
+		},
+		{
+			"id": "georges-martorell",
+			"genre": "tableau",
+			"sujets": [
+				"saint-georges"
+			],
+			"titre": "Saint Georges et le dragon",
+			"auteur": "Bernat Martorell",
+			"date": "1434-1435",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1933.786",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/15468",
+			"fichier": "https://www.artic.edu/iiif/2/8a0e4ac9-43ea-bc3e-884b-ee27f8a10501/full/843,/0/default.jpg",
+			"l": 525,
+			"h": 840
+		},
+		{
+			"id": "martin-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"saint-martin"
+			],
+			"titre": "Saint Martin",
+			"auteur": "Martin Schongauer",
+			"date": "1485-1490",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1924.509",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1924.509",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1924.509/1924.509_web.jpg",
+			"l": 560,
+			"h": 813
+		},
+		{
+			"id": "martin-greco",
+			"genre": "tableau",
+			"sujets": [
+				"saint-martin"
+			],
+			"titre": "Saint Martin et le pauvre",
+			"auteur": "Le Greco",
+			"date": "v. 1597-1600",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1949.1093",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/67362",
+			"fichier": "https://www.artic.edu/iiif/2/52098776-6e2e-9683-e258-7b1cec8660dd/full/843,/0/default.jpg",
+			"l": 481,
+			"h": 840
+		},
+		{
+			"id": "nicolas-crivelli",
+			"genre": "tableau",
+			"sujets": [
+				"saint-nicolas"
+			],
+			"titre": "Saint Nicolas de Bari",
+			"auteur": "Carlo Crivelli",
+			"date": "1472",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1952.111",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1952.111",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1952.111/1952.111_web.jpg",
+			"l": 280,
+			"h": 840
+		},
+		{
+			"id": "antoine-lippi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-antoine-abbe"
+			],
+			"titre": "Saint Antoine, abbé",
+			"auteur": "Fra Filippo Lippi",
+			"date": "1458",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1964.150.2",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1964.150.2",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1964.150.2/1964.150.2_print.jpg",
+			"l": 411,
+			"h": 840,
+			"recadrage": [
+				11,
+				8,
+				11,
+				6
+			]
+		},
+		{
+			"id": "jerome-durer",
+			"genre": "gravure",
+			"sujets": [
+				"saint-jerome"
+			],
+			"titre": "Saint Jérôme pénitent",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1497",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1966.175",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1966.175",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1966.175/1966.175_web.jpg",
+			"l": 560,
+			"h": 770
+		},
+		{
+			"id": "jerome-ribera",
+			"genre": "tableau",
+			"sujets": [
+				"saint-jerome"
+			],
+			"titre": "Saint Jérôme",
+			"auteur": "Jusepe de Ribera",
+			"date": "v. 1638-1640",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1961.219",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1961.219",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_web.jpg",
+			"l": 560,
+			"h": 722
+		},
+		{
+			"id": "augustin-nuremberg",
+			"genre": "gravure",
+			"sujets": [
+				"saint-augustin"
+			],
+			"titre": "Saint Augustin et l’enfant au bord de la mer",
+			"auteur": "Maître de la Passion de Nuremberg",
+			"date": "v. 1465-1469",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1984.55",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1984.55",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1984.55/1984.55_web.jpg",
+			"l": 560,
+			"h": 836
+		},
+		{
+			"id": "augustin-murano",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-augustin"
+			],
+			"titre": "Saint Augustin, graduel",
+			"auteur": "Maître du graduel de Murano",
+			"date": "v. 1420",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1954.257",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1954.257",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1954.257/1954.257_web.jpg",
+			"l": 560,
+			"h": 620
+		},
+		{
+			"id": "ambroise-goya",
+			"genre": "tableau",
+			"sujets": [
+				"saint-ambroise"
+			],
+			"titre": "Saint Ambroise",
+			"auteur": "Francisco de Goya",
+			"date": "v. 1796-1799",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1969.23",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1969.23",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1969.23/1969.23_web.jpg",
+			"l": 496,
+			"h": 840
+		},
+		{
+			"id": "gregoire-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-gregoire"
+			],
+			"titre": "Saint Grégoire, livre de chœur",
+			"auteur": "Bologne (?)",
+			"date": "v. 1300",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1924.1010",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1924.1010",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1924.1010/1924.1010_web.jpg",
+			"l": 547,
+			"h": 840
+		},
+		{
+			"id": "bernard-vellert",
+			"genre": "gravure",
+			"sujets": [
+				"saint-bernard"
+			],
+			"titre": "La Vision de saint Bernard",
+			"auteur": "Dirk Vellert",
+			"date": "1524",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1947.118",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1947.118",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1947.118/1947.118_web.jpg",
+			"l": 560,
+			"h": 779
+		},
+		{
+			"id": "francois-mellan",
+			"genre": "gravure",
+			"sujets": [
+				"saint-francois"
+			],
+			"titre": "Saint François",
+			"auteur": "Claude Mellan",
+			"date": "1638",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2023.159",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2023.159",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2023.159/2023.159_web.jpg",
+			"l": 560,
+			"h": 830,
+			"papier": 8
+		},
+		{
+			"id": "francois-rubens",
+			"genre": "tableau",
+			"sujets": [
+				"saint-francois"
+			],
+			"titre": "Saint François",
+			"auteur": "Pierre Paul Rubens",
+			"date": "v. 1615",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1983.372",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/100342",
+			"fichier": "https://www.artic.edu/iiif/2/fa4dd0f2-382c-076c-ff20-c59a2774400c/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 780
+		},
+		{
+			"id": "dominique-leyden",
+			"genre": "gravure",
+			"sujets": [
+				"saint-dominique"
+			],
+			"titre": "Saint Dominique",
+			"auteur": "Lucas de Leyde",
+			"date": "v. 1514",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1920.2311",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/148691",
+			"fichier": "https://www.artic.edu/iiif/2/136e893f-fc2b-828f-bcf8-e1b0336df731/full/843,/0/default.jpg",
+			"l": 556,
+			"h": 840
+		},
+		{
+			"id": "xavier-bolswert",
+			"genre": "gravure",
+			"sujets": [
+				"saint-francois-xavier"
+			],
+			"titre": "La Vierge à l’Enfant apparaissant à saint François-Xavier",
+			"auteur": "Schelte a Bolswert",
+			"date": "1610-1659",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "2014.1157",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/223265",
+			"fichier": "https://www.artic.edu/iiif/2/5dcd50b9-8439-251c-b099-94130a88306d/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 810
+		},
+		{
+			"id": "louis-gonzague-stern",
+			"genre": "tableau",
+			"sujets": [
+				"saint-louis-gonzague"
+			],
+			"titre": "La Vierge à l’Enfant apparaissant à saint Louis de Gonzague",
+			"auteur": "Veronica Stern",
+			"date": "v. 1750",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1975.588",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/49439",
+			"fichier": "https://www.artic.edu/iiif/2/4bf91735-17c3-2065-1686-20d6adcc3e6f/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 339
+		},
+		{
+			"id": "eustache-durer",
+			"genre": "gravure",
+			"sujets": [
+				"saint-eustache"
+			],
+			"titre": "Saint Eustache",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1501",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1958.109",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1958.109",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1958.109/1958.109_web.jpg",
+			"l": 560,
+			"h": 758
+		},
+		{
+			"id": "madeleine-cort",
+			"genre": "gravure",
+			"sujets": [
+				"sainte-marie-madeleine"
+			],
+			"titre": "Le Christ apparaît à sainte Marie-Madeleine",
+			"auteur": "Cornelis Cort",
+			"date": "1567",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1979.131",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1979.131",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1979.131/1979.131_web.jpg",
+			"l": 560,
+			"h": 754
+		},
+		{
+			"id": "madeleine-vouet",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-marie-madeleine"
+			],
+			"titre": "Sainte Marie-Madeleine",
+			"auteur": "Simon Vouet",
+			"date": "v. 1630",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1988.108",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1988.108",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1988.108/1988.108_web.jpg",
+			"l": 560,
+			"h": 708
+		},
+		{
+			"id": "catherine-durer",
+			"genre": "gravure",
+			"sujets": [
+				"sainte-catherine"
+			],
+			"titre": "Le Martyre de sainte Catherine d’Alexandrie",
+			"auteur": "Albrecht Dürer",
+			"date": "v. 1497",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1928.635",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1928.635",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1928.635/1928.635_web.jpg",
+			"l": 560,
+			"h": 754
+		},
+		{
+			"id": "catherine-saint-sang",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine"
+			],
+			"titre": "Sainte Catherine",
+			"auteur": "Maître du Saint-Sang",
+			"date": "v. 1520",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1942.633.1",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1942.633.1",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1942.633.1/1942.633.1_web.jpg",
+			"l": 289,
+			"h": 840
+		},
+		{
+			"id": "catherine-sienne-paolo",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine-sienne"
+			],
+			"titre": "Sainte Catherine de Sienne et le mendiant",
+			"auteur": "Giovanni di Paolo",
+			"date": "années 1460",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1966.3",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1966.3",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1966.3/1966.3_web.jpg",
+			"l": 560,
+			"h": 557
+		},
+		{
+			"id": "lucie-bellange",
+			"genre": "gravure",
+			"sujets": [
+				"sainte-lucie"
+			],
+			"titre": "Le Martyre de sainte Lucie",
+			"auteur": "Jacques Bellange",
+			"date": "v. 1613-1616",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1950.214",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1950.214",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1950.214/1950.214_web.jpg",
+			"l": 560,
+			"h": 731
+		},
+		{
+			"id": "lucie-vergos",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-lucie"
+			],
+			"titre": "Sainte Lucie",
+			"auteur": "Atelier des Vergós",
+			"date": "v. 1500",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1970.1023",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/35226",
+			"fichier": "https://www.artic.edu/iiif/2/de6ea525-c0a3-b5ec-6061-d65d3ed0e5a8/full/843,/0/default.jpg",
+			"l": 420,
+			"h": 840
+		},
+		{
+			"id": "agathe-vergos",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-agathe"
+			],
+			"titre": "Sainte Agathe",
+			"auteur": "Atelier des Vergós",
+			"date": "v. 1500",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1970.1024",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/35229",
+			"fichier": "https://www.artic.edu/iiif/2/0aaa4cff-d1d8-8241-d230-0cecc9956f39/full/843,/0/default.jpg",
+			"l": 424,
+			"h": 840
+		},
+		{
+			"id": "cecile-trento",
+			"genre": "gravure",
+			"sujets": [
+				"sainte-cecile"
+			],
+			"titre": "Sainte Cécile",
+			"auteur": "Antonio da Trento",
+			"date": "v. 1530",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1957.341",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/6117",
+			"fichier": "https://www.artic.edu/iiif/2/0f239c00-3aad-9bd3-6e9c-ff395d7252f1/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 568
+		},
+		{
+			"id": "christophe-schongauer",
+			"genre": "gravure",
+			"sujets": [
+				"auxiliaires"
+			],
+			"titre": "Saint Christophe",
+			"auteur": "Martin Schongauer",
+			"date": "1475-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1930.574",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1930.574",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1930.574/1930.574_web.jpg",
+			"l": 560,
+			"h": 791
+		},
+		{
+			"id": "barbe-cranach",
+			"genre": "gravure",
+			"sujets": [
+				"auxiliaires"
+			],
+			"titre": "Sainte Barbe",
+			"auteur": "Lucas Cranach l’Ancien",
+			"date": "1487-1553",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1925.1287",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1925.1287",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1925.1287/1925.1287_web.jpg",
+			"l": 519,
+			"h": 839
+		},
+		{
+			"id": "croix-tintoret",
+			"genre": "tableau",
+			"sujets": [
+				"croix"
+			],
+			"titre": "Sainte Hélène éprouvant la vraie Croix",
+			"auteur": "Le Tintoret",
+			"date": "v. 1545",
+			"musee": "Art Institute of Chicago",
+			"inventaire": "1932.44",
+			"licence": "domaine public (CC0)",
+			"page": "https://www.artic.edu/artworks/10509",
+			"fichier": "https://www.artic.edu/iiif/2/90a2969d-542a-e97f-09dd-fa1310d91acf/full/843,/0/default.jpg",
+			"l": 560,
+			"h": 241
+		}
+	]
+}

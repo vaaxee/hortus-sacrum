@@ -2,6 +2,8 @@
 	import { page } from '$app/state';
 	import { iso, MOIS_DEVOTION } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
+	import Illustration from '#lib/design/Illustration.svelte';
+	import { chargerIllustrations, illustrationDuMois, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendre } from '#lib/markup.ts';
 	import { chargerRecueil, NOM_COURT, recueilDuMois as livreDuMois, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
@@ -11,6 +13,9 @@
 	const mois = $derived(Number(date.slice(5, 7)));
 	const jourDuMois = $derived(Number(date.slice(8, 10)));
 	const dev = $derived(MOIS_DEVOTION[mois]);
+	let illustrations = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrations = d));
+	const oeuvre = $derived(illustrations && illustrationDuMois(illustrations, Number(date.slice(0, 4)), mois));
 	let recueil = $state<Recueil | null>(null);
 	$effect(() => {
 		const id = livreDuMois(date);
@@ -37,6 +42,7 @@
 		<h1>{dev?.nom}</h1>
 		<Ornement nom="fleuron" />
 	</div>
+	<Illustration {oeuvre} attendre={false} />
 	<p class="petit">Indulgence : {dev?.reference}.</p>
 	{#if entree}
 		<p>Aujourd’hui, {NOM_COURT[recueil?.id ?? ''] ?? ''} : <a href="/meditation?date={date}">{entree.titre}</a></p>
