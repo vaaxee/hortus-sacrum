@@ -31,12 +31,29 @@ interface Citation {
 	texte: string;
 	phrase: string;
 }
+/** Ce pour quoi l'on adore, remercie, répare… un jour donné. */
+export interface MotifDeFin extends Citation {
+	id: string;
+	/** Titre de l'application, distinct de la phrase citée. */
+	libelle: string;
+	quand?: Quand;
+	/** Tourne aussi les jours sans motif propre (d'office quand il n'a pas de `quand`). */
+	roulement?: boolean;
+	/** Péché dont on dit aussi de qui il est. */
+	de_qui?: boolean;
+	/** Extrait ouvert au toucher ; à défaut, le paragraphe qui contient la phrase. */
+	passage?: Extrait;
+}
 export interface DonneesCommunion {
 	communion: PriereDeCarte[];
 	spirituelle: PriereDeCarte[];
 	exergue: Citation;
-	fins: Record<string, Citation>;
-	source_fins: string;
+	/** Fin → ses motifs (docs/conception/MOTIFS_DE_COMMUNION_2026-12-24.md). */
+	motifs: Record<string, MotifDeFin[]>;
+	/** Temps assez longs pour que leur motif n'y vienne qu'un jour sur deux. */
+	temps_alternes: string[];
+	/** « De qui » sont les péchés réparés : la liste vient de la phrase citée. */
+	de_qui: Citation & { valeurs: string[] };
 	intentions: Citation;
 	indulgence_spirituelle: string;
 	conditions: { etat: string; ordinaires: string[]; source: string };
@@ -73,6 +90,67 @@ export function corpsDeLaPriere(p: PriereDeCarte, corps: string | undefined): st
 	return corps ? extraire(corps, p.extrait) : null;
 }
 
+// ------------------------------------------------------------------ fins du jour
+
+/** Du plus propre au plus général : fête, octave ou date ; temps ; jour de la semaine ; roulement. */
+const [FETE, TEMPS, SEMAINE, ROULEMENT] = [0, 1, 2, 3];
+
+/** Ce qui rend la règle vraie ce jour-là, au plus propre ; `sansTemps` écarte le temps liturgique. */
+function niveau(q: Quand, j: JourDuProgramme, sansTemps: boolean): number {
+	if (!vaut(q, j)) return ROULEMENT;
+	if (q.ou) return Math.min(...q.ou.map((x) => niveau(x, j, sansTemps)));
+	if (q.tempora) return sansTemps ? ROULEMENT : TEMPS;
+	return q.jours_semaine ? SEMAINE : FETE;
+}
+
+export interface FinDuJour {
+	fin: string;
+	motif: MotifDeFin;
+	deQui?: string;
+	niveau: number;
+}
+
+/**
+ * Le motif de chaque fin ce jour-là : la fête, l'octave ou la date ; sinon le temps ; sinon le jour de la semaine ; sinon
+ * un autre chaque jour, dans l'ordre. Dans les longs temps (`temps_alternes`), le motif du temps vient un jour sur deux,
+ * décalé d'une fin à l'autre. Même date → mêmes motifs.
+ */
+export function finsDuJour(d: DonneesCommunion, fins: string[], j: JourDuProgramme): FinDuJour[] {
+	const k = pas(j.date, 'jour');
+	const alterne = !!j.temps && d.temps_alternes.includes(j.temps);
+	return fins.flatMap((fin, i) => {
+		const liste = d.motifs[fin] ?? [];
+		const sansTemps = alterne && (k + i) % 2 === 1;
+		let choisi: MotifDeFin | undefined;
+		let n = ROULEMENT;
+		for (const m of liste) {
+			const nm = m.quand ? niveau(m.quand, j, sansTemps) : ROULEMENT;
+			if (nm < n) [choisi, n] = [m, nm];
+		}
+		const tour = liste.filter((m) => !m.quand || m.roulement);
+		choisi ??= tour[k % tour.length];
+		if (!choisi) return [];
+		const deQui = choisi.de_qui ? d.de_qui.valeurs[k % d.de_qui.valeurs.length] : undefined;
+		return [{ fin, motif: choisi, niveau: n, ...(deQui && { deQui }) }];
+	});
+}
+
+/** La fin dont le passage s'ouvre d'abord : le motif le plus propre ; à égalité, une fin que demande le jour, puis à tour de rôle. */
+export function finPrincipale(fins: FinDuJour[], demandees: ReadonlySet<string>, date: string): string | undefined {
+	const n = Math.min(...fins.map((f) => f.niveau));
+	const propres = fins.filter((f) => f.niveau === n);
+	const voulues = propres.filter((f) => demandees.has(f.fin));
+	const l = voulues.length ? voulues : propres;
+	return l[pas(date, 'jour') % l.length]?.fin;
+}
+
+/** Le passage du livre d'où vient la phrase, mot pour mot ; null si le texte ou l'ancre manque. */
+export function passageDuMotif(m: MotifDeFin, corps: string | undefined): string | null {
+	if (!corps) return null;
+	if (m.passage) return extraire(corps, m.passage);
+	return corps.split(/\n\s*\n/).find((p) => p.includes(m.phrase)) ?? null;
+}
+
 // ------------------------------------------------------------------ motifs du jour
 
 export interface Motif {
@@ -104,7 +182,7 @@ const seRecoupent = (a: string, b: string) => {
 };
 
 export const ordinal = (n: number) => (n === 1 ? '1er' : `${n}e`);
-const majuscule = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+export const majuscule = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 /** Titre d'une dévotion sans son mot de genre ni son rang : « Neuvaine de Noël — 9e jour » → « Neuvaine de Noël ». */
 const sansRang = (s: string) => s.replace(/\s+—\s+(\d+\s*\/\s*\d+|\d+(er|e) jour)$/, '');
 

@@ -50,6 +50,25 @@ test('communion : motifs, volets, prière du jour, et fermeture', async ({ page 
 	expect(erreurs).toEqual([]);
 });
 
+test('fins du jour : un motif chacune, dont le passage s’ouvre au verso', async ({ page }) => {
+	const erreurs = surveiller(page);
+	const carte = await aller(page, 'Communion', '2026-12-25');
+	await carte.getByRole('button', { name: 'Les fins' }).click();
+	await carte.getByRole('button', { name: 'pour la naissance de Jésus', exact: true }).click();
+	const verso = carte.getByRole('group', { name: 'Prière du jour' });
+	const pli = verso.getByRole('button', { name: /pour la naissance de Jésus/ });
+	await expect(pli).toHaveAttribute('aria-expanded', 'true');
+	await expect(pli).toBeInViewport();
+	// la carte elle-même ne remonte pas
+	await expect(carte.getByRole('button', { name: 'Fermer' })).toBeInViewport();
+	await expect(verso.getByText('couché sur un peu de foin dans une crèche', { exact: false })).toBeVisible();
+	// un seul passage ouvert à la fois
+	await verso.getByRole('button', { name: /pour les cœurs indifférents/ }).click();
+	await expect(pli).toHaveAttribute('aria-expanded', 'false');
+	await expect(verso.getByText('qui méconnaissent vos attraits si doux', { exact: false })).toBeVisible();
+	expect(erreurs).toEqual([]);
+});
+
 test('communion spirituelle : formule d’un recueil, le lundi pour les âmes du purgatoire', async ({ page }) => {
 	const erreurs = surveiller(page);
 	const carte = await aller(page, 'Communion spirituelle', '2026-12-14');

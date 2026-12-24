@@ -192,3 +192,7 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; reste q. 12-13 (pages n184-n272), puis les ajouter à `pages.json`.  Points douteux : `SOURCES_UTILISEES.md` (Somme).
 14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
     Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
+    **Motif du jour pour chaque fin : fait (24 déc., branche `claude/carte-communion-motifs`)** : tableau approuvé dans
+    `docs/conception/MOTIFS_DE_COMMUNION_2026-12-24.md`. Décisions : roulement automatique de la réparation (sur la carte
+    seulement ; amende le « pas de roue des intentions » du 21 nov.), péchés personnels sous « les miens », motif du temps
+    un jour sur deux dans les longs temps, intentions personnelles inchangées dans leur volet.

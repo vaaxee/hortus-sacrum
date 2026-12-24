@@ -1,5 +1,5 @@
 {
-	"description": "Cartes de communion et de communion spirituelle (docs/conception/CARTE_COMMUNION_2026-12-24.md). Rien n'est écrit ici : chaque prière est un extrait, par ancres exactes, d'un texte déjà livré (bibliothèque ou recueil), vérifié par communion.test.ts. Le jour choisit : d'abord les prières dont « quand » vaut ce jour-là, sinon une autre chaque jour, dans l'ordre.",
+	"description": "Cartes de communion et de communion spirituelle (docs/conception/CARTE_COMMUNION_2026-12-24.md). Rien n'est écrit ici : chaque prière est un extrait, par ancres exactes, d'un texte déjà livré (bibliothèque ou recueil), vérifié par communion.test.ts. Le jour choisit : d'abord les prières dont « quand » vaut ce jour-là, sinon une autre chaque jour, dans l'ordre. Fins (docs/conception/MOTIFS_DE_COMMUNION_2026-12-24.md) : pour chacune, « libelle » est un titre de l'application, « phrase » la citation mot pour mot de « texte », « passage » l'extrait ouvert au toucher (à défaut, le paragraphe de la phrase) ; sans « quand », ou avec « roulement », le motif tourne les jours sans motif propre.",
 	"communion": [
 		{
 			"id": "gertrude",
@@ -235,29 +235,1039 @@
 		"texte": "liguori1841:preparation-communion",
 		"phrase": "Saint François de Sales nous enseigne que la principale intention d'une âme en communiant doit être de faire des progrès dans l'amour de Dieu, car il convient de recevoir par amour celui qui s'est donné à nous uniquement par amour."
 	},
-	"fins": {
-		"adoration": {
-			"texte": "bonaventure1846:prieres-pendant-la-messe",
-			"phrase": "pour reconnaître votre souverain domaine sur moi et sur toutes les créatures"
-		},
-		"action-de-graces": {
-			"texte": "bonaventure1846:prieres-pendant-la-messe",
-			"phrase": "en actions de grâces de tous les bienfaits dont vous m'avez comblé"
-		},
-		"reparation": {
-			"texte": "bonaventure1846:prieres-pendant-la-messe",
-			"phrase": "pour l'expiation de mes péchés"
-		},
-		"demande": {
-			"texte": "bonaventure1846:prieres-pendant-la-messe",
-			"phrase": "afin d'obtenir de votre infinie bonté, pour moi, pour mes parents, pour mes bienfaiteurs, mes amis et mes ennemis, ces grâces précieuses de salut"
-		},
-		"intercession": {
-			"texte": "bonaventure1846:prieres-pendant-la-messe",
-			"phrase": "je vous recommande, ô mon Dieu ! toute l'Eglise catholique, notre saint Père le Pape, notre Evêque, tous les pasteurs des ames"
-		}
+	"motifs": {
+		"adoration": [
+			{
+				"id": "verbe-qui-prend-notre-humanite",
+				"libelle": "le Verbe qui prend notre humanité",
+				"quand": {
+					"office": "^Annonciation"
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "vous qui, ayant la nature divine, avez daigné prendre les traits de notre humanité pour nous refaire tous à votre Image"
+			},
+			{
+				"id": "enfant-couche-dans-la-creche",
+				"libelle": "l’Enfant couché dans la crèche",
+				"quand": {
+					"ou": [
+						{
+							"office": "^Nativité de Notre-Seigneur|Octave de la Nativité de Notre"
+						},
+						{
+							"tempora": [
+								"Temps de Noël"
+							]
+						}
+					]
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Je vous adore, ô Jésus petit enfant couché dans une crèche."
+			},
+			{
+				"id": "jesus-qui-vient-encore-cache",
+				"libelle": "Jésus qui vient, encore caché",
+				"quand": {
+					"tempora": [
+						"Temps de l’Avent"
+					]
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Je vous adore, ô Jésus, divin soleil dont les rayons, bien que voilés, pénètrent jusqu'à celui « qui doit marcher un jour devant votre Face »."
+			},
+			{
+				"id": "enfant-qui-attire-a-lui-les-mages",
+				"libelle": "l’Enfant qui attire à lui les mages",
+				"quand": {
+					"tempora": [
+						"Temps de l’Épiphanie"
+					]
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Votre Visage, si plein de grâces, inspire les chants angéliques, ravit les bergers et les mages."
+			},
+			{
+				"id": "jesus-presente-au-temple",
+				"libelle": "Jésus présenté au temple",
+				"quand": {
+					"office": "^Purification"
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Je vous adore, ô Jésus, présenté au temple par les mains de Marie, vous êtes la victime sans tache"
+			},
+			{
+				"id": "jesus-monte-au-ciel",
+				"libelle": "Jésus monté au ciel",
+				"quand": {
+					"office": "Ascension"
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Gloire à vous, Seigneur Jésus, montant au ciel, le Visage tourné vers les rivages de la patrie bienheureuse."
+			},
+			{
+				"id": "tres-sainte-trinite-le-saint-esprit-avec-le-pere-et-le-fils",
+				"libelle": "la très sainte Trinité, le Saint-Esprit avec le Père et le Fils",
+				"quand": {
+					"office": "^(Dimanche|Vigile) de la Pentecôte|de Pentecôte"
+				},
+				"texte": "gertrude:messe-kyrie",
+				"phrase": "Je vous adore, ô glorieuse, ô rayonnante de gloire et toujours immuable Trinité, Père, Fils et Esprit-Saint"
+			},
+			{
+				"id": "jesus-ressuscite",
+				"libelle": "Jésus ressuscité",
+				"quand": {
+					"ou": [
+						{
+							"office": "de Pâques|Quasimodo"
+						},
+						{
+							"tempora": [
+								"Temps pascal"
+							]
+						}
+					]
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Gloire à vous, Seigneur Jésus ressuscité, qui apparaissez, le Visage radieux, à votre Mère, aux saintes femmes, aux disciples réunis."
+			},
+			{
+				"id": "jesus-crucifie",
+				"libelle": "Jésus crucifié",
+				"quand": {
+					"ou": [
+						{
+							"tempora": [
+								"Temps de la Passion"
+							]
+						},
+						{
+							"jours_semaine": [
+								5
+							]
+						}
+					]
+				},
+				"texte": "thesaurisons:jac-72",
+				"phrase": "Nous vous adorons, ô Christ, et nous vous bénissons, parce que vous avez racheté le monde par votre sainte Croix."
+			},
+			{
+				"id": "tres-sainte-trinite",
+				"libelle": "la très sainte Trinité",
+				"quand": {
+					"ou": [
+						{
+							"office": "Trinité"
+						},
+						{
+							"jours_semaine": [
+								0
+							]
+						}
+					]
+				},
+				"texte": "gertrude:messe-kyrie",
+				"phrase": "Je vous adore, ô glorieuse, ô rayonnante de gloire et toujours immuable Trinité, Père, Fils et Esprit-Saint"
+			},
+			{
+				"id": "jesus-present-dans-l-hostie",
+				"libelle": "Jésus présent dans l’Hostie",
+				"quand": {
+					"ou": [
+						{
+							"office": "Fête-Dieu|Saint-Sacrement"
+						},
+						{
+							"jours_semaine": [
+								4
+							]
+						}
+					]
+				},
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "nous croyons que dans la sainte Hostie vous êtes réellement présent, Verbe incarné, vrai Dieu et vrai homme, notre Créateur, notre Sauveur, notre fin dernière"
+			},
+			{
+				"id": "jesus-roi-d-amour-et-de-misericorde",
+				"libelle": "Jésus, Roi d’amour et de miséricorde",
+				"quand": {
+					"office": "Sacré-Cœur|Jésus-Christ Roi"
+				},
+				"texte": "breviaire-sc:office-lundi",
+				"phrase": "Je vous adore, ô Jésus, Roi puissant sur votre trône d'amour et de miséricorde.",
+				"roulement": true
+			},
+			{
+				"id": "dieu-maitre-de-toutes-choses",
+				"libelle": "Dieu, maître de toutes choses",
+				"texte": "bonaventure1846:prieres-pendant-la-messe",
+				"phrase": "pour reconnaître votre souverain domaine sur moi et sur toutes les créatures"
+			},
+			{
+				"id": "souveraine-majeste-de-dieu",
+				"libelle": "la souveraine Majesté de Dieu",
+				"texte": "paroissien:priere-du-matin",
+				"phrase": "je vous rends de tout mon cœur les hommages qui sont dus à votre souveraine Majesté"
+			}
+		],
+		"action-de-graces": [
+			{
+				"id": "l-incarnation",
+				"libelle": "pour l’Incarnation",
+				"quand": {
+					"office": "^Annonciation"
+				},
+				"texte": "gertrude:messe-gloria",
+				"phrase": "Vous, mon Dieu, vous êtes devenu mon frère !"
+			},
+			{
+				"id": "la-naissance-de-jesus",
+				"libelle": "pour la naissance de Jésus",
+				"quand": {
+					"ou": [
+						{
+							"office": "^Nativité de Notre-Seigneur|Octave de la Nativité de Notre"
+						},
+						{
+							"tempora": [
+								"Temps de Noël"
+							]
+						},
+						{
+							"dates": [
+								"12-24"
+							]
+						}
+					]
+				},
+				"texte": "gertrude:messe-gloria",
+				"phrase": "Je vous remercie de votre très-sainte naissance, je vous remercie d'avoir daigné, dans une étable, au milieu des rigueurs de l'hiver, paraître au monde petit et tendre enfant de la Vierge Marie."
+			},
+			{
+				"id": "la-venue-du-redempteur",
+				"libelle": "pour la venue du Rédempteur",
+				"quand": {
+					"tempora": [
+						"Temps de l’Avent"
+					]
+				},
+				"texte": "liguori:meditations-avent",
+				"phrase": "Remercions donc le Seigneur de ce que, dans son infinie bonté, il nous a fait naître après la venue du Rédempteur."
+			},
+			{
+				"id": "jesus-manifeste-aux-nations",
+				"libelle": "pour Jésus manifesté aux nations",
+				"quand": {
+					"tempora": [
+						"Temps de l’Épiphanie"
+					]
+				},
+				"texte": "gertrude:messe-gloria",
+				"phrase": "d'avoir manifesté aux nations votre venue par l'apparition de l'étoile"
+			},
+			{
+				"id": "le-jeune-de-jesus-au-desert",
+				"libelle": "pour le jeûne de Jésus au désert",
+				"quand": {
+					"office": "dimanche de Carême"
+				},
+				"texte": "gertrude:messe-gloria",
+				"phrase": "je vous remercie de ce jeûne de quarante jours et de quarante nuits, que vous avez soutenu avec tant d'épuisement dans le désert"
+			},
+			{
+				"id": "l-institution-de-l-eucharistie",
+				"libelle": "pour l’institution de l’Eucharistie",
+				"quand": {
+					"ou": [
+						{
+							"office": "Fête-Dieu|Saint-Sacrement"
+						},
+						{
+							"office": "Jeudi saint"
+						},
+						{
+							"jours_semaine": [
+								4
+							]
+						}
+					]
+				},
+				"texte": "gertrude:messe-gloria",
+				"phrase": "Je vous remercie pour l'institution de l'auguste Sacrement de la Sainte Eucharistie, où, par la plus étonnante libéralité et par le plus ravissant amour, vous vous êtes donné vous-même et laissé à nous."
+			},
+			{
+				"id": "le-coeur-de-jesus-ouvert-par-la-lance",
+				"libelle": "pour le Cœur de Jésus, ouvert par la lance",
+				"quand": {
+					"office": "Sacré-Cœur"
+				},
+				"texte": "garde1886:coeur-blesse-par-la-lance",
+				"phrase": "Nous vous remercions, ô Sauveur très aimant, d'avoir permis au soldat de transpercer votre adorable poitrine"
+			},
+			{
+				"id": "le-sang-de-jesus",
+				"libelle": "pour le Sang de Jésus",
+				"quand": {
+					"office": "Précieux Sang"
+				},
+				"texte": "precieuxsang1890:horloge-de-la-passion",
+				"phrase": "Que Jésus soit à jamais béni et remercié pour nous avoir sauvés au prix de tout son Sang !"
+			},
+			{
+				"id": "la-mort-de-jesus-sur-la-croix",
+				"libelle": "pour la mort de Jésus sur la croix",
+				"quand": {
+					"ou": [
+						{
+							"tempora": [
+								"Temps de la Passion"
+							]
+						},
+						{
+							"jours_semaine": [
+								5
+							]
+						}
+					]
+				},
+				"texte": "liguori1841:saint-amour",
+				"phrase": "Je vous adore, et vous remercie de la mort que vous avez soufferte pour moi."
+			},
+			{
+				"id": "jesus-qui-intercede-au-ciel",
+				"libelle": "pour Jésus qui intercède au ciel",
+				"quand": {
+					"office": "Ascension"
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Mille et mille actions de grâces pour cette perpétuelle intercession !"
+			},
+			{
+				"id": "les-dons-du-saint-esprit",
+				"libelle": "pour les dons du Saint-Esprit",
+				"quand": {
+					"office": "^(Dimanche|Vigile) de la Pentecôte|de Pentecôte"
+				},
+				"texte": "eudes1906:malades-et-moribonds",
+				"phrase": "Je vous remercie, ô Saint-Esprit, et vous offre en action de grâces toutes les louanges que vous recevez sans cesse du Père et du Fils."
+			},
+			{
+				"id": "notre-rachat",
+				"libelle": "pour notre rachat",
+				"quand": {
+					"ou": [
+						{
+							"office": "de Pâques|Quasimodo"
+						},
+						{
+							"tempora": [
+								"Temps pascal"
+							]
+						}
+					]
+				},
+				"texte": "liguori1841:perseverance-finale",
+				"phrase": "Père éternel, je vous adore humblement et vous remercie de m'avoir créé et racheté par le moyen de Jésus-Christ."
+			},
+			{
+				"id": "le-secours-de-mon-ange-gardien",
+				"libelle": "pour le secours de mon Ange gardien",
+				"quand": {
+					"ou": [
+						{
+							"office": "Anges gardiens|Archange"
+						},
+						{
+							"jours_semaine": [
+								2
+							]
+						}
+					]
+				},
+				"texte": "gertrude:a-l-ange-gardien",
+				"phrase": "je vous remercie de tous les bienfaits que vous m'avez jamais accordés pour le corps et pour l'âme"
+			},
+			{
+				"id": "les-graces-recues-par-marie",
+				"libelle": "pour les grâces reçues par Marie",
+				"quand": {
+					"ou": [
+						{
+							"office": "Bienheureuse Vierge|Sainte Vierge|Immaculée Conception|Notre-Dame|Nom de Marie|Assomption|Sainte-Marie|Cœur Immaculé",
+							"sauf": {
+								"office": "Époux|Mère de la"
+							}
+						},
+						{
+							"jours_semaine": [
+								6
+							]
+						}
+					]
+				},
+				"texte": "eudes1906:malades-et-moribonds",
+				"phrase": "Je vous remercie, ô très sacrée Vierge, qui êtes la trésorière de la très sainte Trinité, par les mains de laquelle ont passé toutes les faveurs que j'en ai reçues"
+			},
+			{
+				"id": "la-foi-et-le-bapteme",
+				"libelle": "pour la foi et le baptême",
+				"texte": "liguori1841:perseverance-finale",
+				"phrase": "Je vous remercie de m'avoir fait chrétien en me donnant la vraie foi et en m'adoptant pour fils par le moyen du saint baptême."
+			},
+			{
+				"id": "la-vie-et-la-patience-de-dieu",
+				"libelle": "pour la vie et la patience de Dieu",
+				"texte": "gertrude:messe-kyrie",
+				"phrase": "Je vous remercie, ô mon Dieu, de m'avoir créé à votre image, de m'avoir supporté jusqu'à ce jour avec tant de miséricorde"
+			},
+			{
+				"id": "les-peches-pardonnes",
+				"libelle": "pour les péchés pardonnés",
+				"texte": "liguori1841:perseverance-finale",
+				"phrase": "Je vous remercie de m'avoir attendu à la pénitence après tant de péchés que j'ai commis, et de m'avoir pardonné"
+			},
+			{
+				"id": "l-enseignement-et-les-travaux-de-jesus",
+				"libelle": "pour l’enseignement et les travaux de Jésus",
+				"texte": "gertrude:messe-gloria",
+				"phrase": "Je vous remercie de votre salutaire doctrine, des miracles et des bienfaits dont vous avez comblé le monde"
+			},
+			{
+				"id": "tous-les-bienfaits-recus",
+				"libelle": "pour tous les bienfaits reçus",
+				"texte": "bonaventure1846:prieres-pendant-la-messe",
+				"phrase": "en actions de grâces de tous les bienfaits dont vous m'avez comblé"
+			}
+		],
+		"reparation": [
+			{
+				"id": "ceux-qui-refusent-l-incarnation",
+				"libelle": "pour ceux qui refusent l’Incarnation",
+				"quand": {
+					"office": "^Annonciation"
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Pardon, miséricorde pour les malheureux païens ennemis de l'Évangile, rebelles à la grâce de votre Incarnation."
+			},
+			{
+				"id": "les-coeurs-indifferents-a-l-enfant-jesus",
+				"libelle": "pour les cœurs indifférents à l’Enfant Jésus",
+				"quand": {
+					"ou": [
+						{
+							"office": "^Nativité de Notre-Seigneur|Octave de la Nativité de Notre"
+						},
+						{
+							"tempora": [
+								"Temps de Noël"
+							]
+						},
+						{
+							"dates": [
+								"12-24"
+							]
+						}
+					]
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Pardon, miséricorde pour le grand nombre d'indifférents qui méconnaissent vos attraits si doux, qui ferment leur cœur à l'excès de votre charité."
+			},
+			{
+				"id": "les-outrages-au-saint-sacrement",
+				"libelle": "pour les outrages au Saint-Sacrement",
+				"quand": {
+					"ou": [
+						{
+							"office": "Fête-Dieu|Saint-Sacrement"
+						},
+						{
+							"office": "Jeudi saint"
+						}
+					]
+				},
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les insultes faites à vos images, la violation de vos sanctuaires, les outrages au saint tabernacle",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-ingratitudes-envers-le-sacre-coeur",
+				"libelle": "pour les ingratitudes envers le Sacré-Cœur",
+				"quand": {
+					"office": "Sacré-Cœur"
+				},
+				"texte": "garde1886:amende-honorable",
+				"phrase": "Amende honorable pour l'indifférence qui éloigne de vous tant de lâches chrétiens."
+			},
+			{
+				"id": "mes-peches-au-souvenir-de-la-passion",
+				"libelle": "pour mes péchés, au souvenir de la Passion",
+				"quand": {
+					"ou": [
+						{
+							"tempora": [
+								"Temps de la Passion"
+							]
+						},
+						{
+							"jours_semaine": [
+								5
+							]
+						}
+					]
+				},
+				"texte": "gertrude:priere-jesus-souffrant",
+				"phrase": "pour réparer toutes les injures que je vous ai faites par mes péchés, je vous offre toutes les injures et tous les opprobres de votre passion",
+				"passage": {
+					"de": "Aussi, je vous remercie, au nom du monde entier",
+					"a": " Je vous remercie aussi, ô bon Jésus"
+				}
+			},
+			{
+				"id": "les-blasphemes-contre-le-saint-nom",
+				"libelle": "pour les blasphèmes contre le saint Nom",
+				"quand": {
+					"office": "Saint Nom|Très Saint Nom"
+				},
+				"texte": "garde1886:amende-honorable",
+				"phrase": "Amende honorable, ô Jésus ! pour les blasphèmes dont la terre retentit en tremblant."
+			},
+			{
+				"id": "les-dimanches-profanes",
+				"libelle": "pour les dimanches profanés",
+				"quand": {
+					"jours_semaine": [
+						0
+					]
+				},
+				"texte": "garde1886:amende-honorable",
+				"phrase": "Amende honorable pour les profanations de vos Sacrements et du saint Jour qui vous est consacré."
+			},
+			{
+				"id": "les-infidelites-et-les-sacrileges",
+				"libelle": "pour les infidélités et les sacrilèges",
+				"de_qui": true,
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les infidélités, pour les sacrilèges",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-blasphemes",
+				"libelle": "pour les blasphèmes",
+				"de_qui": true,
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les blasphèmes, pour les profanations du dimanche",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-impuretes-et-les-scandales",
+				"libelle": "pour les impuretés et les scandales",
+				"de_qui": true,
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les impuretés, pour les scandales",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-haines-et-les-rancunes",
+				"libelle": "pour les haines et les rancunes",
+				"de_qui": true,
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les haines et les rancunes",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-vols-et-les-injustices",
+				"libelle": "pour les vols et les injustices",
+				"de_qui": true,
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les rapines et les injustices",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-desobeissances-a-l-eglise",
+				"libelle": "pour les désobéissances à l’Église",
+				"de_qui": true,
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour la désobéissance à la sainte Eglise, pour la violation de l’abstinence",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-lachetes-et-le-respect-humain",
+				"libelle": "pour les lâchetés et le respect humain",
+				"de_qui": true,
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les lâchetés et le respect humain",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-fautes-dans-les-familles",
+				"libelle": "pour les fautes dans les familles",
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les crimes des époux, pour les négligences des pères et des mères, pour les fautes des enfants",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-attaques-contre-le-pape",
+				"libelle": "pour les attaques contre le Pape",
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour tous les attentats commis contre votre représentant le pontife romain",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-persecutions-des-pretres-et-des-religieux",
+				"libelle": "pour les persécutions des prêtres et des religieux",
+				"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+				"phrase": "Pour les persécutions excitées contre vos évêques, vos prêtres, vos religieux et vos vierges",
+				"passage": {
+					"de": "C’est pourquoi, en présence",
+					"a": "\n\nRegardez-nous"
+				}
+			},
+			{
+				"id": "les-peches-de-la-france",
+				"libelle": "pour les péchés de la France",
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Épargnez-nous, épargnez la France, coupable de tant de blasphèmes, de tant de profanations, de tant de révoltes audacieuses."
+			}
+		],
+		"demande": [
+			{
+				"id": "humilite",
+				"libelle": "l’humilité",
+				"quand": {
+					"office": "^Annonciation"
+				},
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "O Jésus ! regardez mon âme, et qu’un abîme d’humilité attire en moi l’abîme de vos miséricordes.",
+				"roulement": true
+			},
+			{
+				"id": "bien-preparer-mon-coeur-a-noel",
+				"libelle": "bien préparer mon cœur à Noël",
+				"quand": {
+					"dates": [
+						"12-16",
+						"12-17",
+						"12-18",
+						"12-19",
+						"12-20",
+						"12-21",
+						"12-22",
+						"12-23",
+						"12-24"
+					]
+				},
+				"texte": "liguori:neuvaine-de-noel",
+				"phrase": "Venez donc, mon Jésus, venez habiter mon pauvre cœur; je ne veux plus vous chasser, je veux vous aimer toujours."
+			},
+			{
+				"id": "detachement-des-biens-de-la-terre",
+				"libelle": "le détachement des biens de la terre",
+				"quand": {
+					"ou": [
+						{
+							"office": "^Nativité de Notre-Seigneur|Octave de la Nativité de Notre"
+						},
+						{
+							"tempora": [
+								"Temps de Noël"
+							]
+						}
+					]
+				},
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "obtenez-nous le détachement des biens de la terre"
+			},
+			{
+				"id": "lumiere-et-la-grace-d-aimer-jesus",
+				"libelle": "la lumière et la grâce d’aimer Jésus",
+				"quand": {
+					"tempora": [
+						"Temps de l’Avent"
+					]
+				},
+				"texte": "liguori:meditations-avent",
+				"phrase": "obtenez-nous lumière et grâce pour aimer votre divin Fils qui nous a tant aimés"
+			},
+			{
+				"id": "trouver-jesus-que-je-cherche",
+				"libelle": "trouver Jésus que je cherche",
+				"quand": {
+					"tempora": [
+						"Temps de l’Épiphanie"
+					]
+				},
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "vous éloignerez-vous de moi maintenant que je vous cherche ?"
+			},
+			{
+				"id": "contrition",
+				"libelle": "la contrition",
+				"quand": {
+					"ou": [
+						{
+							"tempora": [
+								"Temps du Carême",
+								"Temps de la Septuagésime"
+							]
+						}
+					]
+				},
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "accordez-moi cette contrition intérieure, surnaturelle et souveraine, sans laquelle il n’y a point de conversion véritable"
+			},
+			{
+				"id": "m-unir-aux-douleurs-de-jesus",
+				"libelle": "m’unir aux douleurs de Jésus",
+				"quand": {
+					"tempora": [
+						"Temps de la Passion"
+					]
+				},
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "Notre amour pour vous, ô Jésus ! ne serait véritable, si nous ne nous unissions à vos douleurs"
+			},
+			{
+				"id": "desir-du-ciel",
+				"libelle": "le désir du ciel",
+				"quand": {
+					"office": "Ascension"
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "O doux Visage de Jésus, allant nous préparer une place, charmez nos yeux, élevez vers vous nos regards !"
+			},
+			{
+				"id": "force-et-la-douceur-du-saint-esprit",
+				"libelle": "la force et la douceur du Saint-Esprit",
+				"quand": {
+					"office": "^(Dimanche|Vigile) de la Pentecôte|de Pentecôte"
+				},
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "Esprit de force et de douceur, donnez-moi ces deux vertus, afin que je m’oppose efficacement au mal, et que je fasse aimer le bien."
+			},
+			{
+				"id": "retrouver-la-beaute-de-l-ame",
+				"libelle": "retrouver la beauté de l’âme",
+				"quand": {
+					"ou": [
+						{
+							"office": "de Pâques|Quasimodo"
+						},
+						{
+							"tempora": [
+								"Temps pascal"
+							]
+						}
+					]
+				},
+				"texte": "janvier:rosaire-sainte-face",
+				"phrase": "Par cette gloire de votre Face, rendez à nos âmes la beauté que le péché leur avait enlevée"
+			},
+			{
+				"id": "grace-d-une-bonne-mort",
+				"libelle": "la grâce d’une bonne mort",
+				"quand": {
+					"ou": [
+						{
+							"office": "^Assomption"
+						},
+						{
+							"dates": [
+								"11-02"
+							]
+						}
+					]
+				},
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "Vierge sainte, aidez-moi par votre intercession à briser les liens qui m’attachent au péché, afin que le moment de ma mort soit le commencement de mon bonheur."
+			},
+			{
+				"id": "vivre-et-mourir-avec-saint-joseph",
+				"libelle": "vivre et mourir avec saint Joseph",
+				"quand": {
+					"ou": [
+						{
+							"office": "S\\. Joseph(,|$)"
+						},
+						{
+							"jours_semaine": [
+								3
+							]
+						}
+					]
+				},
+				"texte": "confreriejoseph:grace-d-une-bonne-mort",
+				"phrase": "obtenez-moi la grâce de vivre et de mourir aussi dans leur saint amour"
+			},
+			{
+				"id": "perseverance-par-marie",
+				"libelle": "la persévérance, par Marie",
+				"quand": {
+					"ou": [
+						{
+							"office": "Bienheureuse Vierge|Sainte Vierge|Immaculée Conception|Notre-Dame|Nom de Marie|Assomption|Sainte-Marie|Cœur Immaculé",
+							"sauf": {
+								"office": "Époux|Mère de la"
+							}
+						},
+						{
+							"jours_semaine": [
+								6
+							]
+						}
+					]
+				},
+				"texte": "liguori:meditations-avent",
+				"phrase": "obtenez-moi de persévérer dans l'amour de Dieu tout le reste de ma vie"
+			},
+			{
+				"id": "detachement-de-l-estime-des-hommes",
+				"libelle": "le détachement de l’estime des hommes",
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "Que votre volonté sainte, ô mon Dieu ! me détermine dans toutes mes actions, afin que, ni la crainte de déplaire aux hommes, ni le désir d’en être estimé ne me fasse jamais agir"
+			},
+			{
+				"id": "accepter-les-peines-de-mon-etat",
+				"libelle": "accepter les peines de mon état",
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "J’accepte, ô mon Dieu ! les peines de mon état, comme des croix choisies par votre miséricorde pour me sanctifier."
+			},
+			{
+				"id": "purete-et-la-force",
+				"libelle": "la pureté et la force",
+				"texte": "liguori1841:aspirations-saint-sacrement",
+				"phrase": "Donnez-moi cette pureté que vous demandez de moi, et la force de faire ce que vous voulez de moi",
+				"passage": {
+					"de": "Mon très-doux Sauveur, puisque vous descendez du ciel",
+					"a": "\n"
+				}
+			},
+			{
+				"id": "chastete-et-la-maitrise-de-moi-meme",
+				"libelle": "la chasteté et la maîtrise de moi-même",
+				"texte": "perpetuelsecours1878:toutes-les-graces-necessaires-au-salut",
+				"phrase": "donnez-moi la chasteté, et l’empire sur moi-même"
+			},
+			{
+				"id": "perseverance-finale",
+				"libelle": "la persévérance finale",
+				"texte": "perpetuelsecours1878:obtenir-la-perseverance",
+				"phrase": "donnez-moi la persévérance finale et la grâce de la demander toujours",
+				"passage": {
+					"de": "O Mère du Perpétuel-Secours ! donnez-moi la persévérance finale"
+				}
+			}
+		],
+		"intercession": [
+			{
+				"id": "les-ames-du-purgatoire",
+				"libelle": "pour les âmes du purgatoire",
+				"quand": {
+					"ou": [
+						{
+							"dates": [
+								"11-02",
+								"11-03",
+								"11-04",
+								"11-05",
+								"11-06",
+								"11-07",
+								"11-08"
+							]
+						},
+						{
+							"jours_semaine": [
+								1
+							]
+						}
+					]
+				},
+				"texte": "precieuxsang1890:priere-delivrance-ames-purgatoire",
+				"phrase": "Ayez pitié, ô tendre Jésus, des âmes qui sont détenues dans le purgatoire"
+			},
+			{
+				"id": "les-pretres-et-les-pasteurs",
+				"libelle": "pour les prêtres et les pasteurs",
+				"quand": {
+					"office": "Quatre-Temps|Jeudi saint"
+				},
+				"texte": "eudes1906:confession-et-communion",
+				"phrase": "pour tous les pasteurs et prêtres de votre sainte Église",
+				"roulement": true
+			},
+			{
+				"id": "le-pape",
+				"libelle": "pour le Pape",
+				"quand": {
+					"office": "Chaire de S|Ss\\. Apôtres Pierre et Paul"
+				},
+				"texte": "desgenettes:cinq-prieres-intentions-souverain-pontife",
+				"phrase": "accordez-lui la grâce de former à la vertu, par ses paroles et ses exemples, le troupeau que vous lui avez confié",
+				"passage": {
+					"de": "O Dieu, pasteur et conducteur de tous les fid",
+					"a": ", *Pater"
+				},
+				"roulement": true
+			},
+			{
+				"id": "les-peuples-qui-ne-connaissent-pas-dieu",
+				"libelle": "pour les peuples qui ne connaissent pas Dieu",
+				"quand": {
+					"ou": [
+						{
+							"tempora": [
+								"Temps de l’Épiphanie"
+							]
+						},
+						{
+							"office": "^(Dimanche|Vigile) de la Pentecôte|de Pentecôte"
+						}
+					]
+				},
+				"texte": "desgenettes:cinq-prieres-intentions-souverain-pontife",
+				"phrase": "accordez-leur enfin la grâce de vous connaître, de vous adorer et de vous aimer",
+				"passage": {
+					"de": "Trinité sainte, Père, Fils et Saint-Esprit, s",
+					"a": " *Pater"
+				}
+			},
+			{
+				"id": "les-pecheurs",
+				"libelle": "pour les pécheurs",
+				"quand": {
+					"ou": [
+						{
+							"tempora": [
+								"Temps de la Passion"
+							]
+						},
+						{
+							"jours_semaine": [
+								5
+							]
+						}
+					]
+				},
+				"texte": "janvier:neuvaine-meditations-sainte-face",
+				"phrase": "je prie pour les pécheurs qui Vous outragent, pour les malheureux qui Vous blasphèment ; je Vous demande leur conversion et leur salut",
+				"passage": {
+					"de": "Avec Vous, je prie pour les pécheurs",
+					"a": "\n"
+				}
+			},
+			{
+				"id": "l-eglise",
+				"libelle": "pour l’Église",
+				"quand": {
+					"jours_semaine": [
+						0
+					]
+				},
+				"texte": "desgenettes:cinq-prieres-intentions-souverain-pontife",
+				"phrase": "Souvenez-vous, ô Père éternel, de votre Église que vous avez possédée dès le commencement.",
+				"passage": {
+					"de": "Souvenez-vous, ô Père éternel, de votre Églis",
+					"a": " *Pater"
+				}
+			},
+			{
+				"id": "les-parents-les-bienfaiteurs-les-amis-et-les-ennemis",
+				"libelle": "pour les parents, les bienfaiteurs, les amis et les ennemis",
+				"texte": "paroissien:priere-du-soir",
+				"phrase": "Répandez, Seigneur, vos bénédictions sur mes parents, mes bienfaiteurs, mes amis et mes ennemis."
+			},
+			{
+				"id": "les-veuves-les-orphelins-les-pauvres-et-les-affliges",
+				"libelle": "pour les veuves, les orphelins, les pauvres et les affligés",
+				"texte": "gautier1897:prieres-pendant-la-messe",
+				"phrase": "soyez le soutien des veuves, le conseil des orphelins, l'ami et le protecteur des pauvres"
+			},
+			{
+				"id": "les-malades-et-les-meres-qui-pleurent",
+				"libelle": "pour les malades et les mères qui pleurent",
+				"texte": "weber:priere-notre-dame-du-perpetuel-secours",
+				"phrase": "Aidez les faibles, guérissez les malades, convertissez les pécheurs, consolez les pauvres mères qui pleurent sur leurs enfants."
+			},
+			{
+				"id": "la-patrie",
+				"libelle": "pour la patrie",
+				"texte": "rosairevivant1841:fruits-des-quinze-mysteres",
+				"phrase": "Reine du ciel, sauvez par votre intercession notre chère patrie"
+			},
+			{
+				"id": "les-egares",
+				"libelle": "pour les égarés",
+				"texte": "desgenettes:cinq-prieres-intentions-souverain-pontife",
+				"phrase": "O bon Pasteur, ramenez au bercail les brebis égarées",
+				"passage": {
+					"de": "O Jésus, vraie lumière qui éclairez tout homm",
+					"a": " *Pater"
+				}
+			},
+			{
+				"id": "les-mourants",
+				"libelle": "pour les mourants",
+				"texte": "precieuxsang1890:horloge-de-la-passion",
+				"phrase": "Accordez la même grâce, je vous prie, à tous les agonisants de ce jour."
+			},
+			{
+				"id": "la-paix",
+				"libelle": "pour la paix",
+				"texte": "gautier1897:vie-calamites-publiques",
+				"phrase": "demandez à Dieu cette paix qui est le vrai trésor de joie",
+				"passage": {
+					"de": "Priez pour la paix, douce Vierge Marie",
+					"a": "\n"
+				}
+			}
+		]
 	},
-	"source_fins": "Prières pendant la messe, Psautier de saint Bonaventure (Gallifet), 1846",
+	"temps_alternes": [
+		"Temps de l’Avent",
+		"Temps de la Septuagésime",
+		"Temps du Carême",
+		"Temps pascal"
+	],
+	"de_qui": {
+		"texte": "ndchemin1920:amende-honorable-tres-saint-sacrement",
+		"phrase": "Pour nos propres péchés, pour ceux de nos parents, de nos frères, de nos amis, de notre pays tout entier",
+		"valeurs": [
+			"les miens",
+			"ceux de mes parents",
+			"ceux de mes frères",
+			"ceux de mes amis",
+			"ceux de mon pays"
+		]
+	},
 	"intentions": {
 		"texte": "breviaire-sc:exercice-messe",
 		"phrase": "je m'unis à toutes les intentions que vous avez eues en instituant ce saint sacrifice"

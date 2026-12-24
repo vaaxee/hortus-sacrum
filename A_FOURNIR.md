@@ -412,3 +412,8 @@ Script rejouable : `engine/indulgences/beringer1925.py` (après `composer.py`, `
   pieds; ô Mère ».
 - Les modifications faites par l'utilisateur dans l'app ne sont pas écrasées (révision appliquée seulement aux textes
   intacts).
+
+### Carte de communion : adoration du Saint-Esprit (24 décembre 2026)
+Aucune phrase d'adoration adressée au Saint-Esprit seul dans la bibliothèque (cherché dans `sources.json`). À la Pentecôte,
+la carte cite une adoration de la Trinité. À trouver : une prière ancienne, adoration du Saint-Esprit (saint Jean Eudes,
+Olier, neuvaines de la Pentecôte).

@@ -1,5 +1,5 @@
 {
-	"description": "Cycles dévotionnels (docs/conception/LOT_DIMENSIONS.md, § 4) : ils qualifient le jour (contexte) et servent aux tests ; ils n'ajoutent ni ne retirent aucune ligne. Défauts tenus le 21 novembre 2026 (§ 8) : thème de la semaine du mois non adopté ; Carême et Passion → réparation, temps pascal → action de grâces ; pas de roue des intentions.",
+	"description": "Cycles dévotionnels (docs/conception/LOT_DIMENSIONS.md, § 4) : ils qualifient le jour (contexte) et servent aux tests ; ils n'ajoutent ni ne retirent aucune ligne. Défauts tenus le 21 novembre 2026 (§ 8) : thème de la semaine du mois non adopté ; Carême et Passion → réparation, temps pascal → action de grâces ; pas de roue des intentions (sauf sur la carte de communion, pour la réparation : décision du 24 décembre 2026, communion.json).",
 	"jour_semaine": {
 		"0": { "objets": ["trinite"], "note": "dimanche, la très sainte Trinité" },
 		"1": { "objets": ["ames-du-purgatoire"], "note": "lundi, les âmes du purgatoire" },

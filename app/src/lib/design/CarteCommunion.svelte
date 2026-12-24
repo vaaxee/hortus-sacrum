@@ -11,7 +11,11 @@
 	import {
 		chargerCommunion,
 		corpsDeLaPriere,
+		finPrincipale,
+		finsDuJour,
+		majuscule,
 		motifsDuJour,
+		passageDuMotif,
 		plenieresDuJour,
 		prieresDuJour,
 		type DonneesCommunion,
@@ -85,17 +89,24 @@
 		return () => (annule = true);
 	});
 
-	// ---- fins : celles que demande le jour (contexte dévotionnel) sont marquées
+	// ---- fins : le motif du jour de chacune ; celles que demande le jour (contexte dévotionnel) sont marquées
 	const fins = $derived(
 		donnees && vocabulaire
-			? vocabulaire.fins_principales.map((f) => ({
-					id: f,
-					nom: vocabulaire.dimensions.fin.valeurs[f] ?? f,
-					phrase: donnees!.fins[f]?.phrase,
-					de: jr?.contexte.sources.find((s) => s.dimension === 'fin' && s.valeur === f)?.de
+			? finsDuJour(donnees, vocabulaire.fins_principales, jour).map((f) => ({
+					...f,
+					nom: majuscule(vocabulaire.dimensions.fin.valeurs[f.fin] ?? f.fin),
+					passage: passageDuMotif(f.motif, textes.get(f.motif.texte)?.corps),
+					titre: textes.get(f.motif.texte)?.titre,
+					de: jr?.contexte.sources.find((s) => s.dimension === 'fin' && s.valeur === f.fin)?.de
 				}))
 			: []
 	);
+	const principale = $derived(
+		fins.length ? finPrincipale(fins, new Set(fins.filter((f) => f.de).map((f) => f.fin)), jour.date) : undefined
+	);
+	/** Fin touchée par l'utilisateur ('' : tout est replié) ; sinon, la principale est ouverte. */
+	let touchee = $state<string>();
+	const depliee = $derived(touchee ?? principale);
 
 	const plenieres = $derived(
 		donnees
@@ -152,6 +163,19 @@
 		verso = !verso;
 		auSuivant(verso ? '.dos .centre' : '.recto .centre');
 	}
+	/** Du volet des fins à la prière de l'une d'elles, au verso. */
+	function versLaFin(fin: string) {
+		touchee = fin;
+		volets = { gauche: false, droite: false };
+		verso = true;
+		requestAnimationFrame(() => {
+			const b = dialogue?.querySelector<HTMLElement>(`#fin-${fin}`);
+			b?.focus({ preventScroll: true });
+			// seul le centre défile : scrollIntoView ferait aussi remonter la carte
+			const centre = b?.closest('.centre');
+			if (b && centre) centre.scrollTop += b.getBoundingClientRect().top - centre.getBoundingClientRect().top - 12;
+		});
+	}
 	function deplier(cote: Cote, ev: MouseEvent) {
 		if (volets[cote]) return replier(cote);
 		retour[cote] = ev.currentTarget as HTMLElement;
@@ -187,15 +211,17 @@
 {#snippet lesFins()}
 	{#if donnees}
 		<ul class="fins">
-			{#each fins as f (f.id)}
+			{#each fins as f (f.fin)}
 				<li class:du-jour={f.de}>
 					<strong>{f.nom}</strong>
 					{#if f.de}<span class="de">{f.de}</span>{/if}
-					{#if f.phrase}<em>« {f.phrase} »</em>{/if}
+					<button class="brut vers" onclick={() => versLaFin(f.fin)}>
+						{f.motif.libelle}{#if f.deQui}<span class="de-qui">{f.deQui}</span>{/if}
+					</button>
+					<em>« {f.motif.phrase} »</em>
 				</li>
 			{/each}
 		</ul>
-		<p class="source imprime">{donnees.source_fins}.</p>
 		<p class="exergue">{donnees.exergue.phrase}</p>
 		<p class="source imprime">Saint Alphonse de Liguori, Prières avant la communion.</p>
 	{/if}
@@ -310,6 +336,32 @@
 							</p>
 							{#if priere.p.texte}
 								<p class="source"><a href="/prieres/{encodeURIComponent(priere.p.texte)}">Le texte entier et sa source</a></p>
+							{/if}
+							{#if fins.length}
+								<h3 class="titre-fins">Selon les fins du jour</h3>
+								<div class="passages">
+									{#each fins as f (f.fin)}
+										{@const ouverte = depliee === f.fin}
+										<button
+											class="brut pli"
+											id="fin-{f.fin}"
+											aria-expanded={ouverte}
+											aria-controls="passage-{f.fin}"
+											onclick={() => (touchee = ouverte ? '' : f.fin)}
+										>
+											<span class="genre pc">{f.nom}</span>
+											<span class="motif"
+												>{f.motif.libelle}{#if f.deQui}<span class="de-qui">{f.deQui}</span>{/if}</span
+											>
+										</button>
+										<div id="passage-{f.fin}" class="passage" hidden={!ouverte}>
+											<div class="lecture priere">{@html rendre(f.passage ?? f.motif.phrase)}</div>
+											<p class="source">
+												<a href="/prieres/{encodeURIComponent(f.motif.texte)}">{f.titre ?? 'Le texte entier et sa source'}</a>
+											</p>
+										</div>
+									{/each}
+								</div>
 							{/if}
 						{:else}
 							<p class="aide">La prière se prépare…</p>
@@ -557,6 +609,49 @@
 		color: var(--hs-encre-douce);
 	}
 
+	.titre-fins {
+		margin: var(--hs-e5) 0 0;
+		padding-top: var(--hs-e4);
+		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+		font-size: 1.25rem;
+	}
+	.passages {
+		margin-top: var(--hs-e2);
+	}
+	.pli {
+		display: grid;
+		width: 100%;
+		min-height: 44px;
+		padding: var(--hs-e2) 0;
+		justify-items: center;
+		text-align: center;
+		cursor: pointer;
+		background: none;
+		border: 0;
+	}
+	.pli[aria-expanded='true'] .motif {
+		color: var(--hs-rubrique);
+	}
+	.pli[aria-expanded='false'] .motif,
+	.vers {
+		text-decoration: underline;
+		text-decoration-color: var(--hs-or);
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.25em;
+	}
+	.passage {
+		padding-bottom: var(--hs-e4);
+	}
+	.passage .source {
+		text-align: center;
+	}
+	.de-qui {
+		display: block;
+		font-size: 1rem;
+		font-style: italic;
+		color: var(--hs-encre-douce);
+	}
+
 	/* ---- les volets : pliés sur la tranche, ils se rabattent sur le centre (téléphone) ou s'ouvrent à côté (grand écran) ---- */
 	.volet {
 		position: absolute;
@@ -635,6 +730,17 @@
 	}
 	.fins strong::first-letter {
 		text-transform: uppercase;
+	}
+	.vers {
+		background: none;
+		border: 0;
+		min-height: 44px;
+		padding: 0;
+		text-align: left;
+		cursor: pointer;
+		color: var(--hs-encre);
+		font-size: 1.125rem;
+		line-height: 1.3;
 	}
 	.fins em {
 		font-size: 1rem;
