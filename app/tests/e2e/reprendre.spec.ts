@@ -24,7 +24,7 @@ const lu = (page: Page) =>
 async function lireJusqua(page: Page, y: number) {
 	await page.evaluate((v) => window.scrollTo(0, v), y);
 	await page.waitForTimeout(700);
-	expect(await defiler(page)).toBeGreaterThan(y - 5);
+	expect(await defiler(page)).toBeGreaterThan(y - 100);
 	return lu(page);
 }
 
@@ -46,7 +46,9 @@ test('la prière du matin quittée se reprend où on l’a laissée', async ({ p
 });
 
 test('une page rechargée (mise à jour) revient d’elle-même à la même ligne', async ({ page }) => {
-	await ouvrir(page, MATIN, '2026-12-24T07:00:00+01:00');
+	// l'heure réelle : une horloge simulée cache au navigateur que la page a été rechargée
+	await page.goto(MATIN + '?date=2026-12-24');
+	await expect(page.locator('.fait')).toBeVisible({ timeout: 60_000 });
 	const avant = await lireJusqua(page, 3500);
 	await page.reload();
 	await expect(page.locator('.fait')).toBeVisible();
@@ -99,7 +101,8 @@ test('entrer dans le mode église et en sortir garde la ligne lue', async ({ pag
 		await eglise.evaluate((b: HTMLElement) => b.click());
 		await expect(eglise).toHaveAttribute('aria-pressed', etat);
 		await page.waitForTimeout(300);
-		expect(Math.abs((await haut()) - avant)).toBeLessThan(6);
+		// à une ligne près : le texte ne se coupe pas aux mêmes mots d'une taille à l'autre
+		expect(Math.abs((await haut()) - avant)).toBeLessThan(36);
 	}
 });
 

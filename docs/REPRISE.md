@@ -25,6 +25,10 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 
 - SvelteKit (Svelte 5 runes, adapter-static) dans `app/`, Dexie local-first, imports `#lib/*`.
 - Données : `data/prieres/sources.json`, `data/recueils/` (hamon, chaignon, breviaire, mois-*, gueranger/index + vNN), `data/calendar/*.json` généré par `engine/hebdo` (champ `tempora`).
+- Reprendre une lecture (`app/src/lib/reprise.ts`, `ligne-lue.ts`) : la page d'une pratique garde la place par section et
+  paragraphe (`localStorage`, sur l'appareil seulement), propose « Reprendre à : … » en tête, s'y remet d'elle-même après un
+  rechargement ou un retour, et l'oublie avec « Fait » ou le lendemain (règle des deux heures de `jour.ts`). Une mise à jour ne
+  recharge jamais pendant une saisie. Le mode église garde la ligne lue, à une ligne près.
 - Livraison des textes aux appareils existants : étapes de migration dans `app/src/lib/seed.ts` (une méta par étape ; ne pas écraser ce que l'utilisateur a modifié, comparer `modifieLe === DEPART`).
 - Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire ; Guéranger = lecture).
 - **Le jour courant** (24 déc., branche `claude/date-du-jour`) : une seule source, `app/src/lib/jour.svelte.ts` (règles pures dans
