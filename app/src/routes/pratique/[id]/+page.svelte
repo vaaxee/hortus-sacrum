@@ -28,14 +28,16 @@
 	 */
 	const id = $derived(decodeURIComponent(page.params.id ?? ''));
 	const date = $derived(page.url.searchParams.get('date') ?? iso(new Date()));
-	const vie = journeeVivante(() => date);
+	const voir = $derived(page.url.searchParams.get('voir'));
+	const vie = journeeVivante(
+		() => date,
+		() => voir
+	);
 	const ligne = $derived(vie.jr?.lignes.find((l) => l.id === id));
 	const lecture = $derived(vie.jr?.lectures.find((l) => l.id === id));
 	// « voir » : une autre variante de la même page, prise un autre jour de la même semaine (les autres mystères du
 	// chapelet, pour dire le rosaire entier) ; la case reste celle du jour
-	const voir = $derived(page.url.searchParams.get('voir'));
-	const vue = journeeVivante(() => voir ?? date);
-	const ligneVue = $derived(voir ? vue.jr?.lignes.find((l) => l.id === id) : ligne);
+	const ligneVue = $derived(voir ? vie.jrAutre?.lignes.find((l) => l.id === id) : ligne);
 	const sections = $derived(ligneVue?.sections ?? lecture?.sections ?? []);
 	/** Les variantes de la page dans la semaine (un jour par sous-titre différent). */
 	const variantes = $derived.by(() => {
@@ -132,7 +134,8 @@
 
 <svelte:head><title>{titre || 'Pratique'} — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree">
+<!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
+<main class="page" class:entree={!!vie.jr}>
 	<div class="barre-page">
 		<a class="retour" href="/{date === iso(new Date()) ? '' : `?date=${date}`}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 		<ModeEglise />

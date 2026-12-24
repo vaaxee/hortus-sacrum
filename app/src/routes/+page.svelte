@@ -196,9 +196,12 @@
 			: ''
 	);
 	const sourcesDuContexte = $derived(jr ? jr.contexte.sources.map((s) => `${libelle(s.dimension, s.valeur)} ← ${s.de}`).join(' ; ') : '');
-	const index = $derived(indexDesValeurs(vie.textes.values(), vie.classements));
+	// l'index classe toute la bibliothèque (plusieurs centaines de textes) : calculé seulement quand le volet est ouvert,
+	// jamais à l'affichage de la liste
+	let voletOuvert = $state(false);
+	const index = $derived(voletOuvert ? indexDesValeurs(vie.textes.values(), vie.classements) : null);
 	/** Une prière de la bibliothèque, la plus courte, qui porte la valeur et n'est pas déjà dite ce jour-là. */
-	const propositionPour = (d: string, v: string) => index.get(`${d}:${v}`)?.find((t) => !jr?.textes.has(t.id));
+	const propositionPour = (d: string, v: string) => index?.get(`${d}:${v}`)?.find((t) => !jr?.textes.has(t.id));
 	const manquesRequis = $derived((jr?.manques ?? []).filter((m) => m.requis));
 	// promesses attachées aux pratiques du jour
 	const promesses = $derived(
@@ -443,7 +446,7 @@
 						</p>{/each}
 				{/if}
 				{#if jr && vie.vocabulaire}
-					<details class="cadre">
+					<details class="cadre" bind:open={voletOuvert}>
 						<summary class="aide"
 							>Fins, objets, grâces, personnes, formes{manquesRequis.length
 								? ` : manque ${manquesRequis.map((m) => libelle(m.dimension, m.valeur)).join(', ')}`
