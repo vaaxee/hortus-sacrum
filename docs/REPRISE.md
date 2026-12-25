@@ -58,6 +58,11 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 - Rappels push : Supabase `jlbcpkmysmdehjocqzmb`, `supabase/functions/*`, sans compte (identifiant d'appareil).
 - Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
+- **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
+  `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
+  Aucun texte propre : titres, offrandes et fins de dizaine sont lus dans les sections de la page (`mystereDe`, `chapelet.ts`), prières
+  insérées comprises. Compte gardé sur l'appareil pour le jour et ses mystères (règle de `reprise.ts`) ; il ne coche rien : « Fait »
+  reste sur la page. L'écran allumé est désormais dans `veille.ts`, partagé avec le mode église.
 
 ## Bibliothèque (14 nov.)
 
