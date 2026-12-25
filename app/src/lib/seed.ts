@@ -1,6 +1,6 @@
-import { anneeLiturgique } from './calendrier.ts';
+import { anneeLiturgique, iso } from './calendrier.ts';
 import { contenu, db, enregistrer } from './db.ts';
-import { pratiquesDuPlan } from './plan.ts';
+import { pratiquesDuPlan, regleAJour } from './plan.ts';
 import { basculer } from './programme/bascule.ts';
 import { chargerProgramme } from './programme/charger.ts';
 import { DIMENSIONS } from './programme/types.ts';
@@ -27,6 +27,7 @@ export async function amorcer(fetchFn: typeof fetch = fetch): Promise<void> {
 	if (niveau < 1) await amorcerLivret(fetchFn);
 	if (niveau < 2) await importerPlan(fetchFn);
 	if (niveau < 2) await db.meta.put({ cle: 'amorce', valeur: 2 });
+	await datesDuPlan(fetchFn);
 	await amorcerSources(fetchFn);
 	await reviserLivret(fetchFn);
 	await amorcerRoues(fetchFn);
@@ -340,6 +341,31 @@ export async function importerPlan(fetchFn: typeof fetch = fetch): Promise<numbe
 	}
 	return n;
 }
+/**
+ * Une seule fois (meta « plan-dates-2026-12-25 ») : les pratiques du plan déjà importées et jamais modifiées reçoivent les
+ * dates corrigées (samedis de la Merci, neuvaine à saint Joseph une année sur deux). Hors ligne, repris au lancement suivant.
+ */
+async function datesDuPlan(fetchFn: typeof fetch): Promise<void> {
+	const cle = 'plan-dates-2026-12-25';
+	if (await db.meta.get(cle)) return;
+	const y = new Date().getFullYear();
+	let lu = false;
+	for (const a of [y - 1, y]) {
+		const annee = await anneeLiturgique(a, fetchFn);
+		if (!annee) continue;
+		lu = true;
+		for (const b of pratiquesDuPlan(annee, [])) {
+			const p = await db.pratiques.get(b.id);
+			const regle = regleAJour(p, b, !!p && (p.modifieLe === DEPART || p.original === contenu(p)), iso(new Date()));
+			if (!p || !regle) continue;
+			const q = { ...p, regle } as Pratique;
+			q.original = contenu(q);
+			await db.pratiques.put(q);
+		}
+	}
+	if (lu) await db.meta.put({ cle, valeur: true });
+}
+
 /** Corrections du livret (pièces de jardin.json portant `revision`), appliquées aux textes que l'utilisateur n'a pas modifiés. */
 async function reviserLivret(fetchFn: typeof fetch): Promise<void> {
 	const rep = await fetchFn('/data/prieres/jardin.json');

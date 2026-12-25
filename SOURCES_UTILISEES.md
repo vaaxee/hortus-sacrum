@@ -423,6 +423,21 @@ nouveau (`data/programme/communion.json`). Deux coquilles d'OCR corrigées au pa
 Pages lues sur l'image. Consulté pour l'attribution des litanies : *Catéchisme de l'humilité*, Nîmes, Baldy, 1865, p. 124-125
 (`kAOoaU0Ve2sC`).
 
+## « Pourquoi aujourd'hui ? » : livres qui appuient le jour (25 déc. 2026)
+
+Aucun texte de prière nouveau : ces livres disent seulement pourquoi une prière est dite tel jour. Citations lues sur l'image.
+
+| Usage | Source | Accès |
+|---|---|---|
+| Mystères du chapelet selon le jour : « la coutume approuvée par le Saint-Siège » (récitation des confréries du Rosaire) | Léon XIII, *Ubi primum*, 2 oct. 1898, n° XIII, *Lettres apostoliques*, t. V, p. 166-167 | archive.org `lettres-apostoliques-de-s.-s.-leon-xiii-tome-5-000000871` |
+| Même usage chez les fidèles : « il s'est introduit une coutume » | Beringer, *Les Indulgences*, 1905, t. I, p. 519 | archive.org `lesindulgencesle01beri` |
+| Février, mois de la Sainte Famille ; juillet, mois du Précieux Sang | *L'Année sanctifiée*, Montréal, 1871, p. VIII | archive.org `cihm_28137` |
+| Août, mois du Cœur immaculé de Marie | *Enchiridion indulgentiarum*, 1952, n° 389, p. 260 ; Lebrun, *La dévotion au Cœur de Marie*, 1918, p. 254 | archive.org `enchiridion_indulgentiarum_1952`, `ladvotionaucoe00lebr` |
+| *Te Deum* du 31 décembre, « en action de grâces pour tous les bienfaits reçus au cours de l'année » (l'indulgence demande le chant à l'église : ni dite ni comptée) | *Enchiridion* 1952, n° 684 b, p. 525 ; *Thésaurisons pour le ciel*, 1941, n° 340, p. 122 | archive.org `enchiridion_indulgentiarum_1952`, `thesaurisons-pour-le-ciel-000001335` |
+| Mercredi, saint Joseph | *Enchiridion* 1952, n° 473 et 476, p. 347-350 | idem |
+
+Les livres ne s'accordent pas sur les saints Anges (mardi, lundi ou mercredi) : le mardi vient du livret de l'utilisateur.
+
 ## Illustrations anciennes (24 déc. 2026)
 
 231 tableaux et enluminures en couleur, du domaine public (`app/static/illustrations/`, et en plus grand `app/static/oeuvres/`) : images diffusées par le Cleveland Museum of

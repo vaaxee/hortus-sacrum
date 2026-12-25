@@ -102,7 +102,7 @@ export const choisir = (d: DonneesIllustrations, sujets: string[], date: string,
 export const illustrationDuJour = (d: DonneesIllustrations, j: JourIllustre) => choisir(d, sujetsDuJour(d, j), j.date);
 
 /** Les écrans d'un même jour, chacun à son rang : aucun ne montre l'œuvre d'un autre. */
-const RANGS = { jour: 0, matin: 1, soir: 2, communion: 3, accueil: 4, meditation: 5, spirituelle: 6 } as const;
+const RANGS = { jour: 0, matin: 1, soir: 2, communion: 3, accueil: 4, meditation: 5, spirituelle: 6, office: 7 } as const;
 export type Ecran = keyof typeof RANGS;
 const PRATIQUES: Record<string, Ecran> = { 'prog:priere-du-matin': 'matin', 'prog:priere-du-soir': 'soir' };
 

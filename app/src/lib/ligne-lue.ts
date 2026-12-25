@@ -22,7 +22,7 @@ export function placeLue(main: HTMLElement): Pick<Place, 'section' | 'bloc' | 'p
 	return {
 		section: section.dataset.section!,
 		bloc: cible === section ? -1 : blocs.indexOf(cible),
-		part: r.height ? Math.min(1, Math.max(0, (HAUT - r.top) / r.height)) : 0,
+		part: r.height ? Math.max(0, (HAUT - r.top) / r.height) : 0,
 		nom: titres.at(-1)?.textContent?.replace(/\s+/g, ' ').trim() ?? ''
 	};
 }
@@ -66,9 +66,10 @@ export async function garderLaLigne(
 	jouer: (faire: () => Promise<void>) => unknown = (faire) => faire()
 ): Promise<void> {
 	let repere: Range | null = null;
+	const col = document.querySelector('.livre > .page-droite')?.getBoundingClientRect() ?? { left: 0, width: window.innerWidth };
 	if (window.scrollY > 0)
 		for (let y = HAUT; !repere && y < window.innerHeight * 0.8; y += 16) {
-			for (const part of [0.5, 0.25, 0.1]) if ((repere = caractere(window.innerWidth * part, y))) break;
+			for (const part of [0.5, 0.25, 0.1]) if ((repere = caractere(col.left + col.width * part, y))) break;
 		}
 	const avant = repere?.getBoundingClientRect().top;
 	await jouer(async () => {

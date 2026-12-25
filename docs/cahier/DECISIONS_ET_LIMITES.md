@@ -109,7 +109,7 @@ Références : rubriques latines reproduites par Divinum Officium (commit `454a8
 - **Samedis** :
   - cinq premiers samedis de décembre à avril ;
   - Rosaire du 17 avril au 24 juillet ;
-  - N.-D. de la Merci du 31 juillet au 11 septembre ;
+  - N.-D. de la Merci du 7 août au 18 septembre : la série finit le samedi qui précède la fête du 24, même s'il est aussi le premier des douze samedis (décision de l'utilisateur du 25 déc. 2026 ; le calendrier papier la finissait le 11). Même règle les autres années ; les quinze samedis du Rosaire, placés après elle, y gagnent une ou deux semaines vers le 7 octobre ;
   - Douze samedis avant l’Immaculée du 18 septembre au 4 décembre (le 12e tombe après la fin du calendrier).
 - **Montfort** : préparation du 3 mars au 4 avril, consécration le 5 avril.
 - **Neuvaine à S. Louis-Marie de Montfort** (19-27 avril) : sa fête du 28 avril n’est pas au calendrier universel de 1954. Elle est mentionnée sans être inscrite comme office du jour.

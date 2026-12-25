@@ -12090,12 +12090,6 @@
   },
   "devotions": [
    {
-    "type": "jours_comptes",
-    "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 1/15",
-    "page_jardin": 74
-   },
-   {
     "type": "neuvaine",
     "cle": null,
     "libelle": "Neuvaine à S. Louis-Marie Grignion de Montfort (28 avr.) — 2e jour",
@@ -12705,7 +12699,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 2/15",
+    "libelle": "Quinze samedis du Rosaire — 1/15",
     "page_jardin": 74
    },
    {
@@ -13369,7 +13363,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 3/15",
+    "libelle": "Quinze samedis du Rosaire — 2/15",
     "page_jardin": 74
    },
    {
@@ -14048,7 +14042,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 4/15",
+    "libelle": "Quinze samedis du Rosaire — 3/15",
     "page_jardin": 74
    }
   ],
@@ -14652,7 +14646,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 5/15",
+    "libelle": "Quinze samedis du Rosaire — 4/15",
     "page_jardin": 74
    }
   ],
@@ -15287,7 +15281,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 6/15",
+    "libelle": "Quinze samedis du Rosaire — 5/15",
     "page_jardin": 74
    }
   ],
@@ -15924,7 +15918,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 7/15",
+    "libelle": "Quinze samedis du Rosaire — 6/15",
     "page_jardin": 74
    },
    {
@@ -16602,7 +16596,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 8/15",
+    "libelle": "Quinze samedis du Rosaire — 7/15",
     "page_jardin": 74
    },
    {
@@ -17199,7 +17193,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 9/15",
+    "libelle": "Quinze samedis du Rosaire — 8/15",
     "page_jardin": 74
    }
   ],
@@ -17833,7 +17827,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 10/15",
+    "libelle": "Quinze samedis du Rosaire — 9/15",
     "page_jardin": 74
    },
    {
@@ -18465,7 +18459,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 11/15",
+    "libelle": "Quinze samedis du Rosaire — 10/15",
     "page_jardin": 74
    }
   ],
@@ -19104,7 +19098,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 12/15",
+    "libelle": "Quinze samedis du Rosaire — 11/15",
     "page_jardin": 74
    },
    {
@@ -19709,7 +19703,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 13/15",
+    "libelle": "Quinze samedis du Rosaire — 12/15",
     "page_jardin": 74
    }
   ],
@@ -20367,7 +20361,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 14/15",
+    "libelle": "Quinze samedis du Rosaire — 13/15",
     "page_jardin": 74
    }
   ],
@@ -20960,7 +20954,7 @@
    {
     "type": "jours_comptes",
     "cle": "rosaire",
-    "libelle": "Quinze samedis du Rosaire — 15/15",
+    "libelle": "Quinze samedis du Rosaire — 14/15",
     "page_jardin": 74
    }
   ],
@@ -21589,9 +21583,9 @@
   "devotions": [
    {
     "type": "jours_comptes",
-    "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 1/7",
-    "page_jardin": 76
+    "cle": "rosaire",
+    "libelle": "Quinze samedis du Rosaire — 15/15",
+    "page_jardin": 74
    },
    {
     "type": "jours_comptes",
@@ -22239,7 +22233,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 2/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 1/7",
     "page_jardin": 76
    },
    {
@@ -22864,7 +22858,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 3/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 2/7",
     "page_jardin": 76
    }
   ],
@@ -23561,7 +23555,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 4/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 3/7",
     "page_jardin": 76
    }
   ],
@@ -24294,7 +24288,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 5/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 4/7",
     "page_jardin": 76
    },
    {
@@ -25027,7 +25021,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 6/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 5/7",
     "page_jardin": 76
    },
    {
@@ -25656,7 +25650,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 7/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 6/7",
     "page_jardin": 76
    }
   ],
@@ -26356,6 +26350,12 @@
     "cle": "douze",
     "libelle": "Douze samedis avant l’Immaculée Conception — 1/12",
     "page_jardin": 73
+   },
+   {
+    "type": "jours_comptes",
+    "cle": "merci",
+    "libelle": "Sept samedis de N.-D. de la Merci — 7/7",
+    "page_jardin": 76
    },
    {
     "type": "neuvaine",

@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { contenuDe } from './bilan.ts';
+import { readFileSync } from 'node:fs';
+import type { Indulgences } from '../indulgences.ts';
+import { contenuDe, indulgencesDuJour, recitations } from './bilan.ts';
 import { appliquerReglages, journee } from './journee.ts';
 import { datesDuProfil, vaut } from './quand.ts';
 import type { FetePerso } from '../types.ts';
 import { couper, extraire, fragments, partIncluse } from './texte.ts';
 import type { Journee, Programme } from './types.ts';
-import { CALENDRIER, calendrierDe, corps, CYCLES, dimensions, PLAN, PROGRAMME, VOCABULAIRE } from './donnees-de-test.ts';
+import { CALENDRIER, calendrierDe, corps, CYCLES, dimensions, PLAN, planDe, PROGRAMME, VOCABULAIRE } from './donnees-de-test.ts';
 
+const INDULGENCES = JSON.parse(readFileSync('../data/prieres/indulgences.json', 'utf-8')) as Indulgences;
 const jourDe = (date: string) => {
 	const j = CALENDRIER.find((x) => x.date === date);
 	if (!j) throw new Error(date);
@@ -385,27 +388,68 @@ describe('prières de sainte Gertrude dans la dévotion du jour (demande du 22 n
 	});
 });
 
-describe('salut des plaies de sainte Gertrude chaque jour (décision du 4 déc. 2026)', () => {
-	const CONSIGNE = '*À dire cinq fois par jour (promesse de Notre-Seigneur à sainte Gertrude).*';
-	it('dit les 364 jours, une seule fois, à la fin des quinze oraisons, après la consigne', () => {
+describe('salut des plaies de sainte Gertrude (décisions des 4 et 25 déc. 2026) : chaque jour, cinq fois, comme le livre', () => {
+	const ID = 'prog:salut-plaies';
+	const CONSIGNE = '*À dire cinq fois par jour ; l’offrande suit la cinquième salutation.*'.replaceAll('’', "'");
+	it('sa propre ligne les 364 jours, juste après les quinze oraisons, qui ne le portent plus', () => {
 		expect(CALENDRIER).toHaveLength(364);
 		for (const j of CALENDRIER) {
 			const jr = calculer(j.date);
 			const apports = jr.lignes.flatMap((l) => l.sections.filter((s) => s.texte === 'gertrude:salut-plaies').map(() => l.id));
-			expect(apports, j.date).toEqual(['prog:brigitte']);
-			const sections = ligne(jr, 'prog:brigitte')!.sections;
-			const k = sections.findIndex((s) => s.texte === 'gertrude:salut-plaies');
-			expect(k, j.date).toBe(sections.length - 1);
-			expect(sections[k - 1], j.date).toMatchObject({ genre: 'editorial', contenu: CONSIGNE });
-			expect(sections[k - 2]?.texte, j.date).toBe('jardin:les-quinze-oraisons-de-sainte-brigitte');
+			expect(apports, j.date).toEqual([ID]);
+			expect(textesDe(jr, 'prog:brigitte'), j.date).toEqual(['jardin:les-quinze-oraisons-de-sainte-brigitte']);
+			const k = jr.lignes.findIndex((l) => l.id === ID);
+			expect(jr.lignes[k - 1].id, j.date).toBe('prog:brigitte');
 		}
 	});
-	it('la consigne n’ajoute aucun mot au texte sourcé : la pièce entière, telle quelle', () => {
-		const s = ligne(calculer('2026-12-04'), 'prog:brigitte')!.sections.find((x) => x.texte === 'gertrude:salut-plaies')!;
-		expect(s.genre).toBe('texte');
-		expect(s.extrait).toBeUndefined();
-		expect(corps('gertrude:salut-plaies')).toContain('dites cinq fois par jour pendant trois ans cette prière');
-		expect(corps('gertrude:salut-plaies')).not.toContain('À dire cinq fois');
+	it('cinq récitations, sans heure (donc sans rappel) ; la pièce entière, telle quelle', () => {
+		const l = ligne(calculer('2026-12-04'), ID)!;
+		expect(recitations(l)).toBe(5);
+		expect(l.heures).toBeUndefined();
+		expect(l.sections[0]).toMatchObject({ genre: 'editorial', contenu: CONSIGNE });
+		expect(l.sections[1]).toMatchObject({ genre: 'texte', texte: 'gertrude:salut-plaies' });
+		expect(l.sections[1].extrait).toBeUndefined();
+		const t = corps('gertrude:salut-plaies')!;
+		expect(t).toContain('dites cinq fois par jour pendant trois ans cette prière');
+		expect(t).toContain('### Offrande qui suit les cinq salutations.');
+	});
+	it('des heures réglées par l’utilisateur remplacent les cinq fois', () => {
+		const reglages = [{ id: ID, heures: ['09:00', '21:00'], modifieLe: '' }];
+		expect(recitations(ligne(calculer('2026-12-04', PROGRAMME, { reglages }), ID)!)).toBe(2);
+	});
+	it('n’ajoute aucune indulgence au bilan : la pièce n’a pas de concession', () => {
+		expect(INDULGENCES.fiches['gertrude:salut-plaies']).toBeUndefined();
+		const jr = calculer('2026-12-04');
+		const sans = { ...jr, lignes: jr.lignes.filter((l) => l.id !== ID) };
+		const possibles = (x: Journee) => indulgencesDuJour(x, () => 0, new Map(), INDULGENCES).possibles;
+		expect(possibles(jr)).toEqual(possibles(sans));
+	});
+});
+
+describe('neuvaines à saint Joseph du 10 au 18 mars : une année sur deux (décision du 25 déc. 2026)', () => {
+	const MONTREAL = 'prog:neuvaine-saint-joseph-montreal';
+	const PLAN_JOSEPH = 'plan:neuvaine-a-s-joseph';
+	it.each([
+		['2026-2027', 2027, MONTREAL],
+		['2027-2028', 2028, PLAN_JOSEPH],
+		['2028-2029', 2029, MONTREAL],
+		['2029-2030', 2030, PLAN_JOSEPH]
+	])('%s : une seule des deux, les neuf jours (ligne propre, ou note là où les Douleurs sont déjà dites)', (annee, an, attendue) => {
+		const cal = calendrierDe(annee);
+		const plan = planDe(cal);
+		const vues = cal.flatMap((jour) => {
+			const jr = journee(PROGRAMME, { jour, pratiques: plan, corps });
+			const ids = jr.lignes.flatMap((l) => [l.id, ...l.annotations.map((a) => a.source)]);
+			return ids.filter((x) => x === MONTREAL || x === PLAN_JOSEPH).map((x) => [jour.date, x]);
+		});
+		expect(vues).toEqual(joursAvant(`${an}-03-19`, 9).map((d) => [d, attendue]));
+	});
+});
+
+describe('prière de trente jours : tout le mois de mai (décision du 25 déc. 2026)', () => {
+	it('les trente et un jours', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), 'prog:trentaine-sainte-vierge')).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-06-01', 31));
 	});
 });
 

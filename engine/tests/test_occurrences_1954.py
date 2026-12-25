@@ -172,6 +172,15 @@ class Occurrences(unittest.TestCase):
         self.attendu("2026-01-03", office="Octave de saint Jean, Apôtre et Évangéliste")
         self.attendu("2027-09-11", office="Samedi dans l’octave de la Nativité de la Sainte Vierge")
 
+    def test_samedis_de_la_merci(self):
+        """Ils finissent le samedi qui précède la fête du 24 septembre, même pris par les douze samedis (25 déc. 2026)."""
+        for an in range(2026, 2032):
+            dates = [d for d, j in self.jours.items() if d.startswith(str(an))
+                     and any("Merci" in x["libelle"] for x in j["devotions"])]
+            veille = dt.date(an, 9, 23)
+            samedi = veille - dt.timedelta((veille.weekday() - 5) % 7)
+            self.assertEqual(dates, [(samedi - dt.timedelta(7 * k)).isoformat() for k in range(6, -1, -1)])
+
     def test_aucun_nom_de_fichier_affiche(self):
         for d, j in self.jours.items():
             for n in (j["office"], j["temporal"] or "", *j["commemoraisons"]):

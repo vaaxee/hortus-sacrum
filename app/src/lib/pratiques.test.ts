@@ -124,3 +124,14 @@ describe('série jamais commencée (audit du 20 nov.)', () => {
 		expect(etat(pratique(r), '2026-09-19', new Set()).phase).toBe('en_cours');
 	});
 });
+
+describe('neuvaine dite une année sur deux', () => {
+	const r: Regle = { genre: 'avant_fete', nombre: 9, jourSemaine: null, mois: 3, jour: 19, annees: 'paires' };
+	it('après l’avoir dite, la suivante est à venir, deux ans plus tard : elle n’est pas « passée »', () => {
+		for (const jour of ['2026-12-26', '2027-03-12', '2026-03-19', '2028-03-19']) {
+			const e = etat(pratique(r), jour, new Set());
+			expect(e.phase).toBe('a_venir');
+			expect(e.prochaine?.date).toBe(jour < '2028-03-10' ? '2028-03-10' : '2030-03-10');
+		}
+	});
+});

@@ -404,8 +404,8 @@
 {/if}
 {#if jour}
 	<div class="bandeau" style="background: {teinte(jour)}"></div>
-	<main class="ecran entree" data-prete={jr ? date : undefined}>
-		<header class="jour">
+	<main class="ecran entree livre" data-prete={jr ? date : undefined}>
+		<header class="jour page-gauche">
 			<p class="date pc chiffres-alignes">
 				<a class="pas" href="/?date={decaler(-1)}" aria-label="Jour précédent"><Icone nom="retour" taille={16} /></a>
 				{dateLongue}
@@ -477,215 +477,222 @@
 			{/if}
 		</header>
 
-		{#if jaculatoire && vie.textes.get(jaculatoire)}
-			{@const t = vie.textes.get(jaculatoire)!}
-			<button class="jaculatoire brut" class:dite={ditePourCetteOuverture} onclick={dire} aria-pressed={ditePourCetteOuverture}>
-				<span class="jac-texte">{t.corps.replace(/\s+/g, ' ').trim()}</span>
-				<span class="jac-pied interface">
-					{#if ditePourCetteOuverture}Dite{valeurJaculatoire ? ` · ${valeurJaculatoire}` : ''}{:else}Toucher pour la dire{valeurJaculatoire
-							? ` · ${valeurJaculatoire}`
-							: ''}{/if}
-				</span>
-			</button>
-		{/if}
+		<div class="page-droite">
+			{#if jaculatoire && vie.textes.get(jaculatoire)}
+				{@const t = vie.textes.get(jaculatoire)!}
+				<button class="jaculatoire brut" class:dite={ditePourCetteOuverture} onclick={dire} aria-pressed={ditePourCetteOuverture}>
+					<span class="jac-texte">{t.corps.replace(/\s+/g, ' ').trim()}</span>
+					<span class="jac-pied interface">
+						{#if ditePourCetteOuverture}Dite{valeurJaculatoire ? ` · ${valeurJaculatoire}` : ''}{:else}Toucher pour la dire{valeurJaculatoire
+								? ` · ${valeurJaculatoire}`
+								: ''}{/if}
+					</span>
+				</button>
+			{/if}
 
-		<section class="liste" aria-label="Liste du jour">
-			<details class="bilan">
-				<summary class="interface">
-					<span class="etiquette">Bilan du jour</span>
-					<span class="trait"><span style="width: {total ? (100 * faits) / total : 0}%"></span></span>
-					<span class="chiffres-alignes"
-						>{faits} / {total}{minutes.tout > 0 ? ` · ${enMinutes(Math.max(0, minutes.tout - minutes.fait))} restantes` : ''}</span
+			<section class="liste" aria-label="Liste du jour">
+				<details class="bilan">
+					<summary class="interface">
+						<span class="etiquette">Bilan du jour</span>
+						<span class="trait"><span style="width: {total ? (100 * faits) / total : 0}%"></span></span>
+						<span class="chiffres-alignes"
+							>{faits} / {total}{minutes.tout > 0 ? ` · ${enMinutes(Math.max(0, minutes.tout - minutes.fait))} restantes` : ''}</span
+						>
+					</summary>
+					<div
+						class="avancement interface temps"
+						title="Durée estimée d’après les pages du jour ; chaque durée se règle dans « Régler le programme »"
 					>
-				</summary>
-				<div
-					class="avancement interface temps"
-					title="Durée estimée d’après les pages du jour ; chaque durée se règle dans « Régler le programme »"
-				>
-					<span class="etiquette">Temps de prière</span>
-					<span class="trait"><span style="width: {minutes.tout ? (100 * minutes.fait) / minutes.tout : 0}%"></span></span>
-					<span class="chiffres-alignes">{enMinutes(minutes.fait)} / {enMinutes(minutes.tout)}</span>
-				</div>
-				{#if indulgences && enJours(indulgences.possibles) > 0}
-					<div class="avancement interface indulg" title="Indulgences partielles des prières cochées (Enchiridion de 1952)">
-						<span class="etiquette">Indulgences</span>
-						<span class="trait"
-							><span style="width: {Math.min(100, (100 * enJours(indulgences.gagnees)) / enJours(indulgences.possibles))}%"></span></span
-						>
-						<span class="chiffres-alignes">{enClair(indulgences.gagnees)}</span>
+						<span class="etiquette">Temps de prière</span>
+						<span class="trait"><span style="width: {minutes.tout ? (100 * minutes.fait) / minutes.tout : 0}%"></span></span>
+						<span class="chiffres-alignes">{enMinutes(minutes.fait)} / {enMinutes(minutes.tout)}</span>
 					</div>
-					<p class="aide total">
-						sur {enClair(indulgences.possibles)} pour le programme entier ; indulgences partielles de l’Enchiridion de 1952
-					</p>
-				{/if}
-				{#if promesses.length}
-					<p class="aide"><strong>Promesses en cours</strong></p>
-					{#each promesses as { p, o } (p.id)}<p class="aide">
-							<strong>{p.titre}</strong>{#if o?.total}
-								({o.rang}/{o.total}){/if} : {p.promesses}
-						</p>{/each}
-				{/if}
-				{#if jr && vie.vocabulaire}
-					<details class="cadre" bind:open={voletOuvert}>
-						<summary class="aide"
-							>Fins, objets, grâces, personnes, formes{manquesRequis.length
-								? ` : manque ${manquesRequis.map((m) => libelle(m.dimension, m.valeur)).join(', ')}`
-								: ''}</summary
-						>
-						{#each DIMENSIONS as d (d)}
-							{@const couvertes = jr.couverture[d]}
-							{@const manques = jr.manques.filter((m) => m.dimension === d)}
-							<p class="aide">
-								<strong>{vie.vocabulaire.dimensions[d].libelle}</strong> — couvert : {couvertes
-									.map((c) => libelle(d, c.valeur))
-									.join(', ') || 'rien'}.
-							</p>
-							{#if manques.length}
-								<ul class="aide manques">
-									{#each manques as m (m.valeur)}
-										{@const p = propositionPour(d, m.valeur)}
-										<li class:requis={m.requis}>
-											{libelle(d, m.valeur)}{#if p}
-												: <a href={`/prieres/${encodeURIComponent(p.id)}`}>{p.titre}</a>{/if}
-										</li>
-									{/each}
-								</ul>
-							{/if}
+					{#if indulgences && enJours(indulgences.possibles) > 0}
+						<div class="avancement interface indulg" title="Indulgences partielles des prières cochées (Enchiridion de 1952)">
+							<span class="etiquette">Indulgences</span>
+							<span class="trait"
+								><span style="width: {Math.min(100, (100 * enJours(indulgences.gagnees)) / enJours(indulgences.possibles))}%"></span></span
+							>
+							<span class="chiffres-alignes">{enClair(indulgences.gagnees)}</span>
+						</div>
+						<p class="aide total">
+							sur {enClair(indulgences.possibles)} pour le programme entier ; indulgences partielles de l’Enchiridion de 1952
+						</p>
+					{/if}
+					{#if promesses.length}
+						<p class="aide"><strong>Promesses en cours</strong></p>
+						{#each promesses as { p, o } (p.id)}<p class="aide">
+								<strong>{p.titre}</strong>{#if o?.total}
+									({o.rang}/{o.total}){/if} : {p.promesses}
+							</p>{/each}
+					{/if}
+					{#if jr && vie.vocabulaire}
+						<details class="cadre" bind:open={voletOuvert}>
+							<summary class="aide"
+								>Fins, objets, grâces, personnes, formes{manquesRequis.length
+									? ` : manque ${manquesRequis.map((m) => libelle(m.dimension, m.valeur)).join(', ')}`
+									: ''}</summary
+							>
+							{#each DIMENSIONS as d (d)}
+								{@const couvertes = jr.couverture[d]}
+								{@const manques = jr.manques.filter((m) => m.dimension === d)}
+								<p class="aide">
+									<strong>{vie.vocabulaire.dimensions[d].libelle}</strong> — couvert : {couvertes
+										.map((c) => libelle(d, c.valeur))
+										.join(', ') || 'rien'}.
+								</p>
+								{#if manques.length}
+									<ul class="aide manques">
+										{#each manques as m (m.valeur)}
+											{@const p = propositionPour(d, m.valeur)}
+											<li class:requis={m.requis}>
+												{libelle(d, m.valeur)}{#if p}
+													: <a href={`/prieres/${encodeURIComponent(p.id)}`}>{p.titre}</a>{/if}
+											</li>
+										{/each}
+									</ul>
+								{/if}
+							{/each}
+							<p class="aide">Le classement des prières se relit dans leur fiche (Modifier) ; il ne change pas la liste du jour.</p>
+						</details>
+					{/if}
+					{#if jr?.a_fournir.length}
+						<p class="aide">
+							À transcrire pour ce jour : {jr.a_fournir.map((a) => a.quoi).join(' ; ')}.
+						</p>
+					{/if}
+					<div class="seuils interface" role="group" aria-label="Jour chargé : quelles dévotions afficher">
+						{#each SEUILS as [r, latin, fr] (r)}
+							<button class="brut" aria-pressed={seuil === r} title={fr} onclick={() => regler(r)}>{latin}</button>
 						{/each}
-						<p class="aide">Le classement des prières se relit dans leur fiche (Modifier) ; il ne change pas la liste du jour.</p>
-					</details>
+					</div>
+					<p class="regler"><a href="/programme">Régler le programme</a></p>
+				</details>
+
+				{#if !jr}
+					<p class="aide attente">Le programme du jour se prépare…</p>
 				{/if}
-				{#if jr?.a_fournir.length}
-					<p class="aide">
-						À transcrire pour ce jour : {jr.a_fournir.map((a) => a.quoi).join(' ; ')}.
-					</p>
-				{/if}
-				<div class="seuils interface" role="group" aria-label="Jour chargé : quelles dévotions afficher">
-					{#each SEUILS as [r, latin, fr] (r)}
-						<button class="brut" aria-pressed={seuil === r} title={fr} onclick={() => regler(r)}>{latin}</button>
-					{/each}
-				</div>
-				<p class="regler"><a href="/programme">Régler le programme</a></p>
+				{#each MOMENTS as [moment, nom] (moment)}
+					{@const elements = lignes.filter((l) => l.moment === moment)}
+					{#if elements.length || (moment === 'journee' && lectures.length)}
+						{@const avecLectures = moment === 'journee' && lectures.length > 0}
+						{@const nFaits = elements.filter(finie).length + (avecLectures && lues === lectures.length ? 1 : 0)}
+						{@const nTout = elements.length + (avecLectures ? 1 : 0)}
+						<div class="tete" class:acheve={nFaits === nTout} class:touche={momentTouche === moment}>
+							<div class="filet-moment" aria-hidden="true">
+								<span></span><Icone nom={moment === 'matin' ? 'matin' : moment === 'soir' ? 'soir' : 'midi'} taille={24} /><span></span>
+							</div>
+							<h2>{nom}</h2>
+							<p class="compte-moment pc chiffres-alignes">{nFaits} sur {nTout}</p>
+						</div>
+						<ul>
+							{#each elements as l (l.id)}
+								{@const n = recitations(l)}
+								{@const fait = faites(l)}
+								{@const sous = sousTitre(l)}
+								{@const m = minutesDUneRecitation(l, vie.corps)}
+								<li class:fini={fait >= n} id="ligne-{l.id}">
+									<Case libelle={l.titre} bind:cochee={() => fait >= n, () => cocherIci(l, fait)} />
+									<div class="corps">
+										<a class="titre" href="/pratique/{encodeURIComponent(l.id)}{suffixe}"><span class="fil">{l.titre}</span></a>
+										{#if sous}<span class="sous">{sous}</span>{/if}
+										{#if l.heures?.length || l.fois || m > 0}
+											<span class="meta chiffres-alignes">
+												{#if l.heures?.length}<span class="heures">{l.heures.join(' · ')}</span>{:else if l.fois}<span class="heures"
+														>{l.fois} fois</span
+													>{/if}
+												{#if m > 0}<span class="duree">≈ {enMinutes(m)}</span>{/if}
+											</span>
+										{/if}
+									</div>
+									{#if n > 1}
+										<button
+											class="medaillon brut"
+											onclick={() => fait < n && cocherIci(l, fait)}
+											aria-disabled={fait >= n}
+											aria-label={fait < n ? `${fait} sur ${n} : compter une récitation de plus` : `${n} sur ${n} : tout est dit`}
+										>
+											<Ornement nom="medaillon" taille={34} />
+											<span class="pc">{ROMAINS[fait] || '·'}<i>/</i>{ROMAINS[n]}</span>
+										</button>
+									{/if}
+								</li>
+							{/each}
+							{#if moment === 'journee' && lectures.length}
+								<li class="lectures" class:fini={lues === lectures.length}>
+									<span class="compte pc chiffres-alignes" aria-hidden="true">{lues}/{lectures.length}</span>
+									<div class="corps">
+										<a class="titre" href="/lecture{suffixe}"><span class="fil">Lectures du jour ({lues}/{lectures.length})</span></a>
+										<details class="a-lire">
+											<summary class="sous">{lectures.map((x) => x.lecture.titre).join(' · ')}</summary>
+											{#each lectures as x (x.lecture.id)}
+												{@const l = x.lecture}
+												{@const lien = `${l.route}${suffixe}`}
+												<p class="lu">
+													{#if x.heures}
+														<span class="heures-dites pc chiffres-alignes" aria-hidden="true">{x.faites}/{x.total}</span>
+														<a href={lien}
+															>{l.titre} : {x.faites} heure{(x.faites ?? 0) > 1 ? 's' : ''} dite{(x.faites ?? 0) > 1 ? 's' : ''} sur {x.total}</a
+														>
+													{:else}
+														<Case libelle="{l.titre} : lu" bind:cochee={() => x.lu, () => lire(l.id)} />
+														<a href={lien}>{l.titre}</a>
+													{/if}
+												</p>
+											{/each}
+										</details>
+									</div>
+								</li>
+							{/if}
+						</ul>
+					{/if}
+				{/each}
+				<p class="acces-examen">
+					<a href="/examen"
+						>{examenEnCours
+							? `Examen particulier : ${examenEnCours}`
+							: 'Choisir son examen particulier (questions et résolution du jour)'}</a
+					>
+				</p>
+			</section>
+
+			<details class="note-jour" open={!!note.v?.corps}>
+				<summary class="pc">Note du jour</summary>
+				<textarea
+					rows="3"
+					aria-label="Note du jour"
+					value={note.v?.corps ?? ''}
+					onfocus={garderLeJour}
+					onblur={(ev) => noter(ev.currentTarget.value)}
+					placeholder="Une intention, une résolution, une grâce reçue"
+				></textarea>
 			</details>
 
-			{#if !jr}
-				<p class="aide attente">Le programme du jour se prépare…</p>
-			{/if}
-			{#each MOMENTS as [moment, nom] (moment)}
-				{@const elements = lignes.filter((l) => l.moment === moment)}
-				{#if elements.length || (moment === 'journee' && lectures.length)}
-					{@const avecLectures = moment === 'journee' && lectures.length > 0}
-					{@const nFaits = elements.filter(finie).length + (avecLectures && lues === lectures.length ? 1 : 0)}
-					{@const nTout = elements.length + (avecLectures ? 1 : 0)}
-					<div class="tete" class:acheve={nFaits === nTout} class:touche={momentTouche === moment}>
-						<div class="filet-moment" aria-hidden="true">
-							<span></span><Icone nom={moment === 'matin' ? 'matin' : moment === 'soir' ? 'soir' : 'midi'} taille={24} /><span></span>
-						</div>
-						<h2>{nom}</h2>
-						<p class="compte-moment pc chiffres-alignes">{nFaits} sur {nTout}</p>
-					</div>
-					<ul>
-						{#each elements as l (l.id)}
-							{@const n = recitations(l)}
-							{@const fait = faites(l)}
-							{@const sous = sousTitre(l)}
-							{@const m = minutesDUneRecitation(l, vie.corps)}
-							<li class:fini={fait >= n} id="ligne-{l.id}">
-								<Case libelle={l.titre} bind:cochee={() => fait >= n, () => cocherIci(l, fait)} />
-								<div class="corps">
-									<a class="titre" href="/pratique/{encodeURIComponent(l.id)}{suffixe}"><span class="fil">{l.titre}</span></a>
-									{#if sous}<span class="sous">{sous}</span>{/if}
-									{#if l.heures?.length || m > 0}
-										<span class="meta chiffres-alignes">
-											{#if l.heures?.length}<span class="heures">{l.heures.join(' · ')}</span>{/if}
-											{#if m > 0}<span class="duree">≈ {enMinutes(m)}</span>{/if}
-										</span>
-									{/if}
-								</div>
-								{#if n > 1}
-									<button
-										class="medaillon brut"
-										onclick={() => fait < n && cocherIci(l, fait)}
-										aria-disabled={fait >= n}
-										aria-label={fait < n ? `${fait} sur ${n} : compter une récitation de plus` : `${n} sur ${n} : tout est dit`}
-									>
-										<Ornement nom="medaillon" taille={34} />
-										<span class="pc">{ROMAINS[fait] || '·'}<i>/</i>{ROMAINS[n]}</span>
-									</button>
-								{/if}
-							</li>
-						{/each}
-						{#if moment === 'journee' && lectures.length}
-							<li class="lectures" class:fini={lues === lectures.length}>
-								<span class="compte pc chiffres-alignes" aria-hidden="true">{lues}/{lectures.length}</span>
-								<div class="corps">
-									<a class="titre" href="/lecture{suffixe}"><span class="fil">Lectures du jour ({lues}/{lectures.length})</span></a>
-									<details class="a-lire">
-										<summary class="sous">{lectures.map((x) => x.lecture.titre).join(' · ')}</summary>
-										{#each lectures as x (x.lecture.id)}
-											{@const l = x.lecture}
-											{@const lien = `${l.route}${suffixe}`}
-											<p class="lu">
-												{#if x.heures}
-													<span class="heures-dites pc chiffres-alignes" aria-hidden="true">{x.faites}/{x.total}</span>
-													<a href={lien}
-														>{l.titre} : {x.faites} heure{(x.faites ?? 0) > 1 ? 's' : ''} dite{(x.faites ?? 0) > 1 ? 's' : ''} sur {x.total}</a
-													>
-												{:else}
-													<Case libelle="{l.titre} : lu" bind:cochee={() => x.lu, () => lire(l.id)} />
-													<a href={lien}>{l.titre}</a>
-												{/if}
-											</p>
-										{/each}
-									</details>
-								</div>
-							</li>
-						{/if}
-					</ul>
-				{/if}
-			{/each}
-			<p class="acces-examen">
-				<a href="/examen"
-					>{examenEnCours ? `Examen particulier : ${examenEnCours}` : 'Choisir son examen particulier (questions et résolution du jour)'}</a
-				>
-			</p>
-		</section>
+			<details class="martyrologe">
+				<summary>
+					<span class="pc">Martyrologe</span>
+					<span class="etiquette">{jour.martyrologe.length} éloge{jour.martyrologe.length > 1 ? 's' : ''} · les saints de ce jour</span>
+				</summary>
+				<SaintDuJour {date} {jour} />
+				{#each jour.martyrologe as m, i (i)}
+					{@const inv = invocation(m.texte)}
+					{@const la = invocationLatine(m.texte_la)?.texte ?? nomLatin(m.texte_la)}
+					<details class="eloge">
+						<summary>
+							{#if inv}<span class="invocation">{inv.texte}</span>{:else}<span class="invocation sans">{m.texte.split(/[.,]/)[0]}…</span
+								>{/if}
+							{#if la}<span class="nom-latin" lang="la">{la}</span>{/if}
+						</summary>
+						<p class="texte">{m.texte}</p>
+						{#if m.texte_la}<p class="texte" lang="la">{m.texte_la}</p>{/if}
+					</details>
+				{/each}
+				<p class="tous"><span class="rub">✠</span> {TOUS_LES_SAINTS}</p>
+				<p class="source imprime">Martyrologe romain, traduction française donnée par Divinum Officium.</p>
+			</details>
 
-		<details class="note-jour" open={!!note.v?.corps}>
-			<summary class="pc">Note du jour</summary>
-			<textarea
-				rows="3"
-				aria-label="Note du jour"
-				value={note.v?.corps ?? ''}
-				onfocus={garderLeJour}
-				onblur={(ev) => noter(ev.currentTarget.value)}
-				placeholder="Une intention, une résolution, une grâce reçue"
-			></textarea>
-		</details>
-
-		<details class="martyrologe">
-			<summary>
-				<span class="pc">Martyrologe</span>
-				<span class="etiquette">{jour.martyrologe.length} éloge{jour.martyrologe.length > 1 ? 's' : ''} · les saints de ce jour</span>
-			</summary>
-			<SaintDuJour {date} {jour} />
-			{#each jour.martyrologe as m, i (i)}
-				{@const inv = invocation(m.texte)}
-				{@const la = invocationLatine(m.texte_la)?.texte ?? nomLatin(m.texte_la)}
-				<details class="eloge">
-					<summary>
-						{#if inv}<span class="invocation">{inv.texte}</span>{:else}<span class="invocation sans">{m.texte.split(/[.,]/)[0]}…</span>{/if}
-						{#if la}<span class="nom-latin" lang="la">{la}</span>{/if}
-					</summary>
-					<p class="texte">{m.texte}</p>
-					{#if m.texte_la}<p class="texte" lang="la">{m.texte_la}</p>{/if}
-				</details>
-			{/each}
-			<p class="tous"><span class="rub">✠</span> {TOUS_LES_SAINTS}</p>
-			<p class="source imprime">Martyrologe romain, traduction française donnée par Divinum Officium.</p>
-		</details>
-
-		<div class="cul"><Ornement nom="fleuron" /></div>
+			<div class="cul"><Ornement nom="fleuron" /></div>
+		</div>
 	</main>
 {/if}
 
@@ -1192,7 +1199,7 @@
 		font: inherit;
 	}
 	/* un seul filet entre l'introït et la jaculatoire */
-	header:has(.introit) + .jaculatoire {
+	header:has(.introit) + .page-droite > .jaculatoire {
 		margin-top: 0;
 		border-top: 0;
 	}
