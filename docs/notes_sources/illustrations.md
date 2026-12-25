@@ -1,6 +1,6 @@
 # Illustrations livrées
 
-Données : `data/programme/illustrations.json`. Fichiers : `app/static/illustrations/`, recadrés et réduits, sans retouche. Peintures et
+Données : `data/programme/illustrations.json`. Fichiers : `app/static/illustrations/` (560 px) et `app/static/oeuvres/` (1200 px au plus), recadrés et réduits, sans retouche. Peintures et
 enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 
 | Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |

@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { goto } from '$app/navigation';
+	import { tick, untrack } from 'svelte';
+	import { afterNavigate, beforeNavigate, goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
@@ -15,6 +16,8 @@
 	import { heuresDe } from '#lib/programme/heures.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { avecLeNom } from '#lib/gertrude.ts';
+	import { allerA, placeLue } from '#lib/ligne-lue.ts';
+	import { garderPlace, oublierPlace, placeDe, rechargee, type Place } from '#lib/reprise.ts';
 	import { langueDuLatin, rendre } from '#lib/markup.ts';
 	import { contenuDe, minutesDUneRecitation, recitations } from '#lib/programme/bilan.ts';
 	import { cocher } from '#lib/programme/suivi.ts';
@@ -30,14 +33,16 @@
 	const id = $derived(decodeURIComponent(page.params.id ?? ''));
 	const laDate = dateDeLaPage({ priere: true });
 	const date = $derived(laDate.date);
-	const vie = journeeVivante(() => date);
+	const voir = $derived(page.url.searchParams.get('voir'));
+	const vie = journeeVivante(
+		() => date,
+		() => voir
+	);
 	const ligne = $derived(vie.jr?.lignes.find((l) => l.id === id));
 	const lecture = $derived(vie.jr?.lectures.find((l) => l.id === id));
 	// « voir » : une autre variante de la même page, prise un autre jour de la même semaine (les autres mystères du
 	// chapelet, pour dire le rosaire entier) ; la case reste celle du jour
-	const voir = $derived(page.url.searchParams.get('voir'));
-	const vue = journeeVivante(() => voir ?? date);
-	const ligneVue = $derived(voir ? vue.jr?.lignes.find((l) => l.id === id) : ligne);
+	const ligneVue = $derived(voir ? vie.jrAutre?.lignes.find((l) => l.id === id) : ligne);
 	const sections = $derived(ligneVue?.sections ?? lecture?.sections ?? []);
 	/** Les variantes de la page dans la semaine (un jour par sous-titre différent). */
 	const variantes = $derived.by(() => {
@@ -129,16 +134,82 @@
 	/** « Fait » : la ligne cochée, puis retour à la liste du jour, à cette ligne (décision du 22 nov.). */
 	async function faire(l: Ligne, f: number, n: number) {
 		const suffixe = laDate.suffixe;
+		oublierPlace(id);
+		muet = true;
 		await cocher(l, date, f, idsPratiques);
 		// décocher laisse sur la page
 		if (f < n && f + 1 >= n) await goto(`/${suffixe}#ligne-${l.id}`);
 	}
+
+	// Reprendre (reprise.ts) : la place se garde en lisant, par section et paragraphe. À une nouvelle ouverture, la page la
+	// propose en tête ; après un rechargement (mise à jour comprise) ou le bouton retour, elle s'y remet d'elle-même.
+	let main = $state<HTMLElement>();
+	const cleDe = (k: number) => `${k}:${sections[k].texte ?? sections[k].genre}`;
+	const finie = $derived(!!ligne && faites(ligne) >= recitations(ligne));
+	let gardee = $state.raw<Place | null>(null);
+	$effect(() => {
+		const [i, d] = [id, date];
+		untrack(() => (gardee = placeDe(i, d)));
+	});
+	const proposee = $derived(
+		gardee && !finie && gardee.date === date && gardee.voir === voir && sections.some((_, k) => cleDe(k) === gardee!.section)
+			? gardee
+			: null
+	);
+	let dOffice = $state(rechargee());
+	afterNavigate((n) => {
+		if (n.type === 'popstate') dOffice = true;
+	});
+	async function reprendre() {
+		const p = proposee;
+		gardee = null;
+		await tick();
+		if (p && main) allerA(main, p);
+	}
+	$effect(() => {
+		if (dOffice && proposee && main) {
+			dOffice = false;
+			reprendre();
+		}
+	});
+	/** Pratique faite : on ne garde plus rien, jusqu'à ce qu'on remonte en tête de page. */
+	let muet = false;
+	function noterLaPlace() {
+		if (!main || !vie.jr) return;
+		const lue = placeLue(main);
+		if (!lue) muet = false;
+		else if (!muet && !finie) garderPlace(id, { ...lue, date, voir, vuLe: Date.now() });
+	}
+	beforeNavigate(noterLaPlace);
+	$effect(() => {
+		if (finie) oublierPlace(id);
+	});
+	$effect(() => {
+		let minuterie: ReturnType<typeof setTimeout> | undefined;
+		const defile = () => {
+			minuterie ??= setTimeout(() => {
+				minuterie = undefined;
+				noterLaPlace();
+			}, 400);
+		};
+		const cache = () => document.visibilityState === 'hidden' && noterLaPlace();
+		window.addEventListener('scroll', defile, { passive: true });
+		window.addEventListener('pagehide', noterLaPlace);
+		document.addEventListener('visibilitychange', cache);
+		return () => {
+			clearTimeout(minuterie);
+			window.removeEventListener('scroll', defile);
+			window.removeEventListener('pagehide', noterLaPlace);
+			document.removeEventListener('visibilitychange', cache);
+		};
+	});
 	const dateFr = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 </script>
 
 <svelte:head><title>{titre || 'Pratique'} — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree">
+<!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
+<main class="page" class:entree={!!vie.jr} bind:this={main}>
 	<div class="barre-page">
 		<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 		<ModeEglise />
@@ -157,6 +228,11 @@
 					≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}
 				</p>{/if}
 			<Ornement nom="fleuron" />
+			{#if proposee}
+				<button type="button" class="reprendre" onclick={reprendre}
+					><span class="ou">Reprendre{proposee.nom ? ` à : ${proposee.nom}` : ''}</span></button
+				>
+			{/if}
 		</div>
 		<Illustration {oeuvre} attendre={false} />
 		{#if variantes.length > 1}
@@ -174,17 +250,17 @@
 			{@const s = sections[k]}
 			{@const hs = heuresDeLaSection(s)}
 			{#if s.genre === 'champ'}
-				<section class="champ">
+				<section class="champ" data-section={cleDe(k)}>
 					<h2 class="pc">{s.champ}</h2>
 					<textarea rows="3" aria-label={s.champ} value={intentions.v?.corps ?? ''} onblur={(ev) => noterIntentions(ev.currentTarget.value)}
 					></textarea>
 				</section>
 			{:else if s.genre === 'examen' && s.examen}
-				<ExamenDuJour moment={s.examen} {date} />
+				<div data-section={cleDe(k)}><ExamenDuJour moment={s.examen} {date} /></div>
 			{:else if s.genre === 'editorial'}
-				<div class="editorial lecture">{@html rendre(s.contenu ?? '')}</div>
+				<div class="editorial lecture" data-section={cleDe(k)}>{@html rendre(s.contenu ?? '')}</div>
 			{:else if s.genre === 'notice'}
-				<details class="notice">
+				<details class="notice" data-section={cleDe(k)}>
 					<summary class="pc">{titreDe(s) || 'Notice'}</summary>
 					<div class="lecture">{@html html(s)}</div>
 				</details>
@@ -192,12 +268,12 @@
 				{#if avecTitre(k) && sections.length > 1}<h2 class="titre-office">{titreDe(s)}</h2>{/if}
 				<Office corps={vie.corps(s.texte!) ?? ''} heures={hs} ligne={id} {date} coches={parId} />
 			{:else if s.depliable}
-				<details class="depliable">
+				<details class="depliable" data-section={cleDe(k)}>
 					<summary>{titreDe(s)}</summary>
 					<div class="lecture">{@html html(s)}</div>
 				</details>
 			{:else}
-				<section class="priere" class:invite={ligne && s.origine !== ligne.id}>
+				<section class="priere" class:invite={ligne && s.origine !== ligne.id} data-section={cleDe(k)}>
 					{#if avecTitre(k)}
 						<h2>
 							{titreDe(s)}
@@ -264,6 +340,15 @@
 	.variantes a[aria-current='true'] {
 		color: var(--hs-encre);
 		border-bottom-color: currentColor;
+	}
+	.reprendre {
+		margin-top: var(--hs-e4);
+		max-width: 100%;
+	}
+	.reprendre .ou {
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
 	}
 	.annotation {
 		font-style: italic;

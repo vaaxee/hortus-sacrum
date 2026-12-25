@@ -55,11 +55,14 @@
 			<span class="cherub g"><Ornement nom="cherubin" taille={18} /></span>
 			<span class="cherub d"><Ornement nom="cherubin" taille={18} /></span>
 			<div class="arche" class:nue={image === 'jour' && !!oeuvre} aria-hidden="true">
-				{#if image === 'jour' && oeuvre}<Illustration {oeuvre} legende={false} taille="100%" attendre={false} />{:else}<img
-						class="tableau"
-						src="/accueil/velazquez.jpg"
-						alt=""
-					/>{/if}
+				{#if image === 'jour' && oeuvre}<Illustration
+						{oeuvre}
+						legende={false}
+						taille="min(72vw, 21rem)"
+						attendre={false}
+						grande
+						contempler={false}
+					/>{:else}<img class="tableau" src="/accueil/velazquez.jpg" alt="" />{/if}
 			</div>
 			<div class="socle"><Ornement nom="perles" /></div>
 		</div>

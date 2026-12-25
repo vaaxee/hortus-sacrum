@@ -9,6 +9,7 @@
 	import { direction, initialiserApparence } from '#lib/apparence.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import { aNavigue, rechargee } from '#lib/reprise.ts';
 	import { amorcer } from '#lib/seed.ts';
 	import { initialiserCompte } from '#lib/sync.ts';
 	import { lireReglages, planifier } from '#lib/rappels.ts';
@@ -22,7 +23,9 @@
 	 * Mise à jour : le service worker sert d'abord la version gardée sur l'appareil (hors ligne), et la nouvelle s'installe
 	 * en arrière-plan. Quand elle prend la main, l'app se recharge d'elle-même si elle vient de s'ouvrir ou est cachée ;
 	 * sinon un bandeau propose de recharger (jamais au milieu d'une saisie). À chaque retour sur l'app, on vérifie.
+	 * Le rechargement garde la place : `rendreLaPlace` ; une page de prière la retrouve en plus au paragraphe près (reprise.ts).
 	 */
+	const enSaisie = () => document.activeElement?.matches('textarea, input:not([type=checkbox], [type=radio]), select') ?? false;
 	function suivreLesMisesAJour() {
 		if (!('serviceWorker' in navigator)) return;
 		const ouverture = Date.now();
@@ -31,7 +34,7 @@
 		navigator.serviceWorker.addEventListener('controllerchange', () => {
 			if (!avaitUneVersion || fait) return;
 			fait = true;
-			if (Date.now() - ouverture < 20_000 || document.visibilityState === 'hidden') location.reload();
+			if (!enSaisie() && (Date.now() - ouverture < 20_000 || document.visibilityState === 'hidden')) location.reload();
 			else nouvelleVersion = true;
 		});
 		const verifier = () =>
@@ -45,7 +48,42 @@
 		if (navigator.onLine) verifier();
 	}
 
+	const PLACE = 'place-page';
+	function garderLaPlace() {
+		try {
+			sessionStorage.setItem(PLACE, JSON.stringify({ chemin: location.pathname + location.search, y: window.scrollY }));
+		} catch {
+			/* stockage indisponible */
+		}
+	}
+	/** Après un rechargement, la hauteur d'avant, dès que la page est assez longue ; un geste, et on laisse faire. */
+	function rendreLaPlace() {
+		if (!rechargee()) return;
+		let x: { chemin: string; y: number } | null = null;
+		try {
+			x = JSON.parse(sessionStorage.getItem(PLACE) ?? 'null');
+		} catch {
+			/* rien de gardé */
+		}
+		if (!x?.y || x.chemin !== location.pathname + location.search) return;
+		const y = x.y;
+		const fin = new AbortController();
+		const arreter = () => {
+			clearInterval(minuterie);
+			fin.abort();
+		};
+		const limite = Date.now() + 8000;
+		const minuterie = setInterval(() => {
+			const assezLongue = document.documentElement.scrollHeight - window.innerHeight >= y;
+			if (assezLongue) window.scrollTo(0, y);
+			if (assezLongue || !rechargee() || Date.now() > limite) arreter();
+		}, 100);
+		for (const g of ['wheel', 'touchstart', 'pointerdown', 'keydown'])
+			window.addEventListener(g, arreter, { signal: fin.signal, passive: true });
+	}
+
 	beforeNavigate((n) => {
+		if (n.to) aNavigue();
 		if (n.to) jourCourant.partir(n.to.url.searchParams, n.type === 'popstate');
 	});
 	onMount(() => jourCourant.suivre());
@@ -77,6 +115,7 @@
 			console.error(e);
 		}
 		pret = true;
+		rendreLaPlace();
 	});
 
 	const onglets = [
@@ -90,6 +129,8 @@
 	const profilActif = $derived(['/reglages', '/profil', '/historique', '/fetes', '/imprimer'].some((h) => page.url.pathname.startsWith(h)));
 	const actif = (href: string) => (href === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(href));
 </script>
+
+<svelte:window onpagehide={garderLaPlace} />
 
 <div class="hs">
 	<!-- bandeau du haut, sous la zone de l'encoche ; propre à chaque direction artistique -->

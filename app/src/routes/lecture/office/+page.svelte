@@ -12,6 +12,7 @@
 	import { heuresDe } from '#lib/programme/heures.ts';
 	import { heuresDeLaLecture } from '#lib/programme/lectures.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
+	import { choixGarde, garderChoix } from '#lib/reprise.ts';
 	import type { Coche } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 
@@ -47,8 +48,9 @@
 		{ cle: 'parvum', nom: 'Officium parvum' }
 	] as const;
 	type Cle = (typeof BREVIAIRES)[number]['cle'];
-	const demande = page.url.searchParams.get('breviaire');
+	const demande = choixGarde('breviaire') ?? page.url.searchParams.get('breviaire');
 	let breviaire = $state<Cle>(BREVIAIRES.find((b) => b.cle === demande)?.cle ?? 'sacre-coeur');
+	$effect(() => garderChoix('breviaire', breviaire));
 	let parvum = $state<DonneesParvum | null | undefined>();
 	$effect(() => {
 		if (breviaire === 'parvum' && parvum === undefined) chargerParvum().then((d) => (parvum = d));

@@ -26,7 +26,8 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 		!f.includes('/essai/') &&
 		!f.startsWith('/data/recueils/') &&
 		!f.startsWith('/data/office/breviaire/') &&
-		!f.startsWith('/illustrations/')
+		!f.startsWith('/illustrations/') &&
+		!f.startsWith('/oeuvres/')
 );
 // Ces mêmes fichiers (~39 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
 // lancement avec réseau, puis à chaque ouverture : seuls les fichiers manquants sont pris) : sur un appareil sans
@@ -34,6 +35,8 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 const D_AVANCE = assets
 	.map((f) => '/' + String(f.path).replace(/^\//, ''))
 	.filter((f) => f.startsWith('/data/recueils/') || f.startsWith('/data/office/breviaire/') || f.startsWith('/illustrations/'));
+// Les mêmes illustrations en grand ne sont pas prises d'avance : gardées une fois vues, et remplacées sans réseau par la petite.
+const IMAGES = new Set(assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => /^\/(illustrations|oeuvres)\//.test(f)));
 const A_LA_DEMANDE = (url: URL) => url.origin === sw.location.origin && url.pathname.startsWith('/data/');
 
 /** Le réseau, mais pas plus de `ms` : un réseau lent ou absent ne doit jamais bloquer la prière. */
@@ -52,7 +55,7 @@ async function toutGarder() {
 	// les illustrations qui ne sont plus livrées, et les polices prises autrefois chez Google, sont effacées de l'appareil
 	for (const r of await donnees.keys()) {
 		const { hostname, pathname } = new URL(r.url);
-		if (/^fonts\.g(oogleapis|static)\.com$/.test(hostname) || (pathname.startsWith('/illustrations/') && !D_AVANCE.includes(pathname)))
+		if (/^fonts\.g(oogleapis|static)\.com$/.test(hostname) || (/^\/(illustrations|oeuvres)\//.test(pathname) && !IMAGES.has(pathname)))
 			await donnees.delete(r);
 	}
 	for (const f of D_AVANCE) {
@@ -143,13 +146,22 @@ sw.addEventListener('fetch', (e) => {
 				if (enCache) return enCache;
 			}
 			// illustrations : le cache d'abord, sans les redemander (une image refaite change de nom)
-			if (url.origin === sw.location.origin && url.pathname.startsWith('/illustrations/')) {
+			if (url.origin === sw.location.origin && /^\/(illustrations|oeuvres)\//.test(url.pathname)) {
 				const donnees = await caches.open(DONNEES);
 				const garde = await donnees.match(url.pathname);
 				if (garde) return garde;
-				const rep = await fetch(req);
-				if (rep.ok) e.waitUntil(donnees.put(url.pathname, rep.clone()));
-				return rep;
+				// une grande image que le réseau ne donne pas vite : la petite, si l'appareil l'a
+				const petite = url.pathname.startsWith('/oeuvres/')
+					? await donnees.match(url.pathname.replace('/oeuvres/', '/illustrations/'))
+					: undefined;
+				const frais = fetch(req).then((rep) => {
+					if (rep.ok) e.waitUntil(donnees.put(url.pathname, rep.clone()));
+					return rep;
+				});
+				if (!petite) return frais;
+				e.waitUntil(frais.catch(() => undefined));
+				const attente = new Promise<Response>((r) => setTimeout(() => r(petite), 4000));
+				return Promise.race([frais.then((rep) => (rep.ok ? rep : petite)).catch(() => petite), attente]);
 			}
 			// données lues à la demande et polices : le cache s'il les a (rafraîchi en arrière-plan), sinon le réseau
 			if (A_LA_DEMANDE(url)) {
