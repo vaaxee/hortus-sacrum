@@ -671,3 +671,137 @@ body {
 :root[data-eglise] .hs .contenu {
 	padding-bottom: calc(var(--hs-e6) + env(safe-area-inset-bottom));
 }
+
+/* ---- le livre ouvert : deux pages dès 1000 px, à l'écran, hors du mode église ----
+   L'ordre du document ne change pas : ce qui ouvre la page est à gauche, ce qu'on prie est à droite. La fenêtre défile
+   comme avant (un seul défilement) ; la page de gauche reste en vue. Plus haute que l'écran, elle défile jusqu'à son
+   pied, puis s'arrête (collée par le bas, `min-height` la garde en haut quand elle est courte). */
+@media screen and (min-width: 1000px) and (min-height: 560px) {
+	:root:not([data-eglise]) .hs .livre {
+		--pli: clamp(22px, 3.6vw, 60px);
+		display: grid;
+		grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+		column-gap: calc(2 * var(--pli));
+		max-width: calc(62rem + 2 * var(--pli));
+		padding-top: 0;
+	}
+	:root:not([data-eglise]) .hs .livre > .page-gauche {
+		position: sticky;
+		bottom: 0;
+		align-self: end;
+		box-sizing: border-box;
+		min-height: 100dvh;
+		padding-block: var(--hs-e4);
+	}
+	:root:not([data-eglise]) .hs .livre > .page-droite {
+		position: relative;
+		min-width: 0;
+		min-height: 100dvh;
+		box-sizing: border-box;
+		padding-top: var(--hs-e6);
+	}
+	/* le pli : un double filet, d'or puis de pierre, comme au dos de la reliure */
+	:root:not([data-eglise]) .hs .livre > .page-droite::before {
+		content: '';
+		position: absolute;
+		inset: 0 auto 0 calc(-1 * var(--pli) - 2px);
+		width: 3px;
+		border-inline: var(--hs-cheveu) solid;
+		border-color: var(--hs-or-trait) var(--hs-filet);
+	}
+	/* l'œuvre prend la page de gauche, dans la hauteur de l'écran */
+	:root:not([data-eglise]) .hs .page-gauche .illustration:not(.large, .arche *) {
+		width: min(100%, 24rem, calc((100dvh - 24rem) * 0.75));
+		min-width: 12rem;
+	}
+	:root:not([data-eglise]) .hs .page-gauche .illustration.large:not(.arche *) {
+		width: 100%;
+	}
+	:root:not([data-eglise]) .hs .page-gauche .tete-page {
+		margin-bottom: var(--hs-e4);
+		gap: var(--hs-e2);
+	}
+	:root:not([data-eglise]) .hs .page-gauche > header:not(.jour) {
+		margin-block: var(--hs-e3);
+	}
+	/* la source, en marge d'une page seule, passe sous le texte de la page de droite */
+	:root:not([data-eglise]) .hs .page-droite :is(.page, .marge) {
+		display: block;
+		max-width: none;
+		padding: 0;
+	}
+	:root:not([data-eglise]) .hs .page-droite .marge {
+		position: static;
+		margin-top: var(--hs-e5);
+	}
+	:root:not([data-eglise]) .hs .page-droite > :first-child {
+		margin-top: 0;
+	}
+	/* Aujourd'hui : l'arche se mesure à la hauteur de l'écran */
+	:root:not([data-eglise]) .hs .page-gauche .arche {
+		max-width: min(26rem, max(19rem, calc(100dvh - 26rem)));
+	}
+	:root:not([data-eglise]) .hs .page-gauche .cartes {
+		margin-top: var(--hs-e3);
+	}
+	:root:not([data-eglise]) .hs .livre .page-droite > .priere:first-child,
+	:root:not([data-eglise]) .hs .livre .page-droite > .partie:first-child {
+		margin-top: 0;
+		border-top: 0;
+	}
+	/* une prière latine, le Bréviaire et ses psaumes en français : le latin sur la page de gauche, le français à droite,
+	   verset contre verset, le pli entre les deux */
+	:root:not([data-eglise]) .hs .regard {
+		--pli: clamp(28px, 3.4vw, 56px);
+		max-width: 66rem;
+	}
+	:root:not([data-eglise]) .hs .regard .strophe {
+		position: relative;
+		grid-template-columns: 1fr 1fr;
+		gap: calc(2 * var(--pli));
+	}
+	/* le pli ne passe qu'entre les deux langues ; il court d'une strophe à la suivante */
+	:root:not([data-eglise]) .hs .regard .strophe:has(.la)::after {
+		content: '';
+		position: absolute;
+		inset: 0 auto 0 calc(50% - 1.5px);
+		width: 3px;
+		border-inline: var(--hs-cheveu) solid;
+		border-color: var(--hs-or-trait) var(--hs-filet);
+	}
+	:root:not([data-eglise]) .hs .regard .strophe:has(+ .strophe)::after {
+		bottom: calc(-1 * var(--hs-ligne));
+	}
+	:root:not([data-eglise]) .hs .regard .office .strophe:has(+ .strophe)::after {
+		bottom: calc(-1 * var(--hs-e2));
+	}
+	/* l'office : les psaumes sur les deux pages, le latin seul au milieu */
+	:root:not([data-eglise]) .hs .regard .office .lecture {
+		max-width: none;
+	}
+	:root:not([data-eglise]) .hs .regard .office .lecture > :not(.psaume, .strophe) {
+		max-width: var(--hs-mesure);
+		margin-inline: auto;
+	}
+	:root:not([data-eglise]) .hs .regard .strophe :is(.la, .la p) {
+		color: var(--hs-encre);
+		text-align: left;
+	}
+	:root:not([data-eglise]) .hs .regard .strophe .fr {
+		border-left: 0;
+		padding-left: 0;
+	}
+	:root:not([data-eglise]) .hs .regard .strophe .lecture {
+		max-width: none;
+		margin-inline: 0;
+	}
+}
+/* l'œuvre que seule la page de gauche a la place de montrer (office) */
+.hs .au-livre {
+	display: none;
+}
+@media screen and (min-width: 1000px) and (min-height: 560px) {
+	:root:not([data-eglise]) .hs .livre .au-livre {
+		display: block;
+	}
+}

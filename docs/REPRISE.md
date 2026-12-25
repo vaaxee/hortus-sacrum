@@ -273,3 +273,10 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     livré porte la formule de la concession, ou une formule qu'elle admet (`formule_originale` dans `indulgences.json`). Ajoutés :
     prière du matin (Credo latin et trois actes, 14 ans), oraison à saint Gabriel (3 ans). Les textes livrés en français seul restent
     hors du compte : `docs/audits/COMPTEUR_INDULGENCES_2026-12-24.md`.
+18. **Le livre ouvert sur ordinateur et tablette couchée : fait (25 déc., branche `claude/livre-ouvert`).** Décision du 25 déc. :
+    à gauche l'arche ou l'œuvre, à droite la liste ou le texte ; pour une prière bilingue, le latin à gauche et le français à droite.
+    Dès 1000 px : Aujourd'hui, pratiques, office, méditation, page du saint (`DESIGN.md` › Layout). Appariement des deux langues à
+    l'affichage seulement, `app/src/lib/regard.ts` (tests sur tous les textes bilingues) : 102 sur 104 en regard. Les deux autres
+    donnent le latin entier, puis le français : `lefebvre1870:priere-sainte-gertrude-ave-candidum` (la strophe « Maria Mater
+    gratiæ » n'a pas de français dans nos données) et `thesaurisons:trois-gloria-privileges-de-marie` (le latin est la
+    concession, non la prière).
