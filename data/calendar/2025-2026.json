@@ -5325,11 +5325,11 @@
   "date": "2026-01-31",
   "jour": "samedi",
   "temps": "Temps après l’Épiphanie",
-  "office": "4e dimanche après l’Épiphanie",
+  "office": "4e dimanche après l’Épiphanie (anticipé au samedi)",
   "rang": "dim.",
   "couleur": "vert",
   "commemoraisons": [],
-  "temporal": "4e dimanche après l’Épiphanie",
+  "temporal": "4e dimanche après l’Épiphanie (anticipé au samedi)",
   "tempora": "Epi3-6",
   "est_fete_sanctorale": false,
   "propre": null,
@@ -6541,34 +6541,19 @@
   "date": "2026-02-14",
   "jour": "samedi",
   "temps": "Temps de la Septuagésime",
-  "office": "S. Valentin, Prêtre et Martyr",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Valentin, Prêtre et Martyr"
+  ],
   "temporal": "Férie",
   "tempora": "Quadp2-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/02-14",
-  "introit_incipit": "In virtúte tua",
-  "introit": {
-   "la": [
-    "!Ps 20:2-3",
-    "v. In virtúte tua, Dómine, lætábitur justus: et super salutáre tuum exsultábit veheménter: desidérium ánimæ ejus tribuísti ei.",
-    "!Ps 20:4",
-    "Quóniam prævenísti eum in benedictiónibus dulcédinis: posuísti in cápite ejus corónam de lápide pretióso.",
-    "&Gloria",
-    "v. In virtúte tua, Dómine, lætábitur justus: et super salutáre tuum exsultábit veheménter: desidérium ánimæ ejus tribuísti ei."
-   ],
-   "fr": [
-    "!Ps 20:2-3.",
-    "v. Le juste se réjouit de votre protection, Seigneur, et votre secours le remplit d’allégresse ; vous lui avez accordé le désir de son âme.",
-    "!Ps 20:4",
-    "Parce que vous l’avez prévenu de bénédic­tions de choix ; vous avez posé sur sa tête une couronne de pierres précieuses.",
-    "&Gloria",
-    "v. Le juste se réjouit de votre protection, Seigneur, et votre secours le remplit d’allégresse ; vous lui avez accordé le désir de son âme."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Quadp2-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -12709,9 +12694,7 @@
   "office": "S. Marc, Évangéliste",
   "rang": "2e cl.",
   "couleur": "rouge",
-  "commemoraisons": [
-   "Quatrième jour dans l’octave de S. Joseph"
-  ],
+  "commemoraisons": [],
   "temporal": "Quatrième jour dans l’octave de S. Joseph",
   "tempora": "Pasc2-6",
   "est_fete_sanctorale": true,
@@ -17887,34 +17870,19 @@
   "date": "2026-06-20",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Silvère, Pape et Martyr",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Silvère, Pape et Martyr"
+  ],
   "temporal": "Férie",
   "tempora": "Pent03-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/06-20",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
-  "introit": {
-   "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
-    "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
-   ],
-   "fr": [
-    "!Eccli 45:30.",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)",
-    "!Ps 131:1.",
-    "Souvenez-vous, ô Seigneur, de David et de toute sa douceur.",
-    "&Gloria",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)"
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent03-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -19688,34 +19656,19 @@
   "date": "2026-07-11",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Pie Ier, Pape et Martyr",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Pie Ier, Pape et Martyr"
+  ],
   "temporal": "Férie",
   "tempora": "Pent06-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/07-11",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
-  "introit": {
-   "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
-    "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
-   ],
-   "fr": [
-    "!Eccli 45:30.",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)",
-    "!Ps 131:1.",
-    "Souvenez-vous, ô Seigneur, de David et de toute sa douceur.",
-    "&Gloria",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)"
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent06-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -26994,34 +26947,19 @@
   "date": "2026-09-26",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Cyprien et Ste Justine, Martyrs",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Cyprien et Ste Justine, Martyrs"
+  ],
   "temporal": "Férie",
   "tempora": "Pent17-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/09-26",
-  "introit_incipit": "Salus autem justórum a Dómino",
-  "introit": {
-   "la": [
-    "!Ps 36:39",
-    "v. Salus autem justórum a Dómino: et protéctor eórum est in témpore tribulatiónis.",
-    "!Ps 36:1",
-    "Noli æmulári in malignántibus: neque zeláveris faciéntes iniquitátem.",
-    "&Gloria",
-    "v. Salus autem justórum a Dómino: et protéctor eórum est in témpore tribulatiónis."
-   ],
-   "fr": [
-    "!Ps 36:39",
-    "v. Le salut des justes vient du Seigneur : il est leur protecteur au temps de la tribulation.",
-    "!Ps 36:1",
-    "Ne porte pas envie aux méchants, ne sois pas jaloux de ceux qui commettent l’iniquité.",
-    "&Gloria",
-    "v. Le salut des justes vient du Seigneur : il est leur protecteur au temps de la tribulation."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent17-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,

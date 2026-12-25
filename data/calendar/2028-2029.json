@@ -1813,7 +1813,9 @@
   "office": "Vigile de la Nativité de Notre-Seigneur",
   "rang": "vigile 1re cl.",
   "couleur": "violet",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "4e dimanche de l’Avent"
+  ],
   "temporal": "4e dimanche de l’Avent",
   "tempora": "Adv4-0",
   "est_fete_sanctorale": true,
@@ -2353,7 +2355,10 @@
   "office": "Dimanche dans l’octave de Noël",
   "rang": "dim.",
   "couleur": "blanc",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "S. Sylvestre, Pape et Confesseur",
+   "Octave de Noël"
+  ],
   "temporal": "Dimanche dans l’octave de Noël",
   "tempora": null,
   "est_fete_sanctorale": false,
@@ -3012,7 +3017,9 @@
   "office": "Sainte Famille de Jésus, Marie et Joseph",
   "rang": "dbl maj.",
   "couleur": "blanc",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "2e jour dans l’octave de l’Épiphanie"
+  ],
   "temporal": "Sainte Famille de Jésus, Marie et Joseph",
   "tempora": "Epi1-0",
   "est_fete_sanctorale": false,
@@ -5287,34 +5294,19 @@
   "date": "2029-02-03",
   "jour": "samedi",
   "temps": "Temps de la Septuagésime",
-  "office": "S. Blaise, Évêque et Martyr",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Blaise, Évêque et Martyr"
+  ],
   "temporal": "Férie",
   "tempora": "Quadp1-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/02-03",
-  "introit_incipit": "Sacerdótes Dei",
-  "introit": {
-   "la": [
-    "!Dan 3:84; 3:87",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum.",
-    "!Dan 3:57",
-    "Benedícite, ómnia ópera Dómini, Dómino: laudáte et superexaltáte eum in sǽcula.",
-    "&Gloria",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum."
-   ],
-   "fr": [
-    "!Dan 3:84; 3:87",
-    "v. Prêtres de Dieu, bénissez le Seigneur ; saints et hum­bles de cœur, louez Dieu.",
-    "!Dan 3:57",
-    "Bénissez le Seigneur, toutes les œu­vres du Seigneur ; louez-le et exaltez-le à jamais.",
-    "&Gloria",
-    "v. Prêtres de Dieu, bénissez le Seigneur ; saints et hum­bles de cœur, louez Dieu."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Quadp1-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -20314,34 +20306,19 @@
   "date": "2029-07-21",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "Ste Praxède, Vierge",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
   "couleur": "blanc",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "Ste Praxède, Vierge"
+  ],
   "temporal": "Férie",
   "tempora": "Pent08-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/07-21",
-  "introit_incipit": "Loquébar de testimóniis tuis in…",
-  "introit": {
-   "la": [
-    "!Ps 118:46-47",
-    "v. Loquébar de testimóniis tuis in conspéctu regum, et non confundébar: et meditábar in mandátis tuis, quæ diléxi nimis. (Allelúja, allelúja.)",
-    "!Ps 118:1",
-    "Beáti immaculáti in via: qui ámbulant in lege Dómini.",
-    "&Gloria",
-    "v. Loquébar de testimóniis tuis in conspéctu regum, et non confundébar: et meditábar in mandátis tuis, quæ diléxi nimis. (Allelúja, allelúja.)"
-   ],
-   "fr": [
-    "!Ps 44:8",
-    "v. Vous avez aimé la justice et haï l’iniquité, aussi le Seigneur votre Dieu vous a-t-il consacrée par l’onction de l’huile d’allégresse plus que vos compagnes. (Alléluia, alléluia.)",
-    "!Ps 44:2",
-    "De mon cœur jaillit un beau poème, je dis mes œuvres au Roi.",
-    "&Gloria",
-    "v. Vous avez aimé la justice et haï l’iniquité, aussi le Seigneur votre Dieu vous a-t-il consacrée par l’onction de l’huile d’allégresse plus que vos compagnes. (Alléluia, alléluia.)"
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent08-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -22193,34 +22170,19 @@
   "date": "2029-08-11",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Tiburce et Ste Suzanne, Vierge, Martyrs",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Tiburce et Ste Suzanne, Vierge, Martyrs"
+  ],
   "temporal": "Férie",
   "tempora": "Pent11-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/08-11",
-  "introit_incipit": "Salus autem justórum a Dómino",
-  "introit": {
-   "la": [
-    "!Ps 36:39",
-    "v. Salus autem justórum a Dómino: et protéctor eórum est in témpore tribulatiónis.",
-    "!Ps 36:1",
-    "Noli æmulári in malignántibus: neque zeláveris faciéntes iniquitátem.",
-    "&Gloria",
-    "v. Salus autem justórum a Dómino: et protéctor eórum est in témpore tribulatiónis."
-   ],
-   "fr": [
-    "!Ps 36:39",
-    "v. Le salut des justes vient du Seigneur : il est leur protecteur au temps de la tribulation.",
-    "!Ps 36:1",
-    "Ne porte pas envie aux méchants, ne sois pas jaloux de ceux qui commettent l’iniquité.",
-    "&Gloria",
-    "v. Le salut des justes vient du Seigneur : il est leur protecteur au temps de la tribulation."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent11-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -24263,36 +24225,20 @@
   "date": "2029-09-01",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Gilles, Abbé",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
   "couleur": "blanc",
   "commemoraisons": [
+   "S. Gilles, Abbé",
    "Les Douze Saints Frères Martyrs"
   ],
   "temporal": "Férie",
   "tempora": "Pent14-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/09-01",
-  "introit_incipit": "Os justi meditábitur sapiéntiam",
-  "introit": {
-   "la": [
-    "!Ps 36:30-31",
-    "v. Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium: lex Dei ejus in corde ipsíus. (Allelúja, allelúja.)",
-    "!Ps 36:1",
-    "Noli æmulári in malignántibus: neque zeláveris faciéntes iniquitátem.",
-    "&Gloria",
-    "v. Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium: lex Dei ejus in corde ipsíus. (Allelúja, allelúja.)"
-   ],
-   "fr": [
-    "!Ps 36:30-31",
-    "v. La bouche du juste méditera la sagesse et sa langue annoncera l’équité ; la loi de Dieu est dans son cœur. (Alléluia, alléluia.)",
-    "!Ps 36:1",
-    "Ne porte pas envie au méchant et ne sois pas jaloux de ceux qui commettent l’iniquité.",
-    "&Gloria",
-    "v. La bouche du juste méditera la sagesse et sa langue annoncera l’équité ; la loi de Dieu est dans son cœur. (Alléluia, alléluia.)"
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent14-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -31593,38 +31539,38 @@
   "date": "2029-11-18",
   "jour": "dimanche",
   "temps": "Temps après la Pentecôte",
-  "office": "6e dimanche après l’Épiphanie (repris après la Pentecôte)",
-  "rang": "dim.",
-  "couleur": "vert",
+  "office": "Dédicace des Basiliques des Ss. Pierre et Paul",
+  "rang": "dbl maj.",
+  "couleur": "blanc",
   "commemoraisons": [
-   "Dédicace des Basiliques des Ss. Pierre et Paul"
+   "6e dimanche après l’Épiphanie (repris après la Pentecôte)"
   ],
   "temporal": "6e dimanche après l’Épiphanie (repris après la Pentecôte)",
   "tempora": "Epi6-0",
-  "est_fete_sanctorale": false,
+  "est_fete_sanctorale": true,
   "propre": null,
-  "fichier_divinum_officium": "Tempora/Epi6-0",
-  "introit_incipit": "Adoráte Deum",
+  "fichier_divinum_officium": "Sancti/11-18",
+  "introit_incipit": "Terríbilis est locus iste",
   "introit": {
    "la": [
-    "!Ps 96:7-8",
-    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ.",
-    "!Ps 96:1",
-    "Dóminus regnávit, exsúltet terra: læténtur ínsulæ multæ.",
+    "!Gen 28:17",
+    "v. Terríbilis est locus iste: hic domus Dei est et porta cœli: et vocábitur aula Dei. (Allelúja, allelúja.)",
+    "!Ps 83:2-3",
+    "Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini.",
     "&Gloria",
-    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ."
+    "v. Terríbilis est locus iste: hic domus Dei est et porta cœli: et vocábitur aula Dei. (Allelúja, allelúja.)"
    ],
    "fr": [
-    "!Ps 96:7-8",
-    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse.",
-    "!Ps 96:1",
-    "Le Seigneur règne, exulte la terre ; que se réjouissent les îles nombreuses.",
+    "!Gn 28:17",
+    "v. Que ce lieu est redoutable ! C’est ici la maison de Dieu et la porte du Ciel ; et on l’appellera la demeure de Dieu. (Alléluia, alléluia)",
+    "!Ps 83:2-3",
+    "Que vos demeures sont aimables, Dieu des armées ! Mon âme languit, défaillante, après les parvis du Seigneur.",
     "&Gloria",
-    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse."
+    "v. Que ce lieu est redoutable ! C’est ici la maison de Dieu et la porte du Ciel ; et on l’appellera la demeure de Dieu. (Alléluia, alléluia)"
    ]
   },
   "station": null,
-  "notice_martyrologe": null,
+  "notice_martyrologe": "À Rome, la Dédicace des Basiliques de Saint Pierre et de Saint Paul, Apôtres. La première, ayant été reconstruite et agrandie, fut solennellement consacrée en ce jour par le souverain Pontife Urbain VIII. […]",
   "jeune_abstinence": null,
   "devotions": [
    {

@@ -2415,11 +2415,14 @@
   "date": "2030-12-29",
   "jour": "dimanche",
   "temps": "Temps de Noël",
-  "office": "Dimanche dans l’octave de la Nativité",
+  "office": "Dimanche dans l’octave de Noël",
   "rang": "dim.",
   "couleur": "blanc",
-  "commemoraisons": [],
-  "temporal": "Dimanche dans l’octave de la Nativité",
+  "commemoraisons": [
+   "S. Thomas, Évêque et Martyr",
+   "Octave de Noël"
+  ],
+  "temporal": "Dimanche dans l’octave de Noël",
   "tempora": null,
   "est_fete_sanctorale": false,
   "propre": null,
@@ -3075,7 +3078,10 @@
   "office": "Très Saint Nom de Jésus",
   "rang": "2e cl.",
   "couleur": "blanc",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "Vigile de l’Épiphanie",
+   "S. Télesphore, Pape et Martyr"
+  ],
   "temporal": "Très Saint Nom de Jésus",
   "tempora": null,
   "est_fete_sanctorale": false,
@@ -5931,11 +5937,11 @@
   "date": "2031-02-08",
   "jour": "samedi",
   "temps": "Temps après l’Épiphanie",
-  "office": "5e dimanche après l’Épiphanie",
+  "office": "5e dimanche après l’Épiphanie (anticipé au samedi)",
   "rang": "dim.",
   "couleur": "vert",
   "commemoraisons": [],
-  "temporal": "5e dimanche après l’Épiphanie",
+  "temporal": "5e dimanche après l’Épiphanie (anticipé au samedi)",
   "tempora": "Epi4-6",
   "est_fete_sanctorale": false,
   "propre": null,
@@ -6554,34 +6560,19 @@
   "date": "2031-02-15",
   "jour": "samedi",
   "temps": "Temps de la Septuagésime",
-  "office": "Ss. Faustin et Jovite, Martyrs",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "Ss. Faustin et Jovite, Martyrs"
+  ],
   "temporal": "Férie",
   "tempora": "Quadp1-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/02-15",
-  "introit_incipit": "Salus autem justórum a Dómino",
-  "introit": {
-   "la": [
-    "!Ps 36:39",
-    "v. Salus autem justórum a Dómino: et protéctor eórum est in témpore tribulatiónis.",
-    "!Ps 36:1",
-    "Noli æmulári in malignántibus: neque zeláveris faciéntes iniquitátem.",
-    "&Gloria",
-    "v. Salus autem justórum a Dómino: et protéctor eórum est in témpore tribulatiónis."
-   ],
-   "fr": [
-    "!Ps 36:39",
-    "v. Le salut des justes vient du Seigneur : il est leur protecteur au temps de la tribulation.",
-    "!Ps 36:1",
-    "Ne porte pas envie aux méchants, ne sois pas jaloux de ceux qui commettent l’iniquité.",
-    "&Gloria",
-    "v. Le salut des justes vient du Seigneur : il est leur protecteur au temps de la tribulation."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Quadp1-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -13199,9 +13190,7 @@
   "office": "Ss. Philippe et Jacques, Apôtres",
   "rang": "2e cl.",
   "couleur": "rouge",
-  "commemoraisons": [
-   "Deuxième jour dans l’octave de S. Joseph"
-  ],
+  "commemoraisons": [],
   "temporal": "Deuxième jour dans l’octave de S. Joseph",
   "tempora": "Pasc2-4",
   "est_fete_sanctorale": true,
@@ -13388,7 +13377,6 @@
   "rang": "2e cl.",
   "couleur": "rouge",
   "commemoraisons": [
-   "Quatrième jour dans l’octave de S. Joseph",
    "Ss. Alexandre I, Pape, Évence et Théodule, Martyrs, et Juvénal, Évêque et Confesseur"
   ],
   "temporal": "Quatrième jour dans l’octave de S. Joseph",
@@ -22340,38 +22328,38 @@
   "date": "2031-08-10",
   "jour": "dimanche",
   "temps": "Temps après la Pentecôte",
-  "office": "10e dimanche après la Pentecôte",
-  "rang": "dim.",
-  "couleur": "vert",
+  "office": "S. Laurent, Martyr",
+  "rang": "2e cl.",
+  "couleur": "rouge",
   "commemoraisons": [
-   "S. Laurent, Martyr"
+   "10e dimanche après la Pentecôte"
   ],
   "temporal": "10e dimanche après la Pentecôte",
   "tempora": "Pent10-0",
-  "est_fete_sanctorale": false,
+  "est_fete_sanctorale": true,
   "propre": null,
-  "fichier_divinum_officium": "Tempora/Pent10-0",
-  "introit_incipit": "Dum clamárem ad Dóminum",
+  "fichier_divinum_officium": "Sancti/08-10",
+  "introit_incipit": "Conféssio et pulchritúdo in conspéctu…",
   "introit": {
    "la": [
-    "!Ps 54:17-20; 54:23",
-    "v. Dum clamárem ad Dóminum, exaudívit vocem meam, ab his, qui appropínquant mihi: et humiliávit eos, qui est ante sǽcula et manet in ætérnum: jacta cogitátum tuum in Dómino, et ipse te enútriet.",
-    "!Ps 54:2-3",
-    "Exáudi, Deus, oratiónem meam, et ne despéxeris deprecatiónem meam: inténde mihi et exáudi me.",
+    "!Ps 95:6",
+    "v. Conféssio et pulchritúdo in conspéctu ejus: sánctitas et magnificéntia in sanctificatióne ejus.",
+    "!Ps 95:1",
+    "Cantáte Dómino cánticum novum: cantáte Dómino, omnis terra.",
     "&Gloria",
-    "v. Dum clamárem ad Dóminum, exaudívit vocem meam, ab his, qui appropínquant mihi: et humiliávit eos, qui est ante sǽcula et manet in ætérnum: jacta cogitátum tuum in Dómino, et ipse te enútriet."
+    "v. Conféssio et pulchritúdo in conspéctu ejus: sánctitas et magnificéntia in sanctificatióne ejus."
    ],
    "fr": [
-    "!Ps 54:17; 54:18; 54:20; 54:23",
-    "v. Tandis que je criais vers le Seigneur, il exauça ma voix contre ceux qui s'approchent de moi ; et il les a humiliés, lui qui est avant les siècles et demeure à jamais. Jette ton souci dans le Seigneur, et lui-même te nourrira.",
-    "!Ps 54:2",
-    "Exaucez, Seigneur, ma prière, et ne méprisez point ma supplication ; faites attention à moi et exaucez-moi.",
+    "!Ps 95:6",
+    "v. La louange et la beauté sont en sa présence : la sainteté et la magnificence dans le lieu de sa sanctification.",
+    "!Ps 95:1",
+    "Chantez au Seigneur un cantique nouveau : chantez au Seigneur, toute la terre.",
     "&Gloria",
-    "v. Tandis que je criais vers le Seigneur, il exauça ma voix contre ceux qui s'approchent de moi ; et il les a humiliés, lui qui est avant les siècles et demeure à jamais. Jette ton souci dans le Seigneur, et lui-même te nourrira."
+    "v. La louange et la beauté sont en sa présence : la sainteté et la magnificence dans le lieu de sa sanctification."
    ]
   },
   "station": null,
-  "notice_martyrologe": null,
+  "notice_martyrologe": "À Rome, sur la voie Tiburtine, l’anniversaire du bienheureux Laurent, Archidiacre. […]",
   "jeune_abstinence": null,
   "devotions": [
    {
@@ -25748,38 +25736,38 @@
   "date": "2031-09-14",
   "jour": "dimanche",
   "temps": "Temps après la Pentecôte",
-  "office": "15e dimanche après la Pentecôte",
-  "rang": "dim.",
-  "couleur": "vert",
+  "office": "Exaltation de la Sainte Croix",
+  "rang": "dbl maj.",
+  "couleur": "rouge",
   "commemoraisons": [
-   "Exaltation de la Sainte Croix"
+   "15e dimanche après la Pentecôte"
   ],
   "temporal": "15e dimanche après la Pentecôte",
   "tempora": "Pent15-0",
-  "est_fete_sanctorale": false,
+  "est_fete_sanctorale": true,
   "propre": null,
-  "fichier_divinum_officium": "Tempora/Pent15-0",
-  "introit_incipit": "Inclína, Dómine",
+  "fichier_divinum_officium": "Sancti/09-14",
+  "introit_incipit": "Nos autem gloriári opórtet in…",
   "introit": {
    "la": [
-    "!Ps 85:1; 85:2-3",
-    "v. Inclína, Dómine, aurem tuam ad me, et exáudi me: salvum fac servum tuum, Deus meus, sperántem in te: miserére mihi, Dómine, quóniam ad te clamávi tota die.",
-    "!Ps 85:4",
-    "Lætífica ánimam servi tui: quia ad te, Dómine, ánimam meam levávi.",
+    "!Gal 6:14",
+    "v. Nos autem gloriári opórtet in Cruce Dómini nostri Jesu Christi: in quo est salus, vita et resurréctio nostra: per quem salváti et liberáti sumus.",
+    "!Ps 66:2",
+    "Deus misereátur nostri, et benedícat nobis: illúminet vultum suum super nos, et misereátur nostri.",
     "&Gloria",
-    "v. Inclína, Dómine, aurem tuam ad me, et exáudi me: salvum fac servum tuum, Deus meus, sperántem in te: miserére mihi, Dómine, quóniam ad te clamávi tota die."
+    "v. Nos autem gloriári opórtet in Cruce Dómini nostri Jesu Christi: in quo est salus, vita et resurréctio nostra: per quem salváti et liberáti sumus."
    ],
    "fr": [
-    "!Ps 85:1; 85:2-3",
-    "v. Inclinez, Seigneur, votre oreille vers moi, et exaucez-moi ; sauvez votre serviteur, ô mon Dieu, car il espère en vous. Ayez pitié de moi, Seigneur, car je crie vers vous tout le jour.",
-    "!Ps 85:4",
-    "Réjouissez l'âme de votre serviteur, car vers vous, Seigneur, j'élève mon âme.",
+    "!Gal 6:14",
+    "v. Pour nous, il faut nous glorifier dans la Croix de Notre-Seigneur Jésus-Christ : en lui, nous avons le salut, la vie et la résurrection : par lui nous sommes sauvés et libérés.",
+    "!Ps 66:2",
+    "Que Dieu ait pitié de nous, et nous bénisse, qu’il fasse briller son visage sur nous et qu’il ait pitié de nous.",
     "&Gloria",
-    "v. Inclinez, Seigneur, votre oreille vers moi, et exaucez-moi ; sauvez votre serviteur, ô mon Dieu, car il espère en vous. Ayez pitié de moi, Seigneur, car je crie vers vous tout le jour."
+    "v. Pour nous, il faut nous glorifier dans la Croix de Notre-Seigneur Jésus-Christ : en lui, nous avons le salut, la vie et la résurrection : par lui nous sommes sauvés et libérés."
    ]
   },
   "station": null,
-  "notice_martyrologe": null,
+  "notice_martyrologe": "L’Exaltation de la Sainte Croix, quand l’empereur Héraclius, vainqueur du roi Chosroès, la reporta de Perse à Jérusalem.",
   "jeune_abstinence": null,
   "devotions": [
    {
@@ -29574,34 +29562,19 @@
   "date": "2031-10-25",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "Ss. Chrysanthe et Darie, Martyrs",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "Ss. Chrysanthe et Darie, Martyrs"
+  ],
   "temporal": "Férie",
   "tempora": "Pent20-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/10-25",
-  "introit_incipit": "Intret in conspéctu tuo",
-  "introit": {
-   "la": [
-    "!Ps 78:11-12; 78:10",
-    "v. Intret in conspéctu tuo, Dómine, gémitus compeditórum: redde vicínis nostris séptuplum in sinu eórum: víndica sánguinem Sanctórum tuórum, qui effúsus est.",
-    "!Ps 78:1",
-    "Deus, venérunt gentes in hereditátem tuam: polluérunt templum sanctum tuum: posuérunt Jerúsalem in pomórum custódiam.",
-    "&Gloria",
-    "v. Intret in conspéctu tuo, Dómine, gémitus compeditórum: redde vicínis nostris séptuplum in sinu eórum: víndica sánguinem Sanctórum tuórum, qui effúsus est."
-   ],
-   "fr": [
-    "!Ps 78:11-12; 78:10",
-    "v. Que les gémissements des captifs pénètrent jusqu’à vous, Seigneur ; rendez à nos voisins, dans leur sein, le septuple de leurs outrages ; vengez le sang de vos saints qui a été répandu.",
-    "!Ps 78:1",
-    "Ô Dieu, les nations ont en­vahi votre héritage, elles ont profané votre saint Temple, elles ont fait de Jérusalem une cabane à garder les ré­coltes.",
-    "&Gloria",
-    "v. Que les gé­missements des captifs pénètrent jusqu’à vous, Seigneur ; rendez à nos voisins, dans leur sein, le septuple de leurs outrages ; vengez le sang de vos saints qui a été répandu."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent20-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -30444,9 +30417,7 @@
   "office": "Commémoraison de tous les fidèles défunts",
   "rang": "dbl",
   "couleur": "noir",
-  "commemoraisons": [
-   "Troisième jour dans l’octave de la Toussaint"
-  ],
+  "commemoraisons": [],
   "temporal": "Férie",
   "tempora": "Pent22-1",
   "est_fete_sanctorale": true,
@@ -31003,35 +30974,35 @@
   "date": "2031-11-09",
   "jour": "dimanche",
   "temps": "Temps après la Pentecôte",
-  "office": "23e dimanche après la Pentecôte",
-  "rang": "dim.",
-  "couleur": "vert",
+  "office": "Dédicace de l’Archibasilique du Très-Saint-Sauveur",
+  "rang": "dbl",
+  "couleur": "blanc",
   "commemoraisons": [
-   "Dédicace de l’Archibasilique du Très-Saint-Sauveur",
+   "23e dimanche après la Pentecôte",
    "S. Théodore, Martyr"
   ],
   "temporal": "23e dimanche après la Pentecôte",
   "tempora": "Pent23-0",
-  "est_fete_sanctorale": false,
+  "est_fete_sanctorale": true,
   "propre": null,
-  "fichier_divinum_officium": "Tempora/Pent23-0",
-  "introit_incipit": "Dicit Dóminus",
+  "fichier_divinum_officium": "Sancti/11-09",
+  "introit_incipit": "Terríbilis est locus iste",
   "introit": {
    "la": [
-    "!Jer 29:11; 29:12; 29:14",
-    "v. Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis.",
-    "!Ps 84:2",
-    "Benedixísti, Dómine, terram tuam: avertísti captivitátem Jacob.",
+    "!Gen 28:17",
+    "v. Terríbilis est locus iste: hic domus Dei est et porta cœli: et vocábitur aula Dei. (Allelúja, allelúja.)",
+    "!Ps 83:2-3",
+    "Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini.",
     "&Gloria",
-    "v. Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis."
+    "v. Terríbilis est locus iste: hic domus Dei est et porta cœli: et vocábitur aula Dei. (Allelúja, allelúja.)"
    ],
    "fr": [
-    "!Jer 29:11; 29:12; 29:14",
-    "v. Ainsi parle le Seigneur : J'ai des pensées de paix et non d'affliction ; vous m'invoquerez, et moi je vous exaucerai, et je ramènerai votre captivité de tous les lieux.",
-    "!Ps 84:2",
-    "Vous avez béni votre terre, Seigneur, vous avez détourné la captivité de Jacob.",
+    "!Gn 28:17",
+    "v. Que ce lieu est redoutable ! C’est ici la maison de Dieu et la porte du Ciel ; et on l’appellera la demeure de Dieu. (Alléluia, alléluia)",
+    "!Ps 83:2-3",
+    "Que vos demeures sont aimables, Dieu des armées ! Mon âme languit, défaillante, après les parvis du Seigneur.",
     "&Gloria",
-    "v. Ainsi parle le Seigneur : J'ai des pensées de paix et non d'affliction ; vous m'invoquerez, et moi je vous exaucerai, et je ramènerai votre captivité de tous les lieux."
+    "v. Que ce lieu est redoutable ! C’est ici la maison de Dieu et la porte du Ciel ; et on l’appellera la demeure de Dieu. (Alléluia, alléluia)"
    ]
   },
   "station": null,

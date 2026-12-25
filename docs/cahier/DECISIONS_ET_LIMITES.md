@@ -36,14 +36,46 @@ Références : rubriques latines reproduites par Divinum Officium (commit `454a8
   blanc, Introït *Puer natus* (*Additiones*, tit. III, n. 2 : « ut de eis semper fiat aut Officium aut Commemoratio » ;
   `Tempora/Nat30`). Donc pas d’office de la Sainte Vierge le samedi 30 décembre 2028.
 - **2 novembre un dimanche (2031)** : on commémore l’octave de la Toussaint, et non les défunts, remis au 3 (*Additiones*, tit. IV, n. 6).
-- **Écarts restants avec le moteur de DO**, relevés sur les six années (office du jour) et **non corrigés**, faute de décision :
-  - fêtes du Seigneur ou de 2e classe un petit dimanche, où *Additiones*, tit. IV, n. 2, donne l’office à la fête : 18 novembre
-    2029 (Dédicace des basiliques), 10 août (S. Laurent), 14 septembre (Exaltation de la Croix) et 9 novembre 2031 (Dédicace du Latran) ;
-  - 12 février 2028 : 6e dimanche après l’Épiphanie anticipé au samedi (année bissextile) ;
-  - 24 décembre 2028 : DO commémore le 4e dimanche de l’Avent ;
-  - 29 décembre 2030 : DO commémore S. Thomas de Cantorbéry et l’octave de Noël ;
-  - samedis libres où tombe un saint de rite simple : DO fait l’office de la Sainte Vierge et commémore le saint (15 samedis).
-- **Neuvaine de l’Annonciation** (`programme.json`, ancre fixe « 03-25 ») : elle ne suit pas la fête transférée (2027, 2029). À trancher.
+  Le 3, aucune commémoraison : « In Officio Commemorationis Omnium Fidelium Defunctorum nulla fit Commemoratio » (tit. VII, n. 3).
+- **Petit dimanche et fête de 1re ou 2e classe, ou fête du Seigneur à neuf leçons** : office de la fête, commémoraison du dimanche
+  (*Additiones*, tit. IV, n. 2 ; *Notanda*, n. 10). 18 novembre 2029 (Dédicace des basiliques des Ss. Pierre et Paul), 10 août 2031
+  (S. Laurent), 14 septembre 2031 (Exaltation de la Croix), 9 novembre 2031 (Dédicace du Latran). Un autre double majeur (S. Pierre
+  aux Liens) cède toujours au dimanche. DO marque les fêtes du Seigneur « Festum Domini » (`[Rule]`).
+- **Dimanche anticipé au samedi en année bissextile (12 février 2028)** : 6e dimanche après l’Épiphanie (Rubriques générales, tit. IV,
+  n. 5). En janvier et février d’une année bissextile, la table est celle de Pâques du lendemain (DO, `Directorium.pm`, `load_transfers`).
+  Les quatre samedis de ce genre portent la mention « (anticipé au samedi) », comme le 23 janvier 2027.
+- **Samedi libre où tombe un saint de rite simple** (15 samedis) : office de la Sainte Vierge, le saint commémoré : « De Festo autem
+  Simplici, in Sabbato occurrente, fit tantum commemoratio » (tit. VIII, n. 1). Pas en Avent, en Carême, aux Quatre-Temps, une vigile
+  ou une octave, même simple. Dans l’app, « Le saint du jour » ne paraît donc plus ces samedis : il ne vaut que pour le saint dont on
+  fait l’office (décision du 22 décembre).
+- **Commémoraisons** (*Additiones*, tit. VII, n. 1, 2 et 5 ; Rubriques générales, tit. VI, n. 2 et tit. VII, n. 3) :
+  - ajoutées : le 4e dimanche de l’Avent sous la vigile de Noël (24 décembre 2028) ; S. Sylvestre ou S. Thomas et l’octave de Noël sous
+    le dimanche (31 décembre 2028, 29 décembre 2030) ; la vigile de l’Épiphanie et S. Télesphore sous le Saint Nom (5 janvier 2031) ; le
+    jour de l’octave de l’Épiphanie sous la Sainte Famille mise par la table (7 janvier 2029, 12 janvier 2030) ;
+  - retirées : la Sainte Famille le 13 janvier 2030 (célébrée la veille) ; les jours dans une octave commune sous un double de 1re ou 2e
+    classe (octave de S. Joseph : 25 avril 2026, 4 mai 2028, 1er et 3 mai 2031 ; octave de S. Jean-Baptiste : 28 juin 2030) ; les vigiles
+    sous un double de 1re classe (Sacré-Cœur : 23 juin 2028, 28 juin 2030). Le 28 juin 2030, DO garde la vigile et l’octave, contre le
+    texte des rubriques qu’il reproduit.
+- **DO et le calendrier papier de 2026-2027 se contredisent : rien n’est changé, à trancher.** DO commémore, le papier non :
+  - le saint du samedi sous un dimanche anticipé : 23 janvier 2027 (S. Raymond de Peñafort, Ste Émérentienne) ; même cas 31 janvier 2026,
+    12 février 2028, 8 février 2031 (`sous_dimanche_place`, `engine/hebdo/liturgy.py`) ;
+  - une octave simple sous le Saint Nom de Jésus : 3 janvier 2027 ; même cas en 2026, 2028, 2029, 2030 ;
+  - l’octave de Noël les 26, 27, 28 et 30 décembre ; le dimanche dans l’octave de l’Épiphanie sous la Sainte Famille (10 janvier 2027) ; le
+    1er dimanche après la Pentecôte sous la Trinité (23 mai 2027) ; l’octave de l’Ascension le dimanche (9 mai 2027) ;
+  - S. Paul aux fêtes de S. Pierre et S. Pierre aux fêtes de S. Paul (18 et 25 janvier, 22 février, 30 juin, 1er août) ;
+  - les saints de la Semaine sainte et des octaves de Pâques et de la Pentecôte (décision notée plus haut).
+
+  Le papier commémore, DO non :
+  - une vigile en Avent, en Carême ou aux Quatre-Temps (19 décembre 2026, où DO la garde à la messe seulement ; 23 février 2027 ; aussi le 20 septembre en 2028, 2030, 2031 et le
+    19 septembre 2026) : tit. VI, n. 2, « nulla enim in his Feriis de Vigilia fit commemoratio » ;
+  - un saint de rite simple ou double sous l’Ascension, la Pentecôte, la Trinité, la Fête-Dieu (6, 16, 27 mai 2027) ;
+  - le 13e dimanche après la Pentecôte sous l’Assomption (15 août 2027) : ici le tit. VII, n. 1 (« de Dominica qualibet ») appuie le papier.
+
+  Le rang du 9 novembre (Dédicace du Latran) est « dbl » dans le papier, « Duplex II. classis » dans DO.
+- **Douteux, non corrigé** : 1er juillet 2030, octave du Sacré-Cœur commémorée sous le Précieux Sang. DO l’omet ; *Additiones*, tit. IV,
+  n. 7, l’omet pour une même Personne « nisi agatur de mysteriis Domini diversis ».
+- **Neuvaine de l’Annonciation** (`programme.json`, ancre fixe « 03-25 ») : elle garde les jours du livre (« Elle commence le 16 mars »),
+  même quand la fête est transférée (5 avril 2027, 9 avril 2029).
 
 ## Jeûne et abstinence
 
