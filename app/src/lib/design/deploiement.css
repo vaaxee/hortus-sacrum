@@ -115,10 +115,10 @@
 	background: var(--hs-fond);
 }
 :root:is([data-deploie='lendemain'], [data-deploie='veille'])::view-transition-old(root) {
-	animation: jour-partir 120ms linear both;
+	animation: jour-partir 90ms linear both;
 }
 :root:is([data-deploie='lendemain'], [data-deploie='veille'])::view-transition-new(root) {
-	animation: jour-venir var(--deploie) var(--hs-courbe) both;
+	animation: jour-venir calc(var(--deploie) - 50ms) 50ms var(--hs-courbe) both;
 }
 @keyframes jour-partir {
 	to {
@@ -135,10 +135,14 @@
 /* le mode église : la page change de corps en fondu, et la ligne lue reste à sa hauteur (ModeEglise.svelte) */
 :root[data-cierge]::view-transition {
 	pointer-events: none;
+	background: var(--hs-fond);
 }
-:root[data-cierge]::view-transition-old(root),
+/* l'un puis l'autre : deux corps de texte superposés ne se lisent pas */
+:root[data-cierge]::view-transition-old(root) {
+	animation: jour-partir 140ms linear both;
+}
 :root[data-cierge]::view-transition-new(root) {
-	animation-duration: 400ms;
+	animation: feuille-paraitre 280ms 120ms linear both;
 }
 
 @media (prefers-reduced-motion: reduce) {
