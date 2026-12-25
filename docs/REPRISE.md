@@ -48,6 +48,11 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
   annonce un texte ou une révision que la base n'a pas reçus. Corriger un texte **sans monter sa `revision`** ne le livre
   donc pas aux appareils déjà amorcés (c'était déjà la règle).
+- **La page qui se déploie** (25 déc., branche `claude/anim-page`) : `app/src/lib/deploiement.ts`, appelé par `onNavigate` dans
+  `+layout.svelte`, dessin dans `design/deploiement.css`. De la liste à une prière, la page s'ouvre depuis la ligne touchée (420 ms) ;
+  au retour, elle s'y range (340 ms), et la case dessine son brin ensuite. Une page dit qu'elle est prête par `data-prete` sur
+  `<main>` ; au-delà de 900 ms, ou sans l'API, ou avec le mouvement réduit, ou pendant le glissement de retour d'iOS, le changement
+  est immédiat. Quitter une prière sans la cocher ramène aussi à sa ligne. Pas de vignettes dans la liste : une image par page.
 - **Le jour courant** (24 déc., branche `claude/date-du-jour`) : une seule source, `app/src/lib/jour.svelte.ts` (règles pures dans
   `jour.ts`) ; ne plus écrire `iso(new Date())` dans une page, mais `dateDeLaPage()` ou `jourCourant.date`. La liste, les
   calendriers et les dévotions changent à minuit (heure locale) et au retour sur l'app. Une page où l'on prie ou lit
