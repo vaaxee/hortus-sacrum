@@ -334,6 +334,31 @@
       }
     },
     {
+      "id": "prog:laudate-mechtilde",
+      "titre": "Laudate Dominum, trois fois par jour",
+      "motif": {"fins": ["propitiation", "louange"], "objets": ["trinite"], "note": "en expiation de ses péchés, après chaque Angélus (pratique de sainte Mechtilde ; décision du 25 déc. 2026)",
+        "pourquoi": [
+          {"texte": "Trois fois le jour, en expiation des péchés, selon la pratique de sainte Mechtilde.", "source": "Livre ancien : Les Prières de sainte Gertrude et de sainte Mechtilde, 1867, p. 40-41 ; avec l’Angélus : votre choix"}
+        ]},
+      "revision": 1,
+      "source": "Décision de l'utilisateur du 25 déc. 2026 ; Les Prières de sainte Gertrude et de sainte Mechtilde, 1867, p. 40-41 ; Le Livre de la grâce spéciale, III, ch. XVIII, 1921, p. 261-263",
+      "insertions": [
+        {
+          "hote": "prog:angelus",
+          "point": "apres-oraison",
+          "sections": [
+            {
+              "texte": "gueranger:laudate-dominum"
+            },
+            {
+              "notice": "mechtilde1921:trois-laudate-dominum",
+              "titre": "Ce qu'il faut offrir à chaque fois (sainte Mechtilde)"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "prog:fleche-d-or",
       "titre": "La Flèche d'or",
       "motif": {"fins": ["reparation", "louange"], "objets": ["trinite", "sainte-face"], "note": "louange réparatrice du saint Nom de Dieu, une fois à chaque Angélus (arbitrage du 19 nov.)",

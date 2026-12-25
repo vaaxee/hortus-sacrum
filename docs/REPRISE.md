@@ -295,3 +295,8 @@ dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordo
     donnent le latin entier, puis le français : `lefebvre1870:priere-sainte-gertrude-ave-candidum` (la strophe « Maria Mater
     gratiæ » n'a pas de français dans nos données) et `thesaurisons:trois-gloria-privileges-de-marie` (le latin est la
     concession, non la prière).
+19. **Laudate Dominum trois fois par jour : fait (25 déc., branche `claude/laudate-mechtilde`).** Décision de l'utilisateur : le psaume
+    CXVI après chaque Angélus (et Regina cæli), sans ligne de plus. La pratique est de sainte Mechtilde, non de sainte Gertrude ; source
+    première trouvée : *Le Livre de la grâce spéciale*, III, ch. XVIII, p. 261-263 (aurore, messe, soir), donnée en notice. Le midi
+    tient lieu de « la messe », par décision. Latin de l'Enchiridion de 1952, n° 25 (500 jours chaque fois), français de Guéranger. Pas de
+    Gloria Patri : ni la concession ni les deux livres n'en parlent.

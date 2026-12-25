@@ -2,9 +2,10 @@
 de Solesmes, nouvelle édition revue et corrigée, Tours et Paris, Mame, 1921 (permis de réimprimer, Fr. Paul Delatte, abbé
 de Solesmes, 27 juillet 1920 ; permis d'imprimer, Tours, 2 septembre 1920 ; vus sur l'image). Archive.org
 `lelivredelagrace00mech` ; page imprimée = vue − 31.
-Quinze prières et pratiques ; les autres sont déjà dans l'app sous une autre traduction (decisions.txt).
+Seize prières et pratiques ; les autres sont déjà dans l'app sous une autre traduction (decisions.txt).
 Masculin (décision de l'utilisateur du 22 déc. 2026) : REGLES ; le texte imprimé reste dans `corps_source`.
-Bibliothèque (Prières) seulement : aucune ligne dans programme.json, aucune indulgence comptée.
+Bibliothèque (Prières) seulement, sauf « trois-laudate-dominum », notice de l'Angélus (prog:laudate-mechtilde, 25 déc. 2026) ;
+aucune indulgence comptée ici.
 Usage : python3 -I engine/recueils/mechtilde1921/inserer.py"""
 import json, pathlib, sys
 
