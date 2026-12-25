@@ -45,6 +45,9 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   **du jour** et son nom (la frise, en page large, garde celle du temps) ; débuts des temps et dévotions sont écrits sous le mois.
   Ouvrir un jour note `m=AAAA-MM` dans l'adresse : au retour, la page revient à ce mois. Toucher la roue mène au mois au téléphone,
   au jour en page large.
+- **Lecture au téléphone** (25 déc., branche `claude/lecture-telephone`) : sous 700 px, le texte suivi est au fer à gauche
+  (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
+  marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».

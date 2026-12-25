@@ -336,7 +336,7 @@
 		margin-bottom: var(--hs-e3);
 	}
 	.texte p {
-		text-align: justify;
+		text-align: var(--hs-appui);
 		hyphens: auto;
 		white-space: pre-line;
 	}

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { estLatin, langueDuLatin, nettoyer, nu, rendre } from './markup';
+import { estLatin, langueDuLatin, nettoyer, nu, rendre, rendreLecture } from './markup';
 
 describe('rendre', () => {
 	it('échappe le HTML et rend le balisage', () => {
@@ -84,6 +84,18 @@ describe('langue des paragraphes latins', () => {
 		const latins = [...marque.matchAll(/<p[^>]* lang="la">(\S+)/g)].map((m) => m[1].replace(/\W+$/, ''));
 		expect(latins).toEqual(['Pater', 'Ave', 'Credo', 'Confiteor', 'Misereatur', 'Indulgentiam']);
 		expect(marque.replaceAll(' lang="la"', '')).toBe(h);
+	});
+	it('Guéranger : les paragraphes latins sont marqués, et le texte ne change pas', () => {
+		const vol = JSON.parse(
+			readFileSync(join(import.meta.dirname, '..', '..', '..', 'data', 'recueils', 'gueranger', 'v01.json'), 'utf-8')
+		) as { entrees: { corps: string }[] };
+		let latins = 0;
+		for (const { corps } of vol.entrees) {
+			const h = rendreLecture(corps);
+			latins += h.match(/ lang="la"/g)?.length ?? 0;
+			expect(h.replaceAll(' lang="la"', '')).toBe(rendre(corps));
+		}
+		expect(latins).toBeGreaterThan(50);
 	});
 	it('un paragraphe français qui cite du latin reste français', () => {
 		expect(estLatin(nu('Au commencement, il est bon de dire : *Domine Deus, da nobis pacem*'))).toBe(false);

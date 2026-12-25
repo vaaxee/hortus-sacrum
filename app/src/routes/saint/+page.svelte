@@ -5,7 +5,7 @@
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, illustrationDuSaint, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
-	import { rendre } from '#lib/markup.ts';
+	import { rendre, rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 	import { db } from '#lib/db.ts';
@@ -125,7 +125,7 @@
 		<section class="page gertrude" aria-label="Prière de sainte Gertrude au saint du jour">
 			<article class="texte">
 				<p class="pc rub centre">{texteGertrude.titre}</p>
-				<div class="lecture">{@html rendre(avecLeNom(texteGertrude.corps, priere.nom))}</div>
+				<div class="lecture">{@html rendreLecture(avecLeNom(texteGertrude.corps, priere.nom))}</div>
 			</article>
 			<aside class="marge" aria-label="Source">
 				<details open>
@@ -180,7 +180,7 @@
 		margin-inline: auto;
 	}
 	.lecture :global(p) {
-		text-align: justify;
+		text-align: var(--hs-appui);
 		hyphens: auto;
 	}
 	.lecture :global(h2) {

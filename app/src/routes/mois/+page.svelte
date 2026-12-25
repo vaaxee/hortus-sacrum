@@ -5,7 +5,7 @@
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, illustrationDuMois, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
-	import { rendre } from '#lib/markup.ts';
+	import { rendreLecture } from '#lib/markup.ts';
 	import { chargerRecueil, NOM_COURT, recueilDuMois as livreDuMois, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 
 	/** Dévotion du mois : son nom, son indulgence (Ench. 1952), et la page du jour du recueil du mois s'il y en a un. */
@@ -49,7 +49,7 @@
 		<p>Aujourd’hui, {NOM_COURT[recueil?.id ?? ''] ?? ''} : <a href="/meditation{laDate.suffixe}">{entree.titre}</a></p>
 		{#if pratique}
 			<h2>Pour la pratique de ce jour</h2>
-			<div class="lecture">{@html rendre(pratique)}</div>
+			<div class="lecture">{@html rendreLecture(pratique)}</div>
 			<p class="petit source">{recueil?.auteur}, <em>{recueil?.titre}</em>, {recueil?.editions['1']}.</p>
 		{/if}
 	{:else}
@@ -67,7 +67,7 @@
 		min-height: 44px;
 	}
 	.lecture :global(p) {
-		text-align: justify;
+		text-align: var(--hs-appui);
 		hyphens: auto;
 	}
 	.source {
