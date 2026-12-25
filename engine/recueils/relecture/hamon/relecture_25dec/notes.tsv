@@ -1,4 +1,4 @@
-# clé, texte avant (vide = note absente, ajoutée à la fin), texte lu sur l'image
+# clé (ou clé@page_pdf quand plusieurs méditations ont la même clé), texte avant (vide = note absente, ajoutée à la fin), texte lu sur l'image
 T:Epi4-6	Nunc dimittis servum tuum in pacem	Nunc dimittis servum tuum, Domine. (Luc., II, 29.)
 T:Quadp1-2		Fructus Spiritus…. gaudium, pax. (Gal., V, 22.)
 T:Quadp1-2		Secura mens quasi juge convivium. (Prov., XV, 15.)
@@ -29,3 +29,271 @@ T:Pent23-3	Ad custodiendam cordis munditiam, exteriorum sensuum disciplina	Ad cu
 T:Pent23-3		In pace locus ejus. (Ps. LXXV, 3.)
 T:Pent23-3		Quam pulchra est casta generatio cum claritate ! (Sap., IV, 1.)
 D:11-06		Parce, Domine, parce populo tuo.
+# notes sorties du corps et remises à leur place (comparaison perdus.py), pages revues
+T:Adv1-1		Veni et jam noli tardare, o Adonaï, o Emmanuel, o Rex gentium, Sancte sanctorum, expectatio populorum, desiderium collium æternorum, sol justitiæ, splendor luminis æterni. Veni, Domine Jesu, veni. (Grandes Antiennes des O de l'Avent.)
+T:Adv1-5		Vanitas vanitatum, et omnia vanitas... Vidi cuncta quæ fiunt sub sole, et ecce universa vanitas, et afflictio spiritus. (Eccles., I, 2, 14.)
+T:Adv1-5		Omnia fui, et nihil expedit.
+T:Adv1-5		Semper dicit : Affer, affer ; nunquam dicit : Satis est. (Prov., XXX, 15 et seqq.)
+T:Adv1-5		Fecisti nos ad te, Domine, et inquietum est cor nostrum, donec requiescat in te. (Conf., lib. I, cap. I.)
+T:Adv1-5		Non saturatur oculus visu, nec auris auditu impletur. (Eccles., I, 8.)
+T:Adv1-5		Amata inquinant, possessa onerant, amissa cruciant. (S. Bern.)
+T:Adv2-4		Per ipsum, et cum ipso, et in ipso.
+T:Adv3-0		Flecto genua mea ad Patrem..., ut det vobis... scire supereminentem scientiæ caritatem Christi, ut impleamini in omnem plenitudinem Dei. (Eph., III, 14, 16, 19.)
+T:Adv3-0		In te complacui. (Marc., I, 11.)
+T:Adv3-0		Gloria in altissimis Deo. (Luc., II, 14.)
+T:Adv3-0		Medius autem vestrum stetit, quem vos nescitis. (Joan., I, 26.)
+T:Adv3-0		Vadam, et videbo visionem hanc magnam. (Exod., III, 3.)
+T:Adv3-1		Verbum caro factum est !
+T:Adv3-1		Modus diligendi Deum est diligere sine modo.
+T:Adv3-2		Quid nunc Christus ?
+T:Adv4-1		Baptismo habeo baptizari, et quomodo coarctor usquedum perficiatur ? (Luc., XII, 50.)
+D:12-25		Magnus Dominus et laudabilis nimis ; parvulus Dominus et amabilis nimis. (S. Bern., de Nativ.)
+D:12-25		Nolite timere. (Luc., II, 10.)
+D:12-25		Parvulus Dominus et amabilis nimis.
+D:12-25		Præbe, fili mi, cor tuum mihi. (Prov., XXIII, 26.)
+D:12-25		Parvulus Dominus et amabilis nimis.
+D:12-28		Momentaneum et leve tribulationis nostræ... æternum gloriæ pondus operatur in nobis. (II Cor., IV, 17.)
+D:12-28		Deus, cujus præconium Innocentes martyres non loquendo, sed moriendo confessi sunt.
+D:01-08		Videntes stellam, gavisi sunt gaudio magno valde. (Matth., II, 10.)
+D:01-08		Si scires donum Dei ! (Joan., IV, 10.)
+D:01-08		Et procidentes adoraverunt. (Matth., II, 11.)
+T:Epi1-5		Quos præscivit, et prædestinavit conformes fieri imaginis Filii sui. (Rom., VIII, 29.)
+T:Epi1-5		Spes unica. (Hymne Vexilla Regis.)
+T:Epi1-5		Vivo, jam non ego : vivit vero in me Christus. (Galat., II, 20.)
+T:Epi1-5		Scio cui credidi. (II Timoth., I, 12.)
+T:Epi1-5		Non confundar. (Ps. XXX, 2.)
+T:Epi1-6		Ex tota mente. (Marc., XII, 30.)
+T:Epi2-2		A meipso non veni. (Joan., VII, 28.)
+T:Epi2-2		Spiritus Domini super me... evangelizare... misit me. (Luc., IV, 18.)
+T:Epi2-2		Ubi erat impetus spiritus, illuc gradiebantur. (Ezech., I, 1, 2.)
+T:Epi3-2		Novissimum virorum. (Is., LIII, 3.)
+T:Epi3-2		Ego sum vermis, et non homo. (Ps. XXI, 7.)
+T:Epi3-2		Respexit humilitatem ancillæ suæ. (Luc., I, 48.)
+T:Epi3-2		Beati pauperes spiritu. (Matth., V, 3.)
+T:Epi3-2		Evidentissimum electorum signum.
+T:Epi4-3		Hostias et oblationes... pro peccato noluisti... Ecce venio, ut faciam, Deus, voluntatem tuam. (Heb., X, 5 et seq.)
+T:Epi5-1		Pater, fiat voluntas tua.
+T:Epi5-6		In laboribus a juventute mea. (Ps. LXXXVII, 16.)
+T:Epi6-2		Erat subditus illis. (Luc., II, 51.)
+T:Epi6-2		Erat subditus illis.
+T:Epi6-3		O beata solitudo ! o sola beatitudo !
+T:Quadp1-0		Sive manducatis, sive bibitis, sive quid aliud facitis, omnia in gloriam Dei facite. (I Cor., X, 31.)
+T:Quadp1-5		Ipsius enim et genus sumus. (Act., XVII, 28.)
+T:Quadp1-5		Amicus Dei, si voluero, ecce nunc fio. Deum meum a te nemo tollere potest.
+T:Quadp1-6		Vive cum paucis ut salvari merearis cum paucis.
+T:Quadp2-2		Christo confixus sum cruci. (Gal., II, 19.)
+T:Quad2-2		Hic est Filius meus dilectus, in quo mihi bene complacui : ipsum audite. (Matth., XVII, 5.)
+T:Quad2-3		Quam sordet tellus, cum cœlum aspicio !
+T:Quad2-3		Si labor terret, merces invitet.
+T:Quad2-4		Aspicientes in auctorem fidei et consummatorem Jesum, qui, proposito sibi gaudio, sustinuit crucem, confusione contempta. (Heb., XII, 2.)
+D:12-08		Tota pulchra es..., et macula non est in te.
+D:12-08		Multæ filiæ congregaverunt divitias, tu supergressa es universas. (Prov., XXXI, 29.)
+D:12-08		Sanctificavit tabernaculum suum Altissimus. (Ps. XLV, 5.)
+D:12-09		Non progredi regredi est.
+D:01-25		Domine, quid me vis facere ?
+D:01-29		Quid beatius nil desiderante in terris ?
+D:03-21		Ite ad Joseph.
+D:03-21		Omnis gloria ... ejus ab intus. (Ps., XLIV, 14.)
+D:03-21		Quidquid Deus non est, nihil est, et pro nihilo computari debet.
+D:03-22		Ama nesciri et pro nihilo reputari. (I Imit., II, 3.)
+D:03-22		Joseph... cum esset justus. (Matth., I, 19.)
+D:03-23		Et tuam ipsius animam pertransibit gladius.
+T:Quad5-3		Nonne stultam fecit Deus sapientiam hujus mundi ? (I Cor., I, 20.)
+T:Quad5-4		Domine, noverim te, noverim me : noverim te ut amem te ; noverim me ut oderim me.
+T:Quad5-4		O anima, tanti vales !
+T:Quad6-3		Præbe, fili mi, cor tuum mihi. (Prov., XXIII, 26.)
+T:Quad6-3		Christo confixus sum cruci. (Gal., II, 19.)
+T:Quad6-3		Si exaltatus fuero a terra, omnia traham ad meipsum. (Joan., XII, 32.)
+T:Quad6-3		Trahe me post te. (Cantic., I, 3.)
+T:Quad6-4		O vere Deum, si dicere fas est, prodigum sui, præ desiderio hominis ! (Guerric., abbas, in Fest. Pent.)
+T:Quad6-5		Sic Deus dilexit mundum.
+T:Quad6-5		Quot vulnera, tot linguæ.
+T:Quad6-5		Nudus nudum sequar.
+T:Quad6-6		Sepultus, descendit ad inferos.
+T:Pasc2-1		In loco pascuæ ibi me collocavit ; super aquam refectionis educavit me. (Ib., 2.)
+T:Pasc2-1	os. (Ibid., 4.)	Et si ambulavero in medio umbræ mortis, non timebo mala : quoniam tu mecum es. (Ibid., 4.)
+T:Pasc2-4		Venite ad me, omnes.
+T:Pasc2-4		Mundus totus in maligno positus est. (I Joan., V, 19.)
+T:Pasc4-3		Flabit spiritus ejus, et fluent aquæ. (Ps. CXLVII, 18.)
+T:Pasc4-3		Renuit consolari anima mea, memor fui Dei et delectatus sum. (Ps. LXXVI, 3, 4.)
+T:Pasc5-3		Opposuisti nubem tibi, ne transeat oratio. (Thren., III, 44.)
+T:Pasc5-4		Sursum corda !
+T:Pasc5-4		Desiderium habens dissolvi, et esse cum Christo. (Philipp., I, 23.)
+T:Pasc5-4		Semper vivens ad interpellandum pro nobis. (Hebr., VII, 25.)
+T:Pasc5-4		Ut appareat nunc vultui Dei pro nobis. (Hebr., IX, 24.)
+T:Pasc5-4		Si quis peccaverit, advocatum habemus apud Patrem Jesum Christum justum, et ipse est propitiatio pro peccatis nostris. (I Joan., II, 1, 2.)
+T:Pasc5-4		Talem habemus Pontificem qui consedit in dextera sedis magnitudinis in cœlis, sanctorum minister et tabernaculi veri. (Hebr., VIII, 1 et seq.) Habentes Pontificem magnum qui penetravit cœlos, Jesum Filium Dei, teneamus confessionem. (Hebr., IV, 14.)
+T:Pasc5-4		Præcursor pro nobis introivit Jesus. (Hebr., VI, 20.)
+T:Pasc5-4		Sicut aquila provocans ad volandum pullos suos, et super eos volitans. (Deut., XXXII, 11.)
+T:Pasc6-1		Natura est veluti liber divinitate plenus, et speculum divinorum. Omnia clamant ut diligas.
+T:Pasc7-0		Emittes Spiritum tuum, et creabuntur. (Ps. CIII, 30.)
+T:Pasc7-4		Loquere, Domine, quia audit servus tuus. (I Reg., III, 9.)
+T:Pasc7-4		Audiam quid loquatur in me Dominus Deus. (Ps. LXXXIV, 9.)
+T:Pasc7-4		Ubi erat impetus spiritus, illuc gradiebantur. (Ezech., I, 12.)
+T:Pent01-4		Pro nostra et totius mundi salute. (Offert. Missæ.)
+T:Pent01-4		Venite ad me, omnes qui laboratis et onerati estis, et ego reficiam vos. (Matth., XI, 28.)
+T:Pent01-5	Cum sit ditissimus, plus dare non habuit.	Cum sit sapientissimus, plus dare nescivit ; cum sit potentissimus, plus dare non potuit ; cum sit ditissimus, plus dare non habuit.
+T:Pent02-2		Accedamus cum vero corde in plenitudine fidei. (Hebr., X, 22.)
+T:Pent02-2		Consolatores onerosi. (Job, XVI, 2.)
+T:Pent02-2		Venite ad me, omnes qui laboratis et onerati estis, et ego reficiam vos. (Matth., XI, 28.)
+T:Pent02-5		Quidquid Deus non est, nihil est. (III Imit., XXXI, 2.)
+T:Pent02-5		Exod., III, 14.
+T:Pent03-0		Operantur magna et reputant parva ; operantur multa et reputant pauca ; poerantur diu et reputant breve.
+T:Pent03-1		Préf. de la Messe.
+T:Pent03-2		Hostiam et oblationem noluisti ; corpus autem aptasti mihi... Tunc dixi : Ecce venio. (Hebr., X, 5, 7.)
+T:Pent03-2		Quæ placita sunt ei, facio semper. (Joan., VIII, 29.)
+T:Pent03-2		Non quod ego volo, sed quod tu. (Marc., XIV, 36.)
+T:Pent03-2		Meus cibus est ut faciam voluntatem ejus qui misit me. (Joan., IV, 34.)
+T:Pent04-1		Totus in usus nostros expensus.
+T:Pent05-5		Joann., IV, 13.
+T:Pent05-5		Ibid.
+T:Pent06-0		Dei enim sumus adjutores. (I Cor., III, 9.)
+T:Pent06-0		Matth., XXV, 34, 35.
+T:Pent06-2		Nemo repente fit summus. (S. Bern., de Vitæ ord. et mor. inform.)
+T:Pent06-3		Bene omnia fecit. (Marc., VII, 37.)
+T:Pent07-2		Sic te in omni facto et cogitatu deberes tenere, quasi statim esses moriturus. (I Imit., XXIII, 1.)
+T:Pent07-3		Post hoc autem, judicium. (Hebr., IX, 27.)
+T:Pent07-3		Ibunt hi in supplicium æternum, justi autem in vitam æternam. (Matth., XXV, 46.)
+T:Pent07-3		Post hoc autem, judicium. (Hebr., IX, 27.)
+T:Pent07-3		Redde rationem villicationis tuæ. (Luc., XVI, 2.)
+T:Pent07-3		Inventus es minus habens. (Daniel, V, 27.)
+T:Pent07-3		Divisum est regnum. (Ibid., 28.)
+T:Pent07-3		Si nosmetipsos dijudicaremus, non utique judicaremur. (I Cor., XI, 31.)
+T:Pent07-4		Amor leve facit omne onerosum,... et omne amarum dulce ac sapidum efficit. (III Imit., V, 3.)
+D:04-30		Sub tuum præsidium confugimus, sancta Dei Genitrix.
+F:sacre-coeur@428		Sic nos amantem quis non redamaret ?
+F:sacre-coeur@432		Improperium expectavit cor meum et miseriam. (Ps. LXVIII, 21.)
+F:sacre-coeur@432		Baptismo habeo baptizari, et quomodo coarctor usque dum perficiatur. (Luc., XII, 50.)
+D:07-19@461		Mandatum novum do vobis : ut diligatis invicem, sicut dilexi vos. (Joan., XIII, 34.)
+D:08-04		Orate pro invicem ut salvemini : multum enim valet deprecatio justi assidua. (Jac., V, 16.)
+T:Pent08-3		Istæ sunt amoris fallaciæ, quæ ipsum amorem inflammant... ut ardentius exoptet, vehementius exardescat, studiosius inquirat, multiplicius inveniat quod quærebat. (S. Greg. in S. Matth.)
+T:Pent08-5		In occupationibus sancti, in otio perierunt. (Ad frat. erem., serm. VI, inter Op. S. Aug.)
+T:Pent08-5		Operantem uno dæmone pulsari, otiosum vero innumeris devastari. (Cass., lib. X, c. XIX.)
+T:Pent10-0		Pater, in manus tuas commendo spiritum meum. (Luc., XXIII, 46.)
+T:Pent10-0		Sanctis ipse somnus oratio est. (S. Hieron., ep. XXII ad Eustoch.)
+T:Pent10-0		Omnia possum in eo qui me confortat. (Philip., IV, 13.)
+T:Pent10-0		Cum infirmor, tunc potens sum. (II Cor., XII, 10.)
+T:Pent10-0		In Deo meo transgrediar murum. (Ps. XVII, 30.)
+T:Pent10-1		Nihil sumus.
+T:Pent10-1		Ut sit Deus omnia in omnibus. (I Cor., XV, 28.)
+T:Pent10-1		Nonne tu qui solus es ? (Job, XIV, 4.)
+T:Pent10-2		Nihil habemus.
+T:Pent10-2		Tolle quod tuum est, et vade. (Matth., XX, 14.)
+T:Pent10-2		Quid habes quod non accepisti ? Si autem accepisti, quid gloriaris quasi non acceperis ? (I Cor., IV, 7.)
+T:Pent10-2		Gloriam meam alteri non dabo. (Isai., XLVIII, 11.)
+T:Pent10-3		Nihil possumus.
+T:Pent11-0		Bene omnia fecit.
+T:Pent11-4		Si in eadem occasione fuissem, forsan gravius cecidissem. (S. Petr. Dam.)
+T:Pent11-5		Humilitas est fundamentum custosque virtutum.
+T:Pent12-2		Deus... humilibus dat gratiam. (Jac., IV, 6.)
+T:Pent12-2		Oratio humiliantis se nubes penetrabit,... et non discedet donec Altissimus aspiciat. (Eccl., XXXV, 21.)
+T:Pent12-2		Humiliemus illi animas nostras... Expectemus humiles consolationem ejus. (Judith, VIII, 16, 20.)
+T:Pent12-5		Quis tu, Domine, quis ego ?
+T:Pent15-0		Si modo moriturus esses, an hoc vel illud faceres ?
+T:Pent15-1		Secundum duritiam tuam et impœnitens cor, thesaurizas tibi iram in die iræ. (Rom., II, 5.)
+T:Pent15-1		Si bene memini, in toto canone Scripturarum, unum invenies sic salvatum : unum, ne desperes ; unum, ne confidas. (S. Bern.)
+T:Pent15-2		Facite fructus dignos pœnitentiæ. (Luc., III, 8.)
+T:Pent15-2		Quantam in vobis operatur sollicitudinem, sed defensionem, sed indignationem, sed timorem, sed desiderium, sed æmulationem, sed vindictam. (II Cor., VII, 11.)
+T:Pent15-2		Vitia ipsa calcantes et de vitiis ipsis nobis scalam facientes. (S. Aug., serm. LXXVI de Temp.)
+T:Pent15-3		Peccatum meum contra me est semper. (Ps. L, 5.)
+T:Pent17-1		Cave tibi, et attende diligenter auditui tuo. (Eccli., XIII, 16.)
+T:Pent18-1		Quid simplici oculo quietius ? Et quid liberius nil desiderante in terris ? (III Imit., XXXI, 1.)
+T:Pent19-0		Nisi quia Dominus adjuvit me, paulo minus habitasset in inferno anima mea. (Psal. XCIII, 17.) — Misericordia tua magna est super me, et eruisti animam meam ex inferno. (Psal. LXXXV, 13.)
+T:Pent19-0		Benedicite, omnia opera Domini, Domino : ... quia eruit nos de inferno,... et liberavit nos de medio ardentis flammæ. (Daniel., III, 56, 88.)
+T:Pent19-1		Non contristabit justum quidquid ei acciderit. (Prov., XII, 21.)
+T:Pent19-1		Mirabiliter me crucias. (Job, X, 16.)
+T:Pent19-1		Omnis homo gaudere desiderat, sed non omnes ibi quærunt gaudium, ubi oportet inquiri.
+T:Pent19-1		Qui vult gaudere de seipso, tristis erit.
+T:Pent19-1		Christum a me tollere nemo potest.
+T:Pent20-2		Probatio amoris, exhibitio operis.
+T:Pent20-5		Qui se nobis totum dedit, a nobis cor nostrum totum petit.
+T:Pent21-0		Ecce quomodo amabat.
+T:Pent22-1		Quoniam ille animam suam pro nobis posuit, et nos debemus pro fratribus animas ponere. (I Joan., III, 16.)
+T:Pent23-1		Vir inutilis graditur ore perverso, annuit oculis, terit pede, digito loquitur. (Prov., VI, 12, 13.)
+T:Pent23-1		Sicut urbs patens et absque murorum ambitu. (Prov., XXV, 28.)
+T:Pent23-1		Oculus meus deprædatus est animam meam. (Thren., III, 51.)
+T:Pent23-3		Neque in præterita castitate confidas. (S. Hier., Ep. ad Nepot.)
+T:Pent23-4		Teipsum castum custodi. (I Tim., V, 22.)
+T:Pent23-5		Inter tantas illecebras voluptatum, etiam ferreas mentes libido domat. (Hier., Ep. XXIII.)
+T:Pent23-5		Nunquam solus cum sola.
+T:Pent23-5		Cum muliere sermo rarus, brevis et austerus.
+T:Pent24-5		Sap., VII, 7 et seq.
+D:08-20		Non sum talis qualis putor vel dicor : quod quidem certum experior
+D:08-20		Tam vilis et abjectus vir appaream, quatenus pudeat eos talem ita laudasse.
+D:08-20		Clamat mea monstruosa vita, ærumnosa conscientia, ego enim quædam chimæra mei sæculi ; nec clerum gero, nec laicum.
+O:10-3		Mater purissima, ora pro nobis.
+D:11-04		Vos estis templum Dei vivi.
+F:dedicace@456		Ergone credibile est ut habitet Deus cum hominibus super terram ? (II Paral., VI, 18.)
+F:dedicace@456		Nec est alia natio tam grandis quæ habeat Deos appropinquantes sibi sicut Deus noster. (Deut., IV, 7.)
+F:dedicace@456		Quam dilecta tabernacula tua, Domine virtutum !... Melior est dies una in atriis tuis super millia. (Ps. LXXXIII, 2, 11.)
+F:dedicace@456		Oculi mei erunt aperti et aures meæ erectæ ad orationem ejus qui in loco isto oraverit. (II Paralip., VII, 15.)
+F:dedicace@456		Venite ad me, omnes, et ego reficiam vos.
+D:11-21@474		Ecce ancilla Domini.
+D:11-21@474		Ecee ancilla Domini.
+D:11-30		O bona crux ! per te me recipiat, qui per te me redemit.
+T:Epi6-3	ad cor ejus. ( Os., ii, 14.)	ad cor ejus. (Os., II, 14.) Ibi aer purior, cœlum apertius, familiarior Deus.
+F:sacre-coeur@428	us dilexit munduin.	Sic Deus dilexit mundum.
+T:Pent07-3	 2. Quid\n\n2. ad.ernitatcm ?	\n\n2. Quid hoc ad æternitatem ?
+D:12-21	mieux désormais.	Infer digitum tuum huc.
+T:Adv2-1		Sic Deus dilexit mundum, ut Filium suum unigenitum daret. (Joan., III, 16.)
+T:Epi3-3		Humilitas casum nescit.
+T:Epi3-4		Placeo mihi... in contumeliis. (II Cor., XII, 10.)
+T:Epi5-4		Interrogantem eos. (Ibid.)
+T:Epi5-5		Dixi : Nunc cœpi.
+T:Quad1-0		Qui non est tentatus, quid scit ? (Eccli., XXXIV, 9.)
+T:Quad1-0		Nolui delere eos..., ut habeatis hostes. (Jud., II, 3.)
+T:Quad1-0		Bonum est animæ timere ne cadat et habere quod vincat. (Serm. III.)
+D:01-25		Adauge nobis fidem.
+D:01-25		Qui sibi confidit, stulto se discipulum subdit. (S. Bern., ep. LXXXVII.)
+T:Quad5-5		Stabat Mater.
+T:Quad5-5		Stabat juxta crucem Jesu. (Joan., XIX, 25.)
+T:Quad6-5		Caritas Christi urget nos... æstimantes hoc, quoniam... pro omnibus mortuus est Christus : ut et qui vivunt, jam non sibi vivant. (II Cor., V, 14, 15.)
+T:Quad6-5		Præbe, fili mi, cor tuum mihi. (Prov., XXIII, 26.)
+T:Pasc0-3		Dominus est. (Joan., XXI, 7.)
+T:Pasc1-5		Eccles., I, 8.
+T:Pasc2-1		Ezech., XXXIV, 16.
+T:Pasc2-1		Pertransiit benefaciendo et sanando omnes. (Act., X, 38.)
+T:Pasc4-0		Expedit vobis ut ego vadam.
+T:Pasc4-0		Spiritu ferventes, Domino servientes. (Rom., XII, 11.)
+T:Pasc4-5		Soli Deo honor et gloria.
+T:Pasc7-1	Spiritus ojus ornavit celos. (Job, xxvi, 13.)	Spiritus ejus ornavit cœlos. (Job, XXVI, 13.) — Emittes Spiritum tuum, et creabuntur. (Ps., CIII, 30.)
+T:Pasc7-3		Veni, Creator Spiritus, mentes tuorum visita.
+T:Pasc7-3		Nec est qui se abscondat a calore ejus. (Ps. XVIII, 7.)
+T:Pasc7-3		Spiritus veritatis docebit vos omnem veritatem. (Joan., XVI, 13.)
+T:Pasc7-3		Unctio ejus docet vos de omnibus. (I Joan., II, 27.)
+T:Pasc7-3	Ibant gaudentes..., quoniam digni	Ibant gaudentes..., quoniam digni habiti sunt pro nomine Jesu contumeliam pati. (Act., V, 41.)
+T:Pasc7-3		Ipse Spiritus postulat pro nobis gemitibus inenarrabilibus. (Rom., VIII, 26.)
+T:Pasc7-3		In quo clamamus : Abba (Pater) ! (Rom., VIII, 15.)
+T:Pasc7-3		Nos vero orationi... instantes erimus. (Act., VI, 4.)
+T:Pasc7-4		Laudamus te, benedicimus te, gratias agimus tibi.
+T:Pasc7-4		Si quis Spiritum Christi non habet, hic non est ejus. (Rom., VIII, 9.)
+T:Pasc7-4		Nolite contristare Spiritum sanctum Dei. (Ephes., IV, 30.)
+T:Pasc7-4		Spiritum nolite extinguere. (I Thess., V, 19.)
+T:Pasc7-4		Erant traditi gratiæ Dei in opus quod compleverunt. (Act., XIV, 25.)
+T:Pent03-1	Adorabo ad templum sanctum tuum in timor	Adorabo ad templum sanctum tuum in timore tuo. (Ps. V, 8.)
+T:Pent03-1		Replebit eum spiritus timoris Domini. (Isai., XI, 3.)
+T:Pent03-1		Exauditus est pro sua reverentia. (Hebr., V, 7.)
+T:Pent06-4		Age quod agis.
+T:Pent06-4		In te complacui mihi. (Luc., III, 22.)
+T:Pent07-0		Divites æternitatis.
+T:Pent07-0		Esto fidelis usque ad mortem. (Apoc., II, 10.)
+T:Pent07-1	mpus habent. (Eccles., III, 1.)	Omnia tempus habent. (Eccles., III, 1.)
+D:04-25		Quæcumque pudica, quæcumque justa, quæcumque sancta, quæcumque amabilia. (Philipp., IV, 8.)
+D:06-24		Marc, I, 2 et seq.
+D:06-24		Puer autem crescebat et confortabatur spiritu. (Luc., I, 80.)
+T:Pent13-6		Domine Jesu, contemni pro te.
+T:Pent13-6		Humiliatio est via ad humilitatem. (S. Bern., ep. LXXXVII.)
+T:Pent19-2	Deus caritas est.	Deus caritas est. (I Joan., IV, 16.)
+T:Pent19-5		Memoria Dei excludit omnia flagitia.
+T:Pent19-5		Non est Deus in conspectu ejus : inquinatæ sunt viæ illius in omni tempore. (Ps. X (sec. Hebr.) 5.)
+T:Pent19-5		Declinaverunt oculos suos ut non viderent cœlum. (Daniel., XIII, 9.)
+T:Pent19-5		Peccavi in cœlum et coram te. (Luc., XV, 18.)
+T:Pent20-3	vil.,Ger.., 19, 7.)	vitæ. (Gen., II, 7.)
+T:Pent22-3		Væ qui sapientes estis in oculis vestris. (Isai., V, 21.)
+T:Pent23-5		Cibi deliciarum atque luxuriæ.
+D:08-21		Deus meus et omnia.
+D:08-21		Mortui estis. (Coloss., III, 3.)
+D:09-29		II Thessal., II, 8 et seq.
+D:09-29		Michael et angeli ejus præliabantur cum dracone. (Apoc., XII, 7.)
+D:10-02		Quis ut Deus ?
+T:Pent07-1	Sufficit dici malitia qua. (Alatth., 11, 31.)	Sufficit diei malitia sua. (Matth., VI, 34.)

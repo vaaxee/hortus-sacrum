@@ -69,6 +69,8 @@ Méthode de Chaignon (`chaignon/notes.py`, `appels.py`) adaptée aux PDF de Goog
 ## Hamon : reprise sur les images (25 déc.)
 
 `hamon/relecture_25dec/` : outils et décisions de la reprise (bilan : `docs/audits/RELECTURE_HAMON_2026-12-25.md`).
+`perdus.py <ancien> <nouveau> <sortie>` y liste les passages de l'ancien texte qui ne subsistent nulle part : à lancer
+après toute relecture qui retire du texte.
 `comparer.py`, `v2.py`, `ops.py` alignent le texte sur deux lectures neuves ; `sheet*.py`, `susv.py`, `loc.py`, `motifs.py`
 font les planches ; `integrer.py <dossier de travail>` écrit le recueil. Les scripts `f*.py`, `fz*.py` portent des
 décisions liées à une étape précise : ils servent de trace, pas de chaîne rejouable (les images et les lectures ne sont

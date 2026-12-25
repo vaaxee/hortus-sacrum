@@ -17,7 +17,8 @@ titres = {int(a): b for a, b in lit('titres.tsv')}
 CLES = {154: None, 362: 'T:Pent18-0'}
 notes = {}
 for cle, avant, apres in lit('notes.tsv'):
-    notes.setdefault(cle, []).append((avant, apres))
+    notes.setdefault(cle, []).append((avant.replace('\\n', '\n'), apres.replace('\\n', '\n')))
+evang = {c: v.replace('\\n', '\n') for c, v in lit('evangiles.tsv')}
 rang = {(x['cle'], x['page_pdf']): i for i, x in enumerate(r['entrees'])}
 tn, fin = [], []
 for i, x in enumerate(h):
@@ -25,8 +26,12 @@ for i, x in enumerate(h):
     y['titre'] = titres.get(i, re.sub(r' +,', ',', x['titre']))
     y['sommaire'] = t[f'{i}|sommaire']
     corps = t[f'{i}|corps' if i != 154 else '153|corps'].rstrip()
+    if x['cle'] in evang:
+        ev = evang.pop(x['cle'])
+        corps += '\n\n' + ev
+        tn.append((x['cle'], 'corps', x['tome'], x['page_pdf'], '', ev, 'image'))
     n = x['corps'][x['corps'].find('### Notes'):].rstrip() if '### Notes' in x['corps'] else ''
-    for avant, apres in notes.pop(x['cle'], []):
+    for avant, apres in notes.pop(x['cle'], []) + notes.pop(f"{x['cle']}@{x['page_pdf']}", []):
         if avant:
             assert n.count(avant) == 1, (x['cle'], avant)
             n = n.replace(avant, apres)
@@ -47,7 +52,7 @@ for i, x in enumerate(h):
         fin.append(y)
     else:
         r['entrees'][j] = y
-assert not notes, notes
+assert not notes and not evang, (notes, evang)
 assert len(fin) == 6, len(fin)
 r['entrees'] += fin
 r['provenance'] = ('Google Livres (PDF fournis par l’utilisateur) ; titres, sommaires et corps comparés aux images du '

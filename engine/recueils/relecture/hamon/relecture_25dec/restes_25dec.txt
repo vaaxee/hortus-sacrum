@@ -42,3 +42,8 @@ t2 T:Pent07-3 : « heureus ou malheureuse »
 T:Quad1-4 « amour-propre » ; T:Quad4-3 « lèse-majesté » ; D:12-21 « ? »
 # Notes latines : 351 sections héritées de la première reconnaissance ; seules celles de notes.tsv ont été lues sur l'image.
 t3 : quelque(fois), trait de fin de ligne absent
+# Notes remises le 25 déc. : lues sur l'image, avec un signe usé
+t1 T:Quad1-0 : « (Serm. III.) », renvoi baveux
+t1 D:01-25 : « discipulum » (S. Bern., ep. LXXXVII), mot en partie usé
+t1 T:Epi5-4 : « (Deut., XXXII, 7.) », renvoi taché : note non ajoutée (elle n'était pas dans le recueil)
+# Coquilles du livre gardées dans les notes : « poerantur » (T:Pent03-0), « Ecee » (D:11-21)

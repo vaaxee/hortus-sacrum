@@ -21,9 +21,9 @@ douteux ont été vus. Une faute commune aux trois lectures et formant un mot fr
 
 | | |
 |---|---|
-| Décisions tracées | 10 244 (`engine/recueils/relecture/hamon/relecture_25dec/decisions_25dec.tsv`) |
-| dont vues sur l'image | 4 376 (« image », « accent-img », « page », tables des matières) |
-| dont accord des deux lectures neuves, règle de mise en page | 5 868 |
+| Décisions tracées | 10 514 (`engine/recueils/relecture/hamon/relecture_25dec/decisions_25dec.tsv`) |
+| dont vues sur l'image | 4 646, soit 4 201 « image », 261 « accent-img » (accents), 88 « page » (page relue en entier), 94 « image (table des matières) » et 2 « table des matières » |
+| dont accord des deux lectures neuves, règle de mise en page | 5 868 (toutes les autres valeurs de la colonne « preuve ») |
 | Titres lus sur les tables des matières | 94 lignes corrigées |
 | Méditations retrouvées | 6 : T:Adv3-1, T:Adv3-5, D:01-03, T:Pent01-6, T:Pent12-2, T:Pent13-4 |
 
@@ -40,6 +40,46 @@ ces lignes. Le texte voisin affiché avec elles montrait encore quelques fautes 
 « nous à aimés ») ; leurs familles ont été cherchées dans tout le recueil et corrigées. Ce tirage est petit : il ne
 prouve pas l'absence de fautes.
 
+## Notes et évangiles remis à leur place
+
+La première livraison avait retiré du corps des notes de bas de page que l'ancienne reconnaissance y avait mêlées, sans
+les remettre toutes sous « ### Notes ». Comparaison refaite entre l'ancien texte et le nouveau (`perdus.py`, puis ligne
+à ligne avec les bas de page) ; chaque note a été lue sur l'image.
+
+| | |
+|---|---|
+| Notes remises dans les « Notes » de leur méditation | 199 |
+| Déjà présentes | 8 |
+| Notes tronquées ou abîmées complétées sur l'image | 13 |
+| Notes des mêmes pages que le recueil n'avait jamais eues, ajoutées | 56 |
+| Illisibles | 0 (deux ont un signe usé : `restes_25dec.txt`) |
+
+Une note va à la méditation qui porte son appel ; en bas d'une page où commence une méditation, c'est souvent la
+précédente. Elle prend le numéro suivant de la section, et non celui de la page.
+
+Trois évangiles du lendemain avaient aussi disparu ; ils sont remis, d'après l'image, à la fin de la méditation qui les
+précède, comme les autres évangiles du recueil (`evangiles.tsv`) : 1er janvier (fin de D:12-31), vendredi de Pâques (fin
+de T:Pasc0-4), dimanche de la Trinité (fin de T:Pasc7-6). Ils ne sont donc pas dans l'entrée du jour même.
+
+## Avis de l'auteur retirés du corps
+
+Ces avis renvoient à la disposition des volumes, non à la méditation où l'ancien découpage les avait laissés. Texte lu
+sur l'image :
+
+- fin de T:Quad4-6 (t. I, vue 432) : « SAINTS DONT LES FÊTES, PLACÉES A JOURS FIXES, NE SUIVENT PAS LE COURS VARIABLE DE
+  LA LITURGIE. — 30 NOVEMBRE. SAINT ANDRÉ, APOTRE. Voyez les Méditations des saints du troisième volume, où nous avons
+  placé la Méditation sur cet apôtre, parce que souvent sa fête se trouve avant le premier dimanche de l'Avent. »
+- fin de D:01-29 (t. I, vue 457) : « 2 FÉVRIER. LA PURIFICATION DE MARIE ET LA PRÉSENTATION DE N. S. Voyez les
+  Méditations ci-dessus, p. 205 et suivantes »
+- fin de D:09-29 (t. III, vue 406) : « OCTOBRE. La liturgie romaine consacrant à la sainte Vierge le premier dimanche de
+  ce mois sous le titre de NOTRE-DAME DU ROSAIRE ; le second sous le titre de LA MATERNITÉ DIVINE DE MARIE ; le troisième
+  sous le titre de SA PURETÉ ; le quatrième sous le titre du PATRONAGE DE LA SAINTE VIERGE, nous placerons ici les
+  Méditations sur ces QUATRE sujets. »
+- fin de T:Pent24-6 (t. III, vue 375) : « [N]OTA. — Les Méditations pour remplir les semaines qui restent jusqu'à l'Avent
+  doivent se prendre : 1° dans les dernières semaines après l'Épiphanie, tome Ier ; 2° dans les Méditations omises aux
+  jours de fête des Saints, parce que la méditation sur la fête a pris la place de la méditation courante. » (le N est
+  effacé sur le scan)
+
 ## Corrections de l'utilisateur
 
 Elles sont attachées au rang de l'entrée (`recueils-perso.ts`, `avecSurcharges`). Les 437 rangs sont donc inchangés et
@@ -48,6 +88,6 @@ les six méditations retrouvées sont à la fin du fichier ; l'app les trouve pa
 ## Reste
 
 - `restes_25dec.txt` : lettres coupées ou usées rétablies d'après leur forme, passages douteux laissés.
-- **Notes latines** : les sections « Notes » viennent de l'ancienne reconnaissance et n'ont pas été relues, sauf celles
-  de `notes.tsv`. Des notes manquent encore.
+- **Notes latines** : les notes héritées de l'ancienne reconnaissance n'ont pas été relues, sauf celles de `notes.tsv` ;
+  elles gardent des fautes. Environ 800 notes du livre ne sont pas dans le recueil et n'y ont jamais été.
 - Le champ `table` (non affiché) garde l'ancienne reconnaissance.

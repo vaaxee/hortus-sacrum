@@ -10111,135 +10111,405 @@ D:11-30	corps	3	479		surla croixmême	sur la croix même	espace	3
 D:11-30	corps	3	480		,	.	ponct	3
 D:11-30	corps	3	480		>		suppr	3
 D:11-30	corps	3	480			TABLE DES MATIÈRES DU TROISIÈME VOLUEB PRIÈRES DU MATIN ET DU SOIR... 2 0 0 0 00 0 00 0000800 — Huitième Dimanche après la Pentecôte. — Dieu notre souverain "Maître.. e ee À e «©. e eo © %. Lundi. — Excellence de l'oraison et préparation qu elle demande.. Mardi. — Méthode d'oraison........ 2000 000500 Mercredi. — Des distractions et sécheresses dans l'oraison..... Jeudi. — Prix du temps.... 2... 8 0 +0 0 0 1 0000 Vendredi. — Bon emploi du temps...... 0... 00000 Samedi. — Perte du temps.... Neuvième Dimanche après la Pentecôte. — "Jésus pleure sur Jérusalem.... 00000008 5 5 0 0 0 0 0 0 0 000 0 0 Lundi. — Manière de prendre ses repas saintement,....... Mardi. — Défauts et vertus des conversations,........ Mercredi. — Règles à observer dans les conversations...... Jeudi. — Dangers des visites dans le monde..... 2... Vendredi. — Règles à observer dans les visites.........… Samedi. — Du coucher........... Dixième Dimanche après la Pentecôte. — Qu'est-ce que l'humilité ? Lundi. --Première raison d'être bien humble : mihil sumus.. Mardi. — Deuxième raison : nikil habemus.... 2.... 2 0 6 Mercredi. — Troisième raison : nihil possumus..... Jeudi. — Quatrième raison : nikil valemus,... 2. 2.200 0 0 Vendredi. — Cinquième raison : peccavimus......... Samedi, — Sixième raison : nous nous estimons et voulons être estimés.... 2... 26.…. :… + + 0 +06 Onzième Dimanche eprès la Pentecôte. -'Guérison miraculeuse.... Lundi. — Septième raison d'être bien humble : que sommes-nous en comparaison des saints?......... 0... Mardi. — Huitième raisen : Dieu hait l'estime de soi et le désir d'être estimé........ e +. ee + % ww % » Mercredi. — Neuvième raison : Dieu aime les'humbles......À Jeudi. — Dixième raison : tous les saints ont aimé l'humilité.. »	bloc	3
+T:Adv1-1	notes	1	32			Veni et jam noli tardare, o Adonaï, o Emmanuel, o Rex gentium, Sancte sanctorum, expectatio populorum, desiderium collium æternorum, sol justitiæ, splendor luminis æterni. Veni, Domine Jesu, veni. (Grandes Antiennes des O de l'Avent.)	image	integrer
+T:Adv1-5	notes	1	45			Vanitas vanitatum, et omnia vanitas... Vidi cuncta quæ fiunt sub sole, et ecce universa vanitas, et afflictio spiritus. (Eccles., I, 2, 14.)	image	integrer
+T:Adv1-5	notes	1	45			Omnia fui, et nihil expedit.	image	integrer
+T:Adv1-5	notes	1	45			Semper dicit : Affer, affer ; nunquam dicit : Satis est. (Prov., XXX, 15 et seqq.)	image	integrer
+T:Adv1-5	notes	1	45			Fecisti nos ad te, Domine, et inquietum est cor nostrum, donec requiescat in te. (Conf., lib. I, cap. I.)	image	integrer
+T:Adv1-5	notes	1	45			Non saturatur oculus visu, nec auris auditu impletur. (Eccles., I, 8.)	image	integrer
+T:Adv1-5	notes	1	45			Amata inquinant, possessa onerant, amissa cruciant. (S. Bern.)	image	integrer
 T:Adv2-0	titre	1	51		Deuxième Dimanche, C Deuxième préparation à Noël	Deuxième préparation à Noël	image (table des matières)	integrer
+T:Adv2-1	notes	1	54			Sic Deus dilexit mundum, ut Filium suum unigenitum daret. (Joan., III, 16.)	image	integrer
+T:Adv2-4	notes	1	63			Per ipsum, et cum ipso, et in ipso.	image	integrer
 T:Adv2-4	titre	1	63		Gloire de Dieu parl'Incarnation	Gloire de Dieu par l'Incarnation	image (table des matières)	integrer
 T:Adv3-0	notes	1	72			Domine, noverim te, ut amem te.	image	integrer
+T:Adv3-0	notes	1	72			Flecto genua mea ad Patrem..., ut det vobis... scire supereminentem scientiæ caritatem Christi, ut impleamini in omnem plenitudinem Dei. (Eph., III, 14, 16, 19.)	image	integrer
+T:Adv3-0	notes	1	72			In te complacui. (Marc., I, 11.)	image	integrer
+T:Adv3-0	notes	1	72			Gloria in altissimis Deo. (Luc., II, 14.)	image	integrer
+T:Adv3-0	notes	1	72			Medius autem vestrum stetit, quem vos nescitis. (Joan., I, 26.)	image	integrer
+T:Adv3-0	notes	1	72			Vadam, et videbo visionem hanc magnam. (Exod., III, 3.)	image	integrer
+T:Adv3-1	notes	1	75			Verbum caro factum est !	image	integrer
+T:Adv3-1	notes	1	75			Modus diligendi Deum est diligere sine modo.	image	integrer
+T:Adv3-2	notes	1	78			Quid nunc Christus ?	image	integrer
 T:Adv3-3	titre	1	81		Vie de prison , de solitude et de silence du Verbe incarné	Vie de prison, de solitude et de silence du Verbe incarné	image (table des matières)	integrer
 T:Adv3-6	titre	1	89		Sa Vie recueillic au sein de sa mère	Sa Vie recueillie au sein de sa mère	image (table des matières)	integrer
 T:Adv4-0	titre	1	93		Préparation prochaine à Neël	Préparation prochaine à Noël	image (table des matières)	integrer
+T:Adv4-1	notes	1	96			Baptismo habeo baptizari, et quomodo coarctor usquedum perficiatur ? (Luc., XII, 50.)	image	integrer
+D:12-25	notes	1	110			Magnus Dominus et laudabilis nimis ; parvulus Dominus et amabilis nimis. (S. Bern., de Nativ.)	image	integrer
+D:12-25	notes	1	110			Nolite timere. (Luc., II, 10.)	image	integrer
+D:12-25	notes	1	110			Parvulus Dominus et amabilis nimis.	image	integrer
+D:12-25	notes	1	110			Præbe, fili mi, cor tuum mihi. (Prov., XXIII, 26.)	image	integrer
+D:12-25	notes	1	110			Parvulus Dominus et amabilis nimis.	image	integrer
+D:12-28	notes	1	120			Momentaneum et leve tribulationis nostræ... æternum gloriæ pondus operatur in nobis. (II Cor., IV, 17.)	image	integrer
+D:12-28	notes	1	120			Deus, cujus præconium Innocentes martyres non loquendo, sed moriendo confessi sunt.	image	integrer
+D:12-31	corps	1	129			1er JANVIER ÉVANGILE SELON SAINT LUC, II, 8.¶¶En ce temps-là, le huitième jour auquel l'Enfant devait être circoncis étant arrivé, il fut nommé JÉSUS, qui était le nom que l'ange lui avait donné avant qu'il fût conçu dans le sein de sa mère.	image	integrer
 D:01-06	notes	1	147			Non vos me elegistis ; sed ego elegi vos. (Joan., XV, 16.)	image	integrer
 D:01-06	titre	1	147		L'Épiphanie. . Vocation des mages	L'Épiphanie. — Vocation des mages	image (table des matières)	integrer
+D:01-08	notes	1	152			Videntes stellam, gavisi sunt gaudio magno valde. (Matth., II, 10.)	image	integrer
+D:01-08	notes	1	152			Si scires donum Dei ! (Joan., IV, 10.)	image	integrer
+D:01-08	notes	1	152			Et procidentes adoraverunt. (Matth., II, 11.)	image	integrer
 T:Epi1-0	titre	1	164		onduite d'Hérode	Conduite d'Hérode	image (table des matières)	integrer
 T:Epi1-4	titre	1	176		Jésus-Christ le maitre qui nous enseigne	Jésus-Christ le maître qui nous enseigne	image (table des matières)	integrer
+T:Epi1-5	notes	1	179			Quos præscivit, et prædestinavit conformes fieri imaginis Filii sui. (Rom., VIII, 29.)	image	integrer
+T:Epi1-5	notes	1	179			Spes unica. (Hymne Vexilla Regis.)	image	integrer
+T:Epi1-5	notes	1	179			Vivo, jam non ego : vivit vero in me Christus. (Galat., II, 20.)	image	integrer
+T:Epi1-5	notes	1	179			Scio cui credidi. (II Timoth., I, 12.)	image	integrer
+T:Epi1-5	notes	1	179			Non confundar. (Ps. XXX, 2.)	image	integrer
+T:Epi1-6	notes	1	181			Ex tota mente. (Marc., XII, 30.)	image	integrer
 T:Epi2-1	titre	1	188		S Jésus-Christ nous enseigne à quoi.attacher notre cæur	Jésus-Christ nous enseigne à quoi attacher notre cœur	image (table des matières)	integrer
+T:Epi2-2	notes	1	190			A meipso non veni. (Joan., VII, 28.)	image	integrer
+T:Epi2-2	notes	1	190			Spiritus Domini super me... evangelizare... misit me. (Luc., IV, 18.)	image	integrer
+T:Epi2-2	notes	1	190			Ubi erat impetus spiritus, illuc gradiebantur. (Ezech., I, 1, 2.)	image	integrer
+T:Epi3-2	notes	1	210			Novissimum virorum. (Is., LIII, 3.)	image	integrer
+T:Epi3-2	notes	1	210			Ego sum vermis, et non homo. (Ps. XXI, 7.)	image	integrer
+T:Epi3-2	notes	1	210			Respexit humilitatem ancillæ suæ. (Luc., I, 48.)	image	integrer
+T:Epi3-2	notes	1	210			Beati pauperes spiritu. (Matth., V, 3.)	image	integrer
+T:Epi3-2	notes	1	210			Evidentissimum electorum signum.	image	integrer
+T:Epi3-3	notes	1	212			Humilitas casum nescit.	image	integrer
+T:Epi3-4	notes	1	215			Placeo mihi... in contumeliis. (II Cor., XII, 10.)	image	integrer
 T:Epi4-2	titre	1	229		École de simplicité . :	École de simplicité	image (table des matières)	integrer
+T:Epi4-3	notes	1	233			Hostias et oblationes... pro peccato noluisti... Ecce venio, ut faciam, Deus, voluntatem tuam. (Heb., X, 5 et seq.)	image	integrer
 T:Epi4-6	notes	1	242		Nunc dimittis servum tuum in pacem	Nunc dimittis servum tuum, Domine. (Luc., II, 29.)	image	integrer
+T:Epi5-1	notes	1	248			Pater, fiat voluntas tua.	image	integrer
+T:Epi5-4	notes	1	257			Interrogantem eos. (Ibid.)	image	integrer
+T:Epi5-5	notes	1	260			Dixi : Nunc cœpi.	image	integrer
+T:Epi5-6	notes	1	263			In laboribus a juventute mea. (Ps. LXXXVII, 16.)	image	integrer
+T:Epi6-2	notes	1	272			Erat subditus illis. (Luc., II, 51.)	image	integrer
+T:Epi6-2	notes	1	272			Erat subditus illis.	image	integrer
+T:Epi6-3	notes	1	275			O beata solitudo ! o sola beatitudo !	image	integrer
+T:Epi6-3	notes	1	275		ad cor ejus. ( Os., ii, 14.)	ad cor ejus. (Os., II, 14.) Ibi aer purior, cœlum apertius, familiarior Deus.	image	integrer
+T:Quadp1-0	notes	1	287			Sive manducatis, sive bibitis, sive quid aliud facitis, omnia in gloriam Dei facite. (I Cor., X, 31.)	image	integrer
 T:Quadp1-0	titre	1	287		La Septuagésime. Dieu nous appelle à le servir	La Septuagésime. — Dieu nous appelle à le servir	image (table des matières)	integrer
 T:Quadp1-2	notes	1	293			Fructus Spiritus…. gaudium, pax. (Gal., V, 22.)	image	integrer
 T:Quadp1-2	notes	1	293			Secura mens quasi juge convivium. (Prov., XV, 15.)	image	integrer
 T:Quadp1-2	notes	1	293			Adhærere Deo bonum est. (Ps. LXXII, 28.)	image	integrer
 T:Quadp1-2	notes	1	293			Pater, non mea voluntas, sed tua fiat… (Luc.)	image	integrer
 T:Quadp1-4	titre	1	299		omment user des créatures pour le service de Dieu	Comment user des créatures pour le service de Dieu	image (table des matières)	integrer
+T:Quadp1-5	notes	1	302			Ipsius enim et genus sumus. (Act., XVII, 28.)	image	integrer
+T:Quadp1-5	notes	1	302			Amicus Dei, si voluero, ecce nunc fio. Deum meum a te nemo tollere potest.	image	integrer
+T:Quadp1-6	notes	1	304			Vive cum paucis ut salvari merearis cum paucis.	image	integrer
+T:Quadp2-2	notes	1	314			Christo confixus sum cruci. (Gal., II, 19.)	image	integrer
 T:Quadp3-0	titre	1	330		Quinquagésime. —. Le Temps du carnaval	Quinquagésime. — Le Temps du carnaval	image (table des matières)	integrer
 T:Quadp3-3	titre	1	338		des Cendres. – Pensée de la mort	Mercredi des Cendres. — Pensée de la mort	image (table des matières)	integrer
+T:Quad1-0	notes	1	349			Qui non est tentatus, quid scit ? (Eccli., XXXIV, 9.)	image	integrer
+T:Quad1-0	notes	1	349			Nolui delere eos..., ut habeatis hostes. (Jud., II, 3.)	image	integrer
+T:Quad1-0	notes	1	349			Bonum est animæ timere ne cadat et habere quod vincat. (Serm. III.)	image	integrer
 T:Quad1-2	titre	1	355		Le Sacrement de Pénitence . O	Le Sacrement de Pénitence	image (table des matières)	integrer
+T:Quad2-2	notes	1	374			Hic est Filius meus dilectus, in quo mihi bene complacui : ipsum audite. (Matth., XVII, 5.)	image	integrer
+T:Quad2-3	notes	1	377			Quam sordet tellus, cum cœlum aspicio !	image	integrer
+T:Quad2-3	notes	1	377			Si labor terret, merces invitet.	image	integrer
+T:Quad2-4	notes	1	380			Aspicientes in auctorem fidei et consummatorem Jesum, qui, proposito sibi gaudio, sustinuit crucem, confusione contempta. (Heb., XII, 2.)	image	integrer
 T:Quad3-2	titre	1	395		ontrition souveraine et surnaturelle	Contrition souveraine et surnaturelle	image (table des matières)	integrer
 T:Quad4-5	titre	1	426		Le Précieux Sang.. 0	Le Précieux Sang	image (table des matières)	integrer
+D:12-08	notes	1	436			Tota pulchra es..., et macula non est in te.	image	integrer
+D:12-08	notes	1	436			Multæ filiæ congregaverunt divitias, tu supergressa es universas. (Prov., XXXI, 29.)	image	integrer
+D:12-08	notes	1	436			Sanctificavit tabernaculum suum Altissimus. (Ps. XLV, 5.)	image	integrer
+D:12-09	notes	1	439			Non progredi regredi est.	image	integrer
+D:12-21	notes	1	442		mieux désormais.	Infer digitum tuum huc.	image	integrer
+D:01-25	notes	1	451			Domine, quid me vis facere ?	image	integrer
+D:01-25	notes	1	451			Adauge nobis fidem.	image	integrer
+D:01-25	notes	1	451			Qui sibi confidit, stulto se discipulum subdit. (S. Bern., ep. LXXXVII.)	image	integrer
 D:01-25	titre	1	451		onversion de saint Paul	Conversion de saint Paul	image (table des matières)	integrer
+D:01-29	notes	1	454			Quid beatius nil desiderante in terris ?	image	integrer
 D:03-19	notes	1	460			Ite ad Joseph.	image	integrer
+D:03-21	notes	1	465			Ite ad Joseph.	image	integrer
+D:03-21	notes	1	465			Omnis gloria ... ejus ab intus. (Ps., XLIV, 14.)	image	integrer
+D:03-21	notes	1	465			Quidquid Deus non est, nihil est, et pro nihilo computari debet.	image	integrer
+D:03-22	notes	1	468			Ama nesciri et pro nihilo reputari. (I Imit., II, 3.)	image	integrer
+D:03-22	notes	1	468			Joseph... cum esset justus. (Matth., I, 19.)	image	integrer
+D:03-23	notes	1	472			Et tuam ipsius animam pertransibit gladius.	image	integrer
 D:03-23	titre	1	472		SAINT JCSEPH ( 5• MÉDITATION)	Vie éprouvée de saint Joseph	image (table des matières)	integrer
 T:Quad5-0	titre	2	27		ombien Jésus crucifié nous aime ,	Combien Jésus crucifié nous aime	image (table des matières)	integrer
 T:Quad5-1	titre	2	30		ombien nous devons aimer Jésus crucifié ... ,	Combien nous devons aimer Jésus crucifié	image (table des matières)	integrer
 T:Quad5-2	titre	2	33		La croix , salut et consolation du chrétien	La croix, salut et consolation du chrétien	image (table des matières)	integrer
 T:Quad5-2	titre	2	35		La croix , force et gloire du chrétien	La croix, salut et consolation du chrétien	image (table des matières)	integrer
 T:Quad5-2	cle	2	35		T:Quad5-2	None	table des matières	integrer
+T:Quad5-3	notes	2	38			Nonne stultam fecit Deus sapientiam hujus mundi ? (I Cor., I, 20.)	image	integrer
 T:Quad5-3	titre	2	38			La croix, force et gloire du chrétien	image (table des matières)	integrer
+T:Quad5-4	notes	2	42			Domine, noverim te, noverim me : noverim te ut amem te ; noverim me ut oderim me.	image	integrer
+T:Quad5-4	notes	2	42			O anima, tanti vales !	image	integrer
 T:Quad5-4	titre	2	42		La croix , science du chrétien	La croix, science du chrétien	image (table des matières)	integrer
+T:Quad5-5	notes	2	45			Stabat Mater.	image	integrer
+T:Quad5-5	notes	2	45			Stabat juxta crucem Jesu. (Joan., XIX, 25.)	image	integrer
 T:Quad5-5	titre	2	45		ompassion de la sainte Vierge	Compassion de la sainte Vierge	image (table des matières)	integrer
 T:Quad6-1	titre	2	56		saint. Ce que Jésus-Christ souffrit de ses apôtres	Ce que Jésus-Christ souffrit de ses apôtres	image (table des matières)	integrer
 T:Quad6-2	titre	2	60		saint. Ce qu'il souffrit de ses ennemis	Ce qu'il souffrit de ses ennemis	image (table des matières)	integrer
+T:Quad6-3	notes	2	63			Præbe, fili mi, cor tuum mihi. (Prov., XXIII, 26.)	image	integrer
+T:Quad6-3	notes	2	63			Christo confixus sum cruci. (Gal., II, 19.)	image	integrer
+T:Quad6-3	notes	2	63			Si exaltatus fuero a terra, omnia traham ad meipsum. (Joan., XII, 32.)	image	integrer
+T:Quad6-3	notes	2	63			Trahe me post te. (Cantic., I, 3.)	image	integrer
 T:Quad6-3	titre	2	63		saint. - Jésus au Calvaire	Jésus au Calvaire	image (table des matières)	integrer
+T:Quad6-4	notes	2	66			O vere Deum, si dicere fas est, prodigum sui, præ desiderio hominis ! (Guerric., abbas, in Fest. Pent.)	image	integrer
 T:Quad6-4	titre	2	66		saint. Institution de l'Eucharistie et du sacerdoce	Institution de l'Eucharistie et du sacerdoce	image (table des matières)	integrer
+T:Quad6-5	notes	2	69			Sic Deus dilexit mundum.	image	integrer
+T:Quad6-5	notes	2	69			Quot vulnera, tot linguæ.	image	integrer
+T:Quad6-5	notes	2	69			Nudus nudum sequar.	image	integrer
+T:Quad6-5	notes	2	69			Caritas Christi urget nos... æstimantes hoc, quoniam... pro omnibus mortuus est Christus : ut et qui vivunt, jam non sibi vivant. (II Cor., V, 14, 15.)	image	integrer
+T:Quad6-5	notes	2	69			Præbe, fili mi, cor tuum mihi. (Prov., XXIII, 26.)	image	integrer
 T:Quad6-5	titre	2	69		saint. - Amour et conversion	Amour et conversion	image (table des matières)	integrer
+T:Quad6-6	notes	2	72			Sepultus, descendit ad inferos.	image	integrer
 T:Quad6-6	titre	2	72		saint. — Sépulture du Sauveur et sa descente aux limbes	Sépulture du Sauveur et sa descente aux limbes	image (table des matières)	integrer
 T:Pasc0-0	titre	2	76		Saint jour de Pâques . La Résurection , triomphe de la foi et de l'espérance	La Résurection, triomphe de la foi et de l'espérance	image (table des matières)	integrer
 T:Pasc0-2	titre	2	84		wiardi. Apparition aux apôtres rassemblés	Apparition aux apôtres rassemblés	image (table des matières)	integrer
+T:Pasc0-3	notes	2	88			Dominus est. (Joan., XXI, 7.)	image	integrer
+T:Pasc0-4	corps	2	92			VENDREDI DE PAQUES ÉVANGILE SELON SAINT MATTHIEU, XXVIII, 16¶¶En ce temps-là, les onze disciples étant allés en Galilée, sur la montagne que Jésus leur avait assignée, le Sauveur leur apparut, et ils l'adorèrent. Jésus, s'approchant d'eux, leur dit : Toute puissance m'a été donnée au ciel et sur la terre. Allez donc de ma part, instruisez tous les peuples, les baptisant au nom du Père, et du Fils, et du Saint-Esprit, leur apprenant à observer tout ce que je vous ai prescrit ; et voici que je suis avec vous tous les jours jusqu'à la consommation des siècles.	image	integrer
+T:Pasc1-5	notes	2	118			Eccles., I, 8.	image	integrer
 T:Pasc1-5	titre	2	118		Moyens d'avoir la paix : l'humilité et le renonce ment à la vie sensuelle	Moyens d'avoir la paix : l'humilité et le renoncement à la vie sensuelle	image (table des matières)	integrer
+T:Pasc2-1	notes	2	127			In loco pascuæ ibi me collocavit ; super aquam refectionis educavit me. (Ib., 2.)	image	integrer
+T:Pasc2-1	notes	2	127		os. (Ibid., 4.)	Et si ambulavero in medio umbræ mortis, non timebo mala : quoniam tu mecum es. (Ibid., 4.)	image	integrer
+T:Pasc2-1	notes	2	127			Ezech., XXXIV, 16.	image	integrer
+T:Pasc2-1	notes	2	127			Pertransiit benefaciendo et sanando omnes. (Act., X, 38.)	image	integrer
 T:Pasc2-2	titre	2	130		omment il nous nourrit	Comment il nous nourrit	image (table des matières)	integrer
 T:Pasc2-3	titre	2	133		Devoir de l'étudier et de le connaitre	Devoir de l'étudier et de le connaître	image (table des matières)	integrer
+T:Pasc2-4	notes	2	136			Venite ad me, omnes.	image	integrer
+T:Pasc2-4	notes	2	136			Mundus totus in maligno positus est. (I Joan., V, 19.)	image	integrer
 T:Pasc2-6	titre	2	142		Les trois vertus des brebis du bon Pastour	Les trois vertus des brebis du bon Pasteur	image (table des matières)	integrer
 T:Pasc3-5	notes	2	160			Christus caput est Ecclesiæ... membra sumus corporis ejus. (Ephes., V, 23 et 30.)	image	integrer
 T:Pasc3-5	notes	2	160			Filium suum unigenitum misit Deus in mundum, ut vivamus per eum. (I Joan., IV, 9.)	image	integrer
 T:Pasc3-5	notes	2	160			Si quis spivitum Christi non habet, hic non est ejus. (Rom., VIII, 9.)	image	integrer
+T:Pasc4-0	notes	2	167			Expedit vobis ut ego vadam.	image	integrer
+T:Pasc4-0	notes	2	167			Spiritu ferventes, Domino servientes. (Rom., XII, 11.)	image	integrer
 T:Pasc4-1	titre	2	170		auses des sécheresses	Causes des sécheresses	image (table des matières)	integrer
 T:Pasc4-2	titre	2	173		onduite à tenir dans les sécheresses	Conduite à tenir dans les sécheresses	image (table des matières)	integrer
+T:Pasc4-3	notes	2	176			Flabit spiritus ejus, et fluent aquæ. (Ps. CXLVII, 18.)	image	integrer
+T:Pasc4-3	notes	2	176			Renuit consolari anima mea, memor fui Dei et delectatus sum. (Ps. LXXVI, 3, 4.)	image	integrer
 T:Pasc4-3	titre	2	176		Mercre Autres règles de conduite dans les sécheresses	Autres règles de conduite dans les sécheresses	image (table des matières)	integrer
+T:Pasc4-5	notes	2	181			Soli Deo honor et gloria.	image	integrer
 T:Pasc5-1	titre	2	191		des Rogations Confiance en Dieu dans la prière	Confiance en Dieu dans la prière	image (table des matières)	integrer
 T:Pasc5-2	titre	2	195		des Rogations . - Ferveur et persévérance dans la prière	Ferveur et persévérance dans la prière	image (table des matières)	integrer
+T:Pasc5-3	notes	2	199			Opposuisti nubem tibi, ne transeat oratio. (Thren., III, 44.)	image	integrer
 T:Pasc5-3	titre	2	199		des Rogations . Défauts de nos prières	Défauts de nos prières	image (table des matières)	integrer
+T:Pasc5-4	notes	2	202			Sursum corda !	image	integrer
+T:Pasc5-4	notes	2	202			Desiderium habens dissolvi, et esse cum Christo. (Philipp., I, 23.)	image	integrer
+T:Pasc5-4	notes	2	202			Semper vivens ad interpellandum pro nobis. (Hebr., VII, 25.)	image	integrer
+T:Pasc5-4	notes	2	202			Ut appareat nunc vultui Dei pro nobis. (Hebr., IX, 24.)	image	integrer
+T:Pasc5-4	notes	2	202			Si quis peccaverit, advocatum habemus apud Patrem Jesum Christum justum, et ipse est propitiatio pro peccatis nostris. (I Joan., II, 1, 2.)	image	integrer
+T:Pasc5-4	notes	2	202			Talem habemus Pontificem qui consedit in dextera sedis magnitudinis in cœlis, sanctorum minister et tabernaculi veri. (Hebr., VIII, 1 et seq.) Habentes Pontificem magnum qui penetravit cœlos, Jesum Filium Dei, teneamus confessionem. (Hebr., IV, 14.)	image	integrer
+T:Pasc5-4	notes	2	202			Præcursor pro nobis introivit Jesus. (Hebr., VI, 20.)	image	integrer
+T:Pasc5-4	notes	2	202			Sicut aquila provocans ad volandum pullos suos, et super eos volitans. (Deut., XXXII, 11.)	image	integrer
 T:Pasc5-6	notes	2	208			Regnum cœlorum vim patitur. (Matth., XI, 12.)	image	integrer
 T:Pasc5-6	notes	2	208			Contendite intrare per angustam portam. (Luc., XIII, 24.)	image	integrer
 T:Pasc5-6	notes	2	208			Momentaneum et leve tribulationis nostræ,... æternum gloriæ pondus operatur in nobis. (II Cor., IV, 17.)	image	integrer
 T:Pasc5-6	notes	2	208			Non sunt condignæ passiones hujus temporis ad futuram gloriam, quæ revelabitur in nobis. (Rom., VIII, 18.)	image	integrer
 T:Pasc5-6	notes	2	208			Vos autem sedete in civitate, quoadusque induamini virtute ex alto. (Luc., XXIV, 49.)	image	integrer
+T:Pasc6-1	notes	2	216			Natura est veluti liber divinitate plenus, et speculum divinorum. Omnia clamant ut diligas.	image	integrer
+T:Pasc7-0	notes	2	236			Emittes Spiritum tuum, et creabuntur. (Ps. CIII, 30.)	image	integrer
 T:Pasc7-0	titre	2	236		Saint jour de la Pentecôte . Descente du Saint-Esprit	Descente du Saint-Esprit	image (table des matières)	integrer
+T:Pasc7-1	notes	2	239		Spiritus ojus ornavit celos. (Job, xxvi, 13.)	Spiritus ejus ornavit cœlos. (Job, XXVI, 13.) — Emittes Spiritum tuum, et creabuntur. (Ps., CIII, 30.)	image	integrer
+T:Pasc7-3	notes	2	246			Veni, Creator Spiritus, mentes tuorum visita.	image	integrer
+T:Pasc7-3	notes	2	246			Nec est qui se abscondat a calore ejus. (Ps. XVIII, 7.)	image	integrer
+T:Pasc7-3	notes	2	246			Spiritus veritatis docebit vos omnem veritatem. (Joan., XVI, 13.)	image	integrer
+T:Pasc7-3	notes	2	246			Unctio ejus docet vos de omnibus. (I Joan., II, 27.)	image	integrer
+T:Pasc7-3	notes	2	246		Ibant gaudentes..., quoniam digni	Ibant gaudentes..., quoniam digni habiti sunt pro nomine Jesu contumeliam pati. (Act., V, 41.)	image	integrer
+T:Pasc7-3	notes	2	246			Ipse Spiritus postulat pro nobis gemitibus inenarrabilibus. (Rom., VIII, 26.)	image	integrer
+T:Pasc7-3	notes	2	246			In quo clamamus : Abba (Pater) ! (Rom., VIII, 15.)	image	integrer
+T:Pasc7-3	notes	2	246			Nos vero orationi... instantes erimus. (Act., VI, 4.)	image	integrer
+T:Pasc7-4	notes	2	249			Loquere, Domine, quia audit servus tuus. (I Reg., III, 9.)	image	integrer
+T:Pasc7-4	notes	2	249			Audiam quid loquatur in me Dominus Deus. (Ps. LXXXIV, 9.)	image	integrer
+T:Pasc7-4	notes	2	249			Ubi erat impetus spiritus, illuc gradiebantur. (Ezech., I, 12.)	image	integrer
+T:Pasc7-4	notes	2	249			Laudamus te, benedicimus te, gratias agimus tibi.	image	integrer
+T:Pasc7-4	notes	2	249			Si quis Spiritum Christi non habet, hic non est ejus. (Rom., VIII, 9.)	image	integrer
+T:Pasc7-4	notes	2	249			Nolite contristare Spiritum sanctum Dei. (Ephes., IV, 30.)	image	integrer
+T:Pasc7-4	notes	2	249			Spiritum nolite extinguere. (I Thess., V, 19.)	image	integrer
+T:Pasc7-4	notes	2	249			Erant traditi gratiæ Dei in opus quod compleverunt. (Act., XIV, 25.)	image	integrer
+T:Pasc7-6	corps	2	255			DIMANCHE DE LA TRINITÉ ÉVANGILE SELON SAINT MATTHIEU, XXVIII, 18¶¶En ce temps-là, Jésus dit à ses disciples : Toute puissance m'a été donnée dans le ciel et sur la terre. Allez donc, instruisez tous les peuples et baptisez-les au nom du Père, et du Fils, et du Saint-Esprit ; et apprenez-leur à observer tous les préceptes que je vous ai donnés. Voici que, dès à présent, je serai avec vous tous les jours jusqu'à la consommation des siècles.	image	integrer
 T:Pent01-0	titre	2	258		Mystère de la Trinité , charme de la foi	Mystère de la Trinité, charme de la foi	image (table des matières)	integrer
 T:Pent01-2	titre	2	265		ulte de la sainte Trinité	Culte de la sainte Trinité	image (table des matières)	integrer
+T:Pent01-4	notes	2	272			Pro nostra et totius mundi salute. (Offert. Missæ.)	image	integrer
+T:Pent01-4	notes	2	272			Venite ad me, omnes qui laboratis et onerati estis, et ego reficiam vos. (Matth., XI, 28.)	image	integrer
 T:Pent01-4	titre	2	272		de la Fête- Dieu . L'Eucharistie	L'Eucharistie	image (table des matières)	integrer
+T:Pent01-5	notes	2	275		Cum sit ditissimus, plus dare non habuit.	Cum sit sapientissimus, plus dare nescivit ; cum sit potentissimus, plus dare non potuit ; cum sit ditissimus, plus dare non habuit.	image	integrer
 T:Pent01-5	titre	2	275		L'Eucharistie, mystère de sagesse , de puissance et de générosité	L'Eucharistie, mystère de sagesse, de puissance et de générosité	espace	integrer
 T:Pent01-6	notes	2	279			Per ipsum offeramus hostiam laudis semper Deo. (Hebr., XIII, 15.)	image	integrer
 T:Pent01-6	notes	2	279			Matth., III, 17.	image	integrer
+T:Pent02-2	notes	2	289			Accedamus cum vero corde in plenitudine fidei. (Hebr., X, 22.)	image	integrer
+T:Pent02-2	notes	2	289			Consolatores onerosi. (Job, XVI, 2.)	image	integrer
+T:Pent02-2	notes	2	289			Venite ad me, omnes qui laboratis et onerati estis, et ego reficiam vos. (Matth., XI, 28.)	image	integrer
 T:Pent02-2	titre	2	289		L'Eucharistie , force et consolation du chrétien	L'Eucharistie, force et consolation du chrétien	espace	integrer
+T:Pent02-5	notes	2	298			Quidquid Deus non est, nihil est. (III Imit., XXXI, 2.)	image	integrer
+T:Pent02-5	notes	2	298			Exod., III, 14.	image	integrer
 T:Pent02-5	titre	2	298		La Messe , hommage d'estime rendu à Dieu	La Messe, hommage d'estime rendu à Dieu	espace	integrer
 T:Pent02-6	titre	2	301		ombien l'estime de Dieu est utile à l'âme	Combien l'estime de Dieu est utile à l'âme	image (table des matières)	integrer
+T:Pent03-0	notes	2	305			Operantur magna et reputant parva ; operantur multa et reputant pauca ; poerantur diu et reputant breve.	image	integrer
+T:Pent03-1	notes	2	308			Préf. de la Messe.	image	integrer
+T:Pent03-1	notes	2	308		Adorabo ad templum sanctum tuum in timor	Adorabo ad templum sanctum tuum in timore tuo. (Ps. V, 8.)	image	integrer
+T:Pent03-1	notes	2	308			Replebit eum spiritus timoris Domini. (Isai., XI, 3.)	image	integrer
+T:Pent03-1	notes	2	308			Exauditus est pro sua reverentia. (Hebr., V, 7.)	image	integrer
+T:Pent03-2	notes	2	311			Hostiam et oblationem noluisti ; corpus autem aptasti mihi... Tunc dixi : Ecce venio. (Hebr., X, 5, 7.)	image	integrer
+T:Pent03-2	notes	2	311			Quæ placita sunt ei, facio semper. (Joan., VIII, 29.)	image	integrer
+T:Pent03-2	notes	2	311			Non quod ego volo, sed quod tu. (Marc., XIV, 36.)	image	integrer
+T:Pent03-2	notes	2	311			Meus cibus est ut faciam voluntatem ejus qui misit me. (Joan., IV, 34.)	image	integrer
 T:Pent03-2	titre	2	311		La Messe , hommage de soumission rendu à Dieu	La Messe, hommage de soumission rendu à Dieu	espace	integrer
 T:Pent03-4	titre	2	318		La Messe , hommage d’expiation	La Messe, hommage d’expiation	espace	integrer
 T:Pent03-5	titre	2	321		La Messe , hommage de prière	La Messe, hommage de prière	espace	integrer
+T:Pent04-1	notes	2	330			Totus in usus nostros expensus.	image	integrer
 T:Pent04-3	titre	2	336		ommunion sacramentelle et spirituelle	Communion sacramentelle et spirituelle	image (table des matières)	integrer
 T:Pent05-0	titre	2	348		aractères de la vraie et solide vertu	Caractères de la vraie et solide vertu	image (table des matières)	integrer
 T:Pent05-3	titre	2	358		Mecredi . Manière de faire les visites au saint Sacremente	Manière de faire les visites au saint Sacrement	image (table des matières)	integrer
+T:Pent05-5	notes	2	364			Joann., IV, 13.	image	integrer
+T:Pent05-5	notes	2	364			Ibid.	image	integrer
+T:Pent06-0	notes	2	371			Dei enim sumus adjutores. (I Cor., III, 9.)	image	integrer
+T:Pent06-0	notes	2	371			Matth., XXV, 34, 35.	image	integrer
+T:Pent06-2	notes	2	377			Nemo repente fit summus. (S. Bern., de Vitæ ord. et mor. inform.)	image	integrer
+T:Pent06-3	notes	2	380			Bene omnia fecit. (Marc., VII, 37.)	image	integrer
+T:Pent06-4	notes	2	383			Age quod agis.	image	integrer
+T:Pent06-4	notes	2	383			In te complacui mihi. (Luc., III, 22.)	image	integrer
 T:Pent06-4	titre	2	383		Manière de bien faire 123 a..isiti ordinaires	Manière de bien faire les actions ordinaires	image (table des matières)	integrer
 T:Pent06-6	titre	2	389		Faire tout sous l'oeil de Dieu et en vue de Jésus Christ	Faire tout sous l'œil de Dieu et en vue de Jésus-Christ	image (table des matières)	integrer
+T:Pent07-0	notes	2	392			Divites æternitatis.	image	integrer
+T:Pent07-0	notes	2	392			Esto fidelis usque ad mortem. (Apoc., II, 10.)	image	integrer
 T:Pent07-0	titre	2	392		Les bonnes peuvres	Les bonnes œuvres	image (table des matières)	integrer
+T:Pent07-1	notes	2	395		mpus habent. (Eccles., III, 1.)	Omnia tempus habent. (Eccles., III, 1.)	image	integrer
+T:Pent07-1	notes	2	395		Sufficit dici malitia qua. (Alatth., 11, 31.)	Sufficit diei malitia sua. (Matth., VI, 34.)	image	integrer
+T:Pent07-2	notes	2	397			Sic te in omni facto et cogitatu deberes tenere, quasi statim esses moriturus. (I Imit., XXIII, 1.)	image	integrer
+T:Pent07-3	notes	2	400			Post hoc autem, judicium. (Hebr., IX, 27.)	image	integrer
+T:Pent07-3	notes	2	400			Ibunt hi in supplicium æternum, justi autem in vitam æternam. (Matth., XXV, 46.)	image	integrer
+T:Pent07-3	notes	2	400			Post hoc autem, judicium. (Hebr., IX, 27.)	image	integrer
+T:Pent07-3	notes	2	400			Redde rationem villicationis tuæ. (Luc., XVI, 2.)	image	integrer
+T:Pent07-3	notes	2	400			Inventus es minus habens. (Daniel, V, 27.)	image	integrer
+T:Pent07-3	notes	2	400			Divisum est regnum. (Ibid., 28.)	image	integrer
+T:Pent07-3	notes	2	400			Si nosmetipsos dijudicaremus, non utique judicaremur. (I Cor., XI, 31.)	image	integrer
+T:Pent07-3	notes	2	400		 2. Quid¶¶2. ad.ernitatcm ?	¶¶2. Quid hoc ad æternitatem ?	image	integrer
+T:Pent07-4	notes	2	403			Amor leve facit omne onerosum,... et omne amarum dulce ac sapidum efficit. (III Imit., V, 3.)	image	integrer
 T:Pent07-6	titre	2	408		S Le lever	Le lever	image (table des matières)	integrer
+D:04-25	notes	2	411			Quæcumque pudica, quæcumque justa, quæcumque sancta, quæcumque amabilia. (Philipp., IV, 8.)	image	integrer
+D:04-30	notes	2	414			Sub tuum præsidium confugimus, sancta Dei Genitrix.	image	integrer
 D:05-01	titre	2	418		for mai . - Saint Philippe et saint Jacques	Saint Philippe et saint Jacques	image (table des matières)	integrer
 F:sacre-coeur	titre	2	424		Sacré-Cour . Première méditation	Sacré-Cœur. — Première méditation	image (table des matières)	integrer
+F:sacre-coeur	notes	2	428			Sic nos amantem quis non redamaret ?	image	integrer
+F:sacre-coeur	notes	2	428		us dilexit munduin.	Sic Deus dilexit mundum.	image	integrer
+F:sacre-coeur	notes	2	432			Improperium expectavit cor meum et miseriam. (Ps. LXVIII, 21.)	image	integrer
+F:sacre-coeur	notes	2	432			Baptismo habeo baptizari, et quomodo coarctor usque dum perficiatur. (Luc., XII, 50.)	image	integrer
+D:06-24	notes	2	443			Marc, I, 2 et seq.	image	integrer
+D:06-24	notes	2	443			Puer autem crescebat et confortabatur spiritu. (Luc., I, 80.)	image	integrer
 D:07-19	titre	2	457		Saint Vincent de Paul . Première méditation .... 43C Deuxième méditation	Saint Vincent de Paul. Première méditation	image (table des matières)	integrer
+D:07-19	notes	2	461			Mandatum novum do vobis : ut diligatis invicem, sicut dilexi vos. (Joan., XIII, 34.)	image	integrer
 D:07-19	titre	2	461			Deuxième méditation	image (table des matières)	integrer
+D:08-04	notes	2	479			Orate pro invicem ut salvemini : multum enim valet deprecatio justi assidua. (Jac., V, 16.)	image	integrer
+T:Pent08-3	notes	3	34			Istæ sunt amoris fallaciæ, quæ ipsum amorem inflammant... ut ardentius exoptet, vehementius exardescat, studiosius inquirat, multiplicius inveniat quod quærebat. (S. Greg. in S. Matth.)	image	integrer
+T:Pent08-5	notes	3	39			In occupationibus sancti, in otio perierunt. (Ad frat. erem., serm. VI, inter Op. S. Aug.)	image	integrer
+T:Pent08-5	notes	3	39			Operantem uno dæmone pulsari, otiosum vero innumeris devastari. (Cass., lib. X, c. XIX.)	image	integrer
 T:Pent09-0	titre	3	45		Jésus pleure sur Jéru       %%% 征 研 团 如 归 的 纪 的 5 % 的 u 佔 5 % B salem	Jésus pleure sur Jérusalem	image (table des matières)	integrer
+T:Pent10-0	notes	3	65			Pater, in manus tuas commendo spiritum meum. (Luc., XXIII, 46.)	image	integrer
+T:Pent10-0	notes	3	65			Sanctis ipse somnus oratio est. (S. Hieron., ep. XXII ad Eustoch.)	image	integrer
+T:Pent10-0	notes	3	65			Omnia possum in eo qui me confortat. (Philip., IV, 13.)	image	integrer
+T:Pent10-0	notes	3	65			Cum infirmor, tunc potens sum. (II Cor., XII, 10.)	image	integrer
+T:Pent10-0	notes	3	65			In Deo meo transgrediar murum. (Ps. XVII, 30.)	image	integrer
+T:Pent10-1	notes	3	68			Nihil sumus.	image	integrer
+T:Pent10-1	notes	3	68			Ut sit Deus omnia in omnibus. (I Cor., XV, 28.)	image	integrer
+T:Pent10-1	notes	3	68			Nonne tu qui solus es ? (Job, XIV, 4.)	image	integrer
 T:Pent10-1	titre	3	68		Première raison d'être bien humble : nihil sumus . 0	Première raison d'être bien humble : nihil sumus	image (table des matières)	integrer
+T:Pent10-2	notes	3	71			Nihil habemus.	image	integrer
+T:Pent10-2	notes	3	71			Tolle quod tuum est, et vade. (Matth., XX, 14.)	image	integrer
+T:Pent10-2	notes	3	71			Quid habes quod non accepisti ? Si autem accepisti, quid gloriaris quasi non acceperis ? (I Cor., IV, 7.)	image	integrer
+T:Pent10-2	notes	3	71			Gloriam meam alteri non dabo. (Isai., XLVIII, 11.)	image	integrer
+T:Pent10-3	notes	3	73			Nihil possumus.	image	integrer
 T:Pent10-5	notes	3	79			Peccavimus.	image	integrer
 T:Pent10-5	notes	3	79			Peccatum meum contra me est semper. (Ps. L, 5.)	image	integrer
 T:Pent10-5	notes	3	79			Operuit confusio faciem meam. (Ps. LXVIII, 8.)	image	integrer
 T:Pent10-5	notes	3	79			Factus pro nobis maledictum. (Gal., III, 13.)	image	integrer
 T:Pent10-5	titre	3	79		inquième raison : peccavimus	Cinquième raison : peccavimus	image (table des matières)	integrer
+T:Pent11-0	notes	3	85			Bene omnia fecit.	image	integrer
+T:Pent11-4	notes	3	96			Si in eadem occasione fuissem, forsan gravius cecidissem. (S. Petr. Dam.)	image	integrer
 T:Pent11-4	titre	3	96		Dixièmeraison : tous les saints ont aimé l'humilité	Dixième raison : tous les saints ont aimé l'humilité	image (table des matières)	integrer
+T:Pent11-5	notes	3	99			Humilitas est fundamentum custosque virtutum.	image	integrer
+T:Pent12-2	notes	3	111			Deus... humilibus dat gratiam. (Jac., IV, 6.)	image	integrer
+T:Pent12-2	notes	3	111			Oratio humiliantis se nubes penetrabit,... et non discedet donec Altissimus aspiciat. (Eccl., XXXV, 21.)	image	integrer
+T:Pent12-2	notes	3	111			Humiliemus illi animas nostras... Expectemus humiles consolationem ejus. (Judith, VIII, 16, 20.)	image	integrer
 T:Pent12-4	titre	3	117		Seizième raison : l'amour-propre corrompt les dons de Dicu et engendre les vices	Seizième raison : l'amour-propre corrompt les dons de Dieu et engendre les vices	image (table des matières)	integrer
+T:Pent12-5	notes	3	120			Quis tu, Domine, quis ego ?	image	integrer
 T:Pent12-5	titre	3	120		Dix-septième raison : l'amour-propre est un mur de sé . paration entre Dieu et l'homme et est incompatible avec toute vertu	Dix-septième raison : l'amour-propre est un mur de séparation entre Dieu et l'homme et est incompatible avec toute vertu	image (table des matières)	integrer
 T:Pent13-0	titre	3	125		De la reconnaissance en vers le prochain	De la reconnaissance envers le prochain	image (table des matières)	integrer
 T:Pent13-2	titre	3	131		Dix - neuvième raison d'être bien humble : l'amour-propre nous trompe sur ce que nous sommes et sur ce qu'est le prochain	Dix-neuvième raison d'être bien humble : l'amour-propre nous trompe sur ce que nous sommes et sur ce qu'est le prochain	image (table des matières)	integrer
 T:Pent13-3	notes	3	134		t, leviter penetrat, sed non leve infligit vulnus ; cito inti rlirt : nimirum sagilla hæc, vana gloria est. (Bern., in ps. xc.)	Time sagittam : leviter volat, leviter penetrat, sed non leve infligit vulnus ; cito interficit : nimirum sagitta hæc, vana gloria est. (Bern., in ps. XC.)	image	integrer
 T:Pent13-5	titre	3	140		Premier moyen de devenir humble : prendre à cour de le devenir	Premier moyen de devenir humble : prendre à cœur de le devenir	image (table des matières)	integrer
+T:Pent13-6	notes	3	143			Domine Jesu, contemni pro te.	image	integrer
+T:Pent13-6	notes	3	143			Humiliatio est via ad humilitatem. (S. Bern., ep. LXXXVII.)	image	integrer
+T:Pent15-0	notes	3	166			Si modo moriturus esses, an hoc vel illud faceres ?	image	integrer
+T:Pent15-1	notes	3	169			Secundum duritiam tuam et impœnitens cor, thesaurizas tibi iram in die iræ. (Rom., II, 5.)	image	integrer
+T:Pent15-1	notes	3	169			Si bene memini, in toto canone Scripturarum, unum invenies sic salvatum : unum, ne desperes ; unum, ne confidas. (S. Bern.)	image	integrer
+T:Pent15-2	notes	3	172			Facite fructus dignos pœnitentiæ. (Luc., III, 8.)	image	integrer
+T:Pent15-2	notes	3	172			Quantam in vobis operatur sollicitudinem, sed defensionem, sed indignationem, sed timorem, sed desiderium, sed æmulationem, sed vindictam. (II Cor., VII, 11.)	image	integrer
+T:Pent15-2	notes	3	172			Vitia ipsa calcantes et de vitiis ipsis nobis scalam facientes. (S. Aug., serm. LXXVI de Temp.)	image	integrer
+T:Pent15-3	notes	3	175			Peccatum meum contra me est semper. (Ps. L, 5.)	image	integrer
 T:Pent16-2	notes	3	193		Ut jam non desideriis hominum, sed voluntati Dei, quod reliquum est is carne vivat temporis. ( 1 Petr., IV, 2.)	Ut jam non desideriis hominum, sed voluntati Dei, quod reliquum est in carne vivat temporis. (I Petr., IV, 2.) Ut probetis quæ sit voluntas Dei bona, et beneplacens, et perfecta. (Rom., XII, 2.)	image	integrer
 T:Pent16-2	notes	3	193			Christus non sibi placuit. (Rom., XV, 3.)	image	integrer
+T:Pent17-1	notes	3	212			Cave tibi, et attende diligenter auditui tuo. (Eccli., XIII, 16.)	image	integrer
 T:Pent17-3	titre	3	218		Quatrième remède aux écarts de l'imagination .                                                                                                                                 C	Quatrième remède aux écarts de l'imagination	image (table des matières)	integrer
 T:Pent17-6	titre	3	225			Dieu récompense dès ici-bas les âmes mortifiées	image (table des matières)	integrer
 T:Pent17-6	titre	3	228		Dieu récompense dès ici-bas les âmes mortifiées. . 200 Dir-huitième Dimanche après la Pentecôte. Recours à Dieu dans les peines	Recours à Dieu dans les peines	image (table des matières)	integrer
 T:Pent17-6	cle	3	228		T:Pent17-6	T:Pent18-0	table des matières	integrer
+T:Pent18-1	notes	3	231			Quid simplici oculo quietius ? Et quid liberius nil desiderante in terris ? (III Imit., XXXI, 1.)	image	integrer
 T:Pent18-3	titre	3	237		De l'aniour de complaisance	De l'amour de complaisance	image (table des matières)	integrer
 T:Pent18-5	titre	3	243		onformité à la volonté de Dicu	Conformité à la volonté de Dieu	image (table des matières)	integrer
+T:Pent19-0	notes	3	249			Nisi quia Dominus adjuvit me, paulo minus habitasset in inferno anima mea. (Psal. XCIII, 17.) — Misericordia tua magna est super me, et eruisti animam meam ex inferno. (Psal. LXXXV, 13.)	image	integrer
+T:Pent19-0	notes	3	249			Benedicite, omnia opera Domini, Domino : ... quia eruit nos de inferno,... et liberavit nos de medio ardentis flammæ. (Daniel., III, 56, 88.)	image	integrer
+T:Pent19-1	notes	3	253			Non contristabit justum quidquid ei acciderit. (Prov., XII, 21.)	image	integrer
+T:Pent19-1	notes	3	253			Mirabiliter me crucias. (Job, X, 16.)	image	integrer
+T:Pent19-1	notes	3	253			Omnis homo gaudere desiderat, sed non omnes ibi quærunt gaudium, ubi oportet inquiri.	image	integrer
+T:Pent19-1	notes	3	253			Qui vult gaudere de seipso, tristis erit.	image	integrer
+T:Pent19-1	notes	3	253			Christum a me tollere nemo potest.	image	integrer
 T:Pent19-1	titre	3	253		onformité à la volonté de Dieu	Conformité à la volonté de Dieu	image (table des matières)	integrer
+T:Pent19-2	notes	3	256		Deus caritas est.	Deus caritas est. (I Joan., IV, 16.)	image	integrer
+T:Pent19-5	notes	3	265			Memoria Dei excludit omnia flagitia.	image	integrer
+T:Pent19-5	notes	3	265			Non est Deus in conspectu ejus : inquinatæ sunt viæ illius in omni tempore. (Ps. X (sec. Hebr.) 5.)	image	integrer
+T:Pent19-5	notes	3	265			Declinaverunt oculos suos ut non viderent cœlum. (Daniel., XIII, 9.)	image	integrer
+T:Pent19-5	notes	3	265			Peccavi in cœlum et coram te. (Luc., XV, 18.)	image	integrer
 T:Pent20-0	titre	3	271		Vingtième Dimanche après la Pentecôte . — Le moment de la grâce	Le moment de la grâce	image (table des matières)	integrer
+T:Pent20-2	notes	3	277			Probatio amoris, exhibitio operis.	image	integrer
+T:Pent20-3	notes	3	279		vil.,Ger.., 19, 7.)	vitæ. (Gen., II, 7.)	image	integrer
 T:Pent20-3	titre	3	279		Zéle du salut des âmes	Zèle du salut des âmes	image (table des matières)	integrer
+T:Pent20-5	notes	3	285			Qui se nobis totum dedit, a nobis cor nostrum totum petit.	image	integrer
+T:Pent21-0	notes	3	291			Ecce quomodo amabat.	image	integrer
+T:Pent22-1	notes	3	318			Quoniam ille animam suam pro nobis posuit, et nos debemus pro fratribus animas ponere. (I Joan., III, 16.)	image	integrer
+T:Pent22-3	notes	3	324			Væ qui sapientes estis in oculis vestris. (Isai., V, 21.)	image	integrer
 T:Pent22-4	notes	3	327		Omnia suffert, omnia credit 10 Omnia sperat.	Omnia suffert, omnia credit. Omnia sperat. Omnia sustinet.	image	integrer
 T:Pent23-0	titre	3	337		onfiance en Dieu	Confiance en Dieu	image (table des matières)	integrer
+T:Pent23-1	notes	3	339			Vir inutilis graditur ore perverso, annuit oculis, terit pede, digito loquitur. (Prov., VI, 12, 13.)	image	integrer
+T:Pent23-1	notes	3	339			Sicut urbs patens et absque murorum ambitu. (Prov., XXV, 28.)	image	integrer
+T:Pent23-1	notes	3	339			Oculus meus deprædatus est animam meam. (Thren., III, 51.)	image	integrer
 T:Pent23-3	notes	3	346		Ad custodiendam cordis munditiam, exteriorum sensuum disciplina	Ad custodiendam cordis munditiam, exteriorum sensuum disciplina servanda est. (S. Greg.)	image	integrer
 T:Pent23-3	notes	3	346			In pace locus ejus. (Ps. LXXV, 3.)	image	integrer
 T:Pent23-3	notes	3	346			Quam pulchra est casta generatio cum claritate ! (Sap., IV, 1.)	image	integrer
+T:Pent23-3	notes	3	346			Neque in præterita castitate confidas. (S. Hier., Ep. ad Nepot.)	image	integrer
 T:Pent23-3	titre	3	346		Estime et amour de la pureté . 0	Estime et amour de la pureté	image (table des matières)	integrer
+T:Pent23-4	notes	3	348			Teipsum castum custodi. (I Tim., V, 22.)	image	integrer
+T:Pent23-5	notes	3	351			Inter tantas illecebras voluptatum, etiam ferreas mentes libido domat. (Hier., Ep. XXIII.)	image	integrer
+T:Pent23-5	notes	3	351			Nunquam solus cum sola.	image	integrer
+T:Pent23-5	notes	3	351			Cum muliere sermo rarus, brevis et austerus.	image	integrer
+T:Pent23-5	notes	3	351			Cibi deliciarum atque luxuriæ.	image	integrer
 T:Pent23-6	titre	3	353		e qu'il faut faire pour conserver la pureté	Ce qu'il faut faire pour conserver la pureté	image (table des matières)	integrer
+T:Pent24-5	notes	3	371			Sap., VII, 7 et seq.	image	integrer
 T:Pent24-6	titre	3	373		Samcdi. Caractères de la sagesse chrétienne	Caractères de la sagesse chrétienne	image (table des matières)	integrer
+D:08-20	notes	3	379			Non sum talis qualis putor vel dicor : quod quidem certum experior	image	integrer
+D:08-20	notes	3	379			Tam vilis et abjectus vir appaream, quatenus pudeat eos talem ita laudasse.	image	integrer
+D:08-20	notes	3	379			Clamat mea monstruosa vita, ærumnosa conscientia, ego enim quædam chimæra mei sæculi ; nec clerum gero, nec laicum.	image	integrer
+D:08-21	notes	3	382			Deus meus et omnia.	image	integrer
+D:08-21	notes	3	382			Mortui estis. (Coloss., III, 3.)	image	integrer
+D:09-29	notes	3	403			II Thessal., II, 8 et seq.	image	integrer
+D:09-29	notes	3	403			Michael et angeli ejus præliabantur cum dracone. (Apoc., XII, 7.)	image	integrer
+O:10-3	notes	3	412			Mater purissima, ora pro nobis.	image	integrer
+D:10-02	notes	3	420			Quis ut Deus ?	image	integrer
 D:11-01	titre	3	436		FÊTE DE TOUS LES SAINTS	La Toussaint	image (table des matières)	integrer
 D:11-02	titre	3	439		OJMÉMORATION DES MORTS. 1	Les Ames du Purgatoire	image (table des matières)	integrer
 D:11-03	titre	3	443		SECONDE MÉDITATION SUR LA TOUSSAINT	Deuxième méditation sur la Toussaint	image (table des matières)	integrer
+D:11-04	notes	3	446			Vos estis templum Dei vivi.	image	integrer
 D:11-04	titre	3	446		SAINT CHARLES	Saint Charles	image (table des matières)	integrer
 D:11-05	titre	3	449		DEUXIÈME MÉDITATION SUR LES AMES DU PURGATOIRE	Deuxième méditation sur les Ames du Purgatoire	image (table des matières)	integrer
 D:11-06	notes	3	452			Parce, Domine, parce populo tuo.	image	integrer
 D:11-06	titre	3	452		TROISIÈNE MÉDITATION SUR LA TOUSSAINT	La Communion des Saints	image (table des matières)	integrer
+F:dedicace	notes	3	456			Ergone credibile est ut habitet Deus cum hominibus super terram ? (II Paral., VI, 18.)	image	integrer
+F:dedicace	notes	3	456			Nec est alia natio tam grandis quæ habeat Deos appropinquantes sibi sicut Deus noster. (Deut., IV, 7.)	image	integrer
+F:dedicace	notes	3	456			Quam dilecta tabernacula tua, Domine virtutum !... Melior est dies una in atriis tuis super millia. (Ps. LXXXIII, 2, 11.)	image	integrer
+F:dedicace	notes	3	456			Oculi mei erunt aperti et aures meæ erectæ ad orationem ejus qui in loco isto oraverit. (II Paralip., VII, 15.)	image	integrer
+F:dedicace	notes	3	456			Venite ad me, omnes, et ego reficiam vos.	image	integrer
 F:dedicace	titre	3	456			La Dédicace	image (table des matières)	integrer
 F:dedicace	titre	3	460			Deuxième méditation sur la Dédicace	image (table des matières)	integrer
 D:11-11	titre	3	463		SAINT MARTIN	Saint Martin	image (table des matières)	integrer
 D:11-13	titre	3	467		PÊTE DE SAINT STANISLAS KOSTKA	Saint Stanislas Kostka	image (table des matières)	integrer
 D:11-21	titre	3	470		PRÉSENTATION DE LA SAINTE VIERGE	La Présentation	image (table des matières)	integrer
+D:11-21	notes	3	474			Ecce ancilla Domini.	image	integrer
+D:11-21	notes	3	474			Ecee ancilla Domini.	image	integrer
 D:11-21	titre	3	474			Deuxième méditation sur la Présentation	image (table des matières)	integrer
+D:11-30	notes	3	477			O bona crux ! per te me recipiat, qui per te me redemit.	image	integrer
 D:11-30	titre	3	477		FÊTE DE SAINT ANDRÉ	Saint André, apôtre	image (table des matières)	integrer
