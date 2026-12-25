@@ -105,8 +105,8 @@
 		<ul class="recueils">
 			{#each RECUEILS_LIVRES.filter(([r]) => !masques.includes(r)) as [r, titre] (r)}
 				<li>
-					<a href="/recueils?r={r}">{titre}</a>
-					<button class="brut petit masquer" onclick={() => basculer(r, true)} aria-label="Masquer {titre}">masquer</button>
+					<a class="nom" href="/recueils?r={r}">{titre}</a>
+					<button class="discret" onclick={() => basculer(r, true)} aria-label="Masquer {titre}">masquer</button>
 				</li>
 			{/each}
 		</ul>
@@ -115,8 +115,10 @@
 			<ul class="recueils">
 				{#each perso as r (r.id)}
 					<li>
-						<a href="/recueils?r={r.id}">{r.titre}</a>{#if r.auteur}<span class="petit"> — {r.auteur}</span>{/if}
-						<a class="petit modifier" href="/recueils/editer?id={r.id}">modifier</a>
+						<a class="nom" href="/recueils?r={r.id}"
+							>{r.titre}{#if r.auteur}<span class="petit">{r.auteur}</span>{/if}</a
+						>
+						<a class="bouton discret" href="/recueils/editer?id={r.id}">modifier</a>
 					</li>
 				{/each}
 			</ul>
@@ -129,7 +131,10 @@
 				<summary class="petit">Recueils masqués ({masques.length})</summary>
 				<ul class="recueils">
 					{#each RECUEILS_LIVRES.filter(([r]) => masques.includes(r)) as [r, titre] (r)}
-						<li>{titre} <button class="brut petit masquer" onclick={() => basculer(r, false)}>afficher</button></li>
+						<li>
+							<span class="nom">{titre}</span>
+							<button class="discret" onclick={() => basculer(r, false)} aria-label="Afficher {titre}">afficher</button>
+						</li>
 					{/each}
 				</ul>
 			</details>
@@ -169,7 +174,7 @@
 				<label>Pratique ou résolution <textarea rows="3" bind:value={edition.pratique}></textarea></label>
 				<div class="actions">
 					<button class="bouton" type="submit">Enregistrer la correction</button>
-					<button class="brut" type="button" onclick={() => (edition = null)}>Annuler</button>
+					<button class="discret" type="button" onclick={() => (edition = null)}>Annuler</button>
 				</div>
 			</form>
 		{:else}
@@ -187,13 +192,11 @@
 			</p>
 			{#if livre}
 				<p class="interface actions">
-					<button
-						class="brut petit"
-						onclick={() => (edition = { titre: entree.titre, corps: entree.corps, pratique: entree.pratique ?? '' })}
+					<button class="discret" onclick={() => (edition = { titre: entree.titre, corps: entree.corps, pratique: entree.pratique ?? '' })}
 						>Corriger cette entrée</button
 					>
 					{#if entree.corrige}<span class="petit">Corrigée par vous.</span>
-						<button class="brut petit" onclick={retablir}>Rétablir le texte livré</button>{/if}
+						<button class="discret" onclick={retablir}>Rétablir le texte livré</button>{/if}
 				</p>
 			{/if}
 		{/if}
@@ -213,13 +216,35 @@
 		color: var(--hs-encre-douce);
 		min-height: 44px;
 	}
-	.recueils,
-	.table {
-		padding-left: 1.2rem;
+	.recueils {
+		list-style: none;
+		margin: 0;
+		padding: 0;
 	}
-	.recueils li,
+	.recueils li {
+		display: flex;
+		align-items: center;
+		gap: var(--hs-e2);
+		border-bottom: var(--hs-cheveu) solid var(--hs-filet);
+	}
+	.nom {
+		flex: 1;
+		min-width: 0;
+		padding: 11px 0;
+		color: inherit;
+		text-decoration: none;
+	}
+	.nom .petit {
+		display: block;
+	}
+	.table {
+		padding-left: 2.2rem;
+	}
 	.table li {
 		margin: 0.5rem 0;
+	}
+	.table li::marker {
+		color: var(--hs-encre-douce);
 	}
 	.lecture :global(p) {
 		text-align: justify;
@@ -252,11 +277,6 @@
 	input[type='search'] {
 		width: 100%;
 		margin: var(--hs-e3) 0;
-	}
-	.masquer,
-	.modifier {
-		margin-left: var(--hs-e2);
-		color: var(--hs-encre-douce);
 	}
 	.masques {
 		margin-top: var(--hs-e5);

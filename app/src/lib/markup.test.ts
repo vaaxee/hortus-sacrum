@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { nettoyer, rendre } from './markup';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { estLatin, langueDuLatin, nettoyer, nu, rendre } from './markup';
 
 describe('rendre', () => {
 	it('échappe le HTML et rend le balisage', () => {
@@ -66,5 +68,24 @@ describe('nettoyer', () => {
 	it('ne change aucun mot', () => {
 		const brut = 'Ô Jésus ! vraie joie des Anges, Paradis de délices.';
 		expect(nettoyer(brut).texte.replace(/\u00a0/g, ' ')).toBe(brut);
+	});
+});
+
+describe('langue des paragraphes latins', () => {
+	const pieces = (
+		JSON.parse(readFileSync(join(import.meta.dirname, '..', '..', '..', 'data', 'prieres', 'sources.json'), 'utf-8')) as {
+			pieces: { id: string; corps: string; latin?: string }[];
+		}
+	).pieces;
+	it('prière du matin : les six paragraphes latins, et eux seuls ; le texte ne change pas', () => {
+		const corps = pieces.find((p) => p.id === 'paroissien:priere-du-matin')!.corps;
+		const h = rendre(corps);
+		const marque = langueDuLatin(h);
+		const latins = [...marque.matchAll(/<p[^>]* lang="la">(\S+)/g)].map((m) => m[1].replace(/\W+$/, ''));
+		expect(latins).toEqual(['Pater', 'Ave', 'Credo', 'Confiteor', 'Misereatur', 'Indulgentiam']);
+		expect(marque.replaceAll(' lang="la"', '')).toBe(h);
+	});
+	it('un paragraphe français qui cite du latin reste français', () => {
+		expect(estLatin(nu('Au commencement, il est bon de dire : *Domine Deus, da nobis pacem*'))).toBe(false);
 	});
 });

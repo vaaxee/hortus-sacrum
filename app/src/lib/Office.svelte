@@ -1,9 +1,11 @@
 <script lang="ts">
+	import { untrack } from 'svelte';
 	import { db } from './db.ts';
 	import Case from './design/Case.svelte';
 	import { rendre } from './markup.ts';
 	import { cocheDeLHeure, heureCourante, type Heure } from './programme/heures.ts';
 	import { extraire } from './programme/texte.ts';
+	import { choixGarde, garderChoix } from './reprise.ts';
 
 	/**
 	 * Un office à plusieurs heures (Petit bréviaire du Sacré-Cœur ; plus tard le Bréviaire romain et l'Officium parvum) :
@@ -17,7 +19,8 @@
 		date,
 		coches,
 		maintenant,
-		rendu = rendre
+		rendu = rendre,
+		langue
 	}: {
 		corps: string;
 		heures: Heure[];
@@ -29,19 +32,28 @@
 		maintenant?: Date;
 		/** Rendu HTML d'une heure (par défaut le balisage léger ; le Bréviaire romain y met le français de Fillion en regard). */
 		rendu?: (texte: string) => string;
+		/** Langue de l'office entier (« la »), pour la lecture à voix haute et la coupure des mots. */
+		langue?: string;
 	} = $props();
 
-	let choisie = $state<string | undefined>();
+	// après un rechargement (mise à jour de l'app), l'heure qu'on lisait
+	const cleGardee = $derived(`heure:${ligne}:${date}`);
+	let choisie = $state(untrack(() => choixGarde(cleGardee)));
+	let jourChoisi = untrack(() => date);
 	// un autre jour (l'app restée ouverte la nuit) : l'heure courante, et non plus celle choisie la veille
 	const instant = $derived.by(() => {
 		void date;
 		return maintenant ?? new Date();
 	});
 	$effect(() => {
-		void date;
+		if (date === jourChoisi) return;
+		jourChoisi = date;
 		choisie = undefined;
 	});
 	const heure = $derived(heures.find((h) => h.cle === choisie) ?? heureCourante(heures, instant) ?? heures[0]);
+	$effect(() => {
+		if (heure) garderChoix(cleGardee, heure.cle);
+	});
 	const dite = (h: Heure) => (coches[cocheDeLHeure(ligne, h.cle)] ?? 0) > 0;
 	async function basculer(h: Heure) {
 		const id = cocheDeLHeure(ligne, h.cle);
@@ -70,7 +82,7 @@
 
 	{#if heure}
 		<div class="texte-heure" role="tabpanel" aria-label={heure.titre}>
-			<div class="lecture">{@html rendu(extraire(corps, heure.extrait) ?? '')}</div>
+			<div class="lecture" lang={langue}>{@html rendu(extraire(corps, heure.extrait) ?? '')}</div>
 			<div class="dire">
 				<Case libelle="{heure.nom} : dite" bind:cochee={() => dite(heure), () => basculer(heure)} />
 				<span>{dite(heure) ? `${heure.nom} : dite` : `Marquer ${heure.nom.toLowerCase()} comme dite`}</span>
@@ -132,6 +144,7 @@
 		hyphens: manual;
 	}
 	/* le latin est le texte de l'office : même allure que le reste de l'heure (pas l'italique du latin « en regard ») */
+	.lecture:lang(la),
 	.lecture :global(.strophe .la) {
 		font-style: normal;
 	}

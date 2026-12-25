@@ -224,7 +224,7 @@
 		color: var(--hs-encre-douce);
 		text-transform: capitalize;
 	}
-	.tete-page :global(.filet) {
+	.tete-page :global(.trait-fleuron) {
 		max-width: 16rem;
 	}
 	li a {

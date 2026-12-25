@@ -151,7 +151,7 @@ L'app se compose comme un livre d'église imprimé : une colonne de texte en EB 
 espacées de Cormorant, des petites capitales pour tout ce qui étiquette, la rubrique en rouge, les ℣ et ℟ en rouge,
 beaucoup de blanc. Rien n'est arrondi : les cadres sont carrés, à double filet (le trait de la couleur, puis un filet
 d'or en retrait, « comme sur une reliure »). Seule l'arche, en plein cintre roman, porte la fête du jour et l'ouverture
-du mois. L'or est un **trait**, jamais un aplat. Un grain de papier très léger couvre la page.
+du mois ; celle du jour prend la couleur liturgique et l'œuvre du jour la remplit. L'or est un **trait**, jamais un aplat. Un grain de papier très léger couvre la page.
 
 Le système a **deux directions artistiques** et **deux moments** (jour, nuit), soit quatre jeux de couleurs :
 
@@ -187,9 +187,9 @@ or en grecque nuit avant la bichromie), et non le bleu lapis.
 ### Primary
 
 - **Rubis** (`latine-rubis`) : liens, boutons secondaires, cases non cochées, onglet actif, puces choisies (latine jour).
-- **Rubis profond** (`latine-rubis-profond`) : fond de l'arche de la fête et du bouton principal (latine jour).
+- **Rubis profond** (`latine-rubis-profond`) : fond de l'arche du mois et du bouton principal (latine jour).
 - **Rubis vif** (`latine-nuit-rubis-vif`) : même rôle que le rubis, la nuit, sur le bordeaux.
-- **Outremer** (`grecque-outremer`, `grecque-nuit-outremer`) : arche et bouton principal le jour, fond de page la nuit
+- **Outremer** (`grecque-outremer`, `grecque-nuit-outremer`) : arche du mois et bouton principal le jour, fond de page la nuit
   (grecque). La charte du dépôt cite `#0E0C52`, qui est le fond de nuit.
 - **Cobalt** (`grecque-cobalt`, `grecque-nuit-cobalt`) : « artefacts » de la grecque : liens, boutons, cases, icônes de
   la barre d'onglets.
@@ -207,7 +207,8 @@ or en grecque nuit avant la bichromie), et non le bleu lapis.
 - **Rubrique** (`latine-rubrique`, `grecque-cinabre`, et leurs nuits) : ℣, ℟, titres de rubrique, lettrine, intitulés
   de section en lecture, messages d'erreur, jeûne et abstinence.
 - **Vert de la coche** (`vert-coche`) : case cochée, heure d'office dite, barre de progression.
-- **Couleurs liturgiques** (`liturgique-*`) : pastille ronde cerclée d'or et liseré sous le bandeau du haut ; la nuit,
+- **Couleurs liturgiques** (`liturgique-*`) : pastille ronde cerclée d'or et liseré sous le bandeau du haut ; en plus profond, le
+  fond de l'arche d'Aujourd'hui (violet, vert, rouge, rose, noir, et ivoire pour le blanc : `.arche[data-couleur]`) ; la nuit,
   chacune a sa variante éclaircie dans `tokens.css`. Les livrets imprimés en ont d'autres valeurs (violet `#603078`,
   rouge `#B01E24`…), non reprises dans l'app.
 
@@ -341,7 +342,10 @@ Un seul système, d'après les livres d'église.
   filet d'or pour les grandes fêtes.
 - **Arche** (`Arche.svelte`) : plein cintre, aplat de l'arche, filet d'or de l'arche, nom de la fête en capitales
   Cormorant, rameau de laurier sous le nom ; ornements de la direction à la clef et aux angles ; `solennel` ajoute les
-  coins.
+  coins. Aujourd'hui, `couleur` donne le fond du jour, et l'œuvre (`Illustration pleine`) emplit le haut bord à bord, sans clef ni
+  laurier ; une œuvre marquée `niche` garde sa petite niche. Le blanc a toujours le double filet d'or et les coins. Contrastes et
+  valeurs : `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`.
+- **Cartes de communion** : sous l'arche, côte à côte, une vignette en plein cintre (48 × 62 px) et le nom en petites capitales.
 - **Carte de couronne** (`CarteCouronne.svelte`) : carte enluminée à quatre coins, couronne dessinée, verset latin et
   français en exergue, promesse sourcée.
 
@@ -387,7 +391,8 @@ symboles chrétiens (le Profil est une fleur de lys).
 - **Do** dessiner chaque ornement dans les deux directions (`da-latine` / `da-grecque`) quand il est propre à l'une.
 - **Do** garder l'or au trait et les angles vifs ; l'arche est la seule courbe de structure.
 - **Do** composer le texte liturgique au fer à gauche dès qu'il porte ℣/℟ ou des retours de ligne.
-- **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page, créditée, en couleur (ni gravure, ni image en deux tons).
+- **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page en tête, créditée, en couleur (ni gravure, ni
+  image en deux tons) ; seules exceptions, demandées par l'utilisateur : les vignettes des deux cartes de communion.
 - **Do** vérifier chaque écran dans les quatre combinaisons (latine/grecque × jour/nuit), au téléphone et au bureau.
 
 ### Don't:

@@ -25,7 +25,7 @@
 
 {#if nom === 'fleuron'}
 	<!-- filet d'or avec fleuron centré -->
-	<div class="filet" role="presentation">
+	<div class="trait-fleuron" role="presentation">
 		<span></span>
 		<!-- latine : fleur de lys entre deux croisettes -->
 		<svg class="da-latine" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
@@ -209,18 +209,18 @@
 {/if}
 
 <style>
-	.filet {
+	.trait-fleuron {
 		display: flex;
 		align-items: center;
 		gap: 12px;
 		color: var(--hs-or);
 		width: 100%;
 	}
-	.filet span {
+	.trait-fleuron span {
 		flex: 1;
 		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
-	.filet svg {
+	.trait-fleuron svg {
 		flex: none;
 	}
 	.bande {

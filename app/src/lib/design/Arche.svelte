@@ -5,12 +5,18 @@
 	/**
 	 * Cadre en arc plein cintre (arc roman) pour la fête du jour et les ouvertures de mois.
 	 * « solennel » : double filet d'or et pièces d'angle, pour les grandes fêtes.
-	 * « tympan » : une image en tête, sous la clé.
+	 * « tympan » : une image en tête, qui emplit le haut de l'arche (Illustration « pleine ») ou garde sa niche, sous la clé.
+	 * « couleur » : la couleur liturgique du jour ; sans elle, celle de la direction (rubis, outremer).
 	 */
-	let { solennel = false, tympan, children }: { solennel?: boolean; tympan?: Snippet; children: Snippet } = $props();
+	let {
+		solennel = false,
+		couleur,
+		tympan,
+		children
+	}: { solennel?: boolean; couleur?: string; tympan?: Snippet; children: Snippet } = $props();
 </script>
 
-<div class="arche" class:solennel>
+<div class="arche" class:solennel={solennel || couleur === 'blanc'} data-couleur={couleur}>
 	<div class="interieur" class:orne={tympan}>
 		{@render tympan?.()}
 		{@render children()}
@@ -26,7 +32,7 @@
 	<span class="cle da-latine"><Ornement nom="lis" taille={22} /></span>
 	<span class="pattee g da-latine"><Ornement nom="croix-pattee" taille={14} /></span>
 	<span class="pattee d da-latine"><Ornement nom="croix-pattee" taille={14} /></span>
-	{#if solennel}
+	{#if solennel || couleur === 'blanc'}
 		<span class="coin bg"><Ornement nom="coin" taille={18} /></span>
 		<span class="coin bd"><Ornement nom="coin" taille={18} /></span>
 	{/if}
@@ -68,6 +74,27 @@
 	}
 	.interieur.orne {
 		padding-top: 2.75rem;
+	}
+	/* l'œuvre emplit le haut de l'arche : bord à bord, sans clé par-dessus */
+	.interieur:has(:global(.illustration.pleine)) {
+		padding-top: 0;
+	}
+	.interieur > :global(.illustration.pleine) {
+		width: calc(100% + 2 * var(--hs-e5));
+		margin-inline: calc(-1 * var(--hs-e5));
+	}
+	.arche:has(:global(.illustration.pleine)) :is(.cle, .rameau) {
+		display: none;
+	}
+	.arche:has(:global(.illustration.pleine)) {
+		padding-bottom: var(--hs-e5);
+	}
+	.arche:has(:global(.illustration.pleine)) .interieur {
+		gap: var(--hs-e2);
+	}
+	.arche::before,
+	.filet-interieur {
+		z-index: 1;
 	}
 	.cle {
 		position: absolute;

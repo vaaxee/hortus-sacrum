@@ -424,7 +424,7 @@ Pages lues sur l'image. Consulté pour l'attribution des litanies : *Catéchisme
 
 ## Illustrations anciennes (24 déc. 2026)
 
-231 tableaux et enluminures en couleur, du domaine public (`app/static/illustrations/`) : images diffusées par le Cleveland Museum of
+231 tableaux et enluminures en couleur, du domaine public (`app/static/illustrations/`, et en plus grand `app/static/oeuvres/`) : images diffusées par le Cleveland Museum of
 Art, l'Art Institute of Chicago, la National Gallery of Art de Washington et le J. Paul Getty Museum (CC0). Œuvre par œuvre,
 avec le numéro d'inventaire et le lien :
 `docs/notes_sources/illustrations.md`. Recadrées et réduites, sans retouche.

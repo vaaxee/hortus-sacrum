@@ -55,11 +55,14 @@
 			<span class="cherub g"><Ornement nom="cherubin" taille={18} /></span>
 			<span class="cherub d"><Ornement nom="cherubin" taille={18} /></span>
 			<div class="arche" class:nue={image === 'jour' && !!oeuvre} aria-hidden="true">
-				{#if image === 'jour' && oeuvre}<Illustration {oeuvre} legende={false} taille="100%" attendre={false} />{:else}<img
-						class="tableau"
-						src="/accueil/velazquez.jpg"
-						alt=""
-					/>{/if}
+				{#if image === 'jour' && oeuvre}<Illustration
+						{oeuvre}
+						legende={false}
+						taille="min(72vw, 21rem)"
+						attendre={false}
+						grande
+						contempler={false}
+					/>{:else}<img class="tableau" src="/accueil/velazquez.jpg" alt="" />{/if}
 			</div>
 			<div class="socle"><Ornement nom="perles" /></div>
 		</div>
@@ -155,18 +158,18 @@
 	}
 	.niche {
 		position: relative;
+		/* place de la croix, posée au-dessus du cadre */
+		margin-top: var(--hs-e4);
 		display: grid;
 		justify-items: center;
 	}
 	.cle {
 		position: absolute;
-		top: -13px;
+		bottom: calc(100% + 3px);
 		left: 50%;
 		transform: translateX(-50%);
 		z-index: 1;
 		color: var(--hs-rubrique);
-		background: var(--hs-fond);
-		padding: 0 4px;
 		line-height: 0;
 	}
 	.cherub {
