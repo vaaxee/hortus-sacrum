@@ -224,6 +224,9 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     `docs/conception/MOTIFS_DE_COMMUNION_2026-12-24.md`. Décisions : roulement automatique de la réparation (sur la carte
     seulement ; amende le « pas de roue des intentions » du 21 nov.), péchés personnels sous « les miens », motif du temps
     un jour sur deux dans les longs temps, intentions personnelles inchangées dans leur volet.
+    **Petits gestes : faits (25 déc., branche `claude/anim-gestes`)** : la carte se referme (vantaux en 600 ms, puis fondu ; aussi par
+    le bouton retour) ; le cierge du mode église s'allume en fondu ; d'un jour à l'autre, la page glisse de 24 px dans le sens du temps
+    (`deploiement.ts`) ; le filet d'un moment achevé se dore, une fois, quand on coche sa dernière ligne.
 15. **Illustrations anciennes : faites (24 déc., branche `claude/illustrations`).** 231 œuvres du domaine public, une par page,
     **en couleur seulement** (décision du 24 déc. : ni gravure, ni image en deux tons ; branche `claude/illustrations-couleur`),
     choisies d'après la fête, le temps, le jour de la semaine ou la pratique :
