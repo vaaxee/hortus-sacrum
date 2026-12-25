@@ -284,6 +284,16 @@ jamais justifié. Au téléphone, aucun texte ne l'est : une ligne de 35 à 45 s
 - **Bureau (≥ 900 px)** : colonne de gauche de 220 px, collante, séparée d'un filet (« la table d'un beau livre »),
   marque « Hortus Sacrum » en Almendra avec le chrisme, puis les cinq rubriques et le Profil ; le contenu garde sa
   colonne de 680 px (980 px pour les pages `large` comme l'année).
+- **Le livre ouvert (≥ 1000 px de large et ≥ 560 px de haut, tablette couchée comprise)** : Aujourd'hui, les pratiques,
+  l'office, la méditation et la page du saint s'ouvrent sur deux pages (`main.livre`, `app.css`). `.page-gauche` porte ce qui
+  ouvre la page (arche ou œuvre, titre, choix), `.page-droite` ce qu'on prie, puis la source ; un double filet, d'or et de
+  pierre, fait le pli. La fenêtre reste le seul défilement : la page de gauche défile jusqu'à son pied, puis reste en vue, si
+  bien qu'une ligne ajoutée sous un titre y trouve toujours sa place. L'ordre du document ne change pas.
+- **Latin et français** : une prière latine, ou le Bréviaire romain avec ses psaumes en français, prend toute la largeur
+  (`.regard`) : le latin sur la page de gauche, le français à droite, verset contre verset. L'appariement se
+  fait à l'affichage (`lib/regard.ts`) ; s'il n'est pas sûr, le latin entier, puis le français.
+- Une colonne au téléphone, en fenêtre basse, en mode église et à l'impression. De 1000 à 1439 px, la colonne des rubriques se
+  réduit à 100 px (icône et nom).
 - **Année du calendrier** : en page large, une frise (un mois par ligne). Sous 700 px, un bloc par mois, en semaines de
   sept cases d'au moins 44 px : quantième, nom de la couleur du jour sur un fond de cette couleur (la couleur ne parle
   jamais seule), 1re classe cerclée d'or, aujourd'hui cerné de rubrique ; les dévotions du mois sont écrites dessous.

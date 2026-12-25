@@ -110,72 +110,75 @@
 
 <svelte:head><title>Méditation — Hortus Sacrum</title></svelte:head>
 
-<main class="ecran entree">
-	<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+<main class="ecran entree livre">
+	<div class="page-gauche">
+		<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 
-	<header class="portique">
-		<p class="etiquette">Méditation · {dateLongue}</p>
-		{#if m}
-			<h1>{m.titre}</h1>
-			{#if jour}<p class="usage"><em>{jour.office}</em></p>{/if}
-		{:else if charge}
-			<h1>Pas de méditation pour ce jour</h1>
+		<header class="portique">
+			<p class="etiquette">Méditation · {dateLongue}</p>
+			{#if m}
+				<h1>{m.titre}</h1>
+				{#if jour}<p class="usage"><em>{jour.office}</em></p>{/if}
+			{:else if charge}
+				<h1>Pas de méditation pour ce jour</h1>
+			{/if}
+			<nav class="jours interface" aria-label="Autres jours">
+				<a href="/meditation?date={veille}">‹ veille</a>
+				<a href="/meditation?date={lendemain}">lendemain ›</a>
+			</nav>
+			<Ornement nom="fleuron" />
+			<Illustration {oeuvre} taille="14rem" attendre={false} livre />
+		</header>
+
+		{#if entrees.length > 1}
+			<div class="choix interface" role="group" aria-label="Méditations de ce jour">
+				{#each entrees as e, i (i)}
+					<button class="bouton" aria-pressed={choix === i} onclick={() => (choix = i)}
+						>{NOM_COURT[e.recueil.id] ?? e.recueil.titre} · {e.entree.titre}</button
+					>
+				{/each}
+			</div>
 		{/if}
-		<nav class="jours interface" aria-label="Autres jours">
-			<a href="/meditation?date={veille}">‹ veille</a>
-			<a href="/meditation?date={lendemain}">lendemain ›</a>
-		</nav>
-		<Ornement nom="fleuron" />
-		<Illustration {oeuvre} taille="14rem" attendre={false} />
-	</header>
+	</div>
+	<div class="page-droite">
+		{#if m}
+			<div class="page">
+				<article class="texte">
+					{#if m.sommaire}
+						<details class="sommaire">
+							<summary class="pc">Sommaire pour la veille au soir</summary>
+							<div class="lecture">{@html rendreLecture(m.sommaire)}</div>
+						</details>
+					{/if}
+					<div class="lecture">{@html rendreLecture(m.corps)}</div>
+					{#if m.pratique}
+						<h2 class="pc pratique">Pratique</h2>
+						<div class="lecture">{@html rendreLecture(m.pratique)}</div>
+					{/if}
+					{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › « Corriger »).</p>{/if}
+				</article>
 
-	{#if entrees.length > 1}
-		<div class="choix interface" role="group" aria-label="Méditations de ce jour">
-			{#each entrees as e, i (i)}
-				<button class="bouton" aria-pressed={choix === i} onclick={() => (choix = i)}
-					>{NOM_COURT[e.recueil.id] ?? e.recueil.titre} · {e.entree.titre}</button
-				>
-			{/each}
-		</div>
-	{/if}
-
-	{#if m}
-		<div class="page">
-			<article class="texte">
-				{#if m.sommaire}
-					<details class="sommaire">
-						<summary class="pc">Sommaire pour la veille au soir</summary>
-						<div class="lecture">{@html rendreLecture(m.sommaire)}</div>
-					</details>
-				{/if}
-				<div class="lecture">{@html rendreLecture(m.corps)}</div>
-				{#if m.pratique}
-					<h2 class="pc pratique">Pratique</h2>
-					<div class="lecture">{@html rendreLecture(m.pratique)}</div>
-				{/if}
-				{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › « Corriger »).</p>{/if}
-			</article>
-
-			<aside class="marge" aria-label="Source">
-				<details open>
-					<summary><span class="pc">Source</span></summary>
-					<p class="imprime">
-						{recueil?.auteur}, <em>{recueil?.titre}</em>{#if m.tome}<br />{edition(c)}, t. {m.tome}{/if}{#if m.page}, p. {m.page}{/if}
-					</p>
-					<p>{recueil?.provenance}</p>
-				</details>
-				{#if demain.length}
+				<aside class="marge" aria-label="Source">
 					<details open>
-						<summary><span class="pc">Pour demain</span></summary>
-						<p><a href="/meditation?date={lendemain}">{demain[0].entree.titre}</a></p>
-						{#if demain[0].entree.sommaire}<p class="petit">{demain[0].entree.sommaire}</p>{/if}
+						<summary><span class="pc">Source</span></summary>
+						<p class="imprime">
+							{recueil?.auteur}, <em>{recueil?.titre}</em>{#if m.tome}<br />{edition(c)}, t. {m.tome}{/if}{#if m.page}, p. {m.page}{/if}
+						</p>
+						<p>{recueil?.provenance}</p>
 					</details>
-				{/if}
-			</aside>
-		</div>
-		<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
-	{/if}
-	<LectureGueranger {date} {jour} />
+					{#if demain.length}
+						<details open>
+							<summary><span class="pc">Pour demain</span></summary>
+							<p><a href="/meditation?date={lendemain}">{demain[0].entree.titre}</a></p>
+							{#if demain[0].entree.sommaire}<p class="petit">{demain[0].entree.sommaire}</p>{/if}
+						</details>
+					{/if}
+				</aside>
+			</div>
+			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+		{/if}
+		<LectureGueranger {date} {jour} />
+	</div>
 </main>
 
 <style>

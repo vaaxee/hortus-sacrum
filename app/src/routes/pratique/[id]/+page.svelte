@@ -244,113 +244,124 @@
 
 <svelte:head><title>{titre || 'Pratique'} — Hortus Sacrum</title></svelte:head>
 
-<!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
-<main class="page" class:entree={!!vie.jr} data-prete={vie.jr ? '' : undefined} bind:this={main}>
-	<div class="barre-page">
-		<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
-		<ModeEglise />
+{#snippet tete()}
+	<div class="tete-page">
+		<p class="etiquette">{dateFr}</p>
+		<h1>{titre}</h1>
+		{#if ligneVue?.sousTitre}<p class="sous-titre">{ligneVue.sousTitre}</p>{/if}
+		{#if ligne?.heures?.length}<p class="petit">{ligne.heures.join(' · ')}</p>{/if}
+		{#if ligne && minutesDUneRecitation(ligne, vie.corps) > 0}<p class="petit">
+				≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}
+			</p>{/if}
+		<Ornement nom="fleuron" />
+		{#if proposee}
+			<button type="button" class="reprendre" onclick={reprendre}
+				><span class="ou">Reprendre{proposee.nom ? ` à : ${proposee.nom}` : ''}</span></button
+			>
+		{/if}
 	</div>
-	{#if !vie.jr}
-		<p class="aide">Préparation de la page…</p>
-	{:else if !ligne && !lecture}
-		<p>Cette pratique n’est pas au programme du {dateFr}.</p>
-	{:else}
-		<div class="tete-page">
-			<p class="etiquette">{dateFr}</p>
-			<h1>{titre}</h1>
-			{#if ligneVue?.sousTitre}<p class="sous-titre">{ligneVue.sousTitre}</p>{/if}
-			{#if ligne?.heures?.length}<p class="petit">{ligne.heures.join(' · ')}</p>{/if}
-			{#if ligne && minutesDUneRecitation(ligne, vie.corps) > 0}<p class="petit">
-					≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}
-				</p>{/if}
-			<Ornement nom="fleuron" />
-			{#if proposee}
-				<button type="button" class="reprendre" onclick={reprendre}
-					><span class="ou">Reprendre{proposee.nom ? ` à : ${proposee.nom}` : ''}</span></button
-				>
-			{/if}
-		</div>
-		<Illustration {oeuvre} attendre={false} />
-		{#if variantes.length > 1}
-			<p class="variantes interface">
-				{#each variantes as [nom, d] (nom)}
-					<a href={lienVariante(d)} aria-current={ligneVue?.sousTitre === nom ? 'true' : undefined}>{nom}</a>
-				{/each}
-			</p>
-		{/if}
-		{#each ligne?.annotations ?? [] as a (a.source)}
-			<p class="annotation"><span class="rub">✠</span> {a.texte}</p>
-		{/each}
-
-		{#snippet section(k: number)}
-			{@const s = sections[k]}
-			{@const hs = heuresDeLaSection(s)}
-			{#if s.genre === 'champ'}
-				<section class="champ" data-section={cleDe(k)}>
-					<h2 class="pc">{s.champ}</h2>
-					<textarea rows="3" aria-label={s.champ} value={intentions.v?.corps ?? ''} onblur={(ev) => noterIntentions(ev.currentTarget.value)}
-					></textarea>
-				</section>
-			{:else if s.genre === 'examen' && s.examen}
-				<div data-section={cleDe(k)}><ExamenDuJour moment={s.examen} {date} /></div>
-			{:else if s.genre === 'editorial'}
-				<div class="editorial lecture" data-section={cleDe(k)}>{@html rendre(s.contenu ?? '')}</div>
-			{:else if s.genre === 'notice'}
-				<details class="notice" data-section={cleDe(k)}>
-					<summary class="pc">{titreDe(s) || 'Notice'}</summary>
-					<div class="lecture">{@html html(s)}</div>
-				</details>
-			{:else if hs.length}
-				{#if avecTitre(k) && sections.length > 1}<h2 class="titre-office">{titreDe(s)}</h2>{/if}
-				<Office corps={vie.corps(s.texte!) ?? ''} heures={hs} ligne={id} {date} coches={parId} />
-			{:else if s.depliable}
-				<details class="depliable" data-section={cleDe(k)}>
-					<summary>{titreDe(s)}</summary>
-					<div class="lecture">{@html html(s)}</div>
-				</details>
-			{:else}
-				{#if mysteres[0]?.k === k}
-					<p class="aux-grains">
-						<button type="button" onclick={() => pushState('', { grains: true })}
-							>{commence ? 'Reprendre grain à grain' : 'Dire les dizaines grain à grain'}</button
-						>
-					</p>
-				{/if}
-				<section class="priere" class:invite={ligne && s.origine !== ligne.id} data-section={cleDe(k)}>
-					{#if avecTitre(k)}
-						<h2>
-							{titreDe(s)}
-							{#if s.heure}<span class="heure interface">à {s.heure}</span>{/if}
-						</h2>
-					{/if}
-					<div class="lecture">{@html html(s)}</div>
-					{#if s.texte && dernierMorceau(k)}
-						<p class="seule"><a href="/prieres/{encodeURIComponent(s.texte)}">la prière seule, sa source et son indulgence</a></p>
-					{/if}
-				</section>
-			{/if}
-		{/snippet}
-
-		{#each parties as p (p.k)}
-			{#if p.tete}
-				<details class="partie" open={!p.tete.replie}>
-					<summary><h2 class="pc">{p.tete.contenu}</h2></summary>
-					{#each p.membres as k (k)}{@render section(k)}{/each}
-				</details>
-			{:else}
-				{#each p.membres as k (k)}{@render section(k)}{/each}
-			{/if}
-		{/each}
-
-		{#if ligne}
-			{@const n = recitations(ligne)}
-			{@const f = faites(ligne)}
-			<div class="fait">
-				<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
-				<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
-			</div>
-		{/if}
+	<Illustration {oeuvre} attendre={false} livre />
+	{#if variantes.length > 1}
+		<p class="variantes interface">
+			{#each variantes as [nom, d] (nom)}
+				<a href={lienVariante(d)} aria-current={ligneVue?.sousTitre === nom ? 'true' : undefined}>{nom}</a>
+			{/each}
+		</p>
 	{/if}
+	{#each ligne?.annotations ?? [] as a (a.source)}
+		<p class="annotation"><span class="rub">✠</span> {a.texte}</p>
+	{/each}
+{/snippet}
+
+<!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
+<main class="page livre" class:entree={!!vie.jr} data-prete={vie.jr ? '' : undefined} bind:this={main}>
+	<div class="page-gauche">
+		<div class="barre-page">
+			<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+			<ModeEglise />
+		</div>
+		{#if vie.jr && (ligne || lecture)}{@render tete()}{/if}
+	</div>
+	<div class="page-droite">
+		{#if !vie.jr}
+			<p class="aide">Préparation de la page…</p>
+		{:else if !ligne && !lecture}
+			<p>Cette pratique n’est pas au programme du {dateFr}.</p>
+		{:else}
+			{#snippet section(k: number)}
+				{@const s = sections[k]}
+				{@const hs = heuresDeLaSection(s)}
+				{#if s.genre === 'champ'}
+					<section class="champ" data-section={cleDe(k)}>
+						<h2 class="pc">{s.champ}</h2>
+						<textarea
+							rows="3"
+							aria-label={s.champ}
+							value={intentions.v?.corps ?? ''}
+							onblur={(ev) => noterIntentions(ev.currentTarget.value)}
+						></textarea>
+					</section>
+				{:else if s.genre === 'examen' && s.examen}
+					<div data-section={cleDe(k)}><ExamenDuJour moment={s.examen} {date} /></div>
+				{:else if s.genre === 'editorial'}
+					<div class="editorial lecture" data-section={cleDe(k)}>{@html rendre(s.contenu ?? '')}</div>
+				{:else if s.genre === 'notice'}
+					<details class="notice" data-section={cleDe(k)}>
+						<summary class="pc">{titreDe(s) || 'Notice'}</summary>
+						<div class="lecture">{@html html(s)}</div>
+					</details>
+				{:else if hs.length}
+					{#if avecTitre(k) && sections.length > 1}<h2 class="titre-office">{titreDe(s)}</h2>{/if}
+					<Office corps={vie.corps(s.texte!) ?? ''} heures={hs} ligne={id} {date} coches={parId} />
+				{:else if s.depliable}
+					<details class="depliable" data-section={cleDe(k)}>
+						<summary>{titreDe(s)}</summary>
+						<div class="lecture">{@html html(s)}</div>
+					</details>
+				{:else}
+					{#if mysteres[0]?.k === k}
+						<p class="aux-grains">
+							<button type="button" onclick={() => pushState('', { grains: true })}
+								>{commence ? 'Reprendre grain à grain' : 'Dire les dizaines grain à grain'}</button
+							>
+						</p>
+					{/if}
+					<section class="priere" class:invite={ligne && s.origine !== ligne.id} data-section={cleDe(k)}>
+						{#if avecTitre(k)}
+							<h2>
+								{titreDe(s)}
+								{#if s.heure}<span class="heure interface">à {s.heure}</span>{/if}
+							</h2>
+						{/if}
+						<div class="lecture">{@html html(s)}</div>
+						{#if s.texte && dernierMorceau(k)}
+							<p class="seule"><a href="/prieres/{encodeURIComponent(s.texte)}">la prière seule, sa source et son indulgence</a></p>
+						{/if}
+					</section>
+				{/if}
+			{/snippet}
+
+			{#each parties as p (p.k)}
+				{#if p.tete}
+					<details class="partie" open={!p.tete.replie}>
+						<summary><h2 class="pc">{p.tete.contenu}</h2></summary>
+						{#each p.membres as k (k)}{@render section(k)}{/each}
+					</details>
+				{:else}
+					{#each p.membres as k (k)}{@render section(k)}{/each}
+				{/if}
+			{/each}
+
+			{#if ligne}
+				{@const n = recitations(ligne)}
+				{@const f = faites(ligne)}
+				<div class="fait">
+					<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
+					<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+				</div>
+			{/if}
+		{/if}
+	</div>
 </main>
 {#if auxGrains}
 	<ChapeletGrains
