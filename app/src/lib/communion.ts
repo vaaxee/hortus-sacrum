@@ -199,7 +199,7 @@ function jourDeNeuvaine(regle: Quand | undefined, j: JourDuProgramme): number | 
 		const d = new Date(j.date + 'T12:00:00');
 		for (let n = 1; n <= 9; n++) {
 			d.setDate(d.getDate() - 1);
-			if (!vaut({ autour: q.autour }, { date: iso(d), profil: j.profil })) return n;
+			if (!vaut({ autour: q.autour }, { date: iso(d), profil: j.profil, fetes: j.fetes })) return n;
 		}
 	}
 	return undefined;

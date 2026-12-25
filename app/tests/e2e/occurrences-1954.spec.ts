@@ -29,3 +29,40 @@ test('samedi libre : office de la Sainte Vierge, le saint de rite simple commém
 	await expect(page.locator('p.comm')).toContainText('S. Blaise, Évêque et Martyr');
 	await expect(page.getByRole('region', { name: 'Le saint du jour' })).toHaveCount(0);
 });
+
+test('dimanche anticipé au samedi : le saint du samedi est commémoré', async ({ page }) => {
+	await page.goto('/?date=2027-01-23');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('3e dimanche après l’Épiphanie (anticipé au samedi)', {
+		timeout: 45_000
+	});
+	await expect(page.locator('p.comm')).toContainText('S. Raymond de Peñafort, Confesseur');
+	await expect(page.locator('p.comm')).toContainText('Ste Émérentienne, Vierge et Martyre');
+	await expect(page.getByRole('region', { name: 'Le saint du jour' })).toHaveCount(0);
+});
+
+const NEUVAINE = '#ligne-prog\\:neuvaine-annonciation';
+for (const [date, dite] of [
+	['2026-03-16', true],
+	['2027-03-16', false],
+	['2027-03-27', true],
+	['2027-04-04', true],
+	['2027-04-05', false],
+	['2029-03-31', true],
+	['2029-04-08', true]
+] as const) {
+	test(`neuvaine de l’Annonciation, qui suit la fête : ${dite ? 'dite' : 'non dite'} le ${date}`, async ({ page }) => {
+		await page.goto(`/?date=${date}`);
+		await expect(page.locator('#ligne-prog\\:chapelet')).toBeVisible({ timeout: 45_000 });
+		await expect(page.locator('details.introit, .station').first()).toBeAttached({ timeout: 45_000 });
+		await expect(page.locator(NEUVAINE)).toHaveCount(dite ? 1 : 0);
+	});
+}
+
+test('historique : la neuvaine de la fête transférée y est attendue', async ({ page }) => {
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await page.clock.install({ time: new Date('2027-04-02T10:00:00+02:00') });
+	await page.goto('/');
+	await page.locator(`${NEUVAINE} button`).or(page.locator(NEUVAINE).getByRole('checkbox')).first().click({ timeout: 45_000 });
+	await page.goto('/historique');
+	await expect(page.locator('main')).toContainText("Neuvaine pour la fête de l'Annonciation", { timeout: 45_000 });
+});

@@ -381,11 +381,10 @@ def kal_key(d: D) -> str:
 def sous_dimanche_place(k: str, md: str, files: list[str]) -> list[str]:
     """Offices du sanctoral à commémorer quand la table met un dimanche (k) à la date md.
 
-    Deux exclusions suivent le calendrier papier de 2026-2027 et non DO, qui commémore ces offices : rien sous un
-    dimanche anticipé au samedi (23 janvier 2027), ni d'une octave simple sous le Saint Nom de Jésus (3 janvier 2027).
-    À trancher : docs/cahier/DECISIONS_ET_LIMITES.md, « Occurrences rares »."""
-    if re.match(r"Epi[2-6]-", k):
-        return []
+    Le saint du samedi est commémoré sous un dimanche anticipé, comme dans DO (décision du 25 décembre 2026 ;
+    Additiones, tit. IV, n. 4 et 5 ; Notanda, n. 12). Une seule exclusion suit encore le calendrier papier de 2026-2027
+    et non DO : rien d'une octave simple sous le Saint Nom de Jésus (3 janvier 2027). À trancher :
+    docs/cahier/DECISIONS_ET_LIMITES.md, « Occurrences rares »."""
     if k == "Nat2-0" and md in ("01-02", "01-03", "01-04"):
         return []
     return files

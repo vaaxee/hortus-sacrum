@@ -29,8 +29,9 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 
 - `Quand` : `jours_semaine`, `semaines_du_mois`, `mois`, `tempora`, `dates` (« MM-JJ » / « AAAA-MM-JJ »), `office`
   (regex), `code_tempora` (code du temporal, « Quadp3-2 »), `autour` (jours comptés autour d'une ancre : « MM-JJ »,
-  `{ jour }`, `{ rang, jour_semaine }`, ou `{ profil: 'bapteme' }`, date du profil spirituel fournie par
-  `Contexte.profil` / `datesDuProfil` ; sans cette date, la condition ne vaut jamais), `ou`, `sauf`. Même vocabulaire
+  `{ jour }`, `{ rang, jour_semaine }`, `{ profil: 'bapteme' }`, date du profil spirituel fournie par
+  `Contexte.profil` / `datesDuProfil`, ou `{ fete: 'Sancti/03-25' }`, fête au jour où le calendrier la célèbre,
+  translation comprise, fournie par `jour.fetes` / `avecFetes` ; sans cette date, la condition ne vaut jamais), `ou`, `sauf`. Même vocabulaire
   que `indulgences.json`.
 - `Choix` : identifiant, `selon: 'jour_semaine' | 'rotation' | 'quand' | 'saint_du_jour'`. Un choix donne **un** texte ou rien.
 - `Extrait` : `section`, `de`/`a`, `phrase`, `retirer`, `rang_du_jour` — ancres **exactes**, vérifiées par test.

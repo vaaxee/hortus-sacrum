@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { anneesPossibles, jourDu, moisDu } from './calendrier.ts';
+import { anneesPossibles, fetesDes, jourDu, moisDu } from './calendrier.ts';
 
 /** Un faux serveur : chaque année liturgique y a ses propres jours ; note les fichiers demandés. */
 function serveur(annees: Record<string, string[]>) {
@@ -38,5 +38,24 @@ describe('jourDu : une seule année lue quand une suffit', () => {
 		expect(await moisDu(2131, 10, f)).toHaveLength(1);
 		expect(lus).toEqual(['2130-2131']);
 		expect(await moisDu(2131, 11, f)).toHaveLength(2);
+	});
+});
+
+describe('fetesDes : dates où les fêtes sont célébrées, translation comprise', () => {
+	it('réunit les années liturgiques touchées, chacune une fois ; le sanctoral seulement', async () => {
+		const annees: Record<string, object[]> = {
+			'2140-2141': [
+				{ date: '2141-03-25', fichier_divinum_officium: 'Tempora/Quad6-0' },
+				{ date: '2141-04-09', fichier_divinum_officium: 'Sancti/03-25' }
+			],
+			'2141-2142': [{ date: '2142-03-25', fichier_divinum_officium: 'Sancti/03-25' }]
+		};
+		const f = (async (u: string) => {
+			const l = annees[u.match(/(\d{4}-\d{4})\.json$/)![1]];
+			return l ? { ok: true, json: async () => l } : { ok: false };
+		}) as unknown as typeof fetch;
+		expect(await fetesDes(['2141-03-25', '2141-04-09', '2142-03-25', '2151-01-01'], f)).toEqual({
+			'Sancti/03-25': ['2141-04-09', '2142-03-25']
+		});
 	});
 });

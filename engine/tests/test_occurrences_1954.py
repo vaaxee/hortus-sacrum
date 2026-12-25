@@ -16,6 +16,10 @@ Références (texte latin dans vendor/do, web/www/horas/Help/Rubrics) :
   dimanche (*Additiones*, tit. IV, n. 2 ; *Notanda*, n. 10).
 - Dimanche après l'Épiphanie sans place avant la Septuagésime : anticipé au samedi (Rubriques générales, tit. IV, n. 5).
   Tables DO d'une année bissextile : janvier et février suivent la table de Pâques du lendemain (Directorium.pm).
+- Saint du samedi où un dimanche est anticipé : commémoré (décision de l'utilisateur du 25 décembre 2026, contre le
+  calendrier papier). *Additiones*, tit. IV, n. 4 et 5 : « fit de Dominica cum Commemoratione Officii occurrentis […]
+  Idem fit in Dominicis minoribus » ; *Notanda*, n. 12 : aux dimanches anticipés « integra manent privilegia Dominicæ
+  tam in occursu » ; DO, horascommon.pl, occurrence (« winner is Tempora » : l'office du sanctoral est commémoré).
 - Commémoraisons sous les doubles de 1re et 2e classe et le jour des défunts : *Additiones*, tit. VII, n. 1 à 3 et 5.
 - Vigile un jour de fête solennelle : aucune commémoraison, sauf celle de l'Épiphanie (Rubriques générales, tit. VI, n. 2).
 - Samedi libre : office de la Sainte Vierge ; « de Festo autem Simplici, in Sabbato occurrente, fit tantum
@@ -101,6 +105,20 @@ class Occurrences(unittest.TestCase):
     def test_dimanche_anticipe_annee_bissextile(self):
         self.attendu("2028-02-12", office="6e dimanche après l’Épiphanie (anticipé au samedi)", rang="dim.",
                      couleur="vert", est_fete_sanctorale=False, fichier_divinum_officium="Tempora/Epi6-0")
+
+    def test_saint_du_samedi_sous_un_dimanche_anticipe(self):
+        attendus = {
+            "2026-01-31": ("4e", ["S. Jean Bosco, Confesseur"]),
+            "2027-01-23": ("3e", ["S. Raymond de Peñafort, Confesseur", "Ste Émérentienne, Vierge et Martyre"]),
+            "2028-02-12": ("6e", ["Sept Saints Fondateurs de l’Ordre des Servites de la Bse Vierge Marie"]),
+            "2030-02-16": ("6e", []),       # aucun saint au calendrier ce jour-là
+            "2031-02-08": ("5e", ["S. Jean de Matha, Confesseur"])}
+        self.assertEqual([d for d, j in self.jours.items() if "(anticipé au samedi)" in j["office"]], list(attendus))
+        for d, (n, saints) in attendus.items():
+            self.attendu(d, jour="samedi", office=f"{n} dimanche après l’Épiphanie (anticipé au samedi)", rang="dim.",
+                         couleur="vert", est_fete_sanctorale=False, commemoraisons=saints)
+        # seul cas voisin gardé selon le papier : aucune octave simple sous le Saint Nom de Jésus
+        self.attendu("2027-01-03", office="Très Saint Nom de Jésus", commemoraisons=[])
 
     def test_dimanches_de_noel_et_de_l_epiphanie(self):
         noel = "Dimanche dans l’octave de Noël"

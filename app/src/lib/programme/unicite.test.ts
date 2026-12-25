@@ -7,8 +7,8 @@ import { describe, expect, it } from 'vitest';
 import { journee, repetee } from './journee.ts';
 import { couper, extraire, fragments, normaliser, partIncluse } from './texte.ts';
 import { candidats, sectionsDuProgramme } from './inventaire.ts';
-import type { Section } from './types.ts';
-import { CALENDRIER, corps, PLAN, PROGRAMME, TEXTES } from './donnees-de-test.ts';
+import type { Journee, Section } from './types.ts';
+import { CALENDRIER, calendrierDe, corps, PLAN, planDe, PROGRAMME, TEXTES } from './donnees-de-test.ts';
 
 const toutesLesSections = sectionsDuProgramme(PROGRAMME);
 
@@ -106,7 +106,7 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		expect(doubles).toEqual([]);
 	});
 
-	it('aucun texte du jour n’est contenu dans un autre texte du même jour', () => {
+	const inclusions = (jours: Journee[]) => {
 		const inclus = new Set<string>();
 		// Fragments mis en cache : le calcul est quadratique et passait la limite de 5 s quand la suite tourne en parallèle.
 		const cache = new Map<string, ReturnType<typeof fragmentsDe>>();
@@ -116,7 +116,7 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			if (!f) cache.set(cle, (f = fragmentsDe(s.texte!, s.extrait, s.rang)));
 			return f;
 		};
-		for (const j of JOURS) {
+		for (const j of jours) {
 			const sections = [...j.lignes, ...j.lectures].flatMap((l) => l.sections.filter((s) => s.texte && s.genre === 'texte'));
 			for (const a of sections)
 				for (const b of sections) {
@@ -128,7 +128,18 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 					if (part >= 1 / 3) inclus.add(`${a.texte} (${a.origine}) ⊂ ${b.texte} (${b.origine}) : ${Math.round(part * 100)} %`);
 				}
 		}
-		expect([...inclus]).toEqual([]);
+		return [...inclus];
+	};
+	it('aucun texte du jour n’est contenu dans un autre texte du même jour', () => {
+		expect(inclusions(JOURS)).toEqual([]);
+	}, 30_000);
+
+	it('2028-2029, autre année où l’Annonciation est transférée (9 avril) : ni doublon, ni texte contenu dans un autre', () => {
+		const annee = calendrierDe('2028-2029');
+		const plan = planDe(annee);
+		const jours = annee.map((jour) => journee(PROGRAMME, { jour, pratiques: plan, corps }));
+		expect(jours.flatMap((j) => j.conflits.map((c) => `${j.date} ${c.texte}`))).toEqual([]);
+		expect(inclusions(jours)).toEqual([]);
 	}, 30_000);
 
 	it('chaque jour a sa prière du matin, son chapelet, sa prière du soir et une seule litanie', () => {
@@ -153,7 +164,11 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		for (const r of PROGRAMME.repetitions ?? []) {
 			expect(TEXTES.has(r.texte), r.texte).toBe(true);
 			expect(r.entrees.length).toBeGreaterThan(1);
-			for (const e of r.entrees) expect(PROGRAMME.entrees.some((x) => x.id === e), e).toBe(true);
+			for (const e of r.entrees)
+				expect(
+					PROGRAMME.entrees.some((x) => x.id === e),
+					e
+				).toBe(true);
 			expect(r.raison.length > 20 && r.source.length > 10, r.texte).toBe(true);
 		}
 		for (const j of JOURS)
@@ -179,10 +194,20 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		const LITANIES = /litanies/;
 		const jours = JOURS.filter((j) => j.textes.has('xavier1880:litanies-saint-francois-xavier'));
 		expect(jours.map((j) => j.date)).toEqual([
-			'2027-03-04', '2027-03-05', '2027-03-06', '2027-03-07', '2027-03-08', '2027-03-09', '2027-03-10', '2027-03-11', '2027-03-12'
+			'2027-03-04',
+			'2027-03-05',
+			'2027-03-06',
+			'2027-03-07',
+			'2027-03-08',
+			'2027-03-09',
+			'2027-03-10',
+			'2027-03-11',
+			'2027-03-12'
 		]);
 		for (const j of jours) {
-			const autres = [...j.textes].filter(([t, o]) => LITANIES.test(t) && t !== 'xavier1880:litanies-saint-francois-xavier' && o.some((x) => x.startsWith('prog:devotion-')));
+			const autres = [...j.textes].filter(
+				([t, o]) => LITANIES.test(t) && t !== 'xavier1880:litanies-saint-francois-xavier' && o.some((x) => x.startsWith('prog:devotion-'))
+			);
 			expect(autres.length, j.date).toBe(1);
 			expect(j.textes.get('xavier1880:litanies-saint-francois-xavier'), j.date).toEqual(['prog:neuvaine-saint-francois-xavier']);
 		}

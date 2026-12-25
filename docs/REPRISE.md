@@ -47,7 +47,9 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   9 et 30 décembre 2030 nommés, avec leur Introït. Règles, autres jours touchés et écarts restants à trancher :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Occurrences rares ». Suite (25 déc., branche `claude/calendrier-occurrences`) : fêtes qui
   l'emportent sur un petit dimanche, samedis de la Sainte Vierge, dimanche anticipé, commémoraisons ; les points où Divinum Officium
-  contredit le calendrier papier de 2026-2027 y sont listés, sans changement. Test : `cd engine && python3 tests/test_occurrences_1954.py`.
+  contredit le calendrier papier de 2026-2027 y sont listés, sans changement. Décisions du 25 déc. (branche
+  `claude/saint-samedi-neuvaine`) : le saint du samedi est commémoré sous un dimanche anticipé (4 jours) ; la neuvaine de
+  l'Annonciation suit la fête transférée (ancre `{ fete }` de `Quand.autour`). Test : `cd engine && python3 tests/test_occurrences_1954.py`.
 - **Fluidité** (24 déc., branche `claude/fluidite`) : ce qui coûte ne se fait que si l'on en a besoin. Détail et mesures :
   `docs/audits/FLUIDITE_2026-12-24.md`. À savoir avant de toucher à la livraison : `scripts/seed.mjs` écrit
   `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
