@@ -19,6 +19,7 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
 	import { langueDuLatin, rendre, type Renvoi } from '#lib/markup.ts';
+	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource } from '#lib/sources.ts';
 	import type { Texte, Version } from '#lib/types.ts';
@@ -102,38 +103,10 @@
 	const dateFr = (iso: string) => new Date(iso).toLocaleString('fr-FR', { dateStyle: 'medium', timeStyle: 'short' });
 	const titreVersion = (v: Version) => (JSON.parse(v.contenu) as Texte).titre;
 
-	type Bloc = { genre: 'rubrique' | 'verset' | 'titre' | 'traduction' | 'texte'; fr: string; la?: string };
-
-	/** Paragraphes du texte ; les strophes latines s'apparient à la suite de paragraphes simples de même longueur. */
-	const blocs = $derived.by((): Bloc[] => {
-		const t = texte.v;
-		if (!t) return [];
-		const genre = (p: string): Bloc['genre'] =>
-			p.startsWith('[r]') && p.endsWith('[/r]')
-				? 'rubrique'
-				: /^(℣\.|℟\.)/.test(p)
-					? 'verset'
-					: p.startsWith('## ') || p.startsWith('### ')
-						? 'titre'
-						: p.startsWith('[')
-							? 'traduction'
-							: 'texte';
-		const out: Bloc[] = t.corps
-			.split(/\n{2,}/)
-			.filter(Boolean)
-			.map((p) => ({ genre: genre(p), fr: p }));
-		const la = t.latin.split(/\n{2,}/).filter(Boolean);
-		if (la.length) {
-			for (let i = 0; i + la.length <= out.length; i++) {
-				if (out.slice(i, i + la.length).every((b) => b.genre === 'texte' || b.genre === 'verset')) {
-					la.forEach((l, k) => (out[i + k].la = l));
-					break;
-				}
-			}
-		}
-		return out;
-	});
-	const aDuLatin = $derived(blocs.some((b) => b.la));
+	/** Le latin en regard du français, paragraphe contre paragraphe ; null si l'appariement n'est pas sûr. */
+	const paires = $derived(texte.v ? apparier(texte.v.corps, texte.v.latin) : null);
+	const blocs = $derived<Bloc[]>(paires ?? (texte.v ? paragraphes(texte.v.corps).map((p) => ({ genre: genreDe(p), fr: p })) : []));
+	const aDuLatin = $derived(!!texte.v?.latin.trim());
 	const vers = $derived(blocs.some((b) => b.la && b.fr.includes('\n')));
 	const ORIGINE = {
 		livret: ['livret', 'Livret'],
@@ -161,7 +134,7 @@
 	</main>
 {:else}
 	{@const t = texte.v}
-	<main class="ecran entree">
+	<main class="ecran entree" class:regard={latin && paires}>
 		<a class="retour interface" href="/prieres"><Icone nom="retour" taille={16} /> {texte.v.partie || 'Prières'}</a>
 
 		<header>
@@ -207,7 +180,7 @@
 		</header>
 
 		<div class="page">
-			<article class="texte" class:vers class:bilingue={latin && aDuLatin}>
+			<article class="texte" class:vers class:bilingue={latin && paires}>
 				{#if aDuLatin}
 					<div class="bascule">
 						<button
@@ -218,8 +191,14 @@
 								latin = !latin;
 							}}>{latin ? 'Masquer le latin' : 'Latin'}</button
 						>
-						{#if latinIndulgencie}<p class="note-latin">Le latin porte l’indulgence ; le français est en regard.</p>{/if}
+						{#if latinIndulgencie}<p class="note-latin">
+								Le latin porte l’indulgence ; le français {paires ? 'est en regard' : 'le suit'}.
+							</p>{/if}
 					</div>
+				{/if}
+				{#if latin && aDuLatin && !paires}
+					<!-- les deux langues ne se répondent pas partout : le latin entier, puis le français -->
+					<div class="lecture latin-entier" lang="la">{@html rendre(t.latin)}</div>
 				{/if}
 				{#each blocs as b, i (i)}
 					{#if b.genre === 'rubrique'}
@@ -372,6 +351,15 @@
 		text-align: left;
 		hyphens: manual;
 	}
+	/* un paragraphe latin peut répondre à plusieurs paragraphes français */
+	.texte .strophe :global(p + p) {
+		margin-top: var(--hs-e2);
+	}
+	.latin-entier {
+		margin-bottom: var(--hs-e6);
+		padding-bottom: var(--hs-e5);
+		border-bottom: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
 	.vers .strophe {
 		justify-content: center;
 	}
@@ -508,6 +496,27 @@
 		.marge summary {
 			padding: 0 0 6px;
 			pointer-events: none;
+		}
+	}
+	/* le livre ouvert (app.css, `.regard`) : la marge passe sous le texte, une colonne par page */
+	@media screen and (min-width: 1000px) and (min-height: 560px) {
+		:global(:root:not([data-eglise])) .regard {
+			.page {
+				display: block;
+				max-width: none;
+			}
+			.texte.bilingue {
+				max-width: none;
+			}
+			.marge {
+				position: static;
+				display: grid;
+				max-width: none;
+				grid-template-columns: 1fr 1fr;
+				column-gap: calc(2 * var(--pli));
+				margin-top: var(--hs-e6);
+				padding-top: 0;
+			}
 		}
 	}
 </style>

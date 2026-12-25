@@ -66,9 +66,10 @@ export async function garderLaLigne(
 	jouer: (faire: () => Promise<void>) => unknown = (faire) => faire()
 ): Promise<void> {
 	let repere: Range | null = null;
+	const col = document.querySelector('.livre > .page-droite')?.getBoundingClientRect() ?? { left: 0, width: window.innerWidth };
 	if (window.scrollY > 0)
 		for (let y = HAUT; !repere && y < window.innerHeight * 0.8; y += 16) {
-			for (const part of [0.5, 0.25, 0.1]) if ((repere = caractere(window.innerWidth * part, y))) break;
+			for (const part of [0.5, 0.25, 0.1]) if ((repere = caractere(col.left + col.width * part, y))) break;
 		}
 	const avant = repere?.getBoundingClientRect().top;
 	await jouer(async () => {

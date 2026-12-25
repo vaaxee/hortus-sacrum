@@ -64,83 +64,86 @@
 
 <svelte:head><title>Office du jour — Hortus Sacrum</title></svelte:head>
 
-<main class="ecran entree">
-	<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
-	<header>
-		<p class="etiquette">Office du jour · {dateLongue}</p>
-		{#if jour}
-			<h1>{jour.office}</h1>
-			<p class="usage"><em>{jour.rang}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em></p>
-		{/if}
-		<Pourquoi id="lec:saint" {date} />
-		<Ornement nom="fleuron" />
-		<Illustration {oeuvre} taille="14rem" attendre={false} />
-	</header>
-
-	{#if lecons}
-		<div class="page">
-			<article class="texte">
-				<p class="pc rub centre">Leçons du IIe nocturne</p>
-				{#if (lecons as EntreeRecueil & { latin?: string }).latin}
-					<div class="bascule">
-						<button class="bouton" aria-pressed={latin} onclick={() => (latin = !latin)}>{latin ? 'Français' : 'Latin'}</button>
+<main class="ecran entree livre">
+	<div class="page-gauche">
+		<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+		<header>
+			<p class="etiquette">Office du jour · {dateLongue}</p>
+			{#if jour}
+				<h1>{jour.office}</h1>
+				<p class="usage"><em>{jour.rang}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em></p>
+			{/if}
+			<Pourquoi id="lec:saint" {date} />
+			<Ornement nom="fleuron" />
+			<Illustration {oeuvre} taille="14rem" attendre={false} livre />
+		</header>
+	</div>
+	<div class="page-droite">
+		{#if lecons}
+			<div class="page">
+				<article class="texte">
+					<p class="pc rub centre">Leçons du IIe nocturne</p>
+					{#if (lecons as EntreeRecueil & { latin?: string }).latin}
+						<div class="bascule">
+							<button class="bouton" aria-pressed={latin} onclick={() => (latin = !latin)}>{latin ? 'Français' : 'Latin'}</button>
+						</div>
+					{/if}
+					<div class="lecture" lang={latin ? 'la' : 'fr'}>
+						{@html rendre(latin ? ((lecons as EntreeRecueil & { latin?: string }).latin ?? '') : lecons.corps)}
 					</div>
-				{/if}
-				<div class="lecture" lang={latin ? 'la' : 'fr'}>
-					{@html rendre(latin ? ((lecons as EntreeRecueil & { latin?: string }).latin ?? '') : lecons.corps)}
-				</div>
-			</article>
-			<aside class="marge" aria-label="Source">
-				<details open>
-					<summary><span class="pc">Source</span></summary>
-					<p class="imprime"><em>Breviarium Romanum</em>, rubriques de 1911 (Divino Afflatu), {fichier}</p>
-					<p>{breviaire?.provenance}</p>
-				</details>
-			</aside>
-		</div>
-		<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
-	{:else if charge}
-		<p class="centre">Pas de leçons propres pour l’office de ce jour (férie ou dimanche : voir la méditation du jour).</p>
-	{/if}
-	<LectureGueranger {date} {jour} titre="Dom Guéranger, L’Année liturgique" />
+				</article>
+				<aside class="marge" aria-label="Source">
+					<details open>
+						<summary><span class="pc">Source</span></summary>
+						<p class="imprime"><em>Breviarium Romanum</em>, rubriques de 1911 (Divino Afflatu), {fichier}</p>
+						<p>{breviaire?.provenance}</p>
+					</details>
+				</aside>
+			</div>
+			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+		{:else if charge}
+			<p class="centre">Pas de leçons propres pour l’office de ce jour (férie ou dimanche : voir la méditation du jour).</p>
+		{/if}
+		<LectureGueranger {date} {jour} titre="Dom Guéranger, L’Année liturgique" />
 
-	{#if priere && oraison}
-		<section class="page oraison" aria-label="Oraison de la messe du saint">
-			<article class="texte">
-				<p class="pc rub centre">Oraison de la messe</p>
-				<div class="lecture" lang="la">
-					<p class="rub">Orémus.</p>
-					{@html rendre(oraison)}
-				</div>
-			</article>
-			<aside class="marge" aria-label="Source">
-				<details open>
-					<summary><span class="pc">Source</span></summary>
-					<p class="imprime"><em>Missale Romanum</em>, collecte de la fête ; la même oraison à Laudes (rubriques de 1954)</p>
-					<p>Texte latin de Divinum Officium ; le français attend la transcription d’Hugueny (1934).</p>
-				</details>
-			</aside>
-		</section>
-	{/if}
+		{#if priere && oraison}
+			<section class="page oraison" aria-label="Oraison de la messe du saint">
+				<article class="texte">
+					<p class="pc rub centre">Oraison de la messe</p>
+					<div class="lecture" lang="la">
+						<p class="rub">Orémus.</p>
+						{@html rendre(oraison)}
+					</div>
+				</article>
+				<aside class="marge" aria-label="Source">
+					<details open>
+						<summary><span class="pc">Source</span></summary>
+						<p class="imprime"><em>Missale Romanum</em>, collecte de la fête ; la même oraison à Laudes (rubriques de 1954)</p>
+						<p>Texte latin de Divinum Officium ; le français attend la transcription d’Hugueny (1934).</p>
+					</details>
+				</aside>
+			</section>
+		{/if}
 
-	{#if priere && texteGertrude}
-		<section class="page gertrude" aria-label="Prière de sainte Gertrude au saint du jour">
-			<article class="texte">
-				<p class="pc rub centre">{texteGertrude.titre}</p>
-				<Pourquoi id="prog:gertrude-saint-du-jour" {date} />
-				<div class="lecture">{@html rendreLecture(avecLeNom(texteGertrude.corps, priere.nom))}</div>
-			</article>
-			<aside class="marge" aria-label="Source">
-				<details open>
-					<summary><span class="pc">Source</span></summary>
-					<p class="imprime">
-						{texteGertrude.source.ouvrage}{#if texteGertrude.source.page}, {pages(texteGertrude.source.page)}{/if}
-					</p>
-					<p><a href="/prieres/{encodeURIComponent(texteGertrude.id)}">Ouvrir la prière</a></p>
-				</details>
-			</aside>
-		</section>
-	{/if}
+		{#if priere && texteGertrude}
+			<section class="page gertrude" aria-label="Prière de sainte Gertrude au saint du jour">
+				<article class="texte">
+					<p class="pc rub centre">{texteGertrude.titre}</p>
+					<Pourquoi id="prog:gertrude-saint-du-jour" {date} />
+					<div class="lecture">{@html rendreLecture(avecLeNom(texteGertrude.corps, priere.nom))}</div>
+				</article>
+				<aside class="marge" aria-label="Source">
+					<details open>
+						<summary><span class="pc">Source</span></summary>
+						<p class="imprime">
+							{texteGertrude.source.ouvrage}{#if texteGertrude.source.page}, {pages(texteGertrude.source.page)}{/if}
+						</p>
+						<p><a href="/prieres/{encodeURIComponent(texteGertrude.id)}">Ouvrir la prière</a></p>
+					</details>
+				</aside>
+			</section>
+		{/if}
+	</div>
 </main>
 
 <style>
