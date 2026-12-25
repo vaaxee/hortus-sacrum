@@ -756,7 +756,7 @@
   "date": "2030-12-09",
   "jour": "lundi",
   "temps": "Temps de l’Avent",
-  "office": "12-09-da",
+  "office": "2e jour dans l’octave de l’Immaculée Conception",
   "rang": "semi-dbl",
   "couleur": "blanc",
   "commemoraisons": [
@@ -767,8 +767,25 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/12-09-da",
-  "introit_incipit": null,
-  "introit": null,
+  "introit_incipit": "Gaudens gaudébo in Dómino",
+  "introit": {
+   "la": [
+    "!Is 61:10",
+    "v. Gaudens gaudébo in Dómino, et exsultábit ánima mea in Deo meo: quia índuit me vestiméntis salútis: et induménto justítiæ circúmdedit me, quasi sponsam ornátam monílibus suis.",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me: nec delectásti inimícos meos super me.",
+    "&Gloria",
+    "v. Gaudens gaudébo in Dómino, et exsultábit ánima mea in Deo meo: quia índuit me vestiméntis salútis: et induménto justítiæ circúmdedit me, quasi sponsam ornátam monílibus suis."
+   ],
+   "fr": [
+    "!Is 61:10",
+    "v. Je me réjouirai avec effusion dans le Seigneur, et mon âme sera ravie d’allégresse en mon Dieu : car il m’a revêtu des vêtements du salut : et il m’a entouré des ornements de la justice, comme une épouse parée de ses bijoux.",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé, et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Je me réjouirai avec effusion dans le Seigneur, et mon âme sera ravie d’allégresse en mon Dieu : car il m’a revêtu des vêtements du salut : et il m’a entouré des ornements de la justice, comme une épouse parée de ses bijoux."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -2484,17 +2501,34 @@
   "date": "2030-12-30",
   "jour": "lundi",
   "temps": "Temps de Noël",
-  "office": "Férie",
-  "rang": "férie",
-  "couleur": "vert",
+  "office": "6e jour dans l’octave de Noël",
+  "rang": "semi-dbl",
+  "couleur": "blanc",
   "commemoraisons": [],
-  "temporal": "Férie",
+  "temporal": "6e jour dans l’octave de Noël",
   "tempora": null,
   "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": null,
-  "introit_incipit": null,
-  "introit": null,
+  "fichier_divinum_officium": "Tempora/Nat30",
+  "introit_incipit": "Puer natus est nobis",
+  "introit": {
+   "la": [
+    "!Isa 9:6",
+    "v. Puer natus est nobis, et fílius datus est nobis: cujus impérium super húmerum ejus: et vocábitur nomen ejus magni consílii Angelus.",
+    "!Ps 97:1",
+    "Cantáte Dómino cánticum novum, quia mirabília fecit.",
+    "&Gloria",
+    "v. Puer natus est nobis, et fílius datus est nobis: cujus impérium super húmerum ejus: et vocábitur nomen ejus magni consílii Angelus."
+   ],
+   "fr": [
+    "!Isa 9:6",
+    "v. Un enfant nous est né, un fils nous est donné : la souveraineté repose sur son épaule : et on l’appellera le Messager d’en haut.",
+    "!Ps 97:1",
+    "Chantez au Seigneur un chant nouveau, car il a fait des merveilles.",
+    "&Gloria",
+    "v. Un enfant nous est né, un fils nous est donné : la souveraineté repose sur son épaule : et on l’appellera le Messager d’en haut."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -30303,7 +30337,7 @@
   "rang": "dim.",
   "couleur": "vert",
   "commemoraisons": [
-   "Commémoraison de tous les fidèles défunts"
+   "Deuxième jour dans l’octave de la Toussaint"
   ],
   "temporal": "22e dimanche après la Pentecôte",
   "tempora": "Pent22-0",
@@ -30407,9 +30441,9 @@
   "date": "2031-11-03",
   "jour": "lundi",
   "temps": "Temps après la Pentecôte",
-  "office": "11-03sec",
+  "office": "Commémoraison de tous les fidèles défunts",
   "rang": "dbl",
-  "couleur": "blanc",
+  "couleur": "noir",
   "commemoraisons": [
    "Troisième jour dans l’octave de la Toussaint"
   ],

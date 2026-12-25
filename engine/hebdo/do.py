@@ -218,7 +218,9 @@ def _transfer_file(name: str) -> dict[str, str]:
             continue
         k, rest = line.split("=", 1)
         val, _, vers = rest.partition(";;")
-        tags = vers.split()
+        # une ligne sans version vaut pour toutes (DO, Directorium.pm, load_transfers : « !$ver || … »),
+        # ex. 401.txt « 04-09=03-25 » : l'Annonciation après l'octave de Pâques
+        tags = vers.split() or [TRANSFER_TAGS[0]]
         for prio, tag in enumerate(TRANSFER_TAGS):
             if tag in tags:
                 if k not in T or T[k][0] > prio:
@@ -235,6 +237,12 @@ def transfers(letter: str, easter_md: str) -> dict[str, str]:
 
 
 # ------------------------------------------------------------------ messe, martyrologe
+def renvoi(path: str) -> str | None:
+    """Fichier visé par un fichier réduit à un renvoi « @Sancti/12-09bmv » en première ligne (ex. Sancti/12-09-da)."""
+    head, _ = parse(_file("horas", "Latin", path))
+    return head[1:].split(":")[0] if head.startswith("@") else None
+
+
 def missa(lang: str, path: str, sec: str, _depth: int = 0) -> list[str] | None:
     if _depth > 5:
         return None
@@ -245,6 +253,9 @@ def missa(lang: str, path: str, sec: str, _depth: int = 0) -> list[str] | None:
     if not secs:
         if head.startswith("@"):
             return missa(lang, head[1:].split(":")[0], sec, _depth + 1)
+        # fête sans fichier de messe, même en latin : celle du fichier auquel l'office renvoie
+        if path.startswith("Sancti/") and not _file("missa", "Latin", path).exists() and (vise := renvoi(path)):
+            return missa(lang, vise, sec, _depth + 1)
         return None
     cands = [s for s in secs if s[0] == sec]
     pick = None

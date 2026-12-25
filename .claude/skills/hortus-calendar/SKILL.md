@@ -35,6 +35,7 @@ aux deux. Variable `HEBDO_DO` pour pointer ailleurs.
 
 ```bash
 cd engine && python3 tests/compare_2026.py      # doit afficher « 0 écart(s) sur 364 jours »
+cd engine && python3 tests/test_occurrences_1954.py   # translations et octaves rares, 2025-2031
 ```
 
 Référence : `data/source/calendrier_2026-2027.json` (calendrier papier validé). Écarts acceptés : `KNOWN` dans le script,

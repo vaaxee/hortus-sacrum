@@ -5,6 +5,7 @@
 | Source | Édition | Usage | Accès |
 |---|---|---|---|
 | **Divinum Officium** (données) | dépôt GitHub, version « Divino Afflatu - 1954 » ; tables `Kalendaria` 1570 → 1954, `Transfer`, rangs `[Rank]`, `horas/*/Martyrologium`, `missa/*` | calendrier, rangs, commémoraisons, Introït, Martyrologe (latin et français) | https://github.com/DivinumOfficium/divinum-officium (clone partiel dans `vendor/do`, non versionné) |
+| *Breviarium Romanum*, rubriques : *Rubricæ generales*, *Additiones ad normam Divino Afflatu*, tables d’occurrence | texte latin reproduit par Divinum Officium (commit `454a86ea`), `web/www/horas/Help/Rubrics` (`R07`, `R10`, `N3`, `N4`, `Tabellae`) ; l’édition imprimée n’y est pas dite | occurrences et translations (Annonciation 2029, 30 décembre, 2 novembre) | https://github.com/DivinumOfficium/divinum-officium |
 | ***Missale Romanum*** | édition typique, 1920 | stations romaines (relevé repris de `moteur/stations.py`) | archive.org `000missaleromanum-1920` |
 | **Code de droit canonique** | 1917, can. 1247, 1250-1254 | jeûne et abstinence | — |
 | ***Le Jardin de l'âme*** | livret validé, 84 p. | 62 pièces extraites mot pour mot vers `data/prieres/jardin.json` | `docs/livret/source/*.tex` |
