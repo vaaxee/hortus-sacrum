@@ -50,7 +50,7 @@ les remettre toutes sous « ### Notes ». Comparaison refaite entre l'ancien tex
 |---|---|
 | Notes remises dans les « Notes » de leur méditation | 199 |
 | Déjà présentes | 8 |
-| Notes tronquées ou abîmées complétées sur l'image | 13 |
+| Notes tronquées ou abîmées complétées sur l'image | 12 |
 | Notes des mêmes pages que le recueil n'avait jamais eues, ajoutées | 56 |
 | Illisibles | 0 (deux ont un signe usé : `restes_25dec.txt`) |
 
