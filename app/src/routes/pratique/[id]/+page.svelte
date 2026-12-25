@@ -12,6 +12,7 @@
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, choisir, illustrationDePage, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import ExamenDuJour from '#lib/examen/ExamenDuJour.svelte';
 	import Office from '#lib/Office.svelte';
@@ -137,6 +138,12 @@
 	const composee = $derived(sections.some((s) => s.genre === 'editorial'));
 	const avecTitre = (k: number) =>
 		nouveauTexte(k) && !sousUnTitre(k) && !sections[k].suite && !(composee && sections[k].origine === (ligneVue?.id ?? id));
+	/** Prière insérée dans la page : elle dit elle-même pourquoi elle est là, une fois, à sa première place. */
+	const pourquoiDeLInvite = (k: number) => {
+		const s = sections[k];
+		const ditSaRaison = (x: SectionResolue) => x.origine === s.origine && (x.genre === 'examen' || (x.genre === 'texte' && !x.depliable));
+		return !voir && s.origine !== id && sections.findIndex(ditSaRaison) === k ? vie.jr?.pourquoi[s.origine] : undefined;
+	};
 	const nouveauTexte = (k: number) => !sections.slice(0, k).some((x) => x.texte === sections[k].texte && x.origine === sections[k].origine);
 	/**
 	 * Parties de la page (« Prière du matin », « Offrande de la journée ») : chaque partie replie les sections qui la suivent,
@@ -265,6 +272,7 @@
 			{#if ligne && minutesDUneRecitation(ligne, vie.corps) > 0}<p class="petit">
 					≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}
 				</p>{/if}
+			{#if !voir}<Pourquoi phrases={[id, ...(ligne?.annotations ?? []).map((a) => a.source)].map((x) => vie.jr?.pourquoi[x])} />{/if}
 			<Ornement nom="fleuron" />
 			{#if proposee}
 				<button type="button" class="reprendre" onclick={reprendre}
@@ -294,7 +302,10 @@
 					></textarea>
 				</section>
 			{:else if s.genre === 'examen' && s.examen}
-				<div data-section={cleDe(k)}><ExamenDuJour moment={s.examen} {date} /></div>
+				<div data-section={cleDe(k)}>
+					<ExamenDuJour moment={s.examen} {date} />
+					<Pourquoi phrases={[pourquoiDeLInvite(k)]} invite />
+				</div>
 			{:else if s.genre === 'editorial'}
 				<div class="editorial lecture" data-section={cleDe(k)}>{@html rendre(s.contenu ?? '')}</div>
 			{:else if s.genre === 'notice'}
@@ -325,6 +336,7 @@
 							{#if s.heure}<span class="heure interface">à {s.heure}</span>{/if}
 						</h2>
 					{/if}
+					<Pourquoi phrases={[pourquoiDeLInvite(k)]} invite />
 					<div class="lecture">{@html html(s)}</div>
 					{#if s.texte && dernierMorceau(k)}
 						<p class="seule"><a href="/prieres/{encodeURIComponent(s.texte)}">la prière seule, sa source et son indulgence</a></p>

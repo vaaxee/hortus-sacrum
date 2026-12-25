@@ -5,6 +5,7 @@
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, choisirAPart, illustrationDeLEcran, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import { chargerRecueil, choisirAvecMois, NOM_COURT, recueilDuMois as livreDuMois, type Choix, type Recueil } from '#lib/meditations.ts';
@@ -125,6 +126,7 @@
 			<a href="/meditation?date={veille}">‹ veille</a>
 			<a href="/meditation?date={lendemain}">lendemain ›</a>
 		</nav>
+		<Pourquoi id="lec:meditation" {date} />
 		<Ornement nom="fleuron" />
 		<Illustration {oeuvre} taille="14rem" attendre={false} />
 	</header>

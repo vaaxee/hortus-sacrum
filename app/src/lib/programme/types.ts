@@ -202,15 +202,46 @@ export interface EntreeProgramme {
 export interface Motif {
 	fins?: string[];
 	objets?: string[];
+	/** Note de travail : jamais affichée (elle peut renvoyer à des documents internes). */
 	note?: string;
+	/** Pourquoi cette prière aujourd'hui : la phrase montrée sous le titre de sa page, puis sa source. */
+	pourquoi?: CasPourquoi[];
+}
+
+/**
+ * Un cas de « Pourquoi aujourd'hui ? » (REFONTE § 2.6). Le premier cas qui vaut est retenu ; s'y joignent les cas `ajout`
+ * qui valent aussi. Un cas dont un repère n'a pas de valeur ce jour-là ne vaut pas. Repères : `{rang}` et `{rang_f}`
+ * (« troisième », rang du jour dans la série), `{jour}`, `{date_fete}` (jour d'ancrage de la série), `{saint}` (saint de
+ * l'office), `{office}`, `{valeur}` (le n-ième de `valeurs`).
+ */
+export interface CasPourquoi {
+	quand?: Quand;
+	/** Seulement si l'un de ces textes est vraiment dit ce jour-là par l'entrée (litanie de la roue…). */
+	dit?: string[];
+	/** Seulement du n-ième au m-ième jour de la série. */
+	rangs?: [number, number];
+	/** Valeurs de `{valeur}`, selon le rang (les quinze mystères). */
+	valeurs?: string[];
+	/** Se joint à la phrase retenue, au lieu de la remplacer. */
+	ajout?: boolean;
+	texte: string;
+	source: string;
+}
+
+/** La phrase du jour et sa source, prêtes à afficher. */
+export interface Pourquoi {
+	texte: string;
+	source: string;
 }
 
 /** Pratique du plan (table `pratiques`) : ce qu'elle fait dans la journée, selon son identifiant sans l'année. */
-export type RegleDuPlan =
+export type RegleDuPlan = { pourquoi?: CasPourquoi[] } &
 	/** Elle demande ce que la journée fait déjà : une note sur la ligne hôte, sans ligne de plus. */
-	| { annote: string; note?: string }
-	/** Elle apporte un texte propre : une ligne, avec la partie du jour. */
-	| { moment: Moment; ordre: number; sections: Section[] };
+	(
+		| { annote: string; note?: string }
+		/** Elle apporte un texte propre : une ligne, avec la partie du jour. */
+		| { moment: Moment; ordre: number; sections: Section[] }
+	);
 
 export interface AFournir {
 	quoi: string;
@@ -342,6 +373,8 @@ export interface Journee {
 	/** Textes en double entre entrées du programme, retirés par la garde : doit rester vide (test d'unicité). */
 	conflits: { texte: string; garde: string; retire: string }[];
 	a_fournir: AFournir[];
+	/** « Pourquoi aujourd'hui ? » : entrée ou pratique du plan → sa phrase du jour. Descriptif : ne change pas les lignes. */
+	pourquoi: Record<string, Pourquoi>;
 	/** Contexte dévotionnel (cycles du jour). Descriptif : il ne change pas les lignes. */
 	contexte: ContexteDevotionnel;
 	/** Valeurs de chaque dimension couvertes par les prières du jour (lignes, invités compris). */

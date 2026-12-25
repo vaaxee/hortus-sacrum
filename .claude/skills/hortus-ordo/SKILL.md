@@ -40,7 +40,10 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 - `Insertion` / `Coupure` : points d'insertion (`repartir` : une section par passage d'un point répété, fruit de chaque mystère) (fin de dizaine, Angélus, prières du matin et du soir, fin de l'office du saint).
 - `page.fois` : nombre de récitations (cases) quand le livre n'en donne pas les heures (salut des plaies : 5) ; `page.heures`
   l'emporte et sert aussi aux rappels.
-- `EntreeProgramme.motif` : descriptif, ne filtre rien.
+- `EntreeProgramme.motif` : descriptif, ne filtre rien. `motif.pourquoi` (et `plan[cle].pourquoi`) : « Pourquoi aujourd'hui ? »,
+  cas `{ quand?, dit?, rangs?, valeurs?, ajout?, texte, source }`, **obligatoire** pour toute entrée ou pratique (`pourquoi.test.ts`).
+  Phrase courte, en « vous », sans promesse, indulgence ni renvoi interne ; source nommée, ou « votre choix » / « votre
+  programme » ; « l'Église fête » seulement avec un `quand.office`. Règles : REFONTE § 2.6. `motif.note` n'est jamais affichée.
 
 ## Règles
 

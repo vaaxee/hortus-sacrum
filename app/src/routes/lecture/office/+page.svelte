@@ -4,6 +4,7 @@
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
 	import { breviaireDuJour, chargerCommuns, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
@@ -107,6 +108,7 @@
 	<div class="tete-page">
 		<p class="etiquette">Office · {jourFr}</p>
 		<h1>{BREVIAIRES.find((b) => b.cle === breviaire)?.nom}</h1>
+		{#if breviaire === 'sacre-coeur'}<Pourquoi phrases={[vie.jr?.pourquoi['lec:office']]} />{/if}
 		<Ornement nom="fleuron" />
 	</div>
 
