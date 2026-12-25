@@ -82,7 +82,7 @@
 
 	{#if heure}
 		<div class="texte-heure" role="tabpanel" aria-label={heure.titre}>
-			<div class="lecture" lang={langue}>{@html rendu(extraire(corps, heure.extrait) ?? '')}</div>
+			<div class="lecture pages" lang={langue}>{@html rendu(extraire(corps, heure.extrait) ?? '')}</div>
 			<div class="dire">
 				<Case libelle="{heure.nom} : dite" bind:cochee={() => dite(heure), () => basculer(heure)} />
 				<span>{dite(heure) ? `${heure.nom} : dite` : `Marquer ${heure.nom.toLowerCase()} comme dite`}</span>

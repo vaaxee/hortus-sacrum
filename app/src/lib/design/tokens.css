@@ -294,6 +294,12 @@
 	text-align: center;
 	margin: var(--hs-ligne) 0 calc(var(--hs-ligne) / 3);
 }
+.hs .lecture h5 {
+	margin: var(--hs-e4) 0 var(--hs-e2);
+	font: italic 400 1em/1.3 var(--hs-titre);
+	text-align: center;
+	color: var(--hs-encre-douce);
+}
 .hs [lang='la'] {
 	font-style: italic;
 }

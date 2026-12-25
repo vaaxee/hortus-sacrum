@@ -281,6 +281,16 @@ jamais justifié.
 - **Bureau (≥ 900 px)** : colonne de gauche de 220 px, collante, séparée d'un filet (« la table d'un beau livre »),
   marque « Hortus Sacrum » en Almendra avec le chrisme, puis les cinq rubriques et le Profil ; le contenu garde sa
   colonne de 680 px (980 px pour les pages `large` comme l'année).
+- **Le livre ouvert (≥ 1000 px de large et ≥ 560 px de haut, tablette couchée comprise)** : Aujourd'hui, les pratiques,
+  l'office, la méditation et la page du saint s'ouvrent sur deux pages (`main.livre`, `app.css`). `.page-gauche` porte ce qui
+  ouvre la page (arche ou œuvre, titre, choix), `.page-droite` ce qu'on prie, puis la source ; un double filet, d'or et de
+  pierre, fait le pli. La fenêtre reste le seul défilement : la page de gauche défile jusqu'à son pied, puis reste en vue, si
+  bien qu'une ligne ajoutée sous un titre y trouve toujours sa place. L'ordre du document ne change pas.
+- **Latin et français** : une prière latine, ou le Bréviaire romain avec ses psaumes en français, prend toute la largeur
+  (`.regard`, blocs `.pages`) : le latin sur la page de gauche, le français à droite, verset contre verset. L'appariement se
+  fait à l'affichage (`lib/regard.ts`) ; s'il n'est pas sûr, le latin entier, puis le français.
+- Une colonne au téléphone, en fenêtre basse, en mode église et à l'impression. De 1000 à 1439 px, la colonne des rubriques se
+  réduit à 100 px (icône et nom).
 - **Rythme** : espacements en base 8 (4 à 112 px) ; listes réglées à lignes de 56 px au moins, séparées d'un cheveu.
 - **Impression** : sans navigation ni grain, encre sur blanc.
 

@@ -2,8 +2,11 @@
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
+	import { jourDu, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
+	import Illustration from '#lib/design/Illustration.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import { chargerIllustrations, choisirAPart, sujetsDuJour, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
 	import { breviaireDuJour, chargerCommuns, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
@@ -91,76 +94,93 @@
 			/* stockage indisponible */
 		}
 	}
+	const enRegard = $derived(breviaire === 'romain' && francais && !!fillion && !!romain);
 	const renduRomain = $derived(francais && fillion ? (t: string) => rendreAvecFillion(t, fillion!) : undefined);
 	const jourParvum = $derived(parvum ? parvumDuJour(parvum, date) : undefined);
 	const heuresParvum = $derived(jourParvum ? heuresDe(jourParvum.corps) : []);
+	// l'œuvre de la page de gauche (livre ouvert) : une œuvre du jour, autre que celles des autres écrans
+	let illustrations = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrations = d));
+	let jour = $state<Jour | undefined>();
+	$effect(() => {
+		const d = date;
+		jourDu(d).then((j) => d === date && (jour = j));
+	});
+	const oeuvre = $derived(illustrations && jour ? choisirAPart(illustrations, sujetsDuJour(illustrations, jour), jour) : null);
 	const jourFr = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 </script>
 
 <svelte:head><title>Office — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree">
-	<div class="barre-page">
-		<a class="retour" href="/lecture{q}"><Icone nom="retour" taille={16} /> Lecture</a>
-		<ModeEglise />
-	</div>
-	<div class="tete-page">
-		<p class="etiquette">Office · {jourFr}</p>
-		<h1>{BREVIAIRES.find((b) => b.cle === breviaire)?.nom}</h1>
-		<Ornement nom="fleuron" />
-	</div>
+<!-- le Bréviaire avec les psaumes en français : le latin à gauche, le français à droite (`.regard`) ; sinon le livre ouvert -->
+<main class="page entree" class:regard={enRegard} class:livre={!enRegard}>
+	<div class="page-gauche">
+		<div class="barre-page">
+			<a class="retour" href="/lecture{q}"><Icone nom="retour" taille={16} /> Lecture</a>
+			<ModeEglise />
+		</div>
+		<div class="tete-page">
+			<p class="etiquette">Office · {jourFr}</p>
+			<h1>{BREVIAIRES.find((b) => b.cle === breviaire)?.nom}</h1>
+			<Ornement nom="fleuron" />
+		</div>
 
-	<div class="breviaires" role="group" aria-label="Bréviaire">
-		{#each BREVIAIRES as b (b.cle)}
-			<button class="brut" aria-pressed={breviaire === b.cle} onclick={() => (breviaire = b.cle)}>{b.nom}</button>
-		{/each}
+		<div class="breviaires" role="group" aria-label="Bréviaire">
+			{#each BREVIAIRES as b (b.cle)}
+				<button class="brut" aria-pressed={breviaire === b.cle} onclick={() => (breviaire = b.cle)}>{b.nom}</button>
+			{/each}
+		</div>
+		{#if !enRegard}<div class="au-livre"><Illustration {oeuvre} taille="14rem" livre /></div>{/if}
 	</div>
-
-	{#if breviaire === 'sacre-coeur'}
-		{#if texte && heures.length}
-			<p class="petit">{texte.titre.replace('Petit bréviaire du Sacré-Cœur — ', '')}</p>
-			<Office corps={texte.corps} {heures} ligne="lec:office" {date} {coches} />
-			<p class="source"><a href="/prieres/{encodeURIComponent(texte.id)}">L’office entier, sa source</a></p>
-		{:else if vie.jr}
-			<p class="aide">L’office du jour n’est pas dans la bibliothèque.</p>
-		{:else}
-			<p class="aide">Préparation de l’office…</p>
-		{/if}
-	{:else if breviaire === 'romain'}
-		{#if romain && heuresRomain.length}
-			<div class="bascule-fr">
-				<p class="petit"><em lang="la">{romain.office}</em> · latin{francais ? ', psaumes en regard' : ''}</p>
-				<button class="bouton" aria-pressed={francais} onclick={basculerFrancais}>{francais ? 'Latin seul' : 'Psaumes en français'}</button>
-			</div>
-			<Office corps={romain.corps} heures={heuresRomain} ligne="lec:romain" {date} {coches} rendu={renduRomain} langue="la" />
+	<div class="page-droite">
+		{#if breviaire === 'sacre-coeur'}
+			{#if texte && heures.length}
+				<p class="petit">{texte.titre.replace('Petit bréviaire du Sacré-Cœur — ', '')}</p>
+				<Office corps={texte.corps} {heures} ligne="lec:office" {date} {coches} />
+				<p class="source"><a href="/prieres/{encodeURIComponent(texte.id)}">L’office entier, sa source</a></p>
+			{:else if vie.jr}
+				<p class="aide">L’office du jour n’est pas dans la bibliothèque.</p>
+			{:else}
+				<p class="aide">Préparation de l’office…</p>
+			{/if}
+		{:else if breviaire === 'romain'}
+			{#if romain && heuresRomain.length}
+				<div class="bascule-fr">
+					<p class="petit"><em lang="la">{romain.office}</em> · latin{francais ? ', psaumes en regard' : ''}</p>
+					<button class="bouton" aria-pressed={francais} onclick={basculerFrancais}
+						>{francais ? 'Latin seul' : 'Psaumes en français'}</button
+					>
+				</div>
+				<Office corps={romain.corps} heures={heuresRomain} ligne="lec:romain" {date} {coches} rendu={renduRomain} langue="la" />
+				<p class="source">
+					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if francais && fillion}
+						Psaumes et cantiques en français : L.-Cl. Fillion, <a href={fillion.source.url}
+							><em>Le nouveau psautier du Bréviaire romain</em></a
+						>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda, 1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
+					<a href="/saint{q}">la page du saint</a>.
+				</p>
+			{:else if romain === null}
+				<p class="aide">
+					Le Bréviaire romain n’est calculé que pour l’année liturgique 2026-2027. <a href="/saint{q}"
+						>Les leçons du jour et la vie du saint</a
+					>.
+				</p>
+			{:else}
+				<p class="aide">Préparation de l’office…</p>
+			{/if}
+		{:else if jourParvum && heuresParvum.length}
+			<p class="petit">{jourParvum.nomDuTemps.replace(/\s*\(.*\)$/, '')} · latin</p>
+			<Office corps={jourParvum.corps} heures={heuresParvum} ligne="lec:parvum" {date} {coches} langue="la" />
 			<p class="source">
-				Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if francais && fillion}
-					Psaumes et cantiques en français : L.-Cl. Fillion, <a href={fillion.source.url}
-						><em>Le nouveau psautier du Bréviaire romain</em></a
-					>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda, 1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
-				<a href="/saint{q}">la page du saint</a>.
+				Texte de <a href={parvum?.source.depot}>Divinum Officium</a>, rubriques de 1954 ({jourParvum.nomDuTemps.match(/\((.*)\)$/)?.[1] ??
+					'Commune/C12'})
 			</p>
-		{:else if romain === null}
-			<p class="aide">
-				Le Bréviaire romain n’est calculé que pour l’année liturgique 2026-2027. <a href="/saint{q}"
-					>Les leçons du jour et la vie du saint</a
-				>.
-			</p>
+		{:else if parvum === null || parvum}
+			<p class="aide">L’Officium parvum n’est pas calculé pour ce jour.</p>
 		{:else}
 			<p class="aide">Préparation de l’office…</p>
 		{/if}
-	{:else if jourParvum && heuresParvum.length}
-		<p class="petit">{jourParvum.nomDuTemps.replace(/\s*\(.*\)$/, '')} · latin</p>
-		<Office corps={jourParvum.corps} heures={heuresParvum} ligne="lec:parvum" {date} {coches} langue="la" />
-		<p class="source">
-			Texte de <a href={parvum?.source.depot}>Divinum Officium</a>, rubriques de 1954 ({jourParvum.nomDuTemps.match(/\((.*)\)$/)?.[1] ??
-				'Commune/C12'})
-		</p>
-	{:else if parvum === null || parvum}
-		<p class="aide">L’Officium parvum n’est pas calculé pour ce jour.</p>
-	{:else}
-		<p class="aide">Préparation de l’office…</p>
-	{/if}
+	</div>
 </main>
 
 <style>
