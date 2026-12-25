@@ -31,17 +31,17 @@
 	}
 
 	/** Le texte grossit et l'image s'efface : la ligne lue reste à sa hauteur. */
-	const changer = () =>
+	const basculer = () =>
 		garderLaLigne(() => {
 			eglise.update((v) => !v);
 			return tick();
-		});
+		}, enFondu);
 	/** Le cierge s'allume : la page passe en fondu d'un corps à l'autre ; sans transitions, ou sans mouvement, d'un coup. */
-	function basculer() {
-		if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return changer();
+	function enFondu(faire: () => Promise<void>) {
+		if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return faire();
 		const html = document.documentElement;
 		html.dataset.cierge = '';
-		const vt = document.startViewTransition(changer);
+		const vt = document.startViewTransition(faire);
 		const fin = () => delete html.dataset.cierge;
 		vt.ready.catch(() => undefined);
 		vt.finished.then(fin, fin);
