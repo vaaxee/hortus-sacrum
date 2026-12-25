@@ -113,7 +113,7 @@
 		<p class="credit"><em>{oeuvres[dizaine].titre}</em>, {credit(oeuvres[dizaine])}</p>
 	{/if}
 	<footer>
-		<button class="discret" disabled={!n} onclick={() => aller(n - 1)}>Un grain en arrière</button>
+		<button class="discret" disabled={!n} onclick={() => aller(n - 1)}>{pas ? 'Un grain en arrière' : 'En arrière'}</button>
 		{#if !pas}<button class="principal" onclick={achever}>Continuer la prière</button>{/if}
 	</footer>
 </dialog>
@@ -143,6 +143,9 @@
 	}
 	.grains::backdrop {
 		background: var(--hs-fond);
+	}
+	footer button {
+		white-space: nowrap;
 	}
 	header {
 		display: flex;
