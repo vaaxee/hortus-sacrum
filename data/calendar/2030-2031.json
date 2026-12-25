@@ -5940,7 +5940,9 @@
   "office": "5e dimanche après l’Épiphanie (anticipé au samedi)",
   "rang": "dim.",
   "couleur": "vert",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "S. Jean de Matha, Confesseur"
+  ],
   "temporal": "5e dimanche après l’Épiphanie (anticipé au samedi)",
   "tempora": "Epi4-6",
   "est_fete_sanctorale": false,

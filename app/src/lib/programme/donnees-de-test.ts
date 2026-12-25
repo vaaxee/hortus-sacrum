@@ -3,7 +3,7 @@
  * 2026-2027 et plan de l'année tel que l'app l'importe.
  */
 import { readFileSync } from 'node:fs';
-import type { Jour } from '../calendrier.ts';
+import { avecFetes, type Jour } from '../calendrier.ts';
 import { pratiquesDuPlan } from '../plan.ts';
 import { pieceVersTexte } from '../livret.ts';
 import type { Pratique, Texte } from '../types.ts';
@@ -19,14 +19,15 @@ const livret = lire<{ pieces: Parameters<typeof pieceVersTexte>[0][] }>('prieres
 export const TEXTES = new Map<string, Texte>([...livret, ...sources].map((t) => [t.id, t]));
 export const corps = (id: string) => TEXTES.get(id)?.corps;
 
-export const CALENDRIER = lire<Jour[]>('calendar/2026-2027.json');
+/** Une année liturgique (« 2028-2029 »), lue comme dans l'app (calendrier.ts). */
+export const calendrierDe = (annee: string): Jour[] => avecFetes(lire<Jour[]>(`calendar/${annee}.json`));
+export const CALENDRIER = calendrierDe('2026-2027');
 
-/** Plan importé comme le fait l'app (importerPlan), pour l'année liturgique 2026-2027. */
-export const PLAN: Pratique[] = pratiquesDuPlan(CALENDRIER, [...TEXTES.values()]).map((b) => ({
-	...b,
-	creeLe: '',
-	modifieLe: ''
-}));
+/** Plan importé comme le fait l'app (importerPlan). */
+export const planDe = (annee: Jour[]): Pratique[] =>
+	pratiquesDuPlan(annee, [...TEXTES.values()]).map((b) => ({ ...b, creeLe: '', modifieLe: '' }));
+/** Plan de l'année liturgique 2026-2027. */
+export const PLAN = planDe(CALENDRIER);
 
 // lot « Dimensions » : vocabulaire, cycles, classement des textes (comme dans l'app : dimensions.ts)
 export const VOCABULAIRE = lire<Vocabulaire>('programme/dimensions.json');

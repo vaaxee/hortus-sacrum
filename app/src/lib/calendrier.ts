@@ -18,6 +18,26 @@ export interface Jour {
 	jeune_abstinence: { code: string; libelle: string } | null;
 	devotions: { type: string; cle?: string; libelle: string; page_jardin: number | null }[];
 	martyrologe: { cle: string; texte: string; texte_la?: string | null }[];
+	/** Fichier de l'office (« Sancti/03-25 »), le même quand la fête est transférée. */
+	fichier_divinum_officium?: string | null;
+	/** Fêtes célébrées dans l'année liturgique de ce jour (ajouté à la lecture : `avecFetes`). */
+	fetes?: FetesCelebrees;
+}
+
+/** Clé d'office du sanctoral (« Sancti/03-25 ») → dates où l'année la célèbre (« AAAA-MM-JJ »), translation comprise. */
+export type FetesCelebrees = Record<string, string[]>;
+
+/**
+ * Donne à chaque jour les fêtes célébrées dans son année liturgique, pour les dévotions qui suivent une fête transférée
+ * (`Quand.autour`, ancre `{ fete }`). Rien n'est calculé ici : la date est celle du calendrier du moteur.
+ */
+export function avecFetes(annee: Jour[]): Jour[] {
+	const fetes: FetesCelebrees = {};
+	for (const j of annee) {
+		const cle = j.fichier_divinum_officium;
+		if (cle?.startsWith('Sancti/')) (fetes[cle] ??= []).push(j.date);
+	}
+	return annee.map((j) => ({ ...j, fetes }));
 }
 
 const cache = new Map<number, Promise<Jour[] | null>>();
@@ -27,7 +47,7 @@ function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
 		cache.set(
 			a,
 			fetchFn(`/data/calendar/${a}-${a + 1}.json`)
-				.then((r) => (r.ok ? (r.json() as Promise<Jour[]>) : null))
+				.then((r) => (r.ok ? (r.json() as Promise<Jour[]>).then(avecFetes) : null))
 				.catch(() => null)
 		);
 	}
@@ -58,6 +78,19 @@ export async function jourDu(date: string, fetchFn: typeof fetch = fetch): Promi
 		const trouve = (await annee(a, fetchFn))?.find((j) => j.date === date);
 		if (trouve) return trouve;
 	}
+}
+
+/** Fêtes célébrées dans les années liturgiques qui touchent ces dates (les années non générées n'apportent rien). */
+export async function fetesDes(dates: string[], fetchFn: typeof fetch = fetch): Promise<FetesCelebrees> {
+	const out: FetesCelebrees = {};
+	const lues = new Set<FetesCelebrees>();
+	for (const d of dates) {
+		const f = (await jourDu(d, fetchFn))?.fetes;
+		if (!f || lues.has(f)) continue;
+		lues.add(f);
+		for (const [cle, jours] of Object.entries(f)) out[cle] = [...(out[cle] ?? []), ...jours];
+	}
+	return out;
 }
 
 /** Tous les jours d'un mois civil. */

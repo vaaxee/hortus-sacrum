@@ -12,6 +12,8 @@ export interface JourDuProgramme {
 	tempora?: string | null;
 	/** Dates du profil spirituel (rubrique → « MM-JJ »), fournies par le contexte (`Contexte.profil`, `datesDuProfil`). */
 	profil?: Record<string, string>;
+	/** Clé d'office → dates où la fête est célébrée (`avecFetes`, calendrier.ts), pour les ancres `{ fete }`. */
+	fetes?: Record<string, string[]>;
 	/** Un combat d'examen particulier est en cours (`Contexte.examenActif`). */
 	examen_actif?: boolean;
 }
@@ -56,15 +58,19 @@ function ancreDuMois(an: number, mois: number, a: AncreMensuelle): Date {
 function dansLaFenetre(f: NonNullable<Quand['autour']>, j: JourDuProgramme): boolean {
 	const d = new Date(j.date + 'T12:00:00');
 	const ancres: Date[] = [];
-	// date du profil (baptême…) : sans elle, la fenêtre n'existe pas
-	const fixe = typeof f.ancre === 'string' ? f.ancre : 'profil' in f.ancre ? j.profil?.[f.ancre.profil] : undefined;
-	if ((typeof f.ancre === 'string' || 'profil' in f.ancre) && !fixe) return false;
-	if (fixe) {
+	const a = f.ancre;
+	if (typeof a === 'object' && 'fete' in a) {
+		// fête au jour où le calendrier la célèbre, transférée ou non
+		for (const x of j.fetes?.[a.fete] ?? []) ancres.push(new Date(x + 'T12:00:00'));
+	} else if (typeof a === 'string' || 'profil' in a) {
+		// date du profil (baptême…) : sans elle, la fenêtre n'existe pas
+		const fixe = typeof a === 'string' ? a : j.profil?.[a.profil];
+		if (!fixe) return false;
 		const [m, jj] = fixe.split('-').map(Number);
 		for (let an = d.getFullYear() - 1; an <= d.getFullYear() + 1; an++) ancres.push(new Date(an, m - 1, jj, 12));
 	} else {
 		// fenêtres mensuelles de quelques semaines au plus : deux mois de part et d'autre suffisent
-		for (let k = -2; k <= 2; k++) ancres.push(ancreDuMois(d.getFullYear(), d.getMonth() + 1 + k, f.ancre as AncreMensuelle));
+		for (let k = -2; k <= 2; k++) ancres.push(ancreDuMois(d.getFullYear(), d.getMonth() + 1 + k, a));
 	}
 	return ancres.some((x) => {
 		const ecart = Math.round((d.getTime() - x.getTime()) / JOUR);

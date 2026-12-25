@@ -325,8 +325,8 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
    ne sont pas traduites). L'édition de Montréal, 1882 (`cihm_04901`, imprimatur L. A. D. Maréchal, V. G., 10 oct. 1882,
    vu sur l'image) a le même texte, mais la reliure du microfilm coupe la fin des lignes des pages paires : écartée.
    - `neuvaines-1886:annonciation` et `prog:neuvaine-annonciation` : du 16 au 24 mars (« Elle commence le 16 mars »),
-     jours du livre, **même quand la fête est transférée** (en 2027, le 25 mars est le Jeudi saint et l'Annonciation va
-     au 5 avril) : à changer si l'utilisateur préfère suivre le transfert.
+     jours du livre ; **elle suit la fête quand elle est transférée** (décision du 25 déc. 2026) : 27 mars - 4 avril 2027,
+     31 mars - 8 avril 2029 (ancre `{ fete }`, `docs/cahier/DECISIONS_ET_LIMITES.md`).
    - `neuvaines-1886:purification` et `prog:neuvaine-purification` : du 24 janvier au 1er février.
    - Indulgence : Ench. 1952, n° 326 (p. 208 : « Nativitatis, Praesentationis, Annuntiationis, Visitationis, Partus
      Exspectationis, Purificationis, Assumptionis », 5 ans une fois le jour ; prières quelconques), fiche ajoutée comme pour

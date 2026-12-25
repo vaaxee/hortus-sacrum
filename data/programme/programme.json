@@ -2134,10 +2134,10 @@
     {
       "id": "prog:neuvaine-annonciation",
       "titre": "Neuvaine pour la fête de l'Annonciation",
-      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "du 16 au 24 mars, jours du livre (« Elle commence le 16 mars ») : neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)"},
-      "revision": 1,
-      "quand": {"autour": {"ancre": "03-25", "de": -9, "a": -1}},
-      "source": "Demande de l'utilisateur du 2 déc. (continuer les neuvaines ; Hammer 1909 : Annonciation et Purification en français ancien d'abord) : Recueil de neuvaines préparatoires, Lévis, 1886 (« publié avec l'autorisation épiscopale », même édition que les neuvaines de la Nativité et de l'Assomption), relu sur l'image ; p. 33-38 ; jours du livre, même quand la fête est transférée (5 avril 2027, la fête tombant le Jeudi saint)",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "les neuf jours qui finissent la veille de la fête : du 16 au 24 mars, jours du livre (« Elle commence le 16 mars »), et avant la fête transférée quand le 25 mars est empêché ; neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)"},
+      "revision": 2,
+      "quand": {"autour": {"ancre": {"fete": "Sancti/03-25"}, "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 déc. (continuer les neuvaines ; Hammer 1909 : Annonciation et Purification en français ancien d'abord) : Recueil de neuvaines préparatoires, Lévis, 1886 (« publié avec l'autorisation épiscopale », même édition que les neuvaines de la Nativité et de l'Assomption), relu sur l'image ; p. 33-38 ; décision de l'utilisateur du 25 déc. 2026 : la neuvaine suit la fête transférée (27 mars - 4 avril 2027, fête le 5 avril ; 31 mars - 8 avril 2029, fête le 9 avril) ; le livre dit seulement « Elle commence le 16 mars » et ne parle pas de translation ; ancre { fete } de Quand.autour (date du calendrier)",
       "page": {
         "moment": "journee",
         "ordre": 76,

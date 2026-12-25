@@ -5,7 +5,7 @@ import { datesDuProfil, vaut } from './quand.ts';
 import type { FetePerso } from '../types.ts';
 import { couper, extraire, fragments, partIncluse } from './texte.ts';
 import type { Journee, Programme } from './types.ts';
-import { CALENDRIER, corps, CYCLES, dimensions, PLAN, PROGRAMME, VOCABULAIRE } from './donnees-de-test.ts';
+import { CALENDRIER, calendrierDe, corps, CYCLES, dimensions, PLAN, PROGRAMME, VOCABULAIRE } from './donnees-de-test.ts';
 
 const jourDe = (date: string) => {
 	const j = CALENDRIER.find((x) => x.date === date);
@@ -1031,12 +1031,60 @@ describe('neuvaine aux quatorze saints Auxiliaires, avant l’anniversaire du ba
 	});
 });
 
-describe('neuvaines de l’Annonciation et de la Purification (Lévis 1886), jours du livre', () => {
-	it('Annonciation : du 16 au 24 mars, même quand la fête est transférée (5 avril 2027)', () => {
-		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), 'prog:neuvaine-annonciation')).map((j) => j.date);
-		expect(jours).toEqual(joursAvant('2027-03-25', 9));
-		expect(textesDe(calculer('2027-03-16'), 'prog:neuvaine-annonciation')).toEqual(['neuvaines-1886:annonciation']);
+describe('neuvaines de l’Annonciation et de la Purification (Lévis 1886)', () => {
+	it.each([
+		['2025-2026', '2026-03-16', '2026-03-24', '2026-03-25'],
+		['2026-2027', '2027-03-27', '2027-04-04', '2027-04-05'],
+		['2027-2028', '2028-03-16', '2028-03-24', '2028-03-25'],
+		['2028-2029', '2029-03-31', '2029-04-08', '2029-04-09'],
+		['2029-2030', '2030-03-16', '2030-03-24', '2030-03-25'],
+		['2030-2031', '2031-03-16', '2031-03-24', '2031-03-25']
+	])('Annonciation %s : du %s au %s, la veille de la fête (%s), transférée ou non', (annee, debut, fin, fete) => {
+		const cal = calendrierDe(annee);
+		const jours = cal.filter((jour) => ligne(journee(PROGRAMME, { jour, corps }), 'prog:neuvaine-annonciation')).map((j) => j.date);
+		expect(jours).toEqual(joursAvant(fete, 9));
+		expect([jours[0], jours.at(-1)]).toEqual([debut, fin]);
+		expect(cal.find((j) => j.date === fete)!.office).toMatch(/^Annonciation/);
+	});
+	it('Annonciation : le même texte entier chaque jour, et la préparation de Montfort garde sa ligne', () => {
+		for (const date of joursAvant('2027-04-05', 9)) {
+			const jr = calculer(date);
+			expect(textesDe(jr, 'prog:neuvaine-annonciation'), date).toEqual(['neuvaines-1886:annonciation']);
+			expect(ligne(jr, 'prog:neuvaine-annonciation')!.sections[0].extrait, date).toBeUndefined();
+			expect(
+				jr.lignes.filter((l) => l.id.includes('preparation-a-la-consecration')),
+				date
+			).toHaveLength(1);
+		}
 		expect(corps('neuvaines-1886:annonciation')).toMatch(/^\*Elle commence le 16 mars\.\*/);
+	});
+	it('Annonciation : un réglage de l’utilisateur l’emporte sur la règle livrée', () => {
+		const reglage = { id: 'prog:neuvaine-annonciation', modifieLe: '', quand: { dates: ['03-16'] } };
+		expect(ligne(calculer('2027-03-16', PROGRAMME, { reglages: [reglage] }), reglage.id)).toBeDefined();
+		expect(ligne(calculer('2027-03-27', PROGRAMME, { reglages: [reglage] }), reglage.id)).toBeUndefined();
+		const retiree = { id: reglage.id, modifieLe: '', actif: false };
+		expect(ligne(calculer('2027-03-27', PROGRAMME, { reglages: [retiree] }), reglage.id)).toBeUndefined();
+	});
+	it('quand : ancre d’une fête du calendrier, et rien sans elle', () => {
+		const q = { autour: { ancre: { fete: 'Sancti/03-25' }, de: -9, a: -1 } };
+		const fetes = { 'Sancti/03-25': ['2026-03-25', '2027-04-05'] };
+		expect(vaut(q, { date: '2027-03-27', fetes })).toBe(true);
+		expect(vaut(q, { date: '2027-03-16', fetes })).toBe(false);
+		expect(vaut(q, { date: '2026-03-16', fetes })).toBe(true);
+		expect(vaut(q, { date: '2027-04-05', fetes })).toBe(false);
+		expect(vaut(q, { date: '2027-03-27', fetes: {} })).toBe(false);
+		expect(vaut(q, { date: '2027-03-27' })).toBe(false);
+	});
+	it('chaque ancre de fête du programme existe chaque année, et sa fenêtre tient dans l’année liturgique', () => {
+		const ancres = [...JSON.stringify(PROGRAMME).matchAll(/\{"ancre":\{"fete":"([^"]+)"\},"de":(-?\d+),"a":(-?\d+)\}/g)];
+		expect(ancres.map((m) => m[1])).toEqual(['Sancti/03-25']);
+		for (const annee of ['2025-2026', '2026-2027', '2027-2028', '2028-2029', '2029-2030', '2030-2031']) {
+			const cal = calendrierDe(annee);
+			for (const [, fete, de, a] of ancres) {
+				const n = cal.filter((j) => vaut({ autour: { ancre: { fete }, de: +de, a: +a } }, j)).length;
+				expect(n, `${annee} ${fete}`).toBe(+a - +de + 1);
+			}
+		}
 	});
 	it('Purification : du 24 janvier au 1er février', () => {
 		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), 'prog:neuvaine-purification')).map((j) => j.date);

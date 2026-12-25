@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { iso } from '#lib/calendrier.ts';
+	import { fetesDes, iso, type FetesCelebrees } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
@@ -36,6 +36,14 @@
 	let personnels = $state.raw(new Set<string>());
 	ancienneListe().then((l) => (personnels = new Set(l.filter((e) => e.origine === 'personnel').map((e) => e.id))));
 	const idsPratiques = $derived(new Set($pratiques.map((p) => p.id)));
+	// fêtes transférées (neuvaine de l'Annonciation) : leurs dates viennent du calendrier
+	let fetes = $state.raw<FetesCelebrees>({});
+	$effect(() => {
+		const aLire = jours.filter(compte);
+		let courant = true;
+		fetesDes(aLire).then((f) => courant && (fetes = f));
+		return () => (courant = false);
+	});
 	/** Lignes prévues chaque jour (sans les pratiques du plan, suivies plus bas). */
 	const prevues = $derived.by(() => {
 		const m = new Map<string, Ligne[]>();
@@ -43,7 +51,7 @@
 		for (const d of jours) {
 			if (!compte(d)) continue;
 			const jr = journee(programme, {
-				jour: { date: d },
+				jour: { date: d, fetes },
 				pratiques: $pratiques,
 				reglages: $reglages,
 				examenActif: !!combatDuJour($examens, d)

@@ -1,6 +1,6 @@
 """Compare le nouveau moteur au calendrier 2026-2027 validé (data/source/calendrier_2026-2027.json).
 
-Écarts connus et acceptés (corrections du nouveau moteur) : voir KNOWN.
+Écarts connus et acceptés (corrections du nouveau moteur) : voir KNOWN et DECIDES.
 """
 import json
 import sys
@@ -21,6 +21,11 @@ KNOWN = {("2027-02-22", "office"), ("2027-02-22", "notice_martyrologe"),
          # Vendredi et Samedi saints : la fonction n'a pas d'Introït (Missel 1920) ; l'ancien moteur mettait celui des Rameaux
          ("2027-03-26", "introit_incipit"), ("2027-03-27", "introit_incipit")}
 
+# Écarts décidés, avec leur valeur exacte : toute autre valeur reste un écart.
+# 23 janvier : le saint du samedi est commémoré sous le dimanche anticipé, comme dans DO (décision de l'utilisateur du
+# 25 décembre 2026, docs/cahier/DECISIONS_ET_LIMITES.md, « Occurrences rares ») ; le papier ne le faisait pas.
+DECIDES = {("2027-01-23", "commemoraisons"): ["S. Raymond de Peñafort, Confesseur", "Ste Émérentienne, Vierge et Martyre"]}
+
 
 def introit_ok(ref, new):
     """Incipits complétés (un seul mot auparavant) ou ajoutés là où l'ancien moteur n'en trouvait pas."""
@@ -40,6 +45,8 @@ def main():
     for r, n in zip(REF, new):
         for k in FIELDS:
             if k == "introit_incipit" and introit_ok(r[k], n[k]):
+                continue
+            if (r["date"], k) in DECIDES and n[k] == DECIDES[r["date"], k]:
                 continue
             if r[k] != n[k] and (r["date"], k) not in KNOWN:
                 bad += 1

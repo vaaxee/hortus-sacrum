@@ -180,6 +180,10 @@ describe('motifs du jour', () => {
 		// règle à plusieurs fenêtres : le rang est celui de la fenêtre du jour, jamais plus de neuf
 		expect(motifs('2027-07-20', false).find((x) => /Auxiliaires/.test(x.texte))?.detail).toMatch(/^[1-9]e jour$/);
 	});
+	it('une neuvaine qui suit une fête transférée garde son rang (Annonciation, 5 avril 2027)', () => {
+		const m = motifs('2027-03-29', false).find((x) => x.genre === 'Neuvaine' && /Annonciation/.test(x.texte));
+		expect(m?.detail).toBe('3e jour');
+	});
 	it('toute l’année : au moins le temps, la semaine et le mois, sans doublon', () => {
 		for (const j of CALENDRIER) {
 			const m = motifs(j.date);

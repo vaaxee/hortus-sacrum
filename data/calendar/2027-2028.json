@@ -6575,7 +6575,9 @@
   "office": "6e dimanche après l’Épiphanie (anticipé au samedi)",
   "rang": "dim.",
   "couleur": "vert",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "Sept Saints Fondateurs de l’Ordre des Servites de la Bse Vierge Marie"
+  ],
   "temporal": "6e dimanche après l’Épiphanie (anticipé au samedi)",
   "tempora": "Epi5-6",
   "est_fete_sanctorale": false,

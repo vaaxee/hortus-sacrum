@@ -31,9 +31,12 @@ export interface Quand {
 	 * vendredi = `{ ancre: { rang: 1, jour_semaine: 5 }, de: -9, a: -1 }` ; « les cinq dimanches avant le 13 août » =
 	 * `{ ancre: '08-13', de: -35, a: -1 }` avec `jours_semaine: [0]`. L'ancre peut aussi être une date du profil
 	 * spirituel de l'utilisateur (`{ profil: 'bapteme' }`, rubrique de `FetePerso.profil`), que le contexte fournit
-	 * (`Contexte.profil`) : sans cette date, la condition ne vaut jamais.
+	 * (`Contexte.profil`) : sans cette date, la condition ne vaut jamais. Enfin, une fête du calendrier
+	 * (`{ fete: 'Sancti/03-25' }`, clé d'office), au jour où elle est célébrée, translation comprise ; cette date vient du
+	 * calendrier du moteur (`JourDuProgramme.fetes`) : sans lui, la condition ne vaut jamais. La fenêtre doit tenir dans
+	 * l'année liturgique de la fête (un test le vérifie).
 	 */
-	autour?: { ancre: string | AncreMensuelle | AncreProfil; de: number; a: number };
+	autour?: { ancre: string | AncreMensuelle | AncreProfil | AncreFete; de: number; a: number };
 	/**
 	 * Vrai quand l'utilisateur a un combat d'examen particulier en cours (examen/carnet.ts), fourni par le contexte
 	 * (`Contexte.examenActif`) : l'examen particulier n'entre dans la journée qu'une fois un examen choisi.
@@ -50,6 +53,9 @@ export type AncreMensuelle = { jour: number } | { rang: number; jour_semaine: nu
 
 /** Jour d'ancrage tiré du profil spirituel (rubrique de `FetePerso.profil` : bapteme, confirmation…), chaque année. */
 export type AncreProfil = { profil: string };
+
+/** Jour d'ancrage tiré du calendrier : clé d'office (« Sancti/03-25 »), au jour où la fête est célébrée. */
+export type AncreFete = { fete: string };
 
 /** Choix d'un texte qui varie. Le résultat est un seul identifiant, ou rien (null). */
 export type Choix =

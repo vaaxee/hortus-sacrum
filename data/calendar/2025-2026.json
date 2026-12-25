@@ -5328,7 +5328,9 @@
   "office": "4e dimanche après l’Épiphanie (anticipé au samedi)",
   "rang": "dim.",
   "couleur": "vert",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "S. Jean Bosco, Confesseur"
+  ],
   "temporal": "4e dimanche après l’Épiphanie (anticipé au samedi)",
   "tempora": "Epi3-6",
   "est_fete_sanctorale": false,

@@ -56,9 +56,17 @@ Références : rubriques latines reproduites par Divinum Officium (commit `454a8
     classe (octave de S. Joseph : 25 avril 2026, 4 mai 2028, 1er et 3 mai 2031 ; octave de S. Jean-Baptiste : 28 juin 2030) ; les vigiles
     sous un double de 1re classe (Sacré-Cœur : 23 juin 2028, 28 juin 2030). Le 28 juin 2030, DO garde la vigile et l’octave, contre le
     texte des rubriques qu’il reproduit.
+- **Saint du samedi où un dimanche est anticipé : commémoré, comme dans DO** (décision de l’utilisateur, 25 décembre 2026, contre le
+  calendrier papier). 31 janvier 2026 : S. Jean Bosco ; 23 janvier 2027 : S. Raymond de Peñafort et Ste Émérentienne ; 12 février 2028 :
+  les sept Fondateurs des Servites ; 8 février 2031 : S. Jean de Matha. Le 16 février 2030, même cas, n’a aucun saint au calendrier.
+  - DO : `horascommon.pl`, `occurrence` (« winner is Tempora » : l’office du sanctoral empêché devient la commémoraison).
+  - Le texte des rubriques l’appuie : *Additiones*, tit. IV, n. 4 et 5 (un double ou semi-double empêché n’est pas transféré ; « fit de
+    Dominica cum Commemoratione Officii occurrentis […] Idem fit in Dominicis minoribus ») ; *Notanda*, n. 12 (aux dimanches anticipés
+    « integra manent privilegia Dominicæ tam in occursu »). Les anciennes Rubriques générales (tit. IV, n. 4 et 5) voulaient au contraire un
+    samedi « quod non sit impeditum Festo novem Lectionum », et sinon la seule commémoraison du dimanche : *Divino afflatu* a changé ce point, et DO
+    suit *Divino afflatu*.
+  - Écart avec le papier (23 janvier 2027) : valeur exacte dans `DECIDES`, `engine/tests/compare_2026.py`.
 - **DO et le calendrier papier de 2026-2027 se contredisent : rien n’est changé, à trancher.** DO commémore, le papier non :
-  - le saint du samedi sous un dimanche anticipé : 23 janvier 2027 (S. Raymond de Peñafort, Ste Émérentienne) ; même cas 31 janvier 2026,
-    12 février 2028, 8 février 2031 (`sous_dimanche_place`, `engine/hebdo/liturgy.py`) ;
   - une octave simple sous le Saint Nom de Jésus : 3 janvier 2027 ; même cas en 2026, 2028, 2029, 2030 ;
   - l’octave de Noël les 26, 27, 28 et 30 décembre ; le dimanche dans l’octave de l’Épiphanie sous la Sainte Famille (10 janvier 2027) ; le
     1er dimanche après la Pentecôte sous la Trinité (23 mai 2027) ; l’octave de l’Ascension le dimanche (9 mai 2027) ;
@@ -74,8 +82,11 @@ Références : rubriques latines reproduites par Divinum Officium (commit `454a8
   Le rang du 9 novembre (Dédicace du Latran) est « dbl » dans le papier, « Duplex II. classis » dans DO.
 - **Douteux, non corrigé** : 1er juillet 2030, octave du Sacré-Cœur commémorée sous le Précieux Sang. DO l’omet ; *Additiones*, tit. IV,
   n. 7, l’omet pour une même Personne « nisi agatur de mysteriis Domini diversis ».
-- **Neuvaine de l’Annonciation** (`programme.json`, ancre fixe « 03-25 ») : elle garde les jours du livre (« Elle commence le 16 mars »),
-  même quand la fête est transférée (5 avril 2027, 9 avril 2029).
+- **Neuvaine de l’Annonciation** : elle suit la fête (décision de l’utilisateur, 25 décembre 2026). 27 mars – 4 avril 2027 (fête le
+  5 avril), 31 mars – 8 avril 2029 (fête le 9 avril) ; les autres années, 16 – 24 mars. Règle du programme : `autour`, ancre
+  `{ fete: 'Sancti/03-25' }`, date prise dans le calendrier du moteur. Le livre (Lévis, 1886) dit seulement « Elle commence le
+  16 mars », sans parler de translation : son texte reste tel quel, et montre donc cette date aussi ces années-là. En 2027 et 2029 la
+  neuvaine commence le Samedi saint et couvre l’octave de Pâques, avec la préparation de Montfort (33 jours, même fête).
 
 ## Jeûne et abstinence
 

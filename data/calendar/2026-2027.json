@@ -4776,7 +4776,10 @@
   "office": "3e dimanche après l’Épiphanie (anticipé au samedi)",
   "rang": "dim.",
   "couleur": "vert",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "S. Raymond de Peñafort, Confesseur",
+   "Ste Émérentienne, Vierge et Martyre"
+  ],
   "temporal": "3e dimanche après l’Épiphanie (anticipé au samedi)",
   "tempora": "Epi2-6",
   "est_fete_sanctorale": false,
