@@ -22,7 +22,7 @@ export function placeLue(main: HTMLElement): Pick<Place, 'section' | 'bloc' | 'p
 	return {
 		section: section.dataset.section!,
 		bloc: cible === section ? -1 : blocs.indexOf(cible),
-		part: r.height ? Math.min(1, Math.max(0, (HAUT - r.top) / r.height)) : 0,
+		part: r.height ? Math.max(0, (HAUT - r.top) / r.height) : 0,
 		nom: titres.at(-1)?.textContent?.replace(/\s+/g, ' ').trim() ?? ''
 	};
 }
