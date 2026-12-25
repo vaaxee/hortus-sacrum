@@ -294,4 +294,35 @@
 			transition: none;
 		}
 	}
+	/* le livre ouvert : la couronne à gauche, le mystère à droite ; mêmes gestes, même ordre */
+	@media (min-width: 1000px) and (min-height: 560px) {
+		.grains[open] {
+			grid-template-columns: minmax(0, 30rem) minmax(0, 32rem);
+			grid-template-rows: auto auto auto auto 1fr;
+			justify-content: center;
+			column-gap: clamp(56px, 8vw, 128px);
+		}
+		header {
+			grid-column: 1 / -1;
+			width: 100%;
+		}
+		.tour {
+			grid-area: 2 / 1 / 6 / 2;
+			align-self: start;
+			width: min(100%, calc((100dvh - 9rem) * 0.85));
+		}
+		.compte {
+			margin-top: 12dvh;
+		}
+		.compte,
+		.texte,
+		.credit,
+		footer {
+			grid-column: 2;
+		}
+		footer {
+			align-self: start;
+			position: static;
+		}
+	}
 </style>

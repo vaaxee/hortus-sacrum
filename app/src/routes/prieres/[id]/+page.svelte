@@ -123,7 +123,10 @@
 			.filter(Boolean)
 			.map((p) => ({ genre: genre(p), fr: p }));
 		const la = t.latin.split(/\n{2,}/).filter(Boolean);
-		if (la.length) {
+		// mêmes paragraphes, du même genre, titres compris : tout s'apparie d'un bout à l'autre
+		if (la.length === out.length && la.every((l, i) => genre(l) === out[i].genre)) {
+			la.forEach((l, i) => out[i].genre !== 'rubrique' && (out[i].la = l));
+		} else if (la.length) {
 			for (let i = 0; i + la.length <= out.length; i++) {
 				if (out.slice(i, i + la.length).every((b) => b.genre === 'texte' || b.genre === 'verset')) {
 					la.forEach((l, k) => (out[i + k].la = l));
@@ -161,7 +164,7 @@
 	</main>
 {:else}
 	{@const t = texte.v}
-	<main class="ecran entree">
+	<main class="ecran entree" class:regard={latin && aDuLatin}>
 		<a class="retour interface" href="/prieres"><Icone nom="retour" taille={16} /> {texte.v.partie || 'Prières'}</a>
 
 		<header>
@@ -508,6 +511,55 @@
 		.marge summary {
 			padding: 0 0 6px;
 			pointer-events: none;
+		}
+	}
+	/* le livre ouvert : le latin sur la page de gauche, le français à droite, un pli entre les deux */
+	@media screen and (min-width: 1000px) {
+		:global(:root:not([data-eglise])) .regard {
+			--pli: clamp(28px, 3.4vw, 56px);
+			.page {
+				display: block;
+				max-width: none;
+			}
+			.texte.bilingue {
+				max-width: none;
+				position: relative;
+			}
+			.texte.bilingue::after {
+				content: '';
+				position: absolute;
+				inset: 4.5rem auto 0 calc(50% - 1.5px);
+				width: 3px;
+				border-inline: var(--hs-cheveu) solid;
+				border-color: var(--hs-or-trait) var(--hs-filet);
+			}
+			.strophe {
+				gap: calc(2 * var(--pli));
+			}
+			.strophe .la,
+			.strophe .la :global(p) {
+				text-align: left;
+			}
+			.strophe .la {
+				color: var(--hs-encre);
+			}
+			.strophe .lecture {
+				max-width: none;
+				margin-inline: 0;
+			}
+			.strophe .fr {
+				border-left: 0;
+				padding-left: 0;
+			}
+			.marge {
+				position: static;
+				display: grid;
+				max-width: none;
+				grid-template-columns: 1fr 1fr;
+				column-gap: calc(2 * var(--pli));
+				margin-top: var(--hs-e6);
+				padding-top: 0;
+			}
 		}
 	}
 </style>
