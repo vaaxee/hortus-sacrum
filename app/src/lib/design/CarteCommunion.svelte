@@ -24,7 +24,7 @@
 	} from '../communion.ts';
 	import { db } from '../db.ts';
 	import { cadrage, credit, fichier, oeuvreDeLaCarte, RETABLES, srcset, type DonneesIllustrations } from '../illustrations.ts';
-	import { rendre } from '../markup.ts';
+	import { rendreLecture } from '../markup.ts';
 	import { chargerRecueil } from '../meditations.ts';
 	import { chargerCycles } from '../programme/dimensions.ts';
 	import type { Cycles, Journee, Programme, Vocabulaire } from '../programme/types.ts';
@@ -360,7 +360,7 @@
 						{#if priere}
 							<h2>{priere.p.titre}</h2>
 							<p class="auteur pc">{priere.p.auteur}</p>
-							<div class="lecture priere">{@html rendre(priere.corps)}</div>
+							<div class="lecture priere">{@html rendreLecture(priere.corps)}</div>
 							<p class="a-ces">
 								<span class="pc rub">Aux intentions du jour</span>
 								{[...motifs.map((m) => m.texte), ...miennes.v].join(' ; ')}.
@@ -386,7 +386,7 @@
 											>
 										</button>
 										<div id="passage-{f.fin}" class="passage" hidden={!ouverte}>
-											<div class="lecture priere">{@html rendre(f.passage ?? f.motif.phrase)}</div>
+											<div class="lecture priere">{@html rendreLecture(f.passage ?? f.motif.phrase)}</div>
 											<p class="source">
 												<a href="/prieres/{encodeURIComponent(f.motif.texte)}">{f.titre ?? 'Le texte entier et sa source'}</a>
 											</p>

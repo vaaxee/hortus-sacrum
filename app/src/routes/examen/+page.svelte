@@ -5,7 +5,7 @@
 	import { db } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
-	import { rendre } from '#lib/markup.ts';
+	import { rendre, rendreLecture } from '#lib/markup.ts';
 	import type { Texte } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import {
@@ -379,7 +379,7 @@
 			{#each pagesDeLaMethode as { texte: t, enBase } (t.id)}
 				<details class="methode">
 					<summary>{t.titre}</summary>
-					<div class="lecture">{@html rendre(t.corps)}</div>
+					<div class="lecture">{@html rendreLecture(t.corps)}</div>
 					{#if enBase}<p class="seule petit"><a href="/prieres/{encodeURIComponent(t.id)}">sa source</a></p>{/if}
 				</details>
 			{/each}

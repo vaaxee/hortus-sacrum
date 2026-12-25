@@ -260,14 +260,30 @@
 	font-variant-numeric: lining-nums;
 }
 
-/* texte de lecture : justifié, césuré */
+/* appui du texte de lecture. En page large (et sur le papier) : justifié. Au téléphone, une ligne ne tient que 35 à
+   45 signes : justifier y double un blanc entre deux mots une ligne sur quatre, une sur deux si le texte est agrandi.
+   Le texte y va au fer à gauche, et ne coupe que les mots de huit lettres au moins (3 avant, 4 après) : le bord
+   droit reste calme sans hacher la lecture. Mesures : docs/audits/LECTURE_TELEPHONE_2026-12-25.md. */
+:root {
+	--hs-appui: justify;
+}
+@media screen and (max-width: 699px) {
+	:root {
+		--hs-appui: start;
+	}
+	.hs {
+		hyphenate-limit-chars: 8 3 4;
+	}
+}
+
+/* texte de lecture : césuré ; justifié ou au fer à gauche selon la largeur */
 .hs .lecture {
 	max-width: var(--hs-mesure);
 	margin-inline: auto;
 }
 .hs .lecture p {
 	margin: 0 0 calc(var(--hs-ligne) / 2);
-	text-align: justify;
+	text-align: var(--hs-appui);
 	hyphens: auto;
 	text-wrap: pretty;
 	hanging-punctuation: first;
