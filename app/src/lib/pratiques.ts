@@ -133,7 +133,9 @@ export interface Etat {
  */
 export function etat(p: Pratique, aujourdhui: string, faits: Set<string>): Etat {
 	const t = versDate(aujourdhui);
-	const toutes = occurrences(p.regle, versIso(plus(t, -400)), versIso(plus(t, 400)));
+	// une pratique dite une année sur deux revient dans deux ans au plus : elle est à venir, non passée
+	const loin = p.regle.genre === 'avant_fete' && p.regle.annees ? 770 : 400;
+	const toutes = occurrences(p.regle, versIso(plus(t, -400)), versIso(plus(t, loin)));
 	const comptee = toutes.some((o) => o.total > 0);
 	const prochaine = toutes.find((o) => o.date >= aujourdhui);
 	if (!comptee) {

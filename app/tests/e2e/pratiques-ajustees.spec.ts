@@ -52,10 +52,13 @@ for (const modifiee of [false, true])
 	}) => {
 		await page.clock.setFixedTime(new Date('2026-12-26T09:00:00'));
 		await page.goto('/devotions');
-		const merci = page.getByRole('link', { name: /Sept samedis de N.-D. de la Merci/ }).last();
+		// rangées sous « Plus tard », replié : le texte se lit sans l'ouvrir
+		const merci = page.locator(`main a[href="/devotions/${encodeURIComponent('plan:2026:sept-samedis-de-n-d-de-la-merci')}"]`);
 		await expect(merci).toContainText('à partir du 7 août 2027');
 		await remettreAnciennesDates(page, modifiee);
 		await page.reload();
-		await expect(page.getByRole('link', { name: /Neuvaine à S. Joseph/ })).toContainText('les années paires');
+		await expect(page.locator(`main a[href="/devotions/${encodeURIComponent('plan:neuvaine-a-s-joseph')}"]`)).toContainText(
+			'les années paires'
+		);
 		await expect(merci).toContainText(modifiee ? 'à partir du 31 juillet 2027' : 'à partir du 7 août 2027');
 	});
