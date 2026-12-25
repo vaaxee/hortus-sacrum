@@ -1,0 +1,44 @@
+# Lettres rétablies d'après la forme restante : lettre coupée au bord de la page, usée ou tachée. À revoir sur un
+# meilleur exemplaire si on en trouve un. (tome, méditation : mot)
+t1 T:Quadp2-1 : êtr(e)
+t1 T:Quad4-3 : Il est plus mal
+t1 T:Quad4-5 : fidèle
+t1 T:Epi1-5 : en
+t1 T:Epi3-2 : Malheur
+t1 T:Epi4-1 : La pureté
+t1 T:Epi4-2 : cacher
+t1 T:Epi5-1 : et sans gloire
+t1 T:Epi6-4 : j'ai
+t1 T:Adv1-2 : d'eux
+t1 T:Adv2-4 : que le désespoir
+t1 T:Quadp1-6 : qu'ils
+t1 D:01-10 : délicieux
+t1 : (cl)es dans « siècles », dispo(s)itions, (e)ssentielle, (I)ncarné, (b)onheur, (s)uivre, san(s), charit(é), êtr(e), votr(e) crèche, d(a) vie, Septuagésim(e)
+t2 T:Pent05-2 : et nous
+t2 T:Pent02-0 : qui peut
+t2 T:Pent07-4 : qu'une
+t2 T:Pasc6-6 : nous
+t2 T:Pasc7-0 : le
+t2 T:Pasc7-3 : illuminateur
+t2 D:06-11 : verrons
+t2 D:07-19 : l'un et
+t2 : comprendrons, Alger, Est-ce, ses, grâces, i(l)s, mo(n) nom, fai(t), fi(t), ver(tu)s
+t3 T:Pent11-0 : nous-mêmes
+t3 T:Pent12-5 et T:Pent22-6 : aimable envers (tache)
+t3 T:Pent14-0 : dont la mère
+t3 T:Pent15-2 : l'excellence
+t3 T:Pent15-6 : les âmes éprouvées
+t3 T:Pent18-3 : compl… en Dieu
+t3 T:Pent20-6 : Jésus
+t3 D:10-02 : de m'accompagner
+t3 D:11-04 : qu'encore
+t3 : fins de ligne coupées toujour(s), tou(s), tellemen(t), cie(l), complaisan(ce), intérieu(r), inférieu(r), docteu(r), mor(t), où i(l)s
+# Illisible ou douteux, laissé
+t1 T:Adv2-0 : « à tous (s)es goûts »
+t1 T:Adv1-1 (titre du premier point) : « renouvellement . première » (deux-points usé ?)
+t1 T:Adv3-5 : « comme si nous voulion », sans « s » (coquille ou lettre perdue)
+t2 T:Pent07-3 : « heureus ou malheureuse »
+# Verdicts à revoir si l'on repasse
+T:Quad1-4 « amour-propre » ; T:Quad4-3 « lèse-majesté » ; D:12-21 « ? »
+# Notes latines : 351 sections héritées de la première reconnaissance ; seules celles de notes.tsv ont été lues sur l'image.
+t3 : quelque(fois), trait de fin de ligne absent

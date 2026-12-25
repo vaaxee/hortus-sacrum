@@ -65,3 +65,11 @@ Méthode de Chaignon (`chaignon/notes.py`, `appels.py`) adaptée aux PDF de Goog
 4. `hamon/coupes_21nov.txt` (R1 de `commun/proposer.py`) et `hamon/espaces_21nov.txt` (`hamon/espaces.py`, relu) :
    mots coupés (« en semble », « mûre ment ») et traits d'union espacés (« c'est-à - dire », « Jésus- Christ »). Les
    coupes dont la forme séparée existe aussi en français (« de gré », « quel que », « bien heureux »…) sont écartées.
+
+## Hamon : reprise sur les images (25 déc.)
+
+`hamon/relecture_25dec/` : outils et décisions de la reprise (bilan : `docs/audits/RELECTURE_HAMON_2026-12-25.md`).
+`comparer.py`, `v2.py`, `ops.py` alignent le texte sur deux lectures neuves ; `sheet*.py`, `susv.py`, `loc.py`, `motifs.py`
+font les planches ; `integrer.py <dossier de travail>` écrit le recueil. Les scripts `f*.py`, `fz*.py` portent des
+décisions liées à une étape précise : ils servent de trace, pas de chaîne rejouable (les images et les lectures ne sont
+pas versionnées). `decisions_25dec.tsv` donne chaque décision (page du PDF, avant, après, preuve : « image » = vue).
