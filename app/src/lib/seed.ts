@@ -232,11 +232,44 @@ async function retirerRoueDesChapelets(): Promise<void> {
 	await db.meta.put({ cle: 'roue-chapelets-retiree', valeur: true });
 }
 
+/** Manifeste des textes livrés (scripts/seed.mjs) : identifiant → révision (0 : jamais corrigé). */
+export type Manifeste = Record<string, number>;
+
+/**
+ * Reste-t-il quelque chose à livrer ? Comparé à ce que la base dit avoir déjà reçu (meta « sources » et « revisions »),
+ * et non à un numéro de version à part : une base neuve, une sauvegarde ancienne restaurée ou une base vidée redemandent
+ * donc les textes d'elles-mêmes.
+ */
+export function resteALivrer(manifeste: Manifeste, livres: Iterable<string>, revisions: Record<string, number>): boolean {
+	const deja = new Set(livres);
+	return Object.entries(manifeste).some(([id, r]) => !deja.has(id) || (revisions[id] ?? 0) < r);
+}
+
+/** Vrai si sources.json n'apporterait rien ; au moindre doute (manifeste absent ou illisible), faux. */
+async function sourcesDejaLivrees(fetchFn: typeof fetch): Promise<boolean> {
+	try {
+		const rep = await fetchFn('/data/prieres/sources-manifeste.json');
+		if (!rep.ok) return false;
+		const { pieces } = (await rep.json()) as { pieces?: Manifeste };
+		if (!pieces || !Object.keys(pieces).length) return false;
+		const [livres, revisions] = await db.meta.bulkGet(['sources', 'revisions']);
+		return !resteALivrer(
+			pieces,
+			(livres?.valeur as string[] | undefined) ?? [],
+			(revisions?.valeur as Record<string, number> | undefined) ?? {}
+		);
+	} catch {
+		return false;
+	}
+}
+
 /**
  * Textes recopiés d'éditions anciennes (data/prieres/sources.json), marqués « Source vérifiée ».
  * Chaque texte n'est livré qu'une fois : supprimé ou modifié par l'utilisateur, il n'est jamais remis ni remplacé.
+ * Le fichier (7 Mo) n'est lu que si son manifeste annonce un texte ou une révision que la base n'a pas encore reçus.
  */
 export async function amorcerSources(fetchFn: typeof fetch = fetch): Promise<void> {
+	if (await sourcesDejaLivrees(fetchFn)) return;
 	const rep = await fetchFn('/data/prieres/sources.json');
 	if (!rep.ok) return;
 	const doc = (await rep.json()) as { pieces: Omit<Texte, 'origine' | 'ordre' | 'creeLe' | 'modifieLe'>[] };

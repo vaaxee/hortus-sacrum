@@ -76,7 +76,7 @@
 			{#if jour.introit_incipit}<p class="introit">
 					<span class="pc">Introït</span> <em lang="la">{jour.introit_incipit}</em>{#if jour.station}
 						· {jour.station}{/if}
-				</p>{/if}
+				</p>{:else if jour.station}<p class="introit">{jour.station}</p>{/if}
 		</header>
 
 		{#each MOMENTS as [m, nom] (m)}

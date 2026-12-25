@@ -10,6 +10,12 @@ mkdirSync(join(cible, 'prieres'), { recursive: true });
 mkdirSync(join(cible, 'calendar'), { recursive: true });
 compact(join(racine, 'data', 'prieres', 'jardin.json'), join(cible, 'prieres', 'jardin.json'));
 compact(join(racine, 'data', 'prieres', 'sources.json'), join(cible, 'prieres', 'sources.json'));
+// manifeste des textes livrés (identifiant → révision) : l'app ne relit sources.json (7 Mo) que s'il annonce du nouveau
+const { pieces } = JSON.parse(readFileSync(join(racine, 'data', 'prieres', 'sources.json'), 'utf-8'));
+writeFileSync(
+	join(cible, 'prieres', 'sources-manifeste.json'),
+	JSON.stringify({ pieces: Object.fromEntries(pieces.map((p) => [p.id, p.revision ?? 0])) })
+);
 compact(join(racine, 'data', 'prieres', 'indulgences.json'), join(cible, 'prieres', 'indulgences.json'));
 // roues symboliques (engine/roues/construire.py)
 compact(join(racine, 'data', 'roues.json'), join(cible, 'roues.json'));
