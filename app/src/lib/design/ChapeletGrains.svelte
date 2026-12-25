@@ -109,13 +109,13 @@
 			{/if}
 		</div>
 	{/key}
+	{#if oeuvres[dizaine]}
+		<p class="credit"><em>{oeuvres[dizaine].titre}</em>, {credit(oeuvres[dizaine])}</p>
+	{/if}
 	<footer>
 		<button class="discret" disabled={!n} onclick={() => aller(n - 1)}>Un grain en arrière</button>
 		{#if !pas}<button class="principal" onclick={achever}>Continuer la prière</button>{/if}
 	</footer>
-	{#if oeuvres[dizaine]}
-		<p class="credit"><em>{oeuvres[dizaine].titre}</em>, {credit(oeuvres[dizaine])}</p>
-	{/if}
 </dialog>
 
 <style>
@@ -262,10 +262,17 @@
 		font-size: 0.8125rem;
 		color: var(--hs-encre-douce);
 	}
+	/* les gestes restent sous la main quand le texte est long */
 	footer {
-		display: grid;
-		justify-items: center;
+		position: sticky;
+		bottom: calc(-1 * (var(--hs-e4) + env(safe-area-inset-bottom)));
+		display: flex;
+		align-items: center;
+		justify-content: center;
 		gap: var(--hs-e2);
+		width: 100%;
+		padding-block: var(--hs-e2) calc(var(--hs-e2) + env(safe-area-inset-bottom));
+		background: var(--hs-fond);
 	}
 	@keyframes paraitre {
 		from {

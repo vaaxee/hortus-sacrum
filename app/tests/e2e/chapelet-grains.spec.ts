@@ -70,7 +70,9 @@ test('les cinq dizaines dites, la page reprend à la prière qui suit', async ({
 	});
 	await expect(d.getByRole('status')).toHaveText('Les cinq dizaines sont dites');
 	await expect(d.locator('.grain.passe')).toHaveCount(55);
-	await d.getByRole('button', { name: 'Continuer la prière' }).click();
+	const suite = d.getByRole('button', { name: 'Continuer la prière' });
+	await expect(suite).toBeInViewport({ ratio: 1 });
+	await suite.click();
 	await expect(d).toHaveCount(0);
 	await expect(page.getByRole('heading', { name: 'Dieu seul' })).toBeInViewport();
 	await expect(page.getByRole('button', { name: 'Dire les dizaines grain à grain' })).toBeAttached();
