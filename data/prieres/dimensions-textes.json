@@ -329,6 +329,13 @@
       "forme": ["meditation", "jaculatoire"],
       "releve": "2026-11-22"
     },
+    "gueranger:laudate-dominum": {
+      "fin": ["propitiation", "louange"],
+      "objet": ["trinite"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "devinee": ["fin", "objet", "personne", "forme"]
+    },
     "janvier:fleche-d-or": {
       "fin": ["reparation", "louange"],
       "objet": ["trinite"],

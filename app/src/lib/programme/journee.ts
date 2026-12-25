@@ -7,7 +7,7 @@ import { priereDuSaint } from '../gertrude.ts';
 import { occurrenceDu } from '../pratiques.ts';
 import { elementDu, pas } from '../roues-calcul.ts';
 import type { Pratique } from '../types.ts';
-import { vaut, type JourDuProgramme } from './quand.ts';
+import { pourquoiDu, vaut, type JourDuProgramme } from './quand.ts';
 import { contexteDevotionnel, couvertureDe, manquesDe } from './contexte.ts';
 import { couper, extraire } from './texte.ts';
 import type {
@@ -19,6 +19,7 @@ import type {
 	Lecture,
 	Ligne,
 	Moment,
+	Pourquoi,
 	Programme,
 	ReglageProgramme,
 	Section,
@@ -75,6 +76,11 @@ export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageP
 	for (const r of reglages) if (r.entree && !livres.has(r.id) && r.actif !== false) out.push(r.entree);
 	return out;
 }
+
+const AJOUTEE: Pourquoi = { texte: 'Vous l’avez ajoutée vous-même.', source: 'Votre choix' };
+const JOURS_CHOISIS: Pourquoi = { texte: 'Vous avez choisi ces jours.', source: 'Votre choix' };
+/** Une pratique du plan dont l'utilisateur a changé les jours (contenu livré gardé dans `original`, db.ts). */
+const joursChanges = (p: Pratique) => !!p.original && JSON.stringify(JSON.parse(p.original).regle) !== JSON.stringify(p.regle);
 
 export function journee(programme: Programme, ctx: Contexte): Journee {
 	const j = { ...ctx.jour, ...(ctx.profil && { profil: ctx.profil }), ...(ctx.examenActif && { examen_actif: true }) };
@@ -187,6 +193,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 				moment: e.page.moment,
 				ordre: e.page.ordre,
 				...(e.page.heures && { heures: e.page.heures }),
+				...(e.page.fois && { fois: e.page.fois }),
 				...(e.page.sous_titre && { sousTitre: sousTitre(e.page.sous_titre) }),
 				sections: [],
 				blocs: resoudre(e.page.sections, e.id),
@@ -343,17 +350,47 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 		return reste;
 	};
 	const lignesFinales = ordonnees.map(fermer);
+	const lecturesFinales = lues.map(fermer);
+
+	// « Pourquoi aujourd'hui ? » : une phrase par entrée ou pratique présente ce jour-là (lignes, invités, annotations)
+	const ditsPar = new Map<string, Set<string>>();
+	for (const [texte, origines] of textes) for (const o of origines) ditsPar.set(o, (ditsPar.get(o) ?? new Set()).add(texte));
+	const pourquoi: Journee['pourquoi'] = {};
+	const livrees = new Map(programme.entrees.map((e) => [e.id, e]));
+	const presentes = new Set<string>();
+	for (const h of [...lignesFinales, ...lecturesFinales]) {
+		for (const x of [h.id, ...h.invites, ...h.sections.map((s) => s.origine)]) presentes.add(x);
+		if ('annotations' in h) for (const a of h.annotations) presentes.add(a.source);
+	}
+	for (const x of presentes) {
+		const p = pratiques.find((y) => y.id === x);
+		const livree = livrees.get(x);
+		let phrase: Pourquoi | undefined;
+		if (p) {
+			if (p.origine === 'personnel') phrase = AJOUTEE;
+			else if (joursChanges(p)) phrase = JOURS_CHOISIS;
+			else {
+				const cas = programme.plan[cleDuPlan(p.id)]?.pourquoi ?? [];
+				phrase = pourquoiDu(cas, j, { rang: occurrenceDu(p, date)?.rang, dits: ditsPar.get(x) });
+			}
+			phrase ??= { texte: 'Cette pratique est à votre plan de l’année.', source: 'Votre programme' };
+		} else if (!livree) phrase = AJOUTEE;
+		else if (JSON.stringify(parId.get(x)?.quand) !== JSON.stringify(livree.quand)) phrase = JOURS_CHOISIS;
+		else phrase = pourquoiDu(livree.motif?.pourquoi ?? [], j, { quand: livree.quand, dits: ditsPar.get(x) });
+		if (phrase) pourquoi[x] = phrase;
+	}
 	// lot « Dimensions » : décrire la journée déjà fixée (contexte, couverture, manques), sans rien y changer
 	const contexte = contexteDevotionnel(j, ctx.cycles);
 	const couverture = couvertureDe(lignesFinales, ctx.dimensions ?? (() => undefined));
 	return {
 		date,
 		lignes: lignesFinales,
-		lectures: lues.map(fermer),
+		lectures: lecturesFinales,
 		textes,
 		fusions,
 		conflits,
 		a_fournir: programme.a_fournir.filter((a) => vaut(a.quand, j)),
+		pourquoi,
 		contexte,
 		couverture,
 		manques: manquesDe(couverture, contexte, ctx.vocabulaire)

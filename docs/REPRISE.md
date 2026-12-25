@@ -207,6 +207,21 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
   Gertrude étaient déjà dans la roue `roue:gertrude-2` du mardi : ces deux jours, la roue donne l'invocation de tous les
   Saints (`prog:devotion-mardi`, révision 5), testé sur chaque cran de la roue (`journee.test.ts`).
 
+## Pratiques ajustées (25 déc., branche `claude/pratiques-ajustees`)
+
+Décisions de l'utilisateur : salut des plaies de sainte Gertrude cinq fois par jour, sur sa propre ligne ; sainte Brigitte
+chaque jour, sans terme ; neuvaines à saint Joseph du 10 au 18 mars une année sur deux (Montréal les années impaires, donc
+2027) ; sept samedis de la Merci jusqu'au samedi qui précède la fête ; prière de trente jours tout le mois de mai ; titre du
+mardi « les saints Anges et la sainte Face ». Mécanismes : REFONTE § 2.4, « Pratiques ajustées ».
+
+## « Pourquoi aujourd'hui ? » (25 déc., branche `claude/pourquoi-aujourdhui`)
+
+Sous le titre de chaque prière, une ligne à toucher : la phrase du jour, puis sa source (maquette approuvée par
+l'utilisateur). Phrases dans `programme.json` (`motif.pourquoi`, `plan[cle].pourquoi`) ; calcul et règles : REFONTE § 2.6. Pour
+toute entrée ou pratique nouvelle, écrire sa phrase et sa source : `pourquoi.test.ts` échoue sinon. Décisions de l'utilisateur :
+mardi d'après son livret ; Christ-Roi gardé, « votre choix » ; supplique du 27, « texte que vous avez donné » ; révélation privée
+dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordon dite composée pour l'application.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
@@ -284,3 +299,8 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     donnent le latin entier, puis le français : `lefebvre1870:priere-sainte-gertrude-ave-candidum` (la strophe « Maria Mater
     gratiæ » n'a pas de français dans nos données) et `thesaurisons:trois-gloria-privileges-de-marie` (le latin est la
     concession, non la prière).
+19. **Laudate Dominum trois fois par jour : fait (25 déc., branche `claude/laudate-mechtilde`).** Décision de l'utilisateur : le psaume
+    CXVI après chaque Angélus (et Regina cæli), sans ligne de plus. La pratique est de sainte Mechtilde, non de sainte Gertrude ; source
+    première trouvée : *Le Livre de la grâce spéciale*, III, ch. XVIII, p. 261-263 (aurore, messe, soir), donnée en notice. Le midi
+    tient lieu de « la messe », par décision. Latin de l'Enchiridion de 1952, n° 25 (500 jours chaque fois), français de Guéranger. Pas de
+    Gloria Patri : ni la concession ni les deux livres n'en parlent.

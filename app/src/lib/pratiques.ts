@@ -2,7 +2,7 @@
  * Pratiques et dévotions : calcul des jours d'après la règle, compteur n/N,
  * détection des séries interrompues. Jour de semaine : 0 = dimanche … 6 = samedi.
  */
-import type { Pratique, Regle } from './types.ts';
+import type { Annees, Pratique, Regle } from './types.ts';
 
 export interface Occurrence {
 	date: string;
@@ -17,6 +17,9 @@ const versDate = (s: string) => new Date(s + 'T12:00:00');
 export const versIso = (d: Date) =>
 	`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const plus = (d: Date, n: number) => new Date(d.getTime() + n * J);
+
+/** L'année civile est-elle de celles-là ? (sans précision : toutes) */
+export const anneeConvient = (an: number, annees?: Annees) => !annees || (an % 2 === 0) === (annees === 'paires');
 
 /** Le rang-ième jour de semaine du mois (rang 1 = premier). */
 function niemeDuMois(an: number, mois: number, rang: number, jourSemaine: number): Date {
@@ -47,6 +50,7 @@ export function occurrences(regle: Regle | undefined, de: string, a: string): Oc
 		}
 		case 'avant_fete': {
 			for (let an = d0.getFullYear(); an <= d1.getFullYear() + 1; an++) {
+				if (!anneeConvient(an, regle.annees)) continue;
 				const fete = new Date(an, regle.mois - 1, regle.jour, 12);
 				if (regle.jourSemaine === null) {
 					for (let i = 0; i < regle.nombre; i++) ajouter(plus(fete, i - regle.nombre), i + 1, regle.nombre);
@@ -129,7 +133,9 @@ export interface Etat {
  */
 export function etat(p: Pratique, aujourdhui: string, faits: Set<string>): Etat {
 	const t = versDate(aujourdhui);
-	const toutes = occurrences(p.regle, versIso(plus(t, -400)), versIso(plus(t, 400)));
+	// une pratique dite une année sur deux revient dans deux ans au plus : elle est à venir, non passée
+	const loin = p.regle.genre === 'avant_fete' && p.regle.annees ? 770 : 400;
+	const toutes = occurrences(p.regle, versIso(plus(t, -400)), versIso(plus(t, loin)));
 	const comptee = toutes.some((o) => o.total > 0);
 	const prochaine = toutes.find((o) => o.date >= aujourdhui);
 	if (!comptee) {
@@ -172,9 +178,12 @@ export function regleEnClair(r: Regle): string {
 				? `${r.nombre} jours de suite, à partir du ${dateFr(r.debut)}`
 				: `${r.nombre} ${JOURS[r.jourSemaine]}s de suite, à partir du ${dateFr(r.debut)}`;
 		case 'avant_fete':
-			return r.jourSemaine === null
-				? `les ${r.nombre} jours avant le ${quantieme(r.jour)} ${MOIS[r.mois]}`
-				: `les ${r.nombre} ${JOURS[r.jourSemaine]}s avant le ${quantieme(r.jour)} ${MOIS[r.mois]}`;
+			return (
+				(r.jourSemaine === null
+					? `les ${r.nombre} jours avant le ${quantieme(r.jour)} ${MOIS[r.mois]}`
+					: `les ${r.nombre} ${JOURS[r.jourSemaine]}s avant le ${quantieme(r.jour)} ${MOIS[r.mois]}`) +
+				(r.annees ? `, les années ${r.annees}` : '')
+			);
 		case 'fixe':
 			return `chaque année, le ${quantieme(r.jour)} ${MOIS[r.mois]}`;
 		case 'mensuel': {

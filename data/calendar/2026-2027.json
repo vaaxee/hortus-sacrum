@@ -21667,14 +21667,7 @@
   "station": null,
   "notice_martyrologe": "À Rome, l’anniversaire de saint Ignace, Prêtre et Confesseur, fondateur de la Compagnie de Jésus. […]",
   "jeune_abstinence": null,
-  "devotions": [
-   {
-    "type": "jours_comptes",
-    "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 1/7",
-    "page_jardin": 76
-   }
-  ],
+  "devotions": [],
   "martyrologe": [
    {
     "cle": "Ignatii",
@@ -22318,7 +22311,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 2/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 1/7",
     "page_jardin": 76
    },
    {
@@ -22962,7 +22955,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 3/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 2/7",
     "page_jardin": 76
    },
    {
@@ -23600,7 +23593,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 4/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 3/7",
     "page_jardin": 76
    }
   ],
@@ -24356,7 +24349,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 5/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 4/7",
     "page_jardin": 76
    }
   ],
@@ -25096,7 +25089,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 6/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 5/7",
     "page_jardin": 76
    },
    {
@@ -25760,7 +25753,7 @@
    {
     "type": "jours_comptes",
     "cle": "merci",
-    "libelle": "Sept samedis de N.-D. de la Merci — 7/7",
+    "libelle": "Sept samedis de N.-D. de la Merci — 6/7",
     "page_jardin": 76
    }
   ],
@@ -26438,6 +26431,12 @@
    "libelle": "Jeûne et abstinence"
   },
   "devotions": [
+   {
+    "type": "jours_comptes",
+    "cle": "merci",
+    "libelle": "Sept samedis de N.-D. de la Merci — 7/7",
+    "page_jardin": 76
+   },
    {
     "type": "jours_comptes",
     "cle": "douze",
