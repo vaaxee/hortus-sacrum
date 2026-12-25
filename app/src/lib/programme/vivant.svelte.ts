@@ -14,7 +14,28 @@ import { datesDuProfil } from './quand.ts';
 import { combatDuJour, type CombatExamen } from '../examen/carnet.ts';
 import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Vocabulaire } from './types.ts';
 
-export function journeeVivante(date: () => string) {
+/** Le jour liturgique d'une date qui change (rien tant qu'elle est nulle). */
+function jourVivant(date: () => string | null): { readonly v: Jour | undefined } {
+	let jour = $state.raw<Jour | undefined>();
+	$effect(() => {
+		const d = date();
+		if (d)
+			jourDu(d).then((j) => {
+				if (date() === d) jour = j;
+			});
+	});
+	return {
+		get v() {
+			return jour?.date === date() ? jour : undefined;
+		}
+	};
+}
+
+/**
+ * `autreDate` : une seconde journée à montrer à côté (les autres mystères du chapelet), calculée seulement si elle est
+ * demandée, sur les mêmes textes et réglages (`jrAutre`).
+ */
+export function journeeVivante(date: () => string, autreDate: () => string | null = () => null) {
 	let programme = $state.raw<Programme | null>(null);
 	chargerProgramme().then((p) => (programme = p));
 	// lot « Dimensions » : de quoi décrire la journée (contexte, couverture), sans rien y changer
@@ -24,13 +45,8 @@ export function journeeVivante(date: () => string) {
 	chargerCycles().then((c) => (cycles = c));
 	chargerVocabulaire().then((v) => (vocabulaire = v));
 	chargerClassements().then((c) => (classements = c));
-	let jour = $state.raw<Jour | undefined>();
-	$effect(() => {
-		const d = date();
-		jourDu(d).then((j) => {
-			if (date() === d) jour = j;
-		});
-	});
+	const jour = jourVivant(date);
+	const autreJour = jourVivant(autreDate);
 	const pratiques = vivantSelon(() => () => db.pratiques.toArray(), [] as Pratique[]);
 	const reglages = vivantSelon(() => () => db.programme.toArray(), [] as ReglageProgramme[]);
 	const textes = vivantSelon(() => () => db.textes.toArray(), [] as Texte[]);
@@ -45,13 +61,11 @@ export function journeeVivante(date: () => string) {
 		const t = parId.get(id);
 		return t ? dimensionsEffectives(t, classements?.[id]).valeurs : undefined;
 	};
-	const jr = $derived.by((): Journee | null => {
-		const d = date();
+	const calculer = (d: string, j: Jour | undefined): Journee | null => {
 		if (!programme || !textes.v.length) return null;
-		const j = jour?.date === d ? jour : { date: d };
 		const examenActif = !!combatDuJour(examens.v, d);
 		return journee(programme, {
-			jour: j,
+			jour: j ?? { date: d },
 			pratiques: pratiques.v,
 			corps,
 			reglages: reglages.v,
@@ -61,14 +75,23 @@ export function journeeVivante(date: () => string) {
 			profil,
 			examenActif
 		});
+	};
+	const jr = $derived(calculer(date(), jour.v));
+	const jrAutre = $derived.by(() => {
+		const d = autreDate();
+		return d ? calculer(d, autreJour.v) : null;
 	});
 	return {
 		get jr() {
 			return jr;
 		},
+		/** Journée de `autreDate`, ou null si aucune n'est demandée. */
+		get jrAutre() {
+			return jrAutre;
+		},
 		/** Jour liturgique de la date affichée (undefined pendant le chargement, ou hors des années calculées). */
 		get jour() {
-			return jour?.date === date() ? jour : undefined;
+			return jour.v;
 		},
 		get programme() {
 			return programme;

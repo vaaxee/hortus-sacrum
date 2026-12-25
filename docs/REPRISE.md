@@ -30,6 +30,11 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
+- **Fluidité** (24 déc., branche `claude/fluidite`) : ce qui coûte ne se fait que si l'on en a besoin. Détail et mesures :
+  `docs/audits/FLUIDITE_2026-12-24.md`. À savoir avant de toucher à la livraison : `scripts/seed.mjs` écrit
+  `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
+  annonce un texte ou une révision que la base n'a pas reçus. Corriger un texte **sans monter sa `revision`** ne le livre
+  donc pas aux appareils déjà amorcés (c'était déjà la règle).
 - **Le jour courant** (24 déc., branche `claude/date-du-jour`) : une seule source, `app/src/lib/jour.svelte.ts` (règles pures dans
   `jour.ts`) ; ne plus écrire `iso(new Date())` dans une page, mais `dateDeLaPage()` ou `jourCourant.date`. La liste, les
   calendriers et les dévotions changent à minuit (heure locale) et au retour sur l'app. Une page où l'on prie ou lit
