@@ -1,5 +1,6 @@
 /** Évaluation des conditions `quand` du programme. Fonction pure. */
 import type { AncreMensuelle, Quand } from './types.ts';
+import { anneeConvient } from '../pratiques.ts';
 import type { FetePerso } from '../types.ts';
 
 /** Ce que le programme sait du jour : la date, et le jour liturgique s'il est calculé (data/calendar). */
@@ -34,6 +35,7 @@ export function vaut(q: Quand | undefined, j: JourDuProgramme): boolean {
 	if (q.jours_semaine && !q.jours_semaine.includes(d.getDay())) return false;
 	if (q.semaines_du_mois && !q.semaines_du_mois.includes(Math.ceil(d.getDate() / 7))) return false;
 	if (q.mois && !q.mois.includes(d.getMonth() + 1)) return false;
+	if (!anneeConvient(d.getFullYear(), q.annees)) return false;
 	if (q.tempora && !(j.temps && q.tempora.includes(j.temps))) return false;
 	if (q.dates && !q.dates.some((x) => x === j.date || x === j.date.slice(5))) return false;
 	if (q.code_tempora && !(j.tempora && q.code_tempora.includes(j.tempora))) return false;

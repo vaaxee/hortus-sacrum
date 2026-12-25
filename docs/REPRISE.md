@@ -203,6 +203,13 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
   Gertrude étaient déjà dans la roue `roue:gertrude-2` du mardi : ces deux jours, la roue donne l'invocation de tous les
   Saints (`prog:devotion-mardi`, révision 5), testé sur chaque cran de la roue (`journee.test.ts`).
 
+## Pratiques ajustées (25 déc., branche `claude/pratiques-ajustees`)
+
+Décisions de l'utilisateur : salut des plaies de sainte Gertrude cinq fois par jour, sur sa propre ligne ; sainte Brigitte
+chaque jour, sans terme ; neuvaines à saint Joseph du 10 au 18 mars une année sur deux (Montréal les années impaires, donc
+2027) ; sept samedis de la Merci jusqu'au samedi qui précède la fête ; prière de trente jours tout le mois de mai ; titre du
+mardi « les saints Anges et la sainte Face ». Mécanismes : REFONTE § 2.4, « Pratiques ajustées ».
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.

@@ -53,9 +53,13 @@ export interface Version {
 
 export type TypePratique = 'jours_comptes' | 'neuvaine' | 'trentain' | 'consecration' | 'mois' | 'jour_semaine' | 'roue';
 
+/** Années civiles paires (2028) ou impaires (2027) : ce qui se dit une année sur deux. */
+export type Annees = 'paires' | 'impaires';
+
 /** Règle de dates d'une pratique. */
 export type Regle =
-	| { genre: 'avant_fete'; nombre: number; jourSemaine: number | null; mois: number; jour: number }
+	/** annees : une année sur deux, selon l'année civile de la fête (neuvaines à saint Joseph qui alternent). */
+	| { genre: 'avant_fete'; nombre: number; jourSemaine: number | null; mois: number; jour: number; annees?: Annees }
 	| { genre: 'consecutifs'; nombre: number; jourSemaine: number | null; debut: string }
 	| { genre: 'fixe'; mois: number; jour: number }
 	/** Le rang-ième jour de semaine de chaque mois (ex. premier vendredi). nombre et debut : série comptée (9 premiers vendredis). decalage : en jours (−1 = la veille). */

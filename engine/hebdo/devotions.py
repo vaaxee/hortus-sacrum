@@ -36,6 +36,7 @@ class Serie:
     inclusive: bool = False          # la série peut finir le jour même de l'ancre
     strict: bool = False             # « avant le … » obligatoire (sinon : de préférence)
     passion: bool = False            # ancre alternative : vendredi de la Passion
+    partage: tuple[str, ...] = ()    # séries dont elle peut partager les jours
 
 
 # Ordre = priorité du planificateur (les séries rattachées à une fête d'abord).
@@ -58,7 +59,8 @@ CATALOGUE = [
     Serie('douleurs7', 'Sept vendredis des Douleurs', 4, 7, (9, 15), passion=True),
     # samedis
     Serie('douze', 'Douze samedis avant l’Immaculée Conception', 5, 12, (12, 8), strict=True),
-    Serie('merci', 'Sept samedis de N.-D. de la Merci', 5, 7, (9, 24), strict=True),
+    # ils finissent le samedi qui précède la fête, même s'il est aussi l'un des douze samedis (décision du 25 déc. 2026)
+    Serie('merci', 'Sept samedis de N.-D. de la Merci', 5, 7, (9, 24), strict=True, partage=('douze',)),
     Serie('rosaire', 'Quinze samedis du Rosaire', 5, 15, (10, 7)),
 ]
 BYKEY = {s.key: s for s in CATALOGUE}
@@ -76,9 +78,11 @@ def year_bounds(y: int) -> tuple[D, D]:
 def plan_series(y: int) -> list[tuple[str, D, int]]:
     """Planificateur : (clé, date de début, nombre) sans chevauchement d'un même jour de semaine."""
     a, b = year_bounds(y)
-    used: set[D] = set()
+    pris: dict[str, set[D]] = {}
     out = []
     for s in CATALOGUE:
+        used = {d for cle, jours in pris.items() if cle not in s.partage for d in jours}
+
         def occ_before(limit: D, inclusive: bool) -> list[D]:
             first = a + TD((s.weekday - a.weekday()) % 7)
             L = []
@@ -128,7 +132,7 @@ def plan_series(y: int) -> list[tuple[str, D, int]]:
                     return min(one(t) for t in anchors)
                 chosen = min(wins, key=dist) if anchors else wins[0]
         if chosen:
-            used.update(chosen)
+            pris[s.key] = set(chosen)
             out.append((s.key, chosen[0], s.n))
     return out
 

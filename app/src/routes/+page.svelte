@@ -595,9 +595,11 @@
 								<div class="corps">
 									<a class="titre" href="/pratique/{encodeURIComponent(l.id)}{suffixe}"><span class="fil">{l.titre}</span></a>
 									{#if sous}<span class="sous">{sous}</span>{/if}
-									{#if l.heures?.length || m > 0}
+									{#if l.heures?.length || l.fois || m > 0}
 										<span class="meta chiffres-alignes">
-											{#if l.heures?.length}<span class="heures">{l.heures.join(' · ')}</span>{/if}
+											{#if l.heures?.length}<span class="heures">{l.heures.join(' · ')}</span>{:else if l.fois}<span class="heures"
+													>{l.fois} fois</span
+												>{/if}
 											{#if m > 0}<span class="duree">≈ {enMinutes(m)}</span>{/if}
 										</span>
 									{/if}

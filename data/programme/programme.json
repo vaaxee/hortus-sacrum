@@ -1090,18 +1090,33 @@
       "id": "prog:brigitte",
       "titre": "Quinze oraisons de sainte Brigitte",
       "motif": {"fins": ["reparation", "action-de-graces"], "objets": ["passion"], "note": "méditation quotidienne de la Passion ; tient lieu de tâche de méditation (SPEC § 11.2)"},
-      "revision": 2,
-      "duree": 23,
-      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion ; décision de l'utilisateur du 4 déc. 2026 (audit PROMESSES_QUOTIDIENNES, § 4.1) : le salut des plaies de sainte Gertrude chaque jour, à la fin de la page (Denis, Prières de sainte Gertrude, p. 120-122 : « dites cinq fois par jour pendant trois ans cette prière »)",
+      "revision": 3,
+      "duree": 20,
+      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion ; chaque jour, sans terme (décision de l'utilisateur du 25 déc. 2026)",
       "page": {
         "moment": "journee",
         "ordre": 60,
         "sections": [
           {
             "texte": "jardin:les-quinze-oraisons-de-sainte-brigitte"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "id": "prog:salut-plaies",
+      "titre": "Salut à toutes les plaies de Jésus (sainte Gertrude)",
+      "motif": {"fins": ["demande"], "objets": ["passion"], "note": "salutation des plaies de Jésus cinq fois par jour, puis l'offrande (Denis, Prières de sainte Gertrude)"},
+      "revision": 1,
+      "duree": 0.6,
+      "source": "Décisions de l'utilisateur du 4 déc. 2026 (chaque jour, audit PROMESSES_QUOTIDIENNES, § 4.1) et du 25 déc. 2026 (cinq fois, comme le livre, sur sa propre ligne) ; Denis, Prières de sainte Gertrude, p. 120-122 : « dites cinq fois par jour pendant trois ans cette prière, en ajoutant après ces cinq salutations l'offrande qui suit »",
+      "page": {
+        "moment": "journee",
+        "ordre": 61,
+        "fois": 5,
+        "sections": [
           {
-            "editorial": "*À dire cinq fois par jour (promesse de Notre-Seigneur à sainte Gertrude).*"
+            "editorial": "*À dire cinq fois par jour ; l'offrande suit la cinquième salutation.*"
           },
           {
             "texte": "gertrude:salut-plaies"
@@ -1229,9 +1244,9 @@
     },
     {
       "id": "prog:devotion-mardi",
-      "titre": "Dévotion du mardi : les saints Anges",
-      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json) ; le jour de S. Benoît ou de Ste Gertrude, leur prière est dite au saint du jour, la roue donne l'invocation de tous les Saints (22 déc. 2026)"},
-      "revision": 5,
+      "titre": "Dévotion du mardi : les saints Anges et la sainte Face",
+      "motif": {"fins": ["demande"], "objets": ["anges", "sainte-face"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json) ; la sainte Face, dont la prière est dite chaque mardi (titre du 25 déc. 2026) ; le jour de S. Benoît ou de Ste Gertrude, leur prière est dite au saint du jour, la roue donne l'invocation de tous les Saints (22 déc. 2026)"},
+      "revision": 6,
       "quand": {
         "jours_semaine": [2]
       },
@@ -1920,9 +1935,9 @@
       "id": "prog:neuvaine-saint-joseph-montreal",
       "titre": "Neuvaine pour se préparer à la fête de saint Joseph",
       "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les neuf jours avant le 19 mars : une vertu demandée chaque jour (Confrérie de Saint-Joseph, Montréal)"},
-      "revision": 1,
-      "quand": {"autour": {"ancre": "03-19", "de": -9, "a": -1}},
-      "source": "Demande de l'utilisateur du 26 nov. (suite) : Manuel de la Confrérie de Saint Joseph, Montréal, p. 65-68, relu sur l'image ; à côté de la neuvaine du plan (Douleurs et Allégresses), gardée",
+      "revision": 2,
+      "quand": {"annees": "impaires", "autour": {"ancre": "03-19", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 26 nov. (suite) : Manuel de la Confrérie de Saint Joseph, Montréal, p. 65-68, relu sur l'image ; les années impaires, la neuvaine du plan (Douleurs et Allégresses) prenant les années paires (décision de l'utilisateur du 25 déc. 2026)",
       "page": {
         "moment": "journee",
         "ordre": 76,
@@ -2272,9 +2287,9 @@
       "id": "prog:trentaine-sainte-vierge",
       "titre": "Prière de trente jours à la sainte Vierge (mois de Marie)",
       "motif": {"fins": ["demande"], "objets": ["sainte-vierge", "passion"], "note": "chaque jour du mois de Marie, comme le conseille le livre ; prière de trente jours pour une grâce particulière (Précieux-Sang, Saint-Hyacinthe, 1890)"},
-      "revision": 1,
+      "revision": 2,
       "quand": {"mois": [5]},
-      "source": "Demande de l'utilisateur (dévotions à jours comptés ; prière « pendant trente jours » du Précieux-Sang 1890, consigne § 3) : Nouveau manuel du Très-Précieux Sang, Saint-Hyacinthe, 1890, p. 605-609, relue sur l'image ; placée au mois de Marie, comme le livre le conseille (« chacun des jours du mois de Marie »)",
+      "source": "Demande de l'utilisateur (dévotions à jours comptés ; prière « pendant trente jours » du Précieux-Sang 1890, consigne § 3) : Nouveau manuel du Très-Précieux Sang, Saint-Hyacinthe, 1890, p. 605-609, relue sur l'image ; placée au mois de Marie, comme le livre le conseille (« chacun des jours du mois de Marie ») : les trente et un jours de mai (décision de l'utilisateur du 25 déc. 2026)",
       "page": {"moment": "journee", "ordre": 76, "sections": [{"texte": "precieuxsang1890:priere-trente-jours"}]}
     },
     {

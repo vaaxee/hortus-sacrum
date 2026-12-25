@@ -187,6 +187,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 				moment: e.page.moment,
 				ordre: e.page.ordre,
 				...(e.page.heures && { heures: e.page.heures }),
+				...(e.page.fois && { fois: e.page.fois }),
 				...(e.page.sous_titre && { sousTitre: sousTitre(e.page.sous_titre) }),
 				sections: [],
 				blocs: resoudre(e.page.sections, e.id),
