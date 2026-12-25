@@ -10,7 +10,11 @@ const arrivee = async (page: Page, quand = '2026-12-24T09:00:00') => {
 	return accueil;
 };
 /** Ouvre une seconde fois l'app, le même appareil : nouvelle session d'onglet, mêmes réglages. */
-const rouvrir = (page: Page) => page.evaluate(() => sessionStorage.clear());
+const rouvrir = async (page: Page) => {
+	await page.evaluate(() => sessionStorage.clear());
+	// l'ancienne page fermée avant de changer d'heure : sinon elle passerait elle-même au lendemain
+	await page.goto('about:blank');
+};
 
 test('le jour se lève une fois, puis l’écran paraît complet', async ({ page }) => {
 	const erreurs: string[] = [];
