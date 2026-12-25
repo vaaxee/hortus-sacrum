@@ -634,3 +634,50 @@
 :root:not([data-da='grecque']) .da-grecque {
 	display: none !important;
 }
+
+/* =====================================================================
+   L'arche d'Aujourd'hui à la couleur liturgique du jour (décision du 24 déc. 2026), dans les deux directions.
+   Les boutons, liens et cases gardent l'accent de la direction. Contrastes : DESIGN.md.
+   ===================================================================== */
+.arche[data-couleur] {
+	--hs-arche-encre: #f8f1e6;
+	--hs-arche-encre-douce: #e4dccf;
+	--hs-arche-accent: #f0d690;
+	--hs-arche-filet: rgb(236 208 138 / 0.85);
+}
+.arche[data-couleur='violet'] {
+	--hs-arche-fond: #43335f;
+}
+.arche[data-couleur='vert'] {
+	--hs-arche-fond: #28492f;
+}
+.arche[data-couleur='rouge'] {
+	--hs-arche-fond: #7a1f2b;
+}
+.arche[data-couleur='rose'] {
+	--hs-arche-fond: #83425f;
+}
+.arche[data-couleur='noir'] {
+	--hs-arche-fond: #1d1718;
+}
+.arche[data-couleur='blanc'] {
+	--hs-arche-fond: #fffdf8;
+	--hs-arche-encre: #2a2620;
+	--hs-arche-encre-douce: #5d5647;
+	--hs-arche-accent: #8a1f2e; /* le nom de la fête en rubrique */
+	--hs-arche-filet: #c39b45;
+}
+:root[data-da='grecque'] .arche[data-couleur='blanc'] {
+	--hs-arche-encre: #15154a;
+	--hs-arche-encre-douce: #50527c;
+	--hs-arche-accent: #1a1a8f;
+}
+/* la nuit, un ivoire baissé, qui n'éblouit pas */
+:root[data-theme='nuit'] .arche[data-couleur='blanc'] {
+	--hs-arche-fond: #e3d8c3;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme='jour']) .arche[data-couleur='blanc'] {
+		--hs-arche-fond: #e3d8c3;
+	}
+}

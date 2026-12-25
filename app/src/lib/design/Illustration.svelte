@@ -7,6 +7,7 @@
 	/**
 	 * Une œuvre ancienne dans une niche en plein cintre, à filet d'or, dans ses couleurs. Touchée, elle s'ouvre en plein écran.
 	 * Fichier absent (hors ligne, pas encore gardé) : la niche disparaît, la page reste entière.
+	 * « pleine » : elle remplit le haut de l'arche qui la porte, sauf si elle doit garder sa niche.
 	 * « grande » : l'image est montrée en grand, le navigateur peut prendre le grand fichier.
 	 */
 	let {
@@ -15,6 +16,7 @@
 		taille = '12rem',
 		attendre = true,
 		grande = false,
+		pleine = false,
 		contempler = true
 	}: {
 		oeuvre: Oeuvre | null;
@@ -22,6 +24,7 @@
 		taille?: string;
 		attendre?: boolean;
 		grande?: boolean;
+		pleine?: boolean;
 		contempler?: boolean;
 	} = $props();
 	const ici = $props.id();
@@ -54,9 +57,10 @@
 {/snippet}
 
 {#if oeuvre && manque !== oeuvre.id}
-	{@const large = oeuvre.l > oeuvre.h * 1.15}
-	<figure class="illustration" class:large style="--taille: {taille}">
-		<div class="niche" style="aspect-ratio: {large ? oeuvre.l / oeuvre.h : 3 / 4}">
+	{@const remplit = pleine && !oeuvre.niche}
+	{@const large = !remplit && oeuvre.l > oeuvre.h * 1.15}
+	<figure class="illustration" class:large class:pleine={remplit} style="--taille: {pleine && !remplit ? '11rem' : taille}">
+		<div class="niche" style="aspect-ratio: {remplit ? '1 / 1.02' : large ? oeuvre.l / oeuvre.h : 3 / 4}">
 			<div class="oeuvre" style:background={oeuvre.fond}>
 				{#if contempler}
 					<button class="brut voir" bind:this={bouton} onclick={ouvrir} aria-haspopup="dialog" title="Voir en grand"
@@ -67,7 +71,10 @@
 		</div>
 		{#if legende}
 			<figcaption>
-				<a href={oeuvre.page} target="_blank" rel="noopener"><em>{oeuvre.titre}</em><br />{credit(oeuvre)}</a>
+				<a href={oeuvre.page} target="_blank" rel="noopener"
+					><em>{oeuvre.titre}</em>{#if remplit},{:else}<br />{/if}
+					{credit(oeuvre)}</a
+				>
 			</figcaption>
 		{/if}
 	</figure>
@@ -92,6 +99,19 @@
 	.large .niche,
 	.large .oeuvre {
 		border-radius: 0;
+	}
+	/* dans l'arche : bord à bord, un filet d'or au pied */
+	.illustration.pleine {
+		width: 100%;
+		gap: var(--hs-e2);
+	}
+	.pleine .niche {
+		padding: 0;
+		border-width: 0 0 var(--hs-trait);
+	}
+	.pleine figcaption {
+		padding-inline: var(--hs-e4);
+		font-size: 0.8125rem;
 	}
 	.oeuvre {
 		position: relative;

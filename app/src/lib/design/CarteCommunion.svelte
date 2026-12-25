@@ -23,7 +23,7 @@
 		type PriereDeCarte
 	} from '../communion.ts';
 	import { db } from '../db.ts';
-	import { cadrage, credit, fichier, illustrationDeLEcran, srcset, sujetsDuJour, type DonneesIllustrations } from '../illustrations.ts';
+	import { cadrage, credit, fichier, oeuvreDeLaCarte, RETABLES, srcset, type DonneesIllustrations } from '../illustrations.ts';
 	import { rendre } from '../markup.ts';
 	import { chargerRecueil } from '../meditations.ts';
 	import { chargerCycles } from '../programme/dimensions.ts';
@@ -61,14 +61,11 @@
 	const spirituelle = $derived(genre === 'spirituelle');
 	const nom = $derived(spirituelle ? 'Communion spirituelle' : 'Communion');
 	// l'œuvre de la fête ou du temps ; les jours du Saint-Sacrement, le retable de la carte elle-même
-	const oeuvre = $derived.by(() => {
-		if (!illustrations || sujetsDuJour(illustrations, jour).includes('eucharistie')) return null;
-		return illustrationDeLEcran(illustrations, genre, jour);
-	});
+	const oeuvre = $derived(illustrations && oeuvreDeLaCarte(illustrations, genre, jour));
 	const retable = $derived(
 		spirituelle
-			? { base: 'lombardo', credit: 'Tullio Lombardo, tabernacle aux anges, v. 1480-1500 (Cleveland)' }
-			: { base: 'rubens', credit: 'Rubens, L’Adoration de l’Eucharistie, v. 1626 (Art Institute of Chicago)' }
+			? { ...RETABLES.spirituelle, credit: 'Tullio Lombardo, tabernacle aux anges, v. 1480-1500 (Cleveland)' }
+			: { ...RETABLES.communion, credit: 'Rubens, L’Adoration de l’Eucharistie, v. 1626 (Art Institute of Chicago)' }
 	);
 
 	let donnees = $state.raw<DonneesCommunion | null>(null);
@@ -307,7 +304,7 @@
 							<div class="petite"><Illustration {oeuvre} legende={false} taille="8.5rem" /></div>
 						{:else}
 							<div class="retable {retable.base}" aria-hidden="true">
-								<img src="/communion/{retable.base}-{spirituelle ? 'inscription' : 'ostensoir'}.jpg" alt="" />
+								<img src={retable.image} alt="" />
 							</div>
 						{/if}
 						<h2>Motifs de cette communion</h2>
