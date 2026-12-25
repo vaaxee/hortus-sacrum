@@ -1,12 +1,8 @@
 <script lang="ts">
-	import type { Couronne as Quete } from '#lib/couronnes.ts';
+	import { dateFr, type Couronne as Quete } from '#lib/couronnes.ts';
 	import { lireRef, passage, enClair } from '#lib/ecriture.ts';
 	import Ornement from './Ornement.svelte';
 	import Couronne from './Couronne.svelte';
-	import type { Parti } from './couronnes-dessin.ts';
-
-	// maquette : le parti montré
-	const parti = ((typeof localStorage !== 'undefined' && localStorage.getItem('hs-couronne')) || 'A') as Parti;
 
 	/** Carte enluminée d'une couronne : titre d'honneur, quête accomplie, verset latin en exergue, promesse. */
 	let { c, fermer }: { c: Quete; fermer?: () => void } = $props();
@@ -19,7 +15,6 @@
 			if (p) verset = { la: p.la.map((v) => v[1]).join(' '), fr: p.fr.map((v) => v[1]).join(' '), ref: enClair(r) };
 		});
 	});
-	const dateFr = (s: string) => new Date(s + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 	const ORDINAL = ['', '', 'deuxième', 'troisième', 'quatrième', 'cinquième', 'sixième', 'septième', 'huitième', 'neuvième', 'dixième'];
 </script>
 
@@ -29,7 +24,7 @@
 	<span class="coin bg" aria-hidden="true"><Ornement nom="coin" taille={22} /></span>
 	<span class="coin bd" aria-hidden="true"><Ornement nom="coin" taille={22} /></span>
 
-	<div class="embleme"><Couronne {c} {parti} taille={parti === 'A' ? 164 : parti === 'B' ? 156 : 108} /></div>
+	<div class="embleme"><Couronne {c} taille={156} posee={!!fermer} /></div>
 	<p class="etiquette pc">{c.fois > 1 ? `Couronne achevée pour la ${ORDINAL[c.fois] ?? `${c.fois}e`} fois` : 'Couronne achevée'}</p>
 	<h2 class="titre">{c.titre}</h2>
 	<Ornement nom="fleuron" />

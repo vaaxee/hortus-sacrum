@@ -631,10 +631,13 @@ body {
 	}
 }
 
-/* écran d'accueil : sans barre d'onglets */
-.accueil-ouvert .hs .onglets,
-.accueil-ouvert .hs .sommaire {
+/* écran d'accueil et annonce d'une couronne : sans barre d'onglets ; la table de gauche garde sa place, sinon la page se
+   resserrerait derrière le voile */
+.accueil-ouvert .hs .onglets {
 	display: none;
+}
+.accueil-ouvert .hs .sommaire {
+	visibility: hidden;
 }
 
 /* ---- mode église (décision du 22 nov.) : prier à l'église, le téléphone à la main ----

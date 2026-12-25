@@ -1,163 +1,130 @@
-/* Couleurs des couronnes (couronnes-dessin.ts). */
+/*
+ * Couronnes de feuillage des quêtes (couronnes-dessin.ts). Seul endroit où l'or remplit une surface : ruban, baies, cœur
+ * des fleurs (DESIGN.md, « La règle de l'or au trait »). Jour et nuit par les mêmes sélecteurs que tokens.css, sans
+ * light-dark(), que les navigateurs d'avant 2024 ignorent.
+ */
 .hs-couronne {
-	--trait: light-dark(#6d5118, #4a2318);
-	--feuille-or: light-dark(#e6cb93, #dcb970);
-	--feuille: light-dark(#6f9470, #7fa781);
-	--feuille-trait: light-dark(#34553a, #24402b);
-	--ton: light-dark(#a83d49, #c9525f);
-	--sombre: #7a1f2b;
+	--trait: #6d5118;
+	--or-plein: #d9b66d;
+	--or-vif: #d9b66d;
+	--feuille: #6f9470;
+	--feuille-trait: #34553a;
+	--rubis: #a83d49;
+	--lapis: #304e85;
+	--vert: #456b49;
+	--petale: #fffdf8;
+	--petale-trait: #5b6f9c;
+	--ton: var(--rubis);
 	display: inline-block;
 	flex: none;
 	overflow: visible;
 	stroke-linejoin: round;
 	stroke-linecap: round;
 }
+:root[data-theme='nuit'] .hs-couronne {
+	--trait: #4a2318;
+	--or-plein: #dcb970;
+	--or-vif: #ecd08a;
+	--feuille: #7fa781;
+	--feuille-trait: #24402b;
+	--rubis: #d9606d;
+	--lapis: #7c9ad6;
+	--vert: #7fa781;
+	--petale: #f3e9dc;
+	--petale-trait: #24304c;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme='jour']) .hs-couronne {
+		--trait: #4a2318;
+		--or-plein: #dcb970;
+		--or-vif: #ecd08a;
+		--feuille: #7fa781;
+		--feuille-trait: #24402b;
+		--rubis: #d9606d;
+		--lapis: #7c9ad6;
+		--vert: #7fa781;
+		--petale: #f3e9dc;
+		--petale-trait: #24304c;
+	}
+}
 .hs-couronne.lapis {
-	--ton: light-dark(#304e85, #5f7fbd);
-	--sombre: #263d69;
+	--ton: var(--lapis);
 }
 .hs-couronne.vert {
-	--ton: light-dark(#456b49, #6f9a73);
-	--sombre: #35543a;
+	--ton: var(--vert);
 }
-.hs-couronne .or,
-.hs-couronne .or path {
-	fill: var(--feuille-or);
-	stroke: var(--trait);
-	stroke-width: 1.5;
-	vector-effect: none;
-}
-.hs-couronne .revers {
-	fill: color-mix(in srgb, var(--hs-or-texte) 55%, var(--hs-fond));
-	stroke: var(--trait);
-	stroke-width: 1.2;
-}
-.hs-couronne .filet {
-	fill: none;
-	stroke: var(--trait);
-	stroke-width: 0.9;
-}
-.hs-couronne .perle {
-	fill: #fbf3e2;
-	stroke: var(--trait);
-	stroke-width: 1.2;
-}
-.hs-couronne .pierre {
-	fill: var(--ton);
-	stroke: var(--trait);
-	stroke-width: 1.3;
-}
-.hs-couronne .pierre2 {
-	fill: var(--ton);
-	stroke: var(--trait);
-	stroke-width: 1.1;
-}
-.hs-couronne .eclat {
-	fill: none;
-	stroke: #fff;
-	stroke-opacity: 0.7;
-	stroke-width: 1.1;
-}
-.hs-couronne .coeur-fleur {
-	fill: var(--ton);
-}
-/* B */
 .hs-couronne .tige {
 	fill: none;
 	stroke: var(--feuille-trait);
 	stroke-width: 2;
 }
-.hs-couronne .feuille path:first-child {
+.hs-couronne .feuille path {
 	fill: var(--feuille);
 	stroke: var(--feuille-trait);
 	stroke-width: 1;
 }
-.hs-couronne .nervure {
+.hs-couronne .feuille .nervure {
 	fill: none;
-	stroke: var(--feuille-trait);
 	stroke-opacity: 0.55;
 	stroke-width: 0.8;
 }
-.hs-couronne .fleur > *,
-.hs-couronne .embleme > * {
+.hs-couronne .fleur path,
+.hs-couronne .embleme path,
+.hs-couronne .embleme circle {
 	fill: var(--ton);
 }
-.hs-couronne .fleur > * {
+.hs-couronne .fleur path {
 	stroke: var(--hs-fond);
 	stroke-width: 1.8;
 	paint-order: stroke;
 }
+.hs-couronne .fleur.blanche path {
+	fill: var(--petale);
+	stroke: var(--petale-trait);
+	stroke-width: 1.3;
+	paint-order: normal;
+}
+.hs-couronne .embleme path {
+	stroke: var(--hs-fond);
+	stroke-width: 0.5;
+}
 .hs-couronne .fleur .coeur-fleur,
-.hs-couronne .embleme .coeur-fleur,
-.hs-couronne .baie circle {
-	fill: light-dark(#d9b66d, #ecd08a);
+.hs-couronne .embleme .coeur-fleur {
+	fill: var(--or-vif);
 	stroke: none;
 }
 .hs-couronne .baie circle {
+	fill: var(--or-vif);
 	stroke: var(--feuille-trait);
 	stroke-width: 0.9;
 }
 .hs-couronne .ruban {
-	fill: light-dark(#d9b66d, #dcb970);
+	fill: var(--or-plein);
 	stroke: var(--trait);
 	stroke-width: 1.1;
 }
-.hs-couronne .fleur.blanche path {
-	fill: light-dark(#fffdf8, #f3e9dc);
-	stroke: light-dark(#5b6f9c, #24304c);
-	stroke-width: 1.3;
-	paint-order: normal;
-}
-.hs-couronne .embleme > path:not(.coeur-fleur) {
-	stroke: var(--hs-fond);
-	stroke-width: 0.5;
-}
-/* C */
-.hs-couronne .petite path,
-.hs-couronne .petite circle {
-	stroke-width: 2;
-}
-.hs-couronne .cadre {
-	fill: var(--feuille-or);
-	stroke: var(--trait);
-	stroke-width: 1.3;
-}
-.hs-couronne .champ {
-	fill: var(--sombre);
-	stroke: var(--trait);
-	stroke-width: 1;
-}
-.hs-couronne .filet-or {
-	fill: none;
-	stroke: #d9b66d;
-	stroke-opacity: 0.5;
-	stroke-width: 0.8;
-}
-.hs-couronne .filigrane path {
-	fill: none;
-	stroke: #d9b66d;
-	stroke-opacity: 0.62;
-	stroke-width: 1.2;
-}
-.hs-couronne .filigrane .plein {
-	fill: #d9b66d;
-	fill-opacity: 0.4;
-}
-.hs-couronne .lettre {
-	font-family: var(--hs-accent);
-	font-size: 76px;
-	fill: #f4dfae;
-	stroke: var(--sombre);
-	stroke-width: 5;
-	paint-order: stroke;
-}
+
 /* quête en cours : le dessin préparatoire, sans or ni couleur */
-.hs-couronne.esquisse * {
+.hs-couronne.esquisse :is(path, circle) {
 	fill: none !important;
 	stroke: var(--hs-encre-douce) !important;
 	stroke-opacity: 0.8;
 }
-.hs-couronne.esquisse .lettre {
-	stroke-width: 1.4;
-	stroke-opacity: 0.9;
+
+/* l'annonce : les feuilles se posent en montant, les fleurs suivent, l'emblème paraît le dernier (1,1 s en tout) */
+@media (prefers-reduced-motion: no-preference) {
+	.hs-couronne.posee .pose {
+		animation: feuille-poser 380ms var(--hs-courbe) both;
+		animation-delay: calc(60ms + var(--i) * 60ms);
+	}
+}
+@keyframes feuille-poser {
+	from {
+		opacity: 0;
+		transform: scale(0.35) rotate(-16deg);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
 }

@@ -48,6 +48,10 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 - **Lecture au téléphone** (25 déc., branche `claude/lecture-telephone`) : sous 700 px, le texte suivi est au fer à gauche
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.
+- **Couronnes des quêtes** (25 déc., branche `claude/couronnes-quetes`) : couronne de feuillage choisie par l'utilisateur, avec
+  l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, `couronnes.css`). Profil › Couronnes montre aussi
+  les quêtes « En cours » au trait (`quetesEnCours`, tout est déduit des coches : séries sans jour manqué, mois, Évangiles). La
+  constance n'y paraît pas. L'or en surface n'est admis que là (DESIGN.md).
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».

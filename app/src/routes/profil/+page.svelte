@@ -1,9 +1,8 @@
 <script lang="ts">
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
-	import { couronnesDeLaBase, enCoursDeLaBase, type Couronne, type EnCours } from '#lib/couronnes.ts';
+	import { couronnesDeLaBase, dateFr as dateLongue, enCoursDeLaBase, type Couronne, type EnCours } from '#lib/couronnes.ts';
 	import Embleme from '#lib/design/Couronne.svelte';
-	import type { Parti } from '#lib/design/couronnes-dessin.ts';
 	import { creer, db, enregistrer, mettreALaCorbeille, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
@@ -109,9 +108,6 @@
 	}
 	let tresor = $state<Couronne[]>([]);
 	let enCours = $state<EnCours[]>([]);
-	// maquette : le parti montré
-	const parti = ((typeof localStorage !== 'undefined' && localStorage.getItem('hs-couronne')) || 'A') as Parti;
-	const TAILLE: Record<Parti, number> = { A: 68, B: 64, C: 48 };
 	$effect(() => {
 		couronnesDeLaBase(jourCourant.date).then((c) => (tresor = c));
 		enCoursDeLaBase(jourCourant.date).then((q) => (enCours = q));
@@ -262,19 +258,13 @@
 									onclick={() => (ouverte = ouverte === c.id ? '' : c.id)}
 									aria-expanded={ouverte === c.id}
 								>
-									<Embleme {c} {parti} taille={TAILLE[parti]} />
+									<Embleme {c} />
 									<span class="mots">
 										<span class="nom"
 											>{c.titre}{#if c.fois > 1}&nbsp;<span class="fois">({c.fois}e fois)</span>{/if}</span
 										>
 										<span class="quand">{c.quete}</span>
-										<span class="quand date"
-											>{new Date(c.date + 'T12:00:00').toLocaleDateString('fr-FR', {
-												day: 'numeric',
-												month: 'long',
-												year: 'numeric'
-											})}</span
-										>
+										<span class="quand date">{dateLongue(c.date)}</span>
 									</span>
 								</button>
 								{#if ouverte === c.id}<CarteCouronne {c} />{/if}
@@ -292,7 +282,7 @@
 				{#each enCours as q (q.id)}
 					<li class="couronne">
 						<div class="ligne-couronne attente">
-							<Embleme c={q} {parti} taille={TAILLE[parti]} esquisse />
+							<Embleme c={q} esquisse />
 							<span class="mots">
 								<span class="nom">{q.quete}</span>
 								<span class="quand">{q.fait} sur {q.total}</span>

@@ -109,6 +109,10 @@ const PALIERS: [number, string, string][] = [
 	[365, 'Colonne du temple', 'Ap 3, 12']
 ];
 
+/** Date en clair, avec « 1er » : 1er décembre 2026. */
+export const dateFr = (iso: string) =>
+	new Date(iso + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1(?= )/, '1er');
+
 const J = 86400000;
 const midi = (s: string) => new Date(s + 'T12:00:00');
 const lendemain = (s: string) => versIso(new Date(midi(s).getTime() + J));
@@ -328,26 +332,29 @@ export function quetesEnCours(p: Parameters<typeof couronnes>[0]): EnCours[] {
 		const e = etat(pr, aujourdhui, faits);
 		const passes = e.serie.filter((o) => o.date < aujourdhui);
 		if (e.phase !== 'en_cours' || e.faites === e.serie.length || passes.some((o) => !faits.has(o.date))) continue;
-		const m = SERIES.find((x) => x.re.test(pr.titre))!;
+		const m = SERIES.find((x) => x.re.test(pr.titre)) ?? SERIES[SERIES.length - 1];
 		out.push({ id: pr.id, genre: 'serie', titre: m.titre, quete: pr.titre, fait: e.faites, total: e.serie.length });
 	}
 	const parLigne = joursCoches(p.coches);
 	const [an, mo, jour] = aujourdhui.split('-').map(Number);
+	// l'ancienne ligne et la nouvelle suivent le même mois : la mieux tenue compte, une seule fois
+	let suivis = 0;
 	for (const e of p.liste.filter((x) => x.titre?.startsWith('Dévotion du mois'))) {
 		const jours = parLigne.get(e.id);
 		const du = (j: number) => !!jours?.has(`${aujourdhui.slice(0, 7)}-${String(j).padStart(2, '0')}`);
 		let n = 0;
 		while (n < jour && du(n + 1)) n++;
-		if (n && n >= jour - 1)
-			out.push({
-				id: `mois:${e.id}`,
-				genre: 'mois',
-				titre: MOIS[mo][0],
-				quete: MOIS_DEVOTION[mo]?.nom ?? 'Dévotion du mois',
-				fait: n,
-				total: new Date(an, mo, 0).getDate()
-			});
+		if (n >= jour - 1) suivis = Math.max(suivis, n);
 	}
+	if (suivis)
+		out.push({
+			id: 'mois',
+			genre: 'mois',
+			titre: MOIS[mo][0],
+			quete: MOIS_DEVOTION[mo]?.nom ?? 'Dévotion du mois',
+			fait: suivis,
+			total: new Date(an, mo, 0).getDate()
+		});
 	for (const [abr, titre] of EVANGILES) {
 		const total = LIVRES[abr]?.chapitres ?? 0;
 		const fait = Array.from({ length: total }, (_, i) => parLigne.has(`lecture:${abr} ${i + 1}`)).filter(Boolean).length;
