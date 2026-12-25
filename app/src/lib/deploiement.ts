@@ -42,19 +42,17 @@ const visible = (e: Element | null): e is HTMLElement => {
 const ligneDe = (id: string | undefined) => (id ? document.getElementById(`ligne-${id}`) : null);
 const niche = () => document.querySelector<HTMLElement>('main > .illustration .niche');
 
-/** Attend que la page d'arrivée porte `data-prete` et que ses images visibles soient décodées ; faux si elle tarde. */
-async function prete(date?: string): Promise<boolean> {
+/** Attend que la page d'arrivée porte `data-prete` et, à l'aller, que son image soit décodée (120 ms au plus) ; faux si elle tarde. */
+async function prete(decoder: boolean, date?: string): Promise<boolean> {
 	const fin = performance.now() + PATIENCE;
 	// une minuterie : pendant la capture, le navigateur ne donne plus d'images à requestAnimationFrame
 	while (!document.querySelector(date ? `main[data-prete="${date}"]` : 'main[data-prete]')) {
 		if (performance.now() > fin) return false;
 		await new Promise((r) => setTimeout(r, 8));
 	}
+	if (!decoder) return true;
 	const images = [...document.querySelectorAll<HTMLImageElement>('main .illustration img')].filter(visible);
-	await Promise.race([
-		Promise.allSettled(images.map((i) => i.decode())),
-		new Promise((r) => setTimeout(r, Math.min(250, Math.max(0, fin - performance.now()))))
-	]);
+	await Promise.race([Promise.allSettled(images.map((i) => i.decode())), new Promise((r) => setTimeout(r, 120))]);
 	return true;
 }
 
@@ -97,7 +95,7 @@ export function deployer(n: Navigation): Promise<void> | void {
 		const vt = document.startViewTransition(async () => {
 			suite();
 			await n.complete;
-			if (!(await prete(tourne ? arrivee : undefined))) return vt.skipTransition();
+			if (!(await prete(sens === 'aller', tourne ? arrivee : undefined))) return vt.skipTransition();
 			// le fondu d'entrée des pages ferait double emploi
 			for (const a of document.getAnimations()) if ((a as CSSAnimation).animationName === 'hs-entree') a.finish();
 			if (sens === 'aller') nommer(niche());
