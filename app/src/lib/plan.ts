@@ -4,7 +4,7 @@
  * et en fait des pratiques avec leur règle de dates, que l'utilisateur peut ensuite changer.
  */
 import type { Jour } from './calendrier.ts';
-import type { Pratique, Regle, Texte, TypePratique } from './types.ts';
+import type { Annees, Pratique, Regle, Texte, TypePratique } from './types.ts';
 import { SOURCE_VIDE } from './types.ts';
 
 type Brut = Omit<Pratique, 'creeLe' | 'modifieLe'>;
@@ -19,6 +19,12 @@ const plus = (s: string, n: number) => {
 
 /** Neuvaines dont la fête est à date fixe : (mois, jour) de la fête. Les autres suivent Pâques. */
 const mobile = (titre: string) => /Saint-Esprit|Sacré-Cœur/.test(titre);
+
+/**
+ * Neuvaine du plan dite une année sur deux : les mêmes jours, la Neuvaine du Manuel de Montréal prend les années impaires
+ * (programme.json, `prog:neuvaine-saint-joseph-montreal`). Décision de l'utilisateur du 25 décembre 2026.
+ */
+const UNE_ANNEE_SUR_DEUX: Record<string, Annees> = { 'Neuvaine à S. Joseph': 'paires' };
 
 export function pratiquesDuPlan(annee: Jour[], textes: Texte[]): Brut[] {
 	// les séries datées portent l'année liturgique dans leur identifiant ; les règles qui reviennent chaque année, non
@@ -65,7 +71,14 @@ export function pratiquesDuPlan(annee: Jour[], textes: Texte[]): Brut[] {
 			const fete = versDate(plus(premier, 9));
 			regle = mobile(titre)
 				? { genre: 'consecutifs', nombre: 9, jourSemaine: null, debut: premier }
-				: { genre: 'avant_fete', nombre: 9, jourSemaine: null, mois: fete.getMonth() + 1, jour: fete.getDate() };
+				: {
+						genre: 'avant_fete',
+						nombre: 9,
+						jourSemaine: null,
+						mois: fete.getMonth() + 1,
+						jour: fete.getDate(),
+						...(UNE_ANNEE_SUR_DEUX[titre] && { annees: UNE_ANNEE_SUR_DEUX[titre] })
+					};
 		} else if (g.cle === 'vendredi1' || g.cle === 'samedi1') {
 			regle = { genre: 'mensuel', rang: 1, jourSemaine: d0.getDay(), nombre: g.cle === 'vendredi1' ? 9 : 5, debut: premier };
 		} else if (g.cle === 'mercredi') {
@@ -102,4 +115,21 @@ export function pratiquesDuPlan(annee: Jour[], textes: Texte[]): Brut[] {
 		});
 	}
 	return out;
+}
+
+/**
+ * Règle livrée à neuf d'une pratique du plan déjà en base (dates corrigées depuis l'import), ou null : pratique modifiée,
+ * supprimée ou arrêtée par l'utilisateur, règle déjà à jour, ou série déjà commencée (ses coches gardent leurs dates).
+ */
+export function regleAJour(
+	enBase: Pratique | undefined,
+	livree: Pick<Pratique, 'regle'>,
+	intacte: boolean,
+	aujourdhui: string
+): Regle | null {
+	if (!enBase || !intacte || enBase.supprimeLe || !enBase.active) return null;
+	const [avant, apres] = [enBase.regle, livree.regle];
+	if (JSON.stringify(avant) === JSON.stringify(apres)) return null;
+	if (avant.genre === 'consecutifs' && avant.debut <= aujourdhui) return null;
+	return apres;
 }

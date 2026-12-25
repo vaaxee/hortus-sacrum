@@ -421,6 +421,10 @@ Audits : `docs/audits/AUDIT_DEVOTIONS_2026-11-18.md` et `docs/audits/AUDIT_CORPU
   Au temps pascal, le Regina cæli remplace déjà l'Angélus : pas de doublon.
 - **Flèche d'or** : une fois à chaque Angélus, insérée dans sa page, dans la forme de Janvier 1895 (source ancienne
   identifiée). L'ajout du livret « et dans les enfers », sans source, est retiré.
+- **Laudate Dominum (Ps. CXVI) trois fois par jour** (décision de l'utilisateur du 25 déc. 2026) : après chaque Angélus (6 h, midi,
+  18 h) ou Regina cæli, sans ligne propre (`prog:laudate-mechtilde`) ; pratique de sainte **Mechtilde**, en expiation de ses péchés
+  (d'Alcantara 1867, p. 40-41 ; *Livre de la grâce spéciale*, III, ch. XVIII). Le livre met le deuxième à la messe : ce qu'il faut
+  offrir à chaque fois est en notice. 500 jours chaque fois (Ench. 1952, n° 25), en latin.
 - **Prière pour les agonisants** : insérée à l'Angélus de midi et dans les prières du matin et du soir (trois fois par
   jour), sans ligne propre.
 - **Don du Saint-Esprit et douleur de Marie du jour** : une même rotation, puisqu'ils sont tirés de la même prière de

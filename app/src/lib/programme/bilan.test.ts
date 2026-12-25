@@ -52,6 +52,13 @@ describe('indulgences', () => {
 		const une = indulgencesDuJour(jr, () => 0, new Map([[jac, 1]]), IND);
 		expect(enJours(une.gagnees)).toBeGreaterThan(0);
 	});
+	it('n° 25 : le Laudate Dominum compte à chacun des trois Angélus, 500 jours chaque fois', () => {
+		const sans = { ...IND, fiches: { ...IND.fiches } };
+		delete sans.fiches['gueranger:laudate-dominum'];
+		const gagne = (k: number, ind: Indulgences) =>
+			enJours(indulgencesDuJour(jr, (l) => (l.id === 'prog:angelus' ? k : 0), new Map(), ind).gagnees);
+		for (const k of [1, 2, 3]) expect(gagne(k, IND) - gagne(k, sans)).toBe(500 * k);
+	});
 	it('n° 358 : les trois Ave de saint Alphonse comptent matin et soir, 300 jours chaque fois (décision du 2 déc.)', () => {
 		const sans = { ...IND, fiches: { ...IND.fiches } };
 		delete sans.fiches['beringer:trois-ave-immaculee-conception'];

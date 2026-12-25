@@ -5,8 +5,11 @@
     {
       "id": "prog:priere-du-matin",
       "titre": "Prière du matin et offrande",
-      "motif": {"fins": ["adoration", "action-de-graces", "demande"], "objets": ["trinite"], "note": "consacrer la journée à Dieu : prière du matin, offrande et intention d'indulgences (LISTE_DU_JOUR, Matin)"},
-      "revision": 6,
+      "motif": {"fins": ["adoration", "action-de-graces", "demande"], "objets": ["trinite"], "note": "consacrer la journée à Dieu : prière du matin, offrande et intention d'indulgences (LISTE_DU_JOUR, Matin)",
+        "pourquoi": [
+          {"texte": "Chaque matin, pour commencer la journée et l’offrir à Dieu.", "source": "Livres anciens réunis : Paroissien romain ; Beringer, Les Indulgences, 1925 ; Thésaurisons pour le ciel, 1941"}
+        ]},
+      "revision": 7,
       "rang": "praecipua",
       "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions ») ; décision du 24 déc. (docs/audits/PRIERE_DU_MATIN_2026-12-24.md) : l'offrande pour gagner les indulgences chaque jour, une intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi et samedi ; litanies de la bonne mort en trois parties lundi, mercredi et vendredi), invocation de la sainte Vierge, de saint Joseph et de tous les saints, prière pour les personnes et les âmes du purgatoire (Ench. 1952, n° 13), Confiteor le soir seulement",
       "page": {
@@ -218,8 +221,11 @@
     {
       "id": "prog:salve-regina",
       "titre": "Salve Regina",
-      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "antienne mariale du matin, avec ses versets (LISTE_DU_JOUR, Matin)"},
-      "revision": 1,
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "antienne mariale du matin, avec ses versets (LISTE_DU_JOUR, Matin)",
+        "pourquoi": [
+          {"texte": "Le Salve Regina se dit le matin, avec ses versets.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 429"}
+        ]},
+      "revision": 2,
       "source": "Arbitrage du 19 nov. : le Salve Regina le matin, après « Invoquons la sainte Vierge »",
       "insertions": [
         {
@@ -236,8 +242,11 @@
     {
       "id": "prog:veni-creator-1er-janvier",
       "titre": "Veni Creator (1er janvier)",
-      "motif": {"objets": ["saint-esprit"], "note": "ouvrir l'année civile en invoquant le Saint-Esprit (SPEC § 11, temps liturgique) ; fin du texte à classer (D2)"},
-      "revision": 1,
+      "motif": {"objets": ["saint-esprit"], "note": "ouvrir l'année civile en invoquant le Saint-Esprit (SPEC § 11, temps liturgique) ; fin du texte à classer (D2)",
+        "pourquoi": [
+          {"texte": "Au premier jour de l’année, vous invoquez le Saint-Esprit.", "source": "Votre choix ; votre livret, p. 56 : « au commencement de toute œuvre »"}
+        ]},
+      "revision": 2,
       "quand": {
         "dates": ["01-01"]
       },
@@ -255,8 +264,11 @@
     {
       "id": "prog:cordon-gloria",
       "titre": "Cordon de saint Joseph : sept Gloria Patri",
-      "motif": {"fins": ["adoration"], "objets": ["trinite", "saint-joseph"], "note": "pratique du cordon de saint Joseph : sept Gloria Patri pour la pureté (Beringer 1925, t. II, n° 266)"},
-      "revision": 1,
+      "motif": {"fins": ["adoration"], "objets": ["trinite", "saint-joseph"], "note": "pratique du cordon de saint Joseph : sept Gloria Patri pour la pureté (Beringer 1925, t. II, n° 266)",
+        "pourquoi": [
+          {"texte": "Chaque jour, sept Gloria Patri en l’honneur de saint Joseph : pratique conseillée, non obligatoire.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. II, n° 266"}
+        ]},
+      "revision": 2,
       "quand": {
         "sauf": {
           "jours_semaine": [3]
@@ -280,8 +292,13 @@
     {
       "id": "prog:angelus",
       "titre": "Angélus",
-      "motif": {"fins": ["louange", "demande"], "objets": ["jesus-christ", "sainte-vierge"], "note": "sanctifier le matin, midi et le soir par le mystère de l'Incarnation ; Regina cæli au temps pascal"},
-      "revision": 1,
+      "motif": {"fins": ["louange", "demande"], "objets": ["jesus-christ", "sainte-vierge"], "note": "sanctifier le matin, midi et le soir par le mystère de l'Incarnation ; Regina cæli au temps pascal",
+        "pourquoi": [
+          {"quand": {"office": "^Samedi saint$"}, "texte": "Trois fois le jour, l’Angélus ; en ce samedi saint, le Regina cæli s’y joint.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 428"},
+          {"quand": {"tempora": ["Temps pascal"]}, "texte": "Au temps pascal, le Regina cæli remplace l’Angélus, trois fois le jour.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 428"},
+          {"texte": "Trois fois le jour : le matin, à midi et le soir.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 428"}
+        ]},
+      "revision": 2,
       "rang": "praecipua",
       "source": "Audit des dévotions, § 2.1 ; Regina cæli au temps pascal, les deux le samedi saint (Beringer 1925, n° 428)",
       "page": {
@@ -317,10 +334,38 @@
       }
     },
     {
+      "id": "prog:laudate-mechtilde",
+      "titre": "Laudate Dominum, trois fois par jour",
+      "motif": {"fins": ["propitiation", "louange"], "objets": ["trinite"], "note": "en expiation de ses péchés, après chaque Angélus (pratique de sainte Mechtilde ; décision du 25 déc. 2026)",
+        "pourquoi": [
+          {"texte": "Trois fois le jour, en expiation des péchés, selon la pratique de sainte Mechtilde.", "source": "Livre ancien : Les Prières de sainte Gertrude et de sainte Mechtilde, 1867, p. 40-41 ; avec l’Angélus : votre choix"}
+        ]},
+      "revision": 1,
+      "source": "Décision de l'utilisateur du 25 déc. 2026 ; Les Prières de sainte Gertrude et de sainte Mechtilde, 1867, p. 40-41 ; Le Livre de la grâce spéciale, III, ch. XVIII, 1921, p. 261-263",
+      "insertions": [
+        {
+          "hote": "prog:angelus",
+          "point": "apres-oraison",
+          "sections": [
+            {
+              "texte": "gueranger:laudate-dominum"
+            },
+            {
+              "notice": "mechtilde1921:trois-laudate-dominum",
+              "titre": "Ce qu'il faut offrir à chaque fois (sainte Mechtilde)"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "prog:fleche-d-or",
       "titre": "La Flèche d'or",
-      "motif": {"fins": ["reparation", "louange"], "objets": ["trinite", "sainte-face"], "note": "louange réparatrice du saint Nom de Dieu, une fois à chaque Angélus (arbitrage du 19 nov.)"},
-      "revision": 1,
+      "motif": {"fins": ["reparation", "louange"], "objets": ["trinite", "sainte-face"], "note": "louange réparatrice du saint Nom de Dieu, une fois à chaque Angélus (arbitrage du 19 nov.)",
+        "pourquoi": [
+          {"texte": "Trois fois le jour, avec l’Angélus, en réparation des blasphèmes contre le saint Nom de Dieu.", "source": "Votre livret, p. 39 ; révélation privée : sœur Marie de Saint-Pierre ; avec l’Angélus : votre choix"}
+        ]},
+      "revision": 2,
       "source": "Arbitrage du 19 nov. : une fois à chaque Angélus, dans la forme de Janvier 1895, sans la notice",
       "insertions": [
         {
@@ -342,8 +387,11 @@
     {
       "id": "prog:scapulaire-jahenny",
       "titre": "Scapulaire de bénédiction et de protection",
-      "motif": {"objets": ["passion", "jesus-christ"], "note": "protection et méditation de la Passion, réparties entre matin et soir (SPEC § 11.2) ; fin du texte à classer (D2)"},
-      "revision": 1,
+      "motif": {"objets": ["passion", "jesus-christ"], "note": "protection et méditation de la Passion, réparties entre matin et soir (SPEC § 11.2) ; fin du texte à classer (D2)",
+        "pourquoi": [
+          {"texte": "Chaque jour, pour honorer Jésus crucifié et sa Passion.", "source": "Révélation privée : Marie-Julie Jahenny, texte que vous avez donné"}
+        ]},
+      "revision": 2,
       "source": "SPEC § 11, principe 2 : Crux ave le matin, salutations le soir ; la méditation de la Passion est tenue par les oraisons de sainte Brigitte",
       "explication": ["jahenny:scapulaire-benediction-protection"],
       "insertions": [
@@ -376,8 +424,11 @@
     {
       "id": "prog:agonisants",
       "titre": "Prière pour les agonisants",
-      "motif": {"fins": ["intercession", "demande"], "objets": ["sacre-coeur"], "note": "pour les mourants du jour, trois fois par jour, sans ligne propre (arbitrage du 19 nov.)"},
-      "revision": 1,
+      "motif": {"fins": ["intercession", "demande"], "objets": ["sacre-coeur"], "note": "pour les mourants du jour, trois fois par jour, sans ligne propre (arbitrage du 19 nov.)",
+        "pourquoi": [
+          {"texte": "Trois fois le jour, pour les agonisants.", "source": "Votre livret, p. 6"}
+        ]},
+      "revision": 2,
       "source": "Arbitrage du 19 nov. : à l'Angélus de midi et dans les prières du matin et du soir, sans ligne propre",
       "insertions": [
         {
@@ -413,8 +464,13 @@
     {
       "id": "prog:chapelet",
       "titre": "Chapelet",
-      "motif": {"fins": ["demande", "adoration"], "objets": ["sainte-vierge", "jesus-christ"], "note": "méditer les mystères du jour (méthodes de saint Dominique et de Montfort)"},
-      "revision": 3,
+      "motif": {"fins": ["demande", "adoration"], "objets": ["sainte-vierge", "jesus-christ"], "note": "méditer les mystères du jour (méthodes de saint Dominique et de Montfort)",
+        "pourquoi": [
+          {"quand": {"jours_semaine": [1, 4]}, "texte": "Le {jour}, vous méditez les mystères joyeux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"},
+          {"quand": {"jours_semaine": [2, 5]}, "texte": "Le {jour}, vous méditez les mystères douloureux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"},
+          {"quand": {"jours_semaine": [0, 3, 6]}, "texte": "Le {jour}, vous méditez les mystères glorieux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"}
+        ]},
+      "revision": 4,
       "rang": "praecipua",
       "duree": 20,
       "source": "SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17)",
@@ -549,8 +605,11 @@
     {
       "id": "prog:fin-dizaine-fatima",
       "titre": "Ô mon Jésus, pardonnez-nous nos péchés (fin de dizaine)",
-      "motif": {"fins": ["demande", "intercession"], "objets": ["jesus-christ"], "note": "prière enseignée à Fatima (13 juillet 1917), à chaque fin de dizaine ; forme courante retenue par l'utilisateur le 22 nov. 2026"},
-      "revision": 1,
+      "motif": {"fins": ["demande", "intercession"], "objets": ["jesus-christ"], "note": "prière enseignée à Fatima (13 juillet 1917), à chaque fin de dizaine ; forme courante retenue par l'utilisateur le 22 nov. 2026",
+        "pourquoi": [
+          {"texte": "Après chaque dizaine, selon la demande de Notre-Dame à Fatima, le 13 juillet 1917.", "source": "Révélation privée : Fatima ; forme de la prière : votre choix"}
+        ]},
+      "revision": 2,
       "source": "SPEC § 11, principe 2 ; décision de l'utilisateur du 22 nov. 2026 (forme courante) ; FSSPX Actualités, 12 juillet 2019",
       "insertions": [
         {
@@ -567,8 +626,11 @@
     {
       "id": "prog:fin-dizaine-o-marie",
       "titre": "Ô Marie, conçue sans péché (fin de dizaine)",
-      "motif": {"fins": ["demande"], "objets": ["sainte-vierge"], "note": "invocation de la médaille miraculeuse à chaque fin de dizaine (SPEC § 11.2)"},
-      "revision": 1,
+      "motif": {"fins": ["demande"], "objets": ["sainte-vierge"], "note": "invocation de la médaille miraculeuse à chaque fin de dizaine (SPEC § 11.2)",
+        "pourquoi": [
+          {"texte": "Après chaque dizaine, vous recourez à Marie conçue sans péché.", "source": "Votre choix ; texte : Thésaurisons pour le ciel, 1941, n° 492"}
+        ]},
+      "revision": 2,
       "source": "SPEC § 11, principe 2 ; Weber 1899, p. 477 (1re phrase de la Demande d'une bonne mort)",
       "insertions": [
         {
@@ -596,9 +658,12 @@
           "jesus-christ",
           "sainte-vierge"
         ],
-        "note": "après chaque dizaine, le fruit et la prière du mystère (Rosaire-Vivant, Montréal 1841)"
+        "note": "après chaque dizaine, le fruit et la prière du mystère (Rosaire-Vivant, Montréal 1841)",
+        "pourquoi": [
+          {"texte": "Après chaque dizaine, vous demandez le fruit du mystère médité.", "source": "Livre ancien : Petit manuel du Rosaire-Vivant, Montréal, 1841 ; après la dizaine : votre choix"}
+        ]
       },
-      "revision": 2,
+      "revision": 3,
       "source": "Décision de l'utilisateur du 26 nov. : après chaque dizaine du chapelet (audit ARCHICONFRERIES_LOT_B) ; correction du 3 déc. (signalement : « les mystères sont en double ») : l’extrait commence au « Fruit du Mystère », sans le titre ni l’intitulé du mystère du manuel, le mystère étant déjà annoncé par Montfort avant la dizaine",
       "insertions": [
         {
@@ -833,9 +898,12 @@
         "objets": [
           "jesus-christ"
         ],
-        "note": "une fois l'an, à la fête du très saint Nom de Jésus (Confrérie du Saint Nom, Saint-Hyacinthe 1899)"
+        "note": "une fois l'an, à la fête du très saint Nom de Jésus (Confrérie du Saint Nom, Saint-Hyacinthe 1899)",
+        "pourquoi": [
+          {"texte": "Aujourd’hui, l’Église fête le Très Saint Nom de Jésus.", "source": "Calendrier romain de 1954 ; petit office : Manuel de la Confrérie du Saint Nom, 1899, p. 20-32 ; ce jour : votre choix"}
+        ]
       },
-      "revision": 1,
+      "revision": 2,
       "quand": {
         "office": "^Très Saint Nom de Jésus$"
       },
@@ -853,8 +921,13 @@
     {
       "id": "prog:triple-couronne",
       "titre": "Triple Couronne d'or du Sacré-Cœur",
-      "motif": {"fins": ["reparation", "adoration", "action-de-graces"], "objets": ["sacre-coeur", "eucharistie"], "note": "honorer chaque jour le Sacré-Cœur, couronne selon le jour (SPEC § 10, corrections 4)"},
-      "revision": 2,
+      "motif": {"fins": ["reparation", "adoration", "action-de-graces"], "objets": ["sacre-coeur", "eucharistie"], "note": "honorer chaque jour le Sacré-Cœur, couronne selon le jour (SPEC § 10, corrections 4)",
+        "pourquoi": [
+          {"quand": {"jours_semaine": [1, 3, 6]}, "texte": "Le {jour}, votre livret indique la première couronne du Sacré-Cœur.", "source": "Votre livret, p. 21-25"},
+          {"quand": {"jours_semaine": [2, 5]}, "texte": "Le {jour}, votre livret indique la deuxième couronne du Sacré-Cœur.", "source": "Votre livret, p. 21-25"},
+          {"quand": {"jours_semaine": [0, 4]}, "texte": "Le {jour}, votre livret indique la troisième couronne du Sacré-Cœur.", "source": "Votre livret, p. 21-25"}
+        ]},
+      "revision": 3,
       "duree": 15,
       "source": "Arbitrage du 19 nov. : quotidienne ; 1re lun. mer. sam., 2e mar. ven., 3e jeu. dim. (Jardin, p. 21-25) ; lot 6 : page composée à l’affichage (ordinaire et propre de la couronne du livret), identique à l’ancienne page hortus:triple-couronne-*",
       "page": {
@@ -1089,19 +1162,40 @@
     {
       "id": "prog:brigitte",
       "titre": "Quinze oraisons de sainte Brigitte",
-      "motif": {"fins": ["reparation", "action-de-graces"], "objets": ["passion"], "note": "méditation quotidienne de la Passion ; tient lieu de tâche de méditation (SPEC § 11.2)"},
-      "revision": 2,
-      "duree": 23,
-      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion ; décision de l'utilisateur du 4 déc. 2026 (audit PROMESSES_QUOTIDIENNES, § 4.1) : le salut des plaies de sainte Gertrude chaque jour, à la fin de la page (Denis, Prières de sainte Gertrude, p. 120-122 : « dites cinq fois par jour pendant trois ans cette prière »)",
+      "motif": {"fins": ["reparation", "action-de-graces"], "objets": ["passion"], "note": "méditation quotidienne de la Passion ; tient lieu de tâche de méditation (SPEC § 11.2)",
+        "pourquoi": [
+          {"texte": "Chaque jour, pour méditer la Passion avec sainte Brigitte.", "source": "Votre livret, p. 43 (Les trois dévotions des prédestinés, 1888) ; sans terme : votre choix"}
+        ]},
+      "revision": 4,
+      "duree": 20,
+      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion ; chaque jour, sans terme (décision de l'utilisateur du 25 déc. 2026)",
       "page": {
         "moment": "journee",
         "ordre": 60,
         "sections": [
           {
             "texte": "jardin:les-quinze-oraisons-de-sainte-brigitte"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "id": "prog:salut-plaies",
+      "titre": "Salut à toutes les plaies de Jésus (sainte Gertrude)",
+      "motif": {"fins": ["demande"], "objets": ["passion"], "note": "salutation des plaies de Jésus cinq fois par jour, puis l'offrande (Denis, Prières de sainte Gertrude)",
+        "pourquoi": [
+          {"texte": "Cinq fois par jour, pour saluer toutes les plaies de Jésus, comme le livre l’indique.", "source": "Livre ancien : Prières de sainte Gertrude (Denis), p. 120-122"}
+        ]},
+      "revision": 2,
+      "duree": 0.6,
+      "source": "Décisions de l'utilisateur du 4 déc. 2026 (chaque jour, audit PROMESSES_QUOTIDIENNES, § 4.1) et du 25 déc. 2026 (cinq fois, comme le livre, sur sa propre ligne) ; Denis, Prières de sainte Gertrude, p. 120-122 : « dites cinq fois par jour pendant trois ans cette prière, en ajoutant après ces cinq salutations l'offrande qui suit »",
+      "page": {
+        "moment": "journee",
+        "ordre": 61,
+        "fois": 5,
+        "sections": [
           {
-            "editorial": "*À dire cinq fois par jour (promesse de Notre-Seigneur à sainte Gertrude).*"
+            "editorial": "*À dire cinq fois par jour ; l'offrande suit la cinquième salutation.*"
           },
           {
             "texte": "gertrude:salut-plaies"
@@ -1112,8 +1206,15 @@
     {
       "id": "prog:devotion-dimanche",
       "titre": "Dévotion du dimanche : la très sainte Trinité",
-      "motif": {"fins": ["louange", "action-de-graces"], "objets": ["trinite"], "note": "dédicace du dimanche : la très sainte Trinité (cycles.json)"},
-      "revision": 3,
+      "motif": {"fins": ["louange", "action-de-graces"], "objets": ["trinite"], "note": "dédicace du dimanche : la très sainte Trinité (cycles.json)",
+        "pourquoi": [
+          {"texte": "Le dimanche est donné à la très sainte Trinité.", "source": "Livre ancien : Livre de prières tirées de saint Alphonse, 1841 (litanies « pour le dimanche »)"},
+          {"quand": {"mois": [1]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "En janvier, les litanies du saint Nom de Jésus.", "source": "en janvier : votre programme"},
+          {"quand": {"sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-des-saints"], "ajout": true, "texte": "Cette semaine, les litanies des saints.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "Cette semaine, les litanies du saint Nom de Jésus.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
+        ]},
+      "revision": 4,
       "quand": {
         "jours_semaine": [0]
       },
@@ -1174,8 +1275,12 @@
     {
       "id": "prog:devotion-lundi",
       "titre": "Dévotion du lundi : les âmes du purgatoire",
-      "motif": {"fins": ["intercession", "propitiation"], "objets": ["ames-du-purgatoire"], "note": "dédicace du lundi : les âmes du purgatoire (cycles.json)"},
-      "revision": 3,
+      "motif": {"fins": ["intercession", "propitiation"], "objets": ["ames-du-purgatoire"], "note": "dédicace du lundi : les âmes du purgatoire (cycles.json)",
+        "pourquoi": [
+          {"texte": "Le lundi est donné aux âmes du purgatoire.", "source": "Votre livret, p. 5"},
+          {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
+        ]},
+      "revision": 4,
       "quand": {
         "jours_semaine": [1]
       },
@@ -1229,9 +1334,15 @@
     },
     {
       "id": "prog:devotion-mardi",
-      "titre": "Dévotion du mardi : les saints Anges",
-      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json) ; le jour de S. Benoît ou de Ste Gertrude, leur prière est dite au saint du jour, la roue donne l'invocation de tous les Saints (22 déc. 2026)"},
-      "revision": 5,
+      "titre": "Dévotion du mardi : les saints Anges et la sainte Face",
+      "motif": {"fins": ["demande"], "objets": ["anges", "sainte-face"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json) ; la sainte Face, dont la prière est dite chaque mardi (titre du 25 déc. 2026) ; le jour de S. Benoît ou de Ste Gertrude, leur prière est dite au saint du jour, la roue donne l'invocation de tous les Saints (22 déc. 2026)",
+        "pourquoi": [
+          {"texte": "Le mardi est donné aux saints Anges et à la sainte Face.", "source": "Votre livret, p. 19, 28, 40 et 49"},
+          {"quand": {"sauf": {"mois": [1]}}, "dit": ["fervent:litanies-ange-gardien"], "ajout": true, "texte": "Cette semaine, les litanies de l’Ange gardien.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"sauf": {"mois": [1]}}, "dit": ["jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"], "ajout": true, "texte": "Cette semaine, les litanies de la sainte Face.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
+        ]},
+      "revision": 7,
       "quand": {
         "jours_semaine": [2]
       },
@@ -1302,8 +1413,13 @@
     {
       "id": "prog:devotion-mercredi",
       "titre": "Dévotion du mercredi : saint Joseph et le cordon",
-      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "dédicace du mercredi : saint Joseph, avec le renouvellement du cordon (SPEC § 11, décisions)"},
-      "revision": 4,
+      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "dédicace du mercredi : saint Joseph, avec le renouvellement du cordon (SPEC § 11, décisions)",
+        "pourquoi": [
+          {"texte": "Le mercredi est donné à saint Joseph. Vous y renouvelez le cordon, par une formule composée pour l’application.", "source": "Votre livret, p. 34 et 60 ; Enchiridion indulgentiarum, 1952, n° 473 et 476 ; formule du cordon : sans livre ancien"},
+          {"quand": {"mois": [3]}, "dit": ["jardin:les-sept-douleurs-et-les-sept-allegresses-de-saint-joseph"], "ajout": true, "texte": "En mars, ses sept Douleurs et Allégresses s’y ajoutent.", "source": ""},
+          {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
+        ]},
+      "revision": 5,
       "quand": {
         "jours_semaine": [3]
       },
@@ -1372,8 +1488,14 @@
     {
       "id": "prog:devotion-jeudi",
       "titre": "Dévotion du jeudi : le Saint-Sacrement",
-      "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "dédicace du jeudi : le Saint-Sacrement (cycles.json)"},
-      "revision": 3,
+      "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "dédicace du jeudi : le Saint-Sacrement (cycles.json)",
+        "pourquoi": [
+          {"texte": "Le jeudi est donné au Saint-Sacrement.", "source": "Livre ancien : Livre de prières tirées de saint Alphonse, 1841 (litanies « pour le jeudi »)"},
+          {"quand": {"mois": [1]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "En janvier, les litanies du saint Nom de Jésus.", "source": "en janvier : votre programme"},
+          {"quand": {"sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "Cette semaine, les litanies du saint Nom de Jésus.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
+        ]},
+      "revision": 4,
       "quand": {
         "jours_semaine": [4]
       },
@@ -1425,8 +1547,17 @@
     {
       "id": "prog:devotion-vendredi",
       "titre": "Dévotion du vendredi : la Passion et le Sacré-Cœur",
-      "motif": {"fins": ["reparation", "propitiation"], "objets": ["passion", "sacre-coeur"], "note": "dédicace du vendredi : la Passion et le Sacré-Cœur (cycles.json ; LOT_DIMENSIONS § 3.3) ; le premier vendredi, préparation à la mort (Association de la Bonne Mort), un texte par mois"},
-      "revision": 6,
+      "motif": {"fins": ["reparation", "propitiation"], "objets": ["passion", "sacre-coeur"], "note": "dédicace du vendredi : la Passion et le Sacré-Cœur (cycles.json ; LOT_DIMENSIONS § 3.3) ; le premier vendredi, préparation à la mort (Association de la Bonne Mort), un texte par mois",
+        "pourquoi": [
+          {"texte": "Le vendredi est donné à la Passion et au Sacré-Cœur.", "source": "Livre ancien : Ramière, L’Apostolat de la prière ; votre livret, p. 41 et 71"},
+          {"quand": {"sauf": {"mois": [1]}}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "Cette semaine, les litanies du Sacré-Cœur.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"sauf": {"mois": [1]}}, "dit": ["lefebvre1870:litanies-de-la-passion"], "ajout": true, "texte": "Cette semaine, les litanies de la Passion.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"sauf": {"mois": [1]}}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "Cette semaine, les litanies de Notre-Dame des Sept Douleurs.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"semaines_du_mois": [1]}, "ajout": true, "texte": "Premier vendredi du mois : la préparation à la mort s’y ajoute.", "source": "premier vendredi : votre choix"},
+          {"quand": {"mois": [7]}, "dit": ["jardin:les-sept-offrandes-du-precieux-sang"], "ajout": true, "texte": "En juillet, mois du Précieux Sang, ses sept offrandes s’y ajoutent.", "source": "mois : L’Année sanctifiée, Montréal, 1871, p. VIII"},
+          {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
+        ]},
+      "revision": 7,
       "quand": {
         "jours_semaine": [5]
       },
@@ -1535,8 +1666,12 @@
     {
       "id": "prog:devotion-samedi",
       "titre": "Dévotion du samedi : la sainte Vierge",
-      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "dédicace du samedi : la sainte Vierge (cycles.json)"},
-      "revision": 3,
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "dédicace du samedi : la sainte Vierge (cycles.json)",
+        "pourquoi": [
+          {"texte": "Le samedi est donné à la sainte Vierge.", "source": "Votre livret, p. 13, 57 et 58"},
+          {"quand": {"mois": [8]}, "dit": ["weber:priere-tres-saint-coeur-de-marie"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, la prière à son très saint Cœur et sa louange s’y ajoutent.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
+        ]},
+      "revision": 4,
       "quand": {
         "jours_semaine": [6]
       },
@@ -1602,8 +1737,11 @@
     {
       "id": "prog:sept-douleurs-septembre",
       "titre": "Les sept Douleurs de Marie (septembre)",
-      "motif": {"fins": ["demande"], "objets": ["sainte-vierge", "passion"], "note": "mois des Sept Douleurs (cycles.json, septembre)"},
-      "revision": 1,
+      "motif": {"fins": ["demande"], "objets": ["sainte-vierge", "passion"], "note": "mois des Sept Douleurs (cycles.json, septembre)",
+        "pourquoi": [
+          {"texte": "Chaque jour de septembre, les sept Douleurs de Marie.", "source": "Votre livret, p. 32"}
+        ]},
+      "revision": 2,
       "quand": {
         "mois": [9]
       },
@@ -1621,8 +1759,11 @@
     {
       "id": "prog:te-deum-31-decembre",
       "titre": "Te Deum (31 décembre)",
-      "motif": {"fins": ["action-de-graces", "louange"], "objets": ["trinite"], "note": "action de grâces pour l'année écoulée (SPEC § 11, temps liturgique)"},
-      "revision": 1,
+      "motif": {"fins": ["action-de-graces", "louange"], "objets": ["trinite"], "note": "action de grâces pour l'année écoulée (SPEC § 11, temps liturgique)",
+        "pourquoi": [
+          {"texte": "Au dernier jour de l’année, vous rendez grâces à Dieu pour les bienfaits reçus.", "source": "Livres anciens : Thésaurisons pour le ciel, 1941, n° 340 ; Enchiridion indulgentiarum, 1952, n° 684"}
+        ]},
+      "revision": 2,
       "quand": {
         "dates": ["12-31"]
       },
@@ -1640,8 +1781,11 @@
     {
       "id": "prog:christ-roi",
       "titre": "Au Christ-Roi",
-      "motif": {"objets": ["jesus-christ"], "note": "fête du Christ-Roi (SPEC § 11, temps liturgique) ; fin du texte à classer (D2)"},
-      "revision": 1,
+      "motif": {"objets": ["jesus-christ"], "note": "fête du Christ-Roi (SPEC § 11, temps liturgique) ; fin du texte à classer (D2)",
+        "pourquoi": [
+          {"texte": "Aujourd’hui, l’Église fête le Christ Roi.", "source": "Calendrier romain de 1954 ; dire cette prière ce jour-là : votre choix ; texte : Thésaurisons pour le ciel, 1941, n° 1"}
+        ]},
+      "revision": 2,
       "quand": {
         "office": "Jésus-Christ Roi$"
       },
@@ -1659,8 +1803,11 @@
     {
       "id": "prog:neuvaine-saint-esprit",
       "titre": "Neuvaine au Saint-Esprit (saint Alphonse)",
-      "motif": {"fins": ["demande", "adoration"], "objets": ["saint-esprit"], "note": "de l'Ascension à la vigile de la Pentecôte : une méditation de saint Alphonse sur l'amour divin par jour, avec ses affections et prières (Tournois, 1897)"},
-      "revision": 1,
+      "motif": {"fins": ["demande", "adoration"], "objets": ["saint-esprit"], "note": "de l'Ascension à la vigile de la Pentecôte : une méditation de saint Alphonse sur l'amour divin par jour, avec ses affections et prières (Tournois, 1897)",
+        "pourquoi": [
+          {"texte": "{rang_f} méditation sur dix, de l’Ascension à la veille de la Pentecôte.", "source": "Livre ancien : saint Alphonse, traduit par Tournois, 1897, t. II, p. 293-317"}
+        ]},
+      "revision": 2,
       "quand": {"code_tempora": ["Pasc5-4", "Pasc5-5", "Pasc5-6", "Pasc6-0", "Pasc6-1", "Pasc6-2", "Pasc6-3", "Pasc6-4", "Pasc6-5", "Pasc6-6"]},
       "source": "Demande de l'utilisateur du 27 nov. : neuvaine au Saint-Esprit de saint Alphonse dans la version de Tournois, Le divin Sauveur, t. II, Paris, 1897 (imprimatur de Paris, 6 juillet 1897), p. 293-317, relue sur l'image ; dix méditations, de l'Ascension au samedi vigile (« en commençant au jour de l'Ascension », Œuvres, éd. Vivès, t. XIV, p. 373) ; à côté du Veni Creator du plan (9 jours)",
       "page": {
@@ -1683,8 +1830,12 @@
     {
       "id": "prog:meditations-avent",
       "titre": "Méditation de l'Avent (saint Alphonse)",
-      "motif": {"fins": ["action-de-graces", "propitiation"], "objets": ["jesus-christ"], "note": "temps de l'Avent : une méditation de saint Alphonse sur l'Incarnation par jour, avec ses affections et prières (Tournois, 1897), du 1er dimanche au 15 décembre au plus tard, puis du 16 au 24 décembre les méditations de la neuvaine de Noël du même livre (ses affections et prières restent dans la neuvaine de Noël du plan)"},
-      "revision": 3,
+      "motif": {"fins": ["action-de-graces", "propitiation"], "objets": ["jesus-christ"], "note": "temps de l'Avent : une méditation de saint Alphonse sur l'Incarnation par jour, avec ses affections et prières (Tournois, 1897), du 1er dimanche au 15 décembre au plus tard, puis du 16 au 24 décembre les méditations de la neuvaine de Noël du même livre (ses affections et prières restent dans la neuvaine de Noël du plan)",
+        "pourquoi": [
+          {"quand": {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}, "texte": "{rang} jour de la neuvaine de Noël : la méditation de saint Alphonse.", "source": "Livre ancien : saint Alphonse, traduit par Tournois, 1897, t. I, p. 56-82"},
+          {"texte": "Avent : la méditation de saint Alphonse pour ce jour.", "source": "Livre ancien : saint Alphonse, traduit par Tournois, 1897, t. I, p. 1-55"}
+        ]},
+      "revision": 4,
       "quand": {"ou": [{"code_tempora": ["Adv1-0", "Adv1-1", "Adv1-2", "Adv1-3", "Adv1-4", "Adv1-5", "Adv1-6", "Adv2-0", "Adv2-1", "Adv2-2", "Adv2-3", "Adv2-4", "Adv2-5", "Adv2-6", "Adv3-0", "Adv3-1", "Adv3-2", "Adv3-3"]}, {"dates": ["12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24"]}]},
       "source": "Demande de l'utilisateur du 28 nov. : une méditation de saint Alphonse par jour, du 1er dimanche de l'Avent à Noël ; Tournois, Le divin Sauveur, t. I, Paris, 1897 (imprimatur de Paris, 6 juillet 1897), « Temps de l'Avent », p. 1-55, relu sur l'image : une méditation par jour du temporal (1er dimanche-3e mercredi), puis la neuvaine de Noël du livre, datée du 16 au 24 décembre (déjà au plan) ; les jours du temporal qui tombent dans la neuvaine sont laissés ; du 16 au 24 décembre, les considérations des neuf méditations de la neuvaine (p. 56-82), dont les affections sont déjà dans liguori:neuvaine-de-noel (demande du 2 déc. : jusqu'à Noël) ; dans Lecture › Spirituel, comptée dans « Lectures du jour » (décision de l'utilisateur du 28 nov.)",
       "lecture": {
@@ -1726,8 +1877,11 @@
     {
       "id": "prog:meditations-noel-epiphanie",
       "titre": "Méditation de Noël et de l'Épiphanie (saint Alphonse)",
-      "motif": {"fins": ["action-de-graces", "propitiation"], "objets": ["jesus-christ"], "note": "temps de Noël : une méditation de saint Alphonse sur l'Enfance de Jésus par jour, avec ses affections et prières (Tournois, 1897), du 25 décembre au 13 janvier, à la suite de la méditation de l'Avent et de la neuvaine de Noël"},
-      "revision": 3,
+      "motif": {"fins": ["action-de-graces", "propitiation"], "objets": ["jesus-christ"], "note": "temps de Noël : une méditation de saint Alphonse sur l'Enfance de Jésus par jour, avec ses affections et prières (Tournois, 1897), du 25 décembre au 13 janvier, à la suite de la méditation de l'Avent et de la neuvaine de Noël",
+        "pourquoi": [
+          {"texte": "De Noël au 13 janvier : la méditation que le livre donne pour ce jour.", "source": "Livre ancien : saint Alphonse, traduit par Tournois, 1897, t. I, p. 83-141"}
+        ]},
+      "revision": 4,
       "quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01", "01-02", "01-03", "01-04", "01-05", "01-06", "01-07", "01-08", "01-09", "01-10", "01-11", "01-12", "01-13"]},
       "source": "Demande de l'utilisateur du 2 déc. : une méditation de saint Alphonse par jour du 25 décembre au 13 janvier (octave de l'Épiphanie) ; Tournois, Le divin Sauveur, t. I, Paris, 1897 (imprimatur de Paris, 6 juillet 1897), p. 83-141, méditations datées, relues sur l'image ; dans Lecture › Spirituel, comptée dans « Lectures du jour », comme la méditation de l'Avent (décision du 28 nov.)",
       "lecture": {
@@ -1762,8 +1916,12 @@
     {
       "id": "prog:neuvaine-trinite",
       "titre": "Neuvaine à la très sainte Trinité",
-      "motif": {"fins": ["adoration", "action-de-graces"], "objets": ["trinite"], "note": "neuf jours, du samedi vigile de la Pentecôte au dimanche de la Trinité ; prières quelconques en l'honneur de la sainte Trinité (Ench. 1952, n° 48) ; le 9e jour, consécration de dom Marmion"},
-      "revision": 1,
+      "motif": {"fins": ["adoration", "action-de-graces"], "objets": ["trinite"], "note": "neuf jours, du samedi vigile de la Pentecôte au dimanche de la Trinité ; prières quelconques en l'honneur de la sainte Trinité (Ench. 1952, n° 48) ; le 9e jour, consécration de dom Marmion",
+        "pourquoi": [
+          {"rangs": [9, 9], "texte": "Neuvième et dernier jour de la neuvaine à la sainte Trinité, avec la consécration de dom Marmion.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 639 ; les dates : votre choix ; consécration : Thibaut, 1930, p. 189-191"},
+          {"texte": "{rang} jour de la neuvaine à la sainte Trinité, qui finit le jour de sa fête.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 639 ; les dates : votre choix"}
+        ]},
+      "revision": 2,
       "quand": {
         "code_tempora": ["Pasc6-6", "Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6", "Pent01-0"]
       },
@@ -1803,8 +1961,11 @@
     {
       "id": "prog:neuvaine-premier-vendredi",
       "titre": "Neuvaine au Sacré-Cœur avant le premier vendredi",
-      "motif": {"fins": ["reparation", "demande"], "objets": ["sacre-coeur"], "note": "neuf jours qui finissent le jeudi, veille du premier vendredi du mois (Petit bréviaire du Sacré-Cœur, 1883) ; le dernier jour, amende honorable et consécration au Sacré-Cœur"},
-      "revision": 1,
+      "motif": {"fins": ["reparation", "demande"], "objets": ["sacre-coeur"], "note": "neuf jours qui finissent le jeudi, veille du premier vendredi du mois (Petit bréviaire du Sacré-Cœur, 1883) ; le dernier jour, amende honorable et consécration au Sacré-Cœur",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine au Sacré-Cœur, avant le premier vendredi du mois.", "source": "Livre ancien : Petit bréviaire du Sacré-Cœur, Nancy, 1883, p. 151-155"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": {"rang": 1, "jour_semaine": 5}, "de": -9, "a": -1}},
       "source": "Demande de l'utilisateur du 26 nov. : neuvaine du Petit bréviaire du Sacré-Cœur (Nancy, 1883, p. 151-155) avant chaque premier vendredi ; « terminer par une Amende honorable et une Consécration au Sacré-Cœur de Jésus » : celles du même livre, à la fin de l'exercice pour la messe (p. 119-140)",
       "page": {
@@ -1831,8 +1992,11 @@
     {
       "id": "prog:neuvaine-reparation-sacre-coeur",
       "titre": "Neuvaine de réparation au Sacré-Cœur (du 1er au 9 du mois)",
-      "motif": {"fins": ["reparation"], "objets": ["sacre-coeur", "eucharistie"], "note": "du 1er au 9 de chaque mois, offrir chaque jour en réparation des outrages faits au Sacrement de l'Eucharistie (Beringer, n° 671)"},
-      "revision": 1,
+      "motif": {"fins": ["reparation"], "objets": ["sacre-coeur", "eucharistie"], "note": "du 1er au 9 de chaque mois, offrir chaque jour en réparation des outrages faits au Sacrement de l'Eucharistie (Beringer, n° 671)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine de réparation au Sacré-Cœur, du 1er au 9 du mois.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 671"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": {"jour": 1}, "de": 0, "a": 8}},
       "source": "Demande de l'utilisateur du 26 nov. (toutes les dévotions à jours comptés des manuels) : Beringer 1925, n° 671, offrande à dire chacun des neuf jours, placée à la fin de la prière du matin",
       "insertions": [
@@ -1849,8 +2013,11 @@
     {
       "id": "prog:neuvaine-sainte-face",
       "titre": "Neuvaine en l'honneur de la sainte Face",
-      "motif": {"fins": ["reparation", "adoration"], "objets": ["sainte-face"], "note": "neuf méditations de l'abbé Janvier (1895), avant la fête principale de l'Archiconfrérie de la Sainte-Face, saint Pierre (29 juin)"},
-      "revision": 1,
+      "motif": {"fins": ["reparation", "adoration"], "objets": ["sainte-face"], "note": "neuf méditations de l'abbé Janvier (1895), avant la fête principale de l'Archiconfrérie de la Sainte-Face, saint Pierre (29 juin)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à la sainte Face, avant le 29 juin, fête principale de son archiconfrérie.", "source": "Livre ancien : Janvier, Manuel de la Sainte-Face, 1895, p. 65-66 et 112-142 ; les dates : votre programme"}
+        ]},
+      "revision": 2,
       "quand": {"dates": ["06-20", "06-21", "06-22", "06-23", "06-24", "06-25", "06-26", "06-27", "06-28"]},
       "source": "Demande de l'utilisateur du 26 nov. : neuvaine de Janvier, Manuel de l'Archiconfrérie de la Sainte-Face, 1895, p. 112-142, sans date dans le livre ; placée avant la fête principale de l'Archiconfrérie (« la fête de saint Pierre », art. V de l'érection de l'Archiconfrérie, p. 65-66)",
       "page": {
@@ -1874,8 +2041,11 @@
     {
       "id": "prog:cinq-dimanches-berchmans",
       "titre": "Cinq dimanches de saint Jean Berchmans",
-      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "les cinq dimanches avant sa fête (13 août), en mémoire des cinq années que le saint passa en religion (Jardin de l'âme, p. 63)"},
-      "revision": 1,
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "les cinq dimanches avant sa fête (13 août), en mémoire des cinq années que le saint passa en religion (Jardin de l'âme, p. 63)",
+        "pourquoi": [
+          {"texte": "{rang} des cinq dimanches de saint Jean Berchmans, avant le 13 août.", "source": "Votre livret, p. 63 ; Beringer, Les Indulgences, 1905, n° 294"}
+        ]},
+      "revision": 2,
       "quand": {"jours_semaine": [0], "autour": {"ancre": "08-13", "de": -35, "a": -1}},
       "source": "Demande de l'utilisateur du 26 nov. : toutes les dévotions à jours comptés, même celles qui en recouvrent une autre (ici les Dix dimanches de saint Ignace) ; Jardin de l'âme, p. 63 (Beringer 1905, n° 294)",
       "page": {
@@ -1894,8 +2064,11 @@
     {
       "id": "prog:dix-dimanches-stanislas",
       "titre": "Dix dimanches de saint Stanislas Kostka",
-      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "les dix dimanches avant sa fête (13 novembre) (Jardin de l'âme, p. 66)"},
-      "revision": 1,
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "les dix dimanches avant sa fête (13 novembre) (Jardin de l'âme, p. 66)",
+        "pourquoi": [
+          {"texte": "{rang} des dix dimanches de saint Stanislas Kostka, avant le 13 novembre.", "source": "Votre livret, p. 66 ; Beringer, Les Indulgences, 1905, n° 179"}
+        ]},
+      "revision": 2,
       "quand": {"jours_semaine": [0], "autour": {"ancre": "11-13", "de": -70, "a": -1}},
       "source": "Demande de l'utilisateur du 26 nov. : toutes les dévotions à jours comptés, même celles qui en recouvrent d'autres (Stigmates de saint François, Sept dimanches de l'Immaculée Conception) ; Jardin de l'âme, p. 66 (Beringer 1905, n° 179)",
       "page": {
@@ -1919,10 +2092,13 @@
     {
       "id": "prog:neuvaine-saint-joseph-montreal",
       "titre": "Neuvaine pour se préparer à la fête de saint Joseph",
-      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les neuf jours avant le 19 mars : une vertu demandée chaque jour (Confrérie de Saint-Joseph, Montréal)"},
-      "revision": 1,
-      "quand": {"autour": {"ancre": "03-19", "de": -9, "a": -1}},
-      "source": "Demande de l'utilisateur du 26 nov. (suite) : Manuel de la Confrérie de Saint Joseph, Montréal, p. 65-68, relu sur l'image ; à côté de la neuvaine du plan (Douleurs et Allégresses), gardée",
+      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les neuf jours avant le 19 mars : une vertu demandée chaque jour (Confrérie de Saint-Joseph, Montréal)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à saint Joseph, avant sa fête du 19 mars.", "source": "Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 65-68 ; les années impaires : votre choix"}
+        ]},
+      "revision": 3,
+      "quand": {"annees": "impaires", "autour": {"ancre": "03-19", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 26 nov. (suite) : Manuel de la Confrérie de Saint Joseph, Montréal, p. 65-68, relu sur l'image ; les années impaires, la neuvaine du plan (Douleurs et Allégresses) prenant les années paires (décision de l'utilisateur du 25 déc. 2026)",
       "page": {
         "moment": "journee",
         "ordre": 76,
@@ -1944,8 +2120,18 @@
     {
       "id": "prog:triduums-saint-joseph",
       "titre": "Triduum avant une fête de saint Joseph",
-      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les trois jours avant les trois fêtes de la Confrérie (Fiançailles, 3 janvier ; 19 mars ; Patronage) et la prière du jour de la fête (Confrérie de Saint-Joseph, Montréal)"},
-      "revision": 1,
+      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les trois jours avant les trois fêtes de la Confrérie (Fiançailles, 3 janvier ; 19 mars ; Patronage) et la prière du jour de la fête (Confrérie de Saint-Joseph, Montréal)",
+        "pourquoi": [
+          {"quand": {"autour": {"ancre": "01-03", "de": -3, "a": -1}}, "texte": "{rang} jour du triduum avant les Fiançailles de saint Joseph, fête de la Confrérie, le 3 janvier.", "source": "Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76"},
+          {"quand": {"dates": ["01-03"]}, "texte": "Fiançailles de saint Joseph, fête de la Confrérie : la prière du jour, après le triduum.", "source": "Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76"},
+          {"quand": {"autour": {"ancre": "03-19", "de": -3, "a": -1}}, "texte": "{rang} jour du triduum avant la fête de saint Joseph, le 19 mars.", "source": "Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76"},
+          {"quand": {"dates": ["03-19"], "office": "^S\\. Joseph"}, "texte": "Aujourd’hui, l’Église fête saint Joseph : la prière du jour, après le triduum.", "source": "Calendrier romain de 1954 ; Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76"},
+          {"quand": {"dates": ["03-19"]}, "texte": "Le 19 mars est le jour de saint Joseph : la prière de sa fête, après le triduum.", "source": "Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76"},
+          {"quand": {"office": "^Patronage de S\\. Joseph"}, "texte": "Aujourd’hui, l’Église fête le Patronage de saint Joseph : la prière du jour, après le triduum.", "source": "Calendrier romain de 1954 ; Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76"},
+          {"quand": {"code_tempora": ["Pasc2-3"]}, "texte": "Prière pour le Patronage de saint Joseph, après le triduum.", "source": "Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76"},
+          {"quand": {"code_tempora": ["Pasc2-0", "Pasc2-1", "Pasc2-2"]}, "texte": "{rang} jour du triduum avant le Patronage de saint Joseph.", "source": "Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 69-76"}
+        ]},
+      "revision": 2,
       "quand": {"ou": [
         {"autour": {"ancre": "01-03", "de": -3, "a": 0}},
         {"autour": {"ancre": "03-19", "de": -3, "a": 0}},
@@ -1969,8 +2155,11 @@
     {
       "id": "prog:supplique-medaille-miraculeuse",
       "titre": "Supplique de la Médaille miraculeuse",
-      "motif": {"fins": ["action-de-graces", "demande"], "objets": ["sainte-vierge", "coeur-immacule"], "note": "le 27 de chaque mois, vers 17 h 30, heure de l'apparition de la Médaille (27 novembre 1830)"},
-      "revision": 1,
+      "motif": {"fins": ["action-de-graces", "demande"], "objets": ["sainte-vierge", "coeur-immacule"], "note": "le 27 de chaque mois, vers 17 h 30, heure de l'apparition de la Médaille (27 novembre 1830)",
+        "pourquoi": [
+          {"texte": "Le 27 de chaque mois, la supplique de la Médaille miraculeuse.", "source": "Texte que vous avez donné ; aucun livre ancien trouvé"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": {"jour": 27}, "de": 0, "a": 0}},
       "source": "Demande de l'utilisateur du 27 nov. 2026 : texte donné par l'utilisateur, avec sa rubrique (« vers les 17h30 du 27 novembre, du 27 de chaque mois, et en cas d'urgente nécessité ») ; le Salve Regina est déjà dit chaque jour (prog:salve-regina) et l'invocation « O Marie conçue sans péché » à chaque dizaine : la rubrique finale s'affiche comme consigne, pour ne pas compter deux fois les mêmes textes",
       "page": {
@@ -1986,8 +2175,12 @@
     {
       "id": "prog:neuvaine-saint-francois-xavier",
       "titre": "Neuvaine à saint François-Xavier",
-      "motif": {"fins": ["demande"], "objets": ["saints", "trinite"], "note": "la veille (3 mars), la considération préparatoire ; puis du 4 au 12 mars, dates de Beringer (« neuvaine de la grâce ») : la considération du jour, les prières pour tous les jours et les litanies du saint (Neuvaine, Québec, 1880)"},
-      "revision": 3,
+      "motif": {"fins": ["demande"], "objets": ["saints", "trinite"], "note": "la veille (3 mars), la considération préparatoire ; puis du 4 au 12 mars, dates de Beringer (« neuvaine de la grâce ») : la considération du jour, les prières pour tous les jours et les litanies du saint (Neuvaine, Québec, 1880)",
+        "pourquoi": [
+          {"quand": {"dates": ["03-03"]}, "texte": "Demain commence la neuvaine à saint François-Xavier.", "source": "Livre ancien : Neuvaine en l’honneur de saint François-Xavier, Québec, 1880 ; les dates : Beringer, votre choix"},
+          {"quand": {"dates": ["03-04", "03-05", "03-06", "03-07", "03-08", "03-09", "03-10", "03-11", "03-12"]}, "texte": "{rang} jour de la neuvaine à saint François-Xavier.", "source": "Livre ancien : Neuvaine en l’honneur de saint François-Xavier, Québec, 1880 ; les dates : Beringer, votre choix"}
+        ]},
+      "revision": 4,
       "quand": {"dates": ["03-03", "03-04", "03-05", "03-06", "03-07", "03-08", "03-09", "03-10", "03-11", "03-12"]},
       "source": "Demande de l'utilisateur du 26 nov. (suite) : Neuvaine en l'honneur de saint François-Xavier, Québec, 1880 (approbation de l'archevêque de Québec, 15 déc. 1879, vue sur l'image) : considérations p. 30-98, prières p. 41-47, litanies p. 48-59, relues sur l'image ; décision de l'utilisateur du 27 nov. : dates de Beringer, du 4 au 12 mars, la veille le 3 mars (« Lisez dès ce jour, et méditez la considération préparatoire », p. 25), au lieu des jours de la Basilique de Québec (premier samedi du Carême au 2e dimanche)",
       "page": {
@@ -2012,8 +2205,11 @@
     {
       "id": "prog:neuvaine-sainte-anne",
       "titre": "Neuvaine à sainte Anne",
-      "motif": {"fins": ["demande"], "objets": ["saints", "sainte-vierge"], "note": "les neuf jours avant la fête de sainte Anne (26 juillet), du 17 au 25 : une vertu de sainte Anne par jour, et les prières de la fin (Mois de juillet consacré à sainte Anne, Montréal, 1878)"},
-      "revision": 1,
+      "motif": {"fins": ["demande"], "objets": ["saints", "sainte-vierge"], "note": "les neuf jours avant la fête de sainte Anne (26 juillet), du 17 au 25 : une vertu de sainte Anne par jour, et les prières de la fin (Mois de juillet consacré à sainte Anne, Montréal, 1878)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à sainte Anne, avant sa fête du 26 juillet.", "source": "Livre ancien : Mois de juillet consacré à sainte Anne, Montréal, 1878, p. 183-223"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": "07-26", "de": -9, "a": -1}},
       "source": "Demande de l'utilisateur du 27 nov. : neuvaine de sainte Anne du Mois de juillet consacré à sainte Anne, Montréal, 1878 (imprimatur de Montréal, 25 juin 1878, vu sur l'image), p. 183-223, relue sur l'image ; jours du livre (commencée le 17 juillet, p. 85-86)",
       "page": {
@@ -2036,8 +2232,11 @@
     {
       "id": "prog:neuvaine-fete-dieu",
       "titre": "Neuvaine au Très Saint Sacrement avant la Fête-Dieu",
-      "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "les neuf jours qui finissent la veille de la Fête-Dieu (du mardi de la Pentecôte au mercredi après la Trinité) : la prière spéciale du jour, encadrée des prières du premier jour (Neuvaine au Très Saint Sacrement, Montréal, vers 1900)"},
-      "revision": 1,
+      "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "les neuf jours qui finissent la veille de la Fête-Dieu (du mardi de la Pentecôte au mercredi après la Trinité) : la prière spéciale du jour, encadrée des prières du premier jour (Neuvaine au Très Saint Sacrement, Montréal, vers 1900)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine au Très Saint Sacrement, avant la Fête-Dieu.", "source": "Livre ancien : Neuvaine au Très Saint Sacrement, Montréal, Bureau des Œuvres eucharistiques ; les dates : votre choix"}
+        ]},
+      "revision": 2,
       "quand": {"code_tempora": ["Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6", "Pent01-0", "Pent01-1", "Pent01-2", "Pent01-3"]},
       "source": "Demande de l'utilisateur du 27 nov. : Neuvaine au Très Saint Sacrement, Montréal, Bureau des Œuvres eucharistiques, s. d. (imprimatur de Mgr Paul Bruchési, vu sur l'image), p. 5-16, relue sur l'image ; décision de l'utilisateur : les neuf jours qui finissent la veille de la Fête-Dieu (calendrier de 1954, jeudi après la Trinité, Pent01-4)",
       "page": {
@@ -2063,8 +2262,24 @@
     {
       "id": "prog:neuvaine-saints-auxiliaires",
       "titre": "Neuvaine aux saints Auxiliaires",
-      "motif": {"fins": ["demande", "intercession"], "objets": ["saints"], "note": "les neuf jours avant la fête de chacun des quatorze saints Auxiliaires (calendrier de 1954 ; Martyrologe pour saint Acace) : la prière préparatoire, la prière et l'invocation du saint du moment, la prière de la fin (Hammer, 1909, traduction de travail)"},
-      "revision": 1,
+      "motif": {"fins": ["demande", "intercession"], "objets": ["saints"], "note": "les neuf jours avant la fête de chacun des quatorze saints Auxiliaires (calendrier de 1954 ; Martyrologe pour saint Acace) : la prière préparatoire, la prière et l'invocation du saint du moment, la prière de la fin (Hammer, 1909, traduction de travail)",
+        "pourquoi": [
+          {"quand": {"autour": {"ancre": "02-03", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Blaise, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "04-23", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Georges, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "05-08", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Acace, avant le {date_fete}, son jour au Martyrologe.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "06-02", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Érasme, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "06-15", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Guy, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "07-20", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à sainte Marguerite, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "07-25", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Christophe, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "07-27", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Pantaléon, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "08-08", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Cyriaque, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "09-01", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Gilles, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "09-20", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Eustache, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "10-09", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à saint Denis, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "11-25", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à sainte Catherine, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"},
+          {"quand": {"autour": {"ancre": "12-04", "de": -9, "a": -1}}, "ajout": true, "texte": "{rang} jour de la neuvaine à sainte Barbe, avant le {date_fete}, son jour au calendrier.", "source": "Livre ancien : Hammer, New York, 1909, p. 219-236"}
+        ]},
+      "revision": 2,
       "quand": {"ou": [{"autour": {"ancre": "02-03", "de": -9, "a": -1}}, {"autour": {"ancre": "04-23", "de": -9, "a": -1}}, {"autour": {"ancre": "05-08", "de": -9, "a": -1}}, {"autour": {"ancre": "06-02", "de": -9, "a": -1}}, {"autour": {"ancre": "06-15", "de": -9, "a": -1}}, {"autour": {"ancre": "07-20", "de": -9, "a": -1}}, {"autour": {"ancre": "07-25", "de": -9, "a": -1}}, {"autour": {"ancre": "07-27", "de": -9, "a": -1}}, {"autour": {"ancre": "08-08", "de": -9, "a": -1}}, {"autour": {"ancre": "09-01", "de": -9, "a": -1}}, {"autour": {"ancre": "09-20", "de": -9, "a": -1}}, {"autour": {"ancre": "10-09", "de": -9, "a": -1}}, {"autour": {"ancre": "11-25", "de": -9, "a": -1}}, {"autour": {"ancre": "12-04", "de": -9, "a": -1}}]},
       "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909, neuvaines nouvelles, en français seulement) et décisions du 2 déc. (une ligne commune qui affiche le saint du moment ; saint Acace du 29 avril au 7 mai, Martyrologe du 8 mai) : Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 219-236, anglais recopié sur l'image, traduction de travail à relire ; jours : les neuf qui finissent la veille de la fête (Blaise 3 févr., Georges 23 avr., Acace 8 mai, Érasme 2 juin, Guy 15 juin, Marguerite 20 juill., Christophe 25 juill., Pantaléon 27 juill., Cyriaque 8 août, Gilles 1er sept., Eustache 20 sept., Denis 9 oct., Catherine 25 nov., Barbe 4 déc.)",
       "page": {
@@ -2093,8 +2308,11 @@
     {
       "id": "prog:neuvaine-quatorze-auxiliaires",
       "titre": "Neuvaine aux quatorze saints Auxiliaires avant l'anniversaire du baptême",
-      "motif": {"fins": ["demande", "intercession"], "objets": ["saints"], "note": "les neuf jours qui finissent la veille de l'anniversaire du baptême inscrit au profil spirituel, « pour avoir plus de grâces » : méditation, pratique et prière du jour, litanie et invocation des saints Auxiliaires (Hammer, 1909, traduction de travail) ; sans date de baptême au profil, la neuvaine reste dans la bibliothèque"},
-      "revision": 1,
+      "motif": {"fins": ["demande", "intercession"], "objets": ["saints"], "note": "les neuf jours qui finissent la veille de l'anniversaire du baptême inscrit au profil spirituel, « pour avoir plus de grâces » : méditation, pratique et prière du jour, litanie et invocation des saints Auxiliaires (Hammer, 1909, traduction de travail) ; sans date de baptême au profil, la neuvaine reste dans la bibliothèque",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine avant l’anniversaire de votre baptême.", "source": "Votre choix ; texte : Hammer, New York, 1909, p. 237-258"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -9, "a": -1}},
       "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : « les 9 jours d'avant mon baptême, pour m'aider à avoir plus de grâces » ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 237-258, anglais recopié sur l'image, traduction de travail à relire ; le livre ne donne aucune date ; ancre { profil: 'bapteme' } de Quand.autour (date du profil fournie par le contexte)",
       "page": {
@@ -2119,8 +2337,11 @@
     {
       "id": "prog:neuvaine-purification",
       "titre": "Neuvaine pour la fête de la Purification",
-      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "du 24 janvier au 1er février, jours du livre (« Elle commence le 24 janvier ») : neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)"},
-      "revision": 1,
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "du 24 janvier au 1er février, jours du livre (« Elle commence le 24 janvier ») : neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine de la Purification, avant la fête du 2 février.", "source": "Livre ancien : Recueil de neuvaines, Lévis, 1886, p. 38-42"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": "02-02", "de": -9, "a": -1}},
       "source": "Demande de l'utilisateur du 2 déc. (continuer les neuvaines ; Hammer 1909 : Annonciation et Purification en français ancien d'abord) : Recueil de neuvaines préparatoires, Lévis, 1886 (« publié avec l'autorisation épiscopale », même édition que les neuvaines de la Nativité et de l'Assomption), relu sur l'image ; p. 38-42",
       "page": {
@@ -2134,8 +2355,11 @@
     {
       "id": "prog:neuvaine-annonciation",
       "titre": "Neuvaine pour la fête de l'Annonciation",
-      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "les neuf jours qui finissent la veille de la fête : du 16 au 24 mars, jours du livre (« Elle commence le 16 mars »), et avant la fête transférée quand le 25 mars est empêché ; neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)"},
-      "revision": 2,
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "les neuf jours qui finissent la veille de la fête : du 16 au 24 mars, jours du livre (« Elle commence le 16 mars »), et avant la fête transférée quand le 25 mars est empêché ; neuf prières, chacune avec un Ave Maria, verset et oraison (Lévis, 1886)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine de l’Annonciation, fêtée cette année le {date_fete}.", "source": "Livre ancien : Recueil de neuvaines, Lévis, 1886, p. 33-38 ; le jour de la fête : calendrier romain de 1954"}
+        ]},
+      "revision": 3,
       "quand": {"autour": {"ancre": {"fete": "Sancti/03-25"}, "de": -9, "a": -1}},
       "source": "Demande de l'utilisateur du 2 déc. (continuer les neuvaines ; Hammer 1909 : Annonciation et Purification en français ancien d'abord) : Recueil de neuvaines préparatoires, Lévis, 1886 (« publié avec l'autorisation épiscopale », même édition que les neuvaines de la Nativité et de l'Assomption), relu sur l'image ; p. 33-38 ; décision de l'utilisateur du 25 déc. 2026 : la neuvaine suit la fête transférée (27 mars - 4 avril 2027, fête le 5 avril ; 31 mars - 8 avril 2029, fête le 9 avril) ; le livre dit seulement « Elle commence le 16 mars » et ne parle pas de translation ; ancre { fete } de Quand.autour (date du calendrier)",
       "page": {
@@ -2149,8 +2373,11 @@
     {
       "id": "prog:octave-immaculee-conception",
       "titre": "Octave d'actions de grâces de l'Immaculée Conception",
-      "motif": {"fins": ["action-de-graces", "louange"], "objets": ["sainte-vierge", "coeur-immacule"], "note": "du 8 au 15 décembre, pendant l'octave liturgique de la fête (calendrier inchangé) : prières communes, prière du jour, et l'hymne d'actions de grâces le dernier jour (Manuel de l'Immaculée Conception, Québec, 1855)"},
-      "revision": 1,
+      "motif": {"fins": ["action-de-graces", "louange"], "objets": ["sainte-vierge", "coeur-immacule"], "note": "du 8 au 15 décembre, pendant l'octave liturgique de la fête (calendrier inchangé) : prières communes, prière du jour, et l'hymne d'actions de grâces le dernier jour (Manuel de l'Immaculée Conception, Québec, 1855)",
+        "pourquoi": [
+          {"texte": "{rang} jour de l’octave d’actions de grâces pour l’Immaculée Conception.", "source": "Livre ancien : Manuel de l’Immaculée Conception, Québec, 1855, p. 120-134"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": "12-08", "de": 0, "a": 7}},
       "source": "Demande de l'utilisateur du 2 déc. (« octave après » une fête) : Manuel de l'Immaculée Conception, Québec, 1855 (approuvé par les administrateurs des diocèses de Québec et de Montréal), « Exercice pour une octave d'actions de grâces », p. 120-134, relu sur l'image ; huit jours, la fête et les sept jours de l'octave liturgique de 1954 (8-15 déc.) ; dévotion privée, le calendrier n'est pas touché",
       "page": {
@@ -2173,8 +2400,11 @@
     {
       "id": "prog:neuvaine-sept-douleurs-septembre",
       "titre": "Neuvaine des sept Douleurs (septembre)",
-      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge", "passion"], "note": "du 6 au 14 septembre, avant la fête du 15 : méditation et pratique de Hammer (traduction de travail) ; la prière du jour est celle de l'exercice des sept Douleurs dit chaque jour de septembre, non répétée"},
-      "revision": 1,
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge", "passion"], "note": "du 6 au 14 septembre, avant la fête du 15 : méditation et pratique de Hammer (traduction de travail) ; la prière du jour est celle de l'exercice des sept Douleurs dit chaque jour de septembre, non répétée",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine des sept Douleurs, avant la fête du 15 septembre.", "source": "Livre ancien : Hammer, New York, 1909, p. 115-132 ; les dates : votre programme"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": "09-15", "de": -9, "a": -1}},
       "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : les deux placements, la même méditation ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 115-132, anglais recopié sur l'image, traduction de travail à relire ; les neuf jours qui finissent la veille de la fête du 15 septembre ; la prière de chaque douleur est celle de prog:sept-douleurs-septembre (Jardin de l'âme), dite le même jour",
       "page": {
@@ -2198,8 +2428,11 @@
     {
       "id": "prog:neuvaine-sept-douleurs-careme",
       "titre": "Neuvaine des sept Douleurs (avant le vendredi de la Passion)",
-      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge", "passion"], "note": "les neuf jours qui finissent le jeudi de la Passion, veille de Notre-Dame des Sept Douleurs : méditation et pratique de Hammer (traduction de travail), et l'exercice du Cœur affligé de Marie (Beringer n° 450), sauf le samedi où il est déjà dit"},
-      "revision": 1,
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge", "passion"], "note": "les neuf jours qui finissent le jeudi de la Passion, veille de Notre-Dame des Sept Douleurs : méditation et pratique de Hammer (traduction de travail), et l'exercice du Cœur affligé de Marie (Beringer n° 450), sauf le samedi où il est déjà dit",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine des sept Douleurs, avant le vendredi de la Passion.", "source": "Livre ancien : Hammer, New York, 1909, p. 115-132 ; les dates : votre programme"}
+        ]},
+      "revision": 2,
       "quand": {"code_tempora": ["Quad4-3", "Quad4-4", "Quad4-5", "Quad4-6", "Quad5-0", "Quad5-1", "Quad5-2", "Quad5-3", "Quad5-4"]},
       "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : les deux placements, la même méditation ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 115-132, anglais recopié sur l'image, traduction de travail à relire ; les neuf jours qui finissent le jeudi de la Passion (Quad4-3 … Quad5-4), veille de la fête du vendredi de la Passion ; prière du jour : Beringer 1925, n° 450, sauf le samedi (Quad4-6), où la dévotion du samedi la dit déjà",
       "page": {
@@ -2224,8 +2457,11 @@
     {
       "id": "prog:mois-saint-joseph",
       "titre": "Mois de saint Joseph",
-      "motif": {"fins": ["louange", "demande"], "objets": ["saint-joseph"], "note": "chaque jour de mars, la prière préparatoire et la prière du jour (Confrérie de Saint-Joseph, Montréal)"},
-      "revision": 1,
+      "motif": {"fins": ["louange", "demande"], "objets": ["saint-joseph"], "note": "chaque jour de mars, la prière préparatoire et la prière du jour (Confrérie de Saint-Joseph, Montréal)",
+        "pourquoi": [
+          {"texte": "{rang} jour du mois de saint Joseph.", "source": "Livre ancien : Manuel de la Confrérie de Saint Joseph, Montréal, p. 89-110"}
+        ]},
+      "revision": 2,
       "quand": {"mois": [3]},
       "source": "Demande de l'utilisateur du 2 déc. (continuer les dévotions à jours comptés ; mois de saint Joseph, consigne § 3) : Manuel de la Confrérie de Saint Joseph, Montréal, p. 89-110, relu sur l'image ; « la prière marquée ici pour chaque jour » du mois de mars",
       "page": {
@@ -2271,17 +2507,23 @@
     {
       "id": "prog:trentaine-sainte-vierge",
       "titre": "Prière de trente jours à la sainte Vierge (mois de Marie)",
-      "motif": {"fins": ["demande"], "objets": ["sainte-vierge", "passion"], "note": "chaque jour du mois de Marie, comme le conseille le livre ; prière de trente jours pour une grâce particulière (Précieux-Sang, Saint-Hyacinthe, 1890)"},
-      "revision": 1,
+      "motif": {"fins": ["demande"], "objets": ["sainte-vierge", "passion"], "note": "chaque jour du mois de Marie, comme le conseille le livre ; prière de trente jours pour une grâce particulière (Précieux-Sang, Saint-Hyacinthe, 1890)",
+        "pourquoi": [
+          {"texte": "Chaque jour du mois de Marie, comme le livre le conseille.", "source": "Livre ancien : Nouveau manuel du Très-Précieux Sang, Saint-Hyacinthe, 1890, p. 605-609"}
+        ]},
+      "revision": 3,
       "quand": {"mois": [5]},
-      "source": "Demande de l'utilisateur (dévotions à jours comptés ; prière « pendant trente jours » du Précieux-Sang 1890, consigne § 3) : Nouveau manuel du Très-Précieux Sang, Saint-Hyacinthe, 1890, p. 605-609, relue sur l'image ; placée au mois de Marie, comme le livre le conseille (« chacun des jours du mois de Marie »)",
+      "source": "Demande de l'utilisateur (dévotions à jours comptés ; prière « pendant trente jours » du Précieux-Sang 1890, consigne § 3) : Nouveau manuel du Très-Précieux Sang, Saint-Hyacinthe, 1890, p. 605-609, relue sur l'image ; placée au mois de Marie, comme le livre le conseille (« chacun des jours du mois de Marie ») : les trente et un jours de mai (décision de l'utilisateur du 25 déc. 2026)",
       "page": {"moment": "journee", "ordre": 76, "sections": [{"texte": "precieuxsang1890:priere-trente-jours"}]}
     },
     {
       "id": "prog:neuvaine-saint-francois",
       "titre": "Neuvaine à saint François d'Assise",
-      "motif": {"fins": ["demande", "louange"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint François (4 octobre) : une vertu du saint par jour (Tiers-Ordre, Québec, 1867)"},
-      "revision": 1,
+      "motif": {"fins": ["demande", "louange"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint François (4 octobre) : une vertu du saint par jour (Tiers-Ordre, Québec, 1867)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à saint François d’Assise, avant sa fête du 4 octobre.", "source": "Livre ancien : Notice sur le Tiers-Ordre, Québec, 1867, p. 37-51"}
+        ]},
+      "revision": 2,
       "quand": {"autour": {"ancre": "10-04", "de": -9, "a": -1}},
       "source": "Demande de l'utilisateur du 26 nov. (suite) : neuvaine de la Notice sur le Tiers-Ordre, Québec, 1867, p. 37-51, relue sur l'image ; hymne et répons, auxquels le livre renvoie chaque jour, repris à l'affichage",
       "page": {
@@ -2305,8 +2547,11 @@
     {
       "id": "prog:priere-du-soir",
       "titre": "Prière du soir et examen de conscience",
-      "motif": {"fins": ["action-de-graces", "demande", "reparation"], "objets": ["trinite"], "note": "rendre grâces, examiner sa conscience et demander pardon avant la nuit (LISTE_DU_JOUR, Soir)"},
-      "revision": 5,
+      "motif": {"fins": ["action-de-graces", "demande", "reparation"], "objets": ["trinite"], "note": "rendre grâces, examiner sa conscience et demander pardon avant la nuit (LISTE_DU_JOUR, Soir)",
+        "pourquoi": [
+          {"texte": "Chaque soir, pour remercier Dieu, examiner la journée et demander pardon.", "source": "Livre ancien : Paroissien romain"}
+        ]},
+      "revision": 6,
       "rang": "praecipua",
       "source": "Audit des dévotions, § 2.1 ; audit du corpus A14 : l'antienne de la Vierge en dernier ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : l'Ave dit trois fois avec l'invocation de saint Alphonse (Beringer 1925, n° 444 ; Ench. 1952, n° 358) ; examen particulier inséré avant « Me voici, Seigneur, tout couvert de confusion » (décision du 11 déc. 2026, docs/conception/EXAMEN_PARTICULIER_2026-12-11.md § 9) ; décision du 24 déc. (docs/audits/PRIERE_DU_MATIN_2026-12-24.md) : prière à tous les saints, invocation de saint Joseph et de tous les saints, âmes des fidèles trépassés ; Confiteor, Misereatur et Indulgentiam en latin (Ench. 1952, n° 691)",
       "page": {
@@ -2377,9 +2622,12 @@
       "id": "prog:examen-particulier",
       "titre": "Examen particulier",
       "motif": {
-        "note": "combattre un défaut précis : résolution au lever, compte à midi et le soir (saint Ignace, Exercices, Première semaine)"
+        "note": "combattre un défaut précis : résolution au lever, compte à midi et le soir (saint Ignace, Exercices, Première semaine)",
+        "pourquoi": [
+          {"texte": "Vous avez choisi un examen particulier : résolution au lever, compte à midi et le soir.", "source": "Livre ancien : saint Ignace, Exercices spirituels, traduction Debuchy, 1910 ; le commencer : votre choix"}
+        ]
       },
-      "revision": 1,
+      "revision": 2,
       "rang": "pia",
       "quand": {
         "examen_actif": true
@@ -2433,9 +2681,14 @@
         "objets": [
           "ames-du-purgatoire"
         ],
-        "note": "chaque soir, la prière du jour pour les défunts (Beringer, n° 615) ; le lundi a sa dévotion propre ; en novembre, une prière de plus, une semaine sur deux chacune"
+        "note": "chaque soir, la prière du jour pour les défunts (Beringer, n° 615) ; le lundi a sa dévotion propre ; en novembre, une prière de plus, une semaine sur deux chacune",
+        "pourquoi": [
+          {"quand": {"mois": [11], "jours_semaine": [1]}, "texte": "En novembre, le lundi aussi, une prière du soir pour les âmes du purgatoire.", "source": "Livres anciens : Notre-Dame du Perpétuel-Secours, 1878 ; Manuel du Précieux-Sang, 1890 ; en novembre : votre choix"},
+          {"texte": "Chaque soir, la prière du {jour} pour les âmes du purgatoire.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 615 ; le soir : votre choix"},
+          {"quand": {"mois": [11], "sauf": {"jours_semaine": [1]}}, "ajout": true, "texte": "En novembre, une prière de plus pour elles.", "source": "Livres anciens : Notre-Dame du Perpétuel-Secours, 1878 ; Manuel du Précieux-Sang, 1890 ; en novembre : votre choix"}
+        ]
       },
-      "revision": 2,
+      "revision": 3,
       "source": "Décision de l'utilisateur du 22 nov. : chaque soir sauf le lundi, à la fin de la prière du soir (audit ARCHICONFRERIES_EN) ; décision du 26 nov. (lot A) : en novembre, les âmes les plus oubliées (Perpétuel-Secours, 1878) et la délivrance des âmes (Précieux-Sang, 1890)",
       "insertions": [
         {
@@ -2488,9 +2741,13 @@
           "sainte-vierge",
           "saint-joseph"
         ],
-        "note": "mois de la Sainte Famille (février) et sa fête"
+        "note": "mois de la Sainte Famille (février) et sa fête",
+        "pourquoi": [
+          {"quand": {"office": "^Sainte Famille"}, "texte": "Aujourd’hui, l’Église fête la Sainte Famille.", "source": "Calendrier romain de 1954 ; texte : Beringer, Les Indulgences, 1925, t. I, n° 298"},
+          {"texte": "En février, mois consacré à la Sainte Famille, vous la priez chaque jour.", "source": "Livre ancien : L’Année sanctifiée, Montréal, 1871, p. VIII ; texte : Beringer, Les Indulgences, 1925, t. I, n° 298"}
+        ]
       },
-      "revision": 1,
+      "revision": 2,
       "quand": {
         "ou": [
           {
@@ -2531,9 +2788,16 @@
           "precieux-sang",
           "sainte-vierge"
         ],
-        "note": "renouveler une fois l'an la consécration propre à la fête (archiconfréries)"
+        "note": "renouveler une fois l'an la consécration propre à la fête (archiconfréries)",
+        "pourquoi": [
+          {"dit": ["garde1886:consecration-coeur-de-jesus"], "texte": "Fête du Sacré-Cœur : vous renouvelez votre consécration au Cœur de Jésus.", "source": "Calendrier romain de 1954 ; texte : Manuel de la Garde d’honneur, 1886 ; ce jour : votre choix"},
+          {"dit": ["desgenettes:oraison-consecration-coeur-de-marie"], "texte": "Fête du Cœur immaculé de Marie : vous renouvelez votre consécration à son Cœur.", "source": "Calendrier romain de 1954 ; texte : Desgenettes, 1852 ; ce jour : votre choix"},
+          {"dit": ["janvier:consecration-archiconfrerie"], "texte": "Mardi gras : vous renouvelez votre consécration à la sainte Face.", "source": "Votre choix ; votre livret, p. 40 ; texte : Janvier, 1895"},
+          {"dit": ["precieuxsang1890:consecration-au-precieux-sang"], "texte": "Le 1er juillet, jour du Précieux Sang : vous renouvelez votre consécration.", "source": "Calendrier romain de 1954 ; texte : Manuel du Précieux-Sang, 1890 ; ce jour : votre choix"},
+          {"dit": ["perpetuelsecours1878:consecration-archiconfrerie"], "texte": "Dimanche de Notre-Dame du Perpétuel-Secours, d’après le livre de 1878 : vous renouvelez votre consécration.", "source": "Livre ancien : Notre-Dame du Perpétuel-Secours, Montréal, 1878, p. 141 ; fête absente du calendrier de 1954"}
+        ]
       },
-      "revision": 2,
+      "revision": 3,
       "source": "Décision de l'utilisateur du 22 nov. : les consécrations des archiconfréries le jour de leur fête (audit ARCHICONFRERIES_FR) ; décision du 26 nov. (lot A) : consécration au Précieux Sang le 1er juillet ; consécration de l'Archiconfrérie de N.-D. du Perpétuel-Secours le jour de sa fête, absente du calendrier de 1954 et « fixée au dimanche qui précède le 24 Juin » (Notre-Dame du Perpétuel-Secours… archiconfrérie et exercices de piété, Montréal, 1878, p. 141), soit le dimanche du 17 au 23 juin",
       "insertions": [
         {
@@ -2599,8 +2863,16 @@
     {
       "id": "prog:don-du-jour",
       "titre": "Demande du don du Saint-Esprit",
-      "motif": {"fins": ["demande"], "objets": ["saint-esprit", "sainte-vierge"], "note": "un don du Saint-Esprit par jour, avec la douleur de Marie correspondante (Ench. 1952, n° 383)"},
-      "revision": 2,
+      "motif": {"fins": ["demande"], "objets": ["saint-esprit", "sainte-vierge"], "note": "un don du Saint-Esprit par jour, avec la douleur de Marie correspondante (Ench. 1952, n° 383)",
+        "pourquoi": [
+          {"dit": ["beringer:don-sagesse"], "texte": "Le {jour}, vous demandez le don de sagesse.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : votre programme"},
+          {"dit": ["beringer:don-intelligence"], "texte": "Le {jour}, vous demandez le don d’intelligence.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : votre programme"},
+          {"dit": ["beringer:don-conseil"], "texte": "Le {jour}, vous demandez le don de conseil.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : votre programme"},
+          {"dit": ["beringer:don-force"], "texte": "Le {jour}, vous demandez le don de force.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : votre programme"},
+          {"dit": ["beringer:don-science"], "texte": "Le {jour}, vous demandez le don de science.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : votre programme"},
+          {"dit": ["beringer:don-piete"], "texte": "Le {jour}, vous demandez le don de piété.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : votre programme"}
+        ]},
+      "revision": 3,
       "quand": {
         "sauf": {
           "ou": [
@@ -2643,8 +2915,11 @@
     {
       "id": "lec:office",
       "titre": "Petit bréviaire du Sacré-Cœur",
-      "motif": {"fins": ["louange", "adoration"], "objets": ["sacre-coeur"], "note": "l'office compté dans les Lectures du jour : Petit bréviaire du Sacré-Cœur (SPEC § 11, conception)"},
-      "revision": 1,
+      "motif": {"fins": ["louange", "adoration"], "objets": ["sacre-coeur"], "note": "l'office compté dans les Lectures du jour : Petit bréviaire du Sacré-Cœur (SPEC § 11, conception)",
+        "pourquoi": [
+          {"texte": "L’office du Sacré-Cœur, dans vos lectures du jour.", "source": "Livre ancien : Petit bréviaire du Sacré-Cœur, Nancy, 1883 ; chaque jour : votre choix"}
+        ]},
+      "revision": 2,
       "source": "SPEC § 11 et décisions du 20 nov. : l'office compté dans « Lectures du jour »",
       "lecture": {
         "section": "office",
@@ -2673,8 +2948,11 @@
     {
       "id": "lec:ecriture",
       "titre": "Évangile",
-      "motif": {"objets": ["jesus-christ"], "note": "lecture suivie des Évangiles (Lecture › Écriture)"},
-      "revision": 1,
+      "motif": {"objets": ["jesus-christ"], "note": "lecture suivie des Évangiles (Lecture › Écriture)",
+        "pourquoi": [
+          {"texte": "Chaque jour, un passage des Évangiles, à la suite.", "source": "Votre choix"}
+        ]},
+      "revision": 2,
       "source": "SPEC § 11, principe 3 : le chapitre suivant du marque-page",
       "lecture": {
         "section": "ecriture",
@@ -2686,8 +2964,11 @@
     {
       "id": "lec:doctrine",
       "titre": "Somme théologique",
-      "motif": {"note": "instruction doctrinale : Somme théologique, un article par jour (SPEC § 11, décisions)"},
-      "revision": 2,
+      "motif": {"note": "instruction doctrinale : Somme théologique, un article par jour (SPEC § 11, décisions)",
+        "pourquoi": [
+          {"texte": "Chaque jour, un article de la Somme, à la suite de votre marque-page.", "source": "Votre choix ; Somme théologique, traduction Lachat"}
+        ]},
+      "revision": 3,
       "source": "SPEC § 11 : un article par jour, traduction Lachat, latin en regard ; data/somme (lot 10), marque-page meta marque-somme",
       "lecture": {
         "section": "doctrine",
@@ -2699,8 +2980,11 @@
     {
       "id": "lec:meditation",
       "titre": "Méditation du jour",
-      "motif": {"note": "oraison mentale sur le recueil du jour (SPEC § 6)"},
-      "revision": 1,
+      "motif": {"note": "oraison mentale sur le recueil du jour (SPEC § 6)",
+        "pourquoi": [
+          {"texte": "Chaque jour, une méditation, selon le mois et le temps.", "source": "Livres anciens, nommés sur la page ; le choix du livre : votre programme"}
+        ]},
+      "revision": 2,
       "source": "SPEC § 11, principe 3",
       "lecture": {
         "section": "spirituel",
@@ -2712,8 +2996,13 @@
     {
       "id": "lec:saint",
       "titre": "Office et vie du saint",
-      "motif": {"objets": ["saints"], "note": "connaître et imiter le saint du jour (SPEC § 1, Vie du saint)"},
-      "revision": 1,
+      "motif": {"objets": ["saints"], "note": "connaître et imiter le saint du jour (SPEC § 1, Vie du saint)",
+        "pourquoi": [
+          {"texte": "Aujourd’hui, l’Église fête {saint}.", "source": "Calendrier romain de 1954"},
+          {"texte": "L’office de ce jour : {office}.", "source": "Calendrier romain de 1954"},
+          {"texte": "L’office de ce jour, au calendrier.", "source": "Calendrier romain de 1954"}
+        ]},
+      "revision": 2,
       "source": "SPEC § 11, principe 3",
       "lecture": {
         "section": "spirituel",
@@ -2730,8 +3019,12 @@
     {
       "id": "prog:gertrude-saint-du-jour",
       "titre": "Prière de sainte Gertrude au saint du jour",
-      "motif": {"fins": ["louange", "demande"], "objets": ["saints"], "note": "à la fin de l'office du saint, prière de sainte Gertrude propre à sa catégorie (SPEC § 11, décisions)"},
-      "revision": 1,
+      "motif": {"fins": ["louange", "demande"], "objets": ["saints"], "note": "à la fin de l'office du saint, prière de sainte Gertrude propre à sa catégorie (SPEC § 11, décisions)",
+        "pourquoi": [
+          {"texte": "Prière de sainte Gertrude, en l’honneur de {saint}.", "source": "Livre ancien : Prières de sainte Gertrude (Denis), p. 223-242 ; à la fin de l’office : votre choix"},
+          {"texte": "Prière de sainte Gertrude pour la fête de ce jour.", "source": "Livre ancien : Prières de sainte Gertrude (Denis), p. 223-242 ; à la fin de l’office : votre choix"}
+        ]},
+      "revision": 2,
       "source": "SPEC § 11 : à la fin de l'office du saint (Denis, p. 234-242 ; gertrude.ts)",
       "insertions": [
         {
@@ -2750,37 +3043,72 @@
   ],
   "plan": {
     "quinze-samedis-du-rosaire": {
+      "pourquoi": [
+        {"valeurs": ["l’Annonciation", "la Visitation", "la Nativité", "la Présentation au Temple", "Jésus retrouvé au Temple", "l’Agonie au jardin des Oliviers", "la Flagellation", "le Couronnement d’épines", "le Portement de la croix", "le Crucifiement et la mort de Notre-Seigneur", "la Résurrection", "l’Ascension", "la Descente du Saint-Esprit", "l’Assomption de la très sainte Vierge", "le Couronnement de la très sainte Vierge"], "texte": "{rang} des quinze samedis du Rosaire : {valeur}.", "source": "Votre livret, p. 74"}
+      ],
       "annote": "prog:chapelet"
     },
     "premier-samedi-du-mois": {
+      "pourquoi": [
+        {"rangs": [1, 5], "texte": "{rang} des cinq premiers samedis, en réparation envers le Cœur immaculé de Marie.", "source": "Votre livret, p. 73 ; révélation privée : Pontevedra, 1925"},
+        {"texte": "Premier samedi du mois, en l’honneur du Cœur immaculé de Marie.", "source": "Votre livret, p. 73"}
+      ],
       "annote": "prog:chapelet"
     },
     "douze-samedis-avant-l-immaculee-conception": {
+      "pourquoi": [
+        {"texte": "{rang} des douze samedis avant l’Immaculée Conception.", "source": "Votre livret, p. 73"}
+      ],
       "annote": "prog:chapelet"
     },
     "neuvaine-du-rosaire": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine du Rosaire, avant la fête du 7 octobre.", "source": "Votre programme"}
+      ],
       "annote": "prog:chapelet"
     },
     "sept-samedis-de-n-d-de-la-merci": {
+      "pourquoi": [
+        {"texte": "{rang} des sept samedis de Notre-Dame de la Merci.", "source": "Votre livret, p. 76"}
+      ],
       "annote": "prog:devotion-samedi"
     },
     "premier-mercredi-s-joseph": {
+      "pourquoi": [
+        {"texte": "Premier mercredi du mois, en l’honneur de saint Joseph.", "source": "Votre livret, p. 68"}
+      ],
       "annote": "prog:devotion-mercredi"
     },
     "heure-sainte-veille-du-premier-vendredi": {
+      "pourquoi": [
+        {"texte": "Demain est le premier vendredi : ce soir, l’heure sainte.", "source": "Votre livret, p. 69 ; révélation privée : sainte Marguerite-Marie ; la veille du premier vendredi : votre programme"}
+      ],
       "annote": "prog:devotion-jeudi"
     },
     "sept-vendredis-des-douleurs": {
+      "pourquoi": [
+        {"texte": "{rang} des sept vendredis des Douleurs.", "source": "Votre livret, p. 72"}
+      ],
       "annote": "prog:devotion-vendredi"
     },
     "treize-vendredis-de-s-francois-de-paule": {
+      "pourquoi": [
+        {"texte": "{rang} des treize vendredis de saint François de Paule, en souvenir des treize ans qu’il vécut dans la solitude.", "source": "Votre livret, p. 72"}
+      ],
       "annote": "prog:devotion-vendredi"
     },
     "neuvaine-a-s-louis-marie-grignion-de-montfort-28-avr": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine à saint Louis-Marie de Montfort, avant le 28 avril.", "source": "Votre programme ; prière ancienne encore à trouver"}
+      ],
       "annote": "prog:priere-du-matin",
       "note": "prière ancienne à fournir"
     },
     "premier-vendredi-du-mois": {
+      "pourquoi": [
+        {"rangs": [1, 9], "texte": "{rang} des neuf premiers vendredis, selon la demande faite à sainte Marguerite-Marie.", "source": "Votre livret, p. 69 ; révélation privée : sainte Marguerite-Marie"},
+        {"texte": "Premier vendredi du mois, en l’honneur du Sacré-Cœur.", "source": "Votre livret, p. 69"}
+      ],
       "moment": "journee",
       "ordre": 66,
       "sections": [
@@ -2790,6 +3118,9 @@
       ]
     },
     "treize-mardis-de-s-antoine": {
+      "pourquoi": [
+        {"texte": "{rang} des treize mardis de saint Antoine.", "source": "Votre livret, p. 37 et 68"}
+      ],
       "moment": "journee",
       "ordre": 71,
       "sections": [
@@ -2802,6 +3133,9 @@
       ]
     },
     "quinze-mardis-de-s-dominique": {
+      "pourquoi": [
+        {"texte": "{rang} des quinze mardis de saint Dominique.", "source": "Votre livret, p. 38 et 68"}
+      ],
       "moment": "journee",
       "ordre": 71,
       "sections": [
@@ -2814,6 +3148,9 @@
       ]
     },
     "sept-dimanches-de-s-joseph": {
+      "pourquoi": [
+        {"texte": "{rang} des sept dimanches de saint Joseph.", "source": "Votre livret, p. 64"}
+      ],
       "moment": "journee",
       "ordre": 75,
       "sections": [
@@ -2826,6 +3163,9 @@
       ]
     },
     "six-dimanches-de-s-thomas-d-aquin": {
+      "pourquoi": [
+        {"texte": "{rang} des six dimanches de saint Thomas d’Aquin.", "source": "Votre livret, p. 64"}
+      ],
       "moment": "journee",
       "ordre": 75,
       "sections": [
@@ -2835,6 +3175,9 @@
       ]
     },
     "dix-dimanches-de-s-ignace": {
+      "pourquoi": [
+        {"texte": "{rang} des dix dimanches de saint Ignace.", "source": "Votre livret, p. 66"}
+      ],
       "moment": "journee",
       "ordre": 75,
       "sections": [
@@ -2844,6 +3187,9 @@
       ]
     },
     "six-dimanches-de-s-louis-de-gonzague": {
+      "pourquoi": [
+        {"texte": "{rang} des six dimanches de saint Louis de Gonzague.", "source": "Votre livret, p. 63"}
+      ],
       "moment": "journee",
       "ordre": 75,
       "sections": [
@@ -2853,6 +3199,9 @@
       ]
     },
     "sept-dimanches-de-l-immaculee-conception": {
+      "pourquoi": [
+        {"texte": "{rang} des sept dimanches de l’Immaculée Conception.", "source": "Votre livret, p. 65"}
+      ],
       "moment": "journee",
       "ordre": 75,
       "sections": [
@@ -2862,6 +3211,9 @@
       ]
     },
     "cinq-dimanches-des-stigmates-de-s-francois": {
+      "pourquoi": [
+        {"texte": "{rang} des cinq dimanches des Stigmates de saint François.", "source": "Votre livret, p. 62"}
+      ],
       "moment": "journee",
       "ordre": 75,
       "sections": [
@@ -2871,6 +3223,9 @@
       ]
     },
     "neuvaine-a-l-immaculee-conception": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine de l’Immaculée Conception, avant la fête du 8 décembre.", "source": "Livre ancien : Weber, 1899, p. 360-372"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -2903,6 +3258,9 @@
       ]
     },
     "neuvaine-de-noel": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine de Noël.", "source": "Livre ancien : saint Alphonse, traduit par Tournois, 1897, t. I, p. 56-83"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -2917,6 +3275,9 @@
       ]
     },
     "neuvaine-au-sacre-c-ur": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine au Sacré-Cœur, avant sa fête.", "source": "Livre ancien : saint Alphonse, traduit par Riche, 1884"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -2931,6 +3292,9 @@
       ]
     },
     "neuvaine-de-l-assomption": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine de l’Assomption, avant la fête du 15 août.", "source": "Livre ancien : Recueil de neuvaines, Lévis, 1886, p. 42-60"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -2951,6 +3315,9 @@
       ]
     },
     "neuvaine-de-la-nativite-de-notre-dame": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine de la Nativité de Notre-Dame, avant la fête du 8 septembre.", "source": "Livre ancien : Recueil de neuvaines, Lévis, 1886, p. 28-33"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -2960,6 +3327,9 @@
       ]
     },
     "neuvaine-de-la-toussaint": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine de la Toussaint : les litanies des saints.", "source": "Litanies : Paroissien romain ; la neuvaine : votre programme"}
+      ],
       "moment": "soir",
       "ordre": 81,
       "sections": [
@@ -2969,6 +3339,9 @@
       ]
     },
     "neuvaine-a-s-michel": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine à saint Michel, avant sa fête du 29 septembre.", "source": "Chapelet : votre livret, p. 28 ; la neuvaine : votre programme"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -2978,6 +3351,9 @@
       ]
     },
     "neuvaine-a-s-gabriel": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine à saint Gabriel, avant le 24 mars, son jour au calendrier.", "source": "Votre livret, p. 19"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -2987,6 +3363,11 @@
       ]
     },
     "priere-a-s-gabriel": {
+      "pourquoi": [
+        {"quand": {"office": "Gabriel"}, "texte": "Aujourd’hui, l’Église fête saint Gabriel archange.", "source": "Calendrier romain de 1954 ; votre livret, p. 19"},
+        {"texte": "Le 24 mars est le jour de saint Gabriel archange ; cette année, l’office du jour est : {office}.", "source": "Calendrier romain de 1954 ; votre livret, p. 19"},
+        {"texte": "Le 24 mars est le jour de saint Gabriel archange.", "source": "Votre livret, p. 19"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -2996,6 +3377,9 @@
       ]
     },
     "neuvaine-a-s-joseph": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine à saint Joseph : ses sept Douleurs et Allégresses.", "source": "Prière : votre livret, p. 34 ; les années paires : votre choix"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -3005,6 +3389,10 @@
       ]
     },
     "douleurs-et-allegresses-de-s-joseph-hymne-te-joseph-celebren": {
+      "pourquoi": [
+        {"quand": {"office": "^S\\. Joseph"}, "texte": "Aujourd’hui, l’Église fête saint Joseph.", "source": "Calendrier romain de 1954 ; votre livret, p. 34 et 60"},
+        {"texte": "Le 19 mars est le jour de saint Joseph.", "source": "Votre livret, p. 34 et 60"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -3017,6 +3405,10 @@
       ]
     },
     "les-sept-douleurs-de-marie": {
+      "pourquoi": [
+        {"quand": {"office": "Sept Douleurs"}, "texte": "Aujourd’hui, l’Église fête les sept Douleurs de la sainte Vierge.", "source": "Calendrier romain de 1954 ; votre livret, p. 32"},
+        {"texte": "Le 15 septembre est le jour des sept Douleurs de la sainte Vierge.", "source": "Votre livret, p. 32"}
+      ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
@@ -3026,6 +3418,9 @@
       ]
     },
     "neuvaine-au-saint-esprit-avant-la-pentecote": {
+      "pourquoi": [
+        {"texte": "{rang} jour de la neuvaine au Saint-Esprit, avant la Pentecôte.", "source": "Veni Creator : votre livret, p. 56 ; la neuvaine : votre programme"}
+      ],
       "moment": "matin",
       "ordre": 16,
       "sections": [
@@ -3035,6 +3430,9 @@
       ]
     },
     "veni-creator": {
+      "pourquoi": [
+        {"texte": "C’est la Pentecôte : l’hymne au Saint-Esprit.", "source": "Votre livret, p. 56"}
+      ],
       "moment": "matin",
       "ordre": 16,
       "sections": [
@@ -3044,6 +3442,12 @@
       ]
     },
     "preparation-a-la-consecration-de-montfort": {
+      "pourquoi": [
+        {"rangs": [1, 12], "texte": "{rang} des trente-trois jours de préparation à la consécration : les douze jours préliminaires.", "source": "Livre ancien : saint Louis-Marie de Montfort ; votre livret, p. 11"},
+        {"rangs": [13, 19], "texte": "{rang} des trente-trois jours de préparation à la consécration : première semaine.", "source": "Livre ancien : saint Louis-Marie de Montfort ; votre livret, p. 11"},
+        {"rangs": [20, 26], "texte": "{rang} des trente-trois jours de préparation à la consécration : seconde semaine.", "source": "Livre ancien : saint Louis-Marie de Montfort ; votre livret, p. 11"},
+        {"rangs": [27, 33], "texte": "{rang} des trente-trois jours de préparation à la consécration : troisième semaine.", "source": "Livre ancien : saint Louis-Marie de Montfort ; votre livret, p. 11"}
+      ],
       "moment": "matin",
       "ordre": 17,
       "sections": [
@@ -3078,6 +3482,9 @@
       ]
     },
     "consecration-a-jesus-par-marie-renouvellement": {
+      "pourquoi": [
+        {"texte": "Au terme de votre préparation, vous renouvelez votre consécration.", "source": "Livre ancien : saint Louis-Marie de Montfort ; votre livret, p. 11"}
+      ],
       "moment": "matin",
       "ordre": 17,
       "sections": [

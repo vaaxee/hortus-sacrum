@@ -3,6 +3,7 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { rendre } from '#lib/markup.ts';
 	import {
 		articleDuJour,
@@ -91,6 +92,7 @@
 					>{/if}
 			</p>
 		{/if}
+		{#if estDuJour}<Pourquoi id="lec:doctrine" {date} />{/if}
 		<Ornement nom="fleuron" />
 	</div>
 

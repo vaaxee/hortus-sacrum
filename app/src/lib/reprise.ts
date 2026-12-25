@@ -12,7 +12,7 @@ export interface Place {
 	/** Section de la page (attribut `data-section`), et rang du paragraphe dans la section (−1 : la section entière). */
 	section: string;
 	bloc: number;
-	/** Part du paragraphe déjà lue, de 0 à 1. */
+	/** Part du paragraphe déjà lue, de 0 à 1 ; un peu plus quand on s'est arrêté dans le blanc qui le suit. */
 	part: number;
 	/** Titre sous lequel on s'est arrêté, tel que la page l'affiche. */
 	nom: string;

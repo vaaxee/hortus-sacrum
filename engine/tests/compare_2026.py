@@ -2,6 +2,7 @@
 
 Écarts connus et acceptés (corrections du nouveau moteur) : voir KNOWN et DECIDES.
 """
+import datetime as dt
 import json
 import sys
 from pathlib import Path
@@ -26,6 +27,17 @@ KNOWN = {("2027-02-22", "office"), ("2027-02-22", "notice_martyrologe"),
 # 25 décembre 2026, docs/cahier/DECISIONS_ET_LIMITES.md, « Occurrences rares ») ; le papier ne le faisait pas.
 DECIDES = {("2027-01-23", "commemoraisons"): ["S. Raymond de Peñafort, Confesseur", "Ste Émérentienne, Vierge et Martyre"]}
 
+# Sept samedis de la Merci : reculés d'une semaine pour finir le 18 septembre, samedi qui précède la fête (décision de
+# l'utilisateur du 25 décembre 2026) ; le papier les finissait le 11, le 18 étant le premier des douze samedis.
+MERCI = "Sept samedis de N.-D. de la Merci"
+
+
+def merci_reculee(ref):
+    """Le papier, avec la seule série de la Merci une semaine plus tard ; le reste est comparé tel quel."""
+    serie = {(dt.date.fromisoformat(r["date"]) + dt.timedelta(7)).isoformat(): [x for x in r["devotions"] if x["libelle"].startswith(MERCI)]
+             for r in ref}
+    return {r["date"]: [x for x in r["devotions"] if not x["libelle"].startswith(MERCI)] + serie.get(r["date"], []) for r in ref}
+
 
 def introit_ok(ref, new):
     """Incipits complétés (un seul mot auparavant) ou ajoutés là où l'ancien moteur n'en trouvait pas."""
@@ -42,6 +54,7 @@ def main():
     new = build.build_year(2026)
     assert len(new) == len(REF), (len(new), len(REF))
     bad = 0
+    devotions = merci_reculee(REF)
     for r, n in zip(REF, new):
         for k in FIELDS:
             if k == "introit_incipit" and introit_ok(r[k], n[k]):
@@ -51,9 +64,9 @@ def main():
             if r[k] != n[k] and (r["date"], k) not in KNOWN:
                 bad += 1
                 print(r["date"], k, "| réf :", r[k], "| nouveau :", n[k])
-        if sorted(map(json.dumps, r["devotions"])) != sorted(map(json.dumps, strip_dev(n["devotions"]))):
+        if sorted(map(json.dumps, devotions[r["date"]])) != sorted(map(json.dumps, strip_dev(n["devotions"]))):
             bad += 1
-            print(r["date"], "devotions | réf :", r["devotions"], "| nouveau :", strip_dev(n["devotions"]))
+            print(r["date"], "devotions | réf :", devotions[r["date"]], "| nouveau :", strip_dev(n["devotions"]))
         if [(m["cle"], m["texte"]) for m in r["martyrologe"]] != [(m["cle"], m["texte"]) for m in n["martyrologe"]]:
             bad += 1
             print(r["date"], "martyrologe diffère")

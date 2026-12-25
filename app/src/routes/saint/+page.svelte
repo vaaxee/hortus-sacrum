@@ -5,6 +5,7 @@
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, illustrationDuSaint, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { rendre, rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
@@ -72,6 +73,7 @@
 				<h1>{jour.office}</h1>
 				<p class="usage"><em>{jour.rang}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em></p>
 			{/if}
+			<Pourquoi id="lec:saint" {date} />
 			<Ornement nom="fleuron" />
 			<Illustration {oeuvre} taille="14rem" attendre={false} livre />
 		</header>
@@ -127,6 +129,7 @@
 			<section class="page gertrude" aria-label="Prière de sainte Gertrude au saint du jour">
 				<article class="texte">
 					<p class="pc rub centre">{texteGertrude.titre}</p>
+					<Pourquoi id="prog:gertrude-saint-du-jour" {date} />
 					<div class="lecture">{@html rendreLecture(avecLeNom(texteGertrude.corps, priere.nom))}</div>
 				</article>
 				<aside class="marge" aria-label="Source">
