@@ -12,6 +12,14 @@ Références (texte latin dans vendor/do, web/www/horas/Help/Rubrics) :
   « 12-09=12-09-da;;DA » ; Sancti/12-09-da renvoie à Sancti/12-09bmv.
 - 30 décembre libre : l'octave de Noël est privilégiée, on y fait l'office ou la commémoraison chaque jour
   (*Additiones*, tit. III, n. 2). Tempora/Nat30, « Diei VI infra Octavam Nativitatis », semi-double, messe Puer natus.
+- Petit dimanche et fête de 1re ou 2e classe, ou fête du Seigneur à neuf leçons : office de la fête, commémoraison du
+  dimanche (*Additiones*, tit. IV, n. 2 ; *Notanda*, n. 10).
+- Dimanche après l'Épiphanie sans place avant la Septuagésime : anticipé au samedi (Rubriques générales, tit. IV, n. 5).
+  Tables DO d'une année bissextile : janvier et février suivent la table de Pâques du lendemain (Directorium.pm).
+- Commémoraisons sous les doubles de 1re et 2e classe et le jour des défunts : *Additiones*, tit. VII, n. 1 à 3 et 5.
+- Vigile un jour de fête solennelle : aucune commémoraison, sauf celle de l'Épiphanie (Rubriques générales, tit. VI, n. 2).
+- Samedi libre : office de la Sainte Vierge ; « de Festo autem Simplici, in Sabbato occurrente, fit tantum
+  commemoratio » (Rubriques générales, tit. VIII, n. 1).
 """
 import datetime as dt
 import sys
@@ -72,7 +80,79 @@ class Occurrences(unittest.TestCase):
         self.attendu("2031-11-02", office="22e dimanche après la Pentecôte",
                      commemoraisons=["Deuxième jour dans l’octave de la Toussaint"])
         self.attendu("2031-11-03", office="Commémoraison de tous les fidèles défunts", couleur="noir",
-                     commemoraisons=["Troisième jour dans l’octave de la Toussaint"])
+                     commemoraisons=[])      # défunts : « nulla fit Commemoratio » (Additiones, tit. VII, n. 3)
+
+    def test_fete_qui_l_emporte_sur_un_petit_dimanche(self):
+        self.attendu("2029-11-18", office="Dédicace des Basiliques des Ss. Pierre et Paul", rang="dbl maj.",
+                     couleur="blanc", est_fete_sanctorale=True, fichier_divinum_officium="Sancti/11-18",
+                     commemoraisons=["6e dimanche après l’Épiphanie (repris après la Pentecôte)"])
+        self.attendu("2031-08-10", office="S. Laurent, Martyr", rang="2e cl.", couleur="rouge",
+                     commemoraisons=["10e dimanche après la Pentecôte"])
+        self.attendu("2031-09-14", office="Exaltation de la Sainte Croix", rang="dbl maj.", couleur="rouge",
+                     commemoraisons=["15e dimanche après la Pentecôte"])
+        self.attendu("2031-11-09", office="Dédicace de l’Archibasilique du Très-Saint-Sauveur",
+                     couleur="blanc", commemoraisons=["23e dimanche après la Pentecôte", "S. Théodore, Martyr"])
+
+    def test_double_majeur_ordinaire_un_dimanche(self):
+        """Un double majeur qui n'est pas une fête du Seigneur cède au dimanche, même petit."""
+        self.attendu("2027-08-01", office="11e dimanche après la Pentecôte",
+                     commemoraisons=["S. Pierre aux Liens", "Ss. Macchabées, Martyrs"])
+
+    def test_dimanche_anticipe_annee_bissextile(self):
+        self.attendu("2028-02-12", office="6e dimanche après l’Épiphanie (anticipé au samedi)", rang="dim.",
+                     couleur="vert", est_fete_sanctorale=False, fichier_divinum_officium="Tempora/Epi6-0")
+
+    def test_dimanches_de_noel_et_de_l_epiphanie(self):
+        noel = "Dimanche dans l’octave de Noël"
+        self.attendu("2028-12-24", office="Vigile de la Nativité de Notre-Seigneur",
+                     commemoraisons=["4e dimanche de l’Avent"])
+        self.attendu("2026-12-24", commemoraisons=[])
+        self.attendu("2028-12-31", office=noel, commemoraisons=["S. Sylvestre, Pape et Confesseur", "Octave de Noël"])
+        self.attendu("2030-12-29", office=noel, commemoraisons=["S. Thomas, Évêque et Martyr", "Octave de Noël"])
+        self.attendu("2031-01-05", office="Très Saint Nom de Jésus",
+                     commemoraisons=["Vigile de l’Épiphanie", "S. Télesphore, Pape et Martyr"])
+        famille = "Sainte Famille de Jésus, Marie et Joseph"
+        self.attendu("2029-01-07", office=famille, commemoraisons=["2e jour dans l’octave de l’Épiphanie"])
+        self.attendu("2030-01-12", office=famille, commemoraisons=["7e jour dans l’octave de l’Épiphanie"])
+        self.attendu("2030-01-13", office="Octave de l’Épiphanie (Baptême du Seigneur)", commemoraisons=[])
+
+    def test_rien_d_une_octave_commune_sous_une_fete_de_1re_ou_2e_classe(self):
+        self.attendu("2026-04-25", office="S. Marc, Évangéliste", commemoraisons=[])
+        self.attendu("2028-05-04", office="Invention de la Sainte Croix", commemoraisons=["Ste Monique, Veuve"])
+        self.attendu("2031-05-01", office="Ss. Philippe et Jacques, Apôtres", commemoraisons=[])
+        self.assertNotIn("Quatrième jour dans l’octave de S. Joseph", self.jours["2031-05-03"]["commemoraisons"])
+        # le jour dans l'octave du Saint-Sacrement est un semi-double, non une fête : il n'exclut rien
+        self.attendu("2030-06-26", office="Dans l’octave du Saint-Sacrement",
+                     commemoraisons=["Ss. Jean et Paul, Martyrs", "3e jour dans l’octave de S. Jean-Baptiste"])
+        # l'octave du Sacré-Cœur est privilégiée : elle se commémore
+        self.attendu("2027-06-05", commemoraisons=["Dans l’octave du Sacré-Cœur", "S. Boniface, Évêque et Martyr"])
+
+    def test_rien_d_une_vigile_sous_une_fete_de_1re_classe(self):
+        self.attendu("2028-06-23", office="Sacré-Cœur de Jésus", commemoraisons=[])
+        self.attendu("2030-06-28", office="Sacré-Cœur de Jésus", commemoraisons=["S. Irénée, Évêque et Martyr"])
+
+    def test_samedi_libre_avec_un_saint_de_rite_simple(self):
+        attendus = {
+            "2026-02-14": "S. Valentin", "2026-06-20": "S. Silvère", "2026-07-11": "S. Pie", "2026-09-26": "S. Cyprien",
+            "2028-08-26": "S. Zéphyrin", "2028-10-21": "S. Hilarion", "2029-02-03": "S. Blaise",
+            "2029-07-21": "Ste Praxède", "2029-08-11": "S. Tiburce", "2029-09-01": "S. Gilles",
+            "2030-01-19": "Ss. Marius", "2030-07-27": "S. Pantaléon", "2030-10-05": "S. Placide",
+            "2031-02-15": "Ss. Faustin", "2031-10-25": "Ss. Chrysanthe"}
+        vus = {}
+        for d, j in self.jours.items():
+            if j["office"] == liturgy.SATBVM:
+                self.assertEqual((j["jour"], j["rang"], j["couleur"], j["est_fete_sanctorale"], j["introit_incipit"]),
+                                 ("samedi", "simple", "blanc", False, "Salve, sancta Parens"), d)
+                if j["commemoraisons"]:
+                    vus[d] = j["commemoraisons"]
+        self.assertEqual(set(vus), set(attendus))
+        for d, saint in attendus.items():
+            self.assertTrue(vus[d][0].startswith(saint), (d, vus[d]))
+
+    def test_samedi_d_octave_simple(self):
+        """L'octave simple l'emporte sur l'office du samedi (Tabellæ)."""
+        self.attendu("2026-01-03", office="Octave de saint Jean, Apôtre et Évangéliste")
+        self.attendu("2027-09-11", office="Samedi dans l’octave de la Nativité de la Sainte Vierge")
 
     def test_aucun_nom_de_fichier_affiche(self):
         for d, j in self.jours.items():

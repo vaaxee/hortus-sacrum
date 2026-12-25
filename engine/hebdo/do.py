@@ -175,6 +175,11 @@ def rank_text(path: str) -> str:
     return r[0] if r else ""
 
 
+def fete_du_seigneur(path: str) -> bool:
+    """Fête du Seigneur (« Festum Domini » dans [Rule]), qui l'emporte sur un petit dimanche."""
+    return any("Festum Domini" in l for l in (section("horas", "Latin", path, "Rule") if path else None) or [])
+
+
 def title(path: str) -> tuple[str | None, str | None]:
     fr = first("horas", "Francais", path, "Officium")
     la = first("horas", "Latin", path, "Officium")
