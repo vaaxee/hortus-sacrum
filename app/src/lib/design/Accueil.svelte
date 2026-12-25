@@ -67,7 +67,10 @@
 		}
 		voir.observe(feuille, { childList: true, subtree: true });
 		guetter();
+		const ecran = feuille.parentElement!;
+		ecran.addEventListener('pointerdown', finir);
 		return () => {
+			ecran.removeEventListener('pointerdown', finir);
 			clearTimeout(tard);
 			voir.disconnect();
 		};
@@ -91,15 +94,7 @@
 	const allumes = $derived(Math.min(3, Math.floor(avancement * 3 + 0.0001)));
 </script>
 
-<!-- svelte-ignore a11y_no_static_element_interactions -->
-<div
-	class="accueil"
-	class:leve={lever !== 'fini'}
-	class:attend={lever === 'attend'}
-	role="dialog"
-	aria-label="Accueil"
-	onpointerdown={finir}
->
+<div class="accueil" class:leve={lever !== 'fini'} class:attend={lever === 'attend'} role="dialog" aria-label="Accueil">
 	<div class="feuille" bind:this={feuille}>
 		<!-- cadre : frises en haut et en bas, quarts de rosace aux angles -->
 		<div class="frise haut" aria-hidden="true"><Ornement nom="grecque" /></div>
