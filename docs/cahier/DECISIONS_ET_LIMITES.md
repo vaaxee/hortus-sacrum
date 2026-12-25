@@ -40,6 +40,11 @@
 - **Montfort** : préparation du 3 mars au 4 avril, consécration le 5 avril.
 - **Neuvaine à S. Louis-Marie de Montfort** (19-27 avril) : sa fête du 28 avril n’est pas au calendrier universel de 1954. Elle est mentionnée sans être inscrite comme office du jour.
 
+## Introït du jour
+
+- **Vendredi saint et Samedi saint n’ont pas d’Introït** : la fonction du Missel d’avant 1955 commence sans lui. DO donne ces deux jours d’un seul tenant (« Full text »). Le moteur leur prêtait par défaut l’Introït du dimanche des Rameaux, comme à une férie ordinaire ; `sans_introit` (`engine/hebdo/enrich.py`) l’empêche. L’app montre alors la station seule.
+- Une **férie sans messe propre** garde l’Introït de son dimanche : c’est la règle, et non un défaut. Les six années (2025-2031) ont été relues : aucun autre jour n’était atteint.
+
 ## Notices et stations du calendrier papier
 
 - **Notices** : extraites du *Martyrologe romain* (traduction française de DO), parfois abrégées à la phrase (« […] »). Elles ne sont données que pour les fêtes de 1re et 2e classe et les doubles majeurs, quand la correspondance est sûre. On n’en a pas trouvé pour certaines fêtes de mystère : Christ-Roi, octaves, Reine.

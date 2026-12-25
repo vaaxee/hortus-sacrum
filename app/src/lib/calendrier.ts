@@ -43,10 +43,18 @@ export function iso(d: Date): string {
 	return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
+/**
+ * Années liturgiques (année de l'Avent) à lire pour une date, la bonne d'abord : le premier dimanche de l'Avent tombe du
+ * 27 novembre au 3 décembre. Chaque fichier pèse 1,8 Mo ; l'autre année ne sert que si la première n'a pas le jour.
+ */
+export function anneesPossibles(date: string): number[] {
+	const y = Number(date.slice(0, 4));
+	return date.slice(5) > '12-03' ? [y, y - 1] : [y - 1, y];
+}
+
 /** Le jour liturgique d'une date (AAAA-MM-JJ), ou undefined si l'année n'est pas générée. */
 export async function jourDu(date: string, fetchFn: typeof fetch = fetch): Promise<Jour | undefined> {
-	const y = Number(date.slice(0, 4));
-	for (const a of [y - 1, y]) {
+	for (const a of anneesPossibles(date)) {
 		const trouve = (await annee(a, fetchFn))?.find((j) => j.date === date);
 		if (trouve) return trouve;
 	}
@@ -56,7 +64,8 @@ export async function jourDu(date: string, fetchFn: typeof fetch = fetch): Promi
 export async function moisDu(an: number, mois: number, fetchFn: typeof fetch = fetch): Promise<Jour[]> {
 	const prefixe = `${an}-${String(mois).padStart(2, '0')}-`;
 	const out: Jour[] = [];
-	for (const a of [an - 1, an]) {
+	// de janvier à octobre, un mois est tout entier dans l'année liturgique commencée à l'Avent précédent
+	for (const a of mois <= 10 ? [an - 1] : [an - 1, an]) {
 		for (const j of (await annee(a, fetchFn)) ?? []) if (j.date.startsWith(prefixe)) out.push(j);
 	}
 	return out;

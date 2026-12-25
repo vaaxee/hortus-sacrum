@@ -33,13 +33,17 @@ Demande de l'utilisateur : « ce serait bien d'avoir plus d'illustrations, sur l
 3. sinon `semaine`, avec les mêmes dévotions que `cycles.json`.
 
 `mois` et `pages` donnent les sujets propres à un mois ou à une pratique ; le chapelet suit les mystères du jour. Quand un sujet a
-plusieurs œuvres, elles passent à tour de rôle selon la date : même date, même image. Les différentes pages d'un même jour sont
-décalées, pour ne pas montrer la même.
+plusieurs œuvres, elles passent à tour de rôle selon la date : même date, même image.
+
+**Un même jour, chaque écran a la sienne** (audit du 24 déc., M5) : `oeuvresDuJour()` range les œuvres de la fête, puis, quand
+elle n'en a pas assez, celles du temps et de la dévotion du jour de la semaine ; Aujourd'hui, matin, soir, communion, accueil, méditation
+et communion spirituelle y prennent chacun leur rang. Les pratiques qui ont leurs sujets propres évitent ces œuvres-là quand elles ont le
+choix. Testé sur toutes les années.
 
 | Écran | Image |
 |---|---|
 | Écran d'accueil | celle du jour ; Velázquez reste au choix dans Profil › Apparence (sa « gravure à l'or », en deux tons, est retirée : qui l'avait choisie retrouve l'œuvre du jour) |
-| Aujourd'hui | le jour, dans l'arche |
+| Aujourd'hui | le jour, remplissant l'arche (`ARCHE_DU_JOUR_2026-12-24.md`) ; en vignettes, l'œuvre des deux cartes |
 | Pratique | ses sujets propres, sinon le jour |
 | Méditation | le mois si le livre du mois est lu, sinon le jour |
 | Saint | le saint ou la fête, sinon aucune |
@@ -50,7 +54,21 @@ décalées, pour ne pas montrer la même.
 
 `Illustration.svelte` : niche en plein cintre à filet d'or (cadre droit pour une œuvre en largeur), dans ses couleurs, de jour comme de nuit. Masquées en mode église et à l'impression ; si le fichier manque, la niche disparaît.
 
+**Deux tailles** (audit, G4) : 560 de large (`static/illustrations/`), et 1200 de large au plus (`static/oeuvres/`, 45 Mo), prise par
+`srcset` là où l'image est grande : accueil, vantaux des cartes, plein écran. Rien n'est agrandi : 22 œuvres, dont
+le musée ne donne pas plus, restent sous 1000 de large (la plus petite, `innocents-flandre`, 607). Le rognage est le même, vérifié par le rapport des côtés.
+
+**Pendant le chargement** (audit, M2) : la teinte moyenne de l'œuvre (`fond`) emplit la niche ; en grand, la petite image attend dessous.
+
+**Cadrage** : `centre` (en %) dit quel point garder quand l'image est recadrée ; réglé à l'œil, œuvre par œuvre, sur des planches.
+
+**Contempler** : toucher une image l'ouvre en plein écran (`Contempler.svelte`), entière, agrandie si on la touche encore, avec titre,
+auteur, date, musée et lien vers la notice. Le bouton retour du téléphone, Échap et « Fermer » la referment.
+
 ## Hors ligne
+
+Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent
+(4 s), le service worker donne la petite à la place. Ce qui suit vaut pour les petites.
 
 13 Mo, hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
 refaite doit donc **changer de nom** (`id`), sinon les appareils gardent l'ancienne. Celles qui ne sont plus livrées sont effacées
@@ -59,8 +77,8 @@ de l'appareil au téléchargement suivant.
 ## Ajouter une œuvre
 
 Une entrée dans `oeuvres` (notice, `fichier`, `recadrage` en % : gauche, haut, droite, bas), puis
-`python engine/illustrations/construire.py`, qui télécharge, recadre, réduit, et écrit les dimensions et la
-mesure de la couleur. Les serveurs de Washington et du Getty donnent directement le détail voulu (`pct:` dans `fichier`).
+`python engine/illustrations/construire.py`, qui télécharge, recadre, réduit dans les deux tailles, et écrit les dimensions, la
+teinte moyenne et la mesure de la couleur. Les serveurs de Washington et du Getty donnent directement le détail voulu (`pct:` dans `fichier`).
 
 ## Manques
 

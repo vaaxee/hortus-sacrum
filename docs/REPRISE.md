@@ -24,6 +24,10 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 ## Architecture en bref
 
 - SvelteKit (Svelte 5 runes, adapter-static) dans `app/`, Dexie local-first, imports `#lib/*`.
+- **Recherche des prières** (24 déc., branche `claude/recherche`) : `app/src/lib/recherche.ts` (module pur). Accents, ligatures,
+  apostrophes et tirets ne comptent pas ; chaque mot saisi est un début de mot ; une seule liste : titre, puis auteur,
+  ouvrage ou partie, puis texte (avec un extrait recopié tel quel). Recherche, filtres et place sont gardés au retour d'une
+  fiche (`sessionStorage`), pas en venant d'une autre page.
 - Données : `data/prieres/sources.json`, `data/recueils/` (hamon, chaignon, breviaire, mois-*, gueranger/index + vNN), `data/calendar/*.json` généré par `engine/hebdo` (champ `tempora`).
 - Reprendre une lecture (`app/src/lib/reprise.ts`, `ligne-lue.ts`) : la page d'une pratique garde la place par section et
   paragraphe (`localStorage`, sur l'appareil seulement), propose « Reprendre à : … » en tête, s'y remet d'elle-même après un
@@ -31,6 +35,14 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   recharge jamais pendant une saisie. Le mode église garde la ligne lue, à une ligne près.
 - Livraison des textes aux appareils existants : étapes de migration dans `app/src/lib/seed.ts` (une méta par étape ; ne pas écraser ce que l'utilisateur a modifié, comparer `modifieLe === DEPART`).
 - Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire ; Guéranger = lecture).
+- **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
+  d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
+  `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
+- **Fluidité** (24 déc., branche `claude/fluidite`) : ce qui coûte ne se fait que si l'on en a besoin. Détail et mesures :
+  `docs/audits/FLUIDITE_2026-12-24.md`. À savoir avant de toucher à la livraison : `scripts/seed.mjs` écrit
+  `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
+  annonce un texte ou une révision que la base n'a pas reçus. Corriger un texte **sans monter sa `revision`** ne le livre
+  donc pas aux appareils déjà amorcés (c'était déjà la règle).
 - **Le jour courant** (24 déc., branche `claude/date-du-jour`) : une seule source, `app/src/lib/jour.svelte.ts` (règles pures dans
   `jour.ts`) ; ne plus écrire `iso(new Date())` dans une page, mais `dateDeLaPage()` ou `jourCourant.date`. La liste, les
   calendriers et les dévotions changent à minuit (heure locale) et au retour sur l'app. Une page où l'on prie ou lit
@@ -211,6 +223,11 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     **en couleur seulement** (décision du 24 déc. : ni gravure, ni image en deux tons ; branche `claude/illustrations-couleur`),
     choisies d'après la fête, le temps, le jour de la semaine ou la pratique :
     `docs/conception/ILLUSTRATIONS_2026-12-24.md`.
+    **Plus grandes et à contempler : fait (24 déc., branche `claude/grandes-oeuvres`)** : second jeu de 1200 px au plus
+    (`app/static/oeuvres/`, 45 Mo, gardé une fois vu, hors du téléchargement d'avance), une œuvre différente sur chaque écran du même
+    jour, plein écran au toucher.
+    **Arche à la couleur du jour, remplie par l'œuvre, cartes de communion dessous : fait (24 déc., branche `claude/arche-du-jour`)** :
+    `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`. Animations : à venir, dans un second temps.
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :

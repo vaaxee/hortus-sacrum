@@ -1,0 +1,42 @@
+import { describe, expect, it } from 'vitest';
+import { anneesPossibles, jourDu, moisDu } from './calendrier.ts';
+
+/** Un faux serveur : chaque année liturgique y a ses propres jours ; note les fichiers demandés. */
+function serveur(annees: Record<string, string[]>) {
+	const lus: string[] = [];
+	const f = (async (u: string) => {
+		const a = u.match(/(\d{4}-\d{4})\.json$/)![1];
+		lus.push(a);
+		return annees[a] ? { ok: true, json: async () => annees[a].map((date) => ({ date })) } : { ok: false };
+	}) as unknown as typeof fetch;
+	return { f, lus };
+}
+
+describe('jourDu : une seule année lue quand une suffit', () => {
+	it('commence par l’année liturgique probable', () => {
+		expect(anneesPossibles('2026-12-24')).toEqual([2026, 2025]);
+		expect(anneesPossibles('2027-01-01')).toEqual([2026, 2027]);
+		expect(anneesPossibles('2026-11-26')).toEqual([2025, 2026]);
+	});
+	// le cache est par année : chaque essai prend des années à lui
+	it('en décembre, ne lit pas l’année qui finit', async () => {
+		const { f, lus } = serveur({ '2101-2102': ['2101-12-24'] });
+		expect((await jourDu('2101-12-24', f))?.date).toBe('2101-12-24');
+		expect(lus).toEqual(['2101-2102']);
+	});
+	it('fin novembre et début décembre, passe à l’autre année si le jour n’est pas dans la première', async () => {
+		const { f, lus } = serveur({ '2110-2111': ['2111-11-28'], '2111-2112': ['2111-11-29', '2111-12-03'] });
+		expect((await jourDu('2111-11-28', f))?.date).toBe('2111-11-28');
+		expect((await jourDu('2111-12-03', f))?.date).toBe('2111-12-03');
+		expect(lus).toEqual(['2110-2111', '2111-2112']);
+	});
+	it('rend undefined hors des années générées', async () => {
+		expect(await jourDu('2121-12-24', serveur({}).f)).toBeUndefined();
+	});
+	it('moisDu : un mois d’octobre ne lit qu’une année, novembre les deux', async () => {
+		const { f, lus } = serveur({ '2130-2131': ['2131-10-01', '2131-11-27'], '2131-2132': ['2131-11-30'] });
+		expect(await moisDu(2131, 10, f)).toHaveLength(1);
+		expect(lus).toEqual(['2130-2131']);
+		expect(await moisDu(2131, 11, f)).toHaveLength(2);
+	});
+});
