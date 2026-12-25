@@ -15,7 +15,9 @@ def _vide(path: str) -> str | None:
         for l in do.missa("Latin", path, sec) or []:
             m = re.search(r"\b(?:vide|ex)\s+([A-Za-z0-9/\-]+)", l)
             if m:
-                t = m.group(1)
+                # DO écrit parfois « ex sancti/06-24 » : sans la majuscule, le fichier n'est trouvé que sur un disque qui
+                # ignore la casse (4e jour dans l'octave de S. Jean-Baptiste)
+                t = re.sub(r"^(sancti|tempora|commune)/", lambda x: x.group(0).capitalize(), m.group(1))
                 return t if "/" in t else "Commune/" + t
     return None
 
@@ -54,9 +56,17 @@ def incipit(path: str) -> str | None:
     return None
 
 
+def sans_introit(path: str) -> bool:
+    """Jours dont la fonction n'a pas d'Introït : Vendredi saint et Samedi saint. DO donne leur texte entier d'un seul
+    tenant (« Full text » dans [Rule]). Une férie ordinaire sans messe propre, elle, reprend l'Introït du dimanche."""
+    return "Full text" in (do.missa("Latin", path, "Rule") or [])
+
+
 def office_incipit(office_name: str, path: str) -> str | None:
     if office_name.startswith("Office de la Sainte Vierge"):
         return "Salve, sancta Parens"
+    if path and sans_introit(path):
+        return None
     inc = incipit(path) if path else None
     if not inc and path and path.startswith("Tempora/"):
         inc = incipit(path.rsplit("-", 1)[0] + "-0")
@@ -66,7 +76,7 @@ def office_incipit(office_name: str, path: str) -> str | None:
 def office_introit(office_name: str, path: str) -> dict | None:
     """Introït complet (latin, et français s'il existe dans DO), lignes brutes de DO :
     « !Ps 24:1 » = référence, « v. … » = antienne, « &Gloria » = Gloria Patri."""
-    if not path or office_name.startswith("Office de la Sainte Vierge"):
+    if not path or office_name.startswith("Office de la Sainte Vierge") or sans_introit(path):
         return None
     out = {}
     for cle, lang in (("la", "Latin"), ("fr", "Francais")):

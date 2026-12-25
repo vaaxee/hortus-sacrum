@@ -9,7 +9,7 @@ avec une formule qui tourne, liée aux intentions du tout.
 - Contenu : motifs du jour, fins de la communion, intentions personnelles, indulgences du jour.
 - Forme : une carte recto verso, avec des boutons sur chaque face pour ouvrir deux autres faces cachées (triptyque).
 - Animation : une image ancienne qui s'ouvre, puis les intentions paraissent l'une après l'autre.
-- Place : tous les jours, deux boutons sur Aujourd'hui, pour la date affichée. Prière différente chaque jour.
+- Place : tous les jours, deux boutons sur Aujourd'hui (depuis le 24 déc., juste sous l'arche, côte à côte, avec une vignette), pour la date affichée. Prière différente chaque jour.
 
 ## Structure
 

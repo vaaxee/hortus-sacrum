@@ -32,6 +32,17 @@ test('sans réseau, l’app s’ouvre et chaque onglet se lit', async ({ page, c
 		.toBeGreaterThan(619);
 
 	await context.setOffline(true);
+	// une illustration en grand, jamais vue : la petite, gardée d'avance, prend sa place
+	const secours = await page.evaluate(async () => {
+		const gardees = (await (await caches.open('hortus-donnees')).keys()).map((r) => new URL(r.url).pathname);
+		const nom = gardees
+			.filter((f) => f.startsWith('/illustrations/'))
+			.map((f) => f.split('/').pop()!)
+			.find((f) => !gardees.includes(`/oeuvres/${f}`));
+		const lire = async (d: string) => (await (await fetch(`/${d}/${nom}`)).blob()).size;
+		return [await lire('oeuvres'), await lire('illustrations')];
+	});
+	expect(secours[0]).toBe(secours[1]);
 	for (const chemin of ['/', '/prieres', '/devotions', '/calendrier', '/lecture']) {
 		await page.goto(chemin);
 		await expect(page.getByRole('link', { name: 'Prières' }).first()).toBeVisible();

@@ -5,13 +5,16 @@ import { describe, expect, it } from 'vitest';
 import type { Jour } from './calendrier.ts';
 import {
 	choisir,
+	illustrationDeLEcran,
 	illustrationDePage,
 	illustrationDuJour,
 	illustrationDuMois,
 	illustrationDuSaint,
+	oeuvresDuJour,
 	sujetsDeLaFete,
 	sujetsDuJour,
-	type DonneesIllustrations
+	type DonneesIllustrations,
+	type Ecran
 } from './illustrations.ts';
 
 const racine = join(import.meta.dirname, '..', '..', '..');
@@ -20,6 +23,7 @@ const d = lire<DonneesIllustrations>('programme', 'illustrations.json');
 const programme = lire<{ entrees: { id: string; page?: { sous_titre?: { valeurs?: string[] } } }[] }>('programme', 'programme.json');
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
 const fichiers = join(racine, 'app', 'static', 'illustrations');
+const grands = join(racine, 'app', 'static', 'oeuvres');
 
 describe('œuvres', () => {
 	it('chacune a son fichier, ses dimensions, son musée et sa notice ; aucun fichier orphelin', () => {
@@ -31,6 +35,22 @@ describe('œuvres', () => {
 		}
 		expect(new Set(d.oeuvres.map((o) => o.id)).size).toBe(d.oeuvres.length);
 		expect(readdirSync(fichiers).length).toBe(d.oeuvres.length);
+		expect(readdirSync(grands).length).toBe(d.oeuvres.length);
+	});
+	it('le grand fichier est la même image, jamais plus petite, et la teinte d’attente est une couleur', () => {
+		for (const o of d.oeuvres) {
+			expect(existsSync(join(grands, `${o.id}.webp`)), o.id).toBe(true);
+			expect(o.grand[0], o.id).toBeGreaterThanOrEqual(o.l);
+			expect(Math.abs(o.grand[0] / o.grand[1] / (o.l / o.h) - 1), o.id).toBeLessThan(0.01);
+			expect(o.fond, o.id).toMatch(/^#[0-9a-f]{6}$/);
+			for (const x of o.centre ?? []) expect(x >= 0 && x <= 100, o.id).toBe(true);
+		}
+	});
+	it('le cadrage est un point de l’image ; une œuvre très large garde sa niche dans l’arche', () => {
+		for (const o of d.oeuvres) {
+			for (const x of o.centre ?? []) expect(x >= 0 && x <= 100, o.id).toBe(true);
+			if (o.l > o.h * 1.5) expect(o.niche, o.id).toBe(true);
+		}
 	});
 	it('que des œuvres en couleur : ni gravure, ni grisaille', () => {
 		for (const o of d.oeuvres) {
@@ -114,9 +134,18 @@ describe('choix', () => {
 		);
 		expect(illustrationDePage(d, 'prog:priere-du-matin', undefined, j)?.sujets).toContain('nativite');
 	});
-	it('deux pages du même jour montrent deux images quand le sujet en a plusieurs', () => {
-		const j = du('2026-12-24');
-		expect(illustrationDuJour(d, j)).not.toBe(illustrationDuJour(d, j, 1));
+	it('le même jour, chaque écran montre une autre œuvre', () => {
+		const ecrans: Ecran[] = ['jour', 'accueil', 'matin', 'soir', 'communion', 'spirituelle', 'meditation'];
+		for (const j of jours) {
+			const n = Math.min(ecrans.length, oeuvresDuJour(d, j).length);
+			// quand un jour n'a pas sept œuvres, au moins Aujourd'hui, matin, soir et carte diffèrent
+			expect(n, `${j.date} ${j.office}`).toBeGreaterThanOrEqual(4);
+			const o = ecrans.map((e) => illustrationDeLEcran(d, e, j));
+			expect(new Set(o).size, `${j.date} ${j.office}`).toBe(n);
+			expect(o[0]).toBe(illustrationDuJour(d, j));
+			// le chapelet garde ses mystères, sans reprendre l'image d'un autre écran quand il a le choix
+			expect(illustrationDePage(d, 'prog:priere-du-matin', undefined, j)).toBe(o[2]);
+		}
 	});
 	it('chaque mois a son image', () => {
 		for (let m = 1; m <= 12; m++) expect(illustrationDuMois(d, 2027, m), String(m)).not.toBeNull();
