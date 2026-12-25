@@ -6,7 +6,7 @@
 	 * lumière monte dans l'arche, puis paraissent la fête et l'introït. Un toucher montre tout, et « Entrer au jardin » répond
 	 * dès le début ; la liste, dessous, n'attend rien. Ensuite, ce jour-là, l'écran paraît complet.
 	 */
-	import { onMount } from 'svelte';
+	import { onMount, untrack } from 'svelte';
 	import Ornement from './Ornement.svelte';
 	import Illustration from './Illustration.svelte';
 	import { credit, type Oeuvre } from '../illustrations.ts';
@@ -50,7 +50,7 @@
 			return false;
 		}
 	}
-	const seLeve = lever !== 'fini';
+	const seLeve = untrack(() => lever !== 'fini');
 	const finir = () => (lever = 'fini');
 	onMount(() => {
 		if (lever !== 'attend') return;
