@@ -50,6 +50,7 @@
 			return false;
 		}
 	}
+	const seLeve = lever !== 'fini';
 	const finir = () => (lever = 'fini');
 	onMount(() => {
 		if (lever !== 'attend') return;
@@ -94,7 +95,14 @@
 	const allumes = $derived(Math.min(3, Math.floor(avancement * 3 + 0.0001)));
 </script>
 
-<div class="accueil" class:leve={lever !== 'fini'} class:attend={lever === 'attend'} role="dialog" aria-label="Accueil">
+<div
+	class="accueil"
+	class:fondu={!seLeve}
+	class:leve={lever !== 'fini'}
+	class:attend={lever === 'attend'}
+	role="dialog"
+	aria-label="Accueil"
+>
 	<div class="feuille" bind:this={feuille}>
 		<!-- cadre : frises en haut et en bas, quarts de rosace aux angles -->
 		<div class="frise haut" aria-hidden="true"><Ornement nom="grecque" /></div>
@@ -152,12 +160,12 @@
 		z-index: 20;
 		overflow-y: auto;
 		background: var(--hs-fond);
+	}
+	/* les autres fois : un simple fondu */
+	.fondu {
 		animation: venir 900ms var(--hs-courbe);
 	}
 	/* le lever du jour : la feuille est là aussitôt, entière à sa place ; rien ne se déplace en paraissant */
-	.leve {
-		animation: none;
-	}
 	.leve .couleur {
 		animation: serrer 700ms var(--hs-courbe) both;
 	}
@@ -401,7 +409,7 @@
 		}
 	}
 	@media (prefers-reduced-motion: reduce) {
-		.accueil {
+		.fondu {
 			animation: none;
 		}
 	}

@@ -22,6 +22,8 @@ test('le jour se lève une fois, puis l’écran paraît complet', async ({ page
 	const accueil = await arrivee(page);
 	await expect(accueil).toHaveClass(/leve/);
 	await expect(accueil).not.toHaveClass(/leve/, { timeout: 10_000 });
+	// le lever fini, l'écran ne reparaît pas en fondu
+	expect(await accueil.evaluate((e) => e.getAnimations().length)).toBe(0);
 	await expect(accueil.locator('.fete')).toHaveText(/Vigile de la Nativité/i);
 	await expect(accueil.locator('.fete')).toHaveCSS('opacity', '1');
 	await expect(accueil.locator('.nuit')).toHaveCount(0);
