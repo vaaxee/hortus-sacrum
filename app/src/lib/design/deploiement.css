@@ -94,6 +94,53 @@
 		transform: translate(var(--ligne-x), var(--ligne-haut)) scale(0.22);
 	}
 }
+
+/* le jour qui tourne : 24 px dans le sens du temps, et le bandeau prend sa couleur sur place */
+:root:is([data-deploie='lendemain'], [data-deploie='veille']) {
+	--deploie: 280ms;
+	--pas: 24px;
+}
+:root[data-deploie='veille'] {
+	--pas: -24px;
+}
+:root:is([data-deploie='lendemain'], [data-deploie='veille']) .bandeau {
+	view-transition-name: bandeau;
+}
+:root[data-deploie]::view-transition-group(bandeau),
+:root[data-deploie]::view-transition-old(bandeau),
+:root[data-deploie]::view-transition-new(bandeau) {
+	animation-duration: var(--deploie);
+}
+:root:is([data-deploie='lendemain'], [data-deploie='veille'])::view-transition {
+	background: var(--hs-fond);
+}
+:root:is([data-deploie='lendemain'], [data-deploie='veille'])::view-transition-old(root) {
+	animation: jour-partir 120ms linear both;
+}
+:root:is([data-deploie='lendemain'], [data-deploie='veille'])::view-transition-new(root) {
+	animation: jour-venir var(--deploie) var(--hs-courbe) both;
+}
+@keyframes jour-partir {
+	to {
+		opacity: 0;
+	}
+}
+@keyframes jour-venir {
+	from {
+		opacity: 0;
+		transform: translateX(var(--pas));
+	}
+}
+
+/* le mode église : la page change de corps en fondu, et la ligne lue reste à sa hauteur (ModeEglise.svelte) */
+:root[data-cierge]::view-transition {
+	pointer-events: none;
+}
+:root[data-cierge]::view-transition-old(root),
+:root[data-cierge]::view-transition-new(root) {
+	animation-duration: 400ms;
+}
+
 @media (prefers-reduced-motion: reduce) {
 	::view-transition-group(*),
 	::view-transition-old(*),

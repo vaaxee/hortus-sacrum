@@ -193,6 +193,20 @@
 		volets[cote] = false;
 		requestAnimationFrame(() => retour[cote]?.focus({ preventScroll: true }));
 	}
+	/**
+	 * La carte se referme : les vantaux se rejoignent (600 ms), puis elle s'efface ; encore fermée, ou retournée, elle
+	 * s'efface seulement. Transition de sortie : elle vaut aussi pour le bouton retour du téléphone.
+	 */
+	function refermer(node: HTMLElement) {
+		if (matchMedia('(prefers-reduced-motion: reduce)').matches) return { duration: 0 };
+		const portes = ouvert && !verso;
+		// le composant ne se met plus à jour pendant sa sortie : la classe s'ôte à la main
+		if (portes) {
+			node.classList.add('se-ferme');
+			node.classList.remove('ouvert');
+		}
+		return { delay: portes ? 520 : 0, duration: 200, css: (t: number) => `opacity: ${t}` };
+	}
 	/** Échap : replie d'abord le volet, puis ferme la carte. */
 	function annuler(ev: Event) {
 		ev.preventDefault();
@@ -288,7 +302,14 @@
 	{/if}
 {/snippet}
 
-<dialog bind:this={dialogue} class="carte-communion {genre}" class:ouvert aria-label="Carte de {nom.toLowerCase()}" oncancel={annuler}>
+<dialog
+	bind:this={dialogue}
+	class="carte-communion {genre}"
+	class:ouvert
+	aria-label="Carte de {nom.toLowerCase()}"
+	oncancel={annuler}
+	out:refermer|global
+>
 	<div class="scene">
 		<header>
 			<p class="nom">{nom}</p>
@@ -908,6 +929,21 @@
 	}
 	.ouvert .vantail.droite {
 		transform: rotateY(112deg);
+	}
+	/* les vantaux reviennent plus vite qu'ils ne s'ouvrent ; le sceau ne reparaît pas */
+	:global(.carte-communion.se-ferme) {
+		--ouverture: 600ms;
+	}
+	:global(.se-ferme) .vantaux {
+		transition: none;
+	}
+	:global(.se-ferme) .vantail {
+		transition:
+			transform var(--ouverture) var(--hs-courbe),
+			opacity 200ms linear;
+	}
+	:global(.se-ferme) .ouvrir {
+		display: none;
 	}
 	.ouvrir {
 		position: absolute;
