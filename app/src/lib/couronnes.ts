@@ -6,7 +6,7 @@
  */
 import { MOIS_DEVOTION, NOMS_MOIS } from './calendrier.ts';
 import { LIVRES } from './livres-bible.ts';
-import { occurrences, versIso } from './pratiques.ts';
+import { etat, occurrences, versIso } from './pratiques.ts';
 import type { Coche, ElementListe, Fait, Pratique } from './types.ts';
 
 export type Genre = 'serie' | 'mois' | 'constance' | 'lecture';
@@ -307,8 +307,63 @@ export function couronnes(p: {
 	].sort((a, b) => b.date.localeCompare(a.date));
 }
 
+/** Une quête commencée et encore sans faute : la couronne qui attend. */
+export interface EnCours {
+	id: string;
+	genre: Genre;
+	titre: string;
+	quete: string;
+	fait: number;
+	total: number;
+}
+
+/** Quêtes en cours : séries sans jour manqué, mois commencé, Évangiles entamés. Un jour manqué l'efface. */
+export function quetesEnCours(p: Parameters<typeof couronnes>[0]): EnCours[] {
+	const out: EnCours[] = [];
+	const { aujourdhui } = p;
+	for (const pr of p.pratiques) {
+		if (pr.supprimeLe || pr.type === 'roue') continue;
+		const faits = new Set(p.faits.filter((f) => f.pratiqueId === pr.id).map((f) => f.date));
+		if (!faits.size) continue;
+		const e = etat(pr, aujourdhui, faits);
+		const passes = e.serie.filter((o) => o.date < aujourdhui);
+		if (e.phase !== 'en_cours' || e.faites === e.serie.length || passes.some((o) => !faits.has(o.date))) continue;
+		const m = SERIES.find((x) => x.re.test(pr.titre))!;
+		out.push({ id: pr.id, genre: 'serie', titre: m.titre, quete: pr.titre, fait: e.faites, total: e.serie.length });
+	}
+	const parLigne = joursCoches(p.coches);
+	const [an, mo, jour] = aujourdhui.split('-').map(Number);
+	for (const e of p.liste.filter((x) => x.titre?.startsWith('Dévotion du mois'))) {
+		const jours = parLigne.get(e.id);
+		const du = (j: number) => !!jours?.has(`${aujourdhui.slice(0, 7)}-${String(j).padStart(2, '0')}`);
+		let n = 0;
+		while (n < jour && du(n + 1)) n++;
+		if (n && n >= jour - 1)
+			out.push({
+				id: `mois:${e.id}`,
+				genre: 'mois',
+				titre: MOIS[mo][0],
+				quete: MOIS_DEVOTION[mo]?.nom ?? 'Dévotion du mois',
+				fait: n,
+				total: new Date(an, mo, 0).getDate()
+			});
+	}
+	for (const [abr, titre] of EVANGILES) {
+		const total = LIVRES[abr]?.chapitres ?? 0;
+		const fait = Array.from({ length: total }, (_, i) => parLigne.has(`lecture:${abr} ${i + 1}`)).filter(Boolean).length;
+		if (fait && fait < total) out.push({ id: `lecture:${abr}`, genre: 'lecture', titre, quete: LIVRES[abr].nom, fait, total });
+	}
+	return out.sort((a, b) => b.fait / b.total - a.fait / a.total);
+}
+
 /** Toutes les couronnes, d'après la base locale. */
 export async function couronnesDeLaBase(aujourdhui: string): Promise<Couronne[]> {
+	return couronnes(await donneesDeLaBase(aujourdhui));
+}
+export async function enCoursDeLaBase(aujourdhui: string): Promise<EnCours[]> {
+	return quetesEnCours(await donneesDeLaBase(aujourdhui));
+}
+async function donneesDeLaBase(aujourdhui: string): Promise<Parameters<typeof couronnes>[0]> {
 	const { db } = await import('./db.ts');
 	const { chargerProgramme } = await import('./programme/charger.ts');
 	const [pratiques, faits, ancienne, coches, programme, reglages] = await Promise.all([
@@ -329,7 +384,7 @@ export async function couronnesDeLaBase(aujourdhui: string): Promise<Couronne[]>
 		// le mois se suit désormais par la méditation du jour, lue chaque jour du mois
 		ligne('lec:meditation', 'Dévotion du mois : méditation du jour', true)
 	];
-	return couronnes({ pratiques, faits, liste: [...ancienne, ...nouvelles], coches, aujourdhui });
+	return { pratiques, faits, liste: [...ancienne, ...nouvelles], coches, aujourdhui };
 }
 
 /** Couronnes déjà montrées (sur cet appareil). */
