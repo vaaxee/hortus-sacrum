@@ -6,6 +6,7 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { chargerIllustrations, illustrationDeLEcran, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
@@ -122,6 +123,7 @@
 		<div class="tete-page">
 			<p class="etiquette">Office · {jourFr}</p>
 			<h1>{BREVIAIRES.find((b) => b.cle === breviaire)?.nom}</h1>
+			{#if breviaire === 'sacre-coeur'}<Pourquoi phrases={[vie.jr?.pourquoi['lec:office']]} />{/if}
 			<Ornement nom="fleuron" />
 		</div>
 

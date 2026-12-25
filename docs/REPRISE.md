@@ -210,6 +210,14 @@ chaque jour, sans terme ; neuvaines à saint Joseph du 10 au 18 mars une année 
 2027) ; sept samedis de la Merci jusqu'au samedi qui précède la fête ; prière de trente jours tout le mois de mai ; titre du
 mardi « les saints Anges et la sainte Face ». Mécanismes : REFONTE § 2.4, « Pratiques ajustées ».
 
+## « Pourquoi aujourd'hui ? » (25 déc., branche `claude/pourquoi-aujourdhui`)
+
+Sous le titre de chaque prière, une ligne à toucher : la phrase du jour, puis sa source (maquette approuvée par
+l'utilisateur). Phrases dans `programme.json` (`motif.pourquoi`, `plan[cle].pourquoi`) ; calcul et règles : REFONTE § 2.6. Pour
+toute entrée ou pratique nouvelle, écrire sa phrase et sa source : `pourquoi.test.ts` échoue sinon. Décisions de l'utilisateur :
+mardi d'après son livret ; Christ-Roi gardé, « votre choix » ; supplique du 27, « texte que vous avez donné » ; révélation privée
+dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordon dite composée pour l'application.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
