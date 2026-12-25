@@ -40,7 +40,7 @@ const visible = (e: Element | null): e is HTMLElement => {
 	return !!r && r.height > 0 && r.bottom > 0 && r.top < innerHeight;
 };
 const ligneDe = (id: string | undefined) => (id ? document.getElementById(`ligne-${id}`) : null);
-const niche = () => document.querySelector<HTMLElement>('main > .illustration .niche');
+const niche = () => document.querySelector<HTMLElement>('main > .illustration .niche, main > .page-gauche > .illustration .niche');
 
 /** Attend que la page d'arrivée porte `data-prete` et, à l'aller, que son image soit décodée (120 ms au plus) ; faux si elle tarde. */
 async function prete(decoder: boolean, date?: string): Promise<boolean> {

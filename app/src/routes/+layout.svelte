@@ -409,4 +409,38 @@
 			color: var(--hs-rubrique);
 		}
 	}
+	/* livre ouvert : la table se réduit à une marge d'icônes nommées pour laisser la place des deux pages (1000 à 1439 px) */
+	@media screen and (min-width: 1000px) and (max-width: 1439px) {
+		.cadre {
+			grid-template-columns: 100px minmax(0, 1fr);
+			gap: 0;
+			padding: 0 16px 0 0;
+		}
+		.sommaire {
+			padding-top: var(--hs-e5);
+			gap: var(--hs-e2);
+		}
+		.sommaire a,
+		.sommaire a.marque {
+			flex-direction: column;
+			gap: 4px;
+			padding: 8px 2px;
+			font-size: 0.9375rem;
+			line-height: 1.1;
+			text-align: center;
+			letter-spacing: 0.03em;
+		}
+		.sommaire a.marque {
+			margin-bottom: var(--hs-e3);
+		}
+		.sommaire .marque span {
+			position: absolute;
+			clip-path: inset(50%);
+		}
+	}
+	@media screen and (min-width: 1440px) {
+		.cadre {
+			max-width: 1480px;
+		}
+	}
 </style>
