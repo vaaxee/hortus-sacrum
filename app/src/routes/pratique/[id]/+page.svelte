@@ -209,7 +209,7 @@
 <svelte:head><title>{titre || 'Pratique'} — Hortus Sacrum</title></svelte:head>
 
 <!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
-<main class="page" class:entree={!!vie.jr} bind:this={main}>
+<main class="page" class:entree={!!vie.jr} data-prete={vie.jr ? '' : undefined} bind:this={main}>
 	<div class="barre-page">
 		<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 		<ModeEglise />

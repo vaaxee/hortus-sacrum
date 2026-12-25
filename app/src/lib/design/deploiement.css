@@ -1,0 +1,103 @@
+/* La page qui se déploie (lib/deploiement.ts) : 420 ms à l'aller, 340 ms au retour. Les règles ne valent que pendant la
+   transition, quand <html> porte data-deploie ; les noms ne sont donc posés qu'à ce moment. */
+:root[data-deploie] {
+	--deploie: 420ms;
+}
+:root[data-deploie='retour'] {
+	--deploie: 340ms;
+}
+/* un toucher pendant le mouvement atteint la page, il n'est pas perdu */
+:root[data-deploie]::view-transition {
+	pointer-events: none;
+}
+/* ce qui ne change pas d'une page à l'autre ne bouge pas */
+:root[data-deploie] .hs .onglets {
+	view-transition-name: onglets;
+}
+:root[data-deploie]::view-transition-group(onglets) {
+	animation: none;
+	z-index: 2;
+}
+:root[data-deploie]::view-transition-old(onglets) {
+	display: none;
+}
+:root[data-deploie]::view-transition-new(onglets) {
+	animation: none;
+}
+
+/* la feuille : la page s'ouvre depuis la bande de la ligne, ou s'y referme */
+:root[data-deploie]::view-transition-old(root),
+:root[data-deploie]::view-transition-new(root) {
+	animation: none;
+	mix-blend-mode: normal;
+}
+:root[data-deploie='aller']::view-transition-new(root) {
+	animation:
+		feuille-ouvrir var(--deploie) var(--hs-courbe) both,
+		feuille-paraitre 140ms linear both;
+}
+:root[data-deploie='retour']::view-transition-old(root) {
+	z-index: 1;
+	animation:
+		feuille-fermer var(--deploie) var(--hs-courbe) both,
+		feuille-partir 140ms linear calc(var(--deploie) - 140ms) both;
+}
+@keyframes feuille-ouvrir {
+	from {
+		clip-path: inset(var(--ligne-haut) 0 var(--ligne-bas));
+	}
+	to {
+		clip-path: inset(0);
+	}
+}
+@keyframes feuille-fermer {
+	from {
+		clip-path: inset(0);
+	}
+	to {
+		clip-path: inset(var(--ligne-haut) 0 var(--ligne-bas));
+	}
+}
+@keyframes feuille-paraitre {
+	from {
+		opacity: 0;
+	}
+}
+@keyframes feuille-partir {
+	to {
+		opacity: 0;
+	}
+}
+
+/* l'image : petite dans la ligne, grande dans sa niche (et l'inverse) */
+:root[data-deploie]::view-transition-group(oeuvre) {
+	transform-origin: 0 0;
+	z-index: 1;
+	animation: oeuvre-grandir var(--deploie) var(--hs-courbe) both;
+}
+:root[data-deploie='retour']::view-transition-group(oeuvre) {
+	animation-name: oeuvre-ranger;
+}
+:root[data-deploie='aller']::view-transition-new(oeuvre) {
+	animation: feuille-paraitre 100ms linear both;
+}
+:root[data-deploie='retour']::view-transition-old(oeuvre) {
+	animation: feuille-partir 140ms linear calc(var(--deploie) - 140ms) both;
+}
+@keyframes oeuvre-grandir {
+	from {
+		transform: translate(var(--ligne-x), var(--ligne-haut)) scale(0.22);
+	}
+}
+@keyframes oeuvre-ranger {
+	to {
+		transform: translate(var(--ligne-x), var(--ligne-haut)) scale(0.22);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	::view-transition-group(*),
+	::view-transition-old(*),
+	::view-transition-new(*) {
+		animation: none !important;
+	}
+}
