@@ -6,7 +6,7 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
-	import { chargerIllustrations, choisirAPart, sujetsDuJour, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { chargerIllustrations, illustrationDeLEcran, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
 	import { breviaireDuJour, chargerCommuns, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
@@ -106,7 +106,7 @@
 		const d = date;
 		jourDu(d).then((j) => d === date && (jour = j));
 	});
-	const oeuvre = $derived(illustrations && jour ? choisirAPart(illustrations, sujetsDuJour(illustrations, jour), jour) : null);
+	const oeuvre = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'office', jour) : null);
 	const jourFr = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 </script>
 
