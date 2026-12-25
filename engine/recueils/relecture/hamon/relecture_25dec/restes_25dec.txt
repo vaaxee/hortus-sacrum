@@ -36,8 +36,6 @@ t3 : fins de ligne coupées toujour(s), tou(s), tellemen(t), cie(l), complaisan(
 # Illisible ou douteux, laissé
 t1 T:Adv2-0 : « à tous (s)es goûts »
 t1 T:Adv1-1 (titre du premier point) : « renouvellement . première » (deux-points usé ?)
-t1 T:Adv3-5 : « comme si nous voulion », sans « s » (coquille ou lettre perdue)
-t2 T:Pent07-3 : « heureus ou malheureuse »
 # Verdicts à revoir si l'on repasse
 T:Quad1-4 « amour-propre » ; T:Quad4-3 « lèse-majesté » ; D:12-21 « ? »
 # Notes latines : 351 sections héritées de la première reconnaissance ; seules celles de notes.tsv ont été lues sur l'image.
@@ -47,3 +45,94 @@ t1 T:Quad1-0 : « (Serm. III.) », renvoi baveux
 t1 D:01-25 : « discipulum » (S. Bern., ep. LXXXVII), mot en partie usé
 t1 T:Epi5-4 : « (Deut., XXXII, 7.) », renvoi taché : note non ajoutée (elle n'était pas dans le recueil)
 # Coquilles du livre gardées dans les notes : « poerantur » (T:Pent03-0), « Ecee » (D:11-21)
+# Contrôle des accents et du lexique (25 déc.) : dernière lettre perdue au bord de la ligne, rétablie
+t1 T:Adv3-5 : voulion(s)
+t2 T:Pent07-3 : heureus(e)
+dan(s) deux fois, mai(s), ensuit(e), (d)ignes, ange(s), élan(s), au(x), iniquité(s), grand(s), exempt(s) : voir decisions_25dec.tsv, passe « m »
+t3 D:09-08 : « il suffit de le vouloir », le mot « le » est repris à la main sur la page
+# Formes fautives imprimées ainsi dans le livre, gardées (96 occurrences)
+conservervant : t1 T:Adv2-5
+proterneront : t1 T:Adv3-4
+obéisance : t1 T:Adv3-5
+sagessse : t1 T:Adv4-1
+Nons : t1 T:Adv4-3, t2 T:Pent01-2
+envoloppant : t1 D:12-31
+camme : t1 D:01-03, t1 T:Epi3-2, t1 T:Quad1-6, t3 T:Pent11-3, t3 T:Pent21-3
+sembait : t1 D:01-10
+redemption : t1 T:Epi1-1
+dipose : t1 T:Epi1-4
+possiblr : t1 T:Epi2-1
+souverainté : t1 T:Epi2-5
+meprisant : t1 T:Epi3-6
+vraisemblement : t1 T:Epi5-2
+ausitôt : t1 T:Epi5-4
+obsonent : t1 T:Quadp3-0
+péche : t1 T:Quad1-4
+nons : t1 T:Quad3-6, t3 T:Pent11-1, t3 T:Pent13-1
+satisfation : t1 T:Quad4-4
+univervelle : t1 D:12-08
+tranquilité : t1 D:12-08
+celèbre : t1 D:12-09
+obcurité : t1 D:03-22
+priviligiés : t2 T:Quad5-3
+appennent : t2 T:Quad5-4
+parparfait : t2 T:Pasc0-0
+qn : t2 T:Pasc0-3, t3 T:Pent23-6, t3 T:Pent24-4
+Jésus-Chrit : t2 T:Pasc0-5
+Quinconque : t2 T:Pasc1-6
+porole : t2 T:Pasc2-2
+entrenait : t2 T:Pasc3-2
+dee : t2 T:Pasc3-6
+exereices : t2 T:Pasc4-0
+Timotée : t2 T:Pasc4-1
+sentinellex : t2 T:Pasc4-1
+santuaire : t2 T:Pasc4-1
+semblabes : t2 T:Pasc4-4
+jai : t2 T:Pasc5-0
+déference : t2 T:Pasc6-4
+adorareurs : t2 T:Pasc7-2
+penétrons : t2 T:Pent01-2
+rrcheté : t2 T:Pent01-2
+mouvevement : t2 T:Pent01-2
+devan : t2 T:Pent01-5
+Jésus-Chist : t2 T:Pent04-1, t2 D:05-03
+sanetification : t2 T:Pent05-1
+évidemmemt : t2 T:Pent06-3
+Jesus : t1 T:Epi2-3
+Jesus-Christ : t2 T:Pent06-6
+gradien : t2 D:06-29
+bieu : t3 T:Pent08-0
+ect : t3 T:Pent08-3
+mediterons : t3 T:Pent09-6
+donnne : t3 T:Pent10-3
+tronver : t3 T:Pent10-4
+spirtuel : t3 T:Pent13-2
+qni : t3 T:Pent13-5
+meileures : t3 T:Pent14-4
+excellencee : t3 T:Pent15-2
+sentiements : t3 T:Pent17-0
+nn : t3 T:Pent18-4, t3 O:10-1
+recueillelement : t3 T:Pent19-2
+auttributs : t3 T:Pent19-2
+qne : t3 T:Pent21-2
+nous-mêmess : t3 T:Pent21-6
+Eussionsnous : t3 T:Pent22-4
+éte : t3 T:Pent23-0
+pouvu : t3 T:Pent24-1
+vérites : t3 T:Pent24-2
+réprouveral : t3 T:Pent24-4
+partique : t3 T:Pent24-5
+Compaguie : t3 D:10-10
+passsions : t3 D:11-01
+vovs : t3 D:11-06
+divins société : t1 T:Epi6-3
+la résolutions : t2 D:08-10
+tonte sa famille : t3 T:Pent19-6
+changera ne une joie : t2 T:Pasc3-0
+sons la figure : t3 T:Pent23-2
+vote parole : t3 T:Pent24-2
+ses pensés, : t3 D:11-21
+ne serrons pas : t1 D:01-10
+parce que sont des : t1 D:12-30
+digue récompense : t1 D:01-02
+été prépare : t1 T:Adv1-4

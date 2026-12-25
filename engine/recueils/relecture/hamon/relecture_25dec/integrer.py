@@ -1,6 +1,6 @@
 """Intègre la relecture du 25 décembre dans data/recueils/hamon.json (une seule fois).
 
-Usage : integrer.py <dossier de travail> ; lit h0.json (recueil de départ, dans l'ordre du livre) et tout8.json
+Usage : integrer.py <dossier de travail> ; lit h0.json (recueil de départ, dans l'ordre du livre) et tout9.json
 (sommaires et corps relus), écrit data/recueils/hamon.json et decisions_25dec.tsv.
 Les rangs des 437 entrées existantes ne bougent pas : les corrections de l'utilisateur y sont attachées
 (app/src/lib/recueils-perso.ts, avecSurcharges). Les six méditations retrouvées vont à la fin."""
@@ -9,7 +9,7 @@ W = sys.argv[1]
 REC = 'data/recueils/hamon.json'
 ICI = os.path.dirname(os.path.abspath(__file__))
 h = json.load(open(f'{W}/h0.json'))['entrees']
-t = json.load(open(f'{W}/tout8.json'))
+t = json.load(open(f'{W}/tout9.json'))
 r = json.load(open(REC))
 assert len(r['entrees']) == 437, 'déjà intégré'
 lit = lambda f: [l.rstrip('\n').split('\t') for l in open(f'{ICI}/{f}') if l.strip() and l[0] != '#']

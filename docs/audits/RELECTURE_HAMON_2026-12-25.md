@@ -21,8 +21,8 @@ douteux ont été vus. Une faute commune aux trois lectures et formant un mot fr
 
 | | |
 |---|---|
-| Décisions tracées | 10 514 (`engine/recueils/relecture/hamon/relecture_25dec/decisions_25dec.tsv`) |
-| dont vues sur l'image | 4 646, soit 4 201 « image », 261 « accent-img » (accents), 88 « page » (page relue en entier), 94 « image (table des matières) » et 2 « table des matières » |
+| Décisions tracées | 10 737 (`engine/recueils/relecture/hamon/relecture_25dec/decisions_25dec.tsv`) |
+| dont vues sur l'image | 4 869, soit 4 201 « image », 223 de la passe « m » (voir plus bas), 261 « accent-img » (accents), 88 « page » (page relue en entier), 94 « image (table des matières) » et 2 « table des matières » |
 | dont accord des deux lectures neuves, règle de mise en page | 5 868 (toutes les autres valeurs de la colonne « preuve ») |
 | Titres lus sur les tables des matières | 94 lignes corrigées |
 | Méditations retrouvées | 6 : T:Adv3-1, T:Adv3-5, D:01-03, T:Pent01-6, T:Pent12-2, T:Pent13-4 |
@@ -39,6 +39,24 @@ Contrôle : 150 lignes du corps tirées au sort (graine 1225, `ech2.py`), compar
 ces lignes. Le texte voisin affiché avec elles montrait encore quelques fautes (« son.âme », « con naissance »,
 « nous à aimés ») ; leurs familles ont été cherchées dans tout le recueil et corrigées. Ce tirage est petit : il ne
 prouve pas l'absence de fautes.
+
+## Contrôle des accents et du lexique
+
+La première livraison avait introduit de faux accents : une salissure du scan, prise pour un accent par les deux lectures,
+donnait « il imité », « traîter », « la montagne » devenue « là montagne ». Les preuves « accent » et « accent-img » étaient
+donc moins sûres qu'annoncé. Repris en trois temps, tout écart étant vu en grand sur l'image :
+
+1. les 117 différences d'accent entre l'ancien et le nouveau texte qui changent le sens ou sortent du lexique ;
+2. tous les mots des titres, sommaires et corps absents d'un lexique français, les mots coupés, tirets et deux-points
+   isolés, accords impossibles ;
+3. le texte final contre les deux lectures neuves : mots sur lesquels elles s'accordent contre lui, passages absents,
+   apostrophes, « s » nés d'un appel de note (« aime³ » lu « aimes »), fins de paragraphe (`consensus.py`,
+   `manques.py`, `apostrophes.py`, `passe_m.py`).
+
+223 corrections (passe « m » de `decisions_25dec.tsv`) : 45 accents, 54 ponctuations finales, 13 lettres perdues au bord
+d'une ligne, 5 passages, 106 autres mots (« limiter » pour « l'imiter », « l'vil » pour « l'œil »). Trois lignes
+que la relecture avait perdues sont remises : deux dans T:Pent11-1, une dans T:Pent16-3. « Béelzébuth » est imprimé ainsi
+aux cinq endroits : gardé. 96 formes fautives sont imprimées telles quelles et gardées (`restes_25dec.txt`).
 
 ## Notes et évangiles remis à leur place
 
