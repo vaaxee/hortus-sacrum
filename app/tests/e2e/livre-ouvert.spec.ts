@@ -131,7 +131,12 @@ test('le mode église et l’impression gardent une colonne ; la ligne lue ne bo
 	const lu = () =>
 		page.evaluate(() => {
 			const r = document.querySelector('.page-droite')!.getBoundingClientRect();
-			return document.elementFromPoint(r.left + r.width / 2, innerHeight / 3)!.closest('p, li, h2, h3')?.textContent ?? '';
+			// le tiers de l'écran peut tomber dans un blanc : on descend alors jusqu'au paragraphe suivant
+			for (let y = innerHeight / 3; y < innerHeight / 2; y += 8) {
+				const t = document.elementFromPoint(r.left + r.width / 2, y)?.closest('p, li, h2, h3')?.textContent;
+				if (t) return t;
+			}
+			return '';
 		});
 	await expect.poll(lu).not.toBe('');
 	const avant = await lu();
