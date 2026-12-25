@@ -6572,32 +6572,32 @@
   "date": "2028-02-12",
   "jour": "samedi",
   "temps": "Temps après l’Épiphanie",
-  "office": "Sept Saints Fondateurs de l’Ordre des Servites de la Bse Vierge Marie",
-  "rang": "dbl",
-  "couleur": "blanc",
+  "office": "6e dimanche après l’Épiphanie (anticipé au samedi)",
+  "rang": "dim.",
+  "couleur": "vert",
   "commemoraisons": [],
-  "temporal": "Férie",
+  "temporal": "6e dimanche après l’Épiphanie (anticipé au samedi)",
   "tempora": "Epi5-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/02-12",
-  "introit_incipit": "Justi decantavérunt",
+  "fichier_divinum_officium": "Tempora/Epi6-0",
+  "introit_incipit": "Adoráte Deum",
   "introit": {
    "la": [
-    "!Sap 10:20-21",
-    "v. Justi decantavérunt, Dómine, nomen sanctum tuum, et victrícem manum tuam laudavérunt páriter: quóniam sapiéntia apéruit os mutum et linguas infántium fecit disértas.",
-    "!Ps 8:2. ",
-    "Dómine, Dóminus noster, quam admirábile est nomen tuum in univérsa terra!",
+    "!Ps 96:7-8",
+    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ.",
+    "!Ps 96:1",
+    "Dóminus regnávit, exsúltet terra: læténtur ínsulæ multæ.",
     "&Gloria",
-    "v. Justi decantavérunt, Dómine, nomen sanctum tuum, et victrícem manum tuam laudavérunt páriter: quóniam sapiéntia apéruit os mutum et linguas infántium fecit disértas."
+    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ."
    ],
    "fr": [
-    "!Sap 10:20-21.",
-    "v. Les justes, Seigneur, chantèrent en chœur votre saint Nom, glorifiant de même votre bras victorieux : la Sagesse, en effet, ouvrit les lèvres du muet et rendit éloquente la langue des petits enfants.",
-    "!Ps 8:2. ",
-    "Ô Seigneur, notre Seigneur, combien merveilleuse est votre gloire dans tout l’univers !",
+    "!Ps 96:7-8",
+    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse.",
+    "!Ps 96:1",
+    "Le Seigneur règne, exulte la terre ; que se réjouissent les îles nombreuses.",
     "&Gloria",
-    "v. Les justes, Seigneur, chantèrent en chœur votre saint Nom, glorifiant de même votre bras victorieux : la Sagesse, en effet, ouvrit les lèvres du muet et rendit éloquente la langue des petits enfants."
+    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse."
    ]
   },
   "station": null,
@@ -13752,7 +13752,6 @@
   "rang": "2e cl.",
   "couleur": "rouge",
   "commemoraisons": [
-   "Deuxième jour dans l’octave de S. Joseph",
    "Ste Monique, Veuve"
   ],
   "temporal": "Deuxième jour dans l’octave de S. Joseph",
@@ -18361,9 +18360,7 @@
   "office": "Sacré-Cœur de Jésus",
   "rang": "1re cl.",
   "couleur": "blanc",
-  "commemoraisons": [
-   "Vigile de la Nativité de S. Jean-Baptiste"
-  ],
+  "commemoraisons": [],
   "temporal": "Sacré-Cœur de Jésus",
   "tempora": "Pent02-5",
   "est_fete_sanctorale": false,
@@ -24197,34 +24194,19 @@
   "date": "2028-08-26",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Zéphyrin, Pape et Martyr",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Zéphyrin, Pape et Martyr"
+  ],
   "temporal": "Férie",
   "tempora": "Pent11-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/08-26",
-  "introit_incipit": "Sacerdótes Dei",
-  "introit": {
-   "la": [
-    "!Dan 3:84; 3:87",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum.",
-    "!Dan 3:57",
-    "Benedícite, ómnia ópera Dómini, Dómino: laudáte et superexaltáte eum in sǽcula.",
-    "&Gloria",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum."
-   ],
-   "fr": [
-    "!Dan 3:84; 3:87",
-    "v. Prêtres de Dieu, bénissez le Seigneur ; saints et hum­bles de cœur, louez Dieu.",
-    "!Dan 3:57",
-    "Bénissez le Seigneur, toutes les œu­vres du Seigneur ; louez-le et exaltez-le à jamais.",
-    "&Gloria",
-    "v. Prêtres de Dieu, bénissez le Seigneur ; saints et hum­bles de cœur, louez Dieu."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent11-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -29535,36 +29517,20 @@
   "date": "2028-10-21",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Hilarion, Abbé",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
   "couleur": "blanc",
   "commemoraisons": [
+   "S. Hilarion, Abbé",
    "Ste Ursule et ses Compagnes, Vierges et Martyres"
   ],
   "temporal": "Férie",
   "tempora": "Pent19-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/10-21",
-  "introit_incipit": "Os justi meditábitur sapiéntiam",
-  "introit": {
-   "la": [
-    "!Ps 36:30-31",
-    "v. Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium: lex Dei ejus in corde ipsíus. (Allelúja, allelúja.)",
-    "!Ps 36:1",
-    "Noli æmulári in malignántibus: neque zeláveris faciéntes iniquitátem.",
-    "&Gloria",
-    "v. Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium: lex Dei ejus in corde ipsíus. (Allelúja, allelúja.)"
-   ],
-   "fr": [
-    "!Ps 36:30-31",
-    "v. La bouche du juste méditera la sagesse et sa langue annoncera l’équité ; la loi de Dieu est dans son cœur. (Alléluia, alléluia.)",
-    "!Ps 36:1",
-    "Ne porte pas envie au méchant et ne sois pas jaloux de ceux qui commettent l’iniquité.",
-    "&Gloria",
-    "v. La bouche du juste méditera la sagesse et sa langue annoncera l’équité ; la loi de Dieu est dans son cœur. (Alléluia, alléluia.)"
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent19-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,

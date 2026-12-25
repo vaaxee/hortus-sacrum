@@ -6,6 +6,11 @@ for (const [date, office, introit] of [
 	['2029-04-09', 'Annonciation de la Bienheureuse Vierge Marie', 'Vultum tuum'],
 	['2030-12-09', '2e jour dans l’octave de l’Immaculée Conception', 'Gaudens gaudébo'],
 	['2030-12-30', '6e jour dans l’octave de Noël', 'Puer natus est nobis'],
+	['2028-02-12', '6e dimanche après l’Épiphanie (anticipé au samedi)', 'Adoráte Deum'],
+	['2029-11-18', 'Dédicace des Basiliques des Ss. Pierre et Paul', 'Terríbilis est locus iste'],
+	['2031-08-10', 'S. Laurent, Martyr', 'Conféssio et pulchritúdo'],
+	['2031-09-14', 'Exaltation de la Sainte Croix', 'Nos autem gloriári'],
+	['2031-11-09', 'Dédicace de l’Archibasilique du Très-Saint-Sauveur', 'Terríbilis est locus iste'],
 	['2031-11-03', 'Commémoraison de tous les fidèles défunts', 'Réquiem ætérnam']
 ]) {
 	test(`${date} : ${office}`, async ({ page }) => {
@@ -17,3 +22,10 @@ for (const [date, office, introit] of [
 		expect(erreurs).toEqual([]);
 	});
 }
+
+test('samedi libre : office de la Sainte Vierge, le saint de rite simple commémoré', async ({ page }) => {
+	await page.goto('/?date=2029-02-03');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Office de la Sainte Vierge le samedi', { timeout: 45_000 });
+	await expect(page.locator('p.comm')).toContainText('S. Blaise, Évêque et Martyr');
+	await expect(page.getByRole('region', { name: 'Le saint du jour' })).toHaveCount(0);
+});
