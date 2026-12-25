@@ -34,7 +34,7 @@
 :root[data-deploie='aller']::view-transition-new(root) {
 	animation:
 		feuille-ouvrir var(--deploie) var(--hs-courbe) both,
-		feuille-paraitre 140ms linear both;
+		feuille-paraitre 70ms linear both;
 }
 :root[data-deploie='retour']::view-transition-old(root) {
 	z-index: 1;
