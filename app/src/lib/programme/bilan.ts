@@ -15,8 +15,8 @@ export function contenuDe(s: SectionResolue, corps: Corps): string {
 	return t ? (extraire(t, s.extrait, s.rang) ?? '') : '';
 }
 
-/** Nombre de récitations prévues d'une ligne (Angélus : trois). */
-export const recitations = (l: Pick<Ligne, 'heures'>) => Math.max(1, l.heures?.length ?? 0);
+/** Nombre de récitations prévues d'une ligne : une par heure (Angélus : trois), ou le nombre donné sans heures (`fois`). */
+export const recitations = (l: Pick<Ligne, 'heures' | 'fois'>) => l.heures?.length || l.fois || 1;
 
 /** Minutes d'une récitation : les prières dites, sans les notices ; les parties propres à une heure comptent à part. */
 function minutesDes(sections: SectionResolue[], corps: Corps): number {

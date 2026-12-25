@@ -277,6 +277,19 @@
    "note": "Le français d’En ego donné par le livret est, mot pour mot, celui de Beringer (1925, n° 384, p. 202), dont la traduction est reconnue fidèle par la S. Pénitencerie.",
    "traduction": "Beringer, Les Indulgences (1925), traduction reconnue fidèle par la S. Pénitencerie (décret du 11 juillet 1925) ; Pater, Ave, Gloria usuels : fidélité notoire (L’Ami du clergé, 9 avril 1931, p. 252-253)"
   },
+  "gueranger:laudate-dominum": {
+   "ref": "Ench. 1952, n° 25 (Laudate Dominum, omnes gentes, Ps. CXVI ; S. Pén. Ap., 22 déc. 1936), vu sur l'image (p. 9, scan n24)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 500,
+     "texte": "500 jours"
+    }
+   ],
+   "langue": "latin",
+   "formule_originale": "La dire en latin, langue de la concession ; le français qui suit n’est là que pour l’intelligence du texte.",
+   "note": "3 ans quand on le dit publiquement : non comptés ici."
+  },
   "jardin:a-saint-gabriel-archange": {
    "ref": "Ench. 1952, n° 449 (Deus, qui inter ceteros Angelos ; S. Pén. Ap., 25 avr. 1949), vu sur l'image (p. 327, scan n346)",
    "frequence": "chaque fois",

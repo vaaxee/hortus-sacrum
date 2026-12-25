@@ -1,0 +1,64 @@
+// Pratiques ajustées (décisions du 25 déc. 2026) : le salut des plaies cinq fois par jour ; les dates corrigées du plan
+// arrivent sur un appareil déjà installé, sans toucher à ce que l'utilisateur a modifié.
+import { expect, test, type Page } from '@playwright/test';
+
+test('salut des plaies : cinq récitations, comptées une à une', async ({ page }) => {
+	const adresse = '/pratique/' + encodeURIComponent('prog:salut-plaies') + '?date=2027-01-12';
+	await page.goto(adresse);
+	await expect(page.getByText('5 fois par jour', { exact: true })).toBeVisible();
+	await expect(page.getByText('pour ces roses du divin amour')).toBeVisible();
+	for (let k = 0; k < 4; k++) {
+		await expect(page.getByText(`Récitations faites : ${k} sur 5`)).toBeVisible();
+		await page.getByRole('checkbox', { name: /Salut à toutes les plaies.*: fait/ }).click();
+	}
+	await expect(page.getByText('Récitations faites : 4 sur 5')).toBeVisible();
+	await page.goto('/?date=2027-01-12');
+	const ligne = page.locator('[id="ligne-prog:salut-plaies"]');
+	await expect(ligne).not.toHaveClass(/fini/);
+	await ligne.getByRole('button', { name: /^4 sur 5/ }).click();
+	await expect(ligne).toHaveClass(/fini/);
+});
+
+/** Remet l'ancienne règle des samedis de la Merci et de la neuvaine à saint Joseph, comme avant la mise à jour. */
+const remettreAnciennesDates = (page: Page, modifiee: boolean) =>
+	page.evaluate(async (modifiee) => {
+		const db = await new Promise<IDBDatabase>((ok, non) => {
+			const r = indexedDB.open('hebdomada');
+			r.onsuccess = () => ok(r.result);
+			r.onerror = () => non(r.error);
+		});
+		const t = db.transaction(['pratiques', 'meta'], 'readwrite');
+		const table = t.objectStore('pratiques');
+		const lire = (id: string) =>
+			new Promise<Record<string, unknown>>((ok) => {
+				const r = table.get(id);
+				r.onsuccess = () => ok(r.result);
+			});
+		const merci = await lire('plan:2026:sept-samedis-de-n-d-de-la-merci');
+		merci.regle = { genre: 'consecutifs', nombre: 7, jourSemaine: 6, debut: '2027-07-31' };
+		if (modifiee) merci.modifieLe = '2026-12-01T00:00:00.000Z';
+		table.put(merci);
+		const joseph = await lire('plan:neuvaine-a-s-joseph');
+		joseph.regle = { genre: 'avant_fete', nombre: 9, jourSemaine: null, mois: 3, jour: 19 };
+		table.put(joseph);
+		t.objectStore('meta').delete('plan-dates-2026-12-25');
+		await new Promise((ok) => (t.oncomplete = ok));
+		db.close();
+	}, modifiee);
+
+for (const modifiee of [false, true])
+	test(`dates du plan déjà importé : ${modifiee ? 'une pratique modifiée garde les siennes' : 'corrigées au lancement'}`, async ({
+		page
+	}) => {
+		await page.clock.setFixedTime(new Date('2026-12-26T09:00:00'));
+		await page.goto('/devotions');
+		// rangées sous « Plus tard », replié : le texte se lit sans l'ouvrir
+		const merci = page.locator(`main a[href="/devotions/${encodeURIComponent('plan:2026:sept-samedis-de-n-d-de-la-merci')}"]`);
+		await expect(merci).toContainText('à partir du 7 août 2027');
+		await remettreAnciennesDates(page, modifiee);
+		await page.reload();
+		await expect(page.locator(`main a[href="/devotions/${encodeURIComponent('plan:neuvaine-a-s-joseph')}"]`)).toContainText(
+			'les années paires'
+		);
+		await expect(merci).toContainText(modifiee ? 'à partir du 31 juillet 2027' : 'à partir du 7 août 2027');
+	});

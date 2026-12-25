@@ -24,7 +24,7 @@ test('le bouton retour du téléphone ferme la carte de communion sans quitter l
 test('un touché de trop sur le médaillon n’efface pas les récitations ; la case les efface', async ({ page }) => {
 	await aujourdhui(page);
 	const m = page.locator('button.medaillon').first();
-	const ligne = page.locator('li', { has: m });
+	const ligne = page.locator('li', { has: page.locator('button.medaillon') }).first();
 	const n = Number((await m.getAttribute('aria-label'))!.match(/sur (\d+)/)![1]);
 	for (let k = 1; k <= n; k++) {
 		await m.click();

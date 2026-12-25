@@ -4,6 +4,7 @@
 	import { page } from '$app/state';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { ecrireRef, enClair, LIVRES, lireRef, passage } from '#lib/ecriture.ts';
 	import { db } from '#lib/db.ts';
 	import type { Coche } from '#lib/types.ts';
@@ -74,6 +75,7 @@
 			{enClair(ref).replace(`${livre.nom}, `, '')}
 			{#if voisin(1)}<a class="pas" href={voisin(1)} aria-label="Chapitre suivant"><Icone nom="chevron" taille={16} /></a>{/if}
 		</p>
+		<Pourquoi id="lec:ecriture" date={laDate.date} />
 		<Ornement nom="fleuron" />
 	</div>
 
