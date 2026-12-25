@@ -414,6 +414,9 @@
 						<p class="source imprime">Missel romain, d’après Divinum Officium.</p>
 					{/if}
 				</details>
+			{:else if jour.station}
+				<!-- Vendredi et Samedi saints : la fonction n'a pas d'Introït ; la station demeure -->
+				<p class="station seule imprime">{jour.station}</p>
 			{/if}
 		</header>
 
@@ -740,6 +743,9 @@
 		font-style: italic;
 		flex-basis: 100%;
 		text-align: center;
+	}
+	.station.seule {
+		margin: var(--hs-e5) 0 0;
 	}
 	.colonnes {
 		display: grid;
