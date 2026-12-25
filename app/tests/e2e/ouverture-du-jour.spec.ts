@@ -16,7 +16,7 @@ const rouvrir = async (page: Page) => {
 	await page.goto('about:blank');
 };
 
-test('le jour se lève une fois, puis l’écran paraît complet', async ({ page }) => {
+test('le jour se lève une fois, puis l’écran paraît complet', async ({ page }, info) => {
 	const erreurs: string[] = [];
 	page.on('pageerror', (e) => erreurs.push(e.message));
 	const accueil = await arrivee(page);
@@ -25,6 +25,8 @@ test('le jour se lève une fois, puis l’écran paraît complet', async ({ page
 	await expect(accueil.locator('.fete')).toHaveText(/Vigile de la Nativité/i);
 	await expect(accueil.locator('.fete')).toHaveCSS('opacity', '1');
 	await expect(accueil.locator('.nuit')).toHaveCount(0);
+	if (info.project.name === 'telephone')
+		await expect(accueil.getByRole('button', { name: 'Entrer au jardin' })).toBeInViewport({ ratio: 1 });
 	expect(await accueil.evaluate((e) => e.scrollWidth - e.clientWidth)).toBeLessThanOrEqual(0);
 
 	await rouvrir(page);

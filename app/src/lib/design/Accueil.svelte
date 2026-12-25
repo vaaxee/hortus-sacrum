@@ -2,7 +2,7 @@
 	/**
 	 * Écran d'accueil, avant « Aujourd'hui » : le nom de l'app, la Vierge gravée à l'or (d'après le Couronnement de la Vierge
 	 * de Velázquez, v. 1635, Prado, domaine public), l'introït du jour, une invocation et l'avancement du jour en trois fleurons.
-	 * À la première ouverture du jour, le jour se lève (1,6 s) : un trait à la couleur liturgique se resserre sous le nom, la
+	 * À la première ouverture du jour, le jour se lève (1,6 s) : un trait à la couleur liturgique se resserre sur le filet d'or, la
 	 * lumière monte dans l'arche, puis paraissent la fête et l'introït. Un toucher montre tout, et « Entrer au jardin » répond
 	 * dès le début ; la liste, dessous, n'attend rien. Ensuite, ce jour-là, l'écran paraît complet.
 	 */
@@ -102,8 +102,10 @@
 		{#each ['hg', 'hd', 'bg', 'bd'] as c (c)}<span class="coin {c}" aria-hidden="true"><Ornement nom="coin" taille={30} /></span>{/each}
 
 		<p class="nom">Hortus Sacrum</p>
-		<div class="filet-titre" aria-hidden="true"><Ornement nom="fleuron" /></div>
-		<div class="couleur" style:background={couleur} aria-hidden="true" onanimationend={() => setTimeout(finir, 1200)}></div>
+		<div class="filet-titre" aria-hidden="true">
+			<Ornement nom="fleuron" />
+			{#if lever !== 'fini'}<span class="couleur" style:background={couleur} onanimationend={() => setTimeout(finir, 1200)}></span>{/if}
+		</div>
 		<div class="niche" aria-hidden="true">
 			<span class="cle"><Ornement nom="croix-pattee" taille={22} /></span>
 			<span class="cherub g"><Ornement nom="cherubin" taille={18} /></span>
@@ -112,7 +114,7 @@
 				{#if image === 'jour' && oeuvre}<Illustration
 						{oeuvre}
 						legende={false}
-						taille="min(72vw, 21rem)"
+						taille="min(72vw, 21rem, 30dvh)"
 						attendre={false}
 						grande
 						contempler={false}
@@ -172,10 +174,10 @@
 		animation-play-state: paused !important;
 	}
 	.couleur {
-		width: min(60vw, 16rem);
-		height: 3px;
-		margin-top: -10px;
-		border-block: var(--hs-cheveu) solid var(--hs-or-trait);
+		position: absolute;
+		inset: calc(50% - 2px) 0 auto;
+		height: 4px;
+		opacity: 0;
 	}
 	/* un voile de la couleur du fond, qui se retire vers le haut */
 	.nuit {
@@ -183,9 +185,16 @@
 		inset: 0 0 -60%;
 		background: linear-gradient(to top, transparent, var(--hs-fond) 37.5%);
 	}
+	/* le trait de couleur se resserre jusqu'au filet d'or, et s'y fond */
 	@keyframes serrer {
 		from {
 			transform: scaleX(1.7);
+			opacity: 0;
+		}
+		45% {
+			opacity: 1;
+		}
+		to {
 			opacity: 0;
 		}
 	}
@@ -254,6 +263,7 @@
 		transform: scale(-1, -1);
 	}
 	.filet-titre {
+		position: relative;
 		width: min(60vw, 16rem);
 		color: var(--hs-or);
 		margin-top: -10px;
@@ -313,7 +323,8 @@
 	.arche {
 		position: relative;
 		overflow: hidden;
-		width: min(72vw, 21rem);
+		/* la hauteur compte aussi : « Entrer au jardin » reste à l'écran */
+		width: min(72vw, 21rem, 30dvh);
 		aspect-ratio: 3 / 4;
 		padding: 10px;
 		border: var(--hs-trait) solid var(--hs-or-trait);
