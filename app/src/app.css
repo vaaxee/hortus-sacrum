@@ -755,20 +755,33 @@ body {
 		--pli: clamp(28px, 3.4vw, 56px);
 		max-width: 66rem;
 	}
-	:root:not([data-eglise]) .hs .regard .pages {
+	:root:not([data-eglise]) .hs .regard .strophe {
 		position: relative;
+		grid-template-columns: 1fr 1fr;
+		gap: calc(2 * var(--pli));
 	}
-	:root:not([data-eglise]) .hs .regard .pages::after {
+	/* le pli ne passe qu'entre les deux langues ; il court d'une strophe à la suivante */
+	:root:not([data-eglise]) .hs .regard .strophe:has(.la)::after {
 		content: '';
 		position: absolute;
-		inset: var(--tete-pages, 4.5rem) auto 0 calc(50% - 1.5px);
+		inset: 0 auto 0 calc(50% - 1.5px);
 		width: 3px;
 		border-inline: var(--hs-cheveu) solid;
 		border-color: var(--hs-or-trait) var(--hs-filet);
 	}
-	:root:not([data-eglise]) .hs .regard .strophe {
-		grid-template-columns: 1fr 1fr;
-		gap: calc(2 * var(--pli));
+	:root:not([data-eglise]) .hs .regard .strophe:has(+ .strophe)::after {
+		bottom: calc(-1 * var(--hs-ligne));
+	}
+	:root:not([data-eglise]) .hs .regard .office .strophe:has(+ .strophe)::after {
+		bottom: calc(-1 * var(--hs-e2));
+	}
+	/* l'office : les psaumes sur les deux pages, le latin seul au milieu */
+	:root:not([data-eglise]) .hs .regard .office .lecture {
+		max-width: none;
+	}
+	:root:not([data-eglise]) .hs .regard .office .lecture > :not(.psaume, .strophe) {
+		max-width: var(--hs-mesure);
+		margin-inline: auto;
 	}
 	:root:not([data-eglise]) .hs .regard .strophe :is(.la, .la p) {
 		color: var(--hs-encre);

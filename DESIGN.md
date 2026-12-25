@@ -258,7 +258,7 @@ largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indic
   « En cours ».
 - **Petites capitales** (EB Garamond, toutes petites capitales, chasse 0,06 em) : sous-titres h3, étiquettes, date,
   temps liturgique, boutons, onglets.
-- **Lecture** (EB Garamond 19 px / 1,55) : justifiée et césurée ; versets, psaumes et offices au fer à gauche ; latin en
+- **Lecture** (EB Garamond 19 px / 1,55) : césurée ; justifiée dès 700 px et sur le papier, au fer à gauche au téléphone (`--hs-appui`) ; versets, psaumes et offices au fer à gauche ; latin en
   italique (`[lang='la']`) ; lettrine de rubrique sur deux lignes au premier paragraphe d'une prière.
 - **Interface** (Manrope 500, 13 px) : aides, compteurs (« 0 / 9 · 1 h 37 restantes »), onglets internes (mystères,
   bréviaires), lien « retour ».
@@ -269,7 +269,7 @@ largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indic
 de Garamond, pas en capitales tapées ni en gras.
 
 **La règle du fer à gauche.** Un paragraphe qui contient ℣/℟ ou des retours de ligne (psaume, hymne, litanie) n'est
-jamais justifié.
+jamais justifié. Au téléphone, aucun texte ne l'est : une ligne de 35 à 45 signes justifiée creuse de grands blancs.
 
 ## Layout
 
@@ -287,10 +287,13 @@ jamais justifié.
   pierre, fait le pli. La fenêtre reste le seul défilement : la page de gauche défile jusqu'à son pied, puis reste en vue, si
   bien qu'une ligne ajoutée sous un titre y trouve toujours sa place. L'ordre du document ne change pas.
 - **Latin et français** : une prière latine, ou le Bréviaire romain avec ses psaumes en français, prend toute la largeur
-  (`.regard`, blocs `.pages`) : le latin sur la page de gauche, le français à droite, verset contre verset. L'appariement se
+  (`.regard`) : le latin sur la page de gauche, le français à droite, verset contre verset. L'appariement se
   fait à l'affichage (`lib/regard.ts`) ; s'il n'est pas sûr, le latin entier, puis le français.
 - Une colonne au téléphone, en fenêtre basse, en mode église et à l'impression. De 1000 à 1439 px, la colonne des rubriques se
   réduit à 100 px (icône et nom).
+- **Année du calendrier** : en page large, une frise (un mois par ligne). Sous 700 px, un bloc par mois, en semaines de
+  sept cases d'au moins 44 px : quantième, nom de la couleur du jour sur un fond de cette couleur (la couleur ne parle
+  jamais seule), 1re classe cerclée d'or, aujourd'hui cerné de rubrique ; les dévotions du mois sont écrites dessous.
 - **Rythme** : espacements en base 8 (4 à 112 px) ; listes réglées à lignes de 56 px au moins, séparées d'un cheveu.
 - **Impression** : sans navigation ni grain, encre sur blanc.
 

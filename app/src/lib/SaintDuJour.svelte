@@ -8,7 +8,7 @@
 	import type { Jour } from './calendrier.ts';
 	import { db } from './db.ts';
 	import { avecLeNom, priereDuSaint } from './gertrude.ts';
-	import { rendre } from './markup.ts';
+	import { rendre, rendreLecture } from './markup.ts';
 	import { chargerRecueil, type EntreeRecueil } from './meditations.ts';
 	import { oraisonDuJour } from './office/breviaire.ts';
 	import type { Texte } from './types.ts';
@@ -50,7 +50,7 @@
 		{#if lecons}
 			<details class="partie">
 				<summary>Sa vie</summary>
-				<div class="lecture">{@html rendre(lecons.corps)}</div>
+				<div class="lecture">{@html rendreLecture(lecons.corps)}</div>
 				<p class="source">Bréviaire romain, leçons du IIe nocturne. <a href="/saint?date={date}">Office et vie du saint</a></p>
 			</details>
 		{:else}
@@ -70,7 +70,7 @@
 			<details class="partie">
 				<summary>Prière de sainte Gertrude</summary>
 				<p class="titre">{gertrude.titre}</p>
-				<div class="lecture">{@html rendre(avecLeNom(gertrude.corps, priere.nom))}</div>
+				<div class="lecture">{@html rendreLecture(avecLeNom(gertrude.corps, priere.nom))}</div>
 				<p class="source">
 					{gertrude.source.ouvrage}{#if gertrude.source.page}, {pages(gertrude.source.page)}{/if}.
 					<a href="/prieres/{encodeURIComponent(gertrude.id)}">Ouvrir la prière</a>
@@ -109,7 +109,7 @@
 	}
 	.lecture :global(p) {
 		font-size: 1.0625rem;
-		text-align: justify;
+		text-align: var(--hs-appui);
 		hyphens: auto;
 	}
 	.lecture :global(h2) {

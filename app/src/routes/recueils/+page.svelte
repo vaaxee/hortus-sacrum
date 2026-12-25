@@ -3,7 +3,7 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { db } from '#lib/db.ts';
-	import { rendre } from '#lib/markup.ts';
+	import { rendreLecture } from '#lib/markup.ts';
 	import { chargerRecueil, type Recueil } from '#lib/meditations.ts';
 	import {
 		avecSurcharges,
@@ -180,12 +180,12 @@
 		{:else}
 			{#if entree.sommaire}<details class="sommaire">
 					<summary class="pc">Sommaire pour la veille au soir</summary>
-					<div class="lecture">{@html rendre(entree.sommaire)}</div>
+					<div class="lecture">{@html rendreLecture(entree.sommaire)}</div>
 				</details>{/if}
-			<div class="lecture">{@html rendre(entree.corps)}</div>
+			<div class="lecture">{@html rendreLecture(entree.corps)}</div>
 			{#if entree.pratique}
 				<h2 class="pc">Pratique</h2>
-				<div class="lecture">{@html rendre(entree.pratique)}</div>
+				<div class="lecture">{@html rendreLecture(entree.pratique)}</div>
 			{/if}
 			<p class="petit source">
 				{recueil?.auteur}, <em>{recueil?.titre}</em>{#if entree.tome}, t. {entree.tome}{/if}{#if entree.page}, p. {entree.page}{/if}. {recueil?.provenance}.
@@ -247,7 +247,7 @@
 		color: var(--hs-encre-douce);
 	}
 	.lecture :global(p) {
-		text-align: justify;
+		text-align: var(--hs-appui);
 		hyphens: auto;
 	}
 	.lecture :global(h2) {

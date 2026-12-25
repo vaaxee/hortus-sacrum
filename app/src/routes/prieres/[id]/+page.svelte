@@ -180,7 +180,7 @@
 		</header>
 
 		<div class="page">
-			<article class="texte" class:vers class:pages={latin && paires} class:bilingue={latin && paires}>
+			<article class="texte" class:vers class:bilingue={latin && paires}>
 				{#if aDuLatin}
 					<div class="bascule">
 						<button

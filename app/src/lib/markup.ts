@@ -89,6 +89,9 @@ export const langueDuLatin = (html: string): string =>
 		estLatin(dedans.replace(/<[^>]+>/g, ' ')) ? `<p${cls ?? ''} lang="la">${dedans}</p>` : tout
 	);
 
+/** Un texte de lecture suivie (méditation, leçon, Guéranger) : rendu, ses paragraphes latins marqués pour être coupés en latin. */
+export const rendreLecture = (corps: string): string => langueDuLatin(rendre(corps));
+
 /** Texte nu, pour la recherche. */
 export function nu(corps: string): string {
 	return corps.replace(/\[\/?r\]|\*|^#{2,4} /gm, '');
