@@ -17,7 +17,9 @@ FIELDS = ["date", "jour", "office", "rang", "couleur", "commemoraisons", "tempor
 # 22 févr. : la condition DO « rubrica 1930 » (monastique) était prise à tort pour 1954.
 KNOWN = {("2027-02-22", "office"), ("2027-02-22", "notice_martyrologe"),
          # jours dans l'octave de la Fête-Dieu : Introït de la fête (Cibavit), non celui de la Trinité
-         ("2027-05-28", "introit_incipit"), ("2027-05-29", "introit_incipit")}
+         ("2027-05-28", "introit_incipit"), ("2027-05-29", "introit_incipit"),
+         # Vendredi et Samedi saints : la fonction n'a pas d'Introït (Missel 1920) ; l'ancien moteur mettait celui des Rameaux
+         ("2027-03-26", "introit_incipit"), ("2027-03-27", "introit_incipit")}
 
 
 def introit_ok(ref, new):
