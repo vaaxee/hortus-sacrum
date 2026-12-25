@@ -153,7 +153,7 @@
 		margin: 0 0 var(--hs-e3);
 		display: grid;
 		gap: var(--hs-e1);
-		text-align: justify;
+		text-align: var(--hs-appui);
 		hyphens: auto;
 	}
 	.num {

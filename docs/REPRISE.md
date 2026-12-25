@@ -40,6 +40,9 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   retour du téléphone la ferme ; le médaillon des récitations n'ajoute que, seule la case décoche ; décocher ne ramène pas à la
   liste ; les paragraphes latins sont annoncés `lang="la"` au rendu (`langueDuLatin`), sans toucher aux textes.
 - Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire ; Guéranger = lecture).
+- **Lecture au téléphone** (25 déc., branche `claude/lecture-telephone`) : sous 700 px, le texte suivi est au fer à gauche
+  (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
+  marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».

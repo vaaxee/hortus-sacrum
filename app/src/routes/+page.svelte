@@ -1164,7 +1164,7 @@
 	.texte {
 		margin: 0 0 12px 1.5rem;
 		font-size: 1.0625rem;
-		text-align: justify;
+		text-align: var(--hs-appui);
 		hyphens: auto;
 	}
 	.tous {

@@ -258,7 +258,7 @@ largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indic
   « En cours ».
 - **Petites capitales** (EB Garamond, toutes petites capitales, chasse 0,06 em) : sous-titres h3, étiquettes, date,
   temps liturgique, boutons, onglets.
-- **Lecture** (EB Garamond 19 px / 1,55) : justifiée et césurée ; versets, psaumes et offices au fer à gauche ; latin en
+- **Lecture** (EB Garamond 19 px / 1,55) : césurée ; justifiée dès 700 px et sur le papier, au fer à gauche au téléphone (`--hs-appui`) ; versets, psaumes et offices au fer à gauche ; latin en
   italique (`[lang='la']`) ; lettrine de rubrique sur deux lignes au premier paragraphe d'une prière.
 - **Interface** (Manrope 500, 13 px) : aides, compteurs (« 0 / 9 · 1 h 37 restantes »), onglets internes (mystères,
   bréviaires), lien « retour ».
@@ -269,7 +269,7 @@ largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indic
 de Garamond, pas en capitales tapées ni en gras.
 
 **La règle du fer à gauche.** Un paragraphe qui contient ℣/℟ ou des retours de ligne (psaume, hymne, litanie) n'est
-jamais justifié.
+jamais justifié. Au téléphone, aucun texte ne l'est : une ligne de 35 à 45 signes justifiée creuse de grands blancs.
 
 ## Layout
 

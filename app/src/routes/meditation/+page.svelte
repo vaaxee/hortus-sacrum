@@ -5,7 +5,7 @@
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, choisirAPart, illustrationDeLEcran, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
-	import { rendre } from '#lib/markup.ts';
+	import { rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import { chargerRecueil, choisirAvecMois, NOM_COURT, recueilDuMois as livreDuMois, type Choix, type Recueil } from '#lib/meditations.ts';
 	import {
@@ -145,13 +145,13 @@
 				{#if m.sommaire}
 					<details class="sommaire">
 						<summary class="pc">Sommaire pour la veille au soir</summary>
-						<div class="lecture">{@html rendre(m.sommaire)}</div>
+						<div class="lecture">{@html rendreLecture(m.sommaire)}</div>
 					</details>
 				{/if}
-				<div class="lecture">{@html rendre(m.corps)}</div>
+				<div class="lecture">{@html rendreLecture(m.corps)}</div>
 				{#if m.pratique}
 					<h2 class="pc pratique">Pratique</h2>
-					<div class="lecture">{@html rendre(m.pratique)}</div>
+					<div class="lecture">{@html rendreLecture(m.pratique)}</div>
 				{/if}
 				{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › « Corriger »).</p>{/if}
 			</article>
@@ -224,7 +224,7 @@
 		margin-inline: auto;
 	}
 	.lecture :global(p) {
-		text-align: justify;
+		text-align: var(--hs-appui);
 		hyphens: auto;
 	}
 	.lecture :global(h2) {
