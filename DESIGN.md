@@ -173,7 +173,7 @@ Le thème suit l'appareil, sauf choix explicite (`data-theme="jour" | "nuit"` su
 - Angles vifs partout (rayon 0), sauf l'arche en plein cintre, les pastilles rondes et la zone de texte (2 px).
 - Double filet (couleur + or en retrait) sur les boutons, les cases, les puces choisies.
 - Ornements au trait fin, d'une seule couleur (`currentColor`), tirés de la tradition chrétienne.
-- Mouvement lent et calme (240 à 400 ms, courbe douce), supprimé si l'appareil demande moins de mouvement.
+- Mouvement lent et calme (240 à 420 ms, courbe douce ; le retour plus bref que l'aller), supprimé si l'appareil demande moins de mouvement.
 
 ## Colors
 

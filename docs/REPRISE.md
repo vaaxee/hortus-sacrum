@@ -55,6 +55,11 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
   annonce un texte ou une révision que la base n'a pas reçus. Corriger un texte **sans monter sa `revision`** ne le livre
   donc pas aux appareils déjà amorcés (c'était déjà la règle).
+- **La page qui se déploie** (25 déc., branche `claude/anim-page`) : `app/src/lib/deploiement.ts`, appelé par `onNavigate` dans
+  `+layout.svelte`, dessin dans `design/deploiement.css`. De la liste à une prière, la page s'ouvre depuis la ligne touchée (420 ms) ;
+  au retour, elle s'y range (340 ms), et la case dessine son brin ensuite. Une page dit qu'elle est prête par `data-prete` sur
+  `<main>` ; au-delà de 900 ms, ou sans l'API, ou avec le mouvement réduit, ou pendant le glissement de retour d'iOS, le changement
+  est immédiat. Quitter une prière sans la cocher ramène aussi à sa ligne. Pas de vignettes dans la liste : une image par page.
 - **Le jour courant** (24 déc., branche `claude/date-du-jour`) : une seule source, `app/src/lib/jour.svelte.ts` (règles pures dans
   `jour.ts`) ; ne plus écrire `iso(new Date())` dans une page, mais `dateDeLaPage()` ou `jourCourant.date`. La liste, les
   calendriers et les dévotions changent à minuit (heure locale) et au retour sur l'app. Une page où l'on prie ou lit
@@ -65,6 +70,11 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 - Rappels push : Supabase `jlbcpkmysmdehjocqzmb`, `supabase/functions/*`, sans compte (identifiant d'appareil).
 - Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
+- **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
+  `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
+  Aucun texte propre : titres, offrandes et fins de dizaine sont lus dans les sections de la page (`mystereDe`, `chapelet.ts`), prières
+  insérées comprises. Compte gardé sur l'appareil pour le jour et ses mystères (règle de `reprise.ts`) ; il ne coche rien : « Fait »
+  reste sur la page. L'écran allumé est désormais dans `veille.ts`, partagé avec le mode église.
 
 ## Bibliothèque (14 nov.)
 
@@ -231,6 +241,9 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     `docs/conception/MOTIFS_DE_COMMUNION_2026-12-24.md`. Décisions : roulement automatique de la réparation (sur la carte
     seulement ; amende le « pas de roue des intentions » du 21 nov.), péchés personnels sous « les miens », motif du temps
     un jour sur deux dans les longs temps, intentions personnelles inchangées dans leur volet.
+    **Petits gestes : faits (25 déc., branche `claude/anim-gestes`)** : la carte se referme (vantaux en 600 ms, puis fondu ; aussi par
+    le bouton retour) ; le cierge du mode église s'allume en fondu ; d'un jour à l'autre, la page glisse de 24 px dans le sens du temps
+    (`deploiement.ts`) ; le filet d'un moment achevé se dore, une fois, quand on coche sa dernière ligne.
 15. **Illustrations anciennes : faites (24 déc., branche `claude/illustrations`).** 231 œuvres du domaine public, une par page,
     **en couleur seulement** (décision du 24 déc. : ni gravure, ni image en deux tons ; branche `claude/illustrations-couleur`),
     choisies d'après la fête, le temps, le jour de la semaine ou la pratique :
@@ -240,6 +253,10 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     jour, plein écran au toucher.
     **Arche à la couleur du jour, remplie par l'œuvre, cartes de communion dessous : fait (24 déc., branche `claude/arche-du-jour`)** :
     `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`. Animations : à venir, dans un second temps.
+    **Ouverture du jour : faite (25 déc., branche `claude/anim-ouverture`)** : à la première ouverture du jour (`jour-leve` dans
+    `localStorage`), l'écran d'accueil se lève en 1,6 s (trait à la couleur liturgique, lumière dans l'arche, puis la fête et
+    l'introït) ; un toucher l'achève, « Entrer au jardin » répond dès le début, et les jours de noir n'ont pas de lumière. L'accueil
+    nomme désormais l'office du jour.
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :

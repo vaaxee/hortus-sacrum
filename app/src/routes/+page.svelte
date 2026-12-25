@@ -1,10 +1,11 @@
 <script lang="ts">
 	import { dateDeLaPage, jourCourant, jourTenu } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
-	import { pushState } from '$app/navigation';
+	import { afterNavigate, pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { introitVersCorps, iso, RANG, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
+	import { deploie } from '#lib/deploiement.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Case from '#lib/design/Case.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -109,14 +110,26 @@
 	// jour chargé : seules les pratiques du rang choisi et au-dessus (réglage gardé pour ce jour, sur cet appareil)
 	let seuil = $state<Rang>('supererogatoria');
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
+	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
+	let revenuDe = $state('');
+	let vientDeFaire = false;
+	afterNavigate((n) => {
+		if (n.from?.route.id === '/pratique/[id]' && n.from.params?.id) revenuDe = `#ligne-${n.from.params.id}`;
+		// « Fait » ramène par goto(), les autres retours par un lien ou l'historique
+		vientDeFaire = n.type === 'goto';
+	});
 	$effect(() => {
-		const h = page.url.hash;
+		// la prière quittée passe avant l'adresse, qui peut garder la ligne de la précédente « Fait »
+		const h = revenuDe || decodeURIComponent(page.url.hash);
 		if (!jr || !h.startsWith('#ligne-') || ancreFaite === h) return;
-		const el = document.getElementById(decodeURIComponent(h.slice(1)));
+		const el = document.getElementById(h.slice(1));
 		if (!el) return;
 		ancreFaite = h;
-		el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+		// « Fait » vient d'être touché dans la prière : son moment est peut-être achevé
+		if (vientDeFaire) momentTouche = jr.lignes.find((l) => h === `#ligne-${l.id}`)?.moment ?? null;
+		const dUnCoup = deploie() || matchMedia('(prefers-reduced-motion: reduce)').matches;
+		el.scrollIntoView({ block: 'center', behavior: dUnCoup ? 'auto' : 'smooth' });
 	});
 	$effect(() => {
 		let v: string | null = null;
@@ -151,12 +164,19 @@
 	const lectures = $derived(etatLectures?.lectures ?? []);
 	const lues = $derived(etatLectures?.lues ?? 0);
 	async function lire(id: string) {
+		momentTouche = 'journee';
 		if (coches[id]) await db.coches.where('[date+elementId]').equals([date, id]).delete();
 		else await db.coches.add({ date, elementId: id, rang: 0, horodatage: new Date().toISOString() });
 	}
 
 	// avancement : chaque ligne compte pour une, et « Lectures du jour » pour une
 	const total = $derived(lignes.length + (lectures.length ? 1 : 0));
+	/** Moment où l'on vient de cocher : s'il s'achève, l'or court le long de son filet, une fois ; jamais à la simple ouverture. */
+	let momentTouche = $state<Moment | null>(null);
+	function cocherIci(l: Ligne, fait: number) {
+		momentTouche = l.moment;
+		return cocher(l, date, fait, idsPratiques);
+	}
 	const faits = $derived(lignes.filter(finie).length + (lectures.length && lues === lectures.length ? 1 : 0));
 
 	// durées d'après les pages composées
@@ -350,6 +370,10 @@
 
 {#if jour && accueil && estAujourdhui}
 	<Accueil
+		{date}
+		fete={jour.office}
+		couleur={jour.couleur === 'blanc' ? 'var(--hs-lit-or)' : teinte(jour)}
+		deuil={jour.couleur === 'noir'}
 		introit={jour.introit_incipit ?? ''}
 		introitFr={jour.introit?.fr?.[0] ?? ''}
 		invocation={jour.martyrologe.map((m) => invocation(m.texte)?.texte).find(Boolean) ?? ''}
@@ -380,7 +404,7 @@
 {/if}
 {#if jour}
 	<div class="bandeau" style="background: {teinte(jour)}"></div>
-	<main class="ecran entree">
+	<main class="ecran entree" data-prete={jr ? date : undefined}>
 		<header class="jour">
 			<p class="date pc chiffres-alignes">
 				<a class="pas" href="/?date={decaler(-1)}" aria-label="Jour précédent"><Icone nom="retour" taille={16} /></a>
@@ -553,7 +577,7 @@
 					{@const avecLectures = moment === 'journee' && lectures.length > 0}
 					{@const nFaits = elements.filter(finie).length + (avecLectures && lues === lectures.length ? 1 : 0)}
 					{@const nTout = elements.length + (avecLectures ? 1 : 0)}
-					<div class="tete" class:acheve={nFaits === nTout}>
+					<div class="tete" class:acheve={nFaits === nTout} class:touche={momentTouche === moment}>
 						<div class="filet-moment" aria-hidden="true">
 							<span></span><Icone nom={moment === 'matin' ? 'matin' : moment === 'soir' ? 'soir' : 'midi'} taille={24} /><span></span>
 						</div>
@@ -567,7 +591,7 @@
 							{@const sous = sousTitre(l)}
 							{@const m = minutesDUneRecitation(l, vie.corps)}
 							<li class:fini={fait >= n} id="ligne-{l.id}">
-								<Case libelle={l.titre} bind:cochee={() => fait >= n, () => cocher(l, date, fait, idsPratiques)} />
+								<Case libelle={l.titre} bind:cochee={() => fait >= n, () => cocherIci(l, fait)} />
 								<div class="corps">
 									<a class="titre" href="/pratique/{encodeURIComponent(l.id)}{suffixe}"><span class="fil">{l.titre}</span></a>
 									{#if sous}<span class="sous">{sous}</span>{/if}
@@ -581,7 +605,7 @@
 								{#if n > 1}
 									<button
 										class="medaillon brut"
-										onclick={() => fait < n && cocher(l, date, fait, idsPratiques)}
+										onclick={() => fait < n && cocherIci(l, fait)}
 										aria-disabled={fait >= n}
 										aria-label={fait < n ? `${fait} sur ${n} : compter une récitation de plus` : `${n} sur ${n} : tout est dit`}
 									>
@@ -884,6 +908,12 @@
 		place-items: center;
 		animation: venir-carte 700ms var(--hs-courbe);
 	}
+	@media (prefers-reduced-motion: reduce) {
+		.voile-couronne,
+		.acheve.touche .filet-moment span::after {
+			animation: none;
+		}
+	}
 	@keyframes venir-carte {
 		from {
 			opacity: 0;
@@ -946,6 +976,28 @@
 		flex: 1;
 		height: 4px;
 		border-block: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
+	/* moment achevé : l'or emplit le filet, à partir de l'icône */
+	.acheve .filet-moment span {
+		position: relative;
+	}
+	.acheve .filet-moment span::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		background: var(--hs-or);
+		transform-origin: right;
+	}
+	.acheve.touche .filet-moment span::after {
+		animation: dorer 600ms var(--hs-courbe) both;
+	}
+	.acheve .filet-moment span:last-child::after {
+		transform-origin: left;
+	}
+	@keyframes dorer {
+		from {
+			transform: scaleX(0);
+		}
 	}
 	.tete h2 {
 		font-size: var(--hs-t2);

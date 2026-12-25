@@ -57,14 +57,22 @@ function caractere(x: number, y: number): Range | null {
 	return r;
 }
 
-/** Fait un changement de mise en page en gardant à sa hauteur la ligne lue. En tête de page, rien ne bouge. */
-export async function garderLaLigne(changer: () => void | Promise<void>): Promise<void> {
+/**
+ * Fait un changement de mise en page en gardant à sa hauteur la ligne lue. En tête de page, rien ne bouge. `jouer` peut
+ * envelopper le changement d'une transition de vue : le repère est pris avant, car pendant la capture aucun point ne se lit.
+ */
+export async function garderLaLigne(
+	changer: () => void | Promise<void>,
+	jouer: (faire: () => Promise<void>) => unknown = (faire) => faire()
+): Promise<void> {
 	let repere: Range | null = null;
 	if (window.scrollY > 0)
 		for (let y = HAUT; !repere && y < window.innerHeight * 0.8; y += 16) {
 			for (const part of [0.5, 0.25, 0.1]) if ((repere = caractere(window.innerWidth * part, y))) break;
 		}
 	const avant = repere?.getBoundingClientRect().top;
-	await changer();
-	if (repere && avant !== undefined) window.scrollBy(0, repere.getBoundingClientRect().top - avant);
+	await jouer(async () => {
+		await changer();
+		if (repere && avant !== undefined) window.scrollBy(0, repere.getBoundingClientRect().top - avant);
+	});
 }
