@@ -43,6 +43,9 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
+- **Occurrences rares du calendrier** (24 déc., branche `claude/calendrier-2029-2030`) : Annonciation 2029 remise au 9 avril ;
+  9 et 30 décembre 2030 nommés, avec leur Introït. Règles, autres jours touchés et écarts restants à trancher :
+  `docs/cahier/DECISIONS_ET_LIMITES.md`, « Occurrences rares ». Test : `cd engine && python3 tests/test_occurrences_1954.py`.
 - **Fluidité** (24 déc., branche `claude/fluidite`) : ce qui coûte ne se fait que si l'on en a besoin. Détail et mesures :
   `docs/audits/FLUIDITE_2026-12-24.md`. À savoir avant de toucher à la livraison : `scripts/seed.mjs` écrit
   `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste

@@ -231,6 +231,8 @@ def frname(key: str) -> str:
     fr, la = do.title("Sancti/" + key)
     if fr and not re.search(r"(Confessoris|Martyris|Virginis|Episcopi|Papæ|infra|Infra|Octava |Vigilia)", fr):
         return fr
+    if not fr and not la and (vise := do.renvoi("Sancti/" + key)):
+        return frname(vise.split("/")[-1])
     return fr or la or key
 
 
@@ -313,6 +315,7 @@ def color(name: str, d: D, istemp: bool) -> str:
 
 SATBVM = "Office de la Sainte Vierge le samedi"
 TEMPORA_NAMES = {"Nat1-0": "Dimanche dans l’octave de Noël", "Nat2-0": "Très Saint Nom de Jésus",
+                 "Nat30": "6e jour dans l’octave de Noël",
                  "Epi3-0": "3e dimanche après l’Épiphanie (anticipé au samedi)"}
 
 
@@ -415,6 +418,11 @@ def _cands(d: D):
         if loc.get("years") and d.year not in loc["years"]:
             continue
         cands.append([loc["rank_value"], loc["office"], loc.get("latin", ""), False, loc.get("path", ""), loc])
+    if not cands and md == "12-30":
+        # seul jour de l'octave de Noël sans fête : quand le dimanche n'y est pas transféré, on fait de l'octave
+        # (Additiones, tit. III, n. 2 ; DO, Tempora/Nat30)
+        val = "Tempora/Nat30"
+        cands = [[do.rank_value(val), TEMPORA_NAMES["Nat30"], do.title(val)[1] or "", True, val, None]]
     if not cands:
         cands = [[1.0, "Férie", "", True, "", None]]
     return cands, origin
