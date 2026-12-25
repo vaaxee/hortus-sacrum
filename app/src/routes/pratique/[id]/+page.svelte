@@ -245,16 +245,6 @@
 <svelte:head><title>{titre || 'Pratique'} — Hortus Sacrum</title></svelte:head>
 
 <!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
-{#if auxGrains}
-	<ChapeletGrains
-		{date}
-		mysteres={ligneVue?.sousTitre ?? ''}
-		{dizaines}
-		oeuvres={oeuvresDesMysteres}
-		fermer={() => history.back()}
-		achever={apresLesGrains}
-	/>
-{/if}
 <main class="page" class:entree={!!vie.jr} bind:this={main}>
 	<div class="barre-page">
 		<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
@@ -362,6 +352,16 @@
 		{/if}
 	{/if}
 </main>
+{#if auxGrains}
+	<ChapeletGrains
+		{date}
+		mysteres={ligneVue?.sousTitre ?? ''}
+		{dizaines}
+		oeuvres={oeuvresDesMysteres}
+		fermer={() => history.back()}
+		achever={apresLesGrains}
+	/>
+{/if}
 
 <style>
 	.retour {
