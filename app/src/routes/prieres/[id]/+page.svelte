@@ -164,7 +164,7 @@
 	<main class="ecran entree">
 		<a class="retour interface" href="/prieres"><Icone nom="retour" taille={16} /> {texte.v.partie || 'Prières'}</a>
 
-		<header>
+		<header class="portique">
 			<h1>{t.titre}</h1>
 			<p class="marques">
 				<span class="cartouche {ORIGINE[t.origine][0]}">{etiquetteSource(t)}</span>

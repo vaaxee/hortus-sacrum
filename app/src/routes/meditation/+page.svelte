@@ -113,7 +113,7 @@
 <main class="ecran entree">
 	<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
 
-	<header>
+	<header class="portique">
 		<p class="etiquette">Méditation · {dateLongue}</p>
 		{#if m}
 			<h1>{m.titre}</h1>

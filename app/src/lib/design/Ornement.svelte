@@ -16,12 +16,35 @@
 		| 'chrisme'
 		| 'lis'
 		| 'brin'
+		| 'petales'
 		| 'croix'
 		| 'croix-pattee';
 
 	let { nom, taille = 24, titre = '' }: { nom: Nom; taille?: number; titre?: string } = $props();
 	const uid = $props.id();
 </script>
+
+{#snippet fleurs()}
+	<!-- grecque : bande de quatre-feuilles et de losanges, entre deux traits (évangéliaires de Constantinople, v. 1100) -->
+	<svg class="bande fleurs da-grecque" height="12" width="100%" aria-hidden="true">
+		<defs>
+			<pattern id="{uid}-f" width="44" height="12" patternUnits="userSpaceOnUse">
+				<path class="lisere" d="M0 .5h44M0 11.500h44" />
+				{#each [5.5, 27.5] as x, i (x)}
+					<g class={i ? 'vert' : 'bleu'} transform="translate({x} 6)">
+						{#each [45, 135, 225, 315] as a (a)}<path
+								transform="rotate({a})"
+								d="M0 0C1.800-1.800 1.800-3.900 0-5.200C-1.800-3.900-1.800-1.800 0 0Z"
+							/>{/each}
+					</g>
+					<path class="losange" d="M{x + 11} 2.300l3.700 3.700l-3.700 3.700l-3.700-3.700z" />
+					<circle class="rouge" cx={x + 11} cy="6" r="1.300" />
+				{/each}
+			</pattern>
+		</defs>
+		<rect width="100%" height="12" fill="url(#{uid}-f)" />
+	</svg>
+{/snippet}
 
 {#if nom === 'fleuron'}
 	<!-- filet d'or avec fleuron centré -->
@@ -67,14 +90,7 @@
 		</defs>
 		<rect width="100%" height="12" fill="url(#{uid}-r)" />
 	</svg>
-	<svg class="bande da-grecque" height="8" width="100%" aria-hidden="true">
-		<defs>
-			<pattern id="{uid}-g" width="16" height="8" patternUnits="userSpaceOnUse">
-				<path d="M0 7.5h12.5v-7h-9v4.5h5.5v-2" fill="none" stroke="currentColor" stroke-width="0.75" />
-			</pattern>
-		</defs>
-		<rect width="100%" height="8" fill="url(#{uid}-g)" />
-	</svg>
+	{@render fleurs()}
 {:else if nom === 'laurier'}
 	<svg class="bande" height="12" width="100%" aria-hidden="true">
 		<defs>
@@ -102,7 +118,7 @@
 	</svg>
 {:else if nom === 'mosaique'}
 	<!-- tesselles byzantines : petits carrés et losanges, or, lapis, vert, rubis -->
-	<svg class="bande mosaique" height="14" width="100%" aria-hidden="true">
+	<svg class="bande mosaique da-latine" height="14" width="100%" aria-hidden="true">
 		<defs>
 			<pattern id="{uid}-m" width="28" height="14" patternUnits="userSpaceOnUse">
 				<rect x=".5" y=".5" width="13" height="13" fill="none" stroke="var(--hs-or)" stroke-width="0.75" />
@@ -118,6 +134,7 @@
 		</defs>
 		<rect width="100%" height="14" fill="url(#{uid}-m)" />
 	</svg>
+	{@render fleurs()}
 {:else}
 	<svg
 		class="motif"
@@ -169,6 +186,16 @@
 				<path class="trace" pathLength="1" d="M12 20V6" />
 				<path class="trace" pathLength="1" d="M12 14c-3.4-.4-5.400-2.400-6-5.600c3.400.2 5.400 2.200 6 5.600z" />
 				<path class="trace" pathLength="1" d="M12 10.500c3-.4 4.800-2.200 5.400-5c-3 .2-4.800 2-5.400 5z" />
+			</g>
+		{:else if nom === 'petales'}
+			<!-- grecque : la fleur qui s'ouvre dans la case cochée, pétale après pétale -->
+			<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+				{#each [45, 135, 225, 315] as a (a)}<path
+						class="trace"
+						pathLength="1"
+						transform="translate(12 12) rotate({a})"
+						d="M0 0C4.500-3.500 4.500-8 0-11C-4.500-8-4.500-3.500 0 0Z"
+					/>{/each}
 			</g>
 		{:else if nom === 'croix-pattee'}
 			<!-- croix pattée : bras évasés, au trait -->
@@ -226,6 +253,25 @@
 	.bande {
 		display: block;
 		color: var(--hs-or);
+	}
+	.fleurs .lisere {
+		fill: none;
+		stroke: var(--grec-lisere);
+		stroke-width: 0.75;
+	}
+	.fleurs .losange {
+		fill: none;
+		stroke: var(--hs-or-texte);
+		stroke-width: 0.9;
+	}
+	.fleurs .bleu {
+		fill: var(--grec-bleu);
+	}
+	.fleurs .vert {
+		fill: var(--grec-vert);
+	}
+	.fleurs .rouge {
+		fill: var(--grec-rouge);
 	}
 	.motif {
 		display: inline-block;

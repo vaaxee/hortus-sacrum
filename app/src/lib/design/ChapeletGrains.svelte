@@ -92,7 +92,7 @@
 			{#if ici}<circle class="anneau" r="9.5" style:transform="translate({ici.x}px, {ici.y}px) scale({ici.gros ? 1.35 : 1})" />{/if}
 		</svg>
 		<span class="croix" aria-hidden="true"><Ornement nom="croix-pattee" taille={20} /></span>
-		<span class="niche" aria-hidden="true">
+		<span class="niche chapelet-niche" aria-hidden="true">
 			{#each oeuvres as o, i (i)}
 				{#if o}<img src={fichier(o)} alt="" class:vu={i === dizaine} style:object-position={cadrage(o)} style:background={o.fond} />{/if}
 			{/each}

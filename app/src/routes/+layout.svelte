@@ -4,6 +4,7 @@
 	import '#lib/design/tokens.css';
 	import '#lib/design/deploiement.css';
 	import '../app.css';
+	import '#lib/design/grecque.css';
 	import { onMount } from 'svelte';
 	import { beforeNavigate, onNavigate } from '$app/navigation';
 	import { page } from '$app/state';
