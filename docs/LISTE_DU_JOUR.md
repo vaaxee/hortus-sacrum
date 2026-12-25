@@ -35,6 +35,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 |---|---|---|---|
 | Angélus (6 h, midi, 18 h) ; Regina Cæli au temps pascal | ordinaire | Paroissien 1890 ; indulgences : Beringer 1925, t. I, n° 428 | à recopier |
 | Prière pour les agonisants — **rappelée trois fois** (matin, midi, soir) | ordinaire | *Jardin*, p. 6 | livret ✔ |
+| Laudate Dominum (Ps. CXVI), après chaque Angélus — **trois fois** | ordinaire | Ench. 1952, n° 25 (latin) ; Guéranger, 1911, t. III, p. 100 (français) ; pratique de sainte Mechtilde | `gueranger:laudate-dominum` ✔ |
 | Flèche d'or — **rappelée trois fois** | ordinaire | *Jardin*, p. 39 | livret ✔ |
 | Chapelet | ordinaire | — | — |
 | Couronne du Sacré-Cœur = *Triple Couronne d'or*, chaque jour (1re lun. mer. sam. ; 2e mar. ven. ; 3e jeu. dim.) | ordinaire | *Jardin*, p. 21-25 | livret ✔ |

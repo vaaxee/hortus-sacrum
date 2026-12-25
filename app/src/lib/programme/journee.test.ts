@@ -113,16 +113,36 @@ describe('journee()', () => {
 		expect(l.invites).toContain('prog:fin-dizaine-o-marie');
 	});
 
-	it('Angélus : Flèche d’or à chaque fois, prière pour les agonisants à midi seulement', () => {
+	it('Angélus : Laudate Dominum et Flèche d’or à chaque fois, prière pour les agonisants à midi seulement', () => {
 		const l = ligne(calculer('2026-12-01'), 'prog:angelus')!;
 		expect(l.heures).toEqual(['06:00', '12:00', '18:00']);
-		expect(l.sections.map((s) => s.texte)).toEqual(['paroissien:angelus', 'janvier:fleche-d-or', 'jardin:priere-pour-les-agonisants']);
-		expect(l.sections[2].heure).toBe('12:00');
+		expect(l.sections.map((s) => s.texte)).toEqual([
+			'paroissien:angelus',
+			'gueranger:laudate-dominum',
+			'mechtilde1921:trois-laudate-dominum',
+			'janvier:fleche-d-or',
+			'jardin:priere-pour-les-agonisants'
+		]);
+		expect(l.sections[2].genre).toBe('notice');
+		expect(l.sections[4].heure).toBe('12:00');
 	});
 
 	it('temps pascal : Regina cæli ; samedi saint : les deux', () => {
 		expect(textesDe(calculer('2027-04-03'), 'prog:angelus').slice(0, 1)).toEqual(['beringer:regina-caeli']);
 		expect(textesDe(calculer('2027-03-27'), 'prog:angelus').slice(0, 2)).toEqual(['paroissien:angelus', 'beringer:regina-caeli']);
+	});
+
+	it('Laudate Dominum de sainte Mechtilde : trois fois chaque jour de l’année, après l’Angélus ou le Regina cæli', () => {
+		for (const j of CALENDRIER) {
+			const l = ligne(calculer(j.date), 'prog:angelus')!;
+			expect(l.heures, j.date).toHaveLength(3);
+			const t = l.sections.filter((s) => s.genre === 'texte').map((s) => s.texte);
+			const k = t.indexOf('gueranger:laudate-dominum');
+			expect(t.lastIndexOf('gueranger:laudate-dominum'), j.date).toBe(k);
+			expect(['paroissien:angelus', 'beringer:regina-caeli'], j.date).toContain(t[k - 1]);
+			// aucune heure propre : le psaume est dit à chacune des trois
+			expect(l.sections.find((s) => s.texte === 'gueranger:laudate-dominum')?.heure, j.date).toBeUndefined();
+		}
 	});
 
 	it('prière du matin : Salve après l’invocation à la Vierge, Crux ave et agonisants à la fin', () => {

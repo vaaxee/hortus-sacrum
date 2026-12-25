@@ -35,3 +35,8 @@ gertrude:autre-salut-plaies ; p. 410-412 = gertrude:pater-pour-les-morts.
 
 Masculin (décision de l'utilisateur du 22 déc. 2026) : une seule forme, p. 334, « votre servante, pour laquelle » →
 « votre serviteur, pour lequel » ; texte imprimé gardé dans corps_source.
+
+Ajoutée le 25 déc. 2026 (décision de l'utilisateur : le psaume CXVI trois fois par jour, après chaque Angélus) :
+p. 261-263 (III, ch. XVIII), trois-laudate-dominum, lue sur l'image (vues 292-294) : « personneetlui » (espace tombée) → « personne et lui » ;
+        « son âme. elle » → virgule. Vision de l'anneau aux sept perles passée (« […] »). Le guillemet ouvert à
+        « Qu'elle récite » n'est pas refermé dans l'édition : gardé.

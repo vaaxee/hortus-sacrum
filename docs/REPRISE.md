@@ -273,3 +273,8 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     livré porte la formule de la concession, ou une formule qu'elle admet (`formule_originale` dans `indulgences.json`). Ajoutés :
     prière du matin (Credo latin et trois actes, 14 ans), oraison à saint Gabriel (3 ans). Les textes livrés en français seul restent
     hors du compte : `docs/audits/COMPTEUR_INDULGENCES_2026-12-24.md`.
+18. **Laudate Dominum trois fois par jour : fait (25 déc., branche `claude/laudate-mechtilde`).** Décision de l'utilisateur : le psaume
+    CXVI après chaque Angélus (et Regina cæli), sans ligne de plus. La pratique est de sainte Mechtilde, non de sainte Gertrude ; source
+    première trouvée : *Le Livre de la grâce spéciale*, III, ch. XVIII, p. 261-263 (aurore, messe, soir), donnée en notice. Le midi
+    tient lieu de « la messe », par décision. Latin de l'Enchiridion de 1952, n° 25 (500 jours chaque fois), français de Guéranger. Pas de
+    Gloria Patri : ni la concession ni les deux livres n'en parlent.
