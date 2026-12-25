@@ -96,6 +96,7 @@ test('grecque : la case est un losange où s’ouvre une fleur, et le doigt l’
 	await expect(c).toHaveCSS('rotate', '45deg');
 	await expect(c.locator('.trace')).toHaveCount(0);
 	// un toucher à 20 px du centre, hors du losange, coche encore
+	await c.evaluate((e) => e.scrollIntoView({ block: 'center' }));
 	const b = (await c.boundingBox())!;
 	await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2 + 20);
 	await expect(c).toHaveAttribute('aria-checked', 'true');
