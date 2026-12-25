@@ -117,9 +117,10 @@
 		if (n.from?.route.id === '/pratique/[id]' && n.from.params?.id) revenuDe = `#ligne-${n.from.params.id}`;
 	});
 	$effect(() => {
-		const h = page.url.hash || revenuDe;
+		// la prière quittée passe avant l'adresse, qui peut garder la ligne de la précédente « Fait »
+		const h = revenuDe || decodeURIComponent(page.url.hash);
 		if (!jr || !h.startsWith('#ligne-') || ancreFaite === h) return;
-		const el = document.getElementById(decodeURIComponent(h.slice(1)));
+		const el = document.getElementById(h.slice(1));
 		if (!el) return;
 		ancreFaite = h;
 		// « Fait » vient d'être touché dans la prière : son moment est peut-être achevé

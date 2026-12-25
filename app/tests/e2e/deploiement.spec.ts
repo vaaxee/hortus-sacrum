@@ -80,6 +80,15 @@ test('sans la cocher, le lien et le bouton retour ramènent à sa ligne', async 
 	await page.goBack();
 	await expect(soir).toBeInViewport({ ratio: 1 });
 	expect((await vues(page)).map((v) => v.sens)).toEqual(['aller', 'retour', 'aller', 'retour']);
+
+	// l'adresse garde la ligne d'une prière faite plus tôt : une autre, quittée ensuite, ramène à la sienne
+	await ligne(page).locator('a.titre').click();
+	await page.getByRole('checkbox', { name: 'Prière du matin et offrande : fait' }).click();
+	await expect(ligne(page)).toBeInViewport({ ratio: 1 });
+	await soir.locator('a.titre').click();
+	await expect(page.locator('section.priere').first()).toBeVisible();
+	await page.goBack();
+	await expect(soir).toBeInViewport({ ratio: 1 });
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
