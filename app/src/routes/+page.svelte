@@ -113,8 +113,11 @@
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
 	let revenuDe = $state('');
+	let vientDeFaire = false;
 	afterNavigate((n) => {
 		if (n.from?.route.id === '/pratique/[id]' && n.from.params?.id) revenuDe = `#ligne-${n.from.params.id}`;
+		// « Fait » ramène par goto(), les autres retours par un lien ou l'historique
+		vientDeFaire = n.type === 'goto';
 	});
 	$effect(() => {
 		// la prière quittée passe avant l'adresse, qui peut garder la ligne de la précédente « Fait »
@@ -124,8 +127,7 @@
 		if (!el) return;
 		ancreFaite = h;
 		// « Fait » vient d'être touché dans la prière : son moment est peut-être achevé
-		if (page.url.hash)
-			momentTouche = jr.lignes.find((l) => h === `#ligne-${encodeURIComponent(l.id)}` || h === `#ligne-${l.id}`)?.moment ?? null;
+		if (vientDeFaire) momentTouche = jr.lignes.find((l) => h === `#ligne-${l.id}`)?.moment ?? null;
 		const dUnCoup = deploie() || matchMedia('(prefers-reduced-motion: reduce)').matches;
 		el.scrollIntoView({ block: 'center', behavior: dUnCoup ? 'auto' : 'smooth' });
 	});
