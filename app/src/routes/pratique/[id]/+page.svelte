@@ -249,7 +249,9 @@
 		<p class="etiquette">{dateFr}</p>
 		<h1>{titre}</h1>
 		{#if ligneVue?.sousTitre}<p class="sous-titre">{ligneVue.sousTitre}</p>{/if}
-		{#if ligne?.heures?.length}<p class="petit">{ligne.heures.join(' · ')}</p>{/if}
+		{#if ligne?.heures?.length}<p class="petit">{ligne.heures.join(' · ')}</p>{:else if ligne?.fois}<p class="petit">
+				{ligne.fois} fois par jour
+			</p>{/if}
 		{#if ligne && minutesDUneRecitation(ligne, vie.corps) > 0}<p class="petit">
 				≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}
 			</p>{/if}

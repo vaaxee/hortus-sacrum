@@ -27,7 +27,7 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 
 ## Vocabulaire (`app/src/lib/programme/types.ts`)
 
-- `Quand` : `jours_semaine`, `semaines_du_mois`, `mois`, `tempora`, `dates` (« MM-JJ » / « AAAA-MM-JJ »), `office`
+- `Quand` : `jours_semaine`, `semaines_du_mois`, `mois`, `annees` (« paires » / « impaires », année civile), `tempora`, `dates` (« MM-JJ » / « AAAA-MM-JJ »), `office`
   (regex), `code_tempora` (code du temporal, « Quadp3-2 »), `autour` (jours comptés autour d'une ancre : « MM-JJ »,
   `{ jour }`, `{ rang, jour_semaine }`, `{ profil: 'bapteme' }`, date du profil spirituel fournie par
   `Contexte.profil` / `datesDuProfil`, ou `{ fete: 'Sancti/03-25' }`, fête au jour où le calendrier la célèbre,
@@ -38,6 +38,8 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 - `Section` : `texte`, `notice`, `point`, `champ`, `editorial` (titre de mise en page), `partie` (titre repliable qui regroupe
   les sections suivantes ; `replie` = fermée à l'ouverture).
 - `Insertion` / `Coupure` : points d'insertion (`repartir` : une section par passage d'un point répété, fruit de chaque mystère) (fin de dizaine, Angélus, prières du matin et du soir, fin de l'office du saint).
+- `page.fois` : nombre de récitations (cases) quand le livre n'en donne pas les heures (salut des plaies : 5) ; `page.heures`
+  l'emporte et sert aussi aux rappels.
 - `EntreeProgramme.motif` : descriptif, ne filtre rien.
 
 ## Règles

@@ -88,7 +88,8 @@
 						<li>
 							<span class="case"></span>{l.titre}{#if sous(l)}
 								<em>— {sous(l)}</em>{/if}{#if (l.heures?.length ?? 0) > 1}
-								<span class="fois">({l.heures!.join(', ')})</span>{/if}
+								<span class="fois">({l.heures!.join(', ')})</span>{:else if l.fois}
+								<span class="fois">({l.fois} fois)</span>{/if}
 						</li>
 					{/each}
 					{#if m === 'journee'}

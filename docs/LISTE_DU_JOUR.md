@@ -41,7 +41,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Couronne angélique = chapelet de S. Michel, le **mardi** | ordinaire | *Jardin*, p. 28 | livret ✔ |
 | Chapelet des Morts (Pie IX, 1873), le **lundi** | ordinaire | Beringer 1925, t. II | à recopier (A_FOURNIR n° 4) |
 | (rotation des couronnes : formule (a), révisable) | | | |
-| 15 oraisons de sainte Brigitte (compteur depuis le 1er janvier 2027, sans les promesses) | ordinaire | *Jardin*, p. 43 | livret ✔ |
+| 15 oraisons de sainte Brigitte (chaque jour, sans terme, sans les promesses) | ordinaire | *Jardin*, p. 43 | livret ✔ |
 | Vendredi, 15 h : devant le Crucifix | propre | *Jardin*, p. 71 | livret ✔ |
 
 **Pièces à répéter dans la journée** : une case cochée le matin reste visible

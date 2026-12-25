@@ -8,7 +8,7 @@ import { basculerFait, marquerFaits } from '../suivi.ts';
 import { recitations } from './bilan.ts';
 import type { Ligne } from './types.ts';
 
-export type Suivable = Pick<Ligne, 'id' | 'heures' | 'annotations'>;
+export type Suivable = Pick<Ligne, 'id' | 'heures' | 'fois' | 'annotations'>;
 
 /** Pratiques du plan qui annotent la ligne (elles se cochent avec elle). */
 const pratiquesAnnotees = (l: Suivable, pratiques: Set<string>) => [

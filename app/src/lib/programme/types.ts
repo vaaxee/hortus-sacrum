@@ -4,6 +4,7 @@
  * journee() (journee.ts), sans rien stocker.
  */
 import type { Renvoi } from '../markup.ts';
+import type { Annees } from '../types.ts';
 
 /**
  * Quand une entrée ou une section vaut. Toutes les clés présentes doivent être vraies (ET) ; dans une liste, un seul
@@ -15,6 +16,8 @@ export interface Quand {
 	/** Rang de la semaine dans le mois : jours 1-7 → 1, 8-14 → 2… */
 	semaines_du_mois?: number[];
 	mois?: number[];
+	/** Années civiles paires ou impaires : ce qui se dit une année sur deux. */
+	annees?: Annees;
 	/** Temps liturgique, tel que le calendrier l'écrit (« Temps pascal », « Temps du Carême »…). */
 	tempora?: string[];
 	/** « MM-JJ » (chaque année) ou « AAAA-MM-JJ ». */
@@ -166,6 +169,8 @@ export interface EntreeProgramme {
 		moment: Moment;
 		ordre: number;
 		heures?: string[];
+		/** Nombre de récitations dans la journée quand le livre n'en donne pas les heures : autant de cases, sans rappel. */
+		fois?: number;
 		sections: Section[];
 		/** Sous-titre de la ligne (la couronne ou les mystères du jour). */
 		sous_titre?: string | { selon: 'jour_semaine'; valeurs: string[] };
@@ -303,6 +308,8 @@ export interface Ligne {
 	moment: Moment;
 	ordre: number;
 	heures?: string[];
+	/** Récitations sans heures données (salut des plaies : cinq). */
+	fois?: number;
 	sections: SectionResolue[];
 	/** Entrées insérées dans la page, cochées avec elle. */
 	invites: string[];
