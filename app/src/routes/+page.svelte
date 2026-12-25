@@ -370,6 +370,10 @@
 
 {#if jour && accueil && estAujourdhui}
 	<Accueil
+		{date}
+		fete={jour.office}
+		couleur={jour.couleur === 'blanc' ? 'var(--hs-lit-or)' : teinte(jour)}
+		deuil={jour.couleur === 'noir'}
 		introit={jour.introit_incipit ?? ''}
 		introitFr={jour.introit?.fr?.[0] ?? ''}
 		invocation={jour.martyrologe.map((m) => invocation(m.texte)?.texte).find(Boolean) ?? ''}

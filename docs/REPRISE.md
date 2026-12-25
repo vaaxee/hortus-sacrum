@@ -45,7 +45,9 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
 - **Occurrences rares du calendrier** (24 déc., branche `claude/calendrier-2029-2030`) : Annonciation 2029 remise au 9 avril ;
   9 et 30 décembre 2030 nommés, avec leur Introït. Règles, autres jours touchés et écarts restants à trancher :
-  `docs/cahier/DECISIONS_ET_LIMITES.md`, « Occurrences rares ». Test : `cd engine && python3 tests/test_occurrences_1954.py`.
+  `docs/cahier/DECISIONS_ET_LIMITES.md`, « Occurrences rares ». Suite (25 déc., branche `claude/calendrier-occurrences`) : fêtes qui
+  l'emportent sur un petit dimanche, samedis de la Sainte Vierge, dimanche anticipé, commémoraisons ; les points où Divinum Officium
+  contredit le calendrier papier de 2026-2027 y sont listés, sans changement. Test : `cd engine && python3 tests/test_occurrences_1954.py`.
 - **Fluidité** (24 déc., branche `claude/fluidite`) : ce qui coûte ne se fait que si l'on en a besoin. Détail et mesures :
   `docs/audits/FLUIDITE_2026-12-24.md`. À savoir avant de toucher à la livraison : `scripts/seed.mjs` écrit
   `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
@@ -66,6 +68,11 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 - Rappels push : Supabase `jlbcpkmysmdehjocqzmb`, `supabase/functions/*`, sans compte (identifiant d'appareil).
 - Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
+- **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
+  `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
+  Aucun texte propre : titres, offrandes et fins de dizaine sont lus dans les sections de la page (`mystereDe`, `chapelet.ts`), prières
+  insérées comprises. Compte gardé sur l'appareil pour le jour et ses mystères (règle de `reprise.ts`) ; il ne coche rien : « Fait »
+  reste sur la page. L'écran allumé est désormais dans `veille.ts`, partagé avec le mode église.
 
 ## Bibliothèque (14 nov.)
 
@@ -244,6 +251,10 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
     jour, plein écran au toucher.
     **Arche à la couleur du jour, remplie par l'œuvre, cartes de communion dessous : fait (24 déc., branche `claude/arche-du-jour`)** :
     `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`. Animations : à venir, dans un second temps.
+    **Ouverture du jour : faite (25 déc., branche `claude/anim-ouverture`)** : à la première ouverture du jour (`jour-leve` dans
+    `localStorage`), l'écran d'accueil se lève en 1,6 s (trait à la couleur liturgique, lumière dans l'arche, puis la fête et
+    l'introït) ; un toucher l'achève, « Entrer au jardin » répond dès le début, et les jours de noir n'ont pas de lumière. L'accueil
+    nomme désormais l'office du jour.
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :

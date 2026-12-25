@@ -5,6 +5,8 @@ declare global {
 			carte?: 'communion' | 'spirituelle';
 			/** Illustration ouverte en plein écran (Illustration.svelte). */
 			contempler?: string;
+			/** Chapelet dit grain à grain (ChapeletGrains.svelte). */
+			grains?: true;
 		}
 	}
 }
