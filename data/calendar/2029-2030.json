@@ -3547,7 +3547,9 @@
   "office": "Sainte Famille de Jésus, Marie et Joseph",
   "rang": "dbl maj.",
   "couleur": "blanc",
-  "commemoraisons": [],
+  "commemoraisons": [
+   "7e jour dans l’octave de l’Épiphanie"
+  ],
   "temporal": "Sainte Famille de Jésus, Marie et Joseph",
   "tempora": null,
   "est_fete_sanctorale": false,
@@ -3636,10 +3638,8 @@
   "office": "Octave de l’Épiphanie (Baptême du Seigneur)",
   "rang": "dbl maj.",
   "couleur": "blanc",
-  "commemoraisons": [
-   "Sainte Famille de Jésus, Marie et Joseph"
-  ],
-  "temporal": "Sainte Famille de Jésus, Marie et Joseph",
+  "commemoraisons": [],
+  "temporal": null,
   "tempora": "Epi1-0",
   "est_fete_sanctorale": true,
   "propre": null,
@@ -4167,36 +4167,20 @@
   "date": "2030-01-19",
   "jour": "samedi",
   "temps": "Temps après l’Épiphanie",
-  "office": "Ss. Marius, Marthe, Audifax et Abacum, Martyrs",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
+  "couleur": "blanc",
   "commemoraisons": [
+   "Ss. Marius, Marthe, Audifax et Abacum, Martyrs",
    "S. Canut, Roi et Martyr"
   ],
   "temporal": "Férie",
   "tempora": "Epi1-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/01-19",
-  "introit_incipit": "Justi epuléntur et exsúltent in…",
-  "introit": {
-   "la": [
-    "!Ps 67:4",
-    "v. Justi epuléntur et exsúltent in conspéctu Dei et delecténtur in lætítia.",
-    "!Ps 67:2",
-    "Exsúrgat Deus, et dissipéntur inimíci ejus: et fúgiant qui odérunt eum, a fácie ejus.",
-    "&Gloria",
-    "v. Justi epuléntur et exsúltent in conspéctu Dei et delecténtur in lætítia."
-   ],
-   "fr": [
-    "!Ps 67:4",
-    "v. Les justes prendront part au festin et exulteront en présence de Dieu ; ils goûteront de grandes délices dans leur joie.",
-    "!Ps 67:2",
-    "Que Dieu se lève et ses ennemis seront dispersés ; qu’ils fuient devant sa face, ceux qui l’ont haï.",
-    "&Gloria",
-    "v. Les justes prendront part au festin et exulteront en présence de Dieu ; ils goûteront de grandes délices dans leur joie."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Epi1-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -6532,11 +6516,11 @@
   "date": "2030-02-16",
   "jour": "samedi",
   "temps": "Temps après l’Épiphanie",
-  "office": "6e dimanche après l’Épiphanie",
+  "office": "6e dimanche après l’Épiphanie (anticipé au samedi)",
   "rang": "dim.",
   "couleur": "vert",
   "commemoraisons": [],
-  "temporal": "6e dimanche après l’Épiphanie",
+  "temporal": "6e dimanche après l’Épiphanie (anticipé au samedi)",
   "tempora": "Epi5-6",
   "est_fete_sanctorale": false,
   "propre": null,
@@ -18364,9 +18348,7 @@
   "rang": "1re cl.",
   "couleur": "blanc",
   "commemoraisons": [
-   "S. Irénée, Évêque et Martyr",
-   "Vigile des Ss. Pierre et Paul, Apôtres",
-   "5e jour dans l’octave de S. Jean-Baptiste"
+   "S. Irénée, Évêque et Martyr"
   ],
   "temporal": "Sacré-Cœur de Jésus",
   "tempora": "Pent02-5",
@@ -20958,34 +20940,19 @@
   "date": "2030-07-27",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Pantaléon, Martyr",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Pantaléon, Martyr"
+  ],
   "temporal": "Férie",
   "tempora": "Pent06-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/07-27",
-  "introit_incipit": "Lætábitur justus in Dómino",
-  "introit": {
-   "la": [
-    "!Ps 63:11",
-    "v. Lætábitur justus in Dómino, et sperábit in eo: et laudabúntur omnes recti corde. (Allelúja, allelúja.)",
-    "!Ps 63:2",
-    "Exáudi, Deus, oratiónem meam cum déprecor: a timóre inimíci éripe ánimam meam.",
-    "&Gloria",
-    "v. Lætábitur justus in Dómino, et sperábit in eo: et laudabúntur omnes recti corde. (Allelúja, allelúja.)"
-   ],
-   "fr": [
-    "!Ps 63:11.",
-    "v. Le juste se réjouira dans le Seigneur et il espérera en lui, et tous ceux qui ont le cœur droit le loueront.",
-    "!Ps 63:2",
-    "Exaucez, ô Dieu, ma prière lorsque je vous implore ; délivrez mon âme de la crainte de l’ennemi.",
-    "&Gloria",
-    "v. Le juste se réjouira dans le Seigneur et il espérera en lui, et tous ceux qui ont le cœur droit le loueront."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent06-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -27656,34 +27623,19 @@
   "date": "2030-10-05",
   "jour": "samedi",
   "temps": "Temps après la Pentecôte",
-  "office": "S. Placide et ses Compagnons, Martyrs",
+  "office": "Office de la Sainte Vierge le samedi",
   "rang": "simple",
-  "couleur": "rouge",
-  "commemoraisons": [],
+  "couleur": "blanc",
+  "commemoraisons": [
+   "S. Placide et ses Compagnons, Martyrs"
+  ],
   "temporal": "Férie",
   "tempora": "Pent16-6",
-  "est_fete_sanctorale": true,
+  "est_fete_sanctorale": false,
   "propre": null,
-  "fichier_divinum_officium": "Sancti/10-05",
-  "introit_incipit": "Salus autem justórum a Dómino",
-  "introit": {
-   "la": [
-    "!Ps 36:39",
-    "v. Salus autem justórum a Dómino: et protéctor eórum est in témpore tribulatiónis.",
-    "!Ps 36:1",
-    "Noli æmulári in malignántibus: neque zeláveris faciéntes iniquitátem.",
-    "&Gloria",
-    "v. Salus autem justórum a Dómino: et protéctor eórum est in témpore tribulatiónis."
-   ],
-   "fr": [
-    "!Ps 36:39",
-    "v. Le salut des justes vient du Seigneur : il est leur protecteur au temps de la tribulation.",
-    "!Ps 36:1",
-    "Ne porte pas envie aux méchants, ne sois pas jaloux de ceux qui commettent l’iniquité.",
-    "&Gloria",
-    "v. Le salut des justes vient du Seigneur : il est leur protecteur au temps de la tribulation."
-   ]
-  },
+  "fichier_divinum_officium": "Tempora/Pent16-6",
+  "introit_incipit": "Salve, sancta Parens",
+  "introit": null,
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,

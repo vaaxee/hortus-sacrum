@@ -314,9 +314,10 @@ def color(name: str, d: D, istemp: bool) -> str:
 
 
 SATBVM = "Office de la Sainte Vierge le samedi"
-TEMPORA_NAMES = {"Nat1-0": "Dimanche dans l’octave de Noël", "Nat2-0": "Très Saint Nom de Jésus",
+TEMPORA_NAMES = {"Nat1-0": "Dimanche dans l’octave de Noël", "Nat1-0a": "Dimanche dans l’octave de Noël",
+                 "Nat2-0": "Très Saint Nom de Jésus",
                  "Nat30": "6e jour dans l’octave de Noël",
-                 "Epi3-0": "3e dimanche après l’Épiphanie (anticipé au samedi)"}
+                 **{f"Epi{n}-0": f"{n}e dimanche après l’Épiphanie (anticipé au samedi)" for n in range(3, 7)}}
 
 
 # ------------------------------------------------------------------ lettre dominicale
@@ -334,6 +335,8 @@ def dominical_letter(d: D) -> str:
 
 def transfer_table(d: D) -> dict[str, str]:
     E = easter(d.year)
+    if is_leap(d.year) and d.month <= 2:
+        E += TD(1)      # avant le jour bissexte, la table est celle de Pâques du lendemain (DO, Directorium.pm)
     return do.transfers(dominical_letter(d), f"{E.month}{E.day:02d}")
 
 
@@ -375,6 +378,19 @@ def kal_key(d: D) -> str:
     return f"{d.month:02d}-{d.day:02d}"
 
 
+def sous_dimanche_place(k: str, md: str, files: list[str]) -> list[str]:
+    """Offices du sanctoral à commémorer quand la table met un dimanche (k) à la date md.
+
+    Deux exclusions suivent le calendrier papier de 2026-2027 et non DO, qui commémore ces offices : rien sous un
+    dimanche anticipé au samedi (23 janvier 2027), ni d'une octave simple sous le Saint Nom de Jésus (3 janvier 2027).
+    À trancher : docs/cahier/DECISIONS_ET_LIMITES.md, « Occurrences rares »."""
+    if re.match(r"Epi[2-6]-", k):
+        return []
+    if k == "Nat2-0" and md in ("01-02", "01-03", "01-04"):
+        return []
+    return files
+
+
 def _cands(d: D):
     md = kal_key(d)
     T = transfer_table(d)
@@ -391,22 +407,24 @@ def _cands(d: D):
     if d in sept:
         cands.append([2.1, f"{JOURS[d.weekday()].capitalize()} des Quatre-Temps de septembre", "", True,
                       f"Tempora/093-{dow(d)}", None])
-    elif tk:
+    elif tk and "Tempora/" + tk not in {v for k, v in T.items() if k != md}:
+        # (un dimanche remis à une autre date ne revient pas ici : Sainte Famille le 12 janvier 2030, non le 13)
         cands.append([trank(tk, d), tname(tk, d), do.title("Tempora/" + tk)[1] or "", True, "Tempora/" + tk, None])
     origin = None
+    kal = [f for f in do.kalendarium().get(md, []) if f not in moved]
     if md in T:
         val = T[md]
         if val.startswith("Tempora/"):
             k = val.split("/")[1]
             nm = TEMPORA_NAMES.get(k, do.title(val)[0] or k)
             cands = [[do.rank_value(val, 5), nm, do.title(val)[1] or "", True, val, None]]
-            files = []
+            files = sous_dimanche_place(k, md, kal)
         else:
             files = val.split("~")
             if files and files[0] != md and re.match(r"\d\d-\d\d$", files[0]):
                 origin = files[0]
     else:
-        files = [f for f in do.kalendarium().get(md, []) if f not in moved]
+        files = kal
         if md == "02-23" and is_leap(d.year):
             files = [f for f in files if f != "02-23o"]   # la vigile passe au jour bissexte
     for i, f in enumerate(files):
@@ -428,22 +446,70 @@ def _cands(d: D):
     return cands, origin
 
 
+def petit_dimanche(c) -> bool:
+    """Dimanche mineur : ni 1re ni 2e classe, ni fête célébrée le dimanche (Sainte Famille, Saint Nom)."""
+    return c[3] and "imanche" in c[1] and c[0] <= 5.0
+
+
+def _precedence(cands: list) -> list:
+    """Range les offices du jour, le premier l'emportant. Un petit dimanche cède à une fête de 1re ou 2e classe et à toute
+    fête du Seigneur à neuf leçons (Additiones, tit. IV, n. 2 ; Notanda, n. 10) ; mêmes valeurs que DO (horascommon.pl,
+    occurrence), qui en exempte le dimanche dans l'octave de Noël."""
+    dim = next((c for c in cands if petit_dimanche(c)), None)
+    noel = dim is not None and "/Nat" in dim[4]
+
+    def cle(c):
+        if c is dim:
+            return 4.9
+        if dim is not None and not noel and not c[3] and c[0] >= 2 and do.fete_du_seigneur(c[4]):
+            return max(c[0], 4.95)
+        return c[0]
+    return sorted(cands, key=lambda c: -cle(c))
+
+
+def _se_commemore(c, win, win_rang: str) -> bool:
+    """Un office empêché se commémore-t-il sous un double de 1re ou 2e classe ? (Additiones, tit. VII, n. 1 et 2)"""
+    if not (win[4] and do.rank_text(win[4]).startswith("Duplex") and win_rang in ("1re cl.", "2e cl.")):
+        return True         # (un jour dans l'octave du Saint-Sacrement est un semi-double)
+    if c[0] <= 2.0 and "infra Octavam" in c[2]:
+        return False        # jour dans une octave commune : seules les octaves privilégiées (rang DO > 2) se commémorent
+    if win_rang == "1re cl." and not c[3] and c[1].startswith("Vigile") and "Épiphanie" not in c[1]:
+        return False        # vigile un jour de fête solennelle (aussi Rubriques générales, tit. VI, n. 2)
+    return True
+
+
+def samedi_de_la_vierge(d: D, cands: list) -> bool:
+    """Samedi libre : office de la Sainte Vierge, le saint de rite simple n'étant que commémoré (Rubriques générales,
+    tit. VIII, n. 1). Ni vigile, ni Quatre-Temps, ni octave, même simple."""
+    return (d.weekday() == 5 and cands[-1][3] and cands[-1][0] <= 1.0
+            and all(not c[3] and c[5] is None and c[0] < 1.4 and "ctave" not in c[1] and "igile" not in c[1]
+                    for c in cands[:-1]))
+
+
 def office(d: D) -> Office:
     md = f"{d.month:02d}-{d.day:02d}"
     cands, origin = _cands(d)
-    cands.sort(key=lambda c: -c[0])
+    cands = _precedence(cands)
+    sabbat = samedi_de_la_vierge(d, cands)
+    if sabbat:
+        cands = cands[-1:] + cands[:-1]
     win = cands[0]
-    comms = [c[1] for c in cands[1:] if not (c[3] and c[0] <= 1.0) and c[1] not in FERIAS]
+    win_rang = win[5]["rank"] if win[5] is not None else rlabel(win[4], win[3], win[1], win[0])
+    comms = [c[1] for c in cands[1:] if not (c[3] and c[0] <= 1.0) and c[1] not in FERIAS and _se_commemore(c, win, win_rang)]
     E = easter(d.year)
     holy = (E - TD(7) <= d <= E + TD(7)) or (E + TD(49) <= d <= E + TD(55))
     if holy and d.weekday() != 6:
         comms = []
     if holy and d == E:
         comms = []
-    if md in ("12-29", "12-31") and not win[3]:
+    if md in ("12-29", "12-31"):
         comms = comms + ["Octave de Noël"]
     if md == "12-24":
-        comms = []
+        # la vigile de Noël tient lieu de la férie, non du dimanche : « fit Commemoratio de Dominica qualibet »
+        # (Additiones, tit. VII, n. 1)
+        comms = [c[1] for c in cands[1:] if c[3] and "imanche" in c[1]]
+    if "défunts" in win[1]:
+        comms = []          # « nulla fit Commemoratio cujusvis Festi vel Officii occurrentis » (tit. VII, n. 3)
     # dimanches dans les octaves privilégiées du temps pascal et après la Pentecôte
     extra = {E + TD(21): "Octave de S. Joseph", E + TD(63): "Octave du Saint-Sacrement",
              E + TD(70): "Octave du Sacré-Cœur"}
@@ -451,12 +517,12 @@ def office(d: D) -> Office:
         comms = comms + [extra[d]]
     comms = [fixname(c) for c in comms]
     name = win[1]
-    if win[3] and win[0] <= 1.0 and d.weekday() == 5 and not cands[1:]:
+    if sabbat:
         name, lab, col = SATBVM, "simple", "blanc"
     elif win[5] is not None:
         lab, col = win[5]["rank"], win[5]["color"]
     else:
-        lab = rlabel(win[4], win[3], name, win[0])
+        lab = win_rang
         col = color(name, d, win[3])
         if win[3] and win[4].startswith("Tempora/Quadp"):
             col = "violet"   # féries du temps de la Septuagésime
