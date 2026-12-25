@@ -138,10 +138,10 @@ describe('choix', () => {
 		expect(illustrationDePage(d, 'prog:priere-du-matin', undefined, j)?.sujets).toContain('nativite');
 	});
 	it('le même jour, chaque écran montre une autre œuvre', () => {
-		const ecrans: Ecran[] = ['jour', 'accueil', 'matin', 'soir', 'communion', 'spirituelle', 'meditation'];
+		const ecrans: Ecran[] = ['jour', 'accueil', 'matin', 'soir', 'communion', 'spirituelle', 'meditation', 'office'];
 		for (const j of jours) {
 			const n = Math.min(ecrans.length, oeuvresDuJour(d, j).length);
-			// quand un jour n'a pas sept œuvres, au moins Aujourd'hui, matin, soir et carte diffèrent
+			// quand un jour n'a pas huit œuvres, au moins Aujourd'hui, matin, soir et carte diffèrent
 			expect(n, `${j.date} ${j.office}`).toBeGreaterThanOrEqual(4);
 			const o = ecrans.map((e) => illustrationDeLEcran(d, e, j));
 			expect(new Set(o).size, `${j.date} ${j.office}`).toBe(n);

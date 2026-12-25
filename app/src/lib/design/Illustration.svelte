@@ -17,7 +17,8 @@
 		attendre = true,
 		grande = false,
 		pleine = false,
-		contempler = true
+		contempler = true,
+		livre = false
 	}: {
 		oeuvre: Oeuvre | null;
 		legende?: boolean;
@@ -26,6 +27,8 @@
 		grande?: boolean;
 		pleine?: boolean;
 		contempler?: boolean;
+		/** Sur la page de gauche du livre ouvert, l'œuvre est montrée en grand. */
+		livre?: boolean;
 	} = $props();
 	const ici = $props.id();
 	let manque = $state<string | null>(null);
@@ -44,8 +47,8 @@
 {#snippet image(o: Oeuvre)}
 	<img
 		src={fichier(o)}
-		srcset={grande ? srcset(o) : undefined}
-		sizes={grande ? taille : undefined}
+		srcset={grande || livre ? srcset(o) : undefined}
+		sizes={livre ? `(min-width: 1000px) 30rem, ${taille}` : grande ? taille : undefined}
 		alt="{o.titre} ({o.genre}, {credit(o)})"
 		width={o.l}
 		height={o.h}
