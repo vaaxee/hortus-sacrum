@@ -1,14 +1,16 @@
 <script lang="ts">
 	import { tick, untrack } from 'svelte';
-	import { afterNavigate, beforeNavigate, goto } from '$app/navigation';
+	import { afterNavigate, beforeNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer } from '#lib/db.ts';
+	import { garderGrain, grainDit, mystereDe } from '#lib/chapelet.ts';
 	import Case from '#lib/design/Case.svelte';
+	import ChapeletGrains from '#lib/design/ChapeletGrains.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
-	import { chargerIllustrations, illustrationDePage, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { chargerIllustrations, choisir, illustrationDePage, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import ExamenDuJour from '#lib/examen/ExamenDuJour.svelte';
@@ -90,6 +92,39 @@
 		const renvois = (vie.programme?.renvois ?? []).filter((r) => r.texte !== s.texte);
 		return langueDuLatin(rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois));
 	}
+	// le chapelet grain à grain : les cinq mystères de la page, avec ce qu'elle met à la fin de chaque dizaine
+	const mysteres = $derived.by(() => {
+		if (id !== 'prog:chapelet') return [];
+		const out = sections.flatMap((s, k) => {
+			const m = s.genre === 'texte' && s.origine === ligneVue?.id ? mystereDe(contenuDe(s, vie.corps)) : null;
+			return m ? [{ ...m, k, suite: k + 1 }] : [];
+		});
+		for (const m of out) while (sections[m.suite]?.genre === 'texte' && sections[m.suite].origine !== ligneVue?.id) m.suite++;
+		return out.length === 5 ? out : [];
+	});
+	const dizaines = $derived(
+		mysteres.map((m) => ({
+			titre: m.titre,
+			offrande: rendre(m.offrande),
+			fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map(html)].join('')
+		}))
+	);
+	const oeuvresDesMysteres = $derived.by(() => {
+		const sujets = illustrations?.pages[id];
+		const s = sujets && !Array.isArray(sujets) ? sujets[ligneVue?.sousTitre ?? ''] : undefined;
+		return dizaines.map((_, i) => (illustrations && s?.[i] ? choisir(illustrations, [s[i]], date) : null));
+	});
+	const auxGrains = $derived(!!page.state.grains && dizaines.length > 0);
+	/** Relu à chaque fermeture : le bouton propose alors de reprendre. */
+	const commence = $derived(!auxGrains && grainDit(date, ligneVue?.sousTitre ?? '') > 0);
+	/** Les cinq dizaines dites : la page reprend à la prière qui les suit. */
+	async function apresLesGrains() {
+		garderGrain(date, ligneVue?.sousTitre ?? '', 0);
+		const suite = mysteres[4].suite;
+		history.back();
+		await tick();
+		setTimeout(() => main?.querySelector(`[data-section="${CSS.escape(cleDe(suite))}"]`)?.scrollIntoView({ block: 'start' }), 60);
+	}
 	const titreDe = (s: SectionResolue) => s.titre ?? (s.texte ? vie.textes.get(s.texte)?.titre : '') ?? '';
 	/** Le titre d'un texte ne se répète pas : texte coupé en morceaux, invité dit à chaque dizaine. */
 	const dernierMorceau = (k: number) =>
@@ -135,6 +170,7 @@
 	async function faire(l: Ligne, f: number, n: number) {
 		const suffixe = laDate.suffixe;
 		oublierPlace(id);
+		if (id === 'prog:chapelet') garderGrain(date, '', 0);
 		muet = true;
 		await cocher(l, date, f, idsPratiques);
 		// décocher laisse sur la page
@@ -209,6 +245,16 @@
 <svelte:head><title>{titre || 'Pratique'} — Hortus Sacrum</title></svelte:head>
 
 <!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
+{#if auxGrains}
+	<ChapeletGrains
+		{date}
+		mysteres={ligneVue?.sousTitre ?? ''}
+		{dizaines}
+		oeuvres={oeuvresDesMysteres}
+		fermer={() => history.back()}
+		achever={apresLesGrains}
+	/>
+{/if}
 <main class="page" class:entree={!!vie.jr} bind:this={main}>
 	<div class="barre-page">
 		<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
@@ -273,6 +319,13 @@
 					<div class="lecture">{@html html(s)}</div>
 				</details>
 			{:else}
+				{#if mysteres[0]?.k === k}
+					<p class="aux-grains">
+						<button type="button" onclick={() => pushState('', { grains: true })}
+							>{commence ? 'Reprendre grain à grain' : 'Dire les dizaines grain à grain'}</button
+						>
+					</p>
+				{/if}
 				<section class="priere" class:invite={ligne && s.origine !== ligne.id} data-section={cleDe(k)}>
 					{#if avecTitre(k)}
 						<h2>
@@ -323,6 +376,10 @@
 		margin: 0;
 		font-style: italic;
 		color: var(--hs-encre-douce);
+	}
+	.aux-grains {
+		margin: var(--hs-e5) 0 0;
+		text-align: center;
 	}
 	.variantes {
 		display: flex;

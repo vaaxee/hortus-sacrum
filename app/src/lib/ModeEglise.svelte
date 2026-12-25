@@ -3,33 +3,13 @@
 	import { tick } from 'svelte';
 	import Icone from './design/Icone.svelte';
 	import { garderLaLigne } from './ligne-lue.ts';
+	import { garderAllume } from './veille.ts';
 
 	/**
 	 * Mode église (décision du 22 nov.) : un bouton discret sur les pages de prière (pratique, office). Actif, il pose
 	 * <html data-eglise> (grand corps de lecture, barre d'onglets et éléments secondaires masqués : app.css) et garde
-	 * l'écran allumé par l'API Screen Wake Lock, reprise quand la page redevient visible. Le verrou est relâché à la
-	 * sortie du mode ou de la page ; sans l'API, le mode marche quand même.
+	 * l'écran allumé (veille.ts), relâché à la sortie du mode ou de la page.
 	 */
-	let verrou: WakeLockSentinel | null = null;
-	let voulu = false;
-
-	async function verrouiller() {
-		if ((verrou && !verrou.released) || !('wakeLock' in navigator) || document.visibilityState !== 'visible') return;
-		try {
-			const v = await navigator.wakeLock.request('screen');
-			// le mode a pu être coupé pendant la demande
-			if (voulu) verrou = v;
-			else v.release().catch(() => {});
-		} catch {
-			// refusé (batterie faible, page en arrière-plan, navigateur) : le texte reste grand, l'écran s'éteindra
-		}
-	}
-	function relacher() {
-		const v = verrou;
-		verrou = null;
-		v?.release().catch(() => {});
-	}
-
 	/** Le texte grossit et l'image s'efface : la ligne lue reste à sa hauteur. */
 	const basculer = () =>
 		garderLaLigne(() => {
@@ -41,16 +21,9 @@
 		if (!$eglise) return;
 		const html = document.documentElement;
 		html.dataset.eglise = '';
-		voulu = true;
-		verrouiller();
-		const revoir = () => {
-			if (document.visibilityState === 'visible') verrouiller();
-		};
-		document.addEventListener('visibilitychange', revoir);
+		const relacher = garderAllume();
 		return () => {
-			voulu = false;
 			delete html.dataset.eglise;
-			document.removeEventListener('visibilitychange', revoir);
 			relacher();
 		};
 	});

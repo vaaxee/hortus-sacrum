@@ -1,0 +1,287 @@
+<script lang="ts" module>
+	export interface Dizaine {
+		titre: string;
+		/** Offrande et prières de fin de dizaine, déjà rendues par la page. */
+		offrande: string;
+		fin: string;
+	}
+</script>
+
+<script lang="ts">
+	import { untrack } from 'svelte';
+	import { CADRE, CHEMIN, garderGrain, grainDit, GRAINS, PARTS, PAS, pasDe } from '../chapelet.ts';
+	import { cadrage, credit, fichier, type Oeuvre } from '../illustrations.ts';
+	import { garderAllume } from '../veille.ts';
+	import Ornement from './Ornement.svelte';
+
+	/**
+	 * Le chapelet grain à grain : chaque toucher avance d'un grain, et rien ne bouge sans toucher. Au milieu, l'œuvre du
+	 * mystère ; dessous, son offrande, puis les prières de fin de dizaine, telles que la page les porte. Le compte se garde si
+	 * l'on ferme ou si l'écran s'éteint. L'appelant tient l'entrée d'historique (bouton retour du téléphone).
+	 */
+	let {
+		date,
+		mysteres,
+		dizaines,
+		oeuvres,
+		fermer,
+		achever
+	}: {
+		date: string;
+		mysteres: string;
+		dizaines: Dizaine[];
+		oeuvres: (Oeuvre | null)[];
+		fermer: () => void;
+		/** Les cinq dizaines dites : la page reprend après elles. */
+		achever: () => void;
+	} = $props();
+
+	let n = $state(untrack(() => grainDit(date, mysteres)));
+	const pas = $derived(pasDe(n));
+	const dizaine = $derived(pas?.dizaine ?? 4);
+	const ici = $derived(pas && pas.genre !== 'gloria' ? GRAINS[pas.dizaine * 11 + pas.rang] : null);
+	const libelle = $derived(
+		!pas
+			? 'Les cinq dizaines sont dites'
+			: pas.genre === 'pater'
+				? 'Notre Père'
+				: pas.genre === 'ave'
+					? `Je vous salue · ${pas.rang} sur 10`
+					: 'Gloire soit au Père'
+	);
+	function aller(vers: number) {
+		n = Math.min(PAS, Math.max(0, vers));
+		garderGrain(date, mysteres, n);
+	}
+	function avancer() {
+		if (!pas) return;
+		aller(n + 1);
+		// Android seulement ; plus marqué au Notre Père, pour prier sans regarder
+		navigator.vibrate?.(pasDe(n)?.genre === 'ave' ? 8 : [8, 60, 14]);
+	}
+	function montrer(el: HTMLDialogElement) {
+		el.showModal();
+		const relacher = garderAllume();
+		return () => {
+			relacher();
+			el.close();
+		};
+	}
+</script>
+
+<dialog
+	class="grains"
+	aria-label="Le chapelet grain à grain, {mysteres}"
+	{@attach montrer}
+	oncancel={(ev) => {
+		ev.preventDefault();
+		fermer();
+	}}
+>
+	<header>
+		<p class="pc">{mysteres}</p>
+		<button class="discret" onclick={fermer}>Fermer</button>
+	</header>
+	<button class="brut tour" autofocus onclick={avancer} aria-label={pas ? 'Grain suivant' : 'Les cinq dizaines sont dites'}>
+		<svg viewBox="0 0 {CADRE.l} {CADRE.h}" aria-hidden="true">
+			<path class="fil" d={CHEMIN} />
+			<path class="dit" d={CHEMIN} pathLength="1" style:stroke-dashoffset={1 - (n ? PARTS[n] : 0)} />
+			{#each GRAINS as g (g.pas)}
+				<circle class="grain" class:passe={g.pas < n} class:ici={g.pas === n} cx={g.x} cy={g.y} r={g.gros ? 8 : 5} />
+			{/each}
+			{#if ici}<circle class="anneau" r="9.5" style:transform="translate({ici.x}px, {ici.y}px) scale({ici.gros ? 1.35 : 1})" />{/if}
+		</svg>
+		<span class="croix" aria-hidden="true"><Ornement nom="croix-pattee" taille={20} /></span>
+		<span class="niche" aria-hidden="true">
+			{#each oeuvres as o, i (i)}
+				{#if o}<img src={fichier(o)} alt="" class:vu={i === dizaine} style:object-position={cadrage(o)} style:background={o.fond} />{/if}
+			{/each}
+		</span>
+	</button>
+	<p class="compte chiffres-alignes" role="status">{libelle}</p>
+	{#key `${dizaine}${pas?.genre === 'gloria' || !pas}`}
+		<div class="texte">
+			{#if pas && pas.genre !== 'gloria'}
+				<h2>{dizaines[dizaine].titre}</h2>
+				<div class="lecture">{@html dizaines[dizaine].offrande}</div>
+			{:else}
+				<div class="lecture">{@html dizaines[dizaine].fin}</div>
+			{/if}
+		</div>
+	{/key}
+	<footer>
+		<button class="discret" disabled={!n} onclick={() => aller(n - 1)}>Un grain en arrière</button>
+		{#if !pas}<button class="principal" onclick={achever}>Continuer la prière</button>{/if}
+	</footer>
+	{#if oeuvres[dizaine]}
+		<p class="credit"><em>{oeuvres[dizaine].titre}</em>, {credit(oeuvres[dizaine])}</p>
+	{/if}
+</dialog>
+
+<style>
+	.grains {
+		position: fixed;
+		inset: 0;
+		width: 100%;
+		height: 100dvh;
+		max-width: none;
+		max-height: none;
+		margin: 0;
+		padding: calc(var(--hs-e2) + env(safe-area-inset-top)) var(--hs-marge-mobile) calc(var(--hs-e4) + env(safe-area-inset-bottom));
+		border: 0;
+		overflow-y: auto;
+		background: var(--hs-fond);
+		color: var(--hs-encre);
+		text-align: center;
+	}
+	.grains[open] {
+		display: grid;
+		align-content: start;
+		justify-items: center;
+		gap: var(--hs-e2);
+		animation: paraitre var(--hs-duree-lente) var(--hs-courbe);
+	}
+	.grains::backdrop {
+		background: var(--hs-fond);
+	}
+	header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		width: min(100%, 30rem);
+	}
+	header p {
+		margin: 0;
+		color: var(--hs-encre-douce);
+	}
+	.tour {
+		position: relative;
+		display: block;
+		width: min(100%, 22rem, calc(56dvh * 0.85));
+		aspect-ratio: 340 / 400;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: inherit;
+		cursor: pointer;
+		touch-action: manipulation;
+		-webkit-tap-highlight-color: transparent;
+	}
+	.tour:focus-visible {
+		outline: 2px solid var(--hs-or-texte);
+		outline-offset: 2px;
+	}
+	svg {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		overflow: visible;
+	}
+	.fil {
+		fill: none;
+		stroke: var(--hs-or-trait);
+		stroke-width: 1.2;
+	}
+	.dit {
+		fill: none;
+		stroke: var(--hs-or);
+		stroke-width: 2;
+		stroke-dasharray: 1;
+		transition: stroke-dashoffset 260ms var(--hs-courbe);
+	}
+	.grain {
+		fill: var(--hs-surface);
+		stroke: var(--hs-or-texte);
+		stroke-width: 0.9;
+		transition: fill 260ms var(--hs-courbe);
+	}
+	.grain.passe {
+		fill: var(--hs-lapis);
+	}
+	.grain.ici {
+		fill: var(--hs-or);
+	}
+	.anneau {
+		fill: none;
+		stroke: var(--hs-lapis);
+		stroke-width: 1.4;
+		transition: transform 260ms var(--hs-courbe);
+	}
+	.croix {
+		position: absolute;
+		left: 50%;
+		bottom: 4%;
+		transform: translate(-50%, 50%);
+		padding: 0 5px;
+		background: var(--hs-fond);
+		color: var(--hs-or-texte);
+		line-height: 0;
+	}
+	.niche {
+		position: absolute;
+		inset: 15% 20% 17%;
+		border: var(--hs-trait) solid var(--hs-or);
+		border-radius: 1000px 1000px 0 0;
+	}
+	.niche img {
+		position: absolute;
+		inset: 4px;
+		width: calc(100% - 8px);
+		height: calc(100% - 8px);
+		object-fit: cover;
+		border-radius: 1000px 1000px 0 0;
+		opacity: 0;
+		transition: opacity 900ms var(--hs-courbe);
+	}
+	.niche img.vu {
+		opacity: 1;
+	}
+	.compte {
+		margin: 0;
+		font-variant-caps: all-small-caps;
+		letter-spacing: 0.06em;
+		font-size: 1.1875rem;
+		color: var(--hs-encre);
+	}
+	.texte {
+		width: min(100%, 30rem);
+		animation: paraitre 500ms var(--hs-courbe);
+	}
+	h2 {
+		margin: 0 0 var(--hs-e1);
+		font-size: var(--hs-t2);
+		line-height: 1.2;
+		color: var(--hs-rubrique);
+	}
+	.texte .lecture {
+		max-width: none;
+	}
+	.credit {
+		margin: 0;
+		font-size: 0.8125rem;
+		color: var(--hs-encre-douce);
+	}
+	footer {
+		display: grid;
+		justify-items: center;
+		gap: var(--hs-e2);
+	}
+	@keyframes paraitre {
+		from {
+			opacity: 0;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.grains[open],
+		.texte {
+			animation: none;
+		}
+		.dit,
+		.grain,
+		.anneau,
+		.niche img {
+			transition: none;
+		}
+	}
+</style>
