@@ -24,7 +24,7 @@
 	let charge = $state(false);
 	let illustrations = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrations = d));
-	const oeuvre = $derived(illustrations && jour ? illustrationDuSaint(illustrations, jour, 1) : null);
+	const oeuvre = $derived(illustrations && jour ? illustrationDuSaint(illustrations, jour) : null);
 	let latin = $state(false);
 	$effect(() => {
 		const d = date;

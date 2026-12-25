@@ -1122,7 +1122,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1942.635/1942.635_web.jpg",
 			"l": 560,
 			"h": 676,
-			"couleur": 24.4
+			"couleur": 24.4,
+			"fond": "#7a6b5c",
+			"grand": [
+				1200,
+				1449
+			]
 		},
 		{
 			"id": "annonciation-heures",
@@ -1146,7 +1151,16 @@
 			],
 			"l": 560,
 			"h": 802,
-			"couleur": 21.9
+			"couleur": 21.9,
+			"fond": "#867966",
+			"grand": [
+				1200,
+				1719
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "visitation-boucicaut",
@@ -1170,7 +1184,16 @@
 			],
 			"l": 560,
 			"h": 805,
-			"couleur": 31.4
+			"couleur": 31.4,
+			"fond": "#746e65",
+			"grand": [
+				1200,
+				1725
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "nativite-orquevaulx",
@@ -1194,7 +1217,12 @@
 			],
 			"l": 560,
 			"h": 738,
-			"couleur": 22.3
+			"couleur": 22.3,
+			"fond": "#a19172",
+			"grand": [
+				1200,
+				1582
+			]
 		},
 		{
 			"id": "bergers-dolci",
@@ -1212,7 +1240,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1968.22/1968.22_web.jpg",
 			"l": 560,
 			"h": 701,
-			"couleur": 19.9
+			"couleur": 19.9,
+			"fond": "#3b2b1d",
+			"grand": [
+				1200,
+				1503
+			],
+			"centre": [
+				50,
+				100
+			]
 		},
 		{
 			"id": "mages-geertgen",
@@ -1230,7 +1267,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1951.353/1951.353_web.jpg",
 			"l": 537,
 			"h": 840,
-			"couleur": 23.7
+			"couleur": 23.7,
+			"fond": "#432e22",
+			"grand": [
+				1151,
+				1800
+			],
+			"centre": [
+				50,
+				40
+			]
 		},
 		{
 			"id": "mages-hoo",
@@ -1254,7 +1300,12 @@
 			],
 			"l": 560,
 			"h": 755,
-			"couleur": 19.4
+			"couleur": 19.4,
+			"fond": "#908274",
+			"grand": [
+				1200,
+				1619
+			]
 		},
 		{
 			"id": "fuite-psautier",
@@ -1272,7 +1323,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1953.145.6/1953.145.6_web.jpg",
 			"l": 560,
 			"h": 751,
-			"couleur": 19.6
+			"couleur": 19.6,
+			"fond": "#8d8576",
+			"grand": [
+				1200,
+				1612
+			]
 		},
 		{
 			"id": "famille-rubens",
@@ -1290,7 +1346,16 @@
 			"fichier": "https://www.artic.edu/iiif/2/caac7478-b78f-a94d-a36c-fc5dde17e7c9/full/843,/0/default.jpg",
 			"l": 560,
 			"h": 702,
-			"couleur": 24.1
+			"couleur": 24.1,
+			"fond": "#624131",
+			"grand": [
+				1176,
+				1475
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "agonie-viti",
@@ -1308,7 +1373,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1927.161/1927.161_web.jpg",
 			"l": 560,
 			"h": 703,
-			"couleur": 22.6
+			"couleur": 22.6,
+			"fond": "#929074",
+			"grand": [
+				1200,
+				1508
+			],
+			"centre": [
+				50,
+				60
+			]
 		},
 		{
 			"id": "flagellation-veneziano",
@@ -1326,7 +1400,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1950.374/1950.374_web.jpg",
 			"l": 560,
 			"h": 788,
-			"couleur": 30.1
+			"couleur": 30.1,
+			"fond": "#ab8260",
+			"grand": [
+				1200,
+				1686
+			]
 		},
 		{
 			"id": "portement-tarleton",
@@ -1350,7 +1429,12 @@
 			],
 			"l": 560,
 			"h": 760,
-			"couleur": 26.8
+			"couleur": 26.8,
+			"fond": "#948775",
+			"grand": [
+				1200,
+				1629
+			]
 		},
 		{
 			"id": "crucifixion-weyden",
@@ -1368,7 +1452,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1931.449/1931.449_web.jpg",
 			"l": 560,
 			"h": 757,
-			"couleur": 16.0
+			"couleur": 16.0,
+			"fond": "#695942",
+			"grand": [
+				1200,
+				1621
+			]
 		},
 		{
 			"id": "crucifixion-bologna",
@@ -1387,7 +1476,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1924.1013/1924.1013_web.jpg",
 			"l": 560,
 			"h": 755,
-			"couleur": 36.0
+			"couleur": 36.0,
+			"fond": "#91745b",
+			"grand": [
+				1200,
+				1618
+			]
 		},
 		{
 			"id": "pieta-libri",
@@ -1405,7 +1499,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1951.394/1951.394_web.jpg",
 			"l": 557,
 			"h": 840,
-			"couleur": 22.4
+			"couleur": 22.4,
+			"fond": "#7f8588",
+			"grand": [
+				1194,
+				1800
+			],
+			"centre": [
+				50,
+				60
+			]
 		},
 		{
 			"id": "douleurs-cornelisz",
@@ -1423,7 +1526,12 @@
 			"fichier": "https://www.artic.edu/iiif/2/4a17bb4f-36a8-e032-506f-77f8a214877b/full/843,/0/default.jpg",
 			"l": 560,
 			"h": 718,
-			"couleur": 23.8
+			"couleur": 23.8,
+			"fond": "#564432",
+			"grand": [
+				1176,
+				1512
+			]
 		},
 		{
 			"id": "resurrection-konig",
@@ -1441,7 +1549,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/2017.192/2017.192_web.jpg",
 			"l": 560,
 			"h": 744,
-			"couleur": 23.1
+			"couleur": 23.1,
+			"fond": "#564539",
+			"grand": [
+				1200,
+				1594
+			]
 		},
 		{
 			"id": "resurrection-cherico",
@@ -1459,7 +1572,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1955.76/1955.76_web.jpg",
 			"l": 560,
 			"h": 618,
-			"couleur": 20.4
+			"couleur": 20.4,
+			"fond": "#a0a190",
+			"grand": [
+				1200,
+				1326
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "ascension-orquevaulx",
@@ -1483,7 +1605,16 @@
 			],
 			"l": 519,
 			"h": 840,
-			"couleur": 25.1
+			"couleur": 25.1,
+			"fond": "#8e8174",
+			"grand": [
+				1113,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "pentecote-poyet",
@@ -1501,7 +1632,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1924.426/1924.426_web.jpg",
 			"l": 560,
 			"h": 809,
-			"couleur": 27.5
+			"couleur": 27.5,
+			"fond": "#725a34",
+			"grand": [
+				1200,
+				1737
+			]
 		},
 		{
 			"id": "pentecote-psautier",
@@ -1519,7 +1655,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1953.145.3/1953.145.3_web.jpg",
 			"l": 560,
 			"h": 775,
-			"couleur": 19.5
+			"couleur": 19.5,
+			"fond": "#948d7f",
+			"grand": [
+				1200,
+				1662
+			]
 		},
 		{
 			"id": "dormition-heiligenkreuz",
@@ -1537,7 +1678,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1936.496/1936.496_web.jpg",
 			"l": 560,
 			"h": 693,
-			"couleur": 15.8
+			"couleur": 15.8,
+			"fond": "#807358",
+			"grand": [
+				1200,
+				1485
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "couronnement-angelico",
@@ -1555,7 +1705,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1944.79/1944.79_web.jpg",
 			"l": 560,
 			"h": 403,
-			"couleur": 23.3
+			"couleur": 23.3,
+			"fond": "#68534b",
+			"grand": [
+				1200,
+				864
+			],
+			"centre": [
+				100,
+				30
+			]
 		},
 		{
 			"id": "immaculee-murillo",
@@ -1573,7 +1732,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1959.189/1959.189_web.jpg",
 			"l": 482,
 			"h": 840,
-			"couleur": 13.6
+			"couleur": 13.6,
+			"fond": "#7c7567",
+			"grand": [
+				1032,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "vierge-lippi",
@@ -1591,7 +1759,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1916.802/1916.802_web.jpg",
 			"l": 491,
 			"h": 840,
-			"couleur": 22.9
+			"couleur": 22.9,
+			"fond": "#453c2b",
+			"grand": [
+				1052,
+				1800
+			]
 		},
 		{
 			"id": "trinite-girardin",
@@ -1609,7 +1782,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1960.79/1960.79_web.jpg",
 			"l": 560,
 			"h": 672,
-			"couleur": 20.4
+			"couleur": 20.4,
+			"fond": "#947553",
+			"grand": [
+				1200,
+				1441
+			]
 		},
 		{
 			"id": "trinite-boheme",
@@ -1627,7 +1805,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1949.537/1949.537_web.jpg",
 			"l": 560,
 			"h": 659,
-			"couleur": 33.2
+			"couleur": 33.2,
+			"fond": "#485457",
+			"grand": [
+				1200,
+				1414
+			]
 		},
 		{
 			"id": "majeste-peterborough",
@@ -1645,7 +1828,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1945.132/1945.132_web.jpg",
 			"l": 560,
 			"h": 751,
-			"couleur": 29.2
+			"couleur": 29.2,
+			"fond": "#a59480",
+			"grand": [
+				1200,
+				1611
+			]
 		},
 		{
 			"id": "jugement-guillebert",
@@ -1669,7 +1857,16 @@
 			],
 			"l": 530,
 			"h": 840,
-			"couleur": 27.9
+			"couleur": 27.9,
+			"fond": "#a59178",
+			"grand": [
+				1136,
+				1800
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "messe-gregoire-baldung",
@@ -1689,7 +1886,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1952.112/1952.112_web.jpg",
 			"l": 560,
 			"h": 400,
-			"couleur": 29.2
+			"couleur": 29.2,
+			"fond": "#5a4636",
+			"grand": [
+				1200,
+				858
+			]
 		},
 		{
 			"id": "raphael-botticini",
@@ -1714,7 +1916,12 @@
 			],
 			"l": 540,
 			"h": 840,
-			"couleur": 22.6
+			"couleur": 22.6,
+			"fond": "#655840",
+			"grand": [
+				1157,
+				1800
+			]
 		},
 		{
 			"id": "jean-baptiste-campin",
@@ -1732,7 +1939,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1966.238/1966.238_web.jpg",
 			"l": 560,
 			"h": 821,
-			"couleur": 13.8
+			"couleur": 13.8,
+			"fond": "#a69980",
+			"grand": [
+				1200,
+				1758
+			]
 		},
 		{
 			"id": "pierre-andre-graduel",
@@ -1751,7 +1963,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1952.87/1952.87_web.jpg",
 			"l": 560,
 			"h": 512,
-			"couleur": 29.2
+			"couleur": 29.2,
+			"fond": "#736d6f",
+			"grand": [
+				1200,
+				1098
+			]
 		},
 		{
 			"id": "jean-hey",
@@ -1769,7 +1986,12 @@
 			"fichier": "https://www.artic.edu/iiif/2/266ebd5c-bc67-1e1e-9696-5a8e40e6de80/full/843,/0/default.jpg",
 			"l": 560,
 			"h": 779,
-			"couleur": 26.8
+			"couleur": 26.8,
+			"fond": "#7b5e4f",
+			"grand": [
+				1176,
+				1640
+			]
 		},
 		{
 			"id": "jacques-heures",
@@ -1793,7 +2015,16 @@
 			],
 			"l": 556,
 			"h": 840,
-			"couleur": 22.0
+			"couleur": 22.0,
+			"fond": "#837869",
+			"grand": [
+				1190,
+				1800
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "barthelemy-heures",
@@ -1817,7 +2048,12 @@
 			],
 			"l": 515,
 			"h": 840,
-			"couleur": 24.7
+			"couleur": 24.7,
+			"fond": "#928d81",
+			"grand": [
+				1104,
+				1800
+			]
 		},
 		{
 			"id": "matthieu-byzance",
@@ -1841,7 +2077,12 @@
 				10,
 				8
 			],
-			"couleur": 26.1
+			"couleur": 26.1,
+			"fond": "#8f7050",
+			"grand": [
+				1200,
+				1469
+			]
 		},
 		{
 			"id": "luc-byzance",
@@ -1865,7 +2106,16 @@
 				10,
 				7
 			],
-			"couleur": 28.8
+			"couleur": 28.8,
+			"fond": "#86745f",
+			"grand": [
+				1200,
+				1650
+			],
+			"centre": [
+				50,
+				70
+			]
 		},
 		{
 			"id": "etienne-bologna",
@@ -1889,7 +2139,12 @@
 				50,
 				34
 			],
-			"couleur": 23.7
+			"couleur": 23.7,
+			"fond": "#a29389",
+			"grand": [
+				1200,
+				1619
+			]
 		},
 		{
 			"id": "martin-greco",
@@ -1907,7 +2162,16 @@
 			"fichier": "https://www.artic.edu/iiif/2/52098776-6e2e-9683-e258-7b1cec8660dd/full/843,/0/default.jpg",
 			"l": 481,
 			"h": 840,
-			"couleur": 17.1
+			"couleur": 17.1,
+			"fond": "#4b524f",
+			"grand": [
+				1029,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "antoine-lippi",
@@ -1931,7 +2195,16 @@
 				11,
 				6
 			],
-			"couleur": 20.7
+			"couleur": 20.7,
+			"fond": "#684934",
+			"grand": [
+				880,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "augustin-murano",
@@ -1949,7 +2222,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1954.257/1954.257_web.jpg",
 			"l": 560,
 			"h": 620,
-			"couleur": 27.2
+			"couleur": 27.2,
+			"fond": "#c4ac97",
+			"grand": [
+				1200,
+				1330
+			]
 		},
 		{
 			"id": "ambroise-goya",
@@ -1967,7 +2245,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1969.23/1969.23_web.jpg",
 			"l": 496,
 			"h": 840,
-			"couleur": 11.9
+			"couleur": 11.9,
+			"fond": "#40382c",
+			"grand": [
+				1062,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "gregoire-bologne",
@@ -1985,7 +2272,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1924.1010/1924.1010_web.jpg",
 			"l": 547,
 			"h": 840,
-			"couleur": 19.6
+			"couleur": 19.6,
+			"fond": "#968e84",
+			"grand": [
+				1173,
+				1800
+			]
 		},
 		{
 			"id": "louis-gonzague-stern",
@@ -2003,7 +2295,12 @@
 			"fichier": "https://www.artic.edu/iiif/2/4bf91735-17c3-2065-1686-20d6adcc3e6f/full/843,/0/default.jpg",
 			"l": 560,
 			"h": 339,
-			"couleur": 20.1
+			"couleur": 20.1,
+			"fond": "#857666",
+			"grand": [
+				1176,
+				712
+			]
 		},
 		{
 			"id": "madeleine-vouet",
@@ -2021,7 +2318,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1988.108/1988.108_web.jpg",
 			"l": 560,
 			"h": 708,
-			"couleur": 13.3
+			"couleur": 13.3,
+			"fond": "#4b3f33",
+			"grand": [
+				1200,
+				1517
+			]
 		},
 		{
 			"id": "catherine-saint-sang",
@@ -2039,7 +2341,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1942.633.1/1942.633.1_web.jpg",
 			"l": 289,
 			"h": 840,
-			"couleur": 22.7
+			"couleur": 22.7,
+			"fond": "#574b3c",
+			"grand": [
+				617,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "lucie-vergos",
@@ -2057,7 +2368,16 @@
 			"fichier": "https://www.artic.edu/iiif/2/de6ea525-c0a3-b5ec-6061-d65d3ed0e5a8/full/843,/0/default.jpg",
 			"l": 420,
 			"h": 840,
-			"couleur": 21.9
+			"couleur": 21.9,
+			"fond": "#715633",
+			"grand": [
+				827,
+				1655
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "agathe-vergos",
@@ -2075,7 +2395,16 @@
 			"fichier": "https://www.artic.edu/iiif/2/0aaa4cff-d1d8-8241-d230-0cecc9956f39/full/843,/0/default.jpg",
 			"l": 424,
 			"h": 840,
-			"couleur": 29.1
+			"couleur": 29.1,
+			"fond": "#9e714b",
+			"grand": [
+				827,
+				1640
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "annonciation-eyck",
@@ -2099,7 +2428,16 @@
 			],
 			"l": 513,
 			"h": 840,
-			"couleur": 30.0
+			"couleur": 30.0,
+			"fond": "#504239",
+			"grand": [
+				1100,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "annonciation-masolino",
@@ -2117,7 +2455,12 @@
 			"fichier": "https://api.nga.gov/iiif/e6497b39-66a9-4b6b-bf2b-c1633d20c0b6/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 724,
-			"couleur": 32.2
+			"couleur": 32.2,
+			"fond": "#725723",
+			"grand": [
+				1200,
+				1550
+			]
 		},
 		{
 			"id": "annonciation-carnevale",
@@ -2141,7 +2484,16 @@
 			],
 			"l": 560,
 			"h": 511,
-			"couleur": 22.0
+			"couleur": 22.0,
+			"fond": "#907b6c",
+			"grand": [
+				1200,
+				1094
+			],
+			"centre": [
+				100,
+				30
+			]
 		},
 		{
 			"id": "annonciation-flandes",
@@ -2159,7 +2511,12 @@
 			"fichier": "https://api.nga.gov/iiif/17cb936f-4fe7-429d-ad14-d9c003da5bef/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 789,
-			"couleur": 20.9
+			"couleur": 20.9,
+			"fond": "#676b58",
+			"grand": [
+				1200,
+				1692
+			]
 		},
 		{
 			"id": "annonciation-fra-lippi",
@@ -2177,7 +2534,12 @@
 			"fichier": "https://api.nga.gov/iiif/663949e0-a99e-497e-8f26-b337eaaea9de/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 345,
-			"couleur": 22.6
+			"couleur": 22.6,
+			"fond": "#776f57",
+			"grand": [
+				1200,
+				739
+			]
 		},
 		{
 			"id": "visitation-cosimo",
@@ -2195,7 +2557,12 @@
 			"fichier": "https://api.nga.gov/iiif/53a3d42d-c211-4df6-b199-88086fdbd5a9/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 538,
-			"couleur": 29.9
+			"couleur": 29.9,
+			"fond": "#675a49",
+			"grand": [
+				1200,
+				1154
+			]
 		},
 		{
 			"id": "visitation-chicago",
@@ -2219,7 +2586,16 @@
 			],
 			"l": 560,
 			"h": 773,
-			"couleur": 31.7
+			"couleur": 31.7,
+			"fond": "#6e8071",
+			"grand": [
+				809,
+				1117
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "visitation-orquevaulx",
@@ -2243,7 +2619,16 @@
 			],
 			"l": 560,
 			"h": 800,
-			"couleur": 20.6
+			"couleur": 20.6,
+			"fond": "#75705d",
+			"grand": [
+				1200,
+				1713
+			],
+			"centre": [
+				50,
+				5
+			]
 		},
 		{
 			"id": "nativite-christus",
@@ -2267,7 +2652,16 @@
 			],
 			"l": 560,
 			"h": 736,
-			"couleur": 22.1
+			"couleur": 22.1,
+			"fond": "#5e523f",
+			"grand": [
+				1200,
+				1577
+			],
+			"centre": [
+				50,
+				60
+			]
 		},
 		{
 			"id": "nativite-lotto",
@@ -2285,7 +2679,16 @@
 			"fichier": "https://api.nga.gov/iiif/d33bbc5c-8152-4af1-9778-c3fc63020877/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 733,
-			"couleur": 25.4
+			"couleur": 25.4,
+			"fond": "#5e4d39",
+			"grand": [
+				1200,
+				1571
+			],
+			"centre": [
+				50,
+				100
+			]
 		},
 		{
 			"id": "nativite-flandes",
@@ -2303,7 +2706,16 @@
 			"fichier": "https://api.nga.gov/iiif/dd9974c4-961f-42fc-97ce-18b07547579d/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 777,
-			"couleur": 23.8
+			"couleur": 23.8,
+			"fond": "#645b47",
+			"grand": [
+				1200,
+				1667
+			],
+			"centre": [
+				50,
+				90
+			]
 		},
 		{
 			"id": "nativite-martini",
@@ -2321,7 +2733,16 @@
 			"fichier": "https://api.nga.gov/iiif/63e63e4a-a133-4353-be44-6ec3e73f2e19/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 811,
-			"couleur": 27.6
+			"couleur": 27.6,
+			"fond": "#807056",
+			"grand": [
+				1200,
+				1738
+			],
+			"centre": [
+				50,
+				100
+			]
 		},
 		{
 			"id": "nativite-imola",
@@ -2345,7 +2766,12 @@
 			],
 			"l": 560,
 			"h": 642,
-			"couleur": 34.7
+			"couleur": 34.7,
+			"fond": "#9d8b77",
+			"grand": [
+				1200,
+				1376
+			]
 		},
 		{
 			"id": "mages-benvenuto",
@@ -2369,7 +2795,12 @@
 			],
 			"l": 560,
 			"h": 487,
-			"couleur": 31.3
+			"couleur": 31.3,
+			"fond": "#795d31",
+			"grand": [
+				1200,
+				1042
+			]
 		},
 		{
 			"id": "mages-botticelli",
@@ -2387,7 +2818,12 @@
 			"fichier": "https://api.nga.gov/iiif/0fd27212-b70a-4a0b-9e7c-ed0d8bbe7ebf/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 373,
-			"couleur": 26.8
+			"couleur": 26.8,
+			"fond": "#7d6b4b",
+			"grand": [
+				1200,
+				797
+			]
 		},
 		{
 			"id": "mages-flandes",
@@ -2405,7 +2841,16 @@
 			"fichier": "https://api.nga.gov/iiif/cec0d2f6-ba96-43b4-8156-a235554f7e13/full/!560,840/0/default.jpg",
 			"l": 538,
 			"h": 840,
-			"couleur": 27.7
+			"couleur": 27.7,
+			"fond": "#766a59",
+			"grand": [
+				1154,
+				1800
+			],
+			"centre": [
+				50,
+				40
+			]
 		},
 		{
 			"id": "mages-angelico",
@@ -2423,7 +2868,12 @@
 			"fichier": "https://api.nga.gov/iiif/bdb650b1-c025-4f56-8fb3-0d781346fc5f/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 560,
-			"couleur": 27.7
+			"couleur": 27.7,
+			"fond": "#978268",
+			"grand": [
+				1200,
+				1200
+			]
 		},
 		{
 			"id": "circoncision-noh",
@@ -2447,7 +2897,12 @@
 			],
 			"l": 560,
 			"h": 533,
-			"couleur": 29.0
+			"couleur": 29.0,
+			"fond": "#71694e",
+			"grand": [
+				1200,
+				1142
+			]
 		},
 		{
 			"id": "circoncision-heures",
@@ -2471,7 +2926,12 @@
 			],
 			"l": 560,
 			"h": 457,
-			"couleur": 25.9
+			"couleur": 25.9,
+			"fond": "#9f8166",
+			"grand": [
+				1200,
+				980
+			]
 		},
 		{
 			"id": "presentation-prado",
@@ -2489,7 +2949,12 @@
 			"fichier": "https://api.nga.gov/iiif/a1871fb3-fa75-4868-ab25-8870b9e833c7/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 676,
-			"couleur": 22.1
+			"couleur": 22.1,
+			"fond": "#64533e",
+			"grand": [
+				1200,
+				1449
+			]
 		},
 		{
 			"id": "fuite-butinone",
@@ -2513,7 +2978,12 @@
 			],
 			"l": 560,
 			"h": 636,
-			"couleur": 25.8
+			"couleur": 25.8,
+			"fond": "#716746",
+			"grand": [
+				1176,
+				1338
+			]
 		},
 		{
 			"id": "repos-poerson",
@@ -2532,7 +3002,12 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1973.32/1973.32_web.jpg",
 			"l": 560,
 			"h": 429,
-			"couleur": 16.1
+			"couleur": 16.1,
+			"fond": "#463f33",
+			"grand": [
+				1200,
+				920
+			]
 		},
 		{
 			"id": "recouvrement-rois",
@@ -2550,7 +3025,12 @@
 			"fichier": "https://api.nga.gov/iiif/a3148763-333a-4e64-ae77-bd37a93b4a34/full/!560,840/0/default.jpg",
 			"l": 505,
 			"h": 840,
-			"couleur": 24.7
+			"couleur": 24.7,
+			"fond": "#634937",
+			"grand": [
+				1083,
+				1800
+			]
 		},
 		{
 			"id": "recouvrement-orley",
@@ -2574,7 +3054,12 @@
 			],
 			"l": 560,
 			"h": 698,
-			"couleur": 20.4
+			"couleur": 20.4,
+			"fond": "#756150",
+			"grand": [
+				1200,
+				1495
+			]
 		},
 		{
 			"id": "recouvrement-angleterre",
@@ -2598,7 +3083,16 @@
 			],
 			"l": 560,
 			"h": 769,
-			"couleur": 34.3
+			"couleur": 33.6,
+			"fond": "#7e6b52",
+			"grand": [
+				1200,
+				1648
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "famille-giorgione",
@@ -2617,7 +3111,12 @@
 			"fichier": "https://api.nga.gov/iiif/cb225bd2-9148-4095-886c-5a2687bcb9e8/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 454,
-			"couleur": 32.0
+			"couleur": 32.0,
+			"fond": "#796a52",
+			"grand": [
+				1200,
+				972
+			]
 		},
 		{
 			"id": "famille-greco",
@@ -2636,7 +3135,16 @@
 			"fichier": "https://api.nga.gov/iiif/57c9e253-fe58-47fb-ab1f-80176b9f65ed/full/!560,840/0/default.jpg",
 			"l": 539,
 			"h": 840,
-			"couleur": 20.9
+			"couleur": 20.9,
+			"fond": "#61544f",
+			"grand": [
+				1155,
+				1800
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "famille-cleve",
@@ -2661,7 +3169,16 @@
 			],
 			"l": 560,
 			"h": 737,
-			"couleur": 21.0
+			"couleur": 21.0,
+			"fond": "#62563a",
+			"grand": [
+				1176,
+				1550
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "bapteme-bordone",
@@ -2679,7 +3196,12 @@
 			"fichier": "https://api.nga.gov/iiif/438b0fa2-4c5b-4993-ba89-d91a9d37fc39/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 552,
-			"couleur": 22.8
+			"couleur": 22.8,
+			"fond": "#4d4a3f",
+			"grand": [
+				1200,
+				1183
+			]
 		},
 		{
 			"id": "bapteme-flandes",
@@ -2697,7 +3219,12 @@
 			"fichier": "https://api.nga.gov/iiif/66fecc33-883c-4cee-b7d3-0633dd17dfd6/full/!560,840/0/default.jpg",
 			"l": 535,
 			"h": 840,
-			"couleur": 25.5
+			"couleur": 25.5,
+			"fond": "#7c7369",
+			"grand": [
+				1147,
+				1800
+			]
 		},
 		{
 			"id": "bapteme-bening",
@@ -2721,7 +3248,16 @@
 			],
 			"l": 560,
 			"h": 837,
-			"couleur": 33.2
+			"couleur": 33.2,
+			"fond": "#74765d",
+			"grand": [
+				1200,
+				1793
+			],
+			"centre": [
+				50,
+				60
+			]
 		},
 		{
 			"id": "transfiguration-byzance",
@@ -2745,7 +3281,16 @@
 			],
 			"l": 557,
 			"h": 840,
-			"couleur": 19.9
+			"couleur": 19.4,
+			"fond": "#907c57",
+			"grand": [
+				1193,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "rameaux-benedictionnaire",
@@ -2769,7 +3314,12 @@
 			],
 			"l": 560,
 			"h": 690,
-			"couleur": 23.6
+			"couleur": 23.6,
+			"fond": "#a48561",
+			"grand": [
+				1200,
+				1477
+			]
 		},
 		{
 			"id": "cene-thuison",
@@ -2794,7 +3344,16 @@
 			],
 			"l": 560,
 			"h": 787,
-			"couleur": 26.0
+			"couleur": 26.0,
+			"fond": "#78654d",
+			"grand": [
+				843,
+				1185
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "cene-bening",
@@ -2819,7 +3378,16 @@
 			],
 			"l": 560,
 			"h": 730,
-			"couleur": 32.3
+			"couleur": 32.3,
+			"fond": "#5e4d3c",
+			"grand": [
+				1200,
+				1565
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "cene-crivelli",
@@ -2844,7 +3412,12 @@
 			],
 			"l": 560,
 			"h": 761,
-			"couleur": 31.2
+			"couleur": 31.2,
+			"fond": "#836b60",
+			"grand": [
+				1200,
+				1630
+			]
 		},
 		{
 			"id": "cene-lathem",
@@ -2869,7 +3442,12 @@
 			],
 			"l": 560,
 			"h": 766,
-			"couleur": 34.9
+			"couleur": 34.9,
+			"fond": "#918067",
+			"grand": [
+				1200,
+				1641
+			]
 		},
 		{
 			"id": "adoration-vrelant",
@@ -2893,7 +3471,16 @@
 			],
 			"l": 560,
 			"h": 733,
-			"couleur": 28.5
+			"couleur": 28.5,
+			"fond": "#85786f",
+			"grand": [
+				1200,
+				1570
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "messe-gregoire-vrelant",
@@ -2919,7 +3506,16 @@
 			],
 			"l": 502,
 			"h": 840,
-			"couleur": 29.9
+			"couleur": 29.9,
+			"fond": "#695f4f",
+			"grand": [
+				1073,
+				1800
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "messe-gregoire-horenbout",
@@ -2945,7 +3541,12 @@
 			],
 			"l": 560,
 			"h": 797,
-			"couleur": 32.3
+			"couleur": 32.3,
+			"fond": "#a99874",
+			"grand": [
+				1200,
+				1708
+			]
 		},
 		{
 			"id": "agonie-benvenuto",
@@ -2963,7 +3564,16 @@
 			"fichier": "https://api.nga.gov/iiif/7cb81e27-9f59-43de-829c-dff8edd3a609/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 502,
-			"couleur": 21.8
+			"couleur": 21.8,
+			"fond": "#433e2b",
+			"grand": [
+				1200,
+				1077
+			],
+			"centre": [
+				70,
+				30
+			]
 		},
 		{
 			"id": "agonie-vanni",
@@ -2987,7 +3597,12 @@
 			],
 			"l": 467,
 			"h": 840,
-			"couleur": 24.7
+			"couleur": 24.7,
+			"fond": "#846847",
+			"grand": [
+				1001,
+				1800
+			]
 		},
 		{
 			"id": "flagellation-bachiacca",
@@ -3005,7 +3620,12 @@
 			"fichier": "https://api.nga.gov/iiif/618a3d88-ccc6-4fbd-8fbd-0e1d671ace07/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 666,
-			"couleur": 25.5
+			"couleur": 25.5,
+			"fond": "#837a5d",
+			"grand": [
+				1200,
+				1428
+			]
 		},
 		{
 			"id": "epines-styrie",
@@ -3029,7 +3649,12 @@
 			],
 			"l": 560,
 			"h": 445,
-			"couleur": 17.3
+			"couleur": 17.3,
+			"fond": "#8a6a50",
+			"grand": [
+				1200,
+				954
+			]
 		},
 		{
 			"id": "portement-benvenuto",
@@ -3047,7 +3672,12 @@
 			"fichier": "https://api.nga.gov/iiif/64271c45-2acc-4011-a59f-0b79efc613db/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 486,
-			"couleur": 27.2
+			"couleur": 27.2,
+			"fond": "#7e6e58",
+			"grand": [
+				1200,
+				1043
+			]
 		},
 		{
 			"id": "portement-piombo",
@@ -3071,7 +3701,12 @@
 			],
 			"l": 560,
 			"h": 720,
-			"couleur": 13.9
+			"couleur": 13.9,
+			"fond": "#3e3328",
+			"grand": [
+				1176,
+				1514
+			]
 		},
 		{
 			"id": "portement-bretagne",
@@ -3095,7 +3730,16 @@
 			],
 			"l": 560,
 			"h": 710,
-			"couleur": 35.2
+			"couleur": 35.2,
+			"fond": "#9c9280",
+			"grand": [
+				1200,
+				1521
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "face-calvaire",
@@ -3120,7 +3764,12 @@
 			],
 			"l": 560,
 			"h": 472,
-			"couleur": 27.1
+			"couleur": 27.1,
+			"fond": "#80756b",
+			"grand": [
+				1200,
+				1010
+			]
 		},
 		{
 			"id": "face-fetti",
@@ -3138,7 +3787,12 @@
 			"fichier": "https://api.nga.gov/iiif/0081f8a0-feea-4145-a1d2-4ed411660188/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 679,
-			"couleur": 10.4
+			"couleur": 10.4,
+			"fond": "#7a6558",
+			"grand": [
+				1200,
+				1456
+			]
 		},
 		{
 			"id": "face-memling",
@@ -3156,7 +3810,16 @@
 			"fichier": "https://api.nga.gov/iiif/8788f9a6-142d-40b7-953b-a9a208ff2eef/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 746,
-			"couleur": 27.6
+			"couleur": 27.6,
+			"fond": "#6a6c64",
+			"grand": [
+				1200,
+				1599
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "face-lathem",
@@ -3180,7 +3843,16 @@
 			],
 			"l": 516,
 			"h": 840,
-			"couleur": 18.0
+			"couleur": 18.0,
+			"fond": "#a99e87",
+			"grand": [
+				1106,
+				1800
+			],
+			"centre": [
+				50,
+				40
+			]
 		},
 		{
 			"id": "face-mets",
@@ -3204,7 +3876,12 @@
 			],
 			"l": 462,
 			"h": 840,
-			"couleur": 20.0
+			"couleur": 20.0,
+			"fond": "#6d645d",
+			"grand": [
+				991,
+				1800
+			]
 		},
 		{
 			"id": "crucifixion-benvenuto",
@@ -3222,7 +3899,12 @@
 			"fichier": "https://api.nga.gov/iiif/b54422f0-2996-4b60-a3bb-61c7af7655e8/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 437,
-			"couleur": 29.4
+			"couleur": 29.4,
+			"fond": "#746651",
+			"grand": [
+				1200,
+				937
+			]
 		},
 		{
 			"id": "crucifixion-cologne",
@@ -3247,7 +3929,12 @@
 			],
 			"l": 542,
 			"h": 840,
-			"couleur": 27.2
+			"couleur": 27.2,
+			"fond": "#a48159",
+			"grand": [
+				1162,
+				1800
+			]
 		},
 		{
 			"id": "crucifixion-paolo",
@@ -3265,7 +3952,12 @@
 			"fichier": "https://api.nga.gov/iiif/b546eb51-99f0-4986-9706-0e3c618bc51f/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 467,
-			"couleur": 32.4
+			"couleur": 32.4,
+			"fond": "#926c44",
+			"grand": [
+				1200,
+				999
+			]
 		},
 		{
 			"id": "crucifixion-france",
@@ -3289,7 +3981,12 @@
 			],
 			"l": 560,
 			"h": 699,
-			"couleur": 28.0
+			"couleur": 28.0,
+			"fond": "#654d35",
+			"grand": [
+				740,
+				924
+			]
 		},
 		{
 			"id": "pieta-lippi",
@@ -3307,7 +4004,12 @@
 			"fichier": "https://api.nga.gov/iiif/dd6589b3-550f-4d77-8628-422fa53430b1/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 296,
-			"couleur": 19.9
+			"couleur": 19.9,
+			"fond": "#5f5845",
+			"grand": [
+				1200,
+				634
+			]
 		},
 		{
 			"id": "deploration-solario",
@@ -3325,7 +4027,12 @@
 			"fichier": "https://api.nga.gov/iiif/fb19ae9c-898c-44e8-b907-b3b02c3867e5/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 622,
-			"couleur": 38.6
+			"couleur": 38.6,
+			"fond": "#805c2c",
+			"grand": [
+				1200,
+				1332
+			]
 		},
 		{
 			"id": "deploration-clovio",
@@ -3343,7 +4050,12 @@
 			"fichier": "https://api.nga.gov/iiif/fc6cbd15-6cd0-4f17-8808-c563c808613f/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 809,
-			"couleur": 33.7
+			"couleur": 33.7,
+			"fond": "#a09288",
+			"grand": [
+				1200,
+				1733
+			]
 		},
 		{
 			"id": "tombeau-angelico",
@@ -3367,7 +4079,12 @@
 			],
 			"l": 560,
 			"h": 685,
-			"couleur": 27.0
+			"couleur": 27.0,
+			"fond": "#806131",
+			"grand": [
+				1200,
+				1466
+			]
 		},
 		{
 			"id": "sacre-coeur-bening",
@@ -3391,7 +4108,16 @@
 			],
 			"l": 549,
 			"h": 840,
-			"couleur": 33.5
+			"couleur": 33.5,
+			"fond": "#86705d",
+			"grand": [
+				1176,
+				1800
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "plaies-bening",
@@ -3416,7 +4142,16 @@
 			],
 			"l": 487,
 			"h": 840,
-			"couleur": 38.4
+			"couleur": 38.4,
+			"fond": "#8d887e",
+			"grand": [
+				1044,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "resurrection-bergognone",
@@ -3440,7 +4175,16 @@
 			],
 			"l": 560,
 			"h": 788,
-			"couleur": 20.8
+			"couleur": 20.8,
+			"fond": "#a49051",
+			"grand": [
+				1200,
+				1688
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "resurrection-benvenuto",
@@ -3458,7 +4202,12 @@
 			"fichier": "https://api.nga.gov/iiif/f1218b9a-8b6d-4936-9fd9-3066f1951443/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 494,
-			"couleur": 24.8
+			"couleur": 24.8,
+			"fond": "#837860",
+			"grand": [
+				1200,
+				1060
+			]
 		},
 		{
 			"id": "resurrection-bening",
@@ -3482,7 +4231,16 @@
 			],
 			"l": 560,
 			"h": 824,
-			"couleur": 26.8
+			"couleur": 26.8,
+			"fond": "#86776d",
+			"grand": [
+				1200,
+				1765
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "ascension-koerbecke",
@@ -3500,7 +4258,16 @@
 			"fichier": "https://api.nga.gov/iiif/644d2492-3c7c-4f1e-ab33-c837edc019c2/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 828,
-			"couleur": 36.3
+			"couleur": 36.3,
+			"fond": "#816543",
+			"grand": [
+				1200,
+				1776
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "ascension-thuison",
@@ -3524,7 +4291,16 @@
 			],
 			"l": 560,
 			"h": 741,
-			"couleur": 19.1
+			"couleur": 19.1,
+			"fond": "#9c906d",
+			"grand": [
+				843,
+				1115
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "pentecote-thuison",
@@ -3548,7 +4324,16 @@
 			],
 			"l": 500,
 			"h": 840,
-			"couleur": 28.1
+			"couleur": 28.1,
+			"fond": "#6b5e4d",
+			"grand": [
+				843,
+				1416
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "pentecote-orley",
@@ -3572,7 +4357,12 @@
 			],
 			"l": 560,
 			"h": 714,
-			"couleur": 19.0
+			"couleur": 19.0,
+			"fond": "#634c36",
+			"grand": [
+				1176,
+				1503
+			]
 		},
 		{
 			"id": "pentecote-allemagne",
@@ -3596,7 +4386,12 @@
 			],
 			"l": 560,
 			"h": 786,
-			"couleur": 39.3
+			"couleur": 39.3,
+			"fond": "#92795e",
+			"grand": [
+				1200,
+				1685
+			]
 		},
 		{
 			"id": "pentecote-noh",
@@ -3620,7 +4415,16 @@
 			],
 			"l": 560,
 			"h": 609,
-			"couleur": 39.1
+			"couleur": 39.1,
+			"fond": "#8c784c",
+			"grand": [
+				1200,
+				1305
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "assomption-fei",
@@ -3644,7 +4448,16 @@
 			],
 			"l": 510,
 			"h": 840,
-			"couleur": 19.9
+			"couleur": 19.9,
+			"fond": "#a47c56",
+			"grand": [
+				1093,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "assomption-sittow",
@@ -3662,7 +4475,16 @@
 			"fichier": "https://api.nga.gov/iiif/7b1264b8-bb06-4d2a-992b-75bf1a3a5126/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 722,
-			"couleur": 18.8
+			"couleur": 18.8,
+			"fond": "#60655c",
+			"grand": [
+				1200,
+				1547
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "assomption-poussin",
@@ -3680,7 +4502,12 @@
 			"fichier": "https://api.nga.gov/iiif/c77f8b64-98a2-4b3c-b270-1863ece147c5/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 767,
-			"couleur": 15.0
+			"couleur": 15.0,
+			"fond": "#776c5e",
+			"grand": [
+				1200,
+				1643
+			]
 		},
 		{
 			"id": "dormition-josue",
@@ -3704,7 +4531,12 @@
 			],
 			"l": 560,
 			"h": 594,
-			"couleur": 38.0
+			"couleur": 38.0,
+			"fond": "#a19074",
+			"grand": [
+				1200,
+				1273
+			]
 		},
 		{
 			"id": "couronnement-washington",
@@ -3728,7 +4560,12 @@
 			],
 			"l": 560,
 			"h": 750,
-			"couleur": 28.1
+			"couleur": 28.1,
+			"fond": "#81593c",
+			"grand": [
+				1200,
+				1606
+			]
 		},
 		{
 			"id": "couronnement-boheme",
@@ -3746,7 +4583,12 @@
 			"fichier": "https://api.nga.gov/iiif/8ae0ee1f-5557-4c12-ae04-3de576d4274e/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 640,
-			"couleur": 30.8
+			"couleur": 30.8,
+			"fond": "#6c552f",
+			"grand": [
+				1007,
+				1152
+			]
 		},
 		{
 			"id": "couronnement-olivetain",
@@ -3765,7 +4607,12 @@
 			"fichier": "https://api.nga.gov/iiif/003b2cee-af6e-47a4-86eb-cb49d0e58eb8/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 612,
-			"couleur": 30.3
+			"couleur": 30.3,
+			"fond": "#7a6a5c",
+			"grand": [
+				1200,
+				1314
+			]
 		},
 		{
 			"id": "toussaint-dominicain",
@@ -3789,7 +4636,12 @@
 			],
 			"l": 560,
 			"h": 697,
-			"couleur": 32.9
+			"couleur": 32.9,
+			"fond": "#91846c",
+			"grand": [
+				1200,
+				1494
+			]
 		},
 		{
 			"id": "toussaint-boucicaut",
@@ -3813,7 +4665,12 @@
 			],
 			"l": 560,
 			"h": 690,
-			"couleur": 40.6
+			"couleur": 40.6,
+			"fond": "#91766c",
+			"grand": [
+				1200,
+				1477
+			]
 		},
 		{
 			"id": "vierge-angelico",
@@ -3831,7 +4688,16 @@
 			"fichier": "https://api.nga.gov/iiif/e64daf38-38e8-4d0c-acb2-8ff370cc188c/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 751,
-			"couleur": 36.5
+			"couleur": 36.5,
+			"fond": "#7e643b",
+			"grand": [
+				1200,
+				1610
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "vierge-memling",
@@ -3855,7 +4721,16 @@
 			],
 			"l": 556,
 			"h": 840,
-			"couleur": 27.8
+			"couleur": 27.8,
+			"fond": "#644c3d",
+			"grand": [
+				1191,
+				1800
+			],
+			"centre": [
+				50,
+				40
+			]
 		},
 		{
 			"id": "vierge-raphael",
@@ -3873,7 +4748,12 @@
 			"fichier": "https://api.nga.gov/iiif/f033a552-2901-4c21-95ed-93d13e598632/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 560,
-			"couleur": 24.2
+			"couleur": 24.2,
+			"fond": "#82837d",
+			"grand": [
+				1200,
+				1200
+			]
 		},
 		{
 			"id": "vierge-crivelli",
@@ -3891,7 +4771,12 @@
 			"fichier": "https://api.nga.gov/iiif/d03d911a-9d6d-4eb5-ab44-298db3d40c10/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 714,
-			"couleur": 22.8
+			"couleur": 22.8,
+			"fond": "#8b663a",
+			"grand": [
+				1200,
+				1529
+			]
 		},
 		{
 			"id": "vierge-campin",
@@ -3909,7 +4794,16 @@
 			"fichier": "https://media.getty.edu/iiif/image/19ed2445-4c72-4c0a-a669-dd15386e7bae/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 738,
-			"couleur": 20.1
+			"couleur": 20.1,
+			"fond": "#443a25",
+			"grand": [
+				1200,
+				1582
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "vierge-botticelli",
@@ -3933,7 +4827,16 @@
 			],
 			"l": 560,
 			"h": 813,
-			"couleur": 18.9
+			"couleur": 18.9,
+			"fond": "#656353",
+			"grand": [
+				1176,
+				1709
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "vierge-memling-cleveland",
@@ -3951,7 +4854,16 @@
 			"fichier": "https://openaccess-cdn.clevelandart.org/1934.29/1934.29_web.jpg",
 			"l": 560,
 			"h": 799,
-			"couleur": 16.0
+			"couleur": 16.0,
+			"fond": "#775c52",
+			"grand": [
+				1200,
+				1715
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "vierge-lochner",
@@ -3975,7 +4887,16 @@
 			],
 			"l": 560,
 			"h": 729,
-			"couleur": 22.7
+			"couleur": 22.7,
+			"fond": "#533d2d",
+			"grand": [
+				1200,
+				1561
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "vierge-sano",
@@ -3999,7 +4920,12 @@
 			],
 			"l": 560,
 			"h": 771,
-			"couleur": 20.3
+			"couleur": 20.3,
+			"fond": "#645535",
+			"grand": [
+				1176,
+				1619
+			]
 		},
 		{
 			"id": "rosaire-tiepolo",
@@ -4024,7 +4950,16 @@
 			],
 			"l": 447,
 			"h": 840,
-			"couleur": 19.8
+			"couleur": 19.8,
+			"fond": "#645541",
+			"grand": [
+				793,
+				1490
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "naissance-bartolo",
@@ -4042,7 +4977,12 @@
 			"fichier": "https://api.nga.gov/iiif/789d7bcb-9bb2-4fdc-b049-1c9e8ebcce51/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 757,
-			"couleur": 26.5
+			"couleur": 26.5,
+			"fond": "#97784b",
+			"grand": [
+				1200,
+				1622
+			]
 		},
 		{
 			"id": "naissance-besancon",
@@ -4066,7 +5006,12 @@
 			],
 			"l": 560,
 			"h": 537,
-			"couleur": 30.9
+			"couleur": 30.9,
+			"fond": "#7f6955",
+			"grand": [
+				1176,
+				1127
+			]
 		},
 		{
 			"id": "naissance-hesdin",
@@ -4090,7 +5035,12 @@
 			],
 			"l": 526,
 			"h": 840,
-			"couleur": 37.6
+			"couleur": 37.6,
+			"fond": "#887966",
+			"grand": [
+				1127,
+				1800
+			]
 		},
 		{
 			"id": "presentation-vierge-bartolo",
@@ -4108,7 +5058,12 @@
 			"fichier": "https://api.nga.gov/iiif/c9c0f26e-a559-43ab-b517-0384e347ade8/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 758,
-			"couleur": 28.4
+			"couleur": 28.4,
+			"fond": "#a17949",
+			"grand": [
+				1200,
+				1625
+			]
 		},
 		{
 			"id": "presentation-vierge-fei",
@@ -4126,7 +5081,12 @@
 			"fichier": "https://api.nga.gov/iiif/2714014d-4f30-40d1-861e-76ad75b798ca/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 586,
-			"couleur": 23.2
+			"couleur": 23.2,
+			"fond": "#bea89c",
+			"grand": [
+				1200,
+				1256
+			]
 		},
 		{
 			"id": "joachim-bartolo",
@@ -4144,7 +5104,16 @@
 			"fichier": "https://api.nga.gov/iiif/650a41a5-07b7-4e38-ad6c-668c64b919d3/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 758,
-			"couleur": 24.5
+			"couleur": 24.5,
+			"fond": "#9d794e",
+			"grand": [
+				1200,
+				1625
+			],
+			"centre": [
+				50,
+				100
+			]
 		},
 		{
 			"id": "joachim-angleterre",
@@ -4168,7 +5137,12 @@
 			],
 			"l": 560,
 			"h": 764,
-			"couleur": 31.6
+			"couleur": 30.8,
+			"fond": "#9d7c64",
+			"grand": [
+				1200,
+				1637
+			]
 		},
 		{
 			"id": "anne-david",
@@ -4192,7 +5166,16 @@
 			],
 			"l": 560,
 			"h": 773,
-			"couleur": 30.4
+			"couleur": 30.4,
+			"fond": "#644736",
+			"grand": [
+				1200,
+				1655
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "anne-baldung",
@@ -4210,7 +5193,12 @@
 			"fichier": "https://api.nga.gov/iiif/accd2462-9fd6-4941-a3b6-a5a87006b223/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 640,
-			"couleur": 23.4
+			"couleur": 23.4,
+			"fond": "#654a2e",
+			"grand": [
+				1200,
+				1370
+			]
 		},
 		{
 			"id": "anne-francfort",
@@ -4228,7 +5216,12 @@
 			"fichier": "https://api.nga.gov/iiif/92c3ca05-2878-4152-856e-5ce764defe51/full/!560,840/0/default.jpg",
 			"l": 560,
 			"h": 724,
-			"couleur": 23.1
+			"couleur": 23.1,
+			"fond": "#756153",
+			"grand": [
+				1200,
+				1552
+			]
 		},
 		{
 			"id": "anne-fastolf",
@@ -4252,7 +5245,16 @@
 			],
 			"l": 560,
 			"h": 768,
-			"couleur": 32.9
+			"couleur": 32.9,
+			"fond": "#797264",
+			"grand": [
+				1200,
+				1646
+			],
+			"centre": [
+				50,
+				5
+			]
 		},
 		{
 			"id": "joseph-kupelwieser",
@@ -4276,7 +5278,12 @@
 			],
 			"l": 401,
 			"h": 840,
-			"couleur": 19.1
+			"couleur": 19.1,
+			"fond": "#644b3c",
+			"grand": [
+				860,
+				1800
+			]
 		},
 		{
 			"id": "joseph-orley",
@@ -4300,7 +5307,12 @@
 			],
 			"l": 560,
 			"h": 645,
-			"couleur": 24.3
+			"couleur": 24.3,
+			"fond": "#6b594b",
+			"grand": [
+				1200,
+				1382
+			]
 		},
 		{
 			"id": "joseph-angleterre",
@@ -4324,7 +5336,16 @@
 			],
 			"l": 560,
 			"h": 766,
-			"couleur": 29.5
+			"couleur": 29.0,
+			"fond": "#887358",
+			"grand": [
+				1200,
+				1642
+			],
+			"centre": [
+				50,
+				60
+			]
 		},
 		{
 			"id": "trinite-balen",
@@ -4348,7 +5369,16 @@
 			],
 			"l": 555,
 			"h": 840,
-			"couleur": 16.2
+			"couleur": 16.2,
+			"fond": "#5c4b40",
+			"grand": [
+				1190,
+				1800
+			],
+			"centre": [
+				50,
+				40
+			]
 		},
 		{
 			"id": "trinite-boucicaut",
@@ -4372,7 +5402,12 @@
 			],
 			"l": 560,
 			"h": 753,
-			"couleur": 39.1
+			"couleur": 39.1,
+			"fond": "#776d66",
+			"grand": [
+				1200,
+				1614
+			]
 		},
 		{
 			"id": "trinite-gerone",
@@ -4396,7 +5431,12 @@
 			],
 			"l": 560,
 			"h": 605,
-			"couleur": 31.2
+			"couleur": 31.2,
+			"fond": "#858567",
+			"grand": [
+				1200,
+				1297
+			]
 		},
 		{
 			"id": "majeste-pacino",
@@ -4420,7 +5460,12 @@
 			],
 			"l": 560,
 			"h": 779,
-			"couleur": 39.7
+			"couleur": 39.7,
+			"fond": "#777366",
+			"grand": [
+				1200,
+				1667
+			]
 		},
 		{
 			"id": "tobie-lippi",
@@ -4439,7 +5484,16 @@
 			"fichier": "https://api.nga.gov/iiif/17b4aa42-79e9-4356-8231-9299f1c3a279/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 771,
-			"couleur": 22.4
+			"couleur": 22.4,
+			"fond": "#7b6b4d",
+			"grand": [
+				1200,
+				1686
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "michel-lathem",
@@ -4463,7 +5517,12 @@
 			],
 			"l": 536,
 			"h": 840,
-			"couleur": 30.9
+			"couleur": 30.9,
+			"fond": "#8c8673",
+			"grand": [
+				1148,
+				1800
+			]
 		},
 		{
 			"id": "michel-fastolf",
@@ -4487,7 +5546,16 @@
 			],
 			"l": 533,
 			"h": 840,
-			"couleur": 45.5
+			"couleur": 45.5,
+			"fond": "#807a57",
+			"grand": [
+				1143,
+				1800
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "michel-lippi",
@@ -4511,7 +5579,16 @@
 			],
 			"l": 324,
 			"h": 840,
-			"couleur": 20.9
+			"couleur": 20.9,
+			"fond": "#5e4630",
+			"grand": [
+				694,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "innocents-flandre",
@@ -4535,7 +5612,12 @@
 			],
 			"l": 560,
 			"h": 642,
-			"couleur": 20.7
+			"couleur": 20.7,
+			"fond": "#51534a",
+			"grand": [
+				607,
+				696
+			]
 		},
 		{
 			"id": "innocents-lee",
@@ -4559,7 +5641,12 @@
 			],
 			"l": 560,
 			"h": 513,
-			"couleur": 25.1
+			"couleur": 25.1,
+			"fond": "#756f68",
+			"grand": [
+				1200,
+				1100
+			]
 		},
 		{
 			"id": "paul-daddi",
@@ -4583,7 +5670,16 @@
 			],
 			"l": 487,
 			"h": 840,
-			"couleur": 29.2
+			"couleur": 29.2,
+			"fond": "#cb9369",
+			"grand": [
+				1043,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "paul-armenie",
@@ -4607,7 +5703,12 @@
 			],
 			"l": 509,
 			"h": 840,
-			"couleur": 30.6
+			"couleur": 30.6,
+			"fond": "#75594d",
+			"grand": [
+				1091,
+				1800
+			]
 		},
 		{
 			"id": "paul-conversion",
@@ -4631,7 +5732,16 @@
 			],
 			"l": 542,
 			"h": 840,
-			"couleur": 43.5
+			"couleur": 43.5,
+			"fond": "#96907b",
+			"grand": [
+				1162,
+				1800
+			],
+			"centre": [
+				50,
+				60
+			]
 		},
 		{
 			"id": "pierre-grifo",
@@ -4655,7 +5765,16 @@
 			],
 			"l": 431,
 			"h": 840,
-			"couleur": 32.3
+			"couleur": 32.3,
+			"fond": "#977b54",
+			"grand": [
+				923,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "pierre-giambono",
@@ -4679,7 +5798,16 @@
 			],
 			"l": 536,
 			"h": 840,
-			"couleur": 50.0
+			"couleur": 50.0,
+			"fond": "#9c8d6e",
+			"grand": [
+				1150,
+				1800
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "thomas-bedford",
@@ -4703,7 +5831,16 @@
 			],
 			"l": 560,
 			"h": 565,
-			"couleur": 33.1
+			"couleur": 33.1,
+			"fond": "#796351",
+			"grand": [
+				760,
+				767
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "marc-france",
@@ -4727,7 +5864,12 @@
 			],
 			"l": 537,
 			"h": 840,
-			"couleur": 29.6
+			"couleur": 29.6,
+			"fond": "#9a8773",
+			"grand": [
+				1152,
+				1800
+			]
 		},
 		{
 			"id": "matthieu-france",
@@ -4751,7 +5893,12 @@
 			],
 			"l": 554,
 			"h": 840,
-			"couleur": 26.1
+			"couleur": 26.1,
+			"fond": "#96816c",
+			"grand": [
+				1187,
+				1800
+			]
 		},
 		{
 			"id": "matthieu-martini",
@@ -4775,7 +5922,16 @@
 			],
 			"l": 552,
 			"h": 840,
-			"couleur": 24.1
+			"couleur": 24.1,
+			"fond": "#9c7245",
+			"grand": [
+				1183,
+				1800
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "luc-france",
@@ -4799,7 +5955,12 @@
 			],
 			"l": 560,
 			"h": 805,
-			"couleur": 15.6
+			"couleur": 15.6,
+			"fond": "#a6896d",
+			"grand": [
+				1200,
+				1724
+			]
 		},
 		{
 			"id": "simon-martini",
@@ -4823,7 +5984,16 @@
 			],
 			"l": 554,
 			"h": 840,
-			"couleur": 21.0
+			"couleur": 21.0,
+			"fond": "#846d42",
+			"grand": [
+				1187,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "jude-martini",
@@ -4847,7 +6017,16 @@
 			],
 			"l": 558,
 			"h": 840,
-			"couleur": 22.3
+			"couleur": 22.3,
+			"fond": "#a56e48",
+			"grand": [
+				1195,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "jacques-martini",
@@ -4871,7 +6050,16 @@
 			],
 			"l": 560,
 			"h": 838,
-			"couleur": 23.1
+			"couleur": 23.1,
+			"fond": "#a87142",
+			"grand": [
+				1200,
+				1796
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "jacques-grifo",
@@ -4895,7 +6083,16 @@
 			],
 			"l": 428,
 			"h": 840,
-			"couleur": 25.3
+			"couleur": 25.3,
+			"fond": "#926e55",
+			"grand": [
+				916,
+				1800
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "jacques-mineur",
@@ -4919,7 +6116,16 @@
 			],
 			"l": 560,
 			"h": 798,
-			"couleur": 29.1
+			"couleur": 29.1,
+			"fond": "#76644a",
+			"grand": [
+				1200,
+				1710
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "matthias-egerton",
@@ -4943,7 +6149,12 @@
 			],
 			"l": 560,
 			"h": 626,
-			"couleur": 29.5
+			"couleur": 29.5,
+			"fond": "#7b6855",
+			"grand": [
+				1200,
+				1342
+			]
 		},
 		{
 			"id": "barnabe-bedford",
@@ -4967,7 +6178,16 @@
 			],
 			"l": 560,
 			"h": 646,
-			"couleur": 39.1
+			"couleur": 39.1,
+			"fond": "#656158",
+			"grand": [
+				631,
+				728
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "barthelemy-getty",
@@ -4991,7 +6211,16 @@
 			],
 			"l": 560,
 			"h": 786,
-			"couleur": 38.5
+			"couleur": 38.5,
+			"fond": "#706c63",
+			"grand": [
+				1200,
+				1684
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "jean-baptiste-memmi",
@@ -5015,7 +6244,12 @@
 			],
 			"l": 537,
 			"h": 840,
-			"couleur": 19.5
+			"couleur": 19.5,
+			"fond": "#866241",
+			"grand": [
+				1152,
+				1800
+			]
 		},
 		{
 			"id": "etienne-besancon",
@@ -5039,7 +6273,12 @@
 			],
 			"l": 560,
 			"h": 535,
-			"couleur": 37.7
+			"couleur": 37.7,
+			"fond": "#6c685d",
+			"grand": [
+				1176,
+				1125
+			]
 		},
 		{
 			"id": "etienne-maximilien",
@@ -5063,7 +6302,16 @@
 			],
 			"l": 560,
 			"h": 682,
-			"couleur": 31.0
+			"couleur": 31.0,
+			"fond": "#98856e",
+			"grand": [
+				1200,
+				1461
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "laurent-etienne",
@@ -5088,7 +6336,12 @@
 			],
 			"l": 560,
 			"h": 752,
-			"couleur": 27.3
+			"couleur": 27.3,
+			"fond": "#70452b",
+			"grand": [
+				1200,
+				1611
+			]
 		},
 		{
 			"id": "laurent-luxembourg",
@@ -5112,7 +6365,12 @@
 			],
 			"l": 560,
 			"h": 779,
-			"couleur": 24.6
+			"couleur": 24.6,
+			"fond": "#917c6a",
+			"grand": [
+				1200,
+				1669
+			]
 		},
 		{
 			"id": "sebastien-maximilien",
@@ -5136,7 +6394,16 @@
 			],
 			"l": 560,
 			"h": 654,
-			"couleur": 29.4
+			"couleur": 29.4,
+			"fond": "#69725d",
+			"grand": [
+				1200,
+				1401
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "vincent-bedford",
@@ -5160,7 +6427,16 @@
 			],
 			"l": 560,
 			"h": 614,
-			"couleur": 33.9
+			"couleur": 33.9,
+			"fond": "#655b51",
+			"grand": [
+				817,
+				896
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "blaise-murano",
@@ -5178,7 +6454,12 @@
 			"fichier": "https://media.getty.edu/iiif/image/1260708a-3278-48f9-b76c-b76cb13b6b77/full/!560,840/0/default.jpg",
 			"l": 538,
 			"h": 689,
-			"couleur": 30.3
+			"couleur": 30.3,
+			"fond": "#a88e74",
+			"grand": [
+				1200,
+				1537
+			]
 		},
 		{
 			"id": "clement-bedford",
@@ -5202,7 +6483,16 @@
 			],
 			"l": 560,
 			"h": 568,
-			"couleur": 29.1
+			"couleur": 29.1,
+			"fond": "#8a6a52",
+			"grand": [
+				758,
+				769
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "thomas-becket",
@@ -5226,7 +6516,16 @@
 			],
 			"l": 513,
 			"h": 840,
-			"couleur": 41.4
+			"couleur": 41.4,
+			"fond": "#a58a73",
+			"grand": [
+				1099,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "come-damien-angelico",
@@ -5244,7 +6543,12 @@
 			"fichier": "https://api.nga.gov/iiif/3d44d981-1d36-446d-a6ac-e755be3f7c5e/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 431,
-			"couleur": 17.0
+			"couleur": 17.0,
+			"fond": "#9f835f",
+			"grand": [
+				1200,
+				941
+			]
 		},
 		{
 			"id": "georges-weyden",
@@ -5262,7 +6566,16 @@
 			"fichier": "https://api.nga.gov/iiif/f7d5354b-f6bc-44a3-8403-07f609a4c743/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 765,
-			"couleur": 15.6
+			"couleur": 15.6,
+			"fond": "#675d4b",
+			"grand": [
+				1200,
+				1675
+			],
+			"centre": [
+				50,
+				15
+			]
 		},
 		{
 			"id": "georges-raphael",
@@ -5280,7 +6593,12 @@
 			"fichier": "https://api.nga.gov/iiif/a6a8ceef-d4ab-4318-a6d1-9d369737156e/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 719,
-			"couleur": 16.6
+			"couleur": 16.6,
+			"fond": "#70603e",
+			"grand": [
+				1200,
+				1571
+			]
 		},
 		{
 			"id": "christophe-lathem",
@@ -5304,7 +6622,16 @@
 			],
 			"l": 560,
 			"h": 837,
-			"couleur": 33.3
+			"couleur": 33.3,
+			"fond": "#6d756a",
+			"grand": [
+				1200,
+				1794
+			],
+			"centre": [
+				50,
+				60
+			]
 		},
 		{
 			"id": "christophe-fastolf",
@@ -5328,7 +6655,16 @@
 			],
 			"l": 508,
 			"h": 840,
-			"couleur": 43.7
+			"couleur": 43.7,
+			"fond": "#938d68",
+			"grand": [
+				1089,
+				1800
+			],
+			"centre": [
+				50,
+				5
+			]
 		},
 		{
 			"id": "denis-fastolf",
@@ -5352,7 +6688,16 @@
 			],
 			"l": 486,
 			"h": 840,
-			"couleur": 45.9
+			"couleur": 45.9,
+			"fond": "#909677",
+			"grand": [
+				1042,
+				1800
+			],
+			"centre": [
+				50,
+				5
+			]
 		},
 		{
 			"id": "barbe-getty",
@@ -5376,7 +6721,12 @@
 			],
 			"l": 485,
 			"h": 840,
-			"couleur": 28.3
+			"couleur": 28.3,
+			"fond": "#8e8174",
+			"grand": [
+				1039,
+				1800
+			]
 		},
 		{
 			"id": "marguerite-cesari",
@@ -5394,7 +6744,12 @@
 			"fichier": "https://api.nga.gov/iiif/eb807a2b-ff3f-4113-8617-d2575a2b4f2d/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 756,
-			"couleur": 29.4
+			"couleur": 29.4,
+			"fond": "#7b685c",
+			"grand": [
+				1200,
+				1654
+			]
 		},
 		{
 			"id": "martin-boeckhorst",
@@ -5412,7 +6767,12 @@
 			"fichier": "https://api.nga.gov/iiif/974b5ba2-dbe1-4167-bf51-e069624fbb70/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 771,
-			"couleur": 21.4
+			"couleur": 21.4,
+			"fond": "#805727",
+			"grand": [
+				1200,
+				1686
+			]
 		},
 		{
 			"id": "nicolas-david",
@@ -5436,7 +6796,16 @@
 			],
 			"l": 560,
 			"h": 834,
-			"couleur": 29.5
+			"couleur": 29.5,
+			"fond": "#7a5d45",
+			"grand": [
+				1200,
+				1785
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "nicolas-egerton",
@@ -5460,7 +6829,16 @@
 			],
 			"l": 560,
 			"h": 592,
-			"couleur": 26.7
+			"couleur": 26.7,
+			"fond": "#807c6f",
+			"grand": [
+				1200,
+				1267
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "antoine-crivelli",
@@ -5484,7 +6862,16 @@
 			],
 			"l": 560,
 			"h": 815,
-			"couleur": 28.8
+			"couleur": 28.8,
+			"fond": "#64625e",
+			"grand": [
+				1200,
+				1746
+			],
+			"centre": [
+				50,
+				50
+			]
 		},
 		{
 			"id": "antoine-fastolf",
@@ -5508,7 +6895,16 @@
 			],
 			"l": 560,
 			"h": 749,
-			"couleur": 39.4
+			"couleur": 39.4,
+			"fond": "#82866f",
+			"grand": [
+				1200,
+				1605
+			],
+			"centre": [
+				50,
+				5
+			]
 		},
 		{
 			"id": "benoit-crivelli",
@@ -5532,7 +6928,12 @@
 			],
 			"l": 497,
 			"h": 840,
-			"couleur": 23.9
+			"couleur": 23.9,
+			"fond": "#817f6a",
+			"grand": [
+				1065,
+				1800
+			]
 		},
 		{
 			"id": "benoit-bartolomeo",
@@ -5556,7 +6957,12 @@
 			],
 			"l": 560,
 			"h": 582,
-			"couleur": 33.0
+			"couleur": 33.0,
+			"fond": "#756244",
+			"grand": [
+				1200,
+				1247
+			]
 		},
 		{
 			"id": "bernard-crivelli",
@@ -5580,7 +6986,16 @@
 			],
 			"l": 498,
 			"h": 840,
-			"couleur": 32.7
+			"couleur": 32.7,
+			"fond": "#8f7b3f",
+			"grand": [
+				1066,
+				1800
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "bernard-marmion",
@@ -5604,7 +7019,12 @@
 			],
 			"l": 560,
 			"h": 830,
-			"couleur": 28.4
+			"couleur": 28.4,
+			"fond": "#9f998d",
+			"grand": [
+				1200,
+				1778
+			]
 		},
 		{
 			"id": "dominique-crivelli",
@@ -5628,7 +7048,16 @@
 			],
 			"l": 451,
 			"h": 840,
-			"couleur": 24.7
+			"couleur": 24.7,
+			"fond": "#31506a",
+			"grand": [
+				966,
+				1800
+			],
+			"centre": [
+				50,
+				20
+			]
 		},
 		{
 			"id": "dominique-bologna",
@@ -5652,7 +7081,16 @@
 			],
 			"l": 560,
 			"h": 753,
-			"couleur": 29.5
+			"couleur": 29.5,
+			"fond": "#635e64",
+			"grand": [
+				1200,
+				1614
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "thomas-aquin-daddi",
@@ -5676,7 +7114,16 @@
 			],
 			"l": 560,
 			"h": 772,
-			"couleur": 21.3
+			"couleur": 21.3,
+			"fond": "#907044",
+			"grand": [
+				1200,
+				1655
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "francois-tura",
@@ -5700,7 +7147,12 @@
 			],
 			"l": 560,
 			"h": 588,
-			"couleur": 35.2
+			"couleur": 35.2,
+			"fond": "#7c7464",
+			"grand": [
+				1200,
+				1259
+			]
 		},
 		{
 			"id": "francois-crivelli",
@@ -5724,7 +7176,12 @@
 			],
 			"l": 560,
 			"h": 786,
-			"couleur": 33.0
+			"couleur": 33.0,
+			"fond": "#67695b",
+			"grand": [
+				1200,
+				1685
+			]
 		},
 		{
 			"id": "francois-fastolf",
@@ -5748,7 +7205,16 @@
 			],
 			"l": 488,
 			"h": 840,
-			"couleur": 41.9
+			"couleur": 41.9,
+			"fond": "#7f7c5f",
+			"grand": [
+				1047,
+				1800
+			],
+			"centre": [
+				50,
+				60
+			]
 		},
 		{
 			"id": "claire-maximilien",
@@ -5772,7 +7238,12 @@
 			],
 			"l": 560,
 			"h": 628,
-			"couleur": 20.2
+			"couleur": 20.2,
+			"fond": "#7a7563",
+			"grand": [
+				1200,
+				1346
+			]
 		},
 		{
 			"id": "antoine-padoue-david",
@@ -5796,7 +7267,12 @@
 			],
 			"l": 560,
 			"h": 839,
-			"couleur": 17.5
+			"couleur": 17.5,
+			"fond": "#80725d",
+			"grand": [
+				1200,
+				1797
+			]
 		},
 		{
 			"id": "antoine-padoue-ecosse",
@@ -5820,7 +7296,16 @@
 			],
 			"l": 560,
 			"h": 620,
-			"couleur": 26.9
+			"couleur": 26.9,
+			"fond": "#796b5f",
+			"grand": [
+				1200,
+				1329
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "bernardin-crivelli",
@@ -5844,7 +7329,16 @@
 			],
 			"l": 481,
 			"h": 840,
-			"couleur": 34.2
+			"couleur": 34.2,
+			"fond": "#375c6d",
+			"grand": [
+				1030,
+				1800
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "francois-paule-rubens",
@@ -5862,7 +7356,16 @@
 			"fichier": "https://media.getty.edu/iiif/image/0f47f765-c556-40dc-a765-b720cd08b7f7/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 761,
-			"couleur": 16.1
+			"couleur": 16.1,
+			"fond": "#5f4628",
+			"grand": [
+				1200,
+				1666
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "philippe-neri-piazzetta",
@@ -5886,7 +7389,16 @@
 			],
 			"l": 550,
 			"h": 840,
-			"couleur": 21.8
+			"couleur": 21.8,
+			"fond": "#795933",
+			"grand": [
+				1179,
+				1800
+			],
+			"centre": [
+				50,
+				40
+			]
 		},
 		{
 			"id": "francois-xavier-stern",
@@ -5910,7 +7422,12 @@
 			],
 			"l": 560,
 			"h": 343,
-			"couleur": 21.3
+			"couleur": 21.3,
+			"fond": "#765d46",
+			"grand": [
+				1176,
+				721
+			]
 		},
 		{
 			"id": "cecile-gentileschi",
@@ -5928,7 +7445,12 @@
 			"fichier": "https://api.nga.gov/iiif/d8d0df0b-2006-41f0-b111-b3981ac66be5/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 446,
-			"couleur": 20.0
+			"couleur": 20.0,
+			"fond": "#4e372a",
+			"grand": [
+				1200,
+				976
+			]
 		},
 		{
 			"id": "lucie-cossa",
@@ -5946,7 +7468,16 @@
 			"fichier": "https://api.nga.gov/iiif/2c9db5b0-7ce2-4772-abc6-9f3a417bfc2f/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 781,
-			"couleur": 25.4
+			"couleur": 25.4,
+			"fond": "#90734a",
+			"grand": [
+				1200,
+				1709
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "lucie-zurbaran",
@@ -5964,7 +7495,16 @@
 			"fichier": "https://api.nga.gov/iiif/5074f3fc-e181-4c76-9c36-247d7c0978fa/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 740,
-			"couleur": 15.6
+			"couleur": 15.6,
+			"fond": "#3c3428",
+			"grand": [
+				1200,
+				1620
+			],
+			"centre": [
+				50,
+				5
+			]
 		},
 		{
 			"id": "helene-cima",
@@ -5982,7 +7522,16 @@
 			"fichier": "https://api.nga.gov/iiif/db1970bc-095f-413e-ad7e-437e105fc401/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 685,
-			"couleur": 28.5
+			"couleur": 28.5,
+			"fond": "#726545",
+			"grand": [
+				1200,
+				1498
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "jerome-murano",
@@ -6000,7 +7549,16 @@
 			"fichier": "https://media.getty.edu/iiif/image/16cef16a-0cbd-42fb-955f-e1063c1fb77f/full/!560,840/0/default.jpg",
 			"l": 538,
 			"h": 709,
-			"couleur": 33.0
+			"couleur": 33.0,
+			"fond": "#836450",
+			"grand": [
+				1200,
+				1585
+			],
+			"centre": [
+				50,
+				10
+			]
 		},
 		{
 			"id": "jerome-cima",
@@ -6018,7 +7576,12 @@
 			"fichier": "https://api.nga.gov/iiif/5ad6aa5a-2908-4db6-96f3-2866e0a2c754/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 658,
-			"couleur": 28.3
+			"couleur": 28.3,
+			"fond": "#6c614f",
+			"grand": [
+				1200,
+				1438
+			]
 		},
 		{
 			"id": "ambroise-olivetain",
@@ -6042,7 +7605,16 @@
 			],
 			"l": 560,
 			"h": 649,
-			"couleur": 34.6
+			"couleur": 34.6,
+			"fond": "#a17d6b",
+			"grand": [
+				1200,
+				1390
+			],
+			"centre": [
+				50,
+				0
+			]
 		},
 		{
 			"id": "gregoire-crivelli",
@@ -6066,7 +7638,16 @@
 			],
 			"l": 560,
 			"h": 822,
-			"couleur": 28.6
+			"couleur": 28.6,
+			"fond": "#918579",
+			"grand": [
+				1200,
+				1762
+			],
+			"centre": [
+				50,
+				40
+			]
 		},
 		{
 			"id": "limbes-benvenuto",
@@ -6084,7 +7665,12 @@
 			"fichier": "https://api.nga.gov/iiif/60ea795a-ca3d-44db-9d51-cb24794c8247/full/!560,840/0/default.jpg",
 			"l": 548,
 			"h": 495,
-			"couleur": 16.1
+			"couleur": 16.1,
+			"fond": "#6e5e43",
+			"grand": [
+				1200,
+				1082
+			]
 		},
 		{
 			"id": "catherine-sienne-chicago",
@@ -6108,7 +7694,16 @@
 			],
 			"l": 560,
 			"h": 692,
-			"couleur": 21.1
+			"couleur": 21.1,
+			"fond": "#4d482b",
+			"grand": [
+				843,
+				1041
+			],
+			"centre": [
+				50,
+				0
+			]
 		}
 	]
 }

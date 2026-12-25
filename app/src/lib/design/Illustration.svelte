@@ -1,33 +1,68 @@
 <script lang="ts">
-	import { credit, fichier, type Oeuvre } from '../illustrations.ts';
+	import { pushState } from '$app/navigation';
+	import { page } from '$app/state';
+	import { cadrage, credit, fichier, srcset, type Oeuvre } from '../illustrations.ts';
+	import Contempler from './Contempler.svelte';
 
 	/**
-	 * Une œuvre ancienne dans une niche en plein cintre, à filet d'or, dans ses couleurs.
+	 * Une œuvre ancienne dans une niche en plein cintre, à filet d'or, dans ses couleurs. Touchée, elle s'ouvre en plein écran.
 	 * Fichier absent (hors ligne, pas encore gardé) : la niche disparaît, la page reste entière.
+	 * « grande » : l'image est montrée en grand, le navigateur peut prendre le grand fichier.
 	 */
 	let {
 		oeuvre,
 		legende = true,
 		taille = '12rem',
-		attendre = true
-	}: { oeuvre: Oeuvre | null; legende?: boolean; taille?: string; attendre?: boolean } = $props();
+		attendre = true,
+		grande = false,
+		contempler = true
+	}: {
+		oeuvre: Oeuvre | null;
+		legende?: boolean;
+		taille?: string;
+		attendre?: boolean;
+		grande?: boolean;
+		contempler?: boolean;
+	} = $props();
+	const ici = $props.id();
 	let manque = $state<string | null>(null);
+	let bouton: HTMLButtonElement | undefined = $state();
+
+	// l'œuvre ouverte est une entrée de l'historique : le bouton retour du téléphone la referme, sans quitter la page
+	const ouverte = $derived(page.state.contempler === ici);
+	const ouvrir = () => pushState('', { ...page.state, contempler: ici });
+	let etaitOuverte = false;
+	$effect(() => {
+		if (etaitOuverte && !ouverte) bouton?.focus({ preventScroll: true });
+		etaitOuverte = ouverte;
+	});
 </script>
+
+{#snippet image(o: Oeuvre)}
+	<img
+		src={fichier(o)}
+		srcset={grande ? srcset(o) : undefined}
+		sizes={grande ? taille : undefined}
+		alt="{o.titre} ({o.genre}, {credit(o)})"
+		width={o.l}
+		height={o.h}
+		style:object-position={cadrage(o)}
+		loading={attendre ? 'lazy' : 'eager'}
+		decoding="async"
+		onerror={() => (manque = o.id)}
+	/>
+{/snippet}
 
 {#if oeuvre && manque !== oeuvre.id}
 	{@const large = oeuvre.l > oeuvre.h * 1.15}
 	<figure class="illustration" class:large style="--taille: {taille}">
 		<div class="niche" style="aspect-ratio: {large ? oeuvre.l / oeuvre.h : 3 / 4}">
-			<div class="oeuvre">
-				<img
-					src={fichier(oeuvre)}
-					alt="{oeuvre.titre} ({oeuvre.genre}, {credit(oeuvre)})"
-					width={oeuvre.l}
-					height={oeuvre.h}
-					loading={attendre ? 'lazy' : 'eager'}
-					decoding="async"
-					onerror={() => (manque = oeuvre.id)}
-				/>
+			<div class="oeuvre" style:background={oeuvre.fond}>
+				{#if contempler}
+					<button class="brut voir" bind:this={bouton} onclick={ouvrir} aria-haspopup="dialog" title="Voir en grand"
+						>{@render image(oeuvre)}</button
+					>
+				{:else}{@render image(oeuvre)}{/if}
 			</div>
 		</div>
 		{#if legende}
@@ -36,6 +71,7 @@
 			</figcaption>
 		{/if}
 	</figure>
+	{#if ouverte}<Contempler {oeuvre} fermer={() => history.back()} />{/if}
 {/if}
 
 <style>
@@ -69,7 +105,19 @@
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
-		object-position: center 30%;
+	}
+	.voir {
+		display: block;
+		width: 100%;
+		height: 100%;
+		min-height: 0;
+		padding: 0;
+		border: 0;
+		line-height: 0;
+		cursor: zoom-in;
+	}
+	.voir:focus-visible {
+		outline-offset: -5px;
 	}
 	figcaption {
 		font-size: 0.875rem;

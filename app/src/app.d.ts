@@ -1,4 +1,9 @@
 declare global {
-	namespace App {}
+	namespace App {
+		interface PageState {
+			/** Illustration ouverte en plein écran (Illustration.svelte). */
+			contempler?: string;
+		}
+	}
 }
 export {};

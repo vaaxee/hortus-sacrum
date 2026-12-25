@@ -23,7 +23,7 @@
 		type PriereDeCarte
 	} from '../communion.ts';
 	import { db } from '../db.ts';
-	import { credit, fichier, illustrationDuJour, sujetsDuJour, type DonneesIllustrations } from '../illustrations.ts';
+	import { cadrage, credit, fichier, illustrationDeLEcran, srcset, sujetsDuJour, type DonneesIllustrations } from '../illustrations.ts';
 	import { rendre } from '../markup.ts';
 	import { chargerRecueil } from '../meditations.ts';
 	import { chargerCycles } from '../programme/dimensions.ts';
@@ -63,7 +63,7 @@
 	// l'œuvre de la fête ou du temps ; les jours du Saint-Sacrement, le retable de la carte elle-même
 	const oeuvre = $derived.by(() => {
 		if (!illustrations || sujetsDuJour(illustrations, jour).includes('eucharistie')) return null;
-		return illustrationDuJour(illustrations, jour, spirituelle ? 2 : 1);
+		return illustrationDeLEcran(illustrations, genre, jour);
 	});
 	const retable = $derived(
 		spirituelle
@@ -396,7 +396,16 @@
 					<div class="vantail {cote}">
 						{#if oeuvre}
 							<!-- la même image, dont chaque vantail montre une moitié -->
-							<div class="moitie"><img src={fichier(oeuvre)} alt="" /></div>
+							<div class="moitie">
+								<img
+									src={fichier(oeuvre)}
+									srcset={srcset(oeuvre)}
+									sizes="(orientation: portrait) 100vw, 40rem"
+									alt=""
+									style:object-position={cadrage(oeuvre)}
+									style:background="{oeuvre.fond} url({fichier(oeuvre)}) {cadrage(oeuvre)} / cover"
+								/>
+							</div>
 						{:else}
 							<img src="/communion/{retable.base}-{cote}.jpg" alt="" />
 						{/if}

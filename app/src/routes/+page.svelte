@@ -18,7 +18,7 @@
 	import type { Coche, Fait, FetePerso, NoteJour, Rang } from '#lib/types.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
-	import { chargerIllustrations, illustrationDuJour, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { chargerIllustrations, illustrationDeLEcran, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
@@ -61,7 +61,8 @@
 	const jour = $derived(vie.jour);
 	let illustrations = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrations = d));
-	const oeuvre = $derived(illustrations && jour ? illustrationDuJour(illustrations, jour) : null);
+	const oeuvre = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'jour', jour) : null);
+	const oeuvreAccueil = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'accueil', jour) : null);
 	const jr = $derived(vie.jr);
 
 	const d = $derived(new Date(date + 'T12:00:00'));
@@ -336,7 +337,7 @@
 		introitFr={jour.introit?.fr?.[0] ?? ''}
 		invocation={jour.martyrologe.map((m) => invocation(m.texte)?.texte).find(Boolean) ?? ''}
 		avancement={total ? faits / total : 0}
-		{oeuvre}
+		oeuvre={oeuvreAccueil}
 		{entrer}
 	/>
 {:else if nouvelle && estAujourdhui}
