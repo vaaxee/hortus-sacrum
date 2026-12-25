@@ -25,7 +25,7 @@ export interface Place {
 type Places = Record<string, Place>;
 
 /** La place sert encore : lue le même jour, ou après minuit sans avoir quitté la prière plus de deux heures. */
-export function valable(p: Place, maintenant: Date): boolean {
+export function valable(p: Pick<Place, 'vuLe'>, maintenant: Date): boolean {
 	return iso(new Date(p.vuLe)) === iso(maintenant) || maintenant.getTime() - p.vuLe < ABSENCE;
 }
 

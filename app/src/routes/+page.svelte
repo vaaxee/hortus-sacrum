@@ -1,10 +1,11 @@
 <script lang="ts">
 	import { dateDeLaPage, jourCourant, jourTenu } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
-	import { pushState } from '$app/navigation';
+	import { afterNavigate, pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { introitVersCorps, iso, RANG, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
+	import { deploie } from '#lib/deploiement.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Case from '#lib/design/Case.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -109,14 +110,21 @@
 	// jour chargé : seules les pratiques du rang choisi et au-dessus (réglage gardé pour ce jour, sur cet appareil)
 	let seuil = $state<Rang>('supererogatoria');
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
+	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
+	let revenuDe = $state('');
+	afterNavigate((n) => {
+		if (n.from?.route.id === '/pratique/[id]' && n.from.params?.id) revenuDe = `#ligne-${n.from.params.id}`;
+	});
 	$effect(() => {
-		const h = page.url.hash;
+		// la prière quittée passe avant l'adresse, qui peut garder la ligne de la précédente « Fait »
+		const h = revenuDe || decodeURIComponent(page.url.hash);
 		if (!jr || !h.startsWith('#ligne-') || ancreFaite === h) return;
-		const el = document.getElementById(decodeURIComponent(h.slice(1)));
+		const el = document.getElementById(h.slice(1));
 		if (!el) return;
 		ancreFaite = h;
-		el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+		const dUnCoup = deploie() || matchMedia('(prefers-reduced-motion: reduce)').matches;
+		el.scrollIntoView({ block: 'center', behavior: dUnCoup ? 'auto' : 'smooth' });
 	});
 	$effect(() => {
 		let v: string | null = null;
@@ -384,7 +392,7 @@
 {/if}
 {#if jour}
 	<div class="bandeau" style="background: {teinte(jour)}"></div>
-	<main class="ecran entree">
+	<main class="ecran entree" data-prete={jr ? '' : undefined}>
 		<header class="jour">
 			<p class="date pc chiffres-alignes">
 				<a class="pas" href="/?date={decaler(-1)}" aria-label="Jour précédent"><Icone nom="retour" taille={16} /></a>

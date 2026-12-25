@@ -2,11 +2,13 @@
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import '#lib/design/polices.css';
 	import '#lib/design/tokens.css';
+	import '#lib/design/deploiement.css';
 	import '../app.css';
 	import { onMount } from 'svelte';
-	import { beforeNavigate } from '$app/navigation';
+	import { beforeNavigate, onNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { direction, initialiserApparence } from '#lib/apparence.ts';
+	import { deployer } from '#lib/deploiement.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { aNavigue, rechargee } from '#lib/reprise.ts';
@@ -86,6 +88,7 @@
 		if (n.to) aNavigue();
 		if (n.to) jourCourant.partir(n.to.url.searchParams, n.type === 'popstate');
 	});
+	onNavigate(deployer);
 	onMount(() => jourCourant.suivre());
 	// rappels : les 14 prochains jours, replanifiés à l'ouverture et à chaque jour nouveau (en arrière-plan)
 	$effect(() => {
