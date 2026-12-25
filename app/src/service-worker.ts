@@ -11,7 +11,7 @@ import { assets, immutable } from '$app/manifest';
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 const CACHE = `hortus-${version}`;
-// Données lues à la demande (recueils, jours du Bréviaire, polices) : un cache à part, gardé d'une version à
+// Données lues à la demande (recueils, jours du Bréviaire) : un cache à part, gardé d'une version à
 // l'autre. Sans lui, chaque mise à jour de l'app effaçait ce qui avait été lu, et l'appareil sans réseau (sans
 // carte SIM, hors wifi) ne retrouvait plus ses méditations.
 const DONNEES = 'hortus-donnees';
@@ -37,8 +37,7 @@ const D_AVANCE = assets
 	.filter((f) => f.startsWith('/data/recueils/') || f.startsWith('/data/office/breviaire/') || f.startsWith('/illustrations/'));
 // Les mêmes illustrations en grand ne sont pas prises d'avance : gardées une fois vues, et remplacées sans réseau par la petite.
 const IMAGES = new Set(assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => /^\/(illustrations|oeuvres)\//.test(f)));
-const A_LA_DEMANDE = (url: URL) =>
-	(url.origin === sw.location.origin && url.pathname.startsWith('/data/')) || /^fonts\.g(oogleapis|static)\.com$/.test(url.hostname);
+const A_LA_DEMANDE = (url: URL) => url.origin === sw.location.origin && url.pathname.startsWith('/data/');
 
 /** Le réseau, mais pas plus de `ms` : un réseau lent ou absent ne doit jamais bloquer la prière. */
 function reseau(req: Request, ms: number): Promise<Response> {
@@ -53,10 +52,11 @@ function reseau(req: Request, ms: number): Promise<Response> {
 
 async function toutGarder() {
 	const donnees = await caches.open(DONNEES);
-	// les illustrations qui ne sont plus livrées sont effacées de l'appareil
+	// les illustrations qui ne sont plus livrées, et les polices prises autrefois chez Google, sont effacées de l'appareil
 	for (const r of await donnees.keys()) {
-		const { pathname } = new URL(r.url);
-		if (/^\/(illustrations|oeuvres)\//.test(pathname) && !IMAGES.has(pathname)) await donnees.delete(r);
+		const { hostname, pathname } = new URL(r.url);
+		if (/^fonts\.g(oogleapis|static)\.com$/.test(hostname) || (/^\/(illustrations|oeuvres)\//.test(pathname) && !IMAGES.has(pathname)))
+			await donnees.delete(r);
 	}
 	for (const f of D_AVANCE) {
 		if (await donnees.match(f)) continue;

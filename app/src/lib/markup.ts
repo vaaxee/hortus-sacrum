@@ -72,6 +72,21 @@ export function rendre(corps: string, renvois: Renvoi[] = []): string {
 	return renvois.length ? lier(h, renvois) : h;
 }
 
+// mots courants du latin d'Église que le français n'a pas, et mots-outils français absents du latin
+const MOTS_LATINS =
+	/(?<![\p{L}])(?:nobis|vobis|noster|nostr(?:i|orum|um|am|æ|o|is|as|os)|tu(?:um|am|i|o|æ|is|os)|me(?:um|am|i|o|æ|is)|D[oó]min(?:us|e|i|o|um)|De(?:us|i|um|o)|sanct(?:us|um|i|o|am|æ|is)|Sp[ií]ritu[is]?|qu[ií]a|quod|sicut|cum|ejus|qu[æǽ]sumus|s[æǽ]cula|c[œæ]l(?:is|um|o)|cr[eé]do|[oó]mni(?:a|um|bus)|mundi|omnipotens|p[eé]r|atque|sunt|grátia|gratia|Mar[ií]æ?)(?![\p{L}])/giu;
+const MOTS_FRANCAIS =
+	/(?<![\p{L}])(?:le|la|les|des|du|vous|nous|je|une|un|pour|dans|votre|vos|mon|ma|mes|par|sur|pas|au|aux|il|faut|dire|chaque)(?![\p{L}])/iu;
+
+/** Un paragraphe tout latin : au moins trois mots propres au latin, et aucun mot-outil français. */
+export const estLatin = (texte: string): boolean => (texte.match(MOTS_LATINS)?.length ?? 0) >= 3 && !MOTS_FRANCAIS.test(texte);
+
+/** Marque `lang="la"` les paragraphes latins d'une prière française, au rendu seulement (voix de synthèse, coupures). */
+export const langueDuLatin = (html: string): string =>
+	html.replace(/<p( class="verset")?>([\s\S]*?)<\/p>/g, (tout, cls: string | undefined, dedans: string) =>
+		estLatin(dedans.replace(/<[^>]+>/g, ' ')) ? `<p${cls ?? ''} lang="la">${dedans}</p>` : tout
+	);
+
 /** Texte nu, pour la recherche. */
 export function nu(corps: string): string {
 	return corps.replace(/\[\/?r\]|\*|^#{2,3} /gm, '');

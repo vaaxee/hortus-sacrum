@@ -34,6 +34,11 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   rechargement ou un retour, et l'oublie avec « Fait » ou le lendemain (règle des deux heures de `jour.ts`). Une mise à jour ne
   recharge jamais pendant une saisie. Le mode église garde la ligne lue, à une ligne près.
 - Livraison des textes aux appareils existants : étapes de migration dans `app/src/lib/seed.ts` (une méta par étape ; ne pas écraser ce que l'utilisateur a modifié, comparer `modifieLe === DEPART`).
+- Polices : livrées avec l'app (`app/static/polices`, `lib/design/polices.css`, licence OFL dans `OFL.txt`), plus rien chez Google.
+  ✠ et ☩ manquent à EB Garamond : la famille « Croix » (Noto Sans Symbols) les donne.
+- Finitions de l'audit du 24 décembre : la carte de communion est une étape de l'historique (`page.state.carte`), donc le bouton
+  retour du téléphone la ferme ; le médaillon des récitations n'ajoute que, seule la case décoche ; décocher ne ramène pas à la
+  liste ; les paragraphes latins sont annoncés `lang="la"` au rendu (`langueDuLatin`), sans toucher aux textes.
 - Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire ; Guéranger = lecture).
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
@@ -84,8 +89,8 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
   - la page unique (`/`) est préchargée et sert toutes les navigations depuis le cache ;
   - les chemins sont absolus (`paths.relative = false` dans `vite.config.ts`), sinon la page gardée cherchait ses
     fichiers dans `/lecture/_app/` ;
-  - un cache à part (`hortus-donnees`), gardé d'une version à l'autre, contient les recueils, les jours du Bréviaire
-    et les polices. La page demande (`tout-garder`) de les télécharger d'avance, ~26 Mo, tant qu'il y a du réseau ;
+  - un cache à part (`hortus-donnees`), gardé d'une version à l'autre, contient les recueils et les jours du
+    Bréviaire. La page demande (`tout-garder`) de les télécharger d'avance, ~26 Mo, tant qu'il y a du réseau ;
   - pour le reste, le réseau est borné à 8 s.
 - **Ouverture** : elle n'attend plus la session Supabase, qui pouvait attendre jusqu'à 30 s sans réseau. La
   synchronisation ne part pas hors ligne. Le stockage persistant est demandé au navigateur.

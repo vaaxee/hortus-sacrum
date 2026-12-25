@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { jourCourant } from '#lib/jour.svelte.ts';
+	import '#lib/design/polices.css';
 	import '#lib/design/tokens.css';
 	import '../app.css';
 	import { onMount } from 'svelte';

@@ -132,7 +132,7 @@
 				<p class="petit"><em lang="la">{romain.office}</em> · latin{francais ? ', psaumes en regard' : ''}</p>
 				<button class="bouton" aria-pressed={francais} onclick={basculerFrancais}>{francais ? 'Latin seul' : 'Psaumes en français'}</button>
 			</div>
-			<Office corps={romain.corps} heures={heuresRomain} ligne="lec:romain" {date} {coches} rendu={renduRomain} />
+			<Office corps={romain.corps} heures={heuresRomain} ligne="lec:romain" {date} {coches} rendu={renduRomain} langue="la" />
 			<p class="source">
 				Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if francais && fillion}
 					Psaumes et cantiques en français : L.-Cl. Fillion, <a href={fillion.source.url}
@@ -151,7 +151,7 @@
 		{/if}
 	{:else if jourParvum && heuresParvum.length}
 		<p class="petit">{jourParvum.nomDuTemps.replace(/\s*\(.*\)$/, '')} · latin</p>
-		<Office corps={jourParvum.corps} heures={heuresParvum} ligne="lec:parvum" {date} {coches} />
+		<Office corps={jourParvum.corps} heures={heuresParvum} ligne="lec:parvum" {date} {coches} langue="la" />
 		<p class="source">
 			Texte de <a href={parvum?.source.depot}>Divinum Officium</a>, rubriques de 1954 ({jourParvum.nomDuTemps.match(/\((.*)\)$/)?.[1] ??
 				'Commune/C12'})

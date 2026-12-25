@@ -18,7 +18,7 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
-	import { rendre, type Renvoi } from '#lib/markup.ts';
+	import { langueDuLatin, rendre, type Renvoi } from '#lib/markup.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource } from '#lib/sources.ts';
 	import type { Texte, Version } from '#lib/types.ts';
@@ -227,10 +227,10 @@
 					{:else if b.la}
 						<div class="strophe">
 							{#if latin}<div class="la lecture" lang="la">{@html rendre(b.la)}</div>{/if}
-							<div class="fr lecture">{@html rendre(b.fr, renvois)}</div>
+							<div class="fr lecture">{@html langueDuLatin(rendre(b.fr, renvois))}</div>
 						</div>
 					{:else}
-						<div class="lecture {b.genre}">{@html rendre(b.fr, renvois)}</div>
+						<div class="lecture {b.genre}">{@html langueDuLatin(rendre(b.fr, renvois))}</div>
 					{/if}
 				{/each}
 			</article>
@@ -328,7 +328,7 @@
 		display: flex;
 		gap: 8px;
 	}
-	header :global(.filet) {
+	header :global(.trait-fleuron) {
 		margin-top: var(--hs-e3);
 		max-width: 18rem;
 	}

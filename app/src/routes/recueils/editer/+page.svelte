@@ -170,7 +170,7 @@
 				<label>Fichier texte <input type="file" accept=".txt,text/plain" onchange={lireFichier} /></label>
 				<textarea rows="10" bind:value={brut} aria-label="Texte à découper"></textarea>
 				<div class="actions">
-					<button class="brut" type="button" onclick={nettoyerTexte} disabled={!brut.trim()}>Nettoyer</button>
+					<button class="discret" type="button" onclick={nettoyerTexte} disabled={!brut.trim()}>Nettoyer</button>
 					<button class="bouton" type="button" onclick={decouperTexte} disabled={!brut.trim()}>Découper en entrées</button>
 				</div>
 				{#if rapport.length}<ul class="petit">
@@ -201,17 +201,15 @@
 							</details>
 							<label>Pratique ou résolution <textarea rows="2" bind:value={e.pratique}></textarea></label>
 							<div class="actions">
-								<button class="brut petit" type="button" onclick={() => deplacer(i, -1)} disabled={i === 0}>monter</button>
-								<button class="brut petit" type="button" onclick={() => deplacer(i, 1)} disabled={i === entrees.length - 1}
-									>descendre</button
-								>
-								<button class="brut petit" type="button" onclick={() => (entrees = entrees.filter((_, j) => j !== i))}>retirer</button>
+								<button class="discret" type="button" onclick={() => deplacer(i, -1)} disabled={i === 0}>monter</button>
+								<button class="discret" type="button" onclick={() => deplacer(i, 1)} disabled={i === entrees.length - 1}>descendre</button>
+								<button class="discret" type="button" onclick={() => (entrees = entrees.filter((_, j) => j !== i))}>retirer</button>
 							</div>
 						</li>
 					{/each}
 				</ol>
 				<button
-					class="brut"
+					class="discret"
 					type="button"
 					onclick={() => (entrees = [...entrees, { titre: `Entrée ${entrees.length + 1}`, corps: '', pratique: '', cle: '' }])}
 					>Ajouter une entrée vide</button
@@ -221,7 +219,7 @@
 			{#if erreur}<p class="erreur" role="alert">{erreur}</p>{/if}
 			<div class="actions">
 				<button class="bouton" type="submit">Enregistrer le recueil</button>
-				{#if id}<button class="brut" type="button" onclick={supprimer}>Mettre à la corbeille</button>{/if}
+				{#if id}<button class="discret" type="button" onclick={supprimer}>Mettre à la corbeille</button>{/if}
 			</div>
 		</form>
 	{/if}

@@ -799,8 +799,31 @@
 				"portement"
 			],
 			"quand": {
+				"ou": [
+					{
+						"tempora": [
+							"Temps du Carême"
+						]
+					},
+					{
+						"code_tempora": [
+							"Quadp3-3",
+							"Quadp3-4",
+							"Quadp3-5",
+							"Quadp3-6"
+						]
+					}
+				]
+			}
+		},
+		{
+			"sujets": [
+				"agonie",
+				"face"
+			],
+			"quand": {
 				"tempora": [
-					"Temps du Carême"
+					"Temps de la Septuagésime"
 				]
 			}
 		},

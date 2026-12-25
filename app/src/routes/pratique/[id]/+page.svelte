@@ -18,7 +18,7 @@
 	import { avecLeNom } from '#lib/gertrude.ts';
 	import { allerA, placeLue } from '#lib/ligne-lue.ts';
 	import { garderPlace, oublierPlace, placeDe, rechargee, type Place } from '#lib/reprise.ts';
-	import { rendre } from '#lib/markup.ts';
+	import { langueDuLatin, rendre } from '#lib/markup.ts';
 	import { contenuDe, minutesDUneRecitation, recitations } from '#lib/programme/bilan.ts';
 	import { cocher } from '#lib/programme/suivi.ts';
 	import type { Ligne, SectionResolue } from '#lib/programme/types.ts';
@@ -88,7 +88,7 @@
 		const t = contenuDe(s, vie.corps);
 		// renvois déclarés (programme.json › renvois) : liens vers la prière nommée, sauf vers ce texte-ci
 		const renvois = (vie.programme?.renvois ?? []).filter((r) => r.texte !== s.texte);
-		return rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois);
+		return langueDuLatin(rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois));
 	}
 	const titreDe = (s: SectionResolue) => s.titre ?? (s.texte ? vie.textes.get(s.texte)?.titre : '') ?? '';
 	/** Le titre d'un texte ne se répète pas : texte coupé en morceaux, invité dit à chaque dizaine. */
@@ -137,7 +137,8 @@
 		oublierPlace(id);
 		muet = true;
 		await cocher(l, date, f, idsPratiques);
-		if (f + 1 >= n) await goto(`/${suffixe}#ligne-${l.id}`);
+		// décocher laisse sur la page
+		if (f < n && f + 1 >= n) await goto(`/${suffixe}#ligne-${l.id}`);
 	}
 
 	// Reprendre (reprise.ts) : la place se garde en lisant, par section et paragraphe. À une nouvelle ouverture, la page la

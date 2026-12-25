@@ -29,7 +29,7 @@ Demande de l'utilisateur : « ce serait bien d'avoir plus d'illustrations, sur l
 `data/programme/illustrations.json`, lu par `app/src/lib/illustrations.ts` (fonctions pures, conditions `Quand` du programme) :
 
 1. `fetes` : la première règle qui vaut (nom de l'office) donne les sujets ;
-2. sinon `temps` (Avent, Noël, Épiphanie, Carême, Passion, temps pascal) ;
+2. sinon `temps` (Avent, Noël, Épiphanie, Septuagésime, Carême dès le mercredi des Cendres, Passion, temps pascal) ;
 3. sinon `semaine`, avec les mêmes dévotions que `cycles.json`.
 
 `mois` et `pages` donnent les sujets propres à un mois ou à une pratique ; le chapelet suit les mystères du jour. Quand un sujet a

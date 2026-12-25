@@ -19,7 +19,8 @@
 		date,
 		coches,
 		maintenant,
-		rendu = rendre
+		rendu = rendre,
+		langue
 	}: {
 		corps: string;
 		heures: Heure[];
@@ -31,6 +32,8 @@
 		maintenant?: Date;
 		/** Rendu HTML d'une heure (par défaut le balisage léger ; le Bréviaire romain y met le français de Fillion en regard). */
 		rendu?: (texte: string) => string;
+		/** Langue de l'office entier (« la »), pour la lecture à voix haute et la coupure des mots. */
+		langue?: string;
 	} = $props();
 
 	// après un rechargement (mise à jour de l'app), l'heure qu'on lisait
@@ -79,7 +82,7 @@
 
 	{#if heure}
 		<div class="texte-heure" role="tabpanel" aria-label={heure.titre}>
-			<div class="lecture">{@html rendu(extraire(corps, heure.extrait) ?? '')}</div>
+			<div class="lecture" lang={langue}>{@html rendu(extraire(corps, heure.extrait) ?? '')}</div>
 			<div class="dire">
 				<Case libelle="{heure.nom} : dite" bind:cochee={() => dite(heure), () => basculer(heure)} />
 				<span>{dite(heure) ? `${heure.nom} : dite` : `Marquer ${heure.nom.toLowerCase()} comme dite`}</span>
@@ -141,6 +144,7 @@
 		hyphens: manual;
 	}
 	/* le latin est le texte de l'office : même allure que le reste de l'heure (pas l'italique du latin « en regard ») */
+	.lecture:lang(la),
 	.lecture :global(.strophe .la) {
 		font-style: normal;
 	}

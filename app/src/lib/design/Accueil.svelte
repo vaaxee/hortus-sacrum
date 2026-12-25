@@ -158,18 +158,18 @@
 	}
 	.niche {
 		position: relative;
+		/* place de la croix, posée au-dessus du cadre */
+		margin-top: var(--hs-e4);
 		display: grid;
 		justify-items: center;
 	}
 	.cle {
 		position: absolute;
-		top: -13px;
+		bottom: calc(100% + 3px);
 		left: 50%;
 		transform: translateX(-50%);
 		z-index: 1;
 		color: var(--hs-rubrique);
-		background: var(--hs-fond);
-		padding: 0 4px;
 		line-height: 0;
 	}
 	.cherub {
