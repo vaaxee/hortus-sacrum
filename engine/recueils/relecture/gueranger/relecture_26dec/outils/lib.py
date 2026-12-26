@@ -1,7 +1,7 @@
 import re,json,unicodedata,sys,glob,html
 from collections import defaultdict,Counter
 import os
-W=os.environ.get('GUERANGER','data/recueils/gueranger')+'/'
+W=os.environ.get('GUEW','data/recueils/gueranger')+'/'
 D=os.environ['GUE_TRAVAIL']+'/'   # PDF, textes des témoins, lectures Tesseract
 GG={2:['03churgoog'],5:['02gugoog'],6:['04churgoog'],7:['02churgoog'],1:['00gugoog','01gugoog','04gugoog'],3:['00churgoog','06churgoog'],4:['05churgoog'],8:['01fromgoog'],9:['03gugoog'],10:['02fromgoog'],11:['00fromgoog'],13:['01churgoog','07churgoog'],14:['05gugoog'],15:['00unkngoog']}
 PUNC=".,;:!?«»\"'’‘“”()[]*•■—–-_'^°|\\/<>{}~=+§&#%$£©®™`´¨…·»«„,"

@@ -29,6 +29,6 @@ for v,cle,av,ap,pr in MAN:
         if e['cle']==cle and e['corps'].count(av)==1: e['corps']=e['corps'].replace(av,ap);L.append((v,cle,av,ap,'manuel',pr,''));break
     else: print('MANQUE',cle,av)
     if ecrire: json.dump(J,open(f,'w'),ensure_ascii=False)
-with open(D+f'lot_{mode}_{sys.argv[1].replace(",","-")[:60]}.tsv','w') as g:
+with open(D+f'lot{os.environ.get("TOUR","")}_{mode}_{sys.argv[1].replace(",","-")[:60]}.tsv','w') as g:
     for x in L: g.write('\t'.join(map(str,x))+'\n')
 print(len(L),dict(TT))

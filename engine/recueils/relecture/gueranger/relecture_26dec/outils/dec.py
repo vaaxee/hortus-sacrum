@@ -26,11 +26,15 @@ def juge(o,ocr):
     """rend (accepté, classe, motif)"""
     c=classe(o);a,b=o['o'],o['top'];lt=lat_ctx(o)
     k=o['k'];cp=copies(o['tem'])
+    nm=ocr and not all(known(z) for z in a.split()) and bool(a)
+    if nm and len(set(o['tem']))>=2 and lev(a.lower(),b.lower())<=max(2,.4*len(a)) and known(b): cp=cp|{'gg2'}
     if len(cp)<2: return False,c,'une seule copie'
     if o['okw'] and not (k>=3 or not known(a)): return False,c,'un témoin avec nous'
     if o['okw'] and k<2*len(o['okw']): return False,c,'partagé'
     if re.search(r"[\^_|~<>\\{}=*■•�]|(?<=\w)[!?;:.,»«](?=\w)",b): return False,c,'témoin sale'
     if lt and any(x in b for x in ACC) : return False,c,'accent en latin'
+    if nm and k>=2 and cp&{'tess','cf'} and re.fullmatch(r"[A-Za-zÀ-ÿœæÆŒ' -]+",b) and lev(a.lower(),b.lower())<=max(2,.4*len(a)) and len(b)>=4 and not re.search(r'[a-zà-ÿ][A-ZÀ-Ý]|[bcdfglmnprtuvœ]se$|jj|[óáíú]| [b-df-xz]( |$)',b) and not re.search(r'æ',a) and abs(len(b.split())-len(a.split()))<=1 and (known(b) or (k>=3 or 'æ' in b) and not re.search('ie$|[üï]',b)):
+        return True,('sur' if known(b) else 'hors_lexique'),''
     toks=[z for w in b.split() for q in re.split(r"['’]",w) for z in re.findall(r"[A-Za-zÀ-ÿœŒæÆ]+",q)]
     big=[z for z in toks if len(z)>1]
     if set(z.lower() for z in toks)&{'hune','tune','nune'}: return False,c,'latin'
@@ -47,6 +51,21 @@ def juge(o,ocr):
     if not ocr and lt and re.sub('œ|æ|ae|oe','e',a.lower())==re.sub('œ|æ|ae|oe','e',b.lower()): return False,c,'graphie'
     if not ocr and lt and a.lower().replace('j','i')==b.lower().replace('j','i'): return False,c,'graphie'
     if not ocr and lt and re.search('[áíóúéý]',a): return False,c,'accent liturgique'
+    if ocr and plain_acc(a)==plain_acc(b) and a.replace(' ','')!=b.replace(' ','') and c not in('ligature','casse'):
+        nt=[n for n in o['tem'] if n!='tess']
+        if len(nt)<(2 if known(a) else 1) and not (lt and known(b)): return False,c,'accent sur Tesseract'
+        if not lt and re.search('[îûêôâÎÛÊÔÂ]',a) and not re.search('[îûêôâÎÛÊÔÂ]',b) and (known(a) or 'v' in a): return False,c,'retrait'
+        if re.search('[óáíú]',b): return False,c,'retrait'
+    if ocr and re.search('[óáíú]',b): return False,c,'témoin sale'
+    if ocr:
+        for x,y in (zip(a.split(),b.split()) if len(a.split())==len(b.split()) else [(a,b)]):
+            if re.search('æ|ae',x.lower()) and not re.search('æ|ae',y.lower()) and lev(x.lower().replace('ae','æ'),y.lower())<=1: return False,c,'æ perdu'
+        if len(re.findall(r'(?<!\S)\d+(?!\S)',a))>len(re.findall(r'\d+',b)): return False,c,'nombre perdu'
+        if len(b.split())>len(a.split()) and known(a) and a.isalpha() and (k<3 or min(map(len,b.split()))<2) : return False,c,'mot coupé'
+        pv=o['A'][o['s']-1] if o['s'] else '.'
+        if b[:1].isupper() and b[1:].islower() and not re.search('[A-ZÀ-Ý]',a) and b.lower() in FR and not re.search(r'[.!?:»«]\W*$',pv): return False,c,'casse'
+    if b in('Y','X') or a in('f','y') : return False,c,'verset'
+    if len(b)>1 and b[0]=='-' or re.search(r' -|\.-',b): return False,c,'témoin sale'
     seg=' '.join(o['A'][o['s']:o['t']])
     if re.search(r"(^|\s)[VR]\.?/|/\.|\[|\]",seg) and o['s']!=o['t']: return False,c,'verset ou appel'
     if re.search(r"\b(qu|jusqu|lorsqu|puisqu|l|d|s|n|m|t|j|c)\b(?!['’])",b) : return False,c,'apostrophe perdue'
