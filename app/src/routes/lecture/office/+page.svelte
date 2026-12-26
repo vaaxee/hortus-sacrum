@@ -4,10 +4,10 @@
 	import { db } from '#lib/db.ts';
 	import { jourDu, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
-	import Illustration from '#lib/design/Illustration.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Ouverture from '#lib/design/Ouverture.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
-	import { chargerIllustrations, illustrationDeLEcran, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { chargerIllustrations, oeuvreDeLHeure, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
 	import { breviaireDuJour, chargerCommuns, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
@@ -99,7 +99,8 @@
 	const renduRomain = $derived(francais && fillion ? (t: string) => rendreAvecFillion(t, fillion!) : undefined);
 	const jourParvum = $derived(parvum ? parvumDuJour(parvum, date) : undefined);
 	const heuresParvum = $derived(jourParvum ? heuresDe(jourParvum.corps) : []);
-	// l'œuvre de la page de gauche (livre ouvert) : une œuvre du jour, autre que celles des autres écrans
+	// une œuvre par heure, comme dans les livres d'heures : à côté des bréviaires au téléphone, page de gauche du livre ouvert
+	let heureVue = $state<string | undefined>();
 	let illustrations = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrations = d));
 	let jour = $state<Jour | undefined>();
@@ -107,7 +108,15 @@
 		const d = date;
 		jourDu(d).then((j) => d === date && (jour = j));
 	});
-	const oeuvre = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'office', jour) : null);
+	const oeuvre = $derived(illustrations && jour && heureVue ? oeuvreDeLHeure(illustrations, breviaire, heureVue, jour) : null);
+	/** Pas d'office ce jour-là : pas de place gardée pour son œuvre. */
+	const sansOffice = $derived(
+		breviaire === 'romain'
+			? romain === null
+			: breviaire === 'parvum'
+				? parvum === null || (!!parvum && !heuresParvum.length)
+				: !!vie.jr && !heures.length
+	);
 	const jourFr = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 </script>
 
@@ -127,18 +136,19 @@
 			<Ornement nom="fleuron" />
 		</div>
 
-		<div class="breviaires" role="group" aria-label="Bréviaire">
-			{#each BREVIAIRES as b (b.cle)}
-				<button class="brut" aria-pressed={breviaire === b.cle} onclick={() => (breviaire = b.cle)}>{b.nom}</button>
-			{/each}
-		</div>
-		{#if !enRegard}<div class="au-livre"><Illustration {oeuvre} taille="14rem" livre /></div>{/if}
+		<Ouverture {oeuvre} sans={sansOffice} livre={!enRegard}>
+			<div class="breviaires" role="group" aria-label="Bréviaire">
+				{#each BREVIAIRES as b (b.cle)}
+					<button class="brut" aria-pressed={breviaire === b.cle} onclick={() => (breviaire = b.cle)}>{b.nom}</button>
+				{/each}
+			</div>
+		</Ouverture>
 	</div>
 	<div class="page-droite">
 		{#if breviaire === 'sacre-coeur'}
 			{#if texte && heures.length}
 				<p class="petit">{texte.titre.replace('Petit bréviaire du Sacré-Cœur — ', '')}</p>
-				<Office corps={texte.corps} {heures} ligne="lec:office" {date} {coches} />
+				<Office corps={texte.corps} {heures} ligne="lec:office" {date} {coches} bind:heureVue />
 				<p class="source"><a href="/prieres/{encodeURIComponent(texte.id)}">L’office entier, sa source</a></p>
 			{:else if vie.jr}
 				<p class="aide">L’office du jour n’est pas dans la bibliothèque.</p>
@@ -153,7 +163,16 @@
 						>{francais ? 'Latin seul' : 'Psaumes en français'}</button
 					>
 				</div>
-				<Office corps={romain.corps} heures={heuresRomain} ligne="lec:romain" {date} {coches} rendu={renduRomain} langue="la" />
+				<Office
+					corps={romain.corps}
+					heures={heuresRomain}
+					ligne="lec:romain"
+					{date}
+					{coches}
+					rendu={renduRomain}
+					langue="la"
+					bind:heureVue
+				/>
 				<p class="source">
 					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if francais && fillion}
 						Psaumes et cantiques en français : L.-Cl. Fillion, <a href={fillion.source.url}
@@ -172,7 +191,7 @@
 			{/if}
 		{:else if jourParvum && heuresParvum.length}
 			<p class="petit">{jourParvum.nomDuTemps.replace(/\s*\(.*\)$/, '')} · latin</p>
-			<Office corps={jourParvum.corps} heures={heuresParvum} ligne="lec:parvum" {date} {coches} langue="la" />
+			<Office corps={jourParvum.corps} heures={heuresParvum} ligne="lec:parvum" {date} {coches} langue="la" bind:heureVue />
 			<p class="source">
 				Texte de <a href={parvum?.source.depot}>Divinum Officium</a>, rubriques de 1954 ({jourParvum.nomDuTemps.match(/\((.*)\)$/)?.[1] ??
 					'Commune/C12'})
@@ -197,8 +216,7 @@
 	.breviaires {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 4px 14px;
-		margin: var(--hs-e3) 0;
+		gap: 0 14px;
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
 	}

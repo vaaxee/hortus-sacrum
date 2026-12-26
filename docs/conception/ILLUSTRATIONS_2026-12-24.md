@@ -65,6 +65,29 @@ le musée ne donne pas plus, restent sous 1000 de large (la plus petite, `innoce
 **Contempler** : toucher une image l'ouvre en plein écran (`Contempler.svelte`), entière, agrandie si on la touche encore, avec titre,
 auteur, date, musée et lien vers la notice. Le bouton retour du téléphone, Échap et « Fermer » la referment.
 
+## Bréviaires (26 déc.)
+
+À l'office, une œuvre par heure, à la manière des livres d'heures (`heures` dans `illustrations.json`, `oeuvreDeLHeure()`) :
+
+| Heure | Officium parvum | Petit bréviaire du Sacré-Cœur |
+|---|---|---|
+| Matines | Annonciation | Agonie au jardin |
+| Laudes | Visitation | Arrestation de Jésus |
+| Prime | Nativité | Jésus devant Pilate |
+| Tierce | Annonce aux bergers | Flagellation |
+| Sexte | Adoration des mages | Portement de croix |
+| None | Présentation au Temple | Crucifixion |
+| Vêpres | Fuite en Égypte | Descente de croix |
+| Complies | Couronnement de la Vierge | Mise au tombeau |
+
+Les deux cycles sont ceux des livres d'heures (sources : `docs/notes_sources/illustrations.md`). Le texte du Petit bréviaire du
+Sacré-Cœur change chaque jour et ne nomme pas de scène : d'où le cycle de la Passion ; la Recommandation, qui n'est pas une heure, montre
+le Sacré-Cœur. Au Bréviaire romain : les autres œuvres de la fête ou du saint, puis celles du temps, du jour de la semaine et du mois, une
+par heure ; une quarantaine de jours n'en ont pas huit, et l'une y revient.
+
+Le tour change chaque jour ; dans l'heure, l'œuvre ne change pas. Jamais celle d'Aujourd'hui. Toutes en hauteur, et leur place
+est gardée : rien ne bouge au chargement ni d'une heure à l'autre. Un office inséré dans une pratique garde la seule œuvre de la page.
+
 ## Hors ligne
 
 Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent

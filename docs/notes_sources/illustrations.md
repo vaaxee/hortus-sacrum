@@ -13,6 +13,22 @@ enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 | `mages-geertgen` | L’Adoration des mages | Gérard de Saint-Jean, années 1480 | [Cleveland Museum of Art, 1951.353](https://clevelandart.org/art/1951.353) | CC0 |
 | `mages-hoo` | L’Adoration des mages, livre d’heures | Maître de Thomas Hoo, v. 1440-1450 | [Cleveland Museum of Art, 2011.60](https://clevelandart.org/art/2011.60) | CC0 |
 | `fuite-psautier` | La Fuite en Égypte, psautier | Flandre, Liège (?), v. 1260 | [Cleveland Museum of Art, 1953.145.6](https://clevelandart.org/art/1953.145.6) | CC0 |
+| `bergers-boece` | L’Annonce aux bergers, livre d’heures | Enlumineur de Boèce, v. 1410-1420 | [Cleveland Museum of Art, 2014.22.a](https://clevelandart.org/art/2014.22.a) | CC0 |
+| `bergers-orquevaulx` | L’Annonce aux bergers, livre d’heures | Atelier d’Henri d’Orquevaulx, v. 1420-1430 | [Cleveland Museum of Art, 1999.128](https://clevelandart.org/art/1999.128) | CC0 |
+| `bergers-troyes` | L’Annonce aux bergers, livre d’heures | France, Troyes (?), v. 1460 | [Cleveland Museum of Art, 2011.61](https://clevelandart.org/art/2011.61) | CC0 |
+| `presentation-savoie` | La Présentation au Temple, livre d’heures | Maître d’Adélaïde de Savoie, v. 1460-1470 | [Cleveland Museum of Art, 2001.78](https://clevelandart.org/art/2001.78) | CC0 |
+| `presentation-lambert` | La Présentation au Temple, livre d’heures | Maître de Guillaume Lambert, 1478 | [J. Paul Getty Museum, Los Angeles, 85.ML.80.75](https://www.getty.edu/art/collection/object/105TSX) | CC0 |
+| `arrestation-francois` | L’Arrestation de Jésus, livre d’heures | Maître François, v. 1470-1485 | [Cleveland Museum of Art, 2005.208](https://clevelandart.org/art/2005.208) | CC0 |
+| `arrestation-vrelant` | L’Arrestation de Jésus, livre d’heures | Guillaume Vrelant, début des années 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.83](https://www.getty.edu/art/collection/object/103S6Q) | CC0 |
+| `arrestation-bening` | L’Arrestation de Jésus, livre de prières | Simon Bening, v. 1525-1530 | [J. Paul Getty Museum, Los Angeles, 83.ML.115.107v](https://www.getty.edu/art/collection/object/103S8Q) | CC0 |
+| `pilate-orquevaulx` | Jésus devant Pilate, livre d’heures | Atelier d’Henri d’Orquevaulx, v. 1420-1430 | [Cleveland Museum of Art, 1999.129](https://clevelandart.org/art/1999.129) | CC0 |
+| `pilate-lathem` | Jésus devant Pilate, livre de prières | Lieven van Lathem, v. 1471 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.82v](https://www.getty.edu/art/collection/object/105T0S) | CC0 |
+| `pilate-bening` | Jésus devant Pilate, livre de prières | Simon Bening, v. 1525-1530 | [J. Paul Getty Museum, Los Angeles, 83.ML.115.138v](https://www.getty.edu/art/collection/object/103S8W) | CC0 |
+| `crucifixion-mets` | La Crucifixion, livre d’heures | Atelier du Maître de Guillebert de Mets, années 1430 | [Cleveland Museum of Art, 2011.58](https://clevelandart.org/art/2011.58) | CC0 |
+| `descente-vrelant` | La Descente de croix, livre d’heures | Guillaume Vrelant, début des années 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.111](https://www.getty.edu/art/collection/object/105VPB) | CC0 |
+| `descente-bourgogne` | La Descente de croix, livre de prières | Maître viennois de Marie de Bourgogne, v. 1471 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.111v](https://www.getty.edu/art/collection/object/103RY3) | CC0 |
+| `tombeau-vrelant` | La Mise au tombeau, livre d’heures | Guillaume Vrelant, début des années 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.117](https://www.getty.edu/art/collection/object/105VPH) | CC0 |
+| `tombeau-lathem` | La Mise au tombeau, livre de prières | Lieven van Lathem, v. 1471 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.119v](https://www.getty.edu/art/collection/object/103RY2) | CC0 |
 | `famille-rubens` | La Sainte Famille, avec sainte Élisabeth et saint Jean-Baptiste | Pierre Paul Rubens, v. 1615 | [Art Institute of Chicago, 1967.229](https://www.artic.edu/artworks/27310) | domaine public (CC0) |
 | `agonie-viti` | L’Agonie au jardin des Oliviers, miniature | Timoteo Viti, 1490-1500 | [Cleveland Museum of Art, 1927.161](https://clevelandart.org/art/1927.161) | CC0 |
 | `flagellation-veneziano` | La Flagellation, miniature | Lorenzo Veneziano, v. 1365-1375 | [Cleveland Museum of Art, 1950.374](https://clevelandart.org/art/1950.374) | CC0 |
@@ -236,3 +252,15 @@ enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 | `gregoire-crivelli` | Saint Grégoire, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.172v](https://www.getty.edu/art/collection/object/103S74) | CC0 |
 | `limbes-benvenuto` | Le Christ aux limbes | Benvenuto di Giovanni, v. 1491 | [National Gallery of Art, Washington, 1952.5.54](https://www.nga.gov/collection/art-object-page.41669.html) | CC0 |
 | `catherine-sienne-chicago` | Sainte Catherine de Sienne | Lo Spagna, 1510-1515 | [Art Institute of Chicago, 1937.1008](https://www.artic.edu/artworks/25778) | domaine public (CC0) |
+
+## Les scènes des heures (26 déc. 2026)
+
+- **Les deux cycles**, heure par heure : McGill University Library, *Typical Structure of a Book of Hours*
+  (<https://digital.library.mcgill.ca/horae/structure.html>), d'après les textes de Brenda Dunn-Lardeau et Richard Virr pour l'exposition
+  *Resplendissantes enluminures* (musée des beaux-arts de Montréal, 2018).
+- **Heures de la Vierge**, même liste : Harvard, Houghton Library, *Picturing Prayer*
+  (<https://library.harvard.edu/sites/default/files/static/collections/picturingprayer/structure.html>).
+- **Sur les feuillets eux-mêmes** : `bergers-boece` porte « Ad terciam » ; au manuscrit du Getty 83.ML.104 (Vrelant), la Passion porte
+  « Ad vesperas » sous la Descente de croix et « Ad completorium » sous la Mise au tombeau.
+- Variantes écartées : à Vêpres le Massacre des Innocents, à Complies la Mort de la Vierge.
+- Écartés aussi, presque en grisaille : les feuillets de Vrelant du musée de Cleveland (1954.140).

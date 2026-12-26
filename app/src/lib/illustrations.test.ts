@@ -3,6 +3,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { Jour } from './calendrier.ts';
+import { HEURES_CANONIALES } from './programme/heures.ts';
 import {
 	choisir,
 	illustrationDeLEcran,
@@ -10,6 +11,7 @@ import {
 	illustrationDuJour,
 	illustrationDuMois,
 	illustrationDuSaint,
+	oeuvreDeLHeure,
 	oeuvresDuJour,
 	sujetsDeLaFete,
 	sujetsDuJour,
@@ -61,7 +63,8 @@ describe('œuvres', () => {
 	});
 	it('chaque sujet nommé par une règle a au moins une œuvre', () => {
 		const pages = Object.values(d.pages).flatMap((p) => (Array.isArray(p) ? p : Object.values(p).flat()));
-		const nommes = [...d.fetes, ...d.temps, ...d.semaine].flatMap((r) => r.sujets).concat(pages, Object.values(d.mois).flat());
+		const cycles = [d.heures.parvum, d.heures['sacre-coeur']].flatMap((c) => Object.values(c).flat());
+		const nommes = [...d.fetes, ...d.temps, ...d.semaine].flatMap((r) => r.sujets).concat(pages, Object.values(d.mois).flat(), cycles);
 		for (const s of new Set(nommes)) expect(choisir(d, [s], '2026-12-24'), s).not.toBeNull();
 	});
 	it('les pages illustrées existent au programme, et les mystères du chapelet portent les sous-titres du programme', () => {
@@ -152,5 +155,50 @@ describe('choix', () => {
 	});
 	it('chaque mois a son image', () => {
 		for (let m = 1; m <= 12; m++) expect(illustrationDuMois(d, 2027, m), String(m)).not.toBeNull();
+	});
+});
+
+describe('heures de l’office', () => {
+	const heures = HEURES_CANONIALES.map((h) => h.cle);
+	const annee = jours.filter((j) => j.date >= '2026-11-29' && j.date < '2027-11-28');
+	const sujets = { parvum: d.heures.parvum, 'sacre-coeur': d.heures['sacre-coeur'] };
+	it('le cycle des livres d’heures : Vierge à l’Officium parvum, Passion au Petit bréviaire du Sacré-Cœur', () => {
+		expect(heures.map((h) => sujets.parvum[h].join())).toEqual(
+			['annonciation', 'visitation', 'nativite', 'bergers', 'mages', 'presentation', 'fuite', 'couronnement'] // McGill, structure.html
+		);
+		expect(heures.map((h) => sujets['sacre-coeur'][h].join())).toEqual(
+			['agonie', 'arrestation', 'pilate', 'flagellation', 'portement', 'crucifixion', 'descente-de-croix', 'tombeau'] // McGill, structure.html
+		);
+	});
+	it('chaque jour, chaque heure a son œuvre : la scène du cycle, en hauteur, toujours la même, jamais celle d’Aujourd’hui', () => {
+		for (const j of annee) {
+			const aujourdhui = illustrationDuJour(d, j)!.id;
+			for (const b of ['parvum', 'sacre-coeur'] as const) {
+				const o = heures.map((h) => oeuvreDeLHeure(d, b, h, j)!);
+				const fautes = o.filter((x, i) => !x?.sujets.includes(sujets[b][heures[i]][0]) || x.id === aujourdhui || x.l > x.h * 1.15);
+				expect(fautes, `${j.date} ${b}`).toEqual([]);
+				expect(new Set(o).size, `${j.date} ${b}`).toBe(8);
+			}
+		}
+		expect(oeuvreDeLHeure(d, 'parvum', 'sexte', annee[40])).toBe(oeuvreDeLHeure(d, 'parvum', 'sexte', annee[40]));
+		expect(oeuvreDeLHeure(d, 'sacre-coeur', 'recommandation', jours[0])?.sujets).toContain('sacre-coeur');
+	});
+	it('Bréviaire romain : une œuvre du jour, qui change d’une heure à l’autre, jamais celle d’Aujourd’hui', () => {
+		let moins = 8;
+		for (const j of annee) {
+			const o = heures.map((h) => oeuvreDeLHeure(d, 'romain', h, j)?.id);
+			const duMois = d.oeuvres.filter((x) => d.mois[Number(j.date.slice(5, 7))].some((s) => x.sujets.includes(s)));
+			const duJour = [...oeuvresDuJour(d, j), ...duMois].map((x) => x.id);
+			expect(
+				o.filter((x, i) => !x || !duJour.includes(x) || x === duJour[0] || x === o[i - 1]),
+				j.date
+			).toEqual([]);
+			moins = Math.min(moins, new Set(o).size);
+		}
+		expect(moins).toBeGreaterThanOrEqual(2);
+	});
+	it('un saint qui a plusieurs œuvres : les autres ouvrent son office', () => {
+		const j = jours.find((x) => x.date === '2026-12-26')!;
+		expect(oeuvreDeLHeure(d, 'romain', 'matines', j)?.sujets).toContain('saint-etienne');
 	});
 });

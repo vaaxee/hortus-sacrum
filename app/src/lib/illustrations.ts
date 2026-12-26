@@ -4,6 +4,7 @@
  * même date et même jour liturgique → même image. Les images ne changent rien à la liste du jour.
  */
 import type { Quand } from './programme/types.ts';
+import { HEURES_CANONIALES } from './programme/heures.ts';
 import { vaut } from './programme/quand.ts';
 
 export interface Oeuvre {
@@ -46,6 +47,8 @@ export interface DonneesIllustrations {
 	mois: Record<string, string[]>;
 	/** Pratique → sujets, ou sujets selon le sous-titre du jour (mystères du chapelet). */
 	pages: Record<string, string[] | Record<string, string[]>>;
+	/** Office → heure → sujets, à la manière des livres d'heures ; le Bréviaire romain n'y est pas : il suit le jour. */
+	heures: Record<'parvum' | 'sacre-coeur', Record<string, string[]>>;
 	oeuvres: Oeuvre[];
 }
 /** Ce qu'il faut savoir du jour. */
@@ -154,4 +157,30 @@ export function illustrationDePage(d: DonneesIllustrations, id: string, sousTitr
 export function illustrationDuMois(d: DonneesIllustrations, an: number, mois: number): Oeuvre | null {
 	const o = (d.mois[mois] ?? []).flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s)));
 	return o.length ? o[an % o.length] : null;
+}
+
+export type Breviaire = 'sacre-coeur' | 'romain' | 'parvum';
+/**
+ * L'œuvre d'une heure de l'office : la scène que les livres d'heures donnent à cette heure (Heures de la Vierge pour
+ * l'Officium parvum, Heures de la Passion pour le Petit bréviaire du Sacré-Cœur) ; au Bréviaire romain, les autres œuvres
+ * de la fête ou du saint, puis celles du temps, du jour de la semaine et du mois, une par heure. Jamais celle d'Aujourd'hui, et de
+ * préférence aucune de celles des autres écrans. Toutes en hauteur : la page ne bouge pas quand on change d'heure.
+ */
+export function oeuvreDeLHeure(d: DonneesIllustrations, breviaire: Breviaire, heure: string, j: JourIllustre): Oeuvre | null {
+	const duJour = oeuvresDuJour(d, j);
+	const convient = (o: Oeuvre) => o !== duJour[0] && o.l <= o.h * 1.15;
+	const ecrans = new Set(duJour.slice(0, RANGS.office));
+	if (breviaire !== 'romain') {
+		const possibles = aTourDeRole({ ...d, oeuvres: d.oeuvres.filter(convient) }, d.heures[breviaire][heure] ?? [], j.date);
+		return possibles.find((o) => !ecrans.has(o)) ?? possibles[0] ?? null;
+	}
+	const fete = aTourDeRole(d, sujetsDeLaFete(d, j) ?? [], j.date);
+	const mois = aTourDeRole(d, d.mois[Number(j.date.slice(5, 7))] ?? [], j.date);
+	const autres = [...duJour, ...mois];
+	const suite = [...new Set([...fete, ...autres.filter((o) => !ecrans.has(o)), ...autres])].filter(convient);
+	const rang = Math.max(
+		0,
+		HEURES_CANONIALES.findIndex((h) => h.cle === heure)
+	);
+	return suite.length ? suite[rang % suite.length] : null;
 }
