@@ -148,3 +148,39 @@ export function datesPerso(fetes: FetePerso[], debut: string, fin: string): Date
 	}
 	return out.sort((a, b) => a.date.localeCompare(b.date));
 }
+
+/** « Avent », « Carême », « Temps pascal », « Temps après la Pentecôte » : le nom court d'un temps liturgique. */
+export const nomCourt = (titre: string) => {
+	const t = titre.replace(/^Temps (?:de l’|de la |du |de )/, '');
+	return t.charAt(0).toUpperCase() + t.slice(1);
+};
+
+export interface GrandeFete {
+	debut: string;
+	fin: string;
+	titre: string;
+}
+
+/**
+ * Les fêtes d'un mois à nommer, par rang : celles de 1re classe (dimanches de 1re classe compris), puis celles de 2e classe.
+ * Les jours dans les octaves de Pâques et de la Pentecôte, tous de 1re classe, tiennent sur une ligne ; ceux de l'octave du
+ * Saint-Sacrement ne sont pas répétés.
+ */
+export function fetesParRang(jours: Jour[]): { premiere: GrandeFete[]; deuxieme: GrandeFete[] } {
+	const premiere: GrandeFete[] = [];
+	const deuxieme: GrandeFete[] = [];
+	for (const j of jours) {
+		const octave = !j.est_fete_sanctorale && /^Pasc([07])-[1-6]$/.exec(j.tempora ?? '');
+		if (j.rang === '1re cl.' && octave) {
+			const titre = octave[1] === '0' ? 'Octave de Pâques' : 'Octave de la Pentecôte';
+			const der = premiere[premiere.length - 1];
+			if (der?.titre === titre) der.fin = j.date;
+			else premiere.push({ debut: j.date, fin: j.date, titre });
+		} else if (j.rang === '1re cl.' || j.rang === 'dim. 1re cl.') premiere.push({ debut: j.date, fin: j.date, titre: j.office });
+		else if (j.rang === '2e cl.' && !j.office.startsWith('Dans l’octave')) deuxieme.push({ debut: j.date, fin: j.date, titre: j.office });
+	}
+	return { premiere, deuxieme };
+}
+
+/** Les jours de jeûne (avec ou sans abstinence). L'abstinence seule, celle des vendredis, n'en est pas. */
+export const estJeune = (j: Pick<Jour, 'jeune_abstinence'>) => !!j.jeune_abstinence?.code.startsWith('J');

@@ -17,7 +17,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Prière du matin | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
 | Salve Regina **avec ses versets**, « le matin » | ordinaire | Beringer 1925, t. I, n° 429 (Pie VI, 5 avril 1786) | source trouvée ✔ |
 | Intentions particulières du jour | ordinaire | champ libre | — |
-| Cordon de saint Joseph : 7 Gloria Patri (optionnel) ; d'autres consécrations pourront s'ajouter | ordinaire | règle et indulgences : Beringer 1925 / Ench. 1952 | à vérifier (A_FOURNIR n° 3) |
+| Cordon de saint Joseph : 7 Gloria Patri, puis la prière pour la pureté (n° 473 ; optionnel) ; d'autres consécrations pourront s'ajouter | ordinaire | règle et indulgences : Beringer 1925 / Ench. 1952 | à vérifier (A_FOURNIR n° 3) |
 
 ## Propre du jour (rempli automatiquement)
 | Élément | Étiquette | Source |
@@ -34,7 +34,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Élément | Étiquette | Texte | État |
 |---|---|---|---|
 | Angélus (6 h, midi, 18 h) ; Regina Cæli au temps pascal | ordinaire | Paroissien 1890 ; indulgences : Beringer 1925, t. I, n° 428 | à recopier |
-| Prière pour les agonisants — **rappelée trois fois** (matin, midi, soir) | ordinaire | *Jardin*, p. 6 | livret ✔ |
+| Prière pour les agonisants — **rappelée trois fois** (aux trois Angélus : matin, midi, soir ; décision du 26 déc.) | ordinaire | *Jardin*, p. 6 | livret ✔ |
 | Laudate Dominum (Ps. CXVI), après chaque Angélus — **trois fois** | ordinaire | Ench. 1952, n° 25 (latin) ; Guéranger, 1911, t. III, p. 100 (français) ; pratique de sainte Mechtilde | `gueranger:laudate-dominum` ✔ |
 | Flèche d'or — **rappelée trois fois** | ordinaire | *Jardin*, p. 39 | livret ✔ |
 | Chapelet, **avec les litanies du jour à la fin** (décision du 26 déc. ; tableau plus bas) | ordinaire | — | — |

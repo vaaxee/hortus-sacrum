@@ -1,5 +1,6 @@
+import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { datesPerso, moisCivils, series, superpositions, temps } from './annee.ts';
+import { datesPerso, estJeune, fetesParRang, moisCivils, nomCourt, series, superpositions, temps } from './annee.ts';
 import type { Jour } from './calendrier.ts';
 import type { FetePerso, Pratique } from './types.ts';
 
@@ -45,5 +46,34 @@ describe('année liturgique', () => {
 	it('place les dates personnelles', () => {
 		const f = { id: 'b', titre: 'Baptême', mois: 1, jour: 12, profil: 'bapteme' } as FetePerso;
 		expect(datesPerso([f], '2026-11-29', '2027-11-27').map((x) => x.date)).toEqual(['2027-01-12']);
+	});
+});
+
+describe('fêtes nommées de l’année, sur toutes les années livrées', () => {
+	const dossier = new URL('../../../data/calendar/', import.meta.url);
+	const annees = readdirSync(dossier)
+		.filter((f) => /^\d{4}-\d{4}\.json$/.test(f))
+		.map((f) => [f, JSON.parse(readFileSync(new URL(f, dossier), 'utf-8')) as Jour[]] as const);
+
+	it.each(annees)('%s : aucune fête de 1re classe oubliée, les octaves sur une ligne', (_, jours) => {
+		const { premiere, deuxieme } = fetesParRang(jours);
+		for (const j of jours.filter((x) => x.rang === '1re cl.' || x.rang === 'dim. 1re cl.'))
+			expect(premiere.filter((f) => f.debut <= j.date && f.fin >= j.date).length, j.date).toBe(1);
+		expect(premiere.filter((f) => f.debut !== f.fin).map((f) => f.titre)).toEqual(['Octave de Pâques', 'Octave de la Pentecôte']);
+		// hors de ces octaves, le titre est celui du calendrier, mot pour mot
+		for (const f of [...premiere, ...deuxieme].filter((x) => x.debut === x.fin))
+			expect(f.titre).toBe(jours.find((j) => j.date === f.debut)!.office);
+		expect(deuxieme.some((f) => f.titre.startsWith('Dans l’octave'))).toBe(false);
+	});
+	it.each(annees)('%s : l’abstinence sans jeûne ne tombe que le vendredi', (_, jours) => {
+		for (const j of jours) if (j.jeune_abstinence && !estJeune(j)) expect(new Date(j.date + 'T12:00:00').getDay(), j.date).toBe(5);
+	});
+	it('nom court des temps', () => {
+		expect(['Temps de l’Avent', 'Temps de la Septuagésime', 'Temps du Carême', 'Temps pascal'].map(nomCourt)).toEqual([
+			'Avent',
+			'Septuagésime',
+			'Carême',
+			'Temps pascal'
+		]);
 	});
 });

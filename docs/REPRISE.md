@@ -63,6 +63,13 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   **du jour** et son nom (la frise, en page large, garde celle du temps) ; débuts des temps et dévotions sont écrits sous le mois.
   Ouvrir un jour note `m=AAAA-MM` dans l'adresse : au retour, la page revient à ce mois. Toucher la roue mène au mois au téléphone,
   au jour en page large.
+- **Clarté du calendrier de l'année** (demande du 26 déc., branche `claude/calendrier-annuel`) : en tête, où l'on en est (jour, office,
+  temps et sa fin, prochaine fête de 1re classe, bouton vers la case) ; les mois en miniature, soulignés de leurs temps, groupés par
+  année civile ; chaque mois nomme ses temps et ses fêtes par rang (`fetesParRang`, titres du calendrier ; octaves de Pâques et de la
+  Pentecôte sur une ligne) ; anneau = jeûne. Les cases portent la couleur **du temps** partout ; celle **du jour**, écrite sous 900 px,
+  est au choix (« Couleur des cases », clé locale `annee-couleur`). En page large, chaque dévotion a sa ligne nommée au lieu d'un
+  couloir coloré ; sous 900 px (au lieu de 700), les semaines, et les dévotions du mois se déplient. Un arrêt de tabulation par mois,
+  flèches pour les jours. Aucune donnée ni règle liturgique touchée.
 - **Lecture au téléphone** (25 déc., branche `claude/lecture-telephone`) : sous 700 px, le texte suivi est au fer à gauche
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.

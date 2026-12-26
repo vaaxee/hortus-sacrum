@@ -23,7 +23,7 @@ describe('durées d’après les pages composées', () => {
 	it('la durée réglée prime ; elle compte chaque récitation', () => {
 		expect(minutesDeLaLigne(ligne('prog:chapelet'), corps)).toBe(24);
 	});
-	it('Angélus : trois récitations, les agonisants une fois (à midi)', () => {
+	it('Angélus : trois récitations', () => {
 		const l = ligne('prog:angelus');
 		const total = minutesDeLaLigne(l, corps);
 		expect(total).toBeGreaterThan(3 * minutesDUneRecitation({ ...l, sections: l.sections.filter((s) => !s.heure) }, corps) - 0.01);
