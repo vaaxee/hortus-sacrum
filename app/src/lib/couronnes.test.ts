@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { couronnes } from './couronnes.ts';
+import { couronnes, dateFr, quetesEnCours } from './couronnes.ts';
+import { dessin, motifDe } from './design/couronnes-dessin.ts';
 import type { Coche, ElementListe, Fait, Pratique } from './types.ts';
 
 const samedis = {
@@ -66,5 +67,69 @@ describe('couronnes', () => {
 		}));
 		const c = couronnes({ pratiques: [], faits: [], liste: [], coches, aujourdhui: '2027-02-01' });
 		expect(c.map((x) => x.titre)).toEqual(['Disciple de saint Marc']);
+	});
+});
+
+describe('quêtes en cours', () => {
+	const neuvaine = {
+		id: 'n',
+		titre: 'Neuvaine de Noël',
+		type: 'neuvaine',
+		promesses: '',
+		active: true,
+		regle: { genre: 'consecutifs', debut: '2026-12-16', nombre: 9, jourSemaine: null }
+	} as unknown as Pratique;
+	const jours = (de: number, a: number) => Array.from({ length: a - de + 1 }, (_, i) => fait(`2026-12-${de + i}`, 'n'));
+	const coche = (elementId: string, date: string) => ({ elementId, date, rang: 0, horodatage: '' }) as Coche;
+	const vide = { pratiques: [], faits: [], liste: [], coches: [], aujourdhui: '2026-12-20' };
+
+	it('une série sans faute, que le jour même soit déjà fait ou non', () => {
+		for (const [fin, n] of [
+			[19, 4],
+			[20, 5]
+		])
+			expect(quetesEnCours({ ...vide, pratiques: [neuvaine], faits: jours(16, fin) })).toEqual([
+				{ id: 'n', genre: 'serie', titre: 'Veilleur de Bethléem', quete: 'Neuvaine de Noël', fait: n, total: 9 }
+			]);
+	});
+	it('rien pour une série jamais commencée, manquée d’un jour, commencée en retard ou achevée', () => {
+		for (const [faits, aujourdhui] of [
+			[[], '2026-12-20'],
+			[jours(16, 18), '2026-12-20'],
+			[jours(17, 20), '2026-12-20'],
+			[jours(16, 24), '2026-12-24']
+		] as [Fait[], string][])
+			expect(quetesEnCours({ ...vide, pratiques: [neuvaine], faits, aujourdhui })).toEqual([]);
+	});
+	it('le mois commencé, une seule fois même s’il est suivi par deux lignes ; un jour manqué l’efface', () => {
+		const ligne = (id: string) => ({ id, titre: 'Dévotion du mois', jours: Array(7).fill(true) }) as ElementListe;
+		const c = Array.from({ length: 19 }, (_, i) => `2026-12-${String(i + 1).padStart(2, '0')}`).flatMap((d) => [
+			coche('a', d),
+			coche('b', d)
+		]);
+		const p = { ...vide, liste: [ligne('a'), ligne('b')] };
+		expect(quetesEnCours({ ...p, coches: c })).toMatchObject([{ genre: 'mois', titre: 'Servant de l’Immaculée', fait: 19, total: 31 }]);
+		expect(quetesEnCours({ ...p, coches: c.filter((x) => x.date !== '2026-12-07') })).toEqual([]);
+	});
+	it('un Évangile entamé, compté en chapitres distincts ; la plus avancée d’abord', () => {
+		const coches = [1, 2, 2, 3].map((n, i) => coche(`lecture:Mc ${n}`, `2026-12-0${i + 1}`));
+		const q = quetesEnCours({ ...vide, pratiques: [neuvaine], faits: jours(16, 20), coches });
+		expect(q.map((x) => [x.genre, x.fait, x.total])).toEqual([
+			['serie', 5, 9],
+			['lecture', 3, 16]
+		]);
+	});
+});
+
+describe('dessin et dates', () => {
+	it('quarante jours et l’année entière n’ont pas le même dessin', () => {
+		const [d, t] = ['Compagnon du désert', 'Colonne du temple'].map((titre) => ({ titre, genre: 'constance' as const }));
+		expect([motifDe(d), motifDe(t)]).toEqual(['laurier', 'colonne']);
+		expect(dessin(d)).not.toBe(dessin(t));
+		expect(dessin(d) + dessin(t)).not.toContain('undefined');
+	});
+	it('le premier du mois s’écrit 1er', () => {
+		expect(dateFr('2026-12-01')).toBe('1er décembre 2026');
+		expect(dateFr('2026-12-11')).toBe('11 décembre 2026');
 	});
 });

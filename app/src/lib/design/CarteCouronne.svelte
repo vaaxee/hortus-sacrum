@@ -1,10 +1,11 @@
 <script lang="ts">
-	import type { Couronne } from '#lib/couronnes.ts';
+	import { dateFr, type Couronne as Quete } from '#lib/couronnes.ts';
 	import { lireRef, passage, enClair } from '#lib/ecriture.ts';
 	import Ornement from './Ornement.svelte';
+	import Couronne from './Couronne.svelte';
 
 	/** Carte enluminée d'une couronne : titre d'honneur, quête accomplie, verset latin en exergue, promesse. */
-	let { c, fermer }: { c: Couronne; fermer?: () => void } = $props();
+	let { c, fermer }: { c: Quete; fermer?: () => void } = $props();
 
 	let verset = $state<{ la: string; fr: string; ref: string } | null>(null);
 	$effect(() => {
@@ -14,7 +15,6 @@
 			if (p) verset = { la: p.la.map((v) => v[1]).join(' '), fr: p.fr.map((v) => v[1]).join(' '), ref: enClair(r) };
 		});
 	});
-	const dateFr = (s: string) => new Date(s + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 	const ORDINAL = ['', '', 'deuxième', 'troisième', 'quatrième', 'cinquième', 'sixième', 'septième', 'huitième', 'neuvième', 'dixième'];
 </script>
 
@@ -24,28 +24,7 @@
 	<span class="coin bg" aria-hidden="true"><Ornement nom="coin" taille={22} /></span>
 	<span class="coin bd" aria-hidden="true"><Ornement nom="coin" taille={22} /></span>
 
-	<svg class="couronne" viewBox="0 0 64 40" aria-hidden="true">
-		<path
-			d="M6 34 L4 12 L18 22 L32 4 L46 22 L60 12 L58 34 Z"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="1.6"
-			stroke-linejoin="round"
-		/>
-		<path d="M6 34 H58 M8 29 H56" stroke="currentColor" stroke-width="1.2" />
-		<circle cx="4" cy="11" r="2.2" fill="currentColor" /><circle cx="32" cy="3" r="2.4" fill="currentColor" /><circle
-			cx="60"
-			cy="11"
-			r="2.2"
-			fill="currentColor"
-		/>
-		<circle cx="20" cy="31.5" r="1.3" class="gemme" /><circle cx="32" cy="31.5" r="1.6" class="gemme" /><circle
-			cx="44"
-			cy="31.5"
-			r="1.3"
-			class="gemme"
-		/>
-	</svg>
+	<div class="embleme"><Couronne {c} taille={156} posee={!!fermer} /></div>
 	<p class="etiquette pc">{c.fois > 1 ? `Couronne achevée pour la ${ORDINAL[c.fois] ?? `${c.fois}e`} fois` : 'Couronne achevée'}</p>
 	<h2 class="titre">{c.titre}</h2>
 	<Ornement nom="fleuron" />
@@ -111,12 +90,9 @@
 		right: 6px;
 		transform: scale(-1, -1);
 	}
-	.couronne {
-		width: 64px;
-		color: var(--hs-or-texte);
-	}
-	.gemme {
-		fill: var(--hs-rubrique);
+	.embleme {
+		line-height: 0;
+		margin: var(--hs-e3) 0 var(--hs-e4);
 	}
 	.etiquette {
 		color: var(--hs-or-texte);

@@ -229,6 +229,8 @@ Elle est entièrement recouverte par les deux directions, mais sert encore aux m
 ### Named Rules
 
 **La règle de l'or au trait.** L'or dessine (filets, ornements, focus), il ne remplit jamais une surface.
+Seule exception (25 décembre 2026) : les couronnes des quêtes achevées, où le ruban, les baies et le cœur des fleurs sont dorés
+en plein ; leurs couleurs restent dans `couronnes.css`.
 
 **La règle de la rubrique.** Le rouge de rubrique est réservé à ce que le livre imprimé mettrait en rouge : ℣, ℟,
 rubriques, lettrines, intitulés liturgiques, jeûne. L'accent interactif a sa propre variable. **En grec seulement**, le cinabre trace aussi les lignes de
@@ -405,13 +407,22 @@ fois par session d'onglet ; la barre d'onglets est masquée pendant ce temps.
 `Icone.svelte` : icônes au trait « comme une gravure », trait principal 1,5 px, tailles et hachures 0,75 px, tirées de
 symboles chrétiens (le Profil est une fleur de lys).
 
+### Couronnes des quêtes
+
+- `Couronne.svelte` : deux branches liées d'un ruban d'or, l'emblème de la dévotion au centre (lis, rose, Sacré-Cœur, étoile,
+  épi, flamme, rameau, colonne, livre, croix), d'après le titre d'honneur (`motifDe`). Dessin de l'app, jamais donné comme ancien.
+- **Achevée** : en couleurs, 156 px sur la carte, 64 px dans la liste du Profil. **En cours** : le même dessin au trait seul.
+- **Apparition**, sur l'annonce seulement : les feuilles se posent en montant, l'emblème en dernier, 1,1 s en tout ; rien si
+  l'appareil demande moins de mouvement.
+
 ## Do's and Don'ts
 
 ### Do:
 
 - **Do** passer par les variables `--hs-*` : une couleur écrite en dur ne suit ni la nuit ni l'autre direction.
 - **Do** dessiner chaque ornement dans les deux directions (`da-latine` / `da-grecque`) quand il est propre à l'une.
-- **Do** garder l'or au trait et les angles vifs ; en latine, l'arche est la seule courbe de structure ; en grecque, il n'y en a aucune.
+- **Do** garder l'or au trait (hors couronnes des quêtes) et les angles vifs ; en latine, l'arche est la seule courbe de structure ;
+  en grecque, il n'y en a aucune.
 - **Do** composer le texte liturgique au fer à gauche dès qu'il porte ℣/℟ ou des retours de ligne.
 - **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page en tête, créditée, en couleur (ni gravure, ni
   image en deux tons) ; seules exceptions, demandées par l'utilisateur : les vignettes des deux cartes de communion.
@@ -422,5 +433,5 @@ symboles chrétiens (le Profil est une fleur de lys).
 - **Don't** modifier un texte religieux (prière, rubrique, office, méditation) pour la mise en page.
 - **Don't** introduire un symbole étranger à la tradition catholique, ni une image générée présentée comme ancienne.
 - **Don't** arrondir les boutons, puces ou panneaux, ni ajouter des ombres portées.
-- **Don't** utiliser l'or en aplat, ni le rouge de rubrique comme simple couleur d'accent d'interface.
+- **Don't** utiliser l'or en aplat (hors couronnes des quêtes), ni le rouge de rubrique comme simple couleur d'accent d'interface.
 - **Don't** utiliser du noir pur pour l'encre.
