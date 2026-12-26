@@ -124,7 +124,7 @@ export function avecInitiale(html: string): string {
 		if (/^<(em|span class="rub")>[\s\S]*<\/(em|span)>[\s.:]*$/.test(m[2]) || !/^\p{L}/u.test(m[2])) continue;
 		// un vers, une invocation : trop court pour porter une grande initiale
 		if (m[2].includes('<br') || m[2].length < 45) return html;
-		return `${html.slice(0, m.index)}<p class="incipit"${m[1] ?? ''}>${html.slice(m.index + m[0].indexOf('>') + 1)}`;
+		return `${html.slice(0, m.index)}<p class="incipit${/^[JQ]/.test(m[2]) ? ' queue' : ''}"${m[1] ?? ''}>${html.slice(m.index + m[0].indexOf('>') + 1)}`;
 	}
 	return html;
 }

@@ -73,6 +73,7 @@ describe('aérer une page de plusieurs prières', () => {
 			'<p><span class="rub">Le matin.</span></p><p class="verset">℣. A</p><p lang="la">Salve, Regina, mater misericordiæ, vita, dulcedo et spes nostra, salve.</p><p>Ainsi</p>';
 		const r = avecInitiale(h);
 		expect(r).toContain('<p class="incipit" lang="la">Salve');
+		expect(avecInitiale('<p>Je vous salue, Marie, Fille bien-aimée de Dieu le Père.</p>')).toContain('"incipit queue"');
 		const nu = (x: string) => x.replace(/<[^>]+>/g, '');
 		expect(nu(r)).toBe(nu(h));
 		expect(avecInitiale('<p>O Crux, ave, spes unica.<br />Je vous salue, ô Croix</p>')).not.toContain('incipit');
