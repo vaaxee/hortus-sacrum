@@ -510,6 +510,24 @@ body {
 	margin-top: calc(var(--hs-ligne) / -4);
 }
 
+/* ---- l'œuvre qui ouvre un office ou une prière : deux tiers de la largeur, au milieu ; en grec, dans son tapis de fleurs ---- */
+.hs .ouvre {
+	width: min(66%, 17rem);
+	margin: 0 auto var(--hs-e5);
+}
+:root[data-da='grecque'] .hs .ouvre {
+	width: min(100%, 20rem);
+	margin-top: calc(var(--hs-e6) + 8px);
+}
+:root[data-eglise] .hs .ouvre {
+	display: none;
+}
+@media print {
+	.hs .ouvre {
+		display: none;
+	}
+}
+
 /* ---- notes de bas de page du livre (Hamon, Chaignon) : petit corps, serrées, le numéro en saillie ---- */
 .hs .lecture p.note {
 	margin: 0 0 calc(var(--hs-ligne) / 5);

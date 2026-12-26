@@ -17,11 +17,17 @@
 	} from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Ouverture from '#lib/design/Ouverture.svelte';
+	import { dimensionsEffectives } from '#lib/dimensions.ts';
+	import { oeuvreDePriere, sujetsDeLaPriere } from '#lib/illustrations.ts';
+	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
+	import { chargerClassements } from '#lib/programme/dimensions.ts';
 	import { vivant } from '#lib/live.ts';
 	import { langueDuLatin, rendre, type Renvoi } from '#lib/markup.ts';
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource } from '#lib/sources.ts';
+	import type { ClassementTexte } from '#lib/programme/types.ts';
 	import type { Texte, Version } from '#lib/types.ts';
 	import { jourDu } from '#lib/calendrier.ts';
 	import {
@@ -65,6 +71,18 @@
 	});
 	const sansCompte = $derived(ind?.sans_compte[id]);
 	const marge = $derived(texte.v ? mentionDuTexte(texte.v) : null);
+	// l'œuvre de cette prière ; un objet seulement deviné ne choisit pas d'image
+	let classements = $state.raw<Record<string, ClassementTexte> | null>(null);
+	chargerClassements().then((c) => (classements = c ?? {}));
+	const objets = $derived.by(() => {
+		if (!texte.v || !classements) return null;
+		const { valeurs, devinees } = dimensionsEffectives(texte.v, classements[id]);
+		return devinees.has('objet') ? [] : (valeurs.objet ?? []);
+	});
+	const vue = oeuvreDePage(
+		() => aujourdhui,
+		(d, j) => (objets && texte.v ? oeuvreDePriere(d, sujetsDeLaPriere(d, texte.v, objets).sujets, id, j) : null)
+	);
 	const parties = vivant(async () => [...new Set((await db.textes.toArray()).map((t) => t.partie).filter(Boolean))], [] as string[]);
 	let edition = $state(false);
 	let brouillon: Texte | undefined = $state();
@@ -117,6 +135,18 @@
 
 <svelte:head><title>{texte.v?.titre ?? 'Prière'} — Hortus Sacrum</title></svelte:head>
 
+{#snippet usage(u: string)}
+	<!-- long (notes sur l'édition), il se déplie : la prière reste dans l'écran -->
+	{#if u.length > 200}
+		<details class="usage">
+			<summary class="pc rub">usage et notes</summary>
+			<p><em>{u}</em></p>
+		</details>
+	{:else}
+		<p class="usage"><span class="pc rub">usage :</span> <em>{u}</em></p>
+	{/if}
+{/snippet}
+
 {#if !texte.v}
 	<main class="page">
 		<a class="retour" href="/prieres"><Icone nom="retour" taille={16} /> Prières</a>
@@ -134,126 +164,137 @@
 	</main>
 {:else}
 	{@const t = texte.v}
-	<main class="ecran entree" class:regard={latin && paires}>
-		<a class="retour interface" href="/prieres"><Icone nom="retour" taille={16} /> {texte.v.partie || 'Prières'}</a>
+	{@const usageCourt = !!t.usage && t.usage.length <= 90}
+	{@const enRegard = latin && !!paires}
+	<!-- le latin en regard : l'en-tête, puis le latin à gauche et le français à droite ; sinon le livre ouvert -->
+	<main class="ecran entree" class:regard={enRegard} class:livre={!enRegard}>
+		<div class="page-gauche">
+			<a class="retour interface" href="/prieres"><Icone nom="retour" taille={16} /> {texte.v.partie || 'Prières'}</a>
 
-		<header class="portique">
-			<h1>{t.titre}</h1>
-			<p class="marques">
-				<span class="cartouche {ORIGINE[t.origine][0]}">{etiquetteSource(t)}</span>
-				{#if estModifie(t)}<span class="cartouche personnel">modifié</span>{/if}
-			</p>
-			{#if t.supprimeLe}
-				<p class="corbeille">
-					Cette prière est dans la corbeille. <button onclick={() => sortirDeLaCorbeille('textes', id)}>La rétablir</button>
-				</p>
-			{/if}
-			{#if t.usage}<p class="usage"><span class="pc rub">usage :</span> <em>{t.usage}</em></p>{/if}
-			{#if fiche}
-				<aside class="indulgence-jour">
-					{#if fiche.intention}<p><span class="pc rub">intention :</span> <em>{fiche.intention}</em></p>{/if}
-					<p>
-						<span class="pc rub">aujourd’hui :</span>
-						{enClair(valeurDuJour(fiche, aujourdhui, tempora))}
-						<span class="detail"
-							>({valeursDuJour(fiche, aujourdhui, tempora)
-								.map((p) => p.texte)
-								.join(' + ')})</span
-						>
+			<header class="portique">
+				<h1 class:long={t.titre.length > 60}>{t.titre}</h1>
+			</header>
+			<div class="tete" class:avec={!vue.sans}>
+				<Ouverture oeuvre={vue.oeuvre} sans={vue.sans} livre={!enRegard} grande>
+					<p class="marques">
+						<span class="cartouche {ORIGINE[t.origine][0]}">{etiquetteSource(t)}</span>
+						{#if estModifie(t)}<span class="cartouche personnel">modifié</span>{/if}
 					</p>
-					{#if fiche.partielles.some((p) => p.quand)}
-						<p class="detail">
-							Selon le jour : {fiche.partielles
-								.filter((p) => p.quand)
-								.map((p) => p.texte)
-								.join(' ; ')}.
+					{#if usageCourt}{@render usage(t.usage)}{/if}
+				</Ouverture>
+				{#if t.usage && !usageCourt}{@render usage(t.usage)}{/if}
+				{#if t.supprimeLe}
+					<p class="corbeille">
+						Cette prière est dans la corbeille. <button onclick={() => sortirDeLaCorbeille('textes', id)}>La rétablir</button>
+					</p>
+				{/if}
+				{#if fiche}
+					<aside class="indulgence-jour">
+						{#if fiche.intention}<p><span class="pc rub">intention :</span> <em>{fiche.intention}</em></p>{/if}
+						<p>
+							<span class="pc rub">aujourd’hui :</span>
+							{enClair(valeurDuJour(fiche, aujourdhui, tempora))}
+							<span class="detail"
+								>({valeursDuJour(fiche, aujourdhui, tempora)
+									.map((p) => p.texte)
+									.join(' + ')})</span
+							>
 						</p>
-					{/if}
-					{#if fiche.note}<p class="detail">{fiche.note}</p>{/if}
-					{#if noteDeTraduction(fiche)}<p class="detail">{noteDeTraduction(fiche)}</p>{/if}
-					<p class="detail source">{fiche.ref}</p>
-				</aside>
-			{:else if sansCompte}
-				<aside class="indulgence-jour"><p class="detail">{sansCompte}</p></aside>
-			{/if}
-			<Ornement nom="fleuron" />
-		</header>
+						{#if fiche.partielles.some((p) => p.quand)}
+							<p class="detail">
+								Selon le jour : {fiche.partielles
+									.filter((p) => p.quand)
+									.map((p) => p.texte)
+									.join(' ; ')}.
+							</p>
+						{/if}
+						{#if fiche.note}<p class="detail">{fiche.note}</p>{/if}
+						{#if noteDeTraduction(fiche)}<p class="detail">{noteDeTraduction(fiche)}</p>{/if}
+						<p class="detail source">{fiche.ref}</p>
+					</aside>
+				{:else if sansCompte}
+					<aside class="indulgence-jour"><p class="detail">{sansCompte}</p></aside>
+				{/if}
+				<Ornement nom="fleuron" />
+			</div>
+		</div>
 
-		<div class="page">
-			<article class="texte" class:vers class:bilingue={latin && paires}>
-				{#if aDuLatin}
-					<div class="bascule">
-						<button
-							class="bouton"
-							aria-pressed={latin}
-							onclick={() => {
-								latinChoisi = true;
-								latin = !latin;
-							}}>{latin ? 'Masquer le latin' : 'Latin'}</button
-						>
-						{#if latinIndulgencie}<p class="note-latin">
-								Le latin porte l’indulgence ; le français {paires ? 'est en regard' : 'le suit'}.
-							</p>{/if}
-					</div>
-				{/if}
-				{#if latin && aDuLatin && !paires}
-					<!-- les deux langues ne se répondent pas partout : le latin entier, puis le français -->
-					<div class="lecture latin-entier" lang="la">{@html rendre(t.latin)}</div>
-				{/if}
-				{#each blocs as b, i (i)}
-					{#if b.genre === 'rubrique'}
-						<p class="rubrique rub">{@html rendre(b.fr.slice(3, -4)).replace(/^<p>|<\/p>$/g, '')}</p>
-					{:else if b.la}
-						<div class="strophe">
-							{#if latin}<div class="la lecture" lang="la">{@html rendre(b.la)}</div>{/if}
-							<div class="fr lecture">{@html langueDuLatin(rendre(b.fr, renvois))}</div>
+		<div class="page-droite">
+			<div class="page">
+				<article class="texte" class:vers class:bilingue={latin && paires}>
+					{#if aDuLatin}
+						<div class="bascule">
+							<button
+								class="bouton"
+								aria-pressed={latin}
+								onclick={() => {
+									latinChoisi = true;
+									latin = !latin;
+								}}>{latin ? 'Masquer le latin' : 'Latin'}</button
+							>
+							{#if latinIndulgencie}<p class="note-latin">
+									Le latin porte l’indulgence ; le français {paires ? 'est en regard' : 'le suit'}.
+								</p>{/if}
+						</div>
+					{/if}
+					{#if latin && aDuLatin && !paires}
+						<!-- les deux langues ne se répondent pas partout : le latin entier, puis le français -->
+						<div class="lecture latin-entier" lang="la">{@html rendre(t.latin)}</div>
+					{/if}
+					{#each blocs as b, i (i)}
+						{#if b.genre === 'rubrique'}
+							<p class="rubrique rub">{@html rendre(b.fr.slice(3, -4)).replace(/^<p>|<\/p>$/g, '')}</p>
+						{:else if b.la}
+							<div class="strophe">
+								{#if latin}<div class="la lecture" lang="la">{@html rendre(b.la)}</div>{/if}
+								<div class="fr lecture">{@html langueDuLatin(rendre(b.fr, renvois))}</div>
+							</div>
+						{:else}
+							<div class="lecture {b.genre}">{@html langueDuLatin(rendre(b.fr, renvois))}</div>
+						{/if}
+					{/each}
+				</article>
+
+				<aside class="marge" aria-label="Indulgence et source">
+					{#if marge}
+						<details open>
+							<summary><span class="cartouche ind">Ind.</span></summary>
+							<p>{marge}</p>
+						</details>
+					{/if}
+					<details open>
+						<summary><span class="pc">Source</span></summary>
+						<p class="imprime">
+							{t.source.ouvrage}{#if t.source.edition}<br /><em>{t.source.edition}</em>{/if}{#if t.source.page}, p. {t.source.page}{/if}
+						</p>
+					</details>
+				</aside>
+			</div>
+
+			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+			<div class="actions">
+				<button class="principal" onclick={modifier}>Modifier</button>
+				<button onclick={favori} aria-pressed={!!t.favori}>{t.favori ? 'Retirer des favoris' : 'Ajouter aux favoris'}</button>
+				<button onclick={copier}>Dupliquer</button>
+				<button onclick={ouvrirHistorique} aria-expanded={voirHistorique}>Historique</button>
+				{#if estModifie(t)}<button onclick={() => restaurerOriginal('textes', id)}>Restaurer l’original</button>{/if}
+				{#if !t.supprimeLe}<button class="danger" onclick={jeter}>Mettre à la corbeille</button>{/if}
+			</div>
+			{#if voirHistorique}
+				<section class="historique">
+					<h3>Versions précédentes</h3>
+					{#each historique as v (v.id)}
+						<div class="rangee version">
+							<span>{dateFr(v.date)} <span class="petit">{titreVersion(v)}</span></span>
+							<span class="espace"></span>
+							<button onclick={() => revenir(v)}>Revenir à cette version</button>
 						</div>
 					{:else}
-						<div class="lecture {b.genre}">{@html langueDuLatin(rendre(b.fr, renvois))}</div>
-					{/if}
-				{/each}
-			</article>
-
-			<aside class="marge" aria-label="Indulgence et source">
-				{#if marge}
-					<details open>
-						<summary><span class="cartouche ind">Ind.</span></summary>
-						<p>{marge}</p>
-					</details>
-				{/if}
-				<details open>
-					<summary><span class="pc">Source</span></summary>
-					<p class="imprime">
-						{t.source.ouvrage}{#if t.source.edition}<br /><em>{t.source.edition}</em>{/if}{#if t.source.page}, p. {t.source.page}{/if}
-					</p>
-				</details>
-			</aside>
+						<p class="petit">Ce texte n’a pas encore été modifié.</p>
+					{/each}
+				</section>
+			{/if}
 		</div>
-
-		<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
-		<div class="actions">
-			<button class="principal" onclick={modifier}>Modifier</button>
-			<button onclick={favori} aria-pressed={!!t.favori}>{t.favori ? 'Retirer des favoris' : 'Ajouter aux favoris'}</button>
-			<button onclick={copier}>Dupliquer</button>
-			<button onclick={ouvrirHistorique} aria-expanded={voirHistorique}>Historique</button>
-			{#if estModifie(t)}<button onclick={() => restaurerOriginal('textes', id)}>Restaurer l’original</button>{/if}
-			{#if !t.supprimeLe}<button class="danger" onclick={jeter}>Mettre à la corbeille</button>{/if}
-		</div>
-		{#if voirHistorique}
-			<section class="historique">
-				<h3>Versions précédentes</h3>
-				{#each historique as v (v.id)}
-					<div class="rangee version">
-						<span>{dateFr(v.date)} <span class="petit">{titreVersion(v)}</span></span>
-						<span class="espace"></span>
-						<button onclick={() => revenir(v)}>Revenir à cette version</button>
-					</div>
-				{:else}
-					<p class="petit">Ce texte n’a pas encore été modifié.</p>
-				{/each}
-			</section>
-		{/if}
-		<div hidden></div>
 	</main>
 {/if}
 
@@ -287,27 +328,62 @@
 		min-height: 44px;
 	}
 	header {
+		margin: var(--hs-e4) auto var(--hs-e4);
+		max-width: var(--hs-mesure);
+		text-align: center;
+	}
+	.tete {
 		text-align: center;
 		display: grid;
+		grid-template-columns: minmax(0, 1fr);
 		justify-items: center;
 		gap: var(--hs-e3);
-		margin: var(--hs-e6) auto var(--hs-e6);
+		margin: 0 auto var(--hs-e5);
 		max-width: var(--hs-mesure);
 	}
-	header p {
+	.tete p {
 		margin: 0;
 	}
 	h1 {
 		font-size: var(--hs-t3);
+	}
+	.usage summary {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		min-height: 44px;
+	}
+	.usage summary::after {
+		content: '';
+		width: 6px;
+		height: 6px;
+		border-right: 1.5px solid;
+		border-bottom: 1.5px solid;
+		transform: translateY(-2px) rotate(45deg);
+	}
+	.usage[open] summary::after {
+		transform: translateY(2px) rotate(225deg);
 	}
 	.usage {
 		font-size: 1.0625rem;
 	}
 	.marques {
 		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
 		gap: 8px;
 	}
-	header :global(.trait-fleuron) {
+	.tete :global(.a-cote) {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: var(--hs-e2);
+	}
+	/* un titre d'ouvrage long passe à la ligne plutôt que de sortir de la page */
+	.marques .cartouche {
+		white-space: normal;
+	}
+	.tete :global(.trait-fleuron) {
 		margin-top: var(--hs-e3);
 		max-width: 18rem;
 	}
@@ -446,6 +522,13 @@
 		margin-top: var(--hs-e6);
 	}
 
+	/* un très long titre, plus petit au téléphone : l'œuvre reste dans l'écran */
+	@media (max-width: 639px) {
+		h1.long,
+		:global(:root[data-da='grecque'] .hs) .portique h1.long {
+			font-size: 1.25rem;
+		}
+	}
 	@media (min-width: 640px) {
 		h1 {
 			font-size: var(--hs-t4);
@@ -498,9 +581,38 @@
 			pointer-events: none;
 		}
 	}
-	/* le livre ouvert (app.css, `.regard`) : la marge passe sous le texte, une colonne par page */
+	/* le livre ouvert (app.css) : la marge passe sous le texte ; `.regard`, une colonne par page */
 	@media screen and (min-width: 1000px) and (min-height: 560px) {
+		:global(:root:not([data-eglise])) .livre .marge {
+			padding-top: 0;
+		}
 		:global(:root:not([data-eglise])) .regard {
+			/* l'œuvre à gauche, avec son crédit ; à sa droite, la source, l'usage et l'indulgence */
+			.tete.avec {
+				grid-template-columns: 15rem minmax(0, 1fr);
+				grid-template-rows: repeat(3, auto) 1fr;
+				column-gap: var(--hs-e6);
+				max-width: 52rem;
+			}
+			.tete.avec > :global(*) {
+				grid-column: 2;
+			}
+			.tete.avec > :global(.en-grand) {
+				display: contents;
+			}
+			.tete.avec :global(.ouvre) {
+				grid-area: 1 / 1 / 5 / 2;
+				width: 100%;
+				margin-bottom: 0;
+			}
+			.tete.avec :global(.a-cote) {
+				grid-column: 2;
+				align-self: end;
+				margin: 0;
+			}
+			.tete.avec > :global(.trait-fleuron) {
+				grid-column: 1 / -1;
+			}
 			.page {
 				display: block;
 				max-width: none;
