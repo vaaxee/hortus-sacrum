@@ -125,7 +125,7 @@ enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 | `augustin-murano-2` | Saint Augustin, graduel | Maître du graduel de Murano, v. 1420 | [Cleveland Museum of Art, 1954.257](https://clevelandart.org/art/1954.257) | CC0 |
 | `ambroise-goya` | Saint Ambroise | Francisco de Goya, v. 1796-1799 | [Cleveland Museum of Art, 1969.23](https://clevelandart.org/art/1969.23) | CC0 |
 | `gregoire-bologne-2` | Saint Grégoire, livre de chœur | Bologne (?), v. 1300 | [Cleveland Museum of Art, 1924.1010](https://clevelandart.org/art/1924.1010) | CC0 |
-| `louis-gonzague-stern` | La Vierge à l’Enfant apparaissant à saint Louis de Gonzague | Veronica Stern, v. 1750 | [Art Institute of Chicago, 1975.588](https://www.artic.edu/artworks/49439) | domaine public (CC0) |
+| `louis-gonzague-stern-2` | La Vierge à l’Enfant apparaissant à saint Louis de Gonzague (détail) | Veronica Stern, v. 1750 | [Art Institute of Chicago, 1975.588](https://www.artic.edu/artworks/49439) | domaine public (CC0) |
 | `madeleine-vouet` | Sainte Marie-Madeleine | Simon Vouet, v. 1630 | [Cleveland Museum of Art, 1988.108](https://clevelandart.org/art/1988.108) | CC0 |
 | `catherine-saint-sang` | Sainte Catherine | Maître du Saint-Sang, v. 1520 | [Cleveland Museum of Art, 1942.633.1](https://clevelandart.org/art/1942.633.1) | CC0 |
 | `lucie-vergos` | Sainte Lucie | Atelier des Vergós, v. 1500 | [Art Institute of Chicago, 1970.1023](https://www.artic.edu/artworks/35226) | domaine public (CC0) |
@@ -301,7 +301,7 @@ enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 | `bernardin-crivelli` | Saint Bernardin de Sienne, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.195v](https://www.getty.edu/art/collection/object/103S7F) | CC0 |
 | `francois-paule-rubens` | Les miracles de saint François de Paule | Pierre Paul Rubens, v. 1627-1628 | [J. Paul Getty Museum, Los Angeles, 91.PB.50](https://www.getty.edu/art/collection/object/103RJK) | CC0 |
 | `philippe-neri-piazzetta` | La Vierge à l’Enfant apparaît à saint Philippe Neri | Giovanni Battista Piazzetta, v. 1725 | [National Gallery of Art, Washington, 1961.9.82](https://www.nga.gov/collection/art-object-page.46181.html) | CC0 |
-| `francois-xavier-stern` | La Mort de saint François-Xavier | Attribué à Veronica Stern, d’après Gaulli, v. 1750 | [Art Institute of Chicago, 1975.587](https://www.artic.edu/artworks/49436) | domaine public (CC0) |
+| `francois-xavier-stern-2` | La Mort de saint François-Xavier (détail) | Attribué à Veronica Stern, d’après Gaulli, v. 1750 | [Art Institute of Chicago, 1975.587](https://www.artic.edu/artworks/49436) | domaine public (CC0) |
 | `cecile-gentileschi` | Sainte Cécile et un ange | Orazio Gentileschi et Giovanni Lanfranco, v. 1617-1627 | [National Gallery of Art, Washington, 1961.9.73](https://www.nga.gov/collection/art-object-page.46172.html) | CC0 |
 | `lucie-cossa-2` | Sainte Lucie | Francesco del Cossa, v. 1473-1474 | [National Gallery of Art, Washington, 1939.1.228](https://www.nga.gov/collection/art-object-page.369.html) | CC0 |
 | `lucie-zurbaran` | Sainte Lucie | Francisco de Zurbarán, v. 1625-1630 | [National Gallery of Art, Washington, 1943.7.11](https://www.nga.gov/collection/art-object-page.12209.html) | CC0 |
@@ -336,6 +336,34 @@ Chaque figure vient du feuillet qui ouvre ou illustre ce livre dans une Bible ma
 - **David pénitent** : les livres d'heures ouvrent par lui les sept psaumes de la pénitence (*Domine, ne in furore* se lit sous les images
   du Getty 86.ML.571, 86.ML.481 et 83.ML.114).
 - Écartés : Osée et Gomer, Isaïe scié en deux (fol. 118v et 43 de 84.MA.40.2), peu faits pour la prière ; Judith tranchant la tête.
+
+## Pages des prières (26 déc. 2026)
+
+Seize œuvres pour des sujets que beaucoup de prières demandent. Licence lue dans les données publiques de chaque musée, chaque image
+regardée.
+
+| Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
+|---|---|---|---|---|
+| `sauveur-vrelant` | Le Christ Sauveur du monde, livre d’heures | Atelier de Guillaume Vrelant, début des années 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.32](https://www.getty.edu/art/collection/object/105VN1) | CC0 |
+| `sauveur-benissant` | Le Christ bénissant, livre d’heures | Attribué à Guillaume Vrelant, début des années 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.34](https://www.getty.edu/art/collection/object/105VN0) | CC0 |
+| `sauveur-strasbourg` | Le Christ Sauveur du monde, livre d’heures | Strasbourg, enlumineur inconnu, début du XVIe siècle | [J. Paul Getty Museum, Los Angeles, 83.ML.112.59v](https://www.getty.edu/art/collection/object/105VTP) | CC0 |
+| `pitie-strasbourg` | Le Christ de pitié soutenu par les anges, livre d’heures | Strasbourg, enlumineur inconnu, début du XVIe siècle | [J. Paul Getty Museum, Los Angeles, 83.ML.112.83v](https://www.getty.edu/art/collection/object/105VTR) | CC0 |
+| `ange-gardien-fastolf` | L’Ange gardien et un fidèle en prière, livre d’heures | Maître de sir John Fastolf, v. 1430-1440 | [J. Paul Getty Museum, Los Angeles, 84.ML.723.20v](https://www.getty.edu/art/collection/object/105TY5) | CC0 |
+| `therese-rubens` | Sainte Thérèse d’Avila aux pieds du Christ (détail) | Atelier de Rubens, XVIIe siècle | [Metropolitan Museum of Art, New York, 17.190.19](https://www.metmuseum.org/art/collection/search/437542) | CC0 |
+| `pitie-bouts` | Le Christ de douleur montrant ses plaies | Atelier d’Albert Bouts, v. 1525 | [Metropolitan Museum of Art, New York, 32.100.55](https://www.metmuseum.org/art/collection/search/435760) | CC0 |
+| `face-christus` | La Tête du Christ couronné d’épines | Petrus Christus, v. 1445 | [Metropolitan Museum of Art, New York, 60.71.1](https://www.metmuseum.org/art/collection/search/435897) | CC0 |
+| `communion-heures` | La Sainte Communion, livre d’heures | Enlumineur inconnu, v. 1500 | [Metropolitan Museum of Art, New York, 32.100.475g](https://www.metmuseum.org/art/collection/search/467521) | CC0 |
+| `paradis-marmion` | Les Saintes Vierges accueillies par le Christ aux portes du paradis | Simon Marmion, v. 1467-1470 | [Metropolitan Museum of Art, New York, 1975.1.2477](https://www.metmuseum.org/art/collection/search/459582) | CC0 |
+| `catherine-sienne-coeur` | Sainte Catherine de Sienne échange son cœur avec le Christ | Giovanni di Paolo, XVe siècle | [Metropolitan Museum of Art, New York, 1997.117.3](https://www.metmuseum.org/art/collection/search/438022) | CC0 |
+| `catherine-sienne-communion` | La Communion miraculeuse de sainte Catherine de Sienne | Giovanni di Paolo, XVe siècle | [Metropolitan Museum of Art, New York, 32.100.95](https://www.metmuseum.org/art/collection/search/436511) | CC0 |
+| `catherine-sienne-stigmates` | Sainte Catherine de Sienne reçoit les stigmates | Giovanni di Paolo, v. 1447-1465 | [Metropolitan Museum of Art, New York, 1975.1.34](https://www.metmuseum.org/art/collection/search/458974) | CC0 |
+| `catherine-sienne-habit` | Sainte Catherine de Sienne reçoit l’habit de saint Dominique | Giovanni di Paolo, années 1460 | [Cleveland Museum of Art, 1966.2](https://clevelandart.org/art/1966.2) | CC0 |
+| `famille-enriquez` | Le Retour d’Égypte de la Sainte Famille | Nicolás Enríquez, 1773 | [Metropolitan Museum of Art, New York, 2014.174](https://www.metmuseum.org/art/collection/search/635395) | CC0 |
+| `prodigue-murillo` | Le Retour de l’enfant prodigue (détail) | Bartolomé Esteban Murillo, 1667-1670 | [National Gallery of Art, Washington, 1948.12.1](https://www.nga.gov/collection/art-object-page.34956.html) | CC0 |
+
+- **Sainte Thérèse** (Metropolitan, 17.190.19) : le tableau la montre intercédant pour les âmes du purgatoire ; le détail s'arrête au-dessus
+  d'elles.
+- **Saint Louis de Gonzague**, **saint François-Xavier** : recadrés en hauteur, pour les pages de prières.
 
 ## Fonds d'or réservés à la direction grecque (26 déc. 2026)
 

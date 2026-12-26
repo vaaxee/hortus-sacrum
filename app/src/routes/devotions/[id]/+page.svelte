@@ -19,8 +19,11 @@
 	import Case from '#lib/design/Case.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Ouverture from '#lib/design/Ouverture.svelte';
 	import FichePratique from '#lib/FichePratique.svelte';
+	import { oeuvreDePriere, sujetsDeLaDevotion } from '#lib/illustrations.ts';
 	import { vivant } from '#lib/live.ts';
+	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { etat, recommencer, regleEnClair } from '#lib/pratiques.ts';
 	import { basculerFait, marquerFaits } from '#lib/suivi.ts';
 	import { SOURCE_VIDE, type Fait, type Pratique, type Texte } from '#lib/types.ts';
@@ -47,6 +50,15 @@
 
 	let edition = $state(false);
 	let brouillon: Pratique | undefined = $state();
+
+	/** La pratique ouverte à la lecture : ni création, ni modification. */
+	const enLecture = $derived(!!pratique.v && !nouvelle && !(edition && brouillon));
+	const vue = oeuvreDePage(
+		() => aujourdhui,
+		// la première prière décide seulement une fois la bibliothèque lue : l'œuvre ne change pas sous les yeux
+		(d, j) => (pratique.v && $textes.length ? oeuvreDePriere(d, sujetsDeLaDevotion(d, pratique.v, liees[0]), id, j) : null)
+	);
+
 	let erreur = $state('');
 	let aSupprimer = $state(false);
 
@@ -140,137 +152,147 @@
 
 <svelte:head><title>{nouvelle ? 'Ajouter une pratique' : (pratique.v?.titre ?? 'Pratique')} — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree">
-	<a class="retour" href="/devotions"><Icone nom="retour" taille={16} /> Dévotions</a>
-
-	{#if nouvelle || (edition && brouillon)}
-		<div class="tete-page"><h1>{nouvelle ? 'Ajouter une pratique' : 'Modifier'}</h1></div>
-		{#if nouvelle && !brouillon}
-			<p class="petit">De quoi partir ?</p>
-			<div class="rangee">
-				{#each MODELES as [nom, m] (nom)}<button onclick={() => partirDe(m)}>{nom}</button>{/each}
+<main class="page entree" class:livre={enLecture}>
+	<div class="page-gauche">
+		<a class="retour" href="/devotions"><Icone nom="retour" taille={16} /> Dévotions</a>
+		{#if enLecture && pratique.v}
+			{@const p = pratique.v}
+			<div class="tete-page">
+				<h1>{p.titre}</h1>
+				<Ornement nom="fleuron" />
 			</div>
-		{:else if brouillon}
-			<FichePratique bind:pratique={brouillon} />
-			{#if erreur}<p class="erreur" role="alert">{erreur}</p>{/if}
-			<div class="rangee actions">
-				<button class="principal" onclick={sauver}>Enregistrer</button>
-				{#if nouvelle}<a class="bouton" href="/devotions">Annuler</a>{:else}<button onclick={() => (edition = false)}>Annuler</button>{/if}
-			</div>
-			{#if nouvelle}<p class="petit">Cette pratique sera marquée « Ajout personnel ».</p>{/if}
+			<Ouverture oeuvre={vue.oeuvre} sans={vue.sans}>
+				<p class="rangee"><Badge objet={p} /></p>
+				<p class="regle"><span class="pc rub">{TYPES[p.type]}</span><br /><em>{regleEnClair(p.regle)}</em></p>
+				{#if p.notes}<p class="notes">{p.notes}</p>{/if}
+			</Ouverture>
 		{/if}
-	{:else if !pratique.v}
-		<p>Cette pratique est introuvable.</p>
-	{:else}
-		{@const p = pratique.v}
-		<div class="tete-page">
-			<h1>{p.titre}</h1>
-			<p class="rangee"><Badge objet={p} /></p>
-			<p class="regle"><span class="pc rub">{TYPES[p.type]}</span><br /><em>{regleEnClair(p.regle)}</em></p>
-			{#if p.notes}<p class="notes">{p.notes}</p>{/if}
-			<Ornement nom="fleuron" />
-		</div>
-
-		{#if p.supprimeLe}
-			<p class="alerte">
-				Cette pratique est dans la corbeille. <button onclick={() => sortirDeLaCorbeille('pratiques', id)}>La rétablir</button>
-			</p>
-		{/if}
-
-		{#if e?.manquees.length}
-			<div class="alerte epreuve" role="status">
-				<p>
-					<strong>Série interrompue.</strong>
-					{e.manquees.length} jour{e.manquees.length > 1 ? 's' : ''} sans coche : {e.manquees.map((o) => jourCourt(o.date)).join(', ')}.
-				</p>
+	</div>
+	<div class="page-droite">
+		{#if nouvelle || (edition && brouillon)}
+			<div class="tete-page"><h1>{nouvelle ? 'Ajouter une pratique' : 'Modifier'}</h1></div>
+			{#if nouvelle && !brouillon}
+				<p class="petit">De quoi partir ?</p>
 				<div class="rangee">
-					<button class="principal" onclick={reprendre}>Recommencer aujourd’hui</button>
-					<button
-						onclick={() =>
-							marquerFaits(
-								id,
-								e.manquees.map((o) => o.date)
-							)}>Je les avais faits</button
-					>
+					{#each MODELES as [nom, m] (nom)}<button onclick={() => partirDe(m)}>{nom}</button>{/each}
 				</div>
-			</div>
-		{/if}
-
-		{#if e?.phase === 'non_commencee'}
-			<div class="alerte" role="status">
-				<p>
-					<strong>Série ouverte le {jourCourt(e.serie[0].date)}, pas commencée.</strong>
-					Aucun jour n’est coché.
-				</p>
-				<div class="rangee">
-					<button class="principal" onclick={reprendre}>La commencer aujourd’hui</button>
+			{:else if brouillon}
+				<FichePratique bind:pratique={brouillon} />
+				{#if erreur}<p class="erreur" role="alert">{erreur}</p>{/if}
+				<div class="rangee actions">
+					<button class="principal" onclick={sauver}>Enregistrer</button>
+					{#if nouvelle}<a class="bouton" href="/devotions">Annuler</a>{:else}<button onclick={() => (edition = false)}>Annuler</button
+						>{/if}
 				</div>
-			</div>
-		{/if}
-
-		{#if e?.serie.length}
-			<section>
-				<div class="tete-section">
-					<Ornement nom="grecque" />
-					<h2>{e.phase === 'a_venir' ? 'Série à venir' : e.phase === 'non_commencee' ? 'Série ouverte' : 'Série en cours'}</h2>
-					<p class="petit chiffres-alignes">{e.faites} sur {e.serie.length}</p>
-				</div>
-				<ul class="reglee jours">
-					{#each e.serie as o (o.date)}
-						<li class:futur={o.date > aujourdhui} class:auj={o.date === aujourdhui}>
-							<Case
-								libelle="{jourCourt(o.date)}, {o.rang} sur {o.total}"
-								bind:cochee={() => dates.has(o.date), () => basculerFait(id, o.date)}
-							/>
-							<span class="rang pc chiffres-alignes">{o.rang}</span>
-							<span class="date">{jourCourt(o.date)}{o.date === aujourdhui ? ', aujourd’hui' : ''}</span>
-						</li>
-					{/each}
-				</ul>
-			</section>
-		{:else if e?.prochaine}
-			<p class="petit prochain">Prochain jour : {jourCourt(e.prochaine.date)}.</p>
-		{/if}
-
-		{#if liees.length}
-			<section>
-				<div class="tete-section">
-					<Ornement nom="grecque" />
-					<h2>Prières</h2>
-				</div>
-				<ul class="reglee">
-					{#each liees as t (t.id)}
-						<li><a class="priere-liee" href="/prieres/{encodeURIComponent(t.id)}">{t.titre}</a></li>
-					{/each}
-				</ul>
-			</section>
-		{/if}
-
-		{#if p.promesses}
-			<section class="texte">
-				<h3>Promesses</h3>
-				<p>{p.promesses}</p>
-			</section>
-		{/if}
-		{#if p.indulgence}<p class="marge"><span class="cartouche ind">Ind.</span> {p.indulgence}</p>{/if}
-		{#if p.source.ouvrage || p.source.edition}
-			<p class="marge imprime">{[p.source.ouvrage, p.source.edition, p.source.page && `p. ${p.source.page}`].filter(Boolean).join(', ')}</p>
-		{/if}
-
-		<div class="rangee actions">
-			<button class="principal" onclick={modifier}>Modifier</button>
-			<button onclick={copier}>Dupliquer</button>
-			<button onclick={() => enregistrer('pratiques', { ...p, active: !p.active })}>{p.active ? 'Masquer' : 'Afficher'}</button>
-			{#if estModifie(p)}<button onclick={() => restaurerOriginal('pratiques', id)}>Restaurer l’original</button>{/if}
-			{#if !p.supprimeLe}
-				<button class="danger" onclick={jeter}>Mettre à la corbeille</button>
-			{:else if aSupprimer}
-				<button class="danger" onclick={effacer}>Confirmer la suppression</button>
-			{:else}
-				<button class="discret" onclick={() => (aSupprimer = true)}>Supprimer pour de bon</button>
+				{#if nouvelle}<p class="petit">Cette pratique sera marquée « Ajout personnel ».</p>{/if}
 			{/if}
-		</div>
-	{/if}
+		{:else if !pratique.v}
+			<p>Cette pratique est introuvable.</p>
+		{:else}
+			{@const p = pratique.v}
+			{#if p.supprimeLe}
+				<p class="alerte">
+					Cette pratique est dans la corbeille. <button onclick={() => sortirDeLaCorbeille('pratiques', id)}>La rétablir</button>
+				</p>
+			{/if}
+
+			{#if e?.manquees.length}
+				<div class="alerte epreuve" role="status">
+					<p>
+						<strong>Série interrompue.</strong>
+						{e.manquees.length} jour{e.manquees.length > 1 ? 's' : ''} sans coche : {e.manquees.map((o) => jourCourt(o.date)).join(', ')}.
+					</p>
+					<div class="rangee">
+						<button class="principal" onclick={reprendre}>Recommencer aujourd’hui</button>
+						<button
+							onclick={() =>
+								marquerFaits(
+									id,
+									e.manquees.map((o) => o.date)
+								)}>Je les avais faits</button
+						>
+					</div>
+				</div>
+			{/if}
+
+			{#if e?.phase === 'non_commencee'}
+				<div class="alerte" role="status">
+					<p>
+						<strong>Série ouverte le {jourCourt(e.serie[0].date)}, pas commencée.</strong>
+						Aucun jour n’est coché.
+					</p>
+					<div class="rangee">
+						<button class="principal" onclick={reprendre}>La commencer aujourd’hui</button>
+					</div>
+				</div>
+			{/if}
+
+			{#if e?.serie.length}
+				<section>
+					<div class="tete-section">
+						<Ornement nom="grecque" />
+						<h2>{e.phase === 'a_venir' ? 'Série à venir' : e.phase === 'non_commencee' ? 'Série ouverte' : 'Série en cours'}</h2>
+						<p class="petit chiffres-alignes">{e.faites} sur {e.serie.length}</p>
+					</div>
+					<ul class="reglee jours">
+						{#each e.serie as o (o.date)}
+							<li class:futur={o.date > aujourdhui} class:auj={o.date === aujourdhui}>
+								<Case
+									libelle="{jourCourt(o.date)}, {o.rang} sur {o.total}"
+									bind:cochee={() => dates.has(o.date), () => basculerFait(id, o.date)}
+								/>
+								<span class="rang pc chiffres-alignes">{o.rang}</span>
+								<span class="date">{jourCourt(o.date)}{o.date === aujourdhui ? ', aujourd’hui' : ''}</span>
+							</li>
+						{/each}
+					</ul>
+				</section>
+			{:else if e?.prochaine}
+				<p class="petit prochain">Prochain jour : {jourCourt(e.prochaine.date)}.</p>
+			{/if}
+
+			{#if liees.length}
+				<section>
+					<div class="tete-section">
+						<Ornement nom="grecque" />
+						<h2>Prières</h2>
+					</div>
+					<ul class="reglee">
+						{#each liees as t (t.id)}
+							<li><a class="priere-liee" href="/prieres/{encodeURIComponent(t.id)}">{t.titre}</a></li>
+						{/each}
+					</ul>
+				</section>
+			{/if}
+
+			{#if p.promesses}
+				<section class="texte">
+					<h3>Promesses</h3>
+					<p>{p.promesses}</p>
+				</section>
+			{/if}
+			{#if p.indulgence}<p class="marge"><span class="cartouche ind">Ind.</span> {p.indulgence}</p>{/if}
+			{#if p.source.ouvrage || p.source.edition}
+				<p class="marge imprime">
+					{[p.source.ouvrage, p.source.edition, p.source.page && `p. ${p.source.page}`].filter(Boolean).join(', ')}
+				</p>
+			{/if}
+
+			<div class="rangee actions">
+				<button class="principal" onclick={modifier}>Modifier</button>
+				<button onclick={copier}>Dupliquer</button>
+				<button onclick={() => enregistrer('pratiques', { ...p, active: !p.active })}>{p.active ? 'Masquer' : 'Afficher'}</button>
+				{#if estModifie(p)}<button onclick={() => restaurerOriginal('pratiques', id)}>Restaurer l’original</button>{/if}
+				{#if !p.supprimeLe}
+					<button class="danger" onclick={jeter}>Mettre à la corbeille</button>
+				{:else if aSupprimer}
+					<button class="danger" onclick={effacer}>Confirmer la suppression</button>
+				{:else}
+					<button class="discret" onclick={() => (aSupprimer = true)}>Supprimer pour de bon</button>
+				{/if}
+			</div>
+		{/if}
+	</div>
 </main>
 
 <style>

@@ -65,7 +65,7 @@ le musée ne donne pas plus, restent sous 1000 de large (la plus petite, `innoce
 
 **Coins des œuvres rondes, cintrées ou à pignon** (26 déc.) : le fond de la photographie du musée (blanc, gris ou noir), hors du
 panneau, est rendu transparent dans les deux tailles ; il prend la couleur du cadre, le jour, la nuit, en latine et en grecque.
-51 œuvres, nommées une à une par `detourage` dans `illustrations.json` (points de départ, seuil), chacune contrôlée à l'œil ;
+52 œuvres, nommées une à une par `detourage` dans `illustrations.json` (points de départ, seuil), chacune contrôlée à l'œil ;
 rien n'est deviné à la construction. L'œuvre n'est pas touchée, son cadre ancien compris. Derrière elles, pas de teinte d'attente
 (`derriere()`), sauf sur les vantaux de la carte de communion, qui doivent couvrir la carte : la couleur du fond de la page.
 Deux autres avaient une bande blanche au bord : simple recadrage.
@@ -117,12 +117,37 @@ Un épisode est une référence dans la numérotation de Crampon ; les tests vé
 Vulgate : saint Paul. Un recueil ajouté par l'utilisateur suit la clé de ses entrées, sinon le jour.
 Jamais l'œuvre d'Aujourd'hui ; latin en regard : une seule colonne, l'œuvre reste petite.
 
+## Prières (26 déc.)
+
+Demande du 26 déc. : « quand j'ouvre une prière, pam, illustration ». Chaque prière ouverte (`prieres/[id]`) et chaque fiche de
+dévotion (`devotions/[id]`) montre une œuvre de son sujet, avec le composant `Ouverture` des Lectures : à côté de l'en-tête au
+téléphone, sur la page de gauche du livre ouvert à l'ordinateur ; latin en regard : petite, en tête.
+
+`sujetsDeLaPriere()` lit la section `prieres` d'`illustrations.json` ; la première table qui répond l'emporte :
+
+| Table | Ce qu'elle dit |
+|---|---|
+| `propres` | cette prière-là (173 exceptions, choisies à la lecture du texte) |
+| `titres` | le mystère, la fête ou la dévotion que nomme le titre |
+| `adresse`, `saints`, `apres` | le saint à qui la prière s'adresse. Sans image de lui, la Toussaint : jamais un autre saint, ni un homonyme |
+| `suite` | la Vierge, la bonne mort, la pénitence, l'Église… quand le titre ne nomme pas de saint destinataire |
+| `objets` | la dimension « objet » du texte, **seulement relue** : une valeur devinée ne choisit pas d'image |
+| `livres` | l'ouvrage (début de l'identifiant) |
+| — | l'œuvre du jour (prières ajoutées par l'utilisateur, sans sujet reconnu) |
+
+Ce ne sont pas de nouvelles étiquettes : ces tables ne disent que l'image à montrer, et la dimension « objet » reste le classement.
+Les 943 prières livrées ont toutes un sujet ; la liste prière → sujet a été relue en entier. L'œuvre change chaque jour parmi celles du
+sujet, avec un décalage par prière ; jamais celle d'Aujourd'hui, toujours en hauteur ; en grec, d'abord les fonds d'or.
+
+Sans œuvre : les listes (Prières, Dévotions), les pages d'outil (réglages, import, édition, impression, historique, programme, fêtes) et
+la roue, dont la rosace est déjà l'image. Une fiche en cours de modification n'en a pas non plus.
+
 ## Hors ligne
 
 Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent
 (4 s), le service worker donne la petite à la place. Ce qui suit vaut pour les petites.
 
-26 Mo (18 communes, 7,6 de fonds d'or réservés au grec), hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
+27 Mo (19 communes, 7,6 de fonds d'or réservés au grec), hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
 refaite doit donc **changer de nom** (`id`, suffixe `-2`, à la même place dans la liste pour ne pas changer la rotation), sinon les appareils gardent l'ancienne. Celles qui ne sont plus livrées sont effacées
 de l'appareil au téléchargement suivant.
 

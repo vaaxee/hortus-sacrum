@@ -1126,6 +1126,25 @@
 		],
 		"prog:sainte-famille": [
 			"famille"
+		],
+		"prog:fleche-d-or": [
+			"face"
+		],
+		"prog:saint-nom-de-jesus": [
+			"sauveur",
+			"circoncision"
+		],
+		"prog:triple-couronne": [
+			"sacre-coeur"
+		],
+		"prog:salut-plaies": [
+			"crucifixion"
+		],
+		"prog:cinq-dimanches-berchmans": [
+			"toussaint"
+		],
+		"prog:dix-dimanches-stanislas": [
+			"toussaint"
 		]
 	},
 	"heures": {
@@ -2568,6 +2587,1437 @@
 			"examen": [
 				"david-penitent",
 				"sainte-marie-madeleine"
+			]
+		}
+	},
+	"prieres": {
+		"description": "Page d'une prière (prieres/[id]) : la première table qui répond l'emporte. `propres` : cette prière-là ; `titres` : ce que dit son titre (sans accents ni majuscules) ; `saints` : le saint à qui elle s'adresse ; `objets` : la dimension « objet », quand elle est relue ; `livres` : début de l'identifiant ; sinon l'œuvre du jour.",
+		"propres": {
+			"jardin:devoir-envers-la-famille": [
+				"famille"
+			],
+			"thesaurisons:jesus-marie-bon-joseph-benissez-nous": [
+				"famille"
+			],
+			"jardin:priere-de-la-milice-angelique": [
+				"saint-thomas-aquin"
+			],
+			"troisconfreries:priere-quotidienne-milice-angelique": [
+				"saint-thomas-aquin"
+			],
+			"jardin:priere-pour-demander-la-sagesse": [
+				"salomon"
+			],
+			"jardin:priere-du-cardinal-mercier": [
+				"annonciation"
+			],
+			"jardin:offrandes-de-la-garde-d-honneur": [
+				"sacre-coeur"
+			],
+			"ndchemin1920:priere-promesses-sacre-coeur": [
+				"sacre-coeur"
+			],
+			"sylvain1873:litanies-de-l-humilite": [
+				"sacre-coeur"
+			],
+			"thesaurisons:jac-85": [
+				"sacre-coeur"
+			],
+			"paroissien:acte-de-charite": [
+				"sacre-coeur"
+			],
+			"jardin:les-quinze-oraisons-de-sainte-brigitte": [
+				"crucifixion"
+			],
+			"gertrude:salut-membres-de-jesus": [
+				"crucifixion"
+			],
+			"gertrude:soupirs-ame-compatissante": [
+				"crucifixion"
+			],
+			"mechtilde1921:offrande-du-fils-pour-ses-peches": [
+				"crucifixion"
+			],
+			"thesaurisons:jac-12": [
+				"crucifixion"
+			],
+			"thesaurisons:jac-71": [
+				"crucifixion"
+			],
+			"thesaurisons:jac-70": [
+				"crucifixion"
+			],
+			"thesaurisons:jac-38": [
+				"crucifixion"
+			],
+			"alcantara1867:offrande-en-holocauste": [
+				"crucifixion"
+			],
+			"alcantara1867:prieres-pour-le-pardon": [
+				"crucifixion"
+			],
+			"anselme1848:meditation-12-mystere-de-la-redemption": [
+				"crucifixion"
+			],
+			"anselme1848:t2-meditation-43-croix-vierge-bon-larron": [
+				"crucifixion"
+			],
+			"anselme1848:t2-meditation-27-pretre-et-la-croix": [
+				"crucifixion"
+			],
+			"liguori1841:jesus-souffrant-dimanche": [
+				"crucifixion"
+			],
+			"olier1856:esprit-de-sacrifice": [
+				"crucifixion"
+			],
+			"jardin:la-fleche-d-or": [
+				"face"
+			],
+			"janvier:fleche-d-or": [
+				"face"
+			],
+			"jardin:cinq-dimanches-des-stigmates-de-saint-francois": [
+				"saint-francois"
+			],
+			"jardin:premier-mercredi-du-mois": [
+				"joseph"
+			],
+			"lefebvre1870:ave-joseph": [
+				"joseph"
+			],
+			"precieuxsang1890:litanies-de-jesus-agonisant": [
+				"agonie"
+			],
+			"alcantara1867:resignation": [
+				"agonie"
+			],
+			"paroissien:priere-du-soir": [
+				"agonie"
+			],
+			"montfort:preparation-consecration": [
+				"vierge"
+			],
+			"gautier1897:prieres-du-matin": [
+				"vierge"
+			],
+			"gautier1897:autres-prieres-du-matin": [
+				"vierge"
+			],
+			"gautier1897:prieres-du-soir": [
+				"vierge"
+			],
+			"liberprecum1857:gualbert-augustin-saints": [
+				"vierge"
+			],
+			"thesaurisons:jac-132": [
+				"vierge"
+			],
+			"paroissien:priere-du-matin": [
+				"sauveur",
+				"majeste"
+			],
+			"paroissien:acte-d-esperance": [
+				"sauveur",
+				"majeste"
+			],
+			"eudes1905:autre-elevation-sanctifier-actions": [
+				"sauveur",
+				"majeste"
+			],
+			"eudes1905:elevation-pour-le-matin": [
+				"sauveur",
+				"majeste"
+			],
+			"liberprecum1857:gualbert": [
+				"sauveur",
+				"majeste"
+			],
+			"paroissien:acte-de-foi": [
+				"trinite"
+			],
+			"olier1856:avant-la-conversation": [
+				"trinite"
+			],
+			"gueranger:laudate-dominum": [
+				"david"
+			],
+			"mechtilde1921:trois-laudate-dominum": [
+				"david"
+			],
+			"liberprecum1857:usu-psalmorum": [
+				"david"
+			],
+			"liberprecum1857:usu-psalmorum-2": [
+				"david"
+			],
+			"liberprecum1857:officia-per-ferias": [
+				"david"
+			],
+			"beringer:don-crainte": [
+				"douleurs"
+			],
+			"beringer:don-piete": [
+				"douleurs"
+			],
+			"beringer:don-science": [
+				"douleurs"
+			],
+			"beringer:don-force": [
+				"douleurs"
+			],
+			"beringer:don-conseil": [
+				"douleurs"
+			],
+			"beringer:don-intelligence": [
+				"douleurs"
+			],
+			"beringer:don-sagesse": [
+				"douleurs"
+			],
+			"ench1952:repandez-vos-benedictions": [
+				"purgatoire"
+			],
+			"lefebvre1870:priere-pour-les-associes-decedes": [
+				"purgatoire"
+			],
+			"castelbranco1943:o-mon-jesus-fatima": [
+				"sauveur"
+			],
+			"fsspx:o-mon-jesus-fatima": [
+				"sauveur"
+			],
+			"alacoque1876:oraison-a-jesus-medecin": [
+				"sauveur"
+			],
+			"thesaurisons:jac-14": [
+				"sauveur"
+			],
+			"thesaurisons:jaculatoires-classees": [
+				"sauveur"
+			],
+			"thesaurisons:jac-44": [
+				"sauveur"
+			],
+			"thesaurisons:jac-33": [
+				"sauveur"
+			],
+			"thesaurisons:jac-35": [
+				"sauveur"
+			],
+			"thesaurisons:jac-37": [
+				"sauveur"
+			],
+			"thesaurisons:jac-57": [
+				"sauveur"
+			],
+			"thesaurisons:jac-39": [
+				"sauveur"
+			],
+			"thesaurisons:jac-215": [
+				"sauveur"
+			],
+			"thesaurisons:jac-491": [
+				"dormition",
+				"crucifixion"
+			],
+			"alcantara1867:testament-de-l-ame": [
+				"dormition",
+				"crucifixion"
+			],
+			"eudes1906:malades-et-moribonds": [
+				"dormition",
+				"crucifixion"
+			],
+			"thesaurisons:ange-de-dieu": [
+				"ange-gardien",
+				"saint-raphael"
+			],
+			"tournai1893:sainte-marie-saint-joseph-tous-les-saints": [
+				"toussaint"
+			],
+			"malines1871:sainte-marie-saint-joseph-ames-trepassees": [
+				"toussaint"
+			],
+			"gertrude:a-un-confesseur": [
+				"toussaint"
+			],
+			"gertrude:saint-du-jour": [
+				"toussaint"
+			],
+			"liberprecum1857:libellus-precum": [
+				"toussaint"
+			],
+			"anselme1848:t2-meditation-36-a-dieu-et-a-tous-les-saints": [
+				"toussaint"
+			],
+			"gertrude:a-une-vierge": [
+				"paradis",
+				"toussaint"
+			],
+			"gertrude:a-une-vierge-et-martyre": [
+				"paradis",
+				"toussaint"
+			],
+			"anselme1848:meditation-18-bienfaits-futurs": [
+				"paradis",
+				"toussaint"
+			],
+			"anselme1848:t2-meditation-19-desir-du-ciel": [
+				"paradis",
+				"toussaint"
+			],
+			"gertrude:hostie-divine": [
+				"eucharistie",
+				"communion",
+				"cene"
+			],
+			"ndchemin1920:amende-honorable-jesus-present": [
+				"eucharistie",
+				"communion",
+				"cene"
+			],
+			"anselme1848:t2-meditation-30-pardon-avant-la-messe": [
+				"eucharistie",
+				"communion",
+				"cene"
+			],
+			"anselme1848:t2-meditation-34-adoration-avant-la-communion": [
+				"eucharistie",
+				"communion",
+				"cene"
+			],
+			"anselme1848:t2-meditation-35-acte-de-foi-avant-la-communion": [
+				"eucharistie",
+				"communion",
+				"cene"
+			],
+			"liberprecum1857:quarta-praeparatio": [
+				"eucharistie",
+				"cene"
+			],
+			"liberprecum1857:quinta-praeparatio": [
+				"eucharistie",
+				"cene"
+			],
+			"anselme1848:t2-meditation-25-dignite-du-sacerdoce": [
+				"eucharistie",
+				"cene"
+			],
+			"anselme1848:t2-meditation-28-indignite-du-pretre": [
+				"eucharistie",
+				"cene"
+			],
+			"anselme1848:t2-meditation-29-pretre-souverain": [
+				"eucharistie",
+				"cene"
+			],
+			"anselme1848:t2-meditation-31-pretre-invoque-la-clemence": [
+				"eucharistie",
+				"cene"
+			],
+			"anselme1848:t2-meditation-32-contrition-du-pretre": [
+				"eucharistie",
+				"cene"
+			],
+			"anselme1848:t2-meditation-33-priere-avant-le-sacrifice": [
+				"eucharistie",
+				"cene"
+			],
+			"liguori:meditations-avent": [
+				"annonciation",
+				"visitation"
+			],
+			"liguori:meditations-noel-epiphanie": [
+				"nativite",
+				"mages"
+			],
+			"hammer1909:neuvaine-chacun-des-auxiliaires": [
+				"auxiliaires"
+			],
+			"hammer1909:neuvaine-quatorze-auxiliaires": [
+				"auxiliaires"
+			],
+			"liberprecum1857:augustin": [
+				"saint-augustin"
+			],
+			"liberprecum1857:oratio-augustini-liturgia": [
+				"saint-augustin"
+			],
+			"liberprecum1857:elevations-augustin-1": [
+				"saint-augustin"
+			],
+			"liberprecum1857:elevations-augustin-2": [
+				"saint-augustin"
+			],
+			"liberprecum1857:elevations-augustin-3": [
+				"saint-augustin"
+			],
+			"liberprecum1857:elevations-augustin-4": [
+				"saint-augustin"
+			],
+			"liberprecum1857:ambroise-secunda-precatio": [
+				"saint-ambroise"
+			],
+			"liberprecum1857:bernard-pro-anima-1": [
+				"saint-bernard"
+			],
+			"liberprecum1857:bernard-pro-anima-2": [
+				"saint-bernard"
+			],
+			"catherine1892:priere-05-rome-18-fevrier-1379": [
+				"sainte-catherine-sienne"
+			],
+			"catherine1892:priere-23-conversion-saint-paul-1377": [
+				"sainte-catherine-sienne"
+			],
+			"augustin1664:manuel-15-souffrir-pour-arriver-a-jesus-christ": [
+				"portement"
+			],
+			"liguori1841:jesus-souffrant-vendredi": [
+				"portement"
+			],
+			"augustin1664:manuel-12-13-verbe-incarne-joye-et-esperance": [
+				"nativite"
+			],
+			"liguori1841:saint-joseph-1-bethleem": [
+				"nativite"
+			],
+			"anselme1848:meditation-13-jesus-christ-dans-son-humanite": [
+				"nativite"
+			],
+			"liguori1841:saint-joseph-2-egypte": [
+				"fuite"
+			],
+			"liguori1841:saint-joseph-3-perte-de-jesus": [
+				"recouvrement"
+			],
+			"olier1856:avant-l-etude": [
+				"recouvrement"
+			],
+			"olier1856:etude-exercice-court": [
+				"recouvrement"
+			],
+			"liguori1841:saint-joseph-4-compagnie-de-jesus": [
+				"famille",
+				"joseph"
+			],
+			"liguori1841:saint-joseph-5-amour-pour-marie": [
+				"famille",
+				"joseph"
+			],
+			"olier1856:pendant-le-travail": [
+				"famille",
+				"joseph"
+			],
+			"liguori1841:jesus-souffrant-mardi": [
+				"arrestation"
+			],
+			"liguori1841:therese-1": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-6": [
+				"sainte-therese"
+			],
+			"eudes1905:elevation-et-oraison-saint-jean": [
+				"saint-jean"
+			],
+			"anselme1848:t2-meditation-68-a-saint-jean-double-amour": [
+				"saint-jean"
+			],
+			"alacoque1876:autre-oraison-prodigue": [
+				"prodigue"
+			],
+			"anselme1848:meditation-08-ame-penitente-au-pere": [
+				"prodigue"
+			],
+			"anselme1848:meditation-06-contre-le-desespoir": [
+				"prodigue"
+			],
+			"anselme1848:t2-meditation-06-ne-jamais-desesperer": [
+				"prodigue"
+			],
+			"anselme1848:meditation-03-ame-coupable-pleure-son-innocence": [
+				"david-penitent",
+				"sainte-marie-madeleine",
+				"prodigue"
+			],
+			"anselme1848:meditation-14-triomphe-de-jesus-christ": [
+				"resurrection",
+				"ascension"
+			],
+			"anselme1848:t2-meditation-38-triomphe-du-sauveur": [
+				"resurrection",
+				"ascension"
+			],
+			"olier1856:reveil-mysteres-de-jesus": [
+				"resurrection"
+			],
+			"olier1856:retour-a-la-sante": [
+				"resurrection"
+			],
+			"anselme1848:t2-meditation-56-fete-de-la-nativite-de-marie": [
+				"naissance-vierge"
+			],
+			"olier1856:avant-le-repas": [
+				"cene"
+			],
+			"olier1856:pendant-le-repas": [
+				"cene"
+			],
+			"olier1856:apres-le-repas": [
+				"cene"
+			],
+			"olier1856:aupres-du-feu": [
+				"pentecote"
+			],
+			"olier1856:aupres-du-feu-2": [
+				"pentecote"
+			],
+			"olier1856:pendant-la-maladie": [
+				"epines",
+				"flagellation"
+			],
+			"olier1856:pendant-la-maladie-2": [
+				"epines",
+				"flagellation"
+			],
+			"olier1856:beautes-de-la-campagne": [
+				"creation"
+			],
+			"olier1856:en-voyant-le-soleil": [
+				"creation"
+			],
+			"olier1856:en-voyant-le-soleil-2": [
+				"creation"
+			],
+			"olier1856:terre-herbes-fleurs-et-fruits": [
+				"creation"
+			],
+			"olier1856:en-entendant-chanter-les-oiseaux": [
+				"creation"
+			],
+			"olier1856:en-voiture": [
+				"majeste"
+			],
+			"olier1856:en-s-habillant": [
+				"majeste"
+			],
+			"anselme1848:t2-meditation-53-vierge-et-saint-jean": [
+				"vierge"
+			],
+			"gautier1897:mai-04": [
+				"vierge"
+			],
+			"gautier1897:mai-05": [
+				"vierge"
+			],
+			"gautier1897:mai-30-31": [
+				"vierge"
+			],
+			"gautier1897:prieres-pendant-la-messe": [
+				"vierge"
+			],
+			"gautier1897:vie-vie-chretienne": [
+				"vierge"
+			],
+			"precieuxsang1890:amende-honorable-adorateurs": [
+				"precieux-sang"
+			],
+			"liguori1841:jesus-souffrant-samedi": [
+				"crucifixion"
+			],
+			"liguori1841:therese-petite-couronne": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-2": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-3": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-4": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-5": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-7": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-8": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-9": [
+				"sainte-therese"
+			],
+			"liguori1841:therese-fete": [
+				"sainte-therese"
+			]
+		},
+		"titres": [
+			{
+				"titre": "mardis de saint antoine",
+				"sujets": [
+					"saint-antoine-padoue"
+				]
+			},
+			{
+				"titre": "(douleurs?|allegresses|joies).*saint joseph|saint joseph.*(douleurs?|allegresses)",
+				"sujets": [
+					"joseph"
+				]
+			},
+			{
+				"titre": "jesus,? marie,? (et )?joseph|sainte famille",
+				"sujets": [
+					"famille"
+				]
+			},
+			{
+				"titre": "chapelet des sept douleurs|(sept|sainte|sainte vierge.*|notre-dame des) douleurs|(vendredis des|\\bdes|\\bmere (de|des)) douleurs|mere de douleur|coeur (afflige|douloureux|transperce)|au pied de la croix|stabat",
+				"sujets": [
+					"douleurs"
+				]
+			},
+			{
+				"titre": "chemin de (la )?croix|via crucis|\\bstations\\b",
+				"sujets": [
+					"portement",
+					"crucifixion"
+				]
+			},
+			{
+				"titre": "sainte face",
+				"sujets": [
+					"face"
+				]
+			},
+			{
+				"titre": "precieux sang",
+				"sujets": [
+					"precieux-sang"
+				]
+			},
+			{
+				"titre": "purgatoire|defunts?|trepasse|pour les morts|chapelet des morts|acte heroique|de profundis",
+				"sujets": [
+					"purgatoire"
+				]
+			},
+			{
+				"titre": "perpetuel secours",
+				"sujets": [
+					"vierge"
+				]
+			},
+			{
+				"titre": "(tres )?(saint|sacre|immacule) et (immacule )?coeur de marie|coeur (immacule|tres[- ]pur|de marie|de la)|immacule coeur",
+				"sujets": [
+					"vierge"
+				]
+			},
+			{
+				"titre": "heure sainte",
+				"sujets": [
+					"agonie"
+				]
+			},
+			{
+				"titre": "premiers? vendredis?",
+				"sujets": [
+					"sacre-coeur"
+				]
+			},
+			{
+				"titre": "premiers? samedis?",
+				"sujets": [
+					"vierge"
+				]
+			},
+			{
+				"titre": "sacre[- ]coeur|coeur (sacre )?de (notre-seigneur|jesus)|divin coeur|coeur (agonisant|eucharistique)|coeur sacre|sacres coeurs",
+				"sujets": [
+					"sacre-coeur"
+				]
+			},
+			{
+				"titre": "sainte messe|entendre la messe|(avant|pendant|apres) la messe|a la messe|l'elevation(?! de)|offertoire|agnus dei",
+				"sujets": [
+					"eucharistie",
+					"cene"
+				]
+			},
+			{
+				"titre": "heure d'adoration|sacrement de l'autel|saint[- ]sacrement|communion|eucharisti|table sainte|adoro te|o salutaris|lauda sion|pange lingua|corps du christ|anima christi|ame de jesus-christ",
+				"sujets": [
+					"eucharistie",
+					"communion",
+					"cene"
+				]
+			},
+			{
+				"titre": "rosaire",
+				"sujets": [
+					"rosaire",
+					"vierge"
+				]
+			},
+			{
+				"titre": "immaculee[- ]conception|medaille miraculeuse|conception (immaculee|de la)|concue sans peche",
+				"sujets": [
+					"immaculee"
+				]
+			},
+			{
+				"titre": "annonciation|angelus|incarnation|servante du seigneur",
+				"sujets": [
+					"annonciation"
+				]
+			},
+			{
+				"titre": "assomption",
+				"sujets": [
+					"assomption"
+				]
+			},
+			{
+				"titre": "(nativite|naissance) de (la|marie|notre dame)",
+				"sujets": [
+					"naissance-vierge"
+				]
+			},
+			{
+				"titre": "presentation de (la|marie)",
+				"sujets": [
+					"presentation-vierge"
+				]
+			},
+			{
+				"titre": "purification|presentation de (jesus|notre)|chandeleur",
+				"sujets": [
+					"presentation"
+				]
+			},
+			{
+				"titre": "visitation|magnificat",
+				"sujets": [
+					"visitation"
+				]
+			},
+			{
+				"titre": "trinite|te deum|symbole de saint athanase|quicumque",
+				"sujets": [
+					"trinite"
+				]
+			},
+			{
+				"titre": "epiphanie|\\bmages\\b",
+				"sujets": [
+					"mages"
+				]
+			},
+			{
+				"titre": "noel|nativite|naissance de (jesus|notre)|a l'enfant jesus|creche|\\benfance",
+				"sujets": [
+					"nativite"
+				]
+			},
+			{
+				"titre": "circoncision",
+				"sujets": [
+					"circoncision"
+				]
+			},
+			{
+				"titre": "nom de dieu|nom du seigneur",
+				"sujets": [
+					"majeste",
+					"trinite"
+				]
+			},
+			{
+				"titre": "nom de jesus|saint nom",
+				"sujets": [
+					"sauveur",
+					"circoncision"
+				]
+			},
+			{
+				"titre": "resurrection|paques|regina caeli|regina coeli",
+				"sujets": [
+					"resurrection"
+				]
+			},
+			{
+				"titre": "ascension",
+				"sujets": [
+					"ascension"
+				]
+			},
+			{
+				"titre": "saint[- ]esprit|esprit[- ]saint|pentecote|veni creator|veni sancte",
+				"sujets": [
+					"pentecote"
+				]
+			},
+			{
+				"titre": "agonie de (jesus|notre)|jardin des oli",
+				"sujets": [
+					"agonie"
+				]
+			},
+			{
+				"titre": "flagellation",
+				"sujets": [
+					"flagellation"
+				]
+			},
+			{
+				"titre": "couronnement d'epines|epines",
+				"sujets": [
+					"epines"
+				]
+			},
+			{
+				"titre": "portement|porte sa croix",
+				"sujets": [
+					"portement"
+				]
+			},
+			{
+				"titre": "jesus souffrant|souffrances de jesus",
+				"sujets": [
+					"epines",
+					"portement",
+					"crucifixion"
+				]
+			},
+			{
+				"titre": "crucifi|cinq plaies|saintes plaies|\\bplaies?\\b|passion|sur la croix|sept paroles|jesus en croix",
+				"sujets": [
+					"crucifixion"
+				]
+			},
+			{
+				"titre": "anges? gardiens?|bon ange",
+				"sujets": [
+					"ange-gardien",
+					"saint-raphael"
+				]
+			},
+			{
+				"titre": "saint michel",
+				"sujets": [
+					"saint-michel"
+				]
+			},
+			{
+				"titre": "saint gabriel(?! (de|l))",
+				"sujets": [
+					"annonciation"
+				]
+			},
+			{
+				"titre": "saint raphael",
+				"sujets": [
+					"saint-raphael"
+				]
+			},
+			{
+				"titre": "saints anges|\\banges\\b",
+				"sujets": [
+					"anges"
+				]
+			},
+			{
+				"titre": "saint joseph(?! calasanz| de cup)",
+				"sujets": [
+					"joseph"
+				]
+			}
+		],
+		"adresse": "(?:^(?:les? )?(?:[a-z]+ )?(?:litanies?|dimanches|mardis|vendredis|chapelet|triduum|octave|neuvaine|couronne|mois|cordon)(?: des stigmates)? de |(?:^|.*\\b)(?<!attribuee?s? )(?:a|au|aux|honneur d[eu]|fete de|invoquer) )(?:l'|la |le |seraphique )?(?:apotre |pere )?(?:tres |glorieuse? |bienheureuse? )*(?:saint|sainte|saints|s\\.|ste) (?!vierge|marie\\b(?! mag?d)|croix|mere|messe|communion|table|autel|eglise|coeur|siege)",
+		"apres": "$| ?[,.:;(!?]| (?:et|apotre|abbe|martyr|martyre|premier|eveque|pape|docteur|diacre|pour|pendant|dans|avant|apres|mere|patron|patronne)\\b",
+		"saints": [
+			{
+				"nom": "jean baptiste",
+				"sujets": [
+					"saint-jean-baptiste"
+				]
+			},
+			{
+				"nom": "jean(?: l'evangeliste)?",
+				"sujets": [
+					"saint-jean"
+				]
+			},
+			{
+				"nom": "pierre",
+				"sujets": [
+					"saint-pierre"
+				]
+			},
+			{
+				"nom": "paul",
+				"sujets": [
+					"saint-paul"
+				]
+			},
+			{
+				"nom": "andre",
+				"sujets": [
+					"saint-andre"
+				]
+			},
+			{
+				"nom": "jacques le mineur",
+				"sujets": [
+					"saint-jacques-mineur"
+				]
+			},
+			{
+				"nom": "jacques(?: le majeur)?",
+				"sujets": [
+					"saint-jacques"
+				]
+			},
+			{
+				"nom": "thomas apotre",
+				"sujets": [
+					"saint-thomas"
+				]
+			},
+			{
+				"nom": "simon|jude",
+				"sujets": [
+					"saints-simon-jude"
+				]
+			},
+			{
+				"nom": "matthieu",
+				"sujets": [
+					"saint-matthieu"
+				]
+			},
+			{
+				"nom": "luc",
+				"sujets": [
+					"saint-luc"
+				]
+			},
+			{
+				"nom": "marc",
+				"sujets": [
+					"saint-marc"
+				]
+			},
+			{
+				"nom": "etienne",
+				"sujets": [
+					"saint-etienne"
+				]
+			},
+			{
+				"nom": "laurent",
+				"sujets": [
+					"saint-laurent"
+				]
+			},
+			{
+				"nom": "martin(?: de tours)?",
+				"sujets": [
+					"saint-martin"
+				]
+			},
+			{
+				"nom": "nicolas(?: de (?:myre|bari))?",
+				"sujets": [
+					"saint-nicolas"
+				]
+			},
+			{
+				"nom": "benoit(?: de nursie)?",
+				"sujets": [
+					"saint-benoit"
+				]
+			},
+			{
+				"nom": "bernard(?: de clairvaux)?",
+				"sujets": [
+					"saint-bernard"
+				]
+			},
+			{
+				"nom": "bernardin(?: de sienne)?",
+				"sujets": [
+					"saint-bernardin"
+				]
+			},
+			{
+				"nom": "thomas d'aquin",
+				"sujets": [
+					"saint-thomas-aquin"
+				]
+			},
+			{
+				"nom": "francois(?: d'assise)?",
+				"sujets": [
+					"saint-francois"
+				]
+			},
+			{
+				"nom": "francois xavier",
+				"sujets": [
+					"saint-francois-xavier"
+				]
+			},
+			{
+				"nom": "francois de paule",
+				"sujets": [
+					"saint-francois-paule"
+				]
+			},
+			{
+				"nom": "claire(?: d'assise)?",
+				"sujets": [
+					"sainte-claire"
+				]
+			},
+			{
+				"nom": "dominique(?: de guzman)?",
+				"sujets": [
+					"saint-dominique"
+				]
+			},
+			{
+				"nom": "antoine de padoue",
+				"sujets": [
+					"saint-antoine-padoue"
+				]
+			},
+			{
+				"nom": "philippe (?:de )?neri",
+				"sujets": [
+					"saint-philippe-neri"
+				]
+			},
+			{
+				"nom": "augustin(?: d'hippone)?",
+				"sujets": [
+					"saint-augustin"
+				]
+			},
+			{
+				"nom": "jerome",
+				"sujets": [
+					"saint-jerome"
+				]
+			},
+			{
+				"nom": "ambroise(?: de milan)?",
+				"sujets": [
+					"saint-ambroise"
+				]
+			},
+			{
+				"nom": "gregoire(?: le grand)?",
+				"sujets": [
+					"saint-gregoire"
+				]
+			},
+			{
+				"nom": "louis de gonzague",
+				"sujets": [
+					"saint-louis-gonzague"
+				]
+			},
+			{
+				"nom": "anne",
+				"sujets": [
+					"anne"
+				]
+			},
+			{
+				"nom": "joachim",
+				"sujets": [
+					"joachim"
+				]
+			},
+			{
+				"nom": "catherine de sienne",
+				"sujets": [
+					"sainte-catherine-sienne"
+				]
+			},
+			{
+				"nom": "catherine d'alexandrie",
+				"sujets": [
+					"sainte-catherine"
+				]
+			},
+			{
+				"nom": "therese (?:d'avila|de jesus)",
+				"sujets": [
+					"sainte-therese"
+				]
+			},
+			{
+				"nom": "lucie",
+				"sujets": [
+					"sainte-lucie"
+				]
+			},
+			{
+				"nom": "agathe",
+				"sujets": [
+					"sainte-agathe"
+				]
+			},
+			{
+				"nom": "(?:marie )?mag?deleine",
+				"sujets": [
+					"sainte-marie-madeleine"
+				]
+			},
+			{
+				"nom": "georges",
+				"sujets": [
+					"saint-georges"
+				]
+			},
+			{
+				"nom": "blaise",
+				"sujets": [
+					"saint-blaise"
+				]
+			},
+			{
+				"nom": "sebastien",
+				"sujets": [
+					"saint-sebastien"
+				]
+			}
+		],
+		"suite": [
+			{
+				"titre": "sainte[- ]vierge|tres[- ]sainte mere|(a|de|en) (la )?marie(?![- ]madeleine|[- ]marg)\\b|^marie\\b|o marie|notre[- ]dame|ave maria|je vous salue,? marie|alma redemptoris|regina|inviolata|\\bma mere\\b|mere de la misericorde|salve regina|souvenez-vous|memorare|sub tuum|ave maris|mere de dieu|reine d|vierge marie|\\bvierge\\b",
+				"sujets": [
+					"vierge"
+				]
+			},
+			{
+				"titre": "bonne mort|agonisants?|mourir|moribond|heure de la mort|derniere heure",
+				"sujets": [
+					"dormition",
+					"crucifixion"
+				]
+			},
+			{
+				"titre": "\\bjugement",
+				"sujets": [
+					"jugement"
+				]
+			},
+			{
+				"titre": "enfant prodigue",
+				"sujets": [
+					"prodigue"
+				]
+			},
+			{
+				"titre": "contrition|penitence|penitent|confession|confiteor|\\bpeches?\\b|pecheurs?|miserere|psaumes? penitentia|examen|repentir",
+				"sujets": [
+					"david-penitent",
+					"sainte-marie-madeleine",
+					"prodigue"
+				]
+			},
+			{
+				"titre": "tous les saints|toussaint|martyr|litanies des saints",
+				"sujets": [
+					"toussaint"
+				]
+			},
+			{
+				"titre": "pape|souverain pontife|\\beglise\\b",
+				"sujets": [
+					"saint-pierre"
+				]
+			},
+			{
+				"titre": "christ[- ]roi|majeste|royaute",
+				"sujets": [
+					"majeste"
+				]
+			},
+			{
+				"titre": "\\bcroix\\b",
+				"sujets": [
+					"crucifixion"
+				]
+			},
+			{
+				"titre": "\\bciel\\b|paradis",
+				"sujets": [
+					"paradis",
+					"toussaint"
+				]
+			}
+		],
+		"objets": [
+			{
+				"objets": [
+					"sainte-face"
+				],
+				"sujets": [
+					"face"
+				]
+			},
+			{
+				"objets": [
+					"precieux-sang"
+				],
+				"sujets": [
+					"precieux-sang"
+				]
+			},
+			{
+				"objets": [
+					"passion",
+					"sainte-vierge"
+				],
+				"sujets": [
+					"douleurs"
+				]
+			},
+			{
+				"objets": [
+					"passion"
+				],
+				"sujets": [
+					"crucifixion"
+				]
+			},
+			{
+				"objets": [
+					"ames-du-purgatoire",
+					"sacre-coeur"
+				],
+				"sujets": [
+					"sacre-coeur"
+				]
+			},
+			{
+				"objets": [
+					"ames-du-purgatoire"
+				],
+				"sujets": [
+					"purgatoire"
+				]
+			},
+			{
+				"objets": [
+					"eucharistie"
+				],
+				"sujets": [
+					"eucharistie",
+					"communion"
+				]
+			},
+			{
+				"objets": [
+					"sacre-coeur"
+				],
+				"sujets": [
+					"sacre-coeur"
+				]
+			},
+			{
+				"objets": [
+					"coeur-immacule"
+				],
+				"sujets": [
+					"vierge"
+				]
+			},
+			{
+				"objets": [
+					"saint-joseph"
+				],
+				"sujets": [
+					"joseph"
+				]
+			},
+			{
+				"objets": [
+					"saint-esprit"
+				],
+				"sujets": [
+					"pentecote"
+				]
+			},
+			{
+				"objets": [
+					"anges"
+				],
+				"sujets": [
+					"anges"
+				]
+			},
+			{
+				"objets": [
+					"trinite"
+				],
+				"sujets": [
+					"trinite"
+				]
+			},
+			{
+				"objets": [
+					"jesus-christ"
+				],
+				"sujets": [
+					"sauveur",
+					"majeste"
+				]
+			},
+			{
+				"objets": [
+					"sainte-vierge"
+				],
+				"sujets": [
+					"vierge"
+				]
+			},
+			{
+				"objets": [
+					"saints"
+				],
+				"sujets": [
+					"toussaint"
+				]
+			}
+		],
+		"livres": {
+			"gertrude:messe-": [
+				"eucharistie",
+				"cene"
+			],
+			"gertrude:": [
+				"sauveur",
+				"sacre-coeur"
+			],
+			"mechtilde1921:": [
+				"sauveur",
+				"sacre-coeur"
+			],
+			"weber:": [
+				"vierge"
+			],
+			"thesaurisons:": [
+				"majeste",
+				"sauveur"
+			],
+			"ench1952:": [
+				"majeste",
+				"sauveur"
+			],
+			"beringer:": [
+				"trinite"
+			],
+			"lefebvre1870:": [
+				"dormition",
+				"crucifixion"
+			],
+			"liberprecum1857:": [
+				"sauveur",
+				"majeste"
+			],
+			"bonaventure1861:": [
+				"sauveur"
+			],
+			"gautier1897:": [
+				"vierge"
+			],
+			"perpetuelsecours1878:": [
+				"vierge"
+			],
+			"desgenettes:": [
+				"vierge"
+			],
+			"alacoque1876:": [
+				"sacre-coeur"
+			],
+			"garde1886:": [
+				"sacre-coeur"
+			],
+			"breviaire-sc:": [
+				"sacre-coeur"
+			],
+			"apostolat1864:": [
+				"sacre-coeur"
+			],
+			"ramiere:": [
+				"sacre-coeur"
+			],
+			"janvier:": [
+				"face"
+			],
+			"catherine1892:": [
+				"sainte-catherine-sienne"
+			],
+			"thomas1921:": [
+				"saint-thomas-aquin"
+			],
+			"eudes1905:": [
+				"sauveur",
+				"majeste"
+			],
+			"eudes1906:": [
+				"sauveur",
+				"majeste"
+			],
+			"augustin1664:": [
+				"saint-augustin"
+			],
+			"bonamors1896:": [
+				"dormition",
+				"crucifixion"
+			],
+			"precieuxsang1890:": [
+				"precieux-sang"
+			],
+			"confreriejoseph:": [
+				"joseph"
+			],
+			"cordonjoseph1871:": [
+				"joseph"
+			],
+			"anselme1848:": [
+				"sauveur",
+				"majeste"
+			],
+			"liguori1841:": [
+				"sauveur",
+				"crucifixion"
+			],
+			"alcantara1867:": [
+				"sauveur",
+				"sacre-coeur"
+			],
+			"bonaventure1846:": [
+				"vierge"
+			],
+			"olier1856:": [
+				"sauveur",
+				"majeste"
+			],
+			"huguet1869:": [
+				"joseph"
+			],
+			"xavier1880:": [
+				"saint-francois-xavier"
 			]
 		}
 	},
@@ -6060,12 +7510,12 @@
 			]
 		},
 		{
-			"id": "louis-gonzague-stern",
+			"id": "louis-gonzague-stern-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-louis-gonzague"
 			],
-			"titre": "La Vierge à l’Enfant apparaissant à saint Louis de Gonzague",
+			"titre": "La Vierge à l’Enfant apparaissant à saint Louis de Gonzague (détail)",
 			"auteur": "Veronica Stern",
 			"date": "v. 1750",
 			"musee": "Art Institute of Chicago",
@@ -6073,15 +7523,21 @@
 			"licence": "domaine public (CC0)",
 			"page": "https://www.artic.edu/artworks/49439",
 			"fichier": "https://www.artic.edu/iiif/2/4bf91735-17c3-2065-1686-20d6adcc3e6f/full/843,/0/default.jpg",
-			"l": 560,
-			"h": 339,
-			"couleur": 20.1,
-			"fond": "#857666",
+			"l": 455,
+			"h": 500,
+			"couleur": 23.1,
+			"fond": "#867868",
 			"grand": [
-				1176,
+				648,
 				712
 			],
-			"niche": true
+			"niche": true,
+			"recadrage": [
+				13,
+				1,
+				33,
+				1
+			]
 		},
 		{
 			"id": "madeleine-vouet",
@@ -11425,12 +12881,12 @@
 			]
 		},
 		{
-			"id": "francois-xavier-stern",
+			"id": "francois-xavier-stern-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-francois-xavier"
 			],
-			"titre": "La Mort de saint François-Xavier",
+			"titre": "La Mort de saint François-Xavier (détail)",
 			"auteur": "Attribué à Veronica Stern, d’après Gaulli",
 			"date": "v. 1750",
 			"musee": "Art Institute of Chicago",
@@ -11439,17 +12895,17 @@
 			"page": "https://www.artic.edu/artworks/49436",
 			"fichier": "https://www.artic.edu/iiif/2/82ebb537-935c-eb38-1183-71290c889b0b/full/843,/0/default.jpg",
 			"recadrage": [
+				21,
 				1,
-				1,
-				1,
+				31,
 				1
 			],
-			"l": 560,
-			"h": 343,
-			"couleur": 21.3,
-			"fond": "#765d46",
+			"l": 405,
+			"h": 506,
+			"couleur": 21.4,
+			"fond": "#755a40",
 			"grand": [
-				1176,
+				576,
 				721
 			],
 			"niche": true
@@ -11749,6 +13205,483 @@
 			"centre": [
 				50,
 				0
+			]
+		},
+		{
+			"id": "sauveur-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"sauveur"
+			],
+			"titre": "Le Christ Sauveur du monde, livre d’heures",
+			"auteur": "Atelier de Guillaume Vrelant",
+			"date": "début des années 1460",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.104.32",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VN1",
+			"fichier": "https://media.getty.edu/iiif/image/6da69642-7607-4b89-9f10-feaf4b86e179/pct:15.5,8,47,41/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 772,
+			"couleur": 26.6,
+			"fond": "#6c6457",
+			"grand": [
+				1200,
+				1653
+			]
+		},
+		{
+			"id": "sauveur-benissant",
+			"genre": "enluminure",
+			"sujets": [
+				"sauveur"
+			],
+			"titre": "Le Christ bénissant, livre d’heures",
+			"auteur": "Attribué à Guillaume Vrelant",
+			"date": "début des années 1460",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.104.34",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VN0",
+			"fichier": "https://media.getty.edu/iiif/image/996b7301-e5dd-4df4-b384-5be0a4693cb0/pct:12.5,8.5,49,41/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 750,
+			"couleur": 20.7,
+			"fond": "#908274",
+			"grand": [
+				1200,
+				1607
+			]
+		},
+		{
+			"id": "sauveur-strasbourg",
+			"genre": "enluminure",
+			"sujets": [
+				"sauveur"
+			],
+			"titre": "Le Christ Sauveur du monde, livre d’heures",
+			"auteur": "Strasbourg, enlumineur inconnu",
+			"date": "début du XVIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.112.59v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VTP",
+			"fichier": "https://media.getty.edu/iiif/image/dac2d77a-4c0e-42c5-812c-613cb5693916/pct:21,4.5,69.5,70/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 818,
+			"couleur": 31.4,
+			"fond": "#89837a",
+			"grand": [
+				1200,
+				1753
+			]
+		},
+		{
+			"id": "pitie-strasbourg",
+			"genre": "enluminure",
+			"sujets": [
+				"sacre-coeur",
+				"precieux-sang"
+			],
+			"titre": "Le Christ de pitié soutenu par les anges, livre d’heures",
+			"auteur": "Strasbourg, enlumineur inconnu",
+			"date": "début du XVIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.112.83v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VTR",
+			"fichier": "https://media.getty.edu/iiif/image/2c7e9381-7a5d-44d6-b6f4-5e4abdb44cac/pct:21,4.5,69.5,73.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 821,
+			"couleur": 29.5,
+			"fond": "#7b7f78",
+			"grand": [
+				1200,
+				1759
+			]
+		},
+		{
+			"id": "ange-gardien-fastolf",
+			"genre": "enluminure",
+			"sujets": [
+				"ange-gardien",
+				"anges"
+			],
+			"titre": "L’Ange gardien et un fidèle en prière, livre d’heures",
+			"auteur": "Maître de sir John Fastolf",
+			"date": "v. 1430-1440",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.723.20v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TY5",
+			"fichier": "https://media.getty.edu/iiif/image/f82d694b-35ff-4238-bfba-080c6ad211de/pct:36.5,11,49.5,59.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 512,
+			"h": 840,
+			"couleur": 38.7,
+			"fond": "#958e73",
+			"grand": [
+				1097,
+				1800
+			]
+		},
+		{
+			"id": "therese-rubens",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-therese"
+			],
+			"titre": "Sainte Thérèse d’Avila aux pieds du Christ (détail)",
+			"auteur": "Atelier de Rubens",
+			"date": "XVIIe siècle",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.19",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437542",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/original/DP-18296-013.jpg",
+			"recadrage": [
+				21,
+				3,
+				4,
+				31
+			],
+			"l": 560,
+			"h": 637,
+			"couleur": 20.2,
+			"fond": "#6d563f",
+			"grand": [
+				1200,
+				1366
+			]
+		},
+		{
+			"id": "pitie-bouts",
+			"genre": "tableau",
+			"sujets": [
+				"sacre-coeur",
+				"epines"
+			],
+			"titre": "Le Christ de douleur montrant ses plaies",
+			"auteur": "Atelier d’Albert Bouts",
+			"date": "v. 1525",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "32.100.55",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/435760",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/original/DP375525.jpg",
+			"recadrage": [
+				1,
+				1,
+				1,
+				3
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 16
+			},
+			"l": 560,
+			"h": 822,
+			"couleur": 23.5,
+			"fond": "#714c33",
+			"grand": [
+				1200,
+				1761
+			]
+		},
+		{
+			"id": "face-christus",
+			"genre": "tableau",
+			"sujets": [
+				"face"
+			],
+			"titre": "La Tête du Christ couronné d’épines",
+			"auteur": "Petrus Christus",
+			"date": "v. 1445",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "60.71.1",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/435897",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/original/DT229079.jpg",
+			"recadrage": [
+				9,
+				7,
+				11,
+				7
+			],
+			"l": 560,
+			"h": 817,
+			"couleur": 27.2,
+			"fond": "#4a3b34",
+			"grand": [
+				1200,
+				1750
+			]
+		},
+		{
+			"id": "communion-heures",
+			"genre": "enluminure",
+			"sujets": [
+				"communion",
+				"eucharistie"
+			],
+			"titre": "La Sainte Communion, livre d’heures",
+			"auteur": "Enlumineur inconnu",
+			"date": "v. 1500",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "32.100.475g",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/467521",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/original/DP147196.jpg",
+			"recadrage": [
+				29.5,
+				33,
+				42.5,
+				40.5
+			],
+			"l": 560,
+			"h": 669,
+			"couleur": 16.4,
+			"fond": "#7d7d76",
+			"grand": [
+				830,
+				991
+			]
+		},
+		{
+			"id": "paradis-marmion",
+			"genre": "enluminure",
+			"sujets": [
+				"paradis",
+				"toussaint"
+			],
+			"titre": "Les Saintes Vierges accueillies par le Christ aux portes du paradis",
+			"auteur": "Simon Marmion",
+			"date": "v. 1467-1470",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.2477",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/459582",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/original/DT3614.jpg",
+			"recadrage": [
+				31.5,
+				8,
+				14,
+				24.5
+			],
+			"l": 506,
+			"h": 840,
+			"couleur": 16.3,
+			"fond": "#a9a899",
+			"grand": [
+				1083,
+				1800
+			]
+		},
+		{
+			"id": "catherine-sienne-coeur",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine-sienne"
+			],
+			"titre": "Sainte Catherine de Sienne échange son cœur avec le Christ",
+			"auteur": "Giovanni di Paolo",
+			"date": "XVe siècle",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "1997.117.3",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/438022",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/original/DP-16827-001.jpg",
+			"recadrage": [
+				13,
+				10,
+				13,
+				8
+			],
+			"l": 560,
+			"h": 776,
+			"couleur": 15.2,
+			"fond": "#6c624d",
+			"grand": [
+				1200,
+				1664
+			]
+		},
+		{
+			"id": "catherine-sienne-communion",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine-sienne"
+			],
+			"titre": "La Communion miraculeuse de sainte Catherine de Sienne",
+			"auteur": "Giovanni di Paolo",
+			"date": "XVe siècle",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "32.100.95",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/436511",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/original/DP-16597-001.jpg",
+			"recadrage": [
+				7,
+				5,
+				7,
+				5
+			],
+			"l": 560,
+			"h": 767,
+			"couleur": 20.3,
+			"fond": "#6d5e45",
+			"grand": [
+				1200,
+				1643
+			]
+		},
+		{
+			"id": "catherine-sienne-stigmates",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine-sienne"
+			],
+			"titre": "Sainte Catherine de Sienne reçoit les stigmates",
+			"auteur": "Giovanni di Paolo",
+			"date": "v. 1447-1465",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.34",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458974",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/original/DP366040.jpg",
+			"recadrage": [
+				5,
+				5,
+				5,
+				5
+			],
+			"l": 560,
+			"h": 768,
+			"couleur": 15.5,
+			"fond": "#63573f",
+			"grand": [
+				1200,
+				1645
+			]
+		},
+		{
+			"id": "catherine-sienne-habit",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine-sienne"
+			],
+			"titre": "Sainte Catherine de Sienne reçoit l’habit de saint Dominique",
+			"auteur": "Giovanni di Paolo",
+			"date": "années 1460",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1966.2",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1966.2",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1966.2/1966.2_web.jpg",
+			"recadrage": [
+				5,
+				5,
+				3,
+				5
+			],
+			"l": 560,
+			"h": 693,
+			"couleur": 14.3,
+			"fond": "#96876f",
+			"grand": [
+				1200,
+				1487
+			]
+		},
+		{
+			"id": "famille-enriquez",
+			"genre": "tableau",
+			"sujets": [
+				"famille",
+				"joseph"
+			],
+			"titre": "Le Retour d’Égypte de la Sainte Famille",
+			"auteur": "Nicolás Enríquez",
+			"date": "1773",
+			"musee": "Metropolitan Museum of Art, New York",
+			"inventaire": "2014.174",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/635395",
+			"fichier": "https://images.metmuseum.org/CRDImages/ad/original/DP356941.jpg",
+			"recadrage": [
+				2,
+				1,
+				2,
+				4
+			],
+			"l": 560,
+			"h": 739,
+			"couleur": 15.3,
+			"fond": "#42372e",
+			"grand": [
+				1200,
+				1584
+			]
+		},
+		{
+			"id": "prodigue-murillo",
+			"genre": "tableau",
+			"sujets": [
+				"prodigue"
+			],
+			"titre": "Le Retour de l’enfant prodigue (détail)",
+			"auteur": "Bartolomé Esteban Murillo",
+			"date": "1667-1670",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1948.12.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.34956.html",
+			"fichier": "https://api.nga.gov/iiif/676fa96e-ad4e-4209-b985-ae0c15f5d902/pct:14,8,60,90/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 761,
+			"couleur": 11.5,
+			"fond": "#6e5c4e",
+			"grand": [
+				1200,
+				1631
 			]
 		}
 	],

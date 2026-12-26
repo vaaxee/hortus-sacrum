@@ -5,6 +5,8 @@ import { describe, expect, it } from 'vitest';
 import type { Jour } from './calendrier.ts';
 import { lireRef, type Livre } from './ecriture.ts';
 import { LIVRES } from './livres-bible.ts';
+import { dimensionsEffectives } from './dimensions.ts';
+import { CLASSEMENTS, PLAN, TEXTES } from './programme/donnees-de-test.ts';
 import { HEURES_CANONIALES } from './programme/heures.ts';
 import {
 	choisir,
@@ -15,9 +17,12 @@ import {
 	illustrationDuSaint,
 	oeuvreDeLecture,
 	oeuvreDeLHeure,
+	oeuvreDePriere,
 	oeuvresDuJour,
 	selonDirection,
+	sujetsDeLaDevotion,
 	sujetsDeLaFete,
+	sujetsDeLaPriere,
 	sujetsDeLaSomme,
 	sujetsDuJour,
 	sujetsDuPassage,
@@ -322,6 +327,105 @@ describe('lectures', () => {
 				jours.some((j) => j.date.slice(5) === jour && sujetsDeLaFete(d, j)?.join() === sujets.join()),
 				jour
 			).toBe(true);
+	});
+});
+
+describe('prières', () => {
+	const prieres = [...TEXTES.values()].map((t) => {
+		const { valeurs, devinees } = dimensionsEffectives(t, CLASSEMENTS[t.id]);
+		return { ...t, ...sujetsDeLaPriere(d, t, devinees.has('objet') ? [] : (valeurs.objet ?? [])) };
+	});
+	const sujetsDe = (id: string) => prieres.find((p) => p.id === id)!.sujets;
+	const an = jours.filter((j) => j.date >= '2026-11-29' && j.date < '2027-11-28');
+	const personnelle = (titre: string, objets: string[] = []) => sujetsDeLaPriere(d, { id: 'a-moi', titre }, objets);
+
+	it('chaque sujet nommé a une œuvre en hauteur ; chaque prière à part existe', () => {
+		const r = d.prieres;
+		const nommes = [r.titres, r.suite, r.saints, r.objets].flatMap((x) => x.flatMap((y) => y.sujets));
+		nommes.push(...[r.propres, r.livres].flatMap((x) => Object.values(x).flat()));
+		for (const s of new Set(nommes))
+			expect(
+				d.oeuvres.some((o) => o.sujets.includes(s) && o.l <= o.h * 1.15),
+				s
+			).toBe(true);
+		for (const id of Object.keys(r.propres)) expect(TEXTES.has(id), id).toBe(true);
+		for (const x of Object.keys(r.livres)) expect(prieres.some((p) => p.id.startsWith(x))).toBe(true);
+	});
+	it('chaque prière livrée a son sujet, et jamais au hasard du jour', () => {
+		expect(prieres.length).toBeGreaterThan(900);
+		expect(prieres.filter((p) => p.par === 'jour').map((p) => p.id)).toEqual([]);
+	});
+	it('son œuvre est de son sujet, en hauteur, la même au même jour, jamais celle d’Aujourd’hui', () => {
+		const mauvaises: string[] = [];
+		for (const dir of ['latine', 'grecque'] as const) {
+			const dd = selonDirection(d, dir);
+			for (const j of an.filter((_, i) => i % 73 === 0)) {
+				const aujourdhui = illustrationDuJour(dd, j);
+				for (const p of prieres) {
+					const o = oeuvreDePriere(dd, p.sujets, p.id, j);
+					// une seule œuvre pour ce sujet, et c'est celle d'Aujourd'hui : une autre du jour
+					const autres = dd.oeuvres.some((x) => x !== aujourdhui && x.l <= x.h * 1.15 && x.sujets.some((s) => p.sujets.includes(s)));
+					const juste = autres ? o?.sujets.some((s) => p.sujets.includes(s)) : !!o;
+					if (!o || !juste || o === aujourdhui || o.l > o.h * 1.15 || o !== oeuvreDePriere(dd, p.sujets, p.id, j))
+						mauvaises.push(`${dir} ${j.date} ${p.id} ${o?.id}`);
+				}
+			}
+		}
+		expect(mauvaises).toEqual([]);
+	});
+	it('le mystère, le saint, l’objet de la prière', () => {
+		for (const [id, sujet] of [
+			['paroissien:te-deum', 'trinite'],
+			['paroissien:angelus', 'annonciation'],
+			['paroissien:de-profundis', 'purgatoire'],
+			['paroissien:litanies-sainte-vierge', 'vierge'],
+			['jardin:veni-creator-spiritus', 'pentecote'],
+			['jardin:magnificat', 'visitation'],
+			['jardin:priere-pour-demander-la-sagesse', 'salomon'],
+			['jardin:heure-sainte', 'agonie'],
+			['jardin:les-treize-mardis-de-saint-antoine', 'saint-antoine-padoue'],
+			['jardin:quinze-mardis-de-saint-dominique', 'saint-dominique'],
+			['juillet1878:neuvaine-sainte-anne', 'anne'],
+			['gertrude:a-sainte-marie-madeleine', 'sainte-marie-madeleine'],
+			['lefebvre1870:autres-litanies-notre-dame-des-sept-douleurs', 'douleurs'],
+			['beringer:don-crainte', 'douleurs'],
+			['liguori1841:therese-6', 'sainte-therese'],
+			['anselme1848:t2-meditation-66-a-saint-andre', 'saint-andre'],
+			['anselme1848:t2-meditation-56-fete-de-la-nativite-de-marie', 'naissance-vierge']
+		])
+			expect(sujetsDe(id), id).toContain(sujet);
+	});
+	it('prière d’un saint à la Vierge : la Vierge ; saint sans image : la Toussaint, jamais un homonyme', () => {
+		for (const p of prieres.filter((x) => /^Prière de saint.* à la sainte Vierge$/.test(x.titre)))
+			expect(p.sujets, p.titre).toEqual(['vierge']);
+		for (const titre of [
+			'À saint Vincent de Paul',
+			'Neuvaine à saint Antoine Marie Claret',
+			'Litanies de saint François de Sales',
+			'Prière à saint Jean Bosco',
+			'Prière à saint Thomas de Villeneuve',
+			'À saint Martin de Porrès',
+			'À S. Gabriel de l’Addolorata',
+			'Prière à sainte Thérèse de l’Enfant-Jésus',
+			'À saint Jean-Baptiste de La Salle'
+		])
+			expect(personnelle(titre).sujets, titre).toEqual(['toussaint']);
+		expect(personnelle('Prière à saint Antoine de Padoue').sujets).toEqual(['saint-antoine-padoue']);
+		for (const titre of ['Prière à saint Joseph', 'Neuvaine à S. Joseph']) expect(personnelle(titre).sujets).toEqual(['joseph']);
+	});
+	it('une prière ajoutée : l’objet relu, sinon l’œuvre du jour', () => {
+		expect(personnelle('Ma prière', ['passion', 'sainte-vierge'])).toEqual({ par: 'objet', sujets: ['douleurs'] });
+		expect(personnelle('Ma prière').par).toBe('jour');
+		const j = an[40];
+		const o = oeuvreDePriere(d, [], 'a-moi', j);
+		expect(o).not.toBeNull();
+		expect(o).not.toBe(illustrationDuJour(d, j));
+	});
+	it('chaque dévotion du plan a une œuvre', () => {
+		for (const p of PLAN) {
+			const s = sujetsDeLaDevotion(d, p, TEXTES.get(p.textes[0]));
+			expect(oeuvreDePriere(d, s, p.id, an[40]), p.titre).not.toBeNull();
+		}
 	});
 });
 
