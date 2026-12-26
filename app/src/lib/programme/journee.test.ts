@@ -111,7 +111,10 @@ describe('journee()', () => {
 	});
 
 	it('les autres jours : les Gloria avec leurs invocations', () => {
-		expect(textesDe(calculer('2026-12-01'), 'prog:cordon-gloria')).toContain('hortus:cordon-sept-gloria');
+		// décision du 26 déc. : la prière pour la pureté chaque jour avec le cordon
+		expect(textesDe(calculer('2026-12-01'), 'prog:cordon-gloria')).toEqual(
+			expect.arrayContaining(['hortus:cordon-sept-gloria', 'beringer:saint-joseph-purete'])
+		);
 	});
 
 	it('chapelet du jour, avec l’invocation à la fin de chaque dizaine', () => {

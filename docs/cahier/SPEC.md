@@ -341,6 +341,7 @@ l'architecture si elle est mauvaise.
 - **Somme théologique** : un article par jour, **traduction Lachat (1856), latin en regard**, à la suite depuis la Iª
   pars, q. 1, a. 1.
 - **Mercredi** : une seule page réunit le renouvellement de la consécration au cordon de saint Joseph et les sept Gloria.
+  Les autres jours, la prière à saint Joseph pour la pureté (Ench. 1952, n° 473) suit les sept Gloria (décision du 26 déc. 2026).
   **Les autres jours** : une seule page pour les Gloria.
 - **Sainte Gertrude** :
   - on transcrit toutes ses prières avec promesse de Notre-Seigneur ou de la sainte Vierge qui sont pertinentes : pour
