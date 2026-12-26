@@ -61,5 +61,5 @@ if __name__=='__main__':
             for o in out:
                 if o[0]==v: assert J['entrees'][o[6]]['titre']==o[2]; J['entrees'][o[6]]['titre']=o[3]
             json.dump(J,open(f,'w'),ensure_ascii=False)
-        open(D+'L3_titres.tsv','w').write(''.join('\t'.join(map(str,o[:6]))+'\n' for o in out))
+        open(D+"titres.tsv",'w').write(''.join('\t'.join(map(str,o[:6]))+'\n' for o in out))
     print(len(out))
