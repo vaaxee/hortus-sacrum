@@ -50,6 +50,9 @@ choix. Testé sur toutes les années.
 | Calendrier, dévotion du mois | le mois (une autre chaque année s'il y en a plusieurs) |
 | Cartes de communion | le jour, sur les deux vantaux ; les jours du Saint-Sacrement, les retables de Rubens et de Lombardo |
 
+**Direction grecque** (26 déc.) : 121 fonds d'or de plus, qui lui sont réservés, et les fonds d'or d'abord ;
+voir `DESSIN_GREC_2026-12-25.md`. Tout ce qui précède vaut pour les deux directions.
+
 ## Présentation
 
 `Illustration.svelte` : niche en plein cintre à filet d'or (cadre droit pour une œuvre en largeur), dans ses couleurs, de jour comme de nuit. Masquées en mode église et à l'impression ; si le fichier manque, la niche disparaît.
@@ -70,7 +73,7 @@ auteur, date, musée et lien vers la notice. Le bouton retour du téléphone, É
 Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent
 (4 s), le service worker donne la petite à la place. Ce qui suit vaut pour les petites.
 
-13 Mo, hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
+20 Mo (13 communes, 7,6 de fonds d'or réservés au grec), hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
 refaite doit donc **changer de nom** (`id`), sinon les appareils gardent l'ancienne. Celles qui ne sont plus livrées sont effacées
 de l'appareil au téléchargement suivant.
 

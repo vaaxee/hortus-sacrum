@@ -1,5 +1,5 @@
 {
-	"description": "Illustrations anciennes (docs/conception/ILLUSTRATIONS_2026-12-24.md) : œuvres du domaine public, d'après les notices des musées ; fichiers recadrés et réduits, sans retouche, par engine/illustrations/construire.py. `fetes` : la première règle qui vaut donne les sujets du jour ; sinon `temps`, sinon `semaine` (mêmes dévotions que cycles.json).",
+	"description": "Illustrations anciennes (docs/conception/ILLUSTRATIONS_2026-12-24.md) : œuvres du domaine public, d'après les notices des musées ; fichiers recadrés et réduits, sans retouche, par engine/illustrations/construire.py. `fetes` : la première règle qui vaut donne les sujets du jour ; sinon `temps`, sinon `semaine` (mêmes dévotions que cycles.json). `or` : fond d'or ; `grecques` : fonds d'or montrés seulement en direction grecque, où les fonds d'or de chaque sujet passent d'abord (docs/conception/DESSIN_GREC_2026-12-25.md).",
 	"fetes": [
 		{
 			"sujets": [
@@ -1351,7 +1351,8 @@
 			"grand": [
 				1200,
 				1612
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "famille-rubens",
@@ -1429,7 +1430,8 @@
 			"grand": [
 				1200,
 				1686
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "portement-tarleton",
@@ -1482,7 +1484,8 @@
 				1200,
 				1621
 			],
-			"niche": true
+			"niche": true,
+			"or": true
 		},
 		{
 			"id": "crucifixion-bologna",
@@ -1507,7 +1510,8 @@
 				1200,
 				1618
 			],
-			"niche": true
+			"niche": true,
+			"or": true
 		},
 		{
 			"id": "pieta-libri",
@@ -1664,7 +1668,8 @@
 			"grand": [
 				1200,
 				1737
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "pentecote-psautier",
@@ -1687,7 +1692,8 @@
 			"grand": [
 				1200,
 				1662
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "dormition-heiligenkreuz",
@@ -1714,7 +1720,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "couronnement-angelico",
@@ -1742,7 +1749,8 @@
 				100,
 				30
 			],
-			"niche": true
+			"niche": true,
+			"or": true
 		},
 		{
 			"id": "immaculee-murillo",
@@ -1839,7 +1847,8 @@
 			"grand": [
 				1200,
 				1414
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "majeste-peterborough",
@@ -1862,7 +1871,8 @@
 			"grand": [
 				1200,
 				1611
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "jugement-guillebert",
@@ -1974,7 +1984,8 @@
 			"grand": [
 				1200,
 				1758
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "pierre-andre-graduel",
@@ -2112,7 +2123,8 @@
 			"grand": [
 				1200,
 				1469
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "luc-byzance",
@@ -2145,7 +2157,8 @@
 			"centre": [
 				50,
 				70
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "etienne-bologna",
@@ -2174,7 +2187,8 @@
 			"grand": [
 				1200,
 				1619
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "martin-greco",
@@ -2408,7 +2422,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "agathe-vergos",
@@ -2435,7 +2450,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "annonciation-eyck",
@@ -2492,7 +2508,8 @@
 			"grand": [
 				1200,
 				1550
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "annonciation-carnevale",
@@ -2807,7 +2824,8 @@
 			"grand": [
 				1200,
 				1376
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "mages-benvenuto",
@@ -2941,7 +2959,8 @@
 			"grand": [
 				1200,
 				1142
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "circoncision-heures",
@@ -3131,7 +3150,8 @@
 			"centre": [
 				50,
 				15
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "famille-giorgione",
@@ -3332,7 +3352,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "rameaux-benedictionnaire",
@@ -3361,7 +3382,8 @@
 			"grand": [
 				1200,
 				1477
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "cene-thuison",
@@ -3645,7 +3667,8 @@
 			"grand": [
 				1001,
 				1800
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "flagellation-bachiacca",
@@ -3983,7 +4006,8 @@
 				1162,
 				1800
 			],
-			"niche": true
+			"niche": true,
+			"or": true
 		},
 		{
 			"id": "crucifixion-paolo",
@@ -4007,7 +4031,8 @@
 				1200,
 				999
 			],
-			"niche": true
+			"niche": true,
+			"or": true
 		},
 		{
 			"id": "crucifixion-france",
@@ -4036,7 +4061,8 @@
 			"grand": [
 				740,
 				924
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "pieta-lippi",
@@ -4319,7 +4345,8 @@
 			"centre": [
 				50,
 				0
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "ascension-thuison",
@@ -4443,7 +4470,8 @@
 			"grand": [
 				1200,
 				1685
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "pentecote-noh",
@@ -4509,7 +4537,8 @@
 			"centre": [
 				50,
 				20
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "assomption-sittow",
@@ -4588,7 +4617,8 @@
 			"grand": [
 				1200,
 				1273
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "couronnement-washington",
@@ -4617,7 +4647,8 @@
 			"grand": [
 				1200,
 				1606
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "couronnement-boheme",
@@ -4665,7 +4696,8 @@
 				1200,
 				1314
 			],
-			"niche": true
+			"niche": true,
+			"or": true
 		},
 		{
 			"id": "toussaint-dominicain",
@@ -4751,7 +4783,8 @@
 			"centre": [
 				50,
 				20
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "vierge-memling",
@@ -4831,7 +4864,8 @@
 			"grand": [
 				1200,
 				1529
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "vierge-campin",
@@ -4981,7 +5015,8 @@
 			"grand": [
 				1176,
 				1619
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "rosaire-tiepolo",
@@ -5038,7 +5073,8 @@
 			"grand": [
 				1200,
 				1622
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "naissance-besancon",
@@ -5119,7 +5155,8 @@
 			"grand": [
 				1200,
 				1625
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "presentation-vierge-fei",
@@ -5169,7 +5206,8 @@
 			"centre": [
 				50,
 				100
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "joachim-angleterre",
@@ -5198,7 +5236,8 @@
 			"grand": [
 				1200,
 				1637
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "anne-david",
@@ -5401,7 +5440,8 @@
 			"centre": [
 				50,
 				60
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "trinite-balen",
@@ -5492,7 +5532,8 @@
 			"grand": [
 				1200,
 				1297
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "majeste-pacino",
@@ -5521,7 +5562,8 @@
 			"grand": [
 				1200,
 				1667
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "tobie-lippi",
@@ -5673,7 +5715,8 @@
 			"grand": [
 				607,
 				696
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "innocents-lee",
@@ -5702,7 +5745,8 @@
 			"grand": [
 				1200,
 				1100
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "paul-daddi",
@@ -5735,7 +5779,8 @@
 			"centre": [
 				50,
 				20
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "paul-armenie",
@@ -5830,7 +5875,8 @@
 			"centre": [
 				50,
 				20
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "pierre-giambono",
@@ -5987,7 +6033,8 @@
 			"centre": [
 				50,
 				15
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "luc-france",
@@ -6049,7 +6096,8 @@
 			"centre": [
 				50,
 				20
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "jude-martini",
@@ -6082,7 +6130,8 @@
 			"centre": [
 				50,
 				20
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "jacques-martini",
@@ -6115,7 +6164,8 @@
 			"centre": [
 				50,
 				20
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "jacques-grifo",
@@ -6148,7 +6198,8 @@
 			"centre": [
 				50,
 				15
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "jacques-mineur",
@@ -6181,7 +6232,8 @@
 			"centre": [
 				50,
 				10
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "matthias-egerton",
@@ -6305,7 +6357,8 @@
 			"grand": [
 				1152,
 				1800
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "etienne-besancon",
@@ -6398,7 +6451,8 @@
 				1200,
 				1611
 			],
-			"niche": true
+			"niche": true,
+			"or": true
 		},
 		{
 			"id": "laurent-luxembourg",
@@ -7020,7 +7074,8 @@
 			"grand": [
 				1200,
 				1247
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "bernard-crivelli",
@@ -7053,7 +7108,8 @@
 			"centre": [
 				50,
 				10
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "bernard-marmion",
@@ -7181,7 +7237,8 @@
 			"centre": [
 				50,
 				10
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "francois-tura",
@@ -7541,7 +7598,8 @@
 			"centre": [
 				50,
 				10
-			]
+			],
+			"or": true
 		},
 		{
 			"id": "lucie-zurbaran",
@@ -7769,6 +7827,3723 @@
 			"centre": [
 				50,
 				0
+			]
+		}
+	],
+	"grecques": [
+		{
+			"id": "maries-myrophores-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "L’Ange et les saintes femmes au tombeau, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.74v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S25",
+			"fichier": "https://media.getty.edu/iiif/image/eaafa5ce-c0ee-4b61-aa56-f6f9c0ea9e3c/pct:9.2,11.9,82.6,74.7/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 754,
+			"couleur": 18.8,
+			"fond": "#967a5a",
+			"grand": [
+				1200,
+				1614
+			]
+		},
+		{
+			"id": "maries-tombeau-ratisbonne",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "Les Saintes Femmes au tombeau, bénédictionnaire",
+			"auteur": "Ratisbonne, Allemagne",
+			"date": "v. 1030-1040",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MI.90.40v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V8R",
+			"fichier": "https://media.getty.edu/iiif/image/c8613267-6b7e-445f-ba48-7f3388972175/pct:15,12,71,68/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 800,
+			"couleur": 24.7,
+			"fond": "#a78e70",
+			"grand": [
+				1200,
+				1714
+			]
+		},
+		{
+			"id": "maries-tombeau-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "Les Saintes Femmes au tombeau, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.81",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DN8",
+			"fichier": "https://media.getty.edu/iiif/image/d59ac44a-6e68-46ab-b094-d70cc2e9eb9a/pct:5.7,0.5,87.3,75.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 729,
+			"couleur": 28.9,
+			"fond": "#857157",
+			"grand": [
+				1200,
+				1563
+			]
+		},
+		{
+			"id": "resurrection-psautier",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "La Résurrection, psautier",
+			"auteur": "Allemagne",
+			"date": "milieu du XIIIe siècle",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "25.204.3",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/466624",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf25-204-3s1at.jpg",
+			"recadrage": [
+				5,
+				5,
+				5,
+				5
+			],
+			"l": 460,
+			"h": 563,
+			"couleur": 20.1,
+			"fond": "#7c7360",
+			"grand": [
+				1200,
+				1464
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "limbes-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection",
+				"purgatoire"
+			],
+			"titre": "Le Christ aux limbes, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.191v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S2A",
+			"fichier": "https://media.getty.edu/iiif/image/ec06a94d-8244-4e93-b129-3dc1eb151b54/pct:14,13,85,75/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 700,
+			"couleur": 29.6,
+			"fond": "#956f57",
+			"grand": [
+				1200,
+				1499
+			]
+		},
+		{
+			"id": "limbes-vanni",
+			"genre": "tableau",
+			"sujets": [
+				"resurrection",
+				"purgatoire"
+			],
+			"titre": "Le Christ aux limbes",
+			"auteur": "Andrea Vanni",
+			"date": "années 1380",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "2014.79.711.c",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.198424.html",
+			"fichier": "https://api.nga.gov/iiif/4205a539-eadd-4486-89a7-3cff9c1ba428/pct:10,8,80,84/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 416,
+			"h": 840,
+			"couleur": 22.2,
+			"fond": "#8a6f47",
+			"grand": [
+				891,
+				1800
+			],
+			"centre": [
+				50,
+				100
+			]
+		},
+		{
+			"id": "noli-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "« Ne me touchez pas », Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.84",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DN1",
+			"fichier": "https://media.getty.edu/iiif/image/338eb393-5185-42af-8620-1bcca9f32982/pct:4.6,2,87.8,74.3/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 721,
+			"couleur": 29.9,
+			"fond": "#8f7559",
+			"grand": [
+				1200,
+				1545
+			]
+		},
+		{
+			"id": "emmaus-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "Les Disciples d’Emmaüs, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.85v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CY6",
+			"fichier": "https://media.getty.edu/iiif/image/c1ae1422-3e4c-4f11-abb0-ca8f6b1ca4d8/pct:7.2,1.2,88.2,76.9/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 739,
+			"couleur": 30.4,
+			"fond": "#94775e",
+			"grand": [
+				1200,
+				1584
+			]
+		},
+		{
+			"id": "cene-emmaus-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection",
+				"eucharistie"
+			],
+			"titre": "Le Repas d’Emmaüs, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.87",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CYQ",
+			"fichier": "https://media.getty.edu/iiif/image/901a816a-86ac-45a8-99e3-0a3d3fd690d5/pct:4.4,3.3,87,73.3/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 707,
+			"couleur": 32.7,
+			"fond": "#947d6b",
+			"grand": [
+				1200,
+				1515
+			]
+		},
+		{
+			"id": "apparition-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection"
+			],
+			"titre": "Le Christ apparaît aux Apôtres, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.88v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CY3",
+			"fichier": "https://media.getty.edu/iiif/image/426e5c55-b4dc-4b6c-87b6-a3f93201f58b/pct:9.8,2.7,88.3,75.8/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 720,
+			"couleur": 34.5,
+			"fond": "#887059",
+			"grand": [
+				1200,
+				1543
+			]
+		},
+		{
+			"id": "thomas-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"resurrection",
+				"saint-thomas"
+			],
+			"titre": "Saint Thomas touche les plaies du Christ, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.89",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CY2",
+			"fichier": "https://media.getty.edu/iiif/image/ba15108f-2c8f-4ef6-ab25-ed5af7dd5e0c/pct:5.9,4,87.5,73/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 712,
+			"couleur": 37.3,
+			"fond": "#765940",
+			"grand": [
+				1200,
+				1525
+			],
+			"centre": [
+				50,
+				10
+			]
+		},
+		{
+			"id": "lazare-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"purgatoire"
+			],
+			"titre": "La Résurrection de Lazare, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.61",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DMF",
+			"fichier": "https://media.getty.edu/iiif/image/2e2e9a61-88a2-482d-b018-aa87872daac2/pct:10.2,3.3,85.8,75.2/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 737,
+			"couleur": 34.4,
+			"fond": "#806d51",
+			"grand": [
+				1200,
+				1579
+			]
+		},
+		{
+			"id": "larmes-san-giovanni",
+			"genre": "enluminure",
+			"sujets": [
+				"purgatoire",
+				"toussaint"
+			],
+			"titre": "Le Christ essuie les larmes des élus, antiphonaire",
+			"auteur": "Maître de l’antiphonaire de San Giovanni Fuorcivitas",
+			"date": "v. 1330-1340",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2015.57",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109M3G",
+			"fichier": "https://media.getty.edu/iiif/image/1fc24724-1e16-42db-b43c-2522c3abffa6/pct:2,2,96,96/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 572,
+			"couleur": 43.0,
+			"fond": "#a48d6e",
+			"grand": [
+				1200,
+				1227
+			]
+		},
+		{
+			"id": "agonie-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"agonie"
+			],
+			"titre": "L’Agonie au jardin des Oliviers, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.68",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S24",
+			"fichier": "https://media.getty.edu/iiif/image/7289bf2d-116c-4d3f-bda2-d8203eef2c17/pct:7.8,10.7,81.7,75.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 742,
+			"couleur": 18.4,
+			"fond": "#7f6440",
+			"grand": [
+				1200,
+				1590
+			]
+		},
+		{
+			"id": "agonie-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"agonie"
+			],
+			"titre": "L’Agonie au jardin des Oliviers, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1480-1490",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.64",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DMK",
+			"fichier": "https://media.getty.edu/iiif/image/45ced7ee-d3ff-4aef-9594-e4949cd24f2e/pct:9.7,5,82.3,67.7/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 673,
+			"couleur": 33.4,
+			"fond": "#746e4e",
+			"grand": [
+				1200,
+				1442
+			]
+		},
+		{
+			"id": "flagellation-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"flagellation"
+			],
+			"titre": "La Flagellation, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.68",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DMP",
+			"fichier": "https://media.getty.edu/iiif/image/028b5ac8-259c-4843-a500-6bcb789a68d9/pct:5.2,4.7,88,73.8/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 696,
+			"couleur": 24.7,
+			"fond": "#866f4f",
+			"grand": [
+				1200,
+				1492
+			],
+			"centre": [
+				50,
+				10
+			]
+		},
+		{
+			"id": "flagellation-flandre",
+			"genre": "enluminure",
+			"sujets": [
+				"flagellation"
+			],
+			"titre": "La Flagellation, psautier",
+			"auteur": "Flandre",
+			"date": "milieu du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "85.MK.239.12v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TRW",
+			"fichier": "https://media.getty.edu/iiif/image/3f5ff77b-1817-4a8a-bc48-72d75f28572c/pct:28.5,10.5,63,62/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 817,
+			"couleur": 29.6,
+			"fond": "#8d7b6e",
+			"grand": [
+				1200,
+				1751
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "portement-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"portement"
+			],
+			"titre": "Le Portement de croix, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.69v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DMW",
+			"fichier": "https://media.getty.edu/iiif/image/1e39d2a9-3343-4280-9d05-276eb5fddbde/pct:7.7,6.8,86.2,71.7/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 699,
+			"couleur": 30.3,
+			"fond": "#755f45",
+			"grand": [
+				1200,
+				1497
+			]
+		},
+		{
+			"id": "portement-tzafouris",
+			"genre": "tableau",
+			"sujets": [
+				"portement"
+			],
+			"titre": "Le Portement de croix",
+			"auteur": "Nicolas Tzafouris, Crète",
+			"date": "v. 1489-1500",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "29.158.746",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437855",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP215890.jpg",
+			"recadrage": [
+				4,
+				4,
+				4,
+				4
+			],
+			"l": 450,
+			"h": 575,
+			"couleur": 23.9,
+			"fond": "#715431",
+			"grand": [
+				1200,
+				1530
+			],
+			"centre": [
+				50,
+				60
+			]
+		},
+		{
+			"id": "cote-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"crucifixion",
+				"sacre-coeur"
+			],
+			"titre": "Le Côté du Christ percé par la lance, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.78",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DMZ",
+			"fichier": "https://media.getty.edu/iiif/image/f322a5a5-bfd7-4252-9da1-2afe38028ced/pct:7.6,2.5,86.9,76/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 724,
+			"couleur": 28.7,
+			"fond": "#786648",
+			"grand": [
+				1200,
+				1551
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "cene-ugolino",
+			"genre": "tableau",
+			"sujets": [
+				"eucharistie",
+				"cene"
+			],
+			"titre": "La Cène",
+			"auteur": "Ugolino da Siena",
+			"date": "v. 1325",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.7",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/459131",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DT3003.jpg",
+			"recadrage": [
+				7,
+				11,
+				7,
+				11
+			],
+			"niche": true,
+			"l": 515,
+			"h": 307,
+			"couleur": 24.8,
+			"fond": "#896644",
+			"grand": [
+				1200,
+				714
+			],
+			"centre": [
+				0,
+				30
+			]
+		},
+		{
+			"id": "cene-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"eucharistie",
+				"cene"
+			],
+			"titre": "La Cène, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.65v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V5X",
+			"fichier": "https://media.getty.edu/iiif/image/19114d08-351b-4c4b-993a-5ee6bf11b2e4/pct:9,12,80,75/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 744,
+			"couleur": 19.8,
+			"fond": "#8a694e",
+			"grand": [
+				1200,
+				1593
+			]
+		},
+		{
+			"id": "cene-ratisbonne",
+			"genre": "enluminure",
+			"sujets": [
+				"eucharistie",
+				"cene"
+			],
+			"titre": "La Cène, bénédictionnaire",
+			"auteur": "Ratisbonne, Allemagne",
+			"date": "v. 1030-1040",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MI.90.38",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S5J",
+			"fichier": "https://media.getty.edu/iiif/image/6c9e3925-b33e-4003-bd74-df17ce6a8d65/pct:6.5,14,78,64/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 686,
+			"couleur": 22.3,
+			"fond": "#ab9779",
+			"grand": [
+				1200,
+				1469
+			]
+		},
+		{
+			"id": "cene-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"eucharistie",
+				"cene"
+			],
+			"titre": "La Cène, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.63",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CYJ",
+			"fichier": "https://media.getty.edu/iiif/image/b056c21a-cec0-46e7-89a9-c23b5546fb3b/pct:8.9,3.3,87.4,75.2/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 722,
+			"couleur": 31.1,
+			"fond": "#96826f",
+			"grand": [
+				1200,
+				1547
+			]
+		},
+		{
+			"id": "messe-engilmar",
+			"genre": "enluminure",
+			"sujets": [
+				"eucharistie"
+			],
+			"titre": "L’Évêque Engilmar célébrant la messe, bénédictionnaire",
+			"auteur": "Ratisbonne, Allemagne",
+			"date": "v. 1030-1040",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MI.90.16",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S5E",
+			"fichier": "https://media.getty.edu/iiif/image/4f6b27e1-2ba1-4b09-a5b2-ad8a3d16ee26/pct:6,13.5,76,65/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 715,
+			"couleur": 25.4,
+			"fond": "#a58061",
+			"grand": [
+				1200,
+				1532
+			]
+		},
+		{
+			"id": "trinite-constantinople",
+			"genre": "tableau",
+			"sujets": [
+				"trinite"
+			],
+			"titre": "La Trinité du Nouveau Testament, icône",
+			"auteur": "Constantinople",
+			"date": "v. 1450",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2016.32",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2016.32",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2016.32/2016.32_web.jpg",
+			"recadrage": [
+				21,
+				4,
+				21,
+				8
+			],
+			"l": 522,
+			"h": 464,
+			"couleur": 24.2,
+			"fond": "#7c5a30",
+			"grand": [
+				1200,
+				1066
+			]
+		},
+		{
+			"id": "trinite-gaddi",
+			"genre": "tableau",
+			"sujets": [
+				"trinite"
+			],
+			"titre": "La Sainte Trinité",
+			"auteur": "Agnolo Gaddi",
+			"date": "v. 1390-1396",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "41.100.33",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/436428",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/EP264.jpg",
+			"recadrage": [
+				5,
+				8,
+				5,
+				2
+			],
+			"l": 313,
+			"h": 562,
+			"couleur": 27.8,
+			"fond": "#978056",
+			"grand": [
+				351,
+				630
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "michel-valence",
+			"genre": "tableau",
+			"sujets": [
+				"saint-michel"
+			],
+			"titre": "Saint Michel et le dragon",
+			"auteur": "Peintre de Valence",
+			"date": "v. 1405",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "12.192",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437742",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24152-001.jpg",
+			"recadrage": [
+				4,
+				4,
+				4,
+				4
+			],
+			"l": 552,
+			"h": 566,
+			"couleur": 17.5,
+			"fond": "#7d5934",
+			"grand": [
+				1200,
+				1232
+			]
+		},
+		{
+			"id": "michel-ambrogi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-michel"
+			],
+			"titre": "Saint Michel",
+			"auteur": "Pietro di Giovanni d’Ambrogio",
+			"date": "v. 1435",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.28A",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/459257",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP366034.jpg",
+			"recadrage": [
+				16,
+				7,
+				16,
+				7
+			],
+			"l": 193,
+			"h": 535,
+			"couleur": 20.6,
+			"fond": "#784f2f",
+			"grand": [
+				651,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "michel-flandes",
+			"genre": "tableau",
+			"sujets": [
+				"saint-michel",
+				"saint-francois"
+			],
+			"titre": "Saint Michel et saint François",
+			"auteur": "Jean de Flandre",
+			"date": "v. 1505-1509",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "58.132",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/436802",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-18296-027.jpg",
+			"recadrage": [
+				7,
+				8,
+				7,
+				8
+			],
+			"l": 479,
+			"h": 524,
+			"couleur": 28.7,
+			"fond": "#806330",
+			"grand": [
+				1200,
+				1314
+			]
+		},
+		{
+			"id": "ange-orgue",
+			"genre": "enluminure",
+			"sujets": [
+				"anges"
+			],
+			"titre": "Ange à l’orgue portatif",
+			"auteur": "Cristoforo Cortese",
+			"date": "v. 1401-1407",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.2465a",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/461457",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/sf-rlc-1975-1-2465a.JPG",
+			"recadrage": [
+				8,
+				6,
+				8,
+				6
+			],
+			"l": 410,
+			"h": 550,
+			"couleur": 27.2,
+			"fond": "#8e7344",
+			"grand": [
+				410,
+				550
+			]
+		},
+		{
+			"id": "ange-harpe",
+			"genre": "enluminure",
+			"sujets": [
+				"anges"
+			],
+			"titre": "Ange à la harpe",
+			"auteur": "Cristoforo Cortese",
+			"date": "v. 1401-1407",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.2465b",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/462005",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/sf-rlc-1975-1-2465b.JPG",
+			"recadrage": [
+				8,
+				6,
+				8,
+				6
+			],
+			"l": 409,
+			"h": 550,
+			"couleur": 22.3,
+			"fond": "#a88a5a",
+			"grand": [
+				409,
+				550
+			]
+		},
+		{
+			"id": "anges-rebelles",
+			"genre": "enluminure",
+			"sujets": [
+				"anges",
+				"saint-michel"
+			],
+			"titre": "La Chute des anges rebelles, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1480-1490",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.6",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DK6",
+			"fichier": "https://media.getty.edu/iiif/image/211b3ea3-4885-486a-9a84-4c00557d78bb/pct:6.5,8.5,76,77/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 832,
+			"couleur": 31.4,
+			"fond": "#8d7651",
+			"grand": [
+				1200,
+				1782
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "gabriel-martini",
+			"genre": "tableau",
+			"sujets": [
+				"anges",
+				"annonciation"
+			],
+			"titre": "L’Ange de l’Annonciation",
+			"auteur": "Simone Martini",
+			"date": "v. 1330",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.216",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.357.html",
+			"fichier": "https://api.nga.gov/iiif/1b266771-5762-4ce0-8968-688cae2ba81e/pct:1,1,98,98/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 824,
+			"couleur": 11.8,
+			"fond": "#a6754c",
+			"grand": [
+				1200,
+				1767
+			]
+		},
+		{
+			"id": "gabriel-masolino",
+			"genre": "tableau",
+			"sujets": [
+				"anges",
+				"annonciation"
+			],
+			"titre": "L’Archange Gabriel",
+			"auteur": "Masolino da Panicale",
+			"date": "v. 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.225",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.366.html",
+			"fichier": "https://api.nga.gov/iiif/25119c6b-17c0-4daa-8589-dfcf2d041b4f/pct:1,1,98,98/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 729,
+			"couleur": 26.4,
+			"fond": "#5e3112",
+			"grand": [
+				1200,
+				1562
+			]
+		},
+		{
+			"id": "fuite-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"joseph",
+				"fuite"
+			],
+			"titre": "La Fuite en Égypte, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.44v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CYA",
+			"fichier": "https://media.getty.edu/iiif/image/ef6eed79-e442-4194-8fa5-f9fe02ced551/pct:16.4,5.4,78.8,73.1/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 726,
+			"couleur": 29.8,
+			"fond": "#7a6551",
+			"grand": [
+				1200,
+				1555
+			]
+		},
+		{
+			"id": "famille-benissant",
+			"genre": "enluminure",
+			"sujets": [
+				"joseph",
+				"famille"
+			],
+			"titre": "L’Enfant Jésus bénit ses parents, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.52",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DM7",
+			"fichier": "https://media.getty.edu/iiif/image/f7af8edd-8022-48cf-8517-48b583a58de0/pct:9.4,6.2,83.7,78.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 756,
+			"couleur": 31.1,
+			"fond": "#856f56",
+			"grand": [
+				1200,
+				1619
+			]
+		},
+		{
+			"id": "famille-jerusalem",
+			"genre": "enluminure",
+			"sujets": [
+				"joseph",
+				"famille"
+			],
+			"titre": "Marie et Joseph conduisent l’Enfant à Jérusalem, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.48v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CY7",
+			"fichier": "https://media.getty.edu/iiif/image/a64fe806-8f68-4e26-887c-f6b8b6e55369/pct:8.9,7.3,84.2,71.2/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 710,
+			"couleur": 42.8,
+			"fond": "#866b5a",
+			"grand": [
+				1200,
+				1520
+			]
+		},
+		{
+			"id": "annonciation-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.124v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V61",
+			"fichier": "https://media.getty.edu/iiif/image/48413653-c5d5-41a5-a25d-0114e1e49f39/pct:19,8.5,79,76/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 763,
+			"couleur": 21.5,
+			"fond": "#8d7856",
+			"grand": [
+				1200,
+				1635
+			]
+		},
+		{
+			"id": "annonciation-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.26",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKN",
+			"fichier": "https://media.getty.edu/iiif/image/3ba4c00c-fe5f-436b-a94b-a6115d626bd5/pct:12.9,2.4,79.2,73.7/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 754,
+			"couleur": 29.9,
+			"fond": "#87694e",
+			"grand": [
+				1200,
+				1617
+			]
+		},
+		{
+			"id": "annonciation-wurtzbourg",
+			"genre": "enluminure",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation, psautier",
+			"auteur": "Wurtzbourg, Allemagne",
+			"date": "v. 1240",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.84.1.recto",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/107TX6",
+			"fichier": "https://media.getty.edu/iiif/image/8c4e9415-3f41-4a49-9319-0260129433f5/pct:2.9,0.6,94.7,98.8/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 758,
+			"couleur": 32.1,
+			"fond": "#917a5a",
+			"grand": [
+				1200,
+				1624
+			]
+		},
+		{
+			"id": "annonciation-sassetta",
+			"genre": "tableau",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Sassetta",
+			"date": "1437-1444",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.26",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458966",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP152118.jpg",
+			"recadrage": [
+				13,
+				17,
+				13,
+				9
+			],
+			"l": 291,
+			"h": 462,
+			"couleur": 19.3,
+			"fond": "#8c653c",
+			"grand": [
+				1133,
+				1800
+			]
+		},
+		{
+			"id": "annonciation-1380",
+			"genre": "tableau",
+			"sujets": [
+				"annonciation"
+			],
+			"titre": "L’Annonciation",
+			"auteur": "Pays-Bas ou France",
+			"date": "années 1380",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1954.393",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1954.393",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1954.393/1954.393_web.jpg",
+			"recadrage": [
+				7,
+				6,
+				7,
+				6
+			],
+			"l": 560,
+			"h": 757,
+			"couleur": 30.6,
+			"fond": "#8e7243",
+			"grand": [
+				1200,
+				1624
+			]
+		},
+		{
+			"id": "visitation-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"visitation"
+			],
+			"titre": "La Visitation, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.28",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKR",
+			"fichier": "https://media.getty.edu/iiif/image/10f8102a-59ab-48c9-8e30-974a7936bbb2/pct:12.1,3.8,80,74.7/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 760,
+			"couleur": 31.2,
+			"fond": "#846d54",
+			"grand": [
+				1200,
+				1630
+			]
+		},
+		{
+			"id": "nativite-duccio",
+			"genre": "tableau",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité, avec les prophètes Isaïe et Ézéchiel",
+			"auteur": "Duccio",
+			"date": "1308-1311",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.8",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.10.html",
+			"fichier": "https://api.nga.gov/iiif/e66c8f60-ee91-46eb-9f70-a87ea34b76d4/pct:25,8,49,86/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 547,
+			"couleur": 24.7,
+			"fond": "#7c614c",
+			"grand": [
+				1200,
+				1173
+			]
+		},
+		{
+			"id": "nativite-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.12",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V5W",
+			"fichier": "https://media.getty.edu/iiif/image/853a6200-7884-4321-a1cb-42afb472c995/pct:2.4,19.1,84.4,68.1/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 640,
+			"couleur": 22.4,
+			"fond": "#84694e",
+			"grand": [
+				1200,
+				1372
+			]
+		},
+		{
+			"id": "nativite-monaco",
+			"genre": "tableau",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité",
+			"auteur": "Lorenzo Monaco",
+			"date": "v. 1406-1410",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.66",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/459007",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DT709.jpg",
+			"recadrage": [
+				3,
+				4,
+				3,
+				4
+			],
+			"niche": true,
+			"l": 560,
+			"h": 366,
+			"couleur": 22.8,
+			"fond": "#7a5936",
+			"grand": [
+				1200,
+				784
+			],
+			"centre": [
+				40,
+				30
+			]
+		},
+		{
+			"id": "nativite-dominicain",
+			"genre": "enluminure",
+			"sujets": [
+				"nativite"
+			],
+			"titre": "La Nativité et l’Annonce aux bergers",
+			"auteur": "Maître des Effigies dominicaines",
+			"date": "v. 1340",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1949.5.87",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.36528.html",
+			"fichier": "https://api.nga.gov/iiif/3b465bdc-823f-4734-b725-5ffd9b3bc08b/pct:15,12,70,62/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 669,
+			"couleur": 32.5,
+			"fond": "#8c7a61",
+			"grand": [
+				1200,
+				1434
+			]
+		},
+		{
+			"id": "mages-giotto",
+			"genre": "tableau",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des mages",
+			"auteur": "Giotto",
+			"date": "v. 1320",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "11.126.1",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/436504",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-31416-001.jpg",
+			"recadrage": [
+				4,
+				4,
+				4,
+				4
+			],
+			"l": 551,
+			"h": 567,
+			"couleur": 28.8,
+			"fond": "#7d5632",
+			"grand": [
+				1200,
+				1235
+			]
+		},
+		{
+			"id": "mages-wurtzbourg",
+			"genre": "enluminure",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des mages, psautier",
+			"auteur": "Wurtzbourg, Allemagne",
+			"date": "v. 1240",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.ML.84.2.recto",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/107TX3",
+			"fichier": "https://media.getty.edu/iiif/image/81a09799-37bd-4c7c-a990-1d4982f12dc8/pct:0.8,0.6,98.4,98.8/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 741,
+			"couleur": 28.3,
+			"fond": "#776450",
+			"grand": [
+				1200,
+				1588
+			]
+		},
+		{
+			"id": "mages-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des mages, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.37v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CYC",
+			"fichier": "https://media.getty.edu/iiif/image/1932696e-cc7c-4fc3-9e29-38f713a2e660/pct:10.5,3.3,83.2,78.6/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 793,
+			"couleur": 31.5,
+			"fond": "#866c58",
+			"grand": [
+				1200,
+				1698
+			]
+		},
+		{
+			"id": "mages-ratisbonne",
+			"genre": "enluminure",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des mages, bénédictionnaire",
+			"auteur": "Ratisbonne, Allemagne",
+			"date": "v. 1030-1040",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MI.90.25v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S5F",
+			"fichier": "https://media.getty.edu/iiif/image/e07fbe5e-1281-4759-a477-57e69c0e7c80/pct:15.7,10.8,78.8,68.9/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 730,
+			"couleur": 27.1,
+			"fond": "#ad8f6f",
+			"grand": [
+				1200,
+				1564
+			]
+		},
+		{
+			"id": "mages-paolo",
+			"genre": "tableau",
+			"sujets": [
+				"mages"
+			],
+			"titre": "L’Adoration des mages",
+			"auteur": "Giovanni di Paolo",
+			"date": "v. 1450",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.13",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.15.html",
+			"fichier": "https://api.nga.gov/iiif/851eaa44-5707-44d8-910e-42c41c557110/pct:42,2,57,96/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 537,
+			"couleur": 31.9,
+			"fond": "#7e6548",
+			"grand": [
+				1200,
+				1151
+			]
+		},
+		{
+			"id": "bapteme-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"bapteme"
+			],
+			"titre": "Le Baptême du Christ, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.53",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DM5",
+			"fichier": "https://media.getty.edu/iiif/image/ab9e4dc3-4d7b-47ef-8b2b-d1d505249114/pct:12.3,5.9,81.2,72.6/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 719,
+			"couleur": 29.5,
+			"fond": "#7f6e56",
+			"grand": [
+				1200,
+				1542
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "pentecote-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.210",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V65",
+			"fichier": "https://media.getty.edu/iiif/image/8cf56275-5275-49e9-b9ec-6ddcd945291c/pct:6,7,88,79/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 712,
+			"couleur": 17.8,
+			"fond": "#9d7e57",
+			"grand": [
+				1200,
+				1526
+			]
+		},
+		{
+			"id": "pentecote-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.91",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DN7",
+			"fichier": "https://media.getty.edu/iiif/image/ce37cc5a-8be7-44ed-86f8-9ce27fd726d2/pct:6,3,85,74/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 724,
+			"couleur": 31.8,
+			"fond": "#977b5c",
+			"grand": [
+				1200,
+				1551
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "pentecote-ratisbonne",
+			"genre": "enluminure",
+			"sujets": [
+				"pentecote"
+			],
+			"titre": "La Pentecôte, bénédictionnaire",
+			"auteur": "Ratisbonne, Allemagne",
+			"date": "v. 1030-1040",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MI.90.47v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S5G",
+			"fichier": "https://media.getty.edu/iiif/image/20afcc0d-d5cd-43e9-88c1-ba36486b7700/pct:14.5,11.7,79.8,68.2/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 719,
+			"couleur": 26.5,
+			"fond": "#b38f6d",
+			"grand": [
+				1200,
+				1541
+			]
+		},
+		{
+			"id": "ascension-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"ascension"
+			],
+			"titre": "L’Ascension, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.188",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V63",
+			"fichier": "https://media.getty.edu/iiif/image/b2ba1858-bd66-4ea2-9b1f-c5054c18c935/pct:5.5,12,75,75/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 793,
+			"couleur": 21.0,
+			"fond": "#897354",
+			"grand": [
+				1200,
+				1699
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "ascension-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"ascension"
+			],
+			"titre": "L’Ascension, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.90v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DN6",
+			"fichier": "https://media.getty.edu/iiif/image/eafd9753-edbf-4be4-99c5-75cb8acc8e08/pct:8,10.5,87.2,68.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 670,
+			"couleur": 31.7,
+			"fond": "#907254",
+			"grand": [
+				1200,
+				1435
+			]
+		},
+		{
+			"id": "ascension-ratisbonne",
+			"genre": "enluminure",
+			"sujets": [
+				"ascension"
+			],
+			"titre": "L’Ascension, bénédictionnaire",
+			"auteur": "Ratisbonne, Allemagne",
+			"date": "v. 1030-1040",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MI.90.45",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S5H",
+			"fichier": "https://media.getty.edu/iiif/image/f1032b5d-a942-450e-bc2e-7af0b9085e82/pct:5,12.5,78,66.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 712,
+			"couleur": 22.7,
+			"fond": "#a68c70",
+			"grand": [
+				1200,
+				1526
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "toussaint-buonaccorso",
+			"genre": "tableau",
+			"sujets": [
+				"couronnement",
+				"toussaint"
+			],
+			"titre": "Le Couronnement de la Vierge, avec des anges et des saints",
+			"auteur": "Niccolò di Buonaccorso",
+			"date": "v. 1380",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.21",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458961",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-19531-102.jpg",
+			"recadrage": [
+				7,
+				5,
+				7,
+				6
+			],
+			"l": 353,
+			"h": 557,
+			"couleur": 22.6,
+			"fond": "#8e6738",
+			"grand": [
+				1145,
+				1800
+			]
+		},
+		{
+			"id": "toussaint-giraldi",
+			"genre": "enluminure",
+			"sujets": [
+				"toussaint"
+			],
+			"titre": "Tous les saints, livre d’heures",
+			"auteur": "Guglielmo Giraldi",
+			"date": "v. 1469",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.109.159v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S6Z",
+			"fichier": "https://media.getty.edu/iiif/image/6dfdc858-9805-4429-8f4d-8d3a6f29dc0c/pct:27,7.5,69,73/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 840,
+			"couleur": 38.3,
+			"fond": "#71694e",
+			"grand": [
+				1194,
+				1800
+			]
+		},
+		{
+			"id": "porte-doree-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"joachim",
+				"immaculee"
+			],
+			"titre": "Joachim et sainte Anne à la Porte dorée, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.20v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKC",
+			"fichier": "https://media.getty.edu/iiif/image/684a3d51-9e33-4d55-b037-51538b9e0349/pct:13.3,3.4,80.2,77.7/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 798,
+			"couleur": 34.5,
+			"fond": "#7b654f",
+			"grand": [
+				1200,
+				1710
+			]
+		},
+		{
+			"id": "joachim-ange-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"joachim",
+				"immaculee"
+			],
+			"titre": "L’Ange annonce à Joachim la conception de Marie, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.19",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKF",
+			"fichier": "https://media.getty.edu/iiif/image/9e12f458-872e-4849-bf65-db2d349dac1b/pct:6.9,5.4,84.4,77.4/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 755,
+			"couleur": 28.6,
+			"fond": "#9d7c5e",
+			"grand": [
+				1200,
+				1618
+			]
+		},
+		{
+			"id": "naissance-vierge-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"naissance-vierge",
+				"anne"
+			],
+			"titre": "La Naissance de la Vierge, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.21",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKD",
+			"fichier": "https://media.getty.edu/iiif/image/cac83a70-ef9f-44a5-97bf-76b105e5dddc/pct:9.2,3.5,80.9,77.5/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 783,
+			"couleur": 33.9,
+			"fond": "#806a50",
+			"grand": [
+				1200,
+				1677
+			]
+		},
+		{
+			"id": "presentation-vierge-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"presentation-vierge"
+			],
+			"titre": "La Présentation de la Vierge au Temple, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.22v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKJ",
+			"fichier": "https://media.getty.edu/iiif/image/67939bc9-e256-4baf-993f-868a2438d132/pct:9.6,4.3,82.4,76.3/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 774,
+			"couleur": 29.8,
+			"fond": "#8b7962",
+			"grand": [
+				1200,
+				1659
+			]
+		},
+		{
+			"id": "anne-alunno",
+			"genre": "tableau",
+			"sujets": [
+				"anne"
+			],
+			"titre": "Sainte Anne, la Vierge et l’Enfant, avec des anges",
+			"auteur": "Niccolò Alunno",
+			"date": "v. 1458-1461",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.107",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/459049",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/LC-1975_1_107-001.jpg",
+			"recadrage": [
+				5,
+				28,
+				5,
+				3
+			],
+			"l": 347,
+			"h": 430,
+			"couleur": 18.1,
+			"fond": "#745a3b",
+			"grand": [
+				1200,
+				1491
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "presentation-byzance",
+			"genre": "enluminure",
+			"sujets": [
+				"presentation"
+			],
+			"titre": "La Présentation de Jésus au Temple, évangéliaire",
+			"auteur": "Byzance",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MB.69.129v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S29",
+			"fichier": "https://media.getty.edu/iiif/image/fc442ebb-babb-485b-b4da-c96b68ddf8b3/pct:19.2,7.1,73.4,79.6/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 547,
+			"h": 840,
+			"couleur": 25.3,
+			"fond": "#92785c",
+			"grand": [
+				1172,
+				1800
+			]
+		},
+		{
+			"id": "presentation-icone",
+			"genre": "tableau",
+			"sujets": [
+				"presentation"
+			],
+			"titre": "La Présentation de Jésus au Temple, icône",
+			"auteur": "Byzance",
+			"date": "XVe siècle",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "31.67.8",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/435828",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DT242201.jpg",
+			"recadrage": [
+				7,
+				9,
+				7,
+				7
+			],
+			"l": 508,
+			"h": 524,
+			"couleur": 23.2,
+			"fond": "#63431c",
+			"grand": [
+				1200,
+				1239
+			]
+		},
+		{
+			"id": "presentation-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"presentation"
+			],
+			"titre": "La Présentation de Jésus au Temple, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.39v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DKZ",
+			"fichier": "https://media.getty.edu/iiif/image/67b8ab4f-8039-4211-b0b2-391bf7d1d1e9/pct:8.5,4.1,80.9,74.4/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 735,
+			"couleur": 29.6,
+			"fond": "#8d7056",
+			"grand": [
+				1200,
+				1574
+			],
+			"centre": [
+				50,
+				10
+			]
+		},
+		{
+			"id": "rameaux-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"rameaux"
+			],
+			"titre": "L’Entrée à Jérusalem, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.62v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CYP",
+			"fichier": "https://media.getty.edu/iiif/image/555c95ec-f9c8-41f0-a814-4db5c4f9b50a/pct:4.7,3.3,86.2,76.1/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 741,
+			"couleur": 32.8,
+			"fond": "#89725e",
+			"grand": [
+				1200,
+				1588
+			]
+		},
+		{
+			"id": "descente-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"douleurs",
+				"tombeau"
+			],
+			"titre": "La Descente de croix, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.79v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DN0",
+			"fichier": "https://media.getty.edu/iiif/image/47b1983d-76d0-4076-9b55-f2a3c38adcf6/pct:8.4,3.2,84.2,75.3/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 728,
+			"couleur": 31.5,
+			"fond": "#846c54",
+			"grand": [
+				1200,
+				1559
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "lamentation-codex",
+			"genre": "tableau",
+			"sujets": [
+				"douleurs",
+				"tombeau"
+			],
+			"titre": "La Lamentation sur le Christ mort",
+			"auteur": "Maître du Codex de saint Georges",
+			"date": "v. 1330-1335",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "61.200.2",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/471905",
+			"fichier": "https://images.metmuseum.org/CRDImages/cl/web-large/DT200610.jpg",
+			"recadrage": [
+				3,
+				24,
+				3,
+				4
+			],
+			"l": 380,
+			"h": 450,
+			"couleur": 23.6,
+			"fond": "#8e6b3b",
+			"grand": [
+				1200,
+				1422
+			]
+		},
+		{
+			"id": "lamentation-buonaccorso",
+			"genre": "tableau",
+			"sujets": [
+				"douleurs",
+				"tombeau"
+			],
+			"titre": "La Lamentation sur le Christ mort",
+			"auteur": "Niccolò di Buonaccorso",
+			"date": "v. 1380",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.20",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458960",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DT3011.jpg",
+			"recadrage": [
+				4,
+				4,
+				4,
+				4
+			],
+			"l": 362,
+			"h": 574,
+			"couleur": 19.8,
+			"fond": "#936838",
+			"grand": [
+				1137,
+				1800
+			]
+		},
+		{
+			"id": "douleurs-franciscain",
+			"genre": "tableau",
+			"sujets": [
+				"douleurs"
+			],
+			"titre": "Notre-Dame de douleur",
+			"auteur": "Maître des Crucifix franciscains",
+			"date": "v. 1270-1275",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.13",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41623.html",
+			"fichier": "https://api.nga.gov/iiif/a0eb9fb8-28a3-4446-b28d-70a4cc50c6e5/pct:2,1,96,42/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 636,
+			"couleur": 23.6,
+			"fond": "#926f48",
+			"grand": [
+				1200,
+				1363
+			]
+		},
+		{
+			"id": "homme-douleurs-giambono",
+			"genre": "tableau",
+			"sujets": [
+				"face",
+				"sacre-coeur"
+			],
+			"titre": "Le Christ de pitié, avec saint François",
+			"auteur": "Michele Giambono",
+			"date": "v. 1430",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "06.180",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/436498",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14108-001.jpg",
+			"recadrage": [
+				14,
+				14,
+				14,
+				8
+			],
+			"l": 326,
+			"h": 487,
+			"couleur": 17.4,
+			"fond": "#6c5132",
+			"grand": [
+				1200,
+				1796
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "christ-benissant-grifo",
+			"genre": "tableau",
+			"sujets": [
+				"majeste",
+				"face"
+			],
+			"titre": "Le Christ bénissant",
+			"auteur": "Grifo di Tancredi",
+			"date": "v. 1310",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.2.b",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.33.html",
+			"fichier": "https://api.nga.gov/iiif/db7a87a5-e219-49fc-a3f3-0ef2248d33a3/pct:7,12,86,83/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 760,
+			"couleur": 27.8,
+			"fond": "#9a7c5f",
+			"grand": [
+				1200,
+				1630
+			],
+			"centre": [
+				50,
+				10
+			]
+		},
+		{
+			"id": "crucifixion-ugolino",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Ugolino da Siena",
+			"date": "v. 1315-1320",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "41.190.31a",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/440985",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP296426.jpg",
+			"recadrage": [
+				5,
+				4,
+				5,
+				4
+			],
+			"l": 419,
+			"h": 575,
+			"couleur": 19.2,
+			"fond": "#785634",
+			"grand": [
+				1200,
+				1648
+			],
+			"centre": [
+				50,
+				10
+			]
+		},
+		{
+			"id": "crucifixion-codex",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Maître du Codex de saint Georges",
+			"date": "v. 1330-1335",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "61.200.1",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/471904",
+			"fichier": "https://images.metmuseum.org/CRDImages/cl/web-large/DT200609.jpg",
+			"recadrage": [
+				4,
+				17,
+				4,
+				4
+			],
+			"l": 379,
+			"h": 494,
+			"couleur": 28.4,
+			"fond": "#88663c",
+			"grand": [
+				1132,
+				1470
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "crucifixion-segna",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Segna di Buonaventura",
+			"date": "v. 1315",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.2",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/460152",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-32065-001.jpg",
+			"recadrage": [
+				8,
+				6,
+				8,
+				6
+			],
+			"l": 383,
+			"h": 550,
+			"couleur": 24.7,
+			"fond": "#79552b",
+			"grand": [
+				1200,
+				1718
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "crucifixion-lorenzetti",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Pietro Lorenzetti",
+			"date": "années 1340",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "2002.436",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/438605",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP278472.jpg",
+			"recadrage": [
+				7,
+				6,
+				7,
+				6
+			],
+			"l": 406,
+			"h": 550,
+			"couleur": 23.2,
+			"fond": "#a57943",
+			"grand": [
+				1200,
+				1624
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "crucifixion-angelico-or",
+			"genre": "tableau",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion",
+			"auteur": "Fra Angelico",
+			"date": "v. 1420-1423",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "43.98.5",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437007",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-31245-001.jpg",
+			"recadrage": [
+				2,
+				3,
+				2,
+				2
+			],
+			"l": 463,
+			"h": 593,
+			"couleur": 24.5,
+			"fond": "#88663b",
+			"grand": [
+				1200,
+				1535
+			]
+		},
+		{
+			"id": "dormition-angleterre",
+			"genre": "enluminure",
+			"sujets": [
+				"dormition"
+			],
+			"titre": "La Mort de la Vierge, Vie du Christ en images",
+			"auteur": "Angleterre",
+			"date": "v. 1190-1200",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "2008.3.92v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109DN9",
+			"fichier": "https://media.getty.edu/iiif/image/69825dfa-0420-4d8e-bc92-f743e873e7fe/pct:12,1,82,77/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 785,
+			"couleur": 28.2,
+			"fond": "#8a6e51",
+			"grand": [
+				1200,
+				1682
+			]
+		},
+		{
+			"id": "assomption-daddi",
+			"genre": "tableau",
+			"sujets": [
+				"assomption"
+			],
+			"titre": "L’Assomption de la Vierge",
+			"auteur": "Bernardo Daddi",
+			"date": "1337-1338",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.58",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458998",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-13487-001.jpg",
+			"recadrage": [
+				20,
+				10,
+				20,
+				5
+			],
+			"l": 359,
+			"h": 407,
+			"couleur": 31.3,
+			"fond": "#705637",
+			"grand": [
+				1200,
+				1359
+			],
+			"centre": [
+				50,
+				30
+			]
+		},
+		{
+			"id": "vierge-berlinghiero",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant",
+			"auteur": "Berlinghiero",
+			"date": "années 1230",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "60.173",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/435658",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-26882-001.jpg",
+			"recadrage": [
+				10,
+				8,
+				10,
+				6
+			],
+			"l": 348,
+			"h": 538,
+			"couleur": 26.8,
+			"fond": "#5b462a",
+			"grand": [
+				1169,
+				1800
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "vierge-lucques",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant",
+			"auteur": "Berlinghiero",
+			"date": "années 1230",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1966.237.a",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1966.237.a",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1966.237.a/1966.237.a_web.jpg",
+			"recadrage": [
+				4,
+				5,
+				4,
+				4
+			],
+			"l": 525,
+			"h": 819,
+			"couleur": 28.2,
+			"fond": "#82684a",
+			"grand": [
+				1155,
+				1800
+			],
+			"centre": [
+				50,
+				10
+			]
+		},
+		{
+			"id": "vierge-byzance",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant sur un trône",
+			"auteur": "Byzance",
+			"date": "v. 1250-1275",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1949.7.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.37004.html",
+			"fichier": "https://api.nga.gov/iiif/c2d64bdd-cb82-4772-b1eb-01b2a9b54d24/pct:2,2,96,95/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 484,
+			"h": 840,
+			"couleur": 24.3,
+			"fond": "#6f4e3a",
+			"grand": [
+				1039,
+				1800
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "vierge-trone-byzance",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant sur un trône courbe",
+			"auteur": "Byzance",
+			"date": "v. 1260-1280",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.35.html",
+			"fichier": "https://api.nga.gov/iiif/0913b166-8770-4215-a3c5-b89b606e0f02/pct:2,2,96,95/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 520,
+			"h": 840,
+			"couleur": 20.7,
+			"fond": "#735035",
+			"grand": [
+				1114,
+				1800
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "vierge-giotto",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant",
+			"auteur": "Giotto",
+			"date": "v. 1310-1315",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.256",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.397.html",
+			"fichier": "https://api.nga.gov/iiif/60f57752-0e44-477c-94e7-18cbf3a7d80f/pct:4,10,92,88/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 751,
+			"couleur": 28.2,
+			"fond": "#807153",
+			"grand": [
+				1200,
+				1608
+			]
+		},
+		{
+			"id": "vierge-segna",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant et neuf anges",
+			"auteur": "Segna di Buonaventura",
+			"date": "v. 1315",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.1",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/460151",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-32064-001.jpg",
+			"recadrage": [
+				9,
+				8,
+				9,
+				12
+			],
+			"l": 370,
+			"h": 499,
+			"couleur": 22.3,
+			"fond": "#634c2c",
+			"grand": [
+				1200,
+				1623
+			],
+			"centre": [
+				50,
+				20
+			]
+		},
+		{
+			"id": "vierge-martini",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant",
+			"auteur": "Simone Martini",
+			"date": "v. 1326",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.12",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/459136",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-29454-001.jpg",
+			"recadrage": [
+				11,
+				9,
+				11,
+				9
+			],
+			"l": 357,
+			"h": 512,
+			"couleur": 32.3,
+			"fond": "#755729",
+			"grand": [
+				1200,
+				1722
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "vierge-ugolino",
+			"genre": "tableau",
+			"sujets": [
+				"vierge"
+			],
+			"titre": "La Vierge à l’Enfant",
+			"auteur": "Ugolino da Siena",
+			"date": "fin des années 1310",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.5",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/459129",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-46124-001.jpg",
+			"recadrage": [
+				7,
+				10,
+				7,
+				4
+			],
+			"l": 359,
+			"h": 538,
+			"couleur": 37.7,
+			"fond": "#806c36",
+			"grand": [
+				1200,
+				1798
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "vierge-medaillon",
+			"genre": "émail",
+			"sujets": [
+				"vierge",
+				"immaculee"
+			],
+			"titre": "La Vierge, médaillon d’émail",
+			"auteur": "Byzance",
+			"date": "v. 1100",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.675",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/464548",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-675s1.jpg",
+			"recadrage": [
+				8,
+				8,
+				8,
+				8
+			],
+			"l": 504,
+			"h": 506,
+			"couleur": 26.9,
+			"fond": "#a09269",
+			"grand": [
+				1200,
+				1204
+			]
+		},
+		{
+			"id": "pierre-medaillon",
+			"genre": "émail",
+			"sujets": [
+				"saint-pierre"
+			],
+			"titre": "Saint Pierre, médaillon d’émail",
+			"auteur": "Byzance",
+			"date": "v. 1100",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.670",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/464543",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-670s1.jpg",
+			"recadrage": [
+				8,
+				8,
+				8,
+				8
+			],
+			"l": 503,
+			"h": 498,
+			"couleur": 25.6,
+			"fond": "#87744f",
+			"grand": [
+				1200,
+				1185
+			]
+		},
+		{
+			"id": "paul-medaillon",
+			"genre": "émail",
+			"sujets": [
+				"saint-paul"
+			],
+			"titre": "Saint Paul, médaillon d’émail",
+			"auteur": "Byzance",
+			"date": "v. 1100",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.673",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/464546",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-673s1.jpg",
+			"recadrage": [
+				8,
+				8,
+				8,
+				8
+			],
+			"l": 503,
+			"h": 500,
+			"couleur": 29.2,
+			"fond": "#8d754c",
+			"grand": [
+				1200,
+				1194
+			]
+		},
+		{
+			"id": "luc-medaillon",
+			"genre": "émail",
+			"sujets": [
+				"saint-luc"
+			],
+			"titre": "Saint Luc, médaillon d’émail",
+			"auteur": "Byzance",
+			"date": "v. 1100",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.671",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/464544",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-671s1.jpg",
+			"recadrage": [
+				8,
+				8,
+				8,
+				8
+			],
+			"l": 503,
+			"h": 506,
+			"couleur": 25.9,
+			"fond": "#8b7d5d",
+			"grand": [
+				1200,
+				1207
+			]
+		},
+		{
+			"id": "georges-medaillon",
+			"genre": "émail",
+			"sujets": [
+				"saint-georges"
+			],
+			"titre": "Saint Georges, médaillon d’émail",
+			"auteur": "Byzance",
+			"date": "v. 1100",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.674",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/464547",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-674s1.jpg",
+			"recadrage": [
+				8,
+				8,
+				8,
+				8
+			],
+			"l": 504,
+			"h": 504,
+			"couleur": 26.4,
+			"fond": "#8c7955",
+			"grand": [
+				1200,
+				1199
+			]
+		},
+		{
+			"id": "jean-medaillon",
+			"genre": "émail",
+			"sujets": [
+				"saint-jean"
+			],
+			"titre": "Saint Jean l’Évangéliste, médaillon d’émail",
+			"auteur": "Byzance",
+			"date": "v. 1100",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.676",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/464549",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-676s1.jpg",
+			"recadrage": [
+				8,
+				8,
+				8,
+				8
+			],
+			"l": 503,
+			"h": 507,
+			"couleur": 23.9,
+			"fond": "#91825f",
+			"grand": [
+				1200,
+				1208
+			]
+		},
+		{
+			"id": "jean-baptiste-medaillon",
+			"genre": "émail",
+			"sujets": [
+				"saint-jean-baptiste"
+			],
+			"titre": "Saint Jean-Baptiste, médaillon d’émail",
+			"auteur": "Byzance",
+			"date": "v. 1100",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.677",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/464550",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/DP-16607-012.jpg",
+			"recadrage": [
+				8,
+				8,
+				8,
+				8
+			],
+			"l": 504,
+			"h": 490,
+			"couleur": 25.6,
+			"fond": "#8b7960",
+			"grand": [
+				1200,
+				1168
+			]
+		},
+		{
+			"id": "matthieu-medaillon",
+			"genre": "émail",
+			"sujets": [
+				"saint-matthieu"
+			],
+			"titre": "Saint Matthieu, médaillon d’émail",
+			"auteur": "Byzance",
+			"date": "v. 1100",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "17.190.672",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/464545",
+			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-672s1.jpg",
+			"recadrage": [
+				8,
+				8,
+				8,
+				8
+			],
+			"l": 504,
+			"h": 497,
+			"couleur": 23.1,
+			"fond": "#9e906e",
+			"grand": [
+				1200,
+				1182
+			]
+		},
+		{
+			"id": "paul-memmi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-paul"
+			],
+			"titre": "Saint Paul",
+			"auteur": "Lippo Memmi",
+			"date": "v. 1330",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "88.3.99",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437065",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP295031.jpg",
+			"recadrage": [
+				7,
+				14,
+				7,
+				3
+			],
+			"l": 273,
+			"h": 518,
+			"couleur": 22.3,
+			"fond": "#6e5238",
+			"grand": [
+				946,
+				1800
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "pierre-memmi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-pierre"
+			],
+			"titre": "Saint Pierre",
+			"auteur": "Lippo Memmi",
+			"date": "années 1350",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.15",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458955",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-14827-001.jpg",
+			"recadrage": [
+				14,
+				20,
+				14,
+				9
+			],
+			"l": 267,
+			"h": 443,
+			"couleur": 21.5,
+			"fond": "#795c33",
+			"grand": [
+				1086,
+				1800
+			],
+			"centre": [
+				50,
+				8
+			]
+		},
+		{
+			"id": "andre-martini",
+			"genre": "tableau",
+			"sujets": [
+				"saint-andre"
+			],
+			"titre": "Saint André",
+			"auteur": "Simone Martini",
+			"date": "v. 1317-1319",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "43.98.12",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437676",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168806.jpg",
+			"recadrage": [
+				7,
+				10,
+				7,
+				8
+			],
+			"l": 406,
+			"h": 513,
+			"couleur": 27.6,
+			"fond": "#72572e",
+			"grand": [
+				1200,
+				1514
+			]
+		},
+		{
+			"id": "barthelemy-martini",
+			"genre": "tableau",
+			"sujets": [
+				"saint-barthelemy"
+			],
+			"titre": "Saint Barthélemy",
+			"auteur": "Simone Martini",
+			"date": "v. 1317-1319",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "43.98.10",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437677",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-12431-001.jpg",
+			"recadrage": [
+				7,
+				10,
+				7,
+				8
+			],
+			"l": 402,
+			"h": 512,
+			"couleur": 21.5,
+			"fond": "#7f623e",
+			"grand": [
+				1200,
+				1526
+			]
+		},
+		{
+			"id": "matthias-martini",
+			"genre": "tableau",
+			"sujets": [
+				"saint-matthias"
+			],
+			"titre": "Saint Matthias",
+			"auteur": "Simone Martini",
+			"date": "v. 1317-1319",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "43.98.11",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437678",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168805.jpg",
+			"recadrage": [
+				7,
+				10,
+				7,
+				8
+			],
+			"l": 400,
+			"h": 513,
+			"couleur": 28.1,
+			"fond": "#8a5730",
+			"grand": [
+				1200,
+				1535
+			]
+		},
+		{
+			"id": "thomas-martini",
+			"genre": "tableau",
+			"sujets": [
+				"saint-thomas"
+			],
+			"titre": "Saint Thomas",
+			"auteur": "Simone Martini",
+			"date": "v. 1317-1319",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "43.98.9",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/437679",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168803.jpg",
+			"recadrage": [
+				7,
+				10,
+				7,
+				8
+			],
+			"l": 402,
+			"h": 512,
+			"couleur": 31.5,
+			"fond": "#775b33",
+			"grand": [
+				1200,
+				1527
+			]
+		},
+		{
+			"id": "marc-constantinople",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-marc"
+			],
+			"titre": "Saint Marc, évangiles",
+			"auteur": "Constantinople",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "98.MB.151.103v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/108DZK",
+			"fichier": "https://media.getty.edu/iiif/image/db485d91-0f94-40bf-b266-7286488593f6/pct:10,11,79,79/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 797,
+			"couleur": 27.6,
+			"fond": "#95754d",
+			"grand": [
+				1200,
+				1707
+			]
+		},
+		{
+			"id": "luc-constantinople",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-luc"
+			],
+			"titre": "Saint Luc, évangiles",
+			"auteur": "Constantinople",
+			"date": "fin du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "98.MB.151.159v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/108DZH",
+			"fichier": "https://media.getty.edu/iiif/image/bee73896-bb55-4440-b1fc-ffcf32644bf1/pct:9,8.5,78,79/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 796,
+			"couleur": 21.1,
+			"fond": "#8f7045",
+			"grand": [
+				1200,
+				1705
+			]
+		},
+		{
+			"id": "francois-sano",
+			"genre": "tableau",
+			"sujets": [
+				"saint-francois"
+			],
+			"titre": "Saint François",
+			"auteur": "Sano di Pietro",
+			"date": "v. 1447",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.50",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458990",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP366050.jpg",
+			"recadrage": [
+				3,
+				3,
+				3,
+				3
+			],
+			"l": 545,
+			"h": 587,
+			"couleur": 25.8,
+			"fond": "#8d6b36",
+			"grand": [
+				1200,
+				1294
+			]
+		},
+		{
+			"id": "antoine-padoue-banco",
+			"genre": "tableau",
+			"sujets": [
+				"saint-antoine-padoue"
+			],
+			"titre": "Saint Antoine de Padoue",
+			"auteur": "Maso di Banco",
+			"date": "v. 1340",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "43.98.13",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/436982",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-26938-001.jpg",
+			"recadrage": [
+				12,
+				14,
+				12,
+				3
+			],
+			"l": 279,
+			"h": 518,
+			"couleur": 20.0,
+			"fond": "#6c5027",
+			"grand": [
+				970,
+				1800
+			],
+			"centre": [
+				50,
+				8
+			]
+		},
+		{
+			"id": "bernardin-sano",
+			"genre": "tableau",
+			"sujets": [
+				"saint-bernardin"
+			],
+			"titre": "Saint Bernardin de Sienne",
+			"auteur": "Sano di Pietro",
+			"date": "v. 1447",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.46",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458986",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DT3034.jpg",
+			"recadrage": [
+				4,
+				4,
+				4,
+				4
+			],
+			"l": 523,
+			"h": 574,
+			"couleur": 16.1,
+			"fond": "#7a5d2b",
+			"grand": [
+				1200,
+				1317
+			]
+		},
+		{
+			"id": "madeleine-memmi",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-marie-madeleine"
+			],
+			"titre": "Sainte Marie-Madeleine",
+			"auteur": "Lippo Memmi",
+			"date": "années 1350",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.14",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458954",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-14829-001.jpg",
+			"recadrage": [
+				14,
+				22,
+				14,
+				9
+			],
+			"l": 270,
+			"h": 431,
+			"couleur": 21.9,
+			"fond": "#8b582c",
+			"grand": [
+				1130,
+				1800
+			],
+			"centre": [
+				50,
+				8
+			]
+		},
+		{
+			"id": "catherine-lorenzetti",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine"
+			],
+			"titre": "Sainte Catherine d’Alexandrie",
+			"auteur": "Pietro Lorenzetti",
+			"date": "v. 1342",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "13.212",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/436908",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/SF%20Lorenzetti.jpg",
+			"recadrage": [
+				4,
+				9,
+				4,
+				1
+			],
+			"l": 356,
+			"h": 562,
+			"couleur": 34.8,
+			"fond": "#bf9b6d",
+			"grand": [
+				1120,
+				1763
+			],
+			"centre": [
+				50,
+				5
+			]
+		},
+		{
+			"id": "catherine-bulgarini",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-catherine"
+			],
+			"titre": "Sainte Catherine d’Alexandrie",
+			"auteur": "Bartolomeo Bulgarini",
+			"date": "v. 1335-1340",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1943.4.20",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.12118.html",
+			"fichier": "https://api.nga.gov/iiif/b4ee3d5d-4397-4e7e-b946-20a22c878230/pct:2,8,96,90/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 511,
+			"h": 840,
+			"couleur": 25.8,
+			"fond": "#93653c",
+			"grand": [
+				1096,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "ambroise-paolo",
+			"genre": "tableau",
+			"sujets": [
+				"saint-ambroise"
+			],
+			"titre": "Saint Ambroise",
+			"auteur": "Giovanni di Paolo",
+			"date": "v. 1465-1470",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.30",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/458970",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DT3022.jpg",
+			"recadrage": [
+				4,
+				4,
+				5,
+				3
+			],
+			"l": 355,
+			"h": 580,
+			"couleur": 20.8,
+			"fond": "#946b39",
+			"grand": [
+				1104,
+				1800
+			],
+			"centre": [
+				50,
+				8
+			]
+		},
+		{
+			"id": "dominique-crivelli-or",
+			"genre": "tableau",
+			"sujets": [
+				"saint-dominique"
+			],
+			"titre": "Saint Dominique",
+			"auteur": "Carlo Crivelli",
+			"date": "1472",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "05.41.1",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/436054",
+			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DT354152.jpg",
+			"recadrage": [
+				24,
+				3,
+				22,
+				4
+			],
+			"l": 197,
+			"h": 581,
+			"couleur": 20.5,
+			"fond": "#776142",
+			"grand": [
+				611,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "nicolas-ambrogi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-nicolas"
+			],
+			"titre": "Saint Nicolas de Bari",
+			"auteur": "Pietro di Giovanni d’Ambrogio",
+			"date": "v. 1435",
+			"musee": "The Metropolitan Museum of Art, New York",
+			"inventaire": "1975.1.28B",
+			"licence": "CC0",
+			"page": "https://www.metmuseum.org/art/collection/search/459258",
+			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP366036.jpg",
+			"recadrage": [
+				16,
+				7,
+				16,
+				7
+			],
+			"l": 194,
+			"h": 535,
+			"couleur": 20.1,
+			"fond": "#875b36",
+			"grand": [
+				653,
+				1800
+			],
+			"centre": [
+				50,
+				0
+			]
+		},
+		{
+			"id": "antoine-nuzi",
+			"genre": "tableau",
+			"sujets": [
+				"saint-antoine-abbe"
+			],
+			"titre": "Saint Antoine, abbé",
+			"auteur": "Puccio di Simone et Allegretto Nuzi",
+			"date": "1354",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1937.1.6.a-c",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.206126.html",
+			"fichier": "https://api.nga.gov/iiif/206772b2-c166-47de-a6b0-c5e0ecb5e899/pct:2,30,25,62/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 352,
+			"h": 840,
+			"couleur": 22.5,
+			"fond": "#94744f",
+			"grand": [
+				755,
+				1800
+			],
+			"centre": [
+				50,
+				15
+			]
+		},
+		{
+			"id": "claire-heiligenkreuz",
+			"genre": "tableau",
+			"sujets": [
+				"sainte-claire"
+			],
+			"titre": "La Mort de sainte Claire",
+			"auteur": "Maître de Heiligenkreuz",
+			"date": "v. 1400-1410",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.5.83",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41698.html",
+			"fichier": "https://api.nga.gov/iiif/2fb43ee0-b4bb-4fea-9868-f265225b18c4/pct:1,1,98,98/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 679,
+			"couleur": 38.2,
+			"fond": "#93724d",
+			"grand": [
+				1200,
+				1455
+			]
+		},
+		{
+			"id": "majeste-venise",
+			"genre": "enluminure",
+			"sujets": [
+				"jugement",
+				"majeste"
+			],
+			"titre": "Le Christ en majesté, avec la Vierge et saint Jean",
+			"auteur": "Maître du Couronnement de Washington, Venise",
+			"date": "v. 1310-1320",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.128",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.128",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.128/1959.128_web.jpg",
+			"recadrage": [
+				2,
+				2,
+				2,
+				2
+			],
+			"l": 560,
+			"h": 757,
+			"couleur": 28.7,
+			"fond": "#997959",
+			"grand": [
+				1200,
+				1623
+			]
+		},
+		{
+			"id": "majeste-missel",
+			"genre": "enluminure",
+			"sujets": [
+				"majeste"
+			],
+			"titre": "Le Christ en majesté, missel",
+			"auteur": "France",
+			"date": "milieu du XIIIe siècle",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MG.80.105",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V77",
+			"fichier": "https://media.getty.edu/iiif/image/167abf42-78cf-4ed7-bbdd-3b2a6e8d28df/pct:4.4,7.5,74.5,70.8/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 521,
+			"h": 840,
+			"couleur": 25.2,
+			"fond": "#766351",
+			"grand": [
+				1117,
+				1800
+			],
+			"centre": [
+				50,
+				8
 			]
 		}
 	]

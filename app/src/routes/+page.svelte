@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage, jourCourant, jourTenu } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { afterNavigate, pushState } from '$app/navigation';
@@ -27,6 +28,7 @@
 		illustrationDeLEcran,
 		oeuvreDeLaCarte,
 		RETABLES,
+		selonDirection,
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
@@ -69,8 +71,9 @@
 	}
 	const vie = journeeVivante(() => date);
 	const jour = $derived(vie.jour);
-	let illustrations = $state.raw<DonneesIllustrations | null>(null);
-	chargerIllustrations().then((d) => (illustrations = d));
+	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrationsLivrees = d));
+	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	const oeuvre = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'jour', jour) : null);
 	const oeuvreAccueil = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'accueil', jour) : null);
 	const jr = $derived(vie.jr);
