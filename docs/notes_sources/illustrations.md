@@ -470,3 +470,64 @@ ainsi qu'une Trinité en trois personnes identiques (Metropolitan, 1975.1.2476).
 | `claire-heiligenkreuz` | La Mort de sainte Claire | Maître de Heiligenkreuz, v. 1400-1410 | [National Gallery of Art, Washington, 1952.5.83](https://www.nga.gov/collection/art-object-page.41698.html) | CC0 |
 | `majeste-venise` | Le Christ en majesté, avec la Vierge et saint Jean | Maître du Couronnement de Washington, Venise, v. 1310-1320 | [Cleveland Museum of Art, 1959.128](https://clevelandart.org/art/1959.128) | CC0 |
 | `majeste-missel` | Le Christ en majesté, missel | France, milieu du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MG.80.105](https://www.getty.edu/art/collection/object/105V77) | CC0 |
+
+## Les bréviaires enluminés (26 déc. 2026)
+
+43 œuvres pour les parties de l'heure (psaumes, hymne, leçons, cantiques, oraison), presque toutes des initiales et des miniatures de
+psautiers, de bréviaires, de bibles et de livres de chœur. Licence lue dans la notice de chaque musée ; chacune regardée une à une.
+
+- **Psaumes** : le psautier se divisait en parties, et chaque psaume qui en ouvre une a son image. Vue sur les feuillets mêmes, au
+  psautier de Bute (Getty, 92.MK.92) et à la Bible historiale (84.MA.40.1) : 26, David montre ses yeux ou
+  reçoit l'onction ; 38, David montre sa bouche ; 80, David et les cloches ; 97, les clercs chantent ; 109, la Trinité. Au psaume 1, David musicien dans l'initiale
+  *Beatus vir* (feuillets de Cleveland).
+- **Sept psaumes de la pénitence** : David pénitent (voir plus haut). Autres psaumes : David, une image différente à chaque heure.
+- **Cantiques** : le Benedictus est le cantique de Zacharie (Luc 1, 68-79) : l'annonce de l'ange, la naissance de saint Jean-Baptiste.
+  Le Magnificat est dit à la Visitation (Luc 1, 46-55), le Nunc dimittis à la Présentation au Temple (Luc 2, 29-32).
+- **Leçons et capitules** : l'auteur du livre lu ; un prophète, Salomon, quand il n'a pas d'image propre.
+- Écartés : les initiales du psaume 68 où David nu est dans l'eau, le fou du psaume 52, un roi que le musée ne nomme qu'avec un doute.
+
+| Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
+|---|---|---|---|---|
+| `david-yeux-mandeville` | David montre ses yeux (psaume 26), Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 277v](https://www.getty.edu/art/collection/object/103S14) | CC0 |
+| `david-bouche-mandeville` | David montre sa bouche (psaume 38), Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 281](https://www.getty.edu/art/collection/object/107SNV) | CC0 |
+| `david-cloches-mandeville` | David joue des cloches (psaume 80), Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 290v](https://www.getty.edu/art/collection/object/105TW4) | CC0 |
+| `david-bouche-bute` | David montre sa bouche (psaume 38), psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 52v](https://www.getty.edu/art/collection/object/103RXK) | CC0 |
+| `david-harpe-bute` | David joue de la harpe, psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 61v](https://www.getty.edu/art/collection/object/107SGD) | CC0 |
+| `david-onction-bute` | L’Onction de David (psaume 26), psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 32v](https://www.getty.edu/art/collection/object/103RXH) | CC0 |
+| `david-genoux-bute` | David à genoux en prière, psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 5](https://www.getty.edu/art/collection/object/109CV3) | CC0 |
+| `david-prie-bute` | David en prière, psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 205](https://www.getty.edu/art/collection/object/108FT2) | CC0 |
+| `david-dieu-bute` | David montre Dieu, psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 139v](https://www.getty.edu/art/collection/object/108ES7) | CC0 |
+| `clercs-bute` | Clercs au chœur (psaume 97), psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 138v](https://www.getty.edu/art/collection/object/105SZ3) | CC0 |
+| `clercs-livre-bute` | Trois clercs chantent dans un livre, psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 210](https://www.getty.edu/art/collection/object/109CXG) | CC0 |
+| `clercs-lutrin-bute` | Clercs au lutrin, psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 214v](https://www.getty.edu/art/collection/object/109CXP) | CC0 |
+| `trinite-bute` | La Trinité (psaume 109), psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 162](https://www.getty.edu/art/collection/object/105SZ6) | CC0 |
+| `ange-trompette-bute` | Un ange sonne de la trompette, psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 231v](https://www.getty.edu/art/collection/object/105SZ8) | CC0 |
+| `anges-prient-bute` | Deux anges en prière, psautier | Maître de Bute, v. 1285 | [J. Paul Getty Museum, Los Angeles, 92.MK.92, fol. 223v](https://www.getty.edu/art/collection/object/109CXR) | CC0 |
+| `trinite-mandeville` | La Trinité, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 3v](https://www.getty.edu/art/collection/object/105TV4) | CC0 |
+| `majeste-evangelistes-mandeville` | Le Christ en majesté et les quatre évangélistes, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 1](https://www.getty.edu/art/collection/object/103S10) | CC0 |
+| `david-scribe-cypres` | Initiale S, le roi David écrit, livre de chœur | Maître des Cyprès, années 1430 | [National Gallery of Art, Washington, 1964.8.1218](https://www.nga.gov/collection/art-object-page.48370.html) | CC0 |
+| `david-oratoire-cypres` | Initiale N, David en prière, livre de chœur | Maître des Cyprès, années 1430 | [National Gallery of Art, Washington, 1964.8.1225](https://www.nga.gov/collection/art-object-page.48377.html) | CC0 |
+| `david-initiale-i-cypres` | Initiale I, avec David, livre de chœur | Maître des Cyprès, années 1430 | [National Gallery of Art, Washington, 1964.8.1227](https://www.nga.gov/collection/art-object-page.48379.html) | CC0 |
+| `david-rouleau-cypres` | Initiale D, David au rouleau, livre de chœur | Maître des Cyprès, années 1430 | [National Gallery of Art, Washington, 1964.8.1230](https://www.nga.gov/collection/art-object-page.48382.html) | CC0 |
+| `moines-choeur-cypres` | Initiale T, moines bénédictins chantant devant un autel, livre de chœur | Maître des Cyprès, années 1430 | [National Gallery of Art, Washington, 1964.8.1219](https://www.nga.gov/collection/art-object-page.48371.html) | CC0 |
+| `prophete-cypres` | Initiale L, un prophète de l’Ancien Testament, livre de chœur | Maître des Cyprès, années 1430 | [National Gallery of Art, Washington, 1964.8.1229](https://www.nga.gov/collection/art-object-page.48381.html) | CC0 |
+| `prophete-lorenzo` | Initiale E, un prophète en prière | Lorenzo Monaco, 1410-1413 | [National Gallery of Art, Washington, 1950.1.8](https://www.nga.gov/collection/art-object-page.37044.html) | CC0 |
+| `enfants-strozzi` | Initiale Q, une procession d’enfants | Zanobi Strozzi, années 1430 | [National Gallery of Art, Washington, 2013.130.1](https://www.nga.gov/collection/art-object-page.75789.html) | CC0 |
+| `reine-anges-lucie` | Marie, Reine du Ciel, et le concert des anges | Maître de la Légende de sainte Lucie, v. 1485-1500 | [National Gallery of Art, Washington, 1952.2.13](https://www.nga.gov/collection/art-object-page.41595.html) | CC0 |
+| `couronnement-anges-gaddi` | Le Couronnement de la Vierge, avec six anges | Agnolo Gaddi, v. 1390 | [National Gallery of Art, Washington, 1939.1.203](https://www.nga.gov/collection/art-object-page.344.html) | CC0 |
+| `zacharie-annonce` | L’Ange apparaît à Zacharie dans le Temple | Italie, v. 1400 | [National Gallery of Art, Washington, 1948.11.131](https://www.nga.gov/collection/art-object-page.34775.html) | CC0 |
+| `naissance-baptiste-italie` | La Naissance de saint Jean-Baptiste, et Zacharie écrit son nom | Italie, fin du XIIIe siècle | [National Gallery of Art, Washington, 1950.1.7](https://www.nga.gov/collection/art-object-page.37043.html) | CC0 |
+| `david-beatus-liege` | Initiale B (Beatus vir), David à la harpe et Goliath, psautier | Flandre, Liège (?), v. 1260 | [Cleveland Museum of Art, 1953.145.1](https://clevelandart.org/art/1953.145.1) | CC0 |
+| `david-luth-bologne` | Initiale E (Exsultate Deo), David joue du luth, psautier de chœur | Italie, Bologne, v. 1408 | [Cleveland Museum of Art, 1953.641](https://clevelandart.org/art/1953.641) | CC0 |
+| `david-autel-oxford` | Initiale D, David devant l’autel (psaume 101), psautier | Angleterre, Oxford (?), v. 1270-1280 | [Cleveland Museum of Art, 2006.8](https://clevelandart.org/art/2006.8) | CC0 |
+| `david-livre-oxford` | Initiale E, David assis avec un livre, psautier | Angleterre, Oxford (?), v. 1270-1280 | [Cleveland Museum of Art, 1999.124](https://clevelandart.org/art/1999.124) | CC0 |
+| `david-onction-france` | Initiale D (Dominus illuminatio mea), Samuel sacre David, psautier | France du Nord-Est, v. 1270-1290 | [Cleveland Museum of Art, 1985.82](https://clevelandart.org/art/1985.82) | CC0 |
+| `david-psalterion` | Initiale B (Beatus vir), David joue du psaltérion, psautier de chœur | Maître des Vitæ imperatorum, v. 1430-1450 | [Cleveland Museum of Art, 2011.50](https://clevelandart.org/art/2011.50) | CC0 |
+| `david-giraldi` | Initiale A, avec le roi David, livre de chœur | Guglielmo Giraldi, v. 1470-1480 | [Cleveland Museum of Art, 1953.21](https://clevelandart.org/art/1953.21) | CC0 |
+| `majeste-prophetes-florence` | Initiale A, le Christ en majesté, le roi David et les prophètes, graduel | Italie, Florence (?), v. 1300-1340 | [Cleveland Museum of Art, 1952.107](https://clevelandart.org/art/1952.107) | CC0 |
+| `moines-vierge-italie` | Initiale S, la Vierge et les anges, et des moines qui chantent, graduel | Italie du Sud, v. 1270 | [Cleveland Museum of Art, 1951.313](https://clevelandart.org/art/1951.313) | CC0 |
+| `salomon-giraldi` | Initiale D, le roi Salomon, livre de chœur | Guglielmo Giraldi, v. 1470-1480 | [Cleveland Museum of Art, 1951.548](https://clevelandart.org/art/1951.548) | CC0 |
+| `cour-celeste-gherarducci` | Initiale G (Gaudeamus omnes), la Cour céleste, graduel | Don Silvestro dei Gherarducci, 1371-1377 | [Cleveland Museum of Art, 1930.105](https://clevelandart.org/art/1930.105) | CC0 |
+| `prophete-monaco` | Initiale D, un prophète, graduel | Lorenzo Monaco, 1409-1410 | [Cleveland Museum of Art, 1949.536](https://clevelandart.org/art/1949.536) | CC0 |
+| `naissance-baptiste-flandes` | La Naissance de saint Jean-Baptiste, et son nom | Juan de Flandes, 1496-1499 | [Cleveland Museum of Art, 1975.3](https://clevelandart.org/art/1975.3) | CC0 |
+| `david-bourdichon` | Le roi David (psaume 50), livre d’heures | Jean Bourdichon, v. 1500 | [Cleveland Museum of Art, 1985.81](https://clevelandart.org/art/1985.81) | CC0 |

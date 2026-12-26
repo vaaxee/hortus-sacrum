@@ -55,6 +55,16 @@ export interface DonneesIllustrations {
 	pages: Record<string, string[] | Record<string, string[]>>;
 	/** Office → heure → sujets, à la manière des livres d'heures ; le Bréviaire romain n'y est pas : il suit le jour. */
 	heures: Record<'parvum' | 'sacre-coeur', Record<string, string[]>>;
+	/** Dans les bréviaires, une œuvre par partie de l'heure (office/enluminures.ts). */
+	enluminures: {
+		/** Psaume (Vulgate) → l'image que les psautiers lui donnent. */
+		psaumes: { propres: Record<string, string[]>; defaut: string[] };
+		cantiques: Record<string, string[]>;
+		/** Après la scène du passage et l'auteur sacré : livres (« Pr, Qo ») → figure. */
+		lecons: { livres: Record<string, string[]>; defaut: string[] };
+		hymne: Record<Breviaire, string[]>;
+		oraison: Record<Breviaire, string[]>;
+	};
 	lectures: {
 		/** Livre de la Bible → l'auteur sacré ou la figure du livre, par ordre de préférence. */
 		livres: Record<string, string[]>;
@@ -132,6 +142,9 @@ const premiere = (regles: Regle[], j: JourIllustre) => regles.find((r) => vaut(r
 /** Sujets de la fête ou du saint du jour ; null les jours qui n'ont pas d'image à eux. */
 export const sujetsDeLaFete = (d: DonneesIllustrations, j: JourIllustre): string[] | null => premiere(d.fetes, j) ?? null;
 
+/** Sujets du temps liturgique ; aucun après la Pentecôte. */
+export const sujetsDuTemps = (d: DonneesIllustrations, j: JourIllustre): string[] => premiere(d.temps, j) ?? [];
+
 /** Sujets du jour : la fête, sinon le temps liturgique, sinon la dévotion du jour de la semaine. */
 export const sujetsDuJour = (d: DonneesIllustrations, j: JourIllustre): string[] =>
 	sujetsDeLaFete(d, j) ?? premiere(d.temps, j) ?? premiere(d.semaine, j) ?? [];
@@ -145,10 +158,10 @@ const preferees = (d: DonneesIllustrations, o: Oeuvre[]) => {
 	return or.length ? or : o;
 };
 
-/** Les œuvres de ces sujets, dans l'ordre où elles passent à partir de cette date : une autre en tête chaque jour. */
-function aTourDeRole(d: DonneesIllustrations, sujets: string[], date: string): Oeuvre[] {
+/** Les œuvres de ces sujets, dans l'ordre où elles passent à partir de cette date : une autre en tête chaque jour (`pas` : la n-ième suivante). */
+export function aTourDeRole(d: DonneesIllustrations, sujets: string[], date: string, pas = 1): Oeuvre[] {
 	const tourner = (o: Oeuvre[]) => {
-		const rang = o.length && Math.round(Date.parse(date + 'T12:00:00Z') / 864e5) % o.length;
+		const rang = o.length && (Math.round(Date.parse(date + 'T12:00:00Z') / 864e5) * pas) % o.length;
 		return [...o.slice(rang), ...o.slice(0, rang)];
 	};
 	const o = avecSujets(d, sujets);
