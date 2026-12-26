@@ -60,7 +60,13 @@ test('l’office reste proche, et ne bouge ni au chargement de l’œuvre ni d�
 	await page.goto(url('parvum'));
 	const texte = page.locator('.texte-heure');
 	await expect(page.locator('.illustration img')).toBeAttached({ timeout: 60_000 });
-	const haut = () => texte.evaluate((e) => Math.round(e.getBoundingClientRect().top + scrollY));
+	// la page glisse un peu pendant son fondu d'entrée : on mesure une fois posée, polices chargées
+	const haut = () =>
+		texte.evaluate(async (e) => {
+			await document.fonts.ready;
+			await Promise.all((e.closest('main')?.getAnimations() ?? []).map((a) => a.finished));
+			return Math.round(e.getBoundingClientRect().top + scrollY);
+		});
 	const avant = await haut();
 	laisser();
 	await expect(page.locator('.illustration img')).toHaveJSProperty('complete', true);
