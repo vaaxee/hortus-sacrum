@@ -97,6 +97,22 @@ describe('langue des paragraphes latins', () => {
 		}
 		expect(latins).toBeGreaterThan(50);
 	});
+	it('Hamon : chaque note de bas de page est marquée, rien d’autre ne l’est, et le texte ne change pas', () => {
+		const { entrees } = JSON.parse(
+			readFileSync(join(import.meta.dirname, '..', '..', '..', 'data', 'recueils', 'hamon.json'), 'utf-8')
+		) as { entrees: { corps: string }[] };
+		expect(entrees).toHaveLength(443);
+		for (const { corps } of entrees) {
+			const [texte, notes] = corps.split('\n\n### Notes\n\n');
+			const lignes = notes.split('\n\n');
+			// numérotées de suite, chacune à son rang
+			expect(lignes.map((l) => Number.parseInt(l, 10))).toEqual(lignes.map((_, k) => k + 1));
+			const h = rendreLecture(corps);
+			expect(h.match(/ class="note"/g)).toHaveLength(lignes.length);
+			expect(rendreLecture(texte)).not.toContain('class="note"');
+			expect(h.replaceAll(' class="note"', '').replaceAll(' lang="la"', '')).toBe(rendre(corps));
+		}
+	});
 	it('un paragraphe français qui cite du latin reste français', () => {
 		expect(estLatin(nu('Au commencement, il est bon de dire : *Domine Deus, da nobis pacem*'))).toBe(false);
 	});

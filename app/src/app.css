@@ -510,6 +510,18 @@ body {
 	margin-top: calc(var(--hs-ligne) / -4);
 }
 
+/* ---- notes de bas de page du livre (Hamon, Chaignon) : petit corps, serrées, le numéro en saillie ---- */
+.hs .lecture p.note {
+	margin: 0 0 calc(var(--hs-ligne) / 5);
+	padding-inline-start: 1.7em;
+	font-size: 0.84em;
+	line-height: 1.45;
+	text-align: start;
+	text-indent: -1.7em;
+	font-feature-settings: 'locl' 0; /* en latin, EB Garamond met « v » pour « u » : on garde les lettres du livre */
+	text-wrap: pretty;
+}
+
 /* ---- lettrine : la première lettre d'une prière, en rubrique, sur deux lignes ----
    Seulement sur la page d'une prière (premier bloc de texte, hors vers et hors latin en regard)
    et sur la première prière d'une pratique ; jamais devant un ℣/℟. */
