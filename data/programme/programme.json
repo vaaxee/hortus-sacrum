@@ -264,17 +264,17 @@
     {
       "id": "prog:cordon-gloria",
       "titre": "Cordon de saint Joseph : sept Gloria Patri",
-      "motif": {"fins": ["adoration"], "objets": ["trinite", "saint-joseph"], "note": "pratique du cordon de saint Joseph : sept Gloria Patri pour la pureté (Beringer 1925, t. II, n° 266)",
+      "motif": {"fins": ["adoration", "demande"], "objets": ["trinite", "saint-joseph"], "note": "pratique du cordon de saint Joseph : sept Gloria Patri pour la pureté (Beringer 1925, t. II, n° 266)",
         "pourquoi": [
-          {"texte": "Chaque jour, sept Gloria Patri en l’honneur de saint Joseph : pratique conseillée, non obligatoire.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. II, n° 266"}
+          {"texte": "Chaque jour, sept Gloria Patri en l’honneur de saint Joseph : pratique conseillée, non obligatoire. La prière pour la pureté s’y joint.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. II, n° 266"}
         ]},
-      "revision": 2,
+      "revision": 3,
       "quand": {
         "sauf": {
           "jours_semaine": [3]
         }
       },
-      "source": "SPEC § 11 : une seule page pour les Gloria ; audit du corpus A11 : la notice de Beringer en tête",
+      "source": "SPEC § 11 : une seule page pour les Gloria ; audit du corpus A11 : la notice de Beringer en tête ; décision de l'utilisateur du 26 déc. 2026 : la prière à saint Joseph pour la pureté chaque jour, et non plus le mercredi seulement",
       "page": {
         "moment": "matin",
         "ordre": 20,
@@ -285,6 +285,9 @@
           },
           {
             "texte": "hortus:cordon-sept-gloria"
+          },
+          {
+            "texte": "beringer:saint-joseph-purete"
           }
         ]
       }

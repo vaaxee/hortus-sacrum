@@ -17,7 +17,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Prière du matin | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
 | Salve Regina **avec ses versets**, « le matin » | ordinaire | Beringer 1925, t. I, n° 429 (Pie VI, 5 avril 1786) | source trouvée ✔ |
 | Intentions particulières du jour | ordinaire | champ libre | — |
-| Cordon de saint Joseph : 7 Gloria Patri (optionnel) ; d'autres consécrations pourront s'ajouter | ordinaire | règle et indulgences : Beringer 1925 / Ench. 1952 | à vérifier (A_FOURNIR n° 3) |
+| Cordon de saint Joseph : 7 Gloria Patri, puis la prière pour la pureté (n° 473 ; optionnel) ; d'autres consécrations pourront s'ajouter | ordinaire | règle et indulgences : Beringer 1925 / Ench. 1952 | à vérifier (A_FOURNIR n° 3) |
 
 ## Propre du jour (rempli automatiquement)
 | Élément | Étiquette | Source |
