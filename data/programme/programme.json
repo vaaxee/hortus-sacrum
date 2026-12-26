@@ -436,31 +436,12 @@
         "pourquoi": [
           {"texte": "Trois fois le jour, pour les agonisants.", "source": "Votre livret, p. 6"}
         ]},
-      "revision": 2,
-      "source": "Arbitrage du 19 nov. : à l'Angélus de midi et dans les prières du matin et du soir, sans ligne propre",
+      "revision": 3,
+      "source": "Décision de l'utilisateur du 26 déc. 2026 : aux trois Angélus (matin, midi, soir), et non plus dans les prières du matin et du soir ; toujours trois fois par jour, sans ligne propre",
       "insertions": [
-        {
-          "hote": "prog:priere-du-matin",
-          "point": "fin",
-          "sections": [
-            {
-              "texte": "jardin:priere-pour-les-agonisants"
-            }
-          ]
-        },
         {
           "hote": "prog:angelus",
           "point": "apres-oraison",
-          "heure": "12:00",
-          "sections": [
-            {
-              "texte": "jardin:priere-pour-les-agonisants"
-            }
-          ]
-        },
-        {
-          "hote": "prog:priere-du-soir",
-          "point": "fin",
           "sections": [
             {
               "texte": "jardin:priere-pour-les-agonisants"
