@@ -9,13 +9,22 @@
 	import type { FetePerso, NoteJour } from '#lib/types.ts';
 	import { ecrireTemperament, lireTemperament, NOMS, NOTE_TEMPERAMENT, type Temperament } from '#lib/examen/temperaments.ts';
 	import Reglages from '#lib/Reglages.svelte';
+	import AvisCompte from '#lib/AvisCompte.svelte';
+	import MonCompte, { type Etape } from '#lib/MonCompte.svelte';
+	import { page } from '$app/state';
 
 	/**
-	 * Le Profil, une seule page (REFONTE § 4.1) : profil spirituel en tête, puis les entrées (Historique, Couronnes,
+	 * Le Profil, une seule page (REFONTE § 4.1) : le compte, le profil spirituel, puis les entrées (Historique, Couronnes,
 	 * Fêtes personnelles, Imprimer), puis les réglages techniques. L'ancienne adresse /reglages mène à « #reglages ».
 	 * Profil spirituel : sacrements reçus, consécrations, saint patron et saints aimés.
 	 * Chaque ligne est une fête personnelle (même table que /fetes) : anniversaire rappelé, saint rappelé la veille.
 	 */
+	// « Retrouver mes données », sur l'écran d'accueil d'une app neuve, mène droit à la connexion
+	let compte = $state<Etape>(page.url.searchParams.get('compte') === 'connexion' ? 'connexion' : 'repos');
+	function creerCompte() {
+		compte = 'creer';
+		document.getElementById('compte')?.scrollIntoView({ block: 'start' });
+	}
 	const fetes = vivant(async () => (await db.fetes.toArray()).filter((f) => !f.supprimeLe), [] as FetePerso[]);
 	const SACREMENTS: [string, string][] = [
 		['bapteme', 'Baptême'],
@@ -149,6 +158,8 @@
 		</p>
 	</div>
 
+	<MonCompte bind:etape={compte} />
+
 	<section>
 		<h2>Sacrements reçus</h2>
 		{#each SACREMENTS as [cle, nom] (cle)}
@@ -171,6 +182,8 @@
 			</div>
 		{/each}
 	</section>
+
+	{#if $fetes.some((f) => f.profil)}<AvisCompte creer={creerCompte} />{/if}
 
 	{#each RUBRIQUES as [cle, nom, aide, libelleDate] (cle)}
 		<section>
@@ -244,7 +257,7 @@
 		<a href="#couronnes"><span class="pc">Couronnes</span><em>les quêtes achevées</em></a>
 		<a href="/fetes"><span class="pc">Fêtes personnelles</span><em>anniversaires et saints aimés</em></a>
 		<a href="/imprimer"><span class="pc">Imprimer</span><em>livret, fiche du jour, calendrier</em></a>
-		<a href="#reglages"><span class="pc">Réglages</span><em>compte, rappels, apparence, sauvegarde, corbeille</em></a>
+		<a href="#reglages"><span class="pc">Réglages</span><em>rappels, apparence, sauvegarde, corbeille</em></a>
 	</nav>
 
 	<section class="tresor" id="couronnes">

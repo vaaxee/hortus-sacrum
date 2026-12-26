@@ -2,10 +2,11 @@
 	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage, jourCourant, jourTenu } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
-	import { afterNavigate, pushState } from '$app/navigation';
+	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { introitVersCorps, iso, RANG, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
+	import { appNeuve } from '#lib/sync.ts';
 	import { deploie } from '#lib/deploiement.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Case from '#lib/design/Case.svelte';
@@ -332,6 +333,13 @@
 			/* stockage indisponible */
 		}
 	}
+	// app neuve ou réinstallée, sans compte : « Retrouver mes données »
+	let neuve = $state(false);
+	appNeuve().then((oui) => (neuve = oui));
+	function retrouver() {
+		entrer();
+		goto('/profil?compte=connexion#compte');
+	}
 	// cartes de communion : les intentions du jour affiché, plein écran
 	// (l'état est dans l'historique : le bouton retour du téléphone ferme la carte, et ne quitte pas l'app)
 	const carte = $derived(page.state.carte ?? null);
@@ -378,6 +386,7 @@
 		avancement={total ? faits / total : 0}
 		oeuvre={oeuvreAccueil}
 		{entrer}
+		retrouver={neuve ? retrouver : undefined}
 	/>
 {:else if nouvelle && estAujourdhui}
 	<div class="voile-couronne" role="dialog" aria-modal="true" aria-label="Couronne achevée : {nouvelle.titre}">

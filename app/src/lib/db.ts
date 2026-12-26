@@ -16,8 +16,9 @@ import type {
 import type { ReglageProgramme } from './programme/types.ts';
 import type { CombatExamen } from './examen/carnet.ts';
 import { TABLES } from './types';
+import { propreALAppareil } from './sync-reglages.ts';
 
-/** Base locale (IndexedDB). La synchronisation entre appareils viendra s'y brancher (étape 6). */
+/** Base locale (IndexedDB) ; la synchronisation avec le compte s'y branche (sync.ts). */
 export class HebdoDB extends Dexie {
 	textes!: Table<Texte, string>;
 	pratiques!: Table<Pratique, string>;
@@ -35,7 +36,7 @@ export class HebdoDB extends Dexie {
 	/** Combats d'examen particulier : un par examen choisi, un seul actif (examen/carnet.ts). */
 	examens!: Table<CombatExamen, string>;
 	/** File d'envoi vers le serveur (voir sync.ts). */
-	sortie!: Table<{ cle: string; collection: string; id: string; efface: boolean; contenu: unknown }, string>;
+	sortie!: Table<{ cle: string; collection: string; id: string; efface: boolean; contenu: unknown; quand?: string }, string>;
 
 	constructor(nom = 'hebdomada') {
 		super(nom);
@@ -128,14 +129,30 @@ export async function supprimerDefinitivement(nom: NomTable, id: string): Promis
 	});
 }
 
+/** Même contenu, quel que soit l'ordre des champs : le serveur (jsonb) ne le garde pas. */
+export function pareil(a: unknown, b: unknown): boolean {
+	if (Object.is(a, b)) return true;
+	if (typeof a !== 'object' || typeof b !== 'object' || !a || !b || Array.isArray(a) !== Array.isArray(b)) return false;
+	const [x, y] = [a, b] as Record<string, unknown>[];
+	const cles = Object.keys(x).filter((k) => x[k] !== undefined);
+	return cles.length === Object.keys(y).filter((k) => y[k] !== undefined).length && cles.every((k) => pareil(x[k], y[k]));
+}
+
+/** Le contenu est encore celui de l'original (livret ou source vérifiée). */
+export function fidele(o: Base): boolean {
+	if (!o.original) return false;
+	const c = contenu(o);
+	return o.original === c || pareil(JSON.parse(o.original), JSON.parse(c));
+}
+
 /** Le rang dans une liste n'est pas du contenu : le changer ne fait pas d'un objet un objet « modifié ». */
-function sansOrdre(json: string): string {
+function sansOrdre(json: string): Record<string, unknown> {
 	const { ordre, ...reste } = JSON.parse(json) as Record<string, unknown>;
-	return JSON.stringify(reste);
+	return reste;
 }
 
 export function estModifie(o: Base): boolean {
-	return !!o.original && sansOrdre(o.original) !== sansOrdre(contenu(o));
+	return !!o.original && !pareil(sansOrdre(o.original), sansOrdre(contenu(o)));
 }
 
 /** Revient à l'état d'origine (livret ou source vérifiée) ; l'état actuel passe dans l'historique. */
@@ -171,8 +188,8 @@ export async function exporter(): Promise<Sauvegarde> {
 	const tables: Record<string, unknown[]> = {};
 	for (const nom of [...TABLES, 'programme', 'examens', 'versions', 'coches', 'faits', 'meta'] as const) {
 		tables[nom] = await (db[nom] as Table).toArray();
-		// l'identifiant de l'appareil et son abonnement aux rappels ne valent que pour lui
-		if (nom === 'meta') tables[nom] = (tables[nom] as { cle: string }[]).filter((m) => m.cle !== 'appareil' && m.cle !== 'rappels-etat');
+		// l'identifiant de l'appareil, son abonnement aux rappels et l'état de sa synchronisation ne valent que pour lui
+		if (nom === 'meta') tables[nom] = (tables[nom] as { cle: string }[]).filter((m) => !propreALAppareil(m.cle));
 	}
 	return { format: 'hebdomada', version: 1, date: maintenant(), tables };
 }
@@ -187,10 +204,12 @@ export async function importer(s: Sauvegarde, mode: 'remplacer' | 'fusionner'): 
 		noms.map((x) => db[x] as Table),
 		async () => {
 			for (const nom of noms) {
-				const lignes = (s.tables[nom] ?? []) as Record<string, unknown>[];
+				let lignes = (s.tables[nom] ?? []) as Record<string, unknown>[];
+				if (nom === 'meta') lignes = lignes.filter((l) => !propreALAppareil(l.cle as string));
 				const t = db[nom] as Table;
 				if (mode === 'remplacer') {
-					await t.clear();
+					if (nom === 'meta') await db.meta.filter((m) => !propreALAppareil(m.cle)).delete();
+					else await t.clear();
 					await t.bulkPut(lignes);
 					n += lignes.length;
 					continue;

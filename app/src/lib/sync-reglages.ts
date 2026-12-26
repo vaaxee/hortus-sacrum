@@ -1,0 +1,83 @@
+/**
+ * Ce que l'app garde hors des tables : clés de `meta` (IndexedDB) et de `localStorage`. Chaque clé est rangée ici, soit
+ * avec les réglages de l'utilisateur (collection « reglages » du compte), soit avec ce qui ne vaut que pour l'appareil ;
+ * le test sync-reglages.test.ts refuse une clé oubliée.
+ */
+
+/** Clés de `meta` gardées dans le compte (document « meta:<clé> »). `rappels` : sans `actif`, propre à l'appareil. */
+export const META_DU_COMPTE = [
+	'rappels',
+	'couronnes-vues',
+	'communion-intentions',
+	'recueils-masques',
+	'marque-somme',
+	'programme-v1',
+	'liste-v1-archive'
+] as const;
+/** Listes : à la première connexion, celles de l'appareil et du compte se réunissent. */
+export const META_LISTES: readonly string[] = ['couronnes-vues', 'communion-intentions', 'recueils-masques'];
+
+/** Suivi des livraisons (seed.ts, roues.ts) : dit ce que cette base-ci a reçu, donc propre à l'appareil. */
+export const META_LIVRAISON = [
+	'amorce',
+	'sources',
+	'revisions',
+	'roues',
+	'roues-champs',
+	'roues-litanies',
+	'devotions-textes',
+	'dimensions-etiquettes',
+	'pages-composees-retirees',
+	'doublons-liguori1841-retires',
+	'profil-rappels',
+	'roue-chapelets-retiree',
+	'plan-dates-2026-12-25'
+] as const;
+/** Identité de l'appareil, abonnement aux notifications, état de la synchronisation. */
+export const META_APPAREIL = ['appareil', 'rappels-etat', 'rappels-propose'] as const;
+export const propreALAppareil = (cle: string): boolean => (META_APPAREIL as readonly string[]).includes(cle) || cle.startsWith('sync-');
+
+/** Clés de `localStorage` gardées dans le compte (document « local:<clé> »), avec ce que vaut leur absence. */
+export const LOCAL_DU_COMPTE: Record<string, string | null> = {
+	'hs-theme': 'auto',
+	'hs-da': 'latine',
+	'hs-eglise': 'non',
+	'accueil-image': 'jour',
+	'somme-latin': '0',
+	'breviaire-francais': '1',
+	'ecriture-latin': '0',
+	'annee-vue': 'frise',
+	'annee-couleur': 'temps',
+	'chapelet-grains': null,
+	'reprise-lecture': null,
+	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
+	seuil: null
+};
+/** Clés de `localStorage` sans intérêt au-delà de l'appareil. */
+export const LOCAL_APPAREIL = ['jour-leve', 'jaculatoire-derniere'] as const;
+
+/** Valeur actuelle d'un réglage local, ou ce que vaut son absence. */
+export function lireLocal(cle: string, aujourdhui: string): string | null {
+	try {
+		if (cle === 'seuil') {
+			const r = localStorage.getItem(`seuil:${aujourdhui}`);
+			return r && `${aujourdhui}|${r}`;
+		}
+		return localStorage.getItem(cle) ?? LOCAL_DU_COMPTE[cle];
+	} catch {
+		return LOCAL_DU_COMPTE[cle];
+	}
+}
+
+export function poserLocal(cle: string, valeur: string | null): void {
+	try {
+		if (cle === 'seuil') {
+			const [date, rang] = (valeur ?? '').split('|');
+			if (date && rang) localStorage.setItem(`seuil:${date}`, rang);
+			else for (const k of Object.keys(localStorage).filter((x) => x.startsWith('seuil:'))) localStorage.removeItem(k);
+		} else if (valeur === null || valeur === LOCAL_DU_COMPTE[cle]) localStorage.removeItem(cle);
+		else localStorage.setItem(cle, valeur);
+	} catch {
+		/* stockage indisponible */
+	}
+}

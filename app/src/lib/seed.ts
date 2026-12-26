@@ -1,5 +1,5 @@
 import { anneeLiturgique, iso } from './calendrier.ts';
-import { contenu, db, enregistrer } from './db.ts';
+import { contenu, db, enregistrer, fidele } from './db.ts';
 import { pratiquesDuPlan, regleAJour } from './plan.ts';
 import { basculer } from './programme/bascule.ts';
 import { chargerProgramme } from './programme/charger.ts';
@@ -11,7 +11,7 @@ import type { Pratique, Texte } from './types.ts';
 import { SOURCE_VIDE } from './types.ts';
 
 /** Date des données de départ (livret, liste, plan) : plus ancienne que toute modification de l'utilisateur. */
-const DEPART = '2000-01-01T00:00:00.000Z';
+export const DEPART = '2000-01-01T00:00:00.000Z';
 
 export { blocsVersCorps, pieceVersTexte } from './livret.ts';
 
@@ -69,7 +69,7 @@ async function textesDesDevotions(): Promise<void> {
 		for (const t of ids) if (!(await db.textes.get(t))) manque = true;
 		if (manque) continue;
 		for (const p of await db.pratiques.toArray()) {
-			if (p.titre !== titre || p.supprimeLe || p.textes.length || !(p.modifieLe === DEPART || p.original === contenu(p))) continue;
+			if (p.titre !== titre || p.supprimeLe || p.textes.length || !(p.modifieLe === DEPART || fidele(p))) continue;
 			const q = { ...p, textes: ids, ...(note && !p.notes ? { notes: note } : {}) } as Pratique;
 			q.original = contenu(q);
 			await db.pratiques.put(q);
@@ -129,10 +129,13 @@ async function retirerDoublonsLiguori1841(): Promise<void> {
 	await retirerUneFois('doublons-liguori1841-retires', DOUBLONS_LIGUORI1841);
 }
 
+/** Ce que l'app écarte d'elle-même : sa corbeille n'est pas un choix de l'utilisateur (sync.ts). */
+export const RETIRES: ReadonlySet<string> = new Set([...PAGES_COMPOSEES, ...DOUBLONS_LIGUORI1841, 'roue:chapelets-rosaire']);
+
 /** Le texte livré à retirer (supprimeLe posé), ou null : absent, déjà supprimé, ou modifié par l'utilisateur. */
 export function retraitDuLivre(t: Texte | undefined, quand: string): Texte | null {
 	if (!t || t.supprimeLe) return null;
-	if (t.modifieLe !== DEPART && t.original !== contenu(t)) return null;
+	if (t.modifieLe !== DEPART && !fidele(t)) return null;
 	return { ...t, supprimeLe: quand };
 }
 
@@ -182,22 +185,27 @@ const JOURS_NOMS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi
  * premier dimanche de l'Avent. Hors de la rosace (champ « liste »), modifiables ; le programme lit leur élément du jour.
  */
 async function rouesDesLitanies(): Promise<void> {
+	const livrees = new Set(((await db.meta.get('roues-litanies'))?.valeur as string[] | undefined) ?? []);
+	const avant = livrees.size;
 	for (let k = 0; k < 7; k++) {
 		const ids = LITANIES_PAR_JOUR[k];
 		const id = `roue:litanies-${k}`;
 		if (ids.length < 2) {
 			// plus d'alternance ce jour-là (samedi, 26 déc.) : la roue livrée et jamais touchée s'écarte
 			const r = await db.pratiques.get(id);
-			if (r && !r.supprimeLe && r.original === contenu(r)) await db.pratiques.put({ ...r, supprimeLe: new Date().toISOString() });
+			if (r && !r.supprimeLe && fidele(r)) await db.pratiques.put({ ...r, supprimeLe: new Date().toISOString() });
 			continue;
 		}
 		const textes = await Promise.all(ids.map((t) => db.textes.get(t)));
 		if (!textes.every(Boolean)) continue;
 		const existante = await db.pratiques.get(id);
+		// livrée une seule fois : supprimée pour de bon, elle ne revient pas
+		if (!existante && livrees.has(id)) continue;
+		livrees.add(id);
 		if (existante) {
 			// roue livrée que l'utilisateur n'a pas touchée : elle reçoit la nouvelle liste ; une roue modifiée reste la sienne
 			const memes = existante.textes?.length === ids.length && existante.textes.every((t, i) => t === ids[i]);
-			if (memes || existante.supprimeLe || existante.original !== contenu(existante)) continue;
+			if (memes || existante.supprimeLe || !fidele(existante)) continue;
 			const maj = {
 				...existante,
 				textes: ids,
@@ -228,13 +236,14 @@ async function rouesDesLitanies(): Promise<void> {
 		r.original = contenu(r);
 		await db.pratiques.put(r);
 	}
+	if (livrees.size !== avant) await db.meta.put({ cle: 'roues-litanies', valeur: [...livrees] });
 }
 
 /** Une seule fois : la roue des trois chapelets n'a plus d'usage (chapelet du jour), écartée si elle n'a pas été modifiée. */
 async function retirerRoueDesChapelets(): Promise<void> {
 	if (await db.meta.get('roue-chapelets-retiree')) return;
 	const r = await db.pratiques.get('roue:chapelets-rosaire');
-	if (r && !r.supprimeLe && r.original === contenu(r)) await db.pratiques.put({ ...r, supprimeLe: new Date().toISOString() });
+	if (r && !r.supprimeLe && fidele(r)) await db.pratiques.put({ ...r, supprimeLe: new Date().toISOString() });
 	await db.meta.put({ cle: 'roue-chapelets-retiree', valeur: true });
 }
 
@@ -314,7 +323,7 @@ async function reviser(pieces: (Texte & { revision?: number })[]): Promise<void>
 	aFaire.forEach((p, i) => {
 		faites[p.id] = p.revision!;
 		const t = enBase[i];
-		if (!t || !(t.modifieLe === DEPART || t.original === contenu(t))) return;
+		if (!t || !(t.modifieLe === DEPART || fidele(t))) return;
 		const { revision: _r, ...brut } = p;
 		const x = { ...t, ...brut } as Texte;
 		x.original = contenu(x);
@@ -361,7 +370,7 @@ async function datesDuPlan(fetchFn: typeof fetch): Promise<void> {
 		lu = true;
 		for (const b of pratiquesDuPlan(annee, [])) {
 			const p = await db.pratiques.get(b.id);
-			const regle = regleAJour(p, b, !!p && (p.modifieLe === DEPART || p.original === contenu(p)), iso(new Date()));
+			const regle = regleAJour(p, b, !!p && (p.modifieLe === DEPART || fidele(p)), iso(new Date()));
 			if (!p || !regle) continue;
 			const q = { ...p, regle } as Pratique;
 			q.original = contenu(q);

@@ -20,7 +20,8 @@
 		invocation = '',
 		avancement = 0,
 		oeuvre = null,
-		entrer
+		entrer,
+		retrouver
 	}: {
 		date: string;
 		/** Office du jour. */
@@ -35,6 +36,8 @@
 		avancement?: number;
 		oeuvre?: Oeuvre | null;
 		entrer: () => void;
+		/** App neuve et sans compte : mène à la connexion. */
+		retrouver?: () => void;
 	} = $props();
 	let traduction = $state(false);
 	/** Les 1,6 s du lever : on attend l'œuvre (peu), il se joue, puis tout est là. */
@@ -144,6 +147,7 @@
 			{#each [0, 1, 2] as i (i)}<span class:allume={i < allumes}><Ornement nom="lis" taille={18} /></span>{/each}
 		</div>
 		<button class="entrer" onclick={entrer}>Entrer au jardin</button>
+		{#if retrouver}<button class="brut retrouver" onclick={retrouver}>Retrouver mes données</button>{/if}
 		{#if image === 'jour' && oeuvre}
 			<p class="credit"><em>{oeuvre.titre}</em>, {credit(oeuvre)}</p>
 		{:else}
@@ -393,6 +397,17 @@
 	}
 	.entrer {
 		margin-top: var(--hs-e2);
+	}
+	.feuille button.retrouver {
+		min-height: 44px;
+		margin-block: calc(-1 * var(--hs-e2));
+		padding: 0 var(--hs-e3);
+		font-family: var(--hs-interface);
+		font-size: var(--hs-t0);
+		color: var(--hs-encre-douce);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+		cursor: pointer;
 	}
 	.credit {
 		margin: 0;
