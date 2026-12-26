@@ -440,3 +440,8 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 - **S. Eustache** : sa gravure est retirée, pas de peinture en couleur trouvée.
 - **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Louis, S. Bruno,
   Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.
+
+### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)
+Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
+n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
+aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Tours, Mame, 1911), ou une autre numérisation.
