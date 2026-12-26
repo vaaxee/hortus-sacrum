@@ -290,6 +290,9 @@ dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordo
     **Les bréviaires, une œuvre par heure : fait (26 déc., branche `claude/breviaires-illustres`)** : les Heures de la Vierge à l'Officium
     parvum, la Passion au Petit bréviaire du Sacré-Cœur, la fête ou le temps au Bréviaire romain, au téléphone comme au bureau ; 16 feuillets
     et miniatures de plus. Un office inséré dans une pratique garde l'œuvre de sa page : `docs/conception/ILLUSTRATIONS_2026-12-24.md` › Bréviaires.
+    **Toutes les pages de Lecture, une œuvre : fait (26 déc., branche `claude/lectures-illustrees`)** : la scène du passage lu ou l'auteur
+    sacré, saint Thomas ou Dieu à la Somme, la fête ou le temps dans les recueils, David pénitent à l'examen ; soixante œuvres de plus.
+    Même document › Lectures.
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :

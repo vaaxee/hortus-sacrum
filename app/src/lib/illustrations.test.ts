@@ -3,6 +3,8 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { Jour } from './calendrier.ts';
+import { lireRef, type Livre } from './ecriture.ts';
+import { LIVRES } from './livres-bible.ts';
 import { HEURES_CANONIALES } from './programme/heures.ts';
 import {
 	choisir,
@@ -11,10 +13,14 @@ import {
 	illustrationDuJour,
 	illustrationDuMois,
 	illustrationDuSaint,
+	oeuvreDeLecture,
 	oeuvreDeLHeure,
 	oeuvresDuJour,
 	sujetsDeLaFete,
+	sujetsDeLaSomme,
 	sujetsDuJour,
+	sujetsDuPassage,
+	sujetsDuRecueil,
 	type DonneesIllustrations,
 	type Ecran
 } from './illustrations.ts';
@@ -200,5 +206,111 @@ describe('heures de l’office', () => {
 	it('un saint qui a plusieurs œuvres : les autres ouvrent son office', () => {
 		const j = jours.find((x) => x.date === '2026-12-26')!;
 		expect(oeuvreDeLHeure(d, 'romain', 'matines', j)?.sujets).toContain('saint-etienne');
+	});
+});
+
+describe('lectures', () => {
+	const L = d.lectures;
+	const an = jours.filter((j) => j.date >= '2026-11-29' && j.date < '2027-11-28');
+	const auHasard = an.filter((_, i) => i % 11 === 0);
+	const ordinaire = jours.find((j) => j.date === '2027-05-12')!;
+	const du = (ref: string, j = ordinaire) => oeuvreDeLecture(d, sujetsDuPassage(d, lireRef(ref)!), j);
+	it('chaque sujet nommé a une œuvre', () => {
+		const r = L.recueils;
+		const nommes = [L.livres, L.episodes, L.somme.questions, L.pages, r.sujets, r.jours].flatMap((x) => Object.values(x).flat());
+		nommes.push(...L.somme.defaut, ...[...r.cles, ...Object.values(r.propres).flat()].flatMap((x) => x.sujets));
+		for (const s of new Set(nommes)) expect(choisir(d, [s], '2026-12-24'), s).not.toBeNull();
+	});
+	it('tous les livres de la Bible ont leur auteur ou leur figure ; chaque épisode est un passage livré', () => {
+		expect(new Set(Object.keys(L.livres))).toEqual(new Set(Object.keys(LIVRES)));
+		for (const ref of Object.keys(L.episodes)) {
+			const r = lireRef(ref)!;
+			const c = lire<Livre>('ecriture', `${LIVRES[r.livre].id}.json`).chapitres.find((x) => x.n === r.chapitre)!;
+			const versets = c.fr.map(([n]) => n);
+			expect(versets, ref).toContain(r.de);
+			expect(versets, ref).toContain(r.a);
+			// et sa scène peut être montrée : une œuvre en hauteur
+			expect(
+				d.oeuvres.some((o) => o.l <= o.h * 1.15 && o.sujets.some((s) => L.episodes[ref].includes(s))),
+				ref
+			).toBe(true);
+		}
+	});
+	it('la scène du passage lu, la principale pour le chapitre entier, sinon l’auteur sacré', () => {
+		for (const [ref, sujet] of [
+			['Mt 2', 'mages'],
+			['Mt 2, 13-15', 'fuite'],
+			['Mt 5', 'saint-matthieu'],
+			['Mc 15', 'crucifixion'],
+			['Lc 1, 46-55', 'visitation'],
+			['Lc 2', 'nativite'],
+			['Lc 2, 10', 'bergers'],
+			['Lc 2, 40', 'saint-luc'],
+			['Jn 3', 'saint-jean'],
+			['Jn 19, 1-3', 'flagellation'],
+			['Ps 51', 'david-penitent'],
+			['Ps 23', 'david'],
+			['Is 53', 'isaie'],
+			['Ac 28', 'saint-paul'],
+			['Ga 2', 'saint-paul'],
+			['Ap 12, 7', 'saint-michel']
+		])
+			expect(du(ref)?.sujets, ref).toContain(sujet);
+	});
+	it('jamais l’œuvre d’Aujourd’hui, toujours une œuvre en hauteur, la même au même jour', () => {
+		const listes = [
+			...Object.keys(LIVRES).map((l) => sujetsDuPassage(d, { livre: l, chapitre: 1 })),
+			...Object.keys(L.episodes).map((r) => sujetsDuPassage(d, lireRef(r)!)),
+			...[1, 2, 8].map((n) => sujetsDeLaSomme(d, n)),
+			...Object.keys(L.recueils.sujets).map((r) => sujetsDuRecueil(d, r)),
+			...Object.values(L.pages).map((p) => [p]),
+			[]
+		];
+		const mauvais: string[] = [];
+		for (const j of auHasard)
+			for (const s of listes) {
+				const o = oeuvreDeLecture(d, s, j);
+				if (!o || o === illustrationDuJour(d, j) || o.l > o.h * 1.15 || o !== oeuvreDeLecture(d, s, j))
+					mauvais.push(`${j.date} ${s} ${o?.id}`);
+			}
+		expect(mauvais).toEqual([]);
+	});
+	it('la Somme : saint Thomas, et Dieu dans les questions sur Dieu', () => {
+		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 1), ordinaire)?.id).toBe('thomas-aquin-daddi');
+		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 3), ordinaire, 'doctrine', 3)?.sujets).toContain('majeste');
+		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 90), ordinaire)?.id).toBe('thomas-aquin-daddi');
+	});
+	it('une entrée de recueil montre sa fête, son temps ou son mystère', () => {
+		for (const [r, cle, sujet] of [
+			['hamon', 'T:Quad6-5', 'crucifixion'],
+			['hamon', 'T:Quad1-3', 'agonie'],
+			['hamon', 'T:Quad2-0', 'transfiguration'],
+			['hamon', 'T:Pent05-3', 'joseph'],
+			['hamon', 'D:12-26', 'saint-etienne'],
+			['hamon', 'D:06-29', 'saint-pierre'],
+			['hamon', 'T:Epi1-0', 'mages'],
+			['chaignon', 'S:89', 'pilate'],
+			['chaignon', 'S:30', 'majeste'],
+			['breviaire', 'O:Sancti/07-25', 'saint-jacques'],
+			['breviaire', 'O:Sancti/05-27', 'toussaint'],
+			['mois-marie', 'J:4', 'vierge']
+		])
+			expect(sujetsDuRecueil(d, r, cle)[0], `${r} ${cle}`).toContain(sujet);
+		// les clés propres existent dans leur recueil
+		for (const [r, regles] of Object.entries(L.recueils.propres)) {
+			const cles = lire<{ entrees: { cle: string | null }[] }>('recueils', `${r}.json`).entrees.map((e) => e.cle ?? '');
+			for (const x of regles)
+				expect(
+					cles.some((c) => new RegExp(x.cle).test(c)),
+					x.cle
+				).toBe(true);
+		}
+	});
+	it('une fête à date fixe a bien cette fête au calendrier', () => {
+		for (const [jour, sujets] of Object.entries(L.recueils.jours))
+			expect(
+				jours.some((j) => j.date.slice(5) === jour && sujetsDeLaFete(d, j)?.join() === sujets.join()),
+				jour
+			).toBe(true);
 	});
 });

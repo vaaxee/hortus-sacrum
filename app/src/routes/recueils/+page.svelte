@@ -2,6 +2,10 @@
 	import { page } from '$app/state';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Ouverture from '#lib/design/Ouverture.svelte';
+	import { oeuvreDeLecture, sujetsDuRecueil } from '#lib/illustrations.ts';
+	import { dateDeLaPage } from '#lib/jour.svelte.ts';
+	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import { rendreLecture } from '#lib/markup.ts';
 	import { chargerRecueil, type Recueil } from '#lib/meditations.ts';
@@ -58,6 +62,16 @@
 	const livre = $derived(!!id && estLivre(id));
 	const nom = $derived(id ? (RECUEILS_LIVRES.find(([r]) => r === id)?.[1] ?? recueil?.titre ?? '') : '');
 	const entree = $derived(recueil && n !== null ? recueil.entrees[Number(n)] : undefined);
+	const laDate = dateDeLaPage({ priere: true });
+	/** La bibliothèque, un livre (sa table), ou une entrée : la fête, le temps ou le mystère qu'elle médite. */
+	const vue = oeuvreDePage(
+		() => laDate.date,
+		(d, j) => {
+			if (!id) return oeuvreDeLecture(d, [d.lectures.pages.recueils], j);
+			if (n !== null && !entree) return null;
+			return oeuvreDeLecture(d, sujetsDuRecueil(d, id, entree?.cle), j, 'recueil', n === null ? undefined : Number(n));
+		}
+	);
 	const sansAccent = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 	const liste = $derived(
 		(recueil?.entrees ?? []).map((e, i) => ({ e, i })).filter(({ e }) => !filtre || sansAccent(e.titre).includes(sansAccent(filtre)))
@@ -91,120 +105,134 @@
 
 <svelte:head><title>Méditations — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree">
-	{#if !id}
-		<a class="retour interface" href="/prieres"><Icone nom="retour" taille={16} /> Prières</a>
-		<div class="tete-page">
-			<h1>Méditations</h1>
-			<Ornement nom="fleuron" />
-		</div>
-		<p class="petit">
-			La méditation du jour est choisie d’elle-même (ligne « Méditation du jour » de la liste). Ici, on peut lire n’importe quel recueil, en
-			ajouter un, ou corriger une entrée.
-		</p>
-		<ul class="recueils">
-			{#each RECUEILS_LIVRES.filter(([r]) => !masques.includes(r)) as [r, titre] (r)}
-				<li>
-					<a class="nom" href="/recueils?r={r}">{titre}</a>
-					<button class="discret" onclick={() => basculer(r, true)} aria-label="Masquer {titre}">masquer</button>
-				</li>
-			{/each}
-		</ul>
-		<h2 class="pc">Mes recueils</h2>
-		{#if perso.length}
+<main class="page entree livre">
+	<div class="page-gauche">
+		{#if !id}
+			<a class="retour interface" href="/prieres"><Icone nom="retour" taille={16} /> Prières</a>
+			<div class="tete-page">
+				<h1>Méditations</h1>
+				<Ornement nom="fleuron" />
+			</div>
+		{:else if n === null}
+			<a class="retour interface" href="/recueils"><Icone nom="retour" taille={16} /> Méditations</a>
+			<div class="tete-page"><h1>{nom || id}</h1></div>
+		{:else if entree}
+			<a class="retour interface" href="/recueils?r={id}"><Icone nom="retour" taille={16} /> Table</a>
+			<div class="tete-page">
+				<h1>{entree.titre}</h1>
+				<Ornement nom="fleuron" />
+			</div>
+		{/if}
+		<Ouverture oeuvre={vue.oeuvre} sans={vue.sans || (n !== null && !!recueil && !entree)}>
+			{#if !id}
+				<p class="petit">
+					La méditation du jour est choisie d’elle-même. Ici, on peut lire n’importe quel recueil, en ajouter un, ou corriger une entrée.
+				</p>
+			{:else if n === null}
+				{#if !livre && recueil}<p><a class="petit" href="/recueils/editer?id={id}">Modifier ce recueil</a></p>{/if}
+			{:else if recueil}<p class="petit">{recueil.auteur}, <em>{recueil.titre}</em></p>{/if}
+		</Ouverture>
+	</div>
+	<div class="page-droite">
+		{#if !id}
 			<ul class="recueils">
-				{#each perso as r (r.id)}
+				{#each RECUEILS_LIVRES.filter(([r]) => !masques.includes(r)) as [r, titre] (r)}
 					<li>
-						<a class="nom" href="/recueils?r={r.id}"
-							>{r.titre}{#if r.auteur}<span class="petit">{r.auteur}</span>{/if}</a
-						>
-						<a class="bouton discret" href="/recueils/editer?id={r.id}">modifier</a>
+						<a class="nom" href="/recueils?r={r}">{titre}</a>
+						<button class="discret" onclick={() => basculer(r, true)} aria-label="Masquer {titre}">masquer</button>
 					</li>
 				{/each}
 			</ul>
-		{:else}
-			<p class="petit">Aucun recueil ajouté.</p>
-		{/if}
-		<p><a class="bouton" href="/recueils/editer">Ajouter un recueil</a></p>
-		{#if masques.length}
-			<details class="masques">
-				<summary class="petit">Recueils masqués ({masques.length})</summary>
+			<h2 class="pc">Mes recueils</h2>
+			{#if perso.length}
 				<ul class="recueils">
-					{#each RECUEILS_LIVRES.filter(([r]) => masques.includes(r)) as [r, titre] (r)}
+					{#each perso as r (r.id)}
 						<li>
-							<span class="nom">{titre}</span>
-							<button class="discret" onclick={() => basculer(r, false)} aria-label="Afficher {titre}">afficher</button>
+							<a class="nom" href="/recueils?r={r.id}"
+								>{r.titre}{#if r.auteur}<span class="petit">{r.auteur}</span>{/if}</a
+							>
+							<a class="bouton discret" href="/recueils/editer?id={r.id}">modifier</a>
 						</li>
 					{/each}
 				</ul>
-			</details>
-		{/if}
-	{:else if n === null}
-		<a class="retour interface" href="/recueils"><Icone nom="retour" taille={16} /> Méditations</a>
-		<div class="tete-page"><h1>{nom || id}</h1></div>
-		{#if !livre && recueil}<p><a class="petit" href="/recueils/editer?id={id}">Modifier ce recueil</a></p>{/if}
-		<input type="search" placeholder="Chercher un titre" bind:value={filtre} aria-label="Chercher un titre" />
-		<ol class="table">
-			{#each liste as { e, i } (i)}<li>
-					<a href="/recueils?r={id}&n={i}">{e.titre || '(sans titre)'}</a>{#if e.tome}<span class="petit">
-							t. {e.tome}{e.page ? `, p. ${e.page}` : ''}</span
-						>{/if}{#if e.corrige}<span class="petit"> · corrigée</span>{/if}
-				</li>{/each}
-		</ol>
-	{:else if entree}
-		<a class="retour interface" href="/recueils?r={id}"><Icone nom="retour" taille={16} /> Table</a>
-		<div class="tete-page">
-			<h1>{entree.titre}</h1>
-			<Ornement nom="fleuron" />
-		</div>
-		{#if edition}
-			<form
-				class="edition"
-				onsubmit={(ev) => {
-					ev.preventDefault();
-					corriger();
-				}}
-			>
-				<p class="petit">
-					La correction reste sur vos appareils ; le texte livré n’est pas modifié et peut être rétabli. Recopier le texte de l’édition
-					ancienne, sans le réécrire.
-				</p>
-				<label>Titre <input bind:value={edition.titre} /></label>
-				<label>Texte <textarea rows="16" bind:value={edition.corps}></textarea></label>
-				<label>Pratique ou résolution <textarea rows="3" bind:value={edition.pratique}></textarea></label>
-				<div class="actions">
-					<button class="bouton" type="submit">Enregistrer la correction</button>
-					<button class="discret" type="button" onclick={() => (edition = null)}>Annuler</button>
-				</div>
-			</form>
-		{:else}
-			{#if entree.sommaire}<details class="sommaire">
-					<summary class="pc">Sommaire pour la veille au soir</summary>
-					<div class="lecture">{@html rendreLecture(entree.sommaire)}</div>
-				</details>{/if}
-			<div class="lecture">{@html rendreLecture(entree.corps)}</div>
-			{#if entree.pratique}
-				<h2 class="pc">Pratique</h2>
-				<div class="lecture">{@html rendreLecture(entree.pratique)}</div>
+			{:else}
+				<p class="petit">Aucun recueil ajouté.</p>
 			{/if}
-			<p class="petit source">
-				{recueil?.auteur}, <em>{recueil?.titre}</em>{#if entree.tome}, t. {entree.tome}{/if}{#if entree.page}, p. {entree.page}{/if}. {recueil?.provenance}.
-			</p>
-			{#if livre}
-				<p class="interface actions">
-					<button class="discret" onclick={() => (edition = { titre: entree.titre, corps: entree.corps, pratique: entree.pratique ?? '' })}
-						>Corriger cette entrée</button
-					>
-					{#if entree.corrige}<span class="petit">Corrigée par vous.</span>
-						<button class="discret" onclick={retablir}>Rétablir le texte livré</button>{/if}
-				</p>
+			<p><a class="bouton" href="/recueils/editer">Ajouter un recueil</a></p>
+			{#if masques.length}
+				<details class="masques">
+					<summary class="petit">Recueils masqués ({masques.length})</summary>
+					<ul class="recueils">
+						{#each RECUEILS_LIVRES.filter(([r]) => masques.includes(r)) as [r, titre] (r)}
+							<li>
+								<span class="nom">{titre}</span>
+								<button class="discret" onclick={() => basculer(r, false)} aria-label="Afficher {titre}">afficher</button>
+							</li>
+						{/each}
+					</ul>
+				</details>
 			{/if}
+		{:else if n === null}
+			<input type="search" placeholder="Chercher un titre" bind:value={filtre} aria-label="Chercher un titre" />
+			<ol class="table">
+				{#each liste as { e, i } (i)}<li>
+						<a href="/recueils?r={id}&n={i}">{e.titre || '(sans titre)'}</a>{#if e.tome}<span class="petit">
+								t. {e.tome}{e.page ? `, p. ${e.page}` : ''}</span
+							>{/if}{#if e.corrige}<span class="petit"> · corrigée</span>{/if}
+					</li>{/each}
+			</ol>
+		{:else if entree}
+			{#if edition}
+				<form
+					class="edition"
+					onsubmit={(ev) => {
+						ev.preventDefault();
+						corriger();
+					}}
+				>
+					<p class="petit">
+						La correction reste sur vos appareils ; le texte livré n’est pas modifié et peut être rétabli. Recopier le texte de l’édition
+						ancienne, sans le réécrire.
+					</p>
+					<label>Titre <input bind:value={edition.titre} /></label>
+					<label>Texte <textarea rows="16" bind:value={edition.corps}></textarea></label>
+					<label>Pratique ou résolution <textarea rows="3" bind:value={edition.pratique}></textarea></label>
+					<div class="actions">
+						<button class="bouton" type="submit">Enregistrer la correction</button>
+						<button class="discret" type="button" onclick={() => (edition = null)}>Annuler</button>
+					</div>
+				</form>
+			{:else}
+				{#if entree.sommaire}<details class="sommaire">
+						<summary class="pc">Sommaire pour la veille au soir</summary>
+						<div class="lecture">{@html rendreLecture(entree.sommaire)}</div>
+					</details>{/if}
+				<div class="lecture">{@html rendreLecture(entree.corps)}</div>
+				{#if entree.pratique}
+					<h2 class="pc">Pratique</h2>
+					<div class="lecture">{@html rendreLecture(entree.pratique)}</div>
+				{/if}
+				<p class="petit source">
+					{recueil?.auteur}, <em>{recueil?.titre}</em>{#if entree.tome}, t. {entree.tome}{/if}{#if entree.page}, p. {entree.page}{/if}. {recueil?.provenance}.
+				</p>
+				{#if livre}
+					<p class="interface actions">
+						<button
+							class="discret"
+							onclick={() => (edition = { titre: entree.titre, corps: entree.corps, pratique: entree.pratique ?? '' })}
+							>Corriger cette entrée</button
+						>
+						{#if entree.corrige}<span class="petit">Corrigée par vous.</span>
+							<button class="discret" onclick={retablir}>Rétablir le texte livré</button>{/if}
+					</p>
+				{/if}
+			{/if}
+			<nav class="suite interface">
+				{#if Number(n) > 0}<a href="/recueils?r={id}&n={Number(n) - 1}">‹ précédente</a>{/if}
+				{#if recueil && Number(n) < recueil.entrees.length - 1}<a href="/recueils?r={id}&n={Number(n) + 1}">suivante ›</a>{/if}
+			</nav>
 		{/if}
-		<nav class="suite interface">
-			{#if Number(n) > 0}<a href="/recueils?r={id}&n={Number(n) - 1}">‹ précédente</a>{/if}
-			{#if recueil && Number(n) < recueil.entrees.length - 1}<a href="/recueils?r={id}&n={Number(n) + 1}">suivante ›</a>{/if}
-		</nav>
-	{/if}
+	</div>
 </main>
 
 <style>

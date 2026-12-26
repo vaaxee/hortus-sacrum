@@ -4,8 +4,11 @@
 	import { page } from '$app/state';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Ouverture from '#lib/design/Ouverture.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { ecrireRef, enClair, LIVRES, lireRef, passage } from '#lib/ecriture.ts';
+	import { oeuvreDeLecture, sujetsDuPassage } from '#lib/illustrations.ts';
+	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import type { Coche } from '#lib/types.ts';
 
@@ -43,6 +46,10 @@
 	const livre = $derived(LIVRES[ref.livre]);
 	/** « J'ai lu ce chapitre » : une coche « lecture:Mt 5 », qui compte pour les couronnes de lecture. */
 	const laDate = dateDeLaPage({ priere: true });
+	const vue = oeuvreDePage(
+		() => laDate.date,
+		(d, j) => oeuvreDeLecture(d, sujetsDuPassage(d, ref), j)
+	);
 	const cleLecture = $derived(`lecture:${ref.livre} ${ref.chapitre}`);
 	const lectures = vivantSelon(() => {
 		const k = cleLecture;
@@ -66,60 +73,66 @@
 
 <svelte:head><title>{ecrireRef(ref)} — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree">
-	<div class="tete-page">
-		<p class="etiquette">Sacra Scriptura</p>
-		<h1>{livre.nom}</h1>
-		<p class="date pc chiffres-alignes">
-			{#if voisin(-1)}<a class="pas" href={voisin(-1)} aria-label="Chapitre précédent"><Icone nom="retour" taille={16} /></a>{/if}
-			{enClair(ref).replace(`${livre.nom}, `, '')}
-			{#if voisin(1)}<a class="pas" href={voisin(1)} aria-label="Chapitre suivant"><Icone nom="chevron" taille={16} /></a>{/if}
-		</p>
-		<Pourquoi id="lec:ecriture" date={laDate.date} />
-		<Ornement nom="fleuron" />
-	</div>
-
-	{#if texte && versets.length}
-		<article class="texte" class:bilingue={latin}>
+<main class="page entree" class:livre={!latin}>
+	<div class="page-gauche">
+		<div class="tete-page">
+			<p class="etiquette">Sacra Scriptura</p>
+			<h1>{livre.nom}</h1>
+			<p class="date pc chiffres-alignes">
+				{#if voisin(-1)}<a class="pas" href={voisin(-1)} aria-label="Chapitre précédent"><Icone nom="retour" taille={16} /></a>{/if}
+				{enClair(ref).replace(`${livre.nom}, `, '')}
+				{#if voisin(1)}<a class="pas" href={voisin(1)} aria-label="Chapitre suivant"><Icone nom="chevron" taille={16} /></a>{/if}
+			</p>
+			<Pourquoi id="lec:ecriture" date={laDate.date} />
+			<Ornement nom="fleuron" />
+		</div>
+		<Ouverture oeuvre={vue.oeuvre} sans={vue.sans} livre={!latin}>
 			<div class="bascule">
 				<button class="bouton" aria-pressed={latin} onclick={basculer}>{latin ? 'Masquer le latin' : 'Latin'}</button>
 			</div>
-			{#each versets as v, i (v.n)}
-				<p class="verset" class:premier={i === 0 && !ref.de}>
-					<span class="fr"><sup class="num rub">{v.n}</sup>{v.fr}</span>
-					{#if latin && v.la}<span class="la" lang="la">{v.la}</span>{/if}
+		</Ouverture>
+	</div>
+	<div class="page-droite">
+		{#if texte && versets.length}
+			<article class="texte" class:bilingue={latin}>
+				{#each versets as v, i (v.n)}
+					<p class="verset" class:premier={i === 0 && !ref.de}>
+						<span class="fr"><sup class="num rub">{v.n}</sup>{v.fr}</span>
+						{#if latin && v.la}<span class="la" lang="la">{v.la}</span>{/if}
+					</p>
+				{/each}
+				{#if latin && texte.decale && texte.la.length}
+					<div class="latin-a-part" lang="la">
+						<p class="pc rub">Vulgate</p>
+						{#each texte.la as [n, la] (n)}<p class="verset"><span class="la"><sup class="num rub">{n}</sup>{la}</span></p>{/each}
+					</div>
+				{/if}
+				{#if !ref.de && ['Mt', 'Mc', 'Lc', 'Jn'].includes(ref.livre)}
+					<p class="lu">
+						{#if luLe}<span class="petit"
+								>✠ Chapitre lu le {new Date(luLe + 'T12:00:00').toLocaleDateString('fr-FR', {
+									day: 'numeric',
+									month: 'long',
+									year: 'numeric'
+								})}</span
+							>
+						{:else}<button onclick={marquerLu}>J’ai lu ce chapitre</button>{/if}
+					</p>
+				{/if}
+				<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+				<p class="source petit">
+					Traduction : <a href={texte.source.fr.url} rel="noopener" target="_blank">{texte.source.fr.ouvrage}</a>, {texte.source.fr
+						.edition}.
+					{#if latin}Latin : {texte.source.la.ouvrage}.{/if}
 				</p>
-			{/each}
-			{#if latin && texte.decale && texte.la.length}
-				<div class="latin-a-part" lang="la">
-					<p class="pc rub">Vulgate</p>
-					{#each texte.la as [n, la] (n)}<p class="verset"><span class="la"><sup class="num rub">{n}</sup>{la}</span></p>{/each}
-				</div>
-			{/if}
-			{#if !ref.de && ['Mt', 'Mc', 'Lc', 'Jn'].includes(ref.livre)}
-				<p class="lu">
-					{#if luLe}<span class="petit"
-							>✠ Chapitre lu le {new Date(luLe + 'T12:00:00').toLocaleDateString('fr-FR', {
-								day: 'numeric',
-								month: 'long',
-								year: 'numeric'
-							})}</span
-						>
-					{:else}<button onclick={marquerLu}>J’ai lu ce chapitre</button>{/if}
-				</p>
-			{/if}
-			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
-			<p class="source petit">
-				Traduction : <a href={texte.source.fr.url} rel="noopener" target="_blank">{texte.source.fr.ouvrage}</a>, {texte.source.fr.edition}.
-				{#if latin}Latin : {texte.source.la.ouvrage}.{/if}
-			</p>
-			{#if ref.de}<p class="petit centre">
-					<a href="/ecriture?ref={encodeURIComponent(`${ref.livre} ${ref.chapitre}`)}">Lire tout le chapitre</a>
-				</p>{/if}
-		</article>
-	{:else if charge}
-		<p class="centre">Ce passage n’est pas dans l’app.</p>
-	{/if}
+				{#if ref.de}<p class="petit centre">
+						<a href="/ecriture?ref={encodeURIComponent(`${ref.livre} ${ref.chapitre}`)}">Lire tout le chapitre</a>
+					</p>{/if}
+			</article>
+		{:else if charge}
+			<p class="centre">Ce passage n’est pas dans l’app.</p>
+		{/if}
+	</div>
 </main>
 
 <style>
@@ -146,7 +159,6 @@
 	.bascule {
 		display: flex;
 		justify-content: center;
-		margin-bottom: var(--hs-e5);
 	}
 	.bascule .bouton {
 		min-height: 36px;

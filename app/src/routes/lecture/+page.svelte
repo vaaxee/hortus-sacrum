@@ -3,8 +3,11 @@
 	import { db } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Ouverture from '#lib/design/Ouverture.svelte';
 	import { ecrireRef, enClair, lectureDu } from '#lib/ecriture.ts';
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
+	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
+	import { oeuvreDeLecture } from '#lib/illustrations.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import { elementDu } from '#lib/roues-calcul.ts';
 	import { articleDuJour, chargerIndex, chargerQuestion, lireMarque } from '#lib/somme.ts';
@@ -20,6 +23,10 @@
 	const date = $derived(laDate.date);
 	const q = $derived(laDate.suffixe);
 	const vie = journeeVivante(() => date);
+	const vue = oeuvreDePage(
+		() => date,
+		(d, j) => oeuvreDeLecture(d, [], j)
+	);
 
 	const cochesDuJour = vivantSelon(() => {
 		const k = date;
@@ -70,86 +77,95 @@
 
 <svelte:head><title>Lecture — Hortus Sacrum</title></svelte:head>
 
-<main class="ecran entree">
-	<header class="portique">
-		<p class="etiquette">Lecture</p>
-		<h1>Lectures du jour</h1>
-		{#if etat}<p class="compte pc chiffres-alignes">{etat.lues} / {etat.total}</p>{/if}
-		<Ornement nom="fleuron" />
-	</header>
-
-	<section aria-labelledby="t-office">
-		<h2 id="t-office" class="pc rub">Office</h2>
-		<ul class="lectures">
-			<li class:lu={de('lec:office')?.lu}>
-				<span class="avancement pc chiffres-alignes" aria-hidden="true">{de('lec:office')?.faites ?? 0}/{de('lec:office')?.total ?? 8}</span
-				>
-				<a href="/lecture/office{q}">
-					<strong>Petit bréviaire du Sacré-Cœur</strong>
-					<span
-						>{office ? office.titre.replace('Petit bréviaire du Sacré-Cœur — ', '') : 'office du jour'} · une heure à la fois ; {de(
-							'lec:office'
-						)?.faites ?? 0} heure{(de('lec:office')?.faites ?? 0) > 1 ? 's' : ''} dite{(de('lec:office')?.faites ?? 0) > 1 ? 's' : ''}</span
+<main class="ecran entree livre">
+	<div class="page-gauche">
+		<header class="portique">
+			<p class="etiquette">Lecture</p>
+			<h1>Lectures du jour</h1>
+			<Ornement nom="fleuron" />
+		</header>
+		<Ouverture oeuvre={vue.oeuvre} sans={vue.sans}>
+			{#if etat}<p class="compte pc chiffres-alignes">{etat.lues} / {etat.total}</p>{/if}
+		</Ouverture>
+	</div>
+	<div class="page-droite">
+		<section aria-labelledby="t-office">
+			<h2 id="t-office" class="pc rub">Office</h2>
+			<ul class="lectures">
+				<li class:lu={de('lec:office')?.lu}>
+					<span class="avancement pc chiffres-alignes" aria-hidden="true"
+						>{de('lec:office')?.faites ?? 0}/{de('lec:office')?.total ?? 8}</span
 					>
-				</a>
-			</li>
-			<li class="sans-case">
-				<a href="/lecture/office{q}{q ? '&' : '?'}breviaire=romain"
-					><strong>Bréviaire romain</strong><span>les heures complètes, en latin ; psaumes en français en regard</span></a
-				>
-			</li>
-			<li class="sans-case">
-				<a href="/lecture/office{q}{q ? '&' : '?'}breviaire=parvum"
-					><strong>Officium parvum de la sainte Vierge</strong><span>le petit office, en latin</span></a
-				>
-			</li>
-		</ul>
-	</section>
-
-	<section aria-labelledby="t-ecriture">
-		<h2 id="t-ecriture" class="pc rub">Sainte Écriture</h2>
-		<ul class="lectures">
-			<li class:lu={de('lec:ecriture')?.lu}>
-				<Case libelle="Évangile : lu" bind:cochee={() => !!de('lec:ecriture')?.lu, () => lire('lec:ecriture')} />
-				<a href={evangile?.href ?? '/ecriture'}>
-					<strong>Évangile</strong><span>{evangile?.libelle ?? 'les quatre Évangiles, à la suite'}</span>
-				</a>
-			</li>
-		</ul>
-	</section>
-
-	<section aria-labelledby="t-doctrine">
-		<h2 id="t-doctrine" class="pc rub">Doctrine</h2>
-		<ul class="lectures">
-			<li class:lu={de('lec:doctrine')?.lu}>
-				<Case libelle="Somme théologique : article lu" bind:cochee={() => !!de('lec:doctrine')?.lu, () => lire('lec:doctrine')} />
-				<a href="/lecture/doctrine{q}">
-					<strong>Somme théologique</strong><span
-						>{somme ? `${somme.ref} · ${somme.titre}` : 'un article par jour, à la suite ; latin en regard'}</span
-					>
-				</a>
-			</li>
-		</ul>
-	</section>
-
-	<section aria-labelledby="t-spirituel">
-		<h2 id="t-spirituel" class="pc rub">Spirituel</h2>
-		<ul class="lectures">
-			<li class:lu={de('lec:meditation')?.lu}>
-				<Case libelle="Méditation du jour : lue" bind:cochee={() => !!de('lec:meditation')?.lu, () => lire('lec:meditation')} />
-				<a href="/meditation{q}"><strong>Méditation du jour</strong><span>selon le mois et le temps</span></a>
-			</li>
-			{#each autresSpirituel as x (x.lecture.id)}
-				<li class:lu={x.lu}>
-					<Case libelle="{x.lecture.titre} : lue" bind:cochee={() => x.lu, () => lire(x.lecture.id)} />
-					<a href="{x.lecture.route}{q}"><strong>{x.lecture.titre}</strong><span>{sousTitre(x.lecture)}</span></a>
+					<a href="/lecture/office{q}">
+						<strong>Petit bréviaire du Sacré-Cœur</strong>
+						<span
+							>{office ? office.titre.replace('Petit bréviaire du Sacré-Cœur — ', '') : 'office du jour'} · une heure à la fois ; {de(
+								'lec:office'
+							)?.faites ?? 0} heure{(de('lec:office')?.faites ?? 0) > 1 ? 's' : ''} dite{(de('lec:office')?.faites ?? 0) > 1
+								? 's'
+								: ''}</span
+						>
+					</a>
 				</li>
-			{/each}
-			<li class="sans-case">
-				<a href="/lecture/spirituel{q}"><strong>Tout le spirituel du jour</strong><span>office et vie du saint, Guéranger, roues</span></a>
-			</li>
-		</ul>
-	</section>
+				<li class="sans-case">
+					<a href="/lecture/office{q}{q ? '&' : '?'}breviaire=romain"
+						><strong>Bréviaire romain</strong><span>les heures complètes, en latin ; psaumes en français en regard</span></a
+					>
+				</li>
+				<li class="sans-case">
+					<a href="/lecture/office{q}{q ? '&' : '?'}breviaire=parvum"
+						><strong>Officium parvum de la sainte Vierge</strong><span>le petit office, en latin</span></a
+					>
+				</li>
+			</ul>
+		</section>
+
+		<section aria-labelledby="t-ecriture">
+			<h2 id="t-ecriture" class="pc rub">Sainte Écriture</h2>
+			<ul class="lectures">
+				<li class:lu={de('lec:ecriture')?.lu}>
+					<Case libelle="Évangile : lu" bind:cochee={() => !!de('lec:ecriture')?.lu, () => lire('lec:ecriture')} />
+					<a href={evangile?.href ?? '/ecriture'}>
+						<strong>Évangile</strong><span>{evangile?.libelle ?? 'les quatre Évangiles, à la suite'}</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section aria-labelledby="t-doctrine">
+			<h2 id="t-doctrine" class="pc rub">Doctrine</h2>
+			<ul class="lectures">
+				<li class:lu={de('lec:doctrine')?.lu}>
+					<Case libelle="Somme théologique : article lu" bind:cochee={() => !!de('lec:doctrine')?.lu, () => lire('lec:doctrine')} />
+					<a href="/lecture/doctrine{q}">
+						<strong>Somme théologique</strong><span
+							>{somme ? `${somme.ref} · ${somme.titre}` : 'un article par jour, à la suite ; latin en regard'}</span
+						>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section aria-labelledby="t-spirituel">
+			<h2 id="t-spirituel" class="pc rub">Spirituel</h2>
+			<ul class="lectures">
+				<li class:lu={de('lec:meditation')?.lu}>
+					<Case libelle="Méditation du jour : lue" bind:cochee={() => !!de('lec:meditation')?.lu, () => lire('lec:meditation')} />
+					<a href="/meditation{q}"><strong>Méditation du jour</strong><span>selon le mois et le temps</span></a>
+				</li>
+				{#each autresSpirituel as x (x.lecture.id)}
+					<li class:lu={x.lu}>
+						<Case libelle="{x.lecture.titre} : lue" bind:cochee={() => x.lu, () => lire(x.lecture.id)} />
+						<a href="{x.lecture.route}{q}"><strong>{x.lecture.titre}</strong><span>{sousTitre(x.lecture)}</span></a>
+					</li>
+				{/each}
+				<li class="sans-case">
+					<a href="/lecture/spirituel{q}"><strong>Tout le spirituel du jour</strong><span>office et vie du saint, Guéranger, roues</span></a
+					>
+				</li>
+			</ul>
+		</section>
+	</div>
 </main>
 
 <style>
