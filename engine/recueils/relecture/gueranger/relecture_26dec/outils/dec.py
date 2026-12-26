@@ -109,6 +109,7 @@ def juge(o,ocr):
         cx=[key(x) for x in A[max(0,o['s']-n-8):o['s']+n+8]]
         if any(cx[i:i+n]==kb for i in range(len(cx)-n+1)) and not(n==1 and len(kb[0])<4 and kb[0] not in (key(A[o['s']-1]),key(A[o['s']]) if o['s']<len(A) else '')): return False,c,'répétition'
         if re.search(r'\d',b) or not known(b) or (n==1 and len(b)<2 and b not in 'aàyôO'): return False,c,'à voir'
+        if n==1 and len(kb[0])<7 and ((o['s'] and key(A[o['s']-1])!=kb[0] and key(A[o['s']-1]).endswith(kb[0])) or (o['s']<len(A) and kb[0] in key(A[o['s']]))): return False,c,'fin du mot voisin'
         ok=(not o['okw']) and n<=4
         if ocr and 'tess' not in cp: ok=False
         return ok,c,'à voir'
