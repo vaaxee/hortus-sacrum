@@ -190,8 +190,9 @@ Gertrude. Une seule prière, un seul titre, un seul « Ainsi soit-il » : la pri
   177 fêtes de saints de 2026-2027, relues sur l'image des pages. Clé : le **latin** de l'oraison du jour, non la date
   (`app/src/lib/office/oraisons-fr.ts`) ; une nouvelle année calculée les reçoit d'elle-même. Hugueny abrège les
   conclusions : elles sont développées comme il les imprime en entier (Propre des saints, fasc. 13, p. 30 et 105).
-  Manquent S. Soter et Caius, S. Clet et Marcellin, S. Pie X, S. Jean Léonardi (A_FOURNIR.md) : le latin tient alors la
-  même place.
+  Les 22 et 26 avril (SS. Soter et Caius, SS. Clet et Marcellin) viennent d'un feuillet de Bruges, imprimé au singulier
+  et mis au pluriel comme il le prescrit (décision de l'utilisateur du 26 déc., droits non établis ; dit sous la prière).
+  Manquent S. Pie X et S. Jean Léonardi (A_FOURNIR.md) : le latin tient alors la même place.
 - **Composition à l'affichage** : `fondre()` (`gertrude.ts`), `composerPriere()` (`priere-du-saint.ts`),
   `priereDuSaintVivante()` (`priere-du-saint.svelte.ts`) ; même prière dans le Martyrologe d'Aujourd'hui
   (`SaintDuJour.svelte`) et sur `/saint`. Les textes livrés restent entiers : pas de `revision`, `journee()` ne bouge pas.

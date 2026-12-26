@@ -13,13 +13,14 @@
 		<a href="/prieres/{encodeURIComponent(p.gertrude.id)}">Ouvrir la prière</a>
 	</p>
 {/if}
-{#if p.hugueny}
+{#if p.francais}
 	<p>
-		{p.gertrude ? 'À la fin, l’oraison' : 'Oraison'} de la messe du saint (la même à Laudes) : traduction du P. Hugueny, O. P.,
-		<em>{p.hugueny.ouvrage}</em>, {p.hugueny.edition}, {p.hugueny.volume},
-		<a href={p.hugueny.url} target="_blank" rel="noreferrer">p. {p.hugueny.page}</a>{p.hugueny.nom
+		{p.gertrude ? 'À la fin, l’oraison' : 'Oraison'} de la messe du saint (la même à Laudes) : traduction
+		{#if p.francais.traducteur}du {p.francais.traducteur},{:else}ancienne (traducteur non nommé),{/if}
+		<em>{p.francais.ouvrage}</em>, {p.francais.edition}, {p.francais.volume},
+		<a href={p.francais.url} target="_blank" rel="noreferrer">p. {p.francais.page}</a>{p.francais.nom
 			? ', le nom du saint mis à sa place'
-			: ''}.
+			: ''}{p.francais.accord ? `, ${p.francais.accord}` : ''}.
 	</p>
 {:else if p.oraison === 'la'}
 	<p>

@@ -26,11 +26,13 @@ const fetes = lire<Jour[]>('calendar/2026-2027.json')
 /** Les mots seuls, dans l'ordre. */
 const mots = (s: string) => s.replace(/\s+/g, ' ').trim();
 
-describe('oraisons d’Hugueny', () => {
+describe('oraisons en français', () => {
 	it('une entrée par oraison latine, avec volume et page, sans reste d’OCR', () => {
 		expect(new Set(hugueny.oraisons.map((o) => cleLatine(o.latin))).size).toBe(hugueny.oraisons.length);
 		for (const o of hugueny.oraisons) {
-			expect(hugueny.source.volumes[o.source]?.url, o.office).toMatch(/^https:\/\/archive\.org\/details\/le-breviaire-romain/);
+			expect(hugueny.source.volumes[o.source]?.url, o.office).toMatch(
+				/^https:\/\/archive\.org\/details\/(le-breviaire-romain|france-offices-fr-1936-2$)/
+			);
 			expect(o.page, o.office).toMatch(/^\[?\d+\]?(-\d+)?$/);
 			expect(o.corps, o.office).not.toMatch(/[\d{}[\]*£|’]|\s{2}|\bN(?!\p{L})|Ainsi soit-il|Amen/u);
 			expect(o.corps, o.office).toMatch(/^[A-ZÉ].*dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles\.$/);
@@ -62,11 +64,11 @@ describe('oraisons d’Hugueny', () => {
 });
 
 describe('la prière fondue', () => {
-	it('173 des 177 fêtes de saints de 2026-2027 ont l’oraison en français ; les quatre autres sont déclarées manquantes', () => {
+	it('175 des 177 fêtes de saints de 2026-2027 ont l’oraison en français ; les deux autres sont déclarées manquantes', () => {
 		const sans = fetes.filter((f) => !oraisonEnFrancais(hugueny, f.latin)).map((f) => f.jour.date.slice(5));
 		expect(fetes).toHaveLength(177);
 		expect(sans).toEqual(hugueny.manquent.map((m) => m.jour));
-		expect(sans).toEqual(['04-22', '04-26', '09-03', '10-09']);
+		expect(sans).toEqual(['09-03', '10-09']);
 	});
 
 	it('toute l’année : un seul « Ainsi soit-il », les mots des deux livres, l’oraison du jour', () => {
@@ -87,6 +89,25 @@ describe('la prière fondue', () => {
 			// les textes livrés restent entiers
 			expect(gertrude.corps).toContain('Ainsi soit-il.');
 		}
+	});
+
+	it('22 et 26 avril : le feuillet de Bruges, mis au pluriel, avec sa propre source', () => {
+		for (const [date, noms] of [
+			['04-22', 'Soter et Caius'],
+			['04-26', 'Clet et Marcellin']
+		]) {
+			const { p, latin, gertrude } = fetes.find((f) => f.jour.date.endsWith(date))!;
+			expect(latin).toMatch(/^Gregem tuum.*Mártyres tuos atque Summos Pontífices.*esse pastóres\./);
+			const c = composerPriere(gertrude, p.nom, latin, hugueny)!;
+			expect(c.corps).toContain(
+				`Pasteur éternel, jetez un regard apaisé sur votre troupeau, et par l'intercession des bienheureux ${noms}, vos Martyrs et Souverains Pontifes, gardez-le sous votre perpétuelle protection ; Vous qui en avez fait les pasteurs de toute votre Église. Par Notre-Seigneur Jésus-Christ,`
+			);
+			expect(c.francais).toMatchObject({ page: '1-2', url: 'https://archive.org/details/france-offices-fr-1936-2' });
+			expect(c.francais!.traducteur).toBeUndefined();
+			expect(c.francais!.accord).toContain('au pluriel comme la p. 2 le prescrit');
+		}
+		const autre = fetes.find((f) => f.jour.date.endsWith('12-03'))!;
+		expect(composerPriere(autre.gertrude, autre.p.nom, autre.latin, hugueny)!.francais!.traducteur).toBe('P. Hugueny, O. P.');
 	});
 
 	it('saint Jean : le « Notre Père » du livre reste après', () => {
