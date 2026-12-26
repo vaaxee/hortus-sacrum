@@ -43,6 +43,9 @@ describe('prière de sainte Gertrude au saint du jour', () => {
 		expect(priereDuSaint('Férie', false)).toBeNull();
 	});
 	it('met le nom à la place de « N... »', () => {
+		expect(avecLeNom("très-saint Martyr de Jésus-Christ, saint N... J'adore", 'Georges')).toBe(
+			"très-saint Martyr de Jésus-Christ, saint Georges. J'adore"
+		);
 		expect(avecLeNom('Je vous salue, saint N..., illustre Confesseur', 'François-Xavier')).toBe(
 			'Je vous salue, saint François-Xavier, illustre Confesseur'
 		);

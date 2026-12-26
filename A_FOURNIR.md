@@ -195,9 +195,14 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   de l'utilisateur du 22 nov. : **Fillion 1917 pour les psaumes, Hugueny (Labergerie, 1934/1947) pour tout le reste**.
   Psautier de Fillion **complet** (`data/office/breviaire-fr/psautier-fillion.json`, non branché, 27 nov.) :
   150 psaumes et 17 cantiques ; Fillion n'imprime pas le symbole *Quicumque* (Prime du dimanche) : à prendre chez
-  Hugueny avec le reste de l'office. **Oraison de la messe du saint du jour** (22 déc.) : affichée en latin seul (page du
-  saint et Martyrologe) ; sa traduction viendra d'Hugueny, Propre des saints. Hugueny :
-  rien de transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du dimanche in albis au
+  Hugueny avec le reste de l'office. **Oraison de la messe du saint du jour** :
+  français d'Hugueny transcrit le 26 déc. pour 173 des 177 fêtes de saints de 2026-2027
+  (`data/office/breviaire-fr/oraisons-hugueny.json`). **Manquent quatre oraisons**, affichées en latin : SS. Soter et
+  Caius (22 avr.) et SS. Clet et Marcellin (26 avr.) (*Gregem tuum* au pluriel, commun des Souverains Pontifes : Hugueny
+  n'imprime que le singulier), S. Pie X (3 sept., canonisé en 1954, après le livre), S. Jean Léonardi (9 oct., absent du
+  fascicule 12) ; piste : un paroissien ou missel latin-français de 1942-1955. Reste d'Hugueny (hymnes, antiennes,
+  capitules, leçons) : rien de transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org** : à chercher sur liberius.net (Bibliothèque Saint
   Libère). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - ~~Mois du Précieux Sang (juillet)~~ : **fait** (14 nov.), Boylesve 1882, autre scan lisible (archive.org `cihm_41458`).
