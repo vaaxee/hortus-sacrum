@@ -16,7 +16,7 @@ sa propre construction : la page d'un évangéliaire byzantin (Constantinople, v
 | Œuvres, chapelet, cartes de communion | niches cintrées | miniatures carrées à double trait |
 | Titres | Cormorant Garamond | **Caudex** (romain seul ; ℣ et ℟, qu'elle n'a pas, restent dans la police du texte) |
 
-Les œuvres sont celles de l'app, choisies comme avant. Les motifs sont redessinés d'après ce type d'ornement, non copiés d'une
+Les œuvres : les fonds d'or d'abord (voir « Fonds d'or » plus bas). Les motifs sont redessinés d'après ce type d'ornement, non copiés d'une
 page précise.
 
 ## La couleur du jour
@@ -36,3 +36,27 @@ est au cinabre, les autres à l'outremer (encre d'ivoire la nuit).
 - Caudex : `app/static/polices/caudex-400-normal.woff2`, 18 ko, réduite aux signes latins ; licence OFL dans `OFL.txt`.
   Elle est chargée en grec seulement, et gardée hors ligne avec le reste de l'app.
 - À l'impression, ni tapis ni portique.
+
+## Fonds d'or (26 déc. 2026)
+
+Demande de l'utilisateur : « Chercher plus de fonds d'or », icônes et manuscrits, avant de les réserver au grec.
+
+- **121 œuvres ajoutées** (clé `grecques` d'`illustrations.json`), en plus des 58 fonds d'or déjà livrés, marqués `or`. Sources et
+  licences : `docs/notes_sources/illustrations.md`.
+- **Choix** : `selonDirection(d, direction)` (`illustrations.ts`). En latin, les données telles quelles : aucune image ne change. En grec, les
+  fonds d'or du sujet passent à tour de rôle, avant les œuvres communes ; un sujet qui n'en a pas garde l'œuvre commune. Même date,
+  même image. L'image suit la direction dès qu'on la change dans les réglages.
+- **Mesuré sur 2026-2027** (Aujourd'hui, 364 jours) :
+
+| | latine | grecque, avec les 58 seuls | grecque, livrée |
+|---|---|---|---|
+| jours à fond d'or | 74 | 217 | 348 |
+| œuvres différentes | 161 | 111 | 158 |
+| même œuvre de suite, au plus | 3 jours | 7 jours | 2 jours |
+
+- **Seize jours gardent l'œuvre commune**, faute de fond d'or sûr : saints François Xavier, Thomas de Cantorbéry, Sébastien, Vincent,
+  Blaise, Grégoire, Philippe Neri, Louis de Gonzague, Augustin, Côme et Damien, Jérôme, Martin, Clément, saintes Catherine de Sienne
+  et Cécile, Notre-Dame du Rosaire.
+- **Poids** : 7,6 Mo de petites images de plus dans le téléchargement d'avance (47 Mo en tout), pour les deux directions ; 31 Mo de
+  grandes, gardées seulement une fois vues.
+- Les tests vérifient chaque année du calendrier : 9 jours sur 10 au moins à fond d'or, 150 œuvres différentes, jamais plus de trois jours de suite la même.

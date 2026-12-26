@@ -293,6 +293,8 @@ dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordo
     **Toutes les pages de Lecture, une œuvre : fait (26 déc., branche `claude/lectures-illustrees`)** : la scène du passage lu ou l'auteur
     sacré, saint Thomas ou Dieu à la Somme, la fête ou le temps dans les recueils, David pénitent à l'examen ; soixante œuvres de plus.
     Même document › Lectures.
+    **Des fonds d'or pour le grec : fait (26 déc., branche `claude/oeuvres-grec`)** : 121 œuvres de plus, montrées en grec
+    seulement ; un fond d'or 348 jours sur 364, 158 œuvres différentes. Même document, « Fonds d'or ».
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :

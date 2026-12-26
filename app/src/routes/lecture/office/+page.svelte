@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { direction } from '#lib/apparence.ts';
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
@@ -7,7 +8,7 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Ouverture from '#lib/design/Ouverture.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
-	import { chargerIllustrations, oeuvreDeLHeure, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { chargerIllustrations, oeuvreDeLHeure, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
 	import { breviaireDuJour, chargerCommuns, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
@@ -101,8 +102,9 @@
 	const heuresParvum = $derived(jourParvum ? heuresDe(jourParvum.corps) : []);
 	// une œuvre par heure, comme dans les livres d'heures : à côté des bréviaires au téléphone, page de gauche du livre ouvert
 	let heureVue = $state<string | undefined>();
-	let illustrations = $state.raw<DonneesIllustrations | null>(null);
-	chargerIllustrations().then((d) => (illustrations = d));
+	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrationsLivrees = d));
+	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	let jour = $state<Jour | undefined>();
 	$effect(() => {
 		const d = date;

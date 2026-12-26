@@ -16,6 +16,7 @@ import {
 	oeuvreDeLecture,
 	oeuvreDeLHeure,
 	oeuvresDuJour,
+	selonDirection,
 	sujetsDeLaFete,
 	sujetsDeLaSomme,
 	sujetsDuJour,
@@ -28,6 +29,7 @@ import {
 const racine = join(import.meta.dirname, '..', '..', '..');
 const lire = <T>(...c: string[]) => JSON.parse(readFileSync(join(racine, 'data', ...c), 'utf-8')) as T;
 const d = lire<DonneesIllustrations>('programme', 'illustrations.json');
+const toutes = [...d.oeuvres, ...d.grecques];
 const programme = lire<{ entrees: { id: string; page?: { sous_titre?: { valeurs?: string[] } } }[] }>('programme', 'programme.json');
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
 const fichiers = join(racine, 'app', 'static', 'illustrations');
@@ -35,18 +37,18 @@ const grands = join(racine, 'app', 'static', 'oeuvres');
 
 describe('œuvres', () => {
 	it('chacune a son fichier, ses dimensions, son musée et sa notice ; aucun fichier orphelin', () => {
-		for (const o of d.oeuvres) {
+		for (const o of toutes) {
 			expect(existsSync(join(fichiers, `${o.id}.webp`)), o.id).toBe(true);
 			expect(o.l * o.h, o.id).toBeGreaterThan(0);
 			for (const c of [o.titre, o.auteur, o.date, o.musee, o.inventaire, o.licence]) expect(c, o.id).toBeTruthy();
-			expect(o.page, o.id).toMatch(/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu)\//);
+			expect(o.page, o.id).toMatch(/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org)\//);
 		}
-		expect(new Set(d.oeuvres.map((o) => o.id)).size).toBe(d.oeuvres.length);
-		expect(readdirSync(fichiers).length).toBe(d.oeuvres.length);
-		expect(readdirSync(grands).length).toBe(d.oeuvres.length);
+		expect(new Set(toutes.map((o) => o.id)).size).toBe(toutes.length);
+		expect(readdirSync(fichiers).length).toBe(toutes.length);
+		expect(readdirSync(grands).length).toBe(toutes.length);
 	});
 	it('le grand fichier est la même image, jamais plus petite, et la teinte d’attente est une couleur', () => {
-		for (const o of d.oeuvres) {
+		for (const o of toutes) {
 			expect(existsSync(join(grands, `${o.id}.webp`)), o.id).toBe(true);
 			expect(o.grand[0], o.id).toBeGreaterThanOrEqual(o.l);
 			expect(Math.abs(o.grand[0] / o.grand[1] / (o.l / o.h) - 1), o.id).toBeLessThan(0.01);
@@ -55,14 +57,14 @@ describe('œuvres', () => {
 		}
 	});
 	it('le cadrage est un point de l’image ; une œuvre très large garde sa niche dans l’arche', () => {
-		for (const o of d.oeuvres) {
+		for (const o of toutes) {
 			for (const x of o.centre ?? []) expect(x >= 0 && x <= 100, o.id).toBe(true);
 			if (o.l > o.h * 1.5) expect(o.niche, o.id).toBe(true);
 		}
 	});
 	it('que des œuvres en couleur : ni gravure, ni grisaille', () => {
-		for (const o of d.oeuvres) {
-			expect(['tableau', 'enluminure'], o.id).toContain(o.genre);
+		for (const o of toutes) {
+			expect(['tableau', 'enluminure', 'émail'], o.id).toContain(o.genre);
 			// mesurée sur le fichier livré par engine/illustrations/construire.py : 0 pour une gravure, 10 à 40 pour une peinture
 			expect(o.couleur, o.id).toBeGreaterThan(9);
 		}
@@ -312,5 +314,47 @@ describe('lectures', () => {
 				jours.some((j) => j.date.slice(5) === jour && sujetsDeLaFete(d, j)?.join() === sujets.join()),
 				jour
 			).toBe(true);
+	});
+});
+
+describe('direction grecque', () => {
+	const grec = selonDirection(d, 'grecque');
+	const reservees = new Set(d.grecques.map((o) => o.id));
+	it('la direction latine ne voit aucun fond d’or réservé', () => {
+		expect(selonDirection(d, 'latine')).toBe(d);
+		for (const o of d.oeuvres) expect(reservees.has(o.id), o.id).toBe(false);
+	});
+	it('chaque fond d’or réservé a un sujet que l’app demande', () => {
+		const connus = new Set(d.oeuvres.flatMap((o) => o.sujets));
+		for (const o of d.grecques) for (const s of o.sujets) expect(connus.has(s), `${o.id} ${s}`).toBe(true);
+	});
+	it('un fond d’or chaque fois que le sujet du jour en a un, sinon l’œuvre commune', () => {
+		for (const j of jours) {
+			const o = illustrationDuJour(grec, j)!;
+			const sujets = sujetsDuJour(grec, j);
+			const existe = grec.oeuvres.some((x) => x.or && x.sujets.some((s) => sujets.includes(s)));
+			expect(!!o.or, `${j.date} ${j.office}`).toBe(existe);
+			expect(o.sujets.some((s) => sujets.includes(s))).toBe(true);
+			expect(illustrationDuJour(selonDirection(d, 'grecque'), j)).toBe(o);
+			if (!existe) expect(o).toBe(illustrationDuJour(d, j));
+		}
+	});
+	it('un fond d’or au moins neuf jours sur dix, 150 œuvres différentes par an, jamais plus de trois jours de suite la même', () => {
+		for (const f of readdirSync(join(racine, 'data', 'calendar'))) {
+			const an = lire<Jour[]>('calendar', f).map((j) => illustrationDuJour(grec, j)!);
+			expect(an.filter((o) => o.or).length / an.length, f).toBeGreaterThan(0.9);
+			expect(new Set(an).size, f).toBeGreaterThanOrEqual(150);
+			for (let i = 3; i < an.length; i++) expect(new Set(an.slice(i - 3, i + 1)).size, `${f} ${i}`).toBeGreaterThan(1);
+		}
+	});
+	it('les écrans d’un même jour diffèrent ; le saint et le mois prennent aussi un fond d’or', () => {
+		const ecrans: Ecran[] = ['jour', 'accueil', 'matin', 'soir', 'communion', 'spirituelle', 'meditation', 'office'];
+		for (const j of jours) {
+			const n = Math.min(ecrans.length, oeuvresDuJour(grec, j).length);
+			expect(new Set(ecrans.map((e) => illustrationDeLEcran(grec, e, j))).size, j.date).toBe(n);
+		}
+		const andre = jours.find((j) => j.office === 'S. André, Apôtre')!;
+		expect(illustrationDuSaint(grec, andre)?.id).toBe('andre-martini');
+		expect(illustrationDuMois(grec, 2027, 5)?.or).toBe(true);
 	});
 });
