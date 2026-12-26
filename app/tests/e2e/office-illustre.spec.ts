@@ -66,7 +66,7 @@ test('l’office reste proche, et ne bouge ni au chargement de l’œuvre ni d�
 	await expect(page.locator('.illustration img')).toHaveJSProperty('complete', true);
 	expect(await haut()).toBe(avant);
 	if (info.project.name === 'telephone') {
-		const b = (await page.locator('.niche').boundingBox())!;
+		const b = (await page.locator('.illustration .niche').boundingBox())!;
 		expect(b.height).toBeLessThan(190);
 		// le début de l'heure est visible sans défiler
 		expect(avant).toBeLessThan(page.viewportSize()!.height - 60);
