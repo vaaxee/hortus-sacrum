@@ -10,6 +10,7 @@
 	import { rendre, rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
+	import OraisonEnLatin from '#lib/OraisonEnLatin.svelte';
 	import { priereDuSaintVivante } from '#lib/priere-du-saint.svelte.ts';
 	import SourcesPriereDuSaint from '#lib/SourcesPriereDuSaint.svelte';
 
@@ -97,12 +98,7 @@
 					<p class="pc rub centre">{p.titre}</p>
 					<Pourquoi id="prog:gertrude-saint-du-jour" {date} />
 					<div class="lecture">{@html rendreLecture(p.corps)}</div>
-					{#if p.latin}
-						<details class="latin">
-							<summary>L’oraison en latin</summary>
-							<div class="lecture" lang="la">{@html rendre(p.latin)}</div>
-						</details>
-					{/if}
+					{#if p.latin}<OraisonEnLatin latin={p.latin} />{/if}
 				</article>
 				<aside class="marge" aria-label="Source">
 					<details open>
@@ -165,12 +161,9 @@
 		font-variant: small-caps;
 		letter-spacing: 0.04em;
 	}
-	.latin summary {
-		padding: 10px 0;
-		min-height: 44px;
-		font-size: 0.9375rem;
-		color: var(--hs-encre-douce);
-		cursor: pointer;
+	/* l'oraison restée en latin dans la prière : en italique, comme le latin de l'app */
+	.gertrude .lecture > :global(p[lang='la']) {
+		font-style: italic;
 	}
 	.marge {
 		max-width: var(--hs-mesure);

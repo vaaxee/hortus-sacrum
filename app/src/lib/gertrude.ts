@@ -63,9 +63,9 @@ export function priereDuSaint(office: string, estFeteSanctorale: boolean): Prier
 	return generique;
 }
 
-/** Met le nom du saint à la place de « N... » (ou « N. »). */
+/** Met le nom du saint à la place de « N... » (ou « N. ») ; en fin de phrase (« saint N... J'adore »), le point reste. */
 export function avecLeNom(corps: string, nom: string): string {
-	return nom ? corps.replace(/\bN\.(?:\.\.|…)?/gu, nom) : corps;
+	return nom ? corps.replace(/\bN(?:\.\.\.|…)(?=\s+\p{Lu})/gu, `${nom}.`).replace(/\bN\.(?:\.\.|…)?/gu, nom) : corps;
 }
 
 const AINSI = 'Ainsi soit-il.';

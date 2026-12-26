@@ -7,8 +7,9 @@
 	 */
 	import type { Jour } from './calendrier.ts';
 	import { priereDuSaint } from './gertrude.ts';
-	import { rendre, rendreLecture } from './markup.ts';
+	import { rendreLecture } from './markup.ts';
 	import { chargerRecueil, type EntreeRecueil } from './meditations.ts';
+	import OraisonEnLatin from './OraisonEnLatin.svelte';
 	import { priereDuSaintVivante } from './priere-du-saint.svelte.ts';
 	import SourcesPriereDuSaint from './SourcesPriereDuSaint.svelte';
 
@@ -47,12 +48,7 @@
 			<details class="partie priere">
 				<summary>{p.gertrude ? 'Prière de sainte Gertrude' : p.titre}</summary>
 				<div class="lecture">{@html rendreLecture(p.corps)}</div>
-				{#if p.latin}
-					<details class="latin">
-						<summary>L’oraison en latin</summary>
-						<div class="lecture" lang="la">{@html rendre(p.latin)}</div>
-					</details>
-				{/if}
+				{#if p.latin}<div class="en-latin"><OraisonEnLatin latin={p.latin} /></div>{/if}
 				<div class="source"><SourcesPriereDuSaint {p} /></div>
 			</details>
 		{/if}
@@ -82,19 +78,13 @@
 		cursor: pointer;
 	}
 	.lecture,
-	.latin,
+	.en-latin,
 	.source {
 		margin-left: 1.5rem;
 	}
-	.latin {
-		margin-bottom: var(--hs-e3);
-	}
-	.latin summary {
-		font-size: 0.9375rem;
-		color: var(--hs-encre-douce);
-	}
-	.latin .lecture {
-		margin-left: 0;
+	/* l'oraison restée en latin dans la prière : en italique, comme le latin de l'app */
+	.priere .lecture > :global(p[lang='la']) {
+		font-style: italic;
 	}
 	.source :global(p) {
 		margin: 0 0 var(--hs-e2);
