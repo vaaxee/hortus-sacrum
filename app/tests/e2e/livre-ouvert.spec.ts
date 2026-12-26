@@ -79,9 +79,15 @@ test('la page de gauche se lit jusqu’à son pied, puis reste en vue', async ({
 			expect((await mesures(page)).g.haut, url).toBeGreaterThanOrEqual(-1);
 			// au plus bas, ou au milieu : son pied est au bas de l'écran, rien n'en est caché
 			await page.evaluate(() => scrollTo(0, 1e6));
+			// la page glisse encore un peu pendant son fondu d'entrée : on mesure une fois posée
+			await expect
+				.poll(async () => {
+					const m = await mesures(page);
+					return m.g.bas - m.h;
+				}, url)
+				.toBeLessThanOrEqual(1);
 			const m = await mesures(page);
 			expect(m.g.bas, url).toBeGreaterThan(m.h * 0.5);
-			expect(m.g.bas, url).toBeLessThanOrEqual(m.h + 1);
 		}
 	}
 });
