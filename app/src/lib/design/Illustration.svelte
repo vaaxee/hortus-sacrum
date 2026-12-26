@@ -18,7 +18,8 @@
 		grande = false,
 		pleine = false,
 		contempler = true,
-		livre = false
+		livre = false,
+		enluminure = false
 	}: {
 		oeuvre: Oeuvre | null;
 		legende?: boolean;
@@ -29,6 +30,8 @@
 		contempler?: boolean;
 		/** Sur la page de gauche du livre ouvert, l'œuvre est montrée en grand. */
 		livre?: boolean;
+		/** Dans le texte d'un office : l'œuvre entière. Une initiale découpée reste sans cadre, comme collée sur la page. */
+		enluminure?: boolean;
 	} = $props();
 	const ici = $props.id();
 	let manque = $state<string | null>(null);
@@ -61,9 +64,17 @@
 
 {#if oeuvre && manque !== oeuvre.id}
 	{@const remplit = pleine && !oeuvre.niche}
-	{@const large = !remplit && oeuvre.l > oeuvre.h * 1.15}
-	<figure class="illustration" class:large class:pleine={remplit} style="--taille: {pleine && !remplit ? '11rem' : taille}">
-		<div class="niche" style="aspect-ratio: {remplit ? '1 / 1.02' : large ? oeuvre.l / oeuvre.h : 3 / 4}">
+	{@const entiere = enluminure && (!!oeuvre.detourage || oeuvre.titre.startsWith('Initiale') || oeuvre.l > oeuvre.h * 0.8)}
+	{@const large = !remplit && !enluminure && oeuvre.l > oeuvre.h * 1.15}
+	<figure
+		class="illustration"
+		class:large
+		class:pleine={remplit}
+		class:entiere
+		class:decoupee={enluminure && !!oeuvre.detourage}
+		style="--taille: {pleine && !remplit ? '11rem' : taille}"
+	>
+		<div class="niche" style="aspect-ratio: {remplit ? '1 / 1.02' : large || entiere ? oeuvre.l / oeuvre.h : 3 / 4}">
 			<div class="oeuvre" style:background={derriere(oeuvre)}>
 				{#if contempler}
 					<button class="brut voir" bind:this={bouton} onclick={ouvrir} aria-haspopup="dialog" title="Voir en grand"
@@ -102,6 +113,18 @@
 	.large .niche,
 	.large .oeuvre {
 		border-radius: 0;
+	}
+	/* dans le texte d'un office : l'enluminure entière, dans un double trait ; découpée, elle n'a pas de cadre */
+	.entiere .niche,
+	.entiere .oeuvre {
+		border-radius: 0;
+	}
+	.entiere .niche {
+		padding: 3px;
+	}
+	.decoupee .niche {
+		padding: 0;
+		border-color: transparent !important;
 	}
 	/* dans l'arche : bord à bord, un filet d'or au pied */
 	.illustration.pleine {

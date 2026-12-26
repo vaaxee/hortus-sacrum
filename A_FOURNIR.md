@@ -18,6 +18,9 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
 | 7 | Propre de France | **Abandonné.** On reste sur le calendrier romain universel. L'utilisateur ajoutera lui-même ses fêtes dans l'app. | — |
 
 ## Restent ouverts
+- **Hamon, huit notes de bas de page abîmées (26 déc.)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
+  autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 1, p. 197 et 377 ; t. 2, p. 28, 215, 350 et 398 ; t. 3,
+  p. 35 et 436. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
 - **Supplique de la Médaille miraculeuse (25 déc.)** : aucune édition d'avant 1955 trouvée pour
   `utilisateur:supplique-medaille-miraculeuse`, ni pour l'usage du 27 de chaque mois. Cherché : plein texte d'archive.org en
   français, italien, espagnol et anglais ; pages modernes (le texte y circule en italien, sans source ni date). **Non
@@ -196,15 +199,42 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
   Psautier de Fillion **complet** (`data/office/breviaire-fr/psautier-fillion.json`, non branché, 27 nov.) :
   150 psaumes et 17 cantiques ; Fillion n'imprime pas le symbole *Quicumque* (Prime du dimanche) : à prendre chez
   Hugueny avec le reste de l'office. **Oraison de la messe du saint du jour** :
-  français d'Hugueny transcrit le 26 déc. pour 173 des 177 fêtes de saints de 2026-2027
-  (`data/office/breviaire-fr/oraisons-hugueny.json`). **Manquent quatre oraisons**, affichées en latin : SS. Soter et
-  Caius (22 avr.) et SS. Clet et Marcellin (26 avr.) (*Gregem tuum* au pluriel, commun des Souverains Pontifes : Hugueny
-  n'imprime que le singulier), S. Pie X (3 sept., canonisé en 1954, après le livre), S. Jean Léonardi (9 oct., absent du
-  fascicule 12) ; piste : un paroissien ou missel latin-français de 1942-1955. Reste d'Hugueny (hymnes, antiennes,
+  français transcrit le 26 déc. pour 175 des 177 fêtes de saints de 2026-2027 (Hugueny, et un feuillet de Bruges)
+  (`data/office/breviaire-fr/oraisons-hugueny.json`). **Manquent deux oraisons**, affichées en latin : S. Pie X
+  (3 sept., canonisé en 1954, après le livre) et S. Jean Léonardi (9 oct., absent du fascicule 12) ; recherche du
+  26 déc. plus bas. Reste d'Hugueny (hymnes, antiennes,
   capitules, leçons) : rien de transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org** : à chercher sur liberius.net (Bibliothèque Saint
   Libère). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
+- **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
+  - ~~SS. Soter et Caius, SS. Clet et Marcellin~~ (*Gregem tuum* au pluriel) : **fait** (26 déc.), d'un témoin au singulier.
+    Feuillet « Commun d'un ou de plusieurs Papes », « à intercaler au Bréviaire », p. 1-2, relié avec *Sanctoral des
+    diocèses de France, quelques offices propres* (Desclée De Brouwer, Bruges, imprimatur du 19 mai 1936 ; le feuillet
+    lui-même n'est pas daté, il cite le décret des Rites sur le nouvel office des Papes, donc 1942 ou peu après). Scan :
+    <https://archive.org/details/france-offices-fr-1936-2>, lu sur l'image. P. 1 : « Pasteur éternel, jetez un regard
+    apaisé sur votre troupeau, et par l'intercession du bienheureux N... (votre Martyr et) Souverain Pontife, gardez-le
+    sous votre perpétuelle protection ; Vous qui en avez fait le pasteur de toute votre Église. Par J.-C. N.-S. »
+    P. 2 : « 22 avril : SS. Soter et Caius, Papes et Mart., avec l'oraison *Pasteur éternel* du nouvel office, mais au
+    pluriel. 26 avril : SS. Clet et Marcellin, Papes et Mart., avec l'oraison *Pasteur éternel* au pluriel. »
+    Le pluriel est prescrit mais non imprimé. **Décision de l'utilisateur (26 déc.) : mettre au pluriel**, accord seul,
+    dit sous la prière. Traducteur non nommé sur ces pages : **droits non établis**, l'utilisateur en est informé. Une
+    édition qui imprime le pluriel remplacerait ce texte.
+  - **S. Jean Léonardi** : le français se lit sur introibo.fr (repris par icrspfrance.fr), sans édition indiquée : non
+    recopié. Imprimé : *Bréviaire romain latin-français* de P. Jounel (Desclée, vers 1965, archive.org
+    `breviaire-latin-francais-jounel-ajouts-de-1955-et-1960`), trop récent et protégé ; *Missel biblique* (Tardy, 1957,
+    `misselbibleque0000tard`), postérieur à 1955, protégé et en prêt seulement. Propres de Versailles 1945, Lille 1950
+    et Rouen 1951 : mémoire du saint en latin seul. Propre des trois ordres franciscains 1948 : renvoi au missel.
+  - **S. Pie X** : mêmes livres de 1957 et 1965, même refus. La Porte Latine n'en cite qu'un début, dans un sermon de
+    2014, sans édition. Un lecteur d'introibo.fr signale un supplément de 1956 au bréviaire français d'Oosterhout.
+  - Cherché aussi : archive.org en texte intégral (latin et français de chaque oraison, missels et paroissiens de
+    1938-1957), Hugueny (volume du Commun, fascicules 12 et 14, suppléments 1 et 2), une vingtaine de propres
+    diocésains et religieux de 1936-1965, *Missel de Frère Yves* 1955, La Porte Latine, liberius.net (pas de missel).
+    Non consultables d'ici : Gallica (accès refusé aux robots) et Google Livres (quota).
+  - Pistes : un **missel papier** de 1942-1955 (photo des deux pages). À essayer d'abord pour les droits (à
+    vérifier sur l'exemplaire) : une œuvre collective sans traducteur nommé, comme le missel des Bénédictins d'Hautecombe
+    (Labergerie, 1952-1954) ou le *Missel des fidèles* (Desclée, 1945 ou 1950). Dom Lefebvre, mort en 1966, est encore
+    protégé. Pour S. Pie X : l'édition doit dater de la fin de 1954 ou de 1955, ou porter un supplément de cette date.
 - ~~Mois du Précieux Sang (juillet)~~ : **fait** (14 nov.), Boylesve 1882, autre scan lisible (archive.org `cihm_41458`).
 - **Litanies des défunts (lundi)** : **fait** (14 nov.) avec les textes donnés par l'utilisateur : FSSPX Canada (litanies pour la délivrance des âmes du purgatoire) et salve-regina.com (litanies pour les fidèles défunts) ; en plus, litanies de la bonne mort (Le Petit Sacristain).
 - **Formule de renouvellement de la consécration au cordon de saint Joseph** (demandée le 13 nov., chaque mercredi) : **introuvable** dans Beringer 1925, l'*Enchiridion* 1952, la *Raccolta* 1949 et le *Livre d'or*. Seule existe la bénédiction du cordon, en latin, réservée au prêtre (Beringer, t. II, n° 475). En attendant, le mercredi porte la prière n° 480 « A saint Joseph pour obtenir la vertu de pureté » (Pie IX, 1877), qui répond à la fin du cordon. Piste : un manuel ancien de l'archiconfrérie de Saint-Joseph (Rome, Saint-Roch) ou de Vérone. **14 nov. : à la demande de l'utilisateur, une formule a été composée pour l'app** (`hortus:renouvellement-cordon-saint-joseph`, marquée comme telle) ; à remplacer si une formule ancienne est trouvée.
@@ -440,3 +470,8 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 - **S. Eustache** : sa gravure est retirée, pas de peinture en couleur trouvée.
 - **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Louis, S. Bruno,
   Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.
+
+### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)
+Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
+n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
+aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Tours, Mame, 1911), ou une autre numérisation.

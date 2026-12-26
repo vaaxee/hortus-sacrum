@@ -66,10 +66,16 @@
    "c": {
     "titre": "Commun des saints",
     "url": "https://archive.org/details/le-breviaire-romain-000001439"
+   },
+   "papes": {
+    "ouvrage": "Commun d’un ou de plusieurs Papes, feuillet à intercaler au Bréviaire",
+    "edition": "Bruges, Desclée De Brouwer, sans date (1942 ou peu après), relié avec le Sanctoral des diocèses de France, quelques offices propres (1936)",
+    "titre": "cote archive.org france-offices-fr-1936-2",
+    "url": "https://archive.org/details/france-offices-fr-1936-2"
    }
   }
  },
- "note": "Français des oraisons (collectes) des fêtes de saints, recopié mot pour mot d’Hugueny, relu sur l’image de chaque page. « latin » est l’oraison de Laudes du Bréviaire livré, sans sa conclusion : c’est la clé (oraisons-fr.ts). « jours » : jours de 2026-2027 où elle sert, pour mémoire. « nom » : le livre renvoie au Commun ; le nom du saint y est mis à la place de N. (sainte Claire : texte imprimé à sainte Praxède, même oraison du Commun des vierges). Les conclusions, abrégées dans le livre (« Par Notre-Seigneur. »), sont développées comme il les imprime en entier au fascicule 13 du Propre des saints, p. 30 et 105.",
+ "note": "Français des oraisons (collectes) des fêtes de saints, recopié mot pour mot d’Hugueny, relu sur l’image de chaque page. « latin » est l’oraison de Laudes du Bréviaire livré, sans sa conclusion : c’est la clé (oraisons-fr.ts). « jours » : jours de 2026-2027 où elle sert, pour mémoire. « nom » : le livre renvoie au Commun ; le nom du saint y est mis à la place de N. (sainte Claire : texte imprimé à sainte Praxède, même oraison du Commun des vierges). Les conclusions, abrégées dans le livre (« Par Notre-Seigneur. »), sont développées comme il les imprime en entier au fascicule 13 du Propre des saints, p. 30 et 105. Les 22 et 26 avril ne viennent pas d’Hugueny, qui n’imprime que le singulier : feuillet de Bruges (volume « papes »), imprimé au singulier p. 1, mis au pluriel comme sa p. 2 le prescrit (« accord ») ; décision de l’utilisateur du 26 déc. 2026, droits non établis.",
  "oraisons": [
   {
    "jours": [
@@ -567,6 +573,17 @@
   },
   {
    "jours": [
+    "04-22"
+   ],
+   "office": "Ss. Soter et Caius, Papes et Martyrs",
+   "latin": "Gregem tuum, Pastor ætérne, placátus inténde: et per beátos Sotérem et Cajum Mártyres tuos atque Summos Pontífices perpétua protectióne custódi; quos totíus Ecclésiæ præstitísti esse pastóres.",
+   "corps": "Pasteur éternel, jetez un regard apaisé sur votre troupeau, et par l'intercession des bienheureux Soter et Caius, vos Martyrs et Souverains Pontifes, gardez-le sous votre perpétuelle protection ; Vous qui en avez fait les pasteurs de toute votre Église. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
+   "source": "papes",
+   "page": "1-2",
+   "accord": "les noms mis à leur place et le texte mis au pluriel comme la p. 2 le prescrit"
+  },
+  {
+   "jours": [
     "04-23"
    ],
    "office": "S. Georges, Martyr",
@@ -594,6 +611,17 @@
    "corps": "O Dieu, qui avez élevé si haut le bienheureux Marc, votre Évangéliste par la grâce de la prédication évangélique, accordez-nous, nous vous le demandons, de profiter toujours de sa doctrine et d'être toujours défendus par sa prière. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
    "source": "s4",
    "page": "90"
+  },
+  {
+   "jours": [
+    "04-26"
+   ],
+   "office": "Ss. Clet et Marcellin, Papes et Martyrs",
+   "latin": "Gregem tuum, Pastor ætérne, placátus inténde: et per beátos Cletum et Marcellínum Mártyres tuos atque Summos Pontífices perpétua protectióne custódi; quos totíus Ecclésiæ præstitísti esse pastóres.",
+   "corps": "Pasteur éternel, jetez un regard apaisé sur votre troupeau, et par l'intercession des bienheureux Clet et Marcellin, vos Martyrs et Souverains Pontifes, gardez-le sous votre perpétuelle protection ; Vous qui en avez fait les pasteurs de toute votre Église. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
+   "source": "papes",
+   "page": "1-2",
+   "accord": "les noms mis à leur place et le texte mis au pluriel comme la p. 2 le prescrit"
   },
   {
    "jours": [
@@ -1777,16 +1805,6 @@
   }
  ],
  "manquent": [
-  {
-   "jour": "04-22",
-   "office": "Ss. Soter et Caius, Papes et Martyrs",
-   "latin": "Gregem tuum, Pastor ætérne, placátus inténde: et per beátos Sotérem et Cajum Mártyres tuos atque Summos Pontífices perpétua protectióne custódi; quos totíus Ecclésiæ præstitísti esse pastóres."
-  },
-  {
-   "jour": "04-26",
-   "office": "Ss. Clet et Marcellin, Papes et Martyrs",
-   "latin": "Gregem tuum, Pastor ætérne, placátus inténde: et per beátos Cletum et Marcellínum Mártyres tuos atque Summos Pontífices perpétua protectióne custódi; quos totíus Ecclésiæ præstitísti esse pastóres."
-  },
   {
    "jour": "09-03",
    "office": "S. Pie X, Pape et Confesseur",

@@ -1,0 +1,219 @@
+tome	cle	avant	apres	type	preuve
+1	T:Adv1-2	Le Mardi de la Premiere Semaine de l Avent	Le Mardi de la Première Semaine de l'Avent	intitulé	accent, casse ou ponctuation
+1	T:Adv2-5	Le Vendredi de la Deuxieme Semaine de l Avent	Le Vendredi de la Deuxième Semaine de l'Avent	intitulé	accent, casse ou ponctuation
+1	T:Adv3-0	Le Troisieme Dimanche de l'Avent	Le Troisième Dimanche de l'Avent	intitulé	accent, casse ou ponctuation
+1	T:Adv3-2	Le Mardi de la Troisieme Semaine de l'Avent	Le Mardi de la Troisième Semaine de l'Avent	intitulé	accent, casse ou ponctuation
+1	T:Adv4-1	Le Lundi de la Quatrieme Semaine de l Avent	Le Lundi de la Quatrième Semaine de l'Avent	intitulé	accent, casse ou ponctuation
+1	T:Adv4-2	Le Mardi de la Quatrieme Semaine de l Avent	Le Mardi de la Quatrième Semaine de l'Avent	intitulé	accent, casse ou ponctuation
+1	D:11-30	Ai Nt Andre, apotre	Saint André, apôtre	intitulé	titre imprimé, témoins 3/3 1 lanneliturgique04gugoog lanneliturgique01gugoog
+1	D:12-02	Sainte Bibiane, vierge et Martyre	Sainte Bibiane, vierge et martyre	intitulé	accent, casse ou ponctuation
+1	D:12-03	S. François Xavier. apotre des Indes	Saint François Xavier, apôtre des Indes	intitulé	titre imprimé, témoins 3/6 1 lanneliturgique04gugoog lanneliturgique01gugoog
+1	D:12-04	Saint Pierre Chrysologue, Évèque et docteur de l'Église	Saint Pierre Chrysologue, évêque et docteur de l'Église	intitulé	accent, casse ou ponctuation
+1	D:12-04	Sainte Barbe, vierge et Martyre	Sainte Barbe, vierge et martyre	intitulé	accent, casse ou ponctuation
+1	D:12-07	Saint Ambroise, Évéque et docteur de Liéglise	Saint Ambroise, évêque et docteur de l'Église	intitulé	titre imprimé, témoins 8/8 1 lanneliturgique04gugoog lanneliturgique01gugoog
+1	D:12-10	Saint Melchiade, pape et martyr I	Saint Melchiade, pape et martyr	intitulé	titre imprimé, témoins 5/5 1 lanneliturgique04gugoog lanneliturgique01gugoog
+1	D:12-10	Sainte Eulal1e, vierge et Martyre	Sainte Eulalie, vierge et martyre	intitulé	titre imprimé, témoins 5/5 1 lanneliturgique04gugoog lanneliturgique01gugoog
+1	D:12-13	Sainte Lucie, vierge et Martyre	Sainte Lucie, vierge et martyre	intitulé	accent, casse ou ponctuation
+1	D:12-15	Octave de l'Immaculée Conception de la Sainte vierge	Octave de l'Immaculée Conception de la Sainte Vierge	intitulé	accent, casse ou ponctuation
+1	D:12-16	Saint Eusèbe, évêque de Vergeil. et martyr	Saint Eusèbe, évêque de Verceil et martyr	intitulé	titre imprimé, témoins 7/7 1 lanneliturgique04gugoog lanneliturgique01gugoog
+1	D:12-18	Iie Antienne	IIe Antienne	intitulé	accent, casse ou ponctuation
+1	D:12-18	L'Expegtation de l'Enfantement de la Sainte vierge	L'Expectation de l'Enfantement de la Sainte Vierge	intitulé	titre imprimé, témoins 9/9 lanneliturgique04gugoog lanneliturgique01gugoog lanneliturgique00gugoog
+1	D:12-19	Iiie Antienne	IIIe Antienne	intitulé	accent, casse ou ponctuation
+1	D:12-20	Ive Antienne	IVe Antienne	intitulé	accent, casse ou ponctuation
+1	D:12-21		Saint Thomas, apôtre	intitulé	titre imprimé, témoins 3/3 1 lanneliturgique04gugoog lanneliturgique01gugoog
+1	D:12-21	Antienne	Ve Antienne	intitulé	titre imprimé, témoins ABSENT
+1	D:12-22	Vie Antienne	VIe Antienne	intitulé	accent, casse ou ponctuation
+1	D:12-23		VIIe Antienne	intitulé	titre imprimé, témoins ABSENT
+2	D:12-26	Saint Etienne, Premier martyr	Saint Etienne, premier martyr	intitulé	accent, casse ou ponctuation
+2	D:12-27	Saint Jean apotre et Évangéliste	Saint Jean, apôtre et Évangéliste	intitulé	accent, casse ou ponctuation
+2	D:12-30	Ls Dimanche dans l'Octave de Noël ou le Sixième Jour dans l'Octave de Noël	Le Dimanche dans l'Octave de Noël ou le Sixième Jour dans l'Octave de Noël	intitulé	titre imprimé, témoins 16/16 lanneliturgique03churgoog
+2	D:12-31	Saint Sylvestre, pape et confesseur,	Saint Sylvestre, pape et confesseur	intitulé	accent, casse ou ponctuation
+2	D:01-02	L'Octave de Saint Etienne Premier martyr	L'Octave de Saint Etienne, premier martyr	intitulé	accent, casse ou ponctuation
+2	D:01-04	L'Octave des Saints Innocents N'	L'Octave des Saints Innocents	intitulé	titre imprimé, témoins 5/5 2 lanneliturgique03churgoog
+3	D:01-10	Le Cinquieme Jour	Le Cinquième Jour	intitulé	accent, casse ou ponctuation
+3	D:01-13	L'Octa\E de l'Epiphanie	L'Octave de l'Epiphanie	intitulé	titre imprimé, témoins 5/5 3 lanneliturgique00churgoog lanneliturgique06churgoog
+3	D:01-14	Saint Felix, prêtre Ej martyr	Saint Félix, prêtre et martyr	intitulé	titre imprimé, témoins 5/5 lanneliturgique00churgoog lanneliturgique06churgoog
+3	D:01-17	Saint Antoine, abbé-	Saint Antoine, abbé	intitulé	accent, casse ou ponctuation
+3	D:01-18	La Chaire de Saint Pierre a Rome	La Chaire de Saint Pierre à Rome	intitulé	accent, casse ou ponctuation
+3	D:01-21	Sainte Agnès, vierge et Martyre	Sainte Agnès, vierge et martyre	intitulé	accent, casse ou ponctuation
+3	D:01-23	Saint Ildefonse. évêque et confesseur	Saint Ildefonse, évêque et confesseur	intitulé	accent, casse ou ponctuation
+3	D:01-24	Saint Timothée. évêque et . martyr	Saint Timothée, évêque et martyr	intitulé	accent, casse ou ponctuation
+3	D:01-25	La G0nvers10n.de Saint Paul	La Conversion de saint Paul	intitulé	titre imprimé, témoins 5/5 3 lanneliturgique00churgoog lanneliturgique06churgoog
+3	D:01-26	Saint Polycarpe, Bvêque et martyr	Saint Polycarpe, évêque et martyr	intitulé	titre imprimé, témoins 5/5 lanneliturgique00churgoog
+3	D:01-27	Saint Jean Chrysostome, évêque et docteur de l^Église	Saint Jean Chrysostome, évêque et docteur de l'Église	intitulé	accent, casse ou ponctuation
+3	D:01-29	Saint François de Sales, Êvêque et docteur de l'Église	Saint François de Sales, évêque et docteur de l'Église	intitulé	accent, casse ou ponctuation
+3	D:01-30	Sainte Martine, vierge et Martyre	Sainte Martine, vierge et martyre	intitulé	accent, casse ou ponctuation
+3	D:01-30	Sainte Bathilde, reine Db France	Sainte Bathilde, reine de France	intitulé	titre imprimé, témoins 5/5 3 lanneliturgique00churgoog lanneliturgique06churgoog
+3	D:01-31	Saint Pierre Nolasque confesseur	Saint Pierre Nolasque, confesseur	intitulé	accent, casse ou ponctuation
+3	T:Epi3-0	Le Troisieme Dimanche Apres l Epiphanie	Le Troisième Dimanche après l'Epiphanie	intitulé	accent, casse ou ponctuation
+3	T:Epi4-0	Le Quatrième Dimanche Apres l Epiphanie. a la Messe	Le Quatrième Dimanche après l'Epiphanie	intitulé	titre imprimé, témoins 6/6 lanneliturgique00fromgoog lanneliturgique00churgoog lanneliturgique06churgoog
+3	T:Quadp2-0	Le Dimanche de la Sexagesime	Le Dimanche de la Sexagésime	intitulé	accent, casse ou ponctuation
+4	T:Epi5-0	Le Cinquième Dimanche Apres l Epiphanie. a la Messe	Le Cinquième Dimanche après l'Epiphanie	intitulé	titre imprimé, témoins 6/6 lanneliturgique00fromgoog lanneliturgique05churgoog
+4	T:Quadp2-0	Le Dimanche de la Sexagesime	Le Dimanche de la Sexagésime	intitulé	accent, casse ou ponctuation
+4	T:Quadp3-0	Le Dimanche de la Quinquagesime	Le Dimanche de la Quinquagésime	intitulé	accent, casse ou ponctuation
+4	T:Quadp3-4	Le Jeudi Après les Cendres	Le Jeudi après les Cendres	intitulé	accent, casse ou ponctuation
+4	T:Quadp3-5	Le Vendredi Après les Cendres	Le Vendredi après les Cendres	intitulé	accent, casse ou ponctuation
+4	T:Quadp3-6	Le Samedi Apres les Cendres	Le Samedi après les Cendres	intitulé	accent, casse ou ponctuation
+4	D:02-03	Saint Blaisk, évêque et martyr	Saint Blaise, évêque et martyr	intitulé	titre imprimé, témoins 5/5 lanneliturgique05churgoog
+4	D:02-04	Sainte Jeanne Db Valois, Rsine de France	Sainte Jeanne de Valois, reine de France	intitulé	titre imprimé, témoins 7/7 4 lanneliturgique05churgoog
+4	D:02-05	Sainte Agathe, vierge Bt Martyre	Sainte Agathe, vierge et martyre	intitulé	titre imprimé, témoins 5/5 lanneliturgique05churgoog
+4	D:02-06	Sainte Dorothée, vierge et martyr,	Sainte Dorothée, vierge et martyre	intitulé	titre imprimé, témoins 5/5 lanneliturgique05churgoog
+4	D:02-09	Sainte Apolline. vierge et Martyre	Sainte Apolline, vierge et martyre	intitulé	accent, casse ou ponctuation
+4	D:02-10	Sainte Scholastique vierge	Sainte Scholastique, vierge	intitulé	accent, casse ou ponctuation
+4	D:02-14	Saint \ Alentin, prêtre Nr martyr	Saint Valentin, prêtre et martyr	intitulé	titre imprimé, témoins 5/5 lanneliturgique05churgoog
+4	D:02-18	Saint Siméon, Évéque et martyr	Saint Siméon, évêque et martyr	intitulé	accent, casse ou ponctuation
+4	D:02-22	La Chaire de S. Pierre a Antioche	La Chaire de S. Pierre à Antioche	intitulé	accent, casse ou ponctuation
+4	D:02-24	Saint Mathias, apotre	Saint Mathias, apôtre	intitulé	accent, casse ou ponctuation
+4	D:02-26	Sainte Marguerite de Cortone, Penitente	Sainte Marguerite de Cortone, pénitente	intitulé	accent, casse ou ponctuation
+4	D:03-04	Saint Casimir. confesseur	Saint Casimir, confesseur	intitulé	accent, casse ou ponctuation
+4	D:03-06		Sainte Perpétue et sainte Félicité, martyres	intitulé	titre imprimé, témoins 4/6 4 lanneliturgique05churgoog
+4	D:03-07	Saint Thomas d'Aqulxn, docteur de l'Église	Saint Thomas d'Aquin, docteur de l'Église	intitulé	titre imprimé, témoins 8/8 lanneliturgique05churgoog
+4	D:03-08	Saint Jeam de Diel\ confesseur	Saint Jean de Dieu, confesseur	intitulé	titre imprimé, témoins 5/5 4 lanneliturgique05churgoog
+4	D:02-11	L'Apparition de l'Immaculée vierge Marie	L'Apparition de l'Immaculée Vierge Marie	intitulé	accent, casse ou ponctuation
+4	D:02-12	Les Sept Saints Fondateurs de l'Crdre des Servites de la B. V. Marie	Les Sept Saints Fondateurs de l'Ordre des Servites de la B. V. Marie	intitulé	titre imprimé, témoins 4/14 4
+5	T:Quad1-1	Le Lundi de la Premiere Semaine de Careme	Le Lundi de la Première Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad1-2	Le Mardi de la Premiere Semaine de Careme	Le Mardi de la Première Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad2-1	Le Lundi de la Deuxieme Semaine de Careme	Le Lundi de la Deuxième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad2-2	Le Mardi de la Deuxieme Semaine de Careme	Le Mardi de la Deuxième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad2-3	Le Mercredi de la Deuxième Semaine de Carême,	Le Mercredi de la Deuxième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad2-5	Le Vendredi de la. Deuxieme Semaine de Careme	Le Vendredi de la Deuxième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad3-1	Le Lundi de la Troisieme Semaine de Careme	Le Lundi de la Troisième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad3-3	Le Mercredi de la Troisieme Semaine de Careme	Le Mercredi de la Troisième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad3-5	Le Vendredi de la Troisieme Semaine de Careme	Le Vendredi de la Troisième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad4-1	Le Lundi de la Quatrieme Semaine de Careme	Le Lundi de la Quatrième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad4-2	Le Mardi de la Quatrieme Semaine de Careme	Le Mardi de la Quatrième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	T:Quad4-5	Le Vendredi de la Quatrième Semaine de Careme	Le Vendredi de la Quatrième Semaine de Carême	intitulé	accent, casse ou ponctuation
+5	D:03-09	Sainte Françoise, veuve Romaine	Sainte Françoise, veuve romaine	intitulé	accent, casse ou ponctuation
+5	D:03-17	Saint Patrice Évèql'E et confesseur	Saint Patrice, évêque et confesseur	intitulé	titre imprimé, témoins 5/5 5
+5	D:03-18	Saint Cyrille de Jérusalem. évêque et docteur de l'Église,	Saint Cyrille de Jérusalem, évêque et docteur de l'Église	intitulé	accent, casse ou ponctuation
+5	D:03-19	Saint Joseph. Époux de la Très Sainte vierge et Patron	Saint Joseph, Époux de la Très Sainte Vierge et Patron	intitulé	accent, casse ou ponctuation
+5	D:03-21	Saint Benoit, abbé	Saint Benoît, abbé	intitulé	accent, casse ou ponctuation
+5	D:03-25	L'Annonciation de la Très Sainte vierge	L'Annonciation de la Très Sainte Vierge	intitulé	accent, casse ou ponctuation
+5	D:04-05	Saint Vin'Cent Ferrier. confesseur	Saint Vincent Ferrier, confesseur	intitulé	titre imprimé, témoins 4/4 5 lanneliturgique02gugoog lanneliturgique01fromgoog
+6	T:Quad5-5	Le Vendredi de la Passion les Sept Douleurs de la Tres Sainte vierge	Le Vendredi de la Passion : les Sept Douleurs de la Très Sainte Vierge	intitulé	accent, casse ou ponctuation
+6	T:Quad6-4	Le Jeudi Saint a l Office de la Nuit	Le Jeudi Saint à l'Office de la Nuit	intitulé	accent, casse ou ponctuation
+8	T:Pasc2-0	Le Deuxieme Dimanche Après Paques	Le Deuxième Dimanche après Pâques	intitulé	accent, casse ou ponctuation
+8	D:04-02	S. François de Paule, confesseur	Saint François de Paule, confesseur	intitulé	titre imprimé, témoins 5/5 8 lanneliturgique02gugoog
+8	D:04-04	Saint Isidore, Évèque et docteur de l'Église	Saint Isidore, évêque et docteur de l'Église	intitulé	accent, casse ou ponctuation
+8	D:04-14	Saint Justin. martyr	Saint Justin, martyr	intitulé	accent, casse ou ponctuation
+8	D:04-17	Saint Anicet. pape et martyr	Saint Anicet, pape et martyr	intitulé	accent, casse ou ponctuation
+8	D:04-21	Saint Anselme, Evkque et docteur de l'Église	Saint Anselme, évêque et docteur de l'Église	intitulé	titre imprimé, témoins 8/8 lanneliturgique01fromgoog
+8	D:04-22	Saint Soter et Saint Caius, Papes et martyrs	Saint Soter et Saint Caius, papes et martyrs	intitulé	accent, casse ou ponctuation
+8	D:04-23	Saint George. Martyk	Saint George, martyr	intitulé	titre imprimé, témoins 3/3 8 lanneliturgique01fromgoog
+8	D:04-26	Les Saints Ci. et et Marcellin, Papes et martyrs	Les saints Clet et Marcellin, papes et martyrs	intitulé	titre imprimé, témoins 8/8 lanneliturgique01fromgoog
+8	D:04-28	Saint Paul de I,a Croix. confesseur	Saint Paul de la Croix, confesseur	intitulé	titre imprimé, témoins 6/6 8 lanneliturgique01fromgoog
+8	D:05-02	Saint Athanase, Évèque et docteur de l'Église	Saint Athanase, évêque et docteur de l'Église	intitulé	accent, casse ou ponctuation
+8	D:05-06	S. Jean Devant la Porte Latine	Saint Jean Devant la Porte Latine	intitulé	titre imprimé, témoins 6/6 8 lanneliturgique01fromgoog lanneliturgique04churgoog
+8	D:05-07	S. Stanislas, Éveque et martyr	Saint Stanislas, évêque et martyr	intitulé	titre imprimé, témoins 5/5 lanneliturgique01fromgoog
+8	D:05-09	Saint Grégoire de Nazianze, Évkque et docteur de l'Kglise	Saint Grégoire de Nazianze, évêque et docteur de l'Église	intitulé	titre imprimé, témoins 10/10 8 lanneliturgique01fromgoog
+8	D:05-10	Saint Gordien et Sain Iépimaque, martyrs	Saint Gordien et saint Epimaque, martyrs	intitulé	titre imprimé, témoins 6/6 lanneliturgique01fromgoog
+8	D:05-14	Saint Boniface, Mari Yr	Saint Boniface, martyr	intitulé	titre imprimé, témoins 3/3 lanneliturgique01fromgoog
+8	D:05-16	Saint Ijbaldf, Ev'Èque et confesseur	Saint Ubalde, évêque et confesseur	intitulé	titre imprimé, témoins 5/5 8 lanneliturgique01fromgoog
+8	D:05-16	Saint Jean Nkpomuclink, martyr	Saint Jean Népomucène, martyr	intitulé	titre imprimé, témoins 4/4 lanneliturgique01fromgoog
+8	D:05-19	Saint Pierre Cklestin V, pape	Saint Pierre Célestin V, pape	intitulé	titre imprimé, témoins 5/5 8 lanneliturgique01fromgoog
+8	D:05-15	S. Jean-Baptiste de la Salle, confesseur	Saint Jean-Baptiste de la Salle, confesseur	intitulé	titre imprimé, témoins 4/7 8
+9	T:Pasc5-0	Le Cinquième Dimanche Après Paques	Le Cinquième Dimanche après Pâques	intitulé	accent, casse ou ponctuation
+9	T:Pasc5-4	L'Ascension Df No Tre-Seign Rur	L'Ascension de Notre-Seigneur	intitulé	titre imprimé, témoins 5/5 9 lanneliturgique00churgoog lanneliturgique06churgoog
+9	T:Pasc6-6	Le Samedi Veille de la Pentecote	Le Samedi Veille de la Pentecôte	intitulé	accent, casse ou ponctuation
+9	T:Pasc7-0	Le Saint Jour de la Pentecote	Le Saint Jour de la Pentecôte	intitulé	accent, casse ou ponctuation
+9	T:Pasc7-1	Le Lundi de la Pentecote	Le Lundi de la Pentecôte	intitulé	accent, casse ou ponctuation
+9	T:Pasc7-3	Le Mercredi de la Pentecote	Le Mercredi de la Pentecôte	intitulé	accent, casse ou ponctuation
+9	T:Pasc7-4	Le Jeudi de la Pentecote	Le Jeudi de la Pentecôte	intitulé	accent, casse ou ponctuation
+9	T:Pasc7-5	Le Vendredi de la Pentecote	Le Vendredi de la Pentecôte	intitulé	accent, casse ou ponctuation
+9	T:Pasc7-6	Le Samedi de la Pentecote	Le Samedi de la Pentecôte	intitulé	accent, casse ou ponctuation
+9	D:05-24	La Fête de Notre-Dame Al Xiliatrice	La Fête de Notre-Dame Auxiliatrice	intitulé	titre imprimé, témoins 4/6 9 lanneliturgique01fromgoog
+9	D:05-26	Saint Philippe Nkri, confesseur	Saint Philippe Néri, confesseur	intitulé	titre imprimé, témoins 4/4 9 lanneliturgique03gugoog
+9	D:05-27	Saint Bede le Vhnérable. confesseur et docteur de l'Église-	Saint Bède le Vénérable, confesseur et docteur de l'Église	intitulé	titre imprimé, témoins 10/10 9
+9	D:05-31	Sainte Pétronmlle, vierge	Sainte Pétronille, vierge	intitulé	titre imprimé, témoins 3/3 lanneliturgique03gugoog
+10	T:Pent01-0	La Fête de la Tres Sainte Trinité	La Fête de la Très Sainte Trinité	intitulé	accent, casse ou ponctuation
+10	T:Pent03-0	Le Troisième Dimanche Apres la Pentecote	Le Troisième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent04-0	Le Quatrieme Dimanche Après la Pentecôte	Le Quatrième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent08-0	Le Huitieme Dimanche Apres la Pentecote	Le Huitième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent10-0	Le Dixieme Dimanche Après la Pentecote	Le Dixième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent12-0	Le Douzieme Dimanche Apres la Pentecote a la Messe	Le Douzième Dimanche après la Pentecôte	intitulé	titre imprimé, témoins 6/6 lanneliturgique00fromgoog
+11	T:Pent13-0	Le Treizieme Dimanche Après la Pentecôte	Le Treizième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent14-0	Le Quatorzième Dimanche Apres la Pentecote	Le Quatorzième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent15-0	Le Quinzième Dimanche Apres la Pentecote. a la Messe	Le Quinzième Dimanche après la Pentecôte	intitulé	titre imprimé, témoins 6/6 lanneliturgique00fromgoog
+11	T:Pent16-0	Le Seizième Dimanche Apres la Pentecote. a la Messe	Le Seizième Dimanche après la Pentecôte	intitulé	titre imprimé, témoins 6/6 lanneliturgique00fromgoog
+11	T:Pent17-0	Le Dix-Septieme Dimanche Apres la Pentecote	Le Dix-Septième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent18-0	Le Dix -Huitieme Dimanche Apres la Pentecote	Le Dix-Huitième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent19-0	Le Dix-Neuvieme Dimanche Après la Pentecôte. a la Messe	Le Dix-Neuvième Dimanche après la Pentecôte	intitulé	titre imprimé, témoins 7/7 lanneliturgique00fromgoog
+11	T:Pent20-0	Le Vingtieme Dimanche Après la Pentecôte. a la Messe	Le Vingtième Dimanche après la Pentecôte	intitulé	titre imprimé, témoins 6/6 11 lanneliturgique00fromgoog
+11	T:Pent21-0	Le Vingt et Unieme Dimanche Après la Pentecôte	Le Vingt et Unième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Pent22-0	Le Vingt -Deuxieme Dimanche Après la Pentecôte. a la Messe	Le Vingt-Deuxième Dimanche après la Pentecôte	intitulé	titre imprimé, témoins 7/7 lanneliturgique00fromgoog
+11	T:Pent23-0	Le Vingt Troisieme Dimanche Après la Pentecôte	Le Vingt-Troisième Dimanche après la Pentecôte	intitulé	accent, casse ou ponctuation
+11	T:Epi4-0	Le Quatrieme Dimanche Apres l Epiphanie. Collecte	Le Quatrième Dimanche après l'Epiphanie	intitulé	titre imprimé, témoins 6/6 11 lanneliturgique00fromgoog lanneliturgique00churgoog
+12	D:06-02	Sajnt Pothin et Ses Compagnons. martyrs	Saint Pothin et ses compagnons, martyrs	intitulé	titre imprimé, témoins 4/6 12
+12	D:06-04	Saint François Caracciolo. confesseur	Saint François Caracciolo, confesseur	intitulé	accent, casse ou ponctuation
+12	D:06-05	Saint Boni Face, évêque et martyr apôtre de l'Allemagxe	Saint Boniface, évêque et martyr, apôtre de l'Allemagne	intitulé	titre imprimé, témoins 4/9 12
+12	D:06-06	Saint Norbert évêque et confesseur	Saint Norbert, évêque et confesseur	intitulé	accent, casse ou ponctuation
+12	D:06-11	Saint Barnabe. apotre	Saint Barnabé, apôtre	intitulé	accent, casse ou ponctuation
+12	D:06-12	Saint Basilide et Ses Compagnons. martyrs	Saint Basilide et Ses Compagnons, martyrs	intitulé	accent, casse ou ponctuation
+12	D:06-15	Les Ss Vite et Modeste, martyrs. •et Sainte Crescence, Martyre	Les Ss. Vite et Modeste, martyrs, et sainte Crescence, martyre	intitulé	accent, casse ou ponctuation
+12	D:06-19	Les Saints Gervais et Protais. martyrs	Les Saints Gervais et Protais, martyrs	intitulé	accent, casse ou ponctuation
+12	D:06-20	Saint Silvére, pape et martyr	Saint Silvère, pape et martyr	intitulé	accent, casse ou ponctuation
+12	D:06-21	Saint Louis de Goinzague, confesseur	Saint Louis de Gonzague, confesseur	intitulé	titre imprimé, témoins 5/5 12
+12	D:06-24	La Nativite de Saint Je An- Baptiste	La Nativité de saint Jean-Baptiste	intitulé	titre imprimé, témoins 6/6 12
+12	D:06-28	La Vigile des Saints apôtres Pierre et Paul	La Vigile des Saints Apôtres Pierre et Paul	intitulé	accent, casse ou ponctuation
+12	D:06-28	Saint Léon Ii, pape et confesseur	Saint Léon II, pape et confesseur	intitulé	accent, casse ou ponctuation
+12	D:06-29	Sain T'Pierre et Saint Paul, apôtres	Saint Pierre et saint Paul, apôtres	intitulé	titre imprimé, témoins 6/6 12
+12	D:07-02	La Visitation de la Tres Sainte vierge	La Visitation de la Très Sainte Vierge	intitulé	accent, casse ou ponctuation
+12	D:07-03	Cinquième Jour dans l'Octave des Ss. Apotres Pierre et Paul	Cinquième Jour dans l'Octave des Ss. Apôtres Pierre et Paul	intitulé	accent, casse ou ponctuation
+12	D:07-04	Sixième Jour dans l'Octave des Ss. Apotres Pierre et Paul	Sixième Jour dans l'Octave des Ss. Apôtres Pierre et Paul	intitulé	accent, casse ou ponctuation
+12	D:07-05	Saint Antoine-Marie Zagcaria, confesseur	Saint Antoine-Marie Zaccaria, confesseur	intitulé	titre imprimé, témoins 4/5 12
+12	D:07-06	Des Ss. Apotres Pierre et Paul	L'Octave des Ss. Apôtres Pierre et Paul	intitulé	titre imprimé, témoins 8/8 12
+12	D:07-07	Les Saints Cyrille et Méthodius. Évêques et Confesseurs, apôtres des Slaves	Les saints Cyrille et Méthodius, évêques et confesseurs, apôtres des Slaves	intitulé	accent, casse ou ponctuation
+12	D:06-22	Saint Alban Premier martyr de l'An'Gleterre	Saint Alban, premier martyr de l'Angleterre	intitulé	titre imprimé, témoins 7/7 12
+13	D:07-08	Sainte Elisabeth reine de Portugal	Sainte Elisabeth, reine de Portugal	intitulé	accent, casse ou ponctuation
+13	D:07-11	Saint Pie Icr, pape et martyr	Saint Pie Ier, pape et martyr	intitulé	titre imprimé, témoins ABSENT
+13	D:07-12	Saint Jean Gualbert, abbe	Saint Jean Gualbert, abbé	intitulé	accent, casse ou ponctuation
+13	D:07-14	Saint Bon Aventure Cardinal et docteur de l'Église	Saint Bonaventure, cardinal et docteur de l'Église	intitulé	titre imprimé, témoins 8/8 13 lanneliturgique01churgoog
+13	D:07-18	Saint Camill.E de Lellis, confesseur	Saint Camille de Lellis, confesseur	intitulé	titre imprimé, témoins 5/5 13 lanneliturgique07churgoog lanneliturgique01churgoog
+13	D:07-18	S" Symphorose et Ses Sept Fils. martyrs	Sainte Symphorose et ses sept fils, martyrs	intitulé	titre imprimé, témoins 4/7 lanneliturgique07churgoog lanneliturgique01churgoog
+13	D:07-20	Saint Jerome Emilien, confesseur	Saint Jérôme Emilien, confesseur	intitulé	accent, casse ou ponctuation
+13	D:07-20	Sainte Marguerite, vierge et Martyre	Sainte Marguerite, vierge et martyre	intitulé	accent, casse ou ponctuation
+13	D:07-21	Sainte Prâxede, vierge	Sainte Praxède, vierge	intitulé	accent, casse ou ponctuation
+13	D:07-23	Saint Apollinaire, Évéque et martyr	Saint Apollinaire, évêque et martyr	intitulé	accent, casse ou ponctuation
+13	D:07-24	Sainte Christine, vierge et Martyre	Sainte Christine, vierge et martyre	intitulé	accent, casse ou ponctuation
+13	D:07-25	Saint Jacques le Majeur, apotre	Saint Jacques le Majeur, apôtre	intitulé	accent, casse ou ponctuation
+13	D:07-26	Sainte Anne, Mère de la Bienheureuse vierge Marie	Sainte Anne, Mère de la Bienheureuse Vierge Marie	intitulé	accent, casse ou ponctuation
+13	D:07-27	Saint Pantalkon, martyr	Saint Pantaléon, martyr	intitulé	titre imprimé, témoins 3/3 13 lanneliturgique07churgoog lanneliturgique01churgoog
+13	D:07-28	Les Ss. Nazàire, Celse et Victor, martyrs, Kt S. Innocent. pape et confesseur	Les Ss. Nazaire, Celse et Victor, martyrs, et S. Innocent, pape et confesseur	intitulé	titre imprimé, témoins 4/13 13 lanneliturgique07churgoog lanneliturgique01churgoog
+13	D:07-30	Les Saints Abdon et Sennen, Martyre	Les saints Abdon et Sennen, martyrs	intitulé	titre imprimé, témoins 6/6 lanneliturgique07churgoog lanneliturgique01churgoog
+13	D:08-03	L'Invention de Saint Etienne Premier martyr	L'Invention de Saint Etienne, premier martyr	intitulé	accent, casse ou ponctuation
+13	D:08-06	Saint Sixte Ii, pape et martyr, et les Ss. Félicissime et Agapit, martyrs	Saint Sixte II, pape et martyr, et les Ss. Félicissime et Agapit, martyrs	intitulé	accent, casse ou ponctuation
+13	D:08-07	Saint Gaetan de Thienne, confesseur	Saint Gaétan de Thienne, confesseur	intitulé	accent, casse ou ponctuation
+13	D:08-09	La Vigile de Saint Laurent, - Saint Romain, martyr	La Vigile de saint Laurent. Saint Romain, martyr	intitulé	accent, casse ou ponctuation
+13	D:08-11	Deuxieme Jour dans l'Octave de Saint Laurent, les Ss Tiburce et Susanne, martyrs	Deuxième Jour dans l'Octave de saint Laurent, les Ss. Tiburce et Susanne, martyrs	intitulé	accent, casse ou ponctuation
+13	D:08-12	Sainte Glaire, vierge	Sainte Claire, vierge	intitulé	titre imprimé, témoins 3/3 13 lanneliturgique07churgoog lanneliturgique01churgoog
+13	D:08-15	L'Assomption de la Tres Sainte vierge	L'Assomption de la Très Sainte Vierge	intitulé	accent, casse ou ponctuation
+13	D:08-15	Saint Rogh. confesseur	Saint Roch, confesseur	intitulé	titre imprimé, témoins 3/3 13 lanneliturgique07churgoog lanneliturgique01churgoog
+13	D:08-17	L'Octave de Saint Laurent. diacre et martyr	L'Octave de Saint Laurent, diacre et martyr	intitulé	accent, casse ou ponctuation
+14	D:08-24	Saint Barthélémy, apotre	Saint Barthélemy, apôtre	intitulé	accent, casse ou ponctuation
+14	D:08-26	Saint Zéphyrin. pape et martyr	Saint Zéphyrin, pape et martyr	intitulé	accent, casse ou ponctuation
+14	D:08-28	Saint Augustin, évêque et Doctrt'R de I. "Église	Saint Augustin, évêque et docteur de l'Église	intitulé	titre imprimé, témoins 8/8 14 lanneliturgique05gugoog
+14	D:08-30	Sainte Rosf;; Nu Sainte-Marie. vierge	Sainte Rose de Sainte-Marie, vierge	intitulé	titre imprimé, témoins 6/6 lanneliturgique05gugoog
+14	D:08-31	Confesseur	Saint Raymond Nonnat, confesseur	intitulé	titre imprimé, témoins 4/4 lanneliturgique05gugoog
+14	D:09-05	Saint Laurent Justinihn. évêque et confesseur	Saint Laurent Justinien, évêque et confesseur	intitulé	titre imprimé, témoins 6/6 lanneliturgique05gugoog
+14	D:09-08	La Dk I.a Trks Sainte Vikrgk	La Nativité de la Très Sainte Vierge	intitulé	titre imprimé, témoins 7/7 lanneliturgique05gugoog
+14	D:09-09	Deuxième Jour	Deuxième Jour dans l'Octave de la Nativité	intitulé	titre imprimé, témoins 8/8 lanneliturgique05gugoog
+14	D:09-10	Saint Nicolas R)E Tolentino, confesseur	Saint Nicolas de Tolentino, confesseur	intitulé	titre imprimé, témoins 5/5 lanneliturgique05gugoog
+14	D:09-11	Quatrième Jour dans l.'Octavf Df I.a Nativitf	Quatrième Jour dans l'Octave de la Nativité	intitulé	titre imprimé, témoins 8/8 lanneliturgique05gugoog
+14	D:09-12	Cinquième Jour dans I./Octave de ' X N'Ativirr	Cinquième Jour dans l'Octave de la Nativité	intitulé	titre imprimé, témoins 8/8 lanneliturgique05gugoog
+14	D:09-16	Saint Corneille. pape et martyr et Saint C.Vprien, Évoque et martyr	Saint Corneille, pape et martyr, et saint Cyprien, évêque et martyr	intitulé	titre imprimé, témoins 11/11 lanneliturgique05gugoog
+14	D:09-18	Saint .Joseph de Copertino. Confesselr	Saint Joseph de Copertino, confesseur	intitulé	titre imprimé, témoins 5/5 lanneliturgique05gugoog
+14	D:09-22	Saint Thomas de Villeneuvi:, Kvkque et confesseur	Saint Thomas de Villeneuve, évêque et confesseur	intitulé	titre imprimé, témoins 7/7 lanneliturgique05gugoog
+14	D:09-28	Sain l W H.Nceslas, Olh	Saint Wenceslas, duc et martyr	intitulé	titre imprimé, témoins 5/5 lanneliturgique05gugoog
+14	D:10-02	' Ts Sain Is Anijls (Iakdiens, •-	Les saints Anges Gardiens	intitulé	titre imprimé, témoins 4/4 lanneliturgique05gugoog
+14	D:10-04	U-Iisseuk	Saint François, confesseur	intitulé	titre imprimé, témoins 3/3 14 lanneliturgique05gugoog
+14	D:10-07	Sain l Marc, pape et confesseur. les Ss. Serge, Bacq, Marcel et Apulee, martyrs	Saint Marc, pape et confesseur. Les Ss. Serge, Bacq, Marcel et Apulée, martyrs	intitulé	titre imprimé, témoins 4/13 lanneliturgique05gugoog
+14	D:10-08	Sainte Brigitte. veuve	Sainte Brigitte, veuve	intitulé	accent, casse ou ponctuation
+14	D:10-13	Saint Edouard Lk confesseur. roi d'Angleterre	Saint Edouard le Confesseur, roi d'Angleterre	intitulé	titre imprimé, témoins 7/7 14 lanneliturgique05gugoog
+14	D:10-15	Sainte Thérèse. Viergi:	Sainte Thérèse, vierge	intitulé	titre imprimé, témoins 3/3 14 lanneliturgique05gugoog
+14	D:10-20	Saint Jlian Dl£ Kent V.( ;Om Kssrur	Saint Jean de Kenty, confesseur	intitulé	titre imprimé, témoins 5/5 14
+15	D:11-01	La Fete de Tous les Saints	La Fête de Tous les Saints	intitulé	accent, casse ou ponctuation
+15	D:11-05	Cinquieme Jour dans l'Octave de la Toussaint	Cinquième Jour dans l'Octave de la Toussaint	intitulé	accent, casse ou ponctuation
+15	D:11-06	Sixieme Jour dans l'Octave de la Toussaint	Sixième Jour dans l'Octave de la Toussaint	intitulé	accent, casse ou ponctuation
+15	D:11-07	Septième Jour	Septième Jour dans l'Octave de la Toussaint	intitulé	titre imprimé, témoins 8/8 15 lanneliturgique00unkngoog
+15	D:11-09	Du Tres Saint Sauveur	La Dédicace de la Basilique du Très Saint Sauveur	intitulé	titre imprimé, témoins 9/9 lanneliturgique00unkngoog
+15	D:11-21	La Présentation de la Très Sainte vierge	La Présentation de la Très Sainte Vierge	intitulé	accent, casse ou ponctuation

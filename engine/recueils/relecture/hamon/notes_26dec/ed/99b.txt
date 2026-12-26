@@ -1,0 +1,28 @@
+2-215.3 = Narraverunt mihi iniqui fabulationes, sed non ut lex tua. (Ps. CXVIII, ….)
+1-47.5 = Non saturatur oculus visu, nec auris auditu impletur. (Eccles., I, 8.)
+1-47.5 + Amata inquinant, possessa onerant, amissa cruciant. (S. Bern.)
+1-468.1 = Omnis gloria... ejus ab intus. (Ps., XLIV, 14.)
+1-468.1 + Quidquid Deus non est, nihil est, et pro nihilo computari debet.
+1-319.1 por nos>per nos
+1-379.4 delectabilitr>delectabiliter
+1-394.2 attolio>attollo
+2-263.1 scd>sed
+2-348.2 milii>mihi
+2-37.7 deviderata>desiderata
+2-484.1 + Qui me erubuerit et meos sermones, hunc Filius hominis erubescet. (Luc., IX, 26).
+2-484.1 + Mirabilis Deus in sanctis suis. (Ps. LXVII, 36).
+2-310.1 de Ia>de la
+1-119.2 Ibid,>Ibid.,
+2-169.3 Ibid,>Ibid.,
+3-29.3 Ibid,>Ibid.,
+3-200.4 Ibid,>Ibid.,
+3-200.6 Ibid,>Ibid.,
+1-123.1 Luc., I, 11>Luc., II, 14
+2-293.1 V, 11>V, 14
+2-237.1 XV, 23>XV, 28
+2-112.4 V, 23>V, 22
+2-111.1 XXXVIII, 13>XXXVIII, 12
+3-91.4 gloriabitur>gloriabiter
+1-375.1 magnitudinis, Acc>magnitudinis. Acc
+1-279.3 calceamenti (>calceamenti. (
+3-266.3 Daniel, X>Daniel., X

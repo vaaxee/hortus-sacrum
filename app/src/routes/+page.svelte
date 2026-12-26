@@ -835,7 +835,8 @@
 	/* les deux cartes, côte à côte sous l'arche : une vignette en plein cintre et le nom */
 	.cartes {
 		display: grid;
-		grid-template-columns: 1fr 1fr;
+		/* côte à côte ; l'une sous l'autre quand le texte est agrandi */
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.2rem), 1fr));
 		gap: var(--hs-e3);
 		max-width: 26rem;
 		margin: var(--hs-e4) auto 0;
@@ -871,6 +872,11 @@
 		font-variant-caps: all-small-caps;
 		letter-spacing: 0.05em;
 		font-size: 1.0625rem;
+	}
+	@media (max-width: 359px) {
+		.vers-carte span {
+			letter-spacing: 0.03em;
+		}
 	}
 	.liste {
 		margin-top: var(--hs-e2);

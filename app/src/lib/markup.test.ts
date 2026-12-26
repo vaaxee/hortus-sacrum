@@ -12,12 +12,36 @@ describe('rendre', () => {
 		expect(h).toContain('<em>Répons</em>');
 	});
 
+	it('aucun signe seul au bord d’une ligne : espaces insécables au rendu, posées seulement où il y en a une', () => {
+		expect(rendre('« Venez ; voyez : *quoi* ? » dit-il, oui! Deus: noster')).toBe(
+			'<p>«\u00a0Venez\u00a0; voyez\u00a0: <em>quoi</em>\u00a0?\u00a0» dit-il, oui! Deus: noster</p>'
+		);
+	});
+
+	it('toutes les pièces livrées : les mêmes mots et signes, l’espace insécable mise à part', () => {
+		const { pieces } = JSON.parse(readFileSync(join(process.cwd(), '../data/prieres/sources.json'), 'utf-8')) as {
+			pieces: { id: string; corps: string }[];
+		};
+		const serre = (s: string) => s.replace(/\*/g, '').replace(/\s+/g, ' ').trim();
+		for (const p of pieces) {
+			const h = rendre(p.corps);
+			expect(h, p.id).not.toMatch(/ [;:!?»]|« /);
+			const texte = h
+				.replace(/<br>|<\/(?:p|h\d)>/g, '\n')
+				.replace(/<[^>]+>/g, '')
+				.replace(/&lt;/g, '<')
+				.replace(/&gt;/g, '>')
+				.replace(/&amp;/g, '&');
+			expect(serre(texte), p.id).toBe(serre(nu(p.corps)));
+		}
+	});
+
 	it('change un renvoi déclaré en lien, sans toucher au texte (décision du 2 déc.)', () => {
 		const renvois = [{ expressions: ['psaume *De profundis*', 'psaume *De Profundis*'], texte: 'paroissien:de-profundis' }];
 		const t = 'Ainsi soit-il.\n\n*Notre Père ; Je vous salue, Marie ;* psaume *De profundis*.';
 		const h = rendre(t, renvois);
 		expect(h).toBe(
-			'<p>Ainsi soit-il.</p>\n<p><em>Notre Père ; Je vous salue, Marie ;</em> ' +
+			'<p>Ainsi soit-il.</p>\n<p><em>Notre Père\u00a0; Je vous salue, Marie\u00a0;</em> ' +
 				'<a class="renvoi" href="/prieres/paroissien%3Ade-profundis">psaume <em>De profundis</em></a>.</p>'
 		);
 		// sans renvoi, le rendu est celui d'avant ; le lien n'ajoute ni n'ôte aucun mot
@@ -96,6 +120,22 @@ describe('langue des paragraphes latins', () => {
 			expect(h.replaceAll(' lang="la"', '')).toBe(rendre(corps));
 		}
 		expect(latins).toBeGreaterThan(50);
+	});
+	it('Hamon : chaque note de bas de page est marquée, rien d’autre ne l’est, et le texte ne change pas', () => {
+		const { entrees } = JSON.parse(
+			readFileSync(join(import.meta.dirname, '..', '..', '..', 'data', 'recueils', 'hamon.json'), 'utf-8')
+		) as { entrees: { corps: string }[] };
+		expect(entrees).toHaveLength(443);
+		for (const { corps } of entrees) {
+			const [texte, notes] = corps.split('\n\n### Notes\n\n');
+			const lignes = notes.split('\n\n');
+			// numérotées de suite, chacune à son rang
+			expect(lignes.map((l) => Number.parseInt(l, 10))).toEqual(lignes.map((_, k) => k + 1));
+			const h = rendreLecture(corps);
+			expect(h.match(/ class="note"/g)).toHaveLength(lignes.length);
+			expect(rendreLecture(texte)).not.toContain('class="note"');
+			expect(h.replaceAll(' class="note"', '').replaceAll(' lang="la"', '')).toBe(rendre(corps));
+		}
 	});
 	it('un paragraphe français qui cite du latin reste français', () => {
 		expect(estLatin(nu('Au commencement, il est bon de dire : *Domine Deus, da nobis pacem*'))).toBe(false);

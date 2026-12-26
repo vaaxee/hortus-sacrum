@@ -45,8 +45,14 @@ function echapper(s: string): string {
 	return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
+/**
+ * Rend insécable l'espace déjà imprimé avant ; : ! ? » et après «, pour qu'aucun signe ne tombe seul au bord d'une ligne.
+ * Au rendu seulement : le texte livré garde ses espaces, et aucun n'est ajouté.
+ */
+const lierSignes = (s: string): string => s.replace(/ (?=[;:!?»])|(?<=«) /g, '\u00a0');
+
 function enLigne(s: string): string {
-	let h = echapper(s);
+	let h = lierSignes(echapper(s));
 	h = h.replace(/\[r\]([\s\S]*?)\[\/r\]/g, '<span class="rub">$1</span>');
 	h = h.replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
 	h = h.replace(/^(℣\.|℟\.)/gm, '<span class="vr">$1</span>');
@@ -89,8 +95,15 @@ export const langueDuLatin = (html: string): string =>
 		estLatin(dedans.replace(/<[^>]+>/g, ' ')) ? `<p${cls ?? ''} lang="la">${dedans}</p>` : tout
 	);
 
-/** Un texte de lecture suivie (méditation, leçon, Guéranger) : rendu, ses paragraphes latins marqués pour être coupés en latin. */
-export const rendreLecture = (corps: string): string => langueDuLatin(rendre(corps));
+/** Marque les notes de bas de page du livre (« 1. … », sous le titre « Notes »), composées plus petit. Le texte ne change pas. */
+const notesDuLivre = (html: string): string => {
+	const i = html.lastIndexOf('<h4>Notes</h4>');
+	return i < 0 ? html : html.slice(0, i) + html.slice(i).replace(/<p(?=[^>]*>\d+\. )/g, '<p class="note"');
+};
+
+/** Un texte de lecture suivie (méditation, leçon, Guéranger) : rendu, ses paragraphes latins marqués pour être coupés en latin,
+ * ses notes de bas de page mises à part. */
+export const rendreLecture = (corps: string): string => notesDuLivre(langueDuLatin(rendre(corps)));
 
 /** Texte nu, pour la recherche. */
 export function nu(corps: string): string {
