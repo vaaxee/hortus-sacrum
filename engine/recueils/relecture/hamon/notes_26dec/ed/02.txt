@@ -1,0 +1,38 @@
+1-80.2 sui,>sui.
+1-80.4 ,.si>, si
+1-80.5 = Venit Christus ut exemplum vivendi daret.
+1-80.6 ezemplar>exemplar
+1-81.1 = In silentio et quiete proficit anima. (I Imit., XX, 6.)
+1-83.1 XVI, 14>XVIII, 14
+1-83.2 jacentis>tacentis
+1-83.3 freno>fræno
+1-83.6 refrenans>refrænans
+1-84.1 Ill Imit>III Imit
+1-85.2 victum,>uterum.
+1-85.3 via, 3>VIII, 9
+1-86.2 cum Jesu.>cum Jesu. (II Imit., VIII, 2.)
+1-86.3 -
+1-86.4 XV, 5>XV, 3
+1-88.3 et tua>sed tua ;; XXI, 24>XXII, 24
+1-90.1 nimis,>nimis. ;; ctv, $.>CXLIV, 3.
+1-91.1 15>13
+1-92.1 sunt,>sunt. ;; xvn>XVII
+1-92.3 ‘alia>intra
+1-92.4 .) 4.>.)
+1-93.2 ecelis>cœlis
+1-94.1 = Manifeste magnum est pietatis sacramentum, quod manifestatum est in carne, justificatum est in spiritu, apparuit angelis, prædicatum est gentibus, creditum est in mundo, assumptum est in gloria. (I Tim., III, 16.)
+1-94.3 venie>venite ;; adoremus,>adoremus. ;; (ibid>(Ibid
+1-95.1 Dominus,>Dominus. ;; (II Reg., XIX, 44>(III Reg., XIX, 11
+1-96.4 da nobis (>da nobis. (
+1-96.5 XVI, 2>XVI, 7
+1-97.1 glofiai>gloriam
+1-97.2 üt>ut ;; fleret>fieret
+1-97.4 mca>mea ;; vir ; 54>VIII, 54
+1-98.1 baptizari.>baptizari, ;; usque>usquedum ;; (Luc,>(Luc.,
+1-99.2 XI, 4>XI, 1
+1-99.3 tibi,>tibi.
+1-99.4 denum>donum ;; "ac., t, 17>(Jac., I, 17
+1-100.1 15-14>13-14
+1-101.1 Beo, (Lph., V, 2.1>Deo. (Eph., V, 2.)
+1-102.1 11. )>11.)
+1-105.2 (Joan. , XVI, 25>(Joan., XVI, 23
