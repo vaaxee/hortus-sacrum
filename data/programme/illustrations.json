@@ -678,6 +678,7 @@
   "pages": {
     "prog:salve-regina": ["vierge"],
     "prog:angelus": ["annonciation"],
+    "prog:petite-couronne": ["marie-couronnee"],
     "prog:veni-creator-1er-janvier": ["pentecote"],
     "prog:cordon-gloria": ["joseph"],
     "prog:agonisants": ["dormition", "crucifixion"],
@@ -4020,7 +4021,7 @@
     {
       "id": "couronnement-angelico",
       "genre": "tableau",
-      "sujets": ["couronnement"],
+      "sujets": ["couronnement", "marie-couronnee"],
       "titre": "Le Couronnement de la Vierge",
       "auteur": "Fra Angelico",
       "date": "années 1420",
@@ -4041,7 +4042,7 @@
     {
       "id": "immaculee-murillo",
       "genre": "tableau",
-      "sujets": ["immaculee"],
+      "sujets": ["immaculee", "marie-couronnee"],
       "titre": "L’Immaculée Conception",
       "auteur": "Bartolomé Esteban Murillo",
       "date": "v. 1680",
@@ -6039,7 +6040,7 @@
     {
       "id": "couronnement-washington",
       "genre": "tableau",
-      "sujets": ["couronnement"],
+      "sujets": ["couronnement", "marie-couronnee"],
       "titre": "Le Couronnement de la Vierge",
       "auteur": "Maître du Couronnement de Washington",
       "date": "1324",
@@ -6059,7 +6060,7 @@
     {
       "id": "couronnement-boheme",
       "genre": "enluminure",
-      "sujets": ["couronnement"],
+      "sujets": ["couronnement", "marie-couronnee"],
       "titre": "Le Christ et la Vierge en gloire",
       "auteur": "Bohême",
       "date": "v. 1410-1420",
@@ -6077,7 +6078,7 @@
     {
       "id": "couronnement-olivetain",
       "genre": "enluminure",
-      "sujets": ["couronnement", "toussaint"],
+      "sujets": ["couronnement", "toussaint", "marie-couronnee"],
       "titre": "Le Couronnement de la Vierge, avec la Trinité et les saints",
       "auteur": "Maître olivétain",
       "date": "v. 1440",
@@ -6278,7 +6279,7 @@
     {
       "id": "vierge-lochner",
       "genre": "tableau",
-      "sujets": ["vierge"],
+      "sujets": ["vierge", "marie-couronnee"],
       "titre": "La Vierge couronnée par les anges",
       "auteur": "Stefan Lochner",
       "date": "v. 1450",
@@ -10576,7 +10577,7 @@
     {
       "id": "toussaint-buonaccorso",
       "genre": "tableau",
-      "sujets": ["couronnement", "toussaint"],
+      "sujets": ["couronnement", "toussaint", "marie-couronnee"],
       "titre": "Le Couronnement de la Vierge, avec des anges et des saints",
       "auteur": "Niccolò di Buonaccorso",
       "date": "v. 1380",

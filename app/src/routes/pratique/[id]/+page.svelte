@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { avecInitiale, oeuvresDesSouffles, souffles } from '#lib/aeration.ts';
 	import { direction } from '#lib/apparence.ts';
 	import { tick, untrack } from 'svelte';
 	import { afterNavigate, beforeNavigate, goto, pushState } from '$app/navigation';
@@ -6,15 +7,25 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer } from '#lib/db.ts';
-	import { garderGrain, grainDit, mystereDe } from '#lib/chapelet.ts';
+	import { fruitDe, garderGrain, grainDit, mystereDe } from '#lib/chapelet.ts';
 	import Case from '#lib/design/Case.svelte';
 	import ChapeletGrains from '#lib/design/ChapeletGrains.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
-	import { chargerIllustrations, choisir, illustrationDePage, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import {
+		chargerIllustrations,
+		choisir,
+		credit,
+		illustrationDePage,
+		selonDirection,
+		type DonneesIllustrations
+	} from '#lib/illustrations.ts';
 	import Offrandes from '#lib/design/Offrandes.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
+	import Souffle from '#lib/design/Souffle.svelte';
+	import { dimensionsEffectives } from '#lib/dimensions.ts';
+	import { chargerClassements } from '#lib/programme/dimensions.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import ExamenDuJour from '#lib/examen/ExamenDuJour.svelte';
 	import Office from '#lib/Office.svelte';
@@ -27,7 +38,7 @@
 	import { contenuDe, minutesDUneRecitation, recitations } from '#lib/programme/bilan.ts';
 	import { cocher } from '#lib/programme/suivi.ts';
 	import { rubriqueDeTete } from '#lib/programme/texte.ts';
-	import type { Ligne, SectionResolue } from '#lib/programme/types.ts';
+	import type { ClassementTexte, Ligne, SectionResolue } from '#lib/programme/types.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import type { Coche, Fait, NoteJour } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
@@ -98,6 +109,11 @@
 		const renvois = (vie.programme?.renvois ?? []).filter((r) => r.texte !== s.texte);
 		return langueDuLatin(rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois));
 	}
+	function htmlOuvert(k: number): string {
+		const h = htmlDeLaSection(k);
+		// une dizaine a déjà la sienne
+		return ouvrent.has(k) && !dansUnGroupe.has(k) ? avecInitiale(h) : h;
+	}
 	// le chapelet grain à grain : les cinq mystères de la page, avec ce qu'elle met à la fin de chaque dizaine
 	const mysteres = $derived.by(() => {
 		if (id !== 'prog:chapelet') return [];
@@ -108,11 +124,29 @@
 		for (const m of out) while (sections[m.suite]?.genre === 'texte' && sections[m.suite].origine !== ligneVue?.id) m.suite++;
 		return out.length === 5 ? out : [];
 	});
+	/** Le fruit de chaque mystère : montré sous le titre (rang du mystère), ôté de la prière qui suit la dizaine (rang de l'invitée). */
+	const fruits = $derived.by(() => {
+		const sousLeTitre = new Map<number, string>();
+		const prieres = new Map<number, string>();
+		for (const m of mysteres)
+			for (let k = m.k + 1; k < m.suite; k++) {
+				const f = fruitDe(contenuDe(sections[k], vie.corps));
+				if (!f) continue;
+				sousLeTitre.set(m.k, `<div class="fruit">${rendre(f.fruit)}</div>`);
+				prieres.set(k, f.priere);
+			}
+		return { sousLeTitre, prieres };
+	});
+	const htmlDeLaSection = (k: number) => {
+		const fruit = fruits.sousLeTitre.get(k);
+		const h = html(sections[k], fruits.prieres.get(k));
+		return fruit ? h.replace('</h4>', () => `</h4>${fruit}`) : h;
+	};
 	const dizaines = $derived(
 		mysteres.map((m) => ({
 			titre: m.titre,
-			offrande: rendre(m.offrande),
-			fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((s) => html(s))].join('')
+			offrande: (fruits.sousLeTitre.get(m.k) ?? '') + rendre(m.offrande),
+			fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((_, i) => htmlDeLaSection(m.k + 1 + i))].join('')
 		}))
 	);
 	const oeuvresDesMysteres = $derived.by(() => {
@@ -120,6 +154,25 @@
 		const s = sujets && !Array.isArray(sujets) ? sujets[ligneVue?.sousTitre ?? ''] : undefined;
 		return dizaines.map((_, i) => (illustrations && s?.[i] ? choisir(illustrations, [s[i]], date) : null));
 	});
+	/**
+	 * Les dizaines du chapelet et les trois couronnes de la petite couronne : chacune dans son cadre, avec ce que la page met à sa
+	 * fin. Par rang de la première section : la fin (non comprise) et le rang de la dizaine.
+	 */
+	const groupes = $derived.by(() => {
+		const debuts = mysteres.length
+			? mysteres.map((m) => [m.k, m.suite])
+			: id === 'prog:petite-couronne'
+				? sections.flatMap((s, k) => (s.genre === 'texte' && /^## I{1,3} — /.test(contenuDe(s, vie.corps)) ? [[k, k + 1]] : []))
+				: [];
+		return new Map(debuts.map(([k, fin], i) => [k, { fin, rang: i + 1, sur: debuts.length }]));
+	});
+	const dansUnGroupe = $derived(new Set([...groupes].flatMap(([k, g]) => sections.slice(k, g.fin).map((_, i) => k + i))));
+	/** Les prières de fin de dizaine, une fois chacune : leur titre, leur raison et leur source, repliés après les cinq dizaines. */
+	const invitesDesDizaines = $derived(
+		mysteres.length
+			? sections.flatMap((_, k) => (dansUnGroupe.has(k) && sections[k].origine !== ligneVue?.id && nouveauTexte(k) ? [k] : []))
+			: []
+	);
 	const auxGrains = $derived(!!page.state.grains && dizaines.length > 0);
 	/** Relu à chaque fermeture : le bouton propose alors de reprendre. */
 	const commence = $derived(!auxGrains && grainDit(date, ligneVue?.sousTitre ?? '') > 0);
@@ -129,7 +182,11 @@
 		const suite = mysteres[4].suite;
 		history.back();
 		await tick();
-		setTimeout(() => main?.querySelector(`[data-section="${CSS.escape(cleDe(suite))}"]`)?.scrollIntoView({ block: 'start' }), 60);
+		// la prière qui suit ouvre souvent sa propre partie : c'est à elle qu'on revient, rouverte si on l'avait repliée
+		const partie = main?.querySelector<HTMLDetailsElement>(`[data-partie="${suite}"]`);
+		if (partie) partie.open = true;
+		const cible = partie ?? main?.querySelector(`[data-section="${CSS.escape(cleDe(suite))}"]`);
+		setTimeout(() => cible?.scrollIntoView({ block: 'start' }), 60);
 	}
 	const titreDe = (s: SectionResolue) => s.titre ?? (s.texte ? vie.textes.get(s.texte)?.titre : '') ?? '';
 	/** Le titre d'un texte ne se répète pas : texte coupé en morceaux, invité dit à chaque dizaine. */
@@ -142,7 +199,12 @@
 	/** Page composée (elle porte ses propres titres) : ses textes n'ajoutent pas leur titre ; les invités, si. */
 	const composee = $derived(sections.some((s) => s.genre === 'editorial'));
 	const avecTitre = (k: number) =>
-		nouveauTexte(k) && !sousUnTitre(k) && !sections[k].suite && !(composee && sections[k].origine === (ligneVue?.id ?? id));
+		(!!sections[k - 1]?.titres && !!titreDe(sections[k])) ||
+		(nouveauTexte(k) &&
+			!dansUnGroupe.has(k) &&
+			!sousUnTitre(k) &&
+			!sections[k].suite &&
+			!(composee && sections[k].origine === (ligneVue?.id ?? id)));
 	/** Prière insérée dans la page : elle dit elle-même pourquoi elle est là, une fois, à sa première place. */
 	const pourquoiDeLInvite = (k: number) => {
 		const s = sections[k];
@@ -162,6 +224,35 @@
 		});
 		return out.filter((p) => p.membres.length);
 	});
+
+	// aérer une page de plusieurs prières (aeration.ts) : une petite œuvre aux grandes frontières, un ornement aux autres
+	const respirations = $derived(souffles(sections, (k) => contenuDe(sections[k], vie.corps).length));
+	const aeree = $derived(respirations.size > 0);
+	/** Les prières qui suivent une respiration reçoivent l'initiale ; ornée, là où une partie s'ouvre sans œuvre. */
+	const ouvrent = $derived.by(() => {
+		const out = new Map<number, 'simple' | 'ornee'>();
+		for (const [k, x] of respirations)
+			if (x.texte !== undefined) out.set(x.texte, x.force === 'grande' && !petitesOeuvres.has(k) ? 'ornee' : 'simple');
+		return out;
+	});
+	let classements = $state.raw<Record<string, ClassementTexte> | null>(null);
+	let pretes = $state(false);
+	Promise.all([chargerIllustrations(), chargerClassements()]).then(([, c]) => {
+		classements = c ?? {};
+		pretes = true;
+	});
+	/** Un objet seulement deviné ne choisit pas d'image (comme sur la page de la prière). */
+	const objetsDe = (t: string) => {
+		const texte = vie.textes.get(t);
+		if (!texte) return [];
+		const { valeurs, devinees } = dimensionsEffectives(texte, classements?.[t]);
+		return devinees.has('objet') ? [] : (valeurs.objet ?? []);
+	};
+	const petitesOeuvres = $derived(
+		illustrations && vie.jour && classements
+			? oeuvresDesSouffles(illustrations, sections, respirations, titreDe, objetsDe, vie.jour, oeuvre)
+			: new Map<number, never>()
+	);
 
 	// champ libre (intentions particulières) : une note du jour à part
 	const intentions = vivantSelon(
@@ -215,7 +306,8 @@
 		if (p && main) allerA(main, p);
 	}
 	$effect(() => {
-		if (dOffice && proposee && main) {
+		// les petites œuvres posées, la page ne bouge plus
+		if (dOffice && proposee && main && pretes) {
 			dOffice = false;
 			reprendre();
 		}
@@ -289,7 +381,7 @@
 {/snippet}
 
 <!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
-<main class="page livre" class:entree={!!vie.jr} data-prete={vie.jr ? '' : undefined} bind:this={main}>
+<main class="page livre" class:entree={!!vie.jr} class:aere={aeree} data-prete={vie.jr ? '' : undefined} bind:this={main}>
 	<div class="page-gauche">
 		<div class="barre-page">
 			<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
@@ -306,6 +398,8 @@
 			{#snippet section(k: number)}
 				{@const s = sections[k]}
 				{@const hs = heuresDeLaSection(s)}
+				{@const souffle = respirations.get(k)}
+				{#if souffle}<Souffle force={souffle.force} oeuvre={petitesOeuvres.get(k)} />{/if}
 				{#if s.genre === 'champ'}
 					<section class="champ" data-section={cleDe(k)}>
 						<h2 class="pc">{s.champ}</h2>
@@ -322,7 +416,7 @@
 						<Pourquoi phrases={[pourquoiDeLInvite(k)]} invite />
 					</div>
 				{:else if s.genre === 'editorial'}
-					<div class="editorial lecture" data-section={cleDe(k)}>{@html rendre(s.contenu ?? '')}</div>
+					<div class="editorial lecture" data-section={cleDe(k)}>{@html rendre(s.contenu ?? '', vie.programme?.renvois)}</div>
 				{:else if s.genre === 'notice'}
 					<details class="notice" data-section={cleDe(k)}>
 						<summary class="pc">{titreDe(s) || 'Notice'}</summary>
@@ -337,21 +431,20 @@
 						<div class="lecture">{@html html(s)}</div>
 					</details>
 				{:else}
-					{#if mysteres[0]?.k === k}
-						<p class="aux-grains">
-							<button type="button" onclick={() => pushState('', { grains: true })}
-								>{commence ? 'Reprendre grain à grain' : 'Dire les dizaines grain à grain'}</button
-							>
-						</p>
-					{/if}
-					<section class="priere" class:invite={ligne && s.origine !== ligne.id} data-section={cleDe(k)}>
+					<!-- le J de Cormorant descend sur la troisième ligne : pas de lettrine à ces prières -->
+					<section
+						class="priere"
+						class:sans-lettrine={contenuDe(s, vie.corps).startsWith('J')}
+						class:invite={ligne && s.origine !== ligne.id}
+						data-section={cleDe(k)}
+					>
 						{#if avecTitre(k)}
 							<h2>
 								{titreDe(s)}
 								{#if s.heure}<span class="heure interface">à {s.heure}</span>{/if}
 							</h2>
 						{/if}
-						<Pourquoi phrases={[pourquoiDeLInvite(k)]} invite />
+						{#if !dansUnGroupe.has(k)}<Pourquoi phrases={[pourquoiDeLInvite(k)]} invite />{/if}
 						{#if s.offrandes && ligne}
 							{@const [rubrique, priere] = rubriqueDeTete(contenuDe(s, vie.corps))}
 							{#if rubrique}<div class="lecture">{@html html(s, rubrique)}</div>{/if}
@@ -359,25 +452,75 @@
 							<div class="lecture">{@html html(s, priere)}</div>
 							<p class="source-offrande">{s.offrandes.source}</p>
 						{:else}
-							<div class="lecture">{@html html(s)}</div>
+							<div class="lecture" class:ornee={ouvrent.get(k) === 'ornee'}>{@html htmlOuvert(k)}</div>
 						{/if}
-						{#if s.texte && dernierMorceau(k)}
+						{#if s.texte && !dansUnGroupe.has(k) && dernierMorceau(k)}
 							<p class="seule"><a href="/prieres/{encodeURIComponent(s.texte)}">la prière seule, sa source et son indulgence</a></p>
 						{/if}
 					</section>
 				{/if}
 			{/snippet}
 
+			{#snippet membres(ks: number[])}
+				{#each ks as k (k)}
+					{@const g = groupes.get(k)}
+					{#if g}
+						{#if mysteres[0]?.k === k}
+							<p class="aux-grains">
+								<button type="button" onclick={() => pushState('', { grains: true })}
+									>{commence ? 'Reprendre grain à grain' : 'Dire les dizaines grain à grain'}</button
+								>
+							</p>
+						{/if}
+						<div class="dizaine">
+							<p class="reperes" aria-hidden="true">
+								{#each { length: g.sur }, i (i)}<span class:dite={i < g.rang - 1} class:ici={i === g.rang - 1}></span>{/each}
+							</p>
+							{#each ks.filter((x) => x >= k && x < g.fin) as x (x)}{@render section(x)}{/each}
+						</div>
+						{#if g.rang === g.sur && invitesDesDizaines.length}
+							<details class="notice">
+								<summary class="pc">À la fin de chaque dizaine : d’où viennent ces prières</summary>
+								{#each invitesDesDizaines as x (x)}
+									<div class="invitee">
+										<h3>{titreDe(sections[x])}</h3>
+										<Pourquoi phrases={[pourquoiDeLInvite(x)]} invite />
+										<p class="seule">
+											<a href="/prieres/{encodeURIComponent(sections[x].texte!)}">la prière seule, sa source et son indulgence</a>
+										</p>
+									</div>
+								{/each}
+							</details>
+						{/if}
+					{:else if !dansUnGroupe.has(k)}
+						{@render section(k)}
+					{/if}
+				{/each}
+			{/snippet}
+
 			{#each parties as p (p.k)}
+				{@const souffle = respirations.get(p.k)}
+				{#if souffle}<Souffle force={souffle.force} oeuvre={petitesOeuvres.get(p.k)} />{/if}
 				{#if p.tete}
-					<details class="partie" open={!p.tete.replie}>
+					<details class="partie" data-partie={p.k} open={!p.tete.replie}>
 						<summary><h2 class="pc">{p.tete.contenu}</h2></summary>
-						{#each p.membres as k (k)}{@render section(k)}{/each}
+						{@render membres(p.membres)}
 					</details>
 				{:else}
-					{#each p.membres as k (k)}{@render section(k)}{/each}
+					{@render membres(p.membres)}
 				{/if}
 			{/each}
+
+			{#if petitesOeuvres.size}
+				<div class="colophon">
+					<p class="etiquette">Œuvres de cette page</p>
+					<ul>
+						{#each petitesOeuvres.values() as o (o.id)}
+							<li><a href={o.page} target="_blank" rel="noopener"><em>{o.titre}</em>, {credit(o)}</a></li>
+						{/each}
+					</ul>
+				</div>
+			{/if}
 
 			{#if ligne}
 				{@const n = recitations(ligne)}
@@ -489,6 +632,86 @@
 		cursor: pointer;
 		color: var(--hs-encre-douce);
 	}
+	/* une dizaine du chapelet, une couronne de la petite couronne : on la retrouve d'un regard, chapelet en main */
+	.notice + .editorial {
+		margin-top: var(--hs-e4);
+	}
+	.dizaine {
+		margin-top: var(--hs-e7);
+	}
+	.aux-grains + .dizaine,
+	summary + .dizaine {
+		margin-top: var(--hs-e5);
+	}
+	.reperes {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		gap: 10px;
+		margin: 0;
+	}
+	.reperes::before,
+	.reperes::after {
+		content: '';
+		flex: 1;
+		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
+	.reperes span {
+		width: 7px;
+		height: 7px;
+		border-radius: 50%;
+		border: 1px solid var(--hs-or-texte);
+	}
+	.reperes .dite {
+		background: var(--hs-or-texte);
+	}
+	.reperes .ici {
+		width: 12px;
+		height: 12px;
+		border-color: var(--hs-rubrique);
+		background: var(--hs-rubrique);
+	}
+	.dizaine .priere {
+		margin-top: var(--hs-e4);
+	}
+	.dizaine .priere.invite {
+		margin-top: var(--hs-e3);
+		padding-left: 0;
+		border-left: 0;
+	}
+	/* le mystère en titre ; la couronne, puis chacun de ses Je vous salue */
+	.dizaine .priere:not(.invite) :global(.lecture > :is(h3, h4):first-child) {
+		margin: 0 0 var(--hs-e4);
+		font-family: var(--hs-titre);
+		font-size: var(--hs-t3);
+		font-style: normal;
+		font-weight: 500;
+		line-height: 1.2;
+		text-align: center;
+		text-wrap: balance;
+		color: var(--hs-rubrique);
+	}
+	.dizaine .priere:not(.invite) :global(.lecture > h4:not(:first-child)) {
+		margin: var(--hs-e5) 0 var(--hs-e2);
+	}
+	/* le fruit (app.css › .fruit) se tient tout contre le titre du mystère */
+	.dizaine .priere :global(.lecture > h4:first-child:has(+ .fruit)) {
+		margin-bottom: var(--hs-e1);
+	}
+	/* la consigne des dix Je vous salue : là où la page se quitte des yeux */
+	.dizaine .priere:not(.invite) :global(.lecture > p:has(> em:only-child)) {
+		margin: var(--hs-e4) 0;
+		text-align: center;
+		text-wrap: balance;
+		color: var(--hs-rubrique);
+	}
+	.invitee {
+		margin-bottom: var(--hs-e4);
+	}
+	.invitee h3 {
+		margin: 0;
+		font-size: var(--hs-t1, 1rem);
+	}
 	/* parties d'une longue page (prière du matin, du soir) : un titre qu'on replie pour s'arrêter et reprendre */
 	.partie {
 		margin-top: var(--hs-e6, 48px);
@@ -527,6 +750,86 @@
 	@media (prefers-reduced-motion: reduce) {
 		.partie > summary::before {
 			transition: none;
+		}
+	}
+	/* page aérée : les titres au milieu, comme dans un livre de prières ; plus de filet ni de trait en marge */
+	.aere .partie {
+		margin-top: 0;
+		border-top: 0;
+	}
+	.aere .page-droite > .partie:first-child {
+		margin-top: var(--hs-e5);
+	}
+	.aere .partie > summary {
+		flex-direction: column-reverse;
+		align-items: center;
+		gap: 6px;
+		padding: 0;
+		text-align: center;
+	}
+	.aere .partie > summary::before,
+	.aere .partie[open] > summary::before {
+		border-color: var(--hs-or);
+	}
+	.aere .partie > summary h2 {
+		font-size: clamp(1.375rem, 6.2vw, 1.75rem);
+		line-height: 1.2;
+		font-style: normal;
+		text-wrap: balance;
+	}
+	.aere .priere {
+		margin-top: var(--hs-e6);
+	}
+	.aere .priere.invite:has(> h2) {
+		padding-left: 0;
+		border-left: 0;
+	}
+	.aere .priere > h2 {
+		text-align: center;
+		text-wrap: balance;
+		margin-bottom: var(--hs-e3);
+	}
+	.aere .priere :global(.lecture > h3) {
+		margin-top: var(--hs-e7);
+	}
+	.aere .priere :global(.lecture > :is(h3, h4):first-child) {
+		margin-top: var(--hs-e3);
+	}
+	.aere .priere:has(> h2) > :global(.pourquoi) {
+		margin-inline: auto;
+		text-align: center;
+	}
+	/* la source reste à portée, sans rayer la page de rouge */
+	.aere .seule {
+		margin-top: var(--hs-e3);
+		text-align: center;
+	}
+	.aere .seule a {
+		color: var(--hs-encre-douce);
+		text-decoration-color: var(--hs-or-trait);
+	}
+	.colophon {
+		margin-top: var(--hs-e7);
+		font-size: 0.8125rem;
+		line-height: 1.45;
+		text-align: center;
+		color: var(--hs-encre-douce);
+	}
+	.colophon ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.colophon a {
+		color: inherit;
+		text-decoration: none;
+	}
+	:global(:root[data-eglise]) .colophon {
+		display: none;
+	}
+	@media print {
+		.colophon {
+			display: none;
 		}
 	}
 	.titre-office {

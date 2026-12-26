@@ -37,7 +37,8 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Prière pour les agonisants — **rappelée trois fois** (aux trois Angélus : matin, midi, soir ; décision du 26 déc.) | ordinaire | *Jardin*, p. 6 | livret ✔ |
 | Laudate Dominum (Ps. CXVI), après chaque Angélus — **trois fois** | ordinaire | Ench. 1952, n° 25 (latin) ; Guéranger, 1911, t. III, p. 100 (français) ; pratique de sainte Mechtilde | `gueranger:laudate-dominum` ✔ |
 | Flèche d'or — **rappelée trois fois** | ordinaire | *Jardin*, p. 39 | livret ✔ |
-| Chapelet | ordinaire | — | — |
+| Chapelet, **avec les litanies du jour à la fin** (décision du 26 déc. ; tableau plus bas) | ordinaire | — | — |
+| **Petite couronne de la sainte Vierge**, chaque jour, sur sa propre ligne après le chapelet ; à la fin, les litanies de la sainte Vierge (décision du 26 déc.) | ordinaire | Quérard, Sherbrooke, 1898, p. 253-259 ; rubrique : Montfort, *Traité*, Gaume, 1843, p. 204 | `querard1898:petite-couronne` ✔ |
 | Couronne du Sacré-Cœur = *Triple Couronne d'or*, chaque jour (1re lun. mer. sam. ; 2e mar. ven. ; 3e jeu. dim.) | ordinaire | *Jardin*, p. 21-25 | livret ✔ |
 | Couronne angélique = chapelet de S. Michel, le **mardi** | ordinaire | *Jardin*, p. 28 | livret ✔ |
 | Chapelet des Morts (Pie IX, 1873), le **lundi** | ordinaire | Beringer 1925, t. II | à recopier (A_FOURNIR n° 4) |
@@ -54,13 +55,30 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Examen de conscience | ordinaire | inclus dans la prière du soir du Paroissien 1890 | à recopier |
 | Prière du soir | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
 | Sub tuum **avec les mêmes versets**, « le soir » | ordinaire | Beringer 1925, t. I, n° 429 | source trouvée ✔ |
-| Litanies du jour, **en rotation par semaine du mois** (1re semaine → litanie 1, 2e → 2…, 5e → 1) | propre | voir le plan ci-dessous | à sourcer en partie (A_FOURNIR n° 5) |
+| Litanies du jour : **à la fin du chapelet** (décision du 26 déc.) | propre | tableau ci-dessous | ✔ |
 | Demande des dons du Saint-Esprit : **un don par jour** (dim. sagesse, lun. intelligence, mar. conseil, mer. force, jeu. science, ven. piété, sam. crainte de Dieu) | ordinaire | Beringer 1925, n° 450, « En l'honneur du Cœur affligé de Marie » (une invocation par don) | ✔ |
 
 ## Martyrologe
 Invocations (SPEC §5), lecture de Prime (veille).
 
-## Plan proposé pour les litanies (à valider)
+## Petite couronne et litanies (décision de l'utilisateur, 26 décembre 2026)
+La petite couronne chaque jour, sur sa propre ligne juste après le chapelet ; les litanies du jour à la fin du chapelet ;
+les litanies de la sainte Vierge chaque jour à la fin de la petite couronne. Rotations inchangées, une litanie par semaine :
+
+| Jour | À la fin du chapelet |
+|---|---|
+| Dimanche | en janvier, saint Nom de Jésus ; sinon sainte Trinité, saint Nom, saints |
+| Lundi | délivrance des âmes du purgatoire, fidèles défunts |
+| Mardi | Ange gardien, sainte Face, sainte Face tirée de l'Écriture |
+| Mercredi | saint Joseph |
+| Jeudi | en janvier, saint Nom ; sinon Saint-Sacrement, saint Nom |
+| Vendredi | Sacré-Cœur, Sept Douleurs, Passion, Sept Douleurs (Lefebvre) |
+| Samedi | toujours Notre-Dame des Sept Douleurs |
+
+Le mercredi, les sept Gloria du cordon retrouvent leurs sept invocations : on les avait ôtées parce que les litanies de saint
+Joseph les disaient sur la même page.
+
+## Plan proposé pour les litanies (ancien, remplacé par le tableau ci-dessus)
 Thème = dédicace du jour (CONTEXTE §4). Rotation : semaine *n* du mois → litanie *((n − 1) mod k) + 1*.
 
 | Jour | Thème | Litanies candidates (avant 1955) | État |

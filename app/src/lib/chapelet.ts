@@ -31,6 +31,15 @@ export function mystereDe(corps: string): Mystere | null {
 	return m && { titre: m[1].trim(), offrande: m[2].trim(), fin: m[3].trim() };
 }
 
+/**
+ * Le fruit du mystère, première ligne du Rosaire-Vivant (« *Fruit du Mystère :* l'Humilité. »), et la petite prière qui le suit.
+ * La page montre le fruit sous le titre du mystère et garde la prière après la dizaine (décision du 26 déc.).
+ */
+export function fruitDe(corps: string): { fruit: string; priere: string } | null {
+	const m = /^(\*Fruit d[ue] myst[^\n]*)\n\s*\n([\s\S]+)$/i.exec(corps.trim());
+	return m && { fruit: m[1], priere: m[2] };
+}
+
 // ---- le dessin : cinquante-cinq grains sur une boucle, à partir du bas, dans le sens des aiguilles d'une montre
 
 export interface Grain {

@@ -19,7 +19,7 @@ test('aujourd’hui, chapelet, calendrier et saint : une image et son crédit', 
 	await expect(page.locator('.illustration')).toHaveCount(1);
 	await expect(page.locator('.illustration figcaption')).toContainText('L’Adoration des bergers');
 	await chargee(page, '/pratique/prog%3Achapelet?date=2026-12-24');
-	await expect(page.locator('.illustration')).toHaveCount(1);
+	await expect(page.locator('.page-gauche .illustration')).toHaveCount(1);
 	await chargee(page, '/calendrier?m=2027-05');
 	await expect(page.locator('.illustration figcaption')).toContainText('Vierge');
 	await chargee(page, '/saint?date=2026-12-26');

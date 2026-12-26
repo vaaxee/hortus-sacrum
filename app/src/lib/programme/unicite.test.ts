@@ -142,11 +142,13 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		expect(inclusions(jours)).toEqual([]);
 	}, 30_000);
 
-	it('chaque jour a sa prière du matin, son chapelet, sa prière du soir et une seule litanie', () => {
+	it('chaque jour a sa prière du matin, son chapelet, sa prière du soir, la litanie du jour au chapelet et celle de la sainte Vierge à la petite couronne', () => {
 		const LITANIES = /litanies/;
 		// décision de l'utilisateur du 27 nov. : les litanies de S. François-Xavier s'ajoutent, dans sa neuvaine, à celle du jour
 		// décision du 24 déc. : les litanies de l'humilité, un jour sur deux, à la prière du matin
-		const AJOUTEES = new Set(['xavier1880:litanies-saint-francois-xavier', 'sylvain1873:litanies-de-l-humilite']);
+		// décision du 26 déc. : celles de la sainte Vierge chaque jour, à la petite couronne
+		const LORETTE = 'paroissien:litanies-sainte-vierge';
+		const AJOUTEES = new Set([LORETTE, 'xavier1880:litanies-saint-francois-xavier', 'sylvain1873:litanies-de-l-humilite']);
 		for (const j of JOURS) {
 			const ids = j.lignes.map((l) => l.id);
 			expect(ids, j.date).toEqual(expect.arrayContaining(['prog:priere-du-matin', 'prog:chapelet', 'prog:priere-du-soir', 'prog:angelus']));
@@ -155,7 +157,13 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			const litanies = [...j.textes]
 				.filter(([t, o]) => LITANIES.test(t) && !AJOUTEES.has(t) && o.some((x) => x.startsWith('prog:')))
 				.map(([t]) => t);
-			expect(litanies.length, `${j.date} : ${litanies.join(', ')}`).toBeLessThanOrEqual(1);
+			expect(litanies.length, `${j.date} : ${litanies.join(', ')}`).toBe(1);
+			expect(j.textes.get(litanies[0]), j.date).toEqual(['prog:chapelet']);
+			expect(j.textes.get(LORETTE), j.date).toEqual(['prog:petite-couronne']);
+			expect(ids.indexOf('prog:petite-couronne'), j.date).toBe(ids.indexOf('prog:chapelet') + 1);
+			// samedi : toujours Notre-Dame des Sept Douleurs
+			if (new Date(j.date + 'T12:00:00').getDay() === 6)
+				expect(litanies, j.date).toEqual(['jardin:litanies-de-notre-dame-des-sept-douleurs']);
 		}
 	});
 
@@ -206,7 +214,7 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		]);
 		for (const j of jours) {
 			const autres = [...j.textes].filter(
-				([t, o]) => LITANIES.test(t) && t !== 'xavier1880:litanies-saint-francois-xavier' && o.some((x) => x.startsWith('prog:devotion-'))
+				([t, o]) => LITANIES.test(t) && t !== 'xavier1880:litanies-saint-francois-xavier' && o.some((x) => x === 'prog:chapelet')
 			);
 			expect(autres.length, j.date).toBe(1);
 			expect(j.textes.get('xavier1880:litanies-saint-francois-xavier'), j.date).toEqual(['prog:neuvaine-saint-francois-xavier']);

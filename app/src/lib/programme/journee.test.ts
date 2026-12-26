@@ -101,13 +101,13 @@ describe('quand', () => {
 });
 
 describe('journee()', () => {
-	it('mercredi : une seule page pour le cordon, les Gloria sans les invocations', () => {
+	it('mercredi : une seule page pour le cordon, les Gloria avec leurs invocations (décision du 26 déc.)', () => {
 		const jr = calculer('2026-12-02');
 		expect(ligne(jr, 'prog:cordon-gloria')).toBeUndefined();
 		const gloria = ligne(jr, 'prog:devotion-mercredi')!.sections.find((s) => s.texte === 'hortus:cordon-sept-gloria')!;
-		const texte = extraire(corps('hortus:cordon-sept-gloria')!, gloria.extrait)!;
-		expect(texte).toContain('Gloire au Père');
-		expect(texte).not.toContain('Joseph très chaste');
+		// les litanies de saint Joseph sont passées au chapelet : le cordon se dit en entier, comme les autres jours
+		expect(gloria.extrait).toBeUndefined();
+		expect(textesDe(jr, 'prog:chapelet')).toContain('beringer:litanies-saint-joseph');
 	});
 
 	it('les autres jours : les Gloria avec leurs invocations', () => {
@@ -121,7 +121,7 @@ describe('journee()', () => {
 		const jr = calculer('2026-12-03'); // jeudi : mystères joyeux
 		const l = ligne(jr, 'prog:chapelet')!;
 		expect(l.sousTitre).toBe('Mystères joyeux');
-		expect(l.sections.some((s) => s.genre === 'editorial' && s.contenu === '## Le chapelet de saint Dominique')).toBe(true);
+		expect(l.sections.some((s) => s.genre === 'partie' && s.replie && s.contenu === 'Le chapelet de saint Dominique')).toBe(true);
 		expect(l.sections.filter((s) => s.origine === 'prog:fin-dizaine-o-marie')).toHaveLength(5);
 		expect(l.invites).toContain('prog:fin-dizaine-o-marie');
 	});
@@ -258,7 +258,10 @@ describe('journee()', () => {
 		const jr = calculer('2026-12-12');
 		expect(jr.textes.has('beringer:don-crainte')).toBe(false);
 		expect(textesDe(jr, 'prog:devotion-samedi')).toContain('beringer:coeur-afflige-de-marie');
-		expect(textesDe(jr, 'prog:devotion-samedi').filter((t) => t?.includes('litanies'))).toHaveLength(1);
+		expect(textesDe(jr, 'prog:devotion-samedi').filter((t) => t?.includes('litanies'))).toHaveLength(0);
+		expect(textesDe(jr, 'prog:chapelet').filter((t) => t?.includes('litanies'))).toEqual([
+			'jardin:litanies-de-notre-dame-des-sept-douleurs'
+		]);
 	});
 
 	it('septembre : les sept Douleurs chaque jour, sans don ni Cœur affligé', () => {
@@ -973,7 +976,7 @@ describe('lot A des archiconfréries intégré (décisions du 26 nov.)', () => {
 	];
 	it('vendredi : les litanies de la Passion et des Sept-Douleurs (Lefebvre) entrent dans la roue, une par semaine', () => {
 		const vendredis = ['2026-12-04', '2026-12-11', '2026-12-18', '2026-12-25', '2027-01-01', '2027-01-08', '2027-01-15', '2027-01-22'];
-		const vues = new Set(vendredis.flatMap((d) => t(d, 'prog:devotion-vendredi')).filter((x) => x?.includes('litanies')));
+		const vues = new Set(vendredis.flatMap((d) => t(d, 'prog:chapelet')).filter((x) => x?.includes('litanies')));
 		expect(vues).toEqual(
 			new Set([
 				'beringer:litanies-sacre-coeur',
@@ -982,7 +985,7 @@ describe('lot A des archiconfréries intégré (décisions du 26 nov.)', () => {
 				'lefebvre1870:litanies-notre-dame-des-sept-douleurs'
 			])
 		);
-		for (const d of vendredis) expect(t(d, 'prog:devotion-vendredi').filter((x) => x?.includes('litanies'))).toHaveLength(1);
+		for (const d of vendredis) expect(t(d, 'prog:chapelet').filter((x) => x?.includes('litanies'))).toHaveLength(1);
 	});
 	it('premier vendredi : un texte de préparation à la mort, qui change chaque mois', () => {
 		const premiers = ['2026-12-04', '2027-01-01', '2027-02-05', '2027-03-05', '2027-04-02'];

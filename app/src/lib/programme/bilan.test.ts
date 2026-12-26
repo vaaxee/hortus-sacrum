@@ -21,7 +21,7 @@ const ligne = (id: string) => jr.lignes.find((l) => l.id === id)!;
 
 describe('durées d’après les pages composées', () => {
 	it('la durée réglée prime ; elle compte chaque récitation', () => {
-		expect(minutesDeLaLigne(ligne('prog:chapelet'), corps)).toBe(20);
+		expect(minutesDeLaLigne(ligne('prog:chapelet'), corps)).toBe(24);
 	});
 	it('Angélus : trois récitations', () => {
 		const l = ligne('prog:angelus');
@@ -29,10 +29,10 @@ describe('durées d’après les pages composées', () => {
 		expect(total).toBeGreaterThan(3 * minutesDUneRecitation({ ...l, sections: l.sections.filter((s) => !s.heure) }, corps) - 0.01);
 		expect(total).toBeLessThan(3 * minutesDUneRecitation(l, corps) + 0.01);
 	});
-	it('la journée de semaine dure entre une heure et deux heures', () => {
+	it('la journée de semaine dure entre une heure et deux heures et quart (petite couronne chaque jour, décision du 26 déc.)', () => {
 		const total = jr.lignes.reduce((a, l) => a + minutesDeLaLigne(l, corps), 0);
 		expect(total).toBeGreaterThan(60);
-		expect(total).toBeLessThan(120);
+		expect(total).toBeLessThan(135);
 	});
 });
 

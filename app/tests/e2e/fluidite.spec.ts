@@ -37,5 +37,5 @@ test('chapelet : les autres mystères de la semaine se lisent toujours', async (
 	const nom = await autre.textContent();
 	await autre.click();
 	await expect(page.locator('.sous-titre')).toHaveText(nom!);
-	await expect(page.locator('section.priere').first()).toBeVisible();
+	await expect(page.locator('.dizaine').first()).toBeVisible();
 });

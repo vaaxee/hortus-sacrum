@@ -97,6 +97,9 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   au retour, elle s'y range (340 ms), et la case dessine son brin ensuite. Une page dit qu'elle est prête par `data-prete` sur
   `<main>` ; au-delà de 900 ms, ou sans l'API, ou avec le mouvement réduit, ou pendant le glissement de retour d'iOS, le changement
   est immédiat. Quitter une prière sans la cocher ramène aussi à sa ligne. Pas de vignettes dans la liste : une image par page.
+- **Pages aérées** (26 déc., branche `claude/pages-aerees`) : les pages d'Aujourd'hui qui réunissent plusieurs prières s'entrecoupent
+  de petites œuvres (trois au plus) et d'ornements ; règles dans `ILLUSTRATIONS_2026-12-24.md`, « Pages aérées ». Calcul pur dans
+  `app/src/lib/aeration.ts`, déduit de la composition : ne rien déclarer à côté du programme.
 - **Le jour courant** (24 déc., branche `claude/date-du-jour`) : une seule source, `app/src/lib/jour.svelte.ts` (règles pures dans
   `jour.ts`) ; ne plus écrire `iso(new Date())` dans une page, mais `dateDeLaPage()` ou `jourCourant.date`. La liste, les
   calendriers et les dévotions changent à minuit (heure locale) et au retour sur l'app. Une page où l'on prie ou lit
@@ -211,6 +214,24 @@ numérotation (« XXXVI du Supplément », rang 1000 + n).
 tous les jours ») : `semaines` sur le combat (1, 2 ou 3 au départ, 2 par défaut ; `avancement`, `prolonger` dans
 `carnet.ts`). À l'échéance rien ne change seul : « Une semaine de plus » ou « Choisir le suivant ». Les combats d'avant
 n'ont pas de durée : la page propose d'en fixer une.
+
+## Petite couronne, litanies et chapelet lisible (26 déc., branche `claude/petite-couronne`)
+
+Décisions de l'utilisateur : la petite couronne chaque jour, sur sa propre ligne après le chapelet ; les litanies du jour à la
+fin du chapelet, celles de la sainte Vierge à la fin de la petite couronne ; un chapelet qui ne « fait pas gros bloc ».
+
+- **Texte** : `querard1898:petite-couronne` (Quérard, 1898, approuvé ; français et latin lus sur l'image). La pièce du *Jardin*
+  vient des *Œuvres complètes* de 1966 : gardée dans la bibliothèque, pas au programme. Le Traité (Gaume, 1843, p. 204) n'a
+  que la rubrique : notice repliée. Le *Sub tuum*, dit en entier le soir, est un lien (`renvois`).
+- **Programme** : `prog:petite-couronne` (ordre 41) ; litanies et raisons déplacées des sept dévotions vers `prog:chapelet` ;
+  la roue du samedi (`roue:litanies-6`), inutile, s'écarte si l'utilisateur ne l'a pas touchée.
+- **Page du chapelet** : mêmes mots (`composees.test.ts`). Parties repliables ; chaque dizaine à part (`.dizaine`), cinq points
+  pour repère ; titres, raisons et sources des prières de fin de dizaine réunis une fois, repliés, après les dizaines. Le fruit
+  passe sous le titre du mystère, sa prière reste après la dizaine (`fruitDe`, page et grain à grain) ; les trois Ave de sainte
+  Mechtilde sont repliés (décisions du 26 déc.). `extrait.alineas` met une très longue prière à la ligne sans toucher un mot ;
+  `partie.titres` garde le titre d'un texte qui change (litanies du jour).
+- Durées : chapelet 24 min (20, et 4 de litanies en moyenne), petite couronne 16 min. Le quart d'heure de plus par jour est accepté
+  (décision du 26 déc.). Pas d'images entre les dizaines ici : les pages aérées, autre branche, s'en chargent.
 
 ## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
 

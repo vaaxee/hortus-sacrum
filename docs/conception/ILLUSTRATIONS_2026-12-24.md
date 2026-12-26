@@ -9,7 +9,8 @@ Demande de l'utilisateur : « ce serait bien d'avoir plus d'illustrations, sur l
   couleur ». Donc **des œuvres en couleur seulement**. Retirées : les 68 gravures, et 15 peintures ou enluminures presque sans couleur
   ou trop sombres en petit. Ajoutées : 182. Total : 231 (124 tableaux, 107 enluminures).
 - **Où** : cartes de communion ; écran d'accueil et Aujourd'hui ; pages de prière et méditation ; saint, mois et calendrier.
-- **Discrétion** : une image par page, en tête, jamais au milieu du texte. **Seule exception, les trois bréviaires** (décision de
+- **Discrétion** : une image par page, en tête, jamais au milieu du texte. **Deux exceptions : les pages d'Aujourd'hui qui réunissent
+  plusieurs prières** (décision du 26 déc., voir « Pages aérées ») **et les trois bréviaires** (décision de
   l'utilisateur, 26 déc. : « il faut plusieurs illustrations à chaque fois dans ces bréviaires, pour le début, pour l'hymne et les
   autres trucs, 1 par catégorie ») : voir Bréviaires.
 
@@ -54,6 +55,23 @@ choix. Testé sur toutes les années.
 
 **Direction grecque** (26 déc.) : 121 fonds d'or de plus, qui lui sont réservés, et les fonds d'or d'abord ;
 voir `DESSIN_GREC_2026-12-25.md`. Tout ce qui précède vaut pour les deux directions.
+
+## Pages aérées (26 déc.)
+
+Demande de l'utilisateur, pour les pages d'Aujourd'hui « avec plusieurs prières dedans » : « les entrecouper d'images par catégorie pour
+aérer, ou d'enluminures ou d'autres trucs moins lourds ». Choisi sur pièces parmi trois essais (petites œuvres, ornements, mélange) :
+**le mélange**. La règle « une image par page » est levée pour ces pages.
+
+- **Où** (`app/src/lib/aeration.ts`, `souffles()`) : à chaque partie de la page et devant chaque prière distincte, quand assez de texte
+  la sépare de la respiration d'avant. Jamais avant la première prière, ni entre deux morceaux d'un même texte, ni à une prière redite
+  (fins de dizaine). Tout est déduit de la page composée : rien à déclarer dans `programme.json`.
+- **Quoi** (`design/Souffle.svelte`) : aux grandes frontières, une petite œuvre du sujet de la prière qui suit, **trois au plus**, jamais
+  celle de la tête ni deux fois la même ; seulement si le sujet est sûr (`sujetsDeLaPriere`, objets relus). Ailleurs, un ornement
+  **dessiné pour l'app** (rinceau de vigne ou fleurs byzantines selon la direction), qui n'est pas présenté comme ancien. Crédits au pied
+  de la page ; l'œuvre touchée s'ouvre en grand.
+- **Titres et initiales** : titres au milieu ; la prière qui suit s'ouvre par une initiale, ornée quand la partie n'a pas d'œuvre.
+  Aucun mot ne change ; l'initiale est une classe sur le paragraphe (`avecInitiale()`).
+- Mode église : ni œuvre ni ornement. Impression : l'espace seul. Aucun fichier nouveau : ce sont les œuvres déjà sur l'appareil.
 
 ## Présentation
 

@@ -133,7 +133,11 @@ describe('pourquoi : la règle vraiment active', () => {
 				'Deuxième jour de la neuvaine à saint Pantaléon, avant le 27 juillet, son jour au calendrier.'
 		);
 		const samedi = phrase('2027-01-03', 'prog:devotion-dimanche');
-		expect(samedi).toBe('Le dimanche est donné à la très sainte Trinité. En janvier, les litanies du saint Nom de Jésus.');
+		expect(samedi).toBe('Le dimanche est donné à la très sainte Trinité.');
+		// les litanies du jour se disent à la fin du chapelet (décision du 26 déc.), et il dit pourquoi celles-là
+		expect(phrase('2027-01-03', 'prog:chapelet')).toBe(
+			'Le dimanche, vous méditez les mystères glorieux, selon la coutume. À la fin, en janvier, les litanies du saint Nom de Jésus.'
+		);
 	});
 	it('l’examen particulier ne nomme pas le défaut ; la formule du cordon est dite composée', () => {
 		expect(phrase('2027-01-05', 'prog:examen-particulier')).toBe(
