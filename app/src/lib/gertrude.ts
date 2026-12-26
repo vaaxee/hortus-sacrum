@@ -63,7 +63,25 @@ export function priereDuSaint(office: string, estFeteSanctorale: boolean): Prier
 	return generique;
 }
 
-/** Met le nom du saint à la place de « N... » (ou « N. »). */
+/** Met le nom du saint à la place de « N... » (ou « N. ») ; en fin de phrase (« saint N... J'adore »), le point reste. */
 export function avecLeNom(corps: string, nom: string): string {
-	return nom ? corps.replace(/\bN\.(?:\.\.|…)?/gu, nom) : corps;
+	return nom ? corps.replace(/\bN(?:\.\.\.|…)(?=\s+\p{Lu})/gu, `${nom}.`).replace(/\bN\.(?:\.\.|…)?/gu, nom) : corps;
+}
+
+const AINSI = 'Ainsi soit-il.';
+
+/**
+ * Fond l'oraison de la messe du saint dans la prière de sainte Gertrude (demande de l'utilisateur du 26 déc. 2026) : la
+ * prière jusqu'à son « Ainsi soit-il », puis l'oraison à la ligne, avec sa conclusion, puis un seul « Ainsi soit-il ». Les
+ * mots des deux livres restent les leurs ; seul le premier « Ainsi soit-il » passe après l'oraison, et l'« Amen » du latin
+ * s'efface devant lui. Ce qui suivait dans le livre (« Notre Père… », saint Jean) reste après.
+ */
+export function fondre(priere: string, oraison: string): string {
+	const i = priere.lastIndexOf(AINSI);
+	const avant = (i < 0 ? priere : priere.slice(0, i)).trimEnd();
+	const apres = i < 0 ? '' : priere.slice(i + AINSI.length).trim();
+	const latin = /\n℟\. Amen\.\s*$/u.test(oraison);
+	// le latin garde son paragraphe à lui (langue marquée au rendu) ; en français, tout se suit
+	const corps = latin ? `${oraison.replace(/\n℟\. Amen\.\s*$/u, '')}\n\n${AINSI}` : `${oraison.trim()} ${AINSI}`;
+	return `${avant}\n\n${corps}${apres && ` ${apres}`}`;
 }

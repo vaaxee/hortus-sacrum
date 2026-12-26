@@ -180,6 +180,24 @@ tous les jours ») : `semaines` sur le combat (1, 2 ou 3 au départ, 2 par défa
 `carnet.ts`). À l'échéance rien ne change seul : « Une semaine de plus » ou « Choisir le suivant ». Les combats d'avant
 n'ont pas de durée : la page propose d'en fixer une.
 
+## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
+
+Demande de l'utilisateur : prendre en français l'oraison de la messe du saint et la fondre dans la prière de sainte
+Gertrude. Une seule prière, un seul titre, un seul « Ainsi soit-il » : la prière de sainte Gertrude jusqu'à son
+« Ainsi soit-il », l'oraison à la ligne avec sa conclusion, puis « Ainsi soit-il ». Aucun mot de liaison ajouté.
+
+- **Français** : Hugueny (Labergerie, 1934), `data/office/breviaire-fr/oraisons-hugueny.json`, 169 oraisons pour 173 des
+  177 fêtes de saints de 2026-2027, relues sur l'image des pages. Clé : le **latin** de l'oraison du jour, non la date
+  (`app/src/lib/office/oraisons-fr.ts`) ; une nouvelle année calculée les reçoit d'elle-même. Hugueny abrège les
+  conclusions : elles sont développées comme il les imprime en entier (Propre des saints, fasc. 13, p. 30 et 105).
+  Manquent S. Soter et Caius, S. Clet et Marcellin, S. Pie X, S. Jean Léonardi (A_FOURNIR.md) : le latin tient alors la
+  même place.
+- **Composition à l'affichage** : `fondre()` (`gertrude.ts`), `composerPriere()` (`priere-du-saint.ts`),
+  `priereDuSaintVivante()` (`priere-du-saint.svelte.ts`) ; même prière dans le Martyrologe d'Aujourd'hui
+  (`SaintDuJour.svelte`) et sur `/saint`. Les textes livrés restent entiers : pas de `revision`, `journee()` ne bouge pas.
+  L'oraison n'a plus de section à elle ; son latin se déplie sous la prière ; les deux sources suivent.
+- Tests : `priere-du-saint.test.ts` (toute l'année), `tests/e2e/saint-du-jour.spec.ts`.
+
 ## Saint du jour (22 déc., branche `claude/saint-du-jour-1797923350`)
 
 Demande de l'utilisateur : avec la prière de sainte Gertrude, l'oraison de la messe du saint ; et le tout, avec la vie du
@@ -187,11 +205,11 @@ saint, sous le bouton « Martyrologe », pour le saint principal seulement.
 
 - **Oraison** : celle de Laudes dans le Bréviaire déjà calculé (`oraisonDe()` / `oraisonDuJour()`,
   `app/src/lib/office/breviaire.ts`) : selon les rubriques, l'office d'un saint prend la collecte de sa messe, et Divinum
-  Officium a déjà rempli le nom des communs (« beátum Ambrósium »). Aucune donnée nouvelle. **Latin seul** (REFONTE
-  § 5.5) ; le français attend Hugueny (A_FOURNIR.md). Tests : `breviaire.test.ts` (chaque fête de saint de l'année a la
+  Officium a déjà rempli le nom des communs (« beátum Ambrósium »). Aucune donnée nouvelle. Français d'Hugueny depuis le
+  26 déc. (ci-dessus). Tests : `breviaire.test.ts` (chaque fête de saint de l'année a la
   sienne).
-- **Martyrologe** : composant `app/src/lib/SaintDuJour.svelte` en tête du `<details class="martyrologe">`, trois parties
-  repliées (sa vie = leçons du IIe nocturne ; oraison ; prière de sainte Gertrude avec le nom). Affiché quand
+- **Martyrologe** : composant `app/src/lib/SaintDuJour.svelte` en tête du `<details class="martyrologe">`, deux parties
+  repliées (sa vie = leçons du IIe nocturne ; prière de sainte Gertrude avec le nom, l'oraison fondue à la fin). Affiché quand
   `priereDuSaint()` répond : fête sanctorale d'un saint, non les commémoraisons ni les autres éloges. Aucune ligne
   ajoutée à la journée (même textes que `/saint`, second accès) : `journee()` et l'unicité ne bougent pas.
 - **`priereDuSaint()`** reconnaît aussi « Ss. » (le calendrier écrit « Ss. Philippe et Jacques ») et les fêtes de saints
@@ -287,6 +305,12 @@ dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordo
     **Un dessin propre au grec : fait (25 déc., branche `claude/dessin-grec`)** : parti C, « le manuscrit ». Tapis de fleurs à la couleur
     du jour, portique en Π en tête des pages, case en losange, Caudex pour les titres. Tout est dans `grecque.css` ; la direction latine ne
     change pas : `docs/conception/DESSIN_GREC_2026-12-25.md`.
+    **Les bréviaires, une œuvre par heure : fait (26 déc., branche `claude/breviaires-illustres`)** : les Heures de la Vierge à l'Officium
+    parvum, la Passion au Petit bréviaire du Sacré-Cœur, la fête ou le temps au Bréviaire romain, au téléphone comme au bureau ; 16 feuillets
+    et miniatures de plus. Un office inséré dans une pratique garde l'œuvre de sa page : `docs/conception/ILLUSTRATIONS_2026-12-24.md` › Bréviaires.
+    **Toutes les pages de Lecture, une œuvre : fait (26 déc., branche `claude/lectures-illustrees`)** : la scène du passage lu ou l'auteur
+    sacré, saint Thomas ou Dieu à la Somme, la fête ou le temps dans les recueils, David pénitent à l'examen ; soixante œuvres de plus.
+    Même document › Lectures.
     **Des fonds d'or pour le grec : fait (26 déc., branche `claude/oeuvres-grec`)** : 121 œuvres de plus, montrées en grec
     seulement ; un fond d'or 348 jours sur 364, 158 œuvres différentes. Même document, « Fonds d'or ».
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les

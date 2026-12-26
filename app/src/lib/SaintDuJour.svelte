@@ -1,20 +1,17 @@
 <script lang="ts">
 	/**
 	 * Le saint du jour, en tête du Martyrologe (décision de l'utilisateur du 22 déc. 2026) : sa vie (leçons du IIe nocturne),
-	 * l'oraison de sa messe (collecte, prise à Laudes : breviaire.ts › oraisonDe) et la prière de sainte Gertrude propre à sa
-	 * catégorie. Seulement le saint dont on fait l'office (fête sanctorale d'un saint), non les saints commémorés ni ceux
+	 * et la prière de sainte Gertrude propre à sa catégorie, où l'oraison de sa messe est fondue (priere-du-saint.ts, demande
+	 * du 26 déc.). Seulement le saint dont on fait l'office (fête sanctorale d'un saint), non les saints commémorés ni ceux
 	 * du seul Martyrologe. Mêmes textes que la page /saint : un second accès, non une seconde pratique.
 	 */
 	import type { Jour } from './calendrier.ts';
-	import { db } from './db.ts';
-	import { avecLeNom, priereDuSaint } from './gertrude.ts';
-	import { rendre, rendreLecture } from './markup.ts';
+	import { priereDuSaint } from './gertrude.ts';
+	import { rendreLecture } from './markup.ts';
 	import { chargerRecueil, type EntreeRecueil } from './meditations.ts';
-	import { oraisonDuJour } from './office/breviaire.ts';
-	import type { Texte } from './types.ts';
-
-	/** « 235 » → « p. 235 » ; « p. 235-237 (PDF …) » tel quel. */
-	const pages = (p: string) => (p.startsWith('p.') ? p : `p. ${p}`);
+	import OraisonEnLatin from './OraisonEnLatin.svelte';
+	import { priereDuSaintVivante } from './priere-du-saint.svelte.ts';
+	import SourcesPriereDuSaint from './SourcesPriereDuSaint.svelte';
 
 	let { date, jour }: { date: string; jour: Jour } = $props();
 
@@ -22,26 +19,16 @@
 	const fichier = $derived((jour as Jour & { fichier_divinum_officium?: string | null }).fichier_divinum_officium ?? null);
 
 	let lecons = $state<EntreeRecueil | undefined>();
-	let oraison = $state<string | null>(null);
-	let gertrude = $state<Texte | undefined>();
 	$effect(() => {
 		const f = fichier;
 		lecons = undefined;
 		if (!priere || !f) return;
 		chargerRecueil('breviaire').then((b) => (lecons = b?.entrees.find((e) => e.cle === `O:${f}`)));
 	});
-	$effect(() => {
-		const d = date;
-		oraison = null;
-		if (!priere) return;
-		oraisonDuJour(d).then((o) => (oraison = o));
-	});
-	$effect(() => {
-		const p = priere;
-		gertrude = undefined;
-		if (!p) return;
-		db.textes.get(p.id).then((t) => (gertrude = t && !t.supprimeLe ? t : undefined));
-	});
+	const composee = priereDuSaintVivante(
+		() => date,
+		() => jour
+	);
 </script>
 
 {#if priere}
@@ -56,25 +43,13 @@
 		{:else}
 			<p class="lien"><a href="/saint?date={date}">Office et vie du saint</a></p>
 		{/if}
-		{#if oraison}
-			<details class="partie">
-				<summary>Oraison de la messe</summary>
-				<div class="lecture" lang="la">
-					<p class="rub petit">Orémus.</p>
-					{@html rendre(oraison)}
-				</div>
-				<p class="source"><em>Missale Romanum</em>, collecte de la fête (la même oraison à Laudes) ; texte latin de Divinum Officium.</p>
-			</details>
-		{/if}
-		{#if gertrude}
-			<details class="partie">
-				<summary>Prière de sainte Gertrude</summary>
-				<p class="titre">{gertrude.titre}</p>
-				<div class="lecture">{@html rendreLecture(avecLeNom(gertrude.corps, priere.nom))}</div>
-				<p class="source">
-					{gertrude.source.ouvrage}{#if gertrude.source.page}, {pages(gertrude.source.page)}{/if}.
-					<a href="/prieres/{encodeURIComponent(gertrude.id)}">Ouvrir la prière</a>
-				</p>
+		{#if composee.v}
+			{@const p = composee.v}
+			<details class="partie priere">
+				<summary>{p.gertrude ? 'Prière de sainte Gertrude' : p.titre}</summary>
+				<div class="lecture">{@html rendreLecture(p.corps)}</div>
+				{#if p.latin}<div class="en-latin"><OraisonEnLatin latin={p.latin} /></div>{/if}
+				<div class="source"><SourcesPriereDuSaint {p} /></div>
 			</details>
 		{/if}
 	</section>
@@ -103,9 +78,16 @@
 		cursor: pointer;
 	}
 	.lecture,
-	.titre,
+	.en-latin,
 	.source {
 		margin-left: 1.5rem;
+	}
+	/* l'oraison restée en latin dans la prière : en italique, comme le latin de l'app */
+	.priere .lecture > :global(p[lang='la']) {
+		font-style: italic;
+	}
+	.source :global(p) {
+		margin: 0 0 var(--hs-e2);
 	}
 	.lecture :global(p) {
 		font-size: 1.0625rem;
@@ -117,15 +99,6 @@
 		font-variant: small-caps;
 		letter-spacing: 0.04em;
 		margin: var(--hs-e4) 0 var(--hs-e2);
-	}
-	.titre {
-		font-variant: small-caps;
-		letter-spacing: 0.04em;
-		color: var(--hs-rubrique);
-		margin-top: 0;
-	}
-	.petit {
-		font-size: 0.9375rem;
 	}
 	.source,
 	.lien {

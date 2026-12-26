@@ -62,7 +62,8 @@ def adresse_grande(o: dict) -> str:
     pl, ph = map(float, region[4:].split(",")[2:]) if region.startswith("pct:") else (100, 100)
     l, h = info["width"] * pl / 100, info["height"] * ph / 100
     k = min(1, 1300 / l, 1900 / h)  # jamais plus que l'original
-    return u.replace("!560,840", f"!{int(l * k)},{int(h * k)}")
+    # deux points de moins : ce serveur refuse d'agrandir, même d'un arrondi
+    return re.sub(r"/!\d+,\d+/", f"/!{int(l * k) - 2},{int(h * k) - 2}/", u)
 
 
 def preparer(o: dict, brut: bytes, taille: tuple[int, int]) -> Image.Image:

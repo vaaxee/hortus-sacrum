@@ -13,6 +13,82 @@ enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 | `mages-geertgen` | L’Adoration des mages | Gérard de Saint-Jean, années 1480 | [Cleveland Museum of Art, 1951.353](https://clevelandart.org/art/1951.353) | CC0 |
 | `mages-hoo` | L’Adoration des mages, livre d’heures | Maître de Thomas Hoo, v. 1440-1450 | [Cleveland Museum of Art, 2011.60](https://clevelandart.org/art/2011.60) | CC0 |
 | `fuite-psautier` | La Fuite en Égypte, psautier | Flandre, Liège (?), v. 1260 | [Cleveland Museum of Art, 1953.145.6](https://clevelandart.org/art/1953.145.6) | CC0 |
+| `bergers-boece` | L’Annonce aux bergers, livre d’heures | Enlumineur de Boèce, v. 1410-1420 | [Cleveland Museum of Art, 2014.22.a](https://clevelandart.org/art/2014.22.a) | CC0 |
+| `bergers-orquevaulx` | L’Annonce aux bergers, livre d’heures | Atelier d’Henri d’Orquevaulx, v. 1420-1430 | [Cleveland Museum of Art, 1999.128](https://clevelandart.org/art/1999.128) | CC0 |
+| `bergers-troyes` | L’Annonce aux bergers, livre d’heures | France, Troyes (?), v. 1460 | [Cleveland Museum of Art, 2011.61](https://clevelandart.org/art/2011.61) | CC0 |
+| `presentation-savoie` | La Présentation au Temple, livre d’heures | Maître d’Adélaïde de Savoie, v. 1460-1470 | [Cleveland Museum of Art, 2001.78](https://clevelandart.org/art/2001.78) | CC0 |
+| `presentation-lambert` | La Présentation au Temple, livre d’heures | Maître de Guillaume Lambert, 1478 | [J. Paul Getty Museum, Los Angeles, 85.ML.80.75](https://www.getty.edu/art/collection/object/105TSX) | CC0 |
+| `arrestation-francois` | L’Arrestation de Jésus, livre d’heures | Maître François, v. 1470-1485 | [Cleveland Museum of Art, 2005.208](https://clevelandart.org/art/2005.208) | CC0 |
+| `arrestation-vrelant` | L’Arrestation de Jésus, livre d’heures | Guillaume Vrelant, début des années 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.83](https://www.getty.edu/art/collection/object/103S6Q) | CC0 |
+| `arrestation-bening` | L’Arrestation de Jésus, livre de prières | Simon Bening, v. 1525-1530 | [J. Paul Getty Museum, Los Angeles, 83.ML.115.107v](https://www.getty.edu/art/collection/object/103S8Q) | CC0 |
+| `pilate-orquevaulx` | Jésus devant Pilate, livre d’heures | Atelier d’Henri d’Orquevaulx, v. 1420-1430 | [Cleveland Museum of Art, 1999.129](https://clevelandart.org/art/1999.129) | CC0 |
+| `pilate-lathem` | Jésus devant Pilate, livre de prières | Lieven van Lathem, v. 1471 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.82v](https://www.getty.edu/art/collection/object/105T0S) | CC0 |
+| `pilate-bening` | Jésus devant Pilate, livre de prières | Simon Bening, v. 1525-1530 | [J. Paul Getty Museum, Los Angeles, 83.ML.115.138v](https://www.getty.edu/art/collection/object/103S8W) | CC0 |
+| `crucifixion-mets` | La Crucifixion, livre d’heures | Atelier du Maître de Guillebert de Mets, années 1430 | [Cleveland Museum of Art, 2011.58](https://clevelandart.org/art/2011.58) | CC0 |
+| `descente-vrelant` | La Descente de croix, livre d’heures | Guillaume Vrelant, début des années 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.111](https://www.getty.edu/art/collection/object/105VPB) | CC0 |
+| `descente-bourgogne` | La Descente de croix, livre de prières | Maître viennois de Marie de Bourgogne, v. 1471 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.111v](https://www.getty.edu/art/collection/object/103RY3) | CC0 |
+| `tombeau-vrelant` | La Mise au tombeau, livre d’heures | Guillaume Vrelant, début des années 1460 | [J. Paul Getty Museum, Los Angeles, 83.ML.104.117](https://www.getty.edu/art/collection/object/105VPH) | CC0 |
+| `tombeau-lathem` | La Mise au tombeau, livre de prières | Lieven van Lathem, v. 1471 | [J. Paul Getty Museum, Los Angeles, 89.ML.35.119v](https://www.getty.edu/art/collection/object/103RY2) | CC0 |
+| `creation-mandeville` | La Création du monde, livre d’heures | Maître de la Bible de Lübeck, v. 1510-1520 | [J. Paul Getty Museum, Los Angeles, 83.ML.114, fol. 4](https://www.getty.edu/art/collection/object/105TV5) | CC0 |
+| `arche-mandeville` | L’Arche de Noé, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 13v](https://www.getty.edu/art/collection/object/105TVD) | CC0 |
+| `abraham-mandeville` | Abraham, Sara et Lot, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 19v](https://www.getty.edu/art/collection/object/105TVE) | CC0 |
+| `jacob-mandeville` | Le Songe de Jacob, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 32v](https://www.getty.edu/art/collection/object/105TVH) | CC0 |
+| `joseph-puits-mandeville` | Joseph jeté dans la citerne, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 39](https://www.getty.edu/art/collection/object/103S0Z) | CC0 |
+| `moise-pharaon-mandeville` | Moïse et Pharaon, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 49v](https://www.getty.edu/art/collection/object/105TVJ) | CC0 |
+| `moise-tables-mandeville` | Moïse reçoit les tables de la Loi, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 64](https://www.getty.edu/art/collection/object/105TVK) | CC0 |
+| `moise-loi-mandeville` | Moïse lit les commandements aux Israélites, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 106v](https://www.getty.edu/art/collection/object/105TVP) | CC0 |
+| `tabernacle-mandeville` | Le Tabernacle, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 69](https://www.getty.edu/art/collection/object/105TVM) | CC0 |
+| `moise-mort-bologne` | La Mort de Moïse, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 87](https://www.getty.edu/art/collection/object/105V1S) | CC0 |
+| `josue-mort-bologne` | La Mort de Josué, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 97v](https://www.getty.edu/art/collection/object/105V1T) | CC0 |
+| `samson-mandeville` | Dalila coupe les cheveux de Samson, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 133v](https://www.getty.edu/art/collection/object/105TVS) | CC0 |
+| `ruth-bologne` | Élimélech part pour le pays de Moab, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 108v](https://www.getty.edu/art/collection/object/105V1V) | CC0 |
+| `samuel-mandeville` | Samuel devant le prêtre Héli, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 138](https://www.getty.edu/art/collection/object/105TVR) | CC0 |
+| `saul-mandeville` | Saül devant Samuel, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 153v](https://www.getty.edu/art/collection/object/105TVT) | CC0 |
+| `salomon-sacre-mandeville` | Le Couronnement de Salomon, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 168v](https://www.getty.edu/art/collection/object/105TVV) | CC0 |
+| `salomon-mandeville` | Salomon enseigne ; le Jugement de Salomon, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 1](https://www.getty.edu/art/collection/object/103S15) | CC0 |
+| `salomon-sacrifice-bologne` | Salomon sacrifie au tabernacle, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 179](https://www.getty.edu/art/collection/object/105V20) | CC0 |
+| `salomon-bologne` | Salomon, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 280](https://www.getty.edu/art/collection/object/105V2N) | CC0 |
+| `elie-historia` | L’Ascension d’Élie, Histoire scolastique | Enlumineur inconnu, v. 1300 | [J. Paul Getty Museum, Los Angeles, 83.MP.144, fol. 162](https://www.getty.edu/art/collection/object/105W0S) | CC0 |
+| `elisee-bible` | Élisée tenant le manteau d’Élie, Bible | Cercle de Stefan Lochner, v. 1450 | [J. Paul Getty Museum, Los Angeles, 83.MA.62, fol. 115v](https://www.getty.edu/art/collection/object/105V49) | CC0 |
+| `esdras-historia` | Esdras, Histoire scolastique | Enlumineur inconnu, v. 1300 | [J. Paul Getty Museum, Los Angeles, 83.MP.144, fol. 215v](https://www.getty.edu/art/collection/object/105W0V) | CC0 |
+| `nehemie-bologne` | Hanani devant Néhémie, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 199v](https://www.getty.edu/art/collection/object/105V23) | CC0 |
+| `judith-bible` | Judith, Bible | Cercle de Stefan Lochner, v. 1450 | [J. Paul Getty Museum, Los Angeles, 83.MA.62, fol. 165v](https://www.getty.edu/art/collection/object/105V4J) | CC0 |
+| `esther-mandeville` | Esther devant le roi Assuérus, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 262](https://www.getty.edu/art/collection/object/105TW2) | CC0 |
+| `job-mandeville` | Job sur son fumier, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 229v](https://www.getty.edu/art/collection/object/105TVY) | CC0 |
+| `job-famille-mandeville` | Job et sa famille, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 217](https://www.getty.edu/art/collection/object/105TVX) | CC0 |
+| `david-mandeville` | Le roi David et les instruments de musique, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 273](https://www.getty.edu/art/collection/object/103S12) | CC0 |
+| `siracide-bologne` | Dieu parle à l’auteur sacré, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 286v](https://www.getty.edu/art/collection/object/105V2P) | CC0 |
+| `jeremie-mandeville` | Jérémie devant Jérusalem en flammes, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 86v](https://www.getty.edu/art/collection/object/105TWD) | CC0 |
+| `baruch-mandeville` | Baruch lit devant Jéchonias, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 89](https://www.getty.edu/art/collection/object/105TWC) | CC0 |
+| `ezechiel-mandeville` | Ézéchiel voit les quatre vivants, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 92](https://www.getty.edu/art/collection/object/105TWF) | CC0 |
+| `daniel-bologne` | Daniel dans la fosse aux lions, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 380](https://www.getty.edu/art/collection/object/105V2X) | CC0 |
+| `osee-bologne` | Dieu parle à Osée, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 389v](https://www.getty.edu/art/collection/object/105V2Y) | CC0 |
+| `joel-mandeville` | Dieu parle à Joël, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 122](https://www.getty.edu/art/collection/object/105TWJ) | CC0 |
+| `amos-bologne` | Amos et son troupeau, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 394v](https://www.getty.edu/art/collection/object/105V30) | CC0 |
+| `abdias-bible` | Abdias, Bible | Cercle de Stefan Lochner, v. 1450 | [J. Paul Getty Museum, Los Angeles, 83.MA.62, fol. 305](https://www.getty.edu/art/collection/object/105V4Z) | CC0 |
+| `michee-bible` | Michée, Bible | Cercle de Stefan Lochner, v. 1450 | [J. Paul Getty Museum, Los Angeles, 83.MA.62, fol. 306](https://www.getty.edu/art/collection/object/105V51) | CC0 |
+| `nahum-bologne` | Un prophète devant Ninive, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 401](https://www.getty.edu/art/collection/object/105V34) | CC0 |
+| `habacuc-bologne` | Habacuc nourri par Dieu, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 402v](https://www.getty.edu/art/collection/object/105V35) | CC0 |
+| `sophonie-bible` | Sophonie, Bible | Cercle de Stefan Lochner, v. 1450 | [J. Paul Getty Museum, Los Angeles, 83.MA.62, fol. 309v](https://www.getty.edu/art/collection/object/105V53) | CC0 |
+| `aggee-bologne` | Un bâtisseur au travail, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 405](https://www.getty.edu/art/collection/object/105V37) | CC0 |
+| `zacharie-bologne` | Zacharie au Temple, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 406](https://www.getty.edu/art/collection/object/105V38) | CC0 |
+| `malachie-bologne` | Le Sacrifice d’un agneau, Bible | Italie, Bologne (?), v. 1280-1290 | [J. Paul Getty Museum, Los Angeles, 83.MA.60, fol. 410](https://www.getty.edu/art/collection/object/105V39) | CC0 |
+| `alexandre-mandeville` | Alexandre le Grand et ses généraux, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 138](https://www.getty.edu/art/collection/object/105TWK) | CC0 |
+| `machabees-mandeville` | Judas envoie une lettre aux Juifs d’Égypte, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 153v](https://www.getty.edu/art/collection/object/105TWP) | CC0 |
+| `marc-mandeville` | Saint Marc, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 182](https://www.getty.edu/art/collection/object/105TWN) | CC0 |
+| `jean-patmos-mandeville` | Saint Jean à Patmos, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 216](https://www.getty.edu/art/collection/object/105TWS) | CC0 |
+| `jean-lettre-mandeville` | Saint Jean remet une lettre à un messager, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 286v](https://www.getty.edu/art/collection/object/105TWX) | CC0 |
+| `paul-romains-mandeville` | Saint Paul parle aux Romains, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 232](https://www.getty.edu/art/collection/object/105TWR) | CC0 |
+| `pierre-lettre-mandeville` | Saint Pierre remet une lettre à un messager, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.2, fol. 283v](https://www.getty.edu/art/collection/object/105TWV) | CC0 |
+| `isaie-psautier` | Habacuc et Isaïe, psautier | Enlumineur inconnu, v. 1240-1250 | [J. Paul Getty Museum, Los Angeles, 83.MK.93, fol. 9](https://www.getty.edu/art/collection/object/105V95) | CC0 |
+| `majeste-mandeville` | Le Christ en majesté et les quatre évangélistes, Bible historiale | Maître de Jean de Mandeville, v. 1360-1370 | [J. Paul Getty Museum, Los Angeles, 84.MA.40.1, fol. 1](https://www.getty.edu/art/collection/object/103S10) | CC0 |
+| `david-lubeck` | David en prière, livre d’heures | Maître de la Bible de Lübeck, v. 1510-1520 | [J. Paul Getty Museum, Los Angeles, 83.ML.114, fol. 166](https://www.getty.edu/art/collection/object/105VWY) | CC0 |
+| `david-boucicaut` | David en prière, livre d’heures | Maître de Boucicaut et atelier, v. 1415-1420 | [J. Paul Getty Museum, Los Angeles, 86.ML.571, fol. 113](https://www.getty.edu/art/collection/object/105THW) | CC0 |
+| `david-hannibal` | David en prière, livre d’heures | Maître de l’Hannibal de Harvard, v. 1420-1430 | [J. Paul Getty Museum, Los Angeles, 86.ML.481, fol. 73](https://www.getty.edu/art/collection/object/105TQK) | CC0 |
+| `jonas-paris` | Jonas avalé par le poisson, Bible | France, Paris, v. 1290 | [Cleveland Museum of Art, 1959.271](https://clevelandart.org/art/1959.271) | CC0 |
+| `david-florence` | Le roi David, psautier | Italie, Florence, v. 1450 | [Cleveland Museum of Art, 1964.149](https://clevelandart.org/art/1964.149) | CC0 |
+| `david-barbo` | Le roi David en prière, psautier de chœur | Maître du Missel Barbo, v. 1460-1470 | [Cleveland Museum of Art, 2011.70](https://clevelandart.org/art/2011.70) | CC0 |
+| `david-bellemare` | Le roi David en prière, livre d’heures | Noël Bellemare et l’atelier des Heures des années 1520, v. 1530-1535 | [Cleveland Museum of Art, 2003.174.1](https://clevelandart.org/art/2003.174.1) | CC0 |
 | `famille-rubens` | La Sainte Famille, avec sainte Élisabeth et saint Jean-Baptiste | Pierre Paul Rubens, v. 1615 | [Art Institute of Chicago, 1967.229](https://www.artic.edu/artworks/27310) | domaine public (CC0) |
 | `agonie-viti` | L’Agonie au jardin des Oliviers, miniature | Timoteo Viti, 1490-1500 | [Cleveland Museum of Art, 1927.161](https://clevelandart.org/art/1927.161) | CC0 |
 | `flagellation-veneziano` | La Flagellation, miniature | Lorenzo Veneziano, v. 1365-1375 | [Cleveland Museum of Art, 1950.374](https://clevelandart.org/art/1950.374) | CC0 |
@@ -236,6 +312,30 @@ enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 | `gregoire-crivelli` | Saint Grégoire, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.172v](https://www.getty.edu/art/collection/object/103S74) | CC0 |
 | `limbes-benvenuto` | Le Christ aux limbes | Benvenuto di Giovanni, v. 1491 | [National Gallery of Art, Washington, 1952.5.54](https://www.nga.gov/collection/art-object-page.41669.html) | CC0 |
 | `catherine-sienne-chicago` | Sainte Catherine de Sienne | Lo Spagna, 1510-1515 | [Art Institute of Chicago, 1937.1008](https://www.artic.edu/artworks/25778) | domaine public (CC0) |
+
+## Les scènes des heures (26 déc. 2026)
+
+- **Les deux cycles**, heure par heure : McGill University Library, *Typical Structure of a Book of Hours*
+  (<https://digital.library.mcgill.ca/horae/structure.html>), d'après les textes de Brenda Dunn-Lardeau et Richard Virr pour l'exposition
+  *Resplendissantes enluminures* (musée des beaux-arts de Montréal, 2018).
+- **Heures de la Vierge**, même liste : Harvard, Houghton Library, *Picturing Prayer*
+  (<https://library.harvard.edu/sites/default/files/static/collections/picturingprayer/structure.html>).
+- **Sur les feuillets eux-mêmes** : `bergers-boece` porte « Ad terciam » ; au manuscrit du Getty 83.ML.104 (Vrelant), la Passion porte
+  « Ad vesperas » sous la Descente de croix et « Ad completorium » sous la Mise au tombeau.
+- Variantes écartées : à Vêpres le Massacre des Innocents, à Complies la Mort de la Vierge.
+- Écartés aussi, presque en grisaille : les feuillets de Vrelant du musée de Cleveland (1954.140).
+
+## Les figures de la Bible (26 déc. 2026)
+
+Chaque figure vient du feuillet qui ouvre ou illustre ce livre dans une Bible manuscrite ; le titre suit celui du musée.
+
+- **Bible historiale** du Maître de Jean de Mandeville (Getty, 84.MA.40), **Bible** de Bologne (83.MA.60), **Bible** du cercle de Lochner
+  (83.MA.62), *Historia scholastica* (83.MP.144), psautier (83.MK.93) ; Jonas et trois David : Cleveland.
+- **Aggée** : l'initiale du livre montre un roi et un bâtisseur (le Temple rebâti) ; le détail garde le bâtisseur. **Nahum** : « Un prophète
+  devant Ninive ». **Malachie** : « Le Sacrifice d'un agneau ». **Ecclésiastique** : « Dieu parle à un prophète » pour le musée.
+- **David pénitent** : les livres d'heures ouvrent par lui les sept psaumes de la pénitence (*Domine, ne in furore* se lit sous les images
+  du Getty 86.ML.571, 86.ML.481 et 83.ML.114).
+- Écartés : Osée et Gomer, Isaïe scié en deux (fol. 118v et 43 de 84.MA.40.2), peu faits pour la prière ; Judith tranchant la tête.
 
 ## Fonds d'or réservés à la direction grecque (26 déc. 2026)
 

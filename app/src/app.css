@@ -799,12 +799,3 @@ body {
 		margin-inline: 0;
 	}
 }
-/* l'œuvre que seule la page de gauche a la place de montrer (office) */
-.hs .au-livre {
-	display: none;
-}
-@media screen and (min-width: 1000px) and (min-height: 560px) {
-	:root:not([data-eglise]) .hs .livre .au-livre {
-		display: block;
-	}
-}
