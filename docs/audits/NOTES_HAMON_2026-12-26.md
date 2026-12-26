@@ -69,3 +69,8 @@ autres textes latins de l'app ne sont pas changés ici.
 ## Rejouer
 
 `engine/recueils/relecture/hamon/notes_26dec/` (`LISEZMOI.md`).
+
+## Tests
+
+`check`, `lint`, `build` bons ; vitest 532/532 (nouveau test : chaque note numérotée à son rang et marquée, texte inchangé au rendu).
+Playwright : 426 réussis, 18 sautés, 27 attentes dépassées sur une machine très chargée ; les 27 relancés seuls ont tous réussi.
