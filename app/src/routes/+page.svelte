@@ -14,7 +14,6 @@
 	import { invocationLatine } from '#lib/invocations-latines.ts';
 	import { JACULATOIRES } from '#lib/liste.ts';
 	import { indexDesValeurs } from '#lib/dimensions.ts';
-	import { garde, rangPratique } from '#lib/rangs.ts';
 	import { rendre } from '#lib/markup.ts';
 	import { creer, enregistrer } from '#lib/db.ts';
 	import { occurrenceDu } from '#lib/pratiques.ts';
@@ -52,6 +51,7 @@
 		recitations,
 		texteDeLaJournee
 	} from '#lib/programme/bilan.ts';
+	import { compterLesCoches, decompte, lignesAuRang, recitationsFaites } from '#lib/programme/compte.ts';
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
@@ -101,14 +101,11 @@
 		const k = date;
 		return () => db.faits.where('date').equals(k).toArray();
 	}, [] as Fait[]);
-	const coches = $derived.by(() => {
-		const n: Record<string, number> = {};
-		for (const c of cochesDuJour.v) n[c.elementId] = (n[c.elementId] ?? 0) + 1;
-		return n;
-	});
+	const coches = $derived(compterLesCoches(cochesDuJour.v));
 	const idsPratiques = $derived(new Set(vie.pratiques.map((p) => p.id)));
 	/** Récitations faites d'une ligne (une pratique du plan se suit dans `faits`). */
-	const faites = (l: Ligne) => (idsPratiques.has(l.id) ? (faitsDuJour.v.some((f) => f.pratiqueId === l.id) ? 1 : 0) : (coches[l.id] ?? 0));
+	const idsFaits = $derived(new Set(faitsDuJour.v.map((f) => f.pratiqueId)));
+	const faites = (l: Ligne) => recitationsFaites(l, idsPratiques, idsFaits, coches);
 	const finie = (l: Ligne) => faites(l) >= recitations(l);
 
 	// jour chargé : seules les pratiques du rang choisi et au-dessus (réglage gardé pour ce jour, sur cet appareil)
@@ -157,11 +154,7 @@
 		['pia', 'Sine supererogatoriis', 'laisser les dévotions surérogatoires'],
 		['praecipua', 'Præcipua tantum', 'seulement les dévotions principales']
 	];
-	const rangDe = (l: Ligne): Rang => {
-		const p = vie.pratiques.find((x) => x.id === l.id);
-		return p ? rangPratique(p) : (l.rang ?? 'pia');
-	};
-	const lignes = $derived((jr?.lignes ?? []).filter((l) => garde(rangDe(l), seuil)));
+	const lignes = $derived(lignesAuRang(jr, vie.pratiques, seuil));
 
 	// lectures du jour : une ligne qui les résume (n/N), cochées une à une
 	const etatLectures = $derived(jr ? etatDesLectures(jr, coches, vie.corps) : null);
@@ -174,14 +167,15 @@
 	}
 
 	// avancement : chaque ligne compte pour une, et « Lectures du jour » pour une
-	const total = $derived(lignes.length + (lectures.length ? 1 : 0));
+	const avance = $derived(decompte(lignes, faites, etatLectures));
+	const total = $derived(avance.total);
 	/** Moment où l'on vient de cocher : s'il s'achève, l'or court le long de son filet, une fois ; jamais à la simple ouverture. */
 	let momentTouche = $state<Moment | null>(null);
 	function cocherIci(l: Ligne, fait: number) {
 		momentTouche = l.moment;
 		return cocher(l, date, fait, idsPratiques);
 	}
-	const faits = $derived(lignes.filter(finie).length + (lectures.length && lues === lectures.length ? 1 : 0));
+	const faits = $derived(avance.faits);
 
 	// durées d'après les pages composées
 	const minutes = $derived.by(() => {

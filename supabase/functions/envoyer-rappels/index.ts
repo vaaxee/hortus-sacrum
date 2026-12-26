@@ -3,6 +3,7 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2.45.4";
 import webpush from "npm:web-push@3.6.7";
+import { lireReponse, type Resultat, suite } from "./regles.ts";
 
 const db = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 let secrets: Record<string, string> | null = null;
@@ -22,44 +23,56 @@ Deno.serve(async (req: Request) => {
   const s = await lireSecrets();
   if (req.headers.get("x-cle") !== s.cle_cron) return new Response("interdit", { status: 401 });
 
-  // rappels dus depuis moins de deux heures (au-delà, ils n'ont plus de sens)
+  // rappels dus depuis moins de deux heures (au-delà, ils n'ont plus de sens), pris en charge par cet envoi seul
   const maintenant = new Date();
-  const { data: dus, error } = await db
-    .from("rappels_prevus")
-    .select("id, user_id, appareil, titre, corps, url, quand")
-    .is("envoye_le", null)
-    .lte("quand", maintenant.toISOString())
-    .gte("quand", new Date(maintenant.getTime() - 2 * 3600e3).toISOString())
-    .limit(500);
+  const { data, error } = await db.rpc("prendre_rappels", { p_limite: 500 });
   if (error) return new Response(error.message, { status: 500 });
-  if (!dus?.length) return new Response("rien", { status: 200 });
+  const dus = (data ?? []) as { id: number; user_id: string | null; appareil: string | null; titre: string; corps: string; url: string }[];
+  if (!dus.length) return new Response("rien", { status: 200 });
 
   const users = [...new Set(dus.map((r) => r.user_id).filter(Boolean))];
   const apps = [...new Set(dus.map((r) => r.appareil).filter(Boolean))];
   const abos: any[] = [];
-  if (users.length) abos.push(...((await db.from("abonnements_push").select("id, user_id, appareil, endpoint, p256dh, auth").in("user_id", users)).data ?? []));
-  if (apps.length) abos.push(...((await db.from("abonnements_push").select("id, user_id, appareil, endpoint, p256dh, auth").in("appareil", apps)).data ?? []));
+  for (const [colonne, valeurs] of [["user_id", users], ["appareil", apps]] as const) {
+    if (!valeurs.length) continue;
+    const r = await db.from("abonnements_push").select("id, user_id, appareil, endpoint, p256dh, auth").in(colonne, valeurs);
+    // abonnements illisibles : ne rien conclure, les rappels seront repris dans cinq minutes
+    if (r.error) return new Response(r.error.message, { status: 500 });
+    abos.push(...(r.data ?? []));
+  }
   let envoyes = 0;
-  const morts: string[] = [];
+  let repris = 0;
+  const morts = new Set<string>();
   for (const r of dus) {
-    for (const a of abos.filter((x) => proprio(x) === proprio(r))) {
+    const resultats: Resultat[] = [];
+    for (const a of abos.filter((x) => proprio(x) === proprio(r) && !morts.has(x.id))) {
       try {
         await webpush.sendNotification(
           { endpoint: a.endpoint, keys: { p256dh: a.p256dh, auth: a.auth } },
           JSON.stringify({ titre: r.titre, corps: r.corps, url: r.url, tag: `rappel-${r.id}` }),
-          { TTL: 3600, urgency: "high" },
+          { TTL: 3600, urgency: "high", timeout: 10_000 },
         );
+        resultats.push("envoye");
         envoyes++;
       } catch (e) {
         const code = (e as { statusCode?: number }).statusCode;
-        if (code === 404 || code === 410) morts.push(a.id); // abonnement expiré
-        else console.error("échec d'envoi", code, (e as Error).message);
+        const x = lireReponse(code);
+        resultats.push(x);
+        if (x === "mort") morts.add(a.id);
+        else console.error("échec d'envoi", x, code, (e as Error).message);
       }
     }
+    // noté aussitôt : si la fonction s'interrompt, ce qui est parti ne repart pas
+    const s = suite(resultats);
+    if ("reprendre" in s) repris++;
+    else {
+      const { error } = await db.from("rappels_prevus")
+        .update("envoye" in s ? { envoye_le: new Date().toISOString() } : { echec: s.echec }).eq("id", r.id);
+      if (error) console.error("rappel non noté", r.id, error.message);
+    }
   }
-  await db.from("rappels_prevus").update({ envoye_le: maintenant.toISOString() }).in("id", dus.map((r) => r.id));
-  if (morts.length) await db.from("abonnements_push").delete().in("id", morts);
-  // ménage : rappels envoyés depuis plus de trois jours
+  if (morts.size) await db.from("abonnements_push").delete().in("id", [...morts]);
+  // ménage : rappels de plus de trois jours
   await db.from("rappels_prevus").delete().lt("quand", new Date(maintenant.getTime() - 3 * 864e5).toISOString());
-  return new Response(JSON.stringify({ rappels: dus.length, envoyes }), { headers: { "Content-Type": "application/json" } });
+  return new Response(JSON.stringify({ rappels: dus.length, envoyes, repris }), { headers: { "Content-Type": "application/json" } });
 });

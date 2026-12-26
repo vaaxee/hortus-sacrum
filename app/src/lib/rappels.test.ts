@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 
 vi.mock('./sync.ts', () => ({ supabase: () => ({}) }));
-vi.mock('./db.ts', () => ({ db: {} }));
+vi.mock('./db.ts', () => ({ db: {}, estModifie: () => false }));
 
 const { rappelsDu, REGLAGES_DEFAUT } = await import('./rappels.ts');
 
@@ -43,6 +43,7 @@ const ctx = {
 		}
 	],
 	titres: { 'paroissien:angelus': 'Angélus' },
+	livre: () => undefined,
 	jour: async (d: string) => jours[d] as never
 };
 

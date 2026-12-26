@@ -8,6 +8,7 @@
  */
 import { version } from '$app/env';
 import { assets, immutable } from '$app/manifest';
+import { reabonner, type ChangementAbonnement } from './lib/rappels-sw.ts';
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 const CACHE = `hortus-${version}`;
@@ -108,6 +109,11 @@ sw.addEventListener('push', (e) => {
 			data: { url: m.url ?? '/' }
 		})
 	);
+});
+
+// l'abonnement a expiré ou changé : en prendre un neuf (types absents de TypeScript)
+sw.addEventListener('pushsubscriptionchange' as 'push', (e) => {
+	e.waitUntil(reabonner(sw.registration, e as unknown as ChangementAbonnement).catch((x) => console.error('rappels', x)));
 });
 
 sw.addEventListener('notificationclick', (e) => {

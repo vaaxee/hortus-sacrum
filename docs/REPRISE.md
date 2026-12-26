@@ -88,6 +88,13 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
   veille ou sans aucun geste). `?date=` choisi ne bouge jamais ; seuls s'effacent, au même retour, celui que l'app a posé
   en quittant après minuit une page gardée et celui d'un rappel (`&rappel=1`). Tests : `jour.test.ts`, `e2e/date-du-jour.spec.ts`.
 - Rappels push : Supabase `jlbcpkmysmdehjocqzmb`, `supabase/functions/*`, sans compte (identifiant d'appareil).
+- **Rappels fiables** (26 déc., branche `claude/rappels-fiables`, SPEC § 7) : `suivreRappels` (`rappels.ts`), appelé par
+  `+layout.svelte`, vérifie, réabonne et prépare 30 jours ; état dans `meta` « rappels-etat » (ni synchronisé ni exporté) ; avis et
+  proposition dans `AvisRappels.svelte`, sur Aujourd'hui seulement ; `pushsubscriptionchange` dans `rappels-sw.ts` ; textes dans
+  `rappels-textes.ts` ; compte du soir partagé avec Aujourd'hui (`programme/compte.ts`). Côté serveur, **à déployer dans cet ordre** :
+  1. migration `20261226180000_rappels_fiables.sql` ; 2. fonction `rappels-appareil` ; 3. fonction `envoyer-rappels` (deux fichiers :
+  `index.ts` et `regles.ts`) ; toutes deux sans vérification JWT, comme avant. Avant ce déploiement, l'app neuve marche avec les
+  anciennes fonctions (le soir, elle replanifie tout) ; après, l'ancienne app encore installée marche avec les nouvelles.
 - Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
 - **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
