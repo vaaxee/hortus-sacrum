@@ -9,7 +9,20 @@
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
 	import type { Texte } from '#lib/types.ts';
-	import { abonner, desabonner, ecrireReglages, essai, lireReglages, planifier, type ReglagesRappels } from '#lib/rappels.ts';
+	import {
+		abonner,
+		avisDe,
+		desabonner,
+		ecrireReglages,
+		essai,
+		lireEtat,
+		lireReglages,
+		planifier,
+		reparer,
+		type EtatRappels,
+		type ReglagesRappels
+	} from '#lib/rappels.ts';
+	import { longue } from '#lib/rappels-textes.ts';
 
 	const corbeille = vivant(async () => (await db.textes.toArray()).filter((t) => t.supprimeLe), [] as Texte[]);
 	const compte = vivant(async () => ({ textes: await db.textes.count(), versions: await db.versions.count() }), {
@@ -48,12 +61,15 @@
 	lireReglages().then((r) => (reglages = r));
 	const iphoneSansInstall =
 		typeof navigator !== 'undefined' && /iPhone|iPad/.test(navigator.userAgent) && !window.matchMedia('(display-mode: standalone)').matches;
+	const etatRappels = vivant(lireEtat, {} as EtatRappels);
+	const avis = $derived(reglages?.actif && typeof Notification !== 'undefined' ? avisDe($etatRappels, Notification.permission) : null);
 	async function sauverRappels() {
 		if (!reglages) return;
 		await ecrireReglages($state.snapshot(reglages));
+		messageRappels = '';
+		if (!reglages.actif) return;
 		try {
-			const n = await planifier();
-			messageRappels = reglages.actif ? `${n} rappels préparés pour les 14 jours qui viennent.` : '';
+			await planifier();
 		} catch (e) {
 			messageRappels = `Les rappels n’ont pas pu être préparés : ${(e as Error).message}`;
 		}
@@ -69,6 +85,9 @@
 		}
 		reglages.actif = oui;
 		await sauverRappels();
+	}
+	async function repare() {
+		if (avis) messageRappels = (await reparer(avis.action)) ?? '';
 	}
 	async function essayer() {
 		const err = await essai();
@@ -183,7 +202,7 @@
 		{#if reglages}
 			<p class="petit">
 				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans « Liste du jour
-				»). Les rappels arrivent même app fermée ; ils sont préparés pour les 14 jours qui viennent, à chaque ouverture de l’app.
+				»). Les rappels arrivent même app fermée ; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
 			</p>
 			{#if iphoneSansInstall}
 				<p class="epreuve">
@@ -196,6 +215,18 @@
 				cet appareil</label
 			>
 			{#if reglages.actif}
+				<div role="status" class="etat-rappels">
+					{#if avis}
+						<p class="epreuve">{avis.texte}</p>
+						{#if avis.action}
+							<div class="rangee">
+								<button onclick={repare}>{avis.action === 'reactiver' ? 'Réactiver' : 'Réessayer'}</button>
+							</div>
+						{/if}
+					{:else if $etatRappels.jusquau}
+						<p>Rappels actifs, préparés jusqu’au {longue($etatRappels.jusquau)}.</p>
+					{/if}
+				</div>
 				<div class="rangee heures">
 					<label><span>Matin</span><input type="time" bind:value={reglages.matin} onchange={sauverRappels} /></label>
 					<label><span>Soir</span><input type="time" bind:value={reglages.soir} onchange={sauverRappels} /></label>

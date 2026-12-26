@@ -171,6 +171,8 @@ export async function exporter(): Promise<Sauvegarde> {
 	const tables: Record<string, unknown[]> = {};
 	for (const nom of [...TABLES, 'programme', 'examens', 'versions', 'coches', 'faits', 'meta'] as const) {
 		tables[nom] = await (db[nom] as Table).toArray();
+		// l'identifiant de l'appareil et son abonnement aux rappels ne valent que pour lui
+		if (nom === 'meta') tables[nom] = (tables[nom] as { cle: string }[]).filter((m) => m.cle !== 'appareil' && m.cle !== 'rappels-etat');
 	}
 	return { format: 'hebdomada', version: 1, date: maintenant(), tables };
 }

@@ -30,7 +30,12 @@ Deno.serve(async (req: Request) => {
         { endpoint: court(a.endpoint, 1000), p256dh: court(a.keys.p256dh, 200), auth: court(a.keys.auth, 100), appareil, user_id: null },
         { onConflict: "endpoint" },
       );
-      return error ? rep({ erreur: error.message }, 500) : rep({ ok: true });
+      if (error) return rep({ erreur: error.message }, 500);
+      // l'abonnement que celui-ci remplace sur cet appareil : le garder doublerait les rappels
+      if (typeof m.ancien === "string" && m.ancien !== a.endpoint) {
+        await db.from("abonnements_push").delete().eq("appareil", appareil).eq("endpoint", m.ancien);
+      }
+      return rep({ ok: true });
     }
     case "desabonner": {
       await db.from("abonnements_push").delete().eq("appareil", appareil);
@@ -39,16 +44,25 @@ Deno.serve(async (req: Request) => {
     }
     case "planifier": {
       const liste = Array.isArray(m.rappels) ? m.rappels.slice(0, 1000) : [];
-      const maintenant = new Date().toISOString();
-      await db.from("rappels_prevus").delete().eq("appareil", appareil).is("envoye_le", null).gte("quand", maintenant);
       const lignes = liste
         .filter((r: any) => !Number.isNaN(Date.parse(r.quand)))
-        .map((r: any) => ({ appareil, quand: new Date(r.quand).toISOString(), titre: court(r.titre, 120), corps: court(r.corps, 400), url: court(r.url, 300) || "/" }));
-      for (let i = 0; i < lignes.length; i += 300) {
-        const { error } = await db.from("rappels_prevus").insert(lignes.slice(i, i + 300));
-        if (error) return rep({ erreur: error.message }, 500);
-      }
-      return rep({ ok: true, rappels: lignes.length });
+        .map((r: any) => ({ quand: new Date(r.quand).toISOString(), titre: court(r.titre, 120), corps: court(r.corps, 400), url: court(r.url, 300) || "/", genre: r.genre === "soir" ? "soir" : null }));
+      // une seule transaction : en cas d'échec, les rappels d'avant restent en place
+      const depuis = Number.isNaN(Date.parse(m.depuis)) ? new Date() : new Date(m.depuis);
+      const { data, error } = await db.rpc("remplacer_rappels", { p_appareil: appareil, p_depuis: depuis.toISOString(), p_rappels: lignes });
+      if (error) return rep({ erreur: error.message }, 500);
+      // abonnement effacé (expiré chez Apple ou Google) : l'app en reprendra un
+      const { count, error: e2 } = await db.from("abonnements_push").select("id", { count: "exact", head: true }).eq("appareil", appareil);
+      return rep({ ok: true, rappels: data, ...(e2 ? {} : { abonne: (count ?? 0) > 0 }) });
+    }
+    // ce qui reste ce soir : seul le texte du rappel du soir change, s'il n'est pas déjà parti
+    case "soir": {
+      if (Number.isNaN(Date.parse(m.quand))) return rep({ erreur: "quand" }, 400);
+      const { data, error } = await db.from("rappels_prevus")
+        .update({ titre: court(m.titre, 120), corps: court(m.corps, 400) })
+        .eq("appareil", appareil).eq("genre", "soir").eq("quand", new Date(m.quand).toISOString())
+        .is("envoye_le", null).is("pris_le", null).select("id");
+      return error ? rep({ erreur: error.message }, 500) : rep({ ok: true, modifies: data.length });
     }
     case "essai": {
       const { error } = await db.from("rappels_prevus").insert({

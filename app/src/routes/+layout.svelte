@@ -16,7 +16,8 @@
 	import { aNavigue, rechargee } from '#lib/reprise.ts';
 	import { amorcer } from '#lib/seed.ts';
 	import { initialiserCompte } from '#lib/sync.ts';
-	import { lireReglages, planifier } from '#lib/rappels.ts';
+	import AvisRappels from '#lib/AvisRappels.svelte';
+	import { suivreRappels } from '#lib/rappels.ts';
 
 	let { children } = $props();
 	let pret = $state(false);
@@ -64,13 +65,9 @@
 	});
 	onNavigate(deployer);
 	onMount(() => jourCourant.suivre());
-	// rappels : les 14 prochains jours, replanifiés à l'ouverture et à chaque jour nouveau (en arrière-plan)
+	// rappels : vérifiés, réparés et préparés à l'ouverture, à chaque retour et à chaque jour nouveau (en arrière-plan)
 	$effect(() => {
-		void jourCourant.date;
-		if (!pret) return;
-		lireReglages()
-			.then((r) => (r.actif ? planifier() : 0))
-			.catch((e) => console.error('rappels', e));
+		if (pret) return suivreRappels(jourCourant.date);
 	});
 
 	onMount(async () => {
@@ -136,6 +133,7 @@
 					Une nouvelle version de l’app est prête. <button class="brut" onclick={() => location.reload()}>Recharger</button>
 				</p>
 			{/if}
+			{#if pret && page.url.pathname === '/'}<AvisRappels />{/if}
 			{#if pret}{@render children()}{/if}
 		</div>
 	</div>

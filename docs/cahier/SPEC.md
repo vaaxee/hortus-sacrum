@@ -154,6 +154,19 @@ Chaque élément peut être activé ou désactivé, déplacé, et réglé par jo
 - **Heures fixes par dévotion** : Angélus ; 15 h le vendredi ; heure de garde (Garde d’honneur) ; prière pour les agonisants trois fois par jour.
 - Tout est désactivable un par un.
 
+Décisions de l’utilisateur du 26 déc. 2026 (« Plus jamais de panne », « Plus beaux textes », « Soir personnalisé » ; le nombre de
+rappels ne change pas, 5 à 7 par jour ; « Choisir plus finement » non retenu) :
+
+- **Plus jamais de panne** : à chaque ouverture et à chaque retour, l’app vérifie la permission et l’abonnement, et se réabonne seule
+  si elle le peut. Ce qu’elle ne peut réparer (permission retirée, abonnement refusé, serveur injoignable depuis deux jours) donne un
+  avis discret sur Aujourd’hui, avec le geste exact ; jamais pendant une prière, et on peut l’écarter. Trente jours sont préparés ; le
+  dernier, un rappel invite à rouvrir l’app. Un envoi qui échoue en passant est réessayé pendant deux heures. Sur une app neuve ou
+  réinstallée, les rappels sont proposés une seule fois.
+- **Textes** : le corps donne les premiers mots exacts de la prière livrée, coupés à une limite naturelle ; jamais le titre répété.
+  Les mots d’un texte personnel ou modifié ne partent pas au serveur. Au temps pascal, l’Angélus porte le nom du Regina cæli.
+- **Soir** : « Il reste 3 dévotions. » : le nombre seul part au serveur, jamais les noms. Il suit les coches, en un envoi groupé. Si
+  l’app n’a pas été ouverte ce jour-là, le rappel garde la formule générale. Cette règle remplace « reste à faire : … » ci-dessus.
+
 ## 8. Modèle de données (indicatif)
 
 - `jour_liturgique` : date, office, rang, couleur, commémoraisons, introït, station, jeûne, références DO.
