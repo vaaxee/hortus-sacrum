@@ -305,6 +305,12 @@ dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordo
     **Un dessin propre au grec : fait (25 déc., branche `claude/dessin-grec`)** : parti C, « le manuscrit ». Tapis de fleurs à la couleur
     du jour, portique en Π en tête des pages, case en losange, Caudex pour les titres. Tout est dans `grecque.css` ; la direction latine ne
     change pas : `docs/conception/DESSIN_GREC_2026-12-25.md`.
+    **Les bréviaires, une œuvre par heure : fait (26 déc., branche `claude/breviaires-illustres`)** : les Heures de la Vierge à l'Officium
+    parvum, la Passion au Petit bréviaire du Sacré-Cœur, la fête ou le temps au Bréviaire romain, au téléphone comme au bureau ; 16 feuillets
+    et miniatures de plus. Un office inséré dans une pratique garde l'œuvre de sa page : `docs/conception/ILLUSTRATIONS_2026-12-24.md` › Bréviaires.
+    **Toutes les pages de Lecture, une œuvre : fait (26 déc., branche `claude/lectures-illustrees`)** : la scène du passage lu ou l'auteur
+    sacré, saint Thomas ou Dieu à la Somme, la fête ou le temps dans les recueils, David pénitent à l'examen ; soixante œuvres de plus.
+    Même document › Lectures.
     **Des fonds d'or pour le grec : fait (26 déc., branche `claude/oeuvres-grec`)** : 121 œuvres de plus, montrées en grec
     seulement ; un fond d'or 348 jours sur 364, 158 œuvres différentes. Même document, « Fonds d'or ».
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les

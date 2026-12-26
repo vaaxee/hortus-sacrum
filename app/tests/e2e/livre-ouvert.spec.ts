@@ -235,7 +235,7 @@ test('téléphone et ordinateur : sans appariement sûr, le latin entier puis le
 	expect(la).toBeLessThan(fr);
 });
 
-test('au téléphone, une seule colonne, et l’œuvre de l’office n’y est pas chargée', async ({ page }, info) => {
+test('au téléphone, une seule colonne', async ({ page }, info) => {
 	test.skip(info.project.name !== 'telephone', 'téléphone');
 	for (const url of LIVRES) {
 		await ouvrir(page, url);
@@ -243,8 +243,6 @@ test('au téléphone, une seule colonne, et l’œuvre de l’office n’y est p
 		expect(m.g.bas, url).toBeLessThanOrEqual(m.d.haut + 1);
 		expect(m.debord, url).toBeLessThanOrEqual(0);
 	}
-	await ouvrir(page, LIVRES[3]);
-	await expect(page.locator('.au-livre')).toBeHidden();
 });
 
 test('le Bréviaire romain avec les psaumes en français : le latin à gauche, le français à droite', async ({ page }) => {

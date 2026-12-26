@@ -20,7 +20,8 @@
 		coches,
 		maintenant,
 		rendu = rendre,
-		langue
+		langue,
+		heureVue = $bindable()
 	}: {
 		corps: string;
 		heures: Heure[];
@@ -34,6 +35,8 @@
 		rendu?: (texte: string) => string;
 		/** Langue de l'office entier (« la »), pour la lecture à voix haute et la coupure des mots. */
 		langue?: string;
+		/** L'heure affichée, pour la page qui montre son œuvre. */
+		heureVue?: string;
 	} = $props();
 
 	// après un rechargement (mise à jour de l'app), l'heure qu'on lisait
@@ -53,6 +56,7 @@
 	const heure = $derived(heures.find((h) => h.cle === choisie) ?? heureCourante(heures, instant) ?? heures[0]);
 	$effect(() => {
 		if (heure) garderChoix(cleGardee, heure.cle);
+		heureVue = heure?.cle;
 	});
 	const dite = (h: Heure) => (coches[cocheDeLHeure(ligne, h.cle)] ?? 0) > 0;
 	async function basculer(h: Heure) {
