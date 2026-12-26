@@ -21,6 +21,16 @@
 
 Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.app (≈ 30 s ; Vercel : racine `app`, `npm run build`, dont le prebuild lance `scripts/seed.mjs` qui copie `data/` vers `app/static/data`). `deployer.ps1` ne sert plus. Avant de pousser : `npm run check` et `npm run build` dans `app/`.
 
+**Passage d'une version à l'autre** (26 déc., branche `claude/version-a-jour` ; `app/src/lib/mise-a-jour.ts`,
+`app/src/service-worker.ts`). Cause mesurée des nouveautés invisibles : une app laissée ouverte et reprise n'était jamais
+rechargée (la nouvelle version s'installait derrière, seul un bandeau en haut de page le disait), et chaque version retéléchargeait
+34 Mo, 295 fichiers, d'un seul tenant : app quittée avant la fin, tout était à refaire. Désormais :
+- la page prend la nouvelle version au premier lien touché, ou au retour dans l'app sur Aujourd'hui, Lecture, Prières, Dévotions et
+  Calendrier ; jamais d'elle-même sur une prière, une lecture ou une saisie, et une seule tentative par version (pas de boucle) ;
+- l'installation reprend ce qui n'a pas changé (nom à empreinte, ETag) et continue où elle a été coupée ;
+- `vercel.json` (deux copies, `app/` et `app/static/`) : un fichier de l'app disparu donne 404, non plus la page d'accueil.
+Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée, prière en cours, note en cours de saisie).
+
 ## Architecture en bref
 
 - SvelteKit (Svelte 5 runes, adapter-static) dans `app/`, Dexie local-first, imports `#lib/*`.
