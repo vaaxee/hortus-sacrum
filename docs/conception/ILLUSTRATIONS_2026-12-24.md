@@ -110,7 +110,7 @@ déjà ; aucun mot n'est changé, et une heure qui n'a pas une partie n'a pas so
 |---|---|---|---|
 | Hymne | la fête, sinon le temps, les clercs au chœur, les anges musiciens | anges musiciens, chœur, la Vierge | anges musiciens, chœur, l'Eucharistie |
 | Psaumes | l'image propre du premier psaume qui en a une (1, 26, 38, 80, 97, 109, pénitence), sinon David | de même | (pas de psaumes) |
-| Leçons, capitule | Matines : le saint ou la fête ; ailleurs, la scène ou l'auteur du passage | la scène ou l'auteur du passage | |
+| Leçons, capitule | le saint ou la fête, sinon la scène ou l'auteur du passage | la scène ou l'auteur du passage | |
 | Cantique | Benedictus : Zacharie, naissance de saint Jean-Baptiste ; Magnificat : Visitation ; Nunc dimittis : Présentation | de même | |
 | Oraison | le Christ en majesté, la Sainte Face | la Vierge | le Sacré-Cœur, le Précieux Sang, la Sainte Face |
 

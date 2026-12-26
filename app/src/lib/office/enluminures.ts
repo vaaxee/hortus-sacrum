@@ -97,7 +97,6 @@ export function referenceLatine(texte: string): string | undefined {
 export function sujetsDeLaPartie(
 	d: DonneesIllustrations,
 	breviaire: Breviaire,
-	heure: string,
 	partie: Partie,
 	texte: string,
 	j: JourIllustre
@@ -117,8 +116,9 @@ export function sujetsDeLaPartie(
 		const r = ref ? lireRef(ref) : undefined;
 		const secours = r && Object.entries(e.lecons.livres).find(([l]) => l.split(', ').includes(r.livre))?.[1];
 		const passage = [...(r ? sujetsDuPassage(d, r) : []), ...(secours ? [secours] : [])];
-		// à Matines, le saint ou la fête, que l'office raconte ; aux autres heures, l'auteur sacré du capitule
-		return [...(heure === 'matines' ? [...fete, ...passage] : [...passage, ...fete]), e.lecons.defaut];
+		// le saint ou la fête, puis le passage lu ; un prophète ou un sage seulement quand rien d'autre ne convient
+		const propres = [...fete, ...passage].filter((s) => s.length);
+		return propres.length ? propres : [e.lecons.defaut];
 	}
 	if (partie === 'hymne' && breviaire === 'romain') return [...fete, [...sujetsDuTemps(d, j), ...e.hymne.romain]];
 	return [e[partie][breviaire]];
@@ -142,7 +142,7 @@ export function enluminuresDuJour(
 ): Record<string, Enluminure> {
 	const ouvertures = heures.map((h) => oeuvreDeLHeure(d, breviaire, h.cle, j));
 	const interdites = [oeuvresDuJour(d, j)[0]];
-	const prises = new Set(ouvertures);
+	const prises = new Map(ouvertures.map((o) => [o, 1]));
 	return Object.fromEntries(
 		heures.map((h, i) => {
 			const ici = new Set([...interdites, ouvertures[i]]);
@@ -151,14 +151,17 @@ export function enluminuresDuJour(
 			morceaux.forEach((m, k) => {
 				if (!m.partie) return;
 				const texte = m.partie === 'lecons' ? m.texte + '\n\n' + (morceaux[k + 1]?.texte ?? '') : m.texte;
-				const listes = sujetsDeLaPartie(d, breviaire, h.cle, m.partie, texte, j).map((s) =>
+				const listes = sujetsDeLaPartie(d, breviaire, m.partie, texte, j).map((s) =>
 					aTourDeRole(d, s, j.date, PAS).filter((o) => !ici.has(o))
 				);
-				const o = listes.flatMap((l) => l.find((x) => !prises.has(x)) ?? [])[0] ?? listes.flat()[0];
+				if (!listes.some((l) => l.length)) listes.push(aTourDeRole(d, d.enluminures.lecons.defaut, j.date, PAS).filter((o) => !ici.has(o)));
+				// la moins vue de la journée ; à égalité, la mieux placée
+				const vues = (o: Oeuvre) => prises.get(o) ?? 0;
+				const o = listes.flat().reduce<Oeuvre | null>((a, b) => (a && vues(a) <= vues(b) ? a : b), null);
 				if (!o) return;
 				parties[m.partie] = o;
 				ici.add(o);
-				prises.add(o);
+				prises.set(o, vues(o) + 1);
 			});
 			return [h.cle, { ouverture: ouvertures[i], parties }];
 		})

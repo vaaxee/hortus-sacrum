@@ -108,6 +108,7 @@
 			<div class="lecture" class:enluminee={!!enluminure} lang={langue}>
 				{#each morceaux as m, i (`${heure.cle}:${i}`)}
 					{#if oeuvreDe(m.partie)}
+						<div class="rupture"></div>
 						<div class="miniature {m.partie} {cote(i)}" lang="fr">
 							<Illustration oeuvre={oeuvreDe(m.partie)} taille="100%" legende={false} enluminure />
 						</div>
@@ -233,7 +234,8 @@
 	.enluminee > :global(:is(h3, h4)) {
 		clear: both;
 	}
-	.miniature {
+	/* texte et miniature commencent ensemble, sous la miniature d'avant */
+	.rupture {
 		clear: both;
 	}
 	.miniature.droite {

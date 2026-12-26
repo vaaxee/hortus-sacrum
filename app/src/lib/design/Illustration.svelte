@@ -64,7 +64,7 @@
 
 {#if oeuvre && manque !== oeuvre.id}
 	{@const remplit = pleine && !oeuvre.niche}
-	{@const entiere = enluminure && (!!oeuvre.detourage || oeuvre.l > oeuvre.h * 0.8)}
+	{@const entiere = enluminure && (!!oeuvre.detourage || oeuvre.titre.startsWith('Initiale') || oeuvre.l > oeuvre.h * 0.8)}
 	{@const large = !remplit && !enluminure && oeuvre.l > oeuvre.h * 1.15}
 	<figure
 		class="illustration"
