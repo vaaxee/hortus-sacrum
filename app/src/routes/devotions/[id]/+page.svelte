@@ -161,7 +161,7 @@
 				<h1>{p.titre}</h1>
 				<Ornement nom="fleuron" />
 			</div>
-			<Ouverture oeuvre={vue.oeuvre} sans={vue.sans}>
+			<Ouverture oeuvre={vue.oeuvre} sans={vue.sans} grande>
 				<p class="rangee"><Badge objet={p} /></p>
 				<p class="regle"><span class="pc rub">{TYPES[p.type]}</span><br /><em>{regleEnClair(p.regle)}</em></p>
 				{#if p.notes}<p class="notes">{p.notes}</p>{/if}
@@ -299,14 +299,14 @@
 	.tete-page :global(.trait-fleuron) {
 		max-width: 16rem;
 	}
-	/* au livre ouvert, sous le titre, au milieu de la page de gauche */
-	@media screen and (min-width: 1000px) and (min-height: 560px) {
-		:global(:root:not([data-eglise])) .livre :global(.a-cote) {
-			text-align: center;
-		}
-		:global(:root:not([data-eglise])) .livre :global(.a-cote .rangee) {
-			justify-content: center;
-		}
+	.page-gauche :global(.a-cote) {
+		text-align: center;
+	}
+	.page-gauche .rangee {
+		justify-content: center;
+	}
+	.page-gauche .notes {
+		margin-inline: auto;
 	}
 	.regle {
 		font-size: 1.0625rem;

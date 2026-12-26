@@ -145,9 +145,13 @@ Jamais l'œuvre d'Aujourd'hui ; latin en regard : une seule colonne, l'œuvre re
 ## Prières (26 déc.)
 
 Demande du 26 déc. : « quand j'ouvre une prière, pam, illustration ». Chaque prière ouverte (`prieres/[id]`) et chaque fiche de
-dévotion (`devotions/[id]`) montre une œuvre de son sujet, avec le composant `Ouverture` des Lectures : à côté de l'en-tête au
-téléphone, sur la page de gauche du livre ouvert à l'ordinateur ; latin en regard : petite, en tête. Un « usage » de plus de 200 signes
-(345 prières, souvent des notes sur l'édition) se déplie : la prière commence dans l'écran.
+dévotion (`devotions/[id]`) montre une œuvre de son sujet (`Ouverture`, prop `grande`).
+
+Taille choisie par l'utilisateur le même jour : **grande**, comme à l'ouverture des bréviaires (`.ouvre`, app.css, commun aux deux). Au
+téléphone : le titre, l'œuvre sur les deux tiers de la largeur (sous l'arche ; en grec, dans le tapis de fleurs) et son crédit, puis la
+source, l'usage, l'indulgence et la prière. La place est gardée avant que l'œuvre n'arrive. Un titre de plus de 60 signes est plus petit
+au téléphone, et un « usage » de plus de 200 signes (345 prières, souvent des notes sur l'édition) se déplie. À l'ordinateur : la page
+de gauche du livre ouvert ; avec le latin en regard, l'œuvre (15 rem) à gauche de la source et de l'indulgence.
 
 `sujetsDeLaPriere()` lit la section `prieres` d'`illustrations.json` ; la première table qui répond l'emporte :
 

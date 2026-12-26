@@ -172,8 +172,10 @@
 			<a class="retour interface" href="/prieres"><Icone nom="retour" taille={16} /> {texte.v.partie || 'Prières'}</a>
 
 			<header class="portique">
-				<h1>{t.titre}</h1>
-				<Ouverture oeuvre={vue.oeuvre} sans={vue.sans} livre={!enRegard}>
+				<h1 class:long={t.titre.length > 60}>{t.titre}</h1>
+			</header>
+			<div class="tete" class:avec={!vue.sans}>
+				<Ouverture oeuvre={vue.oeuvre} sans={vue.sans} livre={!enRegard} grande>
 					<p class="marques">
 						<span class="cartouche {ORIGINE[t.origine][0]}">{etiquetteSource(t)}</span>
 						{#if estModifie(t)}<span class="cartouche personnel">modifié</span>{/if}
@@ -214,7 +216,7 @@
 					<aside class="indulgence-jour"><p class="detail">{sansCompte}</p></aside>
 				{/if}
 				<Ornement nom="fleuron" />
-			</header>
+			</div>
 		</div>
 
 		<div class="page-droite">
@@ -326,15 +328,20 @@
 		min-height: 44px;
 	}
 	header {
+		margin: var(--hs-e4) auto var(--hs-e4);
+		max-width: var(--hs-mesure);
+		text-align: center;
+	}
+	.tete {
 		text-align: center;
 		display: grid;
 		grid-template-columns: minmax(0, 1fr);
 		justify-items: center;
 		gap: var(--hs-e3);
-		margin: var(--hs-e4) auto var(--hs-e5);
+		margin: 0 auto var(--hs-e5);
 		max-width: var(--hs-mesure);
 	}
-	header p {
+	.tete p {
 		margin: 0;
 	}
 	h1 {
@@ -364,13 +371,10 @@
 	.marques {
 		display: flex;
 		flex-wrap: wrap;
+		justify-content: center;
 		gap: 8px;
 	}
-	/* à côté de l'œuvre, au fer à gauche ; au livre ouvert, au milieu de la page de gauche */
-	header :global(.ouverture:not(.sans)) {
-		text-align: left;
-	}
-	header :global(.a-cote) {
+	.tete :global(.a-cote) {
 		display: grid;
 		grid-template-columns: minmax(0, 1fr);
 		gap: var(--hs-e2);
@@ -379,7 +383,7 @@
 	.marques .cartouche {
 		white-space: normal;
 	}
-	header :global(.trait-fleuron) {
+	.tete :global(.trait-fleuron) {
 		margin-top: var(--hs-e3);
 		max-width: 18rem;
 	}
@@ -518,6 +522,13 @@
 		margin-top: var(--hs-e6);
 	}
 
+	/* un très long titre, plus petit au téléphone : l'œuvre reste dans l'écran */
+	@media (max-width: 639px) {
+		h1.long,
+		:global(:root[data-da='grecque'] .hs) .portique h1.long {
+			font-size: 1.25rem;
+		}
+	}
 	@media (min-width: 640px) {
 		h1 {
 			font-size: var(--hs-t4);
@@ -572,17 +583,36 @@
 	}
 	/* le livre ouvert (app.css) : la marge passe sous le texte ; `.regard`, une colonne par page */
 	@media screen and (min-width: 1000px) and (min-height: 560px) {
-		:global(:root:not([data-eglise])) .livre header :global(.ouverture) {
-			justify-self: stretch;
-			text-align: center;
-		}
-		:global(:root:not([data-eglise])) .livre .marques {
-			justify-content: center;
-		}
 		:global(:root:not([data-eglise])) .livre .marge {
 			padding-top: 0;
 		}
 		:global(:root:not([data-eglise])) .regard {
+			/* l'œuvre à gauche, avec son crédit ; à sa droite, la source, l'usage et l'indulgence */
+			.tete.avec {
+				grid-template-columns: 15rem minmax(0, 1fr);
+				grid-template-rows: repeat(3, auto) 1fr;
+				column-gap: var(--hs-e6);
+				max-width: 52rem;
+			}
+			.tete.avec > :global(*) {
+				grid-column: 2;
+			}
+			.tete.avec > :global(.en-grand) {
+				display: contents;
+			}
+			.tete.avec :global(.ouvre) {
+				grid-area: 1 / 1 / 5 / 2;
+				width: 100%;
+				margin-bottom: 0;
+			}
+			.tete.avec :global(.a-cote) {
+				grid-column: 2;
+				align-self: end;
+				margin: 0;
+			}
+			.tete.avec > :global(.trait-fleuron) {
+				grid-column: 1 / -1;
+			}
 			.page {
 				display: block;
 				max-width: none;

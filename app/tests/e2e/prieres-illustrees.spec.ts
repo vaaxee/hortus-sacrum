@@ -1,4 +1,4 @@
-// Chaque prière ouverte montre une œuvre ancienne de son sujet, à côté de l'en-tête : la prière reste dans l'écran.
+// Chaque prière ouverte montre une œuvre ancienne de son sujet, en grand au téléphone comme à l'ouverture des bréviaires, sur la page de gauche au livre ouvert.
 // Ne vérifie aucun texte religieux.
 import { expect, test, type Page } from '@playwright/test';
 
@@ -7,7 +7,7 @@ const image = (page: Page) => page.locator('main .illustration img');
 
 test.beforeEach(({ page }) => page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1')));
 
-test('une seule œuvre, créditée, visible dès l’ouverture, et la prière commence dans l’écran', async ({ page }) => {
+test('une seule œuvre, créditée, visible dès l’ouverture, et la prière suit de près', async ({ page }) => {
 	const erreurs: string[] = [];
 	page.on('pageerror', (e) => erreurs.push(e.message));
 	for (const [id, oeuvre] of [
@@ -21,13 +21,18 @@ test('une seule œuvre, créditée, visible dès l’ouverture, et la prière co
 		await expect(image(page)).toHaveAttribute('src', oeuvre);
 		await expect.poll(() => image(page).evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
 		await expect(page.locator('main .illustration figcaption a')).toBeVisible();
-		const h = page.viewportSize()!.height;
-		expect((await image(page).boundingBox())!.y, id).toBeLessThan(h * 0.6);
-		expect((await page.locator('article.texte').boundingBox())!.y, id).toBeLessThan(h);
+		const { width: l, height: h } = page.viewportSize()!;
+		const boite = (await image(page).boundingBox())!;
+		if (l < 1000) {
+			// au téléphone : grande, entière dans l'écran, juste sous le titre ; la prière à moins d'un écran et demi
+			expect(boite.width, id).toBeGreaterThan(l * 0.6);
+			expect(boite.y + boite.height, id).toBeLessThan(h);
+		} else expect(boite.y, id).toBeLessThan(h * 0.6);
+		expect((await page.locator('article.texte').boundingBox())!.y, id).toBeLessThan(l < 1000 ? h * 1.5 : h);
 		expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
 		// l'ouvrage nommé à côté de l'œuvre reste dans l'en-tête, même long
-		const cartouche = (await page.locator('main header .cartouche').first().boundingBox())!;
-		const tete = (await page.locator('main header').first().boundingBox())!;
+		const cartouche = (await page.locator('main .marques .cartouche').first().boundingBox())!;
+		const tete = (await page.locator('main .tete').boundingBox())!;
 		expect(cartouche.x + cartouche.width, id).toBeLessThanOrEqual(tete.x + tete.width + 1);
 	}
 	// les notes d'un long usage se déplient
@@ -54,6 +59,20 @@ test('la même au retour ; sans œuvre à la modification, au mode église et à
 	await page.getByRole('button', { name: 'Modifier' }).click();
 	await expect(page.getByRole('button', { name: 'Enregistrer' })).toBeVisible();
 	await expect(image(page)).toHaveCount(0);
+});
+
+test('la place de l’œuvre et de son crédit est gardée : rien ne bouge quand elle arrive', async ({ page }) => {
+	await page.addInitScript(() => {
+		const w = window as unknown as { deplacements: number[] };
+		w.deplacements = [];
+		new PerformanceObserver((l) => {
+			for (const e of l.getEntries()) w.deplacements.push((e as unknown as { value: number }).value);
+		}).observe({ type: 'layout-shift', buffered: true });
+	});
+	await page.goto(page_('jardin:magnificat'));
+	await expect.poll(() => image(page).evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
+	const d = await page.evaluate(() => (window as unknown as { deplacements: number[] }).deplacements);
+	expect(d.reduce((a, b) => a + b, 0)).toBeLessThan(0.05);
 });
 
 test('la fiche d’une dévotion a son œuvre', async ({ page }) => {
