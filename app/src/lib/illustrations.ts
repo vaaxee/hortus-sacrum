@@ -29,6 +29,8 @@ export interface Oeuvre {
 	grand: [number, number];
 	/** Teinte moyenne : le fond de la niche pendant le chargement. */
 	fond: string;
+	/** Fond de la photographie rendu transparent autour d'un panneau rond, cintré ou à pignon (réglages de construire.py). */
+	detourage?: { depuis: string[]; seuil: number; bord?: boolean; lisere?: number };
 	/** Point à garder au milieu quand l'image est recadrée, en % de la largeur et de la hauteur (sinon CENTRE). */
 	centre?: [number, number];
 	/** Trop haute, trop large ou ronde : l'arche lui couperait une croix ou une tête ; elle garde sa niche. */
@@ -117,6 +119,8 @@ export function selonDirection(d: DonneesIllustrations, direction: Direction): D
 export const fichier = (o: Oeuvre) => `/illustrations/${o.id}.webp`;
 /** Le même, en grand : chargé seulement là où l'image est montrée en grand (hors du téléchargement d'avance). */
 export const fichierGrand = (o: Oeuvre) => `/oeuvres/${o.id}.webp`;
+/** Derrière l'image : sa teinte pendant le chargement ; rien pour une œuvre détourée, dont les coins prennent la couleur du cadre. */
+export const derriere = (o: Oeuvre) => (o.detourage ? 'transparent' : o.fond);
 export const srcset = (o: Oeuvre) => (o.grand[0] > o.l ? `${fichier(o)} ${o.l}w, ${fichierGrand(o)} ${o.grand[0]}w` : undefined);
 const CENTRE = [50, 30];
 /** Cadrage d'une image qui remplit son cadre, en `object-position`. */

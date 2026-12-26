@@ -23,6 +23,7 @@
 	import Illustration from '#lib/design/Illustration.svelte';
 	import {
 		cadrage,
+		derriere,
 		chargerIllustrations,
 		fichier,
 		illustrationDeLEcran,
@@ -440,7 +441,7 @@
 							width="48"
 							height="62"
 							style:object-position={o ? cadrage(o) : null}
-							style:background={o?.fond}
+							style:background={o ? derriere(o) : null}
 						/>
 						<span>{nom}</span>
 					</button>

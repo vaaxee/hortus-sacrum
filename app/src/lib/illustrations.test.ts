@@ -56,6 +56,14 @@ describe('œuvres', () => {
 			for (const x of o.centre ?? []) expect(x >= 0 && x <= 100, o.id).toBe(true);
 		}
 	});
+	it('œuvre détourée : ses deux fichiers ont des points transparents ; aucune autre', () => {
+		for (const o of toutes)
+			for (const dossier of [fichiers, grands]) {
+				const b = readFileSync(join(dossier, `${o.id}.webp`));
+				const transparent = b.toString('latin1', 12, 16) === 'VP8X' && (b[20] & 0x10) > 0;
+				expect(transparent, `${dossier} ${o.id}`).toBe(!!o.detourage);
+			}
+	});
 	it('le cadrage est un point de l’image ; une œuvre très large garde sa niche dans l’arche', () => {
 		for (const o of toutes) {
 			for (const x of o.centre ?? []) expect(x >= 0 && x <= 100, o.id).toBe(true);
@@ -278,9 +286,9 @@ describe('lectures', () => {
 		expect(mauvais).toEqual([]);
 	});
 	it('la Somme : saint Thomas, et Dieu dans les questions sur Dieu', () => {
-		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 1), ordinaire)?.id).toBe('thomas-aquin-daddi');
+		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 1), ordinaire)?.id).toBe('thomas-aquin-daddi-2');
 		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 3), ordinaire, 'doctrine', 3)?.sujets).toContain('majeste');
-		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 90), ordinaire)?.id).toBe('thomas-aquin-daddi');
+		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 90), ordinaire)?.id).toBe('thomas-aquin-daddi-2');
 	});
 	it('une entrée de recueil montre sa fête, son temps ou son mystère', () => {
 		for (const [r, cle, sujet] of [
@@ -354,7 +362,7 @@ describe('direction grecque', () => {
 			expect(new Set(ecrans.map((e) => illustrationDeLEcran(grec, e, j))).size, j.date).toBe(n);
 		}
 		const andre = jours.find((j) => j.office === 'S. André, Apôtre')!;
-		expect(illustrationDuSaint(grec, andre)?.id).toBe('andre-martini');
+		expect(illustrationDuSaint(grec, andre)?.id).toBe('andre-martini-2');
 		expect(illustrationDuMois(grec, 2027, 5)?.or).toBe(true);
 	});
 });

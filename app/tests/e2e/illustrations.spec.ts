@@ -92,9 +92,9 @@ test('direction grecque : un fond d’or, et l’œuvre commune revient en direc
 		if (!localStorage.getItem('hs-da')) localStorage.setItem('hs-da', 'grecque');
 	});
 	await chargee(page, '/saint?date=2027-11-30');
-	await expect(page.locator('.illustration img').first()).toHaveAttribute('src', '/illustrations/andre-martini.webp');
+	await expect(page.locator('.illustration img').first()).toHaveAttribute('src', '/illustrations/andre-martini-2.webp');
 	await page.evaluate(() => localStorage.setItem('hs-da', 'latine'));
 	await page.reload();
 	await expect(image(page)).toBeVisible({ timeout: 60_000 });
-	await expect(page.locator('.illustration img').first()).not.toHaveAttribute('src', '/illustrations/andre-martini.webp');
+	await expect(page.locator('.illustration img').first()).not.toHaveAttribute('src', '/illustrations/andre-martini-2.webp');
 });

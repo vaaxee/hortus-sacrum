@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { tick } from 'svelte';
-	import { credit, fichier, srcset, type Oeuvre } from '../illustrations.ts';
+	import { credit, derriere, fichier, srcset, type Oeuvre } from '../illustrations.ts';
 
 	/**
 	 * Une œuvre en plein écran, pour la contempler : entière d'abord, agrandie si on la touche ; titre, auteur, date et musée.
@@ -45,7 +45,7 @@
 				alt="{oeuvre.titre} ({oeuvre.genre})"
 				width={oeuvre.l}
 				height={oeuvre.h}
-				style="background: {oeuvre.fond} url({fichier(oeuvre)}) center / 100% 100%"
+				style="background: {derriere(oeuvre)} url({fichier(oeuvre)}) center / 100% 100%"
 			/>
 		</button>
 	</div>

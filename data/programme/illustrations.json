@@ -5220,7 +5220,7 @@
 			]
 		},
 		{
-			"id": "douleurs-cornelisz",
+			"id": "douleurs-cornelisz-2",
 			"genre": "tableau",
 			"sujets": [
 				"douleurs"
@@ -5233,10 +5233,19 @@
 			"licence": "domaine public (CC0)",
 			"page": "https://www.artic.edu/artworks/25787",
 			"fichier": "https://www.artic.edu/iiif/2/4a17bb4f-36a8-e032-506f-77f8a214877b/full/843,/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"l": 560,
 			"h": 718,
-			"couleur": 23.8,
-			"fond": "#564432",
+			"couleur": 24.1,
+			"fond": "#4d3a25",
 			"grand": [
 				1176,
 				1512
@@ -5459,7 +5468,7 @@
 			]
 		},
 		{
-			"id": "vierge-lippi",
+			"id": "vierge-lippi-2",
 			"genre": "tableau",
 			"sujets": [
 				"vierge"
@@ -5472,10 +5481,21 @@
 			"licence": "CC0",
 			"page": "https://clevelandart.org/art/1916.802",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1916.802/1916.802_web.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd",
+					"g",
+					"d"
+				],
+				"seuil": 12
+			},
 			"l": 491,
 			"h": 840,
-			"couleur": 22.9,
-			"fond": "#453c2b",
+			"couleur": 23.7,
+			"fond": "#413623",
 			"grand": [
 				1052,
 				1800
@@ -5612,7 +5632,7 @@
 			]
 		},
 		{
-			"id": "raphael-botticini",
+			"id": "raphael-botticini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-raphael",
@@ -5626,6 +5646,14 @@
 			"licence": "CC0",
 			"page": "https://clevelandart.org/art/1916.789",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1916.789/1916.789_print.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				20,
 				14,
@@ -5634,8 +5662,8 @@
 			],
 			"l": 540,
 			"h": 840,
-			"couleur": 22.6,
-			"fond": "#655840",
+			"couleur": 22.7,
+			"fond": "#60533a",
 			"grand": [
 				1157,
 				1800
@@ -5897,7 +5925,7 @@
 			]
 		},
 		{
-			"id": "antoine-lippi",
+			"id": "antoine-lippi-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-antoine-abbe"
@@ -5910,6 +5938,17 @@
 			"licence": "CC0",
 			"page": "https://clevelandart.org/art/1964.150.2",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1964.150.2/1964.150.2_print.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd",
+					"g",
+					"d"
+				],
+				"seuil": 12
+			},
 			"l": 411,
 			"h": 840,
 			"recadrage": [
@@ -5918,8 +5957,8 @@
 				11,
 				6
 			],
-			"couleur": 20.7,
-			"fond": "#684934",
+			"couleur": 19.7,
+			"fond": "#65432d",
 			"grand": [
 				880,
 				1800
@@ -5930,7 +5969,7 @@
 			]
 		},
 		{
-			"id": "augustin-murano",
+			"id": "augustin-murano-2",
 			"genre": "enluminure",
 			"sujets": [
 				"saint-augustin"
@@ -5943,10 +5982,19 @@
 			"licence": "CC0",
 			"page": "https://clevelandart.org/art/1954.257",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1954.257/1954.257_web.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 12
+			},
 			"l": 560,
 			"h": 620,
-			"couleur": 27.2,
-			"fond": "#c4ac97",
+			"couleur": 31.8,
+			"fond": "#b59780",
 			"grand": [
 				1200,
 				1330
@@ -5980,7 +6028,7 @@
 			]
 		},
 		{
-			"id": "gregoire-bologne",
+			"id": "gregoire-bologne-2",
 			"genre": "enluminure",
 			"sujets": [
 				"saint-gregoire"
@@ -5993,10 +6041,19 @@
 			"licence": "CC0",
 			"page": "https://clevelandart.org/art/1924.1010",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1924.1010/1924.1010_web.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"l": 547,
 			"h": 840,
-			"couleur": 19.6,
-			"fond": "#968e84",
+			"couleur": 21.8,
+			"fond": "#7d736c",
 			"grand": [
 				1173,
 				1800
@@ -6249,7 +6306,7 @@
 			"niche": true
 		},
 		{
-			"id": "annonciation-fra-lippi",
+			"id": "annonciation-fra-lippi-2",
 			"genre": "tableau",
 			"sujets": [
 				"annonciation"
@@ -6262,13 +6319,27 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.12133.html",
 			"fichier": "https://api.nga.gov/iiif/663949e0-a99e-497e-8f26-b337eaaea9de/full/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"l": 560,
 			"h": 345,
-			"couleur": 22.6,
-			"fond": "#776f57",
+			"couleur": 23.1,
+			"fond": "#6c6349",
 			"grand": [
 				1200,
-				739
+				740
 			],
 			"niche": true
 		},
@@ -6449,7 +6520,7 @@
 			]
 		},
 		{
-			"id": "nativite-martini",
+			"id": "nativite-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"nativite"
@@ -6462,10 +6533,24 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.154657.html",
 			"fichier": "https://api.nga.gov/iiif/63e63e4a-a133-4353-be44-6ec3e73f2e19/full/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"l": 560,
 			"h": 811,
-			"couleur": 27.6,
-			"fond": "#807056",
+			"couleur": 27.8,
+			"fond": "#79674c",
 			"grand": [
 				1200,
 				1738
@@ -6507,7 +6592,7 @@
 			"or": true
 		},
 		{
-			"id": "mages-benvenuto",
+			"id": "mages-benvenuto-2",
 			"genre": "tableau",
 			"sujets": [
 				"mages"
@@ -6524,15 +6609,15 @@
 				0,
 				0,
 				0,
-				0
+				2.4
 			],
 			"l": 560,
-			"h": 487,
-			"couleur": 31.3,
-			"fond": "#795d31",
+			"h": 474,
+			"couleur": 30.8,
+			"fond": "#775b2e",
 			"grand": [
 				1200,
-				1042
+				1017
 			],
 			"niche": true
 		},
@@ -6588,7 +6673,7 @@
 			]
 		},
 		{
-			"id": "mages-angelico",
+			"id": "mages-angelico-2",
 			"genre": "tableau",
 			"sujets": [
 				"mages"
@@ -6601,10 +6686,26 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.41581.html",
 			"fichier": "https://api.nga.gov/iiif/bdb650b1-c025-4f56-8fb3-0d781346fc5f/full/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"l": 560,
 			"h": 560,
 			"couleur": 27.7,
-			"fond": "#978268",
+			"fond": "#7f6545",
 			"grand": [
 				1200,
 				1200
@@ -8499,7 +8600,7 @@
 			]
 		},
 		{
-			"id": "vierge-raphael",
+			"id": "vierge-raphael-2",
 			"genre": "tableau",
 			"sujets": [
 				"vierge"
@@ -8512,10 +8613,26 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.26.html",
 			"fichier": "https://api.nga.gov/iiif/f033a552-2901-4c21-95ed-93d13e598632/full/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"l": 560,
 			"h": 560,
-			"couleur": 24.2,
-			"fond": "#82837d",
+			"couleur": 26.9,
+			"fond": "#66675f",
 			"grand": [
 				1200,
 				1200
@@ -8668,7 +8785,7 @@
 			"niche": true
 		},
 		{
-			"id": "vierge-sano",
+			"id": "vierge-sano-2",
 			"genre": "tableau",
 			"sujets": [
 				"vierge"
@@ -8681,6 +8798,15 @@
 			"licence": "domaine public (CC0)",
 			"page": "https://www.artic.edu/artworks/16212",
 			"fichier": "https://www.artic.edu/iiif/2/2563126c-ce54-2c5d-b41c-89eaebaf4ef7/full/843,/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				1,
 				1,
@@ -8689,8 +8815,8 @@
 			],
 			"l": 560,
 			"h": 771,
-			"couleur": 20.3,
-			"fond": "#645535",
+			"couleur": 17.1,
+			"fond": "#79633f",
 			"grand": [
 				1176,
 				1619
@@ -8698,7 +8824,7 @@
 			"or": true
 		},
 		{
-			"id": "rosaire-tiepolo",
+			"id": "rosaire-tiepolo-2",
 			"genre": "tableau",
 			"sujets": [
 				"rosaire",
@@ -8712,6 +8838,15 @@
 			"licence": "domaine public (CC0)",
 			"page": "https://www.artic.edu/artworks/16434",
 			"fichier": "https://www.artic.edu/iiif/2/19f0e672-2924-b42b-70af-d28ff46f23cc/full/1686,/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 6
+			},
 			"recadrage": [
 				3.0,
 				3.0,
@@ -8720,8 +8855,8 @@
 			],
 			"l": 447,
 			"h": 840,
-			"couleur": 19.8,
-			"fond": "#645541",
+			"couleur": 19.7,
+			"fond": "#68563f",
 			"grand": [
 				793,
 				1490
@@ -8838,7 +8973,7 @@
 			"or": true
 		},
 		{
-			"id": "presentation-vierge-fei",
+			"id": "presentation-vierge-fei-2",
 			"genre": "tableau",
 			"sujets": [
 				"presentation-vierge"
@@ -8851,10 +8986,23 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.46103.html",
 			"fichier": "https://api.nga.gov/iiif/2714014d-4f30-40d1-861e-76ad75b798ca/full/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36
+			},
 			"l": 560,
 			"h": 586,
-			"couleur": 23.2,
-			"fond": "#bea89c",
+			"couleur": 23.8,
+			"fond": "#b79e91",
 			"grand": [
 				1200,
 				1256
@@ -9123,7 +9271,7 @@
 			"or": true
 		},
 		{
-			"id": "trinite-balen",
+			"id": "trinite-balen-2",
 			"genre": "tableau",
 			"sujets": [
 				"trinite"
@@ -9136,6 +9284,13 @@
 			"licence": "CC0",
 			"page": "https://clevelandart.org/art/1996.26",
 			"fichier": "https://openaccess-cdn.clevelandart.org/1996.26/1996.26_print.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				12.0,
 				3.0,
@@ -9144,8 +9299,8 @@
 			],
 			"l": 555,
 			"h": 840,
-			"couleur": 16.2,
-			"fond": "#5c4b40",
+			"couleur": 16.1,
+			"fond": "#635245",
 			"grand": [
 				1190,
 				1800
@@ -9428,7 +9583,7 @@
 			"or": true
 		},
 		{
-			"id": "paul-daddi",
+			"id": "paul-daddi-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-paul"
@@ -9441,6 +9596,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.1.html",
 			"fichier": "https://api.nga.gov/iiif/7bbcfd01-e774-46e7-96d1-a3b03598cd8a/pct:8,6,84,56/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -9449,8 +9612,8 @@
 			],
 			"l": 487,
 			"h": 840,
-			"couleur": 29.2,
-			"fond": "#cb9369",
+			"couleur": 25.9,
+			"fond": "#c78a5d",
 			"grand": [
 				1043,
 				1800
@@ -9524,7 +9687,7 @@
 			]
 		},
 		{
-			"id": "pierre-grifo",
+			"id": "pierre-grifo-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-pierre"
@@ -9537,6 +9700,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.34.html",
 			"fichier": "https://api.nga.gov/iiif/6c812e1a-db84-4ec1-98cf-ad67e177a4fc/pct:9,8,82,89/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -9546,7 +9717,7 @@
 			"l": 431,
 			"h": 840,
 			"couleur": 32.3,
-			"fond": "#977b54",
+			"fond": "#957952",
 			"grand": [
 				923,
 				1800
@@ -9682,7 +9853,7 @@
 			]
 		},
 		{
-			"id": "matthieu-martini",
+			"id": "matthieu-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-matthieu"
@@ -9695,6 +9866,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.41633.html",
 			"fichier": "https://api.nga.gov/iiif/7582d319-a8e3-461e-9386-9bbf0d1deb48/pct:10,8,80,87/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -9703,8 +9882,8 @@
 			],
 			"l": 552,
 			"h": 840,
-			"couleur": 24.1,
-			"fond": "#9c7245",
+			"couleur": 24.0,
+			"fond": "#9b7244",
 			"grand": [
 				1183,
 				1800
@@ -9745,7 +9924,7 @@
 			]
 		},
 		{
-			"id": "simon-martini",
+			"id": "simon-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saints-simon-jude"
@@ -9758,6 +9937,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.41634.html",
 			"fichier": "https://api.nga.gov/iiif/1d4fe135-def0-4a61-89a5-ffa8b9ffa852/pct:10,8,80,87/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -9779,7 +9966,7 @@
 			"or": true
 		},
 		{
-			"id": "jude-martini",
+			"id": "jude-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saints-simon-jude",
@@ -9793,6 +9980,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.41636.html",
 			"fichier": "https://api.nga.gov/iiif/ce6b3e55-a43c-4555-949d-f6bf60600bce/pct:10,8,80,87/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -9801,8 +9996,8 @@
 			],
 			"l": 558,
 			"h": 840,
-			"couleur": 22.3,
-			"fond": "#a56e48",
+			"couleur": 22.1,
+			"fond": "#a56e47",
 			"grand": [
 				1195,
 				1800
@@ -9814,7 +10009,7 @@
 			"or": true
 		},
 		{
-			"id": "jacques-martini",
+			"id": "jacques-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-jacques"
@@ -9827,6 +10022,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.41635.html",
 			"fichier": "https://api.nga.gov/iiif/c05d6828-ce1c-4333-8ec6-b79ba3472fef/pct:10,8,80,87/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -9835,11 +10038,11 @@
 			],
 			"l": 560,
 			"h": 838,
-			"couleur": 23.1,
-			"fond": "#a87142",
+			"couleur": 22.8,
+			"fond": "#a77141",
 			"grand": [
 				1200,
-				1796
+				1795
 			],
 			"centre": [
 				50,
@@ -9848,7 +10051,7 @@
 			"or": true
 		},
 		{
-			"id": "jacques-grifo",
+			"id": "jacques-grifo-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-jacques"
@@ -9861,6 +10064,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.0.html",
 			"fichier": "https://api.nga.gov/iiif/7b170a4c-9d44-475c-b294-cee6f43d88af/pct:9,8,82,89/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -9869,8 +10080,8 @@
 			],
 			"l": 428,
 			"h": 840,
-			"couleur": 25.3,
-			"fond": "#926e55",
+			"couleur": 25.2,
+			"fond": "#916c53",
 			"grand": [
 				916,
 				1800
@@ -10011,7 +10222,7 @@
 			]
 		},
 		{
-			"id": "jean-baptiste-memmi",
+			"id": "jean-baptiste-memmi-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-jean-baptiste"
@@ -10024,6 +10235,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.434.html",
 			"fichier": "https://api.nga.gov/iiif/3c95ac77-d680-46b1-bdeb-2add2b0c34e0/pct:8,10,84,62/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -10032,8 +10251,8 @@
 			],
 			"l": 537,
 			"h": 840,
-			"couleur": 19.5,
-			"fond": "#866241",
+			"couleur": 18.6,
+			"fond": "#825d3b",
 			"grand": [
 				1152,
 				1800
@@ -10887,7 +11106,7 @@
 			]
 		},
 		{
-			"id": "thomas-aquin-daddi",
+			"id": "thomas-aquin-daddi-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-thomas-aquin"
@@ -10900,6 +11119,12 @@
 			"licence": "CC0",
 			"page": "https://www.getty.edu/art/collection/object/103QS4",
 			"fichier": "https://media.getty.edu/iiif/image/789dc4ba-fd41-4a32-b2a5-58dccb1a8c05/pct:3,35,21,27/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				0,
 				0,
@@ -10909,10 +11134,10 @@
 			"l": 560,
 			"h": 772,
 			"couleur": 21.3,
-			"fond": "#907044",
+			"fond": "#917144",
 			"grand": [
 				1200,
-				1655
+				1654
 			],
 			"centre": [
 				50,
@@ -11043,7 +11268,7 @@
 			]
 		},
 		{
-			"id": "antoine-padoue-david",
+			"id": "antoine-padoue-david-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-antoine-padoue"
@@ -11057,18 +11282,18 @@
 			"page": "https://www.nga.gov/collection/art-object-page.1156.html",
 			"fichier": "https://api.nga.gov/iiif/5ef4c2b2-4df1-43d0-aaac-21ee5bef1fcd/pct:0,14,100,48/!560,840/0/default.jpg",
 			"recadrage": [
+				2.3,
 				0,
-				0,
-				0,
+				1.2,
 				0
 			],
-			"l": 560,
+			"l": 540,
 			"h": 839,
-			"couleur": 17.5,
-			"fond": "#80725d",
+			"couleur": 17.6,
+			"fond": "#7d6f5a",
 			"grand": [
-				1200,
-				1797
+				1160,
+				1800
 			],
 			"niche": true
 		},
@@ -11254,7 +11479,7 @@
 			"niche": true
 		},
 		{
-			"id": "lucie-cossa",
+			"id": "lucie-cossa-2",
 			"genre": "tableau",
 			"sujets": [
 				"sainte-lucie"
@@ -11267,10 +11492,18 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.369.html",
 			"fichier": "https://api.nga.gov/iiif/2c9db5b0-7ce2-4772-abc6-9f3a417bfc2f/full/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"l": 548,
 			"h": 781,
-			"couleur": 25.4,
-			"fond": "#90734a",
+			"couleur": 24.6,
+			"fond": "#896b3f",
 			"grand": [
 				1200,
 				1709
@@ -11388,7 +11621,7 @@
 			"niche": true
 		},
 		{
-			"id": "ambroise-olivetain",
+			"id": "ambroise-olivetain-2",
 			"genre": "enluminure",
 			"sujets": [
 				"saint-ambroise"
@@ -11401,6 +11634,15 @@
 			"licence": "CC0",
 			"page": "https://www.getty.edu/art/collection/object/1GCBCB",
 			"fichier": "https://media.getty.edu/iiif/image/c79ad508-ab72-4817-909a-dd5fc8b3b92a/pct:6,4,88,92/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				0,
 				0,
@@ -11409,11 +11651,11 @@
 			],
 			"l": 560,
 			"h": 649,
-			"couleur": 34.6,
-			"fond": "#a17d6b",
+			"couleur": 34.9,
+			"fond": "#9c7562",
 			"grand": [
 				1200,
-				1390
+				1391
 			],
 			"centre": [
 				50,
@@ -12309,7 +12551,7 @@
 			]
 		},
 		{
-			"id": "trinite-gaddi",
+			"id": "trinite-gaddi-2",
 			"genre": "tableau",
 			"sujets": [
 				"trinite"
@@ -12322,6 +12564,14 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/436428",
 			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/EP264.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				5,
 				8,
@@ -12330,8 +12580,8 @@
 			],
 			"l": 313,
 			"h": 562,
-			"couleur": 27.8,
-			"fond": "#978056",
+			"couleur": 27.5,
+			"fond": "#967e52",
 			"grand": [
 				351,
 				630
@@ -12463,7 +12713,7 @@
 			]
 		},
 		{
-			"id": "ange-harpe",
+			"id": "ange-harpe-2",
 			"genre": "enluminure",
 			"sujets": [
 				"anges"
@@ -12476,6 +12726,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/462005",
 			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/sf-rlc-1975-1-2465b.JPG",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				6,
@@ -12484,8 +12741,8 @@
 			],
 			"l": 409,
 			"h": 550,
-			"couleur": 22.3,
-			"fond": "#a88a5a",
+			"couleur": 21.8,
+			"fond": "#a68756",
 			"grand": [
 				409,
 				550
@@ -12762,7 +13019,7 @@
 			]
 		},
 		{
-			"id": "annonciation-sassetta",
+			"id": "annonciation-sassetta-2",
 			"genre": "tableau",
 			"sujets": [
 				"annonciation"
@@ -12775,6 +13032,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/458966",
 			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP152118.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				13,
 				17,
@@ -12783,8 +13047,8 @@
 			],
 			"l": 291,
 			"h": 462,
-			"couleur": 19.3,
-			"fond": "#8c653c",
+			"couleur": 18.6,
+			"fond": "#8e673d",
 			"grand": [
 				1133,
 				1800
@@ -13699,7 +13963,7 @@
 			]
 		},
 		{
-			"id": "lamentation-codex",
+			"id": "lamentation-codex-2",
 			"genre": "tableau",
 			"sujets": [
 				"douleurs",
@@ -13713,6 +13977,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/471905",
 			"fichier": "https://images.metmuseum.org/CRDImages/cl/web-large/DT200610.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				3,
 				24,
@@ -13721,8 +13992,8 @@
 			],
 			"l": 380,
 			"h": 450,
-			"couleur": 23.6,
-			"fond": "#8e6b3b",
+			"couleur": 23.2,
+			"fond": "#906d3b",
 			"grand": [
 				1200,
 				1422
@@ -13822,7 +14093,7 @@
 			]
 		},
 		{
-			"id": "christ-benissant-grifo",
+			"id": "christ-benissant-grifo-2",
 			"genre": "tableau",
 			"sujets": [
 				"majeste",
@@ -13836,6 +14107,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.33.html",
 			"fichier": "https://api.nga.gov/iiif/db7a87a5-e219-49fc-a3f3-0ef2248d33a3/pct:7,12,86,83/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -13844,8 +14123,8 @@
 			],
 			"l": 560,
 			"h": 760,
-			"couleur": 27.8,
-			"fond": "#9a7c5f",
+			"couleur": 27.6,
+			"fond": "#967759",
 			"grand": [
 				1200,
 				1630
@@ -13889,7 +14168,7 @@
 			]
 		},
 		{
-			"id": "crucifixion-codex",
+			"id": "crucifixion-codex-2",
 			"genre": "tableau",
 			"sujets": [
 				"crucifixion"
@@ -13902,6 +14181,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/471904",
 			"fichier": "https://images.metmuseum.org/CRDImages/cl/web-large/DT200609.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				4,
 				17,
@@ -13910,8 +14196,8 @@
 			],
 			"l": 379,
 			"h": 494,
-			"couleur": 28.4,
-			"fond": "#88663c",
+			"couleur": 27.9,
+			"fond": "#8c6a3e",
 			"grand": [
 				1132,
 				1470
@@ -13988,7 +14274,7 @@
 			]
 		},
 		{
-			"id": "crucifixion-angelico-or",
+			"id": "crucifixion-angelico-or-2",
 			"genre": "tableau",
 			"sujets": [
 				"crucifixion"
@@ -14001,6 +14287,12 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/437007",
 			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-31245-001.jpg",
+			"detourage": {
+				"depuis": [
+					"hd"
+				],
+				"seuil": 5
+			},
 			"recadrage": [
 				2,
 				3,
@@ -14046,7 +14338,7 @@
 			]
 		},
 		{
-			"id": "assomption-daddi",
+			"id": "assomption-daddi-2",
 			"genre": "tableau",
 			"sujets": [
 				"assomption"
@@ -14059,6 +14351,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/458998",
 			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-13487-001.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				20,
 				10,
@@ -14067,8 +14366,8 @@
 			],
 			"l": 359,
 			"h": 407,
-			"couleur": 31.3,
-			"fond": "#705637",
+			"couleur": 28.7,
+			"fond": "#7d603d",
 			"grand": [
 				1200,
 				1359
@@ -14211,7 +14510,7 @@
 			]
 		},
 		{
-			"id": "vierge-giotto",
+			"id": "vierge-giotto-2",
 			"genre": "tableau",
 			"sujets": [
 				"vierge"
@@ -14224,6 +14523,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.397.html",
 			"fichier": "https://api.nga.gov/iiif/60f57752-0e44-477c-94e7-18cbf3a7d80f/pct:4,10,92,88/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -14232,8 +14539,8 @@
 			],
 			"l": 560,
 			"h": 751,
-			"couleur": 28.2,
-			"fond": "#807153",
+			"couleur": 28.3,
+			"fond": "#7b6b4c",
 			"grand": [
 				1200,
 				1608
@@ -14306,7 +14613,7 @@
 			]
 		},
 		{
-			"id": "vierge-ugolino",
+			"id": "vierge-ugolino-2",
 			"genre": "tableau",
 			"sujets": [
 				"vierge"
@@ -14319,6 +14626,14 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/459129",
 			"fichier": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-46124-001.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14,
+				"lisere": 6
+			},
 			"recadrage": [
 				7,
 				10,
@@ -14327,8 +14642,8 @@
 			],
 			"l": 359,
 			"h": 538,
-			"couleur": 37.7,
-			"fond": "#806c36",
+			"couleur": 40.5,
+			"fond": "#836e37",
 			"grand": [
 				1200,
 				1798
@@ -14339,7 +14654,7 @@
 			]
 		},
 		{
-			"id": "vierge-medaillon",
+			"id": "vierge-medaillon-2",
 			"genre": "émail",
 			"sujets": [
 				"vierge",
@@ -14353,6 +14668,15 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/464548",
 			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-675s1.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				8,
@@ -14361,15 +14685,15 @@
 			],
 			"l": 504,
 			"h": 506,
-			"couleur": 26.9,
-			"fond": "#a09269",
+			"couleur": 32.3,
+			"fond": "#98885d",
 			"grand": [
 				1200,
 				1204
 			]
 		},
 		{
-			"id": "pierre-medaillon",
+			"id": "pierre-medaillon-2",
 			"genre": "émail",
 			"sujets": [
 				"saint-pierre"
@@ -14382,6 +14706,15 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/464543",
 			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-670s1.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				8,
@@ -14390,15 +14723,15 @@
 			],
 			"l": 503,
 			"h": 498,
-			"couleur": 25.6,
-			"fond": "#87744f",
+			"couleur": 28.1,
+			"fond": "#816c45",
 			"grand": [
 				1200,
 				1185
 			]
 		},
 		{
-			"id": "paul-medaillon",
+			"id": "paul-medaillon-2",
 			"genre": "émail",
 			"sujets": [
 				"saint-paul"
@@ -14411,6 +14744,15 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/464546",
 			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-673s1.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				8,
@@ -14419,15 +14761,15 @@
 			],
 			"l": 503,
 			"h": 500,
-			"couleur": 29.2,
-			"fond": "#8d754c",
+			"couleur": 31.4,
+			"fond": "#866c40",
 			"grand": [
 				1200,
 				1194
 			]
 		},
 		{
-			"id": "luc-medaillon",
+			"id": "luc-medaillon-2",
 			"genre": "émail",
 			"sujets": [
 				"saint-luc"
@@ -14440,6 +14782,15 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/464544",
 			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-671s1.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				8,
@@ -14448,15 +14799,15 @@
 			],
 			"l": 503,
 			"h": 506,
-			"couleur": 25.9,
-			"fond": "#8b7d5d",
+			"couleur": 29.0,
+			"fond": "#847452",
 			"grand": [
 				1200,
 				1207
 			]
 		},
 		{
-			"id": "georges-medaillon",
+			"id": "georges-medaillon-2",
 			"genre": "émail",
 			"sujets": [
 				"saint-georges"
@@ -14469,6 +14820,15 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/464547",
 			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-674s1.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				8,
@@ -14477,15 +14837,15 @@
 			],
 			"l": 504,
 			"h": 504,
-			"couleur": 26.4,
-			"fond": "#8c7955",
+			"couleur": 28.9,
+			"fond": "#856f49",
 			"grand": [
 				1200,
 				1199
 			]
 		},
 		{
-			"id": "jean-medaillon",
+			"id": "jean-medaillon-2",
 			"genre": "émail",
 			"sujets": [
 				"saint-jean"
@@ -14498,6 +14858,15 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/464549",
 			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-676s1.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				8,
@@ -14506,15 +14875,15 @@
 			],
 			"l": 503,
 			"h": 507,
-			"couleur": 23.9,
-			"fond": "#91825f",
+			"couleur": 27.1,
+			"fond": "#8c7c57",
 			"grand": [
 				1200,
 				1208
 			]
 		},
 		{
-			"id": "jean-baptiste-medaillon",
+			"id": "jean-baptiste-medaillon-2",
 			"genre": "émail",
 			"sujets": [
 				"saint-jean-baptiste"
@@ -14527,6 +14896,15 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/464550",
 			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/DP-16607-012.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				8,
@@ -14535,15 +14913,15 @@
 			],
 			"l": 504,
 			"h": 490,
-			"couleur": 25.6,
-			"fond": "#8b7960",
+			"couleur": 28.9,
+			"fond": "#80694c",
 			"grand": [
 				1200,
 				1168
 			]
 		},
 		{
-			"id": "matthieu-medaillon",
+			"id": "matthieu-medaillon-2",
 			"genre": "émail",
 			"sujets": [
 				"saint-matthieu"
@@ -14556,6 +14934,15 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/464545",
 			"fichier": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-190-672s1.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 36
+			},
 			"recadrage": [
 				8,
 				8,
@@ -14564,15 +14951,15 @@
 			],
 			"l": 504,
 			"h": 497,
-			"couleur": 23.1,
-			"fond": "#9e906e",
+			"couleur": 27.6,
+			"fond": "#988864",
 			"grand": [
 				1200,
 				1182
 			]
 		},
 		{
-			"id": "paul-memmi",
+			"id": "paul-memmi-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-paul"
@@ -14585,6 +14972,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/437065",
 			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP295031.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				7,
 				14,
@@ -14593,8 +14987,8 @@
 			],
 			"l": 273,
 			"h": 518,
-			"couleur": 22.3,
-			"fond": "#6e5238",
+			"couleur": 22.2,
+			"fond": "#705439",
 			"grand": [
 				946,
 				1800
@@ -14638,7 +15032,7 @@
 			]
 		},
 		{
-			"id": "andre-martini",
+			"id": "andre-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-andre"
@@ -14651,6 +15045,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/437676",
 			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168806.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				7,
 				10,
@@ -14659,15 +15060,15 @@
 			],
 			"l": 406,
 			"h": 513,
-			"couleur": 27.6,
-			"fond": "#72572e",
+			"couleur": 27.5,
+			"fond": "#73592e",
 			"grand": [
 				1200,
 				1514
 			]
 		},
 		{
-			"id": "barthelemy-martini",
+			"id": "barthelemy-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-barthelemy"
@@ -14680,6 +15081,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/437677",
 			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-12431-001.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				7,
 				10,
@@ -14688,15 +15096,15 @@
 			],
 			"l": 402,
 			"h": 512,
-			"couleur": 21.5,
-			"fond": "#7f623e",
+			"couleur": 21.3,
+			"fond": "#80633e",
 			"grand": [
 				1200,
 				1526
 			]
 		},
 		{
-			"id": "matthias-martini",
+			"id": "matthias-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-matthias"
@@ -14709,6 +15117,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/437678",
 			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168805.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				7,
 				10,
@@ -14717,15 +15132,15 @@
 			],
 			"l": 400,
 			"h": 513,
-			"couleur": 28.1,
-			"fond": "#8a5730",
+			"couleur": 27.8,
+			"fond": "#8c5831",
 			"grand": [
 				1200,
 				1535
 			]
 		},
 		{
-			"id": "thomas-martini",
+			"id": "thomas-martini-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-thomas"
@@ -14738,6 +15153,13 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/437679",
 			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168803.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				7,
 				10,
@@ -14746,8 +15168,8 @@
 			],
 			"l": 402,
 			"h": 512,
-			"couleur": 31.5,
-			"fond": "#775b33",
+			"couleur": 31.4,
+			"fond": "#785c34",
 			"grand": [
 				1200,
 				1527
@@ -14841,7 +15263,7 @@
 			]
 		},
 		{
-			"id": "antoine-padoue-banco",
+			"id": "antoine-padoue-banco-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-antoine-padoue"
@@ -14854,18 +15276,25 @@
 			"licence": "CC0",
 			"page": "https://www.metmuseum.org/art/collection/search/436982",
 			"fichier": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-26938-001.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 14
+			},
 			"recadrage": [
 				12,
 				14,
 				12,
-				3
+				4.5
 			],
 			"l": 279,
-			"h": 518,
-			"couleur": 20.0,
-			"fond": "#6c5027",
+			"h": 509,
+			"couleur": 19.2,
+			"fond": "#705329",
 			"grand": [
-				970,
+				988,
 				1800
 			],
 			"centre": [
@@ -14969,7 +15398,7 @@
 			]
 		},
 		{
-			"id": "catherine-bulgarini",
+			"id": "catherine-bulgarini-2",
 			"genre": "tableau",
 			"sujets": [
 				"sainte-catherine"
@@ -14982,6 +15411,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.12118.html",
 			"fichier": "https://api.nga.gov/iiif/b4ee3d5d-4397-4e7e-b946-20a22c878230/pct:2,8,96,90/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -14990,8 +15427,8 @@
 			],
 			"l": 511,
 			"h": 840,
-			"couleur": 25.8,
-			"fond": "#93653c",
+			"couleur": 25.6,
+			"fond": "#92643b",
 			"grand": [
 				1096,
 				1800
@@ -15101,7 +15538,7 @@
 			]
 		},
 		{
-			"id": "antoine-nuzi",
+			"id": "antoine-nuzi-2",
 			"genre": "tableau",
 			"sujets": [
 				"saint-antoine-abbe"
@@ -15114,6 +15551,14 @@
 			"licence": "CC0",
 			"page": "https://www.nga.gov/collection/art-object-page.206126.html",
 			"fichier": "https://api.nga.gov/iiif/206772b2-c166-47de-a6b0-c5e0ecb5e899/pct:2,30,25,62/!560,840/0/default.jpg",
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 36,
+				"bord": true
+			},
 			"recadrage": [
 				0,
 				0,
@@ -15122,8 +15567,8 @@
 			],
 			"l": 352,
 			"h": 840,
-			"couleur": 22.5,
-			"fond": "#94744f",
+			"couleur": 21.9,
+			"fond": "#906f48",
 			"grand": [
 				755,
 				1800

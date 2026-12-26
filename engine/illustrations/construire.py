@@ -9,6 +9,11 @@ l'original du musée le permet, jamais agrandie ; chargée seulement là où l'i
 Des œuvres en couleur seulement : une image presque sans couleur est signalée ici et refusée par
 le test illustrations.test.ts. `grecques` : les fonds d'or réservés à la direction grecque, préparés de même. Écrits dans le JSON : les dimensions (`l`, `h`, et `grand` : largeur et hauteur du grand
 fichier), la mesure de la couleur (`couleur`) et la teinte moyenne (`fond`), montrée pendant le chargement. Les fichiers qui ne sont plus dans le JSON sont retirés.
+
+`detourage`, sur les seules œuvres rondes, cintrées ou à pignon qui le demandent : le fond de la photographie, hors du panneau,
+est rendu transparent ; l'œuvre n'est pas touchée. `depuis` : les coins (hg, hd, bg, bd) ou les côtés (g, d) d'où l'on part ;
+`seuil` : écart admis avec la teinte trouvée là ; `bord` : suivre aussi tout le tour de l'image ; `lisere` : points de plus à
+ôter (liseré laissé par le musée). Chaque valeur est réglée et contrôlée à l'œil.
 """
 
 import io
@@ -20,7 +25,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from PIL import Image, ImageStat
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageStat
 
 RACINE = Path(__file__).resolve().parents[2]
 DONNEES = RACINE / "data" / "programme" / "illustrations.json"
@@ -71,14 +76,50 @@ def preparer(o: dict, brut: bytes, taille: tuple[int, int]) -> Image.Image:
     g, h, d, b = (x / 100 for x in o.get("recadrage", MARGE[o["genre"]]))
     im = im.crop((round(im.width * g), round(im.height * h), round(im.width * (1 - d)), round(im.height * (1 - b))))
     im.thumbnail(taille, Image.LANCZOS)
+    if "detourage" in o:
+        im.putalpha(ImageChops.invert(fond_de_photo(im, **o["detourage"])))
     return im
+
+
+def fond_de_photo(im: Image.Image, depuis: list[str], seuil: int, bord: bool = False, lisere: int = 0) -> Image.Image:
+    """Le fond de la photographie autour du panneau (blanc : à ôter), rempli de proche en proche depuis les points donnés."""
+    petite = im.copy()
+    petite.thumbnail((600, 900), Image.LANCZOS)
+    l, h = petite.size
+    lisse = petite.filter(ImageFilter.MedianFilter(3))
+    coins = {"hg": (0, 0), "hd": (l - 1, 0), "bg": (0, h - 1), "bd": (l - 1, h - 1)}
+    points = [coins[k] for k in depuis if k in coins]
+    points += [(0 if k == "g" else l - 1, h * i // 20) for k in depuis if k in ("g", "d") for i in range(1, 20)]
+    masque = Image.new("L", petite.size, 0)
+    n = max(3, l // 100)
+    for x, y in points:
+        x0, y0 = min(x, l - n), min(y, h - n)
+        teinte = lisse.crop((x0, y0, x0 + n, y0 + n)).resize((1, 1), Image.BOX).getpixel((0, 0))
+        proche = Image.new("L", petite.size, 255)
+        for canal, t in zip(lisse.split(), teinte):
+            proche = ImageChops.darker(proche, canal.point(lambda v, t=t: 255 if abs(v - t) <= seuil else 0))
+        # un point de marge tout autour : avec `bord`, le remplissage fait le tour de l'image
+        cadre = Image.new("L", (l + 2, h + 2), 255 if bord else 0)
+        cadre.paste(proche, (1, 1))
+        cadre.putpixel((x + 1, y + 1), 255)
+        ImageDraw.floodfill(cadre, (x + 1, y + 1), 128)
+        rempli = cadre.crop((1, 1, l + 1, h + 1)).point(lambda v: 255 if v == 128 else 0)
+        masque = ImageChops.lighter(masque, rempli)
+    # un point pris sur la bordure, puis un bord adouci
+    masque = masque.filter(ImageFilter.MaxFilter(3 + 2 * lisere)).filter(ImageFilter.GaussianBlur(0.7))
+    return masque.resize(im.size, Image.BICUBIC)
+
+
+def sur_l_oeuvre(im: Image.Image) -> Image.Image | None:
+    """Ce qui compte dans les mesures : l'œuvre, sans le fond ôté."""
+    return im.getchannel("A").point(lambda v: 255 if v > 128 else 0) if im.mode == "RGBA" else None
 
 
 def couleur(im: Image.Image) -> float:
     """Écart entre les points de l'image et leur propre teinte dominante : proche de 0 pour une gravure, même sur papier
     jauni ou tirée en rouge ; de 10 à 40 pour une peinture."""
     _, a, b = im.convert("RGB").convert("LAB").split()
-    return sum(ImageStat.Stat(x).stddev[0] for x in (a, b))
+    return sum(ImageStat.Stat(x, sur_l_oeuvre(im)).stddev[0] for x in (a, b))
 
 
 def une_taille(o: dict, dossier: Path, taille: tuple[int, int], tout: bool) -> Image.Image:
@@ -101,7 +142,10 @@ def main() -> None:
         im = une_taille(o, CIBLE, PETIT, tout)
         o["l"], o["h"] = im.size
         o["couleur"] = round(couleur(im), 1)
-        o["fond"] = "#%02x%02x%02x" % im.convert("RGB").resize((1, 1), Image.BOX).getpixel((0, 0))
+        if "detourage" in o:
+            o["fond"] = "#%02x%02x%02x" % tuple(round(v) for v in ImageStat.Stat(im.convert("RGB"), sur_l_oeuvre(im)).mean)
+        else:
+            o["fond"] = "#%02x%02x%02x" % im.convert("RGB").resize((1, 1), Image.BOX).getpixel((0, 0))
         grand = une_taille(o, GRANDES, GRAND, tout)
         if grand.width < im.width:  # le Met donne parfois un « original » plus petit que son image d'écran
             im.save(GRANDES / f"{o['id']}.webp", "WEBP", quality=QUALITE[PETIT], method=6)
