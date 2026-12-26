@@ -3,6 +3,7 @@
  * donnée. Données : data/programme/illustrations.json ; conditions : le vocabulaire `Quand` du programme. Fonctions pures :
  * même date et même jour liturgique → même image. Les images ne changent rien à la liste du jour.
  */
+import type { Direction } from './apparence.ts';
 import type { Quand } from './programme/types.ts';
 import { HEURES_CANONIALES } from './programme/heures.ts';
 import { vaut } from './programme/quand.ts';
@@ -10,7 +11,7 @@ import { vaut } from './programme/quand.ts';
 export interface Oeuvre {
 	id: string;
 	/** En couleur seulement : ni gravure, ni grisaille. */
-	genre: 'tableau' | 'enluminure';
+	genre: 'tableau' | 'enluminure' | 'émail';
 	sujets: string[];
 	titre: string;
 	auteur: string;
@@ -33,6 +34,8 @@ export interface Oeuvre {
 	niche?: true;
 	/** Écart des teintes du fichier livré, mesuré par construire.py : 0 pour une image en un ton. */
 	couleur: number;
+	/** Fond d'or : passe d'abord en direction grecque. */
+	or?: true;
 }
 interface Regle {
 	sujets: string[];
@@ -50,6 +53,10 @@ export interface DonneesIllustrations {
 	/** Office → heure → sujets, à la manière des livres d'heures ; le Bréviaire romain n'y est pas : il suit le jour. */
 	heures: Record<'parvum' | 'sacre-coeur', Record<string, string[]>>;
 	oeuvres: Oeuvre[];
+	/** Fonds d'or montrés seulement en direction grecque (selonDirection) : la direction latine les ignore. */
+	grecques: Oeuvre[];
+	/** Posé par selonDirection : pour chaque sujet, ses fonds d'or d'abord. */
+	orDAbord?: true;
 }
 /** Ce qu'il faut savoir du jour. */
 export interface JourIllustre {
@@ -71,6 +78,21 @@ export function chargerIllustrations(fetchFn: typeof fetch = fetch): Promise<Don
 	return donnees;
 }
 
+/**
+ * Les données telles que la direction artistique les montre. Latine : telles quelles. Grecque : les fonds d'or réservés
+ * s'ajoutent, et pour chaque sujet les fonds d'or passent d'abord ; un sujet qui n'en a pas garde l'œuvre commune.
+ */
+const grecques = new WeakMap<DonneesIllustrations, DonneesIllustrations>();
+export function selonDirection(d: DonneesIllustrations, direction: Direction): DonneesIllustrations {
+	if (direction !== 'grecque') return d;
+	let g = grecques.get(d);
+	if (!g) {
+		g = { ...d, oeuvres: [...d.oeuvres, ...d.grecques.map((o) => ({ ...o, or: true as const }))], orDAbord: true };
+		grecques.set(d, g);
+	}
+	return g;
+}
+
 export const fichier = (o: Oeuvre) => `/illustrations/${o.id}.webp`;
 /** Le même, en grand : chargé seulement là où l'image est montrée en grand (hors du téléchargement d'avance). */
 export const fichierGrand = (o: Oeuvre) => `/oeuvres/${o.id}.webp`;
@@ -89,16 +111,29 @@ export const sujetsDeLaFete = (d: DonneesIllustrations, j: JourIllustre): string
 export const sujetsDuJour = (d: DonneesIllustrations, j: JourIllustre): string[] =>
 	sujetsDeLaFete(d, j) ?? premiere(d.temps, j) ?? premiere(d.semaine, j) ?? [];
 
+const avecSujets = (d: DonneesIllustrations, sujets: string[]) => [
+	...new Set(sujets.flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s))))
+];
+/** Celles parmi lesquelles on choisit une seule image : en direction grecque, les fonds d'or s'il y en a. */
+const preferees = (d: DonneesIllustrations, o: Oeuvre[]) => {
+	const or = d.orDAbord ? o.filter((x) => x.or) : [];
+	return or.length ? or : o;
+};
+
 /** Les œuvres de ces sujets, dans l'ordre où elles passent à partir de cette date : une autre en tête chaque jour. */
 function aTourDeRole(d: DonneesIllustrations, sujets: string[], date: string): Oeuvre[] {
-	const o = [...new Set(sujets.flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s))))];
-	const rang = o.length && Math.round(Date.parse(date + 'T12:00:00Z') / 864e5) % o.length;
-	return [...o.slice(rang), ...o.slice(0, rang)];
+	const tourner = (o: Oeuvre[]) => {
+		const rang = o.length && Math.round(Date.parse(date + 'T12:00:00Z') / 864e5) % o.length;
+		return [...o.slice(rang), ...o.slice(0, rang)];
+	};
+	const o = avecSujets(d, sujets);
+	const tete = preferees(d, o);
+	return tete === o ? tourner(o) : [...tourner(tete), ...tourner(o.filter((x) => !x.or))];
 }
 
 /** L'œuvre du jour parmi celles de ces sujets ; `decalage` : celle d'un autre rang, pour une autre page du même jour. */
 export const choisir = (d: DonneesIllustrations, sujets: string[], date: string, decalage = 0): Oeuvre | null => {
-	const o = aTourDeRole(d, sujets, date);
+	const o = preferees(d, aTourDeRole(d, sujets, date));
 	return o.length ? o[((decalage % o.length) + o.length) % o.length] : null;
 };
 
@@ -155,7 +190,10 @@ export function illustrationDePage(d: DonneesIllustrations, id: string, sousTitr
 
 /** Le mois : la même image du premier au dernier jour, une autre l'année suivante. */
 export function illustrationDuMois(d: DonneesIllustrations, an: number, mois: number): Oeuvre | null {
-	const o = (d.mois[mois] ?? []).flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s)));
+	const o = preferees(
+		d,
+		(d.mois[mois] ?? []).flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s)))
+	);
 	return o.length ? o[an % o.length] : null;
 }
 

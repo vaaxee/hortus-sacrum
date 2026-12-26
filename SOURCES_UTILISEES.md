@@ -444,3 +444,6 @@ Les livres ne s'accordent pas sur les saints Anges (mardi, lundi ou mercredi) : 
 Art, l'Art Institute of Chicago, la National Gallery of Art de Washington et le J. Paul Getty Museum (CC0). Œuvre par œuvre,
 avec le numéro d'inventaire et le lien :
 `docs/notes_sources/illustrations.md`. Recadrées et réduites, sans retouche.
+
+**Fonds d'or de la direction grecque (26 déc. 2026)** : 121 œuvres de plus (Getty 53, Metropolitan Museum of Art 50, National Gallery 14, Cleveland 4), CC0, listées
+au même endroit.
