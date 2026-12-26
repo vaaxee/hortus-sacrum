@@ -83,7 +83,8 @@ def office_introit(office_name: str, path: str) -> dict | None:
         b = introit_lines(path, lang)
         if not b and path.startswith("Tempora/"):
             b = introit_lines(path.rsplit("-", 1)[0] + "-0", lang)
-        out[cle] = b or None
+        # coquille de DO dans le français du « Rorate », déjà corrigée dans le livret imprimé (engine/legacy/gen.py)
+        out[cle] = [l.replace("fasssent", "fassent") for l in b] if b else None
     return out if out["la"] else None
 
 

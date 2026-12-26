@@ -679,6 +679,8 @@
     "prog:salve-regina": ["vierge"],
     "prog:angelus": ["annonciation"],
     "prog:petite-couronne": ["marie-couronnee"],
+    "prog:ceremonies-bapteme-mois": ["saint-michel"],
+    "prog:ceremonies-bapteme-anniversaire": ["bapteme"],
     "prog:veni-creator-1er-janvier": ["pentecote"],
     "prog:cordon-gloria": ["joseph"],
     "prog:agonisants": ["dormition", "crucifixion"],

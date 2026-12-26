@@ -134,6 +134,41 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		expect(inclusions(JOURS)).toEqual([]);
 	}, 30_000);
 
+	// cérémonies du baptême suppléées (décision du 26 déc.) : chaque jour de l'année pris tour à tour pour l'anniversaire, puis
+	// pour le jour du mois ; dimanches, 31 décembre, neuvaine de la Toussaint et Christ-Roi compris. Dates toutes fictives.
+	const enCeJour = (profil: (mmjj: string) => Record<string, string>) =>
+		CALENDRIER.map((jour) => journee(PROGRAMME, { jour, pratiques: PLAN, corps, profil: profil(jour.date.slice(5)) }));
+	const moisSuivant = (mmjj: string) => `${mmjj.startsWith('07') ? '08' : '07'}${mmjj.slice(2)}`;
+	it.each([
+		['anniversaire, quel qu’en soit le jour', 'prog:ceremonies-bapteme-anniversaire', (d: string) => ({ 'ceremonies-bapteme': d })],
+		[
+			'anniversaire le même jour que celui du baptême',
+			'prog:ceremonies-bapteme-anniversaire',
+			(d: string) => ({ 'ceremonies-bapteme': d, bapteme: d })
+		],
+		['jour du mois, quel qu’il soit', 'prog:ceremonies-bapteme-mois', (d: string) => ({ 'ceremonies-bapteme': moisSuivant(d) })]
+	])(
+		'cérémonies du baptême, %s : ni doublon, ni texte contenu dans un autre',
+		(_nom, id, profil) => {
+			const jours = enCeJour(profil as (d: string) => Record<string, string>);
+			for (const j of jours) {
+				const ids = j.lignes.map((l) => l.id).filter((x) => x.startsWith('prog:ceremonies-bapteme'));
+				expect(ids, j.date).toEqual([id]);
+				if (id.endsWith('anniversaire')) {
+					// les litanies des saints et le Te Deum sont dits ce jour-là, une seule fois chacun
+					expect(j.textes.get('paroissien:litanies-des-saints')?.length, j.date).toBe(1);
+					expect(j.textes.get('paroissien:te-deum'), j.date).toEqual([id]);
+				}
+				// le chapelet garde sa litanie du jour
+				const chapelet = j.lignes.find((l) => l.id === 'prog:chapelet')!;
+				expect(chapelet.sections.filter((s) => s.texte && /litanies/.test(s.texte)).length, j.date).toBe(1);
+			}
+			expect(jours.flatMap((j) => j.conflits.map((c) => `${j.date} ${c.texte} : ${c.garde} et ${c.retire}`))).toEqual([]);
+			expect(inclusions(jours)).toEqual([]);
+		},
+		60_000
+	);
+
 	it('2028-2029, autre année où l’Annonciation est transférée (9 avril) : ni doublon, ni texte contenu dans un autre', () => {
 		const annee = calendrierDe('2028-2029');
 		const plan = planDe(annee);

@@ -10,7 +10,7 @@ import { cleDuPlan, journee, type Contexte } from './journee.ts';
 import { rangDu } from './quand.ts';
 import type { Journee, Programme } from './types.ts';
 
-const PROFIL = { bapteme: '05-20' };
+const PROFIL = { bapteme: '05-20', 'ceremonies-bapteme': '03-14' };
 const ANNEES = new Map<string, { annee: typeof CALENDRIER; plan: Pratique[] }>([['2026-2027', { annee: CALENDRIER, plan: PLAN }]]);
 const an = (cle: string) => {
 	if (!ANNEES.has(cle)) {
@@ -58,7 +58,7 @@ describe('pourquoi : toute l’année 2026-2027', () => {
 				else if (!/^\p{Lu}.*\.$/u.test(p.texte) || /\s{2}|\.\.| ;$|^ ;/u.test(p.texte + p.source))
 					fautes.push(`${date} ${id} : ${p.texte}`);
 				else if (PROMESSE.test(p.texte)) fautes.push(`${date} ${id} : promesse, ${p.texte}`);
-				else if (/est à votre plan de l’année/u.test(p.texte)) fautes.push(`${date} ${id} : phrase de secours`);
+				else if (/est au plan de l’année/u.test(p.texte)) fautes.push(`${date} ${id} : phrase de secours`);
 			}
 			expect(Object.keys(jr.pourquoi).sort(), date).toEqual([...presents(jr)].sort());
 		}

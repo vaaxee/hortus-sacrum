@@ -466,7 +466,7 @@
    ],
    "langue": "latin",
    "formule_originale": "Le Credo est dit dans la langue de la concession (latin) ; pour les trois actes, la concession admet toute formule d’un catéchisme approuvé.",
-   "note": "Actes de foi, d’espérance et de charité : « quavis adhibita formula, dummodo haec proposita sit in aliquo ex catechismis a legitima ecclesiastica Auctoritate approbatis » (n° 36). Les trois formules du Paroissien sont, mot pour mot, celles du Catéchisme théologique complet (Lille, Société de Saint-Charles Borromée, 1888, p. 11 ; permis d’imprimer, Cambrai, 19 déc. 1887). Le Confiteor (n° 691, 300 jours) n’est pas compté ici : depuis le 24 déc. 2026, il se dit le soir (fiche « Confiteor »)."
+   "note": "Actes de foi, d’espérance et de charité : « quavis adhibita formula, dummodo haec proposita sit in aliquo ex catechismis a legitima ecclesiastica Auctoritate approbatis » (n° 36). Les trois formules du Paroissien sont, mot pour mot, celles du Catéchisme théologique complet (Lille, Société de Saint-Charles Borromée, 1888, p. 11 ; permis d’imprimer, Cambrai, 19 déc. 1887). Le Confiteor (n° 691, 300 jours) n’est pas compté ici : dans l’app, il se dit le soir (fiche « Confiteor »)."
   },
   "paroissien:priere-du-soir": {
    "ref": "Ench. 1952, n° 43",
@@ -478,7 +478,7 @@
     }
    ],
    "langue": "latin",
-   "note": "Le Credo et le Confiteor y sont en français : aucune traduction approuvée n’a été trouvée pour ces textes ; pour l’indulgence, les dire en latin. À la prière du soir, le Confiteor se dit en latin depuis le 24 déc. 2026 (fiche « Confiteor », n° 691)."
+   "note": "Le Credo et le Confiteor y sont en français : aucune traduction approuvée n’a été trouvée pour ces textes ; pour l’indulgence, les dire en latin. À la prière du soir, le Confiteor se dit en latin (fiche « Confiteor », n° 691)."
   },
   "paroissien:confiteor": {
    "ref": "Ench. 1952, n° 691 (S. Pén. Ap., 30 déc. 1940), vu sur l'image (p. 528-529, scan n547-n548)",
@@ -1495,8 +1495,33 @@
     }
    ],
    "intention": "En l’honneur du Sacré-Cœur, avec le propos de prier ainsi neuf jours de suite.",
-   "note": "Vu sur l'image (Ench. 1952, p. 156-157) : « preces ad divinum Cor Iesu privatim … cum proposito idem per novem dies continuos praestandi », neuvaine faite « tum immediate ante festum … tum alio infra annum tempore ». Lecture stricte (décision de l'utilisateur, 26 nov.) : deux neuvaines par an. Celle qui précède immédiatement la fête du Sacré-Cœur est comptée sur la neuvaine de S. Alphonse (liguori:neuvaine-sacre-coeur) ; l'autre est la première neuvaine du premier vendredi de l'année liturgique, celle du premier vendredi de décembre (du 22 novembre au 6 décembre selon les années) : seule comptée ici. Les autres neuvaines du mois restent au programme, sans indulgence comptée. Plénière aux conditions habituelles, la neuvaine achevée (non comptée). Concession pour des prières quelconques : la langue est indifférente.",
+   "note": "Vu sur l'image (Ench. 1952, p. 156-157) : « preces ad divinum Cor Iesu privatim … cum proposito idem per novem dies continuos praestandi », neuvaine faite « tum immediate ante festum … tum alio infra annum tempore ». Lecture stricte, retenue pour l’app : deux neuvaines par an. Celle qui précède immédiatement la fête du Sacré-Cœur est comptée sur la neuvaine de S. Alphonse (liguori:neuvaine-sacre-coeur) ; l'autre est la première neuvaine du premier vendredi de l'année liturgique, celle du premier vendredi de décembre (du 22 novembre au 6 décembre selon les années) : seule comptée ici. Les autres neuvaines du mois restent au programme, sans indulgence comptée. Plénière aux conditions habituelles, la neuvaine achevée (non comptée). Concession pour des prières quelconques : la langue est indifférente.",
    "langue": "français"
+  },
+  "ench1952:signe-de-la-croix-eau-benite": {
+   "ref": "Ench. 1952, n° 678",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "ans": 7,
+     "texte": "7 ans avec l'eau bénite"
+    }
+   ],
+   "note": "3 ans sans eau bénite.",
+   "langue": "latin",
+   "formule_originale": true
+  },
+  "ench1952:priere-a-saint-michel-446": {
+   "ref": "Ench. 1952, n° 446",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 500,
+     "texte": "500 jours"
+    }
+   ],
+   "langue": "italien",
+   "formule_originale": true
   }
  },
  "sans_compte": {
@@ -1516,6 +1541,9 @@
   "precieuxsang1890:offrande-pere-eternel-benediction": "Indulgence non comptée : selon le manuel : Léon XII, rescrit du 25 octobre 1823, 100 jours chaque fois et plénière mensuelle, pour cette offrande « en l’honneur de la Très-Sainte Trinité » (p. 239, vu sur l’image). Vérifié le 27 nov. 2026 : absente de l’Enchiridion indulgentiarum de 1952 (Précieux Sang : n° 215-222, p. 138-145 ; index « Sanguis », p. 636, et « Trinitas », vus sur l’image). Concession non reprise en 1952 : non comptée.",
   "precieuxsang1890:chapelet-divine-misericorde": "Indulgence non comptée : selon le manuel : Pie IX, décret du 26 septembre 1846. Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona » : seulement n° 255, 286, 330, 395, p. 621, vu sur l’image) ; seule la jaculatoire « Mon Jésus, miséricorde » y est (n° 70, p. 32 : 300 jours ; `thesaurisons : jac-33`). Le chapelet comme tel : non compté.",
   "precieuxsang1890:chapelet-du-precieux-sang": "Indulgence non comptée : selon le manuel : 7 ans et 7 quarantaines, une fois le jour ; 300 jours pour la prière finale ; 40 jours (Mgr de Saint-Hyacinthe). Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; Précieux Sang, n° 215-222, p. 138-145, vus sur l’image). Le verset latin *Te ergo* y est (n° 215, 300 jours), la prière finale (n° 218, 500 jours) et l’oraison (n° 222, 5 ans), mais le français du manuel n’est pas la traduction approuvée (Thésaurisons n° 236, 237 et 81) : non compté.",
-  "boylesve1882:petit-chapelet-precieux-sang": "Indulgence non comptée : selon le livret de 1882 : sept ans et sept quarantaines une fois le jour ; plénière mensuelle ; 300 jours pour l’oraison « O Sang très-précieux ». Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; n° 215-222, p. 138-145, vus sur l’image) : non compté."
+  "boylesve1882:petit-chapelet-precieux-sang": "Indulgence non comptée : selon le livret de 1882 : sept ans et sept quarantaines une fois le jour ; plénière mensuelle ; 300 jours pour l’oraison « O Sang très-précieux ». Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; n° 215-222, p. 138-145, vus sur l’image) : non compté.",
+  "beringer:grande-priere-a-saint-michel": "L’Enchiridion de 1952 (n° 446, 500 jours) attache l’indulgence à une formule italienne plus courte, que ce français de Beringer ne rend pas mot pour mot : non comptée.",
+  "beringer:voici-la-croix-du-seigneur": "100 jours chez Beringer (Léon XIII, 1892) ; cette antienne n’a pas été trouvée dans l’Enchiridion de 1952 : non comptée.",
+  "eudes1906:elevation-promesses-du-bapteme": "L’indulgence de la rénovation des promesses du baptême (Ench. 1952, n° 679) est attachée à la cérémonie publique faite à l’église avec la permission de l’Ordinaire : non comptée ici."
  }
 }

@@ -1,0 +1,12 @@
+# Œuvres complètes du vénérable Jean Eudes, t. II (Vannes, Lafolye, 1906), « Contrat de l'homme avec Dieu par le saint
+# Baptême », ch. VIII et IX, p. 238-244 (PDF bibliotheque-catholique.com, vues 246-252).
+# Lecture A : couche texte du PDF ; lecture B : Tesseract 5 (fra, psm 6). Chaque page lue sur l'image ; transcription
+# contrôlée mot à mot contre A et B. Restent ici les cas où A et B se trompent toutes deux et les choix de présentation.
+# forme A | forme B | retenue | raison
+p. 238 | Omon dieu | (perdu) | O mon Dieu | lettrine et petites capitales
+p. 238 | u ne sainte | u ne sainte | une sainte | image
+p. 239 | ma nière | ma nière | manière | césure sans trait d'union à l'impression
+p. 241 | 9 De combattre | 9 De combattre | 9. De combattre | point absent à l'impression, rétabli comme aux autres nombres
+p. 243 | suive 1 / vestra * | — | (Matth. XVI, 24) / (Col. III, 4) | références des notes de bas de page mises entre parenthèses ; le latin de la première note (Si quis vult…) n'est pas repris
+p. 244 | Notre Seigneur Jésus-Christ | id. | id. | gardé tel qu'imprimé (sans trait d'union)
+titres | — | — | — | les titres des chapitres sont ceux des pièces, non répétés dans le corps

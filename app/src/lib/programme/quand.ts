@@ -70,7 +70,10 @@ function ancreDe(f: NonNullable<Quand['autour']>, j: JourDuProgramme): { ancre: 
 		const fixe = typeof a === 'string' ? a : j.profil?.[a.profil];
 		if (!fixe) return undefined;
 		const [m, jj] = fixe.split('-').map(Number);
-		for (let an = d.getFullYear() - 1; an <= d.getFullYear() + 1; an++) ancres.push(new Date(an, m - 1, jj, 12));
+		// un 29, 30 ou 31 absent du mois passe au dernier jour de ce mois (jour 0 du mois suivant)
+		const auMois = (an: number, mois: number) => new Date(an, mois, Math.min(jj, new Date(an, mois + 1, 0).getDate()), 12);
+		if (typeof a === 'object' && a.chaque_mois) for (let k = -2; k <= 2; k++) ancres.push(auMois(d.getFullYear(), d.getMonth() + k));
+		else for (let an = d.getFullYear() - 1; an <= d.getFullYear() + 1; an++) ancres.push(auMois(an, m - 1));
 	} else {
 		// fenêtres mensuelles de quelques semaines au plus : deux mois de part et d'autre suffisent
 		for (let k = -2; k <= 2; k++) ancres.push(ancreDuMois(d.getFullYear(), d.getMonth() + 1 + k, a));

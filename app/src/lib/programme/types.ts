@@ -54,8 +54,11 @@ export interface Quand {
 /** Jour d'ancrage qui revient chaque mois : un jour du mois, ou le n-ième jour de semaine (0 = dimanche). */
 export type AncreMensuelle = { jour: number } | { rang: number; jour_semaine: number };
 
-/** Jour d'ancrage tiré du profil spirituel (rubrique de `FetePerso.profil` : bapteme, confirmation…), chaque année. */
-export type AncreProfil = { profil: string };
+/**
+ * Jour d'ancrage tiré du profil spirituel (rubrique de `FetePerso.profil` : bapteme, confirmation…), chaque année ; avec
+ * `chaque_mois`, le même quantième de chaque mois. Un jour absent du mois (29, 30, 31) passe au dernier jour de ce mois.
+ */
+export type AncreProfil = { profil: string; chaque_mois?: true };
 
 /** Jour d'ancrage tiré du calendrier : clé d'office (« Sancti/03-25 »), au jour où la fête est célébrée. */
 export type AncreFete = { fete: string };
