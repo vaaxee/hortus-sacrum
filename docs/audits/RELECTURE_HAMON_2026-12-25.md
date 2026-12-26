@@ -106,6 +106,6 @@ les six méditations retrouvées sont à la fin du fichier ; l'app les trouve pa
 ## Reste
 
 - `restes_25dec.txt` : lettres coupées ou usées rétablies d'après leur forme, passages douteux laissés.
-- **Notes latines** : les notes héritées de l'ancienne reconnaissance n'ont pas été relues, sauf celles de `notes.tsv` ;
+- **Notes latines** — **fait le 26 déc.** : `NOTES_HAMON_2026-12-26.md`. État au 25 déc. : les notes héritées de l'ancienne reconnaissance n'ont pas été relues, sauf celles de `notes.tsv` ;
   elles gardent des fautes. Environ 800 notes du livre ne sont pas dans le recueil et n'y ont jamais été.
 - Le champ `table` (non affiché) garde l'ancienne reconnaissance.

@@ -18,6 +18,9 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
 | 7 | Propre de France | **Abandonné.** On reste sur le calendrier romain universel. L'utilisateur ajoutera lui-même ses fêtes dans l'app. | — |
 
 ## Restent ouverts
+- **Hamon, huit notes de bas de page abîmées (26 déc.)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
+  autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 1, p. 197 et 377 ; t. 2, p. 28, 215, 350 et 398 ; t. 3,
+  p. 35 et 436. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
 - **Supplique de la Médaille miraculeuse (25 déc.)** : aucune édition d'avant 1955 trouvée pour
   `utilisateur:supplique-medaille-miraculeuse`, ni pour l'usage du 27 de chaque mois. Cherché : plein texte d'archive.org en
   français, italien, espagnol et anglais ; pages modernes (le texte y circule en italien, sans source ni date). **Non
