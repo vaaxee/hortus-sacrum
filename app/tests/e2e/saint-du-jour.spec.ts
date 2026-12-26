@@ -49,6 +49,16 @@ test('la page du saint : l’oraison de la messe fondue dans la prière de saint
 	await expect(gertrude.locator('details.latin')).toContainText('Deus, qui nos beáti Pauli Confessóris tui');
 });
 
+test('22 avril : l’oraison des saints papes, avec la source du feuillet', async ({ page }) => {
+	await page.goto('/saint?date=2027-04-22');
+	const gertrude = page.getByRole('region', { name: 'Prière de sainte Gertrude au saint du jour' });
+	await expect(gertrude.locator('.lecture').first()).toContainText('des bienheureux Soter et Caius, vos Martyrs et Souverains Pontifes');
+	await expect(gertrude.locator('details.latin')).toContainText('Sotérem et Cajum');
+	await expect(gertrude).toContainText('mis au pluriel comme la p. 2 le prescrit');
+	await expect(gertrude).not.toContainText('Hugueny');
+	await expect(gertrude.getByRole('link', { name: 'p. 1-2' })).toHaveAttribute('href', /france-offices-fr-1936-2$/);
+});
+
 test('sans traduction ancienne, le latin tient la même place dans la prière', async ({ page }) => {
 	await page.goto('/saint?date=2027-09-03');
 	const gertrude = page.getByRole('region', { name: 'Prière de sainte Gertrude au saint du jour' });
