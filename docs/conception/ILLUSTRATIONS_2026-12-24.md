@@ -63,6 +63,13 @@ le musée ne donne pas plus, restent sous 1000 de large (la plus petite, `innoce
 
 **Pendant le chargement** (audit, M2) : la teinte moyenne de l'œuvre (`fond`) emplit la niche ; en grand, la petite image attend dessous.
 
+**Coins des œuvres rondes, cintrées ou à pignon** (26 déc.) : le fond de la photographie du musée (blanc, gris ou noir), hors du
+panneau, est rendu transparent dans les deux tailles ; il prend la couleur du cadre, le jour, la nuit, en latine et en grecque.
+51 œuvres, nommées une à une par `detourage` dans `illustrations.json` (points de départ, seuil), chacune contrôlée à l'œil ;
+rien n'est deviné à la construction. L'œuvre n'est pas touchée, son cadre ancien compris. Derrière elles, pas de teinte d'attente
+(`derriere()`), sauf sur les vantaux de la carte de communion, qui doivent couvrir la carte : la couleur du fond de la page.
+Deux autres avaient une bande blanche au bord : simple recadrage.
+
 **Cadrage** : `centre` (en %) dit quel point garder quand l'image est recadrée ; réglé à l'œil, œuvre par œuvre, sur des planches.
 
 **Contempler** : toucher une image l'ouvre en plein écran (`Contempler.svelte`), entière, agrandie si on la touche encore, avec titre,
@@ -116,7 +123,7 @@ Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardé
 (4 s), le service worker donne la petite à la place. Ce qui suit vaut pour les petites.
 
 26 Mo (18 communes, 7,6 de fonds d'or réservés au grec), hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
-refaite doit donc **changer de nom** (`id`), sinon les appareils gardent l'ancienne. Celles qui ne sont plus livrées sont effacées
+refaite doit donc **changer de nom** (`id`, suffixe `-2`, à la même place dans la liste pour ne pas changer la rotation), sinon les appareils gardent l'ancienne. Celles qui ne sont plus livrées sont effacées
 de l'appareil au téléchargement suivant.
 
 ## Ajouter une œuvre
@@ -124,6 +131,9 @@ de l'appareil au téléchargement suivant.
 Une entrée dans `oeuvres` (notice, `fichier`, `recadrage` en % : gauche, haut, droite, bas), puis
 `python engine/illustrations/construire.py`, qui télécharge, recadre, réduit dans les deux tailles, et écrit les dimensions, la
 teinte moyenne et la mesure de la couleur. Les serveurs de Washington et du Getty donnent directement le détail voulu (`pct:` dans `fichier`).
+
+Œuvre qui n'est pas rectangulaire : ajouter `detourage` (explications en tête de `construire.py`) et regarder le résultat sur un
+fond vif, dans les deux tailles, surtout si un vêtement ou un fond peint touche le bord avec la même teinte.
 
 ## Manques
 

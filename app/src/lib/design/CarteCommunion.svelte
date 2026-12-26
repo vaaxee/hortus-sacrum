@@ -421,7 +421,7 @@
 									sizes="(orientation: portrait) 100vw, 40rem"
 									alt=""
 									style:object-position={cadrage(oeuvre)}
-									style:background="{oeuvre.fond} url({fichier(oeuvre)}) {cadrage(oeuvre)} / cover"
+									style:background="{oeuvre.detourage ? 'var(--hs-fond)' : oeuvre.fond} url({fichier(oeuvre)}) {cadrage(oeuvre)} / cover"
 								/>
 							</div>
 						{:else}

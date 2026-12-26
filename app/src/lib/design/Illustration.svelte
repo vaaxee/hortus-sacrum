@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { pushState } from '$app/navigation';
 	import { page } from '$app/state';
-	import { cadrage, credit, fichier, srcset, type Oeuvre } from '../illustrations.ts';
+	import { cadrage, credit, derriere, fichier, srcset, type Oeuvre } from '../illustrations.ts';
 	import Contempler from './Contempler.svelte';
 
 	/**
@@ -64,7 +64,7 @@
 	{@const large = !remplit && oeuvre.l > oeuvre.h * 1.15}
 	<figure class="illustration" class:large class:pleine={remplit} style="--taille: {pleine && !remplit ? '11rem' : taille}">
 		<div class="niche" style="aspect-ratio: {remplit ? '1 / 1.02' : large ? oeuvre.l / oeuvre.h : 3 / 4}">
-			<div class="oeuvre" style:background={oeuvre.fond}>
+			<div class="oeuvre" style:background={derriere(oeuvre)}>
 				{#if contempler}
 					<button class="brut voir" bind:this={bouton} onclick={ouvrir} aria-haspopup="dialog" title="Voir en grand"
 						>{@render image(oeuvre)}</button

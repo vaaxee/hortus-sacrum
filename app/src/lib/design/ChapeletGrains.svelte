@@ -10,7 +10,7 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
 	import { CADRE, CHEMIN, garderGrain, grainDit, GRAINS, PARTS, PAS, pasDe } from '../chapelet.ts';
-	import { cadrage, credit, fichier, type Oeuvre } from '../illustrations.ts';
+	import { cadrage, credit, derriere, fichier, type Oeuvre } from '../illustrations.ts';
 	import { garderAllume } from '../veille.ts';
 	import Ornement from './Ornement.svelte';
 
@@ -94,7 +94,7 @@
 		<span class="croix" aria-hidden="true"><Ornement nom="croix-pattee" taille={20} /></span>
 		<span class="niche chapelet-niche" aria-hidden="true">
 			{#each oeuvres as o, i (i)}
-				{#if o}<img src={fichier(o)} alt="" class:vu={i === dizaine} style:object-position={cadrage(o)} style:background={o.fond} />{/if}
+				{#if o}<img src={fichier(o)} alt="" class:vu={i === dizaine} style:object-position={cadrage(o)} style:background={derriere(o)} />{/if}
 			{/each}
 		</span>
 	</button>
