@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
-	import { couronnesDeLaBase, type Couronne } from '#lib/couronnes.ts';
+	import { couronnesDeLaBase, dateFr as dateLongue, enCoursDeLaBase, type Couronne, type EnCours } from '#lib/couronnes.ts';
+	import Embleme from '#lib/design/Couronne.svelte';
 	import { creer, db, enregistrer, mettreALaCorbeille, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
@@ -106,8 +107,10 @@
 		nouveau = null;
 	}
 	let tresor = $state<Couronne[]>([]);
+	let enCours = $state<EnCours[]>([]);
 	$effect(() => {
 		couronnesDeLaBase(jourCourant.date).then((c) => (tresor = c));
+		enCoursDeLaBase(jourCourant.date).then((q) => (enCours = q));
 	});
 	let ouverte = $state('');
 	const GENRES: [Couronne['genre'], string][] = [
@@ -255,13 +258,14 @@
 									onclick={() => (ouverte = ouverte === c.id ? '' : c.id)}
 									aria-expanded={ouverte === c.id}
 								>
-									<span class="nom"
-										>✠ {c.titre}{#if c.fois > 1}
-											<span class="fois">({c.fois}e fois)</span>{/if}</span
-									>
-									<span class="quand"
-										>{new Date(c.date + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</span
-									>
+									<Embleme {c} />
+									<span class="mots">
+										<span class="nom"
+											>{c.titre}{#if c.fois > 1}&nbsp;<span class="fois">({c.fois}e fois)</span>{/if}</span
+										>
+										<span class="quand">{c.quete}</span>
+										<span class="quand date">{dateLongue(c.date)}</span>
+									</span>
 								</button>
 								{#if ouverte === c.id}<CarteCouronne {c} />{/if}
 							</li>
@@ -271,6 +275,22 @@
 			{/each}
 		{:else}
 			<p class="vide">Aucune couronne encore. La première viendra avec la première série menée jusqu’au bout.</p>
+		{/if}
+		{#if enCours.length}
+			<h3 class="pc">En cours</h3>
+			<ul>
+				{#each enCours as q (q.id)}
+					<li class="couronne">
+						<div class="ligne-couronne attente">
+							<Embleme c={q} esquisse />
+							<span class="mots">
+								<span class="nom">{q.quete}</span>
+								<span class="quand">{q.fait} sur {q.total}</span>
+							</span>
+						</div>
+					</li>
+				{/each}
+			</ul>
 		{/if}
 	</section>
 
@@ -368,13 +388,27 @@
 		color: inherit;
 		font: inherit;
 		display: flex;
-		flex-wrap: wrap;
-		gap: 4px 12px;
-		align-items: baseline;
+		gap: var(--hs-e4);
+		align-items: center;
 		width: 100%;
 		text-align: left;
 		cursor: pointer;
-		padding: 0;
+		padding: 4px 0;
+	}
+	.attente {
+		cursor: default;
+	}
+	.mots {
+		display: grid;
+		flex: 1;
+		min-width: 0;
+		line-height: 1.35;
+	}
+	.mots .nom {
+		font-size: 1.1875rem;
+	}
+	.mots .date {
+		font-style: normal;
 	}
 	.fois {
 		color: var(--hs-encre-douce);
