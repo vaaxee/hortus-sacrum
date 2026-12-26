@@ -97,6 +97,9 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   au retour, elle s'y range (340 ms), et la case dessine son brin ensuite. Une page dit qu'elle est prête par `data-prete` sur
   `<main>` ; au-delà de 900 ms, ou sans l'API, ou avec le mouvement réduit, ou pendant le glissement de retour d'iOS, le changement
   est immédiat. Quitter une prière sans la cocher ramène aussi à sa ligne. Pas de vignettes dans la liste : une image par page.
+- **Pages aérées** (26 déc., branche `claude/pages-aerees`) : les pages d'Aujourd'hui qui réunissent plusieurs prières s'entrecoupent
+  de petites œuvres (trois au plus) et d'ornements ; règles dans `ILLUSTRATIONS_2026-12-24.md`, « Pages aérées ». Calcul pur dans
+  `app/src/lib/aeration.ts`, déduit de la composition : ne rien déclarer à côté du programme.
 - **Le jour courant** (24 déc., branche `claude/date-du-jour`) : une seule source, `app/src/lib/jour.svelte.ts` (règles pures dans
   `jour.ts`) ; ne plus écrire `iso(new Date())` dans une page, mais `dateDeLaPage()` ou `jourCourant.date`. La liste, les
   calendriers et les dévotions changent à minuit (heure locale) et au retour sur l'app. Une page où l'on prie ou lit
