@@ -9,7 +9,9 @@ Demande de l'utilisateur : « ce serait bien d'avoir plus d'illustrations, sur l
   couleur ». Donc **des œuvres en couleur seulement**. Retirées : les 68 gravures, et 15 peintures ou enluminures presque sans couleur
   ou trop sombres en petit. Ajoutées : 182. Total : 231 (124 tableaux, 107 enluminures).
 - **Où** : cartes de communion ; écran d'accueil et Aujourd'hui ; pages de prière et méditation ; saint, mois et calendrier.
-- **Discrétion** : une image par page, en tête, jamais au milieu du texte.
+- **Discrétion** : une image par page, en tête, jamais au milieu du texte. **Seule exception, les trois bréviaires** (décision de
+  l'utilisateur, 26 déc. : « il faut plusieurs illustrations à chaque fois dans ces bréviaires, pour le début, pour l'hymne et les
+  autres trucs, 1 par catégorie ») : voir Bréviaires.
 
 ## Règles tenues
 
@@ -77,7 +79,7 @@ auteur, date, musée et lien vers la notice. Le bouton retour du téléphone, É
 
 ## Bréviaires (26 déc.)
 
-À l'office, une œuvre par heure, à la manière des livres d'heures (`heures` dans `illustrations.json`, `oeuvreDeLHeure()`) :
+L'œuvre qui ouvre l'heure, à la manière des livres d'heures (`heures` dans `illustrations.json`, `oeuvreDeLHeure()`) :
 
 | Heure | Officium parvum | Petit bréviaire du Sacré-Cœur |
 |---|---|---|
@@ -96,7 +98,30 @@ le Sacré-Cœur. Au Bréviaire romain : les autres œuvres de la fête ou du sai
 par heure ; une quarantaine de jours n'en ont pas huit, et l'une y revient.
 
 Le tour change chaque jour ; dans l'heure, l'œuvre ne change pas. Jamais celle d'Aujourd'hui. Toutes en hauteur, et leur place
-est gardée : rien ne bouge au chargement ni d'une heure à l'autre. Un office inséré dans une pratique garde la seule œuvre de la page.
+est gardée : rien ne bouge au chargement. Un office inséré dans une pratique garde la seule œuvre de la page : c'est une prière parmi
+d'autres, et la règle « une par page » y vaut toujours.
+
+### Une œuvre par partie de l'heure
+
+`enluminures` dans `illustrations.json`, `app/src/lib/office/enluminures.ts`. Les parties sont trouvées aux titres que le texte porte
+déjà ; aucun mot n'est changé, et une heure qui n'a pas une partie n'a pas son œuvre. Une par partie, non une par psaume.
+
+| Partie | Bréviaire romain | Officium parvum | Petit bréviaire du Sacré-Cœur |
+|---|---|---|---|
+| Hymne | la fête, sinon le temps, les clercs au chœur, les anges musiciens | anges musiciens, chœur, la Vierge | anges musiciens, chœur, l'Eucharistie |
+| Psaumes | l'image propre du premier psaume qui en a une (1, 26, 38, 80, 97, 109, pénitence), sinon David | de même | (pas de psaumes) |
+| Leçons, capitule | le saint ou la fête, sinon la scène ou l'auteur du passage | la scène ou l'auteur du passage | |
+| Cantique | Benedictus : Zacharie, naissance de saint Jean-Baptiste ; Magnificat : Visitation ; Nunc dimittis : Présentation | de même | |
+| Oraison | le Christ en majesté, la Sainte Face | la Vierge | le Sacré-Cœur, le Précieux Sang, la Sainte Face |
+
+- **Choix** : même date, mêmes œuvres. Jamais deux fois la même dans une heure, jamais celle d'Aujourd'hui ; une œuvre ne revient dans
+  la journée que si son sujet n'en a plus d'autre. Tout est calculé pour l'office entier (`enluminuresDuJour()`), et vérifié sur
+  chaque heure de l'année, dans les deux directions.
+- **Mise en page** (`Office.svelte`) : au téléphone, la grande œuvre suit les onglets des heures ; au livre ouvert, elle tient la page
+  de gauche. Les miniatures vont à droite et à gauche tour à tour, le texte autour d'elles ; le cantique de l'Évangile tient le milieu.
+  Une initiale découpée n'a pas de cadre. Psaumes en regard : la miniature est au-dessus des deux colonnes, jamais dedans.
+- **Crédits** : sous la grande œuvre ; pour les miniatures, « Enluminures de cette heure », au pied de l'heure.
+- Mode église et impression : le texte seul, comme partout.
 
 ## Lectures (26 déc.)
 
@@ -148,7 +173,7 @@ la roue, dont la rosace est déjà l'image. Une fiche en cours de modification n
 Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent
 (4 s), le service worker donne la petite à la place. Ce qui suit vaut pour les petites.
 
-27 Mo (19 communes, 7,6 de fonds d'or réservés au grec), hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
+28,5 Mo (21 communes, 7,6 de fonds d'or réservés au grec), hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
 refaite doit donc **changer de nom** (`id`, suffixe `-2`, à la même place dans la liste pour ne pas changer la rotation), sinon les appareils gardent l'ancienne. Celles qui ne sont plus livrées sont effacées
 de l'appareil au téléchargement suivant.
 

@@ -1,0 +1,32 @@
+1-107.1 nihil es,>nihil est, ;; computati>computari
+1-108.1 pra>præ
+1-110.2 mon rec>non rec
+1-112.2 ]psa>Ipsa
+1-112.3 (Tit , III. &>(Tit., IV, 4.)
+1-113.1 = Magnus Dominus et laudabilis nimis ; parvulus Dominus et amabilis nimis. (S. Bern., de Nativ.)
+1-113.4 = Præbe, fili mi, cor tuum mihi. (Prov., XXIII, 26.)
+1-113.5 = Parvulus Dominus et amabilis nimis.
+1-114.1 = Video cœlos apertos, et Filium hominis stantem a dextris Dei. (Act., VII, 55.)
+1-115.3 sapientis et>sapientiæ et ;; loquebatur,>loquebatur.
+1-115.4 tan- «quam>tanquam
+1-116.2 (Act,>(Act.,
+1-116.4 (Act. ,>(Act.,
+1-117.1 (Eccli>(Eccli., I, 29.)
+1-117.2 -
+1-117.3 XII, 23>XIII, 23
+1-118.2 alterutzuia->alterutrum.
+1-119.1 XII, 54>XIII, 34
+1-119.5 sufücit>sufficit
+1-121.1 = Momentaneum et leve tribulationis nostræ... æternum gloriæ pondus operatur in nobis. (II Cor., IV, 17.)
+1-121.3 moriende>moriendo ;; sunt. .>sunt.
+1-124.1 Dei,>Dei.
+1-125.1 = Luc., II, 10-12.
+1-127.1 Cum,simp>Cum simp
+1-127.2 = Luc., II, 10.
+1-127.4 est. (Luc,>est. (Luc.,
+1-128.1 qus audierant et videret>quæ audierant et viderant
+1-131.1 Lxxxux, 40>LXXXIII, 10
+1-133.1 usque>usquedum ;; (Luc. II, 30.)>(Luc. XII, 50.)
+1-133.2 lasoratur>laboratur ;; ; aut> ; aut
+1-135.2 94>21
+1-135.3 0 Jesu. esto mihi Jesus,>O Jesu, esto mihi Jesus.

@@ -426,8 +426,10 @@ symboles chrétiens (le Profil est une fleur de lys).
 - **Do** composer le texte liturgique au fer à gauche dès qu'il porte ℣/℟ ou des retours de ligne.
 - **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page en tête, créditée, en couleur (ni gravure, ni
   image en deux tons) ; seules exceptions, demandées par l'utilisateur : les vignettes des deux cartes de communion.
-  L'office en montre une par heure : une seule à la fois, à côté des bréviaires en une colonne, page de gauche du livre ouvert.
-  De même toutes les pages de Lecture (`Ouverture.svelte`) : la scène ou l'auteur du passage, jamais l'œuvre d'Aujourd'hui.
+  **Les trois bréviaires en ont plusieurs**, décision de l'utilisateur du 26 déc. : une grande ouvre l'heure (en tête du texte, ou page
+  de gauche du livre ouvert), puis une miniature par partie présente, à droite et à gauche tour à tour, le cantique au milieu
+  (`enluminure`, `Office.svelte`) ; crédits au pied de l'heure. Nulle part ailleurs.
+  Toutes les pages de Lecture (`Ouverture.svelte`) : la scène ou l'auteur du passage, jamais l'œuvre d'Aujourd'hui.
 - **Do** vérifier chaque écran dans les quatre combinaisons (latine/grecque × jour/nuit), au téléphone et au bureau.
 
 ### Don't:

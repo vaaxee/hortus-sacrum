@@ -1,0 +1,43 @@
+1-136.1 coelestium>cœlestium ;; glo» ita>gloria ;; I, 9>II, 9
+1-136.2 = Fulgura in pluviam fecit. (Ps. CXXXIV. Jer., LI, 16.)
+1-137.1 5.>3.
+1-137.2 = Omnis qui cumque invocaverit nomen Domini, salvus erit. (Act., II, 21.)
+1-137.2 + Nec aliud nomen est sub cœlo datum hominibus, in quo oporteat nos salvos fieri. (Act., IV, 12.)
+1-137.3 fn nomine>in nomine ;; 25>23
+1-137.5 = Adjutorium nostrum in nomine Domini. (Ps. CXXIII, 8.)
+1-137.5 + Beatus vir cujus est nomen Domini spes ejus. (Ps. XXXIX, 5.)
+1-138.1 = Si tentaris diabolo, si ab hominibus opprimeris, si conficeris ægritudine, si doloribus fatigaris, si concuteris formidine, si dubietate pulsaris, Jesu nomen dicito.
+1-138.2 . .>.
+1-138.3 = O nomen dulce, nomen delectabile, nomen bonæ spei.
+1-138.5 jubilus,>jubilus.
+1-139.1 5.>3.
+1-139.2 56>36
+1-143.3 = Si, omni anno, unum vitium extirparemus, cito vere perfecti efficeremur. (I Imit., XI, 5.)
+1-143.4 -
+1-144.1 vobis*cor>vobis cor
+1-144.2 gezer., 1H, 11 A)>(Jer., XII, 11.)
+1-146.1 -
+1-146.2 -
+1-147.1 ves.>vos.
+1-148.1 II, 4-6>III, 4-6
+1-148.2 Éyiph>Épiph
+1-148.3 est Des>est Dei
+1-148.4 Dei 1>Dei !
+1-149.1 = Benedictus Deus..., qui prædestinavit nos in adoptionem filiorum..., secundum propositum voluntatis suæ, in laudem gloriæ gratiæ suæ. (Eph., I, 3 et seq.)
+1-149.2 (Jer, Thren., sm, 99.>(Jer., Thren., III, 22.
+1-149.3 49>10
+1-150.1 Roz>Rom
+1-153.1 Mattb>Matth
+1-153.2 . EE>.
+1-155.1 40>10
+1-155.4 ^ Offert>Offert ;; Peris>Paris
+1-157.2 Dec plac>Deo plac ;; (Bom, III, 1>(Rom., XII, 1
+1-159.1 = Ps. XLI, 2, 3.
+1-159.2 hsc>hæc ;; suo,>suo.
+1-161.1 = Beata anima quæ Dominum in se loquentem audit... Beatæ plane aures quæ non vocem foris sonantem, sed intus auscultant veritatem docentem. (III Imit., I, 1.)
+1-164.2 bone>bonæ
+1-164.3 (le. Lvit, 21.)>(Is. LVII, 21.)
+1-165.1 = Quid simplici oculo quietius, et quid liberius nil desiderante in terris ? (III Imit., XXXI, 1.)
+1-165.2 = Matth., II, 8.
+1-166.1 Joon>Joan
+1-167.1 se ei>sed ei ;; mortuus, est>mortuus est
