@@ -564,6 +564,53 @@ body {
 	font-variant-numeric: lining-nums;
 }
 
+/* la respiration porte déjà l'espace */
+.hs .aere .souffle + :is(.priere, .editorial) {
+	margin-top: 0;
+}
+/* page aérée : la prière qui suit une respiration s'ouvre par la même initiale */
+.hs .aere .lecture > p.incipit {
+	display: flow-root;
+}
+.hs .aere .lecture > p.incipit::first-letter {
+	float: left;
+	font-family: var(--hs-titre);
+	font-weight: 500;
+	font-style: normal;
+	font-size: 3.55em;
+	line-height: 0.82;
+	margin: 0.07em 0.09em -0.05em 0;
+	color: var(--hs-rubrique);
+}
+/* les prières qu'un même texte réunit sous ses titres : trois losanges d'or devant chacune */
+.hs .aere .priere > .lecture > h3:not(:first-child)::before {
+	content: '';
+	display: block;
+	height: 7px;
+	margin-bottom: var(--hs-e3);
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 45 7' fill='%23d9b66d'%3E%3Cpath d='M22.5 0L26 3.500L22.500 7L19 3.500ZM7 1.500L9 3.500L7 5.500L5 3.500ZM38 1.500L40 3.500L38 5.500L36 3.500Z'/%3E%3C/svg%3E")
+		50% 0 / 45px 7px no-repeat;
+}
+@media print {
+	.hs .aere .priere > .lecture > h3::before {
+		display: none !important;
+	}
+}
+/* l'initiale ornée : dans un carré à filet d'or, sur un rinceau (ornement de l'app) */
+.hs .aere[data-air='b'] .lecture.ornee > p.incipit::first-letter,
+.hs .aere[data-air='c'] .souffle:not(.avec-oeuvre) + * .lecture.ornee > p.incipit::first-letter,
+.hs .aere[data-air='c'] .souffle:not(.avec-oeuvre) + .priere > .lecture.ornee > p.incipit::first-letter {
+	font-size: 3.45em;
+	line-height: 1;
+	padding: 0.06em 0.17em 0.1em;
+	margin: 0.09em 0.16em 0 0;
+	border: 1px solid var(--hs-or);
+	background:
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60' fill='none' stroke='%23d9b66d' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M4 56C4 40 14 34 20 40C25 46 15 51 13 46M4 40C4 24 14 18 18 25C21 31 12 34 11 29M56 4C56 20 46 26 40 20C35 14 45 9 47 14M56 20C56 36 46 42 42 35C39 29 48 26 49 31M20 56C34 56 38 48 32 45C27 43 25 50 30 50M40 4C26 4 22 12 28 15C33 17 35 10 30 10'/%3E%3C/svg%3E")
+			0 0 / 100% 100% no-repeat,
+		color-mix(in srgb, var(--hs-or) 14%, var(--hs-fond));
+}
+
 /* ---- heures d'un office : bascules de petites capitales, comme les puces de filtre ----
    (le composant de l'office garde sa logique ; seule l'apparence est reprise ici) */
 .hs .office .heures button.heure {
