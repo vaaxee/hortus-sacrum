@@ -863,8 +863,8 @@
 		line-height: 1.4;
 	}
 	.frise {
-		--force: 32%;
-		--force-dim: 52%;
+		--force: 26%;
+		--force-dim: 41%;
 	}
 	.semaine,
 	.grille {
