@@ -1,9 +1,10 @@
 <script lang="ts">
+	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { jourDu, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
-	import { chargerIllustrations, illustrationDuSaint, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { chargerIllustrations, illustrationDuSaint, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { rendre, rendreLecture } from '#lib/markup.ts';
@@ -23,8 +24,9 @@
 	let jour: Jour | undefined = $state();
 	let breviaire = $state<Recueil | null>(null);
 	let charge = $state(false);
-	let illustrations = $state.raw<DonneesIllustrations | null>(null);
-	chargerIllustrations().then((d) => (illustrations = d));
+	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrationsLivrees = d));
+	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	const oeuvre = $derived(illustrations && jour ? illustrationDuSaint(illustrations, jour) : null);
 	let latin = $state(false);
 	$effect(() => {

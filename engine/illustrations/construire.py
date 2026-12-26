@@ -7,7 +7,7 @@ l'original du musée le permet, jamais agrandie ; chargée seulement là où l'i
     python engine/illustrations/construire.py --tout     # tout refaire
 
 Des œuvres en couleur seulement : une image presque sans couleur est signalée ici et refusée par
-le test illustrations.test.ts. Écrits dans le JSON : les dimensions (`l`, `h`, et `grand` : largeur et hauteur du grand
+le test illustrations.test.ts. `grecques` : les fonds d'or réservés à la direction grecque, préparés de même. Écrits dans le JSON : les dimensions (`l`, `h`, et `grand` : largeur et hauteur du grand
 fichier), la mesure de la couleur (`couleur`) et la teinte moyenne (`fond`), montrée pendant le chargement. Les fichiers qui ne sont plus dans le JSON sont retirés.
 """
 
@@ -31,7 +31,7 @@ GRAND = (1200, 1800)
 QUALITE = {PETIT: 68, GRAND: 62}
 SEUIL = 9
 # marge rognée par défaut, en % : le bord du papier et le fond de la photographie
-MARGE = {"tableau": [1, 1, 1, 1], "enluminure": [2, 2, 2, 2]}
+MARGE = {"tableau": [1, 1, 1, 1], "enluminure": [2, 2, 2, 2], "émail": [1, 1, 1, 1]}
 
 
 def telecharger(url: str) -> bytes:
@@ -52,6 +52,8 @@ def adresse_grande(o: dict) -> str:
     u = o["fichier"]
     if "clevelandart" in u:
         return u.replace("_web.jpg", "_print.jpg")
+    if "metmuseum" in u:
+        return u.replace("/web-large/", "/original/")
     if "artic.edu" in u:  # au-delà de 1200, ce serveur renvoie 843
         info = json.loads(telecharger(u.split("/full/")[0] + "/info.json"))
         return u.replace("/843,/", "/1200,/") if info["width"] >= 1200 else u
@@ -92,27 +94,32 @@ def main() -> None:
     for dossier in (CIBLE, GRANDES):
         dossier.mkdir(parents=True, exist_ok=True)
     tout = "--tout" in sys.argv
+    oeuvres = donnees["oeuvres"] + donnees["grecques"]
 
     def une(o: dict) -> None:
         im = une_taille(o, CIBLE, PETIT, tout)
         o["l"], o["h"] = im.size
         o["couleur"] = round(couleur(im), 1)
         o["fond"] = "#%02x%02x%02x" % im.convert("RGB").resize((1, 1), Image.BOX).getpixel((0, 0))
-        o["grand"] = list(une_taille(o, GRANDES, GRAND, tout).size)
+        grand = une_taille(o, GRANDES, GRAND, tout)
+        if grand.width < im.width:  # le Met donne parfois un « original » plus petit que son image d'écran
+            im.save(GRANDES / f"{o['id']}.webp", "WEBP", quality=QUALITE[PETIT], method=6)
+            grand = im
+        o["grand"] = list(grand.size)
         if o["couleur"] < SEUIL:
             print(f"presque sans couleur : {o['id']} ({o['couleur']})")
 
     with ThreadPoolExecutor(4) as ex:
-        list(ex.map(une, donnees["oeuvres"]))
-    ids = {o["id"] for o in donnees["oeuvres"]}
+        list(ex.map(une, oeuvres))
+    ids = {o["id"] for o in oeuvres}
     for f in [*CIBLE.glob("*.webp"), *GRANDES.glob("*.webp")]:
         if f.stem not in ids:
             f.unlink()
     DONNEES.write_text(json.dumps(donnees, ensure_ascii=False, indent="\t") + "\n", encoding="utf-8")
     for dossier in (CIBLE, GRANDES):
         poids = sum(f.stat().st_size for f in dossier.glob("*.webp"))
-        print(f"{dossier.name} : {len(donnees['oeuvres'])} œuvres, {poids / 1e6:.1f} Mo")
-    restees = [f"{o['id']} ({o['grand'][0]})" for o in donnees["oeuvres"] if o["grand"][0] < 1000]
+        print(f"{dossier.name} : {len(oeuvres)} œuvres, {poids / 1e6:.1f} Mo")
+    restees = [f"{o['id']} ({o['grand'][0]})" for o in oeuvres if o["grand"][0] < 1000]
     print(f"grand fichier de moins de 1000 de large ({len(restees)}) : {', '.join(restees)}")
 
 

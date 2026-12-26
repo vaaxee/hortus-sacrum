@@ -29,7 +29,7 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 		!f.startsWith('/illustrations/') &&
 		!f.startsWith('/oeuvres/')
 );
-// Ces mêmes fichiers (~39 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
+// Ces mêmes fichiers (~47 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
 // lancement avec réseau, puis à chaque ouverture : seuls les fichiers manquants sont pris) : sur un appareil sans
 // carte SIM, l'app doit tout avoir avant de quitter le wifi.
 const D_AVANCE = assets

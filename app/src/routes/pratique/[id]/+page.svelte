@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { direction } from '#lib/apparence.ts';
 	import { tick, untrack } from 'svelte';
 	import { afterNavigate, beforeNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
@@ -10,7 +11,7 @@
 	import ChapeletGrains from '#lib/design/ChapeletGrains.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
-	import { chargerIllustrations, choisir, illustrationDePage, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { chargerIllustrations, choisir, illustrationDePage, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import ModeEglise from '#lib/ModeEglise.svelte';
@@ -62,8 +63,9 @@
 	});
 	const lienVariante = (d: string) =>
 		page.url.pathname + (d === date ? laDate.suffixe : `${laDate.suffixe ? `${laDate.suffixe}&` : '?'}voir=${d}`);
-	let illustrations = $state.raw<DonneesIllustrations | null>(null);
-	chargerIllustrations().then((d) => (illustrations = d));
+	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrationsLivrees = d));
+	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	const oeuvre = $derived(illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour) : null);
 	const titre = $derived(ligne?.titre ?? lecture?.titre ?? '');
 

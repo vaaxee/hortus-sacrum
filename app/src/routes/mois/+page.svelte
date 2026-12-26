@@ -1,9 +1,10 @@
 <script lang="ts">
+	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { MOIS_DEVOTION } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
-	import { chargerIllustrations, illustrationDuMois, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { chargerIllustrations, illustrationDuMois, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendreLecture } from '#lib/markup.ts';
 	import { chargerRecueil, NOM_COURT, recueilDuMois as livreDuMois, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
@@ -14,8 +15,9 @@
 	const mois = $derived(Number(date.slice(5, 7)));
 	const jourDuMois = $derived(Number(date.slice(8, 10)));
 	const dev = $derived(MOIS_DEVOTION[mois]);
-	let illustrations = $state.raw<DonneesIllustrations | null>(null);
-	chargerIllustrations().then((d) => (illustrations = d));
+	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (illustrationsLivrees = d));
+	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	const oeuvre = $derived(illustrations && illustrationDuMois(illustrations, Number(date.slice(0, 4)), mois));
 	let recueil = $state<Recueil | null>(null);
 	$effect(() => {

@@ -86,3 +86,15 @@ test('toucher l’image : l’œuvre en plein écran, agrandie, refermée par le
 	await expect(salle).toHaveCount(0);
 	await expect(page).toHaveURL(/calendrier\?m=2027-05/);
 });
+
+test('direction grecque : un fond d’or, et l’œuvre commune revient en direction latine', async ({ page }) => {
+	await page.addInitScript(() => {
+		if (!localStorage.getItem('hs-da')) localStorage.setItem('hs-da', 'grecque');
+	});
+	await chargee(page, '/saint?date=2027-11-30');
+	await expect(page.locator('.illustration img').first()).toHaveAttribute('src', '/illustrations/andre-martini.webp');
+	await page.evaluate(() => localStorage.setItem('hs-da', 'latine'));
+	await page.reload();
+	await expect(image(page)).toBeVisible({ timeout: 60_000 });
+	await expect(page.locator('.illustration img').first()).not.toHaveAttribute('src', '/illustrations/andre-martini.webp');
+});

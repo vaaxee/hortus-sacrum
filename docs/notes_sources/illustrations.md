@@ -236,3 +236,137 @@ enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
 | `gregoire-crivelli` | Saint Grégoire, livre d’heures | Taddeo Crivelli, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.172v](https://www.getty.edu/art/collection/object/103S74) | CC0 |
 | `limbes-benvenuto` | Le Christ aux limbes | Benvenuto di Giovanni, v. 1491 | [National Gallery of Art, Washington, 1952.5.54](https://www.nga.gov/collection/art-object-page.41669.html) | CC0 |
 | `catherine-sienne-chicago` | Sainte Catherine de Sienne | Lo Spagna, 1510-1515 | [Art Institute of Chicago, 1937.1008](https://www.artic.edu/artworks/25778) | domaine public (CC0) |
+
+## Fonds d'or réservés à la direction grecque (26 déc. 2026)
+
+121 œuvres, clé `grecques` du JSON, montrées seulement en direction grecque. Licence lue dans les données publiques de chaque musée
+(Getty : CC0 dans la notice de l'objet ; Metropolitan : `isPublicDomain` ; National Gallery : `openaccess` ; Cleveland : `CC0`).
+Toutes regardées une à une, puis dans le carré du tapis.
+
+Écartés : les manuscrits grecs du Walters Art Museum, dont les pages donnent des licences qui se contredisent (CC0 sur la page d'accès,
+CC BY 3.0 sur la notice de chaque manuscrit), et ce qui était trop abîmé, sans couleur ou nu,
+ainsi qu'une Trinité en trois personnes identiques (Metropolitan, 1975.1.2476).
+
+| Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
+|---|---|---|---|---|
+| `maries-myrophores-byzance` | L’Ange et les saintes femmes au tombeau, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.74v](https://www.getty.edu/art/collection/object/103S25) | CC0 |
+| `maries-tombeau-ratisbonne` | Les Saintes Femmes au tombeau, bénédictionnaire | Ratisbonne, Allemagne, v. 1030-1040 | [J. Paul Getty Museum, Los Angeles, 83.MI.90.40v](https://www.getty.edu/art/collection/object/105V8R) | CC0 |
+| `maries-tombeau-angleterre` | Les Saintes Femmes au tombeau, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.81](https://www.getty.edu/art/collection/object/109DN8) | CC0 |
+| `resurrection-psautier` | La Résurrection, psautier | Allemagne, milieu du XIIIe siècle | [The Metropolitan Museum of Art, New York, 25.204.3](https://www.metmuseum.org/art/collection/search/466624) | CC0 |
+| `limbes-byzance` | Le Christ aux limbes, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.191v](https://www.getty.edu/art/collection/object/103S2A) | CC0 |
+| `limbes-vanni` | Le Christ aux limbes | Andrea Vanni, années 1380 | [National Gallery of Art, Washington, 2014.79.711.c](https://www.nga.gov/collection/art-object-page.198424.html) | CC0 |
+| `noli-angleterre` | « Ne me touchez pas », Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.84](https://www.getty.edu/art/collection/object/109DN1) | CC0 |
+| `emmaus-angleterre` | Les Disciples d’Emmaüs, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.85v](https://www.getty.edu/art/collection/object/109CY6) | CC0 |
+| `cene-emmaus-angleterre` | Le Repas d’Emmaüs, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.87](https://www.getty.edu/art/collection/object/109CYQ) | CC0 |
+| `apparition-angleterre` | Le Christ apparaît aux Apôtres, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.88v](https://www.getty.edu/art/collection/object/109CY3) | CC0 |
+| `thomas-angleterre` | Saint Thomas touche les plaies du Christ, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.89](https://www.getty.edu/art/collection/object/109CY2) | CC0 |
+| `lazare-angleterre` | La Résurrection de Lazare, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.61](https://www.getty.edu/art/collection/object/109DMF) | CC0 |
+| `larmes-san-giovanni` | Le Christ essuie les larmes des élus, antiphonaire | Maître de l’antiphonaire de San Giovanni Fuorcivitas, v. 1330-1340 | [J. Paul Getty Museum, Los Angeles, 2015.57](https://www.getty.edu/art/collection/object/109M3G) | CC0 |
+| `agonie-byzance` | L’Agonie au jardin des Oliviers, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.68](https://www.getty.edu/art/collection/object/103S24) | CC0 |
+| `agonie-angleterre` | L’Agonie au jardin des Oliviers, Vie du Christ en images | Angleterre, v. 1480-1490 | [J. Paul Getty Museum, Los Angeles, 2008.3.64](https://www.getty.edu/art/collection/object/109DMK) | CC0 |
+| `flagellation-angleterre` | La Flagellation, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.68](https://www.getty.edu/art/collection/object/109DMP) | CC0 |
+| `flagellation-flandre` | La Flagellation, psautier | Flandre, milieu du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 85.MK.239.12v](https://www.getty.edu/art/collection/object/105TRW) | CC0 |
+| `portement-angleterre` | Le Portement de croix, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.69v](https://www.getty.edu/art/collection/object/109DMW) | CC0 |
+| `portement-tzafouris` | Le Portement de croix | Nicolas Tzafouris, Crète, v. 1489-1500 | [The Metropolitan Museum of Art, New York, 29.158.746](https://www.metmuseum.org/art/collection/search/437855) | CC0 |
+| `cote-angleterre` | Le Côté du Christ percé par la lance, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.78](https://www.getty.edu/art/collection/object/109DMZ) | CC0 |
+| `cene-ugolino` | La Cène | Ugolino da Siena, v. 1325 | [The Metropolitan Museum of Art, New York, 1975.1.7](https://www.metmuseum.org/art/collection/search/459131) | CC0 |
+| `cene-byzance` | La Cène, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.65v](https://www.getty.edu/art/collection/object/105V5X) | CC0 |
+| `cene-ratisbonne` | La Cène, bénédictionnaire | Ratisbonne, Allemagne, v. 1030-1040 | [J. Paul Getty Museum, Los Angeles, 83.MI.90.38](https://www.getty.edu/art/collection/object/103S5J) | CC0 |
+| `cene-angleterre` | La Cène, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.63](https://www.getty.edu/art/collection/object/109CYJ) | CC0 |
+| `messe-engilmar` | L’Évêque Engilmar célébrant la messe, bénédictionnaire | Ratisbonne, Allemagne, v. 1030-1040 | [J. Paul Getty Museum, Los Angeles, 83.MI.90.16](https://www.getty.edu/art/collection/object/103S5E) | CC0 |
+| `trinite-constantinople` | La Trinité du Nouveau Testament, icône | Constantinople, v. 1450 | [Cleveland Museum of Art, 2016.32](https://clevelandart.org/art/2016.32) | CC0 |
+| `trinite-gaddi` | La Sainte Trinité | Agnolo Gaddi, v. 1390-1396 | [The Metropolitan Museum of Art, New York, 41.100.33](https://www.metmuseum.org/art/collection/search/436428) | CC0 |
+| `michel-valence` | Saint Michel et le dragon | Peintre de Valence, v. 1405 | [The Metropolitan Museum of Art, New York, 12.192](https://www.metmuseum.org/art/collection/search/437742) | CC0 |
+| `michel-ambrogi` | Saint Michel | Pietro di Giovanni d’Ambrogio, v. 1435 | [The Metropolitan Museum of Art, New York, 1975.1.28A](https://www.metmuseum.org/art/collection/search/459257) | CC0 |
+| `michel-flandes` | Saint Michel et saint François | Jean de Flandre, v. 1505-1509 | [The Metropolitan Museum of Art, New York, 58.132](https://www.metmuseum.org/art/collection/search/436802) | CC0 |
+| `ange-orgue` | Ange à l’orgue portatif | Cristoforo Cortese, v. 1401-1407 | [The Metropolitan Museum of Art, New York, 1975.1.2465a](https://www.metmuseum.org/art/collection/search/461457) | CC0 |
+| `ange-harpe` | Ange à la harpe | Cristoforo Cortese, v. 1401-1407 | [The Metropolitan Museum of Art, New York, 1975.1.2465b](https://www.metmuseum.org/art/collection/search/462005) | CC0 |
+| `anges-rebelles` | La Chute des anges rebelles, Vie du Christ en images | Angleterre, v. 1480-1490 | [J. Paul Getty Museum, Los Angeles, 2008.3.6](https://www.getty.edu/art/collection/object/109DK6) | CC0 |
+| `gabriel-martini` | L’Ange de l’Annonciation | Simone Martini, v. 1330 | [National Gallery of Art, Washington, 1939.1.216](https://www.nga.gov/collection/art-object-page.357.html) | CC0 |
+| `gabriel-masolino` | L’Archange Gabriel | Masolino da Panicale, v. 1430 | [National Gallery of Art, Washington, 1939.1.225](https://www.nga.gov/collection/art-object-page.366.html) | CC0 |
+| `fuite-angleterre` | La Fuite en Égypte, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.44v](https://www.getty.edu/art/collection/object/109CYA) | CC0 |
+| `famille-benissant` | L’Enfant Jésus bénit ses parents, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.52](https://www.getty.edu/art/collection/object/109DM7) | CC0 |
+| `famille-jerusalem` | Marie et Joseph conduisent l’Enfant à Jérusalem, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.48v](https://www.getty.edu/art/collection/object/109CY7) | CC0 |
+| `annonciation-byzance` | L’Annonciation, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.124v](https://www.getty.edu/art/collection/object/105V61) | CC0 |
+| `annonciation-angleterre` | L’Annonciation, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.26](https://www.getty.edu/art/collection/object/109DKN) | CC0 |
+| `annonciation-wurtzbourg` | L’Annonciation, psautier | Wurtzbourg, Allemagne, v. 1240 | [J. Paul Getty Museum, Los Angeles, 84.ML.84.1.recto](https://www.getty.edu/art/collection/object/107TX6) | CC0 |
+| `annonciation-sassetta` | L’Annonciation | Sassetta, 1437-1444 | [The Metropolitan Museum of Art, New York, 1975.1.26](https://www.metmuseum.org/art/collection/search/458966) | CC0 |
+| `annonciation-1380` | L’Annonciation | Pays-Bas ou France, années 1380 | [Cleveland Museum of Art, 1954.393](https://clevelandart.org/art/1954.393) | CC0 |
+| `visitation-angleterre` | La Visitation, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.28](https://www.getty.edu/art/collection/object/109DKR) | CC0 |
+| `nativite-duccio` | La Nativité, avec les prophètes Isaïe et Ézéchiel | Duccio, 1308-1311 | [National Gallery of Art, Washington, 1937.1.8](https://www.nga.gov/collection/art-object-page.10.html) | CC0 |
+| `nativite-byzance` | La Nativité, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.12](https://www.getty.edu/art/collection/object/105V5W) | CC0 |
+| `nativite-monaco` | La Nativité | Lorenzo Monaco, v. 1406-1410 | [The Metropolitan Museum of Art, New York, 1975.1.66](https://www.metmuseum.org/art/collection/search/459007) | CC0 |
+| `nativite-dominicain` | La Nativité et l’Annonce aux bergers | Maître des Effigies dominicaines, v. 1340 | [National Gallery of Art, Washington, 1949.5.87](https://www.nga.gov/collection/art-object-page.36528.html) | CC0 |
+| `mages-giotto` | L’Adoration des mages | Giotto, v. 1320 | [The Metropolitan Museum of Art, New York, 11.126.1](https://www.metmuseum.org/art/collection/search/436504) | CC0 |
+| `mages-wurtzbourg` | L’Adoration des mages, psautier | Wurtzbourg, Allemagne, v. 1240 | [J. Paul Getty Museum, Los Angeles, 84.ML.84.2.recto](https://www.getty.edu/art/collection/object/107TX3) | CC0 |
+| `mages-angleterre` | L’Adoration des mages, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.37v](https://www.getty.edu/art/collection/object/109CYC) | CC0 |
+| `mages-ratisbonne` | L’Adoration des mages, bénédictionnaire | Ratisbonne, Allemagne, v. 1030-1040 | [J. Paul Getty Museum, Los Angeles, 83.MI.90.25v](https://www.getty.edu/art/collection/object/103S5F) | CC0 |
+| `mages-paolo` | L’Adoration des mages | Giovanni di Paolo, v. 1450 | [National Gallery of Art, Washington, 1937.1.13](https://www.nga.gov/collection/art-object-page.15.html) | CC0 |
+| `bapteme-angleterre` | Le Baptême du Christ, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.53](https://www.getty.edu/art/collection/object/109DM5) | CC0 |
+| `pentecote-byzance` | La Pentecôte, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.210](https://www.getty.edu/art/collection/object/105V65) | CC0 |
+| `pentecote-angleterre` | La Pentecôte, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.91](https://www.getty.edu/art/collection/object/109DN7) | CC0 |
+| `pentecote-ratisbonne` | La Pentecôte, bénédictionnaire | Ratisbonne, Allemagne, v. 1030-1040 | [J. Paul Getty Museum, Los Angeles, 83.MI.90.47v](https://www.getty.edu/art/collection/object/103S5G) | CC0 |
+| `ascension-byzance` | L’Ascension, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.188](https://www.getty.edu/art/collection/object/105V63) | CC0 |
+| `ascension-angleterre` | L’Ascension, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.90v](https://www.getty.edu/art/collection/object/109DN6) | CC0 |
+| `ascension-ratisbonne` | L’Ascension, bénédictionnaire | Ratisbonne, Allemagne, v. 1030-1040 | [J. Paul Getty Museum, Los Angeles, 83.MI.90.45](https://www.getty.edu/art/collection/object/103S5H) | CC0 |
+| `toussaint-buonaccorso` | Le Couronnement de la Vierge, avec des anges et des saints | Niccolò di Buonaccorso, v. 1380 | [The Metropolitan Museum of Art, New York, 1975.1.21](https://www.metmuseum.org/art/collection/search/458961) | CC0 |
+| `toussaint-giraldi` | Tous les saints, livre d’heures | Guglielmo Giraldi, v. 1469 | [J. Paul Getty Museum, Los Angeles, 83.ML.109.159v](https://www.getty.edu/art/collection/object/103S6Z) | CC0 |
+| `porte-doree-angleterre` | Joachim et sainte Anne à la Porte dorée, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.20v](https://www.getty.edu/art/collection/object/109DKC) | CC0 |
+| `joachim-ange-angleterre` | L’Ange annonce à Joachim la conception de Marie, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.19](https://www.getty.edu/art/collection/object/109DKF) | CC0 |
+| `naissance-vierge-angleterre` | La Naissance de la Vierge, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.21](https://www.getty.edu/art/collection/object/109DKD) | CC0 |
+| `presentation-vierge-angleterre` | La Présentation de la Vierge au Temple, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.22v](https://www.getty.edu/art/collection/object/109DKJ) | CC0 |
+| `anne-alunno` | Sainte Anne, la Vierge et l’Enfant, avec des anges | Niccolò Alunno, v. 1458-1461 | [The Metropolitan Museum of Art, New York, 1975.1.107](https://www.metmuseum.org/art/collection/search/459049) | CC0 |
+| `presentation-byzance` | La Présentation de Jésus au Temple, évangéliaire | Byzance, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MB.69.129v](https://www.getty.edu/art/collection/object/103S29) | CC0 |
+| `presentation-icone` | La Présentation de Jésus au Temple, icône | Byzance, XVe siècle | [The Metropolitan Museum of Art, New York, 31.67.8](https://www.metmuseum.org/art/collection/search/435828) | CC0 |
+| `presentation-angleterre` | La Présentation de Jésus au Temple, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.39v](https://www.getty.edu/art/collection/object/109DKZ) | CC0 |
+| `rameaux-angleterre` | L’Entrée à Jérusalem, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.62v](https://www.getty.edu/art/collection/object/109CYP) | CC0 |
+| `descente-angleterre` | La Descente de croix, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.79v](https://www.getty.edu/art/collection/object/109DN0) | CC0 |
+| `lamentation-codex` | La Lamentation sur le Christ mort | Maître du Codex de saint Georges, v. 1330-1335 | [The Metropolitan Museum of Art, New York, 61.200.2](https://www.metmuseum.org/art/collection/search/471905) | CC0 |
+| `lamentation-buonaccorso` | La Lamentation sur le Christ mort | Niccolò di Buonaccorso, v. 1380 | [The Metropolitan Museum of Art, New York, 1975.1.20](https://www.metmuseum.org/art/collection/search/458960) | CC0 |
+| `douleurs-franciscain` | Notre-Dame de douleur | Maître des Crucifix franciscains, v. 1270-1275 | [National Gallery of Art, Washington, 1952.5.13](https://www.nga.gov/collection/art-object-page.41623.html) | CC0 |
+| `homme-douleurs-giambono` | Le Christ de pitié, avec saint François | Michele Giambono, v. 1430 | [The Metropolitan Museum of Art, New York, 06.180](https://www.metmuseum.org/art/collection/search/436498) | CC0 |
+| `christ-benissant-grifo` | Le Christ bénissant | Grifo di Tancredi, v. 1310 | [National Gallery of Art, Washington, 1937.1.2.b](https://www.nga.gov/collection/art-object-page.33.html) | CC0 |
+| `crucifixion-ugolino` | La Crucifixion | Ugolino da Siena, v. 1315-1320 | [The Metropolitan Museum of Art, New York, 41.190.31a](https://www.metmuseum.org/art/collection/search/440985) | CC0 |
+| `crucifixion-codex` | La Crucifixion | Maître du Codex de saint Georges, v. 1330-1335 | [The Metropolitan Museum of Art, New York, 61.200.1](https://www.metmuseum.org/art/collection/search/471904) | CC0 |
+| `crucifixion-segna` | La Crucifixion | Segna di Buonaventura, v. 1315 | [The Metropolitan Museum of Art, New York, 1975.1.2](https://www.metmuseum.org/art/collection/search/460152) | CC0 |
+| `crucifixion-lorenzetti` | La Crucifixion | Pietro Lorenzetti, années 1340 | [The Metropolitan Museum of Art, New York, 2002.436](https://www.metmuseum.org/art/collection/search/438605) | CC0 |
+| `crucifixion-angelico-or` | La Crucifixion | Fra Angelico, v. 1420-1423 | [The Metropolitan Museum of Art, New York, 43.98.5](https://www.metmuseum.org/art/collection/search/437007) | CC0 |
+| `dormition-angleterre` | La Mort de la Vierge, Vie du Christ en images | Angleterre, v. 1190-1200 | [J. Paul Getty Museum, Los Angeles, 2008.3.92v](https://www.getty.edu/art/collection/object/109DN9) | CC0 |
+| `assomption-daddi` | L’Assomption de la Vierge | Bernardo Daddi, 1337-1338 | [The Metropolitan Museum of Art, New York, 1975.1.58](https://www.metmuseum.org/art/collection/search/458998) | CC0 |
+| `vierge-berlinghiero` | La Vierge à l’Enfant | Berlinghiero, années 1230 | [The Metropolitan Museum of Art, New York, 60.173](https://www.metmuseum.org/art/collection/search/435658) | CC0 |
+| `vierge-lucques` | La Vierge à l’Enfant | Berlinghiero, années 1230 | [Cleveland Museum of Art, 1966.237.a](https://clevelandart.org/art/1966.237.a) | CC0 |
+| `vierge-byzance` | La Vierge à l’Enfant sur un trône | Byzance, v. 1250-1275 | [National Gallery of Art, Washington, 1949.7.1](https://www.nga.gov/collection/art-object-page.37004.html) | CC0 |
+| `vierge-trone-byzance` | La Vierge à l’Enfant sur un trône courbe | Byzance, v. 1260-1280 | [National Gallery of Art, Washington, 1937.1.1](https://www.nga.gov/collection/art-object-page.35.html) | CC0 |
+| `vierge-giotto` | La Vierge à l’Enfant | Giotto, v. 1310-1315 | [National Gallery of Art, Washington, 1939.1.256](https://www.nga.gov/collection/art-object-page.397.html) | CC0 |
+| `vierge-segna` | La Vierge à l’Enfant et neuf anges | Segna di Buonaventura, v. 1315 | [The Metropolitan Museum of Art, New York, 1975.1.1](https://www.metmuseum.org/art/collection/search/460151) | CC0 |
+| `vierge-martini` | La Vierge à l’Enfant | Simone Martini, v. 1326 | [The Metropolitan Museum of Art, New York, 1975.1.12](https://www.metmuseum.org/art/collection/search/459136) | CC0 |
+| `vierge-ugolino` | La Vierge à l’Enfant | Ugolino da Siena, fin des années 1310 | [The Metropolitan Museum of Art, New York, 1975.1.5](https://www.metmuseum.org/art/collection/search/459129) | CC0 |
+| `vierge-medaillon` | La Vierge, médaillon d’émail | Byzance, v. 1100 | [The Metropolitan Museum of Art, New York, 17.190.675](https://www.metmuseum.org/art/collection/search/464548) | CC0 |
+| `pierre-medaillon` | Saint Pierre, médaillon d’émail | Byzance, v. 1100 | [The Metropolitan Museum of Art, New York, 17.190.670](https://www.metmuseum.org/art/collection/search/464543) | CC0 |
+| `paul-medaillon` | Saint Paul, médaillon d’émail | Byzance, v. 1100 | [The Metropolitan Museum of Art, New York, 17.190.673](https://www.metmuseum.org/art/collection/search/464546) | CC0 |
+| `luc-medaillon` | Saint Luc, médaillon d’émail | Byzance, v. 1100 | [The Metropolitan Museum of Art, New York, 17.190.671](https://www.metmuseum.org/art/collection/search/464544) | CC0 |
+| `georges-medaillon` | Saint Georges, médaillon d’émail | Byzance, v. 1100 | [The Metropolitan Museum of Art, New York, 17.190.674](https://www.metmuseum.org/art/collection/search/464547) | CC0 |
+| `jean-medaillon` | Saint Jean l’Évangéliste, médaillon d’émail | Byzance, v. 1100 | [The Metropolitan Museum of Art, New York, 17.190.676](https://www.metmuseum.org/art/collection/search/464549) | CC0 |
+| `jean-baptiste-medaillon` | Saint Jean-Baptiste, médaillon d’émail | Byzance, v. 1100 | [The Metropolitan Museum of Art, New York, 17.190.677](https://www.metmuseum.org/art/collection/search/464550) | CC0 |
+| `matthieu-medaillon` | Saint Matthieu, médaillon d’émail | Byzance, v. 1100 | [The Metropolitan Museum of Art, New York, 17.190.672](https://www.metmuseum.org/art/collection/search/464545) | CC0 |
+| `paul-memmi` | Saint Paul | Lippo Memmi, v. 1330 | [The Metropolitan Museum of Art, New York, 88.3.99](https://www.metmuseum.org/art/collection/search/437065) | CC0 |
+| `pierre-memmi` | Saint Pierre | Lippo Memmi, années 1350 | [The Metropolitan Museum of Art, New York, 1975.1.15](https://www.metmuseum.org/art/collection/search/458955) | CC0 |
+| `andre-martini` | Saint André | Simone Martini, v. 1317-1319 | [The Metropolitan Museum of Art, New York, 43.98.12](https://www.metmuseum.org/art/collection/search/437676) | CC0 |
+| `barthelemy-martini` | Saint Barthélemy | Simone Martini, v. 1317-1319 | [The Metropolitan Museum of Art, New York, 43.98.10](https://www.metmuseum.org/art/collection/search/437677) | CC0 |
+| `matthias-martini` | Saint Matthias | Simone Martini, v. 1317-1319 | [The Metropolitan Museum of Art, New York, 43.98.11](https://www.metmuseum.org/art/collection/search/437678) | CC0 |
+| `thomas-martini` | Saint Thomas | Simone Martini, v. 1317-1319 | [The Metropolitan Museum of Art, New York, 43.98.9](https://www.metmuseum.org/art/collection/search/437679) | CC0 |
+| `marc-constantinople` | Saint Marc, évangiles | Constantinople, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 98.MB.151.103v](https://www.getty.edu/art/collection/object/108DZK) | CC0 |
+| `luc-constantinople` | Saint Luc, évangiles | Constantinople, fin du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 98.MB.151.159v](https://www.getty.edu/art/collection/object/108DZH) | CC0 |
+| `francois-sano` | Saint François | Sano di Pietro, v. 1447 | [The Metropolitan Museum of Art, New York, 1975.1.50](https://www.metmuseum.org/art/collection/search/458990) | CC0 |
+| `antoine-padoue-banco` | Saint Antoine de Padoue | Maso di Banco, v. 1340 | [The Metropolitan Museum of Art, New York, 43.98.13](https://www.metmuseum.org/art/collection/search/436982) | CC0 |
+| `bernardin-sano` | Saint Bernardin de Sienne | Sano di Pietro, v. 1447 | [The Metropolitan Museum of Art, New York, 1975.1.46](https://www.metmuseum.org/art/collection/search/458986) | CC0 |
+| `madeleine-memmi` | Sainte Marie-Madeleine | Lippo Memmi, années 1350 | [The Metropolitan Museum of Art, New York, 1975.1.14](https://www.metmuseum.org/art/collection/search/458954) | CC0 |
+| `catherine-lorenzetti` | Sainte Catherine d’Alexandrie | Pietro Lorenzetti, v. 1342 | [The Metropolitan Museum of Art, New York, 13.212](https://www.metmuseum.org/art/collection/search/436908) | CC0 |
+| `catherine-bulgarini` | Sainte Catherine d’Alexandrie | Bartolomeo Bulgarini, v. 1335-1340 | [National Gallery of Art, Washington, 1943.4.20](https://www.nga.gov/collection/art-object-page.12118.html) | CC0 |
+| `ambroise-paolo` | Saint Ambroise | Giovanni di Paolo, v. 1465-1470 | [The Metropolitan Museum of Art, New York, 1975.1.30](https://www.metmuseum.org/art/collection/search/458970) | CC0 |
+| `dominique-crivelli-or` | Saint Dominique | Carlo Crivelli, 1472 | [The Metropolitan Museum of Art, New York, 05.41.1](https://www.metmuseum.org/art/collection/search/436054) | CC0 |
+| `nicolas-ambrogi` | Saint Nicolas de Bari | Pietro di Giovanni d’Ambrogio, v. 1435 | [The Metropolitan Museum of Art, New York, 1975.1.28B](https://www.metmuseum.org/art/collection/search/459258) | CC0 |
+| `antoine-nuzi` | Saint Antoine, abbé | Puccio di Simone et Allegretto Nuzi, 1354 | [National Gallery of Art, Washington, 1937.1.6.a-c](https://www.nga.gov/collection/art-object-page.206126.html) | CC0 |
+| `claire-heiligenkreuz` | La Mort de sainte Claire | Maître de Heiligenkreuz, v. 1400-1410 | [National Gallery of Art, Washington, 1952.5.83](https://www.nga.gov/collection/art-object-page.41698.html) | CC0 |
+| `majeste-venise` | Le Christ en majesté, avec la Vierge et saint Jean | Maître du Couronnement de Washington, Venise, v. 1310-1320 | [Cleveland Museum of Art, 1959.128](https://clevelandart.org/art/1959.128) | CC0 |
+| `majeste-missel` | Le Christ en majesté, missel | France, milieu du XIIIe siècle | [J. Paul Getty Museum, Los Angeles, 83.MG.80.105](https://www.getty.edu/art/collection/object/105V77) | CC0 |
