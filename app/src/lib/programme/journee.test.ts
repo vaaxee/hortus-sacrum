@@ -123,7 +123,7 @@ describe('journee()', () => {
 		expect(l.invites).toContain('prog:fin-dizaine-o-marie');
 	});
 
-	it('Angélus : Laudate Dominum et Flèche d’or à chaque fois, prière pour les agonisants à midi seulement', () => {
+	it('Angélus : Laudate Dominum, Flèche d’or et prière pour les agonisants à chacune des trois fois', () => {
 		const l = ligne(calculer('2026-12-01'), 'prog:angelus')!;
 		expect(l.heures).toEqual(['06:00', '12:00', '18:00']);
 		expect(l.sections.map((s) => s.texte)).toEqual([
@@ -134,7 +134,10 @@ describe('journee()', () => {
 			'jardin:priere-pour-les-agonisants'
 		]);
 		expect(l.sections[2].genre).toBe('notice');
-		expect(l.sections[4].heure).toBe('12:00');
+		// décision du 26 déc. : aux trois Angélus, et non plus aux prières du matin et du soir
+		expect(l.sections[4].heure).toBeUndefined();
+		for (const id of ['prog:priere-du-matin', 'prog:priere-du-soir'])
+			expect(textesDe(calculer('2026-12-01'), id)).not.toContain('jardin:priere-pour-les-agonisants');
 	});
 
 	it('temps pascal : Regina cæli ; samedi saint : les deux', () => {
@@ -169,7 +172,7 @@ describe('journee()', () => {
 		}
 	});
 
-	it('prière du matin : Salve après l’invocation à la Vierge, Crux ave et agonisants à la fin', () => {
+	it('prière du matin : Salve après l’invocation à la Vierge, Crux ave à la fin', () => {
 		const s = (ligne(calculer('2026-12-01'), 'prog:priere-du-matin')?.sections ?? [])
 			.filter((x) => x.genre !== 'editorial' && x.genre !== 'partie')
 			.map((x) => x.texte);
@@ -195,7 +198,6 @@ describe('journee()', () => {
 			'sylvain1873:litanies-de-l-humilite',
 			undefined, // champ des intentions
 			'jahenny:scapulaire-benediction-protection',
-			'jardin:priere-pour-les-agonisants',
 			// du 1er au 9 du mois : l'offrande de la neuvaine de réparation (Beringer n° 671)
 			'beringer:neuvaine-reparation-sacre-coeur'
 		]);
