@@ -209,6 +209,10 @@
 		line-height: 1.05;
 		color: var(--hs-rubrique);
 	}
+	/* Caudex est plus large qu'Almendra : « Septembre » tient entre les deux flèches */
+	:global(:root[data-da='grecque']) .mois {
+		font-size: min(clamp(var(--hs-t5), 15vw, 4.75rem), calc((100vw - 144px) / 5.1));
+	}
 	.vues {
 		display: flex;
 		justify-content: center;

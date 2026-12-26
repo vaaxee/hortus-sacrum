@@ -85,7 +85,7 @@ describe('Alignement sur le latin du Bréviaire', () => {
 
 	it('un cantique coupé autrement que chez Fillion : le français en un bloc, après le latin', () => {
 		const p = communs.paragraphes.find((x) => x.includes('[r]Exod. 15:1-22[/r]'))!;
-		const h = rendreParagraphe(p, idx);
+		const h = rendreParagraphe(p, idx).replace(/\u00a0/g, ' '); // espaces rendues insécables à l'affichage
 		expect(h).not.toContain('class="strophe"');
 		expect(h.indexOf('Cantémus Dómino')).toBeLessThan(h.indexOf('class="fr-bloc"'));
 		expect(h).toContain('Cantique de Moïse. Exod. xv, 1-19');
@@ -95,7 +95,7 @@ describe('Alignement sur le latin du Bréviaire', () => {
 	it('1er dimanche de l’Avent, Laudes : le Ps 92 en regard, le Gloria en latin seul', () => {
 		const j = jourDuBreviaire(communs, lire<FichierJour>('breviaire/2026-2027/11-29.json'));
 		const laudes = j.corps.split('## Laudes')[1].split('## Prime')[0];
-		const h = rendreAvecFillion(laudes, fillion);
+		const h = rendreAvecFillion(laudes, fillion).replace(/\u00a0/g, ' ');
 		expect(h).toContain("Le Seigneur a régné, et s'est revêtu de gloire : le Seigneur s'est revêtu et s'est ceint de force.");
 		expect(h).toContain('Dóminus regnávit');
 		expect(h).toContain('Glória Patri');

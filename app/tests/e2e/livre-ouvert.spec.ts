@@ -210,9 +210,8 @@ test('une prière latine : le latin à gauche, le français à droite, verset co
 	for (const f of FENETRES) {
 		await page.setViewportSize(f);
 		await page.goto(TE_DEUM);
-		const bouton = page.getByRole('button', { name: 'Latin', exact: true });
-		await expect(page.getByRole('button', { name: /latin/i })).toBeVisible();
-		if (await bouton.count()) await bouton.click();
+		// le latin porte l'indulgence : la page l'ouvre d'elle-même, sans qu'on touche au bouton
+		await expect(page.getByRole('button', { name: 'Masquer le latin' })).toBeVisible();
 		await expect(page.locator('main.regard .strophe .la').first()).toBeVisible();
 		const ecarts = await page.locator('.strophe').evaluateAll((s) =>
 			s.map((e) => {

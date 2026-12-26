@@ -75,3 +75,12 @@ après toute relecture qui retire du texte.
 font les planches ; `integrer.py <dossier de travail>` écrit le recueil. Les scripts `f*.py`, `fz*.py` portent des
 décisions liées à une étape précise : ils servent de trace, pas de chaîne rejouable (les images et les lectures ne sont
 pas versionnées). `decisions_25dec.tsv` donne chaque décision (page du PDF, avant, après, preuve : « image » = vue).
+
+## Guéranger : relecture (26 déc.)
+
+`gueranger/relecture_26dec/` : décisions et outils (bilan : `docs/audits/RELECTURE_GUERANGER_2026-12-26.md`).
+`decisions_ocr.tsv` (lectures brutes) et `decisions_src.tsv` (transcriptions propres) donnent chaque décision : tome, clé,
+avant, après, type, preuve (témoins d'accord, ou « image »), contexte. `titres.tsv` et `titres_courants_otes.tsv` : titres
+corrigés, titres courants retirés. Dans `outils/`, `perte.py` compare les lettres avant et après : à lancer après toute
+relecture. Variables : `GUERANGER` (recueils), `GUE_TRAVAIL` (scans et lectures des témoins, non versionnés).
+Certains scripts (`apply15.py`, `ap2.py`) portent des décisions déjà appliquées : ils servent de trace.

@@ -21,7 +21,8 @@ test('3 décembre : saint François-Xavier sous le Martyrologe', async ({ page }
 	await expect(priere.locator('p').last()).toHaveText(
 		/^O Dieu qui avez voulu réunir à votre Église les peuples des Indes.*Ainsi soit-il\.$/
 	);
-	expect((await priere.innerText()).match(/Ainsi soit-il|Amen/g)).toHaveLength(1);
+	// texte visible, donc vide tant que le volet se déplie : attendre la fin de l'ouverture
+	await expect.poll(async () => (await priere.innerText()).match(/Ainsi soit-il|Amen/g)?.length).toBe(1);
 	await expect(saint).toContainText('traduction du P. Hugueny');
 	// le latin, une seule fois, à déplier
 	const latin = saint.locator('details.latin');
@@ -47,6 +48,16 @@ test('la page du saint : l’oraison de la messe fondue dans la prière de saint
 	await expect(gertrude.locator('.lecture').first()).toContainText('O Dieu qui nous réjouissez par la fête annuelle du bienheureux Paul');
 	await expect(page.getByRole('region', { name: 'Oraison de la messe du saint' })).toHaveCount(0);
 	await expect(gertrude.locator('details.latin')).toContainText('Deus, qui nos beáti Pauli Confessóris tui');
+});
+
+test('22 avril : l’oraison des saints papes, avec la source du feuillet', async ({ page }) => {
+	await page.goto('/saint?date=2027-04-22');
+	const gertrude = page.getByRole('region', { name: 'Prière de sainte Gertrude au saint du jour' });
+	await expect(gertrude.locator('.lecture').first()).toContainText('des bienheureux Soter et Caius, vos Martyrs et Souverains Pontifes');
+	await expect(gertrude.locator('details.latin')).toContainText('Sotérem et Cajum');
+	await expect(gertrude).toContainText('mis au pluriel comme la p. 2 le prescrit');
+	await expect(gertrude).not.toContainText('Hugueny');
+	await expect(gertrude.getByRole('link', { name: 'p. 1-2' })).toHaveAttribute('href', /france-offices-fr-1936-2$/);
 });
 
 test('sans traduction ancienne, le latin tient la même place dans la prière', async ({ page }) => {

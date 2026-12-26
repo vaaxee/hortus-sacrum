@@ -270,6 +270,12 @@
 @media screen and (max-width: 699px) {
 	:root {
 		--hs-appui: start;
+		/* texte agrandi (150 %) : les titres, déjà grands, gardent leur taille ordinaire. Un mot comme « Protomartyr » ou
+		   « Anniversaires » ne tient plus sinon dans 320 px, et élargit toute la page. */
+		--hs-t3: min(1.75rem, 28px);
+		--hs-t4: min(2.1875rem, 35px);
+		--hs-t5: min(2.75rem, 44px);
+		--hs-t6: min(3.4375rem, 55px);
 	}
 	.hs {
 		hyphenate-limit-chars: 8 3 4;
