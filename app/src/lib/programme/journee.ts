@@ -145,6 +145,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 					...(typeof s.texte !== 'string' && { variante: true }),
 					...(s.extrait && { extrait: s.extrait }),
 					...(s.extrait?.rang_du_jour && { rang }),
+					...(s.offrandes && { offrandes: s.offrandes }),
 					...(s.suite && { suite: true })
 				};
 				if (!s.coupures?.length) {
@@ -167,7 +168,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 						out.push({
 							...base,
 							...(extrait && { extrait }),
-							...(k > 0 && { titre: undefined, suite: true })
+							...(k > 0 && { titre: undefined, offrandes: undefined, suite: true })
 						});
 					for (const p of m.points) out.push({ point: p });
 				});

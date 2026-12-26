@@ -309,3 +309,8 @@ dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordo
     première trouvée : *Le Livre de la grâce spéciale*, III, ch. XVIII, p. 261-263 (aurore, messe, soir), donnée en notice. Le midi
     tient lieu de « la messe », par décision. Latin de l'Enchiridion de 1952, n° 25 (500 jours chaque fois), français de Guéranger. Pas de
     Gloria Patri : ni la concession ni les deux livres n'en parlent.
+    **Une offrande avant chaque psaume : faite (26 déc., branche `claude/laudate-formules`).** Trois formules courtes (à l'aurore, à midi,
+    le soir), **composées** à la demande de l'utilisateur d'après le même chapitre, et approuvées par lui mot pour mot ; la page dit que ce ne
+    sont pas les paroles du livre. Aucune indulgence ne leur est attribuée. Données : `offrandes` sur la section du psaume
+    (`programme.json`) ; la k-ième se montre quand k − 1 Angélus sont cochés, quelle que soit l'heure ; au-delà de trois, la dernière
+    reste. À l'impression, les trois. Seule exception à la règle « aucun texte composé », décidée par l'utilisateur : ne pas l'étendre.

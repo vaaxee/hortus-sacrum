@@ -5,7 +5,7 @@ import { contenuDe, indulgencesDuJour, recitations } from './bilan.ts';
 import { appliquerReglages, journee } from './journee.ts';
 import { datesDuProfil, vaut } from './quand.ts';
 import type { FetePerso } from '../types.ts';
-import { couper, extraire, fragments, partIncluse } from './texte.ts';
+import { couper, extraire, fragments, partIncluse, rubriqueDeTete } from './texte.ts';
 import type { Journee, Programme } from './types.ts';
 import { CALENDRIER, calendrierDe, corps, CYCLES, dimensions, PLAN, planDe, PROGRAMME, VOCABULAIRE } from './donnees-de-test.ts';
 
@@ -36,6 +36,13 @@ describe('texte.ts', () => {
 		const m = couper(t, [{ point: 'p', apres_chaque: { niveau: 3, motif: '^\\d+° ' } }])!;
 		expect(m.map((x) => x.points.length)).toEqual([1, 1, 0]);
 		expect(m.map((x) => extraire(t, x.extrait)).join('\n\n')).toBe(t);
+	});
+	it('sépare la rubrique qui ouvre un texte, sans perdre un mot ; sans rubrique seule en tête, tout est prière', () => {
+		const t = corps('gueranger:laudate-dominum')!;
+		const [rubrique, priere] = rubriqueDeTete(t);
+		expect(`${rubrique}\n\n${priere}`).toBe(t);
+		expect(priere).toMatch(/^Laudate Dominum/);
+		for (const x of ['Ave', '[r]secreto[/r] Ave\n\nMaria']) expect(rubriqueDeTete(x)).toEqual(['', x]);
 	});
 	it('inclusion : le don de crainte est contenu dans le Cœur affligé de Marie', () => {
 		const don = fragments(corps('beringer:don-crainte')!);
@@ -145,6 +152,20 @@ describe('journee()', () => {
 			expect(['paroissien:angelus', 'beringer:regina-caeli'], j.date).toContain(t[k - 1]);
 			// aucune heure propre : le psaume est dit à chacune des trois
 			expect(l.sections.find((s) => s.texte === 'gueranger:laudate-dominum')?.heure, j.date).toBeUndefined();
+		}
+	});
+
+	it('trois offrandes avant le Laudate, à la section du psaume seulement, déclarées composées et sans indulgence', () => {
+		for (const d of ['2026-12-01', '2027-04-03']) {
+			const l = ligne(calculer(d), 'prog:angelus')!;
+			const s = l.sections.filter((x) => x.offrandes);
+			expect(s.map((x) => x.texte)).toEqual(['gueranger:laudate-dominum']);
+			const o = s[0].offrandes!;
+			expect(o.formules.map((f) => f.moment)).toEqual(["À l'aurore", 'À midi', 'Le soir']);
+			expect(o.formules).toHaveLength(l.heures!.length);
+			expect(o.source).toMatch(/composée à votre demande.*ce ne sont pas les paroles du livre/);
+			const psaume = corps('gueranger:laudate-dominum')!;
+			for (const f of o.formules) expect(psaume).not.toContain(f.texte);
 		}
 	});
 

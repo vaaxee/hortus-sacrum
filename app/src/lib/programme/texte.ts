@@ -74,6 +74,12 @@ export function extraire(corps: string, ex: Extrait | undefined, rang = 0): stri
 	return t.trim();
 }
 
+/** Sépare la rubrique qui ouvre un texte (« [r]…[/r] » seule sur son paragraphe) de la prière qu'elle précède. */
+export function rubriqueDeTete(corps: string): [rubrique: string, priere: string] {
+	const m = /^\s*\[r\][^[]*\[\/r\]\s*?\n\s*\n/.exec(corps);
+	return m ? [m[0].trim(), corps.slice(m[0].length)] : ['', corps];
+}
+
 /** Une partie d'un texte hôte coupé, suivie des points d'insertion qui viennent après elle. */
 export interface Morceau {
 	/** Absent : le texte entier. */
