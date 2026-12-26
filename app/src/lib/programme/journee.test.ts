@@ -1124,6 +1124,74 @@ describe('neuvaine aux quatorze saints Auxiliaires, avant l’anniversaire du ba
 	});
 });
 
+describe('cérémonies du baptême suppléées (profil, décision du 26 déc.)', () => {
+	const MOIS = 'prog:ceremonies-bapteme-mois';
+	const AN = 'prog:ceremonies-bapteme-anniversaire';
+	const jours = (id: string, profil?: Record<string, string>) =>
+		CALENDRIER.filter((j) => ligne(calculer(j.date, PROGRAMME, { profil }), id)).map((j) => j.date);
+	it('sans cette date au profil, rien ne paraît, même avec celle du baptême', () => {
+		expect([...jours(MOIS), ...jours(AN)]).toEqual([]);
+		expect([...jours(MOIS, { bapteme: '03-14' }), ...jours(AN, { bapteme: '03-14' })]).toEqual([]);
+	});
+	it('au 14 mars : le 14 de chaque mois, et la page solennelle seule à l’anniversaire', () => {
+		const profil = { 'ceremonies-bapteme': '03-14' };
+		expect(jours(AN, profil)).toEqual(['2027-03-14']);
+		expect(jours(MOIS, profil).map((d) => d.slice(0, 7))).toEqual([
+			'2026-12',
+			'2027-01',
+			'2027-02',
+			'2027-04',
+			'2027-05',
+			'2027-06',
+			'2027-07',
+			'2027-08',
+			'2027-09',
+			'2027-10',
+			'2027-11'
+		]);
+		expect(jours(MOIS, profil).every((d) => d.endsWith('-14'))).toBe(true);
+	});
+	it('un 31 passe au dernier jour des mois plus courts ; un 29 février, au 28', () => {
+		const profil = { 'ceremonies-bapteme': '01-31' };
+		expect(jours(AN, profil)).toEqual(['2027-01-31']);
+		expect(jours(MOIS, profil)).toEqual([
+			'2026-11-30',
+			'2026-12-31',
+			'2027-02-28',
+			'2027-03-31',
+			'2027-04-30',
+			'2027-05-31',
+			'2027-06-30',
+			'2027-07-31',
+			'2027-08-31',
+			'2027-09-30',
+			'2027-10-31'
+		]);
+		const bissextile = { 'ceremonies-bapteme': '02-29' };
+		expect(jours(AN, bissextile)).toEqual(['2027-02-28']);
+		expect(jours(MOIS, bissextile)).not.toContain('2027-02-28');
+		expect(jours(MOIS, bissextile)).toContain('2027-03-29');
+	});
+	it('page du mois : le verset « Voici la Croix » une fois, sans Alleluia de la Septuagésime à Pâques', () => {
+		const page = (date: string) =>
+			ligne(calculer(date, PROGRAMME, { profil: { 'ceremonies-bapteme': '06-14' } }), MOIS)!
+				.sections.filter((s) => s.genre === 'texte')
+				.map((s) => extraire(corps(s.texte!)!, s.extrait))
+				.join('\n');
+		expect(page('2026-12-14')).toContain('de David a vaincu. Alleluia.');
+		expect(page('2027-02-14')).toContain('de David a vaincu.');
+		expect(page('2027-02-14')).not.toContain('Alleluia');
+		expect(page('2027-04-14')).toContain('Alleluia');
+		expect(page('2026-12-14').match(/Voici la croix/gi)).toHaveLength(1);
+		expect(page('2026-12-14')).toContain("Je renonce à toi, Satan : et j'adhère à vous");
+	});
+	it('neuvaine de la Toussaint : les litanies des saints restent à la neuvaine, le soir', () => {
+		const jr = calculer('2027-10-25', PROGRAMME, { profil: { 'ceremonies-bapteme': '10-25' } });
+		expect(textesDe(jr, AN)).not.toContain('paroissien:litanies-des-saints');
+		expect(jr.textes.get('paroissien:litanies-des-saints')).toHaveLength(1);
+	});
+});
+
 describe('neuvaines de l’Annonciation et de la Purification (Lévis 1886)', () => {
 	it.each([
 		['2025-2026', '2026-03-16', '2026-03-24', '2026-03-25'],

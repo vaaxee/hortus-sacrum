@@ -488,3 +488,13 @@ Réponses aux questions de l'ingénieur-concepteur, tranchées par les principes
 - Les **litanies de la sainte Vierge** se disent chaque jour à la fin de la petite couronne, et nulle part ailleurs dans la journée.
 - Le chapelet se suit en priant : une dizaine à la fois, ce qui se lit une fois replié ; aucun mot du texte ne change.
   Le fruit du mystère est sous son titre, sa prière après la dizaine ; les trois Ave de sainte Mechtilde sont repliés.
+
+### Cérémonies du baptême suppléées (décision de l'utilisateur, 26 décembre 2026)
+- Le profil spirituel reçoit une date de plus, « Cérémonies du baptême suppléées ». Sans elle, rien ne paraît.
+- **Chaque mois**, à ce quantième : signe de la croix avec l'eau bénite, grande prière de Léon XIII à saint Michel, « Voici la
+  Croix du Seigneur », « Auguste Reine des cieux », « Je renonce à toi, Satan » (saint Jean Eudes). Un 29, 30 ou 31 absent du
+  mois passe à son dernier jour.
+- **À l'anniversaire**, une page solennelle, seule, à la place de la mensuelle : eau bénite, Credo, Élévation de saint Jean Eudes
+  pour renouveler les promesses du Baptême, litanies des saints, Te Deum.
+- Pas d'**exorcisme de Léon XIII** : le Rituel (éd. 1937, tit. XI, ch. 3) le réserve aux évêques et aux prêtres autorisés, et
+  Beringer le range parmi les prières à l'usage des prêtres.

@@ -13,10 +13,18 @@ export const ACTIONS_DE_GRACES: Record<string, [string, string][]> = {
 	]
 };
 
+/** Renouvellement des promesses déjà dit à la page des cérémonies du baptême (décision du 26 déc.) : on ne le propose pas deux fois. */
+const PROMESSES = { proposee: 'thesaurisons:au-christ-roi', dite: 'eudes1906:elevation-promesses-du-bapteme' };
+
 const ANNIVERSAIRES = ['bapteme', 'confirmation', 'communion', 'mariage', 'ordre', 'consecration'];
 
-/** Prières d'action de grâces pour une date du profil, ou rien si ce n'est pas un anniversaire (saint patron…). */
-export function actionsDeGraces(profil?: string): [string, string][] {
+/**
+ * Prières d'action de grâces pour une date du profil, ou rien si ce n'est pas un anniversaire (saint patron…). Celles que
+ * la journée dit déjà (`dits` : ses textes) ne sont pas proposées. Les cérémonies du baptême ont leur propre page.
+ */
+export function actionsDeGraces(profil?: string, dits?: { has(id: string): boolean }): [string, string][] {
 	if (!profil || !ANNIVERSAIRES.includes(profil)) return [];
-	return ACTIONS_DE_GRACES[profil] ?? ACTIONS_DE_GRACES.defaut;
+	return (ACTIONS_DE_GRACES[profil] ?? ACTIONS_DE_GRACES.defaut).filter(
+		([id]) => !dits?.has(id) && !(id === PROMESSES.proposee && dits?.has(PROMESSES.dite))
+	);
 }

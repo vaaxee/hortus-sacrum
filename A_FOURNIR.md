@@ -475,3 +475,9 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
 n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
 aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Tours, Mame, 1911), ou une autre numérisation.
+
+### Prière à saint Michel de l'Enchiridion, n° 446 (26 décembre 2026)
+Concédée en italien (« O principe gloriosissimo delle milizie celesti », 500 jours). À trouver : une **traduction française
+approuvée** qui rende cette formule. *Thésaurisons pour le ciel* (1941) ne l'a pas ; le français de Beringer (n° 477) suit un
+texte plus long : dit chaque mois, mais non compté.
+Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans verbe (« fuyez » semble tombé) : gardé tel quel.

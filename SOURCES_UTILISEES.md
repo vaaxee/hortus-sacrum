@@ -442,6 +442,17 @@ Aucun texte de prière nouveau : ces livres disent seulement pourquoi une prièr
 
 Les livres ne s'accordent pas sur les saints Anges (mardi, lundi ou mercredi) : le mardi vient du livret de l'utilisateur.
 
+## Cérémonies du baptême suppléées (26 déc. 2026, lus sur l'image du scan)
+
+| Texte | Édition | Page | Provenance |
+|---|---|---|---|
+| Élévation à Dieu pour renouveler les promesses du Baptême ; profession du Baptême chaque mois (`eudes1906:elevation-promesses-du-bapteme`, `eudes1906:profession-du-bapteme-chaque-mois`) | *Œuvres complètes du vénérable Jean Eudes*, t. II, *Contrat de l'homme avec Dieu*, ch. VIII et IX, Vannes, Lafolye, 1906 | 238-244 (vues 246-252) | bibliotheque-catholique.com ; double lecture : `engine/recueils/eudes1906/decisions_bapteme.txt` |
+| Grande prière à saint Michel, français (`beringer:grande-priere-a-saint-michel`) | Beringer, *Les Indulgences*, t. I, 4e éd. fr., Paris, Lethielleux, 1925, n° 477 | 250-252 | archive.org `lesindulgences0001beri` (pages n265-n267) |
+| « Voici la Croix du Seigneur » (`beringer:voici-la-croix-du-seigneur`) | idem, n° 381 | 200 | idem (page n215) |
+| La même prière à saint Michel, formule italienne de l'indulgence (`ench1952:priere-a-saint-michel-446`) | *Enchiridion indulgentiarum*, 1952, n° 446 | 324-326 | archive.org `enchiridion_indulgentiarum_1952` (pages n343-n345) |
+| Signe de la croix, 7 ans avec l'eau bénite (`ench1952:signe-de-la-croix-eau-benite`) ; l'Enchiridion n'imprime que « In Nomine Patris, etc. » | idem, n° 678 | 522 | idem (page n541) |
+| Exorcisme de Léon XIII, réservé aux évêques et aux prêtres autorisés : **non repris** | *Rituale romanum*, éd. 1937, tit. XI, ch. 3 ; Beringer, t. I, n° 636 | 346 | consultés pour la règle |
+
 ## Illustrations anciennes (24 déc. 2026)
 
 307 tableaux et enluminures en couleur, du domaine public (`app/static/illustrations/`, et en plus grand `app/static/oeuvres/`) : images diffusées par le Cleveland Museum of

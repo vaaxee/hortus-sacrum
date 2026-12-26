@@ -17,6 +17,12 @@
 	const DEPUIS = [
 		{
 			date: '26 décembre 2026',
+			titre: 'Cérémonies du baptême suppléées',
+			texte:
+				'Si vous en donnez la date dans le Profil, une page revient chaque mois à ce jour (eau bénite, grande prière à saint Michel, profession du Baptême), et une page solennelle à l’anniversaire, avec les litanies des saints et le Te Deum. Sans date, rien ne paraît.'
+		},
+		{
+			date: '26 décembre 2026',
 			titre: 'Petite couronne de la sainte Vierge',
 			texte:
 				'Nouvelle ligne chaque jour, juste après le chapelet ; les litanies de la sainte Vierge la terminent. Elle se déplace, se désactive et change de durée comme les autres.'

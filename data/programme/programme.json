@@ -475,7 +475,7 @@
           {"quand": {"jours_semaine": [5]}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de Notre-Dame des Sept Douleurs.", "source": "litanies : à tour de rôle, votre programme"},
           {"quand": {"jours_semaine": [6]}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, les litanies de Notre-Dame des Sept Douleurs ; celles de la sainte Vierge se disent à la petite couronne.", "source": "litanies du jour : votre choix"}
         ]},
-      "revision": 5,
+      "revision": 6,
       "rang": "praecipua",
       "duree": 24,
       "source": "SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet, et la page se suit partie par partie (la méthode et les notices repliées, le texte inchangé) ; durée : 20 min, et 4 min de litanies en moyenne",
@@ -502,7 +502,7 @@
           {"partie": "Dieu seul"},
           {"texte": "montfort:methode-rosaire", "extrait": {"de": "Je vous salue, Marie, Fille très aimable du Père éternel", "alineas": ["Je vous salue, Souveraine Princesse", "Je vous salue, Refuge assuré", "Je me consacre tout à vous", "Écoutez, ma Princesse", "Ô mon espérance !"]}, "suite": true},
           {"partie": "Litanies du jour", "titres": true},
-          {"texte": {"selon": "quand", "cas": [{"quand": {"jours_semaine": [0]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-0", "unite": "semaine", "parmi": ["fervent:litanies-sainte-trinite", "paroissien:litanies-saint-nom", "paroissien:litanies-des-saints"]}}}, {"quand": {"jours_semaine": [1]}, "texte": {"selon": "rotation", "roue": "roue:litanies-1", "unite": "semaine", "parmi": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"]}}, {"quand": {"jours_semaine": [2]}, "texte": {"selon": "rotation", "roue": "roue:litanies-2", "unite": "semaine", "parmi": ["fervent:litanies-ange-gardien", "jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"]}}, {"quand": {"jours_semaine": [3]}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"jours_semaine": [4]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-4", "unite": "semaine", "parmi": ["fervent:litanies-saint-sacrement", "paroissien:litanies-saint-nom"]}}}, {"quand": {"jours_semaine": [5]}, "texte": {"selon": "rotation", "roue": "roue:litanies-5", "unite": "semaine", "parmi": ["beringer:litanies-sacre-coeur", "jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-de-la-passion", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"]}}, {"quand": {"jours_semaine": [6]}, "texte": "jardin:litanies-de-notre-dame-des-sept-douleurs"}]}}
+          {"texte": {"selon": "quand", "cas": [{"quand": {"jours_semaine": [0]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}, "texte": "fervent:litanies-sainte-trinite"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-0", "unite": "semaine", "parmi": ["fervent:litanies-sainte-trinite", "paroissien:litanies-saint-nom", "paroissien:litanies-des-saints"]}}}, {"quand": {"jours_semaine": [1]}, "texte": {"selon": "rotation", "roue": "roue:litanies-1", "unite": "semaine", "parmi": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"]}}, {"quand": {"jours_semaine": [2]}, "texte": {"selon": "rotation", "roue": "roue:litanies-2", "unite": "semaine", "parmi": ["fervent:litanies-ange-gardien", "jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"]}}, {"quand": {"jours_semaine": [3]}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"jours_semaine": [4]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-4", "unite": "semaine", "parmi": ["fervent:litanies-saint-sacrement", "paroissien:litanies-saint-nom"]}}}, {"quand": {"jours_semaine": [5]}, "texte": {"selon": "rotation", "roue": "roue:litanies-5", "unite": "semaine", "parmi": ["beringer:litanies-sacre-coeur", "jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-de-la-passion", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"]}}, {"quand": {"jours_semaine": [6]}, "texte": "jardin:litanies-de-notre-dame-des-sept-douleurs"}]}}
         ],
         "sous_titre": {"selon": "jour_semaine", "valeurs": ["Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux"]}
       }
@@ -1582,11 +1582,12 @@
         "pourquoi": [
           {"texte": "Au dernier jour de l’année, vous rendez grâces à Dieu pour les bienfaits reçus.", "source": "Livres anciens : Thésaurisons pour le ciel, 1941, n° 340 ; Enchiridion indulgentiarum, 1952, n° 684"}
         ]},
-      "revision": 2,
+      "revision": 3,
       "quand": {
-        "dates": ["12-31"]
+        "dates": ["12-31"],
+        "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}
       },
-      "source": "Arbitrage du 19 nov. : Te Deum le 31 décembre",
+      "source": "Arbitrage du 19 nov. : Te Deum le 31 décembre ; 26 déc. 2026 : pas si l'anniversaire des cérémonies du baptême tombe ce jour-là, car sa page le dit",
       "page": {
         "moment": "soir",
         "ordre": 85,
@@ -1968,6 +1969,64 @@
           {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## II. Fête de saint Joseph", "de": "### Prière pour le jour de la fête"}, "quand": {"dates": ["03-19"]}},
           {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## III. Fête du Patronage de saint Joseph", "a": "### Prière pour le jour de la fête"}, "quand": {"code_tempora": ["Pasc2-0", "Pasc2-1", "Pasc2-2"]}},
           {"texte": "confreriejoseph:prieres-fetes-saint-joseph", "extrait": {"section": "## III. Fête du Patronage de saint Joseph", "de": "### Prière pour le jour de la fête"}, "quand": {"code_tempora": ["Pasc2-3"]}}
+        ]
+      }
+    },
+    {
+      "id": "prog:ceremonies-bapteme-mois",
+      "titre": "Souvenir des cérémonies du baptême",
+      "motif": {"fins": ["demande", "adoration"], "objets": ["anges", "sainte-vierge", "jesus-christ"], "note": "chaque mois, au quantième où les cérémonies du baptême (et leurs exorcismes) furent suppléées : l'eau bénite, saint Michel, la Croix, la Reine des anges, et la profession du Baptême renouvelée",
+        "pourquoi": [
+          {"texte": "Chaque mois, au jour où les cérémonies de votre baptême furent suppléées, vous demandez secours contre le démon et vous renouvelez votre baptême.", "source": "Livre ancien : saint Jean Eudes, Contrat de l’homme avec Dieu, ch. IX (« une fois en chaque mois ») ; le jour : votre profil"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme", "chaque_mois": true}, "de": 0, "a": 0}, "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}},
+      "source": "Décision de l'utilisateur du 26 déc. 2026 : chaque mois, une composition à la place de l'exorcisme de Léon XIII, que le Rituel romain (éd. 1937, tit. XI, ch. 3) réserve aux évêques et aux prêtres autorisés et que Beringer range parmi les prières à l'usage des prêtres ; la grande prière à saint Michel du même pape, indulgenciée pour tous (Beringer, n° 477 ; Ench. 1952, n° 446), en tient lieu. Son premier verset (« Voici la croix du Seigneur ») y est dit dans la forme entière du n° 381. Sans date au profil, rien ne paraît ; un 29, 30 ou 31 absent du mois passe au dernier jour ; à l'anniversaire, la page solennelle remplace celle-ci",
+      "page": {
+        "moment": "journee",
+        "ordre": 74,
+        "sections": [
+          {"partie": "Le signe de la croix"},
+          {"editorial": "*On prend de l'eau bénite en faisant le signe de la croix.*"},
+          {"texte": "ench1952:signe-de-la-croix-eau-benite"},
+          {"partie": "À saint Michel archange"},
+          {"texte": "beringer:grande-priere-a-saint-michel", "extrait": {"a": "℣. Voici la croix du Seigneur"}},
+          {"texte": "beringer:voici-la-croix-du-seigneur", "quand": {"sauf": {"tempora": ["Temps de la Septuagésime", "Temps du Carême", "Temps de la Passion"]}}},
+          {"texte": "beringer:voici-la-croix-du-seigneur", "extrait": {"a": " Alleluia."}, "quand": {"tempora": ["Temps de la Septuagésime", "Temps du Carême", "Temps de la Passion"]}},
+          {"texte": "beringer:grande-priere-a-saint-michel", "extrait": {"de": "℣. Que vos miséricordes"}, "suite": true},
+          {"editorial": "*L'indulgence de 500 jours est attachée à la formule italienne de l'Enchiridion.*"},
+          {"partie": "À la Reine des anges"},
+          {"texte": "jardin:auguste-reine-des-cieux"},
+          {"partie": "La profession du Baptême"},
+          {"texte": "eudes1906:profession-du-bapteme-chaque-mois", "extrait": {"phrase": "*Abrenuntio tibi, Satana. Adhæreo tibi, Domine Jesu, Redemptor meus, Caput meum, et Vita mea charissima :* « Je renonce à toi, Satan : et j'adhère à vous, ô Jésus, mon Seigneur, mon Rédempteur, mon Chef et ma très chère Vie. »"}}
+        ]
+      }
+    },
+    {
+      "id": "prog:ceremonies-bapteme-anniversaire",
+      "titre": "Anniversaire des cérémonies du baptême",
+      "motif": {"fins": ["action-de-graces", "adoration", "reparation"], "objets": ["trinite", "jesus-christ", "saints"], "note": "chaque année, au jour où les cérémonies du baptême furent suppléées : le Credo, les promesses renouvelées, les litanies des saints et le Te Deum",
+        "pourquoi": [
+          {"texte": "En ce jour, les cérémonies de votre baptême furent suppléées : vous rendez grâces à Dieu et vous en renouvelez la profession.", "source": "Livre ancien : saint Jean Eudes, Contrat de l’homme avec Dieu, ch. VIII (« tous les ans ») ; le jour : votre profil"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}},
+      "source": "Décision de l'utilisateur du 26 déc. 2026 : à l'anniversaire, la forme entière (eau bénite, Credo, Élévation de saint Jean Eudes, litanies des saints, Te Deum). Le Credo se dit déjà en entier matin et soir : ici, une rubrique. Unicité : ce jour-là, le chapelet du dimanche dit une autre litanie et la ligne du 31 décembre s'efface ; pendant la neuvaine de la Toussaint, les litanies des saints restent à la neuvaine",
+      "page": {
+        "moment": "journee",
+        "ordre": 74,
+        "sections": [
+          {"partie": "L'eau bénite et le Credo"},
+          {"editorial": "*On prend de l'eau bénite en faisant le signe de la croix.*"},
+          {"texte": "ench1952:signe-de-la-croix-eau-benite"},
+          {"editorial": "*On dit ensuite le Credo.*"},
+          {"partie": "Les promesses du Baptême"},
+          {"texte": "eudes1906:elevation-promesses-du-bapteme"},
+          {"partie": "Litanies des saints"},
+          {"texte": "paroissien:litanies-des-saints", "quand": {"sauf": {"dates": ["10-23", "10-24", "10-25", "10-26", "10-27", "10-28", "10-29", "10-30", "10-31"]}}},
+          {"editorial": "*On les dit ce soir, à la neuvaine de la Toussaint.*", "quand": {"dates": ["10-23", "10-24", "10-25", "10-26", "10-27", "10-28", "10-29", "10-30", "10-31"]}},
+          {"partie": "Te Deum"},
+          {"texte": "paroissien:te-deum"}
         ]
       }
     },
@@ -3341,6 +3400,11 @@
       "expressions": ["Sub tuum præsidium"],
       "texte": "beringer:sub-tuum",
       "source": "Petite couronne (montfort:petite-couronne, Traité, Gaume, 1843, p. 204) : « à la fin on dit : Sub tuum præsidium, etc. » ; le texte se dit déjà en entier à la prière du soir : ici, un lien"
+    },
+    {
+      "expressions": ["formule italienne de l'Enchiridion"],
+      "texte": "ench1952:priere-a-saint-michel-446",
+      "source": "Page mensuelle des cérémonies du baptême : l'indulgence de 500 jours (Ench. 1952, n° 446) est attachée à la formule italienne ; un lien pour qui veut la dire"
     }
   ],
   "a_fournir": [

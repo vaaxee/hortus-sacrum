@@ -444,10 +444,10 @@
 
 			{#each fetesDuJour as f (f.id)}
 				<p class="perso"><span class="rub">✠</span> {f.titre}{anniversaire(f)}</p>
-				{#if actionsDeGraces(f.profil).length}
+				{#if actionsDeGraces(f.profil, jr?.textes).length}
 					<p class="graces petit">
 						<span class="pc rub">En action de grâces :</span>
-						{#each actionsDeGraces(f.profil) as [id, nom], i (id)}{#if i}
+						{#each actionsDeGraces(f.profil, jr?.textes) as [id, nom], i (id)}{#if i}
 								·
 							{/if}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a>{/each}
 					</p>
