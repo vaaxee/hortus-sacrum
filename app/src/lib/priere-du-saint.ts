@@ -1,7 +1,7 @@
 /**
  * La prière au saint du jour telle qu'elle s'affiche (Martyrologe d'Aujourd'hui et page /saint) : la prière de sainte
  * Gertrude et l'oraison de la messe du saint, fondues en une seule (demande de l'utilisateur du 26 déc. 2026). Composée à
- * l'affichage : les textes livrés restent entiers. Oraison en français (Hugueny), en latin à la même place s'il manque.
+ * l'affichage : les textes livrés restent entiers. Oraison en français (Hugueny ; feuillet de Bruges les 22 et 26 avril), en latin à la même place s'il manque.
  */
 import { avecLeNom, fondre } from './gertrude.ts';
 import { oraisonEnFrancais, type OraisonsFr } from './office/oraisons-fr.ts';
@@ -16,8 +16,17 @@ export interface PriereComposee {
 	oraison: 'fr' | 'la' | null;
 	/** La prière de sainte Gertrude, pour sa source et son lien. */
 	gertrude: Texte | null;
-	/** Où Hugueny donne l'oraison en français. */
-	hugueny: { ouvrage: string; edition: string; volume: string; page: string; url: string; nom?: string } | null;
+	/** Où l'oraison est imprimée en français ; traducteur nommé s'il est connu. */
+	francais: {
+		traducteur?: string;
+		ouvrage: string;
+		edition: string;
+		volume: string;
+		page: string;
+		url: string;
+		nom?: string;
+		accord?: string;
+	} | null;
 }
 
 export function composerPriere(
@@ -37,15 +46,21 @@ export function composerPriere(
 		latin: f ? latin : null,
 		oraison: f ? 'fr' : latin ? 'la' : null,
 		gertrude: gertrude ?? null,
-		hugueny:
+		francais:
 			f && volume
 				? {
-						ouvrage: 'Le Bréviaire romain, textes latins et français',
-						edition: 'Paris, Labergerie, 1934',
+						...(volume.ouvrage
+							? { ouvrage: volume.ouvrage, edition: volume.edition! }
+							: {
+									traducteur: 'P. Hugueny, O. P.',
+									ouvrage: 'Le Bréviaire romain, textes latins et français',
+									edition: 'Paris, Labergerie, 1934'
+								}),
 						volume: volume.titre,
 						page: f.page,
 						url: volume.url,
-						...(f.nom && { nom: f.nom })
+						...(f.nom && { nom: f.nom }),
+						...(f.accord && { accord: f.accord })
 					}
 				: null
 	};
