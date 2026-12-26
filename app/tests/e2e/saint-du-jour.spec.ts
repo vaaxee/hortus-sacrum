@@ -28,7 +28,7 @@ test('3 décembre : saint François-Xavier sous le Martyrologe', async ({ page }
 	await expect(latin.locator('.lecture')).toBeHidden();
 	await latin.locator('summary').click();
 	await expect(latin.locator('.lecture')).toContainText('Deus, qui Indiárum gentes beáti Francísci');
-	expect((await page.locator('body').innerText()).split('Indiárum gentes')).toHaveLength(2);
+	expect((await page.locator('main').textContent())!.split('Indiárum gentes')).toHaveLength(2);
 	expect(erreurs).toEqual([]);
 });
 
