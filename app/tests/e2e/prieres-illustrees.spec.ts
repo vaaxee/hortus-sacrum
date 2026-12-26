@@ -13,7 +13,7 @@ test('une seule œuvre, créditée, visible dès l’ouverture, et la prière co
 	for (const [id, oeuvre] of [
 		['jardin:veni-creator-spiritus', /pentecote/],
 		['jardin:magnificat', /visitation/],
-		['juillet1878:neuvaine-sainte-anne', /anne|couronne|naissance/],
+		['juillet1878:neuvaine-sainte-anne', /anne|couronne|naissance|famille/],
 		['janvier:litanies-sainte-face-ecriture', /face/]
 	] as const) {
 		await page.goto(page_(id));
@@ -25,6 +25,10 @@ test('une seule œuvre, créditée, visible dès l’ouverture, et la prière co
 		expect((await image(page).boundingBox())!.y, id).toBeLessThan(h * 0.6);
 		expect((await page.locator('article.texte').boundingBox())!.y, id).toBeLessThan(h);
 		expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+		// l'ouvrage nommé à côté de l'œuvre reste dans l'en-tête, même long
+		const cartouche = (await page.locator('main header .cartouche').first().boundingBox())!;
+		const tete = (await page.locator('main header').first().boundingBox())!;
+		expect(cartouche.x + cartouche.width, id).toBeLessThanOrEqual(tete.x + tete.width + 1);
 	}
 	expect(erreurs).toEqual([]);
 });

@@ -299,6 +299,15 @@
 	.tete-page :global(.trait-fleuron) {
 		max-width: 16rem;
 	}
+	/* au livre ouvert, sous le titre, au milieu de la page de gauche */
+	@media screen and (min-width: 1000px) and (min-height: 560px) {
+		:global(:root:not([data-eglise])) .livre :global(.a-cote) {
+			text-align: center;
+		}
+		:global(:root:not([data-eglise])) .livre :global(.a-cote .rangee) {
+			justify-content: center;
+		}
+	}
 	.regle {
 		font-size: 1.0625rem;
 		line-height: 1.4;

@@ -135,6 +135,10 @@
 
 <svelte:head><title>{texte.v?.titre ?? 'Prière'} — Hortus Sacrum</title></svelte:head>
 
+{#snippet usage(u: string)}
+	<p class="usage"><span class="pc rub">usage :</span> <em>{u}</em></p>
+{/snippet}
+
 {#if !texte.v}
 	<main class="page">
 		<a class="retour" href="/prieres"><Icone nom="retour" taille={16} /> Prières</a>
@@ -152,6 +156,7 @@
 	</main>
 {:else}
 	{@const t = texte.v}
+	{@const usageCourt = !!t.usage && t.usage.length <= 90}
 	{@const enRegard = latin && !!paires}
 	<!-- le latin en regard : l'en-tête, puis le latin à gauche et le français à droite ; sinon le livre ouvert -->
 	<main class="ecran entree" class:regard={enRegard} class:livre={!enRegard}>
@@ -165,8 +170,9 @@
 						<span class="cartouche {ORIGINE[t.origine][0]}">{etiquetteSource(t)}</span>
 						{#if estModifie(t)}<span class="cartouche personnel">modifié</span>{/if}
 					</p>
-					{#if t.usage}<p class="usage"><span class="pc rub">usage :</span> <em>{t.usage}</em></p>{/if}
+					{#if usageCourt}{@render usage(t.usage)}{/if}
 				</Ouverture>
+				{#if t.usage && !usageCourt}{@render usage(t.usage)}{/if}
 				{#if t.supprimeLe}
 					<p class="corbeille">
 						Cette prière est dans la corbeille. <button onclick={() => sortirDeLaCorbeille('textes', id)}>La rétablir</button>
@@ -314,9 +320,10 @@
 	header {
 		text-align: center;
 		display: grid;
+		grid-template-columns: minmax(0, 1fr);
 		justify-items: center;
 		gap: var(--hs-e3);
-		margin: var(--hs-e6) auto var(--hs-e6);
+		margin: var(--hs-e4) auto var(--hs-e5);
 		max-width: var(--hs-mesure);
 	}
 	header p {
@@ -330,7 +337,21 @@
 	}
 	.marques {
 		display: flex;
+		flex-wrap: wrap;
 		gap: 8px;
+	}
+	/* à côté de l'œuvre, au fer à gauche ; au livre ouvert, au milieu de la page de gauche */
+	header :global(.ouverture:not(.sans)) {
+		text-align: left;
+	}
+	header :global(.a-cote) {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: var(--hs-e2);
+	}
+	/* un titre d'ouvrage long passe à la ligne plutôt que de sortir de la page */
+	.marques .cartouche {
+		white-space: normal;
 	}
 	header :global(.trait-fleuron) {
 		margin-top: var(--hs-e3);
@@ -525,6 +546,13 @@
 	}
 	/* le livre ouvert (app.css) : la marge passe sous le texte ; `.regard`, une colonne par page */
 	@media screen and (min-width: 1000px) and (min-height: 560px) {
+		:global(:root:not([data-eglise])) .livre header :global(.ouverture) {
+			justify-self: stretch;
+			text-align: center;
+		}
+		:global(:root:not([data-eglise])) .livre .marques {
+			justify-content: center;
+		}
 		:global(:root:not([data-eglise])) .livre .marge {
 			padding-top: 0;
 		}
