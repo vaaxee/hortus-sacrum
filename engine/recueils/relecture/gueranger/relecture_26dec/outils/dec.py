@@ -91,6 +91,7 @@ def juge(o,ocr):
         if a.replace('-','')==b.replace('-','').replace(' ','') and '-' in a: return False,c,'trait'
         if a.replace('-',' ')==b.replace('-',' '): return ('tess' in cp and ocr),c,'trait'
         return True,c,''
+    if ocr and c in('vrai_mot','casse') and a.isalpha()|("'" in a) and ' ' not in a and a.lower().endswith(b.lower()) and len(b)<len(a): return False,c,'lettrine ou article perdu'
     if c=='vrai_mot':
         if len(a.split())!=len(b.split()): return (d<=2 and k>=2 and (not ocr or 'tess' in cp)),c,'à voir'
         if d>2 or d>=L: return False,c,'à voir'
