@@ -178,15 +178,22 @@
 		return out.filter((p) => p.membres.length);
 	});
 
-	// aérer la page (aeration.ts) ; ESSAI PROVISOIRE : ?air=a (petites œuvres), b (ornements), c (mélange), sans rien : comme avant
-	const air = $derived(['a', 'b', 'c'].find((x) => x === page.url.searchParams.get('air')));
-	const respirations = $derived(air ? souffles(sections, (k) => contenuDe(sections[k], vie.corps).length) : new Map<number, never>());
-	/** Rang des prières qui suivent une respiration : elles reçoivent l'initiale. */
-	const ouvrent = $derived(
-		new Map([...respirations.values()].flatMap((x) => (x.texte === undefined ? [] : [[x.texte, x.force] as const])))
-	);
+	// aérer une page de plusieurs prières (aeration.ts) : une petite œuvre aux grandes frontières, un ornement aux autres
+	const respirations = $derived(souffles(sections, (k) => contenuDe(sections[k], vie.corps).length));
+	const aeree = $derived(respirations.size > 0);
+	/** Les prières qui suivent une respiration reçoivent l'initiale ; ornée, là où une partie s'ouvre sans œuvre. */
+	const ouvrent = $derived.by(() => {
+		const out = new Map<number, 'simple' | 'ornee'>();
+		for (const [k, x] of respirations)
+			if (x.texte !== undefined) out.set(x.texte, x.force === 'grande' && !petitesOeuvres.has(k) ? 'ornee' : 'simple');
+		return out;
+	});
 	let classements = $state.raw<Record<string, ClassementTexte> | null>(null);
-	chargerClassements().then((c) => (classements = c ?? {}));
+	let pretes = $state(false);
+	Promise.all([chargerIllustrations(), chargerClassements()]).then(([, c]) => {
+		classements = c ?? {};
+		pretes = true;
+	});
 	/** Un objet seulement deviné ne choisit pas d'image (comme sur la page de la prière). */
 	const objetsDe = (t: string) => {
 		const texte = vie.textes.get(t);
@@ -195,8 +202,8 @@
 		return devinees.has('objet') ? [] : (valeurs.objet ?? []);
 	};
 	const petitesOeuvres = $derived(
-		air && air !== 'b' && illustrations && vie.jour && classements
-			? oeuvresDesSouffles(illustrations, sections, respirations, titreDe, objetsDe, vie.jour, oeuvre, air === 'c')
+		illustrations && vie.jour && classements
+			? oeuvresDesSouffles(illustrations, sections, respirations, titreDe, objetsDe, vie.jour, oeuvre)
 			: new Map<number, never>()
 	);
 
@@ -252,7 +259,8 @@
 		if (p && main) allerA(main, p);
 	}
 	$effect(() => {
-		if (dOffice && proposee && main) {
+		// les petites œuvres posées, la page ne bouge plus
+		if (dOffice && proposee && main && pretes) {
 			dOffice = false;
 			reprendre();
 		}
@@ -326,7 +334,7 @@
 {/snippet}
 
 <!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
-<main class="page livre" class:entree={!!vie.jr} class:aere={air} data-air={air} data-prete={vie.jr ? '' : undefined} bind:this={main}>
+<main class="page livre" class:entree={!!vie.jr} class:aere={aeree} data-prete={vie.jr ? '' : undefined} bind:this={main}>
 	<div class="page-gauche">
 		<div class="barre-page">
 			<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
@@ -398,7 +406,7 @@
 							<div class="lecture">{@html html(s, priere)}</div>
 							<p class="source-offrande">{s.offrandes.source}</p>
 						{:else}
-							<div class="lecture" class:ornee={ouvrent.get(k) === 'grande'}>{@html htmlOuvert(k)}</div>
+							<div class="lecture" class:ornee={ouvrent.get(k) === 'ornee'}>{@html htmlOuvert(k)}</div>
 						{/if}
 						{#if s.texte && dernierMorceau(k)}
 							<p class="seule"><a href="/prieres/{encodeURIComponent(s.texte)}">la prière seule, sa source et son indulgence</a></p>

@@ -424,7 +424,7 @@ symboles chrétiens (le Profil est une fleur de lys).
 - **Do** garder l'or au trait (hors couronnes des quêtes) et les angles vifs ; en latine, l'arche est la seule courbe de structure ;
   en grecque, il n'y en a aucune.
 - **Do** composer le texte liturgique au fer à gauche dès qu'il porte ℣/℟ ou des retours de ligne.
-- **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page en tête, créditée, en couleur (ni gravure, ni
+- **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page en tête (et, sur les pages de plusieurs prières, trois petites au plus, `Souffle.svelte`), créditée, en couleur (ni gravure, ni
   image en deux tons) ; seules exceptions, demandées par l'utilisateur : les vignettes des deux cartes de communion.
   **Les trois bréviaires en ont plusieurs**, décision de l'utilisateur du 26 déc. : une grande ouvre l'heure (en tête du texte, ou page
   de gauche du livre ouvert), puis une miniature par partie présente, à droite et à gauche tour à tour, le cantique au milieu

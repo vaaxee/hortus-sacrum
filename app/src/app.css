@@ -597,9 +597,7 @@ body {
 	}
 }
 /* l'initiale ornée : dans un carré à filet d'or, sur un rinceau (ornement de l'app) */
-.hs .aere[data-air='b'] .lecture.ornee > p.incipit::first-letter,
-.hs .aere[data-air='c'] .souffle:not(.avec-oeuvre) + * .lecture.ornee > p.incipit::first-letter,
-.hs .aere[data-air='c'] .souffle:not(.avec-oeuvre) + .priere > .lecture.ornee > p.incipit::first-letter {
+.hs .aere .priere > .lecture.ornee > p.incipit:not(.verset)::first-letter {
 	font-size: 3.45em;
 	line-height: 1;
 	padding: 0.06em 0.17em 0.1em;

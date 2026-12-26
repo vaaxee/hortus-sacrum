@@ -12,7 +12,7 @@
 
 <div class="souffle {force}" class:avec-oeuvre={oeuvre}>
 	{#if oeuvre}
-		<Illustration {oeuvre} legende={false} taille={force === 'grande' ? '10rem' : '7.5rem'} />
+		<Illustration {oeuvre} legende={false} taille="10rem" />
 	{:else if force === 'grande'}
 		<svg class="da-latine rinceau" viewBox="0 0 200 40" aria-hidden="true">
 			{#each [1, -1] as s (s)}

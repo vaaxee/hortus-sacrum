@@ -76,9 +76,9 @@ export function souffles(sections: SectionResolue[], longueur: (k: number) => nu
 const AU_PLUS = 3;
 
 /**
- * L'œuvre de chaque respiration : le sujet que dit le titre de la partie, sinon celui de la prière qui suit. Jamais deux fois la
- * même sur la page, ni celle de la tête. Un sujet qui n'est pas sûr (deviné d'après
- * l'ouvrage ou le jour) n'en a pas. `rares` : seulement aux grandes frontières, trois au plus.
+ * L'œuvre des grandes respirations, trois au plus : le sujet que dit le titre de la partie, sinon celui de la prière qui suit.
+ * Jamais deux fois la même sur la page, ni celle de la tête. Un sujet qui n'est pas sûr (deviné d'après l'ouvrage ou le jour)
+ * n'en a pas.
  */
 export function oeuvresDesSouffles(
 	d: DonneesIllustrations,
@@ -87,17 +87,16 @@ export function oeuvresDesSouffles(
 	titreDe: (s: SectionResolue) => string,
 	objetsDe: (id: string) => string[],
 	j: JourIllustre,
-	tete: Oeuvre | null,
-	rares: boolean
+	tete: Oeuvre | null
 ): Map<number, Oeuvre> {
-	const candidats = [...ou].map(([k, x]) => {
+	const grandes = [...ou].filter(([, x]) => x.force === 'grande');
+	const candidats = grandes.map(([k, x]) => {
 		const s = x.texte === undefined ? undefined : sections[x.texte];
 		const parPartie = x.partie ? sujetsDeLaPriere(d, { id: '', titre: x.partie }, []) : null;
 		const parTexte = s ? sujetsDeLaPriere(d, { id: s.texte!, titre: titreDe(s) }, objetsDe(s.texte!)) : null;
 		const accord = parPartie && parPartie.par !== 'jour' ? parPartie : parTexte;
 		return {
 			k,
-			force: x.force,
 			cle: s?.texte ?? x.partie ?? '',
 			sujets: accord?.sujets ?? [],
 			sur: !!accord && !['jour', 'livre'].includes(accord.par)
@@ -105,11 +104,8 @@ export function oeuvresDesSouffles(
 	});
 	// un sujet qui n'est pas sûr n'a pas d'œuvre : l'ornement en tient lieu
 	let retenus = candidats.filter((c) => c.sur);
-	if (rares) {
-		retenus = retenus.filter((c) => c.force === 'grande');
-		const n = retenus.length;
-		if (n > AU_PLUS) retenus = Array.from({ length: AU_PLUS }, (_, i) => retenus[Math.round((i * (n - 1)) / (AU_PLUS - 1))]);
-	}
+	const n = retenus.length;
+	if (n > AU_PLUS) retenus = Array.from({ length: AU_PLUS }, (_, i) => retenus[Math.round((i * (n - 1)) / (AU_PLUS - 1))]);
 	const prises = new Set<Oeuvre | null>([tete]);
 	const out = new Map<number, Oeuvre>();
 	for (const c of retenus) {
