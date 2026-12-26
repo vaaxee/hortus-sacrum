@@ -5,6 +5,11 @@ calendrier). Sortie : data/recueils/breviaire.json — une entrée par office : 
 de l'office, comme dans le calendrier), titre latin et français, leçons IV, V, VI.
 
 Seules les leçons IV à VI sont prises ; la leçon « 94 » (abrégé de 1960) est écartée.
+
+Les fichiers de DO portent plusieurs états du Bréviaire, séparés par des conditions : en tête de section
+(« [Lectio6] (rubrica 1570 aut rubrica 1617) ») ou dans la section (« (sed rubrica 1570) »). Elles sont tranchées par
+le lecteur de l'office (engine/office/lire.py) pour « Divino Afflatu - 1954 » : sans cela, une section d'une autre
+édition se collait, avec son en-tête, à la suite de la bonne.
 """
 from __future__ import annotations
 
@@ -14,22 +19,31 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(RACINE / "engine" / "office"))
+import lire as do  # noqa: E402
+
+# Les conditions rencontrées ici ne portent que sur l'édition des rubriques : la date est indifférente.
+CONTEXTE = do.Contexte(annee=1954, mois=1, jour=1, dayofweek=5, dayname0="Nat01")
+EN_TETE = re.compile(r"^\[([^\]]+)\]\s*(?:\((.*)\))?\s*$")
+
 HORAS = RACINE / "vendor" / "do" / "web" / "www" / "horas"
 
 
 def sections(chemin: Path) -> dict[str, str]:
     if not chemin.exists():
         return {}
-    out: dict[str, str] = {}
+    out: dict[str, list[str]] = {}
     cle = None
     for l in chemin.read_text(encoding="utf-8").splitlines():
-        m = re.match(r"^\[([^\]]+)\]\s*$", l)
+        m = EN_TETE.match(l)
         if m:
-            cle = m.group(1)
-            out[cle] = ""
+            # condition fausse : la section d'une autre édition est passée ; vraie : elle remplace la précédente
+            cle = m.group(1) if not m.group(2) or do.vero(m.group(2), CONTEXTE) else None
+            if cle is not None:
+                out[cle] = []
         elif cle is not None:
-            out[cle] += l + "\n"
-    return out
+            out[cle].append(l)
+    return {k: "".join(l + "\n" for l in do.conditions(v, CONTEXTE)) for k, v in out.items()}
 
 
 def lire(langue: str, fichier: str, section: str, profondeur: int = 0) -> str:
@@ -45,13 +59,18 @@ def lire(langue: str, fichier: str, section: str, profondeur: int = 0) -> str:
             m = re.match(r"\s*@([\w/-]+)\s*$", tete.read_text(encoding="utf-8").splitlines()[0] if tete.read_text(encoding="utf-8") else "")
             if m:
                 return lire(langue, m.group(1), section, profondeur + 1)
-    m = re.match(r"\s*@([\w/-]+)?(?::([\w ]+?))?(?:\s+in\s+\d+\s+loco)?\s*$", t.strip()) if t.strip().startswith("@") else None
-    if m:
-        return lire(langue, m.group(1) or fichier, (m.group(2) or section).strip(), profondeur + 1)
-    return t
+    # une leçon peut se composer de plusieurs renvois, chacun avec ses retouches (« @Sancti/05-01:Lectio4:s/…// »)
+    return do.INCLUSION.sub(
+        lambda m: do.substitutions(
+            lire(langue, (m.group(1) or fichier).strip(), (m.group(2) or section).strip(), profondeur + 1), m.group(3) or ""
+        ),
+        t,
+    )
 
 
 def propre(t: str) -> str:
+    # « ~ » en fin de ligne : la phrase continue à la ligne suivante (convention de DO)
+    t = re.sub(r"~[ \t]*\n", " ", t).replace("  ", " ") if "~\n" in t else t
     lignes = []
     for l in t.splitlines():
         s = l.strip()
@@ -67,7 +86,7 @@ def propre(t: str) -> str:
 
 def main() -> None:
     entrees = []
-    for f in sorted((HORAS / "Latin" / "Sancti").glob("*.txt")):
+    for f in sorted((HORAS / "Latin" / "Sancti").glob("*.txt"), key=lambda f: f.stem.casefold()):
         nom = f.stem
         fichier = f"Sancti/{nom}"
         la = [propre(lire("Latin", fichier, f"Lectio{i}")) for i in (4, 5, 6)]

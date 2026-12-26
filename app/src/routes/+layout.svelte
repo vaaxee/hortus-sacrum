@@ -339,7 +339,8 @@
 		font-family: var(--hs-lecture);
 		font-variant-caps: all-small-caps;
 		letter-spacing: 0.03em;
-		font-size: 0.875rem;
+		/* cinq noms sur la largeur : le texte agrandi ne les grandit que de la place qui reste, sans qu'ils se touchent */
+		font-size: min(0.875rem, max(14px, 3.6vw));
 		line-height: 1.1;
 		white-space: nowrap;
 		position: relative;
@@ -349,7 +350,7 @@
 	}
 	@media (max-width: 359px) {
 		.onglets .nom {
-			font-size: 0.8125rem;
+			font-size: min(0.8125rem, 13px);
 			letter-spacing: 0.02em;
 		}
 	}
