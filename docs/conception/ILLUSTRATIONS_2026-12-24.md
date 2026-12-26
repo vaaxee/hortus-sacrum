@@ -121,7 +121,8 @@ Jamais l'œuvre d'Aujourd'hui ; latin en regard : une seule colonne, l'œuvre re
 
 Demande du 26 déc. : « quand j'ouvre une prière, pam, illustration ». Chaque prière ouverte (`prieres/[id]`) et chaque fiche de
 dévotion (`devotions/[id]`) montre une œuvre de son sujet, avec le composant `Ouverture` des Lectures : à côté de l'en-tête au
-téléphone, sur la page de gauche du livre ouvert à l'ordinateur ; latin en regard : petite, en tête.
+téléphone, sur la page de gauche du livre ouvert à l'ordinateur ; latin en regard : petite, en tête. Un « usage » de plus de 200 signes
+(345 prières, souvent des notes sur l'édition) se déplie : la prière commence dans l'écran.
 
 `sujetsDeLaPriere()` lit la section `prieres` d'`illustrations.json` ; la première table qui répond l'emporte :
 

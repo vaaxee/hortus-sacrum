@@ -136,7 +136,15 @@
 <svelte:head><title>{texte.v?.titre ?? 'Prière'} — Hortus Sacrum</title></svelte:head>
 
 {#snippet usage(u: string)}
-	<p class="usage"><span class="pc rub">usage :</span> <em>{u}</em></p>
+	<!-- long (notes sur l'édition), il se déplie : la prière reste dans l'écran -->
+	{#if u.length > 200}
+		<details class="usage">
+			<summary class="pc rub">usage et notes</summary>
+			<p><em>{u}</em></p>
+		</details>
+	{:else}
+		<p class="usage"><span class="pc rub">usage :</span> <em>{u}</em></p>
+	{/if}
 {/snippet}
 
 {#if !texte.v}
@@ -331,6 +339,24 @@
 	}
 	h1 {
 		font-size: var(--hs-t3);
+	}
+	.usage summary {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		min-height: 44px;
+	}
+	.usage summary::after {
+		content: '';
+		width: 6px;
+		height: 6px;
+		border-right: 1.5px solid;
+		border-bottom: 1.5px solid;
+		transform: translateY(-2px) rotate(45deg);
+	}
+	.usage[open] summary::after {
+		transform: translateY(2px) rotate(225deg);
 	}
 	.usage {
 		font-size: 1.0625rem;

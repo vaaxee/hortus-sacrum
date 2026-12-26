@@ -30,6 +30,12 @@ test('une seule œuvre, créditée, visible dès l’ouverture, et la prière co
 		const tete = (await page.locator('main header').first().boundingBox())!;
 		expect(cartouche.x + cartouche.width, id).toBeLessThanOrEqual(tete.x + tete.width + 1);
 	}
+	// les notes d'un long usage se déplient
+	await page.goto(page_('juillet1878:neuvaine-sainte-anne'));
+	const notes = page.locator('details.usage');
+	await expect(notes.locator('p')).toBeHidden();
+	await notes.locator('summary').click();
+	await expect(notes.locator('p')).toContainText('Du 17 au 25 juillet');
 	expect(erreurs).toEqual([]);
 });
 
