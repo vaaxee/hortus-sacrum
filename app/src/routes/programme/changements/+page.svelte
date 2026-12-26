@@ -30,7 +30,8 @@
 		{
 			date: '26 décembre 2026',
 			titre: 'Chapelet',
-			texte: 'Même texte, page plus claire : chaque dizaine est à part ; la méthode et les notices sont repliées.'
+			texte:
+				'Même texte, page plus claire : chaque dizaine est à part, le fruit du mystère sous son titre ; la méthode, les trois Ave de sainte Mechtilde et les notices sont repliés.'
 		}
 	];
 	let anciennes = $state<ElementListe[]>([]);

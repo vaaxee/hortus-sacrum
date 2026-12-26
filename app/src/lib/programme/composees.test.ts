@@ -33,14 +33,12 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 	const CHAPELET: Record<string, number> = { joyeux: 1, douloureux: 2, glorieux: 3 };
 	for (const [nom, k] of Object.entries(CHAPELET))
 		it(`chapelet, mystères ${nom}`, () => {
-			// décision du 26 déc. : mêmes mots, présentation seule changée. La promesse à sainte Mechtilde (repliée) passe avant la
-			// consigne « On peut dire… », la prière finale va à la ligne, et les litanies du jour suivent, dans leur partie
+			// décision du 26 déc. : mêmes mots, présentation seule changée. La prière finale va à la ligne, et les litanies du jour suivent, dans leur partie
 			const l = ligneDu(k, 'prog:chapelet');
 			const fin = l.sections.findIndex((s) => s.contenu === 'Litanies du jour');
 			const mots = (t: string) => t.split(/\s+/).join(' ');
-			const promesse = blocs(corps('gertrude:trois-ave-bonne-mort')!)[0];
-			const consigne = '*On peut dire les trois Ave sous cette forme :*';
-			const attendu = REF.pages[`hortus:chapelet-${nom}`].corps.replace(`${consigne}\n\n${promesse}`, () => `${promesse}\n\n${consigne}`);
+			// « ### Les trois Ave… » est devenu le titre d'une partie repliée
+			const attendu = REF.pages[`hortus:chapelet-${nom}`].corps.replace('### Les trois Ave', '## Les trois Ave');
 			expect(mots(page({ ...l, sections: l.sections.slice(0, fin) }))).toBe(mots(attendu));
 			expect(page(l)).toContain('\n\nJe me consacre tout à vous');
 			const litanies = l.sections.slice(fin + 1);

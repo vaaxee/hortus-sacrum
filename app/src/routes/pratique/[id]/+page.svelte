@@ -6,7 +6,7 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer } from '#lib/db.ts';
-	import { garderGrain, grainDit, mystereDe } from '#lib/chapelet.ts';
+	import { fruitDe, garderGrain, grainDit, mystereDe } from '#lib/chapelet.ts';
 	import Case from '#lib/design/Case.svelte';
 	import ChapeletGrains from '#lib/design/ChapeletGrains.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -108,11 +108,29 @@
 		for (const m of out) while (sections[m.suite]?.genre === 'texte' && sections[m.suite].origine !== ligneVue?.id) m.suite++;
 		return out.length === 5 ? out : [];
 	});
+	/** Le fruit de chaque mystère : montré sous le titre (rang du mystère), ôté de la prière qui suit la dizaine (rang de l'invitée). */
+	const fruits = $derived.by(() => {
+		const sousLeTitre = new Map<number, string>();
+		const prieres = new Map<number, string>();
+		for (const m of mysteres)
+			for (let k = m.k + 1; k < m.suite; k++) {
+				const f = fruitDe(contenuDe(sections[k], vie.corps));
+				if (!f) continue;
+				sousLeTitre.set(m.k, `<div class="fruit">${rendre(f.fruit)}</div>`);
+				prieres.set(k, f.priere);
+			}
+		return { sousLeTitre, prieres };
+	});
+	const htmlDeLaSection = (k: number) => {
+		const fruit = fruits.sousLeTitre.get(k);
+		const h = html(sections[k], fruits.prieres.get(k));
+		return fruit ? h.replace('</h4>', () => `</h4>${fruit}`) : h;
+	};
 	const dizaines = $derived(
 		mysteres.map((m) => ({
 			titre: m.titre,
-			offrande: rendre(m.offrande),
-			fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((s) => html(s))].join('')
+			offrande: (fruits.sousLeTitre.get(m.k) ?? '') + rendre(m.offrande),
+			fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((_, i) => htmlDeLaSection(m.k + 1 + i))].join('')
 		}))
 	);
 	const oeuvresDesMysteres = $derived.by(() => {
@@ -386,7 +404,7 @@
 							<div class="lecture">{@html html(s, priere)}</div>
 							<p class="source-offrande">{s.offrandes.source}</p>
 						{:else}
-							<div class="lecture">{@html html(s)}</div>
+							<div class="lecture">{@html htmlDeLaSection(k)}</div>
 						{/if}
 						{#if s.texte && !dansUnGroupe.has(k) && dernierMorceau(k)}
 							<p class="seule"><a href="/prieres/{encodeURIComponent(s.texte)}">la prière seule, sa source et son indulgence</a></p>
@@ -614,6 +632,10 @@
 	}
 	.dizaine .priere:not(.invite) :global(.lecture > h4:not(:first-child)) {
 		margin: var(--hs-e5) 0 var(--hs-e2);
+	}
+	/* le fruit (app.css › .fruit) se tient tout contre le titre du mystère */
+	.dizaine .priere :global(.lecture > h4:first-child:has(+ .fruit)) {
+		margin-bottom: var(--hs-e1);
 	}
 	/* la consigne des dix Je vous salue : là où la page se quitte des yeux */
 	.dizaine .priere:not(.invite) :global(.lecture > p:has(> em:only-child)) {

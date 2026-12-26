@@ -487,3 +487,4 @@ Réponses aux questions de l'ingénieur-concepteur, tranchées par les principes
   de Notre-Dame des Sept Douleurs.
 - Les **litanies de la sainte Vierge** se disent chaque jour à la fin de la petite couronne, et nulle part ailleurs dans la journée.
 - Le chapelet se suit en priant : une dizaine à la fois, ce qui se lit une fois replié ; aucun mot du texte ne change.
+  Le fruit du mystère est sous son titre, sa prière après la dizaine ; les trois Ave de sainte Mechtilde sont repliés.

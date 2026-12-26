@@ -490,11 +490,9 @@
           {"notice": "thesaurisons:prieres-intentions-souverain-pontife", "titre": "Prières aux intentions du Souverain Pontife"},
           {"editorial": "*Le Pater, le premier Ave et le Gloria qui suivent se disent aux intentions du Souverain Pontife.*"},
           {"texte": "montfort:methode-rosaire", "extrait": {"de": "*Je crois en Dieu, etc.", "a": "## Mystères joyeux"}, "suite": true},
-          {"editorial": "### Les trois Ave de sainte Mechtilde"},
-          {"notice": "gertrude:trois-ave-bonne-mort", "extrait": {"paras": [0, 1]}, "titre": "La promesse faite à sainte Mechtilde"},
+          {"partie": "Les trois Ave de sainte Mechtilde", "replie": true},
           {"editorial": "*On peut dire les trois Ave sous cette forme :*"},
-          {"texte": "gertrude:trois-ave-bonne-mort", "extrait": {"paras": [1, 4]}},
-          {"notice": "gertrude:trois-ave-bonne-mort", "extrait": {"paras": [4]}, "titre": "L’invocation enseignée à sainte Gertrude"},
+          {"texte": "gertrude:trois-ave-bonne-mort"},
           {"partie": "Mystères joyeux", "quand": {"jours_semaine": [1, 4]}},
           {"texte": "montfort:methode-rosaire", "extrait": {"de": "### 1° L'Incarnation.", "a": "## Mystères douloureux"}, "suite": true, "quand": {"jours_semaine": [1, 4]}, "coupures": [{"point": "fin-dizaine", "apres_chaque": {"niveau": 3, "motif": "^\\d+° "}}]},
           {"partie": "Mystères douloureux", "quand": {"jours_semaine": [2, 5]}},
@@ -595,13 +593,13 @@
           "jesus-christ",
           "sainte-vierge"
         ],
-        "note": "après chaque dizaine, le fruit et la prière du mystère (Rosaire-Vivant, Montréal 1841)",
+        "note": "le fruit du mystère sous son titre, et sa prière après la dizaine (Rosaire-Vivant, Montréal 1841)",
         "pourquoi": [
           {"texte": "Après chaque dizaine, vous demandez le fruit du mystère médité.", "source": "Livre ancien : Petit manuel du Rosaire-Vivant, Montréal, 1841 ; après la dizaine : votre choix"}
         ]
       },
       "revision": 3,
-      "source": "Décision de l'utilisateur du 26 nov. : après chaque dizaine du chapelet (audit ARCHICONFRERIES_LOT_B) ; correction du 3 déc. (signalement : « les mystères sont en double ») : l’extrait commence au « Fruit du Mystère », sans le titre ni l’intitulé du mystère du manuel, le mystère étant déjà annoncé par Montfort avant la dizaine",
+      "source": "Décision de l'utilisateur du 26 nov. : après chaque dizaine du chapelet (audit ARCHICONFRERIES_LOT_B) ; correction du 3 déc. (signalement : « les mystères sont en double ») : l’extrait commence au « Fruit du Mystère », sans le titre ni l’intitulé du mystère du manuel, le mystère étant déjà annoncé par Montfort avant la dizaine ; décision du 26 déc. : la page montre le fruit sous le titre du mystère, sa prière reste après la dizaine (fruitDe, chapelet.ts)",
       "insertions": [
         {
           "hote": "prog:chapelet",

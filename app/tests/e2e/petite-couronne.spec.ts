@@ -20,6 +20,21 @@ test('chapelet : cinq dizaines à part, la méthode repliée, les litanies du jo
 	await expect(methode).not.toHaveAttribute('open');
 	await expect(page.locator('.dizaine').nth(2).locator('.reperes .dite')).toHaveCount(2);
 	await expect(page.locator('.dizaine').first()).toContainText(/Fruit du mystère/i);
+	// le fruit sous le titre, une seule fois ; sa prière après la dizaine
+	await expect(page.locator('.fruit')).toHaveCount(5);
+	await expect(
+		page
+			.locator('.dizaine')
+			.first()
+			.getByText(/Fruit du mystère/i)
+	).toHaveCount(1);
+	await expect(page.locator('.dizaine .invite').getByText(/Fruit d/)).toHaveCount(0);
+	await expect(page.locator('.dizaine .invite', { hasText: 'saint Paul sur le chemin de Damas' })).toHaveCount(1);
+	// les trois Ave de sainte Mechtilde, repliés sous leur titre
+	const mechtilde = page.locator('details.partie', { hasText: 'Les trois Ave de sainte Mechtilde' });
+	await expect(mechtilde).not.toHaveAttribute('open');
+	await mechtilde.locator('summary').click();
+	await expect(mechtilde.getByText('usant pour vous de la magnificence')).toBeVisible();
 	const litanies = page.locator('details.partie', { hasText: 'Litanies du jour' });
 	await expect(litanies.getByRole('heading', { name: 'Litanies de saint Joseph' })).toBeVisible();
 	expect(await deborde(page)).toBeLessThanOrEqual(0);

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { CADRE, garderGrain, grainDit, GRAINS, mystereDe, PARTS, PAS, pasDe } from './chapelet.ts';
+import { CADRE, garderGrain, grainDit, GRAINS, mystereDe, fruitDe, PARTS, PAS, pasDe } from './chapelet.ts';
 import { rendre } from './markup.ts';
 
 describe('les pas du chapelet', () => {
@@ -45,6 +45,16 @@ describe('le texte des mystères', () => {
 			expect(m!.fin).toMatch(/^Grâce du? Mystère|^Grâce du Mystère/);
 			for (const t of [m!.titre, m!.offrande, m!.fin]) expect(corps).toContain(t);
 			expect(rendre(m!.offrande)).toMatch(/^<p>/);
+		}
+	});
+	it('le fruit de chaque mystère se sépare de sa prière, mot pour mot', () => {
+		const manuel = pieces.find((p) => p.id === 'rosairevivant1841:fruits-des-quinze-mysteres')!.corps;
+		const blocs = manuel.split(/^(?=## )/m).map((b) => b.slice(b.search(/\*Fruit d/)).trim());
+		expect(blocs).toHaveLength(15);
+		for (const b of blocs) {
+			const f = fruitDe(b)!;
+			expect(`${f.fruit}\n\n${f.priere}`).toBe(b);
+			expect(f.priere).not.toMatch(/Fruit d/);
 		}
 	});
 	it('une section sans mystère n’en donne pas', () => expect(mystereDe('## Dieu seul\n\nLoué soit')).toBeNull());

@@ -224,9 +224,11 @@ fin du chapelet, celles de la sainte Vierge à la fin de la petite couronne ; un
   la roue du samedi (`roue:litanies-6`), inutile, s'écarte si l'utilisateur ne l'a pas touchée.
 - **Page du chapelet** : mêmes mots (`composees.test.ts`). Parties repliables ; chaque dizaine à part (`.dizaine`), cinq points
   pour repère ; titres, raisons et sources des prières de fin de dizaine réunis une fois, repliés, après les dizaines. Le fruit
-  reste après la dizaine (décision du 26 nov.). `extrait.alineas` met une très longue prière à la ligne sans toucher un mot ;
+  passe sous le titre du mystère, sa prière reste après la dizaine (`fruitDe`, page et grain à grain) ; les trois Ave de sainte
+  Mechtilde sont repliés (décisions du 26 déc.). `extrait.alineas` met une très longue prière à la ligne sans toucher un mot ;
   `partie.titres` garde le titre d'un texte qui change (litanies du jour).
-- Durées : chapelet 24 min (20, et 4 de litanies en moyenne), petite couronne 16 min.
+- Durées : chapelet 24 min (20, et 4 de litanies en moyenne), petite couronne 16 min. Le quart d'heure de plus par jour est accepté
+  (décision du 26 déc.). Pas d'images entre les dizaines ici : les pages aérées, autre branche, s'en chargent.
 
 ## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
 

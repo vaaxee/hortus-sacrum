@@ -29,6 +29,7 @@ test('un grain par toucher, l’offrande de la page, et le compte gardé', async
 	const compte = d.getByRole('status');
 	await expect(compte).toHaveText('Notre Père');
 	await expect(d.locator('.texte')).toContainText(offrande);
+	await expect(d.locator('.texte')).toContainText('l’Humilité'); // le fruit, sous le titre
 	await toucher(page, 3);
 	await expect(compte).toHaveText('Je vous salue · 3 sur 10');
 	await expect(d.locator('.grain.passe')).toHaveCount(3);
@@ -51,6 +52,8 @@ test('un grain par toucher, l’offrande de la page, et le compte gardé', async
 	await toucher(page, 9);
 	await expect(compte).toHaveText('Gloire soit au Père');
 	await expect(d.locator('.texte')).toContainText("Grâce du Mystère de l'Incarnation");
+	await expect(d.locator('.texte')).toContainText('qu’un abîme d’humilité attire en moi');
+	await expect(d.locator('.texte')).not.toContainText('Fruit du');
 	await toucher(page, 1);
 	await expect(compte).toHaveText('Notre Père');
 	await expect(d.locator('h2')).toHaveText(/La Visitation/);
