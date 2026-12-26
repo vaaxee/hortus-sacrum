@@ -89,8 +89,15 @@ export const langueDuLatin = (html: string): string =>
 		estLatin(dedans.replace(/<[^>]+>/g, ' ')) ? `<p${cls ?? ''} lang="la">${dedans}</p>` : tout
 	);
 
-/** Un texte de lecture suivie (méditation, leçon, Guéranger) : rendu, ses paragraphes latins marqués pour être coupés en latin. */
-export const rendreLecture = (corps: string): string => langueDuLatin(rendre(corps));
+/** Marque les notes de bas de page du livre (« 1. … », sous le titre « Notes »), composées plus petit. Le texte ne change pas. */
+const notesDuLivre = (html: string): string => {
+	const i = html.lastIndexOf('<h4>Notes</h4>');
+	return i < 0 ? html : html.slice(0, i) + html.slice(i).replace(/<p(?=[^>]*>\d+\. )/g, '<p class="note"');
+};
+
+/** Un texte de lecture suivie (méditation, leçon, Guéranger) : rendu, ses paragraphes latins marqués pour être coupés en latin,
+ * ses notes de bas de page mises à part. */
+export const rendreLecture = (corps: string): string => notesDuLivre(langueDuLatin(rendre(corps)));
 
 /** Texte nu, pour la recherche. */
 export function nu(corps: string): string {
