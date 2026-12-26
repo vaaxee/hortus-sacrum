@@ -100,7 +100,9 @@
 		}
 		return plages.map(([a, b]) => (a === b ? dateCourte(a) : `du ${dateCourte(a)} au ${dateCourte(b)}`)).join(', ');
 	}
-	const dateCourte = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
+	// un seul formateur : la page écrit des centaines de dates
+	const JOUR_ET_MOIS = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long' });
+	const dateCourte = (d: string) => JOUR_ET_MOIS.format(new Date(d + 'T12:00:00'));
 
 	let vue = $state<'frise' | 'roue'>('frise');
 	try {
