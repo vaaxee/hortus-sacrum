@@ -114,6 +114,7 @@ export type Section =
 			suite?: boolean;
 			/** Pratique du plan : seulement du n-ième au m-ième jour de la série (préparation de Montfort). */
 			rangs?: [number, number];
+			offrandes?: Offrandes;
 	  }
 	/** Rubrique, notice, mode d'emploi : repliée, jamais comptée comme prière dite. */
 	| { notice: Choix; extrait?: Extrait; titre?: string; quand?: Quand }
@@ -136,6 +137,16 @@ export type Section =
 	 * partie suivante, se replient sous ce titre de mise en page. `replie` : fermée à l'ouverture de la page. Jamais une prière.
 	 */
 	| { partie: string; replie?: boolean; quand?: Quand };
+
+/**
+ * Courte offrande dite juste avant une prière répétée dans la journée, une autre à chaque récitation (les trois Laudate).
+ * La k-ième se dit quand k − 1 récitations sont cochées. Ce ne sont pas des textes de la bibliothèque : `source` dit d'où
+ * elles viennent, et la page le montre. Jamais une prière indulgenciée, jamais une citation si elles sont composées.
+ */
+export interface Offrandes {
+	formules: { moment: string; texte: string }[];
+	source: string;
+}
 
 export type Moment = 'matin' | 'journee' | 'soir';
 
@@ -316,6 +327,8 @@ export interface SectionResolue {
 	examen?: MomentExamen;
 	/** Le texte varie (jour de la semaine, roue, temps) : son titre se montre sous celui de la ligne. */
 	variante?: boolean;
+	/** Offrandes à dire avant le texte, une par récitation. */
+	offrandes?: Offrandes;
 	/** Suite d'un texte déjà commencé dans la page : compté une seule fois. */
 	suite?: boolean;
 	/** Titre ou consigne de mise en page (genre « editorial »), titre de la partie (genre « partie »). */

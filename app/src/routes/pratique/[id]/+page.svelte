@@ -12,6 +12,7 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, choisir, illustrationDePage, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import Offrandes from '#lib/design/Offrandes.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import ModeEglise from '#lib/ModeEglise.svelte';
@@ -25,6 +26,7 @@
 	import { langueDuLatin, rendre } from '#lib/markup.ts';
 	import { contenuDe, minutesDUneRecitation, recitations } from '#lib/programme/bilan.ts';
 	import { cocher } from '#lib/programme/suivi.ts';
+	import { rubriqueDeTete } from '#lib/programme/texte.ts';
 	import type { Ligne, SectionResolue } from '#lib/programme/types.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import type { Coche, Fait, NoteJour } from '#lib/types.ts';
@@ -69,10 +71,12 @@
 	const oeuvre = $derived(illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour) : null);
 	const titre = $derived(ligne?.titre ?? lecture?.titre ?? '');
 
+	/** Avant la première lecture de la base : aucune récitation n'est encore connue. */
+	const PAS_LUES: Coche[] = [];
 	const coches = vivantSelon(() => {
 		const k = date;
 		return () => db.coches.where('date').equals(k).toArray();
-	}, [] as Coche[]);
+	}, PAS_LUES);
 	const faits = vivantSelon(() => {
 		const k = date;
 		return () => db.faits.where('date').equals(k).toArray();
@@ -89,8 +93,7 @@
 		idsPratiques.has(l.id) ? (faits.v.some((f) => f.pratiqueId === l.id) ? 1 : 0) : coches.v.filter((c) => c.elementId === l.id).length;
 
 	/** Le texte d'une section, prêt à afficher (nom du saint à la place de « N. »). */
-	function html(s: SectionResolue): string {
-		const t = contenuDe(s, vie.corps);
+	function html(s: SectionResolue, t = contenuDe(s, vie.corps)): string {
 		// renvois déclarés (programme.json › renvois) : liens vers la prière nommée, sauf vers ce texte-ci
 		const renvois = (vie.programme?.renvois ?? []).filter((r) => r.texte !== s.texte);
 		return langueDuLatin(rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois));
@@ -109,7 +112,7 @@
 		mysteres.map((m) => ({
 			titre: m.titre,
 			offrande: rendre(m.offrande),
-			fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map(html)].join('')
+			fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((s) => html(s))].join('')
 		}))
 	);
 	const oeuvresDesMysteres = $derived.by(() => {
@@ -349,7 +352,15 @@
 							</h2>
 						{/if}
 						<Pourquoi phrases={[pourquoiDeLInvite(k)]} invite />
-						<div class="lecture">{@html html(s)}</div>
+						{#if s.offrandes && ligne}
+							{@const [rubrique, priere] = rubriqueDeTete(contenuDe(s, vie.corps))}
+							{#if rubrique}<div class="lecture">{@html html(s, rubrique)}</div>{/if}
+							<Offrandes offrandes={s.offrandes} faites={coches.v === PAS_LUES ? undefined : faites(ligne)} />
+							<div class="lecture">{@html html(s, priere)}</div>
+							<p class="source-offrande">{s.offrandes.source}</p>
+						{:else}
+							<div class="lecture">{@html html(s)}</div>
+						{/if}
 						{#if s.texte && dernierMorceau(k)}
 							<p class="seule"><a href="/prieres/{encodeURIComponent(s.texte)}">la prière seule, sa source et son indulgence</a></p>
 						{/if}
@@ -459,6 +470,13 @@
 		margin: var(--hs-e2) 0 0;
 		font-size: 0.875rem;
 		text-align: right;
+	}
+	.source-offrande {
+		margin: var(--hs-e3) 0 0;
+		font-size: 0.875rem;
+		font-style: italic;
+		line-height: 1.4;
+		color: var(--hs-encre-douce);
 	}
 	.notice,
 	.depliable {
