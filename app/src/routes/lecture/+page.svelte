@@ -71,7 +71,7 @@
 <svelte:head><title>Lecture — Hortus Sacrum</title></svelte:head>
 
 <main class="ecran entree">
-	<header>
+	<header class="portique">
 		<p class="etiquette">Lecture</p>
 		<h1>Lectures du jour</h1>
 		{#if etat}<p class="compte pc chiffres-alignes">{etat.lues} / {etat.total}</p>{/if}

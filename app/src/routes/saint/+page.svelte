@@ -67,7 +67,7 @@
 <main class="ecran entree livre">
 	<div class="page-gauche">
 		<a class="retour interface" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
-		<header>
+		<header class="portique">
 			<p class="etiquette">Office du jour · {dateLongue}</p>
 			{#if jour}
 				<h1>{jour.office}</h1>
