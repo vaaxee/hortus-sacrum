@@ -10,7 +10,7 @@ import { cleDuPlan, journee, type Contexte } from './journee.ts';
 import { rangDu } from './quand.ts';
 import type { Journee, Programme } from './types.ts';
 
-const PROFIL = { bapteme: '05-20' };
+const PROFIL = { bapteme: '05-20', 'ceremonies-bapteme': '03-14' };
 const ANNEES = new Map<string, { annee: typeof CALENDRIER; plan: Pratique[] }>([['2026-2027', { annee: CALENDRIER, plan: PLAN }]]);
 const an = (cle: string) => {
 	if (!ANNEES.has(cle)) {

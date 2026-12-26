@@ -19,6 +19,7 @@
 	const fetes = vivant(async () => (await db.fetes.toArray()).filter((f) => !f.supprimeLe), [] as FetePerso[]);
 	const SACREMENTS: [string, string][] = [
 		['bapteme', 'Baptême'],
+		['ceremonies-bapteme', 'Cérémonies du baptême suppléées'],
 		['confirmation', 'Confirmation'],
 		['communion', 'Première communion'],
 		['mariage', 'Mariage'],
@@ -26,6 +27,7 @@
 	];
 	const TITRES: Record<string, string> = {
 		bapteme: 'Anniversaire de mon baptême',
+		'ceremonies-bapteme': 'Anniversaire des cérémonies de mon baptême',
 		confirmation: 'Anniversaire de ma confirmation',
 		communion: 'Anniversaire de ma première communion',
 		mariage: 'Anniversaire de mon mariage',
@@ -160,6 +162,12 @@
 					/></label
 				>
 				{#if f}<p class="depuis">{depuis(f)}</p>{/if}
+				{#if cle === 'ceremonies-bapteme'}
+					<p class="aide">
+						Si les exorcismes et les onctions ont été ajoutés après un baptême reçu sans eux : une page revient chaque mois à ce jour, une
+						autre, solennelle, à l’anniversaire.
+					</p>
+				{/if}
 			</div>
 		{/each}
 	</section>

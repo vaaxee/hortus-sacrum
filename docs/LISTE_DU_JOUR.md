@@ -78,6 +78,17 @@ les litanies de la sainte Vierge chaque jour à la fin de la petite couronne. Ro
 Le mercredi, les sept Gloria du cordon retrouvent leurs sept invocations : on les avait ôtées parce que les litanies de saint
 Joseph les disaient sur la même page.
 
+## Cérémonies du baptême suppléées (décision de l'utilisateur, 26 décembre 2026)
+Seulement si la date est au profil spirituel (`/profil`, « Cérémonies du baptême suppléées »).
+
+| Quand | Page | Textes |
+|---|---|---|
+| Chaque mois, ce jour-là | `prog:ceremonies-bapteme-mois` | eau bénite (Ench. n° 678) ; Beringer n° 477 et 381 ; *Jardin*, « Auguste Reine » ; Jean Eudes, ch. IX |
+| À l'anniversaire, seule | `prog:ceremonies-bapteme-anniversaire` | eau bénite, Credo (nommé : il se dit matin et soir) ; Jean Eudes, ch. VIII ; litanies des saints ; Te Deum |
+
+Unicité, à l'anniversaire : un dimanche hors de janvier, le chapelet dit les litanies de la sainte Trinité ; un 31 décembre, la
+ligne du Te Deum s'efface ; du 23 au 31 octobre, les litanies des saints restent à la neuvaine de la Toussaint, le soir.
+
 ## Plan proposé pour les litanies (ancien, remplacé par le tableau ci-dessus)
 Thème = dédicace du jour (CONTEXTE §4). Rotation : semaine *n* du mois → litanie *((n − 1) mod k) + 1*.
 

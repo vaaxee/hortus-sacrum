@@ -170,7 +170,7 @@ export interface FetePerso extends Base {
 	annee?: number;
 	rappelVeille: boolean;
 	notes: string;
-	/** Rubrique du profil spirituel (bapteme, confirmation, communion, mariage, ordre, consecration, patron, saint). */
+	/** Rubrique du profil spirituel (bapteme, ceremonies-bapteme, confirmation, communion, mariage, ordre, consecration, patron, saint). */
 	profil?: string;
 }
 

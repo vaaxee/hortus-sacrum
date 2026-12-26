@@ -112,5 +112,43 @@
    "malades-moribonds.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "eudes1906:elevation-promesses-du-bapteme",
+  "titre": "Élévation à Dieu pour renouveler les promesses que nous lui avons faites en notre Baptême (saint Jean Eudes)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Une fois l'an, selon l'auteur, après quelques jours de réflexion et une bonne confession : adoration, actions de grâces, réparation, puis rénovation des promesses du Baptême en douze résolutions.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Contrat de l'homme avec Dieu par le saint Baptême », chapitre VIII",
+   "edition": "Vannes, imprimerie Lafolye frères, 1906 (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "page": "238-242 (vues 246-250)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%202).pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "elevation-promesses-du-bapteme.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1906:profession-du-bapteme-chaque-mois",
+  "titre": "Pour renouveler tous les mois, et même tous les jours, la profession du Baptême (saint Jean Eudes)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Chaque mois, chaque jour, ou dans la tentation : « Je renonce à toi, Satan », en latin et en français, et son explication.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Contrat de l'homme avec Dieu par le saint Baptême », chapitre IX",
+   "edition": "Vannes, imprimerie Lafolye frères, 1906 (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "page": "242-244 (vues 250-252)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%202).pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "profession-du-bapteme-chaque-mois.md"
+  ],
+  "revision": 1
  }
 ]

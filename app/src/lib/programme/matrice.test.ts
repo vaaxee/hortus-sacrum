@@ -58,13 +58,26 @@ describe('classement des textes du programme', () => {
 
 // un baptême fictif (ancre du profil) : la neuvaine des quatorze saints Auxiliaires entre dans l'année
 const ANNEE = CALENDRIER.map((jour) =>
-	journee(PROGRAMME, { jour, pratiques: PLAN, corps, cycles: CYCLES, dimensions, vocabulaire: VOCABULAIRE, profil: { bapteme: '12-08' } })
+	journee(PROGRAMME, {
+		jour,
+		pratiques: PLAN,
+		corps,
+		cycles: CYCLES,
+		dimensions,
+		vocabulaire: VOCABULAIRE,
+		profil: { bapteme: '12-08', 'ceremonies-bapteme': '03-14' }
+	})
 );
 
 describe(`matrice sur ${ANNEE.length} jours`, () => {
 	it('la matrice ne change aucune ligne : la journée est la même avec ou sans dimensions', () => {
 		for (const j of ANNEE.filter((_, i) => i % 7 === 0)) {
-			const sans = journee(PROGRAMME, { jour: CALENDRIER.find((x) => x.date === j.date)!, pratiques: PLAN, corps, profil: { bapteme: '12-08' } });
+			const sans = journee(PROGRAMME, {
+				jour: CALENDRIER.find((x) => x.date === j.date)!,
+				pratiques: PLAN,
+				corps,
+				profil: { bapteme: '12-08', 'ceremonies-bapteme': '03-14' }
+			});
 			expect(j.lignes, j.date).toEqual(sans.lignes);
 			expect(j.lectures, j.date).toEqual(sans.lectures);
 		}

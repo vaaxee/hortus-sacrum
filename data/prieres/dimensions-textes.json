@@ -1691,6 +1691,54 @@
       "personne": ["soi-meme"],
       "forme": ["oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "ench1952:signe-de-la-croix-eau-benite": {
+      "fin": ["adoration", "demande"],
+      "objet": ["trinite"],
+      "grace": ["protection-et-sante"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2026-12-26"
+    },
+    "beringer:grande-priere-a-saint-michel": {
+      "fin": ["demande", "intercession"],
+      "objet": ["anges"],
+      "grace": ["salut", "protection-et-sante"],
+      "personne": ["soi-meme", "eglise-et-pretres"],
+      "forme": ["oraison"],
+      "releve": "2026-12-26"
+    },
+    "beringer:voici-la-croix-du-seigneur": {
+      "fin": ["louange"],
+      "objet": ["jesus-christ", "passion"],
+      "grace": ["protection-et-sante"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "releve": "2026-12-26"
+    },
+    "jardin:auguste-reine-des-cieux": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge", "anges"],
+      "grace": ["protection-et-sante"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-26"
+    },
+    "eudes1906:profession-du-bapteme-chaque-mois": {
+      "fin": ["adoration", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["preservation-du-peche", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2026-12-26"
+    },
+    "eudes1906:elevation-promesses-du-bapteme": {
+      "fin": ["adoration", "action-de-graces", "reparation", "demande"],
+      "objet": ["trinite", "jesus-christ"],
+      "grace": ["preservation-du-peche", "sanctification", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2026-12-26"
     }
   }
 }

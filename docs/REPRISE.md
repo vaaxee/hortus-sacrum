@@ -215,6 +215,18 @@ tous les jours ») : `semaines` sur le combat (1, 2 ou 3 au départ, 2 par défa
 `carnet.ts`). À l'échéance rien ne change seul : « Une semaine de plus » ou « Choisir le suivant ». Les combats d'avant
 n'ont pas de durée : la page propose d'en fixer une.
 
+## Cérémonies du baptême suppléées (26 déc., branche `claude/ceremonies-bapteme`)
+
+Décision de l'utilisateur : pas d'exorcisme de Léon XIII, réservé aux prêtres par le Rituel ; une composition chaque mois et une
+page solennelle à l'anniversaire (SPEC, dernière section).
+
+- **Date** : rubrique `ceremonies-bapteme` du profil. C'est une donnée privée : jamais dans le dépôt, les tests ni les PR.
+- **Règle** : `Quand.autour.ancre` admet `{ profil, chaque_mois: true }` (`quand.ts`) ; `sauf` écarte l'anniversaire.
+- **Indulgences** : seul le signe de la croix avec l'eau bénite compte en plus du Te Deum, des litanies et d'« Auguste Reine »
+  selon leurs fiches. La grande prière (Ench. n° 446) est concédée en **italien**, plus courte que le français de Beringer : non
+  comptée, la formule italienne est à un lien. Rénovation du baptême (n° 679) : cérémonie publique, non comptée.
+- **Tests** : `unicite.test.ts` prend chaque jour de l'année pour anniversaire, puis pour jour du mois.
+
 ## Petite couronne, litanies et chapelet lisible (26 déc., branche `claude/petite-couronne`)
 
 Décisions de l'utilisateur : la petite couronne chaque jour, sur sa propre ligne après le chapelet ; les litanies du jour à la
