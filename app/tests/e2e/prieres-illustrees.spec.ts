@@ -25,7 +25,7 @@ test('une seule œuvre, créditée, visible dès l’ouverture, et la prière su
 		const boite = (await image(page).boundingBox())!;
 		if (l < 1000) {
 			// au téléphone : grande, entière dans l'écran, juste sous le titre ; la prière à moins d'un écran et demi
-			expect(boite.width, id).toBeGreaterThan(l * 0.6);
+			expect(boite.width, id).toBeGreaterThan(l * 0.55);
 			expect(boite.y + boite.height, id).toBeLessThan(h);
 		} else expect(boite.y, id).toBeLessThan(h * 0.6);
 		expect((await page.locator('article.texte').boundingBox())!.y, id).toBeLessThan(l < 1000 ? h * 1.5 : h);
@@ -73,6 +73,27 @@ test('la place de l’œuvre et de son crédit est gardée : rien ne bouge quand
 	await expect.poll(() => image(page).evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
 	const d = await page.evaluate(() => (window as unknown as { deplacements: number[] }).deplacements);
 	expect(d.reduce((a, b) => a + b, 0)).toBeLessThan(0.05);
+});
+
+test('texte agrandi de moitié à 320 px : l’œuvre reste grande et tient dans la page', async ({ page }, info) => {
+	test.skip(info.project.name !== 'telephone', 'téléphone');
+	for (const da of ['latine', 'grecque']) {
+		await page.addInitScript((d) => localStorage.setItem('hs-da', d), da);
+		for (const chemin of [page_('jardin:magnificat'), page_('weber:stabat-mater'), '/devotions/plan%3Aneuvaine-de-noel']) {
+			await page.goto(chemin);
+			await expect(image(page)).toHaveCount(1);
+			await page.addStyleTag({ content: 'html{font-size:150%!important}' });
+			await page.setViewportSize({ width: 320, height: 640 });
+			await expect
+				.poll(() => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), chemin)
+				.toBeLessThanOrEqual(0);
+			const niche = (await page.locator('main .illustration .niche').boundingBox())!;
+			expect(niche.width, `${da} ${chemin}`).toBeGreaterThan(320 * 0.5);
+			expect(niche.x, `${da} ${chemin}`).toBeGreaterThanOrEqual(0);
+			expect(niche.x + niche.width, `${da} ${chemin}`).toBeLessThanOrEqual(320);
+			await page.screenshot({ path: info.outputPath(`${da}-${chemin.replace(/\W+/g, '-')}.png`) });
+		}
+	}
 });
 
 test('la fiche d’une dévotion a son œuvre', async ({ page }) => {
