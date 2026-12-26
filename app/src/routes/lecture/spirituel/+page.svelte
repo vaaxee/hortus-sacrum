@@ -4,6 +4,9 @@
 	import Case from '#lib/design/Case.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Ouverture from '#lib/design/Ouverture.svelte';
+	import { oeuvreDeLecture } from '#lib/illustrations.ts';
+	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { priereDuSaint } from '#lib/gertrude.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import type { Coche } from '#lib/types.ts';
@@ -17,6 +20,10 @@
 	const date = $derived(laDate.date);
 	const q = $derived(laDate.suffixe);
 	const vie = journeeVivante(() => date);
+	const vue = oeuvreDePage(
+		() => date,
+		(d, j) => oeuvreDeLecture(d, [], j, 'spirituel')
+	);
 	const cochesDuJour = vivantSelon(() => {
 		const k = date;
 		return () => db.coches.where('date').equals(k).toArray();
@@ -39,54 +46,59 @@
 
 <svelte:head><title>Spirituel — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree">
-	<a class="retour" href="/lecture{q}"><Icone nom="retour" taille={16} /> Lecture</a>
-	<div class="tete-page">
-		<p class="etiquette">Lecture</p>
-		<h1>Spirituel</h1>
-		<Ornement nom="fleuron" />
+<main class="page entree livre">
+	<div class="page-gauche">
+		<a class="retour" href="/lecture{q}"><Icone nom="retour" taille={16} /> Lecture</a>
+		<div class="tete-page">
+			<p class="etiquette">Lecture</p>
+			<h1>Spirituel</h1>
+			<Ornement nom="fleuron" />
+		</div>
+		<Ouverture oeuvre={vue.oeuvre} sans={vue.sans}>
+			<p class="aide">Seules les méditations comptent dans « Lectures du jour » ; le reste se lit à volonté.</p>
+		</Ouverture>
 	</div>
-
-	<ul class="lectures">
-		<li class:lu={lu('lec:meditation')}>
-			<Case libelle="Méditation du jour : lue" bind:cochee={() => lu('lec:meditation'), () => lire('lec:meditation')} />
-			<a href="/meditation{q}"><strong>Méditation du jour</strong><span>le livre du mois, sinon Hamon ou Chaignon ; Guéranger</span></a>
-		</li>
-		{#each autres as l (l.id)}
-			<li class:lu={lu(l.id)}>
-				<Case libelle="{l.titre} : lue" bind:cochee={() => lu(l.id), () => lire(l.id)} />
-				<a href="{l.route}{q}"><strong>{l.titre}</strong><span>{sousTitre(l)}</span></a>
+	<div class="page-droite">
+		<ul class="lectures">
+			<li class:lu={lu('lec:meditation')}>
+				<Case libelle="Méditation du jour : lue" bind:cochee={() => lu('lec:meditation'), () => lire('lec:meditation')} />
+				<a href="/meditation{q}"><strong>Méditation du jour</strong><span>le livre du mois, sinon Hamon ou Chaignon ; Guéranger</span></a>
 			</li>
-		{/each}
-		<li class:lu={lu('lec:saint')}>
-			<Case libelle="Office et vie du saint : lus" bind:cochee={() => lu('lec:saint'), () => lire('lec:saint')} />
-			<a href="/saint{q}">
-				<strong>Office et vie du saint</strong>
-				<span
-					>{vie.jour?.office ?? 'le saint du jour'}{gertrude
-						? ` ; à la fin, la prière de sainte Gertrude${gertrude.nom ? ` à ${gertrude.nom}` : ''}`
-						: ''}</span
-				>
-			</a>
-		</li>
-		<li class="sans-case">
-			<a href="/roue{q}"><strong>Les roues du jour</strong><span>le verset de chaque roue, et ce qu’il ouvre</span></a>
-		</li>
-		<li class="sans-case">
-			<a href="/recueils"
-				><strong>Bibliothèque des méditations</strong><span>Hamon, Chaignon, les livres des mois, Guéranger, les leçons du Bréviaire</span
-				></a
-			>
-		</li>
-		{#if avril}
+			{#each autres as l (l.id)}
+				<li class:lu={lu(l.id)}>
+					<Case libelle="{l.titre} : lue" bind:cochee={() => lu(l.id), () => lire(l.id)} />
+					<a href="{l.route}{q}"><strong>{l.titre}</strong><span>{sousTitre(l)}</span></a>
+				</li>
+			{/each}
+			<li class:lu={lu('lec:saint')}>
+				<Case libelle="Office et vie du saint : lus" bind:cochee={() => lu('lec:saint'), () => lire('lec:saint')} />
+				<a href="/saint{q}">
+					<strong>Office et vie du saint</strong>
+					<span
+						>{vie.jour?.office ?? 'le saint du jour'}{gertrude
+							? ` ; à la fin, la prière de sainte Gertrude${gertrude.nom ? ` à ${gertrude.nom}` : ''}`
+							: ''}</span
+					>
+				</a>
+			</li>
 			<li class="sans-case">
-				<a href="/recueils?r=liguori-visites"
-					><strong>Visites au Saint-Sacrement</strong><span>mois eucharistique : la visite du {jourDuMois}</span></a
+				<a href="/roue{q}"><strong>Les roues du jour</strong><span>le verset de chaque roue, et ce qu’il ouvre</span></a>
+			</li>
+			<li class="sans-case">
+				<a href="/recueils"
+					><strong>Bibliothèque des méditations</strong><span>Hamon, Chaignon, les livres des mois, Guéranger, les leçons du Bréviaire</span
+					></a
 				>
 			</li>
-		{/if}
-	</ul>
-	<p class="aide">Seules les méditations comptent dans « Lectures du jour » ; le reste se lit à volonté.</p>
+			{#if avril}
+				<li class="sans-case">
+					<a href="/recueils?r=liguori-visites"
+						><strong>Visites au Saint-Sacrement</strong><span>mois eucharistique : la visite du {jourDuMois}</span></a
+					>
+				</li>
+			{/if}
+		</ul>
+	</div>
 </main>
 
 <style>

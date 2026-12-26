@@ -5,6 +5,9 @@
 	import { db } from '#lib/db.ts';
 	import Case from '#lib/design/Case.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import Ouverture from '#lib/design/Ouverture.svelte';
+	import { oeuvreDeLecture } from '#lib/illustrations.ts';
+	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { rendre, rendreLecture } from '#lib/markup.ts';
 	import type { Texte } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
@@ -35,6 +38,15 @@
 	 */
 	const laDate = dateDeLaPage({ priere: true });
 	const aujourdhui = $derived(laDate.date);
+	const vue = oeuvreDePage(
+		() => aujourdhui,
+		(d, j) =>
+			oeuvreDeLecture(
+				d,
+				d.lectures.pages.examen.map((s) => [s]),
+				j
+			)
+	);
 	let livres = $state.raw<ExamenLivre[]>([]);
 	let source = $state.raw<{ ouvrage: string; edition: string; url: string } | null>(null);
 	chargerExamens().then((x) => {
@@ -151,295 +163,303 @@
 
 <svelte:head><title>Examen particulier — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree">
-	<div class="tete-page">
-		<p class="etiquette">Dévotions</p>
-		<h1>Examen particulier</h1>
-		<Ornement nom="fleuron" />
+<main class="page entree livre">
+	<div class="page-gauche">
+		<div class="tete-page">
+			<p class="etiquette">Dévotions</p>
+			<h1>Examen particulier</h1>
+			<Ornement nom="fleuron" />
+		</div>
+		<Ouverture oeuvre={vue.oeuvre} sans={vue.sans} />
 	</div>
-
-	{#snippet notes(e: ExamenLivre)}
-		{#if Object.keys(e.notes).length}
-			<ol class="notes petit">
-				{#each Object.entries(e.notes) as [n, t] (n)}
-					<li id={ancre(e, n)} value={parseInt(n)} class:bis={n.endsWith('*')}>
-						{#if n.endsWith('*')}<span class="num">{n}.</span>{/if}{@html rendre(t)}
-					</li>
-				{/each}
-			</ol>
-		{/if}
-	{/snippet}
-
-	{#if choisi}
-		<!-- ------------------------------------------------------------ un examen : points, questions, résolution -->
-		<section id="choix" class="choix">
-			<p class="petit"><a href="/examen#choisir">← Tous les examens</a></p>
-			<h2>{choisi.titre}</h2>
-			<p class="petit">{choisi.serie} · Tronson, examen {choisi.numero}, col. {choisi.colonnes}</p>
-			{#if enCours?.examenId === choisi.id}
-				<p class="petit statut">Examen en cours depuis le {dateLongue(enCours.debut)}.</p>
+	<div class="page-droite">
+		{#snippet notes(e: ExamenLivre)}
+			{#if Object.keys(e.notes).length}
+				<ol class="notes petit">
+					{#each Object.entries(e.notes) as [n, t] (n)}
+						<li id={ancre(e, n)} value={parseInt(n)} class:bis={n.endsWith('*')}>
+							{#if n.endsWith('*')}<span class="num">{n}.</span>{/if}{@html rendre(t)}
+						</li>
+					{/each}
+				</ol>
 			{/if}
+		{/snippet}
 
-			<h3 class="pc">I. Point</h3>
-			<div class="lecture">{@html html(choisi.adoration, choisi)}</div>
-
-			<h3 class="pc">II. Point</h3>
-			{#if choisi.intro_questions}<div class="lecture">{@html html(choisi.intro_questions, choisi)}</div>{/if}
-			<p class="petit">Cochez les questions à garder pour le combat ; toutes par défaut.</p>
-			<div class="rangee petite-rangee">
-				<button class="bouton discret" onclick={() => (cochees = new Set(choisi.questions.map((q) => q.n)))}>Toutes</button>
-				<button class="bouton discret" onclick={() => (cochees = new Set())}>Aucune</button>
-			</div>
-			<ul class="questions">
-				{#each choisi.questions as q (q.n)}
-					<li>
-						<Case libelle="Question {q.n}" bind:cochee={() => cochees.has(q.n), () => basculer(q.n)} />
-						<div class="lecture">
-							{#if choisi.questions_numerotees && !q.sans_numero}<span class="num">{q.n}.</span>{/if}
-							{@html html(q.corps, choisi)}
-						</div>
-					</li>
-				{/each}
-			</ul>
-			{#if choisi.apres_questions}<div class="lecture">{@html html(choisi.apres_questions, choisi)}</div>{/if}
-
-			<h3 class="pc">III. Point</h3>
-			<div class="segments" role="radiogroup" aria-label="Résolution">
-				<button class="bouton" role="radio" aria-checked={!maResolution} class:actif={!maResolution} onclick={() => (maResolution = false)}
-					>Résolution du livre</button
-				>
-				<button class="bouton" role="radio" aria-checked={maResolution} class:actif={maResolution} onclick={() => (maResolution = true)}
-					>Ma résolution</button
-				>
-			</div>
-			{#if maResolution}
-				<label class="perso">
-					<span class="petit">Ma résolution, en une ou deux phrases</span>
-					<textarea rows="3" bind:value={resolutionPerso}></textarea>
-				</label>
-			{:else}
-				<div class="lecture">{@html html(choisi.resolution, choisi)}</div>
-			{/if}
-
-			{@render notes(choisi)}
-
-			<h3 class="pc">Durée</h3>
-			<p class="petit">Le même examen chaque jour, pendant :</p>
-			<div class="segments" role="radiogroup" aria-label="Durée">
-				{#each DUREES as n (n)}
-					<button class="bouton" role="radio" aria-checked={duree === n} class:actif={duree === n} onclick={() => (duree = n)}
-						>{enSemaines(n)}</button
-					>
-				{/each}
-			</div>
-			<p class="petit">À la fin, vous choisirez de continuer une semaine de plus ou de passer à un autre examen.</p>
-
-			<div class="rangee actions">
+		{#if choisi}
+			<!-- ------------------------------------------------------------ un examen : points, questions, résolution -->
+			<section id="choix" class="choix">
+				<p class="petit"><a href="/examen#choisir">← Tous les examens</a></p>
+				<h2>{choisi.titre}</h2>
+				<p class="petit">{choisi.serie} · Tronson, examen {choisi.numero}, col. {choisi.colonnes}</p>
 				{#if enCours?.examenId === choisi.id}
-					<button class="principal" disabled={!pret} onclick={enregistrer}>Enregistrer les choix</button>
-				{:else}
-					<button class="principal" disabled={!pret} onclick={commencer}>Commencer cet examen</button>
+					<p class="petit statut">Examen en cours depuis le {dateLongue(enCours.debut)}.</p>
 				{/if}
-			</div>
-			{#if enCours && enCours.examenId !== choisi.id}
-				<p class="petit">L’examen en cours ({examenEnCours?.titre ?? 'examen choisi'}) passera dans les archives, avec ses comptes.</p>
-			{/if}
-			{#if !cochees.size}<p class="petit">Gardez au moins une question.</p>{/if}
-			{#if message}<p class="petit" role="status">{message}</p>{/if}
-		</section>
-	{:else}
-		<!-- ------------------------------------------------------------ carnet du combat en cours -->
-		<section id="suivi">
-			<div class="tete-section">
-				<Ornement nom="grecque" />
-				<h2>En cours</h2>
-			</div>
-			{#if enCours}
-				<p class="sujet">
-					{#if examenEnCours}<a href="/examen?examen={encodeURIComponent(examenEnCours.id)}#choix">{examenEnCours.titre}</a>
-					{:else}Examen choisi{/if}
-				</p>
-				{#if ou}
-					<p class="petit avancement">
-						Semaine {ou.semaine} sur {ou.sur} · depuis le {dateLongue(enCours.debut)}, jusqu’au {dateLongue(ou.dernierJour)}.
+
+				<h3 class="pc">I. Point</h3>
+				<div class="lecture">{@html html(choisi.adoration, choisi)}</div>
+
+				<h3 class="pc">II. Point</h3>
+				{#if choisi.intro_questions}<div class="lecture">{@html html(choisi.intro_questions, choisi)}</div>{/if}
+				<p class="petit">Cochez les questions à garder pour le combat ; toutes par défaut.</p>
+				<div class="rangee petite-rangee">
+					<button class="bouton discret" onclick={() => (cochees = new Set(choisi.questions.map((q) => q.n)))}>Toutes</button>
+					<button class="bouton discret" onclick={() => (cochees = new Set())}>Aucune</button>
+				</div>
+				<ul class="questions">
+					{#each choisi.questions as q (q.n)}
+						<li>
+							<Case libelle="Question {q.n}" bind:cochee={() => cochees.has(q.n), () => basculer(q.n)} />
+							<div class="lecture">
+								{#if choisi.questions_numerotees && !q.sans_numero}<span class="num">{q.n}.</span>{/if}
+								{@html html(q.corps, choisi)}
+							</div>
+						</li>
+					{/each}
+				</ul>
+				{#if choisi.apres_questions}<div class="lecture">{@html html(choisi.apres_questions, choisi)}</div>{/if}
+
+				<h3 class="pc">III. Point</h3>
+				<div class="segments" role="radiogroup" aria-label="Résolution">
+					<button
+						class="bouton"
+						role="radio"
+						aria-checked={!maResolution}
+						class:actif={!maResolution}
+						onclick={() => (maResolution = false)}>Résolution du livre</button
+					>
+					<button class="bouton" role="radio" aria-checked={maResolution} class:actif={maResolution} onclick={() => (maResolution = true)}
+						>Ma résolution</button
+					>
+				</div>
+				{#if maResolution}
+					<label class="perso">
+						<span class="petit">Ma résolution, en une ou deux phrases</span>
+						<textarea rows="3" bind:value={resolutionPerso}></textarea>
+					</label>
+				{:else}
+					<div class="lecture">{@html html(choisi.resolution, choisi)}</div>
+				{/if}
+
+				{@render notes(choisi)}
+
+				<h3 class="pc">Durée</h3>
+				<p class="petit">Le même examen chaque jour, pendant :</p>
+				<div class="segments" role="radiogroup" aria-label="Durée">
+					{#each DUREES as n (n)}
+						<button class="bouton" role="radio" aria-checked={duree === n} class:actif={duree === n} onclick={() => (duree = n)}
+							>{enSemaines(n)}</button
+						>
+					{/each}
+				</div>
+				<p class="petit">À la fin, vous choisirez de continuer une semaine de plus ou de passer à un autre examen.</p>
+
+				<div class="rangee actions">
+					{#if enCours?.examenId === choisi.id}
+						<button class="principal" disabled={!pret} onclick={enregistrer}>Enregistrer les choix</button>
+					{:else}
+						<button class="principal" disabled={!pret} onclick={commencer}>Commencer cet examen</button>
+					{/if}
+				</div>
+				{#if enCours && enCours.examenId !== choisi.id}
+					<p class="petit">L’examen en cours ({examenEnCours?.titre ?? 'examen choisi'}) passera dans les archives, avec ses comptes.</p>
+				{/if}
+				{#if !cochees.size}<p class="petit">Gardez au moins une question.</p>{/if}
+				{#if message}<p class="petit" role="status">{message}</p>{/if}
+			</section>
+		{:else}
+			<!-- ------------------------------------------------------------ carnet du combat en cours -->
+			<section id="suivi">
+				<div class="tete-section">
+					<Ornement nom="grecque" />
+					<h2>En cours</h2>
+				</div>
+				{#if enCours}
+					<p class="sujet">
+						{#if examenEnCours}<a href="/examen?examen={encodeURIComponent(examenEnCours.id)}#choix">{examenEnCours.titre}</a>
+						{:else}Examen choisi{/if}
 					</p>
-				{:else}
-					<p class="petit">Depuis le {dateLongue(enCours.debut)}.</p>
-				{/if}
-				{#if ou?.atteint}
-					<div class="echeance" role="status">
-						<p class="petit">
-							La durée prévue ({enSemaines(ou.sur)}) est atteinte depuis le {dateLongue(ou.dernierJour)}. Le même examen continue tant que
-							vous ne changez pas.
+					{#if ou}
+						<p class="petit avancement">
+							Semaine {ou.semaine} sur {ou.sur} · depuis le {dateLongue(enCours.debut)}, jusqu’au {dateLongue(ou.dernierJour)}.
 						</p>
-						<div class="rangee petite-rangee">
-							<button class="bouton" onclick={() => prolongerCombat(enCours.id, aujourdhui)}>Une semaine de plus</button>
-							<a class="bouton" href="#choisir">Choisir le suivant</a>
+					{:else}
+						<p class="petit">Depuis le {dateLongue(enCours.debut)}.</p>
+					{/if}
+					{#if ou?.atteint}
+						<div class="echeance" role="status">
+							<p class="petit">
+								La durée prévue ({enSemaines(ou.sur)}) est atteinte depuis le {dateLongue(ou.dernierJour)}. Le même examen continue tant que
+								vous ne changez pas.
+							</p>
+							<div class="rangee petite-rangee">
+								<button class="bouton" onclick={() => prolongerCombat(enCours.id, aujourdhui)}>Une semaine de plus</button>
+								<a class="bouton" href="#choisir">Choisir le suivant</a>
+							</div>
 						</div>
-					</div>
-				{:else if !ou}
-					<div class="echeance">
-						<p class="petit">Garder cet examen, à compter du {dateLongue(enCours.debut)}, pendant :</p>
-						<div class="rangee petite-rangee">
-							{#each DUREES as n (n)}
-								<button class="bouton" onclick={() => reglerCombat(enCours.id, { semaines: n })}>{enSemaines(n)}</button>
-							{/each}
+					{:else if !ou}
+						<div class="echeance">
+							<p class="petit">Garder cet examen, à compter du {dateLongue(enCours.debut)}, pendant :</p>
+							<div class="rangee petite-rangee">
+								{#each DUREES as n (n)}
+									<button class="bouton" onclick={() => reglerCombat(enCours.id, { semaines: n })}>{enSemaines(n)}</button>
+								{/each}
+							</div>
 						</div>
-					</div>
-				{/if}
-				{#if 'perso' in enCours.resolution}
-					<div class="lecture resolution">{@html rendre(enCours.resolution.perso)}</div>
-				{:else if examenEnCours}
-					<details class="resolution">
-						<summary class="petit">La résolution du livre</summary>
-						<div class="lecture">{@html html(examenEnCours.resolution, examenEnCours)}</div>
-					</details>
-				{/if}
+					{/if}
+					{#if 'perso' in enCours.resolution}
+						<div class="lecture resolution">{@html rendre(enCours.resolution.perso)}</div>
+					{:else if examenEnCours}
+						<details class="resolution">
+							<summary class="petit">La résolution du livre</summary>
+							<div class="lecture">{@html html(examenEnCours.resolution, examenEnCours)}</div>
+						</details>
+					{/if}
 
-				<h3 class="pc">Aujourd’hui</h3>
-				<Compteur libelle="Midi" valeur={enCours.comptes[aujourdhui]?.midi} onpas={(p) => compter(enCours.id, aujourdhui, 'midi', p)} />
-				<Compteur libelle="Soir" valeur={enCours.comptes[aujourdhui]?.soir} onpas={(p) => compter(enCours.id, aujourdhui, 'soir', p)} />
-				{#if cmp}
-					<ul class="comparaisons petit">
-						{#if cmp.dansLeJour}<li>Du midi au soir : {enClair(cmp.dansLeJour)}.</li>{/if}
-						{#if cmp.jourPrecedent && cmp.dUnJourALautre}<li>
-								Par rapport au {dateCourte(cmp.jourPrecedent)} : {enClair(cmp.dUnJourALautre)}.
-							</li>{/if}
-						{#if cmp.dUneSemaineALautre}<li>Par rapport à la semaine dernière : {enClair(cmp.dUneSemaineALautre)}.</li>{/if}
-					</ul>
-				{/if}
+					<h3 class="pc">Aujourd’hui</h3>
+					<Compteur libelle="Midi" valeur={enCours.comptes[aujourdhui]?.midi} onpas={(p) => compter(enCours.id, aujourdhui, 'midi', p)} />
+					<Compteur libelle="Soir" valeur={enCours.comptes[aujourdhui]?.soir} onpas={(p) => compter(enCours.id, aujourdhui, 'soir', p)} />
+					{#if cmp}
+						<ul class="comparaisons petit">
+							{#if cmp.dansLeJour}<li>Du midi au soir : {enClair(cmp.dansLeJour)}.</li>{/if}
+							{#if cmp.jourPrecedent && cmp.dUnJourALautre}<li>
+									Par rapport au {dateCourte(cmp.jourPrecedent)} : {enClair(cmp.dUnJourALautre)}.
+								</li>{/if}
+							{#if cmp.dUneSemaineALautre}<li>Par rapport à la semaine dernière : {enClair(cmp.dUneSemaineALautre)}.</li>{/if}
+						</ul>
+					{/if}
 
-				<h3 class="pc">Les derniers jours</h3>
-				<table class="jours chiffres-alignes">
-					<thead><tr><th scope="col">Jour</th><th scope="col">Midi</th><th scope="col">Soir</th><th scope="col">Total</th></tr></thead>
-					<tbody>
-						{#each [...jours].reverse() as j (j.date)}
-							<tr class:aujourdhui={j.date === aujourdhui}>
-								<th scope="row">{dateCourte(j.date)}</th>
-								<td>{j.compte?.midi ?? '—'}</td>
-								<td>{j.compte?.soir ?? '—'}</td>
-								<td>{j.total ?? '—'}</td>
-							</tr>
-						{/each}
-					</tbody>
-				</table>
-
-				{#if lesSemaines.length > 1 || lesSemaines[0]?.joursNotes}
-					<h3 class="pc">Semaine par semaine</h3>
+					<h3 class="pc">Les derniers jours</h3>
 					<table class="jours chiffres-alignes">
-						<thead><tr><th scope="col">Semaine</th><th scope="col">Jours notés</th><th scope="col">Par jour</th></tr></thead>
+						<thead><tr><th scope="col">Jour</th><th scope="col">Midi</th><th scope="col">Soir</th><th scope="col">Total</th></tr></thead>
 						<tbody>
-							{#each lesSemaines as s (s.rang)}
-								<tr>
-									<th scope="row">{s.rang}<span class="petit"> · {dateCourte(s.du)}</span></th>
-									<td>{s.joursNotes}</td>
-									<td>{moyenne(s.moyenne)}</td>
+							{#each [...jours].reverse() as j (j.date)}
+								<tr class:aujourdhui={j.date === aujourdhui}>
+									<th scope="row">{dateCourte(j.date)}</th>
+									<td>{j.compte?.midi ?? '—'}</td>
+									<td>{j.compte?.soir ?? '—'}</td>
+									<td>{j.total ?? '—'}</td>
 								</tr>
 							{/each}
 						</tbody>
 					</table>
+
+					{#if lesSemaines.length > 1 || lesSemaines[0]?.joursNotes}
+						<h3 class="pc">Semaine par semaine</h3>
+						<table class="jours chiffres-alignes">
+							<thead><tr><th scope="col">Semaine</th><th scope="col">Jours notés</th><th scope="col">Par jour</th></tr></thead>
+							<tbody>
+								{#each lesSemaines as s (s.rang)}
+									<tr>
+										<th scope="row">{s.rang}<span class="petit"> · {dateCourte(s.du)}</span></th>
+										<td>{s.joursNotes}</td>
+										<td>{moyenne(s.moyenne)}</td>
+									</tr>
+								{/each}
+							</tbody>
+						</table>
+					{/if}
+
+					<div class="rangee actions">
+						<a class="bouton" href="#choisir">Passer à un autre examen</a>
+						<button class="bouton discret" onclick={terminer}>Terminer</button>
+					</div>
+				{:else}
+					<p class="petit">
+						Aucun examen en cours. Choisissez un défaut à combattre ci-dessous ; il entrera dans la prière du matin, l’Angélus de midi et la
+						prière du soir.
+					</p>
 				{/if}
 
-				<div class="rangee actions">
-					<a class="bouton" href="#choisir">Passer à un autre examen</a>
-					<button class="bouton discret" onclick={terminer}>Terminer</button>
+				{#if passes.length}
+					<details class="reste">
+						<summary>Archives ({passes.length})</summary>
+						<ul class="reglee">
+							{#each passes as c (c.id)}
+								<li>
+									<span class="titre">{parId.get(c.examenId)?.titre ?? c.examenId}</span>
+									<span class="detail petit"
+										>du {dateCourte(c.debut)}{c.fin ? ` au ${dateCourte(c.fin)}` : ''} ; {bilan(c)} ; {Object.values(c.comptes).filter(
+											(x) => total(x) !== null
+										).length} jours notés</span
+									>
+								</li>
+							{/each}
+						</ul>
+					</details>
+				{/if}
+			</section>
+
+			<!-- ------------------------------------------------------------ la méthode -->
+			<section>
+				<div class="tete-section">
+					<Ornement nom="grecque" />
+					<h2>La méthode</h2>
 				</div>
-			{:else}
-				<p class="petit">
-					Aucun examen en cours. Choisissez un défaut à combattre ci-dessous ; il entrera dans la prière du matin, l’Angélus de midi et la
-					prière du soir.
-				</p>
-			{/if}
+				{#each pagesDeLaMethode as { texte: t, enBase } (t.id)}
+					<details class="methode">
+						<summary>{t.titre}</summary>
+						<div class="lecture">{@html rendreLecture(t.corps)}</div>
+						{#if enBase}<p class="seule petit"><a href="/prieres/{encodeURIComponent(t.id)}">sa source</a></p>{/if}
+					</details>
+				{/each}
+			</section>
 
-			{#if passes.length}
-				<details class="reste">
-					<summary>Archives ({passes.length})</summary>
+			<!-- ------------------------------------------------------------ les examens -->
+			<section id="choisir">
+				<div class="tete-section">
+					<Ornement nom="grecque" />
+					<h2>Choisir un examen</h2>
+				</div>
+				{#if !livres.length}
+					<p class="aide">Chargement des examens…</p>
+				{/if}
+				{#if !temperament.dominante}
+					<p class="petit">
+						Indiquez votre tempérament dans <a href="/profil#temperament">le Profil</a> pour voir d’abord les examens qui répondent à ses pentes.
+					</p>
+				{:else if livres.length}
+					<h3 class="groupe">Proposés pour un tempérament {nomDuTemperament}</h3>
+					{#if proposes.length}
+						<ul class="reglee proposes">
+							{#each proposes as { e, pentes } (e.id)}
+								<li>
+									<a href="/examen?examen={encodeURIComponent(e.id)}#choix">
+										<span class="titre">{e.titre}</span>
+										<span class="detail"
+											>{e.groupe} · pente : {pentes.join(', ').toLowerCase()}{enCours?.examenId === e.id ? ' ; en cours' : ''}</span
+										>
+									</a>
+								</li>
+							{/each}
+						</ul>
+						<p class="petit">Une pente est une inclination à surveiller, non une faute. Tous les examens restent au choix ci-dessous.</p>
+					{:else}
+						<p class="petit">
+							Aucun des examens transcrits ne répond encore aux pentes de ce tempérament. Tous les examens restent au choix ci-dessous.
+						</p>
+					{/if}
+				{/if}
+				{#each parGroupe(livres) as [groupe, liste] (groupe)}
+					<h3 class="groupe">{groupe}</h3>
 					<ul class="reglee">
-						{#each passes as c (c.id)}
-							<li>
-								<span class="titre">{parId.get(c.examenId)?.titre ?? c.examenId}</span>
-								<span class="detail petit"
-									>du {dateCourte(c.debut)}{c.fin ? ` au ${dateCourte(c.fin)}` : ''} ; {bilan(c)} ; {Object.values(c.comptes).filter(
-										(x) => total(x) !== null
-									).length} jours notés</span
-								>
-							</li>
-						{/each}
-					</ul>
-				</details>
-			{/if}
-		</section>
-
-		<!-- ------------------------------------------------------------ la méthode -->
-		<section>
-			<div class="tete-section">
-				<Ornement nom="grecque" />
-				<h2>La méthode</h2>
-			</div>
-			{#each pagesDeLaMethode as { texte: t, enBase } (t.id)}
-				<details class="methode">
-					<summary>{t.titre}</summary>
-					<div class="lecture">{@html rendreLecture(t.corps)}</div>
-					{#if enBase}<p class="seule petit"><a href="/prieres/{encodeURIComponent(t.id)}">sa source</a></p>{/if}
-				</details>
-			{/each}
-		</section>
-
-		<!-- ------------------------------------------------------------ les examens -->
-		<section id="choisir">
-			<div class="tete-section">
-				<Ornement nom="grecque" />
-				<h2>Choisir un examen</h2>
-			</div>
-			{#if !livres.length}
-				<p class="aide">Chargement des examens…</p>
-			{/if}
-			{#if !temperament.dominante}
-				<p class="petit">
-					Indiquez votre tempérament dans <a href="/profil#temperament">le Profil</a> pour voir d’abord les examens qui répondent à ses pentes.
-				</p>
-			{:else if livres.length}
-				<h3 class="groupe">Proposés pour un tempérament {nomDuTemperament}</h3>
-				{#if proposes.length}
-					<ul class="reglee proposes">
-						{#each proposes as { e, pentes } (e.id)}
+						{#each liste as e (e.id)}
 							<li>
 								<a href="/examen?examen={encodeURIComponent(e.id)}#choix">
 									<span class="titre">{e.titre}</span>
-									<span class="detail"
-										>{e.groupe} · pente : {pentes.join(', ').toLowerCase()}{enCours?.examenId === e.id ? ' ; en cours' : ''}</span
-									>
+									<span class="detail">{e.questions.length} questions{enCours?.examenId === e.id ? ' ; en cours' : ''}</span>
 								</a>
 							</li>
 						{/each}
 					</ul>
-					<p class="petit">Une pente est une inclination à surveiller, non une faute. Tous les examens restent au choix ci-dessous.</p>
-				{:else}
-					<p class="petit">
-						Aucun des examens transcrits ne répond encore aux pentes de ce tempérament. Tous les examens restent au choix ci-dessous.
+				{/each}
+				{#if source}
+					<p class="petit source">
+						Louis Tronson, <i>{source.ouvrage}</i>, {source.edition} (<a href={source.url} rel="noopener">scan</a>).
 					</p>
 				{/if}
-			{/if}
-			{#each parGroupe(livres) as [groupe, liste] (groupe)}
-				<h3 class="groupe">{groupe}</h3>
-				<ul class="reglee">
-					{#each liste as e (e.id)}
-						<li>
-							<a href="/examen?examen={encodeURIComponent(e.id)}#choix">
-								<span class="titre">{e.titre}</span>
-								<span class="detail">{e.questions.length} questions{enCours?.examenId === e.id ? ' ; en cours' : ''}</span>
-							</a>
-						</li>
-					{/each}
-				</ul>
-			{/each}
-			{#if source}
-				<p class="petit source">
-					Louis Tronson, <i>{source.ouvrage}</i>, {source.edition} (<a href={source.url} rel="noopener">scan</a>).
-				</p>
-			{/if}
-		</section>
-	{/if}
+			</section>
+		{/if}
+	</div>
 </main>
 
 <style>

@@ -91,12 +91,31 @@ par heure ; une quarantaine de jours n'en ont pas huit, et l'une y revient.
 Le tour change chaque jour ; dans l'heure, l'œuvre ne change pas. Jamais celle d'Aujourd'hui. Toutes en hauteur, et leur place
 est gardée : rien ne bouge au chargement ni d'une heure à l'autre. Un office inséré dans une pratique garde la seule œuvre de la page.
 
+## Lectures (26 déc.)
+
+Chaque page de Lecture ouvre sur une œuvre (`lectures` dans `illustrations.json`, `oeuvreDeLecture()`, `Ouverture.svelte`) :
+
+| Page | Œuvre |
+|---|---|
+| Lectures du jour, Tout le spirituel | une autre œuvre du jour : fête ou saint, temps, jour de la semaine, mois |
+| Écriture | la scène du passage quand elle est sûre (`episodes`, la principale d'abord pour un chapitre entier), sinon l'auteur sacré ou la figure du livre (`livres`) |
+| Somme | question 1 : saint Thomas ; questions 2 à 11, sur Dieu : le Christ en majesté ; question 8, Dieu dans les choses : la Création |
+| Bibliothèque des méditations | saint Jérôme ou saint Grégoire à l'étude ; un livre : son sujet (mois) |
+| Entrée d'un recueil | sa fête, son temps ou son mystère, d'après sa clé, sinon le sujet du livre |
+| Examen particulier | David en prière, image des psaumes de la pénitence dans les livres d'heures |
+| Méditation, saint (avec Guéranger), mois | inchangé : ces pages avaient déjà la leur |
+
+Un épisode est une référence dans la numérotation de Crampon ; les tests vérifient que les versets existent et que la scène a une
+œuvre. Le Cantique montre la Vierge à l'Enfant, comme l'initiale *Osculetur* de la Bible du Getty 83.MA.60 (fol. 278). Hébreux suit la
+Vulgate : saint Paul. Un recueil ajouté par l'utilisateur suit la clé de ses entrées, sinon le jour.
+Jamais l'œuvre d'Aujourd'hui ; latin en regard : une seule colonne, l'œuvre reste petite.
+
 ## Hors ligne
 
 Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent
 (4 s), le service worker donne la petite à la place. Ce qui suit vaut pour les petites.
 
-20 Mo (13 communes, 7,6 de fonds d'or réservés au grec), hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
+26 Mo (18 communes, 7,6 de fonds d'or réservés au grec), hors du préchargement de l'app : téléchargés en arrière-plan avec les recueils, et gardés d'une version à l'autre. Une image
 refaite doit donc **changer de nom** (`id`), sinon les appareils gardent l'ancienne. Celles qui ne sont plus livrées sont effacées
 de l'appareil au téléchargement suivant.
 

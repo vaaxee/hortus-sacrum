@@ -1186,6 +1186,1391 @@
 			]
 		}
 	},
+	"lectures": {
+		"description": "L’œuvre de chaque lecture. « livres » : l’auteur sacré ou la figure du livre ; « episodes » : référence dans Crampon → scène, la principale du chapitre d’abord ; « somme » : question de la Iª pars → sujets ; « recueils » : sujets d’un livre, puis de ses entrées par leur clé, « jours » : fêtes à date fixe ; « pages » : les autres pages. Une page absente suit le jour. Voir docs/notes_sources/illustrations.md.",
+		"livres": {
+			"Gn": [
+				"moise"
+			],
+			"Ex": [
+				"moise"
+			],
+			"Lv": [
+				"moise"
+			],
+			"Nb": [
+				"moise"
+			],
+			"Dt": [
+				"moise"
+			],
+			"Jos": [
+				"moise-mort"
+			],
+			"Jg": [
+				"josue-mort"
+			],
+			"Rt": [
+				"ruth"
+			],
+			"1 S": [
+				"samuel"
+			],
+			"2 S": [
+				"david"
+			],
+			"1 R": [
+				"salomon"
+			],
+			"2 R": [
+				"elisee"
+			],
+			"1 Ch": [
+				"david"
+			],
+			"2 Ch": [
+				"salomon-temple"
+			],
+			"Esd": [
+				"esdras"
+			],
+			"Ne": [
+				"nehemie"
+			],
+			"Tb": [
+				"saint-raphael"
+			],
+			"Jdt": [
+				"judith"
+			],
+			"Est": [
+				"esther"
+			],
+			"Jb": [
+				"job"
+			],
+			"Ps": [
+				"david"
+			],
+			"Pr": [
+				"salomon"
+			],
+			"Qo": [
+				"salomon"
+			],
+			"Ct": [
+				"vierge"
+			],
+			"Sg": [
+				"salomon"
+			],
+			"Si": [
+				"siracide"
+			],
+			"Is": [
+				"isaie"
+			],
+			"Jr": [
+				"jeremie"
+			],
+			"Lm": [
+				"jeremie"
+			],
+			"Ba": [
+				"baruch"
+			],
+			"Ez": [
+				"ezechiel"
+			],
+			"Dn": [
+				"daniel"
+			],
+			"Os": [
+				"osee"
+			],
+			"Jl": [
+				"joel"
+			],
+			"Am": [
+				"amos"
+			],
+			"Ab": [
+				"abdias"
+			],
+			"Jon": [
+				"jonas"
+			],
+			"Mi": [
+				"michee"
+			],
+			"Na": [
+				"nahum"
+			],
+			"Ha": [
+				"habacuc"
+			],
+			"So": [
+				"sophonie"
+			],
+			"Ag": [
+				"aggee"
+			],
+			"Za": [
+				"zacharie-prophete"
+			],
+			"Ml": [
+				"malachie"
+			],
+			"1 M": [
+				"machabees"
+			],
+			"2 M": [
+				"machabees"
+			],
+			"Mt": [
+				"saint-matthieu"
+			],
+			"Mc": [
+				"saint-marc"
+			],
+			"Lc": [
+				"saint-luc"
+			],
+			"Jn": [
+				"saint-jean"
+			],
+			"Ac": [
+				"saint-pierre"
+			],
+			"Jc": [
+				"saint-jacques-mineur"
+			],
+			"1 P": [
+				"saint-pierre-epitre",
+				"saint-pierre"
+			],
+			"2 P": [
+				"saint-pierre-epitre",
+				"saint-pierre"
+			],
+			"1 Jn": [
+				"saint-jean-epitre",
+				"saint-jean"
+			],
+			"2 Jn": [
+				"saint-jean-epitre",
+				"saint-jean"
+			],
+			"3 Jn": [
+				"saint-jean-epitre",
+				"saint-jean"
+			],
+			"Jude": [
+				"saint-jude",
+				"saints-simon-jude"
+			],
+			"Ap": [
+				"saint-jean-patmos",
+				"saint-jean"
+			],
+			"Rm": [
+				"saint-paul-romains",
+				"saint-paul"
+			],
+			"1 Co": [
+				"saint-paul"
+			],
+			"2 Co": [
+				"saint-paul"
+			],
+			"Ga": [
+				"saint-paul"
+			],
+			"Ep": [
+				"saint-paul"
+			],
+			"Ph": [
+				"saint-paul"
+			],
+			"Col": [
+				"saint-paul"
+			],
+			"1 Th": [
+				"saint-paul"
+			],
+			"2 Th": [
+				"saint-paul"
+			],
+			"1 Tm": [
+				"saint-paul"
+			],
+			"2 Tm": [
+				"saint-paul"
+			],
+			"Tt": [
+				"saint-paul"
+			],
+			"Phm": [
+				"saint-paul"
+			],
+			"He": [
+				"saint-paul"
+			]
+		},
+		"episodes": {
+			"Gn 1, 1-31": [
+				"creation"
+			],
+			"Gn 2, 1-25": [
+				"creation"
+			],
+			"Gn 6, 9-22": [
+				"noe"
+			],
+			"Gn 7, 1-24": [
+				"noe"
+			],
+			"Gn 8, 1-22": [
+				"noe"
+			],
+			"Gn 12, 1-9": [
+				"abraham"
+			],
+			"Gn 28, 10-22": [
+				"jacob"
+			],
+			"Gn 37, 12-36": [
+				"joseph-vendu"
+			],
+			"Ex 5, 1-23": [
+				"moise-pharaon"
+			],
+			"Ex 7, 8-25": [
+				"moise-pharaon"
+			],
+			"Ex 20, 1-21": [
+				"moise-tables"
+			],
+			"Ex 24, 12-18": [
+				"moise-tables"
+			],
+			"Ex 26, 1-37": [
+				"tabernacle"
+			],
+			"Ex 31, 18": [
+				"moise-tables"
+			],
+			"Ex 34, 1-35": [
+				"moise-tables"
+			],
+			"Ex 40, 1-38": [
+				"tabernacle"
+			],
+			"Dt 34, 1-12": [
+				"moise-mort"
+			],
+			"Jos 24, 29-33": [
+				"josue-mort"
+			],
+			"Jg 16, 4-22": [
+				"samson"
+			],
+			"1 S 9, 1-27": [
+				"saul"
+			],
+			"1 S 10, 1-27": [
+				"saul"
+			],
+			"1 S 15, 10-31": [
+				"saul"
+			],
+			"1 S 16, 1-23": [
+				"david"
+			],
+			"1 S 17, 1-54": [
+				"david"
+			],
+			"1 R 1, 32-40": [
+				"salomon-sacre"
+			],
+			"1 R 3, 16-28": [
+				"salomon-jugement"
+			],
+			"1 R 8, 1-66": [
+				"salomon-temple"
+			],
+			"2 R 2, 1-18": [
+				"elie"
+			],
+			"Jb 1, 1-5": [
+				"job-famille"
+			],
+			"Dn 6, 1-29": [
+				"daniel"
+			],
+			"1 M 1, 1-10": [
+				"alexandre"
+			],
+			"Ps 6, 1-11": [
+				"david-penitent"
+			],
+			"Ps 32, 1-11": [
+				"david-penitent"
+			],
+			"Ps 38, 1-23": [
+				"david-penitent"
+			],
+			"Ps 51, 1-21": [
+				"david-penitent"
+			],
+			"Ps 102, 1-29": [
+				"david-penitent"
+			],
+			"Ps 130, 1-8": [
+				"david-penitent"
+			],
+			"Ps 143, 1-12": [
+				"david-penitent"
+			],
+			"Mt 1, 18-25": [
+				"nativite"
+			],
+			"Mt 2, 1-12": [
+				"mages"
+			],
+			"Mt 2, 13-15": [
+				"fuite"
+			],
+			"Mt 2, 16-18": [
+				"innocents"
+			],
+			"Mt 3, 13-17": [
+				"bapteme"
+			],
+			"Mt 17, 1-9": [
+				"transfiguration"
+			],
+			"Mt 21, 1-11": [
+				"rameaux"
+			],
+			"Mt 25, 31-46": [
+				"jugement"
+			],
+			"Mt 26, 20-29": [
+				"cene"
+			],
+			"Mt 26, 36-46": [
+				"agonie"
+			],
+			"Mt 26, 47-56": [
+				"arrestation"
+			],
+			"Mt 27, 33-56": [
+				"crucifixion"
+			],
+			"Mt 27, 11-25": [
+				"pilate"
+			],
+			"Mt 27, 26-31": [
+				"flagellation"
+			],
+			"Mt 27, 32": [
+				"portement"
+			],
+			"Mt 27, 57-61": [
+				"tombeau"
+			],
+			"Mt 28, 1-10": [
+				"resurrection"
+			],
+			"Mc 1, 9-11": [
+				"bapteme"
+			],
+			"Mc 9, 1-7": [
+				"transfiguration"
+			],
+			"Mc 11, 1-10": [
+				"rameaux"
+			],
+			"Mc 14, 17-25": [
+				"cene"
+			],
+			"Mc 14, 32-42": [
+				"agonie"
+			],
+			"Mc 14, 43-52": [
+				"arrestation"
+			],
+			"Mc 15, 22-41": [
+				"crucifixion"
+			],
+			"Mc 15, 1-14": [
+				"pilate"
+			],
+			"Mc 15, 15-20": [
+				"flagellation"
+			],
+			"Mc 15, 21": [
+				"portement"
+			],
+			"Mc 15, 42-47": [
+				"tombeau"
+			],
+			"Mc 16, 1-8": [
+				"resurrection"
+			],
+			"Mc 16, 19": [
+				"ascension"
+			],
+			"Lc 1, 26-38": [
+				"annonciation"
+			],
+			"Lc 1, 39-56": [
+				"visitation"
+			],
+			"Lc 2, 1-7": [
+				"nativite"
+			],
+			"Lc 2, 8-20": [
+				"bergers"
+			],
+			"Lc 2, 21": [
+				"circoncision"
+			],
+			"Lc 2, 22-39": [
+				"presentation"
+			],
+			"Lc 2, 41-52": [
+				"recouvrement"
+			],
+			"Lc 3, 21-22": [
+				"bapteme"
+			],
+			"Lc 9, 28-36": [
+				"transfiguration"
+			],
+			"Lc 19, 28-40": [
+				"rameaux"
+			],
+			"Lc 22, 14-20": [
+				"cene"
+			],
+			"Lc 22, 39-46": [
+				"agonie"
+			],
+			"Lc 22, 47-53": [
+				"arrestation"
+			],
+			"Lc 23, 33-49": [
+				"crucifixion"
+			],
+			"Lc 23, 1-25": [
+				"pilate"
+			],
+			"Lc 23, 26-32": [
+				"portement"
+			],
+			"Lc 23, 50-56": [
+				"tombeau"
+			],
+			"Lc 24, 1-12": [
+				"resurrection"
+			],
+			"Lc 24, 50-53": [
+				"ascension"
+			],
+			"Jn 12, 12-19": [
+				"rameaux"
+			],
+			"Jn 13, 1-30": [
+				"cene"
+			],
+			"Jn 18, 1-12": [
+				"arrestation"
+			],
+			"Jn 18, 28-40": [
+				"pilate"
+			],
+			"Jn 19, 18-37": [
+				"crucifixion"
+			],
+			"Jn 19, 1-3": [
+				"flagellation"
+			],
+			"Jn 19, 4-16": [
+				"pilate"
+			],
+			"Jn 19, 17": [
+				"portement"
+			],
+			"Jn 19, 38-42": [
+				"tombeau"
+			],
+			"Jn 20, 1-18": [
+				"resurrection"
+			],
+			"Jn 20, 24-29": [
+				"saint-thomas"
+			],
+			"Ac 2, 1-13": [
+				"pentecote"
+			],
+			"Ac 1, 6-11": [
+				"ascension"
+			],
+			"Ac 1, 15-26": [
+				"saint-matthias"
+			],
+			"Ac 6, 8-15": [
+				"saint-etienne"
+			],
+			"Ac 7, 54-60": [
+				"saint-etienne"
+			],
+			"Ac 9, 1-19": [
+				"saint-paul"
+			],
+			"Ap 12, 7-12": [
+				"saint-michel"
+			],
+			"Ap 20, 11-15": [
+				"jugement"
+			],
+			"Ac 13, 1": [
+				"saint-paul"
+			],
+			"Ac 14, 1": [
+				"saint-paul"
+			],
+			"Ac 16, 1": [
+				"saint-paul"
+			],
+			"Ac 17, 1": [
+				"saint-paul"
+			],
+			"Ac 18, 1": [
+				"saint-paul"
+			],
+			"Ac 19, 1": [
+				"saint-paul"
+			],
+			"Ac 20, 1": [
+				"saint-paul"
+			],
+			"Ac 21, 1": [
+				"saint-paul"
+			],
+			"Ac 22, 1": [
+				"saint-paul"
+			],
+			"Ac 23, 1": [
+				"saint-paul"
+			],
+			"Ac 24, 1": [
+				"saint-paul"
+			],
+			"Ac 25, 1": [
+				"saint-paul"
+			],
+			"Ac 26, 1": [
+				"saint-paul"
+			],
+			"Ac 27, 1": [
+				"saint-paul"
+			],
+			"Ac 28, 1": [
+				"saint-paul"
+			]
+		},
+		"somme": {
+			"defaut": [
+				"saint-thomas-aquin"
+			],
+			"questions": {
+				"2": [
+					"majeste"
+				],
+				"3": [
+					"majeste"
+				],
+				"4": [
+					"majeste"
+				],
+				"5": [
+					"majeste"
+				],
+				"6": [
+					"majeste"
+				],
+				"7": [
+					"majeste"
+				],
+				"8": [
+					"creation"
+				],
+				"9": [
+					"majeste"
+				],
+				"10": [
+					"majeste"
+				],
+				"11": [
+					"majeste"
+				]
+			}
+		},
+		"recueils": {
+			"sujets": {
+				"hamon": [
+					"majeste"
+				],
+				"chaignon": [
+					"majeste"
+				],
+				"mois-joseph": [
+					"joseph"
+				],
+				"mois-marie": [
+					"vierge"
+				],
+				"mois-sacre-coeur": [
+					"sacre-coeur"
+				],
+				"mois-precieux-sang": [
+					"precieux-sang"
+				],
+				"mois-purgatoire": [
+					"purgatoire"
+				],
+				"mois-purgatoire-palatin": [
+					"purgatoire"
+				],
+				"breviaire": [
+					"toussaint"
+				],
+				"liguori-visites": [
+					"eucharistie"
+				]
+			},
+			"cles": [
+				{
+					"cle": "^D:12-(29|31)$",
+					"sujets": [
+						"nativite"
+					]
+				},
+				{
+					"cle": "^D:12-30$",
+					"sujets": [
+						"bergers"
+					]
+				},
+				{
+					"cle": "^D:01-(0[789]|1[01])$",
+					"sujets": [
+						"mages"
+					]
+				},
+				{
+					"cle": "^D:12-09$",
+					"sujets": [
+						"immaculee"
+					]
+				},
+				{
+					"cle": "^D:03-2[0-3]$",
+					"sujets": [
+						"joseph"
+					]
+				},
+				{
+					"cle": "^D:04-30$",
+					"sujets": [
+						"vierge"
+					]
+				},
+				{
+					"cle": "^D:05-01$",
+					"sujets": [
+						"saint-jacques-mineur"
+					]
+				},
+				{
+					"cle": "^D:06-29$",
+					"sujets": [
+						"saint-pierre"
+					]
+				},
+				{
+					"cle": "^D:06-30$",
+					"sujets": [
+						"saint-paul"
+					]
+				},
+				{
+					"cle": "^D:11-03$",
+					"sujets": [
+						"toussaint"
+					]
+				},
+				{
+					"cle": "^D:11-05$",
+					"sujets": [
+						"purgatoire"
+					]
+				},
+				{
+					"cle": "^D:11-06$",
+					"sujets": [
+						"toussaint"
+					]
+				},
+				{
+					"cle": "^D:11-21$",
+					"sujets": [
+						"presentation-vierge"
+					]
+				},
+				{
+					"cle": "^F:sacre-coeur$",
+					"sujets": [
+						"sacre-coeur"
+					]
+				},
+				{
+					"cle": "^O:10-1$",
+					"sujets": [
+						"rosaire"
+					]
+				},
+				{
+					"cle": "^O:10-[234]$",
+					"sujets": [
+						"vierge"
+					]
+				},
+				{
+					"cle": "^T:Adv",
+					"sujets": [
+						"annonciation",
+						"visitation"
+					]
+				},
+				{
+					"cle": "^T:Epi",
+					"sujets": [
+						"mages",
+						"recouvrement",
+						"fuite"
+					]
+				},
+				{
+					"cle": "^T:Quadp3-[3-6]$|^T:Quad[1-4]-(?!0)|^T:Quad[134]-0$",
+					"sujets": [
+						"agonie",
+						"flagellation",
+						"epines",
+						"portement"
+					]
+				},
+				{
+					"cle": "^T:Quad2-0$",
+					"sujets": [
+						"transfiguration"
+					]
+				},
+				{
+					"cle": "^T:Quadp",
+					"sujets": [
+						"agonie",
+						"face"
+					]
+				},
+				{
+					"cle": "^T:Quad5",
+					"sujets": [
+						"portement",
+						"face",
+						"crucifixion",
+						"douleurs"
+					]
+				},
+				{
+					"cle": "^T:Quad6-0$",
+					"sujets": [
+						"rameaux"
+					]
+				},
+				{
+					"cle": "^T:Quad6-[12]$",
+					"sujets": [
+						"agonie",
+						"flagellation",
+						"epines"
+					]
+				},
+				{
+					"cle": "^T:Quad6-3$",
+					"sujets": [
+						"portement"
+					]
+				},
+				{
+					"cle": "^T:Quad6-4$",
+					"sujets": [
+						"cene"
+					]
+				},
+				{
+					"cle": "^T:Quad6-5$",
+					"sujets": [
+						"crucifixion"
+					]
+				},
+				{
+					"cle": "^T:Quad6-6$",
+					"sujets": [
+						"tombeau"
+					]
+				},
+				{
+					"cle": "^T:Pasc5-[456]$|^T:Pasc6-0$",
+					"sujets": [
+						"ascension"
+					]
+				},
+				{
+					"cle": "^T:Pasc7|^T:Pasc6",
+					"sujets": [
+						"pentecote"
+					]
+				},
+				{
+					"cle": "^T:Pasc",
+					"sujets": [
+						"resurrection"
+					]
+				},
+				{
+					"cle": "^T:Pent01-0$",
+					"sujets": [
+						"trinite"
+					]
+				},
+				{
+					"cle": "^T:Pent24-0$",
+					"sujets": [
+						"jugement"
+					]
+				}
+			],
+			"propres": {
+				"chaignon": [
+					{
+						"cle": "^S:(18|19|45|46)$",
+						"sujets": [
+							"saint-pierre"
+						]
+					},
+					{
+						"cle": "^S:(38|39|40)$",
+						"sujets": [
+							"jugement"
+						]
+					},
+					{
+						"cle": "^S:17$",
+						"sujets": [
+							"cene"
+						]
+					},
+					{
+						"cle": "^S:62$|^L:70$",
+						"sujets": [
+							"annonciation"
+						]
+					},
+					{
+						"cle": "^S:66$|^L:[34]$",
+						"sujets": [
+							"nativite"
+						]
+					},
+					{
+						"cle": "^L:[56]$",
+						"sujets": [
+							"bergers"
+						]
+					},
+					{
+						"cle": "^S:67$|^L:12$",
+						"sujets": [
+							"circoncision"
+						]
+					},
+					{
+						"cle": "^S:6[89]$|^L:14$",
+						"sujets": [
+							"presentation"
+						]
+					},
+					{
+						"cle": "^S:70$",
+						"sujets": [
+							"fuite"
+						]
+					},
+					{
+						"cle": "^S:7[23]$",
+						"sujets": [
+							"recouvrement"
+						]
+					},
+					{
+						"cle": "^S:7[456]$",
+						"sujets": [
+							"famille"
+						]
+					},
+					{
+						"cle": "^S:8[45]$",
+						"sujets": [
+							"arrestation"
+						]
+					},
+					{
+						"cle": "^S:89$",
+						"sujets": [
+							"pilate"
+						]
+					},
+					{
+						"cle": "^S:90$",
+						"sujets": [
+							"flagellation"
+						]
+					},
+					{
+						"cle": "^S:91$",
+						"sujets": [
+							"crucifixion"
+						]
+					},
+					{
+						"cle": "^S:93$",
+						"sujets": [
+							"toussaint"
+						]
+					},
+					{
+						"cle": "^L:(9|10)$",
+						"sujets": [
+							"mages"
+						]
+					},
+					{
+						"cle": "^L:11$",
+						"sujets": [
+							"bapteme"
+						]
+					},
+					{
+						"cle": "^L:(3[6-9]|7[3-8])$",
+						"sujets": [
+							"eucharistie"
+						]
+					},
+					{
+						"cle": "^L:(49|5[0-3])$",
+						"sujets": [
+							"resurrection"
+						]
+					},
+					{
+						"cle": "^L:115$",
+						"sujets": [
+							"anges"
+						]
+					},
+					{
+						"cle": "^L:118$",
+						"sujets": [
+							"purgatoire"
+						]
+					}
+				]
+			},
+			"jours": {
+				"01-01": [
+					"circoncision"
+				],
+				"01-03": [
+					"saint-jean"
+				],
+				"01-04": [
+					"innocents"
+				],
+				"01-05": [
+					"mages"
+				],
+				"01-06": [
+					"mages"
+				],
+				"01-07": [
+					"mages"
+				],
+				"01-08": [
+					"mages"
+				],
+				"01-09": [
+					"mages"
+				],
+				"01-10": [
+					"mages"
+				],
+				"01-11": [
+					"mages"
+				],
+				"01-12": [
+					"mages"
+				],
+				"01-13": [
+					"bapteme"
+				],
+				"01-17": [
+					"saint-antoine-abbe"
+				],
+				"01-18": [
+					"saint-pierre"
+				],
+				"01-20": [
+					"saint-sebastien"
+				],
+				"01-22": [
+					"saint-vincent"
+				],
+				"01-25": [
+					"saint-paul"
+				],
+				"02-02": [
+					"presentation"
+				],
+				"02-03": [
+					"saint-blaise"
+				],
+				"02-05": [
+					"sainte-agathe"
+				],
+				"02-11": [
+					"immaculee"
+				],
+				"02-22": [
+					"saint-pierre"
+				],
+				"02-24": [
+					"saint-matthias"
+				],
+				"03-07": [
+					"saint-thomas-aquin"
+				],
+				"03-12": [
+					"saint-gregoire"
+				],
+				"03-19": [
+					"joseph"
+				],
+				"03-21": [
+					"saint-benoit"
+				],
+				"03-24": [
+					"annonciation"
+				],
+				"03-25": [
+					"annonciation"
+				],
+				"04-23": [
+					"saint-georges"
+				],
+				"04-25": [
+					"saint-marc"
+				],
+				"04-30": [
+					"sainte-catherine-sienne"
+				],
+				"05-01": [
+					"saint-jacques-mineur"
+				],
+				"05-03": [
+					"croix",
+					"crucifixion"
+				],
+				"05-06": [
+					"saint-jean"
+				],
+				"05-08": [
+					"saint-michel"
+				],
+				"05-20": [
+					"saint-bernardin"
+				],
+				"06-24": [
+					"saint-jean-baptiste"
+				],
+				"06-29": [
+					"saint-pierre",
+					"saint-paul"
+				],
+				"06-30": [
+					"saint-paul"
+				],
+				"07-01": [
+					"precieux-sang"
+				],
+				"07-02": [
+					"visitation"
+				],
+				"07-04": [
+					"saint-pierre",
+					"saint-paul"
+				],
+				"07-06": [
+					"saint-pierre",
+					"saint-paul"
+				],
+				"07-16": [
+					"vierge"
+				],
+				"07-22": [
+					"sainte-marie-madeleine"
+				],
+				"07-24": [
+					"saint-jacques"
+				],
+				"07-25": [
+					"saint-jacques"
+				],
+				"07-26": [
+					"anne"
+				],
+				"08-01": [
+					"saint-pierre"
+				],
+				"08-03": [
+					"saint-etienne"
+				],
+				"08-04": [
+					"saint-dominique"
+				],
+				"08-05": [
+					"vierge"
+				],
+				"08-06": [
+					"transfiguration"
+				],
+				"08-10": [
+					"saint-laurent"
+				],
+				"08-12": [
+					"sainte-claire"
+				],
+				"08-14": [
+					"dormition"
+				],
+				"08-15": [
+					"assomption"
+				],
+				"08-16": [
+					"joachim"
+				],
+				"08-18": [
+					"assomption"
+				],
+				"08-20": [
+					"saint-bernard"
+				],
+				"08-22": [
+					"vierge"
+				],
+				"08-24": [
+					"saint-barthelemy"
+				],
+				"08-28": [
+					"saint-augustin"
+				],
+				"08-29": [
+					"saint-jean-baptiste"
+				],
+				"09-08": [
+					"naissance-vierge"
+				],
+				"09-12": [
+					"vierge"
+				],
+				"09-14": [
+					"croix",
+					"crucifixion"
+				],
+				"09-15": [
+					"douleurs"
+				],
+				"09-17": [
+					"saint-francois"
+				],
+				"09-21": [
+					"saint-matthieu"
+				],
+				"09-24": [
+					"vierge"
+				],
+				"09-27": [
+					"saints-come-damien"
+				],
+				"09-29": [
+					"saint-michel"
+				],
+				"09-30": [
+					"saint-jerome"
+				],
+				"10-02": [
+					"anges"
+				],
+				"10-04": [
+					"saint-francois"
+				],
+				"10-07": [
+					"rosaire"
+				],
+				"10-11": [
+					"vierge"
+				],
+				"10-18": [
+					"saint-luc"
+				],
+				"10-24": [
+					"saint-raphael"
+				],
+				"10-27": [
+					"saints-simon-jude"
+				],
+				"10-28": [
+					"saints-simon-jude"
+				],
+				"10-31": [
+					"toussaint"
+				],
+				"11-01": [
+					"toussaint"
+				],
+				"11-02": [
+					"purgatoire"
+				],
+				"11-03": [
+					"toussaint"
+				],
+				"11-05": [
+					"toussaint"
+				],
+				"11-06": [
+					"toussaint"
+				],
+				"11-07": [
+					"toussaint"
+				],
+				"11-08": [
+					"toussaint"
+				],
+				"11-11": [
+					"saint-martin"
+				],
+				"11-18": [
+					"saint-pierre",
+					"saint-paul"
+				],
+				"11-21": [
+					"presentation-vierge"
+				],
+				"11-22": [
+					"sainte-cecile"
+				],
+				"11-23": [
+					"saint-clement"
+				],
+				"11-25": [
+					"sainte-catherine"
+				],
+				"11-29": [
+					"saint-andre"
+				],
+				"11-30": [
+					"saint-andre"
+				],
+				"12-03": [
+					"saint-francois-xavier"
+				],
+				"12-06": [
+					"saint-nicolas"
+				],
+				"12-07": [
+					"saint-ambroise"
+				],
+				"12-08": [
+					"immaculee"
+				],
+				"12-09": [
+					"immaculee"
+				],
+				"12-10": [
+					"immaculee"
+				],
+				"12-12": [
+					"immaculee"
+				],
+				"12-13": [
+					"sainte-lucie"
+				],
+				"12-14": [
+					"immaculee"
+				],
+				"12-15": [
+					"immaculee"
+				],
+				"12-21": [
+					"saint-thomas"
+				],
+				"12-24": [
+					"nativite"
+				],
+				"12-25": [
+					"nativite"
+				],
+				"12-26": [
+					"saint-etienne"
+				],
+				"12-27": [
+					"saint-jean"
+				],
+				"12-28": [
+					"innocents"
+				],
+				"12-29": [
+					"saint-thomas-becket"
+				],
+				"12-30": [
+					"nativite"
+				]
+			}
+		},
+		"pages": {
+			"recueils": [
+				"saint-jerome",
+				"saint-gregoire"
+			],
+			"examen": [
+				"david-penitent",
+				"sainte-marie-madeleine"
+			]
+		}
+	},
 	"oeuvres": [
 		{
 			"id": "annonciation-bouts",
@@ -1434,8 +2819,8 @@
 			],
 			"l": 560,
 			"h": 816,
-			"couleur": 32.1,
-			"fond": "#696053",
+			"couleur": 31.5,
+			"fond": "#696153",
 			"grand": [
 				1096,
 				1598
@@ -1463,8 +2848,8 @@
 			],
 			"l": 559,
 			"h": 840,
-			"couleur": 27.1,
-			"fond": "#898872",
+			"couleur": 25.8,
+			"fond": "#898972",
 			"grand": [
 				1199,
 				1800
@@ -1492,7 +2877,7 @@
 			],
 			"l": 560,
 			"h": 808,
-			"couleur": 21.5,
+			"couleur": 20.8,
 			"fond": "#878371",
 			"grand": [
 				1200,
@@ -1521,7 +2906,7 @@
 			],
 			"l": 560,
 			"h": 769,
-			"couleur": 32.4,
+			"couleur": 32.0,
 			"fond": "#6e6a68",
 			"grand": [
 				990,
@@ -1550,8 +2935,8 @@
 			],
 			"l": 560,
 			"h": 828,
-			"couleur": 30.8,
-			"fond": "#736a5e",
+			"couleur": 30.5,
+			"fond": "#736a5d",
 			"grand": [
 				1200,
 				1775
@@ -1583,7 +2968,7 @@
 			],
 			"l": 560,
 			"h": 561,
-			"couleur": 24.8,
+			"couleur": 24.2,
 			"fond": "#6b6960",
 			"grand": [
 				1200,
@@ -1612,7 +2997,7 @@
 			],
 			"l": 560,
 			"h": 734,
-			"couleur": 27.2,
+			"couleur": 26.6,
 			"fond": "#787967",
 			"grand": [
 				1200,
@@ -1641,8 +3026,8 @@
 			],
 			"l": 560,
 			"h": 838,
-			"couleur": 32.3,
-			"fond": "#53524e",
+			"couleur": 32.0,
+			"fond": "#53534e",
 			"grand": [
 				1200,
 				1797
@@ -1674,8 +3059,8 @@
 			],
 			"l": 560,
 			"h": 730,
-			"couleur": 29.7,
-			"fond": "#73624c",
+			"couleur": 29.0,
+			"fond": "#73634c",
 			"grand": [
 				845,
 				1101
@@ -1707,7 +3092,7 @@
 			],
 			"l": 515,
 			"h": 840,
-			"couleur": 34.3,
+			"couleur": 33.8,
 			"fond": "#968c77",
 			"grand": [
 				1103,
@@ -1740,7 +3125,7 @@
 			],
 			"l": 554,
 			"h": 840,
-			"couleur": 28.7,
+			"couleur": 28.3,
 			"fond": "#716a58",
 			"grand": [
 				1188,
@@ -1769,8 +3154,8 @@
 			],
 			"l": 560,
 			"h": 805,
-			"couleur": 22.0,
-			"fond": "#806d5b",
+			"couleur": 20.9,
+			"fond": "#806e5b",
 			"grand": [
 				1200,
 				1725
@@ -1798,7 +3183,7 @@
 			],
 			"l": 560,
 			"h": 736,
-			"couleur": 27.4,
+			"couleur": 27.0,
 			"fond": "#848172",
 			"grand": [
 				1200,
@@ -1827,8 +3212,8 @@
 			],
 			"l": 516,
 			"h": 840,
-			"couleur": 35.1,
-			"fond": "#787b6c",
+			"couleur": 34.7,
+			"fond": "#787c6c",
 			"grand": [
 				1105,
 				1800
@@ -1856,8 +3241,8 @@
 			],
 			"l": 560,
 			"h": 752,
-			"couleur": 26.3,
-			"fond": "#929182",
+			"couleur": 25.9,
+			"fond": "#919182",
 			"grand": [
 				1200,
 				1612
@@ -1889,10 +3274,1762 @@
 			],
 			"l": 521,
 			"h": 840,
-			"couleur": 34.3,
+			"couleur": 33.9,
 			"fond": "#898c73",
 			"grand": [
 				1117,
+				1800
+			]
+		},
+		{
+			"id": "creation-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"creation"
+			],
+			"titre": "La Création du monde, livre d’heures",
+			"auteur": "Maître de la Bible de Lübeck",
+			"date": "v. 1510-1520",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.114, fol. 4",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TV5",
+			"fichier": "https://media.getty.edu/iiif/image/d79d5376-760d-4694-a83a-0386bbbf12bf/pct:12.1,35.9,31.4,20.1/!558,499/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 499,
+			"couleur": 26.1,
+			"fond": "#845d44",
+			"grand": [
+				1200,
+				1074
+			]
+		},
+		{
+			"id": "arche-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"noe"
+			],
+			"titre": "L’Arche de Noé, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 13v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVD",
+			"fichier": "https://media.getty.edu/iiif/image/a7aa047a-9869-4feb-813c-23daa2c02b66/pct:61.8,47.4,31.6,19.8/!560,504/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 559,
+			"h": 504,
+			"couleur": 23.5,
+			"fond": "#8d8474",
+			"grand": [
+				1200,
+				1082
+			]
+		},
+		{
+			"id": "abraham-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"abraham"
+			],
+			"titre": "Abraham, Sara et Lot, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 19v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVE",
+			"fichier": "https://media.getty.edu/iiif/image/fd02e3d4-f431-474e-9bf8-c0885e78f7e9/pct:21.6,15.2,34.0,20.7/!558,490/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 490,
+			"couleur": 24.0,
+			"fond": "#716257",
+			"grand": [
+				1200,
+				1055
+			]
+		},
+		{
+			"id": "jacob-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"jacob"
+			],
+			"titre": "Le Songe de Jacob, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 32v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVH",
+			"fichier": "https://media.getty.edu/iiif/image/b1196b0d-d981-4ce6-9e63-10818156af96/pct:21.5,9.5,36.6,23.6/!558,527/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 527,
+			"couleur": 33.5,
+			"fond": "#8b715b",
+			"grand": [
+				1200,
+				1134
+			]
+		},
+		{
+			"id": "joseph-puits-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"joseph-vendu"
+			],
+			"titre": "Joseph jeté dans la citerne, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 39",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S0Z",
+			"fichier": "https://media.getty.edu/iiif/image/ebef1a08-cc28-430f-bf6e-51e95ff48e69/pct:10.1,25.3,29.1,18.4/!558,495/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 495,
+			"couleur": 32.0,
+			"fond": "#977e64",
+			"grand": [
+				1200,
+				1066
+			]
+		},
+		{
+			"id": "moise-pharaon-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"moise",
+				"moise-pharaon"
+			],
+			"titre": "Moïse et Pharaon, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 49v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVJ",
+			"fichier": "https://media.getty.edu/iiif/image/7b99f7a7-1ecc-4e8e-9382-680e5174076d/pct:64.9,32.2,29.3,17.7/!558,487/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 487,
+			"couleur": 29.7,
+			"fond": "#786f68",
+			"grand": [
+				1200,
+				1049
+			]
+		},
+		{
+			"id": "moise-tables-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"moise",
+				"moise-tables"
+			],
+			"titre": "Moïse reçoit les tables de la Loi, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 64",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVK",
+			"fichier": "https://media.getty.edu/iiif/image/143425e4-a517-4733-af59-d65ff6f60ccc/pct:11.8,24.1,26.5,17.0/!560,504/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 504,
+			"couleur": 29.0,
+			"fond": "#857252",
+			"grand": [
+				1200,
+				1083
+			]
+		},
+		{
+			"id": "moise-loi-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"moise"
+			],
+			"titre": "Moïse lit les commandements aux Israélites, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 106v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVP",
+			"fichier": "https://media.getty.edu/iiif/image/e86b5cdd-724d-4034-bd89-45be103ea1a6/pct:68.2,12.4,27.5,16.7/!560,504/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 559,
+			"h": 504,
+			"couleur": 29.1,
+			"fond": "#776b5b",
+			"grand": [
+				1200,
+				1083
+			]
+		},
+		{
+			"id": "tabernacle-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"tabernacle"
+			],
+			"titre": "Le Tabernacle, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 69",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVM",
+			"fichier": "https://media.getty.edu/iiif/image/20096fd1-00eb-43cc-ad4d-cca2a5f08219/pct:46.7,34.2,25.7,16.1/!560,504/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 559,
+			"h": 504,
+			"couleur": 34.1,
+			"fond": "#86755f",
+			"grand": [
+				1200,
+				1082
+			]
+		},
+		{
+			"id": "moise-mort-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"moise-mort"
+			],
+			"titre": "La Mort de Moïse, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 87",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V1S",
+			"fichier": "https://media.getty.edu/iiif/image/71176e4c-aca1-4f98-af05-2b7294504be8/pct:41.1,31.0,20.6,12.6/!558,554/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 554,
+			"couleur": 38.5,
+			"fond": "#958774",
+			"grand": [
+				826,
+				821
+			]
+		},
+		{
+			"id": "josue-mort-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"josue-mort"
+			],
+			"titre": "La Mort de Josué, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 97v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V1T",
+			"fichier": "https://media.getty.edu/iiif/image/74ced7b3-5864-4e7c-b4e5-1a4ae8f44b73/pct:63.0,42.8,22.2,12.4/!558,502/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 502,
+			"couleur": 39.2,
+			"fond": "#918672",
+			"grand": [
+				869,
+				783
+			]
+		},
+		{
+			"id": "samson-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"samson"
+			],
+			"titre": "Dalila coupe les cheveux de Samson, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 133v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVS",
+			"fichier": "https://media.getty.edu/iiif/image/c8c33d18-cb8d-47cd-81a0-d8af1c2cb2fb/pct:23.2,44.4,28.1,22.3/!558,637/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 637,
+			"couleur": 26.9,
+			"fond": "#7d6352",
+			"grand": [
+				1200,
+				1371
+			]
+		},
+		{
+			"id": "ruth-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"ruth"
+			],
+			"titre": "Élimélech part pour le pays de Moab, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 108v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V1V",
+			"fichier": "https://media.getty.edu/iiif/image/24fff864-977d-4af6-a8fe-53d03f86135f/pct:59.0,49.4,17.9,15.4/!558,747/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 747,
+			"couleur": 35.3,
+			"fond": "#ac9779",
+			"grand": [
+				722,
+				966
+			]
+		},
+		{
+			"id": "samuel-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"samuel"
+			],
+			"titre": "Samuel devant le prêtre Héli, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 138",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVR",
+			"fichier": "https://media.getty.edu/iiif/image/d5128fe3-0f4a-4c7f-9be5-a11aa43e0bbb/pct:40.2,44.0,35.2,22.1/!558,505/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 505,
+			"couleur": 28.5,
+			"fond": "#87705c",
+			"grand": [
+				1200,
+				1087
+			]
+		},
+		{
+			"id": "saul-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"saul"
+			],
+			"titre": "Saül devant Samuel, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 153v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVT",
+			"fichier": "https://media.getty.edu/iiif/image/f3f82547-b2c8-4efb-9a55-18644d112ca3/pct:64.3,9.5,33.4,22.7/!558,551/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 551,
+			"couleur": 30.4,
+			"fond": "#7a6f64",
+			"grand": [
+				1200,
+				1186
+			]
+		},
+		{
+			"id": "salomon-sacre-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"salomon-sacre"
+			],
+			"titre": "Le Couronnement de Salomon, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 168v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVV",
+			"fichier": "https://media.getty.edu/iiif/image/b2107cbd-b467-46bd-8a2d-19936c7affd5/pct:27.9,12.6,31.3,19.3/!558,505/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 505,
+			"couleur": 29.1,
+			"fond": "#7b7574",
+			"grand": [
+				1200,
+				1088
+			]
+		},
+		{
+			"id": "salomon-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"salomon",
+				"salomon-jugement"
+			],
+			"titre": "Salomon enseigne ; le Jugement de Salomon, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 1",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S15",
+			"fichier": "https://media.getty.edu/iiif/image/c6bb6930-f065-4559-a0e4-af116ab3c051/pct:7.3,8.6,75.0,49.4/!558,489/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 489,
+			"couleur": 27.0,
+			"fond": "#857160",
+			"grand": [
+				1200,
+				1053
+			]
+		},
+		{
+			"id": "salomon-sacrifice-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"salomon-temple"
+			],
+			"titre": "Salomon sacrifie au tabernacle, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 179",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V20",
+			"fichier": "https://media.getty.edu/iiif/image/f0179ead-a492-44df-a359-e890f688660e/pct:39.6,13.3,18.9,12.0/!558,570/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 570,
+			"couleur": 34.2,
+			"fond": "#8b7765",
+			"grand": [
+				770,
+				787
+			]
+		},
+		{
+			"id": "salomon-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"salomon"
+			],
+			"titre": "Salomon, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 280",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V2N",
+			"fichier": "https://media.getty.edu/iiif/image/1428de23-bcac-42d0-830e-b80110699d84/pct:4.5,13.3,19.0,12.0/!558,570/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 570,
+			"couleur": 39.3,
+			"fond": "#91816f",
+			"grand": [
+				766,
+				784
+			]
+		},
+		{
+			"id": "elie-historia",
+			"genre": "enluminure",
+			"sujets": [
+				"elie"
+			],
+			"titre": "L’Ascension d’Élie, Histoire scolastique",
+			"auteur": "Enlumineur inconnu",
+			"date": "v. 1300",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MP.144, fol. 162",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105W0S",
+			"fichier": "https://media.getty.edu/iiif/image/20957f25-e21f-4a40-8f5a-b4ff7b959cbe/pct:41.9,14.4,28.4,18.7/!558,541/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 541,
+			"couleur": 23.1,
+			"fond": "#a48a6e",
+			"grand": [
+				873,
+				847
+			]
+		},
+		{
+			"id": "elisee-bible",
+			"genre": "enluminure",
+			"sujets": [
+				"elisee"
+			],
+			"titre": "Élisée tenant le manteau d’Élie, Bible",
+			"auteur": "Cercle de Stefan Lochner",
+			"date": "v. 1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.62, fol. 115v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V49",
+			"fichier": "https://media.getty.edu/iiif/image/0a7c17c6-f051-4b9d-b679-29ad2938040e/pct:31.9,26.0,21.9,15.4/!558,585/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 585,
+			"couleur": 28.3,
+			"fond": "#a49983",
+			"grand": [
+				669,
+				701
+			]
+		},
+		{
+			"id": "esdras-historia",
+			"genre": "enluminure",
+			"sujets": [
+				"esdras"
+			],
+			"titre": "Esdras, Histoire scolastique",
+			"auteur": "Enlumineur inconnu",
+			"date": "v. 1300",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MP.144, fol. 215v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105W0V",
+			"fichier": "https://media.getty.edu/iiif/image/f65374fe-ae48-4584-a785-5526935f5ee1/pct:19.6,54.0,24.4,16.8/!558,566/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 566,
+			"couleur": 28.8,
+			"fond": "#998a6f",
+			"grand": [
+				750,
+				761
+			]
+		},
+		{
+			"id": "nehemie-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"nehemie"
+			],
+			"titre": "Hanani devant Néhémie, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 199v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V23",
+			"fichier": "https://media.getty.edu/iiif/image/e996195b-0948-41e4-b9f5-ad139675a380/pct:63.0,23.7,18.7,11.7/!558,556/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 556,
+			"couleur": 35.7,
+			"fond": "#928072",
+			"grand": [
+				742,
+				740
+			]
+		},
+		{
+			"id": "judith-bible",
+			"genre": "enluminure",
+			"sujets": [
+				"judith"
+			],
+			"titre": "Judith, Bible",
+			"auteur": "Cercle de Stefan Lochner",
+			"date": "v. 1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.62, fol. 165v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V4J",
+			"fichier": "https://media.getty.edu/iiif/image/f18f169e-34f4-4b08-ba5a-6b5a53229ec8/pct:63.4,26.4,19.5,12.2/!558,520/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 520,
+			"couleur": 23.4,
+			"fond": "#938055",
+			"grand": [
+				595,
+				555
+			]
+		},
+		{
+			"id": "esther-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"esther"
+			],
+			"titre": "Esther devant le roi Assuérus, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 262",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TW2",
+			"fichier": "https://media.getty.edu/iiif/image/b593a581-e3f1-4a2f-8061-1f9d62a4a2dc/pct:4.5,11.8,33.3,23.9/!558,573/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 573,
+			"couleur": 29.1,
+			"fond": "#7b7166",
+			"grand": [
+				1200,
+				1233
+			]
+		},
+		{
+			"id": "job-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"job"
+			],
+			"titre": "Job sur son fumier, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 229v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVY",
+			"fichier": "https://media.getty.edu/iiif/image/c1ad15ed-a725-4717-8747-5dc85e9fe48f/pct:24.2,37.9,35.2,22.4/!558,524/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 524,
+			"couleur": 31.1,
+			"fond": "#807162",
+			"grand": [
+				1200,
+				1127
+			]
+		},
+		{
+			"id": "job-famille-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"job-famille"
+			],
+			"titre": "Job et sa famille, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 217",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TVX",
+			"fichier": "https://media.getty.edu/iiif/image/a479d00d-71c9-4617-a859-295b499b8acb/pct:4.5,33.3,31.9,25.6/!558,638/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 638,
+			"couleur": 23.7,
+			"fond": "#94846f",
+			"grand": [
+				1200,
+				1372
+			]
+		},
+		{
+			"id": "david-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"david"
+			],
+			"titre": "Le roi David et les instruments de musique, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 273",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S12",
+			"fichier": "https://media.getty.edu/iiif/image/7dcbf44a-a557-43b9-92e3-c9068833573f/pct:6.6,9.5,33.2,25.6/!558,613/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 613,
+			"couleur": 32.9,
+			"fond": "#867569",
+			"grand": [
+				1200,
+				1319
+			]
+		},
+		{
+			"id": "siracide-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"siracide"
+			],
+			"titre": "Dieu parle à l’auteur sacré, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 286v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V2P",
+			"fichier": "https://media.getty.edu/iiif/image/97c78d85-b45c-4f93-9e6f-db798798e4a5/pct:29.8,12.9,19.7,11.3/!558,506/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 506,
+			"couleur": 38.4,
+			"fond": "#99866f",
+			"grand": [
+				793,
+				720
+			]
+		},
+		{
+			"id": "jeremie-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"jeremie"
+			],
+			"titre": "Jérémie devant Jérusalem en flammes, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 86v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWD",
+			"fichier": "https://media.getty.edu/iiif/image/6d284737-912f-41b6-a771-08a20e511666/pct:63.2,8.9,34.3,24.7/!558,577/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 577,
+			"couleur": 26.8,
+			"fond": "#898071",
+			"grand": [
+				1200,
+				1243
+			]
+		},
+		{
+			"id": "baruch-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"baruch"
+			],
+			"titre": "Baruch lit devant Jéchonias, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 89",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWC",
+			"fichier": "https://media.getty.edu/iiif/image/75d66b70-335e-442f-97ce-685e13b3fb84/pct:5.2,10.1,32.7,24.4/!558,577/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 577,
+			"couleur": 26.6,
+			"fond": "#785d4d",
+			"grand": [
+				1200,
+				1243
+			]
+		},
+		{
+			"id": "ezechiel-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"ezechiel"
+			],
+			"titre": "Ézéchiel voit les quatre vivants, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 92",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWF",
+			"fichier": "https://media.getty.edu/iiif/image/63cd627f-853d-40ae-aedb-a72ab89ea8a0/pct:41.8,11.5,35.2,23.0/!558,519/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 519,
+			"couleur": 29.3,
+			"fond": "#796a5e",
+			"grand": [
+				1200,
+				1118
+			]
+		},
+		{
+			"id": "daniel-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"daniel"
+			],
+			"titre": "Daniel dans la fosse aux lions, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 380",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V2X",
+			"fichier": "https://media.getty.edu/iiif/image/9feb31b1-6bf6-458e-92b1-6da219d4879f/pct:4.8,12.6,17.8,10.1/!558,511/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 511,
+			"couleur": 30.5,
+			"fond": "#958074",
+			"grand": [
+				716,
+				657
+			]
+		},
+		{
+			"id": "osee-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"osee"
+			],
+			"titre": "Dieu parle à Osée, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 389v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V2Y",
+			"fichier": "https://media.getty.edu/iiif/image/954cc3a2-0c41-4024-82e5-6df631c300aa/pct:63.4,57.5,16.7,10.3/!558,554/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 554,
+			"couleur": 40.0,
+			"fond": "#8d726a",
+			"grand": [
+				660,
+				656
+			]
+		},
+		{
+			"id": "joel-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"joel"
+			],
+			"titre": "Dieu parle à Joël, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 122",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWJ",
+			"fichier": "https://media.getty.edu/iiif/image/37246dff-a626-43ec-b439-9ece635378cb/pct:43.3,8.6,35.5,23.6/!558,532/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 532,
+			"couleur": 24.3,
+			"fond": "#756255",
+			"grand": [
+				1200,
+				1144
+			]
+		},
+		{
+			"id": "amos-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"amos"
+			],
+			"titre": "Amos et son troupeau, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 394v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V30",
+			"fichier": "https://media.getty.edu/iiif/image/17a1ba52-8c91-4e16-b553-cbcffb4d4bac/pct:63.5,27.6,14.0,9.2/!556,587/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 556,
+			"h": 587,
+			"couleur": 28.7,
+			"fond": "#977865",
+			"grand": [
+				556,
+				587
+			]
+		},
+		{
+			"id": "abdias-bible",
+			"genre": "enluminure",
+			"sujets": [
+				"abdias"
+			],
+			"titre": "Abdias, Bible",
+			"auteur": "Cercle de Stefan Lochner",
+			"date": "v. 1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.62, fol. 305",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V4Z",
+			"fichier": "https://media.getty.edu/iiif/image/2f408b3b-220a-43de-b11b-ba06a77b083b/pct:42.8,16.8,16.1,9.9/!491,450/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 491,
+			"h": 450,
+			"couleur": 30.8,
+			"fond": "#a69676",
+			"grand": [
+				491,
+				450
+			]
+		},
+		{
+			"id": "michee-bible",
+			"genre": "enluminure",
+			"sujets": [
+				"michee"
+			],
+			"titre": "Michée, Bible",
+			"auteur": "Cercle de Stefan Lochner",
+			"date": "v. 1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.62, fol. 306",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V51",
+			"fichier": "https://media.getty.edu/iiif/image/40c410ee-2602-4634-a561-1b883c4962a8/pct:41.1,25.3,16.5,9.7/!503,441/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 503,
+			"h": 441,
+			"couleur": 31.3,
+			"fond": "#988a6b",
+			"grand": [
+				503,
+				441
+			]
+		},
+		{
+			"id": "nahum-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"nahum"
+			],
+			"titre": "Un prophète devant Ninive, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 401",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V34",
+			"fichier": "https://media.getty.edu/iiif/image/42c000c3-ecdc-44cb-812c-ec5f9a651876/pct:4.8,55.6,14.1,8.7/!558,556/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 556,
+			"couleur": 31.7,
+			"fond": "#916e64",
+			"grand": [
+				564,
+				562
+			]
+		},
+		{
+			"id": "habacuc-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"habacuc"
+			],
+			"titre": "Habacuc nourri par Dieu, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 402v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V35",
+			"fichier": "https://media.getty.edu/iiif/image/b3182269-c0a8-4e82-af30-5c697dbcbbe8/pct:30.8,28.7,17.2,9.9/!558,512/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 512,
+			"couleur": 32.6,
+			"fond": "#93847b",
+			"grand": [
+				691,
+				634
+			]
+		},
+		{
+			"id": "sophonie-bible",
+			"genre": "enluminure",
+			"sujets": [
+				"sophonie"
+			],
+			"titre": "Sophonie, Bible",
+			"auteur": "Cercle de Stefan Lochner",
+			"date": "v. 1450",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.62, fol. 309v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V53",
+			"fichier": "https://media.getty.edu/iiif/image/5f485da5-ecbd-4b97-a5d6-bbc23dfb4cfa/pct:68.8,60.9,14.1,8.5/!426,383/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 426,
+			"h": 383,
+			"couleur": 29.1,
+			"fond": "#978266",
+			"grand": [
+				429,
+				386
+			]
+		},
+		{
+			"id": "aggee-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"aggee"
+			],
+			"titre": "Un bâtisseur au travail, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 405",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V37",
+			"fichier": "https://media.getty.edu/iiif/image/34d6bbd5-dec0-46ca-9c82-9071425440c1/pct:4.3,34.9,9.9,8.5/!407,541/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 407,
+			"h": 539,
+			"couleur": 30.1,
+			"fond": "#a28d7e",
+			"grand": [
+				407,
+				539
+			]
+		},
+		{
+			"id": "zacharie-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"zacharie-prophete"
+			],
+			"titre": "Zacharie au Temple, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 406",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V38",
+			"fichier": "https://media.getty.edu/iiif/image/9dfe9677-2904-4d39-9a5d-78703937ec35/pct:4.6,47.6,9.6,8.3/!395,528/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 395,
+			"h": 527,
+			"couleur": 25.6,
+			"fond": "#968072",
+			"grand": [
+				395,
+				527
+			]
+		},
+		{
+			"id": "malachie-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"malachie"
+			],
+			"titre": "Le Sacrifice d’un agneau, Bible",
+			"auteur": "Italie, Bologne (?)",
+			"date": "v. 1280-1290",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MA.60, fol. 410",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V39",
+			"fichier": "https://media.getty.edu/iiif/image/11471907-479d-46f5-b2a3-5c89ed99d8b3/pct:8.2,7.4,15.3,9.4/!558,530/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 530,
+			"couleur": 35.0,
+			"fond": "#9a8677",
+			"grand": [
+				624,
+				594
+			]
+		},
+		{
+			"id": "alexandre-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"alexandre"
+			],
+			"titre": "Alexandre le Grand et ses généraux, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 138",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWK",
+			"fichier": "https://media.getty.edu/iiif/image/10241613-4948-4dc7-858d-2e7d352e2398/pct:42.4,17.5,35.6,23.7/!558,523/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 523,
+			"couleur": 21.9,
+			"fond": "#806f64",
+			"grand": [
+				1200,
+				1126
+			]
+		},
+		{
+			"id": "machabees-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"machabees"
+			],
+			"titre": "Judas envoie une lettre aux Juifs d’Égypte, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 153v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWP",
+			"fichier": "https://media.getty.edu/iiif/image/8cb0cb6e-fb6e-451b-9da4-b874bf8af95a/pct:65.3,45.5,32.3,22.1/!558,542/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 542,
+			"couleur": 21.0,
+			"fond": "#6d5c4e",
+			"grand": [
+				1200,
+				1167
+			]
+		},
+		{
+			"id": "marc-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-marc"
+			],
+			"titre": "Saint Marc, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 182",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWN",
+			"fichier": "https://media.getty.edu/iiif/image/98a265e4-ab05-4073-8dd5-af3a9c5d988c/pct:42.0,30.5,35.9,24.1/!558,532/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 532,
+			"couleur": 25.3,
+			"fond": "#766c62",
+			"grand": [
+				1200,
+				1144
+			]
+		},
+		{
+			"id": "jean-patmos-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-jean",
+				"saint-jean-patmos"
+			],
+			"titre": "Saint Jean à Patmos, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 216",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWS",
+			"fichier": "https://media.getty.edu/iiif/image/c7ec8858-83e2-4799-a561-ef7afc52013a/pct:4.4,8.9,32.7,23.6/!558,559/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 559,
+			"couleur": 20.2,
+			"fond": "#746b5c",
+			"grand": [
+				1200,
+				1203
+			]
+		},
+		{
+			"id": "jean-lettre-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-jean",
+				"saint-jean-epitre"
+			],
+			"titre": "Saint Jean remet une lettre à un messager, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 286v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWX",
+			"fichier": "https://media.getty.edu/iiif/image/f55287f6-c747-4325-9b91-20564cacd4b6/pct:63.0,13.5,31.1,20.1/!560,504/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 504,
+			"couleur": 32.7,
+			"fond": "#84674f",
+			"grand": [
+				1200,
+				1080
+			]
+		},
+		{
+			"id": "paul-romains-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-paul",
+				"saint-paul-romains"
+			],
+			"titre": "Saint Paul parle aux Romains, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 232",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWR",
+			"fichier": "https://media.getty.edu/iiif/image/70f953c1-9266-4aba-8152-116fa50f04c8/pct:5.3,8.0,33.7,24.1/!558,563/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 563,
+			"couleur": 23.5,
+			"fond": "#766151",
+			"grand": [
+				1200,
+				1211
+			]
+		},
+		{
+			"id": "pierre-lettre-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"saint-pierre",
+				"saint-pierre-epitre"
+			],
+			"titre": "Saint Pierre remet une lettre à un messager, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.2, fol. 283v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TWV",
+			"fichier": "https://media.getty.edu/iiif/image/13c4086e-434f-406c-a6a0-590f412453e2/pct:63.5,26.4,31.7,23.0/!558,558/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 558,
+			"couleur": 31.0,
+			"fond": "#816556",
+			"grand": [
+				1200,
+				1202
+			]
+		},
+		{
+			"id": "isaie-psautier",
+			"genre": "enluminure",
+			"sujets": [
+				"isaie"
+			],
+			"titre": "Habacuc et Isaïe, psautier",
+			"auteur": "Enlumineur inconnu",
+			"date": "v. 1240-1250",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.MK.93, fol. 9",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105V95",
+			"fichier": "https://media.getty.edu/iiif/image/eaf14df8-6722-4b0d-af4c-99e503d0080b/pct:7.5,7.1,81.1,74.7/!558,759/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 758,
+			"couleur": 25.6,
+			"fond": "#80705a",
+			"grand": [
+				1200,
+				1631
+			]
+		},
+		{
+			"id": "majeste-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"majeste"
+			],
+			"titre": "Le Christ en majesté et les quatre évangélistes, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 1",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S10",
+			"fichier": "https://media.getty.edu/iiif/image/6b29ffe8-e3f7-4d6f-add2-0db739097be8/pct:10.7,9.2,71.1,47.1/!560,504/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 504,
+			"couleur": 35.4,
+			"fond": "#756d69",
+			"grand": [
+				1200,
+				1080
+			]
+		},
+		{
+			"id": "david-lubeck",
+			"genre": "enluminure",
+			"sujets": [
+				"david",
+				"david-penitent"
+			],
+			"titre": "David en prière, livre d’heures",
+			"auteur": "Maître de la Bible de Lübeck",
+			"date": "v. 1510-1520",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.114, fol. 166",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VWY",
+			"fichier": "https://media.getty.edu/iiif/image/375db8c2-b66c-4844-acd8-84c99e5a12d3/pct:12.0,10.3,50.2,42.5/!558,727/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 727,
+			"couleur": 23.2,
+			"fond": "#847461",
+			"grand": [
+				1200,
+				1563
+			]
+		},
+		{
+			"id": "david-boucicaut",
+			"genre": "enluminure",
+			"sujets": [
+				"david",
+				"david-penitent"
+			],
+			"titre": "David en prière, livre d’heures",
+			"auteur": "Maître de Boucicaut et atelier",
+			"date": "v. 1415-1420",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "86.ML.571, fol. 113",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105THW",
+			"fichier": "https://media.getty.edu/iiif/image/ba833922-cf4e-45bf-89fd-5417fe920e95/pct:10.4,14.5,54.2,37.7/!558,582/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 582,
+			"couleur": 36.2,
+			"fond": "#897965",
+			"grand": [
+				1200,
+				1253
+			]
+		},
+		{
+			"id": "david-hannibal",
+			"genre": "enluminure",
+			"sujets": [
+				"david",
+				"david-penitent"
+			],
+			"titre": "David en prière, livre d’heures",
+			"auteur": "Maître de l’Hannibal de Harvard",
+			"date": "v. 1420-1430",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "86.ML.481, fol. 73",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TQK",
+			"fichier": "https://media.getty.edu/iiif/image/f6689311-b4ea-4c22-990a-fab02bcf1ee1/pct:15.7,5.7,44.5,47.6/!558,813/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 813,
+			"couleur": 27.2,
+			"fond": "#7c7d6b",
+			"grand": [
+				1200,
+				1748
+			]
+		},
+		{
+			"id": "jonas-paris",
+			"genre": "enluminure",
+			"sujets": [
+				"jonas"
+			],
+			"titre": "Jonas avalé par le poisson, Bible",
+			"auteur": "France, Paris",
+			"date": "v. 1290",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1959.271",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1959.271",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1959.271/1959.271_print.jpg",
+			"recadrage": [
+				15,
+				32.5,
+				63.5,
+				52.5
+			],
+			"l": 510,
+			"h": 510,
+			"couleur": 26.6,
+			"fond": "#8a7e6f",
+			"grand": [
+				510,
+				510
+			]
+		},
+		{
+			"id": "david-florence",
+			"genre": "enluminure",
+			"sujets": [
+				"david"
+			],
+			"titre": "Le roi David, psautier",
+			"auteur": "Italie, Florence",
+			"date": "v. 1450",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1964.149",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1964.149",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1964.149/1964.149_print.jpg",
+			"recadrage": [
+				15.5,
+				20,
+				26,
+				37
+			],
+			"l": 560,
+			"h": 556,
+			"couleur": 38.4,
+			"fond": "#867b70",
+			"grand": [
+				1200,
+				1191
+			]
+		},
+		{
+			"id": "david-barbo",
+			"genre": "enluminure",
+			"sujets": [
+				"david",
+				"david-penitent"
+			],
+			"titre": "Le roi David en prière, psautier de chœur",
+			"auteur": "Maître du Missel Barbo",
+			"date": "v. 1460-1470",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2011.70",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2011.70",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2011.70/2011.70_print.jpg",
+			"recadrage": [
+				14.5,
+				10,
+				49,
+				59
+			],
+			"l": 560,
+			"h": 621,
+			"couleur": 23.0,
+			"fond": "#8e816f",
+			"grand": [
+				950,
+				1054
+			]
+		},
+		{
+			"id": "david-bellemare",
+			"genre": "enluminure",
+			"sujets": [
+				"david",
+				"david-penitent"
+			],
+			"titre": "Le roi David en prière, livre d’heures",
+			"auteur": "Noël Bellemare et l’atelier des Heures des années 1520",
+			"date": "v. 1530-1535",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2003.174.1",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2003.174.1",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2003.174.1/2003.174.1_print.jpg",
+			"recadrage": [
+				12,
+				14,
+				25,
+				26
+			],
+			"l": 522,
+			"h": 840,
+			"couleur": 22.8,
+			"fond": "#938983",
+			"grand": [
+				1119,
 				1800
 			]
 		},
@@ -6645,7 +9782,8 @@
 			"id": "jude-martini",
 			"genre": "tableau",
 			"sujets": [
-				"saints-simon-jude"
+				"saints-simon-jude",
+				"saint-jude"
 			],
 			"titre": "Saint Jude Thaddée",
 			"auteur": "Simone Martini",

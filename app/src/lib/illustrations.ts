@@ -4,6 +4,7 @@
  * même date et même jour liturgique → même image. Les images ne changent rien à la liste du jour.
  */
 import type { Direction } from './apparence.ts';
+import { lireRef, type Ref } from './ecriture.ts';
 import type { Quand } from './programme/types.ts';
 import { HEURES_CANONIALES } from './programme/heures.ts';
 import { vaut } from './programme/quand.ts';
@@ -52,11 +53,31 @@ export interface DonneesIllustrations {
 	pages: Record<string, string[] | Record<string, string[]>>;
 	/** Office → heure → sujets, à la manière des livres d'heures ; le Bréviaire romain n'y est pas : il suit le jour. */
 	heures: Record<'parvum' | 'sacre-coeur', Record<string, string[]>>;
+	lectures: {
+		/** Livre de la Bible → l'auteur sacré ou la figure du livre, par ordre de préférence. */
+		livres: Record<string, string[]>;
+		/** Passage (« Mt 2, 1-12 », numérotation de Crampon) → scène ; dans un chapitre, la principale est la première. */
+		episodes: Record<string, string[]>;
+		somme: { defaut: string[]; questions: Record<string, string[]> };
+		recueils: {
+			sujets: Record<string, string[]>;
+			/** Clé d'une entrée (expression régulière) → sujets ; `propres` : pour un seul recueil, regardées d'abord. */
+			cles: RegleDeCle[];
+			propres: Record<string, RegleDeCle[]>;
+			/** Fêtes à date fixe : MM-JJ → sujets. */
+			jours: Record<string, string[]>;
+		};
+		pages: Record<string, string[]>;
+	};
 	oeuvres: Oeuvre[];
 	/** Fonds d'or montrés seulement en direction grecque (selonDirection) : la direction latine les ignore. */
 	grecques: Oeuvre[];
 	/** Posé par selonDirection : pour chaque sujet, ses fonds d'or d'abord. */
 	orDAbord?: true;
+}
+interface RegleDeCle {
+	cle: string;
+	sujets: string[];
 }
 /** Ce qu'il faut savoir du jour. */
 export interface JourIllustre {
@@ -205,20 +226,85 @@ export type Breviaire = 'sacre-coeur' | 'romain' | 'parvum';
  * préférence aucune de celles des autres écrans. Toutes en hauteur : la page ne bouge pas quand on change d'heure.
  */
 export function oeuvreDeLHeure(d: DonneesIllustrations, breviaire: Breviaire, heure: string, j: JourIllustre): Oeuvre | null {
-	const duJour = oeuvresDuJour(d, j);
-	const convient = (o: Oeuvre) => o !== duJour[0] && o.l <= o.h * 1.15;
-	const ecrans = new Set(duJour.slice(0, RANGS.office));
-	if (breviaire !== 'romain') {
-		const possibles = aTourDeRole({ ...d, oeuvres: d.oeuvres.filter(convient) }, d.heures[breviaire][heure] ?? [], j.date);
-		return possibles.find((o) => !ecrans.has(o)) ?? possibles[0] ?? null;
-	}
-	const fete = aTourDeRole(d, sujetsDeLaFete(d, j) ?? [], j.date);
-	const mois = aTourDeRole(d, d.mois[Number(j.date.slice(5, 7))] ?? [], j.date);
-	const autres = [...duJour, ...mois];
-	const suite = [...new Set([...fete, ...autres.filter((o) => !ecrans.has(o)), ...autres])].filter(convient);
+	if (breviaire !== 'romain') return aPart(d, d.heures[breviaire][heure] ?? [], j);
+	const suite = autresDuJour(d, j);
 	const rang = Math.max(
 		0,
 		HEURES_CANONIALES.findIndex((h) => h.cle === heure)
 	);
 	return suite.length ? suite[rang % suite.length] : null;
+}
+
+/** En hauteur, et autre que celle d'Aujourd'hui. */
+const convient = (duJour: Oeuvre[]) => (o: Oeuvre) => o !== duJour[0] && o.l <= o.h * 1.15;
+
+/** L'œuvre du jour parmi celles de ces sujets : jamais celle d'Aujourd'hui, de préférence aucune de celles des autres écrans. */
+function aPart(d: DonneesIllustrations, sujets: string[], j: JourIllustre): Oeuvre | null {
+	const duJour = oeuvresDuJour(d, j);
+	const ecrans = new Set(duJour.slice(0, RANGS.office));
+	const possibles = aTourDeRole({ ...d, oeuvres: d.oeuvres.filter(convient(duJour)) }, sujets, j.date);
+	return possibles.find((o) => !ecrans.has(o)) ?? possibles[0] ?? null;
+}
+
+/** Les œuvres du jour que les écrans laissent : la fête ou le saint, puis le temps, le jour de la semaine et le mois. */
+function autresDuJour(d: DonneesIllustrations, j: JourIllustre): Oeuvre[] {
+	const duJour = oeuvresDuJour(d, j);
+	const ecrans = new Set(duJour.slice(0, RANGS.office));
+	const fete = aTourDeRole(d, sujetsDeLaFete(d, j) ?? [], j.date);
+	const autres = [...duJour, ...aTourDeRole(d, d.mois[Number(j.date.slice(5, 7))] ?? [], j.date)];
+	return [...new Set([...fete, ...autres.filter((o) => !ecrans.has(o)), ...autres])].filter(convient(duJour));
+}
+
+/** Les pages de Lecture sans sujet à elles, à la suite des heures du Bréviaire romain. */
+const PAGES_DU_JOUR = ['lecture', 'spirituel', 'recueil'];
+/**
+ * L'œuvre d'une page de Lecture. `sujets` : des listes par ordre de préférence, la première qui a une œuvre l'emporte ;
+ * aucune : une autre œuvre du jour. Jamais celle d'Aujourd'hui. `rang` : la place de la page dans son livre (question de
+ * la Somme, jour d'un mois), pour que deux pages voisines n'aient pas la même image.
+ */
+export function oeuvreDeLecture(
+	d: DonneesIllustrations,
+	sujets: string[][],
+	j: JourIllustre,
+	page = 'lecture',
+	rang?: number
+): Oeuvre | null {
+	for (const s of sujets) {
+		if (rang === undefined) {
+			const o = aPart(d, s, j);
+			if (o) return o;
+			continue;
+		}
+		const possibles = d.oeuvres.filter((o) => o.sujets.some((x) => s.includes(x))).filter(convient(oeuvresDuJour(d, j)));
+		if (possibles.length) return possibles[rang % possibles.length];
+	}
+	const suite = autresDuJour(d, j);
+	return suite.length ? suite[(HEURES_CANONIALES.length + Math.max(0, PAGES_DU_JOUR.indexOf(page))) % suite.length] : null;
+}
+
+/** Un passage de l'Écriture : la scène qu'il raconte quand elle est sûre, puis l'auteur sacré ou la figure du livre. */
+export function sujetsDuPassage(d: DonneesIllustrations, r: Ref): string[][] {
+	const scenes = Object.entries(d.lectures.episodes).filter(([ref]) => {
+		const e = lireRef(ref)!;
+		return e.livre === r.livre && e.chapitre === r.chapitre && (!r.de || (e.de! <= (r.a ?? r.de) && e.a! >= r.de));
+	});
+	return [...scenes.map(([, s]) => s), ...(d.lectures.livres[r.livre] ?? []).map((s) => [s])];
+}
+
+/** Une question de la Somme : son sujet s'il est clair, sinon saint Thomas. */
+export const sujetsDeLaSomme = (d: DonneesIllustrations, question: number): string[][] => [
+	d.lectures.somme.questions[question] ?? d.lectures.somme.defaut,
+	d.lectures.somme.defaut
+];
+
+/** Une entrée d'un recueil (« T:Quad6-5 », « D:12-26 », « O:Sancti/07-25 »…) : son jour ou son mystère, puis le livre. */
+export function sujetsDuRecueil(d: DonneesIllustrations, recueil: string, cle?: string | null): string[][] {
+	const r = d.lectures.recueils;
+	const c = cle ?? '';
+	const regle = [...(r.propres[recueil] ?? []), ...r.cles].find((x) => new RegExp(x.cle).test(c))?.sujets;
+	const jour = /^(?:D:|O:Sancti\/)(\d\d-\d\d)$/.exec(c)?.[1];
+	// après la Pentecôte, la dévotion du jour de la semaine, comme sur Aujourd'hui (le 4 janvier 1970 est un dimanche)
+	const n = /^T:Pent\d+-(\d)$/.exec(c)?.[1];
+	const semaine = n && premiere(d.semaine, { date: `1970-01-${String(4 + Number(n)).padStart(2, '0')}` });
+	return [regle ?? (jour && r.jours[jour]), semaine, r.sujets[recueil]].filter((x): x is string[] => !!x);
 }
