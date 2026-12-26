@@ -15,7 +15,7 @@ Bibliothèque (Prières) seulement : aucune ligne dans programme.json, aucune in
 Usage : python3 -I engine/recueils/alacoque1876/inserer.py"""
 import json, pathlib, sys
 
-MENTION = "adapté au masculin à la demande de l'utilisateur (22 déc. 2026)"
+MENTION = "adapté au masculin pour l’app"
 # (fichier, avant, après) : chaque « avant » doit se trouver dans le texte imprimé ; toutes ses occurrences changent.
 REGLES = [
 	('amende-honorable', 'je me vois convaincue de tant', 'je me vois convaincu de tant'),

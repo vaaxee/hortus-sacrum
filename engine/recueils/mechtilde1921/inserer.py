@@ -9,7 +9,7 @@ aucune indulgence comptée ici.
 Usage : python3 -I engine/recueils/mechtilde1921/inserer.py"""
 import json, pathlib, sys
 
-MENTION = "adapté au masculin à la demande de l'utilisateur (22 déc. 2026)"
+MENTION = "adapté au masculin pour l’app"
 REGLES = [
 	('dans-la-peine', 'votre servante, pour laquelle', 'votre serviteur, pour lequel'),
 ]

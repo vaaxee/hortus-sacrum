@@ -169,7 +169,7 @@ describe('journee()', () => {
 			const o = s[0].offrandes!;
 			expect(o.formules.map((f) => f.moment)).toEqual(["À l'aurore", 'À midi', 'Le soir']);
 			expect(o.formules).toHaveLength(l.heures!.length);
-			expect(o.source).toMatch(/composée à votre demande.*ce ne sont pas les paroles du livre/);
+			expect(o.source).toMatch(/composée pour l’app.*ce ne sont pas les paroles du livre/);
 			const psaume = corps('gueranger:laudate-dominum')!;
 			for (const f of o.formules) expect(psaume).not.toContain(f.texte);
 		}

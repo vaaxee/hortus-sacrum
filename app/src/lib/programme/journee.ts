@@ -375,7 +375,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 				const cas = programme.plan[cleDuPlan(p.id)]?.pourquoi ?? [];
 				phrase = pourquoiDu(cas, j, { rang: occurrenceDu(p, date)?.rang, dits: ditsPar.get(x) });
 			}
-			phrase ??= { texte: 'Cette pratique est à votre plan de l’année.', source: 'Votre programme' };
+			phrase ??= { texte: 'Cette pratique est au plan de l’année.', source: 'Programme de l’app' };
 		} else if (!livree) phrase = AJOUTEE;
 		else if (JSON.stringify(parId.get(x)?.quand) !== JSON.stringify(livree.quand)) phrase = JOURS_CHOISIS;
 		else phrase = pourquoiDu(livree.motif?.pourquoi ?? [], j, { quand: livree.quand, dits: ditsPar.get(x) });

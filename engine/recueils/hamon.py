@@ -435,7 +435,7 @@ def main(argv: list[str]) -> None:
         "titre": "Méditations à l’usage du clergé et des fidèles pour tous les jours de l’année",
         "auteur": "M. Hamon, curé de Saint-Sulpice",
         "editions": EDITIONS,
-        "provenance": "Google Livres (PDF fournis par l’utilisateur) ; texte reconnu par OCR, coquilles possibles",
+        "provenance": "Google Livres ; texte reconnu par OCR, coquilles possibles",
         "entrees": entrees,
     }
     dest = RACINE / "data" / "recueils" / "hamon.json"
