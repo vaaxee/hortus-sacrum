@@ -40,8 +40,8 @@ Une bonne part de ce qui reste est juste (latin rare, noms propres), une autre e
 
 ## Bilan
 
-14 402 décisions, une par ligne, dans `engine/recueils/relecture/gueranger/relecture_26dec/` (13 391 sur les lectures
-brutes, 1 011 sur les transcriptions propres), plus 218 titres de lectures.
+14 401 décisions, une par ligne, dans `engine/recueils/relecture/gueranger/relecture_26dec/` (13 391 sur les lectures
+brutes, 1 010 sur les transcriptions propres), plus 218 titres de lectures.
 
 | Type (lectures brutes) | Nombre |
 |---|---|
@@ -57,11 +57,11 @@ brutes, 1 011 sur les transcriptions propres), plus 218 titres de lectures.
 | « æ » et « œ » (« quse » : « quæ ») | 294 |
 | chiffres, capitales, chiffres romains, divers | 133 |
 
-Transcriptions propres : 1 011 corrections, dont 683 mots existants pris pour un autre et 98 vues sur l'image. La
+Transcriptions propres : 1 010 corrections, dont 683 mots existants pris pour un autre et 98 vues sur l'image. La
 Passion du Vendredi saint disait « là ensuite il dit au disciple » pour « Et ensuite » : cinq endroits, vus p. 569-570.
 
 **Texte retrouvé**, lu sur l'image : la page 531 du t. IX (saint Grégoire VII) et un passage p. 524 ; une hymne de sainte
-Agnès (t. III, p. 407-408) ; au t. XIV, les pages 266 à 270 (Notre-Dame des Sept Douleurs : Graduel, *Stabat*, Évangile),
+Agnès (t. III, p. 408) ; au t. XIV, les pages 266 à 270 (Notre-Dame des Sept Douleurs : Graduel, *Stabat*, Évangile),
 dont une bande manquait à notre scan ; des lignes sautées aux t. VIII, X, XI, XIV et XV.
 
 ## Pertes
@@ -77,9 +77,9 @@ tomber les strophes latines de la p. 407 : elles sont remises.
 | Échantillon | Vues | Fautives | Suite |
 |---|---|---|---|
 | Transcriptions propres (premier lot) | 88 | 0 | |
-| Classes à risque, t. III à XIII, premier tirage | 82 | 5 (6 %) | les 1 632 corrections de ces classes relues, une vingtaine refaites |
-| Après reprise, t. III à XIV | 130 | 3 (2 %) | familles cherchées partout, environ 35 refaites |
-| Deuxième tirage après reprise | 100 | 1 (1 %) | famille cherchée partout |
+| Classes à risque, t. III à XIII, premier tirage | environ 82 | 5 (6 %) | les 1 632 corrections de ces classes relues, une vingtaine refaites |
+| Après reprise, t. III à XIV | 130 tirées | environ 3 (2 %) | familles cherchées partout, environ 35 refaites |
+| Deuxième tirage après reprise | environ 100 | 1 (1 %) | famille cherchée partout |
 | T. I et XV, après leur relecture | 78 | 0 | |
 
 Estimation : autour de 1 % de corrections fautives, soit plusieurs dizaines encore présentes. Les tirages sont petits, et
