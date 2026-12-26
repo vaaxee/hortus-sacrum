@@ -21,7 +21,8 @@ test('3 décembre : saint François-Xavier sous le Martyrologe', async ({ page }
 	await expect(priere.locator('p').last()).toHaveText(
 		/^O Dieu qui avez voulu réunir à votre Église les peuples des Indes.*Ainsi soit-il\.$/
 	);
-	expect((await priere.innerText()).match(/Ainsi soit-il|Amen/g)).toHaveLength(1);
+	// texte visible, donc vide tant que le volet se déplie : attendre la fin de l'ouverture
+	await expect.poll(async () => (await priere.innerText()).match(/Ainsi soit-il|Amen/g)?.length).toBe(1);
 	await expect(saint).toContainText('traduction du P. Hugueny');
 	// le latin, une seule fois, à déplier
 	const latin = saint.locator('details.latin');
