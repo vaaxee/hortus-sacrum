@@ -233,7 +233,8 @@ Seule exception (25 décembre 2026) : les couronnes des quêtes achevées, où l
 en plein ; leurs couleurs restent dans `couronnes.css`.
 
 **La règle de la rubrique.** Le rouge de rubrique est réservé à ce que le livre imprimé mettrait en rouge : ℣, ℟,
-rubriques, lettrines, intitulés liturgiques, jeûne. L'accent interactif a sa propre variable.
+rubriques, lettrines, intitulés liturgiques, jeûne. L'accent interactif a sa propre variable. **En grec seulement**, le cinabre trace aussi les lignes de
+base qui portent les palmettes (tapis, pylè, onglet actif), comme dans les évangéliaires byzantins ; jamais un bouton ni un lien.
 
 **La règle de l'encre.** Jamais de noir pur : l'encre est un brun très sombre (latine) ou une encre d'outremer
 (grecque) ; la nuit, une encre d'ivoire.
@@ -245,6 +246,8 @@ rubriques, lettrines, intitulés liturgiques, jeûne. L'accent interactif a sa p
 **Label Font :** Manrope (interface), EB Garamond en petites capitales (étiquettes)
 **Accent :** Almendra (nom du mois du calendrier, marque « Hortus Sacrum » au bureau) ; IM Fell English (classe
 `imprime`, peu employée)
+**Titres de la grecque :** Caudex 400, droit, chasse 0,02 em, pour les titres de page et de section, la marque et la lettrine ; ℣ et ℟
+restent en EB Garamond. L'italique des titres, quand il en faut, est celui de Cormorant.
 
 **Character :** Un Garamond de livre de prières, servi en chiffres elzéviriens, avec un Cormorant aux capitales
 largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indications de mécanique (compteurs, aide).
@@ -320,6 +323,8 @@ des boutons, des cases et des puces, et une ombre très douce au-dessus de la ba
 - **Angles vifs** (0) pour tout : boutons, puces, cases, panneaux, cartouches, champs (filet en pied seulement).
 - **Plein cintre** pour l'arche de la fête et l'ouverture du mois (arc roman, 26 rem au plus) ; la niche de l'onglet
   actif reprend le même arc, une croisette d'or à la clef.
+- **Grecque : aucune courbe de structure.** Ni arche ni niche cintrée : des cadres carrés de fleurs (`border-image`), le portique en Π,
+  la case en losange. Voir `docs/conception/DESSIN_GREC_2026-12-25.md`.
 - **Ronds** : pastille liturgique (11 px, cerclée d'or), compteur n/N des dévotions (cercle d'or), icône du Profil.
 - **Losange d'or** (6 px) : marque de l'état choisi des bascules et des puces.
 - Ornements : fleuron (fleur de lys entre deux croisettes en latine), rinceau de vigne, grecque (méandre), mosaïque,
@@ -360,6 +365,9 @@ Un seul système, d'après les livres d'église.
   coins. Aujourd'hui, `couleur` donne le fond du jour, et l'œuvre (`Illustration pleine`) emplit le haut bord à bord, sans clef ni
   laurier ; une œuvre marquée `niche` garde sa petite niche. Le blanc a toujours le double filet d'or et les coins. Contrastes et
   valeurs : `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`.
+- **Tapis et pylè (grecque, `grecque.css`)** : le même `Arche.svelte` devient un tapis de fleurs carré autour de l'œuvre, dont le fond
+  porte la couleur du jour ; titre à même la page (cinabre en 1re classe), losange de la couleur devant le rang. En tête des autres
+  pages (`.tete-page`, `.portique`), un portique en Π tient lieu de fleuron.
 - **Cartes de communion** : sous l'arche, côte à côte, une vignette en plein cintre (48 × 62 px) et le nom en petites capitales.
 - **Carte de couronne** (`CarteCouronne.svelte`) : carte enluminée à quatre coins, couronne dessinée, verset latin et
   français en exergue, promesse sourcée.
@@ -384,7 +392,8 @@ Un seul système, d'après les livres d'église.
 ### La case de la liste du jour (signature)
 
 Case carrée à double filet (`Case.svelte`), cadre de l'accent ; cochée, elle se remplit de vert et un **brin** s'y
-dessine trait après trait, jamais une coche ordinaire.
+dessine trait après trait, jamais une coche ordinaire. En grec : un losange, où s'ouvre une fleur à quatre pétales ; la zone de toucher
+reste d'au moins 44 px.
 
 ### L'écran d'accueil (signature)
 
@@ -412,7 +421,8 @@ symboles chrétiens (le Profil est une fleur de lys).
 
 - **Do** passer par les variables `--hs-*` : une couleur écrite en dur ne suit ni la nuit ni l'autre direction.
 - **Do** dessiner chaque ornement dans les deux directions (`da-latine` / `da-grecque`) quand il est propre à l'une.
-- **Do** garder l'or au trait (hors couronnes des quêtes) et les angles vifs ; l'arche est la seule courbe de structure.
+- **Do** garder l'or au trait (hors couronnes des quêtes) et les angles vifs ; en latine, l'arche est la seule courbe de structure ;
+  en grecque, il n'y en a aucune.
 - **Do** composer le texte liturgique au fer à gauche dès qu'il porte ℣/℟ ou des retours de ligne.
 - **Do** passer par `Illustration.svelte` pour toute œuvre ancienne : une par page en tête, créditée, en couleur (ni gravure, ni
   image en deux tons) ; seules exceptions, demandées par l'utilisateur : les vignettes des deux cartes de communion.

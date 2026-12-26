@@ -2,7 +2,7 @@ Polices d'Hortus Sacrum
 =======================
 
 Toutes sont sous licence SIL Open Font License 1.1 (texte complet plus bas). Fichiers tirés de Google Fonts, passés au
-format WOFF2. EB Garamond, Cormorant Garamond, Manrope et les croix de Noto sont réduits aux signes latins, grecs et
+format WOFF2. EB Garamond, Cormorant Garamond, Manrope, Caudex et les croix de Noto sont réduits aux signes latins, grecs et
 liturgiques ; Almendra et IM Fell English, dont le nom est réservé, sont livrées avec tous leurs signes.
 
 - EB Garamond
@@ -15,6 +15,8 @@ liturgiques ; Almendra et IM Fell English, dont le nom est réservé, sont livr�
   Copyright (c) 2011-2012, Ana Sanfelippo (anasanfe@gmail.com), with Reserved Font Name 'Almendra'
 - IM Fell English
   Copyright (c) 2007 Igino Marini (www.iginomarini.com), with Reserved Font Name "IM FELL English Roman" and "IM FELL English Italic"
+- Caudex (titres de la direction grecque)
+  Copyright (c) 2011 Hjort Nidudsson (nidud@users.sourceforge.net)
 - Noto Sans Symbols, Noto Sans Symbols 2 (croix ✠ ☩ ✙)
   Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols)
 

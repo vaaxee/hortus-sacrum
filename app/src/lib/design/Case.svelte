@@ -4,12 +4,16 @@
 	/**
 	 * Case carrée à double filet (trait de couleur, puis filet d'or en retrait). Cochée, elle se remplit
 	 * de vert et un petit brin s'y dessine (jamais une coche ordinaire).
+	 * En grec, c'est un losange où s'ouvre une fleur (grecque.css).
 	 */
 	let { cochee = $bindable(false), libelle }: { cochee: boolean; libelle: string } = $props();
 </script>
 
 <button class="case brut" class:cochee role="checkbox" aria-checked={cochee} aria-label={libelle} onclick={() => (cochee = !cochee)}>
-	{#if cochee}<Ornement nom="brin" taille={20} />{/if}
+	{#if cochee}
+		<span class="da-grecque"><Ornement nom="petales" taille={20} /></span>
+		<span class="da-latine"><Ornement nom="brin" taille={20} /></span>
+	{/if}
 </button>
 
 <style>
@@ -53,6 +57,9 @@
 		outline: 2px solid var(--hs-or-texte);
 		outline-offset: 3px;
 	}
+	.case span {
+		display: grid;
+	}
 	.case.cochee {
 		border-color: var(--hs-vert);
 		background: var(--hs-vert);
@@ -83,6 +90,9 @@
 	}
 	.case :global(.trace:nth-child(3)) {
 		animation-delay: 160ms;
+	}
+	.case :global(.trace:nth-child(4)) {
+		animation-delay: 240ms;
 	}
 	@keyframes tracer {
 		to {
