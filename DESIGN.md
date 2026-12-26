@@ -296,9 +296,11 @@ jamais justifié. Au téléphone, aucun texte ne l'est : une ligne de 35 à 45 s
   fait à l'affichage (`lib/regard.ts`) ; s'il n'est pas sûr, le latin entier, puis le français.
 - Une colonne au téléphone, en fenêtre basse, en mode église et à l'impression. De 1000 à 1439 px, la colonne des rubriques se
   réduit à 100 px (icône et nom).
-- **Année du calendrier** : en page large, une frise (un mois par ligne). Sous 700 px, un bloc par mois, en semaines de
-  sept cases d'au moins 44 px : quantième, nom de la couleur du jour sur un fond de cette couleur (la couleur ne parle
-  jamais seule), 1re classe cerclée d'or, aujourd'hui cerné de rubrique ; les dévotions du mois sont écrites dessous.
+- **Année du calendrier** (jusqu'à 72 rem de large) : en tête, un cadre dit où l'on en est ; puis les mois en miniature, soulignés
+  de leurs temps. En page large, un mois par ligne : bande des temps, nommée, jours, fêtes par rang, une ligne par dévotion.
+  Sous 900 px, un bloc par mois, en semaines de sept cases d'au moins 44 px. Le fond des cases est la couleur du temps (blanc : or
+  pâle) ou, au choix, celle du jour ; la couleur ne parle jamais seule (temps nommé, couleur du jour écrite ou dite). Quatre
+  signes au plus : aujourd'hui plein de rubrique, 1re classe cerclée d'or, anneau du jeûne, ✦ des dates personnelles.
 - **Rythme** : espacements en base 8 (4 à 112 px) ; listes réglées à lignes de 56 px au moins, séparées d'un cheveu.
 - **Impression** : sans navigation ni grain, encre sur blanc.
 

@@ -4,7 +4,19 @@
 	import { afterNavigate, goto, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { datesPerso, ecart, moisCivils, plusJours, series, superpositions, temps, type Serie } from '#lib/annee.ts';
+	import {
+		datesPerso,
+		ecart,
+		estJeune,
+		fetesParRang,
+		moisCivils,
+		nomCourt,
+		plusJours,
+		series,
+		superpositions,
+		temps,
+		type GrandeFete
+	} from '#lib/annee.ts';
 	import { anneeLiturgique, MOIS_DEVOTION, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
@@ -14,13 +26,14 @@
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/**
-	 * Vue d'ensemble de l'année liturgique : frise des mois, ou roue de l'année. Toucher un jour l'ouvre.
-	 * Au téléphone (moins de 700 px), la même grille se range en semaines de sept jours : chaque case y porte la
-	 * couleur du jour et son nom, et les dévotions du mois sont écrites au lieu d'être tracées.
+	 * Vue d'ensemble de l'année liturgique : mois par mois, ou roue de l'année. Toucher un jour l'ouvre.
+	 * En tête, où l'on en est ; puis les mois, dont chaque case porte la couleur de son temps liturgique (ou, au choix, celle
+	 * du jour). Les grandes fêtes sont nommées sous le mois, par rang. En page large, un mois tient sur une ligne et chaque
+	 * dévotion a la sienne, nommée ; sous 900 px, le mois se range en semaines et les dévotions s'y déplient.
 	 */
 	const aujourdhui = $derived(jourCourant.date);
 	const an = $derived(Number(page.url.searchParams.get('a') ?? debutAnnee(aujourdhui).getFullYear()));
-	let jours = $state<Jour[]>([]);
+	let jours = $state.raw<Jour[]>([]);
 	let charge = $state(false);
 	$effect(() => {
 		const a = an;
@@ -44,7 +57,11 @@
 	const couloirs = $derived(Math.max(0, ...lesSeries.map((s) => s.couloir + 1)));
 	const doubles = $derived(superpositions(lesSeries));
 	const dates = $derived(debut ? datesPerso(fetes, debut, fin) : []);
+	/** La plage d'un temps blanc est teintée d'or pâle : blanche sur la page, elle passerait pour vide. */
+	const champ = (couleur = 'vert') =>
+		couleur === 'blanc' ? 'color-mix(in srgb, var(--hs-lit-or) 60%, var(--hs-lit-blanc))' : `var(--hs-lit-${couleur})`;
 	const parDate = $derived(new Map(jours.map((j) => [j.date, j])));
+	const ceJour = $derived(parDate.get(aujourdhui));
 	const grandes = $derived(new Set(jours.filter((j) => j.rang === '1re cl.' || j.rang === 'dim. 1re cl.').map((j) => j.date)));
 	const tempsDu = (d: string) => segments.find((s) => s.debut <= d && s.fin >= d);
 
@@ -99,7 +116,52 @@
 			/* rien */
 		}
 	}
-	const etroit = new MediaQuery('max-width: 699px');
+	const etroit = new MediaQuery('max-width: 899px');
+
+	// ---- couleur des cases : celle du temps liturgique (l'année se lit par grandes plages), ou celle de chaque jour
+	let couleurDuJour = $state(false);
+	try {
+		couleurDuJour = localStorage.getItem('annee-couleur') === 'jour';
+	} catch {
+		/* rien */
+	}
+	function colorer(v: boolean) {
+		couleurDuJour = v;
+		try {
+			localStorage.setItem('annee-couleur', v ? 'jour' : 'temps');
+		} catch {
+			/* rien */
+		}
+	}
+
+	// ---- où l'on en est
+	const tempsActuel = $derived(ceJour ? tempsDu(aujourdhui) : undefined);
+	const prochaine = $derived(ceJour ? jours.find((j) => j.date > aujourdhui && j.rang === '1re cl.') : undefined);
+	const dans = (d: string) => {
+		const n = ecart(aujourdhui, d);
+		return n === 1 ? 'demain' : `dans ${n} jours`;
+	};
+	const dateLongue = (d: string) =>
+		new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+	async function allerAAujourdhui() {
+		if (vue !== 'frise') choisir('frise');
+		await allerAuMois(cleMois(aujourdhui));
+		document.getElementById(`j-${aujourdhui}`)?.focus({ preventScroll: true });
+	}
+
+	// ---- clavier : un seul arrêt de tabulation par mois, les flèches vont d'un jour ou d'une semaine à l'autre
+	let arret = $state<string | null>(null);
+	const arretDuMois = (m: { debut: string; fin: string }) => [arret, aujourdhui].find((d) => d && d >= m.debut && d <= m.fin) ?? m.debut;
+	function fleches(ev: KeyboardEvent) {
+		const pas = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[ev.key];
+		const d = (ev.target as HTMLElement).id.match(/^j-(.+)$/)?.[1];
+		if (!pas || !d || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+		const v = plusJours(d, pas);
+		if (!parDate.has(v)) return;
+		ev.preventDefault();
+		arret = v;
+		document.getElementById(`j-${v}`)?.focus();
+	}
 
 	// ---- retour au même mois : le mois du jour ouvert reste dans l'adresse, et la page y revient une fois chargée
 	const cleMois = (d: string) => d.slice(0, 7);
@@ -146,19 +208,34 @@
 			}))
 			.filter((x) => x.ds.length);
 
-	// ---- frise : une ligne par mois, une colonne par jour
-	const morceaux = (s: Serie, m: { debut: string; fin: string }) => {
-		const a = s.debut > m.debut ? s.debut : m.debut,
-			b = s.fin < m.fin ? s.fin : m.fin;
-		return a <= b
-			? {
-					a: Number(a.slice(8)),
-					b: Number(b.slice(8)),
-					premier: a === s.debut,
-					points: s.dates.length < ecart(s.debut, s.fin) + 1 ? s.dates.filter((d) => d >= a && d <= b).map((d) => Number(d.slice(8))) : []
-				}
-			: null;
-	};
+	// ---- le mois : ses temps, ses fêtes par rang, et en page large une ligne par dévotion
+	const quantieme = (d: string) => Number(d.slice(8));
+	const tempsDuMois = (m: { debut: string; fin: string }) =>
+		segments
+			.filter((s) => s.debut <= m.fin && s.fin >= m.debut)
+			.map((s) => ({ s, a: s.debut > m.debut ? s.debut : m.debut, b: s.fin < m.fin ? s.fin : m.fin }));
+	/** Suites de jours voisins : une neuvaine fait une barre, des samedis font des points. */
+	function suites(ds: string[]): [number, number][] {
+		const out: [number, number][] = [];
+		for (const n of ds.map(quantieme)) {
+			const der = out[out.length - 1];
+			if (der && n === der[1] + 1) der[1] = n;
+			else out.push([n, n]);
+		}
+		return out;
+	}
+	const joursDe = (f: GrandeFete) =>
+		f.debut === f.fin
+			? `${quantieme(f.debut)}`
+			: `${quantieme(f.debut)}${f.debut.slice(5, 7) === f.fin.slice(5, 7) ? '' : ` ${moisCourt(f.debut)}`} – ${quantieme(f.fin)}`;
+	const libelle = (j: Jour, perso: string[]) =>
+		[
+			`${dateCourte(j.date)} : ${j.office}`,
+			j.couleur,
+			...(grandes.has(j.date) ? ['1re classe'] : []),
+			...(j.jeune_abstinence ? [j.jeune_abstinence.libelle.toLowerCase()] : []),
+			...perso
+		].join(', ');
 	const joursDuMois = (m: { an: number; mois: number }) => new Date(m.an, m.mois, 0).getDate();
 
 	// ---- roue : l'année en cercle, à partir du premier dimanche de l'Avent, en haut
@@ -178,7 +255,7 @@
 		const r = svg.getBoundingClientRect();
 		const x = ((ev.clientX - r.left) / r.width) * 420 - 210,
 			y = ((ev.clientY - r.top) / r.height) * 420 - 210;
-		if (Math.hypot(x, y) < 60) return;
+		if (Math.hypot(x, y) < 66) return;
 		let a = Math.atan2(y, x) + Math.PI / 2;
 		if (a < 0) a += 2 * Math.PI;
 		const d = plusJours(debut, Math.min(N - 1, Math.floor((a / (2 * Math.PI)) * N)));
@@ -201,109 +278,198 @@
 	</div>
 
 	<div class="tete-page">
-		<p class="etiquette">Annus Domini</p>
+		<p class="etiquette">Année liturgique</p>
 		<h1 class="chiffres-alignes">
 			<a class="pas" href="/calendrier/annee?a={an - 1}" aria-label="Année précédente"><Icone nom="retour" taille={18} /></a>
 			{an}-{an + 1}
 			<a class="pas" href="/calendrier/annee?a={an + 1}" aria-label="Année suivante"><Icone nom="chevron" taille={18} /></a>
 		</h1>
-		{#if debut}<p class="petit">Du premier dimanche de l’Avent ({dateCourte(debut)}) au {dateCourte(fin)} {fin.slice(0, 4)}.</p>{/if}
-		<div class="choix" role="group" aria-label="Forme">
-			<button aria-pressed={vue === 'frise'} onclick={() => choisir('frise')}>{etroit.current ? 'Mois par mois' : 'Frise'}</button>
-			<button aria-pressed={vue === 'roue'} onclick={() => choisir('roue')}>Roue</button>
-		</div>
+		{#if debut}<p class="petit">
+				Du premier dimanche de l’Avent ({dateCourte(debut)}
+				{debut.slice(0, 4)}) au {dateCourte(fin)}
+				{fin.slice(0, 4)}.
+			</p>{/if}
 	</div>
 
 	{#if charge && !jours.length}
 		<p class="centre">Le calendrier de cette année n’est pas encore généré. <a href="/calendrier/annee">Revenir à l’année en cours</a></p>
 	{:else if jours.length}
+		{#if ceJour}
+			<section class="ici" aria-label="Aujourd’hui">
+				<p class="ici-date">Aujourd’hui, {dateLongue(aujourdhui).replace(/ \d{4}$/, '')}</p>
+				<p class="ici-office"><a href="/?date={aujourdhui}" onclick={() => retenir(aujourdhui)}>{ceJour.office}</a></p>
+				<p class="ici-temps">
+					{#if tempsActuel}<span class="carre" style="--c: {champ(tempsActuel.couleur)}" aria-hidden="true"
+						></span>{tempsActuel.titre}{tempsActuel.fin === aujourdhui
+							? ', dernier jour'
+							: `, jusqu’au ${dateCourte(tempsActuel.fin)}`}.{/if}
+					{#if prochaine}<br />Prochaine fête de 1re classe : {prochaine.office}, {dans(prochaine.date)}.{/if}
+				</p>
+				<button onclick={allerAAujourdhui}>Voir ce jour dans l’année</button>
+			</section>
+		{:else}
+			<p class="centre"><a class="bouton" href="/calendrier/annee">Revenir à l’année en cours</a></p>
+		{/if}
+
+		<div class="choix" role="group" aria-label="Forme">
+			<button aria-pressed={vue === 'frise'} onclick={() => choisir('frise')}>Mois par mois</button>
+			<button aria-pressed={vue === 'roue'} onclick={() => choisir('roue')}>Roue</button>
+		</div>
+
 		{#if vue === 'frise'}
 			<nav class="sauts" aria-label="Aller à un mois">
-				{#each mois as m (m.debut)}
+				{#each mois as m, i (m.debut)}
+					{#if m.an !== mois[i - 1]?.an}<span class="annee-civile chiffres-alignes">{m.an}</span>{/if}
 					<a
 						href="#m-{cleMois(m.debut)}"
 						aria-label="{NOMS_MOIS[m.mois]} {m.an}"
-						aria-current={cleMois(aujourdhui) === cleMois(m.debut) ? 'date' : undefined}>{moisCourt(m.debut)}</a
+						aria-current={cleMois(aujourdhui) === cleMois(m.debut) ? 'date' : undefined}
+						>{moisCourt(m.debut)}
+						<span class="ruban" aria-hidden="true"
+							>{#each tempsDuMois(m) as { s, a, b } (s.debut)}<i style="--c: {champ(s.couleur)}; flex-grow: {ecart(a, b) + 1}"
+								></i>{/each}</span
+						></a
 					>
 				{/each}
 			</nav>
-			<ul class="cle" aria-label="Signes">
-				<li><span class="signe grande" aria-hidden="true"></span>1re classe</li>
-				{#if aujIdx >= 0}<li><span class="signe auj" aria-hidden="true"></span>aujourd’hui</li>{/if}
-				{#if dates.length}<li><span class="or" aria-hidden="true">✦</span> mes dates</li>{/if}
-			</ul>
-			<div class="frise">
+			{#snippet lesTemps()}
+				<ul>
+					{#each segments as s (s.debut)}
+						<li aria-current={s === tempsActuel ? 'date' : undefined}>
+							<a href="#m-{cleMois(s.debut)}"
+								><span class="carre" style="--c: {champ(s.couleur)}" aria-hidden="true"></span><span
+									>{s.titre}
+									<span class="petit">{dateCourte(s.debut)} – {dateCourte(s.fin)}{s === tempsActuel ? ', en ce moment' : ''}</span></span
+								></a
+							>
+						</li>
+					{/each}
+				</ul>
+			{/snippet}
+			{#if etroit.current}
+				<details class="les-temps">
+					<summary>Les temps liturgiques et leurs dates</summary>
+					{@render lesTemps()}
+				</details>
+			{:else}
+				<section class="les-temps" aria-label="Les temps liturgiques et leurs dates">{@render lesTemps()}</section>
+			{/if}
+
+			<div class="lire">
+				<div class="choix" role="group" aria-label="Couleur des cases">
+					<span class="petit">Couleur des cases :</span>
+					<button aria-pressed={!couleurDuJour} onclick={() => colorer(false)}>temps</button>
+					<button aria-pressed={couleurDuJour} onclick={() => colorer(true)}>jour</button>
+				</div>
+				<ul class="cle" aria-label="Signes">
+					{#if ceJour}<li><span class="signe auj" aria-hidden="true"></span>aujourd’hui</li>{/if}
+					<li><span class="signe grande" aria-hidden="true"></span>1re classe</li>
+					<li><span class="signe"><span class="jeune" aria-hidden="true"></span></span>jeûne</li>
+					{#if dates.length}<li><span class="or" aria-hidden="true">✦</span> mes dates</li>{/if}
+					{#if couleurDuJour}
+						{#each ['blanc', 'rouge', 'vert', 'violet', 'rose', 'noir'] as c (c)}
+							<li><span class="carre" style="--c: var(--hs-lit-{c})" aria-hidden="true"></span>{c}</li>
+						{/each}
+					{/if}
+				</ul>
+				<p class="petit">Abstinence les vendredis, sauf fête de précepte.</p>
+			</div>
+
+			<!-- svelte-ignore a11y_no_static_element_interactions -->
+			<div class="frise" class:couleur-du-jour={couleurDuJour} onkeydown={fleches}>
 				{#each mois as m (m.debut)}
 					{@const n = joursDuMois(m)}
-					{@const debuts = segments.filter((s) => s.debut >= m.debut && s.debut <= m.fin)}
-					<section class="mois" id="m-{cleMois(m.debut)}">
-						<h2><span class="pc">{NOMS_MOIS[m.mois]}</span> <span class="devotion">{MOIS_DEVOTION[m.mois]?.nom}</span></h2>
+					{@const fetesDuMois = fetesParRang(jours.filter((j) => j.date >= m.debut && j.date <= m.fin))}
+					{@const devotions = devotionsDu(m)}
+					<section class="mois" id="m-{cleMois(m.debut)}" style="--n: {n}">
+						<h2>
+							<span class="nom">{NOMS_MOIS[m.mois]} <span class="chiffres-alignes">{m.an}</span></span>
+							<span class="devotion">{MOIS_DEVOTION[m.mois]?.nom}</span>
+						</h2>
+						<ul class="bande">
+							{#each tempsDuMois(m) as { s, a, b } (s.debut)}
+								<li style="--c: {champ(s.couleur)}; grid-column: {quantieme(a)} / {quantieme(b) + 1}" title={s.titre}>
+									{nomCourt(s.titre)}{#if a === s.debut && a !== m.debut}<span class="borne">&nbsp;dès le {quantieme(a)}</span
+										>{:else if b === s.fin && b !== m.fin}<span class="borne">&nbsp;jusqu’au {quantieme(b)}</span>{/if}
+								</li>
+							{/each}
+						</ul>
 						<div class="semaine" aria-hidden="true">
 							{#each ['D', 'L', 'M', 'M', 'J', 'V', 'S'] as x, i (i)}<span>{x}</span>{/each}
 						</div>
-						<div class="grille" style="--n: {n}">
+						<div class="grille" role="group" aria-label="Jours de {NOMS_MOIS[m.mois].toLowerCase()} {m.an}">
 							{#each Array(n) as _, k (k)}
-								{@const d = `${m.an}-${String(m.mois).padStart(2, '0')}-${String(k + 1).padStart(2, '0')}`}
-								{@const t = tempsDu(d)}
+								{@const d = `${cleMois(m.debut)}-${String(k + 1).padStart(2, '0')}`}
 								{@const j = parDate.get(d)}
 								{#if j}
+									{@const perso = dates.filter((x) => x.date === d).map((x) => x.titre)}
 									<a
 										class="jour"
+										id="j-{d}"
 										href="/?date={d}"
-										style="--temps: var(--hs-lit-{t?.couleur ?? 'vert'}); --teinte: {teinte(j)}; --col: {jourSemaine(d) + 1}"
+										tabindex={arretDuMois(m) === d ? 0 : -1}
+										style="--c: {couleurDuJour ? teinte(j) : champ(tempsDu(d)?.couleur)}; --col: {jourSemaine(d) + 1}; --premier: {k + 1}"
 										onclick={() => retenir(d)}
 										aria-current={d === aujourdhui ? 'date' : undefined}
 										class:dim={jourSemaine(d) === 0}
 										class:grande={grandes.has(d)}
 										class:auj={d === aujourdhui}
-										class:double={doubles.has(d)}
 										title="{dateCourte(d)} — {j.office}"
-										aria-label="{dateCourte(d)} : {j.office}, {j.couleur}"
+										aria-label={libelle(j, perso)}
 									>
 										<span>{k + 1}</span>
-										<span class="couleur">{j.couleur}</span>
-										{#if dates.some((x) => x.date === d)}<i class="perso" aria-hidden="true">✦</i>{/if}
+										{#if couleurDuJour}<span class="couleur">{j.couleur}</span>{/if}
+										{#if estJeune(j)}<i class="jeune" aria-hidden="true"></i>{/if}
+										{#if perso.length}<i class="perso" aria-hidden="true">✦</i>{/if}
 									</a>
-								{:else}
-									<span class="jour hors" aria-hidden="true"></span>
 								{/if}
 							{/each}
 						</div>
-						{#if couloirs}
-							<div class="couloirs" style="--n: {n}; --k: {couloirs}">
-								{#each lesSeries as s (s.pratique + s.debut)}
-									{@const x = morceaux(s, m)}
-									{#if x}
-										{#if x.points.length}
-											<span class="fil" style="grid-column: {x.a} / {x.b + 1}; grid-row: {s.couloir + 1}; --c: {couleurs.get(s.pratique)}"
-											></span>
-											{#each x.points as p (p)}<span
-													class="point"
-													style="grid-column: {p}; grid-row: {s.couloir + 1}; --c: {couleurs.get(s.pratique)}"
-												></span>{/each}
-										{:else}
-											<span
-												class="barre"
-												class:debut={x.premier}
-												style="grid-column: {x.a} / {x.b + 1}; grid-row: {s.couloir + 1}; --c: {couleurs.get(s.pratique)}"
-												title={s.titre}
-											></span>
-										{/if}
-									{/if}
-								{/each}
-							</div>
-						{/if}
-						{#if debuts.length || devotionsDu(m).length}
-							<ul class="ecrit">
-								{#each debuts as s (s.debut)}<li>Dès le {Number(s.debut.slice(8))} : {s.titre}</li>{/each}
-								{#each devotionsDu(m) as { s, ds } (s.pratique)}
-									<li>{s.titre}, {joursEcrits(ds)}</li>
+						<div class="fetes">
+							{#if fetesDuMois.premiere.length}
+								<ul class="premiere" aria-label="Fêtes de 1re classe">
+									{#each fetesDuMois.premiere as f (f.debut)}
+										<li>
+											<a href="/?date={f.debut}" onclick={() => retenir(f.debut)}
+												><span class="q chiffres-alignes">{joursDe(f)}</span> <span>{f.titre}</span></a
+											>
+										</li>
+									{/each}
+								</ul>
+							{/if}
+							{#if fetesDuMois.deuxieme.length}
+								<p class="deuxieme">
+									<span class="pc">2e classe</span>
+									{#each fetesDuMois.deuxieme as f, i (f.debut)}{i ? ' · ' : ''}<a href="/?date={f.debut}" onclick={() => retenir(f.debut)}
+											>{quantieme(f.debut)}&nbsp;{f.titre}</a
+										>{/each}
+								</p>
+							{/if}
+							{#each dates.filter((x) => x.date >= m.debut && x.date <= m.fin) as x (x.id + x.date)}
+								<p class="date-perso"><span class="or" aria-hidden="true">✦</span> {quantieme(x.date)} {x.titre}</p>
+							{/each}
+						</div>
+						{#if devotions.length && etroit.current}
+							<details class="devotions">
+								<summary>Mes dévotions du mois ({devotions.length})</summary>
+								<ul>
+									{#each devotions as { s, ds } (s.pratique)}<li>{s.titre}, {joursEcrits(ds)}</li>{/each}
+								</ul>
+							</details>
+						{:else if devotions.length}
+							<ul class="pistes" aria-label="Mes dévotions du mois">
+								{#each devotions as { s, ds } (s.pratique)}
+									<li>
+										<a href="/devotions/{encodeURIComponent(s.pratique)}" title={s.titre} aria-label="{s.titre}, {joursEcrits(ds)}"
+											><span>{s.titre}</span></a
+										>
+										<span class="piste" aria-hidden="true"
+											>{#each suites(ds) as [a, b] (a)}<i class:point={a === b} style="grid-column: {a} / {b + 1}"></i>{/each}</span
+										>
+									</li>
 								{/each}
 							</ul>
 						{/if}
-						{#each dates.filter((x) => x.date >= m.debut && x.date <= m.fin) as x (x.id + x.date)}
-							<p class="date-perso"><span class="or">✦</span> {Number(x.date.slice(8))} : {x.titre}</p>
-						{/each}
 					</section>
 				{/each}
 			</div>
@@ -320,14 +486,13 @@
 								x={190 * Math.cos(mid)}
 								y={190 * Math.sin(mid)}
 								class="nom-mois"
-								transform="rotate({(mid * 180) / Math.PI + 90} {190 * Math.cos(mid)} {190 * Math.sin(mid)})"
-								>{NOMS_MOIS[m.mois].slice(0, 4)}</text
+								transform="rotate({(mid * 180) / Math.PI + 90} {190 * Math.cos(mid)} {190 * Math.sin(mid)})">{moisCourt(m.debut)}</text
 							>
 						{/if}
 					{/each}
 					<!-- temps liturgiques -->
 					{#each segments as s (s.debut)}
-						<path d={arc(162, 182, idx(s.debut), idx(s.fin) + 1)} style="fill: var(--hs-lit-{s.couleur})" class="temps"
+						<path d={arc(162, 182, idx(s.debut), idx(s.fin) + 1)} style="fill: {champ(s.couleur)}" class="temps"
 							><title>{s.titre}</title></path
 						>
 					{/each}
@@ -367,10 +532,10 @@
 						<line x1="0" y1="0" x2={200 * Math.cos(angle(aujIdx + 0.5))} y2={200 * Math.sin(angle(aujIdx + 0.5))} class="aiguille" />
 						<circle cx="0" cy="0" r="3" class="moyeu" />
 					{/if}
-					<circle r="58" class="centre-roue" />
+					<circle r="66" class="centre-roue" />
 					<text y="-14" class="centre-titre">Annus Domini</text>
 					<text y="8" class="centre-an">{an}-{an + 1}</text>
-					{#if aujIdx >= 0}<text y="26" class="centre-temps">{tempsDu(aujourdhui)?.titre.replace('Temps ', '')}</text>{/if}
+					{#if aujIdx >= 0}<text y="26" class="centre-temps">{nomCourt(tempsDu(aujourdhui)?.titre ?? '').replace('Temps ', '')}</text>{/if}
 				</svg>
 				<figcaption class="petit">
 					Le premier dimanche de l’Avent est en haut ; l’année tourne dans le sens des aiguilles d’une montre. {etroit.current
@@ -382,42 +547,42 @@
 
 		<section class="legende">
 			<Ornement nom="fleuron" />
-			<h2 class="pc">Légende</h2>
-			<ul class="temps-liste">
-				{#each segments as s (s.debut)}<li>
-						<span class="pastille" style="--c: var(--hs-lit-{s.couleur})"></span>{s.titre}
-						<span class="petit">({dateCourte(s.debut)} – {dateCourte(s.fin)})</span>
-					</li>{/each}
-			</ul>
-			{#if legende.length}
-				<h3 class="pc">Mes dévotions</h3>
-				<ul>
-					{#each legende as s (s.pratique)}
-						<li>
-							<span class="pastille" style="--c: {couleurs.get(s.pratique)}"></span><a href="/devotions/{encodeURIComponent(s.pratique)}"
-								>{s.titre}</a
-							>
-							<span class="petit"
-								>— {lesSeries
-									.filter((x) => x.pratique === s.pratique)
-									.map((x) => (x.debut === x.fin ? dateCourte(x.debut) : `${dateCourte(x.debut)} – ${dateCourte(x.fin)}`))
-									.join(' ; ')}</span
-							>
-						</li>
-					{/each}
+			<h2 class="pc">{vue === 'roue' ? 'Légende' : 'Toute l’année'}</h2>
+			{#if vue === 'roue'}
+				<ul class="temps-liste">
+					{#each segments as s (s.debut)}<li>
+							<span class="carre" style="--c: {champ(s.couleur)}"></span>{s.titre}
+							<span class="petit">({dateCourte(s.debut)} – {dateCourte(s.fin)})</span>
+						</li>{/each}
 				</ul>
+			{/if}
+			{#if legende.length}
+				<details class="conflits" open={vue === 'roue'}>
+					<summary><span class="pc">Mes dévotions, d’un bout à l’autre</span> <span class="petit">({legende.length})</span></summary>
+					<ul>
+						{#each legende as s (s.pratique)}
+							<li>
+								{#if vue === 'roue'}<span class="pastille" style="--c: {couleurs.get(s.pratique)}"></span>{/if}<a
+									href="/devotions/{encodeURIComponent(s.pratique)}">{s.titre}</a
+								>
+								<span class="petit"
+									>— {lesSeries
+										.filter((x) => x.pratique === s.pratique)
+										.map((x) => (x.debut === x.fin ? dateCourte(x.debut) : `${dateCourte(x.debut)} – ${dateCourte(x.fin)}`))
+										.join(' ; ')}</span
+								>
+							</li>
+						{/each}
+					</ul>
+				</details>
 			{:else}
-				<p class="petit">
-					Aucune dévotion à jours comptés cette année (neuvaine, trentain, 33 jours…) : elles apparaîtront ici, sur leurs couloirs.
-				</p>
+				<p class="petit">Aucune dévotion à jours comptés cette année (neuvaine, trentain, 33 jours…) : elles apparaîtront ici.</p>
 			{/if}
 			{#if conflits.length}
 				<details class="conflits">
 					<summary
 						><span class="pc rub">Superpositions</span>
-						<span class="petit"
-							>({doubles.size} jour{doubles.size > 1 ? 's' : ''}{etroit.current ? '' : ', soulignés en rouge sur la frise'})</span
-						></summary
+						<span class="petit">({doubles.size} jour{doubles.size > 1 ? 's' : ''} où deux dévotions se croisent)</span></summary
 					>
 					<ul>
 						{#each conflits as c (c.noms)}<li><strong>{c.noms}</strong> : {enJours(c.dates)}</li>{/each}
@@ -470,138 +635,373 @@
 		color: var(--hs-or-texte);
 	}
 	.choix {
-		display: inline-flex;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		align-items: center;
 		gap: var(--hs-e2);
-		margin-top: var(--hs-e3);
 	}
-	.choix button {
-		min-height: 36px;
+	.vues .bouton,
+	.choix button,
+	.pas {
+		min-height: 44px;
+		min-width: 44px;
 	}
 	.centre {
 		text-align: center;
 	}
+	.carre {
+		display: inline-block;
+		flex: none;
+		width: 14px;
+		height: 14px;
+		margin-right: 8px;
+		vertical-align: -2px;
+		background: var(--c);
+		border: 1px solid var(--hs-encre-douce);
+	}
 
-	.frise {
+	/* ---- où l'on en est ---- */
+	.ici {
+		max-width: 30rem;
+		margin: var(--hs-e5) auto;
+		padding: var(--hs-e4);
+		border: 1px solid var(--hs-rubrique);
+		text-align: center;
+	}
+	.ici p {
+		margin: 0;
+	}
+	.ici-date {
+		color: var(--hs-rubrique);
+	}
+	.ici-office {
+		font-family: var(--hs-titre);
+		font-size: 1.5rem;
+		line-height: 1.2;
+		text-wrap: balance;
+	}
+	.ici-office a {
+		color: inherit;
+		text-decoration: none;
+	}
+	.ici-temps {
+		font-size: 1rem;
+		text-wrap: balance;
+	}
+	.ici button {
+		min-height: 44px;
+		margin-top: var(--hs-e3);
+	}
+
+	/* ---- aller à un mois : l'année entière en miniature, chaque mois souligné de ses temps ---- */
+	.sauts {
 		display: grid;
-		gap: var(--hs-e4);
+		grid-template-columns: repeat(5, minmax(0, 1fr));
+		gap: var(--hs-e1);
 		margin-top: var(--hs-e5);
 	}
-	.mois h2 {
+	.sauts > * {
+		display: grid;
+		align-content: center;
+		justify-items: center;
+		gap: 5px;
+		min-height: 46px;
 		font-size: 1rem;
-		margin: 0 0 4px;
-		display: flex;
-		gap: var(--hs-e2);
-		align-items: baseline;
-		flex-wrap: wrap;
+		line-height: 1.1;
 	}
-	.devotion {
+	.sauts a {
+		color: var(--hs-encre);
+		text-decoration: none;
+	}
+	.annee-civile {
+		font-weight: 600;
+		color: var(--hs-or-texte);
+	}
+	.sauts [aria-current] {
+		outline: 2px solid var(--hs-rubrique);
+		font-weight: 600;
+	}
+	.ruban {
+		display: flex;
+		width: calc(100% - 12px);
+		height: 8px;
+		border: 1px solid var(--hs-encre-douce);
+	}
+	.ruban i {
+		flex: 1 1 0;
+		background: var(--c);
+	}
+	.les-temps {
+		margin-top: var(--hs-e3);
+	}
+	summary {
+		cursor: pointer;
+		min-height: 44px;
+		align-content: center;
+	}
+	summary::after {
+		content: '';
+		display: inline-block;
+		width: 8px;
+		height: 8px;
+		margin-left: 10px;
+		vertical-align: 3px;
+		border: solid var(--hs-rubrique);
+		border-width: 0 1.5px 1.5px 0;
+		transform: rotate(45deg);
+	}
+	details[open] > summary::after {
+		transform: translateY(4px) rotate(225deg);
+	}
+	.les-temps:not(details) {
+		margin-top: var(--hs-e4);
+	}
+	.les-temps ul {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+		column-gap: var(--hs-e5);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.les-temps a {
+		display: flex;
+		align-items: center;
+		min-height: 44px;
+		line-height: 1.25;
+		color: inherit;
+		text-decoration: none;
+	}
+	.les-temps li a .petit {
+		display: block;
+	}
+	.les-temps [aria-current] {
+		font-weight: 600;
+	}
+	a:hover {
+		text-decoration: underline;
+	}
+
+	/* ---- lire les cases ---- */
+	.lire {
+		display: grid;
+		justify-items: center;
+		gap: var(--hs-e2);
+		margin-top: var(--hs-e4);
+		padding-top: var(--hs-e4);
+		border-top: 1px solid var(--hs-or-trait);
+	}
+	.lire p {
+		margin: 0;
+		text-align: center;
+	}
+	.cle {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: var(--hs-e1) var(--hs-e4);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		font-size: 1rem;
+	}
+	.signe {
+		display: inline-grid;
+		place-items: center;
+		width: 18px;
+		height: 18px;
+		margin-right: 6px;
+		vertical-align: -3px;
+		border: 1px solid var(--hs-or-trait);
+	}
+
+	/* ---- les mois, rangés en semaines ---- */
+	.frise {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+		gap: var(--hs-e7) var(--hs-e6);
+		margin-top: var(--hs-e6);
+	}
+	.mois {
+		min-width: 0;
+		scroll-margin-top: calc(var(--hs-e5) + env(safe-area-inset-top));
+	}
+	.mois h2 {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0 var(--hs-e3);
+		margin: 0 0 var(--hs-e2);
 		font-family: var(--hs-titre);
-		font-style: italic;
-		color: var(--hs-encre-douce);
-		font-size: 0.95rem;
+		font-size: 1.6rem;
+		line-height: 1.15;
+		font-weight: 500;
+		font-style: normal;
 		text-transform: none;
 		letter-spacing: 0;
 	}
-	.grille,
-	.couloirs {
-		display: grid;
-		grid-template-columns: repeat(31, minmax(0, 1fr));
-		gap: 1px;
+	.devotion {
+		font-style: italic;
+		color: var(--hs-encre-douce);
+		font-size: 1.05rem;
+	}
+	.bande {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--hs-e1);
+		margin: 0 0 var(--hs-e2);
+		padding: 0;
+		list-style: none;
+	}
+	.bande li {
+		flex: 1 1 auto;
+		padding: 1px 8px;
+		background: color-mix(in srgb, var(--c) var(--force-dim), var(--hs-fond));
+		border: 1px solid color-mix(in srgb, var(--hs-or) 50%, transparent);
+		font-size: 0.95rem;
+		line-height: 1.4;
+	}
+	.frise {
+		--force: 32%;
+		--force-dim: 52%;
 	}
 	.semaine,
-	.sauts,
-	.cle,
-	.ecrit,
-	.jour .couleur {
-		display: none;
+	.grille {
+		display: grid;
+		grid-template-columns: repeat(7, minmax(0, 1fr));
+		gap: 2px;
+	}
+	.semaine {
+		margin-bottom: 2px;
+		text-align: center;
+		font-size: 0.85rem;
+		color: var(--hs-encre-douce);
 	}
 	.jour {
-		--c: var(--temps);
 		position: relative;
-		aspect-ratio: 1 / 1.25;
+		grid-column: var(--col);
 		display: grid;
-		place-items: end center;
-		padding-bottom: 1px;
-		border-radius: 2px;
-		background: color-mix(in srgb, var(--c) 34%, var(--hs-fond));
-		border: 0.5px solid color-mix(in srgb, var(--hs-or) 35%, transparent);
+		place-content: center;
+		place-items: center;
+		min-height: 46px;
+		background: color-mix(in srgb, var(--c) var(--force), var(--hs-fond));
+		border: 1px solid color-mix(in srgb, var(--hs-or) 35%, transparent);
 		color: var(--hs-encre);
 		text-decoration: none;
-		font-size: 0.56rem;
-		line-height: 1;
+		font-size: 1.1rem;
+		line-height: 1.1;
 		font-variant-numeric: lining-nums;
 	}
+	.jour:hover {
+		text-decoration: none;
+		border-color: var(--hs-rubrique);
+	}
+	.jour .couleur {
+		font-size: 0.75rem;
+	}
 	.jour.dim {
-		background: color-mix(in srgb, var(--c) 58%, var(--hs-fond));
+		background: color-mix(in srgb, var(--c) var(--force-dim), var(--hs-fond));
 		font-weight: 600;
 	}
-	.jour.grande::before {
-		content: '';
-		position: absolute;
-		top: 2px;
-		left: 50%;
-		width: 4px;
-		height: 4px;
-		margin-left: -2px;
+	.jour.grande {
+		font-weight: 600;
+	}
+	.jour.grande,
+	.signe.grande {
+		box-shadow: inset 0 0 0 2px var(--hs-or-texte);
+	}
+	.jour.auj,
+	.signe.auj {
+		background: var(--hs-rubrique);
+		color: var(--hs-fond);
+		font-weight: 600;
+	}
+	.jour:focus-visible {
+		z-index: 2;
+	}
+	/* jeûne : un anneau vide sous le chiffre */
+	.jeune {
+		width: 8px;
+		height: 8px;
+		border: 1.5px solid currentColor;
 		border-radius: 50%;
-		background: var(--hs-or);
 	}
-	.jour.auj {
-		outline: 1.5px solid var(--hs-rubrique);
-		outline-offset: 0;
-		z-index: 1;
+	.jour .jeune {
+		position: absolute;
+		top: calc(50% + 0.5em);
+		left: calc(50% - 4px);
 	}
-	.jour.double {
-		box-shadow: inset 0 -2px 0 var(--hs-rubrique);
-	}
-	.jour.hors {
-		background: transparent;
-		border-color: transparent;
+	.couleur-du-jour .jour .jeune {
+		left: auto;
+		top: 4px;
+		right: 4px;
 	}
 	.perso {
 		position: absolute;
-		top: -3px;
-		right: -1px;
+		top: 1px;
+		left: 3px;
 		font-style: normal;
-		font-size: 0.6rem;
-		color: var(--hs-or-texte);
-	}
-	.couloirs {
-		grid-auto-rows: 6px;
-		row-gap: 2px;
-		margin-top: 3px;
-	}
-	.barre {
-		background: var(--c);
-		border-radius: 3px;
-		min-height: 6px;
-	}
-	.barre.debut {
-		border-top-left-radius: 6px;
-		border-bottom-left-radius: 6px;
-	}
-	.fil {
-		align-self: center;
-		height: 1px;
-		background: var(--c);
-		opacity: 0.5;
-	}
-	.point {
-		justify-self: center;
-		align-self: center;
-		width: 6px;
-		height: 6px;
-		border-radius: 50%;
-		background: var(--c);
-	}
-	.date-perso {
-		margin: 3px 0 0;
-		font-size: 0.85rem;
-		font-style: italic;
+		font-size: 0.75rem;
 	}
 	.or {
 		color: var(--hs-or-texte);
 		font-style: normal;
+	}
+
+	/* ---- les fêtes, nommées par rang ---- */
+	.fetes {
+		margin-top: var(--hs-e2);
+	}
+	.fetes a {
+		color: inherit;
+		text-decoration: none;
+	}
+	.premiere {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.premiere a {
+		display: flex;
+		gap: var(--hs-e2);
+		align-items: baseline;
+		padding: 5px 0;
+		line-height: 1.25;
+	}
+	.premiere .q {
+		flex: none;
+		min-width: 1.6rem;
+		font-weight: 600;
+		color: var(--hs-rubrique);
+	}
+	.deuxieme {
+		margin: var(--hs-e1) 0 0;
+		font-size: 0.95rem;
+		line-height: 1.65;
+		color: var(--hs-encre-douce);
+	}
+	.deuxieme .pc {
+		margin-right: 4px;
+	}
+	.date-perso {
+		margin: var(--hs-e1) 0 0;
+		font-style: italic;
+	}
+	.devotions {
+		margin-top: var(--hs-e1);
+	}
+	.devotions summary {
+		font-size: 0.95rem;
+	}
+	.devotions ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		font-size: 0.95rem;
+	}
+	.devotions li {
+		padding: 2px 0;
 	}
 
 	.roue {
@@ -624,8 +1024,8 @@
 	}
 	.nom-mois {
 		font-family: var(--hs-interface);
-		font-size: 7px;
-		letter-spacing: 0.08em;
+		font-size: 10px;
+		letter-spacing: 0.04em;
 		text-transform: uppercase;
 		fill: var(--hs-encre-douce);
 		text-anchor: middle;
@@ -658,8 +1058,8 @@
 	}
 	.centre-titre {
 		font-family: var(--hs-interface);
-		font-size: 7.5px;
-		letter-spacing: 0.18em;
+		font-size: 10px;
+		letter-spacing: 0.06em;
 		text-transform: uppercase;
 		fill: var(--hs-or-texte);
 		text-anchor: middle;
@@ -673,7 +1073,7 @@
 	.centre-temps {
 		font-family: var(--hs-titre);
 		font-style: italic;
-		font-size: 8px;
+		font-size: 11px;
 		fill: var(--hs-encre-douce);
 		text-anchor: middle;
 	}
@@ -719,138 +1119,142 @@
 		vertical-align: baseline;
 	}
 
-	/* ---- téléphone : la frise se range en semaines ---- */
-	@media (max-width: 699px) {
-		.vues .bouton,
-		.choix button,
-		.pas {
-			min-height: 44px;
-			min-width: 44px;
+	/* ---- page large : un mois par ligne, le nom des dévotions dans la marge ---- */
+	@media (min-width: 900px) {
+		.ecran {
+			max-width: 72rem;
 		}
 		.sauts {
-			display: grid;
-			grid-template-columns: repeat(auto-fit, minmax(48px, 1fr));
-			margin-top: var(--hs-e4);
-			border-block: 1px solid var(--hs-or-trait);
-		}
-		.sauts a {
-			display: grid;
-			place-items: center;
-			min-height: 44px;
-			font-size: 0.95rem;
-			color: var(--hs-encre);
-			text-decoration: none;
-		}
-		.sauts [aria-current] {
-			font-weight: 600;
-			text-decoration: underline;
-			text-decoration-color: var(--hs-rubrique);
-			text-underline-offset: 5px;
-		}
-		.cle {
-			display: flex;
-			flex-wrap: wrap;
-			justify-content: center;
-			gap: var(--hs-e1) var(--hs-e4);
-			margin: var(--hs-e3) 0 0;
-			padding: 0;
-			list-style: none;
-			font-size: 0.9rem;
-		}
-		.signe {
-			display: inline-block;
-			width: 16px;
-			height: 16px;
-			margin-right: 6px;
-			vertical-align: -2px;
-			border: 1px solid var(--hs-or-trait);
+			grid-template-columns: none;
+			grid-auto-flow: column;
+			grid-auto-columns: minmax(0, 1fr);
 		}
 		.frise {
+			grid-template-columns: minmax(0, 1fr);
 			gap: var(--hs-e6);
 		}
 		.mois {
-			scroll-margin-top: calc(var(--hs-e5) + env(safe-area-inset-top));
+			display: grid;
+			grid-template-columns: 13rem minmax(0, 1fr);
+			column-gap: var(--hs-e4);
+			padding-top: var(--hs-e4);
+			border-top: 1px solid var(--hs-or-trait);
 		}
 		.mois h2 {
-			font-size: 1.15rem;
-			margin-bottom: var(--hs-e2);
+			grid-row: 1 / 3;
+			display: block;
+			margin: 0;
+		}
+		.nom,
+		.devotion {
+			display: block;
+		}
+		.fetes {
+			grid-column: 2;
 		}
 		.semaine,
-		.grille {
-			display: grid;
-			grid-template-columns: repeat(7, minmax(0, 1fr));
-			gap: 2px;
-		}
-		.semaine {
-			margin-bottom: 2px;
-			text-align: center;
-			font-size: 0.8rem;
-			color: var(--hs-encre-douce);
-		}
-		.jour {
-			--c: var(--teinte);
-			grid-column: var(--col);
-			aspect-ratio: auto;
-			min-height: 48px;
-			place-content: center;
-			place-items: center;
-			gap: 3px;
-			padding: 2px 0;
-			border-radius: 0;
-			font-size: 1.05rem;
-		}
+		.borne,
 		.jour .couleur {
-			display: block;
-			font-size: 0.72rem;
-			font-weight: 400;
-		}
-		.jour.hors,
-		.couloirs,
-		.jour.grande::before {
 			display: none;
 		}
-		.jour.dim {
-			background: color-mix(in srgb, var(--c) 40%, var(--hs-fond));
-		}
-		/* les dévotions qui se croisent sont écrites sous le mois : pas de trait rouge dans les cases */
-		.jour.double {
-			box-shadow: none;
-		}
-		.jour.grande {
-			font-weight: 600;
-		}
-		.jour.grande,
-		.signe.grande {
-			box-shadow: inset 0 0 0 2px var(--hs-or);
-		}
-		.jour.auj,
-		.signe.auj {
-			outline: 2px solid var(--hs-rubrique);
-		}
-		.perso {
-			top: 1px;
-			right: 2px;
-			font-size: 0.75rem;
-		}
-		.ecrit {
+		.bande,
+		.grille,
+		.piste {
 			display: grid;
+			grid-template-columns: repeat(31, minmax(0, 1fr));
 			gap: 2px;
+		}
+		.bande {
+			margin-bottom: 2px;
+		}
+		.bande li {
+			padding: 1px 6px;
+			white-space: nowrap;
+			overflow: hidden;
+			text-overflow: ellipsis;
+		}
+		.jour {
+			grid-column: auto;
+			min-height: 40px;
+			font-size: 0.95rem;
+		}
+		.grille .jour:first-child {
+			grid-column-start: var(--premier);
+		}
+		.jour .jeune,
+		.couleur-du-jour .jour .jeune {
+			top: calc(50% + 0.5em);
+			right: auto;
+			left: calc(50% - 4px);
+		}
+		.jour .perso {
+			top: -4px;
+			left: 1px;
+		}
+		.premiere {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0 var(--hs-e5);
+		}
+		.premiere .q {
+			min-width: 0;
+		}
+		.pistes {
+			grid-column: 1 / -1;
 			margin: var(--hs-e2) 0 0;
 			padding: 0;
 			list-style: none;
-			font-size: 0.95rem;
 		}
-		.date-perso {
-			font-size: 0.95rem;
+		.pistes li {
+			display: grid;
+			grid-template-columns: 13rem minmax(0, 1fr);
+			column-gap: var(--hs-e4);
+			align-items: center;
 		}
+		.pistes a {
+			display: flex;
+			min-height: 24px;
+			align-items: center;
+			color: var(--hs-encre-douce);
+			font-size: 0.9rem;
+			line-height: 1.2;
+			text-decoration: none;
+		}
+		.pistes a span {
+			overflow: hidden;
+			white-space: nowrap;
+			text-overflow: ellipsis;
+		}
+		.pistes li:hover {
+			background: color-mix(in srgb, var(--hs-or) 12%, transparent);
+		}
+		.piste {
+			border-bottom: 1px dotted color-mix(in srgb, var(--hs-encre-douce) 40%, transparent);
+			height: 13px;
+			align-items: center;
+		}
+		.piste i {
+			height: 8px;
+			margin-bottom: -13px;
+			background: var(--hs-rubrique);
+		}
+		.piste i.point {
+			justify-self: center;
+			width: 8px;
+			border-radius: 50%;
+		}
+	}
+	@media (max-width: 899px) {
 		.nom-mois {
-			font-size: 11px;
-			letter-spacing: 0.02em;
+			font-size: 14.5px;
+			letter-spacing: 0;
+			text-transform: none;
 		}
 		.centre-titre,
 		.centre-temps {
-			font-size: 11.5px;
-			letter-spacing: 0.02em;
+			font-size: 14.5px;
+			letter-spacing: 0;
+			text-transform: none;
 		}
 	}
 	/* très petit écran : la grille prend les marges, pour garder des cases de 44 px */
@@ -859,6 +1263,13 @@
 		.grille {
 			gap: 0;
 			margin-inline: calc(6px - var(--hs-marge-mobile));
+		}
+	}
+	/* imprimée, la page montre ce qui est replié à l'écran */
+	@media print {
+		details::details-content {
+			content-visibility: visible;
+			block-size: auto;
 		}
 	}
 </style>
