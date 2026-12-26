@@ -1128,6 +1128,64 @@
 			"famille"
 		]
 	},
+	"heures": {
+		"description": "Office → heure → sujets, comme dans les livres d’heures. Officium parvum : cycle de l’enfance (Heures de la Vierge). Petit bréviaire du Sacré-Cœur : cycle de la Passion (son texte, qui change chaque jour, ne nomme pas de scène). Cycles : McGill University Library, « Typical Structure of a Book of Hours », d’après B. Dunn-Lardeau et R. Virr, 2018 (docs/notes_sources/illustrations.md). Le Bréviaire romain suit le jour ou le saint.",
+		"parvum": {
+			"matines": [
+				"annonciation"
+			],
+			"laudes": [
+				"visitation"
+			],
+			"prime": [
+				"nativite"
+			],
+			"tierce": [
+				"bergers"
+			],
+			"sexte": [
+				"mages"
+			],
+			"none": [
+				"presentation"
+			],
+			"vepres": [
+				"fuite"
+			],
+			"complies": [
+				"couronnement"
+			]
+		},
+		"sacre-coeur": {
+			"matines": [
+				"agonie"
+			],
+			"laudes": [
+				"arrestation"
+			],
+			"prime": [
+				"pilate"
+			],
+			"tierce": [
+				"flagellation"
+			],
+			"sexte": [
+				"portement"
+			],
+			"none": [
+				"crucifixion"
+			],
+			"vepres": [
+				"descente-de-croix"
+			],
+			"complies": [
+				"tombeau"
+			],
+			"recommandation": [
+				"sacre-coeur"
+			]
+		}
+	},
 	"oeuvres": [
 		{
 			"id": "annonciation-bouts",
@@ -1353,6 +1411,490 @@
 				1612
 			],
 			"or": true
+		},
+		{
+			"id": "bergers-boece",
+			"genre": "enluminure",
+			"sujets": [
+				"bergers"
+			],
+			"titre": "L’Annonce aux bergers, livre d’heures",
+			"auteur": "Enlumineur de Boèce",
+			"date": "v. 1410-1420",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2014.22.a",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2014.22.a",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2014.22.a/2014.22.a_print.jpg",
+			"recadrage": [
+				27,
+				8,
+				29,
+				45
+			],
+			"l": 560,
+			"h": 816,
+			"couleur": 32.1,
+			"fond": "#696053",
+			"grand": [
+				1096,
+				1598
+			]
+		},
+		{
+			"id": "bergers-orquevaulx",
+			"genre": "enluminure",
+			"sujets": [
+				"bergers"
+			],
+			"titre": "L’Annonce aux bergers, livre d’heures",
+			"auteur": "Atelier d’Henri d’Orquevaulx",
+			"date": "v. 1420-1430",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1999.128",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1999.128",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1999.128/1999.128_print.jpg",
+			"recadrage": [
+				24,
+				5,
+				19,
+				28
+			],
+			"l": 559,
+			"h": 840,
+			"couleur": 27.1,
+			"fond": "#898872",
+			"grand": [
+				1199,
+				1800
+			]
+		},
+		{
+			"id": "bergers-troyes",
+			"genre": "enluminure",
+			"sujets": [
+				"bergers"
+			],
+			"titre": "L’Annonce aux bergers, livre d’heures",
+			"auteur": "France, Troyes (?)",
+			"date": "v. 1460",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2011.61",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2011.61",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2011.61/2011.61_print.jpg",
+			"recadrage": [
+				14,
+				7,
+				34,
+				41
+			],
+			"l": 560,
+			"h": 808,
+			"couleur": 21.5,
+			"fond": "#878371",
+			"grand": [
+				1200,
+				1732
+			]
+		},
+		{
+			"id": "presentation-savoie",
+			"genre": "enluminure",
+			"sujets": [
+				"presentation"
+			],
+			"titre": "La Présentation au Temple, livre d’heures",
+			"auteur": "Maître d’Adélaïde de Savoie",
+			"date": "v. 1460-1470",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2001.78",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2001.78",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2001.78/2001.78_print.jpg",
+			"recadrage": [
+				34,
+				9,
+				23,
+				51
+			],
+			"l": 560,
+			"h": 769,
+			"couleur": 32.4,
+			"fond": "#6e6a68",
+			"grand": [
+				990,
+				1360
+			]
+		},
+		{
+			"id": "presentation-lambert",
+			"genre": "enluminure",
+			"sujets": [
+				"presentation"
+			],
+			"titre": "La Présentation au Temple, livre d’heures",
+			"auteur": "Maître de Guillaume Lambert",
+			"date": "1478",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "85.ML.80.75",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TSX",
+			"fichier": "https://media.getty.edu/iiif/image/6c8edd4c-de0f-454b-a64b-ac67abcb0014/pct:1,10,80,73/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 828,
+			"couleur": 30.8,
+			"fond": "#736a5e",
+			"grand": [
+				1200,
+				1775
+			]
+		},
+		{
+			"id": "arrestation-francois",
+			"genre": "enluminure",
+			"sujets": [
+				"arrestation"
+			],
+			"titre": "L’Arrestation de Jésus, livre d’heures",
+			"auteur": "Maître François",
+			"date": "v. 1470-1485",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2005.208",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2005.208",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2005.208/2005.208_print.jpg",
+			"recadrage": [
+				19,
+				4,
+				26,
+				55
+			],
+			"centre": [
+				46,
+				50
+			],
+			"l": 560,
+			"h": 561,
+			"couleur": 24.8,
+			"fond": "#6b6960",
+			"grand": [
+				1200,
+				1202
+			]
+		},
+		{
+			"id": "arrestation-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"arrestation"
+			],
+			"titre": "L’Arrestation de Jésus, livre d’heures",
+			"auteur": "Guillaume Vrelant",
+			"date": "début des années 1460",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.104.83",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S6Q",
+			"fichier": "https://media.getty.edu/iiif/image/7c13a3e6-b22e-4115-bc06-13329e3b7bf5/pct:17,9,47,40/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 734,
+			"couleur": 27.2,
+			"fond": "#787967",
+			"grand": [
+				1200,
+				1574
+			]
+		},
+		{
+			"id": "arrestation-bening",
+			"genre": "enluminure",
+			"sujets": [
+				"arrestation"
+			],
+			"titre": "L’Arrestation de Jésus, livre de prières",
+			"auteur": "Simon Bening",
+			"date": "v. 1525-1530",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.115.107v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S8Q",
+			"fichier": "https://media.getty.edu/iiif/image/b2853174-e142-4b34-9541-177f69bdbcd9/pct:8,8,84,81/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 838,
+			"couleur": 32.3,
+			"fond": "#53524e",
+			"grand": [
+				1200,
+				1797
+			]
+		},
+		{
+			"id": "pilate-orquevaulx",
+			"genre": "enluminure",
+			"sujets": [
+				"pilate"
+			],
+			"titre": "Jésus devant Pilate, livre d’heures",
+			"auteur": "Atelier d’Henri d’Orquevaulx",
+			"date": "v. 1420-1430",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1999.129",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1999.129",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1999.129/1999.129_print.jpg",
+			"recadrage": [
+				17,
+				7,
+				28,
+				39
+			],
+			"centre": [
+				42,
+				60
+			],
+			"l": 560,
+			"h": 730,
+			"couleur": 29.7,
+			"fond": "#73624c",
+			"grand": [
+				845,
+				1101
+			]
+		},
+		{
+			"id": "pilate-lathem",
+			"genre": "enluminure",
+			"sujets": [
+				"pilate"
+			],
+			"titre": "Jésus devant Pilate, livre de prières",
+			"auteur": "Lieven van Lathem",
+			"date": "v. 1471",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.82v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105T0S",
+			"fichier": "https://media.getty.edu/iiif/image/b22337ba-1d67-49b8-a899-33f586ba0135/pct:34,3,49,58/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"centre": [
+				50,
+				55
+			],
+			"l": 515,
+			"h": 840,
+			"couleur": 34.3,
+			"fond": "#968c77",
+			"grand": [
+				1103,
+				1800
+			]
+		},
+		{
+			"id": "pilate-bening",
+			"genre": "enluminure",
+			"sujets": [
+				"pilate"
+			],
+			"titre": "Jésus devant Pilate, livre de prières",
+			"auteur": "Simon Bening",
+			"date": "v. 1525-1530",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.115.138v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S8W",
+			"fichier": "https://media.getty.edu/iiif/image/615cd08c-288f-4587-a935-66d49519d0e3/pct:9,8,83,81/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"centre": [
+				50,
+				50
+			],
+			"l": 554,
+			"h": 840,
+			"couleur": 28.7,
+			"fond": "#716a58",
+			"grand": [
+				1188,
+				1800
+			]
+		},
+		{
+			"id": "crucifixion-mets",
+			"genre": "enluminure",
+			"sujets": [
+				"crucifixion"
+			],
+			"titre": "La Crucifixion, livre d’heures",
+			"auteur": "Atelier du Maître de Guillebert de Mets",
+			"date": "années 1430",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2011.58",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2011.58",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2011.58/2011.58_print.jpg",
+			"recadrage": [
+				18,
+				10,
+				25,
+				36
+			],
+			"l": 560,
+			"h": 805,
+			"couleur": 22.0,
+			"fond": "#806d5b",
+			"grand": [
+				1200,
+				1725
+			]
+		},
+		{
+			"id": "descente-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"descente-de-croix"
+			],
+			"titre": "La Descente de croix, livre d’heures",
+			"auteur": "Guillaume Vrelant",
+			"date": "début des années 1460",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.104.111",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VPB",
+			"fichier": "https://media.getty.edu/iiif/image/cc678844-d4af-41bd-930a-cd01e513b5d5/pct:15,9,47,40/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 736,
+			"couleur": 27.4,
+			"fond": "#848172",
+			"grand": [
+				1200,
+				1576
+			]
+		},
+		{
+			"id": "descente-bourgogne",
+			"genre": "enluminure",
+			"sujets": [
+				"descente-de-croix"
+			],
+			"titre": "La Descente de croix, livre de prières",
+			"auteur": "Maître viennois de Marie de Bourgogne",
+			"date": "v. 1471",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.111v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RY3",
+			"fichier": "https://media.getty.edu/iiif/image/4ca01a1d-027d-4d7a-81e5-1332165d252c/pct:38,3,48,55/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 516,
+			"h": 840,
+			"couleur": 35.1,
+			"fond": "#787b6c",
+			"grand": [
+				1105,
+				1800
+			]
+		},
+		{
+			"id": "tombeau-vrelant",
+			"genre": "enluminure",
+			"sujets": [
+				"tombeau"
+			],
+			"titre": "La Mise au tombeau, livre d’heures",
+			"auteur": "Guillaume Vrelant",
+			"date": "début des années 1460",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "83.ML.104.117",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105VPH",
+			"fichier": "https://media.getty.edu/iiif/image/e3900650-47c8-40a9-b4c4-55961a6f3b61/pct:17,8,47,41/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 560,
+			"h": 752,
+			"couleur": 26.3,
+			"fond": "#929182",
+			"grand": [
+				1200,
+				1612
+			]
+		},
+		{
+			"id": "tombeau-lathem",
+			"genre": "enluminure",
+			"sujets": [
+				"tombeau"
+			],
+			"titre": "La Mise au tombeau, livre de prières",
+			"auteur": "Lieven van Lathem",
+			"date": "v. 1471",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "89.ML.35.119v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RY2",
+			"fichier": "https://media.getty.edu/iiif/image/a88515fa-852a-4a99-88a5-bdfbd583fb20/pct:37,3,50,57/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"centre": [
+				50,
+				60
+			],
+			"l": 521,
+			"h": 840,
+			"couleur": 34.3,
+			"fond": "#898c73",
+			"grand": [
+				1117,
+				1800
+			]
 		},
 		{
 			"id": "famille-rubens",
