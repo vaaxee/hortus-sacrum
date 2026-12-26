@@ -59,7 +59,7 @@ if __name__=='__main__':
         for v in range(1,16):
             f=f'{dst}/v{v:02d}.json';J=json.load(open(f))
             for o in out:
-                if o[0]==v: assert J['entrees'][o[6]]['titre']==o[2]; J['entrees'][o[6]]['titre']=o[3]
+                if o[0]==v: assert J['entrees'][o[6]]['titre'] in (o[2],o[3]); J['entrees'][o[6]]['titre']=o[3]
             json.dump(J,open(f,'w'),ensure_ascii=False)
         open(D+"titres.tsv",'w').write(''.join('\t'.join(map(str,o[:6]))+'\n' for o in out))
     print(len(out))
