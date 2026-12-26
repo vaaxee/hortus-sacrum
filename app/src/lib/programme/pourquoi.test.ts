@@ -58,7 +58,7 @@ describe('pourquoi : toute l’année 2026-2027', () => {
 				else if (!/^\p{Lu}.*\.$/u.test(p.texte) || /\s{2}|\.\.| ;$|^ ;/u.test(p.texte + p.source))
 					fautes.push(`${date} ${id} : ${p.texte}`);
 				else if (PROMESSE.test(p.texte)) fautes.push(`${date} ${id} : promesse, ${p.texte}`);
-				else if (/est à votre plan de l’année/u.test(p.texte)) fautes.push(`${date} ${id} : phrase de secours`);
+				else if (/est au plan de l’année/u.test(p.texte)) fautes.push(`${date} ${id} : phrase de secours`);
 			}
 			expect(Object.keys(jr.pourquoi).sort(), date).toEqual([...presents(jr)].sort());
 		}

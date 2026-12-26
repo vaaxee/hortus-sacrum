@@ -22,7 +22,7 @@ Rejouable : repart toujours de `corps_source`.  Usage : python3 engine/recueils/
 import json, sys
 
 CHEMIN = 'data/prieres/sources.json'
-MENTION = "adapté au masculin à la demande de l'utilisateur (2 déc. 2026)"
+MENTION = "adapté au masculin pour l’app"
 
 # (pièce, avant, après) : chaque « avant » doit se trouver au moins une fois dans le texte imprimé (corps_source) ;
 # toutes ses occurrences sont remplacées (les « Prions » repris à chaque heure).

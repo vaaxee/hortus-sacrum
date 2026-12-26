@@ -466,7 +466,7 @@
    ],
    "langue": "latin",
    "formule_originale": "Le Credo est dit dans la langue de la concession (latin) ; pour les trois actes, la concession admet toute formule d’un catéchisme approuvé.",
-   "note": "Actes de foi, d’espérance et de charité : « quavis adhibita formula, dummodo haec proposita sit in aliquo ex catechismis a legitima ecclesiastica Auctoritate approbatis » (n° 36). Les trois formules du Paroissien sont, mot pour mot, celles du Catéchisme théologique complet (Lille, Société de Saint-Charles Borromée, 1888, p. 11 ; permis d’imprimer, Cambrai, 19 déc. 1887). Le Confiteor (n° 691, 300 jours) n’est pas compté ici : depuis le 24 déc. 2026, il se dit le soir (fiche « Confiteor »)."
+   "note": "Actes de foi, d’espérance et de charité : « quavis adhibita formula, dummodo haec proposita sit in aliquo ex catechismis a legitima ecclesiastica Auctoritate approbatis » (n° 36). Les trois formules du Paroissien sont, mot pour mot, celles du Catéchisme théologique complet (Lille, Société de Saint-Charles Borromée, 1888, p. 11 ; permis d’imprimer, Cambrai, 19 déc. 1887). Le Confiteor (n° 691, 300 jours) n’est pas compté ici : dans l’app, il se dit le soir (fiche « Confiteor »)."
   },
   "paroissien:priere-du-soir": {
    "ref": "Ench. 1952, n° 43",
@@ -478,7 +478,7 @@
     }
    ],
    "langue": "latin",
-   "note": "Le Credo et le Confiteor y sont en français : aucune traduction approuvée n’a été trouvée pour ces textes ; pour l’indulgence, les dire en latin. À la prière du soir, le Confiteor se dit en latin depuis le 24 déc. 2026 (fiche « Confiteor », n° 691)."
+   "note": "Le Credo et le Confiteor y sont en français : aucune traduction approuvée n’a été trouvée pour ces textes ; pour l’indulgence, les dire en latin. À la prière du soir, le Confiteor se dit en latin (fiche « Confiteor », n° 691)."
   },
   "paroissien:confiteor": {
    "ref": "Ench. 1952, n° 691 (S. Pén. Ap., 30 déc. 1940), vu sur l'image (p. 528-529, scan n547-n548)",
@@ -1495,7 +1495,7 @@
     }
    ],
    "intention": "En l’honneur du Sacré-Cœur, avec le propos de prier ainsi neuf jours de suite.",
-   "note": "Vu sur l'image (Ench. 1952, p. 156-157) : « preces ad divinum Cor Iesu privatim … cum proposito idem per novem dies continuos praestandi », neuvaine faite « tum immediate ante festum … tum alio infra annum tempore ». Lecture stricte (décision de l'utilisateur, 26 nov.) : deux neuvaines par an. Celle qui précède immédiatement la fête du Sacré-Cœur est comptée sur la neuvaine de S. Alphonse (liguori:neuvaine-sacre-coeur) ; l'autre est la première neuvaine du premier vendredi de l'année liturgique, celle du premier vendredi de décembre (du 22 novembre au 6 décembre selon les années) : seule comptée ici. Les autres neuvaines du mois restent au programme, sans indulgence comptée. Plénière aux conditions habituelles, la neuvaine achevée (non comptée). Concession pour des prières quelconques : la langue est indifférente.",
+   "note": "Vu sur l'image (Ench. 1952, p. 156-157) : « preces ad divinum Cor Iesu privatim … cum proposito idem per novem dies continuos praestandi », neuvaine faite « tum immediate ante festum … tum alio infra annum tempore ». Lecture stricte, retenue pour l’app : deux neuvaines par an. Celle qui précède immédiatement la fête du Sacré-Cœur est comptée sur la neuvaine de S. Alphonse (liguori:neuvaine-sacre-coeur) ; l'autre est la première neuvaine du premier vendredi de l'année liturgique, celle du premier vendredi de décembre (du 22 novembre au 6 décembre selon les années) : seule comptée ici. Les autres neuvaines du mois restent au programme, sans indulgence comptée. Plénière aux conditions habituelles, la neuvaine achevée (non comptée). Concession pour des prières quelconques : la langue est indifférente.",
    "langue": "français"
   },
   "ench1952:signe-de-la-croix-eau-benite": {

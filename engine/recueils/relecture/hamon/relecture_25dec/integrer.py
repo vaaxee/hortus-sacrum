@@ -55,7 +55,7 @@ for i, x in enumerate(h):
 assert not notes and not evang, (notes, evang)
 assert len(fin) == 6, len(fin)
 r['entrees'] += fin
-r['provenance'] = ('Google Livres (PDF fournis par l’utilisateur) ; titres, sommaires et corps comparés aux images du '
+r['provenance'] = ('Google Livres ; titres, sommaires et corps comparés aux images du '
                    'livre (25 décembre 2026) ; notes latines reconnues par OCR, coquilles possibles')
 json.dump(r, open(REC, 'w'), ensure_ascii=False, indent=1)
 net = lambda s: str(s).replace('\n', '¶').replace('\t', ' ')

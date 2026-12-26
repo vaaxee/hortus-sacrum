@@ -303,8 +303,14 @@ mardi « les saints Anges et la sainte Face ». Mécanismes : REFONTE § 2.4, «
 Sous le titre de chaque prière, une ligne à toucher : la phrase du jour, puis sa source (maquette approuvée par
 l'utilisateur). Phrases dans `programme.json` (`motif.pourquoi`, `plan[cle].pourquoi`) ; calcul et règles : REFONTE § 2.6. Pour
 toute entrée ou pratique nouvelle, écrire sa phrase et sa source : `pourquoi.test.ts` échoue sinon. Décisions de l'utilisateur :
-mardi d'après son livret ; Christ-Roi gardé, « votre choix » ; supplique du 27, « texte que vous avez donné » ; révélation privée
+mardi d'après son livret ; Christ-Roi gardé, « choix de l’app » ; supplique du 27, « source imprimée à identifier » ; révélation privée
 dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordon dite composée pour l'application.
+
+**Mentions affichées impersonnelles** (26 déc., branche `claude/mentions-neutres`) : l'app est montrée publiquement. Rien de ce qui
+s'affiche (source, usage, indulgence, « Pourquoi », provenance) ne renvoie à une personne, à une demande ou à une décision datée du
+projet : « Livret Le Jardin de l’âme, p. … », « choix de l’app », « programme de l’app », « composée pour l’app ». Un texte sans
+livre ancien le dit. « Votre choix » ne se dit que de ce que chacun règle (prière ajoutée, jours changés, examen particulier).
+Les décisions restent dans les docs et dans la `source` des entrées de `programme.json` (non affichée). Test : `mentions.test.ts`.
 
 ## Reste à faire
 

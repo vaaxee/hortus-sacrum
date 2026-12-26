@@ -24,12 +24,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 
 - **Supplique de la Médaille miraculeuse (25 déc.)** : aucune édition d'avant 1955 trouvée pour
   `utilisateur:supplique-medaille-miraculeuse`, ni pour l'usage du 27 de chaque mois. Cherché : plein texte d'archive.org en
   français, italien, espagnol et anglais ; pages modernes (le texte y circule en italien, sans source ni date). **Non
-  interrogés** : Gallica (accès refusé) et Google Livres (quota). L'app dit « texte que vous avez donné ». À fournir : le livret
+  interrogés** : Gallica (accès refusé) et Google Livres (quota). L'app dit « source imprimée à identifier ; aucun livre ancien trouvé ». À fournir : le livret
   ou l'image d'où vient le texte ; y vérifier deux fautes possibles, non corrigées : « Faite, ô notre Mère » et « il vous plait ».
   L'heure de l'apparition (27 nov. 1830, cinq heures et demie du soir) a, elle, une source : Aladel, *La Médaille
   miraculeuse*, 1881, p. 74.
 - **Neuvaine du Rosaire et neuvaine de la Toussaint (25 déc.)** : aucun livre ancien dans l'app pour ces neuvaines ; dites
-  « votre programme ».
+  « programme de l’app ».
 - **Promesses à récitation quotidienne (4 déc.)** — audit `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md`. À
   trouver dans une édition ancienne, mot pour mot, avant de compter la promesse ou d'étendre la pratique à chaque jour :
   les « sept grâces » promises à qui médite chaque jour les douleurs de Marie (notice de `jardin:les-sept-douleurs-de-marie`,
