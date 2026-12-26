@@ -340,15 +340,23 @@
         "pourquoi": [
           {"texte": "Trois fois le jour, en expiation des péchés, selon la pratique de sainte Mechtilde.", "source": "Livre ancien : Les Prières de sainte Gertrude et de sainte Mechtilde, 1867, p. 40-41 ; avec l’Angélus : votre choix"}
         ]},
-      "revision": 1,
-      "source": "Décision de l'utilisateur du 25 déc. 2026 ; Les Prières de sainte Gertrude et de sainte Mechtilde, 1867, p. 40-41 ; Le Livre de la grâce spéciale, III, ch. XVIII, 1921, p. 261-263",
+      "revision": 2,
+      "source": "Décisions de l'utilisateur du 25 déc. 2026 et, pour les trois offrandes composées, du 26 déc. ; Les Prières de sainte Gertrude et de sainte Mechtilde, 1867, p. 40-41 ; Le Livre de la grâce spéciale, III, ch. XVIII, 1921, p. 261-263",
       "insertions": [
         {
           "hote": "prog:angelus",
           "point": "apres-oraison",
           "sections": [
             {
-              "texte": "gueranger:laudate-dominum"
+              "texte": "gueranger:laudate-dominum",
+              "offrandes": {
+                "formules": [
+                  {"moment": "À l'aurore", "texte": "Père éternel, je prends l'enfant Jésus par la main et je vous le présente, avec les œuvres de son enfance, pour tout le bien que j'ai omis d'accomplir."},
+                  {"moment": "À midi", "texte": "Père éternel, je prends Jésus, l'Époux de mon âme, et je vous offre son très ardent amour, pour mon peu de fidélité et de tendresse."},
+                  {"moment": "Le soir", "texte": "Père éternel, je prends le Seigneur Jésus et je vous présente toute sa très parfaite vie : que par lui il soit suppléé à toutes mes imperfections."}
+                ],
+                "source": "Offrande composée à votre demande (26 déc. 2026) d’après sainte Mechtilde, Le Livre de la grâce spéciale, III, ch. XVIII, 1921, p. 261-263 : ce ne sont pas les paroles du livre."
+              }
             },
             {
               "notice": "mechtilde1921:trois-laudate-dominum",
