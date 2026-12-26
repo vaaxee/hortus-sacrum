@@ -81,6 +81,21 @@ export interface DonneesIllustrations {
 		};
 		pages: Record<string, string[]>;
 	};
+	/** Page d'une prière : voir sujetsDeLaPriere. Titres, adresse et noms : expressions régulières sur un titre sans accents ni majuscules. */
+	prieres: {
+		propres: Record<string, string[]>;
+		titres: { titre: string; sujets: string[] }[];
+		/** Ce qui, dans un titre, annonce le saint à qui la prière s'adresse (« à saint … », « litanies de saint … »). */
+		adresse: string;
+		/** Ce qui peut suivre le nom du saint : autre chose annonce un homonyme (« saint Jean Bosco »). */
+		apres: string;
+		saints: { nom: string; sujets: string[] }[];
+		/** Après les saints. */
+		suite: { titre: string; sujets: string[] }[];
+		objets: { objets: string[]; sujets: string[] }[];
+		/** Début de l'identifiant (l'ouvrage) → sujets. */
+		livres: Record<string, string[]>;
+	};
 	oeuvres: Oeuvre[];
 	/** Fonds d'or montrés seulement en direction grecque (selonDirection) : la direction latine les ignore. */
 	grecques: Oeuvre[];
@@ -324,4 +339,75 @@ export function sujetsDuRecueil(d: DonneesIllustrations, recueil: string, cle?: 
 	const n = /^T:Pent\d+-(\d)$/.exec(c)?.[1];
 	const semaine = n && premiere(d.semaine, { date: `1970-01-${String(4 + Number(n)).padStart(2, '0')}` });
 	return [regle ?? (jour && r.jours[jour]), semaine, r.sujets[recueil]].filter((x): x is string[] => !!x);
+}
+
+const sansAccents = (t: string) =>
+	t
+		.normalize('NFD')
+		.replace(/[\u0300-\u036f]/g, '')
+		.toLowerCase()
+		.replace(/’/g, "'")
+		.replace(/-/g, ' ')
+		.replace(/œ/g, 'oe')
+		.replace(/æ/g, 'ae')
+		.replace(/\bs\. /g, 'saint ')
+		.replace(/\bste /g, 'sainte ')
+		.replace(/\bn\. d\. /g, 'notre dame ');
+
+/** Ce qui a donné son œuvre à une prière, du plus sûr au plus général. */
+export type AccordDePriere = 'propre' | 'titre' | 'saint' | 'objet' | 'livre' | 'jour';
+/**
+ * Les sujets d'une prière : sa table propre ; le mystère que dit son titre ; le saint à qui elle s'adresse (sans image de
+ * lui, la Toussaint, jamais un autre saint) ; sa dimension « objet », seulement relue (`objets` : sans les valeurs
+ * devinées) ; l'ouvrage. Rien : l'œuvre du jour.
+ */
+export function sujetsDeLaPriere(
+	d: DonneesIllustrations,
+	priere: { id: string; titre: string },
+	objets: string[]
+): { par: AccordDePriere; sujets: string[] } {
+	const r = d.prieres;
+	if (r.propres[priere.id]) return { par: 'propre', sujets: r.propres[priere.id] };
+	const titre = sansAccents(priere.titre);
+	const selon = (regles: { titre: string; sujets: string[] }[], dans: string) => regles.find((x) => new RegExp(x.titre).test(dans))?.sujets;
+	const mystere = selon(r.titres, titre);
+	if (mystere) return { par: 'titre', sujets: mystere };
+	// les parenthèses disent l'auteur ou l'ouvrage, pas le destinataire
+	const nu = titre.replace(/ ?\(.*?\)/g, '');
+	const nom = new RegExp(r.adresse).exec(nu);
+	if (nom) {
+		const reste = nu.slice(nom[0].length);
+		return { par: 'saint', sujets: r.saints.find((x) => new RegExp(`^(?:${x.nom})(?=${r.apres})`).test(reste))?.sujets ?? ['toussaint'] };
+	}
+	const suite = selon(r.suite, nu);
+	if (suite) return { par: 'titre', sujets: suite };
+	const objet = r.objets.find((x) => x.objets.every((o) => objets.includes(o)));
+	if (objet) return { par: 'objet', sujets: objet.sujets };
+	const livre = Object.keys(r.livres).find((x) => priere.id.startsWith(x));
+	return livre ? { par: 'livre', sujets: r.livres[livre] } : { par: 'jour', sujets: [] };
+}
+
+/**
+ * L'œuvre d'une prière ouverte (`cle` : son identifiant) : parmi celles de ses sujets, une autre chaque jour, et le plus
+ * souvent une autre que sa voisine ; en direction grecque, d'abord les fonds d'or. En hauteur, jamais celle d'Aujourd'hui.
+ * Aucune œuvre de ces sujets : une autre œuvre du jour.
+ */
+export function oeuvreDePriere(d: DonneesIllustrations, sujets: string[], cle: string, j: JourIllustre): Oeuvre | null {
+	const possibles = preferees(d, avecSujets(d, sujets).filter(convient(oeuvresDuJour(d, j))));
+	const suite = possibles.length ? possibles : autresDuJour(d, j);
+	let rang = 0;
+	for (const c of cle) rang = (rang * 31 + c.charCodeAt(0)) % 1_000_003;
+	return suite.length ? suite[(rang + Math.round(Date.parse(j.date + 'T12:00:00Z') / 864e5)) % suite.length] : null;
+}
+
+/** Une dévotion : les sujets de sa page au programme, sinon ce que dit son titre, sinon ceux de sa première prière. */
+export function sujetsDeLaDevotion(
+	d: DonneesIllustrations,
+	p: { id: string; titre: string },
+	priere?: { id: string; titre: string }
+): string[] {
+	const page = d.pages[p.id];
+	if (Array.isArray(page)) return page;
+	const { par, sujets } = sujetsDeLaPriere(d, p, []);
+	return par === 'jour' && priere ? sujetsDeLaPriere(d, priere, []).sujets : sujets;
 }

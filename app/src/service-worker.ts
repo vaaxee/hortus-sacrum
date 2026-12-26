@@ -74,13 +74,36 @@ sw.addEventListener('message', (e) => {
 	if (e.data === 'tout-garder') e.waitUntil(toutGarder());
 });
 
-sw.addEventListener('install', (e) => {
-	e.waitUntil(
-		caches
-			.open(CACHE)
-			.then((c) => c.addAll(A_GARDER))
-			.then(() => sw.skipWaiting())
+/**
+ * Garder tous les fichiers de cette version (~34 Mo). Ce qui n'a pas changé est repris de la version déjà sur l'appareil : les
+ * fichiers de /_app/immutable portent leur empreinte dans leur nom, les autres sont demandés au serveur avec l'ETag gardé
+ * (304 : inchangé). Et ce qui est déjà pris le reste : une installation coupée (app quittée, réseau perdu) reprend où elle
+ * en était, au lieu de recommencer à chaque ouverture sans jamais finir.
+ */
+async function installer() {
+	const cache = await caches.open(CACHE);
+	const reste = [...A_GARDER];
+	const prendre = async (f: string) => {
+		if (await cache.match(f)) return;
+		const ancienne = await caches.match(f);
+		// (pas une page HTML : le serveur en donnait une, autrefois, à la place d'un fichier disparu)
+		if (ancienne && f.startsWith('/_app/immutable/') && !ancienne.headers.get('content-type')?.includes('html'))
+			return cache.put(f, ancienne);
+		const etag = ancienne?.headers.get('etag');
+		const rep = await fetch(f, etag ? { headers: { 'If-None-Match': etag } } : {});
+		if (ancienne && rep.status === 304) return cache.put(f, ancienne);
+		if (!rep.ok) throw new Error(`${f} : ${rep.status}`);
+		await cache.put(f, rep);
+	};
+	await Promise.all(
+		Array.from({ length: 8 }, async () => {
+			for (let f = reste.shift(); f; f = reste.shift()) await prendre(f);
+		})
 	);
+}
+
+sw.addEventListener('install', (e) => {
+	e.waitUntil(installer().then(() => sw.skipWaiting()));
 });
 
 sw.addEventListener('activate', (e) => {

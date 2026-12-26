@@ -12,6 +12,7 @@
 	import { deployer } from '#lib/deploiement.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import { changerDePage, pageSure, suivreLesMisesAJour } from '#lib/mise-a-jour.ts';
 	import { aNavigue, rechargee } from '#lib/reprise.ts';
 	import { amorcer } from '#lib/seed.ts';
 	import { initialiserCompte } from '#lib/sync.ts';
@@ -22,35 +23,6 @@
 	let pret = $state(false);
 	let erreur = $state('');
 	let nouvelleVersion = $state(false);
-
-	/**
-	 * Mise à jour : le service worker sert d'abord la version gardée sur l'appareil (hors ligne), et la nouvelle s'installe
-	 * en arrière-plan. Quand elle prend la main, l'app se recharge d'elle-même si elle vient de s'ouvrir ou est cachée ;
-	 * sinon un bandeau propose de recharger (jamais au milieu d'une saisie). À chaque retour sur l'app, on vérifie.
-	 * Le rechargement garde la place : `rendreLaPlace` ; une page de prière la retrouve en plus au paragraphe près (reprise.ts).
-	 */
-	const enSaisie = () => document.activeElement?.matches('textarea, input:not([type=checkbox], [type=radio]), select') ?? false;
-	function suivreLesMisesAJour() {
-		if (!('serviceWorker' in navigator)) return;
-		const ouverture = Date.now();
-		const avaitUneVersion = !!navigator.serviceWorker.controller;
-		let fait = false;
-		navigator.serviceWorker.addEventListener('controllerchange', () => {
-			if (!avaitUneVersion || fait) return;
-			fait = true;
-			if (!enSaisie() && (Date.now() - ouverture < 20_000 || document.visibilityState === 'hidden')) location.reload();
-			else nouvelleVersion = true;
-		});
-		const verifier = () =>
-			navigator.serviceWorker
-				.getRegistration()
-				.then((r) => r?.update())
-				.catch(() => undefined);
-		document.addEventListener('visibilitychange', () => {
-			if (document.visibilityState === 'visible' && navigator.onLine) verifier();
-		});
-		if (navigator.onLine) verifier();
-	}
 
 	const PLACE = 'place-page';
 	function garderLaPlace() {
@@ -87,6 +59,7 @@
 	}
 
 	beforeNavigate((n) => {
+		changerDePage(n);
 		if (n.to) aNavigue();
 		if (n.to) jourCourant.partir(n.to.url.searchParams, n.type === 'popstate');
 	});
@@ -99,7 +72,7 @@
 
 	onMount(async () => {
 		initialiserApparence();
-		suivreLesMisesAJour();
+		suivreLesMisesAJour(() => (nouvelleVersion = true));
 		// demander au navigateur de ne pas effacer l'app et ses données quand la place manque : sur un téléphone sans
 		// réseau, le cache est la seule copie des prières
 		navigator.storage?.persist?.().catch(() => false);
@@ -154,7 +127,8 @@
 		<a class="profil-haut" href="/profil" aria-label="Profil et réglages" class:actif={profilActif}><Icone nom="profil" taille={22} /></a>
 		<div class="contenu">
 			{#if erreur}<p class="page erreur" role="alert">{erreur}</p>{/if}
-			{#if nouvelleVersion}
+			<!-- jamais au-dessus d'une prière ou d'une lecture : le bandeau en déplacerait le texte -->
+			{#if nouvelleVersion && pageSure(page.url.pathname)}
 				<p class="page nouvelle-version" role="status">
 					Une nouvelle version de l’app est prête. <button class="brut" onclick={() => location.reload()}>Recharger</button>
 				</p>

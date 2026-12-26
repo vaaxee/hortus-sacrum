@@ -21,6 +21,16 @@
 
 Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.app (≈ 30 s ; Vercel : racine `app`, `npm run build`, dont le prebuild lance `scripts/seed.mjs` qui copie `data/` vers `app/static/data`). `deployer.ps1` ne sert plus. Avant de pousser : `npm run check` et `npm run build` dans `app/`.
 
+**Passage d'une version à l'autre** (26 déc., branche `claude/version-a-jour` ; `app/src/lib/mise-a-jour.ts`,
+`app/src/service-worker.ts`). Cause mesurée des nouveautés invisibles : une app laissée ouverte et reprise n'était jamais
+rechargée (la nouvelle version s'installait derrière, seul un bandeau en haut de page le disait), et chaque version retéléchargeait
+34 Mo, 295 fichiers, d'un seul tenant : app quittée avant la fin, tout était à refaire. Désormais :
+- la page prend la nouvelle version au premier lien touché, ou au retour dans l'app sur Aujourd'hui, Lecture, Prières, Dévotions et
+  Calendrier ; jamais d'elle-même sur une prière, une lecture ou une saisie, et une seule tentative par version (pas de boucle) ;
+- l'installation reprend ce qui n'a pas changé (nom à empreinte, ETag) et continue où elle a été coupée ;
+- `vercel.json` (deux copies, `app/` et `app/static/`) : un fichier de l'app disparu donne 404, non plus la page d'accueil.
+Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée, prière en cours, note en cours de saisie).
+
 ## Architecture en bref
 
 - SvelteKit (Svelte 5 runes, adapter-static) dans `app/`, Dexie local-first, imports `#lib/*`.
@@ -333,6 +343,8 @@ dite en petit ; défaut de l'examen particulier jamais nommé ; formule du cordo
     Même document › Lectures.
     **Des fonds d'or pour le grec : fait (26 déc., branche `claude/oeuvres-grec`)** : 121 œuvres de plus, montrées en grec
     seulement ; un fond d'or 348 jours sur 364, 158 œuvres différentes. Même document, « Fonds d'or ».
+    **Chaque prière ouverte, une œuvre de son sujet : fait (26 déc., branche `claude/prieres-illustrees`)** : prières et fiches de
+    dévotion ; tables `prieres` d'`illustrations.json`, relues prière par prière ; seize œuvres de plus. Même document › Prières.
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :

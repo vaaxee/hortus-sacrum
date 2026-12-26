@@ -217,15 +217,6 @@
 	}
 	/* ---- le bréviaire enluminé : une grande œuvre ouvre l'heure, des miniatures suivent dans le texte, à droite, à gauche,
 	   ou au milieu pour le cantique de l'Évangile. Leur place est gardée d'avance (aspect-ratio). ---- */
-	.ouvre {
-		width: min(66%, 17rem);
-		margin: 0 auto var(--hs-e5);
-	}
-	/* en grec, le tapis de fleurs entoure l'œuvre */
-	:global(:root[data-da='grecque']) .ouvre {
-		width: min(100%, 20rem);
-		margin-top: calc(var(--hs-e6) + 8px);
-	}
 	.lecture::after {
 		content: '';
 		display: block;
@@ -280,11 +271,10 @@
 	.colophon a:hover {
 		text-decoration: underline;
 	}
-	:global(:root[data-eglise]) :is(.ouvre, .miniature, .colophon) {
+	:global(:root[data-eglise]) :is(.miniature, .colophon) {
 		display: none;
 	}
 	@media print {
-		.ouvre,
 		.miniature,
 		.colophon {
 			display: none;

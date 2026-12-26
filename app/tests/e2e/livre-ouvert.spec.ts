@@ -12,7 +12,8 @@ const LIVRES = [
 	'/pratique/' + encodeURIComponent('prog:chapelet') + '?date=2026-12-24',
 	'/lecture/office?date=2026-12-24',
 	'/meditation?date=2026-12-24',
-	'/saint?date=2026-12-26'
+	'/saint?date=2026-12-26',
+	'/prieres/' + encodeURIComponent('paroissien:priere-du-matin')
 ];
 const TE_DEUM = '/prieres/' + encodeURIComponent('paroissien:te-deum');
 const FENETRES = [
