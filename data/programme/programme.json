@@ -472,142 +472,87 @@
     {
       "id": "prog:chapelet",
       "titre": "Chapelet",
-      "motif": {"fins": ["demande", "adoration"], "objets": ["sainte-vierge", "jesus-christ"], "note": "méditer les mystères du jour (méthodes de saint Dominique et de Montfort)",
+      "motif": {"fins": ["demande", "adoration"], "objets": ["sainte-vierge", "jesus-christ"], "note": "méditer les mystères du jour (méthodes de saint Dominique et de Montfort) ; à la fin, les litanies du jour",
         "pourquoi": [
           {"quand": {"jours_semaine": [1, 4]}, "texte": "Le {jour}, vous méditez les mystères joyeux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"},
           {"quand": {"jours_semaine": [2, 5]}, "texte": "Le {jour}, vous méditez les mystères douloureux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"},
-          {"quand": {"jours_semaine": [0, 3, 6]}, "texte": "Le {jour}, vous méditez les mystères glorieux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"}
+          {"quand": {"jours_semaine": [0, 3, 6]}, "texte": "Le {jour}, vous méditez les mystères glorieux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"},
+          {"quand": {"jours_semaine": [0, 4], "mois": [1]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, en janvier, les litanies du saint Nom de Jésus.", "source": "en janvier : votre programme"},
+          {"quand": {"jours_semaine": [0], "sauf": {"mois": [1]}}, "dit": ["fervent:litanies-sainte-trinite"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la très sainte Trinité.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [0], "sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-des-saints"], "ajout": true, "texte": "À la fin, cette semaine, les litanies des saints.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [0, 4], "sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du saint Nom de Jésus.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [1]}, "dit": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"], "ajout": true, "texte": "À la fin, les litanies pour les âmes du purgatoire, à qui le lundi est donné.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [2]}, "dit": ["fervent:litanies-ange-gardien"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de l’Ange gardien : le mardi est donné aux saints Anges.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [2]}, "dit": ["jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la sainte Face, honorée le mardi.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [3]}, "dit": ["beringer:litanies-saint-joseph"], "ajout": true, "texte": "À la fin, les litanies de saint Joseph, à qui le mercredi est donné.", "source": "litanies du jour : votre programme"},
+          {"quand": {"jours_semaine": [4], "sauf": {"mois": [1]}}, "dit": ["fervent:litanies-saint-sacrement"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du Saint-Sacrement : le jeudi lui est donné.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [5]}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du Sacré-Cœur.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [5]}, "dit": ["lefebvre1870:litanies-de-la-passion"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la Passion.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [5]}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de Notre-Dame des Sept Douleurs.", "source": "litanies : à tour de rôle, votre programme"},
+          {"quand": {"jours_semaine": [6]}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, les litanies de Notre-Dame des Sept Douleurs ; celles de la sainte Vierge se disent à la petite couronne.", "source": "litanies du jour : votre choix"}
         ]},
-      "revision": 4,
+      "revision": 5,
       "rang": "praecipua",
-      "duree": 20,
-      "source": "SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17)",
+      "duree": 24,
+      "source": "SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet, et la page se suit partie par partie (la méthode et les notices repliées, le texte inchangé) ; durée : 20 min, et 4 min de litanies en moyenne",
       "page": {
         "moment": "journee",
         "ordre": 40,
         "sections": [
-          {
-            "editorial": "## Le chapelet de saint Dominique"
-          },
-          {
-            "texte": "sambucy:chapelet-saint-dominique",
-            "extrait": {
-              "niveau": 1
-            }
-          },
-          {
-            "editorial": "## Ouverture (méthode de saint Louis-Marie de Montfort)"
-          },
-          {
-            "texte": "montfort:methode-rosaire",
-            "extrait": {
-              "a": "*Je crois en Dieu, etc."
-            }
-          },
-          {
-            "notice": "thesaurisons:prieres-intentions-souverain-pontife",
-            "titre": "Prières aux intentions du Souverain Pontife"
-          },
-          {
-            "editorial": "*Le Pater, le premier Ave et le Gloria qui suivent se disent aux intentions du Souverain Pontife.*"
-          },
-          {
-            "texte": "montfort:methode-rosaire",
-            "extrait": {
-              "de": "*Je crois en Dieu, etc.",
-              "a": "## Mystères joyeux"
-            },
-            "suite": true
-          },
-          {
-            "editorial": "### Les trois Ave de sainte Mechtilde"
-          },
-          {
-            "editorial": "*On peut dire les trois Ave sous cette forme :*"
-          },
-          {
-            "texte": "gertrude:trois-ave-bonne-mort"
-          },
-          {
-            "texte": "montfort:methode-rosaire",
-            "extrait": {
-              "de": "## Mystères joyeux",
-              "a": "## Mystères douloureux"
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [1, 4]
-            },
-            "coupures": [
-              {
-                "point": "fin-dizaine",
-                "apres_chaque": {
-                  "niveau": 3,
-                  "motif": "^\\d+° "
-                }
-              }
-            ]
-          },
-          {
-            "texte": "montfort:methode-rosaire",
-            "extrait": {
-              "de": "## Mystères douloureux",
-              "a": "## Mystères glorieux"
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [2, 5]
-            },
-            "coupures": [
-              {
-                "point": "fin-dizaine",
-                "apres_chaque": {
-                  "niveau": 3,
-                  "motif": "^\\d+° "
-                }
-              }
-            ]
-          },
-          {
-            "texte": "montfort:methode-rosaire",
-            "extrait": {
-              "de": "## Mystères glorieux",
-              "a": "## Dieu seul"
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [0, 3, 6]
-            },
-            "coupures": [
-              {
-                "point": "fin-dizaine",
-                "apres_chaque": {
-                  "niveau": 3,
-                  "motif": "^\\d+° "
-                }
-              }
-            ]
-          },
-          {
-            "texte": "montfort:methode-rosaire",
-            "extrait": {
-              "de": "## Dieu seul"
-            },
-            "suite": true
-          }
+          {"partie": "Le chapelet de saint Dominique", "replie": true},
+          {"texte": "sambucy:chapelet-saint-dominique", "extrait": {"niveau": 1}},
+          {"partie": "Ouverture (méthode de saint Louis-Marie de Montfort)"},
+          {"texte": "montfort:methode-rosaire", "extrait": {"a": "*Je crois en Dieu, etc."}},
+          {"notice": "thesaurisons:prieres-intentions-souverain-pontife", "titre": "Prières aux intentions du Souverain Pontife"},
+          {"editorial": "*Le Pater, le premier Ave et le Gloria qui suivent se disent aux intentions du Souverain Pontife.*"},
+          {"texte": "montfort:methode-rosaire", "extrait": {"de": "*Je crois en Dieu, etc.", "a": "## Mystères joyeux"}, "suite": true},
+          {"editorial": "### Les trois Ave de sainte Mechtilde"},
+          {"notice": "gertrude:trois-ave-bonne-mort", "extrait": {"paras": [0, 1]}, "titre": "La promesse faite à sainte Mechtilde"},
+          {"editorial": "*On peut dire les trois Ave sous cette forme :*"},
+          {"texte": "gertrude:trois-ave-bonne-mort", "extrait": {"paras": [1, 4]}},
+          {"notice": "gertrude:trois-ave-bonne-mort", "extrait": {"paras": [4]}, "titre": "L’invocation enseignée à sainte Gertrude"},
+          {"partie": "Mystères joyeux", "quand": {"jours_semaine": [1, 4]}},
+          {"texte": "montfort:methode-rosaire", "extrait": {"de": "### 1° L'Incarnation.", "a": "## Mystères douloureux"}, "suite": true, "quand": {"jours_semaine": [1, 4]}, "coupures": [{"point": "fin-dizaine", "apres_chaque": {"niveau": 3, "motif": "^\\d+° "}}]},
+          {"partie": "Mystères douloureux", "quand": {"jours_semaine": [2, 5]}},
+          {"texte": "montfort:methode-rosaire", "extrait": {"de": "### 6° L'Agonie.", "a": "## Mystères glorieux"}, "suite": true, "quand": {"jours_semaine": [2, 5]}, "coupures": [{"point": "fin-dizaine", "apres_chaque": {"niveau": 3, "motif": "^\\d+° "}}]},
+          {"partie": "Mystères glorieux", "quand": {"jours_semaine": [0, 3, 6]}},
+          {"texte": "montfort:methode-rosaire", "extrait": {"de": "### 11° La Résurrection.", "a": "## Dieu seul"}, "suite": true, "quand": {"jours_semaine": [0, 3, 6]}, "coupures": [{"point": "fin-dizaine", "apres_chaque": {"niveau": 3, "motif": "^\\d+° "}}]},
+          {"partie": "Dieu seul"},
+          {"texte": "montfort:methode-rosaire", "extrait": {"de": "Je vous salue, Marie, Fille très aimable du Père éternel", "alineas": ["Je vous salue, Souveraine Princesse", "Je vous salue, Refuge assuré", "Je me consacre tout à vous", "Écoutez, ma Princesse", "Ô mon espérance !"]}, "suite": true},
+          {"partie": "Litanies du jour", "titres": true},
+          {"texte": {"selon": "quand", "cas": [{"quand": {"jours_semaine": [0]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-0", "unite": "semaine", "parmi": ["fervent:litanies-sainte-trinite", "paroissien:litanies-saint-nom", "paroissien:litanies-des-saints"]}}}, {"quand": {"jours_semaine": [1]}, "texte": {"selon": "rotation", "roue": "roue:litanies-1", "unite": "semaine", "parmi": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"]}}, {"quand": {"jours_semaine": [2]}, "texte": {"selon": "rotation", "roue": "roue:litanies-2", "unite": "semaine", "parmi": ["fervent:litanies-ange-gardien", "jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"]}}, {"quand": {"jours_semaine": [3]}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"jours_semaine": [4]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-4", "unite": "semaine", "parmi": ["fervent:litanies-saint-sacrement", "paroissien:litanies-saint-nom"]}}}, {"quand": {"jours_semaine": [5]}, "texte": {"selon": "rotation", "roue": "roue:litanies-5", "unite": "semaine", "parmi": ["beringer:litanies-sacre-coeur", "jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-de-la-passion", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"]}}, {"quand": {"jours_semaine": [6]}, "texte": "jardin:litanies-de-notre-dame-des-sept-douleurs"}]}}
         ],
-        "sous_titre": {
-          "selon": "jour_semaine",
-          "valeurs": [
-            "Mystères glorieux",
-            "Mystères joyeux",
-            "Mystères douloureux",
-            "Mystères glorieux",
-            "Mystères joyeux",
-            "Mystères douloureux",
-            "Mystères glorieux"
-          ]
-        }
+        "sous_titre": {"selon": "jour_semaine", "valeurs": ["Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux"]}
+      }
+    },
+    {
+      "id": "prog:petite-couronne",
+      "titre": "Petite couronne de la sainte Vierge",
+      "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "deuxième pratique extérieure de la parfaite dévotion (Traité de la vraie dévotion, n° 234-235) : trois Pater et douze Ave ; puis, chaque jour, les litanies de la sainte Vierge",
+        "pourquoi": [
+          {"texte": "Chaque jour, en l’honneur des douze privilèges de la sainte Vierge : saint Louis-Marie de Montfort conseille cette couronne à ceux qui se consacrent à Jésus par Marie. Ses litanies s’y ajoutent.", "source": "Livre ancien : Montfort, Traité de la vraie dévotion, Gaume, 1843, p. 204 ; chaque jour, avec les litanies : votre choix"}
+        ]},
+      "revision": 1,
+      "duree": 16,
+      "source": "Décision de l'utilisateur du 26 déc. 2026 : la petite couronne chaque jour, sur sa propre ligne juste après le chapelet, et les litanies de la sainte Vierge chaque jour à la fin ; texte français et latin de Quérard, 1898 (approuvé), rubrique du Traité, Gaume, 1843, p. 204 ; le Sub tuum n'est que nommé, car il est dit en entier à la prière du soir ; durée : textes 9 min 30, et les trois Pater, douze Ave, trois Gloria, le Credo et le Sub tuum 6 min 30",
+      "page": {
+        "moment": "journee",
+        "ordre": 41,
+        "sections": [
+          {"notice": "montfort:petite-couronne", "titre": "La petite couronne, selon saint Louis-Marie de Montfort"},
+          {"partie": "Ouverture"},
+          {"texte": "querard1898:petite-couronne", "extrait": {"a": "## I — Notre Père"}},
+          {"editorial": "*On dit ensuite le Credo.*"},
+          {"partie": "Les trois couronnes"},
+          {"texte": "querard1898:petite-couronne", "extrait": {"de": "## I — Notre Père", "a": "## II — Notre Père"}, "suite": true},
+          {"texte": "querard1898:petite-couronne", "extrait": {"de": "## II — Notre Père", "a": "## III — Notre Père"}, "suite": true},
+          {"texte": "querard1898:petite-couronne", "extrait": {"de": "## III — Notre Père", "a": "## Oraison ou consécration à Marie"}, "suite": true},
+          {"editorial": "*À la fin, on dit le Sub tuum præsidium.*"},
+          {"partie": "Oraison ou consécration à Marie"},
+          {"texte": "querard1898:petite-couronne", "extrait": {"de": "Je vous salue, Marie, Fille bien-aimée de Dieu le Père", "alineas": ["Je suis tout à vous", "Je vous prie qu'aujourd'hui", "O Vierge fidèle", "O Mère bénigne", "O Souveraine des Cieux", "O Fille du Roi"]}, "suite": true},
+          {"partie": "Litanies de la sainte Vierge"},
+          {"texte": "paroissien:litanies-sainte-vierge"}
+        ]
       }
     },
     {
@@ -1217,43 +1162,17 @@
       "motif": {"fins": ["louange", "action-de-graces"], "objets": ["trinite"], "note": "dédicace du dimanche : la très sainte Trinité (cycles.json)",
         "pourquoi": [
           {"texte": "Le dimanche est donné à la très sainte Trinité.", "source": "Livre ancien : Livre de prières tirées de saint Alphonse, 1841 (litanies « pour le dimanche »)"},
-          {"quand": {"mois": [1]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "En janvier, les litanies du saint Nom de Jésus.", "source": "en janvier : votre programme"},
-          {"quand": {"sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-des-saints"], "ajout": true, "texte": "Cette semaine, les litanies des saints.", "source": "litanies : à tour de rôle, votre programme"},
-          {"quand": {"sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "Cette semaine, les litanies du saint Nom de Jésus.", "source": "litanies : à tour de rôle, votre programme"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 4,
+      "revision": 5,
       "quand": {
         "jours_semaine": [0]
       },
-      "source": "Audit des dévotions, § 2.3 ; arbitrage du 19 nov. : une seule litanie, celle de la roue ; en janvier, le saint Nom (§ 2.5)",
+      "source": "Audit des dévotions, § 2.3 ; arbitrage du 19 nov. : une seule litanie, celle de la roue ; en janvier, le saint Nom (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "soir",
         "ordre": 80,
         "sections": [
-          {
-            "texte": {
-              "selon": "quand",
-              "cas": [
-                {
-                  "quand": {
-                    "mois": [1]
-                  },
-                  "texte": "paroissien:litanies-saint-nom"
-                }
-              ],
-              "sinon": {
-                "selon": "rotation",
-                "roue": "roue:litanies-0",
-                "unite": "semaine",
-                "parmi": [
-                  "fervent:litanies-sainte-trinite",
-                  "paroissien:litanies-saint-nom",
-                  "paroissien:litanies-des-saints"
-                ]
-              }
-            }
-          },
           {
             "texte": {
               "selon": "rotation",
@@ -1288,11 +1207,11 @@
           {"texte": "Le lundi est donné aux âmes du purgatoire.", "source": "Votre livret, p. 5"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 4,
+      "revision": 5,
       "quand": {
         "jours_semaine": [1]
       },
-      "source": "Audit des dévotions, § 2.3 ; arbitrage du 19 nov. : chapelet des Morts gardé le lundi (indulgences des associés non comptées)",
+      "source": "Audit des dévotions, § 2.3 ; arbitrage du 19 nov. : chapelet des Morts gardé le lundi (indulgences des associés non comptées) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "journee",
         "ordre": 70,
@@ -1303,17 +1222,6 @@
           {
             "texte": "paroissien:de-profundis",
             "titre": "Sur les gros grains"
-          },
-          {
-            "texte": {
-              "selon": "rotation",
-              "roue": "roue:litanies-1",
-              "unite": "semaine",
-              "parmi": [
-                "fsspx:litanies-delivrance-ames-purgatoire",
-                "salve-regina:litanies-fideles-defunts"
-              ]
-            }
           },
           {
             "texte": {
@@ -1346,15 +1254,13 @@
       "motif": {"fins": ["demande"], "objets": ["anges", "sainte-face"], "note": "dédicace du mardi : les saints Anges, leur garde et leur protection (cycles.json) ; la sainte Face, dont la prière est dite chaque mardi (titre du 25 déc. 2026) ; le jour de S. Benoît ou de Ste Gertrude, leur prière est dite au saint du jour, la roue donne l'invocation de tous les Saints (22 déc. 2026)",
         "pourquoi": [
           {"texte": "Le mardi est donné aux saints Anges et à la sainte Face.", "source": "Votre livret, p. 19, 28, 40 et 49"},
-          {"quand": {"sauf": {"mois": [1]}}, "dit": ["fervent:litanies-ange-gardien"], "ajout": true, "texte": "Cette semaine, les litanies de l’Ange gardien.", "source": "litanies : à tour de rôle, votre programme"},
-          {"quand": {"sauf": {"mois": [1]}}, "dit": ["jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"], "ajout": true, "texte": "Cette semaine, les litanies de la sainte Face.", "source": "litanies : à tour de rôle, votre programme"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 7,
+      "revision": 8,
       "quand": {
         "jours_semaine": [2]
       },
-      "source": "Audit des dévotions, § 2.3",
+      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "journee",
         "ordre": 70,
@@ -1364,18 +1270,6 @@
           },
           {
             "texte": "jardin:a-saint-gabriel-archange"
-          },
-          {
-            "texte": {
-              "selon": "rotation",
-              "roue": "roue:litanies-2",
-              "unite": "semaine",
-              "parmi": [
-                "fervent:litanies-ange-gardien",
-                "jardin:litanies-de-la-sainte-face",
-                "janvier:litanies-sainte-face-ecriture"
-              ]
-            }
           },
           {
             "texte": {
@@ -1427,11 +1321,11 @@
           {"quand": {"mois": [3]}, "dit": ["jardin:les-sept-douleurs-et-les-sept-allegresses-de-saint-joseph"], "ajout": true, "texte": "En mars, ses sept Douleurs et Allégresses s’y ajoutent.", "source": ""},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 5,
+      "revision": 6,
       "quand": {
         "jours_semaine": [3]
       },
-      "source": "SPEC § 11 : le mercredi, une seule page réunit le renouvellement du cordon et les sept Gloria ; audit, § 2.3 : les Gloria sans les invocations, déjà dites dans les litanies ; en mars, les Douleurs et Allégresses (§ 2.5)",
+      "source": "SPEC § 11 : le mercredi, une seule page réunit le renouvellement du cordon et les sept Gloria ; les invocations ôtées aux sept Gloria (audit, § 2.3) leur sont rendues le 26 déc. 2026, les litanies de saint Joseph étant passées au chapelet ; en mars, les Douleurs et Allégresses (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "matin",
         "ordre": 20,
@@ -1443,21 +1337,7 @@
             "texte": "beringer:saint-joseph-purete"
           },
           {
-            "texte": "beringer:litanies-saint-joseph"
-          },
-          {
-            "texte": "hortus:cordon-sept-gloria",
-            "extrait": {
-              "retirer": [
-                "Joseph très chaste, priez pour nous.",
-                "Joseph très prudent, priez pour nous.",
-                "Joseph très obéissant, priez pour nous.",
-                "Joseph très fidèle, priez pour nous.",
-                "Miroir de patience, priez pour nous.",
-                "Amant de la pauvreté, priez pour nous.",
-                "Modèle des travailleurs, priez pour nous."
-              ]
-            }
+            "texte": "hortus:cordon-sept-gloria"
           },
           {
             "texte": "jardin:les-sept-douleurs-et-les-sept-allegresses-de-saint-joseph",
@@ -1499,42 +1379,18 @@
       "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "dédicace du jeudi : le Saint-Sacrement (cycles.json)",
         "pourquoi": [
           {"texte": "Le jeudi est donné au Saint-Sacrement.", "source": "Livre ancien : Livre de prières tirées de saint Alphonse, 1841 (litanies « pour le jeudi »)"},
-          {"quand": {"mois": [1]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "En janvier, les litanies du saint Nom de Jésus.", "source": "en janvier : votre programme"},
-          {"quand": {"sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "Cette semaine, les litanies du saint Nom de Jésus.", "source": "litanies : à tour de rôle, votre programme"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 4,
+      "revision": 5,
       "quand": {
         "jours_semaine": [4]
       },
-      "source": "Audit des dévotions, § 2.3 ; arbitrage du 19 nov. : l'Heure sainte est une page explicative ; en janvier, le saint Nom (§ 2.5)",
+      "source": "Audit des dévotions, § 2.3 ; arbitrage du 19 nov. : l'Heure sainte est une page explicative ; en janvier, le saint Nom (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "explication": ["jardin:heure-sainte"],
       "page": {
         "moment": "soir",
         "ordre": 80,
         "sections": [
-          {
-            "texte": {
-              "selon": "quand",
-              "cas": [
-                {
-                  "quand": {
-                    "mois": [1]
-                  },
-                  "texte": "paroissien:litanies-saint-nom"
-                }
-              ],
-              "sinon": {
-                "selon": "rotation",
-                "roue": "roue:litanies-4",
-                "unite": "semaine",
-                "parmi": [
-                  "fervent:litanies-saint-sacrement",
-                  "paroissien:litanies-saint-nom"
-                ]
-              }
-            }
-          },
           {
             "texte": "gertrude:hostie-divine"
           },
@@ -1558,18 +1414,15 @@
       "motif": {"fins": ["reparation", "propitiation"], "objets": ["passion", "sacre-coeur"], "note": "dédicace du vendredi : la Passion et le Sacré-Cœur (cycles.json ; LOT_DIMENSIONS § 3.3) ; le premier vendredi, préparation à la mort (Association de la Bonne Mort), un texte par mois",
         "pourquoi": [
           {"texte": "Le vendredi est donné à la Passion et au Sacré-Cœur.", "source": "Livre ancien : Ramière, L’Apostolat de la prière ; votre livret, p. 41 et 71"},
-          {"quand": {"sauf": {"mois": [1]}}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "Cette semaine, les litanies du Sacré-Cœur.", "source": "litanies : à tour de rôle, votre programme"},
-          {"quand": {"sauf": {"mois": [1]}}, "dit": ["lefebvre1870:litanies-de-la-passion"], "ajout": true, "texte": "Cette semaine, les litanies de la Passion.", "source": "litanies : à tour de rôle, votre programme"},
-          {"quand": {"sauf": {"mois": [1]}}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "Cette semaine, les litanies de Notre-Dame des Sept Douleurs.", "source": "litanies : à tour de rôle, votre programme"},
           {"quand": {"semaines_du_mois": [1]}, "ajout": true, "texte": "Premier vendredi du mois : la préparation à la mort s’y ajoute.", "source": "premier vendredi : votre choix"},
           {"quand": {"mois": [7]}, "dit": ["jardin:les-sept-offrandes-du-precieux-sang"], "ajout": true, "texte": "En juillet, mois du Précieux Sang, ses sept offrandes s’y ajoutent.", "source": "mois : L’Année sanctifiée, Montréal, 1871, p. VIII"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 7,
+      "revision": 8,
       "quand": {
         "jours_semaine": [5]
       },
-      "source": "Audit des dévotions, § 2.3 ; en juillet, les sept offrandes du Précieux Sang (§ 2.5) ; décision de l'utilisateur du 26 nov. (lot A des archiconfréries, ARCHICONFRERIES_LOT_A § 7) : litanies de la Passion et des Sept-Douleurs de Lefebvre dans la roue, préparation à la mort le premier vendredi (Lefebvre, 1870) ; décision du 4 déc. 2026 (PROMESSES_QUOTIDIENNES § 4.1) : le salut des plaies de sainte Gertrude quitte la roue roue:gertrude-5, il est dit chaque jour dans prog:brigitte",
+      "source": "Audit des dévotions, § 2.3 ; en juillet, les sept offrandes du Précieux Sang (§ 2.5) ; décision de l'utilisateur du 26 nov. (lot A des archiconfréries, ARCHICONFRERIES_LOT_A § 7) : litanies de la Passion et des Sept-Douleurs de Lefebvre dans la roue, préparation à la mort le premier vendredi (Lefebvre, 1870) ; décision du 4 déc. 2026 (PROMESSES_QUOTIDIENNES § 4.1) : le salut des plaies de sainte Gertrude quitte la roue roue:gertrude-5, il est dit chaque jour dans prog:brigitte ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "journee",
         "ordre": 65,
@@ -1582,19 +1435,6 @@
             "texte": "jardin:les-sept-offrandes-du-precieux-sang",
             "quand": {
               "mois": [7]
-            }
-          },
-          {
-            "texte": {
-              "selon": "rotation",
-              "roue": "roue:litanies-5",
-              "unite": "semaine",
-              "parmi": [
-                "beringer:litanies-sacre-coeur",
-                "jardin:litanies-de-notre-dame-des-sept-douleurs",
-                "lefebvre1870:litanies-de-la-passion",
-                "lefebvre1870:litanies-notre-dame-des-sept-douleurs"
-              ]
             }
           },
           {
@@ -1679,11 +1519,11 @@
           {"texte": "Le samedi est donné à la sainte Vierge.", "source": "Votre livret, p. 13, 57 et 58"},
           {"quand": {"mois": [8]}, "dit": ["weber:priere-tres-saint-coeur-de-marie"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, la prière à son très saint Cœur et sa louange s’y ajoutent.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 4,
+      "revision": 5,
       "quand": {
         "jours_semaine": [6]
       },
-      "source": "Audit des dévotions, § 2.3 ; en août, la prière au très saint Cœur de Marie (Weber, p. 405-406) ; en septembre, les sept Douleurs tiennent lieu du Cœur affligé (§ 2.5)",
+      "source": "Audit des dévotions, § 2.3 ; en août, la prière au très saint Cœur de Marie (Weber, p. 405-406) ; en septembre, les sept Douleurs tiennent lieu du Cœur affligé (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "soir",
         "ordre": 80,
@@ -1700,17 +1540,6 @@
             "texte": "weber:priere-tres-saint-coeur-de-marie",
             "quand": {
               "mois": [8]
-            }
-          },
-          {
-            "texte": {
-              "selon": "rotation",
-              "roue": "roue:litanies-6",
-              "unite": "semaine",
-              "parmi": [
-                "paroissien:litanies-sainte-vierge",
-                "jardin:litanies-de-notre-dame-des-sept-douleurs"
-              ]
             }
           },
           {
@@ -3525,6 +3354,11 @@
       "expressions": ["psaume *De profundis*", "psaume *De Profundis*"],
       "texte": "paroissien:de-profundis",
       "source": "Prière du jour pour les âmes du purgatoire (beringer:ames-purgatoire-*, Beringer 1925, n° 615) : « Notre Père ; Je vous salue, Marie ; psaume De profundis » ; demande de l'utilisateur du 2 déc. 2026 : un lien vers le De profundis du Paroissien"
+    },
+    {
+      "expressions": ["Sub tuum præsidium"],
+      "texte": "beringer:sub-tuum",
+      "source": "Petite couronne (montfort:petite-couronne, Traité, Gaume, 1843, p. 204) : « à la fin on dit : Sub tuum præsidium, etc. » ; le texte se dit déjà en entier à la prière du soir : ici, un lien"
     }
   ],
   "a_fournir": [

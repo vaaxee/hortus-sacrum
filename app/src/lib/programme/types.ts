@@ -91,6 +91,11 @@ export interface Extrait {
 	paras?: [number, number?];
 	/** Abaisse les titres de n niveaux (« ## » → « ### » pour n = 1), quand le texte entre dans une page composée. */
 	niveau?: number;
+	/**
+	 * Alinéas de mise en page : une très longue prière va à la ligne avant chacune de ces ancres exactes. Seul l'espace qui
+	 * précède change ; pas un mot ne bouge, et une ancre absente est sans effet.
+	 */
+	alineas?: string[];
 }
 
 /** Coupe un texte hôte : un point d'insertion avant une ancre, ou après chaque partie dont le titre suit un motif. */
@@ -134,9 +139,10 @@ export type Section =
 	| { editorial: string; quand?: Quand }
 	/**
 	 * Début d'une partie de la page (« Prière du matin », « Offrande de la journée ») : les sections qui suivent, jusqu'à la
-	 * partie suivante, se replient sous ce titre de mise en page. `replie` : fermée à l'ouverture de la page. Jamais une prière.
+	 * partie suivante, se replient sous ce titre de mise en page. `replie` : fermée à l'ouverture de la page.
+	 * `titres` : les textes de la partie, qui changent d'un jour à l'autre, gardent leur titre (litanies du jour). Jamais une prière.
 	 */
-	| { partie: string; replie?: boolean; quand?: Quand };
+	| { partie: string; replie?: boolean; titres?: boolean; quand?: Quand };
 
 /**
  * Courte offrande dite juste avant une prière répétée dans la journée, une autre à chaque récitation (les trois Laudate).
@@ -335,6 +341,8 @@ export interface SectionResolue {
 	contenu?: string;
 	/** Partie fermée à l'ouverture de la page (genre « partie »). */
 	replie?: boolean;
+	/** Partie dont les textes gardent leur titre (genre « partie »). */
+	titres?: boolean;
 	/** Rang du jour dans une série (neuvaine), pour un extrait `rang_du_jour`. */
 	rang?: number;
 }

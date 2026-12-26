@@ -126,7 +126,8 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 			else if ('champ' in s) out.push({ genre: 'champ', champ: s.champ, origine });
 			else if ('examen' in s) out.push({ genre: 'examen', examen: s.examen, origine });
 			else if ('editorial' in s) out.push({ genre: 'editorial', contenu: s.editorial, origine });
-			else if ('partie' in s) out.push({ genre: 'partie', contenu: s.partie, origine, ...(s.replie && { replie: true }) });
+			else if ('partie' in s)
+				out.push({ genre: 'partie', contenu: s.partie, origine, ...(s.replie && { replie: true }), ...(s.titres && { titres: true }) });
 			else if ('notice' in s) {
 				const c = choisir(s.notice);
 				if (c)

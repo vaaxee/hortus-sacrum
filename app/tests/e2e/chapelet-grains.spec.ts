@@ -22,7 +22,7 @@ const toucher = async (page: Page, fois: number) => {
 test('un grain par toucher, l’offrande de la page, et le compte gardé', async ({ page }, info) => {
 	const erreurs = surveiller(page);
 	await page.goto(CHAPELET);
-	await expect(page.locator('section.priere').first()).toBeVisible({ timeout: 60_000 });
+	await expect(page.locator('.dizaine').first()).toBeVisible({ timeout: 60_000 });
 	const offrande = "cette première dizaine en l'honneur de votre Incarnation";
 	await expect(page.locator('main .lecture p', { hasText: offrande })).toHaveCount(1);
 	const d = await ouvrir(page);

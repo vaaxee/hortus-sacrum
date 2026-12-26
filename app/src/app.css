@@ -545,14 +545,16 @@ body {
    et sur la première prière d'une pratique ; jamais devant un ℣/℟. */
 /* le paragraphe contient sa lettrine : trop court, il ne laisse pas le suivant passer à côté d'elle */
 .hs article.texte:not(.vers):not(.bilingue) > .lecture:not(.lecture ~ .lecture):not(.strophe ~ .lecture) > p:first-child:not(.verset),
-.hs section.priere:not(.priere ~ .priere) > .lecture > p:first-child:not(.verset) {
+.hs section.priere:not(.priere ~ .priere):not(.sans-lettrine) > .lecture > p:first-child:not(.verset),
+.hs .dizaine > section.priere > .lecture > h4:first-child + p {
 	display: flow-root;
 }
 .hs
 	article.texte:not(.vers):not(.bilingue)
 	> .lecture:not(.lecture ~ .lecture):not(.strophe ~ .lecture)
 	> p:first-child:not(.verset)::first-letter,
-.hs section.priere:not(.priere ~ .priere) > .lecture > p:first-child:not(.verset)::first-letter {
+.hs section.priere:not(.priere ~ .priere):not(.sans-lettrine) > .lecture > p:first-child:not(.verset)::first-letter,
+.hs .dizaine > section.priere > .lecture > h4:first-child + p::first-letter {
 	float: left;
 	font-family: var(--hs-titre);
 	font-weight: 500;

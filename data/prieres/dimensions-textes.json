@@ -723,6 +723,14 @@
       "forme": ["litanie"],
       "releve": "2026-11-22"
     },
+    "querard1898:petite-couronne": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["salut", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet"],
+      "releve": "2026-12-26"
+    },
     "paroissien:litanies-sainte-vierge": {
       "fin": ["demande"],
       "objet": ["sainte-vierge"],

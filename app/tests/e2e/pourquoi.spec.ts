@@ -30,8 +30,10 @@ test('prière insérée : sa propre ligne, une fois ; la pratique du plan s’ex
 	await tete.locator('summary').click();
 	await expect(tete).toContainText('Le samedi, vous méditez les mystères glorieux, selon la coutume.');
 	await expect(tete).toContainText('Premier des quinze samedis du Rosaire : l’Annonciation.');
+	// les prières de fin de dizaine s'expliquent ensemble, une fois, après les cinq dizaines
 	await expect(page.locator('.pourquoi.invite')).toHaveCount(3);
-	const fatima = page.locator('.priere', { hasText: 'Ô mon Jésus' }).first().locator('.pourquoi');
+	await page.getByText('À la fin de chaque dizaine : d’où viennent ces prières').click();
+	const fatima = page.locator('.invitee', { hasText: 'Révélation privée : Fatima' }).locator('.pourquoi');
 	await fatima.locator('summary').click();
 	await expect(fatima).toContainText('Révélation privée : Fatima');
 });

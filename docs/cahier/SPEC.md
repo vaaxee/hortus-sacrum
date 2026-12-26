@@ -479,3 +479,10 @@ Réponses aux questions de l'ingénieur-concepteur, tranchées par les principes
 - **Jaculatoire d'ouverture** : seulement celles de l'Enchiridion de 1952, dans une traduction approuvée (Thésaurisons
   1941) ou dans la langue de la concession.
 - **Les trois seuils** (Omnia, Sine supererogatoriis, Præcipua tantum) sont gardés.
+
+### Petite couronne et litanies (décision de l'utilisateur, 26 décembre 2026)
+- La **petite couronne** de la sainte Vierge se dit chaque jour, sur **sa propre ligne**, juste après le chapelet.
+- Les **litanies du jour** se disent à la **fin du chapelet**, et non plus dans la dévotion du jour ; le samedi, toujours celles
+  de Notre-Dame des Sept Douleurs.
+- Les **litanies de la sainte Vierge** se disent chaque jour à la fin de la petite couronne, et nulle part ailleurs dans la journée.
+- Le chapelet se suit en priant : une dizaine à la fois, ce qui se lit une fois replié ; aucun mot du texte ne change.

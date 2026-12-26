@@ -33,8 +33,40 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 	const CHAPELET: Record<string, number> = { joyeux: 1, douloureux: 2, glorieux: 3 };
 	for (const [nom, k] of Object.entries(CHAPELET))
 		it(`chapelet, mystères ${nom}`, () => {
-			expect(page(ligneDu(k, 'prog:chapelet'))).toBe(REF.pages[`hortus:chapelet-${nom}`].corps);
+			// décision du 26 déc. : mêmes mots, présentation seule changée. La promesse à sainte Mechtilde (repliée) passe avant la
+			// consigne « On peut dire… », la prière finale va à la ligne, et les litanies du jour suivent, dans leur partie
+			const l = ligneDu(k, 'prog:chapelet');
+			const fin = l.sections.findIndex((s) => s.contenu === 'Litanies du jour');
+			const mots = (t: string) => t.split(/\s+/).join(' ');
+			const promesse = blocs(corps('gertrude:trois-ave-bonne-mort')!)[0];
+			const consigne = '*On peut dire les trois Ave sous cette forme :*';
+			const attendu = REF.pages[`hortus:chapelet-${nom}`].corps.replace(`${consigne}\n\n${promesse}`, () => `${promesse}\n\n${consigne}`);
+			expect(mots(page({ ...l, sections: l.sections.slice(0, fin) }))).toBe(mots(attendu));
+			expect(page(l)).toContain('\n\nJe me consacre tout à vous');
+			const litanies = l.sections.slice(fin + 1);
+			expect(litanies).toHaveLength(1);
+			expect(contenuDe(litanies[0], corps)).toBe(corps(litanies[0].texte!));
 		});
+
+	it('petite couronne : le texte de Quérard en entier, mot pour mot, puis les litanies de la sainte Vierge', () => {
+		const l = ligneDu(1, 'prog:petite-couronne');
+		const dits = l.sections.filter((s) => s.texte === 'querard1898:petite-couronne');
+		const mots = (t: string) => t.split(/\s+/).join(' ');
+		expect(mots(dits.map((s) => contenuDe(s, corps)).join('\n\n'))).toBe(
+			mots(corps('querard1898:petite-couronne')!.replace('## Oraison ou consécration à Marie\n\n', '')) // titre de sa partie
+		);
+		expect(l.sections.filter((s) => s.genre === 'partie').map((s) => s.contenu)).toEqual([
+			'Ouverture',
+			'Les trois couronnes',
+			'Oraison ou consécration à Marie',
+			'Litanies de la sainte Vierge'
+		]);
+		expect(contenuDe(l.sections.at(-1)!, corps)).toBe(corps('paroissien:litanies-sainte-vierge'));
+		for (const s of dits.slice(1, 4)) {
+			expect(contenuDe(s, corps).match(/^### \d+\. Je vous salue, Marie$/gm)).toHaveLength(4);
+			expect(contenuDe(s, corps)).toMatch(/\*Gloire au Père…\*$/);
+		}
+	});
 
 	const COURONNE: Record<number, number> = { 1: 1, 2: 2, 3: 4 };
 	for (const [n, k] of Object.entries(COURONNE))

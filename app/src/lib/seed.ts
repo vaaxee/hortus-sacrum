@@ -172,7 +172,7 @@ const LITANIES_PAR_JOUR: string[][] = [
 		'lefebvre1870:litanies-de-la-passion',
 		'lefebvre1870:litanies-notre-dame-des-sept-douleurs'
 	], // vendredi : Passion, Sacré-Cœur (et les litanies de Lefebvre, décision du 26 nov.)
-	['paroissien:litanies-sainte-vierge', 'jardin:litanies-de-notre-dame-des-sept-douleurs'] // samedi : sainte Vierge
+	['jardin:litanies-de-notre-dame-des-sept-douleurs'] // samedi : les Sept Douleurs ; celles de la sainte Vierge, chaque jour à la petite couronne (décision du 26 déc.)
 ];
 
 const JOURS_NOMS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
@@ -185,7 +185,12 @@ async function rouesDesLitanies(): Promise<void> {
 	for (let k = 0; k < 7; k++) {
 		const ids = LITANIES_PAR_JOUR[k];
 		const id = `roue:litanies-${k}`;
-		if (ids.length < 2) continue;
+		if (ids.length < 2) {
+			// plus d'alternance ce jour-là (samedi, 26 déc.) : la roue livrée et jamais touchée s'écarte
+			const r = await db.pratiques.get(id);
+			if (r && !r.supprimeLe && r.original === contenu(r)) await db.pratiques.put({ ...r, supprimeLe: new Date().toISOString() });
+			continue;
+		}
 		const textes = await Promise.all(ids.map((t) => db.textes.get(t)));
 		if (!textes.every(Boolean)) continue;
 		const existante = await db.pratiques.get(id);

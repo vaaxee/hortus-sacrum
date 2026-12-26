@@ -71,6 +71,7 @@ export function extraire(corps: string, ex: Extrait | undefined, rang = 0): stri
 		t = paras.filter((p) => !ex.retirer!.includes(p.trim())).join('\n\n');
 	}
 	if (ex.niveau) t = t.replace(/^## /gm, `${'#'.repeat(2 + ex.niveau)} `);
+	for (const x of ex.alineas ?? []) t = t.replace(` ${x}`, () => `\n\n${x}`);
 	return t.trim();
 }
 

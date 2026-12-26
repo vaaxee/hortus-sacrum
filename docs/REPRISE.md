@@ -205,6 +205,22 @@ tous les jours ») : `semaines` sur le combat (1, 2 ou 3 au départ, 2 par défa
 `carnet.ts`). À l'échéance rien ne change seul : « Une semaine de plus » ou « Choisir le suivant ». Les combats d'avant
 n'ont pas de durée : la page propose d'en fixer une.
 
+## Petite couronne, litanies et chapelet lisible (26 déc., branche `claude/petite-couronne`)
+
+Décisions de l'utilisateur : la petite couronne chaque jour, sur sa propre ligne après le chapelet ; les litanies du jour à la
+fin du chapelet, celles de la sainte Vierge à la fin de la petite couronne ; un chapelet qui ne « fait pas gros bloc ».
+
+- **Texte** : `querard1898:petite-couronne` (Quérard, 1898, approuvé ; français et latin lus sur l'image). La pièce du *Jardin*
+  vient des *Œuvres complètes* de 1966 : gardée dans la bibliothèque, pas au programme. Le Traité (Gaume, 1843, p. 204) n'a
+  que la rubrique : notice repliée. Le *Sub tuum*, dit en entier le soir, est un lien (`renvois`).
+- **Programme** : `prog:petite-couronne` (ordre 41) ; litanies et raisons déplacées des sept dévotions vers `prog:chapelet` ;
+  la roue du samedi (`roue:litanies-6`), inutile, s'écarte si l'utilisateur ne l'a pas touchée.
+- **Page du chapelet** : mêmes mots (`composees.test.ts`). Parties repliables ; chaque dizaine à part (`.dizaine`), cinq points
+  pour repère ; titres, raisons et sources des prières de fin de dizaine réunis une fois, repliés, après les dizaines. Le fruit
+  reste après la dizaine (décision du 26 nov.). `extrait.alineas` met une très longue prière à la ligne sans toucher un mot ;
+  `partie.titres` garde le titre d'un texte qui change (litanies du jour).
+- Durées : chapelet 24 min (20, et 4 de litanies en moyenne), petite couronne 16 min.
+
 ## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
 
 Demande de l'utilisateur : prendre en français l'oraison de la messe du saint et la fondre dans la prière de sainte

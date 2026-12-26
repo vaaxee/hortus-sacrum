@@ -13,6 +13,26 @@
 		() => () => db.meta.get(META_BASCULE).then((m) => m?.valeur as EtatBascule | undefined),
 		undefined as EtatBascule | undefined
 	);
+	/** Décisions livrées depuis la refonte qui déplacent ou ajoutent une ligne ; chacune se règle comme les autres dans le programme. */
+	const DEPUIS = [
+		{
+			date: '26 décembre 2026',
+			titre: 'Petite couronne de la sainte Vierge',
+			texte:
+				'Nouvelle ligne chaque jour, juste après le chapelet ; les litanies de la sainte Vierge la terminent. Elle se déplace, se désactive et change de durée comme les autres.'
+		},
+		{
+			date: '26 décembre 2026',
+			titre: 'Litanies du jour',
+			texte:
+				'Elles ne sont plus dans la dévotion du jour : elles se disent à la fin du chapelet, dans la même rotation. Le samedi, toujours celles de Notre-Dame des Sept Douleurs.'
+		},
+		{
+			date: '26 décembre 2026',
+			titre: 'Chapelet',
+			texte: 'Même texte, page plus claire : chaque dizaine est à part ; la méthode et les notices sont repliées.'
+		}
+	];
 	let anciennes = $state<ElementListe[]>([]);
 	ancienneListe().then((l) => (anciennes = l.filter((e) => !e.supprimeLe).sort((a, b) => a.ordre - b.ordre)));
 	const reprises = vivantSelon(() => () => db.programme.toArray().then((r) => new Set(r.map((x) => x.id))), new Set<string>());
@@ -37,6 +57,19 @@
 			dans l’historique des versions.
 		</p>
 	</div>
+
+	<section>
+		<h2>Depuis</h2>
+		<ul>
+			{#each DEPUIS as c (c.titre)}
+				<li>
+					<strong>{c.titre}</strong>
+					<span>{c.texte}</span>
+					<span class="aide">{c.date}</span>
+				</li>
+			{/each}
+		</ul>
+	</section>
 
 	{#if etat.v?.changements.length}
 		<section>
