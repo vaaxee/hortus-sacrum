@@ -23,6 +23,7 @@ import sys
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from http.client import HTTPException
 from pathlib import Path
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageStat
@@ -45,7 +46,7 @@ def telecharger(url: str) -> bytes:
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
-        except OSError as e:  # les serveurs d'images refusent parfois les demandes rapprochées
+        except (OSError, HTTPException) as e:  # les serveurs d'images refusent parfois les demandes rapprochées
             if essai == 3:
                 raise RuntimeError(url) from e
             time.sleep(2**essai)

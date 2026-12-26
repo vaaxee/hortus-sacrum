@@ -1186,6 +1186,122 @@
 			]
 		}
 	},
+	"enluminures": {
+		"description": "Bréviaires enluminés : une œuvre par partie de l’heure (app/src/lib/office/enluminures.ts). Psaumes : les images que les psautiers donnent aux psaumes qui ouvrent leurs divisions (1, 26, 38, 80, 97, 109), David pénitent aux sept psaumes de la pénitence, sinon David. Cantiques : Zacharie et la naissance de saint Jean-Baptiste, la Visitation, la Présentation au Temple. Leçons et capitules : le saint, la scène du passage ou l’auteur sacré. Sources : docs/notes_sources/illustrations.md.",
+		"psaumes": {
+			"propres": {
+				"1": [
+					"psaume-1"
+				],
+				"26": [
+					"psaume-26"
+				],
+				"38": [
+					"psaume-38"
+				],
+				"80": [
+					"psaume-80"
+				],
+				"97": [
+					"psaume-97"
+				],
+				"109": [
+					"psaume-109",
+					"trinite"
+				],
+				"6": [
+					"psaume-penitence",
+					"david-penitent"
+				],
+				"31": [
+					"psaume-penitence",
+					"david-penitent"
+				],
+				"37": [
+					"psaume-penitence",
+					"david-penitent"
+				],
+				"50": [
+					"psaume-penitence",
+					"david-penitent"
+				],
+				"101": [
+					"psaume-penitence",
+					"david-penitent"
+				],
+				"129": [
+					"psaume-penitence",
+					"david-penitent"
+				],
+				"142": [
+					"psaume-penitence",
+					"david-penitent"
+				]
+			},
+			"defaut": [
+				"psautier",
+				"david"
+			]
+		},
+		"cantiques": {
+			"Benedictus": [
+				"zacharie"
+			],
+			"Magnificat": [
+				"visitation"
+			],
+			"Nunc dimittis": [
+				"presentation"
+			]
+		},
+		"lecons": {
+			"livres": {
+				"Pr, Qo, Ct, Sg, Si": [
+					"sagesse",
+					"salomon"
+				],
+				"Is, Jr, Lm, Ba, Ez, Dn, Os, Jl, Am, Ab, Jon, Mi, Na, Ha, So, Ag, Za, Ml": [
+					"prophete"
+				]
+			},
+			"defaut": [
+				"prophete",
+				"sagesse"
+			]
+		},
+		"hymne": {
+			"romain": [
+				"choeur",
+				"anges-musiciens"
+			],
+			"parvum": [
+				"anges-musiciens",
+				"choeur",
+				"vierge"
+			],
+			"sacre-coeur": [
+				"anges-musiciens",
+				"choeur",
+				"eucharistie"
+			]
+		},
+		"oraison": {
+			"romain": [
+				"christ-majeste",
+				"majeste",
+				"face"
+			],
+			"parvum": [
+				"vierge"
+			],
+			"sacre-coeur": [
+				"sacre-coeur",
+				"precieux-sang",
+				"face",
+				"christ-majeste"
+			]
+		}
+	},
 	"lectures": {
 		"description": "L’œuvre de chaque lecture. « livres » : l’auteur sacré ou la figure du livre ; « episodes » : référence dans Crampon → scène, la principale du chapitre d’abord ; « somme » : question de la Iª pars → sujets ; « recueils » : sujets d’un livre, puis de ses entrées par leur clé, « jours » : fêtes à date fixe ; « pages » : les autres pages. Une page absente suit le jour. Voir docs/notes_sources/illustrations.md.",
 		"livres": {
@@ -11749,6 +11865,1356 @@
 			"centre": [
 				50,
 				0
+			]
+		},
+		{
+			"id": "david-yeux-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-26"
+			],
+			"titre": "David montre ses yeux (psaume 26), Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 277v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S14",
+			"fichier": "https://media.getty.edu/iiif/image/b010f5d9-4242-4b23-ac09-176ae97d1628/pct:63.83,18.1,32.08,21.34/!558,532/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 532,
+			"couleur": 30.9,
+			"fond": "#96765b",
+			"grand": [
+				1200,
+				1146
+			]
+		},
+		{
+			"id": "david-bouche-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-38"
+			],
+			"titre": "David montre sa bouche (psaume 38), Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 281",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/107SNV",
+			"fichier": "https://media.getty.edu/iiif/image/18d4edd9-7a43-4b1c-a93f-54572de7bc89/pct:5.56,30.1,31.82,24.38/!558,603/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 603,
+			"couleur": 29.9,
+			"fond": "#66554b",
+			"grand": [
+				1200,
+				1298
+			]
+		},
+		{
+			"id": "david-cloches-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-80",
+				"psautier"
+			],
+			"titre": "David joue des cloches (psaume 80), Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 290v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TW4",
+			"fichier": "https://media.getty.edu/iiif/image/f164e09f-a761-4506-8de1-187b8bc3ee73/pct:23.44,39.55,35.39,23.3/!558,524/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 524,
+			"couleur": 33.6,
+			"fond": "#77736f",
+			"grand": [
+				1200,
+				1128
+			]
+		},
+		{
+			"id": "david-bouche-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-38"
+			],
+			"titre": "David montre sa bouche (psaume 38), psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 52v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RXK",
+			"fichier": "https://media.getty.edu/iiif/image/41993434-4715-4e24-977b-a969dd14d421/pct:31.04,42.37,39.35,22.04/!558,467/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 467,
+			"couleur": 32.7,
+			"fond": "#5c5f65",
+			"grand": [
+				1200,
+				1007
+			]
+		},
+		{
+			"id": "david-harpe-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier"
+			],
+			"titre": "David joue de la harpe, psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 61v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/107SGD",
+			"fichier": "https://media.getty.edu/iiif/image/db8ce4d3-3201-4423-a3f8-4babb893aca8/pct:27.86,18.3,21.68,12.43/!558,491/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 491,
+			"couleur": 24.1,
+			"fond": "#715d55",
+			"grand": [
+				803,
+				707
+			]
+		},
+		{
+			"id": "david-onction-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-26"
+			],
+			"titre": "L’Onction de David (psaume 26), psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 32v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103RXH",
+			"fichier": "https://media.getty.edu/iiif/image/a2d0bd16-62c6-4695-a370-2c5c75c8bec1/pct:34,21.05,37.63,22.96/!558,499/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 499,
+			"couleur": 32.4,
+			"fond": "#695757",
+			"grand": [
+				1200,
+				1074
+			]
+		},
+		{
+			"id": "david-genoux-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier",
+				"psaume-penitence"
+			],
+			"titre": "David à genoux en prière, psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 5",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CV3",
+			"fichier": "https://media.getty.edu/iiif/image/c495aa1c-8d84-4544-a2c0-0d4f88e0da9c/pct:9.99,43.22,22.5,11.72/!558,429/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 429,
+			"couleur": 37.6,
+			"fond": "#595058",
+			"grand": [
+				914,
+				704
+			]
+		},
+		{
+			"id": "david-prie-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier"
+			],
+			"titre": "David en prière, psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 205",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/108FT2",
+			"fichier": "https://media.getty.edu/iiif/image/0d608f20-21d6-4187-8dd0-92acb1d9474b/pct:6.64,13.96,22.67,12.47/!558,460/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 460,
+			"couleur": 26.2,
+			"fond": "#705f5d",
+			"grand": [
+				883,
+				729
+			]
+		},
+		{
+			"id": "david-dieu-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier"
+			],
+			"titre": "David montre Dieu, psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 139v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/108ES7",
+			"fichier": "https://media.getty.edu/iiif/image/1eefab73-360d-4896-be07-203f7da29272/pct:25.08,26.48,24.43,10.92/!558,372/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 556,
+			"h": 372,
+			"couleur": 31.6,
+			"fond": "#5e4a4e",
+			"grand": [
+				924,
+				618
+			]
+		},
+		{
+			"id": "clercs-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-97",
+				"choeur"
+			],
+			"titre": "Clercs au chœur (psaume 97), psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 138v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105SZ3",
+			"fichier": "https://media.getty.edu/iiif/image/733012b8-b6e3-4578-9b6d-fc2527514f0e/pct:25.27,36.69,39.88,22.66/!558,483/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 483,
+			"couleur": 28.8,
+			"fond": "#6f6162",
+			"grand": [
+				1200,
+				1040
+			]
+		},
+		{
+			"id": "clercs-livre-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"choeur"
+			],
+			"titre": "Trois clercs chantent dans un livre, psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 210",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CXG",
+			"fichier": "https://media.getty.edu/iiif/image/8ece3ec6-0cab-4818-ab4f-6fc1684364b2/pct:9.39,28.22,21.9,12.28/!558,468/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 468,
+			"couleur": 22.3,
+			"fond": "#72615c",
+			"grand": [
+				844,
+				710
+			]
+		},
+		{
+			"id": "clercs-lutrin-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"choeur"
+			],
+			"titre": "Clercs au lutrin, psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 214v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CXP",
+			"fichier": "https://media.getty.edu/iiif/image/a66cc688-b7d3-460a-b6ec-5501f4a16928/pct:26.22,16.72,24.71,12.28/!558,427/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 556,
+			"h": 427,
+			"couleur": 25.0,
+			"fond": "#655c56",
+			"grand": [
+				934,
+				717
+			]
+		},
+		{
+			"id": "trinite-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-109"
+			],
+			"titre": "La Trinité (psaume 109), psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 162",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105SZ6",
+			"fichier": "https://media.getty.edu/iiif/image/28d5c9d3-36bb-4d62-961f-38b66a540bbf/pct:12.09,10.01,37.35,24.06/!558,542/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 558,
+			"h": 542,
+			"couleur": 21.9,
+			"fond": "#776968",
+			"grand": [
+				1200,
+				1166
+			]
+		},
+		{
+			"id": "ange-trompette-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"anges-musiciens"
+			],
+			"titre": "Un ange sonne de la trompette, psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 231v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105SZ8",
+			"fichier": "https://media.getty.edu/iiif/image/f0325d1d-c52b-4093-9334-f71bad54c397/pct:29.52,56.04,19.68,13.01/!558,563/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 563,
+			"couleur": 20.2,
+			"fond": "#655a57",
+			"grand": [
+				729,
+				737
+			]
+		},
+		{
+			"id": "anges-prient-bute",
+			"genre": "enluminure",
+			"sujets": [
+				"anges-musiciens"
+			],
+			"titre": "Deux anges en prière, psautier",
+			"auteur": "Maître de Bute",
+			"date": "v. 1285",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "92.MK.92, fol. 223v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/109CXR",
+			"fichier": "https://media.getty.edu/iiif/image/dad265a6-4d11-47ae-8b1c-b77223f197e3/pct:25.96,49.25,25.14,9.98/!558,339/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 556,
+			"h": 339,
+			"couleur": 24.7,
+			"fond": "#6a5d57",
+			"grand": [
+				964,
+				588
+			],
+			"niche": true
+		},
+		{
+			"id": "trinite-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-109"
+			],
+			"titre": "La Trinité, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 3v",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/105TV4",
+			"fichier": "https://media.getty.edu/iiif/image/fdf8bee9-cd97-423b-a303-1535f304fa7f/pct:17.36,9.19,35.16,19.9/!558,449/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 557,
+			"h": 449,
+			"couleur": 37.7,
+			"fond": "#67544d",
+			"grand": [
+				1200,
+				967
+			]
+		},
+		{
+			"id": "majeste-evangelistes-mandeville",
+			"genre": "enluminure",
+			"sujets": [
+				"christ-majeste"
+			],
+			"titre": "Le Christ en majesté et les quatre évangélistes, Bible historiale",
+			"auteur": "Maître de Jean de Mandeville",
+			"date": "v. 1360-1370",
+			"musee": "J. Paul Getty Museum, Los Angeles",
+			"inventaire": "84.MA.40.1, fol. 1",
+			"licence": "CC0",
+			"page": "https://www.getty.edu/art/collection/object/103S10",
+			"fichier": "https://media.getty.edu/iiif/image/6b29ffe8-e3f7-4d6f-add2-0db739097be8/pct:10.48,10.14,72.81,43.91/!558,456/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 556,
+			"h": 456,
+			"couleur": 34.3,
+			"fond": "#746c69",
+			"grand": [
+				1200,
+				984
+			]
+		},
+		{
+			"id": "david-scribe-cypres",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier"
+			],
+			"titre": "Initiale S, le roi David écrit, livre de chœur",
+			"auteur": "Maître des Cyprès",
+			"date": "années 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1964.8.1218",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.48370.html",
+			"fichier": "https://api.nga.gov/iiif/36c914f5-8fef-4c76-ab62-62d432ada785/pct:12,10,81,81/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 14,
+				"lisere": 3
+			},
+			"or": true,
+			"l": 560,
+			"h": 584,
+			"couleur": 32.4,
+			"fond": "#a98c6f",
+			"grand": [
+				1200,
+				1252
+			]
+		},
+		{
+			"id": "david-oratoire-cypres",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier",
+				"psaume-penitence"
+			],
+			"titre": "Initiale N, David en prière, livre de chœur",
+			"auteur": "Maître des Cyprès",
+			"date": "années 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1964.8.1225",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.48377.html",
+			"fichier": "https://api.nga.gov/iiif/48dc2f7b-eb25-40a2-9a37-8aea6fd417f2/pct:11,9,89,81/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 14,
+				"lisere": 3
+			},
+			"or": true,
+			"l": 560,
+			"h": 477,
+			"couleur": 33.7,
+			"fond": "#9a7c6f",
+			"grand": [
+				1200,
+				1022
+			]
+		},
+		{
+			"id": "david-initiale-i-cypres",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier"
+			],
+			"titre": "Initiale I, avec David, livre de chœur",
+			"auteur": "Maître des Cyprès",
+			"date": "années 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1964.8.1227",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.48379.html",
+			"fichier": "https://api.nga.gov/iiif/16329690-f370-40b0-8b6c-fab4b20d9729/pct:14,11,70,76/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd",
+					"g",
+					"d"
+				],
+				"seuil": 16,
+				"lisere": 3
+			},
+			"or": true,
+			"l": 560,
+			"h": 731,
+			"couleur": 31.2,
+			"fond": "#aa8b77",
+			"grand": [
+				1200,
+				1566
+			]
+		},
+		{
+			"id": "david-rouleau-cypres",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier"
+			],
+			"titre": "Initiale D, David au rouleau, livre de chœur",
+			"auteur": "Maître des Cyprès",
+			"date": "années 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1964.8.1230",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.48382.html",
+			"fichier": "https://api.nga.gov/iiif/2a4bbfd6-3d5a-44dd-8338-c0e9ea700b94/pct:7,9,87,82/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 14,
+				"lisere": 3
+			},
+			"or": true,
+			"l": 560,
+			"h": 499,
+			"couleur": 35.7,
+			"fond": "#957a71",
+			"grand": [
+				1200,
+				1070
+			]
+		},
+		{
+			"id": "moines-choeur-cypres",
+			"genre": "enluminure",
+			"sujets": [
+				"choeur"
+			],
+			"titre": "Initiale T, moines bénédictins chantant devant un autel, livre de chœur",
+			"auteur": "Maître des Cyprès",
+			"date": "années 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1964.8.1219",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.48371.html",
+			"fichier": "https://api.nga.gov/iiif/b977a33d-ccab-4ad5-a500-bacd517662a4/pct:8,5,90,88/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 14,
+				"lisere": 3
+			},
+			"or": true,
+			"l": 560,
+			"h": 507,
+			"couleur": 33.0,
+			"fond": "#9b8771",
+			"grand": [
+				1200,
+				1086
+			]
+		},
+		{
+			"id": "prophete-cypres",
+			"genre": "enluminure",
+			"sujets": [
+				"prophete"
+			],
+			"titre": "Initiale L, un prophète de l’Ancien Testament, livre de chœur",
+			"auteur": "Maître des Cyprès",
+			"date": "années 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1964.8.1229",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.48381.html",
+			"fichier": "https://api.nga.gov/iiif/f952d30a-ca0c-4f50-8796-e980e6e51db6/pct:2,2,97,96/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 14,
+				"lisere": 3
+			},
+			"or": true,
+			"l": 560,
+			"h": 544,
+			"couleur": 39.1,
+			"fond": "#8b7669",
+			"grand": [
+				1200,
+				1167
+			]
+		},
+		{
+			"id": "prophete-lorenzo",
+			"genre": "enluminure",
+			"sujets": [
+				"prophete"
+			],
+			"titre": "Initiale E, un prophète en prière",
+			"auteur": "Lorenzo Monaco",
+			"date": "1410-1413",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1950.1.8",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.37044.html",
+			"fichier": "https://api.nga.gov/iiif/21cfbfc9-0391-498b-88ef-3588be9d65c7/pct:1,1,97,91/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"or": true,
+			"l": 560,
+			"h": 560,
+			"couleur": 37.1,
+			"fond": "#997f6a",
+			"grand": [
+				1200,
+				1201
+			]
+		},
+		{
+			"id": "enfants-strozzi",
+			"genre": "enluminure",
+			"sujets": [
+				"choeur"
+			],
+			"titre": "Initiale Q, une procession d’enfants",
+			"auteur": "Zanobi Strozzi",
+			"date": "années 1430",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "2013.130.1",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.75789.html",
+			"fichier": "https://api.nga.gov/iiif/21154a85-2f87-4d27-8721-4cd74714fffe/pct:5,8,90,86/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"or": true,
+			"l": 560,
+			"h": 547,
+			"couleur": 34.1,
+			"fond": "#96877c",
+			"grand": [
+				1200,
+				1171
+			]
+		},
+		{
+			"id": "reine-anges-lucie",
+			"genre": "tableau",
+			"sujets": [
+				"anges-musiciens"
+			],
+			"titre": "Marie, Reine du Ciel, et le concert des anges",
+			"auteur": "Maître de la Légende de sainte Lucie",
+			"date": "v. 1485-1500",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1952.2.13",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.41595.html",
+			"fichier": "https://api.nga.gov/iiif/ffb111b5-5cc1-41f8-918f-c8a973709d0c/full/!560,840/0/default.jpg",
+			"l": 548,
+			"h": 672,
+			"couleur": 31.3,
+			"fond": "#715b4b",
+			"grand": [
+				1200,
+				1470
+			]
+		},
+		{
+			"id": "couronnement-anges-gaddi",
+			"genre": "tableau",
+			"sujets": [
+				"anges-musiciens"
+			],
+			"titre": "Le Couronnement de la Vierge, avec six anges",
+			"auteur": "Agnolo Gaddi",
+			"date": "v. 1390",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1939.1.203",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.344.html",
+			"fichier": "https://api.nga.gov/iiif/6114c95d-1c1a-4785-88d1-c138e246adeb/pct:0.5,0.5,99,99/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd"
+				],
+				"seuil": 10
+			},
+			"or": true,
+			"l": 408,
+			"h": 840,
+			"couleur": 17.1,
+			"fond": "#bc9a76",
+			"grand": [
+				873,
+				1800
+			]
+		},
+		{
+			"id": "zacharie-annonce",
+			"genre": "enluminure",
+			"sujets": [
+				"zacharie"
+			],
+			"titre": "L’Ange apparaît à Zacharie dans le Temple",
+			"auteur": "Italie",
+			"date": "v. 1400",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1948.11.131",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.34775.html",
+			"fichier": "https://api.nga.gov/iiif/fb3a810a-217c-47df-a7ab-da6f893667d3/pct:1,1,98,98/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"l": 548,
+			"h": 840,
+			"couleur": 34.6,
+			"fond": "#908b80",
+			"grand": [
+				1175,
+				1800
+			]
+		},
+		{
+			"id": "naissance-baptiste-italie",
+			"genre": "enluminure",
+			"sujets": [
+				"zacharie"
+			],
+			"titre": "La Naissance de saint Jean-Baptiste, et Zacharie écrit son nom",
+			"auteur": "Italie",
+			"date": "fin du XIIIe siècle",
+			"musee": "National Gallery of Art, Washington",
+			"inventaire": "1950.1.7",
+			"licence": "CC0",
+			"page": "https://www.nga.gov/collection/art-object-page.37043.html",
+			"fichier": "https://api.nga.gov/iiif/3692dff0-2e3d-4ffa-bcbd-e7b1cae05cdb/pct:23,2,73.5,78/!560,840/0/default.jpg",
+			"recadrage": [
+				0,
+				0,
+				0,
+				0
+			],
+			"or": true,
+			"l": 560,
+			"h": 820,
+			"couleur": 34.3,
+			"fond": "#937961",
+			"grand": [
+				1200,
+				1757
+			]
+		},
+		{
+			"id": "david-beatus-liege",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-1",
+				"psautier"
+			],
+			"titre": "Initiale B (Beatus vir), David à la harpe et Goliath, psautier",
+			"auteur": "Flandre, Liège (?)",
+			"date": "v. 1260",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1953.145.1",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1953.145.1",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1953.145.1/1953.145.1_print.jpg",
+			"recadrage": [
+				24.6,
+				12.8,
+				9.8,
+				17.5
+			],
+			"or": true,
+			"l": 560,
+			"h": 825,
+			"couleur": 23.1,
+			"fond": "#827562",
+			"grand": [
+				1200,
+				1769
+			]
+		},
+		{
+			"id": "david-luth-bologne",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-80",
+				"psautier"
+			],
+			"titre": "Initiale E (Exsultate Deo), David joue du luth, psautier de chœur",
+			"auteur": "Italie, Bologne",
+			"date": "v. 1408",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1953.641",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1953.641",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1953.641/1953.641_print.jpg",
+			"recadrage": [
+				22.4,
+				57.3,
+				49,
+				19.5
+			],
+			"l": 560,
+			"h": 610,
+			"couleur": 39.1,
+			"fond": "#78756d",
+			"grand": [
+				724,
+				789
+			]
+		},
+		{
+			"id": "david-autel-oxford",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier",
+				"psaume-penitence"
+			],
+			"titre": "Initiale D, David devant l’autel (psaume 101), psautier",
+			"auteur": "Angleterre, Oxford (?)",
+			"date": "v. 1270-1280",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2006.8",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2006.8",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2006.8/2006.8_print.jpg",
+			"recadrage": [
+				15.2,
+				45.4,
+				43.4,
+				22.4
+			],
+			"or": true,
+			"l": 560,
+			"h": 571,
+			"couleur": 26.6,
+			"fond": "#857368",
+			"grand": [
+				1072,
+				1094
+			]
+		},
+		{
+			"id": "david-livre-oxford",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier"
+			],
+			"titre": "Initiale E, David assis avec un livre, psautier",
+			"auteur": "Angleterre, Oxford (?)",
+			"date": "v. 1270-1280",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1999.124",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1999.124",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1999.124/1999.124_print.jpg",
+			"recadrage": [
+				21.2,
+				36.7,
+				56.4,
+				47.4
+			],
+			"or": true,
+			"l": 560,
+			"h": 524,
+			"couleur": 30.8,
+			"fond": "#907868",
+			"grand": [
+				577,
+				540
+			]
+		},
+		{
+			"id": "david-onction-france",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-26"
+			],
+			"titre": "Initiale D (Dominus illuminatio mea), Samuel sacre David, psautier",
+			"auteur": "France du Nord-Est",
+			"date": "v. 1270-1290",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1985.82",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1985.82",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1985.82/1985.82_print.jpg",
+			"recadrage": [
+				15.5,
+				52,
+				50.2,
+				23
+			],
+			"or": true,
+			"l": 560,
+			"h": 546,
+			"couleur": 22.5,
+			"fond": "#7a726a",
+			"grand": [
+				872,
+				850
+			]
+		},
+		{
+			"id": "david-psalterion",
+			"genre": "enluminure",
+			"sujets": [
+				"psaume-1",
+				"psautier"
+			],
+			"titre": "Initiale B (Beatus vir), David joue du psaltérion, psautier de chœur",
+			"auteur": "Maître des Vitæ imperatorum",
+			"date": "v. 1430-1450",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "2011.50",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/2011.50",
+			"fichier": "https://openaccess-cdn.clevelandart.org/2011.50/2011.50_print.jpg",
+			"recadrage": [
+				4,
+				4.5,
+				3.5,
+				4.5
+			],
+			"or": true,
+			"l": 560,
+			"h": 535,
+			"couleur": 35.3,
+			"fond": "#8d7772",
+			"grand": [
+				1200,
+				1145
+			]
+		},
+		{
+			"id": "david-giraldi",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier"
+			],
+			"titre": "Initiale A, avec le roi David, livre de chœur",
+			"auteur": "Guglielmo Giraldi",
+			"date": "v. 1470-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1953.21",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1953.21",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1953.21/1953.21_print.jpg",
+			"recadrage": [
+				2,
+				3,
+				3,
+				3
+			],
+			"detourage": {
+				"depuis": [
+					"hg",
+					"hd",
+					"bg",
+					"bd"
+				],
+				"seuil": 18,
+				"lisere": 3
+			},
+			"or": true,
+			"l": 560,
+			"h": 546,
+			"couleur": 37.2,
+			"fond": "#76777e",
+			"grand": [
+				1200,
+				1171
+			]
+		},
+		{
+			"id": "majeste-prophetes-florence",
+			"genre": "enluminure",
+			"sujets": [
+				"christ-majeste"
+			],
+			"titre": "Initiale A, le Christ en majesté, le roi David et les prophètes, graduel",
+			"auteur": "Italie, Florence (?)",
+			"date": "v. 1300-1340",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1952.107",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1952.107",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1952.107/1952.107_print.jpg",
+			"recadrage": [
+				6.5,
+				11,
+				6.5,
+				12.5
+			],
+			"or": true,
+			"l": 560,
+			"h": 552,
+			"couleur": 23.7,
+			"fond": "#8a8478",
+			"grand": [
+				1200,
+				1183
+			]
+		},
+		{
+			"id": "moines-vierge-italie",
+			"genre": "enluminure",
+			"sujets": [
+				"choeur"
+			],
+			"titre": "Initiale S, la Vierge et les anges, et des moines qui chantent, graduel",
+			"auteur": "Italie du Sud",
+			"date": "v. 1270",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1951.313",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1951.313",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1951.313/1951.313_print.jpg",
+			"recadrage": [
+				13.8,
+				42,
+				47.2,
+				25.2
+			],
+			"l": 560,
+			"h": 650,
+			"couleur": 21.2,
+			"fond": "#847d7a",
+			"grand": [
+				961,
+				1115
+			]
+		},
+		{
+			"id": "salomon-giraldi",
+			"genre": "enluminure",
+			"sujets": [
+				"sagesse"
+			],
+			"titre": "Initiale D, le roi Salomon, livre de chœur",
+			"auteur": "Guglielmo Giraldi",
+			"date": "v. 1470-1480",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1951.548",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1951.548",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1951.548/1951.548_print.jpg",
+			"recadrage": [
+				8,
+				7,
+				7,
+				9.5
+			],
+			"or": true,
+			"l": 560,
+			"h": 628,
+			"couleur": 49.3,
+			"fond": "#5f4856",
+			"grand": [
+				1200,
+				1345
+			]
+		},
+		{
+			"id": "cour-celeste-gherarducci",
+			"genre": "enluminure",
+			"sujets": [
+				"anges-musiciens"
+			],
+			"titre": "Initiale G (Gaudeamus omnes), la Cour céleste, graduel",
+			"auteur": "Don Silvestro dei Gherarducci",
+			"date": "1371-1377",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1930.105",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1930.105",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1930.105/1930.105_print.jpg",
+			"recadrage": [
+				4,
+				3.6,
+				4,
+				3.6
+			],
+			"or": true,
+			"l": 560,
+			"h": 603,
+			"couleur": 26.3,
+			"fond": "#a19685",
+			"grand": [
+				1200,
+				1292
+			]
+		},
+		{
+			"id": "prophete-monaco",
+			"genre": "enluminure",
+			"sujets": [
+				"prophete"
+			],
+			"titre": "Initiale D, un prophète, graduel",
+			"auteur": "Lorenzo Monaco",
+			"date": "1409-1410",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1949.536",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1949.536",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1949.536/1949.536_print.jpg",
+			"recadrage": [
+				11,
+				14,
+				5,
+				9
+			],
+			"or": true,
+			"l": 560,
+			"h": 525,
+			"couleur": 34.4,
+			"fond": "#584c37",
+			"grand": [
+				1200,
+				1125
+			]
+		},
+		{
+			"id": "naissance-baptiste-flandes",
+			"genre": "tableau",
+			"sujets": [
+				"zacharie"
+			],
+			"titre": "La Naissance de saint Jean-Baptiste, et son nom",
+			"auteur": "Juan de Flandes",
+			"date": "1496-1499",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1975.3",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1975.3",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1975.3/1975.3_print.jpg",
+			"recadrage": [
+				0.5,
+				0.5,
+				0.5,
+				0.5
+			],
+			"l": 460,
+			"h": 840,
+			"couleur": 15.4,
+			"fond": "#524936",
+			"grand": [
+				986,
+				1800
+			]
+		},
+		{
+			"id": "david-bourdichon",
+			"genre": "enluminure",
+			"sujets": [
+				"psautier",
+				"psaume-penitence"
+			],
+			"titre": "Le roi David (psaume 50), livre d’heures",
+			"auteur": "Jean Bourdichon",
+			"date": "v. 1500",
+			"musee": "Cleveland Museum of Art",
+			"inventaire": "1985.81",
+			"licence": "CC0",
+			"page": "https://clevelandart.org/art/1985.81",
+			"fichier": "https://openaccess-cdn.clevelandart.org/1985.81/1985.81_print.jpg",
+			"recadrage": [
+				16.2,
+				10.5,
+				61.9,
+				49.7
+			],
+			"l": 333,
+			"h": 840,
+			"couleur": 26.8,
+			"fond": "#8c8083",
+			"grand": [
+				536,
+				1353
 			]
 		}
 	],
