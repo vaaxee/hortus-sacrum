@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { choisir, clesDuJour, entreesDuJour, rangParcours, recueilDuMois, type Recueil } from './meditations.ts';
 
@@ -84,5 +85,27 @@ describe('novembre : Berlioux et Palatin alternent d’une année civile à l’
 		}
 		expect(recueilDuMois('2027-05-03')).toBe('mois-marie');
 		expect(recueilDuMois('2027-12-03')).toBeUndefined();
+	});
+});
+
+describe('leçons du Bréviaire (engine/recueils/breviaire.py)', () => {
+	const { entrees } = JSON.parse(readFileSync(new URL('../../../data/recueils/breviaire.json', import.meta.url), 'utf-8')) as {
+		entrees: { cle: string; titre: string; titre_la?: string; corps: string; latin?: string }[];
+	};
+	it('aucun code du fichier d’origine ne reste dans un titre ou une leçon', () => {
+		// en-têtes de section, conditions de rubriques, renvois, suites de ligne, champs du calendrier
+		const code = /\[(?!\/?r\]|de l’Église\])|\((sed |nisi )?(rubrica|communi) |^\(|@|~|;;|\bs\/.*\/|^[!$&_]|<\w/m;
+		for (const e of entrees) for (const t of [e.titre, e.corps, e.titre_la, e.latin]) expect(t ?? '', e.cle).not.toMatch(code);
+	});
+	it('chaque leçon une fois, dans l’édition des rubriques de 1911', () => {
+		for (const e of entrees)
+			for (const t of [e.corps, e.latin ?? '']) {
+				const titres = t.match(/^## .*$/gm) ?? [];
+				expect(new Set(titres).size, e.cle).toBe(titres.length);
+			}
+		const thomas = entrees.find((e) => e.cle === 'O:Sancti/03-07')!;
+		expect(thomas.corps.match(/^## .*$/gm)).toEqual(['## Leçon IV', '## Leçon V', '## Leçon VI']);
+		expect(thomas.corps).toContain('Léon XIII');
+		expect(entrees.find((e) => e.cle === 'O:Sancti/01-03')!.titre).toBe('Octave de saint Jean, Apôtre et Évangéliste');
 	});
 });

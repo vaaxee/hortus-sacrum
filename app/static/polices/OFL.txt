@@ -5,7 +5,7 @@ Toutes sont sous licence SIL Open Font License 1.1 (texte complet plus bas). Fic
 format WOFF2. EB Garamond, Cormorant Garamond, Manrope, Caudex et les croix de Noto sont réduits aux signes latins, grecs et
 liturgiques ; Almendra et IM Fell English, dont le nom est réservé, sont livrées avec tous leurs signes.
 
-- EB Garamond
+- EB Garamond (romain : sans la forme locale du latin, « locl » LAT, qui écrivait tous les u en v)
   Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
 - Cormorant Garamond
   Copyright 2015 The Cormorant Project Authors (https://github.com/CatharsisFonts/Cormorant)

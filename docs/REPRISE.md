@@ -36,6 +36,14 @@ Chaque push sur `main` reconstruit automatiquement https://hortus-sacrum.vercel.
 - Livraison des textes aux appareils existants : étapes de migration dans `app/src/lib/seed.ts` (une méta par étape ; ne pas écraser ce que l'utilisateur a modifié, comparer `modifieLe === DEPART`).
 - Polices : livrées avec l'app (`app/static/polices`, `lib/design/polices.css`, licence OFL dans `OFL.txt`), plus rien chez Google.
   ✠ et ☩ manquent à EB Garamond : la famille « Croix » (Noto Sans Symbols) les donne.
+  EB Garamond romain écrivait tous les u latins en v (forme locale `locl` de `lang="la"`) : la règle est retirée des trois
+  fichiers `ebgaramond-*-normal.woff2` (26 déc., décision de l'utilisateur ; système « LAT » de la table GSUB). Si la police est
+  reprise de Google Fonts, refaire ce retrait : `latin-et-texte-agrandi.spec.ts` le vérifie.
+- Texte agrandi à 150 % au téléphone (26 déc.) : les titres (`--hs-t3` à `--hs-t6`) et les noms des onglets ne grandissent que de la
+  place disponible, le reste suit le réglage ; à 100 %, rien ne change. Même test.
+- `data/recueils/breviaire.json` se régénère par `python3 engine/recueils/breviaire.py` : les conditions et renvois de Divinum
+  Officium y sont tranchés par `engine/office/lire.py` (« Divino Afflatu - 1954 »). Aucune `revision` : les recueils sont lus dans le
+  fichier livré, pas recopiés dans la base.
 - Finitions de l'audit du 24 décembre : la carte de communion est une étape de l'historique (`page.state.carte`), donc le bouton
   retour du téléphone la ferme ; le médaillon des récitations n'ajoute que, seule la case décoche ; décocher ne ramène pas à la
   liste ; les paragraphes latins sont annoncés `lang="la"` au rendu (`langueDuLatin`), sans toucher aux textes.
