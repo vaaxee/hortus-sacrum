@@ -16,7 +16,8 @@ Références : `docs/conception/REFONTE_2026-11-18.md` § 5 (format DO, import h
 - **Latin d'abord.** Le français seulement quand sa source ancienne est identifiée ; les fichiers `Francais` de DO ne
   disent pas leur édition. Bréviaire romain : français de **Fillion** (1917) en regard des psaumes et cantiques
   (`data/office/breviaire-fr/psautier-fillion.json`, chargeur `app/src/lib/office/psautier-fr.ts`, bouton « Latin seul ») ;
-  **Hugueny** pour le reste, pas encore transcrit (décision du 22 nov., REFONTE § 5.5).
+  **Hugueny** pour le reste (décision du 22 nov., REFONTE § 5.5) : oraisons des saints transcrites
+  (`oraisons-hugueny.json`, chargeur `oraisons-fr.ts`, fondues dans la prière de sainte Gertrude), le reste à faire.
 - Composants communs réutilisés (psaumes, hymnes, prières `$Pater noster`…), jamais recopiés 365 fois.
 - Office compté dans « Lectures du jour » : le Petit bréviaire du Sacré-Cœur ; Bréviaire romain et Officium parvum
   proposés sans être comptés. Aucun rappel aux heures canoniales par défaut.

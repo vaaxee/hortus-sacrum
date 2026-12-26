@@ -10,13 +10,8 @@
 	import { rendre, rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
-	import { db } from '#lib/db.ts';
-	import { avecLeNom, priereDuSaint } from '#lib/gertrude.ts';
-	import { oraisonDuJour } from '#lib/office/breviaire.ts';
-
-	/** « 235 » → « p. 235 » ; « p. 235-237 (PDF …) » tel quel. */
-	const pages = (p: string) => (p.startsWith('p.') ? p : `p. ${p}`);
-	import type { Texte } from '#lib/types.ts';
+	import { priereDuSaintVivante } from '#lib/priere-du-saint.svelte.ts';
+	import SourcesPriereDuSaint from '#lib/SourcesPriereDuSaint.svelte';
 
 	/** Office du jour et vie du saint : leçons du IIe nocturne du Bréviaire (Divino Afflatu), français et latin. */
 	const laDate = dateDeLaPage({ priere: true });
@@ -42,25 +37,12 @@
 	const lecons = $derived<EntreeRecueil | undefined>(
 		breviaire && fichier ? breviaire.entrees.find((e) => e.cle === `O:${fichier}`) : undefined
 	);
-	// à la fin des lectures : la prière de sainte Gertrude propre à la catégorie du saint, avec son nom (SPEC § 11)
-	const priere = $derived(jour ? priereDuSaint(jour.office, jour.est_fete_sanctorale) : null);
-	let texteGertrude = $state<Texte | undefined>();
-	$effect(() => {
-		const p = priere;
-		if (!p) {
-			texteGertrude = undefined;
-			return;
-		}
-		db.textes.get(p.id).then((t) => (texteGertrude = t && !t.supprimeLe ? t : undefined));
-	});
-	// l'oraison de la messe du saint (collecte, la même à Laudes), avant la prière de sainte Gertrude (décision du 22 déc.)
-	let oraison = $state<string | null>(null);
-	$effect(() => {
-		const d = date;
-		oraison = null;
-		if (!priere) return;
-		oraisonDuJour(d).then((o) => (oraison = o));
-	});
+	// à la fin des lectures : la prière de sainte Gertrude propre à la catégorie du saint, avec son nom (SPEC § 11), où
+	// l'oraison de sa messe est fondue (demande du 26 déc.)
+	const priere = priereDuSaintVivante(
+		() => date,
+		() => jour
+	);
 	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 </script>
 
@@ -108,39 +90,24 @@
 		{/if}
 		<LectureGueranger {date} {jour} titre="Dom Guéranger, L’Année liturgique" />
 
-		{#if priere && oraison}
-			<section class="page oraison" aria-label="Oraison de la messe du saint">
-				<article class="texte">
-					<p class="pc rub centre">Oraison de la messe</p>
-					<div class="lecture" lang="la">
-						<p class="rub">Orémus.</p>
-						{@html rendre(oraison)}
-					</div>
-				</article>
-				<aside class="marge" aria-label="Source">
-					<details open>
-						<summary><span class="pc">Source</span></summary>
-						<p class="imprime"><em>Missale Romanum</em>, collecte de la fête ; la même oraison à Laudes (rubriques de 1954)</p>
-						<p>Texte latin de Divinum Officium ; le français attend la transcription d’Hugueny (1934).</p>
-					</details>
-				</aside>
-			</section>
-		{/if}
-
-		{#if priere && texteGertrude}
+		{#if priere.v}
+			{@const p = priere.v}
 			<section class="page gertrude" aria-label="Prière de sainte Gertrude au saint du jour">
 				<article class="texte">
-					<p class="pc rub centre">{texteGertrude.titre}</p>
+					<p class="pc rub centre">{p.titre}</p>
 					<Pourquoi id="prog:gertrude-saint-du-jour" {date} />
-					<div class="lecture">{@html rendreLecture(avecLeNom(texteGertrude.corps, priere.nom))}</div>
+					<div class="lecture">{@html rendreLecture(p.corps)}</div>
+					{#if p.latin}
+						<details class="latin">
+							<summary>L’oraison en latin</summary>
+							<div class="lecture" lang="la">{@html rendre(p.latin)}</div>
+						</details>
+					{/if}
 				</article>
 				<aside class="marge" aria-label="Source">
 					<details open>
 						<summary><span class="pc">Source</span></summary>
-						<p class="imprime">
-							{texteGertrude.source.ouvrage}{#if texteGertrude.source.page}, {pages(texteGertrude.source.page)}{/if}
-						</p>
-						<p><a href="/prieres/{encodeURIComponent(texteGertrude.id)}">Ouvrir la prière</a></p>
+						<SourcesPriereDuSaint {p} />
 					</details>
 				</aside>
 			</section>
@@ -198,6 +165,13 @@
 		font-variant: small-caps;
 		letter-spacing: 0.04em;
 	}
+	.latin summary {
+		padding: 10px 0;
+		min-height: 44px;
+		font-size: 0.9375rem;
+		color: var(--hs-encre-douce);
+		cursor: pointer;
+	}
 	.marge {
 		max-width: var(--hs-mesure);
 		margin: var(--hs-e6) auto 0;
@@ -210,7 +184,7 @@
 		padding: 10px 0;
 		color: var(--hs-encre-douce);
 	}
-	.marge p {
+	.marge :global(p) {
 		margin: 0 0 12px;
 		font-size: 0.9375rem;
 		line-height: 1.45;

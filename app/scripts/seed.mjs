@@ -42,6 +42,11 @@ compact(
 	join(racine, 'data', 'office', 'breviaire-fr', 'psautier-fillion.json'),
 	join(cible, 'office', 'breviaire-fr', 'psautier-fillion.json')
 );
+// oraisons des fêtes de saints en français (Hugueny 1934), fondues dans la prière de sainte Gertrude (oraisons-fr.ts)
+compact(
+	join(racine, 'data', 'office', 'breviaire-fr', 'oraisons-hugueny.json'),
+	join(cible, 'office', 'breviaire-fr', 'oraisons-hugueny.json')
+);
 // Écriture sainte (engine/ecriture/bible.py) : un fichier par livre, la source à part
 mkdirSync(join(cible, 'ecriture'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'ecriture'))) {

@@ -1,5 +1,5 @@
-// Le saint du jour sous le Martyrologe (décision du 22 déc. 2026) : vie, oraison de la messe, prière de sainte Gertrude,
-// pour le saint dont on fait l'office seulement ; et l'oraison sur la page /saint.
+// Le saint du jour sous le Martyrologe (décision du 22 déc. 2026) : vie, prière de sainte Gertrude où l'oraison de la messe
+// est fondue (demande du 26 déc.), pour le saint dont on fait l'office seulement ; et la même prière sur la page /saint.
 import { expect, test } from '@playwright/test';
 
 test('3 décembre : saint François-Xavier sous le Martyrologe', async ({ page }) => {
@@ -13,11 +13,22 @@ test('3 décembre : saint François-Xavier sous le Martyrologe', async ({ page }
 	await expect(saint).toContainText('S. François-Xavier, Confesseur');
 	await saint.locator('summary', { hasText: 'Sa vie' }).click();
 	await expect(saint).toContainText('Leçon IV');
-	await saint.locator('summary', { hasText: 'Oraison de la messe' }).click();
-	await expect(saint).toContainText('Deus, qui Indiárum gentes beáti Francísci');
+	await expect(saint.locator('summary', { hasText: 'Oraison de la messe' })).toHaveCount(0);
 	await saint.locator('summary', { hasText: 'Prière de sainte Gertrude' }).click();
-	await expect(saint).toContainText('François-Xavier');
-	await expect(saint).not.toContainText('N...');
+	const priere = saint.locator('details.priere > .lecture');
+	await expect(priere).toContainText('François-Xavier');
+	await expect(priere).not.toContainText('N...');
+	await expect(priere.locator('p').last()).toHaveText(
+		/^O Dieu qui avez voulu réunir à votre Église les peuples des Indes.*Ainsi soit-il\.$/
+	);
+	expect((await priere.innerText()).match(/Ainsi soit-il|Amen/g)).toHaveLength(1);
+	await expect(saint).toContainText('traduction du P. Hugueny');
+	// le latin, une seule fois, à déplier
+	const latin = saint.locator('details.latin');
+	await expect(latin.locator('.lecture')).toBeHidden();
+	await latin.locator('summary').click();
+	await expect(latin.locator('.lecture')).toContainText('Deus, qui Indiárum gentes beáti Francísci');
+	expect((await page.locator('body').innerText()).split('Indiárum gentes')).toHaveLength(2);
 	expect(erreurs).toEqual([]);
 });
 
@@ -30,14 +41,20 @@ test('une férie : rien que les éloges du Martyrologe', async ({ page }) => {
 	await expect(martyrologe.getByRole('region', { name: 'Le saint du jour' })).toHaveCount(0);
 });
 
-test('la page du saint donne l’oraison de la messe avant la prière de sainte Gertrude', async ({ page }) => {
+test('la page du saint : l’oraison de la messe fondue dans la prière de sainte Gertrude', async ({ page }) => {
 	await page.goto('/saint?date=2027-01-15');
-	const oraison = page.getByRole('region', { name: 'Oraison de la messe du saint' });
-	await expect(oraison).toContainText('Deus, qui nos beáti Pauli Confessóris tui');
 	const gertrude = page.getByRole('region', { name: 'Prière de sainte Gertrude au saint du jour' });
-	await expect(gertrude).toBeVisible();
-	const [yo, yg] = await Promise.all([oraison.boundingBox(), gertrude.boundingBox()]);
-	expect(yo!.y).toBeLessThan(yg!.y);
+	await expect(gertrude.locator('.lecture').first()).toContainText('O Dieu qui nous réjouissez par la fête annuelle du bienheureux Paul');
+	await expect(page.getByRole('region', { name: 'Oraison de la messe du saint' })).toHaveCount(0);
+	await expect(gertrude.locator('details.latin')).toContainText('Deus, qui nos beáti Pauli Confessóris tui');
+});
+
+test('sans traduction ancienne, le latin tient la même place dans la prière', async ({ page }) => {
+	await page.goto('/saint?date=2027-09-03');
+	const gertrude = page.getByRole('region', { name: 'Prière de sainte Gertrude au saint du jour' });
+	await expect(gertrude.locator('.lecture p[lang="la"]')).toContainText('Deus, qui ad tuéndam cathólicam fidem');
+	await expect(gertrude.locator('details.latin')).toHaveCount(0);
+	expect((await gertrude.locator('.lecture').innerText()).match(/Ainsi soit-il|Amen/g)).toHaveLength(1);
 });
 
 test('29 septembre : la prière propre à saint Michel, tirée du livre de sainte Gertrude', async ({ page }) => {
