@@ -1,11 +1,11 @@
 <script lang="ts">
 	/**
-	 * Réglages techniques (compte, rappels, apparence, sauvegarde, corbeille), affichés en bas du Profil
+	 * Réglages techniques (rappels, apparence, sauvegarde, corbeille), affichés en bas du Profil
 	 * (REFONTE § 4.1 : un seul profil). L’ancienne adresse /reglages mène ici.
 	 */
 	import { direction, theme, type Direction, type Theme } from '#lib/apparence.ts';
 	import Badge from '#lib/Badge.svelte';
-	import { deconnecter, envoyerLien, etatSync, synchroniser, verifierCode } from '#lib/sync.ts';
+	import { etatSync } from '#lib/sync.ts';
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
 	import type { Texte } from '#lib/types.ts';
@@ -45,16 +45,6 @@
 		['latine', 'Latine'],
 		['grecque', 'Grecque, outremer et cobalt']
 	];
-	let courriel = $state('');
-	let lienEnvoye = $state('');
-	let erreurCompte = $state('');
-	async function demanderLien() {
-		erreurCompte = '';
-		if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(courriel.trim())) return (erreurCompte = 'Cette adresse de courriel n’est pas valide.');
-		const e = await envoyerLien(courriel);
-		if (e) erreurCompte = `Le lien n’a pas pu être envoyé : ${e}`;
-		else lienEnvoye = courriel.trim();
-	}
 	// rappels
 	let reglages = $state<ReglagesRappels | undefined>();
 	let messageRappels = $state('');
@@ -94,18 +84,6 @@
 		messageRappels = err ? `L’essai a échoué : ${err}` : 'Rappel d’essai envoyé : il arrive dans la minute.';
 	}
 
-	let code = $state('');
-	async function validerCode() {
-		erreurCompte = '';
-		const e = await verifierCode(lienEnvoye, code);
-		if (e) erreurCompte = `Ce code n’a pas été accepté : ${e}`;
-		else {
-			lienEnvoye = '';
-			code = '';
-		}
-	}
-
-	const heure = (iso: string) => new Date(iso).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
 	let message = $state('');
 	let attente: Sauvegarde | undefined = $state();
 	let aSupprimer: string | undefined = $state();
@@ -144,59 +122,6 @@
 </script>
 
 <div class="reglages">
-	<section>
-		<h3>Compte</h3>
-		{#if $etatSync.genre === 'deconnecte'}
-			<p class="petit">
-				Connectez-vous pour retrouver vos prières, votre liste et vos dévotions sur le téléphone et sur l’ordinateur. Sans compte, tout
-				reste sur cet appareil.
-			</p>
-			{#if lienEnvoye}
-				<p class="epreuve envoye">
-					Un courriel a été envoyé à <strong>{lienEnvoye}</strong>. Dans l’app installée sur l’écran d’accueil, saisissez ici le
-					<strong>code</strong> qu’il contient (le lien, lui, s’ouvre dans le navigateur).
-				</p>
-				<label
-					><span>Code reçu</span><input
-						type="text"
-						inputmode="numeric"
-						autocomplete="one-time-code"
-						maxlength="10"
-						bind:value={code}
-					/></label
-				>
-				<div class="rangee">
-					<button class="principal" disabled={code.replace(/\s/g, '').length < 6} onclick={validerCode}>Se connecter</button>
-					<button
-						class="discret"
-						onclick={() => {
-							lienEnvoye = '';
-							code = '';
-						}}>Changer d’adresse</button
-					>
-				</div>
-			{:else}
-				<label><span>Adresse de courriel</span><input type="text" inputmode="email" autocomplete="email" bind:value={courriel} /></label>
-				<div class="rangee"><button class="principal" onclick={demanderLien}>Recevoir un lien de connexion</button></div>
-			{/if}
-			{#if erreurCompte}<p class="erreur" role="alert">{erreurCompte}</p>{/if}
-		{:else}
-			<p>Connecté : <strong>{$etatSync.courriel}</strong></p>
-			<p class="petit" role="status">
-				{#if $etatSync.genre === 'en_cours'}Synchronisation en cours…
-				{:else if $etatSync.genre === 'a_jour'}À jour, synchronisé à {heure($etatSync.quand)}.
-				{:else if $etatSync.genre === 'erreur'}La synchronisation a échoué : {$etatSync.message}. Vos données restent sur cet appareil ;
-					réessayez quand la connexion revient.{/if}
-			</p>
-			<div class="rangee">
-				<button onclick={() => synchroniser()}>Synchroniser maintenant</button>
-				<button class="discret" onclick={deconnecter}>Se déconnecter</button>
-			</div>
-		{/if}
-	</section>
-
-	<hr class="filet" />
-
 	<section>
 		<h3>Rappels</h3>
 		{#if reglages}
@@ -317,7 +242,11 @@
 
 	<section>
 		<h3>Sauvegarde</h3>
-		<p class="petit">{$compte.textes} prières, {$compte.versions} versions en historique. Tout est gardé sur cet appareil.</p>
+		<p class="petit">
+			{$compte.textes} prières, {$compte.versions} versions en historique, gardées sur cet appareil{$etatSync.genre === 'deconnecte'
+				? ''
+				: ' et dans votre compte'}. Une sauvegarde est un fichier que vous gardez vous-même.
+		</p>
 		<div class="rangee">
 			<button class="principal" onclick={sauvegarder}>Exporter tout (JSON)</button>
 			<label class="bouton fichier">
@@ -368,10 +297,6 @@
 	h3 {
 		margin-bottom: var(--hs-e3);
 		font-size: var(--hs-t2);
-	}
-	.envoye {
-		font-size: 1rem;
-		margin: 0 0 var(--hs-e2);
 	}
 	.raccourcis {
 		display: grid;

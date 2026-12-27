@@ -360,6 +360,8 @@ body {
 .hs input:not([type]),
 .hs input[type='text'],
 .hs input[type='search'],
+.hs input[type='email'],
+.hs input[type='password'],
 .hs input[type='url'],
 .hs input[type='number'],
 .hs input[type='time'],

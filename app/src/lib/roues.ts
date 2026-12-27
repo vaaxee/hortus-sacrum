@@ -3,7 +3,7 @@
  * Toutes partent alignées le premier dimanche de l'Avent ; chaque jour (ou semaine, ou mois), chaque roue avance d'un cran.
  * Les roues de départ viennent de data/roues.json ; ce sont des pratiques de type « roue », donc modifiables et synchronisées.
  */
-import { contenu, db } from './db.ts';
+import { contenu, db, fidele } from './db.ts';
 import type { ElementRoue, Pratique, UniteRoue } from './types.ts';
 import { SOURCE_VIDE } from './types.ts';
 
@@ -96,7 +96,7 @@ async function completerElements(roues: RoueSource[]): Promise<void> {
 		if (p && elements && change) {
 			const q = { ...p, elements, textes: [...new Set(elements.map((e) => e.texte).filter(Boolean))] as string[] };
 			// une roue jamais modifiée le reste : son original suit
-			if (p.modifieLe === DEPART || p.original === contenu(p)) q.original = contenu(q);
+			if (p.modifieLe === DEPART || fidele(p)) q.original = contenu(q);
 			await db.pratiques.put(q);
 		}
 	}

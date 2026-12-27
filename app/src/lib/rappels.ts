@@ -538,7 +538,9 @@ export const ecarterAvis = (cause: Cause): Promise<void> => noterEtat({ ecarte: 
 /** App neuve ou réinstallée, où les rappels peuvent marcher et n'ont jamais été réglés : les proposer, une seule fois. */
 export async function aProposer(): Promise<boolean> {
 	if (!pushPossible() || Notification.permission === 'denied') return false;
-	return !(await db.meta.get('rappels')) && !(await db.meta.get('rappels-propose'));
+	// des heures revenues du compte ne disent rien de cet appareil : `actif` n'est jamais synchronisé
+	const r = (await db.meta.get('rappels'))?.valeur as Partial<ReglagesRappels> | undefined;
+	return r?.actif === undefined && !(await db.meta.get('rappels-propose'));
 }
 export const noterProposition = () => db.meta.put({ cle: 'rappels-propose', valeur: new Date().toISOString() });
 
