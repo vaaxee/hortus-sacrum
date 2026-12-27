@@ -151,6 +151,8 @@
 		['praecipua', 'Præcipua tantum', 'seulement les dévotions principales']
 	];
 	const lignes = $derived(lignesAuRang(jr, vie.pratiques, seuil));
+	/** Lignes que le choix du jour laisse de côté. */
+	const laissees = $derived((jr?.lignes.length ?? 0) - lignes.length);
 
 	// lectures du jour : une ligne qui les résume (n/N), cochées une à une
 	const etatLectures = $derived(jr ? etatDesLectures(jr, coches, vie.corps) : null);
@@ -643,7 +645,9 @@
 							<button class="brut" aria-pressed={seuil === r} title={fr} onclick={() => regler(r)}>{latin}</button>
 						{/each}
 					</div>
-					<p class="regler"><a href="/programme">Régler le programme</a></p>
+					<p class="regler">
+						<a href="/programme#rangs">Choisir ce qui est optionnel</a> · <a href="/programme">Régler le programme</a>
+					</p>
 				</details>
 
 				{#if !jr}
@@ -724,6 +728,13 @@
 						</ul>
 					{/if}
 				{/each}
+				{#if laissees > 0}
+					<p class="laissees">
+						{laissees}
+						{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} par le choix du jour ·
+						<a href="/programme#rangs">Choisir ce qui est optionnel</a>
+					</p>
+				{/if}
 				<p class="acces-examen">
 					<a href="/examen"
 						>{examenEnCours
@@ -1034,6 +1045,17 @@
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
 		letter-spacing: var(--hs-chasse-interface);
+	}
+	.laissees {
+		margin: var(--hs-e4) 0 0;
+		color: var(--hs-encre-douce);
+		font-family: var(--hs-interface);
+		font-size: var(--hs-t0);
+		letter-spacing: var(--hs-chasse-interface);
+	}
+	/* discret : la couleur du texte, le soulignement seul dit le lien */
+	.laissees a {
+		color: inherit;
 	}
 	.regler {
 		margin: var(--hs-e2) 0 0;

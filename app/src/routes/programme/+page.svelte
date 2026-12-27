@@ -3,7 +3,9 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import type { EntreeProgramme, Moment, Programme, ReglageProgramme } from '#lib/programme/types.ts';
-	import type { Texte } from '#lib/types.ts';
+	import { ORDRE_RANG, RANGS } from '#lib/rangs.ts';
+	import type { Rang, Texte } from '#lib/types.ts';
+	import { reglerRang, suiteDesReponses } from '#lib/vos-reponses.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 
 	/**
@@ -44,6 +46,16 @@
 	const joursDe = (e: EntreeProgramme): number[] => (parId.get(e.id)?.quand ?? e.quand)?.jours_semaine ?? [0, 1, 2, 3, 4, 5, 6];
 	/** Les jours ne se règlent que sur une pratique de chaque jour, ou un ajout personnel. */
 	const joursReglables = (e: EntreeProgramme) => e.id.startsWith('perso:') || !e.quand || !!e.quand.jours_semaine;
+
+	/** Rang livré (ou celui de l'ajout personnel) : le défaut auquel on revient. Sans rang déclaré, la ligne est ordinaire. */
+	const rangLivre = (e: EntreeProgramme): Rang => e.rang ?? 'pia';
+	const rangDe = (e: EntreeProgramme): Rang => parId.get(e.id)?.rang ?? rangLivre(e);
+	const simple = (r: Rang) => RANGS.find((x) => x.cle === r)!.simple;
+	/** Le rang choisi ; celui qui est livré efface le réglage. Le compte et les rappels déjà préparés suivent. */
+	async function choisirRang(e: EntreeProgramme, r: Rang) {
+		await reglerRang(e.id, r === rangLivre(e) ? undefined : r);
+		await suiteDesReponses();
+	}
 
 	async function regler(id: string, patch: Partial<ReglageProgramme>) {
 		const r = parId.get(id) ?? { id, modifieLe: '' };
@@ -103,6 +115,11 @@
 			Chaque pratique est déclarée une seule fois ; les petites prières se disent à l’intérieur d’une autre page. Désactivez, réglez la
 			durée, les heures et les jours, ou ajoutez vos prières. <a href="/programme/changements">Ce qui a changé</a>
 		</p>
+		<p class="petit" id="rangs">
+			Le rang de chaque ligne dit quand elle paraît sur Aujourd’hui, selon le choix fait dans le bilan du jour : « Præcipua tantum » ne
+			garde que les principales, « Sine supererogatoriis » laisse les optionnelles, « Omnia » montre tout. Les rappels à heure fixe suivent
+			le même choix.
+		</p>
 	</div>
 
 	{#each MOMENTS as [m, nom] (m)}
@@ -150,6 +167,33 @@
 											{#each JOURS as j, k (k)}
 												<button class="brut" aria-pressed={joursDe(e).includes(k)} onclick={() => basculerJour(e, k)}>{j}</button>
 											{/each}
+										</div>
+									{/if}
+									{#if e.page}
+										{@const livre = rangLivre(e)}
+										{@const choisi = rangDe(e)}
+										<div class="rang">
+											<div class="jours" role="group" aria-label="Rang de « {e.titre} »">
+												{#each RANGS as r (r.cle)}
+													<button class="brut" aria-pressed={choisi === r.cle} title={r.parait} onclick={() => choisirRang(e, r.cle)}
+														>{r.simple}</button
+													>
+												{/each}
+											</div>
+											{#if choisi === livre}
+												<p class="aide defaut">Rang par défaut.</p>
+											{:else}
+												<p class="aide defaut">
+													{#if livre === 'praecipua'}
+														<span class="retrogradee" role="status"
+															>Prière principale du programme : elle ne paraîtra plus {ORDRE_RANG[choisi] > 1
+																? 'qu’avec « Omnia »'
+																: 'avec « Præcipua tantum »'}.</span
+														>
+													{:else}Par défaut : {simple(livre).toLowerCase()}.{/if}
+													<button class="brut retirer" onclick={() => choisirRang(e, livre)}>Revenir au défaut</button>
+												</p>
+											{/if}
 										</div>
 									{/if}
 									{#if e.id.startsWith('perso:')}<button class="brut retirer" onclick={() => retirer(e.id)}>Retirer</button>{/if}
@@ -243,6 +287,17 @@
 	.jours button[aria-pressed='true'] {
 		color: var(--hs-encre);
 		border-color: var(--hs-or-trait);
+	}
+	.rang {
+		flex-basis: 100%;
+		display: grid;
+		gap: 4px;
+	}
+	.defaut {
+		margin: 0;
+	}
+	.retrogradee {
+		color: var(--hs-encre);
 	}
 	.retirer {
 		color: var(--hs-rubrique);

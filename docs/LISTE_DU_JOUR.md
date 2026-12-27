@@ -107,6 +107,22 @@ Le Profil porte « Vos réponses » (`docs/conception/PREMIERE_OUVERTURE.md`). S
 
 | Scapulaire brun : imposé, ou porté sans imposition, **le 16 juillet** (27 déc.) | à la fin de la prière du matin, sous le titre « À Notre-Dame du Mont-Carmel », le *Flos Carmeli* : les deux strophes latines du missel des Carmes de 1953 (séquence du 16 juillet, p. 1157), puis le français de La Porte Latine. Sans indulgence ; conseillé, non obligatoire ; le jour et la place sont un choix de l'app. L'invocation de la fin du chapelet reste dite ce jour-là |
 
+### Rang de chaque ligne (27 déc.)
+
+Chaque ligne a un rang, qui dit quand elle paraît sur Aujourd'hui selon le choix du bilan du jour :
+
+| Rang (dans « Régler le programme ») | Dans les données | Paraît avec |
+|---|---|---|
+| Principale | `praecipua` | « Præcipua tantum », « Sine supererogatoriis », « Omnia » |
+| Ordinaire (toute ligne sans rang déclaré) | `pia` | « Sine supererogatoriis », « Omnia » |
+| Optionnelle | `supererogatoria` | « Omnia » seulement |
+
+Livrées principales : prière du matin et offrande, Angélus, chapelet, prière du soir (et les dévotions du plan de l'année) ;
+tout le reste est ordinaire. L'utilisateur change le rang de chaque ligne dans « Régler le programme » (trois boutons, retour
+au défaut) ; ce choix va dans la surcouche (`ReglageProgramme.rang`), le même champ que « l'essentiel et ce que je choisis » de
+« Vos réponses ». Il peut rétrograder une prière principale : l'écran le lui dit, sans l'empêcher. Les rappels à heure fixe
+suivent le rang.
+
 ## Plan proposé pour les litanies (ancien, remplacé par le tableau ci-dessus)
 Thème = dédicace du jour (CONTEXTE §4). Rotation : semaine *n* du mois → litanie *((n − 1) mod k) + 1*.
 

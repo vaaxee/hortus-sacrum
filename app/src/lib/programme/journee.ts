@@ -76,7 +76,8 @@ export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageP
 		out.push(x);
 	}
 	const livres = new Set(entrees.map((e) => e.id));
-	for (const r of reglages) if (r.entree && !livres.has(r.id) && r.actif !== false) out.push(r.entree);
+	for (const r of reglages)
+		if (r.entree && !livres.has(r.id) && r.actif !== false) out.push(r.rang ? { ...r.entree, rang: r.rang } : r.entree);
 	return out;
 }
 

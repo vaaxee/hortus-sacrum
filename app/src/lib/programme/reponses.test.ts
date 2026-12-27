@@ -9,6 +9,8 @@ import { enJours, type Indulgences } from '../indulgences.ts';
 import { fusionnerReponses, reponsesDu, type ProfilReponses } from '../reponses.ts';
 import { contenuDe, indulgencesDuJour } from './bilan.ts';
 import { CALENDRIER, corps, PLAN, PROGRAMME, TEXTES } from './donnees-de-test.ts';
+import type { Rang } from '../types.ts';
+import { lignesAuRang } from './compte.ts';
 import { appliquerReglages, journee, repetee, type Contexte } from './journee.ts';
 import { vaut } from './quand.ts';
 import type { EntreeProgramme, Journee, Programme } from './types.ts';
@@ -615,5 +617,46 @@ describe('rang choisi par l’utilisateur (surcouche)', () => {
 			journee(PROGRAMME, { jour, pratiques: PLAN, corps, reglages }).lignes.find((l) => l.id === e.id)!.rang;
 		expect(rang([])).toBeUndefined();
 		expect(rang([{ id: e.id, rang: 'praecipua', modifieLe: '' }])).toBe('praecipua');
+	});
+	it('la ligne quitte ou rejoint la liste selon le niveau choisi sur Aujourd’hui', () => {
+		const jour = CALENDRIER.find((x) => x.date === '2027-01-12')!;
+		const vue = (seuil: Rang, reglages: Contexte['reglages'] = []) =>
+			lignesAuRang(journee(PROGRAMME, { jour, pratiques: PLAN, corps, reglages }), PLAN, seuil).map((l) => l.id);
+		const COURONNE = 'prog:petite-couronne';
+		const CHAPELET = 'prog:chapelet';
+		// livrée : la couronne est ordinaire, le chapelet principal
+		expect(vue('pia')).toContain(COURONNE);
+		expect(vue('praecipua')).not.toContain(COURONNE);
+		expect(vue('praecipua')).toContain(CHAPELET);
+		// rendue optionnelle : elle ne paraît plus qu'avec « Omnia »
+		const optionnelle = [{ id: COURONNE, rang: 'supererogatoria' as const, modifieLe: '' }];
+		expect(vue('supererogatoria', optionnelle)).toContain(COURONNE);
+		expect(vue('pia', optionnelle)).not.toContain(COURONNE);
+		// une prière principale se rétrograde aussi : c'est le choix de l'utilisateur
+		const retrogradee = [{ id: CHAPELET, rang: 'pia' as const, modifieLe: '' }];
+		expect(vue('praecipua', retrogradee)).not.toContain(CHAPELET);
+		expect(vue('pia', retrogradee)).toContain(CHAPELET);
+		// sans réglage de rang (retour au défaut), la journée est celle de tous
+		expect(vue('praecipua', [{ id: COURONNE, duree: 12, modifieLe: '' }])).toEqual(vue('praecipua'));
+	});
+	it('un ajout personnel prend aussi le rang choisi, sans que son entrée soit réécrite', () => {
+		const entree: EntreeProgramme = {
+			id: 'perso:essai',
+			titre: 'Essai',
+			revision: 1,
+			source: 'ajout personnel',
+			page: { moment: 'journee', ordre: 100, sections: [] }
+		};
+		expect(appliquerReglages([], [{ id: entree.id, entree, modifieLe: '' }])[0].rang).toBeUndefined();
+		expect(appliquerReglages([], [{ id: entree.id, entree, rang: 'supererogatoria', modifieLe: '' }])[0].rang).toBe('supererogatoria');
+		expect(entree.rang).toBeUndefined();
+	});
+	it('une correction livrée (revision) n’écrase pas le rang choisi', () => {
+		const e = PROGRAMME.entrees.find((x) => x.id === 'prog:petite-couronne')!;
+		const corrigee = { ...e, revision: e.revision + 1, rang: 'pia' as const };
+		expect(appliquerReglages([corrigee], [{ id: e.id, rang: 'supererogatoria', modifieLe: '' }])[0]).toMatchObject({
+			revision: e.revision + 1,
+			rang: 'supererogatoria'
+		});
 	});
 });

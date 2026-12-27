@@ -1,20 +1,36 @@
 import type { ElementListe, Pratique, Rang } from './types.ts';
 
 /** Les trois rangs d'une dévotion, du plus nécessaire au plus libre. */
-export const RANGS: { cle: Rang; latin: string; abrege: string; fr: string; aide: string }[] = [
+/**
+ * `simple` : le mot de tous les jours (« Régler le programme ») ; `parait` : avec quels choix d'Aujourd'hui la ligne paraît
+ * (les trois boutons du bilan du jour : « Omnia », « Sine supererogatoriis », « Præcipua tantum »).
+ */
+export const RANGS: { cle: Rang; latin: string; abrege: string; fr: string; simple: string; parait: string; aide: string }[] = [
 	{
 		cle: 'praecipua',
 		latin: 'Præcipua',
 		abrege: 'Præc.',
 		fr: 'principale',
+		simple: 'Principale',
+		parait: 'toujours affichée',
 		aide: 'Dévotions suivies et prières quotidiennes centrales : à garder même un jour chargé.'
 	},
-	{ cle: 'pia', latin: 'Pia', abrege: 'Pia', fr: 'pieuse', aide: 'Bonne et recommandée : à dire si le temps le permet.' },
+	{
+		cle: 'pia',
+		latin: 'Pia',
+		abrege: 'Pia',
+		fr: 'pieuse',
+		simple: 'Ordinaire',
+		parait: 'laissée avec « Præcipua tantum »',
+		aide: 'Bonne et recommandée : à dire si le temps le permet.'
+	},
 	{
 		cle: 'supererogatoria',
 		latin: 'Supererogatoria',
 		abrege: 'Super.',
 		fr: 'surérogatoire',
+		simple: 'Optionnelle',
+		parait: 'affichée seulement avec « Omnia »',
 		aide: 'Par surcroît : la première à laisser un jour chargé.'
 	}
 ];
