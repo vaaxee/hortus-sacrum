@@ -32,6 +32,7 @@ const MICHEL = 'scapulaire-saint-michel';
 const NEUVAINE = 'neuvaine-bapteme';
 const REGINA = 'ench1952:regina-decor-carmeli';
 const COURTE = 'laportelatine:courte-priere-saint-michel';
+const FLOS = 'carmes1953:flos-carmeli';
 
 /** Les clés de réponse que le programme livré consulte. */
 function clesDuProgramme(): string[] {
@@ -200,8 +201,8 @@ describe(`sans réponse, l’année est identique (${CALENDRIER.length} jours)`,
 		expect(JSON.stringify(nu)).not.toContain('"reponses"');
 		// ce que le lot a ajouté s'en va tout entier ; rien d'autre
 		expect(PROGRAMME.entrees.map((e) => e.id).filter((id) => !nu.entrees.some((e) => e.id === id))).toEqual(['prog:purete-saint-joseph']);
-		// les deux invocations du lot 3 n'entrent que par une insertion conditionnée : sans elle, l'entrée n'apporte rien
-		for (const id of ['prog:reine-du-carmel', 'prog:saint-michel-du-soir']) {
+		// les invocations du lot 3 et le Flos Carmeli n'entrent que par une insertion conditionnée : sans elle, l'entrée n'apporte rien
+		for (const id of ['prog:reine-du-carmel', 'prog:flos-carmeli', 'prog:saint-michel-du-soir']) {
 			expect(PROGRAMME.entrees.find((e) => e.id === id)!.quand, id).toBeUndefined();
 			expect(nu.entrees.find((e) => e.id === id)!.insertions, id).toEqual([]);
 		}
@@ -232,6 +233,8 @@ describe(`sans réponse, l’année est identique (${CALENDRIER.length} jours)`,
 		for (const jr of SANS) {
 			expect(dits(jr), jr.date).not.toContain(REGINA);
 			expect(dits(jr), jr.date).not.toContain(COURTE);
+			expect(dits(jr), jr.date).not.toContain(FLOS);
+			expect(jr.pourquoi['prog:flos-carmeli'], jr.date).toBeUndefined();
 			expect(jr.pourquoi['prog:reine-du-carmel'], jr.date).toBeUndefined();
 			expect(jr.pourquoi['prog:saint-michel-du-soir'], jr.date).toBeUndefined();
 		}
@@ -355,8 +358,9 @@ describe('scapulaire brun : l’invocation à la Reine du Carmel (lot 3)', () =>
 			expect(jr.textes.get(REGINA), jr.date).toEqual([LIGNE]);
 			expect(jr.pourquoi[LIGNE]?.texte, jr.date).toMatch(/scapulaire brun/);
 			expect(jr.conflits, jr.date).toEqual([]);
-			// rien d'autre ne bouge
-			const reste = (x: Journee) => ({ lignes: x.lignes.filter((l) => l.id !== 'prog:chapelet'), lectures: x.lectures });
+			// rien d'autre ne bouge (le 16 juillet, la prière du matin reçoit le Flos Carmeli : essayé plus bas)
+			const hotes = new Set(jr.date.endsWith('-07-16') ? ['prog:chapelet', 'prog:priere-du-matin'] : ['prog:chapelet']);
+			const reste = (x: Journee) => ({ lignes: x.lignes.filter((l) => !hotes.has(l.id)), lectures: x.lectures });
 			expect(reste(jr), jr.date).toEqual(reste(SANS[i]));
 			expect(
 				s.filter((x) => x.origine !== LIGNE),
@@ -390,6 +394,89 @@ describe('scapulaire brun : l’invocation à la Reine du Carmel (lot 3)', () =>
 				).gagnees
 			);
 		expect(gagne({ [BRUN]: 'porte' }) - gagne()).toBe(300);
+	});
+});
+
+describe('scapulaire brun : le Flos Carmeli du 16 juillet', () => {
+	const LIGNE = 'prog:flos-carmeli';
+	const matin = (jr: Journee) => jr.lignes.find((l) => l.id === 'prog:priere-du-matin')!;
+	it('le latin est celui du missel des Carmes de 1953, puis le français de La Porte Latine, mot pour mot ; aucune indulgence', () => {
+		expect(corps(FLOS)).toBe(
+			'Flos Carméli\nVitis florígera,\nSplendor cæli,\nVirgo puérpera\nSinguláris.\n\n' +
+				'Mater mitis,\nSed viri néscia,\nCarmelítis\nDa privilégia,\nStella maris. Allelúja.\n\n' +
+				'Fleur du Carmel, Vigne fleurie, Splendeur du Ciel, Vierge féconde, Unique, Douce Mère, mais qui ne connut pas d’homme, aux Carmes accorde tes faveurs, Etoile de la mer.'
+		);
+		const t = TEXTES.get(FLOS)!;
+		expect(t.source.url).toBe('https://archive.org/details/carmelite-daily-missal-1953_202610');
+		expect(t.source.page).toMatch(/^1157/);
+		// les deux langues viennent de deux sources, et la source le dit
+		expect(t.source.edition).toMatch(/d’une autre source : La Porte Latine/);
+		expect(t.source.edition).toContain(
+			'https://laportelatine.org/spiritualite/apparitions/apparition-de-notre-dame-du-mont-carmel-a-saint-simon-stock-en-angleterre-le-16-juillet-1251'
+		);
+		expect(t.indulgence).toBe('');
+		const IND = JSON.parse(readFileSync(new URL('../../../../data/prieres/indulgences.json', import.meta.url), 'utf-8')) as Indulgences;
+		expect(IND.fiches[FLOS]).toBeUndefined();
+		expect(IND.sans_compte[FLOS]).toMatch(/Aucune indulgence/);
+	});
+	it.each(['impose', 'porte'])('« %s » : le 16 juillet seulement, à la fin de la prière du matin, une fois', (v) => {
+		const a = annee({ [BRUN]: v });
+		const jours = a.filter((jr) => dits(jr).includes(FLOS)).map((jr) => jr.date);
+		expect(jours).toEqual(['2027-07-16']);
+		for (const [i, jr] of a.entries()) {
+			if (jr.date !== '2027-07-16') {
+				expect(jr.pourquoi[LIGNE], jr.date).toBeUndefined();
+				expect(matin(jr), jr.date).toEqual(matin(SANS[i]));
+				continue;
+			}
+			const s = matin(jr).sections;
+			const k = s.findIndex((x) => x.texte === FLOS);
+			expect(k).toBeGreaterThan(0);
+			expect(s.filter((x) => x.texte === FLOS).length).toBe(1);
+			expect(s[k].origine).toBe(LIGNE);
+			expect(contenuDe(s[k], corps)).toBe(corps(FLOS));
+			expect(s[k - 1]).toMatchObject({ contenu: '## À Notre-Dame du Mont-Carmel', origine: LIGNE });
+			expect(matin(jr).invites).toContain(LIGNE);
+			expect(lignes(jr)).not.toContain(LIGNE);
+			expect(jr.textes.get(FLOS)).toEqual([LIGNE]);
+			expect(jr.pourquoi[LIGNE]?.texte).toMatch(/scapulaire brun/);
+			expect(jr.pourquoi[LIGNE]?.texte).toMatch(/conseillée, non obligatoire/);
+			expect(jr.conflits).toEqual([]);
+			// l'invocation du chapelet reste dite ce jour-là, une fois ; rien d'autre ne bouge dans la prière du matin
+			expect(dits(jr).filter((t) => t === REGINA)).toHaveLength(1);
+			expect(s.filter((x) => x.origine !== LIGNE)).toEqual(matin(SANS[i]).sections);
+			const reste = (x: Journee) => ({
+				lignes: x.lignes.filter((l) => l.id !== 'prog:chapelet' && l.id !== 'prog:priere-du-matin'),
+				lectures: x.lectures
+			});
+			expect(reste(jr)).toEqual(reste(SANS[i]));
+		}
+	});
+	it.each(['non', 'inconnu'])('« %s » : rien, même le 16 juillet', (v) => {
+		for (const [i, jr] of annee({ [BRUN]: v }).entries()) expect(jr, jr.date).toEqual(SANS[i]);
+	});
+	it('prière du matin éteinte dans « Régler le programme » : le Flos Carmeli devient une ligne à part ; éteint lui-même, il s’en va', () => {
+		const jour = CALENDRIER.find((x) => x.date === '2027-07-16')!;
+		const jr = (reglages: Contexte['reglages']) =>
+			journee(PROGRAMME, { jour, pratiques: PLAN, corps, reponses: { [BRUN]: 'impose' }, reglages });
+		const sansMatin = jr([{ id: 'prog:priere-du-matin', actif: false, modifieLe: '' }]);
+		expect(lignes(sansMatin)).not.toContain('prog:priere-du-matin');
+		expect(textes(sansMatin, LIGNE)).toContain(FLOS);
+		expect(dits(jr([{ id: LIGNE, actif: false, modifieLe: '' }]))).not.toContain(FLOS);
+	});
+	it('aucune indulgence comptée', () => {
+		const IND = JSON.parse(readFileSync(new URL('../../../../data/prieres/indulgences.json', import.meta.url), 'utf-8')) as Indulgences;
+		const jour = CALENDRIER.find((x) => x.date === '2027-07-16')!;
+		const gagne = (reponses?: Record<string, string>) =>
+			enJours(
+				indulgencesDuJour(
+					journee(PROGRAMME, { jour, pratiques: PLAN, corps, reponses }),
+					(l) => (l.id === 'prog:priere-du-matin' ? 1 : 0),
+					new Map(),
+					IND
+				).gagnees
+			);
+		expect(gagne({ [BRUN]: 'porte' })).toBe(gagne());
 	});
 });
 

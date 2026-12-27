@@ -106,6 +106,16 @@ describe('« Votre journée » : ce que les réponses changent, d’après la jo
 			}
 		]);
 	});
+	it('scapulaire brun, un 16 juillet : le Flos Carmeli s’insère à la prière du matin, avec sa phrase', () => {
+		const c = changements(calcul('2027-07-16', { 'scapulaire-carmel': 'impose' }), calcul('2027-07-16'));
+		expect(c).toContainEqual({
+			genre: 'insertion',
+			titre: 'Prière du matin et offrande',
+			pourquoi:
+				'Vous portez le scapulaire brun : le 16 juillet, jour de Notre-Dame du Mont-Carmel, la prière de saint Simon Stock. Elle est conseillée, non obligatoire.'
+		});
+		expect(c).toHaveLength(2);
+	});
 	it('« non » au cordon et à la médaille, un 27 : deux lignes retirées, la prière pour la pureté ajoutée', () => {
 		const date = '2027-02-27';
 		const c = changements(calcul(date, { 'cordon-saint-joseph': 'non', 'medaille-miraculeuse': 'non' }), calcul(date));

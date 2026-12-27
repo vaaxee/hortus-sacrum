@@ -60,6 +60,7 @@ Effets livrés (seulement ceux qui retirent, ou ne demandent aucun texte nouveau
 | Réponse | Effet | Où |
 |---|---|---|
 | Scapulaire brun : imposé, ou porté sans imposition | à la fin du chapelet, une partie « À Notre-Dame du Mont-Carmel » : « Regina decor Carmeli, ora pro nobis. », puis « Reine, parure du Carmel, priez pour nous. », **une fois**, après « Dieu seul » et avant les litanies du jour | `prog:reine-du-carmel`, point `fin` de `prog:chapelet` ; texte `ench1952:regina-decor-carmeli` |
+| Scapulaire brun : imposé ou porté, **le 16 juillet** | à la fin de la prière du matin, sous le titre « À Notre-Dame du Mont-Carmel » : le *Flos Carmeli*, deux strophes latines puis le français | `prog:flos-carmeli`, point `fin` de `prog:priere-du-matin`, `dates: 07-16` ; texte `carmes1953:flos-carmeli` |
 | Scapulaire de saint Michel : oui | chaque soir, à la fin de la prière du soir, avant le *Sub tuum* : la courte prière de La Porte Latine, seule | `prog:saint-michel-du-soir`, point `fin` de `prog:priere-du-soir` ; texte `laportelatine:courte-priere-saint-michel` |
 
 - **Latin d'abord, français en regard** : une page composée n'affiche que le `corps` d'un texte ; la pièce porte donc la formule
@@ -74,8 +75,16 @@ Effets livrés (seulement ceux qui retirent, ou ne demandent aucun texte nouveau
 - **Conditions sur `insertion.quand`**, jamais sur l'entrée : l'entrée s'éteint dans « Régler le programme ». Chapelet éteint :
   l'invocation devient d'elle-même une ligne à part (testé).
 - **« Vos réponses »** dit ce qui s'ajoute, avec la source ; « Pourquoi ? » de chaque ajout (`motif.pourquoi`).
-- ***Flos Carmeli*, 16 juillet : non mis.** Le texte relu (Brocard 1866, fr. p. 176, lat. p. 178-179) n'est qu'une citation prise
-  dans un récit, coupée par une virgule dans les deux langues : `A_FOURNIR.md`.
+- ***Flos Carmeli*, 16 juillet : mis** (décision de l'utilisateur du 27 déc. 2026 : « prends celle tradi qu'on trouve sur
+  internet »). Brocard 1866 ne donnait qu'une citation coupée. **Latin** : missel des Carmes de 1953 (latin-anglais, Typis
+  polyglottis Vaticanis ; archive.org `carmelite-daily-missal-1953_202610`), séquence de la messe du 16 juillet, p. 1157, relue
+  sur l'image : les deux strophes, « Carmelitis da privilegia », closes par l'Alleluia de la séquence (gardé, comme les accents).
+  **Français** : La Porte Latine, page du 21 août 2016 sur l'apparition à saint Simon Stock, qui cite les « Fioretti de Notre
+  Dame du Mont-Carmel » : deux sources, dites dans la pièce. **Forme courte** retenue : c'est celle du missel de l'Ordre et de la
+  prière de saint Simon Stock dans les récits anciens (Brocard 1866, Jourdain 1900) ; la forme longue en huit strophes (« esto
+  propitia… Radix Jesse… ») n'a été lue que sur des sites récents : notée dans `A_FOURNIR.md`, avec le français ancien qui manque.
+  Aucune indulgence (absent de l'Enchiridion de 1952 : `sans_compte`). Place : fin de la prière du matin (§ 6), jour et place
+  étant un choix de l'app, dit dans « Pourquoi ? ». Sans réponse, « non » ou « je ne sais pas » : rien.
 - **Tests** (`reponses.test.ts`) : sans réponse, l'année reste celle du programme privé de toute condition `reponses` ; place
   exacte et mot pour mot de chaque ajout, chaque jour ; rien d'autre ne bouge ; 300 jours comptés ; indépendance des quatre
   réponses.
@@ -139,7 +148,7 @@ Le parcours (`app/src/lib/ouverture/`, chargé à part par `import()`, seulement
 - **Titre du mercredi** : il reste « Dévotion du mercredi : saint Joseph et le cordon », même pour qui a répondu « non »
   (le § 4.3 le raccourcit pour tous : changement visible, laissé à la décision de l'utilisateur). La phrase
   « Pourquoi ? » du mercredi, elle, ne parle plus du cordon après un « non ».
-- *Flos Carmeli* (source à fournir) ; « Pourquoi ? » personnalisé du chapelet (1 bis) ; « Me le rappeler » à l'écran B ;
+- *Flos Carmeli* : fait (français ancien et forme longue à fournir) ; « Pourquoi ? » personnalisé du chapelet (1 bis) ; « Me le rappeler » à l'écran B ;
   « Ajouter une autre date » à la question des sacrements (mariage, ordination, saint patron : dans le Profil) ; essai sur un
   vrai iPhone ; mouvements (lots 5 et 6) ; compléments (lot 7 : questions 5 et 8).
 
@@ -233,7 +242,7 @@ Courriel et mot de passe · **Continuer sans compte**. Facultatif, mais mis en a
 | Réponse | Où, quand | Texte exact et source | Statut | Ajout |
 |---|---|---|---|---|
 | **Scapulaire brun** (imposé ou porté) | **Chapelet, une fois**, après la dernière dizaine et *Dieu seul*, avant les litanies du jour | « Regina decor Carmeli, ora pro nobis. » E52 n° 405, p. 289. Français : « Reine, parure du Carmel, priez pour nous. » B2, Supplément, n° 5, p. 26-27 (date : 1921 dans E52, 1922 dans B2 ; suivre E52) | Conseillé ; 300 jours, ouvert à tous : compté | < 30 s |
-| … le 16 juillet | Fin de la prière du matin | *Flos Carmeli*. Latin : Brocard de Sainte-Thérèse, *Recueil d'instructions sur la dévotion au saint Scapulaire*, 1866, p. 178-179, note ; français : **p. 176** (archive.org/details/recueildinstruct00broc). L'OCR est mauvais : relire sur l'image | Choix de l'app, sans indulgence comptée | 30 s, un jour par an |
+| … le 16 juillet | Fin de la prière du matin | *Flos Carmeli*. Latin : missel des Carmes, 1953, séquence du 16 juillet, p. 1157 (archive.org/details/carmelite-daily-missal-1953_202610, relu sur l'image) ; français : La Porte Latine, page du 21 août 2016 (prière courante, décision du 27 déc. 2026). Brocard 1866 (lat. p. 178-179, fr. p. 176) n'en donne qu'une citation coupée | Choix de l'app, sans indulgence comptée | 30 s, un jour par an |
 | … office changé **en chapelet** | « Pourquoi ? » du chapelet | « Un prêtre a changé pour vous le petit Office en chapelet. » Usage attesté : Ami, 2 mai 1901, **p. 421** : « Le chapelet de chaque jour, ou douze Pater et Ave, comme pour le Tiers Ordre de Saint-François, sont certainement des compensations suffisantes. » | **Votre** engagement, tel que le prêtre l'a fixé ; condition du privilège, non de la confrérie | 0 |
 | … **en autre chose** | « Vos réponses » | « Tenez-vous à ce que le prêtre vous a fixé. » L'app n'ajoute rien | idem | 0 |
 | … **non changé** | « Pourquoi ? » du chapelet et « Vos réponses » : lien vers le petit Office (Lecture › Office) | Officium parvum. Dire clairement que **le chapelet seul ne le remplace pas** | Condition du privilège du samedi seulement | 0 sur la liste ; l'office s'il est choisi |

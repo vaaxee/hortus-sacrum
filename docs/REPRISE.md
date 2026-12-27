@@ -200,8 +200,11 @@ Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à
   (`prog:reine-du-carmel`, point `fin` de `prog:chapelet` ; Ench. 1952, n° 405, 300 jours comptés, formule latine en tête).
   Scapulaire de saint Michel : **la courte prière de La Porte Latine seule**, chaque soir (`prog:saint-michel-du-soir`, point
   `fin` de la prière du soir, avant le *Sub tuum*) ; prière courante, sans indulgence, jamais dite ancienne ; l'invocation de
-  l'Ench. n° 442 n'est pas ajoutée. Les deux conditions sont sur `insertion.quand`. *Flos Carmeli* du 16 juillet : **non mis**,
-  le texte relu n'est qu'une citation dans un récit (`A_FOURNIR.md`). Le titre du mercredi nomme encore le cordon (décision à
+  l'Ench. n° 442 n'est pas ajoutée. Les deux conditions sont sur `insertion.quand`. *Flos Carmeli* du 16 juillet : **mis** (décision
+  de l'utilisateur du 27 déc. : « prends celle tradi qu'on trouve sur internet ») : `prog:flos-carmeli`, point `fin` de la prière
+  du matin, condition `dates: 07-16` et réponse « imposé » ou « porté » sur l'insertion ; texte `carmes1953:flos-carmeli`, latin du
+  missel des Carmes de 1953 (deux strophes, relu sur l'image), français de La Porte Latine ; sans indulgence. Un français ancien
+  et la forme longue restent dans `A_FOURNIR.md`. Le titre du mercredi nomme encore le cordon (décision à
   prendre).
 - **Lot 4, première ouverture (27 déc. 2026).** Sur une app neuve seulement (ni compte, ni date, ni coche, ni note), un
   parcours s'ouvre une fois (`app/src/lib/ouverture/`, chargé à part) : bienvenue (« Commencer », « J'ai déjà un compte »,
