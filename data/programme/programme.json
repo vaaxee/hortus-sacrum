@@ -503,7 +503,7 @@
           {"quand": {"jours_semaine": [5]}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de Notre-Dame des Sept Douleurs.", "source": "litanies : à tour de rôle, programme de l’app"},
           {"quand": {"jours_semaine": [6]}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, les litanies de Notre-Dame des Sept Douleurs ; celles de la sainte Vierge se disent à la petite couronne.", "source": "litanies du jour : choix de l’app"}
         ]},
-      "revision": 6,
+      "revision": 7,
       "rang": "praecipua",
       "duree": 24,
       "source": "SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet, et la page se suit partie par partie (la méthode et les notices repliées, le texte inchangé) ; durée : 20 min, et 4 min de litanies en moyenne",
