@@ -483,14 +483,21 @@ texte plus long : dit chaque mois, mais non compté.
 Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans verbe (« fuyez » semble tombé) : gardé tel quel.
 
 ### « Vos réponses » : scapulaire brun et scapulaire de saint Michel (27 décembre 2026)
-- ***Flos Carmeli*, le 16 juillet, pour qui porte le scapulaire brun : non mis dans l'app.** Le texte relu sur l'image n'est
-  pas propre à être dit tel quel. Brocard de Sainte-Thérèse, *Recueil d'instructions sur la dévotion au saint Scapulaire*,
-  1866 (archive.org `recueildinstruct00broc`), ne donne l'antienne que **dans le récit** de la vision de saint Simon Stock : le
-  français (p. 176) est une moitié de phrase, qui finit par une virgule et se poursuit (« … astre des mers, elle m'apparut en
-  grand cortége… ») ; le latin (p. 178-179) est en note, coupé par le changement de page, et finit lui aussi par une virgule.
-  Le dire comme prière demanderait de changer la ponctuation de l'édition. **À fournir** : un livre ancien (manuel du
-  scapulaire, paroissien carmélitain, *Manuel du Tiers-Ordre du Carmel*) qui imprime le *Flos Carmeli* comme prière, en latin
-  et en français, avec son verset et son oraison s'il en a. Place prévue : fin de la prière du matin, le 16 juillet.
+- ***Flos Carmeli*, le 16 juillet, pour qui porte le scapulaire brun : mis dans l'app** (27 déc. 2026, décision de
+  l'utilisateur : « prends celle tradi qu'on trouve sur internet » ; `carmes1953:flos-carmeli`, fin de la prière du matin).
+  Latin : missel des Carmes de 1953 (latin-anglais, Typis polyglottis Vaticanis), séquence du 16 juillet, p. 1157, relu sur
+  l'image. Français : La Porte Latine (page du 21 août 2016, qui cite les « Fioretti de Notre Dame du Mont-Carmel »).
+  **Reste à fournir** : un **français ancien** (avant 1955) imprimé comme prière. Cherché le 27 déc. 2026 : Brocard 1866
+  (archive.org `recueildinstruct00broc`, fr. p. 176, lat. p. 178-179 : citation prise dans le récit, coupée par une virgule
+  dans les deux langues) ; Jourdain, *Somme des grandeurs de Marie*, 1900 (`sommedergrandeur0000unse` : dans le récit aussi,
+  « Fleur du Carmel, vigne qui porte des fleurs… ») ; *Chroniques du Carmel*, 1890 et 1892 (`gtu_32400002703043`,
+  `gtu_32400002703050` : une paraphrase en vers, et la variante latine « vitis frugifera ») ; recherche en plein texte
+  d'archive.org (« Fleur du Carmel » « vigne ») ; Gallica non interrogeable depuis cet environnement. Pistes : *Manuel du
+  Tiers-Ordre de Notre-Dame du Mont-Carmel*, missel ou paroissien carmélitain latin-français.
+  **Forme longue non reprise** : la séquence entière en huit strophes (« … Carmelitis esto propitia, Stella maris. Radix
+  Jesse germinans flosculum… Paradisi clavis et janua… »), que donnent des sites récents ; le missel des Carmes de 1953
+  n'imprime que les deux strophes, avec « da privilegia », au 16 mai comme au 16 juillet. Aucun livre ancien lu ne porte la
+  forme longue : à fournir si elle est voulue.
 - **Notre-Dame du Mont-Carmel, prière pour les porteurs du scapulaire** : une prière ancienne existe, relue sur l'image mais
   **non ajoutée** (non demandée) : Beringer 1925, t. I, n° 463, p. 246 (« O bienheureuse et immaculée Vierge Marie, beauté et
   gloire du Carmel… », Léon XIII, 16 janv. 1886, 200 jours autrefois ; absente de l'*Enchiridion* de 1952, donc sans

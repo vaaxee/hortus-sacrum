@@ -60,6 +60,9 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(
 		section.getByText('À la fin du chapelet, avant les litanies, une invocation s’ajoute, une fois', { exact: false })
 	).toBeVisible();
+	await expect(
+		section.getByText('Le 16 juillet, jour de Notre-Dame du Mont-Carmel, la prière de saint Simon Stock', { exact: false })
+	).toBeVisible();
 	await section.getByLabel(questions[2]).selectOption('oui');
 	await expect(section.getByText('une courte prière à saint Michel s’ajoute', { exact: false })).toBeVisible();
 	await expect(section.getByText('Rien ne change encore', { exact: false })).toHaveCount(0);
@@ -91,6 +94,20 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 		await regina.scrollIntoViewIfNeeded();
 		await page.screenshot({ path: `${process.env.CAPTURES}/${info.project.name}-chapelet-carmel.png` });
 	}
+	// le Flos Carmeli, le 16 juillet seulement, à la fin de la prière du matin : latin du missel des Carmes, puis le français
+	await page.goto(`/pratique/${encodeURIComponent('prog:priere-du-matin')}?date=2027-07-16`);
+	const flos = page.getByText('Fleur du Carmel, Vigne fleurie, Splendeur du Ciel', { exact: false });
+	await expect(flos).toBeVisible({ timeout: 60_000 });
+	await expect(page.getByText('Da privilégia', { exact: false })).toBeVisible();
+	await expect(page.getByRole('heading', { name: 'À Notre-Dame du Mont-Carmel' })).toBeVisible();
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	if (process.env.CAPTURES) {
+		await flos.scrollIntoViewIfNeeded();
+		await page.screenshot({ path: `${process.env.CAPTURES}/${info.project.name}-matin-flos-carmeli.png` });
+	}
+	await page.goto(`/pratique/${encodeURIComponent('prog:priere-du-matin')}?date=2027-07-15`);
+	await expect(page.getByText('Formons la résolution', { exact: false }).first()).toBeAttached({ timeout: 60_000 });
+	await expect(page.getByText('Fleur du Carmel, Vigne fleurie', { exact: false })).toHaveCount(0);
 	await page.goto(`/pratique/${encodeURIComponent('prog:priere-du-soir')}?date=2027-02-27`);
 	const michel = page.getByText('Saint Michel archange, de votre lumière, éclairez-nous', { exact: false });
 	await expect(michel).toBeVisible({ timeout: 60_000 });
@@ -149,5 +166,8 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await page.goto(`/pratique/${encodeURIComponent('prog:chapelet')}?date=2027-02-27`);
 	await expect(page.getByText('Litanies du jour').locator('visible=true').first()).toBeVisible({ timeout: 60_000 });
 	await expect(page.getByText('Regina decor Carmeli, ora pro nobis.', { exact: true })).toHaveCount(0);
+	await page.goto(`/pratique/${encodeURIComponent('prog:priere-du-matin')}?date=2027-07-16`);
+	await expect(page.getByText('Formons la résolution', { exact: false }).first()).toBeAttached({ timeout: 60_000 });
+	await expect(page.getByText('Fleur du Carmel, Vigne fleurie', { exact: false })).toHaveCount(0);
 	expect(erreurs).toEqual([]);
 });

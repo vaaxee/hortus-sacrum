@@ -2735,6 +2735,53 @@
       ]
     },
     {
+      "id": "prog:flos-carmeli",
+      "titre": "Flos Carmeli, à Notre-Dame du Mont-Carmel",
+      "motif": {
+        "fins": [
+          "louange",
+          "demande"
+        ],
+        "objets": [
+          "sainte-vierge"
+        ],
+        "note": "pour qui porte le scapulaire brun (imposé ou non) : le 16 juillet, Notre-Dame du Mont-Carmel, le Flos Carmeli à la fin de la prière du matin",
+        "pourquoi": [
+          {
+            "texte": "Vous portez le scapulaire brun : le 16 juillet, jour de Notre-Dame du Mont-Carmel, la prière de saint Simon Stock. Elle est conseillée, non obligatoire.",
+            "source": "Votre réponse ; latin : missel des Carmes, 1953, séquence du 16 juillet ; français : La Porte Latine ; ce jour et cette place : choix de l’app"
+          }
+        ]
+      },
+      "revision": 1,
+      "source": "« Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, § 6 : « … le 16 juillet, fin de la prière du matin ») : décision de l'utilisateur du 27 déc. 2026, « prends celle tradi qu'on trouve sur internet » ; latin du missel des Carmes de 1953, p. 1157, relu sur l'image ; français de La Porte Latine ; aucune indulgence ; condition sur l'insertion, jamais sur l'entrée",
+      "insertions": [
+        {
+          "hote": "prog:priere-du-matin",
+          "point": "fin",
+          "quand": {
+            "dates": [
+              "07-16"
+            ],
+            "reponses": {
+              "scapulaire-carmel": [
+                "impose",
+                "porte"
+              ]
+            }
+          },
+          "sections": [
+            {
+              "editorial": "## À Notre-Dame du Mont-Carmel"
+            },
+            {
+              "texte": "carmes1953:flos-carmeli"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "prog:saint-michel-du-soir",
       "titre": "Courte prière à saint Michel",
       "motif": {

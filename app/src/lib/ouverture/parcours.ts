@@ -46,19 +46,20 @@ const LISTE: Question[] = [
 				v: 'impose',
 				nom: 'Oui, un prêtre me l’a imposé',
 				effet:
-					'À la fin du chapelet, une invocation s’ajoute, une fois : « Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire.'
+					'À la fin du chapelet, une invocation s’ajoute, une fois : « Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire. Le 16 juillet, la prière de saint Simon Stock, Flos Carmeli, s’ajoute à la prière du matin.'
 			},
 			{
 				v: 'porte',
 				nom: 'Je le porte, sans imposition',
 				effet:
-					'À la fin du chapelet, une invocation s’ajoute, une fois : « Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire. Demandez l’imposition à un prêtre.'
+					'À la fin du chapelet, une invocation s’ajoute, une fois : « Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire. Le 16 juillet, la prière de saint Simon Stock, Flos Carmeli, s’ajoute à la prière du matin. Demandez l’imposition à un prêtre.'
 			},
 			{ v: 'non', nom: 'Non', effet: 'Rien ne change dans votre journée.' },
 			{ v: 'inconnu', nom: 'Je ne sais pas', effet: 'Rien ne change dans votre journée.' }
 		],
 		aide: 'Deux morceaux de laine brune reliés par des cordons : l’habit du Carmel en petit. « Imposé » veut dire qu’un prêtre autorisé l’a béni et vous l’a remis. Aucune prière quotidienne n’est exigée pour être de la confrérie.',
-		source: 'Beringer, Les Indulgences, 1925, t. II, n° 239, p. 187-190 ; Enchiridion de 1952, n° 405.'
+		source:
+			'Beringer, Les Indulgences, 1925, t. II, n° 239, p. 187-190 ; Enchiridion de 1952, n° 405 ; Flos Carmeli : missel des Carmes, 1953, et La Porte Latine.'
 	},
 	{
 		id: 'carmel-office',
