@@ -147,7 +147,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(ligne(page, TRIPLE)).toBeVisible();
 	await expect(ligne(page, PURETE)).toHaveCount(0);
 	await page.goto(`/pratique/${encodeURIComponent('prog:chapelet')}?date=2027-02-27`);
-	await expect(page.getByText('Litanies du jour').first()).toBeVisible({ timeout: 60_000 });
+	await expect(page.getByText('Litanies du jour').locator('visible=true').first()).toBeVisible({ timeout: 60_000 });
 	await expect(page.getByText('Regina decor Carmeli, ora pro nobis.', { exact: true })).toHaveCount(0);
 	expect(erreurs).toEqual([]);
 });
