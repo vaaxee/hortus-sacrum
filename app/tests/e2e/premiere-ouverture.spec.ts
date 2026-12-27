@@ -154,6 +154,9 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	await ecran(page).getByText('Oui, un prêtre me l’a imposé').click();
 	await expect(ecran(page).getByRole('status')).toContainText('Reine, parure du Carmel, priez pour nous');
 	await expect(ecran(page).getByRole('status')).toContainText('conseillée, non obligatoire');
+	await expect(ecran(page).getByRole('status')).toContainText(
+		'Le 16 juillet, la prière de saint Simon Stock, Flos Carmeli, s’ajoute à la prière du matin.'
+	);
 	await expect.poll(() => reponses(page)).toEqual({ 'scapulaire-carmel': 'impose' });
 	await ecran(page).getByText('D’où cela vient').click();
 	await expect(ecran(page).getByText('Beringer, Les Indulgences, 1925, t. II, n° 239')).toBeVisible();

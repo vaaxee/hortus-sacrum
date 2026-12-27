@@ -848,6 +848,13 @@
       "forme": ["jaculatoire"],
       "releve": "2026-12-27"
     },
+    "carmes1953:flos-carmeli": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge"],
+      "personne": ["soi-meme"],
+      "forme": ["hymne"],
+      "releve": "2026-12-27"
+    },
     "laportelatine:courte-priere-saint-michel": {
       "fin": ["demande"],
       "objet": ["anges"],

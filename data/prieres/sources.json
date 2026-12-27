@@ -14851,6 +14851,23 @@
    "latin": "",
    "corps": "Saint Michel archange, de votre lumière, éclairez-nous, Saint Michel archange, de vos ailes, protégez-nous, Saint Michel archange, de votre épée, défendez-nous.",
    "revision": 1
+  },
+  {
+   "id": "carmes1953:flos-carmeli",
+   "titre": "Flos Carmeli (prière de saint Simon Stock à Notre-Dame du Mont-Carmel)",
+   "partie": "Prières à la Sainte Vierge",
+   "categorie": "",
+   "usage": "Prière attribuée à saint Simon Stock ; séquence de la messe de Notre-Dame du Mont-Carmel (16 juillet) et de celle de saint Simon Stock (16 mai) au missel des Carmes. Dans l’app, pour qui porte le scapulaire brun : le 16 juillet, à la fin de la prière du matin (ce jour et cette place sont un choix de l’app). Le latin est celui du missel des Carmes de 1953, avec l’Alleluia qui clôt la séquence ; le français, en regard, vient d’une autre source : La Porte Latine. Aucune indulgence.",
+   "indulgence": "",
+   "source": {
+    "ouvrage": "The Missal according to the Carmelite Rite, in Latin and English, for every day in the year : messe du 16 juillet, Commémoraison solennelle de la B. V. Marie du Mont-Carmel, Sequentia",
+    "edition": "Typis polyglottis Vaticanis, 1953 (imprimatur du 15 sept. 1953), latin relu sur l’image ; la même séquence au 16 mai, p. 1046-1047. Français, d’une autre source : La Porte Latine (Fraternité Saint-Pie X, district de France), « Apparition de Notre Dame du Mont Carmel à saint Simon Stock, en Angleterre, le 16 juillet 1251 », page parue le 21 août 2016, qui cite les « Fioretti de Notre Dame du Mont-Carmel », lue le 27 décembre 2026 (https://laportelatine.org/spiritualite/apparitions/apparition-de-notre-dame-du-mont-carmel-a-saint-simon-stock-en-angleterre-le-16-juillet-1251)",
+    "page": "1157 (scan n1201)",
+    "url": "https://archive.org/details/carmelite-daily-missal-1953_202610"
+   },
+   "latin": "",
+   "corps": "Flos Carméli\nVitis florígera,\nSplendor cæli,\nVirgo puérpera\nSinguláris.\n\nMater mitis,\nSed viri néscia,\nCarmelítis\nDa privilégia,\nStella maris. Allelúja.\n\nFleur du Carmel, Vigne fleurie, Splendeur du Ciel, Vierge féconde, Unique, Douce Mère, mais qui ne connut pas d’homme, aux Carmes accorde tes faveurs, Etoile de la mer.",
+   "revision": 1
   }
  ]
 }

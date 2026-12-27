@@ -83,9 +83,13 @@
 		{#if valeur('scapulaire-carmel') === 'impose' || valeur('scapulaire-carmel') === 'porte'}
 			<p class="effet" role="status">
 				À la fin du chapelet, avant les litanies, une invocation s’ajoute, une fois : <i lang="la">Regina decor Carmeli, ora pro nobis</i>,
-				« Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire ; cette place est un choix de l’application.
+				« Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire ; cette place est un choix de l’application. Le
+				16 juillet, jour de Notre-Dame du Mont-Carmel, la prière de saint Simon Stock, <i lang="la">Flos Carmeli</i>, s’ajoute à la fin de
+				la prière du matin ; elle n’a pas d’indulgence.
 				{#if valeur('scapulaire-carmel') === 'porte'}Demandez l’imposition à un prêtre.{/if}
-				<cite>Enchiridion de 1952, n° 405 ; Beringer, t. II, Supplément, p. 26.</cite>
+				<cite
+					>Enchiridion de 1952, n° 405 ; Beringer, t. II, Supplément, p. 26 ; Flos Carmeli : missel des Carmes, 1953, et La Porte Latine.</cite
+				>
 			</p>
 		{/if}
 	</div>
