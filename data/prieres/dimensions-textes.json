@@ -841,6 +841,21 @@
       "forme": ["oraison"],
       "releve": "2026-11-22"
     },
+    "ench1952:regina-decor-carmeli": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "releve": "2026-12-27"
+    },
+    "laportelatine:courte-priere-saint-michel": {
+      "fin": ["demande"],
+      "objet": ["anges"],
+      "grace": ["protection-et-sante"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "releve": "2026-12-27"
+    },
     "fsspx:o-mon-jesus-fatima": {
       "fin": ["demande", "intercession"],
       "objet": ["jesus-christ"],

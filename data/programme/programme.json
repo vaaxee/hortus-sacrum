@@ -529,6 +529,7 @@
           {"texte": "montfort:methode-rosaire", "extrait": {"de": "### 11° La Résurrection.", "a": "## Dieu seul"}, "suite": true, "quand": {"jours_semaine": [0, 3, 6]}, "coupures": [{"point": "fin-dizaine", "apres_chaque": {"niveau": 3, "motif": "^\\d+° "}}]},
           {"partie": "Dieu seul"},
           {"texte": "montfort:methode-rosaire", "extrait": {"de": "Je vous salue, Marie, Fille très aimable du Père éternel", "alineas": ["Je vous salue, Souveraine Princesse", "Je vous salue, Refuge assuré", "Je me consacre tout à vous", "Écoutez, ma Princesse", "Ô mon espérance !"]}, "suite": true},
+          {"point": "fin"},
           {"partie": "Litanies du jour", "titres": true},
           {"texte": {"selon": "quand", "cas": [{"quand": {"jours_semaine": [0]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}, "texte": "fervent:litanies-sainte-trinite"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-0", "unite": "semaine", "parmi": ["fervent:litanies-sainte-trinite", "paroissien:litanies-saint-nom", "paroissien:litanies-des-saints"]}}}, {"quand": {"jours_semaine": [1]}, "texte": {"selon": "rotation", "roue": "roue:litanies-1", "unite": "semaine", "parmi": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"]}}, {"quand": {"jours_semaine": [2]}, "texte": {"selon": "rotation", "roue": "roue:litanies-2", "unite": "semaine", "parmi": ["fervent:litanies-ange-gardien", "jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"]}}, {"quand": {"jours_semaine": [3]}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"jours_semaine": [4]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-4", "unite": "semaine", "parmi": ["fervent:litanies-saint-sacrement", "paroissien:litanies-saint-nom"]}}}, {"quand": {"jours_semaine": [5]}, "texte": {"selon": "rotation", "roue": "roue:litanies-5", "unite": "semaine", "parmi": ["beringer:litanies-sacre-coeur", "jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-de-la-passion", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"]}}, {"quand": {"jours_semaine": [6]}, "texte": "jardin:litanies-de-notre-dame-des-sept-douleurs"}]}}
         ],
@@ -2685,6 +2686,86 @@
           "sections": [
             {
               "texte": "beringer:a-la-sainte-famille"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prog:reine-du-carmel",
+      "titre": "Invocation à la Reine du Carmel",
+      "motif": {
+        "fins": [
+          "demande"
+        ],
+        "objets": [
+          "sainte-vierge"
+        ],
+        "note": "pour qui porte le scapulaire brun (imposé ou non) : « Regina decor Carmeli, ora pro nobis », une fois, à la fin du chapelet, avant les litanies du jour",
+        "pourquoi": [
+          {
+            "texte": "Vous portez le scapulaire brun : à la fin du chapelet, une fois, l’invocation à la Reine du Carmel. Elle est conseillée, non obligatoire.",
+            "source": "Votre réponse ; Enchiridion de 1952, n° 405 ; Beringer, Les Indulgences, 1925, t. II, Supplément, p. 26 ; à la fin du chapelet : choix de l’app"
+          }
+        ]
+      },
+      "revision": 1,
+      "source": "« Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, lot 3, 27 déc. 2026) : décision de l'utilisateur du 27 déc. 2026, une fois, à la fin du chapelet, avant les litanies (et non à chaque dizaine) ; Ench. 1952, n° 405, p. 289, relu sur l'image ; français de Beringer 1925, t. II, Supplément, p. 26 ; condition sur l'insertion, jamais sur l'entrée",
+      "insertions": [
+        {
+          "hote": "prog:chapelet",
+          "point": "fin",
+          "quand": {
+            "reponses": {
+              "scapulaire-carmel": [
+                "impose",
+                "porte"
+              ]
+            }
+          },
+          "sections": [
+            {
+              "partie": "À Notre-Dame du Mont-Carmel"
+            },
+            {
+              "texte": "ench1952:regina-decor-carmeli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prog:saint-michel-du-soir",
+      "titre": "Courte prière à saint Michel",
+      "motif": {
+        "fins": [
+          "demande"
+        ],
+        "objets": [
+          "anges"
+        ],
+        "note": "pour qui porte le scapulaire de saint Michel : chaque soir, à la fin de la prière du soir, la courte prière à saint Michel",
+        "pourquoi": [
+          {
+            "texte": "Vous portez le scapulaire de saint Michel : chaque soir, une courte prière à l’archange. C’est un choix, non une obligation.",
+            "source": "Votre réponse ; texte : La Porte Latine, « Prières à Saint Michel »"
+          }
+        ]
+      },
+      "revision": 1,
+      "source": "« Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, lot 3, 27 déc. 2026) : décision de l'utilisateur du 27 déc. 2026, la courte prière de La Porte Latine seule (l'invocation de l'Ench. 1952, n° 442, n'est pas ajoutée) ; aucune indulgence ; condition sur l'insertion, jamais sur l'entrée",
+      "insertions": [
+        {
+          "hote": "prog:priere-du-soir",
+          "point": "fin",
+          "quand": {
+            "reponses": {
+              "scapulaire-saint-michel": "oui"
+            }
+          },
+          "sections": [
+            {
+              "texte": "laportelatine:courte-priere-saint-michel"
             }
           ]
         }

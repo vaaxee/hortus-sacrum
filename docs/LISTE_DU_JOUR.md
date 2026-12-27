@@ -100,8 +100,10 @@ Le Profil porte « Vos réponses » (`docs/conception/PREMIERE_OUVERTURE.md`). S
 | Temps : l'essentiel | Aujourd'hui s'ouvre sur les lignes principales (matin, Angélus, chapelet, soir, plan de l'année) ; le reste se retrouve pour un jour par le bouton « Omnia » |
 | Temps : l'essentiel et ce que je choisis | de plus, celles de la petite couronne, de la Triple Couronne et des oraisons de sainte Brigitte que l'on a cochées |
 
-Les autres réponses (scapulaire brun, scapulaire de saint Michel) ne changent encore rien : leurs prières attendent la relecture
-des sources.
+| Scapulaire brun : imposé, ou porté sans imposition (lot 3, 27 déc.) | à la fin du chapelet, après « Dieu seul » et avant les litanies du jour, une partie « À Notre-Dame du Mont-Carmel » : « Regina decor Carmeli, ora pro nobis. », puis « Reine, parure du Carmel, priez pour nous. », une fois (Ench. 1952, n° 405, 300 jours comptés ; français de Beringer, t. II, Suppl., p. 26). Aucune ligne de plus ; la place est un choix de l'app |
+| Scapulaire de saint Michel : oui (lot 3, 27 déc.) | chaque soir, à la fin de la prière du soir, avant le *Sub tuum*, la courte prière à saint Michel (La Porte Latine ; prière courante, sans indulgence). Le chapelet de saint Michel du mardi reste, comme pour tous |
+
+Le *Flos Carmeli* du 16 juillet n'est pas dit : aucun livre ancien ne le donne encore comme prière (`A_FOURNIR.md`).
 
 ## Plan proposé pour les litanies (ancien, remplacé par le tableau ci-dessus)
 Thème = dédicace du jour (CONTEXTE §4). Rotation : semaine *n* du mois → litanie *((n − 1) mod k) + 1*.

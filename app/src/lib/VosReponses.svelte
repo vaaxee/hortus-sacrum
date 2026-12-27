@@ -95,8 +95,10 @@
 		</p>
 		{#if valeur('scapulaire-carmel') === 'impose' || valeur('scapulaire-carmel') === 'porte'}
 			<p class="effet" role="status">
-				Rien ne change encore dans votre journée : l’invocation proposée attend d’être relue sur son livre.
+				À la fin du chapelet, avant les litanies, une invocation s’ajoute, une fois : <i lang="la">Regina decor Carmeli, ora pro nobis</i>,
+				« Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire ; cette place est un choix de l’application.
 				{#if valeur('scapulaire-carmel') === 'porte'}Demandez l’imposition à un prêtre.{/if}
+				<cite>Enchiridion de 1952, n° 405 ; Beringer, t. II, Supplément, p. 26.</cite>
 			</p>
 		{/if}
 	</div>
@@ -171,7 +173,10 @@
 			obligatoire. <cite>Beringer, t. II, n° 264 et 264 a, p. 251-253.</cite>
 		</p>
 		{#if valeur('scapulaire-saint-michel') === 'oui'}
-			<p class="effet" role="status">Rien ne change encore dans votre journée : l’invocation proposée attend d’être relue sur son livre.</p>
+			<p class="effet" role="status">
+				Chaque soir, à la fin de la prière du soir, une courte prière à saint Michel s’ajoute. C’est un choix, non une obligation ; elle n’a
+				pas d’indulgence. <cite>La Porte Latine, « Prières à Saint Michel ».</cite>
+			</p>
 		{/if}
 	</div>
 

@@ -1522,6 +1522,19 @@
    ],
    "langue": "italien",
    "formule_originale": true
+  },
+  "ench1952:regina-decor-carmeli": {
+   "ref": "Ench. 1952, n° 405 (Regina decor Carmeli, ora pro nobis), vu sur l'image (p. 289, scan n306)",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 300,
+     "texte": "300 jours"
+    }
+   ],
+   "note": "Le texte s’ouvre sur la formule latine de la concession, qui porte l’indulgence ; le français de Beringer (t. II, Supplément, p. 26) la suit, en regard. Indulgence ouverte à tous les fidèles : elle ne dépend pas du scapulaire.",
+   "langue": "latin",
+   "formule_originale": true
   }
  },
  "sans_compte": {
@@ -1544,6 +1557,7 @@
   "boylesve1882:petit-chapelet-precieux-sang": "Indulgence non comptée : selon le livret de 1882 : sept ans et sept quarantaines une fois le jour ; plénière mensuelle ; 300 jours pour l’oraison « O Sang très-précieux ». Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; n° 215-222, p. 138-145, vus sur l’image) : non compté.",
   "beringer:grande-priere-a-saint-michel": "L’Enchiridion de 1952 (n° 446, 500 jours) attache l’indulgence à une formule italienne plus courte, que ce français de Beringer ne rend pas mot pour mot : non comptée.",
   "beringer:voici-la-croix-du-seigneur": "100 jours chez Beringer (Léon XIII, 1892) ; cette antienne n’a pas été trouvée dans l’Enchiridion de 1952 : non comptée.",
-  "eudes1906:elevation-promesses-du-bapteme": "L’indulgence de la rénovation des promesses du baptême (Ench. 1952, n° 679) est attachée à la cérémonie publique faite à l’église avec la permission de l’Ordinaire : non comptée ici."
+  "eudes1906:elevation-promesses-du-bapteme": "L’indulgence de la rénovation des promesses du baptême (Ench. 1952, n° 679) est attachée à la cérémonie publique faite à l’église avec la permission de l’Ordinaire : non comptée ici.",
+  "laportelatine:courte-priere-saint-michel": "Aucune indulgence : cette courte prière n’est pas dans l’Enchiridion de 1952. Les indulgences de l’archiconfrérie de saint Michel sont réservées à ses confrères (Beringer 1925, t. II, n° 264) : non comptées."
  }
 }

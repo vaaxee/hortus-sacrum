@@ -1,7 +1,7 @@
 # Textes à fournir, à confirmer ou à recopier
 
 Règle : aucun texte de mémoire. Pour chaque point : la décision prise et ce qui reste à faire.
-Les points réglés sont gardés pour l'historique. Dernière mise à jour : 26 novembre 2026.
+Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 décembre 2026.
 
 **Fait le 13 novembre** : Salve Regina (matin) et Sub tuum (soir) avec leurs versets, Beringer 1925, t. I, n° 429, p. 224-225 (et non 294-295 : l'OCR avait mal lu le numéro de page).
 
@@ -481,3 +481,34 @@ Concédée en italien (« O principe gloriosissimo delle milizie celesti », 500
 approuvée** qui rende cette formule. *Thésaurisons pour le ciel* (1941) ne l'a pas ; le français de Beringer (n° 477) suit un
 texte plus long : dit chaque mois, mais non compté.
 Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans verbe (« fuyez » semble tombé) : gardé tel quel.
+
+### « Vos réponses » : scapulaire brun et scapulaire de saint Michel (27 décembre 2026)
+- ***Flos Carmeli*, le 16 juillet, pour qui porte le scapulaire brun : non mis dans l'app.** Le texte relu sur l'image n'est
+  pas propre à être dit tel quel. Brocard de Sainte-Thérèse, *Recueil d'instructions sur la dévotion au saint Scapulaire*,
+  1866 (archive.org `recueildinstruct00broc`), ne donne l'antienne que **dans le récit** de la vision de saint Simon Stock : le
+  français (p. 176) est une moitié de phrase, qui finit par une virgule et se poursuit (« … astre des mers, elle m'apparut en
+  grand cortége… ») ; le latin (p. 178-179) est en note, coupé par le changement de page, et finit lui aussi par une virgule.
+  Le dire comme prière demanderait de changer la ponctuation de l'édition. **À fournir** : un livre ancien (manuel du
+  scapulaire, paroissien carmélitain, *Manuel du Tiers-Ordre du Carmel*) qui imprime le *Flos Carmeli* comme prière, en latin
+  et en français, avec son verset et son oraison s'il en a. Place prévue : fin de la prière du matin, le 16 juillet.
+- **Notre-Dame du Mont-Carmel, prière pour les porteurs du scapulaire** : une prière ancienne existe, relue sur l'image mais
+  **non ajoutée** (non demandée) : Beringer 1925, t. I, n° 463, p. 246 (« O bienheureuse et immaculée Vierge Marie, beauté et
+  gloire du Carmel… », Léon XIII, 16 janv. 1886, 200 jours autrefois ; absente de l'*Enchiridion* de 1952, donc sans
+  indulgence comptée). À décider. La prière italienne de l'*Enchiridion*, n° 406 (1927), n'a pas de traduction française
+  approuvée trouvée.
+- **Saint Michel, « de votre épée…, de vos ailes…, de votre bouclier… »** : aucune forme avec « bouclier » trouvée, à aucune
+  date. La forme réelle dit « lumière, ailes, épée » : c'est la courte prière de La Porte Latine, que l'utilisateur a retenue
+  seule (27 déc. 2026, `laportelatine:courte-priere-saint-michel`), dite « prière courante », sans indulgence. **Aucun livre
+  d'avant 1955 ne la porte**, à notre connaissance. Cherché : plein texte d'archive.org (une vingtaine de phrases exactes et
+  leurs variantes : rien avant 1972) ; Gallica (9 phrases, par relais : rien qui regarde saint Michel) ; Google Livres (deux
+  livres, de 2015 et 2023) ; les *Annales du Mont-Saint-Michel* en ligne, 1875-2017 (aucune occurrence) ; Beringer 1925,
+  *Enchiridion* 1952. Plus ancienne attestation imprimée lue sur l'image : 1er janvier 1972, au pluriel (« ARCHANGES, de votre
+  lumière éclairez-nous ; de vos ailes, protégez-nous ; de vos épées défendez-nous »), prière signée A. Guillet dans
+  M. Thaller, *Anges et Archanges*, 4e éd. fr., 1981, p. 115 (archive.org `thaller-les-anges`). Origine probable, non vérifiée
+  sur un imprimé d'époque : San Damiano (Italie), années 1960, apparitions non reconnues par l'évêque de Plaisance. **À
+  fournir**, si l'utilisateur veut une source ancienne : un imprimé d'avant 1955. L'invocation ancienne de même objet,
+  « Sancte Michaël Archangele, defende nos in praelio, ut non pereamus in tremendo iudicio » (*Enchiridion* 1952, n° 442,
+  p. 322, 300 jours ; français de Beringer, t. I, n° 468, p. 248), relue sur l'image, **n'est pas ajoutée** (décision du
+  27 déc. 2026).
+- **Image de Notre-Dame du Mont-Carmel** : aucune dans l'app (la question du scapulaire brun montrera sainte Thérèse d'Avila
+  en habit du Carmel, pis-aller). À fournir : un tableau ancien en couleur, d'un musée à images libres.
