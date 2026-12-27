@@ -7,7 +7,9 @@
 	import { introitVersCorps, iso, RANG, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
-	import { seuilDu } from '#lib/seuil.ts';
+	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
+	import { aReprendre, jamaisVu, TOTAL as TOTAL_DES_QUESTIONS } from '#lib/ouverture/etat.ts';
+	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
 	import { deploie } from '#lib/deploiement.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Case from '#lib/design/Case.svelte';
@@ -328,7 +330,67 @@
 	}
 	// app neuve ou réinstallée, sans compte : « Retrouver mes données »
 	let neuve = $state(false);
-	appNeuve().then((oui) => (neuve = oui));
+	// parcours de première ouverture (docs/conception/PREMIERE_OUVERTURE.md, lot 4) : il s'ouvre de lui-même sur une app
+	// neuve où rien n'a été dit ni remis à plus tard ; `appNeuve()` n'est lue qu'ici, la première date saisie la rendrait fausse
+	let Ouverture = $state.raw<typeof import('#lib/ouverture/Ouverture.svelte').default | null>(null);
+	let parcours = $state<{ depart: 'bienvenue' | 'reprise'; profil: ProfilReponses | undefined } | null>(null);
+	let accueilPret = $state(false);
+	const chargerLeParcours = async () => (Ouverture ??= (await import('#lib/ouverture/Ouverture.svelte')).default);
+	Promise.all([appNeuve(), lireReponses()])
+		.then(async ([oui, p]) => {
+			neuve = oui;
+			if (!oui || !jamaisVu(p) || seuilHabituel() !== null) return;
+			await chargerLeParcours();
+			parcours = { depart: 'bienvenue', profil: p };
+		})
+		.catch((e) => console.error(e))
+		.finally(() => (accueilPret = true));
+	function fermerLeParcours() {
+		parcours = null;
+		// la liste suit aussitôt le temps choisi dans le parcours
+		seuil = seuilDu(date);
+	}
+	// ensuite, rien ne se rouvre seul : l'accueil propose, en petit, de reprendre ses questions ou d'aller à « Vos réponses »
+	const reponsesDuProfil = vivantSelon(() => lireReponses, undefined as ProfilReponses | undefined);
+	let inviteFermee = $state(true);
+	$effect(() => {
+		try {
+			inviteFermee = localStorage.getItem('invite-reponses') === '1';
+		} catch {
+			inviteFermee = true;
+		}
+	});
+	function fermerLInvite() {
+		inviteFermee = true;
+		try {
+			localStorage.setItem('invite-reponses', '1');
+		} catch {
+			/* stockage indisponible */
+		}
+	}
+	const invite = $derived.by(() => {
+		const p = reponsesDuProfil.v;
+		if (inviteFermee || !accueilPret) return undefined;
+		if (aReprendre(p))
+			return {
+				texte: p?.etape ? `Reprendre mes questions (${p.etape} sur ${TOTAL_DES_QUESTIONS})` : 'Répondre aux questions',
+				ouvrir: async () => {
+					await chargerLeParcours();
+					parcours = { depart: 'reprise', profil: p };
+				},
+				fermer: fermerLInvite
+			};
+		if (p || neuve) return undefined;
+		return {
+			texte: 'Dites-nous ce que vous portez',
+			ouvrir: () => {
+				fermerLInvite();
+				entrer();
+				goto('/profil#reponses');
+			},
+			fermer: fermerLInvite
+		};
+	});
 	function retrouver() {
 		entrer();
 		goto('/profil?compte=connexion#compte');
@@ -367,7 +429,21 @@
 
 <svelte:head><title>Aujourd’hui — Hortus Sacrum</title></svelte:head>
 
-{#if jour && accueil && estAujourdhui}
+{#if accueil && estAujourdhui && parcours && Ouverture}
+	<Ouverture
+		{date}
+		depart={parcours.depart}
+		profilAuDepart={parcours.profil}
+		{jr}
+		sans={vie.sansReponses}
+		pratiques={vie.pratiques}
+		corps={vie.corps}
+		programme={vie.programme}
+		oeuvres={illustrationsLivrees?.oeuvres ?? []}
+		entrer={() => (fermerLeParcours(), entrer())}
+		plusTard={fermerLeParcours}
+	/>
+{:else if jour && accueil && estAujourdhui && accueilPret}
 	<Accueil
 		{date}
 		fete={jour.office}
@@ -380,6 +456,7 @@
 		oeuvre={oeuvreAccueil}
 		{entrer}
 		retrouver={neuve ? retrouver : undefined}
+		{invite}
 	/>
 {:else if nouvelle && estAujourdhui}
 	<div class="voile-couronne" role="dialog" aria-modal="true" aria-label="Couronne achevée : {nouvelle.titre}">

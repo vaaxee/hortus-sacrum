@@ -404,6 +404,15 @@ dans une arche filetée d'or sous une croix pattée de rubis, chérubins de part
 jour, invocation au saint du jour, trois fleurons d'avancement (matin, jour, soir), bouton « Entrer au jardin ». Une
 fois par session d'onglet ; la barre d'onglets est masquée pendant ce temps.
 
+### La première ouverture
+
+`ouverture/Ouverture.svelte` : sur une app neuve, une feuille plein écran, une question par écran. En tête, une œuvre
+ancienne déjà livrée, dans une petite arche (`ArcheAvancement.svelte`) qui sert de barre d'avancement : un rameau d'or au
+trait, à deux feuilles, pousse le long du cintre à chaque question passée, et la croix pattée de rubis se pose à la clef à
+la fin ; en grecque, un portique droit se garnit de tesselles. Titre en Cormorant, en bas de casse ; choix en cartes à
+losange ; « Retour », « Plus tard » et le bouton principal restent en bas, sous le pouce. Mouvement : opacité et
+transformation seulement (140 ms, 260 ms, 450 ms pour le rameau), rien en mouvement réduit.
+
 ### Icônes
 
 `Icone.svelte` : icônes au trait « comme une gravure », trait principal 1,5 px, tailles et hachures 0,75 px, tirées de

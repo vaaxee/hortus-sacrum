@@ -1,87 +1,10 @@
 // Compte : créer, se connecter, mot de passe oublié, code de secours, réinstallation, autre compte. Le serveur est simulé
 // dans la page : aucune requête ne part vers Supabase, aucun courriel n'est envoyé.
-import { expect, test, type BrowserContext, type Page, type Route } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
+import { Serveur } from './serveur-simule.ts';
 
 const COURRIEL = 'essai@exemple.invalid';
 const MDP = 'jardin-clos-1';
-
-interface Doc {
-	collection: string;
-	id: string;
-	contenu: Record<string, unknown>;
-	modifie_le: string;
-	efface: boolean;
-	maj_serveur: string;
-}
-/** Un serveur pour tout un essai : comptes et documents survivent à un appareil neuf. */
-class Serveur {
-	comptes = new Map<string, { id: string; mdp?: string }>();
-	docs = new Map<string, Doc>();
-	demandes: string[] = [];
-	confirmer = false;
-	private n = 0;
-
-	private session(email: string) {
-		const { id } = this.comptes.get(email)!;
-		const expires_at = Math.floor(Date.now() / 1000) + 3600;
-		return {
-			access_token: `t.${id}.s`,
-			refresh_token: 'r',
-			token_type: 'bearer',
-			expires_in: 3600,
-			expires_at,
-			user: { id, email, aud: 'authenticated' }
-		};
-	}
-	private async repondre(route: Route) {
-		const req = route.request();
-		const url = new URL(req.url());
-		const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-		const dire = (json: unknown, status = 200) => route.fulfill({ status, headers: cors, json });
-		const refuser = (code: string, status = 400) => dire({ code, error_code: code, msg: code }, status);
-		if (req.method() === 'OPTIONS') return route.fulfill({ status: 200, headers: cors });
-		const chemin = url.pathname.replace('/auth/v1', '');
-		const corps = (req.postData() ? req.postDataJSON() : {}) as Record<string, string> & Doc[];
-		if (url.pathname.startsWith('/rest/v1/documents')) {
-			const uid = (req.headers().authorization ?? '').split('.')[1];
-			if (req.method() === 'GET') {
-				const depuis = Date.parse(url.searchParams.get('maj_serveur')!.replace('gte.', ''));
-				const de = Number(url.searchParams.get('offset') ?? 0);
-				const tous = [...this.docs].filter(([k, d]) => k.startsWith(`${uid}/`) && Date.parse(d.maj_serveur) >= depuis).map(([, d]) => d);
-				return dire(tous.sort((a, b) => a.maj_serveur.localeCompare(b.maj_serveur)).slice(de, de + 500));
-			}
-			if (req.method() === 'DELETE') {
-				for (const k of [...this.docs.keys()]) if (k.startsWith(`${uid}/`)) this.docs.delete(k);
-				return route.fulfill({ status: 204, headers: cors });
-			}
-			for (const d of corps)
-				this.docs.set(`${uid}/${d.collection}:${d.id}`, { ...d, maj_serveur: new Date(Date.now() + this.n++).toISOString() });
-			return route.fulfill({ status: 201, headers: cors });
-		}
-		this.demandes.push(chemin);
-		if (chemin === '/signup') {
-			if (this.comptes.has(corps.email)) return refuser('user_already_exists', 422);
-			this.comptes.set(corps.email, { id: `u${this.comptes.size + 1}`, mdp: corps.password });
-			return dire(this.confirmer ? { id: 'u', email: corps.email, identities: [{}] } : this.session(corps.email));
-		}
-		if (chemin === '/token') {
-			const c = this.comptes.get(corps.email);
-			return c?.mdp && c.mdp === corps.password ? dire(this.session(corps.email)) : refuser('invalid_credentials');
-		}
-		if (chemin === '/recover') return dire({});
-		if (chemin === '/otp') return this.comptes.has(corps.email) ? dire({}) : refuser('otp_disabled', 422);
-		if (chemin === '/verify') return corps.token === '12345678' ? dire(this.session(corps.email)) : refuser('otp_expired', 403);
-		if (chemin === '/user') {
-			const [email, c] = [...this.comptes].find(([, x]) => (req.headers().authorization ?? '').includes(`.${x.id}.`))!;
-			if (req.method() === 'PUT') c.mdp = corps.password;
-			return dire({ id: c.id, email });
-		}
-		return route.fulfill({ status: 204, headers: cors });
-	}
-	async brancher(contexte: BrowserContext) {
-		await contexte.route(/supabase\.co\//, (r) => this.repondre(r));
-	}
-}
 
 const bloc = (page: Page) => page.locator('#compte');
 const garde = (page: Page) =>
@@ -144,6 +67,8 @@ test('créer un compte, perdre l’app, tout retrouver', async ({ browser }) => 
 	await serveur.brancher(second);
 	const b = await second.newPage();
 	await b.goto('/');
+	// les questions de la première ouverture se proposent (premiere-ouverture.spec.ts) ; remises, l'accueil garde son bouton
+	await b.getByRole('button', { name: 'Plus tard' }).click({ timeout: 60_000 });
 	await b.getByRole('button', { name: 'Retrouver mes données' }).click({ timeout: 60_000 });
 	await expect(bloc(b).getByLabel('Mot de passe', { exact: true })).toHaveAttribute('autocomplete', 'current-password');
 	await connecter(b, COURRIEL, 'autre-chose');
@@ -152,7 +77,9 @@ test('créer un compte, perdre l’app, tout retrouver', async ({ browser }) => 
 	await garde(b);
 	await expect(b.getByLabel('Baptême', { exact: true })).toHaveValue('2001-03-19');
 	await expect(b.locator('html')).toHaveAttribute('data-da', 'grecque');
-	expect(serveur.docs.size).toBe(2);
+	// la date, l'apparence, et les questions de la première ouverture remises à plus tard sur cet appareil
+	expect(serveur.docs.size).toBe(3);
+	expect([...serveur.docs.keys()].filter((k) => k.endsWith(':profil-reponses'))).toHaveLength(1);
 
 	// au lancement suivant sans réseau : toujours connecté ; puis déconnexion, tout reste
 	await b.reload();

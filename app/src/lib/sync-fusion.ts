@@ -7,6 +7,7 @@
  *   - Un objet modifié ou créé par l'utilisateur est repris tel quel.
  * Fonctions pures.
  */
+import { CLES_DES_SACREMENTS } from './dates-profil.ts';
 import { estModifie, fidele, pareil } from './db.ts';
 import { DEPART, RETIRES } from './seed.ts';
 import type { Base, ElementRoue, Pratique } from './types.ts';
@@ -109,13 +110,12 @@ export function fusionner(collection: string, local: Ligne, distant: Ligne, loca
 	return pareil(local, distant) ? { garde: distant } : { garde: recent, ecarte: ancien };
 }
 
-const SACREMENTS = ['bapteme', 'ceremonies-bapteme', 'confirmation', 'communion', 'mariage', 'ordre'];
 /** Fêtes en double après une première connexion : une seule ligne par sacrement (la plus récente), une seule par saint ou date identiques. */
 export function fetesEnDouble(fetes: Ligne[]): string[] {
 	const vues = new Set<string>();
 	const doubles: string[] = [];
 	for (const f of fetes.filter((x) => !x.supprimeLe).sort((a, b) => instant(b.modifieLe) - instant(a.modifieLe))) {
-		const cle = SACREMENTS.includes(String(f.profil))
+		const cle = CLES_DES_SACREMENTS.includes(String(f.profil))
 			? String(f.profil)
 			: JSON.stringify([f.profil, f.genre, String(f.titre).trim().toLowerCase(), f.mois, f.jour, f.annee]);
 		if (vues.has(cle)) doubles.push(String(f.id));

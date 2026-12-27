@@ -1,0 +1,495 @@
+// Parcours de première ouverture (docs/conception/PREMIERE_OUVERTURE.md, lot 4) : il ne s'ouvre que sur une app neuve,
+// une question par écran, « Passer » n'écrit rien, tout se reprend, et l'utilisateur actuel n'est pas dérangé.
+// Téléphone, en clair et en sombre selon le projet. Dates fictives.
+import { expect, test, type Page } from '@playwright/test';
+import { Serveur } from './serveur-simule.ts';
+
+test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
+
+// un jeudi de Carême sans rien de particulier
+const JOUR = '2027-02-25T09:00:00+01:00';
+const parcours = (page: Page) => page.getByRole('dialog', { name: 'Première ouverture' });
+/** L'écran en cours : celui qui s'en va (inerte, 140 ms) ne compte pas. */
+const ecran = (page: Page) => parcours(page).locator('.pas:not([inert])');
+const accueil = (page: Page) => page.getByRole('dialog', { name: 'Accueil' });
+const titre = (page: Page, nom: string | RegExp) => ecran(page).getByRole('heading', { level: 1, name: nom });
+const bouton = (page: Page, nom: string) => ecran(page).getByRole('button', { name: nom, exact: true });
+const deborde = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+const segments = (page: Page) => parcours(page).locator('svg.da-latine .segment');
+/** Ce que l'appareil garde : réponses, dates du profil, temps de chaque jour. */
+const garde = (page: Page) =>
+	page.evaluate(
+		() =>
+			new Promise<{
+				profil?: { vu?: boolean; etape?: number; reponses: Record<string, { v: string }> };
+				fetes: Record<string, unknown>[];
+				seuil: string | null;
+			}>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onerror = () => non(o.error);
+				o.onsuccess = () => {
+					const tx = o.result.transaction(['meta', 'fetes']);
+					const meta = tx.objectStore('meta').get('profil-reponses');
+					const fetes = tx.objectStore('fetes').getAll();
+					tx.oncomplete = () => {
+						o.result.close();
+						ok({ profil: meta.result?.valeur, fetes: fetes.result, seuil: localStorage.getItem('seuil-habituel') });
+					};
+				};
+			})
+	);
+const reponses = async (page: Page) =>
+	Object.fromEntries(Object.entries((await garde(page)).profil?.reponses ?? {}).flatMap(([k, r]) => (r.v ? [[k, r.v]] : [])));
+function surveiller(page: Page) {
+	const erreurs: string[] = [];
+	page.on('pageerror', (e) => erreurs.push(`exception : ${e.message}`));
+	page.on('console', (m) => {
+		if (m.type() === 'error') erreurs.push(`console : ${m.text()}`);
+	});
+	return erreurs;
+}
+async function ouvrir(page: Page) {
+	await page.clock.setFixedTime(new Date(JOUR));
+	await page.goto('/');
+	await expect(titre(page, 'Bienvenue dans Hortus Sacrum')).toBeVisible({ timeout: 90_000 });
+}
+/** Une nouvelle ouverture de l'app, le même appareil. */
+async function rouvrir(page: Page) {
+	await page.evaluate(() => sessionStorage.clear());
+	await page.goto('/');
+}
+const QUESTIONS = [
+	'Portez-vous le scapulaire brun du Mont-Carmel ?',
+	'Portez-vous la médaille miraculeuse ?',
+	'Portez-vous le scapulaire de saint Michel ?',
+	'Portez-vous le cordon de saint Joseph ?',
+	'Quand avez-vous été baptisé ?',
+	'Et vos autres sacrements ?',
+	'Combien de temps voulez-vous prier chaque jour ?'
+];
+
+test('app neuve : la bienvenue ; « Plus tard » ouvre l’app comme chaque jour, et rien ne se rouvre seul', async ({ page }) => {
+	const erreurs = surveiller(page);
+	await ouvrir(page);
+	// l'arche est nue, l'œuvre est créditée, la barre d'onglets attend
+	await expect(segments(page)).toHaveCount(0);
+	await expect(parcours(page).locator('.illustration img')).toBeVisible();
+	await expect(parcours(page).locator('.credit')).toContainText('Hans Memling');
+	await expect(ecran(page).getByText('Vos réponses restent sur cet appareil.')).toBeVisible();
+	await expect(ecran(page).getByText('Sur iPhone')).toHaveCount(0);
+	await expect(page.locator('html')).toHaveClass(/accueil-ouvert/);
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	for (const nom of ['Commencer', 'J’ai déjà un compte', 'Plus tard']) await expect(bouton(page, nom)).toBeInViewport({ ratio: 1 });
+
+	await bouton(page, 'Plus tard').click();
+	await expect(parcours(page)).toHaveCount(0);
+	// l'app s'ouvre comme chaque jour ; le parcours se propose en petit, sans s'imposer
+	await expect(accueil(page).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible();
+	await expect(accueil(page).getByRole('button', { name: 'Répondre aux questions' })).toBeVisible();
+	const g = await garde(page);
+	expect(g.profil?.vu).toBe(true);
+	expect(g.profil?.reponses).toEqual({});
+	expect(g.fetes).toEqual([]);
+	expect(g.seuil).toBeNull();
+
+	await rouvrir(page);
+	await expect(accueil(page)).toBeVisible({ timeout: 60_000 });
+	await expect(parcours(page)).toHaveCount(0);
+	// refermée, la proposition ne revient plus
+	await accueil(page).getByRole('button', { name: 'Ne plus proposer' }).click();
+	await expect(accueil(page).getByRole('button', { name: 'Répondre aux questions' })).toHaveCount(0);
+	await rouvrir(page);
+	await expect(accueil(page).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
+	await expect(accueil(page).getByRole('button', { name: 'Répondre aux questions' })).toHaveCount(0);
+	expect(erreurs, erreurs.join('\n')).toEqual([]);
+});
+
+test('tout passer : sept questions, une par écran ; rien n’est écrit, la journée reste celle de tous', async ({ page }) => {
+	const erreurs = surveiller(page);
+	await ouvrir(page);
+	await bouton(page, 'Commencer').click();
+	for (const [i, q] of QUESTIONS.entries()) {
+		await expect(titre(page, q)).toBeVisible();
+		await expect(ecran(page).getByRole('heading', { level: 1 })).toHaveCount(1);
+		await expect(parcours(page).getByText(`${i + 1} sur 7`, { exact: true })).toBeVisible();
+		// l'arche : un segment par question passée
+		await expect(segments(page)).toHaveCount(i);
+		await expect(bouton(page, 'Passer')).toBeInViewport({ ratio: 1 });
+		expect(await deborde(page)).toBeLessThanOrEqual(0);
+		await bouton(page, 'Passer').click();
+	}
+	await expect(titre(page, 'Votre journée')).toBeVisible();
+	await expect(segments(page)).toHaveCount(7);
+	await expect(parcours(page).locator('.cle')).toBeVisible();
+	await expect(ecran(page).getByText('Vous n’avez rien renseigné : votre journée est celle de tous.')).toBeVisible();
+	await bouton(page, 'Continuer').click();
+	await expect(titre(page, 'Garder vos réponses')).toBeVisible();
+	await expect(ecran(page).getByText('C’est facultatif.')).toBeVisible();
+	await bouton(page, 'Continuer sans compte').click();
+	await expect(titre(page, 'Votre jardin est prêt')).toBeVisible();
+	await bouton(page, 'Entrer au jardin').click();
+	await expect(parcours(page)).toHaveCount(0);
+	await expect(accueil(page)).toHaveCount(0);
+	await expect(page.locator('.liste a.titre').first()).toBeVisible();
+	await expect(page.locator('html')).not.toHaveClass(/accueil-ouvert/);
+
+	const g = await garde(page);
+	expect(g.profil).toMatchObject({ vu: true, etape: 7, reponses: {} });
+	expect(g.fetes).toEqual([]);
+	expect(g.seuil).toBeNull();
+	// le parcours fini ne se propose plus
+	await rouvrir(page);
+	await expect(accueil(page).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
+	await expect(accueil(page).getByRole('button', { name: /questions/ })).toHaveCount(0);
+	expect(erreurs, erreurs.join('\n')).toEqual([]);
+});
+
+test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée » dit ce qu’elles changent, la liste suit', async ({ page }) => {
+	test.setTimeout(240_000);
+	const erreurs = surveiller(page);
+	await ouvrir(page);
+	await bouton(page, 'Commencer').click();
+
+	// 1 : scapulaire brun, imposé ; la sous-question de l'Office suit, sous le même rang
+	await ecran(page).getByText('Oui, un prêtre me l’a imposé').click();
+	await expect(ecran(page).getByRole('status')).toContainText('Reine, parure du Carmel, priez pour nous');
+	await expect(ecran(page).getByRole('status')).toContainText('conseillée, non obligatoire');
+	await expect.poll(() => reponses(page)).toEqual({ 'scapulaire-carmel': 'impose' });
+	await ecran(page).getByText('D’où cela vient').click();
+	await expect(ecran(page).getByText('Beringer, Les Indulgences, 1925, t. II, n° 239')).toBeVisible();
+	await bouton(page, 'Continuer').click();
+	await expect(titre(page, /Un prêtre a-t-il changé pour vous le petit Office/)).toBeVisible();
+	await expect(parcours(page).getByText('1 sur 7', { exact: true })).toBeVisible();
+	await expect(segments(page)).toHaveCount(0);
+	await ecran(page).getByText('Oui, en chapelet').click();
+	await bouton(page, 'Continuer').click();
+
+	// le retour du téléphone recule d'une question, sans quitter l'app ; la réponse y est
+	await expect(titre(page, QUESTIONS[1])).toBeVisible();
+	await page.goBack();
+	await expect(titre(page, /petit Office/)).toBeVisible();
+	await expect(ecran(page).getByRole('radio', { name: 'Oui, en chapelet' })).toBeChecked();
+	await bouton(page, 'Continuer').click();
+
+	// 2 : médaille ; 3 : saint Michel ; 4 : cordon
+	await expect(titre(page, QUESTIONS[1])).toBeVisible();
+	await expect(segments(page)).toHaveCount(1);
+	await ecran(page).getByRole('radio', { name: 'Oui' }).check();
+	await bouton(page, 'Continuer').click();
+	await expect(titre(page, QUESTIONS[2])).toBeVisible();
+	await ecran(page).getByRole('radio', { name: 'Oui' }).check();
+	await expect(ecran(page).getByRole('status')).toContainText('C’est un choix, non une obligation ; elle n’a pas d’indulgence.');
+	await bouton(page, 'Continuer').click();
+	await expect(titre(page, QUESTIONS[3])).toBeVisible();
+	await ecran(page).getByRole('radio', { name: 'Non' }).check();
+	await expect(ecran(page).getByRole('status')).toContainText('La prière à saint Joseph pour la pureté reste chaque jour.');
+	await bouton(page, 'Continuer').click();
+
+	// 5 : baptême, jour et mois seulement ; la neuvaine est proposée, à cocher
+	await expect(titre(page, QUESTIONS[4])).toBeVisible();
+	const bapteme = ecran(page).getByRole('group', { name: 'Date de votre baptême' });
+	await expect(ecran(page).getByRole('checkbox')).toHaveCount(0);
+	await bapteme.getByLabel('Jour').fill('31');
+	await bapteme.getByLabel('Mois').fill('4');
+	await expect(bapteme.getByRole('alert')).toContainText('Cette date n’existe pas');
+	expect((await garde(page)).fetes).toEqual([]);
+	await bapteme.getByLabel('Jour').fill('20');
+	await bapteme.getByLabel('Mois').fill('5');
+	const neuvaine = ecran(page).getByRole('checkbox', { name: /Me proposer la neuvaine avant cet anniversaire/ });
+	await expect(neuvaine).not.toBeChecked();
+	await expect(ecran(page).getByText('L’anniversaire du 20 mai sera rappelé, sans neuvaine.')).toBeVisible();
+	await expect.poll(async () => (await reponses(page))['neuvaine-bapteme']).toBe('non');
+	await neuvaine.check();
+	await expect(ecran(page).getByText('La neuvaine ira du 11 mai au 19 mai')).toBeVisible();
+	await expect.poll(async () => (await reponses(page))['neuvaine-bapteme']).toBe('oui');
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	await bouton(page, 'Continuer').click();
+
+	// 6 : confirmation, avec l'année
+	await expect(titre(page, QUESTIONS[5])).toBeVisible();
+	const confirmation = ecran(page).getByRole('group', { name: 'Confirmation' });
+	await confirmation.getByLabel('Jour').fill('7');
+	await confirmation.getByLabel('Mois').fill('6');
+	await confirmation.getByLabel(/Année/).fill('1998');
+	await expect(bouton(page, 'Continuer')).toBeVisible();
+	await bouton(page, 'Continuer').click();
+
+	// 7 : le temps, avec les durées du jour
+	await expect(titre(page, QUESTIONS[6])).toBeVisible();
+	await expect(segments(page)).toHaveCount(6);
+	await expect(ecran(page).getByText(/environ .+ aujourd’hui/)).toHaveCount(2);
+	await ecran(page).getByText('L’essentiel et ce que je choisis').click();
+	await parcours(page)
+		.getByRole('checkbox', { name: /Petite couronne de la sainte Vierge/ })
+		.check();
+	await bouton(page, 'Continuer').click();
+
+	// « Votre journée », d'après la journée calculée
+	await expect(titre(page, 'Votre journée')).toBeVisible();
+	const recap = parcours(page).locator('.recap');
+	await expect(ecran(page).getByText(/Aujourd’hui, jeudi 25 février\s: \d+ prières, environ/)).toBeVisible();
+	await expect(recap).toContainText('Vous portez le scapulaire brun : à la fin du chapelet, une fois, l’invocation à la Reine du Carmel.');
+	await expect(recap).toContainText('Vous portez le scapulaire de saint Michel : chaque soir, une courte prière à l’archange.');
+	// le temps choisi cache la ligne du cordon et celle qui la remplace : le récapitulatif n'annonce que ce qui se verra
+	await expect(recap).not.toContainText('À saint Joseph, pour la pureté');
+	await expect(recap).toContainText('Le 20 mai');
+	await expect(recap).toContainText('la neuvaine le précède, du 11 mai au 19 mai');
+	await expect(recap).toContainText('Le 7 juin');
+	await expect(recap).toContainText('Aujourd’hui montre d’abord l’essentiel et ce que vous gardez.');
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	await bouton(page, 'Continuer').click();
+	await bouton(page, 'Continuer sans compte').click();
+	await bouton(page, 'Entrer au jardin').click();
+	await expect(parcours(page)).toHaveCount(0);
+
+	// ce que l'appareil garde : par les chemins de « Vos réponses » et du Profil, rien d'autre
+	const g = await garde(page);
+	expect(await reponses(page)).toEqual({
+		'scapulaire-carmel': 'impose',
+		'carmel-office': 'chapelet',
+		'medaille-miraculeuse': 'oui',
+		'scapulaire-saint-michel': 'oui',
+		'cordon-saint-joseph': 'non',
+		'neuvaine-bapteme': 'oui'
+	});
+	expect(g.profil).toMatchObject({ vu: true, etape: 7 });
+	expect(g.seuil).toBe('praecipua');
+	expect(g.fetes.map((f) => [f.profil, f.jour, f.mois, f.annee]).sort()).toEqual([
+		['bapteme', 20, 5, undefined],
+		['confirmation', 7, 6, 1998]
+	]);
+	// la liste suit aussitôt : l'essentiel et la petite couronne
+	const ligne = (id: string) => page.locator(`a[href*="${encodeURIComponent(id)}"]`).first();
+	await expect(ligne('prog:chapelet')).toBeVisible();
+	await expect(ligne('prog:petite-couronne')).toBeVisible();
+	await expect(ligne('prog:purete-saint-joseph')).toHaveCount(0);
+	await expect(ligne('prog:cordon-gloria')).toHaveCount(0);
+	await expect(ligne('prog:triple-couronne')).toHaveCount(0);
+	// et les prières ajoutées sont dans leurs pages
+	await page.goto('/pratique/prog%3Achapelet');
+	await expect(page.getByText('Regina decor Carmeli, ora pro nobis.')).toBeVisible({ timeout: 60_000 });
+	// le Profil montre les mêmes réponses et les mêmes dates
+	await page.goto('/profil');
+	await expect(page.locator('#reponses').getByLabel('Portez-vous le scapulaire de saint Michel')).toHaveValue('oui');
+	await expect(page.locator('#reponses').getByLabel(/Voulez-vous la neuvaine avant l’anniversaire de votre baptême/)).toHaveValue('oui');
+	await expect(page.getByLabel('Confirmation', { exact: true })).toHaveValue('1998-06-07');
+	await expect(page.getByText('le 20 mai (année non dite)')).toBeVisible();
+	expect(erreurs, erreurs.join('\n')).toEqual([]);
+});
+
+test('reprise : l’app fermée à la troisième question se rouvre comme chaque jour, et propose de reprendre', async ({ page }) => {
+	const erreurs = surveiller(page);
+	await ouvrir(page);
+	await bouton(page, 'Commencer').click();
+	await bouton(page, 'Passer').click();
+	await expect(titre(page, QUESTIONS[1])).toBeVisible();
+	await ecran(page).getByRole('radio', { name: 'Non' }).check();
+	await bouton(page, 'Continuer').click();
+	await expect(titre(page, QUESTIONS[2])).toBeVisible();
+	await expect.poll(async () => (await garde(page)).profil?.etape).toBe(2);
+
+	await rouvrir(page);
+	await expect(accueil(page)).toBeVisible({ timeout: 60_000 });
+	await expect(parcours(page)).toHaveCount(0);
+	await accueil(page).getByRole('button', { name: 'Reprendre mes questions (2 sur 7)' }).click();
+	await expect(titre(page, QUESTIONS[2])).toBeVisible();
+	await expect(parcours(page).getByText('3 sur 7', { exact: true })).toBeVisible();
+	// ce qui était poussé est là d'emblée, sans rejouer
+	await expect(segments(page)).toHaveCount(2);
+	expect(await parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).length)).toBe(0);
+	// on peut revenir sur une réponse donnée
+	await bouton(page, 'Retour').click();
+	await expect(titre(page, QUESTIONS[1])).toBeVisible();
+	await expect(ecran(page).getByRole('radio', { name: 'Non' })).toBeChecked();
+	await bouton(page, 'Continuer').click();
+	await expect(titre(page, QUESTIONS[2])).toBeVisible();
+	// « Plus tard » au milieu : l'accueil du jour, et la même proposition
+	await bouton(page, 'Plus tard').click();
+	await expect(accueil(page).getByRole('button', { name: 'Reprendre mes questions (2 sur 7)' })).toBeVisible();
+	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click();
+	await expect(page.locator('.liste a.titre').first()).toBeVisible();
+	expect(erreurs, erreurs.join('\n')).toEqual([]);
+});
+
+test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos réponses », qui se referme', async ({ page }) => {
+	const erreurs = surveiller(page);
+	await page.clock.setFixedTime(new Date(JOUR));
+	// une app déjà utilisée : une prière cochée, sans compte ni réponse
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await page.goto('/');
+	const case1 = page.locator('.liste input[type="checkbox"], .liste button[role="checkbox"]').first();
+	await expect(case1).toBeVisible({ timeout: 90_000 });
+	await case1.click();
+	await expect
+		.poll(() =>
+			page.evaluate(
+				() =>
+					new Promise<number>((ok) => {
+						const o = indexedDB.open('hebdomada');
+						o.onsuccess = () => {
+							const n = o.result.transaction('coches').objectStore('coches').count();
+							n.onsuccess = () => (o.result.close(), ok(n.result));
+						};
+					})
+			)
+		)
+		.toBeGreaterThan(0);
+
+	const autre = await page.context().newPage();
+	const erreurs2 = surveiller(autre);
+	await autre.clock.setFixedTime(new Date(JOUR));
+	await autre.goto('/');
+	await expect(accueil(autre).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
+	await expect(parcours(autre)).toHaveCount(0);
+	await expect(accueil(autre).getByRole('button', { name: 'Retrouver mes données' })).toHaveCount(0);
+	const lien = accueil(autre).getByRole('button', { name: 'Dites-nous ce que vous portez' });
+	await expect(lien).toBeVisible();
+	expect(await deborde(autre)).toBeLessThanOrEqual(0);
+	await lien.click();
+	await expect(autre).toHaveURL(/\/profil#reponses$/);
+	await expect(autre.getByRole('heading', { name: 'Vos réponses' })).toBeVisible();
+	// ouvert une fois, le lien ne revient plus ; rien n'a été écrit
+	await autre.evaluate(() => sessionStorage.clear());
+	await autre.goto('/');
+	await expect(accueil(autre).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
+	await expect(accueil(autre).getByRole('button', { name: 'Dites-nous ce que vous portez' })).toHaveCount(0);
+	expect((await garde(autre)).profil).toBeUndefined();
+	expect([...erreurs, ...erreurs2], [...erreurs, ...erreurs2].join('\n')).toEqual([]);
+});
+
+test('« J’ai déjà un compte » : les réponses reviennent, on entre sans questions ; un compte sans réponse les commence', async ({
+	browser
+}) => {
+	test.setTimeout(300_000);
+	const COURRIEL = 'essai@exemple.invalid';
+	const MDP = 'jardin-clos-1';
+	const serveur = new Serveur();
+	const bloc = (p: Page) => p.locator('#compte');
+	const connecter = async (p: Page, courriel = COURRIEL) => {
+		await bloc(p).getByLabel('Adresse de courriel').fill(courriel);
+		await bloc(p).getByLabel('Mot de passe', { exact: true }).fill(MDP);
+		await bloc(p).getByRole('button', { name: 'Se connecter', exact: true }).click();
+	};
+
+	// premier appareil : un compte, et une réponse donnée dans le Profil
+	const premier = await browser.newContext();
+	await serveur.brancher(premier);
+	const a = await premier.newPage();
+	await a.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await a.goto('/profil');
+	await bloc(a).getByRole('button', { name: 'Créer mon compte' }).click();
+	await bloc(a).getByLabel('Adresse de courriel').fill(COURRIEL);
+	await bloc(a).getByLabel('Mot de passe', { exact: true }).fill(MDP);
+	await bloc(a).getByLabel('Mot de passe', { exact: true }).press('Enter');
+	await expect(bloc(a).getByText(/^Tout est gardé/)).toBeVisible({ timeout: 60_000 });
+	await a.locator('#reponses').getByLabel('Portez-vous le cordon de saint Joseph').selectOption('non');
+	await expect.poll(() => JSON.stringify([...serveur.docs.values()]), { timeout: 60_000 }).toContain('cordon-saint-joseph');
+	await premier.close();
+
+	// l'icône supprimée puis remise : une app neuve, la bienvenue, « J'ai déjà un compte »
+	const second = await browser.newContext();
+	await serveur.brancher(second);
+	const b = await second.newPage();
+	const erreurs = surveiller(b);
+	await b.goto('/');
+	await bouton(b, 'J’ai déjà un compte').click({ timeout: 90_000 });
+	await expect(titre(b, 'Retrouver vos données')).toBeVisible();
+	await expect(bloc(b).getByLabel('Mot de passe', { exact: true })).toHaveAttribute('autocomplete', 'current-password');
+	await connecter(b);
+	// les réponses reviennent : on entre aussitôt, sans questions
+	await expect(parcours(b)).toHaveCount(0, { timeout: 60_000 });
+	await expect(accueil(b)).toHaveCount(0);
+	await expect(b.locator('.liste a.titre').first()).toBeVisible();
+	expect(await reponses(b)).toEqual({ 'cordon-saint-joseph': 'non' });
+	await b.evaluate(() => sessionStorage.clear());
+	await b.goto('/');
+	await expect(accueil(b).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
+	await expect(parcours(b)).toHaveCount(0);
+	expect(erreurs, erreurs.join('\n')).toEqual([]);
+	await second.close();
+
+	// un compte sans réponse : après la connexion, les questions commencent
+	serveur.comptes.set('autre@exemple.invalid', { id: 'vide', mdp: MDP });
+	const troisieme = await browser.newContext();
+	await serveur.brancher(troisieme);
+	const c = await troisieme.newPage();
+	await c.goto('/');
+	await bouton(c, 'J’ai déjà un compte').click({ timeout: 90_000 });
+	await connecter(c, 'autre@exemple.invalid');
+	await expect(titre(c, QUESTIONS[0])).toBeVisible({ timeout: 60_000 });
+	// déjà connecté : à la fin, on ne redemande pas de compte
+	for (let i = 0; i < 7; i++) await bouton(c, 'Passer').click();
+	await bouton(c, 'Continuer').click();
+	await expect(titre(c, 'Votre jardin est prêt')).toBeVisible();
+	await troisieme.close();
+});
+
+test('mouvement réduit : mêmes écrans, aucun déplacement', async ({ page }) => {
+	await page.emulateMedia({ reducedMotion: 'reduce' });
+	await ouvrir(page);
+	await bouton(page, 'Commencer').click();
+	await expect(titre(page, QUESTIONS[0])).toBeVisible();
+	await bouton(page, 'Passer').click();
+	await expect(titre(page, QUESTIONS[1])).toBeVisible();
+	// le segment est là, sans glissement
+	await expect(segments(page)).toHaveCount(1);
+	expect(await parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).length)).toBe(0);
+	for (let i = 1; i < 7; i++) await bouton(page, 'Passer').click();
+	await bouton(page, 'Continuer').click();
+	await bouton(page, 'Continuer sans compte').click();
+	await bouton(page, 'Entrer au jardin').click();
+	await expect(parcours(page)).toHaveCount(0, { timeout: 1000 });
+});
+
+test('le mouvement : un segment pousse, puis tout s’arrête ; « Entrer au jardin » laisse passer le toucher', async ({ page }) => {
+	await ouvrir(page);
+	await bouton(page, 'Commencer').click();
+	await bouton(page, 'Passer').click();
+	await expect(titre(page, QUESTIONS[1])).toBeVisible();
+	// seules l'opacité et la transformation bougent
+	const animees = await parcours(page).evaluate((e) =>
+		e
+			.getAnimations({ subtree: true })
+			// les transitions de survol des boutons sont celles de toute l'app ; ici, le mouvement du parcours
+			.filter((a) => !(a instanceof CSSTransition))
+			.flatMap((a) => (a.effect as KeyframeEffect).getKeyframes().flatMap((k) => Object.keys(k)))
+	);
+	expect(
+		animees.filter((p) => !['opacity', 'transform', 'offset', 'easing', 'composite', 'computedOffset', 'pointerEvents'].includes(p))
+	).toEqual([]);
+	await expect
+		.poll(() => parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).filter((a) => a.playState === 'running').length))
+		.toBe(0);
+	for (let i = 1; i < 7; i++) await bouton(page, 'Passer').click();
+	await bouton(page, 'Continuer').click();
+	await bouton(page, 'Continuer sans compte').click();
+	await bouton(page, 'Entrer au jardin').click();
+	// pendant que la feuille s'efface, la liste répond déjà
+	await expect(parcours(page)).toHaveCSS('pointer-events', 'none');
+	await expect(parcours(page)).toHaveCount(0);
+	expect(await page.evaluate(() => document.getAnimations().filter((a) => a.playState === 'running').length)).toBe(0);
+});
+
+test.describe('iPhone, dans Safari', () => {
+	test.use({
+		viewport: { width: 320, height: 568 },
+		userAgent:
+			'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1'
+	});
+	test('petit écran : conseil d’installer d’abord ; rien ne déborde, les gestes restent sous le pouce', async ({ page }) => {
+		await ouvrir(page);
+		await expect(ecran(page).getByText('Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil')).toBeVisible();
+		expect(await deborde(page)).toBeLessThanOrEqual(0);
+		await bouton(page, 'Continuer quand même').click();
+		await expect(titre(page, QUESTIONS[0])).toBeVisible();
+		await expect(bouton(page, 'Passer')).toBeInViewport({ ratio: 1 });
+		for (let i = 0; i < 4; i++) await bouton(page, 'Passer').click();
+		await expect(titre(page, QUESTIONS[4])).toBeVisible();
+		// les champs de date : 16 px au moins, sinon Safari agrandit la page
+		const jour = ecran(page).getByRole('group', { name: 'Date de votre baptême' }).getByLabel('Jour');
+		expect(parseFloat(await jour.evaluate((e) => getComputedStyle(e).fontSize))).toBeGreaterThanOrEqual(16);
+		await expect(jour).toHaveAttribute('inputmode', 'numeric');
+		expect(await deborde(page)).toBeLessThanOrEqual(0);
+		await expect(bouton(page, 'Passer')).toBeInViewport({ ratio: 1 });
+	});
+});

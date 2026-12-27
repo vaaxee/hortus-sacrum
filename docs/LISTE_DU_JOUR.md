@@ -103,6 +103,8 @@ Le Profil porte « Vos réponses » (`docs/conception/PREMIERE_OUVERTURE.md`). S
 | Scapulaire brun : imposé, ou porté sans imposition (lot 3, 27 déc.) | à la fin du chapelet, après « Dieu seul » et avant les litanies du jour, une partie « À Notre-Dame du Mont-Carmel » : « Regina decor Carmeli, ora pro nobis. », puis « Reine, parure du Carmel, priez pour nous. », une fois (Ench. 1952, n° 405, 300 jours comptés ; français de Beringer, t. II, Suppl., p. 26). Aucune ligne de plus ; la place est un choix de l'app |
 | Scapulaire de saint Michel : oui (lot 3, 27 déc.) | chaque soir, à la fin de la prière du soir, avant le *Sub tuum*, la courte prière à saint Michel (La Porte Latine ; prière courante, sans indulgence). Le chapelet de saint Michel du mardi reste, comme pour tous |
 
+| Neuvaine avant l'anniversaire du baptême : non (lot 4, 27 déc.) | plus de neuvaine aux quatorze saints auxiliaires les neuf jours d'avant ; le rappel de la veille et l'action de grâces du jour restent. Sans réponse : la neuvaine reste, comme avant. À la première ouverture, elle est proposée par une case, non cochée d'avance |
+
 Le *Flos Carmeli* du 16 juillet n'est pas dit : aucun livre ancien ne le donne encore comme prière (`A_FOURNIR.md`).
 
 ## Plan proposé pour les litanies (ancien, remplacé par le tableau ci-dessus)

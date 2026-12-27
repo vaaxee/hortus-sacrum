@@ -108,7 +108,15 @@ try {
 		page.on('pageerror', (e) => erreurs.push(e.message.split('\n')[0]));
 		page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text().split('\n')[0]));
 		await page.goto(URL_APP + '/');
+		// app neuve : les questions de la première ouverture, remises (« Plus tard »), puis l'accueil du jour
 		const entrer = page.getByText('Entrer au jardin');
+		const plusTard = page.getByRole('button', { name: 'Plus tard' });
+		await plusTard
+			.or(entrer)
+			.first()
+			.waitFor({ timeout: 60000 })
+			.catch(() => {});
+		if (await plusTard.count()) await plusTard.first().click();
 		await page.waitForTimeout(800);
 		if (await entrer.count()) await entrer.first().click();
 		// amorçage : livret, sources, plan, roues

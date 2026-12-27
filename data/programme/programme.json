@@ -2230,8 +2230,8 @@
         "pourquoi": [
           {"texte": "{rang} jour de la neuvaine avant l’anniversaire de votre baptême.", "source": "Choix de l’app ; texte : Hammer, New York, 1909, p. 237-258"}
         ]},
-      "revision": 2,
-      "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -9, "a": -1}},
+      "revision": 3,
+      "quand": {"autour": {"ancre": {"profil": "bapteme"}, "de": -9, "a": -1}, "sauf": {"reponses": {"neuvaine-bapteme": "non"}}},
       "source": "Demande de l'utilisateur du 28 nov. (Hammer 1909) et décision du 2 déc. : les neuf jours qui précèdent l'anniversaire du baptême ; Hammer, Mary, Help of Christians, New York, Benziger, 1909 (imprimatur Farley), p. 237-258, anglais recopié sur l'image, traduction de travail à relire ; le livre ne donne aucune date ; ancre { profil: 'bapteme' } de Quand.autour (date du profil fournie par le contexte)",
       "page": {
         "moment": "journee",

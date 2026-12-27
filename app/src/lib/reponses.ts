@@ -19,9 +19,9 @@ export interface Reponse {
 export interface ProfilReponses {
 	/** Dernière écriture (synchronisation : le plus récent l'emporte). */
 	date: string;
-	/** Le questionnaire a été vu jusqu'au bout, ou remis à plus tard. */
+	/** Le parcours de première ouverture a été commencé, fini ou remis à plus tard, sur cet appareil ou un autre du compte. */
 	vu?: boolean;
-	/** Question où le questionnaire s'est arrêté. */
+	/** Nombre de questions passées (répondues ou non) : le parcours se reprend à la suivante. */
 	etape?: number;
 	reponses: Record<string, Reponse>;
 }
@@ -64,6 +64,27 @@ export function repondre(cle: string, v: string | null, maintenant = new Date())
 		const p = await lireReponses();
 		const le = maintenant.toISOString();
 		await db.meta.put({ cle: META_REPONSES, valeur: { ...p, date: le, reponses: { ...p?.reponses, [cle]: { v: v ?? '', le } } } });
+	});
+	file = suite.catch(() => {});
+	return suite;
+}
+
+/** Note où en est le parcours de première ouverture, sans toucher aux réponses : « Passer » n'en écrit aucune. */
+export function noterParcours(ou: { vu?: true; etape?: number }, maintenant = new Date()): Promise<void> {
+	const suite = file.then(async () => {
+		const p = await lireReponses();
+		const etape = Math.max(p?.etape ?? 0, ou.etape ?? 0);
+		if ((!ou.vu || p?.vu) && etape === (p?.etape ?? 0)) return;
+		await db.meta.put({
+			cle: META_REPONSES,
+			valeur: {
+				...p,
+				date: maintenant.toISOString(),
+				...((ou.vu || p?.vu) && { vu: true }),
+				...(etape && { etape }),
+				reponses: { ...p?.reponses }
+			}
+		});
 	});
 	file = suite.catch(() => {});
 	return suite;

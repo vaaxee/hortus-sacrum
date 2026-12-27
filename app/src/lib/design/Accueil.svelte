@@ -21,7 +21,8 @@
 		avancement = 0,
 		oeuvre = null,
 		entrer,
-		retrouver
+		retrouver,
+		invite
 	}: {
 		date: string;
 		/** Office du jour. */
@@ -38,6 +39,8 @@
 		entrer: () => void;
 		/** App neuve et sans compte : mène à la connexion. */
 		retrouver?: () => void;
+		/** « Vos réponses » proposées en petit : reprendre ses questions, ou dire ce que l'on porte. Se referme pour de bon. */
+		invite?: { texte: string; ouvrir: () => void; fermer: () => void };
 	} = $props();
 	let traduction = $state(false);
 	/** Les 1,6 s du lever : on attend l'œuvre (peu), il se joue, puis tout est là. */
@@ -148,6 +151,14 @@
 		</div>
 		<button class="entrer" onclick={entrer}>Entrer au jardin</button>
 		{#if retrouver}<button class="brut retrouver" onclick={retrouver}>Retrouver mes données</button>{/if}
+		{#if invite}
+			<p class="invite">
+				<button class="brut retrouver" onclick={invite.ouvrir}>{invite.texte}</button>
+				<button class="brut fermer" onclick={invite.fermer} aria-label="Ne plus proposer">
+					<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+				</button>
+			</p>
+		{/if}
 		{#if image === 'jour' && oeuvre}
 			<p class="credit"><em>{oeuvre.titre}</em>, {credit(oeuvre)}</p>
 		{:else}
@@ -408,6 +419,29 @@
 		text-decoration: underline;
 		text-underline-offset: 3px;
 		cursor: pointer;
+	}
+	.invite {
+		margin: calc(-1 * var(--hs-e2)) 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.feuille .invite button.retrouver {
+		margin-block: 0;
+	}
+	.feuille button.fermer {
+		width: 44px;
+		height: 44px;
+		display: grid;
+		place-items: center;
+		color: var(--hs-encre-douce);
+		cursor: pointer;
+	}
+	.fermer svg {
+		fill: none;
+		stroke: currentColor;
+		stroke-width: var(--hs-trait-icone);
+		stroke-linecap: round;
 	}
 	.credit {
 		margin: 0;

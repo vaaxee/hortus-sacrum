@@ -7,7 +7,8 @@ ont été relues sur l'image (§ 9), les autres restent à relire avant d'entrer
 
 ## État (27 déc. 2026, branche `claude/reponses-socle`)
 
-Lots 1 et 2 du § 4.6 réalisés (PR #254). Lot 3 réalisé (branche `claude/reponses-textes`). Les lots 4 à 7 restent à faire.
+Lots 1 et 2 du § 4.6 réalisés (PR #254). Lot 3 réalisé (branche `claude/reponses-textes`). Lot 4 réalisé (branche
+`claude/premiere-ouverture`, partie de la précédente). Les lots 5 à 7 restent à faire.
 
 ### Lot 1, socle (aucun changement visible)
 
@@ -79,14 +80,68 @@ Effets livrés (seulement ceux qui retirent, ou ne demandent aucun texte nouveau
   exacte et mot pour mot de chaque ajout, chaque jour ; rien d'autre ne bouge ; 300 jours comptés ; indépendance des quatre
   réponses.
 
+### Lot 4, première ouverture (27 déc. 2026)
+
+Le parcours (`app/src/lib/ouverture/`, chargé à part par `import()`, seulement quand il s'ouvre) :
+
+- **Pour qui.** Il s'ouvre de lui-même une seule fois, sur une **app neuve** (`appNeuve()` : ni compte, ni date, ni coche, ni
+  note ; lue une seule fois, à l'ouverture) où rien n'a été répondu ni remis (`jamaisVu`, `ouverture/etat.ts`) et sans temps
+  choisi. Un utilisateur actuel ne voit rien s'ouvrir : l'écran d'accueil lui montre, en petit, « Dites-nous ce que vous
+  portez » (vers « Vos réponses » du Profil), qui disparaît dès qu'on l'ouvre ou le ferme (`localStorage['invite-reponses']`).
+- **Écran A, Bienvenue** : « Commencer », « J'ai déjà un compte », « Plus tard ». Une phrase dit où vont les réponses. Sur
+  iPhone dans Safari, app non installée : conseil d'installer d'abord, et « Continuer quand même » (`iphone.ts`, le même
+  test que pour les rappels).
+- **« J'ai déjà un compte »** : le « Mon compte » du Profil (`MonCompte.svelte`), dans le parcours. La synchronisation finie,
+  si le compte porte des réponses (ou un parcours déjà vu), on entre aussitôt, sans questions ; sinon elles commencent.
+- **Sept questions, une par écran** (« 4 sur 7 ») : 1 scapulaire brun (1 bis, l'Office changé, seulement s'il est imposé :
+  même rang), 2 médaille miraculeuse, 3 scapulaire de saint Michel, 4 cordon de saint Joseph, 5 baptême (date, neuvaine,
+  cérémonies suppléées), 6 première communion, communion solennelle, confirmation, 7 temps de chaque jour, avec les
+  durées du jour calculées par `journee()`. Les questions 5 (autres scapulaires) et 8 (engagements) du plan attendent leurs
+  textes (lot 7). Chaque écran : la question, ses choix, ce que la réponse change (dit aussitôt), l'explication du plan,
+  « D'où cela vient » (la source), « Retour », « Plus tard », « Passer » (ou « Continuer » une fois répondu).
+- **Rien d'obligatoire qui ne le soit** : phrases du lot 2, « conseillé », « choix de l'application » ; un test relit le mot.
+- **Stockage : aucun de plus.** Les réponses passent par `repondre()` (`meta['profil-reponses']`), les dates par
+  `dates-profil.ts` (`db.fetes`, une ligne par sacrement, module commun tiré du Profil), le temps par `seuil-habituel` et
+  `ReglageProgramme.rang` (`vos-reponses.ts`, commun avec « Vos réponses »). **« Passer » n'écrit aucune réponse** ; seul
+  l'avancement est noté (`noterParcours` : `vu`, `etape` = nombre de questions passées).
+- **Dates en trois champs courts** (jour, mois, année facultative, clavier numérique, 16 px) : `FetePerso.annee` était déjà
+  facultatif. Le Profil dit « le 20 mai (année non dite) » pour une date sans année. `communion-solennelle` s'ajoute aux
+  sacrements (Profil, anniversaires, fusion au compte).
+- **Neuvaine avant l'anniversaire du baptême : proposée, à cocher** (décision 3 du § 8). Clé `neuvaine-bapteme` (oui, non) ;
+  `prog:neuvaine-quatorze-auxiliaires` porte `sauf: { reponses: { 'neuvaine-bapteme': 'non' } }`. Dans le parcours, donner
+  la date sans cocher écrit « non » ; pour qui avait déjà sa date, rien ne change (sans réponse, la neuvaine reste). « Vos
+  réponses » la règle ensuite.
+- **Écran B, « Votre journée »** : le nombre de prières et la durée du jour (`lignesAuRang`, `minutesDeLaLigne`), puis ce que
+  les réponses changent ce jour-là, par comparaison de `journee()` avec et sans elles (`changements`, `vie.sansReponses`) :
+  lignes ajoutées, prières insérées (avec leur phrase « Pourquoi ? »), lignes retirées ; puis les anniversaires donnés.
+  Les rappels (case « Me le rappeler » du plan) restent dans le Profil : non repris ici.
+- **Écran C, « Garder vos réponses »** : le même « Mon compte » ; « Continuer sans compte ». Il dit que les données du
+  compte ne sont pas chiffrées de bout en bout. Déjà connecté : l'écran est sauté. Puis « Votre jardin est prêt », « Entrer
+  au jardin ».
+- **Interrompre, reprendre.** « Plus tard » : l'app s'ouvre comme chaque jour (accueil du jour). L'accueil propose ensuite,
+  en petit, « Reprendre mes questions (4 sur 7) » ; jamais de réouverture forcée. Le retour du téléphone recule d'une
+  question (état dans l'historique, `page.state.ouverture`), il ne ferme pas l'app.
+- **Illustrations** : seulement des œuvres anciennes en couleur déjà livrées (`illustrations.json`), une par question, dans
+  l'arche, créditées (titre, auteur, date, musée) : `vierge-memling`, `therese-rubens` (pis-aller : une Notre-Dame du
+  Mont-Carmel est à fournir), `immaculee-murillo`, `michel-lathem`, `joseph-kupelwieser`, `bapteme-flandes`,
+  `communion-heures`, `jerome-cima`. L'image suivante est décodée d'avance.
+- **Mouvement** (§ 5, mouvements 1 et 2) : l'arche est la barre d'avancement (`ArcheAvancement.svelte`, `arche.ts`) : un
+  segment (rameau d'or au trait, deux feuilles) par question passée, la croix à la clef à la fin ; en grecque, un portique
+  droit qui se garnit de tesselles. Passage d'un écran à l'autre : 140 ms puis 260 ms et 16 px. « Entrer au jardin » : la
+  feuille avance et s'efface (360 ms), sans retenir le toucher. Opacité et transformation seulement ; ce qui est déjà
+  poussé à la réouverture ne rejoue pas ; mouvement réduit : l'état final, sans déplacement. Aucune dépendance.
+- **Tests** : `ouverture/parcours.test.ts` (questions, reprise, récapitulatif tiré de la vraie journée, dates, arche),
+  `reponses.test.ts` (neuvaine), `tests/e2e/premiere-ouverture.spec.ts` (app neuve, tout passer, tout répondre, reprise,
+  utilisateur actuel, compte retrouvé avec le serveur simulé, mouvement, mouvement réduit, petit iPhone).
+
 ### Remis aux lots suivants
 
 - **Titre du mercredi** : il reste « Dévotion du mercredi : saint Joseph et le cordon », même pour qui a répondu « non »
   (le § 4.3 le raccourcit pour tous : changement visible, laissé à la décision de l'utilisateur). La phrase
   « Pourquoi ? » du mercredi, elle, ne parle plus du cordon après un « non ».
-- *Flos Carmeli* (source à fournir) ; « Pourquoi ? » personnalisé du chapelet (1 bis) ; communion solennelle et module commun des dates (§ 4.2) ; durées du
-  jour calculées à la question 9 ; questionnaire de première ouverture (lot 4) ; mouvements (lots 5 et 6) ; compléments
-  (lot 7).
+- *Flos Carmeli* (source à fournir) ; « Pourquoi ? » personnalisé du chapelet (1 bis) ; « Me le rappeler » à l'écran B ;
+  « Ajouter une autre date » à la question des sacrements (mariage, ordination, saint patron : dans le Profil) ; essai sur un
+  vrai iPhone ; mouvements (lots 5 et 6) ; compléments (lot 7 : questions 5 et 8).
 
 ### Écart avec `docs/cahier/CONTEXTE.md`
 

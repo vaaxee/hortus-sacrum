@@ -6,7 +6,11 @@ const arrivee = async (page: Page, quand = '2026-12-24T09:00:00') => {
 	await page.clock.setFixedTime(new Date(quand));
 	await page.goto('/');
 	const accueil = page.getByRole('dialog', { name: 'Accueil' });
-	await expect(accueil).toBeVisible({ timeout: 60_000 });
+	// app neuve : les questions de la première ouverture se proposent une fois ; « Plus tard » ouvre l'app comme chaque jour
+	const plusTard = page.getByRole('dialog', { name: 'Première ouverture' }).getByRole('button', { name: 'Plus tard' });
+	await expect(accueil.or(plusTard)).toBeVisible({ timeout: 60_000 });
+	if (await plusTard.isVisible()) await plusTard.click();
+	await expect(accueil).toBeVisible();
 	return accueil;
 };
 /** Ouvre une seconde fois l'app, le même appareil : nouvelle session d'onglet, mêmes réglages. */

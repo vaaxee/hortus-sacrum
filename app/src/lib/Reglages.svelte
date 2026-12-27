@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { iphoneSansInstall as sansInstall } from './iphone.ts';
 	/**
 	 * Réglages techniques (rappels, apparence, sauvegarde, corbeille), affichés en bas du Profil
 	 * (REFONTE § 4.1 : un seul profil). L’ancienne adresse /reglages mène ici.
@@ -49,8 +50,7 @@
 	let reglages = $state<ReglagesRappels | undefined>();
 	let messageRappels = $state('');
 	lireReglages().then((r) => (reglages = r));
-	const iphoneSansInstall =
-		typeof navigator !== 'undefined' && /iPhone|iPad/.test(navigator.userAgent) && !window.matchMedia('(display-mode: standalone)').matches;
+	const iphoneSansInstall = sansInstall();
 	const etatRappels = vivant(lireEtat, {} as EtatRappels);
 	const avis = $derived(reglages?.actif && typeof Notification !== 'undefined' ? avisDe($etatRappels, Notification.permission) : null);
 	async function sauverRappels() {
