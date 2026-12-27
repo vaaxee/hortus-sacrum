@@ -7,6 +7,8 @@ declare global {
 			contempler?: string;
 			/** Chapelet dit grain à grain (ChapeletGrains.svelte). */
 			grains?: true;
+			/** Écran du parcours de première ouverture (Ouverture.svelte), et combien d'écrans sont empilés derrière lui. */
+			ouverture?: { ecran: string; pas: number };
 		}
 	}
 }

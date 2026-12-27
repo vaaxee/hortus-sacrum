@@ -1,5 +1,5 @@
 /**
- * Anniversaires du profil spirituel (baptême, confirmation, première communion, mariage, ordination, consécrations) :
+ * Anniversaires du profil spirituel (baptême, confirmation, première communion, communion solennelle, mariage, ordination, consécrations) :
  * prières d'action de grâces proposées ce jour-là, toutes tirées de sources anciennes.
  */
 export const ACTIONS_DE_GRACES: Record<string, [string, string][]> = {
@@ -16,7 +16,7 @@ export const ACTIONS_DE_GRACES: Record<string, [string, string][]> = {
 /** Renouvellement des promesses déjà dit à la page des cérémonies du baptême (décision du 26 déc.) : on ne le propose pas deux fois. */
 const PROMESSES = { proposee: 'thesaurisons:au-christ-roi', dite: 'eudes1906:elevation-promesses-du-bapteme' };
 
-const ANNIVERSAIRES = ['bapteme', 'confirmation', 'communion', 'mariage', 'ordre', 'consecration'];
+const ANNIVERSAIRES = ['bapteme', 'confirmation', 'communion', 'communion-solennelle', 'mariage', 'ordre', 'consecration'];
 
 /**
  * Prières d'action de grâces pour une date du profil, ou rien si ce n'est pas un anniversaire (saint patron…). Celles que

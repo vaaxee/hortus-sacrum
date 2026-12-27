@@ -5,59 +5,46 @@
 	 * s'enregistre aussitôt (reponses.ts) et entre dans la journée par `Quand.reponses`. Les explications viennent du plan,
 	 * avec leur source ; rien n'y est dit obligatoire que le livre ne dise.
 	 */
+	import { dateDuProfil } from './dates-profil.ts';
 	import { db } from './db.ts';
 	import { vivant } from './live.ts';
 	import { chargerProgramme } from './programme/charger.ts';
 	import type { Programme, ReglageProgramme } from './programme/types.ts';
-	import { lireReglages, planifier } from './rappels.ts';
 	import { lireReponses, repondre, type ProfilReponses } from './reponses.ts';
-	import { poserSeuilHabituel, seuilHabituel } from './seuil.ts';
-	import { releverLocaux } from './sync.ts';
+	import { seuilHabituel } from './seuil.ts';
+	import {
+		CHOISIES,
+		choisirReponse as choisir,
+		choisirTemps as poserTemps,
+		garderAvecLEssentiel,
+		seuilDuTemps,
+		suiteDesReponses,
+		type Temps
+	} from './vos-reponses.ts';
 
 	const profil = vivant(lireReponses, undefined as ProfilReponses | undefined);
 	const valeur = (cle: string) => $profil?.reponses?.[cle]?.v ?? '';
-
-	/** Après un changement : le compte le reçoit, et les rappels déjà préparés sont refaits. */
-	async function suite() {
-		await releverLocaux().catch((e) => console.error(e));
-		if ((await lireReglages()).actif) planifier().catch((e) => console.error('rappels', e));
-	}
-	async function choisir(cle: string, v: string) {
-		await repondre(cle, v || null);
-		// la sous-question ne vaut que pour un scapulaire imposé
-		if (cle === 'scapulaire-carmel' && v !== 'impose' && valeur('carmel-office')) await repondre('carmel-office', null);
-		await suite();
-	}
+	// la neuvaine du baptême n'est demandée qu'à qui a donné la date de son baptême
+	const bapteme = vivant(() => dateDuProfil('bapteme'), undefined);
 
 	// ---- temps de chaque jour : rang affiché d'habitude, et les dévotions gardées avec l'essentiel
-	const CHOISIES = ['prog:petite-couronne', 'prog:triple-couronne', 'prog:brigitte'];
 	let programme = $state.raw<Programme | null>(null);
 	chargerProgramme().then((p) => (programme = p));
 	const reglages = vivant(() => db.programme.toArray(), [] as ReglageProgramme[]);
 	const gardees = $derived(new Set($reglages.filter((r) => r.rang === 'praecipua' && CHOISIES.includes(r.id)).map((r) => r.id)));
 	let seuil = $state(seuilHabituel());
 	let aChoisir = $state(false);
-	const temps = $derived(
+	const temps = $derived<Temps>(
 		seuil === 'supererogatoria' ? 'tout' : seuil === 'praecipua' ? (aChoisir || gardees.size ? 'choisi' : 'essentiel') : ''
 	);
-	async function garder(id: string, oui: boolean) {
-		const r = await db.programme.get(id);
-		const { rang: _rang, ...reste } = r ?? { id };
-		const modifieLe = new Date().toISOString();
-		if (oui) await db.programme.put({ ...reste, id, rang: 'praecipua', modifieLe });
-		else if (Object.keys(reste).some((k) => k !== 'id' && k !== 'modifieLe')) await db.programme.put({ ...reste, id, modifieLe });
-		else if (r) await db.programme.delete(id);
-	}
-	async function choisirTemps(v: string) {
+	async function choisirTemps(v: Temps) {
 		aChoisir = v === 'choisi';
-		seuil = v === 'tout' ? 'supererogatoria' : v ? 'praecipua' : null;
-		poserSeuilHabituel(seuil);
-		if (v !== 'choisi') for (const id of gardees) await garder(id, false);
-		await suite();
+		seuil = seuilDuTemps(v);
+		await poserTemps(v);
 	}
 	async function basculer(id: string, oui: boolean) {
-		await garder(id, oui);
-		await suite();
+		await garderAvecLEssentiel(id, oui);
+		await suiteDesReponses();
 	}
 
 	const renseigne = $derived(Object.values($profil?.reponses ?? {}).some((r) => r.v) || seuil !== null);
@@ -203,10 +190,32 @@
 		{/if}
 	</div>
 
+	{#if $bapteme}
+		<div class="question">
+			<label
+				><span>Voulez-vous la neuvaine avant l’anniversaire de votre baptême&nbsp;?</span>
+				<select value={valeur('neuvaine-bapteme')} onchange={(ev) => choisir('neuvaine-bapteme', ev.currentTarget.value)}>
+					<option value="">Non renseigné</option>
+					<option value="oui">Oui</option>
+					<option value="non">Non</option>
+				</select></label
+			>
+			<p class="aide">
+				Les neuf jours qui précèdent l’anniversaire, environ 14 minutes par jour : une méditation, une pratique et une prière aux quatorze
+				saints Auxiliaires. C’est un choix de l’application, non une obligation. <cite
+					>Hammer, Mary, Help of Christians, New York, 1909, p. 237-258.</cite
+				>
+			</p>
+			{#if valeur('neuvaine-bapteme') === 'non'}
+				<p class="effet" role="status">La neuvaine ne vous est plus proposée. L’anniversaire de votre baptême reste rappelé.</p>
+			{/if}
+		</div>
+	{/if}
+
 	<div class="question">
 		<label
 			><span>Combien de temps voulez-vous prier chaque jour&nbsp;?</span>
-			<select value={temps} onchange={(ev) => choisirTemps(ev.currentTarget.value)}>
+			<select value={temps} onchange={(ev) => choisirTemps(ev.currentTarget.value as Temps)}>
 				<option value="">Non renseigné</option>
 				<option value="essentiel">L’essentiel</option>
 				<option value="tout">Tout</option>

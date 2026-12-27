@@ -38,6 +38,8 @@ test('l’ancien choix « gravure à l’or » de l’accueil revient à l’œu
 	// l'accueil ne s'ouvre que sur le jour même
 	await page.clock.setFixedTime(new Date('2026-12-24T09:00:00+01:00'));
 	await page.goto('/?date=2026-12-24');
+	// app neuve : les questions de la première ouverture d'abord ; « Plus tard » ouvre l'accueil du jour
+	await page.getByRole('button', { name: 'Plus tard' }).click({ timeout: 60_000 });
 	const accueil = page.getByRole('dialog', { name: 'Accueil' });
 	await expect(accueil.locator('.illustration img')).toBeVisible({ timeout: 60_000 });
 	await expect(accueil.locator('.credit')).toContainText('Nativité');

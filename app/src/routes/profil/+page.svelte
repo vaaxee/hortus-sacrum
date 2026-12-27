@@ -3,6 +3,7 @@
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
 	import { couronnesDeLaBase, dateFr as dateLongue, enCoursDeLaBase, type Couronne, type EnCours } from '#lib/couronnes.ts';
 	import Embleme from '#lib/design/Couronne.svelte';
+	import { poserDate, SACREMENTS } from '#lib/dates-profil.ts';
 	import { creer, db, enregistrer, mettreALaCorbeille, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
@@ -27,22 +28,6 @@
 		document.getElementById('compte')?.scrollIntoView({ block: 'start' });
 	}
 	const fetes = vivant(async () => (await db.fetes.toArray()).filter((f) => !f.supprimeLe), [] as FetePerso[]);
-	const SACREMENTS: [string, string][] = [
-		['bapteme', 'Baptême'],
-		['ceremonies-bapteme', 'Cérémonies du baptême suppléées'],
-		['confirmation', 'Confirmation'],
-		['communion', 'Première communion'],
-		['mariage', 'Mariage'],
-		['ordre', 'Ordination ou profession religieuse']
-	];
-	const TITRES: Record<string, string> = {
-		bapteme: 'Anniversaire de mon baptême',
-		'ceremonies-bapteme': 'Anniversaire des cérémonies de mon baptême',
-		confirmation: 'Anniversaire de ma confirmation',
-		communion: 'Anniversaire de ma première communion',
-		mariage: 'Anniversaire de mon mariage',
-		ordre: 'Anniversaire de mon ordination ou de ma profession'
-	};
 	const du = (cle: string) => $fetes.filter((f) => f.profil === cle).sort((a, b) => a.mois - b.mois || a.jour - b.jour);
 	const versDate = (f: FetePerso) => (f.annee ? `${f.annee}-${String(f.mois).padStart(2, '0')}-${String(f.jour).padStart(2, '0')}` : '');
 	const auj = $derived(new Date(jourCourant.date + 'T12:00:00'));
@@ -75,25 +60,9 @@
 	}
 
 	/** Enregistre la date d'un sacrement (une seule ligne par sacrement). */
-	async function sacrement(cle: string, nom: string, valeur: string) {
-		const existant = du(cle)[0];
-		if (!valeur) return existant && mettreALaCorbeille('fetes', existant.id);
-		const [a, m, j] = valeur.split('-').map(Number);
-		const titre = TITRES[cle] ?? `Anniversaire : ${nom}`;
-		if (existant) await enregistrer('fetes', { ...existant, annee: a, mois: m, jour: j });
-		else
-			await creer<FetePerso>('fetes', {
-				id: nouvelId(),
-				origine: 'personnel',
-				titre,
-				genre: 'anniversaire',
-				mois: m,
-				jour: j,
-				annee: a,
-				rappelVeille: true,
-				notes: '',
-				profil: cle
-			});
+	function sacrement(cle: string, valeur: string) {
+		const [annee, mois, jour] = valeur.split('-').map(Number);
+		return poserDate(cle, valeur ? { jour, mois, annee } : null);
 	}
 
 	let nouveau = $state<{ cle: string; titre: string; date: string } | null>(null);
@@ -170,10 +139,10 @@
 					><span>{nom}</span><input
 						type="date"
 						value={f ? versDate(f) : ''}
-						onchange={(ev) => sacrement(cle, nom, ev.currentTarget.value)}
+						onchange={(ev) => sacrement(cle, ev.currentTarget.value)}
 					/></label
 				>
-				{#if f}<p class="depuis">{depuis(f)}</p>{/if}
+				{#if f}<p class="depuis">{f.annee ? depuis(f) : `le ${dateFr(f)} (année non dite)`}</p>{/if}
 				{#if cle === 'ceremonies-bapteme'}
 					<p class="aide">
 						Si les exorcismes et les onctions ont été ajoutés après un baptême reçu sans eux : une page revient chaque mois à ce jour, une

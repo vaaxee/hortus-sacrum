@@ -183,7 +183,7 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
 
 ## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)
 
-Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à 3 faits, 4 à 7 à faire).
+Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à 4 faits, 5 à 7 à faire).
 - **Mécanisme** : une clé `reponses` dans `Quand` (modèle d'`examen_actif`, pas de second système de règles) ; réponses dans
   `meta['profil-reponses']` (`reponses.ts`), synchronisées avec la collection « reglages » et réunies réponse par réponse ; fournies à
   `journee()` par `Contexte.reponses` dans Aujourd'hui, les rappels (deux appels) et l'Historique.
@@ -203,10 +203,23 @@ Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à
   l'Ench. n° 442 n'est pas ajoutée. Les deux conditions sont sur `insertion.quand`. *Flos Carmeli* du 16 juillet : **non mis**,
   le texte relu n'est qu'une citation dans un récit (`A_FOURNIR.md`). Le titre du mercredi nomme encore le cordon (décision à
   prendre).
+- **Lot 4, première ouverture (27 déc. 2026).** Sur une app neuve seulement (ni compte, ni date, ni coche, ni note), un
+  parcours s'ouvre une fois (`app/src/lib/ouverture/`, chargé à part) : bienvenue (« Commencer », « J'ai déjà un compte »,
+  « Plus tard »), sept questions une par écran (scapulaire brun et Office changé, médaille, saint Michel, cordon, baptême,
+  autres sacrements, temps de chaque jour), « Votre journée » tirée de `journee()` avec et sans les réponses, « Garder vos
+  réponses » (le même « Mon compte »), « Entrer au jardin ». « Passer » n'écrit aucune réponse ; l'avancement seul est noté
+  (`noterParcours`). **Aucun stockage de plus** : `repondre()`, `db.fetes` par `dates-profil.ts` (dates en trois champs, année
+  facultative ; `communion-solennelle` ajoutée), `seuil-habituel` et rang de surcouche par `vos-reponses.ts`. **Neuvaine avant
+  l'anniversaire du baptême : proposée, à cocher** (clé `neuvaine-bapteme` ; `sauf` sur `prog:neuvaine-quatorze-auxiliaires` ;
+  sans réponse, elle reste comme avant). Un utilisateur actuel ne voit rien s'ouvrir : un lien refermable sur l'écran
+  d'accueil. « Plus tard » : l'accueil du jour, qui propose ensuite « Reprendre mes questions (4 sur 7) ». L'arche de
+  l'illustration est la barre d'avancement (un rameau par question ; portique à tesselles en grecque). Illustrations :
+  œuvres anciennes déjà livrées, créditées ; sainte Thérèse d'Avila tient lieu de Notre-Dame du Mont-Carmel, à fournir.
 - **`docs/cahier/CONTEXTE.md`, « Pas de scapulaires »** : cela visait le livret ; la demande du 27 déc. l'emporte pour l'app.
 - **Corrigé au passage** : les rappels à heure fixe et l'Historique ignoraient les dates du profil ; les rappels à heure fixe
   sonnaient pour des lignes cachées par le rang du jour.
-- Tests : `programme/reponses.test.ts`, `rappels.test.ts`, `sync.test.ts`, `e2e/vos-reponses.spec.ts`.
+- Tests : `programme/reponses.test.ts`, `rappels.test.ts`, `sync.test.ts`, `ouverture/parcours.test.ts`, `e2e/vos-reponses.spec.ts`,
+  `e2e/premiere-ouverture.spec.ts`.
 
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 

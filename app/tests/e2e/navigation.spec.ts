@@ -41,6 +41,8 @@ for (const { nom, chemin } of PAGES) {
 test('les onglets mènent à leur page', async ({ page }) => {
 	await page.goto('/');
 	await page.waitForLoadState('networkidle');
+	// app neuve : les questions de la première ouverture se proposent d'abord ; « Plus tard » ouvre l'app comme chaque jour
+	await page.getByRole('button', { name: 'Plus tard' }).click();
 	// l'écran d'accueil masque la barre d'onglets jusqu'à « Entrer au jardin »
 	await page.getByRole('button', { name: 'Entrer au jardin' }).click();
 	for (const { nom, chemin } of PAGES.slice(1, 5)) {

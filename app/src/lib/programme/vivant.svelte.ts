@@ -64,7 +64,7 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 		const t = parId.get(id);
 		return t ? dimensionsEffectives(t, classements?.[id]).valeurs : undefined;
 	};
-	const calculer = (d: string, j: Jour | undefined): Journee | null => {
+	const calculer = (d: string, j: Jour | undefined, avecReponses = true): Journee | null => {
 		if (!programme || !textes.v.length) return null;
 		const examenActif = !!combatDuJour(examens.v, d);
 		return journee(programme, {
@@ -77,10 +77,12 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 			vocabulaire,
 			profil,
 			examenActif,
-			reponses: reponsesDu(reponses.v, d)
+			reponses: avecReponses ? reponsesDu(reponses.v, d) : undefined
 		});
 	};
 	const jr = $derived(calculer(date(), jour.v));
+	// calculée seulement si on la lit (parcours de première ouverture : ce que les réponses changent)
+	const sansReponses = $derived(calculer(date(), jour.v, false));
 	const jrAutre = $derived.by(() => {
 		const d = autreDate();
 		return d ? calculer(d, autreJour.v) : null;
@@ -88,6 +90,10 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 	return {
 		get jr() {
 			return jr;
+		},
+		/** La même journée, sans « Vos réponses » : pour dire ce qu'elles changent. */
+		get sansReponses() {
+			return sansReponses;
 		},
 		/** Journée de `autreDate`, ou null si aucune n'est demandée. */
 		get jrAutre() {

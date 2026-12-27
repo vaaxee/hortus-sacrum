@@ -27,6 +27,7 @@ const MEDAILLE = 'medaille-miraculeuse';
 const NON = { [CORDON]: 'non', [MEDAILLE]: 'non' };
 const BRUN = 'scapulaire-carmel';
 const MICHEL = 'scapulaire-saint-michel';
+const NEUVAINE = 'neuvaine-bapteme';
 const REGINA = 'ench1952:regina-decor-carmeli';
 const COURTE = 'laportelatine:courte-priere-saint-michel';
 
@@ -190,7 +191,7 @@ describe('fusion des réponses de deux appareils', () => {
 
 describe(`sans réponse, l’année est identique (${CALENDRIER.length} jours)`, () => {
 	it('le programme livré ne consulte que les réponses de ce lot', () => {
-		expect(clesDuProgramme()).toEqual([CORDON, MEDAILLE, BRUN, MICHEL]);
+		expect(clesDuProgramme()).toEqual([CORDON, MEDAILLE, NEUVAINE, BRUN, MICHEL]);
 	});
 	it('chaque jour est celui du programme privé de toute condition `reponses`', () => {
 		const nu = sansConditions(PROGRAMME);
@@ -215,7 +216,14 @@ describe(`sans réponse, l’année est identique (${CALENDRIER.length} jours)`,
 		});
 		for (const [i, jr] of inconnu.entries()) expect(jr, jr.date).toEqual(SANS[i]);
 		// le cordon et la médaille sont déjà dans la journée de tous ; l'office changé ou non n'y touche pas
-		const deja = annee({ [CORDON]: 'oui', [MEDAILLE]: 'oui', [BRUN]: 'non', [MICHEL]: 'non', 'carmel-office': 'chapelet' });
+		const deja = annee({
+			[CORDON]: 'oui',
+			[MEDAILLE]: 'oui',
+			[NEUVAINE]: 'oui',
+			[BRUN]: 'non',
+			[MICHEL]: 'non',
+			'carmel-office': 'chapelet'
+		});
 		for (const [i, jr] of deja.entries()) expect(jr, jr.date).toEqual(SANS[i]);
 	});
 	it('sans réponse, ni l’invocation du Carmel ni la courte prière à saint Michel ne sont dites', () => {
@@ -292,7 +300,13 @@ describe('tout « non »', () => {
 
 describe('indépendance des réponses', () => {
 	it('chaque réponse agit seule : l’effet de toutes est la somme des effets de chacune', () => {
-		const SEULES: Record<string, string>[] = [{ [CORDON]: 'non' }, { [MEDAILLE]: 'non' }, { [BRUN]: 'porte' }, { [MICHEL]: 'oui' }];
+		const SEULES: Record<string, string>[] = [
+			{ [CORDON]: 'non' },
+			{ [MEDAILLE]: 'non' },
+			{ [BRUN]: 'porte' },
+			{ [MICHEL]: 'oui' },
+			{ [NEUVAINE]: 'non' }
+		];
 		const seules = SEULES.map((r) => annee(r));
 		const toutes = annee(Object.assign({}, ...SEULES));
 		const ecart = (a: Journee, b: Journee) => {
@@ -423,6 +437,40 @@ describe('scapulaire de saint Michel : la courte prière du soir (lot 3)', () =>
 	});
 	it('« non » : rien', () => {
 		for (const [i, jr] of annee({ [MICHEL]: 'non' }).entries()) expect(jr, jr.date).toEqual(SANS[i]);
+	});
+});
+
+describe('neuvaine avant l’anniversaire du baptême (lot 4) : proposée, à cocher', () => {
+	const ID = 'prog:neuvaine-quatorze-auxiliaires';
+	// baptême au 8 décembre : la neuvaine va du 29 novembre au 7 décembre
+	const jours = (a: Journee[]) => a.filter((jr) => lignes(jr).includes(ID)).map((jr) => jr.date);
+	it('sans réponse ou sur « oui » : les neuf jours, comme avant', () => {
+		expect(jours(SANS)).toEqual([
+			'2026-11-29',
+			'2026-11-30',
+			'2026-12-01',
+			'2026-12-02',
+			'2026-12-03',
+			'2026-12-04',
+			'2026-12-05',
+			'2026-12-06',
+			'2026-12-07'
+		]);
+		expect(jours(annee({ [NEUVAINE]: 'oui' }))).toEqual(jours(SANS));
+	});
+	it('« non » : la neuvaine n’est plus proposée ; rien d’autre ne bouge, et l’anniversaire reste', () => {
+		const non = annee({ [NEUVAINE]: 'non' });
+		expect(jours(non)).toEqual([]);
+		for (const [i, jr] of non.entries()) {
+			expect(jr.conflits, jr.date).toEqual([]);
+			expect(lignes(jr), jr.date).toEqual(lignes(SANS[i]).filter((id) => id !== ID));
+			expect(jr.lectures, jr.date).toEqual(SANS[i].lectures);
+		}
+	});
+	it('sans date de baptême, la réponse ne change rien', () => {
+		const sansDate = (reponses?: Record<string, string>) =>
+			CALENDRIER.map((jour) => journee(PROGRAMME, { jour, pratiques: PLAN, corps, ...(reponses && { reponses }) }));
+		expect(sansDate({ [NEUVAINE]: 'non' })).toEqual(sansDate());
 	});
 });
 
