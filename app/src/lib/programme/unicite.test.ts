@@ -169,6 +169,46 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		60_000
 	);
 
+	// « Vos réponses » (lots 2 et 3) : chaque profil de réponses, avec les dates du profil aux jours chargés. La courte prière
+	// à saint Michel du soir est un autre texte que le chapelet de saint Michel du mardi : rien à déclarer dans `repetitions`.
+	it.each([
+		[
+			'tout « oui »',
+			{
+				'scapulaire-carmel': 'impose',
+				'carmel-office': 'chapelet',
+				'scapulaire-saint-michel': 'oui',
+				'medaille-miraculeuse': 'oui',
+				'cordon-saint-joseph': 'oui'
+			}
+		],
+		[
+			'porté sans imposition, le reste « non »',
+			{ 'scapulaire-carmel': 'porte', 'scapulaire-saint-michel': 'non', 'medaille-miraculeuse': 'non', 'cordon-saint-joseph': 'non' }
+		],
+		['scapulaire de saint Michel seul', { 'scapulaire-saint-michel': 'oui' }]
+	])(
+		'avec les réponses, %s : ni doublon, ni texte contenu dans un autre',
+		(_nom, reponses) => {
+			for (const profil of [
+				PROFIL,
+				{ bapteme: '09-29', 'ceremonies-bapteme': '07-16' },
+				{ bapteme: '05-08', 'ceremonies-bapteme': '09-15' }
+			]) {
+				const jours = CALENDRIER.map((jour) => journee(PROGRAMME, { jour, pratiques: PLAN, corps, profil, reponses }));
+				expect(jours.flatMap((j) => j.conflits.map((c) => `${j.date} ${c.texte} : ${c.garde} et ${c.retire}`))).toEqual([]);
+				const doubles = jours.flatMap((j) =>
+					[...j.textes]
+						.filter(([t, o]) => o.length > 1 && !o.every((x) => o.every((y) => x === y || repetee(PROGRAMME, t, x, y))))
+						.map(([t, o]) => `${j.date} ${t} : ${o.join(', ')}`)
+				);
+				expect(doubles).toEqual([]);
+				expect(inclusions(jours)).toEqual([]);
+			}
+		},
+		180_000
+	);
+
 	it('2028-2029, autre année où l’Annonciation est transférée (9 avril) : ni doublon, ni texte contenu dans un autre', () => {
 		const annee = calendrierDe('2028-2029');
 		const plan = planDe(annee);

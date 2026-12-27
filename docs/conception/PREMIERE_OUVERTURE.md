@@ -1,12 +1,13 @@
 # Première ouverture : questionnaire, « Vos réponses », effets sur « Aujourd'hui »
 
 Plan du 27 décembre 2026, relu et corrigé le même jour contre `main` et le texte des livres (corrections au § 7). Il fait
-foi pour les lots à venir. **Réserve sur les textes** : les citations viennent de l'OCR d'archive.org ; chacune est à
-relire sur l'image de la page avant d'entrer dans `data/`.
+foi pour les lots à venir. **Réserve sur les textes** : les citations du plan viennent de l'OCR d'archive.org ; celles du lot 3
+ont été relues sur l'image (§ 9), les autres restent à relire avant d'entrer dans `data/`. Les décisions de l'utilisateur
+(§ 8) priment sur le reste du plan.
 
 ## État (27 déc. 2026, branche `claude/reponses-socle`)
 
-Lots 1 et 2 du § 4.6 réalisés. Les lots 3 à 7 restent à faire.
+Lots 1 et 2 du § 4.6 réalisés (PR #254). Lot 3 réalisé (branche `claude/reponses-textes`). Les lots 4 à 7 restent à faire.
 
 ### Lot 1, socle (aucun changement visible)
 
@@ -53,16 +54,37 @@ Effets livrés (seulement ceux qui retirent, ou ne demandent aucun texte nouveau
 
 `/programme` signale « Selon vos réponses » sur les lignes qui en dépendent.
 
+### Lot 3, textes (27 déc. 2026)
+
+| Réponse | Effet | Où |
+|---|---|---|
+| Scapulaire brun : imposé, ou porté sans imposition | à la fin du chapelet, une partie « À Notre-Dame du Mont-Carmel » : « Regina decor Carmeli, ora pro nobis. », puis « Reine, parure du Carmel, priez pour nous. », **une fois**, après « Dieu seul » et avant les litanies du jour | `prog:reine-du-carmel`, point `fin` de `prog:chapelet` ; texte `ench1952:regina-decor-carmeli` |
+| Scapulaire de saint Michel : oui | chaque soir, à la fin de la prière du soir, avant le *Sub tuum* : la courte prière de La Porte Latine, seule | `prog:saint-michel-du-soir`, point `fin` de `prog:priere-du-soir` ; texte `laportelatine:courte-priere-saint-michel` |
+
+- **Latin d'abord, français en regard** : une page composée n'affiche que le `corps` d'un texte ; la pièce porte donc la formule
+  latine de l'Enchiridion, puis le français de Beringer, dans cet ordre. Fiche d'indulgence : n° 405, 300 jours chaque fois,
+  `formule_originale` (la formule latine de la concession est dite). L'indulgence est ouverte à tous : elle ne dépend pas du
+  scapulaire, et aucune indulgence de confrérie n'est comptée.
+- **Saint Michel** : prière courante, source La Porte Latine (page lue le 27 déc. 2026, adresse dans la pièce) ; jamais dite
+  ancienne ; aucune indulgence (`sans_compte`). L'invocation de l'Ench. n° 442 n'est pas ajoutée (décision 1 du § 8).
+- **Unicité** : la courte prière du soir est un autre texte que le chapelet de saint Michel du mardi (`jardin:chapelet-de-saint-michel-archange`),
+  qui reste pour tous ; la garde ne se déclenche aucun jour et rien n'est à déclarer dans `repetitions`. Vérifié sur l'année
+  2026-2027 avec trois profils de réponses et trois jeux de dates du profil (`unicite.test.ts`).
+- **Conditions sur `insertion.quand`**, jamais sur l'entrée : l'entrée s'éteint dans « Régler le programme ». Chapelet éteint :
+  l'invocation devient d'elle-même une ligne à part (testé).
+- **« Vos réponses »** dit ce qui s'ajoute, avec la source ; « Pourquoi ? » de chaque ajout (`motif.pourquoi`).
+- ***Flos Carmeli*, 16 juillet : non mis.** Le texte relu (Brocard 1866, fr. p. 176, lat. p. 178-179) n'est qu'une citation prise
+  dans un récit, coupée par une virgule dans les deux langues : `A_FOURNIR.md`.
+- **Tests** (`reponses.test.ts`) : sans réponse, l'année reste celle du programme privé de toute condition `reponses` ; place
+  exacte et mot pour mot de chaque ajout, chaque jour ; rien d'autre ne bouge ; 300 jours comptés ; indépendance des quatre
+  réponses.
+
 ### Remis aux lots suivants
 
-- **Textes nouveaux** (lot 3) : *Regina decor Carmeli* au chapelet, *Sancte Michael* le soir, *Flos Carmeli* le 16 juillet.
-  Ils attendent la relecture sur l'image et les décisions 1 et 2 du § 6. Le point `fin` du chapelet n'est pas posé : sa
-  place dépend de la décision 2. Le branchement est prêt et essayé (insertion conditionnée par `reponses`, entrées
-  fictives des tests).
 - **Titre du mercredi** : il reste « Dévotion du mercredi : saint Joseph et le cordon », même pour qui a répondu « non »
   (le § 4.3 le raccourcit pour tous : changement visible, laissé à la décision de l'utilisateur). La phrase
   « Pourquoi ? » du mercredi, elle, ne parle plus du cordon après un « non ».
-- « Pourquoi ? » personnalisé du chapelet (1 bis) ; communion solennelle et module commun des dates (§ 4.2) ; durées du
+- *Flos Carmeli* (source à fournir) ; « Pourquoi ? » personnalisé du chapelet (1 bis) ; communion solennelle et module commun des dates (§ 4.2) ; durées du
   jour calculées à la question 9 ; questionnaire de première ouverture (lot 4) ; mouvements (lots 5 et 6) ; compléments
   (lot 7).
 
@@ -358,3 +380,31 @@ Choix pris sans les demander, réversibles : qui passe la question du cordon le 
 | Vie privée, iPhone, renouvellement de Montfort déjà à date fixe | manquaient |
 
 **Contrôlé dans le texte des livres** : E52 n° 357, 405, 442, 443 ; B1 n° 468, 911-912, 915, 941, 943 ; B2 n° 231, 239, 264, 264 a, 266, règles des tiers-ordres ; Ami 1901 et 1905 ; Brocard ; Montfort 1896 ; Méthode 1785 ; Croiset ; Charland. La formule de La Porte Latine est relue en ligne ; *Regina decor Carmeli* suit bien *Regina pacis* dans le *Manual of the Third Secular Order*. **Non recontrôlé** : Mott 1942 (scapulaire vert) ; la date « 21 sept. 2023 » de La Porte Latine. Rien n'a été relu sur l'image.
+
+## 8. Décisions de l'utilisateur (27 déc. 2026)
+
+Elles priment sur les § 2 et 6.
+
+1. **Scapulaire de saint Michel, chaque soir : la courte prière de La Porte Latine seule** (« Saint Michel archange, de votre
+   lumière, éclairez-nous, Saint Michel archange, de vos ailes, protégez-nous, Saint Michel archange, de votre épée,
+   défendez-nous. »). Source citée : La Porte Latine, site admis pour les prières courantes ; pas d'indulgence. L'invocation
+   de l'Ench. n° 442 n'est pas ajoutée.
+2. **Scapulaire brun : « Regina decor Carmeli, ora pro nobis. » une fois, à la fin du chapelet**, avant les litanies (Ench.
+   1952, n° 405, p. 289 ; français de Beringer, t. II, Supplément, p. 26).
+3. **Neuvaine avant l'anniversaire du baptême : proposée, à cocher** pour les nouveaux ; inchangée pour qui l'a déjà.
+4. **Jardin de l'année : une feuille dès une prière cochée**, fleur quand la liste est faite.
+5. Jour du baptême (exercice de 1785 ou prière actuelle) : non encore demandé.
+
+## 9. Ce que la relecture sur l'image a corrigé (27 déc. 2026)
+
+Ces corrections priment sur le § 2.
+
+| Était écrit | Sur l'image |
+|---|---|
+| Beringer, t. II, Supplément, « p. 26-27 » | **p. 26** ; Beringer met une virgule après « Regina » et date de 1922 : suivre l'Enchiridion (sans virgule, 8 nov. 1921) |
+| Ench. n° 442, « in prælio ut non pereamus » | « in praelio**,** ut non pereamus in tremendo iudicio » |
+| « On pourrait ajouter l'autre invocation… » dit des porteurs du scapulaire de saint Michel | dit des confrères du **Mont-Saint-Michel** (B2 n° 264 a), qui ne parle pas du scapulaire ; le scapulaire relève du n° 264 (archiconfrérie de Rome) |
+| *Ami du Clergé*, 2 mai 1901, p. 421 | **p. 420-421** |
+| *Flos Carmeli* | « stella maris » en minuscule ; « O Mère aimable », « priviléges » ; citation dans un récit, close par une virgule |
+| Formule « épée, ailes, bouclier » | absente aussi de Gallica, de Google Livres et des *Annales du Mont-Saint-Michel* ; aucune forme avec « bouclier » |
+| — | prière ancienne possible pour les porteurs du scapulaire brun : Beringer, t. I, n° 463, p. 246 (non ajoutée) |

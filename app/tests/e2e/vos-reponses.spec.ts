@@ -52,12 +52,17 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(section.getByRole('button', { name: 'Effacer mes réponses' })).toHaveCount(0);
 	await capture('vide');
 
-	// scapulaire brun : la sous-question ne paraît que pour un scapulaire imposé ; aucune ligne ne change
+	// scapulaire brun : la sous-question ne paraît que pour un scapulaire imposé ; aucune ligne de plus, une invocation au chapelet
 	await expect(section.getByLabel(/petit Office de la sainte Vierge/)).toHaveCount(0);
 	await section.getByLabel(questions[0]).selectOption('impose');
 	await section.getByLabel(/petit Office de la sainte Vierge/).selectOption('non');
 	await expect(section.getByText('Le chapelet seul ne le remplace pas.')).toBeVisible();
+	await expect(
+		section.getByText('À la fin du chapelet, avant les litanies, une invocation s’ajoute, une fois', { exact: false })
+	).toBeVisible();
 	await section.getByLabel(questions[2]).selectOption('oui');
+	await expect(section.getByText('une courte prière à saint Michel s’ajoute', { exact: false })).toBeVisible();
+	await expect(section.getByText('Rien ne change encore', { exact: false })).toHaveCount(0);
 	await section.getByLabel(questions[1]).selectOption('non');
 	await expect(section.getByText('La supplique du 27 et son rappel de 17 h 30 ne vous sont plus proposés.')).toBeVisible();
 	await section.getByLabel(questions[3]).selectOption('non');
@@ -74,6 +79,26 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await page.goto(`/pratique/${encodeURIComponent(PURETE)}?date=2027-02-27`);
 	await expect(page.getByRole('heading', { name: 'À saint Joseph, pour la pureté' }).first()).toBeVisible({ timeout: 60_000 });
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
+
+	// lot 3 : l'invocation à la Reine du Carmel à la fin du chapelet, la courte prière à saint Michel à la fin du soir
+	await page.goto(`/pratique/${encodeURIComponent('prog:chapelet')}?date=2027-02-27`);
+	const regina = page.getByText('Regina decor Carmeli, ora pro nobis.', { exact: true });
+	await expect(regina).toBeVisible({ timeout: 60_000 });
+	await expect(page.getByText('Reine, parure du Carmel, priez pour nous.', { exact: true })).toBeVisible();
+	await expect(page.getByText('À Notre-Dame du Mont-Carmel').first()).toBeVisible();
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	if (process.env.CAPTURES) {
+		await regina.scrollIntoViewIfNeeded();
+		await page.screenshot({ path: `${process.env.CAPTURES}/${info.project.name}-chapelet-carmel.png` });
+	}
+	await page.goto(`/pratique/${encodeURIComponent('prog:priere-du-soir')}?date=2027-02-27`);
+	const michel = page.getByText('Saint Michel archange, de votre lumière, éclairez-nous', { exact: false });
+	await expect(michel).toBeVisible({ timeout: 60_000 });
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	if (process.env.CAPTURES) {
+		await michel.scrollIntoViewIfNeeded();
+		await page.screenshot({ path: `${process.env.CAPTURES}/${info.project.name}-soir-saint-michel.png` });
+	}
 
 	// une réponse ne vaut qu'à partir de son jour : la semaine passée garde sa journée (sauf un mercredi, sans cordon)
 	const passe = new Date(Date.now() - 7 * 86400000);
@@ -121,5 +146,8 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(ligne(page, SUPPLIQUE)).toBeVisible();
 	await expect(ligne(page, TRIPLE)).toBeVisible();
 	await expect(ligne(page, PURETE)).toHaveCount(0);
+	await page.goto(`/pratique/${encodeURIComponent('prog:chapelet')}?date=2027-02-27`);
+	await expect(page.getByText('Litanies du jour').locator('visible=true').first()).toBeVisible({ timeout: 60_000 });
+	await expect(page.getByText('Regina decor Carmeli, ora pro nobis.', { exact: true })).toHaveCount(0);
 	expect(erreurs).toEqual([]);
 });

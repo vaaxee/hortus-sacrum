@@ -183,7 +183,7 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
 
 ## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)
 
-Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 et 2 faits, 3 à 7 à faire).
+Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à 3 faits, 4 à 7 à faire).
 - **Mécanisme** : une clé `reponses` dans `Quand` (modèle d'`examen_actif`, pas de second système de règles) ; réponses dans
   `meta['profil-reponses']` (`reponses.ts`), synchronisées avec la collection « reglages » et réunies réponse par réponse ; fournies à
   `journee()` par `Contexte.reponses` dans Aujourd'hui, les rappels (deux appels) et l'Historique.
@@ -195,8 +195,14 @@ Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 et
   Michel, cordon de saint Joseph, temps de chaque jour. Effets livrés : cordon « non » (plus de sept Gloria ni de renouvellement ; la
   prière pour la pureté reste chaque jour, `prog:purete-saint-joseph`), médaille « non » (plus de supplique du 27 ni de rappel),
   temps (`seuil-habituel` dans `seuil.ts`, et rang de surcouche `ReglageProgramme.rang` pour « ce que je choisis »).
-- **Aucun texte religieux nouveau.** *Regina decor Carmeli* et *Sancte Michael* attendent la relecture sur l'image et les décisions
-  de l'utilisateur (§ 6 du plan) ; le titre du mercredi nomme encore le cordon (décision à prendre).
+- **Lot 3, textes (27 déc. 2026, décisions de l'utilisateur du même jour).** Scapulaire brun, imposé ou porté : *Regina decor
+  Carmeli, ora pro nobis*, puis le français de Beringer, **une fois, à la fin du chapelet**, avant les litanies du jour
+  (`prog:reine-du-carmel`, point `fin` de `prog:chapelet` ; Ench. 1952, n° 405, 300 jours comptés, formule latine en tête).
+  Scapulaire de saint Michel : **la courte prière de La Porte Latine seule**, chaque soir (`prog:saint-michel-du-soir`, point
+  `fin` de la prière du soir, avant le *Sub tuum*) ; prière courante, sans indulgence, jamais dite ancienne ; l'invocation de
+  l'Ench. n° 442 n'est pas ajoutée. Les deux conditions sont sur `insertion.quand`. *Flos Carmeli* du 16 juillet : **non mis**,
+  le texte relu n'est qu'une citation dans un récit (`A_FOURNIR.md`). Le titre du mercredi nomme encore le cordon (décision à
+  prendre).
 - **`docs/cahier/CONTEXTE.md`, « Pas de scapulaires »** : cela visait le livret ; la demande du 27 déc. l'emporte pour l'app.
 - **Corrigé au passage** : les rappels à heure fixe et l'Historique ignoraient les dates du profil ; les rappels à heure fixe
   sonnaient pour des lignes cachées par le rang du jour.

@@ -15,7 +15,10 @@ const PROFIL = { bapteme: '05-20', 'ceremonies-bapteme': '03-14' };
  * « Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md) : les lignes et les phrases qui ne paraissent que sur une
  * réponse sont relues avec elle, en plus de l'année de tous. Chaque lot qui ajoute une réponse l'ajoute ici.
  */
-const REPONSES: Record<string, string>[] = [{ 'cordon-saint-joseph': 'non', 'medaille-miraculeuse': 'non' }];
+const REPONSES: Record<string, string>[] = [
+	{ 'cordon-saint-joseph': 'non', 'medaille-miraculeuse': 'non' },
+	{ 'scapulaire-carmel': 'porte', 'scapulaire-saint-michel': 'oui' }
+];
 const ANNEES = new Map<string, { annee: typeof CALENDRIER; plan: Pratique[] }>([['2026-2027', { annee: CALENDRIER, plan: PLAN }]]);
 const an = (cle: string) => {
 	if (!ANNEES.has(cle)) {

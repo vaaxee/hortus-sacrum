@@ -453,6 +453,17 @@ Les livres ne s'accordent pas sur les saints Anges (mardi, lundi ou mercredi) : 
 | Signe de la croix, 7 ans avec l'eau bénite (`ench1952:signe-de-la-croix-eau-benite`) ; l'Enchiridion n'imprime que « In Nomine Patris, etc. » | idem, n° 678 | 522 | idem (page n541) |
 | Exorcisme de Léon XIII, réservé aux évêques et aux prêtres autorisés : **non repris** | *Rituale romanum*, éd. 1937, tit. XI, ch. 3 ; Beringer, t. I, n° 636 | 346 | consultés pour la règle |
 
+## « Vos réponses » : scapulaire brun et scapulaire de saint Michel (27 déc. 2026)
+
+Relus sur l'image de la page (archive.org, `/download/<id>/page/n<N>.jpg`) pour les livres ; sur la page elle-même pour le site.
+
+| Texte | Édition | Page | Provenance |
+|---|---|---|---|
+| « Regina decor Carmeli, ora pro nobis. » (`ench1952:regina-decor-carmeli`), latin : formule de la concession, 300 jours (S. Pén. Ap., 8 nov. 1921) | *Enchiridion indulgentiarum*, 1952, n° 405 | 289 | archive.org `enchiridion_indulgentiarum_1952` (page n306) |
+| « Reine, parure du Carmel, priez pour nous. », français mis en regard du latin dans la même pièce | Beringer, *Les Indulgences*, trad. Mazoyer, 4e éd. fr., Paris, Lethielleux, 1925, t. II, Supplément, n° 5 (le Supplément, postérieur à 1925, est relié à la suite du tome). Beringer imprime « Regina, decor Carmeli » et date la concession de 1922 : l'Enchiridion est suivi pour le latin et la date | Suppl. p. 26 | archive.org `lesindulgences0002beri` (page n533) |
+| Courte prière à saint Michel, « Saint Michel archange, de votre lumière, éclairez-nous… » (`laportelatine:courte-priere-saint-michel`) : prière courante, retenue par décision de l'utilisateur du 27 déc. 2026 ; aucune indulgence ; aucun livre d'avant 1955 trouvé (voir `A_FOURNIR.md`) | La Porte Latine (FSSPX, district de France), « Prières à Saint Michel », section « Courte prière à saint Michel », page parue le 21 sept. 2023, lue le 27 déc. 2026 | — | https://laportelatine.org/spiritualite/prieres-et-devotions/priere-a-saint-michel |
+| Scapulaire brun, confrérie et privilège du samedi ; scapulaire de saint Michel (archiconfrérie de Rome) : explications de « Vos réponses », aucune prière reprise | Beringer 1925, t. II, n° 239 et n° 264 | 187-192 ; 251-252 | archive.org `lesindulgences0002beri` |
+
 ## Illustrations anciennes (24 déc. 2026)
 
 307 tableaux et enluminures en couleur, du domaine public (`app/static/illustrations/`, et en plus grand `app/static/oeuvres/`) : images diffusées par le Cleveland Museum of

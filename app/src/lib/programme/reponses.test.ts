@@ -3,9 +3,12 @@
  * Sans réponse, la journée est celle de tous ; une réponse n'agit que par ajout ou retrait, sans dépendre des autres ;
  * elle ne vaut qu'à partir de son jour. Les lignes nouvelles sont essayées avec des entrées fictives, ici seulement.
  */
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { enJours, type Indulgences } from '../indulgences.ts';
 import { fusionnerReponses, reponsesDu, type ProfilReponses } from '../reponses.ts';
-import { CALENDRIER, corps, PLAN, PROGRAMME } from './donnees-de-test.ts';
+import { contenuDe, indulgencesDuJour } from './bilan.ts';
+import { CALENDRIER, corps, PLAN, PROGRAMME, TEXTES } from './donnees-de-test.ts';
 import { appliquerReglages, journee, repetee, type Contexte } from './journee.ts';
 import { vaut } from './quand.ts';
 import type { EntreeProgramme, Journee, Programme } from './types.ts';
@@ -22,6 +25,10 @@ const SANS = annee();
 const CORDON = 'cordon-saint-joseph';
 const MEDAILLE = 'medaille-miraculeuse';
 const NON = { [CORDON]: 'non', [MEDAILLE]: 'non' };
+const BRUN = 'scapulaire-carmel';
+const MICHEL = 'scapulaire-saint-michel';
+const REGINA = 'ench1952:regina-decor-carmeli';
+const COURTE = 'laportelatine:courte-priere-saint-michel';
 
 /** Les clés de réponse que le programme livré consulte. */
 function clesDuProgramme(): string[] {
@@ -183,23 +190,41 @@ describe('fusion des réponses de deux appareils', () => {
 
 describe(`sans réponse, l’année est identique (${CALENDRIER.length} jours)`, () => {
 	it('le programme livré ne consulte que les réponses de ce lot', () => {
-		expect(clesDuProgramme()).toEqual([CORDON, MEDAILLE]);
+		expect(clesDuProgramme()).toEqual([CORDON, MEDAILLE, BRUN, MICHEL]);
 	});
 	it('chaque jour est celui du programme privé de toute condition `reponses`', () => {
 		const nu = sansConditions(PROGRAMME);
 		expect(JSON.stringify(nu)).not.toContain('"reponses"');
 		// ce que le lot a ajouté s'en va tout entier ; rien d'autre
 		expect(PROGRAMME.entrees.map((e) => e.id).filter((id) => !nu.entrees.some((e) => e.id === id))).toEqual(['prog:purete-saint-joseph']);
+		// les deux invocations du lot 3 n'entrent que par une insertion conditionnée : sans elle, l'entrée n'apporte rien
+		for (const id of ['prog:reine-du-carmel', 'prog:saint-michel-du-soir']) {
+			expect(PROGRAMME.entrees.find((e) => e.id === id)!.quand, id).toBeUndefined();
+			expect(nu.entrees.find((e) => e.id === id)!.insertions, id).toEqual([]);
+		}
 		const reference = annee(undefined, nu);
 		for (const [i, jr] of SANS.entries()) expect(jr, jr.date).toEqual(reference[i]);
 	});
-	it('« je ne sais pas », « oui » et une réponse inconnue du programme n’enlèvent ni n’ajoutent rien', () => {
-		for (const v of ['inconnu', 'oui']) {
-			const a = annee({ [CORDON]: v, [MEDAILLE]: v, 'scapulaire-carmel': v, 'scapulaire-saint-michel': v, 'carmel-office': v });
-			for (const [i, jr] of a.entries()) expect(jr, `${v} ${jr.date}`).toEqual(SANS[i]);
+	it('« je ne sais pas », un « oui » à ce qui est déjà là et un « non » à ce qui s’ajouterait n’enlèvent ni n’ajoutent rien', () => {
+		const inconnu = annee({
+			[CORDON]: 'inconnu',
+			[MEDAILLE]: 'inconnu',
+			[BRUN]: 'inconnu',
+			[MICHEL]: 'inconnu',
+			'carmel-office': 'inconnu'
+		});
+		for (const [i, jr] of inconnu.entries()) expect(jr, jr.date).toEqual(SANS[i]);
+		// le cordon et la médaille sont déjà dans la journée de tous ; l'office changé ou non n'y touche pas
+		const deja = annee({ [CORDON]: 'oui', [MEDAILLE]: 'oui', [BRUN]: 'non', [MICHEL]: 'non', 'carmel-office': 'chapelet' });
+		for (const [i, jr] of deja.entries()) expect(jr, jr.date).toEqual(SANS[i]);
+	});
+	it('sans réponse, ni l’invocation du Carmel ni la courte prière à saint Michel ne sont dites', () => {
+		for (const jr of SANS) {
+			expect(dits(jr), jr.date).not.toContain(REGINA);
+			expect(dits(jr), jr.date).not.toContain(COURTE);
+			expect(jr.pourquoi['prog:reine-du-carmel'], jr.date).toBeUndefined();
+			expect(jr.pourquoi['prog:saint-michel-du-soir'], jr.date).toBeUndefined();
 		}
-		const brun = annee({ 'scapulaire-carmel': 'impose', 'carmel-office': 'chapelet', 'scapulaire-saint-michel': 'non' });
-		for (const [i, jr] of brun.entries()) expect(jr, jr.date).toEqual(SANS[i]);
 	});
 	it('le cordon et la supplique sont là comme avant', () => {
 		for (const jr of SANS) {
@@ -266,24 +291,138 @@ describe('tout « non »', () => {
 });
 
 describe('indépendance des réponses', () => {
-	it('chaque réponse agit seule : l’effet des deux est la somme des effets de chacune', () => {
-		const cordon = annee({ [CORDON]: 'non' });
-		const medaille = annee({ [MEDAILLE]: 'non' });
-		const deux = annee(NON);
+	it('chaque réponse agit seule : l’effet de toutes est la somme des effets de chacune', () => {
+		const SEULES: Record<string, string>[] = [{ [CORDON]: 'non' }, { [MEDAILLE]: 'non' }, { [BRUN]: 'porte' }, { [MICHEL]: 'oui' }];
+		const seules = SEULES.map((r) => annee(r));
+		const toutes = annee(Object.assign({}, ...SEULES));
 		const ecart = (a: Journee, b: Journee) => {
 			const la = new Map(a.lignes.map((l) => [l.id, JSON.stringify(l)]));
 			const lb = new Map(b.lignes.map((l) => [l.id, JSON.stringify(l)]));
 			return [...new Set([...la.keys(), ...lb.keys()])].filter((id) => la.get(id) !== lb.get(id)).sort();
 		};
 		for (const [i, jr] of SANS.entries()) {
-			const c = ecart(jr, cordon[i]);
-			const m = ecart(jr, medaille[i]);
-			expect(
-				c.filter((id) => m.includes(id)),
-				jr.date
-			).toEqual([]);
-			expect(ecart(jr, deux[i]), jr.date).toEqual([...c, ...m].sort());
+			const ecarts = seules.map((a) => ecart(jr, a[i]));
+			const somme = ecarts.flat();
+			// aucune ligne n'est touchée par deux réponses
+			expect(new Set(somme).size, jr.date).toBe(somme.length);
+			expect(ecart(jr, toutes[i]), jr.date).toEqual(somme.sort());
 		}
+	});
+});
+
+describe('scapulaire brun : l’invocation à la Reine du Carmel (lot 3)', () => {
+	const LIGNE = 'prog:reine-du-carmel';
+	const chapelet = (jr: Journee) => jr.lignes.find((l) => l.id === 'prog:chapelet')!;
+	it('le texte est celui de l’Enchiridion (n° 405), puis le français de Beringer, mot pour mot', () => {
+		expect(corps(REGINA)).toBe('Regina decor Carmeli, ora pro nobis.\n\nReine, parure du Carmel, priez pour nous.');
+		expect(TEXTES.get(REGINA)!.source.ouvrage).toMatch(/n° 405/);
+	});
+	it.each(['impose', 'porte'])('« %s » : une fois, à la fin du chapelet, juste avant les litanies du jour, chaque jour de l’année', (v) => {
+		const a = annee({ [BRUN]: v });
+		for (const [i, jr] of a.entries()) {
+			const s = chapelet(jr).sections;
+			const k = s.findIndex((x) => x.texte === REGINA);
+			expect(k, jr.date).toBeGreaterThan(0);
+			expect(s.filter((x) => x.texte === REGINA).length, jr.date).toBe(1);
+			expect(s[k].origine, jr.date).toBe(LIGNE);
+			expect(contenuDe(s[k], corps), jr.date).toBe(corps(REGINA));
+			// son titre de partie la précède ; après elle, les litanies du jour ; avant, « Dieu seul »
+			expect(s[k - 1], jr.date).toMatchObject({ genre: 'partie', contenu: 'À Notre-Dame du Mont-Carmel', origine: LIGNE });
+			expect(s[k + 1], jr.date).toMatchObject({ genre: 'partie', contenu: 'Litanies du jour' });
+			expect(s[k - 2], jr.date).toMatchObject({ genre: 'texte', texte: 'montfort:methode-rosaire' });
+			expect(
+				s.findLastIndex((x) => x.genre === 'partie' && x.contenu === 'Dieu seul'),
+				jr.date
+			).toBeLessThan(k);
+			expect(chapelet(jr).invites, jr.date).toContain(LIGNE);
+			expect(lignes(jr), jr.date).not.toContain(LIGNE);
+			expect(jr.textes.get(REGINA), jr.date).toEqual([LIGNE]);
+			expect(jr.pourquoi[LIGNE]?.texte, jr.date).toMatch(/scapulaire brun/);
+			expect(jr.conflits, jr.date).toEqual([]);
+			// rien d'autre ne bouge
+			const reste = (x: Journee) => ({ lignes: x.lignes.filter((l) => l.id !== 'prog:chapelet'), lectures: x.lectures });
+			expect(reste(jr), jr.date).toEqual(reste(SANS[i]));
+			expect(
+				s.filter((x) => x.origine !== LIGNE),
+				jr.date
+			).toEqual(chapelet(SANS[i]).sections);
+		}
+	});
+	it('chapelet éteint dans « Régler le programme » : l’invocation devient une ligne à part', () => {
+		const jour = CALENDRIER.find((x) => x.date === '2027-01-12')!;
+		const jr = journee(PROGRAMME, {
+			jour,
+			pratiques: PLAN,
+			corps,
+			reponses: { [BRUN]: 'impose' },
+			reglages: [{ id: 'prog:chapelet', actif: false, modifieLe: '' }]
+		});
+		expect(lignes(jr)).not.toContain('prog:chapelet');
+		expect(textes(jr, LIGNE)).toContain(REGINA);
+	});
+	it('300 jours comptés (Ench. 1952, n° 405), une fois, quand le chapelet est coché', () => {
+		const IND = JSON.parse(readFileSync(new URL('../../../../data/prieres/indulgences.json', import.meta.url), 'utf-8')) as Indulgences;
+		expect(IND.fiches[REGINA]).toMatchObject({ langue: 'latin', formule_originale: true, partielles: [{ jours: 300 }] });
+		const jour = CALENDRIER.find((x) => x.date === '2027-01-12')!;
+		const gagne = (reponses?: Record<string, string>) =>
+			enJours(
+				indulgencesDuJour(
+					journee(PROGRAMME, { jour, pratiques: PLAN, corps, reponses }),
+					(l) => (l.id === 'prog:chapelet' ? 1 : 0),
+					new Map(),
+					IND
+				).gagnees
+			);
+		expect(gagne({ [BRUN]: 'porte' }) - gagne()).toBe(300);
+	});
+});
+
+describe('scapulaire de saint Michel : la courte prière du soir (lot 3)', () => {
+	const LIGNE = 'prog:saint-michel-du-soir';
+	const soir = (jr: Journee) => jr.lignes.find((l) => l.id === 'prog:priere-du-soir')!;
+	it('le texte est celui de la page de La Porte Latine, mot pour mot ; aucune indulgence', () => {
+		expect(corps(COURTE)).toBe(
+			'Saint Michel archange, de votre lumière, éclairez-nous, Saint Michel archange, de vos ailes, protégez-nous, Saint Michel archange, de votre épée, défendez-nous.'
+		);
+		const t = TEXTES.get(COURTE)!;
+		expect(t.source.url).toBe('https://laportelatine.org/spiritualite/prieres-et-devotions/priere-a-saint-michel');
+		expect(t.indulgence).toBe('');
+		const IND = JSON.parse(readFileSync(new URL('../../../../data/prieres/indulgences.json', import.meta.url), 'utf-8')) as Indulgences;
+		expect(IND.fiches[COURTE]).toBeUndefined();
+		expect(IND.sans_compte[COURTE]).toMatch(/Aucune indulgence/);
+	});
+	it('« oui » : chaque soir, mardi compris, à la fin de la prière du soir ; le Sub tuum reste le dernier', () => {
+		const a = annee({ [MICHEL]: 'oui' });
+		let mardisAvecChapelet = 0;
+		for (const [i, jr] of a.entries()) {
+			const s = soir(jr).sections;
+			const k = s.findIndex((x) => x.texte === COURTE);
+			expect(k, jr.date).toBeGreaterThan(0);
+			expect(s.filter((x) => x.texte === COURTE).length, jr.date).toBe(1);
+			expect(s[k].origine, jr.date).toBe(LIGNE);
+			expect(contenuDe(s[k], corps), jr.date).toBe(corps(COURTE));
+			expect(s[k + 1]?.texte, jr.date).toBe('beringer:sub-tuum');
+			expect(s.at(-1)!.texte, jr.date).toBe('beringer:sub-tuum');
+			expect(soir(jr).invites, jr.date).toContain(LIGNE);
+			expect(jr.textes.get(COURTE), jr.date).toEqual([LIGNE]);
+			expect(jr.pourquoi[LIGNE]?.texte, jr.date).toMatch(/scapulaire de saint Michel/);
+			expect(jr.conflits, jr.date).toEqual([]);
+			// le chapelet de saint Michel du mardi reste, comme pour tous : c'est un autre texte
+			if (dits(jr).includes('jardin:chapelet-de-saint-michel-archange')) mardisAvecChapelet++;
+			expect(dits(jr).includes('jardin:chapelet-de-saint-michel-archange'), jr.date).toBe(
+				dits(SANS[i]).includes('jardin:chapelet-de-saint-michel-archange')
+			);
+			const reste = (x: Journee) => ({ lignes: x.lignes.filter((l) => l.id !== 'prog:priere-du-soir'), lectures: x.lectures });
+			expect(reste(jr), jr.date).toEqual(reste(SANS[i]));
+			expect(
+				s.filter((x) => x.origine !== LIGNE),
+				jr.date
+			).toEqual(soir(SANS[i]).sections);
+		}
+		expect(mardisAvecChapelet).toBeGreaterThan(40);
+	});
+	it('« non » : rien', () => {
+		for (const [i, jr] of annee({ [MICHEL]: 'non' }).entries()) expect(jr, jr.date).toEqual(SANS[i]);
 	});
 });
 
