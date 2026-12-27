@@ -18,6 +18,8 @@ export interface JourDuProgramme {
 	fetes?: Record<string, string[]>;
 	/** Un combat d'examen particulier est en cours (`Contexte.examenActif`). */
 	examen_actif?: boolean;
+	/** Réponses du profil qui valent ce jour-là (`Contexte.reponses`, `reponsesDu`) : clé → valeur. */
+	reponses?: Record<string, string>;
 }
 
 /** Dates du profil spirituel de l'utilisateur (table `fetes`, champ `profil`) : rubrique → « MM-JJ » ; la première l'emporte. */
@@ -43,6 +45,12 @@ export function vaut(q: Quand | undefined, j: JourDuProgramme): boolean {
 	if (q.autour && !ancreDe(q.autour, j)) return false;
 	if (q.office !== undefined && !(j.office && new RegExp(q.office, 'u').test(j.office))) return false;
 	if (q.examen_actif !== undefined && !!j.examen_actif !== q.examen_actif) return false;
+	if (q.reponses) {
+		for (const [k, v] of Object.entries(q.reponses)) {
+			const r = j.reponses?.[k];
+			if (r === undefined || !(Array.isArray(v) ? v.includes(r) : v === r)) return false;
+		}
+	}
 	if (q.ou && !q.ou.some((x) => vaut(x, j))) return false;
 	if (q.sauf && vaut(q.sauf, j)) return false;
 	return true;

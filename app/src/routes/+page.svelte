@@ -7,6 +7,7 @@
 	import { introitVersCorps, iso, RANG, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
+	import { seuilDu } from '#lib/seuil.ts';
 	import { deploie } from '#lib/deploiement.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Case from '#lib/design/Case.svelte';
@@ -110,7 +111,8 @@
 	const finie = (l: Ligne) => faites(l) >= recitations(l);
 
 	// jour chargé : seules les pratiques du rang choisi et au-dessus (réglage gardé pour ce jour, sur cet appareil)
-	let seuil = $state<Rang>('supererogatoria');
+	// le choix du jour, sinon le choix habituel (« Vos réponses »), sinon tout
+	let seuil = $derived<Rang>(seuilDu(date));
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -132,15 +134,6 @@
 		if (vientDeFaire) momentTouche = jr.lignes.find((l) => h === `#ligne-${l.id}`)?.moment ?? null;
 		const dUnCoup = deploie() || matchMedia('(prefers-reduced-motion: reduce)').matches;
 		el.scrollIntoView({ block: 'center', behavior: dUnCoup ? 'auto' : 'smooth' });
-	});
-	$effect(() => {
-		let v: string | null = null;
-		try {
-			v = localStorage.getItem(`seuil:${date}`);
-		} catch {
-			/* stockage indisponible */
-		}
-		seuil = (v as Rang) || 'supererogatoria';
 	});
 	function regler(r: Rang) {
 		seuil = r;

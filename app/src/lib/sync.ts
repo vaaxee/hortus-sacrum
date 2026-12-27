@@ -26,6 +26,7 @@ import { META_ARCHIVE, META_BASCULE } from './programme/bascule.ts';
 import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
 import { amorcer, DEPART } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
+import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
 
@@ -635,6 +636,7 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 			...(distant as object),
 			...Object.fromEntries(Object.entries(local as object).filter(([c, v]) => v !== REGLAGES_DEFAUT[c as keyof typeof REGLAGES_DEFAUT]))
 		};
+	if (k === META_REPONSES) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
 	return localPlusRecent ? local : distant;
 }
 
@@ -650,7 +652,8 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 
 			if (r.collection === REGLAGES) {
 				const distant = r.efface ? undefined : r.contenu.valeur;
-				if (premiere && a && !a.efface && distant !== undefined) {
+				// les réponses du profil se réunissent toujours une à une : deux appareils répondent chacun à leur question
+				if ((premiere || r.id === `meta:${META_REPONSES}`) && a && !a.efface && distant !== undefined) {
 					const v = fusionnerReglage(r.id, (a.contenu as Ligne).valeur, distant, plusRecent);
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);

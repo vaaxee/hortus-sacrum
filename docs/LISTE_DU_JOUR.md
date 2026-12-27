@@ -89,6 +89,20 @@ Seulement si la date est au profil spirituel (`/profil`, « Cérémonies du bapt
 Unicité, à l'anniversaire : un dimanche hors de janvier, le chapelet dit les litanies de la sainte Trinité ; un 31 décembre, la
 ligne du Te Deum s'efface ; du 23 au 31 octobre, les litanies des saints restent à la neuvaine de la Toussaint, le soir.
 
+## Selon « Vos réponses » (27 décembre 2026)
+
+Le Profil porte « Vos réponses » (`docs/conception/PREMIERE_OUVERTURE.md`). Sans réponse, la liste est celle décrite plus haut.
+
+| Réponse | Ce qui change dans la liste |
+|---|---|
+| Cordon de saint Joseph : non | plus de ligne « Cordon de saint Joseph : sept Gloria Patri » ; à sa place, « À saint Joseph, pour la pureté » (la même prière, Beringer n° 480, déjà dite chaque jour) ; le mercredi, la dévotion du jour perd le renouvellement et les sept Gloria, et garde la prière pour la pureté |
+| Médaille miraculeuse : non | plus de supplique le 27, ni son rappel de 17 h 30 ; l'invocation à la fin de chaque dizaine reste |
+| Temps : l'essentiel | Aujourd'hui s'ouvre sur les lignes principales (matin, Angélus, chapelet, soir, plan de l'année) ; le reste se retrouve pour un jour par le bouton « Omnia » |
+| Temps : l'essentiel et ce que je choisis | de plus, celles de la petite couronne, de la Triple Couronne et des oraisons de sainte Brigitte que l'on a cochées |
+
+Les autres réponses (scapulaire brun, scapulaire de saint Michel) ne changent encore rien : leurs prières attendent la relecture
+des sources.
+
 ## Plan proposé pour les litanies (ancien, remplacé par le tableau ci-dessus)
 Thème = dédicace du jour (CONTEXTE §4). Rotation : semaine *n* du mois → litanie *((n − 1) mod k) + 1*.
 

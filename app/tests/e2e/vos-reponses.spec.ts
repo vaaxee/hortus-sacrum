@@ -1,0 +1,125 @@
+// « Vos réponses » dans le Profil (docs/conception/PREMIERE_OUVERTURE.md, lots 1 et 2) : rien n'est renseigné d'avance,
+// un « non » retire la ligne à partir du jour de la réponse, le temps de chaque jour règle le rang affiché, et tout
+// s'efface d'un geste. Téléphone, en clair et en sombre selon le projet.
+import { expect, test, type Page } from '@playwright/test';
+
+test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
+
+const ligne = (page: Page, id: string) => page.locator(`a[href*="${encodeURIComponent(id)}"]`).first();
+const deborde = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+const CORDON = 'prog:cordon-gloria';
+const PURETE = 'prog:purete-saint-joseph';
+const SUPPLIQUE = 'prog:supplique-medaille-miraculeuse';
+const COURONNE = 'prog:petite-couronne';
+const TRIPLE = 'prog:triple-couronne';
+// un samedi 27 : le cordon (pas un mercredi) et la supplique sont là pour tous
+const LE_27 = '/?date=2027-02-27';
+
+test('« Vos réponses » : non renseigné d’abord, un « non » retire la ligne, le temps choisi règle la journée', async ({ page }, info) => {
+	test.setTimeout(240_000);
+	const erreurs: string[] = [];
+	page.on('pageerror', (e) => erreurs.push(`exception : ${e.message}`));
+	page.on('console', (m) => {
+		if (m.type() === 'error') erreurs.push(`console : ${m.text()}`);
+	});
+	const capture = async (nom: string) => {
+		if (!process.env.CAPTURES) return;
+		const section = page.locator('#reponses');
+		await section.scrollIntoViewIfNeeded();
+		await section.screenshot({ path: `${process.env.CAPTURES}/${info.project.name}-${nom}.png` });
+	};
+	const attendre = () => expect(ligne(page, 'prog:chapelet')).toBeVisible({ timeout: 60_000 });
+
+	// sans réponse : la journée de tous
+	await page.goto(LE_27);
+	await attendre();
+	await expect(ligne(page, CORDON)).toBeVisible();
+	await expect(ligne(page, SUPPLIQUE)).toBeVisible();
+	await expect(ligne(page, COURONNE)).toBeVisible();
+	await expect(ligne(page, PURETE)).toHaveCount(0);
+
+	await page.goto('/profil');
+	const section = page.locator('#reponses');
+	await expect(section.getByRole('heading', { name: 'Vos réponses' })).toBeVisible();
+	const questions = [
+		'Portez-vous le scapulaire brun du Mont-Carmel',
+		'Portez-vous la médaille miraculeuse',
+		'Portez-vous le scapulaire de saint Michel',
+		'Portez-vous le cordon de saint Joseph',
+		'Combien de temps voulez-vous prier chaque jour'
+	];
+	for (const q of questions) await expect(section.getByLabel(q)).toHaveValue('');
+	await expect(section.getByRole('button', { name: 'Effacer mes réponses' })).toHaveCount(0);
+	await capture('vide');
+
+	// scapulaire brun : la sous-question ne paraît que pour un scapulaire imposé ; aucune ligne ne change
+	await expect(section.getByLabel(/petit Office de la sainte Vierge/)).toHaveCount(0);
+	await section.getByLabel(questions[0]).selectOption('impose');
+	await section.getByLabel(/petit Office de la sainte Vierge/).selectOption('non');
+	await expect(section.getByText('Le chapelet seul ne le remplace pas.')).toBeVisible();
+	await section.getByLabel(questions[2]).selectOption('oui');
+	await section.getByLabel(questions[1]).selectOption('non');
+	await expect(section.getByText('La supplique du 27 et son rappel de 17 h 30 ne vous sont plus proposés.')).toBeVisible();
+	await section.getByLabel(questions[3]).selectOption('non');
+	await expect(section.getByText('La prière à saint Joseph pour la pureté reste chaque jour.', { exact: false })).toBeVisible();
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	await capture('reponses');
+
+	await page.goto(LE_27);
+	await attendre();
+	await expect(ligne(page, CORDON)).toHaveCount(0);
+	await expect(ligne(page, SUPPLIQUE)).toHaveCount(0);
+	await expect(ligne(page, PURETE)).toBeVisible();
+	await expect(ligne(page, COURONNE)).toBeVisible();
+	await page.goto(`/pratique/${encodeURIComponent(PURETE)}?date=2027-02-27`);
+	await expect(page.getByRole('heading', { name: 'À saint Joseph, pour la pureté' }).first()).toBeVisible({ timeout: 60_000 });
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+
+	// une réponse ne vaut qu'à partir de son jour : la semaine passée garde sa journée (sauf un mercredi, sans cordon)
+	const passe = new Date(Date.now() - 7 * 86400000);
+	if (passe.getDay() === 3) passe.setDate(passe.getDate() - 1);
+	const p = (n: number) => String(n).padStart(2, '0');
+	await page.goto(`/?date=${passe.getFullYear()}-${p(passe.getMonth() + 1)}-${p(passe.getDate())}`);
+	await attendre();
+	await expect(ligne(page, CORDON)).toBeVisible();
+	await expect(ligne(page, PURETE)).toHaveCount(0);
+
+	// les réponses sont gardées ; « Régler le programme » dit ce qui en dépend
+	await page.goto('/programme');
+	await expect(page.getByRole('link', { name: 'vos réponses' }).first()).toBeVisible({ timeout: 60_000 });
+	await page.goto('/profil');
+	await expect(section.getByLabel(questions[3])).toHaveValue('non');
+	await expect(section.getByLabel(questions[0])).toHaveValue('impose');
+
+	// le temps de chaque jour : l'essentiel, puis l'essentiel et ce que je choisis
+	await section.getByLabel(questions[4]).selectOption('essentiel');
+	await page.goto(LE_27);
+	await attendre();
+	await expect(ligne(page, COURONNE)).toHaveCount(0);
+	await expect(ligne(page, PURETE)).toHaveCount(0);
+	await expect(ligne(page, 'prog:priere-du-soir')).toBeVisible();
+	await page.goto('/profil');
+	await expect(section.getByLabel(questions[4])).toHaveValue('essentiel');
+	await section.getByLabel(questions[4]).selectOption('choisi');
+	await section.getByLabel(/Petite couronne de la sainte Vierge/).check();
+	await expect(section.getByLabel(/Petite couronne de la sainte Vierge/)).toBeChecked();
+	await capture('temps');
+	await page.goto(LE_27);
+	await attendre();
+	await expect(ligne(page, COURONNE)).toBeVisible();
+	await expect(ligne(page, TRIPLE)).toHaveCount(0);
+
+	// tout effacer : la journée de tous revient
+	await page.goto('/profil');
+	await expect(section.getByLabel(questions[4])).toHaveValue('choisi');
+	await section.getByRole('button', { name: 'Effacer mes réponses' }).click();
+	await section.getByRole('button', { name: 'Effacer', exact: true }).click();
+	for (const q of questions) await expect(section.getByLabel(q)).toHaveValue('');
+	await page.goto(LE_27);
+	await attendre();
+	await expect(ligne(page, CORDON)).toBeVisible();
+	await expect(ligne(page, SUPPLIQUE)).toBeVisible();
+	await expect(ligne(page, TRIPLE)).toBeVisible();
+	await expect(ligne(page, PURETE)).toHaveCount(0);
+	expect(erreurs).toEqual([]);
+});

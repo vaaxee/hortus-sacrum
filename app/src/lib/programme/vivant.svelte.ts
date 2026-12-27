@@ -12,6 +12,7 @@ import { chargerClassements, chargerCycles, chargerVocabulaire } from './dimensi
 import { journee } from './journee.ts';
 import { datesDuProfil } from './quand.ts';
 import { combatDuJour, type CombatExamen } from '../examen/carnet.ts';
+import { lireReponses, reponsesDu, type ProfilReponses } from '../reponses.ts';
 import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Vocabulaire } from './types.ts';
 
 /** Le jour liturgique d'une date qui change (rien tant qu'elle est nulle). */
@@ -55,6 +56,8 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 	const profil = $derived(datesDuProfil(fetes.v));
 	// examen particulier : ses insertions n'entrent dans la journée que si un combat est en cours ce jour-là
 	const examens = vivantSelon(() => () => db.examens.toArray(), [] as CombatExamen[]);
+	// « Vos réponses » : chacune ne vaut qu'à partir de son jour (`Quand.reponses`)
+	const reponses = vivantSelon(() => lireReponses, undefined as ProfilReponses | undefined);
 	const parId = $derived(new Map(textes.v.filter((t) => !t.supprimeLe).map((t) => [t.id, t])));
 	const corps = (id: string) => parId.get(id)?.corps;
 	const dimensions = (id: string) => {
@@ -73,7 +76,8 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 			dimensions,
 			vocabulaire,
 			profil,
-			examenActif
+			examenActif,
+			reponses: reponsesDu(reponses.v, d)
 		});
 	};
 	const jr = $derived(calculer(date(), jour.v));

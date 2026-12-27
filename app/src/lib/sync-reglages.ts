@@ -12,6 +12,8 @@ export const META_DU_COMPTE = [
 	'recueils-masques',
 	'marque-somme',
 	'programme-v1',
+	/** « Vos réponses » (reponses.ts) : réunies réponse par réponse, la plus récente l'emporte. */
+	'profil-reponses',
 	'liste-v1-archive'
 ] as const;
 /** Listes : à la première connexion, celles de l'appareil et du compte se réunissent. */
@@ -50,6 +52,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'annee-couleur': 'temps',
 	'chapelet-grains': null,
 	'reprise-lecture': null,
+	/** « Combien de temps chaque jour » (seuil.ts) : rang affiché d'habitude, quand le jour n'a pas son propre choix. */
+	'seuil-habituel': null,
 	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
 	seuil: null
 };

@@ -45,6 +45,13 @@ export interface Quand {
 	 * (`Contexte.examenActif`) : l'examen particulier n'entre dans la journée qu'une fois un examen choisi.
 	 */
 	examen_actif?: boolean;
+	/**
+	 * Réponses du profil (« Vos réponses », reponses.ts), fournies par le contexte (`Contexte.reponses`) : chaque clé doit
+	 * porter cette valeur, ou l'une de la liste. Sans réponse à une clé, la condition n'est jamais vraie : une ligne
+	 * nouvelle (`reponses: { 'scapulaire-carmel': ['impose', 'porte'] }`) reste absente, une ligne existante
+	 * (`sauf: { reponses: { 'cordon-saint-joseph': 'non' } }`) reste. Valeurs en usage : impose, porte, oui, non, inconnu.
+	 */
+	reponses?: Record<string, string | string[]>;
 	/** Au moins une des conditions. */
 	ou?: Quand[];
 	/** Exception. */
@@ -310,6 +317,8 @@ export interface ReglageProgramme {
 	duree?: number;
 	heures?: string[];
 	quand?: Quand;
+	/** Rang choisi par l'utilisateur pour cette ligne (« l'essentiel et ce que je choisis ») ; sans lui, le rang livré. */
+	rang?: EntreeProgramme['rang'];
 	entree?: EntreeProgramme;
 	/** Date de la dernière modification (synchronisation : le plus récent l'emporte). */
 	modifieLe: string;

@@ -11,6 +11,11 @@ import { rangDu } from './quand.ts';
 import type { Journee, Programme } from './types.ts';
 
 const PROFIL = { bapteme: '05-20', 'ceremonies-bapteme': '03-14' };
+/**
+ * « Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md) : les lignes et les phrases qui ne paraissent que sur une
+ * réponse sont relues avec elle, en plus de l'année de tous. Chaque lot qui ajoute une réponse l'ajoute ici.
+ */
+const REPONSES: Record<string, string>[] = [{ 'cordon-saint-joseph': 'non', 'medaille-miraculeuse': 'non' }];
 const ANNEES = new Map<string, { annee: typeof CALENDRIER; plan: Pratique[] }>([['2026-2027', { annee: CALENDRIER, plan: PLAN }]]);
 const an = (cle: string) => {
 	if (!ANNEES.has(cle)) {
@@ -48,8 +53,8 @@ describe('pourquoi : toute l’année 2026-2027', () => {
 	const vus = new Set<string>();
 	it('chaque ligne de chaque jour a une phrase et une source, sans renvoi interne ni repère vide', () => {
 		const fautes: string[] = [];
-		for (const { date } of CALENDRIER) {
-			const jr = calculer(date);
+		for (const [date, reponses] of [undefined, ...REPONSES].flatMap((r) => CALENDRIER.map((j) => [j.date, r] as const))) {
+			const jr = calculer(date, undefined, { reponses });
 			for (const id of presents(jr)) {
 				vus.add(id.startsWith('plan:') ? cleDuPlan(id) : id);
 				const p = jr.pourquoi[id];
@@ -78,6 +83,9 @@ describe('pourquoi : toute l’année 2026-2027', () => {
 		for (const f of readdirSync('../data/calendar').filter((x) => /^\d{4}-\d{4}\.json$/.test(x)))
 			for (const { date } of an(f.replace('.json', '')).annee)
 				for (const p of Object.values(calculer(date, f.replace('.json', '')).pourquoi)) rendues.add(p.texte);
+		for (const reponses of REPONSES)
+			for (const { date } of CALENDRIER)
+				for (const p of Object.values(calculer(date, undefined, { reponses }).pourquoi)) rendues.add(p.texte);
 		const toutes = [...rendues].join('\n');
 		const fixe = (t: string) => t.split(/\{\w+\}/).sort((a, b) => b.length - a.length)[0];
 		const jamais = [

@@ -515,6 +515,53 @@ describe('données faites avant de se connecter', () => {
 			expect((await x.db.meta.get('rappels'))?.valeur).toMatchObject({ matin: '05:45', soir: '20:00' });
 		}
 	});
+	it('les réponses du profil se réunissent une à une, la plus récente l’emporte', async () => {
+		const rep = (reponses: Record<string, [string, string]>) => {
+			const r = Object.fromEntries(Object.entries(reponses).map(([k, [v, le]]) => [k, { v, le }]));
+			return {
+				cle: 'profil-reponses',
+				valeur: {
+					date: Object.values(r)
+						.map((x) => x.le)
+						.sort()
+						.at(-1)!,
+					reponses: r
+				}
+			};
+		};
+		const lire = async (x: Appareil) =>
+			Object.fromEntries(
+				Object.entries(((await x.db.meta.get('profil-reponses'))?.valeur as { reponses: Record<string, { v: string }> }).reponses).map(
+					([k, r]) => [k, r.v]
+				)
+			);
+		const a = await (await neuf()).connecter(U);
+		await a.db.meta.put(rep({ cordon: ['non', '2026-01-02T10:00:00.000Z'], medaille: ['oui', '2026-01-02T10:00:00.000Z'] }));
+		await a.fini();
+		// une app réinstallée où l'on n'a répondu qu'à deux questions, avant de retrouver son compte
+		const b = await neuf();
+		await b.db.meta.put(rep({ cordon: ['oui', '2026-01-05T10:00:00.000Z'], carmel: ['porte', '2026-01-05T10:00:00.000Z'] }));
+		await b.connecter(U);
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b]) expect(await lire(x)).toEqual({ cordon: 'oui', medaille: 'oui', carmel: 'porte' });
+		// plus tard, chacun répond à une question avant de synchroniser : aucune des deux réponses ne se perd
+		const maintenant = () => new Date().toISOString();
+		const garde = (await a.db.meta.get('profil-reponses'))!.valeur as { reponses: Record<string, unknown> };
+		await a.db.meta.put({
+			cle: 'profil-reponses',
+			valeur: { date: maintenant(), reponses: { ...garde.reponses, michel: { v: 'oui', le: maintenant() } } }
+		});
+		await plusTard();
+		await b.db.meta.put({
+			cle: 'profil-reponses',
+			valeur: { date: maintenant(), reponses: { ...garde.reponses, medaille: { v: 'non', le: maintenant() } } }
+		});
+		await a.fini();
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b]) expect(await lire(x)).toEqual({ cordon: 'oui', medaille: 'non', carmel: 'porte', michel: 'oui' });
+	});
 });
 
 describe('vieux compte', () => {

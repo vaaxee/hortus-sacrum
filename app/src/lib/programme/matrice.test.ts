@@ -69,6 +69,17 @@ const ANNEE = CALENDRIER.map((jour) =>
 	})
 );
 
+// « Vos réponses » : les lignes qui ne paraissent que sur une réponse (la prière pour la pureté sans le cordon)
+const AVEC_REPONSES = CALENDRIER.map((jour) =>
+	journee(PROGRAMME, {
+		jour,
+		pratiques: PLAN,
+		corps,
+		dimensions,
+		reponses: { 'cordon-saint-joseph': 'non', 'medaille-miraculeuse': 'non' }
+	})
+);
+
 describe(`matrice sur ${ANNEE.length} jours`, () => {
 	it('la matrice ne change aucune ligne : la journée est la même avec ou sans dimensions', () => {
 		for (const j of ANNEE.filter((_, i) => i % 7 === 0)) {
@@ -118,7 +129,7 @@ describe(`matrice sur ${ANNEE.length} jours`, () => {
 			if (!e.motif?.fins?.length) continue;
 			// les fins des textes que l'entrée apporte elle-même (dans sa page ou chez son hôte)
 			const fins = new Set(
-				ANNEE.flatMap((j) =>
+				[...ANNEE, ...AVEC_REPONSES].flatMap((j) =>
 					[...j.lignes, ...j.lectures].flatMap((l) =>
 						l.sections.filter((s) => s.origine === e.id && s.texte).flatMap((s) => dimensions(s.texte!)?.fin ?? [])
 					)
