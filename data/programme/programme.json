@@ -268,13 +268,16 @@
         "pourquoi": [
           {"texte": "Chaque jour, sept Gloria Patri en l’honneur de saint Joseph : pratique conseillée, non obligatoire. La prière pour la pureté s’y joint.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. II, n° 266"}
         ]},
-      "revision": 3,
+      "revision": 4,
       "quand": {
         "sauf": {
-          "jours_semaine": [3]
+          "ou": [
+            {"jours_semaine": [3]},
+            {"reponses": {"cordon-saint-joseph": "non"}}
+          ]
         }
       },
-      "source": "SPEC § 11 : une seule page pour les Gloria ; audit du corpus A11 : la notice de Beringer en tête ; décision de l'utilisateur du 26 déc. 2026 : la prière à saint Joseph pour la pureté chaque jour, et non plus le mercredi seulement",
+      "source": "SPEC § 11 : une seule page pour les Gloria ; audit du corpus A11 : la notice de Beringer en tête ; décision de l'utilisateur du 26 déc. 2026 : la prière à saint Joseph pour la pureté chaque jour, et non plus le mercredi seulement ; « Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, 27 déc. 2026) : qui répond ne pas porter le cordon ne reçoit plus cette ligne (prog:purete-saint-joseph garde la prière pour la pureté) ; sans réponse, rien ne change",
       "page": {
         "moment": "matin",
         "ordre": 20,
@@ -286,6 +289,31 @@
           {
             "texte": "hortus:cordon-sept-gloria"
           },
+          {
+            "texte": "beringer:saint-joseph-purete"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prog:purete-saint-joseph",
+      "titre": "À saint Joseph, pour la pureté",
+      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "la prière à saint Joseph pour la pureté, gardée chaque jour pour qui ne porte pas le cordon",
+        "pourquoi": [
+          {"texte": "Chaque jour, la prière à saint Joseph pour la pureté. Vous avez répondu ne pas porter son cordon : les sept Gloria Patri ne vous sont plus proposés.", "source": "Votre réponse"}
+        ]},
+      "revision": 1,
+      "quand": {
+        "reponses": {"cordon-saint-joseph": "non"},
+        "sauf": {
+          "jours_semaine": [3]
+        }
+      },
+      "source": "« Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, § 2.1 et 4.3, 27 déc. 2026) : réponse « non » au cordon de saint Joseph ; aucun texte nouveau (beringer:saint-joseph-purete, déjà dit chaque jour) ; le mercredi, la prière reste dans la dévotion du jour",
+      "page": {
+        "moment": "matin",
+        "ordre": 20,
+        "sections": [
           {
             "texte": "beringer:saint-joseph-purete"
           }
@@ -1299,27 +1327,38 @@
       "titre": "Dévotion du mercredi : saint Joseph et le cordon",
       "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "dédicace du mercredi : saint Joseph, avec le renouvellement du cordon (SPEC § 11, décisions)",
         "pourquoi": [
+          {"quand": {"reponses": {"cordon-saint-joseph": "non"}}, "texte": "Le mercredi est donné à saint Joseph.", "source": "Livret Le Jardin de l’âme, p. 34 et 60 ; Enchiridion indulgentiarum, 1952, n° 473 et 476"},
           {"texte": "Le mercredi est donné à saint Joseph. Vous y renouvelez le cordon, par une formule composée pour l’application.", "source": "Livret Le Jardin de l’âme, p. 34 et 60 ; Enchiridion indulgentiarum, 1952, n° 473 et 476 ; formule du cordon : sans livre ancien"},
           {"quand": {"mois": [3]}, "dit": ["jardin:les-sept-douleurs-et-les-sept-allegresses-de-saint-joseph"], "ajout": true, "texte": "En mars, ses sept Douleurs et Allégresses s’y ajoutent.", "source": ""},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 6,
+      "revision": 7,
       "quand": {
         "jours_semaine": [3]
       },
-      "source": "SPEC § 11 : le mercredi, une seule page réunit le renouvellement du cordon et les sept Gloria ; les invocations ôtées aux sept Gloria (audit, § 2.3) leur sont rendues le 26 déc. 2026, les litanies de saint Joseph étant passées au chapelet ; en mars, les Douleurs et Allégresses (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
+      "source": "« Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, 27 déc. 2026) : qui répond ne pas porter le cordon ne reçoit ni le renouvellement ni les sept Gloria, la prière pour la pureté reste ; sans réponse, rien ne change ; SPEC § 11 : le mercredi, une seule page réunit le renouvellement du cordon et les sept Gloria ; les invocations ôtées aux sept Gloria (audit, § 2.3) leur sont rendues le 26 déc. 2026, les litanies de saint Joseph étant passées au chapelet ; en mars, les Douleurs et Allégresses (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "matin",
         "ordre": 20,
         "sections": [
           {
-            "texte": "hortus:renouvellement-cordon-saint-joseph"
+            "texte": "hortus:renouvellement-cordon-saint-joseph",
+            "quand": {
+              "sauf": {
+                "reponses": {"cordon-saint-joseph": "non"}
+              }
+            }
           },
           {
             "texte": "beringer:saint-joseph-purete"
           },
           {
-            "texte": "hortus:cordon-sept-gloria"
+            "texte": "hortus:cordon-sept-gloria",
+            "quand": {
+              "sauf": {
+                "reponses": {"cordon-saint-joseph": "non"}
+              }
+            }
           },
           {
             "texte": "jardin:les-sept-douleurs-et-les-sept-allegresses-de-saint-joseph",
@@ -2037,9 +2076,9 @@
         "pourquoi": [
           {"texte": "Le 27 de chaque mois, la supplique de la Médaille miraculeuse.", "source": "Source imprimée à identifier ; aucun livre ancien trouvé"}
         ]},
-      "revision": 2,
-      "quand": {"autour": {"ancre": {"jour": 27}, "de": 0, "a": 0}},
-      "source": "Demande de l'utilisateur du 27 nov. 2026 : texte donné par l'utilisateur, avec sa rubrique (« vers les 17h30 du 27 novembre, du 27 de chaque mois, et en cas d'urgente nécessité ») ; le Salve Regina est déjà dit chaque jour (prog:salve-regina) et l'invocation « O Marie conçue sans péché » à chaque dizaine : la rubrique finale s'affiche comme consigne, pour ne pas compter deux fois les mêmes textes",
+      "revision": 3,
+      "quand": {"autour": {"ancre": {"jour": 27}, "de": 0, "a": 0}, "sauf": {"reponses": {"medaille-miraculeuse": "non"}}},
+      "source": "« Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, 27 déc. 2026) : qui répond ne pas porter la médaille ne reçoit ni la supplique ni son rappel ; sans réponse, rien ne change ; demande de l'utilisateur du 27 nov. 2026 : texte donné par l'utilisateur, avec sa rubrique (« vers les 17h30 du 27 novembre, du 27 de chaque mois, et en cas d'urgente nécessité ») ; le Salve Regina est déjà dit chaque jour (prog:salve-regina) et l'invocation « O Marie conçue sans péché » à chaque dizaine : la rubrique finale s'affiche comme consigne, pour ne pas compter deux fois les mêmes textes",
       "page": {
         "moment": "soir",
         "ordre": 5,

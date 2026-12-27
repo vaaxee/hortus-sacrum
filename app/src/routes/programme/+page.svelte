@@ -39,6 +39,8 @@
 		const h = e.insertions?.[0]?.hote;
 		return h ? (programme?.entrees.find((x) => x.id === h)?.titre ?? '') : '';
 	};
+	/** La ligne, ou une de ses parties, dépend de « Vos réponses » (`Quand.reponses`) : cochée ici, elle peut ne pas paraître. */
+	const selonReponses = (e: EntreeProgramme) => JSON.stringify([e.quand, e.page, e.insertions]).includes('"reponses"');
 	const joursDe = (e: EntreeProgramme): number[] => (parId.get(e.id)?.quand ?? e.quand)?.jours_semaine ?? [0, 1, 2, 3, 4, 5, 6];
 	/** Les jours ne se règlent que sur une pratique de chaque jour, ou un ajout personnel. */
 	const joursReglables = (e: EntreeProgramme) => e.id.startsWith('perso:') || !e.quand || !!e.quand.jours_semaine;
@@ -116,6 +118,7 @@
 								<span class="nom">{e.titre}</span>
 							</label>
 							{#if hote(e)}<p class="aide">Dite dans « {hote(e)} »</p>{/if}
+							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil#reponses">vos réponses</a></p>{/if}
 							{#if actif(e)}
 								<div class="reglages interface">
 									{#if e.page}

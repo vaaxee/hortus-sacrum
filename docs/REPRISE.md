@@ -166,7 +166,9 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 
 Demande de l'utilisateur : une app supprimée puis réinstallée doit retrouver ses données. Décision : courriel et mot de passe ; mot de
 passe oublié par code reçu par courriel et saisi dans l'app. La connexion par code reste comme secours.
-- **Côté serveur, rien n'est encore appliqué** : migration, réglages et courriels dans `supabase/README.md`.
+- **Côté serveur** (`supabase/README.md`) : la migration `collection_reglages` et les réglages d'authentification (compte ouvert sans
+  attendre de courriel, mot de passe de 8 caractères) sont **appliqués en production depuis le 27 déc. 2026**. **Restent à faire** : les
+  modèles de courriel et le SMTP (offre gratuite) ; d'ici là, « Mot de passe oublié » et la connexion par code ne marchent pas.
 - **Où** : « Mon compte » en haut du Profil (`MonCompte.svelte`) ; « Retrouver mes données » sur l'accueil d'une app neuve ; un avis dans
   le Profil, refermé une fois pour toutes (`AvisCompte.svelte`).
 - **Ce qui est gardé** : ce que l'utilisateur a touché, dans toutes les tables (textes modifiés ou ajoutés, pratiques, programme, recueils,
@@ -178,6 +180,27 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
   compte ne fait pas reculer une révision livrée ; ce qui a été saisi avant la connexion est ajouté au compte, et la version perdante va
   dans l'historique. Autre compte sur le même appareil : rien n'est mêlé sans un choix.
 - Tests : `sync.test.ts` (faux serveur), `sync-reglages.test.ts`, `compte.test.ts`, `e2e/compte.spec.ts` (Supabase intercepté).
+
+## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)
+
+Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 et 2 faits, 3 à 7 à faire).
+- **Mécanisme** : une clé `reponses` dans `Quand` (modèle d'`examen_actif`, pas de second système de règles) ; réponses dans
+  `meta['profil-reponses']` (`reponses.ts`), synchronisées avec la collection « reglages » et réunies réponse par réponse ; fournies à
+  `journee()` par `Contexte.reponses` dans Aujourd'hui, les rappels (deux appels) et l'Historique.
+- **Règles** : sans réponse, la journée est celle de tous (test sur l'année) ; seul un « non » retire une ligne ; une réponse ne vaut
+  qu'à partir de son jour (l'Historique ne marque rien « manqué » avant) ; une ligne existante se garde par
+  `sauf: { reponses: { cle: 'non' } }`, une ligne nouvelle s'ouvre par `reponses: { cle: [...] }`, posée sur `insertion.quand` pour
+  une prière insérée.
+- **Dans le Profil** (`VosReponses.svelte`) : scapulaire brun (et office changé ou non), médaille miraculeuse, scapulaire de saint
+  Michel, cordon de saint Joseph, temps de chaque jour. Effets livrés : cordon « non » (plus de sept Gloria ni de renouvellement ; la
+  prière pour la pureté reste chaque jour, `prog:purete-saint-joseph`), médaille « non » (plus de supplique du 27 ni de rappel),
+  temps (`seuil-habituel` dans `seuil.ts`, et rang de surcouche `ReglageProgramme.rang` pour « ce que je choisis »).
+- **Aucun texte religieux nouveau.** *Regina decor Carmeli* et *Sancte Michael* attendent la relecture sur l'image et les décisions
+  de l'utilisateur (§ 6 du plan) ; le titre du mercredi nomme encore le cordon (décision à prendre).
+- **`docs/cahier/CONTEXTE.md`, « Pas de scapulaires »** : cela visait le livret ; la demande du 27 déc. l'emporte pour l'app.
+- **Corrigé au passage** : les rappels à heure fixe et l'Historique ignoraient les dates du profil ; les rappels à heure fixe
+  sonnaient pour des lignes cachées par le rang du jour.
+- Tests : `programme/reponses.test.ts`, `rappels.test.ts`, `sync.test.ts`, `e2e/vos-reponses.spec.ts`.
 
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
