@@ -66,4 +66,46 @@ describe('rappels du jour', () => {
 		const r = await rappelsDu('2026-12-07', { ...REGLAGES_DEFAUT, actif: true, heuresFixes: false, soir: '', veille: '' }, ctx as never);
 		expect(r.map((x) => x.titre)).toEqual(['Aujourd’hui, lundi 7 décembre']);
 	});
+
+	// docs/conception/PREMIERE_OUVERTURE.md : les heures fixes suivent la même journée qu'Aujourd'hui
+	describe('heures fixes : réponses du profil, dates du profil et rang affiché', () => {
+		const REGLAGES = { ...REGLAGES_DEFAUT, actif: true, matin: '', soir: '', veille: '' };
+		const entree = (id: string, heure: string, quand: object) => ({
+			id,
+			titre: id,
+			revision: 1,
+			source: 'test',
+			quand,
+			page: { moment: 'soir', ordre: 5, heures: [heure], sections: [{ editorial: 'Essai.' }] }
+		});
+		const avec = (extra: object) => ({
+			...ctx,
+			programme: {
+				...ctx.programme,
+				entrees: [
+					...ctx.programme.entrees,
+					entree('essai:supplique', '17:30', { sauf: { reponses: { 'essai-medaille': 'non' } } }),
+					entree('essai:bapteme', '09:00', { autour: { ancre: { profil: 'bapteme' }, de: -1, a: -1 } })
+				]
+			},
+			fetes: [{ ...ctx.fetes[0], profil: 'bapteme' }],
+			jour: async (d: string) => ({ ...jours[d], date: d }) as never,
+			...extra
+		});
+		const heures = async (c: object) =>
+			(await rappelsDu('2026-12-07', REGLAGES, c as never)).map((x) => `${x.quand.getHours()}h ${x.titre}`);
+		const non = (le: string) => ({ date: le, reponses: { 'essai-medaille': { v: 'non', le } } });
+
+		it('sans réponse, tout sonne ; la veille du baptême du profil sonne aussi', async () => {
+			expect(await heures(avec({}))).toEqual(['6h Angélus', '9h essai:bapteme', '12h Angélus', '17h essai:supplique', '18h Angélus']);
+		});
+		it('« non » : la ligne retirée ne sonne plus, à partir du jour de la réponse', async () => {
+			expect(await heures(avec({ reponses: non(new Date('2026-12-01T10:00:00').toISOString()) }))).not.toContain('17h essai:supplique');
+			expect(await heures(avec({ reponses: non(new Date('2026-12-08T10:00:00').toISOString()) }))).toContain('17h essai:supplique');
+		});
+		it('une ligne cachée par le rang affiché ne sonne pas', async () => {
+			expect(await heures(avec({ seuil: () => 'praecipua' }))).toEqual(['6h Angélus', '12h Angélus', '18h Angélus']);
+			expect(await heures(avec({ seuil: () => 'supererogatoria' }))).toHaveLength(5);
+		});
+	});
 });

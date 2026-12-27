@@ -5,11 +5,13 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
 	import { occurrences } from '#lib/pratiques.ts';
-	import type { Coche, Fait, Pratique } from '#lib/types.ts';
+	import type { Coche, Fait, FetePerso, Pratique } from '#lib/types.ts';
 	import { ancienneListe } from '#lib/programme/bascule.ts';
 	import { recitations } from '#lib/programme/bilan.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { journee } from '#lib/programme/journee.ts';
+	import { datesDuProfil } from '#lib/programme/quand.ts';
+	import { lireReponses, reponsesDu, type ProfilReponses } from '#lib/reponses.ts';
 	import { traduireCoche } from '#lib/programme/migration.ts';
 	import type { Ligne, Programme, ReglageProgramme } from '#lib/programme/types.ts';
 	import { combatDuJour, type CombatExamen } from '#lib/examen/carnet.ts';
@@ -33,6 +35,11 @@
 	chargerProgramme().then((p) => (programme = p));
 	const reglages = vivant(() => db.programme.toArray(), [] as ReglageProgramme[]);
 	const examens = vivant(() => db.examens.toArray(), [] as CombatExamen[]);
+	// dates du profil et réponses, comme sur Aujourd'hui ; une réponse ne vaut qu'à partir de son jour : les jours d'avant
+	// gardent leur journée, sans ligne « manquée » après coup
+	const fetesPerso = vivant(() => db.fetes.toArray(), [] as FetePerso[]);
+	const profil = $derived(datesDuProfil($fetesPerso));
+	const reponses = vivant(lireReponses, undefined as ProfilReponses | undefined);
 	let personnels = $state.raw(new Set<string>());
 	ancienneListe().then((l) => (personnels = new Set(l.filter((e) => e.origine === 'personnel').map((e) => e.id))));
 	const idsPratiques = $derived(new Set($pratiques.map((p) => p.id)));
@@ -54,7 +61,9 @@
 				jour: { date: d, fetes },
 				pratiques: $pratiques,
 				reglages: $reglages,
-				examenActif: !!combatDuJour($examens, d)
+				profil,
+				examenActif: !!combatDuJour($examens, d),
+				reponses: reponsesDu($reponses, d)
 			});
 			m.set(
 				d,

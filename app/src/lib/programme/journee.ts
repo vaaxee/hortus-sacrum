@@ -44,6 +44,8 @@ export interface Contexte {
 	profil?: Record<string, string>;
 	/** Un combat d'examen particulier est en cours ce jour-là (table `examens`, examen/carnet.ts : `combatDuJour`). */
 	examenActif?: boolean;
+	/** Réponses du profil qui valent ce jour-là (reponses.ts : `reponsesDu`), pour `Quand.reponses` ; clé → valeur. */
+	reponses?: Record<string, string>;
 }
 
 type Bloc = SectionResolue | { point: string };
@@ -70,6 +72,7 @@ export function appliquerReglages(entrees: EntreeProgramme[], reglages: ReglageP
 			x = { ...x, page: { ...x.page, ...(r.ordre !== undefined && { ordre: r.ordre }), ...(r.heures && { heures: r.heures }) } };
 		if (r?.quand) x = { ...x, quand: r.quand };
 		if (r?.duree !== undefined) x = { ...x, duree: r.duree };
+		if (r?.rang) x = { ...x, rang: r.rang };
 		out.push(x);
 	}
 	const livres = new Set(entrees.map((e) => e.id));
@@ -83,7 +86,12 @@ const JOURS_CHOISIS: Pourquoi = { texte: 'Vous avez choisi ces jours.', source: 
 const joursChanges = (p: Pratique) => !!p.original && JSON.stringify(JSON.parse(p.original).regle) !== JSON.stringify(p.regle);
 
 export function journee(programme: Programme, ctx: Contexte): Journee {
-	const j = { ...ctx.jour, ...(ctx.profil && { profil: ctx.profil }), ...(ctx.examenActif && { examen_actif: true }) };
+	const j = {
+		...ctx.jour,
+		...(ctx.profil && { profil: ctx.profil }),
+		...(ctx.examenActif && { examen_actif: true }),
+		...(ctx.reponses && { reponses: ctx.reponses })
+	};
 	const date = j.date;
 	const pratiques = (ctx.pratiques ?? []).filter((p) => !p.supprimeLe);
 
