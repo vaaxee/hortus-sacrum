@@ -105,6 +105,22 @@ Le Profil porte « Vos réponses » (`docs/conception/PREMIERE_OUVERTURE.md`). S
 
 | Neuvaine avant l'anniversaire du baptême : non (lot 4, 27 déc.) | plus de neuvaine aux quatorze saints auxiliaires les neuf jours d'avant ; le rappel de la veille et l'action de grâces du jour restent. Sans réponse : la neuvaine reste, comme avant. À la première ouverture, elle est proposée par une case, non cochée d'avance |
 
+### Rang de chaque ligne (27 déc.)
+
+Chaque ligne a un rang, qui dit quand elle paraît sur Aujourd'hui selon le choix du bilan du jour :
+
+| Rang (dans « Régler le programme ») | Dans les données | Paraît avec |
+|---|---|---|
+| Principale | `praecipua` | « Præcipua tantum », « Sine supererogatoriis », « Omnia » |
+| Ordinaire (toute ligne sans rang déclaré) | `pia` | « Sine supererogatoriis », « Omnia » |
+| Optionnelle | `supererogatoria` | « Omnia » seulement |
+
+Livrées principales : prière du matin et offrande, Angélus, chapelet, prière du soir (et les dévotions du plan de l'année) ;
+tout le reste est ordinaire. L'utilisateur change le rang de chaque ligne dans « Régler le programme » (trois boutons, retour
+au défaut) ; ce choix va dans la surcouche (`ReglageProgramme.rang`), le même champ que « l'essentiel et ce que je choisis » de
+« Vos réponses ». Il peut rétrograder une prière principale : l'écran le lui dit, sans l'empêcher. Les rappels à heure fixe
+suivent le rang.
+
 Le *Flos Carmeli* du 16 juillet n'est pas dit : aucun livre ancien ne le donne encore comme prière (`A_FOURNIR.md`).
 
 ## Plan proposé pour les litanies (ancien, remplacé par le tableau ci-dessus)

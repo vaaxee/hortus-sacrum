@@ -221,6 +221,31 @@ Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à
 - Tests : `programme/reponses.test.ts`, `rappels.test.ts`, `sync.test.ts`, `ouverture/parcours.test.ts`, `e2e/vos-reponses.spec.ts`,
   `e2e/premiere-ouverture.spec.ts`.
 
+## Régler le rang de chaque ligne (27 déc., branche `claude/regler-rang`)
+
+Demande de l'utilisateur : « un truc pour régler ce qui est dans optionnel ». Aucun système de plus : le champ
+`ReglageProgramme.rang` de la surcouche (PR #254), lu par `appliquerReglages`.
+- **« Régler le programme »** (`routes/programme/+page.svelte`) : chaque ligne active qui a sa page sur Aujourd'hui porte trois
+  boutons, **Principale / Ordinaire / Optionnelle** (`RANGS[].simple` dans `rangs.ts` : praecipua, pia, supererogatoria). Le rang
+  livré est dit (« Rang par défaut. », ou « Par défaut : ordinaire. » avec « Revenir au défaut ») ; une ligne sans rang
+  déclaré est ordinaire. Choisir le rang livré efface le réglage. Une phrase en tête lie ces rangs aux trois boutons du bilan
+  du jour (« Præcipua tantum », « Sine supererogatoriis », « Omnia »). Les prières insérées dans une autre page n'ont pas de
+  rang à elles : elles suivent leur hôte.
+- **Prière principale rétrogradée** : rien n'est bloqué (choix de l'utilisateur), l'écran le dit (« Prière principale du
+  programme : elle ne paraîtra plus avec « Præcipua tantum ». »).
+- **Un seul chemin d'écriture** : `reglerRang(id, rang?)` dans `vos-reponses.ts` ; `garderAvecLEssentiel` (« Vos réponses »,
+  première ouverture) l'appelle. La dernière écriture l'emporte, les deux écrans lisent le même champ. Quitter « ce que je
+  choisis » ne retire que le rang « principale » des trois dévotions proposées là, comme avant.
+- **Ajouts personnels** : `appliquerReglages` leur applique aussi `rang` (il était ignoré pour eux).
+- **Aujourd'hui** : sous la liste, seulement quand le choix du jour cache des lignes, « n dévotions laissées par le choix du
+  jour · Choisir ce qui est optionnel » (`/programme#rangs`) ; le même lien dans le bilan du jour, près des trois boutons.
+- **Vérifié** : les rappels à heure fixe et le rappel du soir suivent le rang réglé (ils passent `reglages` à `journee()` puis
+  filtrent par `rangDeLaLigne`) ; après un changement de rang, les rappels déjà préparés sont refaits (`suiteDesReponses`).
+  Une correction livrée (`revision`) ne touche pas la table `programme` : le rang choisi tient. **L'Historique** reçoit les
+  réglages mais **compte toutes les lignes prévues, quel que soit leur rang** (il n'a jamais filtré par le choix du jour) :
+  inchangé, à décider.
+- Tests : `vos-reponses.test.ts`, `programme/reponses.test.ts`, `e2e/regler-rang.spec.ts`.
+
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de

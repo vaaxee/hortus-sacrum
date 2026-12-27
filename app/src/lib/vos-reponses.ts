@@ -28,15 +28,22 @@ export async function choisirReponse(cle: string, v: string): Promise<void> {
 	await suiteDesReponses();
 }
 
-/** Garde une dévotion avec l'essentiel (rang « praecipua » dans la surcouche), ou la rend à son rang livré. */
-export async function garderAvecLEssentiel(id: string, oui: boolean): Promise<void> {
+/**
+ * Le rang d'une ligne dans la surcouche (`ReglageProgramme.rang`) : le seul champ, écrit par « Vos réponses », par la
+ * première ouverture et par « Régler le programme » ; la dernière écriture l'emporte. Sans rang, la ligne revient à son
+ * rang livré, et un réglage devenu vide disparaît.
+ */
+export async function reglerRang(id: string, rang?: Rang): Promise<void> {
 	const r = await db.programme.get(id);
 	const { rang: _rang, ...reste } = r ?? { id };
 	const modifieLe = new Date().toISOString();
-	if (oui) await db.programme.put({ ...reste, id, rang: 'praecipua', modifieLe });
+	if (rang) await db.programme.put({ ...reste, id, rang, modifieLe });
 	else if (Object.keys(reste).some((k) => k !== 'id' && k !== 'modifieLe')) await db.programme.put({ ...reste, id, modifieLe });
 	else if (r) await db.programme.delete(id);
 }
+
+/** Garde une dévotion avec l'essentiel (rang « praecipua » dans la surcouche), ou la rend à son rang livré. */
+export const garderAvecLEssentiel = (id: string, oui: boolean): Promise<void> => reglerRang(id, oui ? 'praecipua' : undefined);
 
 /** Le temps de chaque jour : rang affiché d'habitude. Hors « ce que je choisis », rien n'est gardé à part. */
 export const seuilDuTemps = (v: Temps): Rang | null => (v === 'tout' ? 'supererogatoria' : v ? 'praecipua' : null);
