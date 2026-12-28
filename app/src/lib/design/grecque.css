@@ -158,8 +158,9 @@
 :root[data-da='grecque'] .pyle[data-solennite='premiere'] .niche::before {
 	border-bottom: 4.5px double var(--hs-rubrique);
 }
+/* `border-image-source`, et non le raccourci `border-image: none` : la minification du build le vide et la règle tombe */
 :root[data-da='grecque'] .pyle[data-solennite='nue'] .niche {
-	border-image: none;
+	border-image-source: none;
 }
 :root[data-da='grecque'] .pyle[data-solennite='nue'] .niche::before {
 	background: none;
