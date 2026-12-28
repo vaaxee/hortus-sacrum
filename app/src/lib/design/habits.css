@@ -1,0 +1,153 @@
+/*
+ * HORTUS SACRUM — habit propre des grandes fêtes (MAQUETTE ; docs/conception/HABITS_DE_FETE_2026-12-28.md).
+ * <html data-fete="…"> est posé par lib/habits.ts d'après la table livrée. Un habit ne redéfinit que des jetons `--hs-*` :
+ * il déclare ses valeurs de jour (--f-…) et de nuit (--n-…), et les trois règles du bas les posent selon le thème,
+ * par les mêmes sélecteurs que tokens.css. Direction latine seulement : le grec garde son dessin (à dessiner).
+ * Le rouge des rubriques reste rouge dans tous les habits ; la couleur liturgique de l'arche n'est pas touchée.
+ */
+
+/* ---- Noël : la nuit de la Nativité. Bleu de minuit semé d'étoiles d'or, paille de la crèche. ---- */
+:root[data-fete='noel'] {
+	--f-fond: #faf5ef;
+	--f-surface: #efe5cd; /* paille */
+	--f-surface-douce: #f5eedd;
+	--f-lapis: #1f2b6f; /* bleu de minuit : liens, boutons, onglet actif */
+	--f-sur-lapis: #faf5ef;
+	--f-rubrique: #8f2a37;
+	--f-filet: #d8cbae;
+	--f-parement: #151d52;
+	--f-parement-motif: #e9c977;
+	--f-parement-second: #f4ead2;
+
+	--n-fond: #0c1130; /* minuit */
+	--n-surface: #181f4b;
+	--n-surface-douce: #11173b;
+	--n-encre: #f2ecdc;
+	--n-encre-douce: #b9bdd8;
+	--n-lapis: #ecd08a; /* l'or de l'étoile */
+	--n-sur-lapis: #0c1130;
+	--n-rubrique: #f4a1ab;
+	--n-filet: #2c3368;
+	--n-or: #e3c477;
+	--n-parement: #1b2566;
+	--n-parement-motif: #ecd08a;
+	--n-parement-second: #f2ecdc;
+}
+
+/* ---- Pâques : Lumen Christi. Blanc de lin et or ; la croix rouge du cierge pascal, ses cinq grains, Α et Ω. ---- */
+:root[data-fete='paques'] {
+	--f-fond: #fffcf4; /* blanc de lin */
+	--f-surface: #f6e8c4; /* or pâle */
+	--f-surface-douce: #fbf2dc;
+	--f-lapis: #a3182b; /* rouge de la bannière */
+	--f-sur-lapis: #fffcf4;
+	--f-rubrique: #a3182b;
+	--f-filet: #e3d0a0;
+	--f-parement: #f1dc9f;
+	--f-parement-motif: #a3182b;
+	--f-parement-second: #7a5a14;
+
+	--n-fond: #191206; /* la nuit de la veillée */
+	--n-surface: #2b200c;
+	--n-surface-douce: #211808;
+	--n-encre: #f8efd9;
+	--n-encre-douce: #cbbd9b;
+	--n-lapis: #f3cc72; /* la flamme */
+	--n-sur-lapis: #191206;
+	--n-rubrique: #f5a394;
+	--n-filet: #4b3a1b;
+	--n-or: #f0cc74;
+	--n-parement: #3a290a;
+	--n-parement-motif: #f0cc74;
+	--n-parement-second: #f5a394;
+}
+
+/* ---- Assomption : Signum magnum. Azur marial, lys blancs, étoiles de la couronne. ---- */
+:root[data-fete='assomption'] {
+	--f-fond: #f9f8f4; /* blanc de lys */
+	--f-surface: #e2e9f6; /* azur pâle */
+	--f-surface-douce: #eef2f9;
+	--f-lapis: #25469a; /* azur marial */
+	--f-sur-lapis: #f9f8f4;
+	--f-rubrique: #8f2a37;
+	--f-filet: #cad2e4;
+	--f-parement: #2a4c9d;
+	--f-parement-motif: #f0d690;
+	--f-parement-second: #f7f4ea;
+
+	--n-fond: #0f1f52; /* bleu royal */
+	--n-surface: #1a2f70;
+	--n-surface-douce: #14265f;
+	--n-encre: #f4f1e6;
+	--n-encre-douce: #c1cae7;
+	--n-lapis: #f0d690;
+	--n-sur-lapis: #0f1f52;
+	--n-rubrique: #f6b0b8;
+	--n-filet: #34498f;
+	--n-or: #e6c878;
+	--n-parement: #2545a0;
+	--n-parement-motif: #f0d690;
+	--n-parement-second: #f4f1e6;
+}
+
+/* ---- les jetons de la fête prennent la place de ceux de la direction ---- */
+:root[data-fete]:not([data-da='grecque']) {
+	--hs-fond: var(--f-fond);
+	--hs-surface: var(--f-surface);
+	--hs-surface-douce: var(--f-surface-douce);
+	--hs-lapis: var(--f-lapis);
+	--hs-sur-lapis: var(--f-sur-lapis);
+	--hs-rubrique: var(--f-rubrique);
+	--hs-filet: var(--f-filet);
+	--hs-parement: var(--f-parement);
+	--hs-parement-motif: var(--f-parement-motif);
+	--hs-parement-second: var(--f-parement-second);
+}
+:root[data-fete]:not([data-da='grecque'])[data-theme='nuit'] {
+	--hs-fond: var(--n-fond);
+	--hs-surface: var(--n-surface);
+	--hs-surface-douce: var(--n-surface-douce);
+	--hs-encre: var(--n-encre);
+	--hs-encre-douce: var(--n-encre-douce);
+	--hs-lapis: var(--n-lapis);
+	--hs-sur-lapis: var(--n-sur-lapis);
+	--hs-rubrique: var(--n-rubrique);
+	--hs-filet: var(--n-filet);
+	--hs-or: var(--n-or);
+	--hs-or-trait: color-mix(in srgb, var(--n-or) 60%, transparent);
+	--hs-or-texte: var(--n-or);
+	--hs-parement: var(--n-parement);
+	--hs-parement-motif: var(--n-parement-motif);
+	--hs-parement-second: var(--n-parement-second);
+}
+@media (prefers-color-scheme: dark) {
+	:root[data-fete]:not([data-da='grecque']):not([data-theme='jour']) {
+		--hs-fond: var(--n-fond);
+		--hs-surface: var(--n-surface);
+		--hs-surface-douce: var(--n-surface-douce);
+		--hs-encre: var(--n-encre);
+		--hs-encre-douce: var(--n-encre-douce);
+		--hs-lapis: var(--n-lapis);
+		--hs-sur-lapis: var(--n-sur-lapis);
+		--hs-rubrique: var(--n-rubrique);
+		--hs-filet: var(--n-filet);
+		--hs-or: var(--n-or);
+		--hs-or-trait: color-mix(in srgb, var(--n-or) 60%, transparent);
+		--hs-or-texte: var(--n-or);
+		--hs-parement: var(--n-parement);
+		--hs-parement-motif: var(--n-parement-motif);
+		--hs-parement-second: var(--n-parement-second);
+	}
+}
+
+/* ---- l'arche du jour : la couleur liturgique reste ; la fête y met sa teinte ----
+   Sur le blanc, le nom de la fête prend la teinte de l'habit (bleu de minuit, rouge de la bannière, azur) ; autour de
+   l'arche, un filet à cette teinte, à distance d'un filet de page. */
+:root[data-fete]:not([data-da='grecque']) .arche[data-couleur='blanc'] {
+	--hs-arche-accent: var(--f-lapis);
+}
+:root[data-fete]:not([data-da='grecque']) .arche[data-couleur] {
+	box-shadow:
+		0 0 0 3px var(--hs-fond),
+		0 0 0 5px var(--hs-lapis);
+}

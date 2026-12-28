@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import type { Solennite } from '../calendrier.ts';
+	import { habit } from '../habits.ts';
 	import Ornement from './Ornement.svelte';
 
 	/**
@@ -26,8 +27,8 @@
 		{@render tympan?.()}
 		{@render children()}
 		{#if solennite === 'premiere'}
-			<!-- rameau de laurier sous le nom -->
-			<span class="rameau da-latine" aria-hidden="true"><Ornement nom="laurier" /></span>
+			<!-- rameau de laurier sous le nom ; un jour de fête à habit (maquette), son emblème entre deux filets -->
+			<span class="rameau da-latine" class:embleme={$habit} aria-hidden="true"><Ornement nom={$habit ? 'fleuron' : 'laurier'} /></span>
 		{/if}
 	</div>
 	{#if solennite !== 'nue'}
@@ -129,6 +130,16 @@
 		color: var(--hs-arche-filet);
 		opacity: 0.85;
 		line-height: 0;
+	}
+	.rameau.embleme {
+		opacity: 1;
+		line-height: normal;
+	}
+	.rameau.embleme :global(.trait-fleuron) {
+		color: var(--hs-arche-filet);
+	}
+	.rameau.embleme :global(.trait-fleuron span) {
+		border-color: var(--hs-arche-filet);
 	}
 	.coin {
 		position: absolute;

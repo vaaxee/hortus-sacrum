@@ -32,6 +32,8 @@ compact(join(racine, 'data', 'programme', 'cycles.json'), join(cible, 'programme
 compact(join(racine, 'data', 'programme', 'communion.json'), join(cible, 'programme', 'communion.json'));
 // illustrations anciennes (engine/illustrations/construire.py ; app/src/lib/illustrations.ts)
 compact(join(racine, 'data', 'programme', 'illustrations.json'), join(cible, 'programme', 'illustrations.json'));
+// habit propre des grandes fêtes (maquette ; app/src/lib/habits.ts)
+compact(join(racine, 'data', 'programme', 'habits.json'), join(cible, 'programme', 'habits.json'));
 compact(join(racine, 'data', 'prieres', 'dimensions-textes.json'), join(cible, 'prieres', 'dimensions-textes.json'));
 // Officium parvum B.M.V. (engine/office/parvum.py, d'après Divinum Officium)
 mkdirSync(join(cible, 'office'), { recursive: true });

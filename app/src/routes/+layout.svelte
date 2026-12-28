@@ -5,10 +5,13 @@
 	import '#lib/design/deploiement.css';
 	import '../app.css';
 	import '#lib/design/grecque.css';
+	import '#lib/design/habits.css';
 	import { onMount } from 'svelte';
 	import { beforeNavigate, onNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { direction, initialiserApparence } from '#lib/apparence.ts';
+	import { jourDu } from '#lib/calendrier.ts';
+	import { apercuDemande, chargerHabits, habit, habitDuJour } from '#lib/habits.ts';
 	import { deployer } from '#lib/deploiement.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -65,6 +68,19 @@
 	});
 	onNavigate(deployer);
 	onMount(() => jourCourant.suivre());
+	// MAQUETTE des habits de fête : rien sans le paramètre d'aperçu « ?habit= » (lib/habits.ts)
+	$effect(() => {
+		const demande = apercuDemande(page.url);
+		if (demande !== 'jour') return habit.set(demande);
+		const date = page.url.searchParams.get('date') ?? jourCourant.date;
+		let courant = true;
+		Promise.all([chargerHabits(), jourDu(date)]).then(([table, jour]) => {
+			if (courant) habit.set(table && jour ? habitDuJour(table, jour) : null);
+		});
+		return () => {
+			courant = false;
+		};
+	});
 	// rappels : vérifiés, réparés et préparés à l'ouverture, à chaque retour et à chaque jour nouveau (en arrière-plan)
 	$effect(() => {
 		if (pret) return suivreRappels(jourCourant.date);
@@ -108,8 +124,10 @@
 
 <div class="hs">
 	<!-- bandeau du haut, sous la zone de l'encoche ; propre à chaque direction artistique -->
-	<div class="bandeau-haut" aria-hidden="true">
-		{#if $direction === 'grecque'}<Ornement nom="mosaique" />{:else}<Ornement nom="grecque" />{/if}
+	<div class="bandeau-haut" class:parement={$habit && $direction !== 'grecque'} aria-hidden="true">
+		{#if $direction === 'grecque'}<Ornement nom="mosaique" />{:else if $habit}<Ornement nom="parement" />{:else}<Ornement
+				nom="grecque"
+			/>{/if}
 	</div>
 
 	<div class="cadre">
@@ -181,6 +199,16 @@
 		padding-top: calc(env(safe-area-inset-top) + 6px);
 		color: var(--hs-or);
 		line-height: 0;
+	}
+	/* habit de fête (maquette) : le parement, bande pleine à la teinte de la fête, sous un filet d'or */
+	.bandeau-haut.parement {
+		padding-block: calc(env(safe-area-inset-top) + 5px) 5px;
+		background: var(--hs-parement);
+		border-bottom: var(--hs-cheveu) solid var(--hs-or);
+		box-shadow: inset 0 -3px 0 -2px color-mix(in srgb, var(--hs-parement-motif) 70%, transparent);
+	}
+	:global(:root[data-fete]:not([data-da='grecque'])) .barre-etat {
+		background: var(--hs-parement);
 	}
 	.profil-haut {
 		position: absolute;

@@ -1,0 +1,98 @@
+{
+  "description": "Habit propre des grandes fêtes (docs/conception/HABITS_DE_FETE_2026-12-28.md). Dix-huit fêtes retenues par l'utilisateur le 28 décembre 2026 : douze de 1re classe, six de 2e classe du Seigneur et de la Vierge. « quand » : le vocabulaire du programme, évalué par vaut() ; la première entrée qui vaut l'emporte. « dessin » : nom de l'habit dessiné dans l'app (lib/design/habits.css) ; sans lui, la fête garde l'ornement gradué de sa solennité. « octave » (facultatif) : jours où l'habit est gardé après la fête. MAQUETTE : rien n'est appliqué sans le paramètre d'aperçu « ?habit= ».",
+  "habits": [
+    {
+      "id": "immaculee-conception",
+      "nom": "Immaculée Conception",
+      "quand": { "office": "^Immaculée Conception" }
+    },
+    {
+      "id": "noel",
+      "nom": "Noël",
+      "quand": { "office": "^Nativité de Notre-Seigneur" },
+      "dessin": "noel"
+    },
+    {
+      "id": "circoncision",
+      "nom": "Circoncision",
+      "quand": { "office": "^Circoncision" }
+    },
+    {
+      "id": "saint-nom-de-jesus",
+      "nom": "Très Saint Nom de Jésus",
+      "quand": { "office": "^Très Saint Nom de Jésus" }
+    },
+    {
+      "id": "epiphanie",
+      "nom": "Épiphanie",
+      "quand": { "office": "^Épiphanie de Notre-Seigneur" }
+    },
+    {
+      "id": "purification",
+      "nom": "Purification",
+      "quand": { "office": "^Purification" }
+    },
+    {
+      "id": "saint-joseph",
+      "nom": "Saint Joseph",
+      "quand": { "office": "^S\\. Joseph, Époux" }
+    },
+    {
+      "id": "paques",
+      "nom": "Pâques",
+      "quand": { "code_tempora": ["Pasc0-0"] },
+      "dessin": "paques"
+    },
+    {
+      "id": "ascension",
+      "nom": "Ascension",
+      "quand": { "code_tempora": ["Pasc5-4"] }
+    },
+    {
+      "id": "pentecote",
+      "nom": "Pentecôte",
+      "quand": { "code_tempora": ["Pasc7-0"] }
+    },
+    {
+      "id": "fete-dieu",
+      "nom": "Fête-Dieu",
+      "quand": { "code_tempora": ["Pent01-4"] }
+    },
+    {
+      "id": "sacre-coeur",
+      "nom": "Sacré-Cœur",
+      "quand": { "code_tempora": ["Pent02-5"] }
+    },
+    {
+      "id": "pierre-et-paul",
+      "nom": "Saints Pierre et Paul",
+      "quand": { "office": "^Les Ss\\. Apôtres Pierre et Paul" }
+    },
+    {
+      "id": "transfiguration",
+      "nom": "Transfiguration",
+      "quand": { "office": "^Transfiguration" }
+    },
+    {
+      "id": "assomption",
+      "nom": "Assomption",
+      "quand": { "office": "^Assomption" },
+      "dessin": "assomption"
+    },
+    {
+      "id": "nativite-de-marie",
+      "nom": "Nativité de la sainte Vierge",
+      "quand": { "office": "^Nativité de la Bienheureuse Vierge" }
+    },
+    {
+      "id": "rosaire",
+      "nom": "Très Saint Rosaire",
+      "quand": { "office": "^Très Saint Rosaire" }
+    },
+    {
+      "id": "toussaint",
+      "nom": "Toussaint",
+      "quand": { "office": "^Toussaint$" }
+    }
+  ]
+}
