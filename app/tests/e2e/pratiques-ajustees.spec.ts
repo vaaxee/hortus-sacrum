@@ -76,7 +76,8 @@ test('premiers vendredis et samedis : encore là après la série comptée (28 d
 	// 3 septembre 2027 : dixième premier vendredi du plan, sans compteur
 	await page.goto('/?date=2027-09-03');
 	const ligne = page.locator('[id="ligne-plan:2026:premier-vendredi-du-mois"]');
-	await expect(ligne).toContainText('Neuf premiers vendredis du mois');
+	// premier lancement : la base se remplit et le plan s'importe avant que la ligne paraisse
+	await expect(ligne).toContainText('Neuf premiers vendredis du mois', { timeout: 20_000 });
 	await expect(ligne).not.toContainText('/9');
 	// 1er mai 2027 : sixième premier samedi, noté sous le Chapelet
 	await page.goto('/?date=2027-05-01');
