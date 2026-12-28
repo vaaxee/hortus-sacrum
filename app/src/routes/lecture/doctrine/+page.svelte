@@ -247,6 +247,7 @@
 	.cul {
 		max-width: 90px;
 		margin: var(--hs-e5) auto var(--hs-e3);
+		text-align: center;
 	}
 	.source {
 		text-align: center;

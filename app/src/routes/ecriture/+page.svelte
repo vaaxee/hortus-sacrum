@@ -177,7 +177,7 @@
 		font-feature-settings: 'lnum';
 	}
 	.premier .fr::first-letter {
-		font-family: var(--hs-titre);
+		font-family: var(--hs-lettrine, var(--hs-titre));
 		font-size: 3.1em;
 		float: left;
 		line-height: 0.85;
@@ -215,6 +215,7 @@
 	.cul {
 		max-width: 90px;
 		margin: var(--hs-e5) auto var(--hs-e3);
+		text-align: center;
 	}
 	.source {
 		text-align: center;

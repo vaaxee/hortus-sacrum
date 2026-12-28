@@ -554,17 +554,38 @@
 	}
 	.gestes {
 		display: grid;
-		grid-template-columns: 1fr auto 1fr;
+		grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
 		gap: var(--hs-e2);
 		margin: 0 6px 6px;
 		padding: var(--hs-e3) var(--hs-e3) var(--hs-e3);
 		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
 	.gestes button {
+		min-width: 0;
 		padding-inline: var(--hs-e2);
 	}
 	.gestes button.principal {
 		padding-inline: var(--hs-e4);
+	}
+	/* téléphone étroit : « Indulgences », « Conditions » tiennent dans leur cadre */
+	@media (max-width: 419px) {
+		.gestes {
+			gap: 6px;
+			padding-inline: 6px;
+		}
+		.gestes button {
+			padding-inline: var(--hs-e1);
+			font-size: clamp(0.9375rem, 4.4vw, 1.0625rem);
+			letter-spacing: 0.045em;
+		}
+		.gestes button.principal {
+			padding-inline: var(--hs-e3);
+		}
+	}
+	@media (max-width: 349px) {
+		.gestes button {
+			letter-spacing: 0.02em;
+		}
 	}
 
 	/* ---- recto : l'image du retable et les motifs, l'un après l'autre ---- */
