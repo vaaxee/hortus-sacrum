@@ -70,6 +70,10 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   est au choix (« Couleur des cases », clé locale `annee-couleur`). En page large, chaque dévotion a sa ligne nommée au lieu d'un
   couloir coloré ; sous 900 px (au lieu de 700), les semaines, et les dévotions du mois se déplient. Un arrêt de tabulation par mois,
   flèches pour les jours. Aucune donnée ni règle liturgique touchée.
+- **Jeûne et abstinence, vue Mois** (branche `claude/jeune-vue-mois`) : la ligne du bas se calcule sur `jeune_abstinence` du calendrier
+  (`observances`, `lib/calendrier.ts`), une ligne par libellé, repris mot pour mot : jeûne et abstinence, jeûne, abstinence, et les
+  libellés nuancés (« jusqu'à midi », « sauf là où… ») à part. Plus de « Abstinence tous les vendredis » écrit en dur : rien le
+  vendredi 25 décembre 2026, et une abstinence hors vendredi serait dite. Aucune donnée touchée.
 - **Lecture au téléphone** (25 déc., branche `claude/lecture-telephone`) : sous 700 px, le texte suivi est au fer à gauche
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.

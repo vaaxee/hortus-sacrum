@@ -2,7 +2,7 @@
 	import { direction } from '#lib/apparence.ts';
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, RANG, teinte, type Jour } from '#lib/calendrier.ts';
+	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, observances, RANG, teinte, type Jour } from '#lib/calendrier.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -48,9 +48,9 @@
 			?.find((x) => x.startsWith('!'))
 			?.slice(1)
 			.replace(/\.$/, '') ?? '';
-	const jeunes = $derived(jours.filter((j) => j.jeune_abstinence && j.jeune_abstinence.code !== 'A'));
+	const jeunes = $derived(observances(jours));
 	const ABR = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
-	const jourSem = (j: Jour) => ABR[new Date(j.date + 'T12:00:00').getDay()];
+	const jourSem = (date: string) => ABR[new Date(date + 'T12:00:00').getDay()];
 	const ROMAIN = (n: number) => {
 		const t: [number, string][] = [
 			[1000, 'M'],
@@ -131,7 +131,7 @@
 					{#each principaux as j, i (i)}
 						<tr class:fete={j.est_fete_sanctorale || j.rang.startsWith('dim')}>
 							<td class="p"><span class="pastille" style="--pastille: {teinte(j)}" title={j.couleur}></span></td>
-							<td class="d pc chiffres-alignes">{Number(j.date.slice(8))} <span>{jourSem(j)}</span></td>
+							<td class="d pc chiffres-alignes">{Number(j.date.slice(8))} <span>{jourSem(j.date)}</span></td>
 							<td class="o">
 								<a href="/?date={j.date}">{j.office}</a>
 								<span class="r pc">{RANG[j.rang] ?? j.rang}</span>
@@ -159,11 +159,14 @@
 		{/if}
 
 		{#if jeunes.length}
-			<p class="jeunes">
-				<span class="pc rub">Jeûne</span>
-				{jeunes.map((j) => `${Number(j.date.slice(8))} (${jourSem(j)})`).join(', ')}.
-				<span class="note">Abstinence tous les vendredis.</span>
-			</p>
+			<div class="jeunes">
+				{#each jeunes as o (o.id)}
+					<p>
+						<span class="pc rub">{o.libelle}</span>
+						{o.dates.map((d) => `${Number(d.slice(8))} (${jourSem(d)})`).join(', ')}.
+					</p>
+				{/each}
+			</div>
 		{/if}
 
 		<div class="pied">
@@ -361,9 +364,11 @@
 		text-align: center;
 		text-wrap: balance;
 	}
-	.note {
-		color: var(--hs-encre-douce);
-		font-style: italic;
+	.jeunes p {
+		margin: 0;
+	}
+	.jeunes p + p {
+		margin-top: var(--hs-e2);
 	}
 	.pied {
 		margin-top: var(--hs-e7);
