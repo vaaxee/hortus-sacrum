@@ -1,6 +1,12 @@
 # Premiers vendredis et premiers samedis après la série comptée (28 déc. 2026)
 
-Conception seule : aucun code n'est modifié par ce document. Graphe consulté au commit `b3044847` (= `main` du jour).
+**Réalisé le 28 déc. 2026** (branche `claude/premiers-vendredis-samedis`), tel que conçu, avec les choix par défaut du § 7.
+Écarts : la clé `plan-dates-2026-12-28` est aussi rangée dans `sync-reglages.ts` (suivi des livraisons) ; une fois la série
+passée, `etat()` garde la série comptée et son compte (« 9 sur 9 ») sous la phase `permanente`, et la fiche de la dévotion
+la titre « Série comptée » au lieu de « Série en cours » ; `FichePratique.svelte` modifie la règle en place et garde donc
+`ensuite` (perdu seulement si l'utilisateur change de genre de règle) ; un test e2e couvre la livraison et les deux jours.
+
+Conception d'origine. Graphe consulté au commit `b3044847` (= `main` du jour).
 
 ## 1. Objet
 

@@ -1,5 +1,6 @@
 // Pratiques ajustées (décisions du 25 déc. 2026) : le salut des plaies cinq fois par jour ; les dates corrigées du plan
-// arrivent sur un appareil déjà installé, sans toucher à ce que l'utilisateur a modifié.
+// arrivent sur un appareil déjà installé, sans toucher à ce que l'utilisateur a modifié. Depuis le 28 déc. : les premiers
+// vendredis et samedis continuent après la série comptée.
 import { expect, test, type Page } from '@playwright/test';
 
 test('salut des plaies : cinq récitations, comptées une à une', async ({ page }) => {
@@ -41,7 +42,11 @@ const remettreAnciennesDates = (page: Page, modifiee: boolean) =>
 		const joseph = await lire('plan:neuvaine-a-s-joseph');
 		joseph.regle = { genre: 'avant_fete', nombre: 9, jourSemaine: null, mois: 3, jour: 19 };
 		table.put(joseph);
-		t.objectStore('meta').delete('plan-dates-2026-12-25');
+		// premiers vendredis : la règle d'avant le 28 déc., sans les mois qui suivent la série comptée
+		const vendredi = await lire('plan:2026:premier-vendredi-du-mois');
+		vendredi.regle = { genre: 'mensuel', rang: 1, jourSemaine: 5, nombre: 9, debut: '2026-12-04' };
+		table.put(vendredi);
+		t.objectStore('meta').delete('plan-dates-2026-12-28');
 		await new Promise((ok) => (t.oncomplete = ok));
 		db.close();
 	}, modifiee);
@@ -55,10 +60,25 @@ for (const modifiee of [false, true])
 		// rangées sous « Plus tard », replié : le texte se lit sans l'ouvrir
 		const merci = page.locator(`main a[href="/devotions/${encodeURIComponent('plan:2026:sept-samedis-de-n-d-de-la-merci')}"]`);
 		await expect(merci).toContainText('à partir du 7 août 2027');
+		const vendredi = page.locator(`main a[href="/devotions/${encodeURIComponent('plan:2026:premier-vendredi-du-mois')}"]`);
+		await expect(vendredi).toContainText('puis chaque mois jusqu’en novembre 2027');
 		await remettreAnciennesDates(page, modifiee);
 		await page.reload();
+		await expect(vendredi).toContainText('9 mois de suite à partir de décembre 2026, puis chaque mois jusqu’en novembre 2027');
 		await expect(page.locator(`main a[href="/devotions/${encodeURIComponent('plan:neuvaine-a-s-joseph')}"]`)).toContainText(
 			'les années paires'
 		);
 		await expect(merci).toContainText(modifiee ? 'à partir du 31 juillet 2027' : 'à partir du 7 août 2027');
 	});
+
+test('premiers vendredis et samedis : encore là après la série comptée (28 déc. 2026)', async ({ page }) => {
+	await page.clock.setFixedTime(new Date('2026-12-28T09:00:00'));
+	// 3 septembre 2027 : dixième premier vendredi du plan, sans compteur
+	await page.goto('/?date=2027-09-03');
+	const ligne = page.locator('[id="ligne-plan:2026:premier-vendredi-du-mois"]');
+	await expect(ligne).toContainText('Neuf premiers vendredis du mois');
+	await expect(ligne).not.toContainText('/9');
+	// 1er mai 2027 : sixième premier samedi, noté sous le Chapelet
+	await page.goto('/?date=2027-05-01');
+	await expect(page.locator('[id="ligne-prog:chapelet"]')).toContainText('Cinq premiers samedis du mois');
+});

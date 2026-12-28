@@ -1426,3 +1426,51 @@ describe('prière propre du saint du jour et rotation du mardi', () => {
 			}
 		});
 });
+
+describe('premiers vendredis et samedis : chaque mois du plan, après la série comptée aussi (28 déc. 2026)', () => {
+	for (const an of ['2026-2027', '2027-2028']) {
+		const cal = an === '2026-2027' ? CALENDRIER : calendrierDe(an);
+		const plan = an === '2026-2027' ? PLAN : planDe(cal);
+		const jours = (cle: string) => cal.filter((j) => j.devotions.some((d) => d.cle === cle));
+		const jr = (j: (typeof cal)[number]) => journee(PROGRAMME, { jour: j, pratiques: plan, corps });
+		it(`${an} : chaque premier vendredi dit la prière du livret, une seule fois`, () => {
+			const id = `plan:${an.slice(0, 4)}:premier-vendredi-du-mois`;
+			const vus = jours('vendredi1');
+			expect(vus.length).toBeGreaterThanOrEqual(12);
+			vus.forEach((j, i) => {
+				const r = jr(j);
+				const lignes = r.lignes.filter((l) => l.id === id);
+				const mentions = r.lignes.flatMap((l) => l.annotations).filter((a) => a.source === id);
+				expect(lignes.length + mentions.length, j.date).toBe(1);
+				const dits = r.lignes.flatMap((l) => l.sections.map((s) => s.texte));
+				expect(
+					dits.filter((t) => t === 'jardin:premiers-vendredis-du-mois'),
+					j.date
+				).toHaveLength(1);
+				const titre = lignes[0]?.titre ?? mentions[0].texte;
+				expect(titre, j.date).toBe(`Neuf premiers vendredis du mois${i < 9 ? ` — ${i + 1}/9` : ''}`);
+				expect(
+					r.lignes.filter((l) => l.id.startsWith('plan:') && l.id.includes('premier-vendredi')),
+					j.date
+				).toHaveLength(lignes.length);
+			});
+		});
+		it(`${an} : chaque premier samedi est noté sous le Chapelet, une seule fois, sans ligne de plus`, () => {
+			const id = `plan:${an.slice(0, 4)}:premier-samedi-du-mois`;
+			const vus = jours('samedi1');
+			expect(vus.length).toBeGreaterThanOrEqual(12);
+			vus.forEach((j, i) => {
+				const r = jr(j);
+				const mentions = r.lignes.flatMap((l) => l.annotations.map((a) => ({ ...a, hote: l.id }))).filter((a) => a.source === id);
+				expect(mentions, j.date).toHaveLength(1);
+				expect(mentions[0].hote, j.date).toBe('prog:chapelet');
+				expect(mentions[0].texte.startsWith(`Cinq premiers samedis du mois${i < 5 ? ` — ${i + 1}/5` : ''}`), j.date).toBe(true);
+				if (i >= 5) expect(mentions[0].texte, j.date).not.toMatch(/\d\/5/);
+				expect(
+					r.lignes.filter((l) => l.id.includes('premier-samedi')),
+					j.date
+				).toEqual([]);
+			});
+		});
+	}
+});

@@ -135,3 +135,56 @@ describe('neuvaine dite une année sur deux', () => {
 		}
 	});
 });
+
+describe('série mensuelle suivie de mois sans compteur (« ensuite », 28 déc. 2026)', () => {
+	const r: Regle = { genre: 'mensuel', rang: 1, jourSemaine: 5, nombre: 9, debut: '2026-12-04', ensuite: 3 };
+	const NEUF = [
+		'2026-12-04',
+		'2027-01-01',
+		'2027-02-05',
+		'2027-03-05',
+		'2027-04-02',
+		'2027-05-07',
+		'2027-06-04',
+		'2027-07-02',
+		'2027-08-06'
+	];
+	it('neuf mois comptés, puis trois sans compteur, et rien après', () => {
+		const o = occurrences(r, '2026-01-01', '2029-12-31');
+		expect(o.map((x) => x.date)).toEqual([...NEUF, '2027-09-03', '2027-10-01', '2027-11-05']);
+		expect(o.map((x) => x.rang)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 0, 0]);
+		expect(o.map((x) => x.total)).toEqual([9, 9, 9, 9, 9, 9, 9, 9, 9, 0, 0, 0]);
+	});
+	it('sans « ensuite » (ou nul) : la série seule, comme avant', () => {
+		const { ensuite: _, ...sans } = r as Regle & { ensuite?: number };
+		void _;
+		expect(dates(sans as Regle, '2026-01-01', '2029-12-31')).toEqual(NEUF);
+		expect(dates({ ...r, ensuite: 0 } as Regle, '2026-01-01', '2029-12-31')).toEqual(NEUF);
+	});
+	it('après la série achevée : neuf sur neuf, aucun jour manqué, pratique permanente jusqu’au dernier mois', () => {
+		const e = etat(pratique(r), '2027-09-10', new Set(NEUF));
+		expect(e.faites).toBe(9);
+		expect(e.serie).toHaveLength(9);
+		expect(e.manquees).toEqual([]);
+		expect(e.phase).toBe('permanente');
+		expect(e.prochaine?.date).toBe('2027-10-01');
+		expect(etat(pratique(r), '2027-12-01', new Set(NEUF)).phase).toBe('terminee');
+	});
+	it('les mois sans compteur ne sont jamais des jours manqués', () => {
+		const e = etat(pratique(r), '2027-09-10', new Set(['2026-12-04']));
+		expect(e.manquees.every((o) => o.total === 9)).toBe(true);
+		expect(e.manquees.map((o) => o.date)).not.toContain('2027-09-03');
+		// pendant la série : comme avant
+		const enCours = etat(pratique(r), '2027-03-10', new Set(['2026-12-04', '2027-01-01']));
+		expect([enCours.phase, enCours.faites, enCours.serie.length]).toEqual(['en_cours', 2, 9]);
+		expect(enCours.manquees.map((o) => o.date)).toEqual(['2027-02-05', '2027-03-05']);
+	});
+	it('dite en clair, avec la suite', () => {
+		expect(regleEnClair(r)).toBe(
+			'le premier vendredi de chaque mois, 9 mois de suite à partir de décembre 2026, puis chaque mois jusqu’en novembre 2027'
+		);
+	});
+	it('recommencée : la suite sans compteur est gardée', () => {
+		expect(recommencer(r, '2027-02-10')).toEqual({ ...r, debut: '2027-02-10' });
+	});
+});
