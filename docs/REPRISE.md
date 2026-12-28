@@ -458,6 +458,10 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     jour, plein écran au toucher.
     **Arche à la couleur du jour, remplie par l'œuvre, cartes de communion dessous : fait (24 déc., branche `claude/arche-du-jour`)** :
     `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`. Animations : à venir, dans un second temps.
+    **Le rang se voit : fait (28 déc., branche `claude/solennite-fioritures`)** : une seule mesure, `solennite(jour)`
+    (`calendrier.ts`, propriété calendaire lue dans le rang, la couleur et le temporal), et des ornements gradués dans les deux
+    directions ; Triduum à l'arche nue, blanc ordinaire sans second filet : `docs/conception/SOLENNITE_2026-12-28.md`. L'habit propre
+    des dix-huit grandes fêtes attend l'accord de l'utilisateur sur les maquettes (branche `claude/habits-de-fete`, non fusionnée).
     **Ouverture du jour : faite (25 déc., branche `claude/anim-ouverture`)** : à la première ouverture du jour (`jour-leve` dans
     `localStorage`), l'écran d'accueil se lève en 1,6 s (trait à la couleur liturgique, lumière dans l'arche, puis la fête et
     l'introït) ; un toucher l'achève, « Entrer au jardin » répond dès le début, et les jours de noir n'ont pas de lumière. L'accueil

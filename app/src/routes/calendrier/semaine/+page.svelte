@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { iso, jourDu, RANG, teinte, type Jour } from '#lib/calendrier.ts';
+	import { classe, iso, jourDu, RANG, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -42,7 +42,6 @@
 		const x = new Date(d + 'T12:00:00');
 		return $fetes.filter((f) => !f.supprimeLe && f.mois === x.getMonth() + 1 && f.jour === x.getDate());
 	};
-	const GRANDS = ['1re cl.', '2e cl.', 'dim. 1re cl.', 'dim. 2e cl.', 'dim.'];
 	const titreSemaine = $derived.by(() => {
 		const f = (s: string, mois = true) =>
 			new Date(s + 'T12:00:00').toLocaleDateString('fr-FR', mois ? { day: 'numeric', month: 'long' } : { day: 'numeric' });
@@ -89,12 +88,7 @@
 					</td>
 					<td class="o">
 						{#if j}
-							<a
-								href="/?date={d}"
-								class="office"
-								class:fete={voir.fetes && (j.est_fete_sanctorale || GRANDS.includes(j.rang)) && GRANDS.slice(0, 2).includes(j.rang)}
-								>{j.office}</a
-							>
+							<a href="/?date={d}" class="office" class:fete={voir.fetes && classe(j.rang) > 0}>{j.office}</a>
 							<span class="r pc">{RANG[j.rang] ?? j.rang}</span>
 							{#if voir.fetes && j.commemoraisons.length}<span class="ligne">Comm. {j.commemoraisons.join(' ; ')}</span>{/if}
 							{#if voir.jeunes && j.jeune_abstinence}<span class="ligne jeune">{j.jeune_abstinence.libelle}</span>{/if}
