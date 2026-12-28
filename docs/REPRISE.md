@@ -110,7 +110,9 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - Rappels push : Supabase `jlbcpkmysmdehjocqzmb`, `supabase/functions/*`, sans compte (identifiant d'appareil).
 - **Rappels fiables** (26 déc., branche `claude/rappels-fiables`, SPEC § 7) : `suivreRappels` (`rappels.ts`), appelé par
   `+layout.svelte`, vérifie, réabonne et prépare 30 jours ; état dans `meta` « rappels-etat » (ni synchronisé ni exporté) ; avis et
-  proposition dans `AvisRappels.svelte`, sur Aujourd'hui seulement ; `pushsubscriptionchange` dans `rappels-sw.ts` ; textes dans
+  proposition dans `AvisRappels.svelte`, sur Aujourd'hui seulement (elle paraît **puis** s'écrit dans `meta` « rappels-propose » :
+  `rappels.spec.ts` attend cette écriture avant de recharger, depuis le 28 déc. ; l'écrire avant d'afficher reste à faire) ;
+  `pushsubscriptionchange` dans `rappels-sw.ts` ; textes dans
   `rappels-textes.ts` ; compte du soir partagé avec Aujourd'hui (`programme/compte.ts`). Côté serveur, **à déployer dans cet ordre** :
   1. migration `20261226180000_rappels_fiables.sql` ; 2. fonction `rappels-appareil` ; 3. fonction `envoyer-rappels` (deux fichiers :
   `index.ts` et `regles.ts`) ; toutes deux sans vérification JWT, comme avant. Avant ce déploiement, l'app neuve marche avec les

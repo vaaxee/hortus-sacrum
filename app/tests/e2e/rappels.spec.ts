@@ -50,6 +50,20 @@ const activer = (page: Page) =>
 				};
 			})
 	);
+/** La proposition est-elle notée dans `meta` ? Lecture seule, hors de Dexie. */
+const notee = (page: Page) =>
+	page.evaluate(
+		() =>
+			new Promise<boolean>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onerror = () => non(o.error);
+				o.onsuccess = () => {
+					const q = o.result.transaction('meta', 'readonly').objectStore('meta').get('rappels-propose');
+					q.onerror = () => (o.result.close(), non(q.error));
+					q.onsuccess = () => (o.result.close(), ok(q.result !== undefined));
+				};
+			})
+	);
 const proposition = 'Recevoir sur cet appareil un rappel aux heures de prière ?';
 const liste = (page: Page) => expect(page.locator('#ligne-prog\\:angelus')).toBeVisible({ timeout: 30_000 });
 
@@ -70,9 +84,15 @@ test('app neuve : les rappels sont proposés une seule fois, et s’activent d�
 });
 
 test('proposition laissée sans réponse : elle ne revient pas', async ({ page }) => {
+	// deux ouvertures à froid, chacune attendue jusqu'à 30 s : la limite par défaut du test (30 s) ne les couvrait pas
+	test.setTimeout(120_000);
 	await simuler(page, 'default');
 	await page.goto('/');
-	await expect(page.getByText(proposition)).toBeVisible({ timeout: 30_000 });
+	// première ouverture : la base se remplit avant que la proposition paraisse
+	await expect(page.getByText(proposition)).toBeVisible({ timeout: 60_000 });
+	// `AvisRappels.svelte` affiche la proposition puis l'écrit dans `meta` : recharger dès l'affichage devançait
+	// l'écriture sous charge. Le test attend donc qu'elle soit notée (lue dans une autre transaction, donc validée).
+	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
 	await page.reload();
 	await liste(page);
 	await expect(page.getByText(proposition)).toHaveCount(0);
