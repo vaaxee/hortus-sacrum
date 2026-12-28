@@ -5,17 +5,47 @@
  */
 import { valable } from './reprise.ts';
 
+/** La forme d'un chapelet : des groupes d'un gros grain et de petits grains, puis, pour certains, quelques gros grains. */
+export interface Forme {
+	/** Clé de la place gardée sur l'appareil. */
+	cle: string;
+	groupes: number;
+	/** Je vous salue de chaque groupe. */
+	petits: number;
+	/** Un pas de plus à la fin de chaque groupe, sans grain : le Gloire soit au Père et ce que la page met après la dizaine. */
+	gloria: boolean;
+	/** Gros grains dits après les groupes (un Notre Père chacun). */
+	queue: number;
+}
 /** Une dizaine : le Notre Père, dix Je vous salue, puis le Gloire soit au Père et ce que la page met à la fin. */
-const PAR_DIZAINE = 12;
-export const PAS = 5 * PAR_DIZAINE;
+export const ROSAIRE: Forme = { cle: 'chapelet-grains', groupes: 5, petits: 10, gloria: true, queue: 0 };
+/**
+ * Le chapelet des saints Anges : « neuf dizaines composées d'un gros grain et de trois petits ; il se termine par quatre
+ * autres grains » (Beringer 1925, t. I, n° 913).
+ */
+export const ANGELIQUE: Forme = { cle: 'chapelet-grains:angelique', groupes: 9, petits: 3, gloria: false, queue: 4 };
 
-export type Pas = { dizaine: number; genre: 'pater' | 'ave' | 'gloria'; /** Rang du Je vous salue, de 1 à 10. */ rang: number };
+const parGroupe = (f: Forme) => 1 + f.petits + (f.gloria ? 1 : 0);
+export const pasDeLaForme = (f: Forme) => f.groupes * parGroupe(f) + f.queue;
+export const PAS = pasDeLaForme(ROSAIRE);
 
-/** Ce qui se dit au pas `n` (0 : le premier Notre Père) ; null quand les cinq dizaines sont dites. */
-export function pasDe(n: number): Pas | null {
-	if (n < 0 || n >= PAS) return null;
-	const r = n % PAR_DIZAINE;
-	return { dizaine: Math.floor(n / PAR_DIZAINE), genre: r === 0 ? 'pater' : r <= 10 ? 'ave' : 'gloria', rang: r <= 10 ? r : 0 };
+export type Pas = {
+	/** Rang du groupe ; pour les gros grains de la fin, le nombre de groupes. */
+	dizaine: number;
+	genre: 'pater' | 'ave' | 'gloria';
+	/** Rang du Je vous salue dans le groupe, ou du Notre Père parmi ceux de la fin ; à partir de 1. */
+	rang: number;
+	/** Un des gros grains de la fin. */
+	queue?: true;
+};
+
+/** Ce qui se dit au pas `n` (0 : le premier Notre Père) ; null quand tout est dit. */
+export function pasDe(n: number, f: Forme = ROSAIRE): Pas | null {
+	if (n < 0 || n >= pasDeLaForme(f)) return null;
+	const g = parGroupe(f);
+	if (n >= f.groupes * g) return { dizaine: f.groupes, genre: 'pater', rang: n - f.groupes * g + 1, queue: true };
+	const r = n % g;
+	return { dizaine: Math.floor(n / g), genre: r === 0 ? 'pater' : r <= f.petits ? 'ave' : 'gloria', rang: r <= f.petits ? r : 0 };
 }
 
 export interface Mystere {
@@ -40,7 +70,20 @@ export function fruitDe(corps: string): { fruit: string; priere: string } | null
 	return m && { fruit: m[1], priere: m[2] };
 }
 
-// ---- le dessin : cinquante-cinq grains sur une boucle, à partir du bas, dans le sens des aiguilles d'une montre
+/** Une salutation de la couronne angélique : la ligne qui dit quoi réciter, puis la salutation, telles qu'imprimées. */
+export interface Salutation {
+	titre: string;
+	texte: string;
+}
+/** Les salutations d'un texte : chaque partie « ### 1. … » avec ce qui la suit, jusqu'à la suivante. */
+export function salutationsDe(corps: string): Salutation[] {
+	return corps.split(/^(?=### \d+\. )/m).flatMap((b) => {
+		const m = /^### (\d+\. [^\n]+)\n+([\s\S]+)$/.exec(b.trim());
+		return m ? [{ titre: m[1].trim(), texte: m[2].trim() }] : [];
+	});
+}
+
+// ---- le dessin : les grains sur une boucle, à partir du bas, dans le sens des aiguilles d'une montre
 
 export interface Grain {
 	x: number;
@@ -79,7 +122,10 @@ const COURBES: [P, P, P, P][] = [
 	]
 ];
 
-function boucle(): { grains: Grain[]; part: number[] } {
+function boucle(f: Forme): { grains: Grain[]; part: number[] } {
+	const g = parGroupe(f);
+	const enGroupes = f.groupes * (1 + f.petits);
+	const nPas = pasDeLaForme(f);
 	const points: P[] = COURBES.flatMap(([a, b, c, d]) =>
 		Array.from({ length: 200 }, (_, i): P => {
 			const t = i / 200;
@@ -94,7 +140,8 @@ function boucle(): { grains: Grain[]; part: number[] } {
 		cumul.push(cumul[i - 1] + Math.hypot(points[i][0] - points[i - 1][0], points[i][1] - points[i - 1][1]));
 	const longueur = cumul[cumul.length - 1];
 	// un gros grain tient la place de deux ; un vide au bas, sous la croix
-	const poids = Array.from({ length: 55 }, (_, i) => (i % 11 ? 1 : 2));
+	const gros = (i: number) => i >= enGroupes || i % (1 + f.petits) === 0;
+	const poids = Array.from({ length: enGroupes + f.queue }, (_, i) => (gros(i) ? 2 : 1));
 	const total = poids.reduce((a, b) => a + b, 0) + 2;
 	const grains: Grain[] = [];
 	const part: number[] = [];
@@ -108,18 +155,25 @@ function boucle(): { grains: Grain[]; part: number[] } {
 		const [[x0, y0], [x1, y1]] = [points[k - 1], points[k]];
 		const t = (s - cumul[k - 1]) / (cumul[k] - cumul[k - 1]);
 		const arrondi = (v: number) => Math.round(v * 10) / 10;
-		const pas = Math.floor(i / 11) * PAR_DIZAINE + (i % 11);
-		grains.push({ x: arrondi(x0 + t * (x1 - x0)), y: arrondi(y0 + t * (y1 - y0)), gros: i % 11 === 0, pas });
+		const pas = i >= enGroupes ? f.groupes * g + (i - enGroupes) : Math.floor(i / (1 + f.petits)) * g + (i % (1 + f.petits));
+		grains.push({ x: arrondi(x0 + t * (x1 - x0)), y: arrondi(y0 + t * (y1 - y0)), gros: gros(i), pas });
 		part[pas] = s / longueur;
 		// au Gloire soit au Père, on est entre la dizaine dite et le gros grain suivant
-		if (i % 11 === 10) part[pas + 1] = (place + p + 0.4) / total;
+		if (f.gloria && i < enGroupes && i % (1 + f.petits) === f.petits) part[pas + 1] = (place + p + 0.4) / total;
 		place += p;
 	});
-	part[PAS] = 1;
+	part[nPas] = 1;
 	return { grains, part };
 }
+const DESSINS = new Map<Forme, ReturnType<typeof boucle>>();
+/** Les grains d'une forme et, pour chaque pas `n`, la part de la boucle parcourue, de 0 à 1. */
+export function dessinDe(f: Forme): { grains: Grain[]; part: number[] } {
+	let d = DESSINS.get(f);
+	if (!d) DESSINS.set(f, (d = boucle(f)));
+	return d;
+}
 /** `PARTS[n]` : part de la boucle parcourue au pas `n`, de 0 à 1. */
-export const { grains: GRAINS, part: PARTS } = boucle();
+export const { grains: GRAINS, part: PARTS } = dessinDe(ROSAIRE);
 
 // ---- la place gardée
 
@@ -130,20 +184,19 @@ interface Garde {
 	n: number;
 	vuLe: number;
 }
-const CLE = 'chapelet-grains';
 
-export function grainDit(date: string, mysteres: string, maintenant = new Date()): number {
+export function grainDit(date: string, mysteres: string, maintenant = new Date(), f: Forme = ROSAIRE): number {
 	try {
-		const g = JSON.parse(localStorage.getItem(CLE) ?? 'null') as Garde | null;
-		return g && g.date === date && g.mysteres === mysteres && valable(g, maintenant) ? Math.min(PAS, Math.max(0, g.n)) : 0;
+		const g = JSON.parse(localStorage.getItem(f.cle) ?? 'null') as Garde | null;
+		return g && g.date === date && g.mysteres === mysteres && valable(g, maintenant) ? Math.min(pasDeLaForme(f), Math.max(0, g.n)) : 0;
 	} catch {
 		return 0;
 	}
 }
-export function garderGrain(date: string, mysteres: string, n: number, maintenant = new Date()): void {
+export function garderGrain(date: string, mysteres: string, n: number, maintenant = new Date(), f: Forme = ROSAIRE): void {
 	try {
-		if (n > 0) localStorage.setItem(CLE, JSON.stringify({ date, mysteres, n, vuLe: maintenant.getTime() } satisfies Garde));
-		else localStorage.removeItem(CLE);
+		if (n > 0) localStorage.setItem(f.cle, JSON.stringify({ date, mysteres, n, vuLe: maintenant.getTime() } satisfies Garde));
+		else localStorage.removeItem(f.cle);
 	} catch {
 		/* stockage indisponible : le compte ne se garde pas */
 	}

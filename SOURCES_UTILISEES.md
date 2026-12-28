@@ -466,6 +466,14 @@ Relus sur l'image de la page (archive.org, `/download/<id>/page/n<N>.jpg`) pour 
 | *Flos Carmeli*, **français** mis en regard du latin dans la même pièce, **d'une autre source** : « Fleur du Carmel, Vigne fleurie, Splendeur du Ciel, Vierge féconde, Unique, Douce Mère, mais qui ne connut pas d'homme, aux Carmes accorde tes faveurs, Etoile de la mer. » Prière courante prise sur le site, par décision de l'utilisateur du 27 déc. 2026 ; aucun français ancien imprimé comme prière n'a été trouvé (voir `A_FOURNIR.md`) ; aucune indulgence | La Porte Latine (FSSPX, district de France), « Apparition de Notre Dame du Mont Carmel à saint Simon Stock, en Angleterre, le 16 juillet 1251 », page parue le 21 août 2016, qui cite les « Fioretti de Notre Dame du Mont-Carmel », lue le 27 déc. 2026 | — | https://laportelatine.org/spiritualite/apparitions/apparition-de-notre-dame-du-mont-carmel-a-saint-simon-stock-en-angleterre-le-16-juillet-1251 |
 | Scapulaire brun, confrérie et privilège du samedi ; scapulaire de saint Michel (archiconfrérie de Rome) : explications de « Vos réponses », aucune prière reprise | Beringer 1925, t. II, n° 239 et n° 264 | 187-192 ; 251-252 | archive.org `lesindulgences0002beri` |
 
+## Chapelet de saint Michel (28 déc. 2026, lus sur l'image du scan)
+
+| Texte | Édition | Page | Provenance |
+|---|---|---|---|
+| Chapelet angélique, ou couronne de saint Michel et des chœurs célestes : verset, neuf salutations, quatre *Pater*, antienne, verset et prière (`beringer:chapelet-angelique`) ; indulgences de Pie IX (8 août 1851) recopiées, **non comptées** (absentes de l'Enchiridion de 1952) | Beringer, *Les Indulgences*, trad. Mazoyer, 4e éd. fr., Paris, Lethielleux, 1925, t. I, n° 913 | 478-479 | archive.org `lesindulgences0001beri` (pages n493-n494) |
+| Origine de la couronne angélique et promesses de saint Michel à Antonia d'Astonac (1751), révélation privée : notice (`moissaintmichel1893:origine-couronne-angelique`) | *Le Précieux Sang et les saints Anges, ou Nouveau mois de saint Michel archange et des saints Anges*, 4e éd., Saint-Hyacinthe, Monastère du Précieux-Sang, [1893] ; approbation de Mgr L.-Z. Moreau, 29 sept. 1893 | 40-41 | archive.org `cihm_52301` (images 43-44 du PDF ; marge rognée d'une ou deux lettres, lecture sûre) |
+| Neuvaine ou neuf jours de prières à saint Michel, en tout temps : consultée pour la règle, **non comptée** | *Enchiridion indulgentiarum*, 1952, n° 445 | — | archive.org `enchiridion_indulgentiarum_1952` (texte OCR) |
+
 ## Illustrations anciennes (24 déc. 2026)
 
 307 tableaux et enluminures en couleur, du domaine public (`app/static/illustrations/`, et en plus grand `app/static/oeuvres/`) : images diffusées par le Cleveland Museum of

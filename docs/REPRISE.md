@@ -332,6 +332,27 @@ fin du chapelet, celles de la sainte Vierge à la fin de la petite couronne ; un
 - Durées : chapelet 24 min (20, et 4 de litanies en moyenne), petite couronne 16 min. Le quart d'heure de plus par jour est accepté
   (décision du 26 déc.). Pas d'images entre les dizaines ici : les pages aérées, autre branche, s'en chargent.
 
+## Chapelet de saint Michel chaque jour, chapelet des Morts retiré (28 déc., branche `claude/chapelet-saint-michel`)
+
+Décisions de l'utilisateur : retirer le chapelet pour les morts ; ajouter le chapelet de saint Michel.
+
+- **Texte** : `beringer:chapelet-angelique` (Beringer 1925, t. I, n° 913, p. 478-479, relu sur l'image). Le texte du livret
+  (`jardin:chapelet-de-saint-michel-archange`, « Raccolta, 1910 » : édition anglaise, ce français ne vient d'aucune édition
+  ancienne identifiée) reste dans la bibliothèque, plus au programme. Notice repliée des promesses, révélation privée :
+  `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41).
+- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, ordre 55 (après les autres couronnes : place
+  provisoire, **la répartition des quatre chapelets dans la journée reste à décider**). Retirée de `prog:devotion-mardi` ; la
+  neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
+  Morts retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis* reste, sous son titre.
+- **Indulgences** : celles de Pie IX (8 août 1851) sont absentes de l'Enchiridion de 1952 : `sans_compte`. Le n° 445 (quelques
+  prières à saint Michel neuf jours de suite, en tout temps : 5 ans par jour, plénière à la fin) est signalé, non compté.
+- **Grain à grain** : le même composant (`ChapeletGrains.svelte`) reçoit une `Forme` (`chapelet.ts` : `ROSAIRE`, `ANGELIQUE` =
+  neuf fois un gros grain et trois petits, puis quatre gros grains) ; chaque forme garde son propre compte.
+- « Vos réponses » : la ligne peut être gardée avec l'essentiel (`CHOISIES`).
+- **Formule commune** : le verset « O Dieu, venez à mon aide. Hâtez-vous, Seigneur, de me secourir. » (*Deus, in adiutorium*),
+  qui ouvre aussi les couronnes des Sept-Douleurs, entre dans `programme.json › formules` : il ne compte pas comme doublon.
+- Durée de la journée de semaine : environ 2 h 23 (borne de `bilan.test.ts` portée à 2 h 30).
+
 ## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
 
 Demande de l'utilisateur : prendre en français l'oraison de la messe du saint et la fondre dans la prière de sainte

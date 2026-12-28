@@ -1124,6 +1124,28 @@
       }
     },
     {
+      "id": "prog:couronne-angelique",
+      "titre": "Chapelet de saint Michel (couronne angélique)",
+      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "honorer chaque jour saint Michel et les neuf chœurs des anges : neuf salutations (un Pater et trois Ave chacune), puis quatre Pater",
+        "pourquoi": [
+          {"texte": "Chaque jour, en l’honneur de saint Michel et des neuf chœurs des anges.", "source": "Révélation privée : Le Précieux Sang et les saints Anges, ou Nouveau mois de saint Michel, Saint-Hyacinthe, 1893, p. 40-41 ; texte de la couronne : Beringer, Les Indulgences, 1925, t. I, n° 913, p. 478-479 ; chaque jour : choix de l’app"}
+        ]},
+      "revision": 1,
+      "duree": 16,
+      "source": "Décision de l'utilisateur du 28 déc. 2026 : le chapelet de saint Michel chaque jour, sur sa propre ligne, au rang ordinaire ; sa place dans la journée reste à décider (posée après les autres couronnes en attendant) ; texte de Beringer 1925, t. I, n° 913, relu sur l'image, à la place de celui du livret (dont le français ne vient d'aucune édition ancienne identifiée) ; notice des promesses (1893) repliée ; indulgences de Pie IX absentes de l'Enchiridion de 1952 : non comptées ; durée : textes 2 min 30, treize Pater et vingt-sept Ave 13 min 30",
+      "page": {
+        "moment": "journee",
+        "ordre": 55,
+        "sections": [
+          {"notice": "moissaintmichel1893:origine-couronne-angelique", "titre": "D’où vient la couronne angélique"},
+          {"texte": "beringer:chapelet-angelique", "extrait": {"a": "### 1. Un *Pater*"}},
+          {"texte": "beringer:chapelet-angelique", "extrait": {"de": "### 1. Un *Pater*", "a": "[r]On récite ensuite quatre"}, "suite": true},
+          {"texte": "beringer:chapelet-angelique", "extrait": {"de": "[r]On récite ensuite quatre", "a": "*Antienne.*"}, "suite": true},
+          {"texte": "beringer:chapelet-angelique", "extrait": {"de": "*Antienne.*"}, "suite": true}
+        ]
+      }
+    },
+    {
       "id": "prog:brigitte",
       "titre": "Quinze oraisons de sainte Brigitte",
       "motif": {"fins": ["reparation", "action-de-graces"], "objets": ["passion"], "note": "méditation quotidienne de la Passion ; tient lieu de tâche de méditation (SPEC § 11.2)",
@@ -1218,21 +1240,17 @@
           {"texte": "Le lundi est donné aux âmes du purgatoire.", "source": "Livret Le Jardin de l’âme, p. 5"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 5,
+      "revision": 6,
       "quand": {
         "jours_semaine": [1]
       },
-      "source": "Audit des dévotions, § 2.3 ; arbitrage du 19 nov. : chapelet des Morts gardé le lundi (indulgences des associés non comptées) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
+      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet ; décision de l'utilisateur du 28 déc. 2026 : le chapelet des Morts est retiré du programme (le texte reste dans Prières) ; le De profundis, qui se disait sur ses gros grains, reste sous son propre titre en attendant sa décision",
       "page": {
         "moment": "journee",
         "ordre": 70,
         "sections": [
           {
-            "texte": "beringer:chapelet-des-morts"
-          },
-          {
-            "texte": "paroissien:de-profundis",
-            "titre": "Sur les gros grains"
+            "texte": "paroissien:de-profundis"
           },
           {
             "texte": {
@@ -1267,18 +1285,15 @@
           {"texte": "Le mardi est donné aux saints Anges et à la sainte Face.", "source": "Livret Le Jardin de l’âme, p. 19, 28, 40 et 49"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 8,
+      "revision": 9,
       "quand": {
         "jours_semaine": [2]
       },
-      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
+      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet ; décision de l'utilisateur du 28 déc. 2026 : le chapelet de saint Michel a sa propre ligne chaque jour (prog:couronne-angelique), il ne se redit pas ici",
       "page": {
         "moment": "journee",
         "ordre": 70,
         "sections": [
-          {
-            "texte": "jardin:chapelet-de-saint-michel-archange"
-          },
           {
             "texte": "jardin:a-saint-gabriel-archange"
           },
@@ -3385,13 +3400,13 @@
     },
     "neuvaine-a-s-michel": {
       "pourquoi": [
-        {"texte": "{rang} jour de la neuvaine à saint Michel, avant sa fête du 29 septembre.", "source": "Chapelet : livret Le Jardin de l’âme, p. 28 ; la neuvaine : programme de l’app"}
+        {"texte": "{rang} jour de la neuvaine à saint Michel, avant sa fête du 29 septembre.", "source": "Chapelet : Beringer, Les Indulgences, 1925, t. I, n° 913 ; la neuvaine : programme de l’app"}
       ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
         {
-          "texte": "jardin:chapelet-de-saint-michel-archange"
+          "texte": "beringer:chapelet-angelique"
         }
       ]
     },
@@ -3547,7 +3562,8 @@
   },
   "formules": [
     "Au nom du Père, et du Fils, et du Saint-Esprit. Ainsi soit-il.",
-    "Gloire au Père, au Fils et au Saint-Esprit, maintenant et toujours, comme dans le commencement et dans les siècles des siècles. Ainsi soit-il."
+    "Gloire au Père, au Fils et au Saint-Esprit, maintenant et toujours, comme dans le commencement et dans les siècles des siècles. Ainsi soit-il.",
+    "O Dieu, venez à mon aide. Hâtez-vous, Seigneur, de me secourir."
   ],
   "repetitions": [
     {
