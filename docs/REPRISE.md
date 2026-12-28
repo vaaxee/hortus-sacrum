@@ -465,6 +465,9 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     **Un dessin propre au grec : fait (25 déc., branche `claude/dessin-grec`)** : parti C, « le manuscrit ». Tapis de fleurs à la couleur
     du jour, portique en Π en tête des pages, case en losange, Caudex pour les titres. Tout est dans `grecque.css` ; la direction latine ne
     change pas : `docs/conception/DESSIN_GREC_2026-12-25.md`.
+    **Trois défauts du grec corrigés (28 déc., branche `claude/bugs-grec`)** : titre du portique qui ne se coupe plus dans un mot
+    (flèches de la semaine sous le titre), italique des titres dans la police du texte, décor du portique à 8 px du bord. Restent au
+    choix de l'utilisateur : le « a » en alpha de Caudex, le portique autour d'une image, les motifs latins gardés en grec.
     **Les bréviaires, une œuvre par heure : fait (26 déc., branche `claude/breviaires-illustres`)** : les Heures de la Vierge à l'Officium
     parvum, la Passion au Petit bréviaire du Sacré-Cœur, la fête ou le temps au Bréviaire romain, au téléphone comme au bureau ; 16 feuillets
     et miniatures de plus. Un office inséré dans une pratique garde l'œuvre de sa page : `docs/conception/ILLUSTRATIONS_2026-12-24.md` › Bréviaires.

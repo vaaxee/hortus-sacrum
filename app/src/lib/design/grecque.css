@@ -5,7 +5,7 @@
  * Les motifs (grec/*.svg) sont deux fois dessinés : « clair » (pétales francs, sur fond clair), « foncé » (pétales pâles).
  */
 :root[data-da='grecque'] {
-	/* Caudex pour les titres ; son italique est celle de Cormorant (polices.css) */
+	/* Caudex pour les titres ; elle n'a pas d'italique : c'est celle du texte, EB Garamond (polices.css) */
 	--hs-titre: 'Titre grec', 'EB Garamond', 'Croix', serif;
 	--hs-accent: var(--hs-titre);
 	--hs-chasse-capitales: 0.02em;
@@ -170,8 +170,10 @@
 :root[data-da='grecque'] .hs :is(.tete-page, .portique),
 :root[data-da='grecque'] .pyle:not(:has(.illustration)) {
 	--grec-bord: 26px;
+	/* les palmettes d'angle débordent le cadre de 19 px : on leur garde 8 px d'air avant le bord de l'écran */
+	--grec-air: 14px;
 	position: relative;
-	max-width: 34rem;
+	max-width: min(34rem, 100% - var(--grec-air));
 	margin-inline: auto;
 	border: solid transparent;
 	border-width: var(--grec-bord) var(--grec-bord) 0;
@@ -187,7 +189,7 @@
 }
 :root[data-da='grecque'] .pyle:not(:has(.illustration)) {
 	margin-block: 20px;
-	max-width: calc(26rem - 20px);
+	max-width: min(26rem - 20px, 100% - var(--grec-air));
 }
 :root[data-da='grecque'] .hs :is(.tete-page, .portique)::before,
 :root[data-da='grecque'] .pyle:not(:has(.illustration))::before {
@@ -224,7 +226,8 @@
 }
 :root[data-da='grecque'] .hs :is(.tete-page, .portique) h1 {
 	font-size: clamp(min(1.375rem, 22px), 6.2vw, var(--hs-t3));
-	overflow-wrap: anywhere;
+	/* un mot ne se coupe que s'il ne tient pas seul sur la ligne (« anywhere » le coupait dès que le titre était à l'étroit) */
+	overflow-wrap: break-word;
 }
 
 /* ---- les autres œuvres : une miniature à double trait, sans cintre ---- */
