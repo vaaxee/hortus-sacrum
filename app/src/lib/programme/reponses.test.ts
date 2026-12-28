@@ -511,8 +511,10 @@ describe('scapulaire de saint Michel : la courte prière du soir (lot 3)', () =>
 			expect(jr.pourquoi[LIGNE]?.texte, jr.date).toMatch(/scapulaire de saint Michel/);
 			expect(jr.conflits, jr.date).toEqual([]);
 			// le chapelet de saint Michel de chaque jour reste, comme pour tous : c'est un autre texte
-			if (dits(jr).includes('beringer:chapelet-angelique')) mardisAvecChapelet++;
-			expect(dits(jr).includes('beringer:chapelet-angelique'), jr.date).toBe(dits(SANS[i]).includes('beringer:chapelet-angelique'));
+			if (dits(jr).includes('jardin:chapelet-de-saint-michel-archange')) mardisAvecChapelet++;
+			expect(dits(jr).includes('jardin:chapelet-de-saint-michel-archange'), jr.date).toBe(
+				dits(SANS[i]).includes('jardin:chapelet-de-saint-michel-archange')
+			);
 			const reste = (x: Journee) => ({ lignes: x.lignes.filter((l) => l.id !== 'prog:priere-du-soir'), lectures: x.lectures });
 			expect(reste(jr), jr.date).toEqual(reste(SANS[i]));
 			expect(

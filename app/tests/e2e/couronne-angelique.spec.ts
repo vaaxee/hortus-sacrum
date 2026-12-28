@@ -1,4 +1,4 @@
-// Chapelet de saint Michel chaque jour, sur sa ligne, grain à grain ; chapelet des Morts retiré du lundi (décision du 28 déc. 2026).
+// Chapelet de saint Michel chaque matin, sur sa ligne, grain à grain ; chapelet des Morts retiré du lundi (décisions du 28 déc. 2026).
 import { expect, test, type Page } from '@playwright/test';
 
 const LIGNE = 'prog:couronne-angelique';
@@ -26,7 +26,7 @@ test('une ligne chaque jour ; la page : notice repliée, neuf salutations, quatr
 	}
 	await page.goto(pratique(LIGNE, '2026-12-29'));
 	await expect(page.locator('h1')).toHaveText('Chapelet de saint Michel (couronne angélique)', { timeout: 60_000 });
-	const notice = page.locator('details.notice', { hasText: 'D’où vient la couronne angélique' });
+	const notice = page.locator('details.notice', { hasText: 'Origine et promesses de la couronne (révélation privée)' });
 	await expect(notice).not.toHaveAttribute('open');
 	await notice.locator('summary').click();
 	await expect(notice.getByText('Antonia d’Astonac, carmélite en Portugal')).toBeVisible();
@@ -35,8 +35,10 @@ test('une ligne chaque jour ; la page : notice repliée, neuf salutations, quatr
 	await expect(page.getByText('On récite ensuite quatre Pater')).toHaveCount(1);
 	await expect(page.getByText('Très glorieux saint Michel, chef et prince des armées célestes')).toHaveCount(1);
 	await expect(page.getByText('en la présence de votre puissante et auguste Majesté')).toHaveCount(1);
-	// l'ancien texte du livret n'est pas redit
+	// la prière de Léon XIII suit, comme dans le livret ; l'ancien français du chapelet n'est plus là
+	await expect(page.getByText('Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours')).toHaveCount(1);
 	await expect(page.getByText('grand prince des milices célestes')).toHaveCount(0);
+	await expect(page.getByText('Antonia d’Astonaco')).toHaveCount(0);
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	if (process.env.CAPTURES)
 		await page.screenshot({ path: `${process.env.CAPTURES}/${info.project.name}-couronne-angelique.png`, fullPage: true });

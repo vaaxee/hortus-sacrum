@@ -332,20 +332,29 @@ fin du chapelet, celles de la sainte Vierge à la fin de la petite couronne ; un
 - Durées : chapelet 24 min (20, et 4 de litanies en moyenne), petite couronne 16 min. Le quart d'heure de plus par jour est accepté
   (décision du 26 déc.). Pas d'images entre les dizaines ici : les pages aérées, autre branche, s'en chargent.
 
-## Chapelet de saint Michel chaque jour, chapelet des Morts retiré (28 déc., branche `claude/chapelet-saint-michel`)
+## Chapelet de saint Michel chaque matin, chapelet des Morts retiré (28 déc., branche `claude/chapelet-saint-michel`)
 
-Décisions de l'utilisateur : retirer le chapelet pour les morts ; ajouter le chapelet de saint Michel.
+Demandes de l'utilisateur : retirer le chapelet pour les morts ; ajouter le chapelet de saint Michel. Ses trois décisions :
+le texte de la couronne est remplacé par Beringer 1925 ; du lundi, le chapelet des Morts seul est retiré ; la couronne se dit
+chaque jour, le matin.
 
-- **Texte** : `beringer:chapelet-angelique` (Beringer 1925, t. I, n° 913, p. 478-479, relu sur l'image). Le texte du livret
-  (`jardin:chapelet-de-saint-michel-archange`, « Raccolta, 1910 » : édition anglaise, ce français ne vient d'aucune édition
-  ancienne identifiée) reste dans la bibliothèque, plus au programme. Notice repliée des promesses, révélation privée :
-  `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41).
-- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, ordre 55 (après les autres couronnes : place
-  provisoire, **la répartition des quatre chapelets dans la journée reste à décider**). Retirée de `prog:devotion-mardi` ; la
+- **Texte** : la pièce du livret `jardin:chapelet-de-saint-michel-archange` garde son identifiant et reçoit, à la place du
+  français donné sous « Raccolta, 1910 » (édition anglaise : ce français ne venait d'aucune édition ancienne identifiée),
+  celui de Beringer 1925, t. I, n° 913, p. 478-479, relu sur l'image (`engine/livret/couronne_angelique.py`, rejouable,
+  comme `thesaurisons_livret.py`). `revision` 1 : `reviserLivret` remplace le texte, sa source et son usage sur les
+  appareils, sauf s'il a été modifié. La prière de Léon XIII qui suit le chapelet dans le livret reste. La notice
+  « Promesses » du livret, sans source, en sort : `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint
+  Michel*, Saint-Hyacinthe, 1893, p. 40-41) la remplace, en notice repliée, sous le titre « Origine et promesses de la
+  couronne (révélation privée) ». Nouveau bloc du livret : `sous-titre` (« ### », `livret.ts`).
+- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, le **matin**, ordre 25 (après la prière du
+  matin et le cordon de saint Joseph : la première promesse regarde la communion). Retirée de `prog:devotion-mardi` ; la
   neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
-  Morts retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis* reste, sous son titre.
-- **Indulgences** : celles de Pie IX (8 août 1851) sont absentes de l'Enchiridion de 1952 : `sans_compte`. Le n° 445 (quelques
-  prières à saint Michel neuf jours de suite, en tout temps : 5 ans par jour, plénière à la fin) est signalé, non compté.
+  Morts seul est retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis*, sous son titre, et la
+  prière de sainte Gertrude restent. **La répartition des autres couronnes (petite couronne, Triple Couronne, chapelet)
+  n'est pas décidée : rien n'y est changé.**
+- **Indulgences** : celles de Pie IX (8 août 1851) sont absentes de l'Enchiridion de 1952 : `sans_compte`, comme avant. Le
+  n° 445 (quelques prières à saint Michel neuf jours de suite, en tout temps : 5 ans par jour, plénière à la fin) n'est pas
+  propre à cette couronne : signalé ici, non compté.
 - **Grain à grain** : le même composant (`ChapeletGrains.svelte`) reçoit une `Forme` (`chapelet.ts` : `ROSAIRE`, `ANGELIQUE` =
   neuf fois un gros grain et trois petits, puis quatre gros grains) ; chaque forme garde son propre compte.
 - « Vos réponses » : la ligne peut être gardée avec l'essentiel (`CHOISIES`).

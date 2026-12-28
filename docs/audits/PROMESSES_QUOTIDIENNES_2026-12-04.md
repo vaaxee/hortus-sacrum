@@ -97,8 +97,10 @@ saint Alphonse (`beringer:trois-ave-immaculee-conception`, Beringer n° 444 : «
 ### 4.2 Chapelet de saint Michel : attendre la source
 
 > **Suite du 28 déc. 2026** : la source est trouvée (*Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41,
-> relue sur l'image) et l'utilisateur a demandé le chapelet chaque jour : `prog:couronne-angelique`, texte de Beringer
-> 1925, n° 913 ; retiré du mardi ; la neuvaine du plan annote la ligne (`docs/REPRISE.md`).
+> relue sur l'image) et l'utilisateur a demandé le chapelet chaque jour, le matin : `prog:couronne-angelique`, texte de
+> Beringer 1925, n° 913, à la place du français du livret ; retiré du mardi ; la neuvaine du plan annote la ligne
+> (`docs/REPRISE.md`). Les autres couronnes (chapelet, petite couronne, Triple Couronne) : répartition non décidée, rien
+> n'est changé.
 
 La promesse « à ceux qui la réciteraient chaque jour » n'a pas de source ancienne (R1, `A_FOURNIR.md`). Ne rien changer
 avant de l'avoir trouvée mot pour mot (*Raccolta* 1910 ou autre). Si elle est trouvée et que l'utilisateur veut le

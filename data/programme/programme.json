@@ -1126,22 +1126,23 @@
     {
       "id": "prog:couronne-angelique",
       "titre": "Chapelet de saint Michel (couronne angélique)",
-      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "honorer chaque jour saint Michel et les neuf chœurs des anges : neuf salutations (un Pater et trois Ave chacune), puis quatre Pater",
+      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "honorer chaque matin saint Michel et les neuf chœurs des anges : neuf salutations (un Pater et trois Ave chacune), puis quatre Pater",
         "pourquoi": [
-          {"texte": "Chaque jour, en l’honneur de saint Michel et des neuf chœurs des anges.", "source": "Révélation privée : Le Précieux Sang et les saints Anges, ou Nouveau mois de saint Michel, Saint-Hyacinthe, 1893, p. 40-41 ; texte de la couronne : Beringer, Les Indulgences, 1925, t. I, n° 913, p. 478-479 ; chaque jour : choix de l’app"}
+          {"texte": "Chaque matin, en l’honneur de saint Michel et des neuf chœurs des anges.", "source": "Révélation privée : Le Précieux Sang et les saints Anges, ou Nouveau mois de saint Michel, Saint-Hyacinthe, 1893, p. 40-41 ; texte de la couronne : Beringer, Les Indulgences, 1925, t. I, n° 913, p. 478-479 ; chaque jour, le matin : programme de l’app"}
         ]},
       "revision": 1,
       "duree": 16,
-      "source": "Décision de l'utilisateur du 28 déc. 2026 : le chapelet de saint Michel chaque jour, sur sa propre ligne, au rang ordinaire ; sa place dans la journée reste à décider (posée après les autres couronnes en attendant) ; texte de Beringer 1925, t. I, n° 913, relu sur l'image, à la place de celui du livret (dont le français ne vient d'aucune édition ancienne identifiée) ; notice des promesses (1893) repliée ; indulgences de Pie IX absentes de l'Enchiridion de 1952 : non comptées ; durée : textes 2 min 30, treize Pater et vingt-sept Ave 13 min 30",
+      "source": "Décisions de l'utilisateur du 28 déc. 2026 : le chapelet de saint Michel chaque jour, le matin, sur sa propre ligne, au rang ordinaire (après la prière du matin et le cordon de saint Joseph ; la première promesse regarde la communion) ; le texte du livret (« Raccolta, 1910 », français sans édition ancienne identifiée) est remplacé par celui de Beringer 1925, t. I, n° 913, p. 478-479, relu sur l'image ; les promesses (Nouveau mois de saint Michel, 1893, p. 40-41, révélation privée) en notice repliée ; la prière de Léon XIII qui suit le chapelet dans le livret reste à sa place ; indulgences de Pie IX absentes de l'Enchiridion de 1952 : non comptées ; durée : textes 2 min 30, treize Pater et vingt-sept Ave 13 min 30",
       "page": {
-        "moment": "journee",
-        "ordre": 55,
+        "moment": "matin",
+        "ordre": 25,
         "sections": [
-          {"notice": "moissaintmichel1893:origine-couronne-angelique", "titre": "D’où vient la couronne angélique"},
-          {"texte": "beringer:chapelet-angelique", "extrait": {"a": "### 1. Un *Pater*"}},
-          {"texte": "beringer:chapelet-angelique", "extrait": {"de": "### 1. Un *Pater*", "a": "[r]On récite ensuite quatre"}, "suite": true},
-          {"texte": "beringer:chapelet-angelique", "extrait": {"de": "[r]On récite ensuite quatre", "a": "*Antienne.*"}, "suite": true},
-          {"texte": "beringer:chapelet-angelique", "extrait": {"de": "*Antienne.*"}, "suite": true}
+          {"notice": "moissaintmichel1893:origine-couronne-angelique", "titre": "Origine et promesses de la couronne (révélation privée)"},
+          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"a": "### 1. Un *Pater*"}},
+          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"de": "### 1. Un *Pater*", "a": "[r]On récite ensuite quatre"}, "suite": true},
+          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"de": "[r]On récite ensuite quatre", "a": "*Antienne.*"}, "suite": true},
+          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"de": "*Antienne.*", "a": "## Prière à saint Michel Archange"}, "suite": true},
+          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"de": "## Prière à saint Michel Archange"}, "suite": true}
         ]
       }
     },
@@ -1244,7 +1245,7 @@
       "quand": {
         "jours_semaine": [1]
       },
-      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet ; décision de l'utilisateur du 28 déc. 2026 : le chapelet des Morts est retiré du programme (le texte reste dans Prières) ; le De profundis, qui se disait sur ses gros grains, reste sous son propre titre en attendant sa décision",
+      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet ; décisions de l'utilisateur du 28 déc. 2026 : le chapelet des Morts est retiré du programme (le texte reste dans Prières) ; lui seul : le De profundis, qui se disait sur ses gros grains, reste sous son propre titre, et la prière de sainte Gertrude reste",
       "page": {
         "moment": "journee",
         "ordre": 70,
@@ -3400,13 +3401,13 @@
     },
     "neuvaine-a-s-michel": {
       "pourquoi": [
-        {"texte": "{rang} jour de la neuvaine à saint Michel, avant sa fête du 29 septembre.", "source": "Chapelet : Beringer, Les Indulgences, 1925, t. I, n° 913 ; la neuvaine : programme de l’app"}
+        {"texte": "{rang} jour de la neuvaine à saint Michel, avant sa fête du 29 septembre.", "source": "Chapelet : livret Le Jardin de l’âme, p. 28 (texte de Beringer, Les Indulgences, 1925, t. I, n° 913) ; la neuvaine : programme de l’app"}
       ],
       "moment": "journee",
       "ordre": 76,
       "sections": [
         {
-          "texte": "beringer:chapelet-angelique"
+          "texte": "jardin:chapelet-de-saint-michel-archange"
         }
       ]
     },

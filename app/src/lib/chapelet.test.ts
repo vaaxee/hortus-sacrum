@@ -15,6 +15,7 @@ import {
 	pasDeLaForme,
 	salutationsDe
 } from './chapelet.ts';
+import { pieceVersTexte, revisionsDuLivret, type Piece } from './livret.ts';
 import { rendre } from './markup.ts';
 
 describe('les pas du chapelet', () => {
@@ -73,11 +74,8 @@ describe('le chapelet des saints Anges (Beringer 1925, t. I, n° 913)', () => {
 		expect(dessinDe(ANGELIQUE)).toBe(dessinDe(ANGELIQUE));
 	});
 	it('les neuf salutations se lisent dans le texte, mot pour mot, dans l’ordre des chœurs', () => {
-		const pieces = JSON.parse(readFileSync(new URL('../../../data/prieres/sources.json', import.meta.url), 'utf8')).pieces as {
-			id: string;
-			corps: string;
-		}[];
-		const corps = pieces.find((p) => p.id === 'beringer:chapelet-angelique')!.corps;
+		const livret = JSON.parse(readFileSync(new URL('../../../data/prieres/jardin.json', import.meta.url), 'utf8')).pieces as Piece[];
+		const { corps } = pieceVersTexte(livret.find((p) => p.id === 'chapelet-de-saint-michel-archange')!);
 		const salutations = salutationsDe(corps.slice(corps.indexOf('### 1. '), corps.indexOf('[r]On récite ensuite')));
 		expect(salutations).toHaveLength(9);
 		const choeurs = [
@@ -98,6 +96,15 @@ describe('le chapelet des saints Anges (Beringer 1925, t. I, n° 913)', () => {
 			expect(corps).toContain(`### ${s.titre}\n\n${s.texte}`);
 		});
 		expect(salutationsDe('## Prière\n\nDieu tout-puissant')).toEqual([]);
+	});
+	it('le livret livre ce texte comme une révision : texte, source et usage, sans toucher à un texte modifié (seed.ts)', () => {
+		const livret = JSON.parse(readFileSync(new URL('../../../data/prieres/jardin.json', import.meta.url), 'utf8')).pieces as Piece[];
+		const r = revisionsDuLivret(livret).find((x) => x.id === 'jardin:chapelet-de-saint-michel-archange')!;
+		expect(r.revision).toBe(1);
+		expect(r.corps).toContain('### 1. Un *Pater* et trois *Ave Maria* au *premier* chœur des anges.');
+		expect(r.source.ouvrage).toMatch(/Beringer, Les Indulgences.*1925, t\. I, n° 913, p\. 478-479/);
+		expect(r.source.ouvrage).not.toMatch(/Raccolta/);
+		expect(r.usage).toMatch(/^chaque jour, le matin/);
 	});
 });
 

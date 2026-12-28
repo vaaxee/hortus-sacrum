@@ -374,20 +374,6 @@
       "forme": ["acte"],
       "releve": "2026-11-22"
     },
-    "beringer:chapelet-angelique": {
-      "fin": ["demande"],
-      "objet": ["anges"],
-      "grace": [
-        "perseverance-finale",
-        "charite",
-        "vertus",
-        "preservation-du-peche",
-        "protection-et-sante"
-      ],
-      "personne": ["soi-meme"],
-      "forme": ["chapelet"],
-      "releve": "2026-12-28"
-    },
     "jardin:chapelet-de-saint-michel-archange": {
       "fin": ["demande"],
       "objet": ["anges"],
@@ -400,7 +386,7 @@
       ],
       "personne": ["soi-meme"],
       "forme": ["chapelet"],
-      "releve": "2026-11-22"
+      "releve": "2026-12-28"
     },
     "jardin:chaque-vendredi-devant-le-crucifix": {
       "fin": ["demande"],

@@ -524,10 +524,17 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
 
 - **Latin de la couronne angélique** : non trouvé sur un scan ancien. Cherché : Beringer 1925 (français seul), *Enchiridion*
   1952 (la couronne n'y est pas), Raccolta de Woodstock 1878 (anglais). Pistes : décret de la S. C. des Rites du 8 août 1851 ;
-  Raccolta italienne, Rome, 1865, p. 272-273. Le champ `latin` de `beringer:chapelet-angelique` reste vide.
-- **Texte du livret** (`jardin:chapelet-de-saint-michel-archange`, « Raccolta, 1910 ») : la Raccolta de 1910 est anglaise ; ce
-  français (invocation en tête, quatre *Pater* avant les salutations) ne vient d'aucune édition ancienne identifiée. Il n'est
-  plus au programme, et reste dans le livret. À décider par l'utilisateur : le garder tel quel, ou donner son édition.
+  Raccolta italienne, Rome, 1865, p. 272-273. Le latin de `jardin:chapelet-de-saint-michel-archange` reste vide.
+- ~~**Texte du livret** (`jardin:chapelet-de-saint-michel-archange`, « Raccolta, 1910 »)~~ : **fait** (décision de
+  l'utilisateur du 28 déc.). La Raccolta de 1910 est anglaise ; ce français (invocation en tête, quatre *Pater* avant les
+  salutations) ne venait d'aucune édition ancienne identifiée. Il est remplacé, dans la même pièce, par Beringer 1925, t. I,
+  n° 913, p. 478-479 (`engine/livret/couronne_angelique.py`, `revision` 1). La notice « Promesses » du livret, sans source, en
+  sort : les promesses se lisent dans le livre de 1893.
+- **Prière de Léon XIII, en français** (« Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours… »), qui
+  suit le chapelet dans le livret : gardée telle que le livret la porte ; l'édition ancienne de ce français reste à
+  identifier (comme pour les autres pièces du livret sans ligne « source »).
 - **Avant ou après ?** Beringer et le livre de 1893 impriment « Un *Pater* et trois *Ave* », puis la salutation, sans dire
   laquelle se récite d'abord. La page et le grain à grain montrent les deux ensemble, dans l'ordre imprimé.
 - **Vie d'Antonia d'Astonac** (« livre IIe, chapitre 14e ») : l'ouvrage que cite le livre de 1893 n'a pas été retrouvé.
+- **Les autres couronnes** (petite couronne, Triple Couronne, chapelet) : leur répartition dans la journée n'est pas décidée ;
+  rien n'y est changé. Étude et questions : `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md` (suite du 28 déc.).
