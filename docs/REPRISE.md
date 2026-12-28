@@ -415,6 +415,20 @@ chaque jour, sans terme ; neuvaines à saint Joseph du 10 au 18 mars une année 
 2027) ; sept samedis de la Merci jusqu'au samedi qui précède la fête ; prière de trente jours tout le mois de mai ; titre du
 mardi « les saints Anges et la sainte Face ». Mécanismes : REFONTE § 2.4, « Pratiques ajustées ».
 
+## Premiers vendredis et samedis après la série comptée (28 déc., branche `claude/premiers-vendredis-samedis`)
+
+Défaut corrigé : le plan accepté inscrit un premier vendredi et un premier samedi chaque mois, comptés pendant la série
+(« 3/9 », « 2/5 ») puis sans compteur ; l'app ne gardait que les neuf et les cinq mois comptés (sept. à nov. 2027 perdus pour
+le vendredi, mai à nov. 2027 pour le samedi). La règle `mensuel` porte un champ de plus, `ensuite` : nombre de mois qui
+suivent la série, sans compteur (`types.ts`, `occurrences()`). `pratiquesDuPlan` le tire des libellés sans compteur du
+calendrier ; même pratique, mêmes identifiants, mêmes coches. `journee()` n'est pas modifié. `etat()` ne forme les séries
+que sur les jours comptés : les mois suivants ne sont jamais des jours manqués, et la pratique passe en phase `permanente`
+une fois la série passée. Installations existantes : clé de livraison unique `plan-dates-2026-12-28` (`seed.ts`) ;
+`regleAJour` ne livre à une série mensuelle que ce champ, et rien à une série recommencée, modifiée, arrêtée ou supprimée.
+Choix par défaut, à confirmer par l'utilisateur : titre de la pratique gardé sans compteur après la série ; affichée chaque
+mois même sans coche ; rien de décidé sur « que faire après les neuf et les cinq » (le plan de l'année suivante recommence à
+1/9 et 1/5). Conception : `docs/conception/PREMIERS_VENDREDIS_SAMEDIS_2026-12-28.md`.
+
 ## « Pourquoi aujourd'hui ? » (25 déc., branche `claude/pourquoi-aujourdhui`)
 
 Sous le titre de chaque prière, une ligne à toucher : la phrase du jour, puis sa source (maquette approuvée par

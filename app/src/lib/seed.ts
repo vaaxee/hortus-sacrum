@@ -356,11 +356,13 @@ export async function importerPlan(fetchFn: typeof fetch = fetch): Promise<numbe
 	return n;
 }
 /**
- * Une seule fois (meta « plan-dates-2026-12-25 ») : les pratiques du plan déjà importées et jamais modifiées reçoivent les
- * dates corrigées (samedis de la Merci, neuvaine à saint Joseph une année sur deux). Hors ligne, repris au lancement suivant.
+ * Une seule fois (meta « plan-dates-2026-12-28 ») : les pratiques du plan déjà importées et jamais modifiées reçoivent les
+ * dates corrigées (samedis de la Merci, neuvaine à saint Joseph une année sur deux ; le 28 déc., premiers vendredis et
+ * samedis continués après la série comptée). Le passage est sans effet sur une règle déjà à jour : qui a reçu la
+ * correction du 25 ne reçoit que la suite. Hors ligne, repris au lancement suivant.
  */
 async function datesDuPlan(fetchFn: typeof fetch): Promise<void> {
-	const cle = 'plan-dates-2026-12-25';
+	const cle = 'plan-dates-2026-12-28';
 	if (await db.meta.get(cle)) return;
 	const y = new Date().getFullYear();
 	let lu = false;

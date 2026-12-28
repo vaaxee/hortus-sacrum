@@ -100,8 +100,6 @@ describe('pourquoi : toute l’année 2026-2027', () => {
 		expect(jamais).toEqual([
 			'Prière pour le Patronage de saint Joseph, après le triduum.',
 			'L’office de ce jour, au calendrier.',
-			'Premier samedi du mois, en l’honneur du Cœur immaculé de Marie.',
-			'Premier vendredi du mois, en l’honneur du Sacré-Cœur.',
 			'Le 24 mars est le jour de saint Gabriel archange.',
 			'Le 15 septembre est le jour des sept Douleurs de la sainte Vierge.'
 		]);
@@ -208,5 +206,13 @@ describe('pourquoi : ce que l’utilisateur a changé', () => {
 		};
 		for (const date of ['2026-12-25', '2027-03-12', '2027-08-07', '2027-11-01'])
 			expect(calculer(date, undefined, {}, nu).lignes).toEqual(calculer(date).lignes);
+	});
+});
+
+describe('pourquoi : premiers vendredis et samedis après la série comptée (28 déc. 2026)', () => {
+	it('sans rang, la phrase du mois', () => {
+		expect(phrase('2027-09-03', 'premier-vendredi-du-mois')).toBe('Premier vendredi du mois, en l’honneur du Sacré-Cœur.');
+		expect(phrase('2027-05-01', 'premier-samedi-du-mois')).toBe('Premier samedi du mois, en l’honneur du Cœur immaculé de Marie.');
+		expect(phrase('2028-12-01', 'premier-vendredi-du-mois', '2027-2028')).toBe('Premier vendredi du mois, en l’honneur du Sacré-Cœur.');
 	});
 });

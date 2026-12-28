@@ -231,7 +231,15 @@
 				<section>
 					<div class="tete-section">
 						<Ornement nom="grecque" />
-						<h2>{e.phase === 'a_venir' ? 'Série à venir' : e.phase === 'non_commencee' ? 'Série ouverte' : 'Série en cours'}</h2>
+						<h2>
+							{e.phase === 'a_venir'
+								? 'Série à venir'
+								: e.phase === 'non_commencee'
+									? 'Série ouverte'
+									: e.phase === 'permanente'
+										? 'Série comptée'
+										: 'Série en cours'}
+						</h2>
 						<p class="petit chiffres-alignes">{e.faites} sur {e.serie.length}</p>
 					</div>
 					<ul class="reglee jours">
