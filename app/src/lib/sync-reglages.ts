@@ -42,6 +42,12 @@ export const propreALAppareil = (cle: string): boolean => (META_APPAREIL as read
 /** Clés de `localStorage` gardées dans le compte (document « local:<clé> »), avec ce que vaut leur absence. */
 export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-theme': 'auto',
+	/** Clair ou sombre selon l'heure (theme-heure.ts) : allumée d'office, sombre à 17 h, clair à 7 h. */
+	'hs-theme-heure': 'oui',
+	'hs-theme-soir': '17:00',
+	'hs-theme-matin': '07:00',
+	/** Instant du dernier thème choisi à la main : il vaut jusqu'à la bascule suivante, sur tous les appareils. */
+	'hs-theme-choisi': null,
 	'hs-da': 'latine',
 	'hs-eglise': 'non',
 	'accueil-image': 'jour',

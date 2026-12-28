@@ -4,7 +4,7 @@
 	 * Réglages techniques (rappels, apparence, sauvegarde, corbeille), affichés en bas du Profil
 	 * (REFONTE § 4.1 : un seul profil). L’ancienne adresse /reglages mène ici.
 	 */
-	import { direction, theme, type Direction, type Theme } from '#lib/apparence.ts';
+	import { basculeHoraire, choisirTheme, choixEnVigueur, direction, reglerBascule, type Direction, type Theme } from '#lib/apparence.ts';
 	import Badge from '#lib/Badge.svelte';
 	import { etatSync } from '#lib/sync.ts';
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
@@ -37,11 +37,16 @@
 	} catch {
 		/* stockage indisponible */
 	}
-	const themes: [Theme, string][] = [
-		['auto', 'Selon l’appareil'],
+	// la bascule horaire allumée, « auto » rend la main à l'heure ; éteinte, il suit l'appareil
+	const themes = $derived<[Theme, string][]>([
+		['auto', $basculeHoraire.actif ? 'Selon l’heure' : 'Selon l’appareil'],
 		['jour', 'Jour'],
 		['nuit', 'Nuit']
-	];
+	]);
+	const heureDite = (h: string) => {
+		const [hh, mm] = h.split(':');
+		return `${+hh} h${mm === '00' ? '' : ` ${mm}`}`;
+	};
 	const directions: [Direction, string][] = [
 		['latine', 'Latine'],
 		['grecque', 'Grecque, outremer et cobalt']
@@ -227,9 +232,38 @@
 		<p class="aide">Thème</p>
 		<div class="rangee" role="group" aria-label="Thème">
 			{#each themes as [v, nom] (v)}
-				<button aria-pressed={$theme === v} onclick={() => theme.set(v)}>{nom}</button>
+				<button aria-pressed={$choixEnVigueur === v} onclick={() => choisirTheme(v)}>{nom}</button>
 			{/each}
 		</div>
+		<label class="case"
+			><input type="checkbox" checked={$basculeHoraire.actif} onchange={(e) => reglerBascule({ actif: e.currentTarget.checked })} /> Clair le
+			jour, sombre le soir, selon l’heure</label
+		>
+		{#if $basculeHoraire.actif}
+			<div class="rangee heures">
+				<label
+					><span>Sombre à</span><input
+						type="time"
+						value={$basculeHoraire.soir}
+						onchange={(e) => reglerBascule({ soir: e.currentTarget.value })}
+					/></label
+				>
+				<label
+					><span>Clair à</span><input
+						type="time"
+						value={$basculeHoraire.matin}
+						onchange={(e) => reglerBascule({ matin: e.currentTarget.value })}
+					/></label
+				>
+			</div>
+			<p class="aide" data-test="aide-bascule">
+				L’app passe au sombre à {heureDite($basculeHoraire.soir)} et revient au clair à {heureDite($basculeHoraire.matin)}. Un thème choisi
+				à la main (Jour ou Nuit) vaut jusqu’à la bascule suivante ; ensuite l’heure reprend la main. Pour garder toujours le même thème,
+				décochez la case.
+			</p>
+		{:else}
+			<p class="aide" data-test="aide-bascule">Le thème choisi ci-dessus est gardé à toute heure.</p>
+		{/if}
 		<p class="aide">Direction artistique</p>
 		<div class="rangee" role="group" aria-label="Direction artistique">
 			{#each directions as [v, nom] (v)}

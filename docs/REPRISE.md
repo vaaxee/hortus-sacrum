@@ -181,6 +181,15 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
   dans l'historique. Autre compte sur le même appareil : rien n'est mêlé sans un choix.
 - Tests : `sync.test.ts` (faux serveur), `sync-reglages.test.ts`, `compte.test.ts`, `e2e/compte.spec.ts` (Supabase intercepté).
 
+## Clair ou sombre selon l'heure (28 déc., branche `claude/theme-selon-heure`)
+
+Décision de l'utilisateur : bascule **allumée d'office**, sombre à 17 h, clair à 7 h, heures réglables, option que l'on peut
+éteindre (Profil › Apparence). Un thème choisi à la main vaut jusqu'à la bascule suivante ; `hs-theme` n'est jamais réécrit
+par la bascule (le choix d'avant la mise à jour revient en décochant la case). La page restée ouverte bascule, et au retour
+au premier plan. Quatre clés synchronisées (`hs-theme-heure`, `-soir`, `-matin`, `-choisi`). **Les tests Playwright éteignent
+la bascule** (`storageState` de `playwright.config.ts`), sauf `theme-heure.spec.ts`. Détail :
+`docs/conception/THEME_SELON_HEURE_2026-12-28.md`.
+
 ## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)
 
 Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à 4 faits, 5 à 7 à faire).
