@@ -294,7 +294,7 @@ Ave, Cor misericordissimum,
 Ave, Cor amantissimum Jesu et Mariæ ;
 Te adoramus,
 Te laudamus,
-Te gloriticamus,
+Te glorificamus,
 Tibi gratias agimus ;
 Te amamus
 Ex toto corde nostro,

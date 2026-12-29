@@ -95,32 +95,34 @@
 }
 
 /* ---- thème de nuit ---- */
-:root[data-theme='nuit'] {
-	--hs-fond: #141b2b; /* encre de lapis */
-	--hs-surface: #1c2538;
-	--hs-surface-douce: #182033;
-	--hs-encre: #ede6d6;
-	--hs-encre-douce: #a9a798;
-	--hs-lapis: #9db4e3; /* lapis éclairci : liens et états actifs lisibles sur l'encre */
-	--hs-sur-lapis: #141b2b;
-	--hs-vert: #93bb97;
-	--hs-or: #d9b66d;
-	--hs-or-trait: rgb(217 182 109 / 0.5);
-	--hs-or-texte: #d9b66d;
-	--hs-rubrique: #e08a93; /* vermillon éclairci */
-	--hs-rose: #d3a2bd;
-	--hs-amethyste: #a998c4;
-	--hs-filet: #3a4560;
-	--hs-grain: 0.025;
-	--hs-lit-blanc: #ede6d6;
-	--hs-lit-rouge: #c9525f;
-	--hs-lit-vert: #6f9a73;
-	--hs-lit-violet: #8f7bb0;
-	--hs-lit-rose: #c592ae;
-	--hs-lit-noir: #05070c;
-	color-scheme: dark;
+@media screen {
+	:root[data-theme='nuit'] {
+		--hs-fond: #141b2b; /* encre de lapis */
+		--hs-surface: #1c2538;
+		--hs-surface-douce: #182033;
+		--hs-encre: #ede6d6;
+		--hs-encre-douce: #a9a798;
+		--hs-lapis: #9db4e3; /* lapis éclairci : liens et états actifs lisibles sur l'encre */
+		--hs-sur-lapis: #141b2b;
+		--hs-vert: #93bb97;
+		--hs-or: #d9b66d;
+		--hs-or-trait: rgb(217 182 109 / 0.5);
+		--hs-or-texte: #d9b66d;
+		--hs-rubrique: #e08a93; /* vermillon éclairci */
+		--hs-rose: #d3a2bd;
+		--hs-amethyste: #a998c4;
+		--hs-filet: #3a4560;
+		--hs-grain: 0.025;
+		--hs-lit-blanc: #ede6d6;
+		--hs-lit-rouge: #c9525f;
+		--hs-lit-vert: #6f9a73;
+		--hs-lit-violet: #8f7bb0;
+		--hs-lit-rose: #c592ae;
+		--hs-lit-noir: #05070c;
+		color-scheme: dark;
+	}
 }
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root:not([data-theme='jour']) {
 		--hs-fond: #141b2b;
 		--hs-surface: #1c2538;
@@ -494,27 +496,29 @@
 }
 
 /* ---- DA grecque, nuit : bleu de coupole, or des tesselles ---- */
-:root[data-da='grecque'][data-theme='nuit'] {
-	--hs-fond: #0b1533;
-	--hs-surface: #13224a;
-	--hs-surface-douce: #0f1b3e;
-	--hs-encre: #f0e9d6;
-	--hs-encre-douce: #a9b1cc;
-	--hs-lapis: #e6c877; /* à la nuit, l'or marque les liens et l'état actif */
-	--hs-sur-lapis: #0b1533;
-	--hs-vert: #9cc7a4;
-	--hs-or: #e0bf6c;
-	--hs-or-trait: rgb(224 191 108 / 0.6);
-	--hs-or-texte: #e0bf6c;
-	--hs-rubrique: #ee8f8a;
-	--hs-filet: #2c3d70;
-	--hs-arche-fond: #182c63;
-	--hs-arche-encre: #f0e9d6;
-	--hs-arche-encre-douce: #b4bddb;
-	--hs-arche-accent: #ecd08a;
-	--hs-arche-filet: rgb(236 208 138 / 0.8);
+@media screen {
+	:root[data-da='grecque'][data-theme='nuit'] {
+		--hs-fond: #0b1533;
+		--hs-surface: #13224a;
+		--hs-surface-douce: #0f1b3e;
+		--hs-encre: #f0e9d6;
+		--hs-encre-douce: #a9b1cc;
+		--hs-lapis: #e6c877; /* à la nuit, l'or marque les liens et l'état actif */
+		--hs-sur-lapis: #0b1533;
+		--hs-vert: #9cc7a4;
+		--hs-or: #e0bf6c;
+		--hs-or-trait: rgb(224 191 108 / 0.6);
+		--hs-or-texte: #e0bf6c;
+		--hs-rubrique: #ee8f8a;
+		--hs-filet: #2c3d70;
+		--hs-arche-fond: #182c63;
+		--hs-arche-encre: #f0e9d6;
+		--hs-arche-encre-douce: #b4bddb;
+		--hs-arche-accent: #ecd08a;
+		--hs-arche-filet: rgb(236 208 138 / 0.8);
+	}
 }
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root[data-da='grecque']:not([data-theme='jour']) {
 		--hs-fond: #0b1533;
 		--hs-surface: #13224a;
@@ -553,21 +557,23 @@
 	--hs-arche-encre: #f3ecd9;
 	--hs-arche-encre-douce: #c9c9ef;
 }
-:root[data-da='grecque'][data-theme='nuit'] {
-	--hs-fond: #0e0c52; /* outremer profond */
-	--hs-surface: #16137a;
-	--hs-surface-douce: #121066;
-	--hs-encre: #f0e9d6;
-	--hs-encre-douce: #b3b3dc;
-	--hs-cobalt: #6f9df2; /* cobalt éclairci, lisible sur l'outremer */
-	--hs-lapis: var(--hs-cobalt);
-	--hs-lapis-brut: #2f6fd6;
-	--hs-sur-lapis: #0e0c52;
-	--hs-filet: #2d2a94;
-	--hs-arche-fond: #1f1ca6; /* outremer vif */
-	--hs-arche-encre-douce: #c9c9ef;
+@media screen {
+	:root[data-da='grecque'][data-theme='nuit'] {
+		--hs-fond: #0e0c52; /* outremer profond */
+		--hs-surface: #16137a;
+		--hs-surface-douce: #121066;
+		--hs-encre: #f0e9d6;
+		--hs-encre-douce: #b3b3dc;
+		--hs-cobalt: #6f9df2; /* cobalt éclairci, lisible sur l'outremer */
+		--hs-lapis: var(--hs-cobalt);
+		--hs-lapis-brut: #2f6fd6;
+		--hs-sur-lapis: #0e0c52;
+		--hs-filet: #2d2a94;
+		--hs-arche-fond: #1f1ca6; /* outremer vif */
+		--hs-arche-encre-douce: #c9c9ef;
+	}
 }
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root[data-da='grecque']:not([data-theme='jour']) {
 		--hs-fond: #0e0c52;
 		--hs-surface: #16137a;
@@ -616,27 +622,29 @@
 	--hs-arche-accent: #ecd08a;
 	--hs-arche-filet: rgb(236 208 138 / 0.85);
 }
-:root[data-da='latine'][data-theme='nuit'] {
-	--hs-rubis-profond: #5e1624;
-	--hs-fond: #22080f; /* bordeaux profond */
-	--hs-surface: #34101b;
-	--hs-surface-douce: #2b0c16;
-	--hs-encre: #f3e9dc;
-	--hs-encre-douce: #c9adaf;
-	--hs-lapis: #f08593; /* rubis vif, lisible sur le bordeaux */
-	--hs-sur-lapis: #22080f;
-	--hs-rubrique: #f4a1ab;
-	--hs-filet: #5a2230;
-	--hs-or: #dcb86a;
-	--hs-or-trait: rgb(220 184 106 / 0.6);
-	--hs-or-texte: #dcb86a;
-	--hs-arche-fond: #6b1a2b; /* rubis profond vif */
-	--hs-arche-encre: #f3e9dc;
-	--hs-arche-encre-douce: #e0c3c3;
-	--hs-arche-accent: #ecd08a;
-	--hs-arche-filet: rgb(236 208 138 / 0.8);
+@media screen {
+	:root[data-da='latine'][data-theme='nuit'] {
+		--hs-rubis-profond: #5e1624;
+		--hs-fond: #22080f; /* bordeaux profond */
+		--hs-surface: #34101b;
+		--hs-surface-douce: #2b0c16;
+		--hs-encre: #f3e9dc;
+		--hs-encre-douce: #c9adaf;
+		--hs-lapis: #f08593; /* rubis vif, lisible sur le bordeaux */
+		--hs-sur-lapis: #22080f;
+		--hs-rubrique: #f4a1ab;
+		--hs-filet: #5a2230;
+		--hs-or: #dcb86a;
+		--hs-or-trait: rgb(220 184 106 / 0.6);
+		--hs-or-texte: #dcb86a;
+		--hs-arche-fond: #6b1a2b; /* rubis profond vif */
+		--hs-arche-encre: #f3e9dc;
+		--hs-arche-encre-douce: #e0c3c3;
+		--hs-arche-accent: #ecd08a;
+		--hs-arche-filet: rgb(236 208 138 / 0.8);
+	}
 }
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root[data-da='latine']:not([data-theme='jour']) {
 		--hs-rubis-profond: #5e1624;
 		--hs-fond: #22080f;
@@ -713,10 +721,12 @@
 	--hs-arche-accent: #1a1a8f;
 }
 /* la nuit, un ivoire baissé, qui n'éblouit pas */
-:root[data-theme='nuit'] .arche[data-couleur='blanc'] {
-	--hs-arche-fond: #e3d8c3;
+@media screen {
+	:root[data-theme='nuit'] .arche[data-couleur='blanc'] {
+		--hs-arche-fond: #e3d8c3;
+	}
 }
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root:not([data-theme='jour']) .arche[data-couleur='blanc'] {
 		--hs-arche-fond: #e3d8c3;
 	}

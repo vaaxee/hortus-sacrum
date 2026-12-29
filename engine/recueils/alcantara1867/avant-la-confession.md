@@ -4,9 +4,9 @@ Très-doux Jésus, qui, pressé par votre amour et votre ardent désir d'assurer
 
 ## Courte manière de faire l'acte de contrition
 
-*Que la bienheurcuse Mechtilde a recommandée, comme étant d'une grande efficacité. (Voyez ses Révélations.)*
+*Que la bienheureuse Mechtilde a recommandée, comme étant d'une grande efficacité. (Voyez ses Révélations.)*
 
-O doux Jésus, j'ai un grand regret de mes péchés ; mais suppléez à ce qui manque à ma douleur par cette douleur incomparable que vous ont causée tous les péchés du monde, et daignez l'offrir à votre Père, en particulier pour les mieus. Amen.
+O doux Jésus, j'ai un grand regret de mes péchés ; mais suppléez à ce qui manque à ma douleur par cette douleur incomparable que vous ont causée tous les péchés du monde, et daignez l'offrir à votre Père, en particulier pour les miens. Amen.
 
 *En entrant au confessionnal, dites :*
 

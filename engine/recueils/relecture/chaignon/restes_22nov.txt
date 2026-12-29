@@ -1,3 +1,5 @@
+# RÉGLÉ le 29 déc. : cas revus sur l’image (decisions_29dec.txt) ou méditations recomposées (recomposition/). Gardé pour mémoire.
+#
 # Chaignon, 22 nov. : cas vus pendant la relecture des méditations du parcours (S:1 à S:96) et laissés tels quels,
 # faute de pouvoir trancher sur l'image. Page = page du PDF d'archive.org (lamditationoulef0Nchai.pdf, tome N).
 # Format : clé | texte actuel | tome, page | ce qui empêche de trancher.

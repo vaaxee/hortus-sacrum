@@ -125,7 +125,7 @@ export const NOM_COURT: Record<string, string> = {
 /** Pendant un mois de dévotion, la méditation du recueil du mois passe en tête ; les autres restent au choix. */
 export function choisirAvecMois(
 	date: string,
-	jour: Pick<Jour, 'tempora'> | undefined | null,
+	jour: (Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'est_fete_sanctorale'>>) | undefined | null,
 	annee: Pick<Jour, 'date' | 'tempora'>[],
 	hamon: Recueil | null,
 	chaignon: Recueil | null,
@@ -136,20 +136,33 @@ export function choisirAvecMois(
 	return mois && e ? [{ recueil: mois, entree: e }, ...base] : base;
 }
 
+/**
+ * Méditations de Chaignon propres au jour. Quand une date fixe tombe un dimanche ou un jour du temporal qui a aussi la
+ * sienne, les deux sont proposées, celle de l'office du jour d'abord (calendrier : `est_fete_sanctorale`) : saint
+ * Vincent de Paul ne cache pas le dimanche, ni sainte Scholastique le mercredi des Cendres.
+ */
+export function propresChaignon(
+	chaignon: Recueil,
+	date: string,
+	jour?: (Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'est_fete_sanctorale'>>) | null
+): EntreeRecueil[] {
+	const cles = clesDuJour(date, jour);
+	if (jour?.est_fete_sanctorale === false) {
+		const rang = (c: string) => (c.startsWith('D:') ? 1 : 0);
+		cles.sort((a, b) => rang(a) - rang(b));
+	}
+	return cles.flatMap((c) => chaignon.entrees.filter((e) => e.cle === c));
+}
+
 export function choisir(
 	date: string,
-	jour: Pick<Jour, 'tempora'> | undefined | null,
+	jour: (Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'est_fete_sanctorale'>>) | undefined | null,
 	annee: Pick<Jour, 'date' | 'tempora'>[],
 	hamon: Recueil | null,
 	chaignon: Recueil | null
 ): Choix[] {
 	const h = hamon ? entreesDuJour(hamon, date, jour).map((entree) => ({ recueil: hamon, entree })) : [];
-	const cPropres = chaignon
-		? entreesDuJour({ ...chaignon, entrees: chaignon.entrees.filter((e) => !e.cle?.startsWith('S:')) }, date, jour).map((entree) => ({
-				recueil: chaignon,
-				entree
-			}))
-		: [];
+	const cPropres = chaignon ? propresChaignon(chaignon, date, jour).map((entree) => ({ recueil: chaignon, entree })) : [];
 	const fete = h.some((x) => x.entree.cle?.startsWith('D:') || x.entree.cle?.startsWith('F:'));
 	if (chaignon && estOrdinaire(date, jour) && !fete) {
 		const parcours = chaignon.entrees.filter((e) => e.cle?.startsWith('S:'));

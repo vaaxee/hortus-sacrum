@@ -336,12 +336,12 @@
    {
     "cle": "Petri-Ravennatis",
     "texte": "À Forum Cornelii (aujourd’hui Imola), en Émilie, l’anniversaire de saint Pierre, Évêque de Ravenne, Confesseur et Docteur de l’Église, surnommé Chrysologue, célèbre par son savoir et sa sainteté. Sa fête se célèbre aux nones de ce mois (4 décembre).",
-    "texte_la": "Apud Forum Cornélii sancti Petri, Epíscopi Ravennátis, cognoménto Chrysólogi, doctrína et sanctitáte célebris; cujus festum prídie Nonas Decémbris recólitur."
+    "texte_la": "Apud Forum Cornélii, in Æmília, natális sancti Petri, Epíscopi Ravennátis, Confessóris et Ecclésiæ Doctóris, cognoménto Chrysólogi, doctrína et sanctitáte célebris. Ipsíus tamen festum prídie Nonas hujus mensis recólitur."
    },
    {
     "cle": "Francisci-Xaverii",
     "texte": "À Sancian, terre chinoise, l’anniversaire de saint François Xavier, prêtre de la Compagnie de Jésus et Confesseur, apôtre des Indes, célèbre par la conversion de peuples entiers, par ses dons célestes et ses miracles. Riche de travaux et de mérites, il s’endormit dans le Seigneur. Le souverain Pontife Pie X l’a choisi et donné pour céleste protecteur à la Société et à l’œuvre de la Propagation de la Foi. Puis le Pape Pie XI l’a établi et confirmé patron spécial de toutes les Missions. Par disposition du Pape Alexandre VII, sa fête se célèbre le jour suivant.",
-    "texte_la": "In Sanciáno, Sinárum ínsula, sancti Francísci Xavérii, e Societáte Jesu, Indiárum Apóstoli, géntium conversióne, donis et miráculis clari, qui, plenus méritis et labóribus, óbiit quarto Nonas Decémbris; ejus tamen festum, jussu Alexándri Séptimi, hac die celebrátur."
+    "texte_la": "In Sanciáno, Sinárum ínsula, item natális sancti Francísci Xavérii, Sacerdótis e Societáte Jesu et Confessóris, Indiárum Apóstoli, géntium conversióne, donis et miráculis clari; qui plenus méritis et labóribus obdormívit in Dómino. Ipsum beátum virum Pius Décimus, Póntifex Máximus, cæléstem sodalitáti et óperi Propagándæ Fídei Protectórem elégit atque constítuit; Pius vero Papa Undécimus peculiárem ómnibus Missiónibus Patrónum dedit et confirmávit. Ejus autem festívitas, jussu Alexándri Papæ Séptimi, sequénti die celebrátur."
    },
    {
     "cle": "Eusebii-Marcelli",
@@ -775,7 +775,7 @@
    {
     "cle": "Petri-Paschasii",
     "texte": "À Grenade, en Espagne, la passion du Bienheureux Pierre Paschase, Évêque de Jaén et Martyr, religieux de l’Ordre de Sainte Marie de la Merci pour le rachat des captifs.",
-    "texte_la": "Granátæ, in Hispánia, pássio beáti Petri Paschásii Mártyris, Ordinis beátæ Maríæ de Mercéde redemptiónis captivórum, et Epíscopi Giennénsis, cujus festívitas, Cleméntis Papæ Décimi jussu, celebrátur décimo Kaléndas Novémbris."
+    "texte_la": "Granátæ, in Hispánia, pássio beáti Petri Paschásii, Epíscopi Giennénsis et Mártyris, ex Ordine beátæ Maríæ de Mercéde redemptiónis captivórum."
    }
   ]
  },
@@ -838,7 +838,7 @@
    {
     "cle": "Ambrosii-Ecclesiae",
     "texte": "Saint Ambroise, Évêque, Confesseur et Docteur de l’Église. Il s’endormit dans le Seigneur la veille des nones d’avril (4 avril), mais sa fête se célèbre en ce jour, où lui fut confié le gouvernement de l’Église de Milan.",
-    "texte_la": "Medioláni Ordinátio sancti Ambrósii, Epíscopi et Ecclésiæ Doctóris, cujus sanctitáte et doctrína universális Ecclésia decorátur."
+    "texte_la": "Sancti Ambrósii Epíscopi, Confessóris et Ecclésiæ Doctóris, qui prídie Nonas Aprílis obdormívit in Dómino, sed hac die potíssimum cólitur, qua Mediolanénsem Ecclésiam gubernándam suscépit."
    },
    {
     "cle": "Eutychiani",
@@ -924,7 +924,7 @@
    {
     "cle": "Conceptio-Immaculata",
     "texte": "La Conception Immaculée de la glorieuse et toujours Vierge Marie, Mère de Dieu, qui, par un insigne privilège de Dieu, fut, comme l’a solennellement défini en ce jour le souverain pontife Pie IX, totalement préservée de la tache du péché originel.",
-    "texte_la": "Concéptio gloriósæ semper Vírginis Genitrícis Dei Maríæ."
+    "texte_la": "Concéptio Immaculáta gloriósæ semper Vírginis Genitrícis Dei Maríæ, quam fuísse præservátam, singulári Dei privilégio, ab omni originális culpæ labe immúnem, Pius Nonus, Póntifex Máximus, hac ipsa recurrénte die, solémniter definívit."
    },
    {
     "cle": "Eucharii",
@@ -1152,7 +1152,7 @@
    {
     "cle": "Virginem-Lauretanae",
     "texte": "À Lorette, dans les Marches, la translation de la sainte maison de Marie, Mère de Dieu, maison dans laquelle le Verbe s’est fait chair. Cette bienheureuse Vierge a été, sous ce vocable de Lorette, proclamée par le Pape Benoît XV principale patronne auprès de Dieu de tous les aviateurs.",
-    "texte_la": "Lauréti, in Picéno, Translátio sacræ Domus Dei Genitrícis Maríæ, in qua Verbum caro factum est."
+    "texte_la": "Lauréti, in Picéno, Translátio sacræ Domus Genitrícis Dei Maríæ, qua in domo Verbum caro factum est. Ipsam vero beatíssimam Vírginem, Lauretánæ título nuncupátam, Benedíctus Papa Décimus quintus ómnibus aëreonáutis præcípuam apud Deum Patrónam attríbuit."
    }
   ]
  },
@@ -1421,7 +1421,7 @@
    {
     "cle": "Joannis",
     "texte": "À Ubeda, en Espagne, l’anniversaire de saint Jean de la Croix, Prêtre et Confesseur, coopérateur de sainte Thérèse dans la réforme des Carmes. Il a été inscrit au catalogue des saints par le souverain Pontife Benoît XIII et proclamé Docteur de l’Église universelle par le Pape Pie XI. Sa fête se célèbre le 8 des calendes de décembre (24 novembre).",
-    "texte_la": "Ubédæ, in Hispánia, sancti Joánnis a Cruce Confessóris, in Carmelitárum reformatióne sanctæ Terésiæ sócii, cujus festum ágitur octávo Kaléndas Decémbris."
+    "texte_la": "Ubédæ, in Hispánia, natális sancti Joánnis a Cruce, Presbýteri et Confessóris, sanctæ Terésiæ in Carmelitárum reformatióne sócii; quem, a Summo Pontífice Benedícto Décimo tértio Sanctis adscríptum, Pius Papa Undécimus Doctórem universális Ecclésiæ declarávit. Ipsíus tamen festívitas ágitur octávo Kaléndas Decémbris."
    },
    {
     "cle": "Nicasii",
@@ -1542,7 +1542,7 @@
    {
     "cle": "Eusebii",
     "texte": "À Verceil, l’ordination de saint Eusèbe, Évêque et Martyr.",
-    "texte_la": "Eódem die Ordinátio sancti Eusébii, Epíscopi Vercellénsis, cujus natális dies Kaléndis Augústi recensétur, ac ejus festum, jussu Benedícti Papæ Décimi tértii, sequénti die recólitur."
+    "texte_la": "Vercéllis Ordinátio sancti Eusébii, Epíscopi et Mártyris."
    }
   ]
  },
@@ -1598,7 +1598,7 @@
    {
     "cle": "Eusebii-Vercellensis",
     "texte": "Saint Eusèbe, Évêque de Verceil et Martyr, dont l’anniversaire est mentionné le jour des calendes d’août (1er août) et l’ordination le 18 des calendes de janvier (15 décembre).",
-    "texte_la": "Sancti Eusébii, Epíscopi Vercellénsis et Mártyris, de quo Kaléndis Augústi, et prídie hujus diéi ejus refértur memória."
+    "texte_la": "Sancti Eusébii, Epíscopi Vercellénsis et Mártyris; cujus dies natális Kaléndis Augústi, et Ordinátio décimo octávo Kaléndas Januárii refértur."
    },
    {
     "cle": "Trium",
@@ -1719,7 +1719,7 @@
    {
     "cle": "Ignatii",
     "texte": "Le même jour, la translation de saint Ignace, Évêque et Martyr, qui, le troisième après le bienheureux Apôtre Pierre, gouverna l’Église d’Antioche. De Rome, où, sous Trajan, il avait consommé son glorieux martyre le 13 des calendes de janvier (20 décembre), son corps fut transféré à Antioche, et inhumé dans le cimetière de l’église, hors de la porte de Daphné. En cette solennité, saint Jean Chrysostome prononça un discours devant l’assemblée des fidèles. Plus tard, ses reliques furent reportées à Rome et placées avec beaucoup d’honneur dans l’église de Saint-Clément, avec le corps de ce bienheureux Pape Martyr.",
-    "texte_la": "Eódem die Translátio sancti Ignátii, Epíscopi et Mártyris, qui tértius post beátum Petrum Apóstolum Antiochénam rexit Ecclésiam; cujus corpus, ab urbe Roma, ubi ipse sub Trajáno passus fúerat, Antiochíam delátum, extra portam Daphníticam in cœmetério Ecclésiæ pósitum fuit: in qua celebritáte sanctus Joánnes Chrysóstomus conciónem ad pópulum hábuit: póstmodum vero ejus relíquiæ rursus Romam translátæ sunt, et in Ecclésia sancti Cleméntis, una cum córpore ejúsdem beatíssimi Papæ et Mártyris, summa veneratióne recónditæ."
+    "texte_la": "Eódem die Translátio sancti Ignátii, Epíscopi et Mártyris; qui, tértius post beátum Petrum Apóstolum, Antiochénam rexit Ecclésiam. Ejus corpus ab urbe Roma, ubi ipse, sub Trajáno, glorióse martýrium tertiodécimo Kaléndas Januárii consummáverat, Antiochíam delátum, ibídem, in cœmetério Ecclésiæ, extra portam Daphníticam, pósitum fuit; in qua celebritáte sanctus Joánnes Chrysóstomus conciónem ad pópulum hábuit. Póstmodum vero ejus relíquiæ rursus Romam translátæ sunt, et in Ecclésia sancti Cleméntis, una cum córpore ejúsdem beatíssimi Papæ et Mártyris, summa veneratióne recónditæ."
    }
   ]
  },
@@ -1966,12 +1966,12 @@
    {
     "cle": "Zephyrini-Ipsius",
     "texte": "À Rome, l’anniversaire de saint Zéphyrin, Pape et Martyr. Sa fête se célèbre le 7 des calendes de septembre (26 août).",
-    "texte_la": "Romæ sancti Zephyríni Papæ et Mártyris."
+    "texte_la": "Romæ natális sancti Zephyríni, Papæ et Mártyris. Ipsíus tamen festum recólitur séptimo Kaléndas Septémbris."
    },
    {
     "cle": "Ignatii",
     "texte": "De plus à Rome, la passion de saint Ignace, Évêque et Martyr. Le troisième après le bienheureux Apôtre Pierre, il gouverna l’Église d’Antioche. Durant la persécution de Trajan, il fut condamné aux bêtes et envoyé à Rome chargé de chaines. Là, au milieu du Sénat qui siégeait autour de lui, il fut d’abord soumis à d’horribles supplices, puis exposé aux lions, qui le broyèrent sous leurs dents et en firent une hostie du Christ. Sa fête se célèbre le jour des calendes de février (1er février).",
-    "texte_la": "Natális sancti Ignátii, Epíscopi et Mártyris, qui tértius post beátum Apóstolum Petrum Antiochénam rexit Ecclésiam, atque, in persecutióne Trajáni damnátus ad béstias, Romam vinctus míttitur, jubénte Trajáno; ubi, circumsedénte Senátu, immaníssimis pœnárum supplíciis primo afféctus, leónibus deínde objícitur, quorum déntibus præfocátus, hóstia Christi effícitur."
+    "texte_la": "Ibídem pássio sancti Ignátii, Epíscopi et Mártyris; qui, tértius post beátum Petrum Apóstolum, Antiochénam rexit Ecclésiam. Hic, in persecutióne Trajáni, damnátus ad béstias, Romam vinctus míttitur; ibíque, circumsedénte Senátu, immaníssimis pœnárum supplíciis primo est afféctus, dehinc objícitur leónibus, quorum déntibus præfocátus, hóstia Christi effícitur. Ejus vero festívitas Kaléndis Februárii celebrátur."
    },
    {
     "cle": "Liberati-Bajuli",
@@ -2300,7 +2300,7 @@
    {
     "cle": "Joannis-Cantii",
     "texte": "À Cracovie, en Pologne, l’anniversaire de saint Jean de Kenty, Prêtre et Confesseur. Célèbre par sa science, par son zèle pour la propagation de la foi, par ses vertus et ses miracles, il a été inscrit au nombre des saints par le souverain Pontife Clément XIII. Sa fête se célèbre le 13 des calendes de novembre (20 octobre).",
-    "texte_la": "In Polónia sancti Joánnis Cántii, Presbýteri sæculáris Confessóris, doctrína, propagándæ fídei zelo, virtútibus ac miráculis clari: cujus festum tertiodécimo Kaléndas Novémbris celebrátur."
+    "texte_la": "Cracóviæ, in Polónia, natális sancti Joánnis Cántii, Presbýteri et Confessóris, quem, doctrína, propagándæ fídei zelo, virtútibus ac miráculis clarum, Clemens Décimus tértius, Póntifex Máximus, Sanctórum número adscrípsit. Ejus autem festívitas tertiodécimo Kaléndas Novémbris celebrátur."
    },
    {
     "cle": "Gregorii",
@@ -2389,7 +2389,7 @@
    {
     "cle": "Petri-Nolasci",
     "texte": "À Barcelone, en Espagne, l’anniversaire de saint Pierre Nolasque, Confesseur, fondateur de l’Ordre de Sainte Marie de la Merci pour le rachat des captifs, célèbre par ses vertus et ses miracles. Sa fête se célèbre le cinquième jour des calendes de février (28 janvier).",
-    "texte_la": "Barcinóne, in Hispánia, natális sancti Petri Nolásci Confessóris, ac Fundatóris Ordinis beátæ Maríæ de Mercéde redemptiónis captivórum, virtúte et miráculis clari: cujus festum cólitur, jussu Alexándri Séptimi, prídie Kaléndas Februárii."
+    "texte_la": "Barcinóne, in Hispánia, item natális sancti Petri Nolásci Confessóris, qui Fundátor éxstitit Ordinis beátæ Maríæ de Mercéde redemptiónis captivórum, ac virtúte et miráculis cláruit. Ipsíus autem festum cólitur quinto Kaléndas Februárii."
    },
    {
     "cle": "Eugeniae",
@@ -2703,7 +2703,7 @@
    {
     "cle": "Crescentis",
     "texte": "À Vienne, en Gaule, la commémoraison de saint Crescent, Évêque et Martyr, disciple du bienheureux Apôtre Paul et premier Évêque de Vienne. Son anniversaire est célébré le 5 des calendes de juillet (27 juin).",
-    "texte_la": "Viénnæ, in Gállia, sancti Crescéntis, discípuli beáti Pauli Apóstoli, et primi ejúsdem civitátis Epíscopi."
+    "texte_la": "Viénnæ, in Gállia, Commemorátio sancti Crescéntis, Epíscopi et Mártyris, qui fuit discípulus beáti Pauli Apóstoli ac primus ejúsdem civitátis Epíscopus, et cujus dies natális quinto Kaléndas Júlii celebrátur."
    }
   ]
  },
@@ -2932,22 +2932,22 @@
    {
     "cle": "Circumcisio-Octava",
     "texte": "L’Octave de la Nativité et la Circoncision de Notre Seigneur Jésus-Christ.",
-    "texte_la": "Circumcísio ejúsdem Dómini nostri Jesu Christi."
+    "texte_la": "Circumcísio Dómini nostri Jesu Christi, et Octáva Nativitátis ejúsdem."
    },
    {
     "cle": "Octava-Nativitatis",
     "texte": "@:Circumcisio-Octava",
-    "texte_la": "Octáva Nativitátis Dómini nostri Jesu Christi."
+    "texte_la": null
    },
    {
     "cle": "Martinae",
     "texte": "À Rome, la passion de sainte Martine, Vierge et Martyre. Sous l’empereur Alexandre, elle endura divers genres de tourments, et, finalement frappée par le glaive, elle obtint la palme du martyre. Sa fête se célèbre le 3 des calendes de février (30 janvier).",
-    "texte_la": "Romæ pássio sanctæ Martínæ, Vírginis et Mártyris; quæ, sub Alexándro Imperatóre, divérsis tormentórum genéribus cruciáta, tandem, gládio percússa, martýrii palmam adépta est."
+    "texte_la": "Romæ pássio sanctæ Martínæ, Vírginis et Mártyris; quæ, sub Alexándro Imperatóre, divérsis tormentórum genéribus cruciáta, tandem, gládio percússa, martýrii palmam adépta est. Ipsíus vero festum tértio Kaléndas Februárii recólitur."
    },
    {
     "cle": "Basilii",
     "texte": "À Césarée de Cappadoce, la mise au tombeau de saint Basile, surnommé le Grand, Évêque, Confesseur et Docteur de l’Église, qui, au temps de l’empereur Valens, remarquable par sa science et par sa sagesse et orné de toutes les vertus, brilla d’un vif éclat et montra une constance invincible dans la défense de l’Église contre les ariens et les macédoniens. Sa fête se célèbre plus spécialement le 18 des calendes de juillet (14 juin), jour de son ordination à l’épiscopat.",
-    "texte_la": "Cæsaréæ, in Cappadócia, deposítio sancti Basilíi Epíscopi, cujus celébritas décimo octávo Kaléndas Júlii, qua die ordinátus fuit Epíscopus, potíssimum recólitur."
+    "texte_la": "Cæsaréæ, in Cappadócia, deposítio sancti Basilíi, cognoménto Magni, Epíscopi, Confessóris et Ecclésiæ Doctóris; qui, témpore Valéntis Imperatóris, doctrína et sapiéntia insignítus omnibúsque virtútibus exornátus, mirabíliter effúlsit, et Ecclésiam advérsus Ariános et Macedoniános inexpugnábili constántia deféndit. Ejus autem festívitas potíssimum ágitur décimo octávo Kaléndas Júlii, quo die Epíscopus ordinátus est."
    },
    {
     "cle": "Bonfilii",
@@ -3228,7 +3228,7 @@
    {
     "cle": "Titi",
     "texte": "En Crète, l’anniversaire de saint Tite. Ordonné Évêque de cette île par l’Apôtre Paul, il y remplit très fidèlement le ministère de la prédication, y finit heureusement ses jours et fut inhumé dans l’église même dont le bienheureux Apôtre l’avait établi le digne ministre. Sa fête se célèbre le 8 des ides de février (6 février).",
-    "texte_la": "In Creta natális sancti Titi, qui, ab Apóstolo Paulo Epíscopus Creténsium ordinátus, et, post prædicatiónis offícium fidelíssime consummátum, finem beátum adéptus, in ea sepúltus est Ecclésia, ubi a beáto Apóstolo dignus miníster fúerat constitútus."
+    "texte_la": "In Creta natális sancti Titi, qui, ab Apóstolo Paulo Epíscopus Creténsium ordinátus, et, post prædicatiónis offícium fidelíssime consummátum, finem beátum adéptus, in ea sepúltus est Ecclésia, ubi a beáto Apóstolo dignus miníster fúerat constitútus. Ipsíus tamen festívitas octávo Idus Februárii celebrátur."
    },
    {
     "cle": "Prisci-Priscilliani",
@@ -3319,7 +3319,7 @@
    {
     "cle": "Eduardi-Anglorum",
     "texte": "En Angleterre, l’anniversaire de saint Édouard, roi d’Angleterre et Confesseur. Il fut remarquable par sa vertu de chasteté et le don des miracles. Par décision du Pape Innocent XI, sa fête principale est célébrée le 3 des ides d’octobre (13 octobre), jour de la translation de son saint corps.",
-    "texte_la": "In Anglia natális sancti Eduárdi, Regis Anglórum et Confessóris; qui virtúte castitátis et grátia miraculórum fuit insígnis."
+    "texte_la": "In Anglia natális sancti Eduárdi, Regis Anglórum et Confessóris; qui virtúte castitátis et grátia miraculórum fuit insígnis. Ejus autem festívitas, ex decréto Innocéntii Papæ Undécimi, tértio Idus Octóbris, quo die sacrum ejus corpus translátum fuit, potíssimum celebrátur."
    },
    {
     "cle": "Plurimorum-Martyrum",
@@ -3410,7 +3410,7 @@
    {
     "cle": "Raymundi-Penafort",
     "texte": "À Barcelone, en Espagne, l’anniversaire de saint Raymond de Pennafort, de l’Ordre des Frères Prêcheurs, Confesseur, célèbre par son savoir et par sa sainteté. Sa fête se célèbre le 10 des calendes de février (23 janvier).",
-    "texte_la": "Barcinóne sancti Raymúndi de Peñáfort, Ordinis Prædicatórum, sanctitáte et doctrína célebris; festívus vero ejus dies décimo Kaléndas Februárii recólitur."
+    "texte_la": "Barcinóne, in Hispánia, item natális sancti Raymúndi de Peñáfort, ex Ordine Prædicatórum, Confessóris, doctrína et sanctitáte célebris. Ipsíus vero festum décimo Kaléndas Februárii celebrátur."
    },
    {
     "cle": "Plurimorum-Martyrum",
@@ -3499,7 +3499,7 @@
    {
     "cle": "Canuti",
     "texte": "Au Danemark, saint Canut, roi et Martyr.",
-    "texte_la": "In Dánia sancti Canúti, Regis et Mártyris: ejus autem festívitas quartodécimo Kaléndas Februárii celebrátur."
+    "texte_la": "In Dánia sancti Canúti, Regis et Mártyris."
    },
    {
     "cle": "Crispini",
@@ -3735,7 +3735,7 @@
    {
     "cle": "Pauli",
     "texte": "Dans la Thébaïde, l’anniversaire du bienheureux Paul, premier Ermite, Confesseur. Depuis l’âge de seize ans jusqu’à sa cent treizième année, il vécut seul au désert. Saint Antoine vit son âme portée au ciel par les Anges, et placée parmi les chœurs des Apôtres et des Prophètes. Sa fête se célèbre le 18 des calendes de février (15 janvier).",
-    "texte_la": "In Thebáide natális beáti Pauli, primi Eremítæ, Confessóris, qui, a sextodécimo ætátis suæ anno usque ad centésimum décimum tértium, solus in erémo permánsit; cujus ánimam, inter Apostolórum et Prophetárum choros, ad cælum ferri ab Angelis sanctus Antónius vidit."
+    "texte_la": "In Thebáide natális beáti Pauli, primi Eremítæ, Confessóris, qui, a sextodécimo ætátis suæ anno usque ad centésimum décimum tértium, solus in erémo permánsit; cujus ánimam, inter Apostolórum et Prophetárum choros, ad cælum ferri ab Angelis sanctus Antónius vidit. Ejus autem festívitas décimo octávo Kaléndas Februárii celebrátur."
    },
    {
     "cle": "Nicanoris",
@@ -3765,12 +3765,12 @@
    {
     "cle": "Petri-Urseoli",
     "texte": "Au monastère de Cuxa, en France, l’anniversaire de saint Pierre Urséol, Confesseur. D’abord doge de Venise, ensuite Moine de l’Ordre de saint Benoît, il fut célèbre par sa piété et ses vertus.",
-    "texte_la": "In monastério Cuxanénsi natális sancti Petri Urséoli Confessóris, ántea Venetiárum Ducis, et deínde Mónachi Ordinis sancti Benedícti, pietáte et virtútibus clari, cujus festum recólitur décimo nono Kaléndas Februárii."
+    "texte_la": "In monastério Cuxanénsi, in Gállia, natális sancti Petri Urséoli Confessóris, qui, ántea Venetiárum Dux et deínde Monáchus ex Ordine sancti Benedícti, pietáte et virtútibus cláruit."
    },
    {
     "cle": "Gregorii-Decimi",
     "texte": "À Arezzo, en Toscane, le bienheureux Grégoire X, natif de Plaisance. Étant Archidiacre de Liège, il fut proclamé souverain Pontife, tint le second Concile de Lyon, reçut les Grecs dans l’unité de la Foi, calma les dissentiments des chrétiens, décida la reconquête de la Terre Sainte et mérita bien de toute l’Église, qu’il gouverna très saintement.",
-    "texte_la": "Arétii, in Etrúria, beáti Gregórii Décimi, Placentíni, qui, ex Archidiácono Leodiénsi Summus Póntifex renuntiátus, Concílium Lugdunénse secúndum celebrávit, Græcísque ad unitátem fídei recéptis, compósitis Christianórum dissídiis, Terræ Sanctæ recuperatióne institúta, Ecclésiam sanctíssime gubernávit."
+    "texte_la": "Arétii, in Túscia, Beáti Gregórii Décimi, civis Placentíni, qui, ex Archidiácono Leodiénsi Summus Póntifex renuntiátus, Concílium Lugdunénse secúndum celebrávit, Græcísque ad unitátem fídei recéptis, compósitis Christianórum dissídiis, Terræ Sanctæ recuperatióne institúta, de universáli Ecclésia, quam sanctíssime gubernávit, óptime méritus est."
    }
   ]
  },
@@ -3814,7 +3814,7 @@
    {
     "cle": "Melchiadis",
     "texte": "À Rome encore, l’anniversaire de saint Melchiade, Pape et Martyr. Il eut beaucoup à souffrir pendant la persécution de Maximien, et la paix ayant été rendue à l’Église, il s’endormit dans le Seigneur. Sa fête se célèbre le 4 des ides de décembre (10 décembre).",
-    "texte_la": "Romæ sancti Melchíadis Papæ, qui, in persecutióne Maximiáni, multa passus, réddita Ecclésiæ pace, quiévit in Dómino."
+    "texte_la": "Item Romæ natális sancti Melchíadis, Papæ et Mártyris; qui multa, in persecutióne Maximiáni, passus est, atque, réddita Ecclésiæ pace, quiévit in Dómino. Ipsíus autem festívitas quarto Idus Decémbris celebrátur."
    },
    {
     "cle": "Alexandri",
@@ -3992,12 +3992,12 @@
    {
     "cle": "Hilarii",
     "texte": "À Poitiers, en France, l’anniversaire de saint Hilaire, Évêque et Confesseur. Pour avoir défendu avec énergie la Foi catholique, il fut relégué pendant quatre ans en Phrygie, où, entre autres miracles, il ressuscita un mort. Le souverain Pontife Pie IX l’a déclaré et confirmé Docteur de l’Église universelle. Sa fête se célèbre le jour suivant.",
-    "texte_la": "Pictávis, in Gállia, natális sancti Hilárii, Epíscopi et Confessóris; qui, ob cathólicam fidem, quam strénue propugnávit, quadriénnio apud Phrýgiam relegátus, ibi, inter ália mirácula, mortúum suscitávit."
+    "texte_la": "Pictávis, in Gállia, natális sancti Hilárii, Epíscopi et Confessóris; qui, ob cathólicam fidem, quam strénue propugnávit, quadriénnio apud Phrýgiam relegátus, ibi, inter ália mirácula, mortúum suscitávit. Eum Pius Nonus, Póntifex Máximus, universális Ecclésiæ Doctórem declarávit et confirmávit. Ipsíus autem festum sequénti die celebrátur."
    },
    {
     "cle": "Remigii-Hic",
     "texte": "À Reims, en France, l’anniversaire de saint Rémi, Évêque et Confesseur. Il convertit au Christ la nation des Francs, après avoir lavé dans les eaux du baptême et initié aux mystères de la foi leur roi Clovis. Ayant passé de nombreuses années dans l’épiscopat, devenu célèbre par sa sainteté et l’éclat des miracles, il quitta cette vie. Sa fête est célébrée aux calendes d’octobre (1er octobre), jour de la translation de son saint corps.",
-    "texte_la": "Rhemis, in Gállia, sancti Remígii, Epíscopi et Confessóris, qui gentem Francórum convértit ad Christum, Clodovéo ipsórum Rege sacro fonte baptizáto et fídei sacraméntis initiáto: et, cum annos plúrimos in Episcopátu explésset, sanctitáte et miraculórum virtúte conspícuus, decéssit e vita Idibus Januárii: ejus tamen festívitas hac die recólitur, qua sacrum ipsíus corpus póstea fuit translátum."
+    "texte_la": "Rhemis, in Gállia, item natális sancti Remígii, Epíscopi et Confessóris. Hic gentem Francórum convértit ad Christum, Clodóveo, ipsórum Rege, sacris baptismátis undis et fídei sacraméntis initiáto; et, cum annos plúrimos in Episcopátu explésset, sanctitáte et miraculórum glória conspícuus, decéssit e vita. Ejus vero festívitas Kaléndis Octóbris potíssimum recólitur, quo die sacrum ipsíus corpus translátum fuit."
    },
    {
     "cle": "Militum-Quadraginta",
@@ -4047,17 +4047,7 @@
    {
     "cle": "Octava-Epiphaniae",
     "texte": "Le lendemain est l'Octave de l'Épiphanie du Seigneur.",
-    "texte_la": "Commemorátio Baptismátis Dómini nostri Jesu Christi."
-   },
-   {
-    "cle": "Octava-Epiphaniae",
-    "texte": "La Commémoration du baptême de Notre-Seigneur Jésus-Christ.",
-    "texte_la": "Commemorátio Baptismátis Dómini nostri Jesu Christi."
-   },
-   {
-    "cle": "Octava-Epiphaniae",
-    "texte": "La Commémoration du baptême de Notre-Seigneur Jésus-Christ.",
-    "texte_la": "Commemorátio Baptismátis Dómini nostri Jesu Christi."
+    "texte_la": "Octáva Epiphániæ Dómini."
    }
   ]
  },
@@ -4391,7 +4381,7 @@
    {
     "cle": "Juliani",
     "texte": "Sur les confins de la région d’Édesse, en Mésopotamie, saint Julien, Ermite, surnommé Sabas. Sous l’empereur Valens, il releva par la puissance de ses miracles la Foi catholique presque éteinte à Antioche.",
-    "texte_la": "In Sýria sancti Juliáni Sabæ senióris, qui, Valéntis Imperatóris témpore, fidem cathólicam Antiochíæ pene collápsam virtúte miraculórum eréxit."
+    "texte_la": "In fínibus Edessénæ regiónis, in Mesopotámia, sancti Juliáni Eremítæ, cognoménto Sabæ, qui, Valéntis Imperatóris témpore, fidem cathólicam, Antiochíæ ferme collápsam, virtúte miraculórum eréxit."
    },
    {
     "cle": "Diodori-Mariani",
@@ -4442,7 +4432,7 @@
    {
     "cle": "Priscae",
     "texte": "À Rome, la passion de sainte Prisque, Vierge et Martyre, qui, sous l’empereur Claude, reçut la couronne du martyre après de nombreux tourments.",
-    "texte_la": "Romæ pássio sanctæ Priscæ, Vírginis et Mártyris; quæ sub Cláudio Imperatóre, post multa torménta, martýrio coronáta est."
+    "texte_la": "Ibídem pássio sanctæ Priscæ, Vírginis et Mártyris; quæ sub Cláudio Imperatóre, post multa torménta, martýrio coronáta est."
    },
    {
     "cle": "Mosei-Ammonii",
@@ -4533,7 +4523,7 @@
    {
     "cle": "Canuti",
     "texte": "Le même jour, saint Canut, roi et Martyr.",
-    "texte_la": "Sancti Canúti, Regis et Mártyris, cujus dies natális ágitur séptimo Idus Januárii."
+    "texte_la": "Item sancti Canúti, Regis et Mártyris."
    },
    {
     "cle": "Germanici",
@@ -4812,7 +4802,7 @@
    {
     "cle": "Raymundi-Penafort",
     "texte": "Saint Raymond de Pennafort, de l’Ordre des Frères Prêcheurs, Confesseur, dont l’anniversaire est mentionné le 8 des ides de janvier (6 janvier).",
-    "texte_la": "Barcinóne sancti Raymúndi de Peñáfort; de ejus autem natáli ágitur séptimo Idus Januárii."
+    "texte_la": "Sancti Raymúndi de Péñafort, ex Ordine Prædicatórum, Confessóris, cujus dies natális octávo Idus Januárii recólitur."
    },
    {
     "cle": "Emerentianae",
@@ -5117,12 +5107,12 @@
    {
     "cle": "Joannis-Chrysostomi",
     "texte": "Saint Jean Chrysostome, Évêque de Constantinople, Confesseur et Docteur de l’Église, céleste patron des orateurs sacrés. Il s’endormit dans le Seigneur le 18 des calendes d’octobre (14 septembre). Sous Théodose le Jeune, son saint corps fut transféré en ce jour à Constantinople, puis de là à Rome, où il repose dans la basilique du prince des Apôtres.",
-    "texte_la": "Constantinópoli sancti Joánnis Epíscopi, propter áureum eloquéntiæ flumen cognoménto Chrysóstomi, qui verbo et exémplo Christiánæ religióni plúrimum prófuit, et, post multos labóres, in exsílio vitam finívit. Ejus sacrum corpus, sub Theodósio junióre, hac die Constantinópolim, inde póstea Romam translátum, in Basílica Príncipis Apostolórum cónditum fuit."
+    "texte_la": "Sancti Joánnis Chrysóstomi, Epíscopi Constantinopolitáni, Confessóris et Ecclésiæ Doctóris, cæléstis Oratórum sacrórum Patróni; qui décimo octávo Kaléndas Octóbris obdormívit in Dómino. Ejus sacrum corpus, sub Theodósio junióre, hac die Constantinópolim, inde póstea Romam translátum fuit, et in Basílica Príncipis Apostolórum cónditum."
    },
    {
     "cle": "Angelae-Merici",
     "texte": "À Brescia, l’anniversaire de sainte Angèle Mérici, Vierge, du Tiers-Ordre de saint François. Elle fonda la Société des Vierges de sainte Ursule, dont le soin principal est de diriger les jeunes filles dans les voies du Seigneur. Sa fête se célèbre aux calendes de juin (1er juin).",
-    "texte_la": "Bríxiæ sanctæ Angelæ Meríci Vírginis, Institutrícis Societátis Moniálium sanctæ Ursulæ, quarum præcípuum munus esset dirígere adolescéntulas in vias Dómini. Ejus festum prídie Kaléndas Júnii Pius Séptimus recoléndum indúlsit."
+    "texte_la": "Bríxiæ natális sanctæ Angelæ Meríci Vírginis, ex tértio Ordine sancti Francísci, quæ Societátem Vírginum sanctæ Ursulæ instítuit, quarum præcípuum munus esset dirígere adolescéntulas in vias Dómini. Ejus tamen festívitas, ex decréto Pii Papæ Duodécimi, Kaléndas Júnii celebrátur."
    },
    {
     "cle": "Juliani",
@@ -5203,7 +5193,7 @@
    {
     "cle": "Petri-Nolasci",
     "texte": "Saint Pierre Nolasque, Confesseur, fondateur de l’Ordre de la Bienheureuse Marie de la Merci pour le rachat des captifs. Il s’endormit dans le Seigneur le 8 des calendes de janvier (25 décembre).",
-    "texte_la": "In Hispánia sancti Petri Nolásco Confessóris, qui obdormívit in Dómino octávo Kaléndas Januárii."
+    "texte_la": "Sancti Petri Nolásci Confessóris, qui Ordinis beátæ Maríæ de Mercéde redemptiónis captivórum éxstitit Fundátor, et octávo Kaléndas Januárii obdormívit in Dómino."
    },
    {
     "cle": "Agnetis",
@@ -5213,7 +5203,7 @@
    {
     "cle": "Cyrilli",
     "texte": "À Alexandrie, l’anniversaire de saint Cyrille, Évêque de cette ville, Confesseur et Docteur de l’Église. Très célèbre défenseur de la Foi catholique, remarquable par sa doctrine et sa sainteté, il reposa en paix. Sa fête se célèbre le 5 des ides de février (9 février).",
-    "texte_la": "Item sancti Cyrílli, ejúsdem urbis Epíscopi, qui, cathólicæ fídei præclaríssimus propugnátor, doctrína et sanctitáte illústris quiévit in pace."
+    "texte_la": "Alexandríæ natális sancti Cyrílli, ejúsdem urbis Epíscopi, Confessóris et Ecclésiæ Doctóris; qui, cathólicæ fídei præclaríssimus propugnátor, doctrína et sanctitáte illústris quiévit in pace. Ejus tamen festívitas quinto Idus Februárii celebrátur."
    },
    {
     "cle": "Flaviani",
@@ -5307,7 +5297,7 @@
    {
     "cle": "Francisci-Salesii",
     "texte": "Saint François de Sales, Évêque de Genève, Confesseur et Docteur de l’Église, patron spécial auprès de Dieu de tous les écrivains catholiques, qui, par les journaux et autres périodiques, expliquent, propagent et défendent la doctrine chrétienne. Il s’en alla au ciel le 5 des calendes de janvier (28 décembre), mais c’est en ce jour qu’on l’honore plus particulièrement, à l’occasion de la translation de son corps.",
-    "texte_la": "Lugdúni, in Gállia, sancti Francísci Salésii, Epíscopi Gebennénsis, Confessóris et Doctóris, de quo ágitur quinto Kaléndas Januárii."
+    "texte_la": "Sancti Francísci Salésii, Epíscopi Gebennénsis, Confessóris et Ecclésiæ Doctóris, ómnium Scriptórum catholicórum, diáriis aliísve scriptis in vulgus edéndis sapiéntiam Christiánam illustrántium ac provehéntium et tutántium, peculiáris apud Deum Patróni; qui migrávit in cælum quinto Kaléndas Januárii, sed hac die, ob Translatiónem córporis ejus, potíssimum cólitur."
    },
    {
     "cle": "Valerii",
@@ -5671,7 +5661,7 @@
    {
     "cle": "Aproniani-Commentariensis",
     "texte": "À Rome, sur la voie Salaria, la passion de saint Apronien, greffier. Étant encore païen, au moment où il tirait Sisinnius de prison pour le conduire au préfet Laodicius, il entendit une voix du ciel disant : « Venez, les bénis de mon Père, possédez le royaume qui vous a été préparé dès le commencement du monde. » Il crut, reçut le baptême, et, plus tard, frappé de la sentence capitale, il finit ses jours en confessant le Seigneur.",
-    "texte_la": "Romæ, via Salária, pássio sancti Aproniáni Commentariénsis, qui, adhuc Gentílis, cum sanctum Sisínium e cárcere edúceret ut Laodício Præfécto præsentáret, vocémque de cælo factam audíret: « Veníte, benedícti Patris mei, percípite regnum, quod vobis parátum est a constitutióne mundi », credens baptizátur, et póstea, in confessióne Dómini, vitæ finem senténtia capitáli accépit."
+    "texte_la": "Romæ, via Salária, pássio sancti Aproniáni Commentariénsis, qui, adhuc Gentílis, cum sanctum Sisínium e cárcere edœceret ut Laodício Præfécto præséntaret, vocémque de cælo factam audíret: « Veníte, benedícti Patris mei, percípite regnum, quod vobis parátum est a constitutióne mundi », credens baptizátur, et póstea, in confessióne Dómini, vitæ finem senténtia capitáli accépit."
    },
    {
     "cle": "Fortunati-Feliciani",
@@ -5691,12 +5681,7 @@
    {
     "cle": "Catharinae-Ricciis",
     "texte": "À Prato, en Toscane, sainte Catherine de Ricci, Vierge de Florence, de l’Ordre de saint Dominique, remarquable par l’abondance des dons célestes. Elle a été inscrite au catalogue des saintes Vierges par le souverain Pontife Benoît XIV.",
-    "texte_la": "Prati, in Etrúria, sanctæ Catharínæ de Rícciis, Vírginis Florentínæ, ex Ordine Prædicatórum, ob cæléstium donórum cópiam insígnis; quam Benedíctus Décimus quartus, Póntifex Máximus, sanctárum Vírginum fastis adscrípsit."
-   },
-   {
-    "cle": "Catharinae-Ricciis",
-    "texte": "À Prati, en Toscane, Catherine de Ricci, Vierge de Florence, de l'Ordre des Prêcheurs, illustre par le nombre de ses dons célestes, que le pape Benoît XIV ajouta au nombre des Saintes Vierges. Elle mourut comblée de grâces et de mérites le 2 février, mais sa fête est célébrée aujourd'hui.",
-    "texte_la": "Prati, in Etrúria, sanctæ Catharínæ de Rícciis, Vírginis Florentínæ, ex Ordine Prædicatórum, ob cæléstium donórum cópiam insígnis; quam Benedíctus Décimus quartus, Póntifex Máximus, sanctárum Vírginum fastis adscrípsit."
+    "texte_la": "Prati, in Etrœria, sanctæ Catharínæ de Rícciis, Vírginis Florentínæ, ex Ordine Prædicatórum, ob cæléstium donórum cópiam insígnis; quam Benedíctus Décimus quartus, Póntifex Máximus, sanctárum Vírginum fastis adscrípsit."
    },
    {
     "cle": "Joannae-Lestonnac",
@@ -5939,7 +5924,7 @@
    {
     "cle": "Viginti-Sex-Martyrum",
     "texte": "À Nagasaki, au Japon, la passion de vingt-six Martyrs, parmi lesquels trois Prêtres, un clerc et deux laïcs appartenaient à l’Ordre des Frères Mineurs, trois autres, et parmi eux un clerc, étaient membres de la Compagnie de Jésus, dix-sept étaient tertiaires de l’Ordre de saint François. Tous ces athlètes, morts en croix et percés de lances pour la Foi catholique, succombèrent glorieusement en chantant les louanges divines et en continuant de prêcher leur Foi. Ils ont été inscrits au catalogue des saints par le souverain Pontife Pie IX.",
-    "texte_la": "In regno Japóniæ pássio vigínti sex Mártyrum, qui pro cathólica fide in crucem acti, et lanceárum íctibus perfóssi, inter divínas laudes ejusdémque fídei prædicatiónem glorióse occubuérunt; et a Pio nono, Pontífice Máximo, Sanctórum fastis adscrípti sunt."
+    "texte_la": "Nangasáchii, in Japónia, pássio vigínti sex Mártyrum, e quibus tres Sacerdótes atque unus Cléricus et duo Láici ad Ordinem Minórum, tres, et in eis unus quidem Cléricus, ad Societátem Jesu, ac septémdecim ad tértium sancti Francísci Ordinem revocántur. Hi omnes pro cathólica fide, in crucem acti et lanceárum íctibus perfóssi, inter divínas laudes ejusdémque fídei prædicatiónem, glorióse occubuérunt; et a Pio nono, Pontífice Máximo, Sanctórum fastis adscrípti sunt."
    },
    {
     "cle": "Plurimorum-Martyrum",
@@ -6189,7 +6174,7 @@
    {
     "cle": "Hieronymi-Aemiliani",
     "texte": "À Somasque, au territoire de Bergame, l’anniversaire de saint Jérôme Émilien, Confesseur, fondateur de la Congrégation des Somasques. Il se rendit célèbre par de nombreux miracles opérés pendant sa vie et après sa mort. Le souverain Pontife Clément XIII l’a inscrit au catalogue des saints, et le Pape Pie XI l’a élu et proclamé patron auprès de Dieu de tous les orphelins et enfants abandonnés. Sa fête se célèbre le 13 des calendes d’août (20 juillet).",
-    "texte_la": "Item sancti Hierónymi Æmiliáni Confessóris, Congregatiónis Somáschæ Fundatóris, qui sexto Idus Februárii obdormívit in Dómino, et a Cleménte Décimo tértio inter Sanctos fuit relátus, ejus festo assignáto tertiodécimo Kaléndas Augústi."
+    "texte_la": "Somáschæ, in território Bergoménsi, natális sancti Hierónymi Æmiliáni Confessóris, qui Congregatiónis Somáschæ Fundátor éxstitit; atque, plúribus in vita et post mortem miráculis illústris, a Cleménte Décimo tértio, Pontífice Máximo, Sanctórum fastis adscríptus est, et a Pio Papa Undécimo universális orphanórum ac derelíctæ juventútis Patrónus apud Deum eléctus et declarátus. Ejus tamen festívitas tertiodécimo Kaléndas Augústi recólitur."
    },
    {
     "cle": "Pauli-Lucii",
@@ -6503,7 +6488,7 @@
    {
     "cle": "Desiderii",
     "texte": "À Vienne, en France, la translation du corps de saint Didier, Évêque et Martyr, du territoire de Lyon où il avait autrefois enduré le martyre, le 10 des calendes de juin (23 mai).",
-    "texte_la": "Lugdúni sancti Desidérii, Epíscopi Viennénsis et Mártyris."
+    "texte_la": "Viénnæ, in Gállia, Translátio córporis sancti Desidérii, Epíscopi et Mártyris, ex território Lugdunénsi, in quo ipse olim passus fúerat décimo Kaléndas Júnii."
    }
   ]
  },
@@ -6559,7 +6544,7 @@
    {
     "cle": "Sanctorum-Fundatorum",
     "texte": "Les Sept saints Fondateurs de l’Ordre des Servites de la Bienheureuse Vierge Marie, Confesseurs, dont la mise au tombeau est mentionnée à leurs jours respectifs. Un même esprit de vraie fraternité les unissait pendant leur vie. La vénération du peuple les a entourés, sans les séparer, après leur mort. Le souverain Pontife Léon XIII les a pareillement inscrits ensemble au catalogue des saints.",
-    "texte_la": "In Etrúria, in Monte Senário, sanctórum septem Fundatórum Ordinis Servórum beátæ Maríæ Vírginis, qui, post aspérrimum vitæ genus, méritis et prodígiis clari, pretiósam in Dómino mortem obiérunt. Quos autem in vita unus veræ fraternitátis spíritus sociávit, et indivísa post óbitum pópuli venerátio prosecúta est, Leo Décimus tértius una páriter Sanctórum fastis accénsuit."
+    "texte_la": "Sanctórum septem Fundatórum Ordinis Servórum beátæ Maríæ Vírginis, Confessórum, quorum deposítio respectívis diébus recólitur. Quos autem in vita unus veræ fraternitátis spíritus sociávit, et indivísa post óbitum venerátio pópuli prosecúta est, eos Leo Décimus tértius, Póntifex Máximus, una páriter Sanctórum fastis accénsuit."
    },
    {
     "cle": "Damiani",
@@ -7417,7 +7402,7 @@
    {
     "cle": "Margaritae",
     "texte": "À Cortone, en Toscane, sainte Marguerite, du Tiers-Ordre de saint François. Par une admirable pénitence et par des larmes abondantes, elle effaça sans relâche les taches de sa vie antérieure. Son corps, merveilleusement conservé sans corruption, exhale une suave odeur, opère de fréquents miracles et est entouré à Cortone de beaucoup d’honneurs.",
-    "texte_la": "Cortónæ, in Túscia, sanctæ Margarítæ, Tértii Ordinis sancti Francísci, cujus corpus per quátuor et ámplius sǽcula mirabíliter incorrúptum, suávem spirans odórem, et crebris miráculis clarum, ibídem magno cum honóre cólitur."
+    "texte_la": "Cortónæ, in Túscia, sanctæ Margarítæ, ex tértio Ordine sancti Francísci; quæ admirábili pæniténtia et ubérrimis lácrimis máculas anteáctæ vitæ indesinénter abstérsit. Ipsíus corpus, mirabíliter incorrúptum, suávem spirans odórem et crebris miráculis clarum, ibídem magno cum honóre cólitur."
    },
    {
     "cle": "Petri",
@@ -7477,12 +7462,12 @@
    {
     "cle": "Petri-Damiani",
     "texte": "Saint Pierre Damien, de l’Ordre des Camaldules, Cardinal et Évêque d’Ostie, Confesseur et Docteur de l’Église. Il s’envola au ciel la veille de ce jour.",
-    "texte_la": "Favéntiæ sancti Petri Damiáni, Cardinális et Epíscopi Ostiénsis, doctrína et sanctitáte célebris, quem Leo Papa Duodécimus Ecclésiæ Doctórem declarávit."
+    "texte_la": "Sancti Petri Damiáni, ex Ordine Camaldulénsi, Cardinális et Epíscopi Ostiénsis, Confessóris et Ecclésiæ Doctóris, qui evolávit in cælum prídie hujus diéi."
    },
    {
     "cle": "Polycarpi",
     "texte": "À Smyrne, l’anniversaire de saint Polycarpe, disciple du bienheureux Apôtre Jean. Ordonné par celui-ci Évêque de Smyrne, il devint le chef de toute l’Asie. Dans la suite, sous Marc Antonin et Lucius Aurèle Commode, pendant que dans l’amphithéâtre siégeait le proconsul et que tout le peuple vociférait contre lui, Polycarpe fut livré aux flammes. Mais le feu ne lui ayant porté aucune atteinte, on le frappa du glaive et il reçut ainsi la couronne du martyre. Avec lui et dans la même ville de Smyrne, subirent aussi le martyre douze autres chrétiens venus de Philadelphie. La fête de saint Polycarpe se célèbre le 7 des calendes de février (26 janvier).",
-    "texte_la": "Smyrnae natalis sancti Polycarpi, qui, beati Joannis Apostoli discipulus, et ab eo ejusdem civitatis Episcopus ordinatus, totius Asiae Princeps fuit. Postea, sub Marco Antonino et Lucio Aurelio Commodo, sedente Proconsule et universo populo in theatro adversus eum personante, igni traditus est; et, cum ab igne minime laederetur, martyrii coronam, gladio confossus, accepit. Cum illo etiam alii duodecim, qui ex Philadelphia venerant, in eadem Smyrnensi urbe, martyrio consummati sunt. Ipsius tamen Polycarpi festum septimo Kalendas Februare celebratur."
+    "texte_la": "Smyrnæ natális sancti Polycárpi, qui, beáti Joánnis Apóstoli discípulus, et ab eo ejúsdem civitátis Epíscopus ordinátus, totíus Asiæ Princeps fuit. Póstea, sub Marco Antoníno et Lúcio Aurélio Cómmodo, sedénte Procónsule et univérso pópulo in theátro advérsus eum personánte, igni tráditus est; et, cum ab igne mínime læderétur, martýrii corónam, gládio confóssus, accépit. Cum illo étiam álii duódecim, qui ex Philadélphia vénerant, in eádem Smyrnénsi urbe, martýrio consummáti sunt. Ipsíus tamen Polycárpi festum séptimo Kaléndas Februárii celebrátur."
    },
    {
     "cle": "Sireni",
@@ -7606,7 +7591,7 @@
    {
     "cle": "Joannis",
     "texte": "À Stilo, en Calabre, saint Jean, surnommé Thériste, remarquable pour le mérite et la sainteté de sa vie monastique.",
-    "texte_la": "Apud Stylum, in Calabria, sancti Joannis, cognomento Theristi, monasticae vitae laude et sanctitate insignis,"
+    "texte_la": "Apud Stylum, in Calábria, sancti Joánnis, cognoménto Therésti, monásticæ vitæ laude et sanctitáte insígnis,"
    },
    {
     "cle": "Edilberti-Cantiorum",
@@ -8455,7 +8440,7 @@
    {
     "cle": "Rosae",
     "texte": "À Viterbe, la bienheureuse Rose, Vierge, du Tiers-Ordre de saint François.",
-    "texte_la": "Vitérbii beátæ Rosæ Vírginis."
+    "texte_la": "Vitérbii beátæ Rosæ Vírginis, ex tértio Ordine sancti Francísci."
    },
    {
     "cle": "Coletae",
@@ -8519,12 +8504,12 @@
    {
     "cle": "Thomae-Aquinatis",
     "texte": "Au monastère de Fossanova, près de Terracine, en Campanie (aujourd’hui en Latium), saint Thomas d’Aquin, Confesseur et Docteur de l’Église, de l’Ordre des Prêcheurs, très illustre par la noblesse de sa naissance, la sainteté de sa vie et sa science théologique. Le Pape Léon XIII l’a proclamé patron céleste de toutes les écoles catholiques.",
-    "texte_la": "In monastério Fossæ Novæ, prope Tarracínam, in Campánia, sancti Thomæ Aquinátis, Confessóris et Ecclésiæ Doctóris, ex Ordine Prædicatórum, nobilitáte géneris, vitæ sanctitáte et Theológiæ sciéntia illustríssimi."
+    "texte_la": "In monastério Fossæ Novæ, prope Tarracínam, in Campánia, sancti Thomæ Aquinátis, Confessóris et Ecclésiæ Doctóris, ex Ordine Prædicatórum, nobilitáte géneris, vitæ sanctitáte et Theológiæ sciéntia illustríssimi; quem Leo Papa Décimus tértius cæléstem Scholárum ómnium catholicárum Patrónum declarávit."
    },
    {
     "cle": "Perpetuae-Felicitatis",
     "texte": "À Carthage, l’anniversaire des saintes Perpétue et Félicité, Martyres. Félicité étant enceinte (comme le rapporte saint Augustin), devait d’après les lois attendre d’avoir enfanté, et pendant les douleurs de l’enfantement elle laissait échapper des plaintes, mais sa joie éclata quand elle fut exposée aux bêtes. Avec elles souffrirent aussi Saturnin, Révocat et Secondule. Ce dernier expira dans la prison. Tous les autres furent tourmentés par diverses bêtes féroces, et enfin achevés par le glaive sous l’empereur Sévère. La fête des saintes Perpétue et Félicité se célèbre la veille de ce jour.",
-    "texte_la": "Tubúrbi, in Mauritánia, natális sanctárum Mártyrum Perpétuæ et Felicitátis; quæ, cum esset prægnans (ut sanctus Augustínus ait), exspectáta, juxta leges, ut páreret, dum parturiébat, dolébat, objécta féris gaudébat. Passi sunt cum eis Revocátus, Saturnínus et Secúndulus; quorum últimus quiévit in cárcere, réliqui omnes béstiis tráditi sunt, sub Sevéro Príncipe."
+    "texte_la": "Carthágine natális sanctárum Perpétuæ et Felicitátis Mártyrum; e quibus Felícitas, cum esset prægnans (ut sanctus Augustínus ait), juxta leges exspectáta ut páreret, dum parturiébat, dolébat, objécta feris gaudébat. Passi quoque sunt cum eis Sátyrus, Saturnínus, Revocátus et Secúndulus; quorum últimus quiévit in cárcere, réliqui omnes a váriis béstiis sunt vexáti, ac demum gládiorum íctibus confécti, sub Sevéro Príncipe. Sanctárum vero Perpétuæ et Felicitátis festum prídie hujus diéi recólitur."
    },
    {
     "cle": "Eubuli",
@@ -8783,7 +8768,7 @@
    {
     "cle": "Quadraginta",
     "texte": "Les saints Quarante Martyrs, dont l’anniversaire est rappelé le jour précédent.",
-    "texte_la": "Apud Sebásten Arméniæ sanctórum quadragínta Mártyrum."
+    "texte_la": "Sanctórum Quadragínta Mártyrum, quorum natális prídie hujus diéi recensétur."
    },
    {
     "cle": "Caji-Alexandri",
@@ -9124,7 +9109,7 @@
    {
     "cle": "Nicephori",
     "texte": "À Constantinople, la translation de saint Nicéphore, Évêque de cette ville et Confesseur. Son corps fut rapporté de Proconnèse, île de la Propontide, où il avait été exilé pour le culte des saintes images et où il était mort le 4 des nones de juin (2 juin). Méthode, le saint Évêque de Constantinople, l’ensevelit avec honneur dans le temple des saints Apôtres au jour anniversaire où Nicéphore avait été déporté.",
-    "texte_la": "Constantinópoli sancti Nicéphori Epíscopi, qui, paternárum traditiónum propugnátor acérrimus, Leóni Arméno Imperatóri Iconoclástæ, pro cultu sanctárum Imáginum, se constánter oppósuit; a quo mulctátus exsílio, ibídem quatuórdecim annis longum ducens martýrium, migrávit ad Dóminum."
+    "texte_la": "Constantinópoli Translátio sancti Nicéphori, Epíscopi ejúsdem urbis et Confessóris; cujus corpus e Proconnéso, Propóntidis ínsula, ubi ipse quarto Nonas Júnii ob sanctárum Imáginum cultum exsul obíerat, Constantinópolim relátum est, atque a sancto illíus civitátis Epíscopo Methódio, honorífice in templo sanctórum Apostolórum sepúltum, hac ipsa recurrénte die, in qua olim idem Nicéphorus in exsílium fúerat deportátus."
    }
   ]
  },
@@ -9707,12 +9692,7 @@
    {
     "cle": "Joseph-Sponsi",
     "texte": "En Judée, l’anniversaire de saint Joseph, époux de la Bienheureuse Vierge Marie, Confesseur et Patron de l’Église universelle. Le souverain Pontife Pie IX, accédant aux vœux et aux prières de tout l’Univers catholique, l’a proclamé patron de l’Église universelle.",
-    "texte_la": "In Judǽa natális sancti Joseph, Sponsi beatíssimæ Vírginis Maríæ."
-   },
-   {
-    "cle": "Joseph-Sponsi",
-    "texte": "En Judée, l’anniversaire de saint Joseph, époux de la Bienheureuse Vierge Marie.",
-    "texte_la": "In Judǽa natális sancti Joseph, Sponsi beatíssimæ Vírginis Maríæ."
+    "texte_la": "In Judǽa natális sancti Joseph, Sponsi beatíssimæ Vírginis Maríæ, Confessóris; quem Pius Nonus, Póntifex Máximus, votis et précibus ánnuens totíus cathólici Orbis, universális Ecclésiæ Patrónum declarávit."
    },
    {
     "cle": "Quincti-Quinctillae",
@@ -9795,7 +9775,7 @@
    {
     "cle": "Joachim",
     "texte": "En Judée, l’anniversaire de saint Joachim Confesseur, père de l’Immaculée Vierge Marie, Mère de Dieu. Sa fête se célèbre le 17 des calendes de septembre (16 août).",
-    "texte_la": "In Judǽa sancti Jóachim, patris beatíssimæ Vírginis Genitrícis Dei Maríæ."
+    "texte_la": "In Judǽa natális sancti Jóachim, patris immaculátæ Vírginis Genitrícis Dei Maríæ, Confessóris. Ipsíus tamen festum ágitur décimo séptimo Kaléndas Septémbris."
    },
    {
     "cle": "Archippi",
@@ -10114,7 +10094,7 @@
    {
     "cle": "Turibii",
     "texte": "À Lima, dans le Pérou, saint Turibe, Évêque, qui, par son zèle, propagea dans toute l’Amérique la Foi et la discipline ecclésiastique.",
-    "texte_la": "Limæ, in regno Peruáno, sancti Turíbii Archiepíscopi, cujus virtúte fides et disciplína ecclesiástica per Amerícam diffúsæ sunt: ejus festívitas recólitur quinto Kaléndas Maji."
+    "texte_la": "Limæ, in Perúvia, sancti Turíbii Epíscopi, cujus virtúte fides et disciplína ecclesiástica per Amerícam diffúsæ sunt."
    },
    {
     "cle": "Theoduli",
@@ -10242,7 +10222,7 @@
    {
     "cle": "Catharinae",
     "texte": "En Suède, sainte Catherine, Vierge, fille de sainte Brigitte.",
-    "texte_la": "In Suécia sanctæ Catharínæ Vírginis, fíliæ sanctæ Birgíttæ."
+    "texte_la": "In Suécia sanctæ Catharínæ Vírginis, quæ fuit fília sanctæ Birgíttæ."
    }
   ]
  },
@@ -11142,7 +11122,7 @@
    {
     "cle": "Ambrosii-Ecclesiae",
     "texte": "À Milan, la mise au tombeau de saint Ambroise, Évêque, Confesseur et Docteur de l’Église. Au temps de l’hérésie arienne, son zèle, joint à l’éclat de sa doctrine et de ses miracles, convertit presque toute l’Italie à la Foi Catholique. Sa fête principale se célèbre le 7 des ides de décembre (7 décembre), anniversaire du jour où il fut ordonné Évêque de Milan.",
-    "texte_la": "Medioláni deposítio sancti Ambrósii Epíscopi, Confessóris et Ecclésiæ Doctóris; cujus stúdio, inter cétera doctrínæ et miraculórum insígnia, témpore Ariánæ perfídiæ, tota fere Itália ad cathólicam fidem convérsa est."
+    "texte_la": "Medioláni deposítio sancti Ambrósii Epíscopi, Confessóris et Ecclésiæ Doctóris; cujus stúdio, inter cétera doctrínæ et miraculórum insígnia, témpore Ariánæ perfídiæ, tota fere Itália ad cathólicam fidem convérsa est. Ipsíus tamen festívitas séptimo Idus Decémbris potíssimum recólitur, quo die Epíscopus Mediolanénsis ordinátus est."
    },
    {
     "cle": "Agathopodis-Theoduli",
@@ -11220,7 +11200,7 @@
    {
     "cle": "In-Africa",
     "texte": "En Afrique, la passion des saints Martyrs qui, durant la persécution du roi arien Genséric, furent massacrés dans une église le jour de Pâques. L’un d’eux, faisant office de Lecteur, eut la gorge percée d’une flèche, alors qu’au pupitre il chantait l’Alléluia.",
-    "texte_la": "In Africa pássio sanctórum Mártyrum, qui, in persecutióne Regis Ariáni Genseríci, in die Paschæ, in Ecclésia cæsi sunt; quorum Lector, dum in púlpito «A​llelúja» cantáret, sagítta in gútture transfíxus est."
+    "texte_la": "In Africa pássio sanctórum Mártyrum, qui, in persecutióne Regis Ariáni Genseríci, in die Paschæ, in Ecclésia cæsi sunt; quorum Lector, dum in púlpito «All​elúja» cantáret, sagítta in gútture transfíxus est."
    },
    {
     "cle": "Zenonis",
@@ -11291,7 +11271,7 @@
    {
     "cle": "Petri",
     "texte": "À Milan, la passion de saint Pierre, de l’Ordre des Frères Prêcheurs, Martyr, tué par les hérétiques en haine de la Foi Catholique. Sa fête se célèbre le 3 des calendes de mai (29 avril).",
-    "texte_la": "Sancti Petri Mártyris, Ordinis Prædicatórum, ab hæréticis ob fidem cathólicam interémpti."
+    "texte_la": "Medioláni pássio sancti Petri, ex Ordine Prædicatórum, Mártyris, qui ab hæréticis, ob fidem cathólicam, interémptus est. Ipsíus tamen festívitas recólitur tértio Kaléndas Maji."
    },
    {
     "cle": "Methodii",
@@ -11372,7 +11352,7 @@
    {
     "cle": "Joannis-Baptistae",
     "texte": "À Rouen, l’anniversaire de saint Jean-Baptiste de la Salle, Prêtre et Confesseur. Fondateur de l’Institut des Frères des écoles chrétiennes, il a excellé dans l’instruction de la jeunesse, spécialement chez les pauvres, et a ainsi bien mérité et de la religion et de la société laïque. Le souverain Pontife Pie XII l’a constitué auprès de Dieu principal Patron céleste de tous les éducateurs de l’enfance et de la jeunesse. Sa fête est célébrée aux ides de mai (15 mai).",
-    "texte_la": "Rotómagi natális sancti Joánnis Baptístæ de La Salle Confessóris, qui, in erudiénda adolescéntia præsértim páupere excéllens, et de religióne civilíque societáte præcláre méritus, Fratrum Scholárum Christianárum sodalitátem instítuit."
+    "texte_la": "Rotómagi natális sancti Joánnis Baptístæ de La Salle, Presbýteri et Confessóris, qui, in erudiénda adolescéntia præsértim páupere excéllens, et de religióne civilíque societáte præcláre méritus, Fratrum Scholárum Christianárum Sodalitátem instítuit. Eum Pius Duodécimus, Póntifex Máximus, ómnium Magistrórum púeris adolescentibúsque instituéndis præcípuum apud Deum cæléstem Patrónum constítuit. Ipsíus tamen festum Idibus Maji celebrátur."
    },
    {
     "cle": "Epiphanii-Donati",
@@ -11640,7 +11620,7 @@
    {
     "cle": "Michaelis-Sanctis",
     "texte": "À Valladolid, en Espagne, saint Michel des Saints, de l’Ordre des Trinitaires déchaussés pour le rachat des captifs, Confesseur. Il s’est distingué par la pureté de sa vie, son admirable pénitence, son grand amour pour Dieu. Il a été inscrit au nombre des saints par le souverain Pontife Pie IX.",
-    "texte_la": "Vallisoléti, in Hispánia, sancti Michaélis de Sanctis Confessóris, Ordinis Discalceatórum sanctíssimæ Trinitátis redemptiónis captivórum, vitæ innocéntia, admirábili pæniténtia et caritáte in Deum exímii, quem Pius Nonus, Póntifex Máximus, inter Sanctos rétulit, assignáta ejúsdem festivitáte tértio Nonas Júlii."
+    "texte_la": "Vallisoléti, in Hispánia, sancti Michaélis de Sanctis, ex Ordine Discalceatórum sanctíssimæ Trinitátis redemptiónis captivórum, Confessóris, innocéntia vitæ, admirábili pæniténtia et caritáte in Deum exímii; quem Pius Nonus, Póntifex Máximus, inter Sanctos rétulit."
    }
   ]
  },
@@ -11858,7 +11838,7 @@
    {
     "cle": "Justini-Philosophi",
     "texte": "À Rome, durant la persécution de Marc Antonin Verus et de Lucius Aurèle Commode, la passion de saint Justin, philosophe et Martyr. Après avoir présenté aux empereurs sa seconde Apologie, écrite pour la défense de notre religion, et l’avoir encore défendue avec vigueur dans plusieurs conférences, Justin fut insidieusement dénoncé comme Chrétien par Crescent le Cynique, dont il avait critiqué la vie et les mœurs corrompues, et pour n’avoir pas voulu taire sa Foi, il reçut en récompense la grâce du martyre. Sa fête se célèbre le jour suivant.",
-    "texte_la": "Romæ, in persecutióne Marci Antoníni Veri et Lúcii Aurélii Cómmodi, pássio sancti Justíni, Philósophi et Mártyris; qui, cum secúndum librum pro religiónis nostræ defensióne præfátis Imperatóribus porrexísset, eámque ibídem disputándo strénue propugnásset, Crescéntis Cýnici, cujus vitam et mores nefários redargúerat, insídiis accusátus quod Christiánus esset, remuneratiónem linguæ fidélis, martýrii munus accépit."
+    "texte_la": "Romæ, in persecutióne Marci Antoníni Veri et Lúcii Aurélii Cómmodi, pássio sancti Justíni, Philósophi et Mártyris; qui, cum secúndum librum pro religiónis nostræ defensióne præfátis Imperatóribus porrexísset, eámque ibídem disputándo strénue propugnásset, Crescéntis Cýnici, cujus vitam et mores nefários redargúerat, insídiis accusátus quod Christiánus esset, remuneratiónem linguæ fidélis, martýrii munus accépit. Ipsíus tamen festum sequénti die recólitur."
    },
    {
     "cle": "Carpi-Thyatirensis",
@@ -12277,7 +12257,7 @@
    {
     "cle": "Amidaei",
     "texte": "Au mont Sénario, en Toscane, l’anniversaire de saint Amidéi, Confesseur, l’un des sept fondateurs de l’Ordre des Servites de la bienheureuse Vierge Marie. Il se signala par son très ardent amour de Dieu. Sa fête se célèbre avec celle de ses compagnons la veille des ides de février (12 février).",
-    "texte_la": "In Etrúria, in Monte Senário, beáti Amidǽi Confessóris, ex septem Fundatóribus Ordinis Servórum beátæ Maríæ Vírginis, flagrantíssima in Deum caritáte præclári."
+    "texte_la": "Apud montem Senárium, in Etrúria, natális sancti Amidǽi Confessóris, e septem Fundatóribus Ordinis Servórum beátæ Maríæ Vírginis, flagrantíssima in Deum caritáte præclári. Ipsíus tamen ac Sociórum festum prídie Idus Februárii celebrátur."
    },
    {
     "cle": "Apollonii-Senatoris",
@@ -13262,7 +13242,7 @@
    {
     "cle": "Catharinae-Senensis",
     "texte": "À Rome, l’anniversaire de sainte Catherine de Sienne, Vierge, du Tiers-Ordre de saint Dominique, célèbre par sa vie et par ses miracles. Elle a été inscrite au nombre des saintes Vierges par le souverain Pontife Pie II. Sa fête se célèbre le jour suivant.",
-    "texte_la": "Romæ sanctæ Catharínæ Vírginis Senénsis, Ordinis sancti Domínici, vita et miráculis claræ, quam Pius Secúndus in sanctárum Vírginum númerum adscrípsit."
+    "texte_la": "Romæ natális sanctæ Catharínæ Senénsis Vírginis, ex tértio Ordine sancti Domínici, vita et miráculis claræ, quam Pius Secúndus, Póntifex Máximus, sanctárum Vírginum número adscrípsit. Ipsíus tamen festum sequénti die celebrátur."
    },
    {
     "cle": "Tychici",
@@ -13461,12 +13441,12 @@
    {
     "cle": "Joseph-Opificis",
     "texte": "Solennité de saint Joseph ouvrier, époux de la bienheureuse Vierge Marie, Confesseur, patron des ouvriers.",
-    "texte_la": "Solémnitas sancti Joseph Opíficis, Sponsi beátæ Maríæ Vírginis, Confessóris, opíficum Patróni."
+    "texte_la": null
    },
    {
     "cle": "Pii-Quinti",
     "texte": "À Rome, l’anniversaire de saint Pie V, de l’Ordre des Frères Prêcheurs, Pape et Confesseur. En s’appliquant avec zèle et succès à rétablir la discipline ecclésiastique, à extirper les hérésies et à réduire les ennemis du nom chrétien, il édifia l’Église Catholique par une sainte vie et la gouverna par d’aussi saintes lois. Sa fête se célèbre le 3 des nones de ce mois (5 mai).",
-    "texte_la": "Romæ natális sancti Pii Quinti, ex Ordine Prædicatórum, Papæ et Confessóris; qui, ecclesiásticæ disciplínæ restituéndæ, hærésibus exstirpándis et Christiáni nóminis hóstibus conteréndis strénue ac felíciter incúmbens, vitæ ac legum sanctitáte cathólicam Ecclésiam gubernávit. Ipsíus autem festívitas tértio Nonas mensis hujus celebrátur."
+    "texte_la": "Romæ item natális sancti Pii Quinti, ex Ordine Prædicatórum, Papæ et Confessóris; qui, ecclesiásticæ disciplínæ restituéndæ, hærésibus exstirpándis et Christiáni nóminis hóstibus conteréndis strénue ac felíciter incúmbens, vitæ ac legum sanctitáte cathólicam Ecclésiam gubernávit. Ipsíus autem festívitas tértio Nonas mensis hujus celebrátur."
    },
    {
     "cle": "Jeremiae",
@@ -13501,7 +13481,7 @@
    {
     "cle": "Asaphi",
     "texte": "À Elwy, en Angleterre, saint Asaph, Évêque, dont le nom fut plus tard donné à cette cité épiscopale.",
-    "texte_la": "In Anglia sanctórum Asaphi Epíscopi, et Walbúrgæ Vírginis."
+    "texte_la": "Elviæ, in Anglia, sancti Asaphi Epíscopi, cujus nómine ipsa cívitas Episcopális póstmodum est insigníta."
    },
    {
     "cle": "Peregrini",
@@ -13574,7 +13554,7 @@
    {
     "cle": "Antonini",
     "texte": "À Florence, l’anniversaire de saint Antonin, de l’Ordre des Frères Prêcheurs, Évêque et Confesseur, célèbre par sa science et sa sainteté. Sa fête se célèbre le 6 des ides de ce mois (10 mai).",
-    "texte_la": "Floréntiæ item natális sancti Antoníni, ex Ordine Prædicatórum, Epíscopi et Confessóris, doctrína et sanctitáte célebris."
+    "texte_la": "Floréntiæ item natális sancti Antoníni, ex Ordine Prædicatórum, Epíscopi et Confessóris, doctrína et sanctitáte célebris. Ipsíus autem festívitas sexto Idus mensis hujus recólitur."
    },
    {
     "cle": "Saturnini-Neopoli",
@@ -13640,7 +13620,7 @@
    {
     "cle": "Alexandri-Primi",
     "texte": "À Rome, sur la voie Nomentana, la passion des saints Martyrs Alexandre, Évence et Théodule, Prêtres. Alexandre, sous l’empereur Adrien et le juge Aurélien, fut mis aux fers, endura la prison, le chevalet, les ongles de fer et le feu, eut tous les membres percés d’une infinité de coups de poinçon, supplices dans lesquels il succomba. Évence et Théodule, après avoir langui longtemps en prison, furent éprouvés par le feu et enfin décapités.",
-    "texte_la": "Romæ, via Nomentána, pássio sanctórum Mártyrum Alexándri, Evéntii et Theodúli Presbyterórum. Ex his Alexánder, sub Hadriáno Príncipe et Aureliáno Júdice, post víncula, cárceres, equúleum, úngulas et ignes, punctis crebérrimis per tota membra confóssus ac perémptus est; Evéntius vero et Theodúlus, post longos cárceres, ígnibus examináti, ad últimum decolláti sunt."
+    "texte_la": "Romæ, via Nomentána, pássio sanctórum Mártyrum Alexándri Papæ Primi, Evéntii et Theodúli Presbyterórum. Ex his Alexánder, sub Hadriáno Príncipe et Aureliáno Júdice, post víncula, cárceres, equúleum, úngulas et ignes, punctis crebérrimis per tota membra confóssus ac perémptus est; Evéntius vero et Theodúlus, post longos cárceres, ígnibus examináti, ad últimum decolláti sunt."
    },
    {
     "cle": "Juvenalis",
@@ -13650,7 +13630,7 @@
    {
     "cle": "Sostenaei-Uguccionis",
     "texte": "Au mont Sénario, en Toscane, les saints Sostegno et Uguccione, Confesseurs, des sept fondateurs des Servites de la bienheureuse Vierge Marie. Après en avoir reçu l’avertissement du ciel, ils moururent le même jour et à la même heure, en récitant la salutation angélique. Leur fête se célèbre avec celle de leurs compagnons la veille des ides de février (12 février).",
-    "texte_la": "In Monte Senário, prope Floréntiam, beatórum Sostenǽi et Ugucciónis Confessórum, qui, cǽlitus admóniti, eádem die et hora, salutatiónem Angélicam recitántes, e vita migrárunt."
+    "texte_la": "Apud montem Senárium, in Etrúria, natális sanctórum Sostenǽi et Ugucciónis Confessórum, e septem Fundatóribus Ordinis Servórum beátæ Maríæ Vírginis; qui, cǽlitus admóniti, eádem die et hora, salutatiónem Angélicam recitántes, e vita migrárunt. Ipsórum autem ac Sociórum festum prídie Idus Februárii celebrátur."
    },
    {
     "cle": "Alexandri",
@@ -13882,7 +13862,7 @@
    {
     "cle": "Theodori",
     "texte": "À Bologne, saint Théodore, Évêque, célèbre par ses mérites.",
-    "texte_la": "Bonóniæ sancti Theodóri Epíscopi, méritis clari."
+    "texte_la": "Bonónia sancti Theodóri Epíscopi, méritis clari."
    },
    {
     "cle": "Geruntii",
@@ -13945,7 +13925,7 @@
    {
     "cle": "Joannis-Damasceni",
     "texte": "À Damas, l’anniversaire du bienheureux Jean Damascène, Prêtre, Confesseur et Docteur de l’Église, illustre par sa science et sa sainteté. Par la parole et par ses écrits, il combattit vigoureusement Léon l’Isaurien pour soutenir le culte des saintes images. Sur l’ordre de cet empereur et, à la suite de calomnies, le prince des Sarrasins lui fit couper la main droite, mais Jean s’étant recommandé à la bienheureuse Vierge Marie, dont il avait défendu les images, recouvra aussitôt sa main saine et entière. Sa fête se célèbre le 6 des calendes d’Avril (27 mars).",
-    "texte_la": "Damásci natális beáti Joánnis Damascéni, sanctitáte et doctrína célebris, qui, pro cultu sanctárum Imáginum, verbo et scriptis advérsus Leónem Isáuricum strénue decertávit: cujus jussu cum ei déxtera manus amputáta fuísset, imágini beátæ Maríæ Vírginis, quam defénderat, seípsum comméndans, prótinus déxteram íntegram sanámque recépit."
+    "texte_la": "Damásci natális beáti Joánnis Damascéni, Presbýteri, Confessóris et Ecclésiæ Doctóris, doctrína et sanctitáte célebris. Hic, pro cultu sanctárum Imáginum, verbo et scriptis advérsus Leónem Isáuricum strénue decertávit; cujus Imperatóris ob calúmnias cum ipsi Joánni déxtera manus a Saracenórum Príncipe amputáta esset, idem, beátæ Maríæ Vírgini, cujus Imágines defénderat, se comméndans, prótinus déxteram íntegram sanámque recépit. Ejus autem festívitas sexto Kaléndas Aprílis celebrátur."
    },
    {
     "cle": "Joannis",
@@ -14166,7 +14146,7 @@
    {
     "cle": "Benedicti-Secundi",
     "texte": "À Rome encore, saint Benoît II, Pape et Confesseur.",
-    "texte_la": "Romæ sancti Benedícti Papæ et Confessóris."
+    "texte_la": "Item Romæ sancti Benedícti Secúndi, Papæ et Confessóris."
    },
    {
     "cle": "Dionysii",
@@ -14191,7 +14171,7 @@
    {
     "cle": "Michaelis-Archangeli",
     "texte": "Au mont Gargan, l’apparition de saint Michel Archange. Le Pape Pie XII l’a établi Patron et Protecteur des radiologues et de ceux qui soignent par le radium.",
-    "texte_la": "In monte Gargáno Apparítio sancti Michaélis Archángeli."
+    "texte_la": "In monte Gargáno Apparítio sancti Michaélis Archángeli, quem Pius Papa Duodécimus Radiólogis et Radiumtherapéuticis Patrónum et Protectórem constítuit."
    }
   ]
  },
@@ -14387,7 +14367,7 @@
    {
     "cle": "Nazarii-Celsi",
     "texte": "À Milan, l’invention des saints Nazaire et Celse, Martyrs. Le bienheureux Évêque Ambroise, ayant trouvé le corps de saint Nazaire couvert de sang encore frais, le transféra dans l’église des Apôtres, avec celui du bienheureux Celse, enfant, que le même Nazaire avait élevé, et que le juge Anolin avait fait périr par le glaive en même temps que lui, durant la persécution de Néron, le 5 des calendes d’août (28 juillet), jour où l’on célèbre leur fête.",
-    "texte_la": "Medioláni Invéntio sanctórum Mártyrum Nazárii et Celsi: quando beátus Ambrósius Epíscopus sancti Nazárii corpus recénti adhuc sánguine conspérsum réperit, atque ad Basílicam Apostolórum tránstulit, una cum córpore beáti Celsi púeri, quem idem ipse nutríerat, et Anolínus in Nerónis persecutióne simul cum eo gládio feríri jússerat quarto Kaléndas Augústi, quo die festívitas eórum martýrii celebrátur."
+    "texte_la": "Medioláni Invéntio sanctórum Mártyrum Nazárii et Celsi, in qua beátus Ambrósius Epíscopus corpus sancti Nazárii recenti adhuc sánguine conspérsum réperit, atque ad Basílicam Apostolórum tránstulit, una cum córpore beáti Celsi púeri, quem idem ipse Nazárius nutríerat, et Anolínus, in Nerónis persecutióne, simul cum eo feríri gládio jússerat quinto Kaléndas Augústi; quo die festívitas gloriósi eórum martýrii celebrátur."
    }
   ]
  },
@@ -14547,7 +14527,7 @@
    {
     "cle": "Nerei-Achillei",
     "texte": "À Rome, sur la voie Ardéatine, les saints frères Martyrs Nérée et Achillée. Ils demeurèrent longtemps en exil dans l’île de Ponza pour la Foi du Christ, avec Flavie Domitille dont ils étaient les officiers. Puis le consul Minutius Rufus voulut, mais en vain, les forcer à sacrifier en recourant aux tourments du chevalet et du feu, ceux-ci alléguant que, baptisés par le bienheureux Apôtre Pierre, ils ne pouvaient en aucune façon sacrifier aux idoles. Ils eurent alors la tête tranchée. Leurs saintes reliques, avec celles de Flavie Domitille, furent, par ordre du Pape Clément VIII, transférées solennellement en ce jour, de la diaconie de saint Adrien, à l’ancienne église de leur nom où autrefois on les avait conservées et que l’on venait de réparer. Cette translation eut lieu la veille de ce jour, mais Clément VIII ordonna qu’on la célébrerait aujourd’hui ainsi que la fête de la bienheureuse Vierge Domitille, dont la passion est mentionnée aux nones de ce mois (7 mai).",
-    "texte_la": "Romæ, via Ardeatína, sanctórum Mártyrum Nérei et Achíllei fratrum, qui primo cum Flávia Domitílla, cujus erant eunúchi, in ínsula Póntia longum pro Christo duxérunt exsílium; póstmodum gravíssimis verbéribus attrectati sunt; deínde, cum a Minútio Rufo, viro Consulári, equúleo et flammis ad immolándum compelleréntur, diceréntque se, a beáto Petro Apóstolo baptizátos, nulla ratióne posse idólis immoláre, cápite cæsi sunt."
+    "texte_la": "Romæ, via Ardeatína, sanctórum Mártyrum Nérei et Achíllei fratrum, qui primo cum Flávia Domitílla, cujus erant eunúchi, in ínsula Póntia longum pro Christo duxérunt exsílium; póstmodum gravíssimis verbéribus attrectati sunt; deínde, cum a Minútio Rufo, viro Consulári, equúleo et flammis ad immolándum compelleréntur, diceréntque se, a beáto Petro Apóstolo baptizátos, nulla ratióne posse idólis immoláre, cápite cæsi sunt. Horum sacræ relíquiæ, simúlque Fláviæ Domitíllæ, ex Diaconía sancti Hadriáni in antíquum eórum Títulum, ubi asservabántur olim recónditæ, dénuo restaurátum, solémniter translátæ sunt prídie hujus diéi, jussu Cleméntis Papæ Octávi; qui exínde hodiérna celebrándum die indíxit étiam festum ipsíus beátæ Domitíllæ Vírginis, cujus pássio Nonis hujus mensis recensétur."
    },
    {
     "cle": "Pancratii",
@@ -15097,7 +15077,7 @@
    {
     "cle": "Joannis-Primi",
     "texte": "À Ravenne, l’anniversaire de saint Jean Ier, Pape et Martyr. Mandé par ruse en cette ville par Théodoric, roi arien d’Italie, il fut longtemps tourmenté en prison pour la Foi orthodoxe et y termina sa vie. Sa fête se célèbre le 6 des calendes de juin (27 mai), jour où son corps, rapporté à Rome, fut inhumé dans la basilique de saint Pierre, prince des Apôtres.",
-    "texte_la": "Natális sancti Joánnis Papæ et Mártyris, qui, a Theodoríco, Itáliæ Rege Ariáno, Ravénnam evocátus, ibíque, propter orthodóxam fidem, in cárcere diu macerátus, vitam finívit."
+    "texte_la": "Ravénnæ natális sancti Joánnis Primi, Papæ et Mártyris; qui, ab Ariáno Itáliæ Rege Theodoríco illuc dolo evocátus, ibídem, ab eo propter orthodóxam fidem diu macerátus in cárcere, vitam finívit. Ipsíus autem festum recólitur sexto Kaléndas Júnii, quo die sacrum ejus corpus, Romam relátum, in Basílica sancti Petri, Apostolórum Príncipis, sepúltum est."
    },
    {
     "cle": "Felicis",
@@ -15740,7 +15720,7 @@
    {
     "cle": "Bedae-Venerabilis",
     "texte": "À Jarrow, en Angleterre, l’anniversaire de saint Bède le Vénérable, Prêtre, Confesseur et Docteur de l’Église, très célèbre par sa sainteté et son érudition. Sa fête se célèbre le 6 des calendes de juin (27 mai).",
-    "texte_la": "Eódem die deposítio venerábilis Bedæ Presbýteri, sanctitáte et eruditióne celebérrimi."
+    "texte_la": "Girvi, in Anglia, tránsitus sancti Bedæ Venerábilis, Presbýteri, Confessóris et Ecclésiæ Doctóris, sanctitáte et eruditióne celebérrimi. Ipsíus autem festum recólitur sexto Kaléndas Júnii."
    },
    {
     "cle": "Magdalenae-Pazzis",
@@ -15848,7 +15828,7 @@
    {
     "cle": "Augustini",
     "texte": "À Cantorbéry, en Angleterre, l’anniversaire de saint Augustin, Évêque et Confesseur. Envoyé avec plusieurs autres par le bienheureux Pape Grégoire, il prêcha à la nation des Angles le saint Évangile du Christ, et s’endormit dans le Seigneur, tout éclatant de la gloire de ses vertus et de ses miracles. Sa fête se célèbre le 5 des calendes de juin (28 mai).",
-    "texte_la": "Cantuáriæ, in Anglia, natális sancti Augustíni, Epíscopi et Confessóris; qui, una cum áliis, a beáto Gregório Papa missus, genti Anglórum sacrum Christi Evangélium prædicávit, ibíque, virtútibus et miráculis gloriósus, obdormívit in Dómino."
+    "texte_la": "Cantuáriæ, in Anglia, natális sancti Augustíni, Epíscopi et Confessóris; qui, una cum áliis, a beáto Gregório Papa missus, genti Anglórum sacrum Christi Evangélium prædicávit, ibíque, virtútibus et miráculis gloriósus, obdormívit in Dómino. Ejus tamen festívitas quinto Kaléndas Júnii recólitur."
    },
    {
     "cle": "Quadrati-2",
@@ -16073,7 +16053,7 @@
    {
     "cle": "Bernardi",
     "texte": "À Novare, saint Bernard de Menthon, Confesseur, qui construisit sur le mont Joux (aujourd’hui mont St-Bernard), dans les Alpes, en Valais, un hospice et un monastère très célèbres. Le Pape Pie XI l’a établi patron céleste, non seulement de ceux qui habitent les Alpes ou qui voyagent dans ces montagnes, mais aussi de ceux qui s’exercent à en gravir les sommets.",
-    "texte_la": "Valésiæ, in monte Jovis, sancti Bernárdi a Menthóne Confessóris."
+    "texte_la": "Apud Nováriam sancti Bernárdi a Menthóne Confessóris, qui in monte Jovis, super Alpes, in Valésia, celebérrimum cœnóbium et hospítium exstrúxit, atque a Pio Papa Undécimo, non modo Alpium íncolis vel viatóribus, sed iis étiam qui eárum juga ascendéndo se exércent, cæléstis Patrónus est attribútus."
    }
   ]
  },
@@ -16232,7 +16212,7 @@
    {
     "cle": "Felicis-Primi",
     "texte": "Saint Félix Ier, Pape et Martyr, dont l’anniversaire est mentionné le 3 des calendes de janvier (30 décembre).",
-    "texte_la": "Romæ, via Aurélia, natális sancti Felícis Papæ et Mártyris, qui sub Aureliáno Príncipe martýrio coronátus est."
+    "texte_la": "Sancti Felícis Primi, Papæ et Mártyris, cujus dies natális tértio Kaléndas Januárii recensétur."
    },
    {
     "cle": "Gabini-Crispuli",
@@ -16409,7 +16389,7 @@
    {
     "cle": "Angelae-Merici",
     "texte": "Sainte Angèle Mérici, Vierge, du Tiers-Ordre de saint François, fondatrice de l’Institut des Vierges dites de sainte Ursule. Elle fut appelée par le céleste époux pour recevoir la couronne immortelle le 6 des calendes de février (27 janvier).",
-    "texte_la": "Sanctæ Angelæ Meríci Vírginis, Moniálium sanctæ Ursulæ Institutrícis, de qua sexto Kaléndas Februárii."
+    "texte_la": "Sanctæ Angelæ Meríci Vírginis, ex tértio Ordine sancti Francísci; quæ fuit Institútrix Societátis Vírginum sanctæ Ursulæ, et ad accipiéndam corónam immarcescíbilem, sexto Kaléndas Februárii cælésti Sponso vocáta est."
    },
    {
     "cle": "Juventii",
@@ -17324,7 +17304,7 @@
    {
     "cle": "Joannis",
     "texte": "À Salamanque, en Espagne, l’anniversaire de saint Jean de Saint-Facond, de l’Ordre des Ermites de saint Augustin, Confesseur. Il fut remarquable par son zèle pour la Foi, la sainteté de sa vie et ses miracles. Sa fête se célèbre le jour suivant.",
-    "texte_la": "Salmánticæ, in Hispánia, sancti Joánnis a sancto Facúndo Confessóris, Ordinis Eremitárum sancti Augustíni, fídei zelo, vitæ sanctimónia et miráculis clari."
+    "texte_la": "Salmánticæ, in Hispánia, item natális sancti Joánnis a sancto Facúndo, ex Eremitárum sancti Augustíni Ordine, Confessóris; qui fídei zelo, sanctimónia vitæ ac miráculis cláruit. Ipsíus autem festívitas sequénti die celebrátur."
    },
    {
     "cle": "Felicis-Fortunati",
@@ -17554,7 +17534,7 @@
    {
     "cle": "Basilii",
     "texte": "Saint Basile, surnommé le Grand, Confesseur et Docteur de l’Église. Il s’endormit dans le Seigneur le jour des calendes de janvier (1er janvier), mais il est principalement honoré en ce jour, où il fut ordonné Évêque de Césarée de Cappadoce.",
-    "texte_la": "Cæsaréæ, in Cappadócia, Ordinátio sancti Basilíi Epíscopi, qui, témpore Valéntis Imperatóris, doctrína et sapiéntia insígnis, omnibúsque virtútibus ornátus, mirabíliter effúlsit, et Ecclésiam advérsus Ariános et Macedoniános mira constántia deféndit."
+    "texte_la": "Sancti Basilíi, cognoménto Magni, Confessóris et Ecclésiæ Doctóris, qui Kaléndis Januárii obdormívit in Dómino, sed hac die potíssimum cólitur, qua Cæsariénsis in Cappadócia Epíscopus ordinátus est."
    },
    {
     "cle": "Elisei",
@@ -17798,7 +17778,7 @@
    {
     "cle": "Gregorii-Barbadici",
     "texte": "Saint Grégoire Barbarigo, Cardinal, Évêque et Confesseur, né au Ciel le lendemain de ce jour.",
-    "texte_la": "Sancti Gregórii Barbadíci, Cardinális, Epíscopi et Confessóris, cujus dies natális sequénti die recensétur."
+    "texte_la": "Sancti Gregorii Barbadici, Cardinalis, Episcopi et Confessoris, cuius dies natalis sequenti die recensetur."
    },
    {
     "cle": "Romae",
@@ -17907,7 +17887,7 @@
    {
     "cle": "Ephraem-Edesseni",
     "texte": "À Edesse, en Mésopotamie, saint Éphrem, Diacre d’Édesse et Confesseur. Après de nombreux travaux entrepris pour la Foi du Christ, s’étant rendu remarquable par son érudition et sa sainteté, il s’endormit dans le Seigneur, sous l’empereur Valens. Le pape Benoît XV l’a déclaré Docteur de l’Église universelle.",
-    "texte_la": "Eódem die sancti Ephræm, Edessénæ Ecclésiæ Diáconi, qui, post multos labóres pro fide Christi suscéptos, sub Valénte Imperatóre, sanctitáte et doctrína conspícuus, quiévit in Dómino."
+    "texte_la": "Edéssæ, in Mesopotámia, sancti Ephræm, Diáconi Edesséni et Confessóris, qui, post multos labóres pro Christi fide suscéptos, doctrína et sanctitáte conspícuus, sub Valénte Imperatóre quiévit in Dómino, et a Benedícto Papa Décimo quinto Doctor Ecclésiæ universális est declarátus."
    },
    {
     "cle": "Marci-Marcelliani",
@@ -17917,7 +17897,7 @@
    {
     "cle": "Gregorii-Barbadici",
     "texte": "À Padoue, saint Grégoire Barbarigo, originaire de Venise, Cardinal et Évêque des diocèses de Bergame d’abord, puis de Padoue. Ses vertus et sa sagesse pastorale le rendirent si recommandable, que Jean XXIII lui a attribué la couronne des Saints. Sa fête se célèbre la veille de ce jour.",
-    "texte_la": "Patávii Sancti Gregórii Barbadíci, Venéti, Cardinális et Bergomátis primum, deínde Patávinæ diœcéseos Epíscopi, quem mira virtútum et pastorális sapiéntiæ laude conspícuum, Joánnes vigésimus tértius Sanctórum coróna insignívit. Ipsíus autem festum prídie hujus diéi celebrátur."
+    "texte_la": "Patavii sancti Gregorii Barbadici, Veneti, Cardinalis et Bergomatis primum, deinde Patavinae dioeceseos Episcopi, quem mira virtutum et pastoralis sapientiae laude conspicuum, Ioannes vigesimus tertius Sanctorum corona insignivit. Ipsius autem festum pridie huius diei celebratur."
    },
    {
     "cle": "Cyriaci-Paulae",
@@ -18015,7 +17995,7 @@
    {
     "cle": "Romualdi-Ravennatis",
     "texte": "Au monastère de Val di Castro, dans les Marches, l’anniversaire de saint Romuald de Ravenne, Anachorète et père des moines Camaldules. Il rétablit et propagea d’une façon merveilleuse la discipline érémitique alors très relâchée en Italie. Sa fête se célèbre le 7 des ides de février (7 février), jour de la translation de ses reliques à Fabriano.",
-    "texte_la": "Ravénnæ sancti Romuáldi Anachorétæ, Monachórum Camaldulénsium Patris, qui collápsam in Itália eremíticam disciplínam restítuit, ac mirífice propagávit: de quo étiam séptimo Idus Februárii."
+    "texte_la": "In monastério Vallis Castri, in Picéno, natális sancti Romuáldi Ravennátis, Anachorétæ et Monachórum Camaldulénsium Patris; qui collápsam in Itália eremíticam discíplinam restítuit ac mirífice propagávit. Ejus tamen festívitas recólitur séptimo Idus Februárii, quo die sacræ ipsíus relíquiæ Fabriánum sunt translátæ."
    },
    {
     "cle": "Gaudentii-Culmatii",
@@ -18152,7 +18132,7 @@
    {
     "cle": "Aloisii-Gonzagae",
     "texte": "À Rome, saint Louis de Gonzague, clerc de la Compagnie de Jésus et Confesseur, très célèbre par son mépris pour les grandeurs du monde et par l’innocence de sa vie. Le souverain pontife Benoit XIII l’inscrivit au catalogue des saints et le désigna comme protecteur des jeunes gens, spécialement des étudiants. Le pape Pie XI l’a solennellement confirmé et à nouveau proclamé patron céleste de toute la jeunesse chrétienne.",
-    "texte_la": "Romæ sancti Aloísii Gonzágæ, Societátis Jesu, principátus contémptu et innocéntia vitæ claríssimi."
+    "texte_la": "Romæ sancti Aloísii Gonzágæ, Clérici e Societáte Jesu et Confessóris, principátus contémptu et innocéntia vitæ claríssimi, quem, a Summo Pontífice Benedícto Décimo tértio adscríptum Sanctórum fastis et Protectórem juvénibus præsértim studiósis datum, Pius Papa Undécimus cæléstem Christiánæ juventútis univérsæ Patrónum confirmávit solémniter atque íterum declarávit."
    },
    {
     "cle": "Demetriae",
@@ -18248,7 +18228,7 @@
    {
     "cle": "Paulini",
     "texte": "À Nole, ville de Campanie, l’anniversaire du bienheureux Paulin, Évêque et Confesseur. De très noble et très opulent qu’il était, il se fit pauvre et humble pour le Christ. N’ayant plus rien à donner, il se fit esclave pour racheter le fils d’une veuve, qui avait été emmené captif en Afrique par les Vandales, quand ils eurent dévasté la Campanie. Il brilla non seulement par son érudition et son éminente sainteté, mais encore par son pouvoir contre les démons. Les saints docteurs Ambroise, Jérôme, Augustin et le pape saint Grégoire, lui ont décerné de grandes louanges dans leurs écrits. Son corps, transporté à Bénévent et ensuite à Rome, a été restitué à Nole, par ordre du souverain pontife Pie X.",
-    "texte_la": "Apud Nolam, Campániæ urbem, natális beáti Paulíni, Epíscopi et Confessóris, qui ex nobilíssimo et opulentíssimo factus est pro Christo pauper et húmilis, et, quod superérat, seípsum pro rediméndo víduæ fílio, quem Wándali, Campánia devastáta, captívum in Africam abdúxerant, in servitútem dedit. Cláruit autem non solum eruditióne et copiósa vitæ sanctitáte, sed étiam poténtia advérsus dǽmones; ejúsque præcláras laudes sancti Ambrósius, Hierónymus, Augustínus et Gregórius Papa scriptis suis celebrárunt. Ejus corpus, Romam translátum, in Ecclésia sancti Bartholomǽi in Ínsula, una cum córpore ejúsdem Apóstoli honorífice asservátur."
+    "texte_la": "Apud Nolam, Campániæ urbem, natális beáti Paulíni, Epíscopi et Confessóris, qui ex nobilíssimo et opulentíssimo factus est pro Christo pauper et húmilis, et, quod superérat, seípsum pro rediméndo víduæ fílio, quem Wándali, Campánia devastáta, captívum in Africam abdúxerant, in servitútem dedit. Cláruit autem non solum eruditióne et copiósa vitæ sanctitáte, sed étiam poténtia advérsus dǽmones; ejúsque præcláras laudes sancti Ambrósius, Hierónymus, Augustínus et Gregórius Papa scriptis suis celebrárunt. Ipsíus corpus, póstea Benevéntum et inde Romam translátum, tandem, Summi Pontíficis Pii Décimi jussu, Nolæ restitútum fuit."
    },
    {
     "cle": "Joannis-Fisher",
@@ -18431,7 +18411,7 @@
    {
     "cle": "Rumoldi-Dublinensis",
     "texte": "À Malines, en Brabant, la passion de saint Rombaut, Évêque de Dublin et Martyr, fils d’un roi d’Écosse.",
-    "texte_la": "Mechlíniæ pássio sancti Rumóldi Mártyris, Scotórum Regis fílii, et Epíscopi Dublinénsis."
+    "texte_la": "Mechlíniæ, in Brabántia, pássio sancti Rumóldi, Epíscopi Dublinénsis et Mártyris, e Scotórum Rege progéniti."
    },
    {
     "cle": "Martyrum-Septem",
@@ -18608,7 +18588,7 @@
    {
     "cle": "Anthelmi",
     "texte": "À Belley, en France, saint Anthelme, qui, de prieur de la Grande-Chartreuse, devint Évêque de cette ville.",
-    "texte_la": "Item memória sancti Anthélmi, Epíscopi Bellicénsis."
+    "texte_la": "Bellícii, in Gállia, sancti Anthélmi, qui ex majóris Carthúsiæ Prióre, factus est ejúsdem civitátis Epíscopus."
    },
    {
     "cle": "Maxentii",
@@ -18753,7 +18733,7 @@
    {
     "cle": "Irenaei",
     "texte": "À Lyon, en Gaule, saint Irénée, Evêque et Martyr. Au témoignage de saint Jérôme, il fut disciple du bienheureux Polycarpe, Evêque de Smyrne, et presque contemporain de l’âge apostolique. Après avoir fortement combattu contre les hérétiques par ses discours et ses écrits, il obtint durant la persécution de Sévère, avec la plus grande partie du peuple de la cité, la couronne d’un glorieux martyre. Sa fête cependant est célébrée le cinq des nones de juillet (3 juillet).",
-    "texte_la": "Lugdúni, in Gállia, sancti Irenǽi, Epíscopi et Mártyris; qui (ut scribit sanctus Hierónymus) beáti Polycárpi, Smyrnénsis Epíscopi, discípulus fuit, et Apostolicórum témporum vicínus. Is, cum advérsus hæréticos verbis ac scriptis plúrimum decertásset, tandem, in persecutióne Sevéri, cum omni fere civitátis suæ pópulo, coronátus est glorióso martýrio. Ipsíus tamen festívitas quinto Nonas Júlii celebrátur."
+    "texte_la": "Lugdúni, in Gállia, sancti Irenǽi, Epíscopi et Mártyris; qui (ut scribit sanctus Hierónymus) beáti Polycárpi, Smyrnénsis Epíscopi, discípulus fuit, et Apostolicórum témporum vicínus. Is, cum advérsus hæréticos verbis ac scriptis plúrimum decertásset, tandem, in persecutióne Sevéri, cum omni fere civitátis suæ pópulo, coronátus est glorióso martýrio."
    },
    {
     "cle": "Benigni",
@@ -19179,7 +19159,7 @@
    {
     "cle": "Irenaei",
     "texte": "Saint Irénée, Évêque et Martyr, qui monta au ciel le quatrième jour des calendes de juin (28 juin).",
-    "texte_la": "Sancti Irenǽi, Epíscopi et Mártyris, qui migrávit in cælum quarto Kaléndas Júlii."
+    "texte_la": null
    },
    {
     "cle": "Irenaei-Mustiolae",
@@ -19209,7 +19189,7 @@
    {
     "cle": "Leonis-Secundi",
     "texte": "À Rome, l’anniversaire de saint Léon II, Pape et Confesseur, qui, plein de mérites, s’en alla au ciel la première année de son pontificat.",
-    "texte_la": "Romæ sancti Leónis Papæ Secúndi."
+    "texte_la": "Romæ natális sancti Leónis Secúndi, Papæ et Confessóris, qui primo sui Pontificátus anno, plenus méritis, migrávit in cælum."
    },
    {
     "cle": "Anatolii",
@@ -19282,7 +19262,7 @@
    {
     "cle": "Elisabeth-Lusitanorum",
     "texte": "À Estremoz, en Portugal, l’anniversaire de sainte Élisabeth, Veuve, reine du Portugal. Illustre par ses vertus et ses miracles, elle a été inscrite au nombre des saints par le souverain pontife Urbain VIII. Par disposition du pape Innocent XII, sa fête se célèbre le 8 des ides de ce mois (8 juillet).",
-    "texte_la": "Ulyssipóne sanctæ Elísabeth Víduæ, Regínæ Portugálliæ, cujus celébritas, ex dispositióne Innocéntii Duodécimi, octávo Idus Júlii recólitur."
+    "texte_la": "Stremótii, in Lusitánia, natális sanctæ Elísabeth Víduæ, Lusitanórum Regínæ, quam, virtútibus et miráculis claram, Urbánus Octávus, Póntifex Máximus, in Sanctórum númerum rétulit. Ejus tamen celébritas octávo Idus mensis hujus recólitur, ex dispositióne Innocéntii Papæ Duodécimi."
    },
    {
     "cle": "Osee-Aggaei",
@@ -19545,7 +19525,7 @@
    {
     "cle": "Cyrilli-Methodii",
     "texte": "Les saints frères Cyrille et Méthode, Évêques et Confesseurs, dont l’anniversaire est marqué respectivement le 16 des calendes de mars (14 février) et le 8 des ides d’avril (6 avril).",
-    "texte_la": "In Morávia sanctórum Episcopórum Cyrílli et Methódii, quorum memória ágitur séptimo Idus Mártii."
+    "texte_la": "Sanctórum Episcopórum et Confessórum Cyrílli et Methódii fratrum, quorum natális respectíve ágitur sextodécimo Kaléndas Mártii et octávo Idus Aprílis."
    },
    {
     "cle": "Claudii-Commentariensis",
@@ -19639,7 +19619,7 @@
    {
     "cle": "Elisabeth-Lusitanorum",
     "texte": "Sainte Élisabeth, Veuve, reine du Portugal, qui entra au royaume des cieux le 4 des nones de ce mois (4 juillet).",
-    "texte_la": "Sanctæ Elísabeth Víduæ, Lusitániæ Regínæ, quam, virtútibus et miráculis claram, Urbánus Octávus in Sanctórum númerum rétulit."
+    "texte_la": "Sanctæ Elísabeth Víduæ, Lusitanórum Regínæ, quæ ad regnum cæléste quarto Nonas hujus mensis transívit."
    },
    {
     "cle": "Aquilae-Priscillae",
@@ -19736,7 +19716,7 @@
    {
     "cle": "Novemdecim-Martyrum",
     "texte": "À Brielle, au Pays-Bas, la passion des dix-neuf Martyrs dits de Gorcum. Parmi eux se trouvaient neuf prêtres et deux frères lais appartenant à l’Ordre des Frères Mineurs, quatre prêtres séculiers, deux Prémontrés, un Chanoine régulier de saint Augustin, un Dominicain. Tous, pour avoir défendu l’autorité de l’Église Romaine et la présence réelle du Christ dans l’Eucharistie, furent outragés et tourmentés en diverses manières par les hérétiques calvinistes, enfin attachés à la potence et étranglés, supplice qui acheva leur combat. Ils ont été inscrits au nombre des saints Martyrs par le souverain pontife Pie IX.",
-    "texte_la": "Brilæ, in Hollándia, pássio novémdecim Mártyrum Gorcomiénsium nuncupatórum, qui, cum ob tuéndam Ecclésiæ Románæ auctoritátem, et realem Christi in Eucharístia præséntiam, a Calviniánis hæréticis vária ludíbria et torménta perpéssi, extrémo supplício agónem consummássent, a Pio Nono, Pontífice Máximo, inter sanctos Mártyres reláti sunt."
+    "texte_la": "Brilæ, in Hollándia, pássio novémdecim Mártyrum, Gorcomiénsium nuncupatórum; quorum ex número novem Sacerdótes ac duo Láici erant Fratres Minóres, quátuor Presbýteri sæculáres, duo Præmonstraténses, unus Reguláris Canónicus sancti Augustíni, et unus Dominicánus. Hi omnes, ob tuéndam Ecclésiæ Románæ auctoritátem et reálem Christi in Eucharístia præséntiam, a Calviniánis hæréticis vária ludíbria et torménta perpéssi, tandem, in trabem acti, agónem suum, adstríctis láqueo fáucibus, consummárunt; et a Pio Nono, Pontífice Máximo, inter sanctos Mártyres reláti sunt."
    },
    {
     "cle": "Anatoliae-Audacis",
@@ -19756,7 +19736,7 @@
    {
     "cle": "Veronicae-Julianis",
     "texte": "À Città di Castello, en Ombrie, sainte Véronique Juliani, Vierge, née à Mercatello, dans le diocèse d’Urbania, moniale du Second Ordre de saint François, abbesse du monastère de Città di Castello. Célèbre par son ardeur pour les souffrances, par ses autres vertus, et par les faveurs célestes qu’elle reçut, elle a été inscrite au nombre des saintes Vierges par le pape Grégoire XVI.",
-    "texte_la": "Tiférni sanctæ Verónicæ de Juliánis, Ordinis Minórum Capuccinórum, Abbatíssæ Ascetérii ejus Urbis, ex óppido Mercatélli Urbaniénsis Diœcésis, insígni patiéndi stúdio, ceterísque virtútibus, ac cæléstibus charismátibus illústris, quam Gregórius Papa Décimus sextus sanctárum Vírginum collégio adscrípsit."
+    "texte_la": "Tiférni, in Umbria, sanctæ Verónicæ de Juliánis Vírginis, in Urbaniénsis diœcésis óppido Mercatéllo natæ, Moniális e secúndo sancti Francísci Ordine ac Tifernátis ascetérii Abbatísse; quam, insígni patiéndi stúdio, ceterísque virtútibus, et cæléstibus charismátibus illústrem, Gregórius Papa Décimus sextus in sanctárum Vírginum collégium adscrípsit."
    }
   ]
  },
@@ -20070,7 +20050,7 @@
    {
     "cle": "Henrici-Primi",
     "texte": "À Bamberg, l’anniversaire de saint Henri Ier, empereur des Romains et Confesseur. Avec sainte Cunégonde, son épouse, il garda la chasteté perpétuelle et détermina saint Étienne, roi de Hongrie, à embrasser la Foi du Christ, avec presque tout son royaume. Sa fête se célèbre le jour des ides de ce mois (15 juillet).",
-    "texte_la": "Bambérgæ sancti Henríci Primi Imperatóris, qui cum uxóre sua Cunegúnde perpétuam virginitátem servávit, et sanctum Stéphanum, Hungarórum Regem, cum univérso fere ejus regno ad fidem Christi suscipiéndam perdúxit."
+    "texte_la": "Bambérgæ natális sancti Henríci Primi, Imperatóris Romanórum et Confessóris, qui cum sancta Cunegúnde, uxóre sua, perpétuam virginitátem servávit, et sanctum Stéphanum, Hungarórum Regem, cum univérso fere ipsíus regno, ad fidem Christi suscipiéndam perdúxit. Ejus autem festívitas Idibus mensis hujus celebrátur."
    },
    {
     "cle": "Joelis-Esdrae",
@@ -20149,7 +20129,7 @@
    {
     "cle": "Camilli-Lellis",
     "texte": "À Rome, l’anniversaire de saint Camille de Lellis, Prêtre et Confesseur, fondateur des Clercs Réguliers chargés du soin des malades. Célèbre par ses vertus et ses miracles, il a été inscrit au nombre des saints par le souverain pontife Benoît XIV. Léon XIII l’a proclamé patron céleste des hospitaliers et des infirmes. Sa fête se célèbre le 15 des calendes d’août (18 juillet).",
-    "texte_la": "Romæ sancti Camílli de Lellis Confessóris, Clericórum Regulárium infírmis ministrántium Institutóris, quem, virtútibus et miráculis clarum, Benedíctus Décimus quartus, Póntifex Máximus, Sanctórum número recénsuit."
+    "texte_la": "Romæ natális sancti Camílli de Lellis, Presbýteri et Confessóris, Clericórum Regulárium infírmis ministrántium Institutóris; quem, virtútibus et miráculis clarum, Summus Póntifex Benedíctus Décimus quartus in Sanctórum número recénsuit, et Leo Décimus tértius cæléstem hospitálium et infirmórum Patrónum renuntiávit. Ipsíus tamen festívitas quintodécimo Kaléndas Augústi recólitur."
    },
    {
     "cle": "Justi",
@@ -20238,7 +20218,7 @@
    {
     "cle": "Bonaventurae-Cardinalis",
     "texte": "À Lyon, en France, la mise au tombeau de saint Bonaventure, Cardinal et Évêque d’Albano, Confesseur et Docteur de l’Église, de l’Ordre des Frères Mineurs, très célèbre par sa doctrine et la sainteté de sa vie. Sa fête a lieu la veille de ce jour.",
-    "texte_la": "Lugdúni, in Gállia, deposítio sancti Bonaventúræ, Cardinális et Epíscopi Albanénsis, Confessóris et Ecclésiæ Doctóris, ex Ordine Minórum, doctrína et vitæ sanctitáte celebérrimi."
+    "texte_la": "Lugdúni, in Gállia, deposítio sancti Bonaventúræ, Cardinális et Epíscopi Albanénsis, Confessóris et Ecclésiæ Doctóris, ex Ordine Minórum, doctrína et vitæ sanctitáte celebérrimi. Ipsíus tamen festívitas prídie hujus diéi recólitur."
    },
    {
     "cle": "Felicis",
@@ -20335,7 +20315,7 @@
    {
     "cle": "Festum-Carmelo",
     "texte": "La commémoraison de la bienheureuse Vierge Marie du Mont Carmel.",
-    "texte_la": "Commemorátio beátæ Maríæ Vírginis de monte Carmélo."
+    "texte_la": "Festum beátæ Maríæ Vírginis de monte Carmélo."
    },
    {
     "cle": "Athenogenis",
@@ -20385,7 +20365,7 @@
    {
     "cle": "Hilarini",
     "texte": "À Ostie, la translation du corps de saint Hilarin, Moine, qui fut arrêté avec saint Donat durant la persécution de Julien l’Apostat. Comme il refusait de sacrifier, il fut meurtri de coups de bâton, et acheva son martyre à Arezzo en Toscane, le 7 des ides d’août (7 août).",
-    "texte_la": "Eódem die sancti Hilaríni Mónachi, qui, una cum sancto Donáto, in persecutióne Juliáni comprehénsus, cum nollet sacrificáre, fústibus cæsus, Arétii in Túscia martýrium sumpsit: cujus corpus ad Ostia Tiberína translátum est."
+    "texte_la": "Apud Ostia Tiberína, Translátio córporis sancti Hilaríni Mónachi, qui, una cum sancto Donáto, in persecutióne Juliáni Apóstatæ, comprehénsus est, et, cum nollet sacrificáre, demum, fústibus cæsus, Arétii, in Túscia, martýrium sumpsit séptimo Idus Augústi."
    }
   ]
  },
@@ -20649,7 +20629,7 @@
    {
     "cle": "Aureae",
     "texte": "À Cordoue, en Espagne, sainte Aurée, Vierge, sœur des bienheureux Martyrs Adolphe et Jean. Elle fut un temps entraînée dans le crime d’apostasie par un juge mahométan. Mais bientôt, se repentant de sa faute, elle retourna au combat, et triompha de l’ennemi par l’effusion de son sang.",
-    "texte_la": "Córdubæ sanctæ Aureæ Vírginis, quæ aliquándo lapsa, sed facti pǽnitens, iteráto certámine hostem effúso sánguine superávit."
+    "texte_la": "Córdubæ, in Hispánia, sanctæ Aureæ Vírginis, beatórum Adúlphi et Joánnis Mártyrum soróris; quæ aliquándo in apostasíæ crimen a Mahumetáno Júdice indúcta est, sed mox, facti pǽnitens, iteráto certámine, hostem effúso sánguine superávit."
    },
    {
     "cle": "Symmachi",
@@ -20722,7 +20702,7 @@
    {
     "cle": "Hieronymi-Aemiliani",
     "texte": "Saint Jérôme Émilien, Confesseur, fondateur de la Congrégation de Somasque, patron céleste de tous les orphelins et de la jeunesse abandonnée. Il s’endormit dans le Seigneur le 6 des ides de février (8 février).",
-    "texte_la": "Sancti Hierónymi Æmiliáni Confessóris, Congregatiónis Somáschæ Institutóris, quem, plúribus in vita et post mortem miráculis illústrem, Clemens Décimus tértius Sanctórum fastis solémniter adscrípsit."
+    "texte_la": "Sancti Hierónymi Æmiliáni Confessóris, Congregatiónis Somáschæ Institutóris, cæléstis ómnium orphanórum ac derelíctæ juventútis Patróni; qui sexto Idus Februárii obdormívit in Dómino."
    },
    {
     "cle": "Margaritae",
@@ -20811,7 +20791,7 @@
    {
     "cle": "Laurentii",
     "texte": "Saint Laurent de Brindes, Confesseur et Docteur de l’Église, de l’ordre des Frères Mineurs Capucins, qui, le jour suivant, passa au ciel.",
-    "texte_la": "Sancti Lauréntii a Brundúsio, Confessóris et Ecclésiæ Doctóris, ex Ordine Fratrum Minórum Capuccinórum, qui sequénti die migrávit in cælum."
+    "texte_la": null
    },
    {
     "cle": "Praxedis",
@@ -20900,7 +20880,7 @@
    {
     "cle": "Laurentii",
     "texte": "À Lisbonne, au Portugal, l’anniversaire de saint Laurent de Brindes, confesseur, de l’ordre des Frères Mineurs Capucins, célèbre par la prédication de la parole de Dieu, sa doctrine toute céleste, des missions pontificales et des travaux heureusement accomplis pour la gloire de Dieu et le service de l’Église. Il fut inscrit par le pape Léon XIII au catalogue des Saints. Le Souverain Pontife Jean XXIII l’a déclaré Docteur de l’Église universelle et a prescrit de célébrer sa fête le jour précédent.",
-    "texte_la": "Ulyssipóne, in Lusitánia, natális sancti Lauréntii a Brundúsio, Confessóris, ex Ordine Fratrum Minórum Capuccinórum, quem verbi Dei prædicatióne, cælésti doctrína, pontificiis legatiónibus rebúsque ad Dei glóriam et Ecclésiæ utilitátem felíciter gestis præclárum, Leo Papa décimus tértius Sanctárum fastis adscrípsit, et Summus Póntifex Joánnes vigésimus tértius universális Ecclésiæ Doctórem declarávit, ejúsque festum prídie hujus diéi celebrári jussit."
+    "texte_la": "Ulyssipóne, in Lusitánia, sancti Lauréntii a Brundúsio, Sacerdótes et Confessóris; qui Ordinis Minórum sancti Francísci Capuccinórum Miníster éxstitit Generális, atque, divíni verbi prædicatióne et árduis pro Dei glória gestis præclárus, Leóne Décimo tértio, Summo Pontífice, Sanctórum fastis adscríptus est."
    },
    {
     "cle": "Synthyches",
@@ -20994,7 +20974,7 @@
    {
     "cle": "Birgittae",
     "texte": "À Rome, l’anniversaire de sainte Brigitte, Veuve. Après plusieurs pèlerinages aux Lieux Saints, elle s’y endormit sous le souffle de l’Esprit divin. Sa fête se célèbre le 8 des ides d’octobre (8 octobre).",
-    "texte_la": "Romæ natális sanctæ Birgíttæ Víduæ, quæ, post multas sanctárum locórum peregrinatiónes, divíno affláta Spíritu, quiévit."
+    "texte_la": "Romæ natális sanctæ Birgíttæ Víduæ, quæ, post multas sanctárum locórum peregrinatiónes, divíno affláta Spíritu, quiévit. Ipsíus autem festívitas octávo Idus Octóbris celebrátur."
    },
    {
     "cle": "Rasyphi",
@@ -21428,7 +21408,7 @@
    {
     "cle": "Innocentii-Primi",
     "texte": "À Rome encore, saint Innocent Ier, Pape et Confesseur, qui s’en alla vers le Seigneur le 4 des ides de mars (12 mars).",
-    "texte_la": "Item Romæ sancti Innocéntii Papæ et Confessóris."
+    "texte_la": "Item Romæ sancti Innocéntii Primi, Papæ et Confessóris, qui ad Dóminum migrávit quarto Idus Mártii."
    },
    {
     "cle": "Plurimorum-Martyrum",
@@ -21504,7 +21484,7 @@
    {
     "cle": "Felicis-Simplicii",
     "texte": "De plus à Rome, sur la voie de Porto, les saints Martyrs Félix, Simplice, Faustin et Béatrix, au temps de l’empereur Dioclétien. Les trois premiers, après des supplices nombreux et variés, furent condamnés à la peine capitale. Béatrix, leur sœur, continuant à confesser le Christ, fut étranglée en prison.",
-    "texte_la": "Romæ, via Portuénsi, sanctórum Mártyrum Felícis, Simplícii, Faustíni et Beatrícis, tempóribus Diocletiáni Imperatóris. Horum duo primi, post multa et divérsa supplícia, jussi sunt capitálem subíre senténtiam; Beátrix vero, eórum soror, in confessióne Christi est in cárcere præfocáta."
+    "texte_la": "Item Romæ, via Portuénsi, sanctórum Mártyrum Felícis, Simplícii, Faustíni et Beatrícis, tempóribus Diocletiáni Imperatóris. Horum duo primi, post multa et divérsa supplícia, jussi sunt capitálem subíre senténtiam; Beátrix vero, eórum soror, in confessióne Christi est in cárcere præfocáta."
    },
    {
     "cle": "Lucillae-Florae",
@@ -21672,7 +21652,7 @@
    {
     "cle": "Ignatii",
     "texte": "À Rome, l’anniversaire de saint Ignace, Prêtre et Confesseur, fondateur de la Compagnie de Jésus. Homme illustre par sa sainteté et ses miracles, il fut animé d’un zèle ardent pour propager dans le monde la Religion Catholique. Le souverain pontife Pie XI l’a établi patron céleste de tous les Exercices spirituels.",
-    "texte_la": "Romæ natális sancti Ignátii Confessóris, Fundatóris Societátis Jesu, sanctitáte et miráculis clari, et cathólicæ religiónis ubíque dilatándæ studiosíssimi."
+    "texte_la": "Romæ natális sancti Ignátii, Presbýteri et Confessóris, qui Fundátor éxstitit Societátis Jesu, atque vir fuit sanctitáte et miráculis clarus, ac religiónis cathólicæ ubíque dilatándæ studiosíssimus; quem Pius Undécimus, Póntifex Máximus, cæléstem ómnium Exercitiórum spirituálium Patrónum constítuit."
    },
    {
     "cle": "Calimerii",
@@ -21764,7 +21744,7 @@
    {
     "cle": "Alfonsi-Ligorio",
     "texte": "À Nocera-dei-Pagani, en Campanie, l’anniversaire de saint Alphonse-Marie de Liguori, fondateur de la Congrégation dite du Très Saint Rédempteur, Évêque de Sainte-Agathe-des-Goths, et Confesseur, remarquable par son zèle pour le salut des âmes, par ses écrits, ses discours et ses exemples. Il a été inscrit au catalogue des saints par le souverain pontife Grégoire XVI, puis proclamé par Pie IX Docteur de l’Église Universelle. Pie XII l’a constitué auprès de Dieu patron céleste de tous les confesseurs et des maîtres de théologie morale. Sa fête est célébrée le jour suivant.",
-    "texte_la": "Nucériæ Paganórum sancti Alfónsi-Maríæ de Ligório, Epíscopi sanctæ Agathæ Gothórum, et Congregatiónis sanctíssimi Redemptóris Fundatóris, animárum zelo, scriptis, verbo et exémplo insígnis, quem Gregórius Papa Décimus sextus Sanctórum fastis adscrípsit, et Pius Nonus, Póntifex Máximus, Ecclésiæ Doctórem declarávit."
+    "texte_la": "Nucériæ Paganórum, in Campánia, item natális sancti Alfónsi-Maríæ de Ligório, Fundatóris Congregatiónis a sanctíssimo Redemptóre nuncupátæ, Epíscopi sanctæ Agathæ Gothórum et Confessóris, zelo animárum, scriptis, verbo et exémplo insígnis; quem Summus Póntifex Gregórius Décimus sextus albo Sanctórum adscrípsit, et Pius Nonus Doctórem universális Ecclésiæ declarávit, et Pius Duodécimus ómnium Confessariórum ac Moralistárum cæléstem apud Deum Patrónum constítuit. Ipsíus vero festívitas sequénti die celebrátur."
    },
    {
     "cle": "Boni-Fausti",
@@ -22022,7 +22002,7 @@
    {
     "cle": "Joannis-Baptistae",
     "texte": "À Ars, dans le diocèse de Belley, en France, l’anniversaire de saint Jean-Baptiste-Marie Vianney, Prêtre et Confesseur. Célèbre dans l’exercice du ministère paroissial, il a été inscrit au nombre des saints par le pape Pie XI, qui l’a établi patron céleste de tous les prêtres préposés au gouvernement spirituel des paroisses. Sa fête est célébrée le 6 des ides de ce mois (8 août).",
-    "texte_la": "In vico Ars, diœcésis Bellicénsis, in Gállia, natális sancti Joánnis Baptístæ-Maríæ Vianney, Presbýteri et Confessóris, in parochiáli múnere obeúndo insígnis, quem Pius Papa Undécimus in Sanctórum númerum rétulit, et ómnium parochórum cæléstem Patrónum constítuit. Ipsíus tamen festum sexto Idus hujus mensis recólitur."
+    "texte_la": "In vico Ars, diœcésis Bellicénsis, in Gállia, natális sancti Joánnis Baptístæ-Maríæ Vianney, Presbýteri et Confessóris, in parochiáli múnere obeúndo insígnis, quem Pius Papa Undécimus in Sanctórum númerum rétulit, ipsíus festum quinto Idus mensis hujus agéndum indíxit, eúmque ómnium parochórum cæléstem Patrónum constítuit."
    },
    {
     "cle": "Aristarchi",
@@ -22062,7 +22042,7 @@
    {
     "cle": "Protasii",
     "texte": "À Cologne, la commémoraison de saint Protais, Martyr, qui souffrit à Milan avec son frère Gervais, le 13 des calendes de juillet (19 juin).",
-    "texte_la": "Colóniæ sancti Protásii Mártyris."
+    "texte_la": "Colóniæ Agrippínæ commemorátio sancti Protásii Mártyris; qui Medioláni, una cum Gervásio fratre, passus est tertiodécimo Kaléndas Júlii."
    }
   ]
  },
@@ -22246,7 +22226,7 @@
    {
     "cle": "Dominici",
     "texte": "À Bologne, l’anniversaire de saint Dominique, Confesseur, fondateur de l’Ordre des Frères Prêcheurs. Cet homme très célèbre par sa sainteté et sa science, garda une perpétuelle virginité, et par la grâce spéciale de ses mérites ressuscita trois morts. Après avoir par sa prédication étouffé les hérésies, enseigné à un grand nombre les règles d’une vie chrétienne et religieuse, il reposa dans la paix. En vertu d’une décision du pape Paul IV, sa fête se célèbre la veille des nones de ce mois (4 août).",
-    "texte_la": "Bonóniæ sancti Domínici Confessóris, Fundatóris Ordinis Fratrum Prædicatórum, viri sanctitáte et doctrína claríssimi: qui virginitátem perpétuo illibátam servávit, et ob singulárem meritórum grátiam tres mórtuos suscitávit; cumque prædicatióne sua hǽreses compressísset, ac plúrimos ad religiósam et piam vitam instituísset, octávo Idus mensis hujus in pace quiévit: ejus tamen festívitas ex constitutióne Pauli Papæ quarti hac die celebrátur."
+    "texte_la": "Bonóniæ natális sancti Domínici Confessóris, qui Ordinis Fratrum Prædicatórum Fundátor éxstitit. Hic vir, sanctitáte et doctrína claríssimus, virginitátem perpétuo illibátam custodívit, et, ob singulárem meritórum grátiam, tres mórtuos suscitávit; cumque prædicatióne sua compressísset hǽreses, ac plúrimos ad religiósam et piam vitam instituísset, in pace quiévit. Ejus autem festívitas prídie Nonas mensis hujus celebrátur, ex constitutióne Pauli Papæ Quarti."
    },
    {
     "cle": "Petri-Cardegna",
@@ -22528,7 +22508,7 @@
    {
     "cle": "Firmi-Rustici",
     "texte": "À Vérone, les saints Martyrs Firme et Rustique. Au temps de l’empereur Maximien, sous le juge Anolin, refusant de sacrifier aux idoles, et persistant dans leur fidélité au Christ, ils furent frappés tous deux à coups de bâton, supportèrent encore d’autres tourments et furent décapités.",
-    "texte_la": "Verónæ sanctórum Mártyrum Firmi et Rústici, témpore Maximiáni Imperatóris."
+    "texte_la": "Verónæ sanctórum Mártyrum Firmi et Rústici, qui, témpore Maximiáni Imperatóris, sub Anolíno Júdice, cum sacrificáre idólis renúerent et constánter in Christi fide persísterent, ambo jussi sunt, post ália superáta supplícia, fústibus cædi et cápite amputári."
    },
    {
     "cle": "Plurimorum-Martyrum",
@@ -22605,7 +22585,7 @@
    {
     "cle": "Mercede",
     "texte": "En Espagne, l’apparition de la bienheureuse Vierge Marie, dite de la Merci, qui institua elle-même, sous ce vocable, l’Ordre pour le rachat des captifs. La fête se célèbre le 8 des calendes d’octobre (24 septembre).",
-    "texte_la": "In Hispánia Apparítio beátæ Maríæ Vírginis de Mercéde nuncupátæ, Ordinis redemptiónis captivórum sub ejus nómine Institutrícis."
+    "texte_la": "In Hispánia Apparítio beátæ Maríæ Vírginis de Mercéde nuncupátæ, quæ Ordinis redemptiónis captivórum sub ejus nómine Institútrix fuit. Ipsíus autem festívitas octávo Kaléndas Octóbris recólitur."
    },
    {
     "cle": "Centum-Sexaginta-Quinque-Militum",
@@ -22691,7 +22671,7 @@
    {
     "cle": "Clarae",
     "texte": "À Assise, en Ombrie, l’anniversaire de sainte Claire, Vierge, première plante des Pauvres Dames de l’Ordre des Mineurs. Sa vie et ses miracles la rendirent célèbre, et le pape Alexandre IV l’a mise au nombre des saintes Vierges. Sa fête se célèbre le jour suivant.",
-    "texte_la": "Assísii, in Umbria, sanctæ Claræ Vírginis, primæ plantæ Páuperum Dominárum Ordinis Minórum, quam, vita et miráculis célebrem, Alexánder Papa Quartus in númerum sanctárum Vírginum rétulit."
+    "texte_la": "Assísii, in Umbria, natális sanctæ Claræ Vírginis, primæ plantæ Páuperum Dominárum Ordinis Minórum; quam, vita et miráculis célebrem, Alexánder Papa Quartus in númerum sanctárum Vírginum rétulit. Ipsíus tamen festum sequénti die celebrátur."
    },
    {
     "cle": "Alexandri",
@@ -23052,17 +23032,17 @@
    {
     "cle": "Genitricis",
     "texte": "L’Assomption de la très sainte Vierge Marie, Mère de Dieu.",
-    "texte_la": "Assúmptio sanctíssimæ Dei Genetrícis Vírginis Maríæ."
+    "texte_la": "Assúmptio sanctíssimæ Dei Genitrícis Vírginis Maríæ."
    },
    {
     "cle": "Hyacinthi",
     "texte": "À Cracovie, en Pologne, l’anniversaire de saint Hyacinthe, de l’Ordre des Frères Prêcheurs, Confesseur. Il a été inscrit au nombre des saints par le souverain pontife Clément VIII. Sa fête se célèbre le 16 des calendes de septembre (17 août).",
-    "texte_la": "Cracóviæ, in Polónia, sancti Hyacínthi Confessóris, Ordinis Prædicatórum, quem Clemens Papa Octávus in Sanctórum númerum rétulit, et hac die festum illíus celebrári præcépit."
+    "texte_la": "Cracóviæ, in Polónia, natális sancti Hyacínthi, ex Ordine Prædicatórum, Confessóris, quem Clemens Octávus, Póntifex Máximus, in Sanctórum númerum rétulit. Ipsíus autem festum sextodécimo Kaléndas Septémbris celebrátur."
    },
    {
     "cle": "Stephani-Hungarorum",
     "texte": "À Albe-Royale, en Hongrie, l’anniversaire de saint Étienne, roi de Hongrie et Confesseur. Orné des vertus chrétiennes, le premier il convertit son peuple à la Foi du Christ, et fut reçu dans le ciel par la Vierge Mère de Dieu, le jour même de son Assomption. Par décision du pape Innocent XI, sa fête se célèbre le 4 des nones de septembre (2 septembre), jour où, avec l’aide du saint roi, la forteresse de Bude fut bravement reconquise par l’armée chrétienne.",
-    "texte_la": "Albæ, in Pannónia, sancti Stéphani Regis, qui, divínis virtútibus exornátus, primus Húngaros ad fidem Christi convértit."
+    "texte_la": "Apud Albam Regálem, in Pannónia, item natális sancti Stéphani, Regis Hungarórum et Confessóris; qui, divínis virtútibus exornátus, primus Húngaros ad Christi fidem convértit, et a Deípara Vírgine, ipso die Assumptiónis suæ, in cælum recéptus fuit. Ejus vero festívitas quarto Nonas Septémbris, quo die munitíssima Budæ arx, sancti Regis ope, ab exércitu Christiáno strénue recuperáta fuit, potíssimum recólitur, ex dispositióne Innocéntii Papæ Undécimi."
    },
    {
     "cle": "Tharsicii-Acolythi",
@@ -23126,7 +23106,7 @@
    {
     "cle": "Joachim",
     "texte": "Saint Joachim, Confesseur, père de l’Immaculée Vierge Marie, Mère de Dieu. Son anniversaire est mentionné le 13 des calendes d’avril (20 mars).",
-    "texte_la": "Sancti Jóachim, patris immaculátæ Vírginis Genetrícis Dei Maríæ, Confessóris, cujus dies natális refértur tertiodécimo Kaléndas Aprílis."
+    "texte_la": "Sancti Jóachim, patris immaculátæ Vírginis Genitrícis Dei Maríæ, Confessóris, cujus dies natális refértur tertiodécimo Kaléndas Aprílis."
    },
    {
     "cle": "Titi",
@@ -23498,7 +23478,7 @@
    {
     "cle": "Bernardi",
     "texte": "Au territoire de Langres, la mise au tombeau de saint Bernard, premier abbé de Clairvaux. Glorieux à la fois par sa vie, sa science et ses miracles, il a été déclaré et confirmé docteur de l’Église Universelle par le souverain pontife Pie VIII.",
-    "texte_la": "In território Lingoniénsi deposítio sancti Bernárdi, primi Clarævallénsis Abbátis, vita, doctrína et miráculis gloriósi."
+    "texte_la": "In território Lingoniénsi deposítio sancti Bernárdi, primi Clarævallénsis Abbátis, vita, doctrína et miráculis gloriósi, quem Pius Octávus Póntifex Máximus universális Ecclésiæ Doctórem declarávit, et confirmávit."
    },
    {
     "cle": "Pii",
@@ -23508,7 +23488,7 @@
    {
     "cle": "Manetii",
     "texte": "Au mont Senario, en Toscane, l’anniversaire de saint Manetto, Confesseur, l’un des sept fondateurs de l’Ordre des Servites de la bienheureuse Vierge Marie. Il expira en récitant des hymnes en son honneur. Sa fête et celle de ses compagnons se célèbre la veille des ides de février (12 février).",
-    "texte_la": "In monte Senário, Florentínæ diœcésis, beáti Manétii Confessóris, ex septem Fundatóribus Ordinis Servórum beátæ Maríæ Vírginis, qui eídem hymnos dicens exspirávit."
+    "texte_la": "Apud montem Senárium, in Etrúria, natális sancti Manétii Confessóris, e septem Fundatóribus Ordinis Servórum beátæ Maríæ Vírginis; qui, eídem hymnos dicens, expiravit. Ipsíus autem ac Sociórum festum prídie Idus Februárii celebrátur."
    },
    {
     "cle": "Samuelis",
@@ -23631,7 +23611,7 @@
    {
     "cle": "Paterni",
     "texte": "À Fondi, dans le Latium, saint Paterne, Martyr. Il vint d’Alexandrie à Rome pour visiter les tombeaux des Apôtres et se retira ensuite dans le territoire de Fondi. Le tribun l’y fit arrêter au moment où il enterrait les corps des Martyrs et il expira dans les fers.",
-    "texte_la": "Fundis, in Látio, sancti Patérni Mártyris, qui, ab Alexandría Romam véniens ad Apostolórum memórias, et inde in agrum Fundánum secédens, cum Mártyrum córpora sepelíret, a Tribúno comprehénsus, in vínculis expirávit."
+    "texte_la": "Fundis, in Látio, sancti Patérni Martyris, qui ab Alexandría Romam venit ad Apostolórum memórias; et inde in agrum Fundánum secéssit, atque ibi, cum Mártyrum córpora sepelíret, a Tribúno comprehénsus est, et in vinculis expirávit."
    },
    {
     "cle": "Bassae",
@@ -23715,7 +23695,7 @@
    {
     "cle": "Festum-Immaculati",
     "texte": "Fête du Cœur Immaculé de la bienheureuse Vierge Marie.",
-    "texte_la": "Festum Immaculáti Cordis beátæ Vírginis Maríæ."
+    "texte_la": "Festum Immaculáti Cordis ejúsdem beátæ Vírginis Maríæ."
    },
    {
     "cle": "Timothei",
@@ -23735,7 +23715,7 @@
    {
     "cle": "Philippi-Benitii",
     "texte": "À Todi, en Ombrie, l’anniversaire de saint Philippe Beniti, Confesseur florentin, propagateur de l’Ordre des Servites de la bienheureuse Vierge Marie, homme d’une profonde humilité. Il a été inscrit au nombre des saints par le souverain pontife Clément X. Sa fête se célèbre le jour suivant.",
-    "texte_la": "Apud Tudértum beáti Philíppi Florentíni, Institutóris Ordinis Servórum beátæ Maríæ."
+    "texte_la": "Tudérti, in Umbria, natális sancti Philíppi Benítii, Confessóris, Florentíni, qui Ordinis Servórum beátæ Maríæ Vírginis éxstitit propagátor et exímiæ humilitátis vir; atque a Cleménte Décimo, Pontífice Máximo, Sanctórum número adscríptus est. Ipsíus autem festívitas sequénti die celebrátur."
    },
    {
     "cle": "Antonini",
@@ -24559,7 +24539,7 @@
    {
     "cle": "Rosae",
     "texte": "Sainte Rose de Sainte-Marie, du Tiers-Ordre de saint Dominique, Vierge, dont l’anniversaire est mentionné le 9 des calendes de septembre (24 août).",
-    "texte_la": "Sanctæ Rosæ a sancta María Vírginis, cujus dies natális séptimo Kaléndas Septémbris recensétur."
+    "texte_la": "Sanctæ Rosæ a sancta María, e tértio Ordine sancti Domínici, Vírginis; cujus dies natális nono Kaléndas Septémbris recensétur."
    },
    {
     "cle": "Felicis",
@@ -24666,7 +24646,7 @@
    {
     "cle": "Bonajunctae",
     "texte": "Au mont Senario, en Toscane, l’anniversaire de saint Bonagiunta, Confesseur, l’un des sept fondateurs de l’Ordre des Servites de la bienheureuse Vierge Marie. Pendant qu’il entretenait ses frères de la Passion du Seigneur, il remit son esprit entre les mains de Dieu. Sa fête, avec celle de ses compagnons, se célèbre la veille des ides de février (12 février).",
-    "texte_la": "In monte Senário, prope Floréntiam, beáti Bonajúnctæ Confessóris, ex septem Fundatóribus Ordinis Servórum beátæ Maríæ Vírginis, qui, de Passióne Domínica ad fratres verba fáciens, in manus Dómini trádidit spíritum."
+    "texte_la": "Apud montem Senárium, in Etrúria, natális sancti Bonajúnctæ Confessóris, e septem Fundatóribus Ordinis Servórum beátæ Maríæ Vírginis; qui, de Passióne Domínica ad fratres verba fáciens, in manus Dómini trádidit spíritum. Ipsíus autem ac Sociórum festum prídie Idus Februárii celebrátur."
    },
    {
     "cle": "Paulini",
@@ -24696,7 +24676,7 @@
    {
     "cle": "Aidani-Lindisfarnensis",
     "texte": "En Angleterre, saint Aidan, Évêque de Lindisfarne. Saint Cuthbert, dont la mémoire est honorée le 13 des calendes d’avril (20 mars), n’étant encore que simple berger, vit son âme portée au ciel. Il quitta alors son troupeau pour se faire moine.",
-    "texte_la": "In Anglia sancti Aidáni, Epíscopi Lindisfarnénsis, cujus ánimam cum sanctus Cuthbértus, óvium pastor, in cælum ferri vidísset, relíctis óvibus, factus est Mónachus."
+    "texte_la": "In Anglia sancti Aidáni, Epíscopi Lindisfarnénsis; cujus ánimam, cum sanctus Cuthbértus, cujus memória tertiodécimo Kaléndas Aprílis cólitur, tunc óvium pastor, in cælum ferri vidísset, relíctis óvibus, factus est Mónachus."
    },
    {
     "cle": "Amati",
@@ -24765,7 +24745,7 @@
    {
     "cle": "Aegidii",
     "texte": "Dans la Narbonnaise, saint Gilles, Abbé et Confesseur. Il a donné son nom à la ville qui se forma dans la suite, au lieu où il avait lui-même élevé un monastère et achevé le cours de sa vie mortelle.",
-    "texte_la": "In província Narbonénsi sancti Ægídii Abbátis et Confessóris."
+    "texte_la": "In província Narbonénsi sancti Ægídii, Abbátis et Confessóris, cujus nómine est appellátum óppidum, quod póstea crevit in loco, ubi ipse monastérium eréxerat et mortális vitæ cursum absólverat."
    },
    {
     "cle": "Donati",
@@ -24810,7 +24790,7 @@
    {
     "cle": "Prisci-2",
     "texte": "À Capoue, saint Prisque, Évêque. Il fut l’un de ces prêtres qui, dans la persécution des Vandales, souffrirent divers tourments pour la Foi Catholique, furent ensuite placés sur un vieux navire et portés des côtes d’Afrique sur le littoral de la Campanie. De là, ils se dispersèrent en divers endroits de cette province, furent préposés au gouvernement de diverses Églises et propagèrent merveilleusement la Religion Chrétienne. Les compagnons de Prisque étaient Castrence, dont l’anniversaire est au 3 des ides de février (11 février), Tammar, Rosius, Héraclius, Secondin, Adjuteur, Marc, Auguste, Elpide, Canion et Vindonius.",
-    "texte_la": "Cápuæ sancti Prisci Epíscopi, qui unus fuit ex illis Sacerdótibus, qui, in persecutióne Wandalórum, ob fidem cathólicam várie afflícti et vetústæ navi impósiti, ex Africa ad Campániæ líttora pervenérunt, et Christiánam religiónem, in iis locis dispérsi diversísque Ecclésiis præfécti, mirífice propagárunt. Ipsíus autem fuérunt sócii Castrénsis, Támmarus, Rósius, Heráclius, Secundínus, Adjútor, Marcus, Augústus, Elpídius, Cánion et Vindónius."
+    "texte_la": "Cápuæ sancti Prisci Epíscopi, qui unus fuit ex illis Sacerdótibus, qui, in persecutióne Wandalórum, ob fidem cathólicam várie afflícti et vetústæ navi impósiti, ex Africa ad Campániæ líttora pervenérunt, et Christiánam religiónem, in iis locis dispérsi diversísque Ecclésiis præfécti, mirífice propagárunt. Ipsíus autem fuérunt sócii Castrénsis, cujus dies natális tértio Idus Februárii recólitur, Támmarus, Rósius, Heráclius, Secundínus, Adjútor, Marcus, Augústus, Elpídius, Cánion et Vindónius."
    },
    {
     "cle": "Lupi",
@@ -24892,7 +24872,7 @@
    {
     "cle": "Stephani-Hungarorum",
     "texte": "Saint Étienne, roi de Hongrie et Confesseur, qui s’endormit dans le Seigneur le 18 des calendes de septembre (15 août).",
-    "texte_la": "Albæ, in Pannónia, sancti Stéphani, Hungarórum Regis, qui, divínis virtútibus exornátus, primus Húngaros ad fidem Christi convértit, et a Deípara Vírgine ipso die Assumptiónis suæ in cælum recéptus fuit: ejus tamen festum, ex constitutióne Innocéntii Papæ Undécimi, hac die potíssimum recólitur, qua Buda, munitíssima arx, sancti Regis ope ab exércitu Christiáno strénue recuperáta fuit."
+    "texte_la": "Sancti Stéphani, Regis Hungarórum et Confessóris; qui décimo octávo Kaléndas Septémbris obdormívit in Dómino."
    },
    {
     "cle": "Maximae",
@@ -25149,7 +25129,7 @@
    {
     "cle": "Bonifatii-Primi",
     "texte": "À Rome, saint Boniface Ier, Pape et Confesseur.",
-    "texte_la": "Romæ sancti Bonifátii Papæ et Confessóris."
+    "texte_la": "Romæ sancti Bonifátii Primi, Papæ et Confessóris."
    },
    {
     "cle": "Marini",
@@ -25492,12 +25472,12 @@
    {
     "cle": "Nativitas-Genitricis",
     "texte": "La Nativité de la bienheureuse Marie, toujours Vierge, Mère de Dieu.",
-    "texte_la": "Natívitas beatissimæ semper Vírginis Genetrícis Dei Maríæ."
+    "texte_la": "Natívitas beatissimæ semper Vírginis Genitrícis Dei Maríæ."
    },
    {
     "cle": "Hadriani",
     "texte": "Saint Adrien, Martyr, dont l’anniversaire est mentionné le 4 des nones de mars (4 mars). Toutefois sa fête se célèbre principalement en ce jour où son corps fut transporté à Rome.",
-    "texte_la": "Nicomedíæ sancti Hadriáni Mártyris, cum áliis vigínti tribus, qui omnes, post multa supplícia, sub Diocletiáno et Maximiáno Augústis martýrium crurifrágio consummárunt quarto Nonas Mártii. Eórum relíquiæ, a Christiánis Byzántium delátæ, reverénti honóre sepúltæ fuérunt: inde póstea sancti Hadriáni corpus Romam hac die translátum fuit, in qua ipsíus festívitas potíssimum celebrátur."
+    "texte_la": "Sancti Hadriáni Mártyris; cujus dies natális quarto Nonas Mártii recensétur, sed festívitas hac die, qua sacrum ejus corpus Romam translátum fuit, potíssime celebrátur."
    },
    {
     "cle": "Thomae",
@@ -25527,7 +25507,7 @@
    {
     "cle": "Sergii-Primi",
     "texte": "À Rome, saint Serge Ier, Pape et Confesseur.",
-    "texte_la": "Romæ sancti Sérgii Papæ et Confessóris."
+    "texte_la": "Romæ sancti Sérgii Primi, Papæ et Confessóris."
    },
    {
     "cle": "Corbiniani",
@@ -26029,7 +26009,7 @@
    {
     "cle": "Joannis-Constantinopolitani",
     "texte": "À Comane, dans le Pont, l’anniversaire de saint Jean, Évêque de Constantinople, Confesseur et Docteur de l’Église, surnommé Chrysostome à cause du fleuve d’or de son éloquence. Il fut envoyé en exil par le parti de ses ennemis, et au moment où le pape Innocent Ier rendait un décret pour son rappel, il rendit son âme à Dieu par suite des mauvais traitements que lui infligeaient les soldats ses gardiens. Sa fête se célèbre le 6 des calendes de février (27 janvier), jour où son saint corps fut rapporté à Constantinople par Théodose le Jeune. Cet illustre prédicateur de la divine parole a été déclaré et constitué patron céleste des orateurs sacrés par le Pape saint Pie X.",
-    "texte_la": "Eódem die natális sancti Joánnis Chrysóstomi, Epíscopi Constantinopolitáni, qui, inimicórum factióne in exsílium ejéctus, cum Innocéntii Primi, Summi Pontíficis, decréto inde revocarétur, in itínere, a custodiéntibus milítibus multa mala perpéssus, ánimam Deo réddidit: ejus tamen festívitas sexto Kaléndas Februárii celebrátur, qua die sacrum ipsíus corpus a Theodósio junióre Constantinópolim fuit translátum."
+    "texte_la": "Apud Cománam, in Ponto, natális sancti Joánnis, Epíscopi Constantinopolitáni, Confessóris et Ecclésiæ Doctóris, propter áureum eloquéntiæ flumen cognoménto Chrysóstomi; qui, ab inimicórum factióne in exsílium ejéctus, et, cum e sancti Innocéntii Primi, Summi Pontíficis, decréto inde revocarétur, in itínere, a custodiéntibus milítibus multa mala perpéssus, ánimam Deo réddidit. Ejus autem festívitas sexto Kaléndas Februárii celebrátur, quo die sacrum ipsíus corpus a Theodósio junióre Constantinópolim fuit translátum. Hunc vero præclaríssimum divíni verbi præcónem Pius Papa Décimus cæléstem Oratórum sacrórum Patrónum declarávit atque constítuit."
    },
    {
     "cle": "Materni",
@@ -26106,7 +26086,7 @@
    {
     "cle": "Festum-Septem",
     "texte": "La fête des Sept Douleurs de la bienheureuse Vierge Marie.",
-    "texte_la": "Festum Septem Dolórum beatíssimæ Vírginis Maríæ."
+    "texte_la": "Festum Septem Dolórum ejúsdem beatíssimæ Vírginis Maríæ."
    },
    {
     "cle": "Nicomedis",
@@ -26237,7 +26217,7 @@
    {
     "cle": "Caeciliae",
     "texte": "De plus, à Rome, l’anniversaire de sainte Cécile, Vierge et Martyre. Elle amena son époux Valérien et son beau-frère Tiburce à la foi du Christ et les encouragea au martyre. Après leur supplice, le préfet de la Ville, Almachius, la fit arrêter elle-même et, dans un célèbre combat où elle surmonta la violence du feu, il la fit périr par le glaive, au temps de l’empereur Marc-Aurèle Sévère Alexandre. Sa fête se célèbre le 10 des calendes de décembre (22 novembre).",
-    "texte_la": "Romæ sanctæ Cæcíliæ, Vírginis et Mártyris, quæ sponsum suum Valeriánum, et fratrem ejus Tibúrtium, ad credéndum in Christum perdúxit, et ad martýrium incitávit. Hanc Almáchius, Urbis Præféctus, post eórum martýrium tenéri, atque, illústri passióne, post ignem superátum, gládio fecit consummári, témpore Marci Aurélii Sevéri Alexándri Imperatóris."
+    "texte_la": "Romæ item natális sanctæ Cæcíliæ, Vírginis et Mártyris, quæ sponsum suum Valeriánum et fratrem ejus Tibúrtium ad credéndum in Christum perdúxit, et ad martýrium incitávit. Hanc Almáchius, Urbis Præféctus, post eórum martýrium tenéri, atque illústri passióne, post ignem superátum, fecit gládio consummári, témpore Marci Aurélii Sevéri Alexándri Imperatóris. Ejus vero festum recólitur décimo Kaléndas Decémbris."
    },
    {
     "cle": "Sebastianae",
@@ -26539,7 +26519,7 @@
    {
     "cle": "Susannae",
     "texte": "À Éleuthéropolis, en Palestine (aujourd’hui Beit Guvrin en Israël), sainte Susanne, Vierge et Martyre. Fille d’un prêtre des idoles nommé Arthème et d’une juive nommée Marthe, elle se convertit à la Foi Chrétienne après la mort de ses parents. C’est pour cette même Foi qu’elle fut soumise à divers tourments par le préfet Alexandre, puis jetée en prison, d’où, en priant, elle s’envola vers l’époux.",
-    "texte_la": "Item sanctæ Mártyris Susánnæ, fíliæ Arthémii idolórum sacerdótis, et Marthæ."
+    "texte_la": "Eleutherópoli, in Palæstína, sanctæ Susánnæ, Vírginis et Mártyris; quæ, orta ex idolórum sacerdóte Arthémio et Judǽa mulíere Martha, ad Christiánam fidem, paréntibus mórtuis, est convérsa, atque ob eándem fidem ab Alexándro Præfécto várie torta et in cárcerem trusa, ibi orans migrávit ad Sponsum."
    },
    {
     "cle": "Pomposae",
@@ -26662,7 +26642,7 @@
    {
     "cle": "Agapiti-Primi",
     "texte": "À Rome, la translation du corps de saint Agapit Ier, Pape et Confesseur, rapporté de Constantinople, où ce pontife s’était endormi dans le Seigneur le 10 des calendes de mai (22 avril).",
-    "texte_la": "Eódem die sancti Agapíti Papæ, cujus sanctitátem beátus Gregórius Magnus commémorat."
+    "texte_la": "Romæ Translátio córporis sancti Agapíti Primi, Papæ et Confessóris, ex urbe Constantinópoli, in qua Póntifex décimo Kaléndas Maji obdormíerat in Dómino."
    }
   ]
  },
@@ -26985,7 +26965,7 @@
    {
     "cle": "Mercede",
     "texte": "La commémoraison de la bienheureuse Vierge Marie de la Merci, qui institua elle-même sous ce vocable l’Ordre pour le rachat des captifs. Son apparition a été mentionnée le 4 des ides d’août (10 août).",
-    "texte_la": "Festum beátæ Maríæ Vírginis de Mercéde."
+    "texte_la": "Festum beátæ Maríæ Vírginis de Mercéde nuncupátæ, Ordinis redemptiónis captivórum sub ejus nómine Institutrícis, de cujus Apparitióne ágitur quarto Idus Augústi."
    },
    {
     "cle": "Anathalonis",
@@ -26995,7 +26975,7 @@
    {
     "cle": "Gerardi-Morisenae",
     "texte": "En Pannonie, saint Gérard, Évêque du siège de Morisena (aujourd'hui Cenad en Roumanie) et Martyr, appelé l’apôtre des Hongrois. Il était patrice de Venise. Comme il se rendait de Csanad à Albe-Royale, il fut attaqué près du Danube par les infidèles, lapidé et enfin percé d’une lance. Il fut ainsi le premier à illustrer sa patrie par un glorieux martyre.",
-    "texte_la": "In Pannónia sancti Gerárdi Epíscopi et Mártyris, Hungarórum Apóstoli nuncupáti, patrícii Véneti, qui primus pátriam nóbili martýrio illustrávit."
+    "texte_la": "In Pannónia sancti Gerárdi, Epíscopi Morisénæ sedis et Mártyris, Hungarórum Apóstoli nuncupáti, patrícii Véneti; qui, cum e Chanadiénsi óppido Albam Regálem se conférret, prope flumen Danúbium ab infidélibus impetítus, lapídibus óbrutus ac tandem láncea transfíxus occúbuit, sicque primus pátriam nóbili martýrio illustrávit."
    },
    {
     "cle": "Andochii-Thyrsi",
@@ -27252,7 +27232,7 @@
    {
     "cle": "Marci",
     "texte": "À Byblos, en Phénicie (aujourd’hui Jbeil eu Liban), saint Marc, Évêque, que le bienheureux Luc appelle aussi Jean. Il fut le fils de cette bienheureuse Marie, dont la mémoire est mentionnée le 3 des calendes de juillet (29 juin).",
-    "texte_la": "Bybli, in Phœnícia, sancti Marci Epíscopi, qui et Joánnes a beáto Luca nominátur."
+    "texte_la": "Bybli, in Phœnícia, sancti Marci Epíscopi, qui et Joánnes a beáto Luca nominátur, atque fílius éxstitit illíus beátæ Maríæ, cujus memória tértio Kaléndas Júlii recensétur."
    },
    {
     "cle": "Caji",
@@ -27547,7 +27527,7 @@
    {
     "cle": "Francisci-Borgiae",
     "texte": "À Rome, l’anniversaire de saint François de Borgia, Prêtre et Confesseur, préposé général de la Compagnie de Jésus. Il fut très remarquable par l’austérité de sa vie, le don d’oraison, le détachement avec lequel il renonça aux dignités du siècle et refusa celles de l’Église. Sa fête se célèbre le 6 des ides d’octobre (10 octobre).",
-    "texte_la": "Romæ natális sancti Francísci Bórgiæ, Societátis Jesu, de quo sexto Idus Octóbris festum celebrátur."
+    "texte_la": "Romæ natális sancti Francísci Bórgiæ, Sacerdótis et Confessóris; qui Præpósitus Generális fuit Societátis Jesu, ac vitæ asperitáte, oratiónis dono, abdicátis sǽculi et recusátis Ecclésiæ dignitátibus, vir memorábilis éxstitit. Ipsíus autem festum sexto Idus Octóbris celebrátur."
    },
    {
     "cle": "Teresiae",
@@ -27738,7 +27718,7 @@
    {
     "cle": "Modesti-Sardi",
     "texte": "À Rome, la passion du Sarde saint Modeste, Diacre et Martyr. Sous l’empereur Dioclétien, il fut tourmenté sur le chevalet, puis consumé par les flammes. Son corps, transporté dans la suite à Bénévent, fut déposé dans l’église qui porte son nom.",
-    "texte_la": "Apud Benevéntum sancti Modésti, Levítæ et Mártyris."
+    "texte_la": "Romæ pássio sancti Modésti Sardi, Levítæ et Mártyris; qui, sub Diocletiáno Imperatóre, equúleo tortus atque igne adústus est. Ipsíus vero corpus, Benevéntum póstea translátum, in Ecclésia suo insigníta nómine collocátum fuit."
    },
    {
     "cle": "Leodegarii-Augustodunensis",
@@ -27907,7 +27887,7 @@
    {
     "cle": "Francisci",
     "texte": "À Assise, en Ombrie, l’anniversaire de saint François, Lévite et Confesseur, fondateur de trois Ordres : les Frères Mineurs, les Pauves Dames et les Frères et Sœurs de la Pénitence. Saint Bonaventure a écrit sa vie toute de sainteté et de miracles.",
-    "texte_la": "Assísii, in Umbria, natális sancti Francísci Confessóris, Fundatóris Ordinis Minórum, cujus vitam, sanctitáte ac miráculis plenam, sanctus Bonaventúra conscrípsit."
+    "texte_la": "Assísii, in Umbria, natális sancti Francísci, Levítæ et Confessóris; qui trium Ordinum, scílicet Fratrum Minórum, Páuperum Dominárum, ac Fratrum et Sorórum de Pæniténtia, Fundátor éxstitit. Ipsíus autem vitam, sanctitáte ac miráculis plenam, sanctus Bonaventúra conscrípsit."
    },
    {
     "cle": "Crispi-Caji",
@@ -28115,7 +28095,7 @@
    {
     "cle": "Fidei",
     "texte": "À Agen, en Gaule, l’anniversaire de sainte Foi, Vierge et Martyre, dont l’exemple encouragea au martyre le bienheureux Caprais, qui, lui-même, acheva heureusement son combat le 13 des calendes de novembre (20 octobre).",
-    "texte_la": "Agénni, in Gállia, natális sanctæ Fídei, Vírginis et Mártyris, cujus exémplo beátus Caprásius, ad martýrium animátus, agónem suum felíciter consummávit."
+    "texte_la": "Agénni, in Gállia, natális sanctæ Fídei, Vírginis et Mártyris; cujus exémplo beátus Caprásius, ad martýrium animátus, agónem suum tertiodécimo Kaléndas Novémbris felíciter consummávit."
    },
    {
     "cle": "Erotidis",
@@ -28176,7 +28156,7 @@
    {
     "cle": "Festum-Rosarii",
     "texte": "La fête de la bienheureuse Vierge Marie du Rosaire, et en même temps la commémoraison de Sainte Marie de la Victoire, fête que le souverain Pontife saint Pie V prescrivit de célébrer chaque année pour la glorieuse victoire navale remportée en ce jour par les Chrétiens sur les Turcs, grâce au secours particulier de la très sainte Mère de Dieu.",
-    "texte_la": "Eódem die commemorátio sanctæ Maríæ de Victória, quam beátus Pius Quintus, Póntifex Máximus, ob insígnem victóriam a Christiánis bello naváli, ejúsdem Dei Genitrícis auxílio, hac ipsa die de Turcis reportátam, quotánnis fíeri instítuit: et Gregórius Décimus tértius ánnuam solemnitátem Rosárii ejúsdem beatíssimæ Vírginis Domínica prima hujus mensis ob eámdem causam celebrándam decrévit."
+    "texte_la": "Festum sacratíssimi Rosárii beátæ Maríæ Vírginis; itémque sanctæ Maríæ de Victória commemorátio, quam sanctus Pius Quintus, Póntifex Máximus, ob insígnem victóriam a Christiánis bello naváli, ejúsdem sanctíssimæ Dei Genitrícis auxílio, hac ipsa die de Turcis reportátam, quotánnis fíeri instítuit."
    },
    {
     "cle": "Marci",
@@ -28186,12 +28166,12 @@
    {
     "cle": "Sergii-Bacchi",
     "texte": "Dans la province appelée Augusta d’Euphrate, les saints Martyrs Serge et Bacchus, nobles romains, sous l’empereur Maximien. Bacchus fut battu à coups de nerfs de bœuf avec tant de rigueur que son corps fut tout brisé et qu’il rendit l’esprit en confessant le Christ. Serge fut contraint de mettre des chaussures garnies de clous à l’intérieur, et comme il demeurait inébranlable dans la Foi, ordre fut donné de lui trancher la tête. Le lieu où repose le corps du bienheureux Serge a été nommé Sergiopolis (aujourd’hui Resafa en Syrie) et, à cause des miracles qui s’y opèrent, on y voit souvent un grand concours de Chrétiens. Leur mémoire est célébrée le jour suivant.",
-    "texte_la": "In Província quæ nuncupátur Augústa Euphratésia, sanctórum Mártyrum Sérgii et Bacchi, nobílium Romanórum, sub Maximiáno Imperatóre. Ex his Bacchus támdiu nervis crudis cæsus est, quoadúsque, toto córpore discíssus, in Christi confessióne emítteret spíritum; Sérgius vero clavátis cothúrnis pedes indútus, et, cum in fide fixus manéret, data senténtia, jussus est decollári. Beáti autem Sérgii nómine locus ubi quiéscit, Sergiópolis appellátus est, et, ob præclára mirácula, frequénti Christianórum concúrsu honorátur. Eórum autem memória sequénti die recólitur."
+    "texte_la": "In Província quæ nuncupátur Augústa Euphratésia, sanctórum Mártyrum Sérgii et Bacchi, nobílium Romanórum, sub Maximiáno Imperatóre. Ex his Bacchus támdiu nervis crudis cæsus est, quoadúsque, toto córpore discíssus, in Christi confessióne emítteret spíritum; Sérgius vero clavátis cothúrnis pedes indútus, et, cum in fide fixus manéret, data senténtia, jussus est decollári. Beáti autem Sérgii nómine locus ubi quiéscit, Sergiópolis appellátus est, et, ob præclára mirácula, frequénti Christianórum concúrsu honorátur."
    },
    {
     "cle": "Marcelli-Apuleji",
     "texte": "À Rome, les saints Martyrs Marcel et Apulée. Ils s’attachèrent d’abord à Simon le Magicien. Voyant ensuite les merveilles que le Seigneur opérait par l’Apôtre Pierre, ils quittèrent Simon et embrassèrent la doctrine de l’Apôtre. Après la mort des Apôtres, Marcel et Apulée obtinrent la couronne du martyre sous le consulaire Aurélien et furent inhumés près de la ville. Leur mémoire est célébrée le jour suivant.",
-    "texte_la": "Romæ sanctórum Mártyrum Marcélli et Apuléji, qui prius quidem Simóni mago adhæsérunt; sed, vidéntes mirabília quæ per Apóstolum Petrum Dóminus operabátur, ambo, relícto Simóne, se doctrínæ Apostólicæ tradidérunt, ac, post passiónem Apostolórum, sub Aureliáno Consulári, corónam martýrii reportárunt, sepultíque sunt non longe ab Urbe. Eórum autem memória sequénti die recólitur."
+    "texte_la": "Romæ sanctórum Mártyrum Marcélli et Apuléji, qui prius quidem Simóni mago adhæsérunt; sed, vidéntes mirabília quæ per Apóstolum Petrum Dóminus operabátur, ambo, relícto Simóne, se doctrínæ Apostólicæ tradidérunt, ac, post passiónem Apostolórum, sub Aureliáno Consulári, corónam martýrii reportárunt, sepultíque sunt non longe ab Urbe."
    },
    {
     "cle": "Juliae",
@@ -28263,12 +28243,12 @@
    {
     "cle": "Birgittae",
     "texte": "Sainte Brigitte, Veuve. Son anniversaire est mentionné le 10 des calendes d’août (23 juillet), et la translation de son corps la veille de ce jour.",
-    "texte_la": "Sanctæ Birgíttæ Víduæ, quæ, post multas sanctórum locórum peregrinatiónes, divíno affláta spíritu, Romæ quiévit décimo Kaléndas Augústi: prídie vero hujus diéi in Suéciam corpus ejus translátum fuit."
+    "texte_la": "Sanctæ Birgíttæ Víduæ, cujus dies natális décimo Kaléndas Augústi, ac Translátio Nonis Octóbris recensétur."
    },
    {
     "cle": "Sergii-Bacchi",
     "texte": "Les saints Martyrs Serge, Bacchus, Marcel et Apulée, dont il est fait mention le jour précédent.",
-    "texte_la": "Sanctórum Mártyrum Sérgii, Bacchi, Marcélli et Apuléji, quorum dies natális precedénti die refértur."
+    "texte_la": null
    },
    {
     "cle": "Simeonis",
@@ -28464,7 +28444,7 @@
    {
     "cle": "Francisci-Borgiae",
     "texte": "Saint François de Borgia, Abbé de la Compagnie de Jésus et Confesseur. Son anniversaire est mentionné la veille des calendes d’octobre (30 septembre).",
-    "texte_la": "Sancti Francísci Bórgiæ, Præpósiti Generális Societátis Jesu, vitæ asperitáte, oratiónis dono, abdicátis sǽculi, recusátis Ecclésiæ dignitátibus, memorábilis."
+    "texte_la": "Sancti Francísci Bórgiæ, Sacerdótis e Societáte Jesu et Confessóris, cujus dies natális prídie Kaléndas Octóbris recensétur."
    },
    {
     "cle": "Septem-Martyrum",
@@ -28937,7 +28917,7 @@
    {
     "cle": "Hedwigis-Polonorum",
     "texte": "À Cracovie, en Pologne, l’anniversaire de sainte Hedwige, Veuve, duchesse de Pologne. Elle se consacra au service des pauvres et brilla par ses miracles. Elle a été inscrite au nombre des saints par le souverain Pontife Clément IV. Sa fête se célèbre le jour suivant.",
-    "texte_la": "Cracóviæ sanctæ Hedwígis, Ducíssæ Polóniæ, quæ, páuperum obséquio dédita, étiam miráculis cláruit; quam et Clemens Papa Quartus Sanctórum número adscrípsit."
+    "texte_la": "Cracóviæ, in Polónia, natális sanctæ Hedwígis Víduæ, Polonórum Ducíssæ, quæ, páuperum obséquio dédita, étiam miráculis cláruit; et a Cleménte Quarto, Pontífice Máximo, Sanctórum número adscrípta est. Ipsíus autem festívitas sequénti die celebrátur."
    },
    {
     "cle": "Fortunati",
@@ -29028,7 +29008,7 @@
    {
     "cle": "Hedwigis-Polonorum",
     "texte": "Sainte Hedwige, Veuve, duchesse de Pologne, qui s’endormit dans le Seigneur la veille de ce jour.",
-    "texte_la": "Sanctæ Hedwígis Víduæ, Polóniæ Ducíssæ, quæ Idibus Octóbris obdormívit in Dómino."
+    "texte_la": "Sanctæ Hedwígis Víduæ, Polonórum Ducíssæ, quæ prídie hujus diéi obdormívit in Dómino."
    },
    {
     "cle": "Bercharii",
@@ -29235,7 +29215,7 @@
    {
     "cle": "Juliani",
     "texte": "Sur les confins de la région d’Édesse en Mésopotamie, la commémoraison du saint Ermite Julien surnommé Sabas, dont il est fait mention le 16 des calendes de février (17 janvier).",
-    "texte_la": "In Mesopotámia, ad ripam Euphrátis, sancti Juliáni Eremítæ."
+    "texte_la": "In fínibus Edessénæ regiónis, in Mesopotámia, commemorátio sancti Juliáni Eremítæ, cognoménto Sabæ, de quo ágitur étiam sextodécimo Kaléndas Februárii."
    }
   ]
  },
@@ -29363,7 +29343,7 @@
    {
     "cle": "Joannis-Cantii",
     "texte": "Saint Jean de Kenty, Prêtre et Confesseur, qui s’endormit dans le Seigneur le 9 des calendes de janvier (21 décembre).",
-    "texte_la": "Cracóviæ, in Polónia, sancti Joánnis Cántii, Presbýteri et Confessóris, quem, virtútibus et miráculis gloriósum, Clemens Décimus tértius, Póntifex Máximus, Sanctórum número adscrípsit."
+    "texte_la": "Sancti Joánnis Cántii, Presbýteri et Confessóris, qui nono Kaléndas Januárii obdormívit in Dómino."
    },
    {
     "cle": "Maximi",
@@ -29621,7 +29601,7 @@
    {
     "cle": "Antonii-Claret",
     "texte": "Saint Antoine Marie Claret, Évêque et Confesseur, dont le jour natal est cité le jour suivant.",
-    "texte_la": "Sancti Antónii Maríæ Claret, Epíscopi et Confessóris, cujus dies natális sequénti die recensétur."
+    "texte_la": "Sancti Antonii Mariae Claret, Episcopi et Confessoris, cuius dies natalis sequenti die recensetur."
    },
    {
     "cle": "Joannis-Capistrano",
@@ -29735,7 +29715,7 @@
    {
     "cle": "Antonii-Claret",
     "texte": "À Fontfroide, dans le diocèse de Carcassonne, en France, saint Antoine Marie Claret, Archevêque de Cuba et fondateur des missionnaires appelés Fils du Cœur Immaculé de la bienheureuse Vierge Marie. Célèbre par son zèle pour les âmes et par sa douceur, le souverain pontife Pie XII l’a inscrit aux fastes des saints. Sa fête est célébrée le jour précédent.",
-    "texte_la": "In Monastério Fontis Frígidi, diœcésis Carcassonénsis, in Gállia, sancti Antónii Maríæ Claret, olim Archiepíscopi Cubáni, Fundatóris Missionariórum Filiórum Immaculáti Cordis beátæ Maríæ Vírginis, animárum zelo et mansuetúdine præclári, quem Pius Duodécimus, Póntifex Máximus, Sanctórum fastis adscrípsit. Ipsíus autem festum prídie hujus diéi celebrátur."
+    "texte_la": "In Monastério Fontis Frígidi, diœcésis Carcassonénsis, in Gállia, sancti Antónii Maríæ Claret, olim Archiepíscopi Cubáni, Fundatóris Missionariórum Filiórum Immaculáti Cordis beátæ Maríæ Vírginis, animárum zelo et mansuetúdine præclári, quem Pius Duodécimus, Póntifex Máximus, Sanctórum fastis adscrípsit. Ipsius autem festum pridie huius diei celebratur."
    },
    {
     "cle": "Felicis-Africani",
@@ -30781,7 +30761,7 @@
    {
     "cle": "Felicis-Valesii",
     "texte": "Au monastère de Cerfroid, au territoire de Meaux, l’anniversaire de saint Félix de Valois, Prêtre et Confesseur, fondateur de l’Ordre de la très sainte Trinité pour le rachat des captifs. Par décret du pape Innocent XI, sa fête se célèbre le 12 des calendes de décembre (20 novembre).",
-    "texte_la": "In monastério Cervi Frígidi, territórii Meldénsis, sancti Felícis de Valois, Fundatóris Ordinis sanctíssimæ Trinitátis redemptiónis captivórum, cujus festum celebrátur duodécimo Kaléndas Decémbris, ex decréto Innocéntii Undécimi."
+    "texte_la": "In cœnóbio Cervi Frígidi, territórii Meldénsis, natális sancti Felícis Valésii, Presbýteri et Confessóris; qui Fundátor fuit Ordinis sanctíssimæ Trinitátis redemptiónis captivórum. Ipsíus autem festum, ex dispositióne Innocéntii Papæ Undécimi, celebrátur duodécimo Kaléndas Decémbris."
    },
    {
     "cle": "Philologi-Patrobae",
@@ -31860,12 +31840,12 @@
    {
     "cle": "Gertrudis",
     "texte": "Sainte Gertrude, Vierge, dont l’anniversaire est mentionné le jour suivant.",
-    "texte_la": "Sanctæ Gertrúdis Vírginis, cujus natális memória ágitur quintodécimo Kaléndas Decémbris."
+    "texte_la": "Sanctæ Gertrúdis Vírginis, cujus natális sequénti die recensétur."
    },
    {
     "cle": "Margaritae-Scotorum",
     "texte": "À Édimbourg, en Écosse, l’anniversaire de sainte Marguerite, Veuve, reine d’Écosse, célèbre par sa charité envers les pauvres et sa pauvreté volontaire. Sa fête est célébrée le 4 des ides de juin (10 juin).",
-    "texte_la": "In Scótia sanctæ Margarítæ Regínæ, amóre in páuperes et voluntária paupertáte célebris."
+    "texte_la": "Edimbúrgi, in Scótia, natális sanctæ Margarítæ Víduæ, Scotórum Regínæ, amóre in páuperes et voluntária paupertáte célebris. Ipsíus tamen festívitas quarto Idus Júnii celebrátur."
    },
    {
     "cle": "Rufini-Marci",
@@ -31937,7 +31917,7 @@
    {
     "cle": "Gertrudis",
     "texte": "À Helfta, en Saxe, l’anniversaire de sainte Gertrude, Vierge, de l’Ordre de saint Benoît, illustre par le don des révélations dont elle fut favorisée. Sa fête se célèbre la veille de ce jour.",
-    "texte_la": "In Germánia sanctæ Gertrúdis Vírginis, Ordinis sancti Benedícti, quæ dono revelatiónum clara éxstitit: cujus festívitas décimo séptimo Kaléndas Decémbris celebrátur."
+    "texte_la": "Helpíthi, in Saxónia, item natális sanctæ Gertrúdis, Vírginis, ex Ordine sancti Benedícti, quæ dono revelatiónum clara éxstitit. Ipsíus tamen festívitas prídie hujus diéi celebrátur."
    },
    {
     "cle": "Alphaei-Zachaei",
@@ -32016,7 +31996,7 @@
    {
     "cle": "Petri-Pauli",
     "texte": "À Rome, la Dédicace des Basiliques de Saint Pierre et de Saint Paul, Apôtres. La première, ayant été reconstruite et agrandie, fut solennellement consacrée en ce jour par le souverain Pontife Urbain VIII. La seconde, après avoir été complètement détruite par un déplorable incendie, a été rebâtie avec plus de magnificence, puis consacrée solennellement le dixième jour de décembre par Pie IX, qui fixa au présent jour la commémoraison annuelle de cette dédicace.",
-    "texte_la": "Romæ Dedicátio Basilicárum sanctórum Apostolórum Petri et Pauli."
+    "texte_la": "Romæ Dedicátio Basilicárum sanctórum Petri et Pauli Apostolórum. Eárum primam, restitútam in ampliórem formam, Summus Póntifex Urbánus Octávus consecrávit hac ipsa recurrénte die; álteram vero, miserándo incéndio pénitus consúmptam, ac magnificéntius reædificátam, Pius Nonus die décima Decémbris solémni ritu consecrávit, ejúsque ánnuam commemoratiónem hodiérna die agéndam indíxit."
    },
    {
     "cle": "Romani",
@@ -32191,7 +32171,7 @@
    {
     "cle": "Felicis-Valesii",
     "texte": "Saint Félix de Valois, Prêtre et Confesseur, fondateur de l’Ordre de la Très Sainte Trinité pour le rachat des captifs. Il s’endormit dans le Seigneur la veille des nones de novembre (4 novembre).",
-    "texte_la": "Sancti Felícis de Valois Confessóris."
+    "texte_la": "Sancti Felícis Valésii, Presbýteri et Confessóris, qui Ordinis sanctíssimæ Trinitátis redemptiónis captivórum éxstitit Fundátor, ac prídie Nonas Novémbris obdormívit in Dómino."
    },
    {
     "cle": "Nersae-Sociorum",
@@ -32256,7 +32236,7 @@
    {
     "cle": "Bernwardi",
     "texte": "À Hildesheim, en Saxe, saint Bernward, Évêque et Confesseur. Il a été inscrit au nombre des saints par le Pape Célestin III.",
-    "texte_la": "Hildeshémii, in Saxónia, sancti Bernwárdi, Epíscopi et Confessóris, a Cælestíno Tértio inter Sanctos adnumeráti."
+    "texte_la": "Hildeshémii, in Saxónia, sancti Bernwárdi, Epíscopi et Confessóris, qui a Cælestíno Papa Tértio in Sanctórum númerum adscríptus est."
    }
   ]
  },
@@ -32539,7 +32519,7 @@
    {
     "cle": "Joannis",
     "texte": "Saint Jean de la Croix, Confesseur et Docteur de l’Église, coopérateur de sainte Thérèse dans la réforme des Carmes. Son anniversaire est mentionné le 19 des calendes de janvier (14 décembre).",
-    "texte_la": "Sancti Joánnis a Cruce Confessóris, cujus natális memória décimo nono Kaléndas Januárii recensétur."
+    "texte_la": "Sancti Joánnis a Cruce Presbýteri, Confessóris et Ecclésiæ Doctóris, sanctæ Terésiæ in Carmelitárum reformatióne sócii, cujus dies natális décimo nono Kaléndas Januárii recensétur."
    },
    {
     "cle": "Chrysogoni",
@@ -32736,7 +32716,7 @@
    {
     "cle": "Leonardi",
     "texte": "À Rome, saint Léonard de Port Maurice, Prêtre de l’Ordre des Frères Mineurs et Confesseur, remarquable par son zèle pour le salut des âmes et ses courses apostoliques à travers l’Italie. Il a été inscrit au nombre des saints par le souverain pontife Pie IX, puis le Pape Pie XI l’a choisi et constitué patron céleste des Prêtres qui, dans les pays catholiques de tout l’univers, se dévouent à l’œuvre sainte des missions populaires.",
-    "texte_la": "Romæ sancti Leonárdi a Portu Maurítio Confessóris, ex Ordine Minórum strictióris observántiæ, zelo animárum et sacris per Itáliam expeditiónibus conspícui, quem Pius Nonus, Póntifex Máximus, in Sanctórum cánonem rétulit."
+    "texte_la": "Romæ sancti Leonárdi a Portu Maurítio, Sacerdótis ex Ordine Minórum et Confessóris, zelo animárum et sacris per Itáliam expeditiónibus conspícui; quem Pius Nonus, Póntifex Máximus, in Sanctórum cánonem rétulit, ac Pius Papa Undécimus cæléstem Patrónum Sacerdótum qui ad sacras populáres Missiónes in regiónibus cathólicis ubíque terrárum incúmbunt, elégit et constítuit."
    },
    {
     "cle": "Basoli",
