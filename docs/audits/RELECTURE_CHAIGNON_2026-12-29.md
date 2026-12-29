@@ -28,14 +28,15 @@ Fautes trouvées sur les pages d'échantillon, comparées mot à mot ; toutes co
 
 | Méditations | Pages d'échantillon | Mots | Chiffres | Ponctuation, accents | Alinéas |
 |---|---|---|---|---|---|
-@@I@@
+| I-XII | 12 | 0 | 0 | 0 | 0 |
+| XIII-XXVIII | 16 | 0 | 0 | 4 | 3 |
 | XXIX-XLIV | 16 | 0 | 1 | 6 | 5 |
 | XLV-LXI | 12 | 0 | 0 | 7 | 3 |
 | LXII-LXXVIII | 12 | 0 | 0 | 9 | 2 |
 | LXXIX-XCVIII | 12 | 0 | 0 | 3 | 0 |
 | XCIX-CXX | 14 | 1 | 1 | 4 | 2 |
 | CXXI-CXXXIII | 12 | 0 | 0 | 4 | 2 |
-@@T@@
+| **Total** | **106** (sur 813, soit 13 %) | **1** | **2** | **37** | **17** |
 
 Le même lecteur a relu le reste du texte en entier sans l'image sous les yeux page à page, et vérifié sur elle ce qui lui paraissait
 suspect. Une faute formant un mot français plausible a donc pu échapper hors de l'échantillon.
@@ -58,7 +59,8 @@ Corrigées (le mot voulu ne fait pas de doute) : t. II : « obtiendron », « au
 « pour pour ainsi » (fin de ligne), « orinel » ; t. III : « qu doit », « si e le veux », « de nom sang », « par par quels », « tranformer »,
 « connaitre ». Lettre tombée en bord de ligne : « [l']activité », « [l]ui donnant ».
 
-Gardées et signalées (page du PDF) : t. II : 359 « victimes … sont arrachés », 467 « le premier dimanche … est appelée », 476 « sa justice !
+Gardées et signalées (page du PDF) : t. II : 284 « pénitence ? », 294 « Ps. 55. 10. », 359 « victimes … sont arrachés », 374 « à quels souffrances »,
+398 « en tant de façon », 413 (guillemet fermé sans être ouvert), 454, 467 « le premier dimanche … est appelée », 476 « sa justice !
 Il », 488, 496, 508, 519 « il doivent boire », 522 « Rom. 89. », 534, 549 « Marie et leur reine ». T. III : 27, 31 « dégré », 38 « le Fils Dieu
 rentre », 54, 63 « ressuscitabo », 70, 87, 93, 94, 97, 111-117 (notes), 130 « coté droit », 137, 146 « c'est qu'une toile », 153, 155 « il
 participaient », 188 « toute son étendue », 201, 211 « quels que que soient », 224, 226 « cette honneur », 227, 244, 269, 284 « des plus tendre
@@ -71,7 +73,9 @@ sentiments », 285 « ces saint désirs », 309, 310, 321 « Ps. 84. 90. », 326
   « prélude, l'acceptation » (virgule tachée), 520 (note), 532 « commande », 545 « néant ; devant », 546 « nos dons : ».
 - T. III : 59, 85 « croix ; plongée », 184 « purifier ; d'échauffer », 189 (verset du psaume 67 usé), 291, 303 « goûte[z] », 307, 361 (note 13), 409, 428,
   453 « gestâsset », 498, 508, 531.
-@@D@@
+- T. II, second regard : 322 « Prov. 3. 32 » et 353 « Rom. 12, 11 » (point ou virgule), 359 « Job. 28, 28. », 422 « un seul péché, quoique » (virgule tachée),
+  450 « tremblant » (trois ou quatre points). Le point de suspension « ... » réduit à « . » est la faute la plus fréquente : il peut en
+  rester hors de l'échantillon.
 
 ## Parcours ordinaire (S:1 à S:96)
 
