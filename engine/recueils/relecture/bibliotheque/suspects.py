@@ -14,7 +14,10 @@ SEULES = set("aàyôoOAÀYÔÉéNPRVBSJCMDLHT")
 
 
 def hunspell(mots):
-    """mot → propositions, pour les seuls mots absents du dictionnaire."""
+    """mot → propositions, pour les seuls mots absents du dictionnaire (sans proposition pour les lectures : trop long)."""
+    if '--lectures' in sys.argv:
+        r = subprocess.run(['hunspell', '-i', 'utf-8', '-d', 'fr', '-l'], input='\n'.join(mots), capture_output=True, text=True, check=True).stdout
+        return {m: [] for m in r.split()}
     r = subprocess.run(['hunspell', '-i', 'utf-8', '-d', 'fr', '-a'], input=''.join(f'^{m}\n' for m in mots),
                        capture_output=True, text=True, check=True).stdout
     absents = {}

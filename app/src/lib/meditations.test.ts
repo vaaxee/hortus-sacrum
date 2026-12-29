@@ -198,7 +198,16 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 		const libres = ch.entrees.map((e) => e.cle!).filter((c) => /^[LS]:/.test(c));
 		expect(new Set(libres).size).toBe(libres.length);
 		expect(ch.entrees.length).toBe(240);
-		expect([96, 100, 215, 216, 226, 230, 236, 239].map((i) => ch.entrees[i].numero)).toEqual(['I', 'V', 'CXXXIII', 'LVIII', 'XIX', 'XXXVI', 'Méthode', 'XLVII']);
+		expect([96, 100, 215, 216, 226, 230, 236, 239].map((i) => ch.entrees[i].numero)).toEqual([
+			'I',
+			'V',
+			'CXXXIII',
+			'LVIII',
+			'XIX',
+			'XXXVI',
+			'Méthode',
+			'XLVII'
+		]);
 	});
 });
 
