@@ -86,9 +86,9 @@ Je me joins à toutes les louanges qui vous seront rendues durant cette nuit et 
 
 *Disons le Pater et l'Ave Maria, le Credo et le Confiteor mais en les disant, unissons-nous d'esprit et de cœur à toute la dévotion avec laquelle ces saintes prières ont été prononcées par la sacrée bouche de Notre-Seigneur, de l'Archange saint Gabriel, des Saints et Saintes qui les ont dites si saintement.*
 
-[r](Ici il faut dire tout haut et tous ensemble le *Pater*, l'*Ave Maria*, le *Credo* et le *Confiteor*, en latin ou en français, ou bien un jour en latin et l'autre en français.[/r]
+[r](Ici il faut dire tout haut et tous ensemble le *Pater*, l'*Ave Maria*, le *Credo* et le *Confiteor*, en latin ou en français, ou bien un jour en latin et l'autre en français, comme ils sont au commencement de ce livre aux pages 294 et suivantes.[/r]
 
-[r]Après cela, celui qui dit les prières commence les Litanies de la sainte Vierge, et les autres répondent.)[/r]
+[r](Après cela, celui qui dit les prières commence les Litanies de la sainte Vierge, et les autres répondent en cette façon) :[/r]
 
 ## Oremus
 
@@ -129,6 +129,8 @@ Veni Domine Jesu : Venez, Seigneur Jésus !
 O Jésus, soyez-moi Jésus ! ô Marie, soyez-moi Marie !
 
 Vive Jésus et Marie !
+
+Jesus Maria
 
 *Enfin, souvenons-nous qu'il viendra un jour qui sera sans nuit, et une nuit qui sera sans jour pour nous, et que c'est peut-être ce jour ou cette nuit-ici. Et partant, en nous couchant, pensons à la mort ; voyons si nous sommes en l'état auquel nous voudrions être quand nous mourrons ; et si nous n'y sommes pas prenons résolution de nous y mettre au plus tôt. Et à cette fin demandons maintenant la bénédiction à Notre-Seigneur et à sa très sainte Mère, en cette sorte :*
 
