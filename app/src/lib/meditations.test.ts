@@ -179,6 +179,21 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 		for (const e of ch.entrees.filter((x) => !x.cle!.startsWith('S:')))
 			expect(sorties.has(e.cle), `${e.cle} ${e.numero}`).toBe(!e.cle!.startsWith('L:'));
 	});
+	it('le parcours S: suit la table des matières des deux tomes, sans trou (106 méditations)', () => {
+		// Pages relevées sur l'image des tables : t. I, p. 481-492 ; t. II, p. 553-560.
+		const table: [number, string][] = [
+			[1, '1 8 15 21 25 31 39 45 51 58 65 71 78 84 92 99 107 114 121 129 135 142 148 154 161 168 174 180 186 192 199 207 212 218 225 231 239 246 253 259 267 274 280 287 296 306 312 320 328 333 340 346 353 361 365'],
+			[1, '377 384 392 398 404 409 416 423 429 435 442 448 453'],
+			[2, '1 7 13 20 27 33 38 43 49 55 60 67 72 76 83 89 96 103 110 117 123 130 138 146 153 158 166 174 180 188 194 200 209 213 219 227 236 244']
+		];
+		const attendu = table.flatMap(([tome, pages]) => pages.split(' ').map((page) => `${tome} ${page}`));
+		const suite = ch.entrees
+			.filter((e) => e.cle!.startsWith('S:'))
+			.sort((a, b) => Number(a.cle!.slice(2)) - Number(b.cle!.slice(2)));
+		expect(suite.map((e) => e.cle)).toEqual(attendu.map((_, i) => `S:${i + 1}`));
+		expect(suite.map((e) => `${e.tome} ${e.page}`)).toEqual(attendu);
+		for (const e of suite) expect(e.corps.length, e.cle!).toBeGreaterThan(2000);
+	});
 	it('les clés sont uniques parmi L: et S:, et les rangs (corrections de l’utilisateur) inchangés', () => {
 		const libres = ch.entrees.map((e) => e.cle!).filter((c) => /^[LS]:/.test(c));
 		expect(new Set(libres).size).toBe(libres.length);
