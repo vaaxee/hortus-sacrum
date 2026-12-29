@@ -187,6 +187,12 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
 
+## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
+
+`cartesDuJour()` (`app/src/lib/communion.ts`) dit quelles cartes le jour offre : le Vendredi saint, la communion spirituelle seule ; le
+Samedi saint, les deux, avec la règle dite en une ligne (Code de 1917, can. 867 ; Missel de 1920). Tout bouton « Communion » nouveau
+passe par elle. Les rappels ne parlent pas de communier. Détail : `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
+
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
 Demande de l'utilisateur : une app supprimée puis réinstallée doit retrouver ses données. Décision : courriel et mot de passe ; mot de
