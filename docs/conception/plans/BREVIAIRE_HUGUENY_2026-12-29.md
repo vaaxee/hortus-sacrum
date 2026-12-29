@@ -1,0 +1,78 @@
+# Français du Bréviaire (Hugueny) : plan court, avant toute transcription
+
+29 décembre 2026. Suite de `docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md` : Fillion pour les psaumes (fait), Hugueny pour tout
+le reste. Rien n'est transcrit ; ce plan attend une relecture. Le français ne remplace jamais le latin, et les données restent
+non branchées.
+
+## 1. Droits de la traduction (à trancher par l'utilisateur)
+
+- **Étienne Hugueny, O. P.** : né le 4 novembre 1868, mort le 2 janvier 1942 (data.bnf.fr, `cb119079826`). Soixante-dix ans après la
+  mort, ses droits sont éteints en France depuis le 1er janvier 2013.
+- **L'abbé Obert** : l'introduction (p. XXIX*, Lyon, Noël 1933) le nomme « le principal » des collaborateurs, « ancien professeur et
+  curé de campagne au diocèse de Reims », vicaire douze ans à Saint-Laurent de Paris. **Date de mort non trouvée.** S'il est coauteur et
+  mort après 1955, l'œuvre peut être encore protégée.
+- Autres aides nommées : étudiants du Saulchoir, dominicaines des Tourelles (Montpellier), carmélites de Poitiers (épreuves).
+- Mentions des scans : « Toute reproduction à but non lucratif est autorisée » (Bibliothèque Saint Libère) ; « Cet ouvrage est dans le
+  domaine public » (canadienfrancais.org, 2020). Ce sont les dires de ceux qui diffusent les scans, pas une preuve.
+
+Les 169 oraisons déjà livrées sont dans le même cas.
+
+## 2. Le fascicule 8 est retrouvé
+
+- `https://canadienfrancais.org/wp-content/uploads/editions/pdf/BreviaireRomain1947-Fascicule08-PropreDuTemps8-canadienfrancais.org.pdf`
+  (196 pages, images à 600 ppi). Page de titre vue sur l'image : « Fascicule VIII, de Quasimodo au samedi de la IIIe semaine après
+  Pâques, Labergerie, Paris ». Il comble exactement le trou entre les fascicules VII et IX.
+- Le même site donne les fascicules I à XIV du temps, 1 à 13 des saints et les deux suppléments : second scan pour les mots douteux.
+  Le fascicule 14 des saints n'y est pas (archive.org l'a).
+- liberius.net répond par un contrôle anti-robot : je ne le contourne pas.
+
+## 3. Volume
+
+| Ensemble | Texte de machine (latin et français) |
+|---|---|
+| Corps : Ordinaire, Psautier, Commun | 2,06 millions de signes (psaumes compris, déjà pris chez Fillion) |
+| Propre du temps, 13 fascicules sur 14 | 4,74 millions |
+| Propre des saints, 14 fascicules | 5,28 millions |
+| Suppléments | 0,59 million (à laisser, sauf besoin précis) |
+
+Un fascicule fait environ 200 pages ; l'ensemble, de l'ordre de 6 000. La moitié est du latin, que l'app a déjà. Côté app, l'année
+2026-2027 compte 9 257 paragraphes latins distincts, psaumes compris.
+
+## 4. Alignement avec `data/office`
+
+La page imprime le latin et le français en deux colonnes. Le latin imprimé sert donc de clé :
+
+1. découpe des colonnes ; lecture de machine des deux ;
+2. chaque pièce latine de la page est rapprochée du paragraphe latin de Divinum Officium, sans accents ni ponctuation ;
+3. le français d'en face, **relu mot à mot sur l'image**, est rattaché à ce paragraphe.
+
+Fichiers : `data/office/breviaire-fr/hugueny/<volume>.json`. Par pièce : empreinte du latin (`la_sha1`, comme `parvum-fr.json`), genre,
+français, volume, page, `lecture` (point douteux), `note_interne`. Un paragraphe latin qui porte deux traductions selon l'office garde les
+deux, chacune avec sa page. Ni les notes de l'auteur ni les résumés entre crochets ne sont repris. Une clé tirée du latin vaut aussi pour
+les années suivantes.
+
+Ne sera pas aligné de force : un latin qui diffère de l'imprimé (office changé entre 1947 et 1954, abréviation, « etc. »). La pièce
+reste en latin seul et va dans `A_FOURNIR.md`.
+
+## 5. Ordre proposé
+
+| Lot | Contenu | Pourquoi |
+|---|---|---|
+| 0, essai | Ordinaire de Prime et de Complies, avec le *Quicumque* | dit chaque jour ; mesure le taux de fautes et le temps avant d'engager la suite |
+| 1 | Reste de l'Ordinaire ; antiennes, hymnes, capitules et versets du Psautier | sert toutes les féries |
+| 2 | Commun des saints | sert la plupart des fêtes |
+| 3 | Propre du temps, dans l'ordre du calendrier à partir du Carême (fascicules 5 à 14, puis 1 à 4) | arrive avant la date où l'office se dit |
+| 4 | Propre des saints, dans le même ordre (3 à 14, puis 1 et 2) | idem |
+
+Une PR par fascicule, ou par demi-fascicule s'il est trop long à relire.
+
+## 6. Contrôles
+
+Second regard sur 10 % des pages au moins, taux de fautes noté ; mot effacé relu à l'aveugle, sinon « […] » ; test : chaque empreinte
+existe dans le latin livré, aucune pièce sans page.
+
+## 7. À décider
+
+1. Droits : continue-t-on sans la date de mort de l'abbé Obert ?
+2. Étendue : tout le Bréviaire, ou d'abord les seuls lots 0 à 2, puis un nouveau point ?
+3. Leçons de Matines : les prendre avec le reste, ou après toutes les heures du jour ? Elles font la plus grande part du travail.
