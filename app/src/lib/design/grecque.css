@@ -25,19 +25,21 @@
 	--grec-vert: #3f6a52;
 	--grec-rouge: #9c2f3c;
 }
-:root[data-da='grecque'][data-theme='nuit'] {
-	--grec-titre: var(--hs-encre);
-	--grec-lisere: var(--hs-or);
-	--grec-tapis: url('./grec/tapis-fonce.svg');
-	--grec-bandeau: url('./grec/bandeau-fonce.svg');
-	--grec-palmette: url('./grec/palmette-fonce.svg');
-	--grec-angle: url('./grec/palmette-angle-fonce.svg');
-	--grec-angle-droit: url('./grec/palmette-angle-droit-fonce.svg');
-	--grec-bleu: #9db6f5;
-	--grec-vert: #9cc7a4;
-	--grec-rouge: #ee8f8a;
+@media screen {
+	:root[data-da='grecque'][data-theme='nuit'] {
+		--grec-titre: var(--hs-encre);
+		--grec-lisere: var(--hs-or);
+		--grec-tapis: url('./grec/tapis-fonce.svg');
+		--grec-bandeau: url('./grec/bandeau-fonce.svg');
+		--grec-palmette: url('./grec/palmette-fonce.svg');
+		--grec-angle: url('./grec/palmette-angle-fonce.svg');
+		--grec-angle-droit: url('./grec/palmette-angle-droit-fonce.svg');
+		--grec-bleu: #9db6f5;
+		--grec-vert: #9cc7a4;
+		--grec-rouge: #ee8f8a;
+	}
 }
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root[data-da='grecque']:not([data-theme='jour']) {
 		--grec-titre: var(--hs-encre);
 		--grec-lisere: var(--hs-or);
@@ -90,13 +92,15 @@
 	--grec-motif: url('./grec/tapis-clair.svg');
 }
 /* la nuit, des fonds un peu montés, qui se détachent de l'outremer */
-:root[data-da='grecque'][data-theme='nuit'] .pyle[data-couleur='violet'] {
-	--grec-fond: #57427d;
+@media screen {
+	:root[data-da='grecque'][data-theme='nuit'] .pyle[data-couleur='violet'] {
+		--grec-fond: #57427d;
+	}
+	:root[data-da='grecque'][data-theme='nuit'] .pyle[data-couleur='vert'] {
+		--grec-fond: #2c5a38;
+	}
 }
-:root[data-da='grecque'][data-theme='nuit'] .pyle[data-couleur='vert'] {
-	--grec-fond: #2c5a38;
-}
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root[data-da='grecque']:not([data-theme='jour']) .pyle[data-couleur='violet'] {
 		--grec-fond: #57427d;
 	}

@@ -710,6 +710,12 @@ body {
 
 /* ---- impression (livret, fiche du jour, calendrier) : sans navigation ni grain, encre sur papier ---- */
 @media print {
+	/* l'encre du papier est là d'emblée : une transition de couleur laisserait paraître celle de la nuit */
+	*,
+	*::before,
+	*::after {
+		transition: none !important;
+	}
 	.hs .onglets,
 	.hs .sommaire,
 	.hs .ecran-seul {
