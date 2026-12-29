@@ -1,0 +1,400 @@
+/*
+ * HORTUS SACRUM — la direction française, « le vitrail et le missel » (parti A, choisi le 28 déc. 2026 :
+ * docs/conception/DIRECTION_FRANCAISE_2026-12-28.md).
+ *   Clair : les livres liturgiques parisiens du Grand Siècle, noir d'imprimerie, rubriques, bleu de roi ; cadres droits à
+ *           réglure, fleurons typographiques.
+ *   Sombre : le gothique rayonnant, arc brisé, bordure de vitrail bleue et rouge, titres en lettre de forme.
+ * Tout est porté par :root[data-da='francaise'] : les directions latine et grecque n'en reçoivent rien. Le sombre est écrit une
+ * seule fois, sous data-clarte="nuit" (thème résolu, posé par app.html et apparence.ts), et pour l'écran seulement : la page
+ * imprimée prend toujours le clair.
+ * Les motifs (francais/*.svg) sont dessinés pour l'app d'après des types d'ornement, non copiés d'une page précise.
+ *
+ * Les fêtes (habits.css) : le cadre de missel et la verrière s'écrivent sur « .arche.pyle:not(.en-fete) ». Une grande fête pose
+ * cette classe : son cadre historié prend leur place, sur le plein cintre le jour, sur l'arc brisé la nuit (CadreFete.svelte).
+ */
+:root[data-da='francaise'] {
+	--hs-fond: #f8f6f0; /* papier vergé */
+	--hs-surface: #ebe7db;
+	--hs-surface-douce: #f2efe6;
+	--hs-encre: #1c1a17; /* noir d'imprimerie */
+	--hs-encre-douce: #56514a;
+	--hs-lapis: #22367a; /* bleu de roi : liens et états actifs */
+	--hs-sur-lapis: #f8f6f0;
+	--hs-rubrique: #a8281c; /* vermillon des rubriques */
+	--hs-or: #c2a052;
+	--hs-or-trait: rgb(194 160 82 / 0.7);
+	--hs-or-texte: #75591a;
+	--hs-vert: #3c6642;
+	--hs-filet: #cfc9b8;
+	--hs-arche-fond: #22367a;
+	--hs-arche-encre: #f6f1e4;
+	--hs-arche-encre-douce: #cdd3ea;
+	--hs-arche-accent: #edd28c;
+	--hs-arche-filet: rgb(237 210 140 / 0.85);
+	--hs-titre: var(--hs-lecture);
+	--hs-accent: var(--hs-lecture);
+	--hs-chasse-capitales: 0.12em;
+	--fr-cadre: #a8281c;
+	--fr-bande: url('./francais/bande-clair.svg');
+	--fr-maille: 36px;
+	--fr-reste: 18px;
+	--fr-ecoincons: url('./francais/ecoincons-ordinaire.svg');
+}
+@media screen {
+	:root[data-da='francaise'][data-clarte='nuit'] {
+		--hs-fond: #0d1020; /* la nef dans l'ombre */
+		--hs-surface: #181c33;
+		--hs-surface-douce: #12162a;
+		--hs-encre: #efe8d8;
+		--hs-encre-douce: #b0b2c6;
+		--hs-lapis: #9dbdf3;
+		--hs-sur-lapis: #0d1020;
+		--hs-rubrique: #f3937f;
+		--hs-or: #e2c06a;
+		--hs-or-trait: rgb(226 192 106 / 0.6);
+		--hs-or-texte: #e2c06a;
+		--hs-vert: #9cc9a0;
+		--hs-filet: #2c3356;
+		--hs-arche-fond: #1b2a66;
+		--hs-arche-encre: #efe8d8;
+		--hs-arche-encre-douce: #c3c9e6;
+		--hs-arche-accent: #edd28c;
+		--hs-arche-filet: rgb(237 210 140 / 0.85);
+		--hs-chasse-capitales: 0.08em;
+		/* lettre de forme : les titres et les lettrines, jamais le texte d'une prière */
+		--fr-gothique: 'Pirata One', 'EB Garamond', 'Croix', serif;
+		--hs-accent: var(--fr-gothique);
+		--hs-lettrine: var(--fr-gothique);
+		--fr-bande: url('./francais/bande-nuit.svg');
+		--fr-maille: 48px;
+		--fr-reste: 12px;
+		--fr-verriere: url('./francais/ogive-vitrail.svg');
+	}
+	/* un motif du clair ou du sombre seulement, dans cette direction (« fr-jour », « fr-nuit », avec « da-francaise ») */
+	:root[data-da='francaise'][data-clarte='nuit'] .fr-jour {
+		display: none !important;
+	}
+}
+:root[data-da='francaise']:not([data-clarte='nuit']) .fr-nuit {
+	display: none !important;
+}
+
+/* l'arche blanche des fêtes, sur le papier de la direction */
+:root[data-da='francaise'] .arche[data-couleur='blanc'] {
+	--hs-arche-accent: #a8281c;
+}
+
+/* artefacts au bleu de roi : cases et entrées actives */
+:root[data-da='francaise'] .hs .case:not(.cochee) {
+	border-color: var(--hs-lapis);
+}
+:root[data-da='francaise'] .hs nav.sommaire a.actif {
+	color: var(--hs-lapis);
+}
+
+/* ---- le bandeau du haut et les frises de l'accueil : d'un bord à l'autre ; en sombre, du verre ---- */
+:root[data-da='francaise'] :is(.bandeau-haut, .frise) .lisiere {
+	width: 100%;
+}
+@media screen {
+	:root[data-da='francaise'][data-clarte='nuit'] :is(.bandeau-haut, .frise) {
+		--fr-bande: url('./francais/bande-verre.svg');
+	}
+}
+
+/* le mois du calendrier s'ouvrait sur une seconde bande : le bandeau du haut suffit */
+:root[data-da='francaise'] .bande-mois {
+	display: none;
+}
+
+/* =====================================================================
+   Titres. Clair : capitales romaines, un peu ouvertes. Sombre : lettre de forme, en bas de casse, sans fausse graisse.
+   ===================================================================== */
+:root[data-da='francaise'] .hs :is(h1, .h1) {
+	font-weight: 400;
+	line-height: 1.2;
+}
+:root[data-da='francaise'] .hs :is(h2, .h2):not(.pc) {
+	font-weight: 400;
+}
+/* sur l'arche, les capitales suivent la largeur et se serrent un peu : les plus longs mots de l'année (« Transfiguration »,
+   « Archibasilique », « Commémoraison ») y tiennent */
+:root[data-da='francaise'] .hs .arche .interieur {
+	container-type: inline-size;
+	grid-template-columns: minmax(0, 1fr);
+}
+:root[data-da='francaise'][data-clarte='jour'] .hs .arche h1:not(.long) {
+	font-size: min(var(--hs-t4), 8.6cqi);
+	letter-spacing: 0.08em;
+}
+/* un très long titre (toute une phrase de recueil) se lirait mal en capitales ou en lettre de forme : romain de lecture */
+:root[data-da='francaise'][data-da] .hs h1.long {
+	font-family: var(--hs-lecture);
+	font-size: 1.5rem;
+	line-height: 1.3;
+	letter-spacing: normal;
+	text-transform: none;
+	text-wrap: pretty;
+}
+@media screen {
+	:root[data-da='francaise'][data-clarte='nuit'] .hs :is(h1, .h1):not(.long) {
+		font-family: var(--fr-gothique);
+		font-synthesis: none;
+		text-transform: none;
+		letter-spacing: 0.01em;
+		line-height: 1.18;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .hs :is(h1, .h1):not(.mois, .long) {
+		font-size: calc(var(--hs-t3) * 1.12);
+	}
+	@media (min-width: 640px) {
+		:root[data-da='francaise'][data-clarte='nuit'] .hs :is(h1, .h1):not(.mois, .long) {
+			font-size: var(--hs-t4);
+		}
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .accueil .nom {
+		font-family: var(--fr-gothique);
+		font-size: var(--hs-t4);
+		line-height: 1.1;
+		letter-spacing: 0.02em;
+		text-transform: none;
+	}
+}
+
+/* =====================================================================
+   L'arche, en clair : le plein cintre dans un cadre droit à réglure. Le rang se lit au cadre :
+   nue (Triduum) : le filet seul ; ordinaire : un trait rouge, un losange aux écoinçons ; 2e classe : double réglure et fleurons ;
+   1re classe : une troisième réglure, noire, et la fleur de lis aux écoinçons.
+   ===================================================================== */
+:root[data-da='francaise']:not([data-clarte='nuit']) .arche.pyle:not(.en-fete, [data-solennite='nue']) {
+	margin-block: 10px 24px;
+}
+:root[data-da='francaise']:not([data-clarte='nuit']) .arche.pyle:not(.en-fete, [data-solennite='nue'])::after {
+	content: '';
+	position: absolute;
+	inset: -7px;
+	pointer-events: none;
+	border: 1px solid var(--fr-cadre);
+	background: var(--fr-ecoincons) 6px 6px / calc(100% - 12px) auto no-repeat;
+}
+:root[data-da='francaise'] .arche.pyle[data-solennite='deuxieme'] {
+	--fr-ecoincons: url('./francais/ecoincons-double.svg');
+}
+:root[data-da='francaise'] .arche.pyle[data-solennite='premiere'] {
+	--fr-ecoincons: url('./francais/ecoincons-lis.svg');
+}
+:root[data-da='francaise']:not([data-clarte='nuit']) .arche.pyle[data-solennite='deuxieme']:not(.en-fete)::after {
+	box-shadow:
+		0 0 0 2px var(--hs-fond),
+		0 0 0 2.75px var(--fr-cadre);
+}
+:root[data-da='francaise']:not([data-clarte='nuit']) .arche.pyle[data-solennite='premiere']:not(.en-fete)::after {
+	box-shadow:
+		0 0 0 2px var(--hs-fond),
+		0 0 0 2.75px var(--fr-cadre),
+		0 0 0 5px var(--hs-fond),
+		0 0 0 6px #1c1a17;
+}
+:root[data-da='francaise']:not([data-clarte='nuit']) .arche.pyle[data-solennite='premiere']:not(.en-fete) {
+	margin-block: 14px 30px;
+}
+
+/* sous le nom, la branche prend la teinte des filets de l'arche (sur l'arche blanche, un or plus foncé) */
+:root[data-da='francaise'] .arche.pyle .rameau .bande {
+	color: inherit;
+}
+
+/* =====================================================================
+   L'arche, en sombre : une verrière en arc brisé. La forme est un masque ; la bordure, un dessin posé sur l'œuvre.
+   nue : deux filets d'or, sans verre ; ordinaire : la bordure bleue et rouge ; 2e classe : un rang de perles d'or en plus ;
+   1re classe : les fleurs de lis au pied et les quatre-feuilles sous le nom.
+   ===================================================================== */
+@media screen {
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) {
+		border: 0;
+		border-radius: 0;
+		mask: url('./francais/ogive.svg') 50% 0 / 100% auto no-repeat;
+		padding-bottom: calc(var(--hs-e6) + 8px);
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete)::before {
+		display: block;
+		inset: 0;
+		z-index: 2;
+		border: 0;
+		border-radius: 0;
+		background: var(--fr-verriere) 50% 0 / 100% auto no-repeat;
+	}
+}
+:root[data-da='francaise'] .arche.pyle:is([data-solennite='deuxieme'], [data-solennite='premiere']) {
+	--fr-verriere: url('./francais/ogive-vitrail-perles.svg');
+}
+:root[data-da='francaise'] .arche.pyle[data-solennite='nue'] {
+	--fr-verriere: url('./francais/ogive-filets.svg');
+}
+
+/* le pied : la même verrière, d'un montant à l'autre, un rubis dans l'axe */
+@media screen {
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete)::after {
+		content: '';
+		position: absolute;
+		inset: auto 0 0;
+		z-index: 2;
+		height: 14px;
+		pointer-events: none;
+		--fr-angle: url('./francais/pied-angle.svg');
+		background:
+			var(--fr-angle) 0 100% / 14px 14px no-repeat,
+			var(--fr-angle) 100% 100% / 14px 14px no-repeat,
+			url('./francais/pied.svg') 50% 100% / 32px 12px repeat-x;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle[data-solennite='nue']:not(.en-fete)::after {
+		height: 1.5px;
+		background: var(--hs-or);
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle[data-solennite='premiere']:not(.en-fete)::after {
+		--fr-angle: url('./francais/pied-lis.svg');
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) :is(.cle, .coin) {
+		display: none;
+	}
+	/* sous l'arc, au-dessus d'une œuvre en largeur, la fleur de lis tient le vide */
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete):has(.illustration.large) .cle {
+		display: block;
+		margin-top: 21%;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .pattee {
+		bottom: 22px;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .pattee.g {
+		left: 20px;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .pattee.d {
+		right: 20px;
+	}
+	/* l'œuvre emplit la verrière ; sans œuvre, ou avec une œuvre en largeur, le contenu descend sous les reins de l'arc */
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .illustration.pleine .niche {
+		aspect-ratio: 1 / 1.14 !important;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .illustration.pleine .oeuvre {
+		border-radius: 0;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .interieur:not(:has(.illustration.pleine)) {
+		padding-top: 44%;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .interieur:has(.illustration:not(.pleine, .large)) {
+		padding-top: 20%;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .illustration.large {
+		width: 80%;
+	}
+	/* ---- une grande fête : son cadre couvre les angles, l'arche dessous est carrée ---- */
+	:root[data-da='francaise'][data-clarte='nuit'] :is(.arche.en-fete, .illustration.en-fete:not(.large) .niche, .en-fete .oeuvre) {
+		border-radius: 0;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.en-fete::before {
+		display: none;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.en-fete .illustration.pleine .niche {
+		aspect-ratio: 1 / 1.14 !important;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.en-fete .interieur:not(:has(.illustration.pleine)) {
+		padding-top: 44%;
+	}
+	/* ---- les œuvres des pages : la même forme, deux filets d'or ; jamais de verre dans une page de prière ---- */
+	:root[data-da='francaise'][data-clarte='nuit']
+		:is(.illustration:not(.large, .entiere, .decoupee, .pleine, .en-fete) .niche, .chapelet-niche, .accueil .arche:not(.nue)) {
+		padding: 0;
+		border: 0;
+		border-bottom: 1px solid var(--hs-arche-filet);
+		border-radius: 0;
+		mask: url('./francais/ogive.svg') 50% 0 / 100% auto no-repeat;
+	}
+	:root[data-da='francaise'][data-clarte='nuit']
+		:is(.illustration:not(.large, .entiere, .decoupee, .pleine, .en-fete) .niche, .chapelet-niche, .accueil .arche:not(.nue))::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		background: url('./francais/ogive-filets.svg') 50% 0 / 100% auto no-repeat;
+	}
+	:root[data-da='francaise'][data-clarte='nuit']
+		:is(.illustration:not(.large, .entiere, .decoupee, .pleine, .en-fete) .oeuvre, .accueil .tableau) {
+		border-radius: 0;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] :is(.illustration .niche, .accueil .arche) {
+		position: relative;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .chapelet-niche img {
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		border-radius: 0;
+	}
+	/* les vignettes des cartes de communion */
+	:root[data-da='francaise'][data-clarte='nuit'] .vers-carte img {
+		border-radius: 0;
+		outline: 0;
+		mask: url('./francais/ogive.svg') 50% 0 / 100% auto no-repeat;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .retable.rubens {
+		border-radius: 0;
+	}
+	/* l'onglet actif : l'arc brisé (second tracé de +layout.svelte), sans croisette */
+	:root[data-da='francaise'][data-clarte='nuit'] .onglets .niche :is(.clef, .arc:not(.da-francaise)) {
+		display: none;
+	}
+}
+
+/* =====================================================================
+   La lettrine (mêmes cibles qu'app.css ; « [data-da] » répété pour passer devant ses sélecteurs).
+   Clair : la capitale noire sur un bois hachuré. Sombre : la lettre de forme rouge sur un filigrane bleu.
+   ===================================================================== */
+:root[data-da='francaise'][data-da]
+	.hs
+	:is(
+		article.texte:not(.vers, .bilingue) > .lecture:not(.lecture ~ .lecture, .strophe ~ .lecture) > p:first-child:not(.verset),
+		section.priere:not(.priere ~ .priere, .sans-lettrine) > .lecture > p:first-child:not(.verset),
+		.dizaine > section.priere > .lecture > :is(h4:first-child, .fruit) + p,
+		.aere .lecture > p.incipit
+	)::first-letter {
+	font-size: 3.1em;
+	line-height: 1;
+	padding: 0.08em 0.26em 0.12em;
+	margin: 0.1em 0.16em 0 0;
+	color: var(--hs-encre);
+	border: 1px solid var(--hs-encre);
+	background:
+		url('./francais/lettrine-bois.svg') 0 0 / 100% 100% no-repeat,
+		var(--hs-fond);
+}
+@media screen {
+	:root[data-da='francaise'][data-da][data-clarte='nuit']
+		.hs
+		:is(
+			article.texte:not(.vers, .bilingue) > .lecture:not(.lecture ~ .lecture, .strophe ~ .lecture) > p:first-child:not(.verset),
+			section.priere:not(.priere ~ .priere, .sans-lettrine) > .lecture > p:first-child:not(.verset),
+			.dizaine > section.priere > .lecture > :is(h4:first-child, .fruit) + p,
+			.aere .lecture > p.incipit
+		)::first-letter {
+		font-family: var(--fr-gothique);
+		font-weight: 400;
+		color: var(--hs-rubrique);
+		border: 0;
+		background: url('./francais/lettrine-filigrane.svg') 0 0 / 100% 100% no-repeat;
+	}
+}
+
+/* ---- l'impression : ni verrière ni cadre ---- */
+@media print {
+	:root[data-da='francaise'] .fr-nuit {
+		display: none !important;
+	}
+	:root[data-da='francaise'] .hs .arche.pyle::before,
+	:root[data-da='francaise'] .hs .arche.pyle::after {
+		display: none !important;
+	}
+	:root[data-da='francaise'] .hs .arche.pyle {
+		mask: none !important;
+		border-radius: 0;
+	}
+}

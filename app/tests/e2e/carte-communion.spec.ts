@@ -91,3 +91,20 @@ test('sans mouvement : la carte s’ouvre d’un coup', async ({ page }) => {
 	await expect(carte.locator('.motifs li').first()).toHaveCSS('opacity', '1');
 	await expect(carte.locator('.vantaux')).toBeHidden();
 });
+
+test('Vendredi saint : communion spirituelle seule, et la règle dite ; Samedi saint : les deux cartes', async ({ page }) => {
+	const erreurs = surveiller(page);
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	const cartes = page.getByRole('group', { name: 'Cartes de communion' }).getByRole('button');
+	await page.goto('/?date=2027-03-26');
+	await expect(page.getByText('la communion n’est portée qu’aux malades, en viatique')).toBeVisible({ timeout: 60_000 });
+	await expect(cartes).toHaveText(['Communion spirituelle']);
+	await cartes.first().click();
+	await expect(page.getByRole('dialog', { name: 'Carte de communion spirituelle' })).toBeVisible();
+	await page.goto('/?date=2027-03-27');
+	await expect(page.getByText('la communion se donne pendant la messe, ou aussitôt après')).toBeVisible({ timeout: 60_000 });
+	await expect(cartes).toHaveText(['Communion', 'Communion spirituelle']);
+	const large = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+	expect(large).toBeLessThanOrEqual(0);
+	expect(erreurs).toEqual([]);
+});

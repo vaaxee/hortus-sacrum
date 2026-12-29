@@ -176,7 +176,14 @@ describe('dessins', () => {
 	});
 	it('tout ton est rempli, aucun nombre ne se perd', () => {
 		for (const d of DESSINS)
-			for (const svg of [parement(d).svg, fleuron(d), cadre(d, 320, 470, 16), cadre(d, 200, 270, 10), ...Object.values(variables(d))]) {
+			for (const svg of [
+				parement(d).svg,
+				fleuron(d),
+				cadre(d, 320, 470, 16),
+				cadre(d, 200, 270, 10),
+				cadre(d, 320, 520, 16, 'brise'),
+				...Object.values(variables(d))
+			]) {
 				expect(svg).not.toMatch(/NaN|undefined|=>|%[abcfe]\b/);
 			}
 		expect(Object.values(TONS_VIFS).every((v) => v.startsWith('var(--hs-'))).toBe(true);

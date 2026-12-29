@@ -15,6 +15,23 @@ import type { FetePerso, Pratique, Texte } from './types.ts';
 
 export type GenreDeCarte = 'communion' | 'spirituelle';
 
+/**
+ * Les cartes offertes ce jour-là, et la règle dite sur la page quand la communion est restreinte (Code de 1917, can. 867 ;
+ * Missel typique de 1920, p. 206 et 228 : le Jeudi saint, on ne garde d'hosties que « pro infirmis », et le Vendredi saint
+ * le célébrant seul communie). Vendredi saint : pas de carte de communion. Samedi saint : rien n'est retiré.
+ */
+export function cartesDuJour(j: Pick<Jour, 'tempora'>): { cartes: GenreDeCarte[]; regle?: string } {
+	if (j.tempora === 'Quad6-5')
+		return {
+			cartes: ['spirituelle'],
+			regle: 'Vendredi saint : la communion n’est portée qu’aux malades, en viatique (Code de 1917, can. 867, § 2).'
+		};
+	const cartes: GenreDeCarte[] = ['communion', 'spirituelle'];
+	if (j.tempora === 'Quad6-6')
+		return { cartes, regle: 'Samedi saint : la communion se donne pendant la messe, ou aussitôt après (Code de 1917, can. 867, § 3).' };
+	return { cartes };
+}
+
 export interface PriereDeCarte {
 	id: string;
 	titre: string;

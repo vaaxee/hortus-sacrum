@@ -5,6 +5,7 @@
  * `data-fete` et les variables de la fête sur <html>, et lib/design/habits.css ne redéfinit que des jetons `--hs-*` et des ornements.
  */
 import { get, writable } from 'svelte/store';
+import type { Arc } from './design/habits/cadre.ts';
 import type { Quand } from './programme/types.ts';
 import { vaut, type JourDuProgramme } from './programme/quand.ts';
 
@@ -96,7 +97,7 @@ export interface Parure {
 	parement: { l: number; axe: number; svg: string };
 	fleuron: string;
 	embleme: string;
-	cadre: (l: number, h: number, b: number) => string;
+	cadre: (l: number, h: number, b: number, arc?: Arc) => string;
 }
 export const parure = writable<Parure | null>(null);
 
@@ -121,7 +122,7 @@ async function habiller(h: Dessin | null) {
 		parement: pieces.parement(h),
 		fleuron: pieces.fleuron(h),
 		embleme: pieces.emblemeSeul(h),
-		cadre: (l, haut, b) => pieces.cadre(h, l, haut, b)
+		cadre: (l, haut, b, arc) => pieces.cadre(h, l, haut, b, arc)
 	});
 }
 
