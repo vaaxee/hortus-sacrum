@@ -11,6 +11,10 @@ non branchées.
 - **L'abbé Obert** : l'introduction (p. XXIX*, Lyon, Noël 1933) le nomme « le principal » des collaborateurs, « ancien professeur et
   curé de campagne au diocèse de Reims », vicaire douze ans à Saint-Laurent de Paris. **Date de mort non trouvée.** S'il est coauteur et
   mort après 1955, l'œuvre peut être encore protégée.
+  Cherché le 29 décembre 2026, **sans résultat, ni prénom ni date** : notices de personnes « Obert » du catalogue de la BnF (soixante premières réponses) ; recherches
+  sur la toile (BnF, IdRef, nécrologies, vicaires de Saint-Laurent, curés des Ardennes et de la Marne) ; *Histoire de la paroisse Saint-Laurent*
+  (archive.org, `histoiredelaparo00broc`), où le nom ne ressort pas. IdRef n'a pas répondu à la requête directe. « M. Obert », qui traduisit la *Syntaxe* de Haase (1898), n'est pas lui :
+  la BnF et Brunot écrivent « Mlle Obert ». Restent les archives du diocèse de Reims et la *Semaine religieuse*, à interroger par courrier.
 - Autres aides nommées : étudiants du Saulchoir, dominicaines des Tourelles (Montpellier), carmélites de Poitiers (épreuves).
 - Mentions des scans : « Toute reproduction à but non lucratif est autorisée » (Bibliothèque Saint Libère) ; « Cet ouvrage est dans le
   domaine public » (canadienfrancais.org, 2020). Ce sont les dires de ceux qui diffusent les scans, pas une preuve.
