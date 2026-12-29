@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import type { Jour } from './calendrier.ts';
 import { pratiquesDuPlan, regleAJour } from './plan.ts';
 import { occurrences, regleEnClair } from './pratiques.ts';
-import type { Pratique } from './types.ts';
+import type { Pratique, Regle } from './types.ts';
 
 const annee = JSON.parse(readFileSync('../data/calendar/2026-2027.json', 'utf-8')) as Jour[];
 const pratiques = pratiquesDuPlan(annee, []);
@@ -45,7 +45,9 @@ describe('pratiquesDuPlan (plan accepté 2026-2027)', () => {
 		expect([d[0], d[32]]).toEqual(['2027-03-03', '2027-04-04']);
 	});
 	it('neuf premiers vendredis et veille (Heure sainte)', () => {
-		expect(dates('Neuf premiers vendredis du mois')).toEqual(datesDuCalendrier('Premier vendredi du mois —'));
+		// tous les premiers vendredis du plan, comptés (« — 3/9 ») ou non : voir le test du 28 déc. plus bas
+		expect(dates('Neuf premiers vendredis du mois')).toEqual(datesDuCalendrier('Premier vendredi du mois'));
+		expect(dates('Neuf premiers vendredis du mois').slice(0, 9)).toEqual(datesDuCalendrier('Premier vendredi du mois —'));
 		expect(dates('Heure sainte (veille du premier vendredi)')).toEqual(datesDuCalendrier('Heure sainte'));
 	});
 	it('sept samedis de la Merci : du 7 août au 18 septembre 2027, avec le premier des douze samedis', () => {
@@ -60,6 +62,31 @@ describe('pratiquesDuPlan (plan accepté 2026-2027)', () => {
 		expect(d(2028)).toHaveLength(9);
 		expect([d(2028)[0], d(2028)[8]]).toEqual(['2028-03-10', '2028-03-18']);
 		expect(regleEnClair(r)).toBe('les 9 jours avant le 19 mars, les années paires');
+	});
+	it('premiers vendredis et samedis : tous les jours du plan, comptés puis sans compteur (28 déc. 2026)', () => {
+		for (const an of ['2026-2027', '2027-2028']) {
+			const cal = JSON.parse(readFileSync(`../data/calendar/${an}.json`, 'utf-8')) as Jour[];
+			const plan = pratiquesDuPlan(cal, []);
+			for (const [cle, titre, slug, n] of [
+				['vendredi1', 'Neuf premiers vendredis du mois', 'premier-vendredi-du-mois', 9],
+				['samedi1', 'Cinq premiers samedis du mois', 'premier-samedi-du-mois', 5]
+			] as const) {
+				const p = plan.find((x) => x.titre === titre)!;
+				expect(p.id, an).toBe(`plan:${an.slice(0, 4)}:${slug}`);
+				const attendues = cal.filter((j) => j.devotions.some((d) => d.cle === cle)).map((j) => j.date);
+				const o = occurrences(p.regle, cal[0].date, cal[cal.length - 1].date);
+				expect(
+					o.map((x) => x.date),
+					`${an} ${titre}`
+				).toEqual(attendues);
+				expect(o.map((x) => x.rang)).toEqual(attendues.map((_, i) => (i < n ? i + 1 : 0)));
+				expect(o.map((x) => x.total)).toEqual(attendues.map((_, i) => (i < n ? n : 0)));
+				// rien au-delà de l'année liturgique : la série de l'année suivante prend le relais, sans recouvrement
+				expect(occurrences(p.regle, '2020-01-01', '2035-01-01')).toHaveLength(attendues.length);
+			}
+		}
+		expect(de('Neuf premiers vendredis du mois').regle).toMatchObject({ nombre: 9, ensuite: 3 });
+		expect(de('Cinq premiers samedis du mois').regle).toMatchObject({ nombre: 5, ensuite: 7 });
 	});
 	it('identifiants uniques', () => {
 		expect(new Set(pratiques.map((p) => p.id)).size).toBe(pratiques.length);
@@ -85,5 +112,23 @@ describe('regleAJour : dates corrigées d’une pratique du plan déjà importé
 		expect(regleAJour(enBase({ active: false }), merci, true, '2026-12-25')).toBeNull();
 		expect(regleAJour(enBase({ regle: merci.regle }), merci, true, '2026-12-25')).toBeNull();
 		expect(regleAJour(enBase(), merci, true, '2027-08-01')).toBeNull();
+	});
+});
+
+describe('regleAJour : les premiers vendredis reçoivent la suite sans compteur (28 déc. 2026)', () => {
+	const vendredi = de('Neuf premiers vendredis du mois');
+	const ANCIENNE: Regle = { genre: 'mensuel', rang: 1, jourSemaine: 5, nombre: 9, debut: '2026-12-04' };
+	const enBase = (extra: Partial<Pratique> = {}): Pratique => ({ ...vendredi, regle: ANCIENNE, creeLe: '', modifieLe: '', ...extra });
+	it('série en cours, jamais modifiée : la règle livrée, qui ne diffère que par « ensuite »', () => {
+		expect(regleAJour(enBase(), vendredi, true, '2027-03-10')).toEqual({ ...ANCIENNE, ensuite: 3 });
+	});
+	it('rien si la série a été recommencée, modifiée, arrêtée, supprimée, ou si elle est à jour', () => {
+		expect(regleAJour(enBase({ regle: { ...ANCIENNE, debut: '2027-02-10' } }), vendredi, true, '2027-03-10')).toBeNull();
+		expect(regleAJour(enBase({ regle: { ...ANCIENNE, nombre: 12 } }), vendredi, true, '2027-03-10')).toBeNull();
+		expect(regleAJour(enBase({ regle: { ...ANCIENNE, jourSemaine: 4 } }), vendredi, true, '2027-03-10')).toBeNull();
+		expect(regleAJour(enBase(), vendredi, false, '2027-03-10')).toBeNull();
+		expect(regleAJour(enBase({ active: false }), vendredi, true, '2027-03-10')).toBeNull();
+		expect(regleAJour(enBase({ supprimeLe: '2027-01-01' }), vendredi, true, '2027-03-10')).toBeNull();
+		expect(regleAJour(enBase({ regle: vendredi.regle }), vendredi, true, '2027-03-10')).toBeNull();
 	});
 });
