@@ -80,6 +80,14 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   au début de ligne dans la prière sous la menace de l'adversité (« je l'accepterai de votre / avec une entière bonne
   volonté ») : gardé tel quel dans `alcantara1867:resignation`. Cherché un autre exemplaire ou une autre édition
   (archive.org, titre et traducteur) : aucun. À compléter sur un autre exemplaire ; ne pas restituer de mémoire.
+  (3) p. 219-221 (vues 231-233, 29 déc.) : au bas de la p. 220, quatre débuts de ligne sont cachés dans le scan ; la prière à
+  la Vierge de ces pages n'est pas reprise.
+- **« Pontife éternel », *Nouveau manuel du Très-Précieux Sang* (Saint-Hyacinthe, 1890), p. 208 (29 déc.)** — mot très abîmé,
+  établi par la largeur et les traces (`docs/audits/MANUELS_SUITE_2026-12-29.md`). À chercher : la même prière dans un autre
+  livre ou un autre exemplaire, pour le confirmer.
+- **Olier, *La Journée chrétienne* (Œuvres, Paris, Migne, 1856), col. 215-218 (29 déc.)** — ces deux pages manquent dans le scan
+  d'archive.org `uvrescompltesru00oliegoog` : le chapelet sur Notre-Seigneur, qui y commence, n'est pas repris. À fournir :
+  un autre exemplaire, ou une autre édition ancienne de *La Journée chrétienne*.
 - **Gautier, *Prières à la Vierge* (Tours, Mame, 1897), p. 229 (9 déc.)** — dans le scan Numelyo (PDF de
   bibliotheque-catholique.com, vue 239), la marge gauche des six premières lignes est rognée : quelques lettres
   perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,

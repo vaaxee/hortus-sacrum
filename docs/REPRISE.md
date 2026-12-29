@@ -16,6 +16,8 @@
   liste des traductions à relire dans l'audit du manuel.
   Second dépouillement (29 déc., branche `claude/manuels-suite`) : 131 pièces, non branchées ; bilan, douteux et textes
   laissés dans `docs/audits/MANUELS_SUITE_2026-12-29.md`.
+- **Recueils des saints, fin du dépouillement** (29 déc., branche `claude/recueils-saints-fin`) : 102 pièces (Eudes, d'Alcantara,
+  Olier, Bonaventure), non branchées ; tableau à jour dans `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md` § 6.
 - Arbitrage : piété, cohérence, praticité, tradition. Tout doit rester modifiable dans l'app.
 - Secrets Supabase (VAPID, clé cron) : dans le Vault, jamais dans le dépôt.
 

@@ -1,0 +1,9 @@
+## Prière à Jésus-Christ
+
+*Par laquelle la bienheureuse Gertrude lui demanda de vouloir bien offrir à Dieu ses mérites pour ses péchés.*
+
+*Après que Notre-Seigneur, cédant aux instances de la Bienheureuse, eût fait pour elle cette offrande à Dieu son Père, elle-même parut comme transfigurée avec des vêtements éclatants de blancheur et de pourpre et toute couverte de parures brillantes comme une fille de roi, ou une personne du plus haut lignage. (Révél.)*
+
+*Concluons de là que cette prière est d'une grande vertu, et qu'on ne saurait la renouveler trop souvent.*
+
+Infiniment bon Jésus, dans l'abîme sans fond de votre science, vous connaissez bien mieux que moi, bien mieux qu'aucun homme puisse connaître, combien la nature humaine est infirme et défectueuse ; c'est pourquoi je vous supplie de prendre en grande pitié ma très-grande fragilité, et de vouloir suppléer par vos mérites infinis à toutes mes défectuosités, à ma radicale impuissance. Offrez donc, ô bon Jésus, offrez à votre Père bien-aimé la très-sage réserve que vous avez toujours gardée dans vos paroles ; offrez-la-lui en réparation de tous mes péchés de commission et d'omission, et de tout le mal que j'ai fait par ma langue et mes inutiles discours. Offrez-lui aussi, bon Jésus, la discrétion que vous avez imposée à vos oreilles très-saintes, en expiation des fautes que j'ai commises par mon indiscret désir d'entendre et de savoir. Offrez-lui, pour toutes les taches que j'ai contractées par mes regards illicites et ma curiosité, la modestie de vos divins yeux, et la règle qui dirigeait vos mains et vos pieds pour toutes mes fautes et mes défauts, pour tous les dérèglements de mes actions et de mes démarches. Enfin, je vous en supplie, ô Jésus très-aimant, offrez à la divine Majesté votre cœur déifié, pour tous les délits que j'ai jamais commis par pensée, par désir, ou par volonté. Amen.
