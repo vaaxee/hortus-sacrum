@@ -138,7 +138,7 @@
 
 	// ---- où l'on en est
 	const tempsActuel = $derived(ceJour ? tempsDu(aujourdhui) : undefined);
-	const prochaine = $derived(ceJour ? jours.find((j) => j.date > aujourdhui && j.rang === '1re cl.') : undefined);
+	const prochaine = $derived(ceJour ? jours.find((j) => j.date > aujourdhui && classe(j.rang) === 1) : undefined);
 	const dans = (d: string) => {
 		const n = ecart(aujourdhui, d);
 		return n === 1 ? 'demain' : `dans ${n} jours`;
