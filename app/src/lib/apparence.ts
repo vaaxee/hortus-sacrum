@@ -57,7 +57,7 @@ const clarte = () => document.documentElement.dataset.theme ?? (sombre().matches
  * Couleur de l'app installée (barre d'état, écran du lancement) : celle du fond de la direction et du thème choisis
  * (décision du 22 nov.). Une seule balise theme-color, recalculée à chaque changement.
  */
-function couleurDeLApp() {
+export function couleurDeLApp() {
 	const fond = getComputedStyle(document.body).backgroundColor;
 	if (!fond) return;
 	const metas = [...document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')];

@@ -43,9 +43,10 @@ Transfiguration. Poids : environ 2,9 Mo de plus dans le téléchargement d'avanc
 
 **L'impression** prend toujours le clair, même demandée depuis le sombre : les règles de nuit sont écrites pour l'écran.
 
-**Les fêtes** (branche `claude/habits-de-fete`, PR 269, non fusionnée) : toute la forme et le cadre de l'arche s'écrivent sur
-`.arche.pyle:not(.en-fete)`. Un habit de fête qui pose cette classe retrouve l'arche en plein cintre, sans cadre français, et peut
-l'habiller. Reste à faire avec lui : décider si l'habit suit l'arc brisé en sombre.
+**Les grandes fêtes** (`HABITS_DE_FETE_2026-12-28.md`, fusionné entre-temps) : l'habit se pose sur la française comme sur la latine
+(jetons, parement, semis, initiale, cartes). Le cadre de missel et la verrière s'écrivent sur `.arche.pyle:not(.en-fete)` : un jour de
+grande fête, le cadre historié prend leur place, sur le plein cintre le jour, et **sur l'arc brisé la nuit**. Pour cela, `tracer()`
+(`habits/cadre.ts`) sait suivre les deux arcs ; en plein cintre, son tracé est mot pour mot celui d'avant.
 
 Écarts avec la maquette : les croix pattées remontent au-dessus du pied de la verrière ; le verre est réservé au bandeau du haut et
 à l'arche, les bandes dans la page sont au trait ; la seconde bande en tête du mois est ôtée ; l'onglet change de forme par un second

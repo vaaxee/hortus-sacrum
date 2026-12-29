@@ -9,8 +9,8 @@
  * imprimée prend toujours le clair.
  * Les motifs (francais/*.svg) sont dessinés pour l'app d'après des types d'ornement, non copiés d'une page précise.
  *
- * Les fêtes : la forme et le cadre de l'arche s'écrivent sur « .arche.pyle:not(.en-fete) ». Un habit de fête qui pose cette
- * classe retrouve l'arche en plein cintre, sans cadre français, et l'habille à sa façon.
+ * Les fêtes (habits.css) : le cadre de missel et la verrière s'écrivent sur « .arche.pyle:not(.en-fete) ». Une grande fête pose
+ * cette classe : son cadre historié prend leur place, sur le plein cintre le jour, sur l'arc brisé la nuit (CadreFete.svelte).
  */
 :root[data-da='francaise'] {
 	--hs-fond: #f8f6f0; /* papier vergé */
@@ -64,6 +64,7 @@
 		/* lettre de forme : les titres et les lettrines, jamais le texte d'une prière */
 		--fr-gothique: 'Pirata One', 'EB Garamond', 'Croix', serif;
 		--hs-accent: var(--fr-gothique);
+		--hs-lettrine: var(--fr-gothique);
 		--fr-bande: url('./francais/bande-nuit.svg');
 		--fr-maille: 48px;
 		--fr-reste: 12px;
@@ -283,9 +284,22 @@
 	:root[data-da='francaise'][data-clarte='nuit'] .arche.pyle:not(.en-fete) .illustration.large {
 		width: 80%;
 	}
+	/* ---- une grande fête : son cadre couvre les angles, l'arche dessous est carrée ---- */
+	:root[data-da='francaise'][data-clarte='nuit'] :is(.arche.en-fete, .illustration.en-fete:not(.large) .niche, .en-fete .oeuvre) {
+		border-radius: 0;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.en-fete::before {
+		display: none;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.en-fete .illustration.pleine .niche {
+		aspect-ratio: 1 / 1.14 !important;
+	}
+	:root[data-da='francaise'][data-clarte='nuit'] .arche.en-fete .interieur:not(:has(.illustration.pleine)) {
+		padding-top: 44%;
+	}
 	/* ---- les œuvres des pages : la même forme, deux filets d'or ; jamais de verre dans une page de prière ---- */
 	:root[data-da='francaise'][data-clarte='nuit']
-		:is(.illustration:not(.large, .entiere, .decoupee, .pleine) .niche, .chapelet-niche, .accueil .arche:not(.nue)) {
+		:is(.illustration:not(.large, .entiere, .decoupee, .pleine, .en-fete) .niche, .chapelet-niche, .accueil .arche:not(.nue)) {
 		padding: 0;
 		border: 0;
 		border-bottom: 1px solid var(--hs-arche-filet);
@@ -293,14 +307,15 @@
 		mask: url('./francais/ogive.svg') 50% 0 / 100% auto no-repeat;
 	}
 	:root[data-da='francaise'][data-clarte='nuit']
-		:is(.illustration:not(.large, .entiere, .decoupee, .pleine) .niche, .chapelet-niche, .accueil .arche:not(.nue))::after {
+		:is(.illustration:not(.large, .entiere, .decoupee, .pleine, .en-fete) .niche, .chapelet-niche, .accueil .arche:not(.nue))::after {
 		content: '';
 		position: absolute;
 		inset: 0;
 		pointer-events: none;
 		background: url('./francais/ogive-filets.svg') 50% 0 / 100% auto no-repeat;
 	}
-	:root[data-da='francaise'][data-clarte='nuit'] :is(.illustration:not(.large, .entiere, .decoupee, .pleine) .oeuvre, .accueil .tableau) {
+	:root[data-da='francaise'][data-clarte='nuit']
+		:is(.illustration:not(.large, .entiere, .decoupee, .pleine, .en-fete) .oeuvre, .accueil .tableau) {
 		border-radius: 0;
 	}
 	:root[data-da='francaise'][data-clarte='nuit'] :is(.illustration .niche, .accueil .arche) {

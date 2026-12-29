@@ -2,14 +2,20 @@
 	/**
 	 * HORTUS SACRUM — ornements au trait fin, une seule couleur (currentColor).
 	 * Bandes (grecque, laurier, perles, mosaique) : se répètent sur toute la largeur.
+	 * Habits de fête (lib/habits.ts) : « parement » est la bande du haut de l'écran, propre à la fête ; le fleuron prend
+	 * l'emblème de la fête, « embleme » le montre seul.
 	 * Les motifs propres à la direction latine (laurier, perles, quart de rosace, lis, chérubin) ont leur pendant grec, de la même
 	 * taille : quatre-feuilles, perles et losanges, palmette d'angle, palmette, palmette entre deux rinceaux.
 	 * La direction française partage ceux de la latine (« da-latine da-francaise ») et n'a en propre que sa bande, son angle et, en
 	 * sombre (« fr-nuit »), les quatre-feuilles.
 	 * Une bande grecque ou française part de son milieu : elle est la même vue dans un miroir, et finit des deux côtés sur un motif entier.
 	 */
+	import { parure } from '../habits.ts';
+
 	type Nom =
 		| 'fleuron'
+		| 'parement'
+		| 'embleme'
 		| 'grecque'
 		| 'laurier'
 		| 'perles'
@@ -27,6 +33,8 @@
 
 	let { nom, taille = 24, titre = '' }: { nom: Nom; taille?: number; titre?: string } = $props();
 	const uid = $props.id();
+	// le motif principal du parement est mis au milieu de l'écran
+	let largeur = $state(0);
 </script>
 
 {#snippet fleurs()}
@@ -70,26 +78,31 @@
 	<!-- filet d'or avec fleuron centré -->
 	<div class="trait-fleuron" role="presentation">
 		<span></span>
-		<!-- latine : fleur de lys entre deux croisettes -->
-		<svg class="da-latine da-francaise" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
-			<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
-				<path d="M20 1.5c1.7 1.8 1.7 4.4 0 6.6c-1.7-2.2-1.7-4.8 0-6.6z" />
-				<path d="M20 9.2c-1.1-2.5-3.4-3.3-5.2-1.9c1 .2 1.9.9 2.1 2" />
-				<path d="M20 9.2c1.1-2.5 3.4-3.3 5.2-1.9c-1 .2-1.9.9-2.1 2" />
-				<path d="M16.8 9.6h6.4M20 9.6v3.4M18.4 14.2c.6-.7 1-1 1.6-1s1 .3 1.6 1" />
-				<path d="M6 8.5h3M7.5 7v3M31 8.5h3M32.5 7v3" />
-			</g>
-		</svg>
-		<svg class="da-grecque" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
-			<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
-				<path d="M20 2.5c2.2 2 2.2 4.2 0 5.5c-2.2-1.3-2.2-3.5 0-5.5z" />
-				<path d="M20 8v5.5" />
-				<path d="M20 11c-2.6-.2-4.6-1.4-5.6-3.6c2.6-.3 4.6.9 5.6 3.6z" />
-				<path d="M20 11c2.6-.2 4.6-1.4 5.6-3.6c-2.6-.3-4.6.9-5.6 3.6z" />
-				<path d="M11.5 8.5c-2 .9-4 .9-6 0M28.5 8.5c2 .9 4 .9 6 0" />
-				<circle cx="3" cy="8.5" r=".7" /><circle cx="37" cy="8.5" r=".7" />
-			</g>
-		</svg>
+		{#if $parure}
+			<!-- un jour de fête à habit, son emblème, dans toutes les directions -->
+			<svg class="embleme" viewBox="0 0 60 22" width="60" height="22" aria-hidden="true">{@html $parure.fleuron}</svg>
+		{:else}
+			<!-- latine : fleur de lys entre deux croisettes -->
+			<svg class="da-latine da-francaise" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
+				<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M20 1.5c1.7 1.8 1.7 4.4 0 6.6c-1.7-2.2-1.7-4.8 0-6.6z" />
+					<path d="M20 9.2c-1.1-2.5-3.4-3.3-5.2-1.9c1 .2 1.9.9 2.1 2" />
+					<path d="M20 9.2c1.1-2.5 3.4-3.3 5.2-1.9c-1 .2-1.9.9-2.1 2" />
+					<path d="M16.8 9.6h6.4M20 9.6v3.4M18.4 14.2c.6-.7 1-1 1.6-1s1 .3 1.6 1" />
+					<path d="M6 8.5h3M7.5 7v3M31 8.5h3M32.5 7v3" />
+				</g>
+			</svg>
+			<svg class="da-grecque" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
+				<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M20 2.5c2.2 2 2.2 4.2 0 5.5c-2.2-1.3-2.2-3.5 0-5.5z" />
+					<path d="M20 8v5.5" />
+					<path d="M20 11c-2.6-.2-4.6-1.4-5.6-3.6c2.6-.3 4.6.9 5.6 3.6z" />
+					<path d="M20 11c2.6-.2 4.6-1.4 5.6-3.6c-2.6-.3-4.6.9-5.6 3.6z" />
+					<path d="M11.5 8.5c-2 .9-4 .9-6 0M28.5 8.5c2 .9 4 .9 6 0" />
+					<circle cx="3" cy="8.5" r=".7" /><circle cx="37" cy="8.5" r=".7" />
+				</g>
+			</svg>
+		{/if}
 		<span></span>
 	</div>
 {:else if nom === 'grecque'}
@@ -112,6 +125,21 @@
 	</svg>
 	{@render fleurs()}
 	{@render lisiere()}
+{:else if nom === 'parement'}
+	<!-- le parement de la fête : la bande du haut, comme le devant d'autel, change avec la fête -->
+	{#if $parure}
+		{@const p = $parure.parement}
+		<svg class="bande parement" height="22" width="100%" aria-hidden="true" bind:clientWidth={largeur}>
+			<defs>
+				<pattern id="{uid}-h" x={largeur / 2 - p.axe} width={p.l} height="22" patternUnits="userSpaceOnUse">{@html p.svg}</pattern>
+			</defs>
+			<rect width="100%" height="22" fill="url(#{uid}-h)" />
+		</svg>
+	{/if}
+{:else if nom === 'embleme'}
+	{#if $parure}
+		<svg class="embleme" viewBox="-11 -11 22 22" width={taille} height={taille} aria-hidden="true">{@html $parure.embleme}</svg>
+	{/if}
 {:else if nom === 'laurier'}
 	<!-- grecque : quatre-feuilles au trait, reliés par un losange -->
 	<svg class="bande chaine da-grecque da-francaise fr-nuit" height="12" width="100%" aria-hidden="true">

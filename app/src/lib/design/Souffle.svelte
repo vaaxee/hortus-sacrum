@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { Oeuvre } from '../illustrations.ts';
+	import { parure } from '../habits.ts';
 	import Illustration from './Illustration.svelte';
 	import Ornement from './Ornement.svelte';
 
@@ -13,6 +14,9 @@
 <div class="souffle {force}" class:avec-oeuvre={oeuvre}>
 	{#if oeuvre}
 		<Illustration {oeuvre} legende={false} taille="10rem" />
+	{:else if $parure}
+		<!-- grande fête : son emblème, dans les deux directions -->
+		{#if force === 'grande'}<div class="de-fete"><Ornement nom="fleuron" /></div>{:else}<Ornement nom="embleme" taille={30} />{/if}
 	{:else if force === 'grande'}
 		<svg class="da-latine da-francaise fr-jour rinceau" viewBox="0 0 200 40" aria-hidden="true">
 			{#each [1, -1] as s (s)}
@@ -100,6 +104,9 @@
 	.lierre .feuille {
 		fill: var(--hs-or);
 		stroke: none;
+	}
+	.de-fete {
+		width: min(17rem, 80%);
 	}
 	.petit-motif {
 		line-height: 0;

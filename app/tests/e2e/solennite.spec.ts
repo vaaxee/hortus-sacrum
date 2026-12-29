@@ -39,6 +39,8 @@ for (const da of ['latine', 'grecque'])
 					sessionStorage.setItem('accueil-vu', '1');
 					localStorage.setItem('hs-da', d);
 					localStorage.setItem('hs-theme', t);
+					// ici, les ornements du rang seuls ; l'habit propre de la fête, posé par-dessus, a son test (habits.spec.ts)
+					localStorage.setItem('hs-habits', 'non');
 				},
 				[da, theme]
 			);

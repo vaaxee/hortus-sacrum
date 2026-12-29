@@ -532,8 +532,11 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`. Animations : à venir, dans un second temps.
     **Le rang se voit : fait (28 déc., branche `claude/solennite-fioritures`)** : une seule mesure, `solennite(jour)`
     (`calendrier.ts`, propriété calendaire lue dans le rang, la couleur et le temporal), et des ornements gradués dans les deux
-    directions ; Triduum à l'arche nue, blanc ordinaire sans second filet : `docs/conception/SOLENNITE_2026-12-28.md`. L'habit propre
-    des dix-huit grandes fêtes attend l'accord de l'utilisateur sur les maquettes (branche `claude/habits-de-fete`, non fusionnée).
+    directions ; Triduum à l'arche nue, blanc ordinaire sans second filet : `docs/conception/SOLENNITE_2026-12-28.md`.
+    **Habit propre des grandes fêtes : fait (29 déc., branche `claude/habits-de-fete`)** : dix-huit fêtes, chacune son cadre d'arche,
+    son bandeau, sa lettrine, son semis, dans les deux directions, jour et nuit ; gardé pendant les octaves de 1954 quand l'office est
+    celui de l'octave. Table `data/programme/habits.json`, réglage « Habit des grandes fêtes » (allumé d'office), cas d'octave à
+    confirmer : `docs/conception/HABITS_DE_FETE_2026-12-28.md`.
     **Ouverture du jour : faite (25 déc., branche `claude/anim-ouverture`)** : à la première ouverture du jour (`jour-leve` dans
     `localStorage`), l'écran d'accueil se lève en 1,6 s (trait à la couleur liturgique, lumière dans l'arche, puis la fête et
     l'introït) ; un toucher l'achève, « Entrer au jardin » répond dès le début, et les jours de noir n'ont pas de lumière. L'accueil
@@ -551,7 +554,7 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     l'utilisateur, « le vitrail et le missel ». Clair : missel parisien du Grand Siècle, noir, rouge et bleu de roi ; sombre : arc brisé,
     bordure de vitrail, titres en lettre de forme (jamais le texte d'une prière ; les titres très longs restent en romain). Œuvres faites
     en France d'abord. Tout est dans `francaise.css` et `design/francais/` ; la latine reste d'office, latine et grecque ne changent pas :
-    `docs/conception/DIRECTION_FRANCAISE_2026-12-28.md`. L'arche y est écrite pour que les habits de fête (non fusionnés) s'y posent.
+    `docs/conception/DIRECTION_FRANCAISE_2026-12-28.md`. Les habits des grandes fêtes s'y posent (cadre en arc brisé la nuit).
     **Les bréviaires, une œuvre par heure : fait (26 déc., branche `claude/breviaires-illustres`)** : les Heures de la Vierge à l'Officium
     parvum, la Passion au Petit bréviaire du Sacré-Cœur, la fête ou le temps au Bréviaire romain, au téléphone comme au bureau ; 16 feuillets
     et miniatures de plus. Un office inséré dans une pratique garde l'œuvre de sa page : `docs/conception/ILLUSTRATIONS_2026-12-24.md` › Bréviaires.

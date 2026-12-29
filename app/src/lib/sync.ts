@@ -22,6 +22,7 @@ import { direction, eglise, lireDirection, reglerBascule, revoirTheme, theme, ty
 import { iso } from './calendrier.ts';
 import { SUPABASE_CLE, SUPABASE_URL } from './config.ts';
 import { db, mettreALaCorbeille, pareil } from './db.ts';
+import { habitsActifs } from './habits.ts';
 import { META_ARCHIVE, META_BASCULE } from './programme/bascule.ts';
 import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
 import { amorcer, DEPART } from './seed.ts';
@@ -232,6 +233,7 @@ async function recevoirLocal(k: string, valeur: string | null) {
 	else if (k === 'hs-theme-choisi') revoirTheme();
 	else if (k === 'hs-da') direction.set(lireDirection(valeur));
 	else if (k === 'hs-eglise') eglise.set(valeur === 'oui');
+	else if (k === 'hs-habits') habitsActifs.set(valeur !== 'non');
 }
 
 // ------------------------------------------------------------------ session

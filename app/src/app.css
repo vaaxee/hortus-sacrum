@@ -57,6 +57,15 @@ body {
 	font-size: var(--hs-t0);
 	letter-spacing: var(--hs-chasse-interface);
 }
+/* au téléphone, l'icône du profil tient le coin de droite : un long lien de retour s'arrête avant elle, sur deux lignes s'il le faut */
+@media (max-width: 899px) {
+	.hs .retour:not(.barre-page > *) {
+		max-width: calc(100% - 44px);
+	}
+	.hs .barre-page:not(:has(.mode-eglise)) {
+		padding-inline-end: 44px;
+	}
+}
 .hs .petit {
 	font-size: 1rem;
 	color: var(--hs-encre-douce);

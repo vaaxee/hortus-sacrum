@@ -9,14 +9,16 @@ const DEGRES = { ordinaire: '2027-01-12', deuxieme: '2027-02-02', premiere: '202
 const LONGUE = '/prieres/' + encodeURIComponent('gautier1897:vie-vie-chretienne');
 const PRIERE = '/prieres/' + encodeURIComponent('desgenettes:priere-salut-de-la-france');
 
-async function ouvrir(page: Page, da: Da | null, theme: string) {
+/** `habits` : l'habit des grandes fêtes, éteint sauf demande, pour voir l'arche graduée de la direction elle-même. */
+async function ouvrir(page: Page, da: Da | null, theme: string, habits: 'oui' | 'non' = 'non') {
 	await page.addInitScript(
-		([d, t]) => {
+		([d, t, habits]) => {
 			sessionStorage.setItem('accueil-vu', '1');
 			if (d) localStorage.setItem('hs-da', d);
 			localStorage.setItem('hs-theme', t!);
+			localStorage.setItem('hs-habits', habits!);
 		},
-		[da, theme]
+		[da, theme, habits]
 	);
 }
 const pret = (page: Page) => expect(page.locator('li[id^="ligne-"]').first()).toBeVisible({ timeout: 60_000 });
@@ -77,6 +79,26 @@ for (const theme of CLARTES)
 			expect(m.page).toBeLessThanOrEqual(0);
 		}
 		expect(cadres.size).toBe(4);
+	});
+
+for (const theme of CLARTES)
+	test(`${theme} : une grande fête pose son cadre sur l’arche, en arc brisé la nuit`, async ({ page }) => {
+		await ouvrir(page, 'francaise', theme, 'oui');
+		await page.goto('/?date=2026-12-25');
+		await pret(page);
+		await expect(page.locator('html')).toHaveAttribute('data-fete', 'noel');
+		const arche = page.locator('.arche.pyle.en-fete');
+		await expect(arche.locator('.cadre-fete svg.fr-nuit')).toBeVisible({ visible: theme === 'nuit' });
+		await expect(arche.locator('.cadre-fete svg.fr-jour')).toBeVisible({ visible: theme === 'jour' });
+		expect(await arche.evaluate((e) => getComputedStyle(e).maskImage)).toBe('none');
+		expect(await pseudo(page, '.arche.pyle', '::after', 'content')).toBe('none');
+		const m = await arche.evaluate((e) => {
+			const a = e.getBoundingClientRect();
+			const c = [...e.querySelectorAll('.cadre-fete svg')].map((s) => s.getBoundingClientRect()).find((r) => r.width)!;
+			return { axe: (c.left + c.right) / 2 - (a.left + a.right) / 2, page: document.documentElement.scrollWidth - innerWidth };
+		});
+		expect(Math.abs(m.axe)).toBeLessThan(1);
+		expect(m.page).toBeLessThanOrEqual(0);
 	});
 
 test('la lettre de forme ne sert qu’aux titres et aux lettrines, en sombre ; le texte reste en EB Garamond', async ({ page }) => {
