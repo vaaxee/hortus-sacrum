@@ -3,6 +3,10 @@
 import { expect, test, type Page } from '@playwright/test';
 import { Serveur } from './serveur-simule.ts';
 
+// L'app telle qu'elle est livrée : la bascule éteinte de playwright.config.ts serait un réglage changé, envoyé au compte.
+// Ces tests comptent les documents gardés : allumée d'office, la bascule n'en ajoute aucun.
+test.use({ storageState: { cookies: [], origins: [] } });
+
 const COURRIEL = 'essai@exemple.invalid';
 const MDP = 'jardin-clos-1';
 
