@@ -85,7 +85,7 @@ sur la même bande). Un seul reste ouvert : S:80, « toujours colère », imprim
 **Mais ce parcours n'est pas sûr.** En vérifiant S:83 (t. II, p. 143), j'ai trouvé un alinéa entier absent, dont rien dans le texte ne
 signalait la perte ; il est rétabli. Une recherche mécanique relève encore environ 700 signes ou coupures suspects dans S:1-S:96 : notes au milieu
 des phrases, folios, têtes de la méditation suivante, débuts de ligne perdus (S:83 : « mais a ami de choix »). Ce sont les méditations
-lues les jours ordinaires. Proposition : leur appliquer la même recomposition (t. I en entier et t. II, p. 1-253).
+lues les jours ordinaires. Trois entrées n'ont aucun texte : S:41 (Le retour de l'enfant prodigue), S:42 et S:91. Proposition : leur appliquer la même recomposition (t. I en entier et t. II, p. 1-253).
 
 ## Clés fautives (proposition, rien n'est changé)
 
