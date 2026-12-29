@@ -3,7 +3,7 @@
  * touché : seules des marques propres à la source sont lues ici, au lieu d'être montrées brutes.
  * - « /: … :/ » (25 décembre) entoure ce que dit la rubrique (« Ici on élève la voix… ») ;
  * - « _ » est une ligne de séparation entre deux éloges (6-8 décembre, 2 novembre), non un éloge ;
- * - « @:… » est un renvoi que la source n'a pas résolu en français (1er janvier) : le latin, lui, est là.
+ * - « @:… » est un renvoi que la source n'a pas résolu en français (1er janvier) : le latin, s'il existe, reste.
  */
 import { rendre } from './markup.ts';
 

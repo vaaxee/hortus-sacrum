@@ -1,0 +1,3 @@
+## Prière très-efficace à sainte Gertrude
+
+Louange à vous, bienheureuse vierge Gertrude ; je vous salue par le très-doux cœur de votre époux Jésus-Christ, et, m'unissant à ce sacré cœur, je bénis avec lui la très-sainte et toujours adorable Trinité pour son immense bonté, pour sa munificence envers vous, pour toutes les grâces de salut qui ont découlé sur vous si abondamment du sein de cet abîme sans fond de la Divinité. O bienheureuse, par ce lien d'amour mutuel qui unit le cœur divin et votre cœur virginal, je vous supplie de me traiter comme un de vos plus dévots serviteurs ; ne m'abandonnez jamais ni pendant ma vie, ni à l'heure de ma mort, et soyez auprès de Dieu ma très-fidèle avocate. Amen.

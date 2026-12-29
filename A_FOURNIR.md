@@ -35,8 +35,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   les « sept grâces » promises à qui médite chaque jour les douleurs de Marie (notice de `jardin:les-sept-douleurs-de-marie`,
   attribuée à sainte Brigitte, non retrouvée dans les *Révélations* : audit du corpus R2) ; la promesse du chapelet de
   saint Michel (point plus bas). Conditions du privilège sabbatin (Office de la sainte Vierge chaque jour, ou ce qui
-  le remplace) : la note de Chaignon (16 juillet) est coupée par l'OCR après « garder la chasteté propre de son état »,
-  à relire sur le scan si l'utilisateur veut la pratique.
+  le remplace) : la note de Chaignon (16 juillet, note 8) est désormais complète, relue sur le scan (29 déc.) ; la pratique
+  reste à décider par l'utilisateur.
 - **Recueils de prières tirées des saints (3 déc.)** — audit `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md`.
   **Scan intégral à fournir** : P. Saint-Omer, *Les plus belles prières de saint Alphonse de Liguori*, Tournai,
   Casterman, 1878 ou réimpression (imprimatur vu sur les extraits Saint-Rémi ; seule la traduction anglaise de 1888 est
@@ -80,6 +80,14 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   au début de ligne dans la prière sous la menace de l'adversité (« je l'accepterai de votre / avec une entière bonne
   volonté ») : gardé tel quel dans `alcantara1867:resignation`. Cherché un autre exemplaire ou une autre édition
   (archive.org, titre et traducteur) : aucun. À compléter sur un autre exemplaire ; ne pas restituer de mémoire.
+  (3) p. 219-221 (vues 231-233, 29 déc.) : au bas de la p. 220, quatre débuts de ligne sont cachés dans le scan ; la prière à
+  la Vierge de ces pages n'est pas reprise.
+- **« Pontife éternel », *Nouveau manuel du Très-Précieux Sang* (Saint-Hyacinthe, 1890), p. 208 (29 déc.)** — mot très abîmé,
+  établi par la largeur et les traces (`docs/audits/MANUELS_SUITE_2026-12-29.md`). À chercher : la même prière dans un autre
+  livre ou un autre exemplaire, pour le confirmer.
+- **Olier, *La Journée chrétienne* (Œuvres, Paris, Migne, 1856), col. 215-218 (29 déc.)** — ces deux pages manquent dans le scan
+  d'archive.org `uvrescompltesru00oliegoog` : le chapelet sur Notre-Seigneur, qui y commence, n'est pas repris. À fournir :
+  un autre exemplaire, ou une autre édition ancienne de *La Journée chrétienne*.
 - **Gautier, *Prières à la Vierge* (Tours, Mame, 1897), p. 229 (9 déc.)** — dans le scan Numelyo (PDF de
   bibliotheque-catholique.com, vue 239), la marge gauche des six premières lignes est rognée : quelques lettres
   perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,

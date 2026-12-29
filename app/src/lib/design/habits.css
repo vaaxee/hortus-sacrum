@@ -26,24 +26,26 @@
 	--fete-tapis: var(--f-tapis);
 	--fete-bandeau: var(--f-bandeau);
 }
-:root[data-fete][data-theme='nuit'] {
-	--hs-parement: var(--n-parement);
-	--hs-ecoincon: var(--n-ecoincon);
-	--hs-motif-a: var(--n-motif-a);
-	--hs-motif-b: var(--n-motif-b);
-	--hs-motif-c: var(--n-motif-c);
-	--hs-lettre: var(--n-lettre);
-	--fete-frise: var(--n-image-frise);
-	--fete-cadre: var(--n-image-cadre);
-	--fete-coin: var(--n-image-coin);
-	--fete-lettre: var(--n-image-lettre);
-	--fete-motif: var(--n-image-motif);
-	--fete-trois: var(--n-image-trois);
-	--fete-semis: var(--n-image-semis);
-	--fete-tapis: var(--n-tapis);
-	--fete-bandeau: var(--n-bandeau);
+@media screen {
+	:root[data-fete][data-theme='nuit'] {
+		--hs-parement: var(--n-parement);
+		--hs-ecoincon: var(--n-ecoincon);
+		--hs-motif-a: var(--n-motif-a);
+		--hs-motif-b: var(--n-motif-b);
+		--hs-motif-c: var(--n-motif-c);
+		--hs-lettre: var(--n-lettre);
+		--fete-frise: var(--n-image-frise);
+		--fete-cadre: var(--n-image-cadre);
+		--fete-coin: var(--n-image-coin);
+		--fete-lettre: var(--n-image-lettre);
+		--fete-motif: var(--n-image-motif);
+		--fete-trois: var(--n-image-trois);
+		--fete-semis: var(--n-image-semis);
+		--fete-tapis: var(--n-tapis);
+		--fete-bandeau: var(--n-bandeau);
+	}
 }
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root[data-fete]:not([data-theme='jour']) {
 		--hs-parement: var(--n-parement);
 		--hs-ecoincon: var(--n-ecoincon);
@@ -73,21 +75,23 @@
 	--hs-rubrique: var(--f-rubrique);
 	--hs-filet: var(--f-filet);
 }
-:root[data-fete]:not([data-da='grecque'])[data-theme='nuit'] {
-	--hs-fond: var(--n-fond);
-	--hs-surface: var(--n-surface);
-	--hs-surface-douce: var(--n-surface-douce);
-	--hs-encre: var(--n-encre);
-	--hs-encre-douce: var(--n-encre-douce);
-	--hs-lapis: var(--n-lapis);
-	--hs-sur-lapis: var(--n-sur-lapis);
-	--hs-rubrique: var(--n-rubrique);
-	--hs-filet: var(--n-filet);
-	--hs-or: var(--n-or);
-	--hs-or-trait: color-mix(in srgb, var(--n-or) 60%, transparent);
-	--hs-or-texte: var(--n-or);
+@media screen {
+	:root[data-fete]:not([data-da='grecque'])[data-theme='nuit'] {
+		--hs-fond: var(--n-fond);
+		--hs-surface: var(--n-surface);
+		--hs-surface-douce: var(--n-surface-douce);
+		--hs-encre: var(--n-encre);
+		--hs-encre-douce: var(--n-encre-douce);
+		--hs-lapis: var(--n-lapis);
+		--hs-sur-lapis: var(--n-sur-lapis);
+		--hs-rubrique: var(--n-rubrique);
+		--hs-filet: var(--n-filet);
+		--hs-or: var(--n-or);
+		--hs-or-trait: color-mix(in srgb, var(--n-or) 60%, transparent);
+		--hs-or-texte: var(--n-or);
+	}
 }
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
 	:root[data-fete]:not([data-da='grecque']):not([data-theme='jour']) {
 		--hs-fond: var(--n-fond);
 		--hs-surface: var(--n-surface);

@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "engine"))
 
-from hebdo import build  # noqa: E402
+from hebdo import build, do  # noqa: E402
 
 REF = json.loads((ROOT / "data/source/calendrier_2026-2027.json").read_text(encoding="utf-8"))
 FIELDS = ["date", "jour", "office", "rang", "couleur", "commemoraisons", "temporal", "est_fete_sanctorale",
@@ -37,6 +37,26 @@ def merci_reculee(ref):
     serie = {(dt.date.fromisoformat(r["date"]) + dt.timedelta(7)).isoformat(): [x for x in r["devotions"] if x["libelle"].startswith(MERCI)]
              for r in ref}
     return {r["date"]: [x for x in r["devotions"] if not x["libelle"].startswith(MERCI)] + serie.get(r["date"], []) for r in ref}
+
+
+# États français d'autres versions, que l'ancien moteur donnait à la suite de l'éloge de 1954 sous la même clé : (jour, clé,
+# condition Divinum Officium). Chacun est retrouvé par son texte exact dans la source ; tout autre écart reste un écart.
+ETATS_ECARTES = [("2027-01-13", "Octava-Epiphaniae", "rubrica 1955"),
+                 ("2027-01-13", "Octava-Epiphaniae", "rubrica 1960 aut rubrica Newcal"),
+                 ("2027-02-02", "Catharinae-Ricciis", "rubrica 1888 aut rubrica 1906"),
+                 ("2027-03-19", "Joseph-Sponsi", "rubrica 1570 aut rubrica 1617")]
+
+
+def martyrologe_de_1954(r):
+    """Éloges français du papier, sans les états d'autres versions."""
+    liste = [(m["cle"], m["texte"]) for m in r["martyrologe"]]
+    for jour, cle, cond in ETATS_ECARTES:
+        if jour == r["date"]:
+            _, secs = do.parse(do.BASE / "horas/Francais/Martyrologium" / f"{jour[5:]}.txt")
+            corps = next(b for k, c, b in secs if (k, c) == (cle, cond))
+            item = (cle, " ".join(l.strip() for l in corps if l.strip()))
+            del liste[len(liste) - 1 - liste[::-1].index(item)]
+    return liste
 
 
 def introit_ok(ref, new):
@@ -67,7 +87,7 @@ def main():
         if sorted(map(json.dumps, devotions[r["date"]])) != sorted(map(json.dumps, strip_dev(n["devotions"]))):
             bad += 1
             print(r["date"], "devotions | réf :", devotions[r["date"]], "| nouveau :", strip_dev(n["devotions"]))
-        if [(m["cle"], m["texte"]) for m in r["martyrologe"]] != [(m["cle"], m["texte"]) for m in n["martyrologe"]]:
+        if martyrologe_de_1954(r) != [(m["cle"], m["texte"]) for m in n["martyrologe"]]:
             bad += 1
             print(r["date"], "martyrologe diffère")
     print(f"{bad} écart(s) sur {len(REF)} jours")

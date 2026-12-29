@@ -1,0 +1,21 @@
+En disant le *Credo* sur la croix, il faut s’unir intérieurement à la foi de la très-sainte Vierge, pour demander à Dieu la participation de celle qu’elle avait de tous les mystères de notre religion.
+
+Ensuite il faut dire le *Pater* en l’union de l’esprit dans lequel Jésus-Christ le récitait sur la terre à l’honneur et à la gloire de Dieu son Père, pour le bien de l’Eglise.
+
+Il faut dire les trois *Ave Maria* suivants en union du respect et de l’amour avec lequel le saint ange Gabriel honora la très-sainte Vierge, en lui prononçant ces paroles de la part du Père éternel.
+
+On continuera les autres *Pater* dans les mêmes intentions du premier ; et en récitant les dizaines d’*Ave*, il sera bon aussi de se tenir uni à l’intérieur et aux mêmes dispositions du saint ange qui la salua.
+
+Outre ces dispositions générales, il sera bon, pour éviter la distraction et l’inutilité de l’esprit, de changer de temps en temps d’attention et de s’occuper en détail des grandeurs de la très-sainte Vierge, faisant successivement ce que l’ange faisait tout d’un coup en la plénitude de sa lumière.
+
+Sur le premier dizain, en disant l’*Ave Maria*, on pourra honorer la plénitude des grâces que ces paroles expriment, *gratia plena*, et que le Père éternel mit en son âme lorsqu’il la choisit pour son épouse et qu’il commença de la posséder en cette qualité : *Dominus possedit me in initio viarum suarum.* (Prov. viii, 22.)
+
+Le second dizain servira pour honorer toujours avec l’ange la plénitude des grâces dont le Fils de Dieu la remplit, la prenant pour sa Mère et habitant en elle.
+
+Le troisième dizain servira encore pour honorer cette même plénitude de grâces que le Saint-Esprit a versée en elle, comme en son temple et en son sanctuaire, où il a répandu continuellement les opérations amoureuses et magnifiques dont une créature peut honorer et glorifier Dieu.
+
+Le quatrième dizain pourra être employé pour honorer la sainte Vierge en qualité de reine du clergé, qui est une qualité naissante de sa première grandeur d’épouse du Père éternel, selon laquelle elle entre dans tout le zèle qu’une épouse est capable d’avoir pour la gloire de son époux : à raison de quoi le Père éternel lui a donné tout le clergé pour ses membres et pour ses sujets, comme ceux qui doivent être tout feu et toute ardeur pour Dieu, et qui doivent se consommer continuellement dans les opérations du zèle de sa gloire : *Qui facit angelos suos spiritus, et ministros suos flammam ignis.* (Hebr. i, 7.)
+
+Le cinquième dizain servira pour honorer la sainte Vierge en qualité de mère de l’Eglise, ayant autant d’enfants qu’il y a de Chrétiens qui reçoivent tous les jours leurs aliments et leur nourriture des saintes mamelles de sa dilection. Ils ne voient que par sa lumière, ils n’aiment que par sa charité et n’ont de vertu qu’en sa force, recevant tout de Jésus-Christ qui habite en elle en la plénitude de la vie de son Père, pour la distribuer à tous les hommes.
+
+Enfin le sixième dizain servira pour l’honorer en qualité de médiatrice des pécheurs auprès de Jésus-Christ, établie du Père éternel pour être le caractère et le sacrement de sa miséricorde. Le Père a donné son Fils comme le caractère de sa substance et de toutes ses perfections, pour les rendre visibles aux hommes ; et le Fils, suivant les traces de son Père, partage ses opérations et ses voies entre sa miséricorde et sa justice, *universæ viæ Domini misericordia et veritas* (Psal. xxiv, 10) ; mais la très-sainte Vierge n’a été choisie du Père que comme le caractère de sa miséricorde et comme un sacrement par lequel il voulait en opérer les effets dans les âmes. C’est pourquoi il opère en elle-même le plus grand de ces effets, la remplissant de Jésus-Christ son Fils, qui épuise pour nous la miséricorde de Dieu et qui verse aussi par sa Mère, comme par un sacrement, les miséricordes de son Père sur les hommes : *Salve, regina, mater misericordiæ,* etc. On pourrait finir le chapelet par cette antienne et par ces autres paroles : *Ego mater pulchræ dilectionis, et timoris, et agnitionis, et sanctæ spei* (Eccli. xxiv, 24), à cause que cette Mère de miséricorde ayant répandu dans les âmes les effets d’amour, de religion et de foi, elles se trouvent aussitôt remplies d’une sainte espérance, *et sanctæ spei.*

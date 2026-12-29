@@ -17,8 +17,9 @@ Exclus : `precieuxsang1890`, `eudes*`, `alcantara1867`, `olier1856`, `bonaventur
 
 ## Première tranche : prières branchées sur la journée
 
-**81 passages corrigés dans 18 pièces.** Constat : presque toutes ces fautes sont **dans le livre** (éditions populaires du XIXe
-siècle), et la transcription les avait gardées exprès. Le français évident est rétabli ; seuls 3 passages étaient mal lus.
+**85 passages corrigés dans 18 pièces.** Constat : presque toutes ces fautes sont **dans le livre** (éditions populaires du XIXe
+siècle), et la transcription les avait gardées exprès. Le français évident est rétabli ; 7 passages seulement
+étaient mal lus, dont 4 phrases coupées au passage d'une page à l'autre (« ¶ »).
 
 | Pièce | Livre, page | Vue | Avant | Après | Faute |
 | --- | --- | --- | --- | --- | --- |
@@ -37,6 +38,10 @@ siècle), et la transcription les avait gardées exprès. Le français évident 
 | `confreriejoseph:mois-saint-joseph` | p. 89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95) | n113 | à Jèsus-Christ | à Jésus-Christ | du livre |
 | `confreriejoseph:mois-saint-joseph` | p. 89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95) | n113 | cèlébrer | célébrer | du livre |
 | `confreriejoseph:mois-saint-joseph` | p. 89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95) | n113 | rèclamer | réclamer | du livre |
+| `confreriejoseph:mois-saint-joseph` | p. 89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95) | n98 | une tendre ¶ piété | une tendre piété | de lecture |
+| `confreriejoseph:mois-saint-joseph` | p. 89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95) | n104 | obéissant ¶ et docile | obéissant et docile | de lecture |
+| `confreriejoseph:mois-saint-joseph` | p. 89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95) | n107 | de ce ¶ monde | de ce monde | de lecture |
+| `confreriejoseph:mois-saint-joseph` | p. 89-110 (PDF p. 90-114 ; mires du microfilm PDF p. 93-95) | n110 | imperfections, afin ¶ que | imperfections, afin que | de lecture |
 | `confreriejoseph:neuvaine-fetes-saint-joseph` | p. 65-68 (PDF p. 66-69) | n68 | espèce qni | espèce qui | du livre |
 | `confreriejoseph:neuvaine-fetes-saint-joseph` | p. 65-68 (PDF p. 66-69) | n68 | sauvé Jèsus | sauvé Jésus | du livre |
 | `confreriejoseph:prieres-fetes-saint-joseph` | p. 69-76 (PDF p. 70-77) | n70 | son mriage | son mariage | du livre |

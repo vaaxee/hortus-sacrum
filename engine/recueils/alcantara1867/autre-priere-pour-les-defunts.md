@@ -1,0 +1,3 @@
+## Autre prière très-efficace pour les défunts
+
+Ayez pitié des âmes qui sont retenues au purgatoire, ô bon Jésus, vous qui, pour les racheter, avez pris notre nature humaine et subi la mort la plus amère. Compatissez aux gémissements lamentables de ces pauvres défunts, soyez touché des larmes qu'ils répandent devant vous, et, par la vertu de votre passion, accordez-leur la remise des peines qu'ils ont encourues pour leurs péchés. O infiniment bon Jésus, que votre sang précieux descende comme une douce rosée sur le purgatoire, qu'il ranime et relève tous les malheureux captifs qui sont là gisants et souffrants. Tendez-leur votre main, et conduisez-les au lieu du rafraîchissement, de la lumière et de la paix. Amen.

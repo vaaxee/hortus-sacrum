@@ -306,6 +306,11 @@ describe('lectures', () => {
 			['hamon', 'T:Epi1-0', 'mages'],
 			['chaignon', 'S:89', 'pilate'],
 			['chaignon', 'S:30', 'majeste'],
+			['chaignon', 'D:12-24', 'nativite'],
+			['chaignon', 'T:Epi1-0', 'bapteme'],
+			['chaignon', 'T:Pent01-4', 'eucharistie'],
+			['chaignon', 'D:10-02', 'anges'],
+			['chaignon', 'D:11-02', 'purgatoire'],
 			['breviaire', 'O:Sancti/07-25', 'saint-jacques'],
 			['breviaire', 'O:Sancti/05-27', 'toussaint'],
 			['mois-marie', 'J:4', 'vierge']
