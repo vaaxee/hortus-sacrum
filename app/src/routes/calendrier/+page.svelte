@@ -212,9 +212,12 @@
 		line-height: 1.05;
 		color: var(--hs-rubrique);
 	}
-	/* Caudex est plus large qu'Almendra : « Septembre » tient entre les deux flèches */
-	:global(:root[data-da='grecque']) .mois {
-		font-size: min(clamp(var(--hs-t5), 15vw, 4.75rem), calc((100vw - 144px) / 5.1));
+	/* grecque : en capitales de Caudex ; « SEPTEMBRE » tient entre les deux flèches */
+	:global(:root[data-da='grecque'] .hs) .mois {
+		font-family: var(--grec-capitales);
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+		font-size: min(clamp(1.75rem, 10vw, 3.25rem), calc((100vw - 144px) / 6.6));
 	}
 	.vues {
 		display: flex;

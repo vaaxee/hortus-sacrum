@@ -145,7 +145,7 @@
 		color: var(--hs-encre-douce);
 		flex: none;
 	}
-	/* En grec, le portique est plus étroit que la page : le titre prend toute sa largeur, et les deux flèches descendent
+	/* En grec, le titre prend toute la largeur sous le linteau, et les deux flèches descendent
 	   de part et d'autre du temps liturgique (à 320 px, entre les flèches, « décembre » se coupait en deux). */
 	:global(:root[data-da='grecque']) .tete-page {
 		display: grid;

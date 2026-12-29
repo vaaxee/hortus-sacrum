@@ -160,7 +160,9 @@ Le système a **deux directions artistiques** et **deux moments** (jour, nuit), 
   pattées aux angles.
 - **Grecque** : ivoire froid et arche d'outremer le jour ; la nuit, outremer profond, cobalt éclairci pour ce qui se
   touche, or des tesselles. Ornements : mosaïque de tesselles en bandeau, grecque (méandre) en frise, chrisme à la clef
-  de l'arche, palmettes aux angles, filet intérieur pointillé.
+  de l'arche, palmettes aux angles, filet intérieur pointillé. Les motifs latins ont chacun leur pendant (`Ornement.svelte`) :
+  quatre-feuilles pour le laurier, perles et losanges pour les perles, palmette pour le lis et pour le coin, palmette entre deux
+  rinceaux pour le chérubin du cul-de-lampe.
 
 Le thème suit l'appareil, sauf choix explicite (`data-theme="jour" | "nuit"` sur `<html>`) ; la direction se pose par
 `data-da="grecque"` (absence = latine). Les deux jeux d'ornements sont toujours dessinés, un seul est montré (classes
@@ -246,9 +248,9 @@ base qui portent les palmettes (tapis, pylè, onglet actif), comme dans les éva
 **Label Font :** Manrope (interface), EB Garamond en petites capitales (étiquettes)
 **Accent :** Almendra (nom du mois du calendrier, marque « Hortus Sacrum » au bureau) ; IM Fell English (classe
 `imprime`, peu employée)
-**Titres de la grecque :** Caudex 400, droit, chasse 0,02 em, pour les titres de page et de section, la marque et la lettrine ; ℣ et ℟
-restent en EB Garamond. L'italique des titres, quand il en faut, est celui du texte, EB Garamond (Caudex n'en a pas ; depuis le
-28 déc. 2026, plus celui de Cormorant, qui paraissait d'une autre main).
+**Titres de la grecque :** Caudex 400, droit, chasse 0,02 em, **pour les capitales seules** (`--grec-capitales`) : titres de page,
+nom du mois, nom de l'app, lettrines. Tout titre en bas de casse ou en italique est en EB Garamond (titres de section, cartes,
+année) : le « a » de Caudex, en forme d'alpha, ne paraît nulle part, et la plage de signes de la police (`unicode-range`) l'interdit.
 
 **Character :** Un Garamond de livre de prières, servi en chiffres elzéviriens, avec un Cormorant aux capitales
 largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indications de mécanique (compteurs, aide).
@@ -326,8 +328,9 @@ des boutons, des cases et des puces, et une ombre très douce au-dessus de la ba
 - **Angles vifs** (0) pour tout : boutons, puces, cases, panneaux, cartouches, champs (filet en pied seulement).
 - **Plein cintre** pour l'arche de la fête et l'ouverture du mois (arc roman, 26 rem au plus) ; la niche de l'onglet
   actif reprend le même arc, une croisette d'or à la clef.
-- **Grecque : aucune courbe de structure.** Ni arche ni niche cintrée : des cadres carrés de fleurs (`border-image`), le portique en Π,
-  la case en losange. Voir `docs/conception/DESSIN_GREC_2026-12-25.md`.
+- **Grecque : aucune courbe de structure.** Ni arche ni niche cintrée : des cadres carrés de fleurs (`border-image`), le linteau court
+  en tête des pages, la case en losange. **Tout motif grec est le même vu dans un miroir** : une fleur par maille, bandes parties du
+  milieu. Voir `docs/conception/DESSIN_GREC_2026-12-25.md`.
 - **Ronds** : pastille liturgique (11 px, cerclée d'or), compteur n/N des dévotions (cercle d'or), icône du Profil.
 - **Losange d'or** (6 px) : marque de l'état choisi des bascules et des puces.
 - Ornements : fleuron (fleur de lys entre deux croisettes en latine), rinceau de vigne, grecque (méandre), mosaïque,
@@ -371,9 +374,10 @@ Un seul système, d'après les livres d'église.
   (`Illustration pleine`) emplit le haut bord à bord, sans clef ; une œuvre marquée `niche` garde sa petite niche. Contrastes et
   valeurs : `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`.
 - **Tapis et pylè (grecque, `grecque.css`)** : le même `Arche.svelte` devient un tapis de fleurs carré autour de l'œuvre, dont le fond
-  porte la couleur du jour ; titre à même la page (cinabre en 2e et en 1re classe ; en 1re classe la ligne de base est doublée ; au Triduum le tapis est ôté),
-  losange de la couleur devant le rang. En tête des autres
-  pages (`.tete-page`, `.portique`), un portique en Π tient lieu de fleuron.
+  porte la couleur du jour ; titre à même la page (cinabre en 2e et en 1re classe ; en 1re classe la ligne de base est doublée ; au
+  Triduum le tapis est ôté), losange de la couleur devant le rang. En tête des autres pages (`.tete-page`, `.portique`), un linteau
+  court (208 × 52 px, palmettes aux angles et aux pieds) tient lieu de fleuron ; il est posé au-dessus du titre et n'encadre ni le
+  titre ni l'image.
 - **Cartes de communion** : sous l'arche, côte à côte, une vignette en plein cintre (48 × 62 px) et le nom en petites capitales.
 - **Carte de couronne** (`CarteCouronne.svelte`) : carte enluminée à quatre coins, couronne dessinée, verset latin et
   français en exergue, promesse sourcée.

@@ -79,9 +79,13 @@
 			<p class="etiquette">Sacra Scriptura</p>
 			<h1>{livre.nom}</h1>
 			<p class="date pc chiffres-alignes">
-				{#if voisin(-1)}<a class="pas" href={voisin(-1)} aria-label="Chapitre précédent"><Icone nom="retour" taille={16} /></a>{/if}
+				{#if voisin(-1)}<a class="pas" href={voisin(-1)} aria-label="Chapitre précédent"><Icone nom="retour" taille={16} /></a>{:else}<span
+						class="pas"
+					></span>{/if}
 				{enClair(ref).replace(`${livre.nom}, `, '')}
-				{#if voisin(1)}<a class="pas" href={voisin(1)} aria-label="Chapitre suivant"><Icone nom="chevron" taille={16} /></a>{/if}
+				{#if voisin(1)}<a class="pas" href={voisin(1)} aria-label="Chapitre suivant"><Icone nom="chevron" taille={16} /></a>{:else}<span
+						class="pas"
+					></span>{/if}
 			</p>
 			<Pourquoi id="lec:ecriture" date={laDate.date} />
 			<Ornement nom="fleuron" />
@@ -145,6 +149,7 @@
 		align-items: center;
 		gap: var(--hs-e3);
 	}
+	/* la flèche qui manque au premier et au dernier garde sa place : le chapitre reste sur l'axe */
 	.pas {
 		display: inline-grid;
 		place-items: center;
@@ -177,7 +182,7 @@
 		font-feature-settings: 'lnum';
 	}
 	.premier .fr::first-letter {
-		font-family: var(--hs-titre);
+		font-family: var(--hs-lettrine, var(--hs-titre));
 		font-size: 3.1em;
 		float: left;
 		line-height: 0.85;
@@ -215,6 +220,7 @@
 	.cul {
 		max-width: 90px;
 		margin: var(--hs-e5) auto var(--hs-e3);
+		text-align: center;
 	}
 	.source {
 		text-align: center;

@@ -2,6 +2,9 @@
 	/**
 	 * HORTUS SACRUM — ornements au trait fin, une seule couleur (currentColor).
 	 * Bandes (grecque, laurier, perles, mosaique) : se répètent sur toute la largeur.
+	 * Les motifs propres à la direction latine (laurier, perles, quart de rosace, lis, chérubin) ont leur pendant grec, de la même
+	 * taille : quatre-feuilles, perles et losanges, palmette d'angle, palmette, palmette entre deux rinceaux.
+	 * Une bande grecque part de son milieu : elle est la même vue dans un miroir, et finit des deux côtés sur un motif entier.
 	 */
 	type Nom =
 		| 'fleuron'
@@ -28,7 +31,7 @@
 	<!-- grecque : bande de quatre-feuilles et de losanges, entre deux traits (évangéliaires de Constantinople, v. 1100) -->
 	<svg class="bande fleurs da-grecque" height="12" width="100%" aria-hidden="true">
 		<defs>
-			<pattern id="{uid}-f" width="44" height="12" patternUnits="userSpaceOnUse">
+			<pattern id="{uid}-f" x="50%" width="44" height="12" patternUnits="userSpaceOnUse" patternTransform="translate(-5.5 0)">
 				<path class="lisere" d="M0 .5h44M0 11.500h44" />
 				{#each [5.5, 27.5] as x, i (x)}
 					<g class={i ? 'vert' : 'bleu'} transform="translate({x} 6)">
@@ -44,6 +47,16 @@
 		</defs>
 		<rect width="100%" height="12" fill="url(#{uid}-f)" />
 	</svg>
+{/snippet}
+
+{#snippet palmette()}
+	<path d="M12 20V7" />
+	<path d="M12 7c-1.4-1.6-1.4-3.4 0-5c1.4 1.6 1.4 3.4 0 5z" />
+	<path d="M12 12c-2.6-.6-4.4-2.4-5-5.2c2.8.4 4.6 2.2 5 5.2z" />
+	<path d="M12 12c2.6-.6 4.4-2.4 5-5.2c-2.8.4-4.6 2.2-5 5.2z" />
+	<path d="M12 17c-3.2.2-5.8-1.2-7.6-4c3.4-.6 6 .8 7.6 4z" />
+	<path d="M12 17c3.2.2 5.8-1.2 7.6-4c-3.4-.6-6 .8-7.6 4z" />
+	<path d="M7.5 21.5h9" />
 {/snippet}
 
 {#if nom === 'fleuron'}
@@ -92,7 +105,22 @@
 	</svg>
 	{@render fleurs()}
 {:else if nom === 'laurier'}
-	<svg class="bande" height="12" width="100%" aria-hidden="true">
+	<!-- grecque : quatre-feuilles au trait, reliés par un losange -->
+	<svg class="bande chaine da-grecque" height="12" width="100%" aria-hidden="true">
+		<defs>
+			<pattern id="{uid}-lg" x="50%" width="24" height="12" patternUnits="userSpaceOnUse" patternTransform="translate(-12 0)">
+				<g fill="none" stroke="currentColor" stroke-width="0.75" stroke-linejoin="round">
+					{#each [45, 135, 225, 315] as a (a)}<path
+							transform="translate(12 6) rotate({a})"
+							d="M0 0C1.700-1.600 1.700-3.500 0-4.800C-1.700-3.500-1.700-1.600 0 0Z"
+						/>{/each}
+					<path d="M0 4.300l1.700 1.700l-1.700 1.700M24 4.300l-1.700 1.700l1.700 1.700M1.700 6h5.300M17 6h5.300" />
+				</g>
+			</pattern>
+		</defs>
+		<rect width="100%" height="12" fill="url(#{uid}-lg)" />
+	</svg>
+	<svg class="bande da-latine" height="12" width="100%" aria-hidden="true">
 		<defs>
 			<pattern id="{uid}-l" width="18" height="12" patternUnits="userSpaceOnUse">
 				<g fill="none" stroke="currentColor" stroke-width="0.75" stroke-linecap="round">
@@ -106,7 +134,18 @@
 		<rect width="100%" height="12" fill="url(#{uid}-l)" />
 	</svg>
 {:else if nom === 'perles'}
-	<svg class="bande" height="6" width="100%" aria-hidden="true">
+	<!-- grecque : perles et losanges -->
+	<svg class="bande grains da-grecque" height="6" width="100%" aria-hidden="true">
+		<defs>
+			<pattern id="{uid}-pg" x="50%" width="14" height="6" patternUnits="userSpaceOnUse" patternTransform="translate(-7 0)">
+				<g fill="none" stroke="currentColor" stroke-width="0.75" stroke-linejoin="round">
+					<circle cx="7" cy="3" r="2" /><path d="M0 1.200l1.800 1.800l-1.800 1.800M14 1.200l-1.800 1.800l1.800 1.800" />
+				</g>
+			</pattern>
+		</defs>
+		<rect width="100%" height="6" fill="url(#{uid}-pg)" />
+	</svg>
+	<svg class="bande da-latine" height="6" width="100%" aria-hidden="true">
 		<defs>
 			<pattern id="{uid}-p" width="14" height="6" patternUnits="userSpaceOnUse">
 				<g fill="none" stroke="currentColor" stroke-width="0.75">
@@ -147,21 +186,26 @@
 	>
 		{#if nom === 'palmette'}
 			<g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-				<path d="M12 20V7" />
-				<path d="M12 7c-1.4-1.6-1.4-3.4 0-5c1.4 1.6 1.4 3.4 0 5z" />
-				<path d="M12 12c-2.6-.6-4.4-2.4-5-5.2c2.8.4 4.6 2.2 5 5.2z" />
-				<path d="M12 12c2.6-.6 4.4-2.4 5-5.2c-2.8.4-4.6 2.2-5 5.2z" />
-				<path d="M12 17c-3.2.2-5.8-1.2-7.6-4c3.4-.6 6 .8 7.6 4z" />
-				<path d="M12 17c3.2.2 5.8-1.2 7.6-4c-3.4-.6-6 .8-7.6 4z" />
-				<path d="M7.5 21.5h9" />
+				{@render palmette()}
 			</g>
 		{:else if nom === 'coin'}
 			<!-- quart de rosace pour les angles des cadres importants -->
-			<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round">
+			<g class="da-latine" fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round">
 				<path d="M1 23V1h22" />
 				<path d="M4.5 16A11.5 11.5 0 0 1 16 4.5" />
 				<path d="M4.5 4.5l6.2 6.2M4.5 10c1.6-.4 3-.2 4.3.7M10 4.5c-.4 1.6-.2 3 .7 4.3" />
 				<circle cx="4.5" cy="4.5" r="1.4" />
+			</g>
+			<!-- grecque : une palmette naît de l'angle -->
+			<g class="da-grecque" fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M1 23V1h22" />
+				<g transform="translate(4 4) rotate(135)">
+					<path d="M0 0C3-5 3-11 0-15.500C-3-11-3-5 0 0Z" />
+					<path transform="rotate(34)" d="M0 0C2.400-3.800 2.400-8.200 0-11.500C-2.400-8.200-2.400-3.800 0 0Z" />
+					<path transform="rotate(-34)" d="M0 0C2.400-3.800 2.400-8.200 0-11.500C-2.400-8.200-2.400-3.800 0 0Z" />
+					<path transform="rotate(66)" d="M0 0C1.700-2.400 1.700-5.200 0-7.500C-1.700-5.200-1.700-2.400 0 0Z" />
+					<path transform="rotate(-66)" d="M0 0C1.700-2.400 1.700-5.200 0-7.500C-1.700-5.200-1.700-2.400 0 0Z" />
+				</g>
 			</g>
 		{:else if nom === 'medaillon'}
 			<g fill="none" stroke="currentColor">
@@ -174,11 +218,15 @@
 				<path d="M5.5 6.5l13 13M18.5 6.5l-13 13" />
 			</g>
 		{:else if nom === 'lis'}
-			<g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+			<g class="da-latine" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
 				<path d="M12 2.5c2.4 3 2.4 7 0 11.5c-2.4-4.5-2.4-8.500 0-11.5z" />
 				<path d="M10.600 13.500C8 12 5.500 9.500 3.500 9c-.6 3.200 1.400 6 5.500 6.500" />
 				<path d="M13.400 13.500C16 12 18.500 9.500 20.500 9c.6 3.200-1.400 6-5.500 6.500" />
 				<path d="M7.500 15.500h9M12 15.500V22M9.500 19h5" />
+			</g>
+			<!-- grecque : la palmette tient la place du lis -->
+			<g class="da-grecque" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+				{@render palmette()}
 			</g>
 		{:else if nom === 'brin'}
 			<!-- le brin qui se dessine dans la case cochée -->
@@ -212,7 +260,15 @@
 			</g>
 		{:else if nom === 'cherubin'}
 			<!-- chérubin du calendrier papier (docs/calendrier/source/cherub.tex), retranscrit trait pour trait -->
-			<g transform="scale(1,-1)" fill="none" stroke="currentColor" stroke-width="0.19" stroke-linecap="round" stroke-linejoin="round">
+			<g
+				class="da-latine"
+				transform="scale(1,-1)"
+				fill="none"
+				stroke="currentColor"
+				stroke-width="0.19"
+				stroke-linecap="round"
+				stroke-linejoin="round"
+			>
 				{#each [1, -1] as s (s)}
 					<g transform="scale({s},1)">
 						<path
@@ -230,6 +286,27 @@
 				<path d="M-1.6.6A.6.6 0 0 1-.472.6" />
 				<path d="M.5.6A.6.6 0 0 1 1.628.6" />
 				<path d="M-.5-1.3C-.2-1.65.2-1.65.5-1.3" />
+			</g>
+			<!-- grecque : une palmette entre deux rinceaux, dessinée pour l'app -->
+			<g
+				class="da-grecque"
+				transform="translate(0 -1.9)"
+				fill="none"
+				stroke="currentColor"
+				stroke-width="0.4"
+				stroke-linecap="round"
+				stroke-linejoin="round"
+			>
+				<path d="M0 5.300C2.100 2.600 2.100-2.200 0-5.600C-2.100-2.200-2.100 2.600 0 5.300Z" />
+				{#each [1, -1] as s (s)}
+					<g transform="scale({s},1)">
+						<path transform="rotate(40 0 5.300)" d="M0 5.300C1.800 3 1.800-.6 0-3.300C-1.800-.6-1.800 3 0 5.300Z" />
+						<path transform="rotate(76 0 5.300)" d="M0 5.300C1.400 3.700 1.400 1.200 0-.7C-1.400 1.200-1.400 3.700 0 5.300Z" />
+						<path d="M1.600 5.300H6.200C9 5.300 10.800 3.700 10.800 1.900C10.800.5 9.700-.3 8.700.1C7.900.4 7.800 1.500 8.600 1.800" />
+						<circle cx="12.300" cy="5.300" r=".45" />
+					</g>
+				{/each}
+				<path d="M-1.600 5.300h3.200" />
 			</g>
 		{/if}
 	</svg>
@@ -253,6 +330,23 @@
 	.bande {
 		display: block;
 		color: var(--hs-or);
+	}
+	/* grecque : un nombre entier de motifs, à partir du milieu ; la bande s'arrête après une fleur, des deux côtés */
+	.bande.da-grecque {
+		margin-inline: auto;
+	}
+	@supports (width: round(down, 100%, 1px)) {
+		.fleurs {
+			box-sizing: content-box;
+			width: calc(round(down, 100% - 12.5px, 44px) + 11px);
+			border-inline: 0.75px solid var(--grec-lisere);
+		}
+		.chaine {
+			width: calc(round(down, 100% - 9px, 48px) + 9px);
+		}
+		.grains {
+			width: calc(round(down, 100% - 7px, 28px) + 7px);
+		}
 	}
 	.fleurs .lisere {
 		fill: none;

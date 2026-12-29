@@ -9,12 +9,12 @@ sa propre construction : la page d'un évangéliaire byzantin (Constantinople, v
 | Élément | Latine (inchangée) | Grecque |
 | --- | --- | --- |
 | Fête du jour | arche en plein cintre, aplat de couleur | **tapis de fleurs** carré autour de l'œuvre ; titre à même la page |
-| Tête des pages | titre et fleuron | **pylè** : portique en Π, palmettes aux angles et aux pieds, lignes de base de cinabre |
+| Tête des pages | titre et fleuron | **pylè** : linteau court au-dessus du titre, palmettes aux angles et aux pieds, lignes de base de cinabre (28 déc. : voir « Reprise ») |
 | Moments de la liste | filets et icône de l'heure | bandeau de quatre-feuilles et de losanges ; l'icône de l'heure reste au centre |
 | Case | carré, un brin s'y dessine | **losange**, une fleur à quatre pétales s'y ouvre |
 | Onglet actif | niche en plein cintre | palmette sur une ligne de cinabre |
 | Œuvres, chapelet, cartes de communion | niches cintrées | miniatures carrées à double trait |
-| Titres | Cormorant Garamond | **Caudex** (romain seul ; ℣ et ℟, qu'elle n'a pas, restent dans la police du texte) |
+| Titres | Cormorant Garamond | **Caudex**, pour les capitales seules ; le bas de casse et l'italique en EB Garamond (28 déc. : voir « Reprise ») |
 
 Les œuvres : les fonds d'or d'abord (voir « Fonds d'or » plus bas). Les motifs sont redessinés d'après ce type d'ornement, non copiés d'une
 page précise.
@@ -35,11 +35,49 @@ est au cinabre, les autres à l'outremer (encre d'ivoire la nuit).
   `fleurs` et motif `petales` (Ornement), fleur de la case (Case).
 - Caudex : `app/static/polices/caudex-400-normal.woff2`, 18 ko, réduite aux signes latins ; licence OFL dans `OFL.txt`.
   Elle est chargée en grec seulement, et gardée hors ligne avec le reste de l'app.
-- À l'impression, ni tapis ni portique.
+- À l'impression, ni tapis ni linteau.
+
+## Reprise (28 décembre 2026)
+
+Constat de l'utilisateur : des textes qui débordent, des lettres bizarres, des ornements mal placés, des défauts de symétrie ou de
+centrage. Relevé fait sur 33 pages, jour et nuit, à 320, 390 et 1280 px (boîtes englobantes, `scrollWidth`, polices réellement employées,
+comparaison de chaque motif avec son reflet). Aucune page ne défilait de côté ; les défauts étaient dans le dessin même.
+
+| Constat mesuré | Cause | Correction |
+| --- | --- | --- |
+| « a » en alpha dans « Décembre », « Matin », « Mon compte »… | Caudex servait à tout titre, bas de casse compris | Caudex pour les **capitales seules** (`--grec-capitales`) : titres de page (déjà en capitales), nom du mois (mis en capitales), nom de l'app, lettrines. `--hs-titre` et `--hs-accent` valent la police du texte ; la plage de signes de la police s'arrête avant les minuscules |
+| Portique de 82 à 740 px de haut, qui enfermait l'image et sa légende ; titre serré, coupé en plein mot à 320 px | le Π était la bordure de l'en-tête entier | **linteau court** : 8 fleurs sur 2 (208 × 52 px), posé au-dessus du titre, toujours de la même taille ; le titre reprend la largeur de la colonne |
+| Tapis : fleurs ovales, couleurs qui ne se répondent pas d'un côté à l'autre (5,9 % de points différents du reflet, 14 % au pire) | maille de trois fleurs, qu'un nombre pair de répétitions ne peut pas rendre symétrique | **une fleur par maille** (bleu et vert), une autre aux quatre angles (rouge et bleu) ; largeur du tapis en nombre entier de fleurs |
+| Bandes de fleurs coupées à droite, décalées | motif posé depuis le bord gauche | bande **partie du milieu**, sur une fleur, close d'un trait après une fleur entière des deux côtés |
+| Bandeau des moments : la barre de droite répétait celle de gauche | même image des deux côtés | la barre de droite est le **reflet** de celle de gauche |
+| Laurier, perles, lis, quart de rosace, chérubins : motifs latins restés en grec (mois, accueil, culs-de-lampe) | pas de variante dans `Ornement.svelte` | pendants dessinés pour l'app : quatre-feuilles, perles et losanges, palmette, palmette d'angle, palmette entre deux rinceaux ; les deux chérubins de l'accueil ne sont pas montrés |
+| ❧ rendu par une police de l'appareil (vue Semaine) ; de même ✓ et ✦ | signes absents d'EB Garamond et de Manrope | livrés avec les croix (`notosanssymbols2-signes.woff2`, 1 ko) |
+| Cul-de-lampe décalé de 13 px (Somme, Écriture) | bloc centré, dessin aligné à gauche | dessin centré |
+| À 320 px : « Communion » sous sa vignette, « Indulgences », « Conditions », « Mes intentions » hors de leur cadre ; nom d'onglet qui pousse l'icône | cases trop étroites pour leur mot | les deux cartes se suivent quand elles ne tiennent plus côte à côte ; boutons de la carte resserrés ; icône tenue sur l'axe de l'onglet |
+
+Le linteau, comme le tapis, est redessiné d'après le type d'ornement des évangéliaires, non copié d'une page précise. La couleur du jour,
+la case, l'onglet et les miniatures ne changent pas. La direction latine ne reçoit rien : ses motifs sont les mêmes tracés qu'avant.
+
+Seconde lecture, le 29 déc., après la fusion de la solennité graduée (`SOLENNITE_2026-12-28.md`), mêmes pages et mêmes largeurs :
+
+| Constat mesuré | Correction |
+| --- | --- |
+| Linteau à 62, 70, 114 ou 138 px du haut selon la page ; étiquette et titre écartés de 40 px à Lecture, de 30 ailleurs | tous les en-têtes `.portique` ont la hauteur et les blancs de `.tete-page` |
+| Écriture et Somme : au premier et au dernier chapitre, la flèche absente décalait la référence de 22 px | la flèche absente garde sa place (deux directions) |
+| La devise de la roue sortait du filet de son médaillon et passait dessus | elle suit l'arc du médaillon, en dedans (deux directions) |
+| Bureau : la bande de couleur du jour s'arrêtait à la colonne, sous un bandeau qui va d'un bord à l'autre | elle va jusqu'aux deux bords, sans défilement |
+| Bureau : « 0 / 5 » et la note de Spirituel au fer à gauche entre un titre et une œuvre centrés | centrés (deux directions) |
+| Les vues du calendrier : Mois à 66 px, Semaine et Année à 50 (à 320 px, l'icône du profil touchait « Année ») | toutes à 66 px |
+| « Nord-/est », « 1420-/1430 » coupés dans une légende ; « Hortus / Sacrum » sur deux lignes à 320 px | trait d'union insécable à l'affichage (deux directions) ; nom de l'app un peu réduit sous 360 px |
+
+Au Triduum, un linteau sans œuvre perd lui aussi ses fleurs et ses palmettes. Restent : la carte de communion ouverte déborde de sa boîte
+de dialogue sans que rien se voie (rogné), au grec comme au latin ; les capitales V, W, K et X de Caudex ont un empattement recourbé, qui
+est le dessin même de la police choisie le 25 déc. (en changer serait un autre choix de titre).
 
 ## Trois défauts corrigés (28 déc. 2026, branche `claude/bugs-grec`)
 
-Relevés par l'étude du 28 déc. sur le téléphone ; le parti du 25 déc. n'est pas touché.
+Relevés par l'étude du 28 déc. sur le téléphone ; le parti du 25 déc. n'est pas touché. La « Reprise » ci-dessus, fusionnée après, remplace
+le portique par le linteau et garde ces corrections (mot jamais coupé, flèches de la semaine, italique du texte, 8 px d'air au moins).
 
 - **Titre coupé dans un mot.** Le titre du portique portait `overflow-wrap: anywhere`, qui coupe un mot dès que la ligne est à
   l'étroit : à 320 px, la semaine se lisait « DÉCEMB / RE ». C'est `break-word` désormais (un mot ne se coupe que s'il ne tient pas
@@ -51,8 +89,7 @@ Relevés par l'étude du 28 déc. sur le téléphone ; le parti du 25 déc. n'es
 - **Portique au ras du bord.** Les palmettes d'angle débordent le cadre de 19 px et arrivaient à 1 px du bord de l'écran. Le
   portique laisse 14 px à la page (`--grec-air`) : son décor tient à 8 px du bord, à 320 comme à 390 px.
 
-Restent à l'utilisateur (non tranchés ici) : le « a » en alpha de Caudex, la hauteur du portique autour d'une image, les motifs
-latins gardés en grec. Tests : `app/tests/e2e/dessin-grec.spec.ts`.
+Tests : `app/tests/e2e/dessin-grec.spec.ts`.
 
 ## Fonds d'or (26 déc. 2026)
 

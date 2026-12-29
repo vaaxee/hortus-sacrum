@@ -484,7 +484,7 @@
 	{/key}
 {/if}
 {#if jour}
-	<div class="bandeau" style="background: {teinte(jour)}"></div>
+	<div class="bandeau" style="--teinte: {teinte(jour)}"></div>
 	<main class="ecran entree livre" data-prete={jr ? date : undefined}>
 		<header class="jour page-gauche">
 			<p class="date pc chiffres-alignes">
@@ -789,6 +789,7 @@
 <style>
 	.bandeau {
 		height: 5px;
+		background: var(--teinte);
 		border-bottom: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
 	.ecran {
@@ -922,7 +923,7 @@
 	.cartes {
 		display: grid;
 		/* côte à côte ; l'une sous l'autre quand le texte est agrandi */
-		grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.2rem), 1fr));
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.4rem), 1fr));
 		gap: var(--hs-e3);
 		max-width: 26rem;
 		margin: var(--hs-e4) auto 0;
@@ -959,8 +960,13 @@
 		letter-spacing: 0.05em;
 		font-size: 1.0625rem;
 	}
-	@media (max-width: 359px) {
+	/* téléphone étroit : « Communion » tient à côté de sa vignette ; plus étroit encore, les deux cartes se suivent */
+	@media (max-width: 389px) {
+		.vers-carte {
+			gap: var(--hs-e2);
+		}
 		.vers-carte span {
+			font-size: 1rem;
 			letter-spacing: 0.03em;
 		}
 	}
