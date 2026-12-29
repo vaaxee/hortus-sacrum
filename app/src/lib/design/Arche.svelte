@@ -184,10 +184,16 @@
 		.interieur,
 		.interieur.orne,
 		.interieur:has(:global(.illustration.pleine)) {
-			padding-top: 6.5rem;
+			padding-top: 7.5rem;
+			container-type: inline-size;
+			grid-template-columns: minmax(0, 1fr);
 		}
 		.arche.en-fete {
 			width: min(100%, 26rem);
+		}
+		/* avec ou sans habit, le plus long mot (« Transfiguration ») garde sa marge sous l'arc */
+		.interieur :global(h1) {
+			font-size: min(var(--hs-t4), 8cqi) !important;
 		}
 	}
 </style>

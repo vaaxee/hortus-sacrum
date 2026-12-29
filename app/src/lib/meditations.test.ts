@@ -146,12 +146,27 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 			if (!jour(`${a}-${d}`)) throw new Error(`${a}-${d}`);
 			expect(de(jour(`${a}-${d}`)), a).toEqual(['CXI']);
 		}
-		for (const d of ['2026-11-08', '2026-11-15', '2027-10-31', '2027-11-07', '2027-11-14', '2028-11-19']) expect(de(jour(d)), d).toEqual([]);
+		for (const d of ['2026-11-08', '2026-11-15', '2027-10-31', '2027-11-07', '2027-11-14', '2028-11-19'])
+			expect(de(jour(d)), d).toEqual([]);
 	});
 	it('la Pentecôte n’a que la sienne ; Fête-Dieu, octave et Sacré-Cœur à leur jour', () => {
 		expect(de(jour('2027-05-16'))).toEqual(['LXIX']);
-		expect(['24', '27', '28', '29', '30', '31'].map((d) => de(jour(`2027-05-${d}`)).join())).toEqual(['', 'LXXX', 'LXXXI', 'LXXXII', 'LXXXIII', 'LXXXIV']);
-		expect(['01', '02', '03', '04', '05', '06'].map((d) => de(jour(`2027-06-${d}`)).join())).toEqual(['LXXXV', 'LXXXVI', 'LXXXVII', 'LXXXVIII', 'LXXXIX', 'XC']);
+		expect(['24', '27', '28', '29', '30', '31'].map((d) => de(jour(`2027-05-${d}`)).join())).toEqual([
+			'',
+			'LXXX',
+			'LXXXI',
+			'LXXXII',
+			'LXXXIII',
+			'LXXXIV'
+		]);
+		expect(['01', '02', '03', '04', '05', '06'].map((d) => de(jour(`2027-06-${d}`)).join())).toEqual([
+			'LXXXV',
+			'LXXXVI',
+			'LXXXVII',
+			'LXXXVIII',
+			'LXXXIX',
+			'XC'
+		]);
 	});
 	it('une date fixe ne cache pas l’office du temps ; une fête qui l’emporte passe devant', () => {
 		expect(de(jour('2026-07-19'))).toEqual(['XCV', 'CXIX']);
@@ -160,7 +175,8 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 	});
 	it('les entrées sans jour imprimé (L:) ne sortent jamais ; toute autre clé sort', () => {
 		const sorties = new Set(jours.flatMap(de));
-		for (const e of ch.entrees.filter((x) => !x.cle!.startsWith('S:'))) expect(sorties.has(e.numero), `${e.cle} ${e.numero}`).toBe(!e.cle!.startsWith('L:'));
+		for (const e of ch.entrees.filter((x) => !x.cle!.startsWith('S:')))
+			expect(sorties.has(e.numero), `${e.cle} ${e.numero}`).toBe(!e.cle!.startsWith('L:'));
 	});
 	it('les clés sont uniques parmi L: et S:, et les rangs (corrections de l’utilisateur) inchangés', () => {
 		const libres = ch.entrees.map((e) => e.cle!).filter((c) => /^[LS]:/.test(c));

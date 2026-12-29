@@ -205,6 +205,13 @@ mot dans la Vulgate livrée : `engine/recueils/relecture/fillion/aligner.py` (ch
 déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer le script. Mesure et liste :
 `docs/audits/PSAUMES_EN_REGARD_2026-12-29.md`.
 
+## Impression : les encres du jour, le nom à l'aise sous l'arc (29 déc., branche `claude/impression-grandes-fetes`)
+
+Les jetons de nuit (`tokens.css`, `habits.css`, `couronnes.css`, `grecque.css`) ne valent plus que pour l'écran (`@media screen`), comme
+la direction française l'écrivait déjà : **le papier prend toujours le jour**, dans les trois directions. Toute nouvelle règle de nuit
+s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
+l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
+
 ## Martyrologe latin de 1954 (29 déc., branche `claude/martyrologe-latin-1954`)
 
 `martyrology()` (`engine/hebdo/do.py`) suit les conditions « (rubrica …) » de Divinum Officium : 169 éloges latins rendus à l'état de
