@@ -1,35 +1,42 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
+	import type { Solennite } from '../calendrier.ts';
 	import Ornement from './Ornement.svelte';
 
 	/**
 	 * Cadre en arc plein cintre (arc roman) pour la fête du jour et les ouvertures de mois.
-	 * « solennel » : double filet d'or et pièces d'angle, pour les grandes fêtes.
+	 * « solennite » (calendrier.ts) règle l'ornement, par degrés, pour que le rang se voie :
+	 * nue (Triduum sacré) : le filet seul ; ordinaire : la fleur de lys à la clé et les croix pattées ; 2e classe : le
+	 * second filet et le nom à la couleur d'accent ; 1re classe : en plus, les pièces d'angle et le rameau de laurier.
 	 * « tympan » : une image en tête, qui emplit le haut de l'arche (Illustration « pleine ») ou garde sa niche, sous la clé.
 	 * « couleur » : la couleur liturgique du jour ; sans elle, celle de la direction (rubis, outremer).
 	 * En grec, le même contenu devient une page d'évangéliaire : tapis de fleurs autour de l'image, titre à même la page
 	 * (grecque.css, classe « pyle »).
 	 */
 	let {
-		solennel = false,
+		solennite = 'ordinaire',
 		couleur,
 		tympan,
 		children
-	}: { solennel?: boolean; couleur?: string; tympan?: Snippet; children: Snippet } = $props();
+	}: { solennite?: Solennite; couleur?: string; tympan?: Snippet; children: Snippet } = $props();
 </script>
 
-<div class="arche pyle" class:solennel={solennel || couleur === 'blanc'} data-couleur={couleur}>
+<div class="arche pyle" data-solennite={solennite} data-couleur={couleur}>
 	<div class="interieur" class:orne={tympan}>
 		{@render tympan?.()}
 		{@render children()}
-		<!-- rameau de laurier sous le nom -->
-		<span class="rameau da-latine" aria-hidden="true"><Ornement nom="laurier" /></span>
+		{#if solennite === 'premiere'}
+			<!-- rameau de laurier sous le nom -->
+			<span class="rameau da-latine" aria-hidden="true"><Ornement nom="laurier" /></span>
+		{/if}
 	</div>
-	<!-- latine : fleur de lys à la clé de l'arche, croix pattées aux angles -->
-	<span class="cle da-latine"><Ornement nom="lis" taille={22} /></span>
-	<span class="pattee g da-latine"><Ornement nom="croix-pattee" taille={14} /></span>
-	<span class="pattee d da-latine"><Ornement nom="croix-pattee" taille={14} /></span>
-	{#if solennel || couleur === 'blanc'}
+	{#if solennite !== 'nue'}
+		<!-- latine : fleur de lys à la clé de l'arche, croix pattées aux angles -->
+		<span class="cle da-latine"><Ornement nom="lis" taille={22} /></span>
+		<span class="pattee g da-latine"><Ornement nom="croix-pattee" taille={14} /></span>
+		<span class="pattee d da-latine"><Ornement nom="croix-pattee" taille={14} /></span>
+	{/if}
+	{#if solennite === 'premiere'}
 		<span class="coin bg da-latine"><Ornement nom="coin" taille={18} /></span>
 		<span class="coin bd da-latine"><Ornement nom="coin" taille={18} /></span>
 	{/if}
@@ -50,7 +57,7 @@
 		--hs-rubrique: var(--hs-arche-accent);
 		padding: 0 var(--hs-e5) var(--hs-e6);
 	}
-	/* second filet, fin, à 3 px à l'intérieur */
+	/* second filet, fin, à 3 px à l'intérieur : fêtes de 2e et de 1re classe */
 	.arche::before {
 		content: '';
 		position: absolute;
@@ -59,7 +66,7 @@
 		border: 0.5px solid var(--hs-arche-filet);
 		border-radius: 1000px 1000px 0 0;
 	}
-	.arche:not(.solennel)::before {
+	.arche:not([data-solennite='deuxieme'], [data-solennite='premiere'])::before {
 		display: none;
 	}
 	.interieur {
@@ -80,7 +87,7 @@
 		width: calc(100% + 2 * var(--hs-e5));
 		margin-inline: calc(-1 * var(--hs-e5));
 	}
-	.arche:has(:global(.illustration.pleine)) :is(.cle, .rameau) {
+	.arche:has(:global(.illustration.pleine)) .cle {
 		display: none;
 	}
 	.arche:has(:global(.illustration.pleine)) {
@@ -112,7 +119,8 @@
 	.pattee.d {
 		right: 12px;
 	}
-	.solennel .pattee {
+	/* avec les pièces d'angle, les croix montent */
+	[data-solennite='premiere'] .pattee {
 		bottom: 34px;
 	}
 	.rameau {

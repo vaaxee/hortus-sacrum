@@ -393,15 +393,22 @@
 	color: var(--hs-rubrique);
 }
 
-/* pastille liturgique */
+/* pastille liturgique : cernée d'encre, comme au calendrier papier (cernée d'or, la blanche le jour et la noire la nuit se
+   perdaient dans la page). La couleur est toujours écrite à côté. */
 .hs .pastille {
 	display: inline-block;
 	width: 11px;
 	height: 11px;
 	border-radius: 50%;
 	background: var(--pastille, var(--hs-lit-blanc));
-	border: var(--hs-cheveu) solid var(--hs-or);
+	border: var(--hs-trait) solid var(--hs-encre-douce);
 	vertical-align: 0.02em;
+}
+
+/* ✦ : le seul signe des dates personnelles, le même partout (✠ reste aux saints et aux prières) */
+.hs .signe-perso {
+	color: var(--hs-or-texte);
+	font-style: normal;
 }
 
 /* dépliants : ouverture douce, comme un livre */

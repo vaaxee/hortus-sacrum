@@ -3,7 +3,7 @@
  * temps liturgiques, dévotions de chaque mois, dévotions personnelles à jours comptés (en séries, rangées sur des
  * couloirs pour voir ce qui se suit et ce qui se superpose) et dates du profil spirituel.
  */
-import type { Jour } from './calendrier.ts';
+import { classe, type Jour } from './calendrier.ts';
 import { occurrences, versIso } from './pratiques.ts';
 import type { FetePerso, Pratique } from './types.ts';
 
@@ -171,13 +171,13 @@ export function fetesParRang(jours: Jour[]): { premiere: GrandeFete[]; deuxieme:
 	const deuxieme: GrandeFete[] = [];
 	for (const j of jours) {
 		const octave = !j.est_fete_sanctorale && /^Pasc([07])-[1-6]$/.exec(j.tempora ?? '');
-		if (j.rang === '1re cl.' && octave) {
+		if (classe(j.rang) === 1 && octave) {
 			const titre = octave[1] === '0' ? 'Octave de Pâques' : 'Octave de la Pentecôte';
 			const der = premiere[premiere.length - 1];
 			if (der?.titre === titre) der.fin = j.date;
 			else premiere.push({ debut: j.date, fin: j.date, titre });
-		} else if (j.rang === '1re cl.' || j.rang === 'dim. 1re cl.') premiere.push({ debut: j.date, fin: j.date, titre: j.office });
-		else if (j.rang === '2e cl.' && !j.office.startsWith('Dans l’octave')) deuxieme.push({ debut: j.date, fin: j.date, titre: j.office });
+		} else if (classe(j.rang, true) === 1) premiere.push({ debut: j.date, fin: j.date, titre: j.office });
+		else if (classe(j.rang) === 2 && !j.office.startsWith('Dans l’octave')) deuxieme.push({ debut: j.date, fin: j.date, titre: j.office });
 	}
 	return { premiere, deuxieme };
 }

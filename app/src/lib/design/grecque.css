@@ -1,13 +1,17 @@
 /*
  * HORTUS SACRUM — le dessin propre de la direction grecque : la page d'un évangéliaire byzantin (parti C, « la pylè »,
- * choisi le 25 déc. 2026 ; modèles et motifs : docs/conception/DESSIN_GREC_2026-12-25.md).
+ * choisi le 25 déc. 2026 ; repris le 28 déc. : docs/conception/DESSIN_GREC_2026-12-25.md).
  * Tout est porté par :root[data-da='grecque'] : la direction latine n'en reçoit rien. Les couleurs restent dans tokens.css.
  * Les motifs (grec/*.svg) sont deux fois dessinés : « clair » (pétales francs, sur fond clair), « foncé » (pétales pâles).
+ * Symétrie : chaque motif est le même vu dans un miroir (une seule fleur par maille du tapis, bandes parties du milieu).
  */
 :root[data-da='grecque'] {
-	/* Caudex pour les titres ; son italique est celle de Cormorant (polices.css) */
-	--hs-titre: 'Titre grec', 'EB Garamond', 'Croix', serif;
-	--hs-accent: var(--hs-titre);
+	/* Caudex ne sert qu'aux capitales : titres en capitales et lettrines. Tout titre en bas de casse ou en italique est dans la
+	   police du texte, comme le reste de la page (le « a » de Caudex, en forme d'alpha, ne paraît plus nulle part). */
+	--grec-capitales: 'Titre grec', 'EB Garamond', 'Croix', serif;
+	--hs-titre: var(--hs-lecture);
+	--hs-accent: var(--hs-lecture);
+	--hs-lettrine: var(--grec-capitales);
 	--hs-chasse-capitales: 0.02em;
 	--grec-titre: var(--hs-outremer);
 	--grec-lisere: var(--hs-outremer);
@@ -15,6 +19,7 @@
 	--grec-bandeau: url('./grec/bandeau-clair.svg');
 	--grec-palmette: url('./grec/palmette-clair.svg');
 	--grec-angle: url('./grec/palmette-angle-clair.svg');
+	--grec-angle-droit: url('./grec/palmette-angle-droit-clair.svg');
 	/* pétales des bandes dessinées en ligne (Ornement.svelte) */
 	--grec-bleu: #1a1a8f;
 	--grec-vert: #3f6a52;
@@ -27,6 +32,7 @@
 	--grec-bandeau: url('./grec/bandeau-fonce.svg');
 	--grec-palmette: url('./grec/palmette-fonce.svg');
 	--grec-angle: url('./grec/palmette-angle-fonce.svg');
+	--grec-angle-droit: url('./grec/palmette-angle-droit-fonce.svg');
 	--grec-bleu: #9db6f5;
 	--grec-vert: #9cc7a4;
 	--grec-rouge: #ee8f8a;
@@ -39,14 +45,16 @@
 		--grec-bandeau: url('./grec/bandeau-fonce.svg');
 		--grec-palmette: url('./grec/palmette-fonce.svg');
 		--grec-angle: url('./grec/palmette-angle-fonce.svg');
+		--grec-angle-droit: url('./grec/palmette-angle-droit-fonce.svg');
 		--grec-bleu: #9db6f5;
 		--grec-vert: #9cc7a4;
 		--grec-rouge: #ee8f8a;
 	}
 }
 
-/* ---- titres : majuscule de Caudex, à l'encre d'outremer ; les titres de section, droits ---- */
+/* ---- titres : capitales de Caudex, à l'encre d'outremer ; les titres de section, droits, dans la police du texte ---- */
 :root[data-da='grecque'] .hs :is(h1, .h1) {
+	font-family: var(--grec-capitales);
 	font-weight: 400;
 	color: var(--grec-titre);
 	line-height: 1.15;
@@ -112,6 +120,26 @@
 	width: calc(100% - 20px);
 	margin-inline: auto;
 }
+/* un nombre entier de fleurs en largeur (la fleur fait 30 px) : aucune n'est étirée */
+@supports (width: round(down, 100%, 1px)) {
+	:root[data-da='grecque'] .pyle .illustration.pleine {
+		width: round(down, 100% - 20px, 30px);
+	}
+}
+/* sous l'arche du jour, la légende n'est pas tenue à la largeur de la miniature : elle prend celle de la colonne */
+:root[data-da='grecque'] .arche.pyle {
+	container-type: inline-size;
+}
+/* la colonne de la figure reste celle de la miniature : la légende en dépasse, autant de chaque côté */
+:root[data-da='grecque'] .arche.pyle .illustration {
+	grid-template-columns: 100%;
+}
+:root[data-da='grecque'] .arche.pyle .illustration figcaption {
+	justify-self: center;
+	width: max-content;
+	max-width: min(100cqw, 24rem);
+	padding-inline: 0;
+}
 :root[data-da='grecque'] .pyle .niche {
 	position: relative;
 	box-sizing: content-box;
@@ -152,6 +180,24 @@
 :root[data-da='grecque'] .pyle h1.fete {
 	color: var(--hs-rubrique);
 }
+/* ---- la solennité du jour (calendrier.ts, `data-solennite`) : le rang se voit aussi en grec ----
+   Fêtes de 2e et de 1re classe : le nom en rouge (h1.fete). 1re classe : la ligne de base est doublée.
+   Triduum sacré : le tapis de fleurs et les palmettes sont ôtés ; il reste le bandeau nu, à la couleur du jour. */
+:root[data-da='grecque'] .pyle[data-solennite='premiere'] .niche::before {
+	border-bottom: 4.5px double var(--hs-rubrique);
+}
+/* `border-image-source`, et non le raccourci `border-image: none` : la minification du build le vide et la règle tombe */
+:root[data-da='grecque'] .pyle[data-solennite='nue'] .niche,
+:root[data-da='grecque'] .pyle[data-solennite='nue']:not(:has(.illustration))::before {
+	border-image-source: none;
+}
+:root[data-da='grecque'] .pyle[data-solennite='nue'] .niche::before {
+	background: none;
+}
+:root[data-da='grecque'] .pyle[data-solennite='nue'] .niche::after,
+:root[data-da='grecque'] .pyle[data-solennite='nue']:not(:has(.illustration))::after {
+	content: none;
+}
 /* la couleur du jour, redite en un losange devant son nom */
 :root[data-da='grecque'] .pyle[data-couleur] .rang::before {
 	content: '';
@@ -166,65 +212,85 @@
 	outline-offset: 1px;
 }
 
-/* ---- la pylè : le portique en Π, en tête des pages (et du jour quand l'œuvre manque) ---- */
+/* ---- la pylè : un linteau court en tête des pages (et du jour quand l'œuvre manque), au-dessus du titre ----
+   Huit fleurs de large, deux de haut : la taille ne dépend ni du titre ni de l'image, aucune fleur n'est déformée, et le titre
+   garde toute la largeur de la colonne. L'image vient dessous, dans son propre cadre. */
 :root[data-da='grecque'] .hs :is(.tete-page, .portique),
 :root[data-da='grecque'] .pyle:not(:has(.illustration)) {
 	--grec-bord: 26px;
+	--grec-linteau: calc(8 * var(--grec-bord));
 	position: relative;
-	max-width: 34rem;
-	margin-inline: auto;
-	border: solid transparent;
-	border-width: var(--grec-bord) var(--grec-bord) 0;
-	border-image: var(--grec-motif, var(--grec-tapis)) 32 / var(--grec-bord) var(--grec-bord) 0 round;
-	background:
-		linear-gradient(var(--hs-fond), var(--hs-fond)) padding-box,
-		var(--grec-fond, var(--hs-surface-douce)) border-box;
-	padding: var(--hs-e4) var(--hs-e2) var(--hs-e3);
+	/* palmettes d'angle (20 px), linteau et ses deux pieds (deux fleurs), puis un blanc */
+	padding-top: calc(20px + 2 * var(--grec-bord) + var(--hs-e4));
 }
 :root[data-da='grecque'] .hs :is(.tete-page, .portique) {
-	margin-top: var(--hs-e5);
 	gap: var(--hs-e2);
 }
+/* les en-têtes de Lecture, du saint, de la méditation et d'une prière : à la même hauteur et aux mêmes blancs que les autres */
+:root[data-da='grecque'] .hs .portique {
+	display: grid;
+	justify-items: center;
+	margin-top: var(--hs-e2);
+}
+:root[data-da='grecque'] .hs .portique > p {
+	margin: 0;
+}
 :root[data-da='grecque'] .pyle:not(:has(.illustration)) {
-	margin-block: 20px;
-	max-width: calc(26rem - 20px);
+	margin-block: var(--hs-e3);
+}
+:root[data-da='grecque'] .pyle:not(:has(.illustration)) .interieur {
+	padding-top: 0;
 }
 :root[data-da='grecque'] .hs :is(.tete-page, .portique)::before,
 :root[data-da='grecque'] .pyle:not(:has(.illustration))::before {
 	content: '';
 	display: block;
 	position: absolute;
-	inset: calc(-1 * var(--grec-bord) - 19px) calc(-1 * var(--grec-bord) - 19px) 0;
-	border: 0;
+	inset: 20px auto auto 50%;
+	box-sizing: border-box;
+	width: var(--grec-linteau);
+	height: calc(2 * var(--grec-bord));
+	translate: -50% 0;
+	border: solid transparent;
+	border-width: var(--grec-bord) var(--grec-bord) 0;
 	border-radius: 0;
-	pointer-events: none;
-	/* les deux pieds, et leur ligne de base, qui s'arrête à l'entrée */
+	border-image: var(--grec-motif, var(--grec-tapis)) 32 / var(--grec-bord) var(--grec-bord) 0 round;
 	background:
-		linear-gradient(var(--hs-rubrique), var(--hs-rubrique)) 0 100% / 49px 1.5px no-repeat,
-		linear-gradient(var(--hs-rubrique), var(--hs-rubrique)) 100% 100% / 49px 1.5px no-repeat,
-		var(--grec-angle) 0 0 / 20px 20px no-repeat,
-		var(--grec-palmette) 0 100% / 20px 22px no-repeat,
-		var(--grec-palmette) 100% 100% / 20px 22px no-repeat;
+		linear-gradient(var(--hs-fond), var(--hs-fond)) padding-box,
+		var(--grec-fond, var(--hs-surface-douce)) border-box;
+	pointer-events: none;
 }
+/* aux angles du linteau, des palmettes ; au pied, deux autres sur leur ligne de base de cinabre */
 :root[data-da='grecque'] .hs :is(.tete-page, .portique)::after,
 :root[data-da='grecque'] .pyle:not(:has(.illustration))::after {
 	content: '';
 	position: absolute;
-	top: calc(-1 * var(--grec-bord) - 19px);
-	right: calc(-1 * var(--grec-bord) - 19px);
-	width: 20px;
-	height: 20px;
+	inset: 1px auto auto 50%;
+	width: calc(var(--grec-linteau) + 38px);
+	height: calc(2 * var(--grec-bord) + 19px);
+	translate: -50% 0;
 	pointer-events: none;
-	background: var(--grec-angle) 0 0 / 20px 20px no-repeat;
-	transform: scaleX(-1);
+	background:
+		linear-gradient(var(--hs-rubrique), var(--hs-rubrique)) 0 100% / 49px 1.5px no-repeat,
+		linear-gradient(var(--hs-rubrique), var(--hs-rubrique)) 100% 100% / 49px 1.5px no-repeat,
+		var(--grec-angle) 0 0 / 20px 20px no-repeat,
+		var(--grec-angle-droit) 100% 0 / 20px 20px no-repeat,
+		var(--grec-palmette) 0 100% / 20px 22px no-repeat,
+		var(--grec-palmette) 100% 100% / 20px 22px no-repeat;
 }
-/* le portique tient lieu de fleuron */
+/* le linteau tient lieu de fleuron */
 :root[data-da='grecque'] .hs :is(.tete-page, .portique) .trait-fleuron {
 	display: none;
 }
 :root[data-da='grecque'] .hs :is(.tete-page, .portique) h1 {
-	font-size: clamp(min(1.375rem, 22px), 6.2vw, var(--hs-t3));
-	overflow-wrap: anywhere;
+	font-size: clamp(min(1.375rem, 22px), 6.6vw, var(--hs-t3));
+	/* un mot ne se coupe que s'il ne tient pas seul sur la ligne */
+	overflow-wrap: break-word;
+}
+
+/* les trois vues du calendrier commencent à la même hauteur, sous l'icône du profil (Mois a déjà ce blanc) */
+:root[data-da='grecque'] .hs main:has(> .tete-page) > .vues {
+	margin-top: var(--hs-e4);
 }
 
 /* ---- les autres œuvres : une miniature à double trait, sans cintre ---- */
@@ -275,10 +341,17 @@
 	background: var(--grec-bandeau) 0 50% / auto 14px round no-repeat;
 	background-repeat: round no-repeat;
 }
+/* la barre de droite est le reflet de celle de gauche : l'heure est l'axe du bandeau */
+:root[data-da='grecque'] .hs .filet-moment span:last-child {
+	scale: -1 1;
+}
 /* le moment achevé : l'or court sous le bandeau, à partir de l'heure */
 :root[data-da='grecque'] .hs .acheve .filet-moment span::after {
 	inset: auto 0 -5px;
 	height: 2px;
+}
+:root[data-da='grecque'] .hs .acheve .filet-moment span:last-child::after {
+	transform-origin: right;
 }
 
 /* ---- la case : un losange ; cochée, une fleur à quatre pétales s'y ouvre ---- */
@@ -321,15 +394,48 @@
 	background: var(--hs-surface-douce) border-box;
 }
 :root[data-da='grecque'] .accueil .nom {
+	font-family: var(--grec-capitales);
 	letter-spacing: 0.1em;
 }
+/* téléphone étroit : le nom de l'app tient sur une ligne */
+@media (max-width: 359px) {
+	:root[data-da='grecque'] .accueil .nom {
+		font-size: 1.625rem;
+		letter-spacing: 0.06em;
+	}
+}
+/* les deux chérubins de l'arche latine n'ont pas leur place de part et d'autre du tapis */
+:root[data-da='grecque'] .accueil .cherub {
+	display: none;
+}
 
-/* ---- l'impression : ni tapis ni portique, un simple filet sous le titre ---- */
+/* ---- première ouverture : le titre de chaque pas est en bas de casse, donc dans la police du texte ---- */
+:root[data-da='grecque'] .hs .ouverture h1 {
+	font-family: var(--hs-lecture);
+}
+:root[data-da='grecque'] .ouverture .nom {
+	font-family: var(--grec-capitales);
+}
+
+/* ---- bandes à fond perdu (haut de l'écran, frises de l'accueil) : toute la largeur, sans bout fermé ---- */
+:root[data-da='grecque'] :is(.bandeau-haut, .frise) .bande {
+	width: 100%;
+	border-inline: 0;
+}
+
+/* la couleur du jour, sous le bandeau de fleurs, va comme lui d'un bord à l'autre de l'écran (au bureau, elle s'arrêtait à la
+   colonne) ; une image de bordure peut déborder sans rien ajouter au défilement */
+:root[data-da='grecque'] .hs .bandeau {
+	border-image-source: linear-gradient(var(--teinte) calc(100% - 0.75px), var(--hs-or-trait) 0);
+	border-image-slice: 0 fill;
+	border-image-width: 0;
+	border-image-outset: 0 100vw;
+}
+
+/* ---- l'impression : ni tapis ni linteau ---- */
 @media print {
 	:root[data-da='grecque'] .hs :is(.tete-page, .portique) {
-		border: 0;
-		border-image: none;
-		background: none;
+		padding-top: 0;
 	}
 	:root[data-da='grecque'] .hs :is(.tete-page, .portique)::before,
 	:root[data-da='grecque'] .hs :is(.tete-page, .portique)::after {

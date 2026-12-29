@@ -22,6 +22,15 @@ export interface Jour {
 	fichier_divinum_officium?: string | null;
 	/** Fêtes célébrées dans l'année liturgique de ce jour (ajouté à la lecture : `avecFetes`). */
 	fetes?: FetesCelebrees;
+	/** Le dimanche empêché dont on fait l'office ce jour-là (ajouté à la lecture : `avecReports`). */
+	report?: Report;
+}
+
+/** Un dimanche pris par une fête : sa date, la fête et son rang, tels que le calendrier les donne. */
+export interface Report {
+	dimanche: string;
+	fete: string;
+	rang: string;
 }
 
 /** Clé d'office du sanctoral (« Sancti/03-25 ») → dates où l'année la célèbre (« AAAA-MM-JJ »), translation comprise. */
@@ -40,6 +49,21 @@ export function avecFetes(annee: Jour[]): Jour[] {
 	return annee.map((j) => ({ ...j, fetes }));
 }
 
+const estDimanche = (date: string) => new Date(date + 'T12:00:00').getDay() === 0;
+
+/**
+ * Dimanche dans l'octave de Noël empêché par une fête du 25 au 28 décembre : son office est dit le 30. Le moteur a déjà fait
+ * la translation (table `Transfer` de Divinum Officium) ; ici, on retrouve seulement le dimanche et la fête qui l'a pris,
+ * pour le dire à l'écran. Les dimanches anticipés au samedi le disent déjà dans leur titre.
+ */
+export function avecReports(annee: Jour[]): Jour[] {
+	return annee.map((j) => {
+		if (j.fichier_divinum_officium !== 'Tempora/Nat1-0' || estDimanche(j.date)) return j;
+		const d = annee.findLast((x) => x.date < j.date && estDimanche(x.date));
+		return d ? { ...j, report: { dimanche: d.date, fete: d.office, rang: d.rang } } : j;
+	});
+}
+
 const cache = new Map<number, Promise<Jour[] | null>>();
 
 function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
@@ -47,7 +71,7 @@ function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
 		cache.set(
 			a,
 			fetchFn(`/data/calendar/${a}-${a + 1}.json`)
-				.then((r) => (r.ok ? (r.json() as Promise<Jour[]>).then(avecFetes) : null))
+				.then((r) => (r.ok ? (r.json() as Promise<Jour[]>).then((l) => avecReports(avecFetes(l))) : null))
 				.catch(() => null)
 		);
 	}
@@ -104,9 +128,66 @@ export async function moisDu(an: number, mois: number, fetchFn: typeof fetch = f
 	return out;
 }
 
+/**
+ * Classe d'une fête d'après son rang : 1 (« 1re cl. »), 2 (« 2e cl. »), sinon 0. Un dimanche « de 1re » ou « de 2e classe »
+ * l'est pour la préséance, non comme fête : il ne compte qu'avec `dimanches`. Les vigiles ne comptent jamais.
+ */
+export function classe(rang: string, dimanches = false): 0 | 1 | 2 {
+	const r = dimanches ? rang.replace(/^dim\. /, '') : rang;
+	return r === '1re cl.' ? 1 : r === '2e cl.' ? 2 : 0;
+}
+
+/**
+ * Solennité du jour, pour l'habillage : la seule mesure de ce que l'écran orne. Propriété calendaire (CLAUDE.md § 7),
+ * lue dans le rang, la couleur et le code du temporal que le moteur a déjà calculés ; rien n'est décidé ici.
+ * - « nue » : le Triduum sacré (jeudi, vendredi et samedi saints), de 1re classe mais sans ornement ;
+ * - « premiere », « deuxieme » : fêtes de 1re et de 2e classe ;
+ * - « ordinaire » : tout le reste, dont les jours de pénitence et de deuil (violet, noir), quel que soit leur rang, les
+ *   dimanches et les vigiles.
+ */
+export type Solennite = 'nue' | 'ordinaire' | 'deuxieme' | 'premiere';
+const TRIDUUM = ['Quad6-4', 'Quad6-5', 'Quad6-6'];
+export function solennite(j: Pick<Jour, 'rang' | 'couleur' | 'tempora'>): Solennite {
+	if (j.tempora && TRIDUUM.includes(j.tempora)) return 'nue';
+	if (j.couleur === 'violet' || j.couleur === 'noir') return 'ordinaire';
+	return (['ordinaire', 'premiere', 'deuxieme'] as const)[classe(j.rang)];
+}
+
+/** Une observance du mois : son libellé, tel que le calendrier le donne, et les jours qui la portent. */
+export interface Observance {
+	/** Code du calendrier (JA, J, A), suivi d'un rang quand un même code a plusieurs libellés dans le mois. */
+	id: string;
+	code: string;
+	libelle: string;
+	dates: string[];
+}
+
+const ORDRE_OBSERVANCES = ['JA', 'J', 'A'];
+
+/**
+ * Jeûnes et abstinences d'un mois, groupés par libellé du calendrier : rien n'est déduit du jour de la semaine (un
+ * vendredi sans abstinence, comme Noël, n'y est pas ; une abstinence hors vendredi y est). Le jeûne avec abstinence
+ * d'abord, puis le jeûne, puis l'abstinence ; un libellé nuancé garde sa ligne.
+ */
+export function observances(jours: Pick<Jour, 'date' | 'jeune_abstinence'>[]): Observance[] {
+	const groupes = new Map<string, Observance>();
+	for (const j of jours) {
+		const o = j.jeune_abstinence;
+		if (!o) continue;
+		const groupe = groupes.get(o.libelle);
+		if (groupe) groupe.dates.push(j.date);
+		else {
+			const rang = [...groupes.values()].filter((g) => g.code === o.code).length;
+			groupes.set(o.libelle, { id: rang ? `${o.code}-${rang + 1}` : o.code, code: o.code, libelle: o.libelle, dates: [j.date] });
+		}
+	}
+	const place = (c: string) => ORDRE_OBSERVANCES.indexOf(c) + 1 || ORDRE_OBSERVANCES.length + 1;
+	return [...groupes.values()].sort((a, b) => place(a.code) - place(b.code));
+}
+
 /** Couleur liturgique → variable CSS de la pastille et du bandeau. Or pour les fêtes de 1re classe en blanc. */
-export function teinte(j: Pick<Jour, 'couleur' | 'rang'>): string {
-	if (j.couleur === 'blanc' && j.rang === '1re cl.') return 'var(--hs-lit-or)';
+export function teinte(j: Pick<Jour, 'couleur' | 'rang' | 'tempora'>): string {
+	if (j.couleur === 'blanc' && solennite(j) === 'premiere') return 'var(--hs-lit-or)';
 	return `var(--hs-lit-${j.couleur})`;
 }
 
@@ -128,6 +209,34 @@ export const RANG: Record<string, string> = {
 	'dim. 1re cl.': 'dimanche de 1re classe',
 	'dim. 2e cl.': 'dimanche de 2e classe'
 };
+
+/**
+ * Rang abrégé à montrer. L'office d'un dimanche dit un autre jour (reporté au 30 décembre, anticipé au samedi) garde son
+ * rite, semi-double (« Officium Dominicæ fit Semiduplex », Rubriques générales du Bréviaire, tit. IV, n. 8) : hors d'un
+ * dimanche, « dimanche » se lirait comme le jour de la semaine. `Jour.rang` ne change pas.
+ */
+export function rangAffiche(j: Pick<Jour, 'date' | 'rang'>): string {
+	return j.rang === 'dim.' && !estDimanche(j.date) ? 'semi-dbl' : j.rang;
+}
+
+/** Le même rang, en clair. */
+export function rangLisible(j: Pick<Jour, 'date' | 'rang'>): string {
+	const r = rangAffiche(j);
+	return RANG[r] ?? r;
+}
+
+/** Phrase de l'app, non liturgique, qui dit pourquoi un jour de semaine porte l'office d'un dimanche. */
+export function noteDuReport(j: Pick<Jour, 'date' | 'office' | 'report'>): string | null {
+	if (!j.report) return null;
+	const jourMois = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
+	const { dimanche, fete, rang } = j.report;
+	const office = j.office.charAt(0).toLowerCase() + j.office.slice(1);
+	return `Le dimanche ${jourMois(dimanche)} est pris par une fête ${RANG[rang] ?? rang} (${fete})\u00a0: l’office du ${office} se dit le ${jourMois(j.date)}.`;
+}
+
+/** Références de la note : la règle (Additiones), puis la table qui fixe le jour. */
+export const SOURCE_DU_REPORT =
+	'Bréviaire romain, Additiones, tit.\u00a0IV, n.\u00a02\u00a0; jour\u00a0: table de Divinum Officium (Divino Afflatu, 1954).';
 
 /**
  * Dévotion de chaque mois (SPEC §3 et décisions du 12 novembre 2026) :

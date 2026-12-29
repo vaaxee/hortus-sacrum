@@ -56,4 +56,18 @@ describe('occurrences() sur des règles incomplètes (anciennes versions, import
 		const r = { genre: 'avant_fete', nombre: 9, mois: 12, jour: 8 };
 		await expect(occurrencesAvecDelai(r)).resolves.toBeInstanceOf(Array);
 	});
+
+	it('« mensuel » : une suite sans compteur négative, non entière, démesurée ou sans début ne casse rien', async () => {
+		const base = { genre: 'mensuel', rang: 1, jourSemaine: 5, nombre: 2, debut: '2026-08-07' };
+		for (const ensuite of [-3, 1.5, NaN, Infinity, 1e12, '4', null]) {
+			const o = (await occurrencesAvecDelai({ ...base, ensuite })) as { date: string }[];
+			expect(o.length, String(ensuite)).toBeGreaterThanOrEqual(2);
+			expect(o.every((x) => /^\d{4}-\d{2}-\d{2}$/.test(x.date))).toBe(true);
+		}
+		expect(occurrences({ ...base, ensuite: -3 } as Regle, DE, A).map((o) => o.date)).toEqual(['2026-08-07', '2026-09-04']);
+		expect(occurrences({ ...base, ensuite: 1.5 } as Regle, DE, A).map((o) => o.date)).toEqual(['2026-08-07', '2026-09-04', '2026-10-02']);
+		// sans début, la règle est une pratique mensuelle sans fin : « ensuite » n'y change rien
+		const sansDebut = { genre: 'mensuel', rang: 1, jourSemaine: 5, ensuite: 4 } as Regle;
+		expect(occurrences(sansDebut, DE, A)).toEqual(occurrences({ genre: 'mensuel', rang: 1, jourSemaine: 5 }, DE, A));
+	});
 });

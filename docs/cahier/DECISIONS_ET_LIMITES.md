@@ -9,7 +9,10 @@
   - Reine de la Vierge (31 mai) → 5 juin ;
   - 3e dimanche après l’Épiphanie anticipé au samedi 23 janvier ;
   - vigile de la Toussaint anticipée au samedi 30 octobre ;
-  - dimanche dans l’octave de Noël 2026 → mercredi 30 décembre.
+  - dimanche dans l’octave de Noël 2026 → mercredi 30 décembre (*Additiones*, tit. IV, n. 2 : les dimanches du 25 au 28 décembre suivent
+    leur rubrique propre ; jour donné par la table `Transfer/d.txt`, « 12-30=Tempora/Nat1-0 »). De même en 2025 et 2027. L’app l’explique
+    sous le titre et y montre le rang « semi-double » (Rubriques générales, tit. IV, n. 8 : « Officium Dominicæ fit Semiduplex ») ; le
+    calendrier garde `dim.`.
 - **Couleurs** : règles en Python (`build.py`, fonction `color`). Exemples : les Saints Innocents en violet (sauf le dimanche) ; la vigile de Noël en violet ; la vigile de la Pentecôte en rouge.
 - **Samedis libres** : « Office de la Sainte Vierge le samedi ».
 - **Limite** : le calcul n’a pas été comparé à un ordo imprimé de 1954. Les rangs et les couleurs de quelques jours peuvent être discutables. **À valider avec un ordo**, ou avec l’utilisateur pour les cas douteux.

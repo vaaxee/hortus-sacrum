@@ -1,6 +1,7 @@
 /*
  * Polices livrées avec l'app (static/polices, licence OFL : static/polices/OFL.txt) : aucune demande à un autre site, et le
- * bon texte dès la première ouverture hors ligne. Les croix (✠ ☩ ✙), absentes d'EB Garamond, viennent de Noto Sans Symbols.
+ * bon texte dès la première ouverture hors ligne. Les croix (✠ ☩ ✙) et trois signes (✓ ✦ ❧), absents d'EB Garamond, viennent de
+ * Noto Sans Symbols.
  */
 @font-face {
 	font-family: 'EB Garamond';
@@ -106,24 +107,28 @@
 	src: url('/polices/notosanssymbols-croix.woff2') format('woff2');
 	unicode-range: U+2720, U+2629;
 }
+/* avec la croix ✙, les trois signes que ni EB Garamond ni Manrope n'ont (✓ ✦ ❧) : sans eux, chaque appareil mettait le sien */
 @font-face {
 	font-family: 'Croix';
 	font-display: swap;
-	src: url('/polices/notosanssymbols2-croix.woff2') format('woff2');
-	unicode-range: U+2719;
+	src: url('/polices/notosanssymbols2-signes.woff2') format('woff2');
+	unicode-range: U+2713, U+2719, U+2726, U+2767;
 }
-/* direction grecque (grecque.css) : Caudex pour les titres, qui n'a pas ici d'italique ; elle est celle de Cormorant */
+/* direction grecque (grecque.css) : Caudex pour les capitales seules. La plage de signes s'arrête aux majuscules, aux chiffres et à
+   la ponctuation : une minuscule retombe sur la police du texte, où que soit employée la famille. Pas d'italique dans Caudex
+   livrée ici : celle du texte. */
 @font-face {
 	font-family: 'Titre grec';
 	font-style: normal;
 	font-weight: 400;
 	font-display: swap;
 	src: url('/polices/caudex-400-normal.woff2') format('woff2');
+	unicode-range: U+20-5A, U+5B-60, U+7B-7E, U+A0-BF, U+C0-DE, U+152, U+178, U+1FC, U+2009-2026;
 }
 @font-face {
 	font-family: 'Titre grec';
 	font-style: italic;
 	font-weight: 400;
 	font-display: swap;
-	src: url('/polices/cormorantgaramond-500-italic.woff2') format('woff2');
+	src: url('/polices/ebgaramond-400-italic.woff2') format('woff2');
 }

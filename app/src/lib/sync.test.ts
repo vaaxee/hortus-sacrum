@@ -301,6 +301,13 @@ describe('réinstallation', () => {
 		]);
 		a.stockage.setItem('hs-theme', 'nuit');
 		a.stockage.setItem('hs-da', 'grecque');
+		const bascule = {
+			'hs-theme-heure': 'non',
+			'hs-theme-soir': '19:30',
+			'hs-theme-matin': '06:15',
+			'hs-theme-choisi': '2027-01-10T18:00:00.000Z'
+		};
+		for (const [k, v] of Object.entries(bascule)) a.stockage.setItem(k, v);
 		a.stockage.setItem('chapelet-grains', '{"n":12}');
 		await a.fini();
 		expect(await a.attente()).toEqual([]);
@@ -325,6 +332,7 @@ describe('réinstallation', () => {
 			expect(await b.db.meta.get(k)).toEqual(await a.db.meta.get(k));
 		expect(b.stockage.getItem('hs-theme')).toBe('nuit');
 		expect(b.stockage.getItem('hs-da')).toBe('grecque');
+		for (const [k, v] of Object.entries(bascule)) expect(b.stockage.getItem(k), k).toBe(v);
 		expect(b.stockage.getItem('chapelet-grains')).toBe('{"n":12}');
 		expect(await b.attente()).toEqual([]);
 
