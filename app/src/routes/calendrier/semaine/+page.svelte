@@ -151,6 +151,33 @@
 		color: var(--hs-encre-douce);
 		flex: none;
 	}
+	/* En grec, le portique est plus étroit que la page : le titre prend toute sa largeur, et les deux flèches descendent
+	   de part et d'autre du temps liturgique (à 320 px, entre les flèches, « décembre » se coupait en deux). */
+	:global(:root[data-da='grecque']) .tete-page {
+		display: grid;
+		grid-template-columns: 44px minmax(0, 1fr) 44px;
+		align-items: center;
+		justify-items: center;
+	}
+	:global(:root[data-da='grecque']) .titre-semaine {
+		display: contents;
+	}
+	:global(:root[data-da='grecque']) .titre-semaine h1 {
+		grid-column: 1 / -1;
+		text-wrap: balance;
+	}
+	:global(:root[data-da='grecque']) .tete-page :is(.pas, .petit) {
+		grid-row: 2;
+	}
+	:global(:root[data-da='grecque']) .tete-page .pas:first-child {
+		grid-column: 1;
+	}
+	:global(:root[data-da='grecque']) .tete-page .petit {
+		grid-column: 2;
+	}
+	:global(:root[data-da='grecque']) .tete-page .pas:last-child {
+		grid-column: 3;
+	}
 	.filtres {
 		justify-content: center;
 		gap: 6px;

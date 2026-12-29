@@ -40,8 +40,8 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Chapelet, **avec les litanies du jour à la fin** (décision du 26 déc. ; tableau plus bas) | ordinaire | — | — |
 | **Petite couronne de la sainte Vierge**, chaque jour, sur sa propre ligne après le chapelet ; à la fin, les litanies de la sainte Vierge (décision du 26 déc.) | ordinaire | Quérard, Sherbrooke, 1898, p. 253-259 ; rubrique : Montfort, *Traité*, Gaume, 1843, p. 204 | `querard1898:petite-couronne` ✔ |
 | Couronne du Sacré-Cœur = *Triple Couronne d'or*, chaque jour (1re lun. mer. sam. ; 2e mar. ven. ; 3e jeu. dim.) | ordinaire | *Jardin*, p. 21-25 | livret ✔ |
-| Couronne angélique = chapelet de S. Michel, le **mardi** | ordinaire | *Jardin*, p. 28 | livret ✔ |
-| Chapelet des Morts (Pie IX, 1873), le **lundi** | ordinaire | Beringer 1925, t. II | à recopier (A_FOURNIR n° 4) |
+| **Couronne angélique = chapelet de S. Michel, chaque jour, le matin**, sur sa propre ligne, après la prière du matin et le cordon de saint Joseph (décisions du 28 déc.) ; il n'est plus redit le mardi ; pendant la neuvaine du plan (20-28 sept.), la neuvaine annote cette ligne | ordinaire | Beringer 1925, t. I, n° 913, p. 478-479 (à la place du français du livret) ; notice repliée des promesses, révélation privée : *Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41 | `jardin:chapelet-de-saint-michel-archange` (révisé) ✔ |
+| ~~Chapelet des Morts (Pie IX, 1873), le lundi~~ : **retiré du programme** (décision du 28 déc.) ; le texte reste dans Prières ; lui seul est retiré : le *De profundis* et la prière de sainte Gertrude restent le lundi | — | Beringer 1925, t. II | — |
 | (rotation des couronnes : formule (a), révisable) | | | |
 | 15 oraisons de sainte Brigitte (chaque jour, sans terme, sans les promesses) | ordinaire | *Jardin*, p. 43 | livret ✔ |
 | Vendredi, 15 h : devant le Crucifix | propre | *Jardin*, p. 71 | livret ✔ |
@@ -98,10 +98,10 @@ Le Profil porte « Vos réponses » (`docs/conception/PREMIERE_OUVERTURE.md`). S
 | Cordon de saint Joseph : non | plus de ligne « Cordon de saint Joseph : sept Gloria Patri » ; à sa place, « À saint Joseph, pour la pureté » (la même prière, Beringer n° 480, déjà dite chaque jour) ; le mercredi, la dévotion du jour perd le renouvellement et les sept Gloria, et garde la prière pour la pureté |
 | Médaille miraculeuse : non | plus de supplique le 27, ni son rappel de 17 h 30 ; l'invocation à la fin de chaque dizaine reste |
 | Temps : l'essentiel | Aujourd'hui s'ouvre sur les lignes principales (matin, Angélus, chapelet, soir, plan de l'année) ; le reste se retrouve pour un jour par le bouton « Omnia » |
-| Temps : l'essentiel et ce que je choisis | de plus, celles de la petite couronne, de la Triple Couronne et des oraisons de sainte Brigitte que l'on a cochées |
+| Temps : l'essentiel et ce que je choisis | de plus, celles de la petite couronne, de la Triple Couronne, du chapelet de saint Michel et des oraisons de sainte Brigitte que l'on a cochées |
 
 | Scapulaire brun : imposé, ou porté sans imposition (lot 3, 27 déc.) | à la fin du chapelet, après « Dieu seul » et avant les litanies du jour, une partie « À Notre-Dame du Mont-Carmel » : « Regina decor Carmeli, ora pro nobis. », puis « Reine, parure du Carmel, priez pour nous. », une fois (Ench. 1952, n° 405, 300 jours comptés ; français de Beringer, t. II, Suppl., p. 26). Aucune ligne de plus ; la place est un choix de l'app |
-| Scapulaire de saint Michel : oui (lot 3, 27 déc.) | chaque soir, à la fin de la prière du soir, avant le *Sub tuum*, la courte prière à saint Michel (La Porte Latine ; prière courante, sans indulgence). Le chapelet de saint Michel du mardi reste, comme pour tous |
+| Scapulaire de saint Michel : oui (lot 3, 27 déc.) | chaque soir, à la fin de la prière du soir, avant le *Sub tuum*, la courte prière à saint Michel (La Porte Latine ; prière courante, sans indulgence). Le chapelet de saint Michel de chaque jour reste, comme pour tous |
 
 | Neuvaine avant l'anniversaire du baptême : non (lot 4, 27 déc.) | plus de neuvaine aux quatorze saints auxiliaires les neuf jours d'avant ; le rappel de la veille et l'action de grâces du jour restent. Sans réponse : la neuvaine reste, comme avant. À la première ouverture, elle est proposée par une case, non cochée d'avance |
 

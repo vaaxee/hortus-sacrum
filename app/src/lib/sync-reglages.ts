@@ -33,7 +33,7 @@ export const META_LIVRAISON = [
 	'doublons-liguori1841-retires',
 	'profil-rappels',
 	'roue-chapelets-retiree',
-	'plan-dates-2026-12-25'
+	'plan-dates-2026-12-28'
 ] as const;
 /** Identité de l'appareil, abonnement aux notifications, état de la synchronisation. */
 export const META_APPAREIL = ['appareil', 'rappels-etat', 'rappels-propose'] as const;
