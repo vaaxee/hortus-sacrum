@@ -1212,7 +1212,7 @@
             "sujets": ["annonciation"]
           },
           {
-            "cle": "^S:66$|^L:[34]$",
+            "cle": "^S:66$",
             "sujets": ["nativite"]
           },
           {
@@ -1220,7 +1220,7 @@
             "sujets": ["bergers"]
           },
           {
-            "cle": "^S:67$|^L:12$",
+            "cle": "^S:67$|^T:Epi2-0$",
             "sujets": ["circoncision"]
           },
           {
@@ -1260,28 +1260,20 @@
             "sujets": ["toussaint"]
           },
           {
-            "cle": "^L:(9|10)$",
+            "cle": "^L:10$",
             "sujets": ["mages"]
           },
           {
-            "cle": "^L:11$",
+            "cle": "^T:Epi1-0$",
             "sujets": ["bapteme"]
           },
           {
-            "cle": "^L:(3[6-9]|7[3-8])$",
+            "cle": "^L:3[678]$|^T:Quad5-4$|^T:Pent01-[456]$|^T:Pent02-[0-46]$",
             "sujets": ["eucharistie"]
           },
           {
             "cle": "^L:(49|5[0-3])$",
             "sujets": ["resurrection"]
-          },
-          {
-            "cle": "^L:115$",
-            "sujets": ["anges"]
-          },
-          {
-            "cle": "^L:118$",
-            "sujets": ["purgatoire"]
           }
         ]
       },

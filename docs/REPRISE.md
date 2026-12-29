@@ -518,7 +518,8 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   `engine/recueils/relecture/chaignon/recomposition/`.
 - **Rangs** : aucune entrée retirée ni déplacée ; onze méditations retrouvées sont ajoutées à la fin (`L:119` à `L:129`).
 - **Reste** : le parcours ordinaire (S:1 à S:96) a encore des lignes perdues et des notes mêlées au texte ; la même méthode est à lui
-  appliquer. Clés de jour fautives (22 entrées au dimanche de la Pentecôte) : table proposée dans l'audit, à décider.
+  appliquer. Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
+  essai sur 2026-2030 dans `meditations.test.ts`).
 
 ## Reste à faire
 
