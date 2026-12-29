@@ -42,7 +42,7 @@ test('vues Mois et Semaine : le même rang et la même note', async ({ page }) =
 	for (const vue of ['/calendrier?m=2026-12', '/calendrier/semaine?d=2026-12-30']) {
 		await page.goto(vue);
 		const ligne = page.locator('.ordo tr', { hasText: OFFICE });
-		await expect(ligne.locator('.r')).toHaveText('semi-double', { timeout: 45_000 });
+		await expect(ligne.locator('.r')).toHaveText('semi-double · blanc', { timeout: 45_000 });
 		await expect(ligne).toContainText(NOTE);
 		await expect(page.getByText('se dit le 30 décembre')).toHaveCount(1);
 		expect(await tient(page)).toBe(true);

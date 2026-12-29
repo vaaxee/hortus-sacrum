@@ -130,11 +130,11 @@
 				<tbody>
 					{#each principaux as j, i (i)}
 						<tr class:fete={j.est_fete_sanctorale || j.rang.startsWith('dim')}>
-							<td class="p"><span class="pastille" style="--pastille: {teinte(j)}" title={j.couleur}></span></td>
+							<td class="p"><span class="pastille" style="--pastille: {teinte(j)}" aria-hidden="true"></span></td>
 							<td class="d pc chiffres-alignes">{Number(j.date.slice(8))} <span>{jourSem(j.date)}</span></td>
 							<td class="o">
 								<a href="/?date={j.date}">{j.office}</a>
-								<span class="r pc">{rangLisible(j)}</span>
+								<span class="r pc">{rangLisible(j)} · {j.couleur}</span>
 								{#if j.report}<span class="note">{noteDuReport(j)}</span>{/if}
 							</td>
 						</tr>
@@ -152,7 +152,11 @@
 				<table class="ordo">
 					<tbody>
 						{#each mesFetes as f (f.id)}
-							<tr><td class="p"></td><td class="d pc chiffres-alignes">{f.jour}</td><td class="o perso">✠ {f.titre}</td></tr>
+							<tr
+								><td class="p"></td><td class="d pc chiffres-alignes">{f.jour}</td><td class="o perso"
+									><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}</td
+								></tr
+							>
 						{/each}
 					</tbody>
 				</table>

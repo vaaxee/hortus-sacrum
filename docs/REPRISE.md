@@ -79,6 +79,12 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   montre « semi-double » (`rangAffiche`, `rangLisible` dans `lib/calendrier.ts` ; aussi les dimanches anticipés au samedi) ; une note
   nomme la fête et donne la source (`noteDuReport`, `NoteDuReport.svelte`) sur Aujourd'hui et la page du saint, sans la source en Mois et
   Semaine. Le champ `report` est ajouté à la lecture (`avecReports`) ; `data/calendar`, `Jour.rang` et le moteur ne changent pas.
+- **Calendrier lisible sans la couleur** (29 déc., branche `claude/calendrier-sans-couleur`) : en Mois et en Semaine, le nom de la
+  couleur est écrit après le rang (« double de 1re classe · noir »), comme sur Aujourd'hui ; il n'était que dans une infobulle, hors
+  de portée du doigt. Pastilles cernées d'encre douce, non plus d'or (3:1 au moins, deux directions, jour et nuit, impression
+  comprise). Clé de l'année : « or (blanc de 1re classe) », la teinte que `teinte()` donne à ces jours. ✦ est le seul signe des dates
+  personnelles (✠ reste aux saints et aux prières). Restent à décider : la légende commune aux trois vues, le rouge des titres. Test :
+  `calendrier-sans-couleur.spec.ts`.
 - **Lecture au téléphone** (25 déc., branche `claude/lecture-telephone`) : sous 700 px, le texte suivi est au fer à gauche
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.
