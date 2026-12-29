@@ -9,6 +9,7 @@
 	import { beforeNavigate, onNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { direction, initialiserApparence } from '#lib/apparence.ts';
+	import { apercuFrancais } from '#lib/design/apercu/francaise.ts';
 	import { deployer } from '#lib/deploiement.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -72,6 +73,8 @@
 
 	onMount(async () => {
 		initialiserApparence();
+		// maquettes de la direction française (lot 12) : rien n'est chargé sans ?apercu=
+		void apercuFrancais();
 		suivreLesMisesAJour(() => (nouvelleVersion = true));
 		// demander au navigateur de ne pas effacer l'app et ses données quand la place manque : sur un téléphone sans
 		// réseau, le cache est la seule copie des prières
