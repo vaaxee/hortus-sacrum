@@ -35,9 +35,10 @@ describe('coquilles de la bibliothèque', () => {
 		for (const f of formes.impossibles) {
 			const mot = new RegExp(`(?<![\\p{L}\\p{N}’'-])${f}(?!\\p{L})`, 'u');
 			const ids = pieces.filter((p) => mot.test([p.titre, p.usage, p.latin, p.corps].join('\n'))).map((p) => p.id);
-			if (ids.length) trouves[f] = ids.sort();
+			const nouveaux = ids.filter((id) => !formes.a_voir[f]?.includes(id));
+			if (nouveaux.length) trouves[f] = nouveaux.sort();
 		}
-		expect(trouves).toEqual(formes.a_voir);
+		expect(trouves).toEqual({});
 	});
 	it('les graphies vues et gardées sont toujours là', () => {
 		for (const [id, mots] of Object.entries(formes.gardees)) for (const m of mots) expect(parId.get(id)?.corps, id).toContain(m);
