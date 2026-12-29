@@ -484,7 +484,7 @@
 	{/key}
 {/if}
 {#if jour}
-	<div class="bandeau" style="background: {teinte(jour)}"></div>
+	<div class="bandeau" style="--teinte: {teinte(jour)}"></div>
 	<main class="ecran entree livre" data-prete={jr ? date : undefined}>
 		<header class="jour page-gauche">
 			<p class="date pc chiffres-alignes">
@@ -789,6 +789,7 @@
 <style>
 	.bandeau {
 		height: 5px;
+		background: var(--teinte);
 		border-bottom: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
 	.ecran {

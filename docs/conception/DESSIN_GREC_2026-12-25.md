@@ -58,12 +58,26 @@ comparaison de chaque motif avec son reflet). Aucune page ne défilait de côté
 Le linteau, comme le tapis, est redessiné d'après le type d'ornement des évangéliaires, non copié d'une page précise. La couleur du jour,
 la case, l'onglet et les miniatures ne changent pas. La direction latine ne reçoit rien : ses motifs sont les mêmes tracés qu'avant.
 
-Reste ouvert : la légende d'une œuvre, équilibrée sur deux lignes, peut encore se couper à un trait d'union (« Nord-/est ») ; la carte de
-communion ouverte déborde de sa boîte de dialogue sans que rien se voie (rogné), au grec comme au latin.
+Seconde lecture, le 29 déc., après la fusion de la solennité graduée (`SOLENNITE_2026-12-28.md`), mêmes pages et mêmes largeurs :
+
+| Constat mesuré | Correction |
+| --- | --- |
+| Linteau à 62, 70, 114 ou 138 px du haut selon la page ; étiquette et titre écartés de 40 px à Lecture, de 30 ailleurs | tous les en-têtes `.portique` ont la hauteur et les blancs de `.tete-page` |
+| Écriture et Somme : au premier et au dernier chapitre, la flèche absente décalait la référence de 22 px | la flèche absente garde sa place (deux directions) |
+| La devise de la roue sortait du filet de son médaillon et passait dessus | elle suit l'arc du médaillon, en dedans (deux directions) |
+| Bureau : la bande de couleur du jour s'arrêtait à la colonne, sous un bandeau qui va d'un bord à l'autre | elle va jusqu'aux deux bords, sans défilement |
+| Bureau : « 0 / 5 » et la note de Spirituel au fer à gauche entre un titre et une œuvre centrés | centrés (deux directions) |
+| Les vues du calendrier : Mois à 66 px, Semaine et Année à 50 (à 320 px, l'icône du profil touchait « Année ») | toutes à 66 px |
+| « Nord-/est », « 1420-/1430 » coupés dans une légende ; « Hortus / Sacrum » sur deux lignes à 320 px | trait d'union insécable à l'affichage (deux directions) ; nom de l'app un peu réduit sous 360 px |
+
+Au Triduum, un linteau sans œuvre perd lui aussi ses fleurs et ses palmettes. Restent : la carte de communion ouverte déborde de sa boîte
+de dialogue sans que rien se voie (rogné), au grec comme au latin ; les capitales V, W, K et X de Caudex ont un empattement recourbé, qui
+est le dessin même de la police choisie le 25 déc. (en changer serait un autre choix de titre).
 
 ## Trois défauts corrigés (28 déc. 2026, branche `claude/bugs-grec`)
 
-Relevés par l'étude du 28 déc. sur le téléphone ; le parti du 25 déc. n'est pas touché.
+Relevés par l'étude du 28 déc. sur le téléphone ; le parti du 25 déc. n'est pas touché. La « Reprise » ci-dessus, fusionnée après, remplace
+le portique par le linteau et garde ces corrections (mot jamais coupé, flèches de la semaine, italique du texte, 8 px d'air au moins).
 
 - **Titre coupé dans un mot.** Le titre du portique portait `overflow-wrap: anywhere`, qui coupe un mot dès que la ligne est à
   l'étroit : à 320 px, la semaine se lisait « DÉCEMB / RE ». C'est `break-word` désormais (un mot ne se coupe que s'il ne tient pas
@@ -75,8 +89,7 @@ Relevés par l'étude du 28 déc. sur le téléphone ; le parti du 25 déc. n'es
 - **Portique au ras du bord.** Les palmettes d'angle débordent le cadre de 19 px et arrivaient à 1 px du bord de l'écran. Le
   portique laisse 14 px à la page (`--grec-air`) : son décor tient à 8 px du bord, à 320 comme à 390 px.
 
-Restent à l'utilisateur (non tranchés ici) : le « a » en alpha de Caudex, la hauteur du portique autour d'une image, les motifs
-latins gardés en grec. Tests : `app/tests/e2e/dessin-grec.spec.ts`.
+Tests : `app/tests/e2e/dessin-grec.spec.ts`.
 
 ## Fonds d'or (26 déc. 2026)
 

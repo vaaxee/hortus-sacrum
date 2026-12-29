@@ -575,8 +575,8 @@
 		}
 		.gestes button {
 			padding-inline: var(--hs-e1);
-			font-size: clamp(0.9375rem, 4.4vw, 1.0625rem);
-			letter-spacing: 0.045em;
+			font-size: clamp(0.9375rem, 4.1vw, 1.0625rem);
+			letter-spacing: 0.03em;
 		}
 		.gestes button.principal {
 			padding-inline: var(--hs-e3);

@@ -194,7 +194,7 @@ test('grecque : les motifs latins ont leur pendant, et aucun signe ne vient d’
 	await expect(page.locator('h1.mois')).toBeVisible({ timeout: 60_000 });
 	// laurier, lis, perles et chérubin de la page du mois : le dessin grec est seul visible
 	await expect(page.locator('.da-latine:visible')).toHaveCount(0);
-	await expect(page.locator('svg.bande.chaine')).toBeVisible();
+	await expect(page.locator('svg.bande.chaine').first()).toBeVisible();
 	await expect(page.locator('svg.bande.grains')).toBeVisible();
 	// ✓ ✦ ❧ : livrés avec les croix, plus de repli sur une police de l'appareil
 	const signes = await page.evaluate(async () => (await document.fonts.load('16px Croix', '✓✦❧')).length);
@@ -338,4 +338,82 @@ test('grecque : l’italique des titres est celle du texte (EB Garamond), plus c
 	}
 	expect(demandes.some((u) => u.includes('/polices/ebgaramond-400-italic.woff2'))).toBe(true);
 	expect(demandes.filter((u) => /cormorantgaramond-\d+-italic/.test(u))).toEqual([]);
+});
+
+// ---- 29 déc. 2026 : axes, hauteurs et débordements relevés page par page ----
+
+/** Écart entre l'axe du texte d'un élément (sa ligne, non sa boîte) et l'axe d'un autre. */
+const ecartDAxe = (page: Page, texte: string, repere: string) =>
+	page.evaluate(
+		([t, r]) => {
+			const e = document.querySelector(t)!;
+			const n = [...e.childNodes].find((x) => x.nodeType === 3 && x.textContent!.trim())!;
+			const plage = document.createRange();
+			plage.selectNodeContents(n);
+			const a = plage.getBoundingClientRect();
+			const b = document.querySelector(r)!.getBoundingClientRect();
+			return Math.abs((a.left + a.right) / 2 - (b.left + b.right) / 2);
+		},
+		[texte, repere]
+	);
+
+test('grecque : au premier chapitre, où une flèche manque, la référence reste sur l’axe du titre', async ({ page }) => {
+	await ouvrir(page, 'grecque');
+	await page.goto('/ecriture?ref=Mt%201');
+	await expect(page.getByRole('link', { name: 'Chapitre suivant' })).toBeVisible({ timeout: 60_000 });
+	await expect(page.getByRole('link', { name: 'Chapitre précédent' })).toHaveCount(0);
+	expect(await ecartDAxe(page, '.tete-page .date', '.tete-page h1')).toBeLessThanOrEqual(1.5);
+});
+
+test('grecque : le linteau est à la même hauteur dans toutes les pages d’un même type', async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	// la page entre en glissant de quelques pixels : on mesure sans ce mouvement
+	await page.emulateMedia({ reducedMotion: 'reduce' });
+	await ouvrir(page, 'grecque');
+	const haut = async (chemin: string) => {
+		await page.goto(chemin);
+		const tete = page.locator('.tete-page, .portique').first();
+		await expect(tete).toBeVisible({ timeout: 60_000 });
+		return tete.evaluate((e) => e.getBoundingClientRect().top + scrollY + parseFloat(getComputedStyle(e, '::before').top));
+	};
+	// sans lien de retour ; puis avec
+	for (const groupe of [
+		['/devotions', '/lecture', '/prieres', '/ecriture', '/roue'],
+		['/lecture/spirituel', '/lecture/office', '/saint', '/meditation']
+	]) {
+		const y: number[] = [];
+		for (const c of groupe) y.push(await haut(c));
+		expect(Math.max(...y) - Math.min(...y), `${groupe} : ${y}`).toBeLessThanOrEqual(1);
+	}
+});
+
+test('grecque : la devise de la roue tient en dedans du filet de son médaillon', async ({ page }) => {
+	await ouvrir(page, 'grecque');
+	await page.goto('/roue');
+	const devise = page.locator('.rosace text.centre');
+	await expect(devise).toBeVisible({ timeout: 60_000 });
+	await page.evaluate(() => document.fonts.ready);
+	const d = await devise.evaluate((e) => {
+		const t = e as unknown as SVGTextElement;
+		let loin = 0;
+		for (let i = 0; i < t.getNumberOfChars(); i++)
+			for (const p of [t.getStartPositionOfChar(i), t.getEndPositionOfChar(i)]) loin = Math.max(loin, Math.hypot(p.x, p.y));
+		return { loin, signes: t.getNumberOfChars(), texte: t.textContent!.length };
+	});
+	expect(d.signes).toBe(d.texte);
+	expect(d.loin).toBeLessThan(37);
+});
+
+test('grecque, bureau : la couleur du jour va d’un bord à l’autre, comme le bandeau de fleurs, sans défilement', async ({ page }) => {
+	await page.setViewportSize({ width: 1440, height: 900 });
+	await ouvrir(page, 'grecque');
+	await page.goto('/?date=2026-12-06');
+	await pret(page);
+	const b = await page.locator('.bandeau').evaluate((e) => {
+		const c = getComputedStyle(e);
+		return { image: c.borderImageSource, deborde: c.borderImageOutset };
+	});
+	expect(b.image).toContain('linear-gradient');
+	expect(b.deborde).toContain('1440px');
+	expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
 });

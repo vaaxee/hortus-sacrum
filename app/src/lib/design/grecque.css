@@ -226,6 +226,15 @@
 :root[data-da='grecque'] .hs :is(.tete-page, .portique) {
 	gap: var(--hs-e2);
 }
+/* les en-têtes de Lecture, du saint, de la méditation et d'une prière : à la même hauteur et aux mêmes blancs que les autres */
+:root[data-da='grecque'] .hs .portique {
+	display: grid;
+	justify-items: center;
+	margin-top: var(--hs-e2);
+}
+:root[data-da='grecque'] .hs .portique > p {
+	margin: 0;
+}
 :root[data-da='grecque'] .pyle:not(:has(.illustration)) {
 	margin-block: var(--hs-e3);
 }
@@ -277,6 +286,11 @@
 	font-size: clamp(min(1.375rem, 22px), 6.6vw, var(--hs-t3));
 	/* un mot ne se coupe que s'il ne tient pas seul sur la ligne */
 	overflow-wrap: break-word;
+}
+
+/* les trois vues du calendrier commencent à la même hauteur, sous l'icône du profil (Mois a déjà ce blanc) */
+:root[data-da='grecque'] .hs main:has(> .tete-page) > .vues {
+	margin-top: var(--hs-e4);
 }
 
 /* ---- les autres œuvres : une miniature à double trait, sans cintre ---- */
@@ -383,6 +397,13 @@
 	font-family: var(--grec-capitales);
 	letter-spacing: 0.1em;
 }
+/* téléphone étroit : le nom de l'app tient sur une ligne */
+@media (max-width: 359px) {
+	:root[data-da='grecque'] .accueil .nom {
+		font-size: 1.625rem;
+		letter-spacing: 0.06em;
+	}
+}
 /* les deux chérubins de l'arche latine n'ont pas leur place de part et d'autre du tapis */
 :root[data-da='grecque'] .accueil .cherub {
 	display: none;
@@ -400,6 +421,15 @@
 :root[data-da='grecque'] :is(.bandeau-haut, .frise) .bande {
 	width: 100%;
 	border-inline: 0;
+}
+
+/* la couleur du jour, sous le bandeau de fleurs, va comme lui d'un bord à l'autre de l'écran (au bureau, elle s'arrêtait à la
+   colonne) ; une image de bordure peut déborder sans rien ajouter au défilement */
+:root[data-da='grecque'] .hs .bandeau {
+	border-image-source: linear-gradient(var(--teinte) calc(100% - 0.75px), var(--hs-or-trait) 0);
+	border-image-slice: 0 fill;
+	border-image-width: 0;
+	border-image-outset: 0 100vw;
 }
 
 /* ---- l'impression : ni tapis ni linteau ---- */

@@ -12,6 +12,7 @@
 	}
 	let { anneaux, choisi = $bindable(''), centre = 'Unus' }: { anneaux: Anneau[]; choisi?: string; centre?: string } = $props();
 
+	const uid = $props.id();
 	const R0 = 46; // rayon du médaillon central
 	const R1 = 188; // bord extérieur des anneaux
 	const ROMAINS = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
@@ -99,7 +100,9 @@
 		<path d="M0 -24V24M-15 -15L15 15M15 -15L-15 15" />
 		<path d="M0 -24c9 0 13 4 13 9s-4 9-13 9" />
 	</g>
-	<text y="38" class="centre">{centre}</text>
+	<!-- la devise suit le bas du médaillon, en dedans de son filet : droite, elle en débordait -->
+	<path id="{uid}-devise" d="M-33.500 0A33.500 33.500 0 0 0 33.500 0" fill="none" />
+	<text class="centre"><textPath href="#{uid}-devise" startOffset="50%">{centre}</textPath></text>
 
 	<!-- la croix pattée au sommet marque le jour -->
 	<g class="croix" transform="translate(0 {-(R1 + 14)})">

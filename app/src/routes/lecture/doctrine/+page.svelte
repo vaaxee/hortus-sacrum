@@ -94,11 +94,11 @@
 				<p class="date pc chiffres-alignes">
 					{#if proches.avant}<a class="pas" href={lien(proches.avant.ref)} aria-label="Article précédent"
 							><Icone nom="retour" taille={16} /></a
-						>{/if}
+						>{:else}<span class="pas"></span>{/if}
 					{entree.ref}
 					{#if proches.apres}<a class="pas" href={lien(proches.apres.ref)} aria-label="Article suivant"
 							><Icone nom="chevron" taille={16} /></a
-						>{/if}
+						>{:else}<span class="pas"></span>{/if}
 				</p>
 			{/if}
 			{#if estDuJour}<Pourquoi id="lec:doctrine" {date} />{/if}
@@ -185,6 +185,7 @@
 		align-items: center;
 		gap: var(--hs-e3);
 	}
+	/* la flèche qui manque au premier et au dernier garde sa place : la référence reste sur l'axe */
 	.pas {
 		display: inline-grid;
 		place-items: center;
