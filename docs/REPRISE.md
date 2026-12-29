@@ -531,8 +531,10 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   d'après l'image, second regard). Audit : `docs/audits/RELECTURE_CHAIGNON_2026-12-29.md` ; outils et décisions :
   `engine/recueils/relecture/chaignon/recomposition/`.
 - **Rangs** : aucune entrée retirée ni déplacée ; onze méditations retrouvées sont ajoutées à la fin (`L:119` à `L:129`).
-- **Reste** : le parcours ordinaire (S:1 à S:96) a encore des lignes perdues et des notes mêlées au texte ; la même méthode est à lui
-  appliquer. Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
+- **Parcours ordinaire** (branches `claude/chaignon-parcours-ordinaire` et `-2`) : même méthode, par tiers. Fait : S:1 à S:61 (tome I) et S:91,
+  plus dix pièces retrouvées, ajoutées à la fin sans jour (`L:131` à `L:140`), dont la méthode de la retraite du mois. **Reste** : S:62 à
+  S:90 et S:92 à S:96 (tome II), encore avec des lignes perdues et des notes mêlées au texte.
+- Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
 
 ## Reste à faire

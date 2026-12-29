@@ -1,6 +1,6 @@
 from asm import *
 import pickle
-TIT=re.compile(r'(?<=[IVXLCJTlit1.,])\W{0,3}M[ÉEÈ]D[IÏ]T ?AT[IÏ]ON')
+TIT=re.compile(r'(?<=[IVXLCJTElit1.,])\W{0,3}M[ÉEÈ]{1,2}D[IÏ]T ?AT[IÏ]ON')
 def lignes(t,a,b):
     o=[]
     for p in range(a,b+1):
