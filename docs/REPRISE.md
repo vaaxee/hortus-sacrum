@@ -193,6 +193,14 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 Samedi saint, les deux, avec la règle dite en une ligne (Code de 1917, can. 867 ; Missel de 1920). Tout bouton « Communion » nouveau
 passe par elle. Les rappels ne parlent pas de communier. Détail : `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
 
+## Psaumes du Bréviaire en regard (29 déc., branche `claude/psaumes-versets-en-regard`)
+
+Le français de Fillion glissait parfois d'une ligne sous le latin (Ps 92 aux Laudes de Noël) : il était rangé d'après les numéros
+de lignes de Divinum Officium, qui coupe pour le chant. Chaque verset est désormais en face de la ligne où il commence, lue mot à
+mot dans la Vulgate livrée : `engine/recueils/relecture/fillion/aligner.py` (champs `ligne_la` et `rang_la`), 92 versets
+déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer le script. Mesure et liste :
+`docs/audits/PSAUMES_EN_REGARD_2026-12-29.md`.
+
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
 Demande de l'utilisateur : une app supprimée puis réinstallée doit retrouver ses données. Décision : courriel et mot de passe ; mot de
