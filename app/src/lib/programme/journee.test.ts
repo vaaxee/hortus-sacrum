@@ -289,14 +289,91 @@ describe('journee()', () => {
 	});
 
 	it('une pratique du plan déjà dite dans la journée annote la ligne qui la porte', () => {
-		// neuvaine à saint Michel (20-28 sept.) un mardi : le chapelet de saint Michel est déjà dans la dévotion du mardi
+		// neuvaine à saint Michel (20-28 sept.) : le chapelet de saint Michel est déjà dit chaque jour, sur sa propre ligne
 		const jr = calculer('2027-09-21');
-		expect(jr.fusions.some((f) => f.texte === 'jardin:chapelet-de-saint-michel-archange' && f.vers === 'prog:devotion-mardi')).toBe(true);
+		expect(jr.fusions.some((f) => f.texte === 'jardin:chapelet-de-saint-michel-archange' && f.vers === 'prog:couronne-angelique')).toBe(
+			true
+		);
 		expect(
-			ligne(jr, 'prog:devotion-mardi')!
+			ligne(jr, 'prog:couronne-angelique')!
 				.annotations.map((a) => a.texte)
 				.join()
 		).toMatch(/Michel/);
+	});
+
+	describe('chapelet de saint Michel chaque matin, chapelet des Morts retiré (décisions du 28 déc. 2026)', () => {
+		const ANGELIQUE = 'jardin:chapelet-de-saint-michel-archange';
+		const LIGNE = 'prog:couronne-angelique';
+		const annee = CALENDRIER.map((jour) => journee(PROGRAMME, { jour, pratiques: PLAN, corps }));
+		const mots = (t: string) => t.split(/\s+/).join(' ');
+		it('chaque jour de l’année : une ligne à elle, le matin, au rang ordinaire, le texte entier et une seule fois', () => {
+			const entree = PROGRAMME.entrees.find((e) => e.id === LIGNE)!;
+			expect(entree.rang).toBeUndefined();
+			expect(entree.quand).toBeUndefined();
+			for (const jr of annee) {
+				const l = ligne(jr, LIGNE)!;
+				expect(l, jr.date).toBeDefined();
+				expect(l.rang ?? 'pia', jr.date).toBe('pia');
+				expect(l.moment, jr.date).toBe('matin');
+				expect(jr.textes.get(ANGELIQUE), jr.date).toEqual([LIGNE]);
+				const dits = l.sections.filter((s) => s.genre === 'texte');
+				expect(
+					dits.every((s) => s.texte === ANGELIQUE && s.origine === LIGNE),
+					jr.date
+				).toBe(true);
+				expect(mots(dits.map((s) => contenuDe(s, corps)).join('\n\n')), jr.date).toBe(mots(corps(ANGELIQUE)!));
+				// la notice des promesses est repliée, jamais comptée comme prière dite
+				expect(l.sections[0], jr.date).toMatchObject({ genre: 'notice', texte: 'moissaintmichel1893:origine-couronne-angelique' });
+				expect(l.sections[0].titre, jr.date).toMatch(/révélation privée/);
+				expect(jr.conflits, jr.date).toEqual([]);
+			}
+		});
+		it('le matin : après la prière du matin et le cordon de saint Joseph, avant l’Angélus', () => {
+			for (const jr of annee) {
+				const ids = jr.lignes.map((l) => l.id);
+				const k = ids.indexOf(LIGNE);
+				expect(k, jr.date).toBeGreaterThan(ids.indexOf('prog:priere-du-matin'));
+				expect(k, jr.date).toBeLessThan(ids.indexOf('prog:angelus'));
+				for (const avant of ['prog:cordon-gloria', 'prog:purete-saint-joseph', 'prog:devotion-mercredi'])
+					if (ids.includes(avant)) expect(k, `${jr.date} ${avant}`).toBeGreaterThan(ids.indexOf(avant));
+			}
+		});
+		it('le texte est celui de Beringer 1925 (n° 913), non plus celui du livret ; la prière de Léon XIII le suit', () => {
+			const t = corps(ANGELIQUE)!;
+			expect(t).toMatch(/^℣\. O Dieu, venez à mon aide\.\n℟\. Hâtez-vous, Seigneur, de me secourir\.\n\nGloire soit au Père, etc\./);
+			expect(t.match(/^### \d\. Un \*Pater\* et trois \*Ave Maria\* au \*\S+\* chœur des anges\.$/gm)).toHaveLength(9);
+			expect(t).toContain('dignes d’être enflammés d’une parfaite charité');
+			expect(t.indexOf('[r]On récite ensuite quatre *Pater*')).toBeGreaterThan(t.indexOf('### 9. '));
+			expect(t).toContain('en la présence de votre puissante et auguste Majesté');
+			// l'ancien français du livret (« Raccolta, 1910 ») et sa notice sans source
+			for (const ancien of ['grand prince des milices célestes', 'brûler du feu de la charité parfaite', 'Antonia d’Astonaco'])
+				expect(t).not.toContain(ancien);
+			expect(t.indexOf('## Prière à saint Michel Archange')).toBeGreaterThan(t.indexOf('## Prière\n'));
+			expect(t).toMatch(/Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours[^\n]+Ainsi soit-il\.$/);
+		});
+		it('un texte retouché par l’utilisateur, où les ancres manquent, se montre en entier, jamais une page vide', () => {
+			const sien = '## Ma couronne\n\nSaint Michel, tel que je le prie.';
+			const jr = calculer('2026-12-29', PROGRAMME, { corps: (id: string) => (id === ANGELIQUE ? sien : corps(id)) });
+			const dits = ligne(jr, LIGNE)!.sections.filter((s) => s.genre === 'texte');
+			expect(dits.map((s) => contenuDe(s, () => sien))).toEqual([sien]);
+		});
+		it('il n’est plus redit le mardi ; pendant la neuvaine, la pratique du plan annote la ligne', () => {
+			const mardi = annee.find((jr) => new Date(jr.date + 'T12:00:00').getDay() === 2)!;
+			expect(ligne(mardi, 'prog:devotion-mardi')!.sections[0].texte).toBe('jardin:a-saint-gabriel-archange');
+			for (const jr of annee) expect(textesDe(jr, 'prog:devotion-mardi'), jr.date).not.toContain(ANGELIQUE);
+		});
+		it('le chapelet des Morts n’est plus dit aucun jour ; son texte reste dans la bibliothèque, le lundi garde ses prières', () => {
+			for (const jr of annee) expect(jr.textes.has('beringer:chapelet-des-morts'), jr.date).toBe(false);
+			expect(corps('beringer:chapelet-des-morts')).toBeTruthy();
+			const lundis = annee.filter((jr) => new Date(jr.date + 'T12:00:00').getDay() === 1);
+			expect(lundis.length).toBeGreaterThan(50);
+			for (const jr of lundis) {
+				const s = ligne(jr, 'prog:devotion-lundi')!.sections;
+				expect(s[0], jr.date).toMatchObject({ texte: 'paroissien:de-profundis' });
+				expect(s[0].titre, jr.date).toBeUndefined();
+				expect(s[1].texte, jr.date).toMatch(/^gertrude:(quatre-prieres-morts|pater-pour-les-morts)$/);
+			}
+		});
 	});
 
 	it('prière de sainte Gertrude à la fin de l’office du saint, avec son nom', () => {

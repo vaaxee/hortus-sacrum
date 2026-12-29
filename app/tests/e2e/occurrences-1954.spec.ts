@@ -62,7 +62,10 @@ test('historique : la neuvaine de la fête transférée y est attendue', async (
 	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
 	await page.clock.install({ time: new Date('2027-04-02T10:00:00+02:00') });
 	await page.goto('/');
-	await page.locator(`${NEUVAINE} button`).or(page.locator(NEUVAINE).getByRole('checkbox')).first().click({ timeout: 45_000 });
+	const coche = page.locator(NEUVAINE).getByRole('checkbox');
+	await coche.click({ timeout: 45_000 });
+	// la case se lit dans la base : cochée, la coche est écrite, et la page peut se quitter
+	await expect(coche).toBeChecked();
 	await page.goto('/historique');
 	await expect(page.locator('main')).toContainText("Neuvaine pour la fête de l'Annonciation", { timeout: 45_000 });
 });

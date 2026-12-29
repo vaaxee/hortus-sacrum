@@ -54,6 +54,9 @@ export function blocsVersCorps(blocs: Bloc[]): { corps: string; latin: string } 
 			case 'intertitre':
 				fr.push(`## ${b.texte}`);
 				break;
+			case 'sous-titre':
+				fr.push(`### ${b.texte}`);
+				break;
 			case 'traduction':
 				fr.push(`[${b.texte}]`);
 				break;
@@ -86,13 +89,13 @@ export function blocsVersCorps(blocs: Bloc[]): { corps: string; latin: string } 
 	return { corps: fr.filter(Boolean).join('\n\n'), latin: la.filter(Boolean).join('\n\n') };
 }
 
-/** Corrections du livret à appliquer aux textes déjà livrés (seed.ts, reviser) : seulement les champs du texte. */
-export function revisionsDuLivret(pieces: Piece[]): (Pick<Texte, 'id' | 'corps' | 'latin' | 'source'> & { revision: number })[] {
+/** Corrections du livret à appliquer aux textes déjà livrés (seed.ts, reviser) : seulement les champs du texte et son usage. */
+export function revisionsDuLivret(pieces: Piece[]): (Pick<Texte, 'id' | 'corps' | 'latin' | 'source' | 'usage'> & { revision: number })[] {
 	return pieces
 		.filter((p) => p.revision)
 		.map((p) => {
-			const { id, corps, latin, source } = pieceVersTexte(p);
-			return { id, corps, latin, source, revision: p.revision as number };
+			const { id, corps, latin, source, usage } = pieceVersTexte(p);
+			return { id, corps, latin, source, usage, revision: p.revision as number };
 		});
 }
 

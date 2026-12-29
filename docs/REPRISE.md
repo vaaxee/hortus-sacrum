@@ -332,6 +332,38 @@ fin du chapelet, celles de la sainte Vierge à la fin de la petite couronne ; un
 - Durées : chapelet 24 min (20, et 4 de litanies en moyenne), petite couronne 16 min. Le quart d'heure de plus par jour est accepté
   (décision du 26 déc.). Pas d'images entre les dizaines ici : les pages aérées, autre branche, s'en chargent.
 
+## Chapelet de saint Michel chaque matin, chapelet des Morts retiré (28 déc., branche `claude/chapelet-saint-michel`)
+
+Demandes de l'utilisateur : retirer le chapelet pour les morts ; ajouter le chapelet de saint Michel. Ses trois décisions :
+le texte de la couronne est remplacé par Beringer 1925 ; du lundi, le chapelet des Morts seul est retiré ; la couronne se dit
+chaque jour, le matin.
+
+- **Texte** : la pièce du livret `jardin:chapelet-de-saint-michel-archange` garde son identifiant et reçoit, à la place du
+  français donné sous « Raccolta, 1910 » (édition anglaise : ce français ne venait d'aucune édition ancienne identifiée),
+  celui de Beringer 1925, t. I, n° 913, p. 478-479, relu sur l'image (`engine/livret/couronne_angelique.py`, rejouable,
+  comme `thesaurisons_livret.py`). `revision` 1 : `reviserLivret` remplace le texte, sa source et son usage sur les
+  appareils, sauf s'il a été modifié. La prière de Léon XIII qui suit le chapelet dans le livret reste. La notice
+  « Promesses » du livret, sans source, en sort : `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint
+  Michel*, Saint-Hyacinthe, 1893, p. 40-41) la remplace, en notice repliée, sous le titre « Origine et promesses de la
+  couronne (révélation privée) ». Nouveau bloc du livret : `sous-titre` (« ### », `livret.ts`).
+- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, le **matin**, ordre 25 (après la prière du
+  matin et le cordon de saint Joseph : la première promesse regarde la communion). Retirée de `prog:devotion-mardi` ; la
+  neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
+  Morts seul est retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis*, sous son titre, et la
+  prière de sainte Gertrude restent. **La répartition des autres couronnes (petite couronne, Triple Couronne, chapelet)
+  n'est pas décidée : rien n'y est changé.**
+- **Indulgences** : celles de Pie IX (8 août 1851) sont absentes de l'Enchiridion de 1952 : `sans_compte`, comme avant. Le
+  n° 445 (quelques prières à saint Michel neuf jours de suite, en tout temps : 5 ans par jour, plénière à la fin) n'est pas
+  propre à cette couronne : signalé ici, non compté.
+- **Grain à grain** : le même composant (`ChapeletGrains.svelte`) reçoit une `Forme` (`chapelet.ts` : `ROSAIRE`, `ANGELIQUE` =
+  neuf fois un gros grain et trois petits, puis quatre gros grains) ; chaque forme garde son propre compte.
+- **Texte coupé par `coupures`** (et non par des extraits) : si l'utilisateur a retouché la pièce et que les ancres manquent, la
+  page montre son texte en entier, sans grain à grain, au lieu de rester vide.
+- « Vos réponses » : la ligne peut être gardée avec l'essentiel (`CHOISIES`).
+- **Formule commune** : le verset « O Dieu, venez à mon aide. Hâtez-vous, Seigneur, de me secourir. » (*Deus, in adiutorium*),
+  qui ouvre aussi les couronnes des Sept-Douleurs, entre dans `programme.json › formules` : il ne compte pas comme doublon.
+- Durée de la journée de semaine : environ 2 h 23 (borne de `bilan.test.ts` portée à 2 h 30).
+
 ## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
 
 Demande de l'utilisateur : prendre en français l'oraison de la messe du saint et la fondre dans la prière de sainte
