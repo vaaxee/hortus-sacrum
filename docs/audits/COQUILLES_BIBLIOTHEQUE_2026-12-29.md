@@ -236,6 +236,92 @@ Gardés : « topase », « onix », « bérille », « dragme », « trève », 
 « paleur », « rebellion », « reconcilier », « desirs », « piége », « siége », « pélerin », « parceque » (graphies de l'édition).
 Laissé : « formée à votre image tre ressemblance » (t. II, III, vue 36), où la fin d'une ligne n'est pas venue à l'impression.
 
+## Troisième tranche : saint Anselme, t. II, XVII à LXXV
+
+**75 passages corrigés dans 33 pièces**, dont 26 coquilles du livre. Vue − 11 = page imprimée ; « ¶ » : faux alinéa.
+
+| Pièce | Vue | Avant | Après | Faute |
+| --- | --- | --- | --- | --- |
+| `t2-meditation-17-n-aimer-que-jesus` | 100 | qu'il renfermé | qu'il renferme | de lecture |
+| `t2-meditation-17-n-aimer-que-jesus` | 98 | fais-je, o mon Dieu | fais-je, ô mon Dieu | de lecture |
+| `t2-meditation-18-faim-et-soif-de-jesus` | 109 | bienheurense vision | bienheureuse vision | du livre |
+| `t2-meditation-18-faim-et-soif-de-jesus` | 108 | vos bras, ô II. ¶ vous | vos bras, ô vous | de lecture |
+| `t2-meditation-20-amour-de-dieu` | 120 | la croix, ar sans | la croix, sans | de lecture |
+| `t2-meditation-20-amour-de-dieu` | 120 | descendre monSeigneur | descendre mon Seigneur | de lecture |
+| `t2-meditation-20-amour-de-dieu` | 118 | O ' Seigneur | O Seigneur | de lecture |
+| `t2-meditation-20-amour-de-dieu` | 120 | unique i garrotté | unique garrotté | de lecture |
+| `t2-meditation-21-misere-et-indignite` | 123 | me repose ¶ en vous | me repose en vous | de lecture |
+| `t2-meditation-24-pour-nos-ennemis` | 132 | remets à mes IL. ¶ débiteurs | remets à mes débiteurs | de lecture |
+| `t2-meditation-25-dignite-du-sacerdoce` | 139 | Suis-je indi ¶ gne | Suis-je indigne | de lecture |
+| `t2-meditation-26-pretre-supreme` | 141 | nous a formės | nous a formés | de lecture |
+| `t2-meditation-26-pretre-supreme` | 143 | ma cons– cience | ma conscience | de lecture |
+| `t2-meditation-27-pretre-et-la-croix` | 149 | Rédemteur | Rédempteur | du livre |
+| `t2-meditation-27-pretre-et-la-croix` | 149 | pour que sa E W miséricordieuse | pour que sa miséricordieuse | de lecture |
+| `t2-meditation-28-indignite-du-pretre` | 152 | Jésus-Christ reconnait | Jésus-Christ reconnaît | de lecture |
+| `t2-meditation-28-indignite-du-pretre` | 153 | votre sang T soit | votre sang soit | de lecture |
+| `t2-meditation-28-indignite-du-pretre` | 155 | le mys. ¶ tère | le mystère | de lecture |
+| `t2-meditation-29-pretre-souverain` | 160 | ne nous retivez | ne nous retirez | du livre |
+| `t2-meditation-29-pretre-souverain` | 156 | qui nous IL. ¶ donnant | qui nous donnant | de lecture |
+| `t2-meditation-29-pretre-souverain` | 157 | toute puissante de ¶ votre | toute puissante de votre | de lecture |
+| `t2-meditation-29-pretre-souverain` | 157 | Délivrez mon cœur ¶ de toute | Délivrez mon cœur de toute | de lecture |
+| `t2-meditation-33-priere-avant-le-sacrifice` | 169 | son orgneil | son orgueil | du livre |
+| `t2-meditation-37-reconnaissance-et-amour` | 177 | nouveau par une ¶ confession | nouveau par une confession | de lecture |
+| `t2-meditation-38-triomphe-du-sauveur` | 181 | saints apôtres ; ¶ sous | saints apôtres ; sous | de lecture |
+| `t2-meditation-40-cantique-de-tous-les-saints` | 190 | mes prieres | mes prières | du livre |
+| `t2-meditation-44-elevation-a-la-croix` | 205 | Que I www la croix | Que la croix | de lecture |
+| `t2-meditation-46-merites-de-la-vierge` | 212 | mon secours ; ¶ parlez | mon secours ; parlez | de lecture |
+| `t2-meditation-47-pour-demander-son-intercession` | 216 | Q douleur | O douleur | de lecture |
+| `t2-meditation-50-pecheur-sortir-de-sa-tiedeur` | 226 | vous, o ma | vous, ô ma | de lecture |
+| `t2-meditation-51-craintes-du-jugement` | 229 | amoureuse ment | amoureusement | de lecture |
+| `t2-meditation-51-craintes-du-jugement` | 231 | Fils debonnaire | Fils débonnaire | du livre |
+| `t2-meditation-52-merites-et-grandeurs-de-marie` | 238 | invisible ment | invisiblement | de lecture |
+| `t2-meditation-52-merites-et-grandeurs-de-marie` | 233 | chose, o mes | chose, ô mes | de lecture |
+| `t2-meditation-52-merites-et-grandeurs-de-marie` | 233 | efforcéz-vous | efforcez-vous | de lecture |
+| `t2-meditation-52-merites-et-grandeurs-de-marie` | 234 | laquelle vons | laquelle vous | du livre |
+| `t2-meditation-52-merites-et-grandeurs-de-marie` | 239 | bénéditions | bénédictions | du livre |
+| `t2-meditation-52-merites-et-grandeurs-de-marie` | 239 | du Créteur | du Créateur | du livre |
+| `t2-meditation-52-merites-et-grandeurs-de-marie` | 240 | du pre.nier | du premier | du livre |
+| `t2-meditation-63-a-saint-jean-baptiste` | 273 | sɔn âme | son âme | du livre |
+| `t2-meditation-63-a-saint-jean-baptiste` | 280 | Eh hien | Eh bien | du livre |
+| `t2-meditation-64-a-saint-pierre` | 282 | parcourre | parcoure | du livre |
+| `t2-meditation-65-a-saint-paul` | 292 | fèrmer | fermer | du livre |
+| `t2-meditation-65-a-saint-paul` | 292 | comdamnez | condamnez | du livre |
+| `t2-meditation-65-a-saint-paul` | 303 | identi. ¶ ques | identiques | de lecture |
+| `t2-meditation-65-a-saint-paul` | 305 | saluraire | salutaire | du livre |
+| `t2-meditation-65-a-saint-paul` | 301 | fécond as | fécondas | de lecture |
+| `t2-meditation-65-a-saint-paul` | 304 | enfant as | enfantas | de lecture |
+| `t2-meditation-66-a-saint-andre` | 306 | dẹ toutes | de toutes | de lecture |
+| `t2-meditation-66-a-saint-andre` | 307 | puis as la | puisas la | de lecture |
+| `t2-meditation-67-a-saint-jean-l-evangeliste` | 313 | frèle | frêle | de lecture |
+| `t2-meditation-67-a-saint-jean-l-evangeliste` | 311 | corporelle ment | corporellement | de lecture |
+| `t2-meditation-67-a-saint-jean-l-evangeliste` | 313 | vois mou âme | vois mon âme | du livre |
+| `t2-meditation-68-a-saint-jean-double-amour` | 318 | acccorder | accorder | du livre |
+| `t2-meditation-68-a-saint-jean-double-amour` | 320 | lá douceur | la douceur | du livre |
+| `t2-meditation-68-a-saint-jean-double-amour` | 320 | réconnaissant | reconnaissant | du livre |
+| `t2-meditation-68-a-saint-jean-double-amour` | 318 | pour moi ; ¶ bien | pour moi ; bien | de lecture |
+| `t2-meditation-69-a-saint-etienne` | 331 | cé que tu | ce que tu | de lecture |
+| `t2-meditation-69-a-saint-etienne` | 332 | abreuver as | abreuveras | de lecture |
+| `t2-meditation-69-a-saint-etienne` | 332 | dé si– rent | désirent | de lecture |
+| `t2-meditation-69-a-saint-etienne` | 335 | àt'y | à t'y | de lecture |
+| `t2-meditation-69-a-saint-etienne` | 336 | délivera | délivrera | du livre |
+| `t2-meditation-69-a-saint-etienne` | 332 | suave ment | suavement | de lecture |
+| `t2-meditation-69-a-saint-etienne` | 334 | fiche ment | richement | de lecture |
+| `t2-meditation-69-a-saint-etienne` | 330 | vous, o mes | vous, ô mes | de lecture |
+| `t2-meditation-70-a-saint-laurent` | 338 | Seigeur | Seigneur | du livre |
+| `t2-meditation-70-a-saint-laurent` | 339 | spirituellé | spirituelle | du livre |
+| `t2-meditation-70-a-saint-laurent` | 340 | conjure, se ¶ conde | conjure, seconde | de lecture |
+| `t2-meditation-70-a-saint-laurent` | 340 | vont « te | vont te | de lecture |
+| `t2-meditation-71-a-saint-martin` | 342 | en moi, Je réchauffer aimes | en moi. Je réchaufferai mes | de lecture |
+| `t2-meditation-72-a-saint-benoit` | 358 | touté l'étendue | toute l'étendue | du livre |
+| `t2-meditation-73-a-saint-dunstan` | 359 | lá défend | la défend | du livre |
+| `t2-meditation-74-a-sainte-marie-madeleine` | 366 | nel'aperceviez | ne l'aperceviez | de lecture |
+| `t2-meditation-74-a-sainte-marie-madeleine` | 369 | Mê voici | Me voici | de lecture |
+| `t2-meditation-75-priere-d-un-eveque` | 375 | spiritue ! | spirituel | du livre |
+
+Gardés : « assiduement », « rassassier », « récélait », « j'éleverai », « me rejouirai-je », « protége », « cortége », « avénement ».
+Laissés, la ponctuation du livre étant douteuse : « la charité de l'homme. que votre propitiation » (XXIII, vue 129), « gardien de sa
+mère. je t'invoque » (LIII, vue 248).
+
 ## Sans image : Petit bréviaire du Sacré-Cœur
 
 Le PDF n'est plus accessible (`A_FOURNIR.md`). Rien n'est corrigé ; fautes de lecture très probables, à voir sur l'image :
