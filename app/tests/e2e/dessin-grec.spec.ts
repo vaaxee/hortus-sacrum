@@ -80,6 +80,8 @@ test('grecque : linteau court en tête, capitales en Caudex livrée par l’app,
 		await page.goto(chemin);
 		const tete = page.locator('.tete-page, .portique').first();
 		await expect(tete).toBeVisible();
+		// la page du saint montre sa tête avant que le calendrier soit lu : le titre vient ensuite
+		await expect(tete.locator('h1')).toBeVisible();
 		// le linteau est un motif posé au-dessus du titre : il n'encadre ni le titre ni l'image, et sa taille ne dépend pas d'eux
 		const l = await tete.evaluate((e) => {
 			const c = getComputedStyle(e, '::before');
