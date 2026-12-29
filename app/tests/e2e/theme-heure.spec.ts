@@ -152,4 +152,12 @@ test('les heures se règlent', async ({ page }) => {
 	await page.getByLabel('Clair à').fill('05:30');
 	await page.getByLabel('Clair à').dispatchEvent('change');
 	await attendre(page, 'jour');
+	// une heure vidée revient à celle d'office, et le champ la montre
+	await page.getByLabel('Sombre à').fill('');
+	await page.getByLabel('Sombre à').dispatchEvent('change');
+	await expect(page.getByLabel('Sombre à')).toHaveValue('17:00');
+	await page.getByLabel('Sombre à').fill('');
+	await page.getByLabel('Sombre à').dispatchEvent('change');
+	await expect(page.getByLabel('Sombre à')).toHaveValue('17:00');
+	expect(await garde(page, 'hs-theme-soir')).toBe('17:00');
 });

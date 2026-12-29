@@ -11,7 +11,7 @@ const ORIGINE = `http://localhost:${PORT}`;
  * l'heure où on les lance. Les trois projets l'éteignent donc (leur thème est celui de `colorScheme`) ; theme-heure.spec.ts
  * la rallume, horloge figée.
  */
-export const BASCULE_ETEINTE = { cookies: [], origins: [{ origin: ORIGINE, localStorage: [{ name: 'hs-theme-heure', value: 'non' }] }] };
+const BASCULE_ETEINTE = { cookies: [], origins: [{ origin: ORIGINE, localStorage: [{ name: 'hs-theme-heure', value: 'non' }] }] };
 
 export default defineConfig({
 	testDir: 'tests/e2e',

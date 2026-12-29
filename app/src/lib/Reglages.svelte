@@ -47,6 +47,11 @@
 		const [hh, mm] = h.split(':');
 		return `${+hh} h${mm === '00' ? '' : ` ${mm}`}`;
 	};
+	/** Une heure vidée (« Effacer » du téléphone) revient à celle d'office : le champ la montre, même si rien n'a changé. */
+	function reglerHeure(quand: 'soir' | 'matin', champ: HTMLInputElement) {
+		reglerBascule({ [quand]: champ.value });
+		champ.value = $basculeHoraire[quand];
+	}
 	const directions: [Direction, string][] = [
 		['latine', 'Latine'],
 		['grecque', 'Grecque, outremer et cobalt']
@@ -245,14 +250,14 @@
 					><span>Sombre à</span><input
 						type="time"
 						value={$basculeHoraire.soir}
-						onchange={(e) => reglerBascule({ soir: e.currentTarget.value })}
+						onchange={(e) => reglerHeure('soir', e.currentTarget)}
 					/></label
 				>
 				<label
 					><span>Clair à</span><input
 						type="time"
 						value={$basculeHoraire.matin}
-						onchange={(e) => reglerBascule({ matin: e.currentTarget.value })}
+						onchange={(e) => reglerHeure('matin', e.currentTarget)}
 					/></label
 				>
 			</div>
