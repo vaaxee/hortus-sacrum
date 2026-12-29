@@ -22,6 +22,15 @@ export interface Jour {
 	fichier_divinum_officium?: string | null;
 	/** Fêtes célébrées dans l'année liturgique de ce jour (ajouté à la lecture : `avecFetes`). */
 	fetes?: FetesCelebrees;
+	/** Le dimanche empêché dont on fait l'office ce jour-là (ajouté à la lecture : `avecReports`). */
+	report?: Report;
+}
+
+/** Un dimanche pris par une fête : sa date, la fête et son rang, tels que le calendrier les donne. */
+export interface Report {
+	dimanche: string;
+	fete: string;
+	rang: string;
 }
 
 /** Clé d'office du sanctoral (« Sancti/03-25 ») → dates où l'année la célèbre (« AAAA-MM-JJ »), translation comprise. */
@@ -40,6 +49,21 @@ export function avecFetes(annee: Jour[]): Jour[] {
 	return annee.map((j) => ({ ...j, fetes }));
 }
 
+const estDimanche = (date: string) => new Date(date + 'T12:00:00').getDay() === 0;
+
+/**
+ * Dimanche dans l'octave de Noël empêché par une fête du 25 au 28 décembre : son office est dit le 30. Le moteur a déjà fait
+ * la translation (table `Transfer` de Divinum Officium) ; ici, on retrouve seulement le dimanche et la fête qui l'a pris,
+ * pour le dire à l'écran. Les dimanches anticipés au samedi le disent déjà dans leur titre.
+ */
+export function avecReports(annee: Jour[]): Jour[] {
+	return annee.map((j) => {
+		if (j.fichier_divinum_officium !== 'Tempora/Nat1-0' || estDimanche(j.date)) return j;
+		const d = annee.findLast((x) => x.date < j.date && estDimanche(x.date));
+		return d ? { ...j, report: { dimanche: d.date, fete: d.office, rang: d.rang } } : j;
+	});
+}
+
 const cache = new Map<number, Promise<Jour[] | null>>();
 
 function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
@@ -47,7 +71,7 @@ function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
 		cache.set(
 			a,
 			fetchFn(`/data/calendar/${a}-${a + 1}.json`)
-				.then((r) => (r.ok ? (r.json() as Promise<Jour[]>).then(avecFetes) : null))
+				.then((r) => (r.ok ? (r.json() as Promise<Jour[]>).then((l) => avecReports(avecFetes(l))) : null))
 				.catch(() => null)
 		);
 	}
@@ -185,6 +209,34 @@ export const RANG: Record<string, string> = {
 	'dim. 1re cl.': 'dimanche de 1re classe',
 	'dim. 2e cl.': 'dimanche de 2e classe'
 };
+
+/**
+ * Rang abrégé à montrer. L'office d'un dimanche dit un autre jour (reporté au 30 décembre, anticipé au samedi) garde son
+ * rite, semi-double (« Officium Dominicæ fit Semiduplex », Rubriques générales du Bréviaire, tit. IV, n. 8) : hors d'un
+ * dimanche, « dimanche » se lirait comme le jour de la semaine. `Jour.rang` ne change pas.
+ */
+export function rangAffiche(j: Pick<Jour, 'date' | 'rang'>): string {
+	return j.rang === 'dim.' && !estDimanche(j.date) ? 'semi-dbl' : j.rang;
+}
+
+/** Le même rang, en clair. */
+export function rangLisible(j: Pick<Jour, 'date' | 'rang'>): string {
+	const r = rangAffiche(j);
+	return RANG[r] ?? r;
+}
+
+/** Phrase de l'app, non liturgique, qui dit pourquoi un jour de semaine porte l'office d'un dimanche. */
+export function noteDuReport(j: Pick<Jour, 'date' | 'office' | 'report'>): string | null {
+	if (!j.report) return null;
+	const jourMois = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
+	const { dimanche, fete, rang } = j.report;
+	const office = j.office.charAt(0).toLowerCase() + j.office.slice(1);
+	return `Le dimanche ${jourMois(dimanche)} est pris par une fête ${RANG[rang] ?? rang} (${fete})\u00a0: l’office du ${office} se dit le ${jourMois(j.date)}.`;
+}
+
+/** Références de la note : la règle (Additiones), puis la table qui fixe le jour. */
+export const SOURCE_DU_REPORT =
+	'Bréviaire romain, Additiones, tit.\u00a0IV, n.\u00a02\u00a0; jour\u00a0: table de Divinum Officium (Divino Afflatu, 1954).';
 
 /**
  * Dévotion de chaque mois (SPEC §3 et décisions du 12 novembre 2026) :

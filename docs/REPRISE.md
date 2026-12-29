@@ -74,6 +74,11 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   (`observances`, `lib/calendrier.ts`), une ligne par libellé, repris mot pour mot : jeûne et abstinence, jeûne, abstinence, et les
   libellés nuancés (« jusqu'à midi », « sauf là où… ») à part. Plus de « Abstinence tous les vendredis » écrit en dur : rien le
   vendredi 25 décembre 2026, et une abstinence hors vendredi serait dite. Aucune donnée touchée.
+- **Dimanche dans l'octave de Noël dit le 30 décembre** (29 déc., branche `claude/note-dimanche-octave`) : quand une fête prend ce
+  dimanche (25 au 28 décembre), l'office du 30 le disait sans explication. Présentation seule : hors d'un dimanche, le rang `dim.` se
+  montre « semi-double » (`rangAffiche`, `rangLisible` dans `lib/calendrier.ts` ; aussi les dimanches anticipés au samedi) ; une note
+  nomme la fête et donne la source (`noteDuReport`, `NoteDuReport.svelte`) sur Aujourd'hui et la page du saint, sans la source en Mois et
+  Semaine. Le champ `report` est ajouté à la lecture (`avecReports`) ; `data/calendar`, `Jour.rang` et le moteur ne changent pas.
 - **Lecture au téléphone** (25 déc., branche `claude/lecture-telephone`) : sous 700 px, le texte suivi est au fer à gauche
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.

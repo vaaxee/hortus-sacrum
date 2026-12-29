@@ -1,6 +1,18 @@
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { anneesPossibles, fetesDes, jourDu, moisDu, observances, type Jour } from './calendrier.ts';
+import {
+	anneesPossibles,
+	avecReports,
+	fetesDes,
+	jourDu,
+	moisDu,
+	noteDuReport,
+	observances,
+	RANG,
+	rangAffiche,
+	rangLisible,
+	type Jour
+} from './calendrier.ts';
 
 /** Un faux serveur : chaque année liturgique y a ses propres jours ; note les fichiers demandés. */
 function serveur(annees: Record<string, string[]>) {
@@ -99,5 +111,62 @@ describe('observances : jeûnes et abstinences du mois, lus dans le calendrier',
 	});
 	it('un mois sans observance : rien', () => {
 		expect(observances([{ date: '2027-04-04', jeune_abstinence: null }])).toEqual([]);
+	});
+});
+
+describe('dimanche dans l’octave de Noël dit le 30 décembre', () => {
+	const dossier = new URL('../../../data/calendar/', import.meta.url);
+	const annees = readdirSync(dossier)
+		.filter((f) => f.endsWith('.json'))
+		.sort()
+		.map((f) => JSON.parse(readFileSync(new URL(f, dossier), 'utf-8')) as Jour[]);
+	const jours = annees.flatMap(avecReports);
+	const enSemaine = (j: Jour) => new Date(j.date + 'T12:00:00').getDay() !== 0;
+
+	it('toutes les années livrées : la note le 30 décembre de 2025, 2026 et 2027, et nul autre jour', () => {
+		expect(jours.filter((j) => noteDuReport(j)).map((j) => [j.date, noteDuReport(j)])).toEqual([
+			[
+				'2025-12-30',
+				'Le dimanche 28 décembre est pris par une fête double de 2e classe (Les Saints Innocents)\u00a0: l’office du dimanche dans l’octave de Noël se dit le 30 décembre.'
+			],
+			[
+				'2026-12-30',
+				'Le dimanche 27 décembre est pris par une fête double de 2e classe (S. Jean, Apôtre et Évangéliste)\u00a0: l’office du dimanche dans l’octave de Noël se dit le 30 décembre.'
+			],
+			[
+				'2027-12-30',
+				'Le dimanche 26 décembre est pris par une fête double de 2e classe (S. Étienne, Protomartyr)\u00a0: l’office du dimanche dans l’octave de Noël se dit le 30 décembre.'
+			]
+		]);
+	});
+	it('Noël un dimanche (hors des années livrées) : la fête de 1re classe est nommée', () => {
+		const jour = (date: string, office: string, rang: string, fichier: string) =>
+			({ date, office, rang, fichier_divinum_officium: fichier }) as Jour;
+		const [, , trente] = avecReports([
+			jour('2033-12-25', 'Nativité de Notre-Seigneur Jésus-Christ', '1re cl.', 'Sancti/12-25'),
+			jour('2033-12-26', 'S. Étienne, Protomartyr', '2e cl.', 'Sancti/12-26'),
+			jour('2033-12-30', 'Dimanche dans l’octave de Noël', 'dim.', 'Tempora/Nat1-0')
+		]);
+		expect(noteDuReport(trente)).toContain('Le dimanche 25 décembre est pris par une fête double de 1re classe (Nativité');
+	});
+	it('l’office d’un dimanche dit en semaine se montre semi-double, le dimanche même reste « dimanche »', () => {
+		const autres = jours.filter((j) => rangAffiche(j) !== j.rang);
+		// trois 30 décembre, et les dimanches après l'Épiphanie anticipés au samedi
+		expect(autres.map((j) => j.date)).toEqual([
+			'2025-12-30',
+			'2026-01-31',
+			'2026-12-30',
+			'2027-01-23',
+			'2027-12-30',
+			'2028-02-12',
+			'2030-02-16',
+			'2031-02-08'
+		]);
+		for (const j of autres) expect(rangLisible(j)).toBe('semi-double');
+		for (const j of jours.filter((x) => !autres.includes(x))) expect(rangLisible(j)).toBe(RANG[j.rang] ?? j.rang);
+		for (const j of jours.filter(enSemaine)) expect(rangLisible(j), j.date).not.toBe('dimanche');
+	});
+	it('n’ajoute que `report` : le nom, le rang et le reste du jour ne changent pas', () => {
+		expect(jours.map(({ report: _, ...j }) => j)).toEqual(annees.flat());
 	});
 });
