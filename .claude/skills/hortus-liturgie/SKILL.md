@@ -34,7 +34,8 @@ réécrire de rubriques. Prérequis : `perl`, `apt-get install -y libcgi-pm-perl
 dans `vendor/do`. Sortie `data/office/breviaire/<AAAA-AAAA>/` ; chargeur `app/src/lib/office/breviaire.ts`
 (`ANNEES_CALCULEES` à compléter pour une nouvelle année). Français en regard : `psautier-fr.ts` rend chaque heure
 (`Office` prop `rendu`) ; un verset de Fillion face aux lignes latines de `ligne_la` à la ligne du verset suivant, même règle
-de partie « Psalmus N(a-b) » que `engine/office/test_psautier_fr.py` ; sans étiquettes (cantiques coupés autrement, Ps 94),
+de partie « Psalmus N(a-b) » que `engine/office/test_psautier_fr.py` ; `ligne_la` (et `rang_la`, la seconde
+de deux lignes de même numéro) vient de la Vulgate, par `engine/recueils/relecture/fillion/aligner.py`, jamais des numéros de DO ; sans étiquettes (cantiques coupés autrement, Ps 94),
 le latin entier puis le français en un bloc ; nombre de lignes différent → jamais de français en face du mauvais latin.
 
 ## Contrôles

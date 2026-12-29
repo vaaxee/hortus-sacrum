@@ -559,3 +559,65 @@ psautiers, de bréviaires, de bibles et de livres de chœur. Licence lue dans la
 | `prophete-monaco` | Initiale D, un prophète, graduel | Lorenzo Monaco, 1409-1410 | [Cleveland Museum of Art, 1949.536](https://clevelandart.org/art/1949.536) | CC0 |
 | `naissance-baptiste-flandes` | La Naissance de saint Jean-Baptiste, et son nom | Juan de Flandes, 1496-1499 | [Cleveland Museum of Art, 1975.3](https://clevelandart.org/art/1975.3) | CC0 |
 | `david-bourdichon` | Le roi David (psaume 50), livre d’heures | Jean Bourdichon, v. 1500 | [Cleveland Museum of Art, 1985.81](https://clevelandart.org/art/1985.81) | CC0 |
+
+## Œuvres faites en France, pour la direction française (29 déc. 2026)
+
+50 œuvres, clé `francaises` du JSON, montrées seulement en direction française (Getty 44, National Gallery 4, Metropolitan 1, Cleveland 1) ; et 95 œuvres du fonds commun, déjà
+sourcées plus haut, marquées `"fr": true` parce que leur musée les dit faites en France ou par un maître français. Licence lue dans les
+données publiques de chaque musée, comme pour les fonds d'or. Toutes regardées une à une, puis sous l'arc brisé.
+
+Écartées : la Madeleine et le saint Pierre de Georges de La Tour (nocturnes presque sans couleur : règle « en couleur seulement »), les
+gravures, les grisailles, et la gouache de Boucher du Metropolitan (1997.95), que le musée range parmi les dessins.
+
+| Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
+|---|---|---|---|---|
+| `annonciation-bourdichon` | L’Annonciation, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.27](https://www.getty.edu/art/collection/object/103S0P) | CC0 |
+| `visitation-bourdichon` | La Visitation, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.41v](https://www.getty.edu/art/collection/object/103S0N) | CC0 |
+| `nativite-bourdichon` | La Nativité, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.51](https://www.getty.edu/art/collection/object/103S0Q) | CC0 |
+| `mages-bourdichon` | L’Adoration des Mages, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.59](https://www.getty.edu/art/collection/object/103S0T) | CC0 |
+| `fuite-bourdichon` | La Fuite en Égypte, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.66](https://www.getty.edu/art/collection/object/105TTX) | CC0 |
+| `crucifixion-bourdichon` | La Crucifixion, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.77](https://www.getty.edu/art/collection/object/105TV0) | CC0 |
+| `pentecote-bourdichon` | La Pentecôte, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.80](https://www.getty.edu/art/collection/object/105TV1) | CC0 |
+| `couronnement-bourdichon` | Le Couronnement de la Vierge, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.72](https://www.getty.edu/art/collection/object/103S0S) | CC0 |
+| `jugement-bourdichon` | Le Christ de douleurs au Jugement dernier, Heures de Catherine | Jean Bourdichon, Tours, v. 1480-1485 | [J. Paul Getty Museum, Los Angeles, 84.ML.746.83](https://www.getty.edu/art/collection/object/105TTZ) | CC0 |
+| `annonciation-spitz` | L’Annonciation | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.50](https://www.getty.edu/art/collection/object/107SH1) | CC0 |
+| `nativite-spitz` | La Nativité | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.84](https://www.getty.edu/art/collection/object/107SH5) | CC0 |
+| `fuite-spitz` | La Fuite en Égypte | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.103v](https://www.getty.edu/art/collection/object/107SH9) | CC0 |
+| `rameaux-spitz` | L’Entrée à Jérusalem | Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.13](https://www.getty.edu/art/collection/object/107SGQ) | CC0 |
+| `agonie-spitz` | L’Agonie au jardin des Oliviers | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.169v](https://www.getty.edu/art/collection/object/107SHF) | CC0 |
+| `arrestation-spitz` | L’Arrestation du Christ | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.170v](https://www.getty.edu/art/collection/object/107SHC) | CC0 |
+| `flagellation-spitz` | La Flagellation | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.172v](https://www.getty.edu/art/collection/object/107SHD) | CC0 |
+| `portement-spitz` | Le Portement de Croix | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.31](https://www.getty.edu/art/collection/object/107SGY) | CC0 |
+| `descente-spitz` | La Descente de Croix | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.181v](https://www.getty.edu/art/collection/object/107SHG) | CC0 |
+| `couronnement-spitz` | Le Couronnement de la Vierge | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.112](https://www.getty.edu/art/collection/object/107SH8) | CC0 |
+| `vierge-spitz` | La Vierge à l’Enfant en majesté | Maître de Spitz, Paris, v. 1420 | [J. Paul Getty Museum, Los Angeles, 94.ML.26.33v](https://www.getty.edu/art/collection/object/107SGX) | CC0 |
+| `vierge-fouquet` | La Vierge à l’Enfant en majesté, Heures de Simon de Varie | Jean Fouquet, Tours, 1455 | [J. Paul Getty Museum, Los Angeles, 85.ML.27.1v](https://www.getty.edu/art/collection/object/103S0H) | CC0 |
+| `patmos-dunois` | Saint Jean à Patmos, Heures de Simon de Varie | Maître de Dunois, Paris, 1455 | [J. Paul Getty Museum, Los Angeles, 85.ML.27.3](https://www.getty.edu/art/collection/object/103S0F) | CC0 |
+| `vierge-trubert` | La Vierge du Buisson ardent | Georges Trubert, Provence, v. 1480-1490 | [J. Paul Getty Museum, Los Angeles, 93.ML.6.154](https://www.getty.edu/art/collection/object/103RX9) | CC0 |
+| `presentation-bourdichon` | La Présentation au Temple, Heures de Louis XII | Jean Bourdichon, Tours, 1498-1499 | [J. Paul Getty Museum, Los Angeles, 2004.66](https://www.getty.edu/art/collection/object/1097M7) | CC0 |
+| `messe-gregoire-poncher` | La Messe de saint Grégoire, Heures de Denise Poncher | Maître de Jacques de Besançon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.55v](https://www.getty.edu/art/collection/object/109G4H) | CC0 |
+| `derision-poncher` | Le Christ aux outrages, Heures de Denise Poncher | Maître du Cardinal de Bourbon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.60v](https://www.getty.edu/art/collection/object/109G4N) | CC0 |
+| `vierge-poncher` | La Vierge dans une nuée d’anges, avec sainte Barbe et sainte Catherine, Heures de Denise Poncher | Maître de la Chronique scandaleuse, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.64](https://www.getty.edu/art/collection/object/109G4E) | CC0 |
+| `pieta-poncher` | La Vierge de pitié, Heures de Denise Poncher | Maître de Jacques de Besançon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.39](https://www.getty.edu/art/collection/object/109G4F) | CC0 |
+| `tombeau-poncher` | La Mise au tombeau, Heures de Denise Poncher | Maître du Cardinal de Bourbon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.135v](https://www.getty.edu/art/collection/object/109G59) | CC0 |
+| `bapteme-poncher` | Le Baptême du Christ, Heures de Denise Poncher | Maître du Cardinal de Bourbon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.109v](https://www.getty.edu/art/collection/object/109G4Z) | CC0 |
+| `joseph-poncher` | L’Ange apparaît à saint Joseph, Heures de Denise Poncher | Maître du Cardinal de Bourbon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.102](https://www.getty.edu/art/collection/object/109G4R) | CC0 |
+| `anne-poncher` | Sainte Anne apprend à lire à la Vierge, Heures de Denise Poncher | Maître du Cardinal de Bourbon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.123](https://www.getty.edu/art/collection/object/109G53) | CC0 |
+| `michel-poncher` | Saint Michel et le dragon, Heures de Denise Poncher | Maître de Jacques de Besançon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.205v](https://www.getty.edu/art/collection/object/109G5F) | CC0 |
+| `jean-baptiste-poncher` | Saint Jean-Baptiste, Heures de Denise Poncher | Maître de Jacques de Besançon, Paris, v. 1500 | [J. Paul Getty Museum, Los Angeles, 2011.40.206](https://www.getty.edu/art/collection/object/109G5H) | CC0 |
+| `annonciation-champaigne` | L’Annonciation | Philippe de Champaigne, v. 1644 | [The Metropolitan Museum of Art, New York, 2004.31](https://www.metmuseum.org/art/collection/search/438724) | domaine public |
+| `famille-poussin` | La Sainte Famille à l’escalier | Nicolas Poussin, 1648 | [Cleveland Museum of Art, 1981.18](https://clevelandart.org/art/1981.18) | CC0 |
+| `bapteme-poussin` | Le Baptême du Christ | Nicolas Poussin, 1641-1642 | [National Gallery of Art, Washington, 1946.7.14](https://www.nga.gov/collection/art-object-page.32692.html) | CC0 |
+| `vierge-vouet` | La Vierge à l’Enfant | Simon Vouet, 1633 | [National Gallery of Art, Washington, 2016.20.1](https://www.nga.gov/collection/art-object-page.206070.html) | CC0 |
+| `crucifixion-le-sueur` | La Crucifixion | Eustache Le Sueur, v. 1650-1655 | [J. Paul Getty Museum, Los Angeles, 2019.21](https://www.getty.edu/art/collection/object/109PKJ) | CC0 |
+| `augustin-champaigne` | Saint Augustin dans son étude, foulant aux pieds les hérétiques | Philippe de Champaigne, v. 1642 | [J. Paul Getty Museum, Los Angeles, 2026.9](https://www.getty.edu/art/collection/object/27N2ZE) | CC0 |
+| `andre-le-brun` | Le Martyre de saint André | Charles Le Brun, 1646-1647 | [J. Paul Getty Museum, Los Angeles, 84.PA.669](https://www.getty.edu/art/collection/object/103RGC) | CC0 |
+| `laurent-champaigne` | Le Martyre de saint Laurent | Jean-Baptiste de Champaigne, v. 1660 | [National Gallery of Art, Washington, 1998.68.1](https://www.nga.gov/collection/art-object-page.106362.html) | CC0 |
+| `jerome-vouet` | Saint Jérôme et l’Ange | Simon Vouet, v. 1622-1625 | [National Gallery of Art, Washington, 1961.9.52](https://www.nga.gov/collection/art-object-page.46151.html) | CC0 |
+| `agonie-rousselet` | L’Agonie au jardin des Oliviers, Prières de la messe | Jean-Pierre Rousselet, Paris, v. 1720-1730 | [J. Paul Getty Museum, Los Angeles, 83.MG.83.2v](https://www.getty.edu/art/collection/object/105V7H) | CC0 |
+| `elevation-rousselet` | L’Élévation de la Croix, Prières de la messe | Jean-Pierre Rousselet, Paris, v. 1720-1730 | [J. Paul Getty Museum, Los Angeles, 83.MG.83.19v](https://www.getty.edu/art/collection/object/105V7J) | CC0 |
+| `agonie-heures-paris` | L’Agonie au jardin des Oliviers | Paris, 1544 | [J. Paul Getty Museum, Los Angeles, 83.ML.116.13v](https://www.getty.edu/art/collection/object/105VY5) | CC0 |
+| `agonie-lambert` | L’Agonie au jardin des Oliviers | Maître de Guillaume Lambert, Lyon, v. 1480-1490 | [J. Paul Getty Museum, Los Angeles, 86.MN.730.21](https://www.getty.edu/art/collection/object/105TGS) | CC0 |
+| `resurrection-paris-1410` | La Résurrection | Paris, v. 1410 | [J. Paul Getty Museum, Los Angeles, 89.ML.3.32v](https://www.getty.edu/art/collection/object/103RY5) | CC0 |
+| `resurrection-paris-1400` | La Résurrection | Paris, v. 1400-1410 | [J. Paul Getty Museum, Los Angeles, 83.ML.100.73v](https://www.getty.edu/art/collection/object/105VF4) | CC0 |
+| `michel-luxembourg` | Saint Michel terrassant le démon | Maître de Jacques de Luxembourg, France, v. 1466-1470 | [J. Paul Getty Museum, Los Angeles, 83.ML.107.128](https://www.getty.edu/art/collection/object/105VRE) | CC0 |

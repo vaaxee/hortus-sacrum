@@ -18,7 +18,9 @@
 	import { invocationLatine } from '#lib/invocations-latines.ts';
 	import { JACULATOIRES } from '#lib/liste.ts';
 	import { indexDesValeurs } from '#lib/dimensions.ts';
+	import { quantieme } from '#lib/dates-profil.ts';
 	import { rendre } from '#lib/markup.ts';
+	import { eloges, rendreEloge } from '#lib/martyrologe.ts';
 	import { creer, enregistrer } from '#lib/db.ts';
 	import { occurrenceDu } from '#lib/pratiques.ts';
 	import type { Coche, Fait, FetePerso, NoteJour, Rang } from '#lib/types.ts';
@@ -43,7 +45,7 @@
 	import Accueil from '#lib/design/Accueil.svelte';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
 	import CarteCommunion from '#lib/design/CarteCommunion.svelte';
-	import type { GenreDeCarte } from '#lib/communion.ts';
+	import { cartesDuJour, type GenreDeCarte } from '#lib/communion.ts';
 	import { couronnesDeLaBase, marquerVue, vues, type Couronne } from '#lib/couronnes.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { chargerIndulgences, enClair, enJours, type Indulgences } from '#lib/indulgences.ts';
@@ -89,10 +91,8 @@
 	/** Ce que le jour porte d'ornement : la mesure unique de calendrier.ts. */
 	const degre = $derived(jour ? solennite(jour) : 'ordinaire');
 	const fete = $derived(degre === 'premiere' || degre === 'deuxieme');
-	const CARTES: [GenreDeCarte, string][] = [
-		['communion', 'Communion'],
-		['spirituelle', 'Communion spirituelle']
-	];
+	const NOM_DE_LA_CARTE: Record<GenreDeCarte, string> = { communion: 'Communion', spirituelle: 'Communion spirituelle' };
+	const offertes = $derived(jour ? cartesDuJour(jour) : null);
 	const MOMENTS: [Moment, string][] = [
 		['matin', 'Matin'],
 		['journee', 'Au fil du jour'],
@@ -274,10 +274,7 @@
 		return () => db.fetes.where('[mois+jour]').equals(md).toArray();
 	}, [] as FetePerso[]);
 	const fetesDuJour = $derived(fetes.v.filter((f) => !f.supprimeLe));
-	const anniversaire = (f: FetePerso) =>
-		f.annee && d.getFullYear() > f.annee
-			? `, ${d.getFullYear() - f.annee}${d.getFullYear() - f.annee === 1 ? 'er' : 'e'} anniversaire`
-			: '';
+	const elogesDuJour = $derived(eloges(jour?.martyrologe ?? []));
 
 	// note du jour
 	const note = vivantSelon(
@@ -468,7 +465,7 @@
 		{#key nouvelle.id}<CarteCouronne c={nouvelle} fermer={rendreGrace} />{/key}
 	</div>
 {/if}
-{#if jour && carte}
+{#if jour && carte && offertes?.cartes.includes(carte)}
 	{#key carte}
 		<CarteCommunion
 			genre={carte}
@@ -511,7 +508,7 @@
 			</Arche>
 
 			<div class="cartes" role="group" aria-label="Cartes de communion">
-				{#each CARTES as [genre, nom] (genre)}
+				{#each offertes?.cartes ?? [] as genre (genre)}
 					{@const o = illustrations && oeuvreDeLaCarte(illustrations, genre, jour)}
 					<button class="brut vers-carte" onclick={() => ouvrirCarte(genre)}>
 						<img
@@ -522,13 +519,14 @@
 							style:object-position={o ? cadrage(o) : null}
 							style:background={o ? derriere(o) : null}
 						/>
-						<span>{nom}</span>
+						<span>{NOM_DE_LA_CARTE[genre]}</span>
 					</button>
 				{/each}
 			</div>
+			{#if offertes?.regle}<p class="regle-communion">{offertes.regle}</p>{/if}
 
 			{#each fetesDuJour as f (f.id)}
-				<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{anniversaire(f)}</p>
+				<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{quantieme(f, d.getFullYear())}</p>
 				{#if actionsDeGraces(f.profil, jr?.textes).length}
 					<p class="graces petit">
 						<span class="pc rub">En action de grâces :</span>
@@ -584,7 +582,7 @@
 					</summary>
 					<div
 						class="avancement interface temps"
-						title="Durée estimée d’après les pages du jour ; chaque durée se règle dans « Régler le programme »"
+						title="Durée estimée d’après les pages du jour ; chaque durée se règle dans «&nbsp;Régler le programme&nbsp;»"
 					>
 						<span class="etiquette">Temps de prière</span>
 						<span class="trait"><span style="width: {minutes.tout ? (100 * minutes.fait) / minutes.tout : 0}%"></span></span>
@@ -641,7 +639,7 @@
 					{/if}
 					{#if jr?.a_fournir.length}
 						<p class="aide">
-							À transcrire pour ce jour : {jr.a_fournir.map((a) => a.quoi).join(' ; ')}.
+							Textes encore à trouver pour ce jour : {jr.a_fournir.map((a) => a.quoi).join(' ; ')}.
 						</p>
 					{/if}
 					<div class="seuils interface" role="group" aria-label="Jour chargé : quelles dévotions afficher">
@@ -763,20 +761,21 @@
 			<details class="martyrologe">
 				<summary>
 					<span class="pc">Martyrologe</span>
-					<span class="etiquette">{jour.martyrologe.length} éloge{jour.martyrologe.length > 1 ? 's' : ''} · les saints de ce jour</span>
+					<span class="etiquette">{elogesDuJour.length} éloge{elogesDuJour.length > 1 ? 's' : ''} · les saints de ce jour</span>
 				</summary>
 				<SaintDuJour {date} {jour} />
-				{#each jour.martyrologe as m, i (i)}
+				{#each elogesDuJour as m, i (i)}
 					{@const inv = invocation(m.texte)}
 					{@const la = invocationLatine(m.texte_la)?.texte ?? nomLatin(m.texte_la)}
 					<details class="eloge">
 						<summary>
-							{#if inv}<span class="invocation">{inv.texte}</span>{:else}<span class="invocation sans">{m.texte.split(/[.,]/)[0]}…</span
+							{#if inv}<span class="invocation">{inv.texte}</span>{:else if m.texte}<span class="invocation sans"
+									>{m.texte.split(/[.,]/)[0]}…</span
 								>{/if}
 							{#if la}<span class="nom-latin" lang="la">{la}</span>{/if}
 						</summary>
-						<p class="texte">{m.texte}</p>
-						{#if m.texte_la}<p class="texte" lang="la">{m.texte_la}</p>{/if}
+						{#if m.texte}<div class="texte">{@html rendreEloge(m.texte)}</div>{/if}
+						{#if m.texte_la}<div class="texte" lang="la">{@html rendreEloge(m.texte_la)}</div>{/if}
 					</details>
 				{/each}
 				<p class="tous"><span class="rub">✠</span> {TOUS_LES_SAINTS}</p>
@@ -945,6 +944,13 @@
 		text-align: left;
 		cursor: pointer;
 	}
+	.regle-communion {
+		margin: var(--hs-e2) 0 0;
+		text-align: center;
+		text-wrap: balance;
+		font-size: var(--hs-t0);
+		color: var(--hs-encre-douce);
+	}
 	.vers-carte:hover {
 		background: color-mix(in srgb, var(--hs-lapis) 8%, transparent);
 	}
@@ -1052,6 +1058,7 @@
 	}
 	.acces-examen {
 		margin: var(--hs-e3) 0;
+		color: var(--hs-encre-douce);
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
 		letter-spacing: var(--hs-chasse-interface);
@@ -1064,7 +1071,7 @@
 		letter-spacing: var(--hs-chasse-interface);
 	}
 	/* discret : la couleur du texte, le soulignement seul dit le lien */
-	.laissees a {
+	:is(.laissees, .acces-examen) a {
 		color: inherit;
 	}
 	.regler {

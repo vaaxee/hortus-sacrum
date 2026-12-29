@@ -184,7 +184,7 @@
   "titre": "Acte de résignation (sainte Gertrude, trad. d'Alcantara)",
   "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
   "categorie": "",
-  "usage": "IIIe partie : abandon à la volonté de Dieu, et prière à ajouter sous la menace de l'adversité. Dans cette dernière, un mot manque à l'impression (« je l'accepterai de votre » / « avec une entière bonne volonté », p. 111-112) : gardé tel quel.",
+  "usage": "IIIe partie : abandon à la volonté de Dieu, et prière à ajouter sous la menace de l'adversité. Dans cette dernière, un mot manque dans le livre (« je l'accepterai de votre » / « avec une entière bonne volonté », p. 111-112).",
   "indulgence": "",
   "source": {
    "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
@@ -193,11 +193,12 @@
    "page": "109-112 (vues 121-124)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "resignation.md",
   "texte": "p3",
   "debut": "ACTE DE RÉSIGNATION.",
-  "fin": null
+  "fin": null,
+  "note_interne": "Dans cette dernière, un mot manque à l'impression (« je l'accepterai de votre » / « avec une entière bonne volonté », p. 111-112) : gardé tel quel."
  },
  {
   "id": "alcantara1867:confession-des-peches",

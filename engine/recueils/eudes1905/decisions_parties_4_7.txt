@@ -36,3 +36,7 @@ p. 563 | « Montrez que vous / vous êtes Mère » | un seul « vous » | doubl�
 p. 563 | renvoi « Luc. XXIII, 43 » (Pater, in manus tuas) | « Luc. XXIII, 46 » | verset cité ; l'imprimé donne 46 p. 535
 p. 566 | « Onmia » | « Omnia » | coquille de l'imprimeur
 # 7e partie, écartés comme instructions : § I, XII, XIV, XVIII.
+# Second regard du 29 déc. (20 pages au hasard) : aucun mot fautif ; corrections de l'imprimé qui manquaient ici :
+p. 420 | « divine. admirable » (signe usé) | « divine, admirable » | énumération
+p. 421, 497 | points tombés après « votre Père » et « mystères » | rétablis | blanc à leur place, majuscule ensuite
+p. 491 | « afin d'honorer lui même » | « lui-même » | trait d'union absent de l'imprimé

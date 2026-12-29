@@ -4,7 +4,7 @@
   "titre": "Élévation à Jésus pour le matin (saint Jean Eudes, Royaume de Jésus, I, § V)",
   "partie": "Prières de saint Jean Eudes",
   "categorie": "",
-  "usage": "Le matin : adoration, remerciement de la nuit, offrande de soi et de toutes ses actions, acceptation des peines de la journée, renoncement aux tentations. Plus développée que les actes du matin de l'Exercice de piété (eudes1906:exercice-du-matin).",
+  "usage": "Le matin : adoration, remerciement de la nuit, offrande de soi et de toutes ses actions, acceptation des peines de la journée, renoncement aux tentations. Plus développée que les actes du matin de l'Exercice de piété (« Exercice pour le matin (saint Jean Eudes, Exercice de piété) »).",
   "indulgence": "",
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, première partie",
@@ -16,7 +16,8 @@
   "fichiers": [
    "elevation-matin.md"
   ],
-  "revision": 1
+  "revision": 2,
+  "note_interne": "Plus développée que les actes du matin de l'Exercice de piété (eudes1906:exercice-du-matin)."
  },
  {
   "id": "eudes1905:autre-elevation-sanctifier-actions",
@@ -61,7 +62,7 @@
   "titre": "Exercice pour le soir : remerciement, examen, actes de contrition, offrande du repos (saint Jean Eudes, Royaume de Jésus, I, § IX-XII)",
   "partie": "Prières de saint Jean Eudes",
   "categorie": "",
-  "usage": "Le soir, un quart d'heure à genoux : exercice de remerciement, examen de conscience, actes de contrition, offrande du repos, prière en se couchant. Rédaction plus ample que l'exercice du soir de l'Exercice de piété (eudes1906:exercice-du-soir).",
+  "usage": "Le soir, un quart d'heure à genoux : exercice de remerciement, examen de conscience, actes de contrition, offrande du repos, prière en se couchant. Rédaction plus ample que l'exercice du soir de l'Exercice de piété (« Exercice pour le soir (saint Jean Eudes, Exercice de piété) »).",
   "indulgence": "",
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, première partie",
@@ -73,14 +74,15 @@
   "fichiers": [
    "exercice-soir.md"
   ],
-  "revision": 1
+  "revision": 2,
+  "note_interne": "Rédaction plus ample que l'exercice du soir de l'Exercice de piété (eudes1906:exercice-du-soir)."
  },
  {
   "id": "eudes1905:demander-la-contrition",
   "titre": "Pour demander à Dieu la contrition ; actes de contrition (saint Jean Eudes, Royaume de Jésus, I, § XVI-XVII)",
   "partie": "Prières de saint Jean Eudes",
   "categorie": "",
-  "usage": "Pour la confession ou quand on est tombé : prière pour obtenir la contrition, puis onze actes de contrition et l'acte du publicain. Autre rédaction que l'acte de contrition de l'Exercice de piété (eudes1906:confession-et-communion).",
+  "usage": "Pour la confession ou quand on est tombé : prière pour obtenir la contrition, puis onze actes de contrition et l'acte du publicain. Autre rédaction que l'acte de contrition de l'Exercice de piété (« Exercice pour la confession et la communion (saint Jean Eudes, Exercice de piété) »).",
   "indulgence": "",
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, première partie",
@@ -92,7 +94,8 @@
   "fichiers": [
    "contrition.md"
   ],
-  "revision": 1
+  "revision": 2,
+  "note_interne": "Autre rédaction que l'acte de contrition de l'Exercice de piété (eudes1906:confession-et-communion)."
  },
  {
   "id": "eudes1905:elevation-avant-la-communion",
@@ -118,7 +121,7 @@
   "titre": "Élévation à Jésus après la sainte Communion (saint Jean Eudes, Royaume de Jésus, I, § XX)",
   "partie": "Prières de saint Jean Eudes",
   "categorie": "",
-  "usage": "Après la communion : adoration, action de grâces, donation de soi-même, prière pour les personnes recommandées (N.N.). Le paragraphe qui suit (médaille des indulgences de saint Charles) et les trois actes du § XXI (déjà eudes1906:trois-actes-en-tout-temps) ne sont pas repris.",
+  "usage": "Après la communion : adoration, action de grâces, donation de soi-même, prière pour les personnes recommandées (N.N.). Le paragraphe qui suit (médaille des indulgences de saint Charles) et les trois actes du § XXI (déjà « Trois actes d'adoration, d'oblation et d'amour vers Jésus ; oraison à la sainte Vierge ; élévation sur les mystères de Jésus (saint Jean Eudes, Exercice de piété) ») ne sont pas repris.",
   "indulgence": "",
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, première partie",
@@ -130,7 +133,8 @@
   "fichiers": [
    "elevation-apres-communion.md"
   ],
-  "revision": 1
+  "revision": 2,
+  "note_interne": "Le paragraphe qui suit (médaille des indulgences de saint Charles) et les trois actes du § XXI (déjà eudes1906:trois-actes-en-tout-temps) ne sont pas repris."
  },
  {
   "id": "eudes1905:professions-chretiennes",

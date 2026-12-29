@@ -148,7 +148,7 @@
   "titre": "De l'esprit de sacrifice, en plusieurs occasions de la journée",
   "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
   "categorie": "",
-  "usage": "Quand l'heure sonne, quand on sent son corps s'user, en voyant les arbres dépouillés, les astres, les fleuves. L'instruction qui précède n'est pas reprise.",
+  "usage": "Quand l'heure sonne, quand on sent son corps s'user, en voyant les arbres dépouillés, les astres, les fleuves.",
   "indulgence": "",
   "latin": "",
   "source": {
@@ -157,7 +157,9 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 237-239 (vues 127-128)"
   },
-  "fichier": "esprit-de-sacrifice.md"
+  "fichier": "esprit-de-sacrifice.md",
+  "note_interne": "L'instruction qui précède n'est pas reprise.",
+  "revision": 1
  },
  {
   "id": "olier1856:avant-le-repas",
@@ -276,7 +278,7 @@
   "titre": "Pratique pour le coucher, après la prière du soir",
   "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
   "categorie": "",
-  "usage": "En se couchant. L'instruction sur l'Extrême-Onction qui précède n'est pas reprise.",
+  "usage": "En se couchant.",
   "indulgence": "",
   "latin": "",
   "source": {
@@ -285,7 +287,9 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 255 (vue 136)"
   },
-  "fichier": "au-coucher.md"
+  "fichier": "au-coucher.md",
+  "note_interne": "L'instruction sur l'Extrême-Onction qui précède n'est pas reprise.",
+  "revision": 1
  },
  {
   "id": "olier1856:pendant-la-maladie",
@@ -436,7 +440,7 @@
   "titre": "Exercice pour honorer Jésus-Christ vivant en la très-sainte Vierge",
   "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
   "categorie": "",
-  "usage": "Pour honorer Jésus-Christ vivant en la très-sainte Vierge. L'instruction qui précède n'est pas reprise.",
+  "usage": "Pour honorer Jésus-Christ vivant en la très-sainte Vierge.",
   "indulgence": "",
   "latin": "",
   "source": {
@@ -445,7 +449,9 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 281-282 (vue 149)"
   },
-  "fichier": "jesus-vivant-en-marie.md"
+  "fichier": "jesus-vivant-en-marie.md",
+  "note_interne": "L'instruction qui précède n'est pas reprise.",
+  "revision": 1
  },
  {
   "id": "olier1856:priere-du-matin",
@@ -461,7 +467,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 169-171 (vues 91-92)"
   },
-  "fichier": "priere-du-matin.md"
+  "fichier": "priere-du-matin.md",
+  "revision": 1
  },
  {
   "id": "olier1856:priere-du-matin-trinite",
@@ -478,7 +485,8 @@
    "page": "col. 171-173 (vues 92-93)"
   },
   "note_interne": "Col. 172 : « vivre en pénitents à mourir en criminels », sans virgule dans l'imprimé, gardé.",
-  "fichier": "priere-du-matin-trinite.md"
+  "fichier": "priere-du-matin-trinite.md",
+  "revision": 1
  },
  {
   "id": "olier1856:priere-du-matin-trinite-2",
@@ -494,7 +502,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 173 (vue 93)"
   },
-  "fichier": "priere-du-matin-trinite-2.md"
+  "fichier": "priere-du-matin-trinite-2.md",
+  "revision": 1
  },
  {
   "id": "olier1856:exercice-du-matin-porter-sa-croix",
@@ -511,7 +520,8 @@
    "page": "col. 176-177 (vues 94-95)"
   },
   "note_interne": "Col. 177 : point final absent après « pour le glorifier », rétabli.",
-  "fichier": "exercice-du-matin-porter-sa-croix.md"
+  "fichier": "exercice-du-matin-porter-sa-croix.md",
+  "revision": 1
  },
  {
   "id": "olier1856:offrande-du-matin",
@@ -527,7 +537,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 178 (vue 95)"
   },
-  "fichier": "offrande-du-matin.md"
+  "fichier": "offrande-du-matin.md",
+  "revision": 1
  },
  {
   "id": "olier1856:sentiments-de-jesus-hostie",
@@ -543,7 +554,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 181-183 (vues 97-98)"
   },
-  "fichier": "sentiments-de-jesus-hostie.md"
+  "fichier": "sentiments-de-jesus-hostie.md",
+  "revision": 1
  },
  {
   "id": "olier1856:saint-office",
@@ -559,7 +571,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 185-186 (vue 99)"
   },
-  "fichier": "saint-office.md"
+  "fichier": "saint-office.md",
+  "revision": 1
  },
  {
   "id": "olier1856:avant-la-communion",
@@ -575,7 +588,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 191-194 (vues 104-105)"
   },
-  "fichier": "avant-la-communion.md"
+  "fichier": "avant-la-communion.md",
+  "revision": 1
  },
  {
   "id": "olier1856:pendant-et-apres-la-communion",
@@ -592,7 +606,8 @@
    "page": "col. 194-198 (vues 105-107)"
   },
   "note_interne": "Col. 196 : signe final perdu après « en vous-même », point rétabli.",
-  "fichier": "pendant-et-apres-la-communion.md"
+  "fichier": "pendant-et-apres-la-communion.md",
+  "revision": 1
  },
  {
   "id": "olier1856:chapelet-grandeurs-de-la-sainte-vierge",
@@ -608,7 +623,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 219-222 (vues 118-119)"
   },
-  "fichier": "chapelet-grandeurs-de-la-sainte-vierge.md"
+  "fichier": "chapelet-grandeurs-de-la-sainte-vierge.md",
+  "revision": 1
  },
  {
   "id": "olier1856:chapelet-autre-maniere",
@@ -624,7 +640,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 222-223 (vues 119-120)"
   },
-  "fichier": "chapelet-autre-maniere.md"
+  "fichier": "chapelet-autre-maniere.md",
+  "revision": 1
  },
  {
   "id": "olier1856:priere-du-soir",
@@ -640,7 +657,8 @@
    "url": "https://archive.org/details/uvrescompltesru00oliegoog",
    "page": "col. 223-226 (vues 120-121)"
   },
-  "fichier": "priere-du-soir.md"
+  "fichier": "priere-du-soir.md",
+  "revision": 1
  },
  {
   "id": "olier1856:autre-priere-du-soir",
@@ -657,6 +675,7 @@
    "page": "col. 226 (vue 121)"
   },
   "note_interne": "Col. 226 : point final absent après « fautes présentes », rétabli.",
-  "fichier": "autre-priere-du-soir.md"
+  "fichier": "autre-priere-du-soir.md",
+  "revision": 1
  }
 ]

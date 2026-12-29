@@ -4,7 +4,7 @@
   "titre": "Exercice pour le matin (saint Jean Eudes, Exercice de piété)",
   "partie": "Prières de saint Jean Eudes",
   "categorie": "",
-  "usage": "Le matin : ce qu'il faut faire étant éveillé, en s'habillant, étant habillé ; cinq actes à genoux (adoration, remerciement, contrition, donation de soi-même à Notre-Seigneur, oblation à la sainte Vierge et aux Saints) ; manière de dire saintement le Pater, l'Ave, le Credo et le Confiteor (latin et français) ; bénédiction de Jésus et de Marie. Les deux notes des éditeurs de 1906 (p. 298-299) ne sont pas reprises.",
+  "usage": "Le matin : ce qu'il faut faire étant éveillé, en s'habillant, étant habillé ; cinq actes à genoux (adoration, remerciement, contrition, donation de soi-même à Notre-Seigneur, oblation à la sainte Vierge et aux Saints) ; manière de dire saintement le Pater, l'Ave, le Credo et le Confiteor (latin et français) ; bénédiction de Jésus et de Marie.",
   "indulgence": "",
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Exercice de piété contenant en abrégé les choses principales qui sont nécessaires pour vivre chrétiennement et saintement », I. Exercice pour le matin",
@@ -16,7 +16,8 @@
   "fichiers": [
    "exercice-matin.md"
   ],
-  "revision": 1
+  "revision": 2,
+  "note_interne": "Les deux notes des éditeurs de 1906 (p. 298-299) ne sont pas reprises."
  },
  {
   "id": "eudes1906:exercice-durant-la-journee",
@@ -42,7 +43,7 @@
   "titre": "Exercice pour le soir (saint Jean Eudes, Exercice de piété)",
   "partie": "Prières de saint Jean Eudes",
   "categorie": "",
-  "usage": "Le soir : adoration, remerciement, examen, acte de contrition, Pater, Ave, Credo et Confiteor ; bénédiction de Jésus et de Marie ; offrande du repos ; ce qu'il faut faire en se couchant. La note des éditeurs de 1906 (p. 305) n'est pas reprise.",
+  "usage": "Le soir : adoration, remerciement, examen, acte de contrition, Pater, Ave, Credo et Confiteor ; bénédiction de Jésus et de Marie ; offrande du repos ; ce qu'il faut faire en se couchant.",
   "indulgence": "",
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Exercice de piété contenant en abrégé les choses principales qui sont nécessaires pour vivre chrétiennement et saintement », III. Exercice pour le soir",
@@ -54,7 +55,8 @@
   "fichiers": [
    "exercice-soir.md"
   ],
-  "revision": 1
+  "revision": 2,
+  "note_interne": "La note des éditeurs de 1906 (p. 305) n'est pas reprise."
  },
  {
   "id": "eudes1906:confession-et-communion",
@@ -161,14 +163,15 @@
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Exercice de piété », § VI",
    "edition": "Vannes, imprimerie Lafolye frères, 1906 (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
-   "page": "322-327 (vues 330-335 ; « Eccli., XV, 112 », ainsi imprimé)",
+   "page": "322-327 (vues 330-335)",
    "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%202).pdf"
   },
   "latin": "",
   "fichiers": [
    "moyens-de-salut.md"
   ],
-  "revision": 1
+  "revision": 1,
+  "note_interne": "« Eccli., XV, 112 », ainsi imprimé"
  },
  {
   "id": "eudes1906:paradis-de-la-terre",
@@ -199,14 +202,15 @@
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Exercice de piété », § VIII",
    "edition": "Vannes, imprimerie Lafolye frères, 1906 (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
-   "page": "334-344 (vues 342-352 ; non repris : litanies de la sainte Vierge, De profundis, Fidelium et Sub tuum, p. 340-342, et les Commandements, p. 344-345 ; « Sanc'o », p. 341, et « Q e », p. 344 : lettre mal venue rétablie ; « in sæculorum », p. 341, ainsi imprimé ; « distintion » corrigé, p. 336)",
+   "page": "334-344 (vues 342-352)",
    "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%202).pdf"
   },
   "latin": "",
   "fichiers": [
    "priere-en-famille.md"
   ],
-  "revision": 1
+  "revision": 1,
+  "note_interne": "non repris : litanies de la sainte Vierge, De profundis, Fidelium et Sub tuum, p. 340-342, et les Commandements, p. 344-345 ; « Sanc'o », p. 341, et « Q e », p. 344 : lettre mal venue rétablie ; « in sæculorum », p. 341, ainsi imprimé ; « distintion » corrigé, p. 336"
  },
  {
   "id": "eudes1906:dix-commandements-de-saint-elzear",
@@ -218,14 +222,15 @@
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Exercice de piété », § VIII",
    "edition": "Vannes, imprimerie Lafolye frères, 1906 (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
-   "page": "345-346 (vues 353-354 ; le VIIIe est numéroté VII, corrigé)",
+   "page": "345-346 (vues 353-354)",
    "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%202).pdf"
   },
   "latin": "",
   "fichiers": [
    "saint-elzear.md"
   ],
-  "revision": 1
+  "revision": 1,
+  "note_interne": "le VIIIe est numéroté VII, corrigé"
  },
  {
   "id": "eudes1906:litanies-de-l-enfant-jesus",
@@ -256,15 +261,16 @@
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Exercice de piété », § IX",
    "edition": "Vannes, imprimerie Lafolye frères, 1906 (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
-   "page": "358-360 (vues 366-368 ; explication, p. 352-358, non reprise)",
+   "page": "358-360 (vues 366-368)",
    "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%202).pdf"
   },
-  "latin": "",
+  "latin": "Ave Maria, Filia Dei Patris.\nAve Maria, Mater Dei Filii.\nAve Maria, Sponsa Spiritus sancti.\nAve Maria, Templum totius Divinitatis.\nAve Maria, candidum Lilium fulgidæ semperque tranquillæ Trinitatis.\nAve Maria, Rosa præfulgida cælicæ amœnitatis.\nAve Maria, Virgo virginum, Virgo fidelis, de qua nasci et de cujus lacte pasci Rex cælorum voluit.\nAve Maria, Regina Martyrum, cujus animam doloris gladius pertransivit.\nAve Maria, Domina mundi, cui data est omnis potestas in cælo et in terra.\nAve Maria, Regina cordis mei, Mater, vita, dulcedo, et spes mea charissima.\nAve Maria, Mater amabilis.\nAve Maria, Mater admirabilis.\nAve Maria, Mater misericordiæ.\n\nGratia plena, Dominus tecum.\nBenedicta tu in mulieribus.\nEt benedictus fructus ventris tui Jesus.\nEt benedictus sponsus tuus Joseph.\nEt benedictus pater tuus Joachim.\nEt benedicta mater tua Anna.\nEt benedictus filius tuus Joannes.\nEt benedictus Angelus tuus Gabriel.\nEt benedictus Pater æternus, qui te elegit.\nEt benedictus Filius, qui te amavit.\nEt benedictus Spiritus sanctus, qui te sponsavit.\nEt benedicti in æternum omnes qui benedicunt tibi et qui diligunt te.\n\nNos cum Prole pia benedicat Virgo Maria. Amen.",
   "fichiers": [
    "salutation-sainte-vierge.md"
   ],
   "revision": 1,
-  "fichier_latin": "salutation-sainte-vierge.la.md"
+  "fichier_latin": "salutation-sainte-vierge.la.md",
+  "note_interne": "explication, p. 352-358, non reprise"
  },
  {
   "id": "eudes1906:salutation-au-saint-coeur-de-jesus-et-de-marie",
@@ -276,14 +282,15 @@
   "source": {
    "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. II, « Exercice de piété », § X",
    "edition": "Vannes, imprimerie Lafolye frères, 1906 (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
-   "page": "365-367 (vues 373-375 ; explication, p. 361-365, non reprise)",
+   "page": "365-367 (vues 373-375)",
    "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%202).pdf"
   },
-  "latin": "",
+  "latin": "Ave Cor sanctissimum,\nAve Cor mitissimum,\nAve Cor humillimum,\nAve Cor purissimum,\nAve Cor devotissimum,\nAve Cor sapientissimum,\nAve Cor patientissimum,\nAve Cor obedientissimum,\nAve Cor vigilantissimum,\nAve Cor fidelissimum,\nAve Cor beatissimum,\nAve Cor misericordissimum,\nAve Cor amantissimum Jesu et Mariæ.\n\nTe adoramus,\nTe laudamus,\nTe glorificamus,\nTibi gratias agimus ;\nTe amamus\nEx toto corde nostro,\nEx tota anima nostra,\nEt ex totis viribus nostris.\n\nTibi cor nostrum offerimus,\nDonamus,\nConsecramus,\nImmolamus ;\nAccipe et posside illud totum,\nEt purifica,\nEt illumina,\nEt sanctifica :\nUt in ipso vivas et regnes, et nunc, et semper, et in sæcula sæculorum. Amen.",
   "fichiers": [
    "salutation-saint-coeur.md"
   ],
   "revision": 1,
-  "fichier_latin": "salutation-saint-coeur.la.md"
+  "fichier_latin": "salutation-saint-coeur.la.md",
+  "note_interne": "explication, p. 361-365, non reprise"
  }
 ]

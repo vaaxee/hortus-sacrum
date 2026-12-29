@@ -100,7 +100,7 @@
 	async function enregistrer() {
 		erreur = '';
 		if (!pieces.length) return (erreur = 'Il n’y a aucun texte à enregistrer.');
-		if (pieces.some((p) => !p.titre.trim())) return (erreur = 'Donnez un titre à chaque pièce (ligne « === Titre »).');
+		if (pieces.some((p) => !p.titre.trim())) return (erreur = 'Donnez un titre à chaque pièce (ligne «\u00a0=== Titre\u00a0»).');
 		const dernier = await db.textes.orderBy('ordre').last();
 		let ordre = dernier?.ordre ?? 0;
 		for (const p of pieces) {
@@ -182,7 +182,9 @@
 
 		<div class="rangee outils">
 			<button type="button" onclick={couperIci}>Couper ici : nouvelle pièce</button>
-			<span class="petit">Placez le curseur sur la première ligne d’une prière, puis coupez. Écrivez son titre après « === ».</span>
+			<span class="petit"
+				>Placez le curseur sur la première ligne d’une prière, puis coupez. Écrivez son titre après «&nbsp;===&nbsp;».</span
+			>
 		</div>
 		<label>
 			<span>Texte extrait, à corriger</span>
@@ -210,7 +212,9 @@
 			<button class="principal" onclick={enregistrer}>Enregistrer {pieces.length > 1 ? `les ${pieces.length} pièces` : 'la pièce'}</button>
 			<button onclick={() => (etape = 'choix')}>Revenir au choix des pages</button>
 		</div>
-		<p class="petit">Les pièces seront marquées « Ajout personnel ». Vous pourrez ensuite compléter chacune (latin, usage, indulgence).</p>
+		<p class="petit">
+			Les pièces seront marquées «&nbsp;Ajout personnel&nbsp;». Vous pourrez ensuite compléter chacune (latin, usage, indulgence).
+		</p>
 	{/if}
 	{#if erreur && etape === 'choix'}<p class="erreur" role="alert">{erreur}</p>{/if}
 </main>

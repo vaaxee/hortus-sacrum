@@ -6,7 +6,7 @@
  "editions": {
   "1": "Montréal, au presbytère de l’église Saint-Jacques, 1877 ; imprimatur d’Édouard-Charles [Fabre], évêque de Montréal, 29 septembre 1877"
  },
- "provenance": "archive.org, cihm_04756 (vues n83 s.) ; deux lectures OCR indépendantes (couche texte d’archive.org et Tesseract) alignées mot à mot, chaque désaccord tranché sur l’image (engine/recueils/relecture/palatin/decisions.tsv), mots inconnus relus sur l’image (corrections.tsv), deux pages abîmées recopiées à la main (over/) ; orthographe et coquilles de l’édition gardées (« peires », « sièles », « commetire », « dechirants », « condammée », « lss ») ; coquilles résiduelles possibles",
+ "provenance": "archive.org, cihm_04756 ; texte comparé aux images du livre, orthographe gardée ; quelques fautes de lecture peuvent rester", "provenance_interne": "archive.org, cihm_04756 (vues n83 s.) ; deux lectures OCR indépendantes (couche texte d’archive.org et Tesseract) alignées mot à mot, chaque désaccord tranché sur l’image (engine/recueils/relecture/palatin/decisions.tsv), mots inconnus relus sur l’image (corrections.tsv), deux pages abîmées recopiées à la main (over/) ; orthographe et coquilles de l’édition gardées (« peires », « sièles », « commetire », « dechirants », « condammée », « lss ») ; coquilles résiduelles possibles",
  "entrees": [
   {
    "cle": "J:1",

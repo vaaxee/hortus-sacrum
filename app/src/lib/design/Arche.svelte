@@ -14,7 +14,7 @@
 	 * « tympan » : une image en tête, qui emplit le haut de l'arche (Illustration « pleine ») ou garde sa niche, sous la clé.
 	 * « couleur » : la couleur liturgique du jour ; sans elle, celle de la direction (rubis, outremer).
 	 * En grec, le même contenu devient une page d'évangéliaire : tapis de fleurs autour de l'image, titre à même la page
-	 * (grecque.css, classe « pyle »).
+	 * (grecque.css, classe « pyle »). En française, un cadre de missel (clair) ou une verrière en arc brisé (sombre) : francaise.css.
 	 */
 	let {
 		solennite = 'ordinaire',
@@ -33,18 +33,20 @@
 		{@render children()}
 		{#if solennite === 'premiere'}
 			<!-- rameau de laurier sous le nom ; un jour de fête à habit, son emblème entre deux filets -->
-			<span class="rameau da-latine" class:embleme={$parure} aria-hidden="true"><Ornement nom={$parure ? 'fleuron' : 'laurier'} /></span>
+			<span class="rameau da-latine da-francaise" class:embleme={$parure} aria-hidden="true"
+				><Ornement nom={$parure ? 'fleuron' : 'laurier'} /></span
+			>
 		{/if}
 	</div>
 	{#if solennite !== 'nue'}
 		<!-- latine : fleur de lys à la clé de l'arche, croix pattées aux angles -->
-		<span class="cle da-latine"><Ornement nom="lis" taille={22} /></span>
-		<span class="pattee g da-latine"><Ornement nom="croix-pattee" taille={14} /></span>
-		<span class="pattee d da-latine"><Ornement nom="croix-pattee" taille={14} /></span>
+		<span class="cle da-latine da-francaise"><Ornement nom="lis" taille={22} /></span>
+		<span class="pattee g da-latine da-francaise"><Ornement nom="croix-pattee" taille={14} /></span>
+		<span class="pattee d da-latine da-francaise"><Ornement nom="croix-pattee" taille={14} /></span>
 	{/if}
 	{#if solennite === 'premiere'}
-		<span class="coin bg da-latine"><Ornement nom="coin" taille={18} /></span>
-		<span class="coin bd da-latine"><Ornement nom="coin" taille={18} /></span>
+		<span class="coin bg da-latine da-francaise"><Ornement nom="coin" taille={18} /></span>
+		<span class="coin bd da-latine da-francaise"><Ornement nom="coin" taille={18} /></span>
 	{/if}
 </div>
 
@@ -176,5 +178,16 @@
 	.coin.bd {
 		right: 9px;
 		transform: rotate(180deg);
+	}
+	/* à l'impression, l'image et le cadre de la fête s'effacent : le nom redescend là où l'arc est assez large pour lui */
+	@media print {
+		.interieur,
+		.interieur.orne,
+		.interieur:has(:global(.illustration.pleine)) {
+			padding-top: 6.5rem;
+		}
+		.arche.en-fete {
+			width: min(100%, 26rem);
+		}
 	}
 </style>

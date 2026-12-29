@@ -33,6 +33,9 @@ Charger d'abord `hortus-sources` (provenance). Références : `docs/PLAN_GENERAL
   "latin": "", "corps": "…", "revision": 2 }
 ```
 
+`titre`, `usage` et `indulgence` **se lisent dans l'app** : rien de nos notes de travail (fautes gardées, lot, scan, fichier,
+identifiant d'une autre pièce). Celles-là vont dans `note_interne` (`engine/contenu/notes_internes.py`, `petits-defauts.test.ts`).
+
 Balisage : `*italique*` (rubriques imprimées en italique), `## intertitre`, `℣`/`℟`, `[r]…[/r]` rubriques non comptées
 dans les durées. Rendu par `app/src/lib/markup.ts` (seul usage de `{@html}`).
 

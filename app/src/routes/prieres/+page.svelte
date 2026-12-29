@@ -111,7 +111,7 @@
 			: (filtre as string) === 'favoris'
 				? 'Aucun favori pour l’instant. Ouvrez une prière et ajoutez-la aux favoris.'
 				: (filtre as string) === 'personnel'
-					? 'Vous n’avez encore rien ajouté. « Ajouter une prière » ouvre la saisie.'
+					? 'Vous n’avez encore rien ajouté. «\u00a0Ajouter une prière\u00a0» ouvre la saisie.'
 					: 'Aucune prière ne répond à cette recherche.'
 	);
 

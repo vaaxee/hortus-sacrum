@@ -14,6 +14,10 @@
   à défaut seulement, **traduction de travail** autorisée par l'utilisateur : original gardé dans la fiche (`anglais`),
   mention `traduction: "Hortus Sacrum, traduction de travail du …, à relire"`, aucune indulgence comptée (can. 934 § 2),
   liste des traductions à relire dans l'audit du manuel.
+  Second dépouillement (29 déc., branche `claude/manuels-suite`) : 131 pièces, non branchées ; bilan, douteux et textes
+  laissés dans `docs/audits/MANUELS_SUITE_2026-12-29.md`.
+- **Recueils des saints, fin du dépouillement** (29 déc., branche `claude/recueils-saints-fin`) : 102 pièces (Eudes, d'Alcantara,
+  Olier, Bonaventure), non branchées ; tableau à jour dans `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md` § 6.
 - Arbitrage : piété, cohérence, praticité, tradition. Tout doit rester modifiable dans l'app.
 - Secrets Supabase (VAPID, clé cron) : dans le Vault, jamais dans le dépôt.
 
@@ -107,6 +111,14 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
   annonce un texte ou une révision que la base n'a pas reçus. Corriger un texte **sans monter sa `revision`** ne le livre
   donc pas aux appareils déjà amorcés (c'était déjà la règle).
+- **Notes de travail** (29 déc., branche `claude/petits-defauts-affichage`) : `titre`, `usage`, `indulgence` d'une prière, `note`,
+  `ref`, `sans_compte` d'une indulgence et `provenance` d'un recueil **se lisent dans l'app** : n'y écrire que ce qui sert à celui
+  qui prie. Fautes gardées, lots, scan, fichiers, renvois par identifiant vont dans `note_interne` (ou `notes_internes`,
+  `provenance_interne`), jamais affichés. `engine/contenu/notes_internes.py` a fait le tri (relevé avant et après :
+  `docs/audits/NOTES_INTERNES_2026-12-29.md`) et se relance sans risque ; `petits-defauts.test.ts` refuse qu'elles reviennent. Un
+  doute réel sur une indulgence reste affiché, en mots simples. Même branche, une seule fonction pour chaque chose : `pages()`
+  (`sources.ts`, « p. » seulement devant un chiffre), `annonceDuJour()` (`indulgences.ts`), `martyrologe.ts` (marques de la source
+  rendues, texte livré intact), `abstinenceDeLAnnee()` (`calendrier.ts`), `leconsDeMatines()` (`office/breviaire.ts`, pour `/saint`).
 - **La page qui se déploie** (25 déc., branche `claude/anim-page`) : `app/src/lib/deploiement.ts`, appelé par `onNavigate` dans
   `+layout.svelte`, dessin dans `design/deploiement.css`. De la liste à une prière, la page s'ouvre depuis la ligne touchée (420 ms) ;
   au retour, elle s'y range (340 ms), et la case dessine son brin ensuite. Une page dit qu'elle est prête par `data-prete` sur
@@ -125,14 +137,14 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - Rappels push : Supabase `jlbcpkmysmdehjocqzmb`, `supabase/functions/*`, sans compte (identifiant d'appareil).
 - **Rappels fiables** (26 déc., branche `claude/rappels-fiables`, SPEC § 7) : `suivreRappels` (`rappels.ts`), appelé par
   `+layout.svelte`, vérifie, réabonne et prépare 30 jours ; état dans `meta` « rappels-etat » (ni synchronisé ni exporté) ; avis et
-  proposition dans `AvisRappels.svelte`, sur Aujourd'hui seulement (elle paraît **puis** s'écrit dans `meta` « rappels-propose » :
-  `rappels.spec.ts` attend cette écriture avant de recharger, depuis le 28 déc. ; l'écrire avant d'afficher reste à faire) ;
+  proposition dans `AvisRappels.svelte`, sur Aujourd'hui seulement (elle est notée dans `meta` « rappels-propose » après une seconde
+  vraiment à l'écran, donc ni sous l'écran d'accueil ni dans un onglet caché, depuis le 29 déc.) ;
   `pushsubscriptionchange` dans `rappels-sw.ts` ; textes dans
   `rappels-textes.ts` ; compte du soir partagé avec Aujourd'hui (`programme/compte.ts`). Côté serveur, **à déployer dans cet ordre** :
   1. migration `20261226180000_rappels_fiables.sql` ; 2. fonction `rappels-appareil` ; 3. fonction `envoyer-rappels` (deux fichiers :
   `index.ts` et `regles.ts`) ; toutes deux sans vérification JWT, comme avant. Avant ce déploiement, l'app neuve marche avec les
   anciennes fonctions (le soir, elle replanifie tout) ; après, l'ancienne app encore installée marche avec les nouvelles.
-- Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
+- Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; depuis le 29 déc., française (papier `#f8f6f0` / bleu de roi `#22367a` / vermillon `#a8281c` le jour ; nef `#0d1020` et vitrail la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
 - **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
   `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
@@ -178,6 +190,20 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Test** : `tests/e2e/hors-ligne.spec.ts`.
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
+
+## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
+
+`cartesDuJour()` (`app/src/lib/communion.ts`) dit quelles cartes le jour offre : le Vendredi saint, la communion spirituelle seule ; le
+Samedi saint, les deux, avec la règle dite en une ligne (Code de 1917, can. 867 ; Missel de 1920). Tout bouton « Communion » nouveau
+passe par elle. Les rappels ne parlent pas de communier. Détail : `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
+
+## Psaumes du Bréviaire en regard (29 déc., branche `claude/psaumes-versets-en-regard`)
+
+Le français de Fillion glissait parfois d'une ligne sous le latin (Ps 92 aux Laudes de Noël) : il était rangé d'après les numéros
+de lignes de Divinum Officium, qui coupe pour le chant. Chaque verset est désormais en face de la ligne où il commence, lue mot à
+mot dans la Vulgate livrée : `engine/recueils/relecture/fillion/aligner.py` (champs `ligne_la` et `rang_la`), 92 versets
+déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer le script. Mesure et liste :
+`docs/audits/PSAUMES_EN_REGARD_2026-12-29.md`.
 
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
@@ -550,6 +576,11 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     repli), puis Caudex réservée aux capitales, linteau court au-dessus du titre à la place du portique qui encadrait l'image, tapis et
     bandes en miroir, pendants grecs des motifs latins restés là ; le 29 déc., hauteurs, axes et débordements restants. Même document,
     « Reprise ».
+    **Une troisième direction, la française : faite (29 déc., branche `claude/direction-francaise-maquettes`)** : parti A choisi par
+    l'utilisateur, « le vitrail et le missel ». Clair : missel parisien du Grand Siècle, noir, rouge et bleu de roi ; sombre : arc brisé,
+    bordure de vitrail, titres en lettre de forme (jamais le texte d'une prière ; les titres très longs restent en romain). Œuvres faites
+    en France d'abord. Tout est dans `francaise.css` et `design/francais/` ; la latine reste d'office, latine et grecque ne changent pas :
+    `docs/conception/DIRECTION_FRANCAISE_2026-12-28.md`. Les habits des grandes fêtes s'y posent (cadre en arc brisé la nuit).
     **Les bréviaires, une œuvre par heure : fait (26 déc., branche `claude/breviaires-illustres`)** : les Heures de la Vierge à l'Officium
     parvum, la Passion au Petit bréviaire du Sacré-Cœur, la fête ou le temps au Bréviaire romain, au téléphone comme au bureau ; 16 feuillets
     et miniatures de plus. Un office inséré dans une pratique garde l'œuvre de sa page : `docs/conception/ILLUSTRATIONS_2026-12-24.md` › Bréviaires.
