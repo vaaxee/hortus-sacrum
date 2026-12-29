@@ -7,7 +7,9 @@
  *
  * Le latin reste le texte de l'office (CLAUDE.md § 15) : ce module ne change pas le corps de l'heure, il le rend en HTML
  * en plaçant le français en regard de chaque psaume. Un verset français est mis en face des lignes latines où il commence
- * (`ligne_la`, étiquettes de Divinum Officium : « 2a », « 2b »…) jusqu'à la ligne où commence le verset suivant. Un
+ * (`ligne_la`, étiquettes de Divinum Officium : « 2a », « 2b »…) jusqu'à la ligne où commence le verset suivant ; ce début
+ * est lu mot à mot dans la Vulgate, et non dans les numéros de lignes, qui le disent parfois une ligne trop tard
+ * (engine/recueils/relecture/fillion/aligner.py). Un
  * cantique (ou le psaume invitatoire) que Fillion coupe autrement que Divinum Officium n'a pas d'étiquettes : le
  * français est alors donné en un bloc, après le latin. Si le nombre de lignes latines ne correspond pas aux étiquettes,
  * le latin est rendu seul (jamais un français en face du mauvais latin).
@@ -20,6 +22,8 @@ export interface VersetFr {
 	page: number;
 	/** Étiquette de la ligne latine (Divinum Officium) où le verset commence. */
 	ligne_la?: string;
+	/** Quand plusieurs lignes portent cette étiquette : 2 = la seconde (la première, sinon). */
+	rang_la?: number;
 	lecture?: string[];
 }
 
@@ -100,6 +104,13 @@ export function indexer(p: PsautierFr): { psaumes: Map<number, PieceFr>; cantiqu
 	};
 }
 
+/** Place de la ligne latine où un verset commence, ou -1. Deux lignes peuvent porter le même numéro (`rang_la`). */
+function placeDuVerset(labs: string[], v: VersetFr): number {
+	let i = v.ligne_la === undefined ? -1 : labs.indexOf(v.ligne_la);
+	for (let k = 1; i >= 0 && k < (v.rang_la ?? 1); k++) i = labs.indexOf(v.ligne_la!, i + 1);
+	return i;
+}
+
 export interface Bloc {
 	/** Lignes latines (balisage du Bréviaire). */
 	la: string[];
@@ -116,10 +127,20 @@ export function aligner(piece: PieceFr, latin: string[], de?: string, a?: string
 	const sel = etiquettesDeLaPartie(piece.lignes_la, de, a);
 	if (sel.length !== latin.length || !sel.length) return null;
 	const debuts = new Map<number, string[]>();
+	const placer = (i: number, v: VersetFr) => debuts.set(i, [...(debuts.get(i) ?? []), v.fr]);
 	for (const v of piece.versets) {
-		const i = v.ligne_la === undefined ? -1 : sel.indexOf(v.ligne_la);
-		if (i < 0) continue;
-		debuts.set(i, [...(debuts.get(i) ?? []), v.fr]);
+		const i = placeDuVerset(sel, v);
+		if (i >= 0) placer(i, v);
+	}
+	// une partie qui s'ouvre au milieu d'un verset : ce verset est redonné en tête, plutôt que rien en face du latin
+	if (!debuts.has(0)) {
+		const labs = etiquettesDeLaPartie(piece.lignes_la);
+		const tete = labs.indexOf(sel[0]);
+		const enCours = piece.versets.findLast((v) => {
+			const i = placeDuVerset(labs, v);
+			return i >= 0 && i < tete;
+		});
+		if (enCours) placer(0, enCours);
 	}
 	const blocs: Bloc[] = [];
 	latin.forEach((l, i) => {

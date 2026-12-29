@@ -102,3 +102,87 @@ describe('Alignement sur le latin du Bréviaire', () => {
 		expect(h).not.toContain('[r]');
 	});
 });
+
+describe('Un verset français n’est jamais une ligne trop bas (Ps 92 des Laudes de Noël, déc. 2026)', () => {
+	const lignesDe = (tete: string) =>
+		communs.paragraphes
+			.find((x) => x.startsWith(tete))!
+			.split('\n')
+			.slice(1)
+			.filter((l) => !/^(℣\.|℟\.|\[r\])/.test(l));
+
+	it('Ps 92 : « Car il a affermi » en face de « Étenim firmávit », et ainsi de suite', () => {
+		const blocs = aligner(idx.psaumes.get(92)!, lignesDe('[r]Psalmus 92[/r]'))!;
+		expect(blocs.map((b) => [b.la[0].split(/[ ,:]/)[0], b.la.length, b.fr])).toEqual([
+			['Dóminus', 1, verset(92, 1)],
+			['Étenim', 1, verset(92, 2)],
+			['Paráta', 2, verset(92, 3)],
+			['Elevavérunt', 2, verset(92, 4)],
+			['Testimónia', 1, verset(92, 5)]
+		]);
+	});
+
+	it('Ps 97 : un verset qui commence au milieu d’une ligne est en face de cette ligne', () => {
+		const blocs = aligner(idx.psaumes.get(97)!, lignesDe('[r]Psalmus 97[/r]'))!;
+		const b = blocs.find((x) => x.la[0].startsWith('Flúmina plaudent'))!;
+		expect(b.la[0]).toContain('a conspéctu Dómini');
+		expect(b.fr).toBe(`${verset(97, 8)} ${verset(97, 9)}`);
+	});
+
+	it('une partie qui s’ouvre au milieu d’un verset redonne ce verset en tête', () => {
+		const tetes = new Set(communs.paragraphes.flatMap((p) => p.match(/^\[r\]Psalmus \d+\(.*\)\[\/r\]$/gm) ?? []));
+		expect(tetes.size).toBeGreaterThan(50);
+		for (const t of tetes) {
+			const [, n, de, a] = /(\d+)\((\w+)-(\w+)\)/.exec(t)!;
+			const p = communs.paragraphes.find((x) => x.includes(t))!;
+			const suite = p.slice(p.indexOf(t) + t.length + 1).split('\n');
+			const fin = suite.findIndex((l) => /^(℣\.|℟\.|\[r\]|&|\$)/.test(l));
+			const blocs = aligner(idx.psaumes.get(Number(n))!, fin < 0 ? suite : suite.slice(0, fin), de, a);
+			expect(blocs?.[0].fr, t).toBeTruthy();
+		}
+	});
+
+	// les 149 psaumes, parties comprises, sont contrôlés par engine/office/test_psautier_fr.py
+	it('psaumes dits d’un seul tenant : chaque verset en face de la ligne où la Vulgate le fait commencer', () => {
+		const vulgate = (
+			JSON.parse(readFileSync(new URL('../ecriture/ps.json', data), 'utf-8')) as { chapitres: { n: number; la: [number, string][] }[] }
+		).chapitres;
+		const mots = (t: string) =>
+			t
+				.toLowerCase()
+				.replace(/[æǽ]/g, 'ae')
+				.replace(/œ/g, 'oe')
+				.replace(/j/g, 'i')
+				.normalize('NFD')
+				.replace(/\p{M}/gu, '')
+				.match(/[a-z]+/g) ?? [];
+		// numérotés autrement par Fillion ou par la Vulgate livrée : vus un à un (aligner.py, FILLION)
+		const VUS = new Set(['15 11', '92 2', '92 3', '92 4', '132 3', '132 4']);
+		const ecarts: string[] = [];
+		const psaumesVus = new Set<number>();
+		let versets = 0;
+		for (const p of communs.paragraphes) {
+			const m = /^\[r\]Psalmus (\d+)\[\/r\]$/m.exec(p);
+			if (!m || psaumesVus.has(Number(m[1]))) continue;
+			const n = Number(m[1]);
+			const suite = p.slice(m.index + m[0].length + 1).split('\n');
+			const fin = suite.findIndex((l) => /^(℣\.|℟\.|\[r\]|&|\$)/.test(l));
+			const latin = fin < 0 ? suite : suite.slice(0, fin);
+			const blocs = aligner(idx.psaumes.get(n)!, latin);
+			if (!blocs) continue;
+			psaumesVus.add(n);
+			for (const v of idx.psaumes.get(n)!.versets) {
+				if (v.n === 1 || VUS.has(`${n} ${v.n}`)) continue;
+				const debut = mots(vulgate.find((c) => c.n === n)!.la.find(([k]) => k === v.n)![1]).slice(0, 3);
+				const i = blocs.findIndex((b) => b.fr?.includes(v.fr));
+				// la première ligne en regard doit porter le début du verset (deux mots sur trois : graphies diverses)
+				const ligne = new Set(mots(blocs[i].la[0]));
+				versets++;
+				if (debut.filter((x) => ligne.has(x)).length < Math.min(2, debut.length)) ecarts.push(`Ps ${n}, ${v.n} : ${debut.join(' ')}`);
+			}
+		}
+		expect(ecarts).toEqual([]);
+		expect(psaumesVus.size).toBeGreaterThan(100);
+		expect(versets).toBeGreaterThan(1200);
+	});
+});

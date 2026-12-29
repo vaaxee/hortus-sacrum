@@ -12,7 +12,7 @@
  },
  "decision": "Décision de l'utilisateur du 22 novembre 2026 : Fillion pour les psaumes du Bréviaire romain, Hugueny (Le Bréviaire romain, Labergerie, 1934) pour tout le reste (REFONTE § 5.5).",
  "methode": "Français recopié mot pour mot, orthographe et ponctuation de l'édition gardées (petites capitales en casse ordinaire ; italiques de l'édition, mots ajoutés pour le sens, non marqués ; espace avant ; : ? ! uniformisée). Double lecture (couche ABBYY d'archive.org et Tesseract fra --psm 6 sur la zone du texte), désaccords tranchés sur l'image et chaque page relue sur l'image ; décisions rejouables : engine/recueils/relecture/fillion/decisions.txt, pages relues : engine/recueils/relecture/fillion/pages/. Les vers imprimés sur plusieurs lignes (parallélisme) sont réunis en une ligne par verset ; les renvois typographiques (« [fin » en bout de ligne) sont remis à leur place et les mots coupés ressoudés. Les notes de Fillion ne sont pas reprises.",
- "alignement": "Numéros de versets de la Vulgate, pris dans l'ordre du latin de Divinum Officium (Psalterium/Psalmorum/PsalmN.txt, commit 454a86ea) et vérifiés contre l'imprimé (même nombre de versets). lignes_la : étiquettes des lignes latines de DO (une ligne de communs.json par ligne de DO) ; ligne_la : ligne où le verset commence. Contrôle : engine/office/test_psautier_fr.py.",
+ "alignement": "Numéros de versets de la Vulgate, pris dans l'ordre du latin de Divinum Officium (Psalterium/Psalmorum/PsalmN.txt, commit 454a86ea) et vérifiés contre l'imprimé (même nombre de versets). lignes_la : étiquettes des lignes latines de DO (une ligne de communs.json par ligne de DO) ; ligne_la : ligne où le verset commence (rang_la : 2 quand c'est la seconde de deux lignes de même numéro), d'après la Vulgate clémentine livrée (engine/recueils/relecture/fillion/aligner.py). Contrôle : engine/office/test_psautier_fr.py.",
  "non_branche": "Données seulement : ni chargeur, ni affichage (lot du psautier, 22-23 novembre 2026).",
  "psaumes": [
   {
@@ -2245,13 +2245,13 @@
      "n": 11,
      "fr": "Au sortir de son sein, j'ai été jeté sur vos genoux ; depuis que j'ai quitté ses entrailles, c'est vous qui êtes mon Dieu.",
      "page": 411,
-     "ligne_la": "11"
+     "ligne_la": "10"
     },
     {
      "n": 12,
      "fr": "Ne vous retirez pas de moi, car la tribulation est proche, et il n'y a personne qui me secoure.",
      "page": 411,
-     "ligne_la": "12"
+     "ligne_la": "11"
     },
     {
      "n": 13,
@@ -2287,7 +2287,8 @@
      "n": 18,
      "fr": "ils ont compté tous mes os. Et pendant ce temps ils m'ont considéré et contemplé.",
      "page": 413,
-     "ligne_la": "18"
+     "ligne_la": "17",
+     "rang_la": 2
     },
     {
      "n": 19,
@@ -2431,13 +2432,13 @@
      "n": 2,
      "fr": "il m'a établi dans un lieu de pâturages. Il m'a amené près d'une eau fortifiante,",
      "page": 335,
-     "ligne_la": "2"
+     "ligne_la": "1"
     },
     {
      "n": 3,
      "fr": "il a fait revenir mon âme. Il m'a conduit par les sentiers de la justice, à cause de son nom.",
      "page": 335,
-     "ligne_la": "3"
+     "ligne_la": "2"
     },
     {
      "n": 4,
@@ -3253,7 +3254,8 @@
      "n": 8,
      "fr": "Je tressaillirai de joie et d'allégresse dans votre miséricorde, car vous avez regardé mon état humilié ; vous avez sauvé mon âme des angoisses,",
      "page": 141,
-     "ligne_la": "8"
+     "ligne_la": "7",
+     "rang_la": 2
     },
     {
      "n": 9,
@@ -3283,13 +3285,14 @@
      "n": 13,
      "fr": "J'ai été oublié des cœurs, comme un mort. J'ai été comme un vase brisé ;",
      "page": 143,
-     "ligne_la": "13"
+     "ligne_la": "12",
+     "rang_la": 2
     },
     {
      "n": 14,
      "fr": "car j'ai entendu les injures d'un grand nombre de ceux qui demeurent alentour. Quand ils se réunissaient ensemble contre moi, ils ont tenu conseil pour m'ôter la vie.",
      "page": 143,
-     "ligne_la": "14"
+     "ligne_la": "13"
     },
     {
      "n": 15,
@@ -3301,7 +3304,7 @@
      "n": 16,
      "fr": "mes destinées sont entre vos mains. Arrachez-moi de la main de mes ennemis et de mes persécuteurs.",
      "page": 143,
-     "ligne_la": "16"
+     "ligne_la": "15"
     },
     {
      "n": 17,
@@ -3313,13 +3316,13 @@
      "n": 18,
      "fr": "Seigneur, que je ne sois pas confondu, car je vous ai invoqué. Que les impies rougissent, et qu'ils soient conduits dans l'enfer ;",
      "page": 143,
-     "ligne_la": "18"
+     "ligne_la": "17"
     },
     {
      "n": 19,
      "fr": "que les lèvres trompeuses deviennent muettes, elles qui profèrent l'iniquité contre le juste, avec orgueil et insolence.",
      "page": 143,
-     "ligne_la": "19"
+     "ligne_la": "18"
     },
     {
      "n": 20,
@@ -4090,7 +4093,8 @@
      "n": 8,
      "fr": "Comme vous avez multiplié votre miséricorde, ô Dieu ! Mais les enfants des hommes espéreront, à couvert sous vos ailes.",
      "page": 325,
-     "ligne_la": "8"
+     "ligne_la": "7",
+     "rang_la": 2
     },
     {
      "n": 9,
@@ -4187,7 +4191,7 @@
      "n": 7,
      "fr": "Sois soumis au Seigneur, et prie-le. Ne porte pas envie à celui qui réussit dans sa voie, à l'homme qui commet des injustices.",
      "page": 171,
-     "ligne_la": "7"
+     "ligne_la": "6"
     },
     {
      "n": 8,
@@ -4265,7 +4269,7 @@
      "n": 20,
      "fr": "parce que les pécheurs périront. Mais les ennemis du Seigneur n'auront pas plus tôt été honorés et éleves, qu'ils tomberont et s'évanouiront comme la fumée.",
      "page": 173,
-     "ligne_la": "20",
+     "ligne_la": "19",
      "lecture": [
       "p. 173 : honorés et éleves — « éleves » sans accent final, tel qu'imprimé (vu à l'agrandissement)"
      ]
@@ -4774,7 +4778,8 @@
      "n": 8,
      "fr": "alors j'ai dit : Voici que je viens. En tête du livre il est écrit de moi",
      "page": 201,
-     "ligne_la": "8"
+     "ligne_la": "7",
+     "rang_la": 2
     },
     {
      "n": 9,
@@ -4916,7 +4921,8 @@
      "n": 8,
      "fr": "Tous mes ennemis ensemble chuchotaient contre moi ; ils tramaient des maux contre moi.",
      "page": 205,
-     "ligne_la": "8"
+     "ligne_la": "7",
+     "rang_la": 2
     },
     {
      "n": 9,
@@ -5014,10 +5020,11 @@
      "n": 7,
      "fr": "et mon Dieu. Mon âme a été toute troublée en moi-même ; c'est pourquoi je me souviendrai de vous, du pays du Jourdain, et de l'Hermon, et de la petite montagne.",
      "page": 207,
-     "ligne_la": "7",
+     "ligne_la": "6",
      "lecture": [
       "p. 207 : et mon Dieu — Fillion imprime le numéro 7 au milieu de la ligne, devant « et mon Dieu » (DO commence 41, 7 à « Ad meipsum ») : découpage de l'imprimé gardé"
-     ]
+     ],
+     "rang_la": 2
     },
     {
      "n": 8,
@@ -5038,7 +5045,8 @@
      "n": 10,
      "fr": "Je dirai à Dieu : Vous êtes mon défenseur ; pourquoi m'avez-vous oublié ? et pourquoi dois-je marcher attristé, tandis que l'ennemi m'afflige ?",
      "page": 209,
-     "ligne_la": "10"
+     "ligne_la": "9",
+     "rang_la": 2
     },
     {
      "n": 11,
@@ -5050,7 +5058,8 @@
      "n": 12,
      "fr": "Pourquoi es-tu triste, mon âme ? et pourquoi me troubles-tu ? Espère en Dieu, car je le louerai encore, lui, le salut de mon visage et mon Dieu.",
      "page": 209,
-     "ligne_la": "12"
+     "ligne_la": "11",
+     "rang_la": 2
     }
    ],
    "lignes_la": [
@@ -5516,7 +5525,7 @@
      "n": 10,
      "fr": "en faisant cesser la guerre jusqu'à l'extrémité du pays. Il brisera l'arc, et mettra les armes en pièces, et il brûlera les boucliers par le feu.",
      "page": 235,
-     "ligne_la": "10"
+     "ligne_la": "9"
     },
     {
      "n": 11,
@@ -5665,7 +5674,7 @@
      "n": 7,
      "fr": "Un tremblement les a saisis ; il y a eu là des douleurs comme celles de la femme qui enfante.",
      "page": 237,
-     "ligne_la": "7"
+     "ligne_la": "6"
     },
     {
      "n": 8,
@@ -5804,7 +5813,8 @@
      "n": 12,
      "fr": "et leurs sépulcres seront à jamais leur demeure. Leurs tentes subsisteront de génération en génération : ils ont donné leurs noms à leurs domaines.",
      "page": 239,
-     "ligne_la": "12"
+     "ligne_la": "11",
+     "rang_la": 2
     },
     {
      "n": 13,
@@ -5910,7 +5920,8 @@
      "n": 2,
      "fr": "De Sion apparaît l'éclat de sa beauté.",
      "page": 243,
-     "ligne_la": "1"
+     "ligne_la": "1",
+     "rang_la": 2
     },
     {
      "n": 3,
@@ -6024,7 +6035,7 @@
      "n": 21,
      "fr": "Voilà ce que tu as fait, et je me suis tu. Tu as cru d'une manière impie que je te serais semblable. Je te reprendrai, et je mettrai tout sous tes yeux.",
      "page": 245,
-     "ligne_la": "21"
+     "ligne_la": "20"
     },
     {
      "n": 22,
@@ -6262,7 +6273,7 @@
      "n": 9,
      "fr": "Voilà l'homme qui n'a pas pris Dieu pour son protecteur, mais qui s'est confié dans la multitude de ses richesses, et qui s'est prévalu de sa vanité.",
      "page": 261,
-     "ligne_la": "9"
+     "ligne_la": "8"
     },
     {
      "n": 10,
@@ -6429,13 +6440,13 @@
      "n": 3,
      "fr": "écoutez-moi, et exaucez-moi. J'ai été rempli de tristesse dans mon épreuve, et le trouble m'a saisi",
      "page": 265,
-     "ligne_la": "3"
+     "ligne_la": "2"
     },
     {
      "n": 4,
      "fr": "à la voix de l'ennemi, et devant l'oppression du pécheur. Car il m'ont accusé de crimes, et dans leur colère ils m'ont affligé.",
      "page": 265,
-     "ligne_la": "4"
+     "ligne_la": "3"
     },
     {
      "n": 5,
@@ -6486,7 +6497,7 @@
      "n": 12,
      "fr": "et l'injustice. L'usure et la tromperie ne quittent point ses places publiques.",
      "page": 265,
-     "ligne_la": "12",
+     "ligne_la": "11",
      "lecture": [
       "p. 265 : et l'injustice — Fillion imprime le numéro 12 au milieu de la ligne, devant « et l'injustice » : découpage de l'imprimé gardé"
      ]
@@ -6543,13 +6554,14 @@
      "n": 21,
      "fr": "Il a étendu sa main pour leur rendre ce qu'ils méritaient. Ils ont souillé son alliance ;",
      "page": 267,
-     "ligne_la": "21"
+     "ligne_la": "20",
+     "rang_la": 2
     },
     {
      "n": 22,
      "fr": "Ils ont été dissipés par la colère de son visage, et son cœur s'est approché. Ses discours sont plus doux que l'huile, et ils sont en même temps comme des flèches.",
      "page": 267,
-     "ligne_la": "22"
+     "ligne_la": "21"
     },
     {
      "n": 23,
@@ -6658,7 +6670,8 @@
      "n": 10,
      "fr": "Alors mes ennemis devront retourner en arrière. En quelque jour que je vous invoque, je connais que vous êtes mon Dieu.",
      "page": 271,
-     "ligne_la": "10"
+     "ligne_la": "9",
+     "rang_la": 2
     },
     {
      "n": 11,
@@ -6725,7 +6738,8 @@
      "n": 5,
      "fr": "et il a arraché mon âme du milieu des petits des lions ; j'ai dormi plein de trouble. Les enfants des hommes ont pour dents des armes et des flèches, et leur langue est un glaive acéré.",
      "page": 271,
-     "ligne_la": "5"
+     "ligne_la": "4",
+     "rang_la": 2
     },
     {
      "n": 6,
@@ -6960,7 +6974,8 @@
      "n": 14,
      "fr": "au jour de la consommation, dans la colère de la consommation, et ils ne seront plus. Et ils sauront que Dieu régnera sur Jacob, et jusqu'aux extrémités de la terre.",
      "page": 279,
-     "ligne_la": "14"
+     "ligne_la": "13",
+     "rang_la": 2
     },
     {
      "n": 15,
@@ -7068,7 +7083,8 @@
      "n": 10,
      "fr": "Moab est comme le vase de mon espérance. J'étendrai ma chaussure sur l'Idumée ; les étrangers me sont assujettis.",
      "page": 281,
-     "ligne_la": "10"
+     "ligne_la": "9",
+     "rang_la": 2
     },
     {
      "n": 11,
@@ -7420,19 +7436,20 @@
      "n": 8,
      "fr": "et Dieu sera exalté. Les blessures qu'ils font sont comme celles des flèches des petits enfants,",
      "page": 477,
-     "ligne_la": "8"
+     "ligne_la": "7",
+     "rang_la": 2
     },
     {
      "n": 9,
      "fr": "et leurs langues ont perdu leur force en se tournant contre eux-mêmes. Tous ceux qui les voyaient ont été troublés,",
      "page": 477,
-     "ligne_la": "9"
+     "ligne_la": "8"
     },
     {
      "n": 10,
      "fr": "et tout homme a été saisi de frayeur. Et ils ont annoncé les œuvres de Dieu, et ils ont compris ses actes.",
      "page": 477,
-     "ligne_la": "10"
+     "ligne_la": "9"
     },
     {
      "n": 11,
@@ -7491,7 +7508,8 @@
      "n": 6,
      "fr": "il est admirable en équité. Exaucez-nous, ô Dieu, notre sauveur, espérance de tous les confins de la terre et des lointains rivages de la mer",
      "page": 249,
-     "ligne_la": "6"
+     "ligne_la": "5",
+     "rang_la": 2
     },
     {
      "n": 7,
@@ -7503,7 +7521,7 @@
      "n": 8,
      "fr": "qui troublez les profondeurs de la mer, et qui faites retentir le bruit de ses flots. Les nations seront troublées,",
      "page": 249,
-     "ligne_la": "8"
+     "ligne_la": "7"
     },
     {
      "n": 9,
@@ -7637,7 +7655,7 @@
      "n": 12,
      "fr": "vous avez mis des hommes sur nos têtes. Nous avons passé par le feu et par l'eau, et vous nous en avez tirés pour nous mettre en un lieu de rafraîchissement.",
      "page": 301,
-     "ligne_la": "12"
+     "ligne_la": "11"
     },
     {
      "n": 13,
@@ -7649,7 +7667,7 @@
      "n": 14,
      "fr": "que mes lèvres ont proférés, et que ma bouche a prononcés pendant ma tribulation.",
      "page": 301,
-     "ligne_la": "14",
+     "ligne_la": "13",
      "lecture": [
       "p. 301 : que mes lèvres ont proférés — Fillion imprime le numéro 14 au milieu de la ligne : découpage de l'imprimé gardé"
      ]
@@ -8120,7 +8138,8 @@
      "n": 14,
      "fr": "Mais moi je vous adresse, Seigneur, ma prière. Voici le temps favorable, ô Dieu. Selon la grandeur de votre miséricorde, exaucez-moi selon la vérité de vos promesses de salut.",
      "page": 313,
-     "ligne_la": "14"
+     "ligne_la": "13",
+     "rang_la": 2
     },
     {
      "n": 15,
@@ -8378,7 +8397,7 @@
      "n": 2,
      "fr": "Dans votre justice, délivrez-moi et secourez-moi. Inclinez vers moi votre oreille, et sauvez-moi.",
      "page": 365,
-     "ligne_la": "2"
+     "ligne_la": "1"
     },
     {
      "n": 3,
@@ -9136,13 +9155,13 @@
      "n": 8,
      "fr": "Parce que c'est Dieu qui est juge, il humilie celui-ci, et il élève celui-là ;",
      "page": 351,
-     "ligne_la": "8"
+     "ligne_la": "7"
     },
     {
      "n": 9,
      "fr": "car il y a dans la main du Seigneur une coupe de vin pur, pleine d'aromates. Il en verse de côté et d'autre, et pourtant la lie n'en est pas épuisée ; tous les pécheurs de la terre en boiront.",
      "page": 351,
-     "ligne_la": "9"
+     "ligne_la": "8"
     },
     {
      "n": 10,
@@ -9206,7 +9225,7 @@
      "n": 6,
      "fr": "tous les insensés de cœur ont été consternés. Ils ont dormi leur sommeil, cl tous ces hommes de richesses n'ont rien trouvé dans leurs mains.",
      "page": 353,
-     "ligne_la": "6"
+     "ligne_la": "5"
     },
     {
      "n": 7,
@@ -9359,7 +9378,7 @@
      "n": 15,
      "fr": "Vous êtes le Dieu qui opérez des merveilles. Vous avez fait connaître parmi les peuples votre puissance ;",
      "page": 447,
-     "ligne_la": "15"
+     "ligne_la": "14"
     },
     {
      "n": 16,
@@ -9383,7 +9402,8 @@
      "n": 19,
      "fr": "voix de votre tonnerre tout autour. Vos éclairs ont illuminé le monde ; la terre a été émue et a tremblé.",
      "page": 447,
-     "ligne_la": "19"
+     "ligne_la": "18",
+     "rang_la": 2
     },
     {
      "n": 20,
@@ -9464,7 +9484,8 @@
      "n": 6,
      "fr": "afin que la génération suivante l'apprit ; les enfants qui naîtront et s'élèveront après eux, le raconteront aussi à leurs enfants,",
      "page": 371,
-     "ligne_la": "6"
+     "ligne_la": "5",
+     "rang_la": 2
     },
     {
      "n": 7,
@@ -9608,13 +9629,13 @@
      "n": 30,
      "fr": "ils ne furent point frustrés de leur désir. Les viandes étaient encore dans leur bouche,",
      "page": 375,
-     "ligne_la": "30"
+     "ligne_la": "29"
     },
     {
      "n": 31,
      "fr": "lorsque la colère de Dieu s'éleva contre eux. Et il tua les plus robustes d'entre eux, et il fit tomber l'élite d'Israël.",
      "page": 377,
-     "ligne_la": "31"
+     "ligne_la": "30"
     },
     {
      "n": 32,
@@ -10027,7 +10048,8 @@
      "n": 11,
      "fr": "Que le gémissement des captifs pénètre jusqu'à vous. Selon la puissance de votre bras, gardez les enfants de ceux qu'on a fait mourir.",
      "page": 385,
-     "ligne_la": "11"
+     "ligne_la": "10",
+     "rang_la": 2
     },
     {
      "n": 12,
@@ -10079,7 +10101,8 @@
      "n": 3,
      "fr": "devant Ephraïm, Benjamin et Manassé. Excitez votre puissance, et venez pour nous sauver.",
      "page": 415,
-     "ligne_la": "3"
+     "ligne_la": "2",
+     "rang_la": 2
     },
     {
      "n": 4,
@@ -10557,7 +10580,7 @@
      "n": 3,
      "fr": "Mon âme soupire et languit après les parvis du Seigneur. Mon cœur et ma chair tressaillent d'amour pour le Dieu vivant.",
      "page": 421,
-     "ligne_la": "3"
+     "ligne_la": "2"
     },
     {
      "n": 4,
@@ -10970,7 +10993,7 @@
      "n": 6,
      "fr": "abandonné parmi les morts ; comme les blessés qui dorment dans les sépulcres, dont vous ne vous souvenez plus, et qui ont été repoussés de votre main.",
      "page": 519,
-     "ligne_la": "6"
+     "ligne_la": "5"
     },
     {
      "n": 7,
@@ -10994,7 +11017,8 @@
      "n": 10,
      "fr": "mes yeux se sont affaiblis par l'affliction. J'ai crié vers vous, Seigneur, tout le jour ; j'ai étendu vers vous mes mains.",
      "page": 519,
-     "ligne_la": "10"
+     "ligne_la": "9",
+     "rang_la": 2
     },
     {
      "n": 11,
@@ -11103,7 +11127,7 @@
      "n": 5,
      "fr": "Je conserverai éternellement ta race, et j'affermirai ton trône pour toutes les générations.",
      "page": 425,
-     "ligne_la": "5"
+     "ligne_la": "4"
     },
     {
      "n": 6,
@@ -11151,25 +11175,25 @@
      "n": 13,
      "fr": "vous avez créé l'aquilon et la mer. Le Thabor et l'Hermon tressaillent d'allégresse à votre nom ;",
      "page": 427,
-     "ligne_la": "13"
+     "ligne_la": "12"
     },
     {
      "n": 14,
      "fr": "votre bras est armé de puissance. Que votre main s'affermisse, et que votre droite s'élève.",
      "page": 427,
-     "ligne_la": "14"
+     "ligne_la": "13"
     },
     {
      "n": 15,
      "fr": "La justice et l'équité sont l'appui de votre trône. La miséricorde et la vérité marcheront devant votre face.",
      "page": 427,
-     "ligne_la": "15"
+     "ligne_la": "14"
     },
     {
      "n": 16,
      "fr": "Heureux le peuple qui connaît les acclamations joyeuses ! Seigneur, ils marcheront à la lumière de votre visage,",
      "page": 427,
-     "ligne_la": "16"
+     "ligne_la": "15"
     },
     {
      "n": 17,
@@ -11298,7 +11322,7 @@
      "n": 37,
      "fr": "sa race demeurera éternellement.",
      "page": 431,
-     "ligne_la": "37"
+     "ligne_la": "36"
     },
     {
      "n": 38,
@@ -11523,7 +11547,8 @@
      "n": 10,
      "fr": "Les jours de nos années sont en tout de soixante-dix ans ; pour les plus forts, de quatre-vingts ans. Le surplus n'est que peine et que douleur ; car alors survient la faiblesse, et nous sommes affligés.",
      "page": 323,
-     "ligne_la": "10"
+     "ligne_la": "9",
+     "rang_la": 2
     },
     {
      "n": 11,
@@ -11535,7 +11560,7 @@
      "n": 12,
      "fr": "qui le comprend ? Apprenez-nous à reconnaître votre droite, et instruisez notre cœur dans la sagesse.",
      "page": 323,
-     "ligne_la": "12",
+     "ligne_la": "11",
      "lecture": [
       "p. 323 : qui le comprend — Fillion imprime le numéro 12 au milieu de la ligne : découpage de l'imprimé gardé"
      ]
@@ -11814,7 +11839,7 @@
      "n": 16,
      "fr": "pour publier que le Seigneur notre Dieu est juste, et qu'il n'y a point d'iniquité en lui.",
      "page": 475,
-     "ligne_la": "16"
+     "ligne_la": "15"
     }
    ],
    "lignes_la": [
@@ -11853,13 +11878,13 @@
      "n": 2,
      "fr": "Car il a affermi le globe de la terre, qui ne sera point ébranlé.",
      "page": 33,
-     "ligne_la": "2"
+     "ligne_la": "1b"
     },
     {
      "n": 3,
      "fr": "Votre trône est établi depuis longtemps ; vous êtes de toute éternité. Les fleuves ont élevé, Seigneur, les fleuves ont élevé leurs voix. Les fleuves ont élevé leurs flots,",
      "page": 33,
-     "ligne_la": "3a"
+     "ligne_la": "2"
     },
     {
      "n": 4,
@@ -12180,19 +12205,19 @@
      "n": 8,
      "fr": "offrez au Seigneur la gloire due à son nom. Prenez des victimes et entrez dans ses parvis ;",
      "page": 185,
-     "ligne_la": "8"
+     "ligne_la": "7"
     },
     {
      "n": 9,
      "fr": "adorez le Seigneur dans son saint tabernacle. Que toute la terre tremble devant sa face.",
      "page": 185,
-     "ligne_la": "9"
+     "ligne_la": "8"
     },
     {
      "n": 10,
      "fr": "Dites parmi les nations que le Seigneur a établi son règne. Car il a affermi toute la terre, qui ne sera point ébranlée ; il jugera les peuples selon l'équité.",
      "page": 185,
-     "ligne_la": "10"
+     "ligne_la": "9"
     },
     {
      "n": 11,
@@ -12207,13 +12232,13 @@
      "n": 12,
      "fr": "Les champs seront dans la joie avec tout ce qu'ils contiennent. Alors tous les arbres des forêts tressailliront",
      "page": 185,
-     "ligne_la": "12"
+     "ligne_la": "11"
     },
     {
      "n": 13,
      "fr": "en présence du Seigneur, car il vient ; il vient pour juger la terre. Il jugera toute la terre avec équité, et les peuples selon sa vérité.",
      "page": 185,
-     "ligne_la": "13"
+     "ligne_la": "12"
     }
    ],
    "lignes_la": [
@@ -12289,7 +12314,8 @@
      "n": 8,
      "fr": "Sion a entendu et s'est réjouie, et les filles de Juda ont tressailli de joie, à cause de vos jugements, Seigneur.",
      "page": 247,
-     "ligne_la": "8"
+     "ligne_la": "7",
+     "rang_la": 2
     },
     {
      "n": 9,
@@ -12374,7 +12400,7 @@
      "n": 6,
      "fr": "avec la trompette de métal, et avec la trompette de corne. Poussez des cris de joie en présence du Seigneur votre roi.",
      "page": 319,
-     "ligne_la": "6"
+     "ligne_la": "5"
     },
     {
      "n": 7,
@@ -12392,7 +12418,7 @@
      "n": 9,
      "fr": "à la présence du Seigneur, parce qu'il vient juger la terre. Il jugera toute la terre avec justice, et les peuples avec équité.",
      "page": 319,
-     "ligne_la": "9",
+     "ligne_la": "8",
      "lecture": [
       "p. 319 : à la présence du Seigneur — Fillion imprime le numéro 9 au milieu de la ligne (« a conspectu Domini ») : découpage de l'imprimé gardé"
      ]
@@ -12440,7 +12466,7 @@
      "n": 4,
      "fr": "et l'honneur du roi est d'aimer la justice. Vous avez marqué les directions à suivre ; vous avez exercé la justice et le jugement dans Jacob.",
      "page": 393,
-     "ligne_la": "4"
+     "ligne_la": "3"
     },
     {
      "n": 5,
@@ -12458,7 +12484,8 @@
      "n": 7,
      "fr": "il leur parlait dans la colonne de nuée. Ils gardaient ses ordonnances, et le précepte qu'il leur avait donné.",
      "page": 393,
-     "ligne_la": "7"
+     "ligne_la": "6",
+     "rang_la": 2
     },
     {
      "n": 8,
@@ -12905,7 +12932,7 @@
      "n": 14,
      "fr": "Car il sait de quoi nous sommes formés ; il s'est souvenu que nous ne sommes que poussière.",
      "page": 523,
-     "ligne_la": "14"
+     "ligne_la": "13"
     },
     {
      "n": 15,
@@ -12932,7 +12959,8 @@
      "n": 18,
      "fr": "de ceux qui gardent son alliance, et qui se souviennent de ses préceptes, pour les accomplir.",
      "page": 523,
-     "ligne_la": "18"
+     "ligne_la": "17",
+     "rang_la": 2
     },
     {
      "n": 19,
@@ -13003,13 +13031,14 @@
      "n": 2,
      "fr": "enveloppé de lumière comme d'un vêtement. Vous étendez le ciel comme une tente ;",
      "page": 501,
-     "ligne_la": "2"
+     "ligne_la": "1",
+     "rang_la": 2
     },
     {
      "n": 3,
      "fr": "vous couvrez d'eau les parties supérieures ; vous montez sur les nuées, vous marchez sur les ailes des vents ;",
      "page": 501,
-     "ligne_la": "3"
+     "ligne_la": "2"
     },
     {
      "n": 4,
@@ -13081,7 +13110,8 @@
      "n": 15,
      "fr": "et le vin qui réjouit le cœur de l'homme. Vous lui donnez l'huile pour qu'elle répande la joie sur son visage, et le pain, pour qu'il fortifie son cœur.",
      "page": 503,
-     "ligne_la": "15"
+     "ligne_la": "14",
+     "rang_la": 2
     },
     {
      "n": 16,
@@ -13093,7 +13123,7 @@
      "n": 17,
      "fr": "C'est là que les oiseaux font leurs nids. La demeure du héron domine les autres.",
      "page": 503,
-     "ligne_la": "17"
+     "ligne_la": "16"
     },
     {
      "n": 18,
@@ -13368,7 +13398,7 @@
      "n": 19,
      "fr": "jusqu'à ce que sa parole fût accomplie. La parole du Seigneur l'enflamma.",
      "page": 453,
-     "ligne_la": "19"
+     "ligne_la": "18"
     },
     {
      "n": 20,
@@ -13783,7 +13813,7 @@
      "n": 33,
      "fr": "car ils aigrirent son esprit, et il fit paraître de la défiance sur ses lèvres.",
      "page": 463,
-     "ligne_la": "33"
+     "ligne_la": "32"
     },
     {
      "n": 34,
@@ -13843,7 +13873,7 @@
      "n": 43,
      "fr": "Souvent Dieu les délivra ; mais ils l'irritèrent par leurs desseins, et ils furent humiliés par leurs iniquités.",
      "page": 465,
-     "ligne_la": "43"
+     "ligne_la": "42"
     },
     {
      "n": 44,
@@ -14289,13 +14319,13 @@
      "n": 7,
      "fr": "Pour que vos bien-aimés soient délivrés, sauvez-moi par votre droite et exaucez-moi.",
      "page": 495,
-     "ligne_la": "7"
+     "ligne_la": "6"
     },
     {
      "n": 8,
      "fr": "Dieu a parlé dans son sanctuaire : Je me réjouirai, et je partagerai Sichem, et je mesurerai la vallée des Tentes.",
      "page": 495,
-     "ligne_la": "8"
+     "ligne_la": "7"
     },
     {
      "n": 9,
@@ -18369,7 +18399,8 @@
      "n": 6,
      "fr": "Les superbes m'ont dressé des pièges en secret, et ils ont tendu des filets pour me prendre ; près du chemin ils ont mis de quoi me faire tomber.",
      "page": 439,
-     "ligne_la": "6"
+     "ligne_la": "5",
+     "rang_la": 2
     },
     {
      "n": 7,
@@ -18753,7 +18784,7 @@
      "n": 11,
      "fr": "Délivrez-moi et retirez-moi d'entre les mains des fils des étrangers, dont la bouche a proféré la vanité, et dont la droite est une droite d'iniquité.",
      "page": 513,
-     "ligne_la": "11"
+     "ligne_la": "10"
     },
     {
      "n": 12,
@@ -18771,7 +18802,8 @@
      "n": 14,
      "fr": "leurs génisses sont grasses. Il n'y a pas de brèche ni d'ouverture dans leurs murailles, et jamais un cri sur leurs places publiques.",
      "page": 515,
-     "ligne_la": "14"
+     "ligne_la": "13",
+     "rang_la": 2
     },
     {
      "n": 15,
@@ -19237,7 +19269,7 @@
      "n": 5,
      "fr": "louent le nom du Seigneur. Car il a parlé, et les choses ont été faites ; il a commandé, et elles ont été créées.",
      "page": 41,
-     "ligne_la": "5"
+     "ligne_la": "4"
     },
     {
      "n": 6,
