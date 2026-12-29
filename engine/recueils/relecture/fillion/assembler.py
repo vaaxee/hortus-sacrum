@@ -10,13 +10,16 @@ Usage : python3 -I assembler.py      (HEBDO_DO_DEPOT=<clone de Divinum Officium>
   où le latin les donne ; le nombre de versets imprimés doit être égal, sinon l'assemblage s'arrête.
 - Alignement avec le latin livré (data/office/breviaire/*/communs.json, une ligne par ligne de DO) : `lignes_la`
   (par psaume) = étiquettes des lignes latines de DO (« 2a », « 2b », « 3 »…) ; `ligne_la` (par verset) = étiquette de
-  la ligne où le verset commence. Une ligne latine sans verset qui y commence continue le verset précédent.
+  la ligne où le verset commence. Une ligne latine sans verset qui y commence continue le verset précédent. Ce début est
+  ensuite vérifié et corrigé par `aligner.py`, d'après la Vulgate : les numéros de DO le disent parfois une ligne trop tard.
 """
 import json, os, re, sys
 from pathlib import Path
 from spellchecker import SpellChecker
 
 ICI = Path(__file__).resolve().parent
+sys.path.insert(0, str(ICI))   # python3 -I ne l'y met pas
+import aligner
 ROOT = ICI.parents[3]
 DO = Path(os.environ.get('HEBDO_DO_DEPOT', ROOT / 'vendor' / 'do'))
 PSALMORUM = DO / 'web' / 'www' / 'horas' / 'Latin' / 'Psalterium' / 'Psalmorum'
@@ -281,6 +284,8 @@ def assembler():
 
 if __name__ == '__main__':
     pieces = assembler()
+    # le début exact de chaque verset, lu dans la Vulgate et non dans les numéros de lignes de DO (aligner.py)
+    aligner.corriger([p for p in pieces if 'numero' in p])
     ancien = json.loads(SORTIE.read_text(encoding='utf-8')) if SORTIE.exists() else {}
     tete = {k: v for k, v in ancien.items() if k not in ('psaumes', 'cantiques')}
     psaumes = sorted([p for p in pieces if 'numero' in p], key=lambda p: p['numero'])
