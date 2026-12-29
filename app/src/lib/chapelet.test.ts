@@ -1,6 +1,21 @@
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { CADRE, garderGrain, grainDit, GRAINS, mystereDe, fruitDe, PARTS, PAS, pasDe } from './chapelet.ts';
+import {
+	ANGELIQUE,
+	CADRE,
+	dessinDe,
+	garderGrain,
+	grainDit,
+	GRAINS,
+	mystereDe,
+	fruitDe,
+	PARTS,
+	PAS,
+	pasDe,
+	pasDeLaForme,
+	salutationsDe
+} from './chapelet.ts';
+import { pieceVersTexte, revisionsDuLivret, type Piece } from './livret.ts';
 import { rendre } from './markup.ts';
 
 describe('les pas du chapelet', () => {
@@ -26,6 +41,70 @@ describe('les pas du chapelet', () => {
 		expect(PARTS).toHaveLength(PAS + 1);
 		for (let n = 1; n <= PAS; n++) expect(PARTS[n]).toBeGreaterThan(PARTS[n - 1]);
 		expect(PARTS[PAS]).toBe(1);
+	});
+});
+
+describe('le chapelet des saints Anges (Beringer 1925, t. I, n° 913)', () => {
+	const N = pasDeLaForme(ANGELIQUE);
+	it('neuf fois un Notre Père et trois Je vous salue, puis quatre Notre Père', () => {
+		expect(N).toBe(40);
+		const tous = Array.from({ length: N }, (_, n) => pasDe(n, ANGELIQUE)!);
+		for (let g = 0; g < 9; g++) {
+			const p = tous.filter((x) => x.dizaine === g);
+			expect(p.map((x) => x.genre)).toEqual(['pater', 'ave', 'ave', 'ave']);
+			expect(p.filter((x) => x.genre === 'ave').map((x) => x.rang)).toEqual([1, 2, 3]);
+		}
+		const fin = tous.filter((x) => x.queue);
+		expect(fin.map((x) => [x.dizaine, x.genre, x.rang])).toEqual([1, 2, 3, 4].map((r) => [9, 'pater', r]));
+		expect(pasDe(N, ANGELIQUE)).toBeNull();
+	});
+	it('quarante grains dans le cadre, treize gros, sans se toucher, un par pas, et un fil qui avance toujours', () => {
+		const { grains, part } = dessinDe(ANGELIQUE);
+		expect(grains).toHaveLength(40);
+		expect(grains.filter((g) => g.gros)).toHaveLength(13);
+		expect(grains.map((g) => g.pas)).toEqual(Array.from({ length: 40 }, (_, i) => i));
+		grains.forEach((g, i) => {
+			expect(g.x > 8 && g.x < CADRE.l - 8 && g.y > 8 && g.y < CADRE.h - 8).toBe(true);
+			expect(pasDe(g.pas, ANGELIQUE)!.genre).toBe(g.gros ? 'pater' : 'ave');
+			const s = grains[(i + 1) % 40];
+			expect(Math.hypot(s.x - g.x, s.y - g.y)).toBeGreaterThan(g.gros || s.gros ? 13 : 10);
+		});
+		expect(part).toHaveLength(N + 1);
+		for (let n = 1; n <= N; n++) expect(part[n]).toBeGreaterThan(part[n - 1]);
+		expect(dessinDe(ANGELIQUE)).toBe(dessinDe(ANGELIQUE));
+	});
+	it('les neuf salutations se lisent dans le texte, mot pour mot, dans l’ordre des chœurs', () => {
+		const livret = JSON.parse(readFileSync(new URL('../../../data/prieres/jardin.json', import.meta.url), 'utf8')).pieces as Piece[];
+		const { corps } = pieceVersTexte(livret.find((p) => p.id === 'chapelet-de-saint-michel-archange')!);
+		const salutations = salutationsDe(corps.slice(corps.indexOf('### 1. '), corps.indexOf('[r]On récite ensuite')));
+		expect(salutations).toHaveLength(9);
+		const choeurs = [
+			'Séraphins',
+			'Chérubins',
+			'Trônes',
+			'Dominations',
+			'Puissances',
+			'Vertus',
+			'Principautés',
+			'Archanges',
+			'tous les Anges'
+		];
+		salutations.forEach((s, i) => {
+			expect(s.titre).toMatch(new RegExp(`^${i + 1}\\. Un \\*Pater\\* et trois \\*Ave Maria\\* au \\*\\S+\\* chœur des anges\\.$`));
+			expect(s.texte).toMatch(/^Par l’intercession de saint Michel et du chœur .* Ainsi soit-il\.$/);
+			expect(s.texte).toContain(choeurs[i]);
+			expect(corps).toContain(`### ${s.titre}\n\n${s.texte}`);
+		});
+		expect(salutationsDe('## Prière\n\nDieu tout-puissant')).toEqual([]);
+	});
+	it('le livret livre ce texte comme une révision : texte, source et usage, sans toucher à un texte modifié (seed.ts)', () => {
+		const livret = JSON.parse(readFileSync(new URL('../../../data/prieres/jardin.json', import.meta.url), 'utf8')).pieces as Piece[];
+		const r = revisionsDuLivret(livret).find((x) => x.id === 'jardin:chapelet-de-saint-michel-archange')!;
+		expect(r.revision).toBe(1);
+		expect(r.corps).toContain('### 1. Un *Pater* et trois *Ave Maria* au *premier* chœur des anges.');
+		expect(r.source.ouvrage).toMatch(/Beringer, Les Indulgences.*1925, t\. I, n° 913, p\. 478-479/);
+		expect(r.source.ouvrage).not.toMatch(/Raccolta/);
+		expect(r.usage).toMatch(/^chaque jour, le matin/);
 	});
 });
 
@@ -81,5 +160,17 @@ describe('la place gardée', () => {
 		expect(grainDit('2026-12-24', 'Mystères joyeux', new Date('2026-12-25T07:00:00'))).toBe(0);
 		garderGrain('2026-12-24', 'Mystères joyeux', 0, h);
 		expect(grainDit('2026-12-24', 'Mystères joyeux', h)).toBe(0);
+	});
+	it('le chapelet de saint Michel garde son propre compte, sans toucher à celui du chapelet', () => {
+		const h = new Date('2026-12-28T10:00:00');
+		garderGrain('2026-12-28', 'Mystères joyeux', 17, h);
+		garderGrain('2026-12-28', 'Couronne angélique', 38, h, ANGELIQUE);
+		expect(grainDit('2026-12-28', 'Mystères joyeux', h)).toBe(17);
+		expect(grainDit('2026-12-28', 'Couronne angélique', h, ANGELIQUE)).toBe(38);
+		garderGrain('2026-12-28', 'Couronne angélique', 99, h, ANGELIQUE);
+		expect(grainDit('2026-12-28', 'Couronne angélique', h, ANGELIQUE)).toBe(40);
+		garderGrain('2026-12-28', 'Couronne angélique', 0, h, ANGELIQUE);
+		expect(grainDit('2026-12-28', 'Couronne angélique', h, ANGELIQUE)).toBe(0);
+		expect(grainDit('2026-12-28', 'Mystères joyeux', h)).toBe(17);
 	});
 });

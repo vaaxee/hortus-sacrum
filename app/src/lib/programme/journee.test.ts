@@ -289,14 +289,91 @@ describe('journee()', () => {
 	});
 
 	it('une pratique du plan déjà dite dans la journée annote la ligne qui la porte', () => {
-		// neuvaine à saint Michel (20-28 sept.) un mardi : le chapelet de saint Michel est déjà dans la dévotion du mardi
+		// neuvaine à saint Michel (20-28 sept.) : le chapelet de saint Michel est déjà dit chaque jour, sur sa propre ligne
 		const jr = calculer('2027-09-21');
-		expect(jr.fusions.some((f) => f.texte === 'jardin:chapelet-de-saint-michel-archange' && f.vers === 'prog:devotion-mardi')).toBe(true);
+		expect(jr.fusions.some((f) => f.texte === 'jardin:chapelet-de-saint-michel-archange' && f.vers === 'prog:couronne-angelique')).toBe(
+			true
+		);
 		expect(
-			ligne(jr, 'prog:devotion-mardi')!
+			ligne(jr, 'prog:couronne-angelique')!
 				.annotations.map((a) => a.texte)
 				.join()
 		).toMatch(/Michel/);
+	});
+
+	describe('chapelet de saint Michel chaque matin, chapelet des Morts retiré (décisions du 28 déc. 2026)', () => {
+		const ANGELIQUE = 'jardin:chapelet-de-saint-michel-archange';
+		const LIGNE = 'prog:couronne-angelique';
+		const annee = CALENDRIER.map((jour) => journee(PROGRAMME, { jour, pratiques: PLAN, corps }));
+		const mots = (t: string) => t.split(/\s+/).join(' ');
+		it('chaque jour de l’année : une ligne à elle, le matin, au rang ordinaire, le texte entier et une seule fois', () => {
+			const entree = PROGRAMME.entrees.find((e) => e.id === LIGNE)!;
+			expect(entree.rang).toBeUndefined();
+			expect(entree.quand).toBeUndefined();
+			for (const jr of annee) {
+				const l = ligne(jr, LIGNE)!;
+				expect(l, jr.date).toBeDefined();
+				expect(l.rang ?? 'pia', jr.date).toBe('pia');
+				expect(l.moment, jr.date).toBe('matin');
+				expect(jr.textes.get(ANGELIQUE), jr.date).toEqual([LIGNE]);
+				const dits = l.sections.filter((s) => s.genre === 'texte');
+				expect(
+					dits.every((s) => s.texte === ANGELIQUE && s.origine === LIGNE),
+					jr.date
+				).toBe(true);
+				expect(mots(dits.map((s) => contenuDe(s, corps)).join('\n\n')), jr.date).toBe(mots(corps(ANGELIQUE)!));
+				// la notice des promesses est repliée, jamais comptée comme prière dite
+				expect(l.sections[0], jr.date).toMatchObject({ genre: 'notice', texte: 'moissaintmichel1893:origine-couronne-angelique' });
+				expect(l.sections[0].titre, jr.date).toMatch(/révélation privée/);
+				expect(jr.conflits, jr.date).toEqual([]);
+			}
+		});
+		it('le matin : après la prière du matin et le cordon de saint Joseph, avant l’Angélus', () => {
+			for (const jr of annee) {
+				const ids = jr.lignes.map((l) => l.id);
+				const k = ids.indexOf(LIGNE);
+				expect(k, jr.date).toBeGreaterThan(ids.indexOf('prog:priere-du-matin'));
+				expect(k, jr.date).toBeLessThan(ids.indexOf('prog:angelus'));
+				for (const avant of ['prog:cordon-gloria', 'prog:purete-saint-joseph', 'prog:devotion-mercredi'])
+					if (ids.includes(avant)) expect(k, `${jr.date} ${avant}`).toBeGreaterThan(ids.indexOf(avant));
+			}
+		});
+		it('le texte est celui de Beringer 1925 (n° 913), non plus celui du livret ; la prière de Léon XIII le suit', () => {
+			const t = corps(ANGELIQUE)!;
+			expect(t).toMatch(/^℣\. O Dieu, venez à mon aide\.\n℟\. Hâtez-vous, Seigneur, de me secourir\.\n\nGloire soit au Père, etc\./);
+			expect(t.match(/^### \d\. Un \*Pater\* et trois \*Ave Maria\* au \*\S+\* chœur des anges\.$/gm)).toHaveLength(9);
+			expect(t).toContain('dignes d’être enflammés d’une parfaite charité');
+			expect(t.indexOf('[r]On récite ensuite quatre *Pater*')).toBeGreaterThan(t.indexOf('### 9. '));
+			expect(t).toContain('en la présence de votre puissante et auguste Majesté');
+			// l'ancien français du livret (« Raccolta, 1910 ») et sa notice sans source
+			for (const ancien of ['grand prince des milices célestes', 'brûler du feu de la charité parfaite', 'Antonia d’Astonaco'])
+				expect(t).not.toContain(ancien);
+			expect(t.indexOf('## Prière à saint Michel Archange')).toBeGreaterThan(t.indexOf('## Prière\n'));
+			expect(t).toMatch(/Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours[^\n]+Ainsi soit-il\.$/);
+		});
+		it('un texte retouché par l’utilisateur, où les ancres manquent, se montre en entier, jamais une page vide', () => {
+			const sien = '## Ma couronne\n\nSaint Michel, tel que je le prie.';
+			const jr = calculer('2026-12-29', PROGRAMME, { corps: (id: string) => (id === ANGELIQUE ? sien : corps(id)) });
+			const dits = ligne(jr, LIGNE)!.sections.filter((s) => s.genre === 'texte');
+			expect(dits.map((s) => contenuDe(s, () => sien))).toEqual([sien]);
+		});
+		it('il n’est plus redit le mardi ; pendant la neuvaine, la pratique du plan annote la ligne', () => {
+			const mardi = annee.find((jr) => new Date(jr.date + 'T12:00:00').getDay() === 2)!;
+			expect(ligne(mardi, 'prog:devotion-mardi')!.sections[0].texte).toBe('jardin:a-saint-gabriel-archange');
+			for (const jr of annee) expect(textesDe(jr, 'prog:devotion-mardi'), jr.date).not.toContain(ANGELIQUE);
+		});
+		it('le chapelet des Morts n’est plus dit aucun jour ; son texte reste dans la bibliothèque, le lundi garde ses prières', () => {
+			for (const jr of annee) expect(jr.textes.has('beringer:chapelet-des-morts'), jr.date).toBe(false);
+			expect(corps('beringer:chapelet-des-morts')).toBeTruthy();
+			const lundis = annee.filter((jr) => new Date(jr.date + 'T12:00:00').getDay() === 1);
+			expect(lundis.length).toBeGreaterThan(50);
+			for (const jr of lundis) {
+				const s = ligne(jr, 'prog:devotion-lundi')!.sections;
+				expect(s[0], jr.date).toMatchObject({ texte: 'paroissien:de-profundis' });
+				expect(s[0].titre, jr.date).toBeUndefined();
+				expect(s[1].texte, jr.date).toMatch(/^gertrude:(quatre-prieres-morts|pater-pour-les-morts)$/);
+			}
+		});
 	});
 
 	it('prière de sainte Gertrude à la fin de l’office du saint, avec son nom', () => {
@@ -1425,4 +1502,52 @@ describe('prière propre du saint du jour et rotation du mardi', () => {
 				expect(textesDe(jr, 'prog:devotion-mardi'), date).not.toContain(id);
 			}
 		});
+});
+
+describe('premiers vendredis et samedis : chaque mois du plan, après la série comptée aussi (28 déc. 2026)', () => {
+	for (const an of ['2026-2027', '2027-2028']) {
+		const cal = an === '2026-2027' ? CALENDRIER : calendrierDe(an);
+		const plan = an === '2026-2027' ? PLAN : planDe(cal);
+		const jours = (cle: string) => cal.filter((j) => j.devotions.some((d) => d.cle === cle));
+		const jr = (j: (typeof cal)[number]) => journee(PROGRAMME, { jour: j, pratiques: plan, corps });
+		it(`${an} : chaque premier vendredi dit la prière du livret, une seule fois`, () => {
+			const id = `plan:${an.slice(0, 4)}:premier-vendredi-du-mois`;
+			const vus = jours('vendredi1');
+			expect(vus.length).toBeGreaterThanOrEqual(12);
+			vus.forEach((j, i) => {
+				const r = jr(j);
+				const lignes = r.lignes.filter((l) => l.id === id);
+				const mentions = r.lignes.flatMap((l) => l.annotations).filter((a) => a.source === id);
+				expect(lignes.length + mentions.length, j.date).toBe(1);
+				const dits = r.lignes.flatMap((l) => l.sections.map((s) => s.texte));
+				expect(
+					dits.filter((t) => t === 'jardin:premiers-vendredis-du-mois'),
+					j.date
+				).toHaveLength(1);
+				const titre = lignes[0]?.titre ?? mentions[0].texte;
+				expect(titre, j.date).toBe(`Neuf premiers vendredis du mois${i < 9 ? ` — ${i + 1}/9` : ''}`);
+				expect(
+					r.lignes.filter((l) => l.id.startsWith('plan:') && l.id.includes('premier-vendredi')),
+					j.date
+				).toHaveLength(lignes.length);
+			});
+		});
+		it(`${an} : chaque premier samedi est noté sous le Chapelet, une seule fois, sans ligne de plus`, () => {
+			const id = `plan:${an.slice(0, 4)}:premier-samedi-du-mois`;
+			const vus = jours('samedi1');
+			expect(vus.length).toBeGreaterThanOrEqual(12);
+			vus.forEach((j, i) => {
+				const r = jr(j);
+				const mentions = r.lignes.flatMap((l) => l.annotations.map((a) => ({ ...a, hote: l.id }))).filter((a) => a.source === id);
+				expect(mentions, j.date).toHaveLength(1);
+				expect(mentions[0].hote, j.date).toBe('prog:chapelet');
+				expect(mentions[0].texte.startsWith(`Cinq premiers samedis du mois${i < 5 ? ` — ${i + 1}/5` : ''}`), j.date).toBe(true);
+				if (i >= 5) expect(mentions[0].texte, j.date).not.toMatch(/\d\/5/);
+				expect(
+					r.lignes.filter((l) => l.id.includes('premier-samedi')),
+					j.date
+				).toEqual([]);
+			});
+		});
+	}
 });

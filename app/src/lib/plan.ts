@@ -80,7 +80,16 @@ export function pratiquesDuPlan(annee: Jour[], textes: Texte[]): Brut[] {
 						...(UNE_ANNEE_SUR_DEUX[titre] && { annees: UNE_ANNEE_SUR_DEUX[titre] })
 					};
 		} else if (g.cle === 'vendredi1' || g.cle === 'samedi1') {
-			regle = { genre: 'mensuel', rang: 1, jourSemaine: d0.getDay(), nombre: g.cle === 'vendredi1' ? 9 : 5, debut: premier };
+			// le plan inscrit ces jours chaque mois : comptés tant que dure la série, sans compteur ensuite
+			const ensuite = g.jours.filter((x) => !x.suite).length;
+			regle = {
+				genre: 'mensuel',
+				rang: 1,
+				jourSemaine: d0.getDay(),
+				nombre: g.cle === 'vendredi1' ? 9 : 5,
+				debut: premier,
+				...(ensuite > 0 && { ensuite })
+			};
 		} else if (g.cle === 'mercredi') {
 			regle = { genre: 'mensuel', rang: 1, jourSemaine: 3 };
 		} else if (g.cle === 'heure') {
@@ -120,6 +129,7 @@ export function pratiquesDuPlan(annee: Jour[], textes: Texte[]): Brut[] {
 /**
  * Règle livrée à neuf d'une pratique du plan déjà en base (dates corrigées depuis l'import), ou null : pratique modifiée,
  * supprimée ou arrêtée par l'utilisateur, règle déjà à jour, ou série déjà commencée (ses coches gardent leurs dates).
+ * Une série mensuelle ne reçoit que sa suite sans compteur (`ensuite`) : ses jours comptés ne bougent pas.
  */
 export function regleAJour(
 	enBase: Pratique | undefined,
@@ -131,5 +141,12 @@ export function regleAJour(
 	const [avant, apres] = [enBase.regle, livree.regle];
 	if (JSON.stringify(avant) === JSON.stringify(apres)) return null;
 	if (avant.genre === 'consecutifs' && avant.debut <= aujourdhui) return null;
+	// série mensuelle : seule la suite sans compteur se livre ; une série recommencée ou réglée autrement garde sa règle
+	if (avant.genre === 'mensuel' || apres.genre === 'mensuel') {
+		if (avant.genre !== 'mensuel' || apres.genre !== 'mensuel') return null;
+		const [a, b] = [avant, apres];
+		const memes = (['rang', 'jourSemaine', 'nombre', 'debut', 'decalage'] as const).every((k) => (a[k] ?? 0) === (b[k] ?? 0));
+		if (!memes) return null;
+	}
 	return apres;
 }

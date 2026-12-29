@@ -11,7 +11,7 @@ import { releverLocaux } from './sync.ts';
 import type { Rang } from './types.ts';
 
 /** Dévotions qu'on peut garder avec l'essentiel. */
-export const CHOISIES = ['prog:petite-couronne', 'prog:triple-couronne', 'prog:brigitte'];
+export const CHOISIES = ['prog:petite-couronne', 'prog:triple-couronne', 'prog:couronne-angelique', 'prog:brigitte'];
 export type Temps = '' | 'essentiel' | 'tout' | 'choisi';
 
 export async function suiteDesReponses(): Promise<void> {
