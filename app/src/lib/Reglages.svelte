@@ -5,6 +5,7 @@
 	 * (REFONTE § 4.1 : un seul profil). L’ancienne adresse /reglages mène ici.
 	 */
 	import { direction, theme, type Direction, type Theme } from '#lib/apparence.ts';
+	import { habitsActifs, reglerHabits } from '#lib/habits.ts';
 	import Badge from '#lib/Badge.svelte';
 	import { etatSync } from '#lib/sync.ts';
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
@@ -236,6 +237,13 @@
 				<button aria-pressed={$direction === v} onclick={() => direction.set(v)}>{nom}</button>
 			{/each}
 		</div>
+		<label class="case"
+			><input type="checkbox" checked={$habitsActifs} onchange={(e) => reglerHabits(e.currentTarget.checked)} /> Habit des grandes fêtes</label
+		>
+		<p class="aide">
+			Dix-huit fêtes de l’année, et leur octave, changent les couleurs et les ornements de l’app. Les prières et votre liste restent les
+			mêmes.
+		</p>
 	</section>
 
 	<hr class="filet" />

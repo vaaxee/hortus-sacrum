@@ -2,14 +2,15 @@
 	/**
 	 * HORTUS SACRUM — ornements au trait fin, une seule couleur (currentColor).
 	 * Bandes (grecque, laurier, perles, mosaique) : se répètent sur toute la largeur.
-	 * Habits de fête (maquette, lib/habits.ts) : « parement » est la bande du haut de l'écran, propre à la fête ; le fleuron
-	 * prend l'emblème de la fête (étoile de Noël, croix du cierge pascal, étoiles de la couronne de la Vierge).
+	 * Habits de fête (lib/habits.ts) : « parement » est la bande du haut de l'écran, propre à la fête ; le fleuron prend
+	 * l'emblème de la fête, « embleme » le montre seul.
 	 */
-	import { habit } from '../habits.ts';
+	import { parure } from '../habits.ts';
 
 	type Nom =
 		| 'fleuron'
 		| 'parement'
+		| 'embleme'
 		| 'grecque'
 		| 'laurier'
 		| 'perles'
@@ -27,6 +28,8 @@
 
 	let { nom, taille = 24, titre = '' }: { nom: Nom; taille?: number; titre?: string } = $props();
 	const uid = $props.id();
+	// le motif principal du parement est mis au milieu de l'écran
+	let largeur = $state(0);
 </script>
 
 {#snippet fleurs()}
@@ -55,44 +58,12 @@
 	<!-- filet d'or avec fleuron centré -->
 	<div class="trait-fleuron" role="presentation">
 		<span></span>
-		<!-- latine : fleur de lys entre deux croisettes ; un jour de fête à habit, son emblème -->
-		<svg class="da-latine" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
-			{#if $habit === 'noel'}
-				<!-- l'étoile, à huit rais, entre deux petites -->
-				<g fill="currentColor" stroke="none">
-					<path
-						d="M20 1L20.61 6.52L22.76 5.24L21.48 7.39L27 8L21.48 8.61L22.76 10.76L20.61 9.48L20 15L19.39 9.48L17.24 10.76L18.52 8.61L13 8L18.52 7.39L17.24 5.24L19.39 6.52Z"
-					/>
-					<path d="M7.50 5.40L8.07 7.43L10.10 8L8.07 8.57L7.50 10.60L6.93 8.57L4.90 8L6.93 7.43Z" />
-					<path d="M32.50 5.40L33.07 7.43L35.10 8L33.07 8.57L32.50 10.60L31.93 8.57L29.90 8L31.93 7.43Z" />
-				</g>
-			{:else if $habit === 'paques'}
-				<!-- la croix du cierge pascal et ses cinq grains d'encens, entre Α et Ω -->
-				<g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-					<path d="M20 1.500v13M14.500 6.500h11" />
-					<path d="M4.800 13L7.500 3.500L10.200 13M5.800 9.800h3.400" />
-					<path d="M29.300 13h2.100c-1.600-1.300-2.400-3-2.400-4.900a3.500 3.800 0 0 1 7 0c0 1.900-.8 3.600-2.400 4.900h2.100" />
-				</g>
-				<g fill="var(--hs-rubrique)" stroke="none">
-					<circle cx="20" cy="6.500" r="1.200" /><circle cx="20" cy="2.300" r="1" /><circle cx="20" cy="13.300" r="1" />
-					<circle cx="15.300" cy="6.500" r="1" /><circle cx="24.700" cy="6.500" r="1" />
-				</g>
-			{:else if $habit === 'assomption'}
-				<!-- cinq étoiles de la couronne de douze étoiles (Apoc. XII, 1) -->
-				<g fill="currentColor" stroke="none">
-					<path d="M10.47 6.40L10.99 7.79L12.47 7.85L11.31 8.77L11.71 10.20L10.47 9.38L9.24 10.20L9.63 8.77L8.48 7.85L9.96 7.79Z" />
-					<path d="M14.50 2.37L15.02 3.76L16.50 3.82L15.34 4.75L15.73 6.17L14.50 5.36L13.27 6.17L13.66 4.75L12.50 3.82L13.98 3.76Z" />
-					<path d="M20 0.10L20.72 2.01L22.76 2.10L21.16 3.38L21.70 5.35L20 4.22L18.30 5.35L18.84 3.38L17.24 2.10L19.28 2.01Z" />
-					<path d="M25.50 2.37L26.02 3.76L27.50 3.82L26.34 4.75L26.73 6.17L25.50 5.36L24.27 6.17L24.66 4.75L23.50 3.82L24.98 3.76Z" />
-					<path d="M29.53 6.40L30.04 7.79L31.52 7.85L30.37 8.77L30.76 10.20L29.53 9.38L28.29 10.20L28.69 8.77L27.53 7.85L29.01 7.79Z" />
-				</g>
-				<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
-					<path d="M20 7.200c1.200 1.300 1.200 3.100 0 4.700c-1.200-1.600-1.200-3.400 0-4.700z" />
-					<path d="M20 12.600c-.8-1.800-2.400-2.300-3.700-1.300c.7.100 1.300.6 1.500 1.400" />
-					<path d="M20 12.600c.8-1.800 2.400-2.300 3.700-1.300c-.7.100-1.300.6-1.500 1.400" />
-					<path d="M17.800 13h4.400M20 13v2.400" />
-				</g>
-			{:else}
+		{#if $parure}
+			<!-- un jour de fête à habit, son emblème, dans les deux directions -->
+			<svg class="embleme" viewBox="0 0 60 22" width="60" height="22" aria-hidden="true">{@html $parure.fleuron}</svg>
+		{:else}
+			<!-- latine : fleur de lys entre deux croisettes -->
+			<svg class="da-latine" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
 				<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
 					<path d="M20 1.5c1.7 1.8 1.7 4.4 0 6.6c-1.7-2.2-1.7-4.8 0-6.6z" />
 					<path d="M20 9.2c-1.1-2.5-3.4-3.3-5.2-1.9c1 .2 1.9.9 2.1 2" />
@@ -100,18 +71,18 @@
 					<path d="M16.8 9.6h6.4M20 9.6v3.4M18.4 14.2c.6-.7 1-1 1.6-1s1 .3 1.6 1" />
 					<path d="M6 8.5h3M7.5 7v3M31 8.5h3M32.5 7v3" />
 				</g>
-			{/if}
-		</svg>
-		<svg class="da-grecque" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
-			<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
-				<path d="M20 2.5c2.2 2 2.2 4.2 0 5.5c-2.2-1.3-2.2-3.5 0-5.5z" />
-				<path d="M20 8v5.5" />
-				<path d="M20 11c-2.6-.2-4.6-1.4-5.6-3.6c2.6-.3 4.6.9 5.6 3.6z" />
-				<path d="M20 11c2.6-.2 4.6-1.4 5.6-3.6c-2.6-.3-4.6.9-5.6 3.6z" />
-				<path d="M11.5 8.5c-2 .9-4 .9-6 0M28.5 8.5c2 .9 4 .9 6 0" />
-				<circle cx="3" cy="8.5" r=".7" /><circle cx="37" cy="8.5" r=".7" />
-			</g>
-		</svg>
+			</svg>
+			<svg class="da-grecque" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
+				<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M20 2.5c2.2 2 2.2 4.2 0 5.5c-2.2-1.3-2.2-3.5 0-5.5z" />
+					<path d="M20 8v5.5" />
+					<path d="M20 11c-2.6-.2-4.6-1.4-5.6-3.6c2.6-.3 4.6.9 5.6 3.6z" />
+					<path d="M20 11c2.6-.2 4.6-1.4 5.6-3.6c-2.6-.3-4.6.9-5.6 3.6z" />
+					<path d="M11.5 8.5c-2 .9-4 .9-6 0M28.5 8.5c2 .9 4 .9 6 0" />
+					<circle cx="3" cy="8.5" r=".7" /><circle cx="37" cy="8.5" r=".7" />
+				</g>
+			</svg>
+		{/if}
 		<span></span>
 	</div>
 {:else if nom === 'grecque'}
@@ -135,53 +106,19 @@
 	{@render fleurs()}
 {:else if nom === 'parement'}
 	<!-- le parement de la fête : la bande du haut, comme le devant d'autel, change avec la fête -->
-	<svg class="bande parement" height="22" width="100%" aria-hidden="true">
-		<defs>
-			{#if $habit === 'noel'}
-				<!-- azur semé d'étoiles d'or -->
-				<pattern id="{uid}-h" width="48" height="22" patternUnits="userSpaceOnUse">
-					<g class="motif-un" transform="translate(0 -1)">
-						<path
-							d="M12 4.50L12.65 10.43L14.97 9.03L13.57 11.35L19.50 12L13.57 12.65L14.97 14.97L12.65 13.57L12 19.50L11.35 13.57L9.03 14.97L10.43 12.65L4.50 12L10.43 11.35L9.03 9.03L11.35 10.43Z"
-						/>
-						<path d="M34 4L34.64 6.36L37 7L34.64 7.64L34 10L33.36 7.64L31 7L33.36 6.36Z" />
-						<path d="M29 16.30L29.49 18.01L31.20 18.50L29.49 18.99L29 20.70L28.51 18.99L26.80 18.50L28.51 18.01Z" />
-						<path d="M43 13.40L43.39 14.61L44.60 15L43.39 15.39L43 16.60L42.61 15.39L41.40 15L42.61 14.61Z" />
-					</g>
-				</pattern>
-			{:else if $habit === 'paques'}
-				<!-- Α, la croix aux cinq grains, Ω -->
-				<pattern id="{uid}-h" width="84" height="22" patternUnits="userSpaceOnUse">
-					<g class="trait-deux">
-						<path d="M19.300 16.500L22.500 5.500L25.700 16.500M20.500 12.800h4" />
-						<path d="M58 16.500h2.500c-1.900-1.500-2.800-3.400-2.800-5.600a4.300 4.600 0 0 1 8.600 0c0 2.200-.9 4.100-2.800 5.600h2.500" />
-						<path d="M0 9.300l1.700 1.700L0 12.700M84 9.300l-1.700 1.700L84 12.700" />
-					</g>
-					<g class="trait-un"><path d="M42 3v16M35.500 9h13" /></g>
-					<g class="motif-un">
-						<circle cx="42" cy="9" r="1.500" /><circle cx="42" cy="4" r="1.200" /><circle cx="42" cy="18" r="1.200" />
-						<circle cx="36.500" cy="9" r="1.200" /><circle cx="47.500" cy="9" r="1.200" />
-					</g>
-				</pattern>
-			{:else}
-				<!-- lys blancs et étoiles d'or -->
-				<pattern id="{uid}-h" width="46" height="22" patternUnits="userSpaceOnUse">
-					<g class="trait-deux" transform="translate(2.600 2) scale(.75)">
-						<path d="M12 2.5c2.4 3 2.4 7 0 11.5c-2.4-4.5-2.4-8.500 0-11.5z" />
-						<path d="M10.600 13.500C8 12 5.500 9.500 3.500 9c-.6 3.200 1.400 6 5.500 6.500" />
-						<path d="M13.400 13.500C16 12 18.500 9.500 20.500 9c.6 3.200-1.400 6-5.500 6.500" />
-						<path d="M7.500 15.500h9M12 15.500V22M9.500 19h5" />
-					</g>
-					<path
-						class="motif-un"
-						transform="translate(1.500 -1)"
-						d="M33 7.40L34.14 10.44L37.37 10.58L34.84 12.60L35.70 15.72L33 13.93L30.30 15.72L31.16 12.60L28.63 10.58L31.86 10.44Z"
-					/>
-				</pattern>
-			{/if}
-		</defs>
-		<rect width="100%" height="22" fill="url(#{uid}-h)" />
-	</svg>
+	{#if $parure}
+		{@const p = $parure.parement}
+		<svg class="bande parement" height="22" width="100%" aria-hidden="true" bind:clientWidth={largeur}>
+			<defs>
+				<pattern id="{uid}-h" x={largeur / 2 - p.axe} width={p.l} height="22" patternUnits="userSpaceOnUse">{@html p.svg}</pattern>
+			</defs>
+			<rect width="100%" height="22" fill="url(#{uid}-h)" />
+		</svg>
+	{/if}
+{:else if nom === 'embleme'}
+	{#if $parure}
+		<svg class="embleme" viewBox="-11 -11 22 22" width={taille} height={taille} aria-hidden="true">{@html $parure.embleme}</svg>
+	{/if}
 {:else if nom === 'laurier'}
 	<svg class="bande" height="12" width="100%" aria-hidden="true">
 		<defs>
@@ -344,20 +281,6 @@
 	.bande {
 		display: block;
 		color: var(--hs-or);
-	}
-	.parement .motif-un {
-		fill: var(--hs-parement-motif);
-	}
-	.parement :is(.trait-un, .trait-deux) {
-		fill: none;
-		stroke: var(--hs-parement-motif);
-		stroke-width: 1.2;
-		stroke-linecap: round;
-		stroke-linejoin: round;
-	}
-	.parement .trait-deux {
-		stroke: var(--hs-parement-second);
-		stroke-width: 1;
 	}
 	.fleurs .lisere {
 		fill: none;

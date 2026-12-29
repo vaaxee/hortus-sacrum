@@ -1,96 +1,69 @@
 /*
- * HORTUS SACRUM — habit propre des grandes fêtes (MAQUETTE ; docs/conception/HABITS_DE_FETE_2026-12-28.md).
- * <html data-fete="…"> est posé par lib/habits.ts d'après la table livrée. Un habit ne redéfinit que des jetons `--hs-*` :
- * il déclare ses valeurs de jour (--f-…) et de nuit (--n-…), et les trois règles du bas les posent selon le thème,
- * par les mêmes sélecteurs que tokens.css. Direction latine seulement : le grec garde son dessin (à dessiner).
- * Le rouge des rubriques reste rouge dans tous les habits ; la couleur liturgique de l'arche n'est pas touchée.
+ * HORTUS SACRUM — habit propre des grandes fêtes (docs/conception/HABITS_DE_FETE_2026-12-28.md).
+ * <html data-fete="…"> et ses variables sont posés par lib/habits.ts, d'après la table livrée : --f-… le jour, --n-… la nuit
+ * (lib/design/habits/pieces.ts, dessins des dix-huit fêtes : dessins.ts). Ici, rien n'est propre à une fête : les règles
+ * choisissent le jour ou la nuit par les mêmes sélecteurs que tokens.css, puis placent les ornements.
+ * Latine : l'habit change les jetons `--hs-*` du fond et des accents. Grecque : l'outremer et le cobalt demeurent ; la fête
+ * vient par le parement, le tapis de l'œuvre, les bandeaux, l'initiale.
+ * La couleur liturgique de l'arche n'est pas touchée.
  */
 
-/* ---- Noël : la nuit de la Nativité. Bleu de minuit semé d'étoiles d'or, paille de la crèche. ---- */
-:root[data-fete='noel'] {
-	--f-fond: #faf5ef;
-	--f-surface: #efe5cd; /* paille */
-	--f-surface-douce: #f5eedd;
-	--f-lapis: #1f2b6f; /* bleu de minuit : liens, boutons, onglet actif */
-	--f-sur-lapis: #faf5ef;
-	--f-rubrique: #8f2a37;
-	--f-filet: #d8cbae;
-	--f-parement: #151d52;
-	--f-parement-motif: #e9c977;
-	--f-parement-second: #f4ead2;
-
-	--n-fond: #0c1130; /* minuit */
-	--n-surface: #181f4b;
-	--n-surface-douce: #11173b;
-	--n-encre: #f2ecdc;
-	--n-encre-douce: #b9bdd8;
-	--n-lapis: #ecd08a; /* l'or de l'étoile */
-	--n-sur-lapis: #0c1130;
-	--n-rubrique: #f4a1ab;
-	--n-filet: #2c3368;
-	--n-or: #e3c477;
-	--n-parement: #1b2566;
-	--n-parement-motif: #ecd08a;
-	--n-parement-second: #f2ecdc;
+/* ---- jour ou nuit : les pièces de la fête, dans les deux directions ---- */
+:root[data-fete] {
+	--hs-parement: var(--f-parement);
+	--hs-ecoincon: var(--f-ecoincon);
+	--hs-motif-a: var(--f-motif-a);
+	--hs-motif-b: var(--f-motif-b);
+	--hs-motif-c: var(--f-motif-c);
+	--hs-lettre: var(--f-lettre);
+	--fete-frise: var(--f-image-frise);
+	--fete-cadre: var(--f-image-cadre);
+	--fete-coin: var(--f-image-coin);
+	--fete-lettre: var(--f-image-lettre);
+	--fete-motif: var(--f-image-motif);
+	--fete-trois: var(--f-image-trois);
+	--fete-semis: var(--f-image-semis);
+	--fete-tapis: var(--f-tapis);
+	--fete-bandeau: var(--f-bandeau);
+}
+:root[data-fete][data-theme='nuit'] {
+	--hs-parement: var(--n-parement);
+	--hs-ecoincon: var(--n-ecoincon);
+	--hs-motif-a: var(--n-motif-a);
+	--hs-motif-b: var(--n-motif-b);
+	--hs-motif-c: var(--n-motif-c);
+	--hs-lettre: var(--n-lettre);
+	--fete-frise: var(--n-image-frise);
+	--fete-cadre: var(--n-image-cadre);
+	--fete-coin: var(--n-image-coin);
+	--fete-lettre: var(--n-image-lettre);
+	--fete-motif: var(--n-image-motif);
+	--fete-trois: var(--n-image-trois);
+	--fete-semis: var(--n-image-semis);
+	--fete-tapis: var(--n-tapis);
+	--fete-bandeau: var(--n-bandeau);
+}
+@media (prefers-color-scheme: dark) {
+	:root[data-fete]:not([data-theme='jour']) {
+		--hs-parement: var(--n-parement);
+		--hs-ecoincon: var(--n-ecoincon);
+		--hs-motif-a: var(--n-motif-a);
+		--hs-motif-b: var(--n-motif-b);
+		--hs-motif-c: var(--n-motif-c);
+		--hs-lettre: var(--n-lettre);
+		--fete-frise: var(--n-image-frise);
+		--fete-cadre: var(--n-image-cadre);
+		--fete-coin: var(--n-image-coin);
+		--fete-lettre: var(--n-image-lettre);
+		--fete-motif: var(--n-image-motif);
+		--fete-trois: var(--n-image-trois);
+		--fete-semis: var(--n-image-semis);
+		--fete-tapis: var(--n-tapis);
+		--fete-bandeau: var(--n-bandeau);
+	}
 }
 
-/* ---- Pâques : Lumen Christi. Blanc de lin et or ; la croix rouge du cierge pascal, ses cinq grains, Α et Ω. ---- */
-:root[data-fete='paques'] {
-	--f-fond: #fffcf4; /* blanc de lin */
-	--f-surface: #f6e8c4; /* or pâle */
-	--f-surface-douce: #fbf2dc;
-	--f-lapis: #a3182b; /* rouge de la bannière */
-	--f-sur-lapis: #fffcf4;
-	--f-rubrique: #a3182b;
-	--f-filet: #e3d0a0;
-	--f-parement: #f1dc9f;
-	--f-parement-motif: #a3182b;
-	--f-parement-second: #7a5a14;
-
-	--n-fond: #191206; /* la nuit de la veillée */
-	--n-surface: #2b200c;
-	--n-surface-douce: #211808;
-	--n-encre: #f8efd9;
-	--n-encre-douce: #cbbd9b;
-	--n-lapis: #f3cc72; /* la flamme */
-	--n-sur-lapis: #191206;
-	--n-rubrique: #f5a394;
-	--n-filet: #4b3a1b;
-	--n-or: #f0cc74;
-	--n-parement: #3a290a;
-	--n-parement-motif: #f0cc74;
-	--n-parement-second: #f5a394;
-}
-
-/* ---- Assomption : Signum magnum. Azur marial, lys blancs, étoiles de la couronne. ---- */
-:root[data-fete='assomption'] {
-	--f-fond: #f9f8f4; /* blanc de lys */
-	--f-surface: #e2e9f6; /* azur pâle */
-	--f-surface-douce: #eef2f9;
-	--f-lapis: #25469a; /* azur marial */
-	--f-sur-lapis: #f9f8f4;
-	--f-rubrique: #8f2a37;
-	--f-filet: #cad2e4;
-	--f-parement: #2a4c9d;
-	--f-parement-motif: #f0d690;
-	--f-parement-second: #f7f4ea;
-
-	--n-fond: #0f1f52; /* bleu royal */
-	--n-surface: #1a2f70;
-	--n-surface-douce: #14265f;
-	--n-encre: #f4f1e6;
-	--n-encre-douce: #c1cae7;
-	--n-lapis: #f0d690;
-	--n-sur-lapis: #0f1f52;
-	--n-rubrique: #f6b0b8;
-	--n-filet: #34498f;
-	--n-or: #e6c878;
-	--n-parement: #2545a0;
-	--n-parement-motif: #f0d690;
-	--n-parement-second: #f4f1e6;
-}
-
-/* ---- les jetons de la fête prennent la place de ceux de la direction ---- */
+/* ---- latine : les jetons de la fête prennent la place de ceux de la direction ---- */
 :root[data-fete]:not([data-da='grecque']) {
 	--hs-fond: var(--f-fond);
 	--hs-surface: var(--f-surface);
@@ -99,9 +72,6 @@
 	--hs-sur-lapis: var(--f-sur-lapis);
 	--hs-rubrique: var(--f-rubrique);
 	--hs-filet: var(--f-filet);
-	--hs-parement: var(--f-parement);
-	--hs-parement-motif: var(--f-parement-motif);
-	--hs-parement-second: var(--f-parement-second);
 }
 :root[data-fete]:not([data-da='grecque'])[data-theme='nuit'] {
 	--hs-fond: var(--n-fond);
@@ -116,9 +86,6 @@
 	--hs-or: var(--n-or);
 	--hs-or-trait: color-mix(in srgb, var(--n-or) 60%, transparent);
 	--hs-or-texte: var(--n-or);
-	--hs-parement: var(--n-parement);
-	--hs-parement-motif: var(--n-parement-motif);
-	--hs-parement-second: var(--n-parement-second);
 }
 @media (prefers-color-scheme: dark) {
 	:root[data-fete]:not([data-da='grecque']):not([data-theme='jour']) {
@@ -134,20 +101,169 @@
 		--hs-or: var(--n-or);
 		--hs-or-trait: color-mix(in srgb, var(--n-or) 60%, transparent);
 		--hs-or-texte: var(--n-or);
-		--hs-parement: var(--n-parement);
-		--hs-parement-motif: var(--n-parement-motif);
-		--hs-parement-second: var(--n-parement-second);
 	}
 }
 
-/* ---- l'arche du jour : la couleur liturgique reste ; la fête y met sa teinte ----
-   Sur le blanc, le nom de la fête prend la teinte de l'habit (bleu de minuit, rouge de la bannière, azur) ; autour de
-   l'arche, un filet à cette teinte, à distance d'un filet de page. */
+/* ---- l'arche du jour : la couleur liturgique reste ; sur le blanc, le nom de la fête prend sa teinte ---- */
 :root[data-fete]:not([data-da='grecque']) .arche[data-couleur='blanc'] {
 	--hs-arche-accent: var(--f-lapis);
 }
-:root[data-fete]:not([data-da='grecque']) .arche[data-couleur] {
+
+/* le plus long mot (« Transfiguration ») tient dans la largeur que laisse le cadre */
+:root[data-fete] .hs .arche.en-fete h1 {
+	font-size: min(var(--hs-t4), 10.2cqi);
+}
+
+/* ---- le fleuron et l'emblème : à même la page, puis dans l'arche ---- */
+:root[data-fete] .hs {
+	--orne-a: var(--hs-lapis);
+	--orne-b: var(--hs-or-texte);
+	--orne-c: var(--hs-rubrique);
+	--orne-f: var(--hs-fond);
+}
+:root[data-fete] .hs .arche[data-couleur] {
+	--orne-a: var(--hs-arche-accent);
+	--orne-b: var(--hs-arche-filet);
+	--orne-c: var(--hs-arche-accent);
+	--orne-f: var(--hs-arche-fond);
+}
+
+/* ---- le fond : un semis très pâle, en tête de page, qui s'efface avant le texte long ---- */
+:root[data-fete] .hs::after {
+	content: '';
+	position: absolute;
+	inset: 0 0 auto;
+	height: 46rem;
+	z-index: 0;
+	pointer-events: none;
+	background: var(--fete-semis) 50% 0 / 144px 144px;
+	mask-image: linear-gradient(#000, #000 35%, transparent);
+}
+
+/* au livre ouvert, le semis reste sur la page de gauche, celle du tableau : rien sous le texte qu'on lit */
+@media screen and (min-width: 1000px) and (min-height: 560px) {
+	:root[data-fete] .hs:has(.livre)::after {
+		content: none;
+	}
+	:root[data-fete] .hs .livre > .page-gauche {
+		background: var(--fete-semis) 50% 0 / 144px 144px;
+	}
+}
+
+/* ---- les séparateurs ---- */
+/* les moments du jour : le motif de la fête sur chacun des deux filets, qui s'ouvrent pour lui */
+:root[data-fete]:not([data-da='grecque']) .hs .filet-moment span {
+	--ouvert: calc(50% - 15px), transparent calc(50% - 15px) calc(50% + 15px);
+	position: relative;
+	border: 0;
+	background:
+		linear-gradient(90deg, var(--hs-or-trait) var(--ouvert), var(--hs-or-trait) 0) 0 0 / 100% 0.75px no-repeat,
+		linear-gradient(90deg, var(--hs-or-trait) var(--ouvert), var(--hs-or-trait) 0) 0 100% / 100% 0.75px no-repeat;
+}
+:root[data-fete]:not([data-da='grecque']) .hs .filet-moment span::before {
+	content: '';
+	position: absolute;
+	inset: 50% auto auto 50%;
+	width: 18px;
+	height: 18px;
+	translate: -50% -50%;
+	background: var(--fete-motif) 50% 50% / contain no-repeat;
+}
+:root[data-fete]:not([data-da='grecque']) .hs .filet-moment span::after {
+	mask-image: linear-gradient(90deg, #000 var(--ouvert), #000 0);
+}
+/* les trois losanges devant une prière jointe à une autre deviennent trois motifs */
+:root[data-fete] .hs .aere .priere > .lecture > h3:not(:first-child)::before {
+	height: 14px;
+	background: var(--fete-trois) 50% 0 / 56px 14px no-repeat;
+}
+
+/* ---- l'initiale : un carré à la couleur du parement, le motif de la fête à ses quatre angles et, pâle, sous la lettre ---- */
+:root[data-fete]
+	.hs
+	:is(
+		article.texte:not(.vers):not(.bilingue) > .lecture:not(.lecture ~ .lecture):not(.strophe ~ .lecture) > p:first-child:not(.verset),
+		section.priere:not(.priere ~ .priere):not(.sans-lettrine) > .lecture > p:first-child:not(.verset),
+		.aere .priere > .lecture.ornee > p.incipit:not(.verset)
+	)::first-letter {
+	float: left;
+	font-family: var(--hs-lettrine, var(--hs-titre));
+	font-weight: 500;
+	font-style: normal;
+	font-size: 3.05em;
+	line-height: 1;
+	padding: 0.1em 0.32em 0.14em;
+	margin: 0.1em 0.2em 0 0;
+	color: var(--hs-lettre);
+	border: 1.5px solid var(--hs-motif-a);
+	background:
+		var(--fete-coin) 2px 2px / 10px 10px no-repeat,
+		var(--fete-coin) calc(100% - 2px) 2px / 10px 10px no-repeat,
+		var(--fete-coin) 2px calc(100% - 2px) / 10px 10px no-repeat,
+		var(--fete-coin) calc(100% - 2px) calc(100% - 2px) / 10px 10px no-repeat,
+		var(--fete-lettre) 50% 50% / contain no-repeat,
+		var(--hs-parement);
 	box-shadow:
-		0 0 0 3px var(--hs-fond),
-		0 0 0 5px var(--hs-lapis);
+		0 0 0 2px var(--hs-fond),
+		0 0 0 2.75px var(--hs-motif-a);
+}
+
+/* ---- les cartes de communion : une bordure historiée ---- */
+:root[data-fete]:not([data-da='grecque']) .hs .cartes .vers-carte {
+	gap: var(--hs-e2);
+	padding: 5px 4px 5px 5px;
+	border: 9px solid transparent;
+	border-image: var(--fete-cadre) 20 / 9px round;
+	box-shadow: none;
+}
+/* la bordure prend sa place : l'une sous l'autre dès que « Communion » ne tiendrait plus à côté de sa vignette */
+:root[data-fete]:not([data-da='grecque']) .hs .cartes {
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+}
+@media (max-width: 459px) {
+	:root[data-fete]:not([data-da='grecque']) .hs .cartes .vers-carte span {
+		font-size: 1rem;
+		letter-spacing: 0.02em;
+	}
+}
+
+/* ---- la barre d'onglets : une frise de la fête au bord du haut ---- */
+:root[data-fete] .hs .onglets {
+	padding-top: 11px;
+	border-top-color: var(--hs-motif-a);
+}
+:root[data-fete] .hs .onglets::before {
+	inset: 0 0 auto;
+	height: 10px;
+	border: 0;
+	border-bottom: var(--hs-cheveu) solid var(--hs-motif-a);
+	background: var(--fete-frise) 50% 50% / auto 9px repeat-x var(--hs-parement);
+}
+
+/* ---- l'œuvre qui ouvre une prière : un peu plus large, pour que le cadre n'ôte rien au tableau ---- */
+:root[data-fete]:not([data-da='grecque']) .hs .ouvre {
+	width: min(80%, 20rem);
+}
+
+/* ---- grecque : dans le tapis et les bandeaux, le motif de la fête alterne avec la fleur ---- */
+:root[data-fete][data-da='grecque'] {
+	--grec-tapis: var(--fete-tapis);
+	--grec-bandeau: var(--fete-bandeau);
+}
+:root[data-fete][data-da='grecque'] .pyle[data-couleur] {
+	--grec-motif: var(--n-tapis);
+}
+:root[data-fete][data-da='grecque'] .pyle[data-couleur='blanc'] {
+	--grec-motif: var(--f-tapis);
+}
+
+/* ---- mode église : le fond nu ; impression : rien de l'habit ---- */
+:root[data-eglise][data-fete] .hs::after {
+	content: none;
+}
+@media print {
+	:root[data-fete] .hs::after,
+	:root[data-fete] .bandeau-haut {
+		display: none;
+	}
 }

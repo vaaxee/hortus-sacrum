@@ -2,6 +2,9 @@
 	import { pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { cadrage, credit, derriere, fichier, srcset, type Oeuvre } from '../illustrations.ts';
+	import { direction } from '../apparence.ts';
+	import { parure } from '../habits.ts';
+	import CadreFete from './CadreFete.svelte';
 	import Contempler from './Contempler.svelte';
 
 	/**
@@ -66,15 +69,18 @@
 	{@const remplit = pleine && !oeuvre.niche}
 	{@const entiere = enluminure && (!!oeuvre.detourage || oeuvre.titre.startsWith('Initiale') || oeuvre.l > oeuvre.h * 0.8)}
 	{@const large = !remplit && !enluminure && oeuvre.l > oeuvre.h * 1.15}
+	{@const enFete = grande && !pleine && !!$parure && $direction !== 'grecque'}
 	<figure
 		class="illustration"
 		class:large
 		class:pleine={remplit}
 		class:entiere
+		class:en-fete={enFete}
 		class:decoupee={enluminure && !!oeuvre.detourage}
 		style="--taille: {pleine && !remplit ? '11rem' : taille}"
 	>
 		<div class="niche" style="aspect-ratio: {remplit ? '1 / 1.02' : large || entiere ? oeuvre.l / oeuvre.h : 3 / 4}">
+			{#if enFete && !large}<CadreFete bande={(l) => Math.min(17, Math.max(10, Math.round(l * 0.045)))} />{/if}
 			<div class="oeuvre" style:background={derriere(oeuvre)}>
 				{#if contempler}
 					<button class="brut voir" bind:this={bouton} onclick={ouvrir} aria-haspopup="dialog" title="Voir en grand"
@@ -178,6 +184,20 @@
 	}
 	figcaption a:hover {
 		text-decoration: underline;
+	}
+	/* grande fête : l'œuvre qui ouvre une prière entre dans le cadre de la fête ; en largeur, dans une bordure */
+	.en-fete .niche {
+		position: relative;
+		margin: 16px 17px 20px;
+	}
+	.en-fete.large .niche {
+		margin: 0;
+		padding: 0;
+		border: 12px solid transparent;
+		border-image: var(--fete-cadre) 20 / 12px round;
+	}
+	.en-fete {
+		gap: 0;
 	}
 	@media print {
 		.illustration {

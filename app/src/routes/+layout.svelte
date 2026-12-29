@@ -9,9 +9,9 @@
 	import { onMount } from 'svelte';
 	import { beforeNavigate, onNavigate } from '$app/navigation';
 	import { page } from '$app/state';
-	import { direction, initialiserApparence } from '#lib/apparence.ts';
+	import { couleurDeLApp, initialiserApparence, direction } from '#lib/apparence.ts';
 	import { jourDu } from '#lib/calendrier.ts';
-	import { apercuDemande, chargerHabits, habit, habitDuJour } from '#lib/habits.ts';
+	import { apercuDemande, chargerHabits, habit, habitDuJour, habitsActifs, initialiserHabits, parure } from '#lib/habits.ts';
 	import { deployer } from '#lib/deploiement.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -68,18 +68,23 @@
 	});
 	onNavigate(deployer);
 	onMount(() => jourCourant.suivre());
-	// MAQUETTE des habits de fête : rien sans le paramètre d'aperçu « ?habit= » (lib/habits.ts)
+	// habit des grandes fêtes : celui du jour montré, d'après la table livrée ; « ?habit= » en montre un autre (lib/habits.ts)
 	$effect(() => {
 		const demande = apercuDemande(page.url);
-		if (demande !== 'jour') return habit.set(demande);
+		if (demande) return habit.set(demande === 'aucun' ? null : demande);
+		const actif = $habitsActifs;
 		const date = page.url.searchParams.get('date') ?? jourCourant.date;
 		let courant = true;
 		Promise.all([chargerHabits(), jourDu(date)]).then(([table, jour]) => {
-			if (courant) habit.set(table && jour ? habitDuJour(table, jour) : null);
+			if (courant) habit.set(table && jour ? habitDuJour(table, jour, actif) : null);
 		});
 		return () => {
 			courant = false;
 		};
+	});
+	// la barre d'état du téléphone suit le fond de la fête
+	$effect(() => {
+		if ($parure !== undefined && pret) couleurDeLApp();
 	});
 	// rappels : vérifiés, réparés et préparés à l'ouverture, à chaque retour et à chaque jour nouveau (en arrière-plan)
 	$effect(() => {
@@ -88,6 +93,7 @@
 
 	onMount(async () => {
 		initialiserApparence();
+		initialiserHabits();
 		suivreLesMisesAJour(() => (nouvelleVersion = true));
 		// demander au navigateur de ne pas effacer l'app et ses données quand la place manque : sur un téléphone sans
 		// réseau, le cache est la seule copie des prières
@@ -124,8 +130,8 @@
 
 <div class="hs">
 	<!-- bandeau du haut, sous la zone de l'encoche ; propre à chaque direction artistique -->
-	<div class="bandeau-haut" class:parement={$habit && $direction !== 'grecque'} aria-hidden="true">
-		{#if $direction === 'grecque'}<Ornement nom="mosaique" />{:else if $habit}<Ornement nom="parement" />{:else}<Ornement
+	<div class="bandeau-haut" class:parement={$parure} aria-hidden="true">
+		{#if $parure}<Ornement nom="parement" />{:else if $direction === 'grecque'}<Ornement nom="mosaique" />{:else}<Ornement
 				nom="grecque"
 			/>{/if}
 	</div>
@@ -200,14 +206,14 @@
 		color: var(--hs-or);
 		line-height: 0;
 	}
-	/* habit de fête (maquette) : le parement, bande pleine à la teinte de la fête, sous un filet d'or */
+	/* habit de fête : le parement, bande pleine à la teinte de la fête, sous un filet d'or */
 	.bandeau-haut.parement {
 		padding-block: calc(env(safe-area-inset-top) + 5px) 5px;
 		background: var(--hs-parement);
 		border-bottom: var(--hs-cheveu) solid var(--hs-or);
-		box-shadow: inset 0 -3px 0 -2px color-mix(in srgb, var(--hs-parement-motif) 70%, transparent);
+		box-shadow: inset 0 -3px 0 -2px color-mix(in srgb, var(--hs-motif-a) 70%, transparent);
 	}
-	:global(:root[data-fete]:not([data-da='grecque'])) .barre-etat {
+	:global(:root[data-fete]) .barre-etat {
 		background: var(--hs-parement);
 	}
 	.profil-haut {

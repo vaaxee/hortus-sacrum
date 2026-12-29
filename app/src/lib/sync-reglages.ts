@@ -44,6 +44,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-theme': 'auto',
 	'hs-da': 'latine',
 	'hs-eglise': 'non',
+	/** Habit des grandes fêtes (habits.ts) : allumé d'office. */
+	'hs-habits': 'oui',
 	'accueil-image': 'jour',
 	'somme-latin': '0',
 	'breviaire-francais': '1',
