@@ -1,0 +1,17 @@
+# Œuvres complètes du vénérable Jean Eudes, t. I, Le Royaume de Jésus (Paris, Beauchesne, 1905), 4e à 7e parties (et 3e partie, § XIX).
+# Même méthode que les parties précédentes : couche texte du PDF contre Tesseract, écarts tranchés sur l'image, texte monté relu.
+# Ne sont notés ici que les choix qui touchent un mot, une faute de l'imprimeur ou la mise en page ; les confusions
+# mécaniques des deux machines (à/ô, é/è, l/1, césures) ont été corrigées sur l'image sans être listées.
+# Références bibliques des notes : mises entre parenthèses dans le texte. Notes savantes des éditeurs : non reprises.
+# page | imprimé | retenu | raison
+p. 374 | « qui intra me » | tel quel | leçon de l'imprimé
+p. 379 | « de ce ceux » | « de ceux » | faute évidente de l'imprimeur
+4e partie | « appartiennne » | « appartienne » | faute évidente de l'imprimeur
+4e partie | « Faudra t-il » | tel quel | graphie de l'imprimé
+p. 423 | « Béni soyez vous » (sans trait d'union) | tel quel | graphie de l'imprimé
+p. 452 | « dans tout vos exercices » | tel quel | accord fautif de l'imprimé, laissé
+p. 458 | guillemet ouvert à « Je confesse », non refermé | tel quel | imprimé
+p. 474 | « laissser » | « laisser » | faute évidente de l'imprimeur
+p. 482 | « adoder » | « adorer » | faute évidente de l'imprimeur
+p. 494 | « page 360 » (renvoi au chapelet de la gloire de Jésus) | tel quel | renvoi de l'imprimé ; pièce reparer-manquements-chapelet-gloire-de-jesus
+# Écartés comme instructions : 4e partie § I-II, XIII ; 5e § I-II ; 6e § I, XIX-XXI, XXIV, XXXVI ; 5e § XI = eudes1906:trois-actes-en-tout-temps.

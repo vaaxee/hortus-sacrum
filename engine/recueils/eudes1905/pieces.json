@@ -283,5 +283,423 @@
    "elevations-fin-annee.md"
   ],
   "revision": 1
+ },
+ {
+  "id": "eudes1905:renouveler-les-voeux",
+  "titre": "Élévation à Jésus, pour renouveler les trois vœux de religion (saint Jean Eudes, Royaume de Jésus, III, § XIX)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Pour les personnes qui ont fait vœu de pauvreté, de chasteté et d'obéissance.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, troisième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "354-355 (vues 398-399)"
+  },
+  "latin": "",
+  "fichiers": [
+   "renouveler-voeux.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:exercice-de-louange",
+  "titre": "Méditation pour s'exciter à louer Jésus ; exercice de louange et de glorification vers Jésus (saint Jean Eudes, Royaume de Jésus, IV, § III-V)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Pour louer et aimer Jésus au jour ou au temps qu'on choisit chaque année pour cet exercice.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, quatrième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "371-381 (vues 415-425)"
+  },
+  "latin": "",
+  "fichiers": [
+   "exercice-de-louange.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:chapelet-pere-eternel",
+  "titre": "Le chapelet du Père éternel de Jésus (saint Jean Eudes, Royaume de Jésus, IV, § VI)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Un jour de retraite par mois : trente-quatre petits grains, pour prier le Père éternel d'aimer et de glorifier son Fils en nous et pour nous.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, quatrième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "381-383 (vues 425-427)"
+  },
+  "latin": "",
+  "fichiers": [
+   "chapelet-pere-eternel.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:exercice-d-amour",
+  "titre": "Exercice d'amour divin : trente-quatre actes d'amour vers Jésus (saint Jean Eudes, Royaume de Jésus, IV, § VII-VIII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Actes d'amour en l'honneur des trente-quatre années de Jésus sur la terre ; on peut n'en dire qu'une partie à la fois.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, quatrième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "383-404 (vues 427-448)"
+  },
+  "latin": "",
+  "fichiers": [
+   "exercice-d-amour.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:actes-d-amour-a-jesus",
+  "titre": "Actes d'amour vers Jésus captif dans le sein de sa Mère, vers Jésus naissant et vers Jésus crucifié (saint Jean Eudes, Royaume de Jésus, IV, § IX-XI)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Actes d'amour ; les derniers se disent en baisant le crucifix.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, quatrième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "404-410 (vues 448-454)"
+  },
+  "latin": "",
+  "fichiers": [
+   "actes-d-amour-jesus.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:chapelet-du-saint-amour",
+  "titre": "Le chapelet du saint amour de Jésus (saint Jean Eudes, Royaume de Jésus, IV, § XII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Trois dizaines et quatre grains, en l'honneur des trente-quatre années de Jésus sur la terre.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, quatrième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "410-413 (vues 454-457)"
+  },
+  "latin": "",
+  "fichiers": [
+   "chapelet-saint-amour.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:meditation-dimanche",
+  "titre": "Première méditation, pour le dimanche : sur la vie divine de Jésus dans le sein de son Père (saint Jean Eudes, Royaume de Jésus, V, § III)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Le dimanche : méditation ou élévation à Jésus.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, cinquième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "419-420 (vues 463-464)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-dimanche.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:meditation-lundi",
+  "titre": "Deuxième méditation, pour le lundi : sur le premier moment de la vie temporelle de Jésus (saint Jean Eudes, Royaume de Jésus, V, § IV)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Le lundi : méditation ou élévation à Jésus.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, cinquième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "421-423 (vues 465-467)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-lundi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:meditation-mardi",
+  "titre": "Troisième méditation, pour le mardi : sur la sainte Enfance de Jésus (saint Jean Eudes, Royaume de Jésus, V, § V)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Le mardi : méditation ou élévation à Jésus.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, cinquième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "423-424 (vues 467-468)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-mardi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:meditation-mercredi",
+  "titre": "Quatrième méditation, pour le mercredi : sur la vie cachée et laborieuse de Jésus (saint Jean Eudes, Royaume de Jésus, V, § VI)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Le mercredi : méditation ou élévation à Jésus.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, cinquième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "425-427 (vues 469-471)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-mercredi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:meditation-jeudi",
+  "titre": "Cinquième méditation, pour le jeudi : sur la vie conversante de Jésus en la terre et au Très Saint Sacrement (saint Jean Eudes, Royaume de Jésus, V, § VII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Le jeudi : méditation ou élévation à Jésus.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, cinquième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "427-430 (vues 471-474)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-jeudi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:meditation-vendredi",
+  "titre": "Sixième méditation, pour le vendredi : sur les souffrances et la mort de Jésus (saint Jean Eudes, Royaume de Jésus, V, § VIII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Le vendredi : méditation ou élévation à Jésus.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, cinquième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "430-432 (vues 474-476)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-vendredi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:meditation-samedi",
+  "titre": "Septième méditation, pour le samedi : sur la vie de Jésus en Marie et de Marie en Jésus (saint Jean Eudes, Royaume de Jésus, V, § IX)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Le samedi : méditation ou élévation à Jésus.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, cinquième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "432-434 (vues 476-478)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-samedi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:meditation-dimanche-suite",
+  "titre": "Huitième méditation, encore pour le dimanche : sur la vie glorieuse de Jésus dans le ciel (saint Jean Eudes, Royaume de Jésus, V, § X)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Le dimanche, après les sept méditations de la semaine.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, cinquième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "434-437 (vues 478-481)"
+  },
+  "latin": "",
+  "fichiers": [
+   "meditation-dimanche-suite.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:elevations-pour-les-actions",
+  "titre": "Élévations à Jésus pour faire saintement chaque action (saint Jean Eudes, Royaume de Jésus, VI, § II-XVIII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Avant de parler, de prendre son repas, de travailler, de lire, de visiter les malades, et pour toute autre action du jour.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, sixième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "444-453 (vues 488-497)"
+  },
+  "latin": "",
+  "fichiers": [
+   "elevations-actions.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:elevation-dans-l-affliction",
+  "titre": "Élévation à Jésus dans l'affliction (saint Jean Eudes, Royaume de Jésus, VI, § XXII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Dans une peine de corps ou d'esprit.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, sixième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "457 (vue 501)"
+  },
+  "latin": "",
+  "fichiers": [
+   "elevation-affliction.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:contre-les-tentations",
+  "titre": "Contre les tentations (saint Jean Eudes, Royaume de Jésus, VI, § XXIII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Lorsque survient une mauvaise pensée ou une tentation.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, sixième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "458 (vue 502)"
+  },
+  "latin": "",
+  "fichiers": [
+   "contre-les-tentations.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:elevations-pour-la-messe",
+  "titre": "Élévations à Jésus pour la sainte Messe (saint Jean Eudes, Royaume de Jésus, VI, § XXV-XXX)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Pour assister à la Messe : commencement, durant la Messe, Jésus Prêtre et hostie, communion spirituelle, fin de la Messe.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, sixième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "464-473 (vues 508-517)"
+  },
+  "latin": "",
+  "fichiers": [
+   "elevations-messe.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:pour-dire-l-office-divin",
+  "titre": "Pour dire saintement l'Office divin (saint Jean Eudes, Royaume de Jésus, VI, § XXXI-XXXIII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Avant et pendant l'Office : préparation, et deux manières de l'offrir à Jésus heure par heure ou psaume par psaume.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, sixième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "474-482 (vues 518-526)"
+  },
+  "latin": "",
+  "fichiers": [
+   "office-divin.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:pour-dire-l-office-de-notre-dame",
+  "titre": "Pour réciter saintement l'Office de Notre-Dame (saint Jean Eudes, Royaume de Jésus, VI, § XXXIV-XXXV)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Pour le petit Office de la sainte Vierge : honorer à chaque heure la vie de Jésus en Marie et de Marie en Jésus.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, sixième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "482-486 (vues 526-530)"
+  },
+  "latin": "",
+  "fichiers": [
+   "office-notre-dame.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:pour-dire-le-chapelet",
+  "titre": "Pour dire saintement le chapelet de la très sainte Vierge (saint Jean Eudes, Royaume de Jésus, VI, § XXXVII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "Méthode pour le chapelet (de six dizaines dans l'ouvrage) : une vertu de Jésus et de Marie à chaque dizaine.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, sixième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "489-493 (vues 533-537)"
+  },
+  "latin": "",
+  "fichiers": [
+   "chapelet-sainte-vierge.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "eudes1905:chapelet-jesus-maria",
+  "titre": "Le chapelet de Jesus Maria (saint Jean Eudes, Royaume de Jésus, VI, § XXXVIII)",
+  "partie": "Prières de saint Jean Eudes",
+  "categorie": "",
+  "usage": "À la fin de la journée : trente-quatre petits grains, « Jesus Maria ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Œuvres complètes du vénérable Jean Eudes, t. I, La Vie et le Royaume de Jésus dans les âmes chrétiennes, sixième partie",
+   "edition": "Paris, Gabriel Beauchesne, 1905 ; Vannes, imprimerie Lafolye frères (« édition entièrement conforme au texte original ») ; déclaration selon le décret d'Urbain VIII ; PDF de bibliotheque-catholique.com",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/oeuvres-completes/Saint%20Jean%20Eudes%20-%20%C5%92uvres%20compl%C3%A8tes%20du%20v%C3%A9n%C3%A9rable%20Jean%20Eudes%20(Tome%201).pdf",
+   "page": "494-495 (vues 538-539)"
+  },
+  "latin": "",
+  "fichiers": [
+   "chapelet-jesus-maria.md"
+  ],
+  "revision": 1
  }
 ]
