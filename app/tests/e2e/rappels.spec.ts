@@ -20,7 +20,8 @@ async function simuler(page: Page, permission: NotificationPermission): Promise<
 		});
 	});
 	await page.addInitScript((p) => {
-		sessionStorage.setItem('accueil-vu', '1');
+		// « essai-accueil » : l'essai veut voir l'écran d'accueil (l'ordre de deux scripts d'initialisation n'est pas garanti)
+		if (!sessionStorage.getItem('essai-accueil')) sessionStorage.setItem('accueil-vu', '1');
 		const lire = () => (sessionStorage.getItem('essai-permission') ?? p) as NotificationPermission;
 		Object.defineProperty(Notification, 'permission', { get: lire });
 		Notification.requestPermission = async () => {
@@ -98,14 +99,17 @@ test('proposition laissée sans réponse : elle ne revient pas', async ({ page }
 	await expect(page.getByText(proposition)).toHaveCount(0);
 });
 
-test('proposition couverte par l’écran d’accueil : elle n’est pas notée comme vue', async ({ page }) => {
+test('proposition couverte par la première ouverture, puis par l’écran d’accueil : elle n’est pas notée comme vue', async ({ page }) => {
 	test.setTimeout(120_000);
 	await simuler(page, 'default');
 	await page.goto('/');
 	await expect(page.getByText(proposition)).toBeVisible({ timeout: 60_000 });
 	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
 	// même appareil, comme avant la première proposition, mais l'écran d'accueil est là
-	await page.addInitScript(() => sessionStorage.removeItem('accueil-vu'));
+	await page.evaluate(() => {
+		sessionStorage.setItem('essai-accueil', '1');
+		sessionStorage.removeItem('accueil-vu');
+	});
 	await page.evaluate(
 		() =>
 			new Promise<void>((ok, non) => {
@@ -119,10 +123,16 @@ test('proposition couverte par l’écran d’accueil : elle n’est pas notée 
 			})
 	);
 	await page.reload();
-	const entrer = page.getByRole('button', { name: /Entrer au jardin/ });
-	await expect(entrer).toBeVisible({ timeout: 30_000 });
+	// app neuve : c'est le parcours de première ouverture qui couvre la page ; remis à plus tard, l'écran d'accueil la couvre encore
+	const ouverture = page.getByRole('dialog', { name: 'Première ouverture' });
+	await expect(ouverture).toBeVisible({ timeout: 30_000 });
 	await expect(page.getByText(proposition)).toBeAttached({ timeout: 30_000 });
 	await page.waitForTimeout(2500);
+	expect(await notee(page)).toBe(false);
+	await ouverture.getByRole('button', { name: 'Plus tard' }).click();
+	const entrer = page.getByRole('button', { name: /Entrer au jardin/ });
+	await expect(entrer).toBeVisible({ timeout: 30_000 });
+	await page.waitForTimeout(1500);
 	expect(await notee(page)).toBe(false);
 	await entrer.click();
 	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
