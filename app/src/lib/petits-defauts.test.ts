@@ -65,9 +65,12 @@ describe('martyrologe : les marques de la source ne se montrent pas', () => {
 	});
 	it('un séparateur n’est pas un éloge ; un renvoi non résolu laisse le latin', () => {
 		expect(du('2026-12-07').some((m) => m.texte.trim() === '_')).toBe(false);
-		const octave = du('2027-01-01').find((m) => m.cle === 'Octava-Nativitatis')!;
-		expect(octave.texte).toBe('');
-		expect(octave.texte_la).toBe('Octáva Nativitátis Dómini nostri Jesu Christi.');
+		const [renvoi] = eloges([{ cle: 'Essai', texte: '@:Autre-Cle', texte_la: 'Latin.' }]);
+		expect([renvoi.texte, renvoi.texte_la]).toEqual(['', 'Latin.']);
+		// 1er janvier : l'éloge propre à 1960 n'a pas d'état de 1954 ; l'octave est nommée dans celui de la Circoncision
+		const janvier = du('2027-01-01');
+		expect(janvier.some((m) => m.cle === 'Octava-Nativitatis')).toBe(false);
+		expect(janvier[0].texte_la).toBe('Circumcísio Dómini nostri Jesu Christi, et Octáva Nativitátis ejúsdem.');
 	});
 	it('aucune marque brute, un jour quelconque des années livrées', () => {
 		for (const f of readdirSync(new URL('../../../data/calendar/', import.meta.url)))
