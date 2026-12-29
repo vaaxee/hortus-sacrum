@@ -121,7 +121,44 @@ la ligne). Gardées : 113 et 162 (guillemet non refermé, ou fermé deux fois), 
 **Points douteux** : 128 « l'aumône,.. », 173 « il l'adore... », 201 « quelques heures, plus tôt », 252 « Sans moi, dit », 267 « qui, au jugement » (point ou
 tache).
 
-**Reste** : S:33 à S:40, S:43 à S:90 et S:92 à S:96, dans l'ancien état décrit plus haut.
+**Reste après ce tiers** : S:33 à S:40, S:43 à S:90 et S:92 à S:96.
+
+## Parcours ordinaire recomposé : deuxième tiers (branche `claude/chaignon-parcours-ordinaire-2`)
+
+Fin du tome I : S:33 à S:40 et S:43 à S:61 (p. 239-460). Même méthode.
+
+- **Six pièces retrouvées**, collées à une autre méditation, ajoutées à la fin sous une clé libre, donc non proposées : XLV (`L:135`) et
+  XLVI (`L:136`), les deux méditations de l'enfer, qui suivaient S:40 ; l'avant-propos de la seconde partie (`L:137`), qui suivait S:49 ; IV de
+  la seconde partie (`L:138`, L'esprit de sacrifice, sa nécessité), qui suivait S:52 ; les prières pour la fin de l'oraison (`L:139`) et la
+  méthode de la retraite du mois avec la préparation à la mort (`L:140`), qui suivaient S:61. 231 entrées avant, 237 après ; aucun rang ne
+  bouge.
+- `L:139` et `L:140` (t. I, p. 461-480) sont tapées sur l'image, puis comparées mot à mot et signe à signe à deux lectures de machine :
+  les seuls écarts sont des bruits de lecture. Dans `L:139`, le latin et le français, imprimés sur deux colonnes, se suivent. Elles n'ont pas eu de second lecteur.
+- L'introduction d'une section, imprimée à la suite d'une méditation, est portée en tête de la suivante ; les titres de section ne sont
+  pas repris.
+
+Second regard, par deux lecteurs qui n'avaient pas mes conclusions (PDF 289-361 et 378-510) :
+
+| Méditations | Pages d'échantillon | Mots | Chiffres | Ponctuation, accents | Alinéas |
+|---|---|---|---|---|---|
+| XXXVII-XLVI, XLIX-LII | 14 | 4 | 0 | 4 | 1 |
+| LIII-LV, 2<sup>e</sup> partie I-XIII | 15 | 2 | 0 | 6 | 0 |
+| **Total** | **29** (sur 206, soit 14 %) | **6** | **0** | **10** | **1** |
+
+Hors échantillon, une centaine d'autres corrections, dont cinq alinéas avalés et des mots faux à lecture plausible (« limiter » pour
+« l'imiter », « fit perfection » pour « la perfection »). Il n'y a **aucun mot illisible** ni restitué.
+
+**Coquilles de l'imprimé** (pages du PDF, t. I). Rendues d'après le sens évident du plomb abîmé : 313 « car », « bonté », 334 « Tunc ». Gardées : 406 (note) « misserrimos », 298 « Eccli. 41. 11. », 308 « I. Tim. 1. 15 », 344 « Ne ne le savez-vous pas ? » et « à me »,
+345 « æternum. », 346 « Matth. 10. 25 », 348 « Chrysostôme » et 352 « Chrysostome », 349 « moëlle » et 380 « moelle », 359 « Ps. 58. 7 », 405 « d'un
+autre bouche », 413 « les motifs même », 435 « Marc. 21. 24. », 456 (parenthèse jamais ouverte devant « Imit. »), 481 « discite à me », 484 « Hélas » sans
+point d'interrogation avant, 485 « Jean. » pour « Joan. », 488 « seul, un secours divin », 489 « proprior », 509 « mes pas, Je veux ». Guillemets mal
+appariés dans l'imprimé, gardés : 309, 410, 414, 421, 489.
+
+**Points douteux** : 297 « ces, mille », 338 « la, subtilité », 400 « amour, pour moi », 410, 446, 447, 450, 454, 459, 508 (virgule ou deux-points pris pour des
+taches et ôtés) ; 310 « moi-même, et » (gardé) ; 326 « Theccl » (dernière lettre usée) ; 325 « Ps. 110. 9 » et 395 « Exod. 31. 6 » (chiffre cassé) ;
+414 et 418, deux points de suspension là où un troisième a pu tomber ; 424 « donnés ; » ; 475 « ce joug » (e barré d'une tache).
+
+**Reste** : S:62 à S:90 et S:92 à S:96 (tome II), dans l'ancien état décrit plus haut.
 
 ## Clés de jour corrigées (29 déc., branche `claude/chaignon-cles`)
 
