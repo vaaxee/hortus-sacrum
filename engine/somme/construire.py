@@ -12,7 +12,8 @@ retirés (les notes de Lachat ne sont pas reprises) ; espaces normalisées autou
 « (Conclusion. — …) », résumé ajouté par les éditeurs modernes et absent du latin léonin, n'est pas repris.
 
 Usage : python3 -I construire.py <R.json> <corrections_fr.txt> <LA.json> <titres_la.json> <pages.json> <dossier data/somme>
-pages.json : {"1": [6, 36], "2": [37, 50]} : pages du scan de chaque question.
+pages.json : {"1": [6, 36], "2": [37, 50]} : pages du scan de chaque question. Un fichier qui ne contient que
+quelques questions ne reconstruit qu'elles ; les autres entrées de index.json sont gardées.
 """
 
 import collections
@@ -94,7 +95,7 @@ def paragraphes(lignes):
     prec = None
     for l in lignes:
         t = l['t']
-        force = t.startswith(('¶', '§'))
+        force = t.startswith(('¶', '§', '¤'))
         t = t.lstrip('¶ ')
         neuf = (force or not paras or INTITULE.match(t) or INTITULE.match(paras[-1])
                 or (prec is not None and FIN.search(prec) and len(prec) < 0.88 * pleine)
@@ -119,6 +120,10 @@ def decouper_article(ps, ref, sans_numero=None):
     obj, sc, co, rep = [], [], [], []
     etat = 'obj'
     for p in ps:
+        if p.startswith('¤'):  # raison du « Sed contra » que Lachat numérote à la suite des objections (q. 13 a. 10)
+            etat = 'sc'
+            sc.append(p[1:])
+            continue
         if p.startswith('§'):
             p = p[1:]
             if etat == 'obj':
@@ -136,7 +141,7 @@ def decouper_article(ps, ref, sans_numero=None):
             # un seul alinéa, fermé d'ordinaire par « .) » (une fois par « » » : Iª q. 3 a. 1, faute d'impression)
             etat = 'apres-concl'
             continue
-        if p.startswith(('Je réponds aux', 'Ces observations renferment la réponse')):
+        if p.startswith(('Je réponds aux', 'Je réponds arguments', 'Ces observations renferment la réponse')):
             etat = 'rep'
             rep.append(p)
             continue
@@ -217,7 +222,9 @@ def main():
         p0, p1 = PAGES[q]
         lignes = []
         for n in range(p0, p1 + 1):
-            lignes += [dict(l, page=n) for l in lignes_corrigees(R[n], cor)]
+            # q. 12 et suivantes : la page entière est dans corrections_fr.txt, R.json n'est plus nécessaire
+            page = R.get(n) or {'page': n, 'lignes': [{'t': ''}] * (1 + max(int(k.rstrip('+')) for k in cor[n]))}
+            lignes += [dict(l, page=n) for l in lignes_corrigees(page, cor)]
         # une question commence sur sa page, une autre peut finir avant : on coupe aux intitulés
         debut = next(i for i, l in enumerate(lignes) if re.match(r'QUESTION\b', l['t']))
         lignes = lignes[debut:]
@@ -260,6 +267,9 @@ def main():
             obj, sc, co, rep = decouper_article(bloc[1:], ref, sans_numero)
             if len(obj) != len(la['arg']):
                 raise SystemExit(f'{ref} : {len(obj)} objections en français, {len(la["arg"])} en latin')
+            joint = len(la['ad']) == len(rep) + 1 and la['ad'][-1].startswith('Ea vero quae sunt in contrarium')
+            if joint:  # q. 13 a. 5
+                la['ad'][-2:] = ['\n\n'.join(la['ad'][-2:])]
             if len(rep) != len(la['ad']) and not (len(rep) == 1 and len(la['ad']) <= 1):
                 print(f'{ref} : {len(rep)} réponses en français, {len(la["ad"])} en latin', file=sys.stderr)
             n = max(len(rep), len(la['ad']))
@@ -270,6 +280,10 @@ def main():
                 notes.append('Cet article n’a pas de « Sed contra », ni dans l’édition léonine ni chez Lachat.')
             elif not sc:
                 notes.append('Le « Sed contra » n’est pas traduit dans l’édition de Lachat : le latin est donné seul.')
+            if re.match(r'\d°', sc):
+                notes.append('Lachat numérote les raisons du « Sed contra » à la suite des objections ; les numéros sont rendus tels quels.')
+            if joint:
+                notes.append(f'Lachat rend en une seule réponse, la {len(rep)}e, la dernière réponse du latin et la remarque qui la suit.')
             for s_ in sans_numero:
                 notes.append(f'Lachat n’imprime pas le numéro {s_} ; le paragraphe est rendu tel quel.')
             for j, o in enumerate(obj[1:], 2):
@@ -301,6 +315,11 @@ def main():
         }
         json.dump(doc, open(f'{dest}/Ia-{int(q):02d}.json', 'w'), ensure_ascii=False, indent=1)
         print(f'q. {q} : {len(articles)} articles')
+    # questions non reconstruites cette fois : leurs entrées d'index sont gardées
+    chemin = f'{dest}/index.json'
+    if os.path.exists(chemin):
+        index += [e for e in json.load(open(chemin))['articles'] if str(e['question']) not in PAGES]
+    index.sort(key=lambda e: (e['question'], e['article']))
     json.dump({'note': 'Ordre de lecture de la Somme théologique (un article par jour, à la suite).',
                'articles': index}, open(f'{dest}/index.json', 'w'), ensure_ascii=False, indent=1)
 
