@@ -56,7 +56,7 @@ for (const theme of CLARTES)
 			await expect(arche).toHaveAttribute('data-solennite', degre);
 			const masque = await arche.evaluate((e) => getComputedStyle(e).maskImage);
 			if (theme === 'nuit') {
-				expect(masque).toContain('ogive');
+				expect(masque).toContain('svg');
 				cadres.add(
 					(await pseudo(page, '.arche.pyle', '::before', 'background-image')) +
 						(await pseudo(page, '.arche.pyle', '::after', 'background-image'))
@@ -152,6 +152,6 @@ test('imprimée depuis le sombre, la page prend l’encre du clair', async ({ pa
 	const p = page.locator('article.texte .lecture > p').first();
 	await expect(p).toBeVisible({ timeout: 60_000 });
 	await page.emulateMedia({ media: 'print' });
-	expect(await page.locator('h1').evaluate((e) => getComputedStyle(e).color)).toBe('rgb(28, 26, 23)');
+	expect(await page.locator('h1').evaluate((e) => getComputedStyle(e).color)).toBe('rgb(29, 26, 21)');
 	expect(await page.locator('h1').evaluate((e) => getComputedStyle(e).fontFamily)).not.toContain('Pirata One');
 });

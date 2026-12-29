@@ -117,10 +117,15 @@
 :root[data-da='francaise'] .hs :is(h2, .h2):not(.pc) {
 	font-weight: 400;
 }
-/* sur l'arche du téléphone, les capitales se serrent un peu : « Commémoraison », « Archibasilique » y tiennent */
-@media (max-width: 639px) {
-	:root[data-da='francaise'] .hs .arche h1 {
-		font-size: 1.625rem;
+/* sur l'arche étroite (téléphone, ou fenêtre basse au bureau), les capitales suivent la largeur et se serrent un peu :
+   « Purification », « Commémoraison », « Archibasilique » y tiennent */
+:root[data-da='francaise'] .hs .arche .interieur {
+	container-type: inline-size;
+	grid-template-columns: minmax(0, 1fr);
+}
+@container (max-width: 320px) {
+	:root[data-da='francaise'][data-clarte='jour'] .hs .arche h1:not(.long) {
+		font-size: 8.6cqi;
 		letter-spacing: 0.08em;
 	}
 }
