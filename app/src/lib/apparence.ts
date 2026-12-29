@@ -3,7 +3,11 @@ import { get, writable } from 'svelte/store';
 import { MATIN, SOIR, choixTient, delai, themeEnVigueur, type BasculeHoraire, type Theme } from './theme-heure.ts';
 
 export type { Theme };
-export type Direction = 'latine' | 'grecque';
+/** Les directions artistiques, la première d'office. Le type, la lecture du réglage et les réglages en dérivent. */
+export const DIRECTIONS = ['latine', 'grecque', 'francaise'] as const;
+export type Direction = (typeof DIRECTIONS)[number];
+/** Le réglage gardé, ou reçu du compte : une valeur inconnue (écrite par une version plus récente) donne la latine. */
+export const lireDirection = (v: string | null | undefined): Direction => DIRECTIONS.find((d) => d === v) ?? 'latine';
 
 export const theme = writable<Theme>('auto');
 export const direction = writable<Direction>('latine');
@@ -40,10 +44,14 @@ function appliquer(t: Theme, d: Direction) {
 	const html = document.documentElement;
 	if (t === 'auto') delete html.dataset.theme;
 	else html.dataset.theme = t;
-	if (d === 'grecque') html.dataset.da = 'grecque';
-	else delete html.dataset.da;
+	html.dataset.da = d;
+	html.dataset.clarte = clarte();
 	couleurDeLApp();
 }
+
+/** Le thème résolu : celui qui est posé, sinon celui de l'appareil. La direction française n'écrit ses règles qu'une fois. */
+const sombre = () => matchMedia('(prefers-color-scheme: dark)');
+const clarte = () => document.documentElement.dataset.theme ?? (sombre().matches ? 'nuit' : 'jour');
 
 /**
  * Couleur de l'app installée (barre d'état, écran du lancement) : celle du fond de la direction et du thème choisis
@@ -96,7 +104,7 @@ export function revoirTheme() {
 /** À appeler une fois au démarrage : relit les choix gardés sur l'appareil et les applique. */
 export function initialiserApparence() {
 	theme.set((lire('hs-theme') as Theme) ?? 'auto');
-	direction.set((lire('hs-da') as Direction) ?? 'latine');
+	direction.set(lireDirection(lire('hs-da')));
 	basculeHoraire.set({
 		actif: lire('hs-theme-heure') !== 'non',
 		soir: lire('hs-theme-soir') ?? SOIR,
@@ -120,7 +128,10 @@ export function initialiserApparence() {
 		revoirTheme();
 	});
 	// thème automatique : la couleur suit aussi le passage jour / nuit du système
-	matchMedia('(prefers-color-scheme: dark)').addEventListener('change', couleurDeLApp);
+	sombre().addEventListener('change', () => {
+		document.documentElement.dataset.clarte = clarte();
+		couleurDeLApp();
+	});
 	// retour au premier plan (onglet, app installée, page rendue par le cache du navigateur) : l'heure a pu passer
 	document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && revoirTheme());
 	addEventListener('pageshow', revoirTheme);

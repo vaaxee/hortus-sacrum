@@ -4,7 +4,7 @@
  * de fête seulement (lib/habits.ts) : les autres jours, il ne pèse rien.
  */
 import type { Dessin } from '../../habits.ts';
-import { TONS_VIFS, remplir, tracer, type Tons } from './cadre.ts';
+import { TONS_VIFS, remplir, tracer, type Arc, type Tons } from './cadre.ts';
 import { DESSINES } from './dessins.ts';
 import { poser, type Motif } from './motifs.ts';
 
@@ -186,4 +186,5 @@ export function fleuron(id: Dessin): string {
 /** L'emblème seul, autour de l'origine. */
 export const emblemeSeul = (id: Dessin): string => remplir(DESSINES[id].filet[0], TONS_DU_FLEURON);
 /** Le cadre de l'arche, pour une arche de `l` sur `h` et une bande de `b`. */
-export const cadre = (id: Dessin, l: number, h: number, b: number): string => remplir(tracer(DESSINES[id].cadre, l, h, b), TONS_VIFS);
+export const cadre = (id: Dessin, l: number, h: number, b: number, arc: Arc = 'cintre'): string =>
+	remplir(tracer(DESSINES[id].cadre, l, h, b, arc), TONS_VIFS);

@@ -458,8 +458,9 @@
 }
 
 /* =====================================================================
-   Deux directions artistiques : latine (défaut) et grecque (bleu et or byzantins).
-   data-da="grecque" sur <html>. L'or reste un trait et un accent, jamais un aplat.
+   Trois directions artistiques : latine (défaut), grecque (bleu et or byzantins) et française (francaise.css).
+   data-da="latine", "grecque" ou "francaise" sur <html>, posé avant le premier affichage (app.html) : aucune n'est définie par
+   l'absence des autres. L'or reste un trait et un accent, jamais un aplat.
    ===================================================================== */
 :root {
 	/* l'arche de la fête : en DA latine, un panneau de parchemin */
@@ -600,7 +601,7 @@
    Jour : fond nacre, le rubis en accent (arche du jour en rubis profond, liens et artefacts en rubis).
    Nuit : bichromie rubis — bordeaux profond majoritaire, rubis vif pour les artefacts, or en filet.
    ===================================================================== */
-:root:not([data-da='grecque']) {
+:root[data-da='latine'] {
 	--hs-rubis-profond: #7a1f2b;
 	--hs-fond: #faf5ef; /* nacre */
 	--hs-surface: #f0e2d8; /* nacre rosée */
@@ -615,7 +616,7 @@
 	--hs-arche-accent: #ecd08a;
 	--hs-arche-filet: rgb(236 208 138 / 0.85);
 }
-:root:not([data-da='grecque'])[data-theme='nuit'] {
+:root[data-da='latine'][data-theme='nuit'] {
 	--hs-rubis-profond: #5e1624;
 	--hs-fond: #22080f; /* bordeaux profond */
 	--hs-surface: #34101b;
@@ -636,7 +637,7 @@
 	--hs-arche-filet: rgb(236 208 138 / 0.8);
 }
 @media (prefers-color-scheme: dark) {
-	:root:not([data-da='grecque']):not([data-theme='jour']) {
+	:root[data-da='latine']:not([data-theme='jour']) {
 		--hs-rubis-profond: #5e1624;
 		--hs-fond: #22080f;
 		--hs-surface: #34101b;
@@ -658,24 +659,24 @@
 	}
 }
 /* artefacts latins en rubis : cases et onglets */
-:root:not([data-da='grecque']) .hs .case:not(.cochee) {
+:root[data-da='latine'] .hs .case:not(.cochee) {
 	border-color: var(--hs-lapis);
 }
-:root:not([data-da='grecque']) .hs nav.onglets a.actif,
-:root:not([data-da='grecque']) .hs nav.sommaire a.actif {
+:root[data-da='latine'] .hs nav.onglets a.actif,
+:root[data-da='latine'] .hs nav.sommaire a.actif {
 	color: var(--hs-lapis);
 }
 
-/* motifs propres à chaque direction (les deux sont dessinés, un seul est montré) */
-:root[data-da='grecque'] .da-latine {
-	display: none !important;
-}
-:root:not([data-da='grecque']) .da-grecque {
+/* motifs propres à une direction (« da-… ») : tous sont dessinés, un seul est montré. Un motif que deux directions partagent porte
+   leurs deux classes. */
+:root[data-da='latine'] :is(.da-grecque, .da-francaise):not(.da-latine),
+:root[data-da='grecque'] :is(.da-latine, .da-francaise):not(.da-grecque),
+:root[data-da='francaise'] :is(.da-latine, .da-grecque):not(.da-francaise) {
 	display: none !important;
 }
 
 /* =====================================================================
-   L'arche d'Aujourd'hui à la couleur liturgique du jour (décision du 24 déc. 2026), dans les deux directions.
+   L'arche d'Aujourd'hui à la couleur liturgique du jour (décision du 24 déc. 2026), dans toutes les directions.
    Les boutons, liens et cases gardent l'accent de la direction. Contrastes : DESIGN.md.
    ===================================================================== */
 .arche[data-couleur] {
