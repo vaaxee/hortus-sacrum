@@ -95,7 +95,7 @@ def paragraphes(lignes):
     prec = None
     for l in lignes:
         t = l['t']
-        force = t.startswith(('¶', '§'))
+        force = t.startswith(('¶', '§', '¤'))
         t = t.lstrip('¶ ')
         neuf = (force or not paras or INTITULE.match(t) or INTITULE.match(paras[-1])
                 or (prec is not None and FIN.search(prec) and len(prec) < 0.88 * pleine)
@@ -120,6 +120,10 @@ def decouper_article(ps, ref, sans_numero=None):
     obj, sc, co, rep = [], [], [], []
     etat = 'obj'
     for p in ps:
+        if p.startswith('¤'):  # raison du « Sed contra » que Lachat numérote à la suite des objections (q. 13 a. 10)
+            etat = 'sc'
+            sc.append(p[1:])
+            continue
         if p.startswith('§'):
             p = p[1:]
             if etat == 'obj':
@@ -137,7 +141,7 @@ def decouper_article(ps, ref, sans_numero=None):
             # un seul alinéa, fermé d'ordinaire par « .) » (une fois par « » » : Iª q. 3 a. 1, faute d'impression)
             etat = 'apres-concl'
             continue
-        if p.startswith(('Je réponds aux', 'Ces observations renferment la réponse')):
+        if p.startswith(('Je réponds aux', 'Je réponds arguments', 'Ces observations renferment la réponse')):
             etat = 'rep'
             rep.append(p)
             continue
@@ -263,6 +267,9 @@ def main():
             obj, sc, co, rep = decouper_article(bloc[1:], ref, sans_numero)
             if len(obj) != len(la['arg']):
                 raise SystemExit(f'{ref} : {len(obj)} objections en français, {len(la["arg"])} en latin')
+            joint = len(la['ad']) == len(rep) + 1 and la['ad'][-1].startswith('Ea vero quae sunt in contrarium')
+            if joint:  # q. 13 a. 5
+                la['ad'][-2:] = ['\n\n'.join(la['ad'][-2:])]
             if len(rep) != len(la['ad']) and not (len(rep) == 1 and len(la['ad']) <= 1):
                 print(f'{ref} : {len(rep)} réponses en français, {len(la["ad"])} en latin', file=sys.stderr)
             n = max(len(rep), len(la['ad']))
@@ -273,6 +280,10 @@ def main():
                 notes.append('Cet article n’a pas de « Sed contra », ni dans l’édition léonine ni chez Lachat.')
             elif not sc:
                 notes.append('Le « Sed contra » n’est pas traduit dans l’édition de Lachat : le latin est donné seul.')
+            if re.match(r'\d°', sc):
+                notes.append('Lachat numérote les raisons du « Sed contra » à la suite des objections ; les numéros sont rendus tels quels.')
+            if joint:
+                notes.append(f'Lachat rend en une seule réponse, la {len(rep)}e, la dernière réponse du latin et la remarque qui la suit.')
             for s_ in sans_numero:
                 notes.append(f'Lachat n’imprime pas le numéro {s_} ; le paragraphe est rendu tel quel.')
             for j, o in enumerate(obj[1:], 2):

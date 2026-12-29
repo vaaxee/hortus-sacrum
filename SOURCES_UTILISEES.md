@@ -59,6 +59,7 @@ et fascicules) pour le reste ; choix confirmé par l'utilisateur le 22 nov.
 | *Somme théologique*, Iª pars, q. 1 à 5 (30 articles), français | *Somme théologique de S. Thomas d'Aquin*, traduite en français et annotée par F. Lachat, Paris, Louis Vivès, 4e éd., 1880, t. I, p. 3-103 (même composition que l'exemplaire de 1874, Harvard/Google, utilisé en contrôle). Vote de quatre lectures (Tesseract et ABBYY, sur les deux scans) ; chaque ligne sans accord relue sur l'image (`engine/somme/corrections_fr.txt`) ; orthographe de l'édition gardée (« paroît », « connoître », « privilége ») ; notes de Lachat et paragraphes « (Conclusion. — …) » des éditeurs non repris | archive.org `sommetheologique01thom` (contrôle `sommethologique07lachgoog`) → `engine/somme/construire.py` → `data/somme/Ia-NN.json`, `index.json` |
 | Même texte, latin | *Sancti Thomae Aquinatis Opera omnia iussu Leonis XIII*, t. IV, Rome, Typographia Polyglotta, 1888 ; texte de la transcription du Corpus Thomisticum (E. Alarcón), contrôlé par alignement sur la lecture ABBYY du scan léonin (`engine/somme/latin_controle.py`) ; écarts isolés vus sur l'image (`corrections_la.txt` : « etc. » rétabli, q. 5 a. 2) ; intitulés des questions et articles relus sur l'image (`titres_la.json`) ; ponctuation du Corpus Thomisticum | archive.org `operaomniaiussui04thom` ; https://www.corpusthomisticum.org/sth1001.html |
 | *Somme théologique*, Iª pars, q. 6 à 11 (24 articles), français et latin | Même édition et même méthode (Lachat, Vivès 1880, t. I, p. 104-180 ; latin léonin du Corpus Thomisticum contrôlé sur le scan de 1888) ; chaque ligne relue sur l'image de 1880 (lignes douteuses aussi sur celle de 1874) ; écarts latins vus sur l'image : q. 6 a. 4 « per se ens » (le Corpus Thomisticum donne « bonum »), q. 12 a. 3 « etc. » | idem |
+| *Somme théologique*, Iª pars, q. 12 et 13 (25 articles), français et latin | Même édition (Lachat, Vivès 1880, t. I, p. 181-268, scan n184-n271) ; chaque page lue en entier sur l'image, l'exemplaire de 1874 en contrôle (`engine/somme/texte/NNN.txt`), second regard ; latin léonin du Corpus Thomisticum contrôlé sur le scan de 1888, intitulés relus sur l'image | idem |
 
 Points laissés tels qu'imprimés (Lachat) : « Ici se présente dix questions » (q. 1), « 2. » pour « 2° » (q. 3 a. 4,
 obj. 2), deux réponses numérotées « 3° » (q. 5 a. 3, la quatrième), « il y beaucoup de bien » (q. 5 a. 5, lettre tombée
@@ -67,6 +68,13 @@ contra* de la q. 1 a. 5 n'est pas traduit par Lachat : le latin est donné seul 
 relu mot à mot sur l'image : seuls les écarts isolés de l'alignement automatique l'ont été.
 
 Iª q. 6-11 (25 nov.) : laissés tels qu'imprimés « Dieu est il-le souverain bien? » et « Dieu seul est-il-bon par essence? » (q. 6), réponse 1 numérotée « 2° » (q. 7 a. 2), « 5° » pour « 3° » (q. 10 a. 2, obj. 3, note dans l'article), « 3. » (q. 10 a. 4, rép. 3), « l'éternié » (q. 10 a. 3), « non-seulemnt » (q. 11 a. 3), « opposé ou multiple » (q. 11 a. 2). Numéros absents chez Lachat (marque « § » dans `corrections_fr.txt`, note dans l'article) : q. 6 a. 1 obj. 2, q. 7 a. 3 rép. 4, q. 11 a. 3 rép. 2. La q. 10 a. 1 n'a pas de *Sed contra* (léonine et Lachat). Mots abîmés sur les deux exemplaires, complétés par le contexte : voir `A_FOURNIR.md`.
+
+Iª q. 12-13 (29 déc.) : laissés tels qu'imprimés « connoisance », « veront » (scan n191), « esence » (n184), « dependant » (n192), « qui'l dit » et « de même
+afin, que vous » (n203), « a même manière » (n206), « parce nous recevons » (n219), « manisfesté » (n220), « Je réponds arguments » (n221), « abs-raits » (n227),
+« le point vue » (n241), « réçoivent » (n245), « de la Foi, orth. » (n253), « l'emploi » et « le nom cité » (n258 ; l'exemplaire de 1874 porte « l'emploie », « le mot cité »),
+« pour » sans suite claire (n244, n271), une phrase sans verbe (n270), des guillemets et parenthèses mal appariés (n209, n211, n222, n229, n248, n262, n263).
+Rendu « […] » : deux endroits effacés sur les deux exemplaires (n244, n247). q. 13 a. 5 : la dernière réponse et la remarque finale du latin ne font qu'une réponse
+chez Lachat ; q. 13 a. 10 : il numérote « 4° » et « 5° », à la suite des objections, les deux raisons du *Sed contra* (notes dans les articles).
 
 ## Étape 9 — Méditations et lectures
 

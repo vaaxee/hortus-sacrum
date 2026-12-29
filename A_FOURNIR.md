@@ -186,7 +186,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
     `cihm_04796`, et Beringer t. I-II) ; courtes prières du cordon (notice de Québec 1876, Beringer t. II n° 272).
 - **Indulgences à vérifier sur le scan de l'*Enchiridion* 1952** : n° 594 (prières pour chaque jour de la semaine
   pour les âmes) et n° 643 (*Fac nos, Domine Iesu*) : numéros et teneur lus sur l'OCR seulement.
-- **Somme théologique (lot 10)** : Iª q. 1-11 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov.). **Suite** : Iª q. 12-13 ont leurs lectures votées (scan de 1880, pages n184-n272) et leur latin (Corpus Thomisticum, contrôlé), mais les lignes restent à relire sur l'image (`engine/somme/planche74.py` ou une planche du scan de 1880, puis `corrections_fr.txt`) et les intitulés latins à relire (`titres_la.json`) ; au-delà de la q. 13 : tomes suivants de Lachat (archive.org, même édition Vivès) à repérer. Mots abîmés à la même
+- **Somme théologique (lot 10)** : Iª q. 1-13 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc.). Deux endroits effacés sur les exemplaires de 1880 et de 1874, rendus « […] », à lire sur un troisième : t. I, p. 241, dernière ligne (« […] l'égard des êtres inférieurs ») ; p. 244, ligne 1 (« dépendanc[…] »). **Suite** : au-delà de la q. 13 : tomes suivants de Lachat (archive.org, même édition Vivès) à repérer. Mots abîmés à la même
   place sur les deux exemplaires (1874, 1880 : même planche), complétés par le contexte immédiat et à revoir sur un
   troisième exemplaire : q. 10 « seulement » (p. 162), « toujours » (p. 168), « si l'on » (p. 169) ; q. 11 « par
   son » (p. 173). Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
