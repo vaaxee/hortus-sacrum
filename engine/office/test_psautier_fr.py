@@ -10,7 +10,8 @@
    ligne connue (`ligne_la`), dans l'ordre.
 3. Si le dépôt de Divinum Officium est là (vendor/do ou HEBDO_DO_DEPOT), `lignes_la` est comparé au fichier
    Psalterium/Psalmorum/PsalmN.txt.
-4. Couverture : psaumes du latin livré encore sans français (information, pas un échec).
+4. Chaque verset français est en face de la ligne où il commence, d'après la Vulgate (aligner.py).
+5. Couverture : psaumes du latin livré encore sans français (information, pas un échec).
 """
 from __future__ import annotations
 
@@ -36,6 +37,13 @@ for k in ("ouvrage", "edition", "approbation", "url", "page"):
 def cle(lab: str) -> tuple[int, str]:
     m = re.fullmatch(r"(\d+)([a-z]?)", lab)
     return (int(m.group(1)), m.group(2)) if m else (10**6, "")
+
+
+def place(labels: list[str], v: dict) -> int:
+    """Place de la ligne où le verset commence (`rang_la` : la seconde de deux lignes de même numéro), ou -1."""
+    lieux = [i for i, lab in enumerate(labels) if lab == v.get("ligne_la")]
+    rang = v.get("rang_la", 1)
+    return lieux[rang - 1] if len(lieux) >= rang else -1
 
 
 # 1. Forme
@@ -68,7 +76,7 @@ for nom, p in pieces:
             echecs.append(f"{nom}, v. {v['n']} : page {v.get('page')}")
     labels = p.get("lignes_la")
     if labels:
-        idx = [labels.index(v["ligne_la"]) if v.get("ligne_la") in labels else -1 for v in vs]
+        idx = [place(labels, v) for v in vs]
         if -1 in idx:
             echecs.append(f"{nom} : verset sans ligne latine connue")
         elif idx != sorted(idx) or idx[0] != 0:
@@ -134,7 +142,13 @@ if DO.is_dir():
         if labs != p["lignes_la"]:
             echecs.append(f"Ps {n} : lignes_la ≠ Psalm{n}.txt de DO")
 
-# 4. Couverture
+# 4. Début de chaque verset, lu mot à mot dans la Vulgate (engine/recueils/relecture/fillion/aligner.py)
+sys.path.insert(0, str(ROOT / "engine" / "recueils" / "relecture" / "fillion"))
+import aligner  # noqa: E402
+
+echecs += [f"français en face du mauvais latin : {x}" for x in aligner.corriger(json.loads(json.dumps(FR["psaumes"])))]
+
+# 5. Couverture
 manquent = sorted(vus - set(psaumes))
 nv = sum(len(p["versets"]) for _, p in pieces)
 print(f"{len(psaumes)} psaumes, {len(FR.get('cantiques', []))} cantiques, {nv} versets ; "

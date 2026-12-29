@@ -7,7 +7,7 @@ url: https://archive.org/details/cihm_92923
 
 @@ hommage-pere-eternel
 titre: Hommage au Père éternel : adoration, réparation, supplication (Mon Dieu, puisque, sans avoir égard à mon indignité)
-page: 336-339 (« IIIe Heure, Sainte Trinité » ; lettres mal encrées rétablies : « [à] faire pénitence », « favor[ab]le » ; signé « Manuel Ad. St-Sacrement »)
+page: 336-339 (« IIIe Heure, Sainte Trinité » ; lettres mal encrées rétablies : « [à] faire pénitence », « favor[ab]le » ; p. 339, virgule ajoutée après « toutes nos offenses », absente du livre ; signé « Manuel Ad. St-Sacrement »)
 
 Mon Dieu, puisque, sans avoir égard à mon indignité, vous avez daigné m’associer aux *Adorateurs du* Sang de votre divin Fils et aux *Réparateurs* des outrages qu’il reçoit, je suis assuré qu’en remplissant ce double devoir de l’adoration et de la réparation, je puis compter sur l’assistance de votre grâce pour m’en acquitter dignement. C’est pourquoi je vous la demande, cette grâce, ô mon Dieu, avec une pleine et entière confiance d’être exaucé.
 
@@ -68,7 +68,7 @@ Clous de Jésus, crucifiez-moi avec Jésus, afin que, portant la ressemblance du
 
 @@ priere-universelle-trinite
 titre: Prière universelle par laquelle l’Adorateur implore la miséricorde de l’auguste Trinité, au nom du Très-Précieux Sang
-page: 342-347 (coquilles corrigées : p. 344, « vous vous en conjurons » ; p. 346, « nous vous conjurons », pour « nous vous en conjurons » ; lettres rétablies : « [J]é[sus-Christ] », p. 344, « Jésu[s dans] », p. 345, « [f]avorable », « [e]n purgatoire », p. 347 ; « au no[m du] Sang », « [n]ous », p. 345 : lettres pâles rétablies)
+page: 342-347 (coquilles corrigées : p. 344, « vous vous en conjurons » ; p. 346, « nous vous conjurons », pour « nous vous en conjurons » ; lettres rétablies : « [J]é[sus-Christ] », p. 344, d’après le même refrain des p. 343 et 345-347 ; entre ce mot et la virgule, il reste des traces d’environ trois lettres, non expliquées, « Jésu[s dans] », p. 345, « [f]avorable », « [e]n purgatoire », p. 347 ; « au no[m du] Sang », « [n]ous », p. 345 : lettres pâles rétablies)
 usage: Pour les diverses intentions de l’Eglise, en union avec les Plaies de Jésus.
 
 1° Trinité sainte, permettez-moi de me présenter devant vous couvert du Sang de Jésus, et comme caché dans ses Plaies ; car c’est par le mystère de son Sang et de ses souffrances que je viens implorer votre miséricorde, et vous solliciter en faveur de tous ceux qui attendent de vous leur salut. Daignez exaucer ces prières, ainsi imprégnées du Sang de la rédemption et leur faire porter des fruits éternels.
@@ -776,7 +776,7 @@ Votre cœur, qu’il remplit, vit de sa charité !
 
 @@ priere-pour-les-pretres
 titre: Prière pour les Prêtres par le Très-Précieux Sang de Jésus-Christ (Mon bien-aimé Jésus, par le Précieux Sang)
-page: 445-448 (coquilles corrigées : « saderdotale », « au millieu », p. 445, « sacrifices par lesquelles », p. 446, « au-aujourd’hui », p. 447 ; lettres rétablies : « p[it]ié », « qu[e l]es [t]entations », « respo[nsa]bilités », « p[e]rte », p. 445 ; « [Jus]qu’au ciel », « [b]éni », p. 447 ; même page, le mot qui précède « béni » manque à l’image : […])
+page: 445-448 (coquilles corrigées : « saderdotale », « au millieu », p. 445, « sacrifices par lesquelles », p. 446, « au-aujourd’hui », p. 447 ; lettres rétablies : « p[it]ié », « qu[e l]es [t]entations », « respo[nsa]bilités », « p[e]rte », p. 445 ; « [b]éni », p. 447 ; même page, ce qui précède « béni » et « qu’au ciel » manque à l’image : […] ; « Jusqu’au » et « Et qu’au » sont tous deux possibles)
 
 1. Mon bien-aimé Jésus, par le Précieux Sang que vous avez versé au jour de votre *Circoncision*, daignez veiller sur le berceau et la première éducation des enfants que vous destinez à l’autel, afin qu’ils se conservent purs jusqu’à ce que l’onction sacerdotale vous les consacre. Bénissez les familles qui glorifient votre Précieux Sang et propagent son culte, en choisissant, au milieu d’elles, un grand nombre de vocations sacerdotales, et en les maintenant dans la ferveur jusqu’à la fin de leur vie.
 
@@ -810,7 +810,7 @@ O Sang, qui consacras d’une onction divine
 Les Prêtres du Seigneur que sa bonté destine
 A nous transmettre ses bienfaits,
 […] béni de ce don d’ineffable tendresse,
-Jusqu’au ciel, avec eux, notre hymne d’allégresse
+[…]qu’au ciel, avec eux, notre hymne d’allégresse
 Puisse l’en bénir à jamais !
 
 Sang que Jésus versa de ses mains immolées,
@@ -960,7 +960,7 @@ Et ordonnez que je vienne à vous, pour vous louer avec tous les élus de votre 
 
 @@ priere-ame-tiede-marie
 titre: Prière d’une âme tiède à Marie (O Marie, mon cœur est triste et malade)
-page: 459-460 (lettres rétablies : « ne p[ui]sse », « releve[z-]moi », « po[ur av]oir », « div[ine] »)
+page: 459-460 (titre imprimé : « Prière d’une âme tiède » ; « à Marie » ajouté ; lettres rétablies : « ne p[ui]sse », « releve[z-]moi », « po[ur av]oir », « div[ine] »)
 partie: Prières à la Sainte Vierge
 
 O Marie, mon cœur est triste et malade : c’est pourquoi je viens à vos pieds. Mère compatissante, ne vous lassez pas d’écouter le plus fragile de vos enfants. Hélas ! je suis toujours le même : toujours tiède et négligent dans le service de Dieu ! Je ne profite pas des grâces sans nombre qu’il me fait, je les oublie même : ah ! je ne mérite pas d’être votre enfant. O Mère, voilà mon affliction, voilà le sujet de ma tristesse… à qui la confierai-je, sinon à vous, Vierge toute miséricordieuse ? Par votre intercession auprès de Celui qui vous doit son Sang, vous pouvez y apporter remède. Je vous en conjure, obtenez que j’avance de quelques pas vers Jésus, mon Sauveur ; conduisez-moi vous-même, soutenez-moi, portez-moi dans vos bras, si ma lâcheté est tellement grande que je ne puisse marcher. O ma bonne Mère, relevez-moi de l’extrême langueur où je suis réduit pour avoir laissé s’amortir en moi le feu de la divine charité ; rallumez dans mon cœur ce brasier à demi éteint et ma bouche s’ouvrira pour chanter les miséricordes de mon Dieu, l’efficacité de son Sang et les bontés de l’auguste Vierge qu’il nous a donnée pour Mère. Ainsi soit-il.
@@ -1116,10 +1116,10 @@ O Marie, ma Mère immaculée, laissez tomber sur moi une seule goutte du Sang Pr
 
 @@ sainte-face-grace-du-salut
 titre: Prière en l’honneur de la Sainte Face, pour obtenir la grâce du salut (O Jésus, si vous me cachez ce visage resplendissant de gloire)
-page: 490-491 (bas de la p. 490 mal encré ; lettres rétablies : « fl[éc]hir », « engourdi, [et l]es eaux », « e[t il m]e deviendr[a i]mpossible » ; le verbe devant « fondre » n’est pas lisible, probablement « ferez » : […] ; « co[u]verte » : lettre pâle rétablie)
+page: 490-491 (bas de la p. 490 mal encré ; lettres rétablies : « fl[éc]hir », « engourdi, [et l]es eaux », « e[t il m]e deviendr[a i]mpossible » ; « vous [f]e[r]ez fondre » : pied du f, reste des lettres suivantes, largeur de cinq lettres, lu ainsi par deux lecteurs qui n’avaient pas le texte ; « co[u]verte » : lettre pâle rétablie)
 partie: Passion et réparation
 
-O Jésus, si vous me cachez ce visage resplendissant de gloire qui ravit vos saints dans le ciel, écoutez la justice de ma requête, et montrez-moi, au moins, ce visage tout défiguré pour mon amour qui a été vu dans le prétoire, sur la croix, et que vous n’avez pas dérobé aux regards de vos ennemis, de vos bourreaux eux-mêmes ; montrez-le-moi, et je serai sauvé : *Ostende faciem tuam, et salvi erimus ;* montrez-le à votre Père, et il oubliera nos ingratitudes. Montrez-lui votre tête couronnée de cruelles épines ; votre sainte face couverte de Sang ; vos yeux noyés de larmes, vos joues livides, meurtries de soufflets ; votre bouche, d’où sortaient tant d’oracles divins, devenue muette ; cette auguste face, qui ravissait les anges et les hommes, défigurée, méconnaissable, sans éclat, sans beauté, mais mille fois plus touchante en cet état qu’elle ne l’était sur le Thabor, et votre Père se laissera fléchir. Montrez-le à mon cœur ingrat, et vous […] fondre la glace qui le tient engourdi, et les eaux de la componction couleront, et il me deviendra impossible de rien refuser à votre amour : *Ostende faciem tuam, et salvi erimus.* O sainte face, imprimez-vous dans ma mémoire et sur mon cœur, comme autrefois sur le voile de Véronique ; ô beau visage de mon Seigneur, tout couvert de crachats, de sueur et de Sang, montrez-vous à mon âme, et elle sera sauvée ! Ainsi soit-il.
+O Jésus, si vous me cachez ce visage resplendissant de gloire qui ravit vos saints dans le ciel, écoutez la justice de ma requête, et montrez-moi, au moins, ce visage tout défiguré pour mon amour qui a été vu dans le prétoire, sur la croix, et que vous n’avez pas dérobé aux regards de vos ennemis, de vos bourreaux eux-mêmes ; montrez-le-moi, et je serai sauvé : *Ostende faciem tuam, et salvi erimus ;* montrez-le à votre Père, et il oubliera nos ingratitudes. Montrez-lui votre tête couronnée de cruelles épines ; votre sainte face couverte de Sang ; vos yeux noyés de larmes, vos joues livides, meurtries de soufflets ; votre bouche, d’où sortaient tant d’oracles divins, devenue muette ; cette auguste face, qui ravissait les anges et les hommes, défigurée, méconnaissable, sans éclat, sans beauté, mais mille fois plus touchante en cet état qu’elle ne l’était sur le Thabor, et votre Père se laissera fléchir. Montrez-le à mon cœur ingrat, et vous ferez fondre la glace qui le tient engourdi, et les eaux de la componction couleront, et il me deviendra impossible de rien refuser à votre amour : *Ostende faciem tuam, et salvi erimus.* O sainte face, imprimez-vous dans ma mémoire et sur mon cœur, comme autrefois sur le voile de Véronique ; ô beau visage de mon Seigneur, tout couvert de crachats, de sueur et de Sang, montrez-vous à mon âme, et elle sera sauvée ! Ainsi soit-il.
 
 @@ litanies-de-la-croix
 titre: Litanies de la Croix (O Croix sainte de notre Sauveur ! sanctifiez les justes et convertissez les pécheurs)

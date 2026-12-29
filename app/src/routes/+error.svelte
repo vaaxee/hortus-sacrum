@@ -15,7 +15,7 @@
 		<h1>{absente ? 'Cette page n’existe pas' : 'Une erreur est survenue'}</h1>
 		<Ornement nom="fleuron" />
 	</div>
-	<p>La page « {page.url.pathname} » n’a pas pu s’afficher. Vos données ne sont pas touchées.</p>
+	<p>La page «&nbsp;{page.url.pathname}&nbsp;» n’a pas pu s’afficher. Vos données ne sont pas touchées.</p>
 	<p><a class="bouton" href="/">Revenir à aujourd’hui</a></p>
 	{#if !absente}
 		<p class="petit">

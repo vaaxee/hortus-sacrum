@@ -41,7 +41,7 @@ L’Ame. — Comment donc, vous, qui êtes Dieu, pouvez-vous me demander à boir
 
 @@ messe-dimanche
 titre: Messe pour le dimanche (« Dieu tout-puissant et éternel, puisque, selon la vraie foi de la Sainte Eglise »)
-page: 248-263 (coquilles : « prrdon », « leur chœurs », « Bénisez-moi » ; la note marginale de la p. 255 est remise à l’astérisque : « que se rend à elle-même la trè[s-]aug[us]te Trini[t]é, honneur » ; « [v]os consolations » p. 254, lettre empâtée ; lettres mal encrées rétablies p. 258-263, surtout « vous [vé]nère » p. 257, « D[aignez] », « [p]arole », « re[vê]te [co]mme » p. 262, « reconnaissa[nce] » p. 263)
+page: 248-263 (coquilles : « prrdon », « leur chœurs », « Bénisez-moi » ; la note marginale de la p. 255 est remise à l’astérisque : « que se rend à elle-même la trè[s-]aug[us]te Trini[t]é, honneur » ; « [v]os consolations » p. 254, lettre empâtée, qui ressemble aussi à un « n » (« nos ») ; p. 263, note en petits caractères sur l’acte de reconnaissance au dernier Évangile, d’après sainte Gertrude (L. 4, ch. 3), non reprise ; lettres mal encrées rétablies p. 258-263, surtout « vous [vé]nère » p. 257 (il ne reste que l’accent), « D[aignez] », « [p]arole », « re[vê]te [co]mme » p. 262, « reconnaissa[nce] » p. 263)
 usage: Prières pour entendre la messe le dimanche. « La formule de Messe qui suit est, en partie, extraite des Prières dites de Ste-Gertrude. » (Note de la p. 248.)
 
 ## Prière très-méritoire pour le commencement de la Messe
@@ -460,7 +460,7 @@ Glorieux Saint Joseph, qui avez eu le bonheur de mourir dans l’exercice du plu
 @@ priere-saint-joseph-derniere-supplique
 titre: Dernière instante supplique à saint Joseph (« Grand saint Joseph, je ne puis rien obtenir de Dieu par moi-même »)
 partie: Saint Joseph
-page: 291 (coquilles : « Grang », « faites-[l]e », lettre non encrée)
+page: 291 (coquilles : « Grang », imprimé « faites-[l]a, je vous prie », corrigé en « faites-le »)
 usage: Pour une grâce particulière ; « Diverses prières à saint Joseph », messe du mercredi, depuis la communion.
 
 Grand saint Joseph, je ne puis rien obtenir de Dieu par moi-même : je suis trop indigne d’être exaucé. C’est pourquoi je viens vous conjurer, avec de nouvelles instances, de vous charger de plaider ma cause auprès du tout-puissant. Entendez mes vœux ; écoutez mes soupirs ; exaucez mes larmes, en m’obtenant la grâce pour laquelle vous me voyez suppliant à vos pieds. Tout ce que vous pouvez auprès de Marie, tout ce que vous pouvez auprès de la très-sainte Trinité, faites-le, je vous prie ; employez auprès d’eux tout votre crédit et, surtout, les mérites du Sang de la Victime que vous avez nourrie pour le sacrifice. Suppléez à ma faiblesse, et faites qu’après avoir obtenu, par votre intercession, la grâce si désirée, je puisse bientôt vous rendre mes actions de grâces pour le bienfait signalé que je sollicite. Ainsi soit-il.

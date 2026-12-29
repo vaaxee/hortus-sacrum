@@ -1,10 +1,9 @@
 <script lang="ts">
 	/** Les deux sources de la prière au saint du jour (priere-du-saint.ts) : sainte Gertrude, puis l'oraison de la messe. */
 	import type { PriereComposee } from './priere-du-saint.ts';
+	import { pages } from './sources.ts';
 
 	let { p }: { p: PriereComposee } = $props();
-	/** « 235 » → « p. 235 » ; « p. 235-237 (PDF …) » tel quel. */
-	const pages = (x: string) => (x.startsWith('p.') ? x : `p. ${x}`);
 </script>
 
 {#if p.gertrude}

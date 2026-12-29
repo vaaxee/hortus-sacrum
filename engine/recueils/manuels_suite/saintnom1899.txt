@@ -8,7 +8,7 @@ url: https://archive.org/details/cihm_26544
 @@ procession-mensuelle-saint-nom
 titre: Hymne et oraison de la procession mensuelle en l’honneur du saint Nom de Jésus (Jesu, nostra redemptio)
 ouvrage: Manuel de la Confrérie du Saint Nom de Jésus ou Saint Nom de Dieu, ch. IV, § 2, « La procession mensuelle »
-page: 16-19 (« Sit nomen Dimini » et « Ex hoc Nunc » imprimés ainsi, p. 19 ; la rubrique du Temps pascal n’est imprimée qu’en français)
+page: 16-19 (« Vir-vine » imprimé p. 18, corrigé en « Virgine » ; « Sit nomen Dimini » imprimé p. 19, corrigé en « Domini » ; « Ex hoc Nunc » imprimé ainsi ; « pendant que le cœur chante l’hymne » imprimé p. 17, pour « chœur » ; « T. P. » ajouté devant « Quæsumus » ; la rubrique du Temps pascal n’est imprimée qu’en français)
 usage: « Le deuxième dimanche de chaque mois, les confrères du saint nom de Dieu se réunissent pour assister à une procession solennelle pour honorer et glorifier le nom béni du Sauveur et réparer les injures dont il est l’objet. » (p. 16.)
 
 [r]Le deuxième dimanche de chaque mois, les confrères du saint nom de Dieu se réunissent pour assister à une procession solennelle pour honorer et glorifier le nom béni du Sauveur et réparer les injures dont il est l’objet. Revêtu de la chape blanche, le prêtre porte dans ses mains des reliques ou la statue de l’Enfant Jésus pendant que le chœur chante l’hymne suivante :[/r]
@@ -76,7 +76,7 @@ Qui surrexisti a mortuis,
 Cum Patre et Sancto Spiritu
 In sempiterna sæcula. Amen.
 
-℣. Sit nomen Dimini benedictum. *T. P.* Alleluia.
+℣. Sit nomen Domini benedictum. *T. P.* Alleluia.
 
 ℟. Ex hoc Nunc et usque in sæculum.
 

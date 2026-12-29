@@ -2,7 +2,7 @@
 Usage : python3 -I engine/recueils/manuels_suite/inserer.py [<manuel>.txt …]
 Format d'un fichier : un en-tête « @manuel » (préfixe, partie, ouvrage, edition, url), puis des pièces « @@ slug » suivies de
 champs « cle: valeur » (titre, page, usage, indulgence, partie, ouvrage), d'une ligne vide et du corps ; un latin en regard
-suit une ligne « @latin ». Une pièce déjà présente est remplacée à sa place ; une pièce nouvelle va à la fin."""
+suit une ligne « @latin ». Dans « page », ce qui suit les numéros, entre parenthèses, est une note de travail. Une pièce déjà présente est remplacée à sa place ; une pièce nouvelle va à la fin."""
 import json, pathlib, sys
 
 ICI = pathlib.Path(__file__).resolve().parent
@@ -28,11 +28,14 @@ def lire(f):
         c = champs(lignes)
         corps, _, latin = '\n'.join(lignes).partition('\n@latin\n')
         assert corps.strip() and c['titre'] and c['page'], slug
+        # « page: 12-14 (notes de lecture) » : seuls les numéros se lisent dans l'app, le reste va dans note_interne
+        page, _, note = c['page'].partition(' (')
         yield {
             'id': f"{m['prefixe']}:{slug}", 'titre': c['titre'], 'partie': c.get('partie', m['partie']), 'categorie': '',
             'usage': c.get('usage', ''), 'indulgence': c.get('indulgence', ''),
-            'source': {'ouvrage': c.get('ouvrage', m['ouvrage']), 'edition': m['edition'], 'page': c['page'], 'url': m['url']},
+            'source': {'ouvrage': c.get('ouvrage', m['ouvrage']), 'edition': m['edition'], 'page': page, 'url': m['url']},
             'latin': latin.strip(), 'corps': corps.strip(),
+            **({'note_interne': note.removesuffix(')')} if note else {}),
         }
 
 

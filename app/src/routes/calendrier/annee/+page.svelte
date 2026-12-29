@@ -17,7 +17,7 @@
 		temps,
 		type GrandeFete
 	} from '#lib/annee.ts';
-	import { anneeLiturgique, classe, MOIS_DEVOTION, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
+	import { abstinenceDeLAnnee, anneeLiturgique, classe, MOIS_DEVOTION, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -380,7 +380,7 @@
 						{/each}
 					{/if}
 				</ul>
-				<p class="petit">Abstinence les vendredis, sauf fête de précepte.</p>
+				<p class="petit">{abstinenceDeLAnnee(jours)}</p>
 			</div>
 
 			<!-- svelte-ignore a11y_no_static_element_interactions -->

@@ -20,13 +20,17 @@ déjà livrées l'indiquent maintenant dans `source.edition` (`revision` augment
 
 - Chaque page a été lue sur l'image, puis la transcription comparée mot à mot aux deux lectures OCR (couche d'archive.org et
   Tesseract). Pour les p. 336-392 du Précieux-Sang, seuls les écarts notables ont été revus une seconde fois sur l'image.
-- **Second regard**, par un lecteur qui n'avait pas transcrit les pages, sur 39 pages du Précieux-Sang (env. 8 500 mots) :
-  p. 147, 150, 177, 205, 208, 212, 270, 271, 285, 320, 338, 345, 349, 358, 365, 378, 389, 417, 423, 431, 445, 447, 456, 466,
-  470, 488, 490, 503, 508, 513, 520, 526, 532, 552, 561, 573, 584, 605, 612. Résultat : **aucun mot fautif**, aucune
-  ponctuation qui change le sens ; une majuscule rétablie sans être signalée (p. 205, signalée depuis). Neuf autres pages des
-  messes (255-257, 297-299, 312-314) relues de même, sans faute. Un échantillon sans faute n'exclut pas des fautes ailleurs
-  (moins de 0,4 pour 1 000 mots environ, au seuil de 95 %). Les pièces des trois autres manuels, peu nombreuses, n'ont pas eu
-  ce second regard.
+- **Second regard**, par un lecteur qui n'avait pas transcrit les pages, sur 48 pages du Précieux-Sang (39 pages de tout le
+  livre, puis p. 255-257, 297-299, 312-314). Ce lecteur avait conclu à **aucun mot fautif**. La relecture de la PR a pourtant
+  trouvé **deux mots faux**, dont l'un sur une de ces pages (p. 208) : « prêtre éternel » pour « pontife éternel » (p. 208) et
+  « leurs pauvres mérites » pour « leurs propres mérites » (p. 533). Les deux étaient des mots effacés, rétablis d'après le
+  sens. Le premier contrôle ne valait donc pas pour ces mots-là.
+- **Mots effacés relus à l'aveugle** : 143 bandes de lignes agrandies, portant les lettres rétablies du Précieux-Sang et de
+  Notre-Dame du Chemin, lues par deux lecteurs (chacun la moitié) qui n'avaient pas la transcription. Règle : un mot rétabli
+  se prouve par les traces, la largeur et le même mot imprimé ailleurs ; sinon « […] ». Résultat, outre les deux mots
+  ci-dessus : un « Jusqu'au ciel » ramené à « […]qu'au ciel » (p. 447), un « ferez » établi (p. 490), aucun autre mot
+  contredit. Non revus de cette façon : « sai[nt A]ugustin » et « Jésus [Chr]ist » (p. 429), « s[y]mpathie » et « co[m]me »
+  (p. 465-467), et les pièces du Saint Nom et de Lefebvre.
 - **Doublons** : chaque pièce comparée, par suites de sept mots, à toute la bibliothèque et au *Jardin de l'âme*. Retirées :
   la prière de sainte Gertrude à Marie (p. 381-382, = `lefebvre1870:priere-sainte-gertrude-ave-candidum`) et les trois offrandes
   à la sainte Trinité (p. 365, = `beringer:trinite-trois-offrandes`, autre traduction). Gardées malgré des passages communs : la
@@ -37,13 +41,20 @@ déjà livrées l'indiquent maintenant dans `source.edition` (`revision` augment
 
 ## Mots illisibles ou douteux
 
-- **Laissés « […] »** : `tendre-effusion-et-convention` (p. 560, un mot), `priere-pour-les-pretres` (p. 447, un mot),
-  `sainte-face-grace-du-salut` (p. 490, probablement « ferez »).
-- **Lettres effacées rétablies d'après ce qui reste du mot**, à revoir sur un autre exemplaire s'il s'en trouve un : p. 177
-  (« vers ce qui », « inspirez-moi »), p. 208 (« magnifique autel », « prêtre éternel »), p. 254 (« vos » ou « nos »
-  consolations), p. 262 (« revête comme »), p. 294, p. 302 (« suffisante », « à vous visiter », « quitter, mon défaut »), p. 317
-  (« perte » ou « porte de Dieu ») ; petit manuel de 1920, p. 33 et 37. Le champ `page` de chaque pièce les signale.
-- Coquilles gardées : « Dimini », « Nunc » (Saint Nom), « De long jours », « insignes faveur » (Précieux-Sang).
+- **Laissés « […] »** : `tendre-effusion-et-convention` (p. 560, un mot), `priere-pour-les-pretres` (p. 447, le début de deux
+  vers : « […] béni », « […]qu'au ciel »).
+- **Rétablis, à revoir sur un autre exemplaire s'il s'en trouve un** : « pontife éternel » (p. 208, très abîmé, lu d'après les
+  traces), « vos consolations » (p. 254, ou « nos »), « vénère » (p. 257, il ne reste que l'accent), « revête comme » (p. 262),
+  « à vous visiter » (p. 302), « perte de Dieu » (p. 317), « Jésus-Christ » (p. 344, suivi de traces d'environ trois lettres
+  non expliquées), « perte de leur vocation » (p. 445), « ferez » (p. 490), « c'est vous » (p. 502), « le salut du monde »
+  (p. 523), « très-grande » (p. 610) ; petit manuel de 1920 : « votre adoration » (p. 33), « Vierge après » (p. 37).
+  Le champ `note_interne` de chaque pièce les signale.
+- **Ajouts et retraits déclarés** : p. 339, une virgule ; p. 459, « à Marie » dans le titre ; p. 263, une note sur sainte
+  Gertrude non reprise ; Saint Nom p. 18, « T. P. » devant « Quæsumus » ; Notre-Dame du Chemin p. 33, « les acclamations
+  suivantes : » (le texte qui suit est la pièce `ndchemin1920:acclamations-adoration`).
+- Coquilles corrigées et signalées : « Vir-vine » (Virgine), « Dimini » (Domini), « le cœur chante » (chœur), Saint Nom ;
+  « faites-la » (faites-le), p. 291.
+- Coquilles gardées : « Nunc » (Saint Nom), « De long jours », « insignes faveur » (Précieux-Sang).
 - Pièce qui rapporte une révélation sans autre preuve : `plaie-de-l-epaule` (révélation à saint Bernard) ; l'usage le dit.
 
 ## Laissé, à la décision de l'utilisateur

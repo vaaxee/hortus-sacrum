@@ -60,7 +60,7 @@
 	<h2>Vos réponses</h2>
 	<p class="aide">
 		Ce que vous portez, et le temps que vous voulez donner chaque jour. Rien n’est renseigné d’avance : sans réponse, votre journée reste
-		celle de tous. Seul un « non » retire une ligne ; tout se rallume ici.
+		celle de tous. Seul un «&nbsp;non&nbsp;» retire une ligne ; tout se rallume ici.
 	</p>
 
 	<div class="question">
@@ -75,17 +75,17 @@
 			</select></label
 		>
 		<p class="aide">
-			Deux morceaux de laine brune reliés par des cordons : l’habit du Carmel en petit. « Imposé » veut dire qu’un prêtre autorisé l’a béni
-			et vous l’a remis. Aucune prière quotidienne n’est exigée pour être de la confrérie. <cite
+			Deux morceaux de laine brune reliés par des cordons : l’habit du Carmel en petit. «&nbsp;Imposé&nbsp;» veut dire qu’un prêtre autorisé
+			l’a béni et vous l’a remis. Aucune prière quotidienne n’est exigée pour être de la confrérie. <cite
 				>Beringer, Les Indulgences, 1925, t. II, n° 239, p. 187-190.</cite
 			>
 		</p>
 		{#if valeur('scapulaire-carmel') === 'impose' || valeur('scapulaire-carmel') === 'porte'}
 			<p class="effet" role="status">
 				À la fin du chapelet, avant les litanies, une invocation s’ajoute, une fois : <i lang="la">Regina decor Carmeli, ora pro nobis</i>,
-				« Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire ; cette place est un choix de l’application. Le
-				16 juillet, jour de Notre-Dame du Mont-Carmel, la prière de saint Simon Stock, <i lang="la">Flos Carmeli</i>, s’ajoute à la fin de
-				la prière du matin ; elle n’a pas d’indulgence.
+				«&nbsp;Reine, parure du Carmel, priez pour nous&nbsp;». Elle est conseillée, non obligatoire ; cette place est un choix de
+				l’application. Le 16 juillet, jour de Notre-Dame du Mont-Carmel, la prière de saint Simon Stock, <i lang="la">Flos Carmeli</i>,
+				s’ajoute à la fin de la prière du matin ; elle n’a pas d’indulgence.
 				{#if valeur('scapulaire-carmel') === 'porte'}Demandez l’imposition à un prêtre.{/if}
 				<cite
 					>Enchiridion de 1952, n° 405 ; Beringer, t. II, Supplément, p. 26 ; Flos Carmeli : missel des Carmes, 1953, et La Porte Latine.</cite
@@ -160,13 +160,13 @@
 			</select></label
 		>
 		<p class="aide">
-			Deux petits écussons, un bleu et un noir, avec les mots <i lang="la">Quis ut Deus ?</i>, « Qui est comme Dieu ? ». Aucune prière n’est
-			obligatoire. <cite>Beringer, t. II, n° 264 et 264 a, p. 251-253.</cite>
+			Deux petits écussons, un bleu et un noir, avec les mots <i lang="la">Quis ut Deus ?</i>, «&nbsp;Qui est comme Dieu ?&nbsp;». Aucune
+			prière n’est obligatoire. <cite>Beringer, t. II, n° 264 et 264 a, p. 251-253.</cite>
 		</p>
 		{#if valeur('scapulaire-saint-michel') === 'oui'}
 			<p class="effet" role="status">
 				Chaque soir, à la fin de la prière du soir, une courte prière à saint Michel s’ajoute. C’est un choix, non une obligation ; elle n’a
-				pas d’indulgence. <cite>La Porte Latine, « Prières à Saint Michel ».</cite>
+				pas d’indulgence. <cite>La Porte Latine, «&nbsp;Prières à Saint Michel&nbsp;».</cite>
 			</p>
 		{/if}
 	</div>
@@ -228,7 +228,7 @@
 		>
 		<p class="aide">
 			L’essentiel : la prière du matin, l’Angélus, le chapelet, la prière du soir et les dévotions du plan de l’année. C’est un choix de
-			l’application, non une règle : le reste n’est pas supprimé, et se retrouve pour un jour sur Aujourd’hui (bouton « Omnia »).
+			l’application, non une règle : le reste n’est pas supprimé, et se retrouve pour un jour sur Aujourd’hui (bouton «&nbsp;Omnia&nbsp;»).
 		</p>
 		{#if temps === 'choisi'}
 			<div class="gardees" role="group" aria-label="Gardées avec l’essentiel">

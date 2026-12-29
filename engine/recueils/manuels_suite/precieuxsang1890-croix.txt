@@ -7,7 +7,7 @@ url: https://archive.org/details/cihm_92923
 
 @@ chemin-de-la-croix-pardon-des-peches
 titre: Chemin de la Croix pour obtenir le pardon de ses péchés
-page: 501-515 (notes de voyage « Jérusalem moderne », p. 504-516, non reprises ; « Ainsi soit-it » corrigé, p. 504 ; lettres non encrées rétablies : « To[l]le », « n’av[o]ns », « [v]ous », p. 502 ; « tem[pl]e », « terr[e] », « [l]’élévation », p. 513 ; après « ô Jésus », p. 503, virgule mal encrée)
+page: 501-515 (notes de voyage « Jérusalem moderne », p. 504-516, non reprises ; « Ainsi soit-it » corrigé, p. 504 ; lettres non encrées rétablies : « To[l]le », « n’av[o]ns », « c’est [v]ous qui en répondrez », p. 502, la première lettre sans trace, rétablie d’après « répondrez » ; « tem[pl]e », « terr[e] », « [l]’élévation », p. 513 ; après « ô Jésus », p. 503, virgule mal encrée)
 usage: « La Communauté termine le Chemin de la Croix par la récitation du psaume De profundis pour les défunts » (p. 516). Le prélude « peut être, également, tout à fait omis » : il se fait au maître-autel (p. 502).
 
 ## Prières avant et après les stations
@@ -160,7 +160,7 @@ Mère sainte, imprimez profondément dans mon cœur les Plaies de mon Jésus cru
 
 @@ chemin-de-la-croix-de-l-institut
 titre: Chemin de la Croix en usage chez les Adoratrices du Précieux-Sang depuis leur fondation
-page: 517-524 (titre imprimé : « Chemin de la Croix en usage dans nos maisons depuis la fondation de l’Institut » ; lettres non encrées rétablies : « Si[mo]n », « [je] veux », « so[n] fardeau », p. 519 ; « fon[d de] ce calice », « du [mond]e », « qu’[il] », p. 523)
+page: 517-524 (titre imprimé : « Chemin de la Croix en usage dans nos maisons depuis la fondation de l’Institut » ; lettres non encrées rétablies : « Si[mo]n », « [je] veux », « so[n] fardeau », p. 519 ; « fon[d de] ce calice », « du m[ond]e » (il reste le premier jambage du m, des points et le e ; mot rétabli d’après la largeur), « qu’[il] », p. 523)
 
 [r]Au maître-autel.[/r]
 
@@ -339,7 +339,7 @@ O Christ, amant des âmes rachetées de votre Sang, ne vous souvenez plus des in
 @@ chemin-de-la-croix-agonisants
 titre: Chemin de la Croix pour les agonisants de chaque jour
 partie: Bonne mort
-page: 529-534 (lettres non encrées rétablies : « S[ang]… », « mi[s]éricord[ie]ux », « leu[rs] p[a]u[v]res », p. 533 ; « [l]a demeure », p. 534 ; « dequels » corrigé, p. 532 ; à la XIIIᵉ station, le livre renvoie à la p. 207, dont la prière est mise ici)
+page: 529-534 (lettres non encrées rétablies : « S[ang]… », « mi[s]éricord[ie]ux », « leur[s] pro[p]res », p. 533 ; « [l]a demeure », p. 534 ; « dequels » corrigé, p. 532 ; à la XIIIᵉ station, le livre renvoie à la p. 207, dont la prière est mise ici)
 usage: Se termine par le De profundis (p. 534).
 
 ## I. Station. Jésus est condamné à mort
@@ -380,7 +380,7 @@ O douleur ! L’auguste Victime s’affaisse de nouveau sous le bois de son sacr
 
 ## X. Station. Jésus est dépouillé
 
-Des plaies et du Sang… du Sang et des plaies !… voilà ce que nous révèle votre ignominieux dépouillement. — Que d’âmes, ô Jésus, vont paraître devant vous dans la plus entière nudité spirituelle, si vous ne les couvrez de vos mérites !… Je vous en supplie, miséricordieux Sauveur, revêtez-les de vos souffrances, de vos humiliations et de votre Sang… et elles vous glorifieront bien mieux portant les seules livrées de votre amour miséricordieux que revêtues du vêtement de leurs pauvres mérites.
+Des plaies et du Sang… du Sang et des plaies !… voilà ce que nous révèle votre ignominieux dépouillement. — Que d’âmes, ô Jésus, vont paraître devant vous dans la plus entière nudité spirituelle, si vous ne les couvrez de vos mérites !… Je vous en supplie, miséricordieux Sauveur, revêtez-les de vos souffrances, de vos humiliations et de votre Sang… et elles vous glorifieront bien mieux portant les seules livrées de votre amour miséricordieux que revêtues du vêtement de leurs propres mérites.
 
 ## XI. Station. Jésus est crucifié
 

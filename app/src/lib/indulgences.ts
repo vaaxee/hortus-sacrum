@@ -104,6 +104,18 @@ export function valeurDuJour(f: Fiche, date: string, tempora?: string | null): V
 	return somme(valeursDuJour(f, date, tempora).map((p) => fois({ ans: p.ans ?? 0, jours: p.jours ?? 0 }, p.repetitions ?? 1)));
 }
 
+/**
+ * La valeur d'aujourd'hui, à lire sur la fiche d'une prière : le total, puis ce qui le compose entre parenthèses, mais
+ * jamais deux fois la même chose (« 500 jours (500 jours) ») ni une parenthèse vide quand rien ne vaut ce jour-là.
+ */
+export function annonceDuJour(f: Fiche, date: string, tempora?: string | null): { valeur: string; detail: string } {
+	const vs = valeursDuJour(f, date, tempora);
+	if (!vs.length) return { valeur: 'aucune indulgence partielle', detail: '' };
+	const valeur = enClair(valeurDuJour(f, date, tempora));
+	if (vs.length === 1 && vs[0].texte.startsWith(valeur)) return { valeur: vs[0].texte, detail: '' };
+	return { valeur, detail: vs.map((p) => p.texte).join(' + ') };
+}
+
 export function somme(vs: Valeur[]): Valeur {
 	return vs.reduce((a, v) => ({ ans: a.ans + v.ans, jours: a.jours + v.jours }), { ans: 0, jours: 0 });
 }
