@@ -5,6 +5,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
+	cartesDuJour,
 	corpsDeLaPriere,
 	finPrincipale,
 	finsDuJour,
@@ -16,6 +17,7 @@ import {
 	type GenreDeCarte,
 	type PriereDeCarte
 } from './communion.ts';
+import type { Jour } from './calendrier.ts';
 import type { Recueil } from './meditations.ts';
 import { CALENDRIER, corps, CYCLES, dimensions, PLAN, PROGRAMME, TEXTES, VOCABULAIRE } from './programme/donnees-de-test.ts';
 import { journee } from './programme/journee.ts';
@@ -37,6 +39,25 @@ function motifs(date: string, plan = true) {
 	const jr = journee(PROGRAMME, { jour, pratiques, corps, cycles: CYCLES, dimensions, vocabulaire: VOCABULAIRE });
 	return motifsDuJour({ jour, jr, programme: PROGRAMME, pratiques, cycles: CYCLES });
 }
+
+describe('jours où la communion est restreinte (Code de 1917, can. 867)', () => {
+	const annees = ['2025-2026', '2026-2027', '2027-2028', '2028-2029', '2029-2030', '2030-2031'].map(
+		(a) => JSON.parse(lire(`data/calendar/${a}.json`)) as { jours: Jour[] } | Jour[]
+	);
+	for (const a of annees) {
+		const jours = Array.isArray(a) ? a : a.jours;
+		it(`année ${jours[0].date} : le Vendredi saint seul n’a pas de carte de communion`, () => {
+			const sans = jours.filter((j) => !cartesDuJour(j).cartes.includes('communion'));
+			expect(sans.map((j) => j.office)).toEqual(['Vendredi saint']);
+			expect(cartesDuJour(sans[0]).cartes).toEqual(['spirituelle']);
+			expect(cartesDuJour(sans[0]).regle).toContain('can. 867, § 2');
+			// une règle n'est dite que ces deux jours ; le Samedi saint garde ses deux cartes
+			const dites = jours.filter((j) => cartesDuJour(j).regle);
+			expect(dites.map((j) => j.office)).toEqual(['Vendredi saint', 'Samedi saint']);
+			expect(cartesDuJour(dites[1]).cartes).toEqual(['communion', 'spirituelle']);
+		});
+	}
+});
 
 describe('prières de la carte', () => {
 	for (const genre of ['communion', 'spirituelle'] as GenreDeCarte[]) {

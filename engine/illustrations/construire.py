@@ -7,7 +7,8 @@ l'original du musée le permet, jamais agrandie ; chargée seulement là où l'i
     python engine/illustrations/construire.py --tout     # tout refaire
 
 Des œuvres en couleur seulement : une image presque sans couleur est signalée ici et refusée par
-le test illustrations.test.ts. `grecques` : les fonds d'or réservés à la direction grecque, préparés de même. Écrits dans le JSON : les dimensions (`l`, `h`, et `grand` : largeur et hauteur du grand
+le test illustrations.test.ts. `grecques` et `francaises` : les fonds d’or et les œuvres françaises réservés à ces
+directions, préparés de même. Écrits dans le JSON : les dimensions (`l`, `h`, et `grand` : largeur et hauteur du grand
 fichier), la mesure de la couleur (`couleur`) et la teinte moyenne (`fond`), montrée pendant le chargement. Les fichiers qui ne sont plus dans le JSON sont retirés.
 
 `detourage`, sur les seules œuvres rondes, cintrées ou à pignon qui le demandent : le fond de la photographie, hors du panneau,
@@ -137,7 +138,7 @@ def main() -> None:
     for dossier in (CIBLE, GRANDES):
         dossier.mkdir(parents=True, exist_ok=True)
     tout = "--tout" in sys.argv
-    oeuvres = donnees["oeuvres"] + donnees["grecques"]
+    oeuvres = donnees["oeuvres"] + donnees["grecques"] + donnees["francaises"]
 
     def une(o: dict) -> None:
         im = une_taille(o, CIBLE, PETIT, tout)

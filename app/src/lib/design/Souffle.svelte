@@ -18,7 +18,7 @@
 		<!-- grande fête : son emblème, dans les deux directions -->
 		{#if force === 'grande'}<div class="de-fete"><Ornement nom="fleuron" /></div>{:else}<Ornement nom="embleme" taille={30} />{/if}
 	{:else if force === 'grande'}
-		<svg class="da-latine rinceau" viewBox="0 0 200 40" aria-hidden="true">
+		<svg class="da-latine da-francaise fr-jour rinceau" viewBox="0 0 200 40" aria-hidden="true">
 			{#each [1, -1] as s (s)}
 				<g transform="translate(100 0) scale({s} 1)">
 					<path class="tige" d="M9 27C20 38 38 37 43 24C46 14 35 9 30 16C27 22 33 27 37 23" />
@@ -45,9 +45,27 @@
 				<path d="M7.500 15.500h9M12 15.500V25M9.500 21h5" />
 			</g>
 		</svg>
+		<!-- française, en sombre : la branche de lierre des livres d'heures parisiens, feuilles d'or sur tiges bleues -->
+		<svg class="da-francaise fr-nuit rinceau lierre" viewBox="0 0 200 40" aria-hidden="true">
+			{#each [1, -1] as s (s)}
+				<g transform="translate(100 0) scale({s} 1)">
+					<path class="tige" d="M6 21C16 33 28 31 34 21S52 9 60 20S78 31 90 18" />
+					<path class="tige" d="M20 29.500V35M34 21L31 11M47 13V7M60 20L58 30M75 27V34" />
+					{#each [[20, 35, 180], [31, 11, -12], [47, 7, 0], [58, 30, 188], [75, 34, 180], [90, 18, 48]] as [x, y, a] (x)}
+						<path
+							class="feuille"
+							transform="translate({x} {y}) rotate({a})"
+							d="M0 0C-1.500-1.500-4.500-.500-5.500-3.500C-3.500-3.500-3-5-3-6C-1.500-5.500-.500-6.500 0-9.500C.500-6.500 1.500-5.500 3-6C3-5 3.500-3.500 5.500-3.500C4.500-.500 1.500-1.500 0 0Z"
+						/>
+					{/each}
+					<g class="grains"><circle cx="41" cy="21" r="1.400" /><circle cx="68" cy="17.500" r="1.400" /></g>
+				</g>
+			{/each}
+			<path class="lis" d="M100 13l5 5l-5 5l-5-5z" />
+		</svg>
 		<div class="da-grecque fleurs-entre"><i></i><Ornement nom="grecque" /><i></i></div>
 	{:else}
-		<span class="petit-motif da-latine"><Ornement nom="lis" taille={26} /></span>
+		<span class="petit-motif da-latine da-francaise"><Ornement nom="lis" taille={26} /></span>
 		<span class="petit-motif da-grecque"><Ornement nom="palmette" taille={26} /></span>
 	{/if}
 </div>
@@ -79,6 +97,13 @@
 	}
 	.lis {
 		stroke: var(--hs-rubrique);
+	}
+	.lierre .tige {
+		stroke: var(--hs-lapis);
+	}
+	.lierre .feuille {
+		fill: var(--hs-or);
+		stroke: none;
 	}
 	.de-fete {
 		width: min(17rem, 80%);

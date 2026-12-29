@@ -39,6 +39,11 @@ mouvement. Échap replie le volet, puis ferme la carte.
   spirituelle, le n° 164.
 - **Conditions** : « Avis sur les indulgences » du livret, mot pour mot, sauf le renvoi entre parenthèses à l'*Intention
   d'indulgences* du matin.
+- **Vendredi et Samedi saints** (29 déc. 2026, `cartesDuJour()`) : le Vendredi saint, pas de carte de communion, la communion
+  spirituelle reste, et une ligne dit pourquoi. Code de 1917, can. 867, § 2 : « Feria tamen VI maioris hebdomadae solum licet sacrum
+  Viaticum ad infirmos deferre » ; Missel typique de 1920, p. 206 (Jeudi saint, « reservat etiam aliquas particulas consecratas, si
+  opus fuerit, pro infirmis ») et p. 228 (le célébrant seul communie). Le Samedi saint, § 3 : « nequit fidelibus ministrari nisi inter
+  Missarum sollemnia vel continuo ac statim ab iis expletis » : les deux cartes restent, avec la règle en une ligne.
 - **Mes intentions** : liste sur l'appareil (`db.meta`, clé `communion-intentions`), comprise dans l'export, non synchronisée.
 
 ## Fichiers

@@ -37,6 +37,9 @@ attend que l'utilisateur ait vu le résultat.
 **Direction grecque** : le tapis de fleurs, le linteau et les bandeaux des moments gardent leur dessin ; les motifs de la fête y
 alternent avec la fleur, à ses couleurs. Pas d'arche historiée : le manuscrit grec n'en a pas.
 
+**Direction française** (29 déc.) : comme la latine ; la nuit, le cadre de l'arche suit l'arc brisé (`Arc` dans `cadre.ts`), et les
+lettrines gardent la lettre de forme.
+
 Ne changent jamais : les textes, le rouge des rubriques, la couleur liturgique de l'arche (rouge à la Pentecôte et aux Apôtres), les
 œuvres (`illustrations.json`), la composition de la journée. En mode église le semis est ôté. À l'impression : ni bandeau, ni semis ;
 la lettrine, les séparateurs et la bordure des cartes restent. Aucune animation n'est ajoutée.

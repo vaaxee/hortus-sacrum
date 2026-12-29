@@ -6,8 +6,8 @@
 |---|---|---|---|
 | **Divinum Officium** (données) | dépôt GitHub, version « Divino Afflatu - 1954 » ; tables `Kalendaria` 1570 → 1954, `Transfer`, rangs `[Rank]`, `horas/*/Martyrologium`, `missa/*` | calendrier, rangs, commémoraisons, Introït, Martyrologe (latin et français) | https://github.com/DivinumOfficium/divinum-officium (clone partiel dans `vendor/do`, non versionné) |
 | *Breviarium Romanum*, rubriques : *Rubricæ generales*, *Additiones ad normam Divino Afflatu*, tables d’occurrence | texte latin reproduit par Divinum Officium (commit `454a86ea`), `web/www/horas/Help/Rubrics` (`R07`, `R10`, `N3`, `N4`, `Tabellae`) ; l’édition imprimée n’y est pas dite | occurrences et translations (Annonciation 2029, 30 décembre, 2 novembre) | https://github.com/DivinumOfficium/divinum-officium |
-| ***Missale Romanum*** | édition typique, 1920 | stations romaines (relevé repris de `moteur/stations.py`) | archive.org `000missaleromanum-1920` |
-| **Code de droit canonique** | 1917, can. 1247, 1250-1254 | jeûne et abstinence | — |
+| ***Missale Romanum*** | édition typique, 1920 | stations romaines (relevé repris de `moteur/stations.py`) ; communion des Jeudi et Vendredi saints, p. 206 et 228 (vu sur l'image) | archive.org `000missaleromanum-1920` (recomposition moderne du texte de l'édition, non un scan du livre) |
+| **Code de droit canonique** | 1917, can. 1247, 1250-1254 ; can. 867, § 2 et 3 | jeûne et abstinence ; communion des Vendredi et Samedi saints | can. 867 : https://droitcanonique.fr/codes/cic-1917-15/c-867-cic-1917-2631 |
 | ***Le Jardin de l'âme*** | livret validé, 84 p. | 62 pièces extraites mot pour mot vers `data/prieres/jardin.json` | `docs/livret/source/*.tex` |
 | ***Calendrier liturgique 2026-2027*** | calendrier papier validé | référence de contrôle du moteur (364 jours) ; plan des dévotions | `data/source/calendrier_2026-2027.json` |
 
@@ -483,3 +483,6 @@ avec le numéro d'inventaire et le lien :
 
 **Fonds d'or de la direction grecque (26 déc. 2026)** : 121 œuvres de plus (Getty 53, Metropolitan Museum of Art 50, National Gallery 14, Cleveland 4), CC0, listées
 au même endroit.
+
+**Œuvres de la direction française (29 déc. 2026)** : 50 œuvres de plus (Getty 44, National Gallery 4, Metropolitan 1, Cleveland 1), faites en France, CC0 ou domaine public,
+listées au même endroit.

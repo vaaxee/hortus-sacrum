@@ -5,6 +5,7 @@
 	import '#lib/design/deploiement.css';
 	import '../app.css';
 	import '#lib/design/grecque.css';
+	import '#lib/design/francaise.css';
 	import '#lib/design/habits.css';
 	import { onMount } from 'svelte';
 	import { beforeNavigate, onNavigate } from '$app/navigation';
@@ -173,6 +174,8 @@
 					<svg viewBox="0 0 46 40" width="46" height="40">
 						<path class="arc" d="M3 40V21a20 17 0 0 1 40 0v19" />
 						<path class="clef" d="M23 1v6.500M20.300 3.600h5.400" />
+						<!-- française, en sombre : l'arc brisé (Safari n'applique pas `d` en CSS, d'où un second tracé) -->
+						<path class="arc da-francaise fr-nuit" d="M3 40V31.700A32 32 0 0 1 23 2A32 32 0 0 1 43 31.700V40" />
 					</svg>
 				</span>
 				<span class="icone"><Icone nom={o.icone} taille={22} /></span>

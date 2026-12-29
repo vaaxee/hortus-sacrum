@@ -48,7 +48,7 @@ describe('bréviaires enluminés', () => {
 		'%s : une œuvre par partie présente, à toute heure de l’année, sans doublon, le texte intact',
 		(b) => {
 			let offices = 0;
-			for (const direction of ['latine', 'grecque'] as const) {
+			for (const direction of ['latine', 'grecque', 'francaise'] as const) {
 				const donnees = selonDirection(d, direction);
 				for (const j of annee) {
 					const corps = corpsDe(b, j.date);
