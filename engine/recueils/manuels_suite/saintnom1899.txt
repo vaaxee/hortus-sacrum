@@ -1,0 +1,86 @@
+@manuel
+prefixe: saintnom1899
+partie: Archiconfréries
+ouvrage: Manuel de la Confrérie du Saint Nom de Jésus ou Saint Nom de Dieu
+edition: Saint-Hyacinthe, au couvent des Dominicains, 1899 ; Imprimatur : † L. Z. [Moreau], év. de Saint-Hyacinthe
+url: https://archive.org/details/cihm_26544
+
+@@ procession-mensuelle-saint-nom
+titre: Hymne et oraison de la procession mensuelle en l’honneur du saint Nom de Jésus (Jesu, nostra redemptio)
+ouvrage: Manuel de la Confrérie du Saint Nom de Jésus ou Saint Nom de Dieu, ch. IV, § 2, « La procession mensuelle »
+page: 16-19 (« Sit nomen Dimini » et « Ex hoc Nunc » imprimés ainsi, p. 19 ; la rubrique du Temps pascal n’est imprimée qu’en français)
+usage: « Le deuxième dimanche de chaque mois, les confrères du saint nom de Dieu se réunissent pour assister à une procession solennelle pour honorer et glorifier le nom béni du Sauveur et réparer les injures dont il est l’objet. » (p. 16.)
+
+[r]Le deuxième dimanche de chaque mois, les confrères du saint nom de Dieu se réunissent pour assister à une procession solennelle pour honorer et glorifier le nom béni du Sauveur et réparer les injures dont il est l’objet. Revêtu de la chape blanche, le prêtre porte dans ses mains des reliques ou la statue de l’Enfant Jésus pendant que le chœur chante l’hymne suivante :[/r]
+
+O Jésus, notre rédemption, notre amour, notre désir, Dieu créateur de toutes choses, qui vous êtes fait homme à la fin des temps.
+
+Quel sentiment de miséricorde vous a-t-il subjugué pour que vous ayez voulu vous charger de nos crimes, et souffrir une mort cruelle pour nous délivrer de la mort ?
+
+Pénétrant dans les profondeurs de l’abîme, vous avez racheté vos captifs ; aujourd’hui, victorieux et noble triomphateur, vous êtes assis à la droite du Père.
+
+Laissez-vous fléchir par votre clémence, triomphez de nos maux en les pardonnant, comblez nos désirs, et rassasiez-nous de la vue de votre face.
+
+Gloire à vous, Seigneur, qui êtes né de la Vierge ! Gloire pareille au Père et au Saint-Esprit durant les siècles sans fin. Ainsi soit-il.
+
+[r]Pendant le Temps pascal au lieu de la dernière strophe, on chante les deux suivantes :[/r]
+
+Nous vous en supplions, Auteur de toutes choses, dans cette joie pascale, défendez votre peuple, contre toute atteinte de la mort.
+
+Gloire à vous, Seigneur, ressuscité d’entre les morts ! gloire pareille au Père et au Saint-Esprit durant les siècles sans fin. Ainsi soit-il.
+
+℣. Que le nom du Seigneur soit béni ! *T. P.* Alleluia.
+
+℟. Dès maintenant et à jamais.
+
+## Prions
+
+Donnez-nous pour toujours, ô Seigneur, la crainte et l’amour de votre saint Nom, parce que vous ne cessez de gouverner ceux que vous établissez dans la solidité de votre affection. Par Jésus-Christ Notre-Seigneur.
+
+[r]Après avoir chanté cette oraison debout au pied de l’autel, le prêtre monte les degrés, et bénit le peuple avec les reliques ou l’image de l’Enfant-Jésus qu’il (ou le diacre) avait déposé près du tabernacle au retour de la procession.[/r]
+
+@latin
+Jesu, nostra redemptio,
+Amor et desiderium,
+Deus creator omnium
+Homo in fine temporum.
+
+Quæ te vicit clementia
+Ut ferres nostra crimina,
+Crudelem mortem patiens,
+Ut nos a morte tolleres ?
+
+Inferni claustra penetrans,
+Tuos captivos redimens,
+Victor triumpho nobili,
+Ad dextram Patris residens.
+
+Ipsa te cogat pietas
+Ut mala nostra superes,
+Parcendo et voti compotes
+Nos tuo vultu saties.
+
+Gloria tibi, Domine,
+Qui natus es de Virgine
+Cum Patre et Sancto Spiritu
+In sempiterna sæcula. Amen.
+
+*T. P.*
+
+Quæsumus, Auctor omnium,
+In hoc paschali gaudio,
+Ab omni mortis impetu
+Tuum defende populum.
+
+Gloria tibi, Domine,
+Qui surrexisti a mortuis,
+Cum Patre et Sancto Spiritu
+In sempiterna sæcula. Amen.
+
+℣. Sit nomen Dimini benedictum. *T. P.* Alleluia.
+
+℟. Ex hoc Nunc et usque in sæculum.
+
+## Oremus
+
+Sancti nominis tui, Domine, timorem pariter et amorem fac nos habere perpetuum, quia nunquam tua gubernatione destituis, quos in soliditate tuæ dilectionis instituis. Per Christum Dominum nostrum.
