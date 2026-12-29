@@ -474,7 +474,7 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 ### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)
 Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
 n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
-aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Tours, Mame, 1911), ou une autre numérisation.
+aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Paris et Poitiers, H. Oudin), ou une autre numérisation.
 
 ### Prière à saint Michel de l'Enchiridion, n° 446 (26 décembre 2026)
 Concédée en italien (« O principe gloriosissimo delle milizie celesti », 500 jours). À trouver : une **traduction française
@@ -538,3 +538,10 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
 - **Vie d'Antonia d'Astonac** (« livre IIe, chapitre 14e ») : l'ouvrage que cite le livre de 1893 n'a pas été retrouvé.
 - **Les autres couronnes** (petite couronne, Triple Couronne, chapelet) : leur répartition dans la journée n'est pas décidée ;
   rien n'y est changé. Étude et questions : `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md` (suite du 28 déc.).
+
+## Petit bréviaire du Sacré-Cœur : une ligne à voir sur l'image (29 déc. 2026)
+
+Office du vendredi, hymne (`breviaire-sc:office-vendredi`) : « Je vous salue, Cour de Jésus, soulagement des affligés » est sans doute une
+faute de lecture pour « Cœur ». Le PDF (13e éd., Nancy, Librairie Notre-Dame, imprimatur 1883) n'est pas sur le serveur de travail, et
+aucune copie n'a été trouvée (archive.org, bibliotheque-catholique.com, recherche web ; Gallica et Google Livres refusent l'accès
+automatique). Le texte n'est pas touché. À fournir : une photo de cette page (PDF, p. 101-114).

@@ -195,6 +195,13 @@ mot dans la Vulgate livrée : `engine/recueils/relecture/fillion/aligner.py` (ch
 déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer le script. Mesure et liste :
 `docs/audits/PSAUMES_EN_REGARD_2026-12-29.md`.
 
+## Guéranger chez Oudin, et « Cour » pour « Cœur » (29 déc., branche `claude/provenance-gueranger-oudin`)
+
+L'exemplaire d'archive.org est de **H. Oudin (Paris et Poitiers)**, non de Mame : année et édition de chaque tome lues sur la page de titre
+(`EDITIONS`, `engine/recueils/gueranger.py`). « Cour » lu pour « Cœur » ou « pour » : quatre passages corrigés d'après l'image, et la
+table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui du Petit bréviaire du Sacré-Cœur, image à fournir
+(`A_FOURNIR.md`). Non traités : « Coeur » sans ligature, capitales sans accents.
+
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
 Demande de l'utilisateur : une app supprimée puis réinstallée doit retrouver ses données. Décision : courriel et mot de passe ; mot de
