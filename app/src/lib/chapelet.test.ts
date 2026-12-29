@@ -106,6 +106,13 @@ describe('le chapelet des saints Anges (Beringer 1925, t. I, n° 913)', () => {
 		expect(r.source.ouvrage).not.toMatch(/Raccolta/);
 		expect(r.usage).toMatch(/^chaque jour, le matin/);
 	});
+	it('à saint Gabriel : le français l’honore sans nommer sa fête (décision du 29 déc. 2026), le latin de la concession reste entier', () => {
+		const livret = JSON.parse(readFileSync(new URL('../../../data/prieres/jardin.json', import.meta.url), 'utf8')).pieces as Piece[];
+		const r = revisionsDuLivret(livret).find((x) => x.id === 'jardin:a-saint-gabriel-archange')!;
+		expect(r.corps).toContain('accordez-nous dans votre bonté que, l’honorant sur la terre, nous ressentions sa protection dans le ciel');
+		expect(r.corps).not.toContain('honorant sa fête');
+		expect(`${r.latin}${r.corps}`).toContain('qui festum ejus celebramus in terris');
+	});
 });
 
 describe('le texte des mystères', () => {
