@@ -324,10 +324,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
     microfiche, là, est lisible. Autre exemplaire cherché le 27 nov. : archive.org (titres « précieux sang », « livre des
     élus », « Jésus agonisant » : seul `cihm_92923`) ; Canadiana `oocihm.92923` (IIIF, 706 images) : **même microfiche**,
     mêmes défauts (« che[rs] », p. 236) ; Google Livres : API refusée (quota) ; BAnQ numérique : rien trouvé sans
-    recherche par l'outil. Restent : messes pour chaque jour de la semaine, chemins de croix, office du Précieux-Sang
+    recherche par l'outil. **Faits le 29 déc.** (`docs/audits/MANUELS_SUITE_2026-12-29.md`) :
+    messes, chemins de croix, hommages, prières de la journée. Restent, à décider : offices « prophétiques », lectures en
+    prose ; trois mots illisibles (p. 447, 490, 560), à lire sur un autre exemplaire
     (les dévotions à jours comptés relèvent de l'agent des neuvaines).
-  - Lefebvre 1870 : *Prières pendant la messe*, *Messe des morts*, *Adoro te* traduit (colonnes latin-français mêlées
-    par l'OCR), cantiques : laissés, à reprendre si l'utilisateur les veut.
+  - Lefebvre 1870 : *Adoro te* **fait** (29 déc.) ; *Prières pendant la messe* déjà présentes (Bonaventure 1846) ; restent, si
+    l'utilisateur les veut, la *Messe des morts* et les cantiques.
   - ~~Indulgences imprimées à vérifier dans l'Enchiridion de 1952~~ : **faites le 27 nov.** (vues sur l'image) : amende
     honorable de Notre-Dame du Chemin, offrande de Léon XII, chapelet de la Divine Miséricorde, chapelet du Précieux-Sang
     (et le petit chapelet de Boylesve) : **absents de 1952**, non comptés (`indulgences.json` › `sans_compte`) ; voir
@@ -360,7 +362,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
     édition ancienne. Les éditions Google de 1881 (`yjyjtig3i_IC`) et `xEZv7YdJMYoC` n'ont pas pu être téléchargées.
   - Desgenettes 1852, « Prière journalière à la sainte Vierge » (p. 444) : le mot après « Vierge » est taché sur le
     scan (« Vierge … Marie, ma souveraine ») : non transcrite ; autre exemplaire à trouver.
-  - Manuels identifiés à dépouiller au prochain lot : Bonne Mort (Lefebvre 1870, `lasciencedebienm00lefeuoft`),
+  - Manuels identifiés, **dépouillés** (lot A, puis 29 déc.) : Bonne Mort (Lefebvre 1870, `lasciencedebienm00lefeuoft`),
     Perpétuel Secours (Montréal 1878, `cihm_52280`), Précieux Sang (Saint-Hyacinthe 1890, `cihm_92923`), Saint Nom de
     Jésus (1899, `cihm_26544`), Saint-Sacrement (Québec 1920, `cihm_78894`).
   - Janvier : les invocations à Jésus outragé (p. 151-156) sont le texte de `jardin:litanies-de-la-sainte-face`, dont le

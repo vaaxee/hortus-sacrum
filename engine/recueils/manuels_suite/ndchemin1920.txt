@@ -1,0 +1,92 @@
+@manuel
+prefixe: ndchemin1920
+partie: Saint-Sacrement
+ouvrage: Petit manuel des adorateurs et des adoratrices du Très Saint Sacrement de Notre-Dame du Chemin (« Heure-sainte » en trois méthodes), compilé par la paroisse Notre-Dame du Chemin (Jésuites), dédicace de Joseph Waddel, S. J.
+edition: Québec, Notre-Dame du Chemin, 1920 ; Imprimatur : Paul-Eugène, archevêque de Séleucie, 1er mai 1920 (microfiche CIHM n° 78894, exemplaire de la Bibliothèque nationale du Canada)
+url: https://archive.org/details/cihm_78894
+
+@@ notre-dame-du-tres-saint-sacrement
+titre: Prière à Notre-Dame du Très Saint Sacrement (« O Vierge Marie, … qui êtes la gloire du peuple chrétien »)
+page: 3 (« Première méthode », premier quart d’heure)
+usage: Au commencement de l’heure sainte ; l’invocation finale se récite devant le Saint-Sacrement exposé.
+indulgence: Imprimé : 300 jours chaque fois pour la prière ; 300 jours chaque fois pour l’invocation, « récitée devant le T. S. Sacrement exposé ». Non comptée : seule l’Enchiridion de 1952 fait foi.
+
+O Vierge Marie, Notre-Dame du Très Saint Sacrement, qui êtes la gloire du peuple chrétien, la joie de l’Eglise universelle et le salut du monde, priez pour nous, et réveillez dans tous les fidèles la dévotion envers la très sainte Eucharistie, afin qu’ils se rendent dignes de communier tous les jours.
+
+Notre-Dame du Très Saint Sacrement, priez pour nous.
+
+@@ amende-honorable-coeur-agonisant
+titre: Amende honorable au Cœur agonisant de Jésus
+page: 6-8 (« Première méthode », deuxième quart d’heure ; « moi-mèmme » imprimé p. 7, corrigé en « moi-même »)
+usage: Deuxième quart d’heure de l’heure sainte du Saint-Rosaire, avant les mystères douloureux.
+
+O Jésus, qui brûlez d’un si ardent amour pour les âmes, et qui, pour les sauver, avez enduré la plus cruelle agonie, me voici prosterné à vos pieds pour compatir à vos douleurs et faire amende honorable à votre Coeur outragé tous les jours par les péchés des hommes ! O Coeur désolé de notre bon Maître, qui pourra comprendre les terreurs les angoisses, la tristesse mortelle qui vous envahirent au Jardin des Olives ! *Mon âme est triste jusqu’à la mort, disiez-vous,* aimable Sauveur de nos âmes ; et alors passaient sous vos yeux toutes nos iniquités. C’est la vue de ces innombrables péchés qui vous arrachait cette plainte douloureuse : *Mon Père, s’il est possible, que ce calice s’éloigne de moi.* Mais ce qui me couvre de confusion et me remplit de douleur, ô céleste ami de mon âme, c’est que j’ai ajouté moi-même par mes propres iniquités aux angoisses de votre agonie et aux tourments de votre mort ! Pardon, Jésus, pardon, oubliez mon ingratitude pour ne songer qu’à votre infinie miséricorde. Laissez tomber sur moi et sur tous les pécheurs quelques gouttes du sang divin dont le Jardin des Olives fut inondé. Qu’il coule ce sang adorable, qu’il coule avec abondance, je vous en supplie, sur l’âme des mourants en proie aux luttes terribles de l’agonie et sur le point de comparaître à votre redoutable tribunal. Ah ! Jésus, laissez-vous fléchir. Du haut de la Croix vous avez pardonné au bon larron, pardonnez aux pauvres mourants ! Qu’ils entendent, eux aussi de votre bouche sacrée ces consolantes paroles : *Aujourd’hui vous serez avec moi dans le paradis.*
+
+O Marie, mère désolée, joignez vos supplications à mes humbles prières. Unissez vos hommages à mes expiations, pour m’aider à réparer dignement les outrages que j’ai faits au Coeur agonisant de votre Fils Jésus.
+
+Ainsi soit-il.
+
+@@ adoration-quatre-devoirs-de-la-religion
+titre: Heure d’adoration selon les quatre principaux devoirs de la religion : adoration, action de grâces, réparation, supplication (Vénérable P. Eymard)
+page: 31-47 (« Troisième méthode » ; imprimé « reconaissance » p. 37, corrigé ; lettres non encrées rétablies : « Vierg[e ap]rès l’Incarnation » p. 37, « [v]otre adoration » p. 33 (il ne reste qu’un point de la première lettre ; « votre » d’après le reste du texte, qui dit partout « vous »), « P[r]iez » p. 46 ; titre imprimé : « Troisième méthode. Les quatre principaux devoirs de la religion chrétienne (par le Vénérable P. Eymard) » ; p. 33, le livre dit « réciter les acclamations suivantes : » et les imprime à la suite : elles sont dans ndchemin1920:acclamations-adoration)
+usage: Heure d’adoration en quatre lectures d’un quart d’heure, chacune suivie de quelques minutes de silence, puis d’une prière du manuel : les acclamations, l’amende honorable à Jésus-Christ présent dans le Sacrement de l’autel, la prière de la Garde d’honneur, les litanies du Sacré-Cœur ; à la fin, l’acte de consécration du genre humain au Sacré-Cœur.
+
+## Premier quart d’heure — Adoration
+
+[r]Cette lecture est faite à haute voix par celui qui préside.[/r]
+
+1° Adorez d’abord Notre-Seigneur en son divin Sacrement, par l’hommage extérieur du corps. Mettez-vous à genoux dès que vous apercevez Jésus dans l’adorable Hostie. Prosternez-vous dans un grand respect devant Lui, en signe de votre dépendance et de votre amour. Adorez-Le en union avec les Rois Mages quand, se prosternant la face contre terre, ils adorèrent l’Enfant-Dieu, couché dans son humble crèche et voilé de pauvres langes.
+
+2° Après ce premier acte d’hommage silencieux et spontané, adorez Notre-Seigneur par un acte de foi intérieur. Cet acte de foi est très utile pour nous ouvrir les sens, le coeur et l’esprit à la piété eucharistique. Il vous ouvrira le coeur de Dieu et ses trésors de grâces ; il faut y être fidèle, et le faire simplement et dévotement.
+
+3° Offrez ensuite à Jésus l’hommage de tout vous-mêmes, détaillez l’hommage de chacune des facultés de votre âme : de votre esprit, pour mieux le connaitre ; de votre coeur, pour l’aimer ; de votre volonté, pour le servir ; de votre corps et de ses sens divers, pour le glorifier chacun à sa manière. Offrez-lui surtout l’hommage de vos pensées, voulant que la divine Eucharistie soit la pensée royale de votre vie ; de vos affections, appelant Jésus le roi et le Dieu de votre coeur ; de votre volonté, ne voulant plus d’autre loi, d’autre fin que son service, son amour et sa gloire ; de votre mémoire, pour ne vous rappeler que lui, et, ainsi, ne vivre que de lui, par lui et pour lui.
+
+4° Comme vos adorations sont si imparfaites, unissez-les aux adorations de la très sainte Vierge, à Bethléem, à Nazareth, au Calvaire, au Cénacle, au pied du Tabernacle : unissez-les à toutes les adorations actuelles de la sainte Eglise, de toutes les saintes âmes qui adorent Notre-Seigneur en ce moment, et de toute la Cour céleste qui le glorifie au Ciel, et votre adoration en prendra la sainteté et le mérite.
+
+[r]Après quelques minutes d’adoration silencieuse, vers la fin du quart d’heure, réciter les acclamations.[/r]
+
+## Deuxième quart d’heure — L’Action de grâces
+
+[r]Cette lecture est faite à haute voix par celui qui préside.[/r]
+
+1° Adorez et bénissez l’amour immense de Jésus pour vous en ce sacrement de lui-même. Pour ne pas vous laisser seul et orphelin sur cette terre d’exil et de misère, il vient pour vous personnellement, du Ciel, afin de vous tenir compagnie et d’être votre consolateur. Remerciez-le donc de tout votre amour et de toutes vos forces ; remerciez-le, en union avec tous les saints.
+
+2° Admirez les sacrifices qu’il s’impose dans son état sacramentel : il cache sa gloire divine et corporelle pour ne pas vous éblouir et vous aveugler ; il voile sa majesté, afin que vous osiez aller vers lui, et lui parler comme un ami à son ami ; il lie sa puissance pour ne pas vous effrayer ou vous punir ; il ne vous y montre pas la perfection de ses vertus, pour ne pas décourager votre faiblesse ; il tempère même l’ardeur de son coeur et de son amour pour vous, parce que vous ne pourriez en supporter la force et la tendresse ; il ne vous laisse voir que sa bonté qui transpire et s’échappe à travers les saintes Espèces, comme les rayons du soleil à travers un nuage léger. Qu’il est bon, en effet, Jésus sacramentel ! Il vous reçoit à toute heure du jour et de la nuit ; son amour n’a jamais de repos. Il est toujours plein de douceur pour vous. Il oublie vos péchés, vos imperfections, quand vous allez le voir, pour ne vous dire que sa joie, sa tendresse et son amour. En vous recevant, on dirait qu’il a besoin de vous pour être heureux. Oh ! remerciez-le donc ce bon Jésus, avec toute l’effusion de votre âme. Remerciez le Père de vous avoir donné son divin Fils ; remerciez le Saint-Esprit de l’avoir incarné sur l’Autel par le ministère du prêtre, et pour vous personnellement. Invitez le ciel et la terre, les Anges et les hommes à vous aider à remercier, à bénir, à exalter tant d’amour pour vous.
+
+3° Contemplez l’état sacramentel dans lequel Jésus s’est mis par amour pour vous, et inspirez-vous de ses sentiments et de sa vie. Il est, dans l’Eucharistie, aussi pauvre qu’à Bethléem et plus encore, car, à Bethléem, il avait sa mère, et ici, il ne l’a pas ; il n’apporte rien du ciel, que son amour et ses grâces. Voyez combien il est obéissant en la divine hostie : il obéit avec promptitude et douceur à tout le monde, même à ses ennemis. Admirez son humilité : il descend jusqu’à la limite du néant, puisqu’il s’unit sacramentellement avec des espèces viles et inanimées, qui n’ont aucun appui naturel, qui n’ont d’autre consistance que celle que leur donne sa Toute-Puissance, laquelle les conserve par un miracle continuel. Son amour pour nous le fait notre prisonnier ; il s’est enchaîné jusqu’à la fin du monde dans sa prison eucharistique, qui doit être notre ciel sur la terre.
+
+4° Unissez votre action de grâces à celle de la très sainte Vierge après l’Incarnation et surtout après la communion. Avec elle, répétez avec joie et bonheur le *Magnificat* de votre reconnaissance et de votre amour, et dites sans cesse : ô Jésus-Hostie, que vous êtes bon ! aimant ! aimable !
+
+[r]Après quelques minutes d’adoration silencieuse, vers la fin du quart d’heure, réciter à haute voix, autant que possible : Amende honorable à Jésus-Christ présent dans le Sacrement de l’autel.[/r]
+
+## Troisième quart d’heure — La Réparation
+
+[r]Cette lecture est faite à haute voix par celui qui préside.[/r]
+
+1° Adorez et consolez Jésus abandonné et laissé des hommes dans son Sacrement d’amour. L’homme a du temps pour tout, excepté pour aller visiter son Seigneur et son Dieu qui l’attend et le désire en son tabernacle. — Les rues, les maisons de plaisir sont pleines de monde ; la maison de Dieu est déserte. On la fuit, on en a peur. Oh ! pauvre Jésus, pouviez-vous vous attendre à tant d’indifférence de la part de ceux que vous avez rachetés, de vos amis, de vos enfants, de moi-même.
+
+2° Pleurez sur Jésus, trahi, insulté, bafoué, crucifié bien plus indignement en son Sacrement d’amour qu’au jardin des Olives, à Jérusalem et sur le Calvaire. Et ce sont ceux qu’il a le plus honorés, le plus aimés, le plus enrichis de ses dons et de ses grâces, qui l’offensent le plus, qui le déshonorent dans son temple par leur peu de respect, qui le crucifient de nouveau en leur corps et leur âme par la communion sacrilège, et le vendent ainsi au démon, maitre de leur coeur et de leur vie. Hélas ! n’ai-je rien à me reprocher ? Pouviez-vous penser, ô mon Jésus, que votre trop grand amour pour l’homme serait l’objet de sa malice, et qu’il tournerait contre vous-même vos grâces et vos dons les plus précieux ! Et moi, ne vous ai-je pas été infidèle ?
+
+3° Adorez Jésus et réparez tant d’ingratitude, de profanations et de sacrilèges qui remplissent le monde. Offrez à cette intention toutes les souffrances que vous aurez à endurer dans la journée, dans la semaine. Imposez-vous quelques pénitences satisfactoires pour vos propres offenses et pour celles de vos parents ou de ceux que vous auriez pu mal édifier par votre peu de respect dans le lieu saint ou par vos indévotions.
+
+4° Mais parce que toutes vos satisfactions et vos pénitences sont si petites et si faibles pour réparer tant de crimes, unissez-les à celles de Jésus, votre Sauveur, élevé en croix. Recueillez le sang divin qui sort de ses plaies, et offrez-le à la justice divine en propitiation. Prenez ses douleurs et sa prière en croix, et demandez par elles, au Père céleste, grâce et miséricorde pour vous et pour tous les pécheurs. Unissez votre réparation à celle de la très sainte Vierge, au pied de la croix ou au pied de l’autel, et vous obtiendrez tout de l’amour de Jésus par sa divine Mère.
+
+[r]Après quelques minutes d’adoration silencieuse, vers la fin du quart d’heure, celui qui préside récite la prière suivante : Prière de la Garde d’honneur.[/r]
+
+## Quatrième quart d’heure — La Supplication
+
+[r]Cette lecture est faite à haute voix par celui qui préside.[/r]
+
+1° Adorez Notre-Seigneur en son divin Sacrement, priant sans cesse son Père pour vous, lui montrant ses plaies pour l’attendrir, son coeur ouvert sur vous et pour vous. Unissez votre prière à la sienne, demandez ce qu’il demande.
+
+2° Or, Jésus demande à son Père qu’il bénisse, qu’il défende, qu’il exalte son Eglise, afin qu’elle le fasse encore mieux connaître, aimer et servir de tous les hommes. Priez bien pour la sainte Eglise si éprouvée, si persécutée dans la personne du Vicaire de Jésus-Christ, afin que Dieu la délivre de ses ennemis, qui sont ses enfants ; qu’il les touche, les convertisse et les ramène humbles et pénitents aux pieds de la miséricorde et de la justice. Jésus prie perpétuellement pour tous les membres de son sacerdoce, afin qu’ils soient remplis de son Saint-Esprit et de ses vertus ; remplis de zèle pour sa gloire et tout dévoués au salut des âmes qu’il a rachetées au prix de tout son sang et de sa vie.
+
+Priez bien pour votre Evêque, afin que Dieu vous le conserve et bénisse tous les désirs de son zèle, et le console. Priez bien pour votre pasteur, afin que Dieu accroisse toutes les grâces dont il a besoin pour diriger et sanctifier le troupeau qu’il a confié à sa sollicitude et à sa conscience. Priez bien pour que Dieu accorde à son Eglise de nombreuses et saintes vocations à son sacerdoce ; un saint prêtre est le plus grand don du ciel, il peut sauver tout un pays. Priez pour tous les ordres religieux, afin qu’ils soient bien fidèles aux grâces de leur évangélique vocation, et que tous ceux que Dieu y appelle aient le courage et l’amour de suivre l’appel divin, et d’y être constants. Un saint garde et sauve son pays ; sa prière et ses vertus sont plus puissantes que toutes les armées de la terre.
+
+3° Priez pour la ferveur et la persévérance des âmes pieuses qui se vouent au service de Dieu, dans le monde, et y sont comme les religieuses de son coeur et de sa charité ; elles ont plus besoin de secours, parce qu’elles y ont plus de dangers et de sacrifices.
+
+4° Demandez la conversion de quelque grand pécheur, pendant un temps déterminé, rien n’est plus glorieux à Dieu que ces grands coups de grâce. Enfin, priez pour vous, afin de devenir meilleur, et de bien passer cette sainte journée ; faites un bouquet de vos dons à Jésus, votre Roi et votre Dieu, et demandez-lui sa bénédiction.
+
+[r]Après quelques courtes minutes d’adoration silencieuse, réciter les litanies.[/r]
+
+[r]À la fin de l’heure d’Adoration, réciter tous ensemble l’acte de Consécration.[/r]
