@@ -7,7 +7,7 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer } from '#lib/db.ts';
-	import { fruitDe, garderGrain, grainDit, mystereDe } from '#lib/chapelet.ts';
+	import { ANGELIQUE, fruitDe, garderGrain, grainDit, mystereDe, ROSAIRE, salutationsDe } from '#lib/chapelet.ts';
 	import Case from '#lib/design/Case.svelte';
 	import ChapeletGrains from '#lib/design/ChapeletGrains.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -142,18 +142,38 @@
 		const h = html(sections[k], fruits.prieres.get(k));
 		return fruit ? h.replace('</h4>', () => `</h4>${fruit}`) : h;
 	};
+	/**
+	 * Le chapelet de saint Michel grain à grain : la section des neuf salutations, puis celle des quatre Notre Père, telles que
+	 * la page les porte (Beringer 1925, n° 913) ; la prière reprend à la section qui les suit.
+	 */
+	const angelique = $derived.by(() => {
+		if (id !== 'prog:couronne-angelique') return null;
+		const k = sections.findIndex((s) => s.genre === 'texte' && salutationsDe(contenuDe(s, vie.corps)).length === ANGELIQUE.groupes);
+		if (k < 0 || sections[k + 1]?.genre !== 'texte') return null;
+		return { k, salutations: salutationsDe(contenuDe(sections[k], vie.corps)), suite: k + 2 };
+	});
+	const forme = $derived(angelique ? ANGELIQUE : ROSAIRE);
+	/** Ce qui distingue les comptes gardés d'une même forme : les mystères du jour ; la couronne angélique n'en a pas. */
+	const compteDe = $derived(angelique ? 'Couronne angélique' : (ligneVue?.sousTitre ?? ''));
 	const dizaines = $derived(
-		mysteres.map((m) => ({
-			titre: m.titre,
-			offrande: (fruits.sousLeTitre.get(m.k) ?? '') + rendre(m.offrande),
-			fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((_, i) => htmlDeLaSection(m.k + 1 + i))].join('')
-		}))
+		angelique
+			? [
+					...angelique.salutations.map((x) => ({ titre: '', offrande: rendre(`### ${x.titre}\n\n${x.texte}`), fin: '' })),
+					{ titre: '', offrande: html(sections[angelique.k + 1]), fin: '' }
+				]
+			: mysteres.map((m) => ({
+					titre: m.titre,
+					offrande: (fruits.sousLeTitre.get(m.k) ?? '') + rendre(m.offrande),
+					fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((_, i) => htmlDeLaSection(m.k + 1 + i))].join('')
+				}))
 	);
 	const oeuvresDesMysteres = $derived.by(() => {
 		const sujets = illustrations?.pages[id];
 		const s = sujets && !Array.isArray(sujets) ? sujets[ligneVue?.sousTitre ?? ''] : undefined;
 		return dizaines.map((_, i) => (illustrations && s?.[i] ? choisir(illustrations, [s[i]], date) : null));
 	});
+	/** Au milieu des grains : l'œuvre de chaque mystère, ou celle de la page quand elle n'en a qu'une. */
+	const oeuvresDesGrains = $derived(angelique ? [oeuvre] : oeuvresDesMysteres);
 	/**
 	 * Les dizaines du chapelet et les trois couronnes de la petite couronne : chacune dans son cadre, avec ce que la page met à sa
 	 * fin. Par rang de la première section : la fin (non comprise) et le rang de la dizaine.
@@ -175,11 +195,11 @@
 	);
 	const auxGrains = $derived(!!page.state.grains && dizaines.length > 0);
 	/** Relu à chaque fermeture : le bouton propose alors de reprendre. */
-	const commence = $derived(!auxGrains && grainDit(date, ligneVue?.sousTitre ?? '') > 0);
+	const commence = $derived(!auxGrains && grainDit(date, compteDe, undefined, forme) > 0);
 	/** Les cinq dizaines dites : la page reprend à la prière qui les suit. */
 	async function apresLesGrains() {
-		garderGrain(date, ligneVue?.sousTitre ?? '', 0);
-		const suite = mysteres[4].suite;
+		garderGrain(date, compteDe, 0, undefined, forme);
+		const suite = angelique?.suite ?? mysteres[4].suite;
 		history.back();
 		await tick();
 		// la prière qui suit ouvre souvent sa propre partie : c'est à elle qu'on revient, rouverte si on l'avait repliée
@@ -274,6 +294,7 @@
 		const suffixe = laDate.suffixe;
 		oublierPlace(id);
 		if (id === 'prog:chapelet') garderGrain(date, '', 0);
+		if (id === 'prog:couronne-angelique') garderGrain(date, '', 0, undefined, ANGELIQUE);
 		muet = true;
 		await cocher(l, date, f, idsPratiques);
 		// décocher laisse sur la page
@@ -493,6 +514,13 @@
 							</details>
 						{/if}
 					{:else if !dansUnGroupe.has(k)}
+						{#if angelique?.k === k}
+							<p class="aux-grains">
+								<button type="button" onclick={() => pushState('', { grains: true })}
+									>{commence ? 'Reprendre grain à grain' : 'Dire la couronne grain à grain'}</button
+								>
+							</p>
+						{/if}
 						{@render section(k)}
 					{/if}
 				{/each}
@@ -536,11 +564,14 @@
 {#if auxGrains}
 	<ChapeletGrains
 		{date}
-		mysteres={ligneVue?.sousTitre ?? ''}
+		mysteres={compteDe}
 		{dizaines}
-		oeuvres={oeuvresDesMysteres}
+		oeuvres={oeuvresDesGrains}
 		fermer={() => history.back()}
 		achever={apresLesGrains}
+		{forme}
+		nom={angelique ? 'Le chapelet de saint Michel grain à grain' : undefined}
+		fini={angelique ? 'La couronne est dite' : undefined}
 	/>
 {/if}
 

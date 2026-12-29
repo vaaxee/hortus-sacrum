@@ -37,6 +37,23 @@ est au cinabre, les autres à l'outremer (encre d'ivoire la nuit).
   Elle est chargée en grec seulement, et gardée hors ligne avec le reste de l'app.
 - À l'impression, ni tapis ni portique.
 
+## Trois défauts corrigés (28 déc. 2026, branche `claude/bugs-grec`)
+
+Relevés par l'étude du 28 déc. sur le téléphone ; le parti du 25 déc. n'est pas touché.
+
+- **Titre coupé dans un mot.** Le titre du portique portait `overflow-wrap: anywhere`, qui coupe un mot dès que la ligne est à
+  l'étroit : à 320 px, la semaine se lisait « DÉCEMB / RE ». C'est `break-word` désormais (un mot ne se coupe que s'il ne tient pas
+  seul sur la ligne). Sur la page Semaine, en grec seulement, le titre prend toute la largeur du portique et les deux flèches
+  descendent de part et d'autre du temps liturgique (`calendrier/semaine/+page.svelte`) ; elles gardent 44 px.
+- **Italique d'une autre main.** Caudex n'a pas d'italique ; la famille « Titre grec » prenait celle de Cormorant, étrangère à la
+  page en grec. Elle prend celle du texte, EB Garamond (`polices.css`) : intertitres des prières et des offices, verset de
+  l'Introït au calendrier, élément de la roue, dévotions de l'année.
+- **Portique au ras du bord.** Les palmettes d'angle débordent le cadre de 19 px et arrivaient à 1 px du bord de l'écran. Le
+  portique laisse 14 px à la page (`--grec-air`) : son décor tient à 8 px du bord, à 320 comme à 390 px.
+
+Restent à l'utilisateur (non tranchés ici) : le « a » en alpha de Caudex, la hauteur du portique autour d'une image, les motifs
+latins gardés en grec. Tests : `app/tests/e2e/dessin-grec.spec.ts`.
+
 ## Fonds d'or (26 déc. 2026)
 
 Demande de l'utilisateur : « Chercher plus de fonds d'or », icônes et manuscrits, avant de les réserver au grec.

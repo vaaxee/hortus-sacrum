@@ -1,5 +1,6 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { anneesPossibles, fetesDes, jourDu, moisDu } from './calendrier.ts';
+import { anneesPossibles, fetesDes, jourDu, moisDu, observances, type Jour } from './calendrier.ts';
 
 /** Un faux serveur : chaque année liturgique y a ses propres jours ; note les fichiers demandés. */
 function serveur(annees: Record<string, string[]>) {
@@ -57,5 +58,46 @@ describe('fetesDes : dates où les fêtes sont célébrées, translation compris
 		expect(await fetesDes(['2141-03-25', '2141-04-09', '2142-03-25', '2151-01-01'], f)).toEqual({
 			'Sancti/03-25': ['2141-04-09', '2142-03-25']
 		});
+	});
+});
+
+describe('observances : jeûnes et abstinences du mois, lus dans le calendrier', () => {
+	const annee = JSON.parse(readFileSync(new URL('../../../data/calendar/2026-2027.json', import.meta.url), 'utf-8')) as Jour[];
+	const mois = (m: string) => observances(annee.filter((j) => j.date.startsWith(m)));
+	const jours = (o: { dates: string[] }) => o.dates.map((d) => Number(d.slice(8)));
+
+	it('décembre 2026 : jeûne avec abstinence et abstinence séparés, pas d’abstinence le vendredi de Noël', () => {
+		const o = mois('2026-12');
+		expect(o.map((x) => [x.id, x.libelle, jours(x)])).toEqual([
+			['JA', 'Jeûne et abstinence', [16, 18, 19, 24]],
+			['A', 'Abstinence', [4, 11]]
+		]);
+		expect(new Date('2026-12-25T12:00:00').getDay()).toBe(5);
+		expect(o.flatMap((x) => x.dates)).not.toContain('2026-12-25');
+	});
+	it('janvier 2027 : le libellé nuancé du 1er garde sa ligne, mot pour mot', () => {
+		expect(mois('2027-01').map((x) => [x.id, x.libelle, jours(x)])).toEqual([
+			['A', 'Abstinence (sauf là où la Circoncision est fête de précepte)', [1]],
+			['A-2', 'Abstinence', [8, 15, 22, 29]]
+		]);
+	});
+	it('mars 2027 : trois lignes, le Samedi saint à part', () => {
+		expect(mois('2027-03').map((x) => [x.id, x.libelle, jours(x)])).toEqual([
+			['JA', 'Jeûne et abstinence', [5, 6, 12, 13, 19, 20, 26]],
+			['JA-2', 'Jeûne et abstinence jusqu’à midi', [27]],
+			['J', 'Jeûne', [1, 2, 3, 4, 8, 9, 10, 11, 15, 16, 17, 18, 22, 23, 24, 25]]
+		]);
+	});
+	it('chaque jour marqué du calendrier figure une fois, sous son libellé ; identifiants uniques', () => {
+		for (let m = 1; m <= 12; m++) {
+			const du = annee.filter((j) => Number(j.date.slice(5, 7)) === m);
+			const o = observances(du);
+			expect(new Set(o.map((x) => x.id)).size).toBe(o.length);
+			const attendu = du.filter((j) => j.jeune_abstinence).map((j) => `${j.date} ${j.jeune_abstinence!.libelle}`);
+			expect(o.flatMap((x) => x.dates.map((d) => `${d} ${x.libelle}`)).sort()).toEqual(attendu.sort());
+		}
+	});
+	it('un mois sans observance : rien', () => {
+		expect(observances([{ date: '2027-04-04', jeune_abstinence: null }])).toEqual([]);
 	});
 });
