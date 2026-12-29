@@ -351,6 +351,12 @@ describe('journee()', () => {
 			expect(t.indexOf('## Prière à saint Michel Archange')).toBeGreaterThan(t.indexOf('## Prière\n'));
 			expect(t).toMatch(/Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours[^\n]+Ainsi soit-il\.$/);
 		});
+		it('un texte retouché par l’utilisateur, où les ancres manquent, se montre en entier, jamais une page vide', () => {
+			const sien = '## Ma couronne\n\nSaint Michel, tel que je le prie.';
+			const jr = calculer('2026-12-29', PROGRAMME, { corps: (id: string) => (id === ANGELIQUE ? sien : corps(id)) });
+			const dits = ligne(jr, LIGNE)!.sections.filter((s) => s.genre === 'texte');
+			expect(dits.map((s) => contenuDe(s, () => sien))).toEqual([sien]);
+		});
 		it('il n’est plus redit le mardi ; pendant la neuvaine, la pratique du plan annote la ligne', () => {
 			const mardi = annee.find((jr) => new Date(jr.date + 'T12:00:00').getDay() === 2)!;
 			expect(ligne(mardi, 'prog:devotion-mardi')!.sections[0].texte).toBe('jardin:a-saint-gabriel-archange');

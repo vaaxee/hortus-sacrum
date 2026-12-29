@@ -496,7 +496,7 @@ describe('scapulaire de saint Michel : la courte prière du soir (lot 3)', () =>
 	});
 	it('« oui » : chaque soir, mardi compris, à la fin de la prière du soir ; le Sub tuum reste le dernier', () => {
 		const a = annee({ [MICHEL]: 'oui' });
-		let mardisAvecChapelet = 0;
+		let joursAvecChapelet = 0;
 		for (const [i, jr] of a.entries()) {
 			const s = soir(jr).sections;
 			const k = s.findIndex((x) => x.texte === COURTE);
@@ -511,7 +511,7 @@ describe('scapulaire de saint Michel : la courte prière du soir (lot 3)', () =>
 			expect(jr.pourquoi[LIGNE]?.texte, jr.date).toMatch(/scapulaire de saint Michel/);
 			expect(jr.conflits, jr.date).toEqual([]);
 			// le chapelet de saint Michel de chaque jour reste, comme pour tous : c'est un autre texte
-			if (dits(jr).includes('jardin:chapelet-de-saint-michel-archange')) mardisAvecChapelet++;
+			if (dits(jr).includes('jardin:chapelet-de-saint-michel-archange')) joursAvecChapelet++;
 			expect(dits(jr).includes('jardin:chapelet-de-saint-michel-archange'), jr.date).toBe(
 				dits(SANS[i]).includes('jardin:chapelet-de-saint-michel-archange')
 			);
@@ -522,7 +522,7 @@ describe('scapulaire de saint Michel : la courte prière du soir (lot 3)', () =>
 				jr.date
 			).toEqual(soir(SANS[i]).sections);
 		}
-		expect(mardisAvecChapelet).toBe(a.length);
+		expect(joursAvecChapelet).toBe(a.length);
 	});
 	it('« non » : rien', () => {
 		for (const [i, jr] of annee({ [MICHEL]: 'non' }).entries()) expect(jr, jr.date).toEqual(SANS[i]);

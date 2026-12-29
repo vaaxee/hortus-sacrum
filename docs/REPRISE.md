@@ -357,6 +357,8 @@ chaque jour, le matin.
   propre à cette couronne : signalé ici, non compté.
 - **Grain à grain** : le même composant (`ChapeletGrains.svelte`) reçoit une `Forme` (`chapelet.ts` : `ROSAIRE`, `ANGELIQUE` =
   neuf fois un gros grain et trois petits, puis quatre gros grains) ; chaque forme garde son propre compte.
+- **Texte coupé par `coupures`** (et non par des extraits) : si l'utilisateur a retouché la pièce et que les ancres manquent, la
+  page montre son texte en entier, sans grain à grain, au lieu de rester vide.
 - « Vos réponses » : la ligne peut être gardée avec l'essentiel (`CHOISIES`).
 - **Formule commune** : le verset « O Dieu, venez à mon aide. Hâtez-vous, Seigneur, de me secourir. » (*Deus, in adiutorium*),
   qui ouvre aussi les couronnes des Sept-Douleurs, entre dans `programme.json › formules` : il ne compte pas comme doublon.

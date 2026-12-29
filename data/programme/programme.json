@@ -1138,11 +1138,7 @@
         "ordre": 25,
         "sections": [
           {"notice": "moissaintmichel1893:origine-couronne-angelique", "titre": "Origine et promesses de la couronne (révélation privée)"},
-          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"a": "### 1. Un *Pater*"}},
-          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"de": "### 1. Un *Pater*", "a": "[r]On récite ensuite quatre"}, "suite": true},
-          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"de": "[r]On récite ensuite quatre", "a": "*Antienne.*"}, "suite": true},
-          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"de": "*Antienne.*", "a": "## Prière à saint Michel Archange"}, "suite": true},
-          {"texte": "jardin:chapelet-de-saint-michel-archange", "extrait": {"de": "## Prière à saint Michel Archange"}, "suite": true}
+          {"texte": "jardin:chapelet-de-saint-michel-archange", "coupures": [{"point": "salutations", "avant": "### 1. Un *Pater*"}, {"point": "quatre-pater", "avant": "[r]On récite ensuite quatre"}, {"point": "antienne", "avant": "*Antienne.*"}, {"point": "leon-xiii", "avant": "## Prière à saint Michel Archange"}]}
         ]
       }
     },
