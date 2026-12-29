@@ -7,7 +7,7 @@ url: https://archive.org/details/cihm_92923
 
 @@ chemin-de-la-croix-pardon-des-peches
 titre: Chemin de la Croix pour obtenir le pardon de ses péchés
-page: 501-515 (notes de voyage « Jérusalem moderne », p. 504-516, non reprises ; « Ainsi soit-it » corrigé, p. 504 ; lettres non encrées rétablies : « To[l]le », « n’av[o]ns », « [v]ous », p. 502 ; « tem[pl]e », « terr[e] », p. 513)
+page: 501-515 (notes de voyage « Jérusalem moderne », p. 504-516, non reprises ; « Ainsi soit-it » corrigé, p. 504 ; lettres non encrées rétablies : « To[l]le », « n’av[o]ns », « [v]ous », p. 502 ; « tem[pl]e », « terr[e] », « [l]’élévation », p. 513 ; après « ô Jésus », p. 503, virgule mal encrée)
 usage: « La Communauté termine le Chemin de la Croix par la récitation du psaume De profundis pour les défunts » (p. 516). Le prélude « peut être, également, tout à fait omis » : il se fait au maître-autel (p. 502).
 
 ## Prières avant et après les stations
@@ -245,7 +245,7 @@ Voulons-nous la puiser abondamment cette vie immortelle dans son Sang adorable, 
 @@ chemin-de-la-croix-ames-du-purgatoire
 titre: Chemin de la Croix pour les âmes du purgatoire
 partie: Pour les défunts
-page: 524-528
+page: 524-528 (« s[e] relever », p. 526 : lettre non encrée rétablie)
 usage: Se termine par le De profundis (p. 528).
 
 ## Prière préparatoire

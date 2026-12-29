@@ -7,7 +7,7 @@ url: https://archive.org/details/cihm_92923
 
 @@ prieres-du-matin
 titre: Prières du matin de l’Adorateur du Précieux-Sang
-partie: Prières du matin
+partie: Prières du matin et du soir
 page: 142-143, 147, 149-151, 153 (« pri[x] » p. 147, « taches » précédé de « tout[es] » p. 143 : lettres effacées rétablies ; Pater, Ave, Credo, actes de foi, d’espérance et de charité non repris)
 indulgence: Le livre marque « 40 j. d’ind. » (évêque de Saint-Hyacinthe) à plusieurs de ces prières. Non comptées : seul l’Enchiridion de 1952 fait foi.
 
@@ -56,13 +56,13 @@ O Jésus, pour vous manifester mon amour et le désir que j’éprouve de vous g
 
 @@ priere-pour-se-recommander-a-jesus
 titre: Prière pour se recommander à Jésus (« O Jésus, qui avez versé tout votre Sang »)
-page: 150
+page: 150 (avis sur la révélation faite à sainte Gertrude, qui précède la prière, non repris)
 
 O Jésus, qui avez versé tout votre Sang pour reconquérir mon âme, ne permettez pas que cette pauvre âme se sépare de nouveau de vous par le péché. Je vous en supplie, faites que je n’aie pas à entendre, un jour, cet amer reproche : *C’est inutilement que j’ai versé mon Sang pour toi.* Vous êtes tout puissant : mettez dans mon pauvre cœur un désir sincère et efficace d’opérer son salut. Par les entrailles de votre infinie miséricorde, par votre Sang répandu, je vous en conjure, Seigneur, secourez-moi dans les tentations, soutenez-moi à l’heure du danger, préservez-moi de la mort éternelle, et, au jour du jugement, placez-moi parmi les Bénis de votre Père. Ainsi soit-il.
 
 @@ prieres-pour-le-travail
 titre: Prières avant, pendant et après le travail
-partie: Pendant la journée
+partie: Prières du matin et du soir
 page: 170-171
 
 ## Avant le travail
@@ -147,7 +147,7 @@ N.-D. du P. Sang, répandez-Le sur nous, sur les pauvres pécheurs et sur les â
 
 @@ oraisons-jaculatoires-precieux-sang
 titre: Oraisons jaculatoires au Précieux Sang, selon les circonstances de la journée
-partie: Pendant la journée
+partie: Prières du matin et du soir
 page: 176-178 (« v[er]s c[e q]ui » et « insp[i]rez-moi », p. 177 : lettres à demi effacées rétablies ; l’offrande « Père Éternel, je vous offre les mérites… », déjà donnée ailleurs, non reprise)
 indulgence: « 40 jours d’ind. pour chacune de ces oraisons jaculatoires » (p. 178). Non comptée : seul l’Enchiridion de 1952 fait foi.
 
@@ -232,7 +232,7 @@ Esprit éternel, Dieu saint, je vous offre le Très-Précieux Sang de Jésus-Chr
 @@ sept-offrandes-du-precieux-sang
 titre: Les sept offrandes du Précieux-Sang au Père éternel
 partie: Précieux Sang
-page: 204-206
+page: 204-206 (« jésus », p. 205, à la 4e offrande : majuscule rétablie)
 usage: Prière du soir de la communauté : « Les offrandes qui suivent sont celles que nous récitons pour les personnes qui se recommandent aux prières de la communauté » (p. 204).
 indulgence: Le livre annonce 300 jours et une plénière par mois (p. 206). Non comptées : seul l’Enchiridion de 1952 fait foi.
 
@@ -264,11 +264,11 @@ indulgence: Le livre annonce 300 jours et une plénière par mois (p. 206). Non 
 
 *Que Jésus soit à jamais béni, etc.*
 
-Vive le Sang de Jésus, maintenant et toujours, et dans tous les siècles des siècles ! Ainsi-soit-il.
+Vive le Sang de Jésus, maintenant et toujours, et dans tous les siècles des siècles ! Ainsi soit-il.
 
 @@ priere-du-soir-aux-pieds-du-crucifix
 titre: Prière du soir aux pieds du Crucifix
-partie: Prières du soir
+partie: Prières du matin et du soir
 page: 207-209 (p. 208, bas de page abîmé : « v[o]tre Sang », « ma[gn]if[iq]ue autel », « pr[ê]t[re] étern[e]l », lettres effacées rétablies d’après ce qui reste du mot)
 indulgence: Le livre marque 40 jours (évêque de Saint-Hyacinthe) et 100 jours. Non comptées : seul l’Enchiridion de 1952 fait foi.
 
@@ -290,8 +290,8 @@ Voilà que je vais entrer dans la nuit du sommeil comme j’entrerai un jour dan
 
 @@ demande-de-pardon-aux-plaies-du-crucifix
 titre: Demande de pardon à Jésus crucifié, en baisant ses plaies
-partie: Examen de conscience et contrition
-page: 211-213
+partie: Prières du matin et du soir
+page: 211-213 (l’acte de contrition commun « Mon Dieu, j’ai un extrême regret », p. 212, non repris)
 usage: Au soir, après l’examen et le Confiteor : « Tenez votre croix en main, et dites ensuite du plus profond de votre âme, en baisant chaque plaie du divin Rédempteur » (p. 210). Cet exercice ne remplace pas la confession sacramentelle, que le livre demande de se proposer (p. 209 et 212).
 indulgence: Le livre marque « 40 jours d’ind. » Non comptée : seul l’Enchiridion de 1952 fait foi.
 
@@ -315,7 +315,7 @@ O Jésus, Fils unique du Dieu vivant qui êtes venu en ce monde pour racheter mo
 
 @@ priere-a-saint-hyacinthe
 titre: Prière à saint Hyacinthe
-partie: Prières aux saints
+partie: Saints
 page: 214
 indulgence: « 40 jours d’ind. » (évêque de Saint-Hyacinthe). Non comptée : seul l’Enchiridion de 1952 fait foi.
 
@@ -323,7 +323,7 @@ Salut, glorieux St. Hyacinthe, lys que le Sang de Jésus a fait croître et gran
 
 @@ prieres-du-coucher
 titre: Prières du coucher (« Que Jésus de Nazareth… me préserve d’une mort subite »)
-partie: Prières du soir
+partie: Prières du matin et du soir
 page: 214-217
 indulgence: « 40 j. d’ind. » (évêque de Saint-Hyacinthe) à chaque prière. Non comptées : seul l’Enchiridion de 1952 fait foi.
 

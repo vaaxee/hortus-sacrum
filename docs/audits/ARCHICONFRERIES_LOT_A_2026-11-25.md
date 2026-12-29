@@ -127,7 +127,7 @@ Préfixes : `lefebvre1870:` (Bonne Mort, Paris), `picard1873:` (Bonne Mort, Mont
 
 - **Édition** : *Petit manuel des adorateurs et des adoratrices du Très Saint Sacrement de Notre-Dame du Chemin*,
   Québec, Notre-Dame du Chemin, 1920 ; dédicace « A nos paroissiens… fruit de nos retraites d'automne », signée Joseph
-  Waddel, S. J. (p. [3]) ; **pas d'approbation ni d'imprimatur imprimés** dans l'exemplaire numérisé (paroisse jésuite de
+  Waddel, S. J. (p. [3]) ; ~~pas d'approbation ni d'imprimatur imprimés dans l'exemplaire numérisé~~ **imprimatur imprimé** (corrigé le 29 déc., `MANUELS_SUITE_2026-12-29.md`) (paroisse jésuite de
   Québec ; manuel d'une association paroissiale d'adoration, non d'une archiconfrérie). 52 p. Microfiche CIHM n° 78894
   (Bibliothèque nationale du Canada).
 - **URL** : https://archive.org/details/cihm_78894 (la couche texte est décalée de trois images sur les images

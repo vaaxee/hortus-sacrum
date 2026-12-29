@@ -483,3 +483,14 @@ avec le numéro d'inventaire et le lien :
 
 **Fonds d'or de la direction grecque (26 déc. 2026)** : 121 œuvres de plus (Getty 53, Metropolitan Museum of Art 50, National Gallery 14, Cleveland 4), CC0, listées
 au même endroit.
+
+## Manuels de confréries, suite (29 décembre 2026, branche `claude/manuels-suite`)
+
+Pages de chaque pièce, passages douteux et textes laissés : `docs/audits/MANUELS_SUITE_2026-12-29.md`. Non branchées.
+
+| Texte | Source | Pages | Accès |
+|---|---|---|---|
+| Procession mensuelle du Saint Nom (`saintnom1899:procession-mensuelle-saint-nom`), **nouvelle** | Manuel de la Confrérie du Saint Nom de Jésus ou Saint Nom de Dieu, ch. IV, § 2, « La procession mensuelle », Saint-Hyacinthe, au couvent des Dominicains, 1899 ; Imprimatur : † L. Z. [Moreau], év. de Saint-Hyacinthe | 16-19 | https://archive.org/details/cihm_26544 |
+| Notre-Dame du Très Saint-Sacrement, amende honorable au Cœur agonisant, adoration selon les quatre devoirs de la religion (`ndchemin1920:notre-dame-du-tres-saint-sacrement`, `ndchemin1920:amende-honorable-coeur-agonisant`, `ndchemin1920:adoration-quatre-devoirs-de-la-religion`), **nouvelles** | Petit manuel des adorateurs et des adoratrices du Très Saint Sacrement de Notre-Dame du Chemin (« Heure-sainte » en trois méthodes), compilé par la paroisse Notre-Dame du Chemin (Jésuites), dédicace de Joseph Waddel, S. J., Québec, Notre-Dame du Chemin, 1920 ; Imprimatur : Paul-Eugène, archevêque de Séleucie, 1er mai 1920 (microfiche CIHM n° 78894, exemplaire de la Bibliothèque nationale du Canada) | 3 ; 6-8 ; 31-47 | https://archive.org/details/cihm_78894 |
+| Hymne *Adoro te* (`lefebvre1870:hymne-adoro-te`), **nouvelle** | R. P. Al. Lefebvre, S. J., La science de bien mourir, manuel de l’Association de la Bonne Mort (établie dans l’église du Jésus, à Paris, et agrégée à la congrégation primaire de Rome), IIe partie, « Prières spéciales à l’usage des associés », 5e éd., Paris, Librairie Saint-Germain-des-Prés, 1870 (lettre d’approbation du cardinal Gousset, archevêque de Reims) | 422-423 | https://archive.org/details/lasciencedebienm00lefeuoft |
+| Prières de la journée, messes pour chaque jour de la semaine et leurs prières, hommages à la Passion, prières pour les agonisants et les pécheurs, cinq chemins de croix, rosaires, joies, douleurs et allégresses de Marie (`precieuxsang1890:*`, 126 pièces), **nouvelles** | [Sœurs adoratrices du Précieux-Sang], Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus, Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889 | 142-615 | https://archive.org/details/cihm_92923 |
