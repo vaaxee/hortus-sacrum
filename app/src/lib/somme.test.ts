@@ -59,8 +59,9 @@ describe('Somme : données', () => {
 					else expect(o.fr, a.ref).toMatch(new RegExp(`^${k + 2}(°|\\. )`));
 				});
 				expect(a.objections[0].fr, a.ref).toMatch(/^Il paro[iî]t/);
-				if (a.sed_contra.fr) expect(a.sed_contra.fr, a.ref).toMatch(/^Mais /);
-				expect(a.reponses[0].fr, a.ref).toMatch(/^(Je réponds aux |Ces observations)/);
+				if (a.sed_contra.fr)
+					expect(a.sed_contra.fr, a.ref).toMatch(a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^Mais /);
+				expect(a.reponses[0].fr, a.ref).toMatch(/^(Je réponds aux |Je réponds arguments |Ces observations)/);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
 			}
