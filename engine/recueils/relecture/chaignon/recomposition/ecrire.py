@@ -29,6 +29,7 @@ for lot,ns in NUM.items():
     for k,n in zip(ks,ns):
         if n in REF or n in SANS: continue
         c=r[k]['corps']
+        if n==29: c=open('careme.txt').read().strip()+'\n\n'+c  # introduction de la section (t. II, p. 444-445)
         if n==119: c=c.replace('des pauvres. (Job. 29. 16.)\n\n','',1)
         if n==133:
             c=c.replace('(suite.)\n\n','',1);i=c.index('PRIÈRES Recommandées');c=c[:i]+c[c.index('### Notes'):]
