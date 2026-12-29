@@ -356,6 +356,12 @@
 	.onglets a.actif .nom {
 		font-weight: 600;
 	}
+	/* ce qu'on atteint au clavier ou par un lien s'arrête au-dessus de la barre d'onglets, au lieu de passer dessous */
+	@media screen and (max-width: 899.98px) {
+		:global(html) {
+			scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom));
+		}
+	}
 	@media (max-width: 359px) {
 		.onglets .nom {
 			font-size: min(0.8125rem, 13px);

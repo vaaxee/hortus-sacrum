@@ -24,6 +24,7 @@
 		maintenant,
 		rendu = rendre,
 		langue,
+		demandee,
 		enluminures,
 		heureVue = $bindable()
 	}: {
@@ -39,6 +40,8 @@
 		rendu?: (texte: string) => string;
 		/** Langue de l'office entier (« la »), pour la lecture à voix haute et la coupure des mots. */
 		langue?: string;
+		/** Heure à ouvrir, quand un lien la demande (« matines ») ; sinon l'heure courante. */
+		demandee?: string;
 		/** Heure → ses œuvres : celle qui l'ouvre, et une par partie (hymne, psaumes…) ; sans elles, le texte seul (dans une pratique). */
 		enluminures?: Record<string, Enluminure> | null;
 		/** L'heure affichée, pour la page qui montre son œuvre. */
@@ -47,7 +50,7 @@
 
 	// après un rechargement (mise à jour de l'app), l'heure qu'on lisait
 	const cleGardee = $derived(`heure:${ligne}:${date}`);
-	let choisie = $state(untrack(() => choixGarde(cleGardee)));
+	let choisie = $state(untrack(() => choixGarde(cleGardee) ?? demandee));
 	let jourChoisi = untrack(() => date);
 	// un autre jour (l'app restée ouverte la nuit) : l'heure courante, et non plus celle choisie la veille
 	const instant = $derived.by(() => {

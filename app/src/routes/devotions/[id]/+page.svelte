@@ -25,6 +25,7 @@
 	import { vivant } from '#lib/live.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { etat, recommencer, regleEnClair } from '#lib/pratiques.ts';
+	import { pages } from '#lib/sources.ts';
 	import { basculerFait, marquerFaits } from '#lib/suivi.ts';
 	import { SOURCE_VIDE, type Fait, type Pratique, type Texte } from '#lib/types.ts';
 
@@ -184,7 +185,7 @@
 					{#if nouvelle}<a class="bouton" href="/devotions">Annuler</a>{:else}<button onclick={() => (edition = false)}>Annuler</button
 						>{/if}
 				</div>
-				{#if nouvelle}<p class="petit">Cette pratique sera marquée « Ajout personnel ».</p>{/if}
+				{#if nouvelle}<p class="petit">Cette pratique sera marquée «&nbsp;Ajout personnel&nbsp;».</p>{/if}
 			{/if}
 		{:else if !pratique.v}
 			<p>Cette pratique est introuvable.</p>
@@ -282,7 +283,7 @@
 			{#if p.indulgence}<p class="marge"><span class="cartouche ind">Ind.</span> {p.indulgence}</p>{/if}
 			{#if p.source.ouvrage || p.source.edition}
 				<p class="marge imprime">
-					{[p.source.ouvrage, p.source.edition, p.source.page && `p. ${p.source.page}`].filter(Boolean).join(', ')}
+					{[p.source.ouvrage, p.source.edition, p.source.page && pages(p.source.page)].filter(Boolean).join(', ')}
 				</p>
 			{/if}
 

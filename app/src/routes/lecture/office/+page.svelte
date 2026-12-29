@@ -168,9 +168,7 @@
 			{#if romain && heuresRomain.length}
 				<div class="bascule-fr">
 					<p class="petit"><em lang="la">{romain.office}</em> · latin{francais ? ', psaumes en regard' : ''}</p>
-					<button class="bouton" aria-pressed={francais} onclick={basculerFrancais}
-						>{francais ? 'Latin seul' : 'Psaumes en français'}</button
-					>
+					<button class="bouton" onclick={basculerFrancais}>{francais ? 'Latin seul' : 'Psaumes en français'}</button>
 				</div>
 				<Office
 					corps={romain.corps}
@@ -180,6 +178,7 @@
 					{coches}
 					rendu={renduRomain}
 					langue="la"
+					demandee={page.url.searchParams.get('heure') ?? undefined}
 					{enluminures}
 					bind:heureVue
 				/>

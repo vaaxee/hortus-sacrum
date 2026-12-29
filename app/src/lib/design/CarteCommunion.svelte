@@ -238,7 +238,7 @@
 					<button class="brut vers" onclick={() => versLaFin(f.fin)}>
 						{f.motif.libelle}{#if f.deQui}<span class="de-qui">{f.deQui}</span>{/if}
 					</button>
-					<em>« {f.motif.phrase} »</em>
+					<em>«&nbsp;{f.motif.phrase}&nbsp;»</em>
 				</li>
 			{/each}
 		</ul>
@@ -265,7 +265,7 @@
 		<button type="submit" disabled={!nouvelle.trim()}>Ajouter</button>
 	</form>
 	{#if donnees}
-		<p class="exergue">« … {donnees.intentions.phrase}… »</p>
+		<p class="exergue">«&nbsp;… {donnees.intentions.phrase}…&nbsp;»</p>
 		<p class="source imprime">Petit bréviaire du Sacré-Cœur, exercice pour la sainte messe.</p>
 	{/if}
 {/snippet}

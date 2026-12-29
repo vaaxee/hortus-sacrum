@@ -90,12 +90,42 @@ test('proposition laissée sans réponse : elle ne revient pas', async ({ page }
 	await page.goto('/');
 	// première ouverture : la base se remplit avant que la proposition paraisse
 	await expect(page.getByText(proposition)).toBeVisible({ timeout: 60_000 });
-	// `AvisRappels.svelte` affiche la proposition puis l'écrit dans `meta` : recharger dès l'affichage devançait
-	// l'écriture sous charge. Le test attend donc qu'elle soit notée (lue dans une autre transaction, donc validée).
+	// `AvisRappels.svelte` la note dans `meta` après une seconde à l'écran : on attend qu'elle le soit (lue dans une autre
+	// transaction, donc validée) avant de recharger.
 	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
 	await page.reload();
 	await liste(page);
 	await expect(page.getByText(proposition)).toHaveCount(0);
+});
+
+test('proposition couverte par l’écran d’accueil : elle n’est pas notée comme vue', async ({ page }) => {
+	test.setTimeout(120_000);
+	await simuler(page, 'default');
+	await page.goto('/');
+	await expect(page.getByText(proposition)).toBeVisible({ timeout: 60_000 });
+	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
+	// même appareil, comme avant la première proposition, mais l'écran d'accueil est là
+	await page.addInitScript(() => sessionStorage.removeItem('accueil-vu'));
+	await page.evaluate(
+		() =>
+			new Promise<void>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onerror = () => non(o.error);
+				o.onsuccess = () => {
+					const t = o.result.transaction('meta', 'readwrite');
+					t.objectStore('meta').delete('rappels-propose');
+					t.oncomplete = () => (o.result.close(), ok());
+				};
+			})
+	);
+	await page.reload();
+	const entrer = page.getByRole('button', { name: /Entrer au jardin/ });
+	await expect(entrer).toBeVisible({ timeout: 30_000 });
+	await expect(page.getByText(proposition)).toBeAttached({ timeout: 30_000 });
+	await page.waitForTimeout(2500);
+	expect(await notee(page)).toBe(false);
+	await entrer.click();
+	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
 });
 
 test('permission retirée : un avis sur Aujourd’hui, jamais pendant une prière, et qu’on écarte', async ({ page }) => {

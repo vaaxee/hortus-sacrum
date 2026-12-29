@@ -11,6 +11,7 @@ import { contenu, creer, db, enregistrer, mettreALaCorbeille, nouvelId } from '.
 import { decouper } from './importer.ts';
 import { clesDuJour, entreesDuJour, type Choix, type EntreeRecueil, type Recueil as RecueilLu } from './meditations.ts';
 import type { Jour } from './calendrier.ts';
+import { pages } from './sources.ts';
 import type { Meditation, Recueil as RecueilPerso, Source } from './types.ts';
 
 /** Recueils livrés, dans l'ordre de la bibliothèque. */
@@ -31,7 +32,7 @@ export const estLivre = (id: string) => RECUEILS_LIVRES.some(([r]) => r === id);
 export type Affectation = RecueilPerso['affectation'];
 export const GENRES: { genre: Affectation['genre']; nom: string; aide: string }[] = [
 	{ genre: 'mois', nom: 'Un mois', aide: 'numéro du mois (1 à 12) : une entrée par jour, dans l’ordre, en tête de la méditation' },
-	{ genre: 'temps', nom: 'Un temps liturgique', aide: 'ex. « Temps de l’Avent » ; chaque entrée porte sa clé de jour' },
+	{ genre: 'temps', nom: 'Un temps liturgique', aide: 'ex. «\u00a0Temps de l’Avent\u00a0» ; chaque entrée porte sa clé de jour' },
 	{ genre: 'fete', nom: 'Une fête', aide: 'nom de la fête ; chaque entrée porte sa clé de jour (D:MM-JJ, F:…)' },
 	{ genre: 'neuvaine', nom: 'Une neuvaine', aide: 'nom de la neuvaine ; chaque entrée porte sa clé de jour' },
 	{
@@ -66,7 +67,7 @@ export function versRecueil(r: RecueilPerso, meditations: Meditation[]): Recueil
 		titre: r.titre,
 		auteur: r.auteur,
 		editions: {},
-		provenance: [s.edition, s.page && `p. ${s.page}`, s.url].filter(Boolean).join(', ') || 'ajout personnel',
+		provenance: [s.edition, s.page && pages(s.page), s.url].filter(Boolean).join(', ') || 'ajout personnel',
 		entrees
 	};
 }

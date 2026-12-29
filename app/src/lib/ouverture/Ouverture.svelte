@@ -308,7 +308,8 @@
 						{#if iphone}
 							<p class="epreuve iphone">
 								Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil : Safari et l’app installée ne partagent pas vos réponses. Dans
-								Safari, touchez le bouton Partager, puis « Sur l’écran d’accueil », et ouvrez Hortus Sacrum depuis l’écran d’accueil.
+								Safari, touchez le bouton Partager, puis «&nbsp;Sur l’écran d’accueil&nbsp;», et ouvrez Hortus Sacrum depuis l’écran
+								d’accueil.
 							</p>
 						{/if}
 						<p class="aide">Vos réponses restent sur cet appareil. Si vous créez un compte, elles y sont gardées aussi.</p>
@@ -435,8 +436,8 @@
 						{/if}
 						{#if rienDit}
 							<p class="aide">
-								Vous n’avez rien renseigné : votre journée est celle de tous. Tout se règle quand vous voudrez, dans le Profil, à « Vos
-								réponses ».
+								Vous n’avez rien renseigné : votre journée est celle de tous. Tout se règle quand vous voudrez, dans le Profil, à «&nbsp;Vos
+								réponses&nbsp;».
 							</p>
 						{:else}
 							<ul class="recap">
@@ -464,8 +465,8 @@
 								{/if}
 							</ul>
 							<p class="aide">
-								Ce qui ne tombe pas aujourd’hui (le 27 du mois, le mercredi) paraîtra à son jour. Tout se modifie dans le Profil, à « Vos
-								réponses ».
+								Ce qui ne tombe pas aujourd’hui (le 27 du mois, le mercredi) paraîtra à son jour. Tout se modifie dans le Profil, à
+								«&nbsp;Vos réponses&nbsp;».
 							</p>
 						{/if}
 						<div class="actions">
@@ -486,7 +487,7 @@
 						</div>
 					{:else}
 						<h1 tabindex="-1">Votre jardin est prêt</h1>
-						<p class="chapo">Vos réponses sont gardées. Vous les retrouverez dans le Profil, à « Vos réponses ».</p>
+						<p class="chapo">Vos réponses sont gardées. Vous les retrouverez dans le Profil, à «&nbsp;Vos réponses&nbsp;».</p>
 						<div class="actions colonne">
 							<button class="principal" onclick={finir}>Entrer au jardin</button>
 							<button class="discret" onclick={reculer}>Retour</button>

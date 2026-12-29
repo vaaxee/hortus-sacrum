@@ -11,6 +11,7 @@
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 	import NoteDuReport from '#lib/NoteDuReport.svelte';
+	import { breviaireDuJour, leconsDeMatines, type LeconsDeMatines } from '#lib/office/breviaire.ts';
 	import OraisonEnLatin from '#lib/OraisonEnLatin.svelte';
 	import { priereDuSaintVivante } from '#lib/priere-du-saint.svelte.ts';
 	import SourcesPriereDuSaint from '#lib/SourcesPriereDuSaint.svelte';
@@ -39,6 +40,13 @@
 	const lecons = $derived<EntreeRecueil | undefined>(
 		breviaire && fichier ? breviaire.entrees.find((e) => e.cle === `O:${fichier}`) : undefined
 	);
+	// un jour sans leçons du IIe nocturne traduites (férie, dimanche, saint simple) : celles que Matines donne, en latin
+	let matines = $state<LeconsDeMatines | null>(null);
+	$effect(() => {
+		const d = date;
+		matines = null;
+		if (charge && !lecons) breviaireDuJour(d).then((b) => d === date && (matines = b && leconsDeMatines(b)));
+	});
 	// à la fin des lectures : la prière de sainte Gertrude propre à la catégorie du saint, avec son nom (SPEC § 11), où
 	// l'oraison de sa messe est fondue (demande du 26 déc.)
 	const priere = priereDuSaintVivante(
@@ -74,7 +82,7 @@
 					<p class="pc rub centre">Leçons du IIe nocturne</p>
 					{#if (lecons as EntreeRecueil & { latin?: string }).latin}
 						<div class="bascule">
-							<button class="bouton" aria-pressed={latin} onclick={() => (latin = !latin)}>{latin ? 'Français' : 'Latin'}</button>
+							<button class="bouton" onclick={() => (latin = !latin)}>{latin ? 'Français' : 'Latin'}</button>
 						</div>
 					{/if}
 					<div class="lecture" lang={latin ? 'la' : 'fr'}>
@@ -91,7 +99,16 @@
 			</div>
 			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
 		{:else if charge}
-			<p class="centre">Pas de leçons propres pour l’office de ce jour (férie ou dimanche : voir la méditation du jour).</p>
+			<div class="centre sans-lecons">
+				<p>Les leçons de ce jour n’ont pas ici de traduction française.</p>
+				{#if matines}
+					<p>
+						{matines.nombre > 1 ? `Ses ${matines.nombre} leçons se lisent` : 'Sa leçon se lit'} à Matines, en latin{#if matines.premiere}&nbsp;;
+							la première&nbsp;: <span lang="la">{matines.premiere}</span>{/if}.
+						<a href="/lecture/office{laDate.suffixe}{laDate.suffixe ? '&' : '?'}breviaire=romain&heure=matines">Ouvrir Matines</a>
+					</p>
+				{/if}
+			</div>
 		{/if}
 		<LectureGueranger {date} {jour} titre="Dom Guéranger, L’Année liturgique" />
 

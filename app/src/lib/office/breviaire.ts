@@ -46,6 +46,22 @@ export function jourDuBreviaire(c: CommunsBreviaire, j: FichierJour): JourBrevia
 	return { date: j.date, office: j.office, corps };
 }
 
+export interface LeconsDeMatines {
+	nombre: number;
+	/** Le livre et le passage de la première, tels que le bréviaire les annonce (« De Isaía Prophéta, Isa 42:1-4 »). */
+	premiere: string;
+}
+/** Les leçons de Matines d'un jour : leur nombre, et l'annonce de la première. */
+export function leconsDeMatines(j: JourBreviaire): LeconsDeMatines | null {
+	const matines = j.corps.slice(0, j.corps.indexOf('\n## '));
+	const lecons = matines.split(/^### /m).filter((s) => /^Lectio \d+/.test(s));
+	if (!lecons.length) return null;
+	const [, annonce = '', suite = ''] = lecons[0].split('\n').filter((l) => l.trim());
+	const passage = /^\[r\](.+)\[\/r\]$/;
+	const premiere = passage.test(suite) ? `${annonce}, ${passage.exec(suite)![1]}` : (passage.exec(annonce)?.[1] ?? '');
+	return { nombre: lecons.length, premiere };
+}
+
 /**
  * L'oraison du jour, telle que Laudes la donne (paragraphe « ### Oratio », après « Orémus. »), conclusion comprise ; sans
  * les versets « Dómine, exáudi » ni les commémoraisons. Un jour de fête d'un saint, c'est la collecte de sa messe : les

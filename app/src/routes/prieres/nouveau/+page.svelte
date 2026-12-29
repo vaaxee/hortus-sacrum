@@ -98,7 +98,7 @@
 			<button class="principal" onclick={enregistrer}>Enregistrer</button>
 			<a class="bouton" href="/prieres">Annuler</a>
 		</div>
-		<p class="petit">Cette prière sera marquée « Ajout personnel ».</p>
+		<p class="petit">Cette prière sera marquée «&nbsp;Ajout personnel&nbsp;».</p>
 	{/if}
 </main>
 

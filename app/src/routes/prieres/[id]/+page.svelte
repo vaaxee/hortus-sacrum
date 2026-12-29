@@ -23,21 +23,19 @@
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { chargerClassements } from '#lib/programme/dimensions.ts';
 	import { vivant } from '#lib/live.ts';
-	import { langueDuLatin, rendre, type Renvoi } from '#lib/markup.ts';
+	import { langueDuLatin, lierSignes, rendre, type Renvoi } from '#lib/markup.ts';
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
-	import { etiquetteSource } from '#lib/sources.ts';
+	import { etiquetteSource, pages } from '#lib/sources.ts';
 	import type { ClassementTexte } from '#lib/programme/types.ts';
 	import type { Texte, Version } from '#lib/types.ts';
 	import { jourDu } from '#lib/calendrier.ts';
 	import {
 		chargerIndulgences,
-		enClair,
+		annonceDuJour,
 		mentionDuTexte,
 		latinEnPremier,
 		noteDeTraduction,
-		valeurDuJour,
-		valeursDuJour,
 		type Indulgences
 	} from '#lib/indulgences.ts';
 
@@ -140,10 +138,10 @@
 	{#if u.length > 200}
 		<details class="usage">
 			<summary class="pc rub">usage et notes</summary>
-			<p><em>{u}</em></p>
+			<p><em>{lierSignes(u)}</em></p>
 		</details>
 	{:else}
-		<p class="usage"><span class="pc rub">usage :</span> <em>{u}</em></p>
+		<p class="usage"><span class="pc rub">usage :</span> <em>{lierSignes(u)}</em></p>
 	{/if}
 {/snippet}
 
@@ -189,16 +187,13 @@
 					</p>
 				{/if}
 				{#if fiche}
+					{@const annonce = annonceDuJour(fiche, aujourdhui, tempora)}
 					<aside class="indulgence-jour">
 						{#if fiche.intention}<p><span class="pc rub">intention :</span> <em>{fiche.intention}</em></p>{/if}
 						<p>
 							<span class="pc rub">aujourd’hui :</span>
-							{enClair(valeurDuJour(fiche, aujourdhui, tempora))}
-							<span class="detail"
-								>({valeursDuJour(fiche, aujourdhui, tempora)
-									.map((p) => p.texte)
-									.join(' + ')})</span
-							>
+							{annonce.valeur}
+							{#if annonce.detail}<span class="detail">({annonce.detail})</span>{/if}
 						</p>
 						{#if fiche.partielles.some((p) => p.quand)}
 							<p class="detail">
@@ -208,12 +203,12 @@
 									.join(' ; ')}.
 							</p>
 						{/if}
-						{#if fiche.note}<p class="detail">{fiche.note}</p>{/if}
-						{#if noteDeTraduction(fiche)}<p class="detail">{noteDeTraduction(fiche)}</p>{/if}
-						<p class="detail source">{fiche.ref}</p>
+						{#if fiche.note}<p class="detail">{lierSignes(fiche.note)}</p>{/if}
+						{#if noteDeTraduction(fiche)}<p class="detail">{lierSignes(noteDeTraduction(fiche) ?? '')}</p>{/if}
+						<p class="detail source">{lierSignes(fiche.ref)}</p>
 					</aside>
 				{:else if sansCompte}
-					<aside class="indulgence-jour"><p class="detail">{sansCompte}</p></aside>
+					<aside class="indulgence-jour"><p class="detail">{lierSignes(sansCompte)}</p></aside>
 				{/if}
 				<Ornement nom="fleuron" />
 			</div>
@@ -226,7 +221,6 @@
 						<div class="bascule">
 							<button
 								class="bouton"
-								aria-pressed={latin}
 								onclick={() => {
 									latinChoisi = true;
 									latin = !latin;
@@ -259,13 +253,15 @@
 					{#if marge}
 						<details open>
 							<summary><span class="cartouche ind">Ind.</span></summary>
-							<p>{marge}</p>
+							<p>{lierSignes(marge)}</p>
 						</details>
 					{/if}
 					<details open>
 						<summary><span class="pc">Source</span></summary>
 						<p class="imprime">
-							{t.source.ouvrage}{#if t.source.edition}<br /><em>{t.source.edition}</em>{/if}{#if t.source.page}, p. {t.source.page}{/if}
+							{lierSignes(t.source.ouvrage)}{#if t.source.edition}<br /><em>{lierSignes(t.source.edition)}</em>{/if}{#if t.source.page}, {lierSignes(
+									pages(t.source.page)
+								)}{/if}
 						</p>
 					</details>
 				</aside>
