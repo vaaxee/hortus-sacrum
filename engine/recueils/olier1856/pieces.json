@@ -446,5 +446,217 @@
    "page": "col. 281-282 (vue 149)"
   },
   "fichier": "jesus-vivant-en-marie.md"
+ },
+ {
+  "id": "olier1856:priere-du-matin",
+  "titre": "Actes pour la prière du matin",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Prière du matin, avec Pater, Ave, Credo et Confiteor.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Actes pour la prière du matin »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 169-171 (vues 91-92)"
+  },
+  "fichier": "priere-du-matin.md"
+ },
+ {
+  "id": "olier1856:priere-du-matin-trinite",
+  "titre": "Exercice du matin à la très-sainte Trinité",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Prière du matin, adressée tour à tour au Père, au Fils et au Saint-Esprit.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Autre exercice pour la prière du matin, en l’honneur de la très-sainte Trinité »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 171-173 (vues 92-93)"
+  },
+  "note_interne": "Col. 172 : « vivre en pénitents à mourir en criminels », sans virgule dans l'imprimé, gardé.",
+  "fichier": "priere-du-matin-trinite.md"
+ },
+ {
+  "id": "olier1856:priere-du-matin-trinite-2",
+  "titre": "Autre exercice du matin à la très-sainte Trinité",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Prière du matin, plus courte.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Autre exercice pour la prière du matin »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 173 (vue 93)"
+  },
+  "fichier": "priere-du-matin-trinite-2.md"
+ },
+ {
+  "id": "olier1856:exercice-du-matin-porter-sa-croix",
+  "titre": "Exercice du matin : se renoncer, porter sa croix, suivre Jésus-Christ",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Prière du matin en trois points, à l’honneur des trois personnes de la très-sainte Trinité.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Exercice du matin »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 176-177 (vues 94-95)"
+  },
+  "note_interne": "Col. 177 : point final absent après « pour le glorifier », rétabli.",
+  "fichier": "exercice-du-matin-porter-sa-croix.md"
+ },
+ {
+  "id": "olier1856:offrande-du-matin",
+  "titre": "Offrande du matin : « Je m’offre à vous, Père éternel »",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Offrande de la journée.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Autre exercice du matin »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 178 (vue 95)"
+  },
+  "fichier": "offrande-du-matin.md"
+ },
+ {
+  "id": "olier1856:sentiments-de-jesus-hostie",
+  "titre": "Quatre sentiments intérieurs de Notre-Seigneur hostie",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "À la messe, pour s’offrir avec Notre-Seigneur : la souveraineté, la justice, la toute-puissance et l’amour de Dieu.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Quelques sentiments intérieurs de Notre-Seigneur hostie, s’offrant à Dieu son Père, pour honorer les droits qu’il a sur lui »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 181-183 (vues 97-98)"
+  },
+  "fichier": "sentiments-de-jesus-hostie.md"
+ },
+ {
+  "id": "olier1856:saint-office",
+  "titre": "Actes pour le saint office",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Avant l’office divin.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Actes pour le saint-office »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 185-186 (vue 99)"
+  },
+  "fichier": "saint-office.md"
+ },
+ {
+  "id": "olier1856:avant-la-communion",
+  "titre": "Actes avant la sainte communion",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Avant la communion.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Actes pour la communion. Avant la sainte communion »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 191-194 (vues 104-105)"
+  },
+  "fichier": "avant-la-communion.md"
+ },
+ {
+  "id": "olier1856:pendant-et-apres-la-communion",
+  "titre": "Actes pendant la sainte communion et après",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Pendant la communion et à l’action de grâces.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Pendant la sainte communion et après »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 194-198 (vues 105-107)"
+  },
+  "note_interne": "Col. 196 : signe final perdu après « en vous-même », point rétabli.",
+  "fichier": "pendant-et-apres-la-communion.md"
+ },
+ {
+  "id": "olier1856:chapelet-grandeurs-de-la-sainte-vierge",
+  "titre": "Le chapelet sur les grandeurs de la très-sainte Vierge",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Chapelet de six dizaines : ce qu’il faut honorer à chaque grain.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Occupation sur les grandeurs de la très-sainte Vierge en récitant le chapelet »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 219-222 (vues 118-119)"
+  },
+  "fichier": "chapelet-grandeurs-de-la-sainte-vierge.md"
+ },
+ {
+  "id": "olier1856:chapelet-autre-maniere",
+  "titre": "Autre manière de réciter le chapelet de la sainte Vierge",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Chapelet de six dizaines, en union avec l’ange Gabriel.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Autre manière de réciter le chapelet de la sainte Vierge »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 222-223 (vues 119-120)"
+  },
+  "fichier": "chapelet-autre-maniere.md"
+ },
+ {
+  "id": "olier1856:priere-du-soir",
+  "titre": "Exercice pour la prière du soir",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Prière du soir, avec l’examen de conscience. Les prières connues sont citées par leurs premiers mots.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Exercice pour la prière du soir »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 223-226 (vues 120-121)"
+  },
+  "fichier": "priere-du-soir.md"
+ },
+ {
+  "id": "olier1856:autre-priere-du-soir",
+  "titre": "Autre exercice pour la prière du soir",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Prière du soir, plus courte, avec l’examen.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Autre exercice pour la prière du soir »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire numérisé par Google, sur archive.org (domaine public)",
+   "url": "https://archive.org/details/uvrescompltesru00oliegoog",
+   "page": "col. 226 (vue 121)"
+  },
+  "note_interne": "Col. 226 : point final absent après « fautes présentes », rétabli.",
+  "fichier": "autre-priere-du-soir.md"
  }
 ]

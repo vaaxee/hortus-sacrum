@@ -19,7 +19,7 @@ col. 253-255  Exercice pour le coucher, jusqu'à « Il faut donc en nous couchan
 col. 255-256  Exercice plus court pour le coucher (même matière) ;
 col. 256-258  Diverses rencontres de pénitence ;
 col. 279-281  De la vie de Jésus en Marie, avant l'exercice.
-Non examiné : la première partie de La Journée chrétienne (col. 167-226).
+Première partie (col. 167-226), reprise ensuite : voir la fin de ce fichier.
 
 Titres : ceux du livre ; complétés quand le livre dit seulement « Autre exercice pour le réveil » ou « Autres actes ».
 
@@ -46,3 +46,13 @@ col. 273  parenthèse absente à la fin de la note 242.
 Masculin : rien à changer. « une petite misérable et malheureuse pécheresse » (col. 267) se rapporte à « cette
 créature » ; « l'âme votre épouse » (col. 233) à l'âme.
 Doublons : aucun (comparaison par suites de sept mots avec sources.json et les recueils ; seuls des versets communs).
+
+PREMIÈRE PARTIE (col. 167-226), 13 pièces ; vues lues sur l'image, brouillon Tesseract corrigé mot à mot.
+Écarté (instructions) : avertissement et explications, col. 173-176 et 177-178 ; Du pardon, col. 178-180 ; intentions de
+la messe pour chaque jour, col. 183-185 ; dispositions pour la confession, col. 186-191 ; examen avant le dîner,
+col. 198-203 ; dispositions et visite au saint Sacrement, col. 203-214.
+MANQUE DANS CE SCAN : col. 215-218 (la vue 117 porte les col. 213-214, la vue 118 les col. 219-220 ; d'autres feuillets sont
+photographiés deux fois). Le chapelet sur Notre-Seigneur, qui commence dans ces colonnes, n'est donc pas repris.
+Signes tombés, rétablis : point final après « pour le glorifier » (col. 177), « en vous-même » (col. 196), « fautes
+présentes » (col. 226). Gardé tel qu'imprimé : « vivre en pénitents à mourir en criminels » (col. 172), « le Saint Esprit »
+sans trait d'union (col. 221), « Psal. xix, 5 » pour le psaume cxix (note 213).
