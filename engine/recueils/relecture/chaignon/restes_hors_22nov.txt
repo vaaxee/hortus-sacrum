@@ -1,3 +1,5 @@
+# RÉGLÉ le 29 déc. : cas revus sur l’image (decisions_29dec.txt) ou méditations recomposées (recomposition/). Gardé pour mémoire.
+#
 # Chaignon, 22 nov. (suite) : cas vus pendant la relecture des méditations hors parcours de l'Avent et du temps de Noël
 # (T:Adv1-0 à T:Adv4-0, L:3 à L:14, D:11-30, D:12-03, D:12-08 ×2, D:12-21, D:12-26, D:12-27, D:01-01, D:01-06, D:01-25,
 # D:01-29, D:02-02), laissés tels quels faute de pouvoir trancher sur l'image. Page = page du PDF d'archive.org, tome 2.

@@ -205,6 +205,20 @@ mot dans la Vulgate livrée : `engine/recueils/relecture/fillion/aligner.py` (ch
 déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer le script. Mesure et liste :
 `docs/audits/PSAUMES_EN_REGARD_2026-12-29.md`.
 
+## Impression : les encres du jour, le nom à l'aise sous l'arc (29 déc., branche `claude/impression-grandes-fetes`)
+
+Les jetons de nuit (`tokens.css`, `habits.css`, `couronnes.css`, `grecque.css`) ne valent plus que pour l'écran (`@media screen`), comme
+la direction française l'écrivait déjà : **le papier prend toujours le jour**, dans les trois directions. Toute nouvelle règle de nuit
+s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
+l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
+
+## Martyrologe latin de 1954 (29 déc., branche `claude/martyrologe-latin-1954`)
+
+`martyrology()` (`engine/hebdo/do.py`) suit les conditions « (rubrica …) » de Divinum Officium : 169 éloges latins rendus à l'état de
+1954, 5 latins de 1955 ou 1960 retirés, 3 jours où le français se répétait. Années 2025-2031 régénérées ; test
+`engine/tests/test_martyrologe_1954.py`. À décider : quatre éloges français que 1954 ne lit pas, et ceux qui manquent au français
+(`docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
+
 ## Guéranger chez Oudin, et « Cour » pour « Cœur » (29 déc., branche `claude/provenance-gueranger-oudin`)
 
 L'exemplaire d'archive.org est de **H. Oudin (Paris et Poitiers)**, non de Mame : année et édition de chaque tome lues sur la page de titre
@@ -503,6 +517,18 @@ s'affiche (source, usage, indulgence, « Pourquoi », provenance) ne renvoie à 
 projet : « Livret Le Jardin de l’âme, p. … », « choix de l’app », « programme de l’app », « composée pour l’app ». Un texte sans
 livre ancien le dit. « Votre choix » ne se dit que de ce que chacun règle (prière ajoutée, jours changés, examen particulier).
 Les décisions restent dans les docs et dans la `source` des entrées de `programme.json` (non affichée). Test : `mentions.test.ts`.
+
+## Chaignon : année liturgique recomposée (29 déc., branche `claude/relecture-chaignon-fin`)
+
+- **Texte** : méditations I à CXXXIII recomposées page à page sur les images (quatre lectures, écarts tranchés à l'œil, notes tapées
+  d'après l'image, second regard). Audit : `docs/audits/RELECTURE_CHAIGNON_2026-12-29.md` ; outils et décisions :
+  `engine/recueils/relecture/chaignon/recomposition/`.
+- **Rangs** : aucune entrée retirée ni déplacée ; onze méditations retrouvées sont ajoutées à la fin (`L:119` à `L:129`).
+- **Parcours ordinaire** (branches `claude/chaignon-parcours-ordinaire` et `-2`) : même méthode, par tiers. Fait : S:1 à S:61 (tome I) et S:91,
+  plus dix pièces retrouvées, ajoutées à la fin sans jour (`L:131` à `L:140`), dont la méthode de la retraite du mois. **Reste** : S:62 à
+  S:90 et S:92 à S:96 (tome II), encore avec des lignes perdues et des notes mêlées au texte.
+- Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
+  essai sur 2026-2030 dans `meditations.test.ts`).
 
 ## Reste à faire
 

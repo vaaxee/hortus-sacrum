@@ -284,9 +284,15 @@ def missa(lang: str, path: str, sec: str, _depth: int = 0) -> list[str] | None:
 
 
 def martyrology(md: str, lang: str = "Francais") -> list[tuple[str, str]]:
-    p = BASE / "horas" / lang / "Martyrologium" / f"{md}.txt"
-    head, secs = parse(p)
-    return [(k, " ".join(l.strip() for l in b if l.strip())) for k, c, b in secs if k != "Titulus"]
+    """Éloges du jour, un par clé, dans l'état que lit la version 1954.
+
+    Le fichier donne d'abord le texte commun, puis ses états « [Clé] (rubrica 1888 aut rubrica 1906) » : une section dont
+    la condition est fausse est sautée, une section vraie remplace la précédente (SetupString.pl, setupstring_parse_file ;
+    même règle que office/lire.py). Une clé qui n'a que des états d'autres versions n'est pas rendue.
+    """
+    _, secs = parse(BASE / "horas" / lang / "Martyrologium" / f"{md}.txt")
+    return list({k: " ".join(l.strip() for l in b if l.strip())
+                 for k, c, b in secs if k != "Titulus" and (not c or cond_true(c))}.items())
 
 
 def martyrology_title(md: str, lang: str = "Francais") -> str | None:
