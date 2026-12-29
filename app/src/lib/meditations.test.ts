@@ -174,14 +174,15 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 		expect(de(jour('2027-08-15'))).toEqual(['CXXII', 'C']);
 	});
 	it('les entrées sans jour imprimé (L:) ne sortent jamais ; toute autre clé sort', () => {
-		const sorties = new Set(jours.flatMap(de));
+		// Par clé : le numéro imprimé se répète d'une partie du livre à l'autre.
+		const sorties = new Set(jours.flatMap((j) => propresChaignon(ch, j.date, j).map((e) => e.cle)));
 		for (const e of ch.entrees.filter((x) => !x.cle!.startsWith('S:')))
-			expect(sorties.has(e.numero), `${e.cle} ${e.numero}`).toBe(!e.cle!.startsWith('L:'));
+			expect(sorties.has(e.cle), `${e.cle} ${e.numero}`).toBe(!e.cle!.startsWith('L:'));
 	});
 	it('les clés sont uniques parmi L: et S:, et les rangs (corrections de l’utilisateur) inchangés', () => {
 		const libres = ch.entrees.map((e) => e.cle!).filter((c) => /^[LS]:/.test(c));
 		expect(new Set(libres).size).toBe(libres.length);
-		expect(ch.entrees.length).toBe(227);
-		expect([96, 100, 215, 216, 226].map((i) => ch.entrees[i].numero)).toEqual(['I', 'V', 'CXXXIII', 'LVIII', 'XIX']);
+		expect(ch.entrees.length).toBe(231);
+		expect([96, 100, 215, 216, 226, 230].map((i) => ch.entrees[i].numero)).toEqual(['I', 'V', 'CXXXIII', 'LVIII', 'XIX', 'XXXVI']);
 	});
 });

@@ -82,10 +82,46 @@ sentiments », 285 « ces saint désirs », 309, 310, 321 « Ps. 84. 90. », 326
 Les cas laissés incertains le 22 novembre sont tranchés sur l'image (`decisions_29dec.txt`, 51 décisions, avec les fautes vues
 sur la même bande). Un seul reste ouvert : S:80, « toujours colère », imprimé ainsi avec une tache où l'on attendrait « en ».
 
-**Mais ce parcours n'est pas sûr.** En vérifiant S:83 (t. II, p. 143), j'ai trouvé un alinéa entier absent, dont rien dans le texte ne
+**Mais ce parcours n'était pas sûr** (constat du 29 décembre, avant la recomposition ci-dessous). En vérifiant S:83 (t. II, p. 143), j'ai trouvé un alinéa entier absent, dont rien dans le texte ne
 signalait la perte ; il est rétabli. Une recherche mécanique relève encore environ 700 signes ou coupures suspects dans S:1-S:96 : notes au milieu
 des phrases, folios, têtes de la méditation suivante, débuts de ligne perdus (S:83 : « mais a ami de choix »). Ce sont les méditations
 lues les jours ordinaires. Trois entrées n'ont aucun texte : S:41 (Le retour de l'enfant prodigue), S:42 et S:91. Proposition : leur appliquer la même recomposition (t. I en entier et t. II, p. 1-253).
+
+## Parcours ordinaire recomposé : premier tiers (branche `claude/chaignon-parcours-ordinaire`)
+
+Même méthode que l'année liturgique, sur S:1 à S:32 (t. I, p. 1-225) et sur les trois entrées qui étaient vides : S:41, S:42 (t. I,
+p. 312-327) et S:91 (t. II, p. 194-199). Les neuf premières sont celles que le parcours donne en janvier et février 2027.
+
+- **Quatre méditations retrouvées**, collées à la précédente ou absentes, ajoutées à la fin sous une clé libre, donc non proposées :
+  XI (`L:131`, Les exercices de piété), XVII (`L:132`, Le péché mortel, ses effets dans l'âme), XXXV (`L:133`, La tiédeur, ses remèdes),
+  XXXVI (`L:134`, La mort). 227 entrées avant, 231 après ; aucun rang ne bouge.
+- Le `numero` suit l'imprimé (S:11 porte la XII<sup>e</sup>) ; `page` est rempli.
+- Outils : `ecrireS.py` porte les lots dans le recueil, `post.py` applique les retouches, `numeros.py` compare les points numérotés vus
+  sur l'image à ceux du texte ; décisions dans `recomposition/parcours/`.
+
+Second regard, par deux lecteurs qui n'avaient pas mes conclusions ; tout le texte lu et comparé par script à trois ou quatre lectures
+de machine. Fautes trouvées sur les pages d'échantillon comparées mot à mot, toutes corrigées :
+
+| Méditations | Pages d'échantillon | Mots | Chiffres | Ponctuation, accents | Alinéas |
+|---|---|---|---|---|---|
+| I-XVI, XXXV, XXXVI | 14 | 4 | 1 | 4 | 0 |
+| XVII-XXXIV, XLVII, XLVIII, t. II XLIV | 18 | 4 | 0 | 12 | 3 |
+| **Total** | **32** (sur 263, soit 12 %) | **8** | **1** | **16** | **3** |
+
+Hors échantillon, les mêmes lecteurs ont fait corriger une centaine d'autres points, surtout des mots mangés à la marge intérieure
+(t. I, PDF 205, 274, 275) et des signes perdus près d'un appel de note. Il n'y a **aucun mot illisible** ni restitué.
+
+**Coquilles de l'imprimé** (pages du PDF, t. I). Corrigées : 74 « saint Anselme Le Père » (point tombé), 82 (tiret imprimé deux fois),
+114 « comme a colombe », 124 « la duré de l'éternité », 150 « dammé », 229 (guillemets imprimés à l'envers), 366 « mille ois » (f tombé sous
+la ligne). Gardées : 113 et 162 (guillemet non refermé, ou fermé deux fois), 163 « faitez-lui », 169 « Chrysostôme », 194 « ô mon Dieu ? », 226
+« Marc. 15. 5. », 240 « quem otiosum, invenit », 251 « beatifique », 259 « attritus es », 267 « aux rigueur d'un feu », 364 « ne pùt »,
+365 « Ibo ab patrem » et « audacieux, Je ». T. II : 219 « abandonné. », 220 « il en avait ? ». Références qui paraissent fausses, gardées :
+83 « Is. 6. 4 », 85 « Gal. 2. 50 », 95 « Is. 16. 8 », 99 « Gen. 30. 9 », 108 « Joan. 5. 5 », 144 « Rom. 11. 23 ».
+
+**Points douteux** : 128 « l'aumône,.. », 173 « il l'adore... », 201 « quelques heures, plus tôt », 252 « Sans moi, dit », 267 « qui, au jugement » (point ou
+tache).
+
+**Reste** : S:33 à S:40, S:43 à S:90 et S:92 à S:96, dans l'ancien état décrit plus haut.
 
 ## Clés de jour corrigées (29 déc., branche `claude/chaignon-cles`)
 
