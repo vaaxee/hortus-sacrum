@@ -528,7 +528,7 @@
 			</div>
 
 			{#each fetesDuJour as f (f.id)}
-				<p class="perso"><span class="rub">✠</span> {f.titre}{anniversaire(f)}</p>
+				<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{anniversaire(f)}</p>
 				{#if actionsDeGraces(f.profil, jr?.textes).length}
 					<p class="graces petit">
 						<span class="pc rub">En action de grâces :</span>

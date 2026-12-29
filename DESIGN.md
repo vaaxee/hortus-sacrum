@@ -209,7 +209,8 @@ or en grecque nuit avant la bichromie), et non le bleu lapis.
 - **Rubrique** (`latine-rubrique`, `grecque-cinabre`, et leurs nuits) : ℣, ℟, titres de rubrique, lettrine, intitulés
   de section en lecture, messages d'erreur, jeûne et abstinence.
 - **Vert de la coche** (`vert-coche`) : case cochée, heure d'office dite, barre de progression.
-- **Couleurs liturgiques** (`liturgique-*`) : pastille ronde cerclée d'or et liseré sous le bandeau du haut ; en plus profond, le
+- **Couleurs liturgiques** (`liturgique-*`) : pastille ronde cernée d'encre douce (3:1 au moins, jour et nuit), le nom de
+  la couleur écrit à côté, et liseré sous le bandeau du haut ; en plus profond, le
   fond de l'arche d'Aujourd'hui (violet, vert, rouge, rose, noir, et ivoire pour le blanc : `.arche[data-couleur]`) ; la nuit,
   chacune a sa variante éclaircie dans `tokens.css`. Les livrets imprimés en ont d'autres valeurs (violet `#603078`,
   rouge `#B01E24`…), non reprises dans l'app.
@@ -303,7 +304,8 @@ jamais justifié. Au téléphone, aucun texte ne l'est : une ligne de 35 à 45 s
   de leurs temps. En page large, un mois par ligne : bande des temps, nommée, jours, fêtes par rang, une ligne par dévotion.
   Sous 900 px, un bloc par mois, en semaines de sept cases d'au moins 44 px. Le fond des cases est la couleur du temps (blanc : or
   pâle) ou, au choix, celle du jour ; la couleur ne parle jamais seule (temps nommé, couleur du jour écrite ou dite). Quatre
-  signes au plus : aujourd'hui plein de rubrique, 1re classe cerclée d'or, anneau du jeûne, ✦ des dates personnelles.
+  signes au plus : aujourd'hui plein de rubrique, 1re classe cerclée d'or, anneau du jeûne, ✦ des dates personnelles (le même
+  signe au mois, à la semaine, sur Aujourd'hui et à l'impression).
 - **Rythme** : espacements en base 8 (4 à 112 px) ; listes réglées à lignes de 56 px au moins, séparées d'un cheveu.
 - **Impression** : sans navigation ni grain, encre sur blanc.
 
@@ -331,7 +333,7 @@ des boutons, des cases et des puces, et une ombre très douce au-dessus de la ba
 - **Grecque : aucune courbe de structure.** Ni arche ni niche cintrée : des cadres carrés de fleurs (`border-image`), le linteau court
   en tête des pages, la case en losange. **Tout motif grec est le même vu dans un miroir** : une fleur par maille, bandes parties du
   milieu. Voir `docs/conception/DESSIN_GREC_2026-12-25.md`.
-- **Ronds** : pastille liturgique (11 px, cerclée d'or), compteur n/N des dévotions (cercle d'or), icône du Profil.
+- **Ronds** : pastille liturgique (11 px, cernée d'encre douce), compteur n/N des dévotions (cercle d'or), icône du Profil.
 - **Losange d'or** (6 px) : marque de l'état choisi des bascules et des puces.
 - Ornements : fleuron (fleur de lys entre deux croisettes en latine), rinceau de vigne, grecque (méandre), mosaïque,
   laurier, perles, palmette, coin (quart de rosace), médaillon, chrisme, lis, croix, croix pattée, chérubin du calendrier

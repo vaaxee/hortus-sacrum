@@ -64,7 +64,7 @@
 					</p>
 					{#if jr}<p class="office">{jr.office}</p>{/if}
 					{#if jr?.jeune_abstinence}<p class="jeune">{jr.jeune_abstinence.libelle}</p>{/if}
-					{#each fetes.filter((f) => f.jour === n) as f, i (i)}<p class="perso">✠ {f.titre}</p>{/each}
+					{#each fetes.filter((f) => f.jour === n) as f, i (i)}<p class="perso">✦ {f.titre}</p>{/each}
 					{#each pratiquesDu[cle(n)] ?? [] as p, i (i)}<p class="prat">{p}</p>{/each}
 				</div>
 			{/if}
@@ -146,7 +146,7 @@
 		height: 6pt;
 		border-radius: 50%;
 		background: var(--p);
-		border: 0.4pt solid var(--hs-or);
+		border: 0.4pt solid var(--hs-encre-douce);
 	}
 	.office {
 		font-family: var(--hs-lecture);

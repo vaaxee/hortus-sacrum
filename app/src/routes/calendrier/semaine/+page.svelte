@@ -81,7 +81,7 @@
 				{@const x = new Date(d + 'T12:00:00')}
 				<tr class:auj={d === aujourdhui} class:dimanche={x.getDay() === 0}>
 					<td class="p"
-						>{#if j}<span class="pastille" style="--pastille: {teinte(j)}" title={j.couleur}></span>{/if}</td
+						>{#if j}<span class="pastille" style="--pastille: {teinte(j)}" aria-hidden="true"></span>{/if}</td
 					>
 					<td class="d pc chiffres-alignes">
 						<a href="/?date={d}">{x.toLocaleDateString('fr-FR', { weekday: 'short' })}<br /><span class="n">{x.getDate()}</span></a>
@@ -89,7 +89,7 @@
 					<td class="o">
 						{#if j}
 							<a href="/?date={d}" class="office" class:fete={voir.fetes && classe(j.rang) > 0}>{j.office}</a>
-							<span class="r pc">{rangLisible(j)}</span>
+							<span class="r pc">{rangLisible(j)} · {j.couleur}</span>
 							{#if j.report}<span class="ligne">{noteDuReport(j)}</span>{/if}
 							{#if voir.fetes && j.commemoraisons.length}<span class="ligne">Comm. {j.commemoraisons.join(' ; ')}</span>{/if}
 							{#if voir.jeunes && j.jeune_abstinence}<span class="ligne jeune">{j.jeune_abstinence.libelle}</span>{/if}
@@ -101,7 +101,9 @@
 								{/each}
 							{/if}
 							{#if voir.perso}
-								{#each persoDu(d) as f (f.id)}<span class="ligne perso">✠ {f.titre}</span>{/each}
+								{#each persoDu(d) as f (f.id)}<span class="ligne perso"
+										><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}</span
+									>{/each}
 							{/if}
 						{:else}
 							<span class="petit">Calendrier non généré pour ce jour.</span>
