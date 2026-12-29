@@ -121,7 +121,7 @@ siècle), et la transcription les avait gardées exprès. Le français évident 
 
 ## Deuxième tranche : Méditations de saint Anselme (Denain, 1848), t. I et t. II, I à XVI
 
-**108 passages corrigés dans 31 pièces**, dont 29 coquilles du livre. Source : PDF de bibliotheque-catholique.com
+**109 passages corrigés dans 31 pièces**, dont 29 coquilles du livre. Source : PDF de bibliotheque-catholique.com
 (t. I et II) ; page imprimée = vue − 59 au t. I, vue − 11 au t. II. Défaut propre à ce recueil, que le dictionnaire ne montre pas : la
 phrase coupée en deux alinéas au passage d'une page à l'autre, avec parfois la signature du cahier (« II. ») restée dans le texte.
 « ¶ » marque ci-dessous ces faux alinéas.
@@ -206,6 +206,7 @@ phrase coupée en deux alinéas au passage d'une page à l'autre, avec parfois l
 | `t2-meditation-16-grace-des-larmes` | 94 | l'abandonneravec | l'abandonner avec | du livre |
 | `t2-meditation-16-grace-des-larmes` | 94 | me ver ront | me verront | de lecture |
 | `meditation-20-douceur-de-la-majeste-divine` | 339 | ? Car sans doute ¶ il est toujours | ? Car sans doute il est toujours | de lecture |
+| `meditation-20-douceur-de-la-majeste-divine` | 343 | misérable ment | misérablement | de lecture |
 | `meditation-21-gemissements-absence-de-dieu` | 363 | autre consolation ; ¶ votre absence sera | autre consolation ; votre absence sera | de lecture |
 | `meditation-16-bienfaits-passes` | 286 | On raconte que. ¶ dans son voyage | On raconte que dans son voyage | de lecture |
 | `meditation-16-bienfaits-passes` | 303 | dans ses plaies ; ¶ couvrez-les tour à | dans ses plaies ; couvrez-les tour à | de lecture |
