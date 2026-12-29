@@ -15,6 +15,6 @@ for p in json.loads((ICI / 'pieces.json').read_text(encoding='utf-8')):
 	if i is None:
 		d['pieces'].append(p)
 	else:
-		d['pieces'][i] = p
+		d['pieces'][i] = {**d['pieces'][i], **p}
 	print(p['id'], len(p['corps']))
 SRC.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
