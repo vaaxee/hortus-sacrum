@@ -504,6 +504,15 @@ projet : « Livret Le Jardin de l’âme, p. … », « choix de l’app », « 
 livre ancien le dit. « Votre choix » ne se dit que de ce que chacun règle (prière ajoutée, jours changés, examen particulier).
 Les décisions restent dans les docs et dans la `source` des entrées de `programme.json` (non affichée). Test : `mentions.test.ts`.
 
+## Chaignon : année liturgique recomposée (29 déc., branche `claude/relecture-chaignon-fin`)
+
+- **Texte** : méditations I à CXXXIII recomposées page à page sur les images (quatre lectures, écarts tranchés à l'œil, notes tapées
+  d'après l'image, second regard). Audit : `docs/audits/RELECTURE_CHAIGNON_2026-12-29.md` ; outils et décisions :
+  `engine/recueils/relecture/chaignon/recomposition/`.
+- **Rangs** : aucune entrée retirée ni déplacée ; onze méditations retrouvées sont ajoutées à la fin (`L:119` à `L:129`).
+- **Reste** : le parcours ordinaire (S:1 à S:96) a encore des lignes perdues et des notes mêlées au texte ; la même méthode est à lui
+  appliquer. Clés de jour fautives (22 entrées au dimanche de la Pentecôte) : table proposée dans l'audit, à décider.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
