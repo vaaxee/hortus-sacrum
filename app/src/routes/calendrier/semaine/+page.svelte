@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { classe, iso, jourDu, RANG, teinte, type Jour } from '#lib/calendrier.ts';
+	import { classe, iso, jourDu, noteDuReport, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -89,7 +89,8 @@
 					<td class="o">
 						{#if j}
 							<a href="/?date={d}" class="office" class:fete={voir.fetes && classe(j.rang) > 0}>{j.office}</a>
-							<span class="r pc">{RANG[j.rang] ?? j.rang}</span>
+							<span class="r pc">{rangLisible(j)}</span>
+							{#if j.report}<span class="ligne">{noteDuReport(j)}</span>{/if}
 							{#if voir.fetes && j.commemoraisons.length}<span class="ligne">Comm. {j.commemoraisons.join(' ; ')}</span>{/if}
 							{#if voir.jeunes && j.jeune_abstinence}<span class="ligne jeune">{j.jeune_abstinence.libelle}</span>{/if}
 							{#if voir.devotions}

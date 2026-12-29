@@ -4,7 +4,7 @@
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
-	import { introitVersCorps, iso, RANG, solennite, teinte } from '#lib/calendrier.ts';
+	import { introitVersCorps, iso, rangLisible, solennite, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
 	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
@@ -35,6 +35,7 @@
 		selonDirection,
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
+	import NoteDuReport from '#lib/NoteDuReport.svelte';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
@@ -501,7 +502,8 @@
 			<Arche solennite={degre} couleur={jour.couleur}>
 				{#snippet tympan()}<Illustration {oeuvre} taille="min(100vw, 26rem)" attendre={false} grande pleine />{/snippet}
 				<h1 class:fete>{jour.office}</h1>
-				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{RANG[jour.rang] ?? jour.rang} · {jour.couleur}</p>
+				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
+				<NoteDuReport {jour} />
 				{#if jour.commemoraisons.length}
 					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join(' ; ')}</p>
 				{/if}

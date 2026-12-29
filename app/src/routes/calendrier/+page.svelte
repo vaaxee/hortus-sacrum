@@ -2,7 +2,7 @@
 	import { direction } from '#lib/apparence.ts';
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { classe, MOIS_DEVOTION, moisDu, NOMS_MOIS, observances, RANG, teinte, type Jour } from '#lib/calendrier.ts';
+	import { classe, MOIS_DEVOTION, moisDu, NOMS_MOIS, noteDuReport, observances, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -134,7 +134,8 @@
 							<td class="d pc chiffres-alignes">{Number(j.date.slice(8))} <span>{jourSem(j.date)}</span></td>
 							<td class="o">
 								<a href="/?date={j.date}">{j.office}</a>
-								<span class="r pc">{RANG[j.rang] ?? j.rang}</span>
+								<span class="r pc">{rangLisible(j)}</span>
+								{#if j.report}<span class="note">{noteDuReport(j)}</span>{/if}
 							</td>
 						</tr>
 					{/each}
@@ -351,6 +352,12 @@
 	}
 	.r {
 		display: block;
+		font-size: 0.9375rem;
+		color: var(--hs-encre-douce);
+	}
+	.note {
+		display: block;
+		margin-top: 3px;
 		font-size: 0.9375rem;
 		color: var(--hs-encre-douce);
 	}
