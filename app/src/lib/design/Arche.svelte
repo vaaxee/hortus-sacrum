@@ -1,6 +1,9 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import type { Solennite } from '../calendrier.ts';
+	import { direction } from '../apparence.ts';
+	import { parure } from '../habits.ts';
+	import CadreFete from './CadreFete.svelte';
 	import Ornement from './Ornement.svelte';
 
 	/**
@@ -19,15 +22,18 @@
 		tympan,
 		children
 	}: { solennite?: Solennite; couleur?: string; tympan?: Snippet; children: Snippet } = $props();
+	/** Grande fête : l'arche entre dans le cadre historié de la fête (latine ; en grec, son tapis en prend les motifs). */
+	const enFete = $derived(!!$parure && $direction !== 'grecque' && couleur !== undefined);
 </script>
 
-<div class="arche pyle" data-solennite={solennite} data-couleur={couleur}>
+<div class="arche pyle" class:en-fete={enFete} data-solennite={solennite} data-couleur={couleur}>
+	{#if enFete}<CadreFete bande={() => 16} />{/if}
 	<div class="interieur" class:orne={tympan}>
 		{@render tympan?.()}
 		{@render children()}
 		{#if solennite === 'premiere'}
-			<!-- rameau de laurier sous le nom -->
-			<span class="rameau da-latine" aria-hidden="true"><Ornement nom="laurier" /></span>
+			<!-- rameau de laurier sous le nom ; un jour de fête à habit, son emblème entre deux filets -->
+			<span class="rameau da-latine" class:embleme={$parure} aria-hidden="true"><Ornement nom={$parure ? 'fleuron' : 'laurier'} /></span>
 		{/if}
 	</div>
 	{#if solennite !== 'nue'}
@@ -56,6 +62,23 @@
 		--hs-encre-douce: var(--hs-arche-encre-douce);
 		--hs-rubrique: var(--hs-arche-accent);
 		padding: 0 var(--hs-e5) var(--hs-e6);
+	}
+	/* dans le cadre d'une fête : l'arche et sa bande (16 px) ont ensemble la largeur des cartes qui suivent */
+	.arche.en-fete {
+		width: calc(min(100%, 26rem) - 32px);
+		margin-block: 28px 34px;
+	}
+	/* le nom de la fête se mesure à la largeur que laisse le cadre (habits.css) */
+	.arche.en-fete .interieur {
+		container-type: inline-size;
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.arche.en-fete .coin,
+	.arche.en-fete .cle {
+		display: none;
+	}
+	.arche.en-fete .pattee {
+		bottom: 14px;
 	}
 	/* second filet, fin, à 3 px à l'intérieur : fêtes de 2e et de 1re classe */
 	.arche::before {
@@ -129,6 +152,16 @@
 		color: var(--hs-arche-filet);
 		opacity: 0.85;
 		line-height: 0;
+	}
+	.rameau.embleme {
+		opacity: 1;
+		line-height: normal;
+	}
+	.rameau.embleme :global(.trait-fleuron) {
+		color: var(--hs-arche-filet);
+	}
+	.rameau.embleme :global(.trait-fleuron span) {
+		border-color: var(--hs-arche-filet);
 	}
 	.coin {
 		position: absolute;

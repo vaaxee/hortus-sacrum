@@ -4,6 +4,7 @@
 	 * Réglages techniques (rappels, apparence, sauvegarde, corbeille), affichés en bas du Profil
 	 * (REFONTE § 4.1 : un seul profil). L’ancienne adresse /reglages mène ici.
 	 */
+	import { habitsActifs, reglerHabits } from '#lib/habits.ts';
 	import { basculeHoraire, choisirTheme, choixEnVigueur, direction, reglerBascule, type Direction, type Theme } from '#lib/apparence.ts';
 	import Badge from '#lib/Badge.svelte';
 	import { etatSync } from '#lib/sync.ts';
@@ -275,6 +276,13 @@
 				<button aria-pressed={$direction === v} onclick={() => direction.set(v)}>{nom}</button>
 			{/each}
 		</div>
+		<label class="case"
+			><input type="checkbox" checked={$habitsActifs} onchange={(e) => reglerHabits(e.currentTarget.checked)} /> Habit des grandes fêtes</label
+		>
+		<p class="aide">
+			Dix-huit fêtes de l’année, et leur octave, changent les couleurs et les ornements de l’app. Les prières et votre liste restent les
+			mêmes.
+		</p>
 	</section>
 
 	<hr class="filet" />

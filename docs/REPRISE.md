@@ -532,8 +532,11 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`. Animations : à venir, dans un second temps.
     **Le rang se voit : fait (28 déc., branche `claude/solennite-fioritures`)** : une seule mesure, `solennite(jour)`
     (`calendrier.ts`, propriété calendaire lue dans le rang, la couleur et le temporal), et des ornements gradués dans les deux
-    directions ; Triduum à l'arche nue, blanc ordinaire sans second filet : `docs/conception/SOLENNITE_2026-12-28.md`. L'habit propre
-    des dix-huit grandes fêtes attend l'accord de l'utilisateur sur les maquettes (branche `claude/habits-de-fete`, non fusionnée).
+    directions ; Triduum à l'arche nue, blanc ordinaire sans second filet : `docs/conception/SOLENNITE_2026-12-28.md`.
+    **Habit propre des grandes fêtes : fait (29 déc., branche `claude/habits-de-fete`)** : dix-huit fêtes, chacune son cadre d'arche,
+    son bandeau, sa lettrine, son semis, dans les deux directions, jour et nuit ; gardé pendant les octaves de 1954 quand l'office est
+    celui de l'octave. Table `data/programme/habits.json`, réglage « Habit des grandes fêtes » (allumé d'office), cas d'octave à
+    confirmer : `docs/conception/HABITS_DE_FETE_2026-12-28.md`.
     **Ouverture du jour : faite (25 déc., branche `claude/anim-ouverture`)** : à la première ouverture du jour (`jour-leve` dans
     `localStorage`), l'écran d'accueil se lève en 1,6 s (trait à la couleur liturgique, lumière dans l'arche, puis la fête et
     l'introït) ; un toucher l'achève, « Entrer au jardin » répond dès le début, et les jours de noir n'ont pas de lumière. L'accueil

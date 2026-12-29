@@ -1,0 +1,125 @@
+{
+  "description": "Habit propre des grandes fêtes (docs/conception/HABITS_DE_FETE_2026-12-28.md). Dix-huit fêtes retenues par l'utilisateur le 28 décembre 2026 : douze de 1re classe, six de 2e classe du Seigneur et de la Vierge. « quand » : le jour de la fête, dans le vocabulaire du programme, évalué par vaut(). « octave » : les jours dont l'office est celui de l'octave ; une autre fête qui y tombe l'emporte (l'office n'est plus celui de l'octave), et le jour d'une fête de la table passe avant l'octave d'une autre. Sans « octave », le calendrier de 1954 n'en donne pas à la fête. « dessin » : nom de l'habit dessiné dans l'app (lib/design/habits/dessins.ts).",
+  "habits": [
+    {
+      "id": "immaculee-conception",
+      "nom": "Immaculée Conception",
+      "quand": { "office": "^Immaculée Conception" },
+      "octave": { "office": "^(\\d+e jour dans l’octave|Octave) de l’Immaculée Conception" },
+      "dessin": "immaculee"
+    },
+    {
+      "id": "noel",
+      "nom": "Noël",
+      "quand": { "office": "^Nativité de Notre-Seigneur" },
+      "octave": { "office": "^(Dimanche|\\d+e jour) dans l’octave de Noël" },
+      "dessin": "noel"
+    },
+    {
+      "id": "circoncision",
+      "nom": "Circoncision",
+      "quand": { "office": "^Circoncision" },
+      "dessin": "circoncision"
+    },
+    {
+      "id": "saint-nom-de-jesus",
+      "nom": "Très Saint Nom de Jésus",
+      "quand": { "office": "^Très Saint Nom de Jésus" },
+      "dessin": "nomdejesus"
+    },
+    {
+      "id": "epiphanie",
+      "nom": "Épiphanie",
+      "quand": { "office": "^Épiphanie de Notre-Seigneur" },
+      "octave": { "office": "^(\\d+e jour dans l’octave|Octave) de l’Épiphanie" },
+      "dessin": "epiphanie"
+    },
+    {
+      "id": "purification",
+      "nom": "Purification",
+      "quand": { "office": "^Purification" },
+      "dessin": "purification"
+    },
+    {
+      "id": "saint-joseph",
+      "nom": "Saint Joseph",
+      "quand": { "office": "^S\\. Joseph, Époux" },
+      "dessin": "joseph"
+    },
+    {
+      "id": "paques",
+      "nom": "Pâques",
+      "quand": { "code_tempora": ["Pasc0-0"] },
+      "octave": { "code_tempora": ["Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"] },
+      "dessin": "paques"
+    },
+    {
+      "id": "ascension",
+      "nom": "Ascension",
+      "quand": { "code_tempora": ["Pasc5-4"] },
+      "octave": { "office": "^(Dans l’octave|Dimanche dans l’octave|Octave) de l’Ascension" },
+      "dessin": "ascension"
+    },
+    {
+      "id": "pentecote",
+      "nom": "Pentecôte",
+      "quand": { "code_tempora": ["Pasc7-0"] },
+      "octave": { "code_tempora": ["Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"] },
+      "dessin": "pentecote"
+    },
+    {
+      "id": "fete-dieu",
+      "nom": "Fête-Dieu",
+      "quand": { "code_tempora": ["Pent01-4"] },
+      "octave": { "office": "^((Dans l’octave|Octave) du Saint-Sacrement|2e dimanche après la Pentecôte)" },
+      "dessin": "fetedieu"
+    },
+    {
+      "id": "sacre-coeur",
+      "nom": "Sacré-Cœur",
+      "quand": { "code_tempora": ["Pent02-5"] },
+      "octave": { "office": "^((Dans l’octave|Octave) du Sacré-Cœur|3e dimanche après la Pentecôte)" },
+      "dessin": "sacrecoeur"
+    },
+    {
+      "id": "pierre-et-paul",
+      "nom": "Saints Pierre et Paul",
+      "quand": { "office": "^Les Ss\\. Apôtres Pierre et Paul" },
+      "octave": { "office": "^(\\d+e jour dans l’Octave|Octave) des Ss\\. Apôtres Pierre et Paul" },
+      "dessin": "apotres"
+    },
+    {
+      "id": "transfiguration",
+      "nom": "Transfiguration",
+      "quand": { "office": "^Transfiguration" },
+      "dessin": "transfiguration"
+    },
+    {
+      "id": "assomption",
+      "nom": "Assomption",
+      "quand": { "office": "^Assomption" },
+      "octave": { "office": "^(\\d+e jour dans l’octave|Octave) de l’Assomption" },
+      "dessin": "assomption"
+    },
+    {
+      "id": "nativite-de-marie",
+      "nom": "Nativité de la sainte Vierge",
+      "quand": { "office": "^Nativité de la Bienheureuse Vierge" },
+      "octave": { "office": "^Samedi dans l’octave de la Nativité de la Sainte Vierge" },
+      "dessin": "nativite"
+    },
+    {
+      "id": "rosaire",
+      "nom": "Très Saint Rosaire",
+      "quand": { "office": "^Très Saint Rosaire" },
+      "dessin": "rosaire"
+    },
+    {
+      "id": "toussaint",
+      "nom": "Toussaint",
+      "quand": { "office": "^Toussaint$" },
+      "octave": { "office": "^(\\S+ jour dans l’octave|Octave) de la Toussaint" },
+      "dessin": "toussaint"
+    }
+  ]
+}

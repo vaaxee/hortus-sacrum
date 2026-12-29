@@ -375,6 +375,9 @@ Un seul système, d'après les livres d'église.
   (`docs/conception/SOLENNITE_2026-12-28.md`). Le blanc seul n'orne plus. Aujourd'hui, `couleur` donne le fond du jour, et l'œuvre
   (`Illustration pleine`) emplit le haut bord à bord, sans clef ; une œuvre marquée `niche` garde sa petite niche. Contrastes et
   valeurs : `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`.
+- **Habit des grandes fêtes** (`habits.css`, `lib/design/habits/`) : dix-huit fêtes, et leurs octaves, redéfinissent des jetons `--hs-*` et
+  posent leur bandeau, le cadre historié de l'arche (`CadreFete.svelte`), la lettrine, le semis et les séparateurs. La couleur
+  liturgique de l'arche et le rouge des rubriques ne changent pas. `docs/conception/HABITS_DE_FETE_2026-12-28.md`.
 - **Tapis et pylè (grecque, `grecque.css`)** : le même `Arche.svelte` devient un tapis de fleurs carré autour de l'œuvre, dont le fond
   porte la couleur du jour ; titre à même la page (cinabre en 2e et en 1re classe ; en 1re classe la ligne de base est doublée ; au
   Triduum le tapis est ôté), losange de la couleur devant le rang. En tête des autres pages (`.tete-page`, `.portique`), un linteau
