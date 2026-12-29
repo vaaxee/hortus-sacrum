@@ -1,0 +1,15 @@
+O Trinité sainte et adorable, je vous adore en votre divine essence et en vos trois Personnes éternelles ; je vous adore, comme ayant été présente à mon Baptême, j'adore tous les desseins que vous y avez eus sur moi. Je vous demande pardon de l'obstacle que j'ai apporté à leur accomplissement, et en satisfaction je vous offre toute la vie, les actions et souffrances de mon Seigneur Jésus-Christ et de sa très sainte Mère. Je me donne à vous, ô divine Trinité, pour l'accomplissement de ces mêmes desseins. O Père éternel, ô Fils unique de Dieu, ô Saint-Esprit du Père et du Fils, venez en moi, venez en mon cœur et en mon âme, séparez-moi de tout ce qui n'est point vous, tirez-moi à vous, vivez et régnez dedans moi, anéantissez-y tout ce qui vous déplaît, et faites que tous les usages de mon être et de ma vie soient totalement consacrés à votre pure gloire.
+
+## Du chapelet de la sainte Trinité
+
+En ce temps auquel vous célébrerez la mémoire du jour de votre Baptême, dans lequel vous avez été baptisé au nom de la très sainte Trinité, il serait bon, pour rendre quelque honneur particulier à ce grand mystère, de dire le chapelet de la très sainte Trinité, lequel est composé de trois dizaines, et de trois grains au bout des trois dizaines, en l'honneur des trois Personnes divines.
+
+Au commencement il faut dire trois fois ces paroles : *Veni, sancta Trinitas* : « Venez, ô sainte Trinité », pour invoquer et attirer en notre mémoire, entendement et volonté, le Père, le Fils et le Saint-Esprit ; et pour nous donner à eux, afin qu'ils détruisent en nous tout ce qui est contraire à leur gloire, et qu'ils s'y glorifient eux-mêmes en la manière qu'ils le désirent.
+
+A chaque petit grain, il faut dire le *Gloria Patri*, et en le disant, offrir au Père, au Fils et au Saint-Esprit toute la gloire qui leur a été rendue de toute éternité par eux-mêmes, et qui leur sera rendue à toute éternité en la terre et au ciel : en satisfaction des manquements que vous avez commis contre leur honneur en toute votre vie.
+
+Aux grosses marques, il faut dire ces parole, dans la même intention : *Tibi laus, tibi gloria, tibi amor, o beata Trinitas*, c'est-à-dire : « A vous louange, à vous gloire, à vous amour, ô bienheureuse Trinité. »
+
+## Conclusion de l'exercice pour le Baptême
+
+Pour conclusion de cet exercice sur le sujet du saint Baptême, il faut remercier Notre-Seigneur des grâces qu'il vous y a faites, lui demandant pardon des fautes que vous y avez commises ; vous offrir à la sainte Vierge, à votre saint Ange gardien, aux saints Anges qui ont assisté à votre Baptême, au Saint duquel vous y avez reçu le nom, et à tous les autres Anges et Saints ; les prier qu'ils vous offrent à Jésus, qu'ils le remercient pour vous, qu'ils lui rendent pour vous tous les devoirs que vous auriez dû lui rendre en votre Baptême, si vous aviez eu l'usage de raison ; et qu'ils vous obtiennent de lui la grâce d'accomplir parfaitement tous les saints désirs et résolutions qu'il vous a données dans cet exercice.

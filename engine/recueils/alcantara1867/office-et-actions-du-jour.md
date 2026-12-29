@@ -10,15 +10,15 @@ Dieu tout-puissant, éternel, c'est moi votre créature très-indigne, moi qui o
 
 ## Soupir avant l'Office
 
-*Jésus-Christ disait à la bienheureuse Mechtilde, que si quelqu'un voulait relever ses prières aux yeux de Dieu et leur communiquer un degré d'excellence incomparabie, il n'avait qu'à les unir aux siennes en récitant habituellement avant les Heures canoniales la petite oraison suivante. (Ste Mech.)*
+*Jésus-Christ disait à la bienheureuse Mechtilde, que si quelqu'un voulait relever ses prières aux yeux de Dieu et leur communiquer un degré d'excellence incomparable, il n'avait qu'à les unir aux siennes en récitant habituellement avant les Heures canoniales la petite oraison suivante. (Ste Mech.)*
 
 Seigneur Jésus, en union à vos saintes intentions et à l'amour avec lequel vous avez rendu à Dieu votre Père l'hommage de vos louanges, je vous offre et vous consacre mes Heures.
 
 ## Remède contre les distractions
 
-*Lorsqu'en priant vous êtes distrait, recommandez-vous au cœur de Jésus-Christ ; demandez-lui de suppléer à ce qui manqne à votre prière ; il le fera selon la promesse qu'il a faite lui-même à la bienheureuse Gertrude. Un jour qu'elle était importunée par les distractions, il lui apparut et lui dit, en lui présentant son cœur des ses propres mains : Voici mon cœur que je découvre aux yeux de ton esprit, n'hésite pas à t'adresser à lui ; tu lui recommanderas de suppléer à ton insuffisance, sois assurée qu'après cela je trouverai que tout est bien et souverainement parfait. (Rév.)*
+*Lorsqu'en priant vous êtes distrait, recommandez-vous au cœur de Jésus-Christ ; demandez-lui de suppléer à ce qui manque à votre prière ; il le fera selon la promesse qu'il a faite lui-même à la bienheureuse Gertrude. Un jour qu'elle était importunée par les distractions, il lui apparut et lui dit, en lui présentant son cœur des ses propres mains : Voici mon cœur que je découvre aux yeux de ton esprit, n'hésite pas à t'adresser à lui ; tu lui recommanderas de suppléer à ton insuffisance, sois assurée qu'après cela je trouverai que tout est bien et souverainement parfait. (Rév.)*
 
-*Il est important de se recueilir au Gloria Patri et de s'accoutumer à le dire toujours avec une grande dévotion. Au rapport du solitaire Honorius, un religieux, qui avait l'habitude de réciter ses Heures négligemment, apparut après sa mort à l'un de ses Frères ; celui-ci lui demandant comment il se trouvait et s'il n'avait pas eu à expier ses négligences ; le religieux répondit qu'il s'était récupéré par le Gloria Patri, et que l'habitude de le dire toujours avec un profond respect avait compensé tous les autres défauts de sa prière.*
+*Il est important de se recueillir au Gloria Patri et de s'accoutumer à le dire toujours avec une grande dévotion. Au rapport du solitaire Honorius, un religieux, qui avait l'habitude de réciter ses Heures négligemment, apparut après sa mort à l'un de ses Frères ; celui-ci lui demandant comment il se trouvait et s'il n'avait pas eu à expier ses négligences ; le religieux répondit qu'il s'était récupéré par le Gloria Patri, et que l'habitude de le dire toujours avec un profond respect avait compensé tous les autres défauts de sa prière.*
 
 ## Soupir après le saint Office
 
@@ -52,7 +52,7 @@ Par l'aspersion de votre sang, Seigneur Jésus-Christ, et par la vertu de votre 
 
 ## Combien il est agréable à Jésus-Christ qu'on prie les bras en croix
 
-*La bienheureuse Gertrude disait un jour à Jésus-Christ : Allons, mon Seigneur, ô le plus excellent des maîtres, enseignez-moi quelque bonne pratique, au moins une seule que je puisse mettre à profit, spécialement pour honorer la mémoire de votre passion. Le Seigneur lui répondit : Écoute donc ceci : Quand vous priez, étendez les mains, de manièré à retracer l'image du Crucifix, et, dans cette attitude, présentez-vous à Dieu mon Père, en union à cet amour avec lequel j'ai moi-même étendu mes mains sur la croix. Je te le dis, celui qui prierait souvent ainsi, les mains étendues, sans se mettre en souci du public, sans redouter la contradiction, celui-là me ferait un honneur égal à celui qu'on rend à un roi le jour de la cérémonie solennelle de son couronnement. (Ste Gert. Révél.)*
+*La bienheureuse Gertrude disait un jour à Jésus-Christ : Allons, mon Seigneur, ô le plus excellent des maîtres, enseignez-moi quelque bonne pratique, au moins une seule que je puisse mettre à profit, spécialement pour honorer la mémoire de votre passion. Le Seigneur lui répondit : Écoute donc ceci : Quand vous priez, étendez les mains, de manière à retracer l'image du Crucifix, et, dans cette attitude, présentez-vous à Dieu mon Père, en union à cet amour avec lequel j'ai moi-même étendu mes mains sur la croix. Je te le dis, celui qui prierait souvent ainsi, les mains étendues, sans se mettre en souci du public, sans redouter la contradiction, celui-là me ferait un honneur égal à celui qu'on rend à un roi le jour de la cérémonie solennelle de son couronnement. (Ste Gert. Révél.)*
 
 ## Au son de l'horloge
 

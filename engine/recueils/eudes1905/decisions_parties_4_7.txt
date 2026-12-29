@@ -1,0 +1,42 @@
+# Œuvres complètes du vénérable Jean Eudes, t. I, Le Royaume de Jésus (Paris, Beauchesne, 1905), 4e à 7e parties (et 3e partie, § XIX).
+# Même méthode que les parties précédentes : couche texte du PDF contre Tesseract, écarts tranchés sur l'image, texte monté relu.
+# Ne sont notés ici que les choix qui touchent un mot, une faute de l'imprimeur ou la mise en page ; les confusions
+# mécaniques des deux machines (à/ô, é/è, l/1, césures) ont été corrigées sur l'image sans être listées.
+# Références bibliques des notes : mises entre parenthèses dans le texte. Notes savantes des éditeurs : non reprises.
+# page | imprimé | retenu | raison
+p. 374 | « qui intra me » | tel quel | leçon de l'imprimé
+p. 379 | « de ce ceux » | « de ceux » | faute évidente de l'imprimeur
+4e partie | « appartiennne » | « appartienne » | faute évidente de l'imprimeur
+4e partie | « Faudra t-il » | tel quel | graphie de l'imprimé
+p. 423 | « Béni soyez vous » (sans trait d'union) | tel quel | graphie de l'imprimé
+p. 452 | « dans tout vos exercices » | tel quel | accord fautif de l'imprimé, laissé
+p. 458 | guillemet ouvert à « Je confesse », non refermé | tel quel | imprimé
+p. 474 | « laissser » | « laisser » | faute évidente de l'imprimeur
+p. 482 | « adoder » | « adorer » | faute évidente de l'imprimeur
+p. 494 | « page 360 » (renvoi au chapelet de la gloire de Jésus) | tel quel | renvoi de l'imprimé ; pièce reparer-manquements-chapelet-gloire-de-jesus
+# Écartés comme instructions : 4e partie § I-II, XIII ; 5e § I-II ; 6e § I, XIX-XXI, XXIV, XXXVI ; 5e § XI = eudes1906:trois-actes-en-tout-temps.
+# 7e partie
+p. 504 | « les prier qu'il nous offrent » | tel quel | graphie de l'imprimé (de même p. 531 « qu'il vous fassent », p. 544 « il vous assistent »)
+p. 506 | « pour toute les grâces » | « toutes » | faute évidente de l'imprimeur
+p. 507 | « dépouillez moi » | « dépouillez-moi » | trait d'union tombé
+p. 512 | « solonnelle » | « solennelle » | faute évidente de l'imprimeur
+p. 513 | « posséde » | « possédé » | accent tombé
+p. 516 | « marraines Pour », « volontés Je » | point rétabli | point tombé, blanc de l'imprimé
+p. 519 | « ces parole » | tel quel | faute de l'imprimé, laissée
+p. 521 | renvoi « Gen. III, 28 » | « Gen. III, 19 » | verset cité : le chapitre n'a que 24 versets
+p. 532 | point après « sacrement » (p. 532, bas) | point | impression brouillée
+p. 537 | « [la] » | tel quel | mot suppléé par l'éditeur de 1905
+p. 539 | « comme nous sommes un  Qu'ils » | point rétabli | point tombé
+p. 541 | « et / et dans le cœur » | un seul « et » | doublé à la coupure de ligne
+p. 555 | « voir la / la face » | un seul « la » | doublé à la coupure de ligne
+p. 559 | « cacherez vous », renvoi « Phil. III, 2 » | « cacherez-vous », « Phil. III, 20 » | trait d'union et chiffre tombés
+p. 560 | « tout ces exercices » | tel quel | faute de l'imprimé, laissée
+p. 562 | renvoi « Luc. XVIII, 23 » | « Luc. XVIII, 13 » | verset cité (le publicain)
+p. 563 | « Montrez que vous / vous êtes Mère » | un seul « vous » | doublé à la coupure de ligne
+p. 563 | renvoi « Luc. XXIII, 43 » (Pater, in manus tuas) | « Luc. XXIII, 46 » | verset cité ; l'imprimé donne 46 p. 535
+p. 566 | « Onmia » | « Omnia » | coquille de l'imprimeur
+# 7e partie, écartés comme instructions : § I, XII, XIV, XVIII.
+# Second regard du 29 déc. (20 pages au hasard) : aucun mot fautif ; corrections de l'imprimé qui manquaient ici :
+p. 420 | « divine. admirable » (signe usé) | « divine, admirable » | énumération
+p. 421, 497 | points tombés après « votre Père » et « mystères » | rétablis | blanc à leur place, majuscule ensuite
+p. 491 | « afin d'honorer lui même » | « lui-même » | trait d'union absent de l'imprimé

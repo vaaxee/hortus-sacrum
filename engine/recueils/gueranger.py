@@ -235,6 +235,19 @@ def volume(n: int) -> list[dict]:
     return out
 
 
+# Pages de titre vues sur l'image (29 déc. 2026) : « Librairie H. Oudin, Paris | Poitiers », année et numéro d'édition par tome.
+# T. III et XIV : page de titre absente du scan (H. Oudin se lit par transparence au dos) ; 1911 est la donnée d'archive.org.
+EDITIONS = {1: (1911, 19), 2: (1911, 18), 4: (1911, 14), 5: (1911, 19), 6: (1911, 23), 7: (1909, 15), 8: (1910, 16),
+            9: (1910, 15), 10: (1911, 14), 11: (1911, 12), 12: (1911, 11), 13: (1913, 10), 15: (1909, 7)}
+
+
+def edition(n: int) -> str:
+    if n not in EDITIONS:
+        return f"Paris et Poitiers, H. Oudin, t. {n} (1911 d’après archive.org)"
+    an, numero = EDITIONS[n]
+    return f"Paris et Poitiers, H. Oudin, {an}, {numero}e éd., t. {n}"
+
+
 def main() -> None:
     dest = RACINE / "data" / "recueils" / "gueranger"
     dest.mkdir(parents=True, exist_ok=True)
@@ -251,7 +264,7 @@ def main() -> None:
         "id": "gueranger",
         "titre": "L’Année liturgique",
         "auteur": "Dom Prosper Guéranger, abbé de Solesmes (continuée par Dom Lucien Fromage)",
-        "editions": {str(n): f"Tours, Mame, 1911, t. {n}" for n in range(1, 16)},
+        "editions": {str(n): edition(n) for n in range(1, 16)},
         "provenance": "archive.org, lanneliturgiqu01gu … lanneliturgiqu15gu ; texte reconnu par OCR, coquilles possibles",
         "index": index,
     }

@@ -8,7 +8,7 @@ Demande : corriger les fautes de numérisation, sans perdre de texte et sans rie
 | Origine | Lectures | Tomes |
 |---|---|---|
 | Transcription propre (domgueranger.net, abbe-pivert.com) | 206 | surtout t. I à VII, et une partie des autres |
-| Lecture automatique brute du scan (Tours, Mame, 1911) | 210, soit 4,95 millions de caractères | t. I, III, IV (7 lectures), puis t. VIII à XV |
+| Lecture automatique brute du scan (Paris et Poitiers, H. Oudin, 1909-1913) | 210, soit 4,95 millions de caractères | t. I, III, IV (7 lectures), puis t. VIII à XV |
 
 Bilan des candidats avant toute correction (deux témoins d'accord contre le texte) :
 
