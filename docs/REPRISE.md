@@ -16,6 +16,8 @@
   liste des traductions à relire dans l'audit du manuel.
   Second dépouillement (29 déc., branche `claude/manuels-suite`) : 131 pièces, non branchées ; bilan, douteux et textes
   laissés dans `docs/audits/MANUELS_SUITE_2026-12-29.md`.
+- **Recueils des saints, fin du dépouillement** (29 déc., branche `claude/recueils-saints-fin`) : 102 pièces (Eudes, d'Alcantara,
+  Olier, Bonaventure), non branchées ; tableau à jour dans `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md` § 6.
 - Arbitrage : piété, cohérence, praticité, tradition. Tout doit rester modifiable dans l'app.
 - Secrets Supabase (VAPID, clé cron) : dans le Vault, jamais dans le dépôt.
 
@@ -209,6 +211,13 @@ déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer 
 1954, 5 latins de 1955 ou 1960 retirés, 3 jours où le français se répétait. Années 2025-2031 régénérées ; test
 `engine/tests/test_martyrologe_1954.py`. À décider : quatre éloges français que 1954 ne lit pas, et ceux qui manquent au français
 (`docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
+
+## Guéranger chez Oudin, et « Cour » pour « Cœur » (29 déc., branche `claude/provenance-gueranger-oudin`)
+
+L'exemplaire d'archive.org est de **H. Oudin (Paris et Poitiers)**, non de Mame : année et édition de chaque tome lues sur la page de titre
+(`EDITIONS`, `engine/recueils/gueranger.py`). « Cour » lu pour « Cœur » ou « pour » : quatre passages corrigés d'après l'image, et la
+table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui du Petit bréviaire du Sacré-Cœur, image à fournir
+(`A_FOURNIR.md`). Non traités : « Coeur » sans ligature, capitales sans accents.
 
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
@@ -501,6 +510,15 @@ s'affiche (source, usage, indulgence, « Pourquoi », provenance) ne renvoie à 
 projet : « Livret Le Jardin de l’âme, p. … », « choix de l’app », « programme de l’app », « composée pour l’app ». Un texte sans
 livre ancien le dit. « Votre choix » ne se dit que de ce que chacun règle (prière ajoutée, jours changés, examen particulier).
 Les décisions restent dans les docs et dans la `source` des entrées de `programme.json` (non affichée). Test : `mentions.test.ts`.
+
+## Chaignon : année liturgique recomposée (29 déc., branche `claude/relecture-chaignon-fin`)
+
+- **Texte** : méditations I à CXXXIII recomposées page à page sur les images (quatre lectures, écarts tranchés à l'œil, notes tapées
+  d'après l'image, second regard). Audit : `docs/audits/RELECTURE_CHAIGNON_2026-12-29.md` ; outils et décisions :
+  `engine/recueils/relecture/chaignon/recomposition/`.
+- **Rangs** : aucune entrée retirée ni déplacée ; onze méditations retrouvées sont ajoutées à la fin (`L:119` à `L:129`).
+- **Reste** : le parcours ordinaire (S:1 à S:96) a encore des lignes perdues et des notes mêlées au texte ; la même méthode est à lui
+  appliquer. Clés de jour fautives (22 entrées au dimanche de la Pentecôte) : table proposée dans l'audit, à décider.
 
 ## Reste à faire
 
