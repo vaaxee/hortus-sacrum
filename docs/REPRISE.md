@@ -187,6 +187,12 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
 
+## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
+
+`cartesDuJour()` (`app/src/lib/communion.ts`) dit quelles cartes le jour offre : le Vendredi saint, la communion spirituelle seule ; le
+Samedi saint, les deux, avec la règle dite en une ligne (Code de 1917, can. 867 ; Missel de 1920). Tout bouton « Communion » nouveau
+passe par elle. Les rappels ne parlent pas de communier. Détail : `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
+
 ## Psaumes du Bréviaire en regard (29 déc., branche `claude/psaumes-versets-en-regard`)
 
 Le français de Fillion glissait parfois d'une ligne sous le latin (Ps 92 aux Laudes de Noël) : il était rangé d'après les numéros
