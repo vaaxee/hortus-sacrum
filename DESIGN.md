@@ -364,12 +364,15 @@ Un seul système, d'après les livres d'église.
 - **Panneau :** carré, surface, cheveu de filet, 24 px de marge intérieure ; variante à filet d'or en tête ; double
   filet d'or pour les grandes fêtes.
 - **Arche** (`Arche.svelte`) : plein cintre, aplat de l'arche, filet d'or de l'arche, nom de la fête en capitales
-  Cormorant, rameau de laurier sous le nom ; ornements de la direction à la clef et aux angles ; `solennel` ajoute les
-  coins. Aujourd'hui, `couleur` donne le fond du jour, et l'œuvre (`Illustration pleine`) emplit le haut bord à bord, sans clef ni
-  laurier ; une œuvre marquée `niche` garde sa petite niche. Le blanc a toujours le double filet d'or et les coins. Contrastes et
+  Cormorant ; ornements de la direction à la clef et aux angles. `solennite` (`calendrier.ts`, posée en `data-solennite`) gradue
+  l'ornement pour que le rang se voie : Triduum sacré, le filet seul ; jour ordinaire, lys et croix pattées ; 2e classe, second
+  filet et nom en couleur d'accent ; 1re classe, en plus les coins et le rameau de laurier
+  (`docs/conception/SOLENNITE_2026-12-28.md`). Le blanc seul n'orne plus. Aujourd'hui, `couleur` donne le fond du jour, et l'œuvre
+  (`Illustration pleine`) emplit le haut bord à bord, sans clef ; une œuvre marquée `niche` garde sa petite niche. Contrastes et
   valeurs : `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`.
 - **Tapis et pylè (grecque, `grecque.css`)** : le même `Arche.svelte` devient un tapis de fleurs carré autour de l'œuvre, dont le fond
-  porte la couleur du jour ; titre à même la page (cinabre en 1re classe), losange de la couleur devant le rang. En tête des autres
+  porte la couleur du jour ; titre à même la page (cinabre en 2e et en 1re classe ; en 1re classe la ligne de base est doublée ; au Triduum le tapis est ôté),
+  losange de la couleur devant le rang. En tête des autres
   pages (`.tete-page`, `.portique`), un portique en Π tient lieu de fleuron.
 - **Cartes de communion** : sous l'arche, côte à côte, une vignette en plein cintre (48 × 62 px) et le nom en petites capitales.
 - **Carte de couronne** (`CarteCouronne.svelte`) : carte enluminée à quatre coins, couronne dessinée, verset latin et

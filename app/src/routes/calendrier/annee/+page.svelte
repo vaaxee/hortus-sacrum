@@ -17,7 +17,7 @@
 		temps,
 		type GrandeFete
 	} from '#lib/annee.ts';
-	import { anneeLiturgique, MOIS_DEVOTION, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
+	import { anneeLiturgique, classe, MOIS_DEVOTION, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -62,7 +62,7 @@
 		couleur === 'blanc' ? 'color-mix(in srgb, var(--hs-lit-or) 60%, var(--hs-lit-blanc))' : `var(--hs-lit-${couleur})`;
 	const parDate = $derived(new Map(jours.map((j) => [j.date, j])));
 	const ceJour = $derived(parDate.get(aujourdhui));
-	const grandes = $derived(new Set(jours.filter((j) => j.rang === '1re cl.' || j.rang === 'dim. 1re cl.').map((j) => j.date)));
+	const grandes = $derived(new Set(jours.filter((j) => classe(j.rang, true) === 1).map((j) => j.date)));
 	const tempsDu = (d: string) => segments.find((s) => s.debut <= d && s.fin >= d);
 
 	// une couleur par dévotion, dans l'ordre où elles apparaissent
@@ -138,7 +138,7 @@
 
 	// ---- où l'on en est
 	const tempsActuel = $derived(ceJour ? tempsDu(aujourdhui) : undefined);
-	const prochaine = $derived(ceJour ? jours.find((j) => j.date > aujourdhui && j.rang === '1re cl.') : undefined);
+	const prochaine = $derived(ceJour ? jours.find((j) => j.date > aujourdhui && classe(j.rang) === 1) : undefined);
 	const dans = (d: string) => {
 		const n = ecart(aujourdhui, d);
 		return n === 1 ? 'demain' : `dans ${n} jours`;

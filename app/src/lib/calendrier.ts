@@ -104,6 +104,31 @@ export async function moisDu(an: number, mois: number, fetchFn: typeof fetch = f
 	return out;
 }
 
+/**
+ * Classe d'une fête d'après son rang : 1 (« 1re cl. »), 2 (« 2e cl. »), sinon 0. Un dimanche « de 1re » ou « de 2e classe »
+ * l'est pour la préséance, non comme fête : il ne compte qu'avec `dimanches`. Les vigiles ne comptent jamais.
+ */
+export function classe(rang: string, dimanches = false): 0 | 1 | 2 {
+	const r = dimanches ? rang.replace(/^dim\. /, '') : rang;
+	return r === '1re cl.' ? 1 : r === '2e cl.' ? 2 : 0;
+}
+
+/**
+ * Solennité du jour, pour l'habillage : la seule mesure de ce que l'écran orne. Propriété calendaire (CLAUDE.md § 7),
+ * lue dans le rang, la couleur et le code du temporal que le moteur a déjà calculés ; rien n'est décidé ici.
+ * - « nue » : le Triduum sacré (jeudi, vendredi et samedi saints), de 1re classe mais sans ornement ;
+ * - « premiere », « deuxieme » : fêtes de 1re et de 2e classe ;
+ * - « ordinaire » : tout le reste, dont les jours de pénitence et de deuil (violet, noir), quel que soit leur rang, les
+ *   dimanches et les vigiles.
+ */
+export type Solennite = 'nue' | 'ordinaire' | 'deuxieme' | 'premiere';
+const TRIDUUM = ['Quad6-4', 'Quad6-5', 'Quad6-6'];
+export function solennite(j: Pick<Jour, 'rang' | 'couleur' | 'tempora'>): Solennite {
+	if (j.tempora && TRIDUUM.includes(j.tempora)) return 'nue';
+	if (j.couleur === 'violet' || j.couleur === 'noir') return 'ordinaire';
+	return (['ordinaire', 'premiere', 'deuxieme'] as const)[classe(j.rang)];
+}
+
 /** Une observance du mois : son libellé, tel que le calendrier le donne, et les jours qui la portent. */
 export interface Observance {
 	/** Code du calendrier (JA, J, A), suivi d'un rang quand un même code a plusieurs libellés dans le mois. */
@@ -137,8 +162,8 @@ export function observances(jours: Pick<Jour, 'date' | 'jeune_abstinence'>[]): O
 }
 
 /** Couleur liturgique → variable CSS de la pastille et du bandeau. Or pour les fêtes de 1re classe en blanc. */
-export function teinte(j: Pick<Jour, 'couleur' | 'rang'>): string {
-	if (j.couleur === 'blanc' && j.rang === '1re cl.') return 'var(--hs-lit-or)';
+export function teinte(j: Pick<Jour, 'couleur' | 'rang' | 'tempora'>): string {
+	if (j.couleur === 'blanc' && solennite(j) === 'premiere') return 'var(--hs-lit-or)';
 	return `var(--hs-lit-${j.couleur})`;
 }
 
