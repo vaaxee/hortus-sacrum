@@ -322,6 +322,13 @@ Gardés : « assiduement », « rassassier », « récélait », « j'éleverai 
 Laissés, la ponctuation du livre étant douteuse : « la charité de l'homme. que votre propitiation » (XXIII, vue 129), « gardien de sa
 mère. je t'invoque » (LIII, vue 248).
 
+## Recueils de lecture et office français : liste seule
+
+`engine/recueils/relecture/bibliotheque/liste_lectures.tsv` : 1 917 formes suspectes, rien de corrigé. Les plus touchés : Guéranger
+t. VIII et XI à XV (environ 750), les mois de saint Joseph (237), du Sacré-Cœur (197) et de Marie (179), Chaignon (151), Hamon (97) ; le
+psautier de Fillion en a 26, l'*Officium parvum* 12. Le latin de Guéranger, les noms propres et les passages trop abîmés en sont ôtés :
+les tomes VIII à XV demandent une relecture entière, page par page.
+
 ## Sans image : Petit bréviaire du Sacré-Cœur
 
 Le PDF n'est plus accessible (`A_FOURNIR.md`). Rien n'est corrigé ; fautes de lecture très probables, à voir sur l'image :
