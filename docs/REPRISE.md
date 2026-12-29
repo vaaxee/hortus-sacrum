@@ -195,6 +195,13 @@ mot dans la Vulgate livrée : `engine/recueils/relecture/fillion/aligner.py` (ch
 déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer le script. Mesure et liste :
 `docs/audits/PSAUMES_EN_REGARD_2026-12-29.md`.
 
+## Martyrologe latin de 1954 (29 déc., branche `claude/martyrologe-latin-1954`)
+
+`martyrology()` (`engine/hebdo/do.py`) suit les conditions « (rubrica …) » de Divinum Officium : 169 éloges latins rendus à l'état de
+1954, 5 latins de 1955 ou 1960 retirés, 3 jours où le français se répétait. Années 2025-2031 régénérées ; test
+`engine/tests/test_martyrologe_1954.py`. À décider : quatre éloges français que 1954 ne lit pas, et ceux qui manquent au français
+(`docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
+
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
 Demande de l'utilisateur : une app supprimée puis réinstallée doit retrouver ses données. Décision : courriel et mot de passe ; mot de
