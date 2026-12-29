@@ -121,7 +121,7 @@ siècle), et la transcription les avait gardées exprès. Le français évident 
 
 ## Deuxième tranche : Méditations de saint Anselme (Denain, 1848), t. I et t. II, I à XVI
 
-**108 passages corrigés dans 31 pièces**, dont 29 coquilles du livre. Source : PDF de bibliotheque-catholique.com
+**109 passages corrigés dans 31 pièces**, dont 29 coquilles du livre. Source : PDF de bibliotheque-catholique.com
 (t. I et II) ; page imprimée = vue − 59 au t. I, vue − 11 au t. II. Défaut propre à ce recueil, que le dictionnaire ne montre pas : la
 phrase coupée en deux alinéas au passage d'une page à l'autre, avec parfois la signature du cahier (« II. ») restée dans le texte.
 « ¶ » marque ci-dessous ces faux alinéas.
@@ -206,6 +206,7 @@ phrase coupée en deux alinéas au passage d'une page à l'autre, avec parfois l
 | `t2-meditation-16-grace-des-larmes` | 94 | l'abandonneravec | l'abandonner avec | du livre |
 | `t2-meditation-16-grace-des-larmes` | 94 | me ver ront | me verront | de lecture |
 | `meditation-20-douceur-de-la-majeste-divine` | 339 | ? Car sans doute ¶ il est toujours | ? Car sans doute il est toujours | de lecture |
+| `meditation-20-douceur-de-la-majeste-divine` | 343 | misérable ment | misérablement | de lecture |
 | `meditation-21-gemissements-absence-de-dieu` | 363 | autre consolation ; ¶ votre absence sera | autre consolation ; votre absence sera | de lecture |
 | `meditation-16-bienfaits-passes` | 286 | On raconte que. ¶ dans son voyage | On raconte que dans son voyage | de lecture |
 | `meditation-16-bienfaits-passes` | 303 | dans ses plaies ; ¶ couvrez-les tour à | dans ses plaies ; couvrez-les tour à | de lecture |
@@ -326,6 +327,191 @@ Laissé : « formée à votre image tre ressemblance » (t. II, III, vue 36), o�
 Gardés : « assiduement », « rassassier », « récélait », « j'éleverai », « me rejouirai-je », « protége », « cortége », « avénement ».
 Laissés, la ponctuation du livre étant douteuse : « la charité de l'homme. que votre propitiation » (XXIII, vue 129), « gardien de sa
 mère. je t'invoque » (LIII, vue 248).
+
+## Quatrième tranche : saint Alphonse, *Exercices de piété* (1841)
+
+**133 passages corrigés dans 53 pièces**, dont 18 coquilles du livre. Images : PDF de bibliotheque-catholique.com, vue = « vues » du champ `source.page`. « ¶ » : faux alinéa.
+
+| Pièce | Vue | Avant | Après | Faute |
+| --- | --- | --- | --- | --- |
+| `messe-leonard-port-maurice` | 51 | que femporels | que temporels | de lecture |
+| `chemin-de-croix` | 694 | épau-les | épaules | de lecture |
+| `chemin-de-croix` | 695 | vous vez éprouvée | vous avez éprouvée | du livre |
+| `chemin-de-croix` | 695 | vore très-sainte | votre très-sainte | du livre |
+| `chemin-de-croix` | 695 | acablée | accablée | du livre |
+| `neuvaine-ames-du-purgatoire` | 690 | commment | comment | du livre |
+| `neuvaine-ames-du-purgatoire` | 688 | Ah ! ¶ ne m'envoyez | Ah ! ne m'envoyez | de lecture |
+| `enfant-jesus-degres` | 336 | les prieres suivantes | les prières suivantes | de lecture |
+| `jesus-souffrant-dimanche` | 373 | aimer ; ¶ mais | aimer ; mais | de lecture |
+| `jesus-souffrant-dimanche` | 375 | tel E que | tel que | de lecture |
+| `jesus-souffrant-dimanche` | 374 | Nous préchons | Nous prêchons | de lecture |
+| `jesus-souffrant-lundi` | 378 | ainsi, o hommes | ainsi, ô hommes | de lecture |
+| `jesus-souffrant-lundi` | 378 | après 'tant | après tant | de lecture |
+| `jesus-souffrant-lundi` | 378 | jusqu'à terre. Oui | jusqu'à terre⁵. Oui | de lecture |
+| `jesus-souffrant-lundi` | 378 | les⁵ hommes | les hommes | de lecture |
+| `jesus-souffrant-lundi` | 378 | Luc. xxu, 44 | Luc. XXII, 44 | de lecture |
+| `jesus-souffrant-lundi` | 377 | dois étre | dois être | de lecture |
+| `jesus-souffrant-lundi` | 379 | peux-lu | peux-tu | de lecture |
+| `jesus-souffrant-mardi` | 381 | Regarde, o homme | Regarde, ô homme | de lecture |
+| `jesus-souffrant-mardi` | 381 | Mais, o Dieu | Mais, ô Dieu | de lecture |
+| `jesus-souffrant-mercredi` | 389 | du réste | du reste | de lecture |
+| `jesus-souffrant-mercredi` | 386 | Luc. xxıtı | Luc. XXIII | de lecture |
+| `jesus-souffrant-mercredi` | 388 | lépreux⁵ 2. | lépreux⁵. | de lecture |
+| `jesus-souffrant-mercredi` | 388 | Is. LH, 4 | Is. LIII, 4 | de lecture |
+| `jesus-souffrant-mercredi` | 389 | Is. LIÌI | Is. LIII | de lecture |
+| `jesus-souffrant-vendredi` | 397 | Rédémpteur | Rédempteur | de lecture |
+| `paques-mardi` | 412 | l'é396 EXERCICE DE PIETE, ETC. ternité | l'éternité | de lecture |
+| `paques-mardi` | 413 | désaltéré. "# | désaltéré. | de lecture |
+| `eucharistie-mardi` | 447 | ố prodige | ô prodige | de lecture |
+| `eucharistie-mercredi` | 449 | cœurs ; ¶ et | cœurs ; et | de lecture |
+| `eucharistie-mercredi` | 451 | pas➡ sion | passion | de lecture |
+| `eucharistie-mercredi` | 450 | non-sculement | non-seulement | de lecture |
+| `eucharistie-mercredi` | 450 | «le jour de l'amour. >> | « le jour de l'amour. » | de lecture |
+| `eucharistie-jeudi` | 453 | séparons plus.≫ | séparons plus. » | de lecture |
+| `eucharistie-jeudi` | 453 | el ego | et ego | de lecture |
+| `eucharistie-jeudi` | 453 | (( Voyez | « Voyez | de lecture |
+| `eucharistie-vendredi` | 456 | dés :rent | désirent | de lecture |
+| `eucharistie-vendredi` | 456 | d'étre | d'être | de lecture |
+| `eucharistie-octave` | 461 | princi-- " ¶ pale | principale | de lecture |
+| `eucharistie-octave` | 462 | amour. >> | amour. » | de lecture |
+| `sacre-coeur-1` | 470 | se→ raient | seraient | de lecture |
+| `sacre-coeur-2` | 473 | créa tures | créatures | de lecture |
+| `sacre-coeur-2` | 473 | Joan. xur | Joan. XIII | de lecture |
+| `sacre-coeur-3` | 477 | Dicu | Dieu | de lecture |
+| `sacre-coeur-4` | 481 | Mon áme | Mon âme | de lecture |
+| `sacre-coeur-5` | 485 | repen➡ tir | repentir | de lecture |
+| `sacre-coeur-6` | 488 | gráce | grâce | de lecture |
+| `sacre-coeur-6` | 488 | ⁷ 5. | ⁷. | de lecture |
+| `sacre-coeur-6` | 487 | Cor. vur | Cor. VIII | de lecture |
+| `sacre-coeur-6` | 488 | Rom. vin | Rom. VIII | de lecture |
+| `sacre-coeur-8` | 494 | donner lui. ¶ même | donner lui-même | de lecture |
+| `litanies-notre-dame-1` | 502 | deman→ ¶ dez | demandez | de lecture |
+| `litanies-notre-dame-1` | 502 | il` ajouta | il ajouta | de lecture |
+| `litanies-notre-dame-2` | 505 | ⁸ 6, et | ⁸, et | de lecture |
+| `litanies-notre-dame-3` | 507 | ་་ Vierge | « Vierge | de lecture |
+| `litanies-notre-dame-4` | 512 | vie. »> O | vie. » O | de lecture |
+| `litanies-notre-dame-6` | 517 | <« tour | « tour | de lecture |
+| `litanies-notre-dame-6` | 517 | forts⁴. > > | forts⁴. » | de lecture |
+| `litanies-notre-dame-7` | 521 | ¡ntrare | intrare | de lecture |
+| `litanies-notre-dame-8` | 523 | promesse : ་ Celui | promesse : « Celui | de lecture |
+| `litanies-notre-dame-8` | 523 | Prov. vit | Prov. VIII | de lecture |
+| `litanies-notre-dame-8` | 524 | sauvez-nous. «< | sauvez-nous. » | du livre |
+| `litanies-notre-dame-9` | 526 | 1ỵ, | IV. | de lecture |
+| `fete-vierge-purification` | 529 | tout mon ètre | tout mon être | de lecture |
+| `fete-vierge-annonciation` | 531 | gráce | grâce | de lecture |
+| `fete-vierge-assomption` | 536 | l'elevant | l'élevant | du livre |
+| `fete-vierge-nativite` | 539 | m'empèchent | m'empêchent | de lecture |
+| `fete-vierge-visitation` | 533 | ⁴ 4 ? | ⁴ ? | de lecture |
+| `fete-vierge-immaculee-conception` | 544 | son áme | son âme | de lecture |
+| `fete-vierge-immaculee-conception` | 542 | Gen. ш | Gen. III | de lecture |
+| `fete-vierge-immaculee-conception` | 542 | ¹ > Primo | ¹ Primo | de lecture |
+| `saint-joseph-3-perte-de-jesus` | 562 | Monfils | Mon fils | de lecture |
+| `saint-joseph-5-amour-pour-marie` | 568 | éternelle. ¶ qui | éternelle, qui | du livre |
+| `saint-joseph-6-mort` | 571 | Ps. ex111 | Ps. CXIII | de lecture |
+| `saint-joseph-7-gloire` | 576 | quelque.grâce | quelque grâce | de lecture |
+| `therese-1` | 584 | vie. »> | vie. » | de lecture |
+| `therese-1` | 588 | <<Faisons | « Faisons | de lecture |
+| `therese-2` | 593 | dans sa vie ; ¶ et | dans sa vie ; et | de lecture |
+| `therese-2` | 594 | perfection. »> | perfection. » | de lecture |
+| `therese-2` | 596 | malade.⁶. | malade⁶. | de lecture |
+| `therese-2` | 596 | moi⁴ ”. | moi⁴. | de lecture |
+| `therese-2` | 596 | Matth. vint | Matth. VIII | de lecture |
+| `therese-3` | 603 | plaire ? ‫כג‬ | plaire ? » | de lecture |
+| `therese-3` | 600 | cordes. »> | cordes. » | de lecture |
+| `therese-3` | 604 | contraire.>> | contraire. » | de lecture |
+| `therese-3` | 605 | l'embrasse. »> | l'embrasse. » | de lecture |
+| `therese-4` | 607 | néces saire | nécessaire | de lecture |
+| `therese-4` | 608 | lę martyre | le martyre | de lecture |
+| `therese-4` | 607 | ² 2. Beati | ² Beati | de lecture |
+| `therese-4` | 607 | et siliunt | et sitiunt | de lecture |
+| `therese-4` | 612 | ¶ prière. ¶ | ¶ ## Prière. ¶ | de lecture |
+| `therese-4` | 613 | mon espérance ; par vous ¶ | mon espérance ; par vous j'espère tous les biens. ¶ | de lecture |
+| `therese-4` | 613 | *Matth.* V, 6. j'espère tous les biens. | *Matth.* V, 6. | de lecture |
+| `therese-5` | 616 | les→ quels | lesquels | de lecture |
+| `therese-5` | 616 | <« Seigneur | « Seigneur | de lecture |
+| `therese-5` | 617 | Sei gneur | Seigneur | de lecture |
+| `therese-5` | 621 | péchés t que | péchés que | de lecture |
+| `therese-5` | 617 | se rerer | se retirer | du livre |
+| `therese-5` | 621 | infàme | infâme | de lecture |
+| `therese-5` | 616 | pas. »> | pas. » | de lecture |
+| `therese-6` | 625 | d'ètre | d'être | de lecture |
+| `therese-6` | 626 | l'essayer. »> | l'essayer. » | de lecture |
+| `therese-6` | 626 | espérance ; › avec | espérance ; » avec | de lecture |
+| `therese-7` | 631 | il etait | il était | de lecture |
+| `therese-7` | 633 | moi ? ¶ je | moi ? je | de lecture |
+| `therese-7` | 633 | quitte ; ¶ adieu | quitte ; adieu | de lecture |
+| `therese-7` | 629 | d'amour¹.Elle | d'amour¹. Elle | de lecture |
+| `therese-8` | 639 | mon áme | mon âme | de lecture |
+| `therese-8` | 642 | volon→ té | volonté | de lecture |
+| `therese-8` | 644 | nons donnera | nous donnera | du livre |
+| `therese-9` | 648 | le desir | le désir | du livre |
+| `therese-9` | 650 | Cant. Ir | Cant. II | de lecture |
+| `therese-9` | 654 | I Misericordias | Misericordias | de lecture |
+| `therese-9` | 654 | can'abo | cantabo | de lecture |
+| `therese-fete` | 655 | fachée | fâchée | du livre |
+| `therese-fete` | 655 | trouverez. »> | trouverez. » | de lecture |
+| `aspirations-saint-sacrement` | 101 | me postte | me post te | de lecture |
+| `aspirations-saint-sacrement` | 105 | afflueus | affluens | du livre |
+| `aspirations-saint-sacrement` | 107 | in me mauet | in me manet | du livre |
+| `aspirations-saint-sacrement` | 108 | mea ; ui eum | mea ; tenui eum | du livre |
+| `aspirations-saint-sacrement` | 111 | loco pascue | loco pascuæ | du livre |
+| `jesus-souffrant-dimanche` | 372 | Christi uget | Christi urget | du livre |
+| `jesus-souffrant-vendredi` | 395 | inuocentissime | innocentissime | du livre |
+| `jesus-souffrant-vendredi` | 395 | judica reris | judicareris | de lecture |
+| `eucharistie-dimanche` | 441 | consummationcm | consummationem | de lecture |
+| `eucharistie-samedi` | 458 | 51 el 52 | 51 et 52 | de lecture |
+| `eucharistie-samedi` | 460 | æterhun | æternum | de lecture |
+| `sacre-coeur-3` | 477 | quid appanis | quid apponis | de lecture |
+| `litanies-notre-dame-1` | 502 | Tu nibil, mibi | Tu nihil, mihi | de lecture |
+| `litanies-notre-dame-7` | 519 | Doinus Dei | Domus Dei | de lecture |
+| `litanies-notre-dame-8` | 522 | Ne ayertas | Ne avertas | de lecture |
+| `litanies-notre-dame-8` | 522 | si nou vis | si non vis | du livre |
+| `therese-1` | 584 | que Ja Sainte | que la Sainte | de lecture |
+
+## Cinquième tranche : petits recueils
+
+**33 passages corrigés dans 26 pièces**, dont 30 coquilles du livre. Images : archive.org (vue = `page/nNNN`) ; Gautier 1897 et l’ordinaire de sainte Gertrude : page du PDF. « ¶ » : faux alinéa.
+
+| Pièce | Vue | Avant | Après | Faute |
+| --- | --- | --- | --- | --- |
+| `catherine1892:priere-08-rome-22-fevrier-1379` | 419 | audessus | au-dessus | du livre |
+| `catherine1892:priere-18-rome-15-fevrier` | 438 | puissance dn Père | puissance du Père | du livre |
+| `catherine1892:priere-18-rome-15-fevrier` | 439 | réprocité | réciprocité | du livre |
+| `catherine1892:priere-18-rome-15-fevrier` | 439 | lorqu'elle | lorsqu'elle | du livre |
+| `catherine1892:priere-19-chaire-saint-pierre` | 442 | Pontife qni | Pontife qui | du livre |
+| `catherine1892:priere-26-apres-accident-septuagesime` | 457 | je vons | je vous | du livre |
+| `alacoque1876:a-la-sainte-vierge` | 545 | offriiez | offriez | du livre |
+| `alacoque1876:cantique-profondeur-abime` | 584 | grandenr | grandeur | du livre |
+| `picard1873:acte-d-offrande-sacre-coeur` | 24 | commes des choses | comme des choses | du livre |
+| `lefebvre1870:priere-preserve-mort-subite` | 473 | ingnominieuse | ignominieuse | du livre |
+| `saintnom1899:petit-office-saint-nom-de-jesus` | 31 | emflamme | enflamme | du livre |
+| `ndchemin1920:amende-honorable-tres-saint-sacrement` | 17 | feferons | ferons | du livre |
+| `ndchemin1920:heure-d-adoration-dialoguee` | 21 | recitant | récitant | du livre |
+| `perpetuelsecours1878:secours-en-toutes-choses` | 170 | pour ue | pour que | du livre |
+| `perpetuelsecours1878:pour-acquerir-une-vertu` | 179 | Pepétuel | Perpétuel | du livre |
+| `confreriejoseph:neuvaine-grace-particuliere` | 121 | favorablenent | favorablement | du livre |
+| `huguet1869:meditations-pendant-la-messe` | 309 | mes péches | mes péchés | du livre |
+| `bonaventure1861:oraison-devote-passion` | 144 | empèche | empêche | de lecture |
+| `bonaventure1861:oraison-devote-passion` | 145 | nourissiez | nourrissiez | du livre |
+| `bonaventure1861:oraison-devote-passion` | 151 | inébralablement | inébranlablement | du livre |
+| `bonaventure1861:demande-amour-bon-jesus` | 229 | reserrez | resserrez | du livre |
+| `bonaventure1861:demande-amour-bon-jesus` | 231 | Evéille-toi | Eveille-toi | du livre |
+| `bonaventure1861:meditation-ave-maria` | 302 | coupâbles | coupables | du livre |
+| `bonaventure1861:meditation-ave-maria` | 305 | vraimant | vraiment | du livre |
+| `bonaventure1861:meditation-ave-maria` | 307 | replendissante | resplendissante | du livre |
+| `bonaventure1861:meditation-oraison-dominicale` | 314 | Pourqnoi | Pourquoi | du livre |
+| `bonaventure1861:meditation-salve-regina` | 342 | Pouquoi | Pourquoi | du livre |
+| `gautier1897:mai-15` | 238 | particulièrè | particulière | de lecture |
+| `gautier1897:mai-28` | 288 | un monumen de | un monument de | du livre |
+| `gertrude:messe-commencement` | 72 | infiiniment | infiniment | du livre |
+| `gertrude:messe-offertoire` | 84 | Seignenr | Seigneur | du livre |
+| `gertrude:a-saint-michel` | 265 | hiérachies | hiérarchies | du livre |
+| `gertrude:a-sainte-gertrude-tentation` | 273 | Geitrude | Gertrude | de lecture |
+
+Gardés, vus sur l'image : « crêche », « ayiez », « créérait », « soufflètent », « pait », « repréhensibles », « clot », « égoûts », « précèderont »,
+« règnez », « sureté », « appele » et « audelà » (1813), « suradorable », « embrâsée », « bâse » ; « tant d'années loin loin de vous » (neuvaine des âmes du
+purgatoire, vue 690) est imprimé ainsi : redite voulue ou non, elle reste. Les références fautives du livre dans les notes (« Matth. XXXII, 39 ») restent aussi.
+Sans image : « refugiions » (garde1886, Google Livres).
 
 ## Recueils de lecture et office français : liste seule
 
