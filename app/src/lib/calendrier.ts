@@ -104,6 +104,38 @@ export async function moisDu(an: number, mois: number, fetchFn: typeof fetch = f
 	return out;
 }
 
+/** Une observance du mois : son libellé, tel que le calendrier le donne, et les jours qui la portent. */
+export interface Observance {
+	/** Code du calendrier (JA, J, A), suivi d'un rang quand un même code a plusieurs libellés dans le mois. */
+	id: string;
+	code: string;
+	libelle: string;
+	dates: string[];
+}
+
+const ORDRE_OBSERVANCES = ['JA', 'J', 'A'];
+
+/**
+ * Jeûnes et abstinences d'un mois, groupés par libellé du calendrier : rien n'est déduit du jour de la semaine (un
+ * vendredi sans abstinence, comme Noël, n'y est pas ; une abstinence hors vendredi y est). Le jeûne avec abstinence
+ * d'abord, puis le jeûne, puis l'abstinence ; un libellé nuancé garde sa ligne.
+ */
+export function observances(jours: Pick<Jour, 'date' | 'jeune_abstinence'>[]): Observance[] {
+	const groupes = new Map<string, Observance>();
+	for (const j of jours) {
+		const o = j.jeune_abstinence;
+		if (!o) continue;
+		const groupe = groupes.get(o.libelle);
+		if (groupe) groupe.dates.push(j.date);
+		else {
+			const rang = [...groupes.values()].filter((g) => g.code === o.code).length;
+			groupes.set(o.libelle, { id: rang ? `${o.code}-${rang + 1}` : o.code, code: o.code, libelle: o.libelle, dates: [j.date] });
+		}
+	}
+	const place = (c: string) => ORDRE_OBSERVANCES.indexOf(c) + 1 || ORDRE_OBSERVANCES.length + 1;
+	return [...groupes.values()].sort((a, b) => place(a.code) - place(b.code));
+}
+
 /** Couleur liturgique → variable CSS de la pastille et du bandeau. Or pour les fêtes de 1re classe en blanc. */
 export function teinte(j: Pick<Jour, 'couleur' | 'rang'>): string {
 	if (j.couleur === 'blanc' && j.rang === '1re cl.') return 'var(--hs-lit-or)';
