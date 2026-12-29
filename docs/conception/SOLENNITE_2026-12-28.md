@@ -63,6 +63,5 @@ L'arche du mois (Calendrier) garde son habit complet (`solennite="premiere"`). A
 
 ## Suite : l'habit propre des grandes fêtes (lot 11)
 
-Dix-huit fêtes (les douze de 1re classe retenues, six de 2e classe du Seigneur et de la Vierge) recevront un habit qui leur est
-propre, par une table livrée évaluée avec `vaut()`. Maquettes seulement pour l'instant, sur la branche `claude/habits-de-fete`,
-non fusionnée : elles sont montrées à l'utilisateur avant tout changement visible.
+Dix-huit fêtes (les douze de 1re classe retenues, six de 2e classe du Seigneur et de la Vierge) ont leur habit propre, par une table
+livrée évaluée avec `vaut()` : `HABITS_DE_FETE_2026-12-28.md`.

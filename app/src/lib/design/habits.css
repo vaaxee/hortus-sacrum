@@ -263,7 +263,7 @@
 	--grec-motif: var(--f-tapis);
 }
 
-/* ---- mode église : le fond nu ; impression : rien de l'habit ---- */
+/* ---- mode église : le fond nu ; impression : ni bandeau ni semis ---- */
 :root[data-eglise][data-fete] .hs::after {
 	content: none;
 }

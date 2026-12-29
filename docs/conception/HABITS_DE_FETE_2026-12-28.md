@@ -1,92 +1,114 @@
-# Habit propre des grandes fêtes (28 décembre 2026) — MAQUETTE, non fusionnée
+# Habit propre des grandes fêtes (28 et 29 décembre 2026)
 
-Décision de l'utilisateur du 28 décembre 2026 : dix-huit fêtes reçoivent un habit qui leur est propre et qui refait tout
-l'habillage : les douze fêtes de 1re classe retenues, plus six fêtes de 2e classe du Seigneur et de la Vierge. **Rien de
-ceci n'est en service** : la branche `claude/habits-de-fete` montre trois habits (Noël, Pâques, l'Assomption) derrière un
-paramètre d'aperçu, pour que l'utilisateur les voie avant tout changement visible. Ce lot s'appuie sur le socle
-`SOLENNITE_2026-12-28.md` (une seule mesure du rang, ornements gradués).
-
-## Les dix-huit fêtes
-
-1re classe : Immaculée Conception, Noël, Épiphanie, saint Joseph (19 mars), Pâques, Ascension, Pentecôte, Fête-Dieu, Sacré-Cœur,
-saints Pierre et Paul, Assomption, Toussaint. 2e classe : Circoncision, Très Saint Nom de Jésus, Purification, Transfiguration,
-Nativité de la sainte Vierge, Très Saint Rosaire. Seize sur dix-huit sont en blanc : l'habit ne peut pas tenir à la couleur
-liturgique, qui reste celle du jour sur l'arche.
+Décisions de l'utilisateur : dix-huit fêtes reçoivent un habit qui leur est propre (28 décembre) ; après la maquette de Noël, de
+Pâques et de l'Assomption : « Oui, mais plus riche », et « Toutes les octaves ». Ce lot s'appuie sur le socle
+`SOLENNITE_2026-12-28.md` (une seule mesure du rang, ornements gradués). Branche `claude/habits-de-fete`, PR ouverte : la fusion
+attend que l'utilisateur ait vu le résultat.
 
 ## Mécanisme
 
-- **Table livrée** `data/programme/habits.json` (copiée par `seed.mjs`, à côté d'`illustrations.json`) : pour chaque fête, `id`,
-  `nom`, `quand`, et facultativement `octave` et `dessin`.
-- **Mêmes conditions que le programme** : `quand` est un `Quand` (`programme/types.ts`), évalué par le `vaut()` existant
-  (`programme/quand.ts`). Aucun second moteur de règles. Les conditions portent sur le nom de l'office ou le code du temporal,
-  et suivent donc le calendrier du moteur : saint Joseph transféré est habillé le jour où il est célébré.
-- **Fonctions pures** (`app/src/lib/habits.ts`) : `feteDuJour(table, jour)` (la première entrée qui vaut) et
-  `habitDuJour(table, jour, actif)`. Même jour, même habit. Elles lisent le jour liturgique ; elles ne touchent ni `journee()`,
-  ni le contexte, ni la liste, ni un texte. Une fête sans `dessin` garde l'ornement gradué de sa solennité.
-- **Application** : `<html data-fete="noel">`. `lib/design/habits.css` ne redéfinit que des jetons `--hs-*` (chaque habit
-  déclare ses valeurs de jour et de nuit, trois règles communes les posent selon le thème, comme `tokens.css`) ; `Ornement.svelte`
-  dessine le parement et l'emblème de la fête.
-- **Désactivable** : `habitDuJour(…, actif = false)` ne rend rien. À la mise en service, un réglage gardé sur l'appareil
-  (`hs-habits`, dans `apparence.ts`, comme le mode église) et une ligne dans Réglages › Apparence ; activé par défaut ou non :
-  à décider par l'utilisateur. Un choix de thème ou de direction fait par l'utilisateur n'est jamais écrasé : l'habit se pose
-  par-dessus, pour le jour de la fête seulement, et s'en va le lendemain.
-- **Aperçu (maquette)** : `?habit=noel`, `?habit=paques`, `?habit=assomption` habillent l'app jusqu'à la fermeture de l'onglet ;
-  `?habit=jour` applique la table au jour montré (`/?date=2027-03-28&habit=jour`) ; `?habit=aucun` l'ôte. Sans ce paramètre,
-  l'app est exactement celle du socle.
+- **Table livrée** `data/programme/habits.json` (copiée par `seed.mjs`) : pour chaque fête `id`, `nom`, `quand`, `dessin`, et
+  `octave` quand elle en a une. Conditions du vocabulaire `Quand`, évaluées par le `vaut()` du programme : aucun second moteur de
+  règles. Elles portent sur le nom de l'office ou le code du temporal, et suivent donc le calendrier : saint Joseph transféré est
+  habillé le jour où il est célébré.
+- **Fonctions pures** (`app/src/lib/habits.ts`) : `feteDuJour(table, jour)` (la fête d'abord, sinon l'octave) et
+  `habitDuJour(table, jour, actif)`. Même jour, même habit. Ni `journee()`, ni le contexte, ni la liste, ni un texte ne sont touchés.
+- **Application** : `<html data-fete="noel">` et les variables de la fête (`--f-…` le jour, `--n-…` la nuit).
+  `lib/design/habits.css` ne redéfinit que des jetons `--hs-*` et des ornements.
+- **Dessins** (`lib/design/habits/`) : `motifs.ts` (les emblèmes, au trait et à l'aplat), `cadre.ts` (bandes, écoinçons),
+  `dessins.ts` (un habit par fête), `pieces.ts` (jetons et tuiles), `CadreFete.svelte` (le cadre, aux mesures de l'arche). Ce module
+  (13,5 Ko compressé) n'est chargé qu'un jour de fête ; il fait partie du téléchargement hors ligne.
+- **Réglage** : Réglages › Apparence › « Habit des grandes fêtes » (`hs-habits`), allumé d'office. Le thème et la direction choisis par
+  l'utilisateur ne sont jamais écrits par l'habit.
+- **Aperçu** : `?habit=noel` (un nom de `DESSINS`), `?habit=aucun` ; `?habit=jour` rend le calcul au calendrier.
 
 ## Ce qu'un habit change
 
-L'identité latine est prolongée, non remplacée : mêmes caractères, même arche, mêmes filets d'or, mêmes angles vifs.
-
-| Élément | Ce qui change |
+| Élément | Direction latine |
 | --- | --- |
-| **Parement** (bande du haut de l'écran, zone de l'encoche comprise) | une bande pleine à la teinte de la fête, semée de son motif, comme le devant d'autel change avec la fête ; à la place du rinceau de vigne |
-| **Jetons** | fond, surfaces, filets, teinte des liens et des boutons (`--hs-lapis`), or de la nuit ; le jour garde un fond clair, la nuit un fond profond |
-| **Emblème** | dans le filet à fleuron de toutes les pages, et au pied de l'arche du jour à la place du laurier |
-| **Arche du jour** | la couleur liturgique reste ; sur le blanc, le nom de la fête prend la teinte de l'habit ; un filet de cette teinte cerne l'arche |
+| **Bandeau** | la bande du haut, à la teinte de la fête, semée de ses motifs |
+| **Cadre de l'arche** | bande historiée autour du cintre et le long des montants, écoinçons, clef, pied ; repris autour du tableau d'une prière |
+| **Fond** | un semis très pâle en tête de page, qui s'efface avant le texte |
+| **Lettrine** | un carré à la couleur du parement, le motif aux angles et, pâle, sous la lettre |
+| **Séparateurs** | le motif de la fête dans les filets et entre les moments du jour |
+| **Cartes de communion, barre d'onglets** | bordure et frise de la fête |
+| **Jetons** | fond, surfaces, filets, liens, bouton principal ; or de la nuit |
 
-Ne changent jamais : le texte des prières et des rubriques, le rouge des rubriques (℣, ℟, titres en rubrique), la couleur
-liturgique, les œuvres (celles du jour, déjà choisies par `illustrations.json` : œuvres anciennes du domaine public, créditées),
-la composition de la journée.
+**Direction grecque** : le tapis de fleurs, le linteau et les bandeaux des moments gardent leur dessin ; les motifs de la fête y
+alternent avec la fleur, à ses couleurs. Pas d'arche historiée : le manuscrit grec n'en a pas.
 
-### Trois caractères
+Ne changent jamais : les textes, le rouge des rubriques, la couleur liturgique de l'arche (rouge à la Pentecôte et aux Apôtres), les
+œuvres (`illustrations.json`), la composition de la journée. En mode église le semis est ôté. À l'impression : ni bandeau, ni semis ;
+la lettrine, les séparateurs et la bordure des cartes restent. Aucune animation n'est ajoutée.
 
-| Fête | Idée | Jour | Nuit | Parement | Emblème |
+### Les dix-huit habits et leurs modèles
+
+Les motifs sont redessinés d'après les modèles nommés ; ce ne sont pas des reproductions, et l'app ne les présente pas comme des
+œuvres anciennes. Les modèles sont nommés d'après des œuvres connues ; ils n'ont pas été relevés sur une reproduction jointe au dépôt.
+
+| Fête | Jour : fond, teinte, parement | Nuit : fond, accent, parement | Modèle | Nom / surface, jour | Accent / surface, nuit |
 | --- | --- | --- | --- | --- | --- |
-| **Noël** | la nuit de la Nativité | nacre `#faf5ef`, paille `#efe5cd`, bleu de minuit `#1f2b6f` | minuit `#0c1130`, or `#ecd08a` | azur `#151d52` semé d'étoiles d'or | l'étoile à huit rais |
-| **Pâques** | Lumen Christi | blanc de lin `#fffcf4`, or pâle `#f6e8c4`, rouge de la bannière `#a3182b` | nuit de la veillée `#191206`, flamme `#f3cc72` | or `#f1dc9f` : Α, la croix aux cinq grains, Ω | la croix du cierge pascal entre Α et Ω |
-| **Assomption** | Signum magnum (Apoc. XII, 1) | blanc de lys `#f9f8f4`, azur pâle `#e2e9f6`, azur marial `#25469a` | bleu royal `#0f1f52`, or `#f0d690` | azur `#2a4c9d` : lys blancs et étoiles d'or | cinq étoiles de la couronne, sur un lys |
+| Immaculée Conception | `#f8fafb`, `#2f5f9e`, `#dbe6f4` | `#0d2138`, `#cfe0f5`, `#244c78` | la Vierge aux emblèmes des litanies (« Tota pulchra »), Heures de Thielman Kerver, Paris, 1505 | 5,4 | 9,7 |
+| Noël | `#faf5ef`, `#1f2b6f`, `#151d52` | `#0c1130`, `#ecd08a`, `#1b2566` | voûte étoilée de la chapelle Scrovegni, Giotto, Padoue, v. 1305 | 10,3 | 10,4 |
+| Circoncision | `#faf5ef`, `#8c1f33`, `#efe0c2` | `#17102a`, `#f0c890`, `#3c1a36` | l’octogone des fonts, baptistère du Latran, Ve siècle : le huitième jour | 7,1 | 10,0 |
+| Très Saint Nom de Jésus | `#fffaf0`, `#1c3d86`, `#e2ab45` | `#0e1a33`, `#f5c65c`, `#b98a33` | la tablette du saint Nom de saint Bernardin de Sienne, v. 1424 | 8,5 | 8,9 |
+| Épiphanie | `#faf7ef`, `#0b5f6b`, `#0b5461` | `#06232a`, `#edc97a`, `#0f5d6a` | couronnes et orfroi de l’Adoration des Mages, Gentile da Fabriano, 1423 | 5,9 | 8,1 |
+| Purification | `#f8f7f3`, `#46597a`, `#35475f` | `#131b26`, `#f6d58d`, `#3a4d68` | le cierge et les tourterelles de la Purification, Très Riches Heures du duc de Berry, v. 1411-1416 | 5,8 | 9,8 |
+| Saint Joseph | `#fbf6ea`, `#6e4a1c`, `#5c3d18` | `#1c140d`, `#e9c98a`, `#54391a` | la verge fleurie du Mariage de la Vierge, Raphaël, 1504 | 6,3 | 9,6 |
+| Pâques | `#fffcf4`, `#a3182b`, `#f1dc9f` | `#191206`, `#f3cc72`, `#3a290a` | chandelier pascal de Saint-Paul-hors-les-Murs, Nicolò d’Angelo et Pietro Vassalletto, fin du XIIe siècle ; croix, grains, Α et Ω du cierge pascal | 6,3 | 10,4 |
+| Ascension | `#f6fafb`, `#23638c`, `#2f7ba5` | `#0a2233`, `#ffe0a0`, `#235b7c` | nuées en ligne nébulée des livres d’heures (Très Riches Heures du duc de Berry, v. 1411-1416) | 5,4 | 10,0 |
+| Pentecôte | `#fdf6ec`, `#a81e14`, `#9e1b12` | `#260905`, `#f9b65a`, `#a3200f` | la Pentecôte des Évangiles de Rabbula, 586 : la colombe, une flamme sur chaque tête | 5,9 | 9,1 |
+| Fête-Dieu | `#fbf7ec`, `#6b2350`, `#4d1f3f` | `#1d0a18`, `#e9cf8a`, `#5b2549` | l’ostensoir et l’autel de la Dispute du Saint-Sacrement, Raphaël, 1509-1510 ; blé et vigne des parements eucharistiques | 8,5 | 10,8 |
+| Sacré-Cœur | `#fff9f5`, `#ad1230`, `#7d0d22` | `#1f0509`, `#ff9aa2`, `#86112a` | l’image du Cœur vénérée au noviciat de Paray-le-Monial par sainte Marguerite-Marie, 1685 | 5,8 | 8,4 |
+| Saints Pierre et Paul | `#fbf5ef`, `#8a2b1e`, `#7a2a1f` | `#200e0a`, `#f0b79c`, `#7d2d21` | la Remise des clefs, Pérugin, 1481-1482 ; les chaînes gardées à Saint-Pierre-aux-Liens | 6,7 | 9,0 |
+| Transfiguration | `#fffefa`, `#76540e`, `#fbf1d0` | `#171a2e`, `#f7e7b8`, `#dccb98` | la mandorle à rais de la Transfiguration, mosaïque de Sainte-Catherine du Sinaï, VIe siècle | 6,0 | 11,4 |
+| Assomption | `#f9f8f4`, `#25469a`, `#2a4c9d` | `#0f1f52`, `#f0d690`, `#2545a0` | semé de lis des vitraux et des sceaux (France ancien) ; la Vierge au croissant, Albert Dürer, v. 1498 | 7,1 | 8,7 |
+| Nativité de la sainte Vierge | `#fdf7f5`, `#a03a5e`, `#f5d6d9` | `#230d17`, `#f6bccb`, `#5a2138` | l’arbre de Jessé, vitrail de Chartres, v. 1150 | 5,2 | 9,5 |
+| Très Saint Rosaire | `#fbf6ef`, `#17573f`, `#154a3c` | `#081f18`, `#f2b9c2`, `#17513f` | les couronnes de roses de la Fête du Rosaire, Albert Dürer, 1506 | 7,1 | 8,0 |
+| Toussaint | `#fbf8ec`, `#4d5a16`, `#525f1d` | `#14190a`, `#ead184`, `#4c5a1e` | les rangs de saints nimbés de la prédelle de Fiesole, Fra Angelico, v. 1423-1424 | 6,2 | 9,5 |
 
-Les motifs sont dessinés au trait dans le vocabulaire de l'app (`Ornement.svelte`) : ce ne sont pas des images, et rien n'est
-présenté comme une œuvre ancienne.
+Contrastes calculés ; le test vérifie, pour chaque fête, jour et nuit : encre, encre douce, liens, rubrique, or de texte, bouton,
+lettrine, tous à 4,5 au moins.
 
-### Contrastes (WCAG, calculés)
+## Octaves (calendrier de 1954)
 
-| Habit | Encre / fond | Encre douce / fond | Liens / fond | Rubrique / fond | Or de texte / fond | Nom / arche | Motif / parement |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Noël, jour | 13,9 | 6,7 | 11,9 | 7,6 | 4,7 | 12,6 | 9,8 |
-| Noël, nuit | 15,6 | 10,0 | 12,3 | 9,3 | 10,9 | 9,1 | 9,3 |
-| Pâques, jour | 14,7 | 7,1 | 7,5 | 7,5 | 4,9 | 7,6 | 5,7 |
-| Pâques, nuit | 16,2 | 10,0 | 12,1 | 9,3 | 12,0 | 5,5 | 9,1 |
-| Assomption, jour | 14,2 | 6,8 | 8,2 | 7,7 | 4,7 | 8,5 | 5,6 |
-| Assomption, nuit | 13,9 | 9,6 | 11,0 | 8,8 | 9,6 | 6,1 | 6,0 |
+L'habit dure tant que l'office du jour est celui de l'octave ; il cède dès qu'une autre fête l'emporte.
 
-Sur les surfaces (panneaux), l'encre douce reste au-dessus de 5,8 et les liens au-dessus de 6,3. Tout dépasse 4,5.
+| Sorte | Fêtes |
+| --- | --- |
+| Privilégiée de 1er ordre | Pâques, Pentecôte |
+| Privilégiée de 2e ordre | Épiphanie, Fête-Dieu |
+| Privilégiée de 3e ordre | Noël, Ascension, Sacré-Cœur |
+| Commune | Immaculée Conception, saints Pierre et Paul, Assomption, Toussaint |
+| Simple | Nativité de la sainte Vierge |
+| Sans octave | Circoncision, Très Saint Nom de Jésus, Purification, saint Joseph (19 mars), Transfiguration, Très Saint Rosaire |
 
-## Ce qui reste à décider et à faire
+Jours habillés, fêtes et octaves ensemble : de 59 à 65 par an sur les six années générées.
 
-1. **L'accord de l'utilisateur sur les trois maquettes** (planche et captures), avant toute fusion.
-2. Octaves : la recommandation est de garder l'habit pendant les octaves de Pâques et de la Pentecôte seulement (champ
-   `octave`, testé, vide dans la table).
-3. Les quinze autres habits, un à la fois ; les deux fêtes en rouge (Pentecôte, saints Pierre et Paul) demandent une arche rouge.
-4. La direction grecque : rien n'y est dessiné ; `data-fete` n'y a aucun effet.
-5. Le réglage « Habit des grandes fêtes » (Réglages › Apparence), la couleur de l'app installée (`theme-color`), le mode église
-   (le parement y est-il masqué comme le bandeau ?), l'écran d'accueil, l'impression, le bureau en livre ouvert.
-6. Tests de bout en bout à écrire à la mise en service : chaque fête de la table porte son habit sur l'année, contrastes AA
-   par habit, jour et nuit.
+### Cas à confirmer par l'utilisateur
 
-## Tests de la maquette
+1. **2e et 3e dimanches après la Pentecôte** : l'office est du dimanche, en blanc, avec mémoire de l'octave (Saint-Sacrement,
+   Sacré-Cœur). L'habit est **gardé**.
+2. **Autres dimanches dans une octave commune** (Assomption, Toussaint, Apôtres, et l'Avent pour l'Immaculée Conception) : l'office
+   est du dimanche, en vert ou en violet, l'octave n'est que commémorée. **Pas d'habit.**
+3. **Sainte Famille** dans l'octave de l'Épiphanie : c'est une autre fête, l'habit cède.
+4. **Octave de Noël** : saint Étienne, saint Jean, les Innocents, saint Thomas et saint Sylvestre ont leur office ; l'habit de Noël ne
+   revient que le 30 décembre ou le dimanche dans l'octave (un ou deux jours). Le 1er janvier a son propre habit.
+5. **Quasimodo** est compté comme jour octave de Pâques : habit gardé. **Quatre-Temps de la Pentecôte** : gardés aussi.
+6. **Vendredi après l'octave de l'Ascension** : hors de l'octave, pas d'habit.
+7. **Octave simple de la Nativité de la sainte Vierge** : un seul jour, le samedi dans l'octave, trois années sur six.
 
-`app/src/lib/habits.test.ts` : dix-huit fêtes, chacune trouvée une fois par année liturgique dans les six années générées ;
-douze de 1re classe et six de 2e classe d'après le calendrier ; Noël, Pâques et l'Assomption habillés ; translation de saint
-Joseph ; désactivation ; octave.
+## Correction jointe
+
+Sur les pages de prière, un lien de retour long passait sous le bouton du profil : il va maintenant à la ligne avant lui (`app.css`).
+
+## Limites connues
+
+- La Circoncision et le Saint Nom de Jésus partagent le même tableau (table des illustrations, non modifiée ici).
+- Le tableau de saint Joseph est sombre ; l'habit n'y change rien.
+
+## Tests
+
+- `app/src/lib/habits.test.ts` : dix-huit fêtes trouvées une fois par année, rang, translation, octaves sur les six années (jamais
+  au-delà des huit jours, aucun jour nommé « octave » oublié, même couleur), habits distincts, dessins bien formés, contrastes.
+- `app/tests/e2e/habits.spec.ts` : deux directions, jour et nuit, rien ne déborde, octave, réglage, lien de retour, mouvement réduit.
