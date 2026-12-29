@@ -226,6 +226,13 @@ L'exemplaire d'archive.org est de **H. Oudin (Paris et Poitiers)**, non de Mame 
 table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui du Petit bréviaire du Sacré-Cœur, image à fournir
 (`A_FOURNIR.md`). Non traités : « Coeur » sans ligature, capitales sans accents.
 
+## Coquilles de la bibliothèque (29 déc., branche `claude/coquilles-bibliotheque`)
+
+Décision : une coquille évidente du livre est corrigée (forme imprimée gardée dans `note_interne`), une orthographe ancienne est gardée,
+un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
+`docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée. **Reste** : le reste de la bibliothèque, par
+tranches de trente pièces environ, et le Petit bréviaire du Sacré-Cœur (image à fournir).
+
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
 Demande de l'utilisateur : une app supprimée puis réinstallée doit retrouver ses données. Décision : courriel et mot de passe ; mot de

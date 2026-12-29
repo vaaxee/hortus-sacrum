@@ -1,0 +1,89 @@
+{
+ "note": "Coquilles de la bibliothèque (demande du 29 déc. 2026). « impossibles » : formes qui ne sont d’aucune langue, retirées des prières, qui ne doivent pas revenir. « gardees » : graphies ou mots vus sur l’image et laissés tels quels, qu’une correction ne doit pas moderniser. « a_voir » : pièces où une forme impossible reste, faute d’avoir encore regardé la page ; la liste ne peut que raccourcir.",
+ "impossibles": [
+  "maitenant",
+  "persecuté",
+  "Joséph",
+  "Bienheurenx",
+  "hèlas",
+  "malhenreux",
+  "Jèsus",
+  "cèlébrer",
+  "rèclamer",
+  "qni",
+  "mriage",
+  "vousobéissant",
+  "votreâme",
+  "vclonté",
+  "que'lle",
+  "colomnie",
+  "satisfations",
+  "dogili",
+  "increé",
+  "prendrle",
+  "alarmêe",
+  "saluér",
+  "grâtia",
+  "jubiliation",
+  "conconservions",
+  "cooporé",
+  "bienheureureux",
+  "annnée",
+  "autérités",
+  "jusquà",
+  "glorieure",
+  "consolatien",
+  "emflammez",
+  "exercises",
+  "aptôtre",
+  "lenr",
+  "daas",
+  "uous",
+  "ponr",
+  "natnrelle",
+  "jonrs",
+  "snnctissima",
+  "pchés",
+  "nons",
+  "vons",
+  "Afiin",
+  "résurrec-",
+  "exerciée",
+  "seule-seulement"
+ ],
+ "gardees": {
+  "liguori:meditations-noel-epiphanie": [
+   "récidifs"
+  ],
+  "liguori:neuvaine-saint-esprit": [
+   "Seigneri"
+  ],
+  "liguori:meditations-avent": [
+   "Convivificavit"
+  ],
+  "gertrude:a-saint-benoit": [
+   "exale"
+  ],
+  "neuvaines-1886:annonciation": [
+   "suprème"
+  ],
+  "neuvaines-1886:purification": [
+   "sentites"
+  ]
+ },
+ "a_voir": {
+  "qni": [
+   "catherine1892:priere-19-chaire-saint-pierre"
+  ],
+  "vons": [
+   "anselme1848:t2-meditation-52-merites-et-grandeurs-de-marie",
+   "catherine1892:priere-26-apres-accident-septuagesime"
+  ],
+  "nons": [
+   "liguori1841:therese-8"
+  ],
+  "glorieure": [
+   "bonaventure1846:psautier-lundi"
+  ]
+ }
+}
