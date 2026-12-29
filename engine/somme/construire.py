@@ -12,7 +12,8 @@ retirés (les notes de Lachat ne sont pas reprises) ; espaces normalisées autou
 « (Conclusion. — …) », résumé ajouté par les éditeurs modernes et absent du latin léonin, n'est pas repris.
 
 Usage : python3 -I construire.py <R.json> <corrections_fr.txt> <LA.json> <titres_la.json> <pages.json> <dossier data/somme>
-pages.json : {"1": [6, 36], "2": [37, 50]} : pages du scan de chaque question.
+pages.json : {"1": [6, 36], "2": [37, 50]} : pages du scan de chaque question. Un fichier qui ne contient que
+quelques questions ne reconstruit qu'elles ; les autres entrées de index.json sont gardées.
 """
 
 import collections
@@ -217,7 +218,9 @@ def main():
         p0, p1 = PAGES[q]
         lignes = []
         for n in range(p0, p1 + 1):
-            lignes += [dict(l, page=n) for l in lignes_corrigees(R[n], cor)]
+            # q. 12 et suivantes : la page entière est dans corrections_fr.txt, R.json n'est plus nécessaire
+            page = R.get(n) or {'page': n, 'lignes': [{'t': ''}] * (1 + max(int(k.rstrip('+')) for k in cor[n]))}
+            lignes += [dict(l, page=n) for l in lignes_corrigees(page, cor)]
         # une question commence sur sa page, une autre peut finir avant : on coupe aux intitulés
         debut = next(i for i, l in enumerate(lignes) if re.match(r'QUESTION\b', l['t']))
         lignes = lignes[debut:]
@@ -301,6 +304,11 @@ def main():
         }
         json.dump(doc, open(f'{dest}/Ia-{int(q):02d}.json', 'w'), ensure_ascii=False, indent=1)
         print(f'q. {q} : {len(articles)} articles')
+    # questions non reconstruites cette fois : leurs entrées d'index sont gardées
+    chemin = f'{dest}/index.json'
+    if os.path.exists(chemin):
+        index += [e for e in json.load(open(chemin))['articles'] if str(e['question']) not in PAGES]
+    index.sort(key=lambda e: (e['question'], e['article']))
     json.dump({'note': 'Ordre de lecture de la Somme théologique (un article par jour, à la suite).',
                'articles': index}, open(f'{dest}/index.json', 'w'), ensure_ascii=False, indent=1)
 
