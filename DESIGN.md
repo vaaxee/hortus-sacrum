@@ -247,7 +247,8 @@ base qui portent les palmettes (tapis, pylè, onglet actif), comme dans les éva
 **Accent :** Almendra (nom du mois du calendrier, marque « Hortus Sacrum » au bureau) ; IM Fell English (classe
 `imprime`, peu employée)
 **Titres de la grecque :** Caudex 400, droit, chasse 0,02 em, pour les titres de page et de section, la marque et la lettrine ; ℣ et ℟
-restent en EB Garamond. L'italique des titres, quand il en faut, est celui de Cormorant.
+restent en EB Garamond. L'italique des titres, quand il en faut, est celui du texte, EB Garamond (Caudex n'en a pas ; depuis le
+28 déc. 2026, plus celui de Cormorant, qui paraissait d'une autre main).
 
 **Character :** Un Garamond de livre de prières, servi en chiffres elzéviriens, avec un Cormorant aux capitales
 largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indications de mécanique (compteurs, aide).

@@ -112,7 +112,8 @@
 	src: url('/polices/notosanssymbols2-croix.woff2') format('woff2');
 	unicode-range: U+2719;
 }
-/* direction grecque (grecque.css) : Caudex pour les titres, qui n'a pas ici d'italique ; elle est celle de Cormorant */
+/* direction grecque (grecque.css) : Caudex pour les titres, qui n'a pas ici d'italique ; elle est celle du texte courant,
+   EB Garamond, pour qu'un titre penché ne paraisse pas d'une autre main que la page */
 @font-face {
 	font-family: 'Titre grec';
 	font-style: normal;
@@ -125,5 +126,5 @@
 	font-style: italic;
 	font-weight: 400;
 	font-display: swap;
-	src: url('/polices/cormorantgaramond-500-italic.woff2') format('woff2');
+	src: url('/polices/ebgaramond-400-italic.woff2') format('woff2');
 }
