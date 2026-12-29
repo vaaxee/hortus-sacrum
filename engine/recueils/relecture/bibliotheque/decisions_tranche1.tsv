@@ -1,0 +1,87 @@
+# Première tranche (29 déc. 2026) : pièces branchées sur la journée. Chaque ligne a été vue sur l'image du livre.
+# pièce	vue du scan	passage livré	passage corrigé	nature : lecture = le livre est juste, la machine a mal lu ; livre = coquille imprimée, évidente
+beringer:neuvaine-trinite	n355	ce pieux exerciée de	ce pieux exercice de	livre
+bureaueuch:neuvaine-saint-sacrement	n8	pour vous, aimer vous servir	pour vous aimer, vous servir	lecture
+bureaueuch:neuvaine-saint-sacrement	n8	face à face, je soit à jamais	face à face, je sois à jamais	livre
+bureaueuch:neuvaine-saint-sacrement	n10	*Laude ac gratiæ	*Laudes ac gratiæ	livre
+bureaueuch:neuvaine-saint-sacrement	n16	Réalisez maitenant	Réalisez maintenant	livre
+confreriejoseph:mois-saint-joseph	n99	Jésus persecuté	Jésus persécuté	livre
+confreriejoseph:mois-saint-joseph	n101	saint Joséph	saint Joseph	livre
+confreriejoseph:mois-saint-joseph	n101	Bienheurenx	Bienheureux	livre
+confreriejoseph:mois-saint-joseph	n102	Mais hèlas	Mais hélas	livre
+confreriejoseph:mois-saint-joseph	n104	repos éternel.. *Pater	repos éternel. *Pater	livre
+confreriejoseph:mois-saint-joseph	n108	quels sublimes vertus	quelles sublimes vertus	livre
+confreriejoseph:mois-saint-joseph	n110	malhenreux	malheureux	livre
+confreriejoseph:mois-saint-joseph	n113	à Jèsus-Christ	à Jésus-Christ	livre
+confreriejoseph:mois-saint-joseph	n113	cèlébrer	célébrer	livre
+confreriejoseph:mois-saint-joseph	n113	rèclamer	réclamer	livre
+confreriejoseph:neuvaine-fetes-saint-joseph	n68	espèce qni	espèce qui	livre
+confreriejoseph:neuvaine-fetes-saint-joseph	n68	sauvé Jèsus	sauvé Jésus	livre
+confreriejoseph:prieres-fetes-saint-joseph	n70	son mriage	son mariage	livre
+gertrude:hostie-divine	PDF 194	vousobéissant	vous obéissant	livre
+gertrude:salut-membres-de-jesus	PDF 208	Je voue salue	Je vous salue	livre
+gertrude:salut-membres-de-jesus	PDF 211	votreâme	votre âme	livre
+immaculee1855:octave-actions-de-graces	n131	la vclonté	la volonté	livre
+immaculee1855:octave-actions-de-graces	n131	très-bonne Mere	très-bonne Mère	livre
+immaculee1855:octave-actions-de-graces	n132	tres-précieuse	très-précieuse	livre
+immaculee1855:octave-actions-de-graces	n137	que'lle	qu'elle	livre
+juillet1878:neuvaine-sainte-anne	n198	non seule-seulement	non seulement	livre
+juillet1878:neuvaine-sainte-anne	n213	Marie, à été la plus	Marie, a été la plus	livre
+juillet1878:neuvaine-sainte-anne	n215	d'ailleur que	d'ailleurs que	livre
+juillet1878:neuvaine-sainte-anne	n229	colomnie	calomnie	livre
+juillet1878:neuvaine-sainte-anne	n229	les grâces dons nous	les grâces dont nous	livre
+juillet1878:neuvaine-sainte-anne	n230	main droite à donné	main droite a donné	livre
+liguori:meditations-avent	n49	Filius Dei, est dissolvat	Filius Dei, ut dissolvat	livre
+liguori:meditations-avent	n57	« Il nous aimés	« Il nous a aimés	livre
+liguori:meditations-avent	n59	propre faiblesse, Mais	propre faiblesse. Mais	livre
+liguori:meditations-avent	n77	audierant ex viderant	audierant et viderant	livre
+liguori:meditations-noel-epiphanie	n145	mes satisfations	mes satisfactions	livre
+liguori:meditations-noel-epiphanie	n171	me dogili*	me diligo*	livre
+liguori:neuvaine-saint-esprit	n322	parce qu'i tempère	parce qu'il tempère	livre
+liguori:neuvaine-saint-esprit	n322	bienfaisante osée	bienfaisante rosée	livre
+liguori:neuvaine-saint-esprit	n331	l'Amour increé	l'Amour incréé	lecture
+liguori:neuvaine-saint-esprit	n337	prendrle a résolution	prendre la résolution	livre
+neuvaines-1886:annonciation	n32	de notre annonciation	de votre annonciation	livre
+neuvaines-1886:annonciation	n35	me repenti rdu	me repentir du	livre
+neuvaines-1886:annonciation	n35	alarmêe	alarmée	livre
+neuvaines-1886:annonciation	n35	saluér	saluer	livre
+neuvaines-1886:annonciation	n35	je vous salut,	je vous salue,	livre
+neuvaines-1886:annonciation	n35	grâtia plena	gratia plena	livre
+neuvaines-1886:nativite	n31	jubiliation	jubilation	livre
+neuvaines-1886:purification	n37	du Père, et de Fils	du Père, et du Fils	livre
+neuvaines-1886:purification	n38	quarante jour furent	quarante jours furent	livre
+neuvaines-1886:purification	n38	conconservions	conservions	livre
+neuvaines-1886:purification	n39	soyons préservé à	soyons préservés à	livre
+neuvaines-1886:purification	n39	afin qu'ils les remplisse	afin qu'il les remplisse	livre
+neuvaines-1886:purification	n39	cooporé	coopéré	livre
+neuvaines-1886:purification	n41	aussi présentes avec	aussi présentés avec	livre
+tiersordre1867:neuvaine-saint-francois	n45	bienheureureux	bienheureux	lecture
+tiersordre1867:neuvaine-saint-francois	n47	l'annnée	l'année	livre
+tiersordre1867:neuvaine-saint-francois	n47	autérités	austérités	livre
+tiersordre1867:neuvaine-saint-francois	n48	jusquà	jusqu'à	livre
+tiersordre1867:neuvaine-saint-francois	n50	source glorieure	source glorieuse	livre
+tiersordre1867:neuvaine-saint-francois	n51	consolatien	consolation	livre
+tiersordre1867:neuvaine-saint-francois	n54	emflammez	enflammez	livre
+tiersordre1867:neuvaine-saint-francois	n55	les exercises	les exercices	livre
+xavier1880:considerations-neuvaine	n35	aptôtre	apôtre	livre
+xavier1880:considerations-neuvaine	n71	hommes de tons les	hommes de tous les	livre
+xavier1880:considerations-neuvaine	n72	lenr propre pére	leur propre père	livre
+xavier1880:considerations-neuvaine	n76	daas	dans	livre
+xavier1880:considerations-neuvaine	n78	uous êtes	vous êtes	livre
+xavier1880:considerations-neuvaine	n82	ponr les	pour les	livre
+xavier1880:considerations-neuvaine	n84	natnrelle	naturelle	livre
+xavier1880:considerations-neuvaine	n87	qui ue gouverne	qui me gouverne	livre
+xavier1880:considerations-neuvaine	n90	les jonrs	les jours	livre
+xavier1880:considerations-neuvaine	n91	snnctissima	sanctissima	livre
+xavier1880:considerations-neuvaine	n97	serviteur, saint Francois-Xavier	serviteur, saint François-Xavier	livre
+xavier1880:considerations-neuvaine	n97	vie de saint Francois-Xavier	vie de saint François-Xavier	livre
+xavier1880:considerations-neuvaine	n102	Seigneur, ie veux	Seigneur, je veux	livre
+xavier1880:litanies-saint-francois-xavier	n51	Saint France-Xavier	Saint François-Xavier	livre
+xavier1880:litanies-saint-francois-xavier	n51	la résurrec- des morts	la résurrection des morts	livre
+xavier1880:litanies-saint-francois-xavier	n55	les pchés	les péchés	livre
+xavier1880:litanies-saint-francois-xavier	n57	écoutez-nons	écoutez-nous	livre
+xavier1880:litanies-saint-francois-xavier	n57	Afiin que	Afin que	livre
+confreriejoseph:mois-saint-joseph	n098	une tendre\npiété	une tendre piété	lecture
+confreriejoseph:mois-saint-joseph	n104	obéissant\net docile	obéissant et docile	lecture
+confreriejoseph:mois-saint-joseph	n107	de ce\nmonde	de ce monde	lecture
+confreriejoseph:mois-saint-joseph	n110	imperfections, afin\nque	imperfections, afin que	lecture
