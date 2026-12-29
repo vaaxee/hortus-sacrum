@@ -1,28 +1,55 @@
-# Direction « française » : trois partis en maquette (lot 12)
+# Direction « française » : « le vitrail et le missel »
 
-État au 28 décembre 2026. **Rien n'est décidé, rien de visible n'est livré** : ce document présente trois partis pour
-une troisième direction artistique, demandée ainsi : en sombre un style **gothique**, en clair un style **classique
-français**, avec une palette propre. Les maquettes sont faites dans l'app réelle, derrière un paramètre d'aperçu ; le
-choix revient à l'utilisateur, sur captures. La seconde moitié décrit le préalable technique (sans effet visible) qu'il
-faudra livrer avant d'accueillir une troisième direction ; il n'est pas codé.
+État au 29 décembre 2026 : **le parti A est choisi par l'utilisateur et livré** (branche
+`claude/direction-francaise-maquettes`), à côté de la latine et de la grecque, dans Profil › Apparence › « Française ».
+La latine reste la direction d'office ; le réglage de personne n'est changé. Les partis B et C, leurs polices, leurs
+images et le paramètre `?apercu=` ont été retirés du code : ils ne survivent que dans ce document (§ 3) et dans
+l'historique de la branche.
 
-## 1. Voir les maquettes
+## 1. Ce qui est livré
 
-| Adresse                                  | Effet                                                                                      |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------ |
-| `?apercu=fa`, `?apercu=fb`, `?apercu=fc` | habille l'onglet ouvert avec le parti A, B ou C (gardé pour la session de l'onglet)        |
-| `?apercu=non`                            | retire l'habillage                                                                         |
-| `&arche=cintre`                          | en sombre, garde le plein cintre au lieu de l'arc brisé (A) ou de l'accolade (B)           |
-| `&oeuvres=fr`                            | montre l'œuvre française retenue pour la maquette, sur Aujourd'hui et en tête d'une prière |
+| Quoi                                        | Où                                                                                                       |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Jetons, titres, arche, lettrine, impression | `app/src/lib/design/francaise.css` ; motifs dans `app/src/lib/design/francais/*.svg`                     |
+| Choix, validation, thème résolu             | `app/src/lib/apparence.ts` (`DIRECTIONS`, `lireDirection`, `data-clarte`), `app/src/app.html`, `sync.ts` |
+| Motifs des composants                       | classes `da-francaise`, `fr-jour`, `fr-nuit` : `Ornement`, `Arche`, `Case`, `Souffle`, l'onglet actif    |
+| Première ouverture                          | `ouverture/arche.ts` : troisième forme, l'arc brisé (sombre) ; les rameaux sur le plein cintre (clair)   |
+| Œuvres                                      | `illustrations.json` : clé `francaises` (50) et marque `fr` sur le fonds commun ; `selonDirection()`     |
+| Police                                      | `app/static/polices/pirataone-400-normal.woff2` (13 Ko), licence OFL jointe ; demandée en sombre seul    |
+| Tests                                       | `apparence.test.ts`, `illustrations.test.ts`, `parcours.test.ts`, `tests/e2e/francaise.spec.ts`          |
 
-Exemples : `/?date=2027-01-01&apercu=fa&oeuvres=fr`, `/prieres/desgenettes%3Apriere-salut-de-la-france?apercu=fc&oeuvres=fr`.
-Le clair et le sombre suivent le réglage Thème (ou l'appareil). L'habillage se pose sur la direction latine ; en
-direction grecque il ne fait rien.
+**L'arche dit le rang**, avec la mesure commune `solennite()` :
 
-Fichiers : `app/src/lib/design/apercu/` (`francaise.ts`, `francaise.css`, `formes/`, `polices/`, `oeuvres/`), et un
-appel dans `app/src/routes/+layout.svelte`. Sans le paramètre, ni la feuille, ni les polices, ni les images ne sont
-demandées (import dynamique). L'aperçu n'écrit ni `hs-da` ni `hs-theme` : aucun réglage n'est touché, rien n'est
-synchronisé.
+| Degré         | Clair (cadre droit à réglure)                                  | Sombre (verrière en arc brisé)                              |
+| ------------- | -------------------------------------------------------------- | ----------------------------------------------------------- |
+| nue (Triduum) | le filet de l'arche, sans cadre                                | deux filets d'or, sans verre                                |
+| ordinaire     | un trait rouge, un losange à chaque écoinçon                   | bordure de pièces bleues et rouges serties de plomb et d'or |
+| 2e classe     | double réglure, fleurons typographiques noir et rouge          | un rang de perles d'or à l'intérieur de la bordure          |
+| 1re classe    | troisième réglure, noire ; fleur de lis aux écoinçons, laurier | fleurs de lis aux deux pieds, quatre-feuilles sous le nom   |
+
+La couleur liturgique de l'arche, le nom du jour et `journee()` ne sont pas touchés.
+
+**La lettre de forme** (Pirata One) ne paraît qu'en sombre, sur le titre de page (`h1`), le nom du mois et la lettrine. Tout le
+reste, prières comprises, est en EB Garamond. Un titre de plus de 60 signes (`h1.long`, une phrase entière de recueil) passe en
+romain de lecture, en bas de casse, dans les deux clartés : huit lignes de gothique ou onze de capitales se lisaient mal.
+
+**Les œuvres.** Quand le sujet du jour a une œuvre faite en France, c'est elle que l'on voit (même règle, même tirage
+déterministe que les fonds d'or de la grecque) ; sinon, l'œuvre du fonds commun. Mesuré sur 2025-2026 : une œuvre française
+84 % des jours, 122 œuvres différentes. Sans œuvre française pour l'instant : purgatoire, Sacré-Cœur, Circoncision,
+Transfiguration. Poids : environ 2,9 Mo de plus dans le téléchargement d'avance des vignettes, pour tous, comme les fonds d'or.
+
+**L'arc brisé et les cadrages** : l'arc est un masque (`ogive.svg`, rayon 0,8 de la largeur) sur une niche un peu plus haute
+(1 : 1,14). Relevé fait sur les 364 jours de l'année 2026-2027, au téléphone de 360 px : aucun texte ne sort de la verrière.
+
+**L'impression** prend toujours le clair, même demandée depuis le sombre : les règles de nuit sont écrites pour l'écran.
+
+**Les fêtes** (branche `claude/habits-de-fete`, PR 269, non fusionnée) : toute la forme et le cadre de l'arche s'écrivent sur
+`.arche.pyle:not(.en-fete)`. Un habit de fête qui pose cette classe retrouve l'arche en plein cintre, sans cadre français, et peut
+l'habiller. Reste à faire avec lui : décider si l'habit suit l'arc brisé en sombre.
+
+Écarts avec la maquette : les croix pattées remontent au-dessus du pied de la verrière ; le verre est réservé au bandeau du haut et
+à l'arche, les bandes dans la page sont au trait ; la seconde bande en tête du mois est ôtée ; l'onglet change de forme par un second
+tracé, et non par la propriété `d` que Safari n'applique pas.
 
 ## 2. Ce que les trois partis ont en commun
 
@@ -39,7 +66,7 @@ synchronisé.
 - **Motifs** : croix, lis, feuillages, fleurs, perles, laurier, remplages. Tous sont redessinés d'après un type
   d'ornement ; aucun n'est copié d'une page précise, aucun symbole étranger à la tradition catholique.
 
-## 3. Les trois partis
+## 3. Les trois partis présentés (le A est retenu)
 
 ### A. « Le vitrail et le missel »
 
@@ -148,7 +175,7 @@ Arche blanche des fêtes (fond propre à chaque parti, encre sombre) : encre dou
 6,92. Lettrines (grand texte) : de 4,88 (C sombre, or sur le rouge du champ) à 16. L'or des traits (`--hs-or`, 2,1 à
 2,4 en clair) reste réservé au décor, jamais au texte, comme dans les deux directions existantes.
 
-## 5. Œuvres françaises retenues pour les maquettes
+## 5. Œuvres françaises retenues pour les maquettes (historique)
 
 Toutes sont des peintures ou des enluminures anciennes en couleur, dans le domaine public, prises dans les fonds déjà
 admis par le projet (`docs/notes_sources/illustrations.md`). Recadrées, jamais retouchées. Elles ne sont pas ajoutées
@@ -184,7 +211,7 @@ Points à trancher avant tout ajout au fonds :
   sujet en a une, comme la grecque préfère les fonds d'or) reste à écrire : c'est une règle d'affichage, déterministe,
   dans `selonDirection()`.
 
-## 6. Avis, et questions à l'utilisateur
+## 6. Avis, et questions à l'utilisateur (tranchées : parti A, arc brisé, lettre de forme)
 
 - **A** répond le plus littéralement à la demande : le gothique s'y voit d'un coup d'œil (verre, lancette, lettre de
   forme) et le clair est le plus « français classique » des trois (noir et rouge du missel). C'est aussi le parti le
@@ -205,7 +232,7 @@ Questions :
    de trancher (un réglage « titres en romain » est une réponse possible).
 4. La gouache de Boucher : admise ou non ?
 
-## 7. Limites des maquettes (à ne pas prendre pour l'état final)
+## 7. Limites des maquettes (levées à la livraison)
 
 - Seules la page du jour et la page d'une prière ont été réglées. Les autres écrans héritent des jetons et se tiennent,
   mais n'ont pas été relus un par un (calendrier, offices, réglages, première ouverture, écran d'accueil).
@@ -219,7 +246,10 @@ Questions :
   d'avance. **Cette branche n'est donc pas à fusionner telle quelle** : après le choix, on ne garde que le parti
   retenu, à sa place définitive.
 
-## 8. Le préalable technique, sans effet visible (à faire avant, non codé ici)
+## 8. Le préalable technique, sans effet visible (fait)
+
+Fait avec la livraison, point par point ; pour le point 4, c'est le thème résolu (`data-clarte`) qui a été retenu, posé avant le
+premier rendu par `app.html`. L'état décrit ci-dessous est celui d'avant.
 
 Aujourd'hui la direction latine n'existe que par négation : `appliquer()` pose `data-da='grecque'` ou retire
 l'attribut, et les styles latins s'écrivent `:root:not([data-da='grecque'])`. Une troisième valeur hériterait donc de
@@ -262,7 +292,10 @@ Ensuite seulement, le lot visible, après le choix : `francaise.css` (jetons du 
 `engine/illustrations/` avec leurs sources, règle de préférence dans `selonDirection()`, cadrages revus si l'arc brisé
 est retenu, tests e2e dans les trois directions. Le défaut reste `latine` : le réglage de personne n'est changé.
 
-## 9. Vérification des maquettes
+## 9. Vérification
+
+À la livraison : pages relues au téléphone et au bureau, clair et sombre ; contrastes relevés sur la page rendue (AA partout) ;
+latine et grecque comparées à `main` par captures, clair, sombre et automatique, téléphone et bureau. Pour les maquettes :
 
 - Rendu regardé au téléphone (390 × 844), clair et sombre, pour les trois partis : page du jour (1er janvier 2027,
   arche blanche ; 24 décembre 2026, arche violette), page d'une prière (tête et texte), variantes d'arche.

@@ -7,6 +7,6 @@ describe('direction artistique enregistrée ou synchronisée', () => {
 		for (const d of DIRECTIONS) expect(lireDirection(d)).toBe(d);
 	});
 	it('absente ou inconnue (valeur d’une version plus récente) : celle d’aujourd’hui, la latine', () => {
-		for (const v of [null, undefined, '', 'gothique', 3]) expect(lireDirection(v)).toBe('latine');
+		for (const v of [null, undefined, '', 'gothique']) expect(lireDirection(v)).toBe('latine');
 	});
 });

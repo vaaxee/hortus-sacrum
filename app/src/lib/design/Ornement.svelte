@@ -4,7 +4,9 @@
 	 * Bandes (grecque, laurier, perles, mosaique) : se répètent sur toute la largeur.
 	 * Les motifs propres à la direction latine (laurier, perles, quart de rosace, lis, chérubin) ont leur pendant grec, de la même
 	 * taille : quatre-feuilles, perles et losanges, palmette d'angle, palmette, palmette entre deux rinceaux.
-	 * Une bande grecque part de son milieu : elle est la même vue dans un miroir, et finit des deux côtés sur un motif entier.
+	 * La direction française partage ceux de la latine (« da-latine da-francaise ») et n'a en propre que sa bande, son angle et, en
+	 * sombre (« fr-nuit »), les quatre-feuilles.
+	 * Une bande grecque ou française part de son milieu : elle est la même vue dans un miroir, et finit des deux côtés sur un motif entier.
 	 */
 	type Nom =
 		| 'fleuron'
@@ -49,6 +51,11 @@
 	</svg>
 {/snippet}
 
+{#snippet lisiere()}
+	<!-- française : réglure noire à losanges rouges (clair), losanges de verre au trait d'or (sombre) ; dessins dans francais/ -->
+	<span class="bande lisiere da-francaise" aria-hidden="true"></span>
+{/snippet}
+
 {#snippet palmette()}
 	<path d="M12 20V7" />
 	<path d="M12 7c-1.4-1.6-1.4-3.4 0-5c1.4 1.6 1.4 3.4 0 5z" />
@@ -64,7 +71,7 @@
 	<div class="trait-fleuron" role="presentation">
 		<span></span>
 		<!-- latine : fleur de lys entre deux croisettes -->
-		<svg class="da-latine" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
+		<svg class="da-latine da-francaise" viewBox="0 0 40 16" width="40" height="16" aria-hidden="true">
 			<g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
 				<path d="M20 1.5c1.7 1.8 1.7 4.4 0 6.6c-1.7-2.2-1.7-4.8 0-6.6z" />
 				<path d="M20 9.2c-1.1-2.5-3.4-3.3-5.2-1.9c1 .2 1.9.9 2.1 2" />
@@ -104,9 +111,10 @@
 		<rect width="100%" height="12" fill="url(#{uid}-r)" />
 	</svg>
 	{@render fleurs()}
+	{@render lisiere()}
 {:else if nom === 'laurier'}
 	<!-- grecque : quatre-feuilles au trait, reliés par un losange -->
-	<svg class="bande chaine da-grecque" height="12" width="100%" aria-hidden="true">
+	<svg class="bande chaine da-grecque da-francaise fr-nuit" height="12" width="100%" aria-hidden="true">
 		<defs>
 			<pattern id="{uid}-lg" x="50%" width="24" height="12" patternUnits="userSpaceOnUse" patternTransform="translate(-12 0)">
 				<g fill="none" stroke="currentColor" stroke-width="0.75" stroke-linejoin="round">
@@ -120,7 +128,7 @@
 		</defs>
 		<rect width="100%" height="12" fill="url(#{uid}-lg)" />
 	</svg>
-	<svg class="bande da-latine" height="12" width="100%" aria-hidden="true">
+	<svg class="bande da-latine da-francaise fr-jour" height="12" width="100%" aria-hidden="true">
 		<defs>
 			<pattern id="{uid}-l" width="18" height="12" patternUnits="userSpaceOnUse">
 				<g fill="none" stroke="currentColor" stroke-width="0.75" stroke-linecap="round">
@@ -145,7 +153,7 @@
 		</defs>
 		<rect width="100%" height="6" fill="url(#{uid}-pg)" />
 	</svg>
-	<svg class="bande da-latine" height="6" width="100%" aria-hidden="true">
+	<svg class="bande da-latine da-francaise" height="6" width="100%" aria-hidden="true">
 		<defs>
 			<pattern id="{uid}-p" width="14" height="6" patternUnits="userSpaceOnUse">
 				<g fill="none" stroke="currentColor" stroke-width="0.75">
@@ -174,6 +182,7 @@
 		<rect width="100%" height="14" fill="url(#{uid}-m)" />
 	</svg>
 	{@render fleurs()}
+	{@render lisiere()}
 {:else}
 	<svg
 		class="motif"
@@ -195,6 +204,15 @@
 				<path d="M4.5 16A11.5 11.5 0 0 1 16 4.5" />
 				<path d="M4.5 4.5l6.2 6.2M4.5 10c1.6-.4 3-.2 4.3.7M10 4.5c-.4 1.6-.2 3 .7 4.3" />
 				<circle cx="4.5" cy="4.5" r="1.4" />
+			</g>
+			<!-- française : la réglure double, un fleuron à trois feuilles dans l'angle -->
+			<g class="da-francaise" fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M1 23V1h22M4 23V4h19" />
+				<g fill="currentColor" transform="translate(7.5 7.5) rotate(135)">
+					<path d="M0 0C2.200-3.200 2.200-7 0-11C-2.200-7-2.200-3.200 0 0Z" />
+					<path transform="rotate(48)" d="M0 0C1.700-2.200 1.700-5 0-7.500C-1.700-5-1.700-2.200 0 0Z" />
+					<path transform="rotate(-48)" d="M0 0C1.700-2.200 1.700-5 0-7.500C-1.700-5-1.700-2.200 0 0Z" />
+				</g>
 			</g>
 			<!-- grecque : une palmette naît de l'angle -->
 			<g class="da-grecque" fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
@@ -218,7 +236,7 @@
 				<path d="M5.5 6.5l13 13M18.5 6.5l-13 13" />
 			</g>
 		{:else if nom === 'lis'}
-			<g class="da-latine" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+			<g class="da-latine da-francaise" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
 				<path d="M12 2.5c2.4 3 2.4 7 0 11.5c-2.4-4.5-2.4-8.500 0-11.5z" />
 				<path d="M10.600 13.500C8 12 5.500 9.500 3.500 9c-.6 3.200 1.400 6 5.500 6.500" />
 				<path d="M13.400 13.500C16 12 18.500 9.500 20.500 9c.6 3.200-1.400 6-5.500 6.500" />
@@ -261,7 +279,7 @@
 		{:else if nom === 'cherubin'}
 			<!-- chérubin du calendrier papier (docs/calendrier/source/cherub.tex), retranscrit trait pour trait -->
 			<g
-				class="da-latine"
+				class="da-latine da-francaise"
 				transform="scale(1,-1)"
 				fill="none"
 				stroke="currentColor"
@@ -366,6 +384,17 @@
 	}
 	.fleurs .rouge {
 		fill: var(--grec-rouge);
+	}
+	/* française : un nombre entier de losanges, à partir du milieu */
+	.lisiere {
+		height: 12px;
+		margin-inline: auto;
+		background: var(--fr-bande) 50% 0 / auto 12px repeat-x;
+	}
+	@supports (width: round(down, 100%, 1px)) {
+		.lisiere {
+			width: calc(round(down, 100% - var(--fr-reste), var(--fr-maille)) + var(--fr-reste));
+		}
 	}
 	.motif {
 		display: inline-block;

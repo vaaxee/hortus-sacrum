@@ -476,7 +476,11 @@ describe('direction française', () => {
 	it('les œuvres réservées restent à elle, et chacune a un sujet que l’app demande', () => {
 		const connus = new Set(d.oeuvres.flatMap((o) => o.sujets));
 		for (const autre of [d, selonDirection(d, 'grecque')])
-			for (const r of d.francaises) expect(autre.oeuvres.some((o) => o.id === r.id), r.id).toBe(false);
+			for (const r of d.francaises)
+				expect(
+					autre.oeuvres.some((o) => o.id === r.id),
+					r.id
+				).toBe(false);
 		for (const o of d.francaises) for (const s of o.sujets) expect(connus.has(s), `${o.id} ${s}`).toBe(true);
 	});
 	it('une œuvre faite en France chaque fois que le sujet du jour en a une, sinon l’œuvre commune', () => {

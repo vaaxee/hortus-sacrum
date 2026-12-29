@@ -54,7 +54,8 @@
 	}
 	const directions: [Direction, string][] = [
 		['latine', 'Latine'],
-		['grecque', 'Grecque, outremer et cobalt']
+		['grecque', 'Grecque, outremer et cobalt'],
+		['francaise', 'Française']
 	];
 	// rappels
 	let reglages = $state<ReglagesRappels | undefined>();

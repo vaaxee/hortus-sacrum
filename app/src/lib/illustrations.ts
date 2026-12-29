@@ -136,7 +136,10 @@ export function chargerIllustrations(fetchFn: typeof fetch = fetch): Promise<Don
  * Un sujet qui n'en a pas garde l'œuvre commune.
  */
 const RESERVEES = { grecque: ['or', 'grecques'], francaise: ['fr', 'francaises'] } as const;
-const vues = { grecque: new WeakMap<DonneesIllustrations, DonneesIllustrations>(), francaise: new WeakMap<DonneesIllustrations, DonneesIllustrations>() };
+const vues = {
+	grecque: new WeakMap<DonneesIllustrations, DonneesIllustrations>(),
+	francaise: new WeakMap<DonneesIllustrations, DonneesIllustrations>()
+};
 export function selonDirection(d: DonneesIllustrations, direction: Direction): DonneesIllustrations {
 	if (direction === 'latine') return d;
 	let v = vues[direction].get(d);

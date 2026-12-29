@@ -161,7 +161,7 @@ describe('dates', () => {
 });
 
 describe('l’arche : un segment par question', () => {
-	it.each(['cintre', 'portique'] as const)('%s : sept segments bout à bout, du pied gauche au pied droit, toujours les mêmes', (forme) => {
+	it.each(['cintre', 'portique', 'ogive'] as const)('%s : sept segments bout à bout, du pied gauche au pied droit, toujours les mêmes', (forme) => {
 		const s = segments(forme, TOTAL, 18);
 		expect(s).toHaveLength(TOTAL);
 		expect(s[0].depart).toMatchObject({ x: 3, y: HAUTEUR });

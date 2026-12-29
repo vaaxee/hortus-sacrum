@@ -35,6 +35,21 @@ colors:
   grecque-nuit-cobalt: '#6f9df2'
   grecque-nuit-rubrique: '#ee8f8a'
   grecque-nuit-filet: '#2d2a94'
+  francaise-papier: '#f8f6f0'
+  francaise-surface: '#ebe7db'
+  francaise-encre: '#1c1a17'
+  francaise-encre-douce: '#56514a'
+  francaise-bleu-de-roi: '#22367a'
+  francaise-vermillon: '#a8281c'
+  francaise-filet: '#cfc9b8'
+  francaise-nuit-nef: '#0d1020'
+  francaise-nuit-surface: '#181c33'
+  francaise-nuit-encre: '#efe8d8'
+  francaise-nuit-encre-douce: '#b0b2c6'
+  francaise-nuit-bleu-de-verre: '#9dbdf3'
+  francaise-nuit-rubrique: '#f3937f'
+  francaise-nuit-arche: '#1b2a66'
+  francaise-nuit-filet: '#2c3356'
   or: '#d9b66d'
   or-texte: '#8a6a1f'
   or-arche: '#ecd08a'
@@ -153,7 +168,7 @@ beaucoup de blanc. Rien n'est arrondi : les cadres sont carrés, à double filet
 d'or en retrait, « comme sur une reliure »). Seule l'arche, en plein cintre roman, porte la fête du jour et l'ouverture
 du mois ; celle du jour prend la couleur liturgique et l'œuvre du jour la remplit. L'or est un **trait**, jamais un aplat. Un grain de papier très léger couvre la page.
 
-Le système a **deux directions artistiques** et **deux moments** (jour, nuit), soit quatre jeux de couleurs :
+Le système a **trois directions artistiques** et **deux moments** (jour, nuit), soit six jeux de couleurs :
 
 - **Latine** (défaut) : nacre et rubis le jour, arche de rubis profond ; la nuit, bichromie de bordeaux profond et de
   rubis vif. Ornements : rinceau de vigne aux grains de rubis en bandeau, fleur de lys à la clef de l'arche, croix
@@ -163,10 +178,16 @@ Le système a **deux directions artistiques** et **deux moments** (jour, nuit), 
   de l'arche, palmettes aux angles, filet intérieur pointillé. Les motifs latins ont chacun leur pendant (`Ornement.svelte`) :
   quatre-feuilles pour le laurier, perles et losanges pour les perles, palmette pour le lis et pour le coin, palmette entre deux
   rinceaux pour le chérubin du cul-de-lampe.
+- **Française** (`francaise.css`) : le jour, le missel parisien du Grand Siècle, noir, vermillon et bleu de roi sur papier vergé,
+  cadres droits à réglure et fleurons typographiques ; la nuit, le gothique rayonnant, arc brisé, bordure de vitrail bleue et rouge,
+  titres en lettre de forme. Elle partage les motifs au trait de la latine (lis, croix pattée, laurier, perles, chérubin) ; en propre :
+  la bande à losanges, l'angle à fleuron, les quatre-feuilles et le rinceau de lierre de la nuit
+  (`docs/conception/DIRECTION_FRANCAISE_2026-12-28.md`).
 
 Le thème suit l'appareil, sauf choix explicite (`data-theme="jour" | "nuit"` sur `<html>`) ; la direction se pose par
-`data-da="grecque"` (absence = latine). Les deux jeux d'ornements sont toujours dessinés, un seul est montré (classes
-`da-latine`, `da-grecque`).
+`data-da="latine" | "grecque" | "francaise"` (valeur inconnue : latine), et le thème résolu se lit dans `data-clarte="jour" | "nuit"`.
+Tous les jeux d'ornements sont dessinés, un seul est montré (classes `da-latine`, `da-grecque`, `da-francaise`, qui se cumulent quand un
+motif est partagé ; `fr-jour` et `fr-nuit` réservent un motif français à une clarté).
 
 **Key Characteristics :**
 
@@ -252,6 +273,8 @@ base qui portent les palmettes (tapis, pylè, onglet actif), comme dans les éva
 **Titres de la grecque :** Caudex 400, droit, chasse 0,02 em, **pour les capitales seules** (`--grec-capitales`) : titres de page,
 nom du mois, nom de l'app, lettrines. Tout titre en bas de casse ou en italique est en EB Garamond (titres de section, cartes,
 année) : le « a » de Caudex, en forme d'alpha, ne paraît nulle part, et la plage de signes de la police (`unicode-range`) l'interdit.
+**Titres de la française :** le jour, capitales d'EB Garamond, chasse 0,12 em ; la nuit, Pirata One (`--fr-gothique`), en bas de casse,
+sans fausse graisse, **pour le titre de page, le nom du mois et la lettrine seuls**. Un titre de plus de 60 signes reste en romain.
 
 **Character :** Un Garamond de livre de prières, servi en chiffres elzéviriens, avec un Cormorant aux capitales
 largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indications de mécanique (compteurs, aide).
@@ -333,6 +356,8 @@ des boutons, des cases et des puces, et une ombre très douce au-dessus de la ba
 - **Grecque : aucune courbe de structure.** Ni arche ni niche cintrée : des cadres carrés de fleurs (`border-image`), le linteau court
   en tête des pages, la case en losange. **Tout motif grec est le même vu dans un miroir** : une fleur par maille, bandes parties du
   milieu. Voir `docs/conception/DESSIN_GREC_2026-12-25.md`.
+- **Française** : le jour, l'arche en plein cintre se tient dans un cadre droit à réglure ; la nuit, arc brisé partout (arche, niches,
+  onglet), par un masque (`francais/ogive.svg`), la bordure de verre réservée à l'arche et au bandeau du haut.
 - **Ronds** : pastille liturgique (11 px, cernée d'encre douce), compteur n/N des dévotions (cercle d'or), icône du Profil.
 - **Losange d'or** (6 px) : marque de l'état choisi des bascules et des puces.
 - Ornements : fleuron (fleur de lys entre deux croisettes en latine), rinceau de vigne, grecque (méandre), mosaïque,
@@ -441,7 +466,7 @@ symboles chrétiens (le Profil est une fleur de lys).
 ### Do:
 
 - **Do** passer par les variables `--hs-*` : une couleur écrite en dur ne suit ni la nuit ni l'autre direction.
-- **Do** dessiner chaque ornement dans les deux directions (`da-latine` / `da-grecque`) quand il est propre à l'une.
+- **Do** dessiner chaque ornement dans les trois directions (`da-latine` / `da-grecque` / `da-francaise`) quand il est propre à l'une.
 - **Do** garder l'or au trait (hors couronnes des quêtes) et les angles vifs ; en latine, l'arche est la seule courbe de structure ;
   en grecque, il n'y en a aucune.
 - **Do** composer le texte liturgique au fer à gauche dès qu'il porte ℣/℟ ou des retours de ligne.
@@ -451,7 +476,7 @@ symboles chrétiens (le Profil est une fleur de lys).
   de gauche du livre ouvert), puis une miniature par partie présente, à droite et à gauche tour à tour, le cantique au milieu
   (`enluminure`, `Office.svelte`) ; crédits au pied de l'heure. Nulle part ailleurs.
   Toutes les pages de Lecture (`Ouverture.svelte`) : la scène ou l'auteur du passage, jamais l'œuvre d'Aujourd'hui.
-- **Do** vérifier chaque écran dans les quatre combinaisons (latine/grecque × jour/nuit), au téléphone et au bureau.
+- **Do** vérifier chaque écran dans les six combinaisons (latine/grecque/française × jour/nuit), au téléphone et au bureau.
 
 ### Don't:
 
