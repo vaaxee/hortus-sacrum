@@ -547,3 +547,6 @@ Office du vendredi, hymne (`breviaire-sc:office-vendredi`) : « Je vous salue, C
 faute de lecture pour « Cœur ». Le PDF (13e éd., Nancy, Librairie Notre-Dame, imprimatur 1883) n'est pas sur le serveur de travail, et
 aucune copie n'a été trouvée (archive.org, bibliotheque-catholique.com, recherche web ; Gallica et Google Livres refusent l'accès
 automatique). Le texte n'est pas touché. À fournir : une photo de cette page (PDF, p. 101-114).
+
+Autres fautes de lecture probables des sept offices et des prières du même livre, à voir sur le PDF entier (« magrâce », « leurfaire »,
+« HMNNE », « êtrepetit », « aimepeutil », « iljouit »…) : liste dans `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. À fournir : le PDF.
