@@ -55,7 +55,7 @@
 			<Ornement nom="fleuron" />
 		</div>
 		<Ouverture oeuvre={vue.oeuvre} sans={vue.sans}>
-			<p class="aide">Seules les méditations comptent dans « Lectures du jour » ; le reste se lit à volonté.</p>
+			<p class="aide">Seules les méditations comptent dans «&nbsp;Lectures du jour&nbsp;» ; le reste se lit à volonté.</p>
 		</Ouverture>
 	</div>
 	<div class="page-droite">

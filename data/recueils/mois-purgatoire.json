@@ -6,7 +6,7 @@
  "editions": {
   "1": "1888"
  },
- "provenance": "archive.org, moisdesamesdupur00berl ; deux lectures OCR indépendantes (celle d'archive.org et Tesseract) comparées mot à mot, chaque désaccord (454) tranché sur l'image de la page, page 164 recopiée à la main ; coquilles de l'édition corrigées (« cettte », « atttendent », « chétienne », « obtendront », « catholilique », « maintennant », « acccueille ») ; coquilles résiduelles possibles",
+ "provenance": "archive.org, moisdesamesdupur00berl ; texte comparé aux images du livre, fautes évidentes d’impression corrigées ; quelques fautes de lecture peuvent rester", "provenance_interne": "archive.org, moisdesamesdupur00berl ; deux lectures OCR indépendantes (celle d'archive.org et Tesseract) comparées mot à mot, chaque désaccord (454) tranché sur l'image de la page, page 164 recopiée à la main ; coquilles de l'édition corrigées (« cettte », « atttendent », « chétienne », « obtendront », « catholilique », « maintennant », « acccueille ») ; coquilles résiduelles possibles",
  "entrees": [
   {
    "cle": "J:1",

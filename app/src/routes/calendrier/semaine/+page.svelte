@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { classe, iso, jourDu, noteDuReport, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
+	import { aDeLOr, classe, iso, jourDu, LEGENDE_DE_L_OR, noteDuReport, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -113,11 +113,16 @@
 			{/each}
 		</tbody>
 	</table>
+	{#if aDeLOr(jours)}<p class="petit legende">{LEGENDE_DE_L_OR}</p>{/if}
 
 	<div class="cul"><Ornement nom="fleuron" /></div>
 </main>
 
 <style>
+	.legende {
+		margin: var(--hs-e3) 0 0;
+		text-align: center;
+	}
 	.vues {
 		justify-content: center;
 		margin-bottom: var(--hs-e5);

@@ -2,7 +2,19 @@
 	import { direction } from '#lib/apparence.ts';
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { classe, MOIS_DEVOTION, moisDu, NOMS_MOIS, noteDuReport, observances, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
+	import {
+		aDeLOr,
+		classe,
+		LEGENDE_DE_L_OR,
+		MOIS_DEVOTION,
+		moisDu,
+		NOMS_MOIS,
+		noteDuReport,
+		observances,
+		rangLisible,
+		teinte,
+		type Jour
+	} from '#lib/calendrier.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -141,6 +153,7 @@
 					{/each}
 				</tbody>
 			</table>
+			{#if aDeLOr(principaux)}<p class="petit legende">{LEGENDE_DE_L_OR}</p>{/if}
 		</section>
 
 		{#if mesFetes.length}
@@ -189,6 +202,10 @@
 {/if}
 
 <style>
+	.legende {
+		margin: var(--hs-e3) 0 0;
+		text-align: center;
+	}
 	/* en DA grecque, la bande de mosaïque est déjà en tête de tous les écrans */
 	:global(:root[data-da='grecque']) .bande-mois {
 		display: none;
