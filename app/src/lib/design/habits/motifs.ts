@@ -261,13 +261,12 @@ export const tourterelle: Motif =
 	trait('M-1.600 5.600V7.500M.8 5.400V7.500', '%a', 0.7);
 /** Croissant, les pointes en haut. */
 export const croissant: Motif = plein('M-10-4C-9.500 4-5 8.500 0 8.500C5 8.500 9.500 4 10-4C7.500 1.500 4 4 0 4C-4 4-7.500 1.500-10-4Z');
-/** Miroir sans tache (litanies de Lorette). */
-export const miroir: Motif =
-	plein('M0-11C4.200-11 7-7.800 7-3.800C7 .4 4.200 3.600 0 3.600C-4.200 3.600-7 .4-7-3.800C-7-7.800-4.200-11 0-11Z') +
-	plein('M0-9C3-9 5-6.700 5-3.800C5-.8 3 1.600 0 1.600C-3 1.600-5-.8-5-3.800C-5-6.700-3-9 0-9Z', '%f') +
-	trait('M-2.600-3C-2.300-5-1.200-6.300.4-6.800', '%b', 1) +
-	trait('M0 3.600V11M-2.600 11H2.600', '%a', 1.6) +
-	rond(0, 5.6, 1.6);
+/** La tour de David, « qui a ses créneaux » (Cant. IV, 4 ; litanies de Lorette). */
+export const tour: Motif =
+	plein('M-5.800 10.500V-2.600H-7.800V-9.500H-4.700V-7H-1.550V-9.500H1.550V-7H4.700V-9.500H7.800V-2.600H5.800V10.500Z') +
+	plein('M-2.200 10.500V6.200A2.200 2.400 0 0 1 2.200 6.200V10.500Z', '%f') +
+	plein('M-.8 1.800V-.4A.8 .9 0 0 1 .8-.4V1.800Z', '%f') +
+	trait('M-6.600-2.600H6.600M-4.600 1.500H-3M3 1.500H4.600M-4.600 5H-3.600M3.600 5H4.600', '%f', 0.7);
 /** Soleil : rais droits et rais flamboyants, en alternance. */
 export const soleil = (rais: number, dedans: number, dehors = 10): Motif =>
 	Array.from({ length: rais }, (_, i) => {

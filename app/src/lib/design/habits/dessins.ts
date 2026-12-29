@@ -268,7 +268,7 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 		fond: [lis, etoile5],
 		lettre: 'a'
 	},
-	/* Tota pulchra es : le lis entre les épines, le miroir sans tache, l'étoile de la mer, la rose mystique. */
+	/* Tota pulchra es : le lis entre les épines, la tour de David, l'étoile de la mer, la rose mystique. */
 	immaculee: {
 		modele: 'la Vierge aux emblèmes des litanies (« Tota pulchra »), Heures de Thielman Kerver, Paris, 1505',
 		jour: {
@@ -293,7 +293,7 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 		},
 		cadre: {
 			bande: rinceau([[lisDEpines, 0.74]], 0.98, { tige: '%b', epines: true }),
-			ecoincon: poser(m.miroir, 0, 0.8, 0.86),
+			ecoincon: poser(m.tour, 0, -0.4, 0.86),
 			ecoinconDroit: poser(etoile5, 0, 0, 0.6) + couronneEtoilee,
 			semis: poser(petiteRose('c'), 0, 0, 1),
 			clef: couronneEtoilee + poser(m.marie, 0, -0.2, 0.5),

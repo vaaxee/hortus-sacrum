@@ -70,12 +70,14 @@ export function chargerHabits(fetchFn: typeof fetch = fetch): Promise<DonneesHab
 /** Réglage « Habit des grandes fêtes » : allumé d'office ; éteint, l'app garde son habit de tous les jours. */
 export const habitsActifs = writable(true);
 const CLE_REGLAGE = 'hs-habits';
+/** À appeler une fois au démarrage : relit le réglage, puis habille l'app à chaque changement d'habit. */
 export function initialiserHabits() {
 	try {
 		habitsActifs.set(localStorage.getItem(CLE_REGLAGE) !== 'non');
 	} catch {
 		/* stockage indisponible */
 	}
+	return habit.subscribe(habiller);
 }
 export function reglerHabits(actif: boolean) {
 	habitsActifs.set(actif);
@@ -122,9 +124,6 @@ async function habiller(h: Dessin | null) {
 		cadre: (l, haut, b) => pieces.cadre(h, l, haut, b)
 	});
 }
-habit.subscribe((h) => {
-	if (typeof document !== 'undefined') habiller(h);
-});
 
 const APERCU = 'hs-habit-apercu';
 /**
