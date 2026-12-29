@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { choisir, clesDuJour, entreesDuJour, propresChaignon, rangParcours, recueilDuMois, type Recueil } from './meditations.ts';
+import { choisir, clesDuJour, entreesDuJour, estOrdinaire, propresDuJour, rangParcours, recueilDuMois, type Recueil } from './meditations.ts';
 
 const r: Recueil = {
 	id: 'x',
@@ -117,7 +117,7 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 	const jours = [2025, 2026, 2027, 2028, 2029, 2030]
 		.flatMap((a) => lire<J[]>(`calendar/${a}-${a + 1}.json`))
 		.filter((j) => j.date >= '2026-01-01' && j.date <= '2030-12-31');
-	const de = (j: J) => (propresChaignon(ch, j.date, j) as (typeof ch.entrees)[number][]).map((e) => e.numero);
+	const de = (j: J) => (propresDuJour(ch, j.date, j) as (typeof ch.entrees)[number][]).map((e) => e.numero);
 	const jour = (d: string) => jours.find((j) => j.date === d)!;
 	/** Numéro imprimé du dimanche après la Pentecôte (1 = Trinité) → méditation. Chaignon n'en a pas pour les 4e et 6e. */
 	const DIMANCHES: Record<number, string> = Object.fromEntries(
@@ -175,7 +175,7 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 	});
 	it('les entrées sans jour imprimé (L:) ne sortent jamais ; toute autre clé sort', () => {
 		// Par clé : le numéro imprimé se répète d'une partie du livre à l'autre.
-		const sorties = new Set(jours.flatMap((j) => propresChaignon(ch, j.date, j).map((e) => e.cle)));
+		const sorties = new Set(jours.flatMap((j) => propresDuJour(ch, j.date, j).map((e) => e.cle)));
 		for (const e of ch.entrees.filter((x) => !x.cle!.startsWith('S:')))
 			expect(sorties.has(e.cle), `${e.cle} ${e.numero}`).toBe(!e.cle!.startsWith('L:'));
 	});
@@ -184,5 +184,49 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 		expect(new Set(libres).size).toBe(libres.length);
 		expect(ch.entrees.length).toBe(240);
 		expect([96, 100, 215, 216, 226, 230, 236, 239].map((i) => ch.entrees[i].numero)).toEqual(['I', 'V', 'CXXXIII', 'LVIII', 'XIX', 'XXXVI', 'Méthode', 'XLVII']);
+	});
+});
+
+describe('ordre des méditations du jour : celle de l’office d’abord (2026-2030)', () => {
+	type J = { date: string; tempora: string | null; est_fete_sanctorale: boolean };
+	const lire = <T>(p: string) => JSON.parse(readFileSync(new URL(`../../../data/${p}`, import.meta.url), 'utf-8')) as T;
+	const ha = { ...lire<Recueil>('recueils/hamon.json'), id: 'hamon' };
+	const ch = { ...lire<Recueil>('recueils/chaignon.json'), id: 'chaignon' };
+	const annees = [2025, 2026, 2027, 2028, 2029, 2030].map((a) => lire<J[]>(`calendar/${a}-${a + 1}.json`));
+	const jours = annees.flatMap((an) => an.map((j) => ({ j, an }))).filter(({ j }) => j.date >= '2026-01-01' && j.date <= '2030-12-31');
+	const cles = ({ j, an }: (typeof jours)[number]) => choisir(j.date, j, an, ha, ch).map((x) => `${x.recueil.id} ${x.entree.cle}`);
+	const le = (d: string) => cles(jours.find(({ j }) => j.date === d)!);
+
+	it('Fête-Dieu et octave : la méditation du jour, puis celle du parcours', () => {
+		for (const x of jours.filter(({ j }) => /^Pent0(1-[456]|2-[1234])$/.test(j.tempora ?? ''))) {
+			if (x.j.est_fete_sanctorale && ch.entrees.some((e) => e.cle === `D:${x.j.date.slice(5)}`)) continue;
+			const c = cles(x).filter((k) => k.startsWith('chaignon'));
+			expect(c[0], x.j.date).toBe(`chaignon T:${x.j.tempora}`);
+			expect(c[1], x.j.date).toMatch(/^chaignon S:/);
+		}
+		expect(le('2027-05-27')[0]).toBe('chaignon T:Pent01-4');
+	});
+	it('chaque jour ordinaire garde sa méditation du parcours, au compte inchangé', () => {
+		for (const x of jours) {
+			const s = cles(x).filter((k) => k.startsWith('chaignon S:'));
+			const n = rangParcours(x.j.date, x.an, ch.entrees.filter((e) => e.cle?.startsWith('S:')).length);
+			expect(s, x.j.date).toEqual(estOrdinaire(x.j.date, x.j) ? [`chaignon S:${n}`] : []);
+		}
+	});
+	it('chaque dimanche a sa méditation de Hamon, en tête quand l’office est du dimanche', () => {
+		const t = new Set(ha.entrees.map((e) => e.cle));
+		for (const x of jours.filter(({ j }) => /-0$/.test(j.tempora ?? '') && t.has(`T:${j.tempora}`))) {
+			const c = cles(x);
+			expect(c, x.j.date).toContain(`hamon T:${x.j.tempora}`);
+			if (!x.j.est_fete_sanctorale) expect(c[0], x.j.date).toMatch(/^hamon [TO]:/);
+		}
+		expect(le('2026-07-19')[0]).toBe('hamon T:Pent08-0');
+		expect(le('2027-08-15').slice(0, 2)).toEqual(['hamon D:08-15', 'chaignon D:08-15']);
+	});
+	it('rien ne se répète dans une même journée', () => {
+		for (const { j, an } of jours) {
+			const c = choisir(j.date, j, an, ha, ch);
+			expect(new Set(c.map((x) => x.entree.corps)).size, j.date).toBe(c.length);
+		}
 	});
 });

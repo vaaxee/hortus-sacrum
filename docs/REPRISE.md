@@ -61,7 +61,7 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - Finitions de l'audit du 24 décembre : la carte de communion est une étape de l'historique (`page.state.carte`), donc le bouton
   retour du téléphone la ferme ; le médaillon des récitations n'ajoute que, seule la case décoche ; décocher ne ramène pas à la
   liste ; les paragraphes latins sont annoncés `lang="la"` au rendu (`langueDuLatin`), sans toucher aux textes.
-- Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire ; Guéranger = lecture).
+- Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire, celle de l'office du jour passant toujours devant : la Fête-Dieu et son octave avant le parcours, le dimanche avant une date fixe non célébrée ; les autres restent au choix, 29 déc. ; Guéranger = lecture).
 - **L'année au téléphone** (25 déc., branche `claude/annee-telephone`) : sous 700 px, la frise de `calendrier/annee` se range en
   semaines (dimanche en tête, comme la vue de la semaine) : même page, même balisage, disposition en CSS. La case porte la couleur
   **du jour** et son nom (la frise, en page large, garde celle du temps) ; débuts des temps et dévotions sont écrits sous le mois.
