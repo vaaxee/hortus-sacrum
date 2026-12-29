@@ -119,8 +119,10 @@
 			width: auto;
 			min-height: 0;
 		}
+		/* entre un titre et une œuvre centrés, il est sur le même axe qu'eux */
 		:global(:root:not([data-eglise]) .livre) .ouverture:not(.sans) .a-cote {
 			margin: var(--hs-e3) 0;
+			text-align: center;
 		}
 		:global(:root:not([data-eglise]) .livre) .ouverture :global(.illustration) {
 			display: grid;

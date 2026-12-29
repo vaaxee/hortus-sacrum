@@ -4,7 +4,7 @@
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
-	import { introitVersCorps, iso, RANG, solennite, teinte } from '#lib/calendrier.ts';
+	import { introitVersCorps, iso, rangLisible, solennite, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
 	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
@@ -35,6 +35,7 @@
 		selonDirection,
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
+	import NoteDuReport from '#lib/NoteDuReport.svelte';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
@@ -484,7 +485,7 @@
 	{/key}
 {/if}
 {#if jour}
-	<div class="bandeau" style="background: {teinte(jour)}"></div>
+	<div class="bandeau" style="--teinte: {teinte(jour)}"></div>
 	<main class="ecran entree livre" data-prete={jr ? date : undefined}>
 		<header class="jour page-gauche">
 			<p class="date pc chiffres-alignes">
@@ -501,7 +502,8 @@
 			<Arche solennite={degre} couleur={jour.couleur}>
 				{#snippet tympan()}<Illustration {oeuvre} taille="min(100vw, 26rem)" attendre={false} grande pleine />{/snippet}
 				<h1 class:fete>{jour.office}</h1>
-				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{RANG[jour.rang] ?? jour.rang} · {jour.couleur}</p>
+				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
+				<NoteDuReport {jour} />
 				{#if jour.commemoraisons.length}
 					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join(' ; ')}</p>
 				{/if}
@@ -526,7 +528,7 @@
 			</div>
 
 			{#each fetesDuJour as f (f.id)}
-				<p class="perso"><span class="rub">✠</span> {f.titre}{anniversaire(f)}</p>
+				<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{anniversaire(f)}</p>
 				{#if actionsDeGraces(f.profil, jr?.textes).length}
 					<p class="graces petit">
 						<span class="pc rub">En action de grâces :</span>
@@ -789,6 +791,7 @@
 <style>
 	.bandeau {
 		height: 5px;
+		background: var(--teinte);
 		border-bottom: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
 	.ecran {
@@ -922,7 +925,7 @@
 	.cartes {
 		display: grid;
 		/* côte à côte ; l'une sous l'autre quand le texte est agrandi */
-		grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.2rem), 1fr));
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.4rem), 1fr));
 		gap: var(--hs-e3);
 		max-width: 26rem;
 		margin: var(--hs-e4) auto 0;
@@ -959,8 +962,13 @@
 		letter-spacing: 0.05em;
 		font-size: 1.0625rem;
 	}
-	@media (max-width: 359px) {
+	/* téléphone étroit : « Communion » tient à côté de sa vignette ; plus étroit encore, les deux cartes se suivent */
+	@media (max-width: 389px) {
+		.vers-carte {
+			gap: var(--hs-e2);
+		}
 		.vers-carte span {
+			font-size: 1rem;
 			letter-spacing: 0.03em;
 		}
 	}

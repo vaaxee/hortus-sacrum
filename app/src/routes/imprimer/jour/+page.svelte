@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
-	import { jourDu, RANG, teinte, type Jour } from '#lib/calendrier.ts';
+	import { jourDu, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { invocation } from '#lib/invocations.ts';
@@ -68,11 +68,11 @@
 			<p class="temps">{jour.temps}</p>
 			<h1><span class="pastille" style="--p: {teinte(jour)}"></span>{jour.office}</h1>
 			<p class="rang">
-				{RANG[jour.rang] ?? jour.rang}{#if jour.commemoraisons.length}
+				{rangLisible(jour)}{#if jour.commemoraisons.length}
 					— comm. {jour.commemoraisons.join(' ; ')}{/if}
 			</p>
 			{#if jour.jeune_abstinence}<p class="rub">{jour.jeune_abstinence.libelle}</p>{/if}
-			{#each fetes as f, i (i)}<p class="rub">✠ {f.titre}</p>{/each}
+			{#each fetes as f, i (i)}<p class="rub">✦ {f.titre}</p>{/each}
 			{#if jour.introit_incipit}<p class="introit">
 					<span class="pc">Introït</span> <em lang="la">{jour.introit_incipit}</em>{#if jour.station}
 						· {jour.station}{/if}
@@ -169,7 +169,7 @@
 		height: 9pt;
 		border-radius: 50%;
 		background: var(--p);
-		border: 0.5pt solid var(--hs-or);
+		border: 0.5pt solid var(--hs-encre-douce);
 		flex: none;
 	}
 	.rang,

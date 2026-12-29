@@ -1354,101 +1354,112 @@
    },
    "jour_de_semaine": null,
    "page_livret": 28,
-   "usage": "mar., jour des saints Anges ; 8 mai, 29 sept. ; avant la communion",
+   "usage": "chaque jour, le matin ; 8 mai, 29 sept. ; avant la communion",
    "indulgence": "7 ans et 7 quarantaines, chaque fois ; plénière une fois le mois et aux fêtes des saints Anges, avec un chapelet bénit. Pie IX, 8 août 1851. — Pour la prière de Léon XIII *Saint Michel Archange, défendez-nous dans le combat* : 3 ans ; plénière, aux conditions ordinaires, si elle est dite chaque jour pendant un mois (S. Pénit., 12 nov. 1932 ; Ench. 1952).",
-   "source": "Raccolta, 1910",
+   "source": "Chapelet : Beringer, Les Indulgences, leur nature et leur usage, trad. Ph. Mazoyer, 4e éd. française, Paris, P. Lethielleux, 1925, t. I, n° 913, p. 478-479 (archive.org lesindulgences0001beri), relu sur l’image ; prière de Léon XIII : livret",
    "parent": null,
    "blocs": [
     {
-     "type": "rubrique",
-     "texte": "Le chapelet de saint Michel Archange, ou chapelet des Anges, se prie sur un chapelet spécial de trente-neuf grains ; les neuf groupes de grains représentent les neuf chœurs des Anges."
-    },
-    {
-     "type": "rubrique",
-     "texte": "Sur la médaille et les quatre premiers grains :"
+     "type": "verset",
+     "v": "O Dieu, venez à mon aide.",
+     "r": "Hâtez-vous, Seigneur, de me secourir."
     },
     {
      "type": "texte",
-     "texte": "Saint Michel Archange, grand prince des milices célestes, défendez-nous dans le combat pour que nous ne périssions pas au jour du Jugement."
+     "texte": "Gloire soit au Père, etc."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "1. Un *Pater* et trois *Ave Maria* au *premier* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur céleste des Séraphins, que le Seigneur nous rende dignes d’être enflammés d’une parfaite charité. Ainsi soit-il."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "2. Un *Pater* et trois *Ave Maria* au *deuxième* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur céleste des Chérubins, que le Seigneur nous fasse la grâce d’abandonner la voie du péché et de courir dans celle de la perfection chrétienne. Ainsi soit-il."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "3. Un *Pater* et trois *Ave Maria* au *troisième* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur céleste des Trônes, que le Seigneur répande dans nos cœurs l’esprit d’une véritable et sincère humilité. Ainsi soit-il."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "4. Un *Pater* et trois *Ave Maria* au *quatrième* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur céleste des Dominations, que le Seigneur nous fasse la grâce de dominer nos sens et de nous corriger de nos mauvaises passions. Ainsi soit-il."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "5. Un *Pater* et trois *Ave Maria* au *cinquième* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur céleste des Puissances, que le Seigneur daigne protéger nos âmes contre les embûches et les tentations du démon. Ainsi soit-il."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "6. Un *Pater* et trois *Ave Maria* au *sixième* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur admirable des Vertus célestes, que le Seigneur ne nous laisse pas succomber à la tentation, mais qu’il nous délivre du mal. Ainsi soit-il."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "7. Un *Pater* et trois *Ave Maria* au *septième* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur céleste des Principautés, que le Seigneur remplisse nos âmes de l’esprit d’une véritable et sincère obéissance. Ainsi soit-il."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "8. Un *Pater* et trois *Ave Maria* au *huitième* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur céleste des Archanges, que le Seigneur nous accorde le don de la persévérance dans la foi et dans les bonnes œuvres, pour pouvoir arriver à la possession de la gloire du paradis. Ainsi soit-il."
+    },
+    {
+     "type": "sous-titre",
+     "texte": "9. Un *Pater* et trois *Ave Maria* au *neuvième* chœur des anges."
+    },
+    {
+     "type": "texte",
+     "texte": "Par l’intercession de saint Michel et du chœur céleste de tous les Anges, que le Seigneur daigne nous accorder d’être gardés par eux pendant cette vie mortelle, pour être conduits ensuite à la gloire éternelle du ciel. Ainsi soit-il."
+    },
+    {
+     "type": "rubrique",
+     "texte": "On récite ensuite quatre *Pater* : le premier à saint Michel ; le second à saint Gabriel ; le troisième à saint Raphaël ; le quatrième à l’ange gardien."
+    },
+    {
+     "type": "texte",
+     "texte": "*Antienne.* Très glorieux saint Michel, chef et prince des armées célestes, gardien des âmes, vainqueur des esprits rebelles, favori de la maison royale de Dieu, notre admirable guide après Jésus-Christ, vous dont l’excellence et la vertu sont suréminentes, daignez-nous délivrer de tous les maux, nous tous qui recourons à vous avec confiance, et faites par votre incomparable protection que nous avancions chaque jour dans la fidélité à servir Dieu."
     },
     {
      "type": "verset",
-     "v": "Ô Dieu, venez à mon aide.",
-     "r": "Seigneur, hâtez-vous de me secourir."
-    },
-    {
-     "type": "rubrique",
-     "texte": "Puis : un Pater en l’honneur de saint Michel ; un Pater en l’honneur de saint Gabriel ; un Pater en l’honneur de saint Raphaël ; un Pater en l’honneur de notre Ange gardien."
-    },
-    {
-     "type": "rubrique",
-     "texte": "Sur chacun des neuf groupes, la salutation, puis un Pater et trois Ave."
-    },
-    {
-     "type": "numero",
-     "numero": "1",
-     "texte": "Par l’intercession de saint Michel et du chœur céleste des Séraphins, que le Seigneur nous rende dignes de brûler du feu de la charité parfaite. Amen."
-    },
-    {
-     "type": "numero",
-     "numero": "2",
-     "texte": "Par l’intercession de saint Michel et du chœur céleste des Chérubins, que le Seigneur nous fasse la grâce d’abandonner la voie du péché et de courir dans celle de la perfection chrétienne. Amen."
-    },
-    {
-     "type": "numero",
-     "numero": "3",
-     "texte": "Par l’intercession de saint Michel et du chœur céleste des Trônes, que le Seigneur insuffle dans nos cœurs un véritable et sincère esprit d’humilité. Amen."
-    },
-    {
-     "type": "numero",
-     "numero": "4",
-     "texte": "Par l’intercession de saint Michel et du chœur céleste des Dominations, que le Seigneur nous donne la grâce de dominer nos sens et de soumettre nos passions indisciplinées. Amen."
-    },
-    {
-     "type": "numero",
-     "numero": "5",
-     "texte": "Par l’intercession de saint Michel et du chœur céleste des Puissances, que le Seigneur daigne protéger nos âmes contre les embûches et les tentations du démon. Amen."
-    },
-    {
-     "type": "numero",
-     "numero": "6",
-     "texte": "Par l’intercession de saint Michel et du chœur admirable des Vertus célestes, que le Seigneur nous préserve du mal et nous préserve de la tentation. Amen."
-    },
-    {
-     "type": "numero",
-     "numero": "7",
-     "texte": "Par l’intercession de saint Michel et du chœur céleste des Principautés, que Dieu remplisse nos âmes d’un véritable esprit d’obéissance. Amen."
-    },
-    {
-     "type": "numero",
-     "numero": "8",
-     "texte": "Par l’intercession de saint Michel et du chœur céleste des Archanges, que le Seigneur nous donne la persévérance dans la foi et dans toutes les bonnes œuvres, afin que nous gagnions la gloire du paradis. Amen."
-    },
-    {
-     "type": "numero",
-     "numero": "9",
-     "texte": "Par l’intercession de saint Michel et du chœur céleste de tous les Anges, que le Seigneur nous accorde d’être protégés par eux dans cette vie mortelle et conduits ensuite à la gloire éternelle. Amen."
+     "v": "Priez pour nous, o bienheureux saint Michel, prince de l’Eglise de Jésus-Christ.",
+     "r": "Afin que nous puissions être dignes de ses promesses."
     },
     {
      "type": "intertitre",
-     "texte": "Antienne"
+     "texte": "Prière"
     },
     {
      "type": "texte",
-     "texte": "Très glorieux saint Michel, chef et prince des armées célestes, gardien fidèle des âmes, vainqueur des esprits rebelles, favori de la maison de Dieu, notre admirable guide après Jésus-Christ, vous dont l’excellence et la vertu sont suréminentes : daignez nous délivrer de tous les maux, nous tous qui recourons à vous avec confiance, et faites, par votre incomparable protection, que nous avancions chaque jour dans la fidélité à servir Dieu."
-    },
-    {
-     "type": "verset",
-     "v": "Priez pour nous, ô bienheureux saint Michel, prince de l’Église de Jésus-Christ.",
-     "r": "Afin que nous puissions être rendus dignes de ses promesses."
-    },
-    {
-     "type": "intertitre",
-     "texte": "Oraison"
-    },
-    {
-     "type": "texte",
-     "texte": "Dieu tout-puissant et éternel, qui, par un prodige de bonté et de miséricorde pour le salut commun des hommes, avez choisi pour prince de votre Église le très glorieux archange saint Michel, rendez-nous dignes, nous vous en prions, d’être délivrés, par sa bienveillante protection, de tous nos ennemis, afin qu’à notre mort aucun d’eux ne puisse nous inquiéter, mais qu’il nous soit donné d’être introduits par lui en présence de votre puissante et auguste majesté. Par les mérites de Jésus-Christ Notre-Seigneur. Ainsi soit-il."
+     "texte": "Dieu tout-puissant et éternel, qui, par un prodige de bonté et de miséricorde pour le salut commun des hommes, avez choisi pour prince de votre Eglise le très glorieux archange saint Michel, rendez-nous dignes, nous vous en prions, d’être délivrés, par sa bienveillante protection, de tous nos ennemis, afin qu’à notre mort aucun d’eux ne puisse nous inquiéter ; mais qu’il nous soit donné d’être introduits par lui en la présence de votre puissante et auguste Majesté. Par les mérites de Jésus-Christ Notre-Seigneur. Ainsi soit-il."
     },
     {
      "type": "intertitre",
@@ -1461,16 +1472,9 @@
     {
      "type": "texte",
      "texte": "Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours contre la malice et les embûches du démon. Que Dieu lui commande, nous vous en supplions ; et vous, Prince de la milice céleste, repoussez en enfer, par la force divine, Satan et les autres esprits mauvais qui rôdent dans le monde pour la perte des âmes. Ainsi soit-il."
-    },
-    {
-     "type": "intertitre",
-     "texte": "Promesses"
-    },
-    {
-     "type": "notice",
-     "texte": "Saint Michel, apparaissant en 1751 à la servante de Dieu Antonia d’Astonaco, carmélite portugaise, lui demanda d’être honoré par neuf salutations, un Pater et trois Ave en union avec chacun des neuf chœurs des Anges. Il promit à quiconque pratiquerait cette dévotion avant la sainte communion d’être accompagné à la sainte Table par un Ange de chacun des neuf chœurs ; et à ceux qui la réciteraient chaque jour, son assistance continuelle et celle des saints Anges durant la vie, et, après la mort, la délivrance du purgatoire pour eux et pour leurs proches."
     }
-   ]
+   ],
+   "revision": 1
   },
   {
    "id": "chapelet-des-saintes-plaies",

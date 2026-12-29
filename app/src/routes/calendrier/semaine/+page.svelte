@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { classe, iso, jourDu, RANG, teinte, type Jour } from '#lib/calendrier.ts';
+	import { classe, iso, jourDu, noteDuReport, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
@@ -81,7 +81,7 @@
 				{@const x = new Date(d + 'T12:00:00')}
 				<tr class:auj={d === aujourdhui} class:dimanche={x.getDay() === 0}>
 					<td class="p"
-						>{#if j}<span class="pastille" style="--pastille: {teinte(j)}" title={j.couleur}></span>{/if}</td
+						>{#if j}<span class="pastille" style="--pastille: {teinte(j)}" aria-hidden="true"></span>{/if}</td
 					>
 					<td class="d pc chiffres-alignes">
 						<a href="/?date={d}">{x.toLocaleDateString('fr-FR', { weekday: 'short' })}<br /><span class="n">{x.getDate()}</span></a>
@@ -89,7 +89,8 @@
 					<td class="o">
 						{#if j}
 							<a href="/?date={d}" class="office" class:fete={voir.fetes && classe(j.rang) > 0}>{j.office}</a>
-							<span class="r pc">{RANG[j.rang] ?? j.rang}</span>
+							<span class="r pc">{rangLisible(j)} · {j.couleur}</span>
+							{#if j.report}<span class="ligne">{noteDuReport(j)}</span>{/if}
 							{#if voir.fetes && j.commemoraisons.length}<span class="ligne">Comm. {j.commemoraisons.join(' ; ')}</span>{/if}
 							{#if voir.jeunes && j.jeune_abstinence}<span class="ligne jeune">{j.jeune_abstinence.libelle}</span>{/if}
 							{#if voir.devotions}
@@ -100,7 +101,9 @@
 								{/each}
 							{/if}
 							{#if voir.perso}
-								{#each persoDu(d) as f (f.id)}<span class="ligne perso">✠ {f.titre}</span>{/each}
+								{#each persoDu(d) as f (f.id)}<span class="ligne perso"
+										><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}</span
+									>{/each}
 							{/if}
 						{:else}
 							<span class="petit">Calendrier non généré pour ce jour.</span>
@@ -144,6 +147,33 @@
 		height: 44px;
 		color: var(--hs-encre-douce);
 		flex: none;
+	}
+	/* En grec, le titre prend toute la largeur sous le linteau, et les deux flèches descendent
+	   de part et d'autre du temps liturgique (à 320 px, entre les flèches, « décembre » se coupait en deux). */
+	:global(:root[data-da='grecque']) .tete-page {
+		display: grid;
+		grid-template-columns: 44px minmax(0, 1fr) 44px;
+		align-items: center;
+		justify-items: center;
+	}
+	:global(:root[data-da='grecque']) .titre-semaine {
+		display: contents;
+	}
+	:global(:root[data-da='grecque']) .titre-semaine h1 {
+		grid-column: 1 / -1;
+		text-wrap: balance;
+	}
+	:global(:root[data-da='grecque']) .tete-page :is(.pas, .petit) {
+		grid-row: 2;
+	}
+	:global(:root[data-da='grecque']) .tete-page .pas:first-child {
+		grid-column: 1;
+	}
+	:global(:root[data-da='grecque']) .tete-page .petit {
+		grid-column: 2;
+	}
+	:global(:root[data-da='grecque']) .tete-page .pas:last-child {
+		grid-column: 3;
 	}
 	.filtres {
 		justify-content: center;

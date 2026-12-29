@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
-	import { jourDu, type Jour } from '#lib/calendrier.ts';
+	import { jourDu, rangAffiche, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, illustrationDuSaint, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
@@ -10,6 +10,7 @@
 	import { rendre, rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
+	import NoteDuReport from '#lib/NoteDuReport.svelte';
 	import OraisonEnLatin from '#lib/OraisonEnLatin.svelte';
 	import { priereDuSaintVivante } from '#lib/priere-du-saint.svelte.ts';
 	import SourcesPriereDuSaint from '#lib/SourcesPriereDuSaint.svelte';
@@ -56,7 +57,10 @@
 			<p class="etiquette">Office du jour · {dateLongue}</p>
 			{#if jour}
 				<h1>{jour.office}</h1>
-				<p class="usage"><em>{jour.rang}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em></p>
+				<p class="usage">
+					<em>{rangAffiche(jour)}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em>
+				</p>
+				<NoteDuReport {jour} />
 			{/if}
 			<Pourquoi id="lec:saint" {date} />
 			<Ornement nom="fleuron" />

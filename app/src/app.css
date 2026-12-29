@@ -575,7 +575,7 @@ body {
 .hs section.priere:not(.priere ~ .priere):not(.sans-lettrine) > .lecture > p:first-child:not(.verset)::first-letter,
 .hs .dizaine > section.priere > .lecture > :is(h4:first-child, .fruit) + p::first-letter {
 	float: left;
-	font-family: var(--hs-titre);
+	font-family: var(--hs-lettrine, var(--hs-titre));
 	font-weight: 500;
 	font-style: normal;
 	font-size: 3.55em;
@@ -595,7 +595,7 @@ body {
 }
 .hs .aere .lecture > p.incipit::first-letter {
 	float: left;
-	font-family: var(--hs-titre);
+	font-family: var(--hs-lettrine, var(--hs-titre));
 	font-weight: 500;
 	font-style: normal;
 	font-size: 3.55em;

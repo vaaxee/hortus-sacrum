@@ -7,6 +7,11 @@ quatre fois, avec quatre listes de rangs différentes (Aujourd'hui, mois, semain
 Décisions retenues (recommandations du plan du 28 décembre, questions 13 bis) : **le Triduum sacré a l'arche nue** ; **le blanc
 ordinaire perd son double filet**.
 
+La recommandation du plan rangeait aussi les dimanches de 1re classe du Carême sous « arche nue ». Ils sont ici `ordinaire` : aucun
+ornement de fête (ni second filet, ni pièces d'angle, ni laurier, nom à l'encre), mais les deux croix pattées restent, pour que le
+Triduum soit seul à être dépouillé. Pour les dénuder tout à fait, une condition de plus dans `solennite()` suffit : à l'utilisateur
+de le dire.
+
 ## La mesure
 
 `solennite(jour)` dans `app/src/lib/calendrier.ts` : fonction pure du jour liturgique, qui lit le rang, la couleur et le code

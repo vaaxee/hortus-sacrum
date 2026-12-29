@@ -48,6 +48,8 @@
 		if (etaitOuverte && !ouverte) bouton?.focus({ preventScroll: true });
 		etaitOuverte = ouverte;
 	});
+	/** Une date (« 1420-1430 ») ou un mot composé (« Nord-est ») de la légende ne se coupe pas au trait d'union. */
+	const liee = (t: string) => t.replace(/(?<=\S)-(?=\S)/g, '\u2060-\u2060');
 </script>
 
 {#snippet image(o: Oeuvre)}
@@ -93,7 +95,7 @@
 			<figcaption>
 				<a href={oeuvre.page} target="_blank" rel="noopener"
 					><em>{oeuvre.titre}</em>{#if remplit},{:else}<br />{/if}
-					{credit(oeuvre)}</a
+					{liee(credit(oeuvre))}</a
 				>
 			</figcaption>
 		{/if}

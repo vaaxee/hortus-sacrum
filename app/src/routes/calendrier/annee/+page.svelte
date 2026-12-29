@@ -60,6 +60,12 @@
 	/** La plage d'un temps blanc est teintée d'or pâle : blanche sur la page, elle passerait pour vide. */
 	const champ = (couleur = 'vert') =>
 		couleur === 'blanc' ? 'color-mix(in srgb, var(--hs-lit-or) 60%, var(--hs-lit-blanc))' : `var(--hs-lit-${couleur})`;
+	/** La clé des cases « jour » : les valeurs de `teinte()`, l'or compris, que prend le blanc des fêtes de 1re classe. */
+	const CLE_DES_COULEURS = [
+		['blanc', 'blanc'],
+		['or', 'or (blanc de 1re classe)'],
+		...['rouge', 'vert', 'violet', 'rose', 'noir'].map((c) => [c, c])
+	];
 	const parDate = $derived(new Map(jours.map((j) => [j.date, j])));
 	const ceJour = $derived(parDate.get(aujourdhui));
 	const grandes = $derived(new Set(jours.filter((j) => classe(j.rang, true) === 1).map((j) => j.date)));
@@ -138,7 +144,7 @@
 
 	// ---- où l'on en est
 	const tempsActuel = $derived(ceJour ? tempsDu(aujourdhui) : undefined);
-	const prochaine = $derived(ceJour ? jours.find((j) => j.date > aujourdhui && j.rang === '1re cl.') : undefined);
+	const prochaine = $derived(ceJour ? jours.find((j) => j.date > aujourdhui && classe(j.rang) === 1) : undefined);
 	const dans = (d: string) => {
 		const n = ecart(aujourdhui, d);
 		return n === 1 ? 'demain' : `dans ${n} jours`;
@@ -369,8 +375,8 @@
 					<li><span class="signe"><span class="jeune" aria-hidden="true"></span></span>jeûne</li>
 					{#if dates.length}<li><span class="or" aria-hidden="true">✦</span> mes dates</li>{/if}
 					{#if couleurDuJour}
-						{#each ['blanc', 'rouge', 'vert', 'violet', 'rose', 'noir'] as c (c)}
-							<li><span class="carre" style="--c: var(--hs-lit-{c})" aria-hidden="true"></span>{c}</li>
+						{#each CLE_DES_COULEURS as [c, nom] (c)}
+							<li><span class="carre" style="--c: var(--hs-lit-{c})" aria-hidden="true"></span>{nom}</li>
 						{/each}
 					{/if}
 				</ul>
@@ -416,7 +422,7 @@
 										class:dim={jourSemaine(d) === 0}
 										class:grande={grandes.has(d)}
 										class:auj={d === aujourdhui}
-										title="{dateCourte(d)} — {j.office}"
+										title="{dateCourte(d)} — {j.office}, {j.couleur}"
 										aria-label={libelle(j, perso)}
 									>
 										<span>{k + 1}</span>

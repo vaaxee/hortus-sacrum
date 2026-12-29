@@ -279,6 +279,8 @@
 		position: relative;
 		z-index: 1;
 		display: grid;
+		/* un nom plus large que son onglet déborde autant des deux côtés : l'icône reste sur l'axe */
+		grid-template-columns: minmax(0, 1fr);
 		justify-items: center;
 		align-content: start;
 		gap: 3px;

@@ -9,7 +9,7 @@
 
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { CADRE, CHEMIN, garderGrain, grainDit, GRAINS, PARTS, PAS, pasDe } from '../chapelet.ts';
+	import { CADRE, CHEMIN, dessinDe, garderGrain, grainDit, pasDe, pasDeLaForme, ROSAIRE, type Forme } from '../chapelet.ts';
 	import { cadrage, credit, derriere, fichier, type Oeuvre } from '../illustrations.ts';
 	import { garderAllume } from '../veille.ts';
 	import Ornement from './Ornement.svelte';
@@ -18,6 +18,8 @@
 	 * Le chapelet grain à grain : chaque toucher avance d'un grain, et rien ne bouge sans toucher. Au milieu, l'œuvre du
 	 * mystère ; dessous, son offrande, puis les prières de fin de dizaine, telles que la page les porte. Le compte se garde si
 	 * l'on ferme ou si l'écran s'éteint. L'appelant tient l'entrée d'historique (bouton retour du téléphone).
+	 * La forme dit combien de groupes et de grains (rosaire : cinq dizaines ; chapelet des saints Anges : neuf fois un gros
+	 * grain et trois petits, puis quatre gros grains, dont le texte est le dernier élément de `dizaines`).
 	 */
 	let {
 		date,
@@ -25,7 +27,10 @@
 		dizaines,
 		oeuvres,
 		fermer,
-		achever
+		achever,
+		forme = ROSAIRE,
+		nom = 'Le chapelet grain à grain',
+		fini = 'Les cinq dizaines sont dites'
 	}: {
 		date: string;
 		mysteres: string;
@@ -34,30 +39,40 @@
 		fermer: () => void;
 		/** Les cinq dizaines dites : la page reprend après elles. */
 		achever: () => void;
+		forme?: Forme;
+		/** Nom de la fenêtre, pour les lecteurs d'écran. */
+		nom?: string;
+		/** Ce qui s'affiche quand tout est dit. */
+		fini?: string;
 	} = $props();
+	const dessin = $derived(dessinDe(forme));
+	const tout = $derived(pasDeLaForme(forme));
 
-	let n = $state(untrack(() => grainDit(date, mysteres)));
-	const pas = $derived(pasDe(n));
-	const dizaine = $derived(pas?.dizaine ?? 4);
-	const ici = $derived(pas && pas.genre !== 'gloria' ? GRAINS[pas.dizaine * 11 + pas.rang] : null);
+	let n = $state(untrack(() => grainDit(date, mysteres, undefined, forme)));
+	const pas = $derived(pasDe(n, forme));
+	const dizaine = $derived(pas?.dizaine ?? dizaines.length - 1);
+	const oeuvre = $derived(oeuvres[Math.min(dizaine, oeuvres.length - 1)]);
+	const ici = $derived(pas && pas.genre !== 'gloria' ? dessin.grains.find((g) => g.pas === n) : null);
 	const libelle = $derived(
 		!pas
-			? 'Les cinq dizaines sont dites'
-			: pas.genre === 'pater'
-				? 'Notre Père'
-				: pas.genre === 'ave'
-					? `Je vous salue · ${pas.rang} sur 10`
-					: 'Gloire soit au Père'
+			? fini
+			: pas.queue
+				? `Notre Père · ${pas.rang} sur ${forme.queue}`
+				: pas.genre === 'pater'
+					? 'Notre Père'
+					: pas.genre === 'ave'
+						? `Je vous salue · ${pas.rang} sur ${forme.petits}`
+						: 'Gloire soit au Père'
 	);
 	function aller(vers: number) {
-		n = Math.min(PAS, Math.max(0, vers));
-		garderGrain(date, mysteres, n);
+		n = Math.min(tout, Math.max(0, vers));
+		garderGrain(date, mysteres, n, undefined, forme);
 	}
 	function avancer() {
 		if (!pas) return;
 		aller(n + 1);
 		// Android seulement ; plus marqué au Notre Père, pour prier sans regarder
-		navigator.vibrate?.(pasDe(n)?.genre === 'ave' ? 8 : [8, 60, 14]);
+		navigator.vibrate?.(pasDe(n, forme)?.genre === 'ave' ? 8 : [8, 60, 14]);
 	}
 	function montrer(el: HTMLDialogElement) {
 		el.showModal();
@@ -71,7 +86,7 @@
 
 <dialog
 	class="grains"
-	aria-label="Le chapelet grain à grain, {mysteres}"
+	aria-label="{nom}, {mysteres}"
 	{@attach montrer}
 	oncancel={(ev) => {
 		ev.preventDefault();
@@ -82,11 +97,11 @@
 		<p class="pc">{mysteres}</p>
 		<button class="discret" onclick={fermer}>Fermer</button>
 	</header>
-	<button class="brut tour" autofocus onclick={avancer} aria-label={pas ? 'Grain suivant' : 'Les cinq dizaines sont dites'}>
+	<button class="brut tour" autofocus onclick={avancer} aria-label={pas ? 'Grain suivant' : fini}>
 		<svg viewBox="0 0 {CADRE.l} {CADRE.h}" aria-hidden="true">
 			<path class="fil" d={CHEMIN} />
-			<path class="dit" d={CHEMIN} pathLength="1" style:stroke-dashoffset={1 - (n ? PARTS[n] : 0)} />
-			{#each GRAINS as g (g.pas)}
+			<path class="dit" d={CHEMIN} pathLength="1" style:stroke-dashoffset={1 - (n ? dessin.part[n] : 0)} />
+			{#each dessin.grains as g (g.pas)}
 				<circle class="grain" class:passe={g.pas < n} class:ici={g.pas === n} cx={g.x} cy={g.y} r={g.gros ? 8 : 5} />
 			{/each}
 			{#if ici}<circle class="anneau" r="9.5" style:transform="translate({ici.x}px, {ici.y}px) scale({ici.gros ? 1.35 : 1})" />{/if}
@@ -94,7 +109,13 @@
 		<span class="croix" aria-hidden="true"><Ornement nom="croix-pattee" taille={20} /></span>
 		<span class="niche chapelet-niche" aria-hidden="true">
 			{#each oeuvres as o, i (i)}
-				{#if o}<img src={fichier(o)} alt="" class:vu={i === dizaine} style:object-position={cadrage(o)} style:background={derriere(o)} />{/if}
+				{#if o}<img
+						src={fichier(o)}
+						alt=""
+						class:vu={i === Math.min(dizaine, oeuvres.length - 1)}
+						style:object-position={cadrage(o)}
+						style:background={derriere(o)}
+					/>{/if}
 			{/each}
 		</span>
 	</button>
@@ -102,15 +123,15 @@
 	{#key `${dizaine}${pas?.genre === 'gloria' || !pas}`}
 		<div class="texte">
 			{#if pas && pas.genre !== 'gloria'}
-				<h2>{dizaines[dizaine].titre}</h2>
+				{#if dizaines[dizaine].titre}<h2>{dizaines[dizaine].titre}</h2>{/if}
 				<div class="lecture">{@html dizaines[dizaine].offrande}</div>
 			{:else}
 				<div class="lecture">{@html dizaines[dizaine].fin}</div>
 			{/if}
 		</div>
 	{/key}
-	{#if oeuvres[dizaine]}
-		<p class="credit"><em>{oeuvres[dizaine].titre}</em>, {credit(oeuvres[dizaine])}</p>
+	{#if oeuvre}
+		<p class="credit"><em>{oeuvre.titre}</em>, {credit(oeuvre)}</p>
 	{/if}
 	<footer>
 		<button class="discret" disabled={!n} onclick={() => aller(n - 1)}>{pas ? 'Un grain en arrière' : 'En arrière'}</button>

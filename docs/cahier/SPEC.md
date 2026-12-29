@@ -446,7 +446,8 @@ Audits : `docs/audits/AUDIT_DEVOTIONS_2026-11-18.md` et `docs/audits/AUDIT_CORPU
   une seule douleur dite à part ne l'est pas.
 - **Triple Couronne d'or** : quotidienne, comme dans la liste de l'utilisateur.
 - **Chapelet des Morts** : gardé le lundi. Ses indulgences sont réservées aux associés de l'archiconfrérie et ne sont pas
-  comptées.
+  comptées. **Remplacé par la décision du 28 déc. 2026** : retiré du programme (le texte reste dans Prières) ; le *De
+  profundis* et la prière de sainte Gertrude restent le lundi (`docs/REPRISE.md`).
 - **Heure sainte** : page explicative, proposée le jeudi dans la page de dévotion du jour, et non une tâche.
 - **Actes du livret sans source ancienne** (offrande, devoirs de charité, Triple Couronne) : gardés, puisque le livret est
   celui de l'utilisateur, et marqués « composé pour le livret ». Les intentions sont gardées.

@@ -1,11 +1,19 @@
 /** Apparence choisie par l'utilisateur : thème (jour, nuit, automatique) et direction artistique. */
-import { writable } from 'svelte/store';
+import { get, writable } from 'svelte/store';
+import { MATIN, SOIR, choixTient, delai, themeEnVigueur, type BasculeHoraire, type Theme } from './theme-heure.ts';
 
-export type Theme = 'auto' | 'jour' | 'nuit';
+export type { Theme };
 export type Direction = 'latine' | 'grecque';
 
 export const theme = writable<Theme>('auto');
 export const direction = writable<Direction>('latine');
+/**
+ * Clair ou sombre selon l'heure (theme-heure.ts) : allumée d'office, sombre à 17 h, clair à 7 h. Le thème gardé
+ * (`hs-theme`) n'est jamais réécrit par la bascule : elle ne pose que l'habillage de la page.
+ */
+export const basculeHoraire = writable<BasculeHoraire>({ actif: true, soir: SOIR, matin: MATIN });
+/** Ce que montrent les réglages : le thème choisi à la main s'il tient encore, sinon « auto » (l'heure décide). */
+export const choixEnVigueur = writable<Theme>('auto');
 /**
  * Mode église (décision du 22 nov.) : grand corps de texte et écran qui reste allumé, pour prier à l'église. Le choix
  * est gardé sur l'appareil ; il ne s'applique que sur les pages qui le proposent (pratique, office), par ModeEglise.svelte.
@@ -51,25 +59,70 @@ export function couleurDeLApp() {
 	m.content = fond;
 }
 
+/** Thème choisi à la main dans les réglages : daté, il vaut jusqu'à la bascule suivante. */
+export function choisirTheme(t: Theme) {
+	choisiIci = new Date().toISOString();
+	garder('hs-theme-choisi', choisiIci);
+	theme.set(t);
+	revoirTheme();
+}
+
+/** Allume ou éteint la bascule, ou change ses heures ; une heure vidée revient à celle d'office. */
+export function reglerBascule(b: Partial<BasculeHoraire>) {
+	basculeHoraire.update((x) => ({ actif: b.actif ?? x.actif, soir: (b.soir ?? x.soir) || SOIR, matin: (b.matin ?? x.matin) || MATIN }));
+}
+
+/** Le dernier choix fait ici, pour l'appareil qui refuse le stockage. */
+let choisiIci: string | null = null;
+let minuterie: ReturnType<typeof setTimeout> | undefined;
+let direct = false;
+
+/**
+ * Repose le thème d'après l'heure et les choix gardés, puis vise la prochaine bascule. Appelée au démarrage, à chaque
+ * changement de réglage (d'ici ou du compte), à la bascule quand la page reste ouverte, et au retour au premier plan.
+ */
+export function revoirTheme() {
+	if (!direct) return;
+	clearTimeout(minuterie);
+	const b = get(basculeHoraire);
+	const t = get(theme);
+	const maintenant = new Date();
+	const choisiLe = lire('hs-theme-choisi') ?? choisiIci;
+	choixEnVigueur.set(b.actif && !(t !== 'auto' && choixTient(choisiLe, maintenant, b)) ? 'auto' : t);
+	appliquer(themeEnVigueur(t, choisiLe, maintenant, b), get(direction));
+	if (b.actif) minuterie = setTimeout(revoirTheme, delai(maintenant, b));
+}
+
 /** À appeler une fois au démarrage : relit les choix gardés sur l'appareil et les applique. */
 export function initialiserApparence() {
-	let t = (lire('hs-theme') as Theme) ?? 'auto';
-	let d = (lire('hs-da') as Direction) ?? 'latine';
-	theme.set(t);
-	direction.set(d);
+	theme.set((lire('hs-theme') as Theme) ?? 'auto');
+	direction.set((lire('hs-da') as Direction) ?? 'latine');
+	basculeHoraire.set({
+		actif: lire('hs-theme-heure') !== 'non',
+		soir: lire('hs-theme-soir') ?? SOIR,
+		matin: lire('hs-theme-matin') ?? MATIN
+	});
 	eglise.set(lire('hs-eglise') === 'oui');
 	eglise.subscribe((v) => garder('hs-eglise', v ? 'oui' : 'non'));
-	appliquer(t, d);
+	direct = true;
 	theme.subscribe((v) => {
-		t = v;
 		garder('hs-theme', v);
-		appliquer(t, d);
+		revoirTheme();
+	});
+	direction.subscribe((v) => {
+		garder('hs-da', v);
+		revoirTheme();
+	});
+	basculeHoraire.subscribe((b) => {
+		garder('hs-theme-heure', b.actif ? 'oui' : 'non');
+		garder('hs-theme-soir', b.soir);
+		garder('hs-theme-matin', b.matin);
+		revoirTheme();
 	});
 	// thème automatique : la couleur suit aussi le passage jour / nuit du système
 	matchMedia('(prefers-color-scheme: dark)').addEventListener('change', couleurDeLApp);
-	direction.subscribe((v) => {
-		d = v;
-		garder('hs-da', v);
-		appliquer(t, d);
-	});
+	// retour au premier plan (onglet, app installée, page rendue par le cache du navigateur) : l'heure a pu passer
+	document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && revoirTheme());
+	addEventListener('pageshow', revoirTheme);
+	addEventListener('focus', revoirTheme);
 }

@@ -242,7 +242,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 - **Indult français des fêtes de précepte** : le moteur l'applique (abstinence maintenue le vendredi 1er janvier 2027 en France). La référence exacte de l'indult reste à citer.
 - **29 pièces du livret sans ligne « source »** : rattacher leur provenance à partir de `docs/notes_sources/`. Quatre actes du matin et les cinq Devoirs de charité n'ont aucune piste dans le dossier.
 - ~~*Traité de la vraie dévotion*, n° 227-233~~ : **fait** (14 nov.), édition Gaume 1843, p. 200-204 (préparation) et p. 204 (petite couronne).
-- **Promesses de saint Michel** (notice du chapelet de saint Michel, apparition de 1751 à Antonia d'Astonaco) : à vérifier mot pour mot sur la *Raccolta* (1910) ou une autre édition ancienne. (Audit du 17 nov. : la seule mention trouvée dans les notes venait d'un site banni ; la mention a été retirée.)
+- ~~**Promesses de saint Michel**~~ : **fait** (28 déc. 2026), *Le Précieux Sang et les saints Anges, ou Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41 (archive.org `cihm_52301`), relu sur l'image : `moissaintmichel1893:origine-couronne-angelique`. Ancienne mention : (notice du chapelet de saint Michel, apparition de 1751 à Antonia d'Astonaco) : à vérifier mot pour mot sur la *Raccolta* (1910) ou une autre édition ancienne. (Audit du 17 nov. : la seule mention trouvée dans les notes venait d'un site banni ; la mention a été retirée.)
 - ~~Invocations du Sub tuum~~ : **fait** (17 nov.), texte latin de christusregnat.com fourni par l’utilisateur ; traduction française à fournir.
 - **Prières de sainte Gertrude** (Denis, 11e éd., Lethielleux) : choisir les prières à transcrire ; trois Ave de sainte Mechtilde faits. **Fait (19 nov.)**, selon la décision de l'utilisateur : 25 pièces `gertrude:*` (prières portant une promesse de Notre-Seigneur ou de la sainte Vierge : Notre-Seigneur, Passion, sainte Vierge, saints, défunts ; et les prières aux saints par catégorie, avec « N. »). Laissées de côté, faute de promesse explicite de Notre-Seigneur ou de la Vierge : Amour de Dieu (p. 89), Autre manière de saluer les plaies (p. 122), Hostie divine (p. 147), Salut à tous les membres de Jésus (p. 163), Réparation à la sainte Vierge (p. 186), Ave Maria d'or (p. 191), Offrande du Cœur de Jésus à Marie (p. 198), A saint Benoît (promesse du saint, p. 227), Invocation de tous les Saints (p. 242), prières de la communion et de la messe (p. 35-54, 313-335) : **Décision du 20 nov. : toutes transcrites, hors de la liste du jour** (consultables dans Prières). **Fait (20 nov.)** : 30 pièces relues page à page sur le scan (11 pour la messe, p. 34-54 ; 9 pièces isolées ; 10 pour la communion, p. 313-336 ; les trois petites prières à la Vierge, p. 318-319, étaient déjà faites). Rien d'illisible. Lectures sous une impression abîmée ou rognée au bord du scan, sûres par le contexte : « ceux qui me sont chers » (p. 46, lettres écrasées), « m'obtenir » (p. 332, tache), « vraie foi » (p. 36), « de m'éclairer » (p. 36), « soyez-moi » (p. 44), « tendu » (p. 148), « non à un désir » (p. 92), « votre sacré côté » (p. 316) ; « L. 4, c. 53 » (p. 186, dernier chiffre pâle, confirmé p. 189). Ponctuation absente à la p. 91 (« qu'on ne vous aime pas Combien », « ô mon doux amour de ce que »), gardée telle quelle. Début de la messe (p. 26-34 : prière au commencement, Kyrie et Gloria tirés de Louis de Blois) **fait** aussi le 20 nov. (3 pièces).
 - **Sainte Face, petit chemin de croix, IVe station** (Janvier, *Manuel de l'Archiconfrérie*, 3e éd., Tours 1895, p. 185) : sur le scan, le mot avant « larmes » (« je vous offre … larmes ») est caché par une surcharge à la main ; transcrit « ces », lecture la plus probable. **Décision du 20 nov. : « ces » est gardé, sans autre recherche.**
@@ -519,3 +519,22 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
   27 déc. 2026).
 - **Image de Notre-Dame du Mont-Carmel** : aucune dans l'app (la question du scapulaire brun montrera sainte Thérèse d'Avila
   en habit du Carmel, pis-aller). À fournir : un tableau ancien en couleur, d'un musée à images libres.
+
+### Chapelet de saint Michel chaque jour (28 décembre 2026)
+
+- **Latin de la couronne angélique** : non trouvé sur un scan ancien. Cherché : Beringer 1925 (français seul), *Enchiridion*
+  1952 (la couronne n'y est pas), Raccolta de Woodstock 1878 (anglais). Pistes : décret de la S. C. des Rites du 8 août 1851 ;
+  Raccolta italienne, Rome, 1865, p. 272-273. Le latin de `jardin:chapelet-de-saint-michel-archange` reste vide.
+- ~~**Texte du livret** (`jardin:chapelet-de-saint-michel-archange`, « Raccolta, 1910 »)~~ : **fait** (décision de
+  l'utilisateur du 28 déc.). La Raccolta de 1910 est anglaise ; ce français (invocation en tête, quatre *Pater* avant les
+  salutations) ne venait d'aucune édition ancienne identifiée. Il est remplacé, dans la même pièce, par Beringer 1925, t. I,
+  n° 913, p. 478-479 (`engine/livret/couronne_angelique.py`, `revision` 1). La notice « Promesses » du livret, sans source, en
+  sort : les promesses se lisent dans le livre de 1893.
+- **Prière de Léon XIII, en français** (« Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours… »), qui
+  suit le chapelet dans le livret : gardée telle que le livret la porte ; l'édition ancienne de ce français reste à
+  identifier (comme pour les autres pièces du livret sans ligne « source »).
+- **Avant ou après ?** Beringer et le livre de 1893 impriment « Un *Pater* et trois *Ave* », puis la salutation, sans dire
+  laquelle se récite d'abord. La page et le grain à grain montrent les deux ensemble, dans l'ordre imprimé.
+- **Vie d'Antonia d'Astonac** (« livre IIe, chapitre 14e ») : l'ouvrage que cite le livre de 1893 n'a pas été retrouvé.
+- **Les autres couronnes** (petite couronne, Triple Couronne, chapelet) : leur répartition dans la journée n'est pas décidée ;
+  rien n'y est changé. Étude et questions : `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md` (suite du 28 déc.).
