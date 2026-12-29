@@ -1,0 +1,350 @@
+@manuel
+prefixe: precieuxsang1890
+partie: Passion et réparation
+ouvrage: [Sœurs adoratrices du Précieux-Sang], Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus
+edition: Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889
+url: https://archive.org/details/cihm_92923
+
+@@ prieres-du-matin
+titre: Prières du matin de l’Adorateur du Précieux-Sang
+partie: Prières du matin et du soir
+page: 142-143, 147, 149-151, 153 (« pri[x] » p. 147, « taches » précédé de « tout[es] » p. 143 : lettres effacées rétablies ; Pater, Ave, Credo, actes de foi, d’espérance et de charité non repris)
+indulgence: Le livre marque « 40 j. d’ind. » (évêque de Saint-Hyacinthe) à plusieurs de ces prières. Non comptées : seul l’Enchiridion de 1952 fait foi.
+
+## L’offrande des Gardes d’honneur
+
+Père Eternel je m’unis à toutes les messes qui se célèbrent et se célèbreront pendant ce jour, dans tout l’univers, et je vous les offre aux diverses fins de la Garde d’Honneur, particulièrement pour les agonisants de ce jour.
+
+## Prières propres à sanctifier les actes ordinaires qui suivent le lever
+
+Que le Sang et l’Eau qui sortirent de votre côté Sacré, ô Jésus, lavent et purifient toutes les taches de mon âme. Ainsi soit-il.
+
+Au nom du Sang qui coula de votre Tête couronnée d’épines, préservez la mienne, ô Jésus, de tout ce qui pourrait vous déplaire.
+
+O Jésus, je me revêts en esprit de la tunique sanglante dont on vous dépouilla ; faites que je la porte toujours dignement, en m’abstenant de toute parure contraire à l’esprit Chrétien.
+
+## Prière du matin
+
+[r]Prosternez-vous au pied de votre Crucifix ; contemplez les Plaies sanglantes de notre Rédempteur, et rendez-leur hommage en disant :[/r]
+
+Venez, mon esprit, mon cœur et mes sens, prosternez-vous devant l’image de Jésus crucifié, et dites, avec l’intention de le redire sans cesse : *Que Jésus soit à jamais béni et remercié pour nous avoir sauvés au prix de tout son Sang !*
+
+## Adorons, remercions, supplions
+
+Dieu tout puissant et éternel, Père, Fils et Saint-Esprit, je crois que vous êtes ici présent ; je confesse mon néant et mon indignité. C’est par Jésus-Christ, mon bien-aimé Sauveur, et par tous les sacrifices qui sont et seront faits de son corps et de son Sang, sur tous les autels du monde, que je vous prie d’agréer, en ce moment et pendant ce jour entier, tous les hommages *d’adoration,* de *glorification* et *d’actions de grâces* qui vous sont dûs. C’est aussi par le même Jésus-Christ, mon Seigneur et mon Dieu, et par sa *perpétuelle immolation eucharistique,* que je sollicite pour moi, pour tous ceux qui me sont chers et pour tous mes Associés, les grâces dont nous avons besoin pour passer saintement cette journée, tous les jours de notre vie et, particulièrement, le redoutable instant de la mort.
+
+## Direction d’intention
+
+Mon Seigneur et mon Dieu, c’est pour vous, pour la glorification du Sang adorable de Jésus, et pour le salut des âmes que je me propose, aujourd’hui et tous les jours de ma vie, de faire toutes mes actions intérieures et extérieures. En union avec Jésus Crucifié, notre divin Rédempteur, je vous offre mes pensées, mes désirs mes paroles, mes actions et mes peines. Disposez de moi et de tout ce qui m’appartient, selon votre bon plaisir. Je veux être à vous, tout à vous, uniquement à vous dans le temps et dans l’éternité ; c’est pourquoi je veux, dans toutes mes œuvres, ne rechercher que vous et votre plus grande gloire.
+
+J’ai, de plus, l’intention de gagner toutes les indulgences accordées aux œuvres dont je m’acquitterai. Daignez en faire une large part aux pauvres âmes du purgatoire, surtout à celles qui ont rendu de plus fervents hommages au Sang de votre divin Fils et aux douleurs de la Vierge Immaculée.
+
+## Recours à Notre-Dame du Précieux-Sang, à saint Joseph et aux saints Anges
+
+O Marie, la vie de toute âme ici-bas est une guerre à outrance. Dans ce combat dangereux, soyez toujours mon refuge et mon secours. Rappelez à Jésus que je suis le prix de son Sang et de vos larmes. Dites-lui que je veux lui appartenir à jamais, et que je préfèrerais mille fois la mort au malheur de l’offenser. D’avance, je repousse toutes les tentations du démon ; d’avance, je vous appelle à mon aide, je crie vers vous pour le moment du danger. Alors, Dame du Précieux-Sang, couvrez-moi de votre protection, obtenez-moi celle de votre Divin Fils, et cachez-moi dans ses Plaies jusqu’à la fin de la lutte. Ainsi soit-il.
+
+St Joseph, venez à mon secours ; aidez-moi tous les jours de ma vie ; à l’heure du dernier combat, recommandez-moi à Notre-Seigneur.
+
+St Michel Archange, tous les Saints Anges, mon bon Ange gardien, tous les Saints et Saintes de Dieu, veillez sur moi, sur tous ceux qui me sont chers, et priez pour nous maintenant et à l’heure de la mort. Ainsi soit-il.
+
+@@ pacte-avec-notre-seigneur
+titre: Pacte avec Notre-Seigneur, par les effusions de son Sang rédempteur
+page: 149-150
+usage: « Rendez-vous donc familière la prière suivante, et si vos occupations ne vous permettent pas de la répéter chaque jour, conjurez Notre Seigneur d’agréer ce pacte aussi longtemps que vous ne l’aurez pas révoqué » (p. 149).
+
+O Jésus, pour vous manifester mon amour et le désir que j’éprouve de vous glorifier et de vous rendre grâce à jamais pour les effusions de votre Sang Rédempteur, je vous consacre tous les battements et tous les mouvements de mon cœur et de mon sang, — et je veux, en vertu d’une convention que je fais avec vous, que chacun d’eux vous soit un hommage incessant d’adoration et de gratitude, en même temps qu’une médiation perpétuelle en faveur des mourants. Qu’il vous plaise les agréer ainsi. Ainsi soit-il.
+
+@@ priere-pour-se-recommander-a-jesus
+titre: Prière pour se recommander à Jésus (« O Jésus, qui avez versé tout votre Sang »)
+page: 150 (avis sur la révélation faite à sainte Gertrude, qui précède la prière, non repris)
+
+O Jésus, qui avez versé tout votre Sang pour reconquérir mon âme, ne permettez pas que cette pauvre âme se sépare de nouveau de vous par le péché. Je vous en supplie, faites que je n’aie pas à entendre, un jour, cet amer reproche : *C’est inutilement que j’ai versé mon Sang pour toi.* Vous êtes tout puissant : mettez dans mon pauvre cœur un désir sincère et efficace d’opérer son salut. Par les entrailles de votre infinie miséricorde, par votre Sang répandu, je vous en conjure, Seigneur, secourez-moi dans les tentations, soutenez-moi à l’heure du danger, préservez-moi de la mort éternelle, et, au jour du jugement, placez-moi parmi les Bénis de votre Père. Ainsi soit-il.
+
+@@ prieres-pour-le-travail
+titre: Prières avant, pendant et après le travail
+partie: Prières du matin et du soir
+page: 170-171
+
+## Avant le travail
+
+Seigneur Jésus, j’unis ce travail (ou cette action) à vos actions infiniment parfaites : que votre très-adorable volonté et le salut des âmes en soient le principe, et votre gloire la fin.
+
+## Mon aujourd’hui (pieuses réflexions pendant le travail)
+
+Patience aujourd’hui, mon âme !….
+
+Demain sera ce que Dieu voudra…. En attendant, faisons la volonté du Seigneur.
+
+Hier est passé….. Et de ce que j’ai enduré hier il ne me reste plus la souffrance : il m’en resterait le mérite, si je l’avais offerte à Dieu.
+
+Aujourd’hui je veux souffrir avec profit spirituel. O mon Dieu ! aujourd’hui n’est qu’un jour seulement….. aujourd’hui est peu de choses…. Mon Dieu, puis-je faire moins que de vous offrir les peines, les souffrances, les fatigues d’un seul jour ?….
+
+Que celles d’aujourd’hui, O mon divin Maître, soient toutes pour votre amour !
+
+## Après le travail
+
+Seigneur Jésus, que vos saintes œuvres suppléent aux imperfections des miennes et les purifient, afin qu’elles méritent d’être offertes à Dieu pour sa plus grande gloire. Ainsi soit-il.
+
+[r]Si ces formules étaient trouvées trop longues, on pourrait adopter la suivante, ou s’en servir pour se remettre en la présence de Dieu, pendant le travail :[/r]
+
+Tout pour votre amour et votre plus grande gloire, ô Très-Précieux Sang de Jésus, et aux intentions de vos douloureuses effusions !….
+
+@@ pieuses-invocations-precieux-sang
+titre: Pieuses invocations au Précieux Sang de Jésus et à Notre-Dame du Précieux Sang
+partie: Précieux Sang
+page: 173-175
+indulgence: « 40 jours d’indulgence à chaque invocation, † L. Z. Ev. de St. Hyacinthe » (p. 175). Non comptée : seul l’Enchiridion de 1952 fait foi.
+
+Précieux Sang de Jésus, versé dans la Circoncision, rendez-moi chaste de cœur, d’esprit et de corps.
+
+*Sang Précieux,* vous qui, dans l’agonie de Jésus, sortîtes de tous ses pores comme une sueur prodigieuse, faites que j’aime par dessus tout la sainte et adorable volonté de Dieu.
+
+Sang Précieux jaillissant avec abondance dans la flagellation, inspirez-moi un vif regret de mes péchés et l’amour de la souffrance.
+
+*Sang Précieux* dont Jésus fit une abondante effusion dans son couronnement d’épines, donnez-moi l’amour des humiliations.
+
+Sang Précieux sillonnant les sentiers du Calvaire, inspirez-moi d’y suivre constamment Jésus.
+
+*Sang Précieux* répandu avec profusion dans le crucifiement de Jésus, faites que je meure entièrement à moi-même.
+
+Sang Précieux de Jésus répandu jusqu’à la dernière goutte par l’ouverture faite à son Cœur sacré, donnez-moi cet amour généreux qui sacrifie tout à Dieu.
+
+*Sang Précieux,* prix sacré de ma rédemption, appliquez-moi vos mérites infinis.
+
+Sang Précieux, vous qui arrêtez les effets de la justice divine sur les pécheurs, convertissez-les tous, mais particulièrement ceux qui me sont chers.
+
+*Sang Divin* de mon Jésus, je vous adore du fond de mon cœur, je vous invoque ardemment, vous êtes mon salut, et, par vous, j’espère obtenir les joies du Paradis.
+
+## Sang de mon Jésus crucifié
+
+Sang de mon Jésus Crucifié, soyez dans mon âme pour la vivifier.
+
+*Sang* de mon Jésus Crucifié, soyez dans mon cœur pour l’embraser.
+
+*Sang* de mon Jésus Crucifié, soyez dans mon esprit pour l’illuminer.
+
+*Sang* de mon Jésus Crucifié, soyez dans mes affections pour les purifier.
+
+*Sang* de mon Jésus Crucifié, soyez dans mes pensées pour les élever.
+
+*Sang* de mon Jésus Crucifié, soyez dans mes plus intimes aspirations pour les diviniser.
+
+*Sang* de mon Jésus Crucifié, soyez dans toutes mes actions pour les sanctifier.
+
+*Sang* de mon Jésus Crucifié, soyez dans tout mon être, afin que tout en moi exalte votre puissance, redise vos bienfaits et publie votre miséricorde.
+
+## Notre-Dame du Précieux Sang
+
+Notre-Dame du Précieux Sang, priez-Le pour nous.
+
+*N.-D. du P. Sang,* adorez-*Le* pour nous.
+
+N.-D. du P. Sang, bénissez-Le pour nous.
+
+*N.-D. du P. Sang,* offrez-*Le* pour nous.
+
+N.-D. du P. Sang, répandez-Le sur nous, sur les pauvres pécheurs et sur les âmes du Purgatoire.
+
+@@ oraisons-jaculatoires-precieux-sang
+titre: Oraisons jaculatoires au Précieux Sang, selon les circonstances de la journée
+partie: Prières du matin et du soir
+page: 176-178 (« v[er]s c[e q]ui » et « insp[i]rez-moi », p. 177 : lettres à demi effacées rétablies ; l’offrande « Père Éternel, je vous offre les mérites… », déjà donnée ailleurs, non reprise)
+indulgence: « 40 jours d’ind. pour chacune de ces oraisons jaculatoires » (p. 178). Non comptée : seul l’Enchiridion de 1952 fait foi.
+
+## En baisant le Crucifix
+
+O vous qui m’avez racheté, ayez pitié de moi.
+
+## A la vue du Crucifix
+
+Nous vous en supplions, Seigneur, secourez vos serviteurs que vous avez rachetés par votre Précieux Sang.
+
+## Quand l’heure sonne
+
+Père Eternel, je vous offre le Sang très-précieux de mon Sauveur, en réparation de toutes les fautes et imperfections que j’ai commises pendant l’heure qui vient de s’écouler, et pour obtenir de passer saintement l’heure actuelle et toutes les heures de ma vie.
+
+[r]ou la suivante :[/r]
+
+Très-doux Jésus, secourez vos serviteurs que vous avez rachetés par votre Sang adorable, spécialement les pauvres âmes qui, pendant cette heure, vont comparaître devant vous.
+
+## Pendant la tentation
+
+Si vous ne venez à mon aide, ô Jésus, au lieu de recueillir votre Sang adorable, je vais le répandre. O Marie, assistez-moi.
+
+## Quand on est tombé dans quelque faute
+
+Sang Précieux, Eau salutaire jaillis du Cœur miséricordieux de Jésus, purifiez mon cœur coupable, et accordez-moi de mourir plutôt que d’offenser mon Dieu gravement.
+
+## En voyant quelqu’un offenser Dieu
+
+Que votre Sang, ô Jésus, obtienne *à cette âme* la grâce du repentir et à la mienne celle de ne point succomber à la tentation.
+
+## Avant une conversation ou une visite que les circonstances rendent dangereuses
+
+O Jésus Crucifié, ne permettez pas que ma langue, en blessant le prochain ou quelqu’une des vertus dont vous exigez la pratique, devienne la lance qui blesse de nouveau votre Cœur.
+
+## Avant d’entreprendre une affaire difficile
+
+Esprit Saint, je vous offre le Sang Précieux de Jésus pour obtenir les lumières dont j’ai besoin. Inclinez mes dispositions vers ce qui doit m’être le plus favorable.
+
+Notre-Dame du Bon-Conseil, inspirez-moi.
+
+## Dans la prospérité
+
+Père Eternel, je vous offre le Sang très-précieux de Jésus en action de grâce de tous vos bienfaits. Faites que je n’en use, ô mon Dieu, que pour votre gloire et ma sanctification.
+
+## Dans les peines
+
+Jésus très-clément, nous vous en supplions, ne nous abandonnez pas dans nos angoisses et nos tribulations ; mais par l’agonie de votre Cœur très-saint et par les douleurs de votre Mère Immaculée, venez au secours de vos serviteurs que vous avez rachetés par votre Sang précieux.
+
+## Quand quelqu’un vous a offensé
+
+Seigneur Jésus, faites miséricorde *à telle personne* qui m’a offensé, et, pardonnez-moi mes torts envers vous comme je lui pardonne les siens.
+
+## Souvent dans la journée
+
+Notre-Dame du Précieux-Sang, je vous présente les agonies du Cœur de Jésus et celles de votre cœur. Offrez-les vous-même à l’auguste Trinité et conjurez-la, en vertu de ces mérites, de sauver tous les *agonisants* de ce jour. — Ainsi soit-il.
+
+## Quand on s’éveille la nuit
+
+Regardez, Seigneur, du haut de votre trône : voyez toutes les oblations qui vous sont faites du Corps et du Sang de votre Fils. Au nom de cette auguste Victime, je vous en conjure, donnez le repos aux indigents que la misère tient éveillés, soulagez les malades, assistez les moribonds, et faites grâce aux âmes du Purgatoire. Ainsi soit-il.
+
+@@ offrandes-a-la-sainte-trinite
+titre: Offrandes du Très-Précieux Sang aux trois Personnes divines, en action de grâces des privilèges de Marie
+partie: Précieux Sang
+page: 185-186
+indulgence: « Indulgence de 300 j. chaque fois. Plénière une fois par mois pour la récitation quotidienne » (p. 186). Non comptée : seul l’Enchiridion de 1952 fait foi.
+
+Père éternel et très-clément, je vous offre le Très-Précieux Sang de N. S. J.-C., en union et au nom de la Bienheureuse et Immaculée Vierge Marie, et de tous les saints dans le ciel, et de tous les élus sur la terre, en action de grâces pour tous les biens et les privilèges dont vous avez comblé votre très-obéissante Fille, mais principalement dans son Immaculée Conception.
+
+Je vous offre aussi ce Très-Précieux Sang, pour la conversion des pécheurs, pour l’exaltation et la propagation de la Sainte Eglise, pour la conservation et la prospérité du Souverain-Pontife de Rome, et suivant son intention.
+
+*Gloire soit au Père, etc.*
+
+Verbe éternel et incarné, je vous offre votre Très-Précieux Sang, en union et au nom de la Bienheureuse et Immaculée Vierge Marie, et de tous les Saints dans le Ciel, et de tous les élus sur la terre, en action de grâces pour tous les biens et privilèges dont vous avez comblé votre Mère, qui vous était si dévouée, mais principalement dans son Immaculée Conception. Je vous offre aussi votre Très-Précieux Sang pour la conversion de tous les pécheurs, pour l’exaltation et la propagation de la Sainte Eglise, pour la conservation et la prospérité du Souverain-Pontife de Rome, et suivant son intention.
+
+*Gloire soit au Père, etc.*
+
+Esprit éternel, Dieu saint, je vous offre le Très-Précieux Sang de Jésus-Christ, en union et au nom de la Bienheureuse et Immaculée Vierge Marie, et de tous les saints dans le ciel et de tous les élus sur la terre, en action de grâces pour tous les dons et privilèges dont vous avez comblé votre très-fidèle Epouse, mais principalement dans son Immaculée Conception. Je vous offre aussi ce Très-Précieux Sang, pour la conservation et la prospérité du Souverain-Pontife de Rome, et suivant son intention.
+
+*Gloire soit au Père, etc.*
+
+@@ sept-offrandes-du-precieux-sang
+titre: Les sept offrandes du Précieux-Sang au Père éternel
+partie: Précieux Sang
+page: 204-206 (« jésus », p. 205, à la 4e offrande : majuscule rétablie)
+usage: Prière du soir de la communauté : « Les offrandes qui suivent sont celles que nous récitons pour les personnes qui se recommandent aux prières de la communauté » (p. 204).
+indulgence: Le livre annonce 300 jours et une plénière par mois (p. 206). Non comptées : seul l’Enchiridion de 1952 fait foi.
+
+1. Père Eternel, je vous offre les mérites du Très-Précieux Sang de Jésus, votre Fils bien-aimé et mon divin Rédempteur, pour la propagation et l’exaltation de la Sainte Eglise ma tendre Mère ; pour la conservation et la prospérité de son chef visible, le Souverain Pontife ; pour les Cardinaux, les Evêques, les Pasteurs des âmes, et pour tous les Ministres du sanctuaire. — *Gloire soit au Père, etc.*
+
+*Que Jésus soit à jamais béni et remercié pour nous avoir sauvés au prix de tout son sang !*
+
+2. Père-Eternel, je vous offre les mérites du Très-Précieux Sang de Jésus, votre Fils bien-aimé et mon divin Rédempteur, pour obtenir la paix et la concorde entre les rois et les princes catholiques ; pour l’abaissement des ennemis de la sainte foi et la félicité du peuple chrétien. — *Gloire soit au Père etc.*
+
+*Que Jésus soit à jamais béni etc.*
+
+3. Père-Eternel, je vous offre les mérites du Très-Précieux Sang de Jésus, votre Fils bien-aimé et mon divin Rédempteur, pour que vous daigniez éclairer les incrédules, extirper toutes les hérésies et convertir les pécheurs. — *Gloire soit au Père etc.*
+
+*Que Jésus soit à jamais béni, etc.*
+
+4. Père-Eternel, je vous offre les mérites du Très-Précieux Sang de Jésus, votre Fils bien-aimé et mon divin Rédempteur, pour tous mes parents, mes amis et mes ennemis ; pour les indigents, les malades et les affligés, et pour tous ceux pour lesquels vous voulez que je prie. — *Gloire soit au Père, etc.*
+
+*Que Jésus soit à jamais béni, etc.*
+
+5. Père-Eternel, je vous offre les mérites du Très-Précieux Sang de Jésus, votre Fils bien-aimé et mon divin Rédempteur, pour tous ceux qui, dans ce jour, passeront à l’autre vie, afin que vous les préserviez des peines de l’enfer, et que vous les mettiez le plus tôt possible en possession de votre gloire. — *Gloire soit au Père, etc.*
+
+*Que Jésus soit à jamais béni, etc.*
+
+6. Père Eternel, je vous offre les mérites du Très-Précieux Sang de Jésus, votre Fils bien-aimé et mon divin Rédempteur, pour tous ceux qui sont affectionnés à un si grand trésor ; pour tous ceux qui sont unis avec moi pour l’adorer et l’honorer, et pour tous ceux enfin qui travaillent à propager cette dévotion. — *Gloire soit au Père, etc.*
+
+*Que Jésus soit à jamais béni, etc.*
+
+7. Père Eternel, je vous offre les mérites du Très-Précieux Sang de Jésus, votre Fils bien-aimé et mon divin Rédempteur, pour tous mes besoins spirituels et temporels ; pour le soulagement des âmes du Purgatoire, et particulièrement de celles qui ont eu le plus de dévotion à ce Sang adorable, prix de notre rédemption, ainsi qu’aux Douleurs de la Très-Sainte Vierge Marie, notre tendre Mère. — *Gloire soit au Père, etc.*
+
+*Que Jésus soit à jamais béni, etc.*
+
+Vive le Sang de Jésus, maintenant et toujours, et dans tous les siècles des siècles ! Ainsi soit-il.
+
+@@ priere-du-soir-aux-pieds-du-crucifix
+titre: Prière du soir aux pieds du Crucifix
+partie: Prières du matin et du soir
+page: 207-209 (p. 208, bas de page abîmé : « v[o]tre Sang », « ma[gn]if[iq]ue autel », lettres effacées rétablies d’après ce qui reste du mot ; « p[on]t[ife] étern[e]l » : mot très abîmé, lu d’après les traces (un p, un t au milieu, le crochet d’un f, un e final) et la largeur de sept lettres, comme « pontificat » plus haut)
+indulgence: Le livre marque 40 jours (évêque de Saint-Hyacinthe) et 100 jours. Non comptées : seul l’Enchiridion de 1952 fait foi.
+
+Je vous salue, Jésus Crucifié, la miséricorde est avec vous : vous êtes béni entre tous les enfants des hommes ; béni est votre très-saint Nom ; bénie votre vie, bénie votre Passion, béni votre Sang Précieux, bénie votre mort. Doux Jésus, Fils de Dieu et de la Vierge Marie, ayez pitié de nous, pécheurs, maintenant et à l’heure de notre mort. Ainsi soit-il.
+
+Je vous salue, Marie, pleine de douleurs, Jésus-Crucifié est avec vous ; vous êtes digne de compassion entre toutes les femmes, et digne de compassion est Jésus le fruit béni de vos entrailles. — Sainte Marie, Mère de Jésus Crucifié, obtenez-nous des larmes, à nous qui avons crucifié votre Fils, maintenant et à l’heure de notre mort. Ainsi soit-il.
+
+Mon adorable Jésus, Fils du Dieu vivant, vrai Dieu et vrai homme, agréez qu’unissant mon être misérable à votre être divin et humain, et ma vie coupable à la vôtre toute sainte, je m’offre avec vous à Dieu votre Père, afin que les mérites infinis de votre vie réparent les démérites de la mienne, et que vos immenses richesses soient le supplément de ma pauvreté.
+
+Recevez donc, ô mon Dieu, la sainteté de votre Fils, pour la réparation de toutes mes malices ; son humilité pour mon orgueil ; son obéissance pour mes révoltes ; sa pureté pour mes souillures ; en un mot, tous les mérites de sa vie adorable, pour les démérites de ma vie pleine d’iniquités.
+
+Divin Jésus, Agneau de Dieu, victime des péchés du monde, agréez que je sois avec vous la victime de mes péchés, et que, joignant ma mort à la vôtre toute sainte, j’offre l’une et l’autre à Dieu, votre Père, pour l’expiation de mes péchés.
+
+J’ai mérité une infinité de fois la mort, je le confesse ; et c’est pourquoi j’accepte la mort en satisfaction de mes offenses. Faites, ô mon Sauveur, que je meure pénitent, et souffrez qu’en mourant je me cache dans vos plaies sanglantes, et que, par l’ouverture de votre côté, comme par la bouche de votre amour, je dise à Dieu en expirant : O Dieu de miséricorde ! faites-moi miséricorde par les mérites infinis de la mort, de la passion et du Sang Précieux de votre Fils bien-aimé.
+
+Jésus, Sauveur du monde, prêtre du Dieu très-haut, qui, assis à la droite de Dieu, votre Père, exercez votre souverain pontificat dans le sanctuaire éternel, louant, bénissant, adorant Dieu avec tous les saints, accordez-moi, par votre infinie miséricorde, qu’après ma mort votre saint ange prenne mon âme, sanctifiée dans votre Sang, et la porte sur votre sublime et magnifique autel, afin que, là, unie avec vous, pontife éternel, en vous, avec vous et par vous, elle adore, elle aime, elle loue éternellement Dieu avec tous les saints. Ainsi soit-il.
+
+Voilà que je vais entrer dans la nuit du sommeil comme j’entrerai un jour dans la nuit de la mort…. Il est possible que mes yeux ne s’ouvrent plus à la lumière d’ici-bas…. Dans quel état est mon âme ? Est-elle prête à paraître devant son juge ? — Esprit-Saint, éclairez moi, afin que je voie mes fautes, que je m’en purifie dans le feu de votre amour et dans le Sang Précieux de mon Rédempteur.
+
+@@ demande-de-pardon-aux-plaies-du-crucifix
+titre: Demande de pardon à Jésus crucifié, en baisant ses plaies
+partie: Prières du matin et du soir
+page: 211-213 (l’acte de contrition commun « Mon Dieu, j’ai un extrême regret », p. 212, non repris)
+usage: Au soir, après l’examen et le Confiteor : « Tenez votre croix en main, et dites ensuite du plus profond de votre âme, en baisant chaque plaie du divin Rédempteur » (p. 210). Cet exercice ne remplace pas la confession sacramentelle, que le livre demande de se proposer (p. 209 et 212).
+indulgence: Le livre marque « 40 jours d’ind. » Non comptée : seul l’Enchiridion de 1952 fait foi.
+
+O Jésus Crucifié, je vous demande pardon des péchés de ma tête, qui vous ont couronné d’épines…. Faites-moi miséricorde au nom de votre Sang Précieux.
+
+O Jésus Crucifié, je vous demande pardon des péchés de mes yeux, qui vous ont fait verser tant de larmes. Faites-moi miséricorde au nom de votre Sang Précieux.
+
+O Jésus Crucifié, je vous demande pardon des péchés de ma bouche, qui vous ont abreuvé de fiel et de vinaigre ! Faites-moi miséricorde au nom de votre Sang Précieux.
+
+O Jésus Crucifié, je vous demande pardon des péchés de mes mains qui ont percé de gros clous vos mains innocentes. Faites-moi miséricorde au nom de votre Sang Précieux.
+
+O Jésus Crucifié, je vous demande pardon des péchés de mes pieds, qui ont percé les vôtres. Faites-moi miséricorde au nom de votre Sang Précieux.
+
+O Jésus Crucifié, je vous demande pardon des péchés de mon cœur, qui, par la lance, ont ouvert votre côté sacré. Faites-moi miséricorde, au nom de votre Sang Précieux.
+
+O Jésus Crucifié, je vous demande, enfin, pardon de tous les péchés de mon corps, qui ont mis le vôtre en lambeaux !…. Je vous demande pardon de tous les péchés de mon âme, qui ont plongé la vôtre dans une agonie mortelle, et qui ont causé votre cruelle mort sur la Croix !
+
+Pardon, ô mon doux Maître, vous la bonté même et l’amour infini ! Non, ne refusez pas le pardon que je sollicite, au nom de votre Mère bien-aimée, par toutes les souffrances de votre sainte Passion et les effusions de votre Sang. Désormais, tout souffrir, mourir mille fois plutôt que de vous offenser !…. Miséricorde infinie, divin Sauveur, accordez-moi l’absolution de mes péchés.
+
+O Jésus, Fils unique du Dieu vivant qui êtes venu en ce monde pour racheter mon âme pécheresse, je vous la remets. Je mets votre Sang Précieux, votre sainte mort, votre Passion et vos plaies adorables entre la justice divine et mes péchés, et je vis ainsi dans la foi et dans l’espérance que j’ai en vous, ô Fils de Dieu, qui m’avez aimé et vous êtes livré pour moi. Ainsi soit-il.
+
+@@ priere-a-saint-hyacinthe
+titre: Prière à saint Hyacinthe
+partie: Saints
+page: 214
+indulgence: « 40 jours d’ind. » (évêque de Saint-Hyacinthe). Non comptée : seul l’Enchiridion de 1952 fait foi.
+
+Salut, glorieux St. Hyacinthe, lys que le Sang de Jésus a fait croître et grandir jusqu’à sa maturité. Prenez-moi sous votre protection et apprenez-moi à aimer Marie comme vous l’avez aimée, afin que, par elle, je sache aimer sans mesure le Sang de Jésus. Ainsi soit-il.
+
+@@ prieres-du-coucher
+titre: Prières du coucher (« Que Jésus de Nazareth… me préserve d’une mort subite »)
+partie: Prières du matin et du soir
+page: 214-217
+indulgence: « 40 j. d’ind. » (évêque de Saint-Hyacinthe) à chaque prière. Non comptées : seul l’Enchiridion de 1952 fait foi.
+
+[r]Dites en faisant le signe de la Croix :[/r]
+
+Que Jésus de Nazareth, Roi des Juifs et mon Roi bien-aimé, me préserve d’une mort subite et malheureuse, par la vertu de son Sang très-Précieux. Ainsi soit-il.
+
+## En prenant les vêtements de nuit
+
+Je suis peut-être à la veille du jour où je ne prendrai plus d’autres habits que ceux avec lesquels j’attendrai le jugement universel. O mon Jésus, couvrez mon âme de votre Sang, comme d’un vêtement qui l’orne, la purifie et la rende digne d’être placée à votre droite avec les élus. Ainsi soit-il.
+
+## Étant au lit
+
+Soyez à jamais béni et remercié, ô mon Dieu, par le Sang Précieux de votre divin Fils, pour tous les bienfaits de ce jour ! Qu’il plaise à votre infinie bonté de bénir mon sommeil et de veiller sur moi, ainsi que sur tous ceux qui me sont chers.
+
+Saint Michel-Archange, qui avez coutume de venir au secours du peuple de Dieu, venez, avec toute l’armée céleste, et intercédez auprès du Juge souverain afin que, par sa miséricorde et votre prière, il me donne la rémission de tous mes péchés.
+
+Bonsoir, mon bon ange, à vous je me recommande. Je vous remercie de m’avoir bien gardé cette journée, gardez-moi, s’il vous plait, cette nuit, sans péril, sans danger, sans mort subite et, surtout, sans offenser mon Dieu. Ainsi soit-il.
+
+Que par les mérites du Très-Précieux-Sang, les âmes des fidèles trépassés reposent en paix. Ainsi soit-il.
+
+Mon Dieu, j’ai l’intention de m’unir à toutes les messes qui se célèbrent et se célèbreront cette nuit, dans l’univers entier, et je vous les offre aux diverses fins de notre *Garde d’Honneur,* spécialement pour les agonisants de cette nuit.
+
+Que la Bénédiction du Très-Précieux-Sang repose sur tous les Adorateurs de ce Sang Divin, et qu’elle y demeure à jamais !!!
