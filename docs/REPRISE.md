@@ -193,7 +193,7 @@ Décision de l'utilisateur : bascule **allumée d'office**, sombre à 17 h, clai
 éteindre (Profil › Apparence). Un thème choisi à la main vaut jusqu'à la bascule suivante ; `hs-theme` n'est jamais réécrit
 par la bascule (le choix d'avant la mise à jour revient en décochant la case). La page restée ouverte bascule, et au retour
 au premier plan. Quatre clés synchronisées (`hs-theme-heure`, `-soir`, `-matin`, `-choisi`). **Les tests Playwright éteignent
-la bascule** (`storageState` de `playwright.config.ts`), sauf `theme-heure.spec.ts`. Détail :
+la bascule** (`storageState` de `playwright.config.ts`), sauf `theme-heure.spec.ts` et `compte.spec.ts`. Détail :
 `docs/conception/THEME_SELON_HEURE_2026-12-28.md`.
 
 ## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)

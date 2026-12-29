@@ -52,6 +52,9 @@ l'arrivée.
 - `tests/e2e/theme-heure.spec.ts` la laisse comme l'app la livre, horloge simulée : ouverture le soir et le jour (thème
   posé dès avant le démarrage), page restée ouverte à 17 h, retour au premier plan, choix d'avant la mise à jour gardé et
   rendu, choix à la main jusqu'à la bascule suivante, heures réglées.
+- `tests/e2e/compte.spec.ts` part aussi de l'app telle qu'elle est livrée : il compte les documents gardés dans le compte,
+  et la bascule d'office n'y ajoute rien (seul un réglage changé est envoyé). `sync.test.ts` vérifie que les quatre clés
+  passent d'un appareil à l'autre.
 
 ## Écarté
 
