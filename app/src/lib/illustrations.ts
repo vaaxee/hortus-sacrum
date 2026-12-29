@@ -39,6 +39,8 @@ export interface Oeuvre {
 	couleur: number;
 	/** Fond d'or : passe d'abord en direction grecque. */
 	or?: true;
+	/** Faite en France : passe d'abord en direction française. */
+	fr?: true;
 }
 interface Regle {
 	sujets: string[];
@@ -99,8 +101,10 @@ export interface DonneesIllustrations {
 	oeuvres: Oeuvre[];
 	/** Fonds d'or montrés seulement en direction grecque (selonDirection) : la direction latine les ignore. */
 	grecques: Oeuvre[];
-	/** Posé par selonDirection : pour chaque sujet, ses fonds d'or d'abord. */
-	orDAbord?: true;
+	/** Œuvres faites en France, montrées seulement en direction française, de même. */
+	francaises: Oeuvre[];
+	/** Posé par selonDirection : la marque des œuvres qui passent d'abord, pour chaque sujet. */
+	dAbord?: 'or' | 'fr';
 }
 interface RegleDeCle {
 	cle: string;
@@ -128,17 +132,20 @@ export function chargerIllustrations(fetchFn: typeof fetch = fetch): Promise<Don
 
 /**
  * Les données telles que la direction artistique les montre. Latine : telles quelles. Grecque : les fonds d'or réservés
- * s'ajoutent, et pour chaque sujet les fonds d'or passent d'abord ; un sujet qui n'en a pas garde l'œuvre commune.
+ * s'ajoutent, et pour chaque sujet les fonds d'or passent d'abord. Française : de même avec les œuvres faites en France.
+ * Un sujet qui n'en a pas garde l'œuvre commune.
  */
-const grecques = new WeakMap<DonneesIllustrations, DonneesIllustrations>();
+const RESERVEES = { grecque: ['or', 'grecques'], francaise: ['fr', 'francaises'] } as const;
+const vues = { grecque: new WeakMap<DonneesIllustrations, DonneesIllustrations>(), francaise: new WeakMap<DonneesIllustrations, DonneesIllustrations>() };
 export function selonDirection(d: DonneesIllustrations, direction: Direction): DonneesIllustrations {
-	if (direction !== 'grecque') return d;
-	let g = grecques.get(d);
-	if (!g) {
-		g = { ...d, oeuvres: [...d.oeuvres, ...d.grecques.map((o) => ({ ...o, or: true as const }))], orDAbord: true };
-		grecques.set(d, g);
+	if (direction === 'latine') return d;
+	let v = vues[direction].get(d);
+	if (!v) {
+		const [marque, liste] = RESERVEES[direction];
+		v = { ...d, oeuvres: [...d.oeuvres, ...d[liste].map((o) => ({ ...o, [marque]: true as const }))], dAbord: marque };
+		vues[direction].set(d, v);
 	}
-	return g;
+	return v;
 }
 
 export const fichier = (o: Oeuvre) => `/illustrations/${o.id}.webp`;
@@ -167,10 +174,11 @@ export const sujetsDuJour = (d: DonneesIllustrations, j: JourIllustre): string[]
 const avecSujets = (d: DonneesIllustrations, sujets: string[]) => [
 	...new Set(sujets.flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s))))
 ];
-/** Celles parmi lesquelles on choisit une seule image : en direction grecque, les fonds d'or s'il y en a. */
+/** Celles parmi lesquelles on choisit une seule image : les fonds d'or (grecque) ou les œuvres françaises (française) s'il y en a. */
 const preferees = (d: DonneesIllustrations, o: Oeuvre[]) => {
-	const or = d.orDAbord ? o.filter((x) => x.or) : [];
-	return or.length ? or : o;
+	const m = d.dAbord;
+	const tete = m ? o.filter((x) => x[m]) : [];
+	return tete.length ? tete : o;
 };
 
 /** Les œuvres de ces sujets, dans l'ordre où elles passent à partir de cette date : une autre en tête chaque jour (`pas` : la n-ième suivante). */
@@ -181,7 +189,7 @@ export function aTourDeRole(d: DonneesIllustrations, sujets: string[], date: str
 	};
 	const o = avecSujets(d, sujets);
 	const tete = preferees(d, o);
-	return tete === o ? tourner(o) : [...tourner(tete), ...tourner(o.filter((x) => !x.or))];
+	return tete === o ? tourner(o) : [...tourner(tete), ...tourner(o.filter((x) => !tete.includes(x)))];
 }
 
 /** L'œuvre du jour parmi celles de ces sujets ; `decalage` : celle d'un autre rang, pour une autre page du même jour. */
@@ -389,7 +397,7 @@ export function sujetsDeLaPriere(
 
 /**
  * L'œuvre d'une prière ouverte (`cle` : son identifiant) : parmi celles de ses sujets, une autre chaque jour, et le plus
- * souvent une autre que sa voisine ; en direction grecque, d'abord les fonds d'or. En hauteur, jamais celle d'Aujourd'hui.
+ * souvent une autre que sa voisine ; en direction grecque ou française, d'abord les siennes. En hauteur, jamais celle d'Aujourd'hui.
  * Aucune œuvre de ces sujets : une autre œuvre du jour.
  */
 export function oeuvreDePriere(d: DonneesIllustrations, sujets: string[], cle: string, j: JourIllustre): Oeuvre | null {

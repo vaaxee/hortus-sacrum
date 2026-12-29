@@ -18,7 +18,7 @@
 import { createClient, type Session, type SupabaseClient } from '@supabase/supabase-js';
 import Dexie, { type Table, type Transaction } from 'dexie';
 import { get, writable } from 'svelte/store';
-import { direction, eglise, reglerBascule, revoirTheme, theme, type Direction, type Theme } from './apparence.ts';
+import { direction, eglise, lireDirection, reglerBascule, revoirTheme, theme, type Theme } from './apparence.ts';
 import { iso } from './calendrier.ts';
 import { SUPABASE_CLE, SUPABASE_URL } from './config.ts';
 import { db, mettreALaCorbeille, pareil } from './db.ts';
@@ -230,7 +230,7 @@ async function recevoirLocal(k: string, valeur: string | null) {
 	else if (k === 'hs-theme-soir') reglerBascule({ soir: valeur ?? '' });
 	else if (k === 'hs-theme-matin') reglerBascule({ matin: valeur ?? '' });
 	else if (k === 'hs-theme-choisi') revoirTheme();
-	else if (k === 'hs-da') direction.set((valeur as Direction) ?? 'latine');
+	else if (k === 'hs-da') direction.set(lireDirection(valeur));
 	else if (k === 'hs-eglise') eglise.set(valeur === 'oui');
 }
 

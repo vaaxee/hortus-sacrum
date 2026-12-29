@@ -34,7 +34,7 @@ import {
 const racine = join(import.meta.dirname, '..', '..', '..');
 const lire = <T>(...c: string[]) => JSON.parse(readFileSync(join(racine, 'data', ...c), 'utf-8')) as T;
 const d = lire<DonneesIllustrations>('programme', 'illustrations.json');
-const toutes = [...d.oeuvres, ...d.grecques];
+const toutes = [...d.oeuvres, ...d.grecques, ...d.francaises];
 const programme = lire<{ entrees: { id: string; page?: { sous_titre?: { valeurs?: string[] } } }[] }>('programme', 'programme.json');
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
 const fichiers = join(racine, 'app', 'static', 'illustrations');
@@ -357,7 +357,7 @@ describe('prières', () => {
 	});
 	it('son œuvre est de son sujet, en hauteur, la même au même jour, jamais celle d’Aujourd’hui', () => {
 		const mauvaises: string[] = [];
-		for (const dir of ['latine', 'grecque'] as const) {
+		for (const dir of ['latine', 'grecque', 'francaise'] as const) {
 			const dd = selonDirection(d, dir);
 			for (const j of an.filter((_, i) => i % 73 === 0)) {
 				const aujourdhui = illustrationDuJour(dd, j);
@@ -468,5 +468,40 @@ describe('direction grecque', () => {
 		const andre = jours.find((j) => j.office === 'S. André, Apôtre')!;
 		expect(illustrationDuSaint(grec, andre)?.id).toBe('andre-martini-2');
 		expect(illustrationDuMois(grec, 2027, 5)?.or).toBe(true);
+	});
+});
+
+describe('direction française', () => {
+	const fr = selonDirection(d, 'francaise');
+	it('les œuvres réservées restent à elle, et chacune a un sujet que l’app demande', () => {
+		const connus = new Set(d.oeuvres.flatMap((o) => o.sujets));
+		for (const autre of [d, selonDirection(d, 'grecque')])
+			for (const r of d.francaises) expect(autre.oeuvres.some((o) => o.id === r.id), r.id).toBe(false);
+		for (const o of d.francaises) for (const s of o.sujets) expect(connus.has(s), `${o.id} ${s}`).toBe(true);
+	});
+	it('une œuvre faite en France chaque fois que le sujet du jour en a une, sinon l’œuvre commune', () => {
+		for (const j of jours) {
+			const o = illustrationDuJour(fr, j)!;
+			const sujets = sujetsDuJour(fr, j);
+			const existe = fr.oeuvres.some((x) => x.fr && x.sujets.some((s) => sujets.includes(s)));
+			expect(!!o.fr, `${j.date} ${j.office}`).toBe(existe);
+			expect(o.sujets.some((s) => sujets.includes(s))).toBe(true);
+			if (!existe) expect(o).toBe(illustrationDuJour(d, j));
+		}
+	});
+	it('au moins trois jours sur quatre, cent œuvres différentes par an, jamais plus de trois jours de suite la même', () => {
+		for (const f of readdirSync(join(racine, 'data', 'calendar'))) {
+			const an = lire<Jour[]>('calendar', f).map((j) => illustrationDuJour(fr, j)!);
+			expect(an.filter((o) => o.fr).length / an.length, f).toBeGreaterThan(0.75);
+			expect(new Set(an).size, f).toBeGreaterThanOrEqual(100);
+			for (let i = 3; i < an.length; i++) expect(new Set(an.slice(i - 3, i + 1)).size, `${f} ${i}`).toBeGreaterThan(1);
+		}
+	});
+	it('les écrans d’un même jour diffèrent', () => {
+		const ecrans: Ecran[] = ['jour', 'accueil', 'matin', 'soir', 'communion', 'spirituelle', 'meditation', 'office'];
+		for (const j of jours) {
+			const n = Math.min(ecrans.length, oeuvresDuJour(fr, j).length);
+			expect(new Set(ecrans.map((e) => illustrationDeLEcran(fr, e, j))).size, j.date).toBe(n);
+		}
 	});
 });
