@@ -229,3 +229,29 @@ dimanches n'en avaient aucune. Cinquante clés sont corrigées, chacune d'après
   recueil aussi (`?r=chaignon&n=<rang>`). Aucun rang ne bouge : rien n'est à reprendre. Un recueil personnel garde sa propre clé.
 - Les œuvres propres à ces entrées (`illustrations.json`) suivent les nouvelles clés.
 - Essai : `meditations.test.ts`, sur les années 2026 à 2030.
+
+## Parcours renuméroté (branche `claude/chaignon-renumerotation`)
+
+Dix méditations retrouvées reviennent à leur place imprimée. Contrôle sur l'image des tables (t. I, p. 481-492 ; t. II, p. 553-560) : première partie, I à
+LV ; seconde partie, I à LI ; **106 méditations, mêmes numéros et mêmes pages, sans trou ni doublon** (essai dans `meditations.test.ts`).
+
+**Les clés S: citées plus haut, et dans les scripts et décisions de relecture, sont les anciennes.** Correspondance :
+
+| Ancienne | Nouvelle | | Ancienne | Nouvelle |
+|---|---|---|---|---|
+| S:1 à S:10 | inchangées | | S:41 à S:52 | + 6 (S:47 à S:58) |
+| L:131 (XI) | S:11 | | L:138 (IV) | S:59 |
+| S:11 à S:15 | + 1 (S:12 à S:16) | | S:53 à S:83 | + 7 (S:60 à S:90) |
+| L:132 (XVII) | S:17 | | L:141 (XXXVI) | S:91 |
+| S:16 à S:32 | + 2 (S:18 à S:34) | | S:84 à S:92 | + 8 (S:92 à S:100) |
+| L:133, L:134 (XXXV, XXXVI) | S:35, S:36 | | L:142, L:143 (XLVI, XLVII) | S:101, S:102 |
+| S:33 à S:40 | + 4 (S:37 à S:44) | | S:93 à S:96 | + 10 (S:103 à S:106) |
+| L:135, L:136 (XLV, XLVI) | S:45, S:46 | | | |
+
+- Restent hors du parcours : `L:137`, `L:139`, `L:140`.
+- Outil : `engine/recueils/relecture/chaignon/renumeroter.py` (une seule fois). Seules les clés changent, et `partie` pour les dix ; textes et
+  rangs sont identiques.
+- Suivent : quinze règles d'œuvres (`illustrations.json`), les essais. Le programme et le jardin ne citent aucune clé S:. Sur
+  l'appareil, corrections et liens tiennent au rang : rien à reprendre.
+- Effet en 2026-2027 : rien ne change jusqu'au 24 mai 2027 (S:10) ; ensuite la suite se décale, et le parcours recommence au 107e jour
+  ordinaire au lieu du 97e.

@@ -1196,23 +1196,23 @@
       "propres": {
         "chaignon": [
           {
-            "cle": "^S:(18|19|45|46)$",
+            "cle": "^S:(20|21|51|52)$",
             "sujets": ["saint-pierre"]
           },
           {
-            "cle": "^S:(38|39|40)$",
+            "cle": "^S:(42|43|44)$",
             "sujets": ["jugement"]
           },
           {
-            "cle": "^S:17$",
+            "cle": "^S:19$",
             "sujets": ["cene"]
           },
           {
-            "cle": "^S:62$|^L:70$",
+            "cle": "^S:69$|^L:70$",
             "sujets": ["annonciation"]
           },
           {
-            "cle": "^S:66$",
+            "cle": "^S:73$",
             "sujets": ["nativite"]
           },
           {
@@ -1220,43 +1220,43 @@
             "sujets": ["bergers"]
           },
           {
-            "cle": "^S:67$|^T:Epi2-0$",
+            "cle": "^S:74$|^T:Epi2-0$",
             "sujets": ["circoncision"]
           },
           {
-            "cle": "^S:6[89]$|^L:14$",
+            "cle": "^S:(75|76)$|^L:14$",
             "sujets": ["presentation"]
           },
           {
-            "cle": "^S:70$",
+            "cle": "^S:77$",
             "sujets": ["fuite"]
           },
           {
-            "cle": "^S:7[23]$",
+            "cle": "^S:(79|80)$",
             "sujets": ["recouvrement"]
           },
           {
-            "cle": "^S:7[456]$",
+            "cle": "^S:(81|82|83)$",
             "sujets": ["famille"]
           },
           {
-            "cle": "^S:8[45]$",
+            "cle": "^S:(92|93)$",
             "sujets": ["arrestation"]
           },
           {
-            "cle": "^S:89$",
+            "cle": "^S:97$",
             "sujets": ["pilate"]
           },
           {
-            "cle": "^S:90$",
+            "cle": "^S:98$",
             "sujets": ["flagellation"]
           },
           {
-            "cle": "^S:91$",
+            "cle": "^S:99$",
             "sujets": ["crucifixion"]
           },
           {
-            "cle": "^S:93$",
+            "cle": "^S:103$",
             "sujets": ["toussaint"]
           },
           {

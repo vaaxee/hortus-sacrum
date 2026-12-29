@@ -531,9 +531,13 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   d'après l'image, second regard). Audit : `docs/audits/RELECTURE_CHAIGNON_2026-12-29.md` ; outils et décisions :
   `engine/recueils/relecture/chaignon/recomposition/`.
 - **Rangs** : aucune entrée retirée ni déplacée ; onze méditations retrouvées sont ajoutées à la fin (`L:119` à `L:129`).
-- **Parcours ordinaire** (branches `claude/chaignon-parcours-ordinaire`, `-2`, `-3`) : S:1 à S:96 recomposées de même. Treize pièces
-  retrouvées, ajoutées à la fin sans jour (`L:131` à `L:143`), dont la méthode de la retraite du mois. **À décider** : les remettre à leur
-  place imprimée dans la suite S:, donc renuméroter les clés (jamais les rangs).
+- **Parcours ordinaire** (branches `claude/chaignon-parcours-ordinaire`, `-2`, `-3`) : les 96 méditations recomposées de même. Treize pièces
+  retrouvées, ajoutées à la fin du fichier.
+- **Parcours renuméroté** (branche `claude/chaignon-renumerotation`) : dix des treize sont remises à leur place imprimée dans la suite, qui va
+  maintenant de **S:1 à S:106**, sans trou d'après les tables des deux tomes. **La méditation d'un jour ordinaire donné change donc** : en
+  2026-2027, à partir du 25 mai 2027 (janvier est inchangé). Les clés S: citées dans les documents, scripts et décisions d'avant sont les
+  anciennes ; correspondance dans l'audit. Les rangs ne bougent pas. Hors du parcours : `L:137` (avant-propos), `L:139` (prières pour la fin
+  de l'oraison), `L:140` (retraite du mois, réservée à l'audit d'usage).
 - Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
 
