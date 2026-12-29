@@ -255,3 +255,41 @@ LV ; seconde partie, I à LI ; **106 méditations, mêmes numéros et mêmes pag
   l'appareil, corrections et liens tiennent au rang : rien à reprendre.
 - Effet en 2026-2027 : rien ne change jusqu'au 24 mai 2027 (S:10) ; ensuite la suite se décale, et le parcours recommence au 107e jour
   ordinaire au lieu du 97e.
+
+## Second regard sur toutes les pages du parcours (branche `claude/chaignon-second-regard`)
+
+Demande : ne plus s'en tenir à un échantillon. **Les 708 pages du parcours (S:1 à S:106, clés nouvelles) sont comparées en entier à l'image**,
+notes comprises, par des lecteurs indépendants, un lot de six à neuf méditations chacun. `L:139` et `L:140` (20 pages), qui n'avaient pas eu
+de second lecteur, le sont aussi : aucune faute.
+
+| Méditations | Pages | Mots | Chiffres | Signes, accents | Alinéas | Notes mal rangées | Fautes par page |
+|---|---|---|---|---|---|---|---|
+| S:1 à S:55 (t. I, 1<sup>re</sup> partie) | 372 | 9 | 0 | 21 | 6 | 0 | 0,10 |
+| S:56 à S:68 (t. I, 2<sup>e</sup> partie) | 84 | 3 | 0 | 8 | 1 | 0 | 0,14 |
+| S:69 à S:106 (t. II) | 252 | 3 | 1 | 3 | 1 | 2 | 0,04 |
+| **Total** | **708** | **15** | **1** | **32** | **8** | **2** | **0,08** |
+
+Soit **58 fautes, une pour douze pages**, toutes corrigées. La première lecture est donc assez sûre pour le sens, mais pas sans faute.
+
+- **Sept vraies fautes de mot** : « 2° » perdu (S:29), « et » perdu (S:32), « approche » pour « rapproche » (S:35), « le » perdu (S:39), « avez »
+  pour « ayez » (S:42), « axiome » pour « axiôme » et « omnis » pour « omnia » (S:58).
+- **Huit coquilles de l'imprimé, corrigées en silence à la première lecture, sont rétablies** : « éloigne » (S:8), « la duré de l'éternité » (S:12),
+  « dammé » (S:16), « jusfier » (S:28), « Les niclinations naturelles » (S:58), « en fasant ce sacrifice » (S:79), « Contempter les personnes »
+  (S:80), « la salle du consil » (S:95).
+- **Deux notes étaient sous la méditation voisine** : « Ama nesciri… » passe de S:71 à S:70, « Mandavit unicuique… » de S:88 à S:89. Les 103 jonctions
+  entre méditations ont ensuite été contrôlées sur l'image : il n'y en a pas d'autre.
+- Les mots corrigés ont été revus une seconde fois sur l'image par un autre regard que celui de leur lecteur.
+
+**Mots signalés par la session principale**, vus sur l'image : l'imprimé les porte bien ainsi, ils sont gardés. « fondamentum » (S:30), « pecasse »
+(S:23), « constraverat » (S:17), « misserrimos » (S:53), « Cumpuncti » (S:52), « Theccl » (S:42), « propitiato » (S:50), « contempsisse » (S:41).
+
+**Restent douteux, texte laissé tel quel** :
+
+- S:102, p. 238 du PDF, « Il monté au ciel » : un point rond au-dessus du « e », accent mal venu ou tache.
+- S:90, p. 158, « pour [le] salut des âmes » : le mot manque à l'impression, un blanc le remplace.
+- S:83, p. 110, « obéissance » : le « o » n'a pas marqué. S:45, p. 354, « cum aliis » : le « u » est retourné.
+- S:104, p. 257, note 11, « convers[…]s » : lettres détruites, toujours illisibles.
+- S:4, p. 73, après « saint Anselme », et une trentaine de notes : un point du texte ne se voit pas ou ressemble à une virgule usée. Il est gardé ; seules les virgules
+  nettes sont reprises.
+
+Liste complète, page par page : `engine/recueils/relecture/chaignon/second_regard_29dec.tsv` (appliquée par `second_regard.py`). Aucun rang ne change.
