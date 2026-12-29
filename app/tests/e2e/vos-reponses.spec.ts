@@ -14,9 +14,32 @@ const COURONNE = 'prog:petite-couronne';
 const TRIPLE = 'prog:triple-couronne';
 // un samedi 27 : le cordon (pas un mercredi) et la supplique sont là pour tous
 const LE_27 = '/?date=2027-02-27';
+// l'horloge est arrêtée avant ce 27 : une réponse vaut à partir de son jour, et l'essai donne le même résultat chaque jour
+const MAINTENANT = '2027-01-14T10:00:00+01:00';
+const LA_SEMAINE_PASSEE = '/?date=2027-01-07';
+
+/**
+ * Le rang d'une ligne, lu dans la base hors de Dexie. Une case cochée à l'écran ne prouve pas que l'écriture est finie :
+ * quitter la page avant perdait la réponse, et l'essai échouait de temps en temps. On attend donc ce qui est écrit.
+ */
+const rangEcrit = (page: Page, id: string) =>
+	page.evaluate(
+		(cle) =>
+			new Promise<string | null>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onerror = () => non(o.error);
+				o.onsuccess = () => {
+					const q = o.result.transaction('programme', 'readonly').objectStore('programme').get(cle);
+					q.onerror = () => (o.result.close(), non(q.error));
+					q.onsuccess = () => (o.result.close(), ok((q.result as { rang?: string } | undefined)?.rang ?? null));
+				};
+			}),
+		id
+	);
 
 test('« Vos réponses » : non renseigné d’abord, un « non » retire la ligne, le temps choisi règle la journée', async ({ page }, info) => {
 	test.setTimeout(240_000);
+	await page.clock.setFixedTime(new Date(MAINTENANT));
 	const erreurs: string[] = [];
 	page.on('pageerror', (e) => erreurs.push(`exception : ${e.message}`));
 	page.on('console', (m) => {
@@ -117,11 +140,8 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 		await page.screenshot({ path: `${process.env.CAPTURES}/${info.project.name}-soir-saint-michel.png` });
 	}
 
-	// une réponse ne vaut qu'à partir de son jour : la semaine passée garde sa journée (sauf un mercredi, sans cordon)
-	const passe = new Date(Date.now() - 7 * 86400000);
-	if (passe.getDay() === 3) passe.setDate(passe.getDate() - 1);
-	const p = (n: number) => String(n).padStart(2, '0');
-	await page.goto(`/?date=${passe.getFullYear()}-${p(passe.getMonth() + 1)}-${p(passe.getDate())}`);
+	// une réponse ne vaut qu'à partir de son jour : la semaine passée garde sa journée (un jeudi : le cordon y est)
+	await page.goto(LA_SEMAINE_PASSEE);
 	await attendre();
 	await expect(ligne(page, CORDON)).toBeVisible();
 	await expect(ligne(page, PURETE)).toHaveCount(0);
@@ -145,6 +165,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await section.getByLabel(questions[4]).selectOption('choisi');
 	await section.getByLabel(/Petite couronne de la sainte Vierge/).check();
 	await expect(section.getByLabel(/Petite couronne de la sainte Vierge/)).toBeChecked();
+	await expect.poll(() => rangEcrit(page, COURONNE)).toBe('praecipua');
 	await capture('temps');
 	await page.goto(LE_27);
 	await attendre();
@@ -156,6 +177,9 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(section.getByLabel(questions[4])).toHaveValue('choisi');
 	await section.getByRole('button', { name: 'Effacer mes réponses' }).click();
 	await section.getByRole('button', { name: 'Effacer', exact: true }).click();
+	// la question se ferme quand tout est effacé dans la base, et pas avant
+	await expect(section.getByRole('button', { name: 'Effacer', exact: true })).toHaveCount(0);
+	await expect.poll(() => rangEcrit(page, COURONNE)).toBeNull();
 	for (const q of questions) await expect(section.getByLabel(q)).toHaveValue('');
 	await page.goto(LE_27);
 	await attendre();

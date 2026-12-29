@@ -138,13 +138,13 @@
 		<h3>Rappels</h3>
 		{#if reglages}
 			<p class="petit">
-				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans « Liste du jour
-				»). Les rappels arrivent même app fermée ; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
+				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans «&nbsp;Liste du
+				jour »). Les rappels arrivent même app fermée ; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
 			</p>
 			{#if iphoneSansInstall}
 				<p class="epreuve">
-					Sur iPhone, les notifications ne marchent que depuis l’app installée : dans Safari, touchez le bouton Partager, puis « Sur l’écran
-					d’accueil ». Ouvrez ensuite Hortus Sacrum depuis l’écran d’accueil et revenez ici.
+					Sur iPhone, les notifications ne marchent que depuis l’app installée : dans Safari, touchez le bouton Partager, puis «&nbsp;Sur
+					l’écran d’accueil&nbsp;». Ouvrez ensuite Hortus Sacrum depuis l’écran d’accueil et revenez ici.
 				</p>
 			{/if}
 			<label class="case"
@@ -310,7 +310,7 @@
 					<button onclick={() => lancer('remplacer')}>Tout remplacer</button>
 					<button class="discret" onclick={() => (attente = undefined)}>Annuler</button>
 				</div>
-				<p class="petit">« Tout remplacer » efface ce qui est sur cet appareil et le remplace par la sauvegarde.</p>
+				<p class="petit">«&nbsp;Tout remplacer&nbsp;» efface ce qui est sur cet appareil et le remplace par la sauvegarde.</p>
 			</div>
 		{/if}
 		{#if message}<p role="status">{message}</p>{/if}

@@ -179,4 +179,15 @@
 		right: 9px;
 		transform: rotate(180deg);
 	}
+	/* à l'impression, l'image et le cadre de la fête s'effacent : le nom redescend là où l'arc est assez large pour lui */
+	@media print {
+		.interieur,
+		.interieur.orne,
+		.interieur:has(:global(.illustration.pleine)) {
+			padding-top: 6.5rem;
+		}
+		.arche.en-fete {
+			width: min(100%, 26rem);
+		}
+	}
 </style>

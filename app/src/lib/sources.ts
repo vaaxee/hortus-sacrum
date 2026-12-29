@@ -12,3 +12,6 @@ export function etiquetteSource(o: { origine: string; source?: { ouvrage?: strin
 	const court = morceaux.length > 1 && morceaux[0].length < 40 ? `${morceaux[0]}, ${morceaux[1]}` : morceaux[0];
 	return court.length > 48 ? court.slice(0, 46).trimEnd() + '…' : court;
 }
+
+/** « 235 » → « p. 235 » ; « p. 89-94 », « n° 70 », « col. 12 », « t. II, p. 4 » : déjà dits, rendus tels quels. */
+export const pages = (x: string | number): string => (/^\d/.test(String(x)) ? `p. ${x}` : String(x));

@@ -27,6 +27,14 @@ const TITRES: Record<string, string> = {
 	ordre: 'Anniversaire de mon ordination ou de ma profession'
 };
 
+/** Le quantième d'un anniversaire, à la suite du titre ; le mot « anniversaire » n'est pas redit quand le titre le porte. */
+export function quantieme(f: Pick<FetePerso, 'titre' | 'annee'>, annee: number): string {
+	if (!f.annee || annee <= f.annee) return '';
+	const n = annee - f.annee;
+	const rang = `${n}${n === 1 ? 'er' : 'e'}`;
+	return /anniversaire/i.test(f.titre) ? ` (le ${rang})` : `, ${rang} anniversaire`;
+}
+
 export interface DateDuProfil {
 	jour: number;
 	mois: number;

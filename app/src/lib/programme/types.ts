@@ -275,6 +275,8 @@ export interface AFournir {
 	/** Où le texte ira quand il sera transcrit. */
 	ou: string;
 	quand?: Quand;
+	/** Pour nous seuls : jamais affichée. */
+	note_interne?: string;
 }
 
 export interface Programme {

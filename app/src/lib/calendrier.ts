@@ -185,11 +185,31 @@ export function observances(jours: Pick<Jour, 'date' | 'jeune_abstinence'>[]): O
 	return [...groupes.values()].sort((a, b) => place(a.code) - place(b.code));
 }
 
+/**
+ * L'abstinence d'une année, en une phrase, comptée jour par jour dans le calendrier : les vendredis qui n'en ont pas
+ * (Noël, une fête de précepte) sont nommés, et les autres jours d'abstinence sont comptés.
+ */
+export function abstinenceDeLAnnee(jours: Pick<Jour, 'date' | 'jeune_abstinence'>[]): string {
+	const vendredi = (d: string) => new Date(d + 'T12:00:00').getDay() === 5;
+	const maigre = (j: Pick<Jour, 'jeune_abstinence'>) => !!j.jeune_abstinence?.code.includes('A');
+	const sans = jours.filter((j) => vendredi(j.date) && !maigre(j)).map((j) => jourEtMois(j.date));
+	const autres = jours.filter((j) => !vendredi(j.date) && maigre(j)).length;
+	const sauf = sans.length ? `, sauf le ${sans.join(' et le ')}` : '';
+	const plus = autres ? ` ; et ${autres} autre${autres > 1 ? 's' : ''} jour${autres > 1 ? 's' : ''}, à voir dans la vue Mois` : '';
+	return `Abstinence tous les vendredis${sauf}${plus}.`;
+}
+const jourEtMois = (d: string) => `${d.endsWith('-01') ? '1er' : Number(d.slice(8))} ${NOMS_MOIS[Number(d.slice(5, 7))].toLowerCase()}`;
+
 /** Couleur liturgique → variable CSS de la pastille et du bandeau. Or pour les fêtes de 1re classe en blanc. */
 export function teinte(j: Pick<Jour, 'couleur' | 'rang' | 'tempora'>): string {
 	if (j.couleur === 'blanc' && solennite(j) === 'premiere') return 'var(--hs-lit-or)';
 	return `var(--hs-lit-${j.couleur})`;
 }
+
+/** La pastille dorée, quand il y en a une : la couleur est dite « blanc », la pastille est d'or. */
+export const LEGENDE_DE_L_OR = 'Pastille dorée : le blanc des fêtes de 1re classe.';
+export const aDeLOr = (jours: (Pick<Jour, 'couleur' | 'rang' | 'tempora'> | undefined)[]) =>
+	jours.some((j) => !!j && teinte(j) === 'var(--hs-lit-or)');
 
 /** Rang abrégé du calendrier → libellé en clair. */
 export const RANG: Record<string, string> = {

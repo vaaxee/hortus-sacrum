@@ -16,7 +16,8 @@ function base<T>(page: Page, corps: string, arg?: unknown): Promise<T> {
 				r.onsuccess = () => ok(r.result);
 				r.onerror = () => ko(r.error);
 			});
-			const req = <R>(r: IDBRequest<R>) => new Promise<R>((ok, ko) => ((r.onsuccess = () => ok(r.result)), (r.onerror = () => ko(r.error))));
+			const req = <R>(r: IDBRequest<R>) =>
+				new Promise<R>((ok, ko) => ((r.onsuccess = () => ok(r.result)), (r.onerror = () => ko(r.error))));
 			const fn = new Function('db', 'req', 'arg', `return (async () => { ${corps} })()`);
 			try {
 				return await fn(db, req, arg);
@@ -63,7 +64,8 @@ test('les textes sourcés sont livrés une fois, et une révision épargne le te
 	);
 	await page.reload();
 	await expect(page.getByRole('heading', { level: 1 }).first()).toBeVisible({ timeout: 60_000 });
-	const lireCorps = (id: string) => base<string>(page, `return (await req(db.transaction('textes').objectStore('textes').get(arg))).corps;`, id);
+	const lireCorps = (id: string) =>
+		base<string>(page, `return (await req(db.transaction('textes').objectStore('textes').get(arg))).corps;`, id);
 	expect(await lireCorps(intact.id)).toBe(intact.corps);
 	expect(await lireCorps(touche.id)).toBe('Ma version.');
 	// rien n'a été livré deux fois

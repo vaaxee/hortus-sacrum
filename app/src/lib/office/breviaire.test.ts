@@ -2,10 +2,11 @@
  * Bréviaire romain (lot 9) : le chargeur recompose chaque jour en huit heures que le composant Office sait découper.
  * Données réelles (data/office/breviaire/2026-2027) ; le contrôle complet de l'année est engine/office/test_breviaire.py.
  */
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { heuresDe } from '../programme/heures.ts';
 import {
+	leconsDeMatines,
 	breviaireDuJour,
 	chargerCommuns,
 	jourDuBreviaire,
@@ -76,5 +77,19 @@ describe('Bréviaire romain 2026-2027', () => {
 		const jours = cal.filter((j) => j.est_fete_sanctorale && j.date >= communs.jours.debut && j.date <= communs.jours.fin);
 		expect(jours.length).toBeGreaterThan(200);
 		for (const j of jours) expect(oraisonDe(communs, lire<FichierJour>(`${j.date.slice(5)}.json`)), j.date).toMatch(/℟\. Amen\.$/u);
+	});
+});
+
+describe('leçons de Matines, pour la page du saint', () => {
+	const lecons = (f: string) => leconsDeMatines(jourDuBreviaire(communs, lire<FichierJour>(f))!);
+	it('le vendredi des Quatre-Temps de l’Avent a ses trois leçons, et leur passage', () => {
+		expect(lecons('12-18.json')).toEqual({ nombre: 3, premiere: 'Léctio sancti Evangélii secúndum Lucam, Luc 1:39-47' });
+	});
+	it('chaque jour livré en a ; le compte est celui d’un office romain', () => {
+		for (const f of readdirSync(racine).filter((x) => /^\d\d-\d\d\.json$/.test(x))) {
+			const l = lecons(f);
+			expect([3, 9], f).toContain(l?.nombre);
+			expect(l!.premiere, f).not.toBe('');
+		}
 	});
 });

@@ -9,6 +9,7 @@
  */
 import { minutesDuTexte } from '../durees.ts';
 import type { DimensionsEffectives } from '../dimensions.ts';
+import { pages } from '../sources.ts';
 import type { Texte } from '../types.ts';
 import { fragments, normaliser, partIncluse } from './texte.ts';
 import type { Dimension, Journee } from './types.ts';
@@ -55,7 +56,7 @@ const INCLUSION = 1 / 3;
 const sourceDe = (t: Texte): string | null => {
 	const s = t.source;
 	if (!s?.ouvrage) return null;
-	return [s.ouvrage, s.edition, s.page && `p. ${s.page}`].filter(Boolean).join(', ');
+	return [s.ouvrage, s.edition, s.page && pages(s.page)].filter(Boolean).join(', ');
 };
 
 /**
