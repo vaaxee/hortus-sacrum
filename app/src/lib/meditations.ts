@@ -76,11 +76,6 @@ export interface Choix {
 	entree: EntreeRecueil;
 }
 
-/**
- * Méditations du jour, la principale d'abord.
- * Dimanches et temps forts : Hamon. Jours ordinaires : le parcours de Chaignon (« le fidèle sanctifié »).
- * Les autres méditations propres au jour (fête dans l'un ou l'autre recueil) suivent, au choix.
- */
 /** Recueil propre à chaque mois de dévotion (mois → identifiant). */
 export const RECUEIL_DU_MOIS: Record<number, string> = {
 	3: 'mois-joseph',
@@ -125,7 +120,7 @@ export const NOM_COURT: Record<string, string> = {
 /** Pendant un mois de dévotion, la méditation du recueil du mois passe en tête ; les autres restent au choix. */
 export function choisirAvecMois(
 	date: string,
-	jour: (Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'est_fete_sanctorale'>>) | undefined | null,
+	jour: JourOffice | undefined | null,
 	annee: Pick<Jour, 'date' | 'tempora'>[],
 	hamon: Recueil | null,
 	chaignon: Recueil | null,
@@ -136,41 +131,55 @@ export function choisirAvecMois(
 	return mois && e ? [{ recueil: mois, entree: e }, ...base] : base;
 }
 
+/** Le jour, avec ce que le calendrier dit de son office (`est_fete_sanctorale` : c'est l'office d'une fête de saint). */
+type JourOffice = Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'est_fete_sanctorale'>>;
+
 /**
- * Méditations de Chaignon propres au jour. Quand une date fixe tombe un dimanche ou un jour du temporal qui a aussi la
- * sienne, les deux sont proposées, celle de l'office du jour d'abord (calendrier : `est_fete_sanctorale`) : saint
- * Vincent de Paul ne cache pas le dimanche, ni sainte Scholastique le mercredi des Cendres.
+ * Clés du jour, l'office d'abord. Quand une date fixe tombe un dimanche ou un jour du temporal qui a aussi la sienne, les
+ * deux sont proposées, celle de l'office en tête (calendrier : `est_fete_sanctorale`) : saint Vincent de Paul ne cache pas
+ * le dimanche, ni sainte Scholastique le mercredi des Cendres.
  */
-export function propresChaignon(
-	chaignon: Recueil,
-	date: string,
-	jour?: (Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'est_fete_sanctorale'>>) | null
-): EntreeRecueil[] {
+function clesParOffice(date: string, jour?: JourOffice | null): string[] {
 	const cles = clesDuJour(date, jour);
-	if (jour?.est_fete_sanctorale === false) {
-		const rang = (c: string) => (c.startsWith('D:') ? 1 : 0);
-		cles.sort((a, b) => rang(a) - rang(b));
-	}
-	return cles.flatMap((c) => chaignon.entrees.filter((e) => e.cle === c));
+	if (jour?.est_fete_sanctorale !== false) return cles;
+	const fixe = (c: string) => c.startsWith('D:');
+	return [...cles.filter((c) => !fixe(c)), ...cles.filter(fixe)];
 }
 
+/** Méditations de Chaignon ou de Hamon propres au jour, celle de l'office d'abord. */
+export function propresDuJour(r: Recueil, date: string, jour?: JourOffice | null): EntreeRecueil[] {
+	return clesParOffice(date, jour).flatMap((c) => r.entrees.filter((e) => e.cle === c));
+}
+
+/**
+ * Méditations du jour, la principale d'abord.
+ * Dimanches et temps forts : celles de l'office, Hamon puis Chaignon ; ensuite celles de la date fixe que l'office ne
+ * célèbre pas, ou de la férie qu'une fête remplace.
+ * Jours ordinaires : le parcours de Chaignon (« le fidèle sanctifié »), sauf quand une méditation est propre à l'office du
+ * jour ; elle passe alors devant, et le parcours suit. Est propre à l'office : une fête mobile (F:), une date fixe (D:) dont
+ * le jour fait l'office, et, chez Chaignon, qui n'en a qu'aux fêtes et aux octaves, un jour du temporal (T: : la Fête-Dieu
+ * et son octave). Hamon en a une pour chaque férie : elle reste après le parcours.
+ */
 export function choisir(
 	date: string,
-	jour: (Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'est_fete_sanctorale'>>) | undefined | null,
+	jour: JourOffice | undefined | null,
 	annee: Pick<Jour, 'date' | 'tempora'>[],
 	hamon: Recueil | null,
 	chaignon: Recueil | null
 ): Choix[] {
-	const h = hamon ? entreesDuJour(hamon, date, jour).map((entree) => ({ recueil: hamon, entree })) : [];
-	const cPropres = chaignon ? propresChaignon(chaignon, date, jour).map((entree) => ({ recueil: chaignon, entree })) : [];
-	const fete = h.some((x) => x.entree.cle?.startsWith('D:') || x.entree.cle?.startsWith('F:'));
-	if (chaignon && estOrdinaire(date, jour) && !fete) {
-		const parcours = chaignon.entrees.filter((e) => e.cle?.startsWith('S:'));
-		const n = rangParcours(date, annee, parcours.length);
-		const p = parcours.find((e) => e.cle === `S:${n}`);
-		if (p) return [{ recueil: chaignon, entree: p }, ...cPropres, ...h];
-	}
-	return [...h, ...cPropres];
+	const livres = [hamon, chaignon].filter((r): r is Recueil => !!r);
+	const propres = clesParOffice(date, jour).flatMap((c) =>
+		livres.flatMap((recueil) => recueil.entrees.filter((e) => e.cle === c).map((entree) => ({ recueil, entree })))
+	);
+	if (!chaignon || !estOrdinaire(date, jour)) return propres;
+	const parcours = chaignon.entrees.filter((e) => e.cle?.startsWith('S:'));
+	const cle = `S:${rangParcours(date, annee, parcours.length)}`;
+	const duParcours = parcours.filter((e) => e.cle === cle).map((entree) => ({ recueil: chaignon, entree }));
+	const deLOffice = ({ recueil, entree }: Choix) => {
+		const genre = entree.cle?.slice(0, 2);
+		return genre === 'F:' || (genre === 'D:' && jour?.est_fete_sanctorale !== false) || (genre === 'T:' && recueil === chaignon);
+	};
+	return [...propres.filter(deLOffice), ...duParcours, ...propres.filter((x) => !deLOffice(x))];
 }
 
 /** Guéranger, L'Année liturgique : un index (clé → volume, rang) et un fichier par volume, chargé à la demande. */
@@ -180,9 +189,14 @@ interface IndexGueranger extends Omit<Recueil, 'entrees'> {
 let indexG: Promise<IndexGueranger | null> | null = null;
 const volumesG = new Map<number, Promise<EntreeRecueil[]>>();
 
+/** Lectures de Guéranger d'un jour (volume, rang) : celles de l'office d'abord, puis les autres ; aucune n'est cachée. */
+export function refsDuJour(index: Record<string, [number, number][]>, date: string, jour?: JourOffice | null): [number, number][] {
+	return clesParOffice(date, jour).flatMap((c) => index[c] ?? []);
+}
+
 export async function lecturesDuJour(
 	date: string,
-	jour?: Pick<Jour, 'tempora'> | null,
+	jour?: JourOffice | null,
 	fetchFn: typeof fetch = fetch
 ): Promise<{ recueil: Omit<Recueil, 'entrees'>; entrees: EntreeRecueil[] }> {
 	indexG ??= fetchFn('/data/recueils/gueranger/index.json')
@@ -191,11 +205,8 @@ export async function lecturesDuJour(
 	const ix = await indexG;
 	if (!ix) return { recueil: { id: 'gueranger', titre: '', auteur: '', editions: {}, provenance: '' }, entrees: [] };
 	const { index, ...recueil } = ix;
-	for (const c of clesDuJour(date, jour)) {
-		const refs = index[c];
-		if (!refs?.length) continue;
-		const entrees: EntreeRecueil[] = [];
-		for (const [v, r] of refs) {
+	const entrees = await Promise.all(
+		refsDuJour(index, date, jour).map(async ([v, r]) => {
 			if (!volumesG.has(v)) {
 				volumesG.set(
 					v,
@@ -205,12 +216,10 @@ export async function lecturesDuJour(
 						.catch(() => [])
 				);
 			}
-			const e = (await volumesG.get(v)!)[r];
-			if (e) entrees.push(e);
-		}
-		return { recueil, entrees };
-	}
-	return { recueil, entrees: [] };
+			return (await volumesG.get(v)!)[r];
+		})
+	);
+	return { recueil, entrees: entrees.filter(Boolean) };
 }
 
 /** Les méditations du recueil pour ce jour (plusieurs quand une fête en a plusieurs), dans l'ordre du livre. */
