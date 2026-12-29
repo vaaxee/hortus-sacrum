@@ -4,7 +4,7 @@
   "titre": "Psautier de la glorieuse Vierge Marie, pour le dimanche : Matines, Laudes et Prime (saint Bonaventure, trad. Gallifet)",
   "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
   "categorie": "",
-  "usage": "Office marial du dimanche selon le Psautier attribué à saint Bonaventure, distribué en heures : à Matines, hymne, oraison, psaumes 1-3 et cantique imité du Te Deum ; à Laudes, psaumes 4-5, cantique imité du Benedicite et prière ; à Prime, psaumes 6-8, symbole imité de celui de saint Athanase et prière. Suite du dimanche (Tierce à Complies) et autres jours de la semaine : pièces bonaventure1846:psautier-*.",
+  "usage": "Office marial du dimanche selon le Psautier attribué à saint Bonaventure, distribué en heures : à Matines, hymne, oraison, psaumes 1-3 et cantique imité du Te Deum ; à Laudes, psaumes 4-5, cantique imité du Benedicite et prière ; à Prime, psaumes 6-8, symbole imité de celui de saint Athanase et prière. Suite du dimanche (Tierce à Complies) et autres jours de la semaine : dans les pièces suivantes.",
   "indulgence": "",
   "source": {
    "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
@@ -16,7 +16,8 @@
   "fichiers": [
    "dimanche-matines-laudes-prime.md"
   ],
-  "revision": 2
+  "revision": 3,
+  "note_interne": "Suite du dimanche (Tierce à Complies) et autres jours de la semaine : pièces bonaventure1846:psautier-*."
  },
  {
   "id": "bonaventure1846:psautier-dimanche-tierce-complies",
@@ -224,6 +225,144 @@
   "latin": "",
   "fichiers": [
    "office-immaculee-conception.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:exercice-de-foi",
+  "titre": "Exercice de foi",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Acte de foi développé, précédé d’une courte définition de la vertu. Un des exercices de piété joints au Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "10-11 (vues 17-18)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "exercice-de-foi.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:exercice-d-esperance",
+  "titre": "Exercice d’espérance",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Acte d’espérance développé, précédé d’une courte définition de la vertu. Un des exercices de piété joints au Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "12-15 (vues 19-22)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "note_interne": "Fautes d'impression corrigées : p. 13 « des mêmes mêmes mets » (mot doublé) → « des mêmes mets », « promeses » → « promesses ».",
+  "fichiers": [
+   "exercice-d-esperance.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:exercice-d-amour-de-dieu",
+  "titre": "Exercice d’amour de Dieu",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Acte de charité développé, précédé d’une explication de l’amour de Dieu. Un des exercices de piété joints au Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "15-19 (vues 22-26)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "note_interne": "Fautes d'impression corrigées : p. 17 « Je vous doit » → « Je vous dois ».",
+  "fichiers": [
+   "exercice-d-amour-de-dieu.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:exercice-d-adoration",
+  "titre": "Exercice d’adoration",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Acte d’adoration développé, précédé d’une courte définition. Un des exercices de piété joints au Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "19-21 (vues 26-28)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "exercice-d-adoration.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:exercice-de-soumission",
+  "titre": "Exercice de soumission et de conformité à la volonté de Dieu",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Pour accepter toutes choses de la main de Dieu. Un des exercices de piété joints au Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "22-27 (vues 29-34)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "note_interne": "Fautes d'impression corrigées : p. 25 « pour le biens de vos serviteurs » → « le bien ». Virgule absente en fin de ligne après « prospérité » (p. 22-23), gardé ainsi.",
+  "fichiers": [
+   "exercice-de-soumission.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:exercice-d-amour-envers-jesus-christ",
+  "titre": "Exercice d’amour envers Jésus-Christ",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Acte d’amour à Notre-Seigneur, développé. Un des exercices de piété joints au Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "27-31 (vues 34-38)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "note_interne": "Fautes d'impression corrigées : p. 27 « en votre personne la adorable toutes les perfections de la nature divine et de nature humaine » : « la » descendu ou monté d’une ligne, remis devant « nature humaine ».",
+  "fichiers": [
+   "exercice-d-amour-envers-jesus-christ.md"
+  ],
+  "revision": 1
+ },
+ {
+  "id": "bonaventure1846:exercice-du-culte-de-la-sainte-vierge",
+  "titre": "Exercice du culte propre de la Sainte Vierge, comme Mère de Dieu",
+  "partie": "Psautier de la sainte Vierge (saint Bonaventure)",
+  "categorie": "",
+  "usage": "Hommage et consécration à la Mère de Dieu, précédés de la doctrine de l’Église sur son culte. Un des exercices de piété joints au Psautier de saint Bonaventure (Gallifet).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Psautier de la sainte Vierge, composé par saint Bonaventure, traduit en français par le R. P. J. Gallifet, distribué pour tous les jours de la semaine, avec des exercices de piété",
+   "edition": "Nouvelle édition augmentée des prières pour entendre la sainte Messe, Paris, Jacques Lecoffre et Cie, 1846 (Lyon, impr. J. B. Pélagaud) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com, rubrique Docteurs de l'église",
+   "page": "31-32 (vues 38-39)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Bonaventure%20-%20Psautier%20de%20la%20Sainte%20Vierge.pdf"
+  },
+  "latin": "",
+  "note_interne": "P. 31 « à la divinité des Anges et des Saints » : ainsi imprimé ; sans doute pour « dignité ». Faute d'impression corrigée : « ceux-ci na rien » → « n’a rien ».",
+  "fichiers": [
+   "exercice-du-culte-de-la-sainte-vierge.md"
   ],
   "revision": 1
  }

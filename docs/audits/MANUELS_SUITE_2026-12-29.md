@@ -29,8 +29,14 @@ déjà livrées l'indiquent maintenant dans `source.edition` (`revision` augment
   Notre-Dame du Chemin, lues par deux lecteurs (chacun la moitié) qui n'avaient pas la transcription. Règle : un mot rétabli
   se prouve par les traces, la largeur et le même mot imprimé ailleurs ; sinon « […] ». Résultat, outre les deux mots
   ci-dessus : un « Jusqu'au ciel » ramené à « […]qu'au ciel » (p. 447), un « ferez » établi (p. 490), aucun autre mot
-  contredit. Non revus de cette façon : « sai[nt A]ugustin » et « Jésus [Chr]ist » (p. 429), « s[y]mpathie » et « co[m]me »
-  (p. 465-467), et les pièces du Saint Nom et de Lefebvre.
+  contredit. **Quatre derniers mots relus à l'aveugle le 29 déc.** (cinq bandes, un lecteur sans la transcription) :
+  « sai[nt A]ugustin » et « Jésus-[Chr]ist » (p. 429), « s[y]mpathie », « co[m]me » et « t[o]ut » (p. 465), tous établis par
+  les traces et la largeur ; dans « comme », le premier m tient surtout à la largeur. Le trait d'union de « Jésus-Christ »
+  n'est pas visible, la place y est. Le Saint Nom et l'*Adoro te* de Lefebvre ont été relus en entier à la relecture de la PR.
+- **« Pontife éternel » (p. 208), gardé** : le mot est très abîmé, et l'un des lecteurs à l'aveugle penchait pour « prêtre ».
+  Mesures : environ 187 px de large, contre 138 pour « prêtre » sur la même page et 180 pour « pontife » d'après
+  « pontificat » ; le t est à 102 px du p (109 dans « pontificat »). La même prière est à chercher dans un autre livre
+  (`A_FOURNIR.md`).
 - **Doublons** : chaque pièce comparée, par suites de sept mots, à toute la bibliothèque et au *Jardin de l'âme*. Retirées :
   la prière de sainte Gertrude à Marie (p. 381-382, = `lefebvre1870:priere-sainte-gertrude-ave-candidum`) et les trois offrandes
   à la sainte Trinité (p. 365, = `beringer:trinite-trois-offrandes`, autre traduction). Gardées malgré des passages communs : la

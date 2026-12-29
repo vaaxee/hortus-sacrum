@@ -16,6 +16,8 @@
   liste des traductions à relire dans l'audit du manuel.
   Second dépouillement (29 déc., branche `claude/manuels-suite`) : 131 pièces, non branchées ; bilan, douteux et textes
   laissés dans `docs/audits/MANUELS_SUITE_2026-12-29.md`.
+- **Recueils des saints, fin du dépouillement** (29 déc., branche `claude/recueils-saints-fin`) : 102 pièces (Eudes, d'Alcantara,
+  Olier, Bonaventure), non branchées ; tableau à jour dans `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md` § 6.
 - Arbitrage : piété, cohérence, praticité, tradition. Tout doit rester modifiable dans l'app.
 - Secrets Supabase (VAPID, clé cron) : dans le Vault, jamais dans le dépôt.
 
@@ -202,6 +204,13 @@ de lignes de Divinum Officium, qui coupe pour le chant. Chaque verset est désor
 mot dans la Vulgate livrée : `engine/recueils/relecture/fillion/aligner.py` (champs `ligne_la` et `rang_la`), 92 versets
 déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer le script. Mesure et liste :
 `docs/audits/PSAUMES_EN_REGARD_2026-12-29.md`.
+
+## Guéranger chez Oudin, et « Cour » pour « Cœur » (29 déc., branche `claude/provenance-gueranger-oudin`)
+
+L'exemplaire d'archive.org est de **H. Oudin (Paris et Poitiers)**, non de Mame : année et édition de chaque tome lues sur la page de titre
+(`EDITIONS`, `engine/recueils/gueranger.py`). « Cour » lu pour « Cœur » ou « pour » : quatre passages corrigés d'après l'image, et la
+table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui du Petit bréviaire du Sacré-Cœur, image à fournir
+(`A_FOURNIR.md`). Non traités : « Coeur » sans ligature, capitales sans accents.
 
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 

@@ -80,6 +80,14 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   au début de ligne dans la prière sous la menace de l'adversité (« je l'accepterai de votre / avec une entière bonne
   volonté ») : gardé tel quel dans `alcantara1867:resignation`. Cherché un autre exemplaire ou une autre édition
   (archive.org, titre et traducteur) : aucun. À compléter sur un autre exemplaire ; ne pas restituer de mémoire.
+  (3) p. 219-221 (vues 231-233, 29 déc.) : au bas de la p. 220, quatre débuts de ligne sont cachés dans le scan ; la prière à
+  la Vierge de ces pages n'est pas reprise.
+- **« Pontife éternel », *Nouveau manuel du Très-Précieux Sang* (Saint-Hyacinthe, 1890), p. 208 (29 déc.)** — mot très abîmé,
+  établi par la largeur et les traces (`docs/audits/MANUELS_SUITE_2026-12-29.md`). À chercher : la même prière dans un autre
+  livre ou un autre exemplaire, pour le confirmer.
+- **Olier, *La Journée chrétienne* (Œuvres, Paris, Migne, 1856), col. 215-218 (29 déc.)** — ces deux pages manquent dans le scan
+  d'archive.org `uvrescompltesru00oliegoog` : le chapelet sur Notre-Seigneur, qui y commence, n'est pas repris. À fournir :
+  un autre exemplaire, ou une autre édition ancienne de *La Journée chrétienne*.
 - **Gautier, *Prières à la Vierge* (Tours, Mame, 1897), p. 229 (9 déc.)** — dans le scan Numelyo (PDF de
   bibliotheque-catholique.com, vue 239), la marge gauche des six premières lignes est rognée : quelques lettres
   perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,
@@ -476,7 +484,7 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 ### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)
 Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
 n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
-aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Tours, Mame, 1911), ou une autre numérisation.
+aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Paris et Poitiers, H. Oudin), ou une autre numérisation.
 
 ### Prière à saint Michel de l'Enchiridion, n° 446 (26 décembre 2026)
 Concédée en italien (« O principe gloriosissimo delle milizie celesti », 500 jours). À trouver : une **traduction française
@@ -540,3 +548,10 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
 - **Vie d'Antonia d'Astonac** (« livre IIe, chapitre 14e ») : l'ouvrage que cite le livre de 1893 n'a pas été retrouvé.
 - **Les autres couronnes** (petite couronne, Triple Couronne, chapelet) : leur répartition dans la journée n'est pas décidée ;
   rien n'y est changé. Étude et questions : `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md` (suite du 28 déc.).
+
+## Petit bréviaire du Sacré-Cœur : une ligne à voir sur l'image (29 déc. 2026)
+
+Office du vendredi, hymne (`breviaire-sc:office-vendredi`) : « Je vous salue, Cour de Jésus, soulagement des affligés » est sans doute une
+faute de lecture pour « Cœur ». Le PDF (13e éd., Nancy, Librairie Notre-Dame, imprimatur 1883) n'est pas sur le serveur de travail, et
+aucune copie n'a été trouvée (archive.org, bibliotheque-catholique.com, recherche web ; Gallica et Google Livres refusent l'accès
+automatique). Le texte n'est pas touché. À fournir : une photo de cette page (PDF, p. 101-114).

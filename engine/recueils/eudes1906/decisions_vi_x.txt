@@ -1,0 +1,16 @@
+# Œuvres complètes du vénérable Jean Eudes, t. II (Vannes, Lafolye, 1906), « Exercice de piété », § VI-X, p. 322-367 (PDF
+# bibliotheque-catholique.com, vues 330-375 = page + 8). Lecture A : couche texte du PDF ; lecture B : Tesseract 5 (fra+lat, psm 4).
+# Chaque page lue sur l'image ; mots contrôlés contre A et B, écarts revus sur l'image. Choix de présentation et coquilles :
+p. 325 | Eccli., XV, 112 | gardé tel qu'imprimé (note du livre)
+p. 325, 328 | notes latines | références des notes mises entre parenthèses, le latin n'est pas repris
+p. 336 | distintion | distinction
+p. 341 | Sanc'o | Sancto
+p. 341 | vivis et regnas in sæculorum | gardé tel qu'imprimé
+p. 342 | tuis.et (p. 343) | tuis, et
+p. 343 | eumden | gardé tel qu'imprimé
+p. 344 | Q e le pieux Enfant | Que le pieux Enfant
+p. 345 | aitsi, blasphèmer | ait si ; « blasphèmer » gardé
+p. 346 | second « VII » | VIII
+p. 268 | gloriticamus (malades-moribonds.md) | glorificamus : f mal encré, comme dans « sanctifica » de la même page ; corrigé, revision augmentée
+Écartés : litanies de la sainte Vierge et du saint Nom de Jésus, De profundis, Fidelium, Sub tuum, Commandements (prières communes) ;
+explications des deux Salutations (p. 352-358, 361-365).

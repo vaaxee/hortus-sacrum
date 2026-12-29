@@ -70,3 +70,152 @@ pt | "trèsvolontiers" | "très-volontiers" | image
 pt | "commentje" | "comment je" | image
 pt | "T indigne serviteur de Dieu." | "R indigne serviteur de Dieu." | italique, au bas de la page, sous la place de la signature
 pt | "il n'y a. ni proportion" | "il n'y a ni proportion" | image (point parasite)
+# Suite : IVe-VIIIe et Xe parties (29 déc. 2026) ; pièce | couche texte | texte livré | raison
+couronne-de-perles | "viféclat" | "vif éclat" | image
+couronne-de-perles | "tous les désirs, Amen" | "tous les désirs. Amen" | coquille du livre
+couronne-de-perles | "perles⏎⏎d'argent." | "perles d'argent." | image
+priere-au-nom-de-jesus | "aubonheur" | "au bonheur" | image
+priere-au-nom-de-jesus | "mes desirs" | "mes désirs" | coquille du livre
+requete-a-jesus | "vous même suppléez" | "vous-même suppléez" | coquille du livre
+requete-a-jesus | "satisfaire⏎⏎pour nos" | "satisfaire pour nos" | image
+soupirs-de-sainte-mechtilde | "divin desir" | "divin désir" | coquille du livre
+soupirs-de-sainte-mechtilde | "Adorable Jésus ; je soupire" | "Adorable Jésus, je soupire" | coquille du livre
+jesus-offrant-ses-merites | "Offrez-donc" | "Offrez donc" | coquille du livre
+louange-par-l-alleluia | "laissanť" | "laissant" | image
+louange-par-l-alleluia | "lui repondit" | "lui répondit" | coquille du livre
+louange-par-l-alleluia | "la Divinite" | "la Divinité" | coquille du livre
+louange-par-l-alleluia | "loue, o mon" | "loue, ô mon" | coquille du livre
+louange-par-l-alleluia | "(Révél,)" | "(Révél.)" | coquille du livre
+dix-oraisons-sur-la-passion | "Mon Pére, • pardonnez" | "Mon Père, pardonnez" | image
+dix-oraisons-sur-la-passion | "ârne" | "âme" | image
+dix-oraisons-sur-la-passion | "méme, tu" | "même, tu" | image
+dix-oraisons-sur-la-passion | "Voilà ta mére" | "Voilà ta mère" | image
+dix-oraisons-sur-la-passion | "avez compassion de moi, consolez" | "ayez compassion de moi, consolez" | image
+dix-oraisons-sur-la-passion | "déplait. Amen" | "déplaît. Amen" | image
+dix-oraisons-sur-la-passion | "l'abime" | "l'abîme" | image
+dix-oraisons-sur-la-passion | "de pieté" | "de piété" | coquille du livre
+dix-oraisons-sur-la-passion | "Jésus-Christ les⏎⏎souffrances" | "Jésus-Christ les souffrances" | image
+priere-a-jesus-souffrant | "familiére" | "familière" | image
+priere-a-jesus-souffrant | "ves douleurs" | "vos douleurs" | image
+priere-a-jesus-souffrant | "des très saintes" | "des très-saintes" | image
+priere-a-jesus-en-croix | "labouche" | "la bouche" | image
+priere-a-jesus-en-croix | "j'ale ressentie" | "j'aie ressentie" | image
+priere-a-jesus-en-croix | "vos os par cette douleur je" | "vos os : par cette douleur je" | image
+trois-actions-de-graces-en-croix | "j'ale ressentie" | "j'aie ressentie" | image
+trois-actions-de-graces-en-croix | "vos os par cette douleur je" | "vos os : par cette douleur je" | image
+trois-actions-de-graces-en-croix | "moncorps" | "mon corps" | image
+louange-pour-les-mepris-de-la-passion | "durant sa⏎⏎Passion" | "durant sa Passion" | image
+louange-pour-les-mepris-de-la-passion | "abreu verdes" | "abreuver des" | image
+blessure-du-cote | "etGertrude" | "et Gertrude" | image
+blessure-du-cote | "lacroix" | "la croix" | image
+blessure-du-cote | "eette" | "cette" | image
+blessure-du-cote | "coujure" | "conjure" | image
+blessure-du-cote | "en-1 tier" | "entier" | image
+blessure-du-cote | "sacrosainte" | "sacro-sainte" | image
+blessure-a-l-epaule | "en-1 tier" | "entier" | image
+litanies-de-la-passion | "fois, avez pitié" | "fois, ayez pitié" | image
+litanies-de-la-passion | "Far votre infinie" | "Par votre infinie" | image
+litanies-de-la-passion | "quiavez" | "qui avez" | image
+litanies-de-la-passion | "notre Dieu.. Nous vous" | "notre Dieu.⏎⏎℣. Nous vous" | image
+litanies-de-la-passion | "B. Vous qui avez racheté" | "℟. Vous qui avez racheté" | image
+litanies-de-la-passion | "vous futes" | "vous fûtes" | coquille du livre
+litanies-de-la-passion | "la remission" | "la rémission" | coquille du livre
+litanies-de-la-passion | "a pro noncé" | "a prononcé" | image
+faveurs-de-la-bienheureuse-vierge | "graciense" | "gracieuse" | image
+faveurs-de-la-bienheureuse-vierge | "Gertrnde" | "Gertrude" | image
+faveurs-de-la-bienheureuse-vierge | "naitre" | "naître" | image
+faveurs-de-la-bienheureuse-vierge | "été⏎⏎comblée" | "été comblée" | image
+soupirs-d-un-pecheur-a-marie | "vo-tre assomption" | "votre assomption" | image
+soupirs-d-un-pecheur-a-marie | "Angez" | "Anges" | image
+cinq-glaives-de-douleur | "l'abime" | "l'abîme" | image
+cinq-glaives-de-douleur | "con-jure" | "conjure" | image
+cinq-glaives-de-douleur | "àme fut" | "âme fut" | image
+cinq-glaives-de-douleur | "dem'assister" | "de m'assister" | image
+cinq-glaives-de-douleur | "sesjoues" | "ses joues" | image
+cinq-glaives-de-douleur | "sa mort ! - O Mère digne" | "sa mort !⏎⏎O Mère digne" | image
+cinq-glaives-de-douleur | "Vierge⏎⏎pendant" | "Vierge pendant" | image
+litanies-de-la-bienheureuse-vierge | "bien-aimée, priez pour nous," | "bien-aimée, priez pour nous." | image
+litanies-de-la-bienheureuse-vierge | "Avocate !. Priez" | "Avocate !⏎⏎℣. Priez" | image
+litanies-de-la-bienheureuse-vierge | "R/. Afin" | "℟. Afin" | image
+litanies-de-la-bienheureuse-vierge | "et et exaltée" | "et exaltée" | coquille du livre
+litanies-de-la-bienheureuse-vierge | "⏎⏎xx" | "" | ornement
+offrande-pour-les-peches-dans-l-eglise | "Uu jour" | "Un jour" | image
+offrande-pour-les-peches-dans-l-eglise | "■ Eh bien" | "« Eh bien" | image
+offrande-pour-les-peches-dans-l-eglise | "toute l'Égise" | "toute l'Église" | coquille du livre
+priere-pour-toute-l-eglise | "■ Eh bien" | "« Eh bien" | image
+priere-pour-toute-l-eglise | "Junis mes" | "J'unis mes" | image
+priere-pour-toute-l-eglise | "toute l'Égise" | "toute l'Église" | coquille du livre
+trois-prieres-pour-les-peches | "Junis mes" | "J'unis mes" | image
+trois-prieres-pour-les-peches | "mau-⏎⏎ais et" | "mauvais et" | image : le v est perdu au bord gauche
+trois-prieres-pour-les-peches | "in-⏎⏎cent usage" | "innocent usage" | image : le début de ligne est perdu au bord gauche ; même formule p. 273
+trois-prieres-pour-les-peches | "indiscrets. Amen.." | "indiscrets. Amen." | image
+trois-prieres-pour-les-peches | "et que⏎⏎chacun" | "et que chacun" | image
+pour-nos-parents-et-nos-amis | "oftensé" | "offensé" | image
+pour-les-ennemis | "oftensé" | "offensé" | image
+ame-eprouvee | "exancer ; car" | "exaucer ; car" | image
+ame-eprouvee | "j'invoquevotre" | "j'invoque votre" | image
+ame-eprouvee | "cette • excellente" | "cette excellente" | image
+ame-eprouvee | "; ch bien !" | "; eh bien !" | image
+ame-eprouvee | "pécheurs, »" | "pécheurs. »" | image
+malade-ou-afflige | "; ch bien !" | "; eh bien !" | image
+malade-ou-afflige | "pécheurs, »" | "pécheurs. »" | image
+malade-ou-afflige | "votre Pere" | "votre Père" | coquille du livre
+resignation-dans-la-maladie | "demoi, de" | "de moi, de" | image
+resignation-dans-la-maladie | "`prêt" | "prêt" | image
+resignation-dans-la-maladie | "Ies maux" | "les maux" | image
+resignation-dans-la-maladie | "malade.Le" | "malade. Le" | image
+resignation-dans-la-maladie | "malade.» (" | "malade. » (" | image
+pour-un-malade | "malade.Le" | "malade. Le" | image
+pour-un-malade | "malade.» (" | "malade. » (" | image
+trois-prieres-heureuse-mort | "ent'er" | "entier" | image
+trois-prieres-heureuse-mort | "¡Effacez" | "Effacez" | image
+trois-prieres-heureuse-mort | "je scis" | "je sois" | image
+trois-prieres-heureuse-mort | "doiventdire" | "doivent dire" | image
+trois-prieres-heureuse-mort | "Marie, etc.." | "Marie, etc." | image
+trois-prieres-heureuse-mort | "vous fites" | "vous fîtes" | image
+trois-prieres-heureuse-mort | "Anges. de l'Ordre" | "Anges, de l'Ordre" | image
+trois-prieres-heureuse-mort | "mal heur" | "malheur" | image
+trois-prieres-pour-un-agonisant | "doiventdire" | "doivent dire" | image
+trois-prieres-pour-un-agonisant | "Marie, etc.." | "Marie, etc." | image
+trois-prieres-pour-un-agonisant | "vous fites" | "vous fîtes" | image
+trois-prieres-pour-un-agonisant | "Anges. de l'Ordre" | "Anges, de l'Ordre" | image
+trois-prieres-pour-un-agonisant | "pourle salutdu" | "pour le salut du" | image
+trois-prieres-pour-un-agonisant | "est à⏎⏎l'agonie" | "est à l'agonie" | image
+paroles-de-consolation-aux-defunts | "Qnand" | "Quand" | image
+en-passant-pres-d-un-cimetiere | "Qnand" | "Quand" | image
+en-passant-pres-d-un-cimetiere | "en le⏎⏎traversant" | "en le traversant" | image
+trois-prieres-intentions-de-l-eglise | "i'on priera" | "l'on priera" | image
+trois-prieres-intentions-de-l-eglise | "Notre Pére" | "Notre Père" | image
+trois-prieres-intentions-de-l-eglise | "avóir" | "avoir" | image
+trois-prieres-intentions-de-l-eglise | "ainour" | "amour" | image
+trois-prieres-intentions-de-l-eglise | "semblables (1)." | "semblables." | appel de note vers l'Appendice du livre, non repris
+trois-prieres-intentions-de-l-eglise | "⏎⏎(1) Voyez ci-après l'Appendice, est petite" | " est petite" | note du bas de page (« Voyez ci-après l'Appendice »), non reprise
+preparation-du-pretre | "sentiiments" | "sentiments" | image
+preparation-du-pretre | "la 'source" | "la source" | image
+preparation-du-pretre | "bienbeureuse" | "bienheureuse" | image
+preparation-du-pretre | "mà douleur" | "ma douleur" | image
+preparation-du-pretre | "expo-⏎⏎serai" | "exposerai" | image
+preparation-du-pretre | "vertu de⏎⏎ce saint" | "vertu de ce saint" | image
+preparation-du-pretre | "me refugier" | "me réfugier" | coquille du livre
+# Corrections de pièces déjà livrées (contrôle orthographique, puis image)
+office-et-actions-du-jour | "incomparabie" | "incomparable" | image ; pièce déjà livrée, revision 2
+office-et-actions-du-jour | "ce qui manqne" | "ce qui manque" | image ; pièce déjà livrée, revision 2
+office-et-actions-du-jour | "se recueilir" | "se recueillir" | image ; pièce déjà livrée, revision 2
+office-et-actions-du-jour | "de manièré" | "de manière" | image ; pièce déjà livrée, revision 2
+prieres-du-soir | "insomnic" | "insomnie" | image ; pièce déjà livrée, revision 2
+prieres-du-soir | "sé plaignit" | "se plaignit" | image ; pièce déjà livrée, revision 2
+actes-de-louange | "adorarable" | "adorable" | image ; pièce déjà livrée, revision 2
+remerciement-et-felicitation | "l'Étre" | "l'Être" | image ; pièce déjà livrée, revision 2
+offrande-en-holocauste | "Bienheureusé" | "Bienheureuse" | image ; pièce déjà livrée, revision 2
+offrande-en-holocauste | "volonté cu ses" | "volonté ou ses" | image ; pièce déjà livrée, revision 2
+confession-des-peches | "contre vous, men servant" | "contre vous, m'en servant" | image ; pièce déjà livrée, revision 2
+confession-des-peches | "ignomine" | "ignominie" | coquille du livre ; pièce déjà livrée, revision 2
+confession-des-peches | "sup--pléer" | "suppléer" | image ; pièce déjà livrée, revision 2
+contrition | "par là méme" | "par là même" | image ; pièce déjà livrée, revision 2
+contrition | "uniqnement" | "uniquement" | image ; pièce déjà livrée, revision 2
+contrition | "quej" | "que j" | image ; pièce déjà livrée, revision 2
+prieres-pour-le-pardon | "pen-sées" | "pensées" | image ; pièce déjà livrée, revision 2
+prieres-pour-le-pardon | "anxquelles" | "auxquelles" | image ; pièce déjà livrée, revision 2
+prieres-pour-le-pardon | "cha cune" | "chacune" | image ; pièce déjà livrée, revision 2
+avant-la-confession | "bienheurcuse" | "bienheureuse" | image ; pièce déjà livrée, revision 2
+avant-la-confession | "les mieus" | "les miens" | image ; pièce déjà livrée, revision 2

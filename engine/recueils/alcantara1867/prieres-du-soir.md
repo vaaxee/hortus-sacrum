@@ -34,6 +34,6 @@ Que Jésus de Nazareth, Roi des Juifs, me préserve de mort subite et de toute m
 
 *Celui qui fera cela, le soir avant de s'endormir, ne mourra pas de mort subite pendant la nuit ; c'est la promesse que Jésus-Christ a faite à saint Edmond. (Voir sa vie d'après Surius.)*
 
-*Pendant une nuit de pénible insomnic, sainte Gertrude sé plaignit à Jésus-Christ, qui lui inspira la prière suivante : (Rév.)*
+*Pendant une nuit de pénible insomnie, sainte Gertrude se plaignit à Jésus-Christ, qui lui inspira la prière suivante : (Rév.)*
 
 Par les ineffables délices de la paix que vous goûtez de toute éternité dans le sein de votre Père ; par le très-doux sommeil dont vous avez dormi pendant neuf mois dans le sein virginal de votre Mère ; par cette aimable condescendance qui vous fait vous reposer et vous complaire dans les cœurs fidèles et les âmes aimantes, je vous en prie, ô Dieu très-miséricordieux, non pas en considération de mon bien-être particulier, mais en vue de votre éternelle gloire, daignez m'accorder un peu de repos, afin qu'après avoir réparé mes forces épuisées, je puisse, comme à l'ordinaire, appliquer les membres de mon corps à votre service.
