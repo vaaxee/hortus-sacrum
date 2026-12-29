@@ -8,7 +8,6 @@ import {
 	chaine,
 	chapelet,
 	epines,
-	foule,
 	grandCierge,
 	montantEtCintre,
 	nuees,
@@ -16,6 +15,7 @@ import {
 	rinceau,
 	suite,
 	torsade,
+	voussure,
 	type DessinDuCadre
 } from './cadre.ts';
 import * as m from './motifs.ts';
@@ -77,7 +77,7 @@ const gerbe: Motif =
 	poser(m.epi, 3.4, 0.6, 0.86, 26) +
 	poser(m.epi, 0, -1.4, 0.98) +
 	'<path d="M-3.400 6.400H3.400" stroke="%b" stroke-width="1.500" stroke-linecap="round"/>';
-const palmes: Motif = poser(m.palme, 3.4, 1.8, 0.86, 8) + poser(m.palme, -3.4, 1.8, 0.86, -8, true) + poser(m.couronne, 0, -6.6, 0.36);
+const palmes: Motif = poser(m.palme, 4.5, 3.6, 0.52, 28) + poser(m.palme, -4.5, 3.6, 0.52, -28, true) + poser(m.couronne, 0, -4.4, 0.5);
 const couronneEtoilee: Motif = enCouronne(etoile5, 12, 8.6, 0.2);
 /** La bannière reste blanche, sa croix rouge, le jour et la nuit. */
 const vexillum: Motif = poser(m.banniere.replaceAll('%b', '#fffdf6').replaceAll('%c', '#a3182b'), 0, 0, 0.86);
@@ -131,7 +131,7 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 				[
 					[etoileDeNoel, 0.98],
 					[perle, 0.5],
-					[m.etoile6, 0.52],
+					[m.etoile8, 0.52],
 					[perle, 0.5]
 				],
 				0.74
@@ -540,7 +540,7 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 				1.06,
 				{ feuille: m.feuille }
 			),
-			ecoincon: gerbe,
+			ecoincon: poser(gerbe, 0, 0.8, 0.9),
 			ecoinconDroit: poser(m.grappe, 0, 0.6, 0.96),
 			semis: poser(m.feuille, -4, 3, 1),
 			clef: m.hostie,
@@ -585,7 +585,7 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 			c: '#f56773'
 		},
 		cadre: {
-			bande: epines,
+			bande: epines(teinter(m.goutte, { a: 'c' })),
 			ecoincon: m.soleil(20, 6.6, 10.8) + poser(teinter(m.coeur, { a: 'c' }), 0, 0, 0.42),
 			semis: m.flamme,
 			clef: poser(m.sacreCoeur, 0, 2, 0.74),
@@ -595,7 +595,7 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 		parement: {
 			l: 60,
 			motifs: [
-				[m.sacreCoeur, 15, 13.6, 0.68],
+				[m.sacreCoeur, 15, 13.2, 0.64],
 				[m.flamme, 34, 11, 0.46],
 				[m.croixPattee, 45, 11, 0.5],
 				[m.flamme, 56, 11, 0.46]
@@ -652,7 +652,7 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 		fond: [m.clef, m.croixPattee],
 		lettre: 'a'
 	},
-	/* « Une grande foule que nul ne pouvait compter » : les nimbes serrés, les palmes et les couronnes. */
+	/* « Une grande foule que nul ne pouvait compter » : les saints en rangs serrés, les palmes et les couronnes. */
 	toussaint: {
 		modele: 'les rangs de saints nimbés de la prédelle de Fiesole, Fra Angelico, v. 1423-1424',
 		jour: {
@@ -676,24 +676,25 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 			c: '#f0ad98'
 		},
 		cadre: {
-			bande: foule(m.nimbe),
+			bande: voussure([m.saint, teinter(m.saint, { c: 'b' })]),
 			ecoincon: palmes,
-			semis: m.nimbe,
+			semis: poser(m.feuille, -4, 3, 1),
 			clef: m.couronne,
-			pied: palmes,
-			angle: m.nimbe
+			pied: poser(palmes, 0, 0, 0.94),
+			angle: m.quatrefeuille
 		},
 		parement: {
 			l: 66,
 			motifs: [
 				[palmes, 16, 11, 0.92],
-				[m.nimbe, 43.5, 11, 0.7],
-				[teinter(m.nimbe, { b: 'c' }), 54.5, 11, 0.7]
+				[m.saint, 38.5, 11, 0.84],
+				[teinter(m.saint, { c: 'b' }), 49, 11, 0.84],
+				[m.saint, 59.5, 11, 0.84]
 			]
 		},
-		filet: [palmes, m.nimbe],
-		frise: [m.nimbe, m.couronne],
-		fond: [m.nimbe, m.palme],
+		filet: [palmes, perle],
+		frise: [m.saint, poser(m.feuille, -4, 3, 1)],
+		fond: [palmes, m.feuille],
 		lettre: 'a'
 	},
 	/* Le huitième jour : l'octogone des fonts, les premières gouttes du Sang, les étoiles de Noël qui restent. */
@@ -873,19 +874,19 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 			c: '#6d4a07'
 		},
 		cadre: {
-			bande: rais(m.etoile6, 0.22, 15),
+			bande: rais(m.etoile8, 0.22, 15),
 			ecoincon: poser(m.mandorle, 0, 0, 0.88),
 			semis: m.losange,
 			clef: poser(m.mandorle, 0, 0, 0.86),
-			pied: poser(m.mont, 0, 1.6, 0.8) + poser(m.etoile6, 0, -7.4, 0.3),
-			angle: m.etoile6
+			pied: poser(m.mont, 0, 1.6, 0.8) + poser(m.etoile8, 0, -7.4, 0.3),
+			angle: m.etoile8
 		},
 		parement: {
 			l: 64,
 			motifs: [
 				[m.mandorle, 16, 11, 0.86],
 				...[38, 43, 48, 53, 58].map((x, i): Place => [
-					i === 2 ? m.etoile6 : '<path d="M0-9V9" stroke="%a" stroke-width="1.400" stroke-linecap="round"/>',
+					i === 2 ? m.etoile8 : '<path d="M0-9V9" stroke="%a" stroke-width="1.400" stroke-linecap="round"/>',
 					x,
 					11,
 					i === 2 ? 0.44 : i % 2 ? 0.5 : 0.8
@@ -893,7 +894,7 @@ export const DESSINES: Record<Dessin, HabitDessine> = {
 			]
 		},
 		filet: [m.mandorle, m.losange],
-		frise: [m.etoile6, '<path d="M0-9V9" stroke="%a" stroke-width="2" stroke-linecap="round"/>'],
+		frise: [m.etoile8, '<path d="M0-9V9" stroke="%a" stroke-width="2" stroke-linecap="round"/>'],
 		fond: [m.mandorle, m.losange],
 		lettre: 'a'
 	},

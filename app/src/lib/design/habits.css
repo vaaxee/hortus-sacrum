@@ -109,6 +109,11 @@
 	--hs-arche-accent: var(--f-lapis);
 }
 
+/* le bouton principal : l'aplat de la fête, profond le jour et la nuit (l'arche du jour, elle, garde la couleur liturgique) */
+:root[data-fete]:not([data-da='grecque']) .hs :is(button, .bouton).principal {
+	--hs-arche-fond: var(--f-lapis);
+}
+
 /* le plus long mot (« Transfiguration ») tient dans la largeur que laisse le cadre */
 :root[data-fete] .hs .arche.en-fete h1 {
 	font-size: min(var(--hs-t4), 10.2cqi);
@@ -136,7 +141,8 @@
 	height: 46rem;
 	z-index: 0;
 	pointer-events: none;
-	background: var(--fete-semis) 50% 0 / 144px 144px;
+	/* le premier rang paraît entier, sous le bandeau du haut */
+	background: var(--fete-semis) 50% calc(env(safe-area-inset-top) + 28px) / 144px 144px;
 	mask-image: linear-gradient(#000, #000 35%, transparent);
 }
 

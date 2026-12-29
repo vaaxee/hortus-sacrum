@@ -83,7 +83,8 @@
 	>
 		<div class="niche" style="aspect-ratio: {remplit ? '1 / 1.02' : large || entiere ? oeuvre.l / oeuvre.h : 3 / 4}">
 			{#if enFete && !large}<CadreFete bande={(l) => Math.min(17, Math.max(10, Math.round(l * 0.045)))} />{/if}
-			<div class="oeuvre" style:background={derriere(oeuvre)}>
+			<!-- dans le cadre d'une fête, une toile aux bords irréguliers remplit l'arche : sa teinte est derrière -->
+			<div class="oeuvre" style:background={remplit && $parure ? oeuvre.fond : derriere(oeuvre)}>
 				{#if contempler}
 					<button class="brut voir" bind:this={bouton} onclick={ouvrir} aria-haspopup="dialog" title="Voir en grand"
 						>{@render image(oeuvre)}</button

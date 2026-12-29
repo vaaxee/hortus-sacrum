@@ -74,8 +74,8 @@ const fleurGrecque = (petales: string, entre: string): string =>
 		.map((r) => `<path transform="rotate(${r})" d="M0 0C2.600-3.100 2.600-6.800 0-9C-2.600-6.800-2.600-3.100 0 0Z" fill="${entre}"/>`)
 		.join('');
 
-/** Bordure en tuile de cinq carreaux de côté (`border-image`, coupée à un carreau) : deux motifs en alternance. */
-const bordure = (carreau: number, un: string, deux: string, fond = '', filet = ''): string => {
+/** Bordure en tuile de cinq carreaux de côté (`border-image`, coupée à un carreau) : deux motifs en alternance, sur leur fond. */
+const bordure = (carreau: number, un: string, deux: string, fond: string, filet: string): string => {
 	const c = 5 * carreau;
 	const cases = Array.from({ length: 25 }, (_, i) => [i % 5, Math.floor(i / 5)] as const)
 		.filter(([x, y]) => x === 0 || y === 0 || x === 4 || y === 4)
@@ -84,11 +84,34 @@ const bordure = (carreau: number, un: string, deux: string, fond = '', filet = '
 	return image(
 		c,
 		c,
-		(fond &&
-			`<path fill="${fond}" fill-rule="evenodd" d="M0 0H${c}V${c}H0ZM${carreau} ${carreau}V${4 * carreau}H${4 * carreau}V${carreau}Z"/>`) +
+		`<path fill="${fond}" fill-rule="evenodd" d="M0 0H${c}V${c}H0ZM${carreau} ${carreau}V${4 * carreau}H${4 * carreau}V${carreau}Z"/>` +
 			cases +
-			(filet &&
-				`<path fill="none" stroke="${filet}" stroke-width="1.500" d="M.75 .75H${c - 0.75}V${c - 0.75}H.75ZM${carreau - 0.75} ${carreau - 0.75}H${4 * carreau + 0.75}V${4 * carreau + 0.75}H${carreau - 0.75}Z"/>`)
+			`<path fill="none" stroke="${filet}" stroke-width="1.500" d="M.75 .75H${c - 0.75}V${c - 0.75}H.75ZM${carreau - 0.75} ${carreau - 0.75}H${4 * carreau + 0.75}V${4 * carreau + 0.75}H${carreau - 0.75}Z"/>`
+	);
+};
+
+/**
+ * Tapis de la direction grecque, à la mesure du sien (grec/tapis-clair.svg : trois carreaux de 32) : la fleur aux quatre angles,
+ * et sur chaque côté le motif de la fête en médaillon, un losange de l'un à l'autre. Un seul carreau par côté : quel que soit le
+ * nombre de médaillons, la bande reste la même vue dans un miroir.
+ */
+const tapis = (medaillon: string, fleur: string, filet: string, or: string): string => {
+	const demi = [-16, 16].map((x) => `<path d="M${x}-3.500L${x < 0 ? x + 3 : x - 3} 0L${x} 3.500Z" fill="${or}"/>`).join('');
+	const cote = medaillon + demi;
+	return image(
+		96,
+		96,
+		[16, 80].flatMap((x) => [16, 80].map((y) => poser(fleur, x, y))).join('') +
+			[
+				[48, 16, 0],
+				[80, 48, 90],
+				[48, 80, 0],
+				[16, 48, 90]
+			]
+				// les losanges suivent le côté ; le médaillon reste droit
+				.map(([x, y, r]) => (r ? poser(demi, x, y, 1, r) + poser(medaillon, x, y) : poser(cote, x, y)))
+				.join('') +
+			`<path fill="none" stroke="${filet}" stroke-width="1.500" d="M.75 .75H95.250V95.250H.75ZM31.250 31.250H64.750V64.750H31.250Z"/>`
 	);
 };
 
@@ -131,12 +154,19 @@ export function variables(id: Dessin): Record<string, string> {
 		// le grec : dans son tapis et ses bandeaux, le motif de la fête alterne avec la fleur ; ses bleus et son or demeurent
 		const [bleu, or] = grec;
 		const surTapis: Tons = tonsDePage(mode === 'f' ? d.jour.teinte : d.nuit.accent, or, mode === 'f' ? '#9c2f3c' : '#ee8f8a', 'none');
-		const anneau = `<circle r="14.200" fill="none" stroke="${or}"/>`;
-		v[`--${mode}-tapis`] = bordure(32, anneau + pose(d.frise[0], 0, 0, 1.02, surTapis), fleurGrecque(bleu, surTapis.a));
+		const anneau = (r: number) => `<circle r="${r}" fill="none" stroke="${or}"/>`;
+		v[`--${mode}-tapis`] = tapis(
+			anneau(12.6) + pose(d.frise[0], 0, 0, 0.94, surTapis),
+			anneau(14.2) + poser(fleurGrecque(bleu, surTapis.a), 0, 0, 0.9),
+			mode === 'f' ? bleu : or,
+			or
+		);
 		v[`--${mode}-bandeau`] = image(
-			64,
+			48,
 			16,
-			pose(d.frise[0], 16, 8, 0.62, surTapis) + `<g transform="translate(36 8) scale(.5)">${fleurGrecque(bleu, surTapis.a)}</g>`
+			pose(d.frise[0], 12, 8, 0.66, surTapis) +
+				`<path d="M36 1.500L42.500 8L36 14.500L29.500 8Z" fill="none" stroke="${or}"/>` +
+				poser(fleurGrecque('none', bleu), 36, 8, 0.5)
 		);
 	}
 	return v;

@@ -156,6 +156,8 @@ describe('dessins', () => {
 		// nom de la fête sur l'arche blanche, le jour et la nuit ; initiale sur le parement ; motifs du cadre
 		vise('arche jour', jour.lapis, '#fffdf8', 4.5);
 		vise('arche nuit', jour.lapis, '#e3d8c3', 4.5);
+		// bouton principal : l'encre de l'arche, de jour et de nuit, sur la teinte de la fête
+		for (const encre of ['#f8efe6', '#f3e9dc']) vise('bouton principal', encre, jour.lapis, 4.5);
 		for (const c of [d.jour, d.nuit]) {
 			vise('initiale', c[d.lettre], c.parement, 4.5);
 			vise('motif/parement', c.a, c.parement, 3);
@@ -175,7 +177,7 @@ describe('dessins', () => {
 	it('tout ton est rempli, aucun nombre ne se perd', () => {
 		for (const d of DESSINS)
 			for (const svg of [parement(d).svg, fleuron(d), cadre(d, 320, 470, 16), cadre(d, 200, 270, 10), ...Object.values(variables(d))]) {
-				expect(svg).not.toMatch(/NaN|undefined|%[abcfe]\b/);
+				expect(svg).not.toMatch(/NaN|undefined|=>|%[abcfe]\b/);
 			}
 		expect(Object.values(TONS_VIFS).every((v) => v.startsWith('var(--hs-'))).toBe(true);
 	});

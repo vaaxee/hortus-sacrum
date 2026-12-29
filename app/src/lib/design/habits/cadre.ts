@@ -89,20 +89,24 @@ export const rinceau =
 				.join('')
 		);
 	};
-/** La couronne d'épines : des tiges tordues en corde, les longues épines au-dehors. */
-export const epines: Bande = (v) => {
-	const lieux = places(0, v.L, 0.34 * v.b);
-	const brin = (ton: string) =>
-		`<path d="M-5 6C-5.500 1 3-3.500 5-7.500C6-1 -2.500 3.500-5 6Z" fill="${ton}" stroke="${ton}" stroke-width="1.100" stroke-linejoin="round"/>`;
-	const pointe = '<path d="M-1.500 0L0-9L1.500 0Z" fill="%a"/>';
-	return lieux
-		.map(
-			(s, i) =>
-				(i % 4 ? '' : place(v, pointe, s, (i % 8 ? 0.1 : -0.1) * v.b, ech(v, 0.95), i % 8 ? 52 : -52)) +
-				place(v, brin(i % 3 ? '%a' : '%b'), s, 0, ech(v, 0.62))
-		)
-		.join('');
-};
+/** La couronne d'épines : deux tiges qui s'entrelacent, une épine à chaque détour, une goutte dans chaque maille. */
+export const epines =
+	(goutte: Motif): Bande =>
+	(v) => {
+		const lieux = places(0, v.L, 0.98 * v.b);
+		const demi = lieux.length > 1 ? lieux[1] - lieux[0] : v.L;
+		const tige = (cote: number, ton: string) => fil(v, (s) => cote * 0.2 * v.b * Math.sin((Math.PI * s) / demi), ton, v.b * 0.085);
+		const pointe = '<path d="M-1.300 0L0-6.600L1.300 0Z" fill="%a"/>';
+		return (
+			lieux
+				.map(
+					(s) => [1, -1].map((c) => place(v, pointe, s, c * 0.2 * v.b, ech(v, 1), c * -58)).join('') + place(v, goutte, s, 0, ech(v, 0.24))
+				)
+				.join('') +
+			tige(-1, '%b') +
+			tige(1, '%a')
+		);
+	};
 /** Les chaînes : un maillon de face, un de chant. */
 export const chaine: Bande = (v) => {
 	const face = '<ellipse rx="4.600" ry="7.400" fill="none" stroke="%a" stroke-width="2.300"/>';
@@ -111,12 +115,13 @@ export const chaine: Bande = (v) => {
 	const lieux = places(0, v.L, 0.52 * v.b);
 	return [0, 1].map((t) => lieux.map((s, i) => (i % 2 === t ? place(v, t ? chant : face, s, 0, ech(v, 0.88)) : '')).join('')).join('');
 };
-/** Des nimbes serrés, qui se couvrent l'un l'autre en montant. */
-export const foule =
-	(nimbe: Motif): Bande =>
+/** Des saints l'un au-dessus de l'autre, comme aux voussures d'un portail : chacun devant celui qui le suit. */
+export const voussure =
+	(figures: Motif[]): Bande =>
 	(v) =>
-		places(0, v.L, 0.6 * v.b)
-			.map((s, i) => place(v, nimbe, s, (i % 2 ? 0.09 : -0.09) * v.b, ech(v, 0.82)))
+		places(0.1 * v.b, v.L, 0.86 * v.b)
+			.map((s, i) => place(v, figures[i % figures.length], s, 0, ech(v, 0.92)))
+			.reverse()
 			.join('');
 /** Le chapelet : dix grains, puis un gros, sur leur chaînette. */
 export const chapelet =
@@ -140,19 +145,23 @@ export const chapelet =
 				.join('')
 		);
 	};
-/** Une nuée festonnée : des volutes blanches serrées du côté de l'œuvre, des points d'or au-dehors. */
+/** Une nuée en ligne nébulée : trois rangs de festons, blanc, azur, blanc, du côté de l'œuvre ; des points d'or au-dehors. */
 export const nuees: Bande = (v) => {
-	const volute = (r: number) =>
-		`<circle r="${r}" fill="%b" stroke="%f" stroke-width="1"/><path d="M${n(-r * 0.62)} ${n(-r * 0.1)}A${n(r * 0.62)} ${n(r * 0.62)} 0 0 1 ${n(r * 0.62)} ${n(-r * 0.1)}M${n(-r * 0.24)} ${n(r * 0.08)}A${n(r * 0.24)} ${n(r * 0.24)} 0 0 1 ${n(r * 0.24)} ${n(r * 0.08)}" transform="rotate(-62)" fill="none" stroke="%f" stroke-width=".9" stroke-linecap="round"/>`;
-	const lieux = places(0, v.L, 0.5 * v.b);
-	return lieux
-		.map((s, i) =>
-			i % 2
-				? place(v, volute(5), s, -0.17 * v.b, ech(v, 0.86)) + place(v, '<circle r="1.500" fill="%a"/>', s, 0.26 * v.b, ech(v, 0.86))
-				: ''
-		)
-		.concat(lieux.map((s, i) => (i % 2 ? '' : place(v, volute(7), s, -0.06 * v.b, ech(v, 0.86)))))
-		.join('');
+	const lieux = places(0, v.L, 0.66 * v.b);
+	// les lobes, larges et étroits en alternance, se touchent : la nuée est une seule masse au bord découpé
+	const rang = (recul: number, ton: string) =>
+		lieux
+			.map((s, i) =>
+				place(v, `<circle r="${n((i % 2 ? 7.4 : 9.4) - recul)}" fill="${ton}"/>`, s, (i % 2 ? -0.2 : -0.13) * v.b, ech(v, 0.8))
+			)
+			.join('');
+	return (
+		rang(0, '%b') +
+		rang(2.4, '%f') +
+		rang(4, '%b') +
+		fil(v, () => -0.3 * v.b, '%b', 0.32 * v.b) +
+		lieux.map((s, i) => (i % 2 ? place(v, '<circle r="1.700" fill="%a"/>', s, 0.36 * v.b, ech(v, 0.86)) : '')).join('')
+	);
 };
 /** Des rais, du dedans vers le dehors : longs, courts ; une étoile de loin en loin. */
 export const rais =

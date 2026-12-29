@@ -41,7 +41,8 @@ export const etoileDeNoel: Motif = plein(
 	'M0-10L1.1-2.9L4.2-4.2L2.9-1.1L10 0L2.9 1.1L4.2 4.2L1.1 2.9L0 10L-1.1 2.9L-4.2 4.2L-2.9 1.1L-10 0L-2.9-1.1L-4.2-4.2L-1.1-2.9Z'
 );
 export const etoile5 = etoile(5, 4.1);
-export const etoile6 = etoile(6, 4.4);
+/** Huit rais égaux : le jour de la Résurrection et de la gloire à venir. */
+export const etoile8 = etoile(8, 3.8);
 export const perle: Motif = rond(0, 0, 3.4);
 export const losange: Motif = plein('M0-6L4 0L0 6L-4 0Z');
 export const losangeOrne: Motif = plein('M0-9L6.4 0L0 9L-6.4 0Z') + rond(0, 0, 2, '%f');
@@ -186,12 +187,17 @@ export const palme: Motif =
 	]
 		.map(([x, y, r]) => poser(plein('M0 0C-1.500-2.400-1.300-5 0-7.200C1.300-5 1.500-2.400 0 0Z'), x, y, 0.92, r))
 		.join('');
-/** Nimbe, vu de face, comme aux foules de saints de Fra Angelico. */
-export const nimbe: Motif = rond(0, 0, 9.5, '%f') + cercle(0, 0, 9, '%a', 1.5) + cercle(0, 0, 6.4, '%a', 0.6) + rond(0, 0, 2.6, '%b');
+/** Un saint en buste devant son nimbe, comme aux rangs serrés de Fra Angelico ; %c : son vêtement. */
+export const saint: Motif =
+	rond(0, -2.4, 7.6, '%a') +
+	cercle(0, -2.4, 6.2, '%f', 0.6) +
+	plein('M0-6.900C3-6.900 4-5 4-2.400C4 0 4.200 1.600 4.800 3.600H-4.800C-4.200 1.600-4 0-4-2.400C-4-5-3-6.900 0-6.900Z', '%f') +
+	plein('M-8.800 10C-8.600 5.600-6 3.200-2.200 2.700L0 5.200L2.200 2.700C6 3.200 8.600 5.600 8.800 10Z', '%c') +
+	plein('M0-5.300C1.900-5.300 2.700-4 2.600-2C2.400.2 1.200 2 0 2C-1.200 2-2.400.2-2.600-2C-2.700-4-1.900-5.300 0-5.300Z', '%b');
 /** Clef, l'anneau en bas, le panneton en haut. */
 export const clef: Motif =
 	cercle(0, 6.6, 3, '%a', 1.6) + trait('M0 3.600V-10', '%a', 1.7) + plein('M.6-10H6V-7.800H4.400V-6.600H6V-4.200H.6Z') + rond(0, 2.6, 1.4);
-export const clefs: Motif = poser(clef, -0.6, 0, 1.08, -38) + poser(teinter(clef, { a: 'b' }), 0.6, 0, 1.08, 38, true);
+export const clefs: Motif = poser(clef, -0.6, 0.6, 0.94, -36, true) + poser(teinter(clef, { a: 'b' }), 0.6, 0.6, 0.94, 36);
 export const epee: Motif =
 	plein('M-1.200-5.500L0-10.500L1.200-5.500V4H-1.200Z', '%b') +
 	trait('M0-6.500V3', '%f', 0.5) +
