@@ -163,7 +163,7 @@
 				{#each jeunes as o (o.id)}
 					<p>
 						<span class="pc rub">{o.libelle}</span>
-						{o.dates.map((d) => `${Number(d.slice(8))} (${jourSem(d)})`).join(', ')}.
+						{o.dates.map((d) => `${Number(d.slice(8))}\u00a0(${jourSem(d)})`).join(', ')}.
 					</p>
 				{/each}
 			</div>

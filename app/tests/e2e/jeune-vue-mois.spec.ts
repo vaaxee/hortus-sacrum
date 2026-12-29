@@ -31,6 +31,8 @@ test('janvier et mars 2027 : les libellés nuancés du calendrier gardent leur l
 	expect(janvier[1]).toMatch(/^Abstinence 8 \(ven\.\), 15 \(ven\.\), 22 \(ven\.\), 29 \(ven\.\)\.$/i);
 	const mars = await texte(page, '2027-03');
 	expect(mars).toHaveLength(3);
+	// la date et son jour ne se séparent pas en fin de ligne
+	expect(await page.locator('.jeunes').textContent()).toContain('12\u00a0(ven.)');
 	expect(mars[1]).toMatch(/^Jeûne et abstinence jusqu’à midi 27 \(sam\.\)\.$/i);
 	expect(mars[2]).toMatch(/^Jeûne 1 \(lun\.\)/i);
 	expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
