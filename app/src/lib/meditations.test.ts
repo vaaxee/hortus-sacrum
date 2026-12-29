@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { choisir, clesDuJour, entreesDuJour, rangParcours, recueilDuMois, type Recueil } from './meditations.ts';
+import { choisir, clesDuJour, entreesDuJour, propresChaignon, rangParcours, recueilDuMois, type Recueil } from './meditations.ts';
 
 const r: Recueil = {
 	id: 'x',
@@ -107,5 +107,65 @@ describe('leçons du Bréviaire (engine/recueils/breviaire.py)', () => {
 		expect(thomas.corps.match(/^## .*$/gm)).toEqual(['## Leçon IV', '## Leçon V', '## Leçon VI']);
 		expect(thomas.corps).toContain('Léon XIII');
 		expect(entrees.find((e) => e.cle === 'O:Sancti/01-03')!.titre).toBe('Octave de saint Jean, Apôtre et Évangéliste');
+	});
+});
+
+describe('Chaignon : chaque méditation de l’année liturgique au jour de son titre imprimé (2026-2030)', () => {
+	type J = { date: string; tempora: string | null; est_fete_sanctorale: boolean; office: string };
+	const lire = <T>(p: string) => JSON.parse(readFileSync(new URL(`../../../data/${p}`, import.meta.url), 'utf-8')) as T;
+	const ch = lire<Omit<Recueil, 'entrees'> & { entrees: (Recueil['entrees'][number] & { numero: string })[] }>('recueils/chaignon.json');
+	const jours = [2025, 2026, 2027, 2028, 2029, 2030]
+		.flatMap((a) => lire<J[]>(`calendar/${a}-${a + 1}.json`))
+		.filter((j) => j.date >= '2026-01-01' && j.date <= '2030-12-31');
+	const de = (j: J) => (propresChaignon(ch, j.date, j) as (typeof ch.entrees)[number][]).map((e) => e.numero);
+	const jour = (d: string) => jours.find((j) => j.date === d)!;
+	/** Numéro imprimé du dimanche après la Pentecôte (1 = Trinité) → méditation. Chaignon n'en a pas pour les 4e et 6e. */
+	const DIMANCHES: Record<number, string> = Object.fromEntries(
+		'LXXIX LXXXIII XC - XCII - XCIV XCV XCVI XCVII XCVIII XCIX C CI CII CIII CIV CV CVI CVII CVIII CIX CX CXI'
+			.split(' ')
+			.map((n, i) => [i + 1, n])
+	);
+	it('chaque dimanche après la Pentecôte a la sienne, une seule fois dans l’année', () => {
+		for (let a = 2026; a <= 2030; a++) {
+			const vus = new Map<string, number>();
+			for (const j of jours.filter((x) => x.date.startsWith(`${a}`))) {
+				for (const n of de(j)) vus.set(n, (vus.get(n) ?? 0) + 1);
+				const m = /^Pent(\d\d)-0$/.exec(j.tempora ?? '');
+				if (!m) continue;
+				const n = DIMANCHES[Number(m[1])];
+				const attendu = de(j).filter((x) => Object.values(DIMANCHES).includes(x));
+				expect(attendu, j.date).toEqual(n === '-' ? [] : [n]);
+				if (n !== '-' && !j.est_fete_sanctorale) expect(de(j)[0], j.date).toBe(n);
+			}
+			for (const [n, x] of vus) expect(x, `${a} ${n}`).toBe(1);
+		}
+	});
+	it('fin du temps après la Pentecôte : le jugement universel au dernier dimanche ; dimanches repris de l’Épiphanie sans méditation', () => {
+		const derniers = { 2026: '11-22', 2027: '11-21', 2028: '11-26', 2029: '11-25', 2030: '11-24' };
+		for (const [a, d] of Object.entries(derniers)) {
+			if (!jour(`${a}-${d}`)) throw new Error(`${a}-${d}`);
+			expect(de(jour(`${a}-${d}`)), a).toEqual(['CXI']);
+		}
+		for (const d of ['2026-11-08', '2026-11-15', '2027-10-31', '2027-11-07', '2027-11-14', '2028-11-19']) expect(de(jour(d)), d).toEqual([]);
+	});
+	it('la Pentecôte n’a que la sienne ; Fête-Dieu, octave et Sacré-Cœur à leur jour', () => {
+		expect(de(jour('2027-05-16'))).toEqual(['LXIX']);
+		expect(['24', '27', '28', '29', '30', '31'].map((d) => de(jour(`2027-05-${d}`)).join())).toEqual(['', 'LXXX', 'LXXXI', 'LXXXII', 'LXXXIII', 'LXXXIV']);
+		expect(['01', '02', '03', '04', '05', '06'].map((d) => de(jour(`2027-06-${d}`)).join())).toEqual(['LXXXV', 'LXXXVI', 'LXXXVII', 'LXXXVIII', 'LXXXIX', 'XC']);
+	});
+	it('une date fixe ne cache pas l’office du temps ; une fête qui l’emporte passe devant', () => {
+		expect(de(jour('2026-07-19'))).toEqual(['XCV', 'CXIX']);
+		expect(de(jour('2027-02-10'))).toEqual(['XXXIV', 'LXXII']);
+		expect(de(jour('2027-08-15'))).toEqual(['CXXII', 'C']);
+	});
+	it('les entrées sans jour imprimé (L:) ne sortent jamais ; toute autre clé sort', () => {
+		const sorties = new Set(jours.flatMap(de));
+		for (const e of ch.entrees.filter((x) => !x.cle!.startsWith('S:'))) expect(sorties.has(e.numero), `${e.cle} ${e.numero}`).toBe(!e.cle!.startsWith('L:'));
+	});
+	it('les clés sont uniques parmi L: et S:, et les rangs (corrections de l’utilisateur) inchangés', () => {
+		const libres = ch.entrees.map((e) => e.cle!).filter((c) => /^[LS]:/.test(c));
+		expect(new Set(libres).size).toBe(libres.length);
+		expect(ch.entrees.length).toBe(227);
+		expect([96, 100, 215, 216, 226].map((i) => ch.entrees[i].numero)).toEqual(['I', 'V', 'CXXXIII', 'LVIII', 'XIX']);
 	});
 });

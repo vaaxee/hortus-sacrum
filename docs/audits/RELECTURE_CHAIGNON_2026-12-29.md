@@ -2,7 +2,7 @@
 
 Demande : relire les méditations de Chaignon hors du parcours ordinaire, et trancher les cas laissés incertains le
 22 novembre. Portée : `data/recueils/chaignon.json`, méditations I à CXXXIII de l'année liturgique (t. II, p. 254-546 ; t. III,
-p. 1-520), scans d'archive.org `lamditationoulef02chai` et `…03chai` (Paris, 1872). Rien n'est branché : les clés ne changent pas.
+p. 1-520), scans d'archive.org `lamditationoulef02chai` et `…03chai` (Paris, 1872). Les clés ont été corrigées ensuite (voir plus bas).
 
 ## Pourquoi recomposer plutôt que corriger
 
@@ -87,31 +87,32 @@ signalait la perte ; il est rétabli. Une recherche mécanique relève encore en
 des phrases, folios, têtes de la méditation suivante, débuts de ligne perdus (S:83 : « mais a ami de choix »). Ce sont les méditations
 lues les jours ordinaires. Trois entrées n'ont aucun texte : S:41 (Le retour de l'enfant prodigue), S:42 et S:91. Proposition : leur appliquer la même recomposition (t. I en entier et t. II, p. 1-253).
 
-## Clés fautives (proposition, rien n'est changé)
+## Clés de jour corrigées (29 déc., branche `claude/chaignon-cles`)
 
-Le jour de la Pentecôte, l'app propose vingt-deux entrées, car tous les dimanches après la Pentecôte portent `T:Pasc7-0`. `D:07-49` n'est aucun jour.
+Tous les dimanches après la Pentecôte portaient `T:Pasc7-0` : le jour de la Pentecôte, l'app proposait vingt-deux entrées, et ces
+dimanches n'en avaient aucune. Cinquante clés sont corrigées, chacune d'après le titre imprimé.
 
-| N° | Clé actuelle | Clé proposée |
-|---|---|---|
-| V, VI | L:3, L:4 | D:12-24, D:12-25 |
-| XI | L:9 | D:01-06 |
-| XIV, XV | L:11, L:12 | T:Epi1-0, T:Epi2-0 |
-| XVII, XVIII, XIX | L:128, L:14, L:129 | D:02-02 |
-| XXXII, XXXIII | T:Quadp3-0 | T:Quadp3-1, T:Quadp3-2 |
-| XXXVI | L:31 | T:Quad1-0 |
-| XLIV | L:39 | T:Quad5-4 |
-| LXII | D:03-19 | T:Pasc3-0 |
-| LXX, LXXI | T:Pasc7-0 | T:Pasc7-1, T:Pasc7-2 |
-| LXXX, LXXXI, LXXXII | L:73, L:74, L:75 | T:Pent01-4, T:Pent01-5, T:Pent01-6 |
-| LXXXIII à LXXXVI | L:76, L:121, L:77, L:78 | T:Pent02-0, T:Pent02-1, T:Pent02-2, T:Pent02-3 |
-| LXXXVII, LXXXVIII, LXXXIX | T:Pent01-4, T:Pent01-4, L:122 | T:Pent02-4, T:Pent02-5, T:Pent02-6 |
-| XC, XCII | T:Pasc7-0, L:123 | T:Pent03-0, T:Pent05-0 |
-| XCIV à CXI | T:Pasc7-0 (CIII : L:91) | T:Pent07-0 à T:Pent24-0, dans l'ordre |
-| CXV | L:124 | D:06-24 |
-| CXIX | D:07-49 | D:07-19 |
-| CXXVIII | L:115 | D:10-02 |
-| CXXIX | L:125 | D:10-04 |
-| CXXXI | L:126 | D:11-01 |
-| CXXXIII | L:118 | D:11-02 |
+| N° | Clé |
+|---|---|
+| V, VI, XI | D:12-24, D:12-25, D:01-06 |
+| XIV, XV, XVII | T:Epi1-0, T:Epi2-0, D:02-02 (« Même sujet ») |
+| XXXII, XXXIII, XXXVI, XLIV | T:Quadp3-1, T:Quadp3-2, T:Quad1-0 (« Même dimanche »), T:Quad5-4 |
+| LXII, LXX, LXXI | T:Pasc3-0, T:Pasc7-1, T:Pasc7-2 |
+| LXXX à LXXXII (Fête-Dieu, vendredi, samedi) | T:Pent01-4 à T:Pent01-6 |
+| LXXXIII à LXXXVII, LXXXIX (octave) | T:Pent02-0 à T:Pent02-4, T:Pent02-6 |
+| LXXXVIII (Sacré-Cœur) | F:sacre-coeur |
+| XC, XCII, XCIV à CXI | T:Pent03-0, T:Pent05-0, T:Pent07-0 à T:Pent24-0 |
+| CXV, CXIX, CXXVIII, CXXIX, CXXXI, CXXXIII | D:06-24, D:07-19, D:10-02 (« Même sujet »), D:10-04, D:11-01, D:11-02 (« suite ») |
+| LXVII (préparation à la Pentecôte, aucun jour imprimé) | L:130, ne sort plus le jour même de la Pentecôte |
 
-Avant de les changer : les réglages de l'utilisateur tiennent-ils au rang ou à la clé, et veut-on afficher une entrée qui n'est qu'un renvoi ?
+- **Sans jour imprimé**, donc laissées en `L:` : VII, VIII, XII, XIII, XVIII, XIX, XLI à XLIII, LIV à LIX, LXVIII, LXXVII, CXII.
+- **Pas de méditation dans le livre** pour les 4e et 6e dimanches après la Pentecôte (XCI et XCIII sont de simples renvois, sans entrée).
+- **Fin du temps après la Pentecôte** : le dernier dimanche est toujours `Pent24-0` au calendrier de 1954 et reçoit CXI, le jugement
+  universel. Les dimanches repris de l'Épiphanie (`Epi4-0` à `Epi6-0`) n'ont pas de méditation chez Chaignon ; Hamon y pourvoit.
+- **Date fixe et temporal le même jour** : une date fixe cachait l'autre méditation (sainte Scholastique, le mercredi des Cendres 2027).
+  `propresChaignon` (`meditations.ts`) propose les deux, celle de l'office du jour d'abord. Hamon et les recueils de l'utilisateur
+  gardent leur règle.
+- **Réglages de l'utilisateur** : une correction tient au recueil et au rang (`surcharge:chaignon:<rang>`), jamais à la clé ; un lien vers le
+  recueil aussi (`?r=chaignon&n=<rang>`). Aucun rang ne bouge : rien n'est à reprendre. Un recueil personnel garde sa propre clé.
+- Les œuvres propres à ces entrées (`illustrations.json`) suivent les nouvelles clés.
+- Essai : `meditations.test.ts`, sur les années 2026 à 2030.
