@@ -28,6 +28,9 @@ function niemeDuMois(an: number, mois: number, rang: number, jourSemaine: number
 	return plus(d, decal + 7 * (rang - 1));
 }
 
+/** Mois sans compteur après une série mensuelle : entier positif, borné (données anciennes ou saisies : jamais de boucle sans fin). */
+const moisEnsuite = (n: unknown): number => Math.min(Math.max(Math.floor(Number(n) || 0), 0), 1200);
+
 /** Toutes les occurrences d'une règle entre deux dates incluses (AAAA-MM-JJ). */
 export function occurrences(regle: Regle | undefined, de: string, a: string): Occurrence[] {
 	const out: Occurrence[] = [];
@@ -77,6 +80,11 @@ export function occurrences(regle: Regle | undefined, de: string, a: string): Oc
 				for (let i = 0; i < total; i++) {
 					const m = new Date(deb.getFullYear(), deb.getMonth() + i, 1, 12);
 					ajouter(plus(niemeDuMois(m.getFullYear(), m.getMonth() + 1, regle.rang, regle.jourSemaine), decalage), i + 1, total);
+				}
+				// puis « ensuite » mois sans compteur (premiers vendredis et samedis du plan, après les neuf et les cinq)
+				for (let i = total; i < total + moisEnsuite(regle.ensuite); i++) {
+					const m = new Date(deb.getFullYear(), deb.getMonth() + i, 1, 12);
+					ajouter(plus(niemeDuMois(m.getFullYear(), m.getMonth() + 1, regle.rang, regle.jourSemaine), decalage), 0, 0);
 				}
 			} else {
 				for (
@@ -141,16 +149,20 @@ export function etat(p: Pratique, aujourdhui: string, faits: Set<string>): Etat 
 	if (!comptee) {
 		return { serie: [], prochaine, faites: 0, manquees: [], phase: prochaine ? 'permanente' : 'terminee' };
 	}
-	// séries : chaque suite d'occurrences qui recommence au rang 1
+	// séries : chaque suite d'occurrences comptées qui recommence au rang 1 (les mois sans compteur qui suivent n'en sont pas)
 	const series: Occurrence[][] = [];
 	for (const o of toutes) {
+		if (!o.total) continue;
 		if (o.rang === 1 || !series.length) series.push([]);
 		series[series.length - 1].push(o);
 	}
 	const complete = (s: Occurrence[]) => s[0].rang === 1;
 	const enCours = series.find((s) => complete(s) && s[0].date <= aujourdhui && s[s.length - 1].date >= aujourdhui);
 	const aVenir = series.find((s) => complete(s) && s[0].date > aujourdhui);
-	const serie = enCours ?? aVenir ?? [];
+	// série passée, mais la pratique continue sans compteur : elle reste, avec le compte de sa série, sans jour manqué
+	const suite =
+		!enCours && !aVenir && prochaine ? [...series].reverse().find((s) => complete(s) && s[s.length - 1].date < aujourdhui) : undefined;
+	const serie = enCours ?? aVenir ?? suite ?? [];
 	const faites = serie.filter((o) => faits.has(o.date)).length;
 	// on ne compte un jour comme manqué qu'après le premier jour coché de la série :
 	// une série commencée avant l'installation, ou jamais suivie, n'est pas « interrompue »
@@ -158,7 +170,7 @@ export function etat(p: Pratique, aujourdhui: string, faits: Set<string>): Etat 
 	const manquees = enCours && premierFait ? enCours.filter((o) => o.date > premierFait && o.date < aujourdhui && !faits.has(o.date)) : [];
 	// ouverte depuis un jour passé, sans aucune coche : pas « en cours » (le premier jour lui-même compte encore)
 	const jamaisCommencee = enCours && faites === 0 && enCours[0].date < aujourdhui;
-	const phase = enCours ? (jamaisCommencee ? 'non_commencee' : 'en_cours') : aVenir ? 'a_venir' : 'terminee';
+	const phase = enCours ? (jamaisCommencee ? 'non_commencee' : 'en_cours') : aVenir ? 'a_venir' : prochaine ? 'permanente' : 'terminee';
 	return { serie, prochaine, faites, manquees, phase };
 }
 
@@ -191,9 +203,14 @@ export function regleEnClair(r: Regle): string {
 				r.decalage === -1
 					? `la veille du ${RANGS[r.rang]} ${JOURS[r.jourSemaine]} du mois`
 					: `le ${RANGS[r.rang]} ${JOURS[r.jourSemaine]} de chaque mois`;
-			return r.nombre && r.debut
-				? `${base}, ${r.nombre} mois de suite à partir de ${MOIS[versDate(r.debut).getMonth() + 1]} ${versDate(r.debut).getFullYear()}`
-				: base;
+			if (!(r.nombre && r.debut)) return base;
+			const deb = versDate(r.debut);
+			const moisAn = (d: Date) => `${MOIS[d.getMonth() + 1]} ${d.getFullYear()}`;
+			const ensuite = moisEnsuite(r.ensuite);
+			const dernier = new Date(deb.getFullYear(), deb.getMonth() + r.nombre + ensuite - 1, 1, 12);
+			return (
+				`${base}, ${r.nombre} mois de suite à partir de ${moisAn(deb)}` + (ensuite ? `, puis chaque mois jusqu’en ${moisAn(dernier)}` : '')
+			);
 		}
 		case 'mois_entier':
 			return `chaque jour du mois de ${MOIS[r.mois]}`;

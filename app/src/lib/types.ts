@@ -63,7 +63,8 @@ export type Regle =
 	| { genre: 'consecutifs'; nombre: number; jourSemaine: number | null; debut: string }
 	| { genre: 'fixe'; mois: number; jour: number }
 	/** Le rang-ième jour de semaine de chaque mois (ex. premier vendredi). nombre et debut : série comptée (9 premiers vendredis). decalage : en jours (−1 = la veille). */
-	| { genre: 'mensuel'; rang: number; jourSemaine: number; nombre?: number; debut?: string; decalage?: number }
+	/** `ensuite` : mois qui suivent la série comptée (`nombre`, `debut`), sans compteur ; absent ou nul, la série seule. */
+	| { genre: 'mensuel'; rang: number; jourSemaine: number; nombre?: number; debut?: string; ensuite?: number; decalage?: number }
 	| { genre: 'mois_entier'; mois: number }
 	| { genre: 'hebdomadaire'; jourSemaine: number }
 	/** Roue symbolique : un élément par jour (ou semaine, ou mois) à partir du premier dimanche de l'Avent. */

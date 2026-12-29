@@ -230,3 +230,112 @@ test('latine : ni tapis, ni linteau, ni Caudex', async ({ page }) => {
 	expect(await page.locator('.tete-page').evaluate((e) => getComputedStyle(e, '::before').content)).toBe('none');
 	expect(demandes.filter((u) => /caudex|tapis-|palmette-|bandeau-(clair|fonce)/.test(u))).toEqual([]);
 });
+
+// ---- les trois défauts du 28 déc. 2026 : titre coupé dans un mot, italique d'une autre main, décor au ras du bord ----
+
+/** Vrai si une ligne du titre finit au milieu d'un mot (lettre contre lettre de part et d'autre du retour). */
+const coupeDansUnMot = (page: Page, sel: string) =>
+	page
+		.locator(sel)
+		.first()
+		.evaluate((el) => {
+			const n = [...el.childNodes].find((x) => x.nodeType === 3 && x.textContent!.trim()) as Text | undefined;
+			if (!n) return false;
+			const t = n.textContent!;
+			const r = document.createRange();
+			const haut = (i: number) => {
+				r.setStart(n, i);
+				r.setEnd(n, i + 1);
+				return Math.round(r.getBoundingClientRect().top);
+			};
+			for (let i = 1; i < t.length; i++) if (/\p{L}/u.test(t[i - 1]) && /\p{L}/u.test(t[i]) && haut(i) !== haut(i - 1)) return true;
+			return false;
+		});
+
+/** Distance du décor du linteau (ses palmettes, `::after`, posées sur l'axe) aux deux bords de l'écran. */
+const margesDuDecor = (page: Page) =>
+	page
+		.locator('.tete-page, .portique')
+		.first()
+		.evaluate((e) => {
+			const r = e.getBoundingClientRect();
+			const a = getComputedStyle(e, '::after');
+			const gauche = r.left + parseFloat(a.left) + (parseFloat(a.width) * parseFloat(a.translate)) / 100;
+			return { gauche, droite: innerWidth - gauche - parseFloat(a.width) };
+		});
+
+for (const theme of ['jour', 'nuit'])
+	for (const largeur of [320, 390])
+		test(`grecque, ${theme}, ${largeur} px : le linteau est sur l’axe, à 8 px au moins des bords, et le titre ne se coupe pas dans un mot`, async ({
+			page
+		}) => {
+			test.setTimeout(240_000);
+			await page.setViewportSize({ width: largeur, height: 760 });
+			await ouvrir(page, 'grecque', theme);
+			// trois semaines aux titres longs, et les pages à linteau
+			const chemins = [
+				'/calendrier/semaine?d=2026-12-28',
+				'/calendrier/semaine?d=2026-11-30',
+				'/calendrier/semaine?d=2027-09-27',
+				'/devotions',
+				'/fetes',
+				'/examen',
+				'/roue',
+				'/lecture',
+				'/prieres',
+				'/calendrier/annee'
+			];
+			for (const chemin of chemins) {
+				await page.goto(chemin);
+				const tete = page.locator('.tete-page, .portique').first();
+				await expect(tete).toBeVisible({ timeout: 60_000 });
+				await page.evaluate(() => document.fonts.ready);
+				const m = await margesDuDecor(page);
+				expect(m.gauche, `${chemin} : décor à gauche`).toBeGreaterThanOrEqual(8);
+				expect(m.droite, `${chemin} : décor à droite`).toBeGreaterThanOrEqual(8);
+				expect(Math.abs(m.gauche - m.droite), `${chemin} : axe du linteau`).toBeLessThanOrEqual(1);
+				expect(await coupeDansUnMot(page, '.tete-page h1, .portique h1'), `${chemin} : titre coupé`).toBe(false);
+				expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+			}
+			// la semaine : les deux flèches restent dans l'en-tête, atteignables, et le titre a toute la largeur
+			await page.goto('/calendrier/semaine?d=2026-12-28');
+			await expect(page.locator('.tete-page h1')).toBeVisible({ timeout: 60_000 });
+			const tete = (await page.locator('.tete-page').boundingBox())!;
+			// le temps liturgique tient entre les deux flèches, sur leur ligne
+			const temps = (await page.locator('.tete-page .petit').boundingBox())!;
+			const avant = (await page.getByRole('link', { name: 'Semaine précédente' }).boundingBox())!;
+			const apres = (await page.getByRole('link', { name: 'Semaine suivante' }).boundingBox())!;
+			expect(temps.x).toBeGreaterThanOrEqual(Math.floor(avant.x + avant.width));
+			expect(Math.floor(temps.x + temps.width)).toBeLessThanOrEqual(Math.ceil(apres.x));
+			expect(Math.abs(temps.y + temps.height / 2 - (avant.y + avant.height / 2))).toBeLessThan(temps.height);
+			for (const nom of ['Semaine précédente', 'Semaine suivante']) {
+				const f = (await page.getByRole('link', { name: nom }).boundingBox())!;
+				expect(Math.round(f.width)).toBeGreaterThanOrEqual(44);
+				expect(Math.round(f.height)).toBeGreaterThanOrEqual(44);
+				expect(f.x).toBeGreaterThanOrEqual(tete.x);
+				expect(Math.round(f.x + f.width)).toBeLessThanOrEqual(Math.round(tete.x + tete.width));
+			}
+		});
+
+test('grecque : l’italique des titres est celle du texte (EB Garamond), plus celle de Cormorant', async ({ page }) => {
+	await ouvrir(page, 'grecque');
+	const demandes: string[] = [];
+	page.on('request', (r) => demandes.push(r.url()));
+	for (const chemin of ['/roue', '/lecture/office', '/calendrier?m=2026-12', '/calendrier/annee']) {
+		await page.goto(chemin);
+		await expect(page.locator('h1').first()).toBeVisible({ timeout: 60_000 });
+		// la roue du jour porte un titre penché (« La charité ») : on l'attend avant de quitter la page
+		if (chemin === '/roue') {
+			await expect(page.locator('.element').first()).toBeVisible({ timeout: 60_000 });
+			expect(
+				await page
+					.locator('.element')
+					.first()
+					.evaluate((e) => getComputedStyle(e).fontFamily)
+			).toMatch(/^["']?EB Garamond/);
+		}
+		await page.evaluate(() => document.fonts.ready);
+	}
+	expect(demandes.some((u) => u.includes('/polices/ebgaramond-400-italic.woff2'))).toBe(true);
+	expect(demandes.filter((u) => /cormorantgaramond-\d+-italic/.test(u))).toEqual([]);
+});

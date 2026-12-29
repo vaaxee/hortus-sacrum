@@ -70,6 +70,10 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   est au choix (« Couleur des cases », clé locale `annee-couleur`). En page large, chaque dévotion a sa ligne nommée au lieu d'un
   couloir coloré ; sous 900 px (au lieu de 700), les semaines, et les dévotions du mois se déplient. Un arrêt de tabulation par mois,
   flèches pour les jours. Aucune donnée ni règle liturgique touchée.
+- **Jeûne et abstinence, vue Mois** (branche `claude/jeune-vue-mois`) : la ligne du bas se calcule sur `jeune_abstinence` du calendrier
+  (`observances`, `lib/calendrier.ts`), une ligne par libellé, repris mot pour mot : jeûne et abstinence, jeûne, abstinence, et les
+  libellés nuancés (« jusqu'à midi », « sauf là où… ») à part. Plus de « Abstinence tous les vendredis » écrit en dur : rien le
+  vendredi 25 décembre 2026, et une abstinence hors vendredi serait dite. Aucune donnée touchée.
 - **Lecture au téléphone** (25 déc., branche `claude/lecture-telephone`) : sous 700 px, le texte suivi est au fer à gauche
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.
@@ -110,7 +114,9 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - Rappels push : Supabase `jlbcpkmysmdehjocqzmb`, `supabase/functions/*`, sans compte (identifiant d'appareil).
 - **Rappels fiables** (26 déc., branche `claude/rappels-fiables`, SPEC § 7) : `suivreRappels` (`rappels.ts`), appelé par
   `+layout.svelte`, vérifie, réabonne et prépare 30 jours ; état dans `meta` « rappels-etat » (ni synchronisé ni exporté) ; avis et
-  proposition dans `AvisRappels.svelte`, sur Aujourd'hui seulement ; `pushsubscriptionchange` dans `rappels-sw.ts` ; textes dans
+  proposition dans `AvisRappels.svelte`, sur Aujourd'hui seulement (elle paraît **puis** s'écrit dans `meta` « rappels-propose » :
+  `rappels.spec.ts` attend cette écriture avant de recharger, depuis le 28 déc. ; l'écrire avant d'afficher reste à faire) ;
+  `pushsubscriptionchange` dans `rappels-sw.ts` ; textes dans
   `rappels-textes.ts` ; compte du soir partagé avec Aujourd'hui (`programme/compte.ts`). Côté serveur, **à déployer dans cet ordre** :
   1. migration `20261226180000_rappels_fiables.sql` ; 2. fonction `rappels-appareil` ; 3. fonction `envoyer-rappels` (deux fichiers :
   `index.ts` et `regles.ts`) ; toutes deux sans vérification JWT, comme avant. Avant ce déploiement, l'app neuve marche avec les
@@ -180,6 +186,15 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
   compte ne fait pas reculer une révision livrée ; ce qui a été saisi avant la connexion est ajouté au compte, et la version perdante va
   dans l'historique. Autre compte sur le même appareil : rien n'est mêlé sans un choix.
 - Tests : `sync.test.ts` (faux serveur), `sync-reglages.test.ts`, `compte.test.ts`, `e2e/compte.spec.ts` (Supabase intercepté).
+
+## Clair ou sombre selon l'heure (28 déc., branche `claude/theme-selon-heure`)
+
+Décision de l'utilisateur : bascule **allumée d'office**, sombre à 17 h, clair à 7 h, heures réglables, option que l'on peut
+éteindre (Profil › Apparence). Un thème choisi à la main vaut jusqu'à la bascule suivante ; `hs-theme` n'est jamais réécrit
+par la bascule (le choix d'avant la mise à jour revient en décochant la case). La page restée ouverte bascule, et au retour
+au premier plan. Quatre clés synchronisées (`hs-theme-heure`, `-soir`, `-matin`, `-choisi`). **Les tests Playwright éteignent
+la bascule** (`storageState` de `playwright.config.ts`), sauf `theme-heure.spec.ts` et `compte.spec.ts`. Détail :
+`docs/conception/THEME_SELON_HEURE_2026-12-28.md`.
 
 ## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)
 
@@ -332,6 +347,38 @@ fin du chapelet, celles de la sainte Vierge à la fin de la petite couronne ; un
 - Durées : chapelet 24 min (20, et 4 de litanies en moyenne), petite couronne 16 min. Le quart d'heure de plus par jour est accepté
   (décision du 26 déc.). Pas d'images entre les dizaines ici : les pages aérées, autre branche, s'en chargent.
 
+## Chapelet de saint Michel chaque matin, chapelet des Morts retiré (28 déc., branche `claude/chapelet-saint-michel`)
+
+Demandes de l'utilisateur : retirer le chapelet pour les morts ; ajouter le chapelet de saint Michel. Ses trois décisions :
+le texte de la couronne est remplacé par Beringer 1925 ; du lundi, le chapelet des Morts seul est retiré ; la couronne se dit
+chaque jour, le matin.
+
+- **Texte** : la pièce du livret `jardin:chapelet-de-saint-michel-archange` garde son identifiant et reçoit, à la place du
+  français donné sous « Raccolta, 1910 » (édition anglaise : ce français ne venait d'aucune édition ancienne identifiée),
+  celui de Beringer 1925, t. I, n° 913, p. 478-479, relu sur l'image (`engine/livret/couronne_angelique.py`, rejouable,
+  comme `thesaurisons_livret.py`). `revision` 1 : `reviserLivret` remplace le texte, sa source et son usage sur les
+  appareils, sauf s'il a été modifié. La prière de Léon XIII qui suit le chapelet dans le livret reste. La notice
+  « Promesses » du livret, sans source, en sort : `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint
+  Michel*, Saint-Hyacinthe, 1893, p. 40-41) la remplace, en notice repliée, sous le titre « Origine et promesses de la
+  couronne (révélation privée) ». Nouveau bloc du livret : `sous-titre` (« ### », `livret.ts`).
+- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, le **matin**, ordre 25 (après la prière du
+  matin et le cordon de saint Joseph : la première promesse regarde la communion). Retirée de `prog:devotion-mardi` ; la
+  neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
+  Morts seul est retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis*, sous son titre, et la
+  prière de sainte Gertrude restent. **La répartition des autres couronnes (petite couronne, Triple Couronne, chapelet)
+  n'est pas décidée : rien n'y est changé.**
+- **Indulgences** : celles de Pie IX (8 août 1851) sont absentes de l'Enchiridion de 1952 : `sans_compte`, comme avant. Le
+  n° 445 (quelques prières à saint Michel neuf jours de suite, en tout temps : 5 ans par jour, plénière à la fin) n'est pas
+  propre à cette couronne : signalé ici, non compté.
+- **Grain à grain** : le même composant (`ChapeletGrains.svelte`) reçoit une `Forme` (`chapelet.ts` : `ROSAIRE`, `ANGELIQUE` =
+  neuf fois un gros grain et trois petits, puis quatre gros grains) ; chaque forme garde son propre compte.
+- **Texte coupé par `coupures`** (et non par des extraits) : si l'utilisateur a retouché la pièce et que les ancres manquent, la
+  page montre son texte en entier, sans grain à grain, au lieu de rester vide.
+- « Vos réponses » : la ligne peut être gardée avec l'essentiel (`CHOISIES`).
+- **Formule commune** : le verset « O Dieu, venez à mon aide. Hâtez-vous, Seigneur, de me secourir. » (*Deus, in adiutorium*),
+  qui ouvre aussi les couronnes des Sept-Douleurs, entre dans `programme.json › formules` : il ne compte pas comme doublon.
+- Durée de la journée de semaine : environ 2 h 23 (borne de `bilan.test.ts` portée à 2 h 30).
+
 ## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
 
 Demande de l'utilisateur : prendre en français l'oraison de la messe du saint et la fondre dans la prière de sainte
@@ -384,6 +431,20 @@ Décisions de l'utilisateur : salut des plaies de sainte Gertrude cinq fois par 
 chaque jour, sans terme ; neuvaines à saint Joseph du 10 au 18 mars une année sur deux (Montréal les années impaires, donc
 2027) ; sept samedis de la Merci jusqu'au samedi qui précède la fête ; prière de trente jours tout le mois de mai ; titre du
 mardi « les saints Anges et la sainte Face ». Mécanismes : REFONTE § 2.4, « Pratiques ajustées ».
+
+## Premiers vendredis et samedis après la série comptée (28 déc., branche `claude/premiers-vendredis-samedis`)
+
+Défaut corrigé : le plan accepté inscrit un premier vendredi et un premier samedi chaque mois, comptés pendant la série
+(« 3/9 », « 2/5 ») puis sans compteur ; l'app ne gardait que les neuf et les cinq mois comptés (sept. à nov. 2027 perdus pour
+le vendredi, mai à nov. 2027 pour le samedi). La règle `mensuel` porte un champ de plus, `ensuite` : nombre de mois qui
+suivent la série, sans compteur (`types.ts`, `occurrences()`). `pratiquesDuPlan` le tire des libellés sans compteur du
+calendrier ; même pratique, mêmes identifiants, mêmes coches. `journee()` n'est pas modifié. `etat()` ne forme les séries
+que sur les jours comptés : les mois suivants ne sont jamais des jours manqués, et la pratique passe en phase `permanente`
+une fois la série passée. Installations existantes : clé de livraison unique `plan-dates-2026-12-28` (`seed.ts`) ;
+`regleAJour` ne livre à une série mensuelle que ce champ, et rien à une série recommencée, modifiée, arrêtée ou supprimée.
+Choix par défaut, à confirmer par l'utilisateur : titre de la pratique gardé sans compteur après la série ; affichée chaque
+mois même sans coche ; rien de décidé sur « que faire après les neuf et les cinq » (le plan de l'année suivante recommence à
+1/9 et 1/5). Conception : `docs/conception/PREMIERS_VENDREDIS_SAMEDIS_2026-12-28.md`.
 
 ## « Pourquoi aujourd'hui ? » (25 déc., branche `claude/pourquoi-aujourdhui`)
 
@@ -458,6 +519,10 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     jour, plein écran au toucher.
     **Arche à la couleur du jour, remplie par l'œuvre, cartes de communion dessous : fait (24 déc., branche `claude/arche-du-jour`)** :
     `docs/conception/ARCHE_DU_JOUR_2026-12-24.md`. Animations : à venir, dans un second temps.
+    **Le rang se voit : fait (28 déc., branche `claude/solennite-fioritures`)** : une seule mesure, `solennite(jour)`
+    (`calendrier.ts`, propriété calendaire lue dans le rang, la couleur et le temporal), et des ornements gradués dans les deux
+    directions ; Triduum à l'arche nue, blanc ordinaire sans second filet : `docs/conception/SOLENNITE_2026-12-28.md`. L'habit propre
+    des dix-huit grandes fêtes attend l'accord de l'utilisateur sur les maquettes (branche `claude/habits-de-fete`, non fusionnée).
     **Ouverture du jour : faite (25 déc., branche `claude/anim-ouverture`)** : à la première ouverture du jour (`jour-leve` dans
     `localStorage`), l'écran d'accueil se lève en 1,6 s (trait à la couleur liturgique, lumière dans l'arche, puis la fête et
     l'introït) ; un toucher l'achève, « Entrer au jardin » répond dès le début, et les jours de noir n'ont pas de lumière. L'accueil
@@ -465,6 +530,8 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     **Un dessin propre au grec : fait (25 déc., branche `claude/dessin-grec`)** : parti C, « le manuscrit ». Tapis de fleurs à la couleur
     du jour, portique en Π en tête des pages, case en losange, Caudex pour les titres. Tout est dans `grecque.css` ; la direction latine ne
     change pas : `docs/conception/DESSIN_GREC_2026-12-25.md`.
+    **Trois défauts du grec corrigés (28 déc., branche `claude/bugs-grec`)** : titre du portique qui ne se coupe plus dans un mot
+    (flèches de la semaine sous le titre), italique des titres dans la police du texte, décor du portique à 8 px du bord.
     **Reprise du grec : faite (28 déc., branche `claude/grec-reprise`)** : relevé de toutes les pages (centrages, débordements, signes de
     repli), puis Caudex réservée aux capitales, linteau court au-dessus du titre à la place du portique qui encadrait l'image, tapis et
     bandes en miroir, pendants grecs des motifs latins restés là. Même document, « Reprise ».

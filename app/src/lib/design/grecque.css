@@ -180,6 +180,24 @@
 :root[data-da='grecque'] .pyle h1.fete {
 	color: var(--hs-rubrique);
 }
+/* ---- la solennité du jour (calendrier.ts, `data-solennite`) : le rang se voit aussi en grec ----
+   Fêtes de 2e et de 1re classe : le nom en rouge (h1.fete). 1re classe : la ligne de base est doublée.
+   Triduum sacré : le tapis de fleurs et les palmettes sont ôtés ; il reste le bandeau nu, à la couleur du jour. */
+:root[data-da='grecque'] .pyle[data-solennite='premiere'] .niche::before {
+	border-bottom: 4.5px double var(--hs-rubrique);
+}
+/* `border-image-source`, et non le raccourci `border-image: none` : la minification du build le vide et la règle tombe */
+:root[data-da='grecque'] .pyle[data-solennite='nue'] .niche,
+:root[data-da='grecque'] .pyle[data-solennite='nue']:not(:has(.illustration))::before {
+	border-image-source: none;
+}
+:root[data-da='grecque'] .pyle[data-solennite='nue'] .niche::before {
+	background: none;
+}
+:root[data-da='grecque'] .pyle[data-solennite='nue'] .niche::after,
+:root[data-da='grecque'] .pyle[data-solennite='nue']:not(:has(.illustration))::after {
+	content: none;
+}
 /* la couleur du jour, redite en un losange devant son nom */
 :root[data-da='grecque'] .pyle[data-couleur] .rang::before {
 	content: '';
@@ -256,7 +274,9 @@
 	display: none;
 }
 :root[data-da='grecque'] .hs :is(.tete-page, .portique) h1 {
-	font-size: clamp(1.375rem, 6.6vw, var(--hs-t3));
+	font-size: clamp(min(1.375rem, 22px), 6.6vw, var(--hs-t3));
+	/* un mot ne se coupe que s'il ne tient pas seul sur la ligne */
+	overflow-wrap: break-word;
 }
 
 /* ---- les autres œuvres : une miniature à double trait, sans cintre ---- */

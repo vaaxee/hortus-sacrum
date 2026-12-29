@@ -2,7 +2,7 @@
 	import { direction } from '#lib/apparence.ts';
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, RANG, teinte, type Jour } from '#lib/calendrier.ts';
+	import { classe, MOIS_DEVOTION, moisDu, NOMS_MOIS, observances, RANG, teinte, type Jour } from '#lib/calendrier.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -38,19 +38,19 @@
 
 	const fetes = vivant(() => db.fetes.toArray(), [] as FetePerso[]);
 	const mesFetes = $derived($fetes.filter((f) => !f.supprimeLe && f.mois === mois).sort((a, b) => a.jour - b.jour));
-	const GRANDS = ['1re cl.', '2e cl.', 'dim. 1re cl.', 'dim. 2e cl.', 'dim.', 'vigile 1re cl.'];
-	const principaux = $derived(jours.filter((j) => GRANDS.includes(j.rang)));
+	/** Les dimanches, les fêtes de 1re et de 2e classe, les vigiles de 1re classe. */
+	const principaux = $derived(jours.filter((j) => j.rang.startsWith('dim.') || classe(j.rang) > 0 || j.rang === 'vigile 1re cl.'));
 	/** En exergue : l'Introït de la première fête de 1re classe du mois. */
-	const exergue = $derived(jours.find((j) => j.rang === '1re cl.' && j.introit) ?? jours.find((j) => j.introit));
+	const exergue = $derived(jours.find((j) => classe(j.rang) === 1 && j.introit) ?? jours.find((j) => j.introit));
 	const antienne = (l: string[] | null | undefined) => l?.find((x) => x.startsWith('v. '))?.slice(3) ?? '';
 	const reference = (l: string[] | null | undefined) =>
 		l
 			?.find((x) => x.startsWith('!'))
 			?.slice(1)
 			.replace(/\.$/, '') ?? '';
-	const jeunes = $derived(jours.filter((j) => j.jeune_abstinence && j.jeune_abstinence.code !== 'A'));
+	const jeunes = $derived(observances(jours));
 	const ABR = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
-	const jourSem = (j: Jour) => ABR[new Date(j.date + 'T12:00:00').getDay()];
+	const jourSem = (date: string) => ABR[new Date(date + 'T12:00:00').getDay()];
 	const ROMAIN = (n: number) => {
 		const t: [number, string][] = [
 			[1000, 'M'],
@@ -102,7 +102,7 @@
 			<Ornement nom="laurier" />
 		</header>
 
-		<Arche solennel>
+		<Arche solennite="premiere">
 			{#snippet tympan()}<Illustration {oeuvre} attendre={false} />{/snippet}
 			{#if !oeuvre}<span class="lis"><Ornement nom="lis" taille={30} /></span>{/if}
 			<h2 class="devotion">{MOIS_DEVOTION[mois].nom}</h2>
@@ -131,7 +131,7 @@
 					{#each principaux as j, i (i)}
 						<tr class:fete={j.est_fete_sanctorale || j.rang.startsWith('dim')}>
 							<td class="p"><span class="pastille" style="--pastille: {teinte(j)}" title={j.couleur}></span></td>
-							<td class="d pc chiffres-alignes">{Number(j.date.slice(8))} <span>{jourSem(j)}</span></td>
+							<td class="d pc chiffres-alignes">{Number(j.date.slice(8))} <span>{jourSem(j.date)}</span></td>
 							<td class="o">
 								<a href="/?date={j.date}">{j.office}</a>
 								<span class="r pc">{RANG[j.rang] ?? j.rang}</span>
@@ -159,11 +159,14 @@
 		{/if}
 
 		{#if jeunes.length}
-			<p class="jeunes">
-				<span class="pc rub">Jeûne</span>
-				{jeunes.map((j) => `${Number(j.date.slice(8))} (${jourSem(j)})`).join(', ')}.
-				<span class="note">Abstinence tous les vendredis.</span>
-			</p>
+			<div class="jeunes">
+				{#each jeunes as o (o.id)}
+					<p>
+						<span class="pc rub">{o.libelle}</span>
+						{o.dates.map((d) => `${Number(d.slice(8))}\u00a0(${jourSem(d)})`).join(', ')}.
+					</p>
+				{/each}
+			</div>
 		{/if}
 
 		<div class="pied">
@@ -364,9 +367,11 @@
 		text-align: center;
 		text-wrap: balance;
 	}
-	.note {
-		color: var(--hs-encre-douce);
-		font-style: italic;
+	.jeunes p {
+		margin: 0;
+	}
+	.jeunes p + p {
+		margin-top: var(--hs-e2);
 	}
 	.pied {
 		margin-top: var(--hs-e7);

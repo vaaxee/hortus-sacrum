@@ -4,7 +4,7 @@
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
-	import { introitVersCorps, iso, RANG, teinte } from '#lib/calendrier.ts';
+	import { introitVersCorps, iso, RANG, solennite, teinte } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
 	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
@@ -85,7 +85,9 @@
 
 	const d = $derived(new Date(date + 'T12:00:00'));
 	const dateLongue = $derived(d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
-	const solennel = $derived(jour?.rang === '1re cl.' || jour?.rang === 'dim. 1re cl.');
+	/** Ce que le jour porte d'ornement : la mesure unique de calendrier.ts. */
+	const degre = $derived(jour ? solennite(jour) : 'ordinaire');
+	const fete = $derived(degre === 'premiere' || degre === 'deuxieme');
 	const CARTES: [GenreDeCarte, string][] = [
 		['communion', 'Communion'],
 		['spirituelle', 'Communion spirituelle']
@@ -496,9 +498,9 @@
 				{#if ligneDeContexte}<span class="contexte" title={sourcesDuContexte}>{ligneDeContexte}</span>{/if}
 			</p>
 
-			<Arche {solennel} couleur={jour.couleur}>
+			<Arche solennite={degre} couleur={jour.couleur}>
 				{#snippet tympan()}<Illustration {oeuvre} taille="min(100vw, 26rem)" attendre={false} grande pleine />{/snippet}
-				<h1 class:fete={solennel}>{jour.office}</h1>
+				<h1 class:fete>{jour.office}</h1>
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{RANG[jour.rang] ?? jour.rang} · {jour.couleur}</p>
 				{#if jour.commemoraisons.length}
 					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join(' ; ')}</p>

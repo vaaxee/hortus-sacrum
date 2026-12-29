@@ -19,8 +19,9 @@ le rang. L'arche du mois (Calendrier) garde le rubis ou l'outremer.
 | blanc, jour | `#fffdf8` | 14,8 (grecque 16,7) | 7,2 (7,3) | 8,9 (13,0) |
 | blanc, nuit | `#e3d8c3` | 10,7 (12,0) | 5,2 (5,2) | 6,4 (9,4) |
 
-Contrastes calculés selon WCAG ; tout texte dépasse 4,5. Le blanc est un ivoire à double filet d'or et pièces d'angle, avec le nom des
-fêtes en rubis (latine) ou en outremer (grecque) ; la nuit, il est baissé pour ne pas éblouir.
+Contrastes calculés selon WCAG ; tout texte dépasse 4,5. Le blanc est un ivoire, avec le nom des fêtes en rubis (latine) ou en outremer (grecque) ; la nuit, il est baissé pour ne pas
+éblouir. Depuis le 28 décembre 2026, le second filet d'or et les pièces d'angle ne viennent plus du blanc mais du rang
+(`SOLENNITE_2026-12-28.md`).
 
 ## Œuvre
 
