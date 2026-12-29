@@ -30,4 +30,4 @@ O bon Jésus, je vous aime ; mais daignez suppléer à tout ce qui manque à mon
 
 *Et une autre fois le Seigneur lui dit encore : Si tu veux me louer dignement, dis et répète ces paroles :*
 
-Gloire à vous, très-douce et très-adorarable, et glorieuse, et bienheureuse et ineffable Trinité. (Rév.)
+Gloire à vous, très-douce et très-adorable, et glorieuse, et bienheureuse et ineffable Trinité. (Rév.)

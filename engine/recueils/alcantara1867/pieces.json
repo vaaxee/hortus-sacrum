@@ -33,7 +33,7 @@
    "page": "28-38 (vues 36-39, 42-48 ; vues 40-41 défectueuses)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "office-et-actions-du-jour.md",
   "texte": "p1",
   "debut": "SOUPIR AVANT LA PRIÈRE.",
@@ -53,7 +53,7 @@
    "page": "38-43 (vues 48-53)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "prieres-du-soir.md",
   "texte": "p1",
   "debut": "PRIÈRES DU SOIR.",
@@ -113,7 +113,7 @@
    "page": "86-88 (vues 98-100)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "actes-de-louange.md",
   "texte": "p3",
   "debut": "TROIS ACTES DE LOUANGE",
@@ -133,7 +133,7 @@
    "page": "88-91 (vues 100-103)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "remerciement-et-felicitation.md",
   "texte": "p3",
   "debut": "ACTE DE REMERCÎMENT",
@@ -173,7 +173,7 @@
    "page": "106-109 (vues 118-121)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "offrande-en-holocauste.md",
   "texte": "p3",
   "debut": "ACTE D'OFFRANDE A DIEU EN",
@@ -213,7 +213,7 @@
    "page": "306-312 (vues 326-332)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "confession-des-peches.md",
   "texte": "p9",
   "debut": "Jésus-Christ disait à sainte Gertrude",
@@ -233,7 +233,7 @@
    "page": "312-315 (vues 332-335)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "contrition.md",
   "texte": "p9",
   "debut": "ACTE DE VRAIE",
@@ -253,7 +253,7 @@
    "page": "315-322 (vues 335-342)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "prieres-pour-le-pardon.md",
   "texte": "p9",
   "debut": "PRIÈRE A JÉSUS,",
@@ -273,7 +273,7 @@
    "page": "322-325 (vues 342-345)"
   },
   "latin": "",
-  "revision": 1,
+  "revision": 2,
   "fichier": "avant-la-confession.md",
   "texte": "p9",
   "debut": "PRIÈRE AVANT LA CONFESSION.",
@@ -338,5 +338,651 @@
   "texte": "pt",
   "debut": "TESTAMENT DE L'AME.",
   "fin": null
+ },
+ {
+  "id": "alcantara1867:couronne-de-perles",
+  "titre": "Couronne de perles au nom de Jésus (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "IVe partie, Prières à Jésus-Christ : salutations au saint Nom de Jésus, trois « perles d'or » et quinze « perles d'argent », suivies d'un acte d'offrande.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "113-119 (vues 125-131)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "couronne-de-perles.md"
+ },
+ {
+  "id": "alcantara1867:priere-au-nom-de-jesus",
+  "titre": "Prière au nom de Jésus (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "IVe partie, Prières à Jésus-Christ.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "123-124 (vues 135-136)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "priere-au-nom-de-jesus.md"
+ },
+ {
+  "id": "alcantara1867:requete-a-jesus",
+  "titre": "Requête à Jésus, pour qu'il satisfasse lui-même pour nos fautes (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "IVe partie, Prières à Jésus-Christ.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "125-126 (vues 137-138)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "requete-a-jesus.md"
+ },
+ {
+  "id": "alcantara1867:soupirs-de-sainte-mechtilde",
+  "titre": "Soupirs que sainte Mechtilde adressait à Jésus-Christ (trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "IVe partie, Prières à Jésus-Christ.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "127-128 (vues 139-140)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "soupirs-de-sainte-mechtilde.md"
+ },
+ {
+  "id": "alcantara1867:jesus-offrant-ses-merites",
+  "titre": "Prière à Jésus-Christ, pour qu'il offre à Dieu ses mérites (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "IVe partie, Prières à Jésus-Christ : en réparation des péchés de la langue, des sens, des actions et du cœur.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "128-129 (vues 140-141)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "jesus-offrant-ses-merites.md"
+ },
+ {
+  "id": "alcantara1867:louange-par-l-alleluia",
+  "titre": "Louange à Jésus-Christ par l'Alleluia (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "IVe partie, Prières à Jésus-Christ : pour le jour de Pâques et le temps pascal.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "130-132 (vues 142-144)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "louange-par-l-alleluia.md"
+ },
+ {
+  "id": "alcantara1867:dix-oraisons-sur-la-passion",
+  "titre": "Dix oraisons sur la Passion (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Ve partie, De la Passion de Notre Seigneur : dix oraisons affectueuses où l'on rappelle à Jésus-Christ les souffrances de sa Passion, avec un acte d'offrande.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "144-153 (vues 156-165)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "dix-oraisons-sur-la-passion.md"
+ },
+ {
+  "id": "alcantara1867:priere-a-jesus-souffrant",
+  "titre": "Prière à Jésus-Christ souffrant (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Ve partie, De la Passion de Notre Seigneur.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "166-167 (vues 178-179)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "priere-a-jesus-souffrant.md"
+ },
+ {
+  "id": "alcantara1867:priere-a-jesus-en-croix",
+  "titre": "Prière à Jésus-Christ suspendu à la croix (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Ve partie, De la Passion de Notre Seigneur.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "179-180 (vues 191-192)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "priere-a-jesus-en-croix.md"
+ },
+ {
+  "id": "alcantara1867:trois-actions-de-graces-en-croix",
+  "titre": "Trois actions de grâces à Jésus-Christ en croix (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Ve partie, De la Passion de Notre Seigneur.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "180-182 (vues 192-194)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "trois-actions-de-graces-en-croix.md"
+ },
+ {
+  "id": "alcantara1867:louange-pour-les-mepris-de-la-passion",
+  "titre": "Louange à Jésus-Christ en réparation des mépris de sa Passion (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Ve partie, De la Passion de Notre Seigneur : louange enseignée à la bienheureuse Mechtilde.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "182-183 (vues 194-195)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "louange-pour-les-mepris-de-la-passion.md"
+ },
+ {
+  "id": "alcantara1867:blessure-du-cote",
+  "titre": "Salutation à la blessure du côté (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Ve partie, De la Passion de Notre Seigneur.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "186-188 (vues 198-200)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "blessure-du-cote.md"
+ },
+ {
+  "id": "alcantara1867:blessure-a-l-epaule",
+  "titre": "Prière à Jésus en commémoration de sa blessure à l'épaule (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Ve partie, De la Passion de Notre Seigneur. Le récit et la promesse mis sous le nom de saint Bernard (« Actes de Clairvaux ») sont ceux du livre, sans référence vérifiée ; aucune indulgence n'y est attachée dans l'Enchiridion de 1952.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "188-189 (vues 200-201)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "blessure-a-l-epaule.md"
+ },
+ {
+  "id": "alcantara1867:litanies-de-la-passion",
+  "titre": "Litanies de la Passion (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Ve partie, De la Passion de Notre Seigneur. Pour la récitation privée.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "189-194 (vues 201-206)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "litanies-de-la-passion.md"
+ },
+ {
+  "id": "alcantara1867:faveurs-de-la-bienheureuse-vierge",
+  "titre": "Actions de grâces pour les faveurs dont la Bienheureuse Vierge a été comblée (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIe partie, Prières à la sainte Vierge.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "204-205 (vues 216-217)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "faveurs-de-la-bienheureuse-vierge.md"
+ },
+ {
+  "id": "alcantara1867:hymne-de-joie-a-marie",
+  "titre": "Hymne de joie à Marie (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIe partie, Prières à la sainte Vierge.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "208-209 (vues 220-221)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "hymne-de-joie-a-marie.md"
+ },
+ {
+  "id": "alcantara1867:soupirs-d-un-pecheur-a-marie",
+  "titre": "Soupirs d'un pécheur à Marie (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIe partie, Prières à la sainte Vierge : pour obtenir son assistance à l'heure de la mort.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "217-219 (vues 229-231)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "soupirs-d-un-pecheur-a-marie.md"
+ },
+ {
+  "id": "alcantara1867:cinq-glaives-de-douleur",
+  "titre": "Les cinq glaives de douleur de la bienheureuse Vierge (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIe partie, Prières à la sainte Vierge : cinq prières sur les douleurs de Marie pendant la Passion de son Fils.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "223-229 (vues 237-243)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "cinq-glaives-de-douleur.md"
+ },
+ {
+  "id": "alcantara1867:litanies-de-la-bienheureuse-vierge",
+  "titre": "Litanies de la bienheureuse Vierge (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIe partie, Prières à la sainte Vierge. Autres que les litanies de Lorette ; pour la récitation privée.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "230-235 (vues 244-251)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "litanies-de-la-bienheureuse-vierge.md"
+ },
+ {
+  "id": "alcantara1867:priere-a-sainte-gertrude",
+  "titre": "Prière à sainte Gertrude (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIe partie, Prières aux Saints.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "246-247 (vues 266-267)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "priere-a-sainte-gertrude.md"
+ },
+ {
+  "id": "alcantara1867:offrande-pour-les-peches-dans-l-eglise",
+  "titre": "Offrande des mérites de Jésus-Christ pour les péchés commis dans l'Église (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "268-270 (vues 288-290)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "offrande-pour-les-peches-dans-l-eglise.md"
+ },
+ {
+  "id": "alcantara1867:priere-pour-toute-l-eglise",
+  "titre": "Prière pour toute l'Église (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "270-271 (vues 290-291)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "priere-pour-toute-l-eglise.md"
+ },
+ {
+  "id": "alcantara1867:trois-prieres-pour-les-peches",
+  "titre": "Trois autres prières pour les péchés commis dans l'Église (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins : le Pater ou le psaume Laudate Dominum, trois fois, chacun suivi de son offrande ; chacun peut les dire pour ses propres péchés.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "271-274 (vues 291-294)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "trois-prieres-pour-les-peches.md"
+ },
+ {
+  "id": "alcantara1867:pour-nos-parents-et-nos-amis",
+  "titre": "Prière pour nos parents et nos amis (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "274-276 (vues 294-296)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "pour-nos-parents-et-nos-amis.md"
+ },
+ {
+  "id": "alcantara1867:pour-les-ennemis",
+  "titre": "Prière pour les ennemis (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "276 (vue 296)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "pour-les-ennemis.md"
+ },
+ {
+  "id": "alcantara1867:ame-eprouvee",
+  "titre": "Prière d'une âme éprouvée par la tribulation (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "277-279 (vues 297-299)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "ame-eprouvee.md"
+ },
+ {
+  "id": "alcantara1867:malade-ou-afflige",
+  "titre": "Prière d'un malade ou d'un affligé (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins : prière de la bienheureuse Mechtilde.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "279-281 (vues 299-301)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "malade-ou-afflige.md"
+ },
+ {
+  "id": "alcantara1867:offrande-d-une-douleur",
+  "titre": "Offrande d'une douleur quelconque (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "281 (vue 301)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "offrande-d-une-douleur.md"
+ },
+ {
+  "id": "alcantara1867:resignation-dans-la-maladie",
+  "titre": "Acte de résignation dans la maladie (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "281-283 (vues 301-303)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "resignation-dans-la-maladie.md"
+ },
+ {
+  "id": "alcantara1867:pour-un-malade",
+  "titre": "Prière pour un malade (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "283-284 (vues 303-304)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "pour-un-malade.md"
+ },
+ {
+  "id": "alcantara1867:trois-prieres-heureuse-mort",
+  "titre": "Trois prières pour demander une heureuse mort (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins : tirées des Exercices de sainte Gertrude.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "284-290 (vues 304-310)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "trois-prieres-heureuse-mort.md"
+ },
+ {
+  "id": "alcantara1867:trois-prieres-pour-un-agonisant",
+  "titre": "Trois prières pour un agonisant (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour divers besoins : que doivent dire les assistants quand un malade est à l'agonie. Le récit est celui du livre (d'après Barthélemy des Anges) ; il n'est pas une indulgence.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "290-292 (vues 310-312)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "trois-prieres-pour-un-agonisant.md"
+ },
+ {
+  "id": "alcantara1867:offrande-de-la-passion-pour-les-defunts",
+  "titre": "Offrande de la Passion de Jésus-Christ pour les défunts (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour les défunts.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "293-294 (vues 313-314)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "offrande-de-la-passion-pour-les-defunts.md"
+ },
+ {
+  "id": "alcantara1867:autre-priere-pour-les-defunts",
+  "titre": "Autre prière pour les défunts (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour les défunts.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "303-304 (vues 323-324)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "autre-priere-pour-les-defunts.md"
+ },
+ {
+  "id": "alcantara1867:paroles-de-consolation-aux-defunts",
+  "titre": "Paroles de consolation aux défunts (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour les défunts : que l'âme dévote peut adresser aux défunts eux-mêmes.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "304-305 (vues 324-325)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "paroles-de-consolation-aux-defunts.md"
+ },
+ {
+  "id": "alcantara1867:en-passant-pres-d-un-cimetiere",
+  "titre": "Prière à dire près d'un cimetière (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "VIIIe partie, Prières pour les défunts : quand on passe à portée d'un cimetière, ou en le traversant.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "305 (vue 325)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "en-passant-pres-d-un-cimetiere.md"
+ },
+ {
+  "id": "alcantara1867:trois-prieres-intentions-de-l-eglise",
+  "titre": "Trois prières pour l'Église, l'extirpation des hérésies et la concorde des princes chrétiens (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Xe partie : trois prières à dire aux intentions marquées par l'Église dans la visite d'une église. La rubrique est celle de 1867 ; seul l'Enchiridion de 1952 compte pour les indulgences.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "357-361 (vues 387-391)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "trois-prieres-intentions-de-l-eglise.md"
+ },
+ {
+  "id": "alcantara1867:preparation-du-pretre",
+  "titre": "Préparation du prêtre avant de s'approcher de l'autel (sainte Gertrude, trad. d'Alcantara)",
+  "partie": "Prières de sainte Gertrude et de sainte Mechtilde (trad. d'Alcantara)",
+  "categorie": "",
+  "usage": "Xe partie : prière du prêtre avant la messe.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Les Prières de sainte Gertrude et de sainte Mechtilde, traduction nouvelle augmentée d'une notice sur la vie de sainte Gertrude et d'un recueil de prières indulgenciées, par le F. Pierre d'Alcantara, T. O. C., revue par le R. P. Apollinaire, capucin",
+   "edition": "Paris, P. Lethielleux, 1867 ; lettre de Mgr Pierre, évêque de Versailles, accordant l'imprimatur, 31 octobre 1866 (vue 6) ; numérisation Google (domaine public), PDF de bibliotheque-catholique.com (rubrique Mystiques)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/00/Mystiques/Sainte%20Gertrude%20la%20Grande%20-%20%20Les%20Prie%CC%80res%20de%20sainte%20Gertrude%20et%20de%20sainte%20Mechtilde.pdf",
+   "page": "362-368 (vues 392-393 et 396-400)"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "preparation-du-pretre.md"
  }
 ]
