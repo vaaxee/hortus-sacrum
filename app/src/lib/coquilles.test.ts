@@ -18,7 +18,7 @@ const decisions = readdirSync(dossier)
 	.filter((f) => /^decisions_.*\.tsv$/.test(f))
 	.flatMap((f) => lire(new URL(f, dossier)).split('\n'))
 	.filter((l) => l && !l.startsWith('#'))
-	.map((l) => l.split('\t'));
+	.map((l) => l.replaceAll('\\n', '\n').split('\t'));
 
 describe('coquilles de la bibliothèque', () => {
 	it('chaque passage corrigé se lit dans sa pièce, l’ancien n’y est plus, et la correction est livrée', () => {

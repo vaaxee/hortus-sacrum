@@ -114,7 +114,129 @@ siècle), et la transcription les avait gardées exprès. Le français évident 
   non fermé du 29 décembre.
 - 17e jour du mois de saint Joseph (p. 100) : la page est rongée ; les lacunes « […] » restent (`A_FOURNIR.md`).
 
-### Sans image : Petit bréviaire du Sacré-Cœur
+## Deuxième tranche : Méditations de saint Anselme (Denain, 1848), t. I et t. II, I à XVI
+
+**108 passages corrigés dans 31 pièces**, dont 29 coquilles du livre. Source : PDF de bibliotheque-catholique.com
+(t. I et II) ; page imprimée = vue − 59 au t. I, vue − 11 au t. II. Défaut propre à ce recueil, que le dictionnaire ne montre pas : la
+phrase coupée en deux alinéas au passage d'une page à l'autre, avec parfois la signature du cahier (« II. ») restée dans le texte.
+« ¶ » marque ci-dessous ces faux alinéas.
+
+| Pièce | Vue | Avant | Après | Faute |
+| --- | --- | --- | --- | --- |
+| `meditation-21-gemissements-absence-de-dieu` | 352 | un ג refuge | un refuge | de lecture |
+| `meditation-21-gemissements-absence-de-dieu` | 353 | mon 'esprit s'est | mon esprit s'est | de lecture |
+| `meditation-21-gemissements-absence-de-dieu` | 363 | m'ayez rejoui par | m'ayez réjoui par | du livre |
+| `meditation-19-actions-de-graces` | 336 | avec uue tendresse | avec une tendresse | du livre |
+| `meditation-22-chercher-et-trouver-dieu` | 368 | la faim. I jouissait | la faim. Il jouissait | de lecture |
+| `meditation-22-chercher-et-trouver-dieu` | 370 | pas à jeûn | pas à jeun | du livre |
+| `meditation-22-chercher-et-trouver-dieu` | 371 | innaccessible | inaccessible | du livre |
+| `meditation-23-ame-miroir-de-la-divinite` | 387 | cmomis | commis | du livre |
+| `meditation-23-ame-miroir-de-la-divinite` | 388 | l'intellinence | l'intelligence | du livre |
+| `meditation-16-bienfaits-passes` | 297 | éténdez | étendez | du livre |
+| `meditation-16-bienfaits-passes` | 305 | pro clament | proclament | de lecture |
+| `meditation-17-bienfaits-actuels` | 310 | d'unemain | d'une main | du livre |
+| `meditation-17-bienfaits-actuels` | 315 | souci dụ lendemain | souci du lendemain | de lecture |
+| `meditation-18-bienfaits-futurs` | 322 | se dédéchaînent | se déchaînent | du livre |
+| `meditation-12-mystere-de-la-redemption` | 225 | permission. Vons n'avez | permission. Vous n'avez | du livre |
+| `meditation-12-mystere-de-la-redemption` | 229 | lui était.propre | lui était propre | de lecture |
+| `meditation-12-mystere-de-la-redemption` | 229 | l'bonneur | l'honneur | du livre |
+| `meditation-12-mystere-de-la-redemption` | 233 | Ou bien și je | Ou bien si je | de lecture |
+| `meditation-13-jesus-christ-dans-son-humanite` | 239 | la sublimite infinie | la sublimité infinie | du livre |
+| `meditation-13-jesus-christ-dans-son-humanite` | 242 | du Père vo-. tre âme | du Père votre âme | de lecture |
+| `meditation-13-jesus-christ-dans-son-humanite` | 245 | ô mon 'bien-aimé | ô mon bien-aimé | de lecture |
+| `meditation-14-triomphe-de-jesus-christ` | 250 | de la terre. et de fleurs | de la terre et de fleurs | du livre |
+| `meditation-14-triomphe-de-jesus-christ` | 255 | chasteté in– corruptible | chasteté incorruptible | de lecture |
+| `meditation-14-triomphe-de-jesus-christ` | 259 | tous les cours ; c'est | tous les cœurs ; c'est | de lecture |
+| `meditation-14-triomphe-de-jesus-christ` | 262 | ses douceurs i les | ses douceurs il les | de lecture |
+| `meditation-15-manuel-amour-de-dieu` | 267 | enseignez les U cœurs | enseignez les cœurs | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 167 | flambeanx | flambeaux | du livre |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 167 | le fils de K l'homme | le fils de l'homme | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 173 | se dé ¶ « chira | se déchira | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 173 | se fendirent, les ¶ « tombeaux | se fendirent, les tombeaux | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 173 | revinrent å ¶ « la vie | revinrent à la vie | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 173 | le 角 J plus difforme | le plus difforme | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 171 | à sa « bouche une | à sa bouche une | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 174 | résidéz | résidez | du livre |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 175 | Aujour d'hui | Aujourd'hui | de lecture |
+| `meditation-05-vie-de-l-ame-et-de-la-chair` | 123 | je ne « puis mourir | je ne puis mourir | de lecture |
+| `meditation-02-terreur-du-jugement` | 98 | des'amender | de s'amender | de lecture |
+| `meditation-03-ame-coupable-pleure-son-innocence` | 103 | misécordieux | miséricordieux | du livre |
+| `meditation-03-ame-coupable-pleure-son-innocence` | 107 | frémis dépouvante | frémis d'épouvante | du livre |
+| `meditation-03-ame-coupable-pleure-son-innocence` | 106 | un avantgoût | un avant-goût | de lecture |
+| `meditation-03-ame-coupable-pleure-son-innocence` | 110 | Ainsisoit-il | Ainsi soit-il | de lecture |
+| `meditation-06-contre-le-desespoir` | 128 | quelquesuns de ceux | quelques-uns de ceux | de lecture |
+| `meditation-06-contre-le-desespoir` | 132 | Quelquesuns, en | Quelques-uns, en | de lecture |
+| `meditation-06-contre-le-desespoir` | 130 | Il nes'en venge | Il ne s'en venge | de lecture |
+| `meditation-07-incertitude-de-la-mort` | 138 | cet éxil | cet exil | du livre |
+| `meditation-07-incertitude-de-la-mort` | 142 | vice. G. douleur | vice. O douleur | de lecture |
+| `meditation-01-dignite-et-misere` | 64 | àl'aimer | à l'aimer | de lecture |
+| `meditation-01-dignite-et-misere` | 65 | le honheur | le bonheur | du livre |
+| `meditation-01-dignite-et-misere` | 65 | été créée I pour | été créée pour | de lecture |
+| `meditation-01-dignite-et-misere` | 79 | à tra vers | à travers | de lecture |
+| `meditation-01-dignite-et-misere` | 80 | tu e contemplasses | tu contemplasses | de lecture |
+| `meditation-01-dignite-et-misere` | 82 | en vuc des | en vue des | du livre |
+| `meditation-01-dignite-et-misere` | 89 | veuve du soufle | veuve du souffle | du livre |
+| `t2-meditation-01-a-la-sainte-trinite` | 19 | misé– ricorde | miséricorde | de lecture |
+| `t2-meditation-02-a-dieu-le-pere` | 24 | pardon-. nez-moi | pardonnez-moi | de lecture |
+| `t2-meditation-06-ne-jamais-desesperer` | 49 | créa– ture | créature | de lecture |
+| `t2-meditation-06-ne-jamais-desesperer` | 49 | entiè rement | entièrement | de lecture |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 61 | la vidlence | la violence | du livre |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 61 | mest subordonnés | mes subordonnés | de lecture |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 62 | misé ¶ e e ricorde | miséricorde | de lecture |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 62 | pardonner å ceux | pardonner à ceux | de lecture |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 62 | tou-S jours | toujours | de lecture |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 60 | Rédemp-teur | Rédempteur | de lecture |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 63 | s'éloi– gnera | s'éloignera | de lecture |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 64 | ét par qu'elles œuvres | et par quelles œuvres | du livre |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 67 | prcjets | projets | du livre |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 68 | sa dé– fense | sa défense | de lecture |
+| `t2-meditation-12-louanges-et-actions-de-graces` | 80 | premières lueur sdu matin | premières lueurs du matin | du livre |
+| `t2-meditation-13-pour-parents-et-amis` | 81 | connus. G mon Dieu | connus. O mon Dieu | du livre |
+| `t2-meditation-13-pour-parents-et-amis` | 81 | me fon tdu bien | me font du bien | du livre |
+| `t2-meditation-13-pour-parents-et-amis` | 82 | , etc. ¶ monim www | , etc. | de lecture |
+| `t2-meditation-14-au-saint-esprit` | 82 | en péné– trant | en pénétrant | de lecture |
+| `t2-meditation-15-bienfaits-du-redempteur` | 87 | douloureus ement | douloureusement | de lecture |
+| `t2-meditation-15-bienfaits-du-redempteur` | 87 | frivole à pend'insolents | frivole à d'insolents | de lecture |
+| `t2-meditation-15-bienfaits-du-redempteur` | 90 | elle parcourre la | elle parcoure la | du livre |
+| `t2-meditation-16-grace-des-larmes` | 94 | l'abandonneravec | l'abandonner avec | du livre |
+| `t2-meditation-16-grace-des-larmes` | 94 | me ver ront | me verront | de lecture |
+| `meditation-20-douceur-de-la-majeste-divine` | 339 | ? Car sans doute ¶ il est toujours | ? Car sans doute il est toujours | de lecture |
+| `meditation-21-gemissements-absence-de-dieu` | 363 | autre consolation ; ¶ votre absence sera | autre consolation ; votre absence sera | de lecture |
+| `meditation-16-bienfaits-passes` | 286 | On raconte que. ¶ dans son voyage | On raconte que dans son voyage | de lecture |
+| `meditation-16-bienfaits-passes` | 303 | dans ses plaies ; ¶ couvrez-les tour à | dans ses plaies ; couvrez-les tour à | de lecture |
+| `meditation-14-triomphe-de-jesus-christ` | 252 | juge souverain. ¶ et formidable, vous | juge souverain et formidable, vous | de lecture |
+| `meditation-15-manuel-amour-de-dieu` | 271 | et accordez-moi ¶ ce que je | et accordez-moi ce que je | de lecture |
+| `meditation-15-manuel-amour-de-dieu` | 275 | au dedans comme \* ¶ au dehors soumettez-moi | au dedans comme au dehors soumettez-moi | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 163 | adonné au vin ; ¶ c'est l'ami des | adonné au vin ; c'est l'ami des | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 170 | le crucifier, en ¶ « lui faisant | le crucifier, en lui faisant | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 174 | virginale, et aimant (( ¶ mieux descendre dans | virginale, et aimant mieux descendre dans | de lecture |
+| `meditation-09-motifs-d-aimer-jesus-christ` | 180 | repose au jour I. ¶ où je marcherai | repose au jour où je marcherai | de lecture |
+| `meditation-02-terreur-du-jugement` | 101 | non plus que tous ¶ ceux qui descendent | non plus que tous ceux qui descendent | de lecture |
+| `meditation-03-ame-coupable-pleure-son-innocence` | 104 | volontairement. ¶ que tu te | volontairement que tu te | de lecture |
+| `meditation-03-ame-coupable-pleure-son-innocence` | 108 | Seigneur ! si j'ai I. ¶ commis le crime | Seigneur ! si j'ai commis le crime | de lecture |
+| `meditation-01-dignite-et-misere` | 72 | que vous et moi ¶ « nous sommes | que vous et moi nous sommes | de lecture |
+| `meditation-01-dignite-et-misere` | 88 | faire le bien ; ¶ lourde chaîne qui | faire le bien ; lourde chaîne qui | de lecture |
+| `meditation-01-dignite-et-misere` | 88 | donc si en face de. ¶ ce redoutable péril | donc si en face de ce redoutable péril | de lecture |
+| `meditation-01-dignite-et-misere` | 88 | notre premier père : ¶ l'ignorance et la | notre premier père : l'ignorance et la | de lecture |
+| `t2-meditation-02-a-dieu-le-pere` | 22 | puisse confesser : ¶ votre nom ; | puisse confesser votre nom ; | de lecture |
+| `t2-meditation-03-contre-trois-ennemis` | 36 | elle ne se pré-L. ¶ munit contre ses | elle ne se prémunit contre ses | de lecture |
+| `t2-meditation-03-contre-trois-ennemis` | 37 | semble opérer ; ¶ car elle n'aime | semble opérer ; car elle n'aime | de lecture |
+| `t2-meditation-05-componction` | 47 | de la colère de ¶ « Dieu qui | de la colère de Dieu qui | de lecture |
+| `t2-meditation-06-ne-jamais-desesperer` | 49 | plus que le père ¶ suivant la chair, | plus que le père suivant la chair, | de lecture |
+| `t2-meditation-09-abandon-a-dieu` | 58 | Pardonnez-moi mes offenses ; ¶ accordez-moi la grâce | Pardonnez-moi mes offenses ; accordez-moi la grâce | de lecture |
+| `t2-meditation-10-ce-qu-il-faut-demander` | 60 | sois plus livré II. ¶ désormais à la | sois plus livré désormais à la | de lecture |
+| `t2-meditation-13-pour-parents-et-amis` | 81 | souverain maître de ¶ toutes choses, et | souverain maître de toutes choses, et | de lecture |
+| `t2-meditation-15-bienfaits-du-redempteur` | 84 | Seigneur Jésus, par II. ¶ votre jeûne, votre | Seigneur Jésus, par votre jeûne, votre | de lecture |
+| `meditation-03-ame-coupable-pleure-son-innocence` | 104 | propos as | proposas | de lecture |
+| `meditation-01-dignite-et-misere` | 88 | sainte, Examine | sainte. Examine | de lecture |
+| `t2-meditation-05-componction` | 47 | peuple (( qui | peuple qui | de lecture |
+| `meditation-03-ame-coupable-pleure-son-innocence` | 105 | plonge as des | plongeas des | de lecture |
+
+Gardés : « topase », « onix », « bérille », « dragme », « trève », « baffoué », « traficant », « apesantissaient », « rélégués »,
+« paleur », « rebellion », « reconcilier », « desirs », « piége », « siége », « pélerin », « parceque » (graphies de l'édition).
+Laissé : « formée à votre image tre ressemblance » (t. II, III, vue 36), où la fin d'une ligne n'est pas venue à l'impression.
+
+## Sans image : Petit bréviaire du Sacré-Cœur
 
 Le PDF n'est plus accessible (`A_FOURNIR.md`). Rien n'est corrigé ; fautes de lecture très probables, à voir sur l'image :
 « magrâce », « leurfaire », « HMNNE », « icibas », « oùje », « mẻprise », « queje », « Čette », « serà », « êtrepetit », « têtepar »,
