@@ -13,11 +13,35 @@
 		return x && $etat.e.ecarte !== x.cause ? x : null;
 	});
 	let proposer = $state(false);
-	// notée dès qu'elle paraît : elle ne reviendra pas à la prochaine ouverture
-	aProposer().then((oui) => {
-		proposer = oui;
-		if (oui) return noterProposition();
-	});
+	aProposer().then((oui) => (proposer = oui));
+	/**
+	 * Notée une fois vraiment montrée, une seconde à l'écran : ni sous la bienvenue ou l'écran d'accueil (qui la couvrent),
+	 * ni dans un onglet caché, ni quand un avis prend sa place. Notée, elle ne reviendra pas à la prochaine ouverture.
+	 */
+	function montree() {
+		const racine = document.documentElement;
+		let minuterie: ReturnType<typeof setTimeout> | undefined;
+		const suivre = () => {
+			const visible = document.visibilityState === 'visible' && !racine.classList.contains('accueil-ouvert');
+			if (!visible) {
+				clearTimeout(minuterie);
+				minuterie = undefined;
+			} else minuterie ??= setTimeout(() => void noterProposition(), 1000);
+		};
+		const garde = new MutationObserver(suivre);
+		garde.observe(racine, { attributes: true, attributeFilter: ['class'] });
+		document.addEventListener('visibilitychange', suivre);
+		suivre();
+		return () => {
+			clearTimeout(minuterie);
+			garde.disconnect();
+			document.removeEventListener('visibilitychange', suivre);
+		};
+	}
+	async function refuser() {
+		proposer = false;
+		await noterProposition();
+	}
 	let enCours = $state(false);
 	let erreur = $state('');
 	let merci = $state(false);
@@ -48,12 +72,12 @@
 		</div>
 	</div>
 {:else if proposer}
-	<div class="avis" role="status">
+	<div class="avis" role="status" {@attach montree}>
 		<p>Recevoir sur cet appareil un rappel aux heures de prière ?</p>
 		{#if erreur}<p class="erreur">{erreur}</p>{/if}
 		<div class="gestes">
 			<button class="brut" disabled={enCours} onclick={accepter}>Activer</button>
-			<button class="brut" onclick={() => (proposer = false)}>Non merci</button>
+			<button class="brut" onclick={refuser}>Non merci</button>
 		</div>
 	</div>
 {:else if merci}

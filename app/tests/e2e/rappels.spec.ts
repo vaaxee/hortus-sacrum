@@ -20,7 +20,8 @@ async function simuler(page: Page, permission: NotificationPermission): Promise<
 		});
 	});
 	await page.addInitScript((p) => {
-		sessionStorage.setItem('accueil-vu', '1');
+		// « essai-accueil » : l'essai veut voir l'écran d'accueil (l'ordre de deux scripts d'initialisation n'est pas garanti)
+		if (!sessionStorage.getItem('essai-accueil')) sessionStorage.setItem('accueil-vu', '1');
 		const lire = () => (sessionStorage.getItem('essai-permission') ?? p) as NotificationPermission;
 		Object.defineProperty(Notification, 'permission', { get: lire });
 		Notification.requestPermission = async () => {
@@ -90,12 +91,51 @@ test('proposition laissée sans réponse : elle ne revient pas', async ({ page }
 	await page.goto('/');
 	// première ouverture : la base se remplit avant que la proposition paraisse
 	await expect(page.getByText(proposition)).toBeVisible({ timeout: 60_000 });
-	// `AvisRappels.svelte` affiche la proposition puis l'écrit dans `meta` : recharger dès l'affichage devançait
-	// l'écriture sous charge. Le test attend donc qu'elle soit notée (lue dans une autre transaction, donc validée).
+	// `AvisRappels.svelte` la note dans `meta` après une seconde à l'écran : on attend qu'elle le soit (lue dans une autre
+	// transaction, donc validée) avant de recharger.
 	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
 	await page.reload();
 	await liste(page);
 	await expect(page.getByText(proposition)).toHaveCount(0);
+});
+
+test('proposition couverte par la première ouverture, puis par l’écran d’accueil : elle n’est pas notée comme vue', async ({ page }) => {
+	test.setTimeout(120_000);
+	await simuler(page, 'default');
+	await page.goto('/');
+	await expect(page.getByText(proposition)).toBeVisible({ timeout: 60_000 });
+	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
+	// même appareil, comme avant la première proposition, mais l'écran d'accueil est là
+	await page.evaluate(() => {
+		sessionStorage.setItem('essai-accueil', '1');
+		sessionStorage.removeItem('accueil-vu');
+	});
+	await page.evaluate(
+		() =>
+			new Promise<void>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onerror = () => non(o.error);
+				o.onsuccess = () => {
+					const t = o.result.transaction('meta', 'readwrite');
+					t.objectStore('meta').delete('rappels-propose');
+					t.oncomplete = () => (o.result.close(), ok());
+				};
+			})
+	);
+	await page.reload();
+	// app neuve : c'est le parcours de première ouverture qui couvre la page ; remis à plus tard, l'écran d'accueil la couvre encore
+	const ouverture = page.getByRole('dialog', { name: 'Première ouverture' });
+	await expect(ouverture).toBeVisible({ timeout: 30_000 });
+	await expect(page.getByText(proposition)).toBeAttached({ timeout: 30_000 });
+	await page.waitForTimeout(2500);
+	expect(await notee(page)).toBe(false);
+	await ouverture.getByRole('button', { name: 'Plus tard' }).click();
+	const entrer = page.getByRole('button', { name: /Entrer au jardin/ });
+	await expect(entrer).toBeVisible({ timeout: 30_000 });
+	await page.waitForTimeout(1500);
+	expect(await notee(page)).toBe(false);
+	await entrer.click();
+	await expect.poll(() => notee(page), { timeout: 30_000 }).toBe(true);
 });
 
 test('permission retirée : un avis sur Aujourd’hui, jamais pendant une prière, et qu’on écarte', async ({ page }) => {

@@ -14,9 +14,9 @@ export type Resultat = { ok: true; code?: Code } | { ok: false; message: string 
 
 const MESSAGES: Record<string, string> = {
 	invalid_credentials:
-		'Adresse ou mot de passe incorrect. Si votre compte a été ouvert avec un code reçu par courriel, il n’a pas encore de mot de passe : touchez « Mot de passe oublié » pour en choisir un.',
+		'Adresse ou mot de passe incorrect. Si votre compte a été ouvert avec un code reçu par courriel, il n’a pas encore de mot de passe : touchez «\u00a0Mot de passe oublié\u00a0» pour en choisir un.',
 	user_already_exists:
-		'Un compte existe déjà à cette adresse. Connectez-vous, ou touchez « Mot de passe oublié » pour choisir un nouveau mot de passe.',
+		'Un compte existe déjà à cette adresse. Connectez-vous, ou touchez «\u00a0Mot de passe oublié\u00a0» pour choisir un nouveau mot de passe.',
 	weak_password: 'Ce mot de passe est trop facile à deviner. Choisissez-en un plus long, avec des lettres et des chiffres.',
 	same_password: 'C’est déjà votre mot de passe. Choisissez-en un autre.',
 	email_address_invalid: 'Cette adresse de courriel n’est pas acceptée. Vérifiez-la.',
@@ -27,7 +27,7 @@ const MESSAGES: Record<string, string> = {
 	over_request_rate_limit: 'Trop d’essais. Attendez quelques minutes, puis recommencez.',
 	email_address_not_authorized: 'Le courriel n’a pas pu être envoyé à cette adresse.',
 	reauthentication_needed:
-		'Pour changer le mot de passe, déconnectez-vous, puis touchez « Mot de passe oublié » : un code vous sera envoyé par courriel.',
+		'Pour changer le mot de passe, déconnectez-vous, puis touchez «\u00a0Mot de passe oublié\u00a0» : un code vous sera envoyé par courriel.',
 	user_banned: 'Ce compte est fermé.'
 };
 MESSAGES.email_exists = MESSAGES.user_already_exists;

@@ -21,7 +21,7 @@ export const RANGS: { cle: Rang; latin: string; abrege: string; fr: string; simp
 		abrege: 'Pia',
 		fr: 'pieuse',
 		simple: 'Ordinaire',
-		parait: 'laissée avec « Præcipua tantum »',
+		parait: 'laissée avec «\u00a0Præcipua tantum\u00a0»',
 		aide: 'Bonne et recommandée : à dire si le temps le permet.'
 	},
 	{
@@ -30,7 +30,7 @@ export const RANGS: { cle: Rang; latin: string; abrege: string; fr: string; simp
 		abrege: 'Super.',
 		fr: 'surérogatoire',
 		simple: 'Optionnelle',
-		parait: 'affichée seulement avec « Omnia »',
+		parait: 'affichée seulement avec «\u00a0Omnia\u00a0»',
 		aide: 'Par surcroît : la première à laisser un jour chargé.'
 	}
 ];

@@ -49,7 +49,7 @@ function echapper(s: string): string {
  * Rend insécable l'espace déjà imprimé avant ; : ! ? » et après «, pour qu'aucun signe ne tombe seul au bord d'une ligne.
  * Au rendu seulement : le texte livré garde ses espaces, et aucun n'est ajouté.
  */
-const lierSignes = (s: string): string => s.replace(/ (?=[;:!?»])|(?<=«) /g, '\u00a0');
+export const lierSignes = (s: string): string => s.replace(/ (?=[;:!?»])|(?<=«) /g, '\u00a0');
 
 function enLigne(s: string): string {
 	let h = lierSignes(echapper(s));

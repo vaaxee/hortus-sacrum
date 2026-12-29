@@ -1,0 +1,1106 @@
+# Notes de travail séparées de l’affichage (29 déc. 2026)
+
+Écrit par `engine/contenu/notes_internes.py`. Aucun mot d’une prière n’est touché ; l’ancienne note est gardée dans
+`note_interne` (ou `notes_internes`). 367 champs, avant puis après.
+
+- `gueranger:laudate-dominum` · usage
+  - avant : Trois fois par jour, après chaque Angélus, en expiation de ses péchés (pratique de sainte Mechtilde). Le livre de ses révélations le place à l'aurore, à la messe et le soir : voir « mechtilde1921:trois-laudate-dominum ». Sans Gloria Patri : la concession de 1952 donne le psaume seul.
+  - après : Trois fois par jour, après chaque Angélus, en expiation de ses péchés (pratique de sainte Mechtilde). Le livre de ses révélations le place à l'aurore, à la messe et le soir : voir « Le Laudate Dominum trois fois chaque jour, pour réparer ses négligences (sainte Mechtilde) ». Sans Gloria Patri : la concession de 1952 donne le psaume seul.
+- `fervent:litanies-sainte-trinite` · usage
+  - avant : Les invocations suivent le répons de celle qui les précède. Le livre porte « imcompréhensibles », corrigé en « incompréhensibles ».
+  - après : Les invocations suivent le répons de celle qui les précède.
+- `neuvaines-1886:assomption` · usage
+  - avant : Du 6 au 14 août. Les renvois aux pages du recueil sont remplacés par le nom des prières.
+  - après : Du 6 au 14 août.
+- `janvier:petit-chemin-de-croix-sainte-face` · usage
+  - avant : Station IV : le mot avant « larmes » est caché sur le scan par une surcharge à la main ; « ces » est la lecture la plus probable (voir A_FOURNIR.md).
+  - après : Station IV : le mot avant « larmes » est caché dans l’exemplaire lu ; « ces » est la lecture la plus probable.
+- `thesaurisons:jac-100` · usage
+  - avant : Rang 1 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-44` · usage
+  - avant : Rang 2 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-105` · usage
+  - avant : Rang 3 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-19` · usage
+  - avant : Rang 4 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-33` · usage
+  - avant : Rang 5 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-57` · usage
+  - avant : Rang 6 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-206` · usage
+  - avant : Rang 7 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-71` · usage
+  - avant : Rang 8 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-273` · usage
+  - avant : Rang 9 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-199` · usage
+  - avant : Rang 10 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-35` · usage
+  - avant : Rang 11 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-37` · usage
+  - avant : Rang 12 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-70` · usage
+  - avant : Rang 13 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-90` · usage
+  - avant : Rang 14 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-198` · usage
+  - avant : Rang 15 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-207` · usage
+  - avant : Rang 16 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-205` · usage
+  - avant : Rang 17 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-72` · usage
+  - avant : Rang 18 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-12` · usage
+  - avant : Rang 19 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-204` · usage
+  - avant : Rang 20 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-38` · usage
+  - avant : Rang 21 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-87` · usage
+  - avant : Rang 22 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-134` · usage
+  - avant : Rang 23 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-244` · usage
+  - avant : Rang 24 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-246` · usage
+  - avant : Rang 25 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-275` · usage
+  - avant : Rang 26 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-85` · usage
+  - avant : Rang 27 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-7` · usage
+  - avant : Rang 28 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-14` · usage
+  - avant : Rang 29 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-39` · usage
+  - avant : Rang 30 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-84` · usage
+  - avant : Rang 31 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-232` · usage
+  - avant : Rang 32 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-239` · usage
+  - avant : Rang 33 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-242` · usage
+  - avant : Rang 34 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-274` · usage
+  - avant : Rang 35 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-132` · usage
+  - avant : Rang 36 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-13` · usage
+  - avant : Rang 37 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-108` · usage
+  - avant : Rang 38 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-215` · usage
+  - avant : Rang 39 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `thesaurisons:jac-491` · usage
+  - avant : Rang 40 pour le rapport indulgence / longueur.
+  - après : (rien)
+- `gertrude:salut-coeur-de-jesus` · usage
+  - avant : Pour réparer ses négligences au service de Dieu, selon la parole de Notre-Seigneur à sainte Mechtilde. Le livre porte « Je voue bénis » au 3e paragraphe.
+  - après : Pour réparer ses négligences au service de Dieu, selon la parole de Notre-Seigneur à sainte Mechtilde.
+- `gertrude:messe-commencement` · usage
+  - avant : Au commencement de la messe. Promesses de Notre-Seigneur à sainte Gertrude pour qui entend dévotement la messe : autant de ses Saints envoyés à ses derniers moments qu'il aura entendu de messes, et le pardon pour le pécheur qui le demande. Le livre porte « infiiniment ».
+  - après : Au commencement de la messe. Promesses de Notre-Seigneur à sainte Gertrude pour qui entend dévotement la messe : autant de ses Saints envoyés à ses derniers moments qu'il aura entendu de messes, et le pardon pour le pécheur qui le demande.
+- `gertrude:messe-profession-de-foi` · usage
+  - avant : A la messe, pendant l'Évangile et le Credo. Promesse de Notre-Seigneur à sainte Mechtilde : n'être jamais ébranlé dans la vraie foi jusqu'à la mort. Le livre porte « Melcht. ».
+  - après : A la messe, pendant l'Évangile et le Credo. Promesse de Notre-Seigneur à sainte Mechtilde : n'être jamais ébranlé dans la vraie foi jusqu'à la mort.
+- `gertrude:messe-offertoire` · usage
+  - avant : A la messe, à l'offertoire et à l'Orate fratres. Parole de Notre-Seigneur à sainte Gertrude sur l'offrande de la bonne volonté. Le livre porte « Seignenr » dans la réponse à l'Orate fratres.
+  - après : A la messe, à l'offertoire et à l'Orate fratres. Parole de Notre-Seigneur à sainte Gertrude sur l'offrande de la bonne volonté.
+- `gertrude:messe-postcommunion` · usage
+  - avant : A la messe, à la postcommunion. Le livre porte « Melcht. ».
+  - après : A la messe, à la postcommunion.
+- `gertrude:amour-de-dieu` · usage
+  - avant : Révélé à sainte Gertrude : une âme vraiment aimante apaise la colère de Dieu. Avec le « Désir d'une âme aimant Dieu » : promesse de Notre-Seigneur à sainte Gertrude, la récompense de qui désire l'aimer et le louer plus que toute créature. Le livre n'a pas de ponctuation après « qu'on ne vous aime pas » ni après « ô mon doux amour ».
+  - après : Révélé à sainte Gertrude : une âme vraiment aimante apaise la colère de Dieu. Avec le « Désir d'une âme aimant Dieu » : promesse de Notre-Seigneur à sainte Gertrude, la récompense de qui désire l'aimer et le louer plus que toute créature.
+- `gertrude:hostie-divine` · usage
+  - avant : Offrande à Dieu le Père de son Fils attaché à la croix, d'après une révélation de sainte Mechtilde. Le livre porte « vousobéissant ».
+  - après : Offrande à Dieu le Père de son Fils attaché à la croix, d'après une révélation de sainte Mechtilde.
+- `gertrude:salut-membres-de-jesus` · usage
+  - avant : Selon sainte Gertrude, on reçoit l'innocence que Notre-Seigneur a acquise à l'Église par les souffrances de chacun de ses membres. Avec la prière à Jésus suspendu à la croix. Le livre porte « Je voue salue », « l'ame » et « votreâme ».
+  - après : Selon sainte Gertrude, on reçoit l'innocence que Notre-Seigneur a acquise à l'Église par les souffrances de chacun de ses membres. Avec la prière à Jésus suspendu à la croix.
+- `gertrude:invitation-a-jesus` · usage
+  - avant : Au moment de la communion. Parole de Notre-Seigneur à sainte Gertrude : qui approche avec ces dispositions n'en approchera jamais avec irrévérence. Le livre ne ferme pas la parenthèse après « L. 4, c. 25. ».
+  - après : Au moment de la communion. Parole de Notre-Seigneur à sainte Gertrude : qui approche avec ces dispositions n'en approchera jamais avec irrévérence.
+- `castelbranco1943:o-mon-jesus-fatima` · usage
+  - avant : Après le Gloria Patri de chaque dizaine du chapelet. Forme imprimée avant la diffusion des Mémoires de sœur Lucie (« soulagez les âmes du purgatoire ») ; la forme répandue depuis (« préservez-nous du feu de l'enfer, conduisez au ciel toutes les âmes… ») n'a pas encore été trouvée dans une édition ancienne lisible. Aucune indulgence dans l'Enchiridion de 1952.
+  - après : Après le Gloria Patri de chaque dizaine du chapelet. Forme imprimée avant la diffusion des Mémoires de sœur Lucie (« soulagez les âmes du purgatoire ») ; la forme répandue depuis (« préservez-nous du feu de l'enfer, conduisez au ciel toutes les âmes… ») n’a pas encore été trouvée dans une édition ancienne. Aucune indulgence dans l'Enchiridion de 1952.
+- `fsspx:o-mon-jesus-fatima` · usage
+  - avant : Après le Gloria Patri de chaque dizaine du chapelet (demande de Notre-Dame à Fatima, 13 juillet 1917). Forme courante, retenue pour l’app ; l'ancienne forme imprimée en 1943 est gardée dans la bibliothèque (castelbranco1943:o-mon-jesus-fatima). Aucune indulgence dans l'Enchiridion de 1952.
+  - après : Après le Gloria Patri de chaque dizaine du chapelet (demande de Notre-Dame à Fatima, 13 juillet 1917). Forme courante, retenue pour l’app ; l'ancienne forme imprimée en 1943 est aussi dans la bibliothèque. Aucune indulgence dans l'Enchiridion de 1952.
+- `bonamors1896:reflexion-dimanche` · usage
+  - avant : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `bonamors1896:reflexion-lundi` · usage
+  - avant : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `bonamors1896:reflexion-mardi` · usage
+  - avant : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `bonamors1896:reflexion-mercredi` · usage
+  - avant : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `bonamors1896:reflexion-jeudi` · usage
+  - avant : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `bonamors1896:reflexion-vendredi` · usage
+  - avant : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `bonamors1896:reflexion-samedi` · usage
+  - avant : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Trois pensées pour chaque jour de la semaine, à lire le soir après l’examen ou à tout moment. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `beringer:ames-purgatoire-dimanche` · indulgence
+  - avant : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; numéro et teneur lus sur l’OCR, à vérifier sur le scan avant tout compte.)
+  - après : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; à confirmer, donc non comptée.)
+- `beringer:ames-purgatoire-lundi` · indulgence
+  - avant : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; numéro et teneur lus sur l’OCR, à vérifier sur le scan avant tout compte.)
+  - après : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; à confirmer, donc non comptée.)
+- `beringer:ames-purgatoire-mardi` · indulgence
+  - avant : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; numéro et teneur lus sur l’OCR, à vérifier sur le scan avant tout compte.)
+  - après : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; à confirmer, donc non comptée.)
+- `beringer:ames-purgatoire-mercredi` · indulgence
+  - avant : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; numéro et teneur lus sur l’OCR, à vérifier sur le scan avant tout compte.)
+  - après : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; à confirmer, donc non comptée.)
+- `beringer:ames-purgatoire-jeudi` · indulgence
+  - avant : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; numéro et teneur lus sur l’OCR, à vérifier sur le scan avant tout compte.)
+  - après : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; à confirmer, donc non comptée.)
+- `beringer:ames-purgatoire-vendredi` · indulgence
+  - avant : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; numéro et teneur lus sur l’OCR, à vérifier sur le scan avant tout compte.)
+  - après : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; à confirmer, donc non comptée.)
+- `beringer:ames-purgatoire-samedi` · indulgence
+  - avant : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; numéro et teneur lus sur l’OCR, à vérifier sur le scan avant tout compte.)
+  - après : 100 jours, une fois par jour, pour tous les fidèles qui réciteront la prière correspondant à chaque jour, avec le Notre Père, Je vous salue, Marie et le psaume De profundis, et qui, en outre, prieront aux intentions du Souverain Pontife. — Léon XII, 18 novembre 1826. — Racc. 539. (Enchiridion de 1952, n° 594 : 500 jours pour chaque oraison, suivie de Pater, Ave et Requiem ; à confirmer, donc non comptée.)
+- `cordon1876:six-pater-ave-gloria` · usage
+  - avant : « Pour faire partie de l’Archiconfrérie, il suffit de recevoir le cordon de la main d’un Supérieur franciscain ou d’un prêtre délégué à cet effet, et de porter ce cordon jour et nuit. » (p. 2.) Pratique conseillée aux confrères du cordon ; leurs indulgences sont réservées aux associés et ne sont pas comptées. Équivalent français de la pratique du Manual of the Arch-Confraternity of the Cord of S. Francis (Londres, 1878, p. 14 et 35) ; courtes prières : voir « cordon1878:courtes-prieres ».
+  - après : « Pour faire partie de l’Archiconfrérie, il suffit de recevoir le cordon de la main d’un Supérieur franciscain ou d’un prêtre délégué à cet effet, et de porter ce cordon jour et nuit. » (p. 2.) Pratique conseillée aux confrères du cordon ; leurs indulgences sont réservées aux associés et ne sont pas comptées. Équivalent français de la pratique du Manual of the Arch-Confraternity of the Cord of S. Francis (Londres, 1878, p. 14 et 35) ; courtes prières : voir « Cordon de saint François : courtes prières en disant les Pater ».
+- `cordon1878:courtes-prieres` · usage
+  - avant : « Il n’est pas nécessaire d’ajouter aucune autre prière [aux Pater] ; mais l’une des cinq courtes prières données ci-dessous peut être récitée avant chaque Notre Père, par ceux qui trouvent qu’elles les excitent à une plus grande ferveur. » (manuel de 1878, p. 35, traduit ; original : « It is not necessary to add any other prayer to these ; but one of the five short prayers given below may be recited before each Our Father, &c., by those who find that they are thereby excited to greater fervour. ») Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : « Il n’est pas nécessaire d’ajouter aucune autre prière [aux Pater] ; mais l’une des cinq courtes prières données ci-dessous peut être récitée avant chaque Notre Père, par ceux qui trouvent qu’elles les excitent à une plus grande ferveur. » (manuel de 1878, p. 35, traduit ; original : « It is not necessary to add any other prayer to these ; but one of the five short prayers given below may be recited before each Our Father, &c., by those who find that they are thereby excited to greater fervour. ») Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `saintefamille1875:acte-de-consecration` · usage
+  - avant : Acte de la réception dans l’archiconfrérie de Liège, que le directeur prononce mot à mot et que les associés répètent après lui ; les traits (—) marquent les pauses. Le manuel français de l’archiconfrérie (Manuel de piété à l’usage des associés, Bruges et Lille, 12e éd., 1888, cité par Beringer) n’a pas été trouvé en scan libre. Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Acte de la réception dans l’archiconfrérie de Liège, que le directeur prononce mot à mot et que les associés répètent après lui ; les traits (—) marquent les pauses. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `beringer:a-la-sainte-famille` · indulgence
+  - avant : 200 jours, une fois par jour. — Léon XIII, 25 mars 1897. — Racc. 77. (Enchiridion de 1952, n° 643, « Fac nos, Domine Iesu, sanctae Familiae tuae… » : 3 ans ; plénière aux conditions habituelles pour la récitation quotidienne pendant un mois ; teneur lue sur l’OCR, à vérifier sur le scan avant tout compte.)
+  - après : 200 jours, une fois par jour. — Léon XIII, 25 mars 1897. — Racc. 77. (Enchiridion de 1952, n° 643, « Fac nos, Domine Iesu, sanctae Familiae tuae… » : 3 ans ; plénière aux conditions habituelles pour la récitation quotidienne pendant un mois ; à confirmer, donc non comptée.)
+- `cordonjoseph1871:jaculatoires-jesus-marie-joseph` · indulgence
+  - avant : « 300 jours d’indulgence chaque fois. Pie VII, 28 avril 1807. » (p. 60 ; la couche texte lit « 800 », l’image porte « 300 ».) Non comptée : seule l’Enchiridion de 1952 fait foi.
+  - après : « 300 jours d’indulgence chaque fois. Pie VII, 28 avril 1807. » (p. 60.) Non comptée : seule l’Enchiridion de 1952 fait foi.
+- `janvier:litanies-de-l-humilite` · usage
+  - avant : Litanies de dévotion privée imprimées dans la IIe partie du manuel (« Litanies et formules »). Dans l'édition, « délivrez. » est imprimé en colonne à droite de chaque invocation.
+  - après : Litanies de dévotion privée imprimées dans la IIe partie du manuel (« Litanies et formules »).
+- `garde1886:oblation-des-ames-victimes` · usage
+  - avant : Forme complète de l'acte d'oblation ; « On peut, chaque matin, renouveler l'Acte d'oblation par la formule abrégée ci-dessus, page 133 » (voir garde1886:acte-d-oblation). Acte d'abandon total : à proposer avec discernement, de préférence avec l'avis d'un directeur.
+  - après : Forme complète de l'acte d'oblation ; « On peut, chaque matin, renouveler l'Acte d'oblation par la formule abrégée ci-dessus, page 133 » (voir « Acte d'Oblation (Ecce venio) »). Acte d'abandon total : à proposer avec discernement, de préférence avec l'avis d'un directeur.
+- `beringer:offrande-du-precieux-sang` · indulgence
+  - avant : « 100 jours, chaque fois. — Pie VII, 22 septembre 1817. — Racc. 180. » (Beringer.) Non comptée ici : à vérifier dans l’Enchiridion de 1952 avant tout compte.
+  - après : « 100 jours, chaque fois. — Pie VII, 22 septembre 1817. — Racc. 180. » (Beringer.) Sa place dans l’Enchiridion de 1952 n’est pas confirmée : non comptée.
+- `bonamors1896:colloque-saint-pie-v` · usage
+  - avant : Dévotion publique de la confrérie de la Bonne Mort, après les stations de la Passion : cinq demandes, chacune suivie du Symbole des Apôtres. Aucune version française ancienne trouvée (Lefebvre, La science de bien mourir, 1870 ; Beringer 1925). Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Dévotion publique de la confrérie de la Bonne Mort, après les stations de la Passion : cinq demandes, chacune suivie du Symbole des Apôtres. Aucune version française ancienne n’a été trouvée. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `purgatorian1868:invocation-trinite-ames-purgatoire` · usage
+  - avant : Trois invocations, au Père, au Fils et au Saint-Esprit, chacune suivie d’un Pater, d’un Ave et d’un Gloria. Le manuel les fait suivre des oraisons du Missel pour les défunts (« O God, Who by sin art offended… », « O God, the Creator and Redeemer of all the faithful… » = Fidelium Deus, « O almighty and eternal God, Who hast dominion over the living and the dead… », p. 313-314), qui ne sont pas traduites ici. Aucune version française ancienne trouvée (Beringer 1925 ; recueils du projet). Traduction de travail littérale ; l’original anglais est gardé dans le champ « anglais ». Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+  - après : Trois invocations, au Père, au Fils et au Saint-Esprit, chacune suivie d’un Pater, d’un Ave et d’un Gloria. Le manuel les fait suivre des oraisons du Missel pour les défunts (« O God, Who by sin art offended… », « O God, the Creator and Redeemer of all the faithful… » = Fidelium Deus, « O almighty and eternal God, Who hast dominion over the living and the dead… », p. 313-314), qui ne sont pas traduites ici. Aucune version française ancienne n’a été trouvée. Traduction littérale de l’anglais, faite pour l’app (non approuvée). Aucune indulgence n’est comptée sur cette traduction (can. 934 § 2).
+- `picard1873:formule-acte-heroique` · usage
+  - avant : « Aucune formule n’est prescrite pour faire cet acte ; il suffit de le faire de cœur. On pourrait adopter la formule suivante » (p. 31). Autre formule que celle de `jardin : acte-heroique-de-charite`.
+  - après : « Aucune formule n’est prescrite pour faire cet acte ; il suffit de le faire de cœur. On pourrait adopter la formule suivante » (p. 31).
+- `precieuxsang1890:chapelet-du-precieux-sang` · usage
+  - avant : Sept mystères ; les considérations (en petit texte) et les prières qui précèdent les Pater « ne sont point requises pour le gain des indulgences, non plus que la prière finale » (p. 355). Le manuel donne ensuite une « formule plus courte » (Couronne des trente-trois années), non reprise : voir `boylesve1882 : petit-chapelet-precieux-sang`.
+  - après : Sept mystères ; les considérations (en petit texte) et les prières qui précèdent les Pater « ne sont point requises pour le gain des indulgences, non plus que la prière finale » (p. 355). Le manuel donne ensuite une « formule plus courte » (Couronne des trente-trois années), non reprise ici : voir le petit chapelet du Précieux Sang.
+- `precieuxsang1890:chapelet-divine-misericorde` · usage
+  - avant : « Il se dit sur un chapelet ordinaire. » La prière finale (« Ayez pitié, ô tendre Jésus », p. 238 : `precieuxsang1890 : priere-delivrance-ames-purgatoire`) « n’est point requise pour le gain des Indulgences propres au chapelet ».
+  - après : « Il se dit sur un chapelet ordinaire. » La prière finale (« Ayez pitié, ô tendre Jésus », p. 238) « n’est point requise pour le gain des Indulgences propres au chapelet ».
+- `precieuxsang1890:chapelet-divine-misericorde` · indulgence
+  - avant : Selon le manuel : Pie IX, décret du 26 septembre 1846, 5 000 jours pour le chapelet, 100 jours pour dire isolément « Mon Jésus, miséricorde ! », applicables aux âmes du purgatoire. Chapelet non repris en 1952 : non compté (la jaculatoire seule l’est : `thesaurisons : jac-33`).
+  - après : Selon le manuel : Pie IX, décret du 26 septembre 1846, 5 000 jours pour le chapelet, 100 jours pour dire isolément « Mon Jésus, miséricorde ! », applicables aux âmes du purgatoire. Chapelet non repris en 1952 : non compté (la jaculatoire seule l’est).
+- `perpetuelsecours1878:douze-invocations` · usage
+  - avant : Chapitre II, « Prières générales pour demander les grâces les plus nécessaires au salut », I. Forme courte de la prière « Venez à mon secours » du chapitre III (`perpetuelsecours1878 : secours-en-toutes-choses`).
+  - après : Chapitre II, « Prières générales pour demander les grâces les plus nécessaires au salut », I. Forme courte de la prière « Venez à mon secours » du chapitre III (« Prière pour demander à la sainte Vierge son perpétuel secours en toutes choses (“Venez à mon secours, ô charitable Mère !”) »).
+- `confreriejoseph:neuvaine-fetes-saint-joseph` · usage
+  - avant : Neuf jours avant une fête de saint Joseph (le 19 mars surtout) : la prière préparatoire, puis la prière du jour, qui demande une vertu. Fautes de l'impression gardées : « qni », « Jèsus » (8e jour).
+  - après : Neuf jours avant une fête de saint Joseph (le 19 mars surtout) : la prière préparatoire, puis la prière du jour, qui demande une vertu.
+- `confreriejoseph:prieres-fetes-saint-joseph` · usage
+  - avant : Les trois jours qui précèdent chacune des trois fêtes de la Confrérie, et la prière du jour de la fête. Faute de l'impression gardée : « mriage ».
+  - après : Les trois jours qui précèdent chacune des trois fêtes de la Confrérie, et la prière du jour de la fête.
+- `xavier1880:considerations-neuvaine` · usage
+  - avant : « Lisez dès ce jour [la veille], et méditez la considération préparatoire pour la Neuvaine » ; puis, chacun des neuf jours, « la Considération propre du jour » (vie et vertus du saint), ses trois réflexions et sa prière, avant les prières pour tous les jours et les litanies. Fautes de l'impression gardées (« aptôtre », « tons », « lenr », « daas », « uous », « ue », « jonrs », « snnctissima », « ie »).
+  - après : « Lisez dès ce jour [la veille], et méditez la considération préparatoire pour la Neuvaine » ; puis, chacun des neuf jours, « la Considération propre du jour » (vie et vertus du saint), ses trois réflexions et sa prière, avant les prières pour tous les jours et les litanies.
+- `xavier1880:litanies-saint-francois-xavier` · usage
+  - avant : Pendant la neuvaine, après les prières pour tous les jours (« Vous réciterez des prières et les Litanies du saint »). Le livre imprime en regard le français (pages paires) et le latin (pages impaires) ; suit l'oraison que le saint « composa lui-même, et qu'il disait tous les jours pour demander à Dieu la conversion des infidèles ». Fautes de l'impression gardées (« France-Xavier », « résurrec- des morts », « pchés », « écoutez-nons », « Afiin », « triomphátor »).
+  - après : Pendant la neuvaine, après les prières pour tous les jours (« Vous réciterez des prières et les Litanies du saint »). Le livre imprime en regard le français (pages paires) et le latin (pages impaires) ; suit l'oraison que le saint « composa lui-même, et qu'il disait tous les jours pour demander à Dieu la conversion des infidèles ».
+- `confreriejoseph:neuvaine-grace-particuliere` · usage
+  - avant : Neuvaine de circonstance, sans date dans le livre : à commencer quand on a une grâce à demander, « soit temporelle, soit spirituelle ». Chaque jour, la prière préparatoire, puis la prière du jour (saint Joseph père nourricier, époux de Marie, modèle de foi, d'espérance, de charité, de chasteté, de toutes les vertus, de la vie intérieure, d'une bonne mort). Le livre recommande de se mettre en grâce avec Dieu et de faire chaque jour quelque bonne œuvre. Note du livre omise : « Cette Neuvaine se trouve à l'Hospice St. Joseph… et se vend $5 le 100 ». Fautes de l'impression gardées (« particuliers » dans le titre, « favorablenent », « misericorde »).
+  - après : Neuvaine de circonstance, sans date dans le livre : à commencer quand on a une grâce à demander, « soit temporelle, soit spirituelle ». Chaque jour, la prière préparatoire, puis la prière du jour (saint Joseph père nourricier, époux de Marie, modèle de foi, d'espérance, de charité, de chasteté, de toutes les vertus, de la vie intérieure, d'une bonne mort). Le livre recommande de se mettre en grâce avec Dieu et de faire chaque jour quelque bonne œuvre.
+- `liguori:neuvaine-saint-esprit` · usage
+  - avant : Avant la Pentecôte : dix méditations sur l'amour divin, chacune suivie de ses affections et prières, à commencer le jour de l'Ascension (« en commençant au jour de l'Ascension », titre de la neuvaine dans les Œuvres, éd. Vivès, t. XIV, p. 373). Traduction abrégée ou adaptée par le P. Tournois : elle ne suit pas mot pour mot celle des Œuvres (Vivès), qui a un avant-propos et des méditations plus longues. Notes de bas de page du livre gardées en fin de partie, avec leur page. Fautes de l'impression gardées (« parce qu'i tempère », « bienfaisante osée », « prendrle a résolution »).
+  - après : Avant la Pentecôte : dix méditations sur l'amour divin, chacune suivie de ses affections et prières, à commencer le jour de l'Ascension (« en commençant au jour de l'Ascension », titre de la neuvaine dans les Œuvres, éd. Vivès, t. XIV, p. 373). Traduction abrégée ou adaptée par le P. Tournois : elle ne suit pas mot pour mot celle des Œuvres (Vivès), qui a un avant-propos et des méditations plus longues.
+- `juillet1878:neuvaine-sainte-anne` · usage
+  - avant : Du 17 au 25 juillet, avant la fête de sainte Anne (26 juillet) : le livre fait commencer la neuvaine le dix-septième jour du mois de juillet (« la neuvaine qui doit commencer aujourd'hui », p. 85-86). Chaque jour, la considération (une vertu de sainte Anne, épouse, mère, maîtresse de maison), les réflexions et la prière ; à la fin, les prières de tous les jours. Écrite pour les femmes, épouses et mères. Fautes de l'impression gardées (« seule-seulement », « à été », « dons nous avons besoin », « colomnie », « d'ailleur », « main droite à donné »).
+  - après : Du 17 au 25 juillet, avant la fête de sainte Anne (26 juillet) : le livre fait commencer la neuvaine le dix-septième jour du mois de juillet (« la neuvaine qui doit commencer aujourd'hui », p. 85-86). Chaque jour, la considération (une vertu de sainte Anne, épouse, mère, maîtresse de maison), les réflexions et la prière ; à la fin, les prières de tous les jours. Écrite pour les femmes, épouses et mères.
+- `bureaueuch:neuvaine-saint-sacrement` · usage
+  - avant : Neuf jours de prières devant le Très Saint Sacrement (le livret ne donne pas de date). Le premier jour en entier : « Laudes ac gratiæ », l'hymne *Adoro te* en français, verset et répons, la prière spéciale, Pater, Ave, Gloria, verset, répons et oraison ; les jours suivants, le livret ne donne que la prière spéciale du jour et renvoie au premier jour pour le reste. Le dernier jour, la prière pour la clôture. Fautes de l'impression gardées (« je soit », « Laude ac gratiæ » au 3e jour, « Vième », « pour vous, aimer vous servir », « maitenant »).
+  - après : Neuf jours de prières devant le Très Saint Sacrement (le livret ne donne pas de date). Le premier jour en entier : « Laudes ac gratiæ », l'hymne *Adoro te* en français, verset et répons, la prière spéciale, Pater, Ave, Gloria, verset, répons et oraison ; les jours suivants, le livret ne donne que la prière spéciale du jour et renvoie au premier jour pour le reste. Le dernier jour, la prière pour la clôture.
+- `liguori:meditations-avent` · usage
+  - avant : Une méditation par jour, du premier dimanche de l'Avent au troisième mercredi, chacune suivie de ses affections et prières ; la neuvaine de Noël prend la suite le 16 décembre (même livre, p. 56-83). Simple et fidèle traduction des Méditations de saint Alphonse pour le temps de l'Avent, de Noël et de l'Épiphanie (introduction du P. Tournois, p. XII). Notes de bas de page du livre gardées en fin de partie, avec leur page. Orthographe et fautes de l'impression gardées (« commis par nul homme », 1er samedi ; « est dissolvat », note du 1er vendredi ; « Il nous aimés » et « faiblesse, Mais », 2e lundi ; « ex viderant », note du 3e dimanche).
+  - après : Une méditation par jour, du premier dimanche de l'Avent au troisième mercredi, chacune suivie de ses affections et prières ; la neuvaine de Noël prend la suite le 16 décembre (même livre, p. 56-83). Simple et fidèle traduction des Méditations de saint Alphonse pour le temps de l'Avent, de Noël et de l'Épiphanie (introduction du P. Tournois, p. XII).
+- `thesaurisons:sainte-trinite-habitant-en-mon-ame` · indulgence
+  - avant : Ench. 1952, n° 12 : 300 jours pour chaque invocation (vu sur l’image, p. 6).
+  - après : Ench. 1952, n° 12 : 300 jours pour chaque invocation (p. 6).
+- `thesaurisons:ange-de-dieu` · indulgence
+  - avant : Ench. 1952, n° 452 : 300 jours ; plénière à la fête des Anges gardiens si on la dit souvent matin et soir (vu sur l’image, p. 328-329).
+  - après : Ench. 1952, n° 452 : 300 jours ; plénière à la fête des Anges gardiens si on la dit souvent matin et soir (p. 328-329).
+- `beringer:priere-au-saint-patron` · indulgence
+  - avant : Ench. 1952, n° 581 : 300 jours (vu sur l’image, p. 450). Beringer ne rend pas « merear » (« consequi merear » : « j’obtienne ») : l’approbation de cette traduction n’est pas établie.
+  - après : Ench. 1952, n° 581 : 300 jours (p. 450). Beringer ne rend pas « merear » (« consequi merear » : « j’obtienne ») : l’approbation de cette traduction n’est pas établie.
+- `thesaurisons:createur-esprit-saint-eglise` · indulgence
+  - avant : Ench. 1952, n° 288 : 500 jours (vu sur l’image, p. 190).
+  - après : Ench. 1952, n° 288 : 500 jours (p. 190).
+- `thesaurisons:saint-vincent-de-paul` · indulgence
+  - avant : Ench. 1952, n° 513 (concession en italien) : 300 jours (vu sur l’image, p. 383).
+  - après : Ench. 1952, n° 513 (concession en italien) : 300 jours (p. 383).
+- `thesaurisons:fideles-jusqu-a-la-mort` · indulgence
+  - avant : Ench. 1952, n° 51 (concession en italien) : 500 jours (vu sur l’image, p. 21).
+  - après : Ench. 1952, n° 51 (concession en italien) : 500 jours (p. 21).
+- `thesaurisons:bienheureuse-trinite-je-crois-en-vous` · indulgence
+  - avant : Ench. 1952, n° 40 : 300 jours (vu sur l’image, p. 13).
+  - après : Ench. 1952, n° 40 : 300 jours (p. 13).
+- `thesaurisons:je-vous-rends-graces-de-tout` · indulgence
+  - avant : Ench. 1952, n° 9 : 300 jours (vu sur l’image, p. 5).
+  - après : Ench. 1952, n° 9 : 300 jours (p. 5).
+- `thesaurisons:jesus-marie-bon-joseph-benissez-nous` · indulgence
+  - avant : Ench. 1952, n° 273 : 300 jours (vu sur l’image, p. 178).
+  - après : Ench. 1952, n° 273 : 300 jours (p. 178).
+- `thesaurisons:jesus-marie-joseph-bonne-mort` · indulgence
+  - avant : Ench. 1952, n° 636 (concession en italien) : 7 ans pour chaque invocation (vu sur le texte de l’Enchiridion, p. 400-401).
+  - après : Ench. 1952, n° 636 (concession en italien) : 7 ans pour chaque invocation (p. 400-401).
+- `hammer1909:neuvaine-chacun-des-auxiliaires` · usage
+  - avant : Les neuf jours qui précèdent la fête du saint : chaque jour, la prière préparatoire commune, la prière et l'invocation du saint, et la prière commune de la fin (dans le livre, imprimée après la neuvaine de saint Georges, p. 221 ; ici rangée à la fin). Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais ». Aucune indulgence n'est comptée (can. 934 § 2). Noms des saints en français : Guy (Vitus), Christophe (Christophorus), Denis (Dionysius), Acace (Achatius), Eustache (Eustachius).
+  - après : Les neuf jours qui précèdent la fête du saint : chaque jour, la prière préparatoire commune, la prière et l'invocation du saint, et la prière commune de la fin (dans le livre, imprimée après la neuvaine de saint Georges, p. 221 ; ici rangée à la fin). Traduction littérale de l’anglais, faite pour l’app (non approuvée) : aucune édition française ancienne n’a été trouvée. Aucune indulgence n'est comptée (can. 934 § 2). Noms des saints en français : Guy (Vitus), Christophe (Christophorus), Denis (Dionysius), Acace (Achatius), Eustache (Eustachius).
+- `hammer1909:neuvaine-quatorze-auxiliaires` · usage
+  - avant : Les neuf jours qui précèdent l'anniversaire du baptême (dates choisies pour l’app). Chaque jour la prière préparatoire (de saint Alphonse, d'après le livre), la méditation, la pratique et la prière du jour, puis la litanie, les oraisons et l'invocation des saints Auxiliaires (imprimées une fois après le premier jour ; les jours suivants y renvoient, « Litany and Prayers (p. 240) ») ; le dernier jour, la prière de conclusion. La litanie est marquée « pour la dévotion privée » dans le livre ; ses réponses, imprimées en note, sont écrites à chaque ligne. Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais » (réponses de la litanie entre parenthèses à la place des notes). Aucune indulgence n'est comptée (can. 934 § 2).
+  - après : Les neuf jours qui précèdent l'anniversaire du baptême (un choix de l’app). Chaque jour la prière préparatoire (de saint Alphonse, d'après le livre), la méditation, la pratique et la prière du jour, puis la litanie, les oraisons et l'invocation des saints Auxiliaires (imprimées une fois après le premier jour ; les jours suivants y renvoient, « Litany and Prayers (p. 240) ») ; le dernier jour, la prière de conclusion. La litanie est marquée « pour la dévotion privée » dans le livre ; ses réponses, imprimées en note, sont écrites à chaque ligne. Traduction littérale de l’anglais, faite pour l’app (non approuvée) : aucune édition française ancienne n’a été trouvée (réponses de la litanie entre parenthèses à la place des notes). Aucune indulgence n'est comptée (can. 934 § 2).
+- `liguori:meditations-neuvaine-noel` · usage
+  - avant : Du 16 au 24 décembre, la méditation du jour de la neuvaine de Noël, sans ses affections et prières, qui sont dans « Neuvaine de Noël : affections et prières » (liguori:neuvaine-de-noel). Fait suite aux méditations de l'Avent du même livre. Notes de bas de page du livre gardées en fin de partie, avec leur page. Fautes de l'impression gardées (« Ma douleur m'est toujours présenté », 4e méditation ; « les patriarches les prophètes », 3e méditation).
+  - après : Du 16 au 24 décembre, la méditation du jour de la neuvaine de Noël, sans ses affections et prières, qui sont dans « Neuvaine de Noël : affections et prières » (« Neuvaine de Noël (saint Alphonse de Liguori) : affections et prières »). Fait suite aux méditations de l'Avent du même livre.
+- `neuvaines-1886:annonciation` · usage
+  - avant : Du 16 au 24 mars (« Elle commence le 16 mars »). Quand la fête est transférée, les neuf jours qui la précèdent (choix de l’app ; le livre n’en parle pas). Les mêmes prières chaque jour. Les renvois aux pages du recueil (Venez, Esprit-Saint, p. 12 ; litanies, p. 16 ; oraison pour le Pape, p. 24) sont remplacés par le nom des prières. Fautes de l'impression gardées : « notre annonciation », « me repenti rdu », « Ave, Marie », « alarmêe », « saluér », « je vous salut », « grâtia », « suprème », « peperuit ». Les notes de bas de page (renvois « (1) ») sont rangées à la fin.
+  - après : Du 16 au 24 mars (« Elle commence le 16 mars »). Quand la fête est transférée, les neuf jours qui la précèdent (choix de l’app ; le livre n’en parle pas). Les mêmes prières chaque jour.
+- `neuvaines-1886:purification` · usage
+  - avant : Du 24 janvier au 1er février (« Elle commence le 24 janvier »). Les mêmes prières chaque jour. Les renvois aux pages du recueil (Venez, Esprit-Saint, p. 12 ; litanies, p. 16 ; oraison pour le Pape, p. 24) sont remplacés par le nom des prières. Fautes de l'impression gardées : « et de Fils », « quarante jour », « conconservions », « préservé », « Remettez vous mêmes », « qu'ils les remplisse », « cooporé », « sentites », « présentes » ; la 7e prière n'a pas d'Ave Maria dans le livre.
+  - après : Du 24 janvier au 1er février (« Elle commence le 24 janvier »). Les mêmes prières chaque jour.
+- `immaculee1855:octave-actions-de-graces` · usage
+  - avant : Les huit jours de l'octave de l'Immaculée Conception, du 8 au 15 décembre, après la neuvaine préparatoire du même manuel (« Voy. à la suite des prières, l'Exercice pour une Octave d'actions de grâces », p. 104). Chaque jour, les prières communes (prière de saint Liguori, litanies de l'Immaculée Conception, oraisons jaculatoires), puis la prière du jour (tirée de saint Éphrem) ; le dernier jour, l'hymne d'actions de grâces imitée du Te Deum, imprimée à la suite. Les notes de bas de page sont rangées à la fin ; les renvois de sources de l'hymne (numéros entre parenthèses, Pères et auteurs cités) ne sont pas recopiés. Indulgences imprimées (Pie VI, 1795 : 100 jours) : non comptées. Fautes de l'impression gardées : « Très sainte-Mère », « vclonté », « Mere », « tres-précieuse », « que'lle », « Sainte-Marie ».
+  - après : Les huit jours de l'octave de l'Immaculée Conception, du 8 au 15 décembre, après la neuvaine préparatoire du même manuel (« Voy. à la suite des prières, l'Exercice pour une Octave d'actions de grâces », p. 104). Chaque jour, les prières communes (prière de saint Liguori, litanies de l'Immaculée Conception, oraisons jaculatoires), puis la prière du jour (tirée de saint Éphrem) ; le dernier jour, l'hymne d'actions de grâces imitée du Te Deum, imprimée à la suite. Indulgences imprimées (Pie VI, 1795 : 100 jours) : non comptées.
+- `hammer1909:neuvaine-sept-douleurs` · usage
+  - avant : Chaque jour : la prière préparatoire, la méditation et la pratique du jour, l'oraison de l'Église et les litanies de la sainte Vierge, la prière du jour, un Ave Maria et l'oraison jaculatoire. Les prières des 2e-8e jours sont, mot pour mot, les sept parties de l'exercice du Cœur affligé de Marie (Pie VII), déjà dans l'app en français ancien (Beringer 1925, n° 450 ; Jardin de l'âme) : la traduction ne les répète pas, elle y renvoie ; de même l'oraison de l'Église (« Nous vous en supplions, ô Seigneur Jésus-Christ… »). Traduction de travail littérale de l'anglais (aucune édition française ancienne trouvée ; Allibert 1838 introuvable) ; l'original anglais, recopié sur l'image, est gardé dans le champ « anglais ». Aucune indulgence n'est comptée (can. 934 § 2).
+  - après : Chaque jour : la prière préparatoire, la méditation et la pratique du jour, l'oraison de l'Église et les litanies de la sainte Vierge, la prière du jour, un Ave Maria et l'oraison jaculatoire. Les prières des 2e-8e jours sont, mot pour mot, les sept parties de l'exercice du Cœur affligé de Marie (Pie VII), déjà dans l'app en français ancien (Beringer 1925, n° 450 ; Jardin de l'âme) : la traduction ne les répète pas, elle y renvoie ; de même l'oraison de l'Église (« Nous vous en supplions, ô Seigneur Jésus-Christ… »). Traduction littérale de l’anglais, faite pour l’app (non approuvée) : aucune édition française ancienne n’a été trouvée. Aucune indulgence n'est comptée (can. 934 § 2).
+- `liguori:meditations-noel-epiphanie` · usage
+  - avant : Une méditation par jour, du 25 décembre au 13 janvier, chacune suivie de ses affections et prières ; elles font suite à la neuvaine de Noël du même livre. Notes de bas de page du livre gardées en fin de partie, avec leur page. Orthographe et fautes de l'impression gardées (« Ce Dieu si grand mon souverain Seigneur », 26 déc. ; « par ces mêmes armes », 31 déc. ; guillemet non fermé, 29 déc.).
+  - après : Une méditation par jour, du 25 décembre au 13 janvier, chacune suivie de ses affections et prières ; elles font suite à la neuvaine de Noël du même livre.
+- `confreriejoseph:mois-saint-joseph` · usage
+  - avant : Chaque jour de mars : la prière préparatoire, puis la prière du jour (31 prières). Note de vente omise (« Ces prières pour le mois de St. Joseph se trouvent à l'Hospice St. Joseph… et se vendent $10 le 100 »). 17e jour : quatre fins de ligne cachées par une tache blanche du microfilm, marquées […] (A_FOURNIR). Fautes de l'impression gardées : « persecuté », « Bienheurenx », « malhenreux », « Joséph », « quels sublimes vertus », « Jèsus », « cèlébrer », « rèclamer », « éternel.. ».
+  - après : Chaque jour de mars : la prière préparatoire, puis la prière du jour (31 prières). 17e jour : quatre fins de ligne du livre sont illisibles ; elles sont marquées […].
+- `liguori1841:toujours-prier` · usage
+  - avant : Des « Prières dévotes pour obtenir les grâces nécessaires au salut », à réciter chaque jour. Note de bas de page du livre (p. 17) rendue en fin de pièce.
+  - après : Des « Prières dévotes pour obtenir les grâces nécessaires au salut », à réciter chaque jour.
+- `liguori1841:courte-priere-bonne-mort` · usage
+  - avant : « Courte prière que l'on peut dire chaque jour. » Dans le livre, elle suit la Protestation pour bien mourir, déjà dans l'app (lefebvre1870:protestation-pour-bien-mourir).
+  - après : « Courte prière que l'on peut dire chaque jour. » Dans le livre, elle suit la Protestation pour bien mourir, qui est aussi dans la bibliothèque.
+- `liguori1841:messe-leonard-port-maurice` · usage
+  - avant : Pendant la messe : la messe partagée en quatre parties, selon les quatre fins du sacrifice (adoration, satisfaction, action de grâces, demande), avec la communion spirituelle. Méthode du B. Léonard de Port-Maurice, placée par le traducteur en tête des prières de la messe. Faute de l'impression gardée : « femporels ».
+  - après : Pendant la messe : la messe partagée en quatre parties, selon les quatre fins du sacrifice (adoration, satisfaction, action de grâces, demande), avec la communion spirituelle. Méthode du B. Léonard de Port-Maurice, placée par le traducteur en tête des prières de la messe.
+- `liguori1841:aspirations-saint-sacrement` · usage
+  - avant : Vingt-six aspirations, chacune sur un verset de l'Écriture (surtout du Cantique), « avant et après la Communion, pendant la sainte Messe et à la bénédiction du Saint-Sacrement ». Fautes de l'impression gardées dans les notes latines (« postte », « afflueus », « mauet », « ui eum ») et références telles qu'imprimées.
+  - après : Vingt-six aspirations, chacune sur un verset de l'Écriture (surtout du Cantique), « avant et après la Communion, pendant la sainte Messe et à la bénédiction du Saint-Sacrement ».
+- `liguori1841:chemin-de-croix` · usage
+  - avant : Les quatorze stations : prière préparatoire, puis pour chaque station le verset, une considération, une prière d'amour et de repentir, Pater, Ave, Gloria et le quatrain « Mon Jésus, c'est pour mon amour » ; cinq Pater, Ave et Gloria au maître-autel pour finir. Indulgences mentionnées, non comptées (elles demandent un chemin de croix érigé). Fautes de l'impression gardées (« vous vez », « vore », « acablée »).
+  - après : Les quatorze stations : prière préparatoire, puis pour chaque station le verset, une considération, une prière d'amour et de repentir, Pater, Ave, Gloria et le quatrain « Mon Jésus, c'est pour mon amour » ; cinq Pater, Ave et Gloria au maître-autel pour finir. Indulgences mentionnées, non comptées (elles demandent un chemin de croix érigé).
+- `liguori1841:neuvaine-ames-du-purgatoire` · usage
+  - avant : Neuvaine pour les âmes du purgatoire, « pendant la semaine qui précède le jour des trépassés, ou pendant toute autre semaine » : courte instruction, prière avant et après chaque méditation, puis neuf jours (une peine des âmes, affections et prières, Pater, Ave et le couplet « O doux Jésus, vos épouses fidèles »). Fautes de l'impression gardées (« commment », « loin loin »).
+  - après : Neuvaine pour les âmes du purgatoire, « pendant la semaine qui précède le jour des trépassés, ou pendant toute autre semaine » : courte instruction, prière avant et après chaque méditation, puis neuf jours (une peine des âmes, affections et prières, Pater, Ave et le couplet « O doux Jésus, vos épouses fidèles »).
+- `liguori1841:litanies-sainte-trinite` · usage
+  - avant : Litanies pour le dimanche, avec verset et oraison. Abréviations de l'édition gardées.
+  - après : Litanies pour le dimanche, avec verset et oraison.
+- `liguori1841:litanies-saint-esprit` · usage
+  - avant : Litanies pour le lundi, avec verset et oraison ; abréviations de l'édition gardées.
+  - après : Litanies pour le lundi, avec verset et oraison.
+- `liguori1841:litanies-saints-anges` · usage
+  - avant : Litanies pour le mercredi, avec verset et oraison ; abréviations de l'édition gardées.
+  - après : Litanies pour le mercredi, avec verset et oraison.
+- `eudes1906:exercice-du-matin` · usage
+  - avant : Le matin : ce qu'il faut faire étant éveillé, en s'habillant, étant habillé ; cinq actes à genoux (adoration, remerciement, contrition, donation de soi-même à Notre-Seigneur, oblation à la sainte Vierge et aux Saints) ; manière de dire saintement le Pater, l'Ave, le Credo et le Confiteor (latin et français) ; bénédiction de Jésus et de Marie. Les deux notes des éditeurs de 1906 (p. 298-299) ne sont pas reprises.
+  - après : Le matin : ce qu'il faut faire étant éveillé, en s'habillant, étant habillé ; cinq actes à genoux (adoration, remerciement, contrition, donation de soi-même à Notre-Seigneur, oblation à la sainte Vierge et aux Saints) ; manière de dire saintement le Pater, l'Ave, le Credo et le Confiteor (latin et français) ; bénédiction de Jésus et de Marie.
+- `eudes1906:exercice-du-soir` · usage
+  - avant : Le soir : adoration, remerciement, examen, acte de contrition, Pater, Ave, Credo et Confiteor ; bénédiction de Jésus et de Marie ; offrande du repos ; ce qu'il faut faire en se couchant. La note des éditeurs de 1906 (p. 305) n'est pas reprise.
+  - après : Le soir : adoration, remerciement, examen, acte de contrition, Pater, Ave, Credo et Confiteor ; bénédiction de Jésus et de Marie ; offrande du repos ; ce qu'il faut faire en se couchant.
+- `eudes1905:elevation-pour-le-matin` · usage
+  - avant : Le matin : adoration, remerciement de la nuit, offrande de soi et de toutes ses actions, acceptation des peines de la journée, renoncement aux tentations. Plus développée que les actes du matin de l'Exercice de piété (eudes1906:exercice-du-matin).
+  - après : Le matin : adoration, remerciement de la nuit, offrande de soi et de toutes ses actions, acceptation des peines de la journée, renoncement aux tentations. Plus développée que les actes du matin de l'Exercice de piété (« Exercice pour le matin (saint Jean Eudes, Exercice de piété) »).
+- `eudes1905:exercice-pour-le-soir` · usage
+  - avant : Le soir, un quart d'heure à genoux : exercice de remerciement, examen de conscience, actes de contrition, offrande du repos, prière en se couchant. Rédaction plus ample que l'exercice du soir de l'Exercice de piété (eudes1906:exercice-du-soir).
+  - après : Le soir, un quart d'heure à genoux : exercice de remerciement, examen de conscience, actes de contrition, offrande du repos, prière en se couchant. Rédaction plus ample que l'exercice du soir de l'Exercice de piété (« Exercice pour le soir (saint Jean Eudes, Exercice de piété) »).
+- `eudes1905:demander-la-contrition` · usage
+  - avant : Pour la confession ou quand on est tombé : prière pour obtenir la contrition, puis onze actes de contrition et l'acte du publicain. Autre rédaction que l'acte de contrition de l'Exercice de piété (eudes1906:confession-et-communion).
+  - après : Pour la confession ou quand on est tombé : prière pour obtenir la contrition, puis onze actes de contrition et l'acte du publicain. Autre rédaction que l'acte de contrition de l'Exercice de piété (« Exercice pour la confession et la communion (saint Jean Eudes, Exercice de piété) »).
+- `eudes1905:elevation-apres-la-communion` · usage
+  - avant : Après la communion : adoration, action de grâces, donation de soi-même, prière pour les personnes recommandées (N.N.). Le paragraphe qui suit (médaille des indulgences de saint Charles) et les trois actes du § XXI (déjà eudes1906:trois-actes-en-tout-temps) ne sont pas repris.
+  - après : Après la communion : adoration, action de grâces, donation de soi-même, prière pour les personnes recommandées (N.N.). Le paragraphe qui suit (médaille des indulgences de saint Charles) et les trois actes du § XXI (déjà « Trois actes d'adoration, d'oblation et d'amour vers Jésus ; oraison à la sainte Vierge ; élévation sur les mystères de Jésus (saint Jean Eudes, Exercice de piété) ») ne sont pas repris.
+- `gautier1897:au-lever-du-jour` · usage
+  - avant : Au réveil et au lever : prières du Thesaurus precum, de l'Enchiridion de 1599, d'un troubadour, de manuscrits des XVe-XVIe siècles ; Ave paraphrasé mot à mot. Les références de Gautier (manuscrits, éditions) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Au réveil et au lever : prières du Thesaurus precum, de l'Enchiridion de 1599, d'un troubadour, de manuscrits des XVe-XVIe siècles ; Ave paraphrasé mot à mot.
+- `gautier1897:prieres-du-matin` · usage
+  - avant : Le matin : six prières tirées de livres d'Heures et de manuscrits du moyen âge (dont la prière à la Vierge des Prières du bon roi Charles V), suivies du Pater, de l'Ave, du Credo et du Confiteor. Les références de Gautier (manuscrits, éditions) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le matin : six prières tirées de livres d'Heures et de manuscrits du moyen âge (dont la prière à la Vierge des Prières du bon roi Charles V), suivies du Pater, de l'Ave, du Credo et du Confiteor.
+- `gautier1897:autres-prieres-du-matin` · usage
+  - avant : Le matin : prières tirées des Officia per ferias attribués à Alcuin, de saint Thomas d'Aquin, de l'Obsecro te des livres d'Heures, d'une prière attribuée à saint Grégoire le Grand. Les références de Gautier (manuscrits, éditions) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le matin : prières tirées des Officia per ferias attribués à Alcuin, de saint Thomas d'Aquin, de l'Obsecro te des livres d'Heures, d'une prière attribuée à saint Grégoire le Grand.
+- `gautier1897:prieres-pendant-la-messe` · usage
+  - avant : Pendant la Messe : en entrant à l'église ; méditation pour l'espace d'une basse Messe ; humiliations pour chaque jour de la semaine ; prières au bas de l'autel, au Confiteor, au Gloria, à la Collecte, à l'Épître, au Credo, à l'Offertoire, à l'Orate fratres, au Sanctus, à l'Élévation, au Memento, à l'Agnus Dei, à la Communion, aux dernières oraisons et après la Messe. Les références de Gautier (manuscrits, éditions) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Pendant la Messe : en entrant à l'église ; méditation pour l'espace d'une basse Messe ; humiliations pour chaque jour de la semaine ; prières au bas de l'autel, au Confiteor, au Gloria, à la Collecte, à l'Épître, au Credo, à l'Offertoire, à l'Orate fratres, au Sanctus, à l'Élévation, au Memento, à l'Agnus Dei, à la Communion, aux dernières oraisons et après la Messe.
+- `gautier1897:prieres-confession-communion` · usage
+  - avant : Pour la confession : la grande prière de saint Anselme à la Vierge et l'O intemerata des livres d'Heures ; pour la communion : prières d'un livre d'Heures de 1631, de saint Éphrem, du XVe et du XVIe siècle. Les références de Gautier (manuscrits, éditions) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Pour la confession : la grande prière de saint Anselme à la Vierge et l'O intemerata des livres d'Heures ; pour la communion : prières d'un livre d'Heures de 1631, de saint Éphrem, du XVe et du XVIe siècle.
+- `gautier1897:prieres-pendant-la-journee` · usage
+  - avant : Durant la journée : les sept Heures de la Passion vues par la Vierge (avec un Ave Maria à chacune), salutations à Marie, longue litanie « le Seigneur est avec vous » (versets choisis), méditation attribuée à Érasme, bénédicité. Les références de Gautier (manuscrits, éditions) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Durant la journée : les sept Heures de la Passion vues par la Vierge (avec un Ave Maria à chacune), salutations à Marie, longue litanie « le Seigneur est avec vous » (versets choisis), méditation attribuée à Érasme, bénédicité.
+- `gautier1897:prieres-du-soir` · usage
+  - avant : Le soir : prière universelle de saint Laurent Justinien, prière à la Vierge qui a servi aux rois de France, prières à l'Ange gardien, à saint Joseph et à sainte Anne, saluts du soir, prières au coucher et à l'endormissement. Les références de Gautier (manuscrits, éditions) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le soir : prière universelle de saint Laurent Justinien, prière à la Vierge qui a servi aux rois de France, prières à l'Ange gardien, à saint Joseph et à sainte Anne, saluts du soir, prières au coucher et à l'endormissement.
+- `bonaventure1846:psautier-dimanche-matines-laudes-prime` · usage
+  - avant : Office marial du dimanche selon le Psautier attribué à saint Bonaventure, distribué en heures : à Matines, hymne, oraison, psaumes 1-3 et cantique imité du Te Deum ; à Laudes, psaumes 4-5, cantique imité du Benedicite et prière ; à Prime, psaumes 6-8, symbole imité de celui de saint Athanase et prière. Suite du dimanche (Tierce à Complies) et autres jours de la semaine : pièces bonaventure1846:psautier-*.
+  - après : Office marial du dimanche selon le Psautier attribué à saint Bonaventure, distribué en heures : à Matines, hymne, oraison, psaumes 1-3 et cantique imité du Te Deum ; à Laudes, psaumes 4-5, cantique imité du Benedicite et prière ; à Prime, psaumes 6-8, symbole imité de celui de saint Athanase et prière. Suite du dimanche (Tierce à Complies) et autres jours de la semaine : dans les pièces suivantes.
+- `anselme1848:meditation-23-ame-miroir-de-la-divinite` · usage
+  - avant : Méditation philosophique sur l'âme image de la Trinité, son immortalité et sa fin, et sur la foi vivante par l'amour. Note du traducteur : « Cette méditation a été empruntée par le traducteur au Monologium de S. Anselme » ; il s'est servi de la traduction de M. Bouchitté, « en y faisant quelques légères modifications ». Note de la p. 327, non reprise dans le texte : « On voit par là que S. Anselme fait réserve pour l'éternité de la liberté de l'âme humaine, et que l'amour mutuel de la créature et du Créateur lui paraît librement demandé comme librement accordé. »
+  - après : Méditation philosophique sur l'âme image de la Trinité, son immortalité et sa fin, et sur la foi vivante par l'amour. Note du traducteur : « Cette méditation a été empruntée par le traducteur au Monologium de S. Anselme » ; il s'est servi de la traduction de M. Bouchitté, « en y faisant quelques légères modifications ».
+- `anselme1848:meditation-16-bienfaits-passes` · usage
+  - avant : Méditation adressée à une vierge consacrée : la vie de Jésus-Christ, de l'Annonciation à la Résurrection, parcourue comme suite de bienfaits à aimer et à imiter. Note du traducteur : « S. Anselme a écrit les trois méditations suivantes pour sa sœur » Richéra ; « dans l'original elles n'en formaient primitivement qu'une seule ». Les notes du traducteur (dont de longs extraits de Ludolphe le Chartreux, de S. Ambroise et de S. Augustin) ne sont pas reprises dans le texte. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).
+  - après : Méditation adressée à une vierge consacrée : la vie de Jésus-Christ, de l'Annonciation à la Résurrection, parcourue comme suite de bienfaits à aimer et à imiter. Note du traducteur : « S. Anselme a écrit les trois méditations suivantes pour sa sœur » Richéra ; « dans l'original elles n'en formaient primitivement qu'une seule ». Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).
+- `anselme1848:meditation-15-manuel-amour-de-dieu` · usage
+  - avant : Préface et huit chapitres : l'essence de Dieu, les désirs de l'âme qui le cherche, la joie du Paradis et la consolation de l'âme affligée. Les notes du traducteur (p. 210-212) ne sont pas reprises dans le texte. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).
+  - après : Préface et huit chapitres : l'essence de Dieu, les désirs de l'âme qui le cherche, la joie du Paradis et la consolation de l'âme affligée. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).
+- `anselme1848:t2-meditation-73-a-saint-dunstan` · usage
+  - avant : Prière à saint Dunstan pour une âme accusée devant le jugement de Dieu. La notice du traducteur sur saint Dunstan (« Notes et éclaircissements », p. 367-370) n'est pas reprise. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).
+  - après : Prière à saint Dunstan pour une âme accusée devant le jugement de Dieu. Méditation donnée à saint Anselme par l'édition de 1848 (l'attribution de plusieurs Méditations est discutée).
+- `gautier1897:semaine-dimanche` · usage
+  - avant : Le dimanche : la Vierge dans la liturgie romaine, prière tissée des textes du Missel et du Bréviaire, puis salutations tirées d'une homélie de saint Germain (leçons de l'Office de l'Immaculée Conception). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le dimanche : la Vierge dans la liturgie romaine, prière tissée des textes du Missel et du Bréviaire, puis salutations tirées d'une homélie de saint Germain (leçons de l'Office de l'Immaculée Conception).
+- `gautier1897:semaine-lundi` · usage
+  - avant : Le lundi : préface de l'Assomption du Missale gothicum (liturgie gallicane ancienne, VIIe-VIIIe siècles), Ève et Marie. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le lundi : préface de l'Assomption du Missale gothicum (liturgie gallicane ancienne, VIIe-VIIIe siècles), Ève et Marie.
+- `gautier1897:semaine-mardi` · usage
+  - avant : Le mardi : préface ambrosienne du sixième dimanche de l'Avent et versets des préfaces de la Nativité et de la Présentation. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le mardi : préface ambrosienne du sixième dimanche de l'Avent et versets des préfaces de la Nativité et de la Présentation.
+- `gautier1897:semaine-mercredi` · usage
+  - avant : Le mercredi : deux prières de la fête de l'Assomption dans la liturgie mozarabe, pour l'Église et pour obtenir la béatitude. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le mercredi : deux prières de la fête de l'Assomption dans la liturgie mozarabe, pour l'Église et pour obtenir la béatitude.
+- `gautier1897:semaine-jeudi` · usage
+  - avant : Le jeudi : mémoire de la Vierge dans les liturgies de saint Jacques, de saint Basile d'Alexandrie, de saint Ignace, de saint Jean Chrysostome et le canon éthiopien (d'après Renaudot). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses (« Renandot », p. 133, ainsi imprimé).
+  - après : Le jeudi : mémoire de la Vierge dans les liturgies de saint Jacques, de saint Basile d'Alexandrie, de saint Ignace, de saint Jean Chrysostome et le canon éthiopien (d'après Renaudot).
+- `gautier1897:semaine-vendredi` · usage
+  - avant : Le vendredi : tropaires des offices des défunts de l'Euchologe de Goar et theotokia de l'office gréco-slave des saints Pierre et Paul, puis prière à Marie immaculée pour le retour de l'Église gréco-russe à l'unité catholique (textes réunis par le P. Tondini). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le vendredi : tropaires des offices des défunts de l'Euchologe de Goar et theotokia de l'office gréco-slave des saints Pierre et Paul, puis prière à Marie immaculée pour le retour de l'Église gréco-russe à l'unité catholique (textes réunis par le P. Tondini).
+- `gautier1897:semaine-samedi` · usage
+  - avant : Le samedi : prière de la liturgie arménienne par l'intercession de la Mère de Dieu, et louange de son incorruptibilité (d'après le Codex mysterii missæ Armenorum, Rome, 1677). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Le samedi : prière de la liturgie arménienne par l'intercession de la Mère de Dieu, et louange de son incorruptibilité (d'après le Codex mysterii missæ Armenorum, Rome, 1677).
+- `gautier1897:mai-01` · usage
+  - avant : Mois de Marie, 1er mai : la Vierge prédestinée, annoncée par les prophètes et les figures de l'ancienne loi, attendue des païens ; l'Immaculée Conception (citations du P. Faber). Prière en forme de méditation, de la plume de Gautier ; ses références sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 1er mai : la Vierge prédestinée, annoncée par les prophètes et les figures de l'ancienne loi, attendue des païens ; l'Immaculée Conception (citations du P. Faber). Prière en forme de méditation, de la plume de Gautier.
+- `gautier1897:mai-02-03` · usage
+  - avant : Mois de Marie, 2 et 3 mai (une prière en deux parties) : l'Annonciation, la Visitation, Bethléem, Nazareth, Cana, le Calvaire, la mort et l'Assomption de la Vierge, avec des citations de Bossuet, du P. Faber et de Louis Veuillot. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 2 et 3 mai (une prière en deux parties) : l'Annonciation, la Visitation, Bethléem, Nazareth, Cana, le Calvaire, la mort et l'Assomption de la Vierge, avec des citations de Bossuet, du P. Faber et de Louis Veuillot.
+- `gautier1897:mai-04` · usage
+  - avant : Mois de Marie, 4 mai : les images de la Vierge dans les catacombes romaines (cimetière de Priscille, saints Pierre et Marcellin). Les références de Gautier (Rochette, Perret, Martigny, Wolter, de Rossi) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 4 mai : les images de la Vierge dans les catacombes romaines (cimetière de Priscille, saints Pierre et Marcellin).
+- `gautier1897:mai-05` · usage
+  - avant : Mois de Marie, 5 mai : mémoire de la Vierge dans les liturgies de saint Xyste et de saint Pierre, la liturgie copte, l'Ordo des Syriens jacobites et une préface gallicane de l'Assomption. Les références de Gautier (Renaudot, Assemani, Pitra) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 5 mai : mémoire de la Vierge dans les liturgies de saint Xyste et de saint Pierre, la liturgie copte, l'Ordo des Syriens jacobites et une préface gallicane de l'Assomption.
+- `gautier1897:mai-06` · usage
+  - avant : Mois de Marie, 6 mai : la paix de l'Église et les Pères latins ; « voix de saint Augustin » (passages réunis et mis en style direct par Gautier) et « voix de saint Ambroise » (De Virginibus, trad. Duranti de Bonrecueil, 1729). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 6 mai : la paix de l'Église et les Pères latins ; « voix de saint Augustin » (passages réunis et mis en style direct par Gautier) et « voix de saint Ambroise » (De Virginibus, trad. Duranti de Bonrecueil, 1729).
+- `gautier1897:mai-07` · usage
+  - avant : Mois de Marie, 7 mai : « voix de saint Éphrem » (sermon des louanges de la Mère de Dieu, traduction de Gautier) et « voix de saint Épiphane » (trad. d'Aug. Nicolas). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 7 mai : « voix de saint Éphrem » (sermon des louanges de la Mère de Dieu, traduction de Gautier) et « voix de saint Épiphane » (trad. d'Aug. Nicolas).
+- `gautier1897:mai-08` · usage
+  - avant : Mois de Marie, 8 mai : les invasions, saint Pierre Chrysologue, le concile d'Éphèse et la maternité divine, puis le discours de saint Cyrille d'Alexandrie à la première session du concile (431). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 8 mai : les invasions, saint Pierre Chrysologue, le concile d'Éphèse et la maternité divine, puis le discours de saint Cyrille d'Alexandrie à la première session du concile (431).
+- `gautier1897:mai-10` · usage
+  - avant : Mois de Marie, 10 mai : l'art roman et les louanges de la Vierge au XIe siècle ; titres de la Vierge tirés par Gautier de l'Index Marianus de la Patrologie de Migne (saint Anselme, saint Pierre Damien, saint Anselme de Lucques, saint Bruno, Arnould, Raoul Ardent, Fulbert). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 10 mai : l'art roman et les louanges de la Vierge au XIe siècle ; titres de la Vierge tirés par Gautier de l'Index Marianus de la Patrologie de Migne (saint Anselme, saint Pierre Damien, saint Anselme de Lucques, saint Bruno, Arnould, Raoul Ardent, Fulbert).
+- `gautier1897:mai-12` · usage
+  - avant : Mois de Marie, 12 mai : saint Bernard, l'école de Saint-Victor, Adam de Saint-Victor, les croisades, l'art roman, les trouvères et la Chanson de Roland. Prière en forme de méditation, de la plume de Gautier. (Le 11 mai de Gautier, p. 205-215, n'est pas repris : c'est la grande prière de saint Anselme « Maria, tu illa maxima », déjà dans l'app sous la traduction de Denain, `anselme1848:t2-meditation-52-merites-et-grandeurs-de-marie`.)
+  - après : Mois de Marie, 12 mai : saint Bernard, l'école de Saint-Victor, Adam de Saint-Victor, les croisades, l'art roman, les trouvères et la Chanson de Roland. Prière en forme de méditation, de la plume de Gautier.
+- `gautier1897:mai-13` · usage
+  - avant : Mois de Marie, 13 mai : titres de la Vierge chez saint Bernard, Richard et Hugues de Saint-Victor, saint Amédée de Lausanne, Rupert, Honoré d'Autun, Pierre de Blois, Philippe de Harveng, Pierre de Celles et Gueric, tirés par Gautier de l'Index Marianus de Migne. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 13 mai : titres de la Vierge chez saint Bernard, Richard et Hugues de Saint-Victor, saint Amédée de Lausanne, Rupert, Honoré d'Autun, Pierre de Blois, Philippe de Harveng, Pierre de Celles et Gueric, tirés par Gautier de l'Index Marianus de Migne.
+- `gautier1897:mai-14` · usage
+  - avant : Mois de Marie, 14 mai : les proses du moyen âge, puis la prose de Noël « Ante thorum virginalem » attribuée à Adam de Saint-Victor, traduite par Gautier (qui l'avait publiée en 1858). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 14 mai : les proses du moyen âge, puis la prose de Noël « Ante thorum virginalem » attribuée à Adam de Saint-Victor, traduite par Gautier (qui l'avait publiée en 1858).
+- `gautier1897:mai-15` · usage
+  - avant : Mois de Marie, 15 mai : saint Louis et Blanche de Castille, saint François et saint Dominique, sainte Élisabeth de Hongrie, les cathédrales gothiques, le Stabat. Prière en forme de méditation, de la plume de Gautier. Page 229 : le scan rogne la marge gauche des six premières lignes ; les lettres perdues sont marquées […] (voir A_FOURNIR.md).
+  - après : Mois de Marie, 15 mai : saint Louis et Blanche de Castille, saint François et saint Dominique, sainte Élisabeth de Hongrie, les cathédrales gothiques, le Stabat. Prière en forme de méditation, de la plume de Gautier. Page 229 : quelques lettres du livre sont perdues ; elles sont marquées […].
+- `gautier1897:mai-16` · usage
+  - avant : Mois de Marie, 16 mai : prière d'introduction de Gautier, puis un « abrégé vivant » du Traité de l'Ave Maria de saint Thomas d'Aquin (Opera minora), adressé à la Vierge ; la note de Gautier sur le passage relatif à la Conception est gardée. Page 237 : la marge gauche des huit premières lignes est perdue dans le pli du scan ; les lettres perdues sont marquées […] (voir A_FOURNIR.md).
+  - après : Mois de Marie, 16 mai : prière d'introduction de Gautier, puis un « abrégé vivant » du Traité de l'Ave Maria de saint Thomas d'Aquin (Opera minora), adressé à la Vierge ; la note de Gautier sur le passage relatif à la Conception est gardée. Page 237 : quelques lettres du livre sont perdues ; elles sont marquées […].
+- `gautier1897:mai-19` · usage
+  - avant : Mois de Marie, 19 mai : prière de Gautier sur les trouvères, puis trois chants à la Vierge des trouvères, rendus en prose par Gautier (manuscrit de Berne, XIIIe siècle, folios 3 et XXVI ; Bibl. nat., Fr. 847, « On doit la mère de Dieu honorer »). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 19 mai : prière de Gautier sur les trouvères, puis trois chants à la Vierge des trouvères, rendus en prose par Gautier (manuscrit de Berne, XIIIe siècle, folios 3 et XXVI ; Bibl. nat., Fr. 847, « On doit la mère de Dieu honorer »).
+- `gautier1897:mai-20` · usage
+  - avant : Mois de Marie, 20 mai : prière de Gautier sur les troubadours, puis prières des troubadours rendues en prose par Gautier : Pierre de Corbiac (« Domna dels Angels regina »), Lanfranc Cigala, Perdigon, Pierre Cardinal, Guillaume d'Autpol. Les références de Gautier (Rochegude, Raynouard) sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 20 mai : prière de Gautier sur les troubadours, puis prières des troubadours rendues en prose par Gautier : Pierre de Corbiac (« Domna dels Angels regina »), Lanfranc Cigala, Perdigon, Pierre Cardinal, Guillaume d'Autpol.
+- `gautier1897:mai-21` · usage
+  - avant : Mois de Marie, 21 mai : prière de Gautier, puis deux poésies latines rendues en prose par Gautier : « Ave Virgo gloriosa » (Bibl. de Genève, 30 a, XIIIe siècle) et « Rosæ pulchritudini recte comparata » (Bibl. nat., Lat. 1196, XIVe siècle). Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 21 mai : prière de Gautier, puis deux poésies latines rendues en prose par Gautier : « Ave Virgo gloriosa » (Bibl. de Genève, 30 a, XIIIe siècle) et « Rosæ pulchritudini recte comparata » (Bibl. nat., Lat. 1196, XIVe siècle).
+- `gautier1897:mai-23` · usage
+  - avant : Mois de Marie, 23 mai : prière de Gautier sur les Livres d'heures, puis « Les quinze joies de Notre Dame », chacune suivie d'un Ave Maria (Bibl. Sainte-Geneviève, BB. L. 59, et Arsenal, T. L. 332, XIVe siècle ; Heures à l'usage de Langres, Simon Vostre), rendues par Gautier. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Mois de Marie, 23 mai : prière de Gautier sur les Livres d'heures, puis « Les quinze joies de Notre Dame », chacune suivie d'un Ave Maria (Bibl. Sainte-Geneviève, BB. L. 59, et Arsenal, T. L. 332, XIVe siècle ; Heures à l'usage de Langres, Simon Vostre), rendues par Gautier.
+- `gautier1897:mai-24` · usage
+  - avant : Mois de Marie, 24 mai : prière de Gautier sur la dévotion de Jeanne d'Arc à la Vierge, pour la France, puis la « Ballade que Villon fit, à la requête de sa mère, pour prier Notre-Dame », rendue en prose par Gautier (refrain « En cette foi je veux vivre et mourir » ; trois vers omis par Gautier, note gardée). Les astérisques qui séparent les couplets ne sont pas repris.
+  - après : Mois de Marie, 24 mai : prière de Gautier sur la dévotion de Jeanne d'Arc à la Vierge, pour la France, puis la « Ballade que Villon fit, à la requête de sa mère, pour prier Notre-Dame », rendue en prose par Gautier (refrain « En cette foi je veux vivre et mourir » ; trois vers omis par Gautier, note gardée).
+- `gautier1897:mai-25` · usage
+  - avant : Mois de Marie, 25 mai : prière de Gautier, puis deux prières de Gerson rendues par Gautier : « A la mère et au fils » (Œuvres, Anvers, 1706, III, 522) et une prière pour la fête du mariage de la Vierge et de saint Joseph (même édition, III, 864 : dernier chiffre abîmé sur le scan, lu 4).
+  - après : Mois de Marie, 25 mai : prière de Gautier, puis deux prières de Gerson rendues par Gautier : « A la mère et au fils » (Œuvres, Anvers, 1706, III, 522) et une prière pour la fête du mariage de la Vierge et de saint Joseph (même édition, III, 864).
+- `gautier1897:mai-26-27` · usage
+  - avant : Mois de Marie, 26 et 27 mai : prière de Gautier pour le retour des protestants, puis la prière de la bienheureuse Jeanne de Valois (1505, d'après Pierquin de Gembloux et Paul Viollet). « Les trois Ave » (p. 275-277, Bibl. Sainte-Geneviève, incunable du XVIe siècle) ne sont pas repris : c'est la triple salutation révélée à sainte Mechtilde, déjà dans l'app sous une autre traduction (`gertrude:trois-ave-bonne-mort`).
+  - après : Mois de Marie, 26 et 27 mai : prière de Gautier pour le retour des protestants, puis la prière de la bienheureuse Jeanne de Valois (1505, d'après Pierquin de Gembloux et Paul Viollet). « Les trois Ave » (p. 275-277, Bibl. Sainte-Geneviève, incunable du XVIe siècle) ne sont pas repris : c'est la triple salutation révélée à sainte Mechtilde, qui est aussi dans la bibliothèque sous une autre traduction.
+- `gautier1897:mai-28` · usage
+  - avant : Mois de Marie, 28 mai : prière de Gautier (le vœu de Louis XIII, cité dans ses termes ; saint François de Sales, Bossuet, les Ordres nouveaux), puis trois prières tirées de Bossuet : péroraison du premier sermon pour l'Assomption, fragment d'un sermon pour l'Annonciation, péroraison pour la fête du Rosaire. P. 278 : « monumen » ainsi imprimé (lettre tombée) ; p. 283 : « appuyé[e] », dernière lettre sous une tache du scan.
+  - après : Mois de Marie, 28 mai : prière de Gautier (le vœu de Louis XIII, cité dans ses termes ; saint François de Sales, Bossuet, les Ordres nouveaux), puis trois prières tirées de Bossuet : péroraison du premier sermon pour l'Assomption, fragment d'un sermon pour l'Annonciation, péroraison pour la fête du Rosaire.
+- `gautier1897:annee-immaculee-conception` · usage
+  - avant : Fête de l'Immaculée Conception (8 décembre) : prière de Gautier, résumé du livre du cardinal Gousset sur la croyance de l'Église touchant l'Immaculée Conception (témoins du XVe siècle aux temps apostoliques), terminé par la définition et la prière de la bulle Ineffabilis. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Fête de l'Immaculée Conception (8 décembre) : prière de Gautier, résumé du livre du cardinal Gousset sur la croyance de l'Église touchant l'Immaculée Conception (témoins du XVe siècle aux temps apostoliques), terminé par la définition et la prière de la bulle Ineffabilis.
+- `gautier1897:annee-nativite` · usage
+  - avant : Fête de la Nativité de la Vierge (8 septembre) : courte prière d'après le P. Faber (le Saint Sacrement, I, 179-180). La première prière de Gautier pour cette fête (p. 314-315, « Être digne de vous louer », attribuée à saint Anselme) n'est pas reprise : c'est la Méditation LVI de Denain, déjà dans l'app (`anselme1848:t2-meditation-56-fete-de-la-nativite-de-marie`).
+  - après : Fête de la Nativité de la Vierge (8 septembre) : courte prière d'après le P. Faber (le Saint Sacrement, I, 179-180). La première prière de Gautier pour cette fête (p. 314-315, « Être digne de vous louer », attribuée à saint Anselme) n'est pas reprise : c'est la Méditation LVI de Denain, qui est aussi dans la bibliothèque.
+- `gautier1897:annee-sept-douleurs` · usage
+  - avant : Fête des sept Douleurs (vendredi de la Passion) : sept salutations et prières au nom des sept glaives de douleur (Bibl. nat., Lat. 1196, XIVe siècle), puis les sept Joies de la Vierge (Bibl. nat., Lat. 10528, XIVe siècle). Les astérisques qui séparent les douleurs ne sont pas repris.
+  - après : Fête des sept Douleurs (vendredi de la Passion) : sept salutations et prières au nom des sept glaives de douleur (Bibl. nat., Lat. 1196, XIVe siècle), puis les sept Joies de la Vierge (Bibl. nat., Lat. 10528, XIVe siècle).
+- `gautier1897:vie-douleurs-privees` · usage
+  - avant : Prières à la Vierge dans les douleurs privées, tirées de manuscrits (Mazarine, Bibl. nat., Sainte-Geneviève, Xe-XVIe siècles) et du rituel grec (canons pour les malades, les défunts et les enfants morts, d'après l'Euchologe de Goar), traduites par Gautier. Les références de Gautier sont gardées telles qu'imprimées, entre parenthèses.
+  - après : Prières à la Vierge dans les douleurs privées, tirées de manuscrits (Mazarine, Bibl. nat., Sainte-Geneviève, Xe-XVIe siècles) et du rituel grec (canons pour les malades, les défunts et les enfants morts, d'après l'Euchologe de Goar), traduites par Gautier.
+- `alcantara1867:resignation` · usage
+  - avant : IIIe partie : abandon à la volonté de Dieu, et prière à ajouter sous la menace de l'adversité. Dans cette dernière, un mot manque à l'impression (« je l'accepterai de votre » / « avec une entière bonne volonté », p. 111-112) : gardé tel quel.
+  - après : IIIe partie : abandon à la volonté de Dieu, et prière à ajouter sous la menace de l'adversité. Dans cette dernière, un mot manque dans le livre (« je l'accepterai de votre » / « avec une entière bonne volonté », p. 111-112).
+- `thomas1921:action-de-graces` · usage
+  - avant : « Oratio de gratiarum actione » (Laudo, glorifico, benedico te), latin en regard. P. 91 : « je rends grâces », j abîmé à l'impression, lu d'après le sens et le latin « gratias ago ».
+  - après : « Oratio de gratiarum actione » (Laudo, glorifico, benedico te), latin en regard.
+- `thomas1921:a-la-sainte-vierge` · usage
+  - avant : « Oratio ad B. Virginem Mariam » (O beatissima et dulcissima Virgo Maria), latin en regard ; deux notes du traducteur sur l'Ordre de saint Dominique gardées. Coquille du latin gardée : « cum patienta » (p. 94).
+  - après : « Oratio ad B. Virginem Mariam » (O beatissima et dulcissima Virgo Maria), latin en regard ; deux notes du traducteur sur l'Ordre de saint Dominique gardées.
+- `thomas1921:pange-lingua` · usage
+  - avant : Hymne « Pange, lingua, gloriosi » (avec le Tantum ergo), latin en regard. Le vers « Fitque Sanguis Christi merum » est rendu dans l'édition par « Du vin devient le corps du Christ » : texte gardé tel quel.
+  - après : Hymne « Pange, lingua, gloriosi » (avec le Tantum ergo), latin en regard. Le vers « Fitque Sanguis Christi merum » est rendu dans l'édition par « Du vin devient le corps du Christ ».
+- `thomas1921:lauda-sion` · usage
+  - avant : Séquence « Lauda, Sion, Salvatorem », latin en regard. La strophe « Mors est malis, vita bonis » est rendue dans l'édition par « Il est aux mauvais, aux bons » (mots omis à l'impression) : texte gardé tel quel.
+  - après : Séquence « Lauda, Sion, Salvatorem », latin en regard. La strophe « Mors est malis, vita bonis » est rendue dans l'édition par « Il est aux mauvais, aux bons » (des mots manquent dans le livre).
+- `liberprecum1857:chrysostome` · titre
+  - avant : Prière de saint Jean Chrysostome (« Domine Deus meus, magnus et terribilis ») (traduction de travail, non approuvée, à relire)
+  - après : Prière de saint Jean Chrysostome (« Domine Deus meus, magnus et terribilis ») (traduction non approuvée)
+- `liberprecum1857:chrysostome` · usage
+  - avant : Prière de saint Jean Chrysostome : action de grâces pour les bienfaits reçus depuis le sein maternel, confession des péchés, pensée de la mort et du jugement, confiance en la miséricorde, demandes pour soi, pour ceux qui nous aiment, pour le père spirituel et les frères, et pour les défunts ; elle s'achève par l'intercession de la Mère de Dieu. En tête de la IIe partie, l'édition note que le prêtre peut dire, s'il le veut, celles des prières qui suivent qu'il choisira, en action de grâces (après la messe). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Prière de saint Jean Chrysostome : action de grâces pour les bienfaits reçus depuis le sein maternel, confession des péchés, pensée de la mort et du jugement, confiance en la miséricorde, demandes pour soi, pour ceux qui nous aiment, pour le père spirituel et les frères, et pour les défunts ; elle s'achève par l'intercession de la Mère de Dieu. En tête de la IIe partie, l'édition note que le prêtre peut dire, s'il le veut, celles des prières qui suivent qu'il choisira, en action de grâces (après la messe). Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:augustin` · titre
+  - avant : Prières de saint Augustin (traduction de travail, non approuvée, à relire)
+  - après : Prières de saint Augustin (traduction non approuvée)
+- `liberprecum1857:augustin` · usage
+  - avant : Huit prières de saint Augustin réunies par l'éditeur : action de grâces pour la rémission des péchés ; « Qui me donnera de me reposer en vous ? » ; prière à Dieu (« Deus universitatis conditor ») ; invocation pour la réforme des mœurs et de la vie ; prière pour demander la dévotion en traitant les saints mystères ; prière à la sainte Trinité ; « Salva me, Domine » ; prière pour demander le saint amour (« Tard je vous ai aimé »). Les titres sont ceux de l'édition ; l'édition ne donne pas les œuvres d'où elles sont tirées. Dans la prière à Dieu, l'édition imprime « parum » (pour « purum ») : traduit « pur ». Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Huit prières de saint Augustin réunies par l'éditeur : action de grâces pour la rémission des péchés ; « Qui me donnera de me reposer en vous ? » ; prière à Dieu (« Deus universitatis conditor ») ; invocation pour la réforme des mœurs et de la vie ; prière pour demander la dévotion en traitant les saints mystères ; prière à la sainte Trinité ; « Salva me, Domine » ; prière pour demander le saint amour (« Tard je vous ai aimé »). Les titres sont ceux de l'édition ; l'édition ne donne pas les œuvres d'où elles sont tirées. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:libellus-precum` · titre
+  - avant : Prières tirées du Libellus precum (saints Hilaire, Jean l'Évangéliste, Martin, Ambroise, Jérôme, Éphrem, Grégoire, Isidore, Eugène ; défunts, voyageurs) (traduction de travail, non approuvée, à relire)
+  - après : Prières tirées du Libellus precum (saints Hilaire, Jean l'Évangéliste, Martin, Ambroise, Jérôme, Éphrem, Grégoire, Isidore, Eugène ; défunts, voyageurs) (traduction non approuvée)
+- `liberprecum1857:libellus-precum` · usage
+  - avant : Section « Orationes variae ex libro cui titulus : Libellus precum, desumptae » : prières de saint Hilaire pour conserver la foi, de saint Jean l'Évangéliste, de saint Martin dans le péril, de saint Ambroise, de saint Jérôme pour obtenir les vertus, de saint Éphrem, de saint Grégoire en action de grâces, de saint Isidore pour tous les chrétiens ; pour les proches et les fidèles défunts, pour un défunt (suivie d'une invocation de tous les saints tirée, selon l'édition, du livre de saint Jérôme sur leurs fêtes) ; prière en vers de l'évêque Eugène ; contre l'envie des hommes ; pour la rémission des péchés (longue confession) ; pour les voyageurs. Titres de l'édition. Dans la prière de saint Hilaire, la phrase latine (« qui ex te per unigenitum est, promerear ») est imprimée ainsi entre les p. 132 et 133 ; la traduction suit ce texte. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Section « Orationes variae ex libro cui titulus : Libellus precum, desumptae » : prières de saint Hilaire pour conserver la foi, de saint Jean l'Évangéliste, de saint Martin dans le péril, de saint Ambroise, de saint Jérôme pour obtenir les vertus, de saint Éphrem, de saint Grégoire en action de grâces, de saint Isidore pour tous les chrétiens ; pour les proches et les fidèles défunts, pour un défunt (suivie d'une invocation de tous les saints tirée, selon l'édition, du livre de saint Jérôme sur leurs fêtes) ; prière en vers de l'évêque Eugène ; contre l'envie des hommes ; pour la rémission des péchés (longue confession) ; pour les voyageurs. Titres de l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:usu-psalmorum` · titre
+  - avant : Prières tirées du livre « De usu psalmorum » (treize offices de versets et d'oraisons) (traduction de travail, non approuvée, à relire)
+  - après : Prières tirées du livre « De usu psalmorum » (treize offices de versets et d'oraisons) (traduction non approuvée)
+- `liberprecum1857:usu-psalmorum` · usage
+  - avant : Section « Orationes ex libro cui titulus : de usu psalmorum, desumptae » : treize petits offices, faits chacun de versets des psaumes (« Versus ») et d'oraisons, pour adorer et rendre grâces, louer Dieu, la pénitence, demander les vertus, la contemplation de la patrie céleste (avec une note sur cinq psaumes), l'humilité, les tentations, les tribulations, l'action de grâces après l'épreuve, le commencement du jour, pour soi et pour tous, pour les défunts, avant le repos de la nuit (prières dans la cellule). Titres et numéros de l'édition. Écarté : l'avertissement préalable sur les neuf usages des psaumes (p. 147-149), instruction et non prière. Dans la note de la section V, l'édition imprime « Sicut servus » (pour « Sicut cervus », Ps. XLI) : traduit « Comme le cerf ». Prières écrites pour une communauté monastique (abbé, cellule, vigiles). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Section « Orationes ex libro cui titulus : de usu psalmorum, desumptae » : treize petits offices, faits chacun de versets des psaumes (« Versus ») et d'oraisons, pour adorer et rendre grâces, louer Dieu, la pénitence, demander les vertus, la contemplation de la patrie céleste (avec une note sur cinq psaumes), l'humilité, les tentations, les tribulations, l'action de grâces après l'épreuve, le commencement du jour, pour soi et pour tous, pour les défunts, avant le repos de la nuit (prières dans la cellule). Titres et numéros de l'édition. Prières écrites pour une communauté monastique (abbé, cellule, vigiles). Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:gualbert` · titre
+  - avant : Prières de saint Jean Gualbert, pour soi et son supérieur, et pour tous les ordres de l'Église (traduction de travail, non approuvée, à relire)
+  - après : Prières de saint Jean Gualbert, pour soi et son supérieur, et pour tous les ordres de l'Église (traduction non approuvée)
+- `liberprecum1857:gualbert` · usage
+  - avant : Section « Orationes sancti Joannis Gualberti » : seules les deux dernières prières sont reprises (pour soi et son supérieur ; pour tous les ordres de l'Église, vivants et défunts). Les autres prières de la section (action de grâces, « Domine Deus omnipotens, æterne et ineffabilis », prière au commencement du jour, garde des sens) reprennent, à peu de mots près, des prières déjà données dans l'app (De usu psalmorum ; saint Jérôme) et ne sont pas répétées. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Section « Orationes sancti Joannis Gualberti » : seules les deux dernières prières sont reprises (pour soi et son supérieur ; pour tous les ordres de l'Église, vivants et défunts). Les autres prières de la section (action de grâces, « Domine Deus omnipotens, æterne et ineffabilis », prière au commencement du jour, garde des sens) reprennent, à peu de mots près, des prières déjà données dans l'app (De usu psalmorum ; saint Jérôme) et ne sont pas répétées. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:usu-psalmorum-2` · titre
+  - avant : Prières tirées du livre « De usu psalmorum », seconde partie (« Orationes per ordinem e libri, de usu psalmorum, secunda parte desumptæ ») (traduction de travail, non approuvée, à relire)
+  - après : Prières tirées du livre « De usu psalmorum », seconde partie (« Orationes per ordinem e libri, de usu psalmorum, secunda parte desumptæ ») (traduction non approuvée)
+- `liberprecum1857:usu-psalmorum-2` · usage
+  - avant : Section « Orationes per ordinem e libri, de usu psalmorum, secunda parte desumptæ » : prière après les psaumes pour soi ; quand on chante les psaumes pour d'autres ; pour son père, sa mère et toute sa parenté ; pour l'abbé ou la communauté (deux prières) ; pour nos proches, pour tous les chrétiens et ceux qui se sont recommandés ; pour les bienfaiteurs (aumône) ; confession de la majesté de Dieu (« Ô Dieu, qui… ») ; « Miserere, Domine, miserere, Christe » ; trois confessions des péchés (la dernière, très longue, d'un prêtre religieux) ; pour la pureté de l'âme et les vertus (vie de communauté, obéissance, humilité) ; deux prières au Crucifix ; prières aux heures du jour. Prières écrites pour une communauté monastique. Titres et numéros de l'édition. Écarté : la prière de Prime (« Domine Deus, qui ad principium hujus diei… »), qui est l'oraison de Prime du Bréviaire romain, déjà dans l'Office de l'app ; la « Oratio pro universis gradibus ecclesiæ » de saint Jean Gualbert (p. 181), déjà versée (liberprecum1857:gualbert). La prière V reprend, plus longue, la prière de saint Jean Gualbert pour tous les ordres de l'Église, et la seconde prière IV celle « pour soi et pour son supérieur » : gardées ici pour leur texte complet. Fautes de l'édition gardées dans le latin : « Abatte » (IV, pour « abbate »), « contaria » (X, pour « contraria ») ; la dernière prière s'achève sur « in sæcula » sans « sæculorum », comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Section « Orationes per ordinem e libri, de usu psalmorum, secunda parte desumptæ » : prière après les psaumes pour soi ; quand on chante les psaumes pour d'autres ; pour son père, sa mère et toute sa parenté ; pour l'abbé ou la communauté (deux prières) ; pour nos proches, pour tous les chrétiens et ceux qui se sont recommandés ; pour les bienfaiteurs (aumône) ; confession de la majesté de Dieu (« Ô Dieu, qui… ») ; « Miserere, Domine, miserere, Christe » ; trois confessions des péchés (la dernière, très longue, d'un prêtre religieux) ; pour la pureté de l'âme et les vertus (vie de communauté, obéissance, humilité) ; deux prières au Crucifix ; prières aux heures du jour. Prières écrites pour une communauté monastique. Titres et numéros de l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:officia-per-ferias` · titre
+  - avant : Prières tirées du livre ancien « Officia per ferias » (saints Isidore, Grégoire, Augustin, Jérôme, Colomban, Éphrem, Jean de Fécamp) (traduction de travail, non approuvée, à relire)
+  - après : Prières tirées du livre ancien « Officia per ferias » (saints Isidore, Grégoire, Augustin, Jérôme, Colomban, Éphrem, Jean de Fécamp) (traduction non approuvée)
+- `liberprecum1857:officia-per-ferias` · usage
+  - avant : Section « Orationes excerptæ ex libro veteri, cui titulus : Officia per ferias » : prière dans les tribulations et autre prière ; confession des péchés après le repos de la nuit, et « Fiat mihi » (foi dans le cœur, casque du salut sur la tête) ; prière pour nos proches (« comme vous avez délivré Noé, Abraham… ») ; supplication du pape Gélase pour l'Église universelle ; saint Isidore, pour la charité (« ma lampe ») et « Soyez auprès de nous » ; saint Grégoire, pour être délivré de tout mal (« lorica » : invocation des anges et des saints, protection de tout le corps) ; saint Augustin (« Deus justitiæ ») ; saint Grégoire, pour implorer la miséricorde (« Qu'est-ce donc que mon Dieu ? », reprise des Confessions de saint Augustin) et par les mérites du Christ et l'intercession des saints ; trois prières de saint Jérôme ; saint Colomban ; saint Isidore gémissant sur ses péchés ; pour tout le peuple (« Parce, Domine ») ; saint Éphrem ; contre le diable ; deux prières de Jean, abbé de Fécamp (action de grâces d'un abbé ; désir des choses célestes). Titres et attributions de l'édition. Écartées, déjà dans l'app : « Pro defuncto » (« Libera, Domine, animam servi tui… sicut liberasti », même prière que la recommandation de l'âme, lefebvre1870:priere-pour-les-agonisants) ; « Oratio sancti Benedicti » (= prière de saint Ambroise, liberprecum1857:libellus-precum) ; « Gratiarum actio » (= prière de saint Grégoire, liberprecum1857:libellus-precum). Fautes de l'édition gardées dans le latin : « Deus saluter noster » (pour « salutaris », traduit « notre salut ») ; « Appropiat oratio mea » (saint Jérôme, traduit « Que ma prière s'approche »). La prière contre le diable a un passage commun avec l'oraison du VIIe office du De usu psalmorum (liberprecum1857:usu-psalmorum). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Section « Orationes excerptæ ex libro veteri, cui titulus : Officia per ferias » : prière dans les tribulations et autre prière ; confession des péchés après le repos de la nuit, et « Fiat mihi » (foi dans le cœur, casque du salut sur la tête) ; prière pour nos proches (« comme vous avez délivré Noé, Abraham… ») ; supplication du pape Gélase pour l'Église universelle ; saint Isidore, pour la charité (« ma lampe ») et « Soyez auprès de nous » ; saint Grégoire, pour être délivré de tout mal (« lorica » : invocation des anges et des saints, protection de tout le corps) ; saint Augustin (« Deus justitiæ ») ; saint Grégoire, pour implorer la miséricorde (« Qu'est-ce donc que mon Dieu ? », reprise des Confessions de saint Augustin) et par les mérites du Christ et l'intercession des saints ; trois prières de saint Jérôme ; saint Colomban ; saint Isidore gémissant sur ses péchés ; pour tout le peuple (« Parce, Domine ») ; saint Éphrem ; contre le diable ; deux prières de Jean, abbé de Fécamp (action de grâces d'un abbé ; désir des choses célestes). Titres et attributions de l'édition. La prière contre le diable a un passage commun avec l'oraison du VIIe office du De usu psalmorum (« Prières tirées du livre “De usu psalmorum” (treize offices de versets et d'oraisons) »). Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:pierre-damien` · titre
+  - avant : Prières de saint Pierre Damien (« Sancti Petri Damiani preces ») (traduction de travail, non approuvée, à relire)
+  - après : Prières de saint Pierre Damien (« Sancti Petri Damiani preces ») (traduction non approuvée)
+- `liberprecum1857:pierre-damien` · usage
+  - avant : Section « Sancti Petri Damiani preces » : prières à Dieu le Père (« Rogo te, immensa pietas »), au Fils (avec l'invocation de la Vierge, des archanges et de tous les saints) et au Saint-Esprit ; trois prières à la sainte Trinité (pour soi ; pour les amis, les bienfaiteurs et les défunts ; litanie brève) ; prières pour l'adoration de la Croix le Vendredi saint et autres prières de la sainte Croix (9, 10, 11, 12 et 14). Numéros de l'édition. Écartées, déjà versées : la prière 13 (« Christe, qui pro nobis patibulum crucis et mortem subiisti ») et la prière 15 (« Domine Jesu Christe, qui es et qui eras »), mêmes prières que les deux prières au Crucifix du De usu psalmorum, seconde partie, XI (liberprecum1857:usu-psalmorum-2). Fautes de l'édition gardées dans le latin : « nissus es » (2, pour « nisus »), « spurcida » (2), « propio » et « protector invitus » (9, pour « proprio » et « invictus », traduit « invincible »). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Section « Sancti Petri Damiani preces » : prières à Dieu le Père (« Rogo te, immensa pietas »), au Fils (avec l'invocation de la Vierge, des archanges et de tous les saints) et au Saint-Esprit ; trois prières à la sainte Trinité (pour soi ; pour les amis, les bienfaiteurs et les défunts ; litanie brève) ; prières pour l'adoration de la Croix le Vendredi saint et autres prières de la sainte Croix (9, 10, 11, 12 et 14). Numéros de l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:hugues-saint-victor` · titre
+  - avant : Prières recueillies par Hugues de Saint-Victor (« Orationes ab Hugone a Sancto Victore collectæ ») (traduction de travail, non approuvée, à relire)
+  - après : Prières recueillies par Hugues de Saint-Victor (« Orationes ab Hugone a Sancto Victore collectæ ») (traduction non approuvée)
+- `liberprecum1857:hugues-saint-victor` · usage
+  - avant : Section « Orationes ab Hugone a Sancto Victore collectæ » : I. Invocation à Dieu (« Nunc adesto mihi, Deus meus ») ; II. Louange de Dieu ; III. Pieuse invocation de Dieu ; IV. Pour que la maison de l'âme soit élargie, et de la félicité de l'âme reçue au ciel ; V. Désir des biens célestes ; VI. Protestation d'amour (avec la préparation à la messe : « dum sacris altaribus, licet indignus, assisto ») ; VII. Motifs de l'espérance ; VIII. De la gloire céleste ; IX. Du repos dans les plaies du Christ. Numéros de l'édition. Passages communs, gardés, avec les Méditations dites de saint Augustin (liberprecum1857:augustin, en IV et VI) et avec une leçon du Bréviaire (en VIII). Fautes de l'édition gardées dans le latin : « ocultis », « Reposet » (III), « ut cum crescere faciat » (titre de VI, pour « eum »), « fragrant » (VII, pour « frangant », traduit « brisent ») ; « felicitas, ut legitur » (VIII) traduit tel qu'imprimé. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Section « Orationes ab Hugone a Sancto Victore collectæ » : I. Invocation à Dieu (« Nunc adesto mihi, Deus meus ») ; II. Louange de Dieu ; III. Pieuse invocation de Dieu ; IV. Pour que la maison de l'âme soit élargie, et de la félicité de l'âme reçue au ciel ; V. Désir des biens célestes ; VI. Protestation d'amour (avec la préparation à la messe : « dum sacris altaribus, licet indignus, assisto ») ; VII. Motifs de l'espérance ; VIII. De la gloire céleste ; IX. Du repos dans les plaies du Christ. Numéros de l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:elevations-augustin-1` · titre
+  - avant : Élévations de l'âme à Dieu, prières attribuées à saint Augustin, I-XIII (« Mentis ad Deum elevationes piæ et devotæ. Orationes S. Augustino adscriptæ ») (traduction de travail, non approuvée, à relire)
+  - après : Élévations de l'âme à Dieu, prières attribuées à saint Augustin, I-XIII (« Mentis ad Deum elevationes piæ et devotæ. Orationes S. Augustino adscriptæ ») (traduction non approuvée)
+- `liberprecum1857:elevations-augustin-1` · usage
+  - avant : IIIe partie, première section, « Orationes S. Augustino adscriptæ » (titre de l'édition), I-XIII : I. Aspiration à la connaissance et à l'amour de Dieu (« Agnoscam te, Domine cognitor meus ») ; II. Diverses dispositions de Dieu et des hommes ; III. Misère et fragilité de l'homme ; IV. Nécessité de la lumière de Dieu ; V. Le péché n'est rien ; VI. Misère du pécheur ; VII-VIII. Bienfait de la création, l'homme et les anges ; IX. Toute-puissance de Dieu ; X. L'homme insuffisant à louer Dieu ; XI. Espérance du salut ; XII. Contre les filets des convoitises ; XIII. De l'admirable lumière de Dieu et de ses bienfaits. Numéros et sommaires de l'édition. Suite : liberprecum1857:elevations-augustin-2. Fautes de l'édition gardées dans le latin : « resuscitatisti » (VII), « Laus eterna » (X). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : IIIe partie, première section, « Orationes S. Augustino adscriptæ » (titre de l'édition), I-XIII : I. Aspiration à la connaissance et à l'amour de Dieu (« Agnoscam te, Domine cognitor meus ») ; II. Diverses dispositions de Dieu et des hommes ; III. Misère et fragilité de l'homme ; IV. Nécessité de la lumière de Dieu ; V. Le péché n'est rien ; VI. Misère du pécheur ; VII-VIII. Bienfait de la création, l'homme et les anges ; IX. Toute-puissance de Dieu ; X. L'homme insuffisant à louer Dieu ; XI. Espérance du salut ; XII. Contre les filets des convoitises ; XIII. De l'admirable lumière de Dieu et de ses bienfaits. Numéros et sommaires de l'édition. Suite : « Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XIV-XXV ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:elevations-augustin-2` · titre
+  - avant : Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XIV-XXV (traduction de travail, non approuvée, à relire)
+  - après : Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XIV-XXV (traduction non approuvée)
+- `liberprecum1857:elevations-augustin-2` · usage
+  - avant : IIIe partie, « Orationes S. Augustino adscriptæ » (titre de l'édition), XIV-XXV : XIV. Que Dieu regarde sans cesse les œuvres et les intentions ; XV. Que l'homme ne peut rien par lui-même ; XVI-XVII. Du diable, de ses tentations, et de la lumière de Dieu pour les éviter ; XVIII. Contre l'ingratitude, action de grâces pour les bienfaits de Dieu ; XIX. Désir fervent de l'amour (« Amo te, Deus meus ») ; XX-XXI. Toutes choses servent l'homme, et par les biens temporels on conclut la grandeur des célestes ; XXII. La douceur de Dieu adoucit l'amertume du monde ; XXIII. Aspiration à jouir de Dieu ; XXIV-XXV. Rien sans la grâce de Dieu. Numéros et sommaires de l'édition. Précède : liberprecum1857:elevations-augustin-1. Fautes de l'édition gardées dans le latin : « qui facto » et la phrase « et illud quidquid est quod facio, ante te facio » imprimée deux fois (XIV), « hæc que fuerunt » (XIV), « cedidit » (XVII), « Ingratudinis » (titre de XVIII), « babet », « lumem » (XVIII), « qui altum voluerit » (XXII, pour « alterum », traduit « l'autre »), « dextruxeris » (XXIII), « Qucd » (titre de XXV). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : IIIe partie, « Orationes S. Augustino adscriptæ » (titre de l'édition), XIV-XXV : XIV. Que Dieu regarde sans cesse les œuvres et les intentions ; XV. Que l'homme ne peut rien par lui-même ; XVI-XVII. Du diable, de ses tentations, et de la lumière de Dieu pour les éviter ; XVIII. Contre l'ingratitude, action de grâces pour les bienfaits de Dieu ; XIX. Désir fervent de l'amour (« Amo te, Deus meus ») ; XX-XXI. Toutes choses servent l'homme, et par les biens temporels on conclut la grandeur des célestes ; XXII. La douceur de Dieu adoucit l'amertume du monde ; XXIII. Aspiration à jouir de Dieu ; XXIV-XXV. Rien sans la grâce de Dieu. Numéros et sommaires de l'édition. Précède : « Élévations de l'âme à Dieu, prières attribuées à saint Augustin, I-XIII (“Mentis ad Deum elevationes piæ et devotæ. Orationes S. Augustino adscriptæ”) ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:elevations-augustin-3` · titre
+  - avant : Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XXVI-XXXI (traduction de travail, non approuvée, à relire)
+  - après : Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XXVI-XXXI (traduction non approuvée)
+- `liberprecum1857:elevations-augustin-3` · usage
+  - avant : IIIe partie, « Orationes S. Augustino adscriptæ » (titre de l'édition), XXVI-XXXI : XXVI. Les bienfaits reçus relèvent l'espérance ; XXVII. Les Anges gardiens ; XXVIII. Du mystère de la prédestination et de la prescience de Dieu ; XXIX. De la profondeur des jugements de Dieu ; XXX. L'âme humaine et sa béatitude ; XXXI. Où Dieu habite ; le témoignage des créatures (« Interrogavi terram… ») ; « Sero te amavi, pulchritudo tam antiqua et tam nova ». Numéros et sommaires de l'édition. Précède : liberprecum1857:elevations-augustin-2. Une phrase voisine (« que je vous ai aimé tard, beauté si ancienne et si nouvelle ») se lit dans une autre prière de liberprecum1857:augustin. Fautes de l'édition gardées dans le latin : « non securatur homo » (XXIX, traduit « n'est point en sûreté »), « in aniversa terra » (XXX), « corpolentus » (XXXI). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : IIIe partie, « Orationes S. Augustino adscriptæ » (titre de l'édition), XXVI-XXXI : XXVI. Les bienfaits reçus relèvent l'espérance ; XXVII. Les Anges gardiens ; XXVIII. Du mystère de la prédestination et de la prescience de Dieu ; XXIX. De la profondeur des jugements de Dieu ; XXX. L'âme humaine et sa béatitude ; XXXI. Où Dieu habite ; le témoignage des créatures (« Interrogavi terram… ») ; « Sero te amavi, pulchritudo tam antiqua et tam nova ». Numéros et sommaires de l'édition. Précède : « Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XIV-XXV ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:elevations-augustin-4` · titre
+  - avant : Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XXXII-XXXVII (traduction de travail, non approuvée, à relire)
+  - après : Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XXXII-XXXVII (traduction non approuvée)
+- `liberprecum1857:elevations-augustin-4` · usage
+  - avant : IIIe partie, « Orationes S. Augustino adscriptæ » (titre de l'édition), XXXII-XXXVII : XXXII. Action de grâces pour la lumière (« Sero te cognovi, lumen verum ») ; XXXIII. La souveraine majesté de Dieu, demande d'une plus grande lumière ; XXXIV. Désir ardent de Dieu, la patrie et l'exil (« Quemadmodum desiderat cervus ») ; XXXV. De la lumière de gloire et de la vision de Dieu face à face ; XXXVI. Prière à la sainte Trinité (« O tres coæquales et coæternæ personæ ») ; XXXVII. Prière pour une louange continuelle de Dieu (« Te decet laus »). Numéros et sommaires de l'édition. Précède : liberprecum1857:elevations-augustin-3. Faute de l'édition gardée dans le latin : point fautif dans « illæ cœlorum. Virtutes » (XXXVII), non rendu dans la traduction. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : IIIe partie, « Orationes S. Augustino adscriptæ » (titre de l'édition), XXXII-XXXVII : XXXII. Action de grâces pour la lumière (« Sero te cognovi, lumen verum ») ; XXXIII. La souveraine majesté de Dieu, demande d'une plus grande lumière ; XXXIV. Désir ardent de Dieu, la patrie et l'exil (« Quemadmodum desiderat cervus ») ; XXXV. De la lumière de gloire et de la vision de Dieu face à face ; XXXVI. Prière à la sainte Trinité (« O tres coæquales et coæternæ personæ ») ; XXXVII. Prière pour une louange continuelle de Dieu (« Te decet laus »). Numéros et sommaires de l'édition. Précède : « Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XXVI-XXXI ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:bede` · titre
+  - avant : Oraisons du vénérable Bède et des sept paroles du Christ en croix (traduction de travail, non approuvée, à relire)
+  - après : Oraisons du vénérable Bède et des sept paroles du Christ en croix (traduction non approuvée)
+- `liberprecum1857:bede` · usage
+  - avant : IIIe partie, « Orationes Bedæ venerabilis » et « Sex formulæ orationis Bedæ venerabilis » (titres de l'édition) : 1re oraison (« Liberator animarum ») ; 2e oraison (« Domine Deus omnipotens, adaperi cor meum ») ; 3e, oraison pure à la louange de Dieu (« Adesto mihi, una spes mea », avec le refrain « O beata Trinitas ») ; Six formules : 1re, prière aux Apôtres (« Rectorem mundi ») ; 2e, à saint Martin (« O Jesu Nazarene ») ; 3e, aux saints de l'Ancien Testament et aux Apôtres (« Dominator Deus omnipotens ») ; 4e (« Deus meus, et Pater meus ») ; 6e (« Aperi mihi pulsanti januam vitæ ») ; puis « De septem verbis Christi in cruce » (« Domine Jesu Christe… qui septem verba »). Attributions de l'édition. La 5e formule (invocation d'anges nommés Uriel, Rumiel, Paniel) est écartée : voir decisions.txt. Précède : liberprecum1857:elevations-augustin-4. Fautes de l'édition gardées dans le latin : « prostratro » (1re formule), « Deus meus meus es tu » (3e formule). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : IIIe partie, « Orationes Bedæ venerabilis » et « Sex formulæ orationis Bedæ venerabilis » (titres de l'édition) : 1re oraison (« Liberator animarum ») ; 2e oraison (« Domine Deus omnipotens, adaperi cor meum ») ; 3e, oraison pure à la louange de Dieu (« Adesto mihi, una spes mea », avec le refrain « O beata Trinitas ») ; Six formules : 1re, prière aux Apôtres (« Rectorem mundi ») ; 2e, à saint Martin (« O Jesu Nazarene ») ; 3e, aux saints de l'Ancien Testament et aux Apôtres (« Dominator Deus omnipotens ») ; 4e (« Deus meus, et Pater meus ») ; 6e (« Aperi mihi pulsanti januam vitæ ») ; puis « De septem verbis Christi in cruce » (« Domine Jesu Christe… qui septem verba »). Attributions de l'édition. La 5e formule (invocation d'anges nommés Uriel, Rumiel, Paniel) est écartée : voir decisions.txt. Précède : « Élévations de l'âme à Dieu, prières attribuées à saint Augustin, XXXII-XXXVII ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:dialogue-innocent` · titre
+  - avant : Dialogue entre Dieu et le pécheur, attribué au pape Innocent III (traduction de travail, non approuvée, à relire)
+  - après : Dialogue entre Dieu et le pécheur, attribué au pape Innocent III (traduction non approuvée)
+- `liberprecum1857:dialogue-innocent` · usage
+  - avant : IIIe partie, « Innocentii III papæ. Dialogus inter Deum et peccatorem, qui legentium pietatem excitat morumque emendationem suadet » (titre de l'édition) : dix-neuf répliques alternées du pécheur et de Dieu sur la prière, la contrition et les empêchements de la confession (honte, crainte de la pénitence, attache aux biens temporels, rechutes et désespoir). Attribution de l'édition. Précède : liberprecum1857:bede. Fautes de l'édition gardées dans le latin : « gastrimasgus », « injustiam meam » (Ps. XXXI), « dolet crimina » (pour « delet », traduit « efface »), « que te revocet », « per æstimabilem gratiam », « occuppari », « qui tribulato sunt corde » ; une phrase lacunaire dans l'édition (« et arbor si ad aquilonem… ceciderit, prius ut reor eligeret ab ipso luto extrahi ») traduite telle quelle. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : IIIe partie, « Innocentii III papæ. Dialogus inter Deum et peccatorem, qui legentium pietatem excitat morumque emendationem suadet » (titre de l'édition) : dix-neuf répliques alternées du pécheur et de Dieu sur la prière, la contrition et les empêchements de la confession (honte, crainte de la pénitence, attache aux biens temporels, rechutes et désespoir). Attribution de l'édition. Précède : « Oraisons du vénérable Bède et des sept paroles du Christ en croix ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:bernard-pro-anima-1` · titre
+  - avant : Prières attribuées à saint Bernard pour l'âme qui a d'elle-même d'humbles sentiments, I-IV (traduction de travail, non approuvée, à relire)
+  - après : Prières attribuées à saint Bernard pour l'âme qui a d'elle-même d'humbles sentiments, I-IV (traduction non approuvée)
+- `liberprecum1857:bernard-pro-anima-1` · usage
+  - avant : IIIe partie, « Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente et infirmitates suas cum gemitibus inenarrabilibus deplorante » (titre de l'édition), I-IV : I. L'homme déplore ses misères, les inquiétudes de son cœur et son penchant au mal ; II. Pensées amères, abus des membres et des choses extérieures ; III. Envie, haine, vanterie ; IV. Il gémit encore sur ses misères et ses vices. Numéros et sommaires de l'édition ; attribution de l'édition. Précède : liberprecum1857:dialogue-innocent. Fautes de l'édition gardées dans le latin : « familior » (I), « iniquinatus », « veram etiam », « apellationes virtutum meis vitiis » (verbe manquant, III), « Pudet qui sic vixerim » (IV). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : IIIe partie, « Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente et infirmitates suas cum gemitibus inenarrabilibus deplorante » (titre de l'édition), I-IV : I. L'homme déplore ses misères, les inquiétudes de son cœur et son penchant au mal ; II. Pensées amères, abus des membres et des choses extérieures ; III. Envie, haine, vanterie ; IV. Il gémit encore sur ses misères et ses vices. Numéros et sommaires de l'édition ; attribution de l'édition. Précède : « Dialogue entre Dieu et le pécheur, attribué au pape Innocent III ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:bernard-pro-anima-2` · titre
+  - avant : Prières attribuées à saint Bernard pour l'âme qui a d'elle-même d'humbles sentiments, V-X (traduction de travail, non approuvée, à relire)
+  - après : Prières attribuées à saint Bernard pour l'âme qui a d'elle-même d'humbles sentiments, V-X (traduction non approuvée)
+- `liberprecum1857:bernard-pro-anima-2` · usage
+  - avant : IIIe partie, « Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente… » (titre de l'édition), V-X : V. Confession devant Dieu (adressée à un père spirituel) ; VI. Instabilité du cœur, confession et réponse ; VII. Pensées sur le soin du corps ; VIII. Soin de la chair et gourmandise ; IX. Défauts des confessions, envie ; X. Résolution du pénitent qui aspire à la familiarité de Dieu (« Ecce adsum, piissime Domine… »). Numéros et sommaires de l'édition ; les réponses du père spirituel (VI à VIII) sont données comme dans l'édition. Précède : liberprecum1857:bernard-pro-anima-1. Fautes de l'édition gardées dans le latin : « apponitur albus » (VIII, mot manquant, traduit « du blanc »), « bidelli », « gastellum » (VIII), « Redemtpor » (X). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : IIIe partie, « Orationes sancto Bernardo adscriptæ pro anima de se humiliter sentiente… » (titre de l'édition), V-X : V. Confession devant Dieu (adressée à un père spirituel) ; VI. Instabilité du cœur, confession et réponse ; VII. Pensées sur le soin du corps ; VIII. Soin de la chair et gourmandise ; IX. Défauts des confessions, envie ; X. Résolution du pénitent qui aspire à la familiarité de Dieu (« Ecce adsum, piissime Domine… »). Numéros et sommaires de l'édition ; les réponses du père spirituel (VI à VIII) sont données comme dans l'édition. Précède : « Prières attribuées à saint Bernard pour l'âme qui a d'elle-même d'humbles sentiments, I-IV ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:bernard-lamentation` · titre
+  - avant : Lamentation sur la Passion du Christ, tirée de saint Bernard (traduction de travail, non approuvée, à relire)
+  - après : Lamentation sur la Passion du Christ, tirée de saint Bernard (traduction non approuvée)
+- `liberprecum1857:bernard-lamentation` · usage
+  - avant : Ire partie, prières après la messe, « Lamentatio in passionem Christi. Ex sancto Bernardo » (titre de l'édition), en quatre parties numérotées (« Quis me consolabitur » ; 2° « Attende, anima mea » ; 3° « O dilectissime Pater, quando te videbo ? » ; 4° « O quam dulciter, Jesu Christe »). Attribution de l'édition. Première pièce versée de la Ire partie du t. I. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ire partie, prières après la messe, « Lamentatio in passionem Christi. Ex sancto Bernardo » (titre de l'édition), en quatre parties numérotées (« Quis me consolabitur » ; 2° « Attende, anima mea » ; 3° « O dilectissime Pater, quando te videbo ? » ; 4° « O quam dulciter, Jesu Christe »). Attribution de l'édition.
+- `liberprecum1857:ambroise-secunda-precatio` · titre
+  - avant : Seconde prière de saint Ambroise pour la préparation à la messe (traduction de travail, non approuvée, à relire)
+  - après : Seconde prière de saint Ambroise pour la préparation à la messe (traduction non approuvée)
+- `liberprecum1857:ambroise-secunda-precatio` · usage
+  - avant : Ire partie, prières avant la messe, « Secunda precatio sancti Ambrosii. Item in præparatione ad missam » (titre de l'édition), « Summa et incomprehensibilis natura », en dix-neuf paragraphes numérotés : la Trinité, l'humilité du Christ, puis les sept vices capitaux et leurs remèdes (orgueil, vaine gloire, envie, colère, tristesse, avarice, gourmandise, luxure), prière pour les prêtres, les rois, les vierges et les époux, les fins dernières, la gloire du ciel, et invocation de la Vierge, des Apôtres, des Martyrs et des Confesseurs. Attribution de l'édition. Fautes de l'édition gardées dans le latin : « exinavit », « avaratia », « eum in creaturis », « mœstititiam », « sublimate », « cibarum », « obsecratis vitæ januis », « ubi parebunt », « dominationemque », « (II Cor., vii, 9) », « (II Joan., iv, 18) ». Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ire partie, prières avant la messe, « Secunda precatio sancti Ambrosii. Item in præparatione ad missam » (titre de l'édition), « Summa et incomprehensibilis natura », en dix-neuf paragraphes numérotés : la Trinité, l'humilité du Christ, puis les sept vices capitaux et leurs remèdes (orgueil, vaine gloire, envie, colère, tristesse, avarice, gourmandise, luxure), prière pour les prêtres, les rois, les vierges et les époux, les fins dernières, la gloire du ciel, et invocation de la Vierge, des Apôtres, des Martyrs et des Confesseurs. Attribution de l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:quarta-praeparatio` · titre
+  - avant : Quatrième préparation à la messe, et prières de saint Ambroise, de saint Anselme et de la liturgie mozarabe (traduction de travail, non approuvée, à relire)
+  - après : Quatrième préparation à la messe, et prières de saint Ambroise, de saint Anselme et de la liturgie mozarabe (traduction non approuvée)
+- `liberprecum1857:quarta-praeparatio` · usage
+  - avant : Prières de préparation à la messe recueillies dans la Ire partie du Liber precum : la Quarta præparatio, la prière de saint Ambroise pour le pardon de ses péchés, la seconde partie de l'Oratio ante Eucharistiæ perceptionem (la première, tirée du Missel, est omise), la salutation en vers de saint Anselme, la prière de saint Ambroise ante missam et une prière de la liturgie mozarabe. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Prières de préparation à la messe recueillies dans la Ire partie du Liber precum : la Quarta præparatio, la prière de saint Ambroise pour le pardon de ses péchés, la seconde partie de l'Oratio ante Eucharistiæ perceptionem (la première, tirée du Missel, est omise), la salutation en vers de saint Anselme, la prière de saint Ambroise ante missam et une prière de la liturgie mozarabe. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:quinta-praeparatio` · titre
+  - avant : Cinquième préparation à la messe : confessions, prières de saint Ambroise, de saint Pierre Damien, de la liturgie de saint Jean Chrysostome et de saint Jean Gualbert (traduction de travail, non approuvée, à relire)
+  - après : Cinquième préparation à la messe : confessions, prières de saint Ambroise, de saint Pierre Damien, de la liturgie de saint Jean Chrysostome et de saint Jean Gualbert (traduction non approuvée)
+- `liberprecum1857:quinta-praeparatio` · usage
+  - avant : Prières de préparation à la messe recueillies dans la Ire partie du Liber precum : deux formules de confession des péchés, la prière de saint Ambroise « Ignosce, Domine », la prière de saint Pierre Damien devant la croix, la prière avant la communion de la liturgie de saint Jean Chrysostome et la prière de saint Jean Gualbert. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Prières de préparation à la messe recueillies dans la Ire partie du Liber precum : deux formules de confession des péchés, la prière de saint Ambroise « Ignosce, Domine », la prière de saint Pierre Damien devant la croix, la prière avant la communion de la liturgie de saint Jean Chrysostome et la prière de saint Jean Gualbert. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:oratio-augustini-liturgia` · titre
+  - avant : Prière de saint Augustin « Ante oculos tuos », prière « Obsecro te » et prières d'action de grâces de la liturgie de saint Jean Chrysostome (traduction de travail, non approuvée, à relire)
+  - après : Prière de saint Augustin « Ante oculos tuos », prière « Obsecro te » et prières d'action de grâces de la liturgie de saint Jean Chrysostome (traduction non approuvée)
+- `liberprecum1857:oratio-augustini-liturgia` · usage
+  - avant : Prières d'action de grâces après la messe recueillies dans la Ire partie du Liber precum : la prière de saint Augustin publiée par ordre d'Urbain VIII, avec son verset et son oraison, la prière « Obsecro te, dulcissime Domine Jesu Christe » (l'indulgence que l'édition rapporte n'est pas comptée) et des prières d'action de grâces tirées de la liturgie de saint Jean Chrysostome (le psaume 33 qui s'y insère est omis). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Prières d'action de grâces après la messe recueillies dans la Ire partie du Liber precum : la prière de saint Augustin publiée par ordre d'Urbain VIII, avec son verset et son oraison, la prière « Obsecro te, dulcissime Domine Jesu Christe » (l'indulgence que l'édition rapporte n'est pas comptée) et des prières d'action de grâces tirées de la liturgie de saint Jean Chrysostome (le psaume 33 qui s'y insère est omis). Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:anselme-spes-mea` · titre
+  - avant : Prière de saint Anselme « Spes mea, Christe Deus » (traduction de travail, non approuvée, à relire)
+  - après : Prière de saint Anselme « Spes mea, Christe Deus » (traduction non approuvée)
+- `liberprecum1857:anselme-spes-mea` · usage
+  - avant : Prière d'action de grâces après la messe recueillie dans la Ire partie du Liber precum sous le nom de saint Anselme : huit vers au Christ, puis action de grâces pour les bienfaits reçus et demandes du pasteur pour lui-même et pour son troupeau. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Prière d'action de grâces après la messe recueillie dans la Ire partie du Liber precum sous le nom de saint Anselme : huit vers au Christ, puis action de grâces pour les bienfaits reçus et demandes du pasteur pour lui-même et pour son troupeau. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:gratiarum-actio-innocent` · titre
+  - avant : Action de grâces après la messe « Amantissime, benignissime », et trois prières du pape Innocent III (traduction de travail, non approuvée, à relire)
+  - après : Action de grâces après la messe « Amantissime, benignissime », et trois prières du pape Innocent III (traduction non approuvée)
+- `liberprecum1857:gratiarum-actio-innocent` · usage
+  - avant : Prières d'action de grâces après la messe recueillies dans la Ire partie du Liber precum : une action de grâces du prêtre après la communion, qui insère le psaume 102 « Benedic, anima mea, Domino », puis trois prières sur la Passion attribuées au pape Innocent III (les indulgences que l'édition leur attribue ne sont pas comptées). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Prières d'action de grâces après la messe recueillies dans la Ire partie du Liber precum : une action de grâces du prêtre après la communion, qui insère le psaume 102 « Benedic, anima mea, Domino », puis trois prières sur la Passion attribuées au pape Innocent III (les indulgences que l'édition leur attribue ne sont pas comptées). Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:guillaume-1` · titre
+  - avant : Oraisons méditatives de Guillaume de Saint-Thierry, I-III (traduction de travail, non approuvée, à relire)
+  - après : Oraisons méditatives de Guillaume de Saint-Thierry, I-III (traduction non approuvée)
+- `liberprecum1857:guillaume-1` · usage
+  - avant : Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry, recueillies au début de la IVe partie du Liber precum (t. II) : la prescience de Dieu, la prédestination et la réprobation ; l'âme devant Dieu, désirant penser la Trinité ; le désir de voir Dieu. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry, recueillies au début de la IVe partie du Liber precum (t. II) : la prescience de Dieu, la prédestination et la réprobation ; l'âme devant Dieu, désirant penser la Trinité ; le désir de voir Dieu. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:guillaume-2` · titre
+  - avant : Oraisons méditatives de Guillaume de Saint-Thierry, IV-VI (traduction de travail, non approuvée, à relire)
+  - après : Oraisons méditatives de Guillaume de Saint-Thierry, IV-VI (traduction non approuvée)
+- `liberprecum1857:guillaume-2` · usage
+  - avant : Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : l'âme demande le don de l'oraison et décrit sa solitude ; les diverses manières de prier, la passion du Christ et ses propres péchés ; la joie des bienheureux, le ciel et l'arche d'alliance, c'est-à-dire l'humanité du Christ. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : l'âme demande le don de l'oraison et décrit sa solitude ; les diverses manières de prier, la passion du Christ et ses propres péchés ; la joie des bienheureux, le ciel et l'arche d'alliance, c'est-à-dire l'humanité du Christ. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:guillaume-3` · titre
+  - avant : Oraisons méditatives de Guillaume de Saint-Thierry, VII-IX (traduction de travail, non approuvée, à relire)
+  - après : Oraisons méditatives de Guillaume de Saint-Thierry, VII-IX (traduction non approuvée)
+- `liberprecum1857:guillaume-3` · usage
+  - avant : Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : le désir de voir la face de Dieu ; la face multiple de l'homme, le baiser et l'embrassement de l'Époux et de l'épouse ; l'âme cite en jugement ses pensées et ses affections. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : le désir de voir la face de Dieu ; la face multiple de l'homme, le baiser et l'embrassement de l'Époux et de l'épouse ; l'âme cite en jugement ses pensées et ses affections. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:guillaume-4` · titre
+  - avant : Oraisons méditatives de Guillaume de Saint-Thierry, X-XI (traduction de travail, non approuvée, à relire)
+  - après : Oraisons méditatives de Guillaume de Saint-Thierry, X-XI (traduction non approuvée)
+- `liberprecum1857:guillaume-4` · usage
+  - avant : Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : considération de l'incarnation et de la passion du Christ ; l'âme expose son aveuglement, désire être éclairée et se démettre de la charge pastorale (dialogue des intentions, des jointures, des moelles, de l'esprit et de l'âme). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Oraisons méditatives du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : considération de l'incarnation et de la passion du Christ ; l'âme expose son aveuglement, désire être éclairée et se démettre de la charge pastorale (dialogue des intentions, des jointures, des moelles, de l'esprit et de l'âme). Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:guillaume-5` · titre
+  - avant : Oraisons méditatives de Guillaume de Saint-Thierry, XII (traduction de travail, non approuvée, à relire)
+  - après : Oraisons méditatives de Guillaume de Saint-Thierry, XII (traduction non approuvée)
+- `liberprecum1857:guillaume-5` · usage
+  - avant : Dernière oraison méditative du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : confession du péché et désir d'aimer Dieu. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Dernière oraison méditative du bienheureux Guillaume, abbé de Saint-Thierry (Liber precum, t. II, IVe partie) : confession du péché et désir d'aimer Dieu. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:viri-docti` · titre
+  - avant : Contemplations d'un homme docte et saint (Viri docti et sancti contemplationes), I-VI (traduction de travail, non approuvée, à relire)
+  - après : Contemplations d'un homme docte et saint (Viri docti et sancti contemplationes), I-VI (traduction non approuvée)
+- `liberprecum1857:viri-docti` · usage
+  - avant : Six contemplations anonymes recueillies dans le Liber precum (t. II, IVe partie), à la suite des oraisons de Guillaume de Saint-Thierry : de l'amour des ennemis ; contre l'amour de soi, du monde, des richesses, l'amour déréglé des femmes ; qu'aimer Dieu est souverainement léger. Chacune s'achève en prière. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Six contemplations anonymes recueillies dans le Liber precum (t. II, IVe partie), à la suite des oraisons de Guillaume de Saint-Thierry : de l'amour des ennemis ; contre l'amour de soi, du monde, des richesses, l'amour déréglé des femmes ; qu'aimer Dieu est souverainement léger. Chacune s'achève en prière. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:miserere-1` · titre
+  - avant : Méditation de saint Anselme sur le Miserere, 1 (§ 1-11 : Miserere mei, Deus … Et peccatum meum contra me est semper) (traduction de travail, non approuvée, à relire)
+  - après : Méditation de saint Anselme sur le Miserere, 1 (§ 1-11 : Miserere mei, Deus … Et peccatum meum contra me est semper) (traduction non approuvée)
+- `liberprecum1857:miserere-1` · usage
+  - avant : Méditation attribuée par l'édition à saint Anselme, sur le psaume Miserere (t. II, IVe partie), suivie verset par verset en paragraphes numérotés ; les mots du psaume sont en italique comme dans l'édition. Première partie (§ 1-11, versets Miserere mei, Deus à Et peccatum meum contra me est semper) ; la suite dans les parties suivantes. Absente des Méditations de saint Anselme trad. Denain (1848). Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Méditation attribuée par l'édition à saint Anselme, sur le psaume Miserere (t. II, IVe partie), suivie verset par verset en paragraphes numérotés ; les mots du psaume sont en italique comme dans l'édition. Première partie (§ 1-11, versets Miserere mei, Deus à Et peccatum meum contra me est semper) ; la suite dans les parties suivantes. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:miserere-2` · titre
+  - avant : Méditation de saint Anselme sur le Miserere, 2 (§ 12-21 : Tibi soli peccavi … Asperges me, Domine, hyssopo) (traduction de travail, non approuvée, à relire)
+  - après : Méditation de saint Anselme sur le Miserere, 2 (§ 12-21 : Tibi soli peccavi … Asperges me, Domine, hyssopo) (traduction non approuvée)
+- `liberprecum1857:miserere-2` · usage
+  - avant : Suite de la méditation attribuée par l'édition à saint Anselme sur le psaume Miserere (t. II, IVe partie) : § 12-21, versets Tibi soli peccavi à Asperges me … et super nivem dealbabor (péché originel, concupiscence après le baptême, humilité figurée par l'hysope). Les mots du psaume sont en italique comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Suite de la méditation attribuée par l'édition à saint Anselme sur le psaume Miserere (t. II, IVe partie) : § 12-21, versets Tibi soli peccavi à Asperges me … et super nivem dealbabor (péché originel, concupiscence après le baptême, humilité figurée par l'hysope). Les mots du psaume sont en italique comme dans l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:miserere-3` · titre
+  - avant : Méditation de saint Anselme sur le Miserere, 3 (§ 22-32 : Auditui meo dabis gaudium … Exsultabit lingua mea justitiam tuam) (traduction de travail, non approuvée, à relire)
+  - après : Méditation de saint Anselme sur le Miserere, 3 (§ 22-32 : Auditui meo dabis gaudium … Exsultabit lingua mea justitiam tuam) (traduction non approuvée)
+- `liberprecum1857:miserere-3` · usage
+  - avant : Suite de la méditation attribuée par l'édition à saint Anselme sur le psaume Miserere (t. II, IVe partie) : § 22-32, versets Auditui meo dabis gaudium à Libera me de sanguinibus … exsultabit lingua mea justitiam tuam (le cœur pur, la virginité perdue et pleurée, l'esprit principal, la délivrance des sangs). Les mots du psaume sont en italique comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Suite de la méditation attribuée par l'édition à saint Anselme sur le psaume Miserere (t. II, IVe partie) : § 22-32, versets Auditui meo dabis gaudium à Libera me de sanguinibus … exsultabit lingua mea justitiam tuam (le cœur pur, la virginité perdue et pleurée, l'esprit principal, la délivrance des sangs). Les mots du psaume sont en italique comme dans l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:miserere-4` · titre
+  - avant : Méditation de saint Anselme sur le Miserere, 4 (§ 33-45 : Domine, labia mea aperies … Amen) (traduction de travail, non approuvée, à relire)
+  - après : Méditation de saint Anselme sur le Miserere, 4 (§ 33-45 : Domine, labia mea aperies … Amen) (traduction non approuvée)
+- `liberprecum1857:miserere-4` · usage
+  - avant : Fin de la méditation attribuée par l'édition à saint Anselme sur le psaume Miserere (t. II, IVe partie) : § 33-45, versets Domine, labia mea aperies à Tunc imponent super altare tuum vitulos, suivis de la doxologie à la Trinité et du commentaire du mot Amen (le sacrifice de louange, l'esprit brisé et la patience, le cœur contrit, Sion et les murs de Jérusalem, l'autel du cœur). Les mots du psaume sont en italique comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Fin de la méditation attribuée par l'édition à saint Anselme sur le psaume Miserere (t. II, IVe partie) : § 33-45, versets Domine, labia mea aperies à Tunc imponent super altare tuum vitulos, suivis de la doxologie à la Trinité et du commentaire du mot Amen (le sacrifice de louange, l'esprit brisé et la patience, le cœur contrit, Sion et les murs de Jérusalem, l'autel du cœur). Les mots du psaume sont en italique comme dans l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:gualbert-augustin-saints` · titre
+  - avant : Prières de saint Jean Gualbert à la Vierge et à saint Michel ; invocation de saint Augustin aux saints (traduction de travail, non approuvée, à relire)
+  - après : Prières de saint Jean Gualbert à la Vierge et à saint Michel ; invocation de saint Augustin aux saints (traduction non approuvée)
+- `liberprecum1857:gualbert-augustin-saints` · usage
+  - avant : Ve partie (t. II) : prière de saint Jean Gualbert à la Vierge (fin des prières à Marie), sa prière à saint Michel (« Preces ad sanctos Angelos ») et l'invocation de saint Augustin aux saints (« Preces ad sanctos », attribution de l'édition). Les deux courtes prières « Ad sanctos Angelos custodes » (déjà dans liberprecum1857:usu-psalmorum) et la prière de saint Anselme à l'ange gardien (Denain, t. II, Méditation LXII, déjà dans l'app) ne sont pas répétées. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : prière de saint Jean Gualbert à la Vierge (fin des prières à Marie), sa prière à saint Michel (« Preces ad sanctos Angelos ») et l'invocation de saint Augustin aux saints (« Preces ad sanctos », attribution de l'édition). Les deux courtes prières « Ad sanctos Angelos custodes » (déjà dans « Prières tirées du livre “De usu psalmorum” (treize offices de versets et d'oraisons) ») et la prière de saint Anselme à l'ange gardien (Denain, t. II, Méditation LXII, déjà dans l'app) ne sont pas répétées. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:pierre-damien-office` · titre
+  - avant : Office de saint Pierre Damien en l'honneur de la sainte Vierge, pour les jours ordinaires (traduction de travail, non approuvée, à relire)
+  - après : Office de saint Pierre Damien en l'honneur de la sainte Vierge, pour les jours ordinaires (traduction non approuvée)
+- `liberprecum1857:pierre-damien-office` · usage
+  - avant : Ve partie (t. II) : petit office de la Vierge attribué par l'édition à saint Pierre Damien, hymnes de Vêpres, de Prime, Tierce, Sexte, None et Complies, trois leçons de Matines et quatre oraisons pour les heures du jour. Distinct de l'Officium parvum B.M.V. de l'app (autres hymnes et leçons). Les hymnes sont en vers, comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : petit office de la Vierge attribué par l'édition à saint Pierre Damien, hymnes de Vêpres, de Prime, Tierce, Sexte, None et Complies, trois leçons de Matines et quatre oraisons pour les heures du jour. Distinct de l'Officium parvum B.M.V. de l'app (autres hymnes et leçons). Les hymnes sont en vers, comme dans l'édition. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:rythmes-vierge` · titre
+  - avant : Rythmes et vers à la sainte Vierge (à la suite de l'office de saint Pierre Damien) (traduction de travail, non approuvée, à relire)
+  - après : Rythmes et vers à la sainte Vierge (à la suite de l'office de saint Pierre Damien) (traduction non approuvée)
+- `liberprecum1857:rythmes-vierge` · usage
+  - avant : Ve partie (t. II) : quatre pièces en vers données sans nom d'auteur à la suite de l'office de saint Pierre Damien : rythme « O Genitrix æterni », rythme sur la Salutation angélique « Ave, David filia », vers contre le temps chargé de nuées (contre la grêle et l'orage), chant paractérique « Scala, thronusque Dei ». Les vers sont gardés comme dans l'édition ; la traduction suit vers pour vers. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : quatre pièces en vers données sans nom d'auteur à la suite de l'office de saint Pierre Damien : rythme « O Genitrix æterni », rythme sur la Salutation angélique « Ave, David filia », vers contre le temps chargé de nuées (contre la grêle et l'orage), chant paractérique « Scala, thronusque Dei ». Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:innocent-hymne` · titre
+  - avant : Hymne du pape Innocent III sur le Christ et la Vierge Marie (Ave mundi spes Maria) (traduction de travail, non approuvée, à relire)
+  - après : Hymne du pape Innocent III sur le Christ et la Vierge Marie (Ave mundi spes Maria) (traduction non approuvée)
+- `liberprecum1857:innocent-hymne` · usage
+  - avant : Ve partie (t. II) : hymne en tercets « Ave mundi spes Maria », attribué par l'édition au pape Innocent III, avec verset et oraison. La phrase du titre sur les rémissions et indulgences n'est pas recopiée ; aucune indulgence n'est comptée. Les vers sont gardés comme dans l'édition ; la traduction suit vers pour vers. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : hymne en tercets « Ave mundi spes Maria », attribué par l'édition au pape Innocent III, avec verset et oraison. La phrase du titre sur les rémissions et indulgences n'est pas recopiée ; aucune indulgence n'est comptée. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:salve-regina` · titre
+  - avant : Méditation sur le Salve Regina (parmi les opuscules de saint Bonaventure) (traduction de travail, non approuvée, à relire)
+  - après : Méditation sur le Salve Regina (parmi les opuscules de saint Bonaventure) (traduction non approuvée)
+- `liberprecum1857:salve-regina` · usage
+  - avant : Ve partie (t. II) : méditation sur l'antienne Salve Regina, mot à mot, donnée par l'édition « parmi les opuscules de saint Bonaventure » (I-VI). Les mots de l'antienne sont entre guillemets comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : méditation sur l'antienne Salve Regina, mot à mot, donnée par l'édition « parmi les opuscules de saint Bonaventure » (I-VI). Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:corona-1` · titre
+  - avant : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 1 (prologue et chapitres I-III) (traduction de travail, non approuvée, à relire)
+  - après : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 1 (prologue et chapitres I-III) (traduction non approuvée)
+- `liberprecum1857:corona-1` · usage
+  - avant : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse, avec la note de l'éditeur ; prologue (la couronne d'or de douze pierres, six luminaires et six fleurs), chapitre I (pourquoi la couronne est d'or), II (la topaze), III (le Lucanum, avec le chant « Conditor alme siderum »), chacun suivi de sa prière. Le chant est gardé en vers comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse, avec la note de l'éditeur ; prologue (la couronne d'or de douze pierres, six luminaires et six fleurs), chapitre I (pourquoi la couronne est d'or), II (la topaze), III (le Lucanum, avec le chant « Conditor alme siderum »), chacun suivi de sa prière. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:corona-2` · titre
+  - avant : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 2 (chapitres IV-VI) (traduction de travail, non approuvée, à relire)
+  - après : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 2 (chapitres IV-VI) (traduction non approuvée)
+- `liberprecum1857:corona-2` · usage
+  - avant : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre IV (la sarde, avec le chant « Ave, Virgo cælibata »), V (le lis, avec le chant « Mariæ nomen aureum »), VI (la calcédoine, avec les chants « Tu es cella custos unguentorum » et « Tu convallis humilis »), chacun suivi de sa prière. Les chants sont gardés en vers comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre IV (la sarde, avec le chant « Ave, Virgo cælibata »), V (le lis, avec le chant « Mariæ nomen aureum »), VI (la calcédoine, avec les chants « Tu es cella custos unguentorum » et « Tu convallis humilis »), chacun suivi de sa prière. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:corona-3` · titre
+  - avant : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 3 (chapitres VII-IX) (traduction de travail, non approuvée, à relire)
+  - après : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 3 (chapitres VII-IX) (traduction non approuvée)
+- `liberprecum1857:corona-3` · usage
+  - avant : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre VII (l'Arcture), VIII (le saphir), IX (le safran, avec le chant « Salve, flumen misericordiæ » dans la prière), chacun suivi de sa prière. Le chant est gardé en vers comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre VII (l'Arcture), VIII (le saphir), IX (le safran, avec le chant « Salve, flumen misericordiæ » dans la prière), chacun suivi de sa prière. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:corona-4` · titre
+  - avant : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 4 (chapitres X-XII) (traduction de travail, non approuvée, à relire)
+  - après : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 4 (chapitres X-XII) (traduction non approuvée)
+- `liberprecum1857:corona-4` · usage
+  - avant : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre X (l'agate), XI (l'étoile de la mer, dont la prière est le passage de saint Bernard « In periculis… respice Stellam, invoca Mariam »), XII (le jaspe), chacun suivi de sa prière. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre X (l'agate), XI (l'étoile de la mer, dont la prière est le passage de saint Bernard « In periculis… respice Stellam, invoca Mariam »), XII (le jaspe), chacun suivi de sa prière. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:corona-5` · titre
+  - avant : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 5 (chapitres XIII-XV) (traduction de travail, non approuvée, à relire)
+  - après : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 5 (chapitres XIII-XV) (traduction non approuvée)
+- `liberprecum1857:corona-5` · usage
+  - avant : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XIII (la rose, avec le chant « Sol luna lucidior »), XIV (l'escarboucle), XV (le soleil, avec la note de l'éditeur), chacun suivi de sa prière. Le chant est gardé en vers comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XIII (la rose, avec le chant « Sol luna lucidior »), XIV (l'escarboucle), XV (le soleil, avec la note de l'éditeur), chacun suivi de sa prière. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:corona-6` · titre
+  - avant : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 6 (chapitres XVI-XVIII) (traduction de travail, non approuvée, à relire)
+  - après : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 6 (chapitres XVI-XVIII) (traduction non approuvée)
+- `liberprecum1857:corona-6` · usage
+  - avant : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XVI (l'émeraude), XVII (la violette, avec le chant « O nubes lucis fulgida »), XVIII (l'améthyste, avec le chant « O virgo splendor gloriæ » dans la prière), chacun suivi de sa prière. Les chants sont gardés en vers comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XVI (l'émeraude), XVII (la violette, avec le chant « O nubes lucis fulgida »), XVIII (l'améthyste, avec le chant « O virgo splendor gloriæ » dans la prière), chacun suivi de sa prière. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:corona-7` · titre
+  - avant : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 7 (chapitres XIX-XXI) (traduction de travail, non approuvée, à relire)
+  - après : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 7 (chapitres XIX-XXI) (traduction non approuvée)
+- `liberprecum1857:corona-7` · usage
+  - avant : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XIX (la lune, avec le chant « Ave thronus majestatis » pour prière), XX (la chrysolithe), XXI (le souci, solsequium), chacun suivi de sa prière. Le chant est gardé en vers comme dans l'édition. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XIX (la lune, avec le chant « Ave thronus majestatis » pour prière), XX (la chrysolithe), XXI (le souci, solsequium), chacun suivi de sa prière. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `liberprecum1857:corona-8` · titre
+  - avant : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 8 (chapitres XXII-XXV et conclusion) (traduction de travail, non approuvée, à relire)
+  - après : Livret de la couronne de la Vierge, attribué à saint Ildefonse, 8 (chapitres XXII-XXV et conclusion) (traduction non approuvée)
+- `liberprecum1857:corona-8` · usage
+  - avant : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XXII (la chrysoprase), XXIII (l'étoile Orion), chacun suivi de sa prière, XXIV (le béryl) et XXV (la camomille), puis la conclusion de l'auteur qui achève le livret. Traduction de travail (non approuvée), à relire : le latin de l'édition est donné en regard.
+  - après : Ve partie (t. II) : Libellus de corona Virginis, attribué par l'édition à saint Ildefonse ; chapitre XXII (la chrysoprase), XXIII (l'étoile Orion), chacun suivi de sa prière, XXIV (le béryl) et XXV (la camomille), puis la conclusion de l'auteur qui achève le livret. Traduction faite pour l’app (non approuvée) ; le latin de l’édition est en regard.
+- `huguet1869:courte-methode-messe` · usage
+  - avant : Pendant la messe : dix points, de l'arrivée à l'église à la bénédiction du prêtre (présence de Dieu, contrition au Confiteor, chapelet, profession de foi au Credo, adoration et offrande à l'Élévation, communion réelle ou spirituelle). Méthode sans formule de prière, gardée parce que l'édition la range dans le « choix de prières » (livre troisième). Trois lettres manquent à l'impression en début de ligne, p. 296 : « très-[h]umblement », « très-au[g]uste », « [f]aite ».
+  - après : Pendant la messe : dix points, de l'arrivée à l'église à la bénédiction du prêtre (présence de Dieu, contrition au Confiteor, chapelet, profession de foi au Credo, adoration et offrande à l'Élévation, communion réelle ou spirituelle). Méthode sans formule de prière, gardée parce que l'édition la range dans le « choix de prières » (livre troisième).
+- `huguet1869:meditations-pendant-la-messe` · usage
+  - avant : Pendant la messe : petite préface tirée d'Alcuin, puis, à chaque partie de la messe (de l'entrée du prêtre à la bénédiction), une prière à Jésus-Christ sur le mystère correspondant de la Passion, de la Résurrection, de l'Ascension et de la Pentecôte ; action de grâces après la messe. L'édition donne deux fois la rubrique « A l'Epitre ». Gardé tel qu'imprimé : « Jésus est moqué est ramené », « au larron qui, se repentait », « mes péches », parenthèse non fermée après « Jésus meurt en croix. ».
+  - après : Pendant la messe : petite préface tirée d'Alcuin, puis, à chaque partie de la messe (de l'entrée du prêtre à la bénédiction), une prière à Jésus-Christ sur le mystère correspondant de la Passion, de la Résurrection, de l'Ascension et de la Pentecôte ; action de grâces après la messe.
+- `catherine1892:priere-01-avignon-paix-eglise` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° I des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° I des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-04-ecrite-en-cinabre` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° IV des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° IV des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-05-rome-18-fevrier-1379` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° V des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° V des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-07-rome-20-fevrier-1379` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° VII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° VII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-09-rome-1er-mars-1379` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° IX des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° IX des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-12-rome` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-13-rome` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XIII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XIII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-15-octave-saint-dominique` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XV des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XV des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-18-rome-15-fevrier` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XVIII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XVIII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-19-chaire-saint-pierre` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XIX des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XIX des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-20-rome-26-mars-1379` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XX des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XX des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-23-conversion-saint-paul-1377` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XXIII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XXIII des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-24-rome` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XXIV des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XXIV des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `catherine1892:priere-25-rocca-di-tentennano` · usage
+  - avant : Prière de sainte Catherine de Sienne, n° XXV des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte. Note du traducteur reportée en fin de prière, en italique.
+  - après : Prière de sainte Catherine de Sienne, n° XXV des vingt-six prières qui suivent le Dialogue dans la traduction d'E. Cartier ; titre et circonstances donnés par l'édition en tête du texte.
+- `augustin1664:soliloques-02-misere-fragilite-homme` · usage
+  - avant : Soliloques attribué à saint Augustin, chapitre II, « De la misere & de la fragilité de l'homme ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Le texte latin de ce chapitre (« Hominis miseria et fragilitas », chapitre III de cette édition latine) figure déjà, en traduction de travail, dans liberprecum1857:elevations-augustin-1 ; cette ancienne traduction française est ajoutée sans toucher à la pièce existante. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s. Gardé tel qu'imprimé ou noté : p. 22 : « Ques-tu » ; p. 23 : « dignorance » ; p. 24 : « soir eternelle » ; p. 27 : « de le tribulation » ; marge intérieure rognée par la numérisation, trois lettres rétablies entre crochets : « [q]u'elle », « [I]e », « [é]leuer ».
+  - après : Soliloques attribué à saint Augustin, chapitre II, « De la misere & de la fragilité de l'homme ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas.
+- `augustin1664:manuel-10-douceur-du-divin-amour` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre X, « De la douceur du Diuin amour ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Le second alinéa (« O Amour qui estes toûjours enflammé… ») se retrouve, dans une autre traduction, à la fin de anselme1848:t2-meditation-17-n-aimer-que-jesus ; le début du chapitre n'y est pas. Le texte latin correspondant figure déjà, en traduction de travail, dans liberprecum1857:hugues-saint-victor ; cette ancienne traduction française est ajoutée sans toucher à la pièce existante. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s. Gardé tel qu'imprimé ou noté : p. 328 : coquille « voste Souueraine ».
+  - après : Manuel attribué à saint Augustin, chapitre X, « De la douceur du Diuin amour ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Le second alinéa (« O Amour qui estes toûjours enflammé… ») se retrouve, dans une autre traduction, à la fin de « A Jésus-Christ, pour obtenir la grâce de n'aimer que lui (saint Anselme, Méditations, livre II, XVII) » ; le début du chapitre n'y est pas.
+- `augustin1664:manuel-11-passion-et-eucharistie` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre XI, « De la memoire que nous faisons de la Passion de IESVS-CHRIST, & de la reconnoissance que nous en deuons auoir dans le sacrifice de l'Eucharistie ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. La fin (« sanctifiez-moy comme vn vase… ») se retrouve, dans une autre traduction, au début de anselme1848:t2-meditation-17-n-aimer-que-jesus. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s.
+  - après : Manuel attribué à saint Augustin, chapitre XI, « De la memoire que nous faisons de la Passion de IESVS-CHRIST, & de la reconnoissance que nous en deuons auoir dans le sacrifice de l'Eucharistie ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. La fin (« sanctifiez-moy comme vn vase… ») se retrouve, dans une autre traduction, au début de « A Jésus-Christ, pour obtenir la grâce de n'aimer que lui (saint Anselme, Méditations, livre II, XVII) ».
+- `augustin1664:manuel-12-13-verbe-incarne-joye-et-esperance` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre XII et XIII, « Que le Verbe Incarné est la cause de nostre joye & de nos esperances ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Le texte latin correspondant figure déjà, en traduction de travail, dans liberprecum1857:hugues-saint-victor ; cette ancienne traduction française est ajoutée sans toucher à la pièce existante. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s. Gardé tel qu'imprimé ou noté : p. 333 : coquille « de toutes la force » ; p. 336 : coquille « il me smeble ».
+  - après : Manuel attribué à saint Augustin, chapitre XII et XIII, « Que le Verbe Incarné est la cause de nostre joye & de nos esperances ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas.
+- `augustin1664:manuel-14-pensee-de-dieu` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre XIV, « Que la pensée de Dieu est d'autant plus douce, qu'elle est plus forte & plus frequente ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Le texte latin correspondant figure déjà, en traduction de travail, dans liberprecum1857:hugues-saint-victor ; cette ancienne traduction française est ajoutée sans toucher à la pièce existante. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s.
+  - après : Manuel attribué à saint Augustin, chapitre XIV, « Que la pensée de Dieu est d'autant plus douce, qu'elle est plus forte & plus frequente ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas.
+- `augustin1664:manuel-15-souffrir-pour-arriver-a-jesus-christ` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre XV, « Qu'on doit souffrir auec force & auec joye toutes les tribulations de cette vie, pour arriuer à IESVS-CHRIST ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Le texte latin correspondant figure déjà, en traduction de travail, dans liberprecum1857:hugues-saint-victor ; cette ancienne traduction française est ajoutée sans toucher à la pièce existante. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s.
+  - après : Manuel attribué à saint Augustin, chapitre XV, « Qu'on doit souffrir auec force & auec joye toutes les tribulations de cette vie, pour arriuer à IESVS-CHRIST ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas.
+- `augustin1664:manuel-17-estat-du-paradis` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre XVII, « De l'estat du Paradis ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s.
+  - après : Manuel attribué à saint Augustin, chapitre XVII, « De l'estat du Paradis ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas.
+- `augustin1664:manuel-22-playes-de-jesus-christ-contre-concupiscences` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre XXII, « Que le souuenir des playes de IESVS-CHRIST est vn puissant remede pour guerir nos concupiscences ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Le texte latin correspondant figure déjà, en traduction de travail, dans liberprecum1857:hugues-saint-victor ; cette ancienne traduction française est ajoutée sans toucher à la pièce existante. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s.
+  - après : Manuel attribué à saint Augustin, chapitre XXII, « Que le souuenir des playes de IESVS-CHRIST est vn puissant remede pour guerir nos concupiscences ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas.
+- `augustin1664:manuel-23-playes-de-jesus-christ-contre-desespoir` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre XXIII, « Que le souuenir des playes de IESVS-CHRIST est vn remede efficace contre les scrupules, contre la tristesse, & contre le desespoir ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s. Gardé tel qu'imprimé ou noté : p. 371 : « ne nie t il » (sans traits d'union).
+  - après : Manuel attribué à saint Augustin, chapitre XXIII, « Que le souuenir des playes de IESVS-CHRIST est vn remede efficace contre les scrupules, contre la tristesse, & contre le desespoir ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas.
+- `augustin1664:manuel-24-meditation-amour-de-dieu` · usage
+  - avant : Manuel attribué à saint Augustin, chapitre XXIV, « Meditation pour s'exciter à l'amour de Dieu ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas. Orthographe de 1664 gardée (u/v, i/j, &, tildes) ; ſ long rendu par s. Gardé tel qu'imprimé ou noté : p. 379 : « que ces Epouses » sic ; p. 381 : « vne comprehensible source » sic.
+  - après : Manuel attribué à saint Augustin, chapitre XXIV, « Meditation pour s'exciter à l'amour de Dieu ». Œuvre attribuée à saint Augustin ; l'« Avis au lecteur » de l'édition reconnaît que Possidius et Bède ne la citent pas.
+- `bonaventure1861:oraison-devote-passion` · usage
+  - avant : Élixir de l'amour divin, Ire partie, chapitre XII, « Oraison dévote, au sujet de la passion du Seigneur » (sommaire omis), avec la « Prière a Notre-Seigneur Jésus » qui le clôt (n° 8). Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée). L'édition saute le n° 5 (le paragraphe « Elle est, en effet, la plus belle… » n'est pas numéroté). Coquilles de l'édition gardées : p. 137 « clot » ; p. 141 « empèche » ; p. 142 « nourissiez » ; p. 146 « Prière a » (sans accent) ; p. 148 « inébralablement ».
+  - après : Élixir de l'amour divin, Ire partie, chapitre XII, « Oraison dévote, au sujet de la passion du Seigneur » (sommaire omis), avec la « Prière a Notre-Seigneur Jésus » qui le clôt (n° 8). Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée).
+- `bonaventure1861:demande-amour-bon-jesus` · usage
+  - avant : Élixir de l'amour divin, IIe partie, chapitre XII, « Demande pour exciter le cœur à l'amour du bon Jésus » (sommaire omis). Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée). Graphies et coquilles de l'édition gardées : p. 226 « reserrez-moi » ; p. 228 « Evéille-toi » (la suite imprime « Eveille-toi ») ; p. 229 « m'éleverai » ; p. 230 « rejeterai ».
+  - après : Élixir de l'amour divin, IIe partie, chapitre XII, « Demande pour exciter le cœur à l'amour du bon Jésus » (sommaire omis). Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée).
+- `bonaventure1861:meditation-ave-maria` · usage
+  - avant : Élixir de l'amour divin, IIIe partie, chapitre XIII, « Méditation sur l'Ave Maria » (sommaire omis) : salutation de la Vierge commentée en prière. Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée). Italiques de l'édition gardées (*Ave!*, *ave?*, *ave*). Coquilles de l'édition gardées : p. 299 « coupâbles » ; p. 302 « vraimant », « rassassie » ; p. 304 « replendissante ».
+  - après : Élixir de l'amour divin, IIIe partie, chapitre XIII, « Méditation sur l'Ave Maria » (sommaire omis) : salutation de la Vierge commentée en prière. Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée).
+- `bonaventure1861:meditation-oraison-dominicale` · usage
+  - avant : Élixir de l'amour divin, IIIe partie, chapitre XIV, « Humble méditation et exposition de l'oraison dominicale » (sommaire omis) : le Pater repris demande par demande, en prière. Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée). Italiques de l'édition gardées. Coquilles et leçons de l'édition gardées : p. 310 « s'élevera », « égoûts » ; p. 311 « Pourqnoi » ; p. 315 « qui je fasse » ; p. 317 « autant que cela est incompatible avec notre force » (le sens demande « compatible ») ; p. 326, fin : « Ainsi soit-il, » (virgule).
+  - après : Élixir de l'amour divin, IIIe partie, chapitre XIV, « Humble méditation et exposition de l'oraison dominicale » (sommaire omis) : le Pater repris demande par demande, en prière. Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée).
+- `bonaventure1861:meditation-salve-regina` · usage
+  - avant : Élixir de l'amour divin, IIIe partie, chapitre XVI, « Méditation sur le Salve Regina » (sommaire omis) : l'antienne reprise mot à mot, en prière à la Vierge ; les mots latins en italique comme dans l'édition. Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée). La même méditation, sur le texte latin, figure déjà en traduction de travail (non approuvée) dans liberprecum1857:salve-regina ; cette traduction de 1861, approuvée, est ajoutée sans toucher à la pièce existante. Coquille de l'édition gardée : p. 339 « Pouquoi ».
+  - après : Élixir de l'amour divin, IIIe partie, chapitre XVI, « Méditation sur le Salve Regina » (sommaire omis) : l'antienne reprise mot à mot, en prière à la Vierge ; les mots latins en italique comme dans l'édition. Œuvre donnée par l'édition sous le nom de saint Bonaventure (Stimulus divini amoris, d'attribution discutée).
+- `alacoque1876:amende-honorable` · usage
+  - avant : Petit livret, première pièce. Des passages se retrouvent, épars et mis au masculin, dans le Petit bréviaire du Sacré-Cœur (exercice pour la messe, lundi). Texte de la sainte, écrit pour ses novices, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Petit livret, première pièce. Des passages se retrouvent, épars et mis au masculin, dans le Petit bréviaire du Sacré-Cœur (exercice pour la messe, lundi). Texte de la sainte, écrit pour ses novices, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:trente-trois-salutations` · usage
+  - avant : Le titre annonce trente-trois salutations ; l'édition en imprime trente-cinq. Texte de la sainte, écrit pour ses novices, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Le titre annonce trente-trois salutations ; l'édition en imprime trente-cinq. Texte de la sainte, écrit pour ses novices, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:consecration-sacre-coeur` · usage
+  - avant : Consécration faite en commun (« nos cœurs unis d'un même accord »). Texte de la sainte, écrit pour ses novices, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Consécration faite en commun (« nos cœurs unis d'un même accord »). Texte de la sainte, écrit pour ses novices, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:a-la-sainte-vierge` · usage
+  - avant : Consécration au sacré Cœur par les mains de la sainte Vierge, faite en commun. Passages repris dans le Petit bréviaire du Sacré-Cœur (samedi). Texte de la sainte, écrit pour ses novices, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Consécration au sacré Cœur par les mains de la sainte Vierge, faite en commun. Passages repris dans le Petit bréviaire du Sacré-Cœur (samedi). Texte de la sainte, écrit pour ses novices, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:oraison-sacre-coeur` · usage
+  - avant : Avec les invocations à Jésus humilié, dites « au pied de la sainte Croix ». Texte de la sainte, écrit pour ses novices, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Avec les invocations à Jésus humilié, dites « au pied de la sainte Croix ». Texte de la sainte, écrit pour ses novices, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:aspirations-sainte-communion` · usage
+  - avant : Pour la communion. Une grande partie se retrouve, mise au masculin, dans le Petit bréviaire du Sacré-Cœur (exercice pour la messe, dimanche). Texte de la sainte, écrit pour ses novices, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Pour la communion. Une grande partie se retrouve, mise au masculin, dans le Petit bréviaire du Sacré-Cœur (exercice pour la messe, dimanche). Texte de la sainte, écrit pour ses novices, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:acte-de-contrition` · usage
+  - avant : Dernière pièce du Petit livret. Une partie se retrouve, mise au masculin, dans le Petit bréviaire du Sacré-Cœur (exercice pour la messe). Texte de la sainte, écrit pour ses novices, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Dernière pièce du Petit livret. Une partie se retrouve, mise au masculin, dans le Petit bréviaire du Sacré-Cœur (exercice pour la messe). Texte de la sainte, écrit pour ses novices, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:exercice-du-matin` · usage
+  - avant : Section II, première pièce : exercice du matin, écrit avec celui de la messe par l'ordre de la mère de Saumaise ; les indications de la sainte (« je dis… ») sont gardées. Le passage « Humblement prosternée… » se retrouve dans l'exercice pour la messe du Petit bréviaire du Sacré-Cœur. Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Section II, première pièce : exercice du matin, écrit avec celui de la messe par l'ordre de la mère de Saumaise ; les indications de la sainte (« je dis… ») sont gardées. Le passage « Humblement prosternée… » se retrouve dans l'exercice pour la messe du Petit bréviaire du Sacré-Cœur. Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:pour-la-sainte-messe` · usage
+  - avant : Exercice de la messe de la sainte, avec ses indications (Confiteor, Évangile, Sanctus, Élévation, Pater) ; les mots en petites capitales de l'édition sont rendus en italique. Le Petit bréviaire du Sacré-Cœur en a tiré la plus grande part de son exercice pendant la messe (60 % des mots). Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Exercice de la messe de la sainte, avec ses indications (Confiteor, Évangile, Sanctus, Élévation, Pater) ; les mots en petites capitales de l'édition sont rendus en italique. Le Petit bréviaire du Sacré-Cœur en a tiré la plus grande part de son exercice pendant la messe (60 % des mots). Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:oraison-a-jesus-roi` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:autre-oraison-prodigue` · usage
+  - avant : Pièce intitulée « Autre oraison » dans l'édition (elle suit l'oraison à Notre-Seigneur victime) ; le titre donné ici reprend son incipit. Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Pièce intitulée « Autre oraison » dans l'édition (elle suit l'oraison à Notre-Seigneur victime) ; le titre donné ici reprend son incipit. Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:oraison-a-jesus-medecin` · usage
+  - avant : « Épithème » : remède appliqué sur le corps, mot de l'édition. Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : « Épithème » : remède appliqué sur le corps, mot de l'édition. Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:oraison-graces-vie-religieuse` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:acte-amour-contrition-parfaite` · usage
+  - avant : Graphies de l'édition gardées : « je me repends », « par par tous les tourments » (p. 558). Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:union-a-jesus-immole` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:acte-amour-sacre-coeur` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:oraison-amour-sacre-coeur` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:acte-adoration-saint-sacrement` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:priere-toute-sorte-de-besoins` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:acte-adoration-sacre-coeur` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:convention-amour-obeissance` · usage
+  - avant : Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:pacte-avec-le-sacre-coeur` · usage
+  - avant : Dernière pièce de la section II ; « remercîments », « je dépens », « Otez » : graphies de l'édition. Texte de la sainte, au féminin : mis au masculin pour l’app, le texte imprimé reste dans le texte source. Crochets [ ] et notes de l'éditeur de 1876 gardés.
+  - après : Dernière pièce de la section II ; « remercîments », « je dépens », « Otez » : graphies de l'édition. Texte de la sainte, au féminin : mis ici au masculin. Les crochets [ ] et les notes sont de l’éditeur de 1876.
+- `alacoque1876:cantique-saint-sacrement` · usage
+  - avant : Copié sur les manuscrits de Paray (note p. 578). Vers gardés au féminin, tels qu'imprimés : le masculin romprait la rime et la mesure.
+  - après : Copié sur les manuscrits de Paray (note p. 578). Vers laissés au féminin : le masculin romprait la rime et la mesure.
+- `alacoque1876:cantique-sacre-coeur` · usage
+  - avant : Copié sur les manuscrits de Paray (note p. 578). Vers gardés au féminin, tels qu'imprimés : le masculin romprait la rime et la mesure.
+  - après : Copié sur les manuscrits de Paray (note p. 578). Vers laissés au féminin : le masculin romprait la rime et la mesure.
+- `alacoque1876:autre-cantique-sacre-coeur` · usage
+  - avant : Copié sur les manuscrits de Paray (note p. 578). Vers gardés au féminin, tels qu'imprimés : le masculin romprait la rime et la mesure.
+  - après : Copié sur les manuscrits de Paray (note p. 578). Vers laissés au féminin : le masculin romprait la rime et la mesure.
+- `alacoque1876:cantique-noel` · usage
+  - avant : Copié sur les manuscrits de Paray (note p. 578). Vers gardés au féminin, tels qu'imprimés : le masculin romprait la rime et la mesure.
+  - après : Copié sur les manuscrits de Paray (note p. 578). Vers laissés au féminin : le masculin romprait la rime et la mesure.
+- `alacoque1876:cantique-profondeur-abime` · usage
+  - avant : L'éditeur ne l'a trouvé que dans la Dévotion au sacré Cœur de Notre-Seigneur Jésus-Christ, dédiée aux sœurs de Clermont-Ferrand et imprimée à Poitiers au XVIIIe siècle, et non dans les manuscrits de Paray (note p. 578). Coquille « grandenr » (p. 579) gardée.
+  - après : L'éditeur ne l'a trouvé que dans la Dévotion au sacré Cœur de Notre-Seigneur Jésus-Christ, dédiée aux sœurs de Clermont-Ferrand et imprimée à Poitiers au XVIIIe siècle, et non dans les manuscrits de Paray (note p. 578).
+- `mechtilde1921:dans-la-peine` · usage
+  - avant : Trois prières, aux pieds, aux mains et au Cœur de Notre-Seigneur. Le texte imprimé dit « votre servante » : mis au masculin pour l’app, le texte imprimé reste dans le texte source.
+  - après : Trois prières, aux pieds, aux mains et au Cœur de Notre-Seigneur. Le texte imprimé dit « votre servante » : mis ici au masculin.
+- `mechtilde1921:par-les-merites-de-sainte-mechtilde` · usage
+  - avant : Pour remercier Dieu des faveurs accordées à la sainte. Autre prière que « gertrude:actions-de-graces-sainte-mechtilde ».
+  - après : Pour remercier Dieu des faveurs accordées à la sainte. Autre prière que « Actions de grâces pour les grâces accordées à sainte Mechtilde ».
+- `sylvain1873:litanies-de-l-humilite` · usage
+  - avant : Litanies de dévotion privée, connues sous le nom du cardinal Merry del Val (1865-1930), qui les récitait ; il n'en est pas l'auteur : elles sont imprimées sans nom d'auteur dès les Paillettes d'or de 1868-1870. Le texte imprimé s'adresse à des novices : il est mis au masculin, l'imprimé reste dans le texte source.
+  - après : Litanies de dévotion privée, connues sous le nom du cardinal Merry del Val (1865-1930), qui les récitait ; il n'en est pas l'auteur : elles sont imprimées sans nom d'auteur dès les Paillettes d'or de 1868-1870. Le texte imprimé s'adresse à des novices : il est mis ici au masculin.
+- `tournai1893:sainte-marie-saint-joseph-tous-les-saints` · usage
+  - avant : Le catéchisme de Tournai donne cette invocation aux deux prières (p. 1-2 et p. 8), à la fin de l'acte de bon propos. Texte du soir ; celui du matin n'en diffère que par la ponctuation, « patrons » et « saints NN… ».
+  - après : Le catéchisme de Tournai donne cette invocation aux deux prières (p. 1-2 et p. 8), à la fin de l'acte de bon propos.
+- `malines1871:sainte-marie-saint-joseph-ames-trepassees` · usage
+  - avant : Fin de la prière du soir, « après l'acte de contrition ». Le texte imprimé porte « S....... mon Patron (ma Patronne) » : la forme féminine reste dans le texte source.
+  - après : Fin de la prière du soir, « après l'acte de contrition ».
+- `olier1856:esprit-de-sacrifice` · usage
+  - avant : Quand l'heure sonne, quand on sent son corps s'user, en voyant les arbres dépouillés, les astres, les fleuves. L'instruction qui précède n'est pas reprise.
+  - après : Quand l'heure sonne, quand on sent son corps s'user, en voyant les arbres dépouillés, les astres, les fleuves.
+- `olier1856:au-coucher` · usage
+  - avant : En se couchant. L'instruction sur l'Extrême-Onction qui précède n'est pas reprise.
+  - après : En se couchant.
+- `olier1856:jesus-vivant-en-marie` · usage
+  - avant : Pour honorer Jésus-Christ vivant en la très-sainte Vierge. L'instruction qui précède n'est pas reprise.
+  - après : Pour honorer Jésus-Christ vivant en la très-sainte Vierge.
+- `beringer:grande-priere-a-saint-michel` · usage
+  - avant : Contre les esprits malins. « L'Eglise » est rendu « l'Église » ; le reste est tel qu'imprimé, même « ô puissances ennemies » (sans verbe). L'Enchiridion de 1952 (n° 446) attache l'indulgence à une formule italienne, plus courte.
+  - après : Contre les esprits malins. L'Enchiridion de 1952 (n° 446) attache l'indulgence à une formule italienne, plus courte.
+- `ench1952:regina-decor-carmeli` · indulgence
+  - avant : Ench. 1952, n° 405 : 300 jours (S. Pén. Ap., 8 nov. 1921), vu sur l’image (p. 289). Beringer, Supplément, p. 26 : « 300 jours (S. P. A. 8 novembre 1922). Coll. 178. »
+  - après : Ench. 1952, n° 405 : 300 jours (S. Pén. Ap., 8 nov. 1921), p. 289. Beringer, Supplément, p. 26 : « 300 jours (S. P. A. 8 novembre 1922). Coll. 178. »
+- `moissaintmichel1893:origine-couronne-angelique` · usage
+  - avant : Notice : récit d’une révélation privée, tel que le livre le rapporte ; l’Église n’a rien prononcé sur ces promesses, que ni la Raccolta ni Beringer ne rapportent. La marge du scan est rognée d’une ou deux lettres à quelques fins et débuts de ligne (« à la », « Il », « se », « salutations », « continuelle », « durant », « la mort », « pour », « qu’on », « Sainte ») : lecture sûre. « cé culte » est rendu « ce culte », et le point qui manque après « ses parents » est rétabli.
+  - après : Notice : récit d’une révélation privée, tel que le livre le rapporte ; l’Église n’a rien prononcé sur ces promesses, que ni la Raccolta ni Beringer ne rapportent.
+- `gueranger:laudate-dominum` · ref
+  - avant : Ench. 1952, n° 25 (Laudate Dominum, omnes gentes, Ps. CXVI ; S. Pén. Ap., 22 déc. 1936), vu sur l'image (p. 9, scan n24)
+  - après : Ench. 1952, n° 25 (Laudate Dominum, omnes gentes, Ps. CXVI ; S. Pén. Ap., 22 déc. 1936), p. 9
+- `jardin:a-saint-gabriel-archange` · ref
+  - avant : Ench. 1952, n° 449 (Deus, qui inter ceteros Angelos ; S. Pén. Ap., 25 avr. 1949), vu sur l'image (p. 327, scan n346)
+  - après : Ench. 1952, n° 449 (Deus, qui inter ceteros Angelos ; S. Pén. Ap., 25 avr. 1949), p. 327
+- `paroissien:priere-du-matin` · ref
+  - avant : Ench. 1952, n° 36 (S. Pén. Ap., 17 févr. 1932) et 43 (S. Pén. Ap., 12 avr. 1940), vus sur l'image (p. 12 et 14-15, scan n27 et n29-n30)
+  - après : Ench. 1952, n° 36 (S. Pén. Ap., 17 févr. 1932) et 43 (S. Pén. Ap., 12 avr. 1940), p. 12 et 14-15
+- `paroissien:confiteor` · ref
+  - avant : Ench. 1952, n° 691 (S. Pén. Ap., 30 déc. 1940), vu sur l'image (p. 528-529, scan n547-n548)
+  - après : Ench. 1952, n° 691 (S. Pén. Ap., 30 déc. 1940), p. 528-529
+- `beringer:trois-ave-immaculee-conception` · ref
+  - avant : Ench. 1952, n° 358 (Ave Maria, etc. Per tuam immaculatam Conceptionem), vu sur l'image (p. 239, scan n256)
+  - après : Ench. 1952, n° 358 (Ave Maria, etc. Per tuam immaculatam Conceptionem), p. 239
+- `thesaurisons:ma-mere-preservez-moi` · ref
+  - avant : Ench. 1952, n° 297 (Mater mea, libera me a peccato mortali. Ter Ave Maria), vu sur l'image (p. 195, scan n212)
+  - après : Ench. 1952, n° 297 (Mater mea, libera me a peccato mortali. Ter Ave Maria), p. 195
+- `ench1952:entre-vos-mains-saint-edmond` · ref
+  - avant : Ench. 1952, n° 55 (concession en français), vu sur l'image (p. 22-23, scan n37-n38)
+  - après : Ench. 1952, n° 55 (concession en français), p. 22-23
+- `thesaurisons:suscipe` · ref
+  - avant : Ench. 1952, n° 52 (Suscipe, Domine), vu sur l'image (p. 21, scan n36)
+  - après : Ench. 1952, n° 52 (Suscipe, Domine), p. 21
+- `thesaurisons:oraison-de-prime` · ref
+  - avant : Ench. 1952, n° 60 (Domine Deus omnipotens, qui ad principium huius diei), vu sur l'image (p. 25, scan n40)
+  - après : Ench. 1952, n° 60 (Domine Deus omnipotens, qui ad principium huius diei), p. 25
+- `thesaurisons:trois-gloria-privileges-de-marie` · ref
+  - avant : Ench. 1952, n° 47 (ter Gloria Patri, mane, meridie et vespere), vu sur l'image (p. 19, scan n34)
+  - après : Ench. 1952, n° 47 (ter Gloria Patri, mane, meridie et vespere), p. 19
+- `breviaire-sc:neuvaine` · note
+  - avant : Vu sur l'image (Ench. 1952, p. 156-157) : « preces ad divinum Cor Iesu privatim … cum proposito idem per novem dies continuos praestandi », neuvaine faite « tum immediate ante festum … tum alio infra annum tempore ». Lecture stricte, retenue pour l’app : deux neuvaines par an. Celle qui précède immédiatement la fête du Sacré-Cœur est comptée sur la neuvaine de S. Alphonse (liguori:neuvaine-sacre-coeur) ; l'autre est la première neuvaine du premier vendredi de l'année liturgique, celle du premier vendredi de décembre (du 22 novembre au 6 décembre selon les années) : seule comptée ici. Les autres neuvaines du mois restent au programme, sans indulgence comptée. Plénière aux conditions habituelles, la neuvaine achevée (non comptée). Concession pour des prières quelconques : la langue est indifférente.
+  - après : L’indulgence vaut pour deux neuvaines par an : celle qui précède la fête du Sacré-Cœur, et une autre dans l’année (Ench. 1952, p. 156-157). L’app compte la première sur la neuvaine de saint Alphonse au Sacré-Cœur, et la seconde ici, avant le premier vendredi de décembre. Les autres neuvaines du mois restent au programme, sans indulgence comptée. Plénière aux conditions habituelles, la neuvaine achevée (non comptée). Concession pour des prières quelconques : la langue est indifférente.
+- `ench1952:regina-decor-carmeli` · ref
+  - avant : Ench. 1952, n° 405 (Regina decor Carmeli, ora pro nobis), vu sur l'image (p. 289, scan n306)
+  - après : Ench. 1952, n° 405 (Regina decor Carmeli, ora pro nobis), p. 289
+- `thesaurisons:au-christ-roi` · sans_compte
+  - avant : Indulgence plénière une fois le jour, seulement (Ench. 1952, n° 272, concédé en français) : les plénières ne sont pas comptées.
+  - après : Indulgence plénière, une fois le jour (Ench. 1952, n° 272, concédé en français) ; l’app n’additionne que les indulgences partielles.
+- `ndchemin1920:amende-honorable-jesus-present` · sans_compte
+  - avant : Indulgence non comptée : « Indulg., 300 j. » imprimé par le manuel. Vérifié le 27 nov. 2026 : cette amende honorable n’est pas dans l’Enchiridion indulgentiarum de 1952 (actes de réparation au Saint-Sacrement : n° 173-174, 177-179, p. 101-108 ; index, « Reparatio » et « Reparationis actus », p. 633-634, vus sur l’image). Concession non reprise en 1952 : non comptée.
+  - après : Indulgence non comptée : « Indulg., 300 j. » imprimé par le manuel. Cette amende honorable n’est pas dans l’Enchiridion indulgentiarum de 1952 (actes de réparation au Saint-Sacrement : n° 173-174, 177-179, p. 101-108 ; index, « Reparatio » et « Reparationis actus », p. 633-634). Concession non reprise en 1952 : non comptée.
+- `precieuxsang1890:offrande-pere-eternel-benediction` · sans_compte
+  - avant : Indulgence non comptée : selon le manuel : Léon XII, rescrit du 25 octobre 1823, 100 jours chaque fois et plénière mensuelle, pour cette offrande « en l’honneur de la Très-Sainte Trinité » (p. 239, vu sur l’image). Vérifié le 27 nov. 2026 : absente de l’Enchiridion indulgentiarum de 1952 (Précieux Sang : n° 215-222, p. 138-145 ; index « Sanguis », p. 636, et « Trinitas », vus sur l’image). Concession non reprise en 1952 : non comptée.
+  - après : Indulgence non comptée : selon le manuel : Léon XII, rescrit du 25 octobre 1823, 100 jours chaque fois et plénière mensuelle, pour cette offrande « en l’honneur de la Très-Sainte Trinité » (p. 239). Absente de l’Enchiridion indulgentiarum de 1952 (Précieux Sang : n° 215-222, p. 138-145 ; index « Sanguis », p. 636, et « Trinitas »). Concession non reprise en 1952 : non comptée.
+- `precieuxsang1890:chapelet-divine-misericorde` · sans_compte
+  - avant : Indulgence non comptée : selon le manuel : Pie IX, décret du 26 septembre 1846. Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona » : seulement n° 255, 286, 330, 395, p. 621, vu sur l’image) ; seule la jaculatoire « Mon Jésus, miséricorde » y est (n° 70, p. 32 : 300 jours ; `thesaurisons : jac-33`). Le chapelet comme tel : non compté.
+  - après : Indulgence non comptée : selon le manuel : Pie IX, décret du 26 septembre 1846. Le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona » : seulement n° 255, 286, 330, 395, p. 621) ; seule la jaculatoire « Mon Jésus, miséricorde » y est (n° 70, p. 32 : 300 jours). Le chapelet comme tel : non compté.
+- `precieuxsang1890:chapelet-du-precieux-sang` · sans_compte
+  - avant : Indulgence non comptée : selon le manuel : 7 ans et 7 quarantaines, une fois le jour ; 300 jours pour la prière finale ; 40 jours (Mgr de Saint-Hyacinthe). Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; Précieux Sang, n° 215-222, p. 138-145, vus sur l’image). Le verset latin *Te ergo* y est (n° 215, 300 jours), la prière finale (n° 218, 500 jours) et l’oraison (n° 222, 5 ans), mais le français du manuel n’est pas la traduction approuvée (Thésaurisons n° 236, 237 et 81) : non compté.
+  - après : Indulgence non comptée : selon le manuel : 7 ans et 7 quarantaines, une fois le jour ; 300 jours pour la prière finale ; 40 jours (Mgr de Saint-Hyacinthe). Le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; Précieux Sang, n° 215-222, p. 138-145). Le verset latin « Te ergo » y est (n° 215, 300 jours), la prière finale (n° 218, 500 jours) et l’oraison (n° 222, 5 ans), mais le français du manuel n’est pas la traduction approuvée (Thésaurisons n° 236, 237 et 81) : non compté.
+- `boylesve1882:petit-chapelet-precieux-sang` · sans_compte
+  - avant : Indulgence non comptée : selon le livret de 1882 : sept ans et sept quarantaines une fois le jour ; plénière mensuelle ; 300 jours pour l’oraison « O Sang très-précieux ». Vérifié le 27 nov. 2026 : le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; n° 215-222, p. 138-145, vus sur l’image) : non compté.
+  - après : Indulgence non comptée : selon le livret de 1882 : sept ans et sept quarantaines une fois le jour ; plénière mensuelle ; 300 jours pour l’oraison « O Sang très-précieux ». Le chapelet n’est pas dans l’Enchiridion indulgentiarum de 1952 (index « Corona », p. 621 ; n° 215-222, p. 138-145) : non compté.
+- `chaignon.json` · provenance
+  - avant : archive.org, lamditationoulef01chai, …02chai, …03chai ; texte reconnu par OCR, coquilles possibles
+  - après : archive.org, lamditationoulef01chai, …02chai, …03chai ; texte lu à la machine sur les images du livre : des fautes de lecture sont possibles
+- `hamon.json` · provenance
+  - avant : Google Livres ; titres, sommaires et corps comparés aux images du livre (25 décembre 2026) ; notes de bas de page relues sur les mêmes images (26 décembre 2026), coquilles imprimées gardées, « … » à la place de ce qui y est illisible
+  - après : Google Livres ; texte comparé aux images du livre ; « … » à la place de ce qui y est illisible
+- `liguori-visites.json` · provenance
+  - avant : bibliotheque-catholique.com (scan Google) ; couche texte relue
+  - après : bibliotheque-catholique.com ; texte relu
+- `mois-joseph.json` · provenance
+  - avant : archive.org, moisdesaintjosep00lefe ; texte reconnu par OCR, coquilles possibles
+  - après : archive.org, moisdesaintjosep00lefe ; texte lu à la machine sur les images du livre : des fautes de lecture sont possibles
+- `mois-marie.json` · provenance
+  - avant : archive.org, moisdemarieconte00lefe ; texte reconnu par OCR, coquilles possibles
+  - après : archive.org, moisdemarieconte00lefe ; texte lu à la machine sur les images du livre : des fautes de lecture sont possibles
+- `mois-precieux-sang.json` · provenance
+  - avant : Saint-Hyacinthe, 1882 (imprimatur du 30 mai 1882), archive.org cihm_41458 ; recopié page par page sur le scan, avec une seconde lecture OCR (Tesseract) pour contrôle ; graphies du livre conservées
+  - après : Saint-Hyacinthe, 1882 (imprimatur du 30 mai 1882), archive.org cihm_41458 ; recopié page par page sur les images du livre, orthographe gardée
+- `mois-purgatoire-palatin.json` · provenance
+  - avant : archive.org, cihm_04756 (vues n83 s.) ; deux lectures OCR indépendantes (couche texte d’archive.org et Tesseract) alignées mot à mot, chaque désaccord tranché sur l’image (engine/recueils/relecture/palatin/decisions.tsv), mots inconnus relus sur l’image (corrections.tsv), deux pages abîmées recopiées à la main (over/) ; orthographe et coquilles de l’édition gardées (« peires », « sièles », « commetire », « dechirants », « condammée », « lss ») ; coquilles résiduelles possibles
+  - après : archive.org, cihm_04756 ; texte comparé aux images du livre, orthographe gardée ; quelques fautes de lecture peuvent rester
+- `mois-purgatoire.json` · provenance
+  - avant : archive.org, moisdesamesdupur00berl ; deux lectures OCR indépendantes (celle d'archive.org et Tesseract) comparées mot à mot, chaque désaccord (454) tranché sur l'image de la page, page 164 recopiée à la main ; coquilles de l'édition corrigées (« cettte », « atttendent », « chétienne », « obtendront », « catholilique », « maintennant », « acccueille ») ; coquilles résiduelles possibles
+  - après : archive.org, moisdesamesdupur00berl ; texte comparé aux images du livre, fautes évidentes d’impression corrigées ; quelques fautes de lecture peuvent rester
+- `mois-sacre-coeur.json` · provenance
+  - avant : archive.org, moisdusacrecoeur00lefe ; texte reconnu par OCR, coquilles possibles
+  - après : archive.org, moisdusacrecoeur00lefe ; texte lu à la machine sur les images du livre : des fautes de lecture sont possibles
+- `gueranger/index.json` · provenance
+  - avant : 202 lectures sur 423 reprises des transcriptions de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (lien dans le champ « source » de chaque lecture) : texte français propre, pièces latines omises par ces transcriptions ; les autres lectures restent l'OCR d'archive.org, lanneliturgiqu01gu … lanneliturgiqu15gu (Tours, Mame, 1911), coquilles possibles
+  - après : 202 lectures sur 423 suivent les transcriptions de domgueranger.net (Avent → temps pascal) et d’abbe-pivert.com, qui omettent les pièces latines ; les autres sont lues à la machine sur les images du livre (archive.org, lanneliturgiqu01gu … lanneliturgiqu15gu) : des fautes de lecture sont possibles

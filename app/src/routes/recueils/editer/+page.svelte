@@ -164,8 +164,8 @@
 			<fieldset>
 				<legend class="pc">Ajouter des entrées</legend>
 				<p class="petit">
-					Taper ou coller le texte, ou ouvrir un fichier texte. Une ligne « === Titre » commence une entrée. Le nettoyage recolle les mots
-					coupés et les lignes brisées, sans changer les mots.
+					Taper ou coller le texte, ou ouvrir un fichier texte. Une ligne «&nbsp;=== Titre&nbsp;» commence une entrée. Le nettoyage recolle
+					les mots coupés et les lignes brisées, sans changer les mots.
 				</p>
 				<label>Fichier texte <input type="file" accept=".txt,text/plain" onchange={lireFichier} /></label>
 				<textarea rows="10" bind:value={brut} aria-label="Texte à découper"></textarea>
@@ -181,8 +181,9 @@
 			<fieldset>
 				<legend class="pc">Entrées ({entrees.length})</legend>
 				<p class="petit">
-					Clé de jour (facultative) : « D:12-08 » (date fixe), « T:Adv1-0 » (jour du temporal), « F:sacre-coeur » (fête mobile), « J:5 » (5e
-					jour du mois). Dans un recueil affecté à un mois, les entrées sans clé suivent les jours du mois dans l’ordre.
+					Clé de jour (facultative) : «&nbsp;D:12-08&nbsp;» (date fixe), «&nbsp;T:Adv1-0&nbsp;» (jour du temporal),
+					«&nbsp;F:sacre-coeur&nbsp;» (fête mobile), «&nbsp;J:5&nbsp;» (5e jour du mois). Dans un recueil affecté à un mois, les entrées
+					sans clé suivent les jours du mois dans l’ordre.
 				</p>
 				<ol class="entrees">
 					{#each entrees as e, i (i)}

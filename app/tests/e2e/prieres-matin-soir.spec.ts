@@ -41,7 +41,7 @@ test('la prière du soir se lit par parties', async ({ page }) => {
 test('mardi : litanies de l’humilité dans la prière du matin', async ({ page }) => {
 	await page.goto('/pratique/' + encodeURIComponent('prog:priere-du-matin') + '?date=2026-11-24');
 	await expect(page.getByRole('heading', { name: 'Litanies de l’humilité', exact: true })).toBeVisible();
-	await expect(page.getByText('Que d\'autres soient plus aimés que moi').first()).toBeVisible();
+	await expect(page.getByText("Que d'autres soient plus aimés que moi").first()).toBeVisible();
 });
 
 // Décisions du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : textes indulgenciés ou prescrits à la place
@@ -65,7 +65,7 @@ test('prières obligatoires : remplaçants du matin, trois Ave du soir, intentio
 	await expect(page.getByText('Entre vos mains, Seigneur, et entre les mains de vos Anges').first()).toBeVisible();
 	await page.goto('/pratique/' + encodeURIComponent('prog:chapelet') + '?date=2026-11-23');
 	// signalement du 3 déc. : le mystère, annoncé par Montfort avant la dizaine, n'est pas réannoncé avec son fruit
-	await expect(page.getByText('1° L\'Incarnation.')).toHaveCount(1);
+	await expect(page.getByText("1° L'Incarnation.")).toHaveCount(1);
 	await expect(page.getByText('Fruit du Mystère :').first()).toBeVisible();
 	await expect(page.getByText('Premier mystère joyeux')).toHaveCount(0);
 	await expect(page.getByText('L’annonciation de la très-sainte Vierge')).toHaveCount(0);

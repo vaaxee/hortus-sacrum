@@ -116,9 +116,9 @@
 			durée, les heures et les jours, ou ajoutez vos prières. <a href="/programme/changements">Ce qui a changé</a>
 		</p>
 		<p class="petit" id="rangs">
-			Le rang de chaque ligne dit quand elle paraît sur Aujourd’hui, selon le choix fait dans le bilan du jour : « Præcipua tantum » ne
-			garde que les principales, « Sine supererogatoriis » laisse les optionnelles, « Omnia » montre tout. Les rappels à heure fixe suivent
-			le même choix.
+			Le rang de chaque ligne dit quand elle paraît sur Aujourd’hui, selon le choix fait dans le bilan du jour : «&nbsp;Præcipua
+			tantum&nbsp;» ne garde que les principales, «&nbsp;Sine supererogatoriis&nbsp;» laisse les optionnelles, «&nbsp;Omnia&nbsp;» montre
+			tout. Les rappels à heure fixe suivent le même choix.
 		</p>
 	</div>
 
@@ -134,7 +134,7 @@
 								<input type="checkbox" checked={actif(e)} onchange={(ev) => regler(e.id, { actif: ev.currentTarget.checked })} />
 								<span class="nom">{e.titre}</span>
 							</label>
-							{#if hote(e)}<p class="aide">Dite dans « {hote(e)} »</p>{/if}
+							{#if hote(e)}<p class="aide">Dite dans «&nbsp;{hote(e)}&nbsp;»</p>{/if}
 							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil#reponses">vos réponses</a></p>{/if}
 							{#if actif(e)}
 								<div class="reglages interface">
@@ -173,7 +173,7 @@
 										{@const livre = rangLivre(e)}
 										{@const choisi = rangDe(e)}
 										<div class="rang">
-											<div class="jours" role="group" aria-label="Rang de « {e.titre} »">
+											<div class="jours" role="group" aria-label="Rang de «&nbsp;{e.titre}&nbsp;»">
 												{#each RANGS as r (r.cle)}
 													<button class="brut" aria-pressed={choisi === r.cle} title={r.parait} onclick={() => choisirRang(e, r.cle)}
 														>{r.simple}</button
@@ -187,8 +187,8 @@
 													{#if livre === 'praecipua'}
 														<span class="retrogradee" role="status"
 															>Prière principale du programme : elle ne paraîtra plus {ORDRE_RANG[choisi] > 1
-																? 'qu’avec « Omnia »'
-																: 'avec « Præcipua tantum »'}.</span
+																? 'qu’avec «\u00a0Omnia\u00a0»'
+																: 'avec «\u00a0Præcipua tantum\u00a0»'}.</span
 														>
 													{:else}Par défaut : {simple(livre).toLowerCase()}.{/if}
 													<button class="brut retirer" onclick={() => choisirRang(e, livre)}>Revenir au défaut</button>

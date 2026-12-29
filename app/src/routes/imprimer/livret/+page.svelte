@@ -4,6 +4,7 @@
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendre } from '#lib/markup.ts';
+	import { pages } from '#lib/sources.ts';
 	import type { Texte } from '#lib/types.ts';
 
 	/** Livret de poche, 110 × 170 mm : page de titre, table, puis chaque prière avec son indulgence et sa source. */
@@ -14,7 +15,7 @@
 		const liste = ids;
 		db.textes.bulkGet(liste).then((t) => (textes = t.filter((x): x is Texte => !!x)));
 	});
-	const ref = (t: Texte) => [t.source.ouvrage, t.source.edition, t.source.page ? `p. ${t.source.page}` : ''].filter(Boolean).join(', ');
+	const ref = (t: Texte) => [t.source.ouvrage, t.source.edition, t.source.page ? pages(t.source.page) : ''].filter(Boolean).join(', ');
 </script>
 
 <svelte:head>

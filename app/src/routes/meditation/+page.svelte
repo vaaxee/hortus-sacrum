@@ -165,7 +165,7 @@
 						<h2 class="pc pratique">Pratique</h2>
 						<div class="lecture">{@html rendreLecture(m.pratique)}</div>
 					{/if}
-					{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › « Corriger »).</p>{/if}
+					{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › «&nbsp;Corriger&nbsp;»).</p>{/if}
 				</article>
 
 				<aside class="marge" aria-label="Source">
