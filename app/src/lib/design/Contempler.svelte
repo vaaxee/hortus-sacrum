@@ -76,6 +76,9 @@
 	:global(:root[data-da='grecque']) .contempler {
 		--salle: #0a0934;
 	}
+	:global(:root[data-da='francaise']) .contempler {
+		--salle: #080a15;
+	}
 	.contempler[open] {
 		display: grid;
 		grid-template-rows: auto minmax(0, 1fr) auto;

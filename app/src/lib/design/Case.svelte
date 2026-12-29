@@ -12,7 +12,7 @@
 <button class="case brut" class:cochee role="checkbox" aria-checked={cochee} aria-label={libelle} onclick={() => (cochee = !cochee)}>
 	{#if cochee}
 		<span class="da-grecque"><Ornement nom="petales" taille={20} /></span>
-		<span class="da-latine"><Ornement nom="brin" taille={20} /></span>
+		<span class="da-latine da-francaise"><Ornement nom="brin" taille={20} /></span>
 	{/if}
 </button>
 

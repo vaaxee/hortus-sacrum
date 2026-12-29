@@ -2,7 +2,9 @@
 	/**
 	 * Le cadre d'une grande fête, autour d'une arche en plein cintre (lib/design/habits) : la bande historiée, les écoinçons,
 	 * la clef et le pied. À poser dans l'arche elle-même, en position relative ; il en suit les mesures.
+	 * En française, la nuit, l'arche est en arc brisé : le même cadre en suit la courbe (« fr-nuit »).
 	 */
+	import { direction } from '../apparence.ts';
 	import { parure } from '../habits.ts';
 
 	let { bande }: { bande: (largeur: number) => number } = $props();
@@ -26,7 +28,12 @@
 
 <span class="cadre-fete" bind:this={place} style:--bande="{b}px" aria-hidden="true">
 	{#if $parure && l && h > l / 2}
-		<svg width={l + 2 * b} height={h + 2 * b} viewBox="0 0 {l + 2 * b} {h + 2 * b}">{@html $parure.cadre(l, h, b)}</svg>
+		{#if $direction === 'francaise'}
+			<svg class="da-francaise fr-nuit" width={l + 2 * b} height={h + 2 * b} viewBox="0 0 {l + 2 * b} {h + 2 * b}"
+				>{@html $parure.cadre(l, h, b, 'brise')}</svg
+			>
+		{/if}
+		<svg class="fr-jour" width={l + 2 * b} height={h + 2 * b} viewBox="0 0 {l + 2 * b} {h + 2 * b}">{@html $parure.cadre(l, h, b)}</svg>
 	{/if}
 </span>
 

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-da="latine">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -38,10 +38,13 @@
 					if (!tient) t = (s < a ? m >= s && m < a : s > a && (m >= s || m < a)) ? 'nuit' : 'jour';
 				}
 				if (t === 'jour' || t === 'nuit') document.documentElement.dataset.theme = t;
-				if (g('hs-da') === 'grecque') document.documentElement.dataset.da = 'grecque';
+				if (/^(grecque|francaise)$/.test(g('hs-da') || '')) document.documentElement.dataset.da = g('hs-da');
 			} catch (e) {
 				/* stockage refusé : l'app suit l'appareil jusqu'à son démarrage */
 			}
+			// le thème résolu, pour les habillages qui n'écrivent leurs règles qu'une fois (francaise.css)
+			document.documentElement.dataset.clarte =
+				document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'nuit' : 'jour');
 		</script>
 		%sveltekit.head%
 	</head>

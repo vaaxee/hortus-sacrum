@@ -45,7 +45,7 @@
 	import Accueil from '#lib/design/Accueil.svelte';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
 	import CarteCommunion from '#lib/design/CarteCommunion.svelte';
-	import type { GenreDeCarte } from '#lib/communion.ts';
+	import { cartesDuJour, type GenreDeCarte } from '#lib/communion.ts';
 	import { couronnesDeLaBase, marquerVue, vues, type Couronne } from '#lib/couronnes.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { chargerIndulgences, enClair, enJours, type Indulgences } from '#lib/indulgences.ts';
@@ -91,10 +91,8 @@
 	/** Ce que le jour porte d'ornement : la mesure unique de calendrier.ts. */
 	const degre = $derived(jour ? solennite(jour) : 'ordinaire');
 	const fete = $derived(degre === 'premiere' || degre === 'deuxieme');
-	const CARTES: [GenreDeCarte, string][] = [
-		['communion', 'Communion'],
-		['spirituelle', 'Communion spirituelle']
-	];
+	const NOM_DE_LA_CARTE: Record<GenreDeCarte, string> = { communion: 'Communion', spirituelle: 'Communion spirituelle' };
+	const offertes = $derived(jour ? cartesDuJour(jour) : null);
 	const MOMENTS: [Moment, string][] = [
 		['matin', 'Matin'],
 		['journee', 'Au fil du jour'],
@@ -467,7 +465,7 @@
 		{#key nouvelle.id}<CarteCouronne c={nouvelle} fermer={rendreGrace} />{/key}
 	</div>
 {/if}
-{#if jour && carte}
+{#if jour && carte && offertes?.cartes.includes(carte)}
 	{#key carte}
 		<CarteCommunion
 			genre={carte}
@@ -510,7 +508,7 @@
 			</Arche>
 
 			<div class="cartes" role="group" aria-label="Cartes de communion">
-				{#each CARTES as [genre, nom] (genre)}
+				{#each offertes?.cartes ?? [] as genre (genre)}
 					{@const o = illustrations && oeuvreDeLaCarte(illustrations, genre, jour)}
 					<button class="brut vers-carte" onclick={() => ouvrirCarte(genre)}>
 						<img
@@ -521,10 +519,11 @@
 							style:object-position={o ? cadrage(o) : null}
 							style:background={o ? derriere(o) : null}
 						/>
-						<span>{nom}</span>
+						<span>{NOM_DE_LA_CARTE[genre]}</span>
 					</button>
 				{/each}
 			</div>
+			{#if offertes?.regle}<p class="regle-communion">{offertes.regle}</p>{/if}
 
 			{#each fetesDuJour as f (f.id)}
 				<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{quantieme(f, d.getFullYear())}</p>
@@ -944,6 +943,13 @@
 		color: var(--hs-lapis);
 		text-align: left;
 		cursor: pointer;
+	}
+	.regle-communion {
+		margin: var(--hs-e2) 0 0;
+		text-align: center;
+		text-wrap: balance;
+		font-size: var(--hs-t0);
+		color: var(--hs-encre-douce);
 	}
 	.vers-carte:hover {
 		background: color-mix(in srgb, var(--hs-lapis) 8%, transparent);
