@@ -13,7 +13,7 @@ P = {p['id']: p for p in d['pieces']}
 faites = OrderedDict()
 for l in Path(sys.argv[1]).read_text(encoding='utf-8').splitlines():
     if not l or l.startswith('#'): continue
-    i, vue, a, b, nature = l.split('\t')
+    i, vue, a, b, nature = (x.replace('\\n', '\n') for x in l.split('\t'))
     c = P[i]['corps']
     if c.count(a) == 1 and not (a in b and b in c):
         P[i]['corps'] = c.replace(a, b)
