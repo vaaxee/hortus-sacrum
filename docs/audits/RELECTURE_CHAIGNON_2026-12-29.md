@@ -158,7 +158,47 @@ appariés dans l'imprimé, gardés : 309, 410, 414, 421, 489.
 taches et ôtés) ; 310 « moi-même, et » (gardé) ; 326 « Theccl » (dernière lettre usée) ; 325 « Ps. 110. 9 » et 395 « Exod. 31. 6 » (chiffre cassé) ;
 414 et 418, deux points de suspension là où un troisième a pu tomber ; 424 « donnés ; » ; 475 « ce joug » (e barré d'une tache).
 
-**Reste** : S:62 à S:90 et S:92 à S:96 (tome II), dans l'ancien état décrit plus haut.
+**Reste après ce tiers** : S:62 à S:90 et S:92 à S:96 (tome II).
+
+## Parcours ordinaire recomposé : dernier tiers (branche `claude/chaignon-parcours-ordinaire-3`)
+
+Tome II : S:62 à S:90 et S:92 à S:96 (p. 1-252). Même méthode. **Tout le parcours S:1 à S:96 est désormais relu sur les images.**
+
+- **Trois méditations retrouvées**, collées à la précédente et amputées, ajoutées à la fin sans jour : XXXVI (`L:141`, Jésus-Christ au jardin des
+  Oliviers, après S:83), XLVI (`L:142`, Résurrection) et XLVII (`L:143`, Ascension), après S:92. 237 entrées avant, 240 après ; aucun rang ne
+  bouge.
+- Les p. 236-252 (PDF 258-274, méditations L et LI) sont trop marquées par l'encre du verso pour la machine : tapées à la main sur l'image
+  (`parcours/mR3.txt`, `manuel.py`), puis toutes relues mot à mot par le second lecteur, qui y a trouvé une seule faute.
+- La p. 253 (PDF 275) ouvre la partie de l'année liturgique par un préambule (« Le cycle de l'année liturgique se partage en trois
+  époques… ») que le recueil n'a pas. Voir `A_FOURNIR.md`.
+
+Second regard, par deux lecteurs qui n'avaient pas mes conclusions :
+
+| Pages du PDF, t. II | Pages d'échantillon | Mots | Chiffres | Ponctuation, accents | Alinéas |
+|---|---|---|---|---|---|
+| 23-151 | 15 | 0 | 0 | 7 | 0 |
+| 152-215, 222-274 | 16 | 1 | 0 | 9 | 1 |
+| **Total** | **31** (sur 246, soit 13 %) | **1** | **0** | **16** | **1** |
+
+Hors échantillon, une centaine d'autres corrections : une ligne et demie sautée (p. 241), quatre « Il » perdus, treize alinéas avalés et des
+mots faux à lecture plausible (« oublient », « renouvelle », « je porte »). Une faute de ce genre a pu échapper sur une page non comparée.
+
+**Illisible**, laissé en « […] » : 257 (note de Clément d'Alexandrie) « convers[…]s »,
+le milieu du mot est brisé.
+
+**Rétabli sur preuve** : 43 (note 3) « Elegi abjectus esse. Ps. 83. 11 ». Le second chiffre est cassé ; l'arc et le pied qui restent vont avec un 3, et la
+même citation porte « Ps. 83 11 » en clair à la page 188.
+
+**Coquilles de l'imprimé** (pages du PDF, t. II). Corrigées (lettre ou accent tombés) : 110 « béissance », 122 « àme », 156 « la pensée e la
+volonté », 188 « imitation., je », 189 « consil » ; 158 « pour Salut » est rendu « pour [le] salut ». Gardées : 38 « Eccli. 35. 2. », 48 « nisi id me », 85 « seul à pu », 87
+« beatitude », 97 « P. 87. 10. », 110 « meme au-devant », 117 « Benè », 133 « à Patre », 149 « du ces figures », 157 « en homme de bien », 158
+« caracteres », 163 « réclamant des droits », 178 « dans la voix », 182 « le Fils de la veuve », 188 « Ps. 140. 8, 4 », 203 « prince des prêtres »,
+240 « en les quittant. et », 246 « Assez, Seigneur, Assez ? », 250 « Élie » (pour Héli), 271 « pour lui-même ? ». Guillemets mal appariés
+dans l'imprimé, gardés : 135, 206. Point suppléé dans une référence : 47, 51, 102, 107.
+
+**Points douteux** : 70 « ne veut servir » et 177 « cachot, » (traces prises pour des taches), 74 (alinéa certain, tiret douteux), 136 « dicerent : », 168, 169, 182
+(note) « Matth. 21. 9 », 201 (notes) « Ibid. 3 » et « Pater... », 211 « vole », 238 « Il monté au ciel » (l'accent n'est qu'un point ; peut-être « monte »),
+239 « moment, le ciel », 250 « règle ».
 
 ## Clés de jour corrigées (29 déc., branche `claude/chaignon-cles`)
 

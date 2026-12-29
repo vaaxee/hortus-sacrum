@@ -37,6 +37,9 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   saint Michel (point plus bas). Conditions du privilège sabbatin (Office de la sainte Vierge chaque jour, ou ce qui
   le remplace) : la note de Chaignon (16 juillet, note 8) est désormais complète, relue sur le scan (29 déc.) ; la pratique
   reste à décider par l'utilisateur.
+- **Chaignon, parcours ordinaire (29 déc.)** — un mot brisé sur le scan `lamditationoulef02chai`, à lire sur un autre exemplaire de 1872 :
+  t. II, p. 235, note « Clem. Alex. 7. Strom. », « convers[…]s ». Le préambule de l'année liturgique (t. II, p. 253, « Le cycle de l'année
+  liturgique se partage en trois époques… ») reste à transcrire du même scan.
 - **Recueils de prières tirées des saints (3 déc.)** — audit `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md`.
   **Scan intégral à fournir** : P. Saint-Omer, *Les plus belles prières de saint Alphonse de Liguori*, Tournai,
   Casterman, 1878 ou réimpression (imprimatur vu sur les extraits Saint-Rémi ; seule la traduction anglaise de 1888 est
