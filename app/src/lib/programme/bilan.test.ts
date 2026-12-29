@@ -29,10 +29,10 @@ describe('durées d’après les pages composées', () => {
 		expect(total).toBeGreaterThan(3 * minutesDUneRecitation({ ...l, sections: l.sections.filter((s) => !s.heure) }, corps) - 0.01);
 		expect(total).toBeLessThan(3 * minutesDUneRecitation(l, corps) + 0.01);
 	});
-	it('la journée de semaine dure entre une heure et deux heures et quart (petite couronne chaque jour, décision du 26 déc.)', () => {
+	it('la journée de semaine dure entre une heure et deux heures et demie (petite couronne chaque jour, décision du 26 déc. ; chapelet de saint Michel chaque jour, décision du 28 déc.)', () => {
 		const total = jr.lignes.reduce((a, l) => a + minutesDeLaLigne(l, corps), 0);
 		expect(total).toBeGreaterThan(60);
-		expect(total).toBeLessThan(135);
+		expect(total).toBeLessThan(150);
 	});
 });
 

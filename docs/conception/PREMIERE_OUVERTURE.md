@@ -69,7 +69,7 @@ Effets livrés (seulement ceux qui retirent, ou ne demandent aucun texte nouveau
   scapulaire, et aucune indulgence de confrérie n'est comptée.
 - **Saint Michel** : prière courante, source La Porte Latine (page lue le 27 déc. 2026, adresse dans la pièce) ; jamais dite
   ancienne ; aucune indulgence (`sans_compte`). L'invocation de l'Ench. n° 442 n'est pas ajoutée (décision 1 du § 8).
-- **Unicité** : la courte prière du soir est un autre texte que le chapelet de saint Michel du mardi (`jardin:chapelet-de-saint-michel-archange`),
+- **Unicité** : la courte prière du soir est un autre texte que le chapelet de saint Michel (`jardin:chapelet-de-saint-michel-archange` ; le mardi jusqu'au 28 déc. 2026, chaque matin depuis, sur sa ligne `prog:couronne-angelique`),
   qui reste pour tous ; la garde ne se déclenche aucun jour et rien n'est à déclarer dans `repetitions`. Vérifié sur l'année
   2026-2027 avec trois profils de réponses et trois jeux de dates du profil (`unicite.test.ts`).
 - **Conditions sur `insertion.quand`**, jamais sur l'entrée : l'entrée s'éteint dans « Régler le programme ». Chapelet éteint :
