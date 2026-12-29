@@ -4,6 +4,8 @@ import { describe, expect, it } from 'vitest';
 import { abstinenceDeLAnnee, aDeLOr, type Jour } from './calendrier.ts';
 import { quantieme } from './dates-profil.ts';
 import { annonceDuJour, type Fiche, type Indulgences } from './indulgences.ts';
+import { nomLatin } from './invocations.ts';
+import { invocationLatine } from './invocations-latines.ts';
 import { avecRubriques, eloges, rendreEloge, type Eloge } from './martyrologe.ts';
 import { pages } from './sources.ts';
 
@@ -71,6 +73,20 @@ describe('martyrologe : les marques de la source ne se montrent pas', () => {
 		const janvier = du('2027-01-01');
 		expect(janvier.some((m) => m.cle === 'Octava-Nativitatis')).toBe(false);
 		expect(janvier[0].texte_la).toBe('Circumcísio Dómini nostri Jesu Christi, et Octáva Nativitátis ejúsdem.');
+	});
+	it('un éloge de 1954 sans français garde sa place, en latin seul, avec un nom à montrer', () => {
+		for (const [date, cle, nom] of [
+			['2027-07-06', 'Petri-Pauli', 'Petr'],
+			['2027-07-29', 'Felicis-Secundi', 'Fel']
+		]) {
+			const m = du(date).find((x) => x.cle === cle)!;
+			expect(m.texte, date).toBe('');
+			expect(invocationLatine(m.texte_la)?.texte ?? nomLatin(m.texte_la), date).toContain(nom);
+		}
+	});
+	it('chaque jour des années livrées a au moins un éloge, en français ou en latin', () => {
+		for (const f of readdirSync(new URL('../../../data/calendar/', import.meta.url)))
+			for (const j of lire<JourLivre[]>(`calendar/${f}`)) expect(eloges(j.martyrologe ?? []).length, j.date).toBeGreaterThan(0);
 	});
 	it('aucune marque brute, un jour quelconque des années livrées', () => {
 		for (const f of readdirSync(new URL('../../../data/calendar/', import.meta.url)))

@@ -49,7 +49,7 @@ def build_year(y: int, region: str = "france") -> list[dict]:
             "notice_martyrologe": enrich.notice_for(md, o.office, o.rank, o.isfeast),
             "jeune_abstinence": {"code": f[0], "libelle": f[1]} if f else None,
             "devotions": dev.get(d.isoformat(), []),
-            "martyrologe": enrich.martyrology_entries(liturgy.kal_key(d)),
+            "martyrologe": enrich.martyrology_entries(d.year, liturgy.kal_key(d)),
         })
         d += TD(1)
     return out
