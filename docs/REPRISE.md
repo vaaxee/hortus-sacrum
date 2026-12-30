@@ -544,6 +544,14 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 - Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
 
+## Mois de saint Joseph relu en entier (30 déc., branche `claude/mois-joseph-relecture`)
+
+- Les 350 pages du mois lues deux fois sur l'image (Lefebvre, 1890) ; jours 9, 18 et 24 recoupés à leur titre ; rangs et clés inchangés.
+  Le recueil se monte par `engine/recueils/relecture/joseph/monter.py` depuis `texte/Jnn.txt` : corriger là, puis relancer. Audit :
+  `docs/audits/RELECTURE_MOIS_JOSEPH_2026-12-30.md`.
+- Suite convenue : année liturgique de Chaignon (Carême d'abord), mois de Marie, Sacré-Cœur, Palatin en entier, échantillon de 10 % pour Berlioux et
+  le Précieux Sang.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.

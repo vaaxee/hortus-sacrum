@@ -1,6 +1,17 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { choisir, clesDuJour, entreesDuJour, estOrdinaire, propresDuJour, rangParcours, recueilDuMois, refsDuJour, type Recueil } from './meditations.ts';
+import {
+	choisir,
+	choisirAvecMois,
+	clesDuJour,
+	entreesDuJour,
+	estOrdinaire,
+	propresDuJour,
+	rangParcours,
+	recueilDuMois,
+	refsDuJour,
+	type Recueil
+} from './meditations.ts';
 
 const r: Recueil = {
 	id: 'x',
@@ -73,6 +84,38 @@ describe('Palatin 1877, exercices pour le mois des morts (relus sur l’image)',
 			expect(e.corps, e.cle ?? '').toMatch(/### Exemple/);
 			expect(e.corps, e.cle ?? '').not.toMatch(/⟦|MOIS DES MORTS/);
 		});
+	});
+});
+
+describe('Lefebvre 1890, mois de saint Joseph (relu en entier sur l’image)', () => {
+	const joseph = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-joseph.json', import.meta.url), 'utf-8')) as Recueil;
+	it('chaque jour de mars a exactement son entrée, dans l’ordre du livre', () => {
+		expect(joseph.entrees.length).toBe(31);
+		joseph.entrees.forEach((e, k) => {
+			const date = `2027-03-${String(k + 1).padStart(2, '0')}`;
+			expect(recueilDuMois(date)).toBe('mois-joseph');
+			expect(choisirAvecMois(date, null, [], null, null, joseph), date).toEqual([{ recueil: joseph, entree: e }]);
+			expect(e.cle).toBe(`J:${k + 1}`);
+			if (k) expect(e.page, e.cle ?? '').toBeGreaterThan(joseph.entrees[k - 1].page);
+		});
+	});
+	it('les jours 9, 18 et 24 commencent à leur titre ; ni repère de page, ni titre courant, ni reste de lecture machine', () => {
+		const corps = (n: number) => joseph.entrees[n - 1].corps;
+		expect(corps(9)).toMatch(/^\[r\]— Troisième vertu —\[\/r\]\n\n\*Vir obediens loquetur victoriam\.\*/);
+		expect(corps(8)).not.toContain('Vir obediens loquetur');
+		expect(corps(18)).toMatch(/^\*Qui se humiliat, exaltabitur\.\*/);
+		expect(corps(17)).not.toContain('exaltabitur');
+		expect(corps(24)).toMatch(/^\*Adjutor meus et liberator meus es tu !\*/);
+		expect(corps(23)).not.toContain('Adjutor meus et liberator');
+		const vus = new Set<string>();
+		for (const e of joseph.entrees) {
+			expect(e.corps, e.cle ?? '').not.toMatch(/\[\[|\bJOUR\.|[|^~_■]|'|\p{Ll}-\n/u);
+			// aucun alinéa répété d'un jour à l'autre (les jours 28 et 29 ont la même épigraphe dans le livre)
+			for (const a of e.corps.split('\n\n').filter((x) => x.length > 200)) {
+				expect(vus.has(a), `${e.cle} ${a.slice(0, 60)}`).toBe(false);
+				vus.add(a);
+			}
+		}
 	});
 });
 
@@ -182,14 +225,18 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 	it('le parcours S: suit la table des matières des deux tomes, sans trou (106 méditations)', () => {
 		// Pages relevées sur l'image des tables : t. I, p. 481-492 ; t. II, p. 553-560.
 		const table: [number, string][] = [
-			[1, '1 8 15 21 25 31 39 45 51 58 65 71 78 84 92 99 107 114 121 129 135 142 148 154 161 168 174 180 186 192 199 207 212 218 225 231 239 246 253 259 267 274 280 287 296 306 312 320 328 333 340 346 353 361 365'],
+			[
+				1,
+				'1 8 15 21 25 31 39 45 51 58 65 71 78 84 92 99 107 114 121 129 135 142 148 154 161 168 174 180 186 192 199 207 212 218 225 231 239 246 253 259 267 274 280 287 296 306 312 320 328 333 340 346 353 361 365'
+			],
 			[1, '377 384 392 398 404 409 416 423 429 435 442 448 453'],
-			[2, '1 7 13 20 27 33 38 43 49 55 60 67 72 76 83 89 96 103 110 117 123 130 138 146 153 158 166 174 180 188 194 200 209 213 219 227 236 244']
+			[
+				2,
+				'1 7 13 20 27 33 38 43 49 55 60 67 72 76 83 89 96 103 110 117 123 130 138 146 153 158 166 174 180 188 194 200 209 213 219 227 236 244'
+			]
 		];
 		const attendu = table.flatMap(([tome, pages]) => pages.split(' ').map((page) => `${tome} ${page}`));
-		const suite = ch.entrees
-			.filter((e) => e.cle!.startsWith('S:'))
-			.sort((a, b) => Number(a.cle!.slice(2)) - Number(b.cle!.slice(2)));
+		const suite = ch.entrees.filter((e) => e.cle!.startsWith('S:')).sort((a, b) => Number(a.cle!.slice(2)) - Number(b.cle!.slice(2)));
 		expect(suite.map((e) => e.cle)).toEqual(attendu.map((_, i) => `S:${i + 1}`));
 		expect(suite.map((e) => `${e.tome} ${e.page}`)).toEqual(attendu);
 		for (const e of suite) expect(e.corps.length, e.cle!).toBeGreaterThan(2000);

@@ -1,7 +1,7 @@
 """Recueils des mois de dévotion, découpés par jour du mois.
 
 Sources (archive.org) :
-- mars : Lefebvre, S. J., Mois de saint Joseph (1890) — moisdesaintjosep00lefe
+- mars : Lefebvre, S. J., Mois de saint Joseph (1890) — moisdesaintjosep00lefe ; relu, monté par relecture/joseph/monter.py
 - mai : Lefebvre, S. J., Mois de Marie, contemplations sur trente mystères (1888) — moisdemarieconte00lefe
 - juin : Lefebvre, S. J., Mois du Sacré-Cœur (1869) — moisdusacrecoeur00lefe
 - juillet : Boylesve, S. J., Le mois du Précieux Sang (1882) — cihm_46390
@@ -125,7 +125,11 @@ def _titre_jour(n: int) -> str:
 
 def main() -> None:
     dest = RACINE / "data" / "recueils"
+    # Relus en entier sur l'image depuis : ce découpage automatique ne doit plus les réécrire.
+    relus = {"mois-joseph"}
     for rid, (ident, mois, titre, auteur, an) in RECUEILS.items():
+        if rid in relus:
+            continue
         ent = decouper(ident)
         doc = {"id": rid, "mois": mois, "titre": titre, "auteur": auteur, "editions": {"1": an},
                "provenance": f"archive.org, {ident} ; texte reconnu par OCR, coquilles possibles", "entrees": ent}
