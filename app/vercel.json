@@ -1,5 +1,6 @@
 {
 	"cleanUrls": false,
+	"git": { "deploymentEnabled": { "claude/*": false } },
 	"rewrites": [{ "source": "/((?!_app/|data/|illustrations/|oeuvres/|polices/).*)", "destination": "/index.html" }],
 	"headers": [
 		{ "source": "/service-worker.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] },
