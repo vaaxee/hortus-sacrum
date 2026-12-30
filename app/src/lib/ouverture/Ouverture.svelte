@@ -492,8 +492,8 @@
 								{#if lEssentiel}
 									<li>
 										<strong>Chaque jour</strong>
-										Aujourd’hui montre d’abord l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if} ; le reste s’ouvre sous la liste,
-										par «&nbsp;Tout afficher&nbsp;».
+										Aujourd’hui montre d’abord l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}. Le reste s’ouvre sous la
+										liste, par «&nbsp;Tout afficher&nbsp;».
 									</li>
 								{/if}
 							</ul>
