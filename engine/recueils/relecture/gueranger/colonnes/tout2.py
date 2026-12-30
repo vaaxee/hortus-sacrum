@@ -31,3 +31,5 @@ pickle.dump(ref.BLOCS,open('blocs_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
 pickle.dump(ref.pose.VUS,open('pose_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
 
 print('INS non posées',len(ref.pose.INSV),ref.pose.INSV[:5])
+
+pickle.dump(ref.pose.JM,open('jm_'+'_'.join(sys.argv[1:])+'.pkl','wb')); print('JM',collections.Counter(x[1] for x in ref.pose.JM))

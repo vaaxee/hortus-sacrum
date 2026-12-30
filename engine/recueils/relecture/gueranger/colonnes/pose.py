@@ -25,7 +25,52 @@ def inserer(n,i,b,c,M):
             dy=abs(((q[4][2] if q and q[4] else y0))-y0)
             if s>=2 and dy<130 and (best is None or (s,-dy)>best[:2]): best=(s,-dy,k)
         if not best: INSV.append(x); continue
-        k=best[2]; M[k:k]=[[w[0],None,False,'vu',tuple(w[4])] for w in ws]
+        k=best[2]; M[k:k]=[[w[0],None,False,'ins',tuple(w[4])] for w in ws]
+    return M
+import pickle
+CORR=collections.defaultdict(list); JM=[]
+def lire_M():
+    if not os.path.exists(D+'/cas_M.pkl') or os.environ.get('SANS_M'): return
+    S_,X_=pickle.load(open(D+'/cas_M.pkl','rb')); d={}
+    for l in open(D+'/dec_M.txt'):
+        l=l.rstrip('\n')
+        if not l.strip() or l[0] in '#=': continue
+        q,v=l.split(' ',1); av=ap=0
+        while True:
+            r=re.search(r' ([+-])(\d+)$',v)
+            if not r: break
+            if r[1]=='+': ap=int(r[2])
+            else: av=int(r[2])
+            v=v[:r.start()]
+        d[int(q)]=(v,av,ap)
+    for k,(x,p) in enumerate(S_): CORR[(x[0],x[2],x[3],x[4])].append((('S',k),x,p[0],0,0))
+    for q,(v,av,ap) in sorted(d.items()):
+        if v!='=': x=X_[q][0]; CORR[(x[0],x[2],x[3],x[4])].append((q,x,v,av,ap))
+lire_M()
+def corriger(n,i,b,c,M):
+    for q,x,v,av,ap in CORR.get((n,i,b,c),[]):
+        P=x[11]; bo=tuple(x[8]) if x[8] else None
+        K=[k for k,m in enumerate(M) if P[0] in m[0] and (tuple(m[4]) if m[4] else None)==bo]
+        if not K: JM.append((q,'absent',x[6],v)); continue
+        best=None
+        for a in K:
+            z=a; ok=True
+            for p in P[1:]:
+                y=z+1
+                while y<len(M) and p not in M[y][0] and M[y][3]=='ins': y+=1
+                if y<len(M) and p in M[y][0]: z=y
+                elif p in M[z][0]: pass
+                else: ok=False; break
+            if ok: best=(a,z); break
+        if not best: JM.append((q,'coupé',x[6],v)); continue
+        a,z=best; t0,t1=M[a][0],M[z][0]
+        if v.startswith('::'): w=v[2:]
+        else:
+            v2='' if v=='-' else v
+            pre=t0[:t0.find(P[0])]; f=t1.rfind(P[-1])+len(P[-1]); w=(pre+v2+t1[f:]).strip()
+        a2=max(0,a-av); z2=min(len(M)-1,z+ap)
+        JM.append((q,'fait',' '.join(m[0] for m in M[max(0,a2-3):a2])+' ['+' '.join(m[0] for m in M[a2:z2+1])+'] '+' '.join(m[0] for m in M[z2+1:z2+4]),w))
+        M[a2:z2+1]=[[w,M[a][1],M[a2][2],'vu',M[a][4]]] if w else []
     return M
 def rat(a,b): return difflib.SequenceMatcher(None,a,b,autojunk=False).ratio()
 def j_(T): return ''.join(kk(w) for w in T)
