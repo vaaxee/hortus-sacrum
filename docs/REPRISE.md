@@ -555,7 +555,8 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   anciennes ; correspondance dans l'audit. Les rangs ne bougent pas. Hors du parcours : `L:137` (avant-propos), `L:139` (prières pour la fin
   de l'oraison), `L:140` (retraite du mois, réservée à l'audit d'usage).
 - **Second regard sur tout le parcours** (branche `claude/chaignon-second-regard`) : les 708 pages comparées en entier à l'image, 58 fautes corrigées (une
-  pour douze pages) ; coquilles évidentes de l'imprimé corrigées, forme imprimée dans `note_interne`. L'année liturgique, elle, n'a eu qu'un second regard par échantillon.
+  pour douze pages) ; coquilles évidentes de l'imprimé corrigées, forme imprimée dans `note_interne`. De même pour l'année liturgique (30 déc., branche
+  `claude/chaignon-annee-second-regard`) : 813 pages, 68 fautes de transcription et 36 coquilles du livre corrigées ; préambule ajouté (`L:141`).
 - Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
 
