@@ -63,6 +63,7 @@ let chargement: Promise<DonneesParvum | null> | undefined;
 export function chargerParvum(fetchFn: typeof fetch = fetch): Promise<DonneesParvum | null> {
 	chargement ??= fetchFn('/data/office/parvum.json')
 		.then((r) => (r.ok ? (r.json() as Promise<DonneesParvum>) : null))
-		.catch(() => null);
+		// pas de réseau : la prochaine demande réessaie
+		.catch(() => ((chargement = undefined), null));
 	return chargement;
 }

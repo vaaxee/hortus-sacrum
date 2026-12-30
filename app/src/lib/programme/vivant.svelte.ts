@@ -16,18 +16,24 @@ import { lireReponses, reponsesDu, type ProfilReponses } from '../reponses.ts';
 import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Vocabulaire } from './types.ts';
 
 /** Le jour liturgique d'une date qui change (rien tant qu'elle est nulle). */
-function jourVivant(date: () => string | null): { readonly v: Jour | undefined } {
+function jourVivant(date: () => string | null): { readonly v: Jour | undefined; readonly absent: boolean } {
 	let jour = $state.raw<Jour | undefined>();
+	let absent = $state<string | null>(null);
 	$effect(() => {
 		const d = date();
 		if (d)
 			jourDu(d).then((j) => {
-				if (date() === d) jour = j;
+				if (date() !== d) return;
+				jour = j;
+				absent = j ? null : d;
 			});
 	});
 	return {
 		get v() {
 			return jour?.date === date() ? jour : undefined;
+		},
+		get absent() {
+			return absent !== null && absent === date();
 		}
 	};
 }
@@ -102,6 +108,10 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 		/** Jour liturgique de la date affichée (undefined pendant le chargement, ou hors des années calculées). */
 		get jour() {
 			return jour.v;
+		},
+		/** Le calendrier a été cherché, et n'a pas ce jour : hors des années livrées, ou pas encore téléchargé. */
+		get sansJour() {
+			return jour.absent;
 		},
 		get programme() {
 			return programme;

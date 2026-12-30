@@ -11,7 +11,8 @@
 	import { chargerIllustrations, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
 	import Office from '#lib/Office.svelte';
-	import { breviaireDuJour, chargerCommuns, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
+	import { breviaireDuJour, chargerCommuns, horsDuBreviaire, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
 	import { enluminuresDuJour } from '#lib/office/enluminures.ts';
 	import { chargerParvum, parvumDuJour, type DonneesParvum } from '#lib/office/parvum.ts';
 	import { chargerPsautierFr, rendreAvecFillion, type PsautierFr } from '#lib/office/psautier-fr.ts';
@@ -59,18 +60,25 @@
 	let breviaire = $state<Cle>(BREVIAIRES.find((b) => b.cle === demande)?.cle ?? 'sacre-coeur');
 	$effect(() => garderChoix('breviaire', breviaire));
 	let parvum = $state<DonneesParvum | null | undefined>();
+	/** Augmenté pour redemander un fichier que l'on n'a pas pu lire. */
+	let essai = $state(0);
 	$effect(() => {
 		if (breviaire === 'parvum' && parvum === undefined) chargerParvum().then((d) => (parvum = d));
 	});
 	// Bréviaire romain (lot 9) : un fichier par jour, chargé à la demande ; la semaine qui vient est préchargée
 	let romain = $state<JourBreviaire | null | undefined>();
 	let sourceRomain = $state('');
+	/** Rien à montrer : le jour n'est pas calculé (vrai), ou son fichier n'est pas encore sur l'appareil (faux). */
+	let horsCalcul = $state(false);
 	$effect(() => {
 		if (breviaire !== 'romain') return;
 		const d = date;
+		void essai;
 		romain = undefined;
-		breviaireDuJour(d).then((j) => {
+		breviaireDuJour(d).then(async (j) => {
+			const hors = !j && (await horsDuBreviaire(d));
 			if (d !== date) return;
+			horsCalcul = hors;
 			romain = j;
 			if (j) prechargerSemaine(d);
 		});
@@ -189,6 +197,8 @@
 						>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda, 1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
 					<a href="/saint{q}">la page du saint</a>.
 				</p>
+			{:else if romain === null && !horsCalcul}
+				<PasEncoreLa quoi="Le Bréviaire romain de ce jour" reessayer={() => essai++} />
 			{:else if romain === null}
 				<p class="aide">
 					Le Bréviaire romain n’est calculé que pour l’année liturgique 2026-2027. <a href="/saint{q}"
@@ -205,7 +215,9 @@
 				Texte de <a href={parvum?.source.depot}>Divinum Officium</a>, rubriques de 1954 ({jourParvum.nomDuTemps.match(/\((.*)\)$/)?.[1] ??
 					'Commune/C12'})
 			</p>
-		{:else if parvum === null || parvum}
+		{:else if parvum === null}
+			<PasEncoreLa quoi="L’Officium parvum" reessayer={() => (parvum = undefined)} />
+		{:else if parvum}
 			<p class="aide">L’Officium parvum n’est pas calculé pour ce jour.</p>
 		{:else}
 			<p class="aide">Préparation de l’office…</p>

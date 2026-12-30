@@ -3,6 +3,7 @@
 	import { jourDu, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import SansCalendrier from '#lib/SansCalendrier.svelte';
 	import { invocation } from '#lib/invocations.ts';
 	import { elementDu } from '#lib/roues.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
@@ -69,7 +70,7 @@
 			<h1><span class="pastille" style="--p: {teinte(jour)}"></span>{jour.office}</h1>
 			<p class="rang">
 				{rangLisible(jour)}{#if jour.commemoraisons.length}
-					— comm. {jour.commemoraisons.join(' ; ')}{/if}
+					{' '}— comm. {jour.commemoraisons.join(' ; ')}{/if}
 			</p>
 			{#if jour.jeune_abstinence}<p class="rub">{jour.jeune_abstinence.libelle}</p>{/if}
 			{#each fetes as f, i (i)}<p class="rub">✦ {f.titre}</p>{/each}
@@ -86,15 +87,16 @@
 				<ul>
 					{#each el as l (l.id)}
 						<li>
-							<span class="case"></span>{l.titre}{#if sous(l)}
-								<em>— {sous(l)}</em>{/if}{#if (l.heures?.length ?? 0) > 1}
-								<span class="fois">({l.heures!.join(', ')})</span>{:else if l.fois}
-								<span class="fois">({l.fois} fois)</span>{/if}
+							<span class="case"></span><span class="ligne"
+								>{l.titre}{#if sous(l)}{' '}<em>— {sous(l)}</em>{/if}{#if (l.heures?.length ?? 0) > 1}{' '}<span class="fois"
+										>({l.heures!.join(', ')})</span
+									>{:else if l.fois}{' '}<span class="fois">({l.fois} fois)</span>{/if}</span
+							>
 						</li>
 					{/each}
 					{#if m === 'journee'}
 						{#if lectures.length}
-							<li><span class="case"></span>Lectures du jour : {lectures.map((l) => l.titre).join(' · ')}</li>
+							<li><span class="case"></span><span class="ligne">Lectures du jour : {lectures.map((l) => l.titre).join(' · ')}</span></li>
 						{/if}
 						{#if roue.length}
 							<li class="roue">
@@ -117,10 +119,14 @@
 				.join(' — ')}
 		</p>
 
-		<h2>Note</h2>
-		<div class="lignes"></div>
-		<div class="cul"><Ornement nom="fleuron" /></div>
+		<section class="note">
+			<h2>Note</h2>
+			<div class="lignes"></div>
+			<div class="cul"><Ornement nom="fleuron" /></div>
+		</section>
 	</article>
+{:else if vie.sansJour}
+	<SansCalendrier {date} />
 {/if}
 
 <style>
@@ -233,9 +239,44 @@
 		margin: 6pt auto 0;
 	}
 	@media print {
+		/* une feuille A5, moins ses marges (187 mm) et le bandeau d'ornement. La note prend la place qui reste, le fleuron au bas de
+		   cette place ; s'il n'en reste pas assez pour écrire, la note s'efface, au lieu d'ouvrir seule une seconde feuille */
 		.fiche {
 			max-width: none;
 			padding: 0;
+			display: flex;
+			flex-direction: column;
+			height: 181mm;
+			line-height: 1.3;
+		}
+		.fiche > * {
+			flex: none;
+		}
+		.fiche h2 {
+			margin-top: 6pt;
+		}
+		.fiche > .note {
+			position: relative;
+			flex: 1 1 0;
+			min-height: 0;
+			max-height: 45mm;
+			overflow: hidden;
+			container-type: size;
+		}
+		@container (max-height: 16mm) {
+			.note > * {
+				display: none;
+			}
+		}
+		.note .lignes {
+			height: 100%;
+		}
+		.note .cul {
+			position: absolute;
+			inset: auto 0 0;
+			background: #fff;
+			max-width: none;
+			padding-inline: calc(50% - 20mm);
 		}
 	}
 </style>

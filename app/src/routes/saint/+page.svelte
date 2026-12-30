@@ -9,6 +9,7 @@
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { rendre, rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 	import NoteDuReport from '#lib/NoteDuReport.svelte';
 	import { breviaireDuJour, leconsDeMatines, type LeconsDeMatines } from '#lib/office/breviaire.ts';
@@ -22,6 +23,7 @@
 	let jour: Jour | undefined = $state();
 	let breviaire = $state<Recueil | null>(null);
 	let charge = $state(false);
+	let essai = $state(0);
 	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
@@ -29,6 +31,7 @@
 	let latin = $state(false);
 	$effect(() => {
 		const d = date;
+		void essai;
 		charge = false;
 		Promise.all([jourDu(d), chargerRecueil('breviaire')]).then(([j, b]) => {
 			jour = j;
@@ -98,6 +101,8 @@
 				</aside>
 			</div>
 			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+		{:else if charge && !breviaire}
+			<PasEncoreLa quoi="Le livre des leçons" reessayer={() => essai++} />
 		{:else if charge}
 			<div class="centre sans-lecons">
 				<p>Les leçons de ce jour n’ont pas ici de traduction française.</p>

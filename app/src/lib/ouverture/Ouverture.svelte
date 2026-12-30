@@ -19,7 +19,8 @@
 	import { iphoneSansInstall } from '../iphone.ts';
 	import { vivant } from '../live.ts';
 	import MonCompte, { type Etape } from '../MonCompte.svelte';
-	import { lignesAuRang } from '../programme/compte.ts';
+	import { decompte, lignesAuRang } from '../programme/compte.ts';
+	import { etatDesLectures } from '../programme/lectures.ts';
 	import type { Journee, Programme, ReglageProgramme } from '../programme/types.ts';
 	import { lireReponses, noterParcours, type ProfilReponses } from '../reponses.ts';
 	import { seuilDu, seuilHabituel } from '../seuil.ts';
@@ -34,6 +35,7 @@
 		suiteDesReponses,
 		type Temps
 	} from '../vos-reponses.ts';
+	import ConsigneIphone from '../ConsigneIphone.svelte';
 	import ArcheAvancement from './ArcheAvancement.svelte';
 	import ChampDate from './ChampDate.svelte';
 	import { jamaisVu, TOTAL } from './etat.ts';
@@ -206,6 +208,8 @@
 	// ---- « Votre journée » : tirée de la journée calculée
 	// `seuil` : la liste et sa durée suivent le temps choisi à l'instant
 	const duJour = $derived((void seuil, jr ? lignesAuRang(jr, pratiques, seuilDu(date)) : []));
+	/** Le même compte que la liste du jour (« 0 / 12 ») : ses lignes, et « Lectures du jour » pour une. */
+	const compte = $derived(decompte(duJour, () => 0, jr && etatDesLectures(jr, {}, corps)));
 	const dureeDuJour = $derived(duJour.reduce((n, l) => n + minutesDeLaLigne(l, corps), 0));
 	const change = $derived.by(() => {
 		if (!jr || !sans) return [];
@@ -307,14 +311,15 @@
 						<p class="chapo">Quelques questions, et votre journée de prière sera faite pour vous.</p>
 						{#if iphone}
 							<p class="epreuve iphone">
-								Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil : Safari et l’app installée ne partagent pas vos réponses. Dans
-								Safari, touchez le bouton Partager, puis «&nbsp;Sur l’écran d’accueil&nbsp;», et ouvrez Hortus Sacrum depuis l’écran
-								d’accueil.
+								Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil : Safari et l’app installée ne partagent pas vos réponses.
+								<ConsigneIphone /> Ouvrez ensuite Hortus Sacrum depuis l’écran d’accueil.
 							</p>
 						{/if}
 						<p class="aide">Vos réponses restent sur cet appareil. Si vous créez un compte, elles y sont gardées aussi.</p>
-						<div class="actions colonne">
+						<div class="actions premier">
 							<button class="principal" onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
+						</div>
+						<div class="actions colonne">
 							<button onclick={() => aller('compte')}>J’ai déjà un compte</button>
 							<button class="brut lien" onclick={remettre}>Plus tard</button>
 						</div>
@@ -431,7 +436,8 @@
 						<h1 tabindex="-1">Votre journée</h1>
 						{#if jr}
 							<p class="chapo">
-								Aujourd’hui, {dateLongue}&nbsp;: {duJour.length} prières{#if dureeDuJour > 0}, environ {enMinutes(dureeDuJour)}{/if}.
+								Aujourd’hui, {dateLongue}&nbsp;: {compte.total} prières{#if compte.total > duJour.length}, lectures du jour comprises{/if}{#if dureeDuJour > 0},
+									environ {enMinutes(dureeDuJour)}{/if}.
 							</p>
 						{/if}
 						{#if rienDit}
@@ -735,6 +741,16 @@
 		gap: var(--hs-e2);
 		background: var(--hs-fond);
 		border-top: var(--hs-cheveu) solid var(--hs-filet);
+	}
+	/* la bienvenue : le geste principal est toujours à l'écran, même sous le conseil de l'iPhone ; les autres suivent */
+	.actions.premier {
+		margin-top: 0;
+		padding-block: var(--hs-e3);
+		border-top: 0;
+	}
+	.actions.premier + .actions {
+		margin-top: 0;
+		padding-top: 0;
 	}
 	/* la bienvenue et la fin : les gestes suivent le texte (sur un petit écran, on lit d'abord, on défile ensuite) */
 	.actions.colonne {

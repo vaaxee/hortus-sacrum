@@ -10,6 +10,8 @@
 	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
 	import { aReprendre, jamaisVu, TOTAL as TOTAL_DES_QUESTIONS } from '#lib/ouverture/etat.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
+	import { leverLAttente } from '#lib/attente.ts';
+	import SansCalendrier from '#lib/SansCalendrier.svelte';
 	import { deploie } from '#lib/deploiement.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Case from '#lib/design/Case.svelte';
@@ -85,6 +87,10 @@
 	const oeuvre = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'jour', jour) : null);
 	const oeuvreAccueil = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'accueil', jour) : null);
 	const jr = $derived(vie.jr);
+	// l'attente d'app.html reste jusqu'au premier écran : le parcours, l'accueil ou la liste
+	$effect(() => {
+		if (accueilPret && (parcours || jour || vie.sansJour)) leverLAttente();
+	});
 
 	const d = $derived(new Date(date + 'T12:00:00'));
 	const dateLongue = $derived(d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
@@ -786,6 +792,8 @@
 			<div class="cul"><Ornement nom="fleuron" /></div>
 		</div>
 	</main>
+{:else if vie.sansJour}
+	<SansCalendrier {date} />
 {/if}
 
 <style>

@@ -230,7 +230,7 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	// « Votre journée », d'après la journée calculée
 	await expect(titre(page, 'Votre journée')).toBeVisible();
 	const recap = parcours(page).locator('.recap');
-	await expect(ecran(page).getByText(/Aujourd’hui, jeudi 25 février\s: \d+ prières, environ/)).toBeVisible();
+	await expect(ecran(page).getByText(/Aujourd’hui, jeudi 25 février\s: \d+ prières(, lectures du jour comprises)?, environ/)).toBeVisible();
 	await expect(recap).toContainText('Vous portez le scapulaire brun : à la fin du chapelet, une fois, l’invocation à la Reine du Carmel.');
 	await expect(recap).toContainText('Vous portez le scapulaire de saint Michel : chaque soir, une courte prière à l’archange.');
 	// le temps choisi cache la ligne du cordon et celle qui la remplace : le récapitulatif n'annonce que ce qui se verra

@@ -32,7 +32,8 @@ export function chargerRecueil(id: string, fetchFn: typeof fetch = fetch): Promi
 			id,
 			fetchFn(`/data/recueils/${id}.json`)
 				.then((r) => (r.ok ? (r.json() as Promise<Recueil>) : null))
-				.catch(() => null)
+				// pas de réseau : la prochaine demande réessaie
+				.catch(() => (cache.delete(id), null))
 		);
 	}
 	return cache.get(id)!;
@@ -212,7 +213,7 @@ export async function lecturesDuJour(
 ): Promise<{ recueil: Omit<Recueil, 'entrees'>; entrees: EntreeRecueil[] }> {
 	indexG ??= fetchFn('/data/recueils/gueranger/index.json')
 		.then((r) => (r.ok ? r.json() : null))
-		.catch(() => null);
+		.catch(() => (indexG = null));
 	const ix = await indexG;
 	if (!ix) return { recueil: { id: 'gueranger', titre: '', auteur: '', editions: {}, provenance: '' }, entrees: [] };
 	const { index, ...recueil } = ix;
@@ -224,7 +225,7 @@ export async function lecturesDuJour(
 					fetchFn(`/data/recueils/gueranger/v${String(v).padStart(2, '0')}.json`)
 						.then((x) => (x.ok ? x.json() : { entrees: [] }))
 						.then((d) => d.entrees as EntreeRecueil[])
-						.catch(() => [])
+						.catch(() => (volumesG.delete(v), []))
 				);
 			}
 			return (await volumesG.get(v)!)[r];
