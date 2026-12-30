@@ -834,3 +834,24 @@
 8 19	clam sustentabat. CONSTANTIO	clam sustentabat.⏎⏎CONSTANTIO
 8 19	Alexandriæ: mortuus	Alexandriæ mortuus
 8 19	par l'évéque de cette	par l'évêque de cette
+8 19	des ennemis d'Atha nase	des ennemis d'Athanase
+8 19	relégué à Trêves dans	relégué à Trèves dans
+8 19	en secret sa nourriture. APRÈS	en secret sa nourriture.⏎⏎APRÈS
+8 4	reversus est. LEO autem Romæ	reversus est.⏎⏎LEO autem Romæ
+8 4	Pannonie.⏎⏎Sermo LXXIII. LÉON fut	Pannonie.⏎⏎LÉON fut
+8 37	in oratione perseveravit. INSIGNI	in oratione perseveravit.⏎⏎INSIGNI
+8 37	une oraison continuelle. SA libéralité	une oraison continuelle.⏎⏎SA libéralité
+4 42	ac vultus venus tas	ac vultus venustas
+4 42	incumberet, in gruentes	incumberet, ingruentes
+3 9	DEPUIS le jour où l'Eglise, mère féconde de tant d'hommes illustres, réunit les Gaulois à son immense troupeau, quel homme parmi eux a été comparable à Hilaire ? Quel docteur a vengé avec plus de courage le Fils engendré par le Père ?⏎⏎Célèbre, ô peuple fidèle, les titres de gloire qui le recommandent, la dignité de son élocution, les qualités nombreuses qui brillèrent en lui ; mais son suprême honneur, c'est la foi, par laquelle il proclame hautement le Fils de Dieu.⏎⏎La mitre qui brille sur son auguste front n'a pas été teinte de son sang ; mais sa vie a été en proie à mille épreuves ; ses fatigues incessantes ont compensé pour lui l'honneur du martyre.⏎⏎La foi de Nicée resplendit par les efforts d'un tel vengeur ; en vain la fureur des enfers s'efforce d'en renverser le Symbole ; Hilaire lance les éclairs de sa parole semblable à un glaive d'or ; il chasse les loups dévastateurs.⏎⏎Avec quel transport le fidèle troupeau reçoit, à son retour, le Pontife exilé ! Après ses longs combats, que de lauriers Hilaire moissonne ! O Martin ! c'est alors qu'il t'enseigne à marcher d'un pas ferme dans le sentier des vertus.⏎⏎Louange suprême au Père ; honneur égal au Fils que le Père engendre de son sein fécond : au Fils, égal au Principe, semblable en divinité ; louange pareille à l'Esprit divin ! Amen.⏎⏎HYMNE.⏎⏎	
+3 9	Amen. NON fraus	Amen.⏎⏎DEPUIS le jour où l'Eglise, mère féconde de tant d'hommes illustres, réunit les Gaulois à son immense troupeau, quel homme parmi eux a été comparable à Hilaire ? Quel docteur a vengé avec plus de courage le Fils engendré par le Père ?⏎⏎Célèbre, ô peuple fidèle, les titres de gloire qui le recommandent, la dignité de son élocution, les qualités nombreuses qui brillèrent en lui ; mais son suprême honneur, c'est la foi, par laquelle il proclame hautement le Fils de Dieu.⏎⏎La mitre qui brille sur son auguste front n'a pas été teinte de son sang ; mais sa vie a été en proie à mille épreuves ; ses fatigues incessantes ont compensé pour lui l'honneur du martyre.⏎⏎La foi de Nicée resplendit par les efforts d'un tel vengeur ; en vain la fureur des enfers s'efforce d'en renverser le Symbole ; Hilaire lance les éclairs de sa parole semblable à un glaive d'or ; il chasse les loups dévastateurs.⏎⏎Avec quel transport le fidèle troupeau reçoit, à son retour, le Pontife exilé ! Après ses longs combats, que de lauriers Hilaire moissonne ! O Martin ! c'est alors qu'il t'enseigne à marcher d'un pas ferme dans le sentier des vertus.⏎⏎Louange suprême au Père ; honneur égal au Fils que le Père engendre de son sein fécond : au Fils, égal au Principe, semblable en divinité ; louange pareille à l'Esprit divin ! Amen.⏎⏎HYMNE.⏎⏎NON fraus
+3 9	 Si non tincta	⏎⏎Si non tincta
+3 9	 Hoc Nicæna	⏎⏎Hoc Nicæna
+3 9	 Quo vultu	⏎⏎Quo vultu
+3 9	 Ergo, Præsul	⏎⏎Ergo, Præsul
+3 9	 Erroris latebras	⏎⏎Erroris latebras
+3 9	 Ipsos, dum	⏎⏎Ipsos, dum
+3 9	 Mundani metuant	⏎⏎Mundani metuant
+3 9	Virtutum rapias viam. Patri	Virtutum rapias viam.⏎⏎Patri
+3 9	liberius fidem. Patri	liberius fidem.⏎⏎Patri
+3 9	voix d'un père. Sublime	voix d'un père.⏎⏎Sublime
