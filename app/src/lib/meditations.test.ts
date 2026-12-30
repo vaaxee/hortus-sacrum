@@ -8,6 +8,7 @@ import {
 	estOrdinaire,
 	propresDuJour,
 	rangParcours,
+	ordreDeLecture,
 	recueilDuMois,
 	refsDuJour,
 	type Recueil
@@ -323,5 +324,84 @@ describe('Guéranger : la lecture de l’office d’abord, aucune cachée (2026-
 			}
 		}
 		expect(deux).toBeGreaterThan(0);
+	});
+});
+
+describe('Lefebvre 1869, mois du Sacré-Cœur (relu en entier sur l’image)', () => {
+	const juin = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-sacre-coeur.json', import.meta.url), 'utf-8')) as Recueil;
+	const ordre = ordreDeLecture(juin.entrees);
+	it('chaque jour de juin a exactement son entrée ; le 23, ajouté, est au dernier rang', () => {
+		expect(juin.entrees.length).toBe(30);
+		for (let n = 1; n <= 30; n++) {
+			const date = `2027-06-${String(n).padStart(2, '0')}`;
+			expect(recueilDuMois(date)).toBe('mois-sacre-coeur');
+			expect(juin.entrees.filter((e) => e.cle === `J:${n}`).length, date).toBe(1);
+			expect(choisirAvecMois(date, null, [], null, null, juin)[0].entree.cle).toBe(`J:${n}`);
+		}
+		// Les corrections de l'utilisateur tiennent au rang : aucun jour déjà livré ne change de place.
+		expect(juin.entrees.map((e) => e.cle)).toEqual(
+			[...Array.from({ length: 30 }, (_, k) => k + 1).filter((n) => n !== 23), 23].map((n) => `J:${n}`)
+		);
+	});
+	it('la lecture suit l’ordre du livre : 22, 23, 24', () => {
+		expect(ordre.map((i) => juin.entrees[i].cle)).toEqual(Array.from({ length: 30 }, (_, k) => `J:${k + 1}`));
+		const pages = ordre.map((i) => juin.entrees[i].page);
+		expect(pages).toEqual([...new Set(pages)].sort((a, b) => a - b));
+	});
+	it('un recueil sans jours du mois garde l’ordre du fichier', () => {
+		expect(ordreDeLecture([{ cle: 'T:Adv1-0' }, { cle: null }, { cle: 'J:1' }])).toEqual([0, 1, 2]);
+	});
+	it('chaque jour commence à son titre : l’épigraphe latine du livre suit les rubriques de tête', () => {
+		// Premiers mots de l'épigraphe de chaque jour, lus sur l'image.
+		const debuts = [
+			'Dabo eis Cor, ut',
+			'Dabo eis Cor... et',
+			'Proposito sibi gaudio sustinuit',
+			'Proposito sibi gaudio sustinuit',
+			'Plectentes coronam de spinis',
+			'Unus militum latus ejus',
+			'Hic est qui venit',
+			'Ignem veni mittere in',
+			'Zelus domus tuæ comedit',
+			'Erunt oculi mei et',
+			'Et lacrymatus est Jesus',
+			'Ex abundantia Cordis os',
+			'Ex abundantia Cordis os',
+			'Ex abundantia Cordis os',
+			'Ex abundantia Cordis os',
+			'Ex abundantia Cordis os',
+			'Ex abundantia Cordis os',
+			'Ex abundantia Cordis os',
+			'Dedi Cor meum in',
+			'Discite a me quia',
+			'Pertransiit bene faciendo',
+			'Dilexit me, et tradidit',
+			'Dedit semetipsum pro nobis',
+			'Dolor meus super dolorem',
+			'Tristitia mihi magna est',
+			'Saturabitur opprobriis',
+			'Majorem hac dilectionem nemo',
+			'Abyssus abyssum invocat',
+			'Præbe, fili mi, Cor',
+			'Invenisti Cor ejus fidele'
+		];
+		ordre.forEach((i, k) => {
+			const e = juin.entrees[i];
+			const epigraphe = e.corps.split('\n\n').find((x) => !x.startsWith('[r]'))!;
+			expect(epigraphe, e.cle ?? '').toMatch(/^\*.+\*$/);
+			expect(epigraphe.startsWith(`*${debuts[k]}`), `${e.cle} ${epigraphe}`).toBe(true);
+			const suite = juin.entrees[ordre[k + 1]]?.titre.split(' — ')[1];
+			if (suite) expect(e.corps.slice(-600).toUpperCase(), e.cle ?? '').not.toContain(suite.toUpperCase());
+		});
+	});
+	it('ni repère de page, ni titre courant, ni reste de lecture machine, ni alinéa répété', () => {
+		const vus = new Set<string>();
+		for (const e of juin.entrees) {
+			expect(e.corps, e.cle ?? '').not.toMatch(/\[\[|\bJOUR\.|[|^~_■]|'|\p{Ll}-\n|\n> /u);
+			for (const a of e.corps.split('\n\n').filter((x) => x.length > 200)) {
+				expect(vus.has(a), `${e.cle} ${a.slice(0, 60)}`).toBe(false);
+				vus.add(a);
+			}
+		}
 	});
 });
