@@ -1381,17 +1381,17 @@
    "partie": "Consécration à Jésus par Marie",
    "categorie": "Mardi",
    "usage": "mar., jour des saints Anges ; neuvaine avant le 24 mars. Le 24 mars, jour de sa fête, l’oraison entière du Missel.",
-   "indulgence": "3 ans. — Plénière, aux conditions ordinaires, si elle est dite chaque jour pendant un mois. S. Pénit., 25 avr. 1949. — Neuvaine de prières quelconques à saint Gabriel : 5 ans chaque jour, plénière à la fin. — Ench. 1952, nos 448-449.",
+   "indulgence": "Neuvaine de prières quelconques à saint Gabriel : 5 ans chaque jour, plénière à la fin. — Ench. 1952, no 448.",
    "latin": "",
    "source": {
     "ouvrage": "Missel romain, 24 mars",
-    "edition": "Le Jardin de l’âme (livret), français adapté pour l’app : « que, l’honorant sur la terre » au lieu de « qu’honorant sa fête sur la terre »",
+    "edition": "Le Jardin de l’âme (livret), adapté pour l’app hors de la fête : « commemorationem » au lieu de « festum », selon la rubrique du Missel ; « que, l’honorant sur la terre » au lieu de « qu’honorant sa fête sur la terre »",
     "page": "19",
     "url": ""
    },
-   "corps": "[r]Patron des Frères de Saint-Gabriel, héritiers de saint Louis-Marie. Oraison de la messe du 24 mars ; au lieu de « festum », le Missel donne aussi « commemorationem », mais l’indulgence est attachée à la formule qui suit.[/r]\n\n*Deus, qui inter ceteros Angelos, ad annuntiandum incarnationis tuæ mysterium, Gabrielem Archangelum elegisti : concede propitius ; ut, qui festum ejus celebramus in terris, ipsius patrocinium sentiamus in cælis : Qui vivis et regnas.*\n\n[Ô Dieu, qui, entre tous les Anges, avez choisi l’archange Gabriel pour annoncer le mystère de votre Incarnation : accordez-nous dans votre bonté que, l’honorant sur la terre, nous ressentions sa protection dans le ciel. Vous qui vivez et régnez.]",
-   "revision": 1,
-   "note_interne": "Adapté à la demande de l’utilisateur (29 déc. 2026) : dite hors du 24 mars, l’oraison ne nomme plus la fête en français. Forme imprimée au livret (p. 19) : « accordez-nous dans votre bonté qu’honorant sa fête sur la terre, nous ressentions sa protection dans le ciel ». Latin inchangé, celui de la concession (Ench. 1952, n° 449, p. 327, « qui festum eius celebramus », vu sur l’image). Le Missel (1920, 24 mars, p. 567, recomposition en ligne, vue 670) imprime « qui festum (commemorationem) ejus celebramus »."
+   "corps": "[r]Patron des Frères de Saint-Gabriel, héritiers de saint Louis-Marie. Oraison de la messe du 24 mars ; hors de ce jour, « commemorationem » au lieu de « festum », selon la rubrique du Missel.[/r]\n\n*Deus, qui inter ceteros Angelos, ad annuntiandum incarnationis tuæ mysterium, Gabrielem Archangelum elegisti : concede propitius ; ut, qui commemorationem ejus celebramus in terris, ipsius patrocinium sentiamus in cælis : Qui vivis et regnas.*\n\n[Ô Dieu, qui, entre tous les Anges, avez choisi l’archange Gabriel pour annoncer le mystère de votre Incarnation : accordez-nous dans votre bonté que, l’honorant sur la terre, nous ressentions sa protection dans le ciel. Vous qui vivez et régnez.]",
+   "revision": 2,
+   "note_interne": "Adapté à la demande de l’utilisateur (29 déc. 2026) : dite hors du 24 mars, l’oraison ne nomme plus la fête en français. Forme imprimée au livret (p. 19) : « accordez-nous dans votre bonté qu’honorant sa fête sur la terre, nous ressentions sa protection dans le ciel ». Latin : « commemorationem » au lieu de « festum », décision de l’utilisateur du 30 déc. 2026 (révision 2) ; aucun autre mot ne change. Forme imprimée au livret et concession (Ench. 1952, n° 449, p. 327, « ex Missali Rom. ») : « qui festum eius celebramus ». Rubrique : Missale Romanum, Ratisbonne, Pustet, 22e éd., 1939, en tête du Proprium de Sanctis, p. [461] (vu sur l’image) : « In singulis tamen Orationibus omittuntur verba hodierna die, annua et similia, ubicumque habentur, et immutantur voces natalis, natalitium, festivitas in commemoratio, memoria » (messes votives) ; même texte dans l’éd. de 1920 (recomposition en ligne, vue 582). La rubrique ne nomme pas « festum », mais l’éd. de 1920 (24 mars, p. 567, vue 670) imprime la variante dans l’oraison même : « qui festum (commemorationem) ejus celebramus » ; l’éd. Pustet, p. 543, n’a que « festum »."
   },
   {
    "id": "hortus:cordon-sept-gloria",

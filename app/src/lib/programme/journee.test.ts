@@ -362,7 +362,7 @@ describe('journee()', () => {
 			expect(ligne(mardi, 'prog:devotion-mardi')!.sections[0].texte).toBe('hortus:saint-gabriel-hors-de-sa-fete');
 			for (const jr of annee) expect(textesDe(jr, 'prog:devotion-mardi'), jr.date).not.toContain(ANGELIQUE);
 		});
-		it('saint Gabriel : la fête n’est nommée en français que le 24 mars (décision du 29 déc. 2026)', () => {
+		it('saint Gabriel : la fête n’est nommée que le 24 mars, en français et en latin (décisions des 29 et 30 déc. 2026)', () => {
 			const HORS = 'hortus:saint-gabriel-hors-de-sa-fete';
 			const FETE = 'jardin:a-saint-gabriel-archange';
 			for (const jr of annee) {
@@ -373,7 +373,10 @@ describe('journee()', () => {
 				'accordez-nous dans votre bonté que, l’honorant sur la terre, nous ressentions sa protection dans le ciel'
 			);
 			expect(corps(HORS)).not.toContain('fête');
-			expect(corps(HORS)).toContain('qui festum ejus celebramus in terris');
+			const latin = (id: string) => corps(id)!.match(/\*Deus, qui inter[^*]*\*/)![0];
+			expect(latin(FETE)).toContain('qui festum ejus celebramus in terris');
+			// un seul mot change, selon la rubrique du Missel
+			expect(latin(HORS)).toBe(latin(FETE).replace('festum', 'commemorationem'));
 			expect(corps(FETE)).toContain('qu’honorant sa fête sur la terre');
 			// un 24 mars qui tombe un mardi : l’oraison de la fête, une seule fois
 			const mardi24 = journee(PROGRAMME, { jour: { ...jourDe('2027-03-24'), date: '2026-03-24' }, corps });
