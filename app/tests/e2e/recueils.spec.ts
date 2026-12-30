@@ -57,3 +57,30 @@ test('le 23 juin, ajouté à la fin du fichier, se lit entre le 22 et le 24', as
 	await page.getByRole('link', { name: 'précédente' }).click();
 	await expect(titre).toHaveText(/^Vingt-troisième jour/);
 });
+
+test('« Le 30 avril » ouvre le mois de Marie : en tête ce jour-là, et avant le premier jour dans la table', async ({ page }) => {
+	const titre = page.getByRole('heading', { level: 1 });
+	await page.goto('/meditation?date=2027-04-30');
+	await expect(titre).toHaveText('Le 30 avril — Ouverture du mois de Marie');
+	await expect(page.getByText('Enfants de Marie, nous aimons à appliquer ces paroles')).toBeVisible();
+	// les autres méditations du jour restent au choix
+	await expect(page.getByRole('group', { name: 'Méditations de ce jour' }).getByRole('button').nth(1)).toBeVisible();
+	await page.getByRole('link', { name: 'lendemain' }).click();
+	await expect(titre).toHaveText(/^Premier jour/);
+
+	await page.goto('/mois?date=2027-04-30');
+	await expect(page.getByRole('link', { name: 'Le 30 avril — Ouverture du mois de Marie' })).toBeVisible();
+
+	await page.goto('/recueils?r=mois-marie');
+	const lignes = page.locator('.table li a');
+	await expect(lignes).toHaveCount(32);
+	await expect(lignes.nth(0)).toHaveText(/^Le 30 avril/);
+	await expect(lignes.nth(1)).toHaveText(/^Premier jour/);
+	await lignes.nth(0).click();
+	await expect(titre).toHaveText(/^Le 30 avril/);
+	await expect(page.getByRole('link', { name: 'précédente' })).toHaveCount(0);
+	await page.getByRole('link', { name: 'suivante' }).click();
+	await expect(titre).toHaveText(/^Premier jour/);
+	await page.getByRole('link', { name: 'précédente' }).click();
+	await expect(titre).toHaveText(/^Le 30 avril/);
+});
