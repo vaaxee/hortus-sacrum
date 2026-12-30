@@ -212,6 +212,14 @@ la direction française l'écrivait déjà : **le papier prend toujours le jour*
 s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
 l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
 
+## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
+
+Décision de l'utilisateur : dite le mardi, l'oraison ne nomme plus la fête ; en français, « que, l'honorant sur la terre, nous ressentions
+sa protection dans le ciel ». Texte à part (`hortus:saint-gabriel-hors-de-sa-fete`), dit le mardi et à la neuvaine ; le 24 mars garde
+l'oraison du livret, mot pour mot (`jardin:a-saint-gabriel-archange`). Le latin reste celui de la concession (Ench. 1952, n° 449, 3 ans) :
+le Missel (1920, p. 567) imprime « festum (commemorationem) », la rubrique du texte le dit. À décider : prendre « commemorationem » hors de la
+fête, au risque de perdre l'indulgence, attachée à la formule.
+
 ## Martyrologe latin de 1954 (29 déc., branche `claude/martyrologe-latin-1954`)
 
 `martyrology()` (`engine/hebdo/do.py`) suit les conditions « (rubrica …) » de Divinum Officium : 169 éloges latins rendus à l'état de

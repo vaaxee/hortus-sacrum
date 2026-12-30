@@ -350,6 +350,14 @@
       "forme": ["oraison"],
       "releve": "2026-11-22"
     },
+    "hortus:saint-gabriel-hors-de-sa-fete": {
+      "fin": ["demande"],
+      "objet": ["anges"],
+      "grace": ["protection-et-sante"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-30"
+    },
     "jardin:acte-d-intention-de-communion-spirituelle-perpetuelle": {
       "fin": ["adoration", "demande"],
       "objet": ["jesus-christ", "eucharistie"],
