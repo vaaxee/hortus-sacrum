@@ -25,3 +25,5 @@ print('DES',len(geom.DES)); pickle.dump(geom.DES,open('des_'+'_'.join(sys.argv[1
 pickle.dump(ref.HORS,open('hors_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
 
 print('DOUBLE',len(ref.DOUBLE)); [print('  ',*x) for x in ref.DOUBLE]
+
+pickle.dump(ref.BLOCS,open('blocs_'+'_'.join(sys.argv[1:])+'.pkl','wb'))

@@ -21,7 +21,7 @@ def lex(w,la):
     for x in ws:
         x=norm(''.join(MOT.findall(x)))
         if la:
-            if L.get(x,0)<1 and x not in VUS: return False
+            if L.get(x,0)<1 and (x not in VUS or F.get(x,0)>0): return False
         elif F.get(x,0)<2 and x not in VUS and x not in ECR and not (x in ('l','d','s','n','c','j','m','t','qu','y','a')): return False
     return True
 def rat(a,b): return difflib.SequenceMatcher(None,a,b,autojunk=False).ratio()
