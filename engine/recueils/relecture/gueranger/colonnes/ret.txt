@@ -1023,3 +1023,296 @@
 15 1	pâturage. Il m'a élevé	pâturage.⏎⏎Il m'a élevé
 15 1	mon calice enivrant Votre	mon calice enivrant !⏎⏎Votre
 15 1	in Epist. ad Heb.⏎⏎Ant. Il m'a placé dans un⏎⏎Ant. In loco pascuœ pâturage. ibi me collocavit.	Ant. Il m'a placé dans un pâturage.⏎⏎Ant. In loco pascuæ ibi me collocavit.
+15 0	siècles des siècles. Amen. V/. Donnez-leur, Seigneur, le repos éternel ; R/.⏎⏎Que luise	siècles des siècles.⏎⏎R/. Amen.⏎⏎V/. Donnez-leur, Seigneur, le repos éternel ;⏎⏎R/. Que luise
+15 0	R/. Amen. Requiem æternam dona eis	R/. Amen.⏎⏎V/. Requiem æternam dona eis
+15 0	V/. Qu'iis reposent en paix* Amen.⏎⏎/^affrons à Notre-Dame	V/. Qu'ils reposent en paix.⏎⏎R/. Amen.⏎⏎OFFRONS à Notre-Dame
+15 0	date du xiv siècle	date du xive siècle
+15 0	sa tendrepiété pour Marie.⏎⏎PROSK.	sa tendre piété pour Marie.⏎⏎PROSE.
+15 1	ita judices Numquid	ita judices Numquid
+15 1	humana. sunt tempora	humana sunt tempora
+15 1	aura obscurci la foi. endormi L'espérance	aura obscurci la foi, endormi l'espérance
+15 1	jusqu'au dernier denier 1» ces	jusqu'au dernier denier » ces
+15 1	dès longtemps peutêtre, et depuis non moins longtemps, hélas !⏎⏎totalement oubliés. O Dieu, voye\ ma peine et mon humiliation.⏎⏎Ant.⏎⏎D ELICTA JUignorantias meas ne mei mine.⏎⏎Doignorances, Seigneur, ne⏎⏎jeunesse, ignorances, vous en souvenez plus.	dès longtemps peut-être, et depuis non moins longtemps, hélas ! totalement oubliés. O Dieu, voyez ma peine et mon humiliation.⏎⏎Ant. DELICTA juventutis meæ, et ignorantias meas ne memineris Domine.⏎⏎Ant. LES fautes de ma jeunesse, mes ignorances, Seigneur, ne vous en souvenez plus.
+15 1	quia \r es Deus	quia tu es Deus
+15 1	Delicta uven tut mea? : * juventutis meæ, et	Delicta juventutis meæ : * et
+15 1	tuam mémento mei tu : * propter	tuam memento mei tu : * propter
+15 1	haereditabit terram	hæreditabit terram
+15 1	Firmamentum est Do- ! minus timentibus eum : * j et	Firmamentum est Dominus timentibus eum : * et
+15 1	r e c t i adhseserunt mihi	recti adhæserunt mihi
+15 1	Libéra Deus Israël ; *	Libera Deus Israel ; *
+15 1	Et lux perpétua ' luceat eis.⏎⏎Ant. Delicta et ignorantias	Et lux perpetua * luceat eis.⏎⏎Ant. Delicta juventutis meæ, et ignorantias
+15 1	ers vous, Seigneur, j'ai élevé	VERS vous, Seigneur, j'ai élevé
+15 1	Les fautes de ma mes ignorances	Les fautes de ma jeunesse, mes ignorances
+15 1	sa loi a ceux qui	sa loi à ceux qui
+15 1	ïl guide les humbles	Il guide les humbles
+15 1	pour ceux qui le craitu gnent ; par son alliance, il se révèle à eux. Mes yeux	pour ceux qui le craignent ; par son alliance, il se révèle à eux.⏎⏎Mes yeux
+15 1	Les Matines des Morts.⏎⏎Le Psaume xxvie fut	Le Psaume xxvie fut
+15 1	Ant l-⏎⏎AI la ferme e-spé"⏎⏎jour les richesses du Seigneur, dans la terre des vi- . redo videre bona Domiin terra viventium.	Ant. CREDO videre bona Domini in terra viventium.⏎⏎Ant. J'AI la ferme espérance de voir un jour les richesses du Seigneur, dans la terre des vivants.
+15 1	sperabo. Unam petii	sperabo.⏎⏎Unam petii
+15 1	diebus vitæ mee:	diebus vitæ meæ :
+15 1	Domin o. Exaudi	Domino.⏎⏎Exaudi
+15 1	assumpsit me. Legem pone	assumpsit me.⏎⏎Legem pone
+15 1	viriliter age : et confortetur	viriliter age : * et confortetur
+15 1	eos Dominus minuscum cum	eos Dominus cum
+15 1	⏎⏎EE Seigneur est ma lumière	⏎⏎LE Seigneur est ma lumière
+15 1	m'intimider, En ce moment	m'intimider,⏎⏎En ce moment
+15 1	plein de confiance. Je n'ai demandé	plein de confiance.⏎⏎Je n'ai demandé
+15 1	II m'a établi sur	Il m'a établi sur
+15 1	m'abandonnez ; pas; ne me	m'abandonnez pas ; ne me
+15 1	a pris soin de moi. Enseignez	a pris soin de moi.⏎⏎Enseignez
+15 1	avec les princes, R/. Avec	avec les princes,⏎⏎R/. Avec
+15 1	funèbre chanté a Notre	funèbre chanté à Notre
+15 1	docteur de renom. Raymond	docteur de renom, Raymond
+15 1	«J'ai été accusé au juste jugement de Dieu, L'Office	« J'ai été accusé au juste jugement de Dieu. » L'Office
+15 1	condamné au juste jugement de LEÇON IV.	condamné au juste jugement de Dieu. »⏎⏎LEÇON IV.
+15 1	* Nec aspiciat. (Job. XIV.)⏎⏎HOMO	* Nec aspiciat.⏎⏎LEÇON V. (Job. xiv.)⏎⏎HOMO
+15 1	* Miserere. LEÇON VI QUIS	* Miserere.⏎⏎LEÇON VI. (Job. xiv.)⏎⏎QUIS
+15 1	parce peccatis meis. R/. NE	parce peccatis meis.⏎⏎R/. NE
+15 1	viam meam. * * Dum	viam meam. * Dum
+15 1	* Et les hommes. LEÇON V.⏎⏎L'HOMME	* Et les hommes.⏎⏎L'HOMME
+15 1	jugement avec vous Qui	jugement avec vous ! Qui
+15 1	* Ayez pitié.⏎⏎(Job. XIV.)⏎⏎QUI	* Ayez pitié.⏎⏎QUI
+15 1	pardonnez mes péchés. R/. SEIGNEUR	pardonnez mes péchés.⏎⏎R/. SEIGNEUR
+15 1	par le feu. V/.⏎⏎Seigneur mon Dieu, dirigez mes pas en votre présence, Quand	par le feu.⏎⏎V/. Seigneur mon Dieu, dirigez mes pas en votre présence. * Quand
+15 1	lumière sans fin, * Quand vous viendrez.⏎⏎I.⏎⏎D. Le Couteulx, Annal. Cartus. in Proœmio,⏎⏎nis xxi-xli ; où l'on verra pour la substance du fait,⏎⏎les arguments qui militent sinon ses détails.	lumière sans fin. * Quand vous viendrez.⏎⏎1. D. Le Couteulx, Annal. Cartus. in Proœmio, nis xxi-xli ; où l'on verra les arguments qui militent pour la substance du fait, sinon ses détails.
+15 1	luto faecis	luto fæcis
+15 1	non posiulasti	non postulasti
+15 1	comprehenderunt me iniquitates imeae	comprehenderunt me iniquitates meæ
+15 1	Multiplicatae sunt	Multiplicatæ sunt
+15 1	respice. Confundantur	respice.⏎⏎Confundantur
+15 1	revercantur simul, qui quacrunt	revereantur simul, qui quærunt
+15 1	Exsultent et laetentur	Exsultent et lætentur
+15 1	perpétua * luceat	perpetua * luceat
+15 1	mes pas. »	mes pas.
+15 1	vains et insensés 1	vains et insensés !
+15 1	votre volonté ;)je le	votre volonté ; je le
+15 1	Qu'il vous plaise, de me délivrer	Qu'il vous plaise, Seigneur, de me délivrer
+15 1	votre regard. ceux qui cherchent ;à rn'oi'.-i la vie soient	votre regard.⏎⏎Que ceux qui cherchent à m'ôter la vie soient
+15 1	disent en •.«"m'insultant	disent en m'insultant
+15 1	ceux qui VOUS cherchent	ceux qui vous cherchent
+15 1	au 'temps de la	au temps de la
+15 1	dédaigne d'eux	dédaigné d'eux
+15 1	Ant eigneur, guéris- I⏎⏎car j'ai péché contre vous. J am⏎⏎XL.⏎⏎quia mepeccavi tibi.⏎⏎PSAUME⏎⏎BEATUS	Ant. SANA Domine animam meam, quia peccavi tibi.⏎⏎Ant. SEIGNEUR, guérissez mon âme, car j'ai péché contre vous.⏎⏎PSAUME XL.⏎⏎BEATUS
+15 1	Domine miserere : * sana	Domine miserere mei : * sana
+15 1	Ainsi faites-vous toujours, Dieu! vous	Ainsi faites-vous toujours, ô Dieu ! vous
+15 1	ils disent : ()Quand	ils disent : Quand
+15 1	Béni, soit le Seigneur, Dieu d'Israël, dans	Béni soit le Seigneur, Dieu d'Israël, dans
+15 1	⏎⏎an A Domine animam Mes⏎⏎ayez pitié de moi,⏎⏎	⏎⏎
+15 1	⏎⏎I*⏎⏎Traité du Purgatoire, traduction des Chartreux de Bourgfontaine, ibgH.⏎⏎PSAUME XI. T.	⏎⏎1. Traité du Purgatoire, traduction des Chartreux de Bourgfontaine, 1598.⏎⏎PSAUME XLI.
+15 1	I. IIe⏎⏎Domine ANI; L-. tibiD ut eripias me : Domine ad adjuvandum me respice. neur,deme délivi ur, protégez, mi h XXXIX.⏎⏎EXSPEC1 ans <-x<pectavi Dominum	1. IIe Nocturne du Vendredi saint.⏎⏎Ant. COMPLACEAT tibi Domine, ut eripias me : Domine ad adjuvandum me respice.⏎⏎Ant. QU'IL vous plaise, Seigneur, de me délivrer ; Seigneur, protégez-moi de votre regard.⏎⏎PSAUME XXXIX.⏎⏎EXSPECTANS exspectavi Dominum
+15 1	In capit libri	In capite libri
+15 1	me respice.⏎⏎Seigneur,⏎⏎Seigneur, de votre regard. l'SAI ME ] 'ai attendu	me respice.⏎⏎J'AI attendu
+15 1	Seigneur, de me délivrer ; protégez-moi de votre	Seigneur, de me délivrer ; Seigneur, protégez-moi de votre
+15 1	de me délivrer; Seigneur, protégez-moi de⏎⏎votre regard.	de me délivrer ; Seigneur, protégez-moi de votre regard.
+15 1	proclamant bienheureux HEUREUX celui qui	proclamant bienheureux celui qui
+15 1	pourquoi me trou bles-tu	pourquoi me troubles-tu
+15 1	montagnes d'Hermon. L'abîme	montagnes d'Hermon.⏎⏎L'abîme
+15 1	la face de Dieu ? V/. NE livrez	la face de Dieu ?⏎⏎V/. NE livrez
+15 1	C'est toujours des⏎⏎'. M⏎⏎mêmes pauvres que⏎⏎précédemment à savoir	C'est toujours des mêmes pauvres que précédemment, à savoir
+15 1	instante du Verset ',⏎⏎	instante du Verset.⏎⏎
+15 1	LEÇON VII. [Job. XVII.)	LEÇON VII. (Job. xvii.)
+15 1	meæ dissipate sunt	meæ dissipatæ sunt
+15 1	spero lucem. Si Sf I, Psalm. LXXIII, 19. sustinuero	spero lucem. Si sustinuero
+15 1	les ténèbres LA LA LA A A. reviendra	les ténèbres reviendra
+15 1	délivrez-moi. * Car en er,⏎⏎LEÇON VIII. (Joa. XIX.)⏎⏎mea, PELLI	délivrez-moi. * Car en enfer.⏎⏎LEÇON VIII. (Job. xix.)⏎⏎PELLI
+15 1	circa dentes meos miseremini mei, Miseremini mei, saltem	circa dentes meos Miseremini mei, miseremini mei, saltem
+15 1	iniquitatem meam. Amplius lava	iniquitatem meam.⏎⏎V/. Amplius lava
+15 1	munda me. Ut tu. LEÇON QUARE	munda me. * Ut tu.⏎⏎LEÇON IX. (Job. x.)⏎⏎QUARE
+15 1	quasi non essem, sem, de	quasi non essem, de
+15 1	atque ventura ira. Quando.	atque ventura ira. * Quando.
+15 1	et miseriæ-, dies	et miseriæ, dies
+15 1	autour des dents. ayez pitié	autour des dents. Ayez pitié
+15 1	V/. Seigneur-, lavez	V/. Seigneur, lavez
+15 1	purifiez-moi mon offense. * Pour que. IX. (Job. X.)⏎⏎POURQUOI	purifiez-moi de mon offense. * Pour que.⏎⏎POURQUOI
+15 1	pour ne lus Lune que revenir	pour ne plus revenir
+15 1	malheur et de larmes grand jour plein d'amertume, Où	malheur et de larmes ! grand jour plein d'amertume, * Où
+15 1	LES LAUDES DES MORTS. ; es Laudes des morts débutent, comme celles de l'Office férial au cours de Tannée	LES LAUDES DES MORTS.⏎⏎LES Laudes des morts débutent, comme celles de l'Office férial au cours de l'année
+15 1	au lieu d'expiation. tressailliront Axt Uxs XSULTABUNT omino ossa humiliata.⏎⏎| d'allégresse.	au lieu d'expiation.⏎⏎Ant. EXSULTABUNT Domino ossa humiliata.⏎⏎Ant. MES os humiliés tressailliront d'allégresse.
+15 1	annuntiabit Laudem tuam	annuntiabit laudem tuam
+15 1	ouvrez mes levres	ouvrez mes lèvres
+15 1	An r. Exsultabunt Do- Ant. Mes os humiliés tresmino ossa humiliata.⏎⏎prolongée des fidèles⏎⏎unis à l’Église, leur Mère	Ant. Exsultabunt Domino ossa humiliata.⏎⏎Ant. Mes os humiliés tressailliront d'allégresse.⏎⏎L'effet de la prière prolongée des fidèles unis à l'Eglise, leur Mère
+15 1	horizons de la terre promise, En marche déjà pour quitter Babylone, les tribus cap- tives	horizons de la terre promise. En marche déjà pour quitter Babylone, les tribus captives
+15 1	comme il doit l'être. mine⏎⏎	comme il doit l'être.⏎⏎
+15 1	super nos : * impietatibus	super nos : * et impietatibus
+15 1	finium terrœ, et in mari	finium terræ, et in mari
+15 1	sonum fluctuum ejus. Turbabuntur	sonum fluctuum ejus.⏎⏎Turbabuntur
+15 1	terminos a a signis	terminos a signis
+15 1	coronæ anni ni benignitatis	coronæ anni benignitatis
+15 1	de vous le pardon. Heureux l'élu	de vous le pardon.⏎⏎Heureux l'élu
+15 1	maison L'abondance	maison l'abondance
+15 1	mugir ses flots. Jusqu'aux extrémités de la terre, les», nations	mugir ses flots.⏎⏎Jusqu'aux extrémités de la terre, les nations
+15 1	l'Orient à I Occident, répandez la félicité Vous visitez	l'Orient à l'Occident, répandez la félicité !⏎⏎Vous visitez
+15 1	ainsi préparez-vous -vous leur	ainsi préparez-vous leur
+15 1	déborder des champs, Et s'engraisser	déborder des champs,⏎⏎Et s'engraisser
+15 1	remplacer troisième Psaume	remplacer le troisième Psaume
+15 1	accompagné du lxvi, dans	accompagné du lxvie, dans
+15 1	⏎⏎Ant. gncur !⏎⏎Ant. ME suscepit dextera tua Domine.⏎⏎miséricorde divine.⏎⏎Ant. VOTRE droite m'a soutenu, ô Seigneur⏎⏎	⏎⏎Ant. ME suscepit dextera tua Domine.⏎⏎Ant. VOTRE droite m'a soutenu, ô Seigneur !⏎⏎
+15 1	de luce vigilo. Sitivit	de luce vigilo.⏎⏎Sitivit
+15 1	inferiora terras :	inferiora terræ :
+15 1	loquentium iniqua. PSAUME DEUS	loquentium iniqua.⏎⏎PSAUME LXVI.⏎⏎DEUS
+15 1	confiteantur tibi populi Deus : * confiteantur tibi populi omnes.⏎⏎Lætentur exsultent	Confiteantur tibi populi Deus : * confiteantur tibi populi omnes.⏎⏎Lætentur et exsultent
+15 1	omnes fines terrœ	omnes fines terræ
+15 1	fuisti adiutor meus	fuisti adjutor meus
+15 1	se consume pour vous, Dans	se consume pour vous,⏎⏎Dans
+15 1	contempler' votre	contempler votre
+15 1	des le matin je penserai à . vous	dès le matin je penserai à vous
+15 1	fermée à jamais. LXVI.⏎⏎QUE	fermée à jamais.⏎⏎QUE
+15 1	Ant, Votre droite m'a soutenu, ô Seigneur l	Ant. Votre droite m'a soutenu, ô Seigneur !
+15 1	qui vit l'Homme-Dieu⏎⏎habiter	qui vit l'Homme-Dieu habiter
+15 1	gneur, délivrez Ant. A PORTA	Ant. A PORTA
+15 1	ËZECHIAS. CANTIQUE D ]	CANTIQUE D'ÉZÉCHIAS.
+15 1	portas inferi. Quæsivi	portas inferi.⏎⏎Quæsivi
+15 1	les portes de la mort. .J'ai cherche en vain le reste de mes années: et j'ai dit : .le ne	les portes de la mort.⏎⏎J'ai cherché en vain le reste de mes années ; et j'ai dit : Je ne
+15 1	Vous retirez ma vie	Vous retirez ma vie
+15 1	racontera ses enfants	racontera à ses enfants
+15 1	la lumière, sans fin	la lumière sans fin
+15 1	qu'elle iyG La (Commémoration des Morts. gloi Ant.O" Dominum.⏎⏎NFS spiritus laudct n'en serait point éprouvée, n'ayant plus⏎⏎tache ni rouille qui⏎⏎puisse tomber BOUS la⏎⏎prise des flammes, pleine de Dieu, imj santé à tout autre sentiment que celui de sa Dire. on loué I⏎⏎gneur par tout⏎⏎ce qui respire.⏎⏎PSAUME CXLVIII.⏎⏎LAUDATE Dominum de t our:z⏎⏎le Seigneur du haut⏎⏎cœlis * laudate eum L⏎⏎des cieux ; louez-le dans⏎⏎in excelsis.⏎⏎laudate eum omnes Angeli ejus : * Laudate	qu'elle n'en serait point éprouvée, n'ayant plus tache ni rouille qui puisse tomber sous la prise des flammes, pleine de Dieu, impuissante à tout autre sentiment que celui de sa gloire.⏎⏎Ant. OMNIS spiritus laudet Dominum.⏎⏎Ant. SOIT loué le Seigneur par tout ce qui respire.⏎⏎PSAUME CXLVIII.⏎⏎LAUDATE Dominum de cœlis * laudate eum in excelsis.⏎⏎Laudate eum omnes Angeli ejus : * laudate
+15 1	omnes cedri. Bestie et	omnes cedri.⏎⏎Bestiæ et
+15 1	nomen Domini : quia exaltatum	nomen Domini : * quia exaltatum
+15 1	super collum et terram *	super cœlum et terram : *
+15 1	⏎⏎les hauteurs célestes.⏎⏎Vous tous	⏎⏎LOUEZ le Seigneur du haut des cieux ; louez-le dans les hauteurs célestes.⏎⏎Vous tous
+15 1	et cèdres ; Bêtes	et cèdres ;⏎⏎Bêtes
+15 1	'Rois de la terre	Rois de la terre
+15 1	laudent nomen ejus ejus exaltavit cornu populi sui.⏎⏎Hymnus omnibus sanctis ejus : * filiis Israël, populo appropinquanti sibi. CXLIX. in cubilibus suis.⏎⏎CANTATE Domino canj canticum	PSAUME CXLIX.⏎⏎CANTATE Domino canticum
+15 1	et filiis Sion exsultent	et filii Sion exsultent
+15 1	laudent nomen ejus in choro	Laudent nomen ejus in choro
+15 1	mansuetos in salutem, Exsultabunt sanctis gloria	mansuetos in salutem.⏎⏎Exsultabunt sancti in gloria
+15 1	in manibus eorum. Ad faciendam	in manibus eorum.⏎⏎Ad faciendam
+15 1	il sauvera les Les saints	il sauvera les humbles.⏎⏎Les saints
+15 1	gutture eorum : et gladii	gutture eorum : * et gladii
+15 1	in compedibus : et nobiles	in compedibus : * et nobiles
+15 1	dans leurs mains, Pour tirer	dans leurs mains,⏎⏎Pour tirer
+15 1	pour chätier les	pour châtier les
+15 1	des liens de er ; Pour exercer	des liens de fer ;⏎⏎Pour exercer
+15 1	laudate eum in virtutibus	Laudate eum in virtutibus
+15 1	in sono tuba; * Laudate eum	in sono tubæ : * laudate eum
+15 1	laudate eum in tympano	Laudate eum in tympano
+15 1	laudate eum in cymbalis benesonantibus, Laudate eum	Laudate eum in cymbalis benesonantibus, laudate eum
+15 1	dona eis Domine. Et lux perpetua * luceat eis.⏎⏎LOUEZ	dona eis Domine.⏎⏎Et lux perpetua * luceat eis.⏎⏎LOUEZ
+15 1	repos éternel ; Que luise pour eux la lumière sans fin.⏎⏎Ant. Omnis spiritus⏎⏎Ant. Soit loué le Seigneur par tout ce qui respire. laudet Dominum.	repos éternel ;⏎⏎Que luise pour eux la lumière sans fin.⏎⏎Ant. Omnis spiritus laudet Dominum.⏎⏎Ant. Soit loué le Seigneur par tout ce qui respire.
+15 1	qui me disait : Bienheureux	qui me disait :⏎⏎R/. Bienheureux
+15 1	sur la terre *. Ant. EGO	sur la terre.⏎⏎Ant. EGO
+15 1	Deus Israël : * quia iXo La Commémoration des Morts. BÉNI soit le Seigneur, le I T^enedictus Dominus Dieu d'Israël ; car il a | -D⏎⏎visitavit	BENEDICTUS Dominus Deus Israel : * quia visitavit
+15 1	vocaberis : * enim ante faciem præibis enim parare vias ejus. Ad dandam	vocaberis : * præibis enim ante faciem Domini parare vias ejus.⏎⏎Ad dandam
+15 1	et vita : qui credit me, etiam	et vita : qui credit in me, etiam
+15 1	in æternum.⏎⏎visité et racheté son peuple.⏎⏎Et il nous a suscite un	in æternum.⏎⏎BÉNI soit le Seigneur, le Dieu d'Israël ; car il a visité et racheté son peuple.⏎⏎Et il nous a suscité un
+15 1	son serviteur :⏎⏎Comme il l'avait il promis	son serviteur ;⏎⏎Comme il l'avait promis
+15 1	les siècles passés, Qu'il	les siècles passés,⏎⏎Qu'il
+15 1	alliance sainte, Du serment	alliance sainte,⏎⏎Du serment
+15 1	notre père, de faire, dans sa bonté, Que, délivrés	notre père, de faire, dans sa bonté,⏎⏎Que, délivrés
+15 1	servir sans crainte, Dans	servir sans crainte,⏎⏎Dans
+15 1	préparer ses voies, Pour donner	préparer ses voies,⏎⏎Pour donner
+15 1	rémission des péchés, Par les	rémission des péchés,⏎⏎Par les
+15 1	du haut du ciel, Pour éclairer	du haut du ciel,⏎⏎Pour éclairer
+15 1	l'Oraison Dominicale : otre Père. I pATER noster. V/. N<	l'Oraison Dominicale :⏎⏎PATER noster.⏎⏎NOTRE Père.
+15 1	l'Office des morts : V/. Et	l'Office des morts :⏎⏎V/. Et
+15 1	nos a malo. V/. A porta	nos a malo.⏎⏎V/. A porta
+15 1	in pace. R/. Amen. V/. Domine exaudi orationem meam. R/. Et clamor meus ad te veniat. V/. Dominus vobiscum. R/. Et	in pace.⏎⏎R/. Amen.⏎⏎V/. Domine exaudi orationem meam.⏎⏎R/. Et clamor meus ad te veniat.⏎⏎V/. Dominus vobiscum.⏎⏎R/. Et
+15 1	à la tentation. Mais délivrez-nous du mal. De la porte de l'enfer, R/. Seigneur	à la tentation.⏎⏎R/. Mais délivrez-nous du mal.⏎⏎V/. De la porte de l'enfer,⏎⏎R/. Seigneur
+15 1	en paix. R/. Amen. V/. Seigneur, exaucez ma prière ; Et que mon cri parvienne jusqu à vous. V/.⏎⏎Le Seigneur	en paix.⏎⏎R/. Amen.⏎⏎V/. Seigneur, exaucez ma prière ;⏎⏎R/. Et que mon cri parvienne jusqu'à vous.⏎⏎V/. Le Seigneur
+15 1	ORAISON. Deus⏎⏎	ORAISON.⏎⏎
+15 1	sæcula sæculorum.⏎⏎R/. Amen. V/. Requiem æternam	sæcula sæculorum.⏎⏎R/. Amen.⏎⏎V/. Requiem æternam
+15 1	V/. Requiescant in pace. R/. Amen.⏎⏎DIEU	V/. Requiescant in pace.⏎⏎R/. Amen.⏎⏎DIEU
+15 1	des siecles.⏎⏎R/. Amen. V/. Donnez	des siècles.⏎⏎R/. Amen.⏎⏎V/. Donnez
+15 1	reposent en paix. R/. Amen.⏎⏎LA MESSE⏎⏎jL'Eglise	reposent en paix.⏎⏎R/. Amen.⏎⏎LA MESSE DES MORTS.⏎⏎L'EGLISE
+15 1	rapf trochées, à ne pas omettre au n Novembre	rapprochées, à ne pas omettre au II Novembre
+15 1	des trépassés,⏎⏎bien	des trépassés, bien
+15 1	temps le n Novembre	temps le II Novembre
+15 1	et de Y Alléluia	et de l'Alleluia
+15 1	Rédempteur, nui disent tout ce que ces âmes lui ont coûte et	Rédempteur, qui disent tout ce que ces âmes lui ont coûté et
+15 1	sæcula sæculorum. Lectio Epistolæ	sæcula sæculorum.⏎⏎EPITRE.⏎⏎Lectio Epistolæ
+15 1	in Victoria. Ubi	in victoria. Ubi
+15 1	stimulus tuus ? ? Stimulus	stimulus tuus ? Stimulus
+15 1	siècles des siècles. Lecture de l'Epître du bienheureux Paul, Apôtre, A aux	siècles des siècles.⏎⏎Lecture de l'Epître du bienheureux Paul, Apôtre, aux
+15 1	Jésus-Christ. htandis qu'au sortir de la vie rame supplée * dans	Jésus-Christ.⏎⏎TANDIS qu'au sortir de la vie l'âme supplée dans
+15 1	l'origine du monde !. Mais	l'origine du monde. Mais
+15 1	l'homme au mon d'où	l'homme au limon d'où
+15 1	tout autres 2. C'est	tout autres. C'est
+15 1	royaume de Dieu 3, ni	royaume de Dieu, ni
+15 1	d'Antioche 4, le	d'Antioche, le
+15 1	et glorieux 5. Honneur à Celui qui n'a » voulu	et glorieux. Honneur à Celui qui n'a voulu
+15 1	PVONNEZ-leur, Seigneur, I D equiem æternam doi88 La Commémoration des Morts.⏎⏎eis.⏎⏎lux perpetua luceat eis.	GRADUEL.⏎⏎REQUIEM æternam dona eis Domine : et lux perpetua luceat eis.
+15 1	Et lucis terna beatitudine perfrui.⏎⏎luise pour	Et lucis æternæ beatitudine perfrui.⏎⏎DONNEZ-LEUR, Seigneur, le repos éternel ; que luise pour
+15 1	mala non timebit.⏎⏎ABSOLVE	mala non timebit.⏎⏎TRAIT.⏎⏎ABSOLVE
+15 1	paroles fâcheuses. TRAIT.⏎⏎ABSOLVEZ	paroles fâcheuses.⏎⏎ABSOLVEZ
+15 1	cum Sibylla. Quantus	cum Sibylla.⏎⏎Quantus
+15 1	stricte discussurus. Tuba	stricte discussurus.⏎⏎Tuba
+15 1	ante thronum. Mors	ante thronum.⏎⏎Mors
+15 1	de la Sibylle * !	de la Sibylle !
+15 1	I. Jesu pie, Quod sum causa⏎⏎Liber scriptus proferetur In Unde quo totum continetur, mundus judicetur. Judex	Liber scriptus proferetur In quo totum continetur, Unde mundus judicetur.⏎⏎Judex
+15 1	sit securus ? Rex	sit securus ?⏎⏎Rex
+15 1	causa tuæ vis: Ne	causa tuæ viæ : Ne
+15 1	sedisti lassus ! Redemisti	sedisti lassus : Redemisti
+15 1	non sit cassus. Juste	non sit cassus.⏎⏎Juste
+15 1	parce, Deus. Qui Mariam	parce, Deus.⏎⏎Qui Mariam
+15 1	spem dedisti. Preces	spem dedisti.⏎⏎Preces
+15 1	parte dextra. Confutatis	parte dextra.⏎⏎Confutatis
+15 1	cum benedictis. Oro	cum benedictis.⏎⏎Oro
+15 1	Qua resurget * ex favilla Judicandus	Qua resurget ex favilla⏎⏎Judicandus
+15 1	parce, Deus. Pie Jesu	parce, Deus.⏎⏎Pie Jesu
+15 1	donc le Juge . s'assiéra	donc le Juge s'assiéra
+15 1	pas en ce jour En me	pas en ce jour !⏎⏎En me
+15 1	assis de fatigue : vous	assis de fatigue ; vous
+15 1	pardonnez à un suppliant Vous avez	pardonnez à un suppliant !⏎⏎Vous avez
+15 1	de sa cendre, Pour être jugé, l'homme coupable : daignez lui pardonner, Ô Dieu"! O doux	de sa cendre,⏎⏎Pour être jugé, l'homme coupable : daignez lui pardonner, ô Dieu !⏎⏎O doux
+15 1	Sequentia sancti Fvangelii⏎⏎La suite du saint I⏎⏎secundum Johannem. Cap. y.⏎⏎IN illo tempore : Dixit Jésus turbis	Sequentia sancti Evangelii secundum Johannem. Cap. v.⏎⏎IN illo tempore : Dixit Jesus turbis
+15 1	et nunc est,quando mortui	et nunc est, quando mortui
+15 1	in semetipso : sic dédit et Filio	in semetipso : sic dedit et Filio
+15 1	potestatem dédit ei ]judicium	potestatem dedit ei judicium
+15 1	Filii Dei : et procèdent, qui	Filii Dei : et procedent, qui
+15 1	in resurrectionem judicii. La purgatoire n'est pas⏎⏎selon saint Jean. CUA EK ce temps-là, Jésus dit à la foule des Juifs : lui vérité, en vérité, je VOUS le dis	in resurrectionem judicii.⏎⏎La suite du saint Evangile selon saint Jean. Chap. v.⏎⏎EN ce temps-là, Jésus dit à la foule des Juifs : En vérité, en vérité, je vous le dis
+15 1	la voix du Fils de l)Dieu, Dieu ; et l'entendant	la voix du Fils de Dieu, et l'entendant
+15 1	dans ies tombeaux entendront la voix du Fils de et ceux	dans les tombeaux entendront la voix du Fils de Dieu ; et ceux
+15 1	condamnation.⏎⏎L pas⏎⏎éternel. Les arrêts du⏎⏎jugement particulier qui suit la mort varient a l'infini	condamnation.⏎⏎LE purgatoire n'est pas éternel. Les arrêts du jugement particulier qui suit la mort varient à l'infini
+15 1	la fin au monde et	la fin du monde et
+15 1	sort commun delà tombe	sort commun de la tombe
+15 1	Docteur des nations * ; son jour	Docteur des nations ; son jour
+15 1	comme lui 2 et le Prince des Apôtres 3 et Jean le bien-aimé 4, faisant écho à la parole du Seigneur même 5 : comme	comme lui et le Prince des Apôtres et Jean le bien-aimé, faisant écho à la parole du Seigneur même : comme
+15 1	Fils de l'homme 6.	Fils de l'homme.
+15 1	finalement as- Ira surée aux	finalement assurée aux
+15 1	étendant sa prière a toutes les étapes	étendant sa prière à toutes les étapes
+15 1	déjà présente a l'heure	déjà présente à l'heure
+15 1	redoublons "nous aussi	redoublons nous aussi
+15 1	leur guide envoyé de Dieu *, qu'il	leur guide envoyé de Dieu, qu'il
+15 1	d'Abraham leur OFFERTOIRE.⏎⏎D omïke Jesu Christe, I ;;• ETGXEun Jésus-Christ, Roi Rcx glorioe, libéra I w de gloire, délivrez les I. Ant. et Resp. in fest. S. Michaelis. — 2. Gen.⏎⏎⏎⏎animas	d'Abraham leur père.⏎⏎1. Ant. et Resp. in fest. S. Michaelis. — 2. Gen. xv, 1.⏎⏎OFFERTOIRE.⏎⏎DOMINE Jesu Christe, Rex gloriæ, libera animas
+15 1	Quam olim.⏎⏎âmes de tous	Quam olim.⏎⏎SEIGNEUR Jésus-Christ, Roi de gloire, délivrez les âmes de tous
+15 1	et præmium. Per Dominum. AGNUS Dei, qui tollis peccata mundi, dona cis requiem.⏎⏎	et præmium. Per Dominum.⏎⏎
+15 1	Agnus Dei, qui tollis peccata mundi, dona eis requiem.⏎⏎Agnus Dei, qui tollis peccata mundi, dona eis requiem sempiternam.⏎⏎DAIGNEZ	DAIGNEZ
+15 1	la récompense. Par Jésus-Christ. AGNEAU de Dieu, qui ôtez les péchés du monde, donnez-leur le repos.⏎⏎Agneau de Dieu, qui ôtez les pèches du monde, donnez-leur le repos.⏎⏎Agneau de Dieu, qui otez les donnez-leur le péchés du monde, donnez-leur le repos à jamais.⏎⏎A l’Agnus Dei, la demande du repos pour les morts remplace celle de la paix pour les vivants.	la récompense. Par Jésus-Christ.⏎⏎A l'Agnus Dei, la demande du repos pour les morts remplace celle de la paix pour les vivants.⏎⏎AGNUS Dei, qui tollis peccata mundi, dona eis requiem.⏎⏎Agnus Dei, qui tollis peccata mundi, dona eis requiem.⏎⏎Agnus Dei, qui tollis peccata mundi, dona eis requiem sempiternam.⏎⏎AGNEAU de Dieu, qui ôtez les péchés du monde, donnez-leur le repos.⏎⏎Agneau de Dieu, qui ôtez les péchés du monde, donnez-leur le repos.⏎⏎Agneau de Dieu, qui ôtez les péchés du monde, donnez-leur le repos à jamais.
+15 1	verse à Mots sur	verse à flots sur
+15 1	LUX a?terna luceat cis, Domine, * Cum Sanctis tuis in æternum, quia pius es. V/. Requiem œternam dona cis Domine : et lux perpétua luceat	LUX æterna luceat eis, Domine, * Cum Sanctis tuis in æternum, quia pius es.⏎⏎V/. Requiem æternam dona eis Domine : et lux perpetua luceat
+15 1	Oue⏎⏎la lumière éternelle	QUE la lumière éternelle
+15 1	^.Donnez-leur, Seigneur	V/. Donnez-leur, Seigneur
+15 1	Animabus, quæsumus Domine	ANIMABUS, quæsumus Domine
+15 1	r\AlGNEZ faire, Seigneur, *-' que	DAIGNEZ faire, Seigneur, que
+15 1	tient lieu de Vite Missa est dans	tient lieu de l'Ite Missa est dans
+15 1	pour les morts. paix. I p⏎⏎equiescant in pace.⏎⏎Q u ils reposent Amen.⏎⏎L'ABSOUTE. j a⏎⏎Messe achevée	pour les morts.⏎⏎REQUIESCANT in pace.⏎⏎R/. Amen.⏎⏎QU'ILS reposent en paix.⏎⏎R/. Amen.⏎⏎L'ABSOUTE.⏎⏎LA Messe achevée
+15 1	les prières iqS de conclusion	les prières de conclusion
+15 1	Absolve, ;qui la termine le plus souvent, bien qu'on pu comme	Absolve, qui la termine le plus souvent, bien qu'on puisse comme
+15 1	par les circonstances.⏎⏎LIBERA	par les circonstances.⏎⏎RÉPONS.⏎⏎LIBERA
+15 1	quod secreto prosequitur. V/. Et	quod secreto prosequitur.⏎⏎V/. Et
+15 1	V/. A porta inferi. Erue Domine animas eorum.⏎⏎V/. Requiescant in pace. R/. Amen. V/. Domine exaudi orationem meam. R/. Et	V/. A porta inferi.⏎⏎R/. Erue Domine animas eorum.⏎⏎V/. Requiescant in pace.⏎⏎R/. Amen.⏎⏎V/. Domine exaudi orationem meam.⏎⏎R/. Et
+15 1	V/. Dominus vobiscum. R/. Et	V/. Dominus vobiscum.⏎⏎R/. Et
+15 1	jour redoutable ; Quand les cieux	jour redoutable ; * Quand les cieux
+15 1	d'amertume,* Où vous	d'amertume, * Où vous
+15 1	Délivrez-moi, jusqu'au premier V/. Seigneur, ayez pitié.	Délivrez-moi jusqu'au premier V/.⏎⏎Seigneur, ayez pitié.
+15 1	Christ, ayez pitié. Seigneur, ayez pitié.	Christ, ayez pitié.⏎⏎Seigneur, ayez pitié.
+15 1	le reste en silence. V/. Et	le reste en silence.⏎⏎V/. Et
+15 1	porte de l'enfer, R/. Seigneur	porte de l'enfer,⏎⏎R/. Seigneur
+15 1	V/. Qu'ils reposent en paix. R/. Amen. V/. Seigneur	V/. Qu'ils reposent en paix.⏎⏎R/. Amen.⏎⏎V/. Seigneur
+15 1	V/. Le Seigneur soit avec vous. R/. Et	V/. Le Seigneur soit avec vous.⏎⏎R/. Et
+15 1	ORAISC ABSOLVE	ORAISON.⏎⏎ABSOLVE
+15 1	vinculo : delictorum	vinculo delictorum
+15 1	R/. Amen. V/. Requiem	R/. Amen.⏎⏎V/. Requiem
+15 1	V/. Requiescant in pace, R/. Amen.	V/. Requiescant in pace.⏎⏎R/. Amen.
+15 1	résurrection, ressuscites à	résurrection, ressuscités à
+15 1	notre Seigneur. Amen. V/. Donnez	notre Seigneur.⏎⏎R/. Amen.⏎⏎V/. Donnez
+15 1	reposent en paix. Amen⏎⏎Pour honorer	reposent en paix.⏎⏎R/. Amen.⏎⏎POUR honorer
+15 1	SÉQl I UT sequamur	SÉQUENCE.⏎⏎UT sequamur
+15 1	Proponit Ecclesia. Offert	Proponit Ecclesia.⏎⏎Offert
+15 1	cœleste bravium. Rosa	cœleste bravium.⏎⏎Rosa
+15 1	purpureum; Virginalem	purpureum ;⏎⏎Virginalem
+15 1	oportet trivium. Nos mactet	oportet trivium.⏎⏎Nos mactet
+15 1	Jugis abstinentia. Nos	Jugis abstinentia.⏎⏎Nos
+15 1	Assequi cœlestia. Amen.	Assequi cœlestia.⏎⏎Amen.
+15 1	les cieux.⏎⏎Amen.⏎⏎pour⏎⏎### Notes	les cieux.⏎⏎Amen.⏎⏎### Notes
