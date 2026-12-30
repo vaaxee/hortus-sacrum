@@ -60,4 +60,4 @@ def retouches(F):
     print('retouches',n)
 if __name__=='__main__':
     open('ret.txt','a').close(); F=charge()
-    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
+    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); [v.__setitem__(2,re.sub(r'(?<=[a-zéèêàâîôû])- « (?=[a-zéèêàâîôû])','',v[2])) for v in F.values()]; json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
