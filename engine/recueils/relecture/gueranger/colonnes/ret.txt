@@ -8,3 +8,213 @@
 1 11	pareil ? la terre	pareil ? La terre
 1 11	point ! aussi moi-même, dit: Le Seigneur ?	point aussi moi-même, dit le Seigneur ?
 1 11	dans les feux, et tempête.	dans les feux, et son char sera comme la tempête.
+# tome 1, saint-sacrifice de l'Immaculée Conception ; tomes 3 et 4
+1 21	in sæculum. solis ortu	in sæculum.⏎⏎A solis ortu
+1 21	concepta eram.⏎⏎(Prov. vin.)⏎⏎LE Seigneur	concepta eram.⏎⏎LE Seigneur
+3 9	mériter les. plus	mériter les plus
+4 0	donavit vobis. ita et vos	donavit vobis, ita et vos
+4 0	bienheureux JV. [on nomme ici le Saint titulaire de l'Eglise)	bienheureux N. (on nomme ici le Saint titulaire de l'Eglise)
+1 21	potens est. Alleluia. Deus, qui per	potens est. Alleluia.⏎⏎ORAISON.⏎⏎Deus, qui per
+1 21	notre Seigneur. Amen.⏎⏎DEUS, qui per dignum Filio tuo habitaculum⏎⏎	notre Seigneur. Amen.⏎⏎
+1 21	JE Seime réjouirai	JE me réjouirai
+1 21	nous faire !la grâce	nous faire la grâce
+1 21	Lectio libri Sapientis.⏎⏎Prov.	⏎⏎Lectio libri Sapientiæ. Prov.
+1 21	Amen. Lecture du livre de la Sagesse. Prov.	Amen.⏎⏎Lecture du livre de la Sagesse. Prov.
+1 21	plena; Domi-⏎⏎VOUS	plena; Dominus tecum : benedicta tu in mulieribus.⏎⏎VOUS
+1 21	qui sont: sur la terre. V/.⏎⏎Vous	qui sont sur la terre.⏎⏎V/. Vous
+1 21	et annonce le⏎⏎lever prochain de la⏎⏎Lumière éternelle.⏎⏎VERE	et annonce le lever prochain de la Lumière éternelle.⏎⏎VERE
+1 21	beatæ Maria; semper virginis collaudare	beatæ Mariæ semper virginis collaudare
+1 21	prædicare. Quæ Unigenitum	prædicare. Quæ et Unigenitum
+1 21	Potestates, Coli, cœlorumque	Potestates, Cœli, cœlorumque
+1 21	en votre faveur.⏎⏎Christum Dominum nostrum.⏎⏎SACRAMENTA qua quæ sumpsimus	en votre faveur.⏎⏎POSTCOMMUNION.⏎⏎SACRAMENTA quæ sumpsimus
+1 21	la Vierge, ierge, par laquelle	la Vierge, par laquelle
+1 21	Per quam veterne sub	Per quam veternæ sub
+1 21	Mais !le Créateur	Mais le Créateur
+1 21	Dieu unique qu'elle	Dieu unique ! qu'elle
+1 21	summa potentia. Regnum	summa potentia, Regnum
+1 21	jour de la Conception de Marie. PRO:⏎⏎	jour de la Conception de Marie.⏎⏎PROSE.⏎⏎
+1 21	Conceptio Maria.	Conceptio Mariæ.
+1 21	Mère est enengendrée	Mère est engendrée
+1 21	Terminaturmiseria; Datur	Terminatur miseria ; Datur
+1 21	inspirés parla grâce	inspirés par la grâce
+1 21	suavité, Vierge Mère, soyeznous favorable	suavité, Vierge Mère, soyez-nous favorable
+1 21	Amen.⏎⏎spes⏎⏎	Amen.⏎⏎
+# tome 1, n486-487 (p. 451-452) : psaume CXXVI, colonnes mêlées
+1 21	Dieu a construite⏎⏎pour lui-même, cette contre toute insulte de⏎⏎Cité qu'il a protégée l'ennemi.⏎⏎psaume cxxvi.⏎⏎SI⏎⏎In vanum	Dieu a construite pour lui-même, cette Cité qu'il a protégée contre toute insulte de l'ennemi.⏎⏎PSAUME CXXVI.⏎⏎NISI Dominus ædificaverit domum : * In vanum
+1 21	hasreditas Domini. filii	hæreditas Domini, filii
+1 21	Sicut sagittas in	Sicut sagittæ in
+1 21	Ant.⏎⏎RAHE nos V 1 virgo immaculata. post	Ant. TRAHE nos, Virgo immaculata, post
+1 21	⏎⏎le Seigneur ne bâtit la I[…]lent ceux qui la bâtissent.	⏎⏎SI le Seigneur ne bâtit la Maison, en vain travaillent ceux qui la bâtissent.
+1 21	l'homme qui en a rempli son désir ! il ne sera ras confondu	l'homme qui en a rempli son désir ! il ne sera pas confondu
+1 21	« le Seigneur Dieu Très-Haut, plus que toutes les femmes de ka terre.	par le Seigneur Dieu Très-Haut, plus que toutes les femmes de la terre.
+1 21	« le Seigneur Dieu Très-Haut, plus que toutes les femmes de la terre.	par le Seigneur Dieu Très-Haut, plus que toutes les femmes de la terre.
+1 21	A a TT IREZ-NO US, A Vierge immaculée ; nou5 courrons	Ant. ATTIREZ-NOUS, Vierge immaculée ; nous courrons
+1 21	par qui il,a envoyé	par qui il a envoyé
+1 21	Rogate quæ; ad pacem	Rogate quæ ad pacem
+1 21	remparts, o nouvelle Sion	remparts, ô nouvelle Sion
+# tome 8, n230-231 : séquence de Saint-Gall
+8 0	Ac lavât discipulis	Ac lavat discipulis
+8 0	Inter hase abjecta	Inter hæc abjecta
+8 0	Patres suscitât mortuos, Membraque curât debil'iuxum sanguinis constrinxit. Et saturavit quinque de panibus Quina millia.⏎⏎Le Temps H as cal.⏎⏎Stagnum pcragrat lluctuans, Ceu siccum littus, Ventos ^edat.⏎⏎Linguam reserat confelrictam, Reclusit aures piivatas vocibus ;⏎⏎Febres Jepulit.	Patres suscitat mortuos, Membraque curat debilia.⏎⏎Fluxum sanguinis constrinxit, Et saturavit quinque de panibus Quina millia.⏎⏎Stagnum peragrat fluctuans, Ceu siccum littus, Ventos sedat.⏎⏎Linguam reserat constrictam, Reclusit aures privatas vocibus ; Febres depulit.
+8 0	et se crucifigi⏎⏎Non despexit	et se crucifigi Non despexit
+8 0	Et Victor suis' apparens	Et victor suis apparens
+8 0	Pavent igitur resurgenti	Favent igitur resurgenti
+# tome 9, n614-615
+9 15	SciENTi.E ac	SCIENTIÆ ac
+9 15	Bedœ nomen	Bedæ nomen
+9 15	exortœ erant	exortæ erant
+9 15	adserendae libros	adserendæ libros
+9 15	omncs opinionem	omnes opinionem
+9 15	lumen praedicaverit, Lanfrancus An- (;lorum doctorem, Conc i 1 i u m Aquisgranense	lumen prædicaverit, Lanfrancus Anglorum doctorem, Concilium Aquisgranense
+9 13	les cons- ciences	les consciences
+# tome 11, n317-318
+11 2	id quod sum, et gra-⏎⏎	id quod sum, et gratia ejus in me vacua non fuit.⏎⏎
+11 2	Mais c'est par la⏎⏎Les autres Collectes comme ci-dessus, page 106.⏎⏎fia ejus[…]stérile en moi. I⏎⏎	Mais c'est par la grâce de Dieu que je suis ce que je suis, et sa grâce n'a point été stérile en moi.⏎⏎
+11 2	accordez mème ce	accordez même ce
+11 2	Per Dominum. Lectio Epistolæ beati Pauli Apostoli ad Corinthios. I, Cap. xv.	Per Dominum.⏎⏎Lectio Epistolæ beati Pauli Apostoli ad Corinthios. I, Cap. xv.
+11 2	deinde Ap; stolis omnibus	deinde Apostolis omnibus
+11 2	Seigneur. Lecture de l'Epître du bienheureux Paul, Apôtre, aux Corinthiens. I, Chap. xv.	Seigneur.⏎⏎Les autres Collectes comme ci-dessus, page 106.⏎⏎Lecture de l'Epître du bienheureux Paul, Apôtre, aux Corinthiens. I, Chap. xv.
+# tome 12, n327-328
+12 22	INGRESSO Zacharia tem- 1[…]⏎⏎censi.	INGRESSO Zacharia templum Domini, apparuit ei Gabriel angelus, stans a dextris altaris incensi.⏎⏎ZACHARIE étant entré dans le temple du Seigneur, l'ange Gabriel lui apparut debout à la droite de l'autel des parfums.
+12 22	par Dieu, Ri. Dont	par Dieu, R/. Dont
+12 22	tressaillement et par sa naissance.'	tressaillement et par sa naissance.
+12 22	page 53.⏎⏎Deus, qui	page 53.⏎⏎ORAISON.⏎⏎Deus, qui
+12 22	in viam salutis æterna. Per	in viam salutis æternæ. Per
+12 22	⏎⏎LES⏎⏎chants de l'Eglise	⏎⏎LES chants de l'Eglise
+# tome 13, n524-526 et n556-558, n580
+13 39	qui se I. D, GuÉRANGER, ithi supra. disait à Rome	qui se disait à Rome
+13 39	reprendre sor corps	reprendre son corps
+13 39	vers l'es cieux. Nous	vers les cieux. Nous
+13 39	⏎⏎COLLECTE, -. lîNERANDA nobis. Do- V⏎⏎mine,	⏎⏎1. D. Guéranger, ubi supra.⏎⏎COLLECTE.⏎⏎VENERANDA nobis, Domine,
+13 39	⏎⏎,., Sous devons honorer la jN solennité	⏎⏎NOUS devons honorer la solennité
+13 39	A TIERCE. y 'HvMNE[…]solio. | étoile.	A TIERCE.⏎⏎L'HYMNE et les trois Psaumes dont se compose l'Office de Tierce, se trouvent ci-dessus, page 28.⏎⏎Ant. MARIA Virgo assumpta est ad æthereum thalamum, in quo Rex regum stellato sedet solio.⏎⏎Ant. LA Vierge Marie a été élevée au céleste séjour, où le Roi des rois est assis sur un trône étoilé.
+13 39	page 5 00.⏎⏎R/. br. EXALTATA	page 506.⏎⏎R/. br. EXALTATA
+13 39	ad cœlestia regna. Sancta.	ad cœlestia regna. * Sancta.
+13 39	la Collecte de la Messe, A LA MESSE.⏎⏎QUEL est	la Collecte de la Messe, page 519.⏎⏎A LA MESSE.⏎⏎QUEL est
+13 39	OQUAM glorifica luce coruscas, Stirpis Davidicas régla proies : Sublimis	O QUAM glorifica luce coruscas, Stirpis Davidicæ regia proles : Sublimis
+13 39	Supra cœligenas aetheris omnes	Supra cœligenas ætheris omnes
+13 39	casta parasti ;⏎⏎Natus hinc Deus est corpore Christus,⏎⏎Quem cunctus venerans orbis adorât,	casta parasti ; Natus hinc Deus est corpore Christus.⏎⏎Quem cunctus venerans orbis adorat,
+13 39	nitida vivit in aethra Regnans, ac moderans sxcula cuncta.	nitida vivit in æthra Regnans, ac moderans sæcula cuncta.
+13 39	OQUE glorieuse est	O QUE glorieuse est
+13 39	dans l'Esprit- Saint : avec vous il vit	dans l'Esprit-Saint : avec vous il vit
+13 39	suave Séquence. SEQUENCE.⏎⏎AFFLUENS deliciis, David régis	suave Séquence.⏎⏎SÉQUENCE.⏎⏎AFFLUENS deliciis, David regis
+13 39	Ad cœli sedilia : Et arnica properat	Ad cœli sedilia : Et amica properat
+13 39	Hodie cubiculum Régis Hester	Hodie cubiculum Regis Hester
+13 39	Intra régis atria. Ubi sceptrum aureum. Christum. os virgineum Osculatur hodie. Ut sit	Intra regis atria, Ubi sceptrum aureum, Christum, os virgineum Osculatur hodie, Ut sit
+13 39	hodie Telles cceii curiae. David régis Thecuitem, Et prostrati suscitemur Ubi es in gloria.	hodie Tellus cœli curiæ, David regis Thecuitem, Helisæi Sunamitem, Ut fugati revocemur, Et prostrati suscitemur Ad æterna gaudia, Ubi es in gloria. Amen.
+13 39	I NONDÉE de délices, la fille * du roi	INONDÉE de délices, la fille du roi
+13 39	la bien-aimée. cherchant	la bien-aimée, cherchant
+13 39	des embrassemenis. des douces	des embrassements, des douces
+13 39	La terre jourd'hui à vous[…]dans la gloire. Amen. ^ r⏎⏎Sous avez goûté la mort, ô Marie ! Mais son V sommeil	La terre vous envoie aujourd'hui à la céleste cour, comme la femme prudente de Thécua au roi David, comme la Sunamite au véritable Elisée : faites-nous rappeler de notre exil, faites-nous ressusciter de la mort, pour goûter les joies éternelles où vous êtes dans la gloire. Amen.⏎⏎VOUS avez goûté la mort, ô Marie ! Mais son sommeil
+13 39	sur les flois.⏎⏎HVACINTHE, Polonais, na- I[…]tianis parentibus	sur les flots.⏎⏎HYACINTHUS Polonus, nobilibus et christianis parentibus
+13 39	usque ad fi-⏎⏎et chrétiens au château	usque ad fi-⏎⏎HYACINTHE, Polonais, naquit de parents nobles et chrétiens au château
+13 39	sa vie !la forme	sa vie la forme
+# tome 14, n383-384, n507-508, n524-525
+14 22	odorem. et frondete	odorem, et frondete
+14 22	revêtez-vous dun feuillage	revêtez-vous d'un feuillage
+14 22	danses ouvrages.	dans ses ouvrages.
+14 22	Notre-Dame. intercédant	Notre-Dame, intercédant
+14 22	la Posicommunion.⏎⏎POSTCOMMUNÎON.⏎⏎ANcrissiM[…]Vous qui vivez.	la Postcommunion.⏎⏎POSTCOMMUNION.⏎⏎SANCTISSIMÆ Genitricis tuæ, cujus Rosarium celebramus, quæsumus Domine, precibus adjuvemur : ut et mysteriorum, quæ colimus, virtus percipiatur, et sacramentorum, quæ sumpsimus, obtineatur effectus. Qui vivis.⏎⏎ACCORDEZ-NOUS, Seigneur, d'être secourus par les prières de votre Mère très sainte dont nous célébrons le Rosaire : ainsi éprouverons-nous la vertu des mystères que nous honorons par lui ; ainsi obtiendrons-nous l'effet du Sacrifice auquel nous venons de participer. Vous qui vivez.
+14 22	du Diuiaiiche correspondant	du Dimanche correspondant
+14 22	A VEPRES. i 'Eglise empruntait, il y a peu de jours, '^' aux Servites de Marie" l'Office	A VÊPRES.⏎⏎L'EGLISE empruntait, il y a peu de jours, aux Servites de Marie l'Office
+14 33	L'Eglise résume ainsi[…]MaTVH. XXVII, 4Ô.⏎⏎parentibus tum	1. A Alphonse Ramirez, 19 février 1569. — 2. Apoc. XIII, 7. — 3. Voir les lettres de la Sainte ; au Prieur des Chartreux de Séville, 31 janvier 1579 ; etc. — 4. Matth. XXVII, 46.⏎⏎L'Eglise résume ainsi qu'il suit la vie de la réformatrice du Carmel⏎⏎TERESIA virgo nata est Abulæ in Hispania, parentibus tum
+14 33	adhuc ætate ; specimen	adhuc ætate specimen
+14 33	cum a a beatissima	cum a beatissima
+14 33	pœnitentiæ, tiæ, nullo	pœnitentiæ, nullo
+14 33	earum consolationum, quibus	earum consolationum, quibus
+14 33	retulit.⏎⏎parents illustres	retulit.⏎⏎LA vierge Thérèse naquit à Avila en Espagne, de parents illustres
+14 34	Le récit de l'Eglise complétera[…]Introduction. tia tamen	1. Dom Guépin, S. Josaphat et l'Eglise grecque unie en Pologne, Introduction.⏎⏎Le récit de l'Eglise complétera cette page touchante, où le rôle de la sainte duchesse que nous fêtons en ce jour est si bien mis en lumière.⏎⏎HEDWIGIS, regiis clara natalibus, innocentia tamen
+14 34	⏎⏎plus illustre encore	⏎⏎HEDWIGE, née de sang royal, fut de beaucoup plus illustre encore
+# tome 15, n347-348
+15 9	⏎⏎Dluribus in locis⏎⏎Clericorum	⏎⏎PLURIBUS in locis Clericorum
+# tome 8, n477-479 : hymnes de sainte Catherine de Sienne
+8 17	louange égale ! Amen. i-⏎⏎efferenda Jure	louange égale ! Amen.⏎⏎HYMNE.⏎⏎LAUDIBUS, virgo, nimis efferenda Jure
+8 17	probitate mira.⏎⏎Nacta refulges.⏎⏎Præmium sanctæ tamen ipsa vitre Et simul munus probitatis almffi Accipis cœlo, cumulata cunctis⏎⏎Denique rébus.	probitate mira, Nacta refulges.⏎⏎Præmium sanctæ tamen ipsa vitæ Et simul munus probitatis almæ Accipis cœlo, cumulata cunctis Denique rebus.
+8 17	pietate plénum Prædicatorum venerata Patrem,⏎⏎Ordine	pietate plenum Prædicatorum venerata Patrem, Ordine
+8 17	voluptas, HV.M.NE nimis Nullus	voluptas, Nullus
+8 17	Nulla Jam rerum	Nulla jam rerum
+8 17	laudes ? ?Quis in	laudes ? Quis in
+8 17	facinusque clarum. Quo nequit	facinusque clarum, Quo nequit
+8 17	Nam brevis, mœsta;, miseræque vitæ, I. Et malis cunctis penitus referta, Fortiter spernens pretiosa quique,	Nam brevis, mœstæ, miseræque vitæ, Et malis cunctis penitus refertæ, Fortiter spernens pretiosa quæque,
+# tome 9, n573-575, n513-514, n619
+9 11	synodis sapienler constituit	synodis sapienter constituit
+9 9	⏎⏎pERNARDlNlis Albi- zesca, nobili Senensi | D familia ortus, ab ineunte astate non obscura sanctitatis dédit indicia	⏎⏎BERNARDINUS Albizesca, nobili Senensi familia ortus, ab ineunte ætate non obscura sanctitatis dedit indicia
+9 9	et beatissimae Virginis	et beatissimæ Virginis
+9 9	eorum numéro adscribi	eorum numero adscribi
+9 9	sanctitate célèbres viri	sanctitate celebres viri
+9 9	egregia forma répugnante	egregia forma repugnante
+9 9	⏎⏎/ ^ RAVI morbo tentatus, ■ i eoque ad quatuor menses patientissime to- lerato	⏎⏎GRAVI morbo tentatus, eoque ad quatuor menses patientissime tolerato
+9 9	⏎⏎Qu'ils sont⏎⏎1 n ERNARDIN Albizesca, issu 13 d'une noble famille de i Sienne	⏎⏎BERNARDIN Albizesca, issu d'une noble famille de Sienne
+9 9	au nombre des Saints.⏎⏎beaux, ô Bernardin	au nombre des Saints.⏎⏎Qu'ils sont beaux, ô Bernardin
+9 16	saint Jean I»'.⏎⏎JOANNES Etruscus, Justine seniore imperaiore⏎⏎rexit	saint Jean I^er.⏎⏎JOANNES Etruscus, Justino seniore imperatore rexit
+9 16	totius corporisagitatione semper deinceps domi- nam expulerit	totius corporis agitatione semper deinceps dominam expulerit
+9 16	péril et naufrage,	péril et naufrage.
+9 16	moment où !le roi	moment où le roi
+9 16	se montra désormais Saint Jean i«f, Pape et Martyr, ôo-j furieuse	se montra désormais furieuse
+# tome 12, n633
+12 36	était solencisse. nisée depuis	était solennisée depuis
+12 36	⏎⏎Sedibus cœli nitidis receptos Dicite athletas geminos, fidèles ; Slavicae duplex	⏎⏎Ire HYMNE.⏎⏎Sedibus cœli nitidis receptos Dicite athletas geminos, fideles ; Slavicæ duplex
+12 36	pietas eremo. Ferre quo multis celèrent beatas Pignora vitas.	pietas eremo, Ferre quo multis celerent beatæ Pignora vitæ.
+12 36	superis renidet. Bulgares complent	superis renidet, Bulgaros complent
+12 36	Petro Agmi^a ducunt.⏎⏎HYMNE.⏎⏎I Debitam	Petro Agmina ducunt.⏎⏎Debitam
+12 36	dans les bril- I lantes demeures	dans les brillantes demeures
+12 36	force et la gloire. Un même	force et la gloire.⏎⏎Un même
+# tome 13, n180-181, n215-217, n307, n325, n351-352, n449-450, n580-581
+13 9	la Congrégation des» Rites sacrés	la Congrégation des Rites sacrés
+13 9	litanies des agonisants,⏎⏎nium hospitalium et infirme Patronum declaravit, ipsiusque nomen in agonizantium litaniis invocari præcepit.	litanies des agonisants.
+13 9	⏎⏎A NGE de la charité, quelles voies ont été ^ les vôtres	⏎⏎ANGE de la charité, quelles voies ont été les vôtres
+13 13	⏎⏎RÉPONS ^.⏎⏎FEUX igitur	⏎⏎1. Legatus divinæ pietatis, IV, XLV. — 2. Visio XXXVI. — 3. Breviarium Constantiense, Augustæ Vindelicorum, MCCCCXCIX.⏎⏎RÉPONS.⏎⏎FELIX igitur
+13 13	in virtutem, ardenter si- LA[…]Fidem.⏎⏎^.Hæc	in virtutem, ardenter sitiens animæ salutem. * Fidem.⏎⏎R/. Hæc
+13 13	⏎⏎"Bj,. Quadam die	⏎⏎R/. Quadam die
+13 13	⏎⏎R/. Erat enim nimium	 V/. Erat enim nimium
+13 13	* Mox. R/.. Misit protinus	* Mox.⏎⏎R/. Misit protinus
+13 13	Ut si libéra probaretur, in conjugium sibi copularetur. 'f. Sed	Ut si libera probaretur, in conjugium sibi copularetur. V/. Sed
+13 13	Christus praeordinaveb;;. Dum	Christus præordinaverat. * Ut si.⏎⏎R/. Dum
+13 13	suis prassentari tribunalibus. t^'.Quamsperans puellarum;noreminisflecti	suis præsentari tribunalibus. V/. Quam sperans puellarum more minis flecti
+13 13	* Jussit. ff. Virgo	* Jussit.⏎⏎R/. Virgo
+13 13	cogitans de rébus lubricis.⏎⏎V/. Coelestis praemii	cogitans de rebus lubricis. V/. Cœlestis præmii
+13 13	erat patiens. " Nil cogitans.⏎⏎•Ef. Post	erat patiens. * Nil cogitans.⏎⏎R/. Post
+13 13	plenus apparuit :.* Qui	plenus apparuit : * Qui
+13 13	Quem per médium signo crucis discidit, et de utero ejus illaesa exivit. • Qui.⏎⏎19.⏎⏎le salut de son âme. reçut.⏎⏎Elle ^. Ignorante du mal	Quem per medium signo crucis discidit, et de utero ejus illæsa exivit. * Qui.⏎⏎LA bienheureuse Marguerite, née d'un sang païen, * Reçut dans le Saint-Esprit la foi qu'elle se garda de souiller d'aucun vice. V/. Elle allait de vertu en vertu, souhaitant ardemment le salut de son âme. * Elle reçut.⏎⏎R/. Ignorante du mal
+13 13	de sa nourrice. f'. Simple	de sa nourrice. V/. Simple
+13 13	Passant un jour. Olibrius	Passant un jour, Olibrius
+13 13	⏎⏎R/. Mais Jésus-Christ, qui	 V/. Mais Jésus-Christ, qui
+13 13	⏎⏎11. Il espérait	 V/. Il espérait
+13 13	* Courroucé. La vierge vénérable	* Courroucé.⏎⏎R/. La vierge vénérable
+13 13	la bienaiméedu Christ	la bien-aimée du Christ
+13 13	"Ef. Tandis que	R/. Tandis que
+13 13	infect dragon : • Il	infect dragon : * Il
+13 23	eau mystérieuse. ABDOl sa?,⏎⏎Decio[…]Pernpi pora Christianorum	eau mystérieuse.⏎⏎ABDON et Sennen Persæ, Decio imperatore accusati, quod corpora Christianorum
+13 23	in suo praedio sepelissent	in suo prædio sepelissent
+13 23	constantissime prasdicarent: traditos	constantissime prædicarent : traditos
+13 23	in suis aedibus.	in suis ædibus.
+13 23	SOL'S l'empereur	SOUS l'empereur
+13 23	ils crachèrent- dessus	ils crachèrent dessus
+13 25	⏎⏎être⏎⏎THEODOSIO juniore iml imperante	⏎⏎THEODOSIO juniore imperante
+13 27	Protomartyris. Gamalielis	Protomartyris, Gamalielis
+13 27	loco jacuerant, Ho- Au⏎⏎temps[…]norio imperatore, Luciano presbytero divinitus admonito, inventa sunt p r o p e	loco jacuerant, Honorio imperatore, Luciano presbytero divinitus admonito, inventa sunt prope
+13 27	⏎⏎QuiBUS auditis	⏎⏎QUIBUS auditis
+13 27	quod summa tune celebritate	quod summa tunc celebritate
+13 27	⏎⏎oubliés dans un lieu	⏎⏎AU temps de l'empereur Honorius, on trouva près de Jérusalem les corps des saints Etienne premier martyr, Gamaliel, Nicodème et Abibas. Longtemps oubliés dans un lieu
+13 27	plus convenable. î 'ÉVÊQUE de Jérusalem con- •^ voque	plus convenable.⏎⏎L'ÉVÊQUE de Jérusalem convoque
+13 27	Pontife Pelage I^', à Rome, à 1' gro Verano	Pontife Pélage I^er, à Rome, à l' gro Verano
+13 34	⏎⏎I Adon. Martyrolog. J'ai dit	⏎⏎J'ai dit
+13 34	ô Jérusalem⏎⏎Après l'Hymne[…]thesauros manus pauperum deportaverunt.	ô Jérusalem !⏎⏎1. Adon. Martyrolog.⏎⏎Après l'Hymne suit le Verset, puis l'Antienne de Magnificat.⏎⏎V/. LEVITA Laurentius bonum opus operatus est. R/. Qui per signum crucis cæcos illuminavit.
+13 34	signe de la croix. le gril était[…]étendu sur⏎⏎On fait	signe de la croix.⏎⏎ANTIENNE DE Magnificat.⏎⏎BEATUS Laurentius dum in craticula superpositus ureretur, ad impiissimum tyrannum dixit : Assatum est jam, versa, et manduca : nam facultates Ecclesiæ, quas requiris, in cœlestes thesauros manus pauperum deportaverunt.⏎⏎PENDANT que le bienheureux Laurent étendu sur le gril était brûlé, il dit au tyran très impie : « C'est cuit maintenant, tourne, et mange ; car, pour les biens de l'Eglise, que tu demandes, les mains des pauvres les ont transportés dans le trésor du ciel. »⏎⏎On fait
+13 34	ET SUSANNE. Ant. STORUM est enim regnum coelorum	ET SUSANNE.⏎⏎Ant. ISTORUM est enim regnum cœlorum
+13 34	V/. Lætamini Domino, et exsultate justi.⏎⏎Et gloriamini	V/. Lætamini in Domino, et exsultate justi. R/. Et gloriamini
+13 34	recti corde.⏎⏎SANCTORUM Martyrum tuorum	recti corde.⏎⏎ORAISON.⏎⏎SANCTORUM Martyrum tuorum
+13 34	tressaillez d'allégresse. Et glorifiez-vous	tressaillez d'allégresse. R/. Et glorifiez-vous
+13 39	usque ad fi-⏎⏎HYACINTHE	usque ad finem vitæ sanctissime retinuit. Virginitatem perpetuo coluit : modestiam, patientiam, humilitatem, abstinentiam, ceterasque virtutes, ut certum religiosæ vitæ patrimonium, adamavit.⏎⏎HYACINTHE
+13 39	de la retenue, de la⏎⏎vitae sanctissime[…]patrimonium, adamavit.	de la retenue, de la patience, de l'humilité, de l'abstinence, des autres vertus qui sont le patrimoine du vrai religieux.
+# tome 14, n172-173, n338-340
+14 6	d'hommes dune prudence	d'hommes d'une prudence
+14 6	son zèle pour⏎⏎Tcnips[…]nuncupatus, facta⏎⏎gens dilatandæ[…]præferenda crucis potestate.⏎⏎	son zèle pour⏎⏎gens dilatandæ fidei studium, illius gentis Apostolus nuncupatus, facta a Romano Pontifice ipsi, posterisque regibus præferenda crucis potestate.⏎⏎
+14 19	et la vierse i. »⏎⏎CYPRIEX fut[…]neficiis ad ejus	et la vierge. »⏎⏎CYPRIANUS primum magus, postea Martyr, cum Justinam, christianam virginem, quam juvenis quidam ardenter amabat, cantionibus ac veneficiis ad ejus
+14 19	plenam ferventis picis adipis	plenam ferventis picis, adipis
+14 19	quidam naute clam	quidam nautæ clam
+14 19	feminæ sepulta sunt :⏎⏎jeune homme. Mais le demon	feminæ sepulta sunt : postea translata in Urbem, in basilica Constantiniana condita sunt prope baptisterium.⏎⏎CYPRIEN fut d'abord adonné à la magie, Martyr ensuite. Justine était une vierge chrétienne, qu'il avait entrepris d'amener par enchantements et sortilèges à consentir à la passion d'un jeune homme. Mais le démon
+14 19	jusqu'à, ce qu'une	jusqu'à ce qu'une
+14 19	Rufine ; transportes plus	Rufine ; transportés plus
+14 19	près du baptistère. m. in basilica[…]prupe bapt O⏎⏎VIERGE	près du baptistère.⏎⏎O VIERGE
+13 27	du prêtre Lucien.⏎⏎SANCTORUM	du prêtre Lucien.⏎⏎4. Basil.-Seleuc. Oratio 41, De S. Stephano.⏎⏎SANCTORUM

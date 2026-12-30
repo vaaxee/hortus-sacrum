@@ -32,7 +32,16 @@ def retouches(F):
     for i,l in enumerate(open('ret.txt'),1):
         l=l.rstrip('\n')
         if not l or l[0]=='#': continue
-        c=l.split('\t'); k=tuple(map(int,c[0].split())); a,b=c[1].replace('⏎','\n'),(c[2] if len(c)>2 else '').replace('⏎','\n'); y=F[k][2]
+        c=l.split('\t'); k=tuple(map(int,c[0].split()))
+        if k not in F:   # entrée sans région relue : prise telle quelle dans le recueil
+            x=json.load(open(f'/home/user/hortus-g/data/recueils/gueranger/v{k[0]:02d}.json.orig' if 0 else f'orig/v{k[0]:02d}.json'))['entrees'][k[1]]; F[k]=[x['cle'],x['titre'],x['corps'],[]]
+        a,b=c[1].replace('⏎','\n'),(c[2] if len(c)>2 else '').replace('⏎','\n'); y=F[k][2]
+        if '[…]' in a:   # du premier morceau (unique) jusqu'à la fin du second
+            Z=a.split('[…]'); q=y.find(Z[0]); z=q+len(Z[0]); ok=y.count(Z[0])==1
+            for w in Z[1:]:
+                w_=y.find(w,z); ok=ok and w_>=0; z=w_+len(w)
+            if not ok: print('ret',i,k,y.count(Z[0]),'début/fin :',a[:60]); continue
+            a=y[q:z]
         m=y.count(a)
         if m!=1: print('ret',i,k,m,'fois :',a[:60]); continue
         q=y.find(a); F[k][2]=y[:q]+b+y[q+len(a):]; d=len(b)-len(a); n+=1
