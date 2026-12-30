@@ -294,3 +294,36 @@ Soit **58 écarts avec l'imprimé, un pour douze pages** (dont les huit coquille
   nettes sont reprises.
 
 Liste complète, page par page : `engine/recueils/relecture/chaignon/second_regard_29dec.tsv` (appliquée par `second_regard.py`). Aucun rang ne change.
+
+## Second regard sur toute l'année liturgique (30 décembre)
+
+Demande : l'échantillon de 13 % ne suffisait pas. Les 813 pages (méditations I à CXXXIII, introduction de l'Avent comprise) ont été comparées en
+entier à l'image, notes comprises, par des lecteurs qui n'avaient pas fait le texte. Corrections : `engine/recueils/relecture/chaignon/second_regard_annee_30dec.tsv`
+(119 lignes), portées par `second_regard_annee.py`. Les corrections de mots, et la plupart des coquilles, ont été revues une seconde fois sur l'image.
+
+| Faute | Nombre |
+|---|---|
+| Mot (« et » perdu, « continué », « Il a entendu », « Jesus », « cæteri », « pélerins ») | 6 |
+| Chiffre (S. Cyp. Ep. 54, et non 84) | 1 |
+| Signe | 50 |
+| Alinéa | 8 |
+| Note rangée dans la méditation voisine | 3 |
+| Coquille de l'imprimé que le texte reproduisait | 36 |
+
+Soit 68 fautes de transcription, une pour douze pages, comme dans le parcours, presque toutes de ponctuation. Les coquilles corrigées gardent leur forme
+imprimée dans `note_interne`.
+
+- **Notes déplacées** : « Fortis est ut mors… » revient à saint François de Sales ; « Ecce venio… » à la Purification (XVI) ; « Sapientiæ solium… » à saint
+  François Xavier. Les notes suivantes sont renumérotées.
+- **Date corrigée** : saint Bernard, « l'an 1191 » devient 1091 ; la page suivante le fait mourir en 1153 à soixante-trois ans.
+- **Préambule de l'année liturgique** (t. II, p. 253) transcrit, ajouté à la fin (`L:141`), hors de la journée.
+
+### Laissé tel quel
+
+- Références qui paraissent fausses dans le livre : t. II, p. 500 (Rom. 89) ; t. III, p. 69 (Jean 10. 11), p. 220 (Jean. 19. 26), p. 297 (Ps. 84. 90), p. 395 (Luc. 2. 41 ;
+  Ephes. 4. 3), p. 422 (Eccli. 4. 81), p. 503 (Ps. 30. 20).
+- Dates qui paraissent fausses, sans preuve dans la page : naissance de saint Augustin le 13 octobre 354 (p. 439), canonisation de sainte Térèse en 1621 (p. 484).
+- T. III, p. 165, note « Ps. 67 » : verset effacé. P. 506, note : « acceptabili altaris suffragia juvari », latin fautif dans le livre.
+- T. III, p. 163, « que fut la transformation » ; p. 352, « revêtus de ses droits » ; p. 358, « insensible à tout !. » : imprimé ainsi.
+- Non repris : l'avis en italique qui suit la dernière méditation (t. III, p. 516, Société de saint Michel) et les annexes du tome III (à partir de la p. 517).
+

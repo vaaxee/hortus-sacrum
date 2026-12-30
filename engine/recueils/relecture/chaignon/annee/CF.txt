@@ -1,9 +1,0 @@
-A062	137	sentiment si bien fondée, qui	sentiment si bien fondé, qui	coquille
-A063	146	lui fit dire nos belles paroles	lui fit dire ces belles paroles	coquille
-A063	146	un mur c’est qu’une toile	un mur n’est qu’une toile	coquille
-A063	147	ceux qui la combattent. La promesse	ceux qui la combattent.¶¶La promesse	alinéa
-A065	155	pendant qu’il participaient tous	pendant qu’ils participaient tous	coquille
-A065	157	souvenez-vous de nous. Et lui	souvenez-vous de nous. » Et lui	coquille
-A069	183	mérite d’être méditée. Factus est	mérite d’être méditée.¶¶Factus est	alinéa
-A071	193	en Jésus-Christ. Le Sauveur avait dit	en Jésus-Christ.¶¶Le Sauveur avait dit	alinéa
-A071	197	quoniam ipsi consolabuntur.	quoniam ipsi consolabuntur	signe
