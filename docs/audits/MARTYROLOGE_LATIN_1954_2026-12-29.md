@@ -28,25 +28,45 @@ main : les six années de `data/calendar/` sont régénérées, et seul le champ
 - `engine/tests/compare_2026.py` : 0 écart sur 364 jours. Le calendrier papier portait les états français en double : les
   quatre écartés sont déclarés un par un (`ETATS_ECARTES`), avec leur condition, et retrouvés par leur texte dans la source.
 
-## Laissé en l'état, à décider
+## Suite : la liste de 1954 (branche `claude/martyrologe-1954-suite`)
 
-1. **Quatre éloges français que le Martyrologe de 1954 ne lit pas.** Le fichier français les donne sans condition ; la liste latine du
-   jour ne les appelle qu'à partir de 1955 ou de 1960. Le français reste affiché, sans latin :
-   - 1er mai, S. Joseph artisan (`Joseph-Opificis`, 1955) ;
-   - 3 juillet, S. Irénée (`Irenaei`, 1960) ;
-   - 21 juillet, S. Laurent de Brindes (`Laurentii`, 1955 dans la source) ;
-   - 8 octobre, SS. Serge, Bacchus, Marcel et Apulée (`Sergii-Bacchi`, 1960).
+L'app partait du fichier français. Elle part maintenant de la liste latine du jour (section `[Martyrologium]`), lue pour 1954 et pour
+l'année civile avec le lecteur de l'Office (`do.liste_1954`, `do.martyrologe_1954`). Seul le champ `martyrologe` change dans les six années.
 
-   Le cinquième, `Octava-Nativitatis` (1er janvier, 1960), n'a en français qu'un renvoi, que l'app ne montre pas : l'éloge disparaît,
-   et l'octave de Noël reste nommée dans celui de la Circoncision.
-2. **Éloges de 1954 absents du français.** La liste latine en appelle que la traduction française n'a pas ; l'app, qui part du
-   français, ne les montre pas : 18 avril (Anthiae), 27 avril (Egberti-Presbyteri), 16 mai (Simonis-Stock), 29 mai
-   (Mille-Quingentorum-Viginti-Quinque-Martyrum), 15 juin (Philippi-Nerii), 17 juin (Botulphi-Abbatis), 6 juillet (Petri-Pauli),
-   9 juillet (Willibaldi-Eystettensis), 29 juillet (Felicis-Secundi), 9 septembre (Petri-Claver), 25 septembre (Vincentii-Strambi),
-   3 octobre (Thomae-Herefordensis), 23 octobre (Petri-Paschasii), 14 novembre (Erconvaldi-Londinensis), 27 novembre
-   (Gregorii-Thaumaturgi), 26 décembre (Et-Alibi-Plurimorum). S'y ajoutent les 23, 24 et 29 février des années bissextiles.
-3. **Vigile de S. Matthias en année bissextile** : `Matthiae-2` n'est pas lue le 23 février de ces années-là. `martyrology()` ne connaît que le
-   jour du mois, non l'année.
+1. **Éloges que 1954 ne lit pas : retirés.** Chaque saint garde son éloge, français et latin, à son jour de 1954.
+
+   | Retiré | Clé | Version | Éloge gardé |
+   |---|---|---|---|
+   | 1er mai, S. Joseph artisan | `Joseph-Opificis` | 1955 | 19 mars |
+   | 3 juillet, S. Irénée | `Irenaei` | 1960 | 28 juin |
+   | 21 juillet, S. Laurent de Brindes | `Laurentii` | 1955 | 22 juillet |
+   | 8 octobre, SS. Serge, Bacchus, Marcel et Apulée | `Sergii-Bacchi` | 1960 | 7 octobre |
+
+   Partent aussi le renvoi vide du 1er janvier (`Octava-Nativitatis`) et les séparateurs « _ » des 6, 7 et 8 décembre, que l'app ne
+   montrait pas. Aucun jour ne reste vide ; aucune page ne renvoie à ces clés.
+2. **Éloges de la liste sans français : deux en latin seul, quatorze sans aucun texte.** La première rédaction de cet audit disait que
+   seize éloges de 1954 manquaient au français. C'était inexact : pour quatorze d'entre eux, la clé est dans la liste latine mais **la
+   section est vide en latin aussi**, et le Bréviaire livré ne les lit pas non plus.
+   - En latin seul, à leur place, avec la mention « Cet éloge n’a pas ici de traduction française » : 6 juillet, octave des saints Pierre
+     et Paul (`Petri-Pauli`) ; 29 juillet, S. Félix II (`Felicis-Secundi`).
+   - Sans texte, donc non montrés : 18 avril (Anthiae), 27 avril (Egberti-Presbyteri), 16 mai (Simonis-Stock), 29 mai
+     (Mille-Quingentorum-Viginti-Quinque-Martyrum), 15 juin (Philippi-Nerii), 17 juin (Botulphi-Abbatis), 9 juillet
+     (Willibaldi-Eystettensis), 9 septembre (Petri-Claver), 25 septembre (Vincentii-Strambi), 3 octobre (Thomae-Herefordensis),
+     23 octobre (Petri-Paschasii), 14 novembre (Erconvaldi-Londinensis), 27 novembre (Gregorii-Thaumaturgi), 26 décembre
+     (Et-Alibi-Plurimorum). Rien ne dit que le Martyrologe imprimé les lise ces jours-là : c'est à voir sur un exemplaire
+     (`A_FOURNIR.md`). Pierre Claver, Philippe Néri, Vincent Strambi, Pierre Paschase et Grégoire le Thaumaturge ont leur éloge un
+     autre jour (8 septembre, 26 mai, 1er janvier, 6 décembre, 17 novembre).
+3. **Février bissextile.** La vigile de S. Matthias n'est plus lue le 23 mais le 24 ; le 25 lit les éloges du 24, et ainsi jusqu'au 29.
+   Le 24 février n'avait aucun éloge. Les rubriques du 23 (« In anno Bissextili… ») ne sont pas des éloges et ne sont pas montrées.
+4. **Ordre.** Dix-neuf jours de l'année suivaient l'ordre du fichier français ; ils suivent celui de 1954 (1er mai : SS. Philippe et Jacques
+   d'abord). Jours : 1er, 2, 3, 4, 5, 13 et 18 janvier, 16 et 22 février, 28 avril, 1er, 3, 6 et 8 mai, 3 et 22 juillet, 1er et 3 août,
+   24 octobre.
+
+Contrôles : `test_martyrologe_1954.py` compare l'ordre et le texte latin de 360 jours à Prime du Bréviaire livré, que rend le code de Divinum
+Officium : identiques, à part 24 annonces de fêtes mobiles que Prime met en tête (« Domínica Septuagésima… »). `compare_2026.py` : 0 écart,
+les éloges retirés et ajoutés étant déclarés un par un.
+
+**Reste ouvert** : ces annonces de fêtes mobiles sont dans le Bréviaire, non dans le Martyrologe d'Aujourd'hui.
 
 ## Les 169 éloges, avant et après
 
