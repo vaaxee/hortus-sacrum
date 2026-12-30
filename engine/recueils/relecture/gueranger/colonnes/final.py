@@ -1,10 +1,18 @@
 """Texte final : res_*.pkl + mise au net + ret.txt -> final.json ; python3 final.py"""
-import pickle,glob,re,json
+import pickle,glob,re,json,sys
 def net(s):
     s=re.sub(r'([,;:.!?]) +([,;:.])(?!\.)(?= |\n|$)',lambda m: m[1] if m[1]==m[2] or m[1] in '!?;:' and m[2] in ',.' else m[0],s)
     s=re.sub(r'([,;:.])\1(?!\.)(?=[ \n]|$)',r'\1',s)
     s=re.sub(r'\.,(?= [a-zéèàæœê])',',',s); s=re.sub(r',\.(?= [A-ZÉÈÀÆŒ])','.',s)
     s=re.sub(r"\b(Jésus|Saints?|Saintes?|Notre|Très|Marie|Jean|(?:l')?Esprit|Vierge|Quatre|Charles|Sixte|Pont|Frères|Torre)- (?=[A-ZÉ])",r'\1-',s)
+    # titres courants et signatures de feuille, ornements, signes seuls
+    s=re.sub(r"(?:(?:L?E|IK) )?T(?:EMPS|IÎ\.MPS|Iî\.MPS|EMKS)[ .\\]*(?:APR[ÈE]S|\.?PRÈS) LA (?:l')?P?EN?TE(?:C[OÔ][A-Za-z]{2,3}\.?)?(?: ?(?:—|-) ?T\.? ?[IVl]+ ?[.,]?)?(?: \?ô)?",'',s)
+    s=re.sub(r"(?:(?:ES id )?(?:LE|Le|le) )?TEMPS PASCAL[.,]?(?: —)?",'',s)
+    s=re.sub(r"(?m)^(?:(?:[<*]?[CcfwtTA][tTlLiIV][A-Z<>iIlA»±ïjl]{0,4}|\(XlX|<ti>|<TiX) ?){4,}",'',s)
+    s=re.sub(r"(?:^|(?<=\n\n))(?:m\^|r\^|\^|_J|j>og|[;:!\\*]|T\. I+\.?|r|j|_\._)(?=\n\n|$)",'',s)
+    s=re.sub(r'\n{3,}','\n\n',s).replace('  ',' ')
+    s=re.sub(r"(page|pages) (\d*[oiO]\d*[oiO\d]*|[oi]+\d+)\b",lambda m: m[1]+' '+m[2].replace('o','0').replace('O','0').replace('i','1'),s)
+    s=re.sub(r"\b([Aa]\w*(?:t|e|a))- (t-(?:il|elle|on)\b)",r'\1-\2',s)
     return s
 def charge():
     D={}
@@ -33,4 +41,5 @@ def retouches(F):
             if g[2]>q: g[2]+=d
     print('retouches',n)
 if __name__=='__main__':
-    open('ret.txt','a').close(); F=charge(); retouches(F); json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
+    open('ret.txt','a').close(); F=charge()
+    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
