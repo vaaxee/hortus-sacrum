@@ -3,9 +3,11 @@ import { describe, expect, it } from 'vitest';
 import {
 	choisir,
 	choisirAvecMois,
+	cleDuMois,
 	clesDuJour,
 	entreesDuJour,
 	estOrdinaire,
+	moisDuLivre,
 	propresDuJour,
 	rangParcours,
 	ordreDeLecture,
@@ -103,6 +105,20 @@ describe('Palatin 1877, exercices pour le mois des morts (relus sur l’image)',
 	});
 });
 
+describe('Palatin 1877, 16 novembre : l’alinéa que l’imprimeur a composé deux fois (décision du 30 déc. 2026)', () => {
+	it('ne se lit qu’une fois, dans son meilleur état ; l’autre est noté en entier', () => {
+		const p = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-purgatoire-palatin.json', import.meta.url), 'utf-8')) as {
+			entrees: (Recueil['entrees'][number] & { note_interne?: string })[];
+		};
+		const { corps, note_interne } = p.entrees[15];
+		expect(corps.split('Oh ! mon cœur serait-il assez froid').length).toBe(2);
+		expect(corps).toContain('à si juste titre ma commisération ? rien que je ne sois capable de faire');
+		expect(corps).toContain('par ma tendre mère, la sainte Église.\n\nVotre sainte Église m’enseigne');
+		expect(note_interne).toContain('à si juste titre commisération ? rien qus je ne sois capable de faire');
+		expect(note_interne).toContain('la sainte Eglise. »');
+	});
+});
+
 describe('Berlioux 1888, mois des âmes du Purgatoire (relu en entier sur l’image)', () => {
 	const berlioux = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-purgatoire.json', import.meta.url), 'utf-8')) as Recueil;
 	it('chaque jour de novembre 2028 a son entrée, dans l’ordre du livre', () => {
@@ -121,7 +137,8 @@ describe('Berlioux 1888, mois des âmes du Purgatoire (relu en entier sur l’im
 			const sujet = (e.titre ?? '').split(' — ')[1];
 			if (sujet) expect(debut, e.cle ?? '').toContain(`${sujet}.\n\n`);
 			expect(debut, e.cle ?? '').toMatch(/(^|\n\n)1° .+\n\n2° .+$/);
-			for (const x of ['\n\nDEUXIÈME POINT. — ', '\n\nEXEMPLE.\n\n', '\n\nPRIÈRE.\n\n']) expect(e.corps.split(x).length, `${e.cle} ${x}`).toBe(2);
+			for (const x of ['\n\nDEUXIÈME POINT. — ', '\n\nEXEMPLE.\n\n', '\n\nPRIÈRE.\n\n'])
+				expect(e.corps.split(x).length, `${e.cle} ${x}`).toBe(2);
 			expect(`${e.titre}\n${e.corps}`, e.cle ?? '').not.toMatch(/\[\[|[|^~_■<>]|'|\p{Ll}-[\n ]/u);
 			for (const x of e.corps.split('\n\n').filter((s) => s.length > 200)) {
 				expect(vus.has(x), `${e.cle} ${x.slice(0, 60)}`).toBe(false);
@@ -166,14 +183,57 @@ describe('Lefebvre 1890, mois de saint Joseph (relu en entier sur l’image)', (
 describe('Lefebvre 1888, mois de Marie (relu en entier sur l’image)', () => {
 	const marie = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-marie.json', import.meta.url), 'utf-8')) as Recueil;
 	it('chaque jour de mai a exactement son entrée, dans l’ordre du livre', () => {
-		expect(marie.entrees.length).toBe(31);
-		marie.entrees.forEach((e, k) => {
+		marie.entrees.slice(0, 31).forEach((e, k) => {
 			const date = `2027-05-${String(k + 1).padStart(2, '0')}`;
 			expect(recueilDuMois(date)).toBe('mois-marie');
 			expect(choisirAvecMois(date, null, [], null, null, marie), date).toEqual([{ recueil: marie, entree: e }]);
 			expect(e.cle).toBe(`J:${k + 1}`);
 			if (k) expect(e.page, e.cle ?? '').toBeGreaterThan(marie.entrees[k - 1].page);
 		});
+	});
+	it('« Le 30 avril », ajouté, est au dernier rang du fichier et se lit avant le premier jour', () => {
+		// Les corrections de l'utilisateur tiennent au rang : aucun jour déjà livré ne change de place.
+		expect(marie.entrees.map((e) => e.cle)).toEqual([...Array.from({ length: 31 }, (_, k) => `J:${k + 1}`), 'J:0']);
+		const lus = ordreDeLecture(marie.entrees).map((i) => marie.entrees[i]);
+		expect(lus.map((e) => e.cle)).toEqual(Array.from({ length: 32 }, (_, k) => `J:${k}`));
+		expect(lus.map((e) => e.page)).toEqual([...new Set(lus.map((e) => e.page))].sort((a, b) => a - b));
+		const { titre, corps, page } = lus[0];
+		expect([titre, page]).toEqual(['Le 30 avril — Ouverture du mois de Marie', 13]);
+		expect(corps).toMatch(
+			/^\*Mensis iste vobis\.{4} primus erit in mensibus anni\.\*\n\nCe mois sera pour vous le premier des mois de l’année\./
+		);
+		expect(corps).toMatch(/agréable à son Cœur Immaculé\.\n\nSancta Maria,\n\nSancta Dei Genitrix,\n\nOra pro nobis\.$/);
+	});
+	it('le 30 avril, l’ouverture passe en tête et rien de ce que le jour propose ne disparaît (2027-2030)', () => {
+		type J = { date: string; tempora: string | null; est_fete_sanctorale: boolean };
+		const lire = <T>(p: string) => JSON.parse(readFileSync(new URL(`../../../data/${p}`, import.meta.url), 'utf-8')) as T;
+		const ha = lire<Recueil>('recueils/hamon.json');
+		const ch = lire<Recueil>('recueils/chaignon.json');
+		for (const a of [2027, 2028, 2029, 2030]) {
+			const annee = lire<J[]>(`calendar/${a - 1}-${a}.json`);
+			const jour = annee.find((j) => j.date === `${a}-04-30`)!;
+			expect(recueilDuMois(jour.date)).toBe('mois-marie');
+			const sans = choisir(jour.date, jour, annee, ha, ch);
+			const avec = choisirAvecMois(jour.date, jour, annee, ha, ch, marie);
+			expect(avec, jour.date).toEqual([{ recueil: marie, entree: marie.entrees[31] }, ...sans]);
+			expect(avec).toEqual(choisirAvecMois(jour.date, jour, annee, ha, ch, marie));
+			expect(new Set(avec.map((x) => x.entree.corps)).size, jour.date).toBe(avec.length);
+			// la veille n'a pas de livre du mois ; le 1er mai est au premier jour, le 30 mai au trentième
+			expect(recueilDuMois(`${a}-04-29`)).toBeUndefined();
+			for (const [d, cle] of [
+				['05-01', 'J:1'],
+				['05-30', 'J:30']
+			])
+				expect(choisirAvecMois(`${a}-${d}`, null, [], null, null, marie).map((x) => x.entree.cle)).toEqual([cle]);
+		}
+	});
+	it('le 30 avril : un recueil de l’utilisateur pour avril garde son trentième jour ; sans ouverture au fichier, rien d’un autre jour', () => {
+		const avril: Recueil = { ...marie, id: 'recueil-de-l-utilisateur' };
+		expect(choisirAvecMois('2027-04-30', null, [], null, null, avril).map((x) => x.entree.cle)).toEqual(['J:30']);
+		const ancien: Recueil = { ...marie, entrees: marie.entrees.slice(0, 31) };
+		expect(choisirAvecMois('2027-04-30', null, [], null, null, ancien)).toEqual([]);
+		expect([moisDuLivre('2027-04-29'), moisDuLivre('2027-04-30'), moisDuLivre('2027-05-30')]).toEqual([4, 5, 5]);
+		expect(cleDuMois('2027-04-30', 'mois-marie')).toBe('J:0');
 	});
 	it('chaque jour commence à son titre : l’épigraphe latine du livre, en tête ou sous le titre à plusieurs lignes', () => {
 		// Premiers mots de l'épigraphe de chaque jour, lus sur l'image.
@@ -208,7 +268,8 @@ describe('Lefebvre 1888, mois de Marie (relu en entier sur l’image)', () => {
 			'Non morieris, non',
 			'Non dabis sanctum',
 			'Quae est ista',
-			'Qui me invenerit'
+			'Qui me invenerit',
+			'Mensis iste vobis'
 		];
 		marie.entrees.forEach((e, k) => {
 			const [tete, suite] = e.corps.split('\n\n');
