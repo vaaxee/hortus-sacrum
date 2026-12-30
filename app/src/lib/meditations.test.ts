@@ -119,6 +119,74 @@ describe('Lefebvre 1890, mois de saint Joseph (relu en entier sur l’image)', (
 	});
 });
 
+describe('Lefebvre 1888, mois de Marie (relu en entier sur l’image)', () => {
+	const marie = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-marie.json', import.meta.url), 'utf-8')) as Recueil;
+	it('chaque jour de mai a exactement son entrée, dans l’ordre du livre', () => {
+		expect(marie.entrees.length).toBe(31);
+		marie.entrees.forEach((e, k) => {
+			const date = `2027-05-${String(k + 1).padStart(2, '0')}`;
+			expect(recueilDuMois(date)).toBe('mois-marie');
+			expect(choisirAvecMois(date, null, [], null, null, marie), date).toEqual([{ recueil: marie, entree: e }]);
+			expect(e.cle).toBe(`J:${k + 1}`);
+			if (k) expect(e.page, e.cle ?? '').toBeGreaterThan(marie.entrees[k - 1].page);
+		});
+	});
+	it('chaque jour commence à son titre : l’épigraphe latine du livre, en tête ou sous le titre à plusieurs lignes', () => {
+		// Premiers mots de l'épigraphe de chaque jour, lus sur l'image.
+		const debuts = [
+			'Noli metuere, non',
+			'Puer natus est',
+			'Et ego, in',
+			'Unam petii a',
+			'Ecce Virgo concipiet',
+			'Missus est angelus',
+			'Exsurgens autem Maria',
+			'Expectans expectavi Dominum',
+			'Et peperit filium',
+			'Transeamus usque Bethleem',
+			'Et intrantes domum',
+			'Ecce angelus Domini',
+			'Et postquam impleti',
+			'Remansit puer Jesus',
+			'Et descendit cum',
+			'Nonne hic est',
+			'Et Jesus proficiebat',
+			'Nuptiae factae sunt',
+			'Beatus venter qui',
+			'O vos omnes',
+			'Stabant juxta crucem',
+			'Fasciculus myrrhae, dilectus',
+			'Ego derelicta sum',
+			'Dominare nostri, tu',
+			'Secundum multitudinem dolorum',
+			'Non relinquam vos',
+			'Spiritus sanctus superveniet',
+			'Non morieris, non',
+			'Non dabis sanctum',
+			'Quae est ista',
+			'Qui me invenerit'
+		];
+		marie.entrees.forEach((e, k) => {
+			const [tete, suite] = e.corps.split('\n\n');
+			const epigraphe = tete.startsWith('[r]') ? suite : tete;
+			expect(epigraphe, e.cle ?? '').toMatch(/^\*.+\*$/);
+			expect(epigraphe.startsWith(`*${debuts[k]}`), `${e.cle} ${epigraphe}`).toBe(true);
+			// ni à la fin du jour d'avant
+			if (k) expect(marie.entrees[k - 1].corps.split('\n\n').slice(-6).join(' '), e.cle ?? '').not.toContain(debuts[k]);
+		});
+	});
+	it('ni repère de page, ni titre courant, ni reste de lecture machine, ni alinéa répété', () => {
+		const vus = new Set<string>();
+		for (const e of marie.entrees) {
+			expect(e.corps, e.cle ?? '').not.toMatch(/\[\[|\bJOUR\.|[|^~_■]|'|\p{Ll}-\n/u);
+			for (const a of e.corps.split('\n\n').filter((x) => x.length > 200)) {
+				expect(vus.has(a), `${e.cle} ${a.slice(0, 60)}`).toBe(false);
+				vus.add(a);
+			}
+		}
+	});
+});
+
 describe('novembre : Berlioux et Palatin alternent d’une année civile à l’autre (décision du 3 déc. 2026)', () => {
 	it('années paires Berlioux, impaires Palatin, tout le mois ; les autres mois inchangés', () => {
 		for (const j of ['01', '15', '27', '30']) {
