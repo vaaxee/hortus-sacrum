@@ -572,7 +572,13 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 
 - Les 302 pages du mois lues deux fois sur l'image (Lefebvre, 1888) ; neuf jours recoupés (4, 6, 13, 14, 17, 18, 19, 26, 28) ; rangs et clés inchangés. Montage :
   `engine/recueils/relecture/marie/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_MARIE_2026-12-30.md`.
-- Suite : Sacré-Cœur (le 23 juin manque), Palatin en entier, échantillon de 10 % pour Berlioux et le Précieux Sang.
+
+## Mois du Sacré-Cœur relu en entier (30 déc., branche `claude/mois-sacre-coeur-relecture`)
+
+- Les 313 pages imprimées du mois lues deux fois sur l'image (Lefebvre, 1869) ; le **23 juin**, qui manquait, est ajouté **au dernier rang** du recueil : aucun rang
+  ne bouge, et la table se lit dans l'ordre des jours (`ordreDeLecture`). Jours recoupés : 14, 17, 18, 19, 21, 22, 26. Montage :
+  `engine/recueils/relecture/sacre-coeur/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_SACRE_COEUR_2026-12-30.md`.
+- Suite : Palatin en entier, échantillon de 10 % pour Berlioux et le Précieux Sang.
 
 ## Reste à faire
 

@@ -39,3 +39,21 @@ test('corriger une entrée livrée, puis rétablir le texte livré', async ({ pa
 	await page.getByRole('button', { name: 'Rétablir le texte livré' }).click();
 	await expect(titre).toHaveText(livre!);
 });
+
+test('le 23 juin, ajouté à la fin du fichier, se lit entre le 22 et le 24', async ({ page }) => {
+	await page.goto('/recueils?r=mois-sacre-coeur');
+	const lignes = page.locator('.table li a');
+	await expect(lignes).toHaveCount(30);
+	await expect(lignes.nth(21)).toHaveText(/^Vingt-deuxième jour/);
+	await expect(lignes.nth(22)).toHaveText(/^Vingt-troisième jour/);
+	await expect(lignes.nth(23)).toHaveText(/^Vingt-quatrième jour/);
+	const titre = page.getByRole('heading', { level: 1 });
+	await lignes.nth(21).click();
+	await expect(titre).toHaveText(/^Vingt-deuxième jour/);
+	await page.getByRole('link', { name: 'suivante' }).click();
+	await expect(titre).toHaveText(/^Vingt-troisième jour/);
+	await page.getByRole('link', { name: 'suivante' }).click();
+	await expect(titre).toHaveText(/^Vingt-quatrième jour/);
+	await page.getByRole('link', { name: 'précédente' }).click();
+	await expect(titre).toHaveText(/^Vingt-troisième jour/);
+});
