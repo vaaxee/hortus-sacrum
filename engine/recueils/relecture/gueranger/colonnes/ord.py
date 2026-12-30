@@ -79,15 +79,43 @@ def colonne(ms,lig):
             v=sorted(z['x'] for z in L[max(0,q-4):q+6]); d=l['x']-v[len(v)//4]
             l['par']=d>=25 and p<22; p=d
     return L
+BORD={}
+if os.path.exists(D+'/bord.txt'):
+    for l in open(D+'/bord.txt'):
+        a,b,c,r=l.split(' ',3); r=eval(r)
+        if (int(a),int(b)) not in ((13,648),(14,213),(14,301)): BORD[(int(a),int(b))]=(c,r[0],r[1],r[2])
+def lat(b):
+    '''côté latin d'une bande, ou None si ce n'est pas une bande latin-français'''
+    x,y=b[2]; n=b[3]
+    if abs(x-y)>=.9 and x*y<0 or n<45 and abs(x-y)>=1.1: return 0 if x>y else 1
 class Scan:
     def __init__(s,n):
-        s.P=pages(n); s.a=aligner(n); s.c={}
+        s.n=n; s.P=pages(n); s.a=aligner(n); s.c={}
         s.base=[];t=0
         for pg in s.P: s.base.append(t); t+=sum(len(l['m']) for l in pg['l'])
+    def titre(s,mots,tete):
+        """la première rangée n'est un titre courant que si elle porte un numéro de page ou un titre répété dans le tome"""
+        if not hasattr(s,'T'):
+            c=collections.Counter()
+            for pg in s.P:
+                for l in pg['l'][:3]:
+                    x=''.join(cl(m[0]) for m in l['m']); x=re.sub(r'\d','',x)
+                    if len(x)>=6: c[x]+=1
+            s.T=[x for x,v in c.items() if v>=4]
+        if not tete: return tete
+        k=sorted(tete,key=lambda k:mots[k][1]); w=[mots[q][0].strip() for q in k]; x=re.sub(r'\d','',''.join(cl(v) for v in w))
+        num=any(re.fullmatch(r"[\dilIjJSoOyzZfqgG^'.,/\\-]{1,5}",v) for v in (w[0],w[-1])) and len(w)<=9
+        if num or any(difflib.SequenceMatcher(None,x,y,autojunk=False).ratio()>=.72 for y in s.T): return tete
+        return set()
     def page(s,i):
         """pour chaque mot de la page : None (pleine largeur) ou (bande, côté, ligne, rang, début de par., dernier de ligne)"""
         if i in s.c: return s.c[i]
-        mots,g,B,tete=gouttiere(s.P[i]); pl=[None]*len(mots); inf=[]; lig=[q for q,l in enumerate(s.P[i]['l']) for m in l['m']]
+        mots,g,B,tete=gouttiere(s.P[i])
+        z=BORD.get((s.n,i))
+        if z:
+            if g is None or z[0]=='bas' and not B: g=z[3]
+            if abs(g-z[3])<25: B=B+[(z[1],z[2])] if z[0]=='bas' else [(z[1],z[2])]+B
+        tete=s.titre(mots,tete); pl=[None]*len(mots); inf=[]; lig=[q for q,l in enumerate(s.P[i]['l']) for m in l['m']]
         for bi,(y0,y1) in enumerate(B):
             sc=[];
             for c in (0,1):
@@ -96,7 +124,7 @@ class Scan:
                 for li,l in enumerate(L):
                     for ri,k in enumerate(l['k']): pl[k]=(bi,c,li,ri,l['par'] and ri==0,ri==len(l['k'])-1)
                 sc.append(sum(max(-3,min(3,score(m[0].strip()))) for m in ms.values() if cl(m[0]))/max(1,len(ms)))
-            inf.append((y0,y1,sc))
+            inf.append((y0,y1,sc,sum(1 for k in range(len(mots)) if pl[k] and pl[k][0]==bi)))
         s.c[i]=(mots,g,pl,inf,tete); return s.c[i]
 if __name__=='__main__':
     n=int(sys.argv[1]);sc=Scan(n)

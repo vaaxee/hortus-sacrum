@@ -1,20 +1,35 @@
 """Refait l'ordre des passages mêlés. Sortie : corps nouveau, régions, mots ôtés (titres courants)."""
 from mel import *
+from fus import fusion,tranche,tranche2,abime,tess,kk,rat
 LET=re.compile(r'[^\W\d_]')
 def regions(sc,pages_):
     """régions (listes de bandes qui se suivent d'une page à l'autre), dans l'ordre du scan"""
     out=[]
     for i in pages_:
         mots,g,pl,inf,tete=sc.page(i); H=sc.P[i]['h']
-        for b,(y0,y1,(x,y)) in enumerate(inf):
-            if x*y>=0 or abs(x-y)<.9: continue
+        for b,(y0,y1,(x,y),_) in enumerate(inf):
+            if lat(inf[b]) is None: continue
             avant=[k for k in range(len(mots)) if k not in tete and pl[k] is None and mots[k][4]<=y0+8 and cl(mots[k][0])]
             if out and out[-1][-1][0]==i-1 and out[-1][-1][2] and b==0 and not avant: r=out[-1]
             else: r=[]; out.append(r)
             sous=[k for k in range(len(mots)) if pl[k] is None and mots[k][2]>=y1-8 and cl(mots[k][0]) and k not in tete]
             fin=b==len(inf)-1 and (not sous or (min(mots[k][2] for k in sous)>.80*H and len(sous)<45))
-            r.append((i,b,fin,0 if x>y else 1))   # côté latin
+            r.append((i,b,fin,lat(inf[b])))   # côté latin
     return out
+from geom import egal,tranche3,fusion_geo,valeurs,CPT
+from regles import DEC,DECR,net,connu
+from fus import cl,lex
+PERD=[]; jour=[]; MAL=[]; RESTE=[]
+def boite(sc,i,b,c):
+    mots,g,pl,inf,_=sc.page(i); y0,y1,*_=inf[b]; ms=[mots[k] for k in range(len(mots)) if pl[k] and pl[k][:2]==(b,c)]
+    return (max(0,min(m[1] for m in ms)-12) if c==0 else max(int(g)+5,min(m[1] for m in ms)-10)),y0-8
+def lieu(sc,k,o,pl):
+    if len(o)>8 and o[8]: return o[8]
+    if o[2] is not None and pl[o[2]]:
+        p=pl[o[2]]; m=sc.page(p[0])[0][p[1]]; return (p[0],m[1],m[2],m[3],m[4])
+    if len(o)>6 and o[6]:
+        x,y=boite(sc,*k); a=o[6]; return (k[0],x+a[0]//2,y+a[1]//2,x+(a[0]+a[2])//2,y+(a[1]+a[3])//2)
+    return None
 def refaire(sc,e,texte,tout=False):
     t,pl=places(sc,e); n=len(t); ps=[p[0] for p in pl if p]
     if not ps: return texte,[],[]
@@ -58,7 +73,8 @@ def refaire(sc,e,texte,tout=False):
     for a,z,r,m in et:
         if gr and a<=gr[-1][1]: gr[-1][1]=max(z,gr[-1][1]); gr[-1][2].append((r,m))
         else: gr.append([a,z,[(r,m)]])
-    out=[];der=0;info=[];ote=[]
+    VAL={}
+    out=[];der=0;info=[];ote=[];del jour[:],MAL[:],RESTE[:]
     def sep(q): return texte[(t[q-1][1] if q else 0):t[q][0]]
     for a,z,rs in gr:
         if len(rs)==1 and rs[0][1]<=2 and not tout: continue
@@ -91,20 +107,53 @@ def refaire(sc,e,texte,tout=False):
                 items.append((o,q)); continue
             prec=ordre(q); items.append((prec,q))
         items.sort(key=lambda x:(x[0],x[1]))
-        s='';p=None
+        bl=[]
         for o,q in items:
-            w=texte[t[q][0]:t[q][1]]
-            if p is None: s=w
+            c=(o[0],o[1],o[2],o[3],o[4],o[5]) if o[1]%2 and o[2]==0 else (o[0],o[1],o[2],o[4],-1,-1)
+            if not bl or bl[-1][0]!=c: bl.append([c,[],None])
+            bl[-1][1].append((o,q))
+        mot=lambda q: texte[t[q][0]:t[q][1]]
+        for B in bl:
+            c=B[0]
+            if c[4]<0: continue
+            i,b=c[4],c[5]; r=next(x for x in range(len(REG)) if (i,b) in [(y[0],y[1]) for y in REG[x]]); lat=next(y[3] for y in REG[r] if (y[0],y[1])==(i,b))
+            T=tess(sc.n,(i,b,lat if c[3]==0 else 1-lat))
+            B.append(lat if c[3]==0 else 1-lat)
+            if T:
+                if i not in VAL: VAL[i]=valeurs(sc,i,texte,t,pl)
+                x0,y0=boite(sc,i,b,B[3]); B[2]=fusion_geo(sc,i,b,B[3],T,VAL[i],x0,y0,c[3]==0,tess(sc.n,(i,b,B[3]),'u',2/3))
+                E_=collections.Counter(kk(o[k]) for o in B[2] for k in (1,3)); PERD.extend((sc.n,e,i,mot(q)) for _,q in B[1] if len(kk(mot(q)))>3 and not E_[kk(mot(q))] and lex(mot(q),c[3]==0))
+        s='';prec=None
+        for B in bl:
+            c=B[0]; groupe=c[:4]; lg=c[3]==0
+            if B[2] is None:
+                mots_=[(mot(q),None if k==0 or B[1][k-1][1]!=q-1 else sep(q),False) for k,(o,q) in enumerate(B[1])]
             else:
-                po,pq=p; bloc=lambda o:(o[0],o[1],o[2],o[3]) if o[2]==0 and o[1]%2 else (o[0],o[1],o[2],o[4])
-                if bloc(o)!=bloc(po): s+='\n\n'+w
-                elif o[1]%2==0 or o[2]==1: s+=(sep(q) if pq==q-1 else ' ')+w
-                else:
-                    ligne=o[4:7]!=po[4:7]
-                    if ligne and re.search(r'\w-$',s) and w[:1].islower(): s=s[:-1]+w
-                    elif ligne and U[q][0]=='r' and U[q][4] and re.search(r"[.!?:;»]\W*$",s): s+='\n\n'+w
-                    else: s+=' '+w
-            p=(o,q)
+                mots_=[]; X=B[2]; mal=abime(X,lg); tri=os.path.exists(f'{D}/x{sc.n:02d}/u{c[4]}_{c[5]}_{B[3]}.tsv')
+                if mal: MAL.append((c[4],c[5],lg))
+                for k,o in enumerate(X):
+                    if o[0].startswith('reste') and not o[1]: continue
+                    v,cla=tranche3(o,lg) if tri else tranche2(o,lg) if mal else tranche(o,X[k-1] if k else None,X[k+1] if k+1<len(X) else None,lg)
+                    L=lieu(sc,(c[4],c[5],B[3]),o,pl); K=(sc.n,e)+tuple(L or ()); dk=DEC.get(K) or DEC.get(K+(v,))
+                    if dk and (dk[2],dk[3]) in ((o[1],o[3]),('',o[3]),(o[1],''),(v,'')): v=dk[0]; cla='vu' if dk[1] else 'proposé'
+                    if cla and cla!='sûr': jour.append((cla,c[4],c[5],'latin' if lg else 'français',o[1] if not o[0].startswith('ajout') else '',o[3],v,round(o[4]),' '.join(x[1] for x in X[max(0,k-4):k+5]),L))
+                    if v: mots_.append([v,None,o[5],'reste' if o[0].startswith('reste') else 'ajout' if o[0].startswith('ajout') else 'sûr' if cla in('vu','sûr') or cla=='ajouté' or cla=='corrigé' and len(o)>7 and egal(v,o[7]) or o[4]>=75 and o[1] and cl(o[1])==cl(o[3]) else '',L])
+                mots_=net(mots_,lg)
+                for m in mots_:
+                    d=DECR.get((sc.n,e)+tuple(m[4] or ())+(m[0],))
+                    if d is not None: m[0]=d; m[3]='sûr'
+                mots_=[m for m in mots_ if m[0]]
+                for k,m in enumerate(mots_):
+                    if m[3]=='lig' or m[3]!='sûr' and not connu(m[0],lg): RESTE.append((m[0],lg,c[4],m[4],' '.join(x[0] for x in mots_[max(0,k-5):k+6])))
+                mots_=[m[:3] for m in mots_]
+            for k,(w,sp,par) in enumerate(mots_):
+                if not s: s=w
+                elif k==0 and groupe!=prec: s+='\n\n'+w
+                elif sp is not None: s+=sp+w
+                elif re.search(r'[^\W\d_]-$',s) and w[:1].islower(): s=s[:-1]+w
+                elif par and re.search(r"[.!?:;»]\W*$",s): s+='\n\n'+w
+                else: s+=' '+w
+                prec=groupe
         out.append(texte[der:t[a][0]]+s); der=t[z][1]
         info.append((a,z,[(REG[r][0][0],REG[r][-1][0],m) for r,m in rs],s))
     out.append(texte[der:])
@@ -117,3 +166,4 @@ if __name__=='__main__':
         d=sac(E[e]['corps']); d.subtract(sac(x)); d.subtract(sac(''.join(w for _,w in ote)))
         print('=====',n,e,E[e]['cle'],E[e]['titre'],'| lettres',{k:v for k,v in d.items() if v},'| ôtés:',' '.join(w for _,w in ote))
         for a,z,rs,s in info: print('---',a,z,rs);print(s)
+        for x in jour: print(x)

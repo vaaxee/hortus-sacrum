@@ -1,6 +1,8 @@
 import pickle,os,subprocess,sys
 from concurrent.futures import ThreadPoolExecutor
-D=os.path.dirname(os.path.abspath(__file__)); res,pg=pickle.load(open(D+'/res.pkl','rb'))
+D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D)
+from dec import tous
+res=tous()
 pg={(k[0],i) for k,v in res.items() if not v[2] for *_,rs,s in v[3] for p,q,m in rs for i in range(p,q+1)}
 def f(a):
     n,i=a; o=f'{D}/x{n:02d}/n{i}.jpg'
