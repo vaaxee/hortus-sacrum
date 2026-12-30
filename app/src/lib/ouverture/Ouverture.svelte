@@ -211,6 +211,12 @@
 	/** Le même compte que la liste du jour (« 0 / 12 ») : ses lignes, et « Lectures du jour » pour une. */
 	const compte = $derived(decompte(duJour, () => 0, jr && etatDesLectures(jr, {}, corps)));
 	const dureeDuJour = $derived(duJour.reduce((n, l) => n + minutesDeLaLigne(l, corps), 0));
+	/** La durée est celle des prières ; les lectures, dites à part, font la ligne de plus que la liste compte. */
+	const bilanDuJour = $derived(
+		`${duJour.length} prières` +
+			(dureeDuJour > 0 ? `, environ ${enMinutes(dureeDuJour)}` : '') +
+			(compte.total > duJour.length ? `, et les lectures du jour. La liste compte ${compte.total} lignes à cocher.` : '.')
+	);
 	const change = $derived.by(() => {
 		if (!jr || !sans) return [];
 		void seuil;
@@ -436,8 +442,7 @@
 						<h1 tabindex="-1">Votre journée</h1>
 						{#if jr}
 							<p class="chapo">
-								Aujourd’hui, {dateLongue}&nbsp;: {compte.total} prières{#if compte.total > duJour.length}, lectures du jour comprises{/if}{#if dureeDuJour > 0},
-									environ {enMinutes(dureeDuJour)}{/if}.
+								Aujourd’hui, {dateLongue}&nbsp;: {bilanDuJour}
 							</p>
 						{/if}
 						{#if rienDit}

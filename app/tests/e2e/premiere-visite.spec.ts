@@ -87,8 +87,8 @@ test('« Votre journée » et la liste du jour donnent le même compte', async (
 		await expect(page.getByText(`${i} sur 7`, { exact: true })).toBeVisible();
 		await ecran.getByRole('button', { name: 'Passer' }).click();
 	}
-	const phrase = await ecran.getByText('lectures du jour comprises').innerText();
-	const annonce = /(\d+) prières, lectures du jour comprises/.exec(phrase)![1];
+	const phrase = await ecran.getByText('et les lectures du jour').innerText();
+	const annonce = /La liste compte (\d+) lignes à cocher/.exec(phrase)![1];
 	await ecran.getByRole('button', { name: 'Continuer' }).click();
 	await ecran.getByRole('button', { name: 'Continuer sans compte' }).click();
 	await ecran.getByRole('button', { name: 'Entrer au jardin' }).click();
