@@ -33,6 +33,9 @@ rechargée (la nouvelle version s'installait derrière, seul un bandeau en haut 
   Calendrier ; jamais d'elle-même sur une prière, une lecture ou une saisie, et une seule tentative par version (pas de boucle) ;
 - l'installation reprend ce qui n'a pas changé (nom à empreinte, ETag) et continue où elle a été coupée ;
 - `vercel.json` (deux copies, `app/` et `app/static/`) : un fichier de l'app disparu donne 404, non plus la page d'accueil.
+- Dans les deux : `git.deploymentEnabled` : les branches `claude/…` n'ont plus d'aperçu Vercel (30 déc. 2026). Ils usaient le quota
+  quotidien de mises en ligne (124 aperçus sur 155 en 24 h). Avant de fusionner : la chaîne du skill `hortus-qa` en local ; après : l'état
+  Vercel de `main`.
 Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée, prière en cours, note en cours de saisie).
 
 ## Architecture en bref
