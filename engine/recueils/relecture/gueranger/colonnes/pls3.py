@@ -1,4 +1,6 @@
-import json,sys
+import json,sys,re
+from regles import connu
+def sure(r): return bool(re.fullmatch(r'[a-zæœ]*[æœ][a-zæœ]*',r[0])) and r[4].split('|')[0] in('doute','lig') and connu(r[0],r[1])   # æ, œ : 0 faute sur 80 vérifiés
 from dec import *; from PIL import Image,ImageDraw,ImageFont
 if sys.argv[1]=='fige':
     out=[]
@@ -8,7 +10,7 @@ if sys.argv[1]=='fige':
     for f in sys.argv[2:]: R.update(pickle.load(open(f'res_{f}.pkl','rb'))[0])
     for k,v in sorted(R.items()):
         for r in v[8]:
-            if r[3] and (tuple(k)+tuple(r[3]),r[0]) not in vu: out.append([list(k)+list(r[3]),[r[0],r[1],r[4]]])
+            if r[3] and not sure(r) and (tuple(k)+tuple(r[3]),r[0]) not in vu: out.append([list(k)+list(r[3]),[r[0],r[1],r[4]]])
     json.dump(out,open('cas_S.json','w'),ensure_ascii=False); print(len(out)); sys.exit()
 X=json.load(open('cas_S.json')); F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',14)
 for g in map(int,sys.argv[1:]):

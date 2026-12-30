@@ -19,7 +19,7 @@ def regions(sc,pages_):
 from geom import egal,tranche3,fusion_geo,valeurs,CPT
 from regles import DEC,DECR,net,connu,SIGNE
 from fus import cl,lex
-PERD=[]; jour=[]; MAL=[]; RESTE=[]; HORS=[]
+PERD=[]; jour=[]; MAL=[]; RESTE=[]; HORS=[]; DOUBLE=[]
 def boite(sc,i,b,c):
     mots,g,pl,inf,_=sc.page(i); y0,y1,*_=inf[b]; ms=[mots[k] for k in range(len(mots)) if pl[k] and pl[k][:2]==(b,c)]
     return (max(0,min(m[1] for m in ms)-12) if c==0 else max(int(g)+5,min(m[1] for m in ms)-10)),y0-8
@@ -143,6 +143,11 @@ def refaire(sc,e,texte,tout=False):
                 for m in mots_:
                     d=DECR.get((sc.n,e)+tuple(m[4] or ())+(m[0],))
                     if d is not None: m[0]=d; m[3]='sûr'
+                mots_=[m for m in mots_ if m[0]]
+                for k in range(len(mots_)-1):      # mot rendu deux fois par deux lignes qui se touchent
+                    m,m2=mots_[k],mots_[k+1]
+                    if 'doute' in (m[3],m2[3]) and len(cl(m[0]))>1 and cl(m[0])==cl(m2[0]) and cl(m[0]) not in ('nous','vous','sanctus','alleluia','saint','kyrie','amen'):
+                        j=k if m[3]=='doute' else k+1; DOUBLE.append((sc.n,e,c[4],m[0],' '.join(x[0] for x in mots_[max(0,k-3):k+5]))); mots_[j]=['']+list(mots_[j][1:])
                 mots_=[m for m in mots_ if m[0]]
                 for k,m in enumerate(mots_):
                     sg=(k==0 or mots_[k-1][0].rstrip()[-1:] in '.:;!?»*,') and k+1<len(mots_) and mots_[k+1][0][:1].isupper() and SIGNE.match(m[0]) and m[4] and (sc.n,e)+tuple(m[4])+(m[0],) not in DECR
