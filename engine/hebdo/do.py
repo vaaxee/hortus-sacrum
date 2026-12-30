@@ -10,6 +10,8 @@ import os
 import re
 from pathlib import Path
 
+from office import lire
+
 ROOT = Path(__file__).resolve().parents[2]
 BASE = Path(os.environ.get("HEBDO_DO", ROOT / "vendor" / "do" / "web" / "www"))
 
@@ -293,6 +295,37 @@ def martyrology(md: str, lang: str = "Francais") -> list[tuple[str, str]]:
     _, secs = parse(BASE / "horas" / lang / "Martyrologium" / f"{md}.txt")
     return list({k: " ".join(l.strip() for l in b if l.strip())
                  for k, c, b in secs if k != "Titulus" and (not c or cond_true(c))}.items())
+
+
+RENVOI = re.compile(r"^@(?:Martyrologium/(\d\d-\d\d))?:([\w-]+)\s*$")
+RUBRIQUE_SEULE = re.compile(r"^/:.*:/$", re.S)
+
+
+def liste_1954(annee: int, md: str) -> list[tuple[str, str]]:
+    """La liste des éloges que 1954 lit ce jour-là, (jour du fichier, clé), dans son ordre : la section [Martyrologium] du
+    fichier latin, avec ses conditions d'années (« anno bissextili ») et de rubriques, lues par le lecteur de l'Office."""
+    c = lire.Contexte(annee, int(md[:2]), int(md[3:]), 0, "")
+    _, secs = parse(BASE / "horas" / "Latin" / "Martyrologium" / f"{md}.txt")
+    lignes = next((b for k, cond, b in secs if k == "Martyrologium"), [])
+    out = []
+    for l in lire.conditions(lignes, c):
+        if l.strip():
+            m = RENVOI.match(l)
+            if not m:
+                raise ValueError(f"Martyrologe {md} : ligne non lue « {l} »")
+            out.append((m.group(1) or md, m.group(2)))
+    return out
+
+
+def martyrologe_1954(annee: int, md: str) -> list[tuple[str, str, str | None]]:
+    """(clé, français, latin) des éloges de 1954. Sans français, le latin reste seul ; sans aucun texte dans la source, ou
+    quand la section n'est qu'une rubrique (/: … :/), l'éloge n'est pas rendu."""
+    out = []
+    for jour, cle in liste_1954(annee, md):
+        fr, la = (dict(martyrology(jour, lang)).get(cle) for lang in ("Francais", "Latin"))
+        if (fr or la) and not RUBRIQUE_SEULE.match(la or ""):
+            out.append((cle, fr or "", la))
+    return out
 
 
 def martyrology_title(md: str, lang: str = "Francais") -> str | None:
