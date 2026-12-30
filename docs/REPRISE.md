@@ -578,7 +578,12 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 - Les 313 pages imprimées du mois lues deux fois sur l'image (Lefebvre, 1869) ; le **23 juin**, qui manquait, est ajouté **au dernier rang** du recueil : aucun rang
   ne bouge, et la table se lit dans l'ordre des jours (`ordreDeLecture`). Jours recoupés : 14, 17, 18, 19, 21, 22, 26. Montage :
   `engine/recueils/relecture/sacre-coeur/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_SACRE_COEUR_2026-12-30.md`.
-- Suite : Palatin en entier, échantillon de 10 % pour Berlioux et le Précieux Sang.
+
+## Palatin (novembre, années impaires) relu en entier (30 déc., branche `claude/mois-palatin-relecture`)
+
+- Les 188 pages du mois lues deux fois sur l'image ; rangs, clés et pages inchangés, aucun jour recoupé. Montage : `engine/recueils/relecture/palatin/monter.py` depuis
+  `texte/Pnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_PALATIN_2026-12-30.md`.
+- Suite : Berlioux en entier (9 pages fautives sur 29 contrôlées) ; Précieux Sang contrôlé en entier, une faute.
 
 ## Reste à faire
 
