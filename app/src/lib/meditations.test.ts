@@ -86,6 +86,21 @@ describe('Palatin 1877, exercices pour le mois des morts (relus sur l’image)',
 			expect(e.corps, e.cle ?? '').not.toMatch(/⟦|MOIS DES MORTS/);
 		});
 	});
+	it('chaque jour de novembre 2027 a son entrée, commence à son numéro ou à son titre, sans reste de lecture machine ni alinéa répété', () => {
+		const p = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-purgatoire-palatin.json', import.meta.url), 'utf-8')) as Recueil;
+		const vus = new Set<string>();
+		p.entrees.forEach((e, k) => {
+			const date = `2027-11-${String(k + 1).padStart(2, '0')}`;
+			expect(choisirAvecMois(date, null, [], null, null, p), date).toEqual([{ recueil: p, entree: e }]);
+			if (k) expect(e.page, e.cle ?? '').toBeGreaterThan(p.entrees[k - 1].page);
+			expect(e.corps, e.cle ?? '').toMatch(k === 29 ? /^En ce dernier jour du mois/ : /^(#### [IV]+\.\n\n)?### Considérations\n\n/);
+			expect(`${e.titre}\n${e.corps}`, e.cle ?? '').not.toMatch(/\[\[|[|^~_■<>]|'|\p{Ll}-\n|(^|[ \n])(À|à) (mon|ma) (Dieu|Jésus|Mère),/u);
+			for (const a of e.corps.split('\n\n').filter((x) => x.length > 200)) {
+				expect(vus.has(a), `${e.cle} ${a.slice(0, 60)}`).toBe(false);
+				vus.add(a);
+			}
+		});
+	});
 });
 
 describe('Lefebvre 1890, mois de saint Joseph (relu en entier sur l’image)', () => {
