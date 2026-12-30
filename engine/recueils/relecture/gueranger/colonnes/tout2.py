@@ -22,6 +22,8 @@ print('PERDUS',len(ref.PERD),ref.PERD[::12])
 
 import geom
 print('DES',len(geom.DES)); pickle.dump(geom.DES,open('des_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
+pickle.dump(ref.HOTE,open('hote_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
+print('JOINT',ref.JOINT)
 pickle.dump(ref.HORS,open('hors_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
 
 print('DOUBLE',len(ref.DOUBLE)); [print('  ',*x) for x in ref.DOUBLE]

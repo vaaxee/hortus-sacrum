@@ -20,7 +20,7 @@ from geom import egal,tranche3,fusion_geo,valeurs,CPT
 from regles import DEC,DECR,net,connu,SIGNE
 from fus import cl,lex
 import pose; POSE=not os.environ.get('SANS_POSE')
-PERD=[]; jour=[]; MAL=[]; RESTE=[]; HORS=[]; DOUBLE=[]; BLOCS=[]
+PERD=[]; jour=[]; MAL=[]; RESTE=[]; HORS=[]; HOTE=[]; JOINT=[]; DOUBLE=[]; BLOCS=[]
 def boite(sc,i,b,c):
     mots,g,pl,inf,_=sc.page(i); y0,y1,*_=inf[b]; ms=[mots[k] for k in range(len(mots)) if pl[k] and pl[k][:2]==(b,c)]
     return (max(0,min(m[1] for m in ms)-12) if c==0 else max(int(g)+5,min(m[1] for m in ms)-10)),y0-8
@@ -128,7 +128,22 @@ def refaire(sc,e,texte,tout=False):
         for B in bl:
             c=B[0]; groupe=c[:4]; lg=c[3]==0
             if B[2] is None:
-                HORS.append((sc.n,e,c[0],' '.join(mot(q) for _,q in B[1])))
+                HORS.append((sc.n,e,c[0],' '.join(mot(q) for _,q in B[1]),[(pl[q][0],)+tuple(sc.page(pl[q][0])[0][pl[q][1]][1:5]) if pl[q] else None for _,q in B[1]]))
+                # mots de l'ancienne lecture pris dans la région des colonnes (déjà relue) ou dans le titre courant : ôtés
+                cl_=''
+                for _,q in B[1]:
+                    if not pl[q]: cl_+='?'; continue
+                    if U[q][0]=='p' and U[q][2]==99: cl_+='o'; continue
+                    b_=sc.page(pl[q][0])[0][pl[q][1]]; y_=(b_[2]+b_[4])/2
+                    cl_+='B' if any(v[0]-6<=y_<=v[1]+6 for v in sc.page(pl[q][0])[3]) else 'h' if b_[2]<.09*sc.P[pl[q][0]]['h'] else 'o'
+                f_=list(cl_)
+                for k in range(len(f_)):
+                    if f_[k]=='?':
+                        av=next((cl_[j] for j in range(k-1,-1,-1) if cl_[j]!='?'),None); ap=next((cl_[j] for j in range(k+1,len(cl_)) if cl_[j]!='?'),None)
+                        if (av or ap or 'o')!='o' and (ap or av or 'o')!='o': f_[k]='b'
+                HOTE.append((sc.n,e,c[0],[(mot(q),f_[k]) for k,(_,q) in enumerate(B[1])]))
+                B[1]=[x for k,x in enumerate(B[1]) if f_[k] in 'o?']
+                if not B[1]: continue
                 mots_=[(mot(q),None if k==0 or B[1][k-1][1]!=q-1 else sep(q),False) for k,(o,q) in enumerate(B[1])]
             else:
                 mots_=[]; X=B[2]; mal=abime(X,lg); tri=os.path.exists(f'{D}/x{sc.n:02d}/u{c[4]}_{c[5]}_{B[3]}.tsv')
@@ -153,7 +168,7 @@ def refaire(sc,e,texte,tout=False):
                 for k,m in enumerate(mots_):
                     sg=(k==0 or mots_[k-1][0].rstrip()[-1:] in '.:;!?»*,') and k+1<len(mots_) and mots_[k+1][0][:1].isupper() and SIGNE.match(m[0]) and m[4] and (sc.n,e)+tuple(m[4])+(m[0],) not in DECR
                     if sg or m[3] in('lig','doute') or m[3]!='sûr' and not connu(m[0],lg): RESTE.append((m[0],lg,c[4],m[4],m[3]+'|'+' '.join(x[0] for x in mots_[max(0,k-5):k+6])))
-                if POSE: mots_=pose.tirer(sc.n,c[4],c[5],B[3],pose.ponctuer(sc.n,c[4],c[5],B[3],pose.corriger(sc.n,c[4],c[5],B[3],pose.inserer(sc.n,c[4],c[5],B[3],pose.poser(sc.n,c[4],c[5],B[3],mots_)))))
+                if POSE: mots_=pose.dedoubler(sc.n,pose.tirer(sc.n,c[4],c[5],B[3],pose.ponctuer(sc.n,c[4],c[5],B[3],pose.corriger(sc.n,c[4],c[5],B[3],pose.inserer(sc.n,c[4],c[5],B[3],pose.poser(sc.n,c[4],c[5],B[3],mots_))))))
                 BLOCS.append((sc.n,e,c[4],c[5],B[3],lg,[(m[0],m[4],m[3]) for m in mots_]))
                 mots_=[m[:3] for m in mots_]
             for k,(w,sp,par) in enumerate(mots_):

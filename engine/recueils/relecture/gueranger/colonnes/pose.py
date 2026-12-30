@@ -68,6 +68,21 @@ def tirer(n,i,b,c,M):
                 if t==r[5]: M[k:z+1]=[[r[6],m[1],m[2],'vu',m[4]]]; break
         else: PV.append(r)
     return M
+DD={}
+if os.path.exists(D+'/dbl.json') and not os.environ.get('SANS_P'):
+    for n,a,x,b,y in json.load(open(D+'/dbl.json')): DD[(n,tuple(a or ()),x,tuple(b or ()),y)]=1
+def dedoubler(n,M):
+    k=0
+    while k<len(M)-1:
+        a,b=M[k],M[k+1]
+        if DD.get((n,tuple(a[4] or ()),a[0],tuple(b[4] or ()),b[0])):
+            p=re.search(r'[.,;:!? ]*$',b[0])[0]
+            if ' ' in b[0].strip() and not re.match(r'\S+ [;:!?]$',b[0]): b[0]=b[0].split(' ',1)[1]
+            else:
+                if p and a[0][-1:].isalpha(): a[0]+=p
+                del M[k+1]; continue
+        k+=1
+    return M
 def corriger(n,i,b,c,M):
     for q,x,v,av,ap in CORR.get((n,i,b,c),[]):
         P=x[11]; bo=tuple(x[8]) if x[8] else None
