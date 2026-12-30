@@ -126,7 +126,7 @@ def _titre_jour(n: int) -> str:
 def main() -> None:
     dest = RACINE / "data" / "recueils"
     # Relus en entier sur l'image depuis : ce découpage automatique ne doit plus les réécrire.
-    relus = {"mois-joseph"}
+    relus = {"mois-joseph", "mois-marie"}
     for rid, (ident, mois, titre, auteur, an) in RECUEILS.items():
         if rid in relus:
             continue
