@@ -23,7 +23,9 @@ mots=lambda s:[(m[0],m.start(),m.end()) for m in re.finditer(r'\S+',s)]
 court=lambda s,n=260:(s if len(s)<=n else s[:n*3//5]+' […] '+s[-n*2//5:]).replace('\n',' ⏎ ').replace('\t',' ')
 if __name__=='__main__':
     V={}; L=[]; B=collections.defaultdict(lambda:[0,0,0])
+    PRETS=set(os.environ.get('TOMES','1 3 4 8 9 10 11 15').split())   # tomes entièrement relus ; « 12:38 » pour une seule lecture
     for t,e,k,ti,x,s in F:
+        if str(t) not in PRETS and f'{t}:{e}' not in PRETS: continue
         d=V.setdefault(t,json.load(open(f'{D}v{t:02d}.json'))); y=d['entrees'][e]
         o=json.load(open(f'orig/v{t:02d}.json'))['entrees'][e]
         assert y['cle']==k and y['titre']==ti and 'source' not in y and y['corps'] in (o['corps'],x),(t,e)
@@ -33,7 +35,6 @@ if __name__=='__main__':
             if op=='equal': continue
             if G and i-G[-1][1]<25: G[-1][1]=j; G[-1][3]=v
             else: G.append([i,j,u,v])
-        pv={g[0]:g for g in s}; prev=next((p for p in (page(t,x,q,q+600,10**6//2) if 0 else None for q in ()) if p),None)
         P=[pages(t).get(cl(x[q:q+40])[:14]) for q in range(0,len(x),60)]; P=[p for p in P if p is not None]; med=sorted(P)[len(P)//2] if P else 0
         for i,j,u,v in G:
             ao,az=(a[i][1] if i<len(a) else len(o['corps'])),(a[j-1][2] if j>i else a[i][1] if i<len(a) else len(o['corps']))
@@ -45,6 +46,6 @@ if __name__=='__main__':
         f.write('tome\tpage\tlecture\ttitre\tavant\taprès\n')
         for l in L: f.write('\t'.join(map(str,l))+'\n')
     for t in sorted(B): print(t,B[t])
-    print(len(F),len(L),'sans page',sum(l[1]=='?' for l in L),os.path.getsize('sortie/liste.tsv'))
+    print(sum(b[0] for b in B.values()),len(L),'sans page',sum(l[1]=='?' for l in L),os.path.getsize('sortie/liste.tsv'))
     if '--ecrire' in sys.argv:
         for t,d in V.items(): open(f'{D}v{t:02d}.json','w').write(json.dumps(d,ensure_ascii=False))
