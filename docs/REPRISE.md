@@ -190,6 +190,10 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Test** : `tests/e2e/hors-ligne.spec.ts`.
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
+- **Première visite (30 déc., branche `claude/premiere-visite`)** : l'attente est écrite dans `app.html`, sans script ; à la
+  première visite, le service worker s'installe après l'ouverture de l'app (`lib/hors-ligne.ts` : l'enregistrement de SvelteKit est
+  coupé dans `vite.config.ts`). Un fichier manquant faute de réseau se dit (`PasEncoreLa.svelte`), et n'est plus pris pour un jour
+  sans texte. Mesures et détails : `docs/audits/PREMIERE_VISITE_2026-12-30.md`.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 

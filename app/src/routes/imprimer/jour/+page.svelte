@@ -70,7 +70,7 @@
 			<h1><span class="pastille" style="--p: {teinte(jour)}"></span>{jour.office}</h1>
 			<p class="rang">
 				{rangLisible(jour)}{#if jour.commemoraisons.length}
-					{' '}— comm. {jour.commemoraisons.join(' ; ')}{/if}
+					{` — comm. ${jour.commemoraisons.join(' ; ')}`}{/if}
 			</p>
 			{#if jour.jeune_abstinence}<p class="rub">{jour.jeune_abstinence.libelle}</p>{/if}
 			{#each fetes as f, i (i)}<p class="rub">✦ {f.titre}</p>{/each}
@@ -88,9 +88,9 @@
 					{#each el as l (l.id)}
 						<li>
 							<span class="case"></span><span class="ligne"
-								>{l.titre}{#if sous(l)}{' '}<em>— {sous(l)}</em>{/if}{#if (l.heures?.length ?? 0) > 1}{' '}<span class="fois"
-										>({l.heures!.join(', ')})</span
-									>{:else if l.fois}{' '}<span class="fois">({l.fois} fois)</span>{/if}</span
+								>{l.titre}{#if sous(l)}<em>{` — ${sous(l)}`}</em>{/if}{#if (l.heures?.length ?? 0) > 1}<span class="fois"
+										>{` (${l.heures!.join(', ')})`}</span
+									>{:else if l.fois}<span class="fois">{` (${l.fois} fois)`}</span>{/if}</span
 							>
 						</li>
 					{/each}

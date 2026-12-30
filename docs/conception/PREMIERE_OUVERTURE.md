@@ -99,7 +99,8 @@ Le parcours (`app/src/lib/ouverture/`, chargé à part par `import()`, seulement
   portez » (vers « Vos réponses » du Profil), qui disparaît dès qu'on l'ouvre ou le ferme (`localStorage['invite-reponses']`).
 - **Écran A, Bienvenue** : « Commencer », « J'ai déjà un compte », « Plus tard ». Une phrase dit où vont les réponses. Sur
   iPhone dans Safari, app non installée : conseil d'installer d'abord, et « Continuer quand même » (`iphone.ts`, le même
-  test que pour les rappels).
+  test que pour les rappels). Ce bouton reste à l'écran sans défiler (30 déc.) ; la consigne est celle de
+  `ConsigneIphone.svelte`, d'après Apple (iOS 26 et 27).
 - **« J'ai déjà un compte »** : le « Mon compte » du Profil (`MonCompte.svelte`), dans le parcours. La synchronisation finie,
   si le compte porte des réponses (ou un parcours déjà vu), on entre aussitôt, sans questions ; sinon elles commencent.
 - **Sept questions, une par écran** (« 4 sur 7 ») : 1 scapulaire brun (1 bis, l'Office changé, seulement s'il est imposé :
