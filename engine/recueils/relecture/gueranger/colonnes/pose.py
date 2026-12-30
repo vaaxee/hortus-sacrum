@@ -47,6 +47,27 @@ def lire_M():
     for q,(v,av,ap) in sorted(d.items()):
         if v!='=': x=X_[q][0]; CORR[(x[0],x[2],x[3],x[4])].append((q,x,v,av,ap))
 lire_M()
+PC=collections.defaultdict(list); PV=[]
+if os.path.exists(D+'/ponct.json') and not os.environ.get('SANS_P'):
+    for r in json.load(open(D+'/ponct.json')): PC[tuple(r[:4])].append(r)
+def ponctuer(n,i,b,c,M):
+    for r in PC.get((n,i,b,c),[]):
+        K=[m for m in M if m[0].split(" ")[-1]==r[4].split(" ")[-1] and m[4] and tuple(m[4])==tuple(r[5])]
+        if not K: PV.append(r); continue
+        K[0][0]=r[6]
+    return [m for m in M if m[0]]
+TC=collections.defaultdict(list)
+if os.path.exists(D+'/tirets.json') and not os.environ.get('SANS_P'):
+    for r in json.load(open(D+'/tirets.json')): TC[tuple(r[:4])].append(r)
+def tirer(n,i,b,c,M):
+    for r in TC.get((n,i,b,c),[]):
+        for k,m in enumerate(M):
+            if m[4] and tuple(m[4])==tuple(r[4]) and r[5].startswith(m[0]):
+                z=k; t=m[0]
+                while t!=r[5] and z+1<len(M) and len(t)<len(r[5]): z+=1; t+=' '+M[z][0]
+                if t==r[5]: M[k:z+1]=[[r[6],m[1],m[2],'vu',m[4]]]; break
+        else: PV.append(r)
+    return M
 def corriger(n,i,b,c,M):
     for q,x,v,av,ap in CORR.get((n,i,b,c),[]):
         P=x[11]; bo=tuple(x[8]) if x[8] else None
