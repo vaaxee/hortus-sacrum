@@ -36,6 +36,8 @@ def retouches(F):
         if k not in F:   # entrée sans région relue : prise telle quelle dans le recueil
             x=json.load(open(f'/home/user/hortus-g/data/recueils/gueranger/v{k[0]:02d}.json.orig' if 0 else f'orig/v{k[0]:02d}.json'))['entrees'][k[1]]; F[k]=[x['cle'],x['titre'],x['corps'],[]]
         a,b=c[1].replace('⏎','\n'),(c[2] if len(c)>2 else '').replace('⏎','\n'); y=F[k][2]
+        depl=a[:1]=='>'   # ">morceau<TAB>ancre" : le morceau est déplacé à la suite de l'ancre (césure recollée)
+        if depl: a=a[1:]; ancre=b; b=''
         if '[…]' in a:   # du premier morceau (unique) jusqu'à la fin du second
             Z=a.split('[…]'); q=y.find(Z[0]); z=q+len(Z[0]); ok=y.count(Z[0])==1
             for w in Z[1:]:
@@ -48,6 +50,13 @@ def retouches(F):
         for g in F[k][3]:
             if g[1]>q: g[1]+=d
             if g[2]>q: g[2]+=d
+        if depl:
+            y=F[k][2]; g0=len(y[:q].rstrip('\n')); z0=q+len(y[q:])-len(y[q:].lstrip('\n')); joint='\n\n' if (y[:g0] and y[z0:]) and (g0<q or z0>q) else ' '
+            y=y[:g0].rstrip(' ')+joint+y[z0:].lstrip(' ') if y[z0:] else y[:g0]
+            if y.count(ancre)!=1: print('ret',i,k,'ancre',y.count(ancre),ancre[:60]); continue
+            p=y.find(ancre)+len(ancre); mot=a.strip('\n')
+            y=(y[:p-1] if ancre[-1]=='-' else y[:p]+('\n\n' if a[:2]=='\n\n' else ' '))+mot+y[p:]
+            F[k][2]=y; F[k][3]=[]
     print('retouches',n)
 if __name__=='__main__':
     open('ret.txt','a').close(); F=charge()
