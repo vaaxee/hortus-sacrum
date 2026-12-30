@@ -855,3 +855,17 @@
 3 9	Virtutum rapias viam. Patri	Virtutum rapias viam.⏎⏎Patri
 3 9	liberius fidem. Patri	liberius fidem.⏎⏎Patri
 3 9	voix d'un père. Sublime	voix d'un père.⏎⏎Sublime
+12 38	du Seigneur.⏎⏎Au⏎⏎temps où les édits[…]et Maximiani mandata adversus Christianos saevirent	du Seigneur.⏎⏎ALBANUS, cum imperatorum Diocletiani et Maximiani mandata adversus Christianos sævirent
+12 38	gratia respectas, exemplum	gratia respectus, exemplum
+12 38	ejus cœpit jemulari	ejus cœpit æmulari
+12 38	relictis idololatrias tenebris	relictis idololatriæ tenebris
+12 38	CUM autem hune clericum persecutores quaererent	CUM autem hunc clericum persecutores quærerent
+12 38	ad judicem ductas est	ad judicem ductus est
+12 38	se cerneret. cædi	se cerneret, cædi
+12 38	tortoribus praecepit	tortoribus præcepit
+12 38	-"> UM igitur ad verticem \^ vicini montis Alba- pervenisset	CUM igitur ad verticem vicini montis Albanus pervenisset
+12 38	coronam v i t ae quam	coronam vitæ quam
+12 38	J'ÉTAIS⏎⏎Maximien sévissaient	AU temps où les édits des empereurs Dioclétien et Maximien sévissaient
+12 38	A LBAN étant donc arrivé au ^''- sommet	ALBAN étant donc arrivé au sommet
+12 38	dix des calendes de juillet. nus⏎⏎étranger, et	dix des calendes de juillet.⏎⏎J'ÉTAIS étranger, et
+12 38	compas. rable	comparable
