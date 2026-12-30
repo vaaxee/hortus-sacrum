@@ -189,9 +189,14 @@ interface IndexGueranger extends Omit<Recueil, 'entrees'> {
 let indexG: Promise<IndexGueranger | null> | null = null;
 const volumesG = new Map<number, Promise<EntreeRecueil[]>>();
 
+/** Lectures de Guéranger d'un jour (volume, rang) : celles de l'office d'abord, puis les autres ; aucune n'est cachée. */
+export function refsDuJour(index: Record<string, [number, number][]>, date: string, jour?: JourOffice | null): [number, number][] {
+	return clesParOffice(date, jour).flatMap((c) => index[c] ?? []);
+}
+
 export async function lecturesDuJour(
 	date: string,
-	jour?: Pick<Jour, 'tempora'> | null,
+	jour?: JourOffice | null,
 	fetchFn: typeof fetch = fetch
 ): Promise<{ recueil: Omit<Recueil, 'entrees'>; entrees: EntreeRecueil[] }> {
 	indexG ??= fetchFn('/data/recueils/gueranger/index.json')
@@ -200,11 +205,8 @@ export async function lecturesDuJour(
 	const ix = await indexG;
 	if (!ix) return { recueil: { id: 'gueranger', titre: '', auteur: '', editions: {}, provenance: '' }, entrees: [] };
 	const { index, ...recueil } = ix;
-	for (const c of clesDuJour(date, jour)) {
-		const refs = index[c];
-		if (!refs?.length) continue;
-		const entrees: EntreeRecueil[] = [];
-		for (const [v, r] of refs) {
+	const entrees = await Promise.all(
+		refsDuJour(index, date, jour).map(async ([v, r]) => {
 			if (!volumesG.has(v)) {
 				volumesG.set(
 					v,
@@ -214,12 +216,10 @@ export async function lecturesDuJour(
 						.catch(() => [])
 				);
 			}
-			const e = (await volumesG.get(v)!)[r];
-			if (e) entrees.push(e);
-		}
-		return { recueil, entrees };
-	}
-	return { recueil, entrees: [] };
+			return (await volumesG.get(v)!)[r];
+		})
+	);
+	return { recueil, entrees: entrees.filter(Boolean) };
 }
 
 /** Les méditations du recueil pour ce jour (plusieurs quand une fête en a plusieurs), dans l'ordre du livre. */

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { choisir, clesDuJour, entreesDuJour, estOrdinaire, propresDuJour, rangParcours, recueilDuMois, type Recueil } from './meditations.ts';
+import { choisir, clesDuJour, entreesDuJour, estOrdinaire, propresDuJour, rangParcours, recueilDuMois, refsDuJour, type Recueil } from './meditations.ts';
 
 const r: Recueil = {
 	id: 'x',
@@ -252,5 +252,29 @@ describe('ordre des méditations du jour : celle de l’office d’abord (2026-2
 			const c = choisir(j.date, j, an, ha, ch);
 			expect(new Set(c.map((x) => x.entree.corps)).size, j.date).toBe(c.length);
 		}
+	});
+});
+
+describe('Guéranger : la lecture de l’office d’abord, aucune cachée (2026-2030)', () => {
+	type J = { date: string; tempora: string | null; est_fete_sanctorale: boolean };
+	const lire = <T>(p: string) => JSON.parse(readFileSync(new URL(`../../../data/${p}`, import.meta.url), 'utf-8')) as T;
+	const { index } = lire<{ index: Record<string, [number, number][]> }>('recueils/gueranger/index.json');
+	const jours = [2025, 2026, 2027, 2028, 2029, 2030]
+		.flatMap((a) => lire<J[]>(`calendar/${a}-${a + 1}.json`))
+		.filter((j) => j.date >= '2026-01-01' && j.date <= '2030-12-31');
+	it('le temporal et la date fixe sont tous deux donnés, celui de l’office en tête, sans répétition', () => {
+		let deux = 0;
+		for (const j of jours) {
+			const r = refsDuJour(index, j.date, j).map(String);
+			const fixe = (index[`D:${j.date.slice(5)}`] ?? []).map(String);
+			const temps = (index[`T:${j.tempora}`] ?? []).map(String);
+			for (const x of [...fixe, ...temps]) expect(r, j.date).toContain(x);
+			expect(new Set(r).size, j.date).toBe(r.length);
+			if (fixe.length && temps.length) {
+				deux++;
+				expect(r[0], j.date).toBe((j.est_fete_sanctorale ? fixe : temps)[0]);
+			}
+		}
+		expect(deux).toBeGreaterThan(0);
 	});
 });
