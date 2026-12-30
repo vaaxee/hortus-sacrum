@@ -61,7 +61,7 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - Finitions de l'audit du 24 décembre : la carte de communion est une étape de l'historique (`page.state.carte`), donc le bouton
   retour du téléphone la ferme ; le médaillon des récitations n'ajoute que, seule la case décoche ; décocher ne ramène pas à la
   liste ; les paragraphes latins sont annoncés `lang="la"` au rendu (`langueDuLatin`), sans toucher aux textes.
-- Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire, celle de l'office du jour passant toujours devant : la Fête-Dieu et son octave avant le parcours, le dimanche avant une date fixe non célébrée ; les autres restent au choix, 29 déc. ; Guéranger = lecture, même règle : celle de l'office d'abord, aucune cachée).
+- Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` ; le 30 avril, l'ouverture du mois de Marie —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire, celle de l'office du jour passant toujours devant : la Fête-Dieu et son octave avant le parcours, le dimanche avant une date fixe non célébrée ; les autres restent au choix, 29 déc. ; Guéranger = lecture, même règle : celle de l'office d'abord, aucune cachée).
 - **L'année au téléphone** (25 déc., branche `claude/annee-telephone`) : sous 700 px, la frise de `calendrier/annee` se range en
   semaines (dimanche en tête, comme la vue de la semaine) : même page, même balisage, disposition en CSS. La case porte la couleur
   **du jour** et son nom (la frise, en page large, garde celle du temps) ; débuts des temps et dévotions sont écrits sous le mois.
@@ -580,6 +580,8 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 
 - Les 302 pages du mois lues deux fois sur l'image (Lefebvre, 1888) ; neuf jours recoupés (4, 6, 13, 14, 17, 18, 19, 26, 28) ; rangs et clés inchangés. Montage :
   `engine/recueils/relecture/marie/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_MARIE_2026-12-30.md`.
+- **« Le 30 avril »**, ouverture du mois (p. 13 à 20), ajouté le 30 déc. (décision du propriétaire, branche `claude/trente-avril`) : clé `J:0`, **au dernier rang** du fichier, lu
+  avant le premier jour. Il passe en tête de la méditation le 30 avril ; le reste du jour est inchangé (`OUVERTURES`, `cleDuMois` dans `meditations.ts`).
 
 ## Mois du Sacré-Cœur relu en entier (30 déc., branche `claude/mois-sacre-coeur-relecture`)
 
@@ -591,6 +593,7 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 
 - Les 188 pages du mois lues deux fois sur l'image ; rangs, clés et pages inchangés, aucun jour recoupé. Montage : `engine/recueils/relecture/palatin/monter.py` depuis
   `texte/Pnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_PALATIN_2026-12-30.md`.
+- 16 novembre : l'alinéa que l'imprimeur a composé deux fois (p. 171-172) n'est plus gardé qu'une fois (décision du propriétaire du 30 déc., branche `claude/trente-avril`).
 
 ## Berlioux (novembre, années paires) relu en entier (30 déc., branche `claude/mois-berlioux-relecture`)
 

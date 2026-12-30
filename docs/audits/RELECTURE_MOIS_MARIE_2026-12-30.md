@@ -43,6 +43,17 @@ Coquilles évidentes corrigées, forme imprimée dans `note_interne` et dans `en
 - P. 214, « le jeune Beerkmans » : imprimé ainsi.
 - « crêche » p. 110 et 114, « crèche » ailleurs ; « avant goût » p. 147.
 
+## « Le 30 avril », ouverture du mois (ajouté le 30 décembre 2026, décision du propriétaire)
+
+- P. 13 à 20 du livre (PDF 23 à 30), `texte/M00.txt`, montées par `monter.py`. Transcrit sur l'image, comparé mot à mot à une lecture machine neuve (aucun mot
+  ne diffère, hors les fautes de la machine), puis relu en entier une seconde fois sur l'image agrandie. Les deux lectures sont du même lecteur.
+- **Au dernier rang du fichier**, clé `J:0` : les 31 rangs et clés déjà livrés ne bougent pas. `ordreDeLecture` le met avant le premier jour, dans la table et dans
+  « précédente / suivante ».
+- Le 30 avril, il passe en tête de la méditation comme les jours de mai ; ce que le jour propose déjà reste au choix (`recueilDuMois`, `cleDuMois`). Un recueil
+  de l'utilisateur affecté à avril garde son trentième jour ; affecté à mai, il remplace le livre, ouverture comprise.
+- Usure : p. 13, « soirées » (le « o » presque effacé) ; p. 20, « bénira » (accent mutilé).
+- Laissé tel quel : p. 18, « Qui êtes-vous d'abord, mon cher lecteur ! » (point d'exclamation du livre) ; p. 16, « ravis, les emblèmes » (virgule du livre).
+
 ## Pas couvert
 
-L'ouverture du mois (« Le 30 avril », p. 13 à 20) et le recueil de prières (p. 323 et suivantes) ne sont pas dans l'app.
+Le recueil de prières (p. 323 et suivantes) n'est pas dans l'app.

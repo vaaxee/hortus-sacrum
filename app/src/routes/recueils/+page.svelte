@@ -177,7 +177,8 @@
 			{/if}
 		{:else if n === null}
 			<input type="search" placeholder="Chercher un titre" bind:value={filtre} aria-label="Chercher un titre" />
-			<ol class="table">
+			<!-- l’ouverture d’un mois (J:0) porte le numéro 0 : le « Premier jour » garde le 1 -->
+			<ol class="table" start={liste[0]?.e.cle === 'J:0' ? 0 : 1}>
 				{#each liste as { e, i } (i)}<li>
 						<a href="/recueils?r={id}&n={i}">{e.titre || '(sans titre)'}</a>{#if e.tome}<span class="petit">
 								t. {e.tome}{e.page ? `, p. ${e.page}` : ''}</span

@@ -7,13 +7,19 @@
 	import { chargerIllustrations, illustrationDuMois, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendreLecture } from '#lib/markup.ts';
-	import { chargerRecueil, NOM_COURT, recueilDuMois as livreDuMois, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
+	import {
+		chargerRecueil,
+		cleDuMois,
+		NOM_COURT,
+		recueilDuMois as livreDuMois,
+		type EntreeRecueil,
+		type Recueil
+	} from '#lib/meditations.ts';
 
 	/** Dévotion du mois : son nom, son indulgence (Ench. 1952), et la page du jour du recueil du mois s'il y en a un. */
 	const laDate = dateDeLaPage();
 	const date = $derived(laDate.date);
 	const mois = $derived(Number(date.slice(5, 7)));
-	const jourDuMois = $derived(Number(date.slice(8, 10)));
 	const dev = $derived(MOIS_DEVOTION[mois]);
 	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
@@ -25,7 +31,7 @@
 		recueil = null;
 		if (id) chargerRecueil(id).then((r) => (recueil = r));
 	});
-	const entree = $derived<EntreeRecueil | undefined>(recueil?.entrees.find((e) => e.cle === `J:${jourDuMois}`));
+	const entree = $derived<EntreeRecueil | undefined>(recueil?.entrees.find((e) => e.cle === cleDuMois(date, recueil!.id)));
 	/** Prière, exemple et conseils pratiques du jour, quand le recueil les donne (Berlioux, mois des âmes). */
 	const pratique = $derived.by(() => {
 		if (!entree) return '';
