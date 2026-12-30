@@ -872,7 +872,7 @@
    "page_livret": 19,
    "usage": "mar., jour des saints Anges ; 24 mars ; neuvaine avant la fête",
    "indulgence": "3 ans. — Plénière, aux conditions ordinaires, si elle est dite chaque jour pendant un mois. S. Pénit., 25 avr. 1949. — Neuvaine de prières quelconques à saint Gabriel : 5 ans chaque jour, plénière à la fin. — Ench. 1952, nos 448-449.",
-   "source": "Missel romain, 24 mars ; français adapté pour l’app (« l’honorant » au lieu de « honorant sa fête »)",
+   "source": "Missel romain, 24 mars",
    "parent": null,
    "blocs": [
     {
@@ -885,10 +885,9 @@
     },
     {
      "type": "traduction",
-     "texte": "Ô Dieu, qui, entre tous les Anges, avez choisi l’archange Gabriel pour annoncer le mystère de votre Incarnation : accordez-nous dans votre bonté que, l’honorant sur la terre, nous ressentions sa protection dans le ciel. Vous qui vivez et régnez."
+     "texte": "Ô Dieu, qui, entre tous les Anges, avez choisi l’archange Gabriel pour annoncer le mystère de votre Incarnation : accordez-nous dans votre bonté qu’honorant sa fête sur la terre, nous ressentions sa protection dans le ciel. Vous qui vivez et régnez."
     }
-   ],
-   "revision": 1
+   ]
   },
   {
    "id": "la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
