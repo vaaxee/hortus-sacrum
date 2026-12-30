@@ -2,7 +2,8 @@
 
 Sources (archive.org) :
 - mars : Lefebvre, S. J., Mois de saint Joseph (1890) — moisdesaintjosep00lefe ; relu, monté par relecture/joseph/monter.py
-- mai : Lefebvre, S. J., Mois de Marie, contemplations sur trente mystères (1888) — moisdemarieconte00lefe
+- mai : Lefebvre, S. J., Mois de Marie, contemplations sur trente mystères (1888) — moisdemarieconte00lefe ;
+  relu, monté par relecture/marie/monter.py
 - juin : Lefebvre, S. J., Mois du Sacré-Cœur (1869) — moisdusacrecoeur00lefe
 - juillet : Boylesve, S. J., Le mois du Précieux Sang (1882) — cihm_46390
 - novembre : Berlioux, Mois des âmes du purgatoire (1888) — moisdesamesdupur00berl

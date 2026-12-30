@@ -13,7 +13,7 @@ depuis `texte/Mnn.txt` (repère `[[PPP]]` = page du PDF), qui vérifie que pas u
 ## Résultat
 
 - **302 pages, toutes lues deux fois.** Environ 4 200 mots changent sur 64 000.
-- **Second regard : @@SR@@**
+- **Second regard : deux fautes de lecture sur 302 pages** (p. 45, « plaisirs... » ; p. 68, « familles ») et quatre coquilles du livre encore reproduites ; toutes corrigées.
 - Chaque jour commence à son épigraphe, comme dans le livre. Quand le titre du livre a plusieurs lignes (Douleurs de Marie, Fête-Dieu, Ascension,
   Pentecôte), il est gardé entier en tête du jour.
 - Les notes de bas de page, mêlées au texte, sont réunies à la fin du jour. Pages du livre portées dans `page` (elles étaient à 0).
@@ -37,7 +37,7 @@ Coquilles évidentes corrigées, forme imprimée dans `note_interne` et dans `en
 
 ## Douteux, laissé tel quel
 
-- Références qui paraissent fautives dans le livre : p. 46 Jer. xxx, 3 ; p. 95 Joan. ix, 10 ; p. 151 Apoc. iii, 25 ; p. 253 Ps. lxxxiii, 19 ; p. 275 Ps. xiv, 5 ;
+- Références qui paraissent fautives dans le livre : p. 46 Jer. xxx, 3 ; p. 95 Joan. ix, 10 ; p. 151 Apoc. iii, 25 ; p. 241 Ps. xxxvii, ii ; p. 253 Ps. lxxxiii, 19 ; p. 275 Ps. xiv, 5 ;
   p. 276 Luc. i, 37 ; p. 281 Tim. v, 16 ; p. 310 Ps. lxiv, 10.
 - P. 80, « tous ses dons ? » : signe final mutilé. P. 74, « rien de bon : » : signe effacé, « : » supposé.
 - P. 214, « le jeune Beerkmans » : imprimé ainsi.
