@@ -35,7 +35,7 @@ def retouches(F,fic='ret.txt'):
         c=l.split('\t'); k=tuple(map(int,c[0].split()))
         if k not in F:   # entrée sans région relue : prise telle quelle dans le recueil
             x=json.load(open(f'/home/user/hortus-g/data/recueils/gueranger/v{k[0]:02d}.json.orig' if 0 else f'orig/v{k[0]:02d}.json'))['entrees'][k[1]]; F[k]=[x['cle'],x['titre'],x['corps'],[]]
-        a,b=c[1].replace('⏎','\n'),(c[2] if len(c)>2 else '').replace('⏎','\n'); y=F[k][2]
+        fic=='ret2.txt' and c.__setitem__(1,re.sub('(?m)(^|⏎)(DEUX|TROIS)IEME (SECR[EÈ]TE|COLLECTE|POSTCOMMUNION)',lambda m: m[1]+m[2]+'IÈME '+m[3].replace('ETE','ÈTE'),c[1])); a,b=c[1].replace('⏎','\n'),(c[2] if len(c)>2 else '').replace('⏎','\n'); y=F[k][2]
         depl=a[:1]=='>'   # ">morceau<TAB>ancre" : le morceau est déplacé à la suite de l'ancre (césure recollée)
         if depl: a=a[1:]; ancre=b; b=''
         if '[…]' in a:   # du premier morceau (unique) jusqu'à la fin du second
@@ -60,4 +60,4 @@ def retouches(F,fic='ret.txt'):
     print('retouches',n)
 if __name__=='__main__':
     open('ret2.txt','a').close(); F=charge()
-    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); import apres; apres.apres(F); print('regles',len(apres.J)); retouches(F,'ret2.txt'); [v.__setitem__(2,re.sub(r'(?<=[a-zéèêàâîôû])- « (?=[a-zéèêàâîôû])','',v[2])) for v in F.values()]; json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
+    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); [v.__setitem__(2,re.sub(r'(?m)^(DEUX|TROIS)IEME (SECR[EÈ]TE|COLLECTE|POSTCOMMUNION)',lambda m: m[1]+'IÈME '+m[2].replace('ETE','ÈTE'),v[2])) for v in F.values()]; [v.__setitem__(2,re.sub(r'(Isr|Mich|Raph|Rapha|Nathan)æl',r'\1ael',v[2])) for v in F.values()]; import apres; apres.apres(F); print('regles',len(apres.J)); retouches(F,'ret2.txt'); [v.__setitem__(2,re.sub(r"(?<=[a-zé»]) ?\^+(?=[ .,;:])| '+(?=[.,;:])",'',v[2])) for v in F.values()]; [v.__setitem__(2,re.sub(r'(?<=[a-zéèêàâîôû])- « (?=[a-zéèêàâîôû])','',v[2])) for v in F.values()]; json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))

@@ -44,7 +44,6 @@
 8 22	Tuum défende populum.⏎⏎Amen.	Tuum defende populum. Amen.
 8 22	bouclier de l'h,- glise dans	bouclier de l'Eglise dans
 8 22	sectateurs de l'hcrésic	sectateurs de l'hérésie
-8 22	ces jours remplis des allégresses de la Pique, préserver	ces jours remplis des allégresses de la Pâque, préserver
 8 0	Missel de l'Eglise Le Temps Pascal.⏎⏎EIA die nobis	Missel de l'Eglise⏎⏎SÉQUENCE.⏎⏎EIA dic nobis
 8 0	Angélus mihi de Christo	Angelus mihi de Christo
 8 0	Cecinirvoce laudanda	Cecinit voce laudanda
@@ -80,3 +79,163 @@
 8 22	HY.MNE.⏎⏎Pio beato	HYMNE.⏎⏎PIO beato
 8 22	Nimbosque pellant nubilos Sacrœ diei	Nimbosque pellant nubilos Sacræ diei
 8 22	l'honneur de.Pie ;	l'honneur de Pie ;
+8 22	Pique, préserver votre peuple des assauts de la mort. Amen	Pâque, préserver votre peuple des assauts de la mort. Amen
+8 0	refundens pe -_ ditis.⏎⏎Le Temps Pascal.⏎⏎Caecûsque visu illuminans : Quem non gravi solvct metu	refundens perditis, Cæcosque visu illuminans : Quem non gravi solvet metu
+8 0	la foi à ceux oui étaient perdus sans elle. il	la foi à ceux qui étaient perdus sans elle, il
+8 0	Resurgat ut vita omnium. Cum mors	Resurgat ut vita omnium.⏎⏎Cum mors
+8 38	moribus informandos. atque in	moribus informandos. Atque in
+8 38	s'endormit dansle Seigneur	s'endormit dans le Seigneur
+8 38	Dan. XII. 3. — 2. Bref de béaiification du serviteur Dieu. ingenium I.⏎⏎	
+10 1	GARISSIMI, Humiliamini	CARISSIMI, Humiliamini
+10 1	scientes eamdcm passionem	scientes eamdem passionem
+10 1	omnis gratiæ?, qui vocavit nos in a?ternam suam gloriam in Christo Jesu. modicum passos Ipse	omnis gratiæ, qui vocavit nos in æternam suam gloriam in Christo Jesu, modicum passos ipse
+10 1	imperium in sjecula sæculorum	imperium in sæcula sæculorum
+10 1	Lecture de TEpître du⏎⏎bienheureux	Lecture de l'Epître du bienheureux
+10 1	Mais ie Dieu de toute	Mais le Dieu de toute
+10 1	;.⏎⏎RESPICE, Domine, munera supplicantis	SECRÈTE.⏎⏎RESPICE, Domine, munera supplicantis
+10 1	SECRÈTE.⏎⏎REGARDEZ favorablement	REGARDEZ favorablement
+10 1	DEUXIEME SECRETE.	DEUXIÈME SECRÈTE.
+10 1	et gloriam in future.⏎⏎CXAUCEZ-NOUS, ô Dieu •C⏎⏎notre Sauveur	et gloriam in futuro.⏎⏎EXAUCEZ-NOUS, ô Dieu notre Sauveur
+10 1	enseignement de" l'Evangile	enseignement de l'Evangile
+10 1	A Vêpres.⏎⏎POSTCOMMUNION.⏎⏎OUE⏎⏎SANCTA tua nos, Do- mine, sumpta vivificent ; et misericordiæ sempiterna? præparent expiatos. Par Dominum.⏎⏎DEUXIEME POSTCOMMUNION.⏎⏎VOS saints	POSTCOMMUNION.⏎⏎SANCTA tua nos, Domine, sumpta vivificent ; et misericordiæ sempiternæ præparent expiatos. Per Dominum.⏎⏎QUE vos saints
+10 1	UNDET et muniat nos	DEUXIÈME POSTCOMMUNION.⏎⏎MUNDET et muniat nos
+10 1	Q M⏎⏎UE l'oblation du divin Sacrifice nous purifie et nous protège. Seigneur	QUE l'oblation du divin Sacrifice nous purifie et nous protège, Seigneur
+10 1	du bienheureux iV. et de	du bienheureux N. et de
+10 1	une troisième⏎⏎Postcommunion	une troisième Postcommunion
+10 1	A VEPRES.⏎⏎ES Psaumes, le Capitule. l'Hymne et le Verset ci-dessus, pages io5-i 14.	A VÊPRES.⏎⏎LES Psaumes, le Capitule, l'Hymne et le Verset ci-dessus, pages 105-114.
+10 1	dant in cœlo. Pater	dant in cœlo, Pater
+10 1	Sanctus, Sanctus Dominus Deus Sabaoth.⏎⏎Gloria Patri, et Filio, et Spiritui Sancto. * Plena est omnis terra gloria ejus.⏎⏎TE decet	Sanctus, Sanctus Dominus Deus Sabaoth.⏎⏎Gloria Patri, et Filio, et Spiritui Sancto. * Plena est omnis terra gloria ejus.⏎⏎HYMNE.⏎⏎TE decet
+10 1	trois au ciel ui Père rendent	trois au ciel qui rendent
+10 1	Gloire au Père , et	Gloire au Père, et
+10 1	de sa gloire. HYMNE A VOUS convient	de sa gloire.⏎⏎A VOUS convient
+10 1	I. S. P. Benedictus. Reg£ Apost. VII, 48. FIN DU TOME	1. S. P. BENEDICTUS. Reg. cap. xi. Ex Constitut. Apost. vii, 48.
+11 0	Evangile proposes chaque Dimanche	Evangile proposés chaque Dimanche
+11 0	N'estelle pas elle-même en toute	N'est-elle pas elle-même en toute
+11 0	INTROÏT DOMINUS illuminatio mea, et salus mea, quem timebo ? Dominus vitas mea, a quo	INTROÏT⏎⏎DOMINUS illuminatio mea, et salus mea, quem timebo ? Dominus defensor vitæ meæ, a quo
+11 0	ipsi infirmati! sunt	ipsi infirmati sunt
+11 0	adversum me castra ; non	adversum me castra : non
+11 0	Gloire au Père. Le Seigneur.⏎⏎?⏎⏎	Gloire au Père. Le Seigneur.⏎⏎
+11 0	Prions avec elle dans la Collecte COLLECTE. jp^ nobis. quæsumus L'⏎⏎Domine, ut et	Prions avec elle dans la Collecte⏎⏎COLLECTE.⏎⏎DA nobis, quæsumus Domine, ut et
+11 0	PlTES, nous vous en supplions, Seigneur, que par	FAITES, nous vous en supplions, Seigneur, que par
+11 0	ACUNCTis nos, quæsumus Domine, mentis et corporis defende periculis : et intercedente beata et gloriosa semper Virgine Dei Genitrice Maria, cum beato Joseph, beatis Apostolis tuis Petro et Paulo, atque beato iV. et	A CUNCTIS nos, quæsumus Domine, mentis et corporis defende periculis : et intercedente beata et gloriosa semper Virgine Dei Genitrice Maria, cum beato Joseph, beatis Apostolis tuis Petro et Paulo, atque beato N. et
+11 0	PRÉSERVEZ-NOUS, s'il VOUS plait, Seigneur	PRÉSERVEZ-NOUS, s'il vous plaît, Seigneur
+11 0	du bienheu- A la Messe. reux Joseph, de vos bienheureux Apôtres Pierre et Paul, du bienheureux N {on nomme	du bienheureux Joseph, de vos bienheureux Apôtres Pierre et Paul, du bienheureux N (on nomme
+11 0	une⏎⏎troisième Collecte, à⏎⏎Lectio	une troisième Collecte, à son choix.⏎⏎ÉPÎTRE.⏎⏎Lectio
+11 0	ad Romanos. Car. VIII.⏎⏎FRATRES	ad Romanos. CAP. VIII.⏎⏎FRATRES
+11 0	usque adhuc.⏎⏎Non solum autem	usque adhuc. Non solum autem
+11 0	son choix. Lecture de l'Epître du bienheureux Paul, Apôtre, aux Romains. Chap. viji.	Lecture de l'Epître du bienheureux Paul, Apôtre, aux Romains. CHAP. VIII.
+11 0	mais nousmêmes qui possédons	mais nous-mêmes qui possédons
+11 0	OBl.ATlONiBus nostris, quEBSumus Domine	SECRÈTE.⏎⏎OBLATIONIBUS nostris, quæsumus Domine
+11 0	propitius voluntates Dominum nostrum Jesum⏎⏎	propitius voluntates Per Dominum nostrum Jesum Christum.⏎⏎
+11 0	EXAUDi nos, Deus Salutaris	EXAUDI nos, Deus Salutaris
+11 0	COMMUNION OMINUS firmamentum	COMMUNION⏎⏎DOMINUS firmamentum
+11 0	mon refuge et mon libé< rateur aide. mon Dieu est mot U	mon refuge et mon libérateur ; mon Dieu est mon aide.
+11 0	T ES Psaumes, les Antiennes, le Capitule, L l'Hymne et le Verset, ci-dessus,/'^g'es 52-6 1.	LES Psaumes, les Antiennes, le Capitule, l'Hymne et le Verset, ci-dessus, pages 52-61.
+11 0	i I^.ECEPTOR, per totam I noctem '⏎⏎laborantes	PRÆCEPTOR, per totam noctem laborantes
+11 0	•««AÎTRE, nous avons traiVl vaille toute	MAÎTRE, nous avons travaillé toute
+11 0	la Messe, cidessus, page 106.⏎⏎1 'Antienne et les Répons qui suivent, em- L pruntés	la Messe, ci-dessus, page 106.⏎⏎L'ANTIENNE et les Répons qui suivent, empruntés
+11 0	où l'Église se plaît à voir entrer ses fils.⏎⏎antienne et répons.	où l'Eglise se plaît à voir entrer ses fils.⏎⏎ANTIENNE ET RÉPONS.
+11 0	patris mei * * Et unxit	patris mei : * Et unxit
+11 0	une pierre au nom du Seigneur. R/. Dieu exauce	une pierre au nom du Seigneur.⏎⏎R/. Dieu exauce
+11 0	dans les eaux de ce siècle.^ Que	dans les eaux de ce siècle. Que
+11 0	rejetés à l'abîme '.	rejetés à l'abîme.
+11 0	OFFERTOIRE. de⏎⏎ILLUMINA	OFFERTOIRE.⏎⏎ILLUMINA
+11 0	nequando iicat inimicus meus : i-',-~valui adversus	nequando dicat inimicus meus : Prævalui adversus
+11 0	ILLUMINEZ mes yeux, peur que⏎⏎de peur que je ne m'endorme dans la mort, mon ennemi	ILLUMINEZ mes yeux, de peur que je ne m'endorme dans la mort, de peur que mon ennemi
+11 0	prie le Seigneur 'attirer et	prie le Seigneur d'attirer et
+11 0	présentés par les pécheurs de l'Eglise au festin du Christ • ».	présentés par les pêcheurs de l'Eglise au festin du Christ ».
+11 0	Expos, in Gen. c. i.	1. AUG. Serm. 248-252, passim. — 2. BRUNO AST. Expos. in Gen. c. i.
+11 0	Saint Augustin * donne le nom de SacrC' ment	Saint Augustin donne le nom de Sacrement
+11 0	sumpta . purificent	sumpta purificent
+11 0	leur vertu. Par Jesus-Christ	leur vertu. Par Jésus-Christ
+11 0	DEUXIEME POSTCOMMUNION. Christum.	DEUXIÈME POSTCOMMUNION.
+11 0	Pierre et Paul, du bienheureux et de tous	Pierre et Paul, du bienheureux N. et de tous
+11 0	misericordiæ suæ. V/. Dominus qui eripuit me de ore leonis, et de manu bestiæ liberavit me. * Et unxit. R/.⏎⏎Dominus qui	misericordiæ suæ.⏎⏎V/. Dominus qui eripuit me de ore leonis, et de manu bestiæ liberavit me. * Et unxit.⏎⏎R/. Dominus qui
+11 0	inimicorum me» orum. Misit	inimicorum meorum.⏎⏎V/. Misit
+11 0	catulorum leonum	catulolorum leonum
+11 0	sa miséricorde. V/. C'est le Seigneur	sa miséricorde.⏎⏎V/. C'est le Seigneur
+11 0	* Pour m'oindre. Le Seigneur qui m'a delivré de la gueule du lion et de la griffe des fauves. M'arrachera	* Pour m'oindre.⏎⏎R/. Le Seigneur qui m'a délivré de la gueule du lion et de la griffe des fauves. * M'arrachera
+11 0	petits du lion * Il m'arrachera. Saül en a tué	petits du lion * Il m'arrachera.⏎⏎R/. Saül en a tué
+11 0	LE:⏎⏎CINQUIEME DIMANCHE	LE CINQUIÈME DIMANCHE
+11 0	pectoribus asseris da nobis tua gratia taies exsistere, in quibus habitare digneris. Per Do- ODlEU qui assurez⏎⏎demeurer dans les cœurs droits et sincères ; accordeznous	pectoribus asseris : da nobis tua gratia tales exsistere, in quibus habitare digneris. Per Dominum.⏎⏎O DIEU qui assurez demeurer dans les cœurs droits et sincères ; accordez-nous
+11 0	habiter en nous. Par Jésus Christ.	habiter en nous. Par Jésus-Christ.
+11 0	« Glorieux princes de la terre, ils s'étaient aimés pendant leur vie, s'é- crie-t-elle ; ils n'ont point davantage éic séparés dans la mort 1 ! »	« Glorieux princes de la terre, ils s'étaient aimés pendant leur vie, s'écrie-t-elle ; ils n'ont point davantage été séparés dans la mort ! »
+11 0	et non conturbetnini. Dominum	et non conturbemini. Dominum
+11 0	1⏎⏎'Evangile nous faisait assister, il y a huit *^ jours	L'EVANGILE nous faisait assister, il y a huit jours
+11 0	le chef de la pèche mystérieuse	le chef de la pêche mystérieuse
+11 0	du Sauveur des saints '. Le Fils	du Sauveur des saints. Le Fils
+11 0	habiter dignement -, que	habiter dignement, que
+11 0	du grand Sacrifice 3. Lui-même	du grand Sacrifice. Lui-même
+11 0	l'holocauste éternel * ; et cette	l'holocauste éternel ; et cette
+11 0	à Simon son vicaire voulant	à Simon son vicaire, voulant
+11 0	de son repré- sentant	de son représentant
+11 0	non seule- ment Dieu, mais Dieu, mais tous[…]non seule- A la Messe. i3i ment leurs maux. Loin de nous la somnolence	non seulement Dieu, mais tous les êtres appelés par lui en participation de sa vie bienheureuse. Comprenons maintenant l'incomparable puissance de l'union dans laquelle l'Esprit-Saint établit l'Eglise : rien d'étonnant que ses liens soient plus forts que la mort, sa cohésion plus résistante que l'enfer ; car le ciment qui joint les pierres vivantes de ses murailles possède la force de Dieu même et la stabilité de son amour éternel. L'Eglise est bien cette tour bâtie sur les eaux, qui apparut à Hermas formée de pierres resplendissantes et si intimement assemblées, que l'œil ne découvrait point leurs jointures.⏎⏎Mais comprenons aussi l'importance pour tous les chrétiens de l'union mutuelle, de cet amour des frères, si fréquemment, si fortement recommandé par la voix des Apôtres, ces coopérateurs de l'Esprit dans l'édification de la sainte Eglise. L'abstention du schisme et de l'hérésie, dont l'Evangile rappelait, il y a huit jours, les excès désastreux, la répression même des passions haineuses ou des aigreurs jalouses, ne suffiraient point à faire de nous des pierres utiles dans ce grand œuvre ; il y faut un amour effectif, dévoué, persévérant, qui joigne véritablement et harmonise comme il convient les âmes et les cœurs ; il y faut cette charité débordante et seule digne de ce nom qui, nous montrant Dieu même en nos frères, fait vraiment nôtres leur bonheur et leurs maux. Loin de nous la somnolence
+11 0	Le Graduel, rentrant dans l'ordre d'idées qui inspire l'Introït du jour[…]exsultabit vehementer. Alleluia.	Le Graduel, rentrant dans l'ordre d'idées qui inspire l'Introït du jour, demande la protection divine pour le peuple rangé sous le sceptre de l'oint du Seigneur. Le Verset annonce les victoires du Christ Roi, et le salut qu'il apporte à la terre.⏎⏎GRADUEL.⏎⏎PROTECTOR noster aspice, Deus : et respice super servos tuos.⏎⏎V/. Domine Deus virtutum, exaudi preces servorum tuorum.⏎⏎Alleluia, alleluia.⏎⏎V/. Domine, in virtute tua lætabitur Rex : et super salutare tuum exsultabit vehementer. Alleluia.
+11 0	l'évêque de leurs âmes •.	l'évêque de leurs âmes.
+11 0	C'est l'union encore qui fait ia force	C'est l'union encore qui fait la force
+11 0	concorde admirable 2, et lui-même	concorde admirable, et lui-même
+11 0	le concert des cieux s ? » Et cependant, Le Cinq. Dimanche après la Pentecôte. de même	le concert des cieux ? » Et cependant, de même
+11 0	un vêtement usé '. Quel	un vêtement usé. Quel
+11 0	la cité sainte^, et dont	la cité sainte, et dont
+11 0	n'aime pas son frère i, et que celui qui n'aime pas demeure dans la mort^. Plaçons	n'aime pas son frère, et que celui qui n'aime pas demeure dans la mort. Plaçons
+11 0	dans l'amour de nos frères •	dans l'amour de nos frères
+11 0	ÉVANGILE.⏎⏎qui êtes notre protecteur, regardez-nous, ô Dieu ! et jetez les yeux sur vos serviteurs. V/. Seigneur Dieu	VOUS qui êtes notre protecteur, regardez-nous, ô Dieu ! et jetez les yeux sur vos serviteurs.⏎⏎V/. Seigneur Dieu
+11 0	Alleluia, alleluia. 'f. Seigneur, le Roi	Alleluia, alleluia.⏎⏎V/. Seigneur, le Roi
+11 0	vous lui donnerez. Alleluia. p⏎⏎con- Sequentia sancti Evangelii secundum Matthaeum. Cap. v.	vous lui donnerez. Alleluia.⏎⏎ÉVANGILE.⏎⏎Sequentia sancti Evangelii secundum Matthæum. CAP. V.
+11 0	Dixit Jésus discipulis suis : Nisi abundaverit	Dixit Jesus discipulis suis : Nisi abundaverit
+11 0	in regnum coelorum. Audistis quia	in regnum cœlorum. Audistis quia
+11 0	reus erit concilie. Qui	reus erit concilio. Qui
+11 0	munus tuum aJ altare, et ibi recordalus fueris	munus tuum ad altare, et ibi recordatus fueris
+11 0	et tune veniens offeres	et tunc veniens offeres
+11 0	saint Matthieu. Chap. v EN ce temps-là. Jésus dit à ses disciples : Si votre	saint Matthieu. CHAP. V.⏎⏎EN ce temps-là, Jésus dit à ses disciples : Si votre
+11 0	méritera d être damné à la géhenne	méritera d'être condamné à la géhenne
+11 0	et allez, d'abord vous réconcilier	et allez d'abord vous réconcilier
+11 0	la visite de son Seigneur ^, aura	la visite de son Seigneur, aura
+11 0	imparfaite du Sinai, l'Esprit- Saint l'a	imparfaite du Sinaï, l'Esprit-Saint l'a
+11 0	la terre entière -, comme la ville du grand Roi, où tous désormais con- naîtront Dieu' ; aussi	la terre entière, comme la ville du grand Roi, où tous désormais connaîtront Dieu ; aussi
+11 0	aurons Dieu en nous^; alors	aurons Dieu en nous ; alors
+11 0	son héritage. Avec son A la Messe.⏎⏎Roi, dans	son héritage. Avec son Roi, dans
+11 0	JE⏎⏎ENEDICAM Dominum qui tribuit mihi intellectum : providebam Deum in conspectu meo semper : quoniam a dextris est mihi. ne commovear.⏎⏎bénirai le Seigneur	BENEDICAM Dominum qui tribuit mihi intellectum : providebam Deum in conspectu meo semper : quoniam a dextris est mihi, ne commovear.⏎⏎JE bénirai le Seigneur
+11 0	B'⏎⏎Demandons à Dieu	Demandons à Dieu
+11 0	tous leurs frères.⏎⏎PROPITIARE, Domine	tous leurs frères.⏎⏎SECRÈTE.⏎⏎PROPITIARE, Domine
+11 0	Les autres Secrètes comme ci-dessus, page⏎⏎	Les autres Secrètes comme ci-dessus, page 118.⏎⏎
+11 0	diebus vitaj meas.⏎⏎J'ai⏎⏎demandé	diebus vitæ meæ.⏎⏎J'AI demandé
+11 0	dressées sur la \oie du	dressées sur la voie du
+11 0	Ouos cœlesti,⏎⏎Domine, dono	QUOS cœlesti, Domine, dono
+11 0	Les autres⏎⏎ACCORDEZ, nous vous	ACCORDEZ, nous vous
+11 0	Postcommunions ci-dessus,⏎⏎A VEPRES.⏎⏎ES Psaumes, les Antiennes, le Capitule, l'Hymne et le Verset, ci-dessus, pages 52- ANTIENNE DE Alîignificat.	Les autres Postcommunions ci-dessus, page 119.⏎⏎A VÊPRES.⏎⏎LES Psaumes, les Antiennes, le Capitule, l'Hymne et le Verset, ci-dessus, pages 52-61.⏎⏎ANTIENNE DE Magnificat.
+11 0	L'Oraison ci-dessus,⏎⏎/^îg^e 126.	L'Oraison ci-dessus, page 126.
+11 0	ANTIENNE ET REPONS.⏎⏎Ant. MONTES Gelboe	ANTIENNE ET RÉPONS.⏎⏎Ant. MONTES Gelboe
+11 0	a été tué sur les hauteurs. Saül et Jonathas	a été tué sur les hauteurs ; Saül et Jonathas
+11 0	pluvia veniant super vos : Ubi ceciderunt	pluvia veniant super vos : * Ubi ceciderunt
+11 0	omnibus inimicis tuis. Et fui.	omnibus inimicis tuis. * Et fui.
+11 0	affermissant pour, jamais ton règne.⏎⏎R/. J'ai rendu	affermissant pour jamais ton règne.⏎⏎V/. J'ai rendu
+11 0	l'Introït ou /«- gressa suivi	l'Introït ou Ingressa suivi
+11 0	l'Oraison ^05f (Communionem.	l'Oraison post Communionem.
+11 0	DEUS, qui creaturaî tuæ misereri potius eligis quam irasci, cordis nostri infirma considéra : et	DEUS, qui creaturæ tuæ misereri potius eligis quam irasci, cordis nostri infirma considera : et
+11 0	/^ Dieu, qui à l'égard de⏎⏎'-^ votre créature préférez user plutôt de miséricorde q^iie de colère ; considérez l'inhrmité	O DIEU, qui à l'égard de votre créature préférez user plutôt de miséricorde que de colère ; considérez l'infirmité
+11 0	enseignements de la belle formule que l'Epitre et de l'Evangile, nous allons emprunter au Missel gothique clora dignement cette journée.⏎⏎LK Temps après la Pentecôte.	enseignements de l'Epître et de l'Evangile, la belle formule que nous allons emprunter au Missel gothique clôra dignement cette journée.
+11 0	de leur temps ', l'Introït	de leur temps, l'Introït
+11 0	de toute présomption.⏎⏎DOMINUS fortitudo	de toute présomption.⏎⏎INTROÏT.⏎⏎DOMINUS fortitudo
+11 0	salvum fac po- I. XIIe et XIIIe siècles. benedic populum	salvum fac populum
+11 0	Domine, et benedic hereditati tuæ, et rege	Domine, et benedic hæreditati tuæ, et rege
+11 0	Par Jésus-Christ.⏎⏎Lb⏎⏎	Par Jésus-Christ.⏎⏎
+11 0	quia vetus Homo noster	quia vetus homo noster
+11 0	vos mortuos quidem esse⏎⏎Lecture	vos mortuos quidem esse peccato, vivantes autem Deo in Christo Jesu Domino nostro.⏎⏎Lecture
+11 0	comme morts au péché, et⏎⏎Deo in Christo Jesu Do- I mino nostro. vivant pour Dieu dans le 1 peccato, vivantes autem Christ Jésus notre Seigneur.	comme morts au péché, et vivant pour Dieu dans le Christ Jésus notre Seigneur.
+11 0	-I A la Messe. lOi CONVERTERE, Domine, aliquantulum, et deprecare super servos tuos. Domine, refugium factus es nobis, a generatione et progenie. Alleluia, alleluia.	GRADUEL.⏎⏎CONVERTERE, Domine, aliquantulum, et deprecare super servos tuos.⏎⏎V/. Domine, refugium factus es nobis, a generatione et progenie.⏎⏎Alleluia, alleluia.
+11 0	non confundar in «ternum ; in justitia	non confundar in æternum : in justitia
+11 0	Alleluia, alleluia. V/. En vous, Seigneur, j'ai mis	Alleluia, alleluia.⏎⏎V/. En vous, Seigneur, j'ai mis
+11 0	EVANGILE.⏎⏎Sequentia sancti Evangelii secundum Marcum. Cap. viii.⏎⏎In illo	ÉVANGILE.⏎⏎Sequentia sancti Evangelii secundum Marcum. CAP. VIII.⏎⏎IN illo
+11 0	in domum suam, deficient in via	in domum suam, deficient in via
+11 0	in solitudine ? Et U. interrogavit	in solitudine ? Et interrogavit
+11 0	Qui dixerunt ; Septem	Qui dixerunt : Septem
+11 0	selon saint Marc. Chap.⏎⏎VIII. En ce temps-là, une grande *- foule	selon saint Marc. CHAP. VIII.⏎⏎EN ce temps-là, une grande foule
+11 0	ils ;tomberont en	ils tomberont en
+11 0	l'ancienne loi mourante ^ ». Ainsi	l'ancienne Loi mourante ». Ainsi
+11 0	convaincue d'impuissance '^, a fait	convaincue d'impuissance, a fait
+11 0	C'est de ' Sion même	C'est de Sion même
+11 0	pieds; poussière. accusatrice ^, qui	pieds; poussière accusatrice, qui
+11 0	et Gomorrhe *. Déjà	et Gomorrhe. Déjà
+11 0	droits du premierné. antique	droits du premier-né, antique
+11 0	tête prévaricatrice '', brille	tête prévaricatrice, brille
