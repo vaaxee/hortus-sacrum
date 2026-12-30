@@ -223,9 +223,17 @@ le test compare l'ordre et le latin à Prime du Bréviaire livré.
 
 Décision de l'utilisateur : dite le mardi, l'oraison ne nomme plus la fête ; en français, « que, l'honorant sur la terre, nous ressentions
 sa protection dans le ciel ». Texte à part (`hortus:saint-gabriel-hors-de-sa-fete`), dit le mardi et à la neuvaine ; le 24 mars garde
-l'oraison du livret, mot pour mot (`jardin:a-saint-gabriel-archange`). Le latin reste celui de la concession (Ench. 1952, n° 449, 3 ans) :
-le Missel (1920, p. 567) imprime « festum (commemorationem) », la rubrique du texte le dit. À décider : prendre « commemorationem » hors de la
-fête, au risque de perdre l'indulgence, attachée à la formule.
+l'oraison du livret, mot pour mot (`jardin:a-saint-gabriel-archange`).
+
+**Latin : décision du 30 déc. 2026** (branche `claude/saint-gabriel-commemorationem`) : hors de la fête, « qui **commemorationem** ejus
+celebramus » au lieu de « festum » ; aucun autre mot ne change, et le 24 mars garde « festum ». Rubrique du Missel, en tête du *Proprium de
+Sanctis*, pour les messes votives : « immutantur voces *natalis, natalitium, festivitas* in *commemoratio, memoria* » (Ratisbonne, Pustet,
+22e éd., 1939, p. [461], vu sur l'image ; même texte en 1920). Elle ne nomme pas « festum », mais l'édition de 1920 (p. 567, recomposition en ligne)
+imprime « festum (commemorationem) » dans l'oraison même ; l'édition Pustet (p. 543) n'a que « festum ».
+
+**Indulgence** (Ench. 1952, n° 449, 3 ans, formule avec « festum ») : comptée le 24 mars seulement. Hors de la fête elle est incertaine : le
+changement ne la fait cesser que s'il touche à la substance (S. Pénit., 26 nov. 1934, Ench. p. XVI), et rien de trouvé ne tranche pour ce mot.
+La prière le dit (`sans_compte`) ; elle n'est plus comptée.
 
 ## Martyrologe latin de 1954 (29 déc., branche `claude/martyrologe-latin-1954`)
 

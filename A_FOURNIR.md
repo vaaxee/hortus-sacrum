@@ -430,7 +430,7 @@ note du can. 934 ; le latin, quand la pièce le donne, porte l'indulgence. **Dé
 | Litanies des Saints (Paroissien) | n° 687 | latin | Latin d'abord ; latin à fournir |
 | Credo et Confiteor de la prière du soir | n° 43, 691 | latin | Latin d'abord (Credo latin dans la prière du matin, **compté** depuis le 24 déc. ; Credo du soir en français : non compté ; Confiteor : **fait** (24 déc.), dit en latin à la prière du soir, `paroissien:confiteor`) |
 | Prière pour les agonisants (livret) | n° 671 | latin | **Fait (21 nov.)** : texte exact de Thésaurisons n° 498 (p. 168 : « en ce moment », « Sang ») reporté dans le livret (`revision`) ; l'invocation « Cœur agonisant de Jésus, ayez pitié des mourants. » d'une ligne, comme dans Thésaurisons |
-| Oraison à saint Gabriel | n° 449 | latin | Latin d'abord : le livret donne le latin puis le français ; **comptée** depuis le 24 déc. 2026, à dire en latin |
+| Oraison à saint Gabriel | n° 449 | latin | Latin d'abord : le livret donne le latin puis le français ; **comptée** depuis le 24 déc. 2026, à dire en latin ; depuis le 30 déc., le 24 mars seulement : hors de la fête, « commemorationem » au lieu de « festum » rend l'indulgence incertaine, non comptée |
 | Veni Creator ; Ave maris stella ; Te Joseph celebrent (livret) | n° 283, 321, 463 | latin | Latin d'abord (hymnes : les traductions de Beringer sont en vers) |
 | Alma Redemptoris ; Ave Regina cælorum (l'antienne) ; Stabat Mater | n° 323, 324, 378 | latin | Latin d'abord |
 | Te Deum | n° 684 | latin | Latin d'abord |

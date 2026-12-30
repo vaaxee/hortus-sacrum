@@ -43,6 +43,9 @@ contrition du soir (« Me voici, Seigneur… »).
 - N° 36, 43 et 449 : aucune limite d'une fois par jour. Les fiches portaient « une fois le jour » pour le Credo et les actes : corrigé. Le
   matin ne les fait dire qu'une fois, le total n'en change pas.
 - N° 449 : le livret abrège la conclusion (« Qui vivis et regnas. ») ; elle se dit en entier.
+- N° 449, suite (30 déc. 2026) : comptée le 24 mars seulement. Hors de la fête, le latin dit « commemorationem » (décision de l'utilisateur) et
+  l'indulgence, attachée à la formule avec « festum », est incertaine : non comptée. Les mardis et les jours de la neuvaine valent donc 3 ans
+  de moins que dans le tableau ci-dessous (`docs/REPRISE.md`, « Oraison à saint Gabriel »).
 - Plénières (au bout d'un mois, conditions ordinaires) : toujours hors du compte.
 
 ## Total possible du jour, avant et après
