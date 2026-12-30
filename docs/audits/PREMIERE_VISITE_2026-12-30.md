@@ -1,6 +1,7 @@
 # Première visite : pannes vues en parcours réel (30 déc. 2026)
 
-Branche `claude/premiere-visite`. Seulement des pannes : aucun choix de programme, de prière ni de donnée n'a changé.
+Branche `claude/premiere-visite`. Des pannes, et une décision de l'utilisateur (point 8). Aucune prière ni
+donnée d'utilisateur n'a changé.
 
 ## 1. Premier chargement
 
@@ -53,4 +54,11 @@ La seconde feuille ne portait que le fleuron. La note prend maintenant la place 
 pour écrire. Contrôle en PDF sur 76 jours de 2026-2027 (direction latine) et 22 (grecque) : aucune seconde feuille vide ; un jour
 dans chaque série en garde une seconde, avec du texte. L'icône du Profil ne s'imprime plus.
 
-Essais : `app/tests/e2e/premiere-visite.spec.ts` (ordinateur clair et sombre, téléphone).
+## 8. L'essentiel d'abord, pour les nouveaux
+
+Décision de l'utilisateur (30 déc. 2026) : qui passe ou quitte l'accueil sans dire son temps commence par « L'essentiel ». Qui
+utilisait déjà l'app garde sa liste, et « Tout » choisi reste « Tout », après synchronisation ou sauvegarde. Détail :
+`docs/conception/PREMIERE_OUVERTURE.md` › Lot 4.
+
+Essais : `app/tests/e2e/premiere-visite.spec.ts` et `premiere-ouverture.spec.ts` (ordinateur clair et sombre, téléphone) ;
+`src/lib/sync.test.ts` pour le compte et la sauvegarde.

@@ -737,11 +737,17 @@
 					{/if}
 				{/each}
 				{#if laissees > 0}
-					<p class="laissees">
-						{laissees}
-						{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} par le choix du jour ·
-						<a href="/programme#rangs">Choisir ce qui est optionnel</a>
-					</p>
+					<div class="laissees">
+						<p>
+							{laissees}
+							{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} de côté aujourd’hui
+						</p>
+						<button class="discret" onclick={() => regler('supererogatoria')}>Tout afficher</button>
+						<p>
+							<a href="/profil#reponses">Mon temps de chaque jour</a> ·
+							<a href="/programme#rangs">Choisir ce qui est optionnel</a>
+						</p>
+					</div>
 				{/if}
 				<p class="acces-examen">
 					<a href="/examen"
@@ -1071,6 +1077,9 @@
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
 		letter-spacing: var(--hs-chasse-interface);
+	}
+	.laissees p {
+		margin: var(--hs-e2) 0;
 	}
 	.laissees {
 		margin: var(--hs-e4) 0 0;

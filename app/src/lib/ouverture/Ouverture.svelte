@@ -23,8 +23,8 @@
 	import { etatDesLectures } from '../programme/lectures.ts';
 	import type { Journee, Programme, ReglageProgramme } from '../programme/types.ts';
 	import { lireReponses, noterParcours, type ProfilReponses } from '../reponses.ts';
-	import { seuilDu, seuilHabituel } from '../seuil.ts';
-	import { etatSync } from '../sync.ts';
+	import { commenceParLEssentiel, poserDepart, seuilDu, seuilHabituel } from '../seuil.ts';
+	import { compteDejaServi, etatSync } from '../sync.ts';
 	import type { FetePerso, Pratique, Rang } from '../types.ts';
 	import {
 		CHOISIES,
@@ -141,11 +141,20 @@
 		im.decode?.().catch(() => {});
 	});
 
+	/** Une app neuve commence par l'essentiel, tant que la question du temps n'a pas de réponse (seuil.ts). */
+	async function partirDeLEssentiel() {
+		if (depart !== 'bienvenue' || seuilHabituel() !== null) return;
+		poserDepart(true);
+		await suiteDesReponses();
+	}
 	async function commencer() {
+		await partirDeLEssentiel();
 		await noterParcours({ vu: true });
 		aller(premierEcran($profil));
 	}
 	async function remettre() {
+		// « Plus tard » au milieu des questions : le départ est déjà posé, ou le compte retrouvé n'en veut pas
+		if (ecran === 'bienvenue') await partirDeLEssentiel();
 		await noterParcours({ vu: true });
 		vider();
 		plusTard();
@@ -238,6 +247,7 @@
 			return d ? [{ cle, nom, quand: jourEtMois(d.jour, d.mois) }] : [];
 		})
 	);
+	const lEssentiel = $derived((void seuil, seuilDu(date) === 'praecipua'));
 	const rienDit = $derived(!anniversaires.length && seuil === null && !Object.values($profil?.reponses ?? {}).some((r) => r.v));
 
 	// ---- compte : retrouvé à l'entrée, ou créé à la fin
@@ -248,7 +258,10 @@
 	async function apresConnexion() {
 		const p = await lireReponses();
 		if (!jamaisVu(p)) return finir();
-		await commencer();
+		if (!compteDejaServi()) return commencer();
+		// un compte qui servait déjà, sans réponse : sa liste reste telle qu'elle est
+		await noterParcours({ vu: true });
+		aller(premierEcran($profil));
 	}
 	let decide = false;
 	$effect(() => {
@@ -419,6 +432,9 @@
 									{/each}
 								</div>
 							{/if}
+							{#if temps === '' && commenceParLEssentiel()}
+								<p class="aide">Sans réponse, Aujourd’hui montre d’abord l’essentiel ; le reste s’ouvre sous la liste.</p>
+							{/if}
 							{#if temps === 'essentiel' || temps === 'choisi'}
 								<p class="effet" role="status">
 									Aujourd’hui ne montrera d’abord que l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}. Les rappels à heure
@@ -447,8 +463,13 @@
 						{/if}
 						{#if rienDit}
 							<p class="aide">
-								Vous n’avez rien renseigné : votre journée est celle de tous. Tout se règle quand vous voudrez, dans le Profil, à «&nbsp;Vos
-								réponses&nbsp;».
+								{#if lEssentiel}
+									Vous n’avez rien renseigné : Aujourd’hui montre d’abord l’essentiel. Le reste s’ouvre sous la liste, par «&nbsp;Tout
+									afficher&nbsp;». Tout se règle quand vous voudrez, dans le Profil, à «&nbsp;Vos réponses&nbsp;».
+								{:else}
+									Vous n’avez rien renseigné : votre journée est celle de tous. Tout se règle quand vous voudrez, dans le Profil, à
+									«&nbsp;Vos réponses&nbsp;».
+								{/if}
 							</p>
 						{:else}
 							<ul class="recap">
@@ -468,10 +489,11 @@
 											la neuvaine le précède, du {neuvaine.du} au {neuvaine.au}{/if}.
 									</li>
 								{/each}
-								{#if seuil === 'praecipua'}
+								{#if lEssentiel}
 									<li>
 										<strong>Chaque jour</strong>
-										Aujourd’hui montre d’abord l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}.
+										Aujourd’hui montre d’abord l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if} ; le reste s’ouvre sous la liste,
+										par «&nbsp;Tout afficher&nbsp;».
 									</li>
 								{/if}
 							</ul>

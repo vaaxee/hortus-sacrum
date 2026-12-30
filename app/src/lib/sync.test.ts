@@ -3,6 +3,7 @@
  * et un faux serveur qui suit les règles de supabase/migrations (le plus récent gagne, collections permises, jsonb qui
  * ne garde pas l'ordre des champs, dates écrites « +00:00 »). Aucune requête ne sort.
  */
+import * as seuil from './seuil.ts';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import Dexie from 'dexie';
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb';
@@ -569,6 +570,67 @@ describe('données faites avant de se connecter', () => {
 		await b.fini();
 		await a.fini();
 		for (const x of [a, b]) expect(await lire(x)).toEqual({ cordon: 'oui', medaille: 'non', carmel: 'porte', michel: 'oui' });
+	});
+});
+
+describe('« l’essentiel d’abord », pour les seules installations nouvelles', () => {
+	const DEPART_CLE = 'seuil-depart';
+	const vu = (a: Appareil) => {
+		a.poser();
+		return seuil.seuilDu('2027-01-10');
+	};
+	const nouveau = async () => {
+		const a = await neuf();
+		a.stockage.setItem(DEPART_CLE, 'praecipua');
+		return a;
+	};
+	it('un compte neuf le garde, et le rend au second appareil neuf', async () => {
+		const a = await (await nouveau()).connecter(U);
+		expect(vu(a)).toBe('praecipua');
+		const b = await (await neuf()).connecter(U);
+		expect(vu(b)).toBe('praecipua');
+	});
+	it('un compte qui servait déjà ne le reçoit pas : l’appareil neuf y renonce, l’ancien ne change pas', async () => {
+		const a = await (await neuf()).connecter(U);
+		await a.cocher('prog:angelus');
+		await a.fini();
+		const b = await (await nouveau()).connecter(U);
+		await a.fini();
+		expect([vu(a), vu(b)]).toEqual(['supererogatoria', 'supererogatoria']);
+		expect([...b.stockage.m.keys()]).not.toContain(DEPART_CLE);
+	});
+	it('un appareil qui servait déjà, sans compte, garde sa liste entière ; aucun appareil neuf ne le ramène', async () => {
+		const a = await (await nouveau()).connecter(U);
+		const b = await neuf();
+		await b.cocher('prog:angelus');
+		await b.connecter(U);
+		expect(vu(b)).toBe('supererogatoria');
+		const c = await (await nouveau()).connecter(U);
+		await a.fini();
+		expect([vu(a), vu(b), vu(c)]).toEqual(['supererogatoria', 'supererogatoria', 'supererogatoria']);
+	});
+	it('« Tout » choisi reste « Tout », par le compte et par la sauvegarde', async () => {
+		const a = await (await nouveau()).connecter(U);
+		a.stockage.setItem('seuil-habituel', 'supererogatoria');
+		await a.fini();
+		const b = await (await nouveau()).connecter(U);
+		expect(vu(b)).toBe('supererogatoria');
+		a.poser();
+		const s = structuredClone(await a.base.exporter());
+		const c = await nouveau();
+		await c.base.importer(s, 'fusionner');
+		expect(vu(c)).toBe('supererogatoria');
+	});
+	it('sauvegarde d’avant, sans le temps : la liste de son auteur reste entière, et un « Tout » d’ici n’est pas effacé', async () => {
+		const a = await neuf();
+		const { temps: _t, ...s } = structuredClone(await a.base.exporter());
+		const b = await nouveau();
+		await b.base.importer(s, 'remplacer');
+		expect(vu(b)).toBe('supererogatoria');
+		const c = await nouveau();
+		c.stockage.setItem('seuil-habituel', 'supererogatoria');
+		await c.base.importer(s, 'remplacer');
+		expect(vu(c)).toBe('supererogatoria');
 	});
 });
 

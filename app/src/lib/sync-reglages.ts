@@ -62,6 +62,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'reprise-lecture': null,
 	/** « Combien de temps chaque jour » (seuil.ts) : rang affiché d'habitude, quand le jour n'a pas son propre choix. */
 	'seuil-habituel': null,
+	/** Installation nouvelle, sans réponse : l'essentiel d'abord (seuil.ts). Ne se donne jamais à qui servait déjà (sync.ts). */
+	'seuil-depart': null,
 	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
 	seuil: null
 };

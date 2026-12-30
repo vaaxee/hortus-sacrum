@@ -44,7 +44,7 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	// la journée de tous : la couronne est là, rien n'est laissé
 	await aujourdhui();
 	await expect(ligne(page, COURONNE)).toBeVisible();
-	await expect(page.getByText(/laissées? par le choix du jour/)).toHaveCount(0);
+	await expect(page.getByText(/laissées? de côté/)).toHaveCount(0);
 
 	// le rang livré est montré ; la phrase d'aide dit le lien avec Aujourd'hui
 	await programme();
@@ -69,7 +69,7 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	await expect(ligne(page, COURONNE)).toHaveCount(0);
 	await expect(ligne(page, TRIPLE)).toBeVisible();
 	const laissees = page.locator('.laissees');
-	await expect(laissees).toContainText('1 dévotion laissée par le choix du jour');
+	await expect(laissees).toContainText('1 dévotion laissée de côté aujourd’hui');
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	await laissees.scrollIntoViewIfNeeded();
 	await capture('aujourdhui-laissee');

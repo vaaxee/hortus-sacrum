@@ -27,6 +27,7 @@ import { META_ARCHIVE, META_BASCULE } from './programme/bascule.ts';
 import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
 import { amorcer, DEPART } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
+import { commenceParLEssentiel, poserDepart } from './seuil.ts';
 import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
@@ -440,7 +441,13 @@ async function executer(s: Session) {
 		// ce qui a été fait ici avant de se connecter attend, avec sa date, la rencontre avec le compte
 		if (premiere) await completer();
 		const rappelsAvant = JSON.stringify(await lireMeta('rappels'));
+		const servait = premiere && (await dejaServi());
+		const avaitDepart = commenceParLEssentiel();
 		const vus = await recevoir(uid, premiere);
+		if (premiere) {
+			compteServait = vus.size > 0;
+			await accorderLeDepart(vus, servait && !avaitDepart);
+		}
 		// tout le compte a été lu : ce que l'utilisateur a ici et que le compte n'a pas doit y aller
 		if (complete) {
 			await completer(vus);
@@ -459,6 +466,31 @@ async function executer(s: Session) {
 			planifierRappels().catch((e) => console.error('rappels', e));
 	} catch (e) {
 		echouer(e, courriel, quand);
+	}
+}
+
+/** Le compte ouvert ici pour la première fois contenait-il déjà quelque chose ? (parcours de première ouverture) */
+let compteServait = false;
+export const compteDejaServi = () => compteServait;
+
+/** Cet appareil a déjà servi : quelque chose y a été noté, coché ou répondu. */
+async function dejaServi(): Promise<boolean> {
+	return !!((await db.fetes.count()) || (await db.coches.count()) || (await db.notes.count()) || (await db.meta.get(META_REPONSES)));
+}
+
+const DEPART_ESSENTIEL = 'local:seuil-depart';
+/**
+ * Première rencontre d'un appareil et d'un compte : « l'essentiel d'abord » (seuil.ts) ne vaut que si les deux sont nouveaux.
+ * Le compte servait sans lui : l'appareil l'abandonne. L'appareil servait sans lui : le compte l'abandonne. La liste de qui
+ * utilisait déjà l'app ne change donc pas.
+ */
+async function accorderLeDepart(vus: Set<string>, appareilSansLui: boolean) {
+	if (vus.size && !vus.has(`${REGLAGES}:${DEPART_ESSENTIEL}`)) {
+		await recevoirLocal('seuil-depart', null);
+		await db.sortie.delete(`${REGLAGES}:${DEPART_ESSENTIEL}`);
+	} else if (appareilSansLui && commenceParLEssentiel()) {
+		poserDepart(false);
+		await releverLocaux();
 	}
 }
 
@@ -642,6 +674,8 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 			...(distant as object),
 			...Object.fromEntries(Object.entries(local as object).filter(([c, v]) => v !== REGLAGES_DEFAUT[c as keyof typeof REGLAGES_DEFAUT]))
 		};
+	// un compte qui a déjà renoncé à « l'essentiel d'abord » ne le reprend pas d'un appareil neuf
+	if (id === DEPART_ESSENTIEL) return distant;
 	if (k === META_REPONSES) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
 	return localPlusRecent ? local : distant;
 }

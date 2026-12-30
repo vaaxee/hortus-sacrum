@@ -194,6 +194,9 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
   première visite, le service worker s'installe après l'ouverture de l'app (`lib/hors-ligne.ts` : l'enregistrement de SvelteKit est
   coupé dans `vite.config.ts`). Un fichier manquant faute de réseau se dit (`PasEncoreLa.svelte`), et n'est plus pris pour un jour
   sans texte. Mesures et détails : `docs/audits/PREMIERE_VISITE_2026-12-30.md`.
+- **L'essentiel d'abord pour les nouveaux (30 déc., décision de l'utilisateur)** : une installation nouvelle sans réponse à la
+  question du temps commence par « L'essentiel » (`seuil-depart`, `seuil.ts`) ; qui utilisait déjà l'app ne voit rien changer.
+  Règles et cas : `docs/conception/PREMIERE_OUVERTURE.md` › Lot 4.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
