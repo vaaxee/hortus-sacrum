@@ -520,6 +520,10 @@ t. VIII et XI à XV (environ 750), les mois de saint Joseph (237), du Sacré-Cœ
 psautier de Fillion en a 26, l'*Officium parvum* 12. Le latin de Guéranger, les noms propres et les passages trop abîmés en sont ôtés :
 les tomes VIII à XV demandent une relecture entière, page par page.
 
+Tri (30 déc., `trier_lectures.py` → `liste_lectures_triee.tsv`), Chaignon ôté parce que relu à part : 1 766 formes, dont 1 567 fautes probables, 133
+formes anciennes ou rares à garder, 32 mots latins, 20 chiffres romains, 14 noms propres. C’est un avis sur la forme, rien n’est corrigé : la
+décision se prend sur l’image.
+
 ## Sans image : Petit bréviaire du Sacré-Cœur
 
 Le PDF n'est plus accessible (`A_FOURNIR.md`). Rien n'est corrigé ; fautes de lecture très probables, à voir sur l'image :

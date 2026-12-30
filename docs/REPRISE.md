@@ -232,7 +232,8 @@ Décision : une coquille évidente du livre est corrigée (forme imprimée gard�
 un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
 `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée ; saint Anselme, t. I
 et II, entier ; saint Alphonse (1841) ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
-recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, 1 917 formes).
+recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, triée dans
+`liste_lectures_triee.tsv` : 1 567 fautes probables hors Chaignon).
 
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
