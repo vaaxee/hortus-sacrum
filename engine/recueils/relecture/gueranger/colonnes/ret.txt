@@ -1298,7 +1298,7 @@
 15 1	Délivrez-moi, jusqu'au premier V/. Seigneur, ayez pitié.	Délivrez-moi jusqu'au premier V/.⏎⏎Seigneur, ayez pitié.
 15 1	Christ, ayez pitié. Seigneur, ayez pitié.	Christ, ayez pitié.⏎⏎Seigneur, ayez pitié.
 15 1	le reste en silence. V/. Et	le reste en silence.⏎⏎V/. Et
-15 1	porte de l'enfer, R/. Seigneur	porte de l'enfer,⏎⏎R/. Seigneur
+15 1	Mais délivrez-nous du mal.⏎⏎V/. De la porte de l'enfer, R/. Seigneur	Mais délivrez-nous du mal.⏎⏎V/. De la porte de l'enfer,⏎⏎R/. Seigneur
 15 1	V/. Qu'ils reposent en paix. R/. Amen. V/. Seigneur	V/. Qu'ils reposent en paix.⏎⏎R/. Amen.⏎⏎V/. Seigneur
 15 1	V/. Le Seigneur soit avec vous. R/. Et	V/. Le Seigneur soit avec vous.⏎⏎R/. Et
 15 1	ORAISC ABSOLVE	ORAISON.⏎⏎ABSOLVE
@@ -1316,3 +1316,296 @@
 15 1	Jugis abstinentia. Nos	Jugis abstinentia.⏎⏎Nos
 15 1	Assequi cœlestia. Amen.	Assequi cœlestia.⏎⏎Amen.
 15 1	les cieux.⏎⏎Amen.⏎⏎pour⏎⏎### Notes	les cieux.⏎⏎Amen.⏎⏎### Notes
+15 2	sans trêve, en tous ! lieux	sans trêve, en tous lieux
+15 2	renferme en [ son sein	renferme en son sein
+15 2	dardant sur elle ' soudainement	dardant sur elle soudainement
+15 2	parcoururent l'a terre	parcoururent la terre
+15 2	profanant es saints	profanant les saints
+15 2	de l'Esprit- Saint; il	de l'Esprit-Saint ; il
+15 2	Saints ne- méritent	Saints ne méritent
+15 2	déjà condamnés 2, l'Eglise	déjà condamnés, l'Eglise
+15 2	les condamne 3. » *	les condamne. »
+15 2	par le monde, De invoctionc, veneratioa nect reliquiis Sanctorum. point consacre tic fête universelle au culte essentiellement local de ces rc précieux	par le monde, n'a point consacré de fête universelle au culte essentiellement local de ces restes précieux
+15 2	SAINTES RELIQUES. a fête	SAINTES RELIQUES.⏎⏎LA fête
+15 2	Psaume xxxm. Il	Psaume xxxiii. Il
+15 2	au dernier jour l.⏎⏎M ui r e tribulationes I KTOMBREUSES furent les⏎⏎trijustorum, et de his | iN⏎⏎bulations des justes, et⏎⏎omnibus	au dernier jour.⏎⏎INTROÏT.⏎⏎MULTÆ tribulationes justorum, et de his omnibus
+15 2	Gloria Patri. Mul-⏎⏎le Seigneur les a	Gloria Patri. Multæ.⏎⏎NOMBREUSES furent les tribulations des justes, et le Seigneur les a
+15 2	Lcs miracles	Les miracles
+15 2	vraiment morts *. Ils doivent augmenter notre^ foi	vraiment morts. Ils doivent augmenter notre foi
+15 2	2 0 S Lectio libri	EPITRE.⏎⏎Lectio libri
+15 2	ÉCCLI. XLIv.	Eccli. xliv.
+15 2	aïeux première es saintes Reliques formaient pour nos richesse, le trésor par⏎⏎excellence	LES saintes Reliques formaient pour nos aïeux la première richesse, le trésor par excellence
+15 2	graisse de la terre *, bénédictions	graisse de la terre, bénédictions
+15 2	elle gardai? les	elle gardait les
+15 2	sa perte. Pourtant « ici	sa perte.⏎⏎Pourtant « ici
+15 2	dans ses Saints *. Le	dans ses Saints. Le
+15 2	ergo, docete^, se	ergo, docete, se
+15 2	de leur vivant, « Je	de leur vivant. « Je
+15 2	fructum afferatis 3. Conf	fructum afferatis. Conf
+15 2	pèlerinage \ mortel	pèlerinage mortel
+15 2	de notre \ Hilaire	de notre Hilaire
+15 2	par ma longueur 4. » Le Temps après la Pente* Le Graduel	par ma longueur. »⏎⏎Le Graduel
+15 2	leurs couches • d'honneur ici-bas	leurs couches d'honneur ici-bas
+15 2	faible image.⏎⏎EXSUL i ABUNT Sancti in gloria : laetabuntur in⏎⏎cubilibus suis.	faible image.⏎⏎GRADUEL.⏎⏎EXSULTABUNT Sancti in gloria : lætabuntur in cubilibus suis.
+15 2	Alléluia, alléluia. V/. Justi epulentur, et exsultent in conspectu Dei : et delectentur in lætitia. Alléluia.	Alleluia, alleluia.⏎⏎V/. Justi epulentur, et exsultent in conspectu Dei : et delectentur in lætitia. Alleluia.
+15 2	LES saints tressailliront⏎⏎d'allégresse	LES saints tressailliront d'allégresse
+15 2	couches d'honneur. V/. Chantez	couches d'honneur.⏎⏎V/. Chantez
+15 2	Alléluia, alléluia. V/. Que les	Alleluia, alleluia.⏎⏎V/. Que les
+15 2	transports de la joie. Alléluia.	transports de la joie. Alleluia.
+15 2	ÉVANGILE.⏎⏎due.⏎⏎Sequentia	ÉVANGILE.⏎⏎Sequentia
+15 2	est à vous.' Bienheureux	est à vous. Bienheureux
+15 2	pleurez, pare que	pleurez, parce que
+15 2	En⏎⏎vérité, en vérité je	« EN vérité, en vérité je
+15 2	plus grandes *. » Cette	plus grandes. » Cette
+15 2	Jésus -qui croiraient	Jésus qui croiraient
+15 2	pas de l'é- troite province	pas de l'étroite province
+15 2	entier que s ébranleraient	entier que s'ébranleraient
+15 2	Saints dans L'éloquent	Saints dans l'éloquent
+15 2	Paulin de Noie	Paulin de Nole
+15 2	infirmes mortels l. S'il	infirmes mortels. S'il
+15 2	aux plus grands 2, la	aux plus grands, la
+15 2	doués pour . nous	doués pour nous
+15 2	leur main s'y trou sa	leur main s'y trouve et sa
+15 2	crédit au' ciel3. Du	crédit au ciel. Du
+15 2	semences de vie. les cendres	semences de vie, les cendres
+15 2	des fleuves 4. »	des fleuves. »
+15 2	ses Saints ; ' car	ses Saints ; car
+15 2	Deus Israël ipse dabit virtutem et fortitudincmplebi sure, benedictus Deus. Alléluia. •a⏎⏎dmirarle est Dieu dans a* ses Saints; c'est lui. le	Deus Israel ipse dabit virtutem et fortitudinem plebi suæ, benedictus Deus. Alleluia.⏎⏎ADMIRABLE est Dieu dans ses Saints ; c'est lui, le
+15 2	béni soit-il 1 Alléluia	béni soit-il ! Alleluia
+15 2	homme pour Dieu ?» disait	homme pour Dieu ? » disait
+15 2	ossements sacrés !. Et	ossements sacrés. Et
+15 2	tout salut.⏎⏎IMPLORAMUS	tout salut.⏎⏎SECRÈTE.⏎⏎IMPLORAMUS
+15 2	faites que, e vénérant les Reliques vos Saints	faites que, vénérant les Reliques de vos Saints
+15 2	dernier jour 2. »	dernier jour. »
+15 2	COMMUNION. justes, réjouissez-vous J⏎⏎dans le Seigneur; la louange⏎⏎convient aux cœurs droits.⏎⏎GAUDete justi in Domino : rectos decet collaudatio.	COMMUNION.⏎⏎GAUDETE justi in Domino : rectos decet collaudatio.⏎⏎JUSTES, réjouissez-vous dans le Seigneur ; la louange convient aux cœurs droits.
+15 2	Reliques saintes : C est ce que l'ait l'Eglise	Reliques saintes ? C'est ce que fait l'Eglise
+15 2	POS I COMMl MULTIPLICA	POSTCOMMUNION.⏎⏎MULTIPLICA
+15 2	ita corum perpetua	ita eorum perpetua
+15 2	à la fin de la Messe, i es⏎⏎LES VÊPRES	à la fin de la Messe, de celui de saint Jean.⏎⏎LES VÊPRES
+15 2	celles Vêpres sont les mêmes que o L Commun de plusieurs Martyrs, du avec la	LES Vêpres sont les mêmes que celles du Commun de plusieurs Martyrs, avec la
+15 2	laverunt stolas suas. Dominus, page 45.	laverunt stolas suas.
+15 2	repromissiones. tibi, Domine, page 46.	repromissiones.
+15 2	de l'Agneau. Psaume cix. Dixit 2. Ant. LES	de l'Agneau.⏎⏎Psaume cix. Dixit Dominus, page 45.⏎⏎2. Ant. LES
+15 2	des promesses. Psaume CX. Confitebor 3. Ant. LA	des promesses.⏎⏎Psaume cx. Confitebor tibi, Domine, page 46.⏎⏎3. Ant. LA
+15 2	4-ANr' Deusomnem lacryraam ab	4. Ant. ABSTERGET Deus omnem lacrymam ab
+15 2	sed nec ullus: quoniam	sed nec ullus dolor : quoniam
+15 2	4.Ant.|J toute larme	4. Ant. DIEU essuiera toute larme
+15 2	Psaume cxn. Laudate pueri, page 49. 5. Ant. IN	Psaume cxii. Laudate pueri, page 49.⏎⏎5. Ant. IN
+15 2	page io3.⏎⏎JUSTORUM	page 103.⏎⏎CAPITULE. (Sap. iii.)⏎⏎JUSTORUM
+15 2	DES âmes des justes	LES âmes des justes
+15 2	atteindra pas. -Aux yeux	atteindra pas. Aux yeux
+15 2	IY.MNK.⏎⏎	HYMNE.⏎⏎
+15 2	genus optimum. Illi	genus optimum.⏎⏎Illi
+15 2	bone cœlitum. tum. Hi	bone cœlitum.⏎⏎Hi
+15 2	carpsit penetralia. Cæd	carpsit penetralia.⏎⏎Cæd
+15 2	Conservat patientiam. Quæ	Conservat patientiam.⏎⏎Quæ
+15 2	tempora laureis. le summa	tempora laureis.⏎⏎Te summa
+15 2	seriem canant. Amen.⏎⏎V/. EXSULTABUNT Sancti in gloria. R/. Lætabuntur cubilibus	seriem canant.⏎⏎Amen.⏎⏎V/. EXSULTABUNT Sancti in gloria.⏎⏎R/. Lætabuntur in cubilibus
+15 2	dans la gloire. R/. Ils	dans la gloire.⏎⏎R/. Ils
+15 2	CAPITULE. fSap. III.)⏎⏎antienne de Magnificat.	ANTIENNE DE Magnificat.
+15 2	EES âmes des Saints	LES âmes des Saints
+15 2	page 53. L'Oraison, page 207.	page 53.⏎⏎L'Oraison, page 207.
+15 2	de l'Octave. S Plusieurs Eglises chantent en cette Fête l'Hymne suivante, œuvre de Claude Santeul,⏎⏎pas confondre avec le qu'il ne faut Victorin son frère, et dont les compositions remportent sur celles de Jean-Baptiste⏎⏎Santeul en onction et⏎⏎en simplicité comme par l'orthodoxie.⏎⏎Ovos, unanimes⏎⏎christiadum	de l'Octave.⏎⏎PLUSIEURS Eglises chantent en cette fête l'Hymne suivante, œuvre de Claude Santeul, qu'il ne faut pas confondre avec le Victorin son frère, et dont les compositions l'emportent sur celles de Jean-Baptiste Santeul en onction et en simplicité comme par l'orthodoxie.⏎⏎HYMNE.⏎⏎O VOS, unanimes christiadum
+15 2	quando piis aequa laboribus Felices animœ gaudia	quando piis æqua laboribus Felices animæ gaudia
+15 2	sociis débita redditur	sociis debita redditur
+15 2	secum simul immolât.	secum simul immolat.
+15 2	Tutum praesidium	Tutum præsidium
+15 2	Nobis semper in omnibus.⏎⏎IYMNE.⏎⏎Chœurs des chrétiens	Nobis semper in omnibus.⏎⏎Amen.⏎⏎CHŒURS des chrétiens
+15 2	que nous ont lais> habitants	que nous ont laissés les habitants
+15 2	tous à jamais.⏎⏎Amen.⏎⏎Amen.	tous à jamais.⏎⏎Amen.
+15 2	deberet. (Quique	deberet. Quique
+15 2	Père toutpuissant	Père tout-puissant
+15 2	afin qu'elle fut digne	afin qu'elle fût digne
+15 2	le doigt méme de	le doigt même de
+15 2	Amen.⏎⏎222 Le Temps après la P⏎⏎	Amen.⏎⏎
+15 2	Competenti munere. Sicut	Competenti munere.⏎⏎Sicut
+15 2	Fons misericordia. Fontis	Fons misericordiæ. Fontis
+15 2	Deus indulgentiæ. Nec	Deus indulgentiæ.⏎⏎Nec
+15 2	da locum venis. non est	da locum veniæ. Non est
+15 2	Dono Tuæ gratiæ. Tu	Dono Tuæ gratiæ.⏎⏎Tu
+15 2	Per Tuam clementiam. Nec	Per Tuam clementiam.⏎⏎Nec
+15 2	æterna gaudia. Amen.	æterna gaudia.⏎⏎Amen.
+15 2	DU sant fond	DU fond
+15 2	justice qu'il nous aut :	justice qu'il nous faut :
+15 2	la miséricorde. Vous avez	la miséricorde.⏎⏎Vous avez
+15 2	Amen⏎⏎CtlA CT1A <t»A wtiA CV±A CtlA CTiA CTïA *tïA ctlA CTïA ftljl Notes⏎⏎I Aug. Sermo cccxviii, de Stephano Mari. v. i5. — 3. AuG. Sermo cclxxv, de Vincentio Mari. n.⏎⏎— 2. Psalm. cxv,⏎⏎	Amen⏎⏎### Notes⏎⏎1 Aug. Sermo cccxviii, de Stephano Mart. v. — 2. Psalm. cxv, 15. — 3. Aug. Sermo cclxxv, de Vincentio Mart. ii.⏎⏎
+15 3	chasseur 3'âmes	chasseur d'âmes
+15 3	l'Apôtre de TArdenne	l'Apôtre de l'Ardenne
+15 3	de Macstricht	de Maestricht
+15 3	le 3o mai	le 30 mai
+15 3	ANTIENNE 1.	ANTIENNE.
+15 3	l'allégresse : éternelle	l'allégresse éternelle
+15 3	royaume de Dieu.⏎⏎I. ⏎⏎ORAISON	royaume de Dieu.⏎⏎ORAISON
+15 3	Par Jésus-Christ.⏎⏎Confesseurs ; saint⏎⏎	Par Jésus-Christ.⏎⏎
+15 4	écouter la sainte⏎⏎Eglise.	écouter la sainte Eglise.
+15 4	clericali militi: adscriptus	clericali militiæ adscriptus
+15 4	liberalibus Adolescens disciplinis Papias operam	Adolescens liberalibus disciplinis Papiæ operam
+15 4	ætatis annum a agens, Pio	ætatis annum agens, a Pio
+15 4	seipsum eximia sanctitatis præluxit exemplar. In profligan-⏎⏎	seipsum eximiæ sanctitatis præbuit exemplar. In profligandis hæreticis e partibus Rhætorum et Helvetiorum, quorum plurimos ad christianam fidem convertit, maxime laboravit.⏎⏎
+15 4	Inscrit des l'enfance	Inscrit dès l'enfance
+15 4	vingt troisième année	vingt-troisième année
+15 4	On le vit des lors	On le vit dès lors
+15 4	foi véritable,⏎⏎et JHelvetiorum, ianam fidem convertit, dis hcereticis e partibus Rh⏎⏎quorum plurimos ad christ HUJUS viri	foi véritable.⏎⏎HUJUS viri
+15 4	pauperes 'erogavit	pauperes erogavit
+15 4	retulit.⏎⏎maxime laboravit.⏎⏎UNE	retulit.⏎⏎UNE
+15 4	par son' oncle	par son oncle
+15 4	pestiférés curent en lui	pestiférés eurent en lui
+15 4	>HUJUS viri caritas […]numerum retulit.	maxime laboravit.
+15 4	maxime laboravit. HUJUS viri	maxime laboravit.⏎⏎HUJUS viri
+15 4	parfois "quelques légumes	parfois quelques légumes
+15 4	intervention Île catéchisme	intervention le catéchisme
+15 4	C⏎⏎uccesseur d'Ambroise, vous fûtes l'héritier - de	SUCCESSEUR d'Ambroise, vous fûtes l'héritier de
+15 4	crédit au ciel i obtenir	crédit au ciel nous obtenir
+15 4	sont les habitants L Et	sont les habitants. Et
+15 4	dit le Seigneur 2.⏎⏎Combien justement vous disiez, ô (maries :	dit le Seigneur.⏎⏎Combien justement vous disiez, ô Charles :
+15 4	a sacerdote \ Prêtres, ■ instruments	a sacerdote. Prêtres, instruments
+15 4	malheur des nations⏎⏎	malheur des nations. »⏎⏎
+15 4	pasteurs du troupérira, s'éteindra, sera muette, au cœur du prêtre et sur ses lèvres. Ezech. vil, 26. Acta Eccl. Mediolan. Constitutiones et regulæ societatis scholarum doctrinæ christianae, Cap. ni. — 4. Concio I⏎⏎ad Clerum, in Synod. diœces. XL⏎⏎q peau, pourquoi	pasteurs du troupeau, pourquoi
+15 4	brigues ambitieuses 4 ? »	brigues ambitieuses ? »
+15 4	effors communs 2. »	effors communs. »
+15 4	formé en vous 3 ! C'est	formé en vous ! C'est
+15 4	cri de la Mère 4 en travail de ses fils 5. tous lieux l'amour tic cette discipline sainte, OÙ la	cri de la Mère en travail de ses fils.⏎⏎Daignez, bienheureux Pontife, ranimer en tous lieux l'amour de cette discipline sainte, où la
+15 4	merveilleuse. 11 peut	merveilleuse. Il peut
+15 4	n'ignorer point cjiie parmi les tic de l'Eglise	n'ignorer point que parmi les trésors de l'Eglise
+15 4	doctrine et tics sacrements	doctrine et des sacrements
+15 4	à Trente 2, magnifiquement	à Trente, magnifiquement
+15 4	redire avec vous 3 à l'Eglise	redire avec vous à l'Eglise
+15 4	sacerdotales^ et mon peuple sera rempli de mes biens 4.	sacerdotales, et mon peuple sera rempli de mes biens.
+15 4	commun triomphe L'Eglise	commun triomphe. L'Eglise
+15 4	commune gloire.⏎⏎PRÆSTA	commune gloire.⏎⏎ORAISON.⏎⏎PRÆSTA
+15 4	Vital et Agricola, grâce d'être	Vital et Agricola, la grâce d'être
+15 4	n evenons à l'Octave des Saints par cette ^ Séquence	REVENONS à l'Octave des Saints par cette Séquence
+15 4	Que i amour affermit	Que l'amour affermit
+15 4	Que par vous secourus, Nous repoussions courageusement les esprits de malice, à Afin	Que par vous secourus, nous repoussions courageusement les esprits de malice,⏎⏎Afin
+15 4	nous empruntons morts.⏎⏎VB l'Euchologe. ou Rituel des Grecs, quelques traits de ses prières⏎⏎IN OFFICIO EXSEQUIARUM. in⏎⏎	Nous empruntons à l'Euchologe, ou Rituel des Grecs, quelques traits de ses prières pour les morts.⏎⏎IN OFFICIO EXSEQUIARUM.⏎⏎
+15 4	sepulcra circumlustremus ubi corporis	sepulcra circumlustremus. Ubi corporis
+15 4	nescientis ; Dei genitrix	nescientis ; Dei genitrix
+15 4	justorum heredem illum	justorum hæredem illum
+15 4	donner le repos, Qu'est-ce	donner le repos.⏎⏎Qu'est-ce
+15 4	éternelle mémoire, à notre Frère	éternelle mémoire, ô notre Frère
+15 4	Gloire ;à Dieu, auquel il a plu ainsi : *^afcw**t3fo***(*i*i*t3fc(*XwXXww 3K>	Gloire à Dieu, auquel il a plu ainsi !
+15 5	L'Esprit et l'Epouse disent : Venez. Que celui qui écoute dise aussi : Vent^ K — Oui, je viendrai bientôt 2. — Amen ! Vene\y Seigneur Jésus 3.	ET l'Esprit et l'Epouse disent : Venez. Que celui qui écoute dise aussi : Venez. — Oui, je viendrai bientôt. — Amen ! Venez, Seigneur Jésus.
+15 5	devra renoncera disputer	devra renoncer à disputer
+15 5	dire ainsi, de spontanéité	dire ainsi, de sa spontanéité
+15 5	maintenu à L'arrière- plan tant de labeurs : elle n'aura plus qu'un mot: Venez ! là dans	maintenu à l'arrière-plan tant de labeurs ; elle n'aura plus qu'un mot : Venez ! Et dans
+15 5	seront ébranlées l, elle	seront ébranlées, elle
+15 5	Voici l'Epoux 2 !	Voici l'Epoux !
+15 5	son cœur toutes" choses	son cœur toutes choses
+15 5	nos pères. Les Eglises	nos pères.⏎⏎LES Eglises
+15 5	sacrata festalia. Mariam	sacrata festalia.⏎⏎Mariam
+15 5	tuum peccata. Angelorum	tuum peccata.⏎⏎Angelorum
+15 5	cœli gaudia. Tu	cœli gaudia.⏎⏎Tu
+15 5	Plebis pectora, Stephane gloriose	Plebis pectora.⏎⏎Stephane gloriose
+15 5	Sanctorumque Martyrum rum Turma	Sanctorumque Martyrum Turma
+15 5	Corpora seque firma	Corpora æque firma
+15 5	clemens precata. Regina	clemens precata.⏎⏎Regina
+15 5	ad superna. Polorum vera gaudia. Subjungant	ad superna. Polorum vera gaudia.⏎⏎Subjungant
+15 5	disposent a goûter	disposent à goûter
+15 5	l'intrépidite des coeurs et des corps pour les abattre l'ennemi sous traits de notre foi sainte. Glorieux	l'intrépidité des cœurs et des corps pour abattre l'ennemi sous les traits de notre foi sainte.⏎⏎Glorieux
+15 5	vous êtes mère et la souillure	vous êtes mère et la souillure
+15 5	non menteuses. Amen dise	non menteuses.⏎⏎Amen dise
+15 5	Vêpres des morts.⏎⏎⏎⏎DEUS	Vêpres des morts.⏎⏎HYMNE.⏎⏎DEUS
+15 5	Pater effigiasti. Tua	Pater effigiasti.⏎⏎Tua
+15 5	caro servit. Rescissa	caro servit.⏎⏎Rescissa
+15 5	aura liquorem. Quia	aura liquorem.⏎⏎Quia
+15 5	texta retexi. Hinc	texta retexi.⏎⏎Hinc
+15 5	ambitus or« nat. Hoc	ambitus ornat.⏎⏎Hoc
+15 5	sopor urget. Qui jacta	sopor urget.⏎⏎Qui jacta
+15 5	aggere terra: Opus	aggere terræ : Opus
+15 5	pius omnipotenti. Quia	pius omnipotenti.⏎⏎Quia
+15 5	ire latronem.⏎⏎hymne.⏎⏎SOURCE	ire latronem.⏎⏎SOURCE
+15 5	ne dure pas. De la les	ne dure pas.⏎⏎De là les
+15 5	le Christ toutpuissant	le Christ tout-puissant
+15 5	nemus illud adiré Homini	nemus illud adire Homini
+15 5	Optime⏎⏎Ductor, Famulam tibi praecipe	Optime Ductor, Famulam tibi præcipe
+15 5	rogis fac aliénas	rogis fac alienas
+15 5	honor tibi; fons |j pietatis	honor tibi, fons pietatis
+15 5	sive Do-il mino Orbis Régi ; qui Deus I unus.⏎⏎	sive Domino Orbis Regi ; qui Deus unus.⏎⏎Amen.⏎⏎
+15 5	puissance souveraine nateur qui régit l'univers : un seul Dieu.⏎⏎Amen.⏎⏎Amen.	puissance souveraine au Père, au Fils, au Dominateur qui régit l'univers : un seul Dieu.⏎⏎Amen.
+15 5	Messe des défunts. une chose vraiment⏎⏎Vere dignum	Messe des défunts.⏎⏎PRÉFACE.⏎⏎VERE dignum
+15 5	gratias agere: Domine sancte, Pater omnipotens, æterne Deus : per	gratias agere : Domine sancte, Pater omnipotens, æterne Deus ; per
+15 5	consoletur futurs immortalitatis	consoletur futuræ immortalitatis
+15 5	Sanctus,Sanctus, Sanctus.⏎⏎C i:si⏎⏎digne et juste équitable et salutaire, de vous rendre grâces en tout temps et en Loua lieux, Seigneur s.-iint. l'ère tout - puissant. i)"'M éternel	Sanctus, Sanctus, Sanctus.⏎⏎C'EST une chose vraiment digne et juste, équitable et salutaire, de vous rendre grâces en tout temps et en tous lieux, Seigneur saint, Père tout-puissant, Dieu éternel
+15 5	Car chez vos Seigneur	Car chez vos fidèles, Seigneur
+15 5	entière des cieux. nous chantons l'hymne de votre gloire. disant. sans	entière des cieux, nous chantons l'hymne de votre gloire, disant, sans
+15 6	Vous êtes mon héritage, Seigneur, alléluia, dans la terre des vivants, alléluia, alléluia. — Tire\ de cette prison mon âme; elle louera votre nom dans la terre des vivants, alléluia, alléluia. —	VOUS êtes mon héritage, Seigneur, alleluia, dans la terre des vivants, alleluia, alleluia. — Tirez de cette prison mon âme ; elle louera votre nom dans la terre des vivants, alleluia, alleluia. —
+15 6	en la terre des vivants, alléluia, alléluia.⏎⏎	en la terre des vivants, alleluia, alleluia.⏎⏎
+15 6	Missel mozarabe Les Grecs	Missel mozarabe. Les Grecs
+15 6	Office des défunts 2. Or	Office des défunts. Or
+15 6	romain rassemblé, I. In Missa defunctorum Ojjlcium (seu Introitus). Tu es portio mea, Domine, alléluia, in terra viventium, alléluia, alléluia. — f. Educ de carcere animam meam ad confitendum nomini tuo : in terra viventium, alléluia, alléluia. — Gloria et honor Patri, et Filio, et Spiritui Sancto. in sæcula sæculorum, amen : in terra viventium, alléluia, alléluia. — 2. Goar, Nota 6a ad Oflicium Exsequiarum in Euchologio. Temps après les psaumes retentissaient éclatants, et le sublime Alléluia remplissant les temples ébranlait leurs toits d'or1, m Deux	romain rassemblé, les psaumes retentissaient éclatants, et le sublime Alleluia remplissant les temples ébranlait leurs toits d'or. » Deux
+15 6	si tics larmes	si des larmes
+15 6	Rome même 2. C'est	Rome même. C'est
+15 6	grégorien 3, et où Ton prescrit	grégorien, et où l'on prescrit
+15 6	chant de Vin exitu Israël de Ægypto avec Alléluia pour Antienne.⏎⏎	chant de l'In exitu Israel de Ægypto avec Alleluia pour Antienne.⏎⏎1. In Missa defunctorum Officium (seu Introitus). Tu es portio mea, Domine, alleluia, in terra viventium, alleluia, alleluia. — V/. Educ de carcere animam meam ad confitendum nomini tuo : in terra viventium, alleluia, alleluia. — Gloria et honor Patri, et Filio, et Spiritui Sancto, in sæcula sæculorum, amen : in terra viventium, alleluia, alleluia. — 2. Goar, Nota 6a ad Officium Exsequiarum in Euchologio.⏎⏎
+15 6	que des psaumes 4. C'était	que des psaumes. C'était
+15 6	le garde près de⏎⏎I. Hierox. ad Oceanum, de morte Fabiolæ. — BAUDONIVIA, Vita Radegundis, 28. — 3. Nota 60O. 4. Hieron. Vita S. Pauli primi eremitse, lui délivré de toute crainte. Ne cherche pas d'autre explication à ces hymnes, à ces psaumes: ils expriment la joie1. »	le garde près de lui délivré de toute crainte. Ne cherche pas d'autre explication à ces hymnes, à ces psaumes : ils expriment la joie. »⏎⏎1. Hieron. ad Oceanum, de morte Fabiolæ. — 2. Baudonivia, Vita Radegundis, 28. — 3. Nota 680. — 4. Hieron. Vita S. Pauli primi eremitæ, 16.
+15 6	éternelle sécurité 2, il	éternelle sécurité, il
+15 6	appartient] d'accomplir	appartient d'accomplir
+15 6	dans le Seigneur 3. »	dans le Seigneur. »
+15 6	quelques traits.⏎⏎Nous emprunterons	quelques traits.⏎⏎NOUS emprunterons
+15 6	HYMNE.⏎⏎Cessez, lamentations; me- I 1 arrêtez vos larmes; |⏎⏎am mœsta quiesce queres,⏎⏎J rela, I. Chrys. In epist. ad Hebr. Homil. iv. — 2. Dionys. § 3. — Voir pour le témoignage des monuments, spécialement en nos régions, Le Blant, Inscriptions chrétiennes de la Gaule, nos 44, y3, etc. Lacrymas	1. Chrys. In epist. ad Hebr. Homil. iv. — 2. Dionys. De eccles. hierarch. Cap. VII, i, § 1, 2. — 3. Ibid. § 3. — Voir pour le témoignage des monuments, spécialement en nos régions, Le Blant, Inscriptions chrétiennes de la Gaule, nos 44, 73, etc.⏎⏎HYMNE.⏎⏎JAM mœsta quiesce querela, Lacrymas
+15 6	reparatio vitæ est. Quidnam	reparatio vitæ est.⏎⏎Quidnam
+15 6	data somno ? Nam	data somno ?⏎⏎Nam
+15 6	pristina gestet. Qu: pigra	pristina gestet.⏎⏎Quæ pigra
+15 6	meditantur aristas. Nunc	meditantur aristas.⏎⏎Nunc
+15 6	fragmina credo. Animæ fuit hæc domus olim, Factoris ab ore creata ;	fragmina credo.⏎⏎Animæ fuit hæc domus olim, Factoris ab ore creatæ ;
+15 6	principe Christo. Tu	principe Christo.⏎⏎Tu
+15 6	ænigmata vultus. Veniant	ænigmata vultus.⏎⏎Veniant
+15 6	trado figuram. Amen.⏎⏎vous qui pleurez sur des enfants chéris, ne vous : désolez	trado figuram.⏎⏎Amen.⏎⏎CESSEZ, lamentations ; mères, arrêtez vos larmes ; vous qui pleurez sur des enfants chéris, ne vous désolez
+15 6	toutes nos espérances Alors	toutes nos espérances ! Alors
+15 6	Amen. Le Temps après la Penh (le Répons est le dernier du troisième turne à L'Office	Amen.⏎⏎Ce Répons est le dernier du troisième Nocturne à l'Office
+15 6	bienfaiteurs et parents défui⏎⏎	bienfaiteurs et parents défunts.⏎⏎RÉPONS.⏎⏎
+15 6	in pœnis '. tenebrarum	in pœnis tenebrarum
+15 6	luceat eis. * Qui erant. ORAISON.⏎⏎	luceat eis. * Qui erant.⏎⏎ORAISON.⏎⏎
+15 6	in perpetua cum sanctis⏎⏎	in perpetua cum sanctis tuis luce lætentur. Per Dominum.⏎⏎
+15 6	sans fin. *Eux qui	sans fin. * Eux qui
+15 6	se réjouissent en I.⏎⏎Oratio super sindonem, in Missa quotidiana pro defunctis Fratribus, Sororibus, Propinquis et Benefactoribus.⏎⏎la compagnie de vos saints luis luce lœtentur. Per⏎⏎dans l'éternelle lumière. Par Dominum. Jésus-Christ.	se réjouissent en la compagnie de vos saints dans l'éternelle lumière. Par Jésus-Christ.⏎⏎1. Oratio super sindonem, in Missa quotidiana pro defunctis Fratribus, Sororibus, Propinquis et Benefactoribus.
+15 6	terra tollere. Confusa	terra tollere.⏎⏎Confusa
+15 6	Quam felix illa la civitas In qua jugis solemnitas ! Et	Quam felix illa civitas In qua jugis solemnitas ! Et
+15 6	Sed una VOX letantium	Sed una vox lætantium
+15 6	Se Monarchie subjici	Se Monarchiæ subjici
+15 6	cernunt in gloria. Illic Regina	cernunt in gloria.⏎⏎Illic Regina
+15 6	lapsus criminum. Nos	lapsus criminum.⏎⏎Nos
+15 6	Ici tout es, mélange	Ici tout est mélange
+15 6	dit l'Apocalypse, silence une demi-heure de Que fortunée est cette cite OÙ nulle fête ne prend fin ! combien est heureuse l'assemblée où tout souci est inconnu '.	dit l'Apocalypse, une demi-heure de silence.⏎⏎Que fortunée est cette cité où nulle fête ne prend fin ! combien heureuse l'assemblée où tout souci est inconnu !
+15 6	amour dans Îles cœurs	amour dans les cœurs
+15 6	ils jouissent de lui, ne sen rassasient	ils jouissent de lui, ne s'en rassasient
+15 6	jouir plus toujours Là	jouir plus toujours.⏎⏎Là
+15 6	voient la lumière Ces	voient la lumière.⏎⏎Ces
+15 7	Grand mystère que	« GRAND mystère que
+15 7	louange et d'allégresse. lorsque	louange et d'allégresse, lorsque
+15 7	tu te lamentes [ :... Pourtant, lorsque l'époux auquel tu Tas donnée	tu te lamentes ?... Pourtant, lorsque l'époux auquel tu l'as donnée
+15 7	ceux qui ri ont point d'espérance 2 ;	ceux qui n'ont point d'espérance ;
+15 7	splendides funérailles 3. »⏎⏎Thess. IV, 12. — 3. Chrys. Homilia de Dormientibus, V de Lazaro,⏎⏎	splendides funérailles. »⏎⏎1. Chrys. in Acta Ap. Homilia xxi, 3, 4. — 2. I Thess. iv, 12. — 3. Chrys. Homilia de Dormientibus, Va de Lazaro, 2.⏎⏎
+15 7	cortège funèbreune conduite	cortège funèbre une conduite
+15 7	dépouille mortelle. sanctifiée	dépouille mortelle, sanctifiée
+15 7	de prières «et de	de prières et de
+15 7	mystère delà vie	mystère de la vie
+15 7	dont Vin paradisum	dont l'In paradisum
+15 7	qui précèdent La première	qui précèdent. La première
+15 7	auxquels L'Eglise	auxquels l'Eglise
+15 7	solennités: Hæc dies quam fecit Domi nus, exsultemus et lætemur in i le jour que le Seigneur a fait, tressaillons réjouissons-nous •', »	solennités : Hæc dies quam fecit Dominus, exsultemus et lætemur in ea. « C'est le jour que le Seigneur a fait, tressaillons et réjouissons-nous. »
+15 7	Psaume cxvn. Confitemini Domino quoniam bonus. •i ^	Psaume cxvii. Confitemini Domino quoniam bonus.
+15 7	A L quics mea in sneculum sæculi, hic habitabo quoniam elegi eam.⏎⏎r> a⏎⏎'est ici le lieu à jamais	3. Ant. HÆC requies mea in sæculum sæculi, hic habitabo quoniam elegi eam.⏎⏎3. Ant. C'EST ici le lieu de mon repos à jamais
+15 7	Mémento Domine David	Memento Domine David
+15 7	Psaume cxxxvm. Domine	Psaume cxxxviii. Domine
+15 7	Domine exaudi orationem mea m. Psaume gxlii.	Psaume cxlii. Domine exaudi orationem meam.
+15 7	laudet Dominum. Dominum de cœlis.⏎⏎7. Ant. EGO	laudet Dominum.⏎⏎7. Ant. EGO
+15 7	Psaume CXLVIII. Laudate 7. Ant. JE	⏎⏎Psaume cxlviii. Laudate Dominum de cœlis.⏎⏎7. Ant. JE
+15 7	vivra et quiconque	vivra ; et quiconque
+15 7	Deus Israël.⏎⏎On	Deus Israel.⏎⏎On
+15 7	in me JUSSU tuo	in me jussu tuo
+15 7	recevez-moi, Seigneur Puisque	recevez-moi, Seigneur. Puisque
+15 7	• RKPONS ET ANTIEN NE DU	RÉPONS ET ANTIENNE DU
+15 7	animam ejus Offerentes	animam ejus : * Offerentes
+15 7	deducant te.* Suscipientes	deducant te. * Suscipientes
+15 7	venez à li rencontre	venez à la rencontre
+15 7	qu'a à ton arrivée t'accueillent les Martyrs, et qu'ils t'introduisent	qu'à ton arrivée t'accueillent les Martyrs, et qu'ils t'introduisent
+15 7	l'éternel repos. otR⏎⏎la consolation	l'éternel repos.⏎⏎POUR la consolation
+15 7	innocence à⏎⏎cette terre de⏎⏎CANON XXXVI	innocence à cette terre de misères.⏎⏎CANON XXXVI.
+15 7	didici te a a filio	didici te a filio
+15 7	audacieux malappris je si je me	audacieux malappris si je me
+15 7	tournerai cœur à	tournerai mon cœur à
+15 7	j'y trouvais suave	j'y trouvais ! suave
+15 7	les concerts i de la patrie, et elle écoute ravie habitants les des cieux chanter avec toi le triomphal Hosanna. XLIII.⏎⏎	les concerts de la patrie, et elle écoute ravie les habitants des cieux chanter avec toi le triomphal Hosanna.⏎⏎
+15 7	carmen Hosanna.⏎⏎PARS	carmen Hosanna.⏎⏎CANON XLIII.⏎⏎PARS
