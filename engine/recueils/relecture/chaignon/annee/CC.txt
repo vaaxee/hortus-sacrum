@@ -1,0 +1,20 @@
+A027	449	Act 23. 6.	Act. 23. 6.	coquille
+A027	450	pâle, tremblant... Autour	pâle, tremblant.... Autour	signe
+A027	453	de trêve dans	de trève dans	signe
+A027	455	de sanctis.¶¶11. Fortis est ut mors dilectio. Cant. 8. 6.	de sanctis.	mot
+A028	455	1. Per calcatum	1. Fortis est ut mors dilectio. Cant. 8. 6.¶¶2. Per calcatum	mot
+A028	457	2. Gen. 12. 1.	3. Gen. 12. 1.	chiffre
+A028	457	3. Fili mi	4. Fili mi	chiffre
+A028	458	4. Si hominibus	5. Si hominibus	chiffre
+A028	460	5. Théodore	6. Théodore	chiffre
+A028	461	6. Discite	7. Discite	chiffre
+A028	461	7. Beati	8. Beati	chiffre
+A028	462	8. Nihil adeo	9. Nihil adeo	chiffre
+A029	467	est appelée Quadragésime	est appelé Quadragésime	coquille
+A029	471	mes chutes... je cultive	mes chutes,.. je cultive	signe
+A031	483	mauvais chrétiens ! !	mauvais chrétiens !	signe
+A032	490	m’offrez ; trouver	m’offrez, trouver	signe
+A033	494	Il à entendu	Il a entendu	mot
+A033	495	Stans Jésus.	Stans Jesus.	mot
+A033	495	heures propices..., c’est	heures propices.., c’est	signe
+A033	498	miséricorde. » »	miséricorde. »	signe

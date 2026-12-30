@@ -1,0 +1,10 @@
+A043	561	À l’Évangile	A l’Évangile	signe
+A044	564	soit mieux reçue..	soit mieux reçue.	signe
+A044	570	bénédiction céleste... — L’Eglise pense	bénédiction céleste.¶¶L’Eglise pense	alinéa
+A044	570	Partem aliquam..	Partem aliquam.	signe
+A044	572	représenté et continue sur	représenté et continué sur	mot
+A045	27	commencement de la Passion ; quand	commencement de la Passion, quand	signe
+A045	31	plus haut dégré de	plus haut degré de	coquille
+A046	38	le Fils Dieu rentre	le Fils de Dieu rentre	coquille
+A046	39	Luc. 15. 10.	Luc, 15. 10.	signe
+A047	44	percipiunt. Menoch.	percipiunt, Menoch.	signe

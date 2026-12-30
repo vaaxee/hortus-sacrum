@@ -1,0 +1,11 @@
+A009	329	au-dessous de l’ange : en prenant	au-dessous de l’ange ; en prenant	signe
+A010	336	peu d’attention. D’autres	peu d’attention... D’autres	signe
+A010	336	de leurs familles, près de	de leurs familles,.. près de	signe
+A010	340	même sur le trône. Il médite	même sur le trône... Il médite	signe
+A012	355	régler leur retour.¶¶Ils sont admis	régler leur retour. Ils sont admis	alinéa
+A013	359	sont arrachés impitoyablement	sont arrachées impitoyablement	coquille
+A014	362	baptiser Jésus : mais	baptiser Jésus ; mais	signe
+A015	374	à quels souffrances	à quelles souffrances	coquille
+A016	382	3. Saint Bonaventure. Ibid.	3. Saint Bonaventure. Ibid.¶¶4. Ecce venio,.. ut faciam, Deus, voluntatem tuam. Hebr. 10. 7.	mot
+A017	382	1. Ecce venio,.. ut faciam, Deus, voluntatem tuam. Hebr. 10. 7.¶¶2. Luc. 1. 34.¶¶3. Unum	1. Luc. 1. 34.¶¶2. Unum	mot
+A017	386	4. Matth. 8. 2.¶¶5. Bossuet.	3. Matth. 8. 2.¶¶4. Bossuet.	chiffre

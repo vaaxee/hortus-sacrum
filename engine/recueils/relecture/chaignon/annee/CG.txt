@@ -1,0 +1,7 @@
+A021	415	magnæ felicitatis a felicitate non vinci. S. Aug.	magnæ felicitatis a felicitate non vinci. S. Aug.¶¶6. Sapientiæ solium, gratiæ pallium, gloriæ præludium. S. Ambr. in ps. 118.	alinéa
+A022	415	1. Sapientiæ solium, gratiæ pallium, gloriæ præludium. S. Ambr. in ps. 118.¶¶2. Pete, mater mea	1. Pete, mater mea	alinéa
+A022	417	¶¶3. Apoc. 21. 3.	¶¶2. Apoc. 21. 3.	chiffre
+A022	419	¶¶4. Gloriosa dicta sunt	¶¶3. Gloriosa dicta sunt	chiffre
+A022	420	¶¶5. Præstantissimum universi	¶¶4. Præstantissimum universi	chiffre
+A022	420	¶¶6. Quam mundus iste	¶¶5. Quam mundus iste	chiffre
+A023	423	Il lui donne sa grâce : c’est	Il lui donne sa grâce ; c’est	signe

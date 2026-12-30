@@ -1,0 +1,9 @@
+A035	505	les tentations, honorer Dieu	les tentations, et honorer Dieu	mot
+A035	511	(S. Cyp. Ep. 84 ad Cornel.)	(S. Cyp. Ep. 54 ad Cornel.)	chiffre
+A036	514	combattre ces tentations.¶¶1° Dans	combattre ces tentations. 1° Dans	alinéa
+A037	517	et de-la Passion	et de la Passion	signe
+A037	519	opprobres ; il doivent boire	opprobres ; ils doivent boire	coquille
+A038	525	le bord - du précipice	le bord du précipice	signe
+A038	528	de ce flambeau ! !	de ce flambeau !	signe
+A038	528	efficacité. À toutes les époques	efficacité. A toutes les époques	signe
+A041	546	besoin de nos dons : qu’est-ce donc	besoin de nos dons ; qu’est-ce donc	signe
