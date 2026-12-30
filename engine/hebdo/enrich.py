@@ -169,6 +169,5 @@ def notice_for(md: str, office_name: str, rank: str, isfeast: bool) -> str | Non
     return short(t, 210)
 
 
-def martyrology_entries(md: str) -> list[dict]:
-    la = dict(do.martyrology(md, "Latin"))
-    return [{"cle": k, "texte": t, "texte_la": la.get(k)} for k, t in do.martyrology(md)]
+def martyrology_entries(annee: int, md: str) -> list[dict]:
+    return [{"cle": k, "texte": fr, "texte_la": la} for k, fr, la in do.martyrologe_1954(annee, md)]

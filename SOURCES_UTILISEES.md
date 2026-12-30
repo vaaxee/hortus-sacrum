@@ -436,6 +436,7 @@ nouveau (`data/programme/communion.json`). Deux coquilles d'OCR corrigées au pa
 | Confiteor, Misereatur, Indulgentiam en latin (`paroissien:confiteor`), extrait mot pour mot de la prière du matin | *Paroissien romain*, Tours, Mame, 1890 ; indulgence : *Enchiridion indulgentiarum*, 1952, n° 691, p. 528-529 | 7-12 | archive.org `paroissienromain00tour` ; `enchiridion_indulgentiarum_1952` (n547-n548) |
 | Actes de foi, d'espérance et de charité du matin : formules d'un catéchisme approuvé (preuve pour l'*Enchiridion* de 1952, n° 36 ; texte livré inchangé, *Paroissien romain*, 1890) | *Le Catéchisme théologique complet, illustré*, Lille, Société de Saint-Charles Borromée, 1888 ; permis d'imprimer, Cambrai, 19 déc. 1887, C.-J. Destombes, vic. gén. (p. 3) | 11 | Google Livres `-3YVh5L-tyoC` ; même page dans l'édition de 1887, `V946tZYJvF8C` |
 | *Credo* latin (n° 43) ; oraison à saint Gabriel (n° 449) : indulgences | *Enchiridion indulgentiarum*, 1952 | 14-15 ; 327 | archive.org `enchiridion_indulgentiarum_1952` (n29-n30 ; n346) |
+| Oraison à saint Gabriel hors de sa fête (`hortus:saint-gabriel-hors-de-sa-fete`) : français du livret adapté à la demande de l’utilisateur ; variante « commemorationem » vue au Missel | *Missale Romanum*, éd. typique 1920 (recomposition en ligne) | 567 | archive.org `MissaleRomanumBenedettoXV` (n670) |
 
 Pages lues sur l'image. Consulté pour l'attribution des litanies : *Catéchisme de l'humilité*, Nîmes, Baldy, 1865, p. 124-125
 (`kAOoaU0Ve2sC`).

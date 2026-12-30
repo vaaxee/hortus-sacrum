@@ -568,3 +568,12 @@ Lefebvre, *Mois de saint Joseph*, Paris, 1890, p. 137, onzième jour : « … le
 craintes ». Un mot très court est effacé en fin de ligne sur le scan d'archive.org (`moisdesaintjosep00lefe`). Aucun autre exemplaire
 numérisé trouvé (archive.org, recherche web ; HathiTrust refuse l'accès automatique, Google Livres à réessayer). À fournir : une photo de cette page ;
 la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
+
+## Martyrologe romain : éloges sans français ou sans texte (29 déc. 2026)
+
+- **Traduction ancienne à trouver** (Martyrologe romain en français, avant 1955) : 6 juillet, octave des saints Pierre et Paul ; 29 juillet,
+  S. Félix II. L'app les montre en latin seul.
+- **Texte à voir sur un Martyrologe romain imprimé, édition en usage en 1954** : quatorze clés que la liste latine de Divinum Officium appelle
+  et dont la section est vide, en latin comme en français : 18 avril, 27 avril, 16 mai, 29 mai, 15 juin, 17 juin, 9 juillet, 9 septembre,
+  25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
+  Dire si l'éloge y est lu ce jour-là, et son texte.

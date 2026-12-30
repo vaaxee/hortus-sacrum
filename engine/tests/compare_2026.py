@@ -45,6 +45,13 @@ ETATS_ECARTES = [("2027-01-13", "Octava-Epiphaniae", "rubrica 1955"),
                  ("2027-01-13", "Octava-Epiphaniae", "rubrica 1960 aut rubrica Newcal"),
                  ("2027-02-02", "Catharinae-Ricciis", "rubrica 1888 aut rubrica 1906"),
                  ("2027-03-19", "Joseph-Sponsi", "rubrica 1570 aut rubrica 1617")]
+# Éloges français que la liste de 1954 ne lit pas ce jour-là (ils sont de 1955 ou de 1960), et lignes de séparation « _ » :
+# retirés (décision du 29 décembre 2026, docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md).
+HORS_LISTE = {("2027-01-01", "Octava-Nativitatis"), ("2027-05-01", "Joseph-Opificis"), ("2027-07-03", "Irenaei"),
+              ("2027-07-21", "Laurentii"), ("2027-10-08", "Sergii-Bacchi"),
+              ("2026-12-06", "Separatio"), ("2026-12-07", "Separatio"), ("2026-12-08", "Separatio")}
+# Éloges de 1954 que la source ne donne qu'en latin : ajoutés sans français.
+LATIN_SEUL = {("2027-07-06", "Petri-Pauli"), ("2027-07-29", "Felicis-Secundi")}
 
 
 def martyrologe_de_1954(r):
@@ -56,7 +63,8 @@ def martyrologe_de_1954(r):
             corps = next(b for k, c, b in secs if (k, c) == (cle, cond))
             item = (cle, " ".join(l.strip() for l in corps if l.strip()))
             del liste[len(liste) - 1 - liste[::-1].index(item)]
-    return liste
+    liste = [(k, t) for k, t in liste if (r["date"], k) not in HORS_LISTE]
+    return liste + [(k, "") for j, k in LATIN_SEUL if j == r["date"]]
 
 
 def introit_ok(ref, new):
@@ -87,7 +95,8 @@ def main():
         if sorted(map(json.dumps, devotions[r["date"]])) != sorted(map(json.dumps, strip_dev(n["devotions"]))):
             bad += 1
             print(r["date"], "devotions | réf :", devotions[r["date"]], "| nouveau :", strip_dev(n["devotions"]))
-        if martyrologe_de_1954(r) != [(m["cle"], m["texte"]) for m in n["martyrologe"]]:
+        # l'ordre est celui de la liste latine de 1954, non du fichier français : contrôlé par test_martyrologe_1954.py
+        if sorted(martyrologe_de_1954(r)) != sorted((m["cle"], m["texte"]) for m in n["martyrologe"]):
             bad += 1
             print(r["date"], "martyrologe diffère")
     print(f"{bad} écart(s) sur {len(REF)} jours")

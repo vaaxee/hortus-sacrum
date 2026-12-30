@@ -212,12 +212,26 @@ la direction française l'écrivait déjà : **le papier prend toujours le jour*
 s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
 l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
 
+## Martyrologe : la liste de 1954 (29 déc., branche `claude/martyrologe-1954-suite`)
+
+Les éloges du jour suivent la liste latine de 1954, dans son ordre et selon l'année (`do.liste_1954`, `do.martyrologe_1954`) : quatre éloges
+de 1955 ou 1960 retirés, deux montrés en latin seul (6 et 29 juillet), février bissextile juste (vigile de S. Matthias le 24). Quatorze
+clés de la liste sont vides dans la source, en latin aussi : à voir sur un Martyrologe imprimé (`A_FOURNIR.md`). Années 2025-2031 régénérées ;
+le test compare l'ordre et le latin à Prime du Bréviaire livré.
+
+## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
+
+Décision de l'utilisateur : dite le mardi, l'oraison ne nomme plus la fête ; en français, « que, l'honorant sur la terre, nous ressentions
+sa protection dans le ciel ». Texte à part (`hortus:saint-gabriel-hors-de-sa-fete`), dit le mardi et à la neuvaine ; le 24 mars garde
+l'oraison du livret, mot pour mot (`jardin:a-saint-gabriel-archange`). Le latin reste celui de la concession (Ench. 1952, n° 449, 3 ans) :
+le Missel (1920, p. 567) imprime « festum (commemorationem) », la rubrique du texte le dit. À décider : prendre « commemorationem » hors de la
+fête, au risque de perdre l'indulgence, attachée à la formule.
+
 ## Martyrologe latin de 1954 (29 déc., branche `claude/martyrologe-latin-1954`)
 
 `martyrology()` (`engine/hebdo/do.py`) suit les conditions « (rubrica …) » de Divinum Officium : 169 éloges latins rendus à l'état de
 1954, 5 latins de 1955 ou 1960 retirés, 3 jours où le français se répétait. Années 2025-2031 régénérées ; test
-`engine/tests/test_martyrologe_1954.py`. À décider : quatre éloges français que 1954 ne lit pas, et ceux qui manquent au français
-(`docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
+`engine/tests/test_martyrologe_1954.py`. Audit : `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`.
 
 ## Guéranger chez Oudin, et « Cour » pour « Cœur » (29 déc., branche `claude/provenance-gueranger-oudin`)
 
@@ -231,8 +245,9 @@ table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui
 Décision : une coquille évidente du livre est corrigée (forme imprimée gardée dans `note_interne`), une orthographe ancienne est gardée,
 un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
 `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée ; saint Anselme, t. I
-et II, entier. **Reste** : le reste de la bibliothèque, par
-tranches de trente pièces environ, et le Petit bréviaire du Sacré-Cœur (image à fournir).
+et II, entier ; saint Alphonse (1841) ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
+recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, triée dans
+`liste_lectures_triee.tsv` : 1 567 fautes probables hors Chaignon).
 
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 

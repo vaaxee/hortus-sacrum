@@ -1282,17 +1282,28 @@
           {"texte": "Le mardi est donné aux saints Anges et à la sainte Face.", "source": "Livret Le Jardin de l’âme, p. 19, 28, 40 et 49"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 9,
+      "revision": 10,
       "quand": {
         "jours_semaine": [2]
       },
-      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet ; décision de l'utilisateur du 28 déc. 2026 : le chapelet de saint Michel a sa propre ligne chaque jour (prog:couronne-angelique), il ne se redit pas ici",
+      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet ; décision de l'utilisateur du 28 déc. 2026 : le chapelet de saint Michel a sa propre ligne chaque jour (prog:couronne-angelique), il ne se redit pas ici ; décision de l'utilisateur du 29 déc. 2026 : hors du 24 mars, l'oraison à saint Gabriel ne nomme plus la fête",
       "page": {
         "moment": "journee",
         "ordre": 70,
         "sections": [
           {
-            "texte": "jardin:a-saint-gabriel-archange"
+            "texte": {
+              "selon": "quand",
+              "cas": [
+                {
+                  "quand": {
+                    "dates": ["03-24"]
+                  },
+                  "texte": "jardin:a-saint-gabriel-archange"
+                }
+              ],
+              "sinon": "hortus:saint-gabriel-hors-de-sa-fete"
+            }
           },
           {
             "texte": {
@@ -3415,7 +3426,7 @@
       "ordre": 76,
       "sections": [
         {
-          "texte": "jardin:a-saint-gabriel-archange"
+          "texte": "hortus:saint-gabriel-hors-de-sa-fete"
         }
       ]
     },
