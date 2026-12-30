@@ -27,9 +27,9 @@ def charge():
             t=net(s); y=y[:q]+t+y[q+len(s):]; segs.append([rs[0][0] if rs else 0,q,q+len(t)]); p=q+len(t)
         F[k]=[v[0],v[1],y,segs]
     return F
-def retouches(F):
+def retouches(F,fic='ret.txt'):
     n=0
-    for i,l in enumerate(open('ret.txt'),1):
+    for i,l in enumerate(open(fic),1):
         l=l.rstrip('\n')
         if not l or l[0]=='#': continue
         c=l.split('\t'); k=tuple(map(int,c[0].split()))
@@ -42,10 +42,10 @@ def retouches(F):
             Z=a.split('[…]'); q=y.find(Z[0]); z=q+len(Z[0]); ok=y.count(Z[0])==1
             for w in Z[1:]:
                 w_=y.find(w,z); ok=ok and w_>=0; z=w_+len(w)
-            if not ok: print('ret',i,k,y.count(Z[0]),'début/fin :',a[:60]); continue
+            if not ok: print(fic[:-4],i,k,y.count(Z[0]),'début/fin :',a[:60]); continue
             a=y[q:z]
         m=y.count(a)
-        if m!=1: print('ret',i,k,m,'fois :',a[:60]); continue
+        if m!=1: print(fic[:-4],i,k,m,'fois :',a[:60]); continue
         q=y.find(a); F[k][2]=y[:q]+b+y[q+len(a):]; d=len(b)-len(a); n+=1
         for g in F[k][3]:
             if g[1]>q: g[1]+=d
@@ -53,11 +53,11 @@ def retouches(F):
         if depl:
             y=F[k][2]; g0=len(y[:q].rstrip('\n')); z0=q+len(y[q:])-len(y[q:].lstrip('\n')); joint='\n\n' if (y[:g0] and y[z0:]) and (g0<q or z0>q) else ' '
             y=y[:g0].rstrip(' ')+joint+y[z0:].lstrip(' ') if y[z0:] else y[:g0]
-            if y.count(ancre)!=1: print('ret',i,k,'ancre',y.count(ancre),ancre[:60]); continue
+            if y.count(ancre)!=1: print(fic[:-4],i,k,'ancre',y.count(ancre),ancre[:60]); continue
             p=y.find(ancre)+len(ancre); mot=a.strip('\n')
             y=(y[:p-1] if ancre[-1]=='-' else y[:p]+('\n\n' if a[:2]=='\n\n' else ' '))+mot+y[p:]
             F[k][2]=y; F[k][3]=[]
     print('retouches',n)
 if __name__=='__main__':
-    open('ret.txt','a').close(); F=charge()
-    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); [v.__setitem__(2,re.sub(r'(?<=[a-zéèêàâîôû])- « (?=[a-zéèêàâîôû])','',v[2])) for v in F.values()]; json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
+    open('ret2.txt','a').close(); F=charge()
+    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); import apres; apres.apres(F); print('regles',len(apres.J)); retouches(F,'ret2.txt'); [v.__setitem__(2,re.sub(r'(?<=[a-zéèêàâîôû])- « (?=[a-zéèêàâîôû])','',v[2])) for v in F.values()]; json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
