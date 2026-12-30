@@ -562,6 +562,13 @@ automatique). Le texte n'est pas touché. À fournir : une photo de cette page (
 Autres fautes de lecture probables des sept offices et des prières du même livre, à voir sur le PDF entier (« magrâce », « leurfaire »,
 « HMNNE », « êtrepetit », « aimepeutil », « iljouit »…) : liste dans `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. À fournir : le PDF.
 
+## Mois de saint Joseph : un mot effacé (30 déc. 2026)
+
+Lefebvre, *Mois de saint Joseph*, Paris, 1890, p. 137, onzième jour : « … les conditions des divines promesses ; […] d'autre part, elle bannit les
+craintes ». Un mot très court est effacé en fin de ligne sur le scan d'archive.org (`moisdesaintjosep00lefe`). Aucun autre exemplaire
+numérisé trouvé (archive.org, recherche web ; HathiTrust refuse l'accès automatique, Google Livres à réessayer). À fournir : une photo de cette page ;
+la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
+
 ## Martyrologe romain : éloges sans français ou sans texte (29 déc. 2026)
 
 - **Traduction ancienne à trouver** (Martyrologe romain en français, avant 1955) : 6 juillet, octave des saints Pierre et Paul ; 29 juillet,

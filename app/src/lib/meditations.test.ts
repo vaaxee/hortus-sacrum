@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
 	choisir,
+	choisirAvecMois,
 	clesDuJour,
 	entreesDuJour,
 	estOrdinaire,
@@ -83,6 +84,38 @@ describe('Palatin 1877, exercices pour le mois des morts (relus sur l’image)',
 			expect(e.corps, e.cle ?? '').toMatch(/### Exemple/);
 			expect(e.corps, e.cle ?? '').not.toMatch(/⟦|MOIS DES MORTS/);
 		});
+	});
+});
+
+describe('Lefebvre 1890, mois de saint Joseph (relu en entier sur l’image)', () => {
+	const joseph = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-joseph.json', import.meta.url), 'utf-8')) as Recueil;
+	it('chaque jour de mars a exactement son entrée, dans l’ordre du livre', () => {
+		expect(joseph.entrees.length).toBe(31);
+		joseph.entrees.forEach((e, k) => {
+			const date = `2027-03-${String(k + 1).padStart(2, '0')}`;
+			expect(recueilDuMois(date)).toBe('mois-joseph');
+			expect(choisirAvecMois(date, null, [], null, null, joseph), date).toEqual([{ recueil: joseph, entree: e }]);
+			expect(e.cle).toBe(`J:${k + 1}`);
+			if (k) expect(e.page, e.cle ?? '').toBeGreaterThan(joseph.entrees[k - 1].page);
+		});
+	});
+	it('les jours 9, 18 et 24 commencent à leur titre ; ni repère de page, ni titre courant, ni reste de lecture machine', () => {
+		const corps = (n: number) => joseph.entrees[n - 1].corps;
+		expect(corps(9)).toMatch(/^\[r\]— Troisième vertu —\[\/r\]\n\n\*Vir obediens loquetur victoriam\.\*/);
+		expect(corps(8)).not.toContain('Vir obediens loquetur');
+		expect(corps(18)).toMatch(/^\*Qui se humiliat, exaltabitur\.\*/);
+		expect(corps(17)).not.toContain('exaltabitur');
+		expect(corps(24)).toMatch(/^\*Adjutor meus et liberator meus es tu !\*/);
+		expect(corps(23)).not.toContain('Adjutor meus et liberator');
+		const vus = new Set<string>();
+		for (const e of joseph.entrees) {
+			expect(e.corps, e.cle ?? '').not.toMatch(/\[\[|\bJOUR\.|[|^~_■]|'|\p{Ll}-\n/u);
+			// aucun alinéa répété d'un jour à l'autre (les jours 28 et 29 ont la même épigraphe dans le livre)
+			for (const a of e.corps.split('\n\n').filter((x) => x.length > 200)) {
+				expect(vus.has(a), `${e.cle} ${a.slice(0, 60)}`).toBe(false);
+				vus.add(a);
+			}
+		}
 	});
 });
 
