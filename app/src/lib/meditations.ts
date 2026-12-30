@@ -97,6 +97,17 @@ export function recueilDuMois(date: string): string | undefined {
 	return RECUEIL_DU_MOIS[mois];
 }
 
+/**
+ * Rangs d'un recueil dans l'ordre de lecture. Un mois de dévotion se lit de jour en jour (clés `J:<jour>`), même quand un
+ * jour a été ajouté à la fin du fichier (le 23 juin) : les corrections de l'utilisateur tiennent au rang, qui ne change
+ * donc jamais. Les autres recueils gardent l'ordre du fichier.
+ */
+export function ordreDeLecture(entrees: Pick<EntreeRecueil, 'cle'>[]): number[] {
+	const rangs = entrees.map((_, i) => i);
+	const jours = entrees.map((e) => Number(/^J:(\d+)$/.exec(e.cle ?? '')?.[1] ?? NaN));
+	return jours.some(Number.isNaN) ? rangs : rangs.sort((a, b) => jours[a] - jours[b] || a - b);
+}
+
 /** Nom court d'un recueil, pour les boutons de choix. */
 export const NOM_COURT: Record<string, string> = {
 	'index/hamon': 'Hamon',
