@@ -269,13 +269,14 @@ de second lecteur, le sont aussi : aucune faute.
 | S:69 à S:106 (t. II) | 252 | 3 | 1 | 3 | 1 | 2 | 0,04 |
 | **Total** | **708** | **15** | **1** | **32** | **8** | **2** | **0,08** |
 
-Soit **58 fautes, une pour douze pages**, toutes corrigées. La première lecture est donc assez sûre pour le sens, mais pas sans faute.
+Soit **58 écarts avec l'imprimé, un pour douze pages** (dont les huit coquilles ci-dessous) ; tous traités. La première lecture est donc assez sûre pour le sens, mais pas sans faute.
 
 - **Sept vraies fautes de mot** : « 2° » perdu (S:29), « et » perdu (S:32), « approche » pour « rapproche » (S:35), « le » perdu (S:39), « avez »
   pour « ayez » (S:42), « axiome » pour « axiôme » et « omnis » pour « omnia » (S:58).
-- **Huit coquilles de l'imprimé, corrigées en silence à la première lecture, sont rétablies** : « éloigne » (S:8), « la duré de l'éternité » (S:12),
+- **Huit coquilles évidentes de l'imprimé**, que la première lecture avait corrigées en silence : « éloigne » (S:8), « la duré de l'éternité » (S:12),
   « dammé » (S:16), « jusfier » (S:28), « Les niclinations naturelles » (S:58), « en fasant ce sacrifice » (S:79), « Contempter les personnes »
-  (S:80), « la salle du consil » (S:95).
+  (S:80), « la salle du consil » (S:95). Règle de la bibliothèque : la forme juste est affichée, la forme imprimée est gardée dans `note_interne`. De
+  même pour « cnm aliis » (S:45) et le « o » non venu d'« obéissance » (S:83). La liste `second_regard_29dec.tsv` les compte, car elle suit l'imprimé.
 - **Deux notes étaient sous la méditation voisine** : « Ama nesciri… » passe de S:71 à S:70, « Mandavit unicuique… » de S:88 à S:89. Les 103 jonctions
   entre méditations ont ensuite été contrôlées sur l'image : il n'y en a pas d'autre.
 - Les mots corrigés ont été revus une seconde fois sur l'image par un autre regard que celui de leur lecteur.
