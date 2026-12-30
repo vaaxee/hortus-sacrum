@@ -17,9 +17,9 @@ def regions(sc,pages_):
             r.append((i,b,fin,lat(inf[b])))   # côté latin
     return out
 from geom import egal,tranche3,fusion_geo,valeurs,CPT
-from regles import DEC,DECR,net,connu
+from regles import DEC,DECR,net,connu,SIGNE
 from fus import cl,lex
-PERD=[]; jour=[]; MAL=[]; RESTE=[]
+PERD=[]; jour=[]; MAL=[]; RESTE=[]; HORS=[]
 def boite(sc,i,b,c):
     mots,g,pl,inf,_=sc.page(i); y0,y1,*_=inf[b]; ms=[mots[k] for k in range(len(mots)) if pl[k] and pl[k][:2]==(b,c)]
     return (max(0,min(m[1] for m in ms)-12) if c==0 else max(int(g)+5,min(m[1] for m in ms)-10)),y0-8
@@ -127,6 +127,7 @@ def refaire(sc,e,texte,tout=False):
         for B in bl:
             c=B[0]; groupe=c[:4]; lg=c[3]==0
             if B[2] is None:
+                HORS.append((sc.n,e,c[0],' '.join(mot(q) for _,q in B[1])))
                 mots_=[(mot(q),None if k==0 or B[1][k-1][1]!=q-1 else sep(q),False) for k,(o,q) in enumerate(B[1])]
             else:
                 mots_=[]; X=B[2]; mal=abime(X,lg); tri=os.path.exists(f'{D}/x{sc.n:02d}/u{c[4]}_{c[5]}_{B[3]}.tsv')
@@ -137,14 +138,15 @@ def refaire(sc,e,texte,tout=False):
                     L=lieu(sc,(c[4],c[5],B[3]),o,pl); K=(sc.n,e)+tuple(L or ()); dk=DEC.get(K) or DEC.get(K+(v,))
                     if dk and (dk[2],dk[3]) in ((o[1],o[3]),('',o[3]),(o[1],''),(v,'')): v=dk[0]; cla='vu' if dk[1] else 'proposé'
                     if cla and cla!='sûr': jour.append((cla,c[4],c[5],'latin' if lg else 'français',o[1] if not o[0].startswith('ajout') else '',o[3],v,round(o[4]),' '.join(x[1] for x in X[max(0,k-4):k+5]),L))
-                    if v: mots_.append([v,None,o[5],'reste' if o[0].startswith('reste') else 'ajout' if o[0].startswith('ajout') else 'sûr' if cla in('vu','sûr') or cla=='ajouté' or cla=='corrigé' and len(o)>7 and egal(v,o[7]) or o[4]>=75 and o[1] and cl(o[1])==cl(o[3]) else '',L])
+                    if v: mots_.append([v,None,o[5],'doute' if cla=='doute' else 'reste' if o[0].startswith('reste') else 'ajout' if o[0].startswith('ajout') else 'sûr' if cla in('vu','sûr') or cla=='ajouté' or cla=='corrigé' and len(o)>7 and egal(v,o[7]) or o[4]>=75 and o[1] and cl(o[1])==cl(o[3]) else '',L])
                 mots_=net(mots_,lg)
                 for m in mots_:
                     d=DECR.get((sc.n,e)+tuple(m[4] or ())+(m[0],))
                     if d is not None: m[0]=d; m[3]='sûr'
                 mots_=[m for m in mots_ if m[0]]
                 for k,m in enumerate(mots_):
-                    if m[3]=='lig' or m[3]!='sûr' and not connu(m[0],lg): RESTE.append((m[0],lg,c[4],m[4],' '.join(x[0] for x in mots_[max(0,k-5):k+6])))
+                    sg=(k==0 or mots_[k-1][0].rstrip()[-1:] in '.:;!?»*,') and k+1<len(mots_) and mots_[k+1][0][:1].isupper() and SIGNE.match(m[0]) and m[4] and (sc.n,e)+tuple(m[4])+(m[0],) not in DECR
+                    if sg or m[3] in('lig','doute') or m[3]!='sûr' and not connu(m[0],lg): RESTE.append((m[0],lg,c[4],m[4],m[3]+'|'+' '.join(x[0] for x in mots_[max(0,k-5):k+6])))
                 mots_=[m[:3] for m in mots_]
             for k,(w,sp,par) in enumerate(mots_):
                 if not s: s=w

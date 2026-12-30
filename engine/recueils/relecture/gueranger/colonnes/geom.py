@@ -3,7 +3,7 @@ Le mot du scan porte la forme du recueil (déjà corrigée) quand elle lui répo
 from fus import *
 import collections
 SIG=re.compile(r"^[*†]$|^[VR]/|[℣℟]")
-CPT=collections.Counter()
+CPT=collections.Counter(); DES=[]
 def valeurs(sc,i,texte,t,pl):
     """mot k de la page -> (forme, q) ; le mot suivant coupé en fin de ligne est joint"""
     mots,g,w,inf,_=sc.page(i); V={}
@@ -43,26 +43,61 @@ def valeurs(sc,i,texte,t,pl):
             r=' '.join(map(f,qs)); V[k]=(r if rat(cl(r),cl(d))>.6 else d,qs[0],None)
         else: V[k]=(d,None,None)
     return V
-def fusion_geo(sc,i,b,c,T0,V,x0,y0,la,U0=None):
+def fusion_geo(sc,i,b,c,T0,V,x0,y0,la,U0=None,remis=False):
     mots,g,w,inf,tete=sc.page(i)
     K=[k for k in range(len(mots)) if w[k] and w[k][:2]==(b,c) and k in V]; K.sort(key=lambda k:w[k][2:4])
     boxs=[]   # (n, partie, x0,y0,x1,y1)
     for n,o in enumerate(T0):
         for p,a in enumerate([o[3]]+list(o[4] if len(o)>4 else [])): boxs.append((n,p,x0+a[0]/2,y0+a[1]/2,x0+(a[0]+a[2])/2,y0+(a[1]+a[3])/2))
-    lien=collections.defaultdict(list); inv=collections.defaultdict(list)
+    rec={}; lien=collections.defaultdict(list); inv=collections.defaultdict(list)
+    hm=sorted(mots[k][4]-mots[k][2] for k in K)[len(K)//2] if K else 40
     for k in K:
         _,X0,Y0,X1,Y1=mots[k][:5]; best=[]
+        if Y1-Y0>1.45*hm: Y1=Y0+1.05*hm    # lettrine : le mot est sur la première ligne
         for n,p,a,bb,cc,d in boxs:
             v=min(d,Y1)-max(bb,Y0); h=min(cc,X1)-max(a,X0)
             if v>.45*min(d-bb,Y1-Y0) and h>.5*min(cc-a,X1-X0): best.append((n,h))
-        for n,h in best: lien[n].append(k); inv[k].append(n)
+        for n,h in best: lien[n].append(k); inv[k].append(n); rec[n,k]=rec.get((n,k),0)+h
+    J=[tuple(mots[V[k][2]][1:5])+(cl(V[k][0]),) for k in K if V[k][2] is not None]; moitie=set()
+    for n,p,a,bb,cc,d in boxs:
+        if p==0 and not lien.get(n) and len(T0[n])<5 and any(min(d,Y1)-max(bb,Y0)>.45*min(d-bb,Y1-Y0) and min(cc,X1)-max(a,X0)>.5*min(cc-a,X1-X0) for X0,Y0,X1,Y1,j_ in J if cl(T0[n][0]) and rat(j_[-len(cl(T0[n][0])):],cl(T0[n][0]))>=.7 and (len(cl(T0[n][0]))>1 or abs(X0-a)<8)): moitie.add(n)
+    # un groupe ne réunit que des mots qui se suivent
+    for n in list(lien): lien[n]=[k for k in lien[n]]
+    for k in list(inv):
+        ns=sorted(set(inv[k]))
+        if any(b_-a_>1 for a_,b_ in zip(ns,ns[1:])):
+            m=max(ns,key=lambda z:rec[z,k]); R=[m]
+            for z in ns:
+                if z>m and z==R[-1]+1: R.append(z)
+            for z in ns[::-1]:
+                if z==R[0]-1: R.insert(0,z)
+            for z in ns:
+                if z not in R: lien[z]=[x for x in lien[z] if x!=k]
+            inv[k]=R; CPT['groupe coupé']+=1
+    # ordre : celui des lignes du scan quand le mot y répond
+    cle={}; pr=(-1,-1,0)
+    for n in range(len(T0)):
+        ks=lien.get(n)
+        if ks: pr=tuple(w[min(ks,key=lambda k:w[k][2:4])][2:4])+(0,)
+        else: pr=pr[:2]+(pr[2]+1,)
+        cle[n]=pr
+    if not remis:
+        O=[];z=0
+        while z<len(T0):
+            f=z
+            while f<len(T0) and cle[f][0]==cle[z][0]: f+=1
+            O+=sorted(range(z,f),key=lambda n:cle[n]); z=f
+        if O!=list(range(len(T0))): CPT['ligne remise en ordre']+=1; return fusion_geo(sc,i,b,c,[T0[n] for n in O],V,x0,y0,la,U0,True)
+    av=[n for n in range(len(T0)) if lien.get(n)]
+    for n,m_ in zip(av,av[1:]):
+        if cle[n]>cle[m_]: DES.append((sc.n,i,b,c,T0[n][0],cle[n],T0[m_][0],cle[m_],T0[n][3],T0[m_][3]))
     out=[]; fait=set(); vus={}
     def emettre(S,v,q,W,ns,ks):
         n=ns[0]; o=T0[n]; cf=min(T0[z][1] for z in ns); L=(i,)+tuple(mots[ks[0]][1:5]) if ks else None
         out.append([S,v,q,W,cf,o[2],o[3],'',L,[a for z in ns for a in [T0[z][3]]+list(T0[z][4] if len(T0[z])>4 else [])]])
         for z in ns: vus[z]=len(out)-1
     for n,o in enumerate(T0):
-        if n in fait: continue
+        if n in fait or n in moitie: continue
         ks=[]; ns=[n]; pile=[n]
         while pile:
             z=pile.pop()
@@ -115,6 +150,16 @@ def fusion_geo(sc,i,b,c,T0,V,x0,y0,la,U0=None):
             if not cl(z[1]) and not SIG.search(z[1]) and (not re.fullmatch(r'[;:!?»«—–.,]',z[1]) or w0[-1:] in '.,;:!?»' and z[1]!='»' and z[1]!='—'): continue
             if cl(z[1]) and cl(z[1])==cl(p[3] or p[1]): continue
             fin.append(z)
+    # mot coupé rendu entier par le recueil : la seconde moitié, lue à la ligne suivante, est la même
+    z=0
+    while z+1<len(fin):
+        o,p=fin[z],fin[z+1]
+        if o[0].startswith('reste') and cl(o[1]) and cl(o[1])==cl(p[1]) and len(p)>9 and len(p[9])>1: del fin[z]; CPT['seconde moitié']+=1; continue
+        if p[0]=='ajout?' and len(cl(p[3]))<2 and z+2<len(fin) and re.search('[-—=~]$',o[3].strip()) and rat(cl(o[1]),cl(o[3])+cl(fin[z+2][3]))>=.8 and len(cl(o[1]))>len(cl(o[3])): del fin[z+1]; p=fin[z+1]
+        a,b,j=cl(o[1]),cl(o[3]),cl(p[3] or p[1])
+        if b and j and len(a)>len(b) and len(a)-len(b)<=len(j)+1 and rat(a,b+j)>=.8 and (cl(p[1]) in('',a) or rat(cl(p[1]),j)>=.7): fin[z][3]=o[3].rstrip('-—=~ ')+p[3]; del fin[z+1]; CPT['seconde moitié']+=1
+        elif re.search('[-—=~]$',o[3].strip()) and not cl(o[1]) and cl(p[1]) and len(cl(p[1]))>len(j) and rat(cl(p[1]),b+j)>=.8: del fin[z]; CPT['seconde moitié']+=1
+        z+=1
     if U0 is not None: tierce(fin,U0,x0,y0)
     return fin
 
@@ -131,7 +176,18 @@ def tierce(fin,U0,x0,y0):
                 if min(d,Y1)-max(b,Y0)>.45*min(d-b,Y1-Y0) and min(c,X1)-max(a,X0)>.5*min(c-a,X1-X0) and n not in ns: ns.append(n)
         o[7]=' '.join(U0[n][0] for n in sorted(ns))
 def egal(a,b): return bool(cl(a)) and (cl(a)==cl(b) or kk(a)==kk(b))
+def fin_ponct(x):
+    m=re.search(r'\s*([.,;:!?])[»)]*$',x); return m and m.group(1)
 def tranche3(o,la):
+    r,c=tranche3_(o,la); a,b=fin_ponct(o[3]),fin_ponct(o[7])
+    if r and cl(r) and a and a==b and re.search(r'\w$',r): r+=(' ' if a in ';:!?' else '')+a
+    return r,c
+VER=re.compile(r"^[^\w]*[fyYÿÝV^j1]{1,2}[.,]?$")
+def tranche3_(o,la):
+    a,b,c=(x.strip() for x in (o[1],o[3],o[7]))
+    if a not in('V.','I.') and re.fullmatch(r'[yYÿÝ]\s*[.,]?',b or c) and (not a or VER.match(a) or re.fullmatch(r"[^a-zà-ÿ]{0,3}[.,]",a)) and (b[-1:] in '.,' or c[-1:] in '.,') and (la or a!='y'): return 'V/.','sûr'
+    if not la and {a,b,c}&{'Il'} and {a,b,c}<={'Il','II','1l','11','ll','I1','1I',''}: return 'Il','sûr'
+    if not la and {a,b,c}&{'il'} and {a,b,c}<={'il','ii','1l','11','ll','i1','1i',''}: return 'il','sûr'
     k,v,q,w,cf=o[:5]; u=o[7]
     if la: w,u=(' '.join(lig(y) if not lex(y,la) and lex(lig(y),la) else y for y in x.split()) for x in (w,u))
     L=lambda x: bool(cl(x)) and all(lex(y,la) for y in x.split() if cl(y))
@@ -144,6 +200,7 @@ def tranche3(o,la):
             if cl(v)!=cl(w) and not L(v) and L(w): return w,'corrigé'
             return v,'sûr'
         if la and ae(v)==ae(w) and (re.search('[æœ]',v) and L(v) or not L(w) and re.search('[æœ]|ae',v)): return v,'sûr'
+        if la and L(v) and re.search('(æ|ae)[^a-z]*$',v) and cl(v)[:-1]==cl(w): return v,'sûr'
         if egal(v,u): return (v,'sûr') if L(v) or not L(w) else (w,'doute')
         if egal(w,u) and L(v) and max(len(cl(v)),len(cl(w)))<3: return v,'doute'
         if egal(w,u): return (w,'corrigé') if L(w) or not L(v) else (v,'doute')
@@ -158,5 +215,6 @@ def tranche3(o,la):
         return (w,'doute') if L(w) and cf>=50 or cf>=75 else ('','ôté')
     if egal(v,u): return v,'sûr'
     if u and L(u) and not L(v) and rat(kk(u),kk(v))>=.5: return u,'corrigé'
+    if o[0]=='reste' and L(v) and (len(cl(v))>1 or cl(v) in ('aoy' if not la else 'aeo')) and not w and not u: return v,'doute'
     if len(cl(v))<3 or not L(v): return ('','ôté') if len(cl(v))<4 else ('','doute')
     return v,'doute'

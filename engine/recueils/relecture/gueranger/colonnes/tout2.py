@@ -19,3 +19,7 @@ import regles; print('LIG',len(regles.JOUR),regles.JOUR[::9])
 import ref; print('GEO',dict(ref.CPT))
 
 print('PERDUS',len(ref.PERD),ref.PERD[::12])
+
+import geom
+print('DES',len(geom.DES)); pickle.dump(geom.DES,open('des_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
+pickle.dump(ref.HORS,open('hors_'+'_'.join(sys.argv[1:])+'.pkl','wb'))

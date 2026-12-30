@@ -15,10 +15,15 @@ def charge():
     return DEC
 def chargeR():
     R={}
-    if os.path.exists(D+'/cas_R.json'):
-        X=json.load(open(D+'/cas_R.json'))
-        for l in open(D+'/dec_R.txt'):
-            if l.strip(): q,v=l.rstrip('\n').split(' ',1); k,c=X[int(q)]; R[tuple(k)+(c[0],)]='' if v=='-' else v
+    for t in 'RS':
+        if not os.path.exists(f'{D}/cas_{t}.json'): continue
+        X=json.load(open(f'{D}/cas_{t}.json'))
+        dit={}; vus=set()
+        for l in open(f'{D}/dec_{t}.txt'):
+            if l.startswith('= '):      # planche regardée : ce qui n'est pas corrigé est conforme à l'image
+                x,y=l[2:].split('-'); vus|=set(range(int(x),int(y)+1))
+            elif l.strip(): q,v=l.rstrip('\n').split(' ',1); dit[int(q)]='' if v=='-' else v
+        for q in vus|set(dit): k,c=X[q]; R[tuple(k)+(c[0],)]=dit.get(q,c[0])
     return R
 DEC=charge(); DECR=chargeR()
 import pickle
@@ -29,6 +34,19 @@ def connu(w,la):
     w=w.strip('«»()[]"* '); return not cl(w) or not re.search(r'[a-zé][A-Z]|[^\W\d_][^\w\s\'’.,;:!?)»-]+[^\W\d_]|\d[^\W\d_]|[^\W\d_]\d',w) and all(bon(x,la) for x in re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?",w)) 
 LIGS=[('œ','æ'),('as','æ'),('se','æ'),('je','æ'),('ie','æ'),('a?','æ'),('a;','æ'),('a:','æ'),('aî','æ'),('aï','æ'),('îe','æ'),('ne','æ'),('re','æ'),('x','æ'),('iE','Æ'),('yE','Æ'),('^','Æ'),('cc','cœ'),('ce','œ'),('fc','fœ'),('ra','m')]
 JOUR=[]
+SIGNE=re.compile(r"^(?!(Ant|Ps|N|Cap|Ev|S|M|I|II|III|IV|V|X|IX|Am|Es|I)\.)(?!\w/)[^\wa-z]{0,2}[A-ZÀa-z1ÿŸÝ^|'’<>{}\[\]&\\/]{1,3}[^\w]?\.$")
+import unicodedata
+def sans_accent(w):
+    """le latin de l'édition n'a ni aigu, ni grave, ni circonflexe : ils viennent d'une correction française du recueil"""
+    return unicodedata.normalize('NFC',re.sub('[\u0300\u0301\u0302\u0327]','',unicodedata.normalize('NFD',w)))
+def aesc(w):
+    '''l'édition imprime toujours la ligature'''
+    if not re.search('ae',w,re.I) or re.search(r'(isra|mich|raph|gabr|nathan|misa|jez|jaz|ism|abd|haza|has|dan)ae|phae?t|gelboe',w,re.I) or re.fullmatch(r'\W*aer(|e|is|em|a|i|ii|ia|iam|ias|io|ios|ium)\W*',w,re.I): return w
+    return w.replace('ae','æ').replace('AE','Æ').replace('Ae','Æ')
+RUB=('HYMNE','PROSE','ANTIENNE','RÉPONS','ORAISON','SÉQUENCE','CANTIQUE','LITANIE','ÉVANGILE','ÉPITRE','INTROIT','GRADUEL','OFFERTOIRE','SECRÈTE','COMMUNION','POSTCOMMUNION','PSAUME','DÉCORA','CAPITULE')
+def rubrique(w):
+    w=w.replace('Ï','I').replace('Î','I').replace('!',''); x=re.sub(r'[^A-ZÉÈ]','',w)
+    return len(x)>=3 and x not in('EST','PRO','ION','SON','ANT') and x==re.sub(r'[^\w]','',w) and any(r!=x and x in r for r in RUB)
 def ligature(w,la):
     if not la: return None
     C=set()
@@ -42,6 +60,13 @@ def ligature(w,la):
     return C.pop() if len(C)==1 else None
 def net(M,la):
     """M : liste de [mot, sép, par, classe, place]"""
+    M=[m for m in M if not (m[3] in('ajout','reste','doute') and rubrique(m[0]))]
+    if la:
+        for m in M: m[0]=aesc(sans_accent(m[0]))
+    k=1
+    while k<len(M):
+        if re.fullmatch(r'[.,;:!?]',M[k][0]) and M[k-1][0].rstrip('») ')[-1:] in tuple('.,;:!?'): del M[k]
+        else: k+=1
     i=0
     while i<len(M):
         k=i
