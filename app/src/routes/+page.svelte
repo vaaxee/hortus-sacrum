@@ -776,6 +776,7 @@
 						</summary>
 						{#if m.texte}<div class="texte">{@html rendreEloge(m.texte)}</div>{/if}
 						{#if m.texte_la}<div class="texte" lang="la">{@html rendreEloge(m.texte_la)}</div>{/if}
+						{#if !m.texte}<p class="source">Cet éloge n’a pas ici de traduction française.</p>{/if}
 					</details>
 				{/each}
 				<p class="tous"><span class="rub">✠</span> {TOUS_LES_SAINTS}</p>

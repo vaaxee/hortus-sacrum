@@ -8,7 +8,7 @@
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import { rendreLecture } from '#lib/markup.ts';
-	import { chargerRecueil, type Recueil } from '#lib/meditations.ts';
+	import { chargerRecueil, ordreDeLecture, type Recueil } from '#lib/meditations.ts';
 	import {
 		avecSurcharges,
 		corrigerEntree,
@@ -73,8 +73,11 @@
 		}
 	);
 	const sansAccent = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+	/** Rangs dans l'ordre de lecture (un mois va de jour en jour), pour la table et les liens « précédente » et « suivante ». */
+	const ordre = $derived(ordreDeLecture(recueil?.entrees ?? []));
+	const place = $derived(n === null ? -1 : ordre.indexOf(Number(n)));
 	const liste = $derived(
-		(recueil?.entrees ?? []).map((e, i) => ({ e, i })).filter(({ e }) => !filtre || sansAccent(e.titre).includes(sansAccent(filtre)))
+		ordre.map((i) => ({ e: recueil!.entrees[i], i })).filter(({ e }) => !filtre || sansAccent(e.titre).includes(sansAccent(filtre)))
 	);
 
 	// correction d'une entrée livrée
@@ -174,7 +177,8 @@
 			{/if}
 		{:else if n === null}
 			<input type="search" placeholder="Chercher un titre" bind:value={filtre} aria-label="Chercher un titre" />
-			<ol class="table">
+			<!-- l’ouverture d’un mois (J:0) porte le numéro 0 : le « Premier jour » garde le 1 -->
+			<ol class="table" start={liste[0]?.e.cle === 'J:0' ? 0 : 1}>
 				{#each liste as { e, i } (i)}<li>
 						<a href="/recueils?r={id}&n={i}">{e.titre || '(sans titre)'}</a>{#if e.tome}<span class="petit">
 								t. {e.tome}{e.page ? `, p. ${e.page}` : ''}</span
@@ -228,8 +232,8 @@
 				{/if}
 			{/if}
 			<nav class="suite interface">
-				{#if Number(n) > 0}<a href="/recueils?r={id}&n={Number(n) - 1}">‹ précédente</a>{/if}
-				{#if recueil && Number(n) < recueil.entrees.length - 1}<a href="/recueils?r={id}&n={Number(n) + 1}">suivante ›</a>{/if}
+				{#if place > 0}<a href="/recueils?r={id}&n={ordre[place - 1]}">‹ précédente</a>{/if}
+				{#if place < ordre.length - 1}<a href="/recueils?r={id}&n={ordre[place + 1]}">suivante ›</a>{/if}
 			</nav>
 		{/if}
 	</div>

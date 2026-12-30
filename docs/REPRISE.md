@@ -61,7 +61,7 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - Finitions de l'audit du 24 décembre : la carte de communion est une étape de l'historique (`page.state.carte`), donc le bouton
   retour du téléphone la ferme ; le médaillon des récitations n'ajoute que, seule la case décoche ; décocher ne ramène pas à la
   liste ; les paragraphes latins sont annoncés `lang="la"` au rendu (`langueDuLatin`), sans toucher aux textes.
-- Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire, celle de l'office du jour passant toujours devant : la Fête-Dieu et son octave avant le parcours, le dimanche avant une date fixe non célébrée ; les autres restent au choix, 29 déc. ; Guéranger = lecture).
+- Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` ; le 30 avril, l'ouverture du mois de Marie —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire, celle de l'office du jour passant toujours devant : la Fête-Dieu et son octave avant le parcours, le dimanche avant une date fixe non célébrée ; les autres restent au choix, 29 déc. ; Guéranger = lecture, même règle : celle de l'office d'abord, aucune cachée).
 - **L'année au téléphone** (25 déc., branche `claude/annee-telephone`) : sous 700 px, la frise de `calendrier/annee` se range en
   semaines (dimanche en tête, comme la vue de la semaine) : même page, même balisage, disposition en CSS. La case porte la couleur
   **du jour** et son nom (la frise, en page large, garde celle du temps) ; débuts des temps et dévotions sont écrits sous le mois.
@@ -212,12 +212,34 @@ la direction française l'écrivait déjà : **le papier prend toujours le jour*
 s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
 l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
 
+## Martyrologe : la liste de 1954 (29 déc., branche `claude/martyrologe-1954-suite`)
+
+Les éloges du jour suivent la liste latine de 1954, dans son ordre et selon l'année (`do.liste_1954`, `do.martyrologe_1954`) : quatre éloges
+de 1955 ou 1960 retirés, deux montrés en latin seul (6 et 29 juillet), février bissextile juste (vigile de S. Matthias le 24). Quatorze
+clés de la liste sont vides dans la source, en latin aussi : à voir sur un Martyrologe imprimé (`A_FOURNIR.md`). Années 2025-2031 régénérées ;
+le test compare l'ordre et le latin à Prime du Bréviaire livré.
+
+## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
+
+Décision de l'utilisateur : dite le mardi, l'oraison ne nomme plus la fête ; en français, « que, l'honorant sur la terre, nous ressentions
+sa protection dans le ciel ». Texte à part (`hortus:saint-gabriel-hors-de-sa-fete`), dit le mardi et à la neuvaine ; le 24 mars garde
+l'oraison du livret, mot pour mot (`jardin:a-saint-gabriel-archange`).
+
+**Latin : décision du 30 déc. 2026** (branche `claude/saint-gabriel-commemorationem`) : hors de la fête, « qui **commemorationem** ejus
+celebramus » au lieu de « festum » ; aucun autre mot ne change, et le 24 mars garde « festum ». Rubrique du Missel, en tête du *Proprium de
+Sanctis*, pour les messes votives : « immutantur voces *natalis, natalitium, festivitas* in *commemoratio, memoria* » (Ratisbonne, Pustet,
+22e éd., 1939, p. [461], vu sur l'image ; même texte en 1920). Elle ne nomme pas « festum », mais l'édition de 1920 (p. 567, recomposition en ligne)
+imprime « festum (commemorationem) » dans l'oraison même ; l'édition Pustet (p. 543) n'a que « festum ».
+
+**Indulgence** (Ench. 1952, n° 449, 3 ans, formule avec « festum ») : comptée le 24 mars seulement. Hors de la fête elle est incertaine : le
+changement ne la fait cesser que s'il touche à la substance (S. Pénit., 26 nov. 1934, Ench. p. XVI), et rien de trouvé ne tranche pour ce mot.
+La prière le dit (`sans_compte`) ; elle n'est plus comptée.
+
 ## Martyrologe latin de 1954 (29 déc., branche `claude/martyrologe-latin-1954`)
 
 `martyrology()` (`engine/hebdo/do.py`) suit les conditions « (rubrica …) » de Divinum Officium : 169 éloges latins rendus à l'état de
 1954, 5 latins de 1955 ou 1960 retirés, 3 jours où le français se répétait. Années 2025-2031 régénérées ; test
-`engine/tests/test_martyrologe_1954.py`. À décider : quatre éloges français que 1954 ne lit pas, et ceux qui manquent au français
-(`docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
+`engine/tests/test_martyrologe_1954.py`. Audit : `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`.
 
 ## Guéranger chez Oudin, et « Cour » pour « Cœur » (29 déc., branche `claude/provenance-gueranger-oudin`)
 
@@ -231,8 +253,9 @@ table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui
 Décision : une coquille évidente du livre est corrigée (forme imprimée gardée dans `note_interne`), une orthographe ancienne est gardée,
 un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
 `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée ; saint Anselme, t. I
-et II, entier. **Reste** : le reste de la bibliothèque, par
-tranches de trente pièces environ, et le Petit bréviaire du Sacré-Cœur (image à fournir).
+et II, entier ; saint Alphonse (1841) ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
+recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, triée dans
+`liste_lectures_triee.tsv` : 1 567 fautes probables hors Chaignon).
 
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
@@ -539,8 +562,44 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   2026-2027, à partir du 25 mai 2027 (janvier est inchangé). Les clés S: citées dans les documents, scripts et décisions d'avant sont les
   anciennes ; correspondance dans l'audit. Les rangs ne bougent pas. Hors du parcours : `L:137` (avant-propos), `L:139` (prières pour la fin
   de l'oraison), `L:140` (retraite du mois, réservée à l'audit d'usage).
+- **Second regard sur tout le parcours** (branche `claude/chaignon-second-regard`) : les 708 pages comparées en entier à l'image, 58 fautes corrigées (une
+  pour douze pages) ; coquilles évidentes de l'imprimé corrigées, forme imprimée dans `note_interne`. De même pour l'année liturgique (30 déc., branche
+  `claude/chaignon-annee-second-regard`) : 813 pages, 68 fautes de transcription et 36 coquilles du livre corrigées ; préambule ajouté (`L:141`).
 - Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
+
+## Mois de saint Joseph relu en entier (30 déc., branche `claude/mois-joseph-relecture`)
+
+- Les 350 pages du mois lues deux fois sur l'image (Lefebvre, 1890) ; jours 9, 18 et 24 recoupés à leur titre ; rangs et clés inchangés.
+  Le recueil se monte par `engine/recueils/relecture/joseph/monter.py` depuis `texte/Jnn.txt` : corriger là, puis relancer. Audit :
+  `docs/audits/RELECTURE_MOIS_JOSEPH_2026-12-30.md`.
+- Suite convenue : année liturgique de Chaignon (Carême d'abord), mois de Marie, Sacré-Cœur, Palatin en entier, échantillon de 10 % pour Berlioux et
+  le Précieux Sang.
+
+## Mois de Marie relu en entier (30 déc., branche `claude/mois-marie-relecture`)
+
+- Les 302 pages du mois lues deux fois sur l'image (Lefebvre, 1888) ; neuf jours recoupés (4, 6, 13, 14, 17, 18, 19, 26, 28) ; rangs et clés inchangés. Montage :
+  `engine/recueils/relecture/marie/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_MARIE_2026-12-30.md`.
+- **« Le 30 avril »**, ouverture du mois (p. 13 à 20), ajouté le 30 déc. (décision du propriétaire, branche `claude/trente-avril`) : clé `J:0`, **au dernier rang** du fichier, lu
+  avant le premier jour. Il passe en tête de la méditation le 30 avril ; le reste du jour est inchangé (`OUVERTURES`, `cleDuMois` dans `meditations.ts`).
+
+## Mois du Sacré-Cœur relu en entier (30 déc., branche `claude/mois-sacre-coeur-relecture`)
+
+- Les 313 pages imprimées du mois lues deux fois sur l'image (Lefebvre, 1869) ; le **23 juin**, qui manquait, est ajouté **au dernier rang** du recueil : aucun rang
+  ne bouge, et la table se lit dans l'ordre des jours (`ordreDeLecture`). Jours recoupés : 14, 17, 18, 19, 21, 22, 26. Montage :
+  `engine/recueils/relecture/sacre-coeur/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_SACRE_COEUR_2026-12-30.md`.
+
+## Palatin (novembre, années impaires) relu en entier (30 déc., branche `claude/mois-palatin-relecture`)
+
+- Les 188 pages du mois lues deux fois sur l'image ; rangs, clés et pages inchangés, aucun jour recoupé. Montage : `engine/recueils/relecture/palatin/monter.py` depuis
+  `texte/Pnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_PALATIN_2026-12-30.md`.
+- 16 novembre : l'alinéa que l'imprimeur a composé deux fois (p. 171-172) n'est plus gardé qu'une fois (décision du propriétaire du 30 déc., branche `claude/trente-avril`).
+
+## Berlioux (novembre, années paires) relu en entier (30 déc., branche `claude/mois-berlioux-relecture`)
+
+- L'échantillon avait des fautes sur 9 pages sur 29 : les 284 pages du mois ont été lues deux fois sur l'image ; rangs et clés inchangés, pages du livre indiquées. Montage :
+  `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
+- Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
 
 ## Reste à faire
 

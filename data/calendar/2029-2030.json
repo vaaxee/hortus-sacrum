@@ -418,11 +418,6 @@
   ],
   "martyrologe": [
    {
-    "cle": "Separatio",
-    "texte": "_",
-    "texte_la": null
-   },
-   {
     "cle": "Nicolai",
     "texte": "À Myre, la métropole de Lycie (aujourd'hui Demre en Turquie), l’anniversaire de saint Nicolas, Évêque et Confesseur. Entre autres miracles insignes, on raconte de lui ce fait mémorable, qu’il apparut en songe à l’empereur Constantin, et que par ses avertissements et ses menaces il porta ce prince à gracier certains condamnés à mort qui avaient de loin sollicité sa protection.",
     "texte_la": "Myræ, quæ est metrópolis Lýciæ, natális sancti Nicolái, Epíscopi et Confessóris, de quo, inter plura miraculórum insígnia, illud memorábile fertur, quod Imperatórem Constantínum ab intéritu quorúmdam se invocántium, longe constitútus, ad misericórdiam per visum mónitis defléxit et minis."
@@ -503,11 +498,6 @@
    }
   ],
   "martyrologe": [
-   {
-    "cle": "Separatio",
-    "texte": "_",
-    "texte_la": null
-   },
    {
     "cle": "Vigilia-Conceptionis",
     "texte": "La vigile de la Conception Immaculée de la bienheureuse Vierge Marie.",
@@ -594,11 +584,6 @@
   "jeune_abstinence": null,
   "devotions": [],
   "martyrologe": [
-   {
-    "cle": "Separatio",
-    "texte": "_",
-    "texte_la": null
-   },
    {
     "cle": "Conceptio-Immaculata",
     "texte": "La Conception Immaculée de la glorieuse et toujours Vierge Marie, Mère de Dieu, qui, par un insigne privilège de Dieu, fut, comme l’a solennellement défini en ce jour le souverain pontife Pie IX, totalement préservée de la tache du péché originel.",
@@ -2598,11 +2583,6 @@
     "texte_la": "Circumcísio Dómini nostri Jesu Christi, et Octáva Nativitátis ejúsdem."
    },
    {
-    "cle": "Octava-Nativitatis",
-    "texte": "@:Circumcisio-Octava",
-    "texte_la": null
-   },
-   {
     "cle": "Martinae",
     "texte": "À Rome, la passion de sainte Martine, Vierge et Martyre. Sous l’empereur Alexandre, elle endura divers genres de tourments, et, finalement frappée par le glaive, elle obtint la palme du martyre. Sa fête se célèbre le 3 des calendes de février (30 janvier).",
     "texte_la": "Romæ pássio sanctæ Martínæ, Vírginis et Mártyris; quæ, sub Alexándro Imperatóre, divérsis tormentórum genéribus cruciáta, tandem, gládio percússa, martýrii palmam adépta est. Ipsíus vero festum tértio Kaléndas Februárii recólitur."
@@ -2648,11 +2628,6 @@
     "texte_la": "Teáte, in Aprútio citerióre, natális sancti Justíni, ejúsdem civitátis Epíscopi, sanctitáte vitæ ac miráculis clari."
    },
    {
-    "cle": "Vincentii-Strambi",
-    "texte": "À Rome, l’anniversaire de saint Vincent Marie Strambi, Évêque de Macerata et de Tolentino, membre de la Congrégation de la Croix et de la Passion de Jésus, remarquable par son zèle pastoral. Pie XII l’a placé parmi les Saints.",
-    "texte_la": "Romæ natális sancti Vincéntii Maríæ Strambi, Epíscopi Maceraténsis et Tolentíni, Congregatiónis a Cruce et Passióne Jesu sodális, pastoráli zelo præclári, quem Pius Papa Duodécimus inter Sanctos rétulit."
-   },
-   {
     "cle": "Eugendi",
     "texte": "Dans le Lyonnais, au monastère du Jura, saint Oyend, Abbé, dont la vie fut tout éclatante de vertus et de miracles.",
     "texte_la": "In território Lugdunénsi, monastério Jurénsium, sancti Eugéndi Abbátis, cujus vita virtútibus et miráculis plena refúlsit."
@@ -2661,6 +2636,11 @@
     "cle": "Odilonis-Cluniacensis",
     "texte": "À Souvigny, en Bourbonnais, saint Odilon, Abbé de Cluny. Le premier, il fit célébrer dans ses monastères la Commémoraison de tous les Fidèles Défunts, le lendemain de la fête de tous les Saints, pratique que, dans la suite, l’Église universelle approuva en l’adoptant elle-même.",
     "texte_la": "Apud Silviníacum, in Gállia, sancti Odilónis, Abbátis Cluniacénsis, qui primus Commemoratiónem ómnium Fidélium Defunctórum, prima die post festum ómnium Sanctórum, in suis monastériis fíeri præcépit; quem ritum póstea universális Ecclésia recípiens comprobávit."
+   },
+   {
+    "cle": "Vincentii-Strambi",
+    "texte": "À Rome, l’anniversaire de saint Vincent Marie Strambi, Évêque de Macerata et de Tolentino, membre de la Congrégation de la Croix et de la Passion de Jésus, remarquable par son zèle pastoral. Pie XII l’a placé parmi les Saints.",
+    "texte_la": "Romæ natális sancti Vincéntii Maríæ Strambi, Epíscopi Maceraténsis et Tolentíni, Congregatiónis a Cruce et Passióne Jesu sodális, pastoráli zelo præclári, quem Pius Papa Duodécimus inter Sanctos rétulit."
    },
    {
     "cle": "Euphrosynae",
@@ -2714,6 +2694,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Stephani-Protomartyris",
+    "texte": "Le lendemain est l'Octave du saint Étienne, le Proto-Martyr.",
+    "texte_la": "Octáva sancti Stéphani Protomártyris."
+   },
+   {
     "cle": "Plurimorum-Martyrum",
     "texte": "À Rome, la mémoire de nombreux saints Martyrs. Méprisant l’édit de l’empereur Dioclétien qui ordonnait de livrer les Livres saints, ils préférèrent abandonner leurs corps aux bourreaux plutôt que de donner aux chiens les choses saintes.",
     "texte_la": "Romæ commemorátio plurimórum sanctórum Mártyrum, qui, spreto Diocletiáni Imperatóris edícto quo tradi sacri Códices jubebántur, pótius córpora carnifícibus quam sancta dare cánibus maluérunt."
@@ -2747,11 +2732,6 @@
     "cle": "Macarii-Alexandrini",
     "texte": "En Thébaïde, saint Macaire d’Alexandrie, Prêtre et Abbé.",
     "texte_la": "In Thebáide sancti Macárii Alexandríni, Presbýteri et Abbátis."
-   },
-   {
-    "cle": "Stephani-Protomartyris",
-    "texte": "Le lendemain est l'Octave du saint Étienne, le Proto-Martyr.",
-    "texte_la": "Octáva sancti Stéphani Protomártyris."
    }
   ]
  },
@@ -2800,6 +2780,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Joannis",
+    "texte": "Le lendemain est l'Octave du saint Apôtre et Évangéliste Jean.",
+    "texte_la": "Octáva sancti Joánnis, Apóstoli et Evangelístæ."
+   },
+   {
     "cle": "Antheri",
     "texte": "À Rome, sur la voie Appia, l’anniversaire de saint Anthère, Pape et Martyr, qui souffrit sous Jules Maximin et fut inhumé dans le cimetière de Callixte.",
     "texte_la": "Romæ, via Appia, natális sancti Anthéri, Papæ et Mártyris; qui sub Júlio Maximíno passus est, et in cœmetério Callísti sepúltus."
@@ -2843,11 +2828,6 @@
     "cle": "Genovefae",
     "texte": "À Paris, sainte Geneviève, Vierge, qui, consacrée à Dieu par saint Germain, Évêque d’Auxerre, resplendit par ses vertus admirables et ses miracles.",
     "texte_la": "Lutétiæ Parisiórum sanctæ Genovéfæ Vírginis, quæ, a beáto Germáno, Antisiodorénsi Epíscopo, Christo dicáta, admirándis virtútibus et miráculis cláruit."
-   },
-   {
-    "cle": "Joannis",
-    "texte": "Le lendemain est l'Octave du saint Apôtre et Évangéliste Jean.",
-    "texte_la": "Octáva sancti Joánnis, Apóstoli et Evangelístæ."
    }
   ]
  },
@@ -2905,6 +2885,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Innocentium",
+    "texte": "Le lendemain est l'Octave des Saints Innocents.",
+    "texte_la": "Octáva sanctórum Innocéntium Mártyrum."
+   },
+   {
     "cle": "Titi",
     "texte": "En Crète, l’anniversaire de saint Tite. Ordonné Évêque de cette île par l’Apôtre Paul, il y remplit très fidèlement le ministère de la prédication, y finit heureusement ses jours et fut inhumé dans l’église même dont le bienheureux Apôtre l’avait établi le digne ministre. Sa fête se célèbre le 8 des ides de février (6 février).",
     "texte_la": "In Creta natális sancti Titi, qui, ab Apóstolo Paulo Epíscopus Creténsium ordinátus, et, post prædicatiónis offícium fidelíssime consummátum, finem beátum adéptus, in ea sepúltus est Ecclésia, ubi a beáto Apóstolo dignus miníster fúerat constitútus. Ipsíus tamen festívitas octávo Idus Februárii celebrátur."
@@ -2943,11 +2928,6 @@
     "cle": "Rigoberti",
     "texte": "À Reims, en France, saint Rigobert, Évêque et Confesseur.",
     "texte_la": "Rhemis, in Gállia, sancti Rigobérti, Epíscopi et Confessóris."
-   },
-   {
-    "cle": "Innocentium",
-    "texte": "Le lendemain est l'Octave des Saints Innocents.",
-    "texte_la": "Octáva sanctórum Innocéntium Mártyrum."
    }
   ]
  },
@@ -2998,6 +2978,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Vigilia-Epiphaniae",
+    "texte": "Le lendemain est la Veille de l'Épiphanie du Seigneur, et en ce même jour, c'est l'Octave du saint martyr Thomas, Archevêque de Cantorbéry.",
+    "texte_la": "Vigília Epiphániæ Dómini."
+   },
+   {
     "cle": "Telesphori",
     "texte": "À Rome, saint Télesphore, Pape et Martyr, qui, sous Antonin le Pieux, après de nombreux travaux entrepris pour la confession du Christ, subit un glorieux martyre.",
     "texte_la": "Romæ sancti Telésphori, Papæ et Mártyris; qui, sub Antoníno Pio, post multos labóres, pro Christi confessióne, illústre martýrium duxit."
@@ -3031,11 +3016,6 @@
     "cle": "Apollinaris",
     "texte": "En Égypte, sainte Apollinaire, Vierge.",
     "texte_la": "In Ægýpto sanctæ Apollináris Vírginis."
-   },
-   {
-    "cle": "Vigilia-Epiphaniae",
-    "texte": "Le lendemain est la Veille de l'Épiphanie du Seigneur, et en ce même jour, c'est l'Octave du saint martyr Thomas, Archevêque de Cantorbéry.",
-    "texte_la": "Vigília Epiphániæ Dómini."
    }
   ]
  },
@@ -3676,6 +3656,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Octava-Epiphaniae",
+    "texte": "Le lendemain est l'Octave de l'Épiphanie du Seigneur.",
+    "texte_la": "Octáva Epiphániæ Dómini."
+   },
+   {
     "cle": "Hilarii",
     "texte": "À Poitiers, en France, l’anniversaire de saint Hilaire, Évêque et Confesseur. Pour avoir défendu avec énergie la Foi catholique, il fut relégué pendant quatre ans en Phrygie, où, entre autres miracles, il ressuscita un mort. Le souverain Pontife Pie IX l’a déclaré et confirmé Docteur de l’Église universelle. Sa fête se célèbre le jour suivant.",
     "texte_la": "Pictávis, in Gállia, natális sancti Hilárii, Epíscopi et Confessóris; qui, ob cathólicam fidem, quam strénue propugnávit, quadriénnio apud Phrýgiam relegátus, ibi, inter ália mirácula, mortúum suscitávit. Eum Pius Nonus, Póntifex Máximus, universális Ecclésiæ Doctórem declarávit et confirmávit. Ipsíus autem festum sequénti die celebrátur."
@@ -3729,11 +3714,6 @@
     "cle": "Marthae-Beatae",
     "texte": "À Milan, au monastère de sainte Marthe, la bienheureuse Véronique de Binasco, Vierge, de l’Ordre de saint Augustin.",
     "texte_la": "Medioláni, in cœnóbio sanctæ Marthæ, Beátæ Verónicæ de Binásco Vírginis, ex Ordine sancti Augustíni."
-   },
-   {
-    "cle": "Octava-Epiphaniae",
-    "texte": "Le lendemain est l'Octave de l'Épiphanie du Seigneur.",
-    "texte_la": "Octáva Epiphániæ Dómini."
    }
   ]
  },
@@ -4107,6 +4087,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Petri",
+    "texte": "La Chaire de saint Pierre, Apôtre, sur laquelle il siégea le premier, à Rome.",
+    "texte_la": "Cáthedra sancti Petri Apóstoli, qua primum Romæ sedit."
+   },
+   {
     "cle": "Priscae",
     "texte": "À Rome, la passion de sainte Prisque, Vierge et Martyre, qui, sous l’empereur Claude, reçut la couronne du martyre après de nombreux tourments.",
     "texte_la": "Ibídem pássio sanctæ Priscæ, Vírginis et Mártyris; quæ sub Cláudio Imperatóre, post multa torménta, martýrio coronáta est."
@@ -4145,11 +4130,6 @@
     "cle": "Margaritae",
     "texte": "À Bude, en Hongrie, sainte Marguerite, Vierge, de la famille royale des Arpadiens, moniale de l’Ordre de saint Dominique. Célèbre par la vertu de chasteté et par une très rigoureuse pénitence, elle a été inscrite au catalogue des Saintes Vierges par le souverain Pontife Pie XII.",
     "texte_la": "Budæ, in Hungária, sanctæ Margarítæ, Vírginis, e régia Arpadénsium família, Ordinis sancti Domínici Moniális, virtúte castitátis et arctíssima pæniténtia insígnis, quam Pius Duodécimus, Póntifex Máximus, sanctárum Vírginum catálogo adscrípsit."
-   },
-   {
-    "cle": "Petri",
-    "texte": "La Chaire de saint Pierre, Apôtre, sur laquelle il siégea le premier, à Rome.",
-    "texte_la": "Cáthedra sancti Petri Apóstoli, qua primum Romæ sedit."
    }
   ]
  },
@@ -6540,6 +6520,11 @@
     "texte_la": "Romæ beáti Onésimi, de quo sanctus Paulus Apóstolus ad Philémonem scribit; quem étiam, post sanctum Timótheum, Ephesiórum Epíscopum ordinávit, prædicationísque verbum illi commísit. Ipse autem Onésimus, vinctus Romam perdúctus ac pro fide Christi lapidátus, primo ibídem sepúltus fuit; inde ad locum ubi Epíscopus fúerat ordinátus, corpus ejus delátum est."
    },
    {
+    "cle": "Translatio-Julianae",
+    "texte": "En ce même jour, à Camée en Campanie, est commémorée la translation de la sainte Vierge et martyre Julienne.",
+    "texte_la": ""
+   },
+   {
     "cle": "Juliani",
     "texte": "En Égypte, saint Julien, Martyr, avec cinq mille autres chrétiens.",
     "texte_la": "In Ægýpto sancti Juliáni Mártyris, cum áliis quinque míllibus."
@@ -6558,11 +6543,6 @@
     "cle": "Faustini",
     "texte": "À Brescia, saint Faustin, Évêque et Confesseur.",
     "texte_la": "Bríxiæ sancti Faustíni, Epíscopi et Confessóris."
-   },
-   {
-    "cle": "Translatio-Julianae",
-    "texte": "En ce même jour, à Camée en Campanie, est commémorée la translation de la sainte Vierge et martyre Julienne.",
-    "texte_la": ""
    }
   ]
  },
@@ -7006,6 +6986,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Petri",
+    "texte": "Le lendemain, nous célébrons la fête de la Chaire du saint apôtre Pierre, lorsque celui-ci a siégé pour la première fois à Antioche, dans laquelle ville les disciples furent appelés chrétiens pour la première fois.",
+    "texte_la": "Antiochíæ Cáthedra sancti Petri Apóstoli, ubi primum discípuli cognomináti sunt Christiáni."
+   },
+   {
     "cle": "Petri-Damiani",
     "texte": "À Faenza, dans l’Émilie, l’anniversaire de saint Pierre Damien, Cardinal, Évêque d’Ostie et Confesseur, de l’Ordre des Camaldules, célèbre par sa doctrine et sa sainteté. Le Pape Léon XII l’a déclaré Docteur de l’Église universelle. Sa fête se célèbre le jour suivant.",
     "texte_la": "Favéntiæ, in Æmília, natális sancti Petri Damiáni, Cardinális atque Epíscopi Ostiénsis et Confessóris, ex Ordine Camaldulénsi, doctrína et sanctitáte célebris, quem Leo Papa Duodécimus Doctórem universális Ecclésiæ declarávit. Ipsíus autem festum sequénti die celebrátur."
@@ -7044,11 +7029,6 @@
     "cle": "Margaritae",
     "texte": "À Cortone, en Toscane, sainte Marguerite, du Tiers-Ordre de saint François. Par une admirable pénitence et par des larmes abondantes, elle effaça sans relâche les taches de sa vie antérieure. Son corps, merveilleusement conservé sans corruption, exhale une suave odeur, opère de fréquents miracles et est entouré à Cortone de beaucoup d’honneurs.",
     "texte_la": "Cortónæ, in Túscia, sanctæ Margarítæ, ex tértio Ordine sancti Francísci; quæ admirábili pæniténtia et ubérrimis lácrimis máculas anteáctæ vitæ indesinénter abstérsit. Ipsíus corpus, mirabíliter incorrúptum, suávem spirans odórem et crebris miráculis clarum, ibídem magno cum honóre cólitur."
-   },
-   {
-    "cle": "Petri",
-    "texte": "Le lendemain, nous célébrons la fête de la Chaire du saint apôtre Pierre, lorsque celui-ci a siégé pour la première fois à Antioche, dans laquelle ville les disciples furent appelés chrétiens pour la première fois.",
-    "texte_la": "Antiochíæ Cáthedra sancti Petri Apóstoli, ubi primum discípuli cognomináti sunt Christiáni."
    }
   ]
  },
@@ -12790,6 +12770,11 @@
     "texte_la": "Sancti Pauli a Cruce, Presbýteri et Confessóris; qui Congregatiónis a Cruce et Passióne Dómini nostri Jesu Christi nuncupátæ Institútor fuit, atque in Dómino obdormívit quintodécimo Kaléndas Novémbris."
    },
    {
+    "cle": "Vitalis",
+    "texte": "À Ravenne, le saint martyr Vital, père des saints Gervais et Protais. Il avait déplacé le corps du bienheureux Ursicin et l'avait enterré avec le respect dû pour lequel il fut arrêté par Paulin le consulaire, et après l'avoir torturé, ils le jetèrent dans un puits profond et l'enterrèrent vivant sous la terre et les pierres, et avec ce témoignage, il s'en alla pour être avec le Christ, [en l'an 171.]",
+    "texte_la": "Ravénnæ natális sancti Vitális Mártyris, viri sanctæ Valériæ ac patris sanctórum Gervásii et Protásii; qui, cum beáti Ursicíni corpus sublátum débita honestáte sepelísset, tentus est a Paulíno Consulári, et, post equúlei torménta, jussus depóni in profúndam fóveam, et terra ac lapídibus óbrui; talíque martýrio migrávit ad Christum."
+   },
+   {
     "cle": "Marci",
     "texte": "À Atina, en Campanie (aujourd’hui en Latium), saint Marc. Ordonné Évêque par le bienheureux Apôtre Pierre, le premier il prêcha l’Évangile au peuple du pays des Èques, et reçut la couronne du martyre pendant la persécution de Domitien, sous le préfet Maxime.",
     "texte_la": "Atínæ, in Campánia, sancti Marci, qui, a beáto Petro Apóstolo Epíscopus ordinátus, Æquícolis primus Evangélium prædicávit, et in persecutióne Domitiáni, sub Máximo Prǽside, martýrii corónam accépit."
@@ -12833,11 +12818,6 @@
     "cle": "Laurentii",
     "texte": "Au bourg de Saint-Laurent-sur-Sèvre, dans le diocèse de Luçon, saint Louis Marie Grignion de Montfort, Confesseur, fondateur des Missionnaires de la Société de Marie et des Filles de la Sagesse. Remarquable par son genre de vie apostolique, sa prédication et sa dévotion à Marie, il a été inscrit au catalogue des Saints par le Pape Pie XII.",
     "texte_la": "In pago sancti Lauréntii ad Séparim, diœcésis Lucionénsis, sancti Ludovíci Maríæ Grignion a Montfort, Confessóris, Fundatóris Missionariórum Societátis Maríæ et Filiárum a Sapiéntia, apostólicæ vitæ forma, prædicatióne et devotióne mariáli insígnis, quem Pius Papa Duodécimus Sanctórum catálogo adscrípsit."
-   },
-   {
-    "cle": "Vitalis",
-    "texte": "À Ravenne, le saint martyr Vital, père des saints Gervais et Protais. Il avait déplacé le corps du bienheureux Ursicin et l'avait enterré avec le respect dû pour lequel il fut arrêté par Paulin le consulaire, et après l'avoir torturé, ils le jetèrent dans un puits profond et l'enterrèrent vivant sous la terre et les pierres, et avec ce témoignage, il s'en alla pour être avec le Christ, [en l'an 171.]",
-    "texte_la": "Ravénnæ natális sancti Vitális Mártyris, viri sanctæ Valériæ ac patris sanctórum Gervásii et Protásii; qui, cum beáti Ursicíni corpus sublátum débita honestáte sepelísset, tentus est a Paulíno Consulári, et, post equúlei torménta, jussus depóni in profúndam fóveam, et terra ac lapídibus óbrui; talíque martýrio migrávit ad Christum."
    }
   ]
  },
@@ -13083,9 +13063,9 @@
   ],
   "martyrologe": [
    {
-    "cle": "Joseph-Opificis",
-    "texte": "Solennité de saint Joseph ouvrier, époux de la bienheureuse Vierge Marie, Confesseur, patron des ouvriers.",
-    "texte_la": null
+    "cle": "Philippi-Jacobi",
+    "texte": "L’anniversaire des bienheureux Apôtres Philippe et Jacques. Philippe, après avoir converti à la Foi du Christ presque toute la Scythie, fut crucifié et accablé sous les pierres à Hiérapolis en Asie, et termina ainsi glorieusement sa vie. Jacques, désigné dans l’écriture comme frère du Seigneur et premier Évêque de Jérusalem, fut précipité du haut du Temple et eut les jambes brisées. Enfin, il expira la tête écrasée par le levier d’un foulon, et fut enseveli au même lieu, près du Temple.",
+    "texte_la": "Natális beatórum Philíppi et Jacóbi Apostolórum. Ex his Philíppus, cum omnem fere Scýthiam ad Christi fidem convertísset, tandem apud Hierápolim, Asiæ civitátem, cruci affíxus et lapídibus óbrutus, glorióso fine quiévit; Jacóbus vero, qui et frater Dómini légitur et primus Hierosolymórum Epíscopus, e pinna Templi præcipitátus, confráctis inde crúribus, ac fullónis fuste in cérebro percússus, intériit, ibíque, non longe a Templo, sepúltus est."
    },
    {
     "cle": "Pii-Quinti",
@@ -13136,11 +13116,6 @@
     "cle": "Gratae",
     "texte": "À Bergame, sainte Grata, Veuve.",
     "texte_la": "Bérgomi sanctæ Gratæ Víduæ."
-   },
-   {
-    "cle": "Philippi-Jacobi",
-    "texte": "L’anniversaire des bienheureux Apôtres Philippe et Jacques. Philippe, après avoir converti à la Foi du Christ presque toute la Scythie, fut crucifié et accablé sous les pierres à Hiérapolis en Asie, et termina ainsi glorieusement sa vie. Jacques, désigné dans l’écriture comme frère du Seigneur et premier Évêque de Jérusalem, fut précipité du haut du Temple et eut les jambes brisées. Enfin, il expira la tête écrasée par le levier d’un foulon, et fut enseveli au même lieu, près du Temple.",
-    "texte_la": "Natális beatórum Philíppi et Jacóbi Apostolórum. Ex his Philíppus, cum omnem fere Scýthiam ad Christi fidem convertísset, tandem apud Hierápolim, Asiæ civitátem, cruci affíxus et lapídibus óbrutus, glorióso fine quiévit; Jacóbus vero, qui et frater Dómini légitur et primus Hierosolymórum Epíscopus, e pinna Templi præcipitátus, confráctis inde crúribus, ac fullónis fuste in cérebro percússus, intériit, ibíque, non longe a Templo, sepúltus est."
    }
   ]
  },
@@ -13268,6 +13243,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Hierosolymis-Inventio",
+    "texte": "À Jérusalem, l’Invention de la très sainte Croix du Seigneur, sous l’empereur Constantin.",
+    "texte_la": "Hierosólymis Invéntio sacrosánctæ Crucis Domínicæ, sub Constantíno Imperatóre."
+   },
+   {
     "cle": "Alexandri-Primi",
     "texte": "À Rome, sur la voie Nomentana, la passion des saints Martyrs Alexandre, Évence et Théodule, Prêtres. Alexandre, sous l’empereur Adrien et le juge Aurélien, fut mis aux fers, endura la prison, le chevalet, les ongles de fer et le feu, eut tous les membres percés d’une infinité de coups de poinçon, supplices dans lesquels il succomba. Évence et Théodule, après avoir langui longtemps en prison, furent éprouvés par le feu et enfin décapités.",
     "texte_la": "Romæ, via Nomentána, pássio sanctórum Mártyrum Alexándri Papæ Primi, Evéntii et Theodúli Presbyterórum. Ex his Alexánder, sub Hadriáno Príncipe et Aureliáno Júdice, post víncula, cárceres, equúleum, úngulas et ignes, punctis crebérrimis per tota membra confóssus ac perémptus est; Evéntius vero et Theodúlus, post longos cárceres, ígnibus examináti, ad últimum decolláti sunt."
@@ -13296,11 +13276,6 @@
     "cle": "Diodori-Rhodopiani",
     "texte": "À Aphrodisias, en Carie (Aujourd’hui en Turquie), les saints Martyrs Diodore et Rhodopien, qui, durant la persécution de l’empereur Dioclétien, furent lapidés par leurs concitoyens.",
     "texte_la": "Aphrodísiæ, in Cária, sanctórum Mártyrum Diodóri et Rhodopiáni, qui, in persecutióne Diocletiáni Imperatóris, a cívibus suis lapidáti sunt."
-   },
-   {
-    "cle": "Hierosolymis-Inventio",
-    "texte": "À Jérusalem, l’Invention de la très sainte Croix du Seigneur, sous l’empereur Constantin.",
-    "texte_la": "Hierosólymis Invéntio sacrosánctæ Crucis Domínicæ, sub Constantíno Imperatóre."
    }
   ]
  },
@@ -13576,14 +13551,14 @@
   "devotions": [],
   "martyrologe": [
    {
-    "cle": "Joannis-Damasceni",
-    "texte": "À Damas, l’anniversaire du bienheureux Jean Damascène, Prêtre, Confesseur et Docteur de l’Église, illustre par sa science et sa sainteté. Par la parole et par ses écrits, il combattit vigoureusement Léon l’Isaurien pour soutenir le culte des saintes images. Sur l’ordre de cet empereur et, à la suite de calomnies, le prince des Sarrasins lui fit couper la main droite, mais Jean s’étant recommandé à la bienheureuse Vierge Marie, dont il avait défendu les images, recouvra aussitôt sa main saine et entière. Sa fête se célèbre le 6 des calendes d’Avril (27 mars).",
-    "texte_la": "Damásci natális beáti Joánnis Damascéni, Presbýteri, Confessóris et Ecclésiæ Doctóris, doctrína et sanctitáte célebris. Hic, pro cultu sanctárum Imáginum, verbo et scriptis advérsus Leónem Isáuricum strénue decertávit; cujus Imperatóris ob calúmnias cum ipsi Joánni déxtera manus a Saracenórum Príncipe amputáta esset, idem, beátæ Maríæ Vírgini, cujus Imágines defénderat, se comméndans, prótinus déxteram íntegram sanámque recépit. Ejus autem festívitas sexto Kaléndas Aprílis celebrátur."
-   },
-   {
     "cle": "Joannis",
     "texte": "À Rome, saint Jean, Apôtre et Évangéliste, devant la Porte Latine. Par ordre de Domitien, il fut amené, chargé de chaînes, d’Éphèse à Rome, et, par jugement du Sénat, plongé, devant cette même porte, dans une chaudière d’huile bouillante, mais il en sortit plus sain et plus robuste qu’il n’y était entré.",
     "texte_la": "Romæ sancti Joánnis, Apóstoli et Evangelístæ, ante Portam Latínam; qui, ab Epheso, jussu Domitiáni, vinctus Romam est perdúctus, et, judicánte Senátu, ante eándem portam in ólei fervéntis dólium missus, exívit inde purior et vegétior quam intrávit."
+   },
+   {
+    "cle": "Joannis-Damasceni",
+    "texte": "À Damas, l’anniversaire du bienheureux Jean Damascène, Prêtre, Confesseur et Docteur de l’Église, illustre par sa science et sa sainteté. Par la parole et par ses écrits, il combattit vigoureusement Léon l’Isaurien pour soutenir le culte des saintes images. Sur l’ordre de cet empereur et, à la suite de calomnies, le prince des Sarrasins lui fit couper la main droite, mais Jean s’étant recommandé à la bienheureuse Vierge Marie, dont il avait défendu les images, recouvra aussitôt sa main saine et entière. Sa fête se célèbre le 6 des calendes d’Avril (27 mars).",
+    "texte_la": "Damásci natális beáti Joánnis Damascéni, Presbýteri, Confessóris et Ecclésiæ Doctóris, doctrína et sanctitáte célebris. Hic, pro cultu sanctárum Imáginum, verbo et scriptis advérsus Leónem Isáuricum strénue decertávit; cujus Imperatóris ob calúmnias cum ipsi Joánni déxtera manus a Saracenórum Príncipe amputáta esset, idem, beátæ Maríæ Vírgini, cujus Imágines defénderat, se comméndans, prótinus déxteram íntegram sanámque recépit. Ejus autem festívitas sexto Kaléndas Aprílis celebrátur."
    },
    {
     "cle": "Lucii",
@@ -13753,6 +13728,11 @@
   "devotions": [],
   "martyrologe": [
    {
+    "cle": "Michaelis-Archangeli",
+    "texte": "Au mont Gargan, l’apparition de saint Michel Archange. Le Pape Pie XII l’a établi Patron et Protecteur des radiologues et de ceux qui soignent par le radium.",
+    "texte_la": "In monte Gargáno Apparítio sancti Michaélis Archángeli, quem Pius Papa Duodécimus Radiólogis et Radiumtherapéuticis Patrónum et Protectórem constítuit."
+   },
+   {
     "cle": "Stanislai",
     "texte": "À Cracovie, en Pologne, l’anniversaire de saint Stanislas, Évêque et Martyr, qui fut mis à mort par le roi impie Boleslas. Sa fête se célèbre la veille de ce jour.",
     "texte_la": "Cracóviæ, in Polónia, natális sancti Stanislái, Epíscopi et Mártyris, qui a Bolesláo, ímpio Rege, necátus est. Ipsíus autem festum prídie hujus diéi celebrátur."
@@ -13796,11 +13776,6 @@
     "cle": "Wironis-Scoti",
     "texte": "Près de Ruremonde, en Gueldre (aujourd’hui Roermond aux Pays-Bas), saint Wiron, Évêque écossais.",
     "texte_la": "Apud Ruræmóndam, in Géldria, sancti Wirónis, Epíscopi Scoti."
-   },
-   {
-    "cle": "Michaelis-Archangeli",
-    "texte": "Au mont Gargan, l’apparition de saint Michel Archange. Le Pape Pie XII l’a établi Patron et Protecteur des radiologues et de ceux qui soignent par le radium.",
-    "texte_la": "In monte Gargáno Apparítio sancti Michaélis Archángeli, quem Pius Papa Duodécimus Radiólogis et Radiumtherapéuticis Patrónum et Protectórem constítuit."
    }
   ]
  },
@@ -18793,9 +18768,9 @@
   ],
   "martyrologe": [
    {
-    "cle": "Irenaei",
-    "texte": "Saint Irénée, Évêque et Martyr, qui monta au ciel le quatrième jour des calendes de juin (28 juin).",
-    "texte_la": null
+    "cle": "Leonis-Secundi",
+    "texte": "À Rome, l’anniversaire de saint Léon II, Pape et Confesseur, qui, plein de mérites, s’en alla au ciel la première année de son pontificat.",
+    "texte_la": "Romæ natális sancti Leónis Secúndi, Papæ et Confessóris, qui primo sui Pontificátus anno, plenus méritis, migrávit in cælum."
    },
    {
     "cle": "Irenaei-Mustiolae",
@@ -18821,11 +18796,6 @@
     "cle": "Marci-Muciani",
     "texte": "Le même jour, les saints martyrs Marc et Mucien, qui, pour le Christ, furent mis à mort par le glaive. Un jeune enfant les ayant exhortés à haute voix à ne pas sacrifier aux idoles, on le fit battre de verges. Et comme il persistait avec plus d’ardeur à confesser le Christ, il fut massacré avec un chrétien, nommé Paul, qui exhortait les martyrs.",
     "texte_la": "Eódem die sanctórum Mártyrum Marci et Muciáni, qui pro Christo sunt gládio cæsi. Hos cum puer párvulus, ne immolárent idólis, alta voce monéret, verbéribus jussus est cædi; cumque veheméntius Christum confiterétur, tandem, una cum quodam Paulo, Mártyres exhortánte, necátus est."
-   },
-   {
-    "cle": "Leonis-Secundi",
-    "texte": "À Rome, l’anniversaire de saint Léon II, Pape et Confesseur, qui, plein de mérites, s’en alla au ciel la première année de son pontificat.",
-    "texte_la": "Romæ natális sancti Leónis Secúndi, Papæ et Confessóris, qui primo sui Pontificátus anno, plenus méritis, migrávit in cælum."
    },
    {
     "cle": "Anatolii",
@@ -19089,6 +19059,11 @@
    }
   ],
   "martyrologe": [
+   {
+    "cle": "Petri-Pauli",
+    "texte": "",
+    "texte_la": "Octáva sanctórum Apostolórum Petri et Pauli."
+   },
    {
     "cle": "Isaiae",
     "texte": "À Jérusalem, le prophète saint Isaïe, qui sous le roi Manassès fut scié en deux, et enterré sous le chêne de Rogel, près d’un cours d’eau.",
@@ -20445,11 +20420,6 @@
   ],
   "martyrologe": [
    {
-    "cle": "Laurentii",
-    "texte": "Saint Laurent de Brindes, Confesseur et Docteur de l’Église, de l’ordre des Frères Mineurs Capucins, qui, le jour suivant, passa au ciel.",
-    "texte_la": null
-   },
-   {
     "cle": "Praxedis",
     "texte": "À Rome, sainte Praxède, Vierge. Instruite de tout ce qui regarde la chasteté et la loi de Dieu, et constamment occupée dans les veilles, la prière et le jeûne, elle reposa enfin dans le Seigneur et fut ensevelie sur la voie Salaria, près de sa sœur Pudentienne.",
     "texte_la": "Romæ sanctæ Praxédis Vírginis, quæ, in omni castitáte et lege divína cum esset erudíta, vigíliis et oratiónibus atque jejúniis assídue vacans, quiévit in Christo, sepúltaque est, juxta sorórem suam Pudentiánam, via Salária."
@@ -20534,11 +20504,6 @@
     "texte_la": "Apud Massíliam, in Gállia, natális sanctæ Maríæ Magdalénæ, de qua Dóminus ejécit septem dæmónia, et quæ ipsum Salvatórem a mórtuis resurgéntem prima vidére méruit."
    },
    {
-    "cle": "Laurentii",
-    "texte": "À Lisbonne, au Portugal, l’anniversaire de saint Laurent de Brindes, confesseur, de l’ordre des Frères Mineurs Capucins, célèbre par la prédication de la parole de Dieu, sa doctrine toute céleste, des missions pontificales et des travaux heureusement accomplis pour la gloire de Dieu et le service de l’Église. Il fut inscrit par le pape Léon XIII au catalogue des Saints. Le Souverain Pontife Jean XXIII l’a déclaré Docteur de l’Église universelle et a prescrit de célébrer sa fête le jour précédent.",
-    "texte_la": "Ulyssipóne, in Lusitánia, sancti Lauréntii a Brundúsio, Sacerdótes et Confessóris; qui Ordinis Minórum sancti Francísci Capuccinórum Miníster éxstitit Generális, atque, divíni verbi prædicatióne et árduis pro Dei glória gestis præclárus, Leóne Décimo tértio, Summo Pontífice, Sanctórum fastis adscríptus est."
-   },
-   {
     "cle": "Synthyches",
     "texte": "À Philippes, en Macédoine, sainte Syntychès, dont le bienheureux Apôtre Paul fait mention.",
     "texte_la": "Philíppis, in Macedónia, sanctæ Synthýches, cujus méminit beátus Paulus Apóstolus."
@@ -20567,6 +20532,11 @@
     "cle": "Wandregisili",
     "texte": "Au monastère de Fontenelle, en France, saint Wandrille, Abbé, célèbre par ses miracles. Son corps fut dans la suite transféré en Flandre, au monastère du Mont Blandin.",
     "texte_la": "In monastério Fontanéllæ, in Gállia, sancti Wandregísili Abbátis, miráculis clari; cujus corpus ad Blandínum monastérium, in Flándria, póstea delátum fuit."
+   },
+   {
+    "cle": "Laurentii",
+    "texte": "À Lisbonne, au Portugal, l’anniversaire de saint Laurent de Brindes, confesseur, de l’ordre des Frères Mineurs Capucins, célèbre par la prédication de la parole de Dieu, sa doctrine toute céleste, des missions pontificales et des travaux heureusement accomplis pour la gloire de Dieu et le service de l’Église. Il fut inscrit par le pape Léon XIII au catalogue des Saints. Le Souverain Pontife Jean XXIII l’a déclaré Docteur de l’Église universelle et a prescrit de célébrer sa fête le jour précédent.",
+    "texte_la": "Ulyssipóne, in Lusitánia, sancti Lauréntii a Brundúsio, Sacerdótes et Confessóris; qui Ordinis Minórum sancti Francísci Capuccinórum Miníster éxstitit Generális, atque, divíni verbi prædicatióne et árduis pro Dei glória gestis præclárus, Leóne Décimo tértio, Summo Pontífice, Sanctórum fastis adscríptus est."
    },
    {
     "cle": "Josephi-Comitis",
@@ -21124,6 +21094,11 @@
     "texte_la": "Tarásci, in Gállia Narbonénsi, sanctæ Marthæ Vírginis, hóspitæ Salvatóris nostri ac soróris beatórum Maríæ Magdalénæ et Lázari."
    },
    {
+    "cle": "Felicis-Secundi",
+    "texte": "",
+    "texte_la": "Romæ, via Aurélia, sancti Felícis Secúndi, Papæ et Mártyris; qui, ab Ariáno Imperatóre Constántio, ob cathólicæ fídei defensiónem, e sede sua dejéctus, et Ceræ, in Túscia, occúlte gládio necátus, glorióse occúbuit. Ejus corpus, inde a Cléricis raptum, eádem via sepúltum fuit; póstea vero, ad Ecclésiam sanctórum Cosmæ et Damiáni delátum, ibídem, Gregório Décimo tértio Summo Pontífice, repértum est sub altári, una cum relíquiis sanctórum Mártyrum Marci, Marcelliáni et Tranquillíni, atque in eódem loco, prídie Kaléndas Augústi, simul cum eis recónditum. In quo étiam altári invénta fuérunt córpora sanctórum Mártyrum Abúndii Presbýteri, et Abundántii Diáconi; quæ, non multo post, ad Ecclésiam Societátis Jesu solémniter transláta sunt prídie natális eórum."
+   },
+   {
     "cle": "Felicis-Simplicii",
     "texte": "De plus à Rome, sur la voie de Porto, les saints Martyrs Félix, Simplice, Faustin et Béatrix, au temps de l’empereur Dioclétien. Les trois premiers, après des supplices nombreux et variés, furent condamnés à la peine capitale. Béatrix, leur sœur, continuant à confesser le Christ, fut étranglée en prison.",
     "texte_la": "Item Romæ, via Portuénsi, sanctórum Mártyrum Felícis, Simplícii, Faustíni et Beatrícis, tempóribus Diocletiáni Imperatóris. Horum duo primi, post multa et divérsa supplícia, jussi sunt capitálem subíre senténtiam; Beátrix vero, eórum soror, in confessióne Christi est in cárcere præfocáta."
@@ -21377,6 +21352,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Petri",
+    "texte": "À Rome, sur le Mont Esquilin, la dédicace de Saint-Pierre-aux-Liens.",
+    "texte_la": "Romæ, in Exquíliis, Dedicátio sancti Petri Apóstoli ad Víncula."
+   },
+   {
     "cle": "Septem-Fratrum",
     "texte": "À Antioche, la passion des Sept frères Machabées, Martyrs, qui souffrirent avec leur mère sous le roi Antiochus Épiphane. Leurs reliques, apportées à Rome, furent déposées dans l’église de Saint-Pierre-aux-Liens.",
     "texte_la": "Antiochíæ pássio sanctórum septem fratrum Machabæórum Mártyrum, qui, cum matre sua, passi sunt sub Antíocho Epipháne Rege. Eórum relíquiæ, Romam translátæ, in eádem Ecclésia sancti Petri ad Víncula cónditæ fuérunt."
@@ -21435,11 +21415,6 @@
     "cle": "Nemesii",
     "texte": "Dans le Lieuvin, en Gaule, saint Némèse, Confesseur.",
     "texte_la": "In pago Lisuíno, in Gállia, sancti Nemésii Confessóris."
-   },
-   {
-    "cle": "Petri",
-    "texte": "À Rome, sur le Mont Esquilin, la dédicace de Saint-Pierre-aux-Liens.",
-    "texte_la": "Romæ, in Exquíliis, Dedicátio sancti Petri Apóstoli ad Víncula."
    }
   ]
  },
@@ -21576,6 +21551,11 @@
   ],
   "martyrologe": [
    {
+    "cle": "Stephani-Protomartyris",
+    "texte": "À Jérusalem, l’Invention du bienheureux Étienne, premier Martyr, et des saints Gamaliel, Nicodème et Abibon, à la suite d’une révélation que Dieu en fit au prêtre Lucien, au temps de l’empereur Honorius.",
+    "texte_la": "Hierosólymis Invéntio beatíssimi Stéphani Protomártyris, et sanctórum Gamaliélis, Nicodémi et Abibónis, sicut Luciáno Presbýtero divínitus revelátum est, Honórii Príncipis témpore."
+   },
+   {
     "cle": "Lydiae",
     "texte": "À Philippes, en Macédoine, sainte Lydie, marchande de pourpre. Comme nous l’apprend saint Luc dans les Actes des Apôtres, elle fut la première dans cette ville, à croire à l’Évangile, quand l’Apôtre saint Paul y vint prêcher.",
     "texte_la": "Philíppis, in Macedónia, sanctæ Lýdiæ purpuráriæ, quæ, prædicánte ibídem sancto Paulo Apóstolo, ut beátus Lucas in Actibus Apostólicis refert, ómnium prima crédidit Evangélio."
@@ -21609,11 +21589,6 @@
     "cle": "Beroeae-Syria",
     "texte": "À Bérée, en Syrie, les saintes femmes Marane et Cyre.",
     "texte_la": "Beróeæ, in Sýria, sanctárum mulíerum Maránæ et Cyræ."
-   },
-   {
-    "cle": "Stephani-Protomartyris",
-    "texte": "À Jérusalem, l’Invention du bienheureux Étienne, premier Martyr, et des saints Gamaliel, Nicodème et Abibon, à la suite d’une révélation que Dieu en fit au prêtre Lucien, au temps de l’empereur Honorius.",
-    "texte_la": "Hierosólymis Invéntio beatíssimi Stéphani Protomártyris, et sanctórum Gamaliélis, Nicodémi et Abibónis, sicut Luciáno Presbýtero divínitus revelátum est, Honórii Príncipis témpore."
    }
   ]
  },
@@ -27909,11 +27884,6 @@
     "texte_la": "Sanctæ Birgíttæ Víduæ, cujus dies natális décimo Kaléndas Augústi, ac Translátio Nonis Octóbris recensétur."
    },
    {
-    "cle": "Sergii-Bacchi",
-    "texte": "Les saints Martyrs Serge, Bacchus, Marcel et Apulée, dont il est fait mention le jour précédent.",
-    "texte_la": null
-   },
-   {
     "cle": "Simeonis",
     "texte": "Le même jour, l’anniversaire du bienheureux vieillard Siméon. L’Évangile rapporte qu’il reçut dans ses bras le Seigneur Jésus présenté au temple, et prophétisa à son sujet.",
     "texte_la": "Eódem die natális beáti Simeónis senis, qui in Evangélio Dóminum Jesum, præsentátum in Templo, suis in ulnis accepísse ac de illo prophetásse légitur."
@@ -29356,14 +29326,14 @@
     "texte_la": "Festum sancti Raphaélis Archángeli, cujus dígnitas ac benefícia in sacro Tobíæ libro celebrántur."
    },
    {
-    "cle": "Antonii-Claret",
-    "texte": "À Fontfroide, dans le diocèse de Carcassonne, en France, saint Antoine Marie Claret, Archevêque de Cuba et fondateur des missionnaires appelés Fils du Cœur Immaculé de la bienheureuse Vierge Marie. Célèbre par son zèle pour les âmes et par sa douceur, le souverain pontife Pie XII l’a inscrit aux fastes des saints. Sa fête est célébrée le jour précédent.",
-    "texte_la": "In Monastério Fontis Frígidi, diœcésis Carcassonénsis, in Gállia, sancti Antónii Maríæ Claret, olim Archiepíscopi Cubáni, Fundatóris Missionariórum Filiórum Immaculáti Cordis beátæ Maríæ Vírginis, animárum zelo et mansuetúdine præclári, quem Pius Duodécimus, Póntifex Máximus, Sanctórum fastis adscrípsit. Ipsius autem festum pridie huius diei celebratur."
-   },
-   {
     "cle": "Felicis-Africani",
     "texte": "À Venosa, en Lucanie, l’anniversaire des saints Martyrs Félix, Évêque africain, Audacte et Janvier, Prêtres, Fortunat et Septime, Lecteurs. Au temps de Dioclétien, sur l’ordre du procureur Magdellien, ils furent tous mis aux fers et retenus longtemps en prison où ils eurent à souffrir soit en Afrique, soit en Sicile. Et comme Félix refusait énergiquement de livrer les Livres Saints qu’on lui demandait selon l’édit de l’empereur, ils furent mis à mort par le glaive.",
     "texte_la": "Venúsiæ, in Apúlia, natális sanctórum Mártyrum Felícis, Epíscopi Africáni; Audácti et Januárii, Presbyterórum; Fortunáti et Séptimi, Lectórum. Hi omnes, témpore Diocletiáni, a Magdelliáno Procuratóre multis diu vínculis et carcéribus in Africa et Sicília maceráti sunt, et, cum Felix sacros Libros juxta ipsíus Imperatóris edíctum trádere nullátenus voluísset, gládii tandem occisióne consummáti sunt."
+   },
+   {
+    "cle": "Antonii-Claret",
+    "texte": "À Fontfroide, dans le diocèse de Carcassonne, en France, saint Antoine Marie Claret, Archevêque de Cuba et fondateur des missionnaires appelés Fils du Cœur Immaculé de la bienheureuse Vierge Marie. Célèbre par son zèle pour les âmes et par sa douceur, le souverain pontife Pie XII l’a inscrit aux fastes des saints. Sa fête est célébrée le jour précédent.",
+    "texte_la": "In Monastério Fontis Frígidi, diœcésis Carcassonénsis, in Gállia, sancti Antónii Maríæ Claret, olim Archiepíscopi Cubáni, Fundatóris Missionariórum Filiórum Immaculáti Cordis beátæ Maríæ Vírginis, animárum zelo et mansuetúdine præclári, quem Pius Duodécimus, Póntifex Máximus, Sanctórum fastis adscrípsit. Ipsius autem festum pridie huius diei celebratur."
    },
    {
     "cle": "Evergisli-Coloniensis",

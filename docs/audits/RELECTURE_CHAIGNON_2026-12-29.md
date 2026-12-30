@@ -255,3 +255,75 @@ LV ; seconde partie, I à LI ; **106 méditations, mêmes numéros et mêmes pag
   l'appareil, corrections et liens tiennent au rang : rien à reprendre.
 - Effet en 2026-2027 : rien ne change jusqu'au 24 mai 2027 (S:10) ; ensuite la suite se décale, et le parcours recommence au 107e jour
   ordinaire au lieu du 97e.
+
+## Second regard sur toutes les pages du parcours (branche `claude/chaignon-second-regard`)
+
+Demande : ne plus s'en tenir à un échantillon. **Les 708 pages du parcours (S:1 à S:106, clés nouvelles) sont comparées en entier à l'image**,
+notes comprises, par des lecteurs indépendants, un lot de six à neuf méditations chacun. `L:139` et `L:140` (20 pages), qui n'avaient pas eu
+de second lecteur, le sont aussi : aucune faute.
+
+| Méditations | Pages | Mots | Chiffres | Signes, accents | Alinéas | Notes mal rangées | Fautes par page |
+|---|---|---|---|---|---|---|---|
+| S:1 à S:55 (t. I, 1<sup>re</sup> partie) | 372 | 9 | 0 | 21 | 6 | 0 | 0,10 |
+| S:56 à S:68 (t. I, 2<sup>e</sup> partie) | 84 | 3 | 0 | 8 | 1 | 0 | 0,14 |
+| S:69 à S:106 (t. II) | 252 | 3 | 1 | 3 | 1 | 2 | 0,04 |
+| **Total** | **708** | **15** | **1** | **32** | **8** | **2** | **0,08** |
+
+Soit **58 écarts avec l'imprimé, un pour douze pages** (dont les huit coquilles ci-dessous) ; tous traités. La première lecture est donc assez sûre pour le sens, mais pas sans faute.
+
+- **Sept vraies fautes de mot** : « 2° » perdu (S:29), « et » perdu (S:32), « approche » pour « rapproche » (S:35), « le » perdu (S:39), « avez »
+  pour « ayez » (S:42), « axiome » pour « axiôme » et « omnis » pour « omnia » (S:58).
+- **Huit coquilles évidentes de l'imprimé**, que la première lecture avait corrigées en silence : « éloigne » (S:8), « la duré de l'éternité » (S:12),
+  « dammé » (S:16), « jusfier » (S:28), « Les niclinations naturelles » (S:58), « en fasant ce sacrifice » (S:79), « Contempter les personnes »
+  (S:80), « la salle du consil » (S:95). Règle de la bibliothèque : la forme juste est affichée, la forme imprimée est gardée dans `note_interne`. De
+  même pour « cnm aliis » (S:45) et le « o » non venu d'« obéissance » (S:83). La liste `second_regard_29dec.tsv` les compte, car elle suit l'imprimé.
+- **Deux notes étaient sous la méditation voisine** : « Ama nesciri… » passe de S:71 à S:70, « Mandavit unicuique… » de S:88 à S:89. Les 103 jonctions
+  entre méditations ont ensuite été contrôlées sur l'image : il n'y en a pas d'autre.
+- Les mots corrigés ont été revus une seconde fois sur l'image par un autre regard que celui de leur lecteur.
+
+**Mots signalés par la session principale**, vus sur l'image : l'imprimé les porte bien ainsi, ils sont gardés. « fondamentum » (S:30), « pecasse »
+(S:23), « constraverat » (S:17), « misserrimos » (S:53), « Cumpuncti » (S:52), « Theccl » (S:42), « propitiato » (S:50), « contempsisse » (S:41).
+
+**Restent douteux, texte laissé tel quel** :
+
+- S:102, p. 238 du PDF, « Il monté au ciel » : un point rond au-dessus du « e », accent mal venu ou tache.
+- S:90, p. 158, « pour [le] salut des âmes » : le mot manque à l'impression, un blanc le remplace.
+- S:83, p. 110, « obéissance » : le « o » n'a pas marqué. S:45, p. 354, « cum aliis » : le « u » est retourné.
+- S:104, p. 257, note 11, « convers[…]s » : lettres détruites, toujours illisibles.
+- S:4, p. 73, après « saint Anselme », et une trentaine de notes : un point du texte ne se voit pas ou ressemble à une virgule usée. Il est gardé ; seules les virgules
+  nettes sont reprises.
+
+Liste complète, page par page : `engine/recueils/relecture/chaignon/second_regard_29dec.tsv` (appliquée par `second_regard.py`). Aucun rang ne change.
+
+## Second regard sur toute l'année liturgique (30 décembre)
+
+Demande : l'échantillon de 13 % ne suffisait pas. Les 813 pages (méditations I à CXXXIII, introduction de l'Avent comprise) ont été comparées en
+entier à l'image, notes comprises, par des lecteurs qui n'avaient pas fait le texte. Corrections : `engine/recueils/relecture/chaignon/second_regard_annee_30dec.tsv`
+(119 lignes), portées par `second_regard_annee.py`. Les corrections de mots, et la plupart des coquilles, ont été revues une seconde fois sur l'image.
+
+| Faute | Nombre |
+|---|---|
+| Mot (« et » perdu, « continué », « Il a entendu », « Jesus », « cæteri », « pélerins ») | 6 |
+| Chiffre (S. Cyp. Ep. 54, et non 84) | 1 |
+| Signe | 50 |
+| Alinéa | 8 |
+| Note rangée dans la méditation voisine | 3 |
+| Coquille de l'imprimé que le texte reproduisait | 36 |
+
+Soit 68 fautes de transcription, une pour douze pages, comme dans le parcours, presque toutes de ponctuation. Les coquilles corrigées gardent leur forme
+imprimée dans `note_interne`.
+
+- **Notes déplacées** : « Fortis est ut mors… » revient à saint François de Sales ; « Ecce venio… » à la Purification (XVI) ; « Sapientiæ solium… » à saint
+  François Xavier. Les notes suivantes sont renumérotées.
+- **Date corrigée** : saint Bernard, « l'an 1191 » devient 1091 ; la page suivante le fait mourir en 1153 à soixante-trois ans.
+- **Préambule de l'année liturgique** (t. II, p. 253) transcrit, ajouté à la fin (`L:141`), hors de la journée.
+
+### Laissé tel quel
+
+- Références qui paraissent fausses dans le livre : t. II, p. 500 (Rom. 89) ; t. III, p. 69 (Jean 10. 11), p. 220 (Jean. 19. 26), p. 297 (Ps. 84. 90), p. 395 (Luc. 2. 41 ;
+  Ephes. 4. 3), p. 422 (Eccli. 4. 81), p. 503 (Ps. 30. 20).
+- Dates qui paraissent fausses, sans preuve dans la page : naissance de saint Augustin le 13 octobre 354 (p. 439), canonisation de sainte Térèse en 1621 (p. 484).
+- T. III, p. 165, note « Ps. 67 » : verset effacé. P. 506, note : « acceptabili altaris suffragia juvari », latin fautif dans le livre.
+- T. III, p. 163, « que fut la transformation » ; p. 352, « revêtus de ses droits » ; p. 358, « insensible à tout !. » : imprimé ainsi.
+- Non repris : l'avis en italique qui suit la dernière méditation (t. III, p. 516, Société de saint Michel) et les annexes du tome III (à partir de la p. 517).
+

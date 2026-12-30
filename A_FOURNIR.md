@@ -38,8 +38,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   le remplace) : la note de Chaignon (16 juillet, note 8) est désormais complète, relue sur le scan (29 déc.) ; la pratique
   reste à décider par l'utilisateur.
 - **Chaignon, parcours ordinaire (29 déc.)** — un mot brisé sur le scan `lamditationoulef02chai`, à lire sur un autre exemplaire de 1872 :
-  t. II, p. 235, note « Clem. Alex. 7. Strom. », « convers[…]s ». Le préambule de l'année liturgique (t. II, p. 253, « Le cycle de l'année
-  liturgique se partage en trois époques… ») reste à transcrire du même scan.
+  t. II, p. 235, note « Clem. Alex. 7. Strom. », « convers[…]s ». Préambule de l'année liturgique (t. II, p. 253) :
+  **fait** (30 déc., `L:141`).
 - **Recueils de prières tirées des saints (3 déc.)** — audit `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md`.
   **Scan intégral à fournir** : P. Saint-Omer, *Les plus belles prières de saint Alphonse de Liguori*, Tournai,
   Casterman, 1878 ou réimpression (imprimatur vu sur les extraits Saint-Rémi ; seule la traduction anglaise de 1888 est
@@ -430,7 +430,7 @@ note du can. 934 ; le latin, quand la pièce le donne, porte l'indulgence. **Dé
 | Litanies des Saints (Paroissien) | n° 687 | latin | Latin d'abord ; latin à fournir |
 | Credo et Confiteor de la prière du soir | n° 43, 691 | latin | Latin d'abord (Credo latin dans la prière du matin, **compté** depuis le 24 déc. ; Credo du soir en français : non compté ; Confiteor : **fait** (24 déc.), dit en latin à la prière du soir, `paroissien:confiteor`) |
 | Prière pour les agonisants (livret) | n° 671 | latin | **Fait (21 nov.)** : texte exact de Thésaurisons n° 498 (p. 168 : « en ce moment », « Sang ») reporté dans le livret (`revision`) ; l'invocation « Cœur agonisant de Jésus, ayez pitié des mourants. » d'une ligne, comme dans Thésaurisons |
-| Oraison à saint Gabriel | n° 449 | latin | Latin d'abord : le livret donne le latin puis le français ; **comptée** depuis le 24 déc. 2026, à dire en latin |
+| Oraison à saint Gabriel | n° 449 | latin | Latin d'abord : le livret donne le latin puis le français ; **comptée** depuis le 24 déc. 2026, à dire en latin ; depuis le 30 déc., le 24 mars seulement : hors de la fête, « commemorationem » au lieu de « festum » rend l'indulgence incertaine, non comptée |
 | Veni Creator ; Ave maris stella ; Te Joseph celebrent (livret) | n° 283, 321, 463 | latin | Latin d'abord (hymnes : les traductions de Beringer sont en vers) |
 | Alma Redemptoris ; Ave Regina cælorum (l'antienne) ; Stabat Mater | n° 323, 324, 378 | latin | Latin d'abord |
 | Te Deum | n° 684 | latin | Latin d'abord |
@@ -561,3 +561,19 @@ automatique). Le texte n'est pas touché. À fournir : une photo de cette page (
 
 Autres fautes de lecture probables des sept offices et des prières du même livre, à voir sur le PDF entier (« magrâce », « leurfaire »,
 « HMNNE », « êtrepetit », « aimepeutil », « iljouit »…) : liste dans `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. À fournir : le PDF.
+
+## Mois de saint Joseph : un mot effacé (30 déc. 2026)
+
+Lefebvre, *Mois de saint Joseph*, Paris, 1890, p. 137, onzième jour : « … les conditions des divines promesses ; […] d'autre part, elle bannit les
+craintes ». Un mot très court est effacé en fin de ligne sur le scan d'archive.org (`moisdesaintjosep00lefe`). Aucun autre exemplaire
+numérisé trouvé (archive.org, recherche web ; HathiTrust refuse l'accès automatique, Google Livres à réessayer). À fournir : une photo de cette page ;
+la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
+
+## Martyrologe romain : éloges sans français ou sans texte (29 déc. 2026)
+
+- **Traduction ancienne à trouver** (Martyrologe romain en français, avant 1955) : 6 juillet, octave des saints Pierre et Paul ; 29 juillet,
+  S. Félix II. L'app les montre en latin seul.
+- **Texte à voir sur un Martyrologe romain imprimé, édition en usage en 1954** : quatorze clés que la liste latine de Divinum Officium appelle
+  et dont la section est vide, en latin comme en français : 18 avril, 27 avril, 16 mai, 29 mai, 15 juin, 17 juin, 9 juillet, 9 septembre,
+  25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
+  Dire si l'éloge y est lu ce jour-là, et son texte.

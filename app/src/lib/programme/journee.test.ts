@@ -359,8 +359,29 @@ describe('journee()', () => {
 		});
 		it('il n’est plus redit le mardi ; pendant la neuvaine, la pratique du plan annote la ligne', () => {
 			const mardi = annee.find((jr) => new Date(jr.date + 'T12:00:00').getDay() === 2)!;
-			expect(ligne(mardi, 'prog:devotion-mardi')!.sections[0].texte).toBe('jardin:a-saint-gabriel-archange');
+			expect(ligne(mardi, 'prog:devotion-mardi')!.sections[0].texte).toBe('hortus:saint-gabriel-hors-de-sa-fete');
 			for (const jr of annee) expect(textesDe(jr, 'prog:devotion-mardi'), jr.date).not.toContain(ANGELIQUE);
+		});
+		it('saint Gabriel : la fête n’est nommée que le 24 mars, en français et en latin (décisions des 29 et 30 déc. 2026)', () => {
+			const HORS = 'hortus:saint-gabriel-hors-de-sa-fete';
+			const FETE = 'jardin:a-saint-gabriel-archange';
+			for (const jr of annee) {
+				expect(jr.textes.has(FETE), jr.date).toBe(jr.date.endsWith('-03-24'));
+				if (jr.date.endsWith('-03-24')) expect(jr.textes.has(HORS), jr.date).toBe(false);
+			}
+			expect(corps(HORS)).toContain(
+				'accordez-nous dans votre bonté que, l’honorant sur la terre, nous ressentions sa protection dans le ciel'
+			);
+			expect(corps(HORS)).not.toContain('fête');
+			const latin = (id: string) => corps(id)!.match(/\*Deus, qui inter[^*]*\*/)![0];
+			expect(latin(FETE)).toContain('qui festum ejus celebramus in terris');
+			// un seul mot change, selon la rubrique du Missel
+			expect(latin(HORS)).toBe(latin(FETE).replace('festum', 'commemorationem'));
+			expect(corps(FETE)).toContain('qu’honorant sa fête sur la terre');
+			// un 24 mars qui tombe un mardi : l’oraison de la fête, une seule fois
+			const mardi24 = journee(PROGRAMME, { jour: { ...jourDe('2027-03-24'), date: '2026-03-24' }, corps });
+			expect(ligne(mardi24, 'prog:devotion-mardi')!.sections[0].texte).toBe(FETE);
+			expect(mardi24.textes.has(HORS)).toBe(false);
 		});
 		it('le chapelet des Morts n’est plus dit aucun jour ; son texte reste dans la bibliothèque, le lundi garde ses prières', () => {
 			for (const jr of annee) expect(jr.textes.has('beringer:chapelet-des-morts'), jr.date).toBe(false);
