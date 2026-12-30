@@ -568,6 +568,18 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 - Suite convenue : année liturgique de Chaignon (Carême d'abord), mois de Marie, Sacré-Cœur, Palatin en entier, échantillon de 10 % pour Berlioux et
   le Précieux Sang.
 
+## Mois de Marie relu en entier (30 déc., branche `claude/mois-marie-relecture`)
+
+- Les 302 pages du mois lues deux fois sur l'image (Lefebvre, 1888) ; neuf jours recoupés (4, 6, 13, 14, 17, 18, 19, 26, 28) ; rangs et clés inchangés. Montage :
+  `engine/recueils/relecture/marie/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_MARIE_2026-12-30.md`.
+
+## Mois du Sacré-Cœur relu en entier (30 déc., branche `claude/mois-sacre-coeur-relecture`)
+
+- Les 313 pages imprimées du mois lues deux fois sur l'image (Lefebvre, 1869) ; le **23 juin**, qui manquait, est ajouté **au dernier rang** du recueil : aucun rang
+  ne bouge, et la table se lit dans l'ordre des jours (`ordreDeLecture`). Jours recoupés : 14, 17, 18, 19, 21, 22, 26. Montage :
+  `engine/recueils/relecture/sacre-coeur/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_SACRE_COEUR_2026-12-30.md`.
+- Suite : Palatin en entier, échantillon de 10 % pour Berlioux et le Précieux Sang.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
