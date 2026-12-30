@@ -764,7 +764,7 @@
 14 22	chemin de la Pales tine	chemin de la Palestine
 14 30	il intro-⏎⏎4y5 niæ, in insulas	il intro-⏎⏎niæ, in insulas
 13 34	UTREFOis la mère	« AUTREFOIS la mère
-14 17	il s'y⏎⏎montra, près	il s'y montra, près
+#
 14 17	ecclesia? reditus	ecclesiæ reditus
 14 17	post mortem, miraculis testatam	post mortem, miraculis Deus testatam
 14 17	amenérent le Souverain	amenèrent le Souverain
@@ -780,7 +780,7 @@
 14 30	Mexicanam et Peruanam provincias	Mexicanam et Peruanam provincias
 14 30	en tous lieux, il intro-⏎⏎	en tous lieux, il intro-¶
 14 30	>niæ, in insulas[…]Sanctorum numerum est adscriptus.	socios in regnum Polo-
-14 30	il intro-¶duisit	il introduisit
+#
 14 17	>nandam suscepit : quam[…]celebrari mandavit.	coactus, guber-
 14 1	CuccESSEUR de Victor I*^', le Pontife de la •^ Pâque, vous aussi fûtes dévore du zèle do la maison de Dieu * pour maintenir, en la. "/ accroissant toujours	SUCCESSEUR de Victor Ier, le Pontife de la Pâque, vous aussi fûtes dévoré du zèle de la maison de Dieu pour maintenir, en les accroissant toujours
 14 2	1. Benedict. XIV, De Servorum Dei beatificatione et Heatiirum canoni/ntione. î.ib. III, c. \\\. lô. ty, l8.⏎⏎par i E Seigneur a exaucé le désir des pauvres, il ^ // a été	1. Benedict. XIV, De Servorum Dei beatificatione et Beatorum canonizatione, Lib. III, c. xxx, 16, 17, 18.⏎⏎LE Seigneur a exaucé le désir des pauvres, il a été
@@ -819,3 +819,55 @@
 14 8	sont les mêmes que V/. DIGNARE	sont les mêmes que page 189.⏎⏎V/. DIGNARE
 14 8	contra hostes tuos.⏎⏎page 189.⏎⏎V/. DAIGNEZ	contra hostes tuos.⏎⏎V/. DAIGNEZ
 14 8	contre vos ennemis.⏎⏎contra hostes tuos.⏎⏎ANTIENNE	contre vos ennemis.⏎⏎ANTIENNE
+14 8	page A NONE. "Hymni: et les Psaumes, ci-dessus, /'^g"e 3<).	page 195.⏎⏎A NONE.⏎⏎L'HYMNE et les Psaumes, ci-dessus, page 39.
+14 8	CAPITULE. [Eccli. XXIV.)	CAPITULE. (Eccli. xxiv.)
+14 8	te Deus in aternum	te Deus in æternum
+14 8	UOT2Àson, page igS.⏎⏎AUX SECONDES VÊPRES.⏎⏎ES Antiennes, les Psaumes, le Capitule. l'Hymne et le Verset, sont les mêmes qu'aux' premières Vêpres, f^^e 186, à l'exception de l'Antienne de Magnificat.⏎⏎L ANTIENNE	L'Oraison, page 195.⏎⏎AUX SECONDES VÊPRES.⏎⏎LES Antiennes, les Psaumes, le Capitule, l'Hymne et le Verset, sont les mêmes qu'aux premières Vêpres, page 186, à l'exception de l'Antienne de Magnificat.⏎⏎ANTIENNE
+14 8	page ig5.	page 195.
+14 8	Le Saint Nom de Marie.⏎⏎COMMUNION.⏎⏎EATA viscera Mariac Virginis, quæ portaverunt îeterni Patris Filium.⏎⏎B R > lENHEUREUSES les entrailles de la Vierge Marie, qui ont porté⏎⏎le Fils du Père éternel !	COMMUNION.⏎⏎BEATA viscera Mariæ Virginis, quæ portaverunt æterni Patris Filium.⏎⏎BIENHEUREUSES les entrailles de la Vierge Marie, qui ont porté le Fils du Père éternel !
+14 8	A VEPRES.⏎⏎ES, Vêpres sont celles du (Commun des têtes • de Notre Dame pendant ranncc. accubitu suo.nardus mea dcdit odorem suavitatis. sa couche, mon parfum a donne son odeur.	A VÊPRES.⏎⏎LES Vêpres sont celles du Commun des fêtes de Notre Dame pendant l'année.⏎⏎1. Ant. DUM esset Rex in accubitu suo, nardus mea dedit odorem suavitatis.⏎⏎1. Ant. PENDANT que le Roi était sur sa couche, mon parfum a donné son odeur.
+14 8	I" DUTES les génération 1 m'appelleront	TOUTES les générations m'appelleront
+14 8	viarum suarum rum antequam	viarum suarum antequam
+14 8	et, ex antiquis, antequam	et ex antiquis, antequam
+14 8	cardines orbis terræ, Quando	cardines orbis terræ. Quando
+14 8	EPITRE.⏎⏎Lectio libri Sapientia.⏎⏎PROV. viii.	EPITRE.⏎⏎Lectio libri Sapientiæ. Prov. viii.
+14 8	BIENHEURI p EATA viscera Mariae ^ ^⏎⏎Virginis, quæ portaverunt œterni Patris⏎⏎trailles lEUSES les ende la Vierge Marie, qui ont porté le Fils⏎⏎du Père éternel 1⏎⏎Filium.	BEATA viscera Mariæ Virginis, quæ portaverunt æterni Patris Filium.⏎⏎BIENHEUREUSES les entrailles de la Vierge Marie, qui ont porté le Fils du Père éternel !
+14 8	r^ autem "est ici la plus solennelle ambassade dont ^-^ l'histoire	C'EST ici la plus solennelle ambassade dont l'histoire
+14 22	In sempiterna secula.⏎⏎.Amen.⏎⏎V/. REGINA sacratissimi Rosarii, ora pro nobis R/. Ut	In sempiterna sæcula.⏎⏎Amen.⏎⏎V/. REGINA sacratissimi Rosarii, ora pro nobis⏎⏎R/. Ut
+14 17	église de Valence ; il s'y⏎⏎montra	église de Valence ; il s'y montra
+14 30	il intro-¶⏎⏎duisit	il introduisit
+14 8	SUMPSIML'S, Domine, celebritatis annuae votiva sacramenta : praesta, quaîsumus ; ut et temporalis Vitœ nobis remédia pr^ebeant et.Tternœ. Per Dominuni.⏎⏎\'OUS avons, Seigneur, > '*' participé aux Mystères qui consacrent cette tète annuelle ; faites, nous vous en⏎⏎supplions	SUMPSIMUS, Domine, celebritatis annuæ votiva sacramenta : præsta, quæsumus ; ut et temporalis vitæ nobis remedia præbeant et æternæ. Per Dominum.⏎⏎NOUS avons, Seigneur, participé aux Mystères qui consacrent cette fête annuelle ; faites, nous vous en supplions
+14 8	DA. quœsumus Domine	DA, quæsumus Domine
+14 8	gratulamur oflTicio : ita perpetuo Icctemur aspectu. Per Dominuni.⏎⏎X T Sous vous en prions. Seigneur	gratulamur officio ; ita perpetuo lætemur aspectu. Per Dominum.⏎⏎NOUS vous en prions, Seigneur
+14 8	faites que leur vue⏎⏎nous réjouisse dans l'éternité.⏎⏎Par Jésus-Christ.	faites que leur vue nous réjouisse dans l'éternité. Par Jésus-Christ.
+14 26	"DÉNissEZ,⏎⏎s'écoulèrent⏎⏎ô Bruno	BÉNISSEZ, ô Bruno
+14 27	SEIGNEUR prières :⏎⏎ORAISON. exaucez nos ( T par 1 intcrces- | I JXAUDI, Domine, pre- < CCS nustras, et inter-⏎⏎Serge, Bacq, Marcel⏎⏎ven'ente beato	⁂
+14 27	Memor ero tui, Jiistina vir^o. C'est l'accla- '^mationque Venise	MEMOR ero tui, Justina virgo. C'est l'acclamation que Venise
+14 27	I. Page 38l.Les quatre Hymnes sont du xviii* siècle.	1. Page 381. Les quatre Hymnes sont du xviiie siècle.
+14 27	Thomas Ricchini. HYMNE⏎⏎	Thomas Ricchini.⏎⏎
+14 27	par' ses tressaillements la présence du Christ. Le Verbe	par ses tressaillements la présence du Christ.⏎⏎Le Verbe
+14 27	Adesse Christum nuntiat. Verbum	Adesse Christum nuntiat.⏎⏎Verbum
+14 27	almo Spiritu in sempiterna	almo Spiritu In sempiterna
+14 27	DK MATINES. r monte olivis consito	HYMNE DE MATINES.
+14 36	depuis que, le 4 octobre	depuis que, le 4 octobre
+14 36	n'être formé que de racines d'arbres i. »	n'être formé que de racines d'arbres. »
+14 36	DETRUS, Alcantaræ	PETRUS, Alcantaræ
+14 36	annis future sanctitatis	annis futuræ sanctitatis
+14 36	exemplar exhibuit.'	exemplar exhibuit.
+14 36	⏎⏎Pierre naquit	⏎⏎PIERRE naquit
+14 36	Chargé par l'obéissance de⏎⏎I. Sainte Thérèse, "Vie, ch.	Chargé par l'obéissance de⏎⏎1. Sainte Thérèse, Vie, ch.
+14 36	53 s Le Temps après la Pentecôte.⏎⏎Tum munus concionatoris I rofïice de prédicateur, innombrables⏎⏎toris ex obedientia exercens, innumeros a a vitiis ad veram	Tum munus concionatoris ex obedientia exercens, innumeros a vitiis ad veram
+14 37	E rom de Kenty vint	LE nom de Kenty vint
+14 37	diocèse de Craco- LS I. Bulla canonizationis. vie. Stanislas	diocèse de Cracovie. Stanislas
+14 37	temporis ab studio supererat,⏎⏎LE nom	temporis ab studio supererat,¶⏎⏎LE nom
+14 37	>partim saluti proximorum[…]fastis adscriptus est.	temporis ab studio supererat,¶
+14 37	supererat,¶	supererat,
+14 37	sur l'étude était⏎⏎consacré	sur l'étude était consacré
+14 37	pauperibus X distribuit	pauperibus distribuit
+14 37	LE I.A d'eux-mêmes Temps après la Pentecôte. — T. V.⏎⏎miraculis, a⏎⏎I 'Eglise ne cesse point de vous dire toujours, •^ et nous	L'EGLISE ne cesse point de vous dire toujours, et nous
+14 37	espérance : ce O vous	espérance : « O vous
+14 37	de leur nombre i. »	de leur nombre. »
+14 37	l'indulgence du ciel ' et avancerons	l'indulgence du ciel et avancerons
+14 37	grandes répajations	grandes réparations
+14 38	p⏎⏎TRE Hilarion, et redouter de mourir! S'il ^ en est ainsi du bois vert, que sera-ce du bois sec ' 9 Illustre	ÊTRE Hilarion, et redouter de mourir ! S'il en est ainsi du bois vert, que sera-ce du bois sec ? Illustre
+14 42	\ VIRGINALIS hortuli	VIRGINALIS hortuli
