@@ -23,14 +23,24 @@ Un premier lecteur met chaque page au net sur l'image ; un second, sans ses note
 
 ## Fautes de l'imprimé
 
-84 coquilles évidentes corrigées, forme imprimée dans `note_interne` et dans `engine/recueils/relecture/palatin/coquilles.tsv`. Celles qui touchent un mot : « considérations
+83 coquilles évidentes corrigées, forme imprimée dans `note_interne` et dans `engine/recueils/relecture/palatin/coquilles.tsv`. Celles qui touchent un mot : « considérations
 servantes » → « suivantes » (J6), « couple » → « coulpe » (J20), « au non de » → « au nom de » (J21), « ne le leur donnent » → « ne leur donnent » (J19),
 « de ces bonnes œuvres » → « de ses » (J30), « un de ces anciens compagnons » → « ses » (J25), « Quand à moi » → « Quant à moi » (J18).
 
+## Jour 16, p. 171-172 : un alinéa composé deux fois
+
+L'imprimeur a composé deux fois de suite le même alinéa de la prière. **Décision du propriétaire (30 décembre 2026) : n'en garder qu'un.** Revus sur l'image :
+
+- **gardé**, le premier (p. 171), complet et sans faute : « … à si juste titre ma commisération ? rien que je ne sois capable… la sainte Église. » ;
+- **retiré**, le second (p. 171-172), où « ma » manque, avec « qus » pour « que » et « Eglise » sans accent : « Oh ! mon cœur serait-il assez froid pour n'être pas
+  ému de peines si profondes ! et que me demandent-elles, ces âmes qui implorent à si juste titre commisération ? rien qus je ne sois capable de faire en leur
+  faveur. Soyez béni, ô mon Dieu, puisque vous avez permis que des obligations étroites me fussent rappelées ! Et quels moyens emploierai-je pour les
+  secourir ? Les voici, Seigneur, votre amour pour ces âmes me les suggère par ma tendre mère, la sainte Eglise. »
+
+Rien n'est mélangé de l'un à l'autre. Le second est aussi, en entier, dans `coquilles.tsv` et dans `note_interne`.
+
 ## Douteux, laissé tel quel
 
-- **Jour 16, p. 171-172 : l'imprimeur a composé deux fois le même alinéa** (« Oh ! mon cœur serait-il assez froid… la sainte Eglise »). La seconde fois, « ma » manque devant
-  « commisération ». Les deux sont gardés.
 - Phrases bancales du livre : « et lui vient dans l'esprit » (p. 133), « l'expérience que j'en avais fait » (p. 193), « en déclarant toutefois. » (p. 258).
 - Orthographe et accords gardés : « fut », « eut » pour « fût », « eût » (p. 97, 101, 102, 109, 169, 243) ; « d'avantage » (p. 104, 246) ; « votre » pour « vôtre » (p. 148) ; « agé »
   (p. 237) ; « sonnée » (p. 213) ; « Aussi n'est ce pas » (p. 89), « lui dit elle » (p. 93).

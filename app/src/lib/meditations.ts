@@ -87,21 +87,36 @@ export const RECUEIL_DU_MOIS: Record<number, string> = {
 };
 
 /**
+ * Livres qui s'ouvrent la veille de leur mois (entrée `J:0`) : le jour (« MM-JJ ») et le mois ouvert. Le mois de Marie de
+ * Lefebvre commence par « Le 30 avril ».
+ */
+const OUVERTURES: Record<string, number> = { '04-30': 5 };
+
+/** Mois dont une date suit le livre : le sien, ou le suivant quand ce livre s'ouvre ce jour-là. */
+export const moisDuLivre = (date: string): number => OUVERTURES[date.slice(5)] ?? Number(date.slice(5, 7));
+
+/** Clé d'une date dans un livre de mois : `J:<jour>`, ou `J:0` pour l'ouverture, qui n'est que dans le livre livré. */
+export function cleDuMois(date: string, recueil: string): string {
+	const ouverture = date.slice(5) in OUVERTURES && recueil === recueilDuMois(date);
+	return `J:${ouverture ? 0 : Number(date.slice(8, 10))}`;
+}
+
+/**
  * Recueil du mois pour une date (« AAAA-MM-JJ »). En novembre, deux livres alternent d'une année civile à l'autre
  * (décision de l'utilisateur du 3 déc. 2026) : Berlioux les années paires, Palatin (1877) les années impaires. On compte
  * en année civile, non liturgique : l'Avent peut commencer avant la fin de novembre, et le mois ne doit pas changer de
  * livre en cours de route. Déterministe : même date, même livre.
  */
 export function recueilDuMois(date: string): string | undefined {
-	const mois = Number(date.slice(5, 7));
+	const mois = moisDuLivre(date);
 	if (mois === 11) return Number(date.slice(0, 4)) % 2 === 0 ? 'mois-purgatoire' : 'mois-purgatoire-palatin';
 	return RECUEIL_DU_MOIS[mois];
 }
 
 /**
  * Rangs d'un recueil dans l'ordre de lecture. Un mois de dévotion se lit de jour en jour (clés `J:<jour>`), même quand un
- * jour a été ajouté à la fin du fichier (le 23 juin) : les corrections de l'utilisateur tiennent au rang, qui ne change
- * donc jamais. Les autres recueils gardent l'ordre du fichier.
+ * jour a été ajouté à la fin du fichier (le 23 juin ; « Le 30 avril », `J:0`, lu avant le premier jour) : les corrections de
+ * l'utilisateur tiennent au rang, qui ne change donc jamais. Les autres recueils gardent l'ordre du fichier.
  */
 export function ordreDeLecture(entrees: Pick<EntreeRecueil, 'cle'>[]): number[] {
 	const rangs = entrees.map((_, i) => i);
@@ -139,7 +154,7 @@ export function choisirAvecMois(
 	mois: Recueil | null
 ): Choix[] {
 	const base = choisir(date, jour, annee, hamon, chaignon);
-	const e = mois?.entrees.find((x) => x.cle === `J:${Number(date.slice(8, 10))}`);
+	const e = mois?.entrees.find((x) => x.cle === cleDuMois(date, mois.id));
 	return mois && e ? [{ recueil: mois, entree: e }, ...base] : base;
 }
 

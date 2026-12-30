@@ -16,7 +16,15 @@
 	import { rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
-	import { chargerRecueil, choisirAvecMois, NOM_COURT, recueilDuMois as livreDuMois, type Choix, type Recueil } from '#lib/meditations.ts';
+	import {
+		chargerRecueil,
+		choisirAvecMois,
+		moisDuLivre,
+		NOM_COURT,
+		recueilDuMois as livreDuMois,
+		type Choix,
+		type Recueil
+	} from '#lib/meditations.ts';
 	import {
 		avecSurcharges,
 		choixPerso,
@@ -64,6 +72,8 @@
 		const mois = Number(d.slice(5, 7));
 		const p = recueilDuMoisPerso(perso, mois);
 		if (p) return Promise.resolve(versRecueil(p, meds));
+		// un recueil de l'utilisateur affecté au mois remplace le livre livré, son ouverture comprise
+		if (recueilDuMoisPerso(perso, moisDuLivre(d))) return Promise.resolve(null);
 		const id = livreDuMois(d);
 		return id ? livre(id, meds, masques) : Promise.resolve(null);
 	};
@@ -117,7 +127,7 @@
 	const oeuvre = $derived.by(() => {
 		if (!illustrations || !jour) return null;
 		return mois && recueil?.id === mois.id
-			? choisirAPart(illustrations, illustrations.mois[Number(date.slice(5, 7))], jour)
+			? choisirAPart(illustrations, illustrations.mois[mois.id === livreDuMois(date) ? moisDuLivre(date) : Number(date.slice(5, 7))], jour)
 			: illustrationDeLEcran(illustrations, 'meditation', jour);
 	});
 	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
