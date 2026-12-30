@@ -103,6 +103,34 @@ describe('Palatin 1877, exercices pour le mois des morts (relus sur l’image)',
 	});
 });
 
+describe('Berlioux 1888, mois des âmes du Purgatoire (relu en entier sur l’image)', () => {
+	const berlioux = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-purgatoire.json', import.meta.url), 'utf-8')) as Recueil;
+	it('chaque jour de novembre 2028 a son entrée, dans l’ordre du livre', () => {
+		expect(berlioux.entrees.length).toBe(30);
+		berlioux.entrees.forEach((e, k) => {
+			const date = `2028-11-${String(k + 1).padStart(2, '0')}`;
+			expect(e.cle).toBe(`J:${k + 1}`);
+			expect(choisirAvecMois(date, null, [], null, null, berlioux), date).toEqual([{ recueil: berlioux, entree: e }]);
+			if (k) expect(e.page, e.cle ?? '').toBeGreaterThan(berlioux.entrees[k - 1].page);
+		});
+	});
+	it('chaque jour commence à son sujet, avec deux points, un exemple et une prière ; ni reste de lecture machine, ni alinéa répété', () => {
+		const vus = new Set<string>();
+		for (const e of berlioux.entrees) {
+			const [debut] = e.corps.split('\n\nPREMIER POINT. — ');
+			const sujet = (e.titre ?? '').split(' — ')[1];
+			if (sujet) expect(debut, e.cle ?? '').toContain(`${sujet}.\n\n`);
+			expect(debut, e.cle ?? '').toMatch(/(^|\n\n)1° .+\n\n2° .+$/);
+			for (const x of ['\n\nDEUXIÈME POINT. — ', '\n\nEXEMPLE.\n\n', '\n\nPRIÈRE.\n\n']) expect(e.corps.split(x).length, `${e.cle} ${x}`).toBe(2);
+			expect(`${e.titre}\n${e.corps}`, e.cle ?? '').not.toMatch(/\[\[|[|^~_■<>]|'|\p{Ll}-[\n ]/u);
+			for (const x of e.corps.split('\n\n').filter((s) => s.length > 200)) {
+				expect(vus.has(x), `${e.cle} ${x.slice(0, 60)}`).toBe(false);
+				vus.add(x);
+			}
+		}
+	});
+});
+
 describe('Lefebvre 1890, mois de saint Joseph (relu en entier sur l’image)', () => {
 	const joseph = JSON.parse(readFileSync(new URL('../../../data/recueils/mois-joseph.json', import.meta.url), 'utf-8')) as Recueil;
 	it('chaque jour de mars a exactement son entrée, dans l’ordre du livre', () => {

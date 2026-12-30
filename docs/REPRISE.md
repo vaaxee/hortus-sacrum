@@ -583,7 +583,12 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 
 - Les 188 pages du mois lues deux fois sur l'image ; rangs, clés et pages inchangés, aucun jour recoupé. Montage : `engine/recueils/relecture/palatin/monter.py` depuis
   `texte/Pnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_PALATIN_2026-12-30.md`.
-- Suite : Berlioux en entier (9 pages fautives sur 29 contrôlées) ; Précieux Sang contrôlé en entier, une faute.
+
+## Berlioux (novembre, années paires) relu en entier (30 déc., branche `claude/mois-berlioux-relecture`)
+
+- L'échantillon avait des fautes sur 9 pages sur 29 : les 284 pages du mois ont été lues deux fois sur l'image ; rangs et clés inchangés, pages du livre indiquées. Montage :
+  `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
+- Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
 
 ## Reste à faire
 
