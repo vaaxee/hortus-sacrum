@@ -19,6 +19,7 @@ def regions(sc,pages_):
 from geom import egal,tranche3,fusion_geo,valeurs,CPT
 from regles import DEC,DECR,net,connu,SIGNE
 from fus import cl,lex
+import pose; POSE=not os.environ.get('SANS_POSE')
 PERD=[]; jour=[]; MAL=[]; RESTE=[]; HORS=[]; DOUBLE=[]; BLOCS=[]
 def boite(sc,i,b,c):
     mots,g,pl,inf,_=sc.page(i); y0,y1,*_=inf[b]; ms=[mots[k] for k in range(len(mots)) if pl[k] and pl[k][:2]==(b,c)]
@@ -152,7 +153,8 @@ def refaire(sc,e,texte,tout=False):
                 for k,m in enumerate(mots_):
                     sg=(k==0 or mots_[k-1][0].rstrip()[-1:] in '.:;!?»*,') and k+1<len(mots_) and mots_[k+1][0][:1].isupper() and SIGNE.match(m[0]) and m[4] and (sc.n,e)+tuple(m[4])+(m[0],) not in DECR
                     if sg or m[3] in('lig','doute') or m[3]!='sûr' and not connu(m[0],lg): RESTE.append((m[0],lg,c[4],m[4],m[3]+'|'+' '.join(x[0] for x in mots_[max(0,k-5):k+6])))
-                BLOCS.append((sc.n,e,c[4],c[5],B[3],lg,[(m[0],m[4]) for m in mots_]))
+                if POSE: mots_=pose.inserer(sc.n,c[4],c[5],B[3],pose.poser(sc.n,c[4],c[5],B[3],mots_))
+                BLOCS.append((sc.n,e,c[4],c[5],B[3],lg,[(m[0],m[4],m[3]) for m in mots_]))
                 mots_=[m[:3] for m in mots_]
             for k,(w,sp,par) in enumerate(mots_):
                 if not s: s=w

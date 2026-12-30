@@ -25,7 +25,7 @@ if __name__=='__main__':
     for n,e,i,b,c,lg,*_ in A: K.setdefault((n,i),{})[(b,c)]=lg
     T=[]; S={}
     for (n,i),d in K.items():
-        sc=S.setdefault(n,Scan(n)); mots,g,pl,inf,tete=sc.page(i); t=[]
+        sc=S[n] if n in S else S.setdefault(n,Scan(n)); mots,g,pl,inf,tete=sc.page(i); t=[]
         for (b,c),lg in d.items():
             y0,y1,*_=inf[b]; x0,_=boite(sc,i,b,c); ms=[mots[k] for k in range(len(mots)) if pl[k] and pl[k][:2]==(b,c)]
             X1=max(m[3] for m in ms); t.append((b,c,(x0,max(0,y0-8),min(X1+8,int(g)-3) if c==0 else X1+12,y1+8),'lat' if lg else 'fra'))

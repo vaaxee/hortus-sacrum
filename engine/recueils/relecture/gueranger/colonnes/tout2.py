@@ -27,3 +27,7 @@ pickle.dump(ref.HORS,open('hors_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
 print('DOUBLE',len(ref.DOUBLE)); [print('  ',*x) for x in ref.DOUBLE]
 
 pickle.dump(ref.BLOCS,open('blocs_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
+
+pickle.dump(ref.pose.VUS,open('pose_'+'_'.join(sys.argv[1:])+'.pkl','wb'))
+
+print('INS non posées',len(ref.pose.INSV),ref.pose.INSV[:5])
