@@ -15,7 +15,7 @@ L'exemplaire numérisé porte des traits, des parenthèses et des mots à la plu
 ## Résultat
 
 - **313 pages imprimées, toutes lues deux fois.** Environ 5 000 mots changent sur 65 000.
-- **Second regard : @@SR@@**
+- **Second regard : deux fautes de lecture sur 313 pages** (un alinéa en trop p. 51, un chiffre p. 73) et sept coquilles du livre encore reproduites ; toutes corrigées.
 - Le latin de l'acte de charité attribué à saint François-Xavier (jour 8), sur deux colonnes dans le livre, est donné d'un tenant, puis le français.
 - Notes de bas de page réunies à la fin du jour ; pages du livre portées dans `page` (elles étaient à 0).
 
@@ -40,9 +40,10 @@ révèlent ses plus intimes sentiments d'amour pour son père ». « Révèlent 
 ## Douteux, laissé tel quel
 
 - Références qui paraissent fautives dans le livre : p. 34 Hebr. xi, 6 ; p. 36 Joan. viii, I ; 34 ; p. 50 Matth. xxvii, 26 ; p. 57 Apoc. iii, 15 ; p. 75 Jer. xii, 3 ;
-  p. 80 Galat. ii, 10 ; p. 115 et 229 Joan. ix ; p. 146 Joan. x, 25 ; p. 227 Marc. v, 29 ; p. 241 Prov. viii, 32 ; p. 289 Joan. xxi, 27 ;
-  p. 295 Ps. xl, 8 ; p. 324 Luc. xii, 24 et Prov. xxxii, 11.
+  p. 80 Galat. ii, 10 ; p. 115 et 229 Joan. ix ; p. 146 Joan. x, 25 ; p. 227 Marc. v, 29 ; p. 241 Prov. viii, 32 ; p. 278 Philip. ii, 4 ;
+  p. 295 Ps. xl, 8 ; p. 303 Ps. cviii, 4 ; p. 324 Luc. xii, 24 et Prov. xxxii, 11.
 - Signes effacés ou cachés par la plume, supposés : p. 37, 39, 55, 71, 86, 261, 306. P. 152 : signe absent après « malheureux », laissé absent.
+- Deux points au lieu de trois après « ! » ou « ? » (« !.. ») : usage du livre, gardé. P. 249-250 : guillemet ouvert, jamais refermé.
 
 ## Pas couvert
 
