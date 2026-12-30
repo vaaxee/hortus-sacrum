@@ -130,12 +130,16 @@ describe('indulgences', () => {
 			'Oui, mon Dieu, je vous aime de tout mon cœur, de toute mon âme, de tout mon esprit, de toutes mes forces ; je vous promets d’aimer mon prochain comme moi-même pour l’amour de vous'
 		])
 			expect(dit.get('paroissien:priere-du-matin')).toContain(lettres(acte));
-		for (const id of ['jardin:a-saint-gabriel-archange', 'hortus:saint-gabriel-hors-de-sa-fete'])
-			expect(dit.get(id), id).toContain(
-				lettres(
-					'Deus, qui inter ceteros Angelos, ad annuntiandum incarnationis tuae mysterium, Gabrielem Archangelum elegisti ; concede propitius, ut, qui festum eius celebramus in terris, ipsius patrocinium sentiamus in caelis: qui vivis et regnas'
-				)
-			);
+		expect(dit.get('jardin:a-saint-gabriel-archange')).toContain(
+			lettres(
+				'Deus, qui inter ceteros Angelos, ad annuntiandum incarnationis tuae mysterium, Gabrielem Archangelum elegisti ; concede propitius, ut, qui festum eius celebramus in terris, ipsius patrocinium sentiamus in caelis: qui vivis et regnas'
+			)
+		);
+	});
+	it('n° 449 : saint Gabriel compte le 24 mars (« festum »), non hors de sa fête (« commemorationem »)', () => {
+		expect(ficheValable(IND.fiches['jardin:a-saint-gabriel-archange'])).toBe(true);
+		expect(IND.fiches['hortus:saint-gabriel-hors-de-sa-fete']).toBeUndefined();
+		expect(IND.sans_compte['hortus:saint-gabriel-hors-de-sa-fete']).toMatch(/incertaine, non comptée/);
 	});
 	it('n° 250 : la neuvaine du premier vendredi compte, une seule fois le jour où tombe aussi celle de S. Alphonse', () => {
 		const jour = (date: string) => journee(PROGRAMME, { jour: CALENDRIER.find((j) => j.date === date)!, pratiques: PLAN, corps });
