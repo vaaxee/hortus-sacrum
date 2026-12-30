@@ -489,6 +489,10 @@ Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manqu
 n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
 aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Paris et Poitiers, H. Oudin), ou une autre numérisation.
 
+### Guéranger, t. XI, p. 232-233 : deux pages absentes du scan (30 décembre 2026)
+Les deux pages manquent à la numérisation suivie : une oraison s'y arrête au milieu d'un mot (« … ubertatis suæ fruc- », « qu'elle ait »).
+Laissé tel quel. À fournir : une photo de ces deux pages, ou une autre numérisation du t. XI.
+
 ### Prière à saint Michel de l'Enchiridion, n° 446 (26 décembre 2026)
 Concédée en italien (« O principe gloriosissimo delle milizie celesti », 500 jours). À trouver : une **traduction française
 approuvée** qui rende cette formule. *Thésaurisons pour le ciel* (1941) ne l'a pas ; le français de Beringer (n° 477) suit un
