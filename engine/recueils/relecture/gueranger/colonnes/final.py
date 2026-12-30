@@ -58,6 +58,24 @@ def retouches(F,fic='ret.txt'):
             y=(y[:p-1] if ancre[-1]=='-' else y[:p]+('\n\n' if a[:2]=='\n\n' else ' '))+mot+y[p:]
             F[k][2]=y; F[k][3]=[]
     print('retouches',n)
+ACC={'EPITRE':'ÉPÎTRE','ÉPITRE':'ÉPÎTRE','EPÎTRE':'ÉPÎTRE','EVANGILE':'ÉVANGILE','SECRETE':'SECRÈTE','SECRETES':'SECRÈTES','SEQUENCE':'SÉQUENCE','BENEDICTION':'BÉNÉDICTION','VEPRES':'VÊPRES','PREMIERES':'PREMIÈRES','PREMIERE':'PREMIÈRE','PREFACE':'PRÉFACE','REPONS':'RÉPONS','MEMOIRE':'MÉMOIRE','DEUXIEME':'DEUXIÈME','TROISIEME':'TROISIÈME','QUATRIEME':'QUATRIÈME','SIXIEME':'SIXIÈME','ONZIEME':'ONZIÈME','INTROIT':'INTROÏT','PENTECOTE':'PENTECÔTE','PRIERE':'PRIÈRE','FETE':'FÊTE','APRES':'APRÈS'}
+def titre(m):   # lignes tout en capitales : l'édition y met les accents
+    l=m.group(0)
+    if not l.isupper(): return l
+    if re.match(r'L[EB] TEMPS APR.S .{0,4}A\.? PENTEC.TE.*T',l): return ''   # signature du bas de page
+    return re.sub(r'[A-ZÀ-Ÿ]+',lambda w:ACC.get(w.group(0),w.group(0)),l)
+TITRES=[(re.compile(r'^.{4,60}$',re.M),titre),(re.compile(r'\n{3,}'),lambda m:'\n\n')]
+def passe(v,regles):
+    """remplacements qui changent la longueur : les bornes des segments suivent"""
+    for r,f in regles:
+        y=v[2]; out=[]; p=0; dec=[]
+        for m in r.finditer(y):
+            n=f(m)
+            if n==m.group(0): continue
+            out+=[y[p:m.start()],n]; p=m.end(); dec.append((m.start(),len(n)-len(m.group(0))))
+        v[2]=''.join(out)+y[p:]
+        for g in v[3]:
+            for i in (1,2): g[i]+=sum(d for q,d in dec if q<g[i])
 if __name__=='__main__':
     open('ret2.txt','a').close(); F=charge()
-    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); [v.__setitem__(2,re.sub(r'(?m)^(DEUX|TROIS)IEME (SECR[EÈ]TE|COLLECTE|POSTCOMMUNION)',lambda m: m[1]+'IÈME '+m[2].replace('ETE','ÈTE'),v[2])) for v in F.values()]; [v.__setitem__(2,re.sub(r'(Isr|Mich|Raph|Rapha|Nathan)æl',r'\1ael',v[2])) for v in F.values()]; import apres; apres.apres(F); print('regles',len(apres.J)); retouches(F,'ret2.txt'); [v.__setitem__(2,re.sub(r'jugements à Isr(?:æ|a)el|jugements à Isræl','jugements à Israël',v[2]).replace('Isræl','Israel')) for v in F.values()]; json.dump([[*k,*v] for k,v in F.items()],open('pre.json','w'),ensure_ascii=False); [v.__setitem__(2,re.sub(r"(?<=[a-zé»]) ?\^+(?=[ .,;:])| '+(?=[.,;:])",'',v[2])) for v in F.values()]; [v.__setitem__(2,re.sub(r'(?<=[a-zéèêàâîôû])- « (?=[a-zéèêàâîôû])','',v[2])) for v in F.values()]; import notes; print('notes',notes.notes(F)); json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
+    from fins import fins; print('fins',fins(F,(lambda *a: print(*a)) if len(sys.argv)>1 else None)); retouches(F); [v.__setitem__(2,re.sub(r'(?m)^(DEUX|TROIS)IEME (SECR[EÈ]TE|COLLECTE|POSTCOMMUNION)',lambda m: m[1]+'IÈME '+m[2].replace('ETE','ÈTE'),v[2])) for v in F.values()]; [v.__setitem__(2,re.sub(r'(Isr|Mich|Raph|Rapha|Nathan)æl',r'\1ael',v[2])) for v in F.values()]; import apres; apres.apres(F); print('regles',len(apres.J)); retouches(F,'ret2.txt'); [v.__setitem__(2,re.sub(r'jugements à Isr(?:æ|a)el|jugements à Isræl','jugements à Israël',v[2]).replace('Isræl','Israel')) for v in F.values()]; json.dump([[*k,*v] for k,v in F.items()],open('pre.json','w'),ensure_ascii=False); [v.__setitem__(2,re.sub(r"(?<=[a-zé»]) ?\^+(?=[ .,;:])| '+(?=[.,;:])",'',v[2])) for v in F.values()]; [v.__setitem__(2,re.sub(r'(?<=[a-zéèêàâîôû])- « (?=[a-zéèêàâîôû])','',v[2])) for v in F.values()]; import ces; ces.lexique(v[2] for v in F.values()); [passe(v,[(ces.R,ces.un)]+TITRES) for v in F.values()]; import notes; print('notes',notes.notes(F)); json.dump([[*k,*v] for k,v in F.items()],open('final.json','w'),ensure_ascii=False); print(len(F))
