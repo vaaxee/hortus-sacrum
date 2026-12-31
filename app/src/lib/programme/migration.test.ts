@@ -109,6 +109,11 @@ describe('bascule de l’ancienne liste', () => {
 		expect(r('perso:liste:16')?.entree?.page?.sections).toEqual([{ texte: 'weber:souvenez-vous' }]);
 	});
 
+	it('la Triple Couronne, passée à l’heure sainte : dite, et rien ne se règle sur une ligne qui n’existe plus', () => {
+		expect(changements.find((c) => c.anciens.includes('liste:16'))?.texte).toMatch(/heure sainte du jeudi/);
+		expect(r('prog:triple-couronne')).toBeUndefined();
+	});
+
 	it('les lignes sans ligne propre sont expliquées', () => {
 		expect(changements.find((c) => c.anciens.includes('liste:jaculatoires'))?.texte).toMatch(/jaculatoire/);
 	});

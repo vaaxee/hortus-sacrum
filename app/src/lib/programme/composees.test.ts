@@ -1,5 +1,5 @@
 /**
- * Lot 6 : les pages composées à l'affichage par le programme (chapelet, Triple Couronne, offrande du matin) sont, mot
+ * Lot 6 : les pages composées à l'affichage par le programme (chapelet, heure sainte avec la Triple Couronne, offrande du matin) sont, mot
  * pour mot, celles que livrait engine/composer/composer.py (références figées dans references/pages-composees.json).
  */
 import { readFileSync } from 'node:fs';
@@ -66,13 +66,76 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 		}
 	});
 
-	const COURONNE: Record<number, number> = { 1: 1, 2: 2, 3: 4 };
-	for (const [n, k] of Object.entries(COURONNE))
-		it(`Triple Couronne, ${n}e couronne`, () => {
-			expect(page(ligneDu(k, 'prog:triple-couronne'))).toBe(REF.pages[`hortus:triple-couronne-${n}`].corps);
-			// la correction livrée le 20 nov. (Thésaurisons n° 82) est bien dans la page composée depuis le livret
-			expect(page(ligneDu(k, 'prog:triple-couronne'))).toContain('[Doux Cœur de mon Jésus, faites que je vous aime de plus en plus.]');
+	describe('heure sainte : la Triple Couronne et les colloques, mot pour mot (décision du 31 déc.)', () => {
+		const jr = journee(PROGRAMME, { jour: jourDeSemaine(4), pratiques: PLAN, corps });
+		const l = jr.proposees.find((x) => x.id === 'prog:heure-sainte')!;
+		/** Les parties de la page, titre → ce qui s'y dit. */
+		const parties = new Map<string, string>();
+		let nom = '';
+		for (const s of l.sections) {
+			if (s.genre === 'partie') parties.set((nom = s.contenu!), '');
+			else if (nom) parties.set(nom, [parties.get(nom), s.contenu ?? contenuDe(s, corps)].filter(Boolean).join('\n\n'));
+		}
+		const dit = [...parties.values()].join('\n\n');
+		const couronnes = [...parties].filter(([k]) => /couronne : /.test(k)).map(([, v]) => v);
+		it('les trois couronnes, entrecoupées des autres prières', () => {
+			expect([...parties.keys()]).toEqual([
+				'Le Calice',
+				'Litanies de Jésus agonisant',
+				'Première couronne : le Sacré-Cœur dans son incarnation',
+				'Fiat',
+				'La sueur de Sang',
+				'Deuxième couronne : le Sacré-Cœur dans sa passion',
+				'L’Ange',
+				'La plainte et le conseil de Jésus',
+				'Troisième couronne : le Sacré-Cœur dans l’Eucharistie',
+				'Acte de réparation au Sacré-Cœur'
+			]);
 		});
+		it('chaque couronne est celle du livret ; l’ouverture se dit une fois avant, les prières finales une fois après', () => {
+			const page = (n: number) => {
+				const p = blocs(REF.pages[`hortus:triple-couronne-${n}`].corps).slice(1); // sans les jours de la semaine
+				const a = (t: string) => p.findIndex((b) => b.startsWith(t));
+				const [propre, intro, corpsDeLa, fin] = ['## Invocation propre', '## Introduction', '## Corps', '## Prières finales'].map(a);
+				return {
+					avant: p.slice(0, propre),
+					propre: p.slice(propre, intro),
+					intro: p.slice(intro, corpsDeLa),
+					corps: p.slice(corpsDeLa, fin),
+					fin: p.slice(fin)
+				};
+			};
+			const [un, deux, trois] = [1, 2, 3].map(page);
+			expect(couronnes[0]).toBe([...un.avant, ...un.propre, ...un.intro, ...un.corps].join('\n\n'));
+			expect(couronnes[1]).toBe([...deux.propre, ...deux.corps].join('\n\n'));
+			expect(couronnes[2]).toBe([...trois.propre, ...trois.corps, ...trois.fin].join('\n\n'));
+			// la correction livrée le 20 nov. (Thésaurisons n° 82)
+			for (const c of couronnes) expect(c).toContain('[Doux Cœur de mon Jésus, faites que je vous aime de plus en plus.]');
+		});
+		it('les cinq colloques et les litanies en entier, dans l’ordre du livre ; l’acte de réparation à la fin', () => {
+			const colloques = blocs(corps('precieuxsang1890:heure-sainte-colloques')!);
+			const restes = blocs(dit);
+			let k = -1;
+			for (const b of colloques.filter((x) => !x.startsWith('## '))) {
+				const i = restes.indexOf(b, k + 1);
+				expect(i, b.slice(0, 60)).toBeGreaterThan(k);
+				k = i;
+			}
+			for (const b of colloques.filter((x) => x.startsWith('## '))) expect(parties.has(b.slice(3)), b).toBe(true);
+			expect(parties.get('Litanies de Jésus agonisant')).toBe(corps('precieuxsang1890:litanies-de-jesus-agonisant'));
+			const acte = parties.get('Acte de réparation au Sacré-Cœur')!;
+			expect(acte).toMatch(/^Très doux Jésus/);
+			expect(acte).toMatch(/Ainsi soit-il\.\**$/);
+			expect(corps('jardin:premiers-vendredis-du-mois')).toContain(acte);
+		});
+		it('un texte coupé en plusieurs parties n’est compté qu’une fois (« suite »)', () => {
+			for (const t of new Set(l.sections.filter((s) => s.genre === 'texte').map((s) => s.texte)))
+				expect(
+					l.sections.filter((s) => s.texte === t && s.genre === 'texte' && !s.suite),
+					t
+				).toHaveLength(1);
+		});
+	});
 
 	it('offrande du matin : chaque intention et chaque devoir du jour, mot pour mot ; toute la page livrée dans la semaine', () => {
 		const reference = REF.pages['hortus:offrande-du-matin'].corps;
@@ -187,15 +250,7 @@ describe('pages composées à l’affichage = pages livrées par composer.py', (
 			expect(fruits).toEqual(manuel);
 		});
 
-	it('chaque jour a sa couronne et ses mystères, avec le sous-titre de la ligne', () => {
-		expect(ligneDu(0, 'prog:triple-couronne').sousTitre).toMatch(/^Troisième couronne/);
+	it('chaque jour a ses mystères, avec le sous-titre de la ligne', () => {
 		expect(ligneDu(5, 'prog:chapelet').sousTitre).toBe('Mystères douloureux');
-	});
-
-	it('un texte coupé en plusieurs parties n’est compté qu’une fois (« suite »)', () => {
-		const l = ligneDu(1, 'prog:triple-couronne');
-		const ordinaire = l.sections.filter((s) => s.texte === 'jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus');
-		expect(ordinaire.length).toBeGreaterThan(1);
-		expect(ordinaire.filter((s) => !s.suite)).toHaveLength(1);
 	});
 });
