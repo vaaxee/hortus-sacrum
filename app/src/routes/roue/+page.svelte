@@ -1,4 +1,6 @@
 <script lang="ts">
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { depliees } from '#lib/langues.ts';
 	import { dateDeLaPage, jourCourant } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { db, enregistrer, estModifie, restaurerOriginal } from '#lib/db.ts';
@@ -114,6 +116,7 @@
 		</figure>
 	{/if}
 
+	<BoutonLangue cle="roue" />
 	{#if unite}
 		<section class="unite">
 			<Ornement nom="croix-pattee" taille={18} />
@@ -132,7 +135,7 @@
 				<div class="corps">
 					<p class="titre-roue pc">{r.titre}</p>
 					<p class="element">{e?.fr}</p>
-					{#if e?.la}<p class="latin" lang="la">
+					{#if e?.la}<p class="latin" lang="la" data-autre="roue" hidden={!$depliees.has('roue')}>
 							{e.la}{#if e.ref}
 								<span class="ref">({e.ref})</span>{/if}
 						</p>{/if}
@@ -197,7 +200,9 @@
 										<option value="">— aucune prière (thème seulement) —</option>
 										{#each $tous as t (t.id)}<option value={t.id}>{t.titre}</option>{/each}
 									</select>
-									{#if e.la}<span class="latin" lang="la">{e.la.length > 90 ? e.la.slice(0, 90) + '…' : e.la}</span>{/if}
+									{#if e.la}<span class="latin" lang="la" data-autre="roue" hidden={!$depliees.has('roue')}
+											>{e.la.length > 90 ? e.la.slice(0, 90) + '…' : e.la}</span
+										>{/if}
 								</li>
 							{/each}
 						</ol>

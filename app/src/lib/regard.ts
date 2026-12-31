@@ -34,9 +34,9 @@ const seulEnFrancais = (p: string) => !dit(genreDe(p)) || enItalique(p);
 
 /** Le latin est un peu plus court que sa traduction ; l'écart à ce rapport dit si deux paragraphes se répondent. */
 const RAPPORT = 0.82;
-const ecart = (la: string, fr: string) => Math.abs(Math.log((la.length + 25) / (fr.length + 25) / RAPPORT));
+export const ecart = (la: string, fr: string) => Math.abs(Math.log((la.length + 25) / (fr.length + 25) / RAPPORT));
 /** Du simple au double, et au-delà pour les paragraphes courts, que les 25 signes ajoutés adoucissent. */
-const PLAUSIBLE = Math.log(2);
+export const PLAUSIBLE = Math.log(2);
 const SEUL = 0.3;
 
 /** Les paragraphes français, chacun avec le latin qui lui répond ; null si l'appariement n'est pas sûr. */

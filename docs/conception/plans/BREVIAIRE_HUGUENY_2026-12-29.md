@@ -106,4 +106,31 @@ part pour ne rien insérer dans celui du lot 0. Le même essai contrôle tous le
 - Contrôle : pages lues sur l'image, comparaison mot à mot avec Tesseract et ABBYY, puis seconde lecture indépendante à l'œil sur
   10 pages (91 morceaux) : aucune faute de mot, d'accent ni de ponctuation, hors les points de suspension laissés de côté exprès.
 - Reste des lignes sans français : antiennes, hymnes, capitules et versets du Psautier (morceau suivant), Commun (lot 2), propres.
-- Ensuite : Psautier des heures du jour, puis Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*).
+
+## 10. Lot 1, deuxième morceau : Psautier des heures du jour
+
+`data/office/breviaire-fr/hugueny/psautier-jour.json` : antiennes, capitules, hymnes et versets de Laudes, Tierce, Sexte, None et
+Vêpres, du dimanche au samedi (pp. 14-301). Prime et Complies étaient au lot 0 ; les psaumes restent à Fillion.
+
+- Une antienne a jusqu'à trois formes latines dans les données (entière, avec l'astérisque, premiers mots) : une pièce pour chacune.
+  Les premiers mots français sont ceux que le livre imprime avant le psaume ; à défaut, tirés de l'antienne (`note` : extrait).
+- La dernière strophe d'une hymne et sa doxologie font une pièce : la doxologie varie d'une férie à l'autre.
+- Un même latin traduit de plusieurs façons selon la férie (*Nox præcéssit*, *Benedíctus Deus et Pater*, *Repléti sumus*,
+  *Dirigátur*) n'a qu'une forme ; `note` donne les autres. Servir la forme de chaque férie demanderait une clé de jour.
+- `hors_annee` garde l'hymne de Laudes du lundi (*Splendor patérnæ glóriæ*), que l'année 2026-2027 ne dit jamais.
+- Suite : Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*, antiennes et versets du Psautier), puis lot 2.
+
+## 11. Lot 1, troisième morceau : Matines
+
+`data/office/breviaire-fr/hugueny/matines.json` : Ordinaire de Matines (pp. X-XXIX : invitatoires et hymnes des temps, absolutions,
+bénédictions, *Te Deum*) et Psautier de Matines (pp. 1-273 : invitatoires, hymnes, antiennes et versets, du dimanche au samedi).
+
+- Le psaume 94 de l'invitatoire n'est pas pris chez Hugueny (traduit de l'hébreu). Son latin est celui du Psautier romain, pas celui
+  de la Vulgate que traduit Fillion : l'accord des cinq strophes avec Fillion reste à décider au branchement.
+- La reprise « Veníte, adorémus » change de français avec l'invitatoire : elle est laissée sans français (`manquent`). Au branchement,
+  la tirer de la seconde moitié de l'invitatoire du jour.
+- Les versets de l'Avent, du Carême, de la Passion et du temps pascal reviennent plusieurs jours, traduits un peu autrement : la
+  première forme est gardée, `note` donne les autres. De même pour l'antienne qui change après le psaume : la forme d'après prévaut.
+- La bénédiction « Cujus festum » est imprimée avec ses variantes (« celui, ou celle, ou ceux, ou celles ») : quatre pièces.
+- L'essai couvre maintenant les huit heures ; à Matines, leçons et répons comptent parmi les lignes sans français.
+- Suite : lot 2, Commun des saints ; puis nouveau point avec l'utilisateur avant les propres.

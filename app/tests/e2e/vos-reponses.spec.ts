@@ -120,8 +120,11 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	// le Flos Carmeli, le 16 juillet seulement, à la fin de la prière du matin : latin du missel des Carmes, puis le français
 	await page.goto(`/pratique/${encodeURIComponent('prog:priere-du-matin')}?date=2027-07-16`);
 	const flos = page.getByText('Fleur du Carmel, Vigne fleurie, Splendeur du Ciel', { exact: false });
-	await expect(flos).toBeVisible({ timeout: 60_000 });
-	await expect(page.getByText('Da privilégia', { exact: false })).toBeVisible();
+	// le latin d'abord ; le français se déplie sous le bouton de cette prière
+	await expect(page.getByText('Da privilégia', { exact: false })).toBeVisible({ timeout: 60_000 });
+	await expect(flos).toBeHidden();
+	await page.locator('button.langue[data-langue="carmes1953:flos-carmeli"]').click();
+	await expect(flos).toBeVisible();
 	await expect(page.getByRole('heading', { name: 'À Notre-Dame du Mont-Carmel' })).toBeVisible();
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	if (process.env.CAPTURES) {

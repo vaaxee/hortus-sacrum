@@ -1,4 +1,6 @@
 <script lang="ts">
+	import BoutonLangue from '../BoutonLangue.svelte';
+	import { depliees } from '../langues.ts';
 	import { dateFr, type Couronne as Quete } from '#lib/couronnes.ts';
 	import { lireRef, passage, enClair } from '#lib/ecriture.ts';
 	import Ornement from './Ornement.svelte';
@@ -33,8 +35,9 @@
 
 	{#if verset}
 		<blockquote>
-			<p class="la" lang="la">{verset.la}</p>
 			<p class="fr">{verset.fr}</p>
+			<BoutonLangue cle="couronne" />
+			<p class="la" lang="la" data-autre="couronne" hidden={!$depliees.has('couronne')}>{verset.la}</p>
 			<cite class="petit">{verset.ref}</cite>
 		</blockquote>
 	{/if}
