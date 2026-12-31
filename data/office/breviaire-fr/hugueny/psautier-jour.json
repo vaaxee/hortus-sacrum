@@ -314,7 +314,7 @@
    "heure": "vêpres",
    "fr": "Béni soit Dieu, Père de Notre Seigneur Jésus Christ, Père des miséricordes et Dieu de toute consolation, qui nous console en toute notre tribulation.",
    "page": "50",
-   "note": "texte du dimanche ; aux féries, quelques mots changent : « qui nous console en toutes nos tribulations » (p. 93), « dans toute notre tribulation » (pp. 174, 213, 256)"
+   "note": "texte du dimanche ; aux féries, quelques mots changent : « qui nous console en toutes nos tribulations » (p. 93), « dans toute notre tribulation » (pp. 174, 213, 256) ; « Père des miséricordes et de toute consolation » (p. 256)"
   },
   {
    "la_sha1": "7993949a036f",
@@ -2531,7 +2531,8 @@
    "la": "[r]Ant.[/r] Benígne fac, Dómine.",
    "heure": "laudes",
    "fr": "[r]Ant.[/r] Traitez favorablement, Seigneur.",
-   "page": "279"
+   "page": "279",
+   "lecture": "« Seigneur, » avec une virgule à l'impression"
   },
   {
    "la_sha1": "e123712cf892",
