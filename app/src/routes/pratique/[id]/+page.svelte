@@ -556,6 +556,10 @@
 				<div class="fait">
 					<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
 					<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					{#if f && f < n && ligne.heures?.[f]}
+						<!-- la case reste vide jusqu'à la dernière récitation : dire que celle-ci est notée -->
+						<span class="notee" role="status">C’est noté. La suivante : {ligne.heures[f]}</span>
+					{/if}
 				</div>
 			{/if}
 		{/if}
@@ -876,10 +880,16 @@
 	}
 	.fait {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
 		gap: 14px;
 		margin: var(--hs-e7) 0 var(--hs-e5);
 		padding-top: var(--hs-e4);
 		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
+	.notee {
+		flex-basis: 100%;
+		color: var(--hs-encre-douce);
+		font-style: italic;
 	}
 </style>

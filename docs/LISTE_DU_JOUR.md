@@ -118,8 +118,10 @@ Chaque ligne a un rang, qui dit quand elle paraît sur Aujourd'hui selon le choi
 | Optionnelle | `supererogatoria` | « Omnia » seulement |
 
 Livrées principales : prière du matin et offrande, Angélus, chapelet, prière du soir (et les dévotions du plan de l'année) ;
-tout le reste est ordinaire. L'utilisateur change le rang de chaque ligne dans « Régler le programme » (trois boutons, retour
-au défaut) ; ce choix va dans la surcouche (`ReglageProgramme.rang`), le même champ que « l'essentiel et ce que je choisis » de
+les quatre longues prières ajoutées au chapelet (petite couronne, Triple Couronne, chapelet de saint Michel, quinze oraisons de
+sainte Brigitte) sont **optionnelles** depuis le 31 décembre 2026 (décision de l'utilisateur, `docs/audits/USAGE_2026-12-31.md`) :
+« Omnia » les montre chaque jour comme avant, « Sine supererogatoriis » les laisse ; tout le reste est ordinaire. L'utilisateur
+change le rang de chaque ligne dans « Régler le programme » (trois boutons, retour au défaut) ; ce choix va dans la surcouche (`ReglageProgramme.rang`), le même champ que « l'essentiel et ce que je choisis » de
 « Vos réponses ». Il peut rétrograder une prière principale : l'écran le lui dit, sans l'empêcher. Les rappels à heure fixe
 suivent le rang.
 

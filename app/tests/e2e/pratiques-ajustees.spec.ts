@@ -20,6 +20,23 @@ test('salut des plaies : cinq récitations, comptées une à une', async ({ page
 	await expect(ligne).toHaveClass(/fini/);
 });
 
+test('Angélus : après une récitation, la page dit qu’elle est notée et l’heure de la suivante', async ({ page }) => {
+	await page.goto('/pratique/' + encodeURIComponent('prog:angelus') + '?date=2027-01-12');
+	const coche = page.getByRole('checkbox', { name: 'Angélus : fait' });
+	await expect(page.getByText('Récitations faites : 0 sur 3')).toBeVisible();
+	await expect(page.getByText('C’est noté.', { exact: false })).toHaveCount(0);
+	await coche.click();
+	await expect(page.getByText('C’est noté. La suivante : 12:00')).toBeVisible();
+	await coche.click();
+	await expect(page.getByText('C’est noté. La suivante : 18:00')).toBeVisible();
+	await coche.click();
+	await expect(page).toHaveURL(/#ligne-prog:angelus$/);
+	// rien n'est encore fait ailleurs : une journée neuve compte « 0 min », non « < 1 min »
+	await page.goto('/?date=2027-01-13');
+	await page.getByText('Bilan du jour').click();
+	await expect(page.locator('.temps .chiffres-alignes')).toHaveText(/^0 min \/ /);
+});
+
 /** Remet l'ancienne règle des samedis de la Merci et de la neuvaine à saint Joseph, comme avant la mise à jour. */
 const remettreAnciennesDates = (page: Page, modifiee: boolean) =>
 	page.evaluate(async (modifiee) => {
