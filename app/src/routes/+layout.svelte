@@ -22,6 +22,7 @@
 	import { initialiserCompte } from '#lib/sync.ts';
 	import AvisRappels from '#lib/AvisRappels.svelte';
 	import { suivreRappels } from '#lib/rappels.ts';
+	import { memoirePleine, surveillerLaPlace } from '#lib/place.ts';
 	import { leverLAttente } from '#lib/attente.ts';
 	import { installerHorsLigne } from '#lib/hors-ligne.ts';
 
@@ -71,6 +72,7 @@
 	});
 	onNavigate(deployer);
 	onMount(() => jourCourant.suivre());
+	onMount(surveillerLaPlace);
 	// habit des grandes fêtes : celui du jour montré, d'après la table livrée ; « ?habit= » en montre un autre (lib/habits.ts)
 	$effect(() => {
 		const demande = apercuDemande(page.url);
@@ -172,6 +174,16 @@
 	<!-- la barre d'état du téléphone est transparente : le texte qui défile ne passe pas sous l'heure -->
 	<div class="barre-etat" aria-hidden="true"></div>
 
+	{#if $memoirePleine}
+		<div class="pleine" role="alert">
+			<p>
+				La mémoire de cet appareil est pleine : ce que vous venez de faire n’est pas gardé. Vos données d’avant sont intactes. Libérez de la
+				place (photos, vidéos), puis recommencez.
+			</p>
+			<button class="brut" onclick={() => memoirePleine.set(false)}>J’ai compris</button>
+		</div>
+	{/if}
+
 	<nav class="onglets" aria-label="Navigation principale">
 		{#each onglets as o (o.href)}
 			<a href={o.href} class:actif={actif(o.href)} aria-current={actif(o.href) ? 'page' : undefined}>
@@ -198,6 +210,28 @@
 	}
 	.nouvelle-version button {
 		text-decoration: underline;
+		color: inherit;
+	}
+	/* au-dessus de la barre d'onglets : une prière ouverte ne se déplace pas */
+	.pleine {
+		position: fixed;
+		inset: auto 0 calc(72px + env(safe-area-inset-bottom));
+		z-index: 20;
+		max-width: 34rem;
+		margin: 0 auto;
+		padding: var(--hs-e3) var(--hs-e4) 0;
+		background: var(--hs-surface);
+		border: var(--hs-cheveu) solid var(--hs-or-trait);
+		font-family: var(--hs-interface);
+		font-size: var(--hs-t0);
+	}
+	.pleine p {
+		margin: 0;
+	}
+	.pleine button {
+		min-height: 44px;
+		text-decoration: underline;
+		text-underline-offset: 3px;
 		color: inherit;
 	}
 	.barre-etat {

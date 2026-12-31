@@ -71,7 +71,7 @@ class Serveur {
 			if (avant && Date.parse(d.modifie_le) < Date.parse(avant.modifie_le)) continue;
 			this.docs.set(k, d);
 		}
-		return { error: null };
+		return { data: lignes.map((l) => structuredClone(this.docs.get(`${uid}/${l.collection}:${l.id}`)!)), error: null };
 	}
 	de(uid: string) {
 		return [...this.docs.values()].filter((d) => d.user_id === uid);
@@ -185,7 +185,7 @@ class Appareil {
 				order: () => q,
 				gte: (_c: string, v: string) => ((depuis = v), q),
 				range: async (a: number, b: number) => serveur.lire(this.uid!, depuis, a, b),
-				upsert: async (l: Doc[]) => serveur.upsert(this.uid!, l),
+				upsert: (l: Doc[]) => ({ select: async () => serveur.upsert(this.uid!, l) }),
 				delete: () => ({
 					eq: async (_c: string, uid: string) => {
 						for (const d of serveur.de(uid)) serveur.docs.delete(`${uid}/${d.collection}:${d.id}`);
@@ -882,5 +882,351 @@ describe('compatibilité', () => {
 		await a.db.meta.delete('sync-locaux');
 		await a.connecter(U);
 		expect(serveur.doc(U, 'reglages:local:hs-da')?.contenu).toEqual({ valeur: 'grecque' });
+	});
+});
+
+/** Rien ne se perd (mission « sécurité des données », 31 déc. 2026) : chaque essai part d'une perte possible. */
+describe('rien ne se perd', () => {
+	const deux = async () => [await (await neuf()).connecter(U), await (await neuf()).connecter(U)] as const;
+	const JOUR = 'note:2027-01-10';
+	const corps = async (x: Appareil, id = JOUR) => (await x.db.notes.get(id))?.corps;
+	const ecrire = async (x: Appareil, c: string, id = JOUR) =>
+		x.poser().base.enregistrer('notes', { ...(await x.db.notes.get(id))!, corps: c });
+
+	it('la même note changée sur deux appareils garde les deux textes, une fois chacun, partout', async () => {
+		const [a, b] = await deux();
+		await a.poser().note('2027-01-10', 'Matin.');
+		await a.fini();
+		await b.fini();
+		await ecrire(b, 'Matin.\nSur l’ordinateur.');
+		await plusTard();
+		await ecrire(a, 'Matin.\nSur le téléphone.');
+		await a.fini();
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b]) {
+			const c = (await corps(x))!;
+			for (const t of ['Matin.', 'Sur l’ordinateur.', 'Sur le téléphone.']) expect(c.split(t)).toHaveLength(2);
+		}
+		expect(await corps(a)).toBe(await corps(b));
+		expect(await a.attente()).toEqual([]);
+	});
+	it('note créée des deux côtés sans réseau : les deux textes, l’un sous l’autre', async () => {
+		const [a, b] = await deux();
+		await a.poser().note('2027-01-10', 'Ici.');
+		await plusTard();
+		await b.poser().note('2027-01-10', 'Là.');
+		await a.fini();
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b]) expect((await corps(x))!.split('\n\n').sort()).toEqual(['Ici.', 'Là.']);
+	});
+	it('un seul appareil qui récrit sa note ne la voit jamais doublée, même si une réponse du serveur s’est perdue', async () => {
+		const [a, b] = await deux();
+		await a.poser().note('2027-01-10', 'Premier jet.');
+		await a.fini();
+		await ecrire(a, 'Récrit.');
+		await a.fini();
+		expect(await corps(a)).toBe('Récrit.');
+		// le serveur a pris l'envoi, la réponse n'est jamais revenue
+		await ecrire(a, 'Troisième jet.');
+		const vrai = serveur.upsert.bind(serveur);
+		serveur.upsert = (uid, l) => (vrai(uid, l), { error: { message: 'réponse perdue' } });
+		await a.fini(1);
+		serveur.upsert = vrai;
+		await ecrire(a, 'Quatrième jet.');
+		await a.fini();
+		await b.fini();
+		for (const x of [a, b]) expect(await corps(x)).toBe('Quatrième jet.');
+	});
+	it('une prière changée des deux côtés : la plus récente s’affiche, l’autre est dans l’historique', async () => {
+		const [a, b] = await deux();
+		await b.poser().base.enregistrer('textes', { ...(await b.texte('a')), corps: 'De B.' });
+		await plusTard();
+		await a.poser().base.enregistrer('textes', { ...(await a.texte('a')), corps: 'De A.' });
+		// l'ancienne arrive en dernier, puis l'inverse
+		for (const x of [a, b, a]) await x.fini();
+		for (const x of [a, b]) {
+			expect((await x.texte('a')).corps).toBe('De A.');
+			expect((await x.base.versions('textes', 'a')).map((v) => JSON.parse(v.contenu).corps)).toContain('De B.');
+		}
+	});
+	it('le carnet d’examen noté sur deux appareils garde les jours de chacun, par le compte et par le fichier', async () => {
+		const [a, b] = await deux();
+		const combat = (comptes: Ligne, creeLe = DEPART) =>
+			({ id: 'x', examenId: 'e', debut: '2027-01-01', comptes, creeLe, modifieLe: new Date().toISOString() }) as never;
+		const lundi = { midi: 1, soir: 2 };
+		await a.poser().db.examens.put(combat({ '2027-01-04': lundi }));
+		await a.fini();
+		await b.fini();
+		await b.db.examens.put(combat({ '2027-01-04': lundi, '2027-01-05': { midi: 3, soir: null } }));
+		await plusTard();
+		await a.poser().db.examens.put(combat({ '2027-01-04': { midi: null, soir: 2 }, '2027-01-06': { midi: 0, soir: null } }));
+		const s = structuredClone(await a.base.exporter());
+		const c = await neuf();
+		await c.db.examens.put(combat({ '2027-01-07': { midi: 5, soir: null } }));
+		await c.base.importer(s, 'fusionner');
+		expect(Object.keys((await c.db.examens.get('x'))!.comptes)).toEqual(['2027-01-04', '2027-01-06', '2027-01-07']);
+		await a.fini();
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b])
+			expect((await x.db.examens.get('x'))!.comptes).toEqual({
+				'2027-01-04': { midi: null, soir: 2 },
+				'2027-01-05': { midi: 3, soir: null },
+				'2027-01-06': { midi: 0, soir: null }
+			});
+	});
+	it('un autre appareil écrit entre la lecture et l’envoi : rien n’est chassé en silence', async () => {
+		for (const dabord of ['ancien', 'recent'] as const) {
+			serveur = new Serveur();
+			const [a, b] = await deux();
+			for (const x of dabord === 'ancien' ? [a, b] : [b, a]) {
+				await x.poser().note('2027-01-10', x === a ? 'De A.' : 'De B.');
+				await x.base.enregistrer('textes', { ...(await x.texte('a')), corps: x === a ? 'De A.' : 'De B.' });
+				await plusTard();
+			}
+			// B envoie juste après que A a lu
+			const lire = serveur.lire.bind(serveur);
+			let fait = false;
+			serveur.lire = (uid, depuis, de, jusque) => {
+				const r = lire(uid, depuis, de, jusque);
+				if (!fait) {
+					fait = true;
+					for (const s of envoisDeB) serveur.docs.set(`${U}/${s.collection}:${s.id}`, { ...s, maj_serveur: serveur.heure() });
+				}
+				return r;
+			};
+			const envoisDeB = (await b.db.sortie.toArray()).map((s) => ({
+				user_id: U,
+				collection: s.collection,
+				id: s.id,
+				contenu: jsonb(s.contenu) as Ligne,
+				modifie_le: enUtc(s.quand!),
+				efface: false
+			}));
+			await a.fini();
+			await b.fini();
+			await a.fini();
+			for (const x of [a, b]) {
+				const vus = async (table: 'notes' | 'textes', id: string) => [
+					((await x.db[table].get(id)) as { corps: string }).corps,
+					...(await x.base.versions(table, id)).map((v) => JSON.parse(v.contenu).corps as string)
+				];
+				for (const t of [await vus('notes', JOUR), await vus('textes', 'a')])
+					for (const c of ['De A.', 'De B.']) expect(t.join('|')).toContain(c);
+			}
+		}
+	});
+	it('deux intentions ajoutées en même temps restent toutes les deux ; une intention ôtée ne revient pas', async () => {
+		const [a, b] = await deux();
+		const cle = 'communion-intentions';
+		await a.poser().db.meta.put({ cle, valeur: ['Commune', 'À ôter'] });
+		await a.fini();
+		await b.fini();
+		await b.db.meta.put({ cle, valeur: ['Commune', 'À ôter', 'De B'] });
+		await plusTard();
+		await a.poser().db.meta.put({ cle, valeur: ['Commune', 'De A'] });
+		await a.fini();
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b]) expect(((await x.db.meta.get(cle))!.valeur as string[]).sort()).toEqual(['Commune', 'De A', 'De B']);
+	});
+	it('app fermée juste après une écriture, avant la file d’envoi : l’écriture part à l’ouverture suivante', async () => {
+		const a = await (await neuf()).connecter(U);
+		await a.note('2027-01-11', 'À ôter.');
+		await a.fini();
+		const plein = vi.spyOn(a.db.sortie, 'bulkPut').mockRejectedValue(new Error('app fermée'));
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		await a.fete('f');
+		await a.db.textes.update('b', { favori: true });
+		await a.base.supprimerDefinitivement('notes', 'note:2027-01-11');
+		await new Promise((ok) => setTimeout(ok, 25));
+		plein.mockRestore();
+		await a.ouvrir();
+		await a.fini();
+		expect(serveur.doc(U, 'fetes:f')).toBeTruthy();
+		expect(serveur.doc(U, 'textes:b')?.contenu.favori).toBe(true);
+		expect(serveur.doc(U, 'notes:note:2027-01-11')?.efface).toBe(true);
+		expect(await a.attente()).toEqual([]);
+	});
+	it('l’horloge de l’autre appareil avance : une écriture refusée est accordée et renvoyée, jamais oubliée', async () => {
+		const [a, b] = await deux();
+		const cle = 'communion-intentions';
+		await b.poser().db.meta.put({ cle, valeur: ['De B'] });
+		await b.fini();
+		await a.fini();
+		// B datait de dix minutes trop tard, et A a lu bien plus loin depuis
+		const d = serveur.doc(U, `reglages:meta:${cle}`)!;
+		d.modifie_le = enUtc(new Date(Date.now() + 600_000).toISOString());
+		await a.db.meta.put({ cle: `sync-curseur:${U}`, valeur: new Date(Date.now() + 300_000).toISOString() });
+		await a.poser().db.meta.put({ cle, valeur: ['De B', 'De A'] });
+		await a.fini();
+		expect(serveur.doc(U, `reglages:meta:${cle}`)!.contenu.valeur).toEqual(['De B', 'De A']);
+		expect(await a.attente()).toEqual([]);
+		expect(a.etat().genre).toBe('a_jour');
+	});
+	it('app fermée avant la file, puis un autre appareil écrit : sa version, plus récente, n’est pas chassée', async () => {
+		const [a, b] = await deux();
+		await a.poser().note('2027-01-10', 'Matin.');
+		await a.db.meta.put({ cle: 'marque-somme', valeur: 'commune' });
+		await a.fini();
+		await b.fini();
+		const plein = vi.spyOn(a.poser().db.sortie, 'bulkPut').mockRejectedValue(new Error('app fermée'));
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		await ecrire(a, 'Matin.\nDe A.');
+		await a.db.meta.put({ cle: 'marque-somme', valeur: 'de A' });
+		await new Promise((ok) => setTimeout(ok, 25));
+		plein.mockRestore();
+		await ecrire(b, 'Matin.\nDe B.');
+		await b.db.meta.put({ cle: 'marque-somme', valeur: 'de B' });
+		await b.fini();
+		await a.ouvrir();
+		await a.fini();
+		await b.fini();
+		for (const x of [a, b]) {
+			expect((await corps(x))!.split('\n').sort()).toEqual(['De A.', 'De B.', 'Matin.']);
+			expect((await x.db.meta.get('marque-somme'))!.valeur).toBe('de B');
+		}
+	});
+	it('app fermée avant la file : la note récrite ne se double pas avec sa version d’avant', async () => {
+		const a = await (await neuf()).connecter(U);
+		await a.note('2027-01-10', 'Premier jet.');
+		await a.fini();
+		const plein = vi.spyOn(a.db.sortie, 'bulkPut').mockRejectedValue(new Error('app fermée'));
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		await ecrire(a, 'Récrit.');
+		await new Promise((ok) => setTimeout(ok, 25));
+		plein.mockRestore();
+		await a.ouvrir();
+		await a.fini();
+		expect(await corps(a)).toBe('Récrit.');
+		expect(serveur.doc(U, `notes:${JOUR}`)!.contenu.corps).toBe('Récrit.');
+	});
+	it('un combat terminé reste terminé quand l’autre appareil y note encore un compte', async () => {
+		const [a, b] = await deux();
+		const combat = { id: 'x', examenId: 'e', debut: '2027-01-01', comptes: {}, creeLe: DEPART };
+		await a.poser().db.examens.put({ ...combat, modifieLe: new Date().toISOString() } as never);
+		await a.fini();
+		await b.fini();
+		await a.db.examens.put({ ...combat, fin: '2027-01-08', modifieLe: new Date().toISOString() } as never);
+		await plusTard();
+		await b.db.examens.put({ ...combat, comptes: { '2027-01-07': { midi: 1, soir: null } }, modifieLe: new Date().toISOString() } as never);
+		for (const x of [a, b, a]) await x.fini();
+		for (const x of [a, b])
+			expect(await x.db.examens.get('x')).toMatchObject({ fin: '2027-01-08', comptes: { '2027-01-07': { midi: 1 } } });
+	});
+	it('« Tout remplacer » par un vieux fichier n’ôte à personne un texte livré depuis', async () => {
+		const [a, b] = await deux();
+		const s = structuredClone(await a.base.exporter());
+		s.tables.textes = (s.tables.textes as Ligne[]).filter((t) => t.id !== 'd');
+		await a.poser().fete('f');
+		await a.base.importer(s, 'remplacer');
+		for (const x of [a, b, a]) await x.fini();
+		for (const x of [a, b]) expect(await x.texte('d')).toBeTruthy();
+		expect(serveur.doc(U, 'textes:d')).toBeUndefined();
+		// ce qui était à l'utilisateur et que le fichier n'a pas s'en va, comme demandé
+		expect(await a.db.fetes.get('f')).toBeUndefined();
+	});
+});
+
+describe('sauvegarde', () => {
+	const pleine = async () => {
+		const a = await neuf();
+		await a.note('2027-01-10', 'Une note.');
+		await a.cocher('prog:angelus');
+		await a.db.faits.add({ pratiqueId: 'p', date: '2027-01-10', horodatage: new Date().toISOString() });
+		await a.base.enregistrer('textes', { ...(await a.texte('a')), corps: 'Ma version.' });
+		await a.db.examens.put({ id: 'x', modifieLe: new Date().toISOString() } as never);
+		await a.db.meta.put({ cle: 'communion-intentions', valeur: ['Du fichier'] });
+		a.stockage.setItem('hs-da', 'grecque');
+		a.stockage.setItem('reprise-lecture', '{"x":1}');
+		return { a, s: JSON.parse(JSON.stringify(await a.base.exporter())) as Awaited<ReturnType<typeof a.base.exporter>> };
+	};
+	it.each(['fusionner', 'remplacer'] as const)('« %s » dans une app neuve rend tout : coches, historique, réglages', async (mode) => {
+		const { a, s } = await pleine();
+		const b = await neuf();
+		await b.base.importer(s, mode);
+		expect(await b.db.coches.count()).toBe(1);
+		expect(await b.db.faits.count()).toBe(1);
+		expect(await b.db.versions.count()).toBe(await a.db.versions.count());
+		expect((await b.texte('a')).corps).toBe('Ma version.');
+		expect(await b.db.examens.count()).toBe(1);
+		expect(b.stockage.getItem('hs-da')).toBe('grecque');
+		expect(b.stockage.getItem('reprise-lecture')).toBe('{"x":1}');
+	});
+	it('fusionner deux fois ne double rien, et réunit les listes sans toucher aux réglages d’ici', async () => {
+		const { s } = await pleine();
+		const b = await neuf();
+		await b.cocher('ici');
+		b.stockage.setItem('hs-da', 'francaise');
+		await b.db.meta.put({ cle: 'communion-intentions', valeur: ['D’ici'] });
+		await b.base.importer(s, 'fusionner');
+		await b.base.importer(s, 'fusionner');
+		expect(await b.db.coches.count()).toBe(2);
+		expect(await b.db.faits.count()).toBe(1);
+		expect(((await b.db.meta.get('communion-intentions'))!.valeur as string[]).sort()).toEqual(['Du fichier', 'D’ici']);
+		expect(b.stockage.getItem('hs-da')).toBe('francaise');
+	});
+	it('fusionner une note qui diffère garde les deux textes', async () => {
+		const { s } = await pleine();
+		const b = await neuf();
+		await b.note('2027-01-10', 'Autre texte.');
+		await b.base.importer(s, 'fusionner');
+		const c = (await b.db.notes.get('note:2027-01-10'))!.corps;
+		expect(c.split('\n\n').sort()).toEqual(['Autre texte.', 'Une note.']);
+	});
+	it('fusionner la copie d’une note corrigée depuis ne la double pas, dans les deux sens', async () => {
+		const { a, s } = await pleine();
+		const note = (await a.db.notes.get('note:2027-01-10'))!;
+		await plusTard();
+		await a.base.enregistrer('notes', { ...note, corps: 'Une note, corrigée.' });
+		const apres = structuredClone(await a.base.exporter());
+		await a.base.importer(s, 'fusionner');
+		expect((await a.db.notes.get(note.id))!.corps).toBe('Une note, corrigée.');
+		const b = await neuf();
+		await b.base.importer(s, 'fusionner');
+		await b.base.importer(apres, 'fusionner');
+		expect((await b.db.notes.get(note.id))!.corps).toBe('Une note, corrigée.');
+	});
+	it('fusionner un fichier plus récent n’ôte ni réglage du programme, ni favori', async () => {
+		const { a, s } = await pleine();
+		await a.db.programme.put({ id: 'angelus', duree: 5, actif: false, modifieLe: DEPART } as never);
+		await a.db.textes.update('b', { favori: true });
+		s.tables.programme = [{ id: 'angelus', heures: ['06:30'], modifieLe: new Date().toISOString() }];
+		s.tables.textes = (s.tables.textes as Ligne[]).map((t) =>
+			t.id === 'b' ? { ...t, corps: 'Autre.', modifieLe: '2100-01-01T00:00:00.000Z' } : t
+		);
+		await a.base.importer(s, 'fusionner');
+		expect(await a.db.programme.get('angelus')).toMatchObject({ duree: 5, actif: false, heures: ['06:30'] });
+		expect(await a.texte('b')).toMatchObject({ corps: 'Autre.', favori: true });
+	});
+	it('revenir à l’état d’avant rend aussi le temps de chaque jour', async () => {
+		const { a, s } = await pleine();
+		seuil.poserSeuilHabituel(null);
+		seuil.poserDepart(true);
+		const avant = structuredClone(await a.base.exporter());
+		await a.base.importer({ ...s, temps: { habituel: 'praecipua', depart: false } }, 'remplacer');
+		await a.base.importer(avant, 'remplacer', true);
+		expect((await a.base.exporter()).temps).toEqual({ habituel: null, depart: true });
+	});
+	it('un vieux fichier, d’avant l’examen et le programme, ne vide pas ce qu’il ne connaît pas', async () => {
+		const { a, s } = await pleine();
+		await a.db.programme.put({ id: 'angelus', heures: ['06:30'], modifieLe: new Date().toISOString() });
+		delete s.tables.examens;
+		delete s.tables.programme;
+		await a.base.importer(s, 'remplacer');
+		expect(await a.db.examens.count()).toBe(1);
+		expect(await a.db.programme.count()).toBe(1);
+	});
+	it('un fichier abîmé ne change rien', async () => {
+		const { a, s } = await pleine();
+		for (const mode of ['fusionner', 'remplacer'] as const) {
+			await expect(a.base.importer({ ...s, tables: { ...s.tables, notes: [{ corps: 'sans clé' }] } }, mode)).rejects.toThrow();
+			await expect(a.base.importer({ ...s, tables: { ...s.tables, notes: 'x' as never } }, mode)).rejects.toThrow();
+			await expect(a.base.importer({ ...s, tables: {} }, mode)).rejects.toThrow();
+		}
+		expect(await a.db.notes.count()).toBe(1);
+		expect((await a.texte('a')).corps).toBe('Ma version.');
 	});
 });

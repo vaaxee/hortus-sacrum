@@ -285,6 +285,17 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
   compte ne fait pas reculer une révision livrée ; ce qui a été saisi avant la connexion est ajouté au compte, et la version perdante va
   dans l'historique. Autre compte sur le même appareil : rien n'est mêlé sans un choix.
 - Tests : `sync.test.ts` (faux serveur), `sync-reglages.test.ts`, `compte.test.ts`, `e2e/compte.spec.ts` (Supabase intercepté).
+- **Rien ne se perd (31 déc., branche `claude/securite-donnees`)**, sans changement de base ni de serveur. Audit :
+  `docs/audits/SECURITE_DONNEES_2026-12-31.md`.
+  - *Deux appareils* (choix 1A de l'utilisateur) : deux versions d'une note libre (jour, intentions) se gardent l'une sous l'autre
+    (`notes-libres.ts`) ; pour une prière, la plus récente s'affiche et l'autre va dans l'historique ; examens et listes se réunissent.
+    Chaque attente de `sortie` retient dans `connues` les versions dont elle descend : c'est ce qui distingue un conflit d'une suite.
+  - *App fermée trop tôt, mémoire pleine* : les clés pas encore en file attendent dans `sync-a-noter` ; l'app dit que la mémoire est
+    pleine (`place.ts`) ; la note tapée reste à l'écran (`NoteLibre.svelte`).
+  - *Sauvegarde* : le fichier porte aussi les réglages locaux ; il est vérifié avant tout changement ; une table absente du fichier
+    n'est plus vidée ; « Fusionner » garde tout ; « Revenir à l'état d'avant ».
+  - *Sans compte* (choix 2A) : un seul avis dans Aujourd'hui après une semaine, fermé une fois pour toutes (`sans-compte.ts`).
+  - *Mot de passe oublié* (choix 3A) : dit « pas encore disponible » tant que `static/secours.json` porte `courriel: false`.
 
 ## Clair ou sombre selon l'heure (28 déc., branche `claude/theme-selon-heure`)
 
