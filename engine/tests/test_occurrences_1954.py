@@ -169,7 +169,7 @@ class Occurrences(unittest.TestCase):
 
     def test_introit_du_samedi_selon_le_temps(self):
         """Missale Romanum, Ratisbonne, Pustet, 1939, p. [49]-[54] : « Vultum tuum » de Noël à la Purification,
-        « Salve, sancta Parens » ensuite, avec deux alléluias au temps pascal."""
+        « Salve, sancta Parens » ensuite, avec deux alléluias au temps pascal (latin seul)."""
         vus = {"noel": 0, "pascal": 0, "autre": 0}
         for d, j in self.jours.items():
             if j["office"] != liturgy.SATBVM:
@@ -183,7 +183,7 @@ class Occurrences(unittest.TestCase):
             self.assertTrue(j["introit_incipit"].startswith("Vultum tuum" if temps == "noel" else "Salve, sancta Parens"), d)
             self.assertEqual(la[1].endswith("sæculórum, allelúja, allelúja."), temps == "pascal", d)
             self.assertEqual("allel" in la[1].lower(), temps == "pascal", d)
-            self.assertEqual("allél" in fr[1].lower(), temps == "pascal", d)
+            self.assertNotIn("allél", fr[1].lower(), d)      # Guéranger ne les imprime pas : rien n'est ajouté
         self.assertEqual(vus, {"noel": 1, "pascal": 2, "autre": 26})
 
     def test_introit_du_8_mai(self):

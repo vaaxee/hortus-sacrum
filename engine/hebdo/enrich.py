@@ -99,9 +99,9 @@ def introit_du_samedi(d: dt.date, tempora: str | None) -> dict:
     la = [l.replace(" (Allelúja, allelúja.)", "") for l in introit_lines(path)]
     ref, antienne, ref_ps, psaume = INTROITS_SAMEDI_FR[path]
     fr = [ref, antienne, ref_ps, psaume, "&Gloria", antienne]
-    if tempora and tempora.startswith("Pasc"):          # Missel de 1939, p. [52] : « sæculórum, allelúja, allelúja »
+    if tempora and tempora.startswith("Pasc"):          # Missel de 1939, p. [52] : « sæculórum, allelúja, allelúja » ;
+        # Guéranger ne les imprime pas : le français reste tel quel
         la = [re.sub(r"\.$", ", allelúja, allelúja.", l) if l.startswith("v. ") else l for l in la]
-        fr = [re.sub(r"\.$", ", alléluia, alléluia.", l) if l.startswith("v. ") else l for l in fr]
     return {"la": la, "fr": fr}
 
 
