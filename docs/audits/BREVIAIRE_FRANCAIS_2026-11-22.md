@@ -277,3 +277,8 @@ virgule après « m'insultent » (p. LX) ; « Sauve-moi » p. 95 mais « Sauvez-
 (`lecture`) : « Seigneur.. à quand donc » (p. XL), « qui régles » (p. LXIX), « prémisse de ceux qui dorment » pour « prémices »
 (p. LXXIV), « Puissance. honneur » (p. LXXXV), « o très simple Unité » (p. LXXXVI), « gardez sauf, le roi » (p. XCIV). Manquent, faute
 d'être imprimées en entier : les conclusions « Per eúmdem », « Qui vivis » et « Qui tecum vivit ».
+
+**Psautier des heures du jour** (31 décembre 2026), `hugueny/psautier-jour.json`. Points douteux, gardés dans la donnée (`lecture`) :
+« Réveillez, Seigneur, notre puissance » pour « votre » (p. 245), « Régnant de tous les siècles » (p. 94). Sans français : les premiers
+mots « Illúmina, Dómine », communs à deux antiennes traduites autrement.
+Contre-lecture à part de quinze pages sur l'image (78 morceaux) : aucun mot faux, une virgule finale (p. 279, notée).
