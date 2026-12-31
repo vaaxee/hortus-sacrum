@@ -279,7 +279,7 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	await expect(ligne('prog:petite-couronne')).toBeVisible();
 	await expect(ligne('prog:purete-saint-joseph')).toHaveCount(0);
 	await expect(ligne('prog:cordon-gloria')).toHaveCount(0);
-	await expect(ligne('prog:triple-couronne')).toHaveCount(0);
+	await expect(ligne('prog:brigitte')).toHaveCount(0);
 	// et les prières ajoutées sont dans leurs pages
 	await page.goto('/pratique/prog%3Achapelet');
 	await expect(page.getByText('Regina decor Carmeli, ora pro nobis.')).toBeVisible({ timeout: 60_000 });

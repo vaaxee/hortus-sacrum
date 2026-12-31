@@ -2,6 +2,8 @@ import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import {
 	ANGELIQUE,
+	couronneDe,
+	PETITE_COURONNE,
 	CADRE,
 	dessinDe,
 	garderGrain,
@@ -41,6 +43,48 @@ describe('les pas du chapelet', () => {
 		expect(PARTS).toHaveLength(PAS + 1);
 		for (let n = 1; n <= PAS; n++) expect(PARTS[n]).toBeGreaterThan(PARTS[n - 1]);
 		expect(PARTS[PAS]).toBe(1);
+	});
+});
+
+describe('la petite couronne (Montfort, Traité, Gaume, 1843, p. 204)', () => {
+	const N = pasDeLaForme(PETITE_COURONNE);
+	it('trois fois un Notre Père, quatre Je vous salue et un Gloire au Père', () => {
+		const tous = Array.from({ length: N }, (_, n) => pasDe(n, PETITE_COURONNE)!);
+		for (let g = 0; g < 3; g++)
+			expect(tous.filter((x) => x.dizaine === g).map((x) => x.genre)).toEqual(['pater', 'ave', 'ave', 'ave', 'ave', 'gloria']);
+		expect(tous).toHaveLength(18);
+		expect(pasDe(N, PETITE_COURONNE)).toBeNull();
+	});
+	it('trois gros grains et douze étoiles, dans le cadre, et un fil qui avance toujours', () => {
+		const { grains, part } = dessinDe(PETITE_COURONNE);
+		expect(grains.filter((g) => g.gros)).toHaveLength(3);
+		expect(grains.filter((g) => !g.gros)).toHaveLength(12);
+		for (const g of grains) {
+			expect(g.x > 10 && g.x < CADRE.l - 10 && g.y > 10 && g.y < CADRE.h - 10).toBe(true);
+			expect(pasDe(g.pas, PETITE_COURONNE)!.genre).toBe(g.gros ? 'pater' : 'ave');
+		}
+		for (let n = 1; n <= N; n++) expect(part[n]).toBeGreaterThan(part[n - 1]);
+	});
+	it('les douze louanges se lisent dans le texte de Quérard, mot pour mot', () => {
+		const pieces = JSON.parse(readFileSync(new URL('../../../data/prieres/sources.json', import.meta.url), 'utf8')).pieces as {
+			id: string;
+			corps: string;
+		}[];
+		const { corps } = pieces.find((p) => p.id === 'querard1898:petite-couronne')!;
+		const trois = corps
+			.split(/^(?=## )/m)
+			.filter((x) => /^## I/.test(x))
+			.map((x) => couronneDe(x)!);
+		expect(trois).toHaveLength(3);
+		let n = 0;
+		const refait = trois.map(
+			(c, i) =>
+				`## ${'I'.repeat(i + 1)} — Notre Père\n\n${c.louanges.map((x) => `### ${++n}. Je vous salue, Marie\n\n${x}`).join('\n\n')}\n\n${c.fin}`
+		);
+		expect(corps).toContain(refait.join('\n\n'));
+		for (const c of trois) expect(c.fin).toBe('*Gloire au Père…*');
+		expect(n).toBe(12);
+		expect(couronneDe('## Oraison\n\nJe vous salue')).toBeNull();
 	});
 });
 

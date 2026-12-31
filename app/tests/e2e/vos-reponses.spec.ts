@@ -11,7 +11,7 @@ const CORDON = 'prog:cordon-gloria';
 const PURETE = 'prog:purete-saint-joseph';
 const SUPPLIQUE = 'prog:supplique-medaille-miraculeuse';
 const COURONNE = 'prog:petite-couronne';
-const TRIPLE = 'prog:triple-couronne';
+const BRIGITTE = 'prog:brigitte';
 // un samedi 27 : le cordon (pas un mercredi) et la supplique sont là pour tous
 const LE_27 = '/?date=2027-02-27';
 // l'horloge est arrêtée avant ce 27 : une réponse vaut à partir de son jour, et l'essai donne le même résultat chaque jour
@@ -120,8 +120,11 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	// le Flos Carmeli, le 16 juillet seulement, à la fin de la prière du matin : latin du missel des Carmes, puis le français
 	await page.goto(`/pratique/${encodeURIComponent('prog:priere-du-matin')}?date=2027-07-16`);
 	const flos = page.getByText('Fleur du Carmel, Vigne fleurie, Splendeur du Ciel', { exact: false });
-	await expect(flos).toBeVisible({ timeout: 60_000 });
-	await expect(page.getByText('Da privilégia', { exact: false })).toBeVisible();
+	// le latin d'abord ; le français se déplie sous le bouton de cette prière
+	await expect(page.getByText('Da privilégia', { exact: false })).toBeVisible({ timeout: 60_000 });
+	await expect(flos).toBeHidden();
+	await page.locator('button.langue[data-langue="carmes1953:flos-carmeli"]').click();
+	await expect(flos).toBeVisible();
 	await expect(page.getByRole('heading', { name: 'À Notre-Dame du Mont-Carmel' })).toBeVisible();
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	if (process.env.CAPTURES) {
@@ -170,7 +173,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await page.goto(LE_27);
 	await attendre();
 	await expect(ligne(page, COURONNE)).toBeVisible();
-	await expect(ligne(page, TRIPLE)).toHaveCount(0);
+	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
 
 	// tout effacer : la journée de tous revient
 	await page.goto('/profil');
@@ -185,7 +188,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await attendre();
 	await expect(ligne(page, CORDON)).toBeVisible();
 	await expect(ligne(page, SUPPLIQUE)).toBeVisible();
-	await expect(ligne(page, TRIPLE)).toBeVisible();
+	await expect(ligne(page, BRIGITTE)).toBeVisible();
 	await expect(ligne(page, PURETE)).toHaveCount(0);
 	await page.goto(`/pratique/${encodeURIComponent('prog:chapelet')}?date=2027-02-27`);
 	await expect(page.getByText('Litanies du jour').locator('visible=true').first()).toBeVisible({ timeout: 60_000 });

@@ -88,7 +88,12 @@ test('prière du soir : le renvoi au De profundis ouvre la prière', async ({ pa
 	await page.screenshot({ path: info.outputPath('renvoi-de-profundis.png') });
 	await lien.click();
 	await expect(page).toHaveURL(/\/prieres\/paroissien%3Ade-profundis$/);
-	await expect(page.getByText('Des profondeurs de l’abîme j’ai crié vers vous').first()).toBeVisible();
+	// un psaume : le latin d'abord, le français sous le bouton
+	await expect(page.getByText('De profundis clamavi').first()).toBeVisible();
+	const francais = page.getByText('Des profondeurs de l’abîme j’ai crié vers vous').first();
+	await expect(francais).toHaveCount(0);
+	await page.getByRole('button', { name: 'Français', exact: true }).click();
+	await expect(francais).toBeVisible();
 	// la page du De profundis ne renvoie pas à elle-même
 	await expect(page.locator('a.renvoi')).toHaveCount(0);
 	const largeur = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
