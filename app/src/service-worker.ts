@@ -51,6 +51,19 @@ function reseau(req: Request, ms: number): Promise<Response> {
 	});
 }
 
+/** Un seul téléchargement à la fois : l'ouverture de l'app et le retour du réseau peuvent le demander ensemble. */
+let enCours: Promise<void> | undefined;
+const garderTout = () => (enCours ??= toutGarder().finally(() => (enCours = undefined)));
+
+/** Combien de ces fichiers sont déjà sur l'appareil (lib/hors-ligne.ts). */
+async function etatHorsLigne() {
+	const dans = async (nom: string, voulus: string[]) => {
+		const la = new Set((await (await caches.open(nom)).keys()).map((r) => decodeURI(new URL(r.url).pathname)));
+		return voulus.filter((f) => la.has(decodeURI(f))).length;
+	};
+	return { gardes: (await dans(CACHE, A_GARDER)) + (await dans(DONNEES, D_AVANCE)), total: A_GARDER.length + D_AVANCE.length };
+}
+
 async function toutGarder() {
 	const donnees = await caches.open(DONNEES);
 	// les illustrations qui ne sont plus livrées, et les polices prises autrefois chez Google, sont effacées de l'appareil
@@ -71,7 +84,9 @@ async function toutGarder() {
 }
 
 sw.addEventListener('message', (e) => {
-	if (e.data === 'tout-garder') e.waitUntil(toutGarder());
+	if (e.data === 'tout-garder') e.waitUntil(garderTout());
+	const port = e.ports[0];
+	if (e.data === 'etat-hors-ligne' && port) e.waitUntil(etatHorsLigne().then((x) => port.postMessage(x)));
 });
 
 /**

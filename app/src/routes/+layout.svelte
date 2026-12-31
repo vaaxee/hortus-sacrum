@@ -22,6 +22,8 @@
 	import { initialiserCompte } from '#lib/sync.ts';
 	import AvisRappels from '#lib/AvisRappels.svelte';
 	import { suivreRappels } from '#lib/rappels.ts';
+	import { leverLAttente } from '#lib/attente.ts';
+	import { installerHorsLigne } from '#lib/hors-ligne.ts';
 
 	let { children } = $props();
 	let pret = $state(false);
@@ -99,9 +101,9 @@
 		// demander au navigateur de ne pas effacer l'app et ses données quand la place manque : sur un téléphone sans
 		// réseau, le cache est la seule copie des prières
 		navigator.storage?.persist?.().catch(() => false);
-		// tant qu'il y a du réseau, le service worker télécharge d'avance les recueils et les jours du Bréviaire
-		if ('serviceWorker' in navigator && navigator.onLine)
-			navigator.serviceWorker.ready.then((r) => r.active?.postMessage('tout-garder')).catch(() => undefined);
+		// le service worker garde l'app, puis télécharge d'avance les recueils et les jours du Bréviaire
+		let ouvrir = () => {};
+		installerHorsLigne(new Promise<void>((r) => (ouvrir = r))).catch((e) => console.error('hors ligne', e));
 		try {
 			await amorcer();
 			// le compte et la synchronisation ne retiennent jamais l'ouverture : sans réseau, la session Supabase peut
@@ -113,6 +115,10 @@
 		}
 		pret = true;
 		rendreLaPlace();
+		// « / » lève l'attente elle-même, son premier écran prêt ; ici, au plus tard cinq secondes après
+		if (page.url.pathname !== '/' || erreur) leverLAttente();
+		else setTimeout(leverLAttente, 5000);
+		ouvrir();
 	});
 
 	const onglets = [

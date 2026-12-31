@@ -81,7 +81,7 @@ function charger<T>(chemin: string, fetchFn: typeof fetch): Promise<T | null> {
 			chemin,
 			fetchFn(`/data/ecriture/${chemin}`)
 				.then((r) => (r.ok ? r.json() : null))
-				.catch(() => null)
+				.catch(() => (cache.delete(chemin), null))
 		);
 	return cache.get(chemin) as Promise<T | null>;
 }

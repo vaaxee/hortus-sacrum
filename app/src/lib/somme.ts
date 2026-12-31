@@ -83,7 +83,7 @@ function charger<T>(chemin: string, fetchFn: typeof fetch): Promise<T | null> {
 	if (!p) {
 		p = fetchFn(`/data/somme/${chemin}`)
 			.then((r) => (r.ok ? r.json() : null))
-			.catch(() => null);
+			.catch(() => (caches.delete(chemin), null));
 		caches.set(chemin, p);
 	}
 	return p as Promise<T | null>;

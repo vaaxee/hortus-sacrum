@@ -1,4 +1,6 @@
 <script lang="ts">
+	import ConsigneIphone from './ConsigneIphone.svelte';
+	import EtatHorsLigne from './EtatHorsLigne.svelte';
 	import { iphoneSansInstall as sansInstall } from './iphone.ts';
 	/**
 	 * Réglages techniques (rappels, apparence, sauvegarde, corbeille), affichés en bas du Profil
@@ -143,8 +145,8 @@
 			</p>
 			{#if iphoneSansInstall}
 				<p class="epreuve">
-					Sur iPhone, les notifications ne marchent que depuis l’app installée : dans Safari, touchez le bouton Partager, puis «&nbsp;Sur
-					l’écran d’accueil&nbsp;». Ouvrez ensuite Hortus Sacrum depuis l’écran d’accueil et revenez ici.
+					Sur iPhone, les notifications ne marchent que depuis l’app installée. <ConsigneIphone /> Ouvrez ensuite Hortus Sacrum depuis l’écran
+					d’accueil et revenez ici.
 				</p>
 			{/if}
 			<label class="case"
@@ -284,6 +286,13 @@
 			Dix-huit fêtes de l’année, et leur octave, changent les couleurs et les ornements de l’app. Les prières et votre liste restent les
 			mêmes.
 		</p>
+	</section>
+
+	<hr class="filet" />
+
+	<section>
+		<h3>Sans réseau</h3>
+		<EtatHorsLigne />
 	</section>
 
 	<hr class="filet" />

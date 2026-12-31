@@ -15,6 +15,7 @@
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import {
 		chargerRecueil,
 		choisirAvecMois,
@@ -58,9 +59,13 @@
 	 */
 	let autres = $state<Recueil[]>([]);
 	// éditeur de recueils (lot 11) : corrections de l'utilisateur, recueils masqués, recueils ajoutés
+	let manque = $state(false);
+	let essai = $state(0);
 	const livre = async (id: string, meds: Meditation[], masques: string[]) => {
 		if (masques.includes(id)) return null;
 		const r = await chargerRecueil(id);
+		// un livre que l'on n'a pas pu lire (ni sur l'appareil, ni par le réseau) n'est pas un jour sans méditation
+		if (!r) manque = true;
 		return r && avecSurcharges(r, meds);
 	};
 	const recueilDuMois = (d: string, perso: RecueilPerso[], meds: Meditation[], masques: string[]) => {
@@ -76,7 +81,9 @@
 		const d = date,
 			l = lendemain,
 			y = Number(d.slice(0, 4));
+		void essai;
 		charge = false;
+		manque = false;
 		Promise.all([recueilsPerso(), toutesLesMeditations(), recueilsMasques()])
 			.then(([perso, meds, masques]) => {
 				autres = perso.map((r) => versRecueil(r, meds));
@@ -139,7 +146,8 @@
 				<h1>{m.titre}</h1>
 				{#if jour}<p class="usage"><em>{jour.office}</em></p>{/if}
 			{:else if charge}
-				<h1>Pas de méditation pour ce jour</h1>
+				<h1>{manque ? 'Méditation du jour' : 'Pas de méditation pour ce jour'}</h1>
+				{#if manque}<PasEncoreLa quoi="Le livre de la méditation" reessayer={() => essai++} />{/if}
 			{/if}
 			<nav class="jours interface" aria-label="Autres jours">
 				<a href="/meditation?date={veille}">‹ veille</a>

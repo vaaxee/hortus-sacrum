@@ -11,7 +11,7 @@
 	import { chargerProgramme } from './programme/charger.ts';
 	import type { Programme, ReglageProgramme } from './programme/types.ts';
 	import { lireReponses, repondre, type ProfilReponses } from './reponses.ts';
-	import { seuilHabituel } from './seuil.ts';
+	import { commenceParLEssentiel, seuilHabituel } from './seuil.ts';
 	import {
 		CHOISIES,
 		choisirReponse as choisir,
@@ -60,7 +60,8 @@
 	<h2>Vos réponses</h2>
 	<p class="aide">
 		Ce que vous portez, et le temps que vous voulez donner chaque jour. Rien n’est renseigné d’avance : sans réponse, votre journée reste
-		celle de tous. Seul un «&nbsp;non&nbsp;» retire une ligne ; tout se rallume ici.
+		celle de tous{#if commenceParLEssentiel()}, et Aujourd’hui en montre d’abord l’essentiel{/if}. Seul un «&nbsp;non&nbsp;» retire une
+		ligne ; tout se rallume ici.
 	</p>
 
 	<div class="question">
@@ -228,7 +229,8 @@
 		>
 		<p class="aide">
 			L’essentiel : la prière du matin, l’Angélus, le chapelet, la prière du soir et les dévotions du plan de l’année. C’est un choix de
-			l’application, non une règle : le reste n’est pas supprimé, et se retrouve pour un jour sur Aujourd’hui (bouton «&nbsp;Omnia&nbsp;»).
+			l’application, non une règle : le reste n’est pas supprimé, et se retrouve pour un jour sur Aujourd’hui (sous la liste, «&nbsp;Tout
+			afficher&nbsp;»).
 		</p>
 		{#if temps === 'choisi'}
 			<div class="gardees" role="group" aria-label="Gardées avec l’essentiel">
@@ -244,6 +246,11 @@
 					{/if}
 				{/each}
 			</div>
+		{/if}
+		{#if temps === '' && commenceParLEssentiel()}
+			<p class="effet" role="status">
+				Sans réponse, Aujourd’hui ne montre d’abord que l’essentiel. Pour voir toute la journée chaque jour, choisissez «&nbsp;Tout&nbsp;».
+			</p>
 		{/if}
 		{#if temps === 'essentiel' || temps === 'choisi'}
 			<p class="effet" role="status">

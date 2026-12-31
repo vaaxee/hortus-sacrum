@@ -718,6 +718,7 @@ body {
 	}
 	.hs .onglets,
 	.hs .sommaire,
+	.hs .profil-haut,
 	.hs .ecran-seul {
 		display: none !important;
 	}

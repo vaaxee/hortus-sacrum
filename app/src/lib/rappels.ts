@@ -478,8 +478,9 @@ async function verifier(): Promise<void> {
 		const e = await lireEtat();
 		if (abo.endpoint !== e.endpoint || Date.now() - Date.parse(e.enregistreLe ?? '1970-01-01') > 24 * HEURE) await enregistrer(abo);
 		if (aReplanifier(e)) {
-			const rep = await aLaSuite(confier);
-			if (rep.abonne === false) {
+			// « Activer », touché au même moment, les prépare peut-être déjà : l'état se relit quand vient notre tour
+			const rep = await aLaSuite(async () => (aReplanifier(await lireEtat()) ? confier() : null));
+			if (rep?.abonne === false) {
 				// le service d'envoi a déclaré l'abonnement mort et le serveur l'a effacé : en prendre un neuf
 				await abo.unsubscribe();
 				try {

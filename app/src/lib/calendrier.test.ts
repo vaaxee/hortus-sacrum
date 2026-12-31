@@ -3,7 +3,9 @@ import { describe, expect, it } from 'vitest';
 import {
 	anneesPossibles,
 	avecReports,
+	CALENDRIER_LIVRE,
 	fetesDes,
+	horsDuCalendrier,
 	jourDu,
 	moisDu,
 	noteDuReport,
@@ -24,6 +26,25 @@ function serveur(annees: Record<string, string[]>) {
 	}) as unknown as typeof fetch;
 	return { f, lus };
 }
+
+describe('années livrées', () => {
+	it('les bornes annoncées sont celles des fichiers', () => {
+		const dossier = new URL('../../../data/calendar/', import.meta.url);
+		const fichiers = readdirSync(dossier)
+			.filter((f) => /^\d{4}-\d{4}\.json$/.test(f))
+			.sort();
+		const jours = (f: string) => JSON.parse(readFileSync(new URL(f, dossier), 'utf-8')) as Jour[];
+		expect(CALENDRIER_LIVRE).toEqual({ debut: jours(fichiers[0])[0].date, fin: jours(fichiers.at(-1)!).at(-1)!.date });
+		expect(['2025-11-29', '2025-11-30', '2031-11-29', '2031-11-30'].map(horsDuCalendrier)).toEqual([true, false, false, true]);
+	});
+	it('un réseau coupé n’est pas gardé pour une absence : la demande suivante réessaie', async () => {
+		const coupe = (async () => {
+			throw new TypeError('Failed to fetch');
+		}) as unknown as typeof fetch;
+		expect(await jourDu('2030-06-01', coupe)).toBeUndefined();
+		expect((await jourDu('2030-06-01', serveur({ '2029-2030': ['2030-06-01'] }).f))?.date).toBe('2030-06-01');
+	});
+});
 
 describe('jourDu : une seule année lue quand une suffit', () => {
 	it('commence par l’année liturgique probable', () => {

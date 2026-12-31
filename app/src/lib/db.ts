@@ -9,12 +9,14 @@ import type {
 	NomTable,
 	NoteJour,
 	Pratique,
+	Rang,
 	Recueil,
 	Texte,
 	Version
 } from './types';
 import type { ReglageProgramme } from './programme/types.ts';
 import type { CombatExamen } from './examen/carnet.ts';
+import { commenceParLEssentiel, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
 import { TABLES } from './types';
 import { propreALAppareil } from './sync-reglages.ts';
 
@@ -182,6 +184,8 @@ export interface Sauvegarde {
 	version: 1;
 	date: string;
 	tables: Record<string, unknown[]>;
+	/** Depuis le 30 déc. 2026 : le temps de chaque jour (seuil.ts), gardé hors des tables. */
+	temps?: { habituel: Rang | null; depart: boolean };
 }
 
 export async function exporter(): Promise<Sauvegarde> {
@@ -191,12 +195,23 @@ export async function exporter(): Promise<Sauvegarde> {
 		// l'identifiant de l'appareil, son abonnement aux rappels et l'état de sa synchronisation ne valent que pour lui
 		if (nom === 'meta') tables[nom] = (tables[nom] as { cle: string }[]).filter((m) => !propreALAppareil(m.cle));
 	}
-	return { format: 'hebdomada', version: 1, date: maintenant(), tables };
+	return {
+		format: 'hebdomada',
+		version: 1,
+		date: maintenant(),
+		tables,
+		temps: { habituel: seuilHabituel(), depart: commenceParLEssentiel() }
+	};
 }
 
 /** Importe une sauvegarde. « remplacer » vide d'abord la base ; « fusionner » garde l'objet le plus récent. */
 export async function importer(s: Sauvegarde, mode: 'remplacer' | 'fusionner'): Promise<number> {
 	if (s?.format !== 'hebdomada' || !s.tables) throw new Error('Ce fichier n’est pas une sauvegarde Hebdomada.');
+	// le temps choisi revient avec la sauvegarde ; sans choix dans le fichier, celui d'ici reste
+	const habituel = s.temps?.habituel;
+	if (habituel && (mode === 'remplacer' || !seuilHabituel())) poserSeuilHabituel(habituel);
+	// la sauvegarde de qui servait déjà : sa liste ne se réduit pas à l'essentiel parce que l'app vient d'être réinstallée
+	if (!s.temps?.depart) poserDepart(false);
 	let n = 0;
 	const noms = [...TABLES, 'programme', 'examens', 'versions', 'coches', 'faits', 'meta'] as const;
 	await db.transaction(

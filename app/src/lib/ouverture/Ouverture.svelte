@@ -19,11 +19,12 @@
 	import { iphoneSansInstall } from '../iphone.ts';
 	import { vivant } from '../live.ts';
 	import MonCompte, { type Etape } from '../MonCompte.svelte';
-	import { lignesAuRang } from '../programme/compte.ts';
+	import { decompte, lignesAuRang } from '../programme/compte.ts';
+	import { etatDesLectures } from '../programme/lectures.ts';
 	import type { Journee, Programme, ReglageProgramme } from '../programme/types.ts';
 	import { lireReponses, noterParcours, type ProfilReponses } from '../reponses.ts';
-	import { seuilDu, seuilHabituel } from '../seuil.ts';
-	import { etatSync } from '../sync.ts';
+	import { commenceParLEssentiel, poserDepart, seuilDu, seuilHabituel } from '../seuil.ts';
+	import { compteDejaServi, etatSync } from '../sync.ts';
 	import type { FetePerso, Pratique, Rang } from '../types.ts';
 	import {
 		CHOISIES,
@@ -34,6 +35,7 @@
 		suiteDesReponses,
 		type Temps
 	} from '../vos-reponses.ts';
+	import ConsigneIphone from '../ConsigneIphone.svelte';
 	import ArcheAvancement from './ArcheAvancement.svelte';
 	import ChampDate from './ChampDate.svelte';
 	import { jamaisVu, TOTAL } from './etat.ts';
@@ -139,11 +141,20 @@
 		im.decode?.().catch(() => {});
 	});
 
+	/** Une app neuve commence par l'essentiel, tant que la question du temps n'a pas de réponse (seuil.ts). */
+	async function partirDeLEssentiel() {
+		if (depart !== 'bienvenue' || seuilHabituel() !== null) return;
+		poserDepart(true);
+		await suiteDesReponses();
+	}
 	async function commencer() {
+		await partirDeLEssentiel();
 		await noterParcours({ vu: true });
 		aller(premierEcran($profil));
 	}
 	async function remettre() {
+		// « Plus tard » au milieu des questions : le départ est déjà posé, ou le compte retrouvé n'en veut pas
+		if (ecran === 'bienvenue') await partirDeLEssentiel();
 		await noterParcours({ vu: true });
 		vider();
 		plusTard();
@@ -206,7 +217,15 @@
 	// ---- « Votre journée » : tirée de la journée calculée
 	// `seuil` : la liste et sa durée suivent le temps choisi à l'instant
 	const duJour = $derived((void seuil, jr ? lignesAuRang(jr, pratiques, seuilDu(date)) : []));
+	/** Le même compte que la liste du jour (« 0 / 12 ») : ses lignes, et « Lectures du jour » pour une. */
+	const compte = $derived(decompte(duJour, () => 0, jr && etatDesLectures(jr, {}, corps)));
 	const dureeDuJour = $derived(duJour.reduce((n, l) => n + minutesDeLaLigne(l, corps), 0));
+	/** La durée est celle des prières ; les lectures, dites à part, font la ligne de plus que la liste compte. */
+	const bilanDuJour = $derived(
+		`${duJour.length} prières` +
+			(dureeDuJour > 0 ? `, environ ${enMinutes(dureeDuJour)}` : '') +
+			(compte.total > duJour.length ? `, et les lectures du jour. La liste compte ${compte.total} lignes à cocher.` : '.')
+	);
 	const change = $derived.by(() => {
 		if (!jr || !sans) return [];
 		void seuil;
@@ -228,6 +247,7 @@
 			return d ? [{ cle, nom, quand: jourEtMois(d.jour, d.mois) }] : [];
 		})
 	);
+	const lEssentiel = $derived((void seuil, seuilDu(date) === 'praecipua'));
 	const rienDit = $derived(!anniversaires.length && seuil === null && !Object.values($profil?.reponses ?? {}).some((r) => r.v));
 
 	// ---- compte : retrouvé à l'entrée, ou créé à la fin
@@ -238,7 +258,10 @@
 	async function apresConnexion() {
 		const p = await lireReponses();
 		if (!jamaisVu(p)) return finir();
-		await commencer();
+		if (!compteDejaServi()) return commencer();
+		// un compte qui servait déjà, sans réponse : sa liste reste telle qu'elle est
+		await noterParcours({ vu: true });
+		aller(premierEcran($profil));
 	}
 	let decide = false;
 	$effect(() => {
@@ -307,14 +330,15 @@
 						<p class="chapo">Quelques questions, et votre journée de prière sera faite pour vous.</p>
 						{#if iphone}
 							<p class="epreuve iphone">
-								Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil : Safari et l’app installée ne partagent pas vos réponses. Dans
-								Safari, touchez le bouton Partager, puis «&nbsp;Sur l’écran d’accueil&nbsp;», et ouvrez Hortus Sacrum depuis l’écran
-								d’accueil.
+								Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil : Safari et l’app installée ne partagent pas vos réponses.
+								<ConsigneIphone /> Ouvrez ensuite Hortus Sacrum depuis l’écran d’accueil.
 							</p>
 						{/if}
 						<p class="aide">Vos réponses restent sur cet appareil. Si vous créez un compte, elles y sont gardées aussi.</p>
-						<div class="actions colonne">
+						<div class="actions premier">
 							<button class="principal" onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
+						</div>
+						<div class="actions colonne">
 							<button onclick={() => aller('compte')}>J’ai déjà un compte</button>
 							<button class="brut lien" onclick={remettre}>Plus tard</button>
 						</div>
@@ -408,6 +432,9 @@
 									{/each}
 								</div>
 							{/if}
+							{#if temps === '' && commenceParLEssentiel()}
+								<p class="aide">Sans réponse, Aujourd’hui montre d’abord l’essentiel ; le reste s’ouvre sous la liste.</p>
+							{/if}
 							{#if temps === 'essentiel' || temps === 'choisi'}
 								<p class="effet" role="status">
 									Aujourd’hui ne montrera d’abord que l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}. Les rappels à heure
@@ -431,13 +458,18 @@
 						<h1 tabindex="-1">Votre journée</h1>
 						{#if jr}
 							<p class="chapo">
-								Aujourd’hui, {dateLongue}&nbsp;: {duJour.length} prières{#if dureeDuJour > 0}, environ {enMinutes(dureeDuJour)}{/if}.
+								Aujourd’hui, {dateLongue}&nbsp;: {bilanDuJour}
 							</p>
 						{/if}
 						{#if rienDit}
 							<p class="aide">
-								Vous n’avez rien renseigné : votre journée est celle de tous. Tout se règle quand vous voudrez, dans le Profil, à «&nbsp;Vos
-								réponses&nbsp;».
+								{#if lEssentiel}
+									Vous n’avez rien renseigné : Aujourd’hui montre d’abord l’essentiel. Le reste s’ouvre sous la liste, par «&nbsp;Tout
+									afficher&nbsp;». Tout se règle quand vous voudrez, dans le Profil, à «&nbsp;Vos réponses&nbsp;».
+								{:else}
+									Vous n’avez rien renseigné : votre journée est celle de tous. Tout se règle quand vous voudrez, dans le Profil, à
+									«&nbsp;Vos réponses&nbsp;».
+								{/if}
 							</p>
 						{:else}
 							<ul class="recap">
@@ -457,10 +489,11 @@
 											la neuvaine le précède, du {neuvaine.du} au {neuvaine.au}{/if}.
 									</li>
 								{/each}
-								{#if seuil === 'praecipua'}
+								{#if lEssentiel}
 									<li>
 										<strong>Chaque jour</strong>
-										Aujourd’hui montre d’abord l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}.
+										Aujourd’hui montre d’abord l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}. Le reste s’ouvre sous la
+										liste, par «&nbsp;Tout afficher&nbsp;».
 									</li>
 								{/if}
 							</ul>
@@ -735,6 +768,16 @@
 		gap: var(--hs-e2);
 		background: var(--hs-fond);
 		border-top: var(--hs-cheveu) solid var(--hs-filet);
+	}
+	/* la bienvenue : le geste principal est toujours à l'écran, même sous le conseil de l'iPhone ; les autres suivent */
+	.actions.premier {
+		margin-top: 0;
+		padding-block: var(--hs-e3);
+		border-top: 0;
+	}
+	.actions.premier + .actions {
+		margin-top: 0;
+		padding-top: 0;
 	}
 	/* la bienvenue et la fin : les gestes suivent le texte (sur un petit écran, on lit d'abord, on défile ensuite) */
 	.actions.colonne {
