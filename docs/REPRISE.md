@@ -117,7 +117,8 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   `livrerLaSuite`. `sources-manifeste.json` (identifiant → `revision` et lot) dit quels lots relire ; `sources.json` n'est plus dans
   le site. Rien à déclarer : `programme/lots.test.ts` refuse qu'une journée demande un texte de la suite. Seuls Aujourd'hui et
   `/pratique/` s'ouvrent sans la suite, les autres pages l'attendent (`sansLaSuite`, `+layout.svelte`) ; la synchronisation aussi,
-  mais ce que l'utilisateur note entre-temps entre déjà dans la file d'envoi.
+  mais ce que l'utilisateur note entre-temps entre déjà dans la file d'envoi. Un lot refusé par le serveur vaut une coupure : on garde
+  ce qui est arrivé et l'app propose « Réessayer ». Livret non reçu (`amorce` absente) : la suite est refusée, tout reprend du début.
 - **Notes de travail** (29 déc., branche `claude/petits-defauts-affichage`) : `titre`, `usage`, `indulgence` d'une prière, `note`,
   `ref`, `sans_compte` d'une indulgence et `provenance` d'un recueil **se lisent dans l'app** : n'y écrire que ce qui sert à celui
   qui prie. Fautes gardées, lots, scan, fichiers, renvois par identifiant vont dans `note_interne` (ou `notes_internes`,

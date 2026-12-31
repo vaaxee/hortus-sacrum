@@ -124,6 +124,10 @@ interface App {
 	reels?: boolean;
 	/** Le réseau tombe avant la suite des textes. */
 	coupee?: () => boolean;
+	/** Le serveur refuse ce fichier (503). */
+	refuse?: (u: string) => boolean;
+	/** Ce fichier est coupé en route. */
+	coupe?: (u: string) => boolean;
 }
 const APP: App = { pieces: ['a', 'b', 'c', 'd'].map((x) => piece(x, `Corps de ${x}.`)) };
 
@@ -133,6 +137,8 @@ const lotsReels = () =>
 	(reelsLus ??= decouper(JSON.parse(readFileSync('../data/prieres/sources.json', 'utf-8')).pieces, textesCites('..')));
 const livrer = (app: App) => async (u: string) => {
 	const rep = (x: unknown) => ({ ok: x !== undefined, json: async () => structuredClone(x) });
+	if (app.coupe?.(u)) throw new TypeError('Failed to fetch');
+	if (app.refuse?.(u)) return { ok: false, status: 503, json: async () => ({}) };
 	if (app.reels) {
 		const reels = u.includes('/prieres/') && lotsReels();
 		if (reels && u.endsWith('sources-manifeste.json')) return rep(reels.manifeste);
@@ -904,6 +910,37 @@ describe('livraison en deux temps (seed.ts)', () => {
 		expect(await a.texte('c')).toBeUndefined();
 		expect((await a.texte('d')).corps).toBe('À moi.');
 		expect((await a.texte('a')).corps).toBe('Corrigé a.');
+	});
+	it.each(['suite-3', 'sources-manifeste', 'jour'])(
+		'« %s » refusé par le serveur : l’échec est dit, ce qui est arrivé reste, et tout reprend',
+		async (nom) => {
+			let refuse = true;
+			const reels: App = { pieces: [], reels: true };
+			const temoin = await neuf(reels);
+			const a = await neuf({ ...reels, refuse: (u) => refuse && u.endsWith(`${nom}.json`) });
+			const partiel = await a.db.textes.count();
+			expect(partiel).toBeGreaterThan(0);
+			expect(partiel).toBeLessThan(await temoin.db.textes.count());
+			a.poser();
+			await expect(a.suite()).rejects.toThrow('503');
+			refuse = false;
+			await a.suite();
+			const ids = async (x: Appareil) => (await x.db.textes.toArray()).map((t) => t.id).sort();
+			expect(await ids(a)).toEqual(await ids(temoin));
+			const rangs = (await a.db.textes.toArray()).map((t) => t.ordre);
+			expect(new Set(rangs).size).toBe(rangs.length);
+		}
+	);
+	it('livret coupé au premier lancement : la suite attend le livret, et la liste garde son ordre', async () => {
+		const reels: App = { pieces: [], reels: true };
+		const temoin = await neuf(reels);
+		const a = new Appareil();
+		await expect(a.ouvrir({ ...reels, coupe: (u) => u.endsWith('jardin.json') })).rejects.toThrow('Failed to fetch');
+		await expect(a.suite()).rejects.toThrow('livret');
+		expect(await a.db.textes.count()).toBe(0);
+		await a.ouvrir(reels);
+		const liste = async (x: Appareil) => (await x.db.textes.orderBy('ordre').toArray()).map((t) => `${t.ordre} ${t.id}`);
+		expect(await liste(a)).toEqual(await liste(temoin));
 	});
 });
 

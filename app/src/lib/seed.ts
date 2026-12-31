@@ -276,22 +276,39 @@ const lireMeta = async <T>(cle: string, defaut: T): Promise<T> => ((await db.met
  * Textes recopiés d'éditions anciennes (data/prieres/sources.json, livré en lots), marqués « Source vérifiée ».
  * Chaque texte n'est livré qu'une fois : supprimé ou modifié par l'utilisateur, il n'est jamais remis ni remplacé.
  * Un lot n'est lu que si le manifeste y annonce un texte ou une révision que la base n'a pas encore reçus.
+ * Le second temps prend tout ce qui manque encore, le lot du jour compris. Un fichier refusé par le serveur (404, 503) y vaut une
+ * coupure : ce qui est arrivé est gardé, puis l'erreur est dite, pour reprendre. Au premier temps, il ne retient pas l'accueil.
  */
 async function amorcerSources(quoi: 'jour' | 'suite', fetchFn: typeof fetch): Promise<void> {
 	const rep = await fetchFn('/data/prieres/sources-manifeste.json');
-	if (!rep.ok) return;
+	if (!rep.ok) {
+		if (quoi === 'jour') return;
+		throw new Error(`Manifeste des textes : réponse ${rep.status}`);
+	}
 	const manifeste = (await rep.json()) as Manifeste;
 	const reste = resteALivrer(manifeste.pieces, await lireMeta<string[]>('sources', []), await lireMeta('revisions', {}));
-	const noms = new Set(reste.map((id) => manifeste.lot[id]).filter((l) => (l === JOUR) === (quoi === 'jour')));
+	const noms = new Set(reste.map((id) => manifeste.lot[id]).filter((l) => quoi === 'suite' || l === JOUR));
 	if (!noms.size) return;
+	const manques: unknown[] = [];
 	const lus = await Promise.all(
 		[...noms].map(async (nom) => {
-			const r = await fetchFn(`/data/prieres/textes/${nom}.json`);
-			return r.ok ? ((await r.json()) as { pieces: PieceLivree[] }).pieces : [];
+			try {
+				const r = await fetchFn(`/data/prieres/textes/${nom}.json`);
+				if (r.ok) return ((await r.json()) as { pieces: PieceLivree[] }).pieces;
+				if (quoi === 'suite') manques.push(new Error(`Textes « ${nom} » : réponse ${r.status}`));
+			} catch (e) {
+				manques.push(e);
+			}
+			return [];
 		})
 	);
 	const pieces = lus.flat();
-	if (!pieces.length) return;
+	if (pieces.length) await ranger(pieces, manifeste);
+	if (manques.length) throw manques[0];
+}
+
+/** Écrit en base les textes livrés qui manquent, et les corrections de ceux qui y sont. */
+async function ranger(pieces: PieceLivree[], manifeste: Manifeste): Promise<void> {
 	// une seule transaction et des lectures/écritures groupées : au premier lancement, plusieurs centaines de pièces ;
 	// l'écran, qui suit la base, ne se refait qu'une fois
 	await db.transaction('rw', db.textes, db.meta, async (trans) => {
@@ -325,11 +342,15 @@ async function amorcerSources(quoi: 'jour' | 'suite', fetchFn: typeof fetch): Pr
 let suite: Promise<void> | undefined;
 /**
  * Livre les textes sourcés que la journée ne montre pas, une fois l'app à l'écran. Un seul passage par livraison ; un échec
- * (réseau coupé) n'est pas gardé : la prochaine demande reprend.
+ * (réseau coupé) n'est pas gardé : la prochaine demande reprend. Refusé tant que le livret n'est pas en base (`amorcer` a échoué) :
+ * ces textes prendraient les rangs des siens.
  */
 export function livrerLaSuite(fetchFn: typeof fetch = fetch): Promise<void> {
 	if (!suite) {
-		const passage: Promise<void> = amorcerSources('suite', fetchFn).catch((e) => {
+		const passage: Promise<void> = (async () => {
+			if (!(await db.meta.get('amorce'))) throw new Error('Le livret n’est pas encore sur cet appareil');
+			await amorcerSources('suite', fetchFn);
+		})().catch((e) => {
 			if (suite === passage) suite = undefined;
 			throw e;
 		});

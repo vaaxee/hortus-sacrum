@@ -41,6 +41,8 @@
 				console.error('textes', e);
 			}
 		);
+	// livret non reçu au lancement : tout est à reprendre du début
+	const reessayer = () => (erreur ? location.reload() : void demanderLaSuite());
 	let nouvelleVersion = $state(false);
 
 	const PLACE = 'place-page';
@@ -148,7 +150,7 @@
 	const actif = (href: string) => (href === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(href));
 </script>
 
-<svelte:window onpagehide={garderLaPlace} ononline={() => suite === 'manque' && demanderLaSuite()} />
+<svelte:window onpagehide={garderLaPlace} ononline={() => suite === 'manque' && !erreur && demanderLaSuite()} />
 
 <div class="hs">
 	<!-- bandeau du haut, sous la zone de l'encoche ; propre à chaque direction artistique -->
@@ -182,7 +184,7 @@
 			{#if pret && page.url.pathname === '/'}<AvisRappels />{/if}
 			{#if pret && (suite === 'la' || sansLaSuite(page.url.pathname))}{@render children()}
 			{:else if pret && suite === 'manque'}
-				<PasEncoreLa quoi="Une partie des prières" reessayer={demanderLaSuite} />
+				<PasEncoreLa quoi="Une partie des prières" {reessayer} />
 			{:else if pret}<p class="page suite" role="status">Les prières arrivent…</p>{/if}
 		</div>
 	</div>
