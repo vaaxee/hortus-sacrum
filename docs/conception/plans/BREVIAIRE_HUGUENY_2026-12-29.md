@@ -134,3 +134,19 @@ bénédictions, *Te Deum*) et Psautier de Matines (pp. 1-273 : invitatoires, hym
 - La bénédiction « Cujus festum » est imprimée avec ses variantes (« celui, ou celle, ou ceux, ou celles ») : quatre pièces.
 - L'essai couvre maintenant les huit heures ; à Matines, leçons et répons comptent parmi les lignes sans français.
 - Suite : lot 2, Commun des saints ; puis nouveau point avec l'utilisateur avant les propres.
+
+## 12. Lot 2 : Commun des saints
+
+Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages citées entre crochets : le Commun a sa pagination.
+
+- **Premier morceau** (pp. [1]-[54]), `commun-apotres.json` : vigiles, Apôtres, Évangélistes, Apôtres et Martyrs au temps pascal,
+  avec les leçons et les répons.
+- Méthode : deux lectures de machine comparées mot à mot, écarts et lettrines tranchés sur l'image, puis relecture à part d'une
+  partie des pages. Le français d'une pièce est toujours extrait du texte lu, jamais retapé.
+- Le Commun donne une ligne une fois pour toutes : `heure` nomme toutes les heures où le Bréviaire livré la dit.
+- Répons : la partie après l'étoile est redonnée entière, comme en latin ; le livre n'en imprime que le premier mot.
+- Oraisons : le livre met « N. » là où le latin livré a déjà le nom du saint. « N. » est gardé dans `fr` et signalé dans `note` ; au
+  branchement, il faudra décider s'il est remplacé par le nom.
+- Temps pascal : l'« alléluia » que le livre fait ajouter par une règle (p. [3]) sans l'imprimer n'est pas ajouté.
+- Suite : martyrs, confesseurs, vierges et saintes femmes, Dédicace, Sainte Vierge ; puis nouveau point avec l'utilisateur avant
+  les propres.

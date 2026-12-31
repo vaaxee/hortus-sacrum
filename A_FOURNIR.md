@@ -219,7 +219,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   None et Vêpres transcrit** (`hugueny/ordinaire-jour.json`) ; **manquent** les conclusions « Per eúmdem », « Qui vivis »
   et « Qui tecum vivit » en entier (le livre les abrège toujours). **Psautier des heures du jour transcrit**
   (`hugueny/psautier-jour.json`). **Matines de l'Ordinaire et du Psautier transcrites** (`hugueny/matines.json`), sauf le
-  psaume 94 de l'invitatoire (celui d'Hugueny suit l'hébreu). Le reste (Commun, propres) n'est pas transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  psaume 94 de l'invitatoire (celui d'Hugueny suit l'hébreu). **Commun des saints commencé** (`hugueny/commun-apotres.json` : Apôtres,
+  Évangélistes, Temps pascal). Le reste (suite du Commun, propres) n'est pas transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org**, mais il est sur canadienfrancais.org (trouvé le 29 déc.). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
