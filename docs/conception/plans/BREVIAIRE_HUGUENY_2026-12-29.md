@@ -1,0 +1,109 @@
+# Français du Bréviaire (Hugueny) : plan court, avant toute transcription
+
+29 décembre 2026. Suite de `docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md` : Fillion pour les psaumes (fait), Hugueny pour tout
+le reste. Le lot 0 est transcrit (31 décembre 2026, § 8). Le français ne remplace jamais le latin, et les données restent
+non branchées.
+
+## 1. Droits de la traduction (tranché le 31 décembre 2026 : § 7)
+
+- **Étienne Hugueny, O. P.** : né le 4 novembre 1868, mort le 2 janvier 1942 (data.bnf.fr, `cb119079826`). Soixante-dix ans après la
+  mort, ses droits sont éteints en France depuis le 1er janvier 2013.
+- **L'abbé Obert** : l'introduction (p. XXIX*, Lyon, Noël 1933) le nomme « le principal » des collaborateurs, « ancien professeur et
+  curé de campagne au diocèse de Reims », vicaire douze ans à Saint-Laurent de Paris. **Date de mort non trouvée.** S'il est coauteur et
+  mort après 1955, l'œuvre peut être encore protégée.
+  Cherché le 29 décembre 2026, **sans résultat, ni prénom ni date** : notices de personnes « Obert » du catalogue de la BnF (soixante premières réponses) ; recherches
+  sur la toile (BnF, IdRef, nécrologies, vicaires de Saint-Laurent, curés des Ardennes et de la Marne) ; *Histoire de la paroisse Saint-Laurent*
+  (archive.org, `histoiredelaparo00broc`), où le nom ne ressort pas. IdRef n'a pas répondu à la requête directe. « M. Obert », qui traduisit la *Syntaxe* de Haase (1898), n'est pas lui :
+  la BnF et Brunot écrivent « Mlle Obert ». Restent les archives du diocèse de Reims et la *Semaine religieuse*, à interroger par courrier.
+- Autres aides nommées : étudiants du Saulchoir, dominicaines des Tourelles (Montpellier), carmélites de Poitiers (épreuves).
+- Mentions des scans : « Toute reproduction à but non lucratif est autorisée » (Bibliothèque Saint Libère) ; « Cet ouvrage est dans le
+  domaine public » (canadienfrancais.org, 2020). Ce sont les dires de ceux qui diffusent les scans, pas une preuve.
+
+Les 169 oraisons déjà livrées sont dans le même cas.
+
+## 2. Le fascicule 8 est retrouvé
+
+- `https://canadienfrancais.org/wp-content/uploads/editions/pdf/BreviaireRomain1947-Fascicule08-PropreDuTemps8-canadienfrancais.org.pdf`
+  (196 pages, images à 600 ppi). Page de titre vue sur l'image : « Fascicule VIII, de Quasimodo au samedi de la IIIe semaine après
+  Pâques, Labergerie, Paris ». Il comble exactement le trou entre les fascicules VII et IX.
+- Le même site donne les fascicules I à XIV du temps, 1 à 13 des saints et les deux suppléments : second scan pour les mots douteux.
+  Le fascicule 14 des saints n'y est pas (archive.org l'a).
+- liberius.net répond par un contrôle anti-robot : je ne le contourne pas.
+
+## 3. Volume
+
+| Ensemble | Texte de machine (latin et français) |
+|---|---|
+| Corps : Ordinaire, Psautier, Commun | 2,06 millions de signes (psaumes compris, déjà pris chez Fillion) |
+| Propre du temps, 13 fascicules sur 14 | 4,74 millions |
+| Propre des saints, 14 fascicules | 5,28 millions |
+| Suppléments | 0,59 million (à laisser, sauf besoin précis) |
+
+Un fascicule fait environ 200 pages ; l'ensemble, de l'ordre de 6 000. La moitié est du latin, que l'app a déjà. Côté app, l'année
+2026-2027 compte 9 257 paragraphes latins distincts, psaumes compris.
+
+## 4. Alignement avec `data/office`
+
+La page imprime le latin et le français en deux colonnes. Le latin imprimé sert donc de clé :
+
+1. découpe des colonnes ; lecture de machine des deux ;
+2. chaque pièce latine de la page est rapprochée du paragraphe latin de Divinum Officium, sans accents ni ponctuation ;
+3. le français d'en face, **relu mot à mot sur l'image**, est rattaché à ce paragraphe.
+
+Fichiers : `data/office/breviaire-fr/hugueny/<volume>.json`. Par pièce : empreinte du latin (`la_sha1`, comme `parvum-fr.json`), genre,
+français, volume, page, `lecture` (point douteux), `note_interne`. Un paragraphe latin qui porte deux traductions selon l'office garde les
+deux, chacune avec sa page. Ni les notes de l'auteur ni les résumés entre crochets ne sont repris. Une clé tirée du latin vaut aussi pour
+les années suivantes.
+
+Ne sera pas aligné de force : un latin qui diffère de l'imprimé (office changé entre 1947 et 1954, abréviation, « etc. »). La pièce
+reste en latin seul et va dans `A_FOURNIR.md`.
+
+## 5. Ordre proposé
+
+| Lot | Contenu | Pourquoi |
+|---|---|---|
+| 0, essai | Ordinaire de Prime et de Complies, avec le *Quicumque* | dit chaque jour ; mesure le taux de fautes et le temps avant d'engager la suite |
+| 1 | Reste de l'Ordinaire ; antiennes, hymnes, capitules et versets du Psautier | sert toutes les féries |
+| 2 | Commun des saints | sert la plupart des fêtes |
+| 3 | Propre du temps, dans l'ordre du calendrier à partir du Carême (fascicules 5 à 14, puis 1 à 4) | arrive avant la date où l'office se dit |
+| 4 | Propre des saints, dans le même ordre (3 à 14, puis 1 et 2) | idem |
+
+Une PR par fascicule, ou par demi-fascicule s'il est trop long à relire.
+
+## 6. Contrôles
+
+Second regard sur 10 % des pages au moins, taux de fautes noté ; mot effacé relu à l'aveugle, sinon « […] » ; test : chaque empreinte
+existe dans le latin livré, aucune pièce sans page.
+
+## 7. Décisions de l'utilisateur (31 décembre 2026)
+
+1. Droits : « Transcrire quand même », sans la date de mort de l'abbé Obert.
+2. Étendue : « Le commun d'abord » (Ordinaire, Psautier, Commun des saints), puis un nouveau point avant les propres.
+3. Leçons de Matines : « Après les autres heures ».
+
+## 8. Lot 0 : ce que l'essai apprend
+
+`data/office/breviaire-fr/hugueny/ordinaire.json`, contrôlé par `engine/office/test_hugueny.py`.
+
+- **La clé est la ligne latine, non le paragraphe** (le § 4 prévoyait le paragraphe). Divinum Officium groupe une heure en grands
+  paragraphes et répète les mêmes formules : une pièce porte une ligne, ou une suite de lignes (strophe, antienne finale), avec
+  l'empreinte de ce latin-là.
+- `heure` distingue les deux traductions d'un même latin (« Et que mon cri arrive », Prime ; « parvienne », Complies) ; `apres`, la
+  ligne qui précède, quand la même heure en a deux.
+- Contrôle : 254 pièces lues sur l'image, puis comparées mot à mot à deux lectures de machine (ABBYY et Tesseract), sans faute de texte trouvée ; seconde lecture indépendante à l'œil sur 6 pages, 0 faute. Chaque désaccord a été vu sur l'image.
+- Couverture de l'année 2026-2027, psaumes, Martyrologe et rubriques mis à part : Prime 96.7 %, Complies 96.8 % des lignes.
+- Ne vient pas de l'Ordinaire, donc attend le Commun ou les propres : doxologies propres (*Jesu, tibi sit glória*), versets propres du
+  répons bref (*Qui natus es*), leçons brèves et antiennes des fêtes, Complies du Triduum et des morts, Martyrologe.
+
+## 9. Lot 1, premier morceau : Ordinaire des autres heures du jour
+
+`data/office/breviaire-fr/hugueny/ordinaire-jour.json` (Laudes, Tierce, Sexte, None, Vêpres ; pp. XXX-XLV et LXII-XCVIII), un fichier à
+part pour ne rien insérer dans celui du lot 0. Le même essai contrôle tous les fichiers du dossier.
+
+- `heure` peut nommer plusieurs heures (« laudes, tierce et none ») ; la pièce qui en nomme le moins l'emporte.
+- Répons brefs : le livre abrège les reprises (« Inclinez… ») ; elles sont rendues par les mots mêmes du répons.
+- Le *Benedictus*, le *Magnificat* et le *Nunc dimittis* ne sont pas pris chez Hugueny : Fillion les donne déjà.
+- Contrôle : pages lues sur l'image, comparaison mot à mot avec Tesseract et ABBYY, puis seconde lecture indépendante à l'œil sur
+  10 pages (91 morceaux) : aucune faute de mot, d'accent ni de ponctuation, hors les points de suspension laissés de côté exprès.
+- Reste des lignes sans français : antiennes, hymnes, capitules et versets du Psautier (morceau suivant), Commun (lot 2), propres.
+- Ensuite : Psautier des heures du jour, puis Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*).

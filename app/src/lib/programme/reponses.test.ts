@@ -639,8 +639,8 @@ describe('rang choisi par l’utilisateur (surcouche)', () => {
 		// sans réglage de rang (retour au défaut), la journée est celle de tous
 		expect(vue('praecipua', [{ id: COURONNE, duree: 12, modifieLe: '' }])).toEqual(vue('praecipua'));
 	});
-	it('niveau intermédiaire : chaque jour, tout sauf les quatre longues prières optionnelles, que « Omnia » garde', () => {
-		const LONGUES = ['prog:petite-couronne', 'prog:triple-couronne', 'prog:couronne-angelique', 'prog:brigitte'];
+	it('niveau intermédiaire : chaque jour, tout sauf les trois longues prières optionnelles, que « Omnia » garde', () => {
+		const LONGUES = ['prog:petite-couronne', 'prog:couronne-angelique', 'prog:brigitte'];
 		for (const jour of CALENDRIER) {
 			const jr = journee(PROGRAMME, { jour, pratiques: PLAN, corps });
 			const vue = (seuil: Rang) => lignesAuRang(jr, PLAN, seuil).map((l) => l.id);

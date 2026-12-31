@@ -884,248 +884,6 @@
       }
     },
     {
-      "id": "prog:triple-couronne",
-      "titre": "Triple Couronne d'or du Sacré-Cœur",
-      "motif": {"fins": ["reparation", "adoration", "action-de-graces"], "objets": ["sacre-coeur", "eucharistie"], "note": "honorer chaque jour le Sacré-Cœur, couronne selon le jour (SPEC § 10, corrections 4)",
-        "pourquoi": [
-          {"quand": {"jours_semaine": [1, 3, 6]}, "texte": "Le {jour}, le livret indique la première couronne du Sacré-Cœur.", "source": "Livret Le Jardin de l’âme, p. 21-25"},
-          {"quand": {"jours_semaine": [2, 5]}, "texte": "Le {jour}, le livret indique la deuxième couronne du Sacré-Cœur.", "source": "Livret Le Jardin de l’âme, p. 21-25"},
-          {"quand": {"jours_semaine": [0, 4]}, "texte": "Le {jour}, le livret indique la troisième couronne du Sacré-Cœur.", "source": "Livret Le Jardin de l’âme, p. 21-25"}
-        ]},
-      "revision": 4,
-      "rang": "supererogatoria",
-      "duree": 15,
-      "source": "Arbitrage du 19 nov. : quotidienne ; 1re lun. mer. sam., 2e mar. ven., 3e jeu. dim. (Jardin, p. 21-25) ; lot 6 : page composée à l’affichage (ordinaire et propre de la couronne du livret), identique à l’ancienne page hortus:triple-couronne-* ; au rang optionnel (décision de l'utilisateur du 31 déc. 2026, niveau intermédiaire) : chaque jour avec « Omnia », laissée avec « Sine supererogatoriis »",
-      "page": {
-        "moment": "journee",
-        "ordre": 50,
-        "sections": [
-          {
-            "texte": "jardin:premiere-couronne-le-sacre-c-ur-de-jesus-dans-son-incarnatio",
-            "extrait": {
-              "paras": [0, 1]
-            },
-            "quand": {
-              "jours_semaine": [1, 3, 6]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [1, 6]
-            },
-            "quand": {
-              "jours_semaine": [1, 3, 6]
-            }
-          },
-          {
-            "editorial": "## Invocation propre",
-            "quand": {
-              "jours_semaine": [1, 3, 6]
-            }
-          },
-          {
-            "texte": "jardin:premiere-couronne-le-sacre-c-ur-de-jesus-dans-son-incarnatio",
-            "extrait": {
-              "paras": [2, 3]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [1, 3, 6]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [7, 25]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [1, 3, 6]
-            }
-          },
-          {
-            "editorial": "## Mystères",
-            "quand": {
-              "jours_semaine": [1, 3, 6]
-            }
-          },
-          {
-            "texte": "jardin:premiere-couronne-le-sacre-c-ur-de-jesus-dans-son-incarnatio",
-            "extrait": {
-              "paras": [4, 9]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [1, 3, 6]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [25]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [1, 3, 6]
-            }
-          },
-          {
-            "texte": "jardin:deuxieme-couronne-le-sacre-c-ur-de-jesus-dans-sa-passion",
-            "extrait": {
-              "paras": [0, 1]
-            },
-            "quand": {
-              "jours_semaine": [2, 5]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [1, 6]
-            },
-            "quand": {
-              "jours_semaine": [2, 5]
-            }
-          },
-          {
-            "editorial": "## Invocation propre",
-            "quand": {
-              "jours_semaine": [2, 5]
-            }
-          },
-          {
-            "texte": "jardin:deuxieme-couronne-le-sacre-c-ur-de-jesus-dans-sa-passion",
-            "extrait": {
-              "paras": [2, 3]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [2, 5]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [7, 25]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [2, 5]
-            }
-          },
-          {
-            "editorial": "## Mystères",
-            "quand": {
-              "jours_semaine": [2, 5]
-            }
-          },
-          {
-            "texte": "jardin:deuxieme-couronne-le-sacre-c-ur-de-jesus-dans-sa-passion",
-            "extrait": {
-              "paras": [4, 9]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [2, 5]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [25]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [2, 5]
-            }
-          },
-          {
-            "texte": "jardin:troisieme-couronne-le-sacre-c-ur-de-jesus-dans-l-eucharistie",
-            "extrait": {
-              "paras": [0, 1]
-            },
-            "quand": {
-              "jours_semaine": [0, 4]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [1, 6]
-            },
-            "quand": {
-              "jours_semaine": [0, 4]
-            }
-          },
-          {
-            "editorial": "## Invocation propre",
-            "quand": {
-              "jours_semaine": [0, 4]
-            }
-          },
-          {
-            "texte": "jardin:troisieme-couronne-le-sacre-c-ur-de-jesus-dans-l-eucharistie",
-            "extrait": {
-              "paras": [2, 3]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [0, 4]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [7, 25]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [0, 4]
-            }
-          },
-          {
-            "editorial": "## Mystères",
-            "quand": {
-              "jours_semaine": [0, 4]
-            }
-          },
-          {
-            "texte": "jardin:troisieme-couronne-le-sacre-c-ur-de-jesus-dans-l-eucharistie",
-            "extrait": {
-              "paras": [4, 9]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [0, 4]
-            }
-          },
-          {
-            "texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus",
-            "extrait": {
-              "paras": [25]
-            },
-            "suite": true,
-            "quand": {
-              "jours_semaine": [0, 4]
-            }
-          }
-        ],
-        "sous_titre": {
-          "selon": "jour_semaine",
-          "valeurs": [
-            "Troisième couronne : le Sacré-Cœur de Jésus dans l’Eucharistie",
-            "Première couronne : le Sacré-Cœur de Jésus dans son incarnation",
-            "Deuxième couronne : le Sacré-Cœur de Jésus dans sa passion",
-            "Première couronne : le Sacré-Cœur de Jésus dans son incarnation",
-            "Troisième couronne : le Sacré-Cœur de Jésus dans l’Eucharistie",
-            "Deuxième couronne : le Sacré-Cœur de Jésus dans sa passion",
-            "Première couronne : le Sacré-Cœur de Jésus dans son incarnation"
-          ]
-        }
-      }
-    },
-    {
       "id": "prog:couronne-angelique",
       "titre": "Chapelet de saint Michel (couronne angélique)",
       "motif": {"fins": ["demande"], "objets": ["anges"], "note": "honorer chaque matin saint Michel et les neuf chœurs des anges : neuf salutations (un Pater et trois Ave chacune), puis quatre Pater",
@@ -1430,12 +1188,11 @@
           {"texte": "Le jeudi est donné au Saint-Sacrement.", "source": "Livre ancien : Livre de prières tirées de saint Alphonse, 1841 (litanies « pour le jeudi »)"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 5,
+      "revision": 6,
       "quand": {
         "jours_semaine": [4]
       },
-      "source": "Audit des dévotions, § 2.3 ; arbitrage du 19 nov. : l'Heure sainte est une page explicative ; en janvier, le saint Nom (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
-      "explication": ["jardin:heure-sainte"],
+      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 31 déc. 2026 : l'Heure sainte est une page de prière facultative, ouverte par un bouton de cette page (prog:heure-sainte) ; en janvier, le saint Nom (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "soir",
         "ordre": 80,
@@ -1454,6 +1211,63 @@
               ]
             }
           }
+        ]
+      }
+    },
+    {
+      "id": "prog:heure-sainte",
+      "titre": "Heure sainte",
+      "motif": {"fins": ["reparation", "adoration", "intercession"], "objets": ["passion", "sacre-coeur", "eucharistie"], "note": "le jeudi soir, avec Jésus à l'agonie ; les trois couronnes de la Triple Couronne d'or entre les colloques ; proposée par un bouton, jamais une ligne du jour",
+        "pourquoi": [
+          {"texte": "Le jeudi soir, si vous le souhaitez : une heure de prière avec Jésus à l’agonie, selon la demande faite à sainte Marguerite-Marie.", "source": "Livret Le Jardin de l’âme, p. 69 ; révélation privée : sainte Marguerite-Marie ; l’ordre des prières, avec les trois couronnes du Sacré-Cœur : choix de l’app"}
+        ]},
+      "revision": 1,
+      "duree": 72,
+      "quand": {
+        "jours_semaine": [4]
+      },
+      "source": "Décisions de l'utilisateur du 31 déc. 2026 : la Triple Couronne d'or quitte Aujourd'hui et se dit chaque jeudi dans l'heure sainte, facultative ; ses trois couronnes entières, entrecoupées des autres prières, plus d'une heure en tout ; entrée par un bouton dans la dévotion du jeudi. Colloques et litanies : Nouveau manuel du Très-Précieux Sang, Saint-Hyacinthe, 1890, p. 369-380, dans l'ordre du livre ; couronnes : Jardin, p. 21-25, l'ouverture dite une fois avant la première, les prières finales une fois après la troisième ; acte de réparation pour finir : Jardin, p. 69 ; durée : 45 min pour les trois couronnes (15 min chacune), le reste d'après les textes",
+      "explication": ["jardin:heure-sainte"],
+      "page": {
+        "moment": "soir",
+        "ordre": 81,
+        "propose_dans": "prog:devotion-jeudi",
+        "sections": [
+          {"notice": "jardin:heure-sainte", "titre": "L’heure sainte, selon la demande de Notre-Seigneur"},
+          {"partie": "Le Calice"},
+          {"texte": "precieuxsang1890:heure-sainte-colloques", "extrait": {"section": "## Le Calice", "paras": [1]}},
+          {"partie": "Litanies de Jésus agonisant"},
+          {"texte": "precieuxsang1890:litanies-de-jesus-agonisant"},
+          {"partie": "Première couronne : le Sacré-Cœur dans son incarnation"},
+          {"texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus", "extrait": {"paras": [1, 6]}},
+          {"editorial": "## Invocation propre"},
+          {"texte": "jardin:premiere-couronne-le-sacre-c-ur-de-jesus-dans-son-incarnatio", "extrait": {"paras": [2, 3]}},
+          {"texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus", "extrait": {"paras": [7, 25]}, "suite": true},
+          {"editorial": "## Mystères"},
+          {"texte": "jardin:premiere-couronne-le-sacre-c-ur-de-jesus-dans-son-incarnatio", "extrait": {"paras": [4, 9]}, "suite": true},
+          {"partie": "Fiat"},
+          {"texte": "precieuxsang1890:heure-sainte-colloques", "extrait": {"section": "## Fiat", "paras": [1]}, "suite": true},
+          {"partie": "La sueur de Sang"},
+          {"texte": "precieuxsang1890:heure-sainte-colloques", "extrait": {"section": "## La sueur de Sang", "paras": [1]}, "suite": true},
+          {"partie": "Deuxième couronne : le Sacré-Cœur dans sa passion"},
+          {"editorial": "## Invocation propre"},
+          {"texte": "jardin:deuxieme-couronne-le-sacre-c-ur-de-jesus-dans-sa-passion", "extrait": {"paras": [2, 3]}},
+          {"texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus", "extrait": {"paras": [15, 25]}, "suite": true},
+          {"editorial": "## Mystères"},
+          {"texte": "jardin:deuxieme-couronne-le-sacre-c-ur-de-jesus-dans-sa-passion", "extrait": {"paras": [4, 9]}, "suite": true},
+          {"partie": "L’Ange"},
+          {"texte": "precieuxsang1890:heure-sainte-colloques", "extrait": {"section": "## L’Ange", "paras": [1]}, "suite": true},
+          {"partie": "La plainte et le conseil de Jésus"},
+          {"texte": "precieuxsang1890:heure-sainte-colloques", "extrait": {"section": "## La plainte et le conseil de Jésus", "paras": [1]}, "suite": true},
+          {"partie": "Troisième couronne : le Sacré-Cœur dans l’Eucharistie"},
+          {"editorial": "## Invocation propre"},
+          {"texte": "jardin:troisieme-couronne-le-sacre-c-ur-de-jesus-dans-l-eucharistie", "extrait": {"paras": [2, 3]}},
+          {"texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus", "extrait": {"paras": [15, 25]}, "suite": true},
+          {"editorial": "## Mystères"},
+          {"texte": "jardin:troisieme-couronne-le-sacre-c-ur-de-jesus-dans-l-eucharistie", "extrait": {"paras": [4, 9]}, "suite": true},
+          {"texte": "jardin:la-triple-couronne-d-or-du-sacre-c-ur-de-jesus", "extrait": {"paras": [25]}, "suite": true},
+          {"partie": "Acte de réparation au Sacré-Cœur"},
+          {"texte": "jardin:premiers-vendredis-du-mois", "extrait": {"de": "Très doux Jésus, Vous avez répandu", "a": "## La grande promesse"}}
         ]
       }
     },
