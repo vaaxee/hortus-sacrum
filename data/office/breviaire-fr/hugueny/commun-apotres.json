@@ -1,0 +1,2255 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : Commun des saints, 1. Apôtres, Évangélistes, Temps pascal",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "corps": {
+    "titre": "Ordinaire, Psautier, Commun des saints",
+    "url": "https://archive.org/details/le-breviaire-romain-000001439"
+   },
+   "s13": {
+    "titre": "Propre des saints, fascicule 13",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-des-saints-fascicule-13-000001206"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "non_branche": "Données seulement : ni chargeur, ni affichage.",
+ "methode": "Français lu sur l'image par deux lectures de machine (Tesseract sur l'image à 300 points par pouce, et texte du PDF), comparées mot à mot ; désaccords, lettrines et raccords de page tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
+ "abreges": "La dernière strophe d'une hymne est donnée seule, et une autre fois avec la doxologie qui la suit dans le livre, car la doxologie change avec le temps. L'« Ainsi soit-il » qui la suit est la pièce « Amen » de l'Ordinaire. Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre (« Soyez. »), est rendue par la partie entière après l'étoile, comme en latin.",
+ "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne, le Commun la donnant une fois pour toutes. « page » entre crochets : pagination propre du Commun des saints.",
+ "pieces": [
+  {
+   "la_sha1": "457dba4dcd2b",
+   "la": "℟.br. Amávit eum Dóminus, et ornávit eum, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟.br. Le Seigneur l'a aimé et l'a paré. * Alléluia, alléluia.",
+   "page": "[3]"
+  },
+  {
+   "la_sha1": "3224e3ca70aa",
+   "la": "℟. Amávit eum Dóminus, et ornávit eum, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Le Seigneur l'a aimé et l'a paré. * Alléluia, alléluia.",
+   "page": "[3]"
+  },
+  {
+   "la_sha1": "b2f1b8f33b0a",
+   "la": "℣. Elégit eum Dóminus sacerdótem sibi, allelúja.",
+   "heure": "tierce",
+   "fr": "℣. Le Seigneur l'a choisi pour être son prêtre, alléluia.",
+   "page": "[3]"
+  },
+  {
+   "la_sha1": "1f75afa6dc06",
+   "la": "℟. Ad sacrificándum ei hóstiam laudis, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Pour lui sacrifier l'hostie de louange, alléluia.",
+   "page": "[3]"
+  },
+  {
+   "la_sha1": "caab27dee064",
+   "la": "Léctio sancti Evangélii secúndum Joánnem",
+   "heure": "matines",
+   "fr": "Lecture du saint Évangile selon saint Jean.",
+   "page": "[4]"
+  },
+  {
+   "la_sha1": "338664c4769c",
+   "la": "Léctio sancti Evangélii secúndum Joánnem.",
+   "heure": "matines",
+   "fr": "Lecture du saint Évangile selon saint Jean.",
+   "page": "[4]"
+  },
+  {
+   "la_sha1": "52b0716d8303",
+   "la": "In illo témpore: Dixit Jesus discípulis suis: Hoc est præcéptum meum, ut diligátis ínvicem, sicut diléxi vos. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là : Jésus dit à ses disciples : Ceci est mon commandement, que vous vous aimiez les uns les autres, comme je vous ai aimés. Et le reste.",
+   "page": "[4]"
+  },
+  {
+   "la_sha1": "1dec28e559cb",
+   "la": "Homilía sancti Gregórii Papæ",
+   "heure": "matines",
+   "fr": "Homélie de saint Grégoire, Pape.",
+   "page": "[4]"
+  },
+  {
+   "la_sha1": "238323cef823",
+   "la": "Homilía sancti Gregórii Papæ.",
+   "heure": "matines",
+   "fr": "Homélie de saint Grégoire, Pape.",
+   "page": "[4]"
+  },
+  {
+   "la_sha1": "6e06ed434f92",
+   "la": "Cum cuncta sacra elóquia Domínicis plena sint præcéptis quid est quod de dilectióne, quasi de singulári mandáto, Dóminus dicit, Hoc est præcéptum meum, ut diligátis ínvicem: nisi quia omne mandátum de sola dilectióne est: et omnia unum præcéptum sunt? Quia quidquid præcípitur, in sola caritáte solidátur. Ut enim multi árboris rami ex una radíce pródeunt: sic multæ virtútes ex una caritáte generántur. Nec habet áliquid viriditátis ramus boni óperis, si non manet in radíce caritátis.",
+   "heure": "matines",
+   "fr": "Quand toutes les saintes Écritures sont remplies des préceptes du Seigneur, pourquoi au sujet de la charité, comme d'un commandement unique, le Seigneur dit-il : Ceci est mon commandement, que vous vous aimiez les uns les autres ? sinon parce que tout commandement dépend de la seule charité, et que tous les préceptes n'en font qu'un, parce que, tout ce qui est prescrit est établi sur la seule charité. Car de même que les multiples rameaux d'un arbre sortent d'une racine unique, ainsi beaucoup de vertus procèdent de l'unique charité. Et il n'a quelque verdeur, le rameau d'une bonne œuvre, qu'autant qu'il reste fixé sur la racine de la charité.",
+   "page": "[4]"
+  },
+  {
+   "la_sha1": "4ef98df2882c",
+   "la": "Præcépta ergo Domínica et multa sunt, et unum: multa per diversitátem óperis, unum in radíce dilectiónis. Quáliter autem ista diléctio tenénda sit, ipse insínuat, qui in plerísque Scriptúræ suæ senténtiis, et amícos jubet díligi in se, et inimícos propter se. Ille enim veráciter caritátem habet, qui et amícum díligit in Deo, et inimícum díligit propter Deum. Nam sunt nonnúlli, qui díligunt próximos, sed per afféctum cognatiónis et carnis: quibus tamen in hac dilectióne sacra elóquia non contradícunt. Sed áliud est quod sponte impénditur natúræ, áliud quod præcéptis Domínicis ex caritáte debétur obediéntiæ.",
+   "heure": "matines",
+   "fr": "Les préceptes du Seigneur sont donc à la fois un et multiples : multiples par la diversité des œuvres, un dans la racine de la charité. Mais comment cette charité doit-elle être observée ? Lui-même l'insinue quand dans la plupart des maximes de son Écriture, il nous ordonne d'aimer nos amis en lui et nos ennemis à cause de lui. Celui-là, en effet, a vraiment la charité, qui aime à la fois son ami en Dieu et son ennemi à cause de Dieu. Car on trouve quelques personnes qui aiment leurs proches, mais par l'affection de la chair et du sang ; les saintes Écritures ne les contredisent pas cependant dans cet amour. Mais autre chose est la docilité spontanée à la nature, autre chose, l'obéissance due par la charité aux préceptes du Seigneur.",
+   "page": "[4]"
+  },
+  {
+   "la_sha1": "b75ccd962552",
+   "la": "Hi nimírum et próximum díligunt, et tamen illa sublímia dilectiónis prǽmia non assequúntur: quia amórem suum non spiritáliter, sed carnáliter impéndunt. Proínde cum Dóminus díceret: Hoc est præcéptum meum, ut diligátis ínvicem: prótinus áddidit: Sicut diléxi vos. Ac si apérte dicat: Ad hoc amáte, ad quod amávi vos. Qua in re, fratres caríssimi, solérter intuéndum est, quod antíquus hostis, dum mentem nostram ad rerum temporálium dilectiónem trahit, infirmiórem contra nos próximum éxcitat, qui ea ipsa, quae dilígimus, auférre moliátur.",
+   "heure": "matines",
+   "fr": "Ces gens assurément aiment aussi leur prochain, et cependant ils n'obtiennent pas les récompenses sublimes de la charité, parce qu'ils s'attachent à un amour non spirituel, mais charnel. Ainsi quand le Seigneur disait : Ceci est mon commandement que vous vous aimiez les uns les autres, aussitôt il ajoutait : Comme je vous ai aimés. Comme s'il disait ouvertement : Aimez-vous pour le même motif que je vous ai aimés. En quoi, frères très chers, il faut observer avec sagacité, que l'antique ennemi, tandis qu'il entraîne notre esprit à l'amour des choses temporelles, excite contre nous notre prochain plus faible, pour qu'il cherche à nous ravir ces choses mêmes que nous aimons.",
+   "page": "[5]"
+  },
+  {
+   "la_sha1": "610587035a84",
+   "la": "Da, quǽsumus, omnípotens Deus: ut beáti Jacóbi Apóstoli tui, quam prævenimus, veneránda solémnitas, et devotiónem nobis áugeat et salútem.",
+   "heure": "matines, laudes, tierce, sexte, none",
+   "fr": "Faites, nous vous en prions, Dieu tout-puissant, que la vénérable solennité anticipée du bienheureux N., votre Apôtre, augmente en nous la dévotion et l'assurance de notre salut.",
+   "page": "[5]",
+   "note": "le livre met « N. » à la place du nom"
+  },
+  {
+   "la_sha1": "041c034d6739",
+   "la": "[r]Ant.[/r] Tradent enim vos * in concíliis, et in synagógis suis flagellábunt vos, et ante reges et prǽsides ducémini propter me in testimónium illis, et Géntibus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] On vous traduira devant les tribunaux et vous serez battus de verges dans leurs synagogues, et vous comparaîtrez devant des gouverneurs et des rois, à cause de moi, pour rendre témoignage devant eux et devant les nations.",
+   "page": "[6]"
+  },
+  {
+   "la_sha1": "04369108638e",
+   "la": "[r]Ant.[/r] Tradent enim vos in concíliis, et in synagógis suis flagellábunt vos, et ante reges et prǽsides ducémini propter me in testimónium illis, et Géntibus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] On vous traduira devant les tribunaux et vous serez battus de verges dans leurs synagogues, et vous comparaîtrez devant des gouverneurs et des rois, à cause de moi, pour rendre témoignage devant eux et devant les nations.",
+   "page": "[6]"
+  },
+  {
+   "la_sha1": "220bcdee0caa",
+   "la": "[r]Ant.[/r] Regem Apostolórum Dóminum, * Veníte, adorémus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au Seigneur, Roi des Apôtres * Venez, offrons l'adoration.",
+   "page": "[6]"
+  },
+  {
+   "la_sha1": "b27735fab42c",
+   "la": "Ætérna Christi múnera,\nApostolórum glóriam,\nPalmas et hymnos débitos\nLætis canámus méntibus.",
+   "heure": "matines",
+   "fr": "Qu'aux dons éternels du Christ,\nA la gloire des Apôtres,\nLes louanges et hymnes qui sont dues,\nSoient chantées d'un cœur joyeux !",
+   "page": "[6]"
+  },
+  {
+   "la_sha1": "a09c67f8dce4",
+   "la": "Ecclesiárum Príncipes,\nBelli triumpháles duces,\nCæléstis aulæ mílites,\nEt vera mundi lúmina.",
+   "heure": "matines",
+   "fr": "Vous êtes princes des Églises,\nChefs de guerre triomphateurs,\nSoldats de la cour céleste\nEt vraies lumières du monde.",
+   "page": "[6]"
+  },
+  {
+   "la_sha1": "79d72876ebdc",
+   "la": "Devóta Sanctórum fides,\nInvícta spes credéntium,\nPerfécta Christi cáritas\nMundi tyránnum cónterit.",
+   "heure": "matines",
+   "fr": "C'est la dévote foi des Saints,\nL'invincible espoir des croyants,\nLa parfaite charité du Christ,\nQui brise la tyrannie du monde.",
+   "page": "[7]"
+  },
+  {
+   "la_sha1": "936f5742c9f2",
+   "la": "In his Patérna glória,\nIn his triúmphat Fílius,\nIn his volúntas Spíritus,\nCælum replétur gáudio.",
+   "heure": "matines",
+   "fr": "En eux, la gloire du Père,\nEn eux triomphe le Fils,\nEn eux, la volonté de l'Esprit,\nLe ciel en est rempli de joie.",
+   "page": "[7]"
+  },
+  {
+   "la_sha1": "e40417b3bef7",
+   "la": "In his Patérna glória,\nIn his triúmphat Fílius,\nIn his volúntas Spíritus,\nCælum replétur gáudio.\n\nPatri, simúlque Fílio,\nTibíque Sancte Spíritus,\nSicut fuit, sit júgiter\nSæclum per omne glória.",
+   "heure": "matines",
+   "fr": "En eux, la gloire du Père,\nEn eux triomphe le Fils,\nEn eux, la volonté de l'Esprit,\nLe ciel en est rempli de joie.\n\nQu'au Père en même temps qu'au Fils,\nEt à toi, Saint-Esprit,\nComme autrefois, ainsi toujours\nDans tous les siècles soit la gloire.",
+   "page": "[7]"
+  },
+  {
+   "la_sha1": "9396479dbd6c",
+   "la": "[r]Ant.[/r] In omnem terram * exívit sonus eórum, et in fines orbis terræ verba eórum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Par toute la terre, s'en est allée leur voix, et jusqu'aux confins du monde, leur parole.",
+   "page": "[7]"
+  },
+  {
+   "la_sha1": "70497d78114d",
+   "la": "[r]Ant.[/r] In omnem terram exívit sonus eórum, et in fines orbis terræ verba eórum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Par toute la terre, s'en est allée leur voix, et jusqu'aux confins du monde, leur parole.",
+   "page": "[7]"
+  },
+  {
+   "la_sha1": "dd9dc33df993",
+   "la": "[r]Ant.[/r] Clamavérunt justi, * et Dóminus exaudívit eos.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les justes ont crié et le Seigneur les a exaucés.",
+   "page": "[8]"
+  },
+  {
+   "la_sha1": "67ec56afbced",
+   "la": "[r]Ant.[/r] Clamavérunt justi, et Dóminus exaudívit eos.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les justes ont crié et le Seigneur les a exaucés.",
+   "page": "[8]"
+  },
+  {
+   "la_sha1": "9f658fe94a10",
+   "la": "[r]Ant.[/r] Constítues eos * príncipes super omnem terram: mémores erunt nóminis tui, Dómine.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous les mettrez princes sur toute la terre ; ils se souviendront de votre nom, Seigneur.",
+   "page": "[11]"
+  },
+  {
+   "la_sha1": "d11247fcc6a2",
+   "la": "[r]Ant.[/r] Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dómine.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous les mettrez princes sur toute la terre ; ils se souviendront de votre nom, Seigneur.",
+   "page": "[11]"
+  },
+  {
+   "la_sha1": "982785a00aa2",
+   "la": "De Epístola prima beáti Pauli Apóstoli ad Corínthios",
+   "heure": "matines",
+   "fr": "De la première Épître du bienheureux Paul Apôtre aux Corinthiens.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "c49791d77c84",
+   "la": "Sic nos exístimet homo ut minístros Christi, et dispensatóres mysteriórum Dei.",
+   "heure": "matines",
+   "fr": "Que chaque homme nous considère comme les ministres du Christ et les dispensateurs des mystères de Dieu.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "ceb5f7ecfb16",
+   "la": "Hic jam quǽritur inter dispensatóres ut fidélis quis inveniátur.",
+   "heure": "matines",
+   "fr": "Or ce qu'il faut chercher dans les dispensateurs, c'est que chacun soit trouvé fidèle.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "5ab163c8581f",
+   "la": "Fratres: Sic nos exístimet homo ut minístros Christi, et dispensatóres mysteriórum Dei. Hic jam quǽritur inter dispensatóres, ut fidélis quis inveniátur.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Que chaque homme nous considère comme les ministres du Christ et les dispensateurs des mystères de Dieu. Or ce qu'il faut chercher dans les dispensateurs, c'est que chacun soit trouvé fidèle.",
+   "page": "[12]",
+   "note": "le livre n'a pas ici le mot « Frères »"
+  },
+  {
+   "la_sha1": "56d12e0f6496",
+   "la": "Mihi autem pro mínimo est ut a vobis júdicer, aut ab humáno die: sed neque meípsum júdico.",
+   "heure": "matines",
+   "fr": "Pour moi, il m'importe très peu d'être jugé par vous ou par quelque homme que ce soit, et je ne me juge pas moi-même.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "107953eb0603",
+   "la": "Mihi autem pro mínimo est, ut a vobis júdicer, aut ab humáno die: sed neque meípsum júdico.",
+   "heure": "sexte",
+   "fr": "Pour moi, il m'importe très peu d'être jugé par vous ou par quelque homme que ce soit, et je ne me juge pas moi-même.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "1a1633ff2546",
+   "la": "Nihil enim mihi cónscius sum, sed non in hoc justificátus sum: qui autem júdicat me, Dóminus est.",
+   "heure": "matines",
+   "fr": "Ma conscience, il est vrai, ne me reproche rien ; mais je ne suis pas pour cela justifié : or, celui qui me juge, c'est le Seigneur.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "3787afd3510c",
+   "la": "Ítaque nolíte ante tempus judicáre, quoadúsque véniat Dóminus: qui et illuminábit abscóndita tenebrárum, et manifestábit consília córdium: et tunc laus erit unicuíque a Deo.",
+   "heure": "matines",
+   "fr": "C'est pourquoi ne jugez pas avant le temps, jusqu'à ce que vienne le Seigneur qui éclairera ce qui est caché dans les ténèbres et manifestera les secrètes pensées des cœurs ; et alors chacun recevra de Dieu sa louange.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "763493fb922a",
+   "la": "Itaque nolíte ante tempus judicáre, quoadúsque véniat Dóminus: qui et illuminábit abscóndita tenebrárum, et manifestábit consília córdium: et tunc laus erit unicuíque a Deo.",
+   "heure": "none",
+   "fr": "C'est pourquoi ne jugez pas avant le temps, jusqu'à ce que vienne le Seigneur qui éclairera ce qui est caché dans les ténèbres et manifestera les secrètes pensées des cœurs ; et alors chacun recevra de Dieu sa louange.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "19aacf0539d8",
+   "la": "℟. Ecce ego mitto vos sicut oves in médio lupórum, dicit Dóminus:",
+   "heure": "matines",
+   "fr": "℟. Voici que je vous envoie comme des brebis au milieu des loups, dit le Seigneur :",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "8fd8add301b4",
+   "la": "* Estóte ergo prudéntes sicut serpéntes, et símplices sicut colúmbæ.",
+   "heure": "matines",
+   "fr": "* Soyez donc prudents comme des serpents, et simples comme les colombes.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "6738a478edd9",
+   "la": "℟. Estóte ergo prudéntes sicut serpéntes, et símplices sicut colúmbæ.",
+   "heure": "matines",
+   "fr": "℟. Soyez donc prudents comme des serpents, et simples comme les colombes.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "1f763fa4c59a",
+   "la": "℣. Dum lucem habétis, crédite in lucem, ut fílii lucis sitis.",
+   "heure": "matines",
+   "fr": "℣. Pendant que vous avez la lumière, croyez-en la lumière, afin que vous soyez des enfants de lumière.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "8dcde2f1fcd8",
+   "la": "Hæc autem, fratres, transfigurávi in me et Apóllo, propter vos: ut in nobis discátis, ne supra quam scriptum est, unus advérsus álterum inflétur pro álio.",
+   "heure": "matines",
+   "fr": "Au reste, frères, j'ai représenté ces choses en moi et en Apollo à cause de vous, afin que vous appreniez de nous à ne pas vous enfler d'orgueil l'un contre l'autre pour autrui, contrairement à ce que je vous ai écrit.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "b1f6a0ff5fc7",
+   "la": "Quis enim te discérnit? Quid autem habes quod non accepísti? Si autem accepísti, quid gloriáris quasi non accéperis?",
+   "heure": "matines",
+   "fr": "Car qui te distingue ? et qu'as-tu que tu n'aies pas reçu ? Or, si tu l'as reçu, pourquoi te glorifies-tu comme si tu ne l'avais pas reçu ?",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "924c28271efd",
+   "la": "Jam saturáti estis, jam dívites facti estis: sine nobis regnátis: et útinam regnétis, ut et nos vobíscum regnémus.",
+   "heure": "matines",
+   "fr": "Déjà vous avez été rassasiés, déjà vous avez été faits riches, vous régnez sans nous, et plaise à Dieu que vous régniez, afin que nous aussi nous régnions avec vous !",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "cf3a4f14b8c2",
+   "la": "Puto enim quod Deus nos Apóstolos novíssimos osténdit, tamquam morti destinátos: quia spectáculum facti sumus mundo, et Ángelis, et homínibus.",
+   "heure": "matines",
+   "fr": "Car je crois que Dieu nous montre, nous, les derniers des Apôtres, comme destinés à la mort : puisque nous sommes donnés en spectacle au monde, aux Anges et aux hommes.",
+   "page": "[12]"
+  },
+  {
+   "la_sha1": "6196f3bf6da0",
+   "la": "℟. Tóllite jugum meum super vos, dicit Dóminus, et díscite a me, quia mitis sum et húmilis corde:",
+   "heure": "matines",
+   "fr": "℟. Prenez mon joug sur vous, dit le Seigneur, et recevez mes leçons, car je suis doux et humble de cœur :",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "4223010f8b85",
+   "la": "* Jugum enim meum suáve est, et onus meum leve.",
+   "heure": "matines",
+   "fr": "* Car mon joug est doux, et mon fardeau léger.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "e5de011b8d4e",
+   "la": "℟. Jugum enim meum suáve est, et onus meum leve.",
+   "heure": "matines",
+   "fr": "℟. Car mon joug est doux, et mon fardeau léger.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "1368bdd83d90",
+   "la": "℣. Et inveniétis réquiem animábus vestris.",
+   "heure": "matines",
+   "fr": "℣. Et vous trouverez repos pour vos âmes.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "1daa3a198802",
+   "la": "Nos stulti propter Christum, vos autem prudéntes in Christo: nos infírmi, vos autem fortes: vos nóbiles, nos autem ignóbiles.",
+   "heure": "matines",
+   "fr": "Nous sommes insensés pour Jésus-Christ, et vous prudents en Jésus-Christ : nous sommes faibles, et vous êtes forts : vous êtes honorés, et nous méprisés.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "dfcc95d5fb8d",
+   "la": "Usque in hanc horam et esurímus, et sitímus, et nudi sumus, et cólaphis cǽdimur, et instábiles sumus,",
+   "heure": "matines",
+   "fr": "Jusqu'à cette heure nous endurons et la faim et la soif, nous sommes nus, nous sommes meurtris de coups, et nous n'avons pas de demeure stable,",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "f49de0e52a03",
+   "la": "Et laborámus operántes mánibus nostris: maledícimur, et benedícimus: persecutiónem pátimur, et sustinémus:",
+   "heure": "matines",
+   "fr": "et nous nous fatiguons travaillant de nos mains : nous sommes maudits, et nous bénissons : nous souffrons les persécutions, et nous les supportons :",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "7fbf898404b3",
+   "la": "Blasphemámur, et obsecrámus: tamquam purgaménta hujus mundi facti sumus, ómnium peripséma usque adhuc.",
+   "heure": "matines",
+   "fr": "nous sommes injuriés et nous prions : nous sommes devenus comme l'ordure du monde, comme la balayure de tous jusqu'à présent.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "2b50e94a3d92",
+   "la": "Non ut confúndam vos, hæc scribo, sed ut fílios meos caríssimos móneo.",
+   "heure": "matines",
+   "fr": "Je n'écris pas cela pour vous donner de la confusion, mais je vous avertis comme mes fils très chers.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "c3304c309a12",
+   "la": "Nam si decem míllia pædagogórum habeátis in Christo, sed non multos patres, nam in Christo Jesu per Evangélium ego vos génui.",
+   "heure": "matines",
+   "fr": "Car eussiez-vous dix mille maîtres dans le Christ, vous n'avez pas plusieurs pères ; puisque c'est moi qui vous ai engendrés dans le Christ Jésus, par l'Évangile.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "7b597297e2ea",
+   "la": "℟. Dum stetéritis ante reges et prǽsides, nolíte cogitáre quómodo aut quid loquámini:",
+   "heure": "matines",
+   "fr": "℟. Quand vous vous trouverez devant les rois et les gouverneurs, ne pensez ni comment, ni ce que vous devrez dire ;",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "73e805b8ed44",
+   "la": "* Dábitur enim vobis in illa hora, quid loquámini.",
+   "heure": "matines",
+   "fr": "* Il vous sera donné, en effet, à cette heure-là, ce que vous devrez dire.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "376eb34fc043",
+   "la": "℟. Dábitur enim vobis in illa hora, quid loquámini.",
+   "heure": "matines",
+   "fr": "℟. Il vous sera donné, en effet, à cette heure-là, ce que vous devrez dire.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "e441138095fd",
+   "la": "℣. Non enim vos estis qui loquímini: sed Spíritus Patris vestri, qui lóquitur in vobis.",
+   "heure": "matines",
+   "fr": "℣. Car ce n'est pas vous qui parlez ; mais l'Esprit de votre Père, qui parle en vous.",
+   "page": "[13]"
+  },
+  {
+   "la_sha1": "420f47781879",
+   "la": "[r]Ant.[/r] Príncipes populórum * congregáti sunt cum Deo Ábraham.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les princes des peuples se sont réunis avec le Dieu d'Abraham.",
+   "page": "[14]"
+  },
+  {
+   "la_sha1": "93a396bd0dbc",
+   "la": "[r]Ant.[/r] Príncipes populórum congregáti sunt cum Deo Ábraham.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les princes des peuples se sont réunis avec le Dieu d'Abraham.",
+   "page": "[14]"
+  },
+  {
+   "la_sha1": "d237325b8ac9",
+   "la": "[r]Ant.[/r] Dedísti hereditátem * timéntibus nomen tuum, Dómine.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous avez donné l'héritage à ceux qui révèrent votre nom, Seigneur.",
+   "page": "[15]"
+  },
+  {
+   "la_sha1": "cf48cb226ab8",
+   "la": "[r]Ant.[/r] Dedísti hereditátem timéntibus nomen tuum, Dómine.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous avez donné l'héritage à ceux qui révèrent votre nom, Seigneur.",
+   "page": "[15]"
+  },
+  {
+   "la_sha1": "44dfbf17d031",
+   "la": "[r]Ant.[/r] Annuntiavérunt * ópera Dei, et facta ejus intellexérunt.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils ont annoncé les œuvres de Dieu et compris ses actes.",
+   "page": "[16]"
+  },
+  {
+   "la_sha1": "b1362e2a5817",
+   "la": "[r]Ant.[/r] Annuntiavérunt ópera Dei, et facta ejus intellexérunt.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils ont annoncé les œuvres de Dieu et compris ses actes.",
+   "page": "[16]"
+  },
+  {
+   "la_sha1": "cad93f706070",
+   "la": "℣. Constítues eos príncipes super omnem terram.",
+   "heure": "matines, tierce, vêpres",
+   "fr": "℣. Vous les mettrez princes sur toute la terre.",
+   "page": "[16]"
+  },
+  {
+   "la_sha1": "f3887971423f",
+   "la": "℟. Mémores erunt nóminis tui, Dómine.",
+   "heure": "matines, tierce, vêpres",
+   "fr": "℟. Ils se souviendront de votre nom, Seigneur.",
+   "page": "[16]"
+  },
+  {
+   "la_sha1": "50fa0cc763ff",
+   "la": "℣. Mémores erunt nóminis tui, Dómine.",
+   "heure": "sexte",
+   "fr": "℣. Ils se souviendront de votre nom, Seigneur.",
+   "page": "[16]"
+  },
+  {
+   "la_sha1": "c93586b08505",
+   "la": "Sermo sancti Gregórii Papæ",
+   "heure": "matines",
+   "fr": "Sermon de saint Grégoire, Pape.",
+   "page": "[16]"
+  },
+  {
+   "la_sha1": "50c30289b828",
+   "la": "Scriptum est: Spíritus Dómini ornávit cælos. Ornaménta enim cælórum sunt virtútes prædicántium. Quæ vidélicet ornaménta Paulus enúmerat, dicens: Álii datur per Spíritum sermo sapiéntiæ, álii sermo sciéntiæ secúndum eúndem Spíritum, álteri fides in eódem Spíritu, álii grátia sanitátum in uno Spíritu, álii operátio virtútum, álii prophetía, álii discrétio spirítuum, álii génera linguárum, álii interpretátio sermónum. Hæc autem ómnia operátur unus atque idem Spíritus, dívidens síngulis prout vult.",
+   "heure": "matines",
+   "fr": "Il est écrit : l'Esprit du Seigneur a orné les cieux. Or les ornements des cieux sont les pouvoirs des prédicateurs de l'Évangile. Voici ces ornements que saint Paul énumère, en disant : A l'un est donnée par l'Esprit une parole de sagesse, à l'autre une parole de science, selon le même Esprit, à un autre la foi, par le même Esprit, à un autre la grâce des guérisons par le même Esprit, à un autre le don d'opérer des miracles, à un autre la prophétie, à un autre le discernement des esprits, à un autre le don de diverses langues, à un autre l'interprétation des discours. Or un seul et même Esprit opère toutes ces choses, les distribuant à chacun comme il veut.",
+   "page": "[16]"
+  },
+  {
+   "la_sha1": "153a83ea2d78",
+   "la": "℟. Vidi conjúnctos viros, habéntes spléndidas vestes, et Ángelus Dómini locútus est ad me, dicens:",
+   "heure": "matines",
+   "fr": "℟. J'ai vu des hommes assemblés, portant de splendides vêtements, et l'Ange du Seigneur me parla, en disant :",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "53c54410043e",
+   "la": "℟. Vidi conjúnctos viros, habéntes spléndidas vestes, et Angelus Dómini locútus est ad me, dicens:",
+   "heure": "matines",
+   "fr": "℟. J'ai vu des hommes assemblés, portant de splendides vêtements, et l'Ange du Seigneur me parla, en disant :",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "857797f00617",
+   "la": "* Isti sunt viri sancti facti amíci Dei.",
+   "heure": "matines",
+   "fr": "* Ceux-ci sont des hommes saints devenus les amis de Dieu.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "5c74465e417a",
+   "la": "℟. Isti sunt viri sancti facti amíci Dei.",
+   "heure": "matines",
+   "fr": "℟. Ceux-ci sont des hommes saints devenus les amis de Dieu.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "fd73f89214e7",
+   "la": "℣. Vidi Ángelum Dei fortem, volántem per médium cælum, voce magna clamántem et dicéntem.",
+   "heure": "matines",
+   "fr": "℣. J'ai vu un Ange de Dieu fort, volant au milieu du ciel, criant d'une voix puissante et proclamant.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "2455adeba781",
+   "la": "℣. Vidi Angelum Dei fortem, volántem per médium cælum, voce magna clamántem et dicéntem.",
+   "heure": "matines",
+   "fr": "℣. J'ai vu un Ange de Dieu fort, volant au milieu du ciel, criant d'une voix puissante et proclamant.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "2b77a80a6dc5",
+   "la": "℣. Vidi Angelum Dei fortem, volántem per médium cæli, voce magna clamántem et dicéntem.",
+   "heure": "matines",
+   "fr": "℣. J'ai vu un Ange de Dieu fort, volant au milieu du ciel, criant d'une voix puissante et proclamant.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "8fc6ed3ca052",
+   "la": "Quot ergo sunt bona prædicántium, tot sunt ornaménta cælórum. Hinc rursus scriptum est: Verbo Dómini cæli firmáti sunt. Verbum enim Dómini Fílius est Patris. Sed eósdem cælos, vidélicet sanctos Apóstolos, ut tota simul sancta Trínitas ostendátur operáta, repénte de Sancti Spíritus divinitáte adjúngitur: Et Spíritu oris ejus omnis virtus eórum. Cælórum ergo virtus de Spíritu sumpta est: quia mundi hujus potestátibus contraíre non præsúmerent, nisi eos Sancti Spíritus fortitúdo solidásset. Quales namque doctóres sanctæ Ecclésiæ ante advéntum hujus Spíritus fúerint, scimus: et post advéntum illíus, cujus fortitúdinis facti sint, conspícimus.",
+   "heure": "matines",
+   "fr": "Tous ces biens des prédicateurs de l'Évangile sont donc autant d'ornements des cieux. Ensuite il est encore écrit : par le Verbe du Seigneur les cieux ont été affermis. Or le Verbe du Seigneur est le Fils du Père. Mais pour que ces mêmes cieux, c'est-à-dire les saints apôtres, nous apparaissent comme étant l'œuvre simultanée de la Trinité toute entière, on ajoute aussitôt au sujet de la divinité du Saint-Esprit. Et du Souffle de sa bouche émane tout leur pouvoir. Donc le pouvoir des cieux a été reçu de l'Esprit. C'est pourquoi les apôtres n'eussent point osé résister aux puissances de ce monde, si la force du Saint-Esprit ne les eût affermis. En effet, qu'étaient les docteurs de la sainte Église avant la venue de cet Esprit, nous le savons ; et après sa venue, quelle énergie ont-ils acquise, nous le voyons.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "03e2a392cb22",
+   "la": "℟. Beáti estis, cum maledíxerint vobis hómines, et persecúti vos fúerint, et díxerint omne malum advérsum vos, mentiéntes, propter me:",
+   "heure": "matines",
+   "fr": "℟. Bienheureux serez-vous, quand les hommes vous auront maudits, et qu'ils vous auront persécutés, et que mentant ils auront dit tout le mal possible contre vous, à cause de moi :",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "1e6570a1a95e",
+   "la": "* Gaudéte et exsultáte, quóniam merces vestra copiósa est in cælis.",
+   "heure": "matines",
+   "fr": "* Réjouissez-vous et exultez, parce que votre récompense est riche dans les cieux.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "6fb591437f90",
+   "la": "℟. Gaudéte et exsultáte, quóniam merces vestra copiósa est in cælis.",
+   "heure": "matines",
+   "fr": "℟. Réjouissez-vous et exultez, parce que votre récompense est riche dans les cieux.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "6d46af14452d",
+   "la": "℣. Cum vos óderint hómines, et cum separáverint vos, et exprobráverint, et ejécerint nomen vestrum tamquam malum propter Fílium hóminis.",
+   "heure": "matines",
+   "fr": "℣. Quand les hommes vous auront haïs, et qu'ils vous auront mis à l'écart, et qu'ils vous auront outragés, et auront banni votre nom comme mauvais, à cause du Fils de l'homme.",
+   "page": "[17]"
+  },
+  {
+   "la_sha1": "e63c3223a608",
+   "la": "℟. Isti sunt triumphatóres et amíci Dei, qui contemnéntes jussa príncipum, meruérunt prǽmia ætérna:",
+   "heure": "matines",
+   "fr": "℟. Ceux-ci sont des triomphateurs et des amis de Dieu, qui méprisant les ordres des princes, ont mérité les récompenses éternelles :",
+   "page": "[18]"
+  },
+  {
+   "la_sha1": "b3823758f665",
+   "la": "* Modo coronántur, et accípiunt palmam.",
+   "heure": "matines",
+   "fr": "* Maintenant ils sont couronnés et reçoivent la palme.",
+   "page": "[18]"
+  },
+  {
+   "la_sha1": "d771e4659d9f",
+   "la": "℟. Modo coronántur, et accípiunt palmam.",
+   "heure": "matines",
+   "fr": "℟. Maintenant ils sont couronnés et reçoivent la palme.",
+   "page": "[18]"
+  },
+  {
+   "la_sha1": "6a9fdb7a1ffa",
+   "la": "℣. Isti sunt qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni.",
+   "heure": "matines",
+   "fr": "℣. Ce sont ceux qui sont venus de la grande tribulation et qui ont lavé leurs robes dans le sang de l'Agneau.",
+   "page": "[18]"
+  },
+  {
+   "la_sha1": "3857e2314029",
+   "la": "[r]Ant.[/r] Exaltabúntur * córnua justi, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Elles seront exaltées, les forces des justes, alléluia.",
+   "page": "[19]"
+  },
+  {
+   "la_sha1": "20c90775cb9f",
+   "la": "[r]Ant.[/r] Exaltabúntur córnua justi, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Elles seront exaltées, les forces des justes, alléluia.",
+   "page": "[19]"
+  },
+  {
+   "la_sha1": "3da489ef3f34",
+   "la": "[r]Ant.[/r] Lux orta est * justo, allelúja, rectis corde lætítia, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] La lumière s'est levée pour le juste, alléluia, et pour les cœurs droits, la joie, alléluia.",
+   "page": "[20]"
+  },
+  {
+   "la_sha1": "36b93cbb327d",
+   "la": "[r]Ant.[/r] Lux orta est justo, allelúja, rectis corde lætítia, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] La lumière s'est levée pour le juste, alléluia, et pour les cœurs droits, la joie, alléluia.",
+   "page": "[20]"
+  },
+  {
+   "la_sha1": "f57b29620ddb",
+   "la": "[r]Ant.[/r] Custodiébant * testimónia ejus, et præcépta ejus, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils observaient ses témoignages et ses préceptes, alléluia.",
+   "page": "[20]"
+  },
+  {
+   "la_sha1": "f11ec41bc566",
+   "la": "[r]Ant.[/r] Custodiébant testimónia ejus, et præcépta ejus, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils observaient ses témoignages et ses préceptes, alléluia.",
+   "page": "[20]"
+  },
+  {
+   "la_sha1": "b97580e0ffe0",
+   "la": "℣. Nimis honoráti sunt amíci tui, Deus.",
+   "heure": "matines, sexte",
+   "fr": "℣. Trop honorés sont-ils, vos amis, ô Dieu.",
+   "page": "[21]"
+  },
+  {
+   "la_sha1": "d64588e9c683",
+   "la": "Léctio sancti Evangélii secúndum Matthǽum",
+   "heure": "matines",
+   "fr": "Lecture du saint Évangile selon saint Matthieu.",
+   "page": "[21]"
+  },
+  {
+   "la_sha1": "03b020639e06",
+   "la": "Léctio sancti Evangélii secúndum Matthǽum.",
+   "heure": "matines",
+   "fr": "Lecture du saint Évangile selon saint Matthieu.",
+   "page": "[21]"
+  },
+  {
+   "la_sha1": "3698880c697b",
+   "la": "In illo témpore: Dixit Petrus ad Jesum: Ecce nos relíquimus ómnia, et secúti sumus te: quid ergo erit nobis? Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Pierre dit à Jésus : Voici que nous avons tout quitté et que nous vous avons suivi ; qu'y aura-t-il donc pour nous ? Et le reste.",
+   "page": "[21]"
+  },
+  {
+   "la_sha1": "431b2bb0cebb",
+   "la": "In illo tempore: Dixit Petrus ad Jesum: Ecce nos reliquimus omnia, et secuti sumus te: quid ergo erit nobis? Et reliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Pierre dit à Jésus : Voici que nous avons tout quitté et que nous vous avons suivi ; qu'y aura-t-il donc pour nous ? Et le reste.",
+   "page": "[21]"
+  },
+  {
+   "la_sha1": "ee9450180441",
+   "la": "Homilía sancti Hierónymi Presbýteri",
+   "heure": "matines",
+   "fr": "Homélie de saint Jérôme, prêtre.",
+   "page": "[21]"
+  },
+  {
+   "la_sha1": "945a38ce05fd",
+   "la": "Homilía sancti Hierónymi Presbýteri.",
+   "heure": "matines",
+   "fr": "Homélie de saint Jérôme, prêtre.",
+   "page": "[21]"
+  },
+  {
+   "la_sha1": "08d44d5b6aaa",
+   "la": "Grandis fidúcia! Petrus piscátor erat, dives non fúerat, cibos manu et arte quærébat: et tamen lóquitur confidénter: Relíquimus ómnia. Et quia non súfficit tantum relínquere, jungit quod perféctum est: Et secúti sumus te. Fécimus quod jussísti: quid ígitur nobis dabis prǽmii? Jesus autem dixit illis: Amen dico vobis, quod vos qui secúti estis me, in regeneratióne, cum séderit Fílius hóminis in sede majestátis suæ, sedébitis et vos super sedes duódecim, judicántes duódecim tribus Ísraël. Non dixit: Qui reliquístis ómnia; hoc enim et Crates fecit philósophus, et multi álii divítias contempsérunt: sed, Qui secúti estis me: quod próprie Apostolórum est, atque credéntium.",
+   "heure": "matines",
+   "fr": "Étonnante confiance ! Pierre était pêcheur, il n'avait jamais été riche, il gagnait sa vie, de ses mains et de son métier ; et cependant il dit hardiment : Nous avons tout quitté. Et parce qu'il ne suffit pas seulement de tout quitter, il ajoute ce qui est parfait : Et nous vous avons suivi. Nous avons fait ce que vous avez ordonné : quelle récompense nous donnerez-vous donc ? Mais Jésus leur dit : En vérité, je vous le dis, pour vous, qui m'avez suivi, au temps de la régénération, quand le Fils de l'homme siégera sur le trône de sa gloire, vous aussi siégerez sur douze trônes, jugeant les douze tribus d'Israël. Il ne dit pas : Vous qui avez tout quitté ; car cela, Cratès le philosophe l'a fait aussi, et beaucoup d'autres ont méprisé les richesses : mais, qui m'avez suivi, ce qui est le propre des Apôtres et des croyants.",
+   "page": "[21]"
+  },
+  {
+   "la_sha1": "6b684499f41f",
+   "la": "℟. Isti sunt qui vivéntes in carne, plantavérunt Ecclésiam sánguine suo:",
+   "heure": "matines",
+   "fr": "℟. Voici ceux qui, vivant dans la chair, ont planté l'Église dans leur sang :",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "1bde9490f312",
+   "la": "* Cálicem Dómini bibérunt, et amíci Dei facti sunt.",
+   "heure": "matines",
+   "fr": "* Le calice du Seigneur, ils l'ont bu et sont devenus les amis de Dieu.",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "91493904e098",
+   "la": "℟. Cálicem Dómini bibérunt, et amíci Dei facti sunt.",
+   "heure": "matines",
+   "fr": "℟. Le calice du Seigneur, ils l'ont bu et sont devenus les amis de Dieu.",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "54c6ae8c60b3",
+   "la": "℣. In omnem terram exívit sonus eórum, et in fines orbis terræ verba eórum.",
+   "heure": "matines",
+   "fr": "℣. Par toute la terre s'en est allée leur voix, et jusqu'aux confins du monde, leur parole.",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "21a10c8dace2",
+   "la": "In regeneratióne, cum séderit Fílius hóminis in sede majestátis suæ (quando et mórtui de corruptióne resúrgent incorrúpti) sedébitis et vos in sóliis judicántium, condemnántes duódecim tribus Ísraël: quia vobis credéntibus, illi crédere noluérunt. Et omnis qui relíquerit domum, vel fratres, aut soróres, aut patrem, aut matrem, aut uxórem, aut fílios, aut agros propter nomen meum, céntuplum accípiet, et vitam ætérnam possidébit. Locus iste cum illa senténtia cóngruit, in qua Salvátor lóquitur: Non veni pacem míttere, sed gládium. Veni enim separáre hóminem a patre suo, et matrem a fília, et nurum a socru: et inimíci hóminis doméstici ejus. Qui ergo propter fidem Christi, et prædicatiónem Evangélii, omnes afféctus contémpserint, atque divítias et sǽculi voluptátes: isti céntuplum recípient, et vitam ætérnam possidébunt.",
+   "heure": "matines",
+   "fr": "Au temps de la régénération, quand le Fils de l'homme sera assis sur le trône de sa gloire ( et quand les morts, de la corruption se relèveront incorruptibles), vous aussi serez assis sur des trônes de juges, condamnant les douze tribus d'Israël ; parce que, vous croyant, eux ont refusé de croire. Et quiconque aura quitté sa maison, ou ses frères, ou ses sœurs, ou son père, ou sa mère, ou son épouse, ou ses fils, ou ses terres à cause de mon nom, celui-là recevra le centuple et possédera la vie éternelle.",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "caae99c76ff5",
+   "la": "℟. Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam:",
+   "heure": "matines",
+   "fr": "℟. Ceux-ci sont des hommes saints, que le Seigneur a choisis, dans une charité non déguisée, et il leur a donné la gloire éternelle.",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "f9f6986961af",
+   "la": "* Quorum doctrína fulget Ecclésia, ut sole luna.",
+   "heure": "matines",
+   "fr": "* Leur doctrine éclaire l'Église, comme le soleil éclaire la lune.",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "66975e7878f8",
+   "la": "℟. Quorum doctrína fulget Ecclésia, ut sole luna.",
+   "heure": "matines",
+   "fr": "℟. Leur doctrine éclaire l'Église, comme le soleil éclaire la lune.",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "4b271645fba6",
+   "la": "℣. Sancti per fidem vicérunt regna: operáti sunt justítiam.",
+   "heure": "matines",
+   "fr": "℣. Les saints, par la foi, ont vaincu des royaumes.",
+   "page": "[22]"
+  },
+  {
+   "la_sha1": "2bd5ba498d18",
+   "la": "Ex occasióne hujus senténtiæ quidam introdúcunt mille annos post resurrectiónem, dicéntes, tunc nobis céntuplum ómnium rerum quas dimísimus, et vitam ætérnam esse reddéndam: non intelligéntes, quod, si in céteris digna sit repromíssio, in uxóribus appáreat turpitúdo: ut qui unam pro Dómino dimíserit centum recípiat in futúro. Sensus ergo iste est: Qui carnália pro Salvatóre dimíserit, spirituália recípiet: quæ comparatióne et mérito sui ita erunt, quasi si parvo número centenárius númerus comparétur.",
+   "heure": "matines",
+   "fr": "A l'occasion de cette sentence, certains imaginent une période de mille ans après la résurrection, disant qu'alors il nous sera rendu le centuple de tous les biens que nous avons quittés, puis la vie éternelle ; ils ne comprennent point que si pour les autres biens, digne est la promesse, pour ce qui est des épouses, elle apparaîtrait honteuse, puisque, celui qui en aurait quitté une pour le Seigneur en recevrait cent dans la vie future. La signification est donc celle-ci : Celui qui aura quitté des biens charnels pour le Sauveur en recevra de spirituels, lesquels mis en comparaison et quant à leur mérite, sont comme le nombre cent comparé à un tout petit nombre.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "5f280dcaca92",
+   "la": "[r]Ant.[/r] Hoc est præcéptum meum, * ut diligátis ínvicem, sicut diléxi vos.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Ceci est mon commandement, que vous vous aimiez les uns les autres, comme je vous ai aimés.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "c05c7e8e421d",
+   "la": "[r]Ant.[/r] Hoc est præcéptum meum, ut diligátis ínvicem, sicut diléxi vos.",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] Ceci est mon commandement, que vous vous aimiez les uns les autres, comme je vous ai aimés.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "ca087f97c487",
+   "la": "[r]Ant.[/r] Hoc est præcéptum meum.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Ceci est mon commandement.",
+   "page": "[23]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "082cffc3828b",
+   "la": "[r]Ant.[/r] Majórem caritátem * nemo habet, ut ánimam suam ponat quis pro amícis suis.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Personne n'a un plus grand amour, que celui qui donne sa vie pour ses amis.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "f6091cf338cd",
+   "la": "[r]Ant.[/r] Majórem caritátem nemo habet, ut ánimam suam ponat quis pro amícis suis.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Personne n'a un plus grand amour, que celui qui donne sa vie pour ses amis.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "177ea178657d",
+   "la": "[r]Ant.[/r] Majórem caritátem.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Personne n'a un plus grand amour.",
+   "page": "[23]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "cdbfdb588bac",
+   "la": "[r]Ant.[/r] Vos amíci mei estis, * si fecéritis quæ præcípio vobis, dicit Dóminus.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Vous êtes mes amis, si vous faites ce que je vous commande, dit le Seigneur.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "fe13926731f9",
+   "la": "[r]Ant.[/r] Vos amíci mei estis, si fecéritis quæ præcípio vobis, dicit Dóminus.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] Vous êtes mes amis, si vous faites ce que je vous commande, dit le Seigneur.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "e96bbf1a3bad",
+   "la": "[r]Ant.[/r] Vos amíci mei estis.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Vous êtes mes amis.",
+   "page": "[23]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "a283f56d87b7",
+   "la": "[r]Ant.[/r] Beáti pacífici, * beáti mundo corde: quóniam ipsi Deum vidébunt.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux les pacifiques, bienheureux ceux qui ont le cœur pur : car ce sont eux qui verront Dieu.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "d0a143a015d8",
+   "la": "[r]Ant.[/r] Beáti pacífici, beáti mundo corde: quóniam ipsi Deum vidébunt.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux les pacifiques, bienheureux ceux qui ont le cœur pur : car ce sont eux qui verront Dieu.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "373523df08c2",
+   "la": "[r]Ant.[/r] In patiéntia vestra * possidébitis ánimas vestras.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Dans votre patience vous posséderez vos âmes.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "dae30eb51bc9",
+   "la": "[r]Ant.[/r] In patiéntia vestra possidébitis ánimas vestras.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Dans votre patience vous posséderez vos âmes.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "41bf71b8a9a5",
+   "la": "[r]Ant.[/r] In patiéntia vestra.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Dans votre patience.",
+   "page": "[23]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "11baeacea6ca",
+   "la": "Fratres: Jam non estis hóspites et ádvenæ: sed estis cives Sanctórum et doméstici Dei: superædificáti super fundaméntum Apostolórum, et Prophetárum, ipso summo angulári lápide Christo Jesu.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Frères, vous n'êtes plus des hôtes et des étrangers ; mais vous êtes de la cité des Saints et les familiers de Dieu, surnaturellement édifiés sur le fondement des Apôtres et des Prophètes, dont la suprême pierre angulaire est le Christ Jésus lui-même.",
+   "page": "[23]"
+  },
+  {
+   "la_sha1": "d32bfc034fee",
+   "la": "Exsúltet orbis gáudiis:\nCælum resúltet láudibus:\nApostolórum glóriam\nTellus et astra cóncinunt.",
+   "heure": "laudes, vêpres",
+   "fr": "Que l'univers exulte de joie,\nQue le ciel résonne de louanges ;\nLa gloire des Apôtres\nPar la terre et les astres est chantée.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "f8a5fe6090b1",
+   "la": "Vos sæculórum júdices,\nEt vera mundi lúmina:\nVotis precámur córdium,\nAudíte voces súpplicum.",
+   "heure": "laudes, vêpres",
+   "fr": "O vous, juges des siècles,\nEt vraies lumières du monde,\nDes vœux de nos cœurs qui vous prient,\nEntendez les voix suppliantes.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "94b3dfb4624b",
+   "la": "Qui templa cæli cláuditis,\nSerásque verbo sólvitis,\nNos a reátu nóxios\nSolvi jubéte, quǽsumus.",
+   "heure": "laudes, vêpres",
+   "fr": "Vous qui fermez les temples du ciel,\nEt brisez, par la parole, ses clôtures,\nOrdonnez que le lien de nos fautes,\nSoit brisé, nous vous le demandons.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "2821c5e17632",
+   "la": "Præcépta quorum prótinus\nLanguor salúsque séntiunt:\nSanáte mentes lánguidas:\nAugéte nos virtútibus.",
+   "heure": "laudes, vêpres",
+   "fr": "A vos préceptes, sans retard,\nMaladie et santé obéissent.\nGuérissez nos esprits malades ;\nFaites-nous croître en vertus.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "3549b49030c0",
+   "la": "Ut, cum redíbit árbiter\nIn fine Christus sǽculi,\nNos sempitérni gáudii\nConcédat esse cómpotes.",
+   "heure": "laudes, vêpres",
+   "fr": "Afin qu'à son retour comme Juge,\nLe Christ, à la fin des siècles,\nDe l'éternelle joie,\nNous donne la possession.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "81a86f9434e3",
+   "la": "Ut, cum redíbit árbiter\nIn fine Christus sǽculi,\nNos sempitérni gáudii\nConcédat esse cómpotes.\n\nPatri, simúlque Fílio,\nTibíque Sancte Spíritus,\nSicut fuit, sit júgiter\nSæclum per omne glória.",
+   "heure": "laudes, vêpres",
+   "fr": "Afin qu'à son retour comme Juge,\nLe Christ, à la fin des siècles,\nDe l'éternelle joie,\nNous donne la possession.\n\nQu'au Père et en même temps au Fils,\nEt à toi Saint-Esprit,\nComme autrefois ainsi toujours,\nDans tous les siècles, soit la gloire.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "2ef4fec03646",
+   "la": "℣. Annuntiavérunt ópera Dei.",
+   "heure": "laudes, none, vêpres",
+   "fr": "℣. Ils ont annoncé les œuvres de Dieu.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "667493008cf4",
+   "la": "℟. Et facta ejus intellexérunt.",
+   "heure": "laudes, none, vêpres",
+   "fr": "℟. Et ils ont compris ses actes.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "026a9d9b9d3a",
+   "la": "[r]Ant.[/r] Vos qui reliquístis * ómnia, et secúti estis me, céntuplum accipiétis, et vitam ætérnam possidébitis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous qui avez tout quitté et m'avez suivi, vous recevrez le centuple et posséderez la vie éternelle.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "e2868688d85f",
+   "la": "[r]Ant.[/r] Vos qui reliquístis ómnia, et secúti estis me, céntuplum accipiétis, et vitam ætérnam possidébitis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous qui avez tout quitté et m'avez suivi, vous recevrez le centuple et posséderez la vie éternelle.",
+   "page": "[24]"
+  },
+  {
+   "la_sha1": "ff48189ddbe8",
+   "la": "℟.br. In omnem terram * Exívit sonus eórum.",
+   "heure": "tierce",
+   "fr": "℟.br. Par toute la terre * s'en est allée leur voix.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "d6db652e15b8",
+   "la": "℟. In omnem terram * Exívit sonus eórum.",
+   "heure": "tierce",
+   "fr": "℟. Par toute la terre * s'en est allée leur voix.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "0eb6da16e1e6",
+   "la": "℟. Exívit sonus eórum.",
+   "heure": "tierce",
+   "fr": "℟. S'en est allée leur voix.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "ceb20754dd65",
+   "la": "℟. Et in fines orbis terræ verba eórum.",
+   "heure": "matines, laudes, vêpres",
+   "fr": "℟. Et jusqu'aux confins du monde, leur parole.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "ea7ff40746d0",
+   "la": "℣. Et in fines orbis terræ verba eórum.",
+   "heure": "tierce",
+   "fr": "℣. Et jusqu'aux confins du monde, leur parole.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "611880ca661f",
+   "la": "Per manus autem Apostolórum fiébant signa et prodígia multa in plebe.",
+   "heure": "sexte",
+   "fr": "Or par les mains des Apôtres se faisaient beaucoup de miracles et de prodiges dans le peuple.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "8fa9af36f5cc",
+   "la": "℟.br. Constítues eos príncipes * Super omnem terram.",
+   "heure": "sexte",
+   "fr": "℟.br. Vous les mettrez princes * Sur toute la terre.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "9a99982f2c17",
+   "la": "℟. Constítues eos príncipes * Super omnem terram.",
+   "heure": "sexte",
+   "fr": "℟. Vous les mettrez princes * Sur toute la terre.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "05288b27e0c5",
+   "la": "℟. Super omnem terram.",
+   "heure": "sexte",
+   "fr": "℟. Sur toute la terre.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "a867bd5ca008",
+   "la": "Ibant Apóstoli gaudéntes a conspéctu concílii, quóniam digni hábiti sunt pro nómine Jesu contuméliam pati.",
+   "heure": "prime, none",
+   "fr": "Les Apôtres sortaient joyeux du conseil parce qu'ils avaient été jugés dignes de souffrir l'outrage pour le nom de Jésus.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "ec0bef38c8c5",
+   "la": "℟.br. Nimis honoráti sunt * Amíci tui, Deus.",
+   "heure": "none",
+   "fr": "℟.br. Trop honorés sont-ils * Vos amis, ô Dieu.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "46012352f97b",
+   "la": "℟. Nimis honoráti sunt * Amíci tui, Deus.",
+   "heure": "none",
+   "fr": "℟. Trop honorés sont-ils * Vos amis, ô Dieu.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "c4ba12c2b4be",
+   "la": "℟. Amíci tui, Deus.",
+   "heure": "none",
+   "fr": "℟. Vos amis, ô Dieu.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "fe19f24e67f0",
+   "la": "℟. Nimis confortátus est principátus eórum.",
+   "heure": "matines, sexte",
+   "fr": "℟. Étonnamment fort est leur principat.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "6ab315e41f86",
+   "la": "℣. Nimis confortátus est principátus eórum.",
+   "heure": "none",
+   "fr": "℣. Étonnamment fort est leur principat.",
+   "page": "[25]"
+  },
+  {
+   "la_sha1": "e96917ef27a9",
+   "la": "[r]Ant.[/r] Jurávit Dóminus, * et non pœnitébit eum: Tu es sacérdos in ætérnum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur l'a juré et il ne se dédira pas : Tu es prêtre pour toujours.",
+   "page": "[26]"
+  },
+  {
+   "la_sha1": "b65fe321ee1f",
+   "la": "[r]Ant.[/r] Jurávit Dóminus, et non pœnitébit eum: Tu es sacérdos in ætérnum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur l'a juré et il ne se dédira pas : Tu es prêtre pour toujours.",
+   "page": "[26]"
+  },
+  {
+   "la_sha1": "28c802705025",
+   "la": "[r]Ant.[/r] Cóllocet eum * Dóminus cum princípibus pópuli sui.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur le placera avec les princes de son peuple.",
+   "page": "[26]"
+  },
+  {
+   "la_sha1": "12dd3225e823",
+   "la": "[r]Ant.[/r] Cóllocet eum Dóminus cum princípibus pópuli sui.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur le placera avec les princes de son peuple.",
+   "page": "[26]"
+  },
+  {
+   "la_sha1": "fec0a6b4f847",
+   "la": "[r]Ant.[/r] Dirupísti, Dómine, * víncula mea: tibi sacrificábo hóstiam laudis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Vous avez brisé mes liens, Seigneur ; je vous sacrifierai une hostie de louange.",
+   "page": "[27]"
+  },
+  {
+   "la_sha1": "0baa77c9b7cf",
+   "la": "[r]Ant.[/r] Dirupísti, Dómine, víncula mea: tibi sacrificábo hóstiam laudis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Vous avez brisé mes liens, Seigneur ; je vous sacrifierai une hostie de louange.",
+   "page": "[27]"
+  },
+  {
+   "la_sha1": "102ed2c9aaba",
+   "la": "[r]Ant.[/r] Eúntes ibant * et flebant, mitténtes sémina sua.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Ils s'en allaient, s'en allaient pleurant et jetant leur semence.",
+   "page": "[28]"
+  },
+  {
+   "la_sha1": "7ff50443a970",
+   "la": "[r]Ant.[/r] Eúntes ibant et flebant, mitténtes sémina sua.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Ils s'en allaient, s'en allaient pleurant et jetant leur semence.",
+   "page": "[28]"
+  },
+  {
+   "la_sha1": "17de474676fe",
+   "la": "[r]Ant.[/r] Confortátus est * principátus eórum, et honoráti sunt amíci tui, Deus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Il a été solidement établi, leur principat et honorés sont vos amis, ô Dieu.",
+   "page": "[28]"
+  },
+  {
+   "la_sha1": "083bd4cfbf8f",
+   "la": "[r]Ant.[/r] Confortátus est principátus eórum, et honoráti sunt amíci tui, Deus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Il a été solidement établi, leur principat et honorés sont vos amis, ô Dieu.",
+   "page": "[28]"
+  },
+  {
+   "la_sha1": "e95587837889",
+   "la": "[r]Ant.[/r] Estóte fortes in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Soyez courageux dans la guerre, et combattez avec l'antique serpent : et vous recevrez le royaume éternel, alléluia.",
+   "page": "[30]"
+  },
+  {
+   "la_sha1": "201de317b662",
+   "la": "[r]Ant.[/r] Estóte fortes * in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Soyez courageux dans la guerre, et combattez avec l'antique serpent : et vous recevrez le royaume éternel, alléluia.",
+   "page": "[30]"
+  },
+  {
+   "la_sha1": "f3c34cff8a08",
+   "la": "Fundaménta ejus in móntibus sanctis: díligit Dóminus portas Sion. Quare sunt fundaménta Apóstoli et Prophétæ? Quia eórum auctóritas portat infirmitátem nostram. Quare sunt portæ? Quia per ipsos intrámus ad regnum Dei. Prǽdicant enim nobis: et, cum per ipsos intrámus, per Christum intrámus; ipse est enim jánua. Et cum dicúntur duódecim portæ Jerúsalem, et una porta Christus et duódecim portæ Christus, quia in duódecim portis Christus; et ídeo duodenárius númerus Apostolórum. Sacraméntum magnum hujus duodenárii significátio est númeri. Sedébitis, inquit, super duódecim sedes, judicántes duódecim tribus Israël.",
+   "heure": "matines",
+   "fr": "Ses fondements sont sur les montagnes saintes : le Seigneur aime les portes de Sion. Pourquoi sont-ils fondements, les Apôtres et les Prophètes ? Parce que leur autorité soutient notre faiblesse. Pourquoi sont-ils portes ? Parce que c'est par eux que nous entrons dans le royaume de Dieu. Ils nous prêchent, en effet : et, quand nous entrons par eux, nous entrons par le Christ ; car lui-même est la porte d'entrée. Et quand les apôtres sont appelés les douze portes de Jérusalem, l'unique porte est le Christ et les douze portes sont aussi le Christ, parce que dans les douze portes se trouve le Christ ; et c'est pourquoi le nombre douze est celui des apôtres. Grand mystère est la signification de ce nombre douze. Vous siégerez, dit le Christ, sur douze trônes, jugeant les douze tribus d'Israël.",
+   "page": "[30]"
+  },
+  {
+   "la_sha1": "da66255bfe83",
+   "la": "Si duódecim sellæ ibi sunt, non est ubi sédeat tértius décimus Paulus Apóstolus, et non erit quómodo júdicet; et ipse se judicatúrum dixit, non hómines tantum, sed et ángelos. Quos ángelos, nisi apóstatas ángelos? Nescítis, inquit, quia ángelos judicábimus? Respondéret ergo turba: Quid te jactas judicatúrum? Ubi sedébis? Duódecim sedes dixit Dóminus duódecim Apóstolis, unus cécidit Judas, in locum ipsíus sanctus Matthías ordinátus est; implétus est duodenárius númerus sédium. Primo locum invéni, ubi sédeas; et sic te mináre judicatúrum. Duódecim ergo sedes quid sibi velint, videámus. Sacraméntum est cujúsdam universitátis; quia per totum orbem terrárum futúra erat Ecclésia, unde vocátur hoc ædifícium ad Christi compágem.",
+   "heure": "matines",
+   "fr": "S'il n'y a là que douze trônes, il n'en est point où siège le treizième apôtre Paul, et il n'y en aura point où il puisse juger ; cependant lui-même a dit qu'il jugerait non seulement les hommes, mais aussi les anges. Quels anges, sinon les anges apostats ? Ne savez-vous pas, dit-il, que nous jugerons les anges ? La foule pourrait répondre : Pourquoi vous vanter de juger ? Où siégerez-vous ? Douze sièges, a dit le Seigneur, pour douze Apôtres, l'un d'eux, Judas, est tombé, à sa place saint Matthias a été ordonné ; le nombre douze des trônes est complet. D'abord trouvez une place où vous siégerez, et ensuite vous menacerez de juger. Donc ces douze trônes que veulent-ils dire ? voyons-le. C'est le symbole d'une certaine universalité. Parce que par toute la terre l'Église devait se répandre, de là le nom de cet édifice, pour l'assemblage du Christ.",
+   "page": "[31]"
+  },
+  {
+   "la_sha1": "9439052ff910",
+   "la": "Et ídeo, quia úndique venítur ad judicándum, duódecim sedes sunt; sicut, quia úndique intrátur in illam civitátem, duódecim portæ sunt. Non solum ergo illi duódecim et Apóstolus Paulus, sed quotquot judicatúri sunt, propter significatiónem universitátis, ad sedes duódecim pértinent; quemádmodum quotquot intrábunt, ad duódecim portas pértinent. Partes enim mundi quátuor sunt, Oriens, Occidens, Aquilo et Merídies. Istæ quátuor partes assídue nominántur in Scriptúris. Ab istis quátuor ventis, sicut dicit Dóminus in Evangélio, a quátuor ventis se collectúrum eléctos suos; ab ómnibus ergo istis quátuor ventis vocátur Ecclésia. Quómodo vocátur? Undique in Trinitáte vocátur. Non vocátur nisi per baptísmum in nómine Patris, et Fílii, et Spíritus Sancti. Quátuor ergo ter ducta duódecim inveniúntur.",
+   "heure": "matines",
+   "fr": "Et c'est pourquoi, parce que de tous côtés on vient pour juger, il y a douze trônes de même qu'il y a douze portes, parce que c'est de tous côtés qu'on entre dans cette cité. Donc non seulement ces douze et l'apôtre Paul, mais tous ceux qui doivent juger, appartiennent aux douze portes en raison de leur signification d'universalité. En effet, il y a quatre parties du monde : l'Orient, l'Occident, le Nord et le Midi. Ces quatre parties sont nommées fréquemment dans les Écritures. De ces quatre vents, comme dit le Seigneur dans l'Évangile, des quatre vents, il rassemblera ses élus ; c'est donc de tous ces quatre vents qu'est appelée l'Église. Comment est-elle appelée ? De tous côtés elle est appelée dans la Trinité. Elle n'est appelée que par le baptême au nom du Père, et du Fils, et du Saint-Esprit. Donc trois fois quatre nous donne douze.",
+   "page": "[32]"
+  },
+  {
+   "la_sha1": "f63c1b6f7252",
+   "la": "Et justa prorsus retribútio, ut, qui hic pro Christo humánæ glóriam celsitúdinis neglexérunt, illic a Christo júdices glorificáti singuláriter cum eo assídeant qui a sequéndis ejus vestígiis nulla ratióne póterant avélli. Nemo autem putet duódecim tantum Apóstolos, quia pro Juda prævaricánte Matthías eléctus est, tunc esse judicatúros; sicut nec duódecim solæ sunt tribus Israël judicándæ: alióquin tribus Levi, quæ tertiadécima est, injudicáta recédet.",
+   "heure": "matines",
+   "fr": "Et c'est bien juste récompense, que ceux qui auront, ici-bas, méprisé pour le Christ, la gloire de l'humaine grandeur, soient là-haut juges particulièrement glorifiés par le Christ et siègent avec lui, eux que rien n'a pu détourner de suivre ses traces. Mais que personne ne pense cependant que seuls les douze Apôtres, Matthias ayant été élu à la place du traître Judas, seront alors juges, pas plus qu'il n'y aura que douze tribus d'Israël soumises au jugement ; autrement la tribu de Lévi, qui est la treizième se retirerait sans être jugée.",
+   "page": "[33]"
+  },
+  {
+   "la_sha1": "162b7a2161f4",
+   "la": "Et Paulus, qui tertiusdécimus est Apóstolus, judicándi sorte privábitur? cum ipse dicat: Nescítis quóniam ángelos judicábimus, quanto magis sæculária? Sciéndum namque est, omnes, qui ad exémplum Apostolórum, sua reliquérunt ómnia et secúti sunt Christum, júdices cum eo ventúros, sicut étiam omne mortálium genus esse judicándum. Quia enim duodenário sæpe número solet in Scriptúris univérsitas designári, per duódecim sedes Apostolórum ómnium numerósitas judicántium, et, per duódecim tribus Israël, univérsitas eórum qui judicándi sunt, osténditur.",
+   "heure": "matines",
+   "fr": "Et Paul, qui est le treizième Apôtre, sera-t-il privé du droit de juger ? quand lui-même a dit : Ne savez-vous pas que, devant juger les anges, nous jugerons plus encore les choses du siècle ? Car il faut savoir que tous ceux qui, à l'exemple des apôtres, auront quitté tous leurs biens et auront suivi le Christ, ceux-là viendront avec lui en qualité de juges, de même que tout le genre humain sera jugé. En effet, les Écritures usant fréquemment du nombre douze pour signifier l'universalité, les douze trônes des Apôtres désignent la multitude de tous les juges, et, les douze tribus d'Israël, l'universalité de ceux qui doivent être jugés.",
+   "page": "[33]"
+  },
+  {
+   "la_sha1": "b7531d4ffccc",
+   "la": "Homilía sancti Bedæ Venerábilis Presbýteri",
+   "heure": "matines",
+   "fr": "Homélie de saint Bède le Vénérable, prêtre.",
+   "page": "[32]"
+  },
+  {
+   "la_sha1": "fdb3913a79d8",
+   "la": "Perféctus ille est, qui ábiens vendit ómnia quæ habet, et dat paupéribus, ac véniens séquitur Christum; habébit enim thesáurum non deficiéntem in cælis. Unde bene, interrogánte Petro, dixit tálibus Jesus: Amen dico vobis, quod vos qui secúti estis me, in regeneratióne, cum séderit Fílius hóminis in sede majestátis suæ, sedébitis et vos super sedes duódecim, judicántes duódecim tribus Israël. In hac quippe vita pro ejus nómine laborántes, in ália prǽmium speráre dócuit, id est, in regeneratióne; cum vidélicet in vitam immortálem fuérimus resurgéndo regeneráti, qui in vitam cadúcam mortáliter erámus géniti.",
+   "heure": "matines",
+   "fr": "Parfait est celui-là, qui s'en allant vend tout ce qu'il possède, et le donne aux pauvres, puis vient suivre le Christ ; car il aura un trésor inépuisable dans les cieux. D'où, sur l'interrogation de Pierre, la bonne parole de Jésus pour de telles gens : En vérité, je vous le dis, vous qui m'avez suivi, à la régénération, quand le Fils de l'homme sera assis sur le trône de sa gloire, vous aussi vous serez assis sur douze trônes, jugeant les douze tribus d'Israël. En effet, il a appris à ceux qui travaillent dans cette vie en son nom à espérer une récompense dans l'autre, c'est-à-dire, dans la régénération, puisqu'en ressuscitant nous aurons été régénérés pour une vie immortelle, nous qui avons été engendrés à une vie caduque et mortelle.",
+   "page": "[32]"
+  },
+  {
+   "la_sha1": "19e90e731ea3",
+   "la": "Incipit liber Ezechiélis Prophétæ",
+   "heure": "matines",
+   "fr": "Commencement du livre du Prophète Ézéchiel.",
+   "page": "[34]"
+  },
+  {
+   "la_sha1": "4835aab7efbd",
+   "la": "Et factum est in trigésimo anno, in quarto, in quinta mensis, cum essem in médio captivórum juxta flúvium Chobar, apérti sunt cæli, et vidi visiónes Dei.",
+   "heure": "matines",
+   "fr": "La trentième année, le cinquième jour du quatrième mois, comme j'étais au milieu des captifs près du fleuve Chobar, les cieux s'ouvrirent, et je vis des visions divines.",
+   "page": "[34]"
+  },
+  {
+   "la_sha1": "5a63ab2bf56a",
+   "la": "In quinta mensis, ipse est annus quintus transmigratiónis regis Jóachim,",
+   "heure": "matines",
+   "fr": "Le cinquième jour du mois, la cinquième année de la déportation du roi Joachim,",
+   "page": "[34]"
+  },
+  {
+   "la_sha1": "7c5fbe3aaacf",
+   "la": "Factum est verbum Dómini ad Ezechiélem fílium Buzi sacerdótem, in terra Chaldæórum, secus flumen Chobar: et facta est super eum ibi manus Dómini.",
+   "heure": "matines",
+   "fr": "la parole du Seigneur fut adressée à Ézéchiel, fils de Buzi, prêtre, dans le pays des Chaldéens, près du fleuve Chobar, et là, la main du Seigneur fut sur lui.",
+   "page": "[34]"
+  },
+  {
+   "la_sha1": "2a19bd865198",
+   "la": "Et vidi, et ecce ventus túrbinis veniébat ab Aquilóne, et nubes magna, et ignis invólvens, et splendor in circúitu ejus: et de médio ejus, quasi spécies eléctri, id est, de médio ignis:",
+   "heure": "matines",
+   "fr": "Et je vis, et voici qu'un tourbillon de vent venait de l'Aquilon, et une grosse nuée et un globe de feu, et une lumière qui éclatait tout autour ; et au milieu, c'est-à-dire au milieu du feu, il y avait une espèce de métal brillant.",
+   "page": "[34]"
+  },
+  {
+   "la_sha1": "26c236f956fc",
+   "la": "Et in médio ejus similitúdo quátuor animálium, et hic aspéctus eórum, similitúdo hóminis in eis.",
+   "heure": "matines",
+   "fr": "Et au milieu de ce feu apparaissaient quatre animaux, dont l'aspect avait la ressemblance de l'homme.",
+   "page": "[34]"
+  },
+  {
+   "la_sha1": "ebb17831ed83",
+   "la": "Quátuor fácies uni, et quátuor pennæ uni.",
+   "heure": "matines",
+   "fr": "Chacun d'eux avait quatre faces, et chacun quatre ailes.",
+   "page": "[34]"
+  },
+  {
+   "la_sha1": "261fdc947b8b",
+   "la": "Pedes eórum, pedes recti, et planta pedis eórum quasi planta pedis vítuli: et scintíllæ quasi aspéctus æris candéntis.",
+   "heure": "matines",
+   "fr": "Leurs pieds étaient droits, et la plante de leurs pieds était comme la plante du pied d'un veau, et ils étincelaient comme l'airain incandescent.",
+   "page": "[34]"
+  },
+  {
+   "la_sha1": "cf1ef880e6bc",
+   "la": "Et manus hóminis sub pennis eórum, in quátuor pártibus: et fácies et pennas per quátuor partes habébant,",
+   "heure": "matines",
+   "fr": "Il y avait des mains d'hommes sous leurs ailes aux quatre côtés, et ils avaient aux quatre côtés des faces et des ailes.",
+   "page": "[35]"
+  },
+  {
+   "la_sha1": "50fdd83284aa",
+   "la": "Junctǽque erant pennæ eórum altérius ad álterum. Non revertebántur cum incéderent, sed unumquódque ante fáciem suam gradiebátur.",
+   "heure": "matines",
+   "fr": "Les ailes de l'un étaient jointes à celles de l'autre ; ils ne se tournaient pas en marchant, mais chacun d'eux allait devant soi.",
+   "page": "[35]"
+  },
+  {
+   "la_sha1": "abbc36dc0918",
+   "la": "Similitúdo autem vultus eórum, fácies hóminis et fácies leónis a dextris ipsórum quátuor, fácies autem bovis a sinístris ipsórum quátuor, et fácies áquilæ désuper ipsórum quátuor.",
+   "heure": "matines",
+   "fr": "Quant à l'apparence de leurs visages, ils avaient les quatre une face d'homme, une face de lion à leur droite, et une face de bœuf à leur gauche, et une face d'aigle au-dessus d'eux quatre.",
+   "page": "[35]"
+  },
+  {
+   "la_sha1": "28e15f6c9b21",
+   "la": "Fácies eórum et pennæ eórum exténtæ désuper: duæ pennæ singulórum jungebántur, et duæ tegébant córpora eórum:",
+   "heure": "matines",
+   "fr": "Leurs faces et leurs ailes s'étendaient en haut ; deux de leurs ailes se joignaient et deux couvraient leurs corps.",
+   "page": "[35]"
+  },
+  {
+   "la_sha1": "f93c15fbc856",
+   "la": "Et unumquódque eórum coram fácie sua ambulábat: ubi erat ímpetus spíritus, illuc gradiebántur, nec revertebántur cum ambulárent.",
+   "heure": "matines",
+   "fr": "Chacun d'eux marchait devant soi ; ils allaient où l'esprit les poussait, et ils ne se retournaient point en marchant.",
+   "page": "[35]"
+  },
+  {
+   "la_sha1": "4e369e191d7f",
+   "la": "De Expositióne sancti Gregórii Papæ super Ezechiélem Prophétam",
+   "heure": "matines",
+   "fr": "De l'Exposition de saint Grégoire, Pape, sur le Prophète Ézéchiel.",
+   "page": "[35]"
+  },
+  {
+   "la_sha1": "1711503ac9aa",
+   "la": "Léctio sancti Evangélii secúndum Lucam",
+   "heure": "matines",
+   "fr": "Lecture du saint Évangile selon saint Luc.",
+   "page": "[37]"
+  },
+  {
+   "la_sha1": "9aa9bbc95198",
+   "la": "Léctio sancti Evangélii secúndum Lucam.",
+   "heure": "matines",
+   "fr": "Lecture du saint Évangile selon saint Luc.",
+   "page": "[37]"
+  },
+  {
+   "la_sha1": "39850c04d634",
+   "la": "Lectio sancti Evangelii secundum Lucam",
+   "heure": "matines",
+   "fr": "Lecture du saint Évangile selon saint Luc.",
+   "page": "[37]"
+  },
+  {
+   "la_sha1": "dc2f05a47319",
+   "la": "In illo témpore: Designávit Dóminus et álios septuagínta duos: et misit illos binos ante fáciem suam, in omnem civitátem et locum, quo erat ipse ventúrus. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là : le Seigneur désigna encore soixante-douze autres disciples, et les envoya deux à deux devant lui dans toutes les villes et les lieux où il devait venir lui-même. Et le reste.",
+   "page": "[37]"
+  },
+  {
+   "la_sha1": "7428b09dc1db",
+   "la": "Dóminus et Salvátor noster, fratres caríssimi, aliquándo nos sermónibus, aliquándo vero opéribus ádmonet. Ipsa étenim facta ejus præcépta sunt: quia dum áliquid tácitus facit, quid ágere debeámus innotéscit. Ecce enim binos in prædicatiónem discípulos mittit: quia duo sunt præcépta caritátis, Dei vidélicet amor, et próximi: et minus quam inter duos cáritas habéri non potest. Nemo enim próprie ad semetípsum habére caritátem dícitur: sed diléctio in álterum tendit, ut cáritas esse possit.",
+   "heure": "matines",
+   "fr": "Notre-Seigneur et Sauveur, Frères très chers, nous instruit, tantôt par des paroles et tantôt par des œuvres. Car ses actes eux-mêmes sont des leçons. En effet, tout en agissant sans rien dire, il nous apprend ce que nous devons faire. Voici qu'en effet, il envoie ses disciples deux à deux pour la prédication : parce qu'il y a deux préceptes de la charité, l'amour de Dieu et celui du prochain : et il faut être au moins deux pour qu'il puisse y avoir charité. Car à proprement parler personne n'a de charité pour soi-même : mais l'amour tend vers autrui, pour qu'il puisse être charité.",
+   "page": "[37]"
+  },
+  {
+   "la_sha1": "e68a8f3f48d8",
+   "la": "Ecce enim binos ad prædicándum discípulos Dóminus mittit: quátenus hoc nobis tácitus ínnuat, quia qui caritátem erga álterum non habet, prædicatiónis offícium suscípere nullátenus debet. Bene autem dícitur, quia misit eos ante fáciem suam in omnem civitátem et locum, quo erat ipse ventúrus. Prædicatóres enim suos Dóminus séquitur: quia prædicátio prǽvenit, et tunc ad mentis nostræ habitáculum Dóminus venit, quando verba exhortatiónis præcúrrunt: atque per hoc véritas in mente suscípitur.",
+   "heure": "matines",
+   "fr": "Voici donc que le Seigneur envoie deux à deux ses disciples pour prêcher, nous insinuant tacitement que celui qui n'a point de charité à l'égard d'autrui ne doit en aucune manière assumer le ministère de la prédication. Avec raison aussi il est dit qu'il les a envoyés devant sa face dans toute cité et localité où il devait venir. Car le Seigneur suit ses prédicateurs : parce que la prédication devance, et alors au sanctuaire de notre âme le Seigneur vient habiter, quand les paroles de l'exhortation ont précédé : et que, de cette façon, la vérité est reçue dans l'âme.",
+   "page": "[38]"
+  },
+  {
+   "la_sha1": "0d28116131e6",
+   "la": "Hinc namque eísdem prædicatóribus Isaías dicit: Paráte viam Dómini, rectas fácite sémitas Dei nostri. Hinc fíliis Psalmísta ait: Iter fácite ei, qui ascéndit super occásum. Super occásum namque Dóminus ascéndit: quia unde in passióne occúbuit, inde majórem suam glóriam resurgéndo manifestávit. Super occásum vidélicet ascéndit; quia mortem quam pértulit, resurgéndo calcávit. Ei ergo qui ascéndit super occásum, iter fácimus, cum nos ejus glóriam vestris méntibus prædicámus, ut eas et ipse post véniens, per amóris sui præséntiam illústret.",
+   "heure": "matines",
+   "fr": "Voilà pourquoi Isaïe a dit aux mêmes prédicateurs : Préparez les voies du Seigneur, rendez droits les sentiers de notre Dieu. De là, cette parole du Psalmiste aux enfants de Dieu : Faites un chemin à celui qui monte sur le couchant. C'est bien sur le couchant que le Seigneur est monté, car c'est du fait de s'être couché dans la passion, qu'il s'est manifesté plus glorieux en ressuscitant. Il est vraiment monté sur le couchant ; parce que cette mort qu'il a soufferte, en ressuscitant il l'a écrasée. A celui donc qui est monté sur le couchant, nous faisons un chemin, quand nous prêchons sa gloire à vos âmes afin que lui-même venant ensuite, les illumine par la présence de son amour.",
+   "page": "[38]"
+  },
+  {
+   "la_sha1": "408a12429f60",
+   "la": "Stabunt justi in magna constántia advérsus eos qui se angustiavérunt et qui abstulérunt labóres eórum.",
+   "heure": "vêpres",
+   "fr": "Les justes se lèveront en grande assurance contre ceux qui les ont mis dans l'angoisse et leur ont ravi le fruit de leurs travaux.",
+   "page": "[39]"
+  },
+  {
+   "la_sha1": "408a12429f60",
+   "la": "Stabunt justi in magna constántia advérsus eos qui se angustiavérunt et qui abstulérunt labóres eórum.",
+   "heure": "laudes, tierce",
+   "fr": "Ils se lèveront, les justes, en grande assurance, contre ceux qui les ont mis dans l'angoisse et leur ont enlevé le fruit de leurs travaux.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "88f6e2206324",
+   "la": "Tristes erant Apóstoli\nDe Christi acérbo fúnere,\nQuem morte crudelíssima\nServi necárant ímpii.",
+   "heure": "matines, vêpres",
+   "fr": "Tristes étaient les Apôtres,\nDu deuil amer du Christ,\nQue par un très cruel supplice,\nD'impies serviteurs avaient tué.",
+   "page": "[39]"
+  },
+  {
+   "la_sha1": "607d2178a285",
+   "la": "Sermóne verax Angelus\nMuliéribus prædíxerat:\nMox ore Christus gáudium\nGregi feret fidélium.",
+   "heure": "matines, vêpres",
+   "fr": "La parole de l'Ange de vérité\nAvait annoncé aux femmes,\nQue de sa bouche le Christ allait apporter\nLa joie au troupeau fidèle.",
+   "page": "[39]"
+  },
+  {
+   "la_sha1": "36e0093a6e57",
+   "la": "Ad ánxios Apóstolos\nCurrunt statim dum núntiæ,\nIllæ micántis óbvia\nChristi tenent vestígia.",
+   "heure": "matines, vêpres",
+   "fr": "Tandis qu'aux Apôtres anxieux,\nElles courent hâtives messagères,\nVoilà qu'elles rencontrent l'éclat\nDu Christ dont elles touchent les pieds.",
+   "page": "[39]"
+  },
+  {
+   "la_sha1": "2224ac0cd908",
+   "la": "Galilǽæ ad alta móntium\nSe cónferunt Apóstoli,\nJesúque, voti cómpotes,\nAlmo beántur lúmine.",
+   "heure": "matines, vêpres",
+   "fr": "Vers les hauteurs de Galilée,\nS'en vont ensemble les Apôtres,\nEt Jésus, comblant leur vœu,\nPar sa féconde lumière, les rend heureux.",
+   "page": "[40]"
+  },
+  {
+   "la_sha1": "8eb9835f05c4",
+   "la": "Ut sis perénne méntibus\nPaschále, Jesu, gáudium,\nA morte dira críminum\nVitæ renátos líbera.\n\nDeo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
+   "heure": "matines",
+   "fr": "Pour être toujours à leurs cœurs,\nLeur joie pascale, ô Jésus,\nDe la mort cruelle du péché,\nDélivre les régénérés.\n\nQu'à Dieu le Père soit la gloire\nEt au Fils qui d'entre les morts,\nEst ressuscité, ainsi qu'au Paraclet,\nDans les siècles éternels.",
+   "page": "[40]"
+  },
+  {
+   "la_sha1": "ab8917f7dbc7",
+   "la": "Ut sis perénne méntibus\nPaschále Jesu gáudium;\nA morte dira críminum\nVitæ renátos líbera.\n\nDeo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
+   "heure": "matines, vêpres",
+   "fr": "Pour être toujours à leurs cœurs,\nLeur joie pascale, ô Jésus,\nDe la mort cruelle du péché,\nDélivre les régénérés.\n\nQu'à Dieu le Père soit la gloire\nEt au Fils qui d'entre les morts,\nEst ressuscité, ainsi qu'au Paraclet,\nDans les siècles éternels.",
+   "page": "[40]"
+  },
+  {
+   "la_sha1": "3a2f1310c110",
+   "la": "℣. Sancti et justi in Dómino gaudéte, allelúja.",
+   "heure": "matines, laudes, vêpres",
+   "fr": "℣. Saints et justes, réjouissez-vous dans le Seigneur, alléluia.",
+   "page": "[40]"
+  },
+  {
+   "la_sha1": "cfe11d3b67c6",
+   "la": "℟. Vos elégit Deus in hereditátem sibi, allelúja.",
+   "heure": "matines, laudes, vêpres",
+   "fr": "℟. Dieu vous a choisis pour son héritage, alléluia.",
+   "page": "[40]"
+  },
+  {
+   "la_sha1": "4dea70cae6c9",
+   "la": "[r]Ant.[/r] Regem Apostolórum Dóminum, * Veníte, adorémus, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au Seigneur, Roi des Apôtres, * Venez, offrons l'adoration. Alléluia.",
+   "page": "[41]"
+  },
+  {
+   "la_sha1": "ebe179b2f99a",
+   "la": "[r]Ant.[/r] Exsúltent in Dómino sancti, * Allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Qu'ils exultent dans le Seigneur, les Saints. * Alléluia.",
+   "page": "[41]"
+  },
+  {
+   "la_sha1": "5981c24c0eba",
+   "la": "Christo profúsum sánguinem,\nEt Mártyrum victórias,\nDignámque cælo láuream\nLætis sequámur vócibus.",
+   "heure": "matines",
+   "fr": "Au sang répandu par le Christ,\nAux victoires des Martyrs\nA leur triomphe mérité du ciel\nDonnons l'hommage de voix joyeuses.",
+   "page": "[41]"
+  },
+  {
+   "la_sha1": "a8f48daeb579",
+   "la": "Terróre victo sǽculi,\nPœnísque spretis córporis,\nMortis sacræ compéndio\nVitam beátam póssident.",
+   "heure": "matines",
+   "fr": "Vainqueurs de la crainte du siècle,\nDédaigneux des peines du corps,\nPar le court chemin d'une sainte mort,\nIls ont acquis vie bienheureuse.",
+   "page": "[41]"
+  },
+  {
+   "la_sha1": "fdb470e37c5c",
+   "la": "Tradúntur igni Mártyres,\nEt bestiárum déntibus;\nArmáta sævit úngulis\nTortóris insáni manus.",
+   "heure": "matines",
+   "fr": "Ils sont livrés au feu, les Martyrs\nEt aux dents des bêtes ;\nElle sévit armée d'ongles de fer,\nLa main d'un bourreau furieux.",
+   "page": "[41]"
+  },
+  {
+   "la_sha1": "88ebdc55ece2",
+   "la": "Nudáta pendent víscera,\nSanguis sacrátus fúnditur;\nSed pérmanent immóbiles,\nVitæ perénnis grátia.",
+   "heure": "matines",
+   "fr": "A nu pendent leurs entrailles,\nLeur sang sacré est répandu ;\nMais ils demeurent inébranlables\nEn vue de la vie éternelle.",
+   "page": "[41]"
+  },
+  {
+   "la_sha1": "090527c74ef8",
+   "la": "Te nunc, Redémptor, quǽsumus,\nUt mártyrum consórtio\nJungas precántes sérvulos\nIn sempitérna sǽcula.",
+   "heure": "matines",
+   "fr": "Et maintenant, Rédempteur, nous demandons,\nQu'à la société des Martyrs\nTu joignes tes petits serviteurs en prière\nPour les siècles éternels.",
+   "page": "[41]"
+  },
+  {
+   "la_sha1": "8ef27a551c2d",
+   "la": "[r]Ant.[/r] Stabunt justi * in magna constántia advérsus eos, qui se angustiavérunt, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les justes se lèveront en grande assurance contre ceux qui les ont mis dans l'angoisse, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "51ad4b64901e",
+   "la": "[r]Ant.[/r] Stabunt justi in magna constántia advérsus eos, qui se angustiavérunt, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les justes se lèveront en grande assurance contre ceux qui les ont mis dans l'angoisse, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "694c4c9a97d0",
+   "la": "℟. Beátus vir qui métuit Dóminum, allelúja:",
+   "heure": "matines",
+   "fr": "℟. Bienheureux l'homme qui révère le Seigneur, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "eb3a768c895e",
+   "la": "* In mandátis ejus cupit nimis, allelúja, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "* Aux divins commandements, il prend grande complaisance, alléluia, alléluia, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "bd3cf29bb264",
+   "la": "℟. In mandátis ejus cupit nimis, allelúja, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Aux divins commandements, il prend grande complaisance, alléluia, alléluia, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "ac1bf7a35f6d",
+   "la": "℣. Glória et divítiæ in domo ejus, et justítia ejus manet in sǽculum sǽculi.",
+   "heure": "matines",
+   "fr": "℣. Gloire et richesses sont en sa maison, et sa justice demeure dans les siècles des siècles.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "fd8a321524f9",
+   "la": "℟. Tristítia vestra, allelúja,",
+   "heure": "matines",
+   "fr": "℟. Votre tristesse, alléluia,",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "23f41d8d5699",
+   "la": "* Convertétur in gáudium, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "* se changera en joie, alléluia, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "b2a2ccd93eca",
+   "la": "℟. Convertétur in gáudium, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Se changera en joie, alléluia, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "0a9eef6aa0b0",
+   "la": "℣. Mundus autem gaudébit, vos vero contristabímini, sed tristítia vestra.",
+   "heure": "matines",
+   "fr": "℣. Tandis que le monde se réjouira, vous serez tristes, mais votre tristesse.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "83678256b407",
+   "la": "℟. Pretiósa in conspéctu Dómini, allelúja,",
+   "heure": "matines",
+   "fr": "℟. Elle a du prix au regard du Seigneur, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "601c348a8ac8",
+   "la": "* Mors Sanctórum ejus, allelúja.",
+   "heure": "matines",
+   "fr": "* La mort de ses Saints, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "a89943c0d956",
+   "la": "℟. Mors Sanctórum ejus, allelúja.",
+   "heure": "matines, laudes, none, vêpres",
+   "fr": "℟. La mort de ses Saints, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "cb05f0dabcd8",
+   "la": "℣. Custódit Dóminus ómnia ossa eórum, unum ex his non conterétur.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur garde tous leurs os, pas un seul ne sera brisé.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "21d5adadefc4",
+   "la": "[r]Ant.[/r] Ecce * quómodo computáti sunt inter fílios Dei, et inter sanctos sors illórum est, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Voyez comment ils ont été comptés parmi les fils de Dieu, et partagent le sort des Saints, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "e57c3b59cec4",
+   "la": "[r]Ant.[/r] Ecce quómodo computáti sunt inter fílios Dei, et inter sanctos sors illórum est, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Voyez comment ils ont été comptés parmi les fils de Dieu, et partagent le sort des Saints, alléluia.",
+   "page": "[42]"
+  },
+  {
+   "la_sha1": "888736c9b80a",
+   "la": "℣. Lux perpétua lucébit Sanctis tuis, Dómine, allelúja.",
+   "heure": "matines, tierce",
+   "fr": "℣. Une lumière perpétuelle brillera pour vos Saints, Seigneur, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "6f994aeeb7d1",
+   "la": "℟. Et ætérnitas témporum, allelúja.",
+   "heure": "matines, tierce",
+   "fr": "℟. Et une éternité de jours, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "51a804bd30d3",
+   "la": "℟. Lux perpétua lucébit Sanctis tuis, Dómine,",
+   "heure": "matines",
+   "fr": "℟. Une lumière perpétuelle brillera pour vos Saints, Seigneur.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "470abd480003",
+   "la": "* Et ætérnitas témporum, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "* Et une éternité de jours, alléluia, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "3a14490b2a7e",
+   "la": "℟. Et ætérnitas témporum, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et une éternité de jours, alléluia, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "60b278e6b621",
+   "la": "℣. Lætítia sempitérna erit super cápita eórum: gáudium et exsultatiónem obtinébunt.",
+   "heure": "matines",
+   "fr": "℣. Une allégresse éternelle sera sur leurs têtes ; ils obtiendront joie et exultation.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "e8bf45b76a7b",
+   "la": "℟. Virtúte magna reddébant Apóstoli,",
+   "heure": "matines",
+   "fr": "℟. Avec une grande force les Apôtres rendaient",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "f24fd59033fb",
+   "la": "℟. Virtúte magna reddébant Apóstoli",
+   "heure": "matines",
+   "fr": "℟. Avec une grande force les Apôtres rendaient",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "7e3986b91960",
+   "la": "* Testimónium resurrectiónis Jesu Christi Dómini nostri, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "* témoignage à la résurrection de Jésus-Christ Notre-Seigneur, alléluia, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "d9a8f970fa28",
+   "la": "℟. Testimónium resurrectiónis Jesu Christi Dómini nostri, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Témoignage à la résurrection de Jésus-Christ Notre-Seigneur, alléluia, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "cb0f033729e5",
+   "la": "℣. Repléti quidem Spíritu Sancto loquebántur cum fidúcia verbum Dei.",
+   "heure": "matines",
+   "fr": "℣. Remplis en vérité de l'Esprit-Saint, ils prêchaient avec confiance la parole de Dieu.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "34a820d006e4",
+   "la": "℣. Repléti quidem Spíritu Sancto, loquebántur cum fidúcia verbum Dei.",
+   "heure": "matines",
+   "fr": "℣. Remplis en vérité de l'Esprit-Saint, ils prêchaient avec confiance la parole de Dieu.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "7ba7e2da4773",
+   "la": "℟. Isti sunt agni novélli, qui annuntiavérunt, allelúja: modo venérunt ad fontes,",
+   "heure": "matines",
+   "fr": "℟. Voici les agnelets tout nouveaux, qui ont porté le message, alléluia, maintenant ils sont arrivés aux sources de la vie.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "bc0edad0d40f",
+   "la": "℟. Isti sunt agni novélli, qui annuntiavérunt, allelúja, modo venérunt ad fontes,",
+   "heure": "matines",
+   "fr": "℟. Voici les agnelets tout nouveaux, qui ont porté le message, alléluia, maintenant ils sont arrivés aux sources de la vie.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "67d14abe3fd6",
+   "la": "* Repléti sunt claritáte, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "* Ils sont remplis de clarté, alléluia, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "dc910257b086",
+   "la": "℟. Repléti sunt claritáte, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Ils sont remplis de clarté, alléluia, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "ae6e8a97894c",
+   "la": "℣. In conspéctu Agni amícti sunt stolis albis, et palmæ in mánibus eórum.",
+   "heure": "matines",
+   "fr": "℣. En présence de l'Agneau, ils ont été revêtus de blanches robes, et des palmes sont dans leurs mains.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "a0228d801604",
+   "la": "[r]Ant.[/r] Lux perpétua * lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.",
+   "heure": "matines, vêpres",
+   "fr": "[r]Ant.[/r] Une lumière perpétuelle brillera pour vos Saints, Seigneur, et une éternité de jours, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "44791470e1a7",
+   "la": "[r]Ant.[/r] Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.",
+   "heure": "matines, laudes, vêpres",
+   "fr": "[r]Ant.[/r] Une lumière perpétuelle brillera pour vos Saints, Seigneur, et une éternité de jours, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "619e29926237",
+   "la": "[r]Ant.[/r] Lux perpétua.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Une lumière perpétuelle.",
+   "page": "[43]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "73f94bfb5a4b",
+   "la": "℣. Lætítia sempitérna super cápita eórum, allelúja.",
+   "heure": "matines, sexte",
+   "fr": "℣. Une allégresse éternelle sera sur leurs têtes, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "8792fd693992",
+   "la": "℟. Gáudium et exsultatiónem obtinébunt, allelúja.",
+   "heure": "matines, sexte",
+   "fr": "℟. Ils obtiendront joie et exultation, alléluia.",
+   "page": "[43]"
+  },
+  {
+   "la_sha1": "775d2de3248a",
+   "la": "℟. Ego sum vitis vera, et vos pálmites:",
+   "heure": "matines",
+   "fr": "℟. Je suis la vraie vigne, et vous, les sarments,",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "b3a4cd0bff7e",
+   "la": "* Qui manet in me, et ego in eo, hic fert fructum multum, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "* Qui demeure en moi et moi en lui, celui-là porte beaucoup de fruit, alléluia, alléluia.",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "e796f9102135",
+   "la": "℟. Qui manet in me, et ego in eo, hic fert fructum multum, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Qui demeure en moi et moi en lui, celui-là porte beaucoup de fruit, alléluia, alléluia.",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "381c2145d58a",
+   "la": "℣. Sicut diléxit me Pater, et ego diléxi vos.",
+   "heure": "matines",
+   "fr": "℣. Comme mon Père m'a aimé, ainsi je vous ai aimés.",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "3faa445b91c4",
+   "la": "℟. Cándidi facti sunt Nazarǽi ejus, allelúja: splendórem Deo dedérunt, allelúja:",
+   "heure": "matines",
+   "fr": "℟. Éclatants de blancheur sont devenus ses Nazaréens, alléluia ; splendide a été l'hommage qu'à Dieu ils ont donné, alléluia :",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "d18e332f8f40",
+   "la": "* Et sicut lac coaguláti sunt, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "* Et comme le lait, ils sont masse blanche, alléluia, alléluia.",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "21593ebe4da6",
+   "la": "℟. Et sicut lac coaguláti sunt, allelúja, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et comme le lait, ils sont masse blanche, alléluia, alléluia.",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "a9a810fbf856",
+   "la": "℣. Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo, sapphíro pulchrióres.",
+   "heure": "matines",
+   "fr": "℣. Plus blancs que neige, plus nets que du lait, plus roses que du vieil ivoire, plus beaux que le saphir.",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "b7c3db0e8086",
+   "la": "[r]Ant.[/r] Sancti tui, * Dómine, florébunt sicut lílium, allelúja: et sicut odor bálsami erunt ante te, allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Vos Saints, Seigneur, fleuriront comme le lis, alléluia : et comme une odeur de baume, ainsi seront-ils devant vous, alléluia.",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "33a3b90ab1c9",
+   "la": "[r]Ant.[/r] Sancti tui, Dómine, florébunt sicut lílium, allelúja: et sicut odor bálsami erunt ante te, allelúja.",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] Vos Saints, Seigneur, fleuriront comme le lis, alléluia : et comme une odeur de baume, ainsi seront-ils devant vous, alléluia.",
+   "page": "[44]"
+  },
+  {
+   "la_sha1": "2a62ba491476",
+   "la": "[r]Ant.[/r] In cæléstibus regnis * Sanctórum habitátio est, allelúja: et in ætérnum réquies eórum, allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Aux célestes royaumes est l'habitation des Saints ; et éternel est leur repos, alléluia.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "7f9072027572",
+   "la": "[r]Ant.[/r] In cæléstibus regnis Sanctórum habitátio est, allelúja: et in ætérnum réquies eórum, allelúja.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Aux célestes royaumes est l'habitation des Saints ; et éternel est leur repos, alléluia.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "faf572a49028",
+   "la": "[r]Ant.[/r] In cæléstibus regnis.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Aux célestes royaumes.",
+   "page": "[45]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "9c4fe46e7e9d",
+   "la": "[r]Ant.[/r] In velaménto * clamábant Sancti tui, Dómine, allelúja, allelúja, allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Sous le voile, vos Saints criaient, Seigneur, alléluia, alléluia, alléluia.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "366e676e5bcd",
+   "la": "[r]Ant.[/r] In velaménto clamábant Sancti tui, Dómine, allelúja, allelúja, allelúja.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] Sous le voile, vos Saints criaient, Seigneur, alléluia, alléluia, alléluia.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "565471d1e7d5",
+   "la": "[r]Ant.[/r] In velaménto.",
+   "heure": "laudes, sexte",
+   "fr": "[r]Ant.[/r] Sous le voile.",
+   "page": "[45]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "de31bf4f269c",
+   "la": "[r]Ant.[/r] Spíritus et ánimæ * justórum hymnum dícite Deo nostro, allelúja, allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Esprits et âmes des justes, dites une hymne à notre Dieu, alléluia, alléluia.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "a71e7240da46",
+   "la": "[r]Ant.[/r] Spíritus et ánimæ justórum hymnum dícite Deo nostro, allelúja, allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Esprits et âmes des justes, dites une hymne à notre Dieu, alléluia, alléluia.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "a922a5d88480",
+   "la": "[r]Ant.[/r] Fulgébunt justi * sicut sol in conspéctu Dei, allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Ils brilleront, les justes, comme le soleil, en présence de Dieu, alléluia.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "5c4c9aa5b62e",
+   "la": "[r]Ant.[/r] Fulgébunt justi sicut sol in conspéctu Dei, allelúja.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Ils brilleront, les justes, comme le soleil, en présence de Dieu, alléluia.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "7204d05dd807",
+   "la": "[r]Ant.[/r] Fulgébunt justi.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Ils brilleront, les justes.",
+   "page": "[45]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "cf5eaff98a81",
+   "la": "Paschále mundo gáudium\nSol núntiat formósior,\nCum luce fulgéntem nova\nJesum vident Apóstoli.",
+   "heure": "laudes",
+   "fr": "Au monde, la joie pascale,\nPar un plus beau soleil est annoncée :\nRayonnant d'une lumière nouvelle,\nJésus apparaît aux Apôtres.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "5b3eb927afff",
+   "la": "In carne Christi vúlnera\nMicáre tamquam sídera\nMirántur, et quidquid vident\nTestes fidéles prǽdicant.",
+   "heure": "laudes",
+   "fr": "Dans la chair du Christ, ses plaies,\nÉtincelantes comme des étoiles,\nFont leur admiration, et ce qu'ils voient,\nTémoins fidèles, ils le prêchent.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "0c64f3b3455a",
+   "la": "Rex Christe clementíssime,\nTu corda nostra pósside:\nUt lingua grates débitas\nTuo repéndat nómini.",
+   "heure": "laudes",
+   "fr": "O Christ, Roi très clément,\nPrends possession de nos cœurs,\nPour que par notre langue, les grâces qui te sont dues,\nSoient rendues à ton nom.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "8eb9835f05c4",
+   "la": "Ut sis perénne méntibus\nPaschále, Jesu, gáudium,\nA morte dira críminum\nVitæ renátos líbera.\n\nDeo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
+   "heure": "laudes",
+   "fr": "Pour être toujours à leurs cœurs,\nLeur joie pascale, ô Jésus,\nDe la mort cruelle du péché,\nDélivre les régénérés.\n\nQu'à Dieu le Père soit la gloire,\nEt au Fils qui d'entre les morts,\nEst ressuscité, ainsi qu'au Paraclet,\nDans les siècles des siècles.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "ab8917f7dbc7",
+   "la": "Ut sis perénne méntibus\nPaschále Jesu gáudium;\nA morte dira críminum\nVitæ renátos líbera.\n\nDeo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
+   "heure": "laudes",
+   "fr": "Pour être toujours à leurs cœurs,\nLeur joie pascale, ô Jésus,\nDe la mort cruelle du péché,\nDélivre les régénérés.\n\nQu'à Dieu le Père soit la gloire,\nEt au Fils qui d'entre les morts,\nEst ressuscité, ainsi qu'au Paraclet,\nDans les siècles des siècles.",
+   "page": "[45]"
+  },
+  {
+   "la_sha1": "16dd68132e69",
+   "la": "℣. Pretiósa in conspéctu Dómini, allelúja.",
+   "heure": "laudes",
+   "fr": "℣. Elle a du prix, au regard du Seigneur, alléluia.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "16dd68132e69",
+   "la": "℣. Pretiósa in conspéctu Dómini, allelúja.",
+   "heure": "none, vêpres",
+   "fr": "℣. Elle a du prix au regard du Seigneur, alléluia.",
+   "page": "[47]"
+  },
+  {
+   "la_sha1": "3b08163fa893",
+   "la": "[r]Ant.[/r] Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Filles de Jérusalem, venez et voyez les Martyrs avec les couronnes dont les a couronnés le Seigneur, au jour de fête et d'allégresse, alléluia, alléluia.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "0ed38e6b35e1",
+   "la": "[r]Ant.[/r] Fíliæ Jerúsalem, * veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Filles de Jérusalem, venez et voyez les Martyrs avec les couronnes dont les a couronnés le Seigneur, au jour de fête et d'allégresse, alléluia, alléluia.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "9a72abf016da",
+   "la": "[r]Ant.[/r] Fíliæ Jerúsalem.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Filles de Jérusalem.",
+   "page": "[46]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "7d47918311f7",
+   "la": "℟.br. Sancti et justi in Dómino gaudéte, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟.br. Saints et justes, réjouissez-vous dans le Seigneur, * alléluia, alléluia.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "f81b2ae93fb2",
+   "la": "℟. Sancti et justi in Dómino gaudéte, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Saints et justes, réjouissez-vous dans le Seigneur, * alléluia, alléluia.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "8e602e0e760b",
+   "la": "℣. Vos elégit Deus in hereditátem sibi.",
+   "heure": "tierce",
+   "fr": "℣. Dieu vous a choisis pour son héritage.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "ff1f2d9971e9",
+   "la": "Ecce quómodo computáti sunt inter fílios Dei, et inter sanctos sors illórum est.",
+   "heure": "matines, sexte",
+   "fr": "Voyez comme ils sont comptés parmi les fils de Dieu et partagent le sort des Saints.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "a484c124cdb6",
+   "la": "℟.br. Lux perpétua lucébit Sanctis tuis, Dómine, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟.br. Une lumière perpétuelle brillera pour vos Saints, Seigneur, * Alléluia, alléluia.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "300e1da805c0",
+   "la": "℟. Lux perpétua lucébit Sanctis tuis, Dómine, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Une lumière perpétuelle brillera pour vos Saints, Seigneur, * Alléluia, alléluia.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "5eac2394f366",
+   "la": "℣. Et ætérnitas témporum.",
+   "heure": "sexte",
+   "fr": "℣. Et une éternité de jours.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "d01542d4eeca",
+   "la": "Scimus quóniam diligéntibus Deum ómnia cooperántur in bonum, iis qui secúndum propósitum vocáti sunt sancti.",
+   "heure": "prime, none",
+   "fr": "Nous savons que tout sert au bien de ceux qui aiment Dieu, de ceux qui selon son dessein ont été appelés à la sainteté.",
+   "page": "[47]"
+  },
+  {
+   "la_sha1": "967e60c9890b",
+   "la": "℟.br. Lætítia sempitérna super cápita eórum, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟.br. Une allégresse éternelle sera sur leurs têtes. * Alléluia, alléluia.",
+   "page": "[47]"
+  },
+  {
+   "la_sha1": "65e77d3e4e44",
+   "la": "℟. Lætítia sempitérna super cápita eórum, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. Une allégresse éternelle sera sur leurs têtes. * Alléluia, alléluia.",
+   "page": "[47]"
+  },
+  {
+   "la_sha1": "d379dbc7bf07",
+   "la": "℣. Gáudium et exsultatiónem obtinébunt.",
+   "heure": "none",
+   "fr": "℣. Ils obtiendront joie et exultation.",
+   "page": "[47]"
+  },
+  {
+   "la_sha1": "1b4a672349cd",
+   "la": "[r]Ant.[/r] Sancti et justi in Dómino gaudéte, allelúja: vos elégit Deus in hereditátem sibi, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Saints et justes réjouissez-vous dans le Seigneur, alléluia ; Dieu vous a choisis pour son héritage, alléluia.",
+   "page": "[47]"
+  },
+  {
+   "la_sha1": "9d08b91a5263",
+   "la": "[r]Ant.[/r] Sancti et justi * in Dómino gaudéte, allelúja: vos elégit Deus in hereditátem sibi, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Saints et justes réjouissez-vous dans le Seigneur, alléluia ; Dieu vous a choisis pour son héritage, alléluia.",
+   "page": "[47]"
+  },
+  {
+   "la_sha1": "8f9c79887619",
+   "la": "Da, quǽsumus, omnípotens Deus: ut beáti Bartholomǽi Apóstoli tui, quam prævenimus, veneránda solémnitas, et devotiónem nobis áugeat et salútem.",
+   "heure": "laudes",
+   "fr": "Faites, nous vous en prions, Dieu tout-puissant, que la vénérable solennité anticipée du bienheureux N., votre Apôtre, augmente en nous la dévotion et l'assurance de notre salut.",
+   "page": "[5]",
+   "note": "le livre met « N. » à la place du nom"
+  },
+  {
+   "la_sha1": "8cc6fd3b7ed3",
+   "la": "Da, quǽsumus, omnípotens Deus: ut beáti N. Apóstoli tui et Evangelístæ, quam prævenimus, veneránda solémnitas, et devotiónem nobis áugeat et salútem.",
+   "heure": "laudes",
+   "fr": "Faites, nous vous en prions, Dieu tout-puissant, que la vénérable solennité anticipée du bienheureux N., votre Apôtre, augmente en nous la dévotion et l'assurance de notre salut.",
+   "page": "[5]",
+   "note": "le livre n'a pas ici les mots « et Évangéliste »"
+  },
+  {
+   "la_sha1": "c0870cb935f3",
+   "la": "℣. In omnem terram exívit sonus eórum.",
+   "heure": "laudes, vêpres",
+   "fr": "℣. Par toute la terre s'en est allée leur voix.",
+   "page": "[6]"
+  },
+  {
+   "la_sha1": "c0870cb935f3",
+   "la": "℣. In omnem terram exívit sonus eórum.",
+   "heure": "matines",
+   "fr": "℣. Par toute la terre, s'en est allée leur voix.",
+   "page": "[11]"
+  },
+  {
+   "la_sha1": "deea2021d2a6",
+   "la": "Jesu, tibi sit glória,\nQui victor in cælum redis,\nCum Patre, et almo Spíritu,\nIn sempitérna sǽcula.",
+   "heure": "matines, prime, tierce, sexte, none, vêpres, complies",
+   "fr": "Jésus, gloire soit à toi,\nQui rentres vainqueur au ciel,\nAinsi qu'au Père et à l'Esprit vivifiant,\nDans les siècles éternels.",
+   "page": "[40]"
+  },
+  {
+   "la_sha1": "deea2021d2a6",
+   "la": "Jesu, tibi sit glória,\nQui victor in cælum redis,\nCum Patre, et almo Spíritu,\nIn sempitérna sǽcula.",
+   "heure": "laudes",
+   "fr": "Jésus, gloire soit à toi,\nQui rentres en vainqueur au ciel.\nAinsi qu'au Père et à l'Esprit de vie\nDans les siècles éternels.",
+   "page": "[46]"
+  },
+  {
+   "la_sha1": "ebedec66fcc5",
+   "la": "Sermo sancti Ambrósii Epíscopi",
+   "heure": "matines",
+   "fr": "Sermon de saint Ambroise, évêque.",
+   "page": "[48]"
+  },
+  {
+   "la_sha1": "ef575ef2c172",
+   "la": "Sermo sancti Ambrósii Epíscopi.",
+   "heure": "matines",
+   "fr": "Sermon de saint Ambroise, évêque.",
+   "page": "[48]"
+  },
+  {
+   "la_sha1": "82dfb9774c37",
+   "la": "Dignum et congruum est, fratres, ut post lætítiam Paschæ, quam in Ecclésia celebrávimus, gaudia nostra cum sanctis Martyribus conferámus; et iis annuntiémus Dominicæ resurrectiónis glóriam, qui consortes sunt Dominicæ passiónis. Qui enim socii sunt contumeliæ, debent et participes esse lætítiæ. Ita enim dicit beátus Apóstolus: Sicut socii passiónum estis, et resurrectiónis eritis; si tolerábimus, inquit, et conregnábimus. Qui ergo toleravérunt mala propter Christum, debent et glóriam habere cum Christo.",
+   "heure": "matines",
+   "fr": "Il est digne et convenable, Frères, qu'après l'allégresse de Pâques, célébrée dans l'Église, nous unissions notre joie à celle des saints Martyrs, et que nous annoncions la gloire de la résurrection du Seigneur à ceux qui sont participants de la passion du Seigneur. Car ceux qui partagent l'outrage doivent aussi partager l'allégresse. Ainsi le dit le bienheureux Apôtre : Comme vous êtes compagnons de souffrance, aussi le serez-vous de la résurrection — et si nous souffrons avec lui, nous régnerons avec lui. Ceux donc qui ont supporté des peines à cause du Christ, doivent avoir aussi gloire avec le Christ.",
+   "page": "[48]"
+  },
+  {
+   "la_sha1": "94fa71982ef6",
+   "la": "Dignum et congruum est, fratres, ut post lætitiam Paschæ, quam in Ecclesia celebravimus, gaudia nostra cum sanctis Martyribus conferamus: et iis annuntiemus Dominicæ resurrectionis gloriam, qui consortes sunt Dominicæ passionis. Qui enim socii sunt contumeliæ, debent et participes esse lætitiæ. Ita enim dicit beatus Apostolus: Sicut socii passionum estis, et resurrectionis eritis; si tolerabimus, inquit, et conregnabimus. Qui ergo toleraverunt mala propter Christum, debent et gloriam habere cum Christo.",
+   "heure": "matines",
+   "fr": "Il est digne et convenable, Frères, qu'après l'allégresse de Pâques, célébrée dans l'Église, nous unissions notre joie à celle des saints Martyrs, et que nous annoncions la gloire de la résurrection du Seigneur à ceux qui sont participants de la passion du Seigneur. Car ceux qui partagent l'outrage doivent aussi partager l'allégresse. Ainsi le dit le bienheureux Apôtre : Comme vous êtes compagnons de souffrance, aussi le serez-vous de la résurrection — et si nous souffrons avec lui, nous régnerons avec lui. Ceux donc qui ont supporté des peines à cause du Christ, doivent avoir aussi gloire avec le Christ.",
+   "page": "[48]"
+  },
+  {
+   "la_sha1": "b85c72543013",
+   "la": "℟. In servis suis, allelúja,",
+   "heure": "matines",
+   "fr": "℟. En ses serviteurs, alléluia.",
+   "page": "[49]"
+  },
+  {
+   "la_sha1": "e10e8572083a",
+   "la": "* Consolábitur Deus, allelúja.",
+   "heure": "matines",
+   "fr": "* Dieu sera consolé, alléluia.",
+   "page": "[49]"
+  },
+  {
+   "la_sha1": "432065edb5e2",
+   "la": "℟. Consolábitur Deus, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Dieu sera consolé, alléluia.",
+   "page": "[49]"
+  },
+  {
+   "la_sha1": "979065b04e10",
+   "la": "℣. Judicábit Dóminus pópulum suum, et in servis suis.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur jugera son peuple, et en ses serviteurs.",
+   "page": "[49]"
+  },
+  {
+   "la_sha1": "a21da70e1b3a",
+   "la": "℟. Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus",
+   "heure": "matines",
+   "fr": "℟. Filles de Jérusalem, venez et voyez les Martyrs, avec les couronnes dont les a couronnés le Seigneur",
+   "page": "[49]"
+  },
+  {
+   "la_sha1": "20c29a1a3e04",
+   "la": "* In die solemnitátis et lætítiæ, allelúja.",
+   "heure": "matines",
+   "fr": "* Au jour de la solennité et de l'allégresse, alléluia.",
+   "page": "[49]"
+  },
+  {
+   "la_sha1": "8d5a9ff75bab",
+   "la": "℟. In die solemnitátis et lætítiæ, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Au jour de la solennité et de l'allégresse, alléluia.",
+   "page": "[49]"
+  },
+  {
+   "la_sha1": "45f8606622c2",
+   "la": "℣. Quóniam confortávit seras portárum tuárum, benedíxit fílios tuos in te.",
+   "heure": "matines",
+   "fr": "℣. Parce qu'il a renforcé les serrures de tes portes, et béni tes fils en toi.",
+   "page": "[49]"
+  },
+  {
+   "la_sha1": "25521adc54ca",
+   "la": "In illo témpore: Dixit Jesus discípulis suis: Ego sum vitis vera: et Pater meus agrícola est. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là : Jésus dit à ses disciples : Je suis la vraie vigne, et mon Père est le vigneron. Et le reste.",
+   "page": "[50]"
+  },
+  {
+   "la_sha1": "0df7c2c15ac9",
+   "la": "Homilía sancti Augustíni Epíscopi",
+   "heure": "matines",
+   "fr": "Homélie de saint Augustin, Évêque.",
+   "page": "[50]"
+  },
+  {
+   "la_sha1": "3957cfdf4421",
+   "la": "Homilía sancti Augustíni Epíscopi.",
+   "heure": "matines",
+   "fr": "Homélie de saint Augustin, Évêque.",
+   "page": "[50]"
+  },
+  {
+   "la_sha1": "72598d0cc213",
+   "la": "Iste locus evangélicus, fratres, ubi se dicit Dóminus vitem, et discípulos suos pálmites, secúndum hoc dicit, quod est caput Ecclésiæ, nosque membra ejus, mediátor Dei et hóminum, homo Christus Jesus. Uníus quippe natúræ sunt vitis et pálmites. Propter quod cum esset Deus, cujus natúræ non sumus, factus est homo, ut in illo esset vitis humána natúra, cujus et nos hómines pálmites esse possémus.",
+   "heure": "matines",
+   "fr": "Le passage évangélique, Frères, où le Seigneur se dit la vigne, et ses disciples, les sarments, signifie ceci qu'il est la tête de l'Église et nous ses membres, médiateur de Dieu et des hommes, en tant qu'homme, lui, le Christ-Jésus. D'une seule nature, en effet, sont la vigne et les sarments. C'est pourquoi, comme il était Dieu, nature dont nous ne sommes pas, il s'est fait homme, afin qu'en lui la nature humaine fût la vigne dont nous, hommes, puissions être les sarments.",
+   "page": "[50]"
+  },
+  {
+   "la_sha1": "764946753fa3",
+   "la": "Quid ergo est, Ego sum vitis vera? Numquid ut ádderet, vera, hoc ad eam vitem rétulit, unde ista similitúdo transláta est? Sic enim dícitur vitis per similitúdinem, non per proprietátem: quemádmodum dícitur ovis, agnus, leo, petra, lapis anguláris, et cétera hujúsmodi, quæ magis ipsa sunt vera, ex quibus ducúntur istæ similitúdines, non proprietátes. Sed cum dicit, Ego sum vitis vera: ab illa se útique discérnit, cui dícitur: Quómodo convérsa es in amaritúdinem vitis aliéna? Nam quo pacto est vitis vera, quæ exspectáta est ut fáceret uvam, fecit autem spinas?",
+   "heure": "matines",
+   "fr": "Qu'est-ce donc : Je suis la vraie vigne ? Est-ce qu'en ajoutant le mot vraie, Jésus l'a attribué à cette vigne, d'où cette comparaison a été tirée ? Car il se dit ainsi vigne par comparaison, non au sens propre, comme il se dit brebis, agneau, lion, roc, pierre angulaire et autres choses semblables, qui sont plus vraies en elles-mêmes, que dans les comparaisons qu'on en tire, où elles n'ont plus leur être propre. Mais quand il dit : Je suis la vraie vigne, il se distingue tout à fait de celle à laquelle on dit : Comment es-tu changée en amertume, vigne étrangère ? De quelle façon, en effet, est-elle une vraie vigne, celle dont on espérait la production de raisins, mais qui a donné des épines ?",
+   "page": "[50]"
+  },
+  {
+   "la_sha1": "1bf4f432ed73",
+   "la": "Ego sum, inquit, vitis vera: et Pater meus agrícola est. Numquid unum sunt agrícola et vitis? Secúndum hoc ergo vitis Christus, secúndum quod ait: Pater major me est. Secúndum autem id, quod ait: Ego, et Pater unum sumus; et ipse agrícola est: nec talis, quales sunt, qui extrínsecus operándo éxhibent ministérium: sed talis, ut det étiam intrínsecus increméntum. Nam neque qui plantat est áliquid, neque qui rigat: sed, qui increméntum dat, Deus. Sed útique Deus est Christus, quia Deus erat Verbum: unde ipse, et Pater unum sunt. Et, si Verbum caro factum est, quod non erat, manet quod erat.",
+   "heure": "matines",
+   "fr": "Je suis, dit-il, la vraie vigne, et mon Père est le vigneron. Est-ce qu'ils sont un, le vigneron et la vigne ? Le Christ est la vigne selon ce qu'il dit : le Père est plus grand que moi. Mais selon ce qu'il dit : Moi et le Père nous sommes un, lui-même aussi est le vigneron ; non pas tel que ceux qui en travaillant remplissent un emploi extérieur ; mais tel qu'il donne aussi un accroissement intérieur. Car, ni celui qui plante n'est quelque chose, ni celui qui arrose ; mais celui qui donne l'accroissement, Dieu. Or assurément le Christ est Dieu, parce que le Verbe était Dieu ; d'où lui-même et le Père sont un. Et, si le Verbe s'est fait chair, ce qu'il n'était pas, il demeure ce qu'il était.",
+   "page": "[51]"
+  },
+  {
+   "la_sha1": "dce3ae238569",
+   "la": "De Epístola sancti Cypriáni Epíscopi et Mártyris ad Mártyres et Confessóres.",
+   "heure": "matines",
+   "fr": "De l'Épître de saint Cyprien, Évêque et Martyr aux Martyrs et aux Confesseurs.",
+   "page": "[51]"
+  },
+  {
+   "la_sha1": "8a6792d13096",
+   "la": "Quibus ego vos láudibus prǽdicem, fortíssimi Mártyres? robur péctoris vestri, et perseverántiam fídei, quo præcónio vocis exórnem? Tolerástis usque ad consummatiónem glóriæ duríssimam quæstiónem: nec cessístis supplíciis, sed vobis pótius supplícia cessérunt. Finem dolóribus, quem torménta non dabant, corónæ dedérunt. Laniéna grávior ad hoc diu perseverávit, non ut stantem fidem dejíceret, sed ut hómines Dei ad Deum velócius mítteret.",
+   "heure": "matines",
+   "fr": "Par quelles louanges vous exalterai-je, très courageux Martyrs ? la fermeté de votre âme et la persévérance de votre foi, par quel éloge ma voix les fera-t-elle valoir ? Vous avez supporté jusqu'à la consommation de la gloire la plus cruelle torture ; vous n'avez point cédé aux supplices, mais c'est à vous plutôt, que les supplices ont cédé. Le terme qu'aux souffrances, les tortures ne donnaient point, les couronnes l'ont donné. Le douloureux dépeçage a duré longtemps, non pour abattre une foi ferme, mais pour envoyer plus rapidement vers Dieu, les hommes de Dieu.",
+   "page": "[51]"
+  },
+  {
+   "la_sha1": "0536dc67bb34",
+   "la": "Vidit admírans præséntium multitúdo cæléste certamen, certámen Dei, certámen spiritále, prǽlium Christi: stetísse servos ejus voce líbera, mente incorrúpta, virtúte divína, telis quidem sæculáribus nudos, sed armis fídei ardéntis armátos. Stetérunt torti torquéntibus fortióres: et pulsántes ac laniántes úngulas, pulsáta ac laniáta membra vicérunt. Inexpugnábilem fidem superáre non pótuit sǽviens diu plaga repetíta, quamvis rupta compáge víscerum torqueréntur in servis Dei jam non membra, sed vúlnera. Fluébat sanguis, qui incéndium persecutiónis exstíngueret, qui flammas et ignes gehénnæ glorióso cruóre sopíret.",
+   "heure": "matines",
+   "fr": "Une multitude d'assistants a vu, en l'admirant, le céleste combat, le combat de Dieu, le combat spirituel, le duel du Christ. Elle a vu ses serviteurs tenir ferme, la voix libre, l'âme incorruptible, avec une force divine, sans défense il est vrai devant les traits du monde, mais armés des armes d'une foi ardente. Les victimes se sont maintenues plus fortes que les bourreaux ; et les ongles de fer frappant et déchirant ont été vaincus par les membres frappés et déchirés. La foi invincible, des coups furieux et longtemps redoublés n'ont pu la vaincre, bien que, par suite de la dislocation des viscères, chez les serviteurs de Dieu, ce n'étaient plus des membres, mais des plaies qu'on torturait. Il coulait, le sang, pour éteindre l'incendie de la persécution et apaiser les feux et les flammes de l'enfer par une glorieuse effusion.",
+   "page": "[52]"
+  },
+  {
+   "la_sha1": "e26612fc495d",
+   "la": "O quale illud fuit spectáculum Dómino, quam sublíme, quam magnum, quam Dei óculis sacraménto ac devotióne mílitis ejus accéptum: sicut scriptum est in Psalmis, Spíritu Sancto loquénte ad nos páriter et monénte: Pretiósa est in conspéctu Dómini mors justórum ejus. Pretiósa mors hæc est, quæ emit immortalitátem prétio sui sánguinis; quæ accépit corónam de consummatióne virtútis. Quam lætus illic Christus fuit, quam libens in tálibus servis suis et pugnávit, et vicit protéctor fídei, dans credéntibus tantum, quantum se credit cápere qui sumit! Certámini suo ádfuit, præliatóres atque assertóres sui nóminis eréxit, corroborávit, animávit. Et qui pro nobis mortem semel vicit, semper vincit in nobis.",
+   "heure": "matines",
+   "fr": "Oh ! quel fut ce spectacle pour le Seigneur, combien sublime, combien grand, combien agréable aux yeux de Dieu par le serment et le dévouement de son soldat ! ainsi qu'il est écrit dans les Psaumes, et comme nous le dit aussi l'avertissement de l'Esprit-Saint : Précieuse est au regard du Seigneur la mort de ses justes. Précieuse mort est celle qui achète l'immortalité au prix de son sang, qui a reçu la couronne par la perfection de la vertu. Combien en cela le Christ fut joyeux, combien volontiers, dans de tels sujets, ses serviteurs, il a combattu et vaincu en protecteur de la foi, donnant à ceux qui croient en lui tout ce que chacun se juge capable de posséder ! C'est à son propre combat qu'il a assisté ; ce sont les défenseurs et les confesseurs de son nom qu'il a soutenus, fortifiés et animés. Et celui qui, pour nous, a vaincu la mort une fois, en triomphe toujours en nous.",
+   "page": "[52]"
+  }
+ ],
+ "manquent": [
+  {
+   "la": "℟.br. Constítues eos príncipes super omnem terram, * Allelúja, allelúja.",
+   "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; l'« alléluia » n'est pas ajouté ici"
+  }
+ ]
+}
