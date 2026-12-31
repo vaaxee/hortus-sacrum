@@ -73,6 +73,9 @@ Se taisent ce jour-là : le De profundis et la prière de sainte Gertrude pour l
 de sainte Gertrude (vendredi). Le premier vendredi, la réparation reste ; la **préparation à la mort** se tait un premier vendredi de
 fête (en 2027 : 1er janvier et 2 avril). La Toussaint, un lundi, garde la prière pour les âmes : c'est la veille des morts.
 
+L'œuvre en tête de la page suit la prière (`illustrations.json › titres_de_fete`) : le lundi de Pâques, le Christ ressuscité et non
+plus la messe pour les âmes.
+
 ### Dévotion du samedi, un jour de fête (à la place du Cœur affligé de Marie)
 
 | Fête | Texte | Source |
