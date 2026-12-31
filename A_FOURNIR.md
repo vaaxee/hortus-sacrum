@@ -213,11 +213,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   français transcrit le 26 déc. pour 175 des 177 fêtes de saints de 2026-2027 (Hugueny, et un feuillet de Bruges)
   (`data/office/breviaire-fr/oraisons-hugueny.json`). **Manquent deux oraisons**, affichées en latin : S. Pie X
   (3 sept., canonisé en 1954, après le livre) et S. Jean Léonardi (9 oct., absent du fascicule 12) ; recherche du
-  26 déc. plus bas. Reste d'Hugueny (hymnes, antiennes,
-  capitules, leçons) : rien de transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  26 déc. plus bas. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
+  compris, transcrits** (31 déc., `data/office/breviaire-fr/hugueny/ordinaire.json`, non branché). **Manque** le *Misereátur nostri* de la
+  récitation privée : le livre n'en imprime que la forme « vous » du chœur (p. LV). Le reste (hymnes, antiennes,
+  capitules, leçons) n'est pas transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
-  samedi avant le IVe dimanche après Pâques) manque sur archive.org** : à chercher sur liberius.net (Bibliothèque Saint
-  Libère). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
+  samedi avant le IVe dimanche après Pâques) manque sur archive.org**, mais il est sur canadienfrancais.org (trouvé le 29 déc.). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
   - ~~SS. Soter et Caius, SS. Clet et Marcellin~~ (*Gregem tuum* au pluriel) : **fait** (26 déc.), d'un témoin au singulier.
     Feuillet « Commun d'un ou de plusieurs Papes », « à intercaler au Bréviaire », p. 1-2, relié avec *Sanctoral des
