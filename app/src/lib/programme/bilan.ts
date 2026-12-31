@@ -89,7 +89,8 @@ export function indulgencesDuJour(
 	ind: Indulgences,
 	tempora?: string | null
 ): { gagnees: Valeur; possibles: Valeur } {
-	const gagnees = compter(jr.lignes, faites);
+	// une page facultative dite compte ; elle n'est jamais dans ce que le jour demande
+	const gagnees = compter([...jr.lignes, ...jr.proposees], faites);
 	for (const [id, k] of jaculatoires) gagnees.set(id, (gagnees.get(id) ?? 0) + k);
 	return {
 		gagnees: valeur(gagnees, ind, jr.date, tempora),
