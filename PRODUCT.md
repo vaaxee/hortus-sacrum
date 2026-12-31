@@ -60,7 +60,7 @@ Donner chaque jour, sur le téléphone, **ce qu'il y a à prier aujourd'hui et p
 - **Lecture longue, latin et français** : offices (Petit bréviaire du Sacré-Cœur, Bréviaire romain en latin seul,
   Officium parvum), méditations (Hamon, Chaignon, Guéranger, livres de mois), Écriture (Vulgate et Crampon 1923), latin
   en premier quand la concession est latine (SPEC § 11, décision du 20 nov.).
-- **Liste à cocher** : chaque élément coché est horodaté ; lignes « selon le jour » (chapelet, Triple Couronne, litanies,
+- **Liste à cocher** : chaque élément coché est horodaté ; lignes « selon le jour » (chapelet, litanies,
   couronnes) ; durées estimées et total du jour.
 - **Rappels** (push via Supabase, sans compte) : matin, soir, veilles, anniversaires, heures fixes (Angélus, 15 h le
   vendredi).
