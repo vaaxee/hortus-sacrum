@@ -33,7 +33,7 @@ Les deux chérubins de part et d'autre de l'arche de l'accueil sont retirés (de
 
 ## Vérifié
 
-- WebKitGTK 2.52.6 (paquet `webkit2gtk-driver` d'Ubuntu, piloté par `WebKitWebDriver`) : 19 écrans, trois directions, jour et
+- WebKitGTK 2.52.6 (paquet `webkit2gtk-driver` d'Ubuntu, piloté par `WebKitWebDriver`) : 18 écrans, trois directions, jour et
   nuit, 15 tailles du SE au Pro Max (écran entier, écran raccourci par les barres du navigateur, paysage, texte à 150 %), plus la
   première ouverture et le tableau. Aucun défaut après ; sur les mêmes écrans, avant, presque toutes les niches débordaient.
 - `app/tests/e2e/arches-iphone.spec.ts` : mêmes mesures sous Chrome, et la cause elle-même (hauteur en pourcentage), que Chrome ne
