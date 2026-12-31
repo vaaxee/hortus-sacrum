@@ -24,15 +24,16 @@ if (!jours.length) {
 	process.exit(1);
 }
 const biblio = {
-	textes: TEXTES.values(),
+	textes: [...TEXTES.values()],
 	dimensions: (t: Parameters<typeof dimensionsEffectives>[0] & { id: string }) => dimensionsEffectives(t, CLASSEMENTS[t.id]),
 	formules: PROGRAMME.formules
 };
 const ordo = jours.map((jour) =>
-	ordoDuJour(journee(PROGRAMME, { jour, pratiques: PLAN, corps, cycles: CYCLES, dimensions, vocabulaire: VOCABULAIRE }), jour.office, {
-		...biblio,
-		textes: TEXTES.values()
-	})
+	ordoDuJour(
+		journee(PROGRAMME, { jour, pratiques: PLAN, corps, cycles: CYCLES, dimensions, vocabulaire: VOCABULAIRE }),
+		jour.office,
+		biblio
+	)
 );
 const libelle = (d: keyof typeof VOCABULAIRE.dimensions, v: string) => VOCABULAIRE.dimensions[d].valeurs[v] ?? v;
 const sortie = new URL(`../../docs/audits/ORDO_${debut}_${fin}.md`, import.meta.url);
