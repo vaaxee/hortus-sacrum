@@ -282,3 +282,8 @@ d'être imprimées en entier : les conclusions « Per eúmdem », « Qui vivis �
 « Réveillez, Seigneur, notre puissance » pour « votre » (p. 245), « Régnant de tous les siècles » (p. 94). Sans français : les premiers
 mots « Illúmina, Dómine », communs à deux antiennes traduites autrement.
 Contre-lecture à part de quinze pages sur l'image (78 morceaux) : aucun mot faux, une virgule finale (p. 279, notée).
+
+**Matines** (31 décembre 2026), `hugueny/matines.json`. Points douteux, gardés dans la donnée (`lecture`) : guillemet ouvert et jamais
+fermé (p. XV), « Règnant » (p. 55), « Daignez » dans un *Te Deum* qui tutoie (p. XXVIII), deux versets du *Te Deum* sans ponctuation
+finale. Sans français : le psaume 94 de l'invitatoire, la reprise « Veníte, adorémus », l'absolution et les bénédictions du samedi de la
+Sainte Vierge. Toutes les pièces propres à Matines relues sur l'image ; contre-lecture à part de 31 pages (176 morceaux) : aucun écart.
