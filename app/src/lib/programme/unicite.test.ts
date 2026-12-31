@@ -134,6 +134,14 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		expect(inclusions(JOURS)).toEqual([]);
 	}, 30_000);
 
+	it('l’heure sainte, chaque jeudi : aucun de ses textes n’est déjà dans la journée, ni contenu dans un autre', () => {
+		const avecElle = JOURS.map((j) => ({ ...j, lignes: [...j.lignes, ...j.proposees] }));
+		for (const j of avecElle)
+			for (const l of j.proposees)
+				for (const s of l.sections) if (s.genre === 'texte') expect(j.textes.has(s.texte!), `${j.date} ${s.texte}`).toBe(false);
+		expect(inclusions(avecElle)).toEqual([]);
+	}, 30_000);
+
 	// cérémonies du baptême suppléées (décision du 26 déc.) : chaque jour de l'année pris tour à tour pour l'anniversaire, puis
 	// pour le jour du mois ; dimanches, 31 décembre, neuvaine de la Toussaint et Christ-Roi compris. Dates toutes fictives.
 	const enCeJour = (profil: (mmjj: string) => Record<string, string>) =>

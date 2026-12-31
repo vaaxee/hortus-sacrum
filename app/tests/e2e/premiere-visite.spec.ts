@@ -46,7 +46,7 @@ test('la journée s’ouvre sans attendre toutes les prières ; leur liste, elle
 	await page.route('**/data/prieres/textes/suite-*.json', (r) => (coupe ? r.abort() : r.continue()));
 	await page.goto('/');
 	await expect(page.locator('li[id^="ligne-"]').first()).toBeVisible({ timeout: 60_000 });
-	await page.getByRole('link', { name: 'Prières' }).filter({ visible: true }).first().click();
+	await page.getByRole('link', { name: 'Prières', exact: true }).filter({ visible: true }).first().click();
 	await expect(page.getByText('Une partie des prières n’est pas encore sur cet appareil', { exact: false })).toBeVisible();
 	coupe = false;
 	await page.getByRole('button', { name: 'Réessayer' }).click();

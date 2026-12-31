@@ -49,7 +49,7 @@ Effets livrés (seulement ceux qui retirent, ou ne demandent aucun texte nouveau
 | Cordon de saint Joseph : non | `prog:cordon-gloria` s'en va ; le mercredi, le renouvellement et les sept Gloria s'en vont de `prog:devotion-mercredi` ; la prière pour la pureté reste chaque jour (`prog:purete-saint-joseph` hors mercredi, « À saint Joseph, pour la pureté ») | `programme.json` |
 | Médaille miraculeuse : non | `prog:supplique-medaille-miraculeuse` s'en va, et son rappel de 17 h 30 avec elle ; l'invocation des dizaines reste | `programme.json` |
 | Temps : l'essentiel | `seuil-habituel` = `praecipua` | `seuil.ts` |
-| Temps : l'essentiel et ce que je choisis | de plus, rang `praecipua` en surcouche pour celles des trois dévotions cochées (petite couronne, Triple Couronne, oraisons de sainte Brigitte) | `db.programme` |
+| Temps : l'essentiel et ce que je choisis | de plus, rang `praecipua` en surcouche pour celles des trois dévotions cochées (petite couronne, chapelet de saint Michel, oraisons de sainte Brigitte) | `db.programme` |
 | Temps : tout | `seuil-habituel` = `supererogatoria` | `seuil.ts` |
 | Scapulaire brun, scapulaire de saint Michel, cordon ou médaille « oui », 1 bis | aucun effet sur la journée ; une phrase dans « Vos réponses » (« Demandez l'imposition à un prêtre », « Le chapelet seul ne le remplace pas »…) | `VosReponses.svelte` |
 
@@ -214,7 +214,7 @@ Chaque question a aussi « Passer ».
 | 6 | **Quand avez-vous été baptisé ?** | Date · Je ne sais pas. Si une date est donnée : « Les cérémonies ont-elles été faites plus tard ? » Oui, le… · Non | « L'anniversaire de votre baptême sera rappelé, et une neuvaine y préparera, environ 14 minutes par jour. » Source de l'usage : Croiset ; Méthode 1785, p. 336-340 | `bapteme-flandes` |
 | 7 | **Et vos autres sacrements ?** | Trois dates facultatives : première communion · communion solennelle · confirmation. « Ajouter une autre date » : mariage, ordination ou profession, saint patron | « Un rappel la veille, et une action de grâces le jour même. » | `communion-heures` ; confirmation seule : `pentecote-orley`, sans écrire que c'est une confirmation |
 | 8 | **Avez-vous pris l'un de ces engagements ?** (plusieurs choix) | Consécration à Jésus par Marie (Montfort), le… · Tiers-ordre : saint François, Carmel, saint Dominique · Apostolat de la prière · Garde d'honneur, à… h · **Aucun** | « Suivez toujours la règle qu'on vous a remise ; l'app vous aide seulement à la tenir. » | `catherine-sienne-habit` : elle reçoit l'habit de saint Dominique |
-| 9 | **Combien de temps voulez-vous prier chaque jour ?** | L'essentiel · Tout · L'essentiel et ce que je choisis | Les durées sont **calculées par l'app** pour le jour même. « Ce que je choisis » ouvre trois cases : petite couronne (16 min), Triple Couronne du Sacré-Cœur (15 min), oraisons de sainte Brigitte (20 min) | `jerome-cima` |
+| 9 | **Combien de temps voulez-vous prier chaque jour ?** | L'essentiel · Tout · L'essentiel et ce que je choisis | Les durées sont **calculées par l'app** pour le jour même. « Ce que je choisis » ouvre trois cases : petite couronne (16 min), chapelet de saint Michel (16 min), oraisons de sainte Brigitte (20 min) | `jerome-cima` |
 
 Chaque image est légendée (auteur, date, musée).
 
