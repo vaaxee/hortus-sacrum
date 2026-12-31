@@ -203,6 +203,11 @@ export interface EntreeProgramme {
 		sections: Section[];
 		/** Sous-titre de la ligne (la couronne ou les mystères du jour). */
 		sous_titre?: string | { selon: 'jour_semaine'; valeurs: string[] };
+		/**
+		 * Page facultative (l'heure sainte) : jamais une ligne du jour, donc ni rappel, ni avancement, ni jour manqué. La page
+		 * de cette entrée-là la propose par un bouton.
+		 */
+		propose_dans?: string;
 	};
 	/** Petite pratique placée dans d'autres pages ; cochée avec elles. */
 	insertions?: Insertion[];
@@ -388,6 +393,12 @@ export interface Ligne {
 	duree?: number;
 }
 
+/** Page facultative : elle se lit comme une ligne, mais n'en est pas une. */
+export interface Proposee extends Ligne {
+	/** Entrée dont la page porte le bouton. */
+	dans: string;
+}
+
 export interface Lecture {
 	id: string;
 	titre: string;
@@ -402,6 +413,8 @@ export interface Lecture {
 export interface Journee {
 	date: string;
 	lignes: Ligne[];
+	/** Pages facultatives du jour, proposées dans la page d'une ligne (`dans`) ; elles ne comptent dans rien. */
+	proposees: Proposee[];
 	lectures: Lecture[];
 	/** Texte → entrées qui l'apportent ce jour-là. */
 	textes: Map<string, string[]>;

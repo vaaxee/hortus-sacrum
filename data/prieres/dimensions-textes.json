@@ -1480,6 +1480,22 @@
       "forme": ["neuvaine", "oraison", "hymne"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "precieuxsang1890:heure-sainte-colloques": {
+      "fin": ["intercession", "propitiation", "demande"],
+      "objet": ["jesus-christ", "passion", "precieux-sang"],
+      "grace": ["salut", "charite", "vertus"],
+      "personne": ["soi-meme", "pecheurs", "mourants"],
+      "forme": ["meditation"],
+      "releve": "2026-12-31"
+    },
+    "precieuxsang1890:litanies-de-jesus-agonisant": {
+      "fin": ["intercession"],
+      "objet": ["passion", "precieux-sang"],
+      "grace": ["salut"],
+      "personne": ["mourants"],
+      "forme": ["litanie", "oraison"],
+      "releve": "2026-12-31"
+    },
     "precieuxsang1890:priere-trente-jours": {
       "fin": ["demande"],
       "objet": ["sainte-vierge", "passion"],

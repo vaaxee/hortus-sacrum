@@ -757,7 +757,7 @@
     "prog:sainte-famille": ["famille"],
     "prog:fleche-d-or": ["face"],
     "prog:saint-nom-de-jesus": ["sauveur", "circoncision"],
-    "prog:triple-couronne": ["sacre-coeur"],
+    "prog:heure-sainte": ["agonie"],
     "prog:salut-plaies": ["crucifixion"],
     "prog:cinq-dimanches-berchmans": ["toussaint"],
     "prog:dix-dimanches-stanislas": ["toussaint"]

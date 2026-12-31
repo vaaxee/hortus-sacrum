@@ -37,15 +37,14 @@
 		e.page?.moment ?? programme?.entrees.find((x) => x.id === e.insertions?.[0]?.hote)?.page?.moment ?? 'journee';
 	const ordreDe = (e: EntreeProgramme) => parId.get(e.id)?.ordre ?? e.page?.ordre ?? 0;
 	const actif = (e: EntreeProgramme) => parId.get(e.id)?.actif !== false;
-	const hote = (e: EntreeProgramme) => {
-		const h = e.insertions?.[0]?.hote;
-		return h ? (programme?.entrees.find((x) => x.id === h)?.titre ?? '') : '';
-	};
+	const titreDe = (id: string) => programme?.entrees.find((x) => x.id === id)?.titre ?? '';
+	const hote = (e: EntreeProgramme) => titreDe(e.insertions?.[0]?.hote ?? '');
 	/** La ligne, ou une de ses parties, dépend de « Vos réponses » (`Quand.reponses`) : cochée ici, elle peut ne pas paraître. */
 	const selonReponses = (e: EntreeProgramme) => JSON.stringify([e.quand, e.page, e.insertions]).includes('"reponses"');
 	const joursDe = (e: EntreeProgramme): number[] => (parId.get(e.id)?.quand ?? e.quand)?.jours_semaine ?? [0, 1, 2, 3, 4, 5, 6];
 	/** Les jours ne se règlent que sur une pratique de chaque jour, ou un ajout personnel. */
-	const joursReglables = (e: EntreeProgramme) => e.id.startsWith('perso:') || !e.quand || !!e.quand.jours_semaine;
+	const joursReglables = (e: EntreeProgramme) =>
+		!e.page?.propose_dans && (e.id.startsWith('perso:') || !e.quand || !!e.quand.jours_semaine);
 
 	/** Rang livré (ou celui de l'ajout personnel) : le défaut auquel on revient. Sans rang déclaré, la ligne est ordinaire. */
 	const rangLivre = (e: EntreeProgramme): Rang => e.rang ?? 'pia';
@@ -135,6 +134,11 @@
 								<span class="nom">{e.titre}</span>
 							</label>
 							{#if hote(e)}<p class="aide">Dite dans «&nbsp;{hote(e)}&nbsp;»</p>{/if}
+							{#if e.page?.propose_dans}
+								<p class="aide">
+									Facultative, jamais une ligne d’Aujourd’hui : un bouton dans «&nbsp;{titreDe(e.page.propose_dans)}&nbsp;»
+								</p>
+							{/if}
 							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil#reponses">vos réponses</a></p>{/if}
 							{#if actif(e)}
 								<div class="reglages interface">
@@ -151,6 +155,8 @@
 													regler(e.id, { duree: ev.currentTarget.value === '' ? undefined : Number(ev.currentTarget.value) })}
 											/></label
 										>
+									{/if}
+									{#if e.page && !e.page.propose_dans}
 										<label
 											>Heures
 											<input
@@ -169,7 +175,7 @@
 											{/each}
 										</div>
 									{/if}
-									{#if e.page}
+									{#if e.page && !e.page.propose_dans}
 										{@const livre = rangLivre(e)}
 										{@const choisi = rangDe(e)}
 										<div class="rang">

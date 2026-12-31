@@ -181,10 +181,9 @@ describe('jaculatoire d’ouverture', () => {
 	const permises = jaculatoiresPermises(JACULATOIRES, IND, (id) => TEXTES.has(id));
 	const texte = texteDeLaJournee([...jr.lignes, ...jr.lectures], corps);
 	it('écarte celles qui sont déjà dans les pages du jour', () => {
-		// « Mon Jésus, miséricorde » est dans la Triple Couronne
-		expect(texte).toContain(' mon jesus misericorde ');
-		for (let k = 0; k < 50; k++)
-			expect(jaculatoireAOuvrir(permises, corps, texte, undefined, () => k / 50)).not.toBe('thesaurisons:jac-33');
+		// une page qui dit « Mon Jésus, miséricorde » : l'invocation n'ouvre pas ce jour-là
+		const dite = `${texte}mon jesus misericorde `;
+		for (let k = 0; k < 50; k++) expect(jaculatoireAOuvrir(permises, corps, dite, undefined, () => k / 50)).not.toBe('thesaurisons:jac-33');
 	});
 	it('jamais deux fois de suite la même', () => {
 		const a = jaculatoireAOuvrir(permises, corps, texte, undefined, () => 0)!;

@@ -88,8 +88,8 @@ Le don de crainte, que le samedi demande dans la prière du Cœur affligé, pass
 
 ## Laissé tel quel, et pourquoi
 
-- **Triple couronne** : la deuxième (Passion) tombe le mardi et le vendredi, même à Noël et à Pâques. Pratique de chaque jour ; elle
-  ne bouge pas sans décision.
+- **Heure sainte** (`prog:heure-sainte`, jeudi soir, facultative) : elle porte désormais la Triple Couronne, qui a quitté la liste du
+  jour. Elle médite l'agonie et reste proposée chaque jeudi, même dans les grandes octaves et à l'Ascension. À décider.
 - **2 novembre** : en 2027, un mardi ; le chapelet dit les litanies du mardi, non celles des défunts. À décider.
 - **Sainte Face le mardi au temps pascal** : dévotion propre du mardi, gardée.
 - **Manques** déjà inscrits à fournir (`programme.json › a_fournir`) : *Miserere* et chemin de croix en Carême, *Adoro

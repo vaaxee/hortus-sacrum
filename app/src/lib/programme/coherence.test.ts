@@ -41,7 +41,6 @@ const ADMIS: Record<string, string> = {
 	'prog:salut-plaies': CHAQUE_JOUR,
 	'prog:scapulaire-jahenny': CHAQUE_JOUR,
 	'prog:don-du-jour': CHAQUE_JOUR,
-	'prog:triple-couronne': CHAQUE_JOUR,
 	'prog:priere-du-soir': CHAQUE_JOUR,
 	'prog:fin-dizaine-o-marie': CHAQUE_JOUR,
 	'prog:chapelet gertrude:trois-ave-bonne-mort': CHAQUE_JOUR,

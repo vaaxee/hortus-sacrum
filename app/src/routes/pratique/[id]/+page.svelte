@@ -7,7 +7,17 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer } from '#lib/db.ts';
-	import { ANGELIQUE, fruitDe, garderGrain, grainDit, mystereDe, ROSAIRE, salutationsDe } from '#lib/chapelet.ts';
+	import {
+		ANGELIQUE,
+		couronneDe,
+		fruitDe,
+		garderGrain,
+		grainDit,
+		mystereDe,
+		PETITE_COURONNE,
+		ROSAIRE,
+		salutationsDe
+	} from '#lib/chapelet.ts';
 	import Case from '#lib/design/Case.svelte';
 	import ChapeletGrains from '#lib/design/ChapeletGrains.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -55,7 +65,13 @@
 		() => date,
 		() => voir
 	);
-	const ligne = $derived(vie.jr?.lignes.find((l) => l.id === id));
+	/** Page facultative (heure sainte) : ouverte depuis la page d'une autre ligne, où l'on revient ensuite. */
+	const facultative = $derived(vie.jr?.proposees.find((l) => l.id === id));
+	const ligne = $derived(vie.jr?.lignes.find((l) => l.id === id) ?? facultative);
+	/** Celles que cette page-ci propose. */
+	const proposees = $derived(vie.jr?.proposees.filter((l) => l.dans === id) ?? []);
+	const lienDe = (x: string) => `/pratique/${encodeURIComponent(x)}${laDate.suffixe}`;
+	const hote = $derived(facultative && vie.jr?.lignes.find((l) => l.id === facultative.dans));
 	const lecture = $derived(vie.jr?.lectures.find((l) => l.id === id));
 	// « voir » : une autre variante de la même page, prise un autre jour de la même semaine (les autres mystères du
 	// chapelet, pour dire le rosaire entier) ; la case reste celle du jour
@@ -154,20 +170,36 @@
 		if (k < 0 || sections[k + 1]?.genre !== 'texte') return null;
 		return { k, salutations: salutationsDe(contenuDe(sections[k], vie.corps)), suite: k + 2 };
 	});
-	const forme = $derived(angelique ? ANGELIQUE : ROSAIRE);
-	/** Ce qui distingue les comptes gardés d'une même forme : les mystères du jour ; la couronne angélique n'en a pas. */
-	const compteDe = $derived(angelique ? 'Couronne angélique' : (ligneVue?.sousTitre ?? ''));
+	/** Les trois couronnes de la petite couronne : chaque Je vous salue avec sa louange, telle que la page la porte. */
+	const petites = $derived.by(() => {
+		if (id !== 'prog:petite-couronne') return [];
+		const out = sections.flatMap((s, k) => {
+			const c = s.genre === 'texte' ? couronneDe(contenuDe(s, vie.corps)) : null;
+			return c ? [{ ...c, k }] : [];
+		});
+		return out.length === PETITE_COURONNE.groupes ? out : [];
+	});
+	const forme = $derived(angelique ? ANGELIQUE : petites.length ? PETITE_COURONNE : ROSAIRE);
+	/** Ce qui distingue les comptes gardés d'une même forme : les mystères du jour ; les deux autres couronnes n'en ont pas. */
+	const compteDe = $derived(angelique ? 'Couronne angélique' : petites.length ? 'Petite couronne' : (ligneVue?.sousTitre ?? ''));
 	const dizaines = $derived(
 		angelique
 			? [
 					...angelique.salutations.map((x) => ({ titre: '', offrande: rendre(`### ${x.titre}\n\n${x.texte}`), fin: '' })),
 					{ titre: '', offrande: html(sections[angelique.k + 1]), fin: '' }
 				]
-			: mysteres.map((m) => ({
-					titre: m.titre,
-					offrande: (fruits.sousLeTitre.get(m.k) ?? '') + rendre(m.offrande),
-					fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((_, i) => htmlDeLaSection(m.k + 1 + i))].join('')
-				}))
+			: petites.length
+				? petites.map((c, i) => ({
+						titre: `${['Première', 'Deuxième', 'Troisième'][i]} couronne`,
+						offrande: '',
+						fin: rendre(c.fin),
+						grains: c.louanges.map((x) => rendre(x))
+					}))
+				: mysteres.map((m) => ({
+						titre: m.titre,
+						offrande: (fruits.sousLeTitre.get(m.k) ?? '') + rendre(m.offrande),
+						fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((_, i) => htmlDeLaSection(m.k + 1 + i))].join('')
+					}))
 	);
 	const oeuvresDesMysteres = $derived.by(() => {
 		const sujets = illustrations?.pages[id];
@@ -175,7 +207,7 @@
 		return dizaines.map((_, i) => (illustrations && s?.[i] ? choisir(illustrations, [s[i]], date) : null));
 	});
 	/** Au milieu des grains : l'œuvre de chaque mystère, ou celle de la page quand elle n'en a qu'une. */
-	const oeuvresDesGrains = $derived(angelique ? [oeuvre] : oeuvresDesMysteres);
+	const oeuvresDesGrains = $derived(angelique || petites.length ? [oeuvre] : oeuvresDesMysteres);
 	/**
 	 * Les dizaines du chapelet et les trois couronnes de la petite couronne : chacune dans son cadre, avec ce que la page met à sa
 	 * fin. Par rang de la première section : la fin (non comprise) et le rang de la dizaine.
@@ -201,7 +233,7 @@
 	/** Les cinq dizaines dites : la page reprend à la prière qui les suit. */
 	async function apresLesGrains() {
 		garderGrain(date, compteDe, 0, undefined, forme);
-		const suite = angelique?.suite ?? mysteres[4].suite;
+		const suite = angelique?.suite ?? (petites.length ? petites[2].k + 1 : mysteres[4].suite);
 		history.back();
 		await tick();
 		// la prière qui suit ouvre souvent sa propre partie : c'est à elle qu'on revient, rouverte si on l'avait repliée
@@ -297,10 +329,11 @@
 		oublierPlace(id);
 		if (id === 'prog:chapelet') garderGrain(date, '', 0);
 		if (id === 'prog:couronne-angelique') garderGrain(date, '', 0, undefined, ANGELIQUE);
+		if (id === 'prog:petite-couronne') garderGrain(date, '', 0, undefined, PETITE_COURONNE);
 		muet = true;
 		await cocher(l, date, f, idsPratiques);
 		// décocher laisse sur la page
-		if (f < n && f + 1 >= n) await goto(`/${suffixe}#ligne-${l.id}`);
+		if (f < n && f + 1 >= n) await goto(facultative ? lienDe(facultative.dans) : `/${suffixe}#ligne-${l.id}`);
 	}
 
 	// Reprendre (reprise.ts) : la place se garde en lisant, par section et paragraphe. À une nouvelle ouverture, la page la
@@ -407,7 +440,11 @@
 <main class="page livre" class:entree={!!vie.jr} class:aere={aeree} data-prete={vie.jr ? '' : undefined} bind:this={main}>
 	<div class="page-gauche">
 		<div class="barre-page">
-			<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+			{#if hote}
+				<a class="retour" href={lienDe(hote.id)}><Icone nom="retour" taille={16} /> {hote.titre.split(' : ')[0]}</a>
+			{:else}
+				<a class="retour" href="/{laDate.suffixe}"><Icone nom="retour" taille={16} /> Aujourd’hui</a>
+			{/if}
 			<ModeEglise />
 		</div>
 		{#if vie.jr && (ligne || lecture)}{@render tete()}{/if}
@@ -488,10 +525,10 @@
 				{#each ks as k (k)}
 					{@const g = groupes.get(k)}
 					{#if g}
-						{#if mysteres[0]?.k === k}
+						{#if g.rang === 1 && dizaines.length}
 							<p class="aux-grains">
 								<button type="button" onclick={() => pushState('', { grains: true })}
-									>{commence ? 'Reprendre grain à grain' : 'Dire les dizaines grain à grain'}</button
+									>{commence ? 'Reprendre grain à grain' : `Dire ${petites.length ? 'la couronne' : 'les dizaines'} grain à grain`}</button
 								>
 							</p>
 						{/if}
@@ -552,6 +589,17 @@
 				</div>
 			{/if}
 
+			{#each proposees as x (x.id)}
+				<aside class="proposee" aria-labelledby="proposee-{x.id}">
+					<p class="etiquette">Si vous le souhaitez</p>
+					<h2 id="proposee-{x.id}">{x.titre}</h2>
+					<p class="petit">
+						Facultative, ≈ {enMinutes(minutesDUneRecitation(x, vie.corps))}{faites(x) ? ' · faite' : ''}
+					</p>
+					<p><a class="bouton" href={lienDe(x.id)}>Ouvrir : {x.titre}</a></p>
+				</aside>
+			{/each}
+
 			{#if ligne}
 				{@const n = recitations(ligne)}
 				{@const f = faites(ligne)}
@@ -572,8 +620,8 @@
 		fermer={() => history.back()}
 		achever={apresLesGrains}
 		{forme}
-		nom={angelique ? 'Le chapelet de saint Michel grain à grain' : undefined}
-		fini={angelique ? 'La couronne est dite' : undefined}
+		nom={angelique ? 'Le chapelet de saint Michel grain à grain' : petites.length ? 'La petite couronne grain à grain' : undefined}
+		fini={angelique || petites.length ? 'La couronne est dite' : undefined}
 	/>
 {/if}
 
@@ -737,6 +785,20 @@
 		text-align: center;
 		text-wrap: balance;
 		color: var(--hs-rubrique);
+	}
+	/* une page facultative : proposée à part, sans case */
+	.proposee {
+		margin-top: var(--hs-e7);
+		padding: var(--hs-e5) var(--hs-e4) 0;
+		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+		text-align: center;
+	}
+	.proposee h2 {
+		margin: 0;
+		font-size: var(--hs-t3);
+	}
+	.proposee p {
+		margin: 0 0 var(--hs-e2);
 	}
 	.invitee {
 		margin-bottom: var(--hs-e4);
