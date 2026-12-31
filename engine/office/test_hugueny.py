@@ -32,7 +32,7 @@ RUBRIQUE = re.compile(
 
 def paragraphes(heure: int):
     """Les paragraphes de l'heure, jour après jour, sans le Martyrologe ; des psaumes et des
-    cantiques de l'Ancien Testament (Fillion), les seules antiennes."""
+    cantiques (Fillion), les seules antiennes."""
     for f in sorted(ANNEE.glob("[01]*.json")):
         jour = json.loads(f.read_text(encoding="utf-8"))
         for x in jour["heures"][heure]:
@@ -40,7 +40,7 @@ def paragraphes(heure: int):
             debut = t[:80]
             if "Martyrolog" in debut:
                 continue
-            if re.search(r"\[r\](Psalmus|Canticum (?!Quicumque|Simeonis|Zachariæ|B\. Mariæ))", debut):
+            if re.search(r"\[r\](Psalmus|Canticum (?!Quicumque))", debut):
                 t = "\n".join(x for x in t.split("\n") if x.startswith("[r]Ant."))
             yield t
 

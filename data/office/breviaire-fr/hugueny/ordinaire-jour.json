@@ -1,5 +1,5 @@
 {
- "titre": "Bréviaire romain en français (Hugueny) : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres ; cantiques de l'Évangile",
+ "titre": "Bréviaire romain en français (Hugueny) : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres",
  "source": {
   "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
   "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
@@ -17,7 +17,7 @@
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
  "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français recopié mot pour mot sur l’image, puis comparé mot à mot à deux lectures de machine ; désaccords tranchés sur l’image. Tirets longs des hymnes et lignes de vers rendus par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
- "abreges": "Le livre abrège les reprises des répons brefs (« Inclinez… »), les conclusions et les formules déjà données : une reprise est rendue par les mots mêmes de son répons ; une formule renvoyée à un autre endroit porte la page où elle est imprimée en entier.",
+ "abreges": "Le livre abrège les reprises des répons brefs (« Inclinez… »), les conclusions et les formules déjà données : les points de suspension d'un répons bref ne sont pas repris ; une reprise est rendue par les mots mêmes de son répons ; une formule renvoyée à un autre endroit porte la page où elle est imprimée en entier.",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille.",
  "pieces": [
   {
@@ -53,13 +53,6 @@
    "la": "℣. Glória Patri, et Fílio, * et Spirítui Sancto.",
    "heure": "tierce, sexte, none et vêpres",
    "fr": "Gloire au Père, au Fils et au Saint-Esprit ;",
-   "page": "X"
-  },
-  {
-   "la_sha1": "84523963cf5c",
-   "la": "℟. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.",
-   "heure": "tierce, sexte, none et vêpres",
-   "fr": "comme au commencement, maintenant et toujours et dans les siècles des siècles. Ainsi soit-il.",
    "page": "X"
   },
   {
@@ -378,104 +371,6 @@
    "heure": "laudes",
    "fr": "℟. Les cieux et la terre se réjouissent, alléluia.",
    "page": "XXXVII"
-  },
-  {
-   "la_sha1": "a905ad0f4e53",
-   "la": "Benedíctus ✠ Dóminus, Deus Israël: * quia visitávit, et fecit redemptiónem plebis suæ:",
-   "heure": "laudes",
-   "fr": "Béni soit le Seigneur, le Dieu d'Israël, — parce qu'il a visité son peuple et opéré sa rédemption,",
-   "page": "XXXVII"
-  },
-  {
-   "la_sha1": "33d510605331",
-   "la": "Et eréxit cornu salútis nobis: * in domo David, púeri sui.",
-   "heure": "laudes",
-   "fr": "et qu'il nous a suscité une corne de salut, — dans la maison de David, son serviteur,",
-   "page": "XXXVII-XXXVIII"
-  },
-  {
-   "la_sha1": "0f3eca82402f",
-   "la": "Sicut locútus est per os sanctórum, * qui a sǽculo sunt, prophetárum ejus:",
-   "heure": "laudes",
-   "fr": "Selon qu'il a parlé par la bouche de ses saints prophètes d'autrefois,",
-   "page": "XXXVIII"
-  },
-  {
-   "la_sha1": "d5c7102b3b3a",
-   "la": "Salútem ex inimícis nostris, * et de manu ómnium, qui odérunt nos.",
-   "heure": "laudes",
-   "fr": "Pour nous sauver de nos ennemis et de tous ceux qui nous haïssent,",
-   "page": "XXXVIII"
-  },
-  {
-   "la_sha1": "d1e669e2ce3f",
-   "la": "Ad faciéndam misericórdiam cum pátribus nostris: * et memorári testaménti sui sancti.",
-   "heure": "laudes",
-   "fr": "Afin d'exercer la miséricorde envers nos pères, — et de se souvenir de sa sainte alliance,",
-   "page": "XXXVIII"
-  },
-  {
-   "la_sha1": "d481a591aedf",
-   "la": "Jusjurándum, quod jurávit ad Ábraham patrem nostrum, * datúrum se nobis:",
-   "heure": "laudes",
-   "fr": "Du serment qu'il a juré à Abraham notre père, — de nous donner",
-   "page": "XXXVIII"
-  },
-  {
-   "la_sha1": "a8fc7f08f482",
-   "la": "Ut sine timóre, de manu inimicórum nostrórum liberáti, * serviámus illi.",
-   "heure": "laudes",
-   "fr": "Que, sans crainte, libérés de la main de nos ennemis, — nous le servions,",
-   "page": "XXXVIII"
-  },
-  {
-   "la_sha1": "07ae13e0f4f9",
-   "la": "In sanctitáte, et justítia coram ipso, * ómnibus diébus nostris.",
-   "heure": "laudes",
-   "fr": "Dans la sainteté et la justice, devant sa face, — tous les jours de notre vie.",
-   "page": "XXXVIII"
-  },
-  {
-   "la_sha1": "9dd4099fa3fb",
-   "la": "Et tu, puer, Prophéta Altíssimi vocáberis: * præíbis enim ante fáciem Dómini, paráre vias ejus:",
-   "heure": "laudes",
-   "fr": "Et toi, enfant, tu seras appelé prophète du Très-Haut, — car tu iras devant la face du Seigneur, pour préparer ses voies,",
-   "page": "XXXVIII"
-  },
-  {
-   "la_sha1": "b746406a3a05",
-   "la": "Ad dandam sciéntiam salútis plebi ejus: * in remissiónem peccatórum eórum:",
-   "heure": "laudes",
-   "fr": "En donnant à son peuple, la connaissance du salut, — dans la rémission de leurs péchés,",
-   "page": "XXXVIII-XXXIX"
-  },
-  {
-   "la_sha1": "a50aad0795be",
-   "la": "Per víscera misericórdiæ Dei nostri: * in quibus visitávit nos, óriens ex alto:",
-   "heure": "laudes",
-   "fr": "Grâce au cœur de miséricorde de notre Dieu, — dans lequel nous a visités le soleil levant d'en Haut,",
-   "page": "XXXIX"
-  },
-  {
-   "la_sha1": "54d1ca4cf58e",
-   "la": "Illumináre his, qui in ténebris, et in umbra mortis sedent: * ad dirigéndos pedes nostros in viam pacis.",
-   "heure": "laudes",
-   "fr": "Pour illuminer les assis dans les ténèbres et l'ombre de la mort, — pour diriger nos pas dans le chemin de la paix.",
-   "page": "XXXIX"
-  },
-  {
-   "la_sha1": "b6b8650dfda7",
-   "la": "℣. Glória Patri, et Fílio, * et Spirítui Sancto.",
-   "heure": "laudes",
-   "fr": "Gloire au Père et au Fils et au Saint-Esprit.",
-   "page": "XXXIX"
-  },
-  {
-   "la_sha1": "84523963cf5c",
-   "la": "℟. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.",
-   "heure": "laudes",
-   "fr": "Comme au commencement et maintenant et toujours, et dans les siècles des siècles. Ainsi soit-il.",
-   "page": "XXXIX"
   },
   {
    "la_sha1": "dd330ff31231",
@@ -2293,76 +2188,6 @@
    "page": "XCI"
   },
   {
-   "la_sha1": "ae71ed6748e7",
-   "la": "Magníficat ✠ * ánima mea Dóminum.",
-   "heure": "vêpres",
-   "fr": "Mon âme glorifie le Seigneur,",
-   "page": "XCI"
-  },
-  {
-   "la_sha1": "fa23f7819eab",
-   "la": "Et exsultávit spíritus meus: * in Deo, salutári meo.",
-   "heure": "vêpres",
-   "fr": "Et mon esprit exulte en Dieu mon Sauveur,",
-   "page": "XCI"
-  },
-  {
-   "la_sha1": "7ef757283bba",
-   "la": "Quia respéxit humilitátem ancíllæ suæ: * ecce enim ex hoc beátam me dicent omnes generatiónes.",
-   "heure": "vêpres",
-   "fr": "Parce qu'il a daigné regarder la bassesse de sa servante, — car voici que, désormais, toutes les générations me diront bienheureuse ;",
-   "page": "XCI"
-  },
-  {
-   "la_sha1": "d2163c3e74c5",
-   "la": "Quia fecit mihi magna qui potens est: * et sanctum nomen ejus.",
-   "heure": "vêpres",
-   "fr": "Car il m'a fait de grandes choses, le Puissant, — et saint est son nom,",
-   "page": "XCI"
-  },
-  {
-   "la_sha1": "08864a8f8cd3",
-   "la": "Et misericórdia ejus, a progénie in progénies: * timéntibus eum.",
-   "heure": "vêpres",
-   "fr": "Et sa miséricorde, de génération en génération, sur ceux qui le révèrent.",
-   "page": "XCII"
-  },
-  {
-   "la_sha1": "5a989c860905",
-   "la": "Fecit poténtiam in brácchio suo: * dispérsit supérbos mente cordis sui.",
-   "heure": "vêpres",
-   "fr": "Il a déployé la puissance de son bras ; — il a dispersé ceux qui s'enorgueillissent dans les pensées de leur cœur.",
-   "page": "XCII"
-  },
-  {
-   "la_sha1": "2cb5344ce849",
-   "la": "Depósuit poténtes de sede: * et exaltávit húmiles.",
-   "heure": "vêpres",
-   "fr": "Il a descendu les puissants, de leurs trônes, — et il a exalté les petits.",
-   "page": "XCII"
-  },
-  {
-   "la_sha1": "ade9bf73e95d",
-   "la": "Esuriéntes implévit bonis: * et dívites dimísit inánes.",
-   "heure": "vêpres",
-   "fr": "Les affamés, il les a comblés de biens, — et les riches, il les a renvoyés les mains vides.",
-   "page": "XCII"
-  },
-  {
-   "la_sha1": "c60998331f11",
-   "la": "Suscépit Israël púerum suum: * recordátus misericórdiæ suæ.",
-   "heure": "vêpres",
-   "fr": "Il a relevé Israël, son serviteur, — en souvenir de sa miséricorde,",
-   "page": "XCII"
-  },
-  {
-   "la_sha1": "faf7bd6e8b05",
-   "la": "Sicut locútus est ad patres nostros: * Ábraham, et sémini ejus in sǽcula.",
-   "heure": "vêpres",
-   "fr": "Ainsi qu'il l'avait dit à nos pères, — (promise) à Abraham et à sa postérité pour toujours.",
-   "page": "XCII"
-  },
-  {
    "la_sha1": "63148b7a4fe9",
    "la": "℣. Et ne nos indúcas in tentatiónem:",
    "heure": "vêpres",
@@ -2722,34 +2547,6 @@
    "heure": "vêpres",
    "fr": "℣. Que les âmes des fidèles, par la miséricorde de Dieu, reposent en paix.",
    "page": "XCVIII"
-  },
-  {
-   "la_sha1": "d600156a7820",
-   "la": "Nunc dimíttis ✠ servum tuum, Dómine, * secúndum verbum tuum in pace:",
-   "heure": "complies",
-   "fr": "Tu peux maintenant donner congé à ton serviteur, Seigneur, dans la paix, selon ta parole ;",
-   "page": "CII"
-  },
-  {
-   "la_sha1": "9f136f232443",
-   "la": "Quia vidérunt óculi mei * salutáre tuum,",
-   "heure": "complies",
-   "fr": "Car mes yeux ont vu ton salut,",
-   "page": "CII"
-  },
-  {
-   "la_sha1": "e5496c0124f5",
-   "la": "Quod parásti * ante fáciem ómnium populórum,",
-   "heure": "complies",
-   "fr": "Que tu as préparé à la face de tous les peuples,",
-   "page": "CII"
-  },
-  {
-   "la_sha1": "682b13671ee1",
-   "la": "Lumen ad revelatiónem géntium, * et glóriam plebis tuæ Israël.",
-   "heure": "complies",
-   "fr": "Lumière pour éclairer les Gentils, et gloire de ton peuple Israël.",
-   "page": "CII-CIII"
   },
   {
    "la_sha1": "656402afa752",

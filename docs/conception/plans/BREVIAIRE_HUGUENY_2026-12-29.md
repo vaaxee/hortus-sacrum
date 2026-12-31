@@ -94,3 +94,16 @@ existe dans le latin livré, aucune pièce sans page.
 - Couverture de l'année 2026-2027, psaumes, Martyrologe et rubriques mis à part : Prime 96.7 %, Complies 96.8 % des lignes.
 - Ne vient pas de l'Ordinaire, donc attend le Commun ou les propres : doxologies propres (*Jesu, tibi sit glória*), versets propres du
   répons bref (*Qui natus es*), leçons brèves et antiennes des fêtes, Complies du Triduum et des morts, Martyrologe.
+
+## 9. Lot 1, premier morceau : Ordinaire des autres heures du jour
+
+`data/office/breviaire-fr/hugueny/ordinaire-jour.json` (Laudes, Tierce, Sexte, None, Vêpres ; pp. XXX-XLV et LXII-XCVIII), un fichier à
+part pour ne rien insérer dans celui du lot 0. Le même essai contrôle tous les fichiers du dossier.
+
+- `heure` peut nommer plusieurs heures (« laudes, tierce et none ») ; la pièce qui en nomme le moins l'emporte.
+- Répons brefs : le livre abrège les reprises (« Inclinez… ») ; elles sont rendues par les mots mêmes du répons.
+- Le *Benedictus*, le *Magnificat* et le *Nunc dimittis* ne sont pas pris chez Hugueny : Fillion les donne déjà.
+- Contrôle : pages lues sur l'image, comparaison mot à mot avec Tesseract et ABBYY, puis seconde lecture indépendante à l'œil sur
+  10 pages (91 morceaux) : aucune faute de mot, d'accent ni de ponctuation, hors les points de suspension laissés de côté exprès.
+- Reste des lignes sans français : antiennes, hymnes, capitules et versets du Psautier (morceau suivant), Commun (lot 2), propres.
+- Ensuite : Psautier des heures du jour, puis Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*).
