@@ -209,8 +209,8 @@ l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-1
 
 **Lot 1, premier morceau** (31 déc., branche `claude/breviaire-hugueny-lot1`) : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres,
 `hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). **Deuxième morceau** (branche
-`claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). Suite : Matines, puis Commun
-des saints ; ensuite, nouveau point avec l'utilisateur avant les propres.
+`claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). **Troisième morceau**
+(branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). Suite : Commun des saints (lot 2) ; ensuite, nouveau point avec l'utilisateur avant les propres.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
