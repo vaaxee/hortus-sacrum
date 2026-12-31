@@ -78,7 +78,7 @@ test('coché : avancement, arrêt, reprise, lecture sans réseau', async ({ page
 	expect(erreurs).toEqual([]);
 });
 
-test('place insuffisante : il s’arrête, le dit, et n’efface rien', async ({ page, context, browserName }) => {
+test('place insuffisante : il s’arrête, le dit, laisse une réserve et n’efface rien', async ({ page, context, browserName }) => {
 	test.skip(browserName !== 'chromium', 'le quota se règle par le protocole de Chromium');
 	test.setTimeout(150_000);
 	await ouvrirReglages(page);
@@ -86,10 +86,16 @@ test('place insuffisante : il s’arrête, le dit, et n’efface rien', async ({
 	const cdp = await context.newCDPSession(page);
 	const origin = new URL(page.url()).origin;
 	const { usage } = await cdp.send('Storage.getUsageAndQuota', { origin });
-	await cdp.send('Storage.overrideQuotaForOrigin', { origin, quotaSize: Math.round(usage) + 5_000_000 });
+	await cdp.send('Storage.overrideQuotaForOrigin', { origin, quotaSize: Math.round(usage) + 100_000_000 });
 	await page.getByRole('checkbox', { name: /Garder aussi les grandes images/ }).check();
 	await expect(page.locator('[data-test="grandes-images"]')).toContainText('La place manque', { timeout: 60_000 });
 	const apres = await page.evaluate(async () => (await (await caches.open('hortus-donnees')).keys()).length);
 	expect(apres).toBeGreaterThanOrEqual(avant);
+	// de quoi enregistrer encore les notes et les coches
+	const libre = await page.evaluate(async () => {
+		const { quota, usage } = await navigator.storage.estimate();
+		return quota! - usage!;
+	});
+	expect(libre).toBeGreaterThan(45_000_000);
 	expect(await gardees(page)).toBeLessThan(fichiers.length);
 });

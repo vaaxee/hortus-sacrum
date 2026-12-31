@@ -193,7 +193,7 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Test** : `tests/e2e/hors-ligne.spec.ts`.
 - **Grandes images (31 déc., décision de l'utilisateur)** : Profil › Réglages › « Garder aussi les grandes images » (éteint
   d'office, propre à l'appareil, poids mesuré à la construction) prend `/oeuvres/` après tout le reste ; décocher arrête
-  sans rien effacer. Test : `tests/e2e/grandes-images.spec.ts`.
+  sans rien effacer. Il laisse toujours 50 Mo libres, pour que les notes et les coches s'enregistrent encore. Test : `tests/e2e/grandes-images.spec.ts`.
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
 - **Première visite (30 déc., branche `claude/premiere-visite`)** : l'attente est écrite dans `app.html`, sans script ; à la

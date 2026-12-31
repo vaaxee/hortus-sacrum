@@ -85,10 +85,11 @@ async function toutGarder(): Promise<Fin> {
  * Prendre un à un les fichiers qui manquent : une reprise repart de là où c'était coupé. Réseau perdu ou place épuisée : on
  * s'arrête, sans rien effacer, et on reprendra à la prochaine ouverture.
  */
-async function prendre(cache: Cache, fichiers: string[], signal?: AbortSignal): Promise<Fin> {
+async function prendre(cache: Cache, fichiers: string[], signal?: AbortSignal, reserve = 0): Promise<Fin> {
 	for (const f of fichiers) {
 		if (signal?.aborted) break;
 		if (await cache.match(f)) continue;
+		if (reserve && (await placeLibre()) < reserve) return 'place';
 		try {
 			const rep = await fetch(f, { signal });
 			if (rep.ok) await cache.put(f, rep);
@@ -97,6 +98,13 @@ async function prendre(cache: Cache, fichiers: string[], signal?: AbortSignal): 
 		}
 	}
 	return 'fini';
+}
+
+/** Place que les grandes images laissent libre : l'appareil plein, une note ou une coche ne s'enregistrerait plus. */
+const RESERVE = 50e6;
+async function placeLibre() {
+	const { quota, usage } = (await navigator.storage?.estimate?.().catch(() => undefined)) ?? {};
+	return quota === undefined ? Infinity : quota - (usage ?? 0);
 }
 
 /** Les grandes images, quand l'utilisateur les a demandées ; `arret` les interrompt (case décochée). */
@@ -109,7 +117,7 @@ function garderGrandes() {
 	placePleine = false;
 	const tache: Promise<void> = (async () => {
 		let fin = await garderTout(); // d'abord tout le reste
-		if (fin === 'fini' && !signal.aborted) fin = await prendre(await caches.open(DONNEES), GRANDES, signal);
+		if (fin === 'fini' && !signal.aborted) fin = await prendre(await caches.open(DONNEES), GRANDES, signal, RESERVE);
 		if (!signal.aborted) placePleine = fin === 'place';
 	})().finally(() => {
 		if (grandes === tache) grandes = undefined;
