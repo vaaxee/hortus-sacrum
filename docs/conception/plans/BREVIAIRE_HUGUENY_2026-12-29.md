@@ -106,4 +106,16 @@ part pour ne rien insérer dans celui du lot 0. Le même essai contrôle tous le
 - Contrôle : pages lues sur l'image, comparaison mot à mot avec Tesseract et ABBYY, puis seconde lecture indépendante à l'œil sur
   10 pages (91 morceaux) : aucune faute de mot, d'accent ni de ponctuation, hors les points de suspension laissés de côté exprès.
 - Reste des lignes sans français : antiennes, hymnes, capitules et versets du Psautier (morceau suivant), Commun (lot 2), propres.
-- Ensuite : Psautier des heures du jour, puis Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*).
+
+## 10. Lot 1, deuxième morceau : Psautier des heures du jour
+
+`data/office/breviaire-fr/hugueny/psautier-jour.json` : antiennes, capitules, hymnes et versets de Laudes, Tierce, Sexte, None et
+Vêpres, du dimanche au samedi (pp. 14-301). Prime et Complies étaient au lot 0 ; les psaumes restent à Fillion.
+
+- Une antienne a jusqu'à trois formes latines dans les données (entière, avec l'astérisque, premiers mots) : une pièce pour chacune.
+  Les premiers mots français sont ceux que le livre imprime avant le psaume ; à défaut, tirés de l'antienne (`note` : extrait).
+- La dernière strophe d'une hymne et sa doxologie font une pièce : la doxologie varie d'une férie à l'autre.
+- Un même latin traduit de plusieurs façons selon la férie (*Nox præcéssit*, *Benedíctus Deus et Pater*, *Repléti sumus*,
+  *Dirigátur*) n'a qu'une forme ; `note` donne les autres. Servir la forme de chaque férie demanderait une clé de jour.
+- `hors_annee` garde l'hymne de Laudes du lundi (*Splendor patérnæ glóriæ*), que l'année 2026-2027 ne dit jamais.
+- Suite : Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*, antiennes et versets du Psautier), puis lot 2.
