@@ -141,6 +141,7 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
 
 - **Premier morceau** (pp. [1]-[54]), `commun-apotres.json` : vigiles, Apôtres, Évangélistes, Apôtres et Martyrs au temps pascal,
   avec les leçons et les répons.
+- **Deuxième morceau** (pp. [55]-[106]), `commun-martyrs.json` : un martyr, plusieurs martyrs (pontifes ou non), 327 pièces.
 - Méthode : deux lectures de machine comparées mot à mot, écarts et lettrines tranchés sur l'image, puis relecture à part d'une
   partie des pages. Le français d'une pièce est toujours extrait du texte lu, jamais retapé.
 - Le Commun donne une ligne une fois pour toutes : `heure` nomme toutes les heures où le Bréviaire livré la dit.
@@ -148,5 +149,5 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
 - Oraisons : le livre met « N. » là où le latin livré a déjà le nom du saint. « N. » est gardé dans `fr` et signalé dans `note` ; au
   branchement, il faudra décider s'il est remplacé par le nom.
 - Temps pascal : l'« alléluia » que le livre fait ajouter par une règle (p. [3]) sans l'imprimer n'est pas ajouté.
-- Suite : martyrs, confesseurs, vierges et saintes femmes, Dédicace, Sainte Vierge ; puis nouveau point avec l'utilisateur avant
+- Suite : confesseurs, vierges et saintes femmes, Dédicace, Sainte Vierge ; puis nouveau point avec l'utilisateur avant
   les propres.

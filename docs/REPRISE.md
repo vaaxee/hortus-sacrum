@@ -211,7 +211,7 @@ l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-1
 `hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). **Deuxième morceau** (branche
 `claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). **Troisième morceau**
 (branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). **Lot 2** (branche `claude/breviaire-hugueny-commun`) : Commun des saints, un
-fichier par morceau, `hugueny/commun-*.json` (plan, § 12) ; ensuite, nouveau point avec l'utilisateur avant les propres.
+fichier par morceau, `hugueny/commun-*.json` (plan, § 12 ; faits : Apôtres et Évangélistes, martyrs) ; ensuite, nouveau point avec l'utilisateur avant les propres.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
