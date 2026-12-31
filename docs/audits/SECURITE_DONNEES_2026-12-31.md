@@ -30,6 +30,7 @@ n'est lisible ; une écriture plus ancienne ne remplace pas une plus récente. L
 
 - Sans compte ni fichier de sauvegarde, une app effacée du téléphone perd ses données : le navigateur les efface avec elle.
 - Une coche, un réglage simple (thème, heure) changés sur deux appareils : le plus récent l'emporte.
+- « Fusionner » ne met rien à la corbeille : ce que le fichier y avait et qui est présent ici reste présent.
 - Une version ancienne de l'app encore ouverte garde l'ancien comportement jusqu'à sa mise à jour.
 - Non essayé sur un vrai iPhone.
 - Mot de passe perdu : aucun secours tant que l'envoi de courriels n'est pas branché (`supabase/README.md`, point 3).

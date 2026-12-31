@@ -126,13 +126,17 @@ function noter(collection: string, id: string, trans: Transaction, avant: Ligne 
 		// hors de la transaction, une fois qu'elle a réussi ; un échec ne laisse rien
 		trans.on('complete', () => {
 			const livree = livraison;
+			const depart = generation;
 			const cles = livree ? [] : [...tous.keys()];
 			for (const k of cles) aNoter.set(k, (aNoter.get(k) ?? 0) + 1);
 			garderANoter();
-			Dexie.ignoreTransaction(() => mettreEnFile([...tous.values()], livree))
+			const envol = Dexie.ignoreTransaction(() => mettreEnFile([...tous.values()], livree))
 				.then(() => true)
 				.catch((e) => (console.error(e), false))
 				.then((mise) => {
+					enVol.delete(envol);
+					// la base est passée à un autre compte : ces clés n'y disent plus rien
+					if (depart !== generation) return;
 					for (const k of cles) {
 						const n = aNoter.get(k)! - 1;
 						if (n) aNoter.set(k, n);
@@ -141,6 +145,7 @@ function noter(collection: string, id: string, trans: Transaction, avant: Ligne 
 					}
 					garderANoter();
 				});
+			enVol.add(envol);
 		});
 	}
 	const k = `${collection}:${id}`;
@@ -155,6 +160,10 @@ function noter(collection: string, id: string, trans: Transaction, avant: Ligne 
  */
 const A_NOTER = 'sync-a-noter';
 const aNoter = new Map<string, number>();
+/** Mises en file commencées et pas finies. */
+const enVol = new Set<Promise<unknown>>();
+/** Change avec le compte dont la base garde les données. */
+let generation = 0;
 /** Clé, et l'heure de l'écriture. */
 const manquees = new Map<string, string>();
 function garderANoter() {
@@ -294,7 +303,10 @@ export async function releverLocaux(): Promise<void> {
 			const v = lireLocal(k, aujourdhui);
 			// les rangs d'hier ne s'effacent pas : un nouveau jour n'est pas un choix
 			releve[k] = k === 'seuil' && v === null ? avant : v;
-			if (releve[k] !== avant) file.push(entree(REGLAGES, `local:${k}`, { valeur: v }, quand));
+			if (releve[k] === avant) continue;
+			const deja = (await db.sortie.get(`${REGLAGES}:local:${k}`)) as Attente | undefined;
+			const descend = deja ? deja.connues : connus && [{ valeur: avant }];
+			file.push(entree(REGLAGES, `local:${k}`, { valeur: v }, quand, false, descend));
 		}
 		if (connus && !file.length) return false;
 		await db.meta.put({ cle: LOCAUX, valeur: releve });
@@ -312,7 +324,7 @@ async function recevoirLocal(k: string, valeur: string | null) {
 }
 
 /** L'écran suit un réglage local qui vient d'être posé (compte, sauvegarde). */
-export function refleter(k: string, valeur: string | null) {
+function refleter(k: string, valeur: string | null) {
 	if (k === 'hs-theme') theme.set((valeur as Theme) ?? 'auto');
 	else if (k === 'hs-theme-heure') reglerBascule({ actif: valeur !== 'non' });
 	else if (k === 'hs-theme-soir') reglerBascule({ soir: valeur ?? '' });
@@ -321,6 +333,13 @@ export function refleter(k: string, valeur: string | null) {
 	else if (k === 'hs-da') direction.set(lireDirection(valeur));
 	else if (k === 'hs-eglise') eglise.set(valeur === 'oui');
 	else if (k === 'hs-habits') habitsActifs.set(valeur !== 'non');
+}
+
+/** L'écran suit tous les réglages locaux qu'une sauvegarde vient de poser. */
+export function refleterTout() {
+	// tout lire d'abord : refléter une heure récrit les autres dans le stockage
+	const poses = Object.keys(LOCAL_DU_COMPTE).map((k) => [k, lireLocal(k, '')] as const);
+	for (const [k, v] of poses) if (!k.startsWith('seuil')) refleter(k, v);
 }
 
 // ------------------------------------------------------------------ session
@@ -471,6 +490,14 @@ export async function choisir(quoi: 'emporter' | 'ouvrir'): Promise<void> {
  */
 async function changerDeCompte(uid: string) {
 	const ancien = await proprietaire(uid);
+	// ce qui n'est pas encore en file y entre, pour être mis de côté avec le reste ; ensuite, l'absence d'un objet dans la base neuve
+	// ne doit pas passer pour un effacement
+	await Promise.all(enVol);
+	await rattraper();
+	generation++;
+	aNoter.clear();
+	manquees.clear();
+	garderANoter();
 	await enSilence(async () => {
 		const file = await db.sortie.toArray();
 		const gardees = (await db.meta.toArray()).filter(
@@ -668,8 +695,8 @@ async function envoyerLots(user_id: string, file: Attente[]): Promise<Distant[]>
 			const actuels = (await db.sortie.bulkGet(lot.map((a) => a.cle))) as (Attente | undefined)[];
 			const notes = lot.flatMap((a, k) => {
 				const [x, envoi] = [actuels[k], lignes[k].contenu];
-				if (!x || a.efface || pareil(x.connues?.at(-1), envoi)) return [];
-				return [{ ...x, connues: [x.connues?.[0] ?? null, ...(x.connues ?? []).slice(1).slice(-4), envoi] }];
+				if (!x?.connues || a.efface || pareil(x.connues.at(-1), envoi)) return [];
+				return [{ ...x, connues: [x.connues[0], ...x.connues.slice(1).slice(-4), envoi] }];
 			});
 			await db.sortie.bulkPut(notes);
 		});
@@ -801,6 +828,24 @@ function reunir(distant: unknown[], local: unknown[], base: unknown[]): unknown[
 	return [...new Set([...reste, ...local.filter((x) => !base.includes(x))])];
 }
 
+/**
+ * La version commune la plus récente. La première est sûre ; une suivante, partie sans réponse, l'est si le compte a tout ce
+ * qu'elle portait : l'autre appareil l'avait donc recue avant d'écrire.
+ */
+function baseDe(collection: string, id: string, connues: unknown[], distant: Ligne): Ligne | undefined {
+	const portee = (o: Ligne): unknown[] | null =>
+		collection === 'notes'
+			? String(o.corps ?? '').split('\n')
+			: collection === 'examens'
+				? Object.entries((o.comptes ?? {}) as Ligne)
+				: collection === REGLAGES && estListe(id) && Array.isArray(o.valeur)
+					? o.valeur
+					: null;
+	const la = portee(distant);
+	const recue = (x: unknown) => !!x && !!la && !!portee(x as Ligne)?.every((l) => la.some((m) => pareil(l, m)));
+	return (connues.slice(1).reverse().find(recue) ?? connues[0] ?? undefined) as Ligne | undefined;
+}
+
 /** Un réglage du compte et celui fait ici avant de se connecter. */
 function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlusRecent: boolean): unknown {
 	const k = id.slice('meta:'.length);
@@ -828,12 +873,15 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 			const renvoyer = (contenu: unknown) =>
 				db.sortie.put(entree(r.collection, r.id, contenu, new Date().toISOString(), false, [r.contenu]));
 			// ce que l'on reçoit est la version dont l'attente descend : aucun conflit, l'attente reste, même si l'horloge retarde
-			if (a?.connues?.some((x) => !r.efface && pareil(x, r.contenu))) {
+			// (null : ici, l'objet n'existait plus ; c'est bien l'effacement que l'on reçoit)
+			// À la première rencontre, un réglage d'ici ne descend que de celui d'office : fusionnerReglage tranche
+			const rencontre = premiere && r.collection === REGLAGES;
+			if (!rencontre && a?.connues?.some((x) => (r.efface ? x === null : pareil(x, r.contenu)))) {
 				if (!plusRecent) await db.sortie.put({ ...a, quand: new Date(instant(r.modifie_le)).toISOString() });
 				continue;
 			}
 			const conflit = !premiere && !!a && !a.efface && !r.efface;
-			const base = (a?.connues?.[0] ?? undefined) as Ligne | undefined;
+			const base = a?.connues && baseDe(r.collection, r.id, a.connues, r.contenu);
 
 			if (r.collection === REGLAGES) {
 				const distant = r.efface ? undefined : r.contenu.valeur;
@@ -843,7 +891,7 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);
 					else await renvoyer({ valeur: v });
-				} else if (conflit && estListe(r.id) && Array.isArray(distant)) {
+				} else if (conflit && estListe(r.id) && Array.isArray(distant) && (a.connues || !plusRecent)) {
 					const v = reunir(distant, (a.contenu as { valeur: unknown[] }).valeur, (base?.valeur as unknown[] | undefined) ?? []);
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);

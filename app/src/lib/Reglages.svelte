@@ -11,8 +11,7 @@
 	import Badge from '#lib/Badge.svelte';
 	import { enregistrerUneCopie } from '#lib/copie.ts';
 	import { estPleine } from '#lib/place.ts';
-	import { LOCAL_DU_COMPTE, lireLocal } from '#lib/sync-reglages.ts';
-	import { etatSync, refleter } from '#lib/sync.ts';
+	import { etatSync, refleterTout } from '#lib/sync.ts';
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
 	import type { Texte } from '#lib/types.ts';
@@ -139,7 +138,7 @@
 		importe = true;
 		try {
 			const n = await importer(s, mode, retour);
-			for (const k of Object.keys(LOCAL_DU_COMPTE)) if (!k.startsWith('seuil')) refleter(k, lireLocal(k, ''));
+			refleterTout();
 			return n;
 		} catch (e) {
 			console.error('import', e);

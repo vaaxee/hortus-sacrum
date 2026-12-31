@@ -227,8 +227,8 @@ const CLES: Partial<Record<string, (l: Record<string, unknown>) => unknown[]>> =
 	meta: (l) => [l.cle]
 };
 const JOURNAUX = ['versions', 'coches', 'faits'];
-/** Ce que l'on règle sur un objet sans en changer la date (favori, corbeille, classement). */
-const SANS_DATE = ['favori', 'etiquettes', 'dimensions', 'supprimeLe'];
+/** Ce que l'on règle sur un objet sans en changer la date (favori, classement). */
+const SANS_DATE = ['favori', 'etiquettes', 'dimensions'];
 
 /** Refuse un fichier abîmé avant d'avoir rien changé. */
 function verifier(s: Sauvegarde, noms: readonly string[]) {
@@ -272,7 +272,7 @@ export async function importer(s: Sauvegarde, mode: 'remplacer' | 'fusionner', r
 					else {
 						// un texte livré que le fichier ne connaît pas est venu depuis : l'ôter l'ôterait aussi du compte
 						const la = new Set(lignes.map((l) => l.id));
-						const livres = nom === 'textes' || nom === 'pratiques';
+						const livres = !retour && (nom === 'textes' || nom === 'pratiques');
 						await t.filter((o: Base) => !(livres && !la.has(o.id) && o.origine !== 'personnel' && !!o.original)).delete();
 					}
 					await t.bulkPut(lignes);
@@ -321,12 +321,12 @@ async function fusionnerLigne(nom: string, l: Record<string, unknown>, duFichier
 	const [d, i] = [l, ici].map((o) => String(o.modifieLe ?? ''));
 	const plusRecent = d > i;
 	let garde = plusRecent ? l : ici;
-	// même date des deux côtés : le favori, la corbeille et le classement du fichier reviennent
+	// même date des deux côtés : le favori et le classement du fichier reviennent
 	if (d === i) for (const k of SANS_DATE) if (l[k] !== undefined && garde[k] === undefined) garde = { ...garde, [k]: l[k] };
 	// le fichier est plus récent : ce qui a été réglé ici, et qu'il n'a pas, reste
-	if (plusRecent)
-		for (const k of ['favori', 'etiquettes', 'dimensions'])
-			if (garde[k] === undefined && ici[k] !== undefined) garde = { ...garde, [k]: ici[k] };
+	if (plusRecent) for (const k of SANS_DATE) if (garde[k] === undefined && ici[k] !== undefined) garde = { ...garde, [k]: ici[k] };
+	// ce qui est ici hors de la corbeille n'y retourne pas
+	if (garde !== ici && !ici.supprimeLe && garde.supprimeLe) garde = { ...garde, supprimeLe: undefined };
 	if (nom === 'programme') {
 		const p = { ...(plusRecent ? ici : l), ...garde };
 		if (!pareil(p, ici)) garde = p;

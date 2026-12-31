@@ -1116,6 +1116,93 @@ describe('rien ne se perd', () => {
 		for (const x of [a, b])
 			expect(await x.db.examens.get('x')).toMatchObject({ fin: '2027-01-08', comptes: { '2027-01-07': { midi: 1 } } });
 	});
+	it('changer de compte avec une écriture jamais mise en file : elle attend l’ancien compte, et n’efface rien dans le nouveau', async () => {
+		const a = await (await neuf()).connecter('marie');
+		await a.note('2027-01-10', 'De Marie.');
+		await a.fini();
+		await a.sync.deconnecter();
+		await a.sync.choisir('ouvrir').catch(() => undefined);
+		const b = await (await neuf()).connecter(U);
+		await b.fini();
+		await b.sync.deconnecter();
+		b.uid = 'marie';
+		b.rappel('SIGNED_IN', b.session());
+		await b.fini();
+		expect(b.etat().genre).toBe('choix');
+		const plein = vi.spyOn(b.db.sortie, 'bulkPut').mockRejectedValue(new Error('app fermée'));
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		await b.note('2027-01-10', 'De Marthe.');
+		await new Promise((ok) => setTimeout(ok, 25));
+		plein.mockRestore();
+		await b.sync.choisir('ouvrir');
+		await b.fini();
+		expect(serveur.doc('marie', `notes:${JOUR}`)).toMatchObject({ efface: false, contenu: { corps: 'De Marie.' } });
+		expect(await corps(b)).toBe('De Marie.');
+		expect(b.stockage.getItem('sync-a-noter')).toBeNull();
+		await b.sync.deconnecter();
+		await b.connecter(U);
+		await b.sync.choisir('ouvrir');
+		await b.fini();
+		expect(await corps(b)).toBe('De Marthe.');
+	});
+	it('horloge en avance ailleurs : une coche remise après avoir été ôtée là-bas reste', async () => {
+		const [a, b] = await deux();
+		await b.poser().cocher('x');
+		await b.fini();
+		await b.db.coches.clear();
+		await b.fini();
+		const d = [...serveur.docs.values()].find((x) => x.collection === 'coches')!;
+		d.modifie_le = enUtc(new Date(Date.now() + 600_000).toISOString());
+		await a.fini();
+		await a.cocher('x');
+		await a.fini();
+		await b.fini();
+		for (const x of [a, b]) expect(await x.db.coches.count()).toBe(1);
+		expect(await a.attente()).toEqual([]);
+	});
+	it('horloge en avance ailleurs : un réglage gardé hors de la base, changé ici, reste', async () => {
+		const [a, b] = await deux();
+		b.poser().stockage.setItem('hs-theme', 'nuit');
+		await b.fini();
+		serveur.doc(U, 'reglages:local:hs-theme')!.modifie_le = enUtc(new Date(Date.now() + 600_000).toISOString());
+		await a.fini();
+		expect(a.stockage.getItem('hs-theme')).toBe('nuit');
+		a.stockage.setItem('hs-theme', 'jour');
+		await a.fini();
+		await b.fini();
+		for (const x of [a, b]) expect(x.stockage.getItem('hs-theme')).toBe('jour');
+	});
+	it('attente d’une version d’avant, sans ce dont elle descend : un élément ôté d’une liste ne revient pas', async () => {
+		const [a, b] = await deux();
+		const cle = 'communion-intentions';
+		await b.poser().db.meta.put({ cle, valeur: ['Commune', 'À ôter'] });
+		await b.fini();
+		await a.fini();
+		await a.db.meta.put({ cle, valeur: ['Commune'] });
+		await new Promise((ok) => setTimeout(ok, 25));
+		await a.db.sortie.toCollection().modify((x: Ligne) => void delete x.connues);
+		await a.fini();
+		expect((await a.db.meta.get(cle))!.valeur).toEqual(['Commune']);
+		expect(serveur.doc(U, `reglages:meta:${cle}`)!.contenu.valeur).toEqual(['Commune']);
+	});
+	it('réponse perdue, puis l’autre appareil continue : aucune ligne ne se double', async () => {
+		const [a, b] = await deux();
+		await a.poser().note('2027-01-10', 'Matin.');
+		await a.fini();
+		await b.fini();
+		await ecrire(a, 'Matin.\nMidi.');
+		const vrai = serveur.upsert.bind(serveur);
+		serveur.upsert = (uid, l) => (vrai(uid, l), { error: { message: 'réponse perdue' } });
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		await a.fini(1);
+		serveur.upsert = vrai;
+		await b.fini();
+		await ecrire(b, 'Matin.\nMidi.\nDe B.');
+		await b.fini();
+		await ecrire(a, 'Matin.\nMidi, à l’église.');
+		for (const x of [a, b, a]) await x.fini();
+		for (const x of [a, b]) expect((await corps(x))!.split('\n').sort()).toEqual(['De B.', 'Matin.', 'Midi, à l’église.']);
+	});
 	it('« Tout remplacer » par un vieux fichier n’ôte à personne un texte livré depuis', async () => {
 		const [a, b] = await deux();
 		const s = structuredClone(await a.base.exporter());
@@ -1200,6 +1287,46 @@ describe('sauvegarde', () => {
 		await a.base.importer(s, 'fusionner');
 		expect(await a.db.programme.get('angelus')).toMatchObject({ duree: 5, actif: false, heures: ['06:30'] });
 		expect(await a.texte('b')).toMatchObject({ corps: 'Autre.', favori: true });
+	});
+	it('fusionner ne remet pas à la corbeille ce qui en est sorti', async () => {
+		const { a } = await pleine();
+		await a.fete('f');
+		await a.base.mettreALaCorbeille('fetes', 'f');
+		await a.base.mettreALaCorbeille('textes', 'b');
+		const s = structuredClone(await a.base.exporter());
+		await a.base.sortirDeLaCorbeille('fetes', 'f');
+		await a.base.sortirDeLaCorbeille('textes', 'b');
+		const recent = structuredClone(s);
+		(recent.tables.fetes as Ligne[])[0].modifieLe = '2100-01-01T00:00:00.000Z';
+		for (const x of [s, recent]) {
+			await a.base.importer(x, 'fusionner');
+			expect((await a.db.fetes.get('f'))!.supprimeLe).toBeUndefined();
+			expect((await a.texte('b')).supprimeLe).toBeUndefined();
+		}
+	});
+	it('les heures clair et sombre du fichier s’appliquent et restent', async () => {
+		const { a, s } = await pleine();
+		const app = await import('./apparence.ts');
+		app.reglerBascule({ actif: true, soir: '20:00', matin: '07:00' });
+		// comme l'app ouverte : chaque réglage de la bascule est récrit dans le stockage
+		const fin = app.basculeHoraire.subscribe((b) => {
+			a.stockage.setItem('hs-theme-soir', b.soir);
+			a.stockage.setItem('hs-theme-matin', b.matin);
+		});
+		await a.base.importer({ ...s, locaux: { 'hs-theme-soir': '18:15', 'hs-theme-matin': '05:45' } }, 'remplacer');
+		a.sync.refleterTout();
+		fin();
+		expect(get(app.basculeHoraire)).toMatchObject({ soir: '18:15', matin: '05:45' });
+		expect(a.stockage.getItem('hs-theme-soir')).toBe('18:15');
+	});
+	it('revenir à l’état d’avant ôte aussi un texte livré que le fichier avait ramené', async () => {
+		const { a, s } = await pleine();
+		await a.base.supprimerDefinitivement('textes', 'd');
+		const avant = structuredClone(await a.base.exporter());
+		await a.base.importer(s, 'remplacer');
+		expect(await a.texte('d')).toBeTruthy();
+		await a.base.importer(avant, 'remplacer', true);
+		expect(await a.texte('d')).toBeUndefined();
 	});
 	it('revenir à l’état d’avant rend aussi le temps de chaque jour', async () => {
 		const { a, s } = await pleine();
