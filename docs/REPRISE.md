@@ -201,6 +201,12 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
   question du temps commence par « L'essentiel » (`seuil-depart`, `seuil.ts`) ; qui utilisait déjà l'app ne voit rien changer.
   Règles et cas : `docs/conception/PREMIERE_OUVERTURE.md` › Lot 4.
 
+## Bréviaire en français, Hugueny : lot 0 (31 déc., branche `claude/breviaire-hugueny`)
+
+Prime et Complies de l'Ordinaire, *Quicumque* et antiennes de ces heures au Psautier :
+`data/office/breviaire-fr/hugueny/ordinaire.json`, non branché, contrôlé par `engine/office/test_hugueny.py`. Décisions de
+l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-12-29.md`, § 7 et 8.
+
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
 `cartesDuJour()` (`app/src/lib/communion.ts`) dit quelles cartes le jour offre : le Vendredi saint, la communion spirituelle seule ; le
