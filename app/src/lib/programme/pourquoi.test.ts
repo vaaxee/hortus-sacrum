@@ -38,10 +38,10 @@ const calculer = (date: string, cle = '2026-2027', extra: Partial<Contexte> = {}
 		...extra
 	});
 };
-/** Tout ce qui doit une phrase : lignes, lectures, prières insérées, annotations du plan. */
+/** Tout ce qui doit une phrase : lignes, pages facultatives, lectures, prières insérées, annotations du plan. */
 const presents = (jr: Journee) =>
 	new Set([
-		...[...jr.lignes, ...jr.lectures].flatMap((h) => [h.id, ...h.invites, ...h.sections.map((s) => s.origine)]),
+		...[...jr.lignes, ...jr.proposees, ...jr.lectures].flatMap((h) => [h.id, ...h.invites, ...h.sections.map((s) => s.origine)]),
 		...jr.lignes.flatMap((l) => l.annotations.map((a) => a.source))
 	]);
 const phrase = (date: string, id: string, cle?: string) => {

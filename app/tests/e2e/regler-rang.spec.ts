@@ -8,7 +8,7 @@ test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true
 const ligne = (page: Page, id: string) => page.locator(`a[href*="${encodeURIComponent(id)}"]`).first();
 const deborde = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 const COURONNE = 'prog:petite-couronne';
-const TRIPLE = 'prog:triple-couronne';
+const BRIGITTE = 'prog:brigitte';
 const CHAPELET = 'prog:chapelet';
 const LE_27 = '/?date=2027-02-27';
 
@@ -67,7 +67,7 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	await expect(ligne(page, COURONNE)).toBeVisible();
 	await niveau('Sine supererogatoriis');
 	await expect(ligne(page, COURONNE)).toHaveCount(0);
-	await expect(ligne(page, TRIPLE)).toBeVisible();
+	await expect(ligne(page, BRIGITTE)).toBeVisible();
 	const laissees = page.locator('.laissees');
 	await expect(laissees).toContainText('1 dévotion laissée de côté aujourd’hui');
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
@@ -124,7 +124,7 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	const rang = (titre: string) => page.getByRole('group', { name: `Rang de « ${titre} »` });
 	const choix = (titre: string, nom: string) => rang(titre).getByRole('button', { name: nom, exact: true });
 	const article = (titre: string) => page.locator('li').filter({ has: rang(titre) });
-	const TR = "Triple Couronne d'or du Sacré-Cœur";
+	const BR = 'Quinze oraisons de sainte Brigitte';
 	const programme = async () => {
 		await page.goto('/programme');
 		await expect(rang('Chapelet')).toBeVisible({ timeout: 60_000 });
@@ -138,24 +138,24 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 
 	// rendue principale dans « Régler le programme » : « Vos réponses » la montre gardée avec l'essentiel
 	await programme();
-	await choix(TR, 'Principale').click();
-	await expect(choix(TR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
+	await choix(BR, 'Principale').click();
+	await expect(choix(BR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await page.goto('/profil');
 	await expect(section.getByLabel(TEMPS)).toHaveValue('choisi', { timeout: 60_000 });
-	await expect(section.getByLabel(/Triple Couronne/)).toBeChecked();
+	await expect(section.getByLabel(/sainte Brigitte/)).toBeChecked();
 	await expect(section.getByLabel(/Petite couronne de la sainte Vierge/)).not.toBeChecked();
 	await page.goto(LE_27);
-	await expect(ligne(page, TRIPLE)).toBeVisible({ timeout: 60_000 });
+	await expect(ligne(page, BRIGITTE)).toBeVisible({ timeout: 60_000 });
 	await expect(ligne(page, COURONNE)).toHaveCount(0);
 
 	// décochée dans « Vos réponses » : « Régler le programme » la montre à son rang livré
 	await page.goto('/profil');
 	// un toucher, et non uncheck() : plus rien n'étant gardé, la case s'en va avec son groupe
-	await section.getByLabel(/Triple Couronne/).click();
+	await section.getByLabel(/sainte Brigitte/).click();
 	await expect(section.getByLabel(TEMPS)).toHaveValue('essentiel');
 	await programme();
-	await expect(choix(TR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true');
-	await expect(article(TR).getByText('Rang par défaut.')).toBeVisible();
+	await expect(choix(BR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true');
+	await expect(article(BR).getByText('Rang par défaut.')).toBeVisible();
 
 	// cochée dans « Vos réponses », puis rendue à son défaut dans « Régler le programme »
 	await page.goto('/profil');

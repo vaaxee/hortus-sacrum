@@ -215,8 +215,10 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   (3 sept., canonisé en 1954, après le livre) et S. Jean Léonardi (9 oct., absent du fascicule 12) ; recherche du
   26 déc. plus bas. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
   compris, transcrits** (31 déc., `data/office/breviaire-fr/hugueny/ordinaire.json`, non branché). **Manque** le *Misereátur nostri* de la
-  récitation privée : le livre n'en imprime que la forme « vous » du chœur (p. LV). Le reste (hymnes, antiennes,
-  capitules, leçons) n'est pas transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  récitation privée : le livre n'en imprime que la forme « vous » du chœur (p. LV). **Ordinaire de Laudes, Tierce, Sexte,
+  None et Vêpres transcrit** (`hugueny/ordinaire-jour.json`) ; **manquent** les conclusions « Per eúmdem », « Qui vivis »
+  et « Qui tecum vivit » en entier (le livre les abrège toujours). Le reste (Psautier, Matines, Commun, propres)
+  n'est pas transcrit ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org**, mais il est sur canadienfrancais.org (trouvé le 29 déc.). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
@@ -550,8 +552,8 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
 - **Avant ou après ?** Beringer et le livre de 1893 impriment « Un *Pater* et trois *Ave* », puis la salutation, sans dire
   laquelle se récite d'abord. La page et le grain à grain montrent les deux ensemble, dans l'ordre imprimé.
 - **Vie d'Antonia d'Astonac** (« livre IIe, chapitre 14e ») : l'ouvrage que cite le livre de 1893 n'a pas été retrouvé.
-- **Les autres couronnes** (petite couronne, Triple Couronne, chapelet) : leur répartition dans la journée n'est pas décidée ;
-  rien n'y est changé. Étude et questions : `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md` (suite du 28 déc.).
+- **Les autres couronnes** : décidé le 31 déc. (petite couronne et chapelet chaque jour, Triple Couronne dans l'heure sainte du
+  jeudi, facultative ; `docs/REPRISE.md`). Étude et questions : `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md` (suite du 28 déc.).
 
 ## Petit bréviaire du Sacré-Cœur : une ligne à voir sur l'image (29 déc. 2026)
 
