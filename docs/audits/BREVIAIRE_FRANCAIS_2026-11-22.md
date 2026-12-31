@@ -263,3 +263,10 @@ des saints 3). Toutes portent « LABERGERIE, PARIS » et la mention « © Biblio
 Le Propre des saints du 1er au 13 janvier (S. Hilaire ouvre le fascicule 2) est sans doute dans le fascicule 2 du Propre
 du temps (Noël à l'Épiphanie), à vérifier. Couche texte : Tesseract (`fra+Latin`), colonnes latin et français
 entremêlées : la transcription demandera le même travail que pour Fillion (découpe des colonnes, relecture sur l'image).
+
+## Hugueny, lot 0 : Prime et Complies (31 décembre 2026)
+
+254 pièces lues sur l'image, puis comparées mot à mot à deux lectures de machine (ABBYY et Tesseract), sans faute de texte trouvée ; seconde lecture indépendante à l'œil sur 6 pages, 0 faute. Couverture : Prime 96.7 %, Complies 96.8 % des lignes de l'année
+(`python3 engine/office/test_hugueny.py --manques` liste le reste). Points douteux, gardés dans la donnée (`lecture`, `note`) : trace de
+virgule après « m'insultent » (p. LX) ; « Sauve-moi » p. 95 mais « Sauvez-moi » p. 97 ; « péchés.. » (p. LII). Le plan
+`docs/conception/plans/BREVIAIRE_HUGUENY_2026-12-29.md` porte les décisions et la suite.
