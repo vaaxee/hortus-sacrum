@@ -1572,3 +1572,37 @@ describe('premiers vendredis et samedis : chaque mois du plan, après la série 
 		});
 	}
 });
+
+describe('heure sainte : page facultative du jeudi (décisions du 31 déc. 2026)', () => {
+	const ANNEE = CALENDRIER.map((j) => calculer(j.date));
+	const HEURE = 'prog:heure-sainte';
+	it('proposée chaque jeudi dans la dévotion du jour, et jamais une ligne d’aucun jour', () => {
+		for (const jr of ANNEE) {
+			const jeudi = new Date(jr.date + 'T12:00:00').getDay() === 4;
+			expect(
+				jr.proposees.map((l) => [l.id, l.dans]),
+				jr.date
+			).toEqual(jeudi ? [[HEURE, 'prog:devotion-jeudi']] : []);
+			if (jeudi) expect(ligne(jr, 'prog:devotion-jeudi'), jr.date).toBeDefined();
+			for (const id of [HEURE, 'prog:triple-couronne']) expect(ligne(jr, id), jr.date).toBeUndefined();
+			for (const id of ['prog:petite-couronne', 'prog:chapelet', 'prog:couronne-angelique']) expect(ligne(jr, id), jr.date).toBeDefined();
+		}
+	});
+	it('ses textes n’entrent pas dans ceux du jour ; dite, elle compte pour ses indulgences, sans rien ajouter à ce qui est demandé', () => {
+		const jr = calculer('2027-01-07');
+		expect(jr.textes.has('precieuxsang1890:heure-sainte-colloques')).toBe(false);
+		const bilan = (n: number) => indulgencesDuJour(jr, (l) => (l.id === HEURE ? n : 0), new Map(), INDULGENCES);
+		expect(bilan(0).gagnees.jours).toBe(0);
+		expect(bilan(1).gagnees.jours).toBeGreaterThan(0);
+		expect(bilan(1).possibles).toEqual(bilan(0).possibles);
+	});
+	it('désactivée par l’utilisateur, elle n’est plus proposée ; sa durée réglée est gardée', () => {
+		const regle = (r: object) => calculer('2027-01-07', PROGRAMME, { reglages: [{ id: HEURE, modifieLe: '', ...r }] }).proposees;
+		expect(regle({ actif: false })).toEqual([]);
+		expect(regle({ duree: 60 })[0].duree).toBe(60);
+	});
+	it('un réglage resté sur l’ancienne ligne de la Triple Couronne ne la fait pas revenir', () => {
+		const jr = calculer('2027-01-08', PROGRAMME, { reglages: [{ id: 'prog:triple-couronne', rang: 'praecipua', modifieLe: '' }] });
+		expect(ligne(jr, 'prog:triple-couronne')).toBeUndefined();
+	});
+});

@@ -136,7 +136,7 @@ describe(`matrice sur ${ANNEE.length} jours`, () => {
 			// les fins des textes que l'entrée apporte elle-même (dans sa page ou chez son hôte)
 			const fins = new Set(
 				[...ANNEE, ...AVEC_REPONSES].flatMap((j) =>
-					[...j.lignes, ...j.lectures].flatMap((l) =>
+					[...j.lignes, ...j.proposees, ...j.lectures].flatMap((l) =>
 						l.sections.filter((s) => s.origine === e.id && s.texte).flatMap((s) => dimensions(s.texte!)?.fin ?? [])
 					)
 				)

@@ -10,6 +10,8 @@
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { chargerIllustrations, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { avecSonBouton, rendrePriere } from '#lib/langues.ts';
 	import Office from '#lib/Office.svelte';
 	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { breviaireDuJour, chargerCommuns, horsDuBreviaire, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
@@ -108,6 +110,7 @@
 	}
 	const enRegard = $derived(breviaire === 'romain' && francais && !!fillion && !!romain);
 	const renduRomain = $derived(francais && fillion ? (t: string) => rendreAvecFillion(t, fillion!) : undefined);
+	const renduDuTexte = $derived(texte && ((t: string) => avecSonBouton(rendrePriere(texte, t), texte.id)));
 	const jourParvum = $derived(parvum ? parvumDuJour(parvum, date) : undefined);
 	const heuresParvum = $derived(jourParvum ? heuresDe(jourParvum.corps) : []);
 	// bréviaires enluminés : une grande œuvre ouvre l'heure (en tête du texte, ou page de gauche du livre ouvert), et une
@@ -165,7 +168,7 @@
 		{#if breviaire === 'sacre-coeur'}
 			{#if texte && heures.length}
 				<p class="petit">{texte.titre.replace('Petit bréviaire du Sacré-Cœur — ', '')}</p>
-				<Office corps={texte.corps} {heures} ligne="lec:office" {date} {coches} {enluminures} bind:heureVue />
+				<Office corps={texte.corps} rendu={renduDuTexte} {heures} ligne="lec:office" {date} {coches} {enluminures} bind:heureVue />
 				<p class="source"><a href="/prieres/{encodeURIComponent(texte.id)}">L’office entier, sa source</a></p>
 			{:else if vie.jr}
 				<p class="aide">L’office du jour n’est pas dans la bibliothèque.</p>
@@ -176,7 +179,7 @@
 			{#if romain && heuresRomain.length}
 				<div class="bascule-fr">
 					<p class="petit"><em lang="la">{romain.office}</em> · latin{francais ? ', psaumes en regard' : ''}</p>
-					<button class="bouton" onclick={basculerFrancais}>{francais ? 'Latin seul' : 'Psaumes en français'}</button>
+					<BoutonLangue nom="Français" ouvert={francais} basculer={basculerFrancais} />
 				</div>
 				<Office
 					corps={romain.corps}

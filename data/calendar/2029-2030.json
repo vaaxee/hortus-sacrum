@@ -4149,8 +4149,25 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi1-6",
-  "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit_incipit": "Vultum tuum deprecabúntur omnes dívites…",
+  "introit": {
+   "la": [
+    "!Ps 44:13; 44:15-16",
+    "v. Vultum tuum deprecabúntur omnes dívites plebis: adducéntur Regi Vírgines post eam: próximæ ejus adducéntur tibi in lætítia et exsultatióne.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Vultum tuum deprecabúntur omnes dívites plebis: adducéntur Regi Vírgines post eam: próximæ ejus adducéntur tibi in lætítia et exsultatióne."
+   ],
+   "fr": [
+    "!Ps 44:13; 44:15-16",
+    "v. Tous les puissants de la terre imploreront votre regard. A votre suite viendront des chœurs de vierges, vos compagnes ; elles seront présentées au Roi dans la joie et l’allégresse.",
+    "!Ps 44:2",
+    "Mon cœur éclate en un cantique excellent ; c’est à la gloire du Roi que je consacre mon œuvre.",
+    "&Gloria",
+    "v. Tous les puissants de la terre imploreront votre regard. A votre suite viendront des chœurs de vierges, vos compagnes ; elles seront présentées au Roi dans la joie et l’allégresse."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -7682,7 +7699,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Quadp2-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -20896,7 +20930,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent06-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -24968,7 +25019,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent12-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -27590,7 +27658,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent16-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -28236,7 +28321,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent17-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,

@@ -300,6 +300,10 @@ largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indic
 **La règle des petites capitales.** Tout ce qui étiquette (date, rang, bouton, onglet, légende) est en petites capitales
 de Garamond, pas en capitales tapées ni en gras.
 
+**La règle d'une seule langue.** Le français et le latin d'une prière ne se montrent pas ensemble d'eux-mêmes : la seconde langue
+est sous le bouton « Latin » ou « Français » (`BoutonLangue.svelte`, `.langue` : le cadre des boutons, en petit, un chevron), puis
+se déplie en encre douce derrière un filet d'or.
+
 **La règle du fer à gauche.** Un paragraphe qui contient ℣/℟ ou des retours de ligne (psaume, hymne, litanie) n'est
 jamais justifié. Au téléphone, aucun texte ne l'est : une ligne de 35 à 45 signes justifiée creuse de grands blancs.
 
