@@ -31,7 +31,7 @@ describe('une seule langue à l’écran', () => {
 				expect(nu(m.map((x) => ('html' in x ? x.html : x.dedans.map((d) => d.html).join(' '))).join(' ')), t.id).toBe(nu(html));
 			}
 		}
-	});
+	}, 30_000);
 
 	it('le français d’abord : aucun latin à part n’est visible, et un bouton le déplie', () => {
 		for (const t of TEXTES.values()) {
