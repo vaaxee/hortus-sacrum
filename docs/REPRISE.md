@@ -681,6 +681,9 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     `localStorage`), l'écran d'accueil se lève en 1,6 s (trait à la couleur liturgique, lumière dans l'arche, puis la fête et
     l'introït) ; un toucher l'achève, « Entrer au jardin » répond dès le début, et les jours de noir n'ont pas de lumière. L'accueil
     nomme désormais l'office du jour.
+    **Arches entières sur iPhone : fait (31 déc., branche `claude/arches-iphone`)** : Safari étirait la niche des œuvres, coupée à droite
+    et en bas ; plus de hauteur en pourcentage dans une boîte à `aspect-ratio`. Chérubins retirés de l'accueil :
+    `docs/audits/ARCHES_IPHONE_2026-12-31.md`. Essai : `tests/e2e/arches-iphone.spec.ts`.
     **Un dessin propre au grec : fait (25 déc., branche `claude/dessin-grec`)** : parti C, « le manuscrit ». Tapis de fleurs à la couleur
     du jour, portique en Π en tête des pages, case en losange, Caudex pour les titres. Tout est dans `grecque.css` ; la direction latine ne
     change pas : `docs/conception/DESSIN_GREC_2026-12-25.md`.

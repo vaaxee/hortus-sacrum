@@ -408,10 +408,6 @@
 		letter-spacing: 0.06em;
 	}
 }
-/* les deux chérubins de l'arche latine n'ont pas leur place de part et d'autre du tapis */
-:root[data-da='grecque'] .accueil .cherub {
-	display: none;
-}
 
 /* ---- première ouverture : le titre de chaque pas est en bas de casse, donc dans la police du texte ---- */
 :root[data-da='grecque'] .hs .ouverture h1 {
