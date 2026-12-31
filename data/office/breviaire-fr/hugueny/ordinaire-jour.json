@@ -1,0 +1,2919 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres ; cantiques de l'Évangile",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "corps": {
+    "titre": "Ordinaire, Psautier, Commun des saints",
+    "url": "https://archive.org/details/le-breviaire-romain-000001439"
+   },
+   "s13": {
+    "titre": "Propre des saints, fascicule 13",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-des-saints-fascicule-13-000001206"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "non_branche": "Données seulement : ni chargeur, ni affichage.",
+ "methode": "Français recopié mot pour mot sur l’image, puis comparé mot à mot à deux lectures de machine ; désaccords tranchés sur l’image. Tirets longs des hymnes et lignes de vers rendus par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
+ "abreges": "Le livre abrège les reprises des répons brefs (« Inclinez… »), les conclusions et les formules déjà données : une reprise est rendue par les mots mêmes de son répons ; une formule renvoyée à un autre endroit porte la page où elle est imprimée en entier.",
+ "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille.",
+ "pieces": [
+  {
+   "la_sha1": "cadddca0a0e2",
+   "la": "℣. Deus ✠ in adjutórium meum inténde.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "℣. O Dieu, venez à mon aide !",
+   "page": "X"
+  },
+  {
+   "la_sha1": "d3222fdcf613",
+   "la": "℟. Dómine, ad adjuvándum me festína.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "℟. Seigneur, hâtez-vous de me secourir !",
+   "page": "X"
+  },
+  {
+   "la_sha1": "64e621618b03",
+   "la": "Glória Patri, et Fílio, * et Spirítui Sancto.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Gloire au Père, au Fils et au Saint-Esprit ;",
+   "page": "X"
+  },
+  {
+   "la_sha1": "9273ddf92b61",
+   "la": "Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "comme au commencement, maintenant et toujours et dans les siècles des siècles. Ainsi soit-il.",
+   "page": "X"
+  },
+  {
+   "la_sha1": "b6b8650dfda7",
+   "la": "℣. Glória Patri, et Fílio, * et Spirítui Sancto.",
+   "heure": "tierce, sexte, none et vêpres",
+   "fr": "Gloire au Père, au Fils et au Saint-Esprit ;",
+   "page": "X"
+  },
+  {
+   "la_sha1": "84523963cf5c",
+   "la": "℟. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.",
+   "heure": "tierce, sexte, none et vêpres",
+   "fr": "comme au commencement, maintenant et toujours et dans les siècles des siècles. Ainsi soit-il.",
+   "page": "X"
+  },
+  {
+   "la_sha1": "3434b56f4cb5",
+   "la": "Allelúja.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Alléluia.",
+   "page": "X",
+   "note": "rendu « Dieu soit loué ! » au début de Matines (p. X), avec cette note du traducteur : « Désormais nous ne traduirons plus le mot hébreu Alléluia, dont le sens est familier à la plupart de nos lecteurs. »"
+  },
+  {
+   "la_sha1": "b5f2b4fd4477",
+   "la": "Laus tibi, Dómine, Rex ætérnæ glóriæ.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Louange à vous, Seigneur, Roi d'éternelle gloire.",
+   "page": "X"
+  },
+  {
+   "la_sha1": "09b6f9523c29",
+   "la": "Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris: et ne nos indúcas in tentatiónem: sed líbera nos a malo. Amen.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Notre Père qui êtes aux cieux, que votre nom soit sanctifié ; que votre règne arrive ; que votre volonté soit faite sur la terre comme au ciel ; donnez-nous aujourd'hui notre pain de chaque jour ; pardonnez-nous nos offenses, comme nous pardonnons à ceux qui nous ont offensés ; et ne nous laissez pas succomber à la tentation ; mais délivrez-nous du mal. Ainsi soit-il.",
+   "page": "III-IV"
+  },
+  {
+   "la_sha1": "edef49973e25",
+   "la": "Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris:",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Notre Père qui êtes aux cieux, que votre nom soit sanctifié ; que votre règne arrive ; que votre volonté soit faite sur la terre comme au ciel ; donnez-nous aujourd'hui notre pain de chaque jour ; pardonnez-nous nos offenses, comme nous pardonnons à ceux qui nous ont offensés ;",
+   "page": "III-IV"
+  },
+  {
+   "la_sha1": "9dfe577e0aab",
+   "la": "Ave María, grátia plena; Dóminus tecum: benedícta tu in muliéribus, et benedíctus fructus ventris tui Jesus. Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous ; vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l'heure de notre mort. Ainsi soit-il.",
+   "page": "IV"
+  },
+  {
+   "la_sha1": "dca30282045a",
+   "la": "℟. Deo grátias.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "℟. A Dieu grâces soient rendues.",
+   "page": "XXXI"
+  },
+  {
+   "la_sha1": "7eecde64eded",
+   "la": "Veníte, et ascendámus ad montem Dómini, et ad domum Dei Jacob, et docébit nos vias suas, et ambulábimus in sémitis ejus: quia de Sion exíbit lex, et verbum Dómini de Jerúsalem.",
+   "heure": "laudes",
+   "fr": "Venez et montons à la montagne du Seigneur, à la maison du Dieu de Jacob et il nous enseignera ses voies et nous marcherons dans ses sentiers ; car c'est de Sion que sortira la loi et le verbe du Seigneur, de Jérusalem.",
+   "page": "XXX-XXXI"
+  },
+  {
+   "la_sha1": "c38108e83090",
+   "la": "En clara vox redárguit\nObscúra quæque, pérsonans:\nProcul fugéntur sómnia,\nAb alto Jesus prómicat.",
+   "heure": "laudes",
+   "fr": "Voici qu'une voix claire confond\nde sa résonnance, toute obscurité,\nque bien loin fuient les songes ;\nd'en haut, Jésus rayonne.",
+   "page": "XXXI"
+  },
+  {
+   "la_sha1": "ef4c56578b60",
+   "la": "Mens jam resúrgat, tórpida,\nNon ámplius jacens humi:\nSidus refúlget jam novum,\nUt tollat omne nóxium.",
+   "heure": "laudes",
+   "fr": "Que l'esprit secoue sa torpeur\nEt ne soit plus gisant à terre.\nVoici que brille l'astre nouveau\nPour enlever tout ce qui nuit.",
+   "page": "XXXI"
+  },
+  {
+   "la_sha1": "fb5a75951272",
+   "la": "En Agnus ad nos míttitur\nLaxáre gratis débitum:\nOmnes simul cum lácrimis\nPrecémur indulgéntiam.",
+   "heure": "laudes",
+   "fr": "Voici, l'agneau nous est envoyé,\npour remettre gratis nos dettes.\nTous ensemble, avec larmes,\ninvoquons son indulgence ;",
+   "page": "XXXI"
+  },
+  {
+   "la_sha1": "a1f683a27e50",
+   "la": "Ut cum secúndo fúlserit,\nMetúque mundum cínxerit,\nNon pro reátu púniat,\nSed nos pius tunc prótegat.",
+   "heure": "laudes",
+   "fr": "Afin qu'à son fulgurant retour,\nQuand la crainte étreindra le monde,\nIl n'ait pas à punir nos fautes,\nmais que sa pitié nous protège.",
+   "page": "XXXI-XXXII"
+  },
+  {
+   "la_sha1": "e255740377a7",
+   "la": "Virtus, honor, laus, glória\nDeo Patri cum Fílio,\nSancto simul Paráclito,\nIn sæculórum sǽcula.",
+   "heure": "laudes",
+   "fr": "Puissance, honneur, louange et gloire\nà Dieu le Père avec son Fils,\nainsi qu'au saint Paraclet,\ndans les siècles des siècles.",
+   "page": "XXXII"
+  },
+  {
+   "la_sha1": "251ae9e67f57",
+   "la": "Amen.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Ainsi soit-il.",
+   "page": "C"
+  },
+  {
+   "la_sha1": "8ab88a2ab866",
+   "la": "℟. Amen.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "℟. Ainsi soit-il.",
+   "page": "LV"
+  },
+  {
+   "la_sha1": "0c660f5efd3e",
+   "la": "Orémus.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Prions.",
+   "page": "XLIII"
+  },
+  {
+   "la_sha1": "e3bf1bd437b7",
+   "la": "℣. Vox clamántis in desérto: Paráte viam Dómini.",
+   "heure": "laudes",
+   "fr": "℣. Une voix crie dans le désert : Préparez les voies du Seigneur.",
+   "page": "XXXII"
+  },
+  {
+   "la_sha1": "a9445fde4b37",
+   "la": "℟. Rectas fácite sémitas ejus.",
+   "heure": "laudes",
+   "fr": "℟. De droiture, faites-lui des sentiers.",
+   "page": "XXXII"
+  },
+  {
+   "la_sha1": "e08101e95fcf",
+   "la": "Clama, ne cesses, quasi tuba exálta vocem tuam, et annúntia pópulo meo scélera eórum, et dómui Jacob peccáta eórum.",
+   "heure": "laudes",
+   "fr": "Crie, ne cesse pas, hausse ta voix et annonce à mon peuple, ses crimes, à la maison de Jacob, ses péchés.",
+   "page": "XXXII"
+  },
+  {
+   "la_sha1": "d0bc4aa48af4",
+   "la": "O sol salútis, íntimis,\nJesu, refúlge méntibus,\nDum, nocte pulsa, grátior\nOrbi dies renáscitur.",
+   "heure": "laudes",
+   "fr": "O soleil de salut, ô Jésus !\nBrille à l'intime de nos cœurs,\ntandis que chassant la nuit, plus gracieux,\nrenaît le jour à notre globe.",
+   "page": "XXXII"
+  },
+  {
+   "la_sha1": "3bd904ee0eb7",
+   "la": "Dans tempus acceptábile,\nDa lacrimárum rívulis\nLaváre cordis víctimam,\nQuam læta adúrat cáritas.",
+   "heure": "laudes",
+   "fr": "Nous donnant un temps de faveur,\ndonne-nous des ruisseaux de larmes,\npour laver l'hostie du cœur,\nque brûle une joyeuse charité.",
+   "page": "XXXIII"
+  },
+  {
+   "la_sha1": "470753bd5ce6",
+   "la": "Quo fonte manávit nefas,\nFluent perénnes lácrimæ,\nSi virga pœniténtiæ\nCordis rigórem cónterat.",
+   "heure": "laudes",
+   "fr": "De la source d'où coula le crime,\nils couleront éternels, les pleurs,\nsi la verge de pénitence,\nde notre cœur, broie la dureté.",
+   "page": "XXXIII"
+  },
+  {
+   "la_sha1": "c8faa34d5dc9",
+   "la": "Dies venit, dies tua,\nIn qua reflórent ómnia:\nLætémur et nos in viam\nTua redúcti déxtera.",
+   "heure": "laudes",
+   "fr": "Le jour vient, ton jour à toi,\ndans lequel tout reverdira.\nQue sa joie soit nôtre, au chemin\noù nous a ramenés ta droite.",
+   "page": "XXXIII"
+  },
+  {
+   "la_sha1": "98f201100298",
+   "la": "Te prona mundi máchina,\nClemens, adóret, Trínitas,\nEt nos novi per grátiam\nNovum canámus cánticum.",
+   "heure": "laudes",
+   "fr": "Qu'inclinée, la machine du monde\nT'adore, clémente Trinité\nEt nous, renouvelés par la grâce,\nChantons un cantique nouveau.",
+   "page": "XXXIII"
+  },
+  {
+   "la_sha1": "225f06086987",
+   "la": "℣. Ángelis suis Deus mandávit de te.",
+   "heure": "laudes",
+   "fr": "℣. A ses Anges, Dieu t'a confié.",
+   "page": "XXXIII"
+  },
+  {
+   "la_sha1": "37b421edd587",
+   "la": "℟. Ut custódiant te in ómnibus viis tuis.",
+   "heure": "laudes",
+   "fr": "℟. Pour qu'ils te gardent en toutes tes voies.",
+   "page": "XXXIII"
+  },
+  {
+   "la_sha1": "7e2657a23365",
+   "la": "Veníte, mittámus lignum in panem ejus, et eradámus eum de terra vivéntium, et nomen ejus non memorétur ámplius.",
+   "heure": "laudes",
+   "fr": "Venez, jetons du bois dans son pain, et rayons-le de la terre des vivants et que de son nom la mémoire s'éteigne.",
+   "page": "XXXIV"
+  },
+  {
+   "la_sha1": "c2f51133af11",
+   "la": "Lustra sex qui jam perégit,\nTempus implens córporis,\nSponte líbera Redémptor\nPassióni déditus,\nAgnus in Crucis levátur\nImmolándus stípite.",
+   "heure": "laudes",
+   "fr": "Ayant achevé ses six lustres,\nau terme de sa vie corporelle,\nde cœur, librement, le Rédempteur,\nà la Passion s'étant livré,\nest hissé au gibet de la Croix\npour y être l'agneau immolé.",
+   "page": "XXXIV"
+  },
+  {
+   "la_sha1": "b1b7d3c85d5c",
+   "la": "Felle potus ecce languet,\nSpina, clavi, láncea,\nMite corpus perforárunt,\nUnda manat, et cruor:\nTerra, pontus, astra, mundus,\nQuo lavántur flúmine!",
+   "heure": "laudes",
+   "fr": "Abreuvé de fiel, le voici languissant,\nÉpines, clous et lance,\nOnt déchiré son pauvre corps,\nL'eau coule et aussi le sang.\nTerre, mers, astres et monde\nPar quel flot sont-ils lavés !",
+   "page": "XXXIV"
+  },
+  {
+   "la_sha1": "76b0fb93490b",
+   "la": "Crux fidélis, inter omnes\nArbor una nóbilis:\nSilva talem nulla profert\nFronde, flore, gérmine:\nDulce ferrum, dulce lignum\nDulce pondus sústinent.",
+   "heure": "laudes",
+   "fr": "Croix de la promesse, entre tous,\narbre d'unique noblesse !\nNulle forêt n'en a de tels,\npour les feuilles, la fleur et le fruit.\nO doux fer ! O doux bois !\nQuel doux fardeau vous soutenez.",
+   "page": "XXXIV"
+  },
+  {
+   "la_sha1": "45a259048e32",
+   "la": "Flecte ramos, arbor alta,\nTensa laxa víscera,\nEt rigor lentéscat ille,\nQuem dedit natívitas:\nEt supérni membra Regis\nTende miti stípite.",
+   "heure": "laudes",
+   "fr": "Ploie tes rameaux, arbre sublime,\nadoucis la tension de tes fibres,\net qu'elle fléchisse, la dureté\nque t'a donnée ta nature,\npour que les membres du Roi d'en Haut\nsoient moins tendus par ton bois.",
+   "page": "XXXV"
+  },
+  {
+   "la_sha1": "509122e08896",
+   "la": "Sola digna tu fuísti\nFerre mundi víctimam;\nAtque portum præparáre\nArca mundo náufrago,\nQuam sacer cruor perúnxit,\nFusus Agni córpore.",
+   "heure": "laudes",
+   "fr": "Toi seule tu as été digne\nde porter l'hostie du monde,\net de nous préparer un port,\narche du monde naufragé,\nqu'arrose le Sang sacré\nversé par le corps de l'Agneau.",
+   "page": "XXXV"
+  },
+  {
+   "la_sha1": "d88a356a65c9",
+   "la": "Sempitérna sit beátæ\nTrinitáti glória:\nÆqua Patri, Filióque,\nPar decus Paráclito:\nUníus, Triníque nomen\nLaudet univérsitas.",
+   "heure": "laudes",
+   "fr": "Qu'éternelle soit la gloire\nde l'heureuse Trinité !\négalement au Père et au Fils,\npareil honneur au Paraclet !\nQue de l'Être un et trine, le nom\nsoit loué par l'Univers entier.",
+   "page": "XXXV"
+  },
+  {
+   "la_sha1": "541f2975abd0",
+   "la": "℣. Éripe me de inimícis meis, Deus meus.",
+   "heure": "laudes",
+   "fr": "℣. Arrachez-moi, Seigneur, à mes ennemis.",
+   "page": "XXXV"
+  },
+  {
+   "la_sha1": "bef37e2b3294",
+   "la": "℟. Et ab insurgéntibus in me líbera me.",
+   "heure": "laudes",
+   "fr": "℟. Et de ceux qui se lèvent contre moi, délivrez-moi.",
+   "page": "XXXV"
+  },
+  {
+   "la_sha1": "b783dd8c046c",
+   "la": "Christus resúrgens ex mórtuis jam non móritur, mors illi ultra non dominábitur. Quod enim mórtuus est peccáto, mórtuus est semel: quod autem vivit, vivit Deo.",
+   "heure": "laudes",
+   "fr": "Le Christ ressuscité des morts ne meurt plus. La mort sur lui n'a plus d'empire ; car mort au péché, il est mort une fois pour toutes et vivant, il vit pour Dieu.",
+   "page": "XXXVI"
+  },
+  {
+   "la_sha1": "f1ff81b0039c",
+   "la": "Auróra cælum púrpurat,\nÆther resúltat láudibus,\nMundus triúmphans júbilat,\nHorrens avérnus ínfremit:",
+   "heure": "laudes",
+   "fr": "L'aurore empourpre le ciel,\nL'air retentit de louanges,\nLe monde triomphant jubile,\nL'enfer épouvanté frémit,",
+   "page": "XXXVI"
+  },
+  {
+   "la_sha1": "2ff1d0ef16d8",
+   "la": "Rex ille dum fortíssimus\nDe mortis inférno specu\nPatrum senátum líberum\nEdúcit ad vitæ jubar.",
+   "heure": "laudes",
+   "fr": "A l'heure où ce Roi des forts,\nde l'infernal antre de la mort,\nramène libéré, le sénat de nos pères,\nà la joyeuse lumière de la vie.",
+   "page": "XXXVI"
+  },
+  {
+   "la_sha1": "51d732f3d13d",
+   "la": "Cujus sepúlcrum plúrimo\nCustóde signábat lapis,\nVictor triúmphat, et suo\nMortem sepúlcro fúnerat.",
+   "heure": "laudes",
+   "fr": "A son sépulcre, nombreuse\nétait la garde scellant la pierre\nvainqueur, il triomphe et sa tombe\ndevient la tombe de la mort.",
+   "page": "XXXVI"
+  },
+  {
+   "la_sha1": "51548d6c1da9",
+   "la": "Sat fúneri, sat lácrimis,\nSat est datum dolóribus:\nSurréxit exstínctor necis,\nClamat corúscans Ángelus.",
+   "heure": "laudes",
+   "fr": "Assez de deuil, assez de larmes,\nAssez de temps à la douleur ;\nIl est ressuscité, le tombeur de la mort,\nIl nous le crie, l'éclat de l'ange.",
+   "page": "XXXVI-XXXVII"
+  },
+  {
+   "la_sha1": "140e5234fb4c",
+   "la": "Ut sis perénne méntibus\nPaschále, Jesu, gáudium,\nA morte dira críminum\nVitæ renátos líbera.",
+   "heure": "laudes",
+   "fr": "Pour être éternellement aux âmes,\nLeur joie pascale, ô Jésus ;\nDe la cruelle mort du péché,\nDélivre les régénérés.",
+   "page": "XXXVII"
+  },
+  {
+   "la_sha1": "8ea8dccfbda0",
+   "la": "Ut sis perénne méntibus\nPaschále Jesu gáudium;\nA morte dira críminum\nVitæ renátos líbera.",
+   "heure": "laudes",
+   "fr": "Pour être éternellement aux âmes,\nLeur joie pascale, ô Jésus ;\nDe la cruelle mort du péché,\nDélivre les régénérés.",
+   "page": "XXXVII"
+  },
+  {
+   "la_sha1": "dede4f2edbab",
+   "la": "Deo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
+   "heure": "laudes",
+   "fr": "Au Dieu Père soit la gloire,\net au Fils qui, d'entre les morts,\nest ressuscité, ainsi qu'au Paraclet,\ndans les siècles éternels.",
+   "page": "XXXVII"
+  },
+  {
+   "la_sha1": "dede4f2edbab",
+   "la": "Deo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
+   "heure": "prime, tierce, sexte, none et complies",
+   "fr": "Qu'à Dieu le Père soit la gloire,\net au Fils qui, d'entre les morts,\nest ressuscité, ainsi qu'au Paraclet,\ndans les siècles éternels.",
+   "page": "XX",
+   "note": "imprimée à l'hymne de Matines du temps pascal, avec cette rubrique : « Ainsi se terminent toutes les Hymnes de même mètre, jusqu'à la Vigile de l'Ascension inclusivement »"
+  },
+  {
+   "la_sha1": "7e816ad62b6f",
+   "la": "℣. In resurrectióne tua, Christe, allelúja.",
+   "heure": "laudes",
+   "fr": "℣. De votre résurrection, ô Christ, alléluia.",
+   "page": "XXXVII"
+  },
+  {
+   "la_sha1": "12a6e793b7da",
+   "la": "℟. Cæli et terra læténtur, allelúja.",
+   "heure": "laudes",
+   "fr": "℟. Les cieux et la terre se réjouissent, alléluia.",
+   "page": "XXXVII"
+  },
+  {
+   "la_sha1": "a905ad0f4e53",
+   "la": "Benedíctus ✠ Dóminus, Deus Israël: * quia visitávit, et fecit redemptiónem plebis suæ:",
+   "heure": "laudes",
+   "fr": "Béni soit le Seigneur, le Dieu d'Israël, — parce qu'il a visité son peuple et opéré sa rédemption,",
+   "page": "XXXVII"
+  },
+  {
+   "la_sha1": "33d510605331",
+   "la": "Et eréxit cornu salútis nobis: * in domo David, púeri sui.",
+   "heure": "laudes",
+   "fr": "et qu'il nous a suscité une corne de salut, — dans la maison de David, son serviteur,",
+   "page": "XXXVII-XXXVIII"
+  },
+  {
+   "la_sha1": "0f3eca82402f",
+   "la": "Sicut locútus est per os sanctórum, * qui a sǽculo sunt, prophetárum ejus:",
+   "heure": "laudes",
+   "fr": "Selon qu'il a parlé par la bouche de ses saints prophètes d'autrefois,",
+   "page": "XXXVIII"
+  },
+  {
+   "la_sha1": "d5c7102b3b3a",
+   "la": "Salútem ex inimícis nostris, * et de manu ómnium, qui odérunt nos.",
+   "heure": "laudes",
+   "fr": "Pour nous sauver de nos ennemis et de tous ceux qui nous haïssent,",
+   "page": "XXXVIII"
+  },
+  {
+   "la_sha1": "d1e669e2ce3f",
+   "la": "Ad faciéndam misericórdiam cum pátribus nostris: * et memorári testaménti sui sancti.",
+   "heure": "laudes",
+   "fr": "Afin d'exercer la miséricorde envers nos pères, — et de se souvenir de sa sainte alliance,",
+   "page": "XXXVIII"
+  },
+  {
+   "la_sha1": "d481a591aedf",
+   "la": "Jusjurándum, quod jurávit ad Ábraham patrem nostrum, * datúrum se nobis:",
+   "heure": "laudes",
+   "fr": "Du serment qu'il a juré à Abraham notre père, — de nous donner",
+   "page": "XXXVIII"
+  },
+  {
+   "la_sha1": "a8fc7f08f482",
+   "la": "Ut sine timóre, de manu inimicórum nostrórum liberáti, * serviámus illi.",
+   "heure": "laudes",
+   "fr": "Que, sans crainte, libérés de la main de nos ennemis, — nous le servions,",
+   "page": "XXXVIII"
+  },
+  {
+   "la_sha1": "07ae13e0f4f9",
+   "la": "In sanctitáte, et justítia coram ipso, * ómnibus diébus nostris.",
+   "heure": "laudes",
+   "fr": "Dans la sainteté et la justice, devant sa face, — tous les jours de notre vie.",
+   "page": "XXXVIII"
+  },
+  {
+   "la_sha1": "9dd4099fa3fb",
+   "la": "Et tu, puer, Prophéta Altíssimi vocáberis: * præíbis enim ante fáciem Dómini, paráre vias ejus:",
+   "heure": "laudes",
+   "fr": "Et toi, enfant, tu seras appelé prophète du Très-Haut, — car tu iras devant la face du Seigneur, pour préparer ses voies,",
+   "page": "XXXVIII"
+  },
+  {
+   "la_sha1": "b746406a3a05",
+   "la": "Ad dandam sciéntiam salútis plebi ejus: * in remissiónem peccatórum eórum:",
+   "heure": "laudes",
+   "fr": "En donnant à son peuple, la connaissance du salut, — dans la rémission de leurs péchés,",
+   "page": "XXXVIII-XXXIX"
+  },
+  {
+   "la_sha1": "a50aad0795be",
+   "la": "Per víscera misericórdiæ Dei nostri: * in quibus visitávit nos, óriens ex alto:",
+   "heure": "laudes",
+   "fr": "Grâce au cœur de miséricorde de notre Dieu, — dans lequel nous a visités le soleil levant d'en Haut,",
+   "page": "XXXIX"
+  },
+  {
+   "la_sha1": "54d1ca4cf58e",
+   "la": "Illumináre his, qui in ténebris, et in umbra mortis sedent: * ad dirigéndos pedes nostros in viam pacis.",
+   "heure": "laudes",
+   "fr": "Pour illuminer les assis dans les ténèbres et l'ombre de la mort, — pour diriger nos pas dans le chemin de la paix.",
+   "page": "XXXIX"
+  },
+  {
+   "la_sha1": "b6b8650dfda7",
+   "la": "℣. Glória Patri, et Fílio, * et Spirítui Sancto.",
+   "heure": "laudes",
+   "fr": "Gloire au Père et au Fils et au Saint-Esprit.",
+   "page": "XXXIX"
+  },
+  {
+   "la_sha1": "84523963cf5c",
+   "la": "℟. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.",
+   "heure": "laudes",
+   "fr": "Comme au commencement et maintenant et toujours, et dans les siècles des siècles. Ainsi soit-il.",
+   "page": "XXXIX"
+  },
+  {
+   "la_sha1": "dd330ff31231",
+   "la": "Kýrie, eléison. Christe, eléison. Kýrie, eléison.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Seigneur, ayez pitié de nous. Christ, ayez pitié de nous. Seigneur, ayez pitié de nous.",
+   "page": "XXXIX-XL"
+  },
+  {
+   "la_sha1": "63148b7a4fe9",
+   "la": "℣. Et ne nos indúcas in tentatiónem:",
+   "heure": "laudes",
+   "fr": "℣. Et ne nous laissez pas succomber à la tentation.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "40f794252b39",
+   "la": "℟. Sed líbera nos a malo.",
+   "heure": "laudes",
+   "fr": "℟. Mais délivrez-nous du mal.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "a355652c4d12",
+   "la": "℣. Ego dixi: Dómine, miserére mei.",
+   "heure": "laudes",
+   "fr": "℣. J'ai dit : Seigneur ; ayez pitié de moi.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "76e18b942399",
+   "la": "℟. Sana ánimam meam quia peccávi tibi.",
+   "heure": "laudes",
+   "fr": "℟. Guérissez mon âme, car j'ai péché contre vous.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "475ad679c733",
+   "la": "℣. Convértere, Dómine, úsquequo?",
+   "heure": "laudes",
+   "fr": "℣. Revenez, Seigneur.. à quand donc (ce retour) ?",
+   "page": "XL",
+   "lecture": "deux points de suite après « Seigneur » à l'impression"
+  },
+  {
+   "la_sha1": "dd78b3772d60",
+   "la": "℟. Et deprecábilis esto super servos tuos.",
+   "heure": "laudes",
+   "fr": "℟. Écoutez la prière de vos serviteurs.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "b8fd87350dfb",
+   "la": "℣. Fiat misericórdia tua, Dómine, super nos.",
+   "heure": "laudes",
+   "fr": "℣. Que votre miséricorde, Seigneur, soit sur nous.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "3435751abdd2",
+   "la": "℟. Quemádmodum sperávimus in te.",
+   "heure": "laudes",
+   "fr": "℟. A la mesure de notre espérance en vous.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "a0372614af31",
+   "la": "℣. Sacerdótes tui induántur justítiam.",
+   "heure": "laudes",
+   "fr": "℣. Que vos prêtres revêtent la justice.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "f6c14f6451e4",
+   "la": "℟. Et sancti tui exsúltent.",
+   "heure": "laudes",
+   "fr": "℟. Et que vos Saints exultent.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "90134aac8146",
+   "la": "℣. Orémus pro beatíssimo Papa nostro",
+   "heure": "laudes",
+   "fr": "℣. Prions pour notre Saint Père le Pape",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "95844353553a",
+   "la": "℟. Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus.",
+   "heure": "laudes",
+   "fr": "℟. Que le Seigneur le conserve et intensifie sa vie, qu'il le fasse heureux sur la terre et ne le livre pas à la volonté de ses ennemis.",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "8d7cd8efc152",
+   "la": "℣. Orémus et pro Antístite nostro",
+   "heure": "laudes",
+   "fr": "℣. Prions aussi pour notre évêque",
+   "page": "XL"
+  },
+  {
+   "la_sha1": "aa3f16a25fe1",
+   "la": "℟. Stet et pascat in fortitúdine tua, Dómine, in sublimitáte nóminis tui.",
+   "heure": "laudes",
+   "fr": "℟. Qu'il se tienne ferme et fasse paître ses brebis dans votre force, ô Seigneur, et sous la sublimité de votre nom.",
+   "page": "XL-XLI"
+  },
+  {
+   "la_sha1": "e832d1e60159",
+   "la": "℣. Dómine, salvum fac regem.",
+   "heure": "laudes",
+   "fr": "℣. Seigneur, gardez sauf le roi.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "fd4bef21f46c",
+   "la": "℟. Et exáudi nos in die, qua invocavérimus te.",
+   "heure": "laudes",
+   "fr": "℟. Et exaucez-nous quand nous vous invoquons.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "ec19b8df69a8",
+   "la": "℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ.",
+   "heure": "laudes",
+   "fr": "℣. Gardez sauf votre peuple, Seigneur, et bénissez votre héritage.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "2deaa04a3483",
+   "la": "℟. Et rege eos, et extólle illos usque in ætérnum.",
+   "heure": "laudes",
+   "fr": "℟. Et dirigez-les et élevez-les jusque dans l'éternité.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "5a0b4b4b3555",
+   "la": "℣. Meménto Congregatiónis tuæ.",
+   "heure": "laudes",
+   "fr": "℣. Souvenez-vous de votre Congrégation.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "257de3f1764c",
+   "la": "℟. Quam possedísti ab inítio.",
+   "heure": "laudes",
+   "fr": "℟. Qui a été vôtre dès son commencement.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "14019fb8c3f1",
+   "la": "℣. Fiat pax in virtúte tua.",
+   "heure": "laudes",
+   "fr": "℣. Que la paix (ô cité de Dieu) soit sur tes murailles.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "90f6a949660a",
+   "la": "℟. Et abundántia in túrribus tuis.",
+   "heure": "laudes",
+   "fr": "℟. Et l'abondance dans tes tours.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "56c91de0c795",
+   "la": "℣. Orémus pro benefactóribus nostris.",
+   "heure": "laudes",
+   "fr": "℣. Prions pour nos bienfaiteurs.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "aeb67ffd722a",
+   "la": "℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen.",
+   "heure": "laudes",
+   "fr": "℟. Daignez, Seigneur, donner à tous ceux qui nous font du bien la récompense de la vie éternelle. Ainsi soit-il.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "6813907e92ce",
+   "la": "℣. Orémus pro fidélibus defúnctis.",
+   "heure": "laudes",
+   "fr": "℣. Prions pour les fidèles défunts.",
+   "page": "XLI"
+  },
+  {
+   "la_sha1": "a5a8356ade31",
+   "la": "℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis.",
+   "heure": "laudes",
+   "fr": "℟. Donnez-leur, Seigneur, le repos éternel et que la lumière sans déclin luise sur eux.",
+   "page": "XLI-XLII"
+  },
+  {
+   "la_sha1": "a8eb0bd094d4",
+   "la": "℣. Requiéscant in pace.",
+   "heure": "laudes",
+   "fr": "℣. Qu'ils reposent en paix.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "4b5be98b1026",
+   "la": "℣. Pro frátribus nostris abséntibus.",
+   "heure": "laudes",
+   "fr": "℣. Pour nos frères absents.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "a630e310acf8",
+   "la": "℟. Salvos fac servos tuos, Deus meus, sperántes in te.",
+   "heure": "laudes",
+   "fr": "℟. Gardez saufs, ô mon Dieu, vos serviteurs qui espèrent en vous.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "37976085bbcc",
+   "la": "℣. Pro afflíctis et captívis.",
+   "heure": "laudes",
+   "fr": "℣. Pour les affligés et les captifs.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "ad0de24cb4c4",
+   "la": "℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis.",
+   "heure": "laudes",
+   "fr": "℟. Délivrez-les, Dieu d'Israël, de toutes leurs tribulations.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "2bbf53d72233",
+   "la": "℣. Mitte eis, Dómine, auxílium de sancto.",
+   "heure": "laudes",
+   "fr": "℣. Envoyez-leur secours, Seigneur, de vos saintes demeures.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "885c54ee360e",
+   "la": "℟. Et de Sion tuére eos.",
+   "heure": "laudes",
+   "fr": "℟. Et de Sion, couvrez-les de votre protection.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "7d8f6c5a4e7f",
+   "la": "℣. Dómine, Deus virtútum, convérte nos.",
+   "heure": "laudes",
+   "fr": "℣. Seigneur, Dieu des vertus, convertissez-nous.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "2792d52e2697",
+   "la": "℟. Et osténde fáciem tuam, et salvi érimus.",
+   "heure": "laudes",
+   "fr": "℟. Montrez-nous votre face et nous serons sauvés.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "53bf9300d721",
+   "la": "℣. Exsúrge, Christe, ádjuva nos.",
+   "heure": "laudes",
+   "fr": "℣. Levez-vous, ô Christ, aidez-nous.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "0f422f942a78",
+   "la": "℟. Et líbera nos propter nomen tuum.",
+   "heure": "laudes",
+   "fr": "℟. Et délivrez-nous, pour l'honneur de votre nom.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "d573d9f0b5b4",
+   "la": "℣. Dómine, exáudi oratiónem meam.",
+   "heure": "laudes",
+   "fr": "℣. Seigneur, exaucez ma prière.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "95f558476827",
+   "la": "℟. Et clamor meus ad te véniat.",
+   "heure": "laudes",
+   "fr": "℟. Et que mon cri parvienne jusqu'à vous.",
+   "page": "XLII"
+  },
+  {
+   "la_sha1": "2e3905bfa5ee",
+   "la": "[r]Ant.[/r] Beáta Dei Génitrix Virgo María, Sanctíque omnes intercédant pro nobis ad Dóminum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que la Bienheureuse Vierge Marie Mère de Dieu et tous les Saints intercèdent pour nous auprès du Seigneur.",
+   "page": "XLIII"
+  },
+  {
+   "la_sha1": "88136e26b486",
+   "la": "℣. Mirificávit Dóminus Sanctos suos.",
+   "heure": "laudes",
+   "fr": "℣. Le Seigneur a fait de ses Saints, des merveilles.",
+   "page": "XLIII"
+  },
+  {
+   "la_sha1": "aa8bc76cd357",
+   "la": "℟. Et exaudívit eos clamántes ad se.",
+   "heure": "laudes",
+   "fr": "℟. Et il les a exaucés criant vers lui.",
+   "page": "XLIII"
+  },
+  {
+   "la_sha1": "8a5316887eec",
+   "la": "A cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis: et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto",
+   "heure": "laudes",
+   "fr": "De tout péril du corps et de l'esprit, nous vous le demandons, Seigneur, défendez-nous ; et par l'intercession de la bienheureuse et glorieuse Marie Mère de Dieu, et toujours Vierge, et aussi du Bienheureux Joseph, des Bienheureux Pierre et Paul vos Apôtres, du Bienheureux",
+   "page": "XLIII"
+  },
+  {
+   "la_sha1": "5a69a59e24f4",
+   "la": "et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte.",
+   "heure": "laudes",
+   "fr": "et de tous les Saints, accordez-nous, dans votre bienveillance, le salut et la paix, afin que toute erreur et toute opposition étant supprimées, votre Église vous serve en sécurité et liberté.",
+   "page": "XLIII-XLIV"
+  },
+  {
+   "la_sha1": "dd51b2630c4f",
+   "la": "[r]Ant.[/r] Crucifíxus surréxit a mórtuis, et redémit nos, allelúja, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Crucifié est ressuscité des morts et nous a rachetés, alléluia, alléluia.",
+   "page": "XLIV"
+  },
+  {
+   "la_sha1": "d758ae83ddb2",
+   "la": "℣. Dícite in natiónibus, allelúja.",
+   "heure": "laudes",
+   "fr": "℣. Dites parmi les nations, alléluia.",
+   "page": "XLIV"
+  },
+  {
+   "la_sha1": "74bf14d7d6db",
+   "la": "℟. Quia Dóminus regnávit a ligno, allelúja.",
+   "heure": "laudes",
+   "fr": "℟. Que le Seigneur a établi son règne par le bois de la Croix, alléluia.",
+   "page": "XLIV"
+  },
+  {
+   "la_sha1": "385b770fbb7d",
+   "la": "Deus qui pro nobis Fílium tuum Crucis patíbulum subíre voluísti, ut inimíci a nobis expélleres potestátem: concéde nobis fámulis tuis; ut resurrectiónis grátiam consequámur.",
+   "heure": "laudes",
+   "fr": "O Dieu, qui avez voulu que votre Fils subisse pour nous le supplice de la Croix, afin de nous soustraire au pouvoir de l'ennemi ; accordez-nous, à nous qui sommes vos serviteurs, la faveur d'obtenir la grâce de la résurrection.",
+   "page": "XLIV-XLV"
+  },
+  {
+   "la_sha1": "07104d4669a4",
+   "la": "℣. Benedicámus Dómino.",
+   "heure": "laudes, tierce, sexte et none",
+   "fr": "℣. Bénissons le Seigneur.",
+   "page": "XLV"
+  },
+  {
+   "la_sha1": "066c3e9e3a2e",
+   "la": "℣. Fidélium ánimæ per misericórdiam Dei requiéscant in pace.",
+   "heure": "laudes, tierce, sexte et none",
+   "fr": "℣. Que les âmes des fidèles, par la miséricorde de Dieu, reposent en paix.",
+   "page": "XLV"
+  },
+  {
+   "la_sha1": "209a79082f28",
+   "la": "℣. Dóminus det nobis suam pacem.",
+   "heure": "laudes",
+   "fr": "℣. Que le Seigneur nous donne sa paix.",
+   "page": "XLV"
+  },
+  {
+   "la_sha1": "23cd1d06a9bf",
+   "la": "℟. Et vitam ætérnam. Amen.",
+   "heure": "laudes",
+   "fr": "℟. Et la vie éternelle. Ainsi soit-il.",
+   "page": "XLV"
+  },
+  {
+   "la_sha1": "e00c7752c7bd",
+   "la": "℣. Divínum auxílium ✠ máneat semper nobíscum.",
+   "heure": "laudes",
+   "fr": "℣. Que le divin secours demeure toujours avec nous.",
+   "page": "XLV"
+  },
+  {
+   "la_sha1": "cff9c33b2980",
+   "la": "Nunc, Sancte, nobis, Spíritus,\nUnum Patri cum Fílio,\nDignáre promptus íngeri\nNostro refúsus péctori.",
+   "heure": "tierce",
+   "fr": "En nous, maintenant, Saint-Esprit,\nun seul Dieu avec le Père et le Fils,\ndaigne vite descendre,\npénétrant notre cœur.",
+   "page": "LXII"
+  },
+  {
+   "la_sha1": "7c4f44b30778",
+   "la": "Os, lingua, mens, sensus, vigor\nConfessiónem pérsonent.\nFlamméscat igne cáritas,\nAccéndat ardor próximos.",
+   "heure": "tierce",
+   "fr": "Que bouche, langue, esprit, sens et vigueur\nFassent retentir la louange !\nQu'il flambe le feu de la charité,\nEnflammant d'ardeur nos proches.",
+   "page": "LXII"
+  },
+  {
+   "la_sha1": "a70eb2aeef62",
+   "la": "Præsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "tierce",
+   "fr": "Fais-nous ce don Père très bon,\nEt toi l'Unique, égal au Père,\nAvec l'Esprit-Paraclet,\nRégnant dans tous les siècles.",
+   "page": "LXII"
+  },
+  {
+   "la_sha1": "bf3551dbf4a9",
+   "la": "Deus cáritas est: et qui manet in caritáte, in Deo manet, et Deus in eo.",
+   "heure": "tierce",
+   "fr": "Dieu est charité et qui demeure dans la charité, demeure en Dieu et Dieu en lui.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "3442ae5284c0",
+   "la": "℟.br. Inclína cor meum, Deus, * In testimónia tua.",
+   "heure": "tierce",
+   "fr": "℟. br. Inclinez mon cœur, ô Dieu, à recevoir vos témoignages.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "5bd2562a90a5",
+   "la": "℟. Inclína cor meum, Deus, * In testimónia tua.",
+   "heure": "tierce",
+   "fr": "℟. Inclinez mon cœur, ô Dieu, à recevoir vos témoignages.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "0dae952ed94c",
+   "la": "℣. Avérte óculos meos, ne vídeant vanitátem: in via tua vivífica me.",
+   "heure": "tierce",
+   "fr": "℣. Détournez mes yeux de la vue de la vanité ; dans votre voie, vivifiez-moi.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "a8bae7bb1b24",
+   "la": "℟. In testimónia tua.",
+   "heure": "tierce",
+   "fr": "℟. Pour recevoir vos témoignages.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "a355652c4d12",
+   "la": "℣. Ego dixi: Dómine, miserére mei.",
+   "heure": "tierce",
+   "fr": "℣. J'ai dit : Seigneur, ayez pitié de moi.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "a32be22734ed",
+   "la": "℟. Sana ánimam meam, quia peccávi tibi.",
+   "heure": "tierce",
+   "fr": "℟. Guérissez mon âme, car j'ai péché contre vous.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "76e18b942399",
+   "la": "℟. Sana ánimam meam quia peccávi tibi.",
+   "heure": "tierce",
+   "fr": "℟. Guérissez mon âme, car j'ai péché contre vous.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "64377271db90",
+   "la": "Sana me, Dómine, et sanábor: salvum me fac, et salvus ero: quóniam laus mea tu es.",
+   "heure": "tierce",
+   "fr": "Guérissez-moi, Seigneur, et je serai guéri ; sauvez-moi et je serai sauf, car ma louange, c'est vous.",
+   "page": "LXIII"
+  },
+  {
+   "la_sha1": "e26c8be67363",
+   "la": "℟.br. Sana ánimam meam, * Quia peccávi tibi.",
+   "heure": "tierce",
+   "fr": "℟. br. Guérissez mon âme, parce que j'ai péché contre vous.",
+   "page": "LXIII-LXIV"
+  },
+  {
+   "la_sha1": "f202042ff07c",
+   "la": "℟. Sana ánimam meam, * Quia peccávi tibi.",
+   "heure": "tierce",
+   "fr": "℟. Guérissez mon âme, parce que j'ai péché contre vous.",
+   "page": "LXIII-LXIV"
+  },
+  {
+   "la_sha1": "a355652c4d12",
+   "la": "℣. Ego dixi: Dómine, miserére mei.",
+   "apres": "℟. Sana ánimam meam, * Quia peccávi tibi.",
+   "heure": "tierce",
+   "fr": "℣. J'ai dit, Seigneur, ayez pitié de moi.",
+   "page": "LXIII-LXIV"
+  },
+  {
+   "la_sha1": "4ef66785d727",
+   "la": "℟. Quia peccávi tibi.",
+   "heure": "tierce",
+   "fr": "℟. Parce que j'ai péché contre vous.",
+   "page": "LXIII-LXIV"
+  },
+  {
+   "la_sha1": "385478148ef1",
+   "la": "℣. Adjútor meus, esto, ne derelínquas me.",
+   "heure": "tierce",
+   "fr": "℣. Soyez mon aide, ne m'abandonnez pas.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "591c04435a71",
+   "la": "℟. Neque despícias me, Deus, salutáris meus.",
+   "heure": "tierce",
+   "fr": "℟. Et ne me méprisez pas, ô Dieu de mon salut.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "3a950c7caa96",
+   "la": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra.",
+   "heure": "tierce",
+   "fr": "Voici que les jours viennent, dit le Seigneur et je susciterai à David un rejeton juste ; et il régnera en roi, et il sera sage et fera jugement et justice sur la terre.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "424331e8e6e3",
+   "la": "℟.br. Veni ad liberándum nos, * Dómine, Deus virtútum.",
+   "heure": "tierce",
+   "fr": "℟. br. Venez nous délivrer, Seigneur, Dieu des vertus.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "349a39a85d48",
+   "la": "℟. Veni ad liberándum nos, * Dómine, Deus virtútum.",
+   "heure": "tierce",
+   "fr": "℟. Venez nous délivrer, Seigneur, Dieu des vertus.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "bb1a24f8614f",
+   "la": "℣. Osténde fáciem tuam, et salvi érimus.",
+   "heure": "tierce",
+   "fr": "℣. Montrez-nous votre face et nous serons sauvés.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "2eebd67d09f7",
+   "la": "℟. Dómine, Deus virtútum.",
+   "heure": "tierce",
+   "fr": "℟. Seigneur, Dieu des vertus.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "cc3ff6f7ffc6",
+   "la": "℣. Timébunt gentes nomen tuum, Dómine.",
+   "heure": "tierce",
+   "fr": "℣. Elles révéreront, les nations, ton nom, Seigneur.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "6ed47d132b29",
+   "la": "℟. Et omnes reges terræ glóriam tuam.",
+   "heure": "tierce",
+   "fr": "℟. Et tous les rois de la terre, ta gloire.",
+   "page": "LXIV"
+  },
+  {
+   "la_sha1": "e4742c049e97",
+   "la": "[r]Ant.[/r] Advenérunt nobis dies pœniténtiæ ad rediménda peccáta, ad salvándas ánimas.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Les voici donc à nous les jours de pénitence pour le rachat des péchés et le salut des âmes.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "e5ec3bf1f7f4",
+   "la": "[r]Ant.[/r] Advenérunt nobis.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Les voici donc à nous.",
+   "page": "LXV",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "3c4a7784b0ab",
+   "la": "Convertímini ad me in toto corde vestro, in jejúnio, et fletu, et planctu. Et scíndite corda vestra, et non vestiménta vestra, ait Dóminus omnípotens.",
+   "heure": "tierce",
+   "fr": "Revenez à moi de tout votre cœur, dans le jeûne, les larmes et le deuil. Déchirez vos cœurs et non point vos vêtements, dit le Seigneur tout-puissant.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "31a578d20cc5",
+   "la": "℟.br. Ipse liberávit me * De láqueo venántium.",
+   "heure": "tierce",
+   "fr": "℟. br. C'est lui qui m'a délivré du lacet des chasseurs.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "feadc0d7227a",
+   "la": "℟. Ipse liberávit me * De láqueo venántium.",
+   "heure": "tierce",
+   "fr": "℟. C'est lui qui m'a délivré du lacet des chasseurs.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "eeb01350050b",
+   "la": "℣. Et a verbo áspero.",
+   "heure": "tierce",
+   "fr": "℣. Et de l'affaire de ruine.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "a981eec74b71",
+   "la": "℟. De láqueo venántium.",
+   "heure": "tierce",
+   "fr": "℟. Du lacet des chasseurs.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "684d7f01c2ce",
+   "la": "℣. Scápulis suis obumbrábit tibi.",
+   "heure": "tierce",
+   "fr": "℣. De ses épaules, il te couvrira.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "eebee8afdd51",
+   "la": "℟. Et sub pennis ejus sperábis.",
+   "heure": "tierce",
+   "fr": "℟. Et sous ses ailes, tu espéreras.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "57f4989a969e",
+   "la": "[r]Ant.[/r] Judicásti, Dómine, causam ánimæ meæ, defénsor vitæ meæ, Dómine, Deus meus.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Vous avez jugé, Seigneur, la cause de mon âme, défenseur de ma vie, Seigneur mon Dieu.",
+   "page": "LXV"
+  },
+  {
+   "la_sha1": "493bcecc1771",
+   "la": "[r]Ant.[/r] Judicásti, Dómine.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Vous avez jugé, Seigneur.",
+   "page": "LXV",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "596ef7ab6f63",
+   "la": "Dómine, omnes qui te derelínquunt, confundéntur: recedéntes a te, in terra scribéntur: quóniam dereliquérunt venam aquárum vivéntium Dóminum.",
+   "heure": "tierce",
+   "fr": "Seigneur, tous ceux qui vous abandonnent seront confondus ; ceux qui se retirent de vous, seront inscrits sur la terre, parce qu'ils ont abandonné la source des eaux vives, le Seigneur.",
+   "page": "LXVI"
+  },
+  {
+   "la_sha1": "f884d8831c6b",
+   "la": "℟.br. Érue a frámea, * Deus, ánimam meam.",
+   "heure": "tierce",
+   "fr": "℟. br. Arrachez du glaive, ô Dieu, mon âme.",
+   "page": "LXVI"
+  },
+  {
+   "la_sha1": "04a4af241c54",
+   "la": "℟. Érue a frámea, * Deus, ánimam meam.",
+   "heure": "tierce",
+   "fr": "℟. Arrachez du glaive, ô Dieu, mon âme.",
+   "page": "LXVI"
+  },
+  {
+   "la_sha1": "55285b67fd82",
+   "la": "℣. Et de manu canis únicam meam.",
+   "heure": "tierce",
+   "fr": "℣. Et de l'atteinte du chien, mon unique.",
+   "page": "LXVI"
+  },
+  {
+   "la_sha1": "9094fe4867da",
+   "la": "℟. Deus, ánimam meam.",
+   "heure": "tierce",
+   "fr": "℟. O Dieu, mon âme.",
+   "page": "LXVI"
+  },
+  {
+   "la_sha1": "a7e0253894f8",
+   "la": "℣. De ore leónis líbera me, Dómine.",
+   "heure": "tierce",
+   "fr": "℣. De la gueule du lion, délivrez-moi, Seigneur.",
+   "page": "LXVI"
+  },
+  {
+   "la_sha1": "0f545d854509",
+   "la": "℟. Et a córnibus unicórnium humilitátem meam.",
+   "heure": "tierce",
+   "fr": "℟. Et des cornes des buffles, ma faiblesse.",
+   "page": "LXVI"
+  },
+  {
+   "la_sha1": "b783dd8c046c",
+   "la": "Christus resúrgens ex mórtuis jam non móritur, mors illi ultra non dominábitur. Quod enim mórtuus est peccáto, mórtuus est semel: quod autem vivit, vivit Deo.",
+   "heure": "tierce",
+   "fr": "Le Christ ressuscité des morts ne meurt plus, la mort sur lui n'a plus d'empire. Car mort au péché, il est mort une fois pour toutes ; et vivant, il vit pour Dieu.",
+   "page": "LXVI-LXVII"
+  },
+  {
+   "la_sha1": "63c894e4ccf9",
+   "la": "℟.br. Surréxit Dóminus de sepúlcro, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. br. Il est ressuscité, le Seigneur, du sépulcre, alléluia, alléluia.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "258b35184831",
+   "la": "℟. Surréxit Dóminus de sepúlcro, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Il est ressuscité, le Seigneur, du sépulcre, alléluia, alléluia.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "ae367f0d9cd8",
+   "la": "℣. Qui pro nobis pepéndit in ligno.",
+   "heure": "tierce",
+   "fr": "℣. Celui qui, pour nous, a été suspendu au bois.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "36d876804d9a",
+   "la": "℟. Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Alléluia, alléluia.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "f5a740cafd49",
+   "la": "℣. Surréxit Dóminus vere, allelúja.",
+   "heure": "tierce",
+   "fr": "℣. Il est vraiment ressuscité, le Seigneur, alléluia.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "ecade4d7d809",
+   "la": "℟. Et appáruit Simóni, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Et il est apparu à Simon, alléluia.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "63148b7a4fe9",
+   "la": "℣. Et ne nos indúcas in tentatiónem:",
+   "heure": "tierce, sexte et none",
+   "fr": "℣. Ne nous laissez pas succomber à la tentation.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "40f794252b39",
+   "la": "℟. Sed líbera nos a malo.",
+   "heure": "tierce, sexte et none",
+   "fr": "℟. Mais délivrez-nous du mal.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "7d8f6c5a4e7f",
+   "la": "℣. Dómine, Deus virtútum, convérte nos.",
+   "heure": "tierce",
+   "fr": "℣. Seigneur Dieu des vertus, convertissez-nous.",
+   "page": "LXVII"
+  },
+  {
+   "la_sha1": "2792d52e2697",
+   "la": "℟. Et osténde fáciem tuam, et salvi érimus.",
+   "heure": "tierce",
+   "fr": "℟. Montrez votre face et nous serons sauvés.",
+   "page": "LXVIII"
+  },
+  {
+   "la_sha1": "53bf9300d721",
+   "la": "℣. Exsúrge, Christe, ádjuva nos.",
+   "heure": "tierce",
+   "fr": "℣. Levez-vous, Christ, aidez-nous.",
+   "page": "LXVIII"
+  },
+  {
+   "la_sha1": "0f422f942a78",
+   "la": "℟. Et líbera nos propter nomen tuum.",
+   "heure": "tierce",
+   "fr": "℟. Et délivrez-nous à cause de votre nom.",
+   "page": "LXVIII"
+  },
+  {
+   "la_sha1": "d573d9f0b5b4",
+   "la": "℣. Dómine, exáudi oratiónem meam.",
+   "heure": "tierce",
+   "fr": "℣. Seigneur, exaucez ma prière.",
+   "page": "LXVIII"
+  },
+  {
+   "la_sha1": "95f558476827",
+   "la": "℟. Et clamor meus ad te véniat.",
+   "heure": "tierce",
+   "fr": "℟. Et que mon cri arrive jusqu'à vous.",
+   "page": "LXVIII"
+  },
+  {
+   "la_sha1": "6fb7173d2bc3",
+   "la": "Rector potens, verax Deus,\nQui témperas rerum vices,\nSplendóre mane illúminas,\nEt ígnibus merídiem:",
+   "heure": "sexte",
+   "fr": "Recteur puissant, Dieu de vérité\nqui régles la succession des choses\nde splendeur, illumines le matin\net de feux, le milieu du jour.",
+   "page": "LXIX",
+   "lecture": "« régles » à l'impression"
+  },
+  {
+   "la_sha1": "5cd256ade5ca",
+   "la": "Exstíngue flammas lítium,\nAufer calórem nóxium,\nConfer salútem córporum,\nVerámque pacem córdium.",
+   "heure": "sexte",
+   "fr": "Éteins les flammes des désordres\nEnlève toute chaleur nocive\nDonne la santé à nos corps\nEt la vraie paix à nos cœurs.",
+   "page": "LXIX"
+  },
+  {
+   "la_sha1": "a70eb2aeef62",
+   "la": "Præsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "sexte",
+   "fr": "Fais-nous ce don Père très bon,\net toi l'unique égal au Père,\navec l'Esprit Paraclet,\nrégnant dans tous les siècles.",
+   "page": "LXIX"
+  },
+  {
+   "la_sha1": "b5a9a6c8230e",
+   "la": "Alter altérius ónera portáte, et sic adimplébitis legem Christi.",
+   "heure": "sexte",
+   "fr": "Supportez mutuellement vos défauts et ainsi vous accomplirez la loi du Christ.",
+   "page": "LXX"
+  },
+  {
+   "la_sha1": "c1251082d163",
+   "la": "℟.br. In ætérnum, Dómine, * Pérmanet verbum tuum.",
+   "heure": "sexte",
+   "fr": "℟. br. A jamais, Seigneur, demeure votre parole.",
+   "page": "LXX"
+  },
+  {
+   "la_sha1": "54dd09a09b84",
+   "la": "℟. In ætérnum, Dómine, * Pérmanet verbum tuum.",
+   "heure": "sexte",
+   "fr": "℟. A jamais, Seigneur, demeure votre parole.",
+   "page": "LXX"
+  },
+  {
+   "la_sha1": "020a5b426aac",
+   "la": "℣. In sǽculum sǽculi véritas tua.",
+   "heure": "sexte",
+   "fr": "℣. Dans les siècles des siècles, votre vérité.",
+   "page": "LXX"
+  },
+  {
+   "la_sha1": "6eb8d0880c72",
+   "la": "℟. Pérmanet verbum tuum.",
+   "heure": "sexte",
+   "fr": "℟. Demeure votre parole.",
+   "page": "LXX"
+  },
+  {
+   "la_sha1": "bcc8f26753c1",
+   "la": "℣. Dóminus regit me, et nihil mihi déerit.",
+   "heure": "sexte",
+   "fr": "℣. Le Seigneur me conduit et rien ne me manquera.",
+   "page": "LXX"
+  },
+  {
+   "la_sha1": "13334ef33f54",
+   "la": "℟. In loco páscuæ ibi me collocávit.",
+   "heure": "sexte",
+   "fr": "℟. Au lieu de pâturage où il m'a placé.",
+   "page": "LXX",
+   "note": "aux féries, p. LXXI : « Au lieu du pâturage »"
+  },
+  {
+   "la_sha1": "90f2f07aba74",
+   "la": "Némini quidquam debeátis, nisi ut ínvicem diligátis: qui enim díligit próximum, legem implévit.",
+   "heure": "sexte",
+   "fr": "Ne contractez envers personne d'autre dette que celle de l'amour mutuel ; car celui qui aime son prochain, accomplit la loi.",
+   "page": "LXX"
+  },
+  {
+   "la_sha1": "c2537fa57912",
+   "la": "℟.br. Benedícam Dóminum * In omni témpore.",
+   "heure": "sexte",
+   "fr": "℟. br. Je bénirai le Seigneur en tout temps.",
+   "page": "LXX-LXXI"
+  },
+  {
+   "la_sha1": "87f364b35b61",
+   "la": "℟. Benedícam Dóminum * In omni témpore.",
+   "heure": "sexte",
+   "fr": "℟. Je bénirai le Seigneur en tout temps.",
+   "page": "LXX-LXXI"
+  },
+  {
+   "la_sha1": "944048ab794b",
+   "la": "℣. Semper laus ejus in ore meo.",
+   "heure": "sexte",
+   "fr": "℣. Toujours sa louange sera dans ma bouche.",
+   "page": "LXX-LXXI"
+  },
+  {
+   "la_sha1": "1a8fa5a7ea14",
+   "la": "℟. In omni témpore.",
+   "heure": "sexte",
+   "fr": "℟. En tout temps.",
+   "page": "LXX-LXXI"
+  },
+  {
+   "la_sha1": "fb598c5924ec",
+   "la": "In diébus illis salvábitur Juda, et Israël habitábit confidénter: et hoc est nomen, quod vocábunt eum, Dóminus justus noster.",
+   "heure": "sexte",
+   "fr": "En ces jours-là Juda sera sauvé et Israël se reposera confiant dans sa demeure et voici le nom dont on l'appellera (le Sauveur) Seigneur notre Juste.",
+   "page": "LXXI"
+  },
+  {
+   "la_sha1": "c65dc98d0e6a",
+   "la": "℟.br. Osténde nobis, Dómine, * Misericórdiam tuam.",
+   "heure": "sexte",
+   "fr": "℟. br. Montrez-nous, Seigneur, votre miséricorde.",
+   "page": "LXXI"
+  },
+  {
+   "la_sha1": "b324e467cae1",
+   "la": "℟. Osténde nobis, Dómine, * Misericórdiam tuam.",
+   "heure": "sexte",
+   "fr": "℟. Montrez-nous, Seigneur, votre miséricorde.",
+   "page": "LXXI"
+  },
+  {
+   "la_sha1": "f8bf9348e13e",
+   "la": "℣. Et salutáre tuum da nobis.",
+   "heure": "sexte",
+   "fr": "℣. Et donnez-nous votre salut.",
+   "page": "LXXI"
+  },
+  {
+   "la_sha1": "acdfbe88050a",
+   "la": "℟. Misericórdiam tuam.",
+   "heure": "sexte",
+   "fr": "℟. Votre miséricorde.",
+   "page": "LXXI"
+  },
+  {
+   "la_sha1": "30ef60186cb4",
+   "la": "℣. Meménto nostri, Dómine, in beneplácito pópuli tui.",
+   "heure": "sexte",
+   "fr": "℣. Souvenez-vous de nous, Seigneur, dans votre clémence pour votre peuple.",
+   "page": "LXXI"
+  },
+  {
+   "la_sha1": "ff0318a80922",
+   "la": "℟. Vísita nos in salutári tuo.",
+   "heure": "sexte",
+   "fr": "℟. Visitez-nous avec votre salut.",
+   "page": "LXXI"
+  },
+  {
+   "la_sha1": "9d44af541aee",
+   "la": "[r]Ant.[/r] Commendémus nosmetípsos in multa patiéntia, in jejúniis multis, per arma justítiæ.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Recommandons-nous, nous-mêmes, par une grande patience, par beaucoup de jeûnes et par les armes de la justice.",
+   "page": "LXXII"
+  },
+  {
+   "la_sha1": "22565efd9d66",
+   "la": "[r]Ant.[/r] Commendémus nosmetípsos.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Recommandons-nous, nous-mêmes.",
+   "page": "LXXII",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "be195ca6d37e",
+   "la": "Derelínquat ímpius viam suam, et vir iníquus cogitatiónes suas, et revertátur ad Dóminum, et miserébitur ejus, et ad Deum nostrum, quóniam multus est ad ignoscéndum.",
+   "heure": "sexte",
+   "fr": "Que l'impie abandonne sa voie, et l'homme d'iniquité, ses pensées et qu'il revienne au Seigneur qui en aura pitié et à notre Dieu, très généreux dans ses pardons.",
+   "page": "LXXII"
+  },
+  {
+   "la_sha1": "8ade85528278",
+   "la": "℟.br. Scápulis suis * Obumbrábit tibi.",
+   "heure": "sexte",
+   "fr": "℟. br. Sous ses épaules, il t'abritera.",
+   "page": "LXXII"
+  },
+  {
+   "la_sha1": "390b3d564e63",
+   "la": "℟. Scápulis suis * Obumbrábit tibi.",
+   "heure": "sexte",
+   "fr": "℟. Sous ses épaules, il t'abritera.",
+   "page": "LXXII"
+  },
+  {
+   "la_sha1": "e3cd133c38ae",
+   "la": "℣. Et sub pennis ejus sperábis.",
+   "heure": "sexte",
+   "fr": "℣. Et sous ses ailes, tu auras confiance.",
+   "page": "LXXII"
+  },
+  {
+   "la_sha1": "17d116ada1ad",
+   "la": "℟. Obumbrábit tibi.",
+   "heure": "sexte",
+   "fr": "℟. Il t'abritera.",
+   "page": "LXXII"
+  },
+  {
+   "la_sha1": "a21d89c05449",
+   "la": "℣. Scuto circúmdabit te véritas ejus.",
+   "heure": "sexte",
+   "fr": "℣. D'un bouclier, elle t'entourera, sa vérité.",
+   "page": "LXXII"
+  },
+  {
+   "la_sha1": "b04016b83403",
+   "la": "℟. Non timébis a timóre noctúrno.",
+   "heure": "sexte",
+   "fr": "℟. Et tu ne craindras pas les terreurs de la nuit.",
+   "page": "LXXII"
+  },
+  {
+   "la_sha1": "106c0382d5d6",
+   "la": "[r]Ant.[/r] Pópule meus, quid feci tibi? aut quid moléstus fui? Respónde mihi.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Mon peuple, que t'ai-je fait ? en quoi t'ai-je fait de la peine ? Réponds-moi.",
+   "page": "LXXIII"
+  },
+  {
+   "la_sha1": "77f63a3455d8",
+   "la": "[r]Ant.[/r] Pópule meus.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Mon peuple.",
+   "page": "LXXIII",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "51b9e94672f8",
+   "la": "Confundántur qui me persequúntur, et non confúndar ego: páveant illi, et non páveam ego: induc super eos diem afflictiónis, et dúplici contritióne cóntere eos, Dómine Deus noster.",
+   "heure": "sexte",
+   "fr": "Qu'ils soient confondus, ceux qui me persécutent et que je ne sois pas en confusion, moi ! Qu'ils tremblent et que je ne tremble pas ! Fais venir sur eux, le jour d'affliction et broie-les sous un double écrasement, Seigneur, notre Dieu.",
+   "page": "LXXIII"
+  },
+  {
+   "la_sha1": "cc9c13eb321c",
+   "la": "℟.br. De ore leónis * Líbera me, Dómine.",
+   "heure": "sexte",
+   "fr": "℟. br. De la gueule du lion, délivrez-moi, Seigneur.",
+   "page": "LXXIII"
+  },
+  {
+   "la_sha1": "601c016b9f0c",
+   "la": "℟. De ore leónis * Líbera me, Dómine.",
+   "heure": "sexte",
+   "fr": "℟. De la gueule du lion, délivrez-moi, Seigneur.",
+   "page": "LXXIII"
+  },
+  {
+   "la_sha1": "42d6c07c8360",
+   "la": "℣. Et a córnibus unicórnium humilitátem meam.",
+   "heure": "sexte",
+   "fr": "℣. Et des cornes des buffles, délivrez ma faiblesse.",
+   "page": "LXXIII"
+  },
+  {
+   "la_sha1": "fe57bcea7423",
+   "la": "℟. Líbera me, Dómine.",
+   "heure": "sexte",
+   "fr": "℟. Délivrez-moi, Seigneur.",
+   "page": "LXXIII"
+  },
+  {
+   "la_sha1": "8c56bd07018f",
+   "la": "℣. Ne perdas cum ímpiis, Deus, ánimam meam.",
+   "heure": "sexte",
+   "fr": "℣. Ne perdez pas, ô mon Dieu, mon âme avec les impies.",
+   "page": "LXXIII"
+  },
+  {
+   "la_sha1": "7929846b79e9",
+   "la": "℟. Et cum viris sánguinum vitam meam.",
+   "heure": "sexte",
+   "fr": "℟. Et ma vie, avec les hommes de sang.",
+   "page": "LXXIII"
+  },
+  {
+   "la_sha1": "db3ee2d5e18e",
+   "la": "Christus resurréxit a mórtuis primítiæ dormiéntium: quóniam quidem per hóminem mors, et per hóminem resurréctio mortuórum. Et sicut in Adam omnes moriúntur, ita et in Christo omnes vivificabúntur.",
+   "heure": "sexte",
+   "fr": "Le Christ est ressuscité d'entre les morts, prémisse de ceux qui dorment ; car c'est bien par l'homme qu'est venue la mort, et par l'homme aussi la résurrection des morts. Et de même qu'en Adam tous sont morts, ainsi dans le Christ, tous seront vivifiés.",
+   "page": "LXXIV",
+   "lecture": "« prémisse » à l'impression, pour « prémices »"
+  },
+  {
+   "la_sha1": "f82711f091a3",
+   "la": "℟.br. Surréxit Dóminus vere, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. br. Le Seigneur est vraiment ressuscité, Alléluia, alléluia.",
+   "page": "LXXIV"
+  },
+  {
+   "la_sha1": "4b6f5e6b9af6",
+   "la": "℟. Surréxit Dóminus vere, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Le Seigneur est vraiment ressuscité, Alléluia, alléluia.",
+   "page": "LXXIV"
+  },
+  {
+   "la_sha1": "02c60f185cde",
+   "la": "℣. Et appáruit Simóni.",
+   "heure": "sexte",
+   "fr": "℣. Et il est apparu à Simon.",
+   "page": "LXXIV"
+  },
+  {
+   "la_sha1": "36d876804d9a",
+   "la": "℟. Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Alléluia, alléluia.",
+   "page": "LXXIV"
+  },
+  {
+   "la_sha1": "f5bba2994d8c",
+   "la": "℣. Gavísi sunt discípuli, allelúja.",
+   "heure": "sexte",
+   "fr": "℣. Ils se sont réjouis les disciples, alléluia.",
+   "page": "LXXIV"
+  },
+  {
+   "la_sha1": "c631071c370a",
+   "la": "℟. Viso Dómino, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. D'avoir vu le Seigneur, alléluia.",
+   "page": "LXXIV"
+  },
+  {
+   "la_sha1": "7d8f6c5a4e7f",
+   "la": "℣. Dómine, Deus virtútum, convérte nos.",
+   "heure": "sexte",
+   "fr": "℣. Seigneur, Dieu des vertus, convertissez-nous.",
+   "page": "LXXV"
+  },
+  {
+   "la_sha1": "2792d52e2697",
+   "la": "℟. Et osténde fáciem tuam, et salvi érimus.",
+   "heure": "sexte",
+   "fr": "℟. Et montrez-nous votre visage et nous serons sauvés.",
+   "page": "LXXV"
+  },
+  {
+   "la_sha1": "53bf9300d721",
+   "la": "℣. Exsúrge, Christe, ádjuva nos.",
+   "heure": "sexte",
+   "fr": "℣. Levez-vous, ô Christ, aidez-nous !",
+   "page": "LXXV"
+  },
+  {
+   "la_sha1": "0f422f942a78",
+   "la": "℟. Et líbera nos propter nomen tuum.",
+   "heure": "sexte",
+   "fr": "℟. Et délivrez-nous, à cause de votre nom.",
+   "page": "LXXV"
+  },
+  {
+   "la_sha1": "d573d9f0b5b4",
+   "la": "℣. Dómine, exáudi oratiónem meam.",
+   "heure": "sexte",
+   "fr": "℣. Seigneur, exaucez ma prière.",
+   "page": "LXXV"
+  },
+  {
+   "la_sha1": "95f558476827",
+   "la": "℟. Et clamor meus ad te véniat.",
+   "heure": "sexte",
+   "fr": "℟. Et que mon cri arrive jusqu'à vous.",
+   "page": "LXXV"
+  },
+  {
+   "la_sha1": "eadefac96fcd",
+   "la": "Rerum, Deus, tenax vigor,\nImmótus in te pérmanens,\nLucis diúrnæ témpora\nSuccéssibus detérminans:",
+   "heure": "none",
+   "fr": "Des choses, ô Dieu, force conservatrice\nqui toi-même demeurant immuable,\ndes heures de la lumière du jour\nrègles la succession.",
+   "page": "LXXVI"
+  },
+  {
+   "la_sha1": "b4651221ae17",
+   "la": "Largíre lumen véspere,\nQuo vita nusquam décidat,\nSed prǽmium mortis sacræ\nPerénnis instet glória.",
+   "heure": "none",
+   "fr": "Donne-nous cette lumière du soir\nqui garde notre vie sans déclin,\net que le prix d'une sainte mort,\nl'éternelle gloire, la suive sans délai.",
+   "page": "LXXVI"
+  },
+  {
+   "la_sha1": "a70eb2aeef62",
+   "la": "Præsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "none",
+   "fr": "Fais-nous ce don, Père très bon\net toi l'Unique, égal au Père,\navec l'Esprit Paraclet,\nrégnant dans tous les siècles.",
+   "page": "LXXVI"
+  },
+  {
+   "la_sha1": "313d29ebe23f",
+   "la": "Empti enim estis prétio magno. Glorificáte et portáte Deum in córpore vestro.",
+   "heure": "none",
+   "fr": "Vous avez été en effet achetés un grand prix. Glorifiez et portez Dieu dans votre corps.",
+   "page": "LXXVII"
+  },
+  {
+   "la_sha1": "8f826447e1a3",
+   "la": "℟.br. Clamávi in toto corde meo: * Exáudi me, Dómine.",
+   "heure": "none",
+   "fr": "℟. br. J'ai crié de tout mon cœur : Exaucez-moi, Seigneur.",
+   "page": "LXXVII"
+  },
+  {
+   "la_sha1": "5c6de01de538",
+   "la": "℟. Clamávi in toto corde meo: * Exáudi me, Dómine.",
+   "heure": "none",
+   "fr": "℟. J'ai crié de tout mon cœur : Exaucez-moi, Seigneur.",
+   "page": "LXXVII"
+  },
+  {
+   "la_sha1": "d7a07d77e94c",
+   "la": "℣. Justificatiónes tuas requíram.",
+   "heure": "none",
+   "fr": "℣. Je chercherai tes préceptes justifiants.",
+   "page": "LXXVII"
+  },
+  {
+   "la_sha1": "fb501da0e205",
+   "la": "℟. Exáudi me, Dómine.",
+   "heure": "none",
+   "fr": "℟. Exaucez-moi, Seigneur.",
+   "page": "LXXVII"
+  },
+  {
+   "la_sha1": "edb9e7760121",
+   "la": "℣. Ab occúltis meis munda me, Dómine.",
+   "heure": "none",
+   "fr": "℣. De mes fautes cachées, purifiez-moi, Seigneur.",
+   "page": "LXXVII"
+  },
+  {
+   "la_sha1": "15fdc6709488",
+   "la": "℟. Et ab aliénis parce servo tuo.",
+   "heure": "none",
+   "fr": "℟. Et la domination étrangère, épargnez-la à votre serviteur.",
+   "page": "LXXVII"
+  },
+  {
+   "la_sha1": "5172c251cbed",
+   "la": "In timóre incolátus vestri témpore conversámini: sciéntes quod non corruptibílibus auro vel argénto redémpti estis, sed pretióso sánguine quasi Agni immaculáti Christi.",
+   "heure": "none",
+   "fr": "Dans la crainte entretenez-vous au temps de votre exil, sachant que ce n'est pas avec de l'or ou de l'argent corruptibles, que vous avez été rachetés, mais avec le sang précieux du Christ, Agneau immolé.",
+   "page": "LXXVII"
+  },
+  {
+   "la_sha1": "9992c2c4b64a",
+   "la": "℟.br. Rédime me, Dómine, * Et miserére mei.",
+   "heure": "none",
+   "fr": "℟. br. Rachetez-moi Seigneur, et ayez pitié de moi.",
+   "page": "LXXVII-LXXVIII"
+  },
+  {
+   "la_sha1": "fadd4913a95d",
+   "la": "℟. Rédime me, Dómine, * Et miserére mei.",
+   "heure": "none",
+   "fr": "℟. Rachetez-moi Seigneur, et ayez pitié de moi.",
+   "page": "LXXVII-LXXVIII"
+  },
+  {
+   "la_sha1": "cf8ee93d0464",
+   "la": "℣. Pes enim meus stetit in via recta.",
+   "heure": "none",
+   "fr": "℣. Mon pied s'est tenu ferme dans la voie droite.",
+   "page": "LXXVII-LXXVIII"
+  },
+  {
+   "la_sha1": "8d277cada07b",
+   "la": "℟. Et miserére mei.",
+   "heure": "none",
+   "fr": "℟. Et ayez pitié de moi.",
+   "page": "LXXVII-LXXVIII"
+  },
+  {
+   "la_sha1": "78aced09e7be",
+   "la": "Prope est ut véniat tempus ejus, et dies ejus non elongabúntur: miserébitur enim Dóminus Jacob, et Israël salvábitur.",
+   "heure": "none",
+   "fr": "Proche est la venue de son temps et ses jours ne tarderont pas ; car le Seigneur aura pitié de Jacob et Israël sera sauvé.",
+   "page": "LXXVIII"
+  },
+  {
+   "la_sha1": "7201f68204eb",
+   "la": "℟.br. Super te, Jerúsalem, * Oriétur Dóminus.",
+   "heure": "none",
+   "fr": "℟. br. Sur toi, Jérusalem, se lèvera le Seigneur.",
+   "page": "LXXVIII"
+  },
+  {
+   "la_sha1": "b7d9ad956b66",
+   "la": "℟. Super te, Jerúsalem, * Oriétur Dóminus.",
+   "heure": "none",
+   "fr": "℟. Sur toi, Jérusalem, se lèvera le Seigneur.",
+   "page": "LXXVIII"
+  },
+  {
+   "la_sha1": "bc511f75d27f",
+   "la": "℣. Et glória ejus in te vidébitur.",
+   "heure": "none",
+   "fr": "℣. Et sa gloire, en toi, apparaîtra.",
+   "page": "LXXVIII"
+  },
+  {
+   "la_sha1": "3f6f847b052f",
+   "la": "℟. Oriétur Dóminus.",
+   "heure": "none",
+   "fr": "℟. Se lèvera le Seigneur.",
+   "page": "LXXVIII"
+  },
+  {
+   "la_sha1": "ecf8307b3a77",
+   "la": "℣. Veni, Dómine, et noli tardáre.",
+   "heure": "none",
+   "fr": "℣. Venez, Seigneur, ne tardez plus.",
+   "page": "LXXVIII"
+  },
+  {
+   "la_sha1": "fe575e32cb88",
+   "la": "℟. Reláxa facínora plebi tuæ.",
+   "heure": "none",
+   "fr": "℟. Remettez ses crimes à votre peuple.",
+   "page": "LXXVIII"
+  },
+  {
+   "la_sha1": "4fdf1dcf82cc",
+   "la": "[r]Ant.[/r] Per arma justítiæ virtútis Dei commendémus nosmetípsos in multa patiéntia.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Par les armes de la justice, de la force de Dieu recommandons-nous nous-mêmes en grande patience.",
+   "page": "LXXIX"
+  },
+  {
+   "la_sha1": "a4008b0e4690",
+   "la": "[r]Ant.[/r] Per arma justítiæ.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Par les armes de la justice.",
+   "page": "LXXIX",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "9dcc41a2de53",
+   "la": "Frange esuriénti panem tuum, et egénos vagósque induc in domum tuam: cum víderis nudum, óperi eum, et carnem tuam ne despéxeris.",
+   "heure": "none",
+   "fr": "Partage avec l'affamé, ton pain ; amène les pauvres et les vagabonds dans ta maison. Quand tu verras un homme nu, habille-le et ne méprise pas celui qui a même chair que toi.",
+   "page": "LXXIX"
+  },
+  {
+   "la_sha1": "f0dfedf8b16a",
+   "la": "℟.br. Scuto circúmdabit te * Véritas ejus.",
+   "heure": "none",
+   "fr": "℟. br. D'un bouclier, elle t'entourera, sa vérité.",
+   "page": "LXXIX"
+  },
+  {
+   "la_sha1": "ffff6f51aff3",
+   "la": "℟. Scuto circúmdabit te * Véritas ejus.",
+   "heure": "none",
+   "fr": "℟. D'un bouclier, elle t'entourera, sa vérité.",
+   "page": "LXXIX"
+  },
+  {
+   "la_sha1": "c21ab4dbb7e8",
+   "la": "℣. Non timébis a timóre noctúrno.",
+   "heure": "none",
+   "fr": "℣. Tu ne craindras pas les terreurs de la nuit.",
+   "page": "LXXIX"
+  },
+  {
+   "la_sha1": "538cf393d1e4",
+   "la": "℟. Véritas ejus.",
+   "heure": "none",
+   "fr": "℟. Sa vérité.",
+   "page": "LXXIX"
+  },
+  {
+   "la_sha1": "225f06086987",
+   "la": "℣. Ángelis suis Deus mandávit de te.",
+   "heure": "none",
+   "fr": "℣. A ses Anges Dieu t'a confié.",
+   "page": "LXXIX"
+  },
+  {
+   "la_sha1": "37b421edd587",
+   "la": "℟. Ut custódiant te in ómnibus viis tuis.",
+   "heure": "none",
+   "fr": "℟. Pour qu'ils te gardent en toutes tes voies.",
+   "page": "LXXIX"
+  },
+  {
+   "la_sha1": "bbd6f1c9a673",
+   "la": "[r]Ant.[/r] Numquid rédditur pro bono malum, quia fodérunt fóveam ánimæ meæ.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Rend-on le mal pour le bien, puisqu'ils ont creusé une fosse pour mon âme ?",
+   "page": "LXXX"
+  },
+  {
+   "la_sha1": "96c0c8bfef9f",
+   "la": "[r]Ant.[/r] Numquid rédditur.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Rend-on.",
+   "page": "LXXX",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "07a9bf5d240d",
+   "la": "Recordáre quod stéterim in conspéctu tuo, ut lóquerer pro eis bonum, et avérterem indignatiónem tuam ab eis.",
+   "heure": "none",
+   "fr": "Rappelle-toi que je me suis tenu en ta présence, pour parler en leur faveur et détourner d'eux ton indignation.",
+   "page": "LXXX"
+  },
+  {
+   "la_sha1": "06b3751b00c1",
+   "la": "℟.br. Ne perdas cum ímpiis, * Deus ánimam meam.",
+   "heure": "none",
+   "fr": "℟. br. Ne perdez pas avec les impies, ô Dieu, mon âme.",
+   "page": "LXXX"
+  },
+  {
+   "la_sha1": "30e2fb322666",
+   "la": "℟. Ne perdas cum ímpiis, * Deus ánimam meam.",
+   "heure": "none",
+   "fr": "℟. Ne perdez pas avec les impies, ô Dieu, mon âme.",
+   "page": "LXXX"
+  },
+  {
+   "la_sha1": "71ea387a6be6",
+   "la": "℣. Et cum viris sánguinum vitam meam.",
+   "heure": "none",
+   "fr": "℣. Et avec les hommes de sang, ma vie.",
+   "page": "LXXX"
+  },
+  {
+   "la_sha1": "1978a4f52dd1",
+   "la": "℟. Deus ánimam meam.",
+   "heure": "none",
+   "fr": "℟. O Dieu, mon âme.",
+   "page": "LXXX"
+  },
+  {
+   "la_sha1": "0967c2053292",
+   "la": "℣. Éripe me, Dómine, ab hómine malo.",
+   "heure": "none",
+   "fr": "℣. Arrachez-moi, Seigneur, à l'homme mauvais.",
+   "page": "LXXX"
+  },
+  {
+   "la_sha1": "eeef31fab4ab",
+   "la": "℟. A viro iníquo éripe me.",
+   "heure": "none",
+   "fr": "℟. A l'homme d'iniquité arrachez-moi.",
+   "page": "LXXX"
+  },
+  {
+   "la_sha1": "cfa7f3d10bdf",
+   "la": "Christus semel pro peccátis nostris mórtuus est, justus pro injústis, ut nos offérret Deo, mortificátus quidem carne, vivificátus autem spíritu.",
+   "heure": "none",
+   "fr": "Le Christ est mort une fois pour nos péchés, juste pour des injustes, afin de nous offrir à Dieu, mortifié en vérité quant à la chair, mais rendu à la vie par l'esprit.",
+   "page": "LXXXI"
+  },
+  {
+   "la_sha1": "e2daa52e5c11",
+   "la": "℟.br. Gavísi sunt discípuli, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. br. Ils se sont réjouis, les disciples, alléluia, alléluia.",
+   "page": "LXXXI"
+  },
+  {
+   "la_sha1": "c3004e48b6a0",
+   "la": "℟. Gavísi sunt discípuli, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. Ils se sont réjouis, les disciples, alléluia, alléluia.",
+   "page": "LXXXI"
+  },
+  {
+   "la_sha1": "beb77da38fb6",
+   "la": "℣. Viso Dómino.",
+   "heure": "none",
+   "fr": "℣. D'avoir vu le Seigneur.",
+   "page": "LXXXI"
+  },
+  {
+   "la_sha1": "36d876804d9a",
+   "la": "℟. Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. Alléluia, alléluia.",
+   "page": "LXXXI"
+  },
+  {
+   "la_sha1": "b981df41a267",
+   "la": "℣. Mane nobíscum, Dómine, allelúja.",
+   "heure": "none",
+   "fr": "℣. Demeurez avec nous, Seigneur, alléluia.",
+   "page": "LXXXI"
+  },
+  {
+   "la_sha1": "a93029b75bde",
+   "la": "℟. Quóniam advesperáscit, allelúja.",
+   "heure": "none",
+   "fr": "℟. Car le jour tombe, alléluia.",
+   "page": "LXXXI"
+  },
+  {
+   "la_sha1": "7d8f6c5a4e7f",
+   "la": "℣. Dómine, Deus virtútum, convérte nos.",
+   "heure": "none",
+   "fr": "℣. Seigneur, Dieu des vertus, convertissez-nous.",
+   "page": "LXXXI-LXXXII"
+  },
+  {
+   "la_sha1": "2792d52e2697",
+   "la": "℟. Et osténde fáciem tuam, et salvi érimus.",
+   "heure": "none",
+   "fr": "℟. Et montrez-nous votre visage et nous serons sauvés.",
+   "page": "LXXXII"
+  },
+  {
+   "la_sha1": "53bf9300d721",
+   "la": "℣. Exsúrge, Christe, ádjuva nos.",
+   "heure": "none",
+   "fr": "℣. Levez-vous, ô Christ, aidez-nous !",
+   "page": "LXXXII"
+  },
+  {
+   "la_sha1": "0f422f942a78",
+   "la": "℟. Et líbera nos propter nomen tuum.",
+   "heure": "none",
+   "fr": "℟. Et délivrez-nous, à cause de votre nom.",
+   "page": "LXXXII"
+  },
+  {
+   "la_sha1": "d573d9f0b5b4",
+   "la": "℣. Dómine, exáudi oratiónem meam.",
+   "heure": "none",
+   "fr": "℣. Seigneur, exaucez ma prière.",
+   "page": "LXXXII"
+  },
+  {
+   "la_sha1": "95f558476827",
+   "la": "℟. Et clamor meus ad te véniat.",
+   "heure": "none",
+   "fr": "℟. Et que mon cri parvienne jusqu'à vous.",
+   "page": "LXXXII"
+  },
+  {
+   "la_sha1": "4cfe5ec2defd",
+   "la": "Non auferétur sceptrum de Juda, et dux de fémore ejus, donec véniat qui mitténdus est; et ipse erit exspectátio géntium.",
+   "heure": "vêpres",
+   "fr": "Le sceptre ne sera pas enlevé de Juda, et le chef, de sa lignée, jusqu'à ce que vienne celui qui doit être envoyé et qui sera l'attente des nations.",
+   "page": "LXXXIII-LXXXIV"
+  },
+  {
+   "la_sha1": "55e04d945d19",
+   "la": "Creátor alme síderum,\nÆtérna lux credéntium,\nJesu, Redémptor ómnium,\nInténde votis súpplicum.",
+   "heure": "vêpres",
+   "fr": "Fécond Créateur des astres,\néternelle lumière des croyants,\nJésus, Rédempteur de tous,\nécoute les vœux des suppliants.",
+   "page": "LXXXIV"
+  },
+  {
+   "la_sha1": "562e5ba0474f",
+   "la": "Qui dǽmonis ne fráudibus\nPeríret orbis, ímpetu\nAmóris actus, lánguidi\nMundi medéla factus es.",
+   "heure": "vêpres",
+   "fr": "Pour que les mensonges du diable\nne fassent point périr le monde,\ntu t'es fait, poussé par l'amour,\ndu monde malade, le remède.",
+   "page": "LXXXIV"
+  },
+  {
+   "la_sha1": "3ae72b4f58ff",
+   "la": "Commúne qui mundi nefas\nUt expiáres, ad crucem\nE Vírginis sacrário\nIntácta prodis víctima.",
+   "heure": "vêpres",
+   "fr": "Pour que le crime commun du monde\nsoit expié, à la croix,\ndu sein consacré de la Vierge,\ntu es monté, innocente victime.",
+   "page": "LXXXIV"
+  },
+  {
+   "la_sha1": "dbfd021dc433",
+   "la": "Cujus potéstas glóriæ\nNoménque cum primum sonat,\nEt cǽlites et ínferi\nTreménte curvántur genu.",
+   "heure": "vêpres",
+   "fr": "Sous la puissance de ta gloire,\nEt dès que résonne ton nom,\nEt les Anges et les démons\nEn tremblant ploient le genou.",
+   "page": "LXXXIV"
+  },
+  {
+   "la_sha1": "f667a76b0195",
+   "la": "Te deprecámur últimæ\nMagnum diéi Júdicem,\nArmis supérnæ grátiæ\nDefénde nos ab hóstibus.",
+   "heure": "vêpres",
+   "fr": "Nous t'en supplions,\ngrand Juge du dernier jour :\npar les armes de la grâce d'en-Haut,\ndéfends-nous contre l'ennemi.",
+   "page": "LXXXIV-LXXXV"
+  },
+  {
+   "la_sha1": "e255740377a7",
+   "la": "Virtus, honor, laus, glória\nDeo Patri cum Fílio,\nSancto simul Paráclito,\nIn sæculórum sǽcula.",
+   "heure": "vêpres",
+   "fr": "Puissance, honneur et gloire,\nà Dieu le Père, avec son Fils,\nen même temps qu'au saint Paraclet\ndans les siècles des siècles.",
+   "page": "LXXXV",
+   "lecture": "« Puissance. honneur » (point pour virgule) à l'impression"
+  },
+  {
+   "la_sha1": "7cf6149fcea7",
+   "la": "℣. Roráte, cæli, désuper, et nubes pluant justum.",
+   "heure": "vêpres",
+   "fr": "℣. Donnez, ô cieux, d'en haut votre rosée et que les nuées pleuvent le juste.",
+   "page": "LXXXV"
+  },
+  {
+   "la_sha1": "f3117838e095",
+   "la": "℟. Aperiátur terra, et gérminet Salvatórem.",
+   "heure": "vêpres",
+   "fr": "℟. Qu'elle s'ouvre la terre et germe le Sauveur.",
+   "page": "LXXXV"
+  },
+  {
+   "la_sha1": "a2eab27323ba",
+   "la": "Inter vestíbulum et altáre plorábunt sacerdótes, minístri Dómini, et dicent: Parce, Dómine, parce pópulo tuo: et ne des hereditátem tuam in oppróbrium, ut dominéntur eis natiónes.",
+   "heure": "vêpres",
+   "fr": "Entre le vestibule et l'autel, les prêtres ministres du Seigneur pleureront et diront : Pardon, Seigneur, pardon pour votre peuple et ne livrez pas votre héritage à l'opprobre, afin qu'il ne soit pas sous le pouvoir des nations.",
+   "page": "LXXXV"
+  },
+  {
+   "la_sha1": "63c4ec37a9bf",
+   "la": "Audi, benígne Cónditor,\nNostras preces cum flétibus,\nIn hoc sacro jejúnio\nFusas quadragenário.",
+   "heure": "vêpres",
+   "fr": "Écoute, ô bénin Créateur,\nnos prières et nos pleurs\nqu'en ce jeûne consacré\nde quarante jours, nous répandons.",
+   "page": "LXXXV-LXXXVI"
+  },
+  {
+   "la_sha1": "f4a323ee471c",
+   "la": "Scrutátor alme córdium,\nInfírma tu scis vírium:\nAd te revérsis éxhibe\nRemissiónis grátiam.",
+   "heure": "vêpres",
+   "fr": "Bienveillant scrutateur des cœurs,\ntu sais le faible de nos forces.\nA qui revient à toi, présente\nla grâce de la rémission.",
+   "page": "LXXXVI"
+  },
+  {
+   "la_sha1": "38445299f4a7",
+   "la": "Multum quidem peccávimus,\nSed parce confiténtibus:\nAd nóminis laudem tui\nConfer medélam lánguidis.",
+   "heure": "vêpres",
+   "fr": "Nombreux vraiment sont nos péchés,\nMais pardonne à qui les confesse.\nA la louange de ton nom,\nDonne remède aux languissants.",
+   "page": "LXXXVI"
+  },
+  {
+   "la_sha1": "87d8b50a08a5",
+   "la": "Concéde nostrum cónteri\nCorpus per abstinéntiam;\nCulpæ ut relínquant pábulum\nJejúna corda críminum.",
+   "heure": "vêpres",
+   "fr": "Donne-nous la force de mater\nNotre corps par l'abstinence,\nAfin qu'ils laissent la pâture du péché\nNos cœurs à jeun de crimes.",
+   "page": "LXXXVI"
+  },
+  {
+   "la_sha1": "9b38aa415a94",
+   "la": "Præsta, beáta Trínitas,\nConcéde, simplex Únitas;\nUt fructuósa sint tuis\nJejuniórum múnera.",
+   "heure": "vêpres",
+   "fr": "Fais-nous ce don, heureuse Trinité\naccorde-nous, o très simple Unité\nque fructueux soit aux tiens,\nle service de leurs jeûnes.",
+   "page": "LXXXVI",
+   "lecture": "« o » sans accent à l'impression"
+  },
+  {
+   "la_sha1": "225f06086987",
+   "la": "℣. Ángelis suis Deus mandávit de te.",
+   "heure": "vêpres",
+   "fr": "℣. A ses Anges, Dieu t'a confié.",
+   "page": "LXXXVI"
+  },
+  {
+   "la_sha1": "37b421edd587",
+   "la": "℟. Ut custódiant te in ómnibus viis tuis.",
+   "heure": "vêpres",
+   "fr": "℟. Pour qu'ils te gardent en toutes tes voies.",
+   "page": "LXXXVI"
+  },
+  {
+   "la_sha1": "da012864c50c",
+   "la": "Tu autem, Dómine Sábaoth, qui júdicas juste, et probas renes et corda, vídeam ultiónem tuam ex eis: tibi enim revelávi causam meam, Dómine, Deus meus.",
+   "heure": "vêpres",
+   "fr": "Mais vous, Seigneur des armées, qui jugez en justice et sondez les reins et les cœurs, faites-moi voir la vengeance que vous tirerez d'eux, car je vous ai manifesté ma cause, Seigneur, mon Dieu.",
+   "page": "LXXXVII"
+  },
+  {
+   "la_sha1": "b321ce7b3d99",
+   "la": "Vexílla Regis pródeunt;\nFulget Crucis mystérium,\nQua Vita mortem pértulit,\nEt morte vitam prótulit.",
+   "heure": "vêpres",
+   "fr": "L'étendard du Roi s'avance ;\nIl brille, le mystère de la Croix.\nPar quoi la Vie a souffert la mort,\nEt par la mort, produit la vie ;",
+   "page": "LXXXVII"
+  },
+  {
+   "la_sha1": "5ffef9bef707",
+   "la": "Quæ, vulneráta lánceæ\nMucróne diro, críminum\nUt nos laváret sórdibus,\nManávit unda et sánguine.",
+   "heure": "vêpres",
+   "fr": "Recevant la blessure de la lance\nAu dard cruel, et de nos fautes,\nLavant ainsi les souillures,\nEn répandant l'eau et le sang.",
+   "page": "LXXXVII"
+  },
+  {
+   "la_sha1": "88ad22ff63c8",
+   "la": "Impléta sunt quæ cóncinit\nDavid fidéli cármine,\nDicéndo natiónibus:\nRegnávit a ligno Deus.",
+   "heure": "vêpres",
+   "fr": "Elle est accomplie, la prophétie\nque David a fidèlement chantée\ndisant aux nations :\nDieu a régné par le bois.",
+   "page": "LXXXVII-LXXXVIII"
+  },
+  {
+   "la_sha1": "44eff23afbf7",
+   "la": "Arbor decóra et fúlgida,\nOrnáta Regis púrpura,\nElécta digno stípite\nTam sancta membra tángere.",
+   "heure": "vêpres",
+   "fr": "Arbre si beau, resplendissant\norné de la pourpre du Roi,\nchoisi comme gibet, jugé digne\nde toucher des membres si saints.",
+   "page": "LXXXVIII"
+  },
+  {
+   "la_sha1": "45c6c3e9f5e1",
+   "la": "Beáta, cujus brácchiis\nPrétium pepéndit sǽculi,\nStatéra facta córporis,\nTulítque prædam tártari.",
+   "heure": "vêpres",
+   "fr": "Heureux arbre, aux bras duquel\nest suspendu le prix du monde\net qui devenu balance du Corps\na ravi sa proie à l'enfer.",
+   "page": "LXXXVIII"
+  },
+  {
+   "la_sha1": "b4979016870f",
+   "la": "Crux, ave, spes única,\nHoc Passiónis témpore\nPiis adáuge grátiam,\nReísque dele crímina.",
+   "heure": "vêpres",
+   "fr": "O Croix, salut, espoir unique\nen ce saint temps de la Passion,\ndes pieux, augmente la grâce,\ndes coupables, efface les fautes.",
+   "page": "LXXXVIII",
+   "note": "le latin livré met « O » à part, sur la ligne d'avant"
+  },
+  {
+   "la_sha1": "f8fa3101a448",
+   "la": "Te, fons salútis, Trínitas,\nColláudet omnis spíritus:\nQuibus Crucis victóriam\nLargíris, adde prǽmium.",
+   "heure": "vêpres",
+   "fr": "Et toi, source de salut, ô Trinité !\nQu'en ta louange tous les esprits s'unissent.\nA qui tu donnes la victoire de la Croix,\nAjoute encore la récompense.",
+   "page": "LXXXVIII"
+  },
+  {
+   "la_sha1": "0967c2053292",
+   "la": "℣. Éripe me, Dómine, ab hómine malo.",
+   "heure": "vêpres",
+   "fr": "℣. Arrachez-moi, Seigneur, à l'homme mauvais.",
+   "page": "LXXXIX"
+  },
+  {
+   "la_sha1": "eeef31fab4ab",
+   "la": "℟. A viro iníquo éripe me.",
+   "heure": "vêpres",
+   "fr": "℟. A l'homme d'iniquité, arrachez-moi.",
+   "page": "LXXXIX"
+  },
+  {
+   "la_sha1": "b783dd8c046c",
+   "la": "Christus resúrgens ex mórtuis jam non móritur, mors illi ultra non dominábitur. Quod enim mórtuus est peccáto, mórtuus est semel: quod autem vivit, vivit Deo.",
+   "heure": "vêpres",
+   "fr": "Le Christ ressuscitant d'entre les morts, ne meurt plus ; la mort sur lui n'a plus d'empire. Car mort au péché, il est mort une fois pour toutes ; et vivant, il vit pour Dieu.",
+   "page": "LXXXIX"
+  },
+  {
+   "la_sha1": "a910dfd46d25",
+   "la": "Ad régias Agni dapes,\nStolis amícti cándidis,\nPost tránsitum Maris Rubri,\nChristo canámus Príncipi:",
+   "heure": "vêpres",
+   "fr": "Pour le royal festin de l'Agneau\nde robes blanches revêtues,\naprès la Mer Rouge passée,\noffrons nos chants au Christ prince,",
+   "page": "LXXXIX",
+   "lecture": "« revêtues » à l'impression"
+  },
+  {
+   "la_sha1": "e36071a1c5d1",
+   "la": "Divína cujus cáritas\nSacrum propínat sánguinem,\nAlmíque membra córporis\nAmor sacérdos ímmolat.",
+   "heure": "vêpres",
+   "fr": "Dont la divine charité,\nnous donne à boire le sang sacré,\ndont le corps fécond et les membres,\npar l'amour prêtre sont immolés.",
+   "page": "XC"
+  },
+  {
+   "la_sha1": "9c9d342d902e",
+   "la": "Sparsum cruórem póstibus\nVastátor horret Ángelus:\nFugítque divísum mare;\nMergúntur hostes flúctibus.",
+   "heure": "vêpres",
+   "fr": "Du sang répandu sur les portes,\nL'Ange dévastateur a horreur ;\nElle recule et s'entr'ouvre la mer,\nElle engloutit l'ennemi dans ses flots.",
+   "page": "XC"
+  },
+  {
+   "la_sha1": "503fc6691c57",
+   "la": "Jam Pascha nostrum Christus est\nPaschális idem víctima,\nEt pura puris méntibus\nSinceritátis ázyma.",
+   "heure": "vêpres",
+   "fr": "Notre Pâques, aujourd'hui c'est le Christ ;\ntout à la fois pascale hostie\net pour les esprits purifiés,\npur azyme de sincérité.",
+   "page": "XC"
+  },
+  {
+   "la_sha1": "ef9ea25dafd1",
+   "la": "vera cæli víctima,\nSubjécta cui sunt tártara,\nSolúta mortis víncula,\nRecépta vitæ prǽmia.",
+   "heure": "vêpres",
+   "fr": "O vraie victime du ciel\nà qui les enfers sont soumis,\nqui brise les liens de la mort\net nous vaut le prix de la vie.",
+   "page": "XC",
+   "note": "le latin livré met « O » à part, sur la ligne d'avant"
+  },
+  {
+   "la_sha1": "a219c0fcb90a",
+   "la": "Victor, subáctis ínferis,\nTrophǽa Christus éxplicat;\nCælóque apérto, súbditum\nRegem tenebrárum trahit.",
+   "heure": "vêpres",
+   "fr": "Vainqueur des enfers domptés,\nLe Christ étale ses trophées ;\nIl ouvre le ciel et sous lui\nTraîne le roi des ténèbres.",
+   "page": "XC"
+  },
+  {
+   "la_sha1": "8ea8dccfbda0",
+   "la": "Ut sis perénne méntibus\nPaschále Jesu gáudium;\nA morte dira críminum\nVitæ renátos líbera.",
+   "heure": "vêpres",
+   "fr": "Pour être toujours à nos âmes,\nleur joie pascale, ô Jésus,\nde la mort éternelle du péché,\ndélivre qui renaît à la vie.",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "140e5234fb4c",
+   "la": "Ut sis perénne méntibus\nPaschále, Jesu, gáudium,\nA morte dira críminum\nVitæ renátos líbera.",
+   "heure": "vêpres",
+   "fr": "Pour être toujours à nos âmes,\nleur joie pascale, ô Jésus,\nde la mort éternelle du péché,\ndélivre qui renaît à la vie.",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "dede4f2edbab",
+   "la": "Deo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
+   "heure": "vêpres",
+   "fr": "Qu'à Dieu le Père soit gloire\net au Fils qui d'entre les morts,\nest ressuscité, ainsi qu'au Paraclet,\ndans les siècles éternels.",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "b981df41a267",
+   "la": "℣. Mane nobíscum, Dómine, allelúja.",
+   "heure": "vêpres",
+   "fr": "℣. Demeurez avec nous, Seigneur, alléluia.",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "a93029b75bde",
+   "la": "℟. Quóniam advesperáscit, allelúja.",
+   "heure": "vêpres",
+   "fr": "℟. Car le jour tombe, alléluia.",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "ae71ed6748e7",
+   "la": "Magníficat ✠ * ánima mea Dóminum.",
+   "heure": "vêpres",
+   "fr": "Mon âme glorifie le Seigneur,",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "fa23f7819eab",
+   "la": "Et exsultávit spíritus meus: * in Deo, salutári meo.",
+   "heure": "vêpres",
+   "fr": "Et mon esprit exulte en Dieu mon Sauveur,",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "7ef757283bba",
+   "la": "Quia respéxit humilitátem ancíllæ suæ: * ecce enim ex hoc beátam me dicent omnes generatiónes.",
+   "heure": "vêpres",
+   "fr": "Parce qu'il a daigné regarder la bassesse de sa servante, — car voici que, désormais, toutes les générations me diront bienheureuse ;",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "d2163c3e74c5",
+   "la": "Quia fecit mihi magna qui potens est: * et sanctum nomen ejus.",
+   "heure": "vêpres",
+   "fr": "Car il m'a fait de grandes choses, le Puissant, — et saint est son nom,",
+   "page": "XCI"
+  },
+  {
+   "la_sha1": "08864a8f8cd3",
+   "la": "Et misericórdia ejus, a progénie in progénies: * timéntibus eum.",
+   "heure": "vêpres",
+   "fr": "Et sa miséricorde, de génération en génération, sur ceux qui le révèrent.",
+   "page": "XCII"
+  },
+  {
+   "la_sha1": "5a989c860905",
+   "la": "Fecit poténtiam in brácchio suo: * dispérsit supérbos mente cordis sui.",
+   "heure": "vêpres",
+   "fr": "Il a déployé la puissance de son bras ; — il a dispersé ceux qui s'enorgueillissent dans les pensées de leur cœur.",
+   "page": "XCII"
+  },
+  {
+   "la_sha1": "2cb5344ce849",
+   "la": "Depósuit poténtes de sede: * et exaltávit húmiles.",
+   "heure": "vêpres",
+   "fr": "Il a descendu les puissants, de leurs trônes, — et il a exalté les petits.",
+   "page": "XCII"
+  },
+  {
+   "la_sha1": "ade9bf73e95d",
+   "la": "Esuriéntes implévit bonis: * et dívites dimísit inánes.",
+   "heure": "vêpres",
+   "fr": "Les affamés, il les a comblés de biens, — et les riches, il les a renvoyés les mains vides.",
+   "page": "XCII"
+  },
+  {
+   "la_sha1": "c60998331f11",
+   "la": "Suscépit Israël púerum suum: * recordátus misericórdiæ suæ.",
+   "heure": "vêpres",
+   "fr": "Il a relevé Israël, son serviteur, — en souvenir de sa miséricorde,",
+   "page": "XCII"
+  },
+  {
+   "la_sha1": "faf7bd6e8b05",
+   "la": "Sicut locútus est ad patres nostros: * Ábraham, et sémini ejus in sǽcula.",
+   "heure": "vêpres",
+   "fr": "Ainsi qu'il l'avait dit à nos pères, — (promise) à Abraham et à sa postérité pour toujours.",
+   "page": "XCII"
+  },
+  {
+   "la_sha1": "63148b7a4fe9",
+   "la": "℣. Et ne nos indúcas in tentatiónem:",
+   "heure": "vêpres",
+   "fr": "℣. Et ne nous laissez pas succomber à la tentation.",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "40f794252b39",
+   "la": "℟. Sed líbera nos a malo.",
+   "heure": "vêpres",
+   "fr": "℟. Mais délivrez nous du mal.",
+   "page": "XCIII",
+   "lecture": "« délivrez nous » sans trait d'union à l'impression"
+  },
+  {
+   "la_sha1": "a355652c4d12",
+   "la": "℣. Ego dixi: Dómine, miserére mei.",
+   "heure": "vêpres",
+   "fr": "℣. J'ai dit : Seigneur, ayez pitié de moi.",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "76e18b942399",
+   "la": "℟. Sana ánimam meam quia peccávi tibi.",
+   "heure": "vêpres",
+   "fr": "℟. Guérissez mon âme, car j'ai péché contre vous.",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "475ad679c733",
+   "la": "℣. Convértere, Dómine, úsquequo?",
+   "heure": "vêpres",
+   "fr": "℣. Revenez, Seigneur ; à quand votre retour ?",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "dd78b3772d60",
+   "la": "℟. Et deprecábilis esto super servos tuos.",
+   "heure": "vêpres",
+   "fr": "℟. Et écoutez la prière de vos serviteurs.",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "b8fd87350dfb",
+   "la": "℣. Fiat misericórdia tua, Dómine, super nos.",
+   "heure": "vêpres",
+   "fr": "℣. Que votre miséricorde, Seigneur, soit sur nous.",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "3435751abdd2",
+   "la": "℟. Quemádmodum sperávimus in te.",
+   "heure": "vêpres",
+   "fr": "℟. A la mesure de notre espérance en vous.",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "a0372614af31",
+   "la": "℣. Sacerdótes tui induántur justítiam.",
+   "heure": "vêpres",
+   "fr": "℣. Que vos prêtres se revêtent de justice.",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "f6c14f6451e4",
+   "la": "℟. Et sancti tui exsúltent.",
+   "heure": "vêpres",
+   "fr": "℟. Et que vos Saints exultent.",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "90134aac8146",
+   "la": "℣. Orémus pro beatíssimo Papa nostro",
+   "heure": "vêpres",
+   "fr": "℣. Prions pour notre bienheureux Pape",
+   "page": "XCIII"
+  },
+  {
+   "la_sha1": "95844353553a",
+   "la": "℟. Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus.",
+   "heure": "vêpres",
+   "fr": "℟. Que le Seigneur le conserve et le vivifie ; qu'il le fasse heureux sur la terre et ne le livre pas au pouvoir de ses ennemis.",
+   "page": "XCIII-XCIV"
+  },
+  {
+   "la_sha1": "8d7cd8efc152",
+   "la": "℣. Orémus et pro Antístite nostro",
+   "heure": "vêpres",
+   "fr": "℣. Prions aussi pour notre évêque",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "aa3f16a25fe1",
+   "la": "℟. Stet et pascat in fortitúdine tua, Dómine, in sublimitáte nóminis tui.",
+   "heure": "vêpres",
+   "fr": "℟. Qu'il soit ferme et pasteur, Seigneur, dans votre force et la sublimité de votre nom.",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "e832d1e60159",
+   "la": "℣. Dómine, salvum fac regem.",
+   "heure": "vêpres",
+   "fr": "℣. Seigneur gardez sauf, le roi.",
+   "page": "XCIV",
+   "lecture": "virgule après « sauf » à l'impression"
+  },
+  {
+   "la_sha1": "fd4bef21f46c",
+   "la": "℟. Et exáudi nos in die, qua invocavérimus te.",
+   "heure": "vêpres",
+   "fr": "℟. Et exaucez-nous au jour où nous vous aurons invoqué.",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "ec19b8df69a8",
+   "la": "℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ.",
+   "heure": "vêpres",
+   "fr": "℣. Gardez sauf votre peuple, Seigneur, et bénissez votre héritage.",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "2deaa04a3483",
+   "la": "℟. Et rege eos, et extólle illos usque in ætérnum.",
+   "heure": "vêpres",
+   "fr": "℟. Soyez leur roi et leur soutien, toujours.",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "5a0b4b4b3555",
+   "la": "℣. Meménto Congregatiónis tuæ.",
+   "heure": "vêpres",
+   "fr": "℣. Souvenez-vous de votre Congrégation.",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "257de3f1764c",
+   "la": "℟. Quam possedísti ab inítio.",
+   "heure": "vêpres",
+   "fr": "℟. Qui a été vôtre dès son commencement.",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "14019fb8c3f1",
+   "la": "℣. Fiat pax in virtúte tua.",
+   "heure": "vêpres",
+   "fr": "℣. Que la paix soit sur ton rempart (la cité de Dieu).",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "90f6a949660a",
+   "la": "℟. Et abundántia in túrribus tuis.",
+   "heure": "vêpres",
+   "fr": "℟. Et l'abondance dans tes tours.",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "56c91de0c795",
+   "la": "℣. Orémus pro benefactóribus nostris.",
+   "heure": "vêpres",
+   "fr": "℣. Prions pour nos bienfaiteurs.",
+   "page": "XCIV"
+  },
+  {
+   "la_sha1": "aeb67ffd722a",
+   "la": "℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen.",
+   "heure": "vêpres",
+   "fr": "℟. Daignez, Seigneur, donner à tous ceux qui nous font du bien, à cause de votre nom, la récompense de la vie éternelle. Ainsi soit-il.",
+   "page": "XCIV-XCV"
+  },
+  {
+   "la_sha1": "6813907e92ce",
+   "la": "℣. Orémus pro fidélibus defúnctis.",
+   "heure": "vêpres",
+   "fr": "℣. Prions pour les fidèles défunts.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "a5a8356ade31",
+   "la": "℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis.",
+   "heure": "vêpres",
+   "fr": "℟. Donnez-leur, Seigneur, le repos éternel et que la lumière sans déclin brille sur eux.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "a8eb0bd094d4",
+   "la": "℣. Requiéscant in pace.",
+   "heure": "vêpres",
+   "fr": "℣. Qu'ils reposent en paix.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "4b5be98b1026",
+   "la": "℣. Pro frátribus nostris abséntibus.",
+   "heure": "vêpres",
+   "fr": "℣. Pour nos frères absents.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "a630e310acf8",
+   "la": "℟. Salvos fac servos tuos, Deus meus, sperántes in te.",
+   "heure": "vêpres",
+   "fr": "℟. Gardez, saufs, mon Dieu, vos serviteurs confiants en vous.",
+   "page": "XCV",
+   "lecture": "virgule après « Gardez » à l'impression"
+  },
+  {
+   "la_sha1": "37976085bbcc",
+   "la": "℣. Pro afflíctis et captívis.",
+   "heure": "vêpres",
+   "fr": "℣. Pour les affligés et les prisonniers.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "ad0de24cb4c4",
+   "la": "℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis.",
+   "heure": "vêpres",
+   "fr": "℟. Délivrez-les, Dieu d'Israël, de toutes leurs tribulations.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "2bbf53d72233",
+   "la": "℣. Mitte eis, Dómine, auxílium de sancto.",
+   "heure": "vêpres",
+   "fr": "℣. Envoyez-leur secours, Seigneur, de votre sanctuaire.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "885c54ee360e",
+   "la": "℟. Et de Sion tuére eos.",
+   "heure": "vêpres",
+   "fr": "℟. Et de Sion, protégez-les.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "7d8f6c5a4e7f",
+   "la": "℣. Dómine, Deus virtútum, convérte nos.",
+   "heure": "vêpres",
+   "fr": "℣. Seigneur, Dieu des vertus, convertissez-nous.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "2792d52e2697",
+   "la": "℟. Et osténde fáciem tuam, et salvi érimus.",
+   "heure": "vêpres",
+   "fr": "℟. Et montrez votre face, et nous serons sauvés.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "53bf9300d721",
+   "la": "℣. Exsúrge, Christe, ádjuva nos.",
+   "heure": "vêpres",
+   "fr": "℣. Levez-vous, Christ, aidez-nous.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "0f422f942a78",
+   "la": "℟. Et líbera nos propter nomen tuum.",
+   "heure": "vêpres",
+   "fr": "℟. Et délivrez-nous à cause de votre nom.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "d573d9f0b5b4",
+   "la": "℣. Dómine, exáudi oratiónem meam.",
+   "heure": "vêpres",
+   "fr": "℣. Seigneur, exaucez ma prière.",
+   "page": "XCV"
+  },
+  {
+   "la_sha1": "95f558476827",
+   "la": "℟. Et clamor meus ad te véniat.",
+   "heure": "vêpres",
+   "fr": "℟. Et que mon cri arrive jusqu'à vous.",
+   "page": "XCVI"
+  },
+  {
+   "la_sha1": "2e3905bfa5ee",
+   "la": "[r]Ant.[/r] Beáta Dei Génitrix Virgo María, Sanctíque omnes intercédant pro nobis ad Dóminum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que la Bienheureuse Vierge Marie et tous les Saints intercèdent pour nous près du Seigneur.",
+   "page": "XCVI"
+  },
+  {
+   "la_sha1": "88136e26b486",
+   "la": "℣. Mirificávit Dóminus Sanctos suos.",
+   "heure": "vêpres",
+   "fr": "℣. Le Seigneur a fait admirables ses Saints.",
+   "page": "XCVI"
+  },
+  {
+   "la_sha1": "aa8bc76cd357",
+   "la": "℟. Et exaudívit eos clamántes ad se.",
+   "heure": "vêpres",
+   "fr": "℟. Et il a exaucé ceux qui crient vers lui.",
+   "page": "XCVI"
+  },
+  {
+   "la_sha1": "8a5316887eec",
+   "la": "A cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis: et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto",
+   "heure": "vêpres",
+   "fr": "De tous les périls de l'âme et du corps, défendez-nous, Seigneur, nous vous le demandons ; et par l'intercession de la bienheureuse et glorieuse Vierge Marie, et du bienheureux Joseph et de vos bienheureux apôtres Pierre et Paul et du bienheureux",
+   "page": "XCVI"
+  },
+  {
+   "la_sha1": "5a69a59e24f4",
+   "la": "et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte.",
+   "heure": "vêpres",
+   "fr": "et de tous les Saints, accordez-nous, dans votre bonté, le salut et la paix, afin que toutes les oppositions et toutes les erreurs, étant détruites, votre Église vous serve en sécurité et liberté.",
+   "page": "XCVI-XCVII"
+  },
+  {
+   "la_sha1": "dd51b2630c4f",
+   "la": "[r]Ant.[/r] Crucifíxus surréxit a mórtuis, et redémit nos, allelúja, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Crucifié, il est ressuscité des morts et nous a rachetés, alléluia, alléluia.",
+   "page": "XCVII"
+  },
+  {
+   "la_sha1": "d758ae83ddb2",
+   "la": "℣. Dícite in natiónibus, allelúja.",
+   "heure": "vêpres",
+   "fr": "℣. Dites aux nations, alléluia.",
+   "page": "XCVII"
+  },
+  {
+   "la_sha1": "74bf14d7d6db",
+   "la": "℟. Quia Dóminus regnávit a ligno, allelúja.",
+   "heure": "vêpres",
+   "fr": "℟. Que le Seigneur a établi son règne par le bois, alléluia.",
+   "page": "XCVII"
+  },
+  {
+   "la_sha1": "385b770fbb7d",
+   "la": "Deus qui pro nobis Fílium tuum Crucis patíbulum subíre voluísti, ut inimíci a nobis expélleres potestátem: concéde nobis fámulis tuis; ut resurrectiónis grátiam consequámur.",
+   "heure": "vêpres",
+   "fr": "O Dieu qui, pour nous, avez voulu que votre Fils subisse le gibet de la Croix pour repousser loin de nous la puissance de l'ennemi, accordez-nous à nous vos serviteurs, d'obtenir la grâce de la résurrection.",
+   "page": "XCVII-XCVIII"
+  },
+  {
+   "la_sha1": "07104d4669a4",
+   "la": "℣. Benedicámus Dómino.",
+   "heure": "vêpres",
+   "fr": "℣. Bénissons le Seigneur.",
+   "page": "XCVIII"
+  },
+  {
+   "la_sha1": "dca30282045a",
+   "la": "℟. Deo grátias.",
+   "apres": "℣. Benedicámus Dómino.",
+   "heure": "vêpres",
+   "fr": "℟. Qu'à Dieu grâces soient rendues.",
+   "page": "XCVIII"
+  },
+  {
+   "la_sha1": "066c3e9e3a2e",
+   "la": "℣. Fidélium ánimæ per misericórdiam Dei requiéscant in pace.",
+   "heure": "vêpres",
+   "fr": "℣. Que les âmes des fidèles, par la miséricorde de Dieu, reposent en paix.",
+   "page": "XCVIII"
+  },
+  {
+   "la_sha1": "d600156a7820",
+   "la": "Nunc dimíttis ✠ servum tuum, Dómine, * secúndum verbum tuum in pace:",
+   "heure": "complies",
+   "fr": "Tu peux maintenant donner congé à ton serviteur, Seigneur, dans la paix, selon ta parole ;",
+   "page": "CII"
+  },
+  {
+   "la_sha1": "9f136f232443",
+   "la": "Quia vidérunt óculi mei * salutáre tuum,",
+   "heure": "complies",
+   "fr": "Car mes yeux ont vu ton salut,",
+   "page": "CII"
+  },
+  {
+   "la_sha1": "e5496c0124f5",
+   "la": "Quod parásti * ante fáciem ómnium populórum,",
+   "heure": "complies",
+   "fr": "Que tu as préparé à la face de tous les peuples,",
+   "page": "CII"
+  },
+  {
+   "la_sha1": "682b13671ee1",
+   "la": "Lumen ad revelatiónem géntium, * et glóriam plebis tuæ Israël.",
+   "heure": "complies",
+   "fr": "Lumière pour éclairer les Gentils, et gloire de ton peuple Israël.",
+   "page": "CII-CIII"
+  },
+  {
+   "la_sha1": "656402afa752",
+   "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
+   "page": "30",
+   "source": "s13",
+   "note": "abrégée à l'Ordinaire (« Par Notre Seigneur… ») ; développée comme le livre l'imprime en entier au fascicule 13 du Propre des saints, p. 30 et 105"
+  },
+  {
+   "la_sha1": "aa53b66d6d47",
+   "la": "Alma Redemptóris Mater, quæ pérvia cæli\nPorta manes, et stella maris, succúrre cadénti,\nSúrgere qui curat, pópulo: tu quæ genuísti,\nNatúra miránte, tuum sanctum Genitórem,\nVirgo prius ac postérius, Gabriélis ab ore\nSumens illud Ave, peccatórum miserére.",
+   "heure": "laudes",
+   "fr": "Féconde Mère du Rédempteur, porte du ciel toujours ouverte et étoile de la mer, secourez un peuple défaillant qui cherche à se relever. Vous qui avez donné le jour au saint Auteur de votre vie, sans cesser d'être Vierge, recevant l'Ave dit par Gabriel, ayez pitié des pécheurs.",
+   "page": "CVII"
+  },
+  {
+   "la_sha1": "e1672952baa1",
+   "la": "Alma Redemptóris Mater, quæ pérvia cæli porta manes,\net stella maris, succúrre cadénti,\nSúrgere qui curat, pópulo: tu quæ genuísti,\nNatúra miránte, tuum sanctum Genitórem,\nVirgo prius ac postérius, Gabriélis ab ore\nSumens illud Ave, peccatórum miserére.",
+   "heure": "laudes",
+   "fr": "Féconde Mère du Rédempteur, porte du ciel toujours ouverte et étoile de la mer, secourez un peuple défaillant qui cherche à se relever. Vous qui avez donné le jour au saint Auteur de votre vie, sans cesser d'être Vierge, recevant l'Ave dit par Gabriel, ayez pitié des pécheurs.",
+   "page": "CVII"
+  },
+  {
+   "la_sha1": "c609a1d4ecb9",
+   "la": "℣. Ángelus Dómini nuntiávit Maríæ.",
+   "heure": "laudes",
+   "fr": "℣. L'Ange du Seigneur porta le message à Marie.",
+   "page": "CVII"
+  },
+  {
+   "la_sha1": "b45f6414accc",
+   "la": "℟. Et concépit de Spíritu Sancto.",
+   "heure": "laudes",
+   "fr": "℟. Et elle conçut du Saint-Esprit.",
+   "page": "CVII"
+  },
+  {
+   "la_sha1": "6b016dde2ed5",
+   "la": "Grátiam tuam, quǽsumus, Dómine, méntibus nostris infúnde: ut, qui, Ángelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur. Per eúmdem Christum Dóminum nostrum. Amen.",
+   "heure": "laudes",
+   "fr": "Répandez votre grâce, dans nos esprits, nous vous le demandons, Seigneur, afin qu'ayant connu par le message de l'Ange l'incarnation du Christ votre Fils, nous soyons conduits par sa passion et sa croix, à la gloire de la résurrection. Par le même Christ Notre Seigneur. Ainsi soit-il.",
+   "page": "CVII-CVIII"
+  },
+  {
+   "la_sha1": "d5835ea932f7",
+   "la": "℣. Post partum, Virgo, invioláta permansísti.",
+   "heure": "laudes",
+   "fr": "℣. Après l'enfantement, ô Vierge, vous êtes restée inviolée.",
+   "page": "CVIII"
+  },
+  {
+   "la_sha1": "dd0381d84924",
+   "la": "℟. Dei Génitrix, intercéde pro nobis.",
+   "heure": "laudes",
+   "fr": "℟. Mère de Dieu, intercédez pour nous.",
+   "page": "CVIII"
+  },
+  {
+   "la_sha1": "d979437a16bc",
+   "la": "Deus, qui salútis ætérnæ, beátæ Maríæ virginitáte fecúnda, humáno géneri prǽmia præstitísti: tríbue, quǽsumus; ut ipsam pro nobis intercédere sentiámus, per quam merúimus auctórem vitæ suscípere, Dóminum nostrum Jesum Christum Fílium tuum. Amen.",
+   "heure": "laudes",
+   "fr": "O Dieu qui, du salut éternel, par la féconde virginité de la Bienheureuse Marie, avez offert la récompense au genre humain, accordez, nous vous le demandons, que nous sentions pour nous l'intercession de celle par qui nous avons mérité de recevoir l'Auteur de la vie. Par Notre Seigneur, Jésus Christ votre Fils. Ainsi soit-il.",
+   "page": "CVIII"
+  },
+  {
+   "la_sha1": "0d66887097be",
+   "la": "Ave, Regína cælórum,\nAve, Dómina Angelórum:\nSalve radix, salve porta,\nEx qua mundo lux est orta:\n\nGaude, Virgo gloriósa,\nSuper omnes speciósa,\nVale, o valde decóra,\nEt pro nobis Christum exóra.",
+   "heure": "laudes",
+   "fr": "Salut Reine des cieux,\nsalut, Dame des Anges\nsalut, racine, salut, ô porte,\nd'où pour le monde la lumière s'est levée.\nRéjouissez-vous, Vierge glorieuse,\nplus que toute autre vraiment belle.\nRayonnez, ô splendeur sans égale,\net pour nous suppliez le Christ.",
+   "page": "CVIII-CIX"
+  },
+  {
+   "la_sha1": "42ac4505175a",
+   "la": "℣. Dignáre me laudáre te, Virgo sacráta.",
+   "heure": "laudes",
+   "fr": "℣. Rendez-moi digne de vous louer, ô Vierge sainte.",
+   "page": "CIX"
+  },
+  {
+   "la_sha1": "dc322345fe70",
+   "la": "℟. Da mihi virtútem contra hostes tuos.",
+   "heure": "laudes",
+   "fr": "℟. Donnez-moi force contre vos ennemis.",
+   "page": "CIX"
+  },
+  {
+   "la_sha1": "fcba8eacc661",
+   "la": "Concéde, miséricors Deus, fragilitáti nostræ præsídium; ut, qui sanctæ Dei Genitrícis memóriam ágimus; intercessiónis ejus auxílio, a nostris iniquitátibus resurgámus. Per eúmdem Christum Dóminum nostrum. Amen.",
+   "heure": "laudes",
+   "fr": "Accordez secours à notre fragilité, ô Dieu miséricordieux, pour que faisant mémoire de la sainte Mère de Dieu, nous ressuscitions de la mort de nos iniquités par le secours de son intercession. Par le même Christ Notre Seigneur. Ainsi soit-il.",
+   "page": "CIX"
+  },
+  {
+   "la_sha1": "b1ba7408f455",
+   "la": "Regína cæli, lætáre, allelúja;\nQuia quem meruísti portáre, allelúja,\nResurréxit, sicut dixit, allelúja:\nOra pro nobis Deum, allelúja.",
+   "heure": "laudes",
+   "fr": "Reine du ciel, réjouissez-vous, alléluia,\ncar celui que vous avez mérité de porter, alléluia,\nest ressuscité comme il l'a dit, alléluia.\nPriez Dieu pour nous, alléluia.",
+   "page": "CIX"
+  },
+  {
+   "la_sha1": "adcb4a0fc5c2",
+   "la": "℣. Gaude et lætáre, Virgo María, allelúja.",
+   "heure": "laudes",
+   "fr": "℣. Soyez dans la joie et l'allégresse, Vierge Marie, alléluia.",
+   "page": "CIX-CX"
+  },
+  {
+   "la_sha1": "48ae60fe55ce",
+   "la": "℟. Quia surréxit Dóminus vere, allelúja.",
+   "heure": "laudes",
+   "fr": "℟. Car le Seigneur est vraiment ressuscité, alléluia.",
+   "page": "CX"
+  },
+  {
+   "la_sha1": "6b52cf2d2ed3",
+   "la": "Deus, qui per resurrectiónem Fílii tui, Dómini nostri Jesu Christi, mundum lætificáre dignátus es: præsta, quǽsumus; ut, per ejus Genitrícem Vírginem Maríam, perpétuæ capiámus gáudia vitæ. Per eúmdem Christum Dóminum nostrum. Amen.",
+   "heure": "laudes",
+   "fr": "O Dieu, qui, par la résurrection de votre Fils Notre Seigneur Jésus Christ, avez daigné donner la joie au monde, accordez à notre demande, que par sa mère la Vierge Marie, nous obtenions les joies de la vie éternelle. Par le même Christ Notre Seigneur. Ainsi soit-il.",
+   "page": "CX"
+  },
+  {
+   "la_sha1": "d4584ffda5e0",
+   "la": "Salve, Regína, mater misericórdiæ;\nvita, dulcédo et spes nóstra, salve.\nAd te clamámus éxsules fílii Hevæ.\nAd te suspirámus geméntes et flentes\nin hac lacrimárum valle.\nEja ergo, advocáta nostra,\nillos tuos misericórdes óculos ad nos convérte.\nEt Jesum, benedíctum fructum ventris tui,\nnobis post hoc exsílium osténde.\nO clemens, o pia, o dulcis Virgo María.",
+   "heure": "laudes",
+   "fr": "Salut, ô Reine, mère de miséricorde ! Notre vie, notre douceur et notre espoir ! Vers vous, nous crions, pauvres exilés, fils d'Ève. Vers vous, nous soupirons gémissant et pleurant en cette vallée de larmes. Or donc, ô notre Avocate, vos regards de miséricorde, vers nous abaissez-les. Et Jésus le fruit de votre sein, après cet exil, faites-nous le voir. O clémente, ô si bonne, ô douce Vierge Marie.",
+   "page": "CX"
+  },
+  {
+   "la_sha1": "b0a95c40fc50",
+   "la": "℣. Ora pro nobis, sancta Dei Génitrix.",
+   "heure": "laudes",
+   "fr": "℣. Priez pour nous, sainte Mère de Dieu.",
+   "page": "CXI"
+  },
+  {
+   "la_sha1": "157b4e656b04",
+   "la": "℟. Ut digni efficiámur promissiónibus Christi.",
+   "heure": "laudes",
+   "fr": "℟. Afin que nous devenions dignes des promesses du Christ.",
+   "page": "CXI"
+  },
+  {
+   "la_sha1": "270d5e800532",
+   "la": "Omnípotens sempitérne Deus, qui gloriósæ Vírginis Matris Maríæ corpus et ánimam, ut dignum Fílii tui habitáculum éffici mererétur, Spíritu Sancto cooperánte, præparásti: da, ut, cujus commemoratióne lætámur, ejus pia intercessióne, ab instántibus malis et a morte perpétua liberémur. Per eúmdem Christum Dóminum nostrum. Amen.",
+   "heure": "laudes",
+   "fr": "Éternel Dieu tout-puissant qui, avec la coopération du Saint-Esprit, avez préparé le corps et l'âme de Marie la glorieuse Vierge Mère, à devenir le digne habitacle de votre Fils, faites-nous cette grâce, qu'en nous réjouissant de ce souvenir, nous soyons par sa compatissante intercession délivrés des maux qui nous menacent et de la mort éternelle. Par le même Christ Notre Seigneur. Ainsi soit-il.",
+   "page": "CXI",
+   "lecture": "« Notre - Seigneur » à l'impression"
+  }
+ ],
+ "manquent": [
+  {
+   "la": "Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+   "raison": "toujours abrégée : « Par le même Jésus-Christ… » (pp. XLIV, XLV), « Par le même Seigneur. » (p. XCVII), « Par le même Notre Seigneur. » (p. XCVIII)"
+  },
+  {
+   "la": "Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+   "raison": "jamais imprimée en entier dans les volumes lus ; seulement « Vous qui vivez et régnez. » (Propre du temps, fasc. 1)"
+  },
+  {
+   "la": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+   "raison": "même raison"
+  }
+ ]
+}
