@@ -1,5 +1,5 @@
 import { anneeLiturgique, iso } from './calendrier.ts';
-import { contenu, db, enregistrer, fidele } from './db.ts';
+import { contenu, db, enregistrer, fidele, sansEnvoi } from './db.ts';
 import { pratiquesDuPlan, regleAJour } from './plan.ts';
 import { basculer } from './programme/bascule.ts';
 import { chargerProgramme } from './programme/charger.ts';
@@ -20,15 +20,17 @@ export { blocsVersCorps, pieceVersTexte } from './livret.ts';
  * les roues ; puis, une seule fois, archive l'ancienne liste du jour et la remplace par le programme unique (SPEC § 11).
  * Ne touche jamais à ce que l'utilisateur a modifié. La liste du jour n'est plus amorcée : elle est calculée
  * (app/src/lib/programme).
+ * Des textes sourcés, seuls ceux que la journée peut montrer sont livrés ici ; les autres le sont par `livrerLaSuite`.
  */
 export async function amorcer(fetchFn: typeof fetch = fetch): Promise<void> {
+	suite = undefined;
 	const fait = await db.meta.get('amorce');
 	const niveau = (fait?.valeur as number) ?? 0;
 	if (niveau < 1) await amorcerLivret(fetchFn);
 	if (niveau < 2) await importerPlan(fetchFn);
 	if (niveau < 2) await db.meta.put({ cle: 'amorce', valeur: 2 });
 	await datesDuPlan(fetchFn);
-	await amorcerSources(fetchFn);
+	await amorcerSources('jour', fetchFn);
 	await reviserLivret(fetchFn);
 	await amorcerRoues(fetchFn);
 	await rouesDesLitanies();
@@ -247,67 +249,93 @@ async function retirerRoueDesChapelets(): Promise<void> {
 	await db.meta.put({ cle: 'roue-chapelets-retiree', valeur: true });
 }
 
-/** Manifeste des textes livrés (scripts/seed.mjs) : identifiant → révision (0 : jamais corrigé). */
-export type Manifeste = Record<string, number>;
+/** Manifeste des textes livrés (scripts/lots.mjs) : identifiant → révision (0 : jamais corrigé), et lot où il se lit. */
+export interface Manifeste {
+	pieces: Record<string, number>;
+	lot: Record<string, string>;
+}
+/** Lot livré avant le premier écran : ce que la journée peut montrer. */
+const JOUR = 'jour';
+/** Rangs déjà donnés aux textes qui restent à livrer (meta, le temps de la livraison) : la liste garde l'ordre du fichier. */
+const RANGS = 'sources-rangs';
 
 /**
- * Reste-t-il quelque chose à livrer ? Comparé à ce que la base dit avoir déjà reçu (meta « sources » et « revisions »),
- * et non à un numéro de version à part : une base neuve, une sauvegarde ancienne restaurée ou une base vidée redemandent
- * donc les textes d'elles-mêmes.
+ * Ce qui reste à livrer, comparé à ce que la base dit avoir déjà reçu (meta « sources » et « revisions »), et non à un numéro
+ * de version à part : une base neuve, une sauvegarde ancienne restaurée ou une base vidée redemandent donc les textes
+ * d'elles-mêmes.
  */
-export function resteALivrer(manifeste: Manifeste, livres: Iterable<string>, revisions: Record<string, number>): boolean {
+export function resteALivrer(pieces: Manifeste['pieces'], livres: Iterable<string>, revisions: Record<string, number>): string[] {
 	const deja = new Set(livres);
-	return Object.entries(manifeste).some(([id, r]) => !deja.has(id) || (revisions[id] ?? 0) < r);
+	return Object.keys(pieces).filter((id) => !deja.has(id) || (revisions[id] ?? 0) < pieces[id]);
 }
 
-/** Vrai si sources.json n'apporterait rien ; au moindre doute (manifeste absent ou illisible), faux. */
-async function sourcesDejaLivrees(fetchFn: typeof fetch): Promise<boolean> {
-	try {
-		const rep = await fetchFn('/data/prieres/sources-manifeste.json');
-		if (!rep.ok) return false;
-		const { pieces } = (await rep.json()) as { pieces?: Manifeste };
-		if (!pieces || !Object.keys(pieces).length) return false;
-		const [livres, revisions] = await db.meta.bulkGet(['sources', 'revisions']);
-		return !resteALivrer(
-			pieces,
-			(livres?.valeur as string[] | undefined) ?? [],
-			(revisions?.valeur as Record<string, number> | undefined) ?? {}
-		);
-	} catch {
-		return false;
-	}
-}
+type PieceLivree = Omit<Texte, 'origine' | 'ordre' | 'creeLe' | 'modifieLe'> & { revision?: number };
+const lireMeta = async <T>(cle: string, defaut: T): Promise<T> => ((await db.meta.get(cle))?.valeur as T | undefined) ?? defaut;
 
 /**
- * Textes recopiés d'éditions anciennes (data/prieres/sources.json), marqués « Source vérifiée ».
+ * Textes recopiés d'éditions anciennes (data/prieres/sources.json, livré en lots), marqués « Source vérifiée ».
  * Chaque texte n'est livré qu'une fois : supprimé ou modifié par l'utilisateur, il n'est jamais remis ni remplacé.
- * Le fichier (7 Mo) n'est lu que si son manifeste annonce un texte ou une révision que la base n'a pas encore reçus.
+ * Un lot n'est lu que si le manifeste y annonce un texte ou une révision que la base n'a pas encore reçus.
  */
-export async function amorcerSources(fetchFn: typeof fetch = fetch): Promise<void> {
-	if (await sourcesDejaLivrees(fetchFn)) return;
-	const rep = await fetchFn('/data/prieres/sources.json');
+async function amorcerSources(quoi: 'jour' | 'suite', fetchFn: typeof fetch): Promise<void> {
+	const rep = await fetchFn('/data/prieres/sources-manifeste.json');
 	if (!rep.ok) return;
-	const doc = (await rep.json()) as { pieces: Omit<Texte, 'origine' | 'ordre' | 'creeLe' | 'modifieLe'>[] };
-	// une seule transaction et des lectures/écritures groupées : au premier lancement, plusieurs centaines de pièces
-	await db.transaction('rw', db.textes, db.meta, async () => {
-		const livres = new Set(((await db.meta.get('sources'))?.valeur as string[] | undefined) ?? []);
-		await reviser(doc.pieces as (Texte & { revision?: number })[]);
-		const nouveaux = doc.pieces.filter((p) => !livres.has(p.id));
+	const manifeste = (await rep.json()) as Manifeste;
+	const reste = resteALivrer(manifeste.pieces, await lireMeta<string[]>('sources', []), await lireMeta('revisions', {}));
+	const noms = new Set(reste.map((id) => manifeste.lot[id]).filter((l) => (l === JOUR) === (quoi === 'jour')));
+	if (!noms.size) return;
+	const lus = await Promise.all(
+		[...noms].map(async (nom) => {
+			const r = await fetchFn(`/data/prieres/textes/${nom}.json`);
+			return r.ok ? ((await r.json()) as { pieces: PieceLivree[] }).pieces : [];
+		})
+	);
+	const pieces = lus.flat();
+	if (!pieces.length) return;
+	// une seule transaction et des lectures/écritures groupées : au premier lancement, plusieurs centaines de pièces ;
+	// l'écran, qui suit la base, ne se refait qu'une fois
+	await db.transaction('rw', db.textes, db.meta, async (trans) => {
+		sansEnvoi.add(trans);
+		await reviser(pieces as (Texte & { revision?: number })[]);
+		const livres = new Set(await lireMeta<string[]>('sources', []));
+		const nouveaux = pieces.filter((p) => !livres.has(p.id));
 		if (!nouveaux.length) return;
+		// le rang de tous les textes attendus se décide au premier lot, dans l'ordre du manifeste
+		const rangs = await lireMeta<Record<string, number>>(RANGS, {});
+		let ordre = Math.max((await db.textes.orderBy('ordre').last())?.ordre ?? 0, ...Object.values(rangs)) + 1;
+		for (const id of Object.keys(manifeste.pieces)) if (!livres.has(id) && !(id in rangs)) rangs[id] = ordre++;
 		const presents = await db.textes.bulkGet(nouveaux.map((p) => p.id));
-		const dernier = await db.textes.orderBy('ordre').last();
-		let ordre = (dernier?.ordre ?? 0) + 1;
 		const aEcrire: Texte[] = [];
 		nouveaux.forEach((brut, i) => {
 			livres.add(brut.id);
+			const rang = rangs[brut.id];
+			delete rangs[brut.id];
 			if (presents[i]) return;
-			const x = { ...brut, origine: 'officielle', ordre: ordre++, creeLe: DEPART, modifieLe: DEPART } as Texte;
+			const x = { ...brut, origine: 'officielle', ordre: rang, creeLe: DEPART, modifieLe: DEPART } as Texte;
 			x.original = contenu(x);
 			aEcrire.push(x);
 		});
 		if (aEcrire.length) await db.textes.bulkPut(aEcrire);
 		await db.meta.put({ cle: 'sources', valeur: [...livres] });
+		if (Object.keys(rangs).length) await db.meta.put({ cle: RANGS, valeur: rangs });
+		else await db.meta.delete(RANGS);
 	});
+}
+
+let suite: Promise<void> | undefined;
+/**
+ * Livre les textes sourcés que la journée ne montre pas, une fois l'app à l'écran. Un seul passage par livraison ; un échec
+ * (réseau coupé) n'est pas gardé : la prochaine demande reprend.
+ */
+export function livrerLaSuite(fetchFn: typeof fetch = fetch): Promise<void> {
+	if (!suite) {
+		const passage: Promise<void> = amorcerSources('suite', fetchFn).catch((e) => {
+			if (suite === passage) suite = undefined;
+			throw e;
+		});
+		suite = passage;
+	}
+	return suite;
 }
 
 /**

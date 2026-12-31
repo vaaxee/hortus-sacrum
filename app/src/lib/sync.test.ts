@@ -9,6 +9,7 @@ import Dexie from 'dexie';
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb';
 import { get } from 'svelte/store';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { decouper, textesCites } from '../../scripts/lots.mjs';
 import type { FetePerso, NoteJour, Pratique, Texte } from './types.ts';
 
 type Ligne = Record<string, unknown>;
@@ -121,18 +122,30 @@ interface App {
 	pieces: ReturnType<typeof piece>[];
 	roues?: Ligne[];
 	reels?: boolean;
+	/** Le réseau tombe avant la suite des textes. */
+	coupee?: () => boolean;
 }
 const APP: App = { pieces: ['a', 'b', 'c', 'd'].map((x) => piece(x, `Corps de ${x}.`)) };
 
+const nomDuLot = (u: string) => u.split('/').pop()!.replace('.json', '');
+let reelsLus: ReturnType<typeof decouper> | undefined;
+const lotsReels = () =>
+	(reelsLus ??= decouper(JSON.parse(readFileSync('../data/prieres/sources.json', 'utf-8')).pieces, textesCites('..')));
 const livrer = (app: App) => async (u: string) => {
 	const rep = (x: unknown) => ({ ok: x !== undefined, json: async () => structuredClone(x) });
 	if (app.reels) {
-		if (u.endsWith('sources-manifeste.json')) return rep(undefined);
+		const reels = u.includes('/prieres/') && lotsReels();
+		if (reels && u.endsWith('sources-manifeste.json')) return rep(reels.manifeste);
+		if (reels && u.includes('/textes/')) return rep({ pieces: reels.lots[nomDuLot(u)] });
 		const f = `../data${u.replace('/data', '')}`;
 		return rep(existsSync(f) ? JSON.parse(readFileSync(f, 'utf-8')) : undefined);
 	}
 	if (u.endsWith('jardin.json')) return rep({ pieces: [] });
-	if (u.endsWith('sources.json')) return rep({ pieces: app.pieces });
+	if (app.coupee?.() && u.includes('suite-')) throw new TypeError('Failed to fetch');
+	// « a » et « b » avant le premier écran, le reste ensuite
+	const { manifeste, lots } = decouper(app.pieces, new Set(['a', 'b']));
+	if (u.endsWith('sources-manifeste.json')) return rep(manifeste);
+	if (u.includes('/textes/')) return rep({ pieces: lots[nomDuLot(u)] });
 	if (u.endsWith('roues.json')) return rep({ roues: app.roues ?? [] });
 	return rep(undefined);
 };
@@ -165,6 +178,7 @@ class Appareil {
 	db!: typeof import('./db.ts').db;
 	base!: typeof import('./db.ts');
 	sync!: typeof import('./sync.ts');
+	suite!: () => Promise<void>;
 	session = () => (this.uid ? { user: { id: this.uid, email: `${this.uid}@exemple.invalid` } } : null);
 	client = {
 		auth: {
@@ -205,10 +219,12 @@ class Appareil {
 		Dexie.dependencies.IDBKeyRange = IDBKeyRange as never;
 		this.base = await import('./db.ts');
 		this.db = this.base.db;
-		const { amorcer } = await import('./seed.ts');
+		const { amorcer, livrerLaSuite } = await import('./seed.ts');
+		this.suite = () => livrerLaSuite();
 		this.sync = await import('./sync.ts');
 		await amorcer();
 		await this.sync.initialiserCompte();
+		await this.suite().catch(() => undefined);
 		await this.fini();
 		return this;
 	}
@@ -846,6 +862,48 @@ describe('déconnexion et autre compte', () => {
 		expect(await a.db.fetes.count()).toBe(1);
 		await a.connecter(U);
 		expect(serveur.doc(U, 'fetes:f')).toBeTruthy();
+	});
+});
+
+describe('livraison en deux temps (seed.ts)', () => {
+	it('les textes gardent l’ordre du fichier, et rien de livré ne part au compte', async () => {
+		const app: App = { pieces: ['c', 'a', 'd', 'b'].map((x) => piece(x, `Corps de ${x}.`)) };
+		const a = await neuf(app);
+		const lus = (await a.db.textes.orderBy('ordre').toArray()) as Texte[];
+		expect(lus.map((t) => t.id)).toEqual(['c', 'a', 'd', 'b']);
+		expect(await a.db.meta.get('sources-rangs')).toBeUndefined();
+		expect((await a.attente()).filter((k) => !k.startsWith('reglages:'))).toEqual([]);
+		await a.connecter(U);
+		expect(serveur.de(U).filter((d) => d.collection === 'textes')).toEqual([]);
+	});
+	it('réseau coupé avant la suite : le compte attend, ce qui est noté reste, et tout reprend au retour', async () => {
+		const b = await (await neuf()).connecter(U);
+		await b.base.enregistrer('textes', { ...(await b.texte('c')), corps: 'Ma version de c.' });
+		await b.fini();
+		let coupe = true;
+		const a = new Appareil();
+		a.uid = U;
+		await a.ouvrir({ ...APP, coupee: () => coupe });
+		expect((await a.db.textes.toArray()).map((t) => t.id).sort()).toEqual(['a', 'b']);
+		expect(a.etat().genre).toBe('erreur');
+		await a.fete('f');
+		await a.fini();
+		expect(await a.attente()).toContain('fetes:f');
+		coupe = false;
+		await a.fini();
+		expect(a.etat().genre).toBe('a_jour');
+		expect((await a.db.textes.orderBy('ordre').toArray()).map((t) => t.id)).toEqual(['a', 'b', 'c', 'd']);
+		expect((await a.texte('c')).corps).toBe('Ma version de c.');
+		expect(serveur.doc(U, 'fetes:f')).toBeTruthy();
+	});
+	it('un texte supprimé n’est pas remis, un texte modifié n’est pas corrigé', async () => {
+		const a = await neuf();
+		await a.base.supprimerDefinitivement('textes', 'c');
+		await a.base.enregistrer('textes', { ...(await a.texte('d')), corps: 'À moi.' });
+		await a.ouvrir({ pieces: ['a', 'b', 'c', 'd'].map((x) => piece(x, `Corrigé ${x}.`, 1)) });
+		expect(await a.texte('c')).toBeUndefined();
+		expect((await a.texte('d')).corps).toBe('À moi.');
+		expect((await a.texte('a')).corps).toBe('Corrigé a.');
 	});
 });
 

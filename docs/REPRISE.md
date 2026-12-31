@@ -110,10 +110,14 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   `claude/saint-samedi-neuvaine`) : le saint du samedi est commémoré sous un dimanche anticipé (4 jours) ; la neuvaine de
   l'Annonciation suit la fête transférée (ancre `{ fete }` de `Quand.autour`). Test : `cd engine && python3 tests/test_occurrences_1954.py`.
 - **Fluidité** (24 déc., branche `claude/fluidite`) : ce qui coûte ne se fait que si l'on en a besoin. Détail et mesures :
-  `docs/audits/FLUIDITE_2026-12-24.md`. À savoir avant de toucher à la livraison : `scripts/seed.mjs` écrit
-  `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
-  annonce un texte ou une révision que la base n'a pas reçus. Corriger un texte **sans monter sa `revision`** ne le livre
-  donc pas aux appareils déjà amorcés (c'était déjà la règle).
+  `docs/audits/FLUIDITE_2026-12-24.md`. Un texte corrigé **sans monter sa `revision`** n'est pas livré aux appareils déjà amorcés.
+- **Textes livrés en deux temps** (31 déc., branche `claude/optimisation` ; mesures : `docs/audits/OPTIMISATION_2026-12-31.md`).
+  `scripts/lots.mjs` range `sources.json` en lots : « jour » (tout texte que nomme le programme, ses données ou le code : ce que la
+  journée peut montrer), livré avant le premier écran par `amorcer`, et huit « suite » par ouvrage, livrés juste après par
+  `livrerLaSuite`. `sources-manifeste.json` (identifiant → `revision` et lot) dit quels lots relire ; `sources.json` n'est plus dans
+  le site. Rien à déclarer : `programme/lots.test.ts` refuse qu'une journée demande un texte de la suite. Seuls Aujourd'hui et
+  `/pratique/` s'ouvrent sans la suite, les autres pages l'attendent (`sansLaSuite`, `+layout.svelte`) ; la synchronisation aussi,
+  mais ce que l'utilisateur note entre-temps entre déjà dans la file d'envoi.
 - **Notes de travail** (29 déc., branche `claude/petits-defauts-affichage`) : `titre`, `usage`, `indulgence` d'une prière, `note`,
   `ref`, `sans_compte` d'une indulgence et `provenance` d'un recueil **se lisent dans l'app** : n'y écrire que ce qui sert à celui
   qui prie. Fautes gardées, lots, scan, fichiers, renvois par identifiant vont dans `note_interne` (ou `notes_internes`,

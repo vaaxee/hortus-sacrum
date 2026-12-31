@@ -18,7 +18,8 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { changerDePage, pageSure, suivreLesMisesAJour } from '#lib/mise-a-jour.ts';
 	import { aNavigue, rechargee } from '#lib/reprise.ts';
-	import { amorcer } from '#lib/seed.ts';
+	import { amorcer, livrerLaSuite } from '#lib/seed.ts';
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { initialiserCompte } from '#lib/sync.ts';
 	import AvisRappels from '#lib/AvisRappels.svelte';
 	import { suivreRappels } from '#lib/rappels.ts';
@@ -28,6 +29,18 @@
 	let { children } = $props();
 	let pret = $state(false);
 	let erreur = $state('');
+	// textes sourcés que la journée ne montre pas : livrés juste après le premier écran (seed.ts). La liste du jour et ses
+	// prières s'ouvrent sans eux ; toute autre page les attend, pour ne jamais montrer une liste incomplète comme entière.
+	let suite = $state<'attente' | 'la' | 'manque'>('attente');
+	const sansLaSuite = (chemin: string) => chemin === '/' || chemin.startsWith('/pratique/');
+	const demanderLaSuite = () =>
+		livrerLaSuite().then(
+			() => void (suite = 'la'),
+			(e) => {
+				suite = 'manque';
+				console.error('textes', e);
+			}
+		);
 	let nouvelleVersion = $state(false);
 
 	const PLACE = 'place-page';
@@ -118,6 +131,8 @@
 		// « / » lève l'attente elle-même, son premier écran prêt ; ici, au plus tard cinq secondes après
 		if (page.url.pathname !== '/' || erreur) leverLAttente();
 		else setTimeout(leverLAttente, 5000);
+		// les prières avant l'app hors ligne : elles se partageraient la ligne
+		await demanderLaSuite();
 		ouvrir();
 	});
 
@@ -133,7 +148,7 @@
 	const actif = (href: string) => (href === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(href));
 </script>
 
-<svelte:window onpagehide={garderLaPlace} />
+<svelte:window onpagehide={garderLaPlace} ononline={() => suite === 'manque' && demanderLaSuite()} />
 
 <div class="hs">
 	<!-- bandeau du haut, sous la zone de l'encoche ; propre à chaque direction artistique -->
@@ -165,7 +180,10 @@
 				</p>
 			{/if}
 			{#if pret && page.url.pathname === '/'}<AvisRappels />{/if}
-			{#if pret}{@render children()}{/if}
+			{#if pret && (suite === 'la' || sansLaSuite(page.url.pathname))}{@render children()}
+			{:else if pret && suite === 'manque'}
+				<PasEncoreLa quoi="Une partie des prières" reessayer={demanderLaSuite} />
+			{:else if pret}<p class="page suite" role="status">Les prières arrivent…</p>{/if}
 		</div>
 	</div>
 
@@ -195,6 +213,10 @@
 	.nouvelle-version {
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
+	}
+	.suite {
+		text-align: center;
+		color: var(--hs-encre-douce);
 	}
 	.nouvelle-version button {
 		text-decoration: underline;

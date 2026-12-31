@@ -67,7 +67,8 @@
 	$effect(() => {
 		if (livresDemandes || !methode.v.length || methode.v.every(Boolean)) return;
 		livresDemandes = true;
-		fetch('/data/prieres/sources.json')
+		// nommés ici, ils sont du lot du jour (scripts/lots.mjs)
+		fetch('/data/prieres/textes/jour.json')
 			.then((r) => (r.ok ? (r.json() as Promise<{ pieces: Texte[] }>) : { pieces: [] }))
 			.then((d) => (livresMethode = d.pieces.filter((t) => METHODE.includes(t.id))))
 			.catch(() => {});

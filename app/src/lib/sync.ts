@@ -21,11 +21,11 @@ import { get, writable } from 'svelte/store';
 import { direction, eglise, lireDirection, reglerBascule, revoirTheme, theme, type Theme } from './apparence.ts';
 import { iso } from './calendrier.ts';
 import { SUPABASE_CLE, SUPABASE_URL } from './config.ts';
-import { db, mettreALaCorbeille, pareil } from './db.ts';
+import { db, mettreALaCorbeille, pareil, sansEnvoi } from './db.ts';
 import { habitsActifs } from './habits.ts';
 import { META_ARCHIVE, META_BASCULE } from './programme/bascule.ts';
 import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
-import { amorcer, DEPART } from './seed.ts';
+import { amorcer, DEPART, livrerLaSuite } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
 import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
@@ -99,8 +99,6 @@ const vide = (k: string, v: unknown) =>
 	(k === 'rappels' && !Object.keys(v as object).length);
 
 // ------------------------------------------------------------------ file d'envoi (hooks Dexie)
-/** Transactions de la synchronisation : ce qu'elles écrivent vient du compte, ou est mis en file par elles-mêmes. */
-const siennes = new WeakSet<Transaction>();
 /** Une livraison est en cours (changement de compte) : les objets livrés ne sont pas des écritures de l'utilisateur. */
 let livraison = false;
 
@@ -108,7 +106,7 @@ let livraison = false;
 const changements = new WeakMap<Transaction, Map<string, { collection: string; id: string; avant?: Ligne; apres?: Ligne }>>();
 
 function noter(collection: string, id: string, trans: Transaction, avant: Ligne | undefined, apres?: Ligne) {
-	if (siennes.has(trans)) return;
+	if (sansEnvoi.has(trans)) return;
 	let suivis = changements.get(trans);
 	if (!suivis) {
 		changements.set(trans, (suivis = new Map()));
@@ -190,7 +188,7 @@ export function installerSuivi() {
 function enSilence<T>(f: () => Promise<T>): Promise<T> {
 	// « async » compte : Dexie ne suit les attentes natives, et ne garde la transaction ouverte, que d'une fonction async
 	return db.transaction('rw', db.tables, async (trans) => {
-		siennes.add(trans);
+		sansEnvoi.add(trans);
 		return await f();
 	}) as Promise<T>;
 }
@@ -432,6 +430,8 @@ async function executer(s: Session) {
 		if (p && p !== uid) return etatSync.set({ genre: 'choix', courriel });
 		quand = await lireMeta<string>(QUAND);
 		etatSync.set({ genre: 'en_cours', courriel, quand });
+		// le compte ne rencontre que des textes tous livrés : une vieille copie n'y prend pas la place d'un texte en route
+		await livrerLaSuite();
 		await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
 		await reprendreDeCote(uid);
 		await ecarterLivraisons();

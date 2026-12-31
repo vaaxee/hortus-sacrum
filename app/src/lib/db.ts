@@ -1,4 +1,4 @@
-import Dexie, { type Table } from 'dexie';
+import Dexie, { type Table, type Transaction } from 'dexie';
 import type {
 	Base,
 	Coche,
@@ -62,6 +62,12 @@ export class HebdoDB extends Dexie {
 }
 
 export const db = new HebdoDB();
+
+/**
+ * Transactions qui n'écrivent rien de l'utilisateur : ce que l'app livre après l'ouverture (seed.ts), ce qui vient du compte
+ * (sync.ts). La file d'envoi ne les suit pas.
+ */
+export const sansEnvoi = new WeakSet<Transaction>();
 
 const maintenant = () => new Date().toISOString();
 
