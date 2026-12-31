@@ -1,10 +1,10 @@
 # Français du Bréviaire (Hugueny) : plan court, avant toute transcription
 
 29 décembre 2026. Suite de `docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md` : Fillion pour les psaumes (fait), Hugueny pour tout
-le reste. Rien n'est transcrit ; ce plan attend une relecture. Le français ne remplace jamais le latin, et les données restent
+le reste. Le lot 0 est transcrit (31 décembre 2026, § 8). Le français ne remplace jamais le latin, et les données restent
 non branchées.
 
-## 1. Droits de la traduction (à trancher par l'utilisateur)
+## 1. Droits de la traduction (tranché le 31 décembre 2026 : § 7)
 
 - **Étienne Hugueny, O. P.** : né le 4 novembre 1868, mort le 2 janvier 1942 (data.bnf.fr, `cb119079826`). Soixante-dix ans après la
   mort, ses droits sont éteints en France depuis le 1er janvier 2013.
@@ -75,8 +75,22 @@ Une PR par fascicule, ou par demi-fascicule s'il est trop long à relire.
 Second regard sur 10 % des pages au moins, taux de fautes noté ; mot effacé relu à l'aveugle, sinon « […] » ; test : chaque empreinte
 existe dans le latin livré, aucune pièce sans page.
 
-## 7. À décider
+## 7. Décisions de l'utilisateur (31 décembre 2026)
 
-1. Droits : continue-t-on sans la date de mort de l'abbé Obert ?
-2. Étendue : tout le Bréviaire, ou d'abord les seuls lots 0 à 2, puis un nouveau point ?
-3. Leçons de Matines : les prendre avec le reste, ou après toutes les heures du jour ? Elles font la plus grande part du travail.
+1. Droits : « Transcrire quand même », sans la date de mort de l'abbé Obert.
+2. Étendue : « Le commun d'abord » (Ordinaire, Psautier, Commun des saints), puis un nouveau point avant les propres.
+3. Leçons de Matines : « Après les autres heures ».
+
+## 8. Lot 0 : ce que l'essai apprend
+
+`data/office/breviaire-fr/hugueny/ordinaire.json`, contrôlé par `engine/office/test_hugueny.py`.
+
+- **La clé est la ligne latine, non le paragraphe** (le § 4 prévoyait le paragraphe). Divinum Officium groupe une heure en grands
+  paragraphes et répète les mêmes formules : une pièce porte une ligne, ou une suite de lignes (strophe, antienne finale), avec
+  l'empreinte de ce latin-là.
+- `heure` distingue les deux traductions d'un même latin (« Et que mon cri arrive », Prime ; « parvienne », Complies) ; `apres`, la
+  ligne qui précède, quand la même heure en a deux.
+- Contrôle : 254 pièces lues sur l'image, puis comparées mot à mot à deux lectures de machine (ABBYY et Tesseract), sans faute de texte trouvée ; seconde lecture indépendante à l'œil sur 6 pages, 0 faute. Chaque désaccord a été vu sur l'image.
+- Couverture de l'année 2026-2027, psaumes, Martyrologe et rubriques mis à part : Prime 96.7 %, Complies 96.8 % des lignes.
+- Ne vient pas de l'Ordinaire, donc attend le Commun ou les propres : doxologies propres (*Jesu, tibi sit glória*), versets propres du
+  répons bref (*Qui natus es*), leçons brèves et antiennes des fêtes, Complies du Triduum et des morts, Martyrologe.
