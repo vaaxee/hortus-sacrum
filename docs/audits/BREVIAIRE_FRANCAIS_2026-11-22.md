@@ -270,3 +270,10 @@ entremêlées : la transcription demandera le même travail que pour Fillion (d�
 (`python3 engine/office/test_hugueny.py --manques` liste le reste). Points douteux, gardés dans la donnée (`lecture`, `note`) : trace de
 virgule après « m'insultent » (p. LX) ; « Sauve-moi » p. 95 mais « Sauvez-moi » p. 97 ; « péchés.. » (p. LII). Le plan
 `docs/conception/plans/BREVIAIRE_HUGUENY_2026-12-29.md` porte les décisions et la suite.
+
+## Hugueny, lot 1 : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres (31 décembre 2026)
+
+`data/office/breviaire-fr/hugueny/ordinaire-jour.json`, même méthode et même essai que le lot 0. Points douteux, gardés dans la donnée
+(`lecture`) : « Seigneur.. à quand donc » (p. XL), « qui régles » (p. LXIX), « prémisse de ceux qui dorment » pour « prémices »
+(p. LXXIV), « Puissance. honneur » (p. LXXXV), « o très simple Unité » (p. LXXXVI), « gardez sauf, le roi » (p. XCIV). Manquent, faute
+d'être imprimées en entier : les conclusions « Per eúmdem », « Qui vivis » et « Qui tecum vivit ».

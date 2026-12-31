@@ -444,11 +444,13 @@ Audits : `docs/audits/AUDIT_DEVOTIONS_2026-11-18.md` et `docs/audits/AUDIT_CORPU
 - **Don du Saint-Esprit et douleur de Marie du jour** : une même rotation, puisqu'ils sont tirés de la même prière de
   Pie VII ; ils vont dans la prière du soir. La prière entière est indulgenciée (Ench. 1952, n° 383, « Vi compatisco ») ;
   une seule douleur dite à part ne l'est pas.
-- **Triple Couronne d'or** : quotidienne, comme dans la liste de l'utilisateur.
+- **Triple Couronne d'or** : quotidienne, comme dans la liste de l'utilisateur. **Remplacé par la décision
+  du 31 déc. 2026** : elle se dit dans l'heure sainte du jeudi, facultative (`docs/REPRISE.md`).
 - **Chapelet des Morts** : gardé le lundi. Ses indulgences sont réservées aux associés de l'archiconfrérie et ne sont pas
   comptées. **Remplacé par la décision du 28 déc. 2026** : retiré du programme (le texte reste dans Prières) ; le *De
   profundis* et la prière de sainte Gertrude restent le lundi (`docs/REPRISE.md`).
 - **Heure sainte** : page explicative, proposée le jeudi dans la page de dévotion du jour, et non une tâche.
+  **Précisé le 31 déc. 2026** : une vraie page de prière du jeudi soir, toujours proposée et jamais une tâche (`docs/REPRISE.md`).
 - **Actes du livret sans source ancienne** (offrande, devoirs de charité, Triple Couronne) : gardés, puisque le livret est
   celui de l'utilisateur, et marqués « composé pour le livret ». Les intentions sont gardées.
 - **Promesses sans source** (saint Michel, sept grâces des Douleurs, promesses du Rosaire, offrande « Marie
