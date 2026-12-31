@@ -549,8 +549,8 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
 - **Avant ou après ?** Beringer et le livre de 1893 impriment « Un *Pater* et trois *Ave* », puis la salutation, sans dire
   laquelle se récite d'abord. La page et le grain à grain montrent les deux ensemble, dans l'ordre imprimé.
 - **Vie d'Antonia d'Astonac** (« livre IIe, chapitre 14e ») : l'ouvrage que cite le livre de 1893 n'a pas été retrouvé.
-- **Les autres couronnes** (petite couronne, Triple Couronne, chapelet) : leur répartition dans la journée n'est pas décidée ;
-  rien n'y est changé. Étude et questions : `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md` (suite du 28 déc.).
+- **Les autres couronnes** : décidé le 31 déc. (petite couronne et chapelet chaque jour, Triple Couronne dans l'heure sainte du
+  jeudi, facultative ; `docs/REPRISE.md`). Étude et questions : `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md` (suite du 28 déc.).
 
 ## Petit bréviaire du Sacré-Cœur : une ligne à voir sur l'image (29 déc. 2026)
 
