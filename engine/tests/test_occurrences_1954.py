@@ -159,13 +159,42 @@ class Occurrences(unittest.TestCase):
         vus = {}
         for d, j in self.jours.items():
             if j["office"] == liturgy.SATBVM:
-                self.assertEqual((j["jour"], j["rang"], j["couleur"], j["est_fete_sanctorale"], j["introit_incipit"]),
-                                 ("samedi", "simple", "blanc", False, "Salve, sancta Parens"), d)
+                self.assertEqual((j["jour"], j["rang"], j["couleur"], j["est_fete_sanctorale"]),
+                                 ("samedi", "simple", "blanc", False), d)
                 if j["commemoraisons"]:
                     vus[d] = j["commemoraisons"]
         self.assertEqual(set(vus), set(attendus))
         for d, saint in attendus.items():
             self.assertTrue(vus[d][0].startswith(saint), (d, vus[d]))
+
+    def test_introit_du_samedi_selon_le_temps(self):
+        """Missale Romanum, Ratisbonne, Pustet, 1939, p. [49]-[54] : « Vultum tuum » de Noël à la Purification,
+        « Salve, sancta Parens » ensuite, avec deux alléluias au temps pascal."""
+        vus = {"noel": 0, "pascal": 0, "autre": 0}
+        for d, j in self.jours.items():
+            if j["office"] != liturgy.SATBVM:
+                continue
+            self.assertFalse((j["tempora"] or "").startswith("Adv"), d)      # la messe « Rorate » n'est pas prévue
+            la, fr = j["introit"]["la"], j["introit"]["fr"]
+            self.assertEqual((len(la), la[1], fr[1]), (6, la[5], fr[5]), d)
+            temps = "noel" if d[5:] < "02-02" else "pascal" if (j["tempora"] or "").startswith("Pasc") else "autre"
+            vus[temps] += 1
+            self.assertTrue(la[1].startswith("v. Vultum tuum" if temps == "noel" else "v. Salve, sancta parens"), d)
+            self.assertTrue(j["introit_incipit"].startswith("Vultum tuum" if temps == "noel" else "Salve, sancta Parens"), d)
+            self.assertEqual(la[1].endswith("sæculórum, allelúja, allelúja."), temps == "pascal", d)
+            self.assertEqual("allel" in la[1].lower(), temps == "pascal", d)
+            self.assertEqual("allél" in fr[1].lower(), temps == "pascal", d)
+        self.assertEqual(vus, {"noel": 1, "pascal": 2, "autre": 26})
+
+    def test_introit_du_8_mai(self):
+        """« qui fácitis verbum ejus » (même Missel, p. 584) ; DO écrit « tácitis »."""
+        n = 0
+        for d, j in self.jours.items():
+            if j["office"].startswith("L’Apparition de S. Michel"):
+                n += 1
+                self.assertIn("poténtes virtúte, qui fácitis verbum ejus", j["introit"]["la"][1], d)
+            self.assertNotIn("tácitis", " ".join((j["introit"] or {"la": []})["la"]), d)
+        self.assertEqual(n, 5)
 
     def test_samedi_d_octave_simple(self):
         """L'octave simple l'emporte sur l'office du samedi (Tabellæ)."""
