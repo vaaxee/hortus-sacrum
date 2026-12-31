@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
+import { separer } from '../../scripts/martyrologe.mjs';
 import {
 	anneesPossibles,
 	avecReports,
@@ -20,6 +21,7 @@ import {
 function serveur(annees: Record<string, string[]>) {
 	const lus: string[] = [];
 	const f = (async (u: string) => {
+		if (u.includes('/martyrologe/')) return { ok: true, json: async () => ({ eloges: [], jours: {} }) };
 		const a = u.match(/(\d{4}-\d{4})\.json$/)![1];
 		lus.push(a);
 		return annees[a] ? { ok: true, json: async () => annees[a].map((date) => ({ date })) } : { ok: false };
@@ -72,6 +74,42 @@ describe('jourDu : une seule année lue quand une suffit', () => {
 		expect(await moisDu(2131, 10, f)).toHaveLength(1);
 		expect(lus).toEqual(['2130-2131']);
 		expect(await moisDu(2131, 11, f)).toHaveLength(2);
+	});
+});
+
+describe('martyrologe à part (scripts/martyrologe.mjs)', () => {
+	const dossier = new URL('../../../data/calendar/', import.meta.url);
+	const livrees = Object.fromEntries(
+		readdirSync(dossier).map((f) => [f, JSON.parse(readFileSync(new URL(f, dossier), 'utf-8')) as Jour[]])
+	);
+	const { annees, mois } = separer(livrees);
+	const site = (async (u: string) => {
+		const nom = u.split('/').pop()!;
+		const x = u.includes('/martyrologe/') ? mois[nom.slice(0, 2)] : annees[nom];
+		return x ? { ok: true, json: async () => structuredClone(x) } : { ok: false };
+	}) as unknown as typeof fetch;
+
+	it('chaque jour des années livrées se relit tel que le moteur l’a écrit, mot pour mot', async () => {
+		vi.resetModules();
+		const neuf = await import('./calendrier.ts');
+		let n = 0;
+		for (const j of Object.values(livrees).flat()) {
+			const { fetes: _f, report: _r, ...lu } = (await neuf.jourDu(j.date, site))!;
+			if (JSON.stringify(lu.martyrologe) !== JSON.stringify(j.martyrologe)) expect(lu.martyrologe, j.date).toEqual(j.martyrologe);
+			expect({ ...lu, martyrologe: 0 }, j.date).toEqual({ ...j, martyrologe: 0 });
+			n++;
+		}
+		expect(n).toBeGreaterThan(2180);
+	});
+	it('éloges illisibles faute de réseau : le jour manque, et la demande suivante réessaie', async () => {
+		vi.resetModules();
+		const neuf = await import('./calendrier.ts');
+		const coupe = (async (u: string) => {
+			if (u.includes('/martyrologe/')) throw new TypeError('Failed to fetch');
+			return site(u);
+		}) as unknown as typeof fetch;
+		expect(await neuf.jourDu('2027-01-20', coupe)).toBeUndefined();
+		expect((await neuf.jourDu('2027-01-20', site))?.martyrologe.length).toBeGreaterThan(0);
 	});
 });
 

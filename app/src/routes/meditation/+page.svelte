@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
-	import { anneeLiturgique, iso, jourDu, type Jour } from '#lib/calendrier.ts';
+	import { anneeLiturgique, iso, jourDu, type Jour, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import {
@@ -49,7 +49,7 @@
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	let hamon: Recueil | null = $state(null);
 	let chaignon: Recueil | null = $state(null);
-	let annee: Jour[] = $state([]);
+	let annee: JourDeLAnnee[] = $state([]);
 	let mois = $state<Recueil | null>(null);
 	let moisDemain = $state<Recueil | null>(null);
 	let charge = $state(false);

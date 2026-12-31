@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
+	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, teinte, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { occurrences } from '#lib/pratiques.ts';
@@ -11,7 +11,7 @@
 	const m = $derived(page.url.searchParams.get('m') ?? jourCourant.date.slice(0, 7));
 	const an = $derived(Number(m.slice(0, 4)));
 	const mois = $derived(Number(m.slice(5, 7)));
-	let jours = $state<Jour[]>([]);
+	let jours = $state<JourDeLAnnee[]>([]);
 	let fetes = $state<FetePerso[]>([]);
 	let pratiques = $state<Pratique[]>([]);
 	$effect(() => {
