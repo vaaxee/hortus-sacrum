@@ -119,5 +119,42 @@
    "3": "Utrum Deus sit unus",
    "4": "Utrum Deus sit maxime unus"
   }
+ },
+ "12": {
+  "titre": "Quomodo Deus a nobis cognoscatur",
+  "page_scan": 131,
+  "articles": {
+   "1": "Utrum aliquis intellectus creatus possit Deum videre per essentiam",
+   "2": "Utrum essentia Dei ab intellectu creato per aliquam similitudinem videatur",
+   "3": "Utrum essentia Dei videri possit oculis corporalibus",
+   "4": "Utrum aliquis intellectus creatus per sua naturalia divinam essentiam videre possit",
+   "5": "Utrum intellectus creatus ad videndum Dei essentiam aliquo creato lumine indigeat",
+   "6": "Utrum videntium essentiam Dei unus alio perfectius videat",
+   "7": "Utrum videntes Deum per essentiam ipsum comprehendant",
+   "8": "Utrum videntes Deum per essentiam omnia in Deo videant",
+   "9": "Utrum ea quae videntur in Deo a videntibus divinam essentiam per aliquas similitudines videantur",
+   "10": "Utrum videntes Deum per essentiam simul videant omnia quae in ipso vident",
+   "11": "Utrum aliquis in hac vita possit videre Deum per essentiam",
+   "12": "Utrum per rationem naturalem Deum in hac vita cognoscere possimus",
+   "13": "Utrum per gratiam habeatur altior cognitio Dei quam ea quae habetur per rationem naturalem"
+  }
+ },
+ "13": {
+  "titre": "De nominibus Dei",
+  "page_scan": 156,
+  "articles": {
+   "1": "Utrum aliquod nomen Deo conveniat",
+   "2": "Utrum aliquod nomen dicatur de Deo substantialiter",
+   "3": "Utrum aliquod nomen dicatur de Deo proprie",
+   "4": "Utrum nomina dicta de Deo sint nomina synonyma",
+   "5": "Utrum ea quae de Deo dicuntur et creaturis, univoce dicantur de ipsis",
+   "6": "Utrum nomina per prius dicantur de creaturis quam de Deo",
+   "7": "Utrum nomina quae important relationem ad creaturas, dicantur de Deo ex tempore",
+   "8": "Utrum hoc nomen Deus sit nomen naturae",
+   "9": "Utrum hoc nomen Deus sit communicabile",
+   "10": "Utrum hoc nomen Deus univoce dicatur de Deo per participationem, secundum naturam, et secundum opinionem",
+   "11": "Utrum hoc nomen Qui est sit maxime nomen Dei proprium",
+   "12": "Utrum propositiones affirmativae possint formari de Deo"
+  }
  }
 }

@@ -58,6 +58,9 @@ async function rouvrir(page: Page) {
 	await page.evaluate(() => sessionStorage.clear());
 	await page.goto('/');
 }
+const CHAPELET = 'prog:chapelet';
+const BRIGITTE = 'prog:brigitte';
+const ligne = (page: Page, id: string) => page.locator(`[id="ligne-${id}"]`);
 const QUESTIONS = [
 	'Portez-vous le scapulaire brun du Mont-Carmel ?',
 	'Portez-vous la médaille miraculeuse ?',
@@ -104,7 +107,9 @@ test('app neuve : la bienvenue ; « Plus tard » ouvre l’app comme chaque jour
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
-test('tout passer : sept questions, une par écran ; rien n’est écrit, la journée reste celle de tous', async ({ page }) => {
+test('tout passer : sept questions, une par écran ; aucune réponse n’est écrite, l’essentiel d’abord et le reste à un geste', async ({
+	page
+}) => {
 	const erreurs = surveiller(page);
 	await ouvrir(page);
 	await bouton(page, 'Commencer').click();
@@ -121,7 +126,7 @@ test('tout passer : sept questions, une par écran ; rien n’est écrit, la jou
 	await expect(titre(page, 'Votre journée')).toBeVisible();
 	await expect(segments(page)).toHaveCount(7);
 	await expect(parcours(page).locator('.cle')).toBeVisible();
-	await expect(ecran(page).getByText('Vous n’avez rien renseigné : votre journée est celle de tous.')).toBeVisible();
+	await expect(ecran(page).getByText('Vous n’avez rien renseigné : Aujourd’hui montre d’abord l’essentiel.')).toBeVisible();
 	await bouton(page, 'Continuer').click();
 	await expect(titre(page, 'Garder vos réponses')).toBeVisible();
 	await expect(ecran(page).getByText('C’est facultatif.')).toBeVisible();
@@ -132,6 +137,13 @@ test('tout passer : sept questions, une par écran ; rien n’est écrit, la jou
 	await expect(accueil(page)).toHaveCount(0);
 	await expect(page.locator('.liste a.titre').first()).toBeVisible();
 	await expect(page.locator('html')).not.toHaveClass(/accueil-ouvert/);
+	// l'essentiel d'abord ; le reste se dit sous la liste, et s'ouvre d'un geste, pour ce jour
+	await expect(ligne(page, CHAPELET)).toBeVisible();
+	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
+	await expect(page.locator('.laissees')).toContainText('dévotions laissées de côté aujourd’hui');
+	await page.locator('.laissees').getByRole('button', { name: 'Tout afficher' }).click();
+	await expect(ligne(page, BRIGITTE)).toBeVisible();
+	await expect(page.locator('.laissees')).toHaveCount(0);
 
 	const g = await garde(page);
 	expect(g.profil).toMatchObject({ vu: true, etape: 7, reponses: {} });
@@ -314,6 +326,25 @@ test('reprise : l’app fermée à la troisième question se rouvre comme chaque
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
+test('« Plus tard » : l’essentiel, puis « Tout » dans « Vos réponses » tient', async ({ page }) => {
+	await ouvrir(page);
+	await bouton(page, 'Plus tard').click();
+	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click();
+	await expect(ligne(page, CHAPELET)).toBeVisible();
+	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	await page.locator('.laissees').getByRole('link', { name: 'Mon temps de chaque jour' }).click();
+	const section = page.locator('#reponses');
+	const temps = section.getByLabel('Combien de temps voulez-vous prier chaque jour');
+	await expect(temps).toHaveValue('');
+	await expect(section.getByText('Sans réponse, Aujourd’hui ne montre d’abord que l’essentiel.')).toBeVisible();
+	await temps.selectOption('tout');
+	await rouvrir(page);
+	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click({ timeout: 60_000 });
+	await expect(ligne(page, BRIGITTE)).toBeVisible();
+	await expect(page.locator('.laissees')).toHaveCount(0);
+});
+
 test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos réponses », qui se referme', async ({ page }) => {
 	const erreurs = surveiller(page);
 	await page.clock.setFixedTime(new Date(JOUR));
@@ -345,6 +376,9 @@ test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos répo
 	await expect(accueil(autre).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
 	await expect(parcours(autre)).toHaveCount(0);
 	await expect(accueil(autre).getByRole('button', { name: 'Retrouver mes données' })).toHaveCount(0);
+	// sans avoir jamais répondu, sa liste reste entière
+	await expect(ligne(page, BRIGITTE)).toBeVisible();
+	expect(await autre.evaluate(() => localStorage.getItem('seuil-depart'))).toBeNull();
 	const lien = accueil(autre).getByRole('button', { name: 'Dites-nous ce que vous portez' });
 	await expect(lien).toBeVisible();
 	expect(await deborde(autre)).toBeLessThanOrEqual(0);

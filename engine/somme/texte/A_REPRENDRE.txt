@@ -1,0 +1,6 @@
+Iª q. 12-13, pages 184 à 271 du scan de 1880 : relues sur l'image, une ligne par ligne imprimée. Reste : porter dans corrections_fr.txt, construire, second regard, tests, PR.
+Marquées ⟦?⟧ (absentes des deux exemplaires) : p. 244 dernière ligne ; p. 247 l. 1 « dépendanc⟦?⟧ ».
+Fautes d'impression gardées : 191 connoisance, veront ; 184 esence ; 192 dependant ; 203 « qui'l dit », « de même afin, que vous » ; 205 « cette lumière. » ;
+206 « a même manière » ; 209 parenthèse non ouverte ; 211 parenthèse non fermée ; 214 « XXV, 16 » ; 219 « parce nous recevons » ; 220 manisfesté ;
+221 « Je réponds arguments » ; 222, 229, 248, 262, 263 guillemets non fermés ; 227 abs-raits ; 232 « ;) » ; 241 « le point vue » ; 244 et 271 « pour » ;
+245 réçoivent ; 249 « choses Ainsi » ; 253 « de la Foi, orth. », grec effacé ; 258 « l'emploi », « le nom cité » (1874 : l'emploie, le mot cité) ; 270 phrase sans verbe.

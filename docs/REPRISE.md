@@ -33,6 +33,9 @@ rechargée (la nouvelle version s'installait derrière, seul un bandeau en haut 
   Calendrier ; jamais d'elle-même sur une prière, une lecture ou une saisie, et une seule tentative par version (pas de boucle) ;
 - l'installation reprend ce qui n'a pas changé (nom à empreinte, ETag) et continue où elle a été coupée ;
 - `vercel.json` (deux copies, `app/` et `app/static/`) : un fichier de l'app disparu donne 404, non plus la page d'accueil.
+- Dans les deux : `git.deploymentEnabled` : les branches `claude/…` n'ont plus d'aperçu Vercel (30 déc. 2026). Ils usaient le quota
+  quotidien de mises en ligne (124 aperçus sur 155 en 24 h). Avant de fusionner : la chaîne du skill `hortus-qa` en local ; après : l'état
+  Vercel de `main`.
 Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée, prière en cours, note en cours de saisie).
 
 ## Architecture en bref
@@ -61,7 +64,7 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - Finitions de l'audit du 24 décembre : la carte de communion est une étape de l'historique (`page.state.carte`), donc le bouton
   retour du téléphone la ferme ; le médaillon des récitations n'ajoute que, seule la case décoche ; décocher ne ramène pas à la
   liste ; les paragraphes latins sont annoncés `lang="la"` au rendu (`langueDuLatin`), sans toucher aux textes.
-- Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire ; Guéranger = lecture).
+- Méditation du jour : `app/src/lib/meditations.ts` (livre du mois d'abord — en novembre Berlioux les années paires, Palatin 1877 les impaires, `recueilDuMois` ; le 30 avril, l'ouverture du mois de Marie —, sinon Hamon dimanches et temps forts, Chaignon en semaine ordinaire, celle de l'office du jour passant toujours devant : la Fête-Dieu et son octave avant le parcours, le dimanche avant une date fixe non célébrée ; les autres restent au choix, 29 déc. ; Guéranger = lecture, même règle : celle de l'office d'abord, aucune cachée).
 - **L'année au téléphone** (25 déc., branche `claude/annee-telephone`) : sous 700 px, la frise de `calendrier/annee` se range en
   semaines (dimanche en tête, comme la vue de la semaine) : même page, même balisage, disposition en CSS. La case porte la couleur
   **du jour** et son nom (la frise, en page large, garde celle du temps) ; débuts des temps et dévotions sont écrits sous le mois.
@@ -190,6 +193,13 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Test** : `tests/e2e/hors-ligne.spec.ts`.
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
+- **Première visite (30 déc., branche `claude/premiere-visite`)** : l'attente est écrite dans `app.html`, sans script ; à la
+  première visite, le service worker s'installe après l'ouverture de l'app (`lib/hors-ligne.ts` : l'enregistrement de SvelteKit est
+  coupé dans `vite.config.ts`). Un fichier manquant faute de réseau se dit (`PasEncoreLa.svelte`), et n'est plus pris pour un jour
+  sans texte. Mesures et détails : `docs/audits/PREMIERE_VISITE_2026-12-30.md`.
+- **L'essentiel d'abord pour les nouveaux (30 déc., décision de l'utilisateur)** : une installation nouvelle sans réponse à la
+  question du temps commence par « L'essentiel » (`seuil-depart`, `seuil.ts`) ; qui utilisait déjà l'app ne voit rien changer.
+  Règles et cas : `docs/conception/PREMIERE_OUVERTURE.md` › Lot 4.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -212,12 +222,34 @@ la direction française l'écrivait déjà : **le papier prend toujours le jour*
 s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
 l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
 
+## Martyrologe : la liste de 1954 (29 déc., branche `claude/martyrologe-1954-suite`)
+
+Les éloges du jour suivent la liste latine de 1954, dans son ordre et selon l'année (`do.liste_1954`, `do.martyrologe_1954`) : quatre éloges
+de 1955 ou 1960 retirés, deux montrés en latin seul (6 et 29 juillet), février bissextile juste (vigile de S. Matthias le 24). Quatorze
+clés de la liste sont vides dans la source, en latin aussi : à voir sur un Martyrologe imprimé (`A_FOURNIR.md`). Années 2025-2031 régénérées ;
+le test compare l'ordre et le latin à Prime du Bréviaire livré.
+
+## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
+
+Décision de l'utilisateur : dite le mardi, l'oraison ne nomme plus la fête ; en français, « que, l'honorant sur la terre, nous ressentions
+sa protection dans le ciel ». Texte à part (`hortus:saint-gabriel-hors-de-sa-fete`), dit le mardi et à la neuvaine ; le 24 mars garde
+l'oraison du livret, mot pour mot (`jardin:a-saint-gabriel-archange`).
+
+**Latin : décision du 30 déc. 2026** (branche `claude/saint-gabriel-commemorationem`) : hors de la fête, « qui **commemorationem** ejus
+celebramus » au lieu de « festum » ; aucun autre mot ne change, et le 24 mars garde « festum ». Rubrique du Missel, en tête du *Proprium de
+Sanctis*, pour les messes votives : « immutantur voces *natalis, natalitium, festivitas* in *commemoratio, memoria* » (Ratisbonne, Pustet,
+22e éd., 1939, p. [461], vu sur l'image ; même texte en 1920). Elle ne nomme pas « festum », mais l'édition de 1920 (p. 567, recomposition en ligne)
+imprime « festum (commemorationem) » dans l'oraison même ; l'édition Pustet (p. 543) n'a que « festum ».
+
+**Indulgence** (Ench. 1952, n° 449, 3 ans, formule avec « festum ») : comptée le 24 mars seulement. Hors de la fête elle est incertaine : le
+changement ne la fait cesser que s'il touche à la substance (S. Pénit., 26 nov. 1934, Ench. p. XVI), et rien de trouvé ne tranche pour ce mot.
+La prière le dit (`sans_compte`) ; elle n'est plus comptée.
+
 ## Martyrologe latin de 1954 (29 déc., branche `claude/martyrologe-latin-1954`)
 
 `martyrology()` (`engine/hebdo/do.py`) suit les conditions « (rubrica …) » de Divinum Officium : 169 éloges latins rendus à l'état de
 1954, 5 latins de 1955 ou 1960 retirés, 3 jours où le français se répétait. Années 2025-2031 régénérées ; test
-`engine/tests/test_martyrologe_1954.py`. À décider : quatre éloges français que 1954 ne lit pas, et ceux qui manquent au français
-(`docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
+`engine/tests/test_martyrologe_1954.py`. Audit : `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`.
 
 ## Guéranger chez Oudin, et « Cour » pour « Cœur » (29 déc., branche `claude/provenance-gueranger-oudin`)
 
@@ -225,6 +257,15 @@ L'exemplaire d'archive.org est de **H. Oudin (Paris et Poitiers)**, non de Mame 
 (`EDITIONS`, `engine/recueils/gueranger.py`). « Cour » lu pour « Cœur » ou « pour » : quatre passages corrigés d'après l'image, et la
 table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui du Petit bréviaire du Sacré-Cœur, image à fournir
 (`A_FOURNIR.md`). Non traités : « Coeur » sans ligature, capitales sans accents.
+
+## Coquilles de la bibliothèque (29 déc., branche `claude/coquilles-bibliotheque`)
+
+Décision : une coquille évidente du livre est corrigée (forme imprimée gardée dans `note_interne`), une orthographe ancienne est gardée,
+un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
+`docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée ; saint Anselme, t. I
+et II, entier ; saint Alphonse (1841) ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
+recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, triée dans
+`liste_lectures_triee.tsv` : 1 567 fautes probables hors Chaignon).
 
 ## Compte et données gardées (26 déc., branche `claude/connexion-mot-de-passe`)
 
@@ -524,11 +565,51 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   d'après l'image, second regard). Audit : `docs/audits/RELECTURE_CHAIGNON_2026-12-29.md` ; outils et décisions :
   `engine/recueils/relecture/chaignon/recomposition/`.
 - **Rangs** : aucune entrée retirée ni déplacée ; onze méditations retrouvées sont ajoutées à la fin (`L:119` à `L:129`).
-- **Parcours ordinaire** (branches `claude/chaignon-parcours-ordinaire`, `-2`, `-3`) : S:1 à S:96 recomposées de même. Treize pièces
-  retrouvées, ajoutées à la fin sans jour (`L:131` à `L:143`), dont la méthode de la retraite du mois. **À décider** : les remettre à leur
-  place imprimée dans la suite S:, donc renuméroter les clés (jamais les rangs).
+- **Parcours ordinaire** (branches `claude/chaignon-parcours-ordinaire`, `-2`, `-3`) : les 96 méditations recomposées de même. Treize pièces
+  retrouvées, ajoutées à la fin du fichier.
+- **Parcours renuméroté** (branche `claude/chaignon-renumerotation`) : dix des treize sont remises à leur place imprimée dans la suite, qui va
+  maintenant de **S:1 à S:106**, sans trou d'après les tables des deux tomes. **La méditation d'un jour ordinaire donné change donc** : en
+  2026-2027, à partir du 25 mai 2027 (janvier est inchangé). Les clés S: citées dans les documents, scripts et décisions d'avant sont les
+  anciennes ; correspondance dans l'audit. Les rangs ne bougent pas. Hors du parcours : `L:137` (avant-propos), `L:139` (prières pour la fin
+  de l'oraison), `L:140` (retraite du mois, réservée à l'audit d'usage).
+- **Second regard sur tout le parcours** (branche `claude/chaignon-second-regard`) : les 708 pages comparées en entier à l'image, 58 fautes corrigées (une
+  pour douze pages) ; coquilles évidentes de l'imprimé corrigées, forme imprimée dans `note_interne`. De même pour l'année liturgique (30 déc., branche
+  `claude/chaignon-annee-second-regard`) : 813 pages, 68 fautes de transcription et 36 coquilles du livre corrigées ; préambule ajouté (`L:141`).
 - Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
+
+## Mois de saint Joseph relu en entier (30 déc., branche `claude/mois-joseph-relecture`)
+
+- Les 350 pages du mois lues deux fois sur l'image (Lefebvre, 1890) ; jours 9, 18 et 24 recoupés à leur titre ; rangs et clés inchangés.
+  Le recueil se monte par `engine/recueils/relecture/joseph/monter.py` depuis `texte/Jnn.txt` : corriger là, puis relancer. Audit :
+  `docs/audits/RELECTURE_MOIS_JOSEPH_2026-12-30.md`.
+- Suite convenue : année liturgique de Chaignon (Carême d'abord), mois de Marie, Sacré-Cœur, Palatin en entier, échantillon de 10 % pour Berlioux et
+  le Précieux Sang.
+
+## Mois de Marie relu en entier (30 déc., branche `claude/mois-marie-relecture`)
+
+- Les 302 pages du mois lues deux fois sur l'image (Lefebvre, 1888) ; neuf jours recoupés (4, 6, 13, 14, 17, 18, 19, 26, 28) ; rangs et clés inchangés. Montage :
+  `engine/recueils/relecture/marie/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_MARIE_2026-12-30.md`.
+- **« Le 30 avril »**, ouverture du mois (p. 13 à 20), ajouté le 30 déc. (décision du propriétaire, branche `claude/trente-avril`) : clé `J:0`, **au dernier rang** du fichier, lu
+  avant le premier jour. Il passe en tête de la méditation le 30 avril ; le reste du jour est inchangé (`OUVERTURES`, `cleDuMois` dans `meditations.ts`).
+
+## Mois du Sacré-Cœur relu en entier (30 déc., branche `claude/mois-sacre-coeur-relecture`)
+
+- Les 313 pages imprimées du mois lues deux fois sur l'image (Lefebvre, 1869) ; le **23 juin**, qui manquait, est ajouté **au dernier rang** du recueil : aucun rang
+  ne bouge, et la table se lit dans l'ordre des jours (`ordreDeLecture`). Jours recoupés : 14, 17, 18, 19, 21, 22, 26. Montage :
+  `engine/recueils/relecture/sacre-coeur/monter.py`. Audit : `docs/audits/RELECTURE_MOIS_SACRE_COEUR_2026-12-30.md`.
+
+## Palatin (novembre, années impaires) relu en entier (30 déc., branche `claude/mois-palatin-relecture`)
+
+- Les 188 pages du mois lues deux fois sur l'image ; rangs, clés et pages inchangés, aucun jour recoupé. Montage : `engine/recueils/relecture/palatin/monter.py` depuis
+  `texte/Pnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_PALATIN_2026-12-30.md`.
+- 16 novembre : l'alinéa que l'imprimeur a composé deux fois (p. 171-172) n'est plus gardé qu'une fois (décision du propriétaire du 30 déc., branche `claude/trente-avril`).
+
+## Berlioux (novembre, années paires) relu en entier (30 déc., branche `claude/mois-berlioux-relecture`)
+
+- L'échantillon avait des fautes sur 9 pages sur 29 : les 284 pages du mois ont été lues deux fois sur l'image ; rangs et clés inchangés, pages du livre indiquées. Montage :
+  `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
+- Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
 
 ## Reste à faire
 
@@ -570,7 +651,7 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     data/somme`. Les fichiers intermédiaires (R.json, V.json, LA.json, TL.json, Dsel.json, scans) sont hors dépôt : à
     régénérer avec les scripts s'ils sont perdus. App : `app/src/lib/somme.ts` (article du jour d'après le marque-page
     de l'appareil, meta `marque-somme`), `/lecture/doctrine` (latin en regard comme l'Évangile), `lec:doctrine` comptée
-    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; reste q. 12-13 (pages n184-n272), puis les ajouter à `pages.json`.  Points douteux : `SOURCES_UTILISEES.md` (Somme).
+    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections).  Points douteux : `SOURCES_UTILISEES.md` (Somme).
 14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
     Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
     **Motif du jour pour chaque fin : fait (24 déc., branche `claude/carte-communion-motifs`)** : tableau approuvé dans
@@ -600,6 +681,9 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     `localStorage`), l'écran d'accueil se lève en 1,6 s (trait à la couleur liturgique, lumière dans l'arche, puis la fête et
     l'introït) ; un toucher l'achève, « Entrer au jardin » répond dès le début, et les jours de noir n'ont pas de lumière. L'accueil
     nomme désormais l'office du jour.
+    **Arches entières sur iPhone : fait (31 déc., branche `claude/arches-iphone`)** : Safari étirait la niche des œuvres, coupée à droite
+    et en bas ; plus de hauteur en pourcentage dans une boîte à `aspect-ratio`. Chérubins retirés de l'accueil :
+    `docs/audits/ARCHES_IPHONE_2026-12-31.md`. Essai : `tests/e2e/arches-iphone.spec.ts`.
     **Un dessin propre au grec : fait (25 déc., branche `claude/dessin-grec`)** : parti C, « le manuscrit ». Tapis de fleurs à la couleur
     du jour, portique en Π en tête des pages, case en losange, Caudex pour les titres. Tout est dans `grecque.css` ; la direction latine ne
     change pas : `docs/conception/DESSIN_GREC_2026-12-25.md`.

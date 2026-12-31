@@ -97,9 +97,16 @@ Le parcours (`app/src/lib/ouverture/`, chargé à part par `import()`, seulement
   note ; lue une seule fois, à l'ouverture) où rien n'a été répondu ni remis (`jamaisVu`, `ouverture/etat.ts`) et sans temps
   choisi. Un utilisateur actuel ne voit rien s'ouvrir : l'écran d'accueil lui montre, en petit, « Dites-nous ce que vous
   portez » (vers « Vos réponses » du Profil), qui disparaît dès qu'on l'ouvre ou le ferme (`localStorage['invite-reponses']`).
+- **Sans réponse à la question du temps, l'essentiel d'abord** (décision de l'utilisateur, 30 déc. 2026) : pour une installation
+  nouvelle seulement, « Commencer » et « Plus tard » posent `localStorage['seuil-depart']` (`seuil.ts`), à part du choix habituel :
+  toute réponse, « Tout » compris, l'emporte. Sous la liste, « Tout afficher » rouvre le reste pour le jour. Qui utilisait déjà
+  l'app garde sa liste entière : à la première rencontre d'un appareil et d'un compte, si l'un des deux servait sans ce départ,
+  il disparaît des deux (`sync.ts`, `accorderLeDepart`) ; de même à l'import d'une sauvegarde qui ne le porte pas. La sauvegarde
+  garde désormais le temps choisi (`temps`). `journee()` ne change pas : seul l'affichage est réglé.
 - **Écran A, Bienvenue** : « Commencer », « J'ai déjà un compte », « Plus tard ». Une phrase dit où vont les réponses. Sur
   iPhone dans Safari, app non installée : conseil d'installer d'abord, et « Continuer quand même » (`iphone.ts`, le même
-  test que pour les rappels).
+  test que pour les rappels). Ce bouton reste à l'écran sans défiler (30 déc.) ; la consigne est celle de
+  `ConsigneIphone.svelte`, d'après Apple (iOS 26 et 27).
 - **« J'ai déjà un compte »** : le « Mon compte » du Profil (`MonCompte.svelte`), dans le parcours. La synchronisation finie,
   si le compte porte des réponses (ou un parcours déjà vu), on entre aussitôt, sans questions ; sinon elles commencent.
 - **Sept questions, une par écran** (« 4 sur 7 ») : 1 scapulaire brun (1 bis, l'Office changé, seulement s'il est imposé :

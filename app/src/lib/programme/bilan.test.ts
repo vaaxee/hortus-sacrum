@@ -136,6 +136,11 @@ describe('indulgences', () => {
 			)
 		);
 	});
+	it('n° 449 : saint Gabriel compte le 24 mars (« festum »), non hors de sa fête (« commemorationem »)', () => {
+		expect(ficheValable(IND.fiches['jardin:a-saint-gabriel-archange'])).toBe(true);
+		expect(IND.fiches['hortus:saint-gabriel-hors-de-sa-fete']).toBeUndefined();
+		expect(IND.sans_compte['hortus:saint-gabriel-hors-de-sa-fete']).toMatch(/incertaine, non comptée/);
+	});
 	it('n° 250 : la neuvaine du premier vendredi compte, une seule fois le jour où tombe aussi celle de S. Alphonse', () => {
 		const jour = (date: string) => journee(PROGRAMME, { jour: CALENDRIER.find((j) => j.date === date)!, pratiques: PLAN, corps });
 		const sans = { ...IND, fiches: { ...IND.fiches } };

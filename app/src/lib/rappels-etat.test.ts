@@ -113,6 +113,10 @@ describe('à l’ouverture', () => {
 		await R.verifierRappels();
 		expect(actions()).toEqual(['planifier']);
 	});
+	it('« Activer » pendant la vérification de l’ouverture : préparés une seule fois', async () => {
+		await Promise.all([R.planifier(), R.verifierRappels()]);
+		expect(actions().filter((x) => x === 'planifier')).toHaveLength(1);
+	});
 	it('abonnement changé : le nouveau est confié, l’ancien effacé', async () => {
 		await R.verifierRappels();
 		const ancien = actuel!.endpoint;

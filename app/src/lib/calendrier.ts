@@ -64,6 +64,10 @@ export function avecReports(annee: Jour[]): Jour[] {
 	});
 }
 
+/** Premier et dernier jour des années livrées dans data/calendar (calendrier.test.ts les compare aux fichiers). */
+export const CALENDRIER_LIVRE = { debut: '2025-11-30', fin: '2031-11-29' };
+export const horsDuCalendrier = (date: string) => date < CALENDRIER_LIVRE.debut || date > CALENDRIER_LIVRE.fin;
+
 const cache = new Map<number, Promise<Jour[] | null>>();
 
 function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
@@ -72,7 +76,8 @@ function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
 			a,
 			fetchFn(`/data/calendar/${a}-${a + 1}.json`)
 				.then((r) => (r.ok ? (r.json() as Promise<Jour[]>).then((l) => avecReports(avecFetes(l))) : null))
-				.catch(() => null)
+				// pas de réseau : la prochaine demande réessaie
+				.catch(() => (cache.delete(a), null))
 		);
 	}
 	return cache.get(a)!;

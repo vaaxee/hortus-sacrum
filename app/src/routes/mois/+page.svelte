@@ -6,26 +6,42 @@
 	import Illustration from '#lib/design/Illustration.svelte';
 	import { chargerIllustrations, illustrationDuMois, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { rendreLecture } from '#lib/markup.ts';
-	import { chargerRecueil, NOM_COURT, recueilDuMois as livreDuMois, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
+	import {
+		chargerRecueil,
+		cleDuMois,
+		NOM_COURT,
+		recueilDuMois as livreDuMois,
+		type EntreeRecueil,
+		type Recueil
+	} from '#lib/meditations.ts';
 
 	/** Dévotion du mois : son nom, son indulgence (Ench. 1952), et la page du jour du recueil du mois s'il y en a un. */
 	const laDate = dateDeLaPage();
 	const date = $derived(laDate.date);
 	const mois = $derived(Number(date.slice(5, 7)));
-	const jourDuMois = $derived(Number(date.slice(8, 10)));
 	const dev = $derived(MOIS_DEVOTION[mois]);
 	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	const oeuvre = $derived(illustrations && illustrationDuMois(illustrations, Number(date.slice(0, 4)), mois));
 	let recueil = $state<Recueil | null>(null);
+	let manque = $state(false);
+	let essai = $state(0);
 	$effect(() => {
 		const id = livreDuMois(date);
+		void essai;
 		recueil = null;
-		if (id) chargerRecueil(id).then((r) => (recueil = r));
+		manque = false;
+		if (id)
+			chargerRecueil(id).then((r) => {
+				if (id !== livreDuMois(date)) return;
+				recueil = r;
+				manque = !r;
+			});
 	});
-	const entree = $derived<EntreeRecueil | undefined>(recueil?.entrees.find((e) => e.cle === `J:${jourDuMois}`));
+	const entree = $derived<EntreeRecueil | undefined>(recueil?.entrees.find((e) => e.cle === cleDuMois(date, recueil!.id)));
 	/** Prière, exemple et conseils pratiques du jour, quand le recueil les donne (Berlioux, mois des âmes). */
 	const pratique = $derived.by(() => {
 		if (!entree) return '';
@@ -54,7 +70,9 @@
 			<div class="lecture">{@html rendreLecture(pratique)}</div>
 			<p class="petit source">{recueil?.auteur}, <em>{recueil?.titre}</em>, {recueil?.editions['1']}.</p>
 		{/if}
-	{:else}
+	{:else if manque}
+		<PasEncoreLa quoi="Le livre du mois" reessayer={() => essai++} />
+	{:else if !livreDuMois(date)}
 		<p class="petit">Pas encore de recueil ancien pour ce mois dans l’app : la méditation du jour suit Hamon ou Chaignon.</p>
 	{/if}
 </main>

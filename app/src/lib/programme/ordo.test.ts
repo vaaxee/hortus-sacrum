@@ -11,7 +11,7 @@ import { CALENDRIER, CLASSEMENTS, corps, CYCLES, dimensions, PLAN, PROGRAMME, TE
 
 const AVENT = CALENDRIER.filter((j) => j.date >= '2026-11-29' && j.date <= '2026-12-24');
 const biblio = () => ({
-	textes: TEXTES.values(),
+	textes: [...TEXTES.values()],
 	dimensions: (t: Parameters<typeof dimensionsEffectives>[0] & { id: string }) => dimensionsEffectives(t, CLASSEMENTS[t.id]),
 	formules: PROGRAMME.formules
 });
@@ -19,7 +19,12 @@ const JOURNEES = AVENT.map((jour) => ({
 	jour,
 	j: journee(PROGRAMME, { jour, pratiques: PLAN, corps, cycles: CYCLES, dimensions, vocabulaire: VOCABULAIRE })
 }));
-const ORDO = JOURNEES.map(({ jour, j }) => ({ j, o: ordoDuJour(j, jour.office, biblio()) }));
+const composer = () => {
+	// une bibliothèque neuve à chaque passage : rien n'y reste du précédent
+	const b = biblio();
+	return JOURNEES.map(({ jour, j }) => ({ j, o: ordoDuJour(j, jour.office, b) }));
+};
+const ORDO = composer();
 const FORMULES = PROGRAMME.formules.map(normaliser);
 
 describe(`compositeur d'ordo sur l'Avent 2026 (${AVENT.length} jours)`, () => {
@@ -74,7 +79,7 @@ describe(`compositeur d'ordo sur l'Avent 2026 (${AVENT.length} jours)`, () => {
 			libelle
 		);
 		const b = rapportOrdo(
-			JOURNEES.map(({ jour, j }) => ordoDuJour(j, jour.office, biblio())),
+			composer().map(({ o }) => o),
 			libelle
 		);
 		expect(a).toBe(b);

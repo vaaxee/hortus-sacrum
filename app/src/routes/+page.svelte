@@ -10,6 +10,8 @@
 	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
 	import { aReprendre, jamaisVu, TOTAL as TOTAL_DES_QUESTIONS } from '#lib/ouverture/etat.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
+	import { leverLAttente } from '#lib/attente.ts';
+	import SansCalendrier from '#lib/SansCalendrier.svelte';
 	import { deploie } from '#lib/deploiement.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Case from '#lib/design/Case.svelte';
@@ -85,6 +87,10 @@
 	const oeuvre = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'jour', jour) : null);
 	const oeuvreAccueil = $derived(illustrations && jour ? illustrationDeLEcran(illustrations, 'accueil', jour) : null);
 	const jr = $derived(vie.jr);
+	// l'attente d'app.html reste jusqu'au premier écran : le parcours, l'accueil ou la liste
+	$effect(() => {
+		if (accueilPret && (parcours || jour || vie.sansJour)) leverLAttente();
+	});
 
 	const d = $derived(new Date(date + 'T12:00:00'));
 	const dateLongue = $derived(d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
@@ -731,11 +737,17 @@
 					{/if}
 				{/each}
 				{#if laissees > 0}
-					<p class="laissees">
-						{laissees}
-						{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} par le choix du jour ·
-						<a href="/programme#rangs">Choisir ce qui est optionnel</a>
-					</p>
+					<div class="laissees">
+						<p>
+							{laissees}
+							{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} de côté aujourd’hui
+						</p>
+						<button class="discret" onclick={() => regler('supererogatoria')}>Tout afficher</button>
+						<p>
+							<a href="/profil#reponses">Mon temps de chaque jour</a> ·
+							<a href="/programme#rangs">Choisir ce qui est optionnel</a>
+						</p>
+					</div>
 				{/if}
 				<p class="acces-examen">
 					<a href="/examen"
@@ -776,6 +788,7 @@
 						</summary>
 						{#if m.texte}<div class="texte">{@html rendreEloge(m.texte)}</div>{/if}
 						{#if m.texte_la}<div class="texte" lang="la">{@html rendreEloge(m.texte_la)}</div>{/if}
+						{#if !m.texte}<p class="source">Cet éloge n’a pas ici de traduction française.</p>{/if}
 					</details>
 				{/each}
 				<p class="tous"><span class="rub">✠</span> {TOUS_LES_SAINTS}</p>
@@ -785,6 +798,8 @@
 			<div class="cul"><Ornement nom="fleuron" /></div>
 		</div>
 	</main>
+{:else if vie.sansJour}
+	<SansCalendrier {date} />
 {/if}
 
 <style>
@@ -1062,6 +1077,9 @@
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
 		letter-spacing: var(--hs-chasse-interface);
+	}
+	.laissees p {
+		margin: var(--hs-e2) 0;
 	}
 	.laissees {
 		margin: var(--hs-e4) 0 0;

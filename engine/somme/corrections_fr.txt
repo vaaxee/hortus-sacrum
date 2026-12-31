@@ -1070,151 +1070,1903 @@
 174	3	la négation de la division.)
 175	25	par l'unité. C'est dans ce sens que l'Aréopagite dit, Des Noms div.,
 179	13	2° L'unité principe du nombre ne peut s'affirmer de Dieu, car Dieu ne
-184	5	Treize questions se présentent sur ce sujet : 1° L'intelligence créée peut-
+184	0	QUESTION XII.
+184	1	De la connoissance de Dieu.
+184	2	¶Dans les questions précédentes, nous avons vu ce que Dieu est en lui-
+184	3	même; nous allons voir maintenant ce qu'il est dans notre esprit, c'est-
+184	4	à-dire comment nous le connoissons (1).
+184	5	¶Treize questions se présentent sur ce sujet : 1° L'intelligence créée peut-
 184	6	elle voir l'essence de Dieu? 2° L'intelligence créée voit-elle l'essence de
 184	7	Dieu par quelque image? 3° L'intelligence créée peut-elle voir l'essence
+184	8	de Dieu par l'œil corporel? 4° L'intelligence créée peut-elle voir l'essence
 184	9	de Dieu par ses propres forces? 5° L'intelligence créée a-t-elle besoin
 184	10	d'une lumière créée pour voir l'essence de Dieu? 6° Ceux qui voient Dieu
+184	11	par essence le voient-ils d'une manière plus parfaite les uns que les
 184	12	autres? 7° Ceux qui voient Dieu par essence le comprennent-ils? 8° Ceux
 184	13	qui voient Dieu par essence voient-ils tout en lui? 9° Ceux qui voient
 184	14	Dieu par esence voient-ils les choses en lui à l'aide d'images? 10° Ceux
+184	15	qui voient Dieu par essence voient-ils simultanément ce qu'ils voient
+184	16	dans son essence? 11° L'homme peut-il voir dans cette vie Dieu par
 184	17	essence? 12° L'homme peut-il connoître Dieu dans cette vie par la lu-
 184	18	mière naturelle? 13° L'homme connoît-il Dieu plus parfaitement par la
-185	2	Il paroît que l'intelligence créée ne peut voir Dieu par essence. 1° Com-
+184	19	grâce que par la raison naturelle?
+185	0	ARTICLE I.
+185	1	L'intelligence créée peut-elle voir Dieu par essence?
+185	2	¶Il paroît que l'intelligence créée ne peut voir Dieu par essence. 1° Com-
 185	3	mentant ces paroles, I, Jean, IV, 12 : « Nul n'a jamais vu Dieu, » saint
 185	4	Chrysostome dit, Hom. XIV : « Ni les prophètes, ni les anges, ni les
+185	5	archanges n'ont jamais vu l'essence de Dieu: car le créé ne peut voir
 185	6	l'incréé. » Et Denys l'Aréopagite dit aussi, Noms div., I : « Il n'y a ni
 185	7	sens, ni imagination, ni raison, ni science qui puisse s'élever jusqu'à
-185	9	2° L'infini, comme tel, est inconnu. Or Dieu est infini, nous l'avons
-185	11	3° L'intelligence créée ne connoît que les choses existantes; car la pre-
-185	15	4° Il faut qu'il y ait proportion entre celui qui connoît et la chose con-
+185	8	Dieu.»
+185	9	¶2° L'infini, comme tel, est inconnu. Or Dieu est infini, nous l'avons
+185	10	démontré. Donc Dieu n'est pas connu comme Dieu, selon ce qu'il est.
+185	11	¶3° L'intelligence créée ne connoît que les choses existantes; car la pre-
+185	12	mière chose qu'elle perçoit, c'est l'être. Or Dieu, comme le dit l'Aréo-
+185	13	pagite, n'est pas existant, mais au-dessus de tout ce qui existe. Donc
+185	14	Dieu ne peut être connu, mais il est au-dessus de toute connoissance.
+185	15	¶4° Il faut qu'il y ait proportion entre celui qui connoît et la chose con-
+185	16	nue; car la chose connue devient une possession, une perfection de celui
 185	17	qui la connoît. Or il n'y a point de proportion entre l'esprit créé et Dieu,
-185	20	Mais nous lisons, I. Jean, III, 2 : « Nous le verrons comme il est (1). »
-185	21	
-186	0	(Conclusion. — Comme la suprême béatitude de l'homme consiste dans
-186	14	
+185	18	puisqu'une distance infinie les sépare. Donc l'esprit créé ne peut voir
+185	19	l'essence de Dieu.
+185	20	¶Mais nous lisons, I. Jean, III, 2 : « Nous le verrons comme il est (1). »
+186	0	¶(Conclusion. — Comme la suprême béatitude de l'homme consiste dans
+186	1	l'acte le plus élevé de son esprit, dans la claire vision de l'essence infinie,
+186	2	l'intelligence créée peut voir l'essence de Dieu.)
+186	3	¶Il faut dire ceci: Puisque chaque chose est connoissable selon qu'elle
+186	4	est en acte, comme Dieu est un acte pur, sans mélange de potentialité,
+186	5	il est souverainement connoissable en lui-même. Mais une chose souve-
+186	6	rainement connoissable en elle-même ne peut-elle pas, précisément par
+186	7	l'éclat de sa splendeur, se soustraire à la connoissance de certaines in-
+186	8	telligences? Ainsi le soleil, éminemment visible, échappe, à cause de sa
+186	9	trop grande lumière, à la vue de l'oiseau de nuit. De là, plusieurs ont
+186	10	pensé et dit que l'intelligence créée ne peut voir l'essence divine. C'est
+186	11	une erreur. Puisque le souverain bonheur de l'homme consiste dans la
+186	12	plus haute opération de son esprit, s'il lui étoit pour toujours impossible
+186	13	de voir l'essence infinie, de deux choses l'une: ou jamais il ne pourroit
+186	14	arriver au bonheur, ou son bonheur seroit hors de Dieu. Or ces deux
+186	15	propositions ne sont pas moins contraires à la foi qu'à la raison. La der-
+187	0	nière perfection de la créature raisonnable est dans le principe de son
+187	1	être, si bien qu'elle est d'autant plus parfaite qu'elle s'en rapproche da-
 187	2	vantage. Ensuite l'homme désire naturellement de connoître la cause
 187	3	dont il voit les effets, et c'est de là que l'admiration naît dans son âme.
 187	4	Si donc l'intelligence créée ne pouvoit s'élever à la cause première, le
 187	5	désir de sa nature seroit vain. Il faut donc reconnoître que les bienheu-
-187	7	Je réponds aux arguments : 1° Les deux auteurs cités plus haut parlent
+187	6	reux voient l'essence de Dieu.
+187	7	¶Je réponds aux arguments : 1° Les deux auteurs cités plus haut parlent
 187	8	de la vision qui feroit comprendre Dieu. En effet, l'Aréopagite commence par
 187	9	dire : « Dieu est incompréhensible pour tous; » puis il continue comme dans
+187	10	le texte que nous avons lu: «Il n'y a ni sens, ni imagination, etc.» Saint
 187	11	Chrysostome est plus formel encore; il ajoute, après l'endroit cité : « Par
 187	12	voir Dieu, j'entends le comprendre, comme le Père comprend le Fils. »
-187	13	2° L'infini matériel, excluant la forme, est inconnu en soi, parce que
+187	13	¶2° L'infini matériel, excluant la forme, est inconnu en soi, parce que
+187	14	la connoissance s'acquiert par la forme; mais l'infini formel, non limité
 187	15	par la matière, est connu en soi. Or Dieu est infini de la dernière ma-
-187	17	3° Quand l'Aréopagite dit que Dieu n'est pas existant, cela ne veut
+187	16	nière, comme nous l'avons vu, et non de la première.
+187	17	¶3° Quand l'Aréopagite dit que Dieu n'est pas existant, cela ne veut
+187	18	pas dire qu'il n'existe d'aucune manière, mais qu'il surpasse tout ce qui
+187	19	existe, parce qu'il est son être à lui-même. L'objection ne prouve donc
+187	20	pas que Dieu ne peut être connu d'aucune manière; elle prouve seule-
+187	21	ment qu'il est au-dessus de la connoissance que nous en avons, c'est-à-
 187	22	dire que nous ne le comprenons pas (1).
-187	23	4° Le mot proportion a deux sens : d'abord il exprime les rapports
+187	23	¶4° Le mot proportion a deux sens : d'abord il exprime les rapports
+188	0	d'une quantité avec une autre quantité, comme égal, double, triple;
 188	1	ensuite il marque les rapports d'une chose avec une autre chose. Dans
+188	2	le dernier sens, il y a proportion entre la créature et le Créateur; car ils
+188	3	sont l'un à l'autre ce que l'effet est à la cause, ce que la puissance est à
+188	4	l'acte. L'intelligence créée peut donc être établie dans une telle proportion
 188	5	avec Dieu, qu'elle devienne capable de le connoître.
+188	6	ARTICLE II.
 188	7	L'intelligence créée voit-elle l'essence de Dieu par quelque image?
-188	8	Il paroît que l'intelligence créée voit l'essence de Dieu par quelque
+188	8	¶Il paroît que l'intelligence créée voit l'essence de Dieu par quelque
 188	9	image. 1° Il est écrit, I, Jean, III, 2 : « Nous serons semblables à lui et
-188	11	2° Saint Augustin dit, Trin., IX, 11 : « Quand nous connoissons Dieu,
-188	13	3° L'intelligence est la chose intelligible quant à l'acte, comme le sen-
-188	18	Mais nous lisons dans saint Augustin, Trin., XV, 9 : « Quand l'Apôtre
+188	10	nous le verrons comme il est. »
+188	11	¶2° Saint Augustin dit, Trin., IX, 11 : « Quand nous connoissons Dieu,
+188	12	son image se forme en nous.» Donc, etc.
+188	13	¶3° L'intelligence est la chose intelligible quant à l'acte, comme le sen-
+188	14	timent est la chose sensible sous le même rapport. Or cela ne peut avoir
+188	15	lieu qu'autant que le sentiment est informé par l'image de la chose sen-
+188	16	sible, et l'intelligence par celle de la chose intelligible. Donc si l'intelli-
+188	17	gence voit Dieu, elle le voit par image.
+188	18	¶Mais nous lisons dans saint Augustin, Trin., XV, 9 : « Quand l'Apôtre
+188	19	dit: «Nous voyons maintenant Dieu comme à travers un miroir et en
 189	0	énigme, » il entend, par les mots miroir et énigme, toutes les images
 189	1	qui nous aident à connoître Dieu. » Or voir Dieu dans son essence, ce
 189	2	n'est le voir ni à travers un miroir ni en énigme, mais de la manière
 189	3	contraire. Donc, etc.
-189	4	(Conclusion. — L'intelligence créée ne voit pas l'essence divine par une
+189	4	¶(Conclusion. — L'intelligence créée ne voit pas l'essence divine par une
+189	5	image qui exprime cette essence; mais elle la voit par une image qu'im-
+189	6	prime en elle la lumière de gloire.
+189	7	¶Il faut dire ceci: La vision soit sensible, soit intellectuelle, exige deux
+189	8	choses: d'abord la faculté visuelle, puis l'union de la chose vue avec
+189	9	cette faculté; car, pour qu'il y ait vision actuelle, il faut que la chose
+189	10	vue soit d'une manière quelconque dans celui qui voit. Or les choses
+189	11	corporelles sont dans celui qui les voit, non pas substantiellement, mais
+189	12	en image; quand je vois une pierre, par exemple, c'est sa représentation
+189	13	qui est dans mon œil, ce n'est pas sa substance. Mais si la même chose
+189	14	étoit tout ensemble le principe de la faculté visuelle et l'objet vu, le su-
+189	15	jet recevroit immédiatement de cette chose, et la faculté de voir et la forme
+189	16	par laquelle il voit. Eh bien, Dieu est l'auteur de la faculté intellec-
+189	17	tive et l'objet qu'elle doit connoître; et comme cette faculté n'est pas
+189	18	l'essence divine, il faut qu'elle soit l'image participée de celui qui est la
+189	19	première intelligence. Voilà pourquoi l'on dit que la puissance intellec-
+189	20	tive est, dans les créatures, un rayon dérivé de la lumière première, soit
+189	21	que l'on entende une faculté naturelle, soit qu'on veuille désigner un
+189	22	don accidentel de la grâce ou de la gloire. Il faut donc, pour voir Dieu,
+189	23	que la faculté visuelle puisse se mettre en rapport avec Dieu, il faut
+189	24	qu'elle ait quelque ressemblance de Dieu. Voilà pour le sujet.
+189	25	¶Quant à l'objet qui doit être uni à la faculté visuelle, il n'y a point
+189	26	d'image créée qui puisse donner la vue de l'essence infinie. D'abord les
 190	0	images des choses appartenant à un ordre inférieur ne font pas connoître,
+190	1	comme le remarque l'Aréopagite, les choses d'un ordre supérieur: ainsi
 190	2	la ressemblance des corps ne donne pas la connoissance des substances
+190	3	incorporelles; combien donc, à plus forte raison, les similitudes créées
+190	4	ne peuvent-elles offrir à la vue l'essence éternelle. Ensuite l'essence de
+190	5	Dieu est son être, comme nous l'avons montré plus haut; mais les formes
+190	6	créées ne jouissent pas de ce sublime privilége : comment donc seroient-
+190	7	elles la fidèle copie de l'essence divine? Enfin cette adorable essence est
 190	8	incommensurable, sans bornes, sans limites; elle renferme sur éminem-
+190	9	ment tout ce que peut concevoir l'intelligence finie: elle ne peut donc
+190	10	être représentée, nous ne saurions trop le redire, par aucune similitude
+190	11	créée; car toutes les formes de cette nature circonscrivent et limitent
+190	12	Dieu dans sa sagesse, dans sa puissance, dans son être même. Enseigner
+190	13	que nous voyons Dieu par image, c'est enseigner que nous ne le voyons
+190	14	pas dans son essence, ce qui est une erreur.
+190	15	¶Disons donc que, pour voir l'essence de Dieu, la faculté visuelle doit
+190	16	avoir sa ressemblance, c'est-à-dire la lumière de la gloire divine qui con-
 190	17	forte l'intelligence et dont le Roi Prophète dit, Ps. XXXV, 10 : « Dans
-190	21	Je réponds aux arguments : 1° Si le disciple bien-aimé semble dire que
-191	0	2° Saint Augustin parle, dans l'argument, de la connoisance que nous
-191	2	3° L'essence divine est l'être même, mais il n'en est pas ainsi pour les
+190	18	votre lumière nous verrons la lumière.» Mais l'essence de Dieu ne peut
+190	19	être vue par une image créée; car le fini ne peut représenter l'infini véri-
+190	20	tablement, tel qu'il est en lui-même.
+190	21	¶Je réponds aux arguments : 1° Si le disciple bien-aimé semble dire que
+190	22	nous verrons Dieu parce que nous serons semblables à lui, il parle
+190	23	d'une ressemblance qui nous sera communiquée par la participation de la
+190	24	gloire divine.
+191	0	¶2° Saint Augustin parle, dans l'argument, de la connoisance que nous
+191	1	avons de Dieu dans cette vie.
+191	2	¶3° L'essence divine est l'être même, mais il n'en est pas ainsi pour les
 191	3	autres formes intelligibles. Si donc ces formes s'unissent à l'intelligence
+191	4	et la portent à l'acte par une entité qui les représente, l'essence divine
+191	5	s'y unit comme objet compris et la met en acte par elle-même.
 191	6	ARTICLE III.
-191	6+	L'essence de Dieu peut-elle être vue des yeux du corps?
-191	7	Il paroît que l'essence de Dieu peut être vue des yeux du corps. 1° On
-191	8	lit dans Job, XIX, 26 : « Je verrai Dieu dans ma chair. » Et plus loin,
-191	9	XLII, 5 : « Mes oreilles vous ont entendu; maintenant mon œil vous voit. »
-191	10	2° Saint Augustin dit, Cit. de Dieu, XXII. 29 : « Les regards des élus
-191	16	3° L'homme peut voir Dieu par l'imagination; car Isaïe dit, VI, 1 :
-191	17	« J'ai vu Adonaï assis sur un trône élevé. » Or l'imagination prend son
+191	7	L'essence de Dieu peut-elle être vue des yeux du corps?
+191	8	¶Il paroît que l'essence de Dieu peut être vue des yeux du corps. 1° On
+191	9	lit dans Job, XIX, 26 : « Je verrai Dieu dans ma chair. » Et plus loin,
+191	10	XLII, 5 : « Mes oreilles vous ont entendu; maintenant mon œil vous voit. »
+191	11	¶2° Saint Augustin dit, Cit. de Dieu, XXII. 29 : « Les regards des élus
+191	12	seront plus pénétrants qu'on ne dit ceux de l'aigle et du dragon: car,
+191	13	quelque perçante que soit la vue de ces animaux, ils ne peuvent voir
+191	14	que les choses corporelles; mais les bienheureux veront les choses spiri-
+191	15	tuelles.» Or l'organe qui peut voir les choses spirituelles peut voir Dieu;
+191	16	donc l'œil glorifié peut voir cet être infini.
+191	17	¶3° L'homme peut voir Dieu par l'imagination; car Isaïe dit, VI, 1 :
+191	18	« J'ai vu Adonaï assis sur un trône élevé. » Or l'imagination prend son
+191	19	origine dans les sens, puisqu'elle résulte de l'ébranlement qu'ils commu-
 192	0	niquent au cerveau, comme le Philosophe le dit dans le troisième livre
 192	1	de l'Ame. Donc Dieu peut être vu par un acte dependant des sens.
-192	2	Mais saint Augustin dit, De la Vis. de Dieu, IX : « Personne n'a ja-
+192	2	¶Mais saint Augustin dit, De la Vis. de Dieu, IX : « Personne n'a ja-
+192	3	mais vu Dieu: ni dans cette vie, tel qu'il est; ni dans la vie angélique,
 192	4	comme nous voyons les choses sensibles, des yeux du corps (1). »
-192	5	(Conclusion. — Puisque Dieu est absolument incorporel, il ne peut
+192	5	¶(Conclusion. — Puisque Dieu est absolument incorporel, il ne peut
 192	6	être vu ni par les sens extérieurs, ni par les sens intérieurs.)
-192	7	Il faut dire ceci : Dieu ne peut être vu ni par les yeux, ni par les autres
-192	14	
-192	15	gence.
-192	16	Je réponds aux arguments : 1° Quand Job dit : « Je verrai Dieu dans
-192	21	phèse, I, 17 : « Que le Dieu de Notre-Seigneur Jésus-Christ, le Père
+192	7	¶Il faut dire ceci : Dieu ne peut être vu ni par les yeux, ni par les autres
+192	8	sens, ni par aucune faculté de notre partie sensitive. La sensation est
+192	9	l'acte des organes corporels, comme nous le verrons plus tard; or il y a
+192	10	une proportion nécessaire entre l'acte et la cause qui le produit; la sen-
+192	11	sation ne peut donc s'étendre au delà des corps. Mais Dieu est incorporel,
+192	12	comme nous l'avons montré plus haut; donc il ne peut être perçu ni par
+192	13	la vue, ni par une sensation quelconque, mais seulement par l'intelli-
+192	14	gence.
+192	15	¶Je réponds aux arguments : 1° Quand Job dit : « Je verrai Dieu dans
+192	16	ma chair, » il ne veut pas dire qu'il verra son essence ineffable avec cet
+192	17	œil de chair, mais qu'il le verra revêtu de sa chair, après la résurrec-
+192	18	tion des corps. Et cette autre parole: «Mon œil vous voit,» doit
+192	19	s'entendre de l'esprit. C'est ainsi que l'Apôtre écrit aux fidèles d'E-
+192	20	phèse, I, 17: «Que le Dieu de Notre-Seigneur Jésus-Christ, le Père
 193	0	de gloire, vous donne l'esprit de sagesse et de révélation pour le connoître,
 193	1	en éclairant les yeux de votre cœur. »
-193	2	2° Saint Augustin parle, dans l'endroit cité, d'une manière dubitative
+193	2	¶2° Saint Augustin parle, dans l'endroit cité, d'une manière dubitative
 193	3	et conditionnellement. Il commence ainsi : « Les élus glorifiés auront une
+193	4	vue plus perçante que l'aigle et le dragon, s'ils peuvent voir la nature
 193	5	incorporelle; » puis précisant davantage : « Il est à croire, dit-il, que nos
+193	6	regards percevront les objets sensibles dans le nouveau ciel et dans la
+193	7	nouvelle terre, de telle sorte que nous verrons clairement Dieu présent
+193	8	partout, gouvernant tout; nous le verrons avec certitude, non pas comme
+193	9	nous contemplons maintenant ses attributs invisibles manifestés par ce
+193	10	qui a été fait, mais comme nous voyons au milieu de nous les hommes
+193	11	exercer sous nos yeux les mouvements et les fonctions de la vie.» Ces
+193	12	paroles font ressortir le sentiment de saint Augustin dans le plus grand
+193	13	jour. Les saints voient Dieu dans le ciel, ainsi que nous voyons sur la terre
+193	14	la vie de nos semblables. Or la vie ne tombe pas sous l'œil corporel comme
+193	15	un objet visible par lui-même, mais comme une chose sensible par
 193	16	ses effets; les sens ne peuvent la connoître d'aucune manière, mais
 193	17	seulement l'intelligence à l'aide des sens. Il en sera de même dans le
 193	18	monde transfiguré : l'esprit reconnoîtra la présence de Dieu dans les objets
-194	2	Il paroît que l'intelligence créée peut voir l'essence de Dieu par ses
+193	19	sensibles, et comment? d'abord par sa propre perspicacité, ensuite par le
+193	20	reflet de la clarté divine qui brillera dans les corps renouvelés.
+193	21	¶3° L'imagination ne fait pas voir l'essence de Dieu, mais certaines
+193	22	formes représentant Dieu par quelques similitudes, de même que l'Ecri-
+193	23	ture nous montre les choses divines sous l'image des choses sensibles.
+194	0	ARTICLE IV.
+194	1	L'intelligence créée peut-elle voir l'essence de Dieu par ses propres forces?
+194	2	¶Il paroît que l'intelligence créée peut voir l'essence de Dieu par ses
 194	3	propres forces. 1° L'Aréopagite dit, Noms div., IV : « L'ange est un mi-
-194	9	2° Ce qui est très-visible en soi l'est moins pour l'homme à cause des
+194	4	roir pur et brillant qui réfléchit, s'il est permis de le dire, toute la beauté
+194	5	de Dieu.» Or voir l'image d'une chose dans un miroir, c'est en quelque
+194	6	sorte voir cette chose elle-même. Mais l'ange voit son être et ses per-
+194	7	fections par ses forces naturelles; donc il voit Dieu par les mêmes
+194	8	moyens.
+194	9	¶2° Ce qui est très-visible en soi l'est moins pour l'homme à cause des
+194	10	défauts de sa vue, soit corporelle, soit intellectuelle, mais l'intelligence
+194	11	de l'ange n'a point de défauts. Puis donc que Dieu est souverainement
+194	12	connoissable en lui-même, il est aussi souverainement connoissable pour
 194	13	l'ange; donc l'ange peut connoître Dieu par ses propres forces, puisqu'il
 194	14	connoît les autres êtres de cette manière.
-194	22	Mais nous lisons dans les Épîtres de saint Paul, Rom., VI, 23 : « La
+194	15	¶3° Si les sens corporels ne peuvent s'élever à la connoissance des
+194	16	substances incorporelles, c'est que cette connoissance est au-dessus de
+194	17	leur nature. Voulez-vous donc que la vision de l'essence divine soit au-
+194	18	dessus de la nature des intelligences créées, aucune intelligence créée ne
+194	19	pourra jamais parvenir à voir l'essence de Dieu. Or cette conséquence est
+194	20	fausse, comme nous l'avons vu plus haut; donc l'intelligence créée peut
+194	21	voir l'essence de Dieu par ses facultés naturelles.
+194	22	¶Mais nous lisons dans les Épîtres de saint Paul, Rom., VI, 23 : « La
+195	0	grâce de Dieu est la vie éternelle.» Or la vie éternelle consiste dans la
+195	1	vision de l'essence divine; car saint Jean dit, XVII, 3: «La vie éternelle
 195	2	est de vous connoître, vous, le seul Dieu véritable. » Donc l'intelligence
+195	3	créée voit l'essence divine par la grâce, et non par ses forces natu-
 195	4	relles (1).
-195	5	(Conclusion. — Comme l'essence divine est au-dessus de la nature de
-195	8	Il faut dire ceci : L'intelligence créée ne peut voir l'essence divine par
+195	5	¶(Conclusion. — Comme l'essence divine est au-dessus de la nature de
+195	6	toute intelligence créée, l'intelligence créée ne peut connoître l'essence
+195	7	divine par ses forces naturelles mais seulement par la grâce.)
+195	8	¶Il faut dire ceci : L'intelligence créée ne peut voir l'essence divine par
+195	9	ses propres forces. Il y a connoissance selon que le connu est renfermé
+195	10	dans le connoissant. Or le connoissant renferme le connu selon le mode de
+195	11	sa nature, en sorte que la connoissance suit pour lui cette dernière entité.
+195	12	Si donc le mode d'être d'une chose dépassoit le mode de sa nature, la
+195	13	connoissance de cette chose seroit au-dessus de ses forces naturelles.
 195	14	¶Or les choses ont différents modes d'être. Il y en a qui ont une nature
 195	15	telle, qu'elles existent dans une matière individuelle : ce sont les corps.
+195	16	Il y en a d'autres dont la nature subsiste par elle même, et non dans la
+196	0	matière, bien qu'elles ne soient pas leur être à elles-mêmes: ce sont les
+196	1	substances incorporelles, que nous appelons anges. Enfin, le propre de
+196	2	Dieu, c'est qu'il est lui-même son être subsistant.
+196	3	¶Eh bien, les choses qui n'ont l'être que dans une matière individuelle,
+196	4	nous les connoissons de nous-mêmes, sans secours étranger, parce que
+196	5	l'âme, principe de nos connoissances, est la forme d'une certaine ma-
+196	6	tière. Toutefois cette âme a deux facultés cognitives: l'une s'exerçant
 196	7	par les organes corporels, connoît naturellement les choses en tant qu'elles
+196	8	ont l'être dans une matière individuelle, si bien que les sens n'ont que des
+196	9	notions particulières; l'autre, c'est-à-dire l'intelligence, ne s'exerçant
 196	10	point par les organes corporels, connoît naturellement les substances qui
+196	11	n'ont l'être que dans une matière individuelle, non pas qu'elle les saisisse
 196	12	dans cette forme, mais elle les sépare de la matière à l'aide de l'abstrac-
+196	13	tion. Ainsi notre esprit s'élève aux notions générales des choses maté-
+196	14	rielles, ce qui dépasse la portée des sens. Ensuite l'intelligence angélique
 196	15	connoît naturellement les êtres qui n'existent pas dans la matière; ce
+196	16	qui surpasse les forces naturelles de l'intelligence humaine unie au corps,
 196	17	dans la condition de la vie présente. Enfin l'intelligence divine connoît
+196	18	naturellement l'être subsistant par soi; connoissance qui est au-dessus
+196	19	des forces de l'intelligence créée, parce qu'elle n'est pas son être. Con-
+196	20	cluons que l'esprit créé ne peut connoître l'essence de Dieu, si Dieu ne
 196	21	s'unit par sa grâce, comme objet intelligible, à l'esprit créé.
-196	22	Je réponds aux arguments : 1° L'ange peut connoître Dieu naturelle-
+196	22	¶Je réponds aux arguments : 1° L'ange peut connoître Dieu naturelle-
+196	23	ment, il est vrai, par une image créée, c'est-à-dire par la ressemblance
 197	0	qu'il a de cet être infini; mais connoître Dieu par une image créée, ce
 197	1	n'est pas connoître l'essence de Dieu, comme nous l'avons montré plus
 197	2	haut. L'argument ne prouve donc pas que l'ange puisse connoître l'es-
-197	4	2° L'intelligence de l'ange n'a pas de défaut, je distingue : privative-
+197	3	sence de Dieu par ses forces naturelles.
+197	4	¶2° L'intelligence de l'ange n'a pas de défaut, je distingue : privative-
 197	5	ment, en ce sens qu'elle a tout ce qu'elle doit avoir, c'est vrai; négati-
-197	9	3° Essentiellement matériel, le sens de la vue ne peut, je l'accorde,
+197	6	vement, en ce sens qu'elle a toute perfection, c'est faux. Toutes les
+197	7	choses créées sont défectueuses comparées à Dieu, puisqu'elles sont in-
+197	8	finiment au-dessous de son être.
+197	9	¶3° Essentiellement matériel, le sens de la vue ne peut, je l'accorde,
+197	10	être élevé d'aucune manière aux choses immatérielles; mais comme
+197	11	l'intelligence humaine est, ainsi que l'intelligence angélique, au-dessus
+197	12	de la matière, elle peut être élevée par la grâce au delà de sa nature,
 197	13	jusqu'aux choses incorporelles. En voici la preuve. La vue ne peut se
+197	14	représenter abstractivement les choses qu'elle saisit d'une manière con-
+197	15	crète, car elle ne perçoit que des êtres individuels. L'intelligence humaine,
+197	16	au contraire, peut considérer sous une idée abstraite les choses qu'elle
+197	17	saisit concrètement; car elle divise en quelque sorte les êtres composés de
+197	18	matière et de forme pour n'envisager que la forme en elle-même. De
+197	19	même l'ange, bien qu'il connoisse naturellement l'être concret existant
+197	20	dans une nature, peut cependant faire abstraction de la nature pour ne
+197	21	considérer que l'être, car il distingue son être de son essence. Puis donc
 197	22	que l'intelligence créée possède la faculté naturelle de concevoir abstrac-
+197	23	tivement, en les décomposant, la forme et l'être concrets, elle peut être
 197	24	élevée par la grâce au point de connoître l'essence et l'être simple sub-
+197	25	sistant par soi.
+198	0	ARTICLE V.
 198	1	L'intelligence créée a-t-elle besoin d'une lumière créée pour voir l'essence de Dieu?
+198	2	¶Il paroît que l'intelligence créée n'a pas besoin d'une lumière créée pour
 198	3	voir l'essence de Dieu. 1° Ce qui est lumineux par soi peut être vu, dans
-198	7	2° Voir Dieu par un milieu, ce n'est pas le voir par son essence. Or si
-198	11	3° Ce qui est créé peut être naturel à quelque créature. Si donc on
-198	16	Mais David dit, Ps. XXXV, 10 : « Dans votre lumière nous verrons la
-198	18	(Conclusion. — Puisque l'essence divine surpasse la nature de toute
+198	4	les choses sensibles et partant dans les choses intelligibles, sans une
+198	5	autre lumière. Or Dieu est la vérité lumineuse par soi; donc Dieu n'est
+198	6	pas vu par une lumière créée.
+198	7	¶2° Voir Dieu par un milieu, ce n'est pas le voir par son essence. Or si
+198	8	l'on voyoit Dieu par une lumière créée, on le verroit par un milieu.
+198	9	Donc on ne verroit pas Dieu par son essence, si on le voyoit par une
+198	10	lumière créée.
+198	11	¶3° Ce qui est créé peut être naturel à quelque créature. Si donc on
+198	12	voit l'essence de Dieu par une lumière créée, cette lumière peut être
+198	13	naturelle à quelque créature; et dès lors cette créature verra Dieu par
+198	14	ses forces naturelles, ce qui est impossible. Donc toutes les créatures n'ont
+198	15	pas besoin d'une lumière étrangère pour voir l'essence de Dieu.
+198	16	¶Mais David dit, Ps. XXXV, 10 : « Dans votre lumière nous verrons la
+198	17	lumière.»
+198	18	¶(Conclusion. — Puisque l'essence divine surpasse la nature de toute
+198	19	intelligence créée, l'intelligence créée a besoin d'une lumière aussi créée
+198	20	pour voir l'essence divine.)
+198	21	¶Il faut dire ceci: Pour qu'un être puisse s'élever à quelque chose qui
+198	22	dépasse sa nature, il doit y être disposé par une vertu qui soit elle-même
+198	23	au-dessus de cette nature: ainsi l'air, avant de prendre la forme du feu,
+198	24	doit être préparé à cette forme par un agent qui le surpasse en énergie.
+199	0	Eh bien, quand l'esprit créé voit Dieu dans son essence, l'essence même
+199	1	de Dieu devient la forme intelligible de l'esprit créé; il faut donc que cet
 199	2	esprit reçoive une vertu surnaturelle qui le dispose à cette sublime élé-
+199	3	vation. L'intelligence finie ne peut, comme nous l'avons démontré, voir
 199	4	d'elle-même l'essence adorable; il faut donc que la grâce augmente ses
+199	5	forces, pour qu'elle puisse s'élever à la vision béatifique. Cette augmen-
 199	6	tation de forces spirituelles, nous l'appelons l'illumination de l'entende-
+199	7	ment; et nous désignons sous le nom de lumière ou clarté l'objet intelli-
 199	8	gible qui la produit. C'est de cette lumière que l'Apocalypse dit, XXI, 23 :
+199	9	«La clarté de Dieu éclaire la cité» céleste, ce fortuné séjour où l'on voit
+199	10	la souveraine beauté face à face; c'est cette lumière qui nous donne la
+199	11	forme de Dieu, en nous rendant semblables à Dieu, selon cet oracle de
 199	12	l'Esprit-Saint, I Jean, III, 2 : « Nous savons que, lorsqu'il paroîtra,
 199	13	nous serons semblables à lui. »
-199	14	Je réponds aux arguments : 1° Si la lumière créée est nécessaire à la
+199	14	¶Je réponds aux arguments : 1° Si la lumière créée est nécessaire à la
+199	15	vision suprême, ce n'est pas qu'elle rende l'essence divine intelligible,
+199	16	car elle l'est par elle-même; mais elle donne à l'entendement la puissance
+199	17	de la voir en augmentant ses facultés. La lumière physique est aussi né-
+199	18	cessaire à la vision des objets extérieurs, pourquoi? parce qu'elle rend
 199	19	le lieu diaphane, et permet à la couleur de le traverser par ses rayons.
-199	20	2° La lumière de gloire est nécessaire pour voir Dieu, non pas comme
+199	20	¶2° La lumière de gloire est nécessaire pour voir Dieu, non pas comme
+199	21	une image qui le représente, mais comme une vertu qui perfectionne
+199	22	l'intelligence, qui augmente ses forces et la rend capable de la vision
+199	23	suprême. Il faut donc dire qu'elle n'est pas comme un milieu dans lequel
+199	24	on perçoit l'essence infinie, mais un moyen à l'aide duquel on la con-
 199	25	noît. Elle n'empêche donc point la vision immédiate de Dieu.
-199	26	3° Comme la disposition à la forme du feu ne peut être naturelle que
-200	7	Il paroît que ceux qui voient l'essence divine ne la voient pas plus
-200	12	2° Saint Augustin dit, I. LXXXIII Quest. 32 : « Une chose ne peut être
+199	26	¶3° Comme la disposition à la forme du feu ne peut être naturelle que
+200	0	dans les substances qui partagent la nature de cet élément, de même
+200	1	la créature ne pourroit posséder naturellement la lumière de gloire sans
+200	2	partager la nature divine, ce qui répugne. La lumière céleste imprime
+200	3	dans la créature, comme nous l'avons dit, la forme de Dieu (1).
+200	4	ARTICLE VI.
+200	5	Ceux qui voient Dieu par essence le voient-ils d'une manière plus parfaite les
+200	6	uns que les autres?
+200	7	¶Il paroît que ceux qui voient l'essence divine ne la voient pas plus
+200	8	parfaitement les uns que les autres. 1° Il est écrit, I Jean, III, 2: «Nous
+200	9	le verrons comme il est.» Or Dieu n'est que d'une manière; donc tous
+200	10	les élus le verront de la même manière, et non plus parfaitement les
+200	11	uns que les autres.
+200	12	¶2° Saint Augustin dit, I. LXXXIII Quest. 32 : « Une chose ne peut être
 200	13	plus connue par l'un que par l'autre. » Or tous ceux qui voient Dieu
+200	14	dans son essence connoissent l'essence de Dieu; car c'est l'intelligence
 200	15	qui la voit et non les sens, comme nous l'avons dit plus haut. Donc les
-201	0	
-201	1	3° Lorsque deux personnes ne voient pas une chose avec la même per-
-201	2	fection, cela peut venir de deux raisons : ou de l'objet visible, qui im-
-201	3	prime différemment son image dans le sujet; ou de la faculté visuelle,
-201	7	Dieu imprime différemment son image dans les intelligences, on verroit
-201	10	la faculté visuelle est plus grande dans l'un que dans l'autre, il s'ensui-
-201	12	contraire aux promesses divines. Donc, etc.
-201	13	Mais la vie éternelle consiste dans la vision de Dieu, selon ce mot déjà
-201	14	cité, Jean, XVII, 3 : « La vie éternelle est de vous connoître. » Si donc
-201	17	Paul dit, I Cor., XV, 40 : « Une étoile diffère en clarté d'une autre
-201	18	étoile (1). » Donc, etc.
-201	19	(Conclusion. — Comme les bienheureux sont différemment éclairés
-201	20	
-201	21	
+200	16	bienheureux ne voient pas l'essence divine d'une manière plus parfaite
+200	17	les uns que les autres.
+201	0	¶3° Lorsque deux personnes ne voient pas une chose avec la même per-
+201	1	fection, cela peut venir de deux raisons : ou de l'objet visible, qui im-
+201	2	prime différemment son image dans le sujet; ou de la faculté visuelle,
+201	3	qui est plus grande dans un cas que dans l'autre. Or on ne peut admettre
+201	4	ni la première ni la seconde hypothèse dans la question présente. Pas la
+201	5	première: car si la différence de la vision béatifique venoit de ce que
+201	6	Dieu imprime différemment son image dans les intelligences, on verroit
+201	7	Dieu par figure et non par essence, ce qui est contraire à la vérité; pas la
+201	8	seconde: car si les bienheureux voyoient inégalement Dieu parce que
+201	9	la faculté visuelle est plus grande dans l'un que dans l'autre, il s'ensui-
+201	10	vroit que les anges le voient plus parfaitement que l'homme, ce qui est
+201	11	contraire aux promesses divines. Donc, etc.
+201	12	¶Mais la vie éternelle consiste dans la vision de Dieu, selon ce mot déjà
+201	13	cité, Jean, XVII, 3 : « La vie éternelle est de vous connoître. » Si donc
+201	14	tous les bienheureux voyoient également l'essence de Dieu, ils seroient
+201	15	tous égaux dans la vie éternelle. Mais il n'en est point ainsi, car saint
+201	16	Paul dit, I Cor., XV, 40 : « Une étoile diffère en clarté d'une autre
+201	17	étoile (1). » Donc, etc.
+201	18	¶(Conclusion. — Comme les bienheureux sont différemment éclairés
+202	0	par la lumière de gloire, ils voient l'essence divine plus parfaitement les
+202	1	uns que les autres.)
+202	2	¶Il faut dire ceci : Tous ceux qui jouissent de la vision béatifique ne
+202	3	voient pas le souverain Etre avec la même perfection. Ce n'est pas, toute-
+202	4	fois, qu'ils aient des images différentes de l'essence infinie, car l'esprit
+202	5	ne la perçoit pas à l'aide de figures représentatives, comme nous l'avons
+202	6	montré; mais c'est qu'ils possèdent à des degrés divers la vertu ou faculté
+202	7	qui voit Dieu. Or cette faculté, cette vertu, l'esprit créé ne l'a pas
+202	8	naturellement, mais par la lumière de gloire, qui le constitue dans
+202	9	une certaine uniformité divine, comme on l'a vu précédemment.
+202	10	Quel est donc, parmi les bienheureux, celui qui voit Dieu le plus par-
+202	11	faitement? C'est celui qui participe davantage à la lumière de gloire.
+202	12	Et quel est celui qui participe davantage à cette ineffable lumière? C'est
+202	13	celui qui a plus de charité : car où il y a plus de charité, il y a plus de
+202	14	désir, et le désir donne en quelque sorte l'aptitude et la disposition de
+202	15	recevoir l'objet désiré. C'est donc la charité plus ou moins grande, qui
+202	16	rend plus ou moins parfaite la vision béatifique.
+202	17	¶Je réponds aux arguments : 1° Dans la parole de saint Jean : « Nous le
+202	18	verrons comme il est, » l'adverbe comme se rapporte à Dieu, et non pas
+202	19	à celui qui voit. Ce texte signifie donc : Nous le verrons tel qu'il est,
+202	20	parce que nous verrons son être même, c'est-à-dire son essence; mais le
+203	0	sens n'est pas : Nous le verrons de la même manière qu'il est lui-même,
+203	1	c'est-à-dire en toute perfection, infiniment.
+203	2	¶2° Cette observation nous donne la réponse au deuxième argument.
+203	3	Une chose ne peut être mieux connue par l'un que par l'autre, dites-
+203	4	vous : cela est vrai si vous parlez de la chose en elle-même, car si on la
+203	5	connoissoit autrement qu'elle n'est on ne la connoîtroit pas; mais si vous
+203	6	parlez de la manière de la connoître, cela est faux, car l'un peut en
+203	7	avoir une connoissance plus complète et plus profonde que l'autre.
+203	8	¶3° L'inégalité de la vision divine n'a pas sa cause dans l'objet vu, parce
+203	9	que tous les bienheureux voient le même objet, c'est-à-dire l'essence in-
+203	10	finie; elle ne prend pas non plus sa source dans les images, parce que le
+203	11	souverain Etre ne se voit pas en figure; elle vient de ce que l'intelli-
+203	12	gence, non pas naturelle, mais glorifiée, possède à des degrés divers la
+203	13	faculté de voir Dieu.
+203	14	ARTICLE VII.
+203	15	Ceux qui voient Dieu par essence le comprennent-ils?
+203	16	¶Il paroît que ceux qui voient Dieu par essence le comprennent.
+203	17	1° Saint Paul écrit, Philipp., III, 2 : « Je poursuis ma course pour com-
+203	18	prendre. » Or il ne poursuivoit pas un vain but; car il ajoute, I Cor.,
+203	19	IX, 26 : « Je ne cours pas au hasard. » Donc il comprit, donc les autres
+203	20	peuvent comprendre également; et c'est pour cela qui'l dit à ses dis-
+203	21	ciples : « Courez de même afin, que vous compreniez aussi. »
+203	22	¶2° Saint Augustin dit, De la vision de Dieu, CXII, 9 : « Nous comprenons
+203	23	une chose quand nous la voyons tout entière, de telle sorte qu'elle n'a
+203	24	rien qui nous reste caché. » Or celui qui voit Dieu par essence, le voit
+204	0	tout entier et rien de lui ne reste caché à sa vue, puisqu'il est simple dans
+204	1	sa nature. Donc ceux qui voient Dieu par essence le comprennent.
+204	2	¶3° Si, donnant le change à ces paroles de saint Augustin, l'on disoit
+204	3	que Dieu est vu tout entier, mais non pas totalement, nous répondrions :
+204	4	Le mot totalement détermine ou la manière dont l'objet est vu, ou la
+204	5	manière dont le sujet voit. S'il détermine la manière dont l'objet est
+204	6	vu, les bienheureux voient Dieu totalement, puisqu'ils le voient comme
+204	7	il est; s'il détermine la manière dont le sujet voit, les bienheureux
+204	8	voient encore Dieu totalement, puisqu'ils le voient selon toute l'énergie
+204	9	de leur intelligence. Donc ceux qui voient Dieu par essence le voient to-
+204	10	talement, donc ils le comprennent.
+204	11	¶Mais il est dit, Jérém., XXXII, 18 : « C'est vous qui êtes le fort, le
+204	12	grand et le puissant; le Seigneur des armées est votre nom. Vous êtes
+204	13	grand dans vos conseils et incompréhensible dans vos pensées. » Donc on
+204	14	ne peut comprendre Dieu (1).
+204	15	¶(Conclusion. — Comme la lumière qui éclaire les bienheureux n'est
+204	16	pas infinie, l'intelligence créée ne peut comprendre Dieu, c'est-à-dire le
+204	17	connoître autant qu'il est connoissable).
+205	0	¶Il faut dire ceci : Il est impossible à tout esprit créé de comprendre
+205	1	Dieu; mais c'est un grand bonheur, comme le dit saint Augustin, de le
+205	2	connoître à quelque degré que ce soit. Deux mots vont le faire voir.
+205	3	Comprendre une chose, c'est la connoître parfaitement; la connoître par-
+205	4	faitement, c'est la connoître autant qu'elle est connoissable. On ne com-
+205	5	prend donc pas une vérité susceptible d'une démonstration scientifique,
+205	6	quand on y donne son assentiment sur des motifs de probabilité : par
+205	7	exemple ce théorème de géométrie : « Le triangle a trois angles égaux à
+205	8	deux angles droits, » on le comprend, quand on l'a saisi, pénétré par
+205	9	démonstration; mais quand on l'admet sur des preuves extrinsèques,
+205	10	d'après l'opinion générale, sur la foi des savants, on ne le comprend pas
+205	11	parce qu'on ne le connoît pas avec toute la perfection qu'il peut être
+205	12	connu. Or il est impossible à l'esprit créé de connoître l'essence divine
+205	13	aussi parfaitement qu'elle peut être connue, et la preuve la voici. Une
+205	14	chose peut être connue autant qu'elle est être; donc Dieu, qui est l'être
+205	15	infini, comme nous l'avons démontré, peut être connu infiniment.
+205	16	Mais l'intelligence créée ne peut le connoître infiniment. En effet, l'intel-
+205	17	ligence créée connoît Dieu plus ou moins parfaitement, selon qu'elle est
+205	18	plus ou moins éclairée par la lumière de gloire; et comme cette lumière.
+205	19	créée elle-même, est reçue dans un esprit créé, elle ne peut être infinie.
+205	20	Donc il est impossible que l'intelligence créée connoisse infiniment
+205	21	l'essence divine, c'est-à-dire il est impossible qu'elle la comprenne.
+205	22	¶Je réponds aux arguments : 1° Le mot comprendre a deux significa-
+206	0	tions. D'abord, employé strictement, proprement, il veut dire contenir,
+206	1	renfermer; et dans ce sens Dieu n'est compris ni par l'intelligence, ni
+206	2	par quoi que ce soit, puisque le fini ne peut le contenir infiniment, de
+206	3	a même manière qu'il est infini. Ensuite comprendre, employé dans une
+206	4	acception plus large, par opposition à poursuivre, à rechercher, signifie
+206	5	dans l'Ecriture sainte atteindre, posséder, et c'est dans ce sens que les
+206	6	bienheureux comprennent Dieu, selon cette parole du Cantique des Can-
+206	7	tiques, III, 4 : « Je l'ai saisi et ne le laisserai pas s'éloigner. » Les paroles
+206	8	citées plus haut, de saint Paul, ne doivent pas se prendre différemment;
+206	9	la compréhension, telle qu'il l'entend, forme un des trois dons de l'âme
+206	10	bienheureuse; elle répond à l'espérance, comme la vision répond à la
+206	11	foi, et la jouissance à la charité. Dans cette terre de larmes et de dou-
+206	12	leurs, tout ce que nous voyons nous ne le possédons pas, car nos regards
+206	13	tombent souvent sur des objets qui sont éloignés de nous par l'espace ou
+206	14	qui se trouvent hors de notre pouvoir; nous ne jouissons pas non plus de
+206	15	toutes les choses que nous possédons, soit qu'elles ne délectent point notre
+206	16	âme, soit qu'elles ne remplissent pas tous nos vœux, parce qu'elles n'en
+206	17	sont pas la fin dernière. Mais dans la bienheureuse patrie, les bienheu-
+206	18	reux ont en Dieu tout cela tout à la fois : d'abord ils voient l'Etre qui
+206	19	réunit la beauté suprême; ensuite ils le possèdent par la vision, comme
+206	20	présent, avec le pouvoir de le voir toujours; enfin ils en jouissent par la
+206	21	possession, comme du dernier objet qui remplit tous leurs désirs.
+206	22	¶2° Si la créature ne comprend pas Dieu, ce n'est pas qu'une partie de
+206	23	l'être infini resté caché à ses regards, mais c'est qu'elle ne le voit point
+206	24	aussi parfaitement qu'il est visible : ainsi, quand on admet sur des preuves
+206	25	extrinsèques une proposition démontrable, on n'en ignore quoi que ce soit,
+206	26	ni le sujet, ni l'attribut, ni la copule; mais il n'en est pas moins vrai qu'on
+206	27	ne la connoît pas autant qu'elle est connoissable. C'est dans ce sens que saint
+206	28	Augustin dit, en définissant la compréhension, les paroles dont nous avons
+207	0	déjà lu une partie : « Nous comprenons une chose quand nous la voyons tout
+207	1	entière, de telle sorte qu'elle n'a rien qui nous reste caché, ou que nous en
+207	2	découvrons les limites et pouvons les circonscrire. » Car alors, quand nous
+207	3	en avons atteint toute la profondeur et toutes les dimensions, nous sommes
+207	4	parvenus au dernier terme de la connoissance qu'elle comporte.
+207	5	¶3° Le mot employé dans l'objection, totalement, détermine la manière
+207	6	dont l'objet est connu. Ce n'est pas, toutefois, que l'objet ne tombe pas
+207	7	tout entier sous la connoissance du sujet; mais le sujet ne connoît pas
+207	8	l'objet avec la même perfection qu'il existe. L'intelligence voit Dieu
+207	9	comme existant et comme connoissable infiniment; mais sa connoissance
+207	10	n'est pas elle-même infinie. Ainsi l'on peut savoir, par des raisons de
+207	11	probabilité, qu'une proposition est démontrable; mais on ne la connoît
+207	12	pas pour autant démonstrativement.
+207	13	ARTICLE VIII.
+207	14	Ceux qui voient Dieu par essence voient-ils tout en lui?
+207	15	¶Il paroît que ceux qui voient Dieu par essence voient tout en lui.
+207	16	1° Saint Grégoire dit, Dial., IV, 33 : « Qu'est-ce que ne voient pas ceux
+207	17	qui voient celui qui voit tout? » Or Dieu voit tout; donc ceux qui voient
+207	18	Dieu voient tout.
+207	19	¶2° Qui voit un miroir, voit tout ce qui s'y réfléchit. Or tout ce qui se
+207	20	fait et tout ce qui peut se faire se réfléchit en Dieu comme dans un
+207	21	miroir, car il connoît tout en lui-même. Qui donc voit Dieu, voit tout
+207	22	ce qui est et tout ce qui peut être.
+207	23	¶3° Celui qui connoît le plus peut connoître le moins, comme le dit
+208	0	Aristote. Or toutes les choses que fait et peut faire Dieu sont moins que
+208	1	son essence. Donc celui qui connoît l'essence de Dieu peut connoître
+208	2	tout ce qu'il fait et peut faire.
+208	3	¶4° La créature raisonnable désire naturellement de tout savoir : donc si
+208	4	elle ne savoit pas tout par cela même qu'elle voit Dieu, ses désirs natu-
+208	5	rels ne seroient jamais satisfaits et la vision béatifique ne la rendroit pas
+208	6	heureuse, ce qui répugne. Donc celui qui voit Dieu sait tout.
+208	7	¶Mais les anges voient Dieu par essence, et cependant ils ne savent pas
+208	8	tout. En effet, les anges inférieurs sont instruits par les anges supérieurs,
+208	9	comme le dit l'Aréopagite, Hiér. cél., VII; et les anges supérieurs ne
+208	10	connoissent eux-mêmes ni les futurs contingents, ni les pensées des
+208	11	cœurs, puisque cette connoissance n'appartient qu'à Dieu. Donc ceux
+208	12	qui voient Dieu ne voient pas tout.
+208	13	¶(Conclusion. — Puisque l'intelligence créée ne comprend pas Dieu,
+208	14	elle ne voit point en lui tout ce qu'il fait ou peut faire; mais elle y voit
+208	15	plus ou moins de choses, selon qu'elle le voit plus ou moins parfaitement).
+208	16	¶Il faut dire ceci : L'intelligence créée ne voit point, par cela seul qu'elle
+208	17	voit Dieu, tout ce qu'il fait ou peut faire. Une chose évidente, c'est qu'on
+208	18	voit les choses en Dieu comme elles y sont. Or les choses sont en Dieu
+208	19	comme les effets sont virtuellement dans leur cause; donc on voit toute
+208	20	chose en Dieu comme on voit les effets dans leur cause. Mais il n'est pas
+208	21	moins clair, d'un autre côté, que mieux on connoît une cause, plus on
+208	22	y découvre d'effets : posez un principe démonstratif, aussitôt l'esprit
+209	0	supérieur en saisira les conséquences; mais vous serez obligé de les mon-
+209	1	trer, les unes après les autres, à l'esprit peu pénétrant. Ainsi, pour com-
+209	2	prendre dans toute leur étendue tous les effets d'une cause, il faut com-
+209	3	prendre cette cause totalement. Or l'intelligence créée ne peut, ainsi que
+209	4	nous l'avons démontré, comprendre totalement Dieu; donc elle ne connoît
+209	5	point, en le voyant, tout ce qu'il fait ou peut faire, car autrement elle
+209	6	comprendroit sa puissance; mais elle connoît un plus ou moins grand
+209	7	nombre de ses œuvres, selon qu'elle le voit plus ou moins parfaitement.)
+209	8	¶Je réponds aux arguments : 1° Sans doute, et c'est là ce que veut dire
+209	9	saint Grégoire, Dieu contient et reflète tout; mais pour connoître tout ce
+209	10	qu'il renferme, il ne suffit pas de le voir, il faudroit le comprendre.
+209	11	¶2° Celui qui voit un miroir ne voit point par cela même tous les objets
+209	12	qu'il réfléchit, à moins qu'il ne l'embrasse du regard tout entier.
+209	13	¶3° Assurément voir Dieu, c'est plus que de voir tout le reste; mais
+209	14	voir Dieu et tout en lui, c'est aussi plus que de le voir seulement avec
+209	15	une partie de ses effets. Déjà nous avons montré qu'on connoît plus ou
+209	16	moins de choses en Dieu, selon qu'on le voit plus ou moins parfaitement.
+209	17	¶4° La créature raisonnable désire naturellement de connoître les choses
+209	18	qui peuvent perfectionner son intelligence. Or quelles sont ces choses?
+209	19	Ce sont les genres, les espèces et les raisons des êtres, précisément ce
+209	20	qu'elles voient en contemplant l'essence divine. Mais les êtres individuels,
+209	21	leurs pensées et leurs actions, bien moins encore les choses purement
+209	22	possibles, tout cela ne concourt point au perfectionnement de son intel-
+209	23	ligence et n'excite pas les désirs naturels de son cœur. Et quand elle ne
+209	24	connoîtroit que Dieu seul, la source et le principe de tout être et de toute
+210	0	vérité, elle ne désireroit point de plus grandes connoissances, ses vœux
+210	1	seroient accomplis et sa félicité sans partage. « Malheureux, s'écrie saint
+210	2	Augustin, Confess., V, 4, malheureux qui sait toutes les choses finies
+210	3	sans vous connoître, ô mon Dieu; mais heureux qui vous connoît sans
+210	4	savoir les choses finies! Quant à celui qui vous connoît et sait ces choses,
+210	5	il n'est pas heureux par elles, c'est par vous seulement qu'il est heureux. »
+210	6	ARTICLE IX.
+210	7	Ceux qui voient Dieu dans son essence voient-ils les choses en lui par des images?
+210	8	¶Il paroît que ceux qui voient Dieu dans son essence voient les choses
+210	9	en lui par des images. 1° La connoissance s'opère par assimilation entre
+210	10	le connoissant et le connu; de sorte que l'intelligence devient l'objet in-
+210	11	telligible quant à l'acte, de même que le sentiment est l'objet sensible
+210	12	sous le même rapport, puisqu'il est informé par sa similitude, comme la
+210	13	pupille l'est par la similitude de la couleur. Donc ceux qui voient les
+210	14	choses en Dieu les voient par leur image.
+210	15	¶2° Les choses que nous avons vues, nous les retenons dans notre mé-
+210	16	moire : ainsi l'apôtre saint Paul, qui avoit contemplé l'essence de Dieu,
+210	17	se souvenoit après son extase, comme le remarque saint Augustin, de
+210	18	plusieurs choses qui lui avoient été manifestées; car il dit de lui-même,
+210	19	II Cor., XII, 4 : « Il entendit des paroles secrètes qu'il n'est pas permis à
+210	20	l'homme de proférer. » Or saint Paul n'auroit pu se rappeler ces choses,
+210	21	s'il n'en avoit pas conservé l'image dans son esprit; et il n'auroit pu en
+211	0	conserver l'image dans son esprit, s'il ne les avoit pas vues par simili-
+211	1	tude dans l'essence divine. Donc, etc.
+211	2	¶Mais on voit par une seule image et le miroir et les objets qu'il ré-
+211	3	fléchit. Or toute chose se voit en Dieu comme dans un miroir intelli-
+211	4	gible. Si donc on ne voit pas Dieu par image, mais par son essence, on
+211	5	ne voit pas non plus les choses en lui par images ou ressemblances.
+211	6	¶(Conclusion. — Ceux qui voient Dieu ne voient pas les choses en lui
+211	7	par des images, mais par l'essence divine unie à leur intelligence.
+211	8	¶Il faut dire ceci : Les bienheureux ne voient point les choses en Dieu
+211	9	par des images, mais par l'essence divine unie à leur intelligence. Une
+211	10	chose est connue par cela que sa ressemblance est dans celui qui la con-
+211	11	noît. Or, comme deux choses semblables à une troisième sont semblables
+211	12	entre elles, l'intelligence peut avoir de deux manières la ressemblance
+211	13	d'un objet intelligible : d'abord immédiatement, quand elle reçoit son
+211	14	image sans intermédiaire, et dans ce cas elle connoît l'objet en lui-même;
+211	15	ensuite médiatement, quand elle reçoit son image d'une autre chose qui
+211	16	le représente, et dans cette hypothèse elle connoît l'objet non pas en lui-
+211	17	même, mais pour ainsi dire dans son représentant. Car autre chose est
+211	18	de connoître tel ou tel homme personnellement, autre chose de le con-
+211	19	noître par son portrait. Ainsi voir les choses par les ressemblances qu'elles
+211	20	ont dans notre esprit, c'est les voir en elles-mêmes, dans leur nature;
+211	21	mais les voir dans les ressemblances qu'elles ont en Dieu, c'est les voir
+211	22	dans leur première cause, et ces deux sortes de connoissances diffèrent
+211	23	l'une de l'autre. Concluons donc que les bienheureux ne voient pas les
+211	24	choses par des images, mais par l'essence infinie présente à leur intelli-
+211	25	gence, de la même manière qu'ils voient Dieu.
+212	0	¶Je réponds aux arguments : 1° L'intelligence créée s'assimile, par la
+212	1	vision béatifique, à ce qu'elle voit en Dieu; car elle est unie à l'essence
+212	2	infinie, dans laquelle préexistent les ressemblances de toute chose.
+212	3	¶2° Il y a des facultés de l'entendement qui peuvent créer de nouvelles
+212	4	images avec celles qu'elles ont reçues des objets extérieurs : ainsi l'ima-
+212	5	gination se forme, à l'aide des idées de montagne et d'or, l'idée de mon-
+212	6	tagne d'or; ainsi l'intelligence construit, sur les notions du genre et de
+212	7	la différence, la notion de l'espèce; ainsi nous concevons, par la vue
+212	8	d'un portrait, la ressemblance de celui qu'il représente. Saint Paul pou-
+212	9	voit donc se former, d'après la vision de l'essence divine, les images des
+212	10	choses qu'il avoit contemplées dans leur première source, et conserver
+212	11	ces images dans son esprit après son ravissement. Toutefois la vision
+212	12	qui saisit les choses dans des images formées par les facultés de l'enten-
+212	13	dement, diffère de la vision qui les perçoit dans l'essence de Dieu (1).
+213	0	ARTICLE X.
+213	1	Ceux qui jouissent de la vision béatifique voient-ils simultanément tout ce qu'ils
+213	2	voient dans l'essence divine?
+213	3	¶Il paroît que ceux qui jouissent de la vision béatifique ne voient pas
+213	4	simultanément tout ce qu'ils voient dans l'essence divine. 1° Selon le
+213	5	Philosophe, on peut savoir plusieurs choses en même temps, mais on ne
+213	6	peut en percevoir qu'une à la fois. Or les choses qu'on voit en Dieu, on
+213	7	les perçoit, puisque Dieu lui-même est perçu par l'intelligence. Donc on
+213	8	ne peut voir en Dieu plusieurs choses simultanément.
+213	9	¶2° Saint Augustin dit, Gen., VIII, 23 : « Dieu meut les créatures spi-
+214	0	rituelles par le temps, » c'est-à-dire par la pensée et par les affections.
+214	1	Or, sous le nom de créatures spirituelles, nous devons entendre ici les
+214	2	anges qui voient Dieu. Donc les bienheureux voient successivement les
+214	3	choses dans l'essence divine, puisque le temps emporte succession.
+214	4	¶Mais saint Augustin dit dans un autre endroit, Trin., XXV, 16 :
+214	5	« Nos pensées ne seront point mobiles, allant et venant d'une chose à
+214	6	une autre; mais nous verrons en même temps d'une seule vue, tous les
+214	7	objets qui formeront nos connoissances. »
+214	8	¶(Conclusion. — Tout ce qu'on voit dans le Verbe, on ne le voit pas
+214	9	d'une manière successive, mais simultanément.)
+214	10	¶Il faut dire ceci : On voit les choses dans le Verbe toutes à la fois, et
+214	11	non pas les unes après les autres : deux mots vont faire comprendre cette
+214	12	proposition. Nous ne pouvons percevoir, il est vrai, plusieurs choses si-
+214	13	multanément lorsque nous les concevons sous plusieurs idées : car l'intel-
+214	14	ligence ne peut prendre en même temps la forme d'images différentes,
+215	0	pas plus qu'un corps ne peut recevoir à la fois différentes figures; mais
+215	1	quand nous concevons plusieurs choses sous une seule idée générale, nous
+215	2	les percevons par le même acte de l'entendement. Soient pour exemple
+215	3	les diverses parties d'un tout : si elles se présentent à nous séparément,
+215	4	revêtues d'idées particulières, nous les percevons les unes après les autres;
+215	5	mais si elles s'offrent à notre esprit dans un point de vue général, comme
+215	6	ensemble organique, nous les percevons toutes à la fois. Or nous avons
+215	7	montré qu'on voit les choses en Dieu non pas séparément, à l'aide d'i-
+215	8	mages multiples, mais dans un seul regard, par l'essence divine; on les
+215	9	voit donc simultanément, et non d'une manière successive.
+215	10	¶Je réponds aux arguments : 1° Nous ne percevons qu'une chose à la
+215	11	fois : cela est vrai, si l'on veut dire que nous ne percevons qu'une idée
+215	12	par le même acte de l'intelligence; mais cela est faux, si l'on prétend
+215	13	que nous ne saisissons pas plusieurs choses à l'aide d'une seule idée. Ainsi
+215	14	nous concevons sous l'idée d'homme l'animal et l'être raisonnable, sous
+215	15	l'idée de maison les murs et le toit.
+215	16	¶2° Dans l'ordre naturel, lorsque les anges connoissent les choses par
+215	17	les différentes images qu'elles impriment dans leur être spirituel, ils ne
+215	18	les connoissent pas simultanément; et c'est dans ce sens qu'ils sont mus
+215	19	intellectuellement par le temps; mais lorsqu'ils voient les choses dans
+215	20	l'essence divine, ils les voient toutes à la fois dans le même instant.
+215	21	ARTICLE XI.
+215	22	L'homme peut-il voir dans cette vie Dieu par essence?
+215	23	¶Il paroît que l'homme peut voir, dans cette vie, Dieu par essence.
+215	24	1° Jacob dit, Gen., XXXII, 30 : « J'ai vu Dieu face à face. » Or voir Dieu
+215	25	face à face, c'est le voir par essence, comme le montre cette parole de
+215	26	saint Paul, I Cor., XIII, 12 : « Nous le voyons maintenant comme dans
+216	0	un miroir et en énigme, mais nous le verrons alors face à face. » Donc
+216	1	on peut voir Dieu dans cette vie par essence.
+216	2	¶2° Le Seigneur dit de Moïse, Nomb., XII, 8 : « Je lui parle de bouche à
+216	3	bouche. » Or celui à qui le Seigneur parle de bouche à bouche, et qui
+216	4	parle par conséquent lui-même au Seigneur, le voit clairement, sans
+216	5	voile ni figure. Mais c'est là précisément voir Dieu par essence; donc
+216	6	l'homme peut voir Dieu par essence dans l'état de la vie présente.
+216	7	¶3° Ce par quoi nous voyons et jugeons les choses, nous le voyons dans
+216	8	sa nature. Or nous voyons et jugeons les choses en Dieu; car saint Au-
+216	9	gustin dit, Conf., XII, 25 : « Si nous voyons tous deux que la vérité se
+216	10	trouve dans vos paroles et dans les miennes, en quoi, je vous prie, le
+216	11	voyons-nous? Nous ne le voyons ni vous en moi, ni moi en vous; mais
+216	12	nous le voyons dans cette immuable vérité qui est au-dessus de nos
+216	13	esprits. » Et dans un autre endroit, De la vraie Relig., XIII : « Nous ju-
+216	14	geons de tout d'après la vérité divine. » Et encore, De la Trin., II, 2 :
+216	15	« La raison doit juger des choses corporelles par les idées spirituelles
+216	16	et éternelles, qui, si elles n'étoient au-dessus de l'esprit humain,
+216	17	ne seroient certes pas immuables. » Donc nous voyons Dieu dès
+216	18	cette vie.
+216	19	¶4° Le même évêque d'Hippone dit en outre, Gen., XII, 25 : « L'intel-
+216	20	ligence voit les choses qui sont essentiellement dans l'âme. » Or l'intel-
+216	21	ligence voit ces choses, non pas à l'aide d'images, mais par leur essence,
+216	22	comme saint Augustin le remarque lui-même. Puis donc que Dieu est
+216	23	essentiellement dans notre âme, nous le voyons par essence.
+216	24	¶Mais nous lisons dans l'Exode, XXXIII, 20 : L'homme ne me verra
+217	0	pas pendant qu'il vivra; » et voici comment la Glose interprète ces pa-
+217	1	roles : « Tant que l'homme vit de cette vie mortelle, il peut voir Dieu
+217	2	par certaines images, mais il ne peut le voir par sa nature même (1). »
+217	3	¶(Conclusion. — L'homme pur et simple ne peut voir, dans cette vie
+217	4	mortelle, Dieu par essence.)
+217	5	¶Il faut dire ceci : L'homme pur et simple ne peut voir l'essence de Dieu
+217	6	tant que son âme n'est pas dépouillée de cette enveloppe périssable. La
+217	7	raison en est dans ce que nous avons établi plus haut, que la connois-
+217	8	sance suit la nature du connoissant. Or notre âme, aussi longtemps que
+217	9	nous vivons de cette vie terrestre, a son être dans la matière; elle ne
+217	10	peut donc connoître naturellement que les choses qui ont aussi leur forme
+217	11	dans la matière, ou qui peuvent être connues par des formes maté-
+217	12	rielles. Eh bien, n'est-il pas évident que l'essence divine ne peut être
+217	13	connue par les choses corporelles; car, nous l'avons montré, voir Dieu
+218	0	dans des images créées, ce n'est pas voir son essence. L'âme humaine ne
+218	1	peut donc, tant qu'elle vit selon la vie présente, voir Dieu par essence.
+218	2	En voici une nouvelle raison : plus notre âme se dégage des choses cor-
+218	3	porelles, plus elle devient capable de saisir les choses spirituelles; c'est
+218	4	dans les songes et lorsqu'elle est pour ainsi dire séparée des sens, qu'elle
+218	5	perçoit le plus souvent les manifestations de la vérité divine et les révé-
+218	6	lations de l'avenir. On conçoit donc qu'elle ne puisse, tant qu'elle exerce
+218	7	ses facultés par les organes, s'élever jusqu'à l'essence suprême, la plus
+218	8	haute des choses intelligibles.
+218	9	¶Je réponds aux arguments : 1° L'expression biblique voir Dieu signifie,
+218	10	d'après Denys le Philosophe, voir des yeux du corps ou par la force de
+218	11	l'imagination certaines figures qui représentent l'Être suprême. Lors
+218	12	donc que Jacob dit : « J'ai vu le Seigneur face à face, » il ne veut pas
+218	13	dire qu'il a vu son essence infinie, mais quelque image qui le représen-
+218	14	toit. Et c'est effectivement de cette manière, comme nous l'expliquerons
+218	15	plus tard, que l'homme le contemple dans la vision prophétique, quand
+218	16	il reçoit de sa bouche la révélation de ses mystères et de ses volontés.
+218	17	Toutefois, la parole dont il s'agit présente encore un autre sens; elle peut
+219	0	signifier que le bienheureux patriarche a vu, des yeux de l'esprit, le
+219	1	Créateur plus parfaitement que les hommes ne le voient dans l'état ordi-
+219	2	naire (1).
+219	3	¶2° De même que Dieu produit miraculeusement, dans les organes
+219	4	corporels, des effets qui dépassent la nature : de même il peut, dans
+219	5	l'homme qui vit encore de la vie présente, mais qui ne fait point usage
+219	6	des sens, élever l'âme au-dessus de sa sphère naturelle et lui donner la
+219	7	vision de son essence adorable. Saint Augustin dit, De la vis. de Dieu, II,
+219	8	que cette merveille a été opérée dans Moïse et dans saint Paul qui furent
+219	9	les précepteurs de deux peuples, l'un des Juifs et l'autre des Gentils. Nous
+219	10	reviendrons sur ce sujet, quand nous parlerons du ravissement de l'Apôtre.
+219	11	¶3° On dit que nous voyons et jugeons tout en Dieu, parce nous
+219	12	recevons de lui la céleste clarté qui éclaire notre intelligence. La raison
+219	13	naturelle est elle-même une participation de la lumière divine de même
+219	14	que la lumière physique est une émanation du soleil. Saint Augustin
+219	15	dit lui-même, Sol., I, 8 : « On ne peut voir les objets des sciences, quand
+219	16	ils ne sont point éclairés par leur soleil naturel, » c'est-à-dire par Dieu.
+219	17	Mais comme il n'est pas nécessaire de voir la substance du soleil pour
+219	18	voir les objets des yeux du corps, il n'est pas nécessaire non plus de voir
+219	19	l'essence de Dieu pour voir les êtres des yeux de l'esprit.
+219	20	¶4° L'intelligence voit les choses qui sont essentiellement dans l'âme,
+219	21	comme les choses intelligibles sont dans l'entendement. Mais si Dieu est
+219	22	essentiellement dans l'âme des bienheureux, il est dans notre âme par
+219	23	sa présence, par son essence et par sa puissance :
+220	0	ARTICLE XII.
+220	1	Pouvons-nous connoître Dieu dans cette vie par la raison naturelle?
+220	2	¶Il paroît que nous ne pouvons connoître Dieu, dans cette vie, par la raison
+220	3	naturelle. 1° Boëce dit, Cons., V., 4 : « La raison ne saisit point les formes
+220	4	simples. » Or Dieu est par excellence, comme nous l'avons montré plus
+220	5	haut, la forme simple. Donc la raison ne peut parvenir à sa connoissance.
+220	6	¶2° L'âme ne connoît rien par la lumière naturelle, comme le dit
+220	7	Aristote, sans image sensible. Or nous ne pouvons avoir de Dieu, puis-
+220	8	qu'il est incorporel, aucune image sensible. Donc nous ne pouvons con-
+220	9	noître Dieu par la lumière naturelle.
+220	10	¶3° Les connoissances qui s'acquièrent par la raison naturelle sont com-
+220	11	munes, ainsi que la nature elle-même, aux bons et aux méchants. Or
+220	12	les bons seuls connoissent Dieu, car saint Augustin dit, De la Trin., I, 2 :
+220	13	« La foible vue de l'esprit humain n'est point fixée par cette précieuse
+220	14	lumière, quand la justice de la foi ne l'a pas purifiée. » Donc nous ne
+220	15	pouvons connoître Dieu par la raison naturelle.
+220	16	¶Mais on lit dans saint Paul, Rom., I, 19 : « Ce qui est connu de Dieu
+220	17	est manisfesté en eux; » c'est-à-dire ce qu'on peut connoître de Dieu par
+220	18	la raison naturelle a été manisfesté aux Gentils (1).
+220	19	¶(Conclusion. — Nous pouvons connoître Dieu dans cette vie par la lu-
+220	20	mière naturelle, non pas tel qu'il est en lui-même, mais comme la cause
+220	21	première et éminente de toute chose.)
+220	22	¶Il faut dire ceci : Nos connoissances naturelles prennent leur origine
+221	0	dans les sens (1). Elles s'étendent donc aussi loin que les choses sensibles
+221	1	peuvent conduire la raison, mais elles ne vont pas au delà. Or les choses
+221	2	sensibles ne peuvent conduire la raison jusqu'à la connoissance de l'essence
+221	3	divine. En effet, les créatures visibles, œuvres du souverain Être, n'é-
+221	4	galent point l'énergie qui les a produites; elles ne peuvent donc révéler
+221	5	toute la puissance de Dieu, ni par conséquent manifester son essence
+221	6	infinie : mais comme elles en dépendent ainsi que l'effet dépend de la
+221	7	cause, elles attestent son existence et nous font connoître les attributs qu'il
+221	8	possède comme cause première surpassant tout ce qu'il a fait. Nous con-
+221	9	noissons donc par la raison naturelle, d'abord que Dieu a des rapports
+221	10	nécessaires avec les créatures, c'est-à-dire qu'il est leur cause première;
+221	11	ensuite qu'il en diffère essentiellement, c'est-à-dire qu'il n'est rien de ce
+221	12	qu'il a fait; enfin qu'il en est séparé, non par infériorité, mais par
+221	13	suréminence.
+221	14	¶Je réponds arguments : 1° La raison ne saisit pas la forme simple,
+221	15	de telle sorte qu'elle en connoisse l'essence; mais elle la perçoit suffisam-
+221	16	ment pour en connoître l'existence.
+221	17	¶2° La raison connoît Dieu naturellement, par les images sensibles de
+221	18	ses effets.
+221	19	¶3° Les bons seuls peuvent connoître Dieu par son essence, car c'est un
+221	20	effet de la grâce; mais les méchants peuvent le connoître, comme les bons,
+221	21	par la raison naturelle. C'est pourquoi saint Augustin dit, Rétract., 1, 4 :
+221	22	« Je n'approuve pas la parole que j'ai prononcée dans un discours :
+221	23	» ô Dieu, vous avez voulu que les purs connoissent seuls la vérité;
+222	0	car on pourroit me répondre qu'il y a des hommes impurs qui con-
+222	1	noissent plusieurs vérités » par la lumière naturelle de la raison.
+222	2	ARTICLE XIII.
+222	3	L'homme connoît-il Dieu plus parfaitement par la grâce que par la raison naturelle?
+222	4	¶Il paroît que l'homme ne connoît pas Dieu plus parfaitement par la
+222	5	grâce que par la raison naturelle. 1° Denys le Philosophe dit, Théol.
+222	6	myst., I, 1 : « Dans cette vie, celui qui est uni le plus parfaitement à
+222	7	Dieu, lui est uni comme à quelque chose d'inconnu. » Or nous pouvons
+222	8	nous unir à Dieu de cette manière par la raison naturelle; donc nous ne
+222	9	connoissons pas Dieu plus parfaitement par la grâce que par la raison.
+222	10	¶2° Comme la raison naturelle ne peut nous donner la connoissance des
+222	11	choses divines sans images sensibles, de même la grâce ne le peut non
+222	12	plus; car l'Aréopagite dit, Hiér. cél., I : « Il est impossible que nous
+222	13	voyions briller la lumière divine, autrement qu'entourée de voiles mysté-
+222	14	rieux. Donc nous ne connoissons pas mieux Dieu par la grâce que par la
+222	15	raison naturelle.
+222	16	¶3° La grâce donne à l'intelligence la foi en Dieu. Or la foi n'est pas une
+222	17	connoissance; car saint Grégoire dit, Hom., XVI : « On a la foi des choses
+222	18	que l'on ne voit pas, mais on n'en a pas la connoissance. » Donc la grâce
+222	19	ne donne pas une connoissance spéciale de Dieu.
+222	20	¶Mais saint Paul dit, I Cor., II, 8 et 10 : « Dieu nous a révélé par son
+223	0	Esprit.... ce qu'aucun prince de ce siècle n'a connu. » Par « Prince de
+223	1	ce siècle, » la Glose entend les philosophes.
+223	2	¶(Conclusion. — L'homme connoît Dieu, dans cette vie, plus parfaite-
+223	3	ment par la grâce que par la raison naturelle.)
+223	4	¶Il faut dire ceci : Nous avons une plus parfaite connoissance de Dieu
+223	5	par la grâce que par la raison, et la preuve la voici. Les connoissances
+223	6	naturelles demandent deux choses : les images qui viennent des objets
+223	7	sensibles, et l'intelligence qui tire de ces images des conceptions intelli-
+223	8	gibles. Or la révélation de la grâce aide la connoissance sous ces deux
+223	9	rapports. D'abord elle fortifie l'intelligence par l'infusion de la lumière
+223	10	céleste; ensuite elle forme souvent dans l'imagination des images qui
+223	11	traduisent les choses divines avec plus de fidélité que les images reçues
+223	12	naturellement des objets sensibles : on le voit clairement dans les visions
+223	13	prophétiques. D'ailleurs la vertu d'en haut produit quelquefois des
+223	14	signes, ou même des paroles qui expriment les vérités surnaturelles;
+223	15	ainsi l'Esprit-Saint parut sous la forme de colombe dans le baptême de
+223	16	Jésus, et le Père fit entendre sa voix, disant, Matth. III, 17 : « Celui-ci
+223	17	est mon Fils bien-aimé. »
+223	18	¶Je réponds aux arguments : 1° Bien que la révélation de la grâce ne
+223	19	dévoile point Dieu dans son essence et qu'elle nous attache à lui comme
+223	20	à quelque chose d'inconnu, cependant elle nous le fait connoître plus
+223	21	parfaitement que la simple raison, soit parce qu'elle nous manifeste les
+223	22	plus excellentes de ses œuvres, soit parce qu'elle nous révèle seule quel-
+223	23	ques-uns de ses attributs, par exemple son unité dans trois personnes.
+223	24	¶2° Les images sensibles, qu'elles soient fournies par les sens dans l'ordre
+224	0	naturel ou formées dans l'imagination par la vertu supérieure, donnent
+224	1	des connoissances d'autant plus parfaites, que l'intelligence est éclairée
+224	2	par une plus vive lumière. Ainsi la révélation qui manifeste ses ensei-
+224	3	gnements par des images, nous fait connoître Dieu d'une manière plus
+224	4	complète, parce qu'elle répand la lumière divine dans nos âmes.
+224	5	¶3° La foi est une certaine connoissance, en tant qu'elle attache l'intel-
+224	6	ligence à un objet connoissable. Toutefois cet attachement ne vient pas
+224	7	de la vision de celui qui croit, mais de la vision de celui à qui l'on croit.
+224	8	Puis donc que la foi n'a pas la vision, elle ne renferme pas cette sorte
+224	9	de connoissance qui appartient à la science; car la science attache à l'ob-
+224	10	jet par la vue et l'intelligence des premiers principes (1).
+225	0	QUESTION XIII.
+225	1	Des noms de Dieu.
+225	2	¶Après avoir parlé de la connoissance que nous avons de Dieu, nous
+225	3	devons traiter des noms qui nous servent à l'exprimer; car nous nom-
+225	4	mons les choses selon que nous les connoissons,
+225	5	¶Douze questions se présentent sur ce sujet : 1° Pouvons-nous nommer
+225	6	Dieu? 2° Y a-t-il des noms qui expriment la substance de Dieu? 3° Y a-t-il
+225	7	des noms qui se disent de Dieu dans le sens propre? 4° Y a-t-il des noms
+225	8	de Dieu qui soient synonymes? 5° Y a-t-il des noms qui se disent univo-
+225	9	quement de Dieu et des créatures? 6° Les mêmes noms se disent-ils pri-
+225	10	mitivement de Dieu ou des créatures? 7° Y a-t-il des noms qui se disent
+225	11	de Dieu sous une idée de temps? 8° Le nom Dieu exprime-t-il la nature
+225	12	ou les opérations de l'Être suprême? 9° Le nom Dieu peut-il être com-
+225	13	muniqué aux créatures? 10° Le nom Dieu se dit-il univoquement de
+225	14	l'Être appelé Dieu par nature et des êtres appelés dieux par participation
+225	15	ou par erreur? 11° Le nom Celui qui est est-il avant tous le nom propre
+225	16	de Dieu? 12° Peut-on former sur Dieu des propositions affirmatives?
+225	17	ARTICLE I.
+225	18	Y a-t-il quelque nom qui convienne à Dieu?
+225	19	¶Il paroît qu'il n'y a point de nom qui convienne à Dieu. 1° On lit dans
+225	20	l'Aréopagite, Noms div., I. « Il n'a ni nom, ni désignation. » Et les
+225	21	Proverbes disent, XXX, 4 : « Quel est son nom et quel le nom de son Fils? »
+226	0	¶2° Tout nom a un sens abstrait ou un sens concret. Or les noms qui
+226	1	ont un sens concret ne conviennent pas à Dieu, puisqu'ils dénomment
+226	2	des êtres composés; les noms qui ont un sens abstrait ne lui convien-
+226	3	nent pas non plus, puisqu'ils ne désignent pas un être parfait et subsis-
+226	4	tant. Donc aucun ne convient à Dieu.
+226	5	¶3° Les substantifs dénotent la substance avec la qualité; les verbes et
+226	6	les participes expriment l'action avec le temps; les pronoms rappellent
+226	7	l'objet avec indication ou relation. Or Dieu ne renferme ni l'idée de qua-
+226	8	lité, ni la succession du temps; d'ailleurs il ne peut être désigné avec
+226	9	indication, puisqu'on ne le voit pas; ni avec relation, puisque les re-
+226	10	latifs doivent avoir pour antécédent les mots que nous venons de voir
+226	11	qu'il rejette. Donc on ne peut attribuer à Dieu ni substantif, ni verbe,
+226	12	ni participe, ni pronom; donc on ne peut le nommer d'aucune manière.
+226	13	¶Mais on lit dans l'Exode, XV, 4 : « Le Seigneur s'est fait voir comme
+226	14	un guerrier invincible, le Tout-Puissant est son nom. »
+226	15	¶(Conclusion. — Puisque nous ne connoissons pas Dieu dans cette vie
+226	16	selon ce qu'il est en lui-même, mais comme le principe suréminent de
+226	17	toute chose, nous pouvons lui donner des noms qui expriment cette qua-
+226	18	lité, mais nous ne pouvons lui en donner qui expriment d'une manière
+226	19	adéquate son essence infinie.)
+226	20	¶Il faut dire ceci : D'après Aristote, les mots sont les signes des idées,
+226	21	et les idées les images des choses, si bien que les mots ne se rapportent
+226	22	aux choses que par l'intermédiaire des idées. De là il suit que nous nom-
+226	23	mons les êtres d'après la connoissance que nous en avons. Or nous avons
+227	0	démontré que, dans cette vie, nous ne connoissons pas Dieu par son
+227	1	essence, mais par les créatures, sous l'idée de première cause, à l'aide
+227	2	de l'affirmation et de la négation. Nous pouvons donc le nommer d'après
+227	3	les créatures, mais les noms que nous lui donnons ne le désignent pas
+227	4	lui-même en exprimant son essence, comme le nom homme, par exemple,
+227	5	exprime l'essence de l'être qu'il désigne, puisqu'il en renferme la défi-
+227	6	nition et que la définition n'a d'autre but que de faire ressortir la nature
+227	7	des choses.
+227	8	¶Je réponds aux arguments : 1° On dit que Dieu n'a pas de nom ou qu'il
+227	9	est au-dessus de tout nom, parce que son essence surpasse tout ce que
+227	10	nous pouvons concevoir par la pensée et exprimer par la parole.
+227	11	¶2° Comme c'est par les créatures que nous connoissons l'Être suprême
+227	12	et que nous le nommons, les noms que nous lui donnons le désignent
+227	13	selon des idées fournies par les créatures matérielles, dont nous avons
+227	14	naturellement la connoissance. Et puisque, d'une part, tout ce que ces
+227	15	créatures ont de complet et de subsistant est composé; puisque, d'une
+227	16	autre part, leur forme n'est rien de complet ni de subsistant, mais plutôt
+227	17	ce par quoi elles ont une existence déterminée : de là les noms que nous
+227	18	employons pour désigner les choses complètes et subsistantes ont une
+227	19	signification concrète, propre aux choses composées; et ceux que nous
+227	20	déclinons pour signifier les formes simples, n'indiquent point des êtres
+227	21	subsistants, mais ce par quoi ils existent de telle ou telle manière, comme
+227	22	blancheur dénote ce qui fait qu'un corps est blanc. Puis donc que Dieu
+227	23	est simple tout ensemble et subsistant, nous lui donnons des noms abs-
+227	24	raits pour désigner sa simplicité, et des noms concrets pour exprimer
+227	25	sa subsistance et sa perfection; mais ces deux sortes de noms sont infi-
+228	0	niment au-dessous de sa nature, comme la connoissance que nous en
+228	1	avons dans cette vie.
+228	2	¶3° Exprimer la substance avec sa qualité, c'est exprimer le suppôt avec
+228	3	sa nature ou avec la forme dans laquelle il subsiste. Si donc nous pouvons,
+228	4	comme on l'a vu tout à l'heure, appliquer à Dieu des mots concrets pour
+228	5	désigner sa subsistance et sa perfection, pourquoi ne pourrions-nous lui
+228	6	attribuer des noms qui signifient la substance avec la qualité? les verbes
+228	7	et les participes qui renferment une idée de temps, nous les appliquons
+228	8	à Dieu parce que le temps est compris dans l'éternité. Car, de même que
+228	9	nous ne pouvons percevoir ni exprimer la simple subsistance que par les
+228	10	êtres composés, de même nous ne pouvons concevoir ni désigner l'éter-
+228	11	nité simple que par le temps, et tout cela parce que notre intelligence ne
+228	12	connoît naturellement que les choses temporelles et composées. Quant
+228	13	aux pronoms démonstratifs, nous les employons à l'égard de Dieu, non
+228	14	pas que nous voyions cet être spirituel des yeux du corps, mais parce que
+228	15	nous le voyons des yeux de l'intelligence et le démontrons à l'âme. Enfin
+228	16	comme nous nous servons, toujours en parlant de Dieu, des substantifs,
+228	17	des verbes, des participes et des pronoms démonstratifs, nous pouvons
+228	18	nous servir aussi des mots qui les remplacent, des pronoms relatifs.
+228	19	ARTICLE II.
+228	20	Y a-t-il des noms qui expriment la substance de Dieu?
+228	21	¶Il paroît qu'il n'y a pas de nom qui exprime la substance de Dieu.
+228	22	¶1° Saint Jean Damascène dit, De la foi orth., I, 4 : « Aucun des noms
+229	0	qui se disent de Dieu n'exprime ce qu'il est; mais ils révèlent tous ce
+229	1	qu'il n'est pas, ou ses rapports avec les créatures, ou ses attributs essen-
+229	2	tiels, ou ses opérations. »
+229	3	¶2° L'Aréopagite dit aussi, Des noms div., I : « Tous les noms que les
+229	4	saints docteurs emploient pour faire connoître et pour louer Dieu, ils les
+229	5	ont empruntés à ses possessions, c'est-à-dire à ses effets. Or les noms
+229	6	qui sont empruntés à des effets n'expriment que ces effets mêmes, et non
+229	7	pas l'essence de la cause. Donc les noms que nous donnons à Dieu n'ex-
+229	8	priment pas sa substance.
+229	9	¶3° Nous nommons les choses selon que nous les connoissons. Or nous
+229	10	ne connoissons pas Dieu dans cette vie selon sa substance; donc les noms
+229	11	que nous lui donnons ne le désignent pas dans sa substance.
+229	12	¶Mais saint Augustin dit, De la Trin., VII, 1 et 7 : « Etre, pour Dieu,
+229	13	c'est être fort, c'est être sage; et tout ce que vous pouvez dire de sa sim-
+229	14	plicité, désigne sa substance. » Donc la substance adorable est exprimée
+229	15	par les noms que nous lui donnons. »
+229	16	¶(Conclusion. — Les noms négatifs et les noms relatifs n'expriment point
+229	17	la substance de Dieu; mais les noms affirmatifs et absolus l'expriment
+229	18	imparfaitement, comme nous la connoissons.)
+229	19	¶Il faut dire ceci : Les noms qui s'énoncent d'une manière négative ou
+229	20	qui impliquent une idée de relation, n'expriment nullement la substance
+229	21	de Dieu; mais ils écartent certaines privations de son être ou dénoncent
+230	0	les rapports qu'il a avec les créatures, ou plutôt que les créatures ont
+230	1	avec lui. Tous les théologiens professent cette doctrine d'une voix una-
+230	2	nime; mais ils se divisent d'opinion sur les noms affirmatifs et ab-
+230	3	solus (1).
+230	4	¶Les uns disent que ces sortes de noms, tout en s'énonçant affirmati-
+230	5	vement, écartent de Dieu certaines imperfections, plutôt qu'ils ne lui
+230	6	attribuent des qualités positives; ainsi, quand nous disons : « Dieu est
+230	7	vivant, » cela voudroit dire qu'il n'est pas comme les êtres inanimés, et
+230	8	voilà comment le rabbin Moïse interprète tous les vocables pareils. D'autres
+230	9	soutiennent, au contraire, que ces noms désignent les rapports du Créa-
+230	10	teur avec les choses créées; ainsi, quand nous disons : « Dieu est bon, »
+230	11	cela signifieroit qu'il est la cause de tout bien, et de même pour toutes
+230	12	les expressions semblables.
+230	13	¶Ces deux opinions sont fausses pour trois raisons. D'abord, que les
+230	14	docteurs nous disent pourquoi, dans leurs principes, on donneroit à Dieu
+230	15	tel ou tel nom plutôt que tel ou tel autre. Dieu n'est-il pas la cause des
+230	16	corps aussi bien que celle de la bonté? Si donc cette proposition : « Dieu
+230	17	est bon, » signifie tout simplement qu'il est la cause du bien, pourquoi
+230	18	ne pourroit-on pas dire aussi qu'il est corps, d'autant plus que cette affir-
+230	19	mation indiqueroit qu'il n'est pas seulement, comme la matière pre-
+230	20	mière, un être en puissance? Une autre conséquence de la doctrine que
+230	21	nous combattons, c'est que tous les noms de Dieu sont employés dans
+230	22	un sens éloigné, secondaire, comme lorsque nous disons « aliment
+231	0	sain, » détournant l'épithète de sa première signification, « qui a la
+231	1	santé, » pour lui faire dire seulement « qui donne la santé. » Enfin, les
+231	2	peuples entendent les noms du souverain Être dans un tout autre sens
+231	3	que ne le prétendent nos adversaires; quand l'homme s'écrie : « Dieu
+231	4	vivant! » il ne veut pas dire seulement : Dieu qui êtes l'auteur de la vie,
+231	5	ou qui différez des corps inanimés.
+231	6	¶Concluons donc que les noms affirmatifs et absolus désignent la sub-
+231	7	stance de Dieu, qu'ils en sont les vrais prédicats, mais qu'ils l'expriment
+231	8	imparfaitement. Il est facile de le comprendre. Le sens des noms que nous
+231	9	donnons à Dieu dépend de la connoissance que nous en avons. Or, puisque
+231	10	nous connoissons Dieu d'après les créatures, nous le connoissons donc
+231	11	autant que les créatures le représentent. D'une autre part, nous avons
+231	12	montré que Dieu, souverainement, universellement parfait, renferme
+231	13	par suréminence toutes les perfections des créatures. Les créatures le re-
+231	14	présentent donc en tant qu'elles ont quelques perfections; elles le repré-
+231	15	sentent, non comme un être de leur espèce ou de leur genre, mais comme
+231	16	la cause suprême dont les effets reproduisent une foible image, ainsi que
+231	17	les corps terrestres réfléchissent quelque rayon du soleil. Nous avons déjà
+231	18	dit tout cela, lorsque nous avons parlé de la perfection divine.
+231	19	¶Ainsi donc les noms affirmatifs et absolus désignent la substance de
+231	20	Dieu, mais d'une manière imparfaite, comme les créatures la repré-
+231	21	sentent. Lors donc que nous disons : « Dieu est bon, » cela ne signifie pas
+231	22	que Dieu est la cause de la bonté ou qu'il n'est pas mauvais; mais cela
+231	23	signifie que ce que nous appelons bonté dans les créatures préexiste dans
+231	24	l'Être suprême, et d'une manière suréminente. D'après cela, Dieu n'est
+232	0	pas bon parce qu'il produit le bien; mais, au contraire, il produit le
+232	1	bien parce qu'il est bon, selon le mot de saint Augustin : « Nous sommes
+232	2	par sa bonté. »
+232	3	¶Je réponds aux arguments : 1° Saint Jean Damascène dit que les noms
+232	4	n'expriment pas Dieu dans sa substance, parce qu'ils ne l'expriment pas
+232	5	d'une manière parfaite; mais ils le désignent imparfaitement, comme
+232	6	les choses le représentent.
+232	7	¶2° Les noms ne signifient pas toujours les objets qui leur ont donné
+232	8	l'existence; ainsi le mot pierre, venant de blesser le pied, désigne une
+232	9	certaine substance; mais il ne veut pas dire « ce qui blesse le pied, »
+232	10	car autrement tout corps seroit une pierre (1). Il faut en dire autant des
+232	11	dénominations qui représentent Dieu dans le langage humain; ces noms
+232	12	sacrés doivent le jour aux effets de la cause première (car, pour le ré-
+232	13	péter, nous connoissons et par conséquent nous nommons Dieu d'après la
+232	14	manifestation de ses perfections dans les créatures, selon que ses œuvres
+232	15	le représentent;) mais ils ne signifient pas ces effets. Ainsi « Dieu vivant »
+232	16	ne veut pas dire : « l'être d'où procède la vie; » mais cette expression
+232	17	désigne, beaucoup plus parfaitement que nous ne pouvons le concevoir
+232	18	ou l'exprimer, le premier principe qui renferme la vie d'une manière
+232	19	suréminente.
+232	20	¶3° Nous ne pouvons connoître, dans cette vie, l'essence divine selon ce
+232	21	qu'elle est en elle-même, mais nous la connoissons selon qu'elle est
+233	0	représentée dans les perfections des créatures, et voilà comment Dieu
+233	1	est désigné par les noms que nous lui donnons.
+233	2	ARTICLE III.
+233	3	Y a-t-il des noms qui se disent de Dieu dans le sens propre?
+233	4	¶Il paroît qu'il n'y a pas de noms qui se disent de Dieu dans le sens
+233	5	propre. 1° Tous les noms que nous donnons à Dieu sont pris des créa-
+233	6	tures, ainsi que nous l'avons vu. Or les noms pris des créatures ne
+233	7	peuvent se dire de Dieu que métaphoriquement, comme dans cette
+233	8	phrase : « Dieu est la pierre angulaire, un lion, etc. » Donc tous les
+233	9	noms sont dits de Dieu dans un sens métaphorique.
+233	10	¶2° Ce nom-là n'est pas employé dans le sens propre, qui est nié plutôt
+233	11	qu'affirmé de son sujet. Or les noms sage, bon, puissant et les noms
+233	12	pareils sont niés de Dieu, comme le dit l'Aréopagite, plutôt qu'ils n'en
+233	13	sont affirmés. Donc les noms de Dieu ne sont pas employés dans le sens
+233	14	propre.
+233	15	¶3° Les noms des corps ne peuvent se dire de Dieu qu'au figuré, puis-
+233	16	qu'il est incorporel. Or les noms que nous donnons à Dieu sont des noms
+233	17	de corps, attendu qu'ils impliquent tous des idées de choses corporelles,
+233	18	comme l'idée du temps, du composé, etc. Donc les noms de Dieu ne se
+233	19	disent qu'au figuré.
+233	20	¶Mais saint Ambroise dit, De la foi, II : « Parmi les noms de Dieu, les
+233	21	uns désignent évidemment les propriétés de son essence, les autres ex-
+233	22	priment l'éclatante unité de sa majesté, quelques-uns sont employés
+234	0	figurément, par similitude. » Donc les noms de Dieu ne se prennent pas
+234	1	tous métaphoriquement, mais plusieurs se disent dans le sens propre.
+234	2	¶(Conclusion. — Les noms qu'on donne à Dieu ne lui conviennent pas
+234	3	dans le sens propre quant à l'expression, mais quant aux choses expri-
+234	4	mées.)
+234	5	¶Il faut dire ceci : Nous connoissons Dieu, comme nous l'avons vu, par
+234	6	les perfections qui se reflètent de son être dans les créatures, perfections
+234	7	qui existent en lui suréminemment. Or nous percevons ces perfections
+234	8	divines selon qu'elles sont dans les créatures, et nous les exprimons comme
+234	9	nous les avons perçues. De là, deux choses à considérer dans les noms
+234	10	que nous donnons à Dieu : les perfections exprimées, et la manière de
+234	11	les exprimer. Or, sous le premier rapport, à l'égard des attributs qu'ils
+234	12	expriment, comme la bonté, la sagesse, la vie, les noms se disent de Dieu
+234	13	dans leur signification première, plus proprement que des créatures;
+234	14	sous le second rapport, relativement à leur manière d'exprimer les choses,
+234	15	les noms ne se disent point proprement de Dieu, car leur mode de signi-
+234	16	fication appartient aux créatures.
+234	17	¶Je réponds aux arguments : 1° Certains mots expriment les perfections
+234	18	divines de telle sorte, qu'ils renferment dans leur signification la manière
+234	19	imparfaite dont les créatures y participent; ainsi, par exemple, le mot
+234	20	pierre (1), qui désigne quelque chose de purement matériel : ces sortes
+235	0	de noms ne peuvent être attribués à Dieu que par métaphore. Mais il est
+235	1	d'autres mots qui expriment les perfections divines absolument, sans
+235	2	désigner la manière dont elles existent dans les créatures; tels les termes
+235	3	être, bon, vivant et d'autres : ces noms sont dits de Dieu dans le sens
+235	4	propre.
+235	5	¶2° Les noms dont parle l'Aréopagite sont niés de Dieu, parce que les
+235	6	perfections qu'ils désignent ne lui appartiennent pas comme ils les ex-
+235	7	priment, mais d'une manière plus parfaite. C'est dans ce sens que le
+235	8	même philosophe dit, Hiér. cél., II : « Dieu est au-dessus de toute sub-
+235	9	stance et de toute vie. »
+235	10	¶3° Les noms qui sont attribués à Dieu proprement, n'impliquent rien
+235	11	de corporel dans les choses qu'ils expriment, mais seulement dans l'ex-
+235	12	pression; au contraire, ceux qui s'emploient métaphoriquement rap-
+235	13	pellent les idées des corps dans la chose même qu'ils désignent.
+235	14	ARTICLE IV.
+235	15	Les noms de Dieu sont-ils synonymes?
+235	16	¶Il paroît que les noms de Dieu sont synonymes. 1° Ces noms-là sont
+235	17	synonymes, qui signifient absolument la même chose. Or tous les noms
+235	18	de Dieu signifient absolument la même chose; car sa bonté, sa sagesse,
+235	19	par exemple, ne sont autre chose que son essence. Donc tous les noms
+235	20	de Dieu sont synonymes (1).
+235	21	¶2° Si l'on disoit que les noms du souverain Etre expriment bien la
+236	0	même chose, mais des idées différentes, nous insisterions en disant : L'idée
+236	1	doit répondre à la chose, autrement elle seroit vaine et sans objet. Or si
+236	2	les noms de Dieu exprimoient une même chose et des idées différentes,
+236	3	l'idée ne répondroit pas à la chose. Donc les noms de Dieu n'expriment
+236	4	pas une même chose et des idées différentes; donc, etc.
+236	5	¶3° De plus, ce qui est un dans la réalité et dans l'idée, est plus un que
+236	6	ce qui est un dans la réalité et multiple dans l'idée. Or Dieu est souve-
+236	7	rainement un. Donc il n'est pas un dans la réalité et multiple dans l'idée;
+236	8	donc les noms de Dieu n'expriment pas des idées différentes, donc ils
+236	9	sont synonymes.
+236	10	¶Mais on ne pourroit joindre ensemble sans ridicule, sans ineptie, plu-
+236	11	sieurs mots qui seroient parfaitement synonymes, comme habit, vête-
+236	12	ment. Si donc les noms de Dieu étoient synonymes absolument, de tout
+236	13	point, on ne pourroit les accumuler comme le Prophète l'a fait dans ce
+236	14	passage, Jérém. XXXII, 18 : « Fort, grand, tout-puissant, Seigneur des
+236	15	armées est votre nom. »
+236	16	¶(Conclusion. — Les noms qui se disent de Dieu dans le sens propre,
+236	17	ne sont pas synonymes.)
+236	18	¶Il faut dire ceci : Les noms de Dieu n'offrent pas une synonymie complète,
+236	19	rigoureuse. Nous aurions bientôt prouvé cette proposition, si nous disions
+236	20	avec quelques docteurs que les noms divins ont pour but, soit d'écarter
+236	21	de l'Etre universel certaines privations, soit de lui attribuer certains
+236	22	rapports avec les créatures, car il seroit manifeste alors qu'ils présentent
+236	23	des sens divers selon les diverses privations qu'ils nient ou les divers
+236	24	rapports qu'ils affirment; mais la vérité est qu'ils expriment, quoique
+236	25	imparfaitement, comme nous l'avons dit, la substance adorable, et cela
+236	26	n'empêche pas qu'ils ne renferment des significations multiples, diffé-
+236	27	rentes les unes des autres.
+236	28	¶Le sens d'un nom, c'est le concept que l'intelligence a de la chose si-
+237	0	gnifiée par ce nom. Or comme nous connoissons Dieu par les créatures,
+237	1	notre esprit s'en forme des concepts proportionnés aux perfections qu'il
+237	2	a mises dans ses ouvrages; et si ces perfections forment dans son être une
+237	3	unité simple, elles sont multiples et divisées dans leur copie. Ainsi,
+237	4	comme les perfections des créatures répondent à un principe un et simple,
+237	5	principe qu'elles représentent dans leur variété et leur multiplicité : de
+237	6	même les concepts variés et multiples de notre esprit répondent à une
+237	7	notion une et simple, que nous ne concevons qu'imparfaitement à raison
+237	8	de la diversité de ses éléments. D'après tout cela, les noms de Dieu ex-
+237	9	priment bien la même chose, mais ils l'expriment sous des idées multi-
+237	10	ples et diverses; ils ne sont donc pas rigoureusement synonymes.
+237	11	¶Je réponds aux arguments : 1° On appelle synonymes les noms qui
+237	12	expriment la même chose par la même idée; car ceux qui expriment une
+237	13	chose par des idées différentes, n'ont pas la même signification, puisque
+237	14	les noms dénoncent les êtres par le concept de l'intelligence. Or nous
+237	15	venons de dire que les noms de Dieu signifient bien la même chose, mais
+237	16	qu'ils la représentent sous des idées diverses.
+237	17	¶2° Les idées multiples qu'expriment les noms de Dieu ne sont pas vaines
+237	18	et sans objet; car elles répondent à un principe simple et un, qu'elles
+237	19	représentent, quoique d'une manière imparfaite, dans leur multiplicité.
+237	20	¶3° Ce qui caractérise la souveraine unité de Dieu, c'est que les choses
+237	21	multiples et divisées dans les créatures sont unes et simples dans lui. Pour-
+237	22	quoi donc est-il un dans la réalité et multiple dans l'idée? Parce que notre
+237	23	esprit le conçoit comme les créatures le représentent, avec multiplicité.
+238	0	ARTICLE V.
+238	1	Les mêmes noms se disent-ils univoquement de Dieu et des créatures?
+238	2	¶Il paroît que les mêmes noms se disent univoquement de Dieu et des
+238	3	créatures. 1° Tout équivoque se ramène à un univoque, comme le
+238	4	multiple à l'unité : ainsi le mot chien qui se dit équivoquement du chien
+238	5	terrestre et du chien marin, se dit nécessairement dans un sens univoque
+238	6	de certaines choses, savoir de tous les chiens terrestres, car autrement on
+238	7	parcourroit une série d'êtres infinie sans arriver à son premier principe.
+238	8	Or il y a deux sortes d'agents : les agents univoques, qui ont le même
+238	9	nom et la même nature que leurs effets, comme lorsque l'homme engendre
+238	10	l'homme, puis les agents équivoques, qui ont le même nom sans avoir
+238	11	la même nature, comme lorsque le soleil échauffe les corps de notre
+238	12	planète. Donc le premier agent, celui auquel se réduisent tous les autres,
+238	13	est univoque; donc les mêmes noms se disent univoquement de Dieu et
+238	14	des créatures (1).
+238	15	¶2° Pour que deux choses soient univoques, il suffit qu'il y ait entre
+239	0	elles quelque ressemblance. Or il y a ressemblance entre Dieu et les créa-
+239	1	tures, selon ce mot de la Genèse, I, 26 : « Faisons l'homme à notre
+239	2	image et à notre ressemblance. » Donc on peut affirmer les mêmes noms
+239	3	de Dieu et des créatures univoquement.
+239	4	¶3° La mesure est, suivant Aristote, de la même nature que le mesuré.
+239	5	Or Dieu, comme le dit encore le même philosophe, est la première me-
+239	6	sure de tous les êtres. Donc les mêmes mots s'emploient de Dieu et des
+239	7	créatures absolument dans le même sens.
+239	8	¶Mais les noms qui désignent les mêmes choses, et non pas la même
+239	9	nature, sont équivoques. Or les noms dits de Dieu et des créatures ne
+239	10	désignent point la même nature : ainsi le terme de sagesse, par exemple,
+239	11	exprime une qualité accidentelle dans la créature, et un attribut essentiel
+239	12	dans Dieu. Donc les noms dits de Dieu et des créatures sont équivoques.
+239	13	¶En outre, il y a plus de distance de Dieu aux créatures que de telle
+239	14	ou telle créature à telle ou telle autre. Or, quand il y a entre les créa-
+239	15	tures une certaine distance, par exemple, quand elles ne se rapportent
+239	16	pas au même genre, on ne peut en affirmer quoi que ce soit dans un sens
+239	17	univoque : combien donc, à plus forte raison, ne peut-on rien affirmer
+239	18	univoquement de Dieu et des créatures?
+239	19	¶(Conclusion. — Les noms communs à Dieu et aux créatures ne sont
+239	20	ni univoques ni absolument équivoques; ils sont analogues, exprimant
+239	21	certains rapports entre la cause première et ses effets.)
+239	22	¶Il faut dire ceci : On ne peut rien affirmer de Dieu et des créatures
+239	23	univoquement. L'effet qui n'a pas réclamé dans sa naissance toute l'effi-
+240	0	cacité de la cause n'en partage pas la nature et ne la représente que
+240	1	par une ressemblance défectueuse, de telle manière qu'il offre dans un
+240	2	état de multiplicité et de division les attributs qui forment une étroite
+240	3	et simple unité dans son principe : ainsi le soleil réunit dans une seule
+240	4	et même énergie les formes diverses des corps inférieurs. Pareillement,
+240	5	et nous l'avons déjà dit, toutes les perfections qui sont multiples et sé-
+240	6	parées dans les créatures se trouvent simples et réunies dans le Créateur.
+240	7	Lors donc que nous articulons un nom désignant une perfection de la
+240	8	créature, nous représentons cette perfection comme une chose spéciale,
+240	9	isolée, séparée de toute autre chose dans son essence : quand nous appli-
+240	10	quons le mot sage, par exemple, à notre semblable, nous voulons dé-
+240	11	noncer une qualité particulière, distincte de l'homme, séparée de sa
+240	12	nature, de sa substance et de son être, et de tout ce qui le constitue. Au
+240	13	contraire, prêtons-nous le même qualificatif à Dieu, notre intention n'est
+240	14	point d'énoncer un attribut distinct de sa nature, de sa substance et de
+240	15	son être. Ainsi le mot sage, quand on l'affirme de l'homme circonscrit,
+240	16	enveloppe et contient la chose dont il est le signe; mais quand on l'af-
+240	17	firme de Dieu, il reste au-dessous de la chose signifiée, il l'abandonne
+240	18	comme un objet qu'il ne peut comprendre, comme une perfection
+240	19	qui dépasse infiniment tous les sens dont il est susceptible. Ainsi les
+240	20	noms changent de signification, suivant qu'on les affirme de Dieu ou
+240	21	de l'homme, ils ne se prennent donc pas univoquement dans l'un et
+240	22	l'autre cas.
+240	23	¶Cependant on ne peut dire, comme plusieurs l'ont fait, que les mêmes
+240	24	noms affirmés du souverain Etre et de l'être relatif sont équivoques pu-
+240	25	rement et simplement, sous tous les rapports. En effet, si ces noms
+240	26	changeoient essentiellement de signification en changeant de sujet, il
+241	0	seroit impossible et de connoître et de prouver le Créateur par les créa-
+241	1	tures; car toutes les inductions que l'on tireroit du fini à l'infini repose-
+241	2	roient sur un double emploi de signification dans les termes. Comment
+241	3	donc le Philosophe auroit-il pu démontrer tant d'importantes vérités
+241	4	touchant l'Auteur de toutes choses? Comment l'Apôtre auroit-il pu dire,
+241	5	Rom., I, 20 : « Les perfections invisibles de Dieu sont devenues visibles
+241	6	par les choses qui ont été faites? »
+241	7	¶Mais si les noms qui touchent tour à tour au domaine du fini et de
+241	8	l'infini ne sont ni purement univoques, ni purement équivoques, que
+241	9	sont-ils? Ils sont analogues. Il y a deux sortes d'analogie sous le point
+241	10	vue qui nous occupe : ou plusieurs noms se rapportent à un seul, comme
+241	11	sain dit du remède et sain dit de l'urine sont relatifs à la santé, dont le
+241	12	premier est la cause et le second le signe; ou deux noms se rapportent
+241	13	l'un à l'autre, comme sain dit du remède et sain dit de l'animal ont
+241	14	entre eux des mêmes rapports que la cause et l'effet. C'est ici l'analogie
+241	15	qui règne dans notre sujet. Nous ne pouvons, comme on l'a vu plus
+241	16	haut, nommer Dieu que d'après les créatures; tout ce donc que nous
+241	17	disons de Dieu et des créatures exprime quelque rapport de la créature à
+241	18	Dieu, le premier principe qui renferme éminemment les perfections de
+241	19	tous les êtres. On voit donc que les mots de cette espèce doivent tenir le
+241	20	milieu entre les deux autres sortes de mots dont nous avons parlé : les
+241	21	analogues n'expriment pas la même idée comme les univoques, ni une
+242	0	idée totalement différente comme les équivoques; mais ils dénoncent,
+242	1	dans leurs significations multiples, divers rapports à une seule et même
+242	2	chose. Ainsi le mot sain dit de l'urine marque le signe de la santé, et
+242	3	quand on l'énonce du remède, il dénote la cause du même état.
+242	4	¶Je réponds aux difficultés : 1° les équivoques se ramènent aux uni-
+242	5	voques dans les prédicats, cela est vrai; mais l'agent non univoque
+242	6	précède nécessairement l'agent univoque dans l'action. En effet, l'agent
+242	7	non univoque est la cause universelle de toute l'espèce, et c'est ainsi que
+242	8	le soleil produit la génération de tous les hommes. Au contraire, l'agent
+242	9	univoque n'est pas la cause de toute l'espèce (autrement il seroit sa cause
+242	10	à soi-même, puisqu'il est dans cette catégorie des êtres); mais il est la
+242	11	cause particulière de tels ou tels individus, auxquels il confère les carac-
+242	12	tères de l'espèce. Eh bien, la cause universelle est antérieure à la cause
+242	13	particulière; et si elle n'est pas univoque, elle n'est pas non plus entiè-
+242	14	rement équivoque, car alors ses effets ne lui ressembleroient pas. Qu'est-
+242	15	elle donc? Elle est analogue. Ainsi les univoques se ramènent, dans les
+242	16	prédicats, à un premier principe non univoque, mais analogue; ce pre-
+242	17	mier principe est l'être.
+242	18	¶2° La ressemblance que les créatures ont avec le Créateur est impar-
+242	19	faite; car elle ne constitue pas, comme nous l'avons vu, les deux termes
+242	20	dans le même genre.
+242	21	¶3° Dieu n'est pas une mesure proportionnée aux créatures; il peut
+242	22	donc ne pas être renfermé dans le même genre. Ainsi l'objection ne
+242	23	prouve pas que les mots fondés sur les idées de mesure se disent univo-
+242	24	quement de Dieu et des créatures; ils ne se disent pas non plus d'une
+242	25	manière équivoque; ils sont analogues.
+243	0	ARTICLE VI.
+243	1	Les mêmes noms se disent-ils primitivement de Dieu ou des créatures?
+243	2	¶Il paroît que les noms se disent primitivement des créatures. 1° Nous
+243	3	nommons les choses comme nous les connoissons, puisque les noms sont,
+243	4	d'après Aristote, les signes des idées. Or nous connoissons les créatures
+243	5	avant de connoître Dieu : donc les noms imposés par nous se disent des
+243	6	créatures avant de se dire de Dieu.
+243	7	¶2° Nous nommons Dieu, ainsi que le remarque l'Aréopagite, d'après
+243	8	les créatures. Or les noms transportés des créatures à Dieu, comme lion,
+243	9	pierre angulaire et les autres pareils, se disent manifestement des créa-
+243	10	tures avant de se dire de Dieu. Donc ces noms se disent des créatures, et
+243	11	non pas de Dieu, dans leur signification première.
+243	12	¶3° Tous les noms communs à Dieu et aux créatures désignent Dieu
+243	13	comme la cause universelle. Or les noms qui désignent un être comme
+243	14	cause ne l'expriment qu'après un autre être : ainsi le mot sain se dit de
+243	15	l'animal avant de se dire du médicament qui donne la santé. Donc les
+243	16	noms appartiennent aux créatures avant d'appartenir à Dieu,
+243	17	¶Mais saint Paul dit, Ephés., III, 14 : « Je fléchis les genoux devant le
+243	18	Père de Notre-Seigneur Jésus-Christ, de qui est nommée toute paternité
+244	0	au ciel et sur la terre, « Or ce que l'Apôtre dit de la paternité, nous
+244	1	devons le dire de toutes les autres choses. Donc les noms appartiennent
+244	2	à Dieu avant d'appartenir aux créatures.
+244	3	¶(Conclusion. — Les noms qu'on donne à Dieu métaphoriquement se
+244	4	disent par priorité des créatures; les noms qui expriment l'essence in-
+244	5	finie se disent par priorité de Dieu quant à la chose exprimée, et des
+244	6	créatures quant à l'expression.)
+244	7	¶Il faut dire ceci : Les noms qui se disent analogiquement de plusieurs
+244	8	choses doivent nécessairement se rapporter à une chose commune, et la
+244	9	reproduire dans leur définition. Et comme les noms trouvent leur défi-
+244	10	nition dans le sens qu'ils expriment, d'après Aristote, ils se disent pri-
+244	11	mitivement de la chose qui figure dans leur définition et secondairement
+244	12	des autres objets suivant qu'ils s'en approchent plus ou moins : ainsi le
+244	13	mot sain dit de l'animal entre dans la définition de sain appliqué au
+244	14	remède et de sain énoncé de l'urine; car le remède prend cette épithète
+244	15	parce qu'il a pour but de rendre la santé, et l'urine parce qu'elle en
+244	16	est le signe. Tous les noms donc qui se donnent à Dieu par métaphore ne
+244	17	lui appartiennent pas originellement, dans leur signification première,
+244	18	attendu qu'ils n'expriment que sa similitude avec les créatures. De même
+244	19	que l'épithète riante donnée à la prairie rappelle la grâce que le rire
+244	20	fait épanouir, comme l'émail d'une fleur, sur le visage de l'homme;
+244	21	ainsi le nom de lion donné à Dieu signifie que le Tout-Puissant agit avec
+244	22	force dans ses œuvres, ainsi que le roi des animaux dans ses actions. On
+244	23	voit donc que ces sortes de noms ne peuvent être définis, dans leur signi-
+244	24	fication relative au souverain Être, que par la signification qu'ils offrent
+244	25	[…] l'égard des êtres inférieurs.
+245	0	¶Il en est autrement des noms qu'on n'attribue pas à Dieu métaphori-
+245	1	quement. Si, comme plusieurs l'ont prétendu, ces noms n'avoient d'autre
+245	2	but que de signaler Dieu comme la cause universelle; si la proposition
+245	3	« Dieu est bon, » signifioit seulement qu'il est la cause de la bonté dans
+245	4	ses œuvres, le mot bon appliqué à Dieu renfermeroit dans sa compré-
+245	5	hension la bonté de la créature, et dès lors il appartiendroit à l'être fini
+245	6	avant d'appartenir à l'être infini. Mais nous avons montré plus haut que
+245	7	les noms de cette espèce ne désignent pas seulement la causalité de Dieu,
+245	8	qu'ils expriment aussi sa nature suprême. Quand on dit que Dieu est bon
+245	9	ou sage, cela ne veut pas dire seulement qu'il est la cause de la sagesse ou
+245	10	de la bonté, mais cela signifie que ces perfections préexistent en lui sur-
+245	11	éminemment. Il faut donc enseigner que ces noms se disent, quant à la
+245	12	chose signifiée, primordialement de Dieu, parce que les créatures ré-
+245	13	çoivent de lui les perfections qu'ils expriment; mais qu'ils se disent, quant
+245	14	à leur origine, primordialement des créatures, parce que nous les nom-
+245	15	mons avant de nommer Dieu. Voilà pourquoi les mêmes noms renfer-
+245	16	ment, comme nous l'avons remarqué précédemment, un mode de signi-
+245	17	fication qui appartient aux créatures.
+245	18	¶Je réponds aux arguments : 1° l'objection ne concerne que l'origine
+245	19	des noms; elle ne va pas jusqu'à leur signification.
+245	20	¶2° Il faut distinguer, comme nous l'avons fait tout à l'heure, entre les
+245	21	noms qui se disent de Dieu métaphoriquement et ceux qui expriment sa
+245	22	nature.
+245	23	¶3° L'objection seroit fondée si, comme le mot sain appliqué au médi-
+245	24	cament, les noms de Dieu n'exprimoient que sa causalité, et non son
+245	25	essence.
+246	0	ARTICLE VII.
+246	1	Les noms qui impliquent relation aux créatures se disent-ils de Dieu avec une
+246	2	idée de temps?
+246	3	¶Il paroît que les noms qui impliquent relation aux créatures ne se di-
+246	4	sent pas de Dieu avec une idée de temps. 1° Les noms relatifs désignent,
+246	5	comme on le reconnoît généralement, la substance de l'Etre infini; d'où
+246	6	saint Ambroise dit que le nom de Seigneur exprime la puissance qui
+246	7	forme sa substance adorable, et le nom de Créateur une action qui est
+246	8	son essence. Or la substance de Dieu, non plus que son essence, n'est
+246	9	pas temporelle, mais éternelle; donc les noms relatifs ne se disent pas de
+246	10	Dieu sous des rapports temporels, mais éternels.
+246	11	¶2° L'être qui a quelque chose de temporel a été fait; car ce qui est
+246	12	blanc dans le temps, par exemple, a été fait tel. Or Dieu n'a pas été fait;
+246	13	donc on ne peut rien affirmer de Dieu temporellement.
+246	14	¶3° Si quelques-uns des noms qui impliquent relation aux créatures ne
+246	15	convenoient à Dieu que sous des rapports temporels, il faudroit en dire
+246	16	autant de tous les noms qui rentrent dans la même catégorie. Or plusieurs
+246	17	des noms qui impliquent relation aux créatures conviennent à Dieu de
+246	18	toute éternité; car il a connu et aimé les créatures avant les siècles, se-
+246	19	lon ce mot de Jérémie, XXXI, 3 : « Je vous ai aimés d'un amour éternel. »
+246	20	Donc tous les noms qui impliquent relation aux créatures, comme Sei-
+246	21	gneur et Créateur, conviennent à Dieu de toute éternité.
+246	22	¶4° Les relations exprimées par les noms existent, ou dans Dieu, ou dans
+246	23	les créatures. Or elles ne peuvent exister dans la créature; car alors Dieu
+247	0	seroit appelé seigneur, par exemple, à cause du rapport de dépendanc[…]
+247	1	qui est dans l'homme; mais rien n'est nommé d'après son contraire. Il
+247	2	faut donc dire que les relations existent dans Dieu. Or Dieu n'a rien de
+247	3	temporel, puisqu'il est au-dessus du temps; donc les relations ne peu-
+247	4	vent être affirmées de son être par les noms sous des idées de temps.
+247	5	¶5° Tout terme relatif implique une relation véritable; par exemple,
+247	6	seigneur suppose la domination, blanc la blancheur. Si donc la relation
+247	7	de supériorité n'existoit pas réellement en Dieu, il ne seroit Seigneur
+247	8	que dans l'idée et non dans la réalité; ce qui est faux.
+247	9	¶6° Les relatifs qui ne s'impliquent pas réciproquement par la nature
+247	10	des choses, peuvent exister les uns sans les autres; ainsi l'intelligible
+247	11	subsiste indépendamment de l'intelligence, comme on le voit dans Aris-
+247	12	tote. Or les relatifs qu'on affirme de Dieu et des créatures ne s'impli-
+247	13	quent pas réciproquement. Donc on pourroit attribuer à Dieu les relatifs,
+247	14	alors même qu'il n'existeroit aucune créature; donc les noms Seigneur,
+247	15	Créateur et les autres semblables conviennent à Dieu de toute éternité,
+247	16	et non pas temporellement.
+247	17	¶Mais saint Augustin dit, Trin., XVI, que le nom relatif Seigneur con-
+247	18	vient à Dieu sous des rapports temporels.
+247	19	¶(Conclusion. — Comme Dieu n'appartient pas à l'ordre des choses
+248	0	finies, et que les créatures se rapportent à lui sans qu'il se rapporte à
+248	1	elles, les noms qui expriment cette relation lui conviennent sous des
+248	2	rapports temporels, et non de toute éternité, à moins qu'ils n'expriment
+248	3	des actes de son intelligence ou de sa volonté.)
+248	4	¶Il faut dire ceci : Quelques-uns des noms qui emportent relation aux
+248	5	créatures conviennent à Dieu sous des rapports temporels, et non de
+248	6	toute éternité : on va le voir tout à l'heure. Plusieurs docteurs ont en-
+248	7	seigné que les relations ne sont jamais des choses réelles, mais toujours
+248	8	des êtres de raison. Il suffiroit de dire, pour réfuter cette doctrine, que
+248	9	les êtres ont une coordination naturelle des rapports nécessaires qui les
+248	10	unissent les uns aux autres; mais ajoutons que les relations, supposant
+248	11	deux extrêmes ou deux termes, peuvent être idéales ou réelles de trois
+248	12	manières (1).
+248	13	¶D'abord elles sont purement êtres de raison dans les deux termes,
+248	14	quand le rapport ou la coordination n'a de réalité que dans la concep-
+248	15	tion de notre esprit, comme lorsque nous disons : « Deux choses sem-
+248	16	blables en forment une semblable; car nous posons comme deux, en
+248	17	la repliant sur elle-même, l'unité conçue itérativement. Il en est de
+249	0	même des relations que nous établissons entre l'être et le non-être, en
+249	1	faisant un terme du néant; puis de celles qu'engendrent les opérations
+249	2	de l'esprit, en créant le genre et l'espèce, et d'autres idées semblables.
+249	3	¶Ensuite les relations sont choses réelles dans les deux termes, quand
+249	4	un rapport véritablement existant unit deux êtres par une entité com-
+249	5	mune à l'un et à l'autre. Ici se présentent les relations qui ont la quan-
+249	6	tité pour principe, comme petit et grand, double et moitié, car la quan-
+249	7	tité se retrouve dans les deux termes; puis viennent les relations qui
+249	8	dérivent de l'action et de la passion, comme moteur et mobile, père et
+249	9	fils, etc.
+249	10	¶Enfin les relations sont choses réelles dans un terme et seulement êtres
+249	11	de raison dans l'autre, quand ces deux termes n'appartiennent pas au
+249	12	même ordre de choses Ainsi la sensation et l'intelligence se rapportent aux
+249	13	objets sensibles et aux intelligibles; mais ces objets, considérés en eux-
+249	14	mêmes, tels qu'ils existent dans la nature, n'appartiennent pas à la même
+249	15	catégorie des êtres que les facultés de l'homme : si bien que l'intelligence
+249	16	et la sensation ont une relation réelle avec les choses qu'elles doivent con-
+249	17	noître et sentir; mais ces choses elles-mêmes, n'étant pas dans le même
+250	0	ordre, n'ont qu'une relation rationnelle avec l'intelligence et la sensation,
+250	1	car l'esprit seul les conçoit comme termes de leurs rapports. Le Philo-
+250	2	sophe dit très-bien à cet égard que la chose relative, ce n'est pas celle
+250	3	qui se rapporte aux autres, mais celle à laquelle les autres se rapportent.
+250	4	Ainsi l'on ne dit la droite ou la gauche d'une colonne, que par rapport
+250	5	à un être vivant qui en détermine la position : cette relation n'est donc
+250	6	pas réelle dans la colonne, mais dans l'animal qui en est le fondement.
+250	7	¶Puis donc que l'Etre éternel n'appartient pas à l'ordre des êtres créés;
+250	8	puisqu'il n'est pas ordonné par rapport à ses ouvrages, mais que ses ou-
+250	9	vrages le sont par rapport à lui, les relations des créatures à Dieu sont
+250	10	réelles, mais celles de Dieu aux créatures sont purement rationnelles et
+250	11	n'ont de fondement que dans les premières. Les noms qui impliquent
+250	12	relation aux créatures peuvent donc se donner à Dieu sous des rapports
+250	13	temporels, non pas que cet être immuable ait souffert aucun change-
+250	14	ment, mais parce que les créatures ont changé; ainsi la colonne se
+250	15	trouve à droite ou à gauche par le seul déplacement de l'animal, sans
+250	16	qu'elle change elle-même de position.
+250	17	¶Je réponds aux arguments : 1° il est des noms qui n'expriment que
+250	18	des relations, comme seigneur et serviteur, père et fils : ces noms s'ap-
+250	19	pellent relatifs essentiels. D'autres noms signifient des choses qui en-
+250	20	traînent après elles des relations, comme moteur, et mobile, chef et
+250	21	membre : ces noms s'appellent relatifs verbaux. Nous devons en dire
+250	22	autant dans la question qui nous occupe. Parmi les noms de Dieu, les
+250	23	uns, tel que Seigneur, n'expriment que ses rapports avec les créatures,
+251	0	et ne signifient pas sa substance infinie directement, mais d'une manière
+251	1	indirecte, en la supposant, comme la domination suppose la puissance
+251	2	qui est l'apanage de son essence. D'autres noms expriment l'essence in-
+251	3	finie directement, et n'impliquent l'idée de rapport que par voie de
+251	4	conséquence, comme Créateur et Sauveur dénoncent une action qui
+251	5	appartient à l'essence suprême. Or ces deux sortes de noms se disent de
+251	6	Dieu avec une idée de temps quant aux rapports qu'ils énoncent dans
+251	7	leur signification première ou secondaire, mais non quant à l'essence
+251	8	qu'ils expriment directement ou indirectement.
+251	9	¶2° Comme les relations qu'on affirme de Dieu temporellement ne sont
+251	10	en lui que d'après notre manière de concevoir les choses, les mots fait,
+251	11	devenu, ne lui sont attribués que rationnellement et n'expriment au-
+251	12	cune mutation dans sa substance, comme on le voit clairement dans cette
+251	13	parole, Ps. LXXXIX. 1 : « Seigneur, vous êtes devenu notre refuge. »
+251	14	¶3° Les opérations de l'intelligence et de la volonté restent dans le sujet
+251	15	qui en est l'auteur. De là, les noms des relations fondées sur les actes
+251	16	de ces puissances conviennent à Dieu de toute éternité; mais les noms des
+251	17	relations résultant d'actes qui se produisent au dehors, comme Sauveur,
+251	18	Créateur et d'autres, conviennent à Dieu sous des rapports temporels.
+251	19	¶4° Les relations désignées par des noms qui se disent de Dieu tempo-
+251	20	rellement, ne sont en lui que des êtres de raison; mais les relations oppo-
+251	21	sées sont des choses réelles dans les créatures. On peut donc transférer à
+251	22	l'Etre absolu les noms des relations qui existent dans les créatures, mais
+251	23	il ne faut pas oublier que ce sont les relations contraires qui se trouvent
+252	0	dans lui; de manière que, si Dieu a des noms relatifs aux créatures
+252	1	c'est que les créatures se rapportent à Dieu. Ainsi l'intelligible a, comme
+252	2	le remarque le Philosophe, une dénomination relative, parce que l'intel-
+252	3	ligence est coordonnée par rapport à lui.
+252	4	¶5° Comme d'une part, Dieu se rapporte aux créatures de la même
+252	5	manière que les créatures se rapportent à lui; comme, d'une autre part,
+252	6	la relation de dépendance est réelle dans les créatures, il s'ensuit que
+252	7	Dieu est Seigneur, non pas en idée, mais en réalité : il l'est comme la
+252	8	créature est dépendante.
+252	9	¶6° Pour connoître si les relatifs s'impliquent ou non mutuellement, il
+252	10	ne faut pas considérer l'ordre des choses auquel ils appartiennent, mais
+252	11	la signification des noms qui les expriment. Si l'un de ces noms renferme
+252	12	l'idée de l'autre et réciproquement, alors ils s'impliquent par une liaison
+252	13	nécessaire, comme double et moitié, père et fils, etc.; mais si les deux
+252	14	noms n'expriment pas des idées corrélatives, si l'un seulement renferme
+252	15	l'autre dans sa signification, alors ils ne s'impliquent pas mutuellement,
+252	16	comme on le voit dans les termes intelligible et intelligence. Le premier
+252	17	ne dénote que la puissance, mais le second révèle l'acte. Lors donc que
+252	18	l'on prend l'intelligible dans le sens strict du mot, il existe avant l'intel-
+252	19	ligence; mais quand on le considère en acte, il existe en même temps.
+252	20	Ainsi, bien que Dieu soit avant les créatures, comme seigneur renferme
+252	21	l'idée de serviteur, et vice versâ, ces deux mots se supposent par une
+252	22	corrélation nécessaire. Dieu n'étoit donc pas seigneur avant qu'il eût des
+252	23	créatures pour sujets.
+253	0	ARTICLE VIII.
+253	1	Le mot Dieu exprime-t-il la nature divine?
+253	2	¶Il paroît que le mot Dieu n'exprime pas la nature divine. 1° D'après
+253	3	saint Jean Damascène, de la Foi, orth., I, 12, Dieu (Θεὸς, d'où Deus) vient de
+253	4	θεῖν, garder et conserver toute chose; ou de αἴθειν, enflammer, dans
+253	5	le sens de cette parole, Hébr., XII, 29 : « Notre Dieu est un feu dévo-
+253	6	rant : » ou encore de θεάσται, regarder, contempler. Or toutes ces étymo-
+253	7	logies révèlent l'idée d'action; donc le mot Dieu désigne, non pas la
+253	8	nature, mais les opérations du souverain Être.
+253	9	¶2° Nous ne nommons que les choses que nous connoissons. Or nous ne
+253	10	connoissons point la nature divine; donc le mot Dieu ne la nomme pas.
+253	11	¶Mais saint Ambroise dit, De la foi, Prol., II : « Le mot Dieu est un
+253	12	nom de nature, et non d'attributs. »
+253	13	¶(Conclusion. — Le mot Dieu désigne la substance infinie, si on l'envi-
+253	14	sage relativement à l'être auquel il est imposé; mais il désigne les opé-
+253	15	rations de cette substance, si on le considère à l'égard de la chose qui l'a
+253	16	fait imposer.)
+253	17	¶Il faut dire ceci : Les noms ne signifient pas toujours ce qui les a fait
+253	18	imposer. Lorsque nous connoissons la substance d'une chose par ses
+253	19	propriétés ou par ses effets, nous tirons souvent sa dénomination de ces
+253	20	accidents : ainsi nous avons nommé la pierre d'après l'idée qu'elle
+254	0	blesse le pied (1); mais au lieu d'indiquer l'achoppement, son nom
+254	1	marque une substance particulière. Au contraire, lorsque nous connois-
+254	2	sons les choses en elles-mêmes, dans leur substance, comme la chaleur,
+254	3	le froid, la blancheur et d'autres, nous prenons leur dénomination, non
+254	4	plus dans des objets étrangers, mais dans leur nature : alors les noms
+254	5	signifient ce qui les a fait imposer.
+254	6	¶Or Dieu ne nous est pas connu dans sa nature, mais par ses opérations
+254	7	ou par ses effets; nous le nommons donc suivant ses manifestations exté-
+254	8	rieures, d'après les créatures, comme nous l'avons dit précédemment. En
+254	9	conséquence le mot Dieu, quand on le considère dans son origine, dénote
+254	10	une opération; car il a été emprunté à l'idée de providence et rappelle à
+254	11	tous les hommes celui qui gouverne l'univers, d'où l'Aréopagite dit que
+254	12	« la Divinité est l'infinie bonté qui voit et conserve toute chose. » Mais
+254	13	quelle que soit l'origine du mot Dieu, bien qu'on l'ait pris d'une opé-
+254	14	ration extérieure, on l'a donné au souverain Être pour désigner sa sub-
+254	15	stance.
+254	16	¶Je réponds aux arguments : 1° toutes les étymologies signalées par
+254	17	saint Jean Damascène se rapportent à la Providence, dont l'idée a donné
+254	18	le jour au mot Dieu.
+254	19	¶2° Lorsque nous connoissons la nature d'une chose par ses propriétés et
+254	20	par ses effets, nous pouvons la dénoter aussi dans son essence à l'aide du
+254	21	nom. Ainsi, comme nous connoissons la pierre en elle-même, que nous
+254	22	savons par ses propriétés ce qu'elle est, le nom que nous lui donnons
+255	0	révèle la nature de ce corps : car il en renferme la définition, c'est-à-dire
+255	1	cela même qui nous le fait connoître, puisque le sens du mot est la défini-
+255	2	tion de la chose, selon le Philosophe. Mais les effets de Dieu ne nous
+255	3	font point connoître sa nature de telle sorte que nous sachions ce qu'il
+255	4	est en lui-même; nous ne parvenons à sa connoissance, comme on l'a vu
+255	5	plus haut, qu'en partant des idées de cause, de suréminence et de né-
+255	6	gation. C'est d'après ces idées que le mot Dieu signifie la nature divine :
+255	7	il a été créé pour exprimer l'Être qui est le principe de tout, au-dessus de
+255	8	tout, et séparé de tout. Voilà l'idée que veulent énoncer ceux qui pro-
+255	9	noncent le nom de Dieu.
+255	10	ARTICLE IX.
+255	11	Le nom Dieu peut-il être communiqué aux créatures?
+255	12	¶Il paroît que le nom Dieu peut être communiqué aux créatures.
+255	13	1° Quand la chose peut être communiquée, on peut communiquer aussi
+255	14	le nom qui l'exprime. Or la chose exprimée par le mot Dieu, c'est-à-dire
+255	15	la nature divine peut être communiquée aux créatures, selon cette
+255	16	parole, II Pierre, I, 4 : « Par ces dons il accomplit les grandes et pré-
+255	17	cieuses promesses qu'il nous avoit faites, afin que par elles nous devins-
+255	18	sions participants de la nature divine. » Donc le nom de Dieu peut être
+255	19	communiqué aux créatures.
+255	20	¶2° Tous les noms sont communicables, si ce n'est les noms propres. Or le
+255	21	nom de Dieu n'est pas un nom propre, mais un nom appellatif; car l'É-
+255	22	criture sainte y donne un pluriel, comme dans ce passage, Ps. LXXXI, 6 :
+255	23	« Je l'ai dit : Vous êtes des dieux. » Donc le nom de Dieu est commu-
+255	24	nicable.
+256	0	¶3° Le nom que nous déclinons si souvent a été donné à Dieu d'après
+256	1	ses opérations. Or tous les noms qui ont été donnés à Dieu d'après ses
+256	2	opérations ou ses effets, comme bon, sage et d'autres, sont communi-
+256	3	cables. Donc, etc.
+256	4	¶Mais on lit dans les oracles divins, Sag., XIV, 21 : « Les hommes ont
+256	5	donné aux pierres et au bois le nom incommunicable. » Or ce nom in-
+256	6	communicable, c'est le nom de Dieu.
+256	7	¶(Conclusion. — Le nom de Dieu est incommunicable dans sa significa-
+256	8	tion propre, mais il ne l'est pas dans telle ou telle signification qu'on peut
+256	9	y attacher.)
+256	10	¶Il faut dire ceci : Un nom peut être communicable de deux manières :
+256	11	dans son sens propre, et par analogie. Or un nom est communicable dans
+256	12	son sens propre, quand on peut l'attribuer à plusieurs dans toute l'éten-
+256	13	due de sa signification; et il est communicable par analogie, quand on
+256	14	ne peut le donner à plusieurs que dans une signification restreinte : ainsi
+256	15	le nom lion s'applique proprement aux animaux qui ont la nature ex-
+256	16	primée par ce mot, et il se communique par analogie aux êtres qui en
+256	17	ont quelque qualité, comme la force, le courage ou l'audace. Maintenant,
+256	18	si l'on veut savoir quels noms sont communicables dans toute l'étendue
+256	19	de leur signification, il faut remarquer que toute forme existant dans un
+256	20	suppôt singulier, dont elle reçoit l'individualisation, est commune à
+256	21	plusieurs êtres selon la chose, ou du moins selon l'idée : ainsi la nature
+256	22	humaine appartient à un grand nombre selon la chose et selon l'idée;
+257	0	mais la nature du soleil appartient à un seul selon la chose et à plusieurs
+257	1	selon l'idée, car on peut se la représenter comme existant dans dix, vingt,
+257	2	mille suppôts. C'est que l'intelligence conçoit la nature de l'espèce en la
+257	3	séparant de l'individu; l'idée qu'elle s'en forme n'implique donc pas son
+257	4	existence dans un ou plusieurs sujets, de sorte qu'on peut la placer dans
+257	5	un grand nombre sans y porter atteinte. Mais l'individu, par cela même
+257	6	qu'il est individu, est séparé de tout autre être. De là les noms qui ont
+257	7	été créés pour désigner un individu sont incommunicables et dans la
+257	8	chose et dans l'idée, car on ne peut concevoir l'objet qu'ils représentent
+257	9	avec la note de la pluralité; de là ces dénominations particulières ne
+257	10	peuvent être communiquées d'une manière propre, mais par analogie
+257	11	seulement, comme on donne à un guerrier le nom d'Achille dans un
+257	12	sens métaphorique pour exprimer qu'il a les qualités de ce héros, sa
+257	13	force, son courage, son intrépidité.
+257	14	¶Quant aux formes simples et subsistantes qui sont individualisées par
+257	15	elles-mêmes et non par un suppôt, comme elles existent réellement, nous
+257	16	leur donnerions, si nous les concevions dans leur essence, des noms tels
+257	17	qu'ils ne pourroient être communiqués ni dans la chose ni dans l'idée,
+257	18	mais seulement par analogie, de la même manière que les noms des in-
+257	19	dividus. Mais comme nous ne pouvons concevoir ces formes sous leur
+257	20	véritable point de vue, en elles-mêmes, dans leur simple unité; comme
+257	21	nous nous les représentons à la façon des choses composées qui trouvent
+257	22	leur complément dans la matière, nous leur donnons des noms concrets
+257	23	qui expriment une nature existant dans un suppôt. Nous devons donc dire
+257	24	des noms qui désignent les natures simples subsistantes, ce que nous
+257	25	avons dit des noms qui dénoncent les choses composées.
+257	26	¶Cela nous ramène directement à notre question. Comme, d'une part, le
+258	0	mot Dieu signifie la nature divine, ainsi que nous l'avons dit; comme,
+258	1	d'une autre part, la nature divine ne se multiplie pas et nous l'avons
+258	2	pareillement démontré : il s'ensuit que le nom dont il s'agit n'est point
+258	3	communicable dans sa signification réelle; mais il l'est dans telle ou telle
+258	4	signification déterminée, plus ou moins arbitraire, de la même manière
+258	5	que le seroit le mot soleil si l'on admettoit plusieurs astres de cette na-
+258	6	ture. C'est ainsi que l'Apôtre écrit Gal., IV, 8 : « Lorsque vous ignoriez
+258	7	Dieu, vous étiez asservis à ceux qui par nature ne sont pas dieux; » c'est-
+258	8	à-dire selon la Glose : « Vous serviez des êtres qui ne sont pas dieux
+258	9	par nature, mais par l'erreur des hommes. » En toute hypothèse, le nom
+258	10	de Dieu ne se communique pas dans toute l'étendue de sa signification,
+258	11	mais sous certains rapports, par analogie : on appelle dieux ceux qui
+258	12	semblent avoir quelque chose de divin, comme dans le nom cité plus
+258	13	haut : « Je l'ai dit : Vous êtes des dieux. » S'il y avoit un nom qui ne
+258	14	désignât pas la nature divine, mais tel ou tel être considéré comme
+258	15	Dieu, il seroit incommunicable de toute manière, et dans la chose et
+258	16	dans l'idée, comme l'étoit peut-être le nom tétragramme chez les Hé-
+258	17	breux. Il en est de même du mot soleil, quand on l'emploi pour dési-
+258	18	gner spécialement l'astre du jour.
+258	19	¶Je réponds aux arguments : 1° La nature divine est communicable
+258	20	dans ce sens, mais dans ce sens seulement, qu'on peut participer à sa
+258	21	ressemblance.
+258	22	¶2° Le nom Dieu n'est pas un nom propre, mais un nom commun; car
+258	23	il exprime la nature divine existant dans un sujet, bien que Dieu lui-
+259	0	même ne soit en réalité ni un être général ni un être particulier. C'est
+259	1	que les noms ne suivent pas la nature des choses, mais l'idée que nous
+259	2	avons dans notre esprit. Toutefois cela n'empêche pas que le nom de Dieu
+259	3	ne soit incommunicable, comme nous l'avons prouvé plus haut.
+259	4	¶3° Les noms bon, sage et les autres semblables ont été donnés à Dieu
+259	5	d'après les perfections qu'il a manifestées dans les créatures; ils signifient
+259	6	donc ces perfections mêmes, si bien qu'ils peuvent se communiquer dans
+259	7	leur signification propre. Au contraire le nom Dieu, emprunté d'une
+259	8	opération particulière à l'Être provident, dénote la nature divine et ne
+259	9	peut se communiquer proprement.
+259	10	ARTICLE X.
+259	11	Le nom Dieu se dit-il univoquement de l'être appelé Dieu par nature, et des êtres
+259	12	appelés dieux par participation ou par erreur?
+259	13	¶Il paroît que le nom Dieu se dit univoquement de l'être appelé Dieu
+259	14	par nature et des êtres appelés dieux par participation ou par erreur.
+259	15	1° Celui qui affirme et celui qui nie ne se contredisent pas, quand ils
+259	16	emploient les mots dans des sens différents; car l'équivoque enlève la
+259	17	contradiction. Or lorsque le catholique dit : « Une idole n'est pas Dieu, »
+259	18	il contredit le païen soutenant qu'une idole est Dieu. Donc le mot Dieu
+259	19	est dit de part et d'autre dans le même sens, c'est-à-dire d'une manière
+259	20	univoque.
+259	21	¶2° Comme les idoles sont dieux par erreur et non selon la vérité, les
+259	22	plaisirs charnels sont le bonheur de la même manière. Or le mot bonheur
+259	23	est dit univoquement de la fausse et de la vraie félicité. Donc le mot Dieu
+260	0	se dit univoquement des dieux par erreur et de Dieu selon la vérité.
+260	1	¶3° Les noms univoques sont ceux qui ont le même sens. Or, quand le
+260	2	catholique dit : « Il y a un Dieu, » il entend un être tout-puissant et
+260	3	digne des plus grands honneurs; mais le gentil n'entend pas autre chose,
+260	4	quand il dit : « Une idole est Dieu. » Donc le mot Dieu est pris dans le
+260	5	même sens, c'est-à-dire univoquement, des deux côtés.
+260	6	¤4° D'autre part, ce qui est dans la pensée est l'image de ce qui est dans
+260	7	la chose, comme le remarque le Philosophe. Or animal s'entend du lion
+260	8	vivant dans un autre sens que du lion peint; donc le mot Dieu se prend
+260	9	aussi dans un autre sens, c'est-à-dire équivoquement, quand on parle
+260	10	du vrai Dieu ou des faux dieux.
+260	11	¤5° En outre, on ne désigne point ce qu'on ne connoît pas. Or le gentil
+260	12	ne connoît pas le vrai Dieu; donc quand il dit : « Une idole est Dieu, » il ne
+260	13	désigne pas le vrai Dieu. Mais le catholique le désigne dans cette affirma-
+260	14	tion : « Il y a un Dieu. » Donc le mot Dieu ne se dit pas univoquement,
+260	15	mais d'une manière équivoque, du vrai Dieu et des faux dieux.
+260	16	¶(Conclusion. — Comme l'idée des êtres appelés dieux par participation
+260	17	ou par erreur dérive de l'idée de Dieu par sa nature, le mot qui les exprime
+260	18	ne s'entend, dans ces trois acceptions, ni univoquement, ni équivoque-
+260	19	ment, mais analogiquement.)
+260	20	¶Il faut dire ceci : Dans les trois significations que nous avons indiquées,
+260	21	lorsque le mot Dieu désigne l'Être infini, les créatures qui lui ressemblent
+261	0	et les idoles inventées par la superstition, il ne se prend ni univoque-
+261	1	ment ni équivoquement, mais analogiquement. En voici la raison. Les
+261	2	univoques ont absolument le même sens; les équivoques ont des sens
+261	3	absolument différents; et les analogues rentrent, par une de leurs signi-
+261	4	fications, dans la définition du même mot pris dans un autre sens : ainsi
+261	5	le mot être dit de la substance sert à définir le même mot appliqué à
+261	6	l'accident; ainsi le qualificatif sain affirmé de l'animal explique sain
+261	7	attribué à l'urine et sain caractérisant le médicament, car les deux der-
+261	8	niers sont, l'un le signe, l'autre la cause du premier. Il en est de même
+261	9	dans la question qui nous occupe : le mot Dieu attribué par nature, fixe
+261	10	la signification du même mot dit par participation ou par erreur; quand
+261	11	nous le donnons à une créature, nous signifions qu'elle participe à la res-
+261	12	semblance de la Divinité; et quand nous l'appliquons à une idole, nous
+261	13	désignons une chose que l'erreur élève à la dignité suprême. Ce nom
+261	14	renferme donc plusieurs significations qui rentrent les unes dans les
+261	15	autres; il est donc employé d'une manière analogue.
+261	16	¶Je réponds aux arguments : 1° un nom se multiplie, non par les objets
+261	17	auxquels on l'attribue, mais par les sens qu'on lui prête. Ainsi, qu'on
+261	18	applique le mot homme à tort et à travers, à ceci ou à cela, il reste un;
+261	19	mais il deviendra multiple si on lui fait signifier tantôt une chose, tantôt
+261	20	une autre, aujourd'hui la nature humaine, demain une pierre, une
+261	21	maison, etc. Lors donc que le catholique dit : « L'idole n'est pas Dieu, »
+262	0	il contredit le païen qui soutient le contraire; car ils emploient l'un et
+262	1	l'autre le mot Dieu dans le même sens pour signifier l'Être infini. En
+262	2	effet, quand l'infidèle dit : « L'idole est Dieu, » il entend le Dieu par
+262	3	nature, et non les dieux par erreur; autrement il seroit dans le vrai,
+262	4	d'autant plus que les catholiques emploient eux-mêmes le mot Dieu
+262	5	dans le sens abusif, par exemple quand ils disent avec le Roi-Prophète,
+262	6	Ps. XCV, 5 : « Tous les dieux des nations sont des démons. »
+262	7	¶2° et 3° Il faut répondre la même chose au deuxième et au troisième
+262	8	argument; car ils excipent des diverses applications du mot Dieu, et
+262	9	non de ses diverses significations.
+262	10	¶4° Animal, dit d'un animal véritable et d'un animal peint, n'est pas
+262	11	employé d'une manière proprement équivoque. Aristote, dont on in-
+262	12	voque le témoignage, a pris le mot équivoque dans un sens large, comme
+262	13	embrassant les analogues; car aussi bien les analogues peuvent, quelque-
+262	14	fois, s'employer d'une manière équivoque.
+262	15	¶5° Ni le catholique ni l'infidèle ne connoissent la nature divine telle
+262	16	qu'elle est en elle-même; mais l'un et l'autre la connoissent, comme nous
+262	17	l'avons dit tant de fois, sous quelques rapports, d'après l'idée de causalité,
+262	18	de prééminence et d'exclusion. Quand donc le païen dit : « S'il y avoit un
+262	19	homme qui n'eût aucune connoissance de Dieu, il ne le nommeroit pas,
+262	20	si ce n'est comme lorsque nous prononçons des noms sans les comprendre.
+263	0	ARTICLE XI.
+263	1	Le nom Celui qui est est-il avant tous le nom propre de Dieu?
+263	2	¶Il paroît que le nom Celui qui est (Jéhovah) n'est pas avant tous le
+263	3	nom propre de Dieu. 1° Comme nous l'avons dit, le nom Dieu ne peut
+263	4	être communiqué. Or le nom Celui qui est peut être communiqué :
+263	5	donc il n'est pas avant tous le nom propre de Dieu.
+263	6	¶2° L'Aréopagite dit, Noms divins, III : « Le mot bon caractérise ex-
+263	7	cellemment tout ce que Dieu a produit. Or le propre de Dieu, c'est d'être
+263	8	le principe de toute chose. Donc bon est par excellence le nom propre
+263	9	de Dieu.
+263	10	¶3° Tous les noms de Dieu doivent impliquer relation aux créatures,
+263	11	puisque nous ne le connoissons que par elles. Or le nom Celui qui est
+263	12	n'implique pas relation aux créatures; donc ce nom n'est pas plus que
+263	13	tous les autres le nom propre de Dieu.
+263	14	¶Mais comme Moïse demandoit à Dieu quel nom il devoit lui donner
+263	15	auprès des Hébreux, Dieu répondit à Moïse, Exode, III, 14 : « Tu leur
+263	16	diras : Celui qui est m'a envoyé vers vous (1).
+264	0	¶(Conclusion. — Celui qui est est par excellence le nom propre de Dieu.)
+264	1	¶Il faut dire ceci : Celui qui est forme avant tous les autres noms le
+264	2	nom propre de Dieu, et cela pour trois raisons.
+264	3	¶Premièrement, par sa signification. Celui qui est n'exprime pas une
+264	4	forme, mais l'être même. Puis donc que l'être de Dieu est son essence,
+265	0	et qu'il a seul ce privilége, le nom dont il s'agit forme son nom propre
+265	1	par excellence.
+265	2	¶Secondement, par son universalité. Tous les noms divins présentent
+265	3	une signification moins générale que Celui qui est; ou s'ils renferment
+265	4	au fond le même sens, toujours ils l'informent et le limitent en y joignant
+266	0	quelque idée accessoire. Nous ne pouvons, dans l'état de la vie présente,
+266	1	connoître l'essence divine en elle-même, positivement; et toutes les fois
+266	2	que nous déterminons le mode sous lequel nous la concevons, nous restons
+266	3	au-dessous de ce qu'elle est en réalité. D'après cela, moins les noms sont
+266	4	déterminés, plus ils sont absolus, généraux, plus ils expriment Dieu fidèle-
+267	0	ment, proprement. C'est pourquoi saint Jean Damascène dit, Foi orth.,
+267	1	I, 12 : « Le premier nom de Dieu, c'est Celui qui est; car il renferme l'être
+267	2	tout entier, comme l'océan sans bornes et sans rivages de la substance. »
+267	3	Tous les autres noms précisent quelque mode de la substance, mais le nom
+267	4	dont il s'agit n'en précise aucun; il les laisse tous indéterminés, et c'est
+267	5	ainsi qu'il exprime « l'océan sans bornes et sans rivages de la substance. »
+267	6	¶Troisièmement, par l'idée accessoire qu'il ajoute à sa signification
+267	7	principale. Celui qui est signifie non-seulement l'être, mais l'être tou-
+267	8	jours présent : idée qui convient admirablement à Dieu, puisque son
+267	9	existence n'a ni passé ni futur, comme le dit saint Augustin.
+267	10	¶Je réponds aux arguments : 1° soit que l'on envisage le nom Celui qui
+267	11	est dans son origine, comme venant d'être; soit qu'on le considère dans
+267	12	sa signification, tel que nous l'exposions à l'instant même, il désigne
+267	13	plus proprement son objet que le nom Dieu; mais si on le considère
+267	14	dans le sens qu'on a voulu lui donner, Dieu l'exprime d'une manière
+267	15	plus spéciale et plus exclusive, car ce mot a été formé pour désigner la
+267	16	nature infinie. Enfin le nom tétragramme (Jéhovah) est le nom le plus
+267	17	propre qu'on puisse donner à l'Être suprême, puisqu'on l'a réservé pour
+267	18	représenter à l'esprit la substance incommunicable, singulière, si l'on
+267	19	nous passe le terme, de la Divinité.
+267	20	¶2° Bon est le principal nom de Dieu quand on le considère relative-
+267	21	ment, comme cause, mais non lorsqu'on l'envisage absolument, dans son
+267	22	essence; car l'idée de l'être absolu précède l'idée de cause.
+268	0	¶3° Rien n'exige que tous les noms divins signifient quelque rapport du
+268	1	Créateur avec ses ouvrages; la nature de nos connoissances demande
+268	2	seulement qu'ils aient été imposés d'après quelques-unes des perfections
+268	3	infinies manifestées dans les créatures. Or la première de ces perfections,
+268	4	c'est l'être, d'où vient le nom Celui qui est.
+268	5	ARTICLE XII.
+268	6	Peut-on former sur Dieu des propositions affirmatives?
+268	7	¶Il paroît qu'on ne peut former sur Dieu aucune proposition affirma-
+268	8	tive. 1° L'Aréopagite dit, Hiér. cél., II : « A l'égard de Dieu, les néga-
+268	9	tions sont vraies, mais les affirmations sont inexactes. »
+268	10	¶2° Boëce dit aussi, De la Trin. : « Une forme simple ne peut être le
+268	11	sujet d'aucune proposition. » Or Dieu est la forme simple par excellence,
+268	12	comme nous l'avons prouvé; donc il ne peut être le sujet d'aucune pro-
+268	13	position. Mais tout ce dont on affirme quelque chose devient le sujet
+268	14	d'une proposition; donc on ne peut formuler aucune proposition affir-
+268	15	mative à l'égard de Dieu.
+268	16	¶3° Quand l'esprit conçoit une chose autrement qu'elle n'est, il tombe
+268	17	dans le faux. Or l'être de Dieu est absolument simple, comme nous
+268	18	l'avons prouvé plus haut; et quand l'esprit forme une proposition affir-
+268	19	mative, il conçoit quelque chose de composé (1). Donc on ne peut former
+268	20	sur Dieu de proposition affirmative sans tomber dans le faux.
+268	21	¶Mais ce qui est de foi ne peut être erroné. Or une foule de propositions
+269	0	affirmatives sont de foi, comme celles-ci : « Dieu est triple et un, — Dieu
+269	1	est tout-puissant (1). » Donc on peut former des propositions affirmatives
+269	2	à l'égard de Dieu.
+269	3	¶(Conclusion. — Comme l'esprit humain ne connoît pas Dieu d'une
+269	4	manière conforme à son unité, mais sous des idées diverses, il peut
+269	5	former à son égard des propositions affirmatives.)
+269	6	¶Il faut dire ceci : On peut former sur Dieu des propositions affirma-
+269	7	tives, deux mots vont le faire comprendre. Lorsque nous formulons une
+269	8	proposition affirmative, l'attribut et le sujet doivent énoncer des choses
+269	9	identiques dans la réalité et diverses dans l'idée : règle qui s'observe sans
+269	10	exception, rigoureusement, soit avec les attributs accidentels, soit avec
+269	11	les attributs essentiels. Ainsi, dans cette proposition : « L'homme est
+269	12	blanc, » les choses exprimées par les deux termes sont identiques réelle-
+269	13	ment, puisqu'elles existent dans le même sujet; mais elles diffèrent ra-
+269	14	tionnellement, puisqu'elles offrent des idées distinctes. Ainsi, dans cette
+269	15	autre proposition : « L'homme est un animal, » le même suppôt ren-
+269	16	ferme deux choses différentes sous une même idée : la nature sensible
+269	17	qui forme l'animal, et la nature rationnelle qui constitue l'homme; si
+269	18	bien qu'ici encore le sujet et le prédicat sont une seule et même chose
+269	19	dans la réalité, mais deux choses différentes dans l'idée. Et la loi que
+269	20	nous venons de poser, on la retrouve jusque dans les propositions qui affir-
+269	21	ment les deux termes l'un de l'autre (2); car l'intelligence prend le sujet
+270	0	pour en faire le suppôt, et l'attribut pour en faire la nature de la forme
+270	1	existant dans le même suppôt; tout cela d'après l'axiome, que les attri-
+270	2	buts s'affirment formellement et les sujets matériellement. Or, dans toute
+270	3	proposition, la différence des idées se trouve représentée par la dualité
+270	4	du sujet et du prédicat, et l'identité des choses a son signe dans leur
+270	5	union à l'aide de la copule.
+270	6	¶Appliquons ces principes à notre question. Bien que Dieu soit un et
+270	7	simple en lui-même, nous le concevons sous des idées multiples, parce
+270	8	que nous ne pouvons le concevoir tel qu'il est dans sa nature; mais nous
+270	9	savons que ces idées diverses ont pour objet une substance une et simple.
+270	10	Eh bien, la pluralité des concepts est représentée par la pluralité du sujet
+270	11	et de l'attribut, et l'unité de la substance l'est par l'unité de la proposition.
+270	12	¶Je réponds aux arguments : 1° l'Aréopagite dit que les affirmations
+270	13	relatives à Dieu sont inexactes, ou impropres d'après une autre version,
+270	14	parce qu'aucun nom ne convient à l'Être infini par le mode de sa signi-
+270	15	fication.
+270	16	¶2° Nous ne pouvons concevoir les formes simples telles qu'elles sont en
+270	17	elles-mêmes; mais nous les concevons à la manière des choses composées,
+270	18	grâce aux idées qu'expriment ces deux termes, articuler des propositions
+270	19	affirmatives sur la forme simple.
+270	20	¶3° « Quand l'esprit connoît une chose autrement qu'elle n'est, il tombe
+271	0	dans le faux : » cette proposition renferme une équivoque. En effet, l'ad-
+271	1	verbe autrement qualifie concevoir, ou relativement à l'objet, ou relati-
+271	2	vement au sujet. D'abord, si relativement à l'objet, la proposition est
+271	3	vraie; car elle signifie : « Lorsque l'esprit conçoit qu'une chose est au-
+271	4	trement qu'elle n'est, il tombe dans le faux. » Mais cela n'a pas lieu dans
+271	5	le cas dont il s'agit : lorsque nous affirmons telle ou telle chose de Dieu,
+271	6	nous ne le concevons pas comme un être composé, mais comme un être
+271	7	simple. Ensuite, si l'adverbe autrement qualifie concevoir par rapport
+271	8	au sujet, la proposition n'est plus vraie; car elle signifie alors : « Quand
+271	9	l'esprit ne conçoit pas les choses par un acte semblable à leur nature, il
+271	10	tombe dans le faux. « Autre est le mode de comprendre pour l'intelli-
+271	11	gence, autre le mode d'être pour les choses. Ainsi notre esprit conçoit
+271	12	immatériellement les êtres matériels qui sont au-dessous de lui, non pas
+271	13	qu'il les croie exempts de matière, mais parce que le mode de ses concep-
+271	14	tions se trouve hors de cette entité. Semblablement, lorsqu'il conçoit les
+271	15	êtres simples qui sont au-dessus de lui, il les conçoit selon le mode de
+271	16	son existence, c'est-à-dire d'une manière composée, bien qu'il n'ignore
+271	17	pas que ces êtres sont absolument simples. Voilà comment nous ne tom-
+271	18	bons pas dans le faux, quand nous formons sur Dieu des propositions
+271	19	composées.
