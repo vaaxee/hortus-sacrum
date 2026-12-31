@@ -22,10 +22,10 @@ PIECES = [p for f in FICHIERS for p in f["pieces"]]
 VOLUMES = {v for f in FICHIERS for v in f["source"]["volumes"]}
 ANNEE = OFFICE / "breviaire" / "2026-2027"
 COMMUNS = json.loads((ANNEE / "communs.json").read_text(encoding="utf-8"))["paragraphes"]
-HEURES = {1: "laudes", 2: "prime", 3: "tierce", 4: "sexte", 5: "none", 6: "vêpres", 7: "complies"}  # 0 : matines, à venir
+HEURES = {0: "matines", 1: "laudes", 2: "prime", 3: "tierce", 4: "sexte", 5: "none", 6: "vêpres", 7: "complies"}
 # Lignes de Divinum Officium qui ne sont pas du texte à dire : titres, références, rubriques.
 RUBRIQUE = re.compile(
-    r"^(###|\[r\](?!Ant\.|Benedictio)|Extra Chorum|Deinde dicitur|Si post Completorium|secunda Domine|"
+    r"^(###|\[r\](?!Ant\.|Absolutio|Benedictio)|Extra Chorum|Deinde dicitur|Si post Completorium|secunda Domine|"
     r"(Pater Noster|Credo) dicitur|In hac oratione, ad litteram|Et si tunc terminetur|Reliqua omittuntur)"
 )
 
