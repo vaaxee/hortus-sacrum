@@ -160,6 +160,13 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - **Sainte Face** (abbé Janvier, *Manuel de l'Archiconfrérie de la Sainte-Face*, 3e éd., Tours 1895, revue d'après les décrets du Saint-Office ; `vendor/sources/face/janvier.pdf`) : Flèche d'or, amende honorable, consécration, promesses, petite couronne (`janvier:*` dans `data/prieres/sources.json`) ; prière de sainte Thérèse à la sainte Face (Thésaurisons n° 235, 500 jours). Neuvaine, petit chemin de croix, rosaire et petit office faits ensuite ; le 22 nov., dix pièces de plus (litanies de l'Écriture, consécration des membres, actes, louanges, couronnes) avec les manuels du Cœur de Marie (Desgenettes 1852) et de la Garde d'honneur (Bourg 1886) : `docs/audits/ARCHICONFRERIES_FR_2026-11-22.md` (proposition d'intégration à trancher, rien de branché).
 - **S. Alphonse, Visites au Saint-Sacrement et à la sainte Vierge** (Lyon, Perisse, 1862, trad. revue par le P. Baudrant) : recueil `data/recueils/liguori-visites.json` (I:0 introduction et prières de chaque visite, J:1…J:31), construit par `engine/recueils/liguori/visites.py` (couche texte Google, traits d'union perdus retrouvés grâce à la seconde lecture Tesseract, mots collés ou coupés d'après le dictionnaire, corrections relues `visites_corrections.json`, décisions `liguori/relecture/`). Lisible dans Méditations → bibliothèque.
 
+## Le latin sous un bouton (31 déc., branche `claude/bouton-latin`)
+
+Une seule langue à l'écran, l'autre sous un bouton, le même partout (`app/src/lib/langues.ts`, `BoutonLangue.svelte`). Le français
+d'abord ; le latin d'abord pour la liturgie (`LATIN_DABORD`) et les prières dont l'indulgence demande le latin. Le choix se garde
+par prière sur l'appareil (`langues-depliees`). Pour montrer une prière qui a du latin : `rendrePriere()` ; une lecture :
+`lecturePliee()`. Listes : `docs/audits/LATIN_SOUS_UN_BOUTON_2026-12-31.md`.
+
 ## Chantiers ouverts au 26 novembre (pour la session suivante)
 
 **Lire d'abord `docs/CONSIGNES_SESSION_SUIVANTE.md`** : la fiche de passation. Elle contient l'état de `main`, les décisions
