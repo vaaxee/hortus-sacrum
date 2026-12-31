@@ -208,8 +208,9 @@ Prime et Complies de l'Ordinaire, *Quicumque* et antiennes de ces heures au Psau
 l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-12-29.md`, § 7 et 8.
 
 **Lot 1, premier morceau** (31 déc., branche `claude/breviaire-hugueny-lot1`) : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres,
-`hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). Suite : Psautier des heures du jour, Matines, puis Commun des saints ;
-ensuite, nouveau point avec l'utilisateur avant les propres.
+`hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). **Deuxième morceau** (branche
+`claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). **Troisième morceau**
+(branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). Suite : Commun des saints (lot 2) ; ensuite, nouveau point avec l'utilisateur avant les propres.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
