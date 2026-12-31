@@ -9,9 +9,9 @@
         "pourquoi": [
           {"texte": "Chaque matin, pour commencer la journée et l’offrir à Dieu.", "source": "Livres anciens réunis : Paroissien romain ; Beringer, Les Indulgences, 1925 ; Thésaurisons pour le ciel, 1941"}
         ]},
-      "revision": 7,
+      "revision": 8,
       "rang": "praecipua",
-      "source": "Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions ») ; décision du 24 déc. (docs/audits/PRIERE_DU_MATIN_2026-12-24.md) : l'offrande pour gagner les indulgences chaque jour, une intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi et samedi ; litanies de la bonne mort en trois parties lundi, mercredi et vendredi), invocation de la sainte Vierge, de saint Joseph et de tous les saints, prière pour les personnes et les âmes du purgatoire (Ench. 1952, n° 13), Confiteor le soir seulement",
+      "source": "décision de l'utilisateur du 31 déc. 2026 (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md) : la fête l'emporte sur le jour de la semaine, le temps pascal a son ton ; Audit des dévotions, § 2.1 ; arbitrage du 19 nov. : la prière du matin d'abord, l'offrande ensuite ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : oraison de Prime, acte d'offrande de Desgenettes, Suscipe et prière de saint Edmond à la place de textes sans indulgence ni prescription ; décision du 2 déc. : l'Ave dit trois fois avec l'invocation de saint Alphonse, comme le soir (Beringer 1925, n° 444 ; Ench. 1952, n° 358 ; répétition déclarée dans « repetitions ») ; décision du 24 déc. (docs/audits/PRIERE_DU_MATIN_2026-12-24.md) : l'offrande pour gagner les indulgences chaque jour, une intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi et samedi ; litanies de la bonne mort en trois parties lundi, mercredi et vendredi), invocation de la sainte Vierge, de saint Joseph et de tous les saints, prière pour les personnes et les âmes du purgatoire (Ench. 1952, n° 13), Confiteor le soir seulement",
       "page": {
         "moment": "matin",
         "ordre": 10,
@@ -168,41 +168,16 @@
             },
             "quand": {"jours_semaine": [2, 4]}
           },
-          {
-            "partie": "Litanies de l’humilité",
-            "quand": {"jours_semaine": [0, 2, 4, 6]}
-          },
-          {
-            "texte": "sylvain1873:litanies-de-l-humilite",
-            "quand": {"jours_semaine": [0, 2, 4, 6]}
-          },
-          {
-            "partie": "Litanies de la bonne mort (1re partie)",
-            "quand": {"jours_semaine": [1]}
-          },
-          {
-            "texte": "beringer:pour-une-bonne-mort",
-            "extrait": {"a": "Quand mon imagination, agitée"},
-            "quand": {"jours_semaine": [1]}
-          },
-          {
-            "partie": "Litanies de la bonne mort (2e partie)",
-            "quand": {"jours_semaine": [3]}
-          },
-          {
-            "texte": "beringer:pour-une-bonne-mort",
-            "extrait": {"de": "Quand mon imagination, agitée", "a": "Quand les derniers soupirs"},
-            "quand": {"jours_semaine": [3]}
-          },
-          {
-            "partie": "Litanies de la bonne mort (3e partie)",
-            "quand": {"jours_semaine": [5]}
-          },
-          {
-            "texte": "beringer:pour-une-bonne-mort",
-            "extrait": {"de": "Quand les derniers soupirs"},
-            "quand": {"jours_semaine": [5]}
-          },
+          {"partie": "Litanies de l’humilité", "quand": {"ou": [{"jours_semaine": [0, 2, 4, 6]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Épiphanie de Notre-Seigneur|Immaculée Conception de|Assomption de|Fête-Dieu|Sacré-Cœur de Jésus|Nativité de Saint Jean|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang|Dédicace de S\\. Michel|Toussaint)"}]}]}},
+          {"texte": "sylvain1873:litanies-de-l-humilite", "quand": {"ou": [{"jours_semaine": [0, 2, 4, 6]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Épiphanie de Notre-Seigneur|Immaculée Conception de|Assomption de|Fête-Dieu|Sacré-Cœur de Jésus|Nativité de Saint Jean|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang|Dédicace de S\\. Michel|Toussaint)"}]}]}},
+          {"partie": "Litanies de la bonne mort (1re partie)", "quand": {"jours_semaine": [1], "sauf": {"ou": [{"tempora": ["Temps pascal"]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Épiphanie de Notre-Seigneur|Immaculée Conception de|Assomption de|Fête-Dieu|Sacré-Cœur de Jésus|Nativité de Saint Jean|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang|Dédicace de S\\. Michel|Toussaint)"}]}]}}},
+          {"texte": "beringer:pour-une-bonne-mort", "extrait": {"a": "Quand mon imagination, agitée"}, "quand": {"jours_semaine": [1], "sauf": {"ou": [{"tempora": ["Temps pascal"]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Épiphanie de Notre-Seigneur|Immaculée Conception de|Assomption de|Fête-Dieu|Sacré-Cœur de Jésus|Nativité de Saint Jean|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang|Dédicace de S\\. Michel|Toussaint)"}]}]}}},
+          {"partie": "Litanies de la bonne mort (2e partie)", "quand": {"jours_semaine": [3], "sauf": {"ou": [{"tempora": ["Temps pascal"]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Épiphanie de Notre-Seigneur|Immaculée Conception de|Assomption de|Fête-Dieu|Sacré-Cœur de Jésus|Nativité de Saint Jean|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang|Dédicace de S\\. Michel|Toussaint)"}]}]}}},
+          {"texte": "beringer:pour-une-bonne-mort", "extrait": {"de": "Quand mon imagination, agitée", "a": "Quand les derniers soupirs"}, "quand": {"jours_semaine": [3], "sauf": {"ou": [{"tempora": ["Temps pascal"]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Épiphanie de Notre-Seigneur|Immaculée Conception de|Assomption de|Fête-Dieu|Sacré-Cœur de Jésus|Nativité de Saint Jean|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang|Dédicace de S\\. Michel|Toussaint)"}]}]}}},
+          {"partie": "Litanies de la bonne mort (3e partie)", "quand": {"jours_semaine": [5], "sauf": {"ou": [{"tempora": ["Temps pascal"]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Épiphanie de Notre-Seigneur|Immaculée Conception de|Assomption de|Fête-Dieu|Sacré-Cœur de Jésus|Nativité de Saint Jean|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang|Dédicace de S\\. Michel|Toussaint)"}]}]}}},
+          {"texte": "beringer:pour-une-bonne-mort", "extrait": {"de": "Quand les derniers soupirs"}, "quand": {"jours_semaine": [5], "sauf": {"ou": [{"tempora": ["Temps pascal"]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Épiphanie de Notre-Seigneur|Immaculée Conception de|Assomption de|Fête-Dieu|Sacré-Cœur de Jésus|Nativité de Saint Jean|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang|Dédicace de S\\. Michel|Toussaint)"}]}]}}},
+          {"partie": "En l’honneur de la Résurrection", "quand": {"jours_semaine": [1, 3, 5], "tempora": ["Temps pascal"], "sauf": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}}},
+          {"texte": "olier1856:resurrection-au-reveil", "quand": {"jours_semaine": [1, 3, 5], "tempora": ["Temps pascal"], "sauf": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}}},
           {
             "partie": "Intentions et recommandations"
           },
@@ -489,24 +464,37 @@
           {"quand": {"jours_semaine": [1, 4]}, "texte": "Le {jour}, vous méditez les mystères joyeux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"},
           {"quand": {"jours_semaine": [2, 5]}, "texte": "Le {jour}, vous méditez les mystères douloureux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"},
           {"quand": {"jours_semaine": [0, 3, 6]}, "texte": "Le {jour}, vous méditez les mystères glorieux, selon la coutume.", "source": "Coutume : Léon XIII, Ubi primum, 2 octobre 1898, n° XIII ; Beringer, Les Indulgences, 1905, t. I, p. 519"},
-          {"quand": {"jours_semaine": [0, 4], "mois": [1]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, en janvier, les litanies du saint Nom de Jésus.", "source": "en janvier : programme de l’app"},
-          {"quand": {"jours_semaine": [0], "sauf": {"mois": [1]}}, "dit": ["fervent:litanies-sainte-trinite"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la très sainte Trinité.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [0], "sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-des-saints"], "ajout": true, "texte": "À la fin, cette semaine, les litanies des saints.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [0, 4], "sauf": {"mois": [1]}}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du saint Nom de Jésus.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [1]}, "dit": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"], "ajout": true, "texte": "À la fin, les litanies pour les âmes du purgatoire, à qui le lundi est donné.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [2]}, "dit": ["fervent:litanies-ange-gardien"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de l’Ange gardien : le mardi est donné aux saints Anges.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [2]}, "dit": ["jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la sainte Face, honorée le mardi.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [3]}, "dit": ["beringer:litanies-saint-joseph"], "ajout": true, "texte": "À la fin, les litanies de saint Joseph, à qui le mercredi est donné.", "source": "litanies du jour : programme de l’app"},
-          {"quand": {"jours_semaine": [4], "sauf": {"mois": [1]}}, "dit": ["fervent:litanies-saint-sacrement"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du Saint-Sacrement : le jeudi lui est donné.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [5]}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du Sacré-Cœur.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [5]}, "dit": ["lefebvre1870:litanies-de-la-passion"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la Passion.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [5]}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de Notre-Dame des Sept Douleurs.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [6]}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, les litanies de Notre-Dame des Sept Douleurs ; celles de la sainte Vierge se disent à la petite couronne.", "source": "litanies du jour : choix de l’app"}
+          {"quand": {"jours_semaine": [0, 4], "mois": [1], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, en janvier, les litanies du saint Nom de Jésus.", "source": "en janvier : programme de l’app"},
+          {"quand": {"jours_semaine": [0], "sauf": {"ou": [{"mois": [1]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}]}}, "dit": ["fervent:litanies-sainte-trinite"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la très sainte Trinité.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [0], "sauf": {"ou": [{"mois": [1]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}]}}, "dit": ["paroissien:litanies-des-saints"], "ajout": true, "texte": "À la fin, cette semaine, les litanies des saints.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [0, 4], "sauf": {"ou": [{"mois": [1]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}]}}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du saint Nom de Jésus.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [1], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"], "ajout": true, "texte": "À la fin, les litanies pour les âmes du purgatoire, à qui le lundi est donné.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [2], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["fervent:litanies-ange-gardien"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de l’Ange gardien : le mardi est donné aux saints Anges.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [2], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la sainte Face, honorée le mardi.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [3], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["beringer:litanies-saint-joseph"], "ajout": true, "texte": "À la fin, les litanies de saint Joseph, à qui le mercredi est donné.", "source": "litanies du jour : programme de l’app"},
+          {"quand": {"jours_semaine": [4], "sauf": {"ou": [{"mois": [1]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}]}}, "dit": ["fervent:litanies-saint-sacrement"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du Saint-Sacrement : le jeudi lui est donné.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [5], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du Sacré-Cœur.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [5], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["lefebvre1870:litanies-de-la-passion"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la Passion.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [5], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de Notre-Dame des Sept Douleurs.", "source": "litanies : à tour de rôle, programme de l’app"},
+          {"quand": {"jours_semaine": [6], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, les litanies de Notre-Dame des Sept Douleurs ; celles de la sainte Vierge se disent à la petite couronne.", "source": "litanies du jour : choix de l’app"},
+          {"quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, pour la fête, les litanies du saint Nom de Jésus.", "source": "litanies : choix de l’app"},
+          {"quand": {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, pour la fête, les litanies du saint Nom de Jésus.", "source": "litanies : choix de l’app"},
+          {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "dit": ["liguori1841:litanies-saint-esprit"], "ajout": true, "texte": "À la fin, pour la fête, les litanies du Saint-Esprit.", "source": "litanies : choix de l’app"},
+          {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, "dit": ["alcantara1867:litanies-de-la-bienheureuse-vierge"], "ajout": true, "texte": "À la fin, pour la fête, les litanies de la bienheureuse Vierge.", "source": "litanies : choix de l’app"},
+          {"quand": {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, "dit": ["beringer:litanies-saint-joseph"], "ajout": true, "texte": "À la fin, pour la fête, les litanies de saint Joseph.", "source": "litanies : choix de l’app"},
+          {"quand": {"office": "^Très Sainte Trinité$"}, "dit": ["fervent:litanies-sainte-trinite"], "ajout": true, "texte": "À la fin, pour la fête, les litanies de la très sainte Trinité.", "source": "litanies : choix de l’app"},
+          {"quand": {"office": "^Fête-Dieu"}, "dit": ["fervent:litanies-saint-sacrement"], "ajout": true, "texte": "À la fin, pour la fête, les litanies du Saint-Sacrement.", "source": "litanies : choix de l’app"},
+          {"quand": {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "À la fin, pour la fête, les litanies du Sacré-Cœur.", "source": "litanies : choix de l’app"},
+          {"quand": {"office": "^Le Très Précieux Sang"}, "dit": ["lefebvre1870:litanies-de-la-passion"], "ajout": true, "texte": "À la fin, pour la fête, les litanies de la Passion.", "source": "litanies : choix de l’app"},
+          {"quand": {"office": "^Dédicace de S\\. Michel Archange$"}, "dit": ["liguori1841:litanies-saints-anges"], "ajout": true, "texte": "À la fin, pour la fête, les litanies des saints Anges.", "source": "litanies : choix de l’app"},
+          {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, "dit": ["paroissien:litanies-des-saints"], "ajout": true, "texte": "À la fin, pour la fête, les litanies des saints.", "source": "litanies : choix de l’app"},
+          {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [5]}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "À la fin, au temps pascal, les litanies du Sacré-Cœur.", "source": "litanies : choix de l’app"},
+          {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [6]}, "dit": ["alcantara1867:litanies-de-la-bienheureuse-vierge"], "ajout": true, "texte": "À la fin, au temps pascal, les litanies de la bienheureuse Vierge.", "source": "litanies : choix de l’app"}
         ]},
-      "revision": 7,
+      "revision": 8,
       "rang": "praecipua",
       "duree": 24,
-      "source": "SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet, et la page se suit partie par partie (la méthode et les notices repliées, le texte inchangé) ; durée : 20 min, et 4 min de litanies en moyenne",
+      "source": "décision de l'utilisateur du 31 déc. 2026 (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md) : la fête l'emporte sur le jour de la semaine, le temps pascal a son ton ; SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet, et la page se suit partie par partie (la méthode et les notices repliées, le texte inchangé) ; durée : 20 min, et 4 min de litanies en moyenne",
       "page": {
         "moment": "journee",
         "ordre": 40,
@@ -531,7 +519,7 @@
           {"texte": "montfort:methode-rosaire", "extrait": {"de": "Je vous salue, Marie, Fille très aimable du Père éternel", "alineas": ["Je vous salue, Souveraine Princesse", "Je vous salue, Refuge assuré", "Je me consacre tout à vous", "Écoutez, ma Princesse", "Ô mon espérance !"]}, "suite": true},
           {"point": "fin"},
           {"partie": "Litanies du jour", "titres": true},
-          {"texte": {"selon": "quand", "cas": [{"quand": {"jours_semaine": [0]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}, "texte": "fervent:litanies-sainte-trinite"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-0", "unite": "semaine", "parmi": ["fervent:litanies-sainte-trinite", "paroissien:litanies-saint-nom", "paroissien:litanies-des-saints"]}}}, {"quand": {"jours_semaine": [1]}, "texte": {"selon": "rotation", "roue": "roue:litanies-1", "unite": "semaine", "parmi": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"]}}, {"quand": {"jours_semaine": [2]}, "texte": {"selon": "rotation", "roue": "roue:litanies-2", "unite": "semaine", "parmi": ["fervent:litanies-ange-gardien", "jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"]}}, {"quand": {"jours_semaine": [3]}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"jours_semaine": [4]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-4", "unite": "semaine", "parmi": ["fervent:litanies-saint-sacrement", "paroissien:litanies-saint-nom"]}}}, {"quand": {"jours_semaine": [5]}, "texte": {"selon": "rotation", "roue": "roue:litanies-5", "unite": "semaine", "parmi": ["beringer:litanies-sacre-coeur", "jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-de-la-passion", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"]}}, {"quand": {"jours_semaine": [6]}, "texte": "jardin:litanies-de-notre-dame-des-sept-douleurs"}]}}
+          {"texte": {"selon": "quand", "cas": [{"quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "texte": "liguori1841:litanies-saint-esprit"}, {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, "texte": "alcantara1867:litanies-de-la-bienheureuse-vierge"}, {"quand": {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"office": "^Très Sainte Trinité$"}, "texte": "fervent:litanies-sainte-trinite"}, {"quand": {"office": "^Fête-Dieu"}, "texte": "fervent:litanies-saint-sacrement"}, {"quand": {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, "texte": "beringer:litanies-sacre-coeur"}, {"quand": {"office": "^Le Très Précieux Sang"}, "texte": "lefebvre1870:litanies-de-la-passion"}, {"quand": {"office": "^Dédicace de S\\. Michel Archange$"}, "texte": "liguori1841:litanies-saints-anges"}, {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, "texte": "paroissien:litanies-des-saints"}, {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [5]}, "texte": "beringer:litanies-sacre-coeur"}, {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [6]}, "texte": "alcantara1867:litanies-de-la-bienheureuse-vierge"}, {"quand": {"jours_semaine": [0]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}, "texte": "fervent:litanies-sainte-trinite"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-0", "unite": "semaine", "parmi": ["fervent:litanies-sainte-trinite", "paroissien:litanies-saint-nom", "paroissien:litanies-des-saints"]}}}, {"quand": {"jours_semaine": [1]}, "texte": {"selon": "rotation", "roue": "roue:litanies-1", "unite": "semaine", "parmi": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"]}}, {"quand": {"jours_semaine": [2]}, "texte": {"selon": "rotation", "roue": "roue:litanies-2", "unite": "semaine", "parmi": ["fervent:litanies-ange-gardien", "jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"]}}, {"quand": {"jours_semaine": [3]}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"jours_semaine": [4]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-4", "unite": "semaine", "parmi": ["fervent:litanies-saint-sacrement", "paroissien:litanies-saint-nom"]}}}, {"quand": {"jours_semaine": [5]}, "texte": {"selon": "rotation", "roue": "roue:litanies-5", "unite": "semaine", "parmi": ["beringer:litanies-sacre-coeur", "jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-de-la-passion", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"]}}, {"quand": {"jours_semaine": [6]}, "texte": "jardin:litanies-de-notre-dame-des-sept-douleurs"}]}}
         ],
         "sous_titre": {"selon": "jour_semaine", "valeurs": ["Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux"]}
       }
@@ -1232,45 +1220,38 @@
     {
       "id": "prog:devotion-lundi",
       "titre": "Dévotion du lundi : les âmes du purgatoire",
+      "titres": [
+        {"quand": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, "titre": "Dévotion du lundi : l’Enfant Jésus"},
+        {"quand": {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, "titre": "Dévotion du lundi : Jésus ressuscité"},
+        {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, "titre": "Dévotion du lundi : le Saint-Esprit"},
+        {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, "titre": "Dévotion du lundi : la sainte Vierge"},
+        {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, "titre": "Dévotion du lundi : tous les saints"},
+        {"quand": {"office": "^Le Très Précieux Sang"}, "titre": "Dévotion du lundi : le Précieux Sang"}
+      ],
       "motif": {"fins": ["intercession", "propitiation"], "objets": ["ames-du-purgatoire"], "note": "dédicace du lundi : les âmes du purgatoire (cycles.json)",
         "pourquoi": [
+          {"quand": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, "dit": ["eudes1905:elevation-mystere-enfance"], "texte": "À Noël et à l’Épiphanie, une élévation à Jésus sur le mystère de son Enfance.", "source": "Saint Jean Eudes, Œuvres complètes, 1905, t. I, p. 335-336 ; ce jour : choix de l’app"},
+          {"quand": {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, "dit": ["mechtilde1921:cinq-joies-de-la-resurrection"], "texte": "Octave de Pâques : les cinq joies de Notre-Seigneur en sa résurrection.", "source": "Sainte Mechtilde, Le Livre de la grâce spéciale, 1921, p. 77-80 ; ce jour : choix de l’app"},
+          {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, "dit": ["anselme1848:t2-meditation-14-au-saint-esprit"], "texte": "Octave de la Pentecôte : une prière au Saint-Esprit.", "source": "Méditations de saint Anselme, 1848, t. II, p. 71-73 ; ce jour : choix de l’app"},
+          {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, "dit": ["precieuxsang1890:sept-allegresses-de-marie"], "texte": "Fête de la sainte Vierge : ses sept allégresses.", "source": "Manuel du Précieux-Sang, 1890, p. 613-615 ; ce jour : choix de l’app"},
+          {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, "dit": ["gertrude:invocation-tous-les-saints"], "texte": "Jour de fête : l’invocation de tous les saints.", "source": "Prières de sainte Gertrude, 11e édition, p. 242-244 ; ce jour : choix de l’app"},
+          {"quand": {"office": "^Le Très Précieux Sang"}, "dit": ["jardin:les-sept-offrandes-du-precieux-sang"], "texte": "Fête du Précieux Sang : ses sept offrandes.", "source": "Livret Le Jardin de l’âme ; ce jour : choix de l’app"},
           {"texte": "Le lundi est donné aux âmes du purgatoire.", "source": "Livret Le Jardin de l’âme, p. 5"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 6,
+      "revision": 7,
       "quand": {
         "jours_semaine": [1]
       },
-      "source": "Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet ; décisions de l'utilisateur du 28 déc. 2026 : le chapelet des Morts est retiré du programme (le texte reste dans Prières) ; lui seul : le De profundis, qui se disait sur ses gros grains, reste sous son propre titre, et la prière de sainte Gertrude reste",
+      "source": "décision de l'utilisateur du 31 déc. 2026 (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md) : la fête l'emporte sur le jour de la semaine, le temps pascal a son ton ; Audit des dévotions, § 2.3 ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet ; décisions de l'utilisateur du 28 déc. 2026 : le chapelet des Morts est retiré du programme (le texte reste dans Prières) ; lui seul : le De profundis, qui se disait sur ses gros grains, reste sous son propre titre, et la prière de sainte Gertrude reste",
       "page": {
         "moment": "journee",
         "ordre": 70,
         "sections": [
-          {
-            "texte": "paroissien:de-profundis"
-          },
-          {
-            "texte": {
-              "selon": "rotation",
-              "roue": "roue:gertrude-1",
-              "unite": "semaine",
-              "parmi": [
-                  "gertrude:quatre-prieres-morts",
-                  "gertrude:pater-pour-les-morts"
-              ]
-            }
-          },
-          {
-            "texte": "desgenettes:louanges-de-la-semaine",
-            "extrait": {
-              "section": "## Le lundi."
-            },
-            "quand": {
-              "mois": [
-                8
-              ]
-            }
-          }
+          {"texte": {"selon": "quand", "cas": [{"quand": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, "texte": "eudes1905:elevation-mystere-enfance"}, {"quand": {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, "texte": "mechtilde1921:cinq-joies-de-la-resurrection"}, {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, "texte": "anselme1848:t2-meditation-14-au-saint-esprit"}, {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, "texte": "precieuxsang1890:sept-allegresses-de-marie"}, {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, "texte": "gertrude:invocation-tous-les-saints"}, {"quand": {"office": "^Le Très Précieux Sang"}, "texte": "jardin:les-sept-offrandes-du-precieux-sang"}]}},
+          {"texte": "paroissien:de-profundis", "quand": {"sauf": {"ou": [{"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Le Très Précieux Sang"}]}}},
+          {"texte": {"selon": "rotation", "roue": "roue:gertrude-1", "unite": "semaine", "parmi": ["gertrude:quatre-prieres-morts", "gertrude:pater-pour-les-morts"]}, "quand": {"sauf": {"ou": [{"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Le Très Précieux Sang"}]}}},
+          {"texte": "desgenettes:louanges-de-la-semaine", "extrait": {"section": "## Le lundi."}, "quand": {"mois": [8]}}
         ]
       }
     },
@@ -1456,103 +1437,46 @@
     {
       "id": "prog:devotion-vendredi",
       "titre": "Dévotion du vendredi : la Passion et le Sacré-Cœur",
+      "titres": [
+        {"quand": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, "titre": "Dévotion du vendredi : l’Enfant Jésus"},
+        {"quand": {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, "titre": "Dévotion du vendredi : Jésus ressuscité"},
+        {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, "titre": "Dévotion du vendredi : le Saint-Esprit"},
+        {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, "titre": "Dévotion du vendredi : la sainte Vierge"},
+        {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, "titre": "Dévotion du vendredi : tous les saints"},
+        {"quand": {"office": "^Toussaint$"}, "titre": "Dévotion du vendredi : tous les saints"}
+      ],
       "motif": {"fins": ["reparation", "propitiation"], "objets": ["passion", "sacre-coeur"], "note": "dédicace du vendredi : la Passion et le Sacré-Cœur (cycles.json ; LOT_DIMENSIONS § 3.3) ; le premier vendredi, préparation à la mort (Association de la Bonne Mort), un texte par mois",
         "pourquoi": [
+          {"quand": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, "dit": ["eudes1905:elevation-mystere-enfance"], "texte": "À Noël et à l’Épiphanie, une élévation à Jésus sur le mystère de son Enfance.", "source": "Saint Jean Eudes, Œuvres complètes, 1905, t. I, p. 335-336 ; ce jour : choix de l’app"},
+          {"quand": {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, "dit": ["mechtilde1921:cinq-joies-de-la-resurrection"], "texte": "Octave de Pâques : les cinq joies de Notre-Seigneur en sa résurrection.", "source": "Sainte Mechtilde, Le Livre de la grâce spéciale, 1921, p. 77-80 ; ce jour : choix de l’app"},
+          {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, "dit": ["anselme1848:t2-meditation-14-au-saint-esprit"], "texte": "Octave de la Pentecôte : une prière au Saint-Esprit.", "source": "Méditations de saint Anselme, 1848, t. II, p. 71-73 ; ce jour : choix de l’app"},
+          {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, "dit": ["precieuxsang1890:sept-allegresses-de-marie"], "texte": "Fête de la sainte Vierge : ses sept allégresses.", "source": "Manuel du Précieux-Sang, 1890, p. 613-615 ; ce jour : choix de l’app"},
+          {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, "dit": ["gertrude:invocation-tous-les-saints"], "texte": "Jour de fête : l’invocation de tous les saints.", "source": "Prières de sainte Gertrude, 11e édition, p. 242-244 ; ce jour : choix de l’app"},
+          {"quand": {"office": "^Toussaint$"}, "dit": ["gertrude:invocation-tous-les-saints"], "texte": "Toussaint : l’invocation de tous les saints.", "source": "Prières de sainte Gertrude, 11e édition, p. 242-244 ; ce jour : choix de l’app"},
           {"texte": "Le vendredi est donné à la Passion et au Sacré-Cœur.", "source": "Livre ancien : Ramière, L’Apostolat de la prière ; livret Le Jardin de l’âme, p. 41 et 71"},
-          {"quand": {"semaines_du_mois": [1]}, "ajout": true, "texte": "Premier vendredi du mois : la préparation à la mort s’y ajoute.", "source": "premier vendredi : choix de l’app"},
+          {"quand": {"semaines_du_mois": [1], "sauf": {"ou": [{"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Toussaint$"}]}}, "ajout": true, "texte": "Premier vendredi du mois : la préparation à la mort s’y ajoute.", "source": "premier vendredi : choix de l’app"},
           {"quand": {"mois": [7]}, "dit": ["jardin:les-sept-offrandes-du-precieux-sang"], "ajout": true, "texte": "En juillet, mois du Précieux Sang, ses sept offrandes s’y ajoutent.", "source": "mois : L’Année sanctifiée, Montréal, 1871, p. VIII"},
           {"quand": {"mois": [8]}, "dit": ["desgenettes:louanges-de-la-semaine"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, sa louange pour le {jour} s’y ajoute.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 8,
+      "revision": 9,
       "quand": {
         "jours_semaine": [5]
       },
-      "source": "Audit des dévotions, § 2.3 ; en juillet, les sept offrandes du Précieux Sang (§ 2.5) ; décision de l'utilisateur du 26 nov. (lot A des archiconfréries, ARCHICONFRERIES_LOT_A § 7) : litanies de la Passion et des Sept-Douleurs de Lefebvre dans la roue, préparation à la mort le premier vendredi (Lefebvre, 1870) ; décision du 4 déc. 2026 (PROMESSES_QUOTIDIENNES § 4.1) : le salut des plaies de sainte Gertrude quitte la roue roue:gertrude-5, il est dit chaque jour dans prog:brigitte ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
+      "source": "décision de l'utilisateur du 31 déc. 2026 (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md) : la fête l'emporte sur le jour de la semaine, le temps pascal a son ton ; Audit des dévotions, § 2.3 ; en juillet, les sept offrandes du Précieux Sang (§ 2.5) ; décision de l'utilisateur du 26 nov. (lot A des archiconfréries, ARCHICONFRERIES_LOT_A § 7) : litanies de la Passion et des Sept-Douleurs de Lefebvre dans la roue, préparation à la mort le premier vendredi (Lefebvre, 1870) ; décision du 4 déc. 2026 (PROMESSES_QUOTIDIENNES § 4.1) : le salut des plaies de sainte Gertrude quitte la roue roue:gertrude-5, il est dit chaque jour dans prog:brigitte ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "journee",
         "ordre": 65,
         "heures": ["15:00"],
         "sections": [
-          {
-            "texte": "jardin:chaque-vendredi-devant-le-crucifix"
-          },
-          {
-            "texte": "jardin:les-sept-offrandes-du-precieux-sang",
-            "quand": {
-              "mois": [7]
-            }
-          },
-          {
-            "texte": {
-              "selon": "rotation",
-              "roue": "roue:gertrude-5",
-              "unite": "semaine",
-              "parmi": [
-                  "gertrude:autre-salut-plaies",
-                  "gertrude:cinq-offrandes-passion",
-                  "gertrude:offrande-passion-courte",
-                  "gertrude:soupirs-ame-compatissante",
-                  "gertrude:priere-jesus-souffrant",
-                  "gertrude:caresses-jesus-blaspheme",
-                  "gertrude:baiser-cinq-plaies",
-                  "gertrude:salut-membres-de-jesus"
-              ]
-            }
-          },
-          {
-            "texte": "garde1886:priere-reparatrice",
-            "quand": {
-              "semaines_du_mois": [
-                1
-              ]
-            }
-          },
-          {
-            "texte": "garde1886:renovation-enrolement",
-            "quand": {
-              "semaines_du_mois": [
-                1
-              ]
-            }
-          },
-          {
-            "texte": {
-              "selon": "rotation",
-              "roue": "roue:preparation-a-la-mort",
-              "unite": "mois",
-              "parmi": [
-                "lefebvre1870:protestation-pour-bien-mourir",
-                "lefebvre1870:testament-spirituel-saint-charles",
-                "lefebvre1870:priere-saint-vincent-ferrier-bonne-mort",
-                "lefebvre1870:autre-testament-spirituel",
-                "lefebvre1870:priere-sainte-gertrude-ave-candidum"
-              ]
-            },
-            "quand": {
-              "semaines_du_mois": [
-                1
-              ]
-            }
-          },
-          {
-            "texte": "desgenettes:louanges-de-la-semaine",
-            "extrait": {
-              "section": "## Le vendredi."
-            },
-            "quand": {
-              "mois": [
-                8
-              ]
-            }
-          },
-          {
-            "texte": "beringer:offrande-du-precieux-sang",
-            "quand": {
-              "mois": [
-                7
-              ]
-            }
-          }
+          {"texte": {"selon": "quand", "cas": [{"quand": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, "texte": "eudes1905:elevation-mystere-enfance"}, {"quand": {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, "texte": "mechtilde1921:cinq-joies-de-la-resurrection"}, {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, "texte": "anselme1848:t2-meditation-14-au-saint-esprit"}, {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, "texte": "precieuxsang1890:sept-allegresses-de-marie"}, {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, "texte": "gertrude:invocation-tous-les-saints"}, {"quand": {"office": "^Toussaint$"}, "texte": "gertrude:invocation-tous-les-saints"}]}},
+          {"texte": "jardin:chaque-vendredi-devant-le-crucifix", "quand": {"sauf": {"ou": [{"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Toussaint$"}]}}},
+          {"texte": "jardin:les-sept-offrandes-du-precieux-sang", "quand": {"mois": [7]}},
+          {"texte": {"selon": "rotation", "roue": "roue:gertrude-5", "unite": "semaine", "parmi": ["gertrude:autre-salut-plaies", "gertrude:cinq-offrandes-passion", "gertrude:offrande-passion-courte", "gertrude:soupirs-ame-compatissante", "gertrude:priere-jesus-souffrant", "gertrude:caresses-jesus-blaspheme", "gertrude:baiser-cinq-plaies", "gertrude:salut-membres-de-jesus"]}, "quand": {"sauf": {"ou": [{"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Toussaint$"}]}}},
+          {"texte": "garde1886:priere-reparatrice", "quand": {"semaines_du_mois": [1]}},
+          {"texte": "garde1886:renovation-enrolement", "quand": {"semaines_du_mois": [1]}},
+          {"texte": {"selon": "rotation", "roue": "roue:preparation-a-la-mort", "unite": "mois", "parmi": ["lefebvre1870:protestation-pour-bien-mourir", "lefebvre1870:testament-spirituel-saint-charles", "lefebvre1870:priere-saint-vincent-ferrier-bonne-mort", "lefebvre1870:autre-testament-spirituel", "lefebvre1870:priere-sainte-gertrude-ave-candidum"]}, "quand": {"semaines_du_mois": [1], "sauf": {"ou": [{"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Toussaint$"}]}}},
+          {"texte": "desgenettes:louanges-de-la-semaine", "extrait": {"section": "## Le vendredi."}, "quand": {"mois": [8]}},
+          {"texte": "beringer:offrande-du-precieux-sang", "quand": {"mois": [7]}}
         ]
       }
     },
@@ -1561,58 +1485,26 @@
       "titre": "Dévotion du samedi : la sainte Vierge",
       "motif": {"fins": ["louange", "demande"], "objets": ["sainte-vierge"], "note": "dédicace du samedi : la sainte Vierge (cycles.json)",
         "pourquoi": [
+          {"quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, "dit": ["gautier1897:annee-noel"], "texte": "Le samedi est donné à la sainte Vierge ; dans l’octave de Noël, une prière à la Vierge mère.", "source": "Léon Gautier, Prières à la Vierge, 1897, p. 320-322 ; ce jour : choix de l’app"},
+          {"quand": {"ou": [{"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}]}, "dit": ["gautier1897:annee-paques-pentecote"], "texte": "Le samedi est donné à la sainte Vierge ; à Pâques et à la Pentecôte, la prière de ses joies.", "source": "Léon Gautier, Prières à la Vierge, 1897, p. 335-336 ; ce jour : choix de l’app"},
+          {"quand": {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang de Notre Seigneur Jésus-Christ|Toussaint)$"}]}, "dit": ["precieuxsang1890:sept-allegresses-de-marie"], "texte": "Le samedi est donné à la sainte Vierge ; en ce jour de fête, ses sept allégresses.", "source": "Manuel du Précieux-Sang, 1890, p. 613-615 ; ce jour : choix de l’app"},
           {"texte": "Le samedi est donné à la sainte Vierge.", "source": "Livret Le Jardin de l’âme, p. 13, 57 et 58"},
           {"quand": {"mois": [8]}, "dit": ["weber:priere-tres-saint-coeur-de-marie"], "ajout": true, "texte": "En août, mois du Cœur immaculé de Marie, la prière à son très saint Cœur et sa louange s’y ajoutent.", "source": "Enchiridion indulgentiarum, 1952, n° 389 ; Lebrun, La dévotion au Cœur de Marie, 1918, p. 254 ; louange : Desgenettes, 1852"}
         ]},
-      "revision": 5,
+      "revision": 6,
       "quand": {
         "jours_semaine": [6]
       },
-      "source": "Audit des dévotions, § 2.3 ; en août, la prière au très saint Cœur de Marie (Weber, p. 405-406) ; en septembre, les sept Douleurs tiennent lieu du Cœur affligé (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
+      "source": "décision de l'utilisateur du 31 déc. 2026 (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md) : la fête l'emporte sur le jour de la semaine, le temps pascal a son ton ; Audit des dévotions, § 2.3 ; en août, la prière au très saint Cœur de Marie (Weber, p. 405-406) ; en septembre, les sept Douleurs tiennent lieu du Cœur affligé (§ 2.5) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet",
       "page": {
         "moment": "soir",
         "ordre": 80,
         "sections": [
-          {
-            "texte": "beringer:coeur-afflige-de-marie",
-            "quand": {
-              "sauf": {
-                "mois": [9]
-              }
-            }
-          },
-          {
-            "texte": "weber:priere-tres-saint-coeur-de-marie",
-            "quand": {
-              "mois": [8]
-            }
-          },
-          {
-            "texte": {
-              "selon": "rotation",
-              "roue": "roue:gertrude-6",
-              "unite": "semaine",
-              "parmi": [
-                  "gertrude:salutation-d-or",
-                  "gertrude:ave-maria-d-or",
-                  "gertrude:ecce-ancilla",
-                  "gertrude:reparation-sainte-vierge",
-                  "gertrude:offrande-coeur-de-jesus-a-marie",
-                  "gertrude:office-sainte-vierge"
-              ]
-            }
-          },
-          {
-            "texte": "desgenettes:louanges-de-la-semaine",
-            "extrait": {
-              "section": "## Le samedi."
-            },
-            "quand": {
-              "mois": [
-                8
-              ]
-            }
-          }
+          {"texte": {"selon": "quand", "cas": [{"quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, "texte": "gautier1897:annee-noel"}, {"quand": {"ou": [{"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}]}, "texte": "gautier1897:annee-paques-pentecote"}, {"quand": {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang de Notre Seigneur Jésus-Christ|Toussaint)$"}]}, "texte": "precieuxsang1890:sept-allegresses-de-marie"}]}},
+          {"texte": "beringer:coeur-afflige-de-marie", "quand": {"sauf": {"ou": [{"mois": [9]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"ou": [{"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang de Notre Seigneur Jésus-Christ|Toussaint)$"}]}]}]}}},
+          {"texte": "weber:priere-tres-saint-coeur-de-marie", "quand": {"mois": [8]}},
+          {"texte": {"selon": "rotation", "roue": "roue:gertrude-6", "unite": "semaine", "parmi": ["gertrude:salutation-d-or", "gertrude:ave-maria-d-or", "gertrude:ecce-ancilla", "gertrude:reparation-sainte-vierge", "gertrude:offrande-coeur-de-jesus-a-marie", "gertrude:office-sainte-vierge"]}},
+          {"texte": "desgenettes:louanges-de-la-semaine", "extrait": {"section": "## Le samedi."}, "quand": {"mois": [8]}}
         ]
       }
     },
@@ -2933,6 +2825,7 @@
       "titre": "Demande du don du Saint-Esprit",
       "motif": {"fins": ["demande"], "objets": ["saint-esprit", "sainte-vierge"], "note": "un don du Saint-Esprit par jour, avec la douleur de Marie correspondante (Ench. 1952, n° 383)",
         "pourquoi": [
+          {"dit": ["beringer:don-crainte"], "texte": "Le {jour}, vous demandez le don de crainte de Dieu.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : programme de l’app"},
           {"dit": ["beringer:don-sagesse"], "texte": "Le {jour}, vous demandez le don de sagesse.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : programme de l’app"},
           {"dit": ["beringer:don-intelligence"], "texte": "Le {jour}, vous demandez le don d’intelligence.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : programme de l’app"},
           {"dit": ["beringer:don-conseil"], "texte": "Le {jour}, vous demandez le don de conseil.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : programme de l’app"},
@@ -2940,13 +2833,11 @@
           {"dit": ["beringer:don-science"], "texte": "Le {jour}, vous demandez le don de science.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : programme de l’app"},
           {"dit": ["beringer:don-piete"], "texte": "Le {jour}, vous demandez le don de piété.", "source": "Livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 450 ; un don par jour : programme de l’app"}
         ]},
-      "revision": 3,
+      "revision": 4,
       "quand": {
         "sauf": {
           "ou": [
-            {
-              "jours_semaine": [6]
-            },
+            {"jours_semaine": [6], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"ou": [{"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang de Notre Seigneur Jésus-Christ|Toussaint)$"}]}]}},
             {
               "mois": [9]
             },
@@ -2956,7 +2847,7 @@
           ]
         }
       },
-      "source": "Arbitrage du 19 nov. : don et douleur du jour en une seule rotation, dans la prière du soir ; le samedi et en septembre, la prière entière est déjà dite (Cœur affligé, sept Douleurs) ; de même pendant la neuvaine des sept Douleurs avant le vendredi de la Passion (décision du 2 déc., prog:neuvaine-sept-douleurs-careme)",
+      "source": "décision de l'utilisateur du 31 déc. 2026 (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md) : la fête l'emporte sur le jour de la semaine, le temps pascal a son ton ; Arbitrage du 19 nov. : don et douleur du jour en une seule rotation, dans la prière du soir ; le samedi et en septembre, la prière entière est déjà dite (Cœur affligé, sept Douleurs) ; de même pendant la neuvaine des sept Douleurs avant le vendredi de la Passion (décision du 2 déc., prog:neuvaine-sept-douleurs-careme)",
       "insertions": [
         {
           "hote": "prog:priere-du-soir",
@@ -2972,7 +2863,7 @@
                   "beringer:don-force",
                   "beringer:don-science",
                   "beringer:don-piete",
-                  null
+                  "beringer:don-crainte"
                 ]
               }
             }

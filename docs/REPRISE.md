@@ -736,3 +736,8 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     sont pas les paroles du livre. Aucune indulgence ne leur est attribuée. Données : `offrandes` sur la section du psaume
     (`programme.json`) ; la k-ième se montre quand k − 1 Angélus sont cochés, quelle que soit l'heure ; au-delà de trois, la dernière
     reste. À l'impression, les trois. Seule exception à la règle « aucun texte composé », décidée par l'utilisateur : ne pas l'étendre.
+20. **Cohérence des prières et des jours : faite (31 déc., branche `claude/coherence-des-jours`).** Décisions du 31 déc. : la fête
+    l'emporte sur le jour de la semaine (Noël, Pâques, Pentecôte, leurs octaves, fêtes de première classe) et sa prière **remplace** celle
+    qui la contredit ; au temps pascal, ni bonne mort, ni litanies de la Passion ou des Sept Douleurs, le lundi restant aux âmes et le
+    vendredi à la Passion. 56 jours changés en 2026-2027. Garde : `coherence.test.ts` ; liste à suivre pour chaque prière ajoutée :
+    skill `hortus-ordo` ; tableaux et sources : `docs/audits/COHERENCE_DES_JOURS_2026-12-31.md`.
