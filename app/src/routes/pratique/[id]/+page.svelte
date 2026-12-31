@@ -554,8 +554,11 @@
 				{@const n = recitations(ligne)}
 				{@const f = faites(ligne)}
 				<div class="fait">
-					<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
-					<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					<!-- toute la ligne répond au doigt : le texte est l'étiquette de la case -->
+					<label class="toucher">
+						<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
+						<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					</label>
 					{#if f && f < n && ligne.heures?.[f]}
 						<!-- la case reste vide jusqu'à la dernière récitation : dire que celle-ci est notée -->
 						<span class="notee" role="status">C’est noté. La suivante : {ligne.heures[f]}</span>
@@ -879,16 +882,28 @@
 		color: var(--hs-encre-douce);
 	}
 	.fait {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 14px;
 		margin: var(--hs-e7) 0 var(--hs-e5);
 		padding-top: var(--hs-e4);
 		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
+	.toucher {
+		display: flex;
+		align-items: center;
+		gap: 14px;
+		min-height: 48px;
+		cursor: pointer;
+		-webkit-tap-highlight-color: transparent;
+	}
+	/* le texte courant, non les petites capitales des étiquettes de formulaire (app.css) */
+	.toucher > span {
+		margin: 0;
+		font: inherit;
+		letter-spacing: normal;
+		text-transform: none;
+		color: inherit;
+	}
 	.notee {
-		flex-basis: 100%;
+		display: block;
 		color: var(--hs-encre-douce);
 		font-style: italic;
 	}

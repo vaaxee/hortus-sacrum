@@ -37,6 +37,30 @@ test('Angélus : après une récitation, la page dit qu’elle est notée et l�
 	await expect(page.locator('.temps .chiffres-alignes')).toHaveText(/^0 min \/ /);
 });
 
+test('« Marquer comme fait » : toute la ligne répond, au doigt comme au clavier, et une seule fois', async ({ page }) => {
+	const angelus = '/pratique/' + encodeURIComponent('prog:angelus') + '?date=2027-01-12';
+	await page.goto(angelus);
+	const ligne = page.locator('.fait label');
+	const compte = (f: number) => expect(page.getByText(`Récitations faites : ${f} sur 3`)).toBeVisible();
+	await compte(0);
+	// l'étiquette garde le texte courant, non les petites capitales des formulaires
+	await expect(ligne.locator('> span')).toHaveCSS('font-variant-caps', 'normal');
+	const cadre = (await ligne.boundingBox())!;
+	expect(cadre.height).toBeGreaterThanOrEqual(48);
+	// le bout de la ligne, loin de la case, puis le texte, puis la case au clavier : un toucher, une récitation
+	await ligne.click({ position: { x: cadre.width - 6, y: cadre.height - 4 } });
+	await compte(1);
+	await page.getByRole('checkbox', { name: 'Angélus : fait' }).focus();
+	await page.keyboard.press('Space');
+	await compte(2);
+	await page.getByText('Récitations faites : 2 sur 3').click();
+	await expect(page).toHaveURL(/#ligne-prog:angelus$/);
+	await page.goto('/pratique/' + encodeURIComponent('prog:priere-du-matin') + '?date=2027-01-12');
+	await page.getByText('Marquer comme fait').click();
+	await expect(page).toHaveURL(/#ligne-prog:priere-du-matin$/);
+	await expect(page.locator('[id="ligne-prog:priere-du-matin"]')).toHaveClass(/fini/);
+});
+
 /** Remet l'ancienne règle des samedis de la Merci et de la neuvaine à saint Joseph, comme avant la mise à jour. */
 const remettreAnciennesDates = (page: Page, modifiee: boolean) =>
 	page.evaluate(async (modifiee) => {
