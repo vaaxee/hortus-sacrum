@@ -63,7 +63,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(ligne(page, COURONNE)).toBeVisible();
 	await expect(ligne(page, PURETE)).toHaveCount(0);
 
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	const section = page.locator('#reponses');
 	await expect(section.getByRole('heading', { name: 'Vos réponses' })).toBeVisible();
 	const questions = [
@@ -153,12 +153,15 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	// les réponses sont gardées ; « Régler le programme » dit ce qui en dépend
 	await page.goto('/programme');
 	await expect(page.getByRole('link', { name: 'vos réponses' }).first()).toBeVisible({ timeout: 60_000 });
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(section.getByLabel(questions[3])).toHaveValue('non');
 	await expect(section.getByLabel(questions[0])).toHaveValue('impose');
 
-	// le temps et les prières, juste au-dessus : l'essentiel, et la petite couronne
+	// le temps et les prières ont leur page (l'ancien lien « ?temps » y mène) : l'essentiel, et la petite couronne
+	await page.goto('/profil/moi/reponses?temps');
+	await expect(page).toHaveURL(/\/profil\/prieres\/choisir$/);
 	const prieres = page.locator('#prieres');
+	await expect(prieres.locator('.niveaux small').first()).toBeVisible({ timeout: 60_000 });
 	await expect(prieres.getByRole('radio', { checked: true })).toHaveCount(0);
 	await expect(prieres.getByRole('checkbox', { name: /Petite couronne/ })).toBeChecked();
 	await prieres.getByRole('radio', { name: /^L’essentiel/ }).check();
@@ -173,18 +176,19 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(ligne(page, PURETE)).toHaveCount(0);
 
 	// « Effacer mes réponses » ne touche ni au temps ni aux prières cochées
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await section.getByRole('button', { name: 'Effacer mes réponses' }).click();
 	await section.getByRole('button', { name: 'Effacer', exact: true }).click();
 	// la question se ferme quand tout est effacé dans la base, et pas avant
 	await expect(section.getByRole('button', { name: 'Effacer', exact: true })).toHaveCount(0);
 	await expect.poll(() => reponseEcrite(page, 'cordon-saint-joseph')).toBeNull();
 	expect(await reponseEcrite(page, 'choix:petite-couronne')).toBe('oui');
-	await expect(prieres.getByRole('radio', { name: /^L’essentiel/ })).toBeChecked();
+	for (const q of questions) await expect(section.getByLabel(q)).toHaveValue('');
+	await page.goto('/profil/prieres/choisir');
+	await expect(prieres.getByRole('radio', { name: /^L’essentiel/ })).toBeChecked({ timeout: 60_000 });
 	// « Tout » : la journée de tous revient
 	await prieres.getByRole('radio', { name: /^Tout/ }).check();
 	await expect.poll(() => reponseEcrite(page, 'choix:petite-couronne')).toBeNull();
-	for (const q of questions) await expect(section.getByLabel(q)).toHaveValue('');
 	await page.goto(LE_27);
 	await attendre();
 	await expect(ligne(page, CORDON)).toBeVisible();

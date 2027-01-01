@@ -31,12 +31,11 @@ lot 4 de `PREMIERE_OUVERTURE.md` et s'appuie sur le même socle (« Vos réponse
    sous-entendus (`duDepart`, `reponses.ts`) et jamais écrits. L'ancien `seuil-depart` = `praecipua` garde sa liste.
 6. **Écriture** : `choisir.ts` (`choisirNiveau`, `cocher`), pour le parcours comme pour le Profil.
 7. **Le temps est aussi une réponse datée** (`choix:temps`) et chaque case garde ce qui valait avant (`avant`, un état par jour,
-   douze au plus). `seuilVecu(profil, date)` rend le rang d'un jour passé ; l'Historique ne compte que les lignes de ce rang, plus
-   celles dites quand même. **Changer de temps ne change aucun jour passé, et rien de laissé n'y paraît manqué.** Un jour allégé
-   reste allégé ; « Tout afficher » n'engage à rien. Sans temps choisi, qui avait déjà l'app garde son Historique d'avant.
+   douze au plus) : changer de temps ne change aucun jour passé. « Mon année de prière » part de ce qui a été prié ; une prière
+   dite puis décochée le même jour y garde son détail (`avecLesPriees`, `annee-priere.ts`).
 8. **Deux appareils** : choisir un temps redit les quinze cases, vides comprises, à la même date ; le dernier temps l'emporte donc
    en entier. Un `seuil-depart` = `praecipua` n'est jamais remplacé par `quatre`.
-9. **Annonces** : les rappels, les promesses d'Aujourd'hui et « Pratiques et séries » taisent une pratique du plan écartée
+9. **Annonces** : les rappels et les promesses d'Aujourd'hui taisent une pratique du plan écartée
    (`planEcarte`) ; jamais une pratique ajoutée à la main.
 10. **Décocher une prière** réglée à la main dans « Régler le programme » l'éteint sans effacer le rang choisi.
 
@@ -60,8 +59,8 @@ touchée y montre son œuvre. À la fin, l'embrasure s'ouvre sur la liste du jou
 Plein cintre (latine, française), portique à tesselles (grecque). Tout est immédiat avec `prefers-reduced-motion`. À regarder
 sur un vrai iPhone : seul Chromium a servi aux essais.
 
-Au Profil : `ChoisirMesPrieres.svelte` (`#prieres`), les mêmes lignes (`ListeDesChoix.svelte`). « Effacer mes réponses » n'y
-touche pas.
+Au Profil : « Mes prières » › « Choisir mes prières » (`/profil/prieres/choisir`, `ChoisirMesPrieres.svelte`), les mêmes lignes
+(`ListeDesChoix.svelte`). `/profil#prieres` et `/profil/moi/reponses?temps` y mènent. « Effacer mes réponses » n'y touche pas.
 
 ## 5. Essais
 

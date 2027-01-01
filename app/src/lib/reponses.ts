@@ -5,11 +5,9 @@
  * recalculent sans elle (Historique). Effacer une réponse n'écrit rien d'autre : la journée redevient celle de tous.
  */
 import { iso } from './calendrier.ts';
-import { CLE_TEMPS, ECARTES, estUnChoix, niveauDe, rangDuNiveau, type Reponses } from './choix.ts';
+import { CLE_TEMPS, ECARTES, estUnChoix, niveauDe, type Reponses } from './choix.ts';
 import { db } from './db.ts';
-import { ORDRE_RANG } from './rangs.ts';
-import { commenceParLEssentiel, departDesQuatre, seuilDuJourSeul, seuilHabituel, seuilSansChoixDuJour } from './seuil.ts';
-import type { Rang } from './types.ts';
+import { departDesQuatre, seuilHabituel } from './seuil.ts';
 
 export const META_REPONSES = 'profil-reponses';
 
@@ -55,18 +53,6 @@ export function duDepart(p: ProfilReponses | undefined | null, date: string): Re
 export function reponsesDuJour(p: ProfilReponses | undefined | null, date: string): Reponses | undefined {
 	const r = { ...duDepart(p, date), ...reponsesDu(p, date) };
 	return Object.keys(r).length ? r : undefined;
-}
-
-/**
- * Le rang qui valait un jour passé, pour l'Historique : le temps choisi alors, jamais celui d'après. Un jour allégé reste allégé ;
- * « Tout afficher », lui, n'engage à rien.
- */
-export function seuilVecu(p: ProfilReponses | undefined | null, date: string): Rang {
-	const n = niveauDe(reponsesDu(p, date));
-	const avantLeTemps = (): Rang => (commenceParLEssentiel() ? 'praecipua' : 'supererogatoria');
-	const habituel = n ? rangDuNiveau(n) : p?.reponses?.[CLE_TEMPS] ? avantLeTemps() : seuilSansChoixDuJour();
-	const duJour = seuilDuJourSeul(date);
-	return duJour && ORDRE_RANG[duJour] < ORDRE_RANG[habituel] ? duJour : habituel;
 }
 
 /** Jour civil, à l'heure de l'appareil, d'un instant ISO ; une date illisible vaut depuis toujours. */

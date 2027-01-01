@@ -11,6 +11,49 @@ const COURONNE = 'prog:petite-couronne';
 const BRIGITTE = 'prog:brigitte';
 const CHAPELET = 'prog:chapelet';
 const LE_27 = '/?date=2027-02-27';
+const COUR = 'Petite couronne de la sainte Vierge';
+/**
+ * Le rang gardé dans la base. L'écran le montre dès le toucher, un instant avant que la base l'ait écrit ; quitter la page
+ * par `goto` à cet instant interrompt l'écriture : on attend donc la base.
+ */
+const rangEcrit = (page: Page, id: string) =>
+	page.evaluate(
+		(cle) =>
+			new Promise<string | null>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onerror = () => non(o.error);
+				o.onsuccess = () => {
+					const q = o.result.transaction('programme', 'readonly').objectStore('programme').get(cle);
+					q.onerror = () => (o.result.close(), non(q.error));
+					q.onsuccess = () => (o.result.close(), ok((q.result as { rang?: string } | undefined)?.rang ?? null));
+				};
+			}),
+		id
+	);
+/** Une réponse gardée dans la base (temps ou case) : même raison que `rangEcrit`. */
+const reponseEcrite = (page: Page, cle: string) =>
+	page.evaluate(
+		(c) =>
+			new Promise<string | null>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onerror = () => non(o.error);
+				o.onsuccess = () => {
+					const q = o.result.transaction('meta', 'readonly').objectStore('meta').get('profil-reponses');
+					q.onerror = () => (o.result.close(), non(q.error));
+					q.onsuccess = () => (o.result.close(), ok(q.result?.valeur?.reponses?.[c]?.v || null));
+				};
+			}),
+		cle
+	);
+/** Les réglages d'une ligne sont fermés jusqu'au toucher (« Régler »). */
+const ouvrirLigne = async (page: Page, titre: string) => {
+	const reglages = page.locator('details.plus').filter({ has: page.locator(`[aria-label="Rang de «\u00a0${titre}\u00a0»"]`) });
+	const touche = reglages.locator('summary');
+	await expect(touche).toBeVisible({ timeout: 60_000 });
+	await expect(reglages.locator('.reglages')).toBeHidden();
+	await touche.click();
+	await expect(page.getByRole('group', { name: `Rang de « ${titre} »` })).toBeVisible();
+};
 
 test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hui, et revient au défaut', async ({ page }, info) => {
 	test.setTimeout(240_000);
@@ -26,9 +69,16 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 		await page.goto(LE_27);
 		await expect(ligne(page, 'prog:priere-du-soir')).toBeVisible({ timeout: 60_000 });
 	};
+	const FRANCAIS: Record<string, RegExp> = {
+		Omnia: /Omnia\s+tout$/,
+		'Sine supererogatoriis': /Sine supererogatoriis\s+sans les optionnelles$/,
+		'Præcipua tantum': /Præcipua tantum\s+les principales$/
+	};
 	const niveau = async (nom: string) => {
-		const bouton = page.getByRole('button', { name: nom, exact: true });
+		const bouton = page.locator('.seuils').getByRole('button', { name: nom });
 		if (!(await bouton.isVisible())) await page.getByText('Bilan du jour').click();
+		// le français est à l'écran sous le latin
+		await expect(bouton).toHaveText(FRANCAIS[nom]);
 		await bouton.click();
 		await expect(bouton).toHaveAttribute('aria-pressed', 'true');
 	};
@@ -37,9 +87,9 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	const article = (titre: string) => page.locator('li').filter({ has: rang(titre) });
 	const programme = async () => {
 		await page.goto('/programme');
-		await expect(rang('Chapelet')).toBeVisible({ timeout: 60_000 });
+		await ouvrirLigne(page, 'Chapelet');
+		await ouvrirLigne(page, COUR);
 	};
-	const COUR = 'Petite couronne de la sainte Vierge';
 
 	// la journée de tous : la couronne est là, rien n'est laissé
 	await aujourdhui();
@@ -62,6 +112,7 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	await article(COUR).scrollIntoViewIfNeeded();
 	await capture('programme-ordinaire');
+	await expect.poll(() => rangEcrit(page, COURONNE)).toBe('pia');
 
 	await aujourdhui();
 	await expect(ligne(page, COURONNE)).toBeVisible();
@@ -77,14 +128,17 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	// l'accès direct mène au réglage ; il a tenu au rechargement
 	await laissees.getByRole('link', { name: 'Choisir ce qui est optionnel' }).click();
 	await expect(page).toHaveURL(/\/programme#rangs$/);
+	await ouvrirLigne(page, COUR);
 	await expect(choix(COUR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true', { timeout: 60_000 });
 	await page.reload();
+	await ouvrirLigne(page, COUR);
 	await expect(choix(COUR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true', { timeout: 60_000 });
 
 	// retour au défaut : la ligne quitte la liste, au même niveau
 	await article(COUR).getByRole('button', { name: 'Revenir au défaut' }).click();
 	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
 	await expect(article(COUR).getByText('Rang par défaut.')).toBeVisible();
+	await expect.poll(() => rangEcrit(page, COURONNE)).toBeNull();
 	await aujourdhui();
 	// le choix du jour est gardé (le bilan est replié : le bouton n'est pas à l'écran)
 	await expect(page.locator('.seuils button', { hasText: 'Sine supererogatoriis' })).toHaveAttribute('aria-pressed', 'true');
@@ -99,6 +153,7 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	);
 	await article('Chapelet').scrollIntoViewIfNeeded();
 	await capture('programme-retrogradee');
+	await expect.poll(() => rangEcrit(page, CHAPELET)).toBe('pia');
 	await aujourdhui();
 	await expect(ligne(page, CHAPELET)).toBeVisible();
 	await niveau('Præcipua tantum');
@@ -113,6 +168,7 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	await article('Chapelet').getByRole('button', { name: 'Revenir au défaut' }).click();
 	await expect(choix('Chapelet', 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await expect(article('Chapelet').getByText('Rang par défaut.')).toBeVisible();
+	await expect.poll(() => rangEcrit(page, CHAPELET)).toBeNull();
 	await aujourdhui();
 	await niveau('Præcipua tantum');
 	await expect(ligne(page, CHAPELET)).toBeVisible();
@@ -126,12 +182,12 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	const BR = 'Quinze oraisons de sainte Brigitte';
 	const programme = async () => {
 		await page.goto('/programme');
-		await expect(rang('Chapelet')).toBeVisible({ timeout: 60_000 });
+		await ouvrirLigne(page, BR);
+		await ouvrirLigne(page, COUR);
 	};
-	const COUR = 'Petite couronne de la sainte Vierge';
 	const prieres = page.locator('#prieres');
 	const profil = async () => {
-		await page.goto('/profil');
+		await page.goto('/profil/prieres/choisir');
 		await expect(prieres.locator('.niveaux small').first()).toBeVisible({ timeout: 60_000 });
 	};
 	const brigitte = prieres.getByRole('checkbox', { name: /sainte Brigitte/ });
@@ -142,11 +198,13 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	const tout = await duree.innerText();
 	await prieres.getByRole('radio', { name: /^L’essentiel/ }).check();
 	await expect(duree).not.toHaveText(tout);
+	await expect.poll(() => reponseEcrite(page, 'choix:temps')).toBe('essentiel');
 
 	// rendue principale dans « Régler le programme » : la case est cochée
 	await programme();
 	await choix(BR, 'Principale').click();
 	await expect(choix(BR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
+	await expect.poll(() => rangEcrit(page, BRIGITTE)).toBe('praecipua');
 	await profil();
 	await expect(brigitte).toBeChecked();
 	await expect(couronne).not.toBeChecked();
@@ -157,7 +215,7 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	// décochée au Profil : « Régler le programme » la montre éteinte, et le rang choisi à la main reste
 	await profil();
 	await brigitte.uncheck();
-	await page.waitForTimeout(500);
+	await expect.poll(() => reponseEcrite(page, 'choix:brigitte')).toBe('non');
 	await programme();
 	await expect(choix(BR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await expect(page.getByRole('checkbox', { name: BR, exact: true })).not.toBeChecked();
@@ -168,11 +226,12 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	// cochée au Profil, puis rendue optionnelle dans « Régler le programme » : la case se décoche
 	await profil();
 	await couronne.check();
-	await page.waitForTimeout(500);
+	await expect.poll(() => reponseEcrite(page, 'choix:petite-couronne')).toBe('oui');
 	await programme();
 	await expect(choix(COUR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await choix(COUR, 'Optionnelle').click();
 	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
+	await expect.poll(() => rangEcrit(page, COURONNE)).toBe('supererogatoria');
 	await profil();
 	await expect(couronne).not.toBeChecked();
 	await expect(prieres.getByRole('radio', { name: /^L’essentiel/ })).toBeChecked();

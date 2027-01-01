@@ -219,7 +219,7 @@ test('le temps coche, on ajoute et on retire : la durée, l’arche, « Votre jo
 	});
 
 	// le Profil : les mêmes cases ; un autre temps les remplace
-	await page.goto('/profil#prieres');
+	await page.goto('/profil/prieres/choisir');
 	const prieres = page.locator('#prieres');
 	await expect(prieres.getByRole('radio', { name: /^Un peu plus/ })).toBeChecked({ timeout: 60_000 });
 	await expect(prieres.getByRole('checkbox', { name: /Salut à toutes les plaies/ })).not.toBeChecked();
@@ -366,9 +366,10 @@ test('« Me parler de vous » : chaque réponse est gardée aussitôt, « Votre 
 	await page.goto('/pratique/prog%3Achapelet');
 	await expect(page.getByText('Regina decor Carmeli, ora pro nobis.')).toBeVisible({ timeout: 60_000 });
 	// le Profil montre les mêmes réponses et les mêmes dates
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(page.locator('#reponses').getByLabel('Portez-vous le scapulaire de saint Michel')).toHaveValue('oui');
 	await expect(page.locator('#reponses').getByLabel(/Voulez-vous la neuvaine avant l’anniversaire de votre baptême/)).toHaveValue('oui');
+	await page.goto('/profil/moi/sacrements');
 	await expect(page.getByLabel('Confirmation', { exact: true })).toHaveValue('1998-06-07');
 	await expect(page.getByText('le 20 mai (année non dite)')).toBeVisible();
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
@@ -428,7 +429,7 @@ test('« Plus tard » : les quatre prières, puis « Tout » dans le Profil tien
 	await expect(page.locator('.laissees')).toHaveCount(0);
 });
 
-test('les quatre prières dites : l’Historique dit la journée tenue, et ne montre rien de facultatif', async ({ page }) => {
+test('les quatre prières dites : « Mon année » les compte toutes, et rien de facultatif', async ({ page }) => {
 	test.setTimeout(120_000);
 	await ouvrir(page);
 	await bouton(page, 'Plus tard').click();
@@ -450,10 +451,9 @@ test('les quatre prières dites : l’Historique dit la journée tenue, et ne mo
 		[...LES_QUATRE, 'prog:angelus', 'prog:angelus']
 	);
 	await page.goto('/historique');
-	await expect(page.getByText('liste entière tenue 1 jour de suite')).toBeVisible({ timeout: 60_000 });
-	const devotions = page.locator('section').filter({ hasText: 'Régularité de chaque dévotion' }).locator('li');
-	await expect(devotions).toHaveCount(4);
-	await expect(page.getByText('Pratiques et séries')).toHaveCount(0);
+	await expect(page.locator('main')).toContainText('vous avez prié 2 jours', { timeout: 60_000 });
+	await expect(page.locator('.dites li')).toHaveCount(4, { timeout: 60_000 });
+	await expect(page.locator('main')).not.toContainText(/manqu/i);
 });
 
 test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos réponses », qui se referme', async ({ page }) => {
@@ -494,7 +494,7 @@ test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos répo
 	await expect(lien).toBeVisible();
 	expect(await deborde(autre)).toBeLessThanOrEqual(0);
 	await lien.click();
-	await expect(autre).toHaveURL(/\/profil#reponses$/);
+	await expect(autre).toHaveURL(/\/profil\/moi\/reponses$/);
 	await expect(autre.getByRole('heading', { name: 'Vos réponses' })).toBeVisible();
 	// ouvert une fois, le lien ne revient plus ; rien n'a été écrit
 	await autre.evaluate(() => sessionStorage.clear());
@@ -524,12 +524,13 @@ test('« J’ai déjà un compte » : les réponses reviennent, on entre sans qu
 	await serveur.brancher(premier);
 	const a = await premier.newPage();
 	await a.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
-	await a.goto('/profil');
+	await a.goto('/profil/application/compte');
 	await bloc(a).getByRole('button', { name: 'Créer mon compte' }).click();
 	await bloc(a).getByLabel('Adresse de courriel').fill(COURRIEL);
 	await bloc(a).getByLabel('Mot de passe', { exact: true }).fill(MDP);
 	await bloc(a).getByLabel('Mot de passe', { exact: true }).press('Enter');
 	await expect(bloc(a).getByText(/^Tout est gardé/)).toBeVisible({ timeout: 60_000 });
+	await a.goto('/profil/moi/reponses');
 	await a.locator('#reponses').getByLabel('Portez-vous le cordon de saint Joseph').selectOption('non');
 	await expect.poll(() => JSON.stringify([...serveur.docs.values()]), { timeout: 60_000 }).toContain('cordon-saint-joseph');
 	await premier.close();
@@ -611,9 +612,22 @@ test('le mouvement : les rameaux poussent, puis tout s’arrête ; « Entrer au 
 		.poll(() => parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).filter((a) => a.playState === 'running').length))
 		.toBe(0);
 	await bouton(page, 'Garder ainsi').click();
+	// l'ouverture dure moins d'une seconde : relevée image par image dans la page, et non guettée d'ici, où elle peut se manquer
+	const pendant = parcours(page).evaluate(
+		(e) =>
+			new Promise<string[]>((ok) => {
+				const vus: string[] = [];
+				const voir = () => {
+					if (!e.isConnected) return ok(vus);
+					vus.push(getComputedStyle(e).pointerEvents);
+					requestAnimationFrame(voir);
+				};
+				voir();
+			})
+	);
 	await bouton(page, 'Entrer au jardin').click();
 	// pendant que l'arche s'ouvre, la liste est dessous et répond déjà
-	await expect(parcours(page)).toHaveCSS('pointer-events', 'none');
+	expect((await pendant).at(-1)).toBe('none');
 	await expect(page.locator('html')).not.toHaveClass(/accueil-ouvert/);
 	await expect(parcours(page)).toHaveCount(0);
 	await expect(page).toHaveURL(/\/$/);

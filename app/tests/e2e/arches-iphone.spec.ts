@@ -132,7 +132,8 @@ for (const da of ['latine', 'grecque', 'francaise'])
 				await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
 				for (const chemin of PAGES) {
 					await page.goto(chemin);
-					await expect(page.locator('.illustration img').first()).toBeVisible({ timeout: 60_000 });
+					// la première visible : en latin seul, l'Office garde masquée au téléphone l'image de la page de gauche
+					await expect(page.locator('.illustration img').filter({ visible: true }).first()).toBeVisible({ timeout: 60_000 });
 					await parcourir(page, 'main', chemin);
 				}
 			});

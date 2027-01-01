@@ -106,33 +106,18 @@ describe('chaque jour garde ce qui valait alors', () => {
 		await rep.repondreTout(aEcrire('plus'), true, jour(15));
 		stockage.set('seuil-habituel', 'pia');
 		const p = await rep.lireReponses();
-		expect([12, 13, 14, 15, 20].map((n) => rep.seuilVecu(p, le(n)))).toEqual([
-			'praecipua',
-			'supererogatoria',
-			'supererogatoria',
-			'pia',
-			'pia'
-		]);
 		expect(rep.reponsesDuJour(p, le(12))).toEqual(ECARTES.essentiel);
 		expect(rep.reponsesDuJour(p, le(14))).toEqual({ [CLE_TEMPS]: 'tout' });
 		expect(rep.reponsesDuJour(p, le(15))).toEqual({ ...ECARTES.plus, [CLE_TEMPS]: 'plus' });
-	});
-	it('un jour allégé reste allégé ; « Tout afficher » n’engage à rien', async () => {
-		stockage.set('seuil-habituel', 'pia');
-		stockage.set(`seuil:${le(3)}`, 'praecipua');
-		stockage.set(`seuil:${le(4)}`, 'supererogatoria');
-		expect([3, 4, 5].map((n) => rep.seuilVecu(undefined, le(n)))).toEqual(['praecipua', 'pia', 'pia']);
 	});
 	it('un temps choisi avant la mise à jour vaut encore pour les jours passés', async () => {
 		stockage.set('seuil-habituel', 'pia');
 		await ch.choisirNiveau('tout');
 		const p = await rep.lireReponses();
-		expect(rep.seuilVecu(p, '2026-12-20')).toBe('pia');
 		expect(rep.reponsesDuJour(p, '2026-12-20')).toEqual({ [CLE_TEMPS]: 'plus' });
-		expect(rep.seuilVecu(p, '2099-01-01')).toBe('supererogatoria');
+		expect(rep.reponsesDuJour(p, '2099-01-01')).toEqual({ [CLE_TEMPS]: 'tout' });
 	});
-	it('qui avait déjà l’app, sans rien choisir : tout, comme avant', () => {
-		expect(rep.seuilVecu(undefined, le(5))).toBe('supererogatoria');
+	it('qui avait déjà l’app, sans rien choisir : rien ne se dit à sa place', () => {
 		expect(rep.reponsesDuJour(undefined, le(5))).toBeUndefined();
 	});
 	it('deux appareils hors ligne : le dernier temps l’emporte en entier, même « Tout »', async () => {

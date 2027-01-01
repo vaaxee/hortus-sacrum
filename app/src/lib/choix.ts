@@ -300,6 +300,8 @@ export function appliquerChoix(reglages: ReglageProgramme[] = [], reponses?: Rep
 	return [...out.values()];
 }
 
+/** Les deux cases qui écartent une pratique du plan. */
+export const estDuPlan = (cle: string) => cle === cleDuChoix('longues') || cle === cleDuChoix('neuvaines');
 /** Cette pratique du plan de l'année est-elle écartée par une case ? Jamais une pratique ajoutée à la main. */
 export function planEcarte(id: string, reponses?: Reponses): boolean {
 	const cle = /^plan:(?:\d{4}:)?(.+)$/.exec(id)?.[1];

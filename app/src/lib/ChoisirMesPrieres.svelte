@@ -14,7 +14,6 @@
 </script>
 
 <section id="prieres">
-	<h2>Choisir mes prières</h2>
 	<div class="niveaux" role="radiogroup" aria-label="Combien de temps voulez-vous donner à la prière ?">
 		{#each NIVEAUX as n (n.id)}
 			<label class:choisi={choix.niveau === n.id}>
@@ -29,7 +28,7 @@
 		soir.
 	</p>
 	{#each GROUPES as g (g.id)}
-		<h3>{g.nom}</h3>
+		<h2>{g.nom}</h2>
 		<ListeDesChoix lignes={CHOIX.filter((c) => c.groupe === g.id)} pris={choix.pris} dit={choix.dit} cocher={choix.cocher} />
 	{/each}
 	{#if choix.journee}
@@ -38,15 +37,7 @@
 </section>
 
 <style>
-	section {
-		margin-top: var(--hs-e6);
-		scroll-margin-top: var(--hs-e5);
-	}
 	h2 {
-		font-size: var(--hs-t2);
-		margin-bottom: var(--hs-e3);
-	}
-	h3 {
 		margin: var(--hs-e5) 0 var(--hs-e2);
 		font-size: var(--hs-t1);
 		text-align: start;

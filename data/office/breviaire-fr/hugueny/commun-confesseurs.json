@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français lu sur l'image par deux lectures de machine (Tesseract sur l'image à 300 points par pouce, et texte du PDF), comparées mot à mot ; désaccords, lettrines et raccords de page tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "abreges": "La dernière strophe d'une hymne est donnée seule, et une autre fois avec la doxologie qui la suit dans le livre, car la doxologie change avec le temps. L'« Ainsi soit-il » qui la suit est la pièce « Amen » de l'Ordinaire. Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre (« Soyez. »), est rendue par la partie entière après l'étoile, comme en latin.",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne, le Commun la donnant une fois pour toutes. « page » entre crochets : pagination propre du Commun des saints.",
@@ -111,7 +110,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
    "page": "[108]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Rémi"
+    ]
+   ]
   },
   {
    "la_sha1": "b8fe7e811e71",
@@ -119,7 +124,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
    "page": "[108]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
   },
   {
    "la_sha1": "6f21cf6af783",
@@ -127,7 +138,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
    "page": "[108]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Sylvestre"
+    ]
+   ]
   },
   {
    "la_sha1": "bb6562ea888a",
@@ -135,7 +152,13 @@
    "heure": "laudes, vêpres",
    "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
    "page": "[108]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Liboire"
+    ]
+   ]
   },
   {
    "la_sha1": "0da7a289f2f3",
@@ -143,7 +166,13 @@
    "heure": "laudes, vêpres",
    "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
    "page": "[108]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Laurent"
+    ]
+   ]
   },
   {
    "la_sha1": "bbc3815aac70",
@@ -151,7 +180,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Exaucez, Seigneur, nous vous le demandons, les prières qu'en la solennité du bienheureux N..., votre Confesseur et Pontife, nous vous présentons, et par l'intercession des mérites de celui qui a mérité de vous servir dignement, absolvez-nous de tous nos péchés.",
    "page": "[108]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Basile"
+    ]
+   ]
   },
   {
    "la_sha1": "b2f5d609e184",
@@ -159,7 +194,13 @@
    "heure": "laudes, vêpres",
    "fr": "Exaucez, Seigneur, nous vous le demandons, les prières qu'en la solennité du bienheureux N..., votre Confesseur et Pontife, nous vous présentons, et par l'intercession des mérites de celui qui a mérité de vous servir dignement, absolvez-nous de tous nos péchés.",
    "page": "[108]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Athanase"
+    ]
+   ]
   },
   {
    "la_sha1": "14060d533fac",
@@ -167,7 +208,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Hilaire"
+    ]
+   ]
   },
   {
    "la_sha1": "a884a4b61b5c",
@@ -175,7 +222,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jean Chrysostome"
+    ]
+   ]
   },
   {
    "la_sha1": "fdad57899a41",
@@ -183,7 +236,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jean Chrysostome"
+    ]
+   ]
   },
   {
    "la_sha1": "d6c1a933b74f",
@@ -191,7 +250,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "François"
+    ]
+   ]
   },
   {
    "la_sha1": "9e84474ee0ea",
@@ -199,7 +264,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "François"
+    ]
+   ]
   },
   {
    "la_sha1": "fe97d3f621fc",
@@ -207,7 +278,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Cyrille"
+    ]
+   ]
   },
   {
    "la_sha1": "a3e5ed1f2811",
@@ -215,7 +292,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Cyrille"
+    ]
+   ]
   },
   {
    "la_sha1": "67f1b4ac0536",
@@ -223,7 +306,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre"
+    ]
+   ]
   },
   {
    "la_sha1": "6e679b1034d2",
@@ -231,7 +320,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Thomas"
+    ]
+   ]
   },
   {
    "la_sha1": "6adc59fcc55a",
@@ -239,7 +334,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
   },
   {
    "la_sha1": "50940b469cac",
@@ -247,7 +348,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
   },
   {
    "la_sha1": "aca8b5493dc5",
@@ -255,7 +362,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Cyrille"
+    ]
+   ]
   },
   {
    "la_sha1": "8a6ff1fc2d1a",
@@ -263,7 +376,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Cyrille"
+    ]
+   ]
   },
   {
    "la_sha1": "a11176bb043a",
@@ -271,7 +390,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Basile"
+    ]
+   ]
   },
   {
    "la_sha1": "8c9f1d930795",
@@ -279,7 +404,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Basile"
+    ]
+   ]
   },
   {
    "la_sha1": "7320e697a795",
@@ -287,7 +418,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Éphrem"
+    ]
+   ]
   },
   {
    "la_sha1": "a8af1e597a8d",
@@ -295,7 +432,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Éphrem"
+    ]
+   ]
   },
   {
    "la_sha1": "813bbba16a8a",
@@ -303,7 +446,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bonaventure"
+    ]
+   ]
   },
   {
    "la_sha1": "dfbd0e60c58a",
@@ -311,7 +460,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bonaventure"
+    ]
+   ]
   },
   {
    "la_sha1": "9122443d24b5",
@@ -319,7 +474,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Alphonse Marie"
+    ]
+   ]
   },
   {
    "la_sha1": "9928b4928acf",
@@ -327,7 +488,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Alphonse Marie"
+    ]
+   ]
   },
   {
    "la_sha1": "844841c7ac24",
@@ -335,7 +502,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bernard"
+    ]
+   ]
   },
   {
    "la_sha1": "5eade3c60e9d",
@@ -343,7 +516,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bernard"
+    ]
+   ]
   },
   {
    "la_sha1": "6cfdcdcb4cac",
@@ -351,7 +530,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Augustin"
+    ]
+   ]
   },
   {
    "la_sha1": "9155e1e67d74",
@@ -359,7 +544,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Augustin"
+    ]
+   ]
   },
   {
    "la_sha1": "93f05f7fa8d5",
@@ -367,7 +558,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jérôme"
+    ]
+   ]
   },
   {
    "la_sha1": "46f128d162c1",
@@ -375,7 +572,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jérôme"
+    ]
+   ]
   },
   {
    "la_sha1": "8eb78726db72",
@@ -383,7 +586,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Albert"
+    ]
+   ]
   },
   {
    "la_sha1": "93b74effe8be",
@@ -391,7 +600,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jean"
+    ]
+   ]
   },
   {
    "la_sha1": "b56163d67a20",
@@ -399,7 +614,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jean"
+    ]
+   ]
   },
   {
    "la_sha1": "1afc892153ea",
@@ -407,7 +628,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre Chrysologue"
+    ]
+   ]
   },
   {
    "la_sha1": "bac414b175f7",
@@ -415,7 +642,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre Chrysologue"
+    ]
+   ]
   },
   {
    "la_sha1": "9689c031a2e6",
@@ -423,7 +656,13 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Ambroise"
+    ]
+   ]
   },
   {
    "la_sha1": "052b63821553",
@@ -431,7 +670,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Hilaire"
+    ]
+   ]
   },
   {
    "la_sha1": "6b9c046d6ebc",
@@ -439,7 +684,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bonaventure"
+    ]
+   ]
   },
   {
    "la_sha1": "51d1d7238900",
@@ -447,7 +698,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bernard"
+    ]
+   ]
   },
   {
    "la_sha1": "ace4a7129baa",
@@ -455,7 +712,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Ambroise"
+    ]
+   ]
   },
   {
    "la_sha1": "bc71c1bd6d6b",
@@ -463,7 +726,13 @@
    "heure": "laudes, vêpres",
    "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Isidore"
+    ]
+   ]
   },
   {
    "la_sha1": "90cad56aba64",
@@ -471,7 +740,13 @@
    "heure": "laudes, vêpres",
    "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Anselme"
+    ]
+   ]
   },
   {
    "la_sha1": "aa855d3752ce",
@@ -479,7 +754,13 @@
    "heure": "laudes, vêpres",
    "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
    "page": "[132]",
-   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »"
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
   },
   {
    "la_sha1": "64cb1c2bb223",
@@ -1577,7 +1858,13 @@
    "heure": "matines",
    "fr": "Du Bienheureux Père N... exaltons sans crainte les mérites désormais hors de tout conteste. Tenant avec fermeté le gouvernail de la foi, il a dès lors jeté l'ancre de l'espérance sur un rivage tranquille et il a fait entrer au port désiré, son navire rempli de richesses célestes et de biens éternels. Il a tenu infatigablement le bouclier de la crainte de Dieu, contre tous ses ennemis, jusqu'à ce qu'il obtienne la victoire. Le cours de toute sa vie fut-il autre chose qu'un combat contre l'ennemi qui veille ?",
    "page": "[128]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
   },
   {
    "la_sha1": "a00b42dbd414",
@@ -1972,7 +2259,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu qui nous réjouissez par la fête annuelle du bienheureux N... votre Confesseur ; accordez-nous miséricordieusement que, fêtant sa naissance au ciel, nous imitions aussi ses actions.",
    "page": "[143]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Paul"
+    ]
+   ]
   },
   {
    "la_sha1": "d7b49e1d52b0",
@@ -1980,7 +2273,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu qui nous réjouissez par la fête annuelle du bienheureux N... votre Confesseur ; accordez-nous miséricordieusement que, fêtant sa naissance au ciel, nous imitions aussi ses actions.",
    "page": "[143]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Alexis"
+    ]
+   ]
   },
   {
    "la_sha1": "79e606154af8",
@@ -1988,7 +2287,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu qui nous réjouissez par la fête annuelle du bienheureux N... votre Confesseur ; accordez-nous miséricordieusement que, fêtant sa naissance au ciel, nous imitions aussi ses actions.",
    "page": "[143]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Hyacinthe"
+    ]
+   ]
   },
   {
    "la_sha1": "faf0db926188",
@@ -1996,7 +2301,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Agréez, Seigneur, nos supplications offertes en la solennité du bienheureux N... votre Confesseur, en sorte que n'ayant aucune confiance en notre justice, nous soyons aidés par les prières de celui qui a su vous plaire.",
    "page": "[143]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Nicolas"
+    ]
+   ]
   },
   {
    "la_sha1": "0c7398ddfbe7",
@@ -2578,7 +2889,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
    "page": "[158]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Jean"
+    ]
+   ]
   },
   {
    "la_sha1": "fb7142aa0348",
@@ -2586,7 +2903,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
    "page": "[158]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Gilles"
+    ]
+   ]
   },
   {
    "la_sha1": "5a325286583b",
@@ -2594,7 +2917,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
    "page": "[158]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Hilarion"
+    ]
+   ]
   },
   {
    "la_sha1": "d1638f13ea63",
@@ -2602,7 +2931,13 @@
    "heure": "laudes, vêpres",
    "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
    "page": "[158]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Maur"
+    ]
+   ]
   },
   {
    "la_sha1": "b33210f97d21",
@@ -2610,7 +2945,13 @@
    "heure": "laudes, vêpres",
    "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
    "page": "[158]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Antoine"
+    ]
+   ]
   },
   {
    "la_sha1": "df9f7bd85a42",
@@ -2618,7 +2959,13 @@
    "heure": "laudes, vêpres",
    "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
    "page": "[158]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Romuald"
+    ]
+   ]
   },
   {
    "la_sha1": "b197fbf47944",
@@ -2626,7 +2973,13 @@
    "heure": "laudes, vêpres",
    "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
    "page": "[158]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Benoît"
+    ]
+   ]
   },
   {
    "la_sha1": "458ff62a159f",
@@ -2634,7 +2987,13 @@
    "heure": "laudes, vêpres",
    "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
    "page": "[158]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Sabbas"
+    ]
+   ]
   },
   {
    "la_sha1": "59fc47badd25",
@@ -2689,7 +3048,7 @@
  "manquent": [
   {
    "la": "℟.br. Constítues eos príncipes super omnem terram, * Allelúja, allelúja.",
-   "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; l'« alléluia » n'est pas ajouté ici"
+   "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; quand le Commun donne le texte sans alléluia, temps-pascal.json l'ajoute"
   },
   {
    "la": "Iste Conféssor Dómini, coléntes\nQuem pie laudant pópuli per orbem,\nHac die lætus méruit beátas\nVúlnera Christi.",
