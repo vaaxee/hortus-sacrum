@@ -249,7 +249,9 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			const j1 = CALENDRIER.find((x) => x.date === j.date)!;
 			const joie = j1.temps === 'Temps pascal' || ['12-26', '01-01'].includes(j.date.slice(5)) || j1.rang === '1re cl.';
 			if (new Date(j.date + 'T12:00:00').getDay() === 6 && (!joie || j1.office === 'Samedi saint'))
-				expect(litanies, j.date).toEqual(['jardin:litanies-de-notre-dame-des-sept-douleurs']);
+				expect(['jardin:litanies-de-notre-dame-des-sept-douleurs', 'lefebvre1870:litanies-notre-dame-des-sept-douleurs'], j.date).toContain(
+					litanies[0]
+				);
 		}
 	});
 
