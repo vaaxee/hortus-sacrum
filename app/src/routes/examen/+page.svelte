@@ -27,6 +27,7 @@
 	} from '#lib/examen/carnet.ts';
 	import Compteur from '#lib/examen/Compteur.svelte';
 	import { ancreNote, chargerExamens, pagesMethode, rendreExamen, parGroupe, type ExamenLivre } from '#lib/examen/donnees.ts';
+	import CarnetIci from '#lib/examen/CarnetIci.svelte';
 	import { commencerCombat, compter, prolongerCombat, reglerCombat, terminerCombat } from '#lib/examen/stockage.ts';
 	import { dateCourte, dateLongue, enClair } from '#lib/examen/textes.ts';
 	import { lireTemperament, NOMS, NOTE_TEMPERAMENT, suggestions } from '#lib/examen/temperaments.ts';
@@ -404,6 +405,8 @@
 					</details>
 				{/each}
 			</section>
+
+			<CarnetIci />
 
 			<!-- ------------------------------------------------------------ les examens -->
 			<section id="choisir">

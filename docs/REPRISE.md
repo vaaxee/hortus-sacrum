@@ -940,6 +940,13 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
       Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
+    - **Le carnet d'examen reste sur l'appareil** (1 A, 1er janv. 2027). `examens` n'est plus une collection synchronisée : rien ne part
+      (remplace le lot 4 de l'examen particulier sur ce point). La copie que le compte avait se lit encore et se réunit ici (`recevoirExamen`,
+      `sync-carnet-recu`) ; un autre compte ouvert sur l'appareil ne voit pas le carnet du premier (`sync-carnet:<compte>`). Page `/examen`, « Où est
+      mon carnet » : le risque est dit (téléphone perdu, app supprimée), et la copie du compte se retire **à la demande seulement**
+      (`retirerCarnetDuServeur`) : tout est réuni puis relu ici, sinon rien ne s'efface ; lignes de ce compte seul, dans la version lue ;
+      effacement vrai, jamais `efface: true`, qui viderait les autres appareils. La sauvegarde en fichier garde le carnet. Aucun changement
+      au serveur : la règle « supprimer ses documents » existait.
     - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
       toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
       ajout seul, lue par l'utilisateur dans le tableau de bord. Migration appliquée le 1er janv. 2027, avec son accord écrit.

@@ -291,7 +291,7 @@
 	{:else if $etatSync.genre === 'deconnecte'}
 		<p class="petit">
 			Vos données ne sont que sur cet appareil. Avec un compte, elles reviennent après une réinstallation et se retrouvent sur vos autres
-			appareils.
+			appareils ; sauf le carnet d’examen, qui reste ici.
 		</p>
 		{#if message}<p class="petit" role="status">{message}</p>{/if}
 		<div class="rangee">
