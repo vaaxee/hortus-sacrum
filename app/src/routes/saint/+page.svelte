@@ -7,7 +7,9 @@
 	import { chargerIllustrations, illustrationDuSaint, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
-	import { rendre, rendreLecture } from '#lib/markup.ts';
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { rendrePriere } from '#lib/langues.ts';
+	import { rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
@@ -28,7 +30,6 @@
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	const oeuvre = $derived(illustrations && jour ? illustrationDuSaint(illustrations, jour) : null);
-	let latin = $state(false);
 	$effect(() => {
 		const d = date;
 		void essai;
@@ -80,17 +81,12 @@
 	</div>
 	<div class="page-droite">
 		{#if lecons}
+			{@const vie = rendrePriere({ ...(lecons as EntreeRecueil & { latin?: string }), id: 'lecture:breviaire' }, lecons.corps)}
 			<div class="page">
 				<article class="texte">
 					<p class="pc rub centre">Leçons du IIe nocturne</p>
-					{#if (lecons as EntreeRecueil & { latin?: string }).latin}
-						<div class="bascule">
-							<button class="bouton" onclick={() => (latin = !latin)}>{latin ? 'Français' : 'Latin'}</button>
-						</div>
-					{/if}
-					<div class="lecture" lang={latin ? 'la' : 'fr'}>
-						{@html rendre(latin ? ((lecons as EntreeRecueil & { latin?: string }).latin ?? '') : lecons.corps)}
-					</div>
+					{#if vie.nom}<div class="bascule"><BoutonLangue cle="lecture:breviaire" nom={vie.nom} /></div>{/if}
+					<div class="lecture">{@html vie.html}</div>
 				</article>
 				<aside class="marge" aria-label="Source">
 					<details open>

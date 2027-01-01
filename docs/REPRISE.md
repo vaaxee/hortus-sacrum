@@ -160,6 +160,13 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - **Sainte Face** (abbé Janvier, *Manuel de l'Archiconfrérie de la Sainte-Face*, 3e éd., Tours 1895, revue d'après les décrets du Saint-Office ; `vendor/sources/face/janvier.pdf`) : Flèche d'or, amende honorable, consécration, promesses, petite couronne (`janvier:*` dans `data/prieres/sources.json`) ; prière de sainte Thérèse à la sainte Face (Thésaurisons n° 235, 500 jours). Neuvaine, petit chemin de croix, rosaire et petit office faits ensuite ; le 22 nov., dix pièces de plus (litanies de l'Écriture, consécration des membres, actes, louanges, couronnes) avec les manuels du Cœur de Marie (Desgenettes 1852) et de la Garde d'honneur (Bourg 1886) : `docs/audits/ARCHICONFRERIES_FR_2026-11-22.md` (proposition d'intégration à trancher, rien de branché).
 - **S. Alphonse, Visites au Saint-Sacrement et à la sainte Vierge** (Lyon, Perisse, 1862, trad. revue par le P. Baudrant) : recueil `data/recueils/liguori-visites.json` (I:0 introduction et prières de chaque visite, J:1…J:31), construit par `engine/recueils/liguori/visites.py` (couche texte Google, traits d'union perdus retrouvés grâce à la seconde lecture Tesseract, mots collés ou coupés d'après le dictionnaire, corrections relues `visites_corrections.json`, décisions `liguori/relecture/`). Lisible dans Méditations → bibliothèque.
 
+## Le latin sous un bouton (31 déc., branche `claude/bouton-latin`)
+
+Une seule langue à l'écran, l'autre sous un bouton, le même partout (`app/src/lib/langues.ts`, `BoutonLangue.svelte`). Le français
+d'abord ; le latin d'abord pour la liturgie (`LATIN_DABORD`) et les prières dont l'indulgence demande le latin. Le choix se garde
+par prière sur l'appareil (`langues-depliees`). Pour montrer une prière qui a du latin : `rendrePriere()` ; une lecture :
+`lecturePliee()`. Listes : `docs/audits/LATIN_SOUS_UN_BOUTON_2026-12-31.md`.
+
 ## Chantiers ouverts au 26 novembre (pour la session suivante)
 
 **Lire d'abord `docs/CONSIGNES_SESSION_SUIVANTE.md`** : la fiche de passation. Elle contient l'état de `main`, les décisions
@@ -471,7 +478,7 @@ chaque jour, le matin.
   « Promesses » du livret, sans source, en sort : `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint
   Michel*, Saint-Hyacinthe, 1893, p. 40-41) la remplace, en notice repliée, sous le titre « Origine et promesses de la
   couronne (révélation privée) ». Nouveau bloc du livret : `sous-titre` (« ### », `livret.ts`).
-- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, le **matin**, ordre 25 (après la prière du
+- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire (optionnel depuis le 31 déc.), 16 min, le **matin**, ordre 25 (après la prière du
   matin et le cordon de saint Joseph : la première promesse regarde la communion). Retirée de `prog:devotion-mardi` ; la
   neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
   Morts seul est retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis*, sous son titre, et la
@@ -643,6 +650,13 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 - L'échantillon avait des fautes sur 9 pages sur 29 : les 284 pages du mois ont été lues deux fois sur l'image ; rangs et clés inchangés, pages du livre indiquées. Montage :
   `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
 - Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
+
+## Audit à l'usage : un vrai niveau intermédiaire (31 déc., branche `claude/audit-usage`)
+
+Petite couronne, chapelet de saint Michel et oraisons de sainte Brigitte sont livrés au rang **optionnel** (décision de
+l'utilisateur) : « Omnia » les montre chaque jour, « Sine supererogatoriis » les laisse (1 h 12 au lieu de 2 h 04, en médiane).
+Un rang réglé par l'utilisateur l'emporte. **Aucune rotation n'est changée** (sa décision) ; chiffres sur cinq ans et quatre choix
+en attente dans `docs/audits/USAGE_2026-12-31.md`.
 
 ## Reste à faire
 

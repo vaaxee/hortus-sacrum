@@ -44,6 +44,9 @@
 	import { avecLeNom } from '#lib/gertrude.ts';
 	import { allerA, placeLue } from '#lib/ligne-lue.ts';
 	import { garderPlace, oublierPlace, placeDe, rechargee, type Place } from '#lib/reprise.ts';
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { chargerIndulgences, type Indulgences } from '#lib/indulgences.ts';
+	import { avecSonBouton, plier, rendrePriere, type PriereRendue } from '#lib/langues.ts';
 	import { langueDuLatin, rendre } from '#lib/markup.ts';
 	import { contenuDe, minutesDUneRecitation, recitations } from '#lib/programme/bilan.ts';
 	import { cocher } from '#lib/programme/suivi.ts';
@@ -121,14 +124,24 @@
 	const faites = (l: Ligne) =>
 		idsPratiques.has(l.id) ? (faits.v.some((f) => f.pratiqueId === l.id) ? 1 : 0) : coches.v.filter((c) => c.elementId === l.id).length;
 
-	/** Le texte d'une section, prêt à afficher (nom du saint à la place de « N. »). */
-	function html(s: SectionResolue, t = contenuDe(s, vie.corps)): string {
+	// les fiches d'indulgence disent si le latin vient d'abord
+	let ind = $state.raw<Indulgences | null>(null);
+	let fichesLues = $state(false);
+	chargerIndulgences()
+		.then((x) => (ind = x))
+		.finally(() => (fichesLues = true));
+	/** Le texte d'une section, prêt à afficher (nom du saint à la place de « N. »), une langue visible et l'autre pliée. */
+	function rendu(s: SectionResolue, t = contenuDe(s, vie.corps)): PriereRendue {
 		// renvois déclarés (programme.json › renvois) : liens vers la prière nommée, sauf vers ce texte-ci
 		const renvois = (vie.programme?.renvois ?? []).filter((r) => r.texte !== s.texte);
-		return langueDuLatin(rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois));
+		const texte = s.texte ? vie.textes.get(s.texte) : undefined;
+		if (texte && !s.nom) return rendrePriere(texte, t, ind?.fiches[texte.id], renvois);
+		return { nom: null, html: plier(langueDuLatin(rendre(s.nom ? avecLeNom(t, s.nom) : t, renvois)), s.texte ?? id) };
 	}
+	/** D'un seul tenant, le bouton de langue en tête. */
+	const html = (s: SectionResolue, t?: string) => avecSonBouton(rendu(s, t), s.texte ?? id);
 	function htmlOuvert(k: number): string {
-		const h = htmlDeLaSection(k);
+		const h = avecSonFruit(k, rendu(sections[k], fruits.prieres.get(k)).html);
 		// une dizaine a déjà la sienne
 		return ouvrent.has(k) && !dansUnGroupe.has(k) ? avecInitiale(h) : h;
 	}
@@ -155,11 +168,11 @@
 			}
 		return { sousLeTitre, prieres };
 	});
-	const htmlDeLaSection = (k: number) => {
+	const avecSonFruit = (k: number, h: string) => {
 		const fruit = fruits.sousLeTitre.get(k);
-		const h = html(sections[k], fruits.prieres.get(k));
 		return fruit ? h.replace('</h4>', () => `</h4>${fruit}`) : h;
 	};
+	const htmlDeLaSection = (k: number) => avecSonFruit(k, html(sections[k], fruits.prieres.get(k)));
 	/**
 	 * Le chapelet de saint Michel grain à grain : la section des neuf salutations, puis celle des quatre Notre Père, telles que
 	 * la page les porte (Beringer 1925, n° 913) ; la prière reprend à la section qui les suit.
@@ -437,7 +450,7 @@
 {/snippet}
 
 <!-- le fondu d'entrée attend le texte : il ne se joue pas sur une page encore vide -->
-<main class="page livre" class:entree={!!vie.jr} class:aere={aeree} data-prete={vie.jr ? '' : undefined} bind:this={main}>
+<main class="page livre" class:entree={!!vie.jr} class:aere={aeree} data-prete={vie.jr && fichesLues ? '' : undefined} bind:this={main}>
 	<div class="page-gauche">
 		<div class="barre-page">
 			{#if hote}
@@ -450,7 +463,7 @@
 		{#if vie.jr && (ligne || lecture)}{@render tete()}{/if}
 	</div>
 	<div class="page-droite">
-		{#if !vie.jr}
+		{#if !vie.jr || !fichesLues}
 			<p class="aide">Préparation de la page…</p>
 		{:else if !ligne && !lecture}
 			<p>Cette pratique n’est pas au programme du {dateFr}.</p>
@@ -484,7 +497,7 @@
 					</details>
 				{:else if hs.length}
 					{#if avecTitre(k) && sections.length > 1}<h2 class="titre-office">{titreDe(s)}</h2>{/if}
-					<Office corps={vie.corps(s.texte!) ?? ''} heures={hs} ligne={id} {date} coches={parId} />
+					<Office corps={vie.corps(s.texte!) ?? ''} rendu={(t) => html(s, t)} heures={hs} ligne={id} {date} coches={parId} />
 				{:else if s.depliable}
 					<details class="depliable" data-section={cleDe(k)}>
 						<summary>{titreDe(s)}</summary>
@@ -512,6 +525,8 @@
 							<div class="lecture">{@html html(s, priere)}</div>
 							<p class="source-offrande">{s.offrandes.source}</p>
 						{:else}
+							{@const nom = rendu(s, fruits.prieres.get(k)).nom}
+							{#if nom}<BoutonLangue cle={s.texte} {nom} />{/if}
 							<div class="lecture" class:ornee={ouvrent.get(k) === 'ornee'}>{@html htmlOuvert(k)}</div>
 						{/if}
 						{#if s.texte && !dansUnGroupe.has(k) && dernierMorceau(k)}
@@ -604,8 +619,15 @@
 				{@const n = recitations(ligne)}
 				{@const f = faites(ligne)}
 				<div class="fait">
-					<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
-					<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					<!-- toute la ligne répond au doigt : le texte est l'étiquette de la case -->
+					<label class="toucher">
+						<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
+						<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					</label>
+					{#if f && f < n && ligne.heures?.[f]}
+						<!-- la case reste vide jusqu'à la dernière récitation : dire que celle-ci est notée -->
+						<span class="notee" role="status">C’est noté. La suivante : {ligne.heures[f]}</span>
+					{/if}
 				</div>
 			{/if}
 		{/if}
@@ -939,11 +961,29 @@
 		color: var(--hs-encre-douce);
 	}
 	.fait {
-		display: flex;
-		align-items: center;
-		gap: 14px;
 		margin: var(--hs-e7) 0 var(--hs-e5);
 		padding-top: var(--hs-e4);
 		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
+	.toucher {
+		display: flex;
+		align-items: center;
+		gap: 14px;
+		min-height: 48px;
+		cursor: pointer;
+		-webkit-tap-highlight-color: transparent;
+	}
+	/* le texte courant, non les petites capitales des étiquettes de formulaire (app.css) */
+	.toucher > span {
+		margin: 0;
+		font: inherit;
+		letter-spacing: normal;
+		text-transform: none;
+		color: inherit;
+	}
+	.notee {
+		display: block;
+		color: var(--hs-encre-douce);
+		font-style: italic;
 	}
 </style>

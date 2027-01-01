@@ -314,14 +314,14 @@ describe('journee()', () => {
 		const LIGNE = 'prog:couronne-angelique';
 		const annee = CALENDRIER.map((jour) => journee(PROGRAMME, { jour, pratiques: PLAN, corps }));
 		const mots = (t: string) => t.split(/\s+/).join(' ');
-		it('chaque jour de l’année : une ligne à elle, le matin, au rang ordinaire, le texte entier et une seule fois', () => {
+		it('chaque jour de l’année : une ligne à elle, le matin, au rang optionnel, le texte entier et une seule fois', () => {
 			const entree = PROGRAMME.entrees.find((e) => e.id === LIGNE)!;
-			expect(entree.rang).toBeUndefined();
+			expect(entree.rang).toBe('supererogatoria');
 			expect(entree.quand).toBeUndefined();
 			for (const jr of annee) {
 				const l = ligne(jr, LIGNE)!;
 				expect(l, jr.date).toBeDefined();
-				expect(l.rang ?? 'pia', jr.date).toBe('pia');
+				expect(l.rang, jr.date).toBe('supererogatoria');
 				expect(l.moment, jr.date).toBe('matin');
 				expect(jr.textes.get(ANGELIQUE), jr.date).toEqual([LIGNE]);
 				const dits = l.sections.filter((s) => s.genre === 'texte');

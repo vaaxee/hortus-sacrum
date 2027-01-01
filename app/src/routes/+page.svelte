@@ -21,6 +21,8 @@
 	import { JACULATOIRES } from '#lib/liste.ts';
 	import { indexDesValeurs } from '#lib/dimensions.ts';
 	import { quantieme } from '#lib/dates-profil.ts';
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { depliees } from '#lib/langues.ts';
 	import { rendre } from '#lib/markup.ts';
 	import { eloges, rendreEloge } from '#lib/martyrologe.ts';
 	import { creer, enregistrer } from '#lib/db.ts';
@@ -553,7 +555,14 @@
 					{#if jour.introit}
 						<div class="colonnes">
 							<div class="lecture" lang="la">{@html rendre(introitVersCorps(jour.introit.la))}</div>
-							{#if jour.introit.fr}<div class="lecture">{@html rendre(introitVersCorps(jour.introit.fr))}</div>{/if}
+							{#if jour.introit.fr}
+								<div>
+									<BoutonLangue cle="introit" nom="Français" />
+									<div class="autre-langue lecture" data-autre="introit" hidden={!$depliees.has('introit')}>
+										{@html rendre(introitVersCorps(jour.introit.fr))}
+									</div>
+								</div>
+							{/if}
 						</div>
 						<p class="source imprime">Missel romain, d’après Divinum Officium.</p>
 					{/if}
@@ -776,6 +785,7 @@
 					<span class="etiquette">{elogesDuJour.length} éloge{elogesDuJour.length > 1 ? 's' : ''} · les saints de ce jour</span>
 				</summary>
 				<SaintDuJour {date} {jour} />
+				<BoutonLangue cle="martyrologe" />
 				{#each elogesDuJour as m, i (i)}
 					{@const inv = invocation(m.texte)}
 					{@const la = invocationLatine(m.texte_la)?.texte ?? nomLatin(m.texte_la)}
@@ -784,10 +794,12 @@
 							{#if inv}<span class="invocation">{inv.texte}</span>{:else if m.texte}<span class="invocation sans"
 									>{m.texte.split(/[.,]/)[0]}…</span
 								>{/if}
-							{#if la}<span class="nom-latin" lang="la">{la}</span>{/if}
+							{#if la && (!m.texte || $depliees.has('martyrologe'))}<span class="nom-latin" lang="la">{la}</span>{/if}
 						</summary>
 						{#if m.texte}<div class="texte">{@html rendreEloge(m.texte)}</div>{/if}
-						{#if m.texte_la}<div class="texte" lang="la">{@html rendreEloge(m.texte_la)}</div>{/if}
+						{#if m.texte_la && (!m.texte || $depliees.has('martyrologe'))}<div class="texte" lang="la">
+								{@html rendreEloge(m.texte_la)}
+							</div>{/if}
 						{#if !m.texte}<p class="source">Cet éloge n’a pas ici de traduction française.</p>{/if}
 					</details>
 				{/each}
