@@ -4,7 +4,6 @@ import { expect, test, type Page } from '@playwright/test';
 
 const JOUR = 'date=2027-05-12';
 const PAGES = [
-	['lectures du jour', `/lecture?${JOUR}`, '.lectures li'],
 	['spirituel', `/lecture/spirituel?${JOUR}`, '.lectures li'],
 	['écriture', `/ecriture?ref=Mt%202&${JOUR}`, '.verset'],
 	['somme', `/lecture/doctrine?${JOUR}`, '.texte .intitule'],

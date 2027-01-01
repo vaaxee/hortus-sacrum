@@ -20,6 +20,8 @@
 		verset?: { texte: string; entier: boolean };
 	}
 	let vue = $state.raw<Vue | undefined>();
+	/** La date dont on a la réponse : avant elle, la place est gardée, et la suite de la page ne bouge pas. */
+	let su = $state('');
 
 	/** Les éléments de la série : la roue de l'appareil (ses noms ont pu être changés), sinon celle qui est livrée. */
 	async function elementsDe({ serie }: Pensee): Promise<ElementRoue[] | undefined> {
@@ -40,8 +42,8 @@
 	$effect(() => {
 		const d = date;
 		chercher(d).then(
-			(v) => d === date && (vue = v),
-			() => d === date && (vue = undefined) // hors ligne au premier lancement : la page s'en passe
+			(v) => d === date && ((vue = v), (su = d)),
+			() => d === date && ((vue = undefined), (su = d)) // hors ligne au premier lancement : la page s'en passe
 		);
 	});
 	const v = $derived(vue?.date === date ? vue : undefined);
@@ -86,9 +88,15 @@
 			<p class="petit">La pensée du jour suit le temps de l’année. Les roues, plus bas, suivent chacune leur compte.</p>
 		{/if}
 	</section>
+{:else if su !== date}
+	<div class="attente"></div>
 {/if}
 
 <style>
+	.attente {
+		min-height: 26rem;
+		margin-block: var(--hs-e6);
+	}
 	.pensee {
 		display: grid;
 		justify-items: center;

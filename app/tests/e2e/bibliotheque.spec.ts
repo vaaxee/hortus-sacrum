@@ -18,7 +18,7 @@ test('télécharger, lire, reprendre, retirer', async ({ page }, info) => {
 		expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), 'défilement horizontal').toBe(false);
 
 	await page.goto('/lecture');
-	await page.getByRole('link', { name: /Livres spirituels/ }).click();
+	await page.getByRole('link', { name: 'Tous les livres' }).click();
 	await expect(page.getByRole('heading', { name: 'Bibliothèque' })).toBeVisible();
 	const prendre = page.getByRole('button', { name: /^Télécharger : L’Imitation/ });
 	await expect(prendre).toBeVisible();
