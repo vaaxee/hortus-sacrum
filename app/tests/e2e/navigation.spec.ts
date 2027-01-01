@@ -9,7 +9,22 @@ const PAGES = [
 	{ nom: 'Dévotions', chemin: '/devotions' },
 	{ nom: 'Calendrier', chemin: '/calendrier' },
 	{ nom: 'Profil', chemin: '/profil' },
-	{ nom: 'Historique', chemin: '/historique' },
+	{ nom: 'Moi', chemin: '/profil/moi' },
+	{ nom: 'Mes sacrements', chemin: '/profil/moi/sacrements' },
+	{ nom: 'Mes saints et mes fêtes', chemin: '/profil/moi/saints' },
+	{ nom: 'Mes consécrations', chemin: '/profil/moi/consecrations' },
+	{ nom: 'Vos réponses', chemin: '/profil/moi/reponses' },
+	{ nom: 'Mon tempérament', chemin: '/profil/moi/temperament' },
+	{ nom: 'Mon jardin', chemin: '/jardin' },
+	{ nom: 'Mes prières', chemin: '/profil/prieres' },
+	{ nom: 'Mes couronnes', chemin: '/profil/prieres/couronnes' },
+	{ nom: 'L’application', chemin: '/profil/application' },
+	{ nom: 'Compte et sauvegarde', chemin: '/profil/application/compte' },
+	{ nom: 'Rappels', chemin: '/profil/application/rappels' },
+	{ nom: 'Apparence', chemin: '/profil/application/apparence' },
+	{ nom: 'Sans réseau', chemin: '/profil/application/sans-reseau' },
+	{ nom: 'Corbeille', chemin: '/profil/application/corbeille' },
+	{ nom: 'Mon année de prière', chemin: '/historique' },
 	{ nom: 'Programme', chemin: '/programme' }
 ];
 

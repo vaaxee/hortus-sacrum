@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { afterNavigate } from '$app/navigation';
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
 	import { dessinDuJardin } from '#lib/design/jardin-dessin.ts';
@@ -74,6 +75,12 @@
 			.map((f) => ({ titre: f.titre, date: `${f.annee}-${String(f.mois).padStart(2, '0')}-${String(f.jour).padStart(2, '0')}` }))
 			.filter((f) => f.date <= aujourdhui)
 	);
+
+	/** La page s'ouvre des Dévotions ou du Profil : le retour mène d'où l'on vient. */
+	let retour = $state(['/devotions', 'Dévotions']);
+	afterNavigate(({ from }) => {
+		if (from?.url.pathname.startsWith('/profil')) retour = ['/profil/moi', 'Moi'];
+	});
 
 	let faite = $state('');
 	let choisie = $state('');
@@ -173,7 +180,7 @@
 {/snippet}
 
 <main class="page entree">
-	<a class="retour" href="/devotions"><Icone nom="retour" taille={16} /> Dévotions</a>
+	<a class="retour" href={retour[0]}><Icone nom="retour" taille={16} /> {retour[1]}</a>
 	<div class="tete-page">
 		<h1 tabindex="-1" bind:this={titre}>Mon jardin</h1>
 		<Ornement nom="fleuron" />

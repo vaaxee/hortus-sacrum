@@ -94,14 +94,15 @@ test('sans date, rien ne change : la préparation garde les jours du plan', asyn
 
 test('une consécration déjà notée au Profil est proposée, non reprise d’office', async ({ page }) => {
 	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
-	await aller(page, '2027-07-01', '/profil');
-	const bloc = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Consécrations' }) });
-	await bloc.getByRole('button', { name: 'Ajouter' }).click();
-	await bloc.getByLabel('Consécration', { exact: true }).fill('Consécration à Jésus par Marie');
-	await bloc.getByLabel('Date de la consécration').fill('2026-12-08');
-	await bloc.getByRole('button', { name: 'Ajouter' }).click();
-	await page.goto('/jardin');
+	await aller(page, '2027-07-01', '/profil/moi/consecrations');
+	await bouton(page, 'Ajouter').click();
+	await page.getByLabel('Consécration', { exact: true }).fill('Consécration à Jésus par Marie');
+	await page.locator('input[type=date]').fill('2026-12-08');
+	await bouton(page, 'Ajouter').click();
+	await page.goto('/profil/moi');
+	await page.getByRole('link', { name: 'Mon jardin' }).click();
 	await expect(page.getByText('L’arbre est déjà là, tout petit.')).toBeVisible();
+	await expect(page.locator('a.retour')).toHaveAttribute('href', '/profil/moi');
 	await bouton(page, 'Prendre cette date').click();
 	await expect(page.getByText(/Faite le 8 décembre 2026\. Prochain renouvellement à partir du 8 décembre 2027\./)).toBeVisible();
 });
@@ -162,4 +163,24 @@ test('données d’avant le jardin : rien n’est perdu ni changé, une série c
 	await page.goto('/');
 	await expect(ligne).toContainText('3/33', { timeout: 30_000 });
 	expect(await toutLire(page)).toEqual(avant);
+});
+
+test('« Mon année de prière » garde le nom des jours cochés à la date du jardin, même la date retirée', async ({ page }) => {
+	test.setTimeout(90_000);
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await aller(page, '2027-07-01');
+	await page.getByLabel('Le jour où je souhaite la faire').fill('2027-08-15');
+	await bouton(page, 'Choisir ce jour').click();
+	await aller(page, '2027-07-13', '/');
+	const ligne = page.locator('[id="ligne-plan:preparation-a-la-consecration-de-montfort"]');
+	await ligne.getByRole('checkbox').click({ timeout: 30_000 });
+	await expect(ligne).toHaveClass(/fini/);
+	const dite = page.locator('.dites li').filter({ hasText: /Préparation à la consécration/ });
+	await page.goto('/historique');
+	await expect(dite).toContainText('1 fois', { timeout: 30_000 });
+	await page.goto('/jardin');
+	await page.getByText('Régler', { exact: true }).click();
+	await bouton(page, 'Ne plus choisir de jour').click();
+	await page.goto('/historique');
+	await expect(dite).toContainText('1 fois', { timeout: 30_000 });
 });

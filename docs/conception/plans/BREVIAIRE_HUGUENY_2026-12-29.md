@@ -162,3 +162,19 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
 - **Quatrième et dernier morceau** (pp. [162]-[232] et [289]-[291]), `commun-vierges.json` : vierges, saintes femmes, octave de la
   Dédicace, fêtes et samedi de la Sainte Vierge, souverains pontifes, 463 pièces.
 - **Lot 2 fini.** Avant les propres : nouveau point avec l'utilisateur. Rien n'est branché.
+
+## 13. Affichage (1er janvier 2027)
+
+Cinq choix soumis, réponse « Aaaaa » rapportée par la session principale le 1er janvier 2027 :
+
+1. **« N. »** : le nom du saint, au bon genre et au bon nombre. Écrit dans `a_l_ecran` (`[[imprimé, montré], …]`), 131 pièces ; `fr` ne
+   change pas. Formes du calendrier de l'application, ou du Martyrologe quand elles sont plus sûres. Une pièce garde « N. » : le latin
+   l'a aussi (Commun des Évangélistes, p. [5]).
+2. **Temps pascal** : « alléluia » ajouté d'après la règle de la p. [3], au Commun seulement ; `temps-pascal.json`, calculé par
+   `engine/office/hugueny_pascal.py`, 102 pièces marquées `regle`. L'essai le recalcule et compare.
+3. **Coquilles** : liste soumise d'abord ; affichées telles qu'imprimées jusqu'à l'accord, puis corrigées par `a_l_ecran`.
+4. **Affichage** : un fichier par heure, chargé à l'ouverture du français ; rien de plus au premier chargement.
+5. **Propres** : ensuite, à partir du Carême, une PR par lot.
+
+Part des lignes qui ont leur français, sur l'année (antiennes comprises, versets des psaumes à part) : Matines 75 %, Laudes 85 %,
+Prime 98 %, Tierce 92 %, Sexte et None 93 %, Vêpres 81 %, Complies 98 %.

@@ -4,8 +4,9 @@
  */
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { rendreEnFrancais } from './hugueny-fr.ts';
 import { jourDuBreviaire, type CommunsBreviaire, type FichierJour } from './breviaire.ts';
-import { aligner, etiquettesDeLaPartie, indexer, rendreAvecFillion, rendreParagraphe, type PsautierFr } from './psautier-fr.ts';
+import { aligner, etiquettesDeLaPartie, indexer, rendreParagraphe, type PsautierFr } from './psautier-fr.ts';
 
 const data = new URL('../../../../data/office/', import.meta.url);
 const lire = <T>(f: string) => JSON.parse(readFileSync(new URL(f, data), 'utf-8')) as T;
@@ -95,7 +96,7 @@ describe('Alignement sur le latin du Bréviaire', () => {
 	it('1er dimanche de l’Avent, Laudes : le Ps 92 en regard, le Gloria en latin seul', () => {
 		const j = jourDuBreviaire(communs, lire<FichierJour>('breviaire/2026-2027/11-29.json'));
 		const laudes = j.corps.split('## Laudes')[1].split('## Prime')[0];
-		const h = rendreAvecFillion(laudes, fillion).replace(/\u00a0/g, ' ');
+		const h = rendreEnFrancais(laudes, fillion, null).replace(/\u00a0/g, ' ');
 		expect(h).toContain("Le Seigneur a régné, et s'est revêtu de gloire : le Seigneur s'est revêtu et s'est ceint de force.");
 		expect(h).toContain('Dóminus regnávit');
 		expect(h).toContain('Glória Patri');

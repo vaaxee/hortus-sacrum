@@ -84,14 +84,14 @@ test('l’habit dure l’octave, cède à une autre fête, et n’est pas mis un
 test('le réglage ôte l’habit et s’en souvient', async ({ page }) => {
 	test.setTimeout(120_000);
 	await preparer(page);
-	await page.goto('/profil');
+	await page.goto('/profil/application/apparence');
 	const case_ = page.getByLabel(/Habit des grandes fêtes/);
 	await expect(case_).toBeChecked({ timeout: 60_000 });
 	await case_.uncheck();
 	await ouvrir(page, '2026-12-25');
 	await expect(racine(page)).not.toHaveAttribute('data-fete');
 	await expect(page.locator('.arche')).toHaveAttribute('data-solennite', 'premiere');
-	await page.goto('/profil');
+	await page.goto('/profil/application/apparence');
 	await expect(case_).not.toBeChecked({ timeout: 60_000 });
 	await case_.check();
 	await ouvrir(page, '2026-12-25');

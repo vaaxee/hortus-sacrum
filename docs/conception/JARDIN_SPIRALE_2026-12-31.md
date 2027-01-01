@@ -68,7 +68,7 @@ Tours 2 et 3 : à choisir (Chaignon, *Traité*). Tant qu'ils manquent, la page n
 
 ## 6. Réalisé (1er janvier 2027)
 
-- **Page** `/jardin`, depuis Dévotions et le Profil (`app/src/routes/jardin/+page.svelte`). Trois états : le seuil, la
+- **Page** `/jardin`, depuis Dévotions et Profil › Moi (`app/src/routes/jardin/+page.svelte`). Trois états : le seuil, la
   préparation, le jardin. Un jour choisi et passé ne consacre personne : l'app attend le geste.
 - **Carnet** `meta['jardin']` (`app/src/lib/jardin.ts`), de la même forme que « Vos réponses » et réuni par la même fonction
   entre appareils : `date`, `prevue`, `renouvelee:AAAA`, `preparation`. Aucune table nouvelle, ni ici ni au serveur. Annuler

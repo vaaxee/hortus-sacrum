@@ -115,6 +115,10 @@ export const PREPARATION = 'plan:preparation-a-la-consecration-de-montfort';
 export const CONSECRATION = 'plan:consecration-a-jesus-par-marie-renouvellement';
 export const suitLeJardin = (id: string): boolean => id === PREPARATION || id === CONSECRATION;
 
+/** Leurs titres, pour ce qu'on y a coché, même quand la date a été retirée du jardin depuis. */
+export const titresDuJardin = (pratiques: Pick<Pratique, 'id' | 'titre'>[]): [string, string][] =>
+	pratiques.map((p): [string, string] => [p.id.replace(/^plan:\d{4}:/, 'plan:'), p.titre]).filter(([id]) => suitLeJardin(id));
+
 /**
  * Le plan de l'année inscrit la préparation et le renouvellement aux mêmes jours pour tous. Pour qui a donné sa date au
  * jardin, ils suivent cette date. Rien n'est écrit en base. Gardent leurs jours : ce que l'utilisateur a modifié, masqué ou

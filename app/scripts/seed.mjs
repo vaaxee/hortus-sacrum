@@ -2,6 +2,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parHeure } from './hugueny.mjs';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const cible = join(racine, 'app', 'static', 'data');
@@ -54,6 +55,14 @@ compact(
 	join(racine, 'data', 'office', 'breviaire-fr', 'oraisons-hugueny.json'),
 	join(cible, 'office', 'breviaire-fr', 'oraisons-hugueny.json')
 );
+// Ordinaire, Psautier et Commun en français (Hugueny 1934) : un fichier par heure (scripts/hugueny.mjs), chargé à la demande
+const hugueny = join(racine, 'data', 'office', 'breviaire-fr', 'hugueny');
+const volumes = readdirSync(hugueny)
+	.sort()
+	.map((f) => JSON.parse(readFileSync(join(hugueny, f), 'utf-8')));
+mkdirSync(join(cible, 'office', 'breviaire-fr', 'hugueny'), { recursive: true });
+for (const [h, t] of Object.entries(parHeure(volumes.flatMap((v) => v.pieces))))
+	writeFileSync(join(cible, 'office', 'breviaire-fr', 'hugueny', `${h.normalize('NFD').replace(/\p{M}/gu, '')}.json`), JSON.stringify(t));
 // Écriture sainte (engine/ecriture/bible.py) : un fichier par livre, la source à part
 mkdirSync(join(cible, 'ecriture'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'ecriture'))) {
