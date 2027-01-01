@@ -1104,6 +1104,108 @@
    "fichier": "Ia-32.json",
    "question": 32,
    "article": 4
+  },
+  {
+   "ref": "Iª q. 33 a. 1",
+   "fichier": "Ia-33.json",
+   "question": 33,
+   "article": 1
+  },
+  {
+   "ref": "Iª q. 33 a. 2",
+   "fichier": "Ia-33.json",
+   "question": 33,
+   "article": 2
+  },
+  {
+   "ref": "Iª q. 33 a. 3",
+   "fichier": "Ia-33.json",
+   "question": 33,
+   "article": 3
+  },
+  {
+   "ref": "Iª q. 33 a. 4",
+   "fichier": "Ia-33.json",
+   "question": 33,
+   "article": 4
+  },
+  {
+   "ref": "Iª q. 34 a. 1",
+   "fichier": "Ia-34.json",
+   "question": 34,
+   "article": 1
+  },
+  {
+   "ref": "Iª q. 34 a. 2",
+   "fichier": "Ia-34.json",
+   "question": 34,
+   "article": 2
+  },
+  {
+   "ref": "Iª q. 34 a. 3",
+   "fichier": "Ia-34.json",
+   "question": 34,
+   "article": 3
+  },
+  {
+   "ref": "Iª q. 35 a. 1",
+   "fichier": "Ia-35.json",
+   "question": 35,
+   "article": 1
+  },
+  {
+   "ref": "Iª q. 35 a. 2",
+   "fichier": "Ia-35.json",
+   "question": 35,
+   "article": 2
+  },
+  {
+   "ref": "Iª q. 36 a. 1",
+   "fichier": "Ia-36.json",
+   "question": 36,
+   "article": 1
+  },
+  {
+   "ref": "Iª q. 36 a. 2",
+   "fichier": "Ia-36.json",
+   "question": 36,
+   "article": 2
+  },
+  {
+   "ref": "Iª q. 36 a. 3",
+   "fichier": "Ia-36.json",
+   "question": 36,
+   "article": 3
+  },
+  {
+   "ref": "Iª q. 36 a. 4",
+   "fichier": "Ia-36.json",
+   "question": 36,
+   "article": 4
+  },
+  {
+   "ref": "Iª q. 37 a. 1",
+   "fichier": "Ia-37.json",
+   "question": 37,
+   "article": 1
+  },
+  {
+   "ref": "Iª q. 37 a. 2",
+   "fichier": "Ia-37.json",
+   "question": 37,
+   "article": 2
+  },
+  {
+   "ref": "Iª q. 38 a. 1",
+   "fichier": "Ia-38.json",
+   "question": 38,
+   "article": 1
+  },
+  {
+   "ref": "Iª q. 38 a. 2",
+   "fichier": "Ia-38.json",
+   "question": 38,
+   "article": 2
   }
  ]
 }

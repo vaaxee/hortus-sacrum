@@ -1,0 +1,259 @@
+{
+ "ref": "Iª q. 33",
+ "partie": "Ia",
+ "question": 33,
+ "titre": {
+  "la": "De Persona Patris",
+  "fr": "De la personne du Père."
+ },
+ "prooemium": {
+  "la": "Consequenter considerandum est de personis in speciali. Et primo de persona patris. Circa quam quaeruntur quatuor. Primo, utrum patri competat esse principium. Secundo, utrum persona patris proprie significetur hoc nomine pater. Tertio, utrum per prius dicatur in divinis pater secundum quod sumitur personaliter, quam secundum quod sumitur essentialiter. Quarto, utrum sit proprium patri esse ingenitum.",
+  "fr": "Nous allons maintenant parler des personnes en particulier, et d’abord de la personne du Père.\n\nOn demande : 1° Peut-on dire que le Père est le principe du Fils ou du Saint-Esprit? 2° Le mot Père est-il le nom propre d’une personne divine? 3° Ce nom se dit-il, quand on l’applique à Dieu, de la personne avant de se dire de l’essence? 4° Enfin est-il propre au Père d’être non engendré ou innascible?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 33 a. 1",
+   "titre": {
+    "la": "Utrum competat Patri esse principium",
+    "fr": "Peut-on dire que le Père est le principe du Fils ou du Saint-Esprit?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod pater non possit dici principium filii vel spiritus sancti. Principium enim et causa idem sunt, secundum philosophum. Sed non dicimus patrem esse causam filii. Ergo non debet dici quod sit eius principium.",
+     "fr": "Il paroît qu’on ne peut dire que le Père est le principe du Fils ou du Saint-Esprit. 1° Le principe et la cause, d’après le Philosophe, ne sont qu’un. Or nous ne disons pas que le Père est la cause du Fils : donc nous ne devons pas dire non plus qu’il est son principe."
+    },
+    {
+     "la": "Praeterea, principium dicitur respectu principiati. Si igitur pater est principium filii, sequitur filium esse principiatum, et per consequens esse creatum. Quod videtur esse erroneum.",
+     "fr": "2° Le principe a pour corrélatif le principié. Si donc le Père est principe, le Fils est principié, et partant subordonné; conséquence manifestement fausse."
+    },
+    {
+     "la": "Praeterea, nomen principii a prioritate sumitur. Sed in divinis non est prius et posterius, ut Athanasius dicit. Ergo in divinis non debemus uti nomine principii.",
+     "fr": "3° Le mot principe vient de prioritas, priorité. Or il n’y a dans Dieu, comme le dit saint Athanase, ni priorité ni postériorité : donc on ne doit point appliquer à Dieu le mot principe."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in IV de Trin., *pater est principium totius deitatis*.",
+    "fr": "Mais saint Augustin dit, De Trin., IV, 20 : « Le Père est le principe de toute la Divinité. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod hoc nomen principium nihil aliud significat quam id a quo aliquid procedit, omne enim a quo aliquid procedit quocumque modo, dicimus esse principium; et e converso. Cum ergo pater sit a quo procedit alius, sequitur quod pater est principium.",
+    "fr": "Il faut dire ceci : le mot principe signifie ce d’où procède quoi que ce soit; car nous appelons de ce nom toutes les choses dont nous voyons sortir, n’importe de quelle manière, d’autres choses. Le Père est donc principe, puisqu’un autre sort de lui."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Graeci utuntur in divinis indifferenter nomine causae, sicut et nomine principii, sed Latini doctores non utuntur nomine causae, sed solum nomine principii. Cuius ratio est, quia principium communius est quam causa, sicut causa communius quam elementum, primus enim terminus, vel etiam prima pars rei dicitur principium, sed non causa. Quanto autem aliquod nomen est communius, tanto convenientius assumitur in divinis, ut supra dictum est, quia nomina, quanto magis specialia sunt, tanto magis determinant modum convenientem creaturae. Unde hoc nomen causa videtur importare diversitatem substantiae, et dependentiam alicuius ab altero; quam non importat nomen principii. In omnibus enim causae generibus, semper invenitur distantia inter causam et id cuius est causa, secundum aliquam perfectionem aut virtutem. Sed nomine principii utimur etiam in his quae nullam huiusmodi differentiam habent, sed solum secundum quendam ordinem, sicut cum dicimus punctum esse principium lineae, vel etiam cum dicimus primam partem lineae esse principium lineae.",
+     "fr": "Je réponds aux arguments : 1° Les Grecs appliquoient indifféremment au Père le mot cause et le mot principe; mais les docteurs latins ne lui attribuent que le dernier : voici pourquoi. Le principe est plus général que la cause, et la cause plus que l’élément; car le premier terme d’une chose, même sa première partie ne se dit pas cause, mais il peut fort bien s’appeler principe. Or plus les noms sont généraux, mieux ils s’approprient, comme nous l’avons dit ailleurs, à l’essence infinie; tout comme ils s’adaptent d’autant plus étroitement à la nature des êtres limités, qu’ils renferment une signification plus restreinte. La cause implique diversité de substance et subordination dans l’effet; car partout l’effet se montre, soit sous le rapport de la perfection, soit au point de vue de la puissance, au-dessous de la cause. Le mot principe n’emporte pas avec lui la même idée; nous nous en servons pour désigner des choses qui, possédant une substance commune, ne diffèrent que dans un certain ordre, par certaines relations : ainsi nous disons que la ligne a son principe dans le point, et même dans la première partie de la ligne."
+    },
+    {
+     "la": "Ad secundum dicendum quod apud Graecos invenitur de filio vel spiritu sancto dici quod principientur. Sed hoc non est in usu doctorum nostrorum. Quia licet attribuamus patri aliquid auctoritatis ratione principii, nihil tamen ad subiectionem vel minorationem quocumque modo pertinens, attribuimus filio vel spiritui sancto, ut vitetur omnis erroris occasio. Secundum quem modum Hilarius dicit, IX de Trin., *donantis auctoritate pater maior est; sed minor non est filius, cui unum esse donatur*.",
+     "fr": "2° Les Grecs disent du Fils et du Saint-Esprit qu’ils sont principiés; mais les Latins n’emploient pas cette expression. Nous reconnoissons dans le Père, comme principe, une sorte d’autorité; mais, pour éloigner toute cause d’erreur, nous n’attribuons au Fils, non plus qu’au Saint-Esprit, rien qui implique la subordination, l’infériorité. Saint Hilaire dit excellemment, De Trin., IX : « Le Père est plus grand que le Fils dans l’autorité, parce qu’il donne; mais le Fils n’est pas plus petit que le Père, parce qu’il reçoit la même nature. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet hoc nomen principium, quantum ad id a quo imponitur ad significandum, videatur a prioritate sumptum; non tamen significat prioritatem, sed originem. Non enim idem est quod significat nomen, et a quo nomen imponitur, ut supra dictum est.",
+     "fr": "3° Bien que le mot principe vienne de prioritas, il ne veut pas dire priorité, mais origine; car les noms ne signifient pas toujours, comme nous l’avons vu dans une autre occasion, les choses d’où ils dérivent."
+    }
+   ],
+   "pages": {
+    "fr": [
+     118,
+     121
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 33 a. 2",
+   "titre": {
+    "la": "Utrum hoc nomen Pater sit nomen proprie divinae Personae",
+    "fr": "Le mot Père est-il le nom propre d’une personne divine?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod hoc nomen pater non sit proprie nomen divinae personae. Hoc enim nomen pater significat relationem. Persona autem est substantia individua. Non ergo hoc nomen pater est proprie nomen significativum personae.",
+     "fr": "Il paroît que le mot père n’est pas le nom propre d’une personne divine. 1° Père désigne une relation. Or la personne est une substance individuelle : donc Père n’est pas le nom propre d’une personne divine."
+    },
+    {
+     "la": "Praeterea, generans communius est quam pater, nam omnis pater est generans, sed non e converso. Sed nomen communius magis proprie dicitur in divinis, ut dictum est. Ergo magis proprium nomen est personae divinae generans et genitor, quam pater.",
+     "fr": "2° Le mot générateur est plus général que le mot père; car tout générateur est père, mais non réciproquement. Or plus un nom est général, mieux il convient, comme nous l’avons dit, à la nature divine. Donc générateur est, plutôt que père, le nom propre d’une personne divine."
+    },
+    {
+     "la": "Praeterea, nihil quod secundum metaphoram dicitur, potest esse nomen proprium alicuius. Sed verbum metaphorice apud nos dicitur genitum vel proles, et per consequens ille cuius est verbum, metaphorice dicitur pater. Non ergo principium verbi in divinis potest proprie dici pater.",
+     "fr": "3° Le nom qui se dit figurément ne peut être un nom propre. Or, puisque engendré se dit par métaphore du verbe humain, père s’énonce dans le même sens de son principe. Donc ce mot ne peut désigner, comme nom propre, le principe du Verbe divin."
+    },
+    {
+     "la": "Praeterea, omne quod proprie dicitur in divinis, per prius dicitur de Deo quam de creaturis. Sed generatio per prius videtur dici de creaturis quam de Deo, verior enim ibi videtur esse generatio, ubi aliquid procedit ab alio distinctum non secundum relationem tantum, sed etiam secundum essentiam. Ergo nomen patris, quod a generatione sumitur, non videtur esse proprium alicuius divinae personae.",
+     "fr": "4° Tous les noms propres qui conviennent à Dieu se disent plus justement, plus éminemment de lui que des créatures. Or la génération se dit avec plus de justesse, plus d’excellence des créatures que Dieu; car elle est plus vraie, plus complète, quand elle produit un être distinct de son principe par les relations tout ensemble et par l’essence. Donc le mot Père, fondé sur la génération, n’est pas le nom propre d’une personne divine."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo, *ipse invocabit me, pater meus es tu*.",
+    "fr": "Mais il est écrit, Ps. LXXXVIII, 27 : « Il m’invoquera, disant : Vous êtes mon Père. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod nomen proprium cuiuslibet personae significat id per quod illa persona distinguitur ab omnibus aliis. Sicut enim de ratione hominis est anima et corpus, ita de intellectu huius hominis est haec anima et hoc corpus, ut dicitur in VII Metaphys.; his autem hic homo ab omnibus aliis distinguitur. Id autem per quod distinguitur persona patris ab omnibus aliis, est paternitas. Unde proprium nomen personae patris est hoc nomen pater, quod significat paternitatem.",
+    "fr": "Il faut dire ceci : le nom propre se reconnoît à ce caractère, qu’il exprime ce qui distingue une personne de toute autre : ainsi, comme la nature de l’homme consiste dans l’union d’un corps et d’une ame, le nom propre doit, ici, désigner telle ame et tel corps de manière à séparer tel homme de tous ses semblables. Or la première personne divine se distingue des deux autres par la paternité : son nom propre sera donc celui qui exprime cet attribut, ce sera le nom de père."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod apud nos relatio non est subsistens persona, et ideo hoc nomen pater, apud nos, non significat personam, sed relationem personae. Non autem est ita in divinis, ut quidam falso opinati sunt, nam relatio quam significat hoc nomen pater, est subsistens persona. Unde supra dictum est quod hoc nomen persona in divinis significat relationem ut subsistentem in divina natura.",
+     "fr": "Je réponds aux arguments : 1° Dans les êtres contingents, la relation n’est point un suppôt subsistant; de manière que le mot père, appliqué à l’homme, ne désigne pas une personne, mais une relation personnelle. Il en est autrement dans l’Etre nécessaire : ici, la relation dénoncée par le mot père est une personne subsistante; et voilà pourquoi nous avons dit ailleurs, dans le sens inverse, que le mot personne, dit de Dieu, marque une relation subsistante dans la nature divine."
+    },
+    {
+     "la": "Ad secundum dicendum quod, secundum philosophum, in II de anima, denominatio rei maxime debet fieri a perfectione et fine. Generatio autem significat ut in fieri, sed paternitas significat complementum generationis. Et ideo potius est nomen divinae personae pater, quam generans vel genitor.",
+     "fr": "2° On doit principalement nommer les choses, comme le remarque le Philosophe, d’après leur état de perfection et d’achèvement. Or génération marque l’acte au moment où il s’accomplit; mais paternité le représente dans son complément, dans sa consommation : père est donc, plutôt que générateur ou géniteur, le nom de la première personne."
+    },
+    {
+     "la": "Ad tertium dicendum quod verbum non est aliquid subsistens in natura humana, unde non proprie potest dici genitum vel filius. Sed verbum divinum est aliquid subsistens in natura divina, unde proprie, et non metaphorice, dicitur filius, et eius principium, pater.",
+     "fr": "3° Le verbe humain n’est pas une chose subsistante dans notre âme; on ne peut donc le dire proprement, sans figure, engendré ou fils. Le Verbe divin forme, au contraire, une réalité subsistante dans la nature infinie; on peut donc l’appeler fils dans le sens propre, et donner sans métaphore à son principe le nom de Père."
+    },
+    {
+     "la": "Ad quartum dicendum quod nomen generationis et paternitatis, sicut et alia nomina quae proprie dicuntur in divinis, per prius dicuntur de Deo quam de creaturis, quantum ad rem significatam, licet non quantum ad modum significandi. Unde et apostolus dicit, ad Ephes. III, *flecto genua mea ad patrem domini nostri Iesu Christi, ex quo omnis paternitas in caelo et in terra nominatur*. Quod sic apparet. Manifestum est enim quod generatio accipit speciem a termino, qui est forma generati. Et quanto haec fuerit propinquior formae generantis, tanto verior et perfectior est generatio; sicut generatio univoca est perfectior quam non univoca, nam de ratione generantis est, quod generet sibi simile secundum formam. Unde hoc ipsum quod in generatione divina est eadem numero forma generantis et geniti, in rebus autem creatis non est eadem numero, sed specie tantum, ostendit quod generatio, et per consequens paternitas, per prius sit in Deo quam in creaturis. Unde hoc ipsum quod in divinis est distinctio geniti a generante secundum relationem tantum, ad veritatem divinae generationis et paternitatis pertinet.",
+     "fr": "4° Les noms génération et paternité, comme tous ceux qui conviennent à la nature divine dans le sens propre, se disent plutôt, plus justement, plus éminemment du souverain Etre que des créatures quant à l’idée, sinon quant à l’expression. Aussi l’Apôtre écrit-il, Eph., III, 14 : « Je fléchis les genoux devant le Père de notre Seigneur Jésus-Christ, de qui est nommée toute paternité au ciel et sur la terre. » Tout le monde a compris ces paroles. Il est manifeste que la génération se qualifie par son effet : plus la nature du terme se rapproche de la nature du principe, plus elle est vraie, plus elle est parfaite : ainsi les générations univoques l’emportent en excellence sur les générations équivoques; car l’être a pour but, dans sa reproduction, d’engendrer son semblable. Il est donc vrai, la génération, dans Dieu, produit l’unité numérique, quant à l’essence, entre la personne engendrant et la personne engendrée, tandis qu’elle n’amène dans les créatures que l’unité spécifique entre ces deux termes; mais cela prouve que la génération, et par conséquent la paternité, est plus rigoureusement, plus parfaitement en Dieu que dans les créatures. Il est vrai, le Père et le Fils ne se distinguent, dans l’ineffable mystère, que par l’opposition relative; mais c’est là précisément ce qui fait l’excellence de la génération et de la paternité divine."
+    }
+   ],
+   "pages": {
+    "fr": [
+     122,
+     125
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 33 a. 3",
+   "titre": {
+    "la": "Utrum hoc nomen Pater dicatur in divinis per prius secundum quod personaliter sumitur",
+    "fr": "Le mot Père se dit-il, en Dieu, de la personne avant de se dire de l’essence?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod hoc nomen pater non dicatur in divinis per prius secundum quod personaliter sumitur. Commune enim, secundum intellectum, est prius proprio. Sed hoc nomen pater, secundum quod personaliter sumitur, est proprium personae patris, secundum vero quod sumitur essentialiter est commune toti Trinitati, nam toti Trinitati dicimus pater noster. Ergo per prius dicitur pater essentialiter sumptum, quam personaliter.",
+     "fr": "Il paroît que le mot père se dit, en Dieu, de l’essence avant de se dire de la personne. 1° Les noms communs précèdent les noms propres. Or le mot père, quand on le prend dans le sens de la personne, est le nom propre d’une seule; mais il est commun à toutes, quand on l’emploie dans la signification de l’essence; car cette parole : Notre Père, s’adresse à toute la Trinité. Donc le mot père se dit de l’essence avant de se dire de la personne."
+    },
+    {
+     "la": "Praeterea, in his quae sunt eiusdem rationis, non est praedicatio per prius et posterius. Sed paternitas et filiatio secundum unam rationem videntur dici secundum quod persona divina est pater filii, et secundum quod tota Trinitas est pater noster vel creaturae, cum, secundum Basilium, accipere sit commune creaturae et filio. Ergo non per prius dicitur pater in divinis secundum quod sumitur essentialiter, quam secundum quod sumitur personaliter.",
+     "fr": "2° Lorsque deux choses présentent la même idée, l’une ne se dit ni avant ni après l’autre. Or la génération et la filiation présentent la même idée, soit que nous disions la première personne Père du Fils, soit que nous disions toute la Trinité père des créatures; car, selon saint Basile, le Fils et les créatures ont pour caractère commun de recevoir. Donc le mot père ne se dit pas de la personne avant de se dire de l’essence."
+    },
+    {
+     "la": "Praeterea, inter ea quae non dicuntur secundum rationem unam, non potest esse comparatio. Sed filius comparatur creaturae in ratione filiationis vel generationis, secundum illud Coloss. I, *qui est imago Dei invisibilis, primogenitus omnis creaturae*. Ergo non per prius dicitur in divinis paternitas personaliter sumpta, quam essentialiter; sed secundum rationem eandem.",
+     "fr": "3° Les choses qui s’énoncent dans des sens différents ne peuvent être comparées. Or le Fils est comparé aux créatures sous le rapport de la filiation ou de la génération; car saint Paul dit, Coloss., I, 15 : « ... Qui est l’image du Dieu invisible, premier-né de toute créature... » Donc la paternité personnelle ne se dit pas avant la paternité essentielle."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod aeternum prius est temporali. Ab aeterno autem Deus est pater filii, ex tempore autem pater est creaturae. Ergo per prius dicitur paternitas in Deo respectu filii, quam respectu creaturae.",
+    "fr": "Mais les choses éternelles précèdent les choses temporelles. Or Dieu est Père du Fils dans l’éternité, mais il est père des créatures dans le temps : donc la paternité divine se dit relativement au Fils, avant de se dire à l’égard des créatures."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod per prius dicitur nomen de illo in quo salvatur tota ratio nominis perfecte, quam de illo in quo salvatur secundum aliquid, de hoc enim dicitur quasi per similitudinem ad id in quo perfecte salvatur, quia omnia imperfecta sumuntur a perfectis. Et inde est quod hoc nomen leo per prius dicitur de animali in quo tota ratio leonis salvatur, quod proprie dicitur leo, quam de aliquo homine in quo invenitur aliquid de ratione leonis, ut puta audacia vel fortitudo, vel aliquid huiusmodi, de hoc enim per similitudinem dicitur. Manifestum est autem ex praemissis quod perfecta ratio paternitatis et filiationis invenitur in Deo patre et Deo filio, quia patris et filii una est natura et gloria. Sed in creatura filiatio invenitur respectu Dei, non secundum perfectam rationem, cum non sit una natura creatoris et creaturae; sed secundum aliqualem similitudinem. Quae quanto perfectior fuerit, tanto propinquius acceditur ad veram filiationis rationem. Dicitur enim Deus alicuius creaturae pater, propter similitudinem vestigii tantum, utpote irrationalium creaturarum; secundum illud Iob XXXVIII, *quis est pluviae pater? Aut quis genuit stillas roris?* Alicuius vero creaturae, scilicet rationalis, secundum similitudinem imaginis; secundum illud Deut. XXXII, *nonne ipse est pater tuus, qui possedit et fecit et creavit te?* Aliquorum vero est pater secundum similitudinem gratiae, qui etiam dicuntur filii adoptivi, secundum quod ordinantur ad haereditatem aeternae gloriae per munus gratiae acceptum; secundum illud Rom. VIII, *ipse spiritus reddit testimonium spiritui nostro, quod sumus filii Dei; si autem filii, et haeredes*. Aliquorum vero secundum similitudinem gloriae, prout iam gloriae haereditatem possident; secundum illud Rom. V, *gloriamur in spe gloriae filiorum Dei*. Sic igitur patet quod per prius paternitas dicitur in divinis secundum quod importatur respectus personae ad personam, quam secundum quod importatur respectus Dei ad creaturam.",
+    "fr": "Il faut dire ceci : les noms s’appliquent aux choses qui renferment toute leur signification, avant de s’appliquer à celles qui n’en renferment qu’une partie; car ils ne se disent des dernières qu’à cause de leur analogie avec les premières, d’autant que l’imparfait vient du parfait : ainsi le nom de lion se donne primitivement, et dans le sens propre, à l’animal doué de toutes les qualités qu’il exprime; puis il s’attribue secondairement, par similitude, à l’homme qui a quelques-unes de ces qualités, comme le courage, la force et d’autres. Or, nous l’avons vu plus haut, Dieu le Père et Dieu le Fils renferment la paternité et la filiation dans toute leur plénitude, selon toute l’étendue de leur signification, car ces deux personnes adorables ont la même nature et la même majesté; mais comme les créatures ne partagent pas la nature divine, elles ont à l’égard de Dieu la filiation, non dans toute sa vérité, non par essence, mais par similitude. Plus donc les créatures ressemblent au Créateur, plus leur filiation divine est parfaite. Aussi Dieu est-il dit père des créatures à des titres divers, selon différents degrés. D’abord il est père des créatures privées de la raison par ressemblance de vestige, d’après cette parole, Job, XXXVIII, 28 : « Qui est le père de la pluie, et qui a enfanté les gouttes de la rosée? » Ensuite, il est père des créatures raisonnables par ressemblance d’image, comme l’indique ce passage, Deut., XXXII, 6 : « Est-ce ainsi que vous témoignez votre reconnoissance envers le Seigneur, peuple fou et insensé? n’est-ce pas lui qui est votre père, qui vous a possédé, qui vous a fait et créé? » Après cela il est père, par ressemblance de grcae, de ses enfants adoptifs, qu’il destine à l’héritage de la gloire; d’où saint Paul dit, Rom., VIII, 16, 17 : « L’Esprit lui-même rend témoignage à notre esprit, que nous sommes enfants de Dieu; si donc enfants, héritiers aussi; héritiers de Dieu, cohéritiers de Jésus-Christ. » Enfin il est père, par ressemblance de gloire, des élus qui ont déjà reçu l’héritage éternel; ce qui fait encore dire à l’Apôtre, Rom., V, 2 : « Nous nous glorifions dans l’espérance de la gloire des enfants de Dieu. » Il doit être clair maintenant, ce nous semble, que la paternité qui implique les relations du Père et du Fils éternel, se dit avant la paternité qui comprend les rapports du Créateur et des créatures."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod communia absolute dicta, secundum ordinem intellectus nostri, sunt priora quam propria, quia includuntur in intellectu propriorum, sed non e converso; in intellectu enim personae patris intelligitur Deus, sed non convertitur. Sed communia quae important respectum ad creaturam, per posterius dicuntur quam propria quae important respectus personales, quia persona procedens in divinis, procedit ut principium productionis creaturarum. Sicut enim verbum conceptum in mente artificis, per prius intelligitur procedere ab artifice quam artificiatum, quod producitur ad similitudinem verbi concepti in mente; ita per prius procedit filius a patre quam creatura, de qua nomen filiationis dicitur secundum quod aliquid participat de similitudine filii; ut patet per illud quod dicitur Rom. VIII, *quos praescivit, et praedestinavit fieri conformes imaginis filii eius*.",
+     "fr": "Je réponds aux arguments : 1° Quand on les envisage d’une manière absolue, les attributs communs précèdent, dans nos conceptions, les attributs propres; car les derniers renferment les premiers, puisqu’on ne peut concevoir la personne du Père sans l’idée de Dieu, mais l’inverse n’a pas lieu. Au contraire, lorsqu’on les considère dans leurs rapports avec les créatures, les attributs communs viennent après les attributs propres; car le Fils éternel procède comme principe productif des créatures. De même que le verbe conçu dans l’esprit de l’artiste précède l’œuvre qui est produite à sa ressemblance, ainsi le Fils procède du Père avant les créatures, qui ne participent à sa filiation qu’en participant à sa ressemblance. C’est dans ce sens que l’Apôtre dit, Rom., VIII, 29 : « Ceux qu’il a connus par sa prescience, il les a prédestinés à être conformes à l’image de son Fils. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod accipere dicitur esse commune creaturae et filio, non secundum univocationem, sed secundum similitudinem quandam remotam, ratione cuius dicitur primogenitus creaturae. Unde in auctoritate inducta subditur, ut sit ipse primogenitus in multis fratribus, postquam dixerat conformes fieri aliquos imaginis filii Dei. Sed filius Dei naturaliter habet quoddam singulare prae aliis, scilicet habere per naturam id quod accipit; ut idem Basilius dicit. Et secundum hoc dicitur unigenitus, ut patet Ioan. I, *unigenitus, qui est in sinu patris, ipse nobis enarravit*.",
+     "fr": "2° Quand saint Basile dit que le Fils et les créatures ont pour caractère commun de recevoir, il ne veut pas dire que le Verbe éternel et les êtres tirés du néant reçoivent du Père l’existence par une génération semblable, de la même manière, mais avec une certaine ressemblance éloignée, qui fait donner au Fils le nom de premier-né parmi les créatures. Après avoir prononcé les paroles que nous citions tout à l’heure, Rom. VIII, 29 : « Il les a prédestinés à être conformes à l’image de son Fils, » l’Apôtre ajoute : « Afin qu’il soit lui-même (son Fils) le premier-né entre plusieurs frères. » Ce divin Fils, et saint Basile le remarque lui-même, jouit d’un privilége singulier : il possède par nature ce qu’il reçoit. C’est pour cela qu’on lui donne aussi le nom de Fils unique, comme le disciple bien-aimé le fait dans ce passage, Jean, I, 18 : « Le Fils unique qui est dans le sein du Père, c’est lui qui l’a révélé (Dieu). »"
+    },
+    {
+     "la": "Et per hoc patet solutio ad tertium.",
+     "fr": ""
+    }
+   ],
+   "pages": {
+    "fr": [
+     126,
+     129
+    ]
+   },
+   "notes": [
+    "La réponse 3 n’est pas traduite dans l’édition de Lachat : le latin est donné seul."
+   ]
+  },
+  {
+   "ref": "Iª q. 33 a. 4",
+   "titre": {
+    "la": "Utrum esse ingenitum sit Patri proprium",
+    "fr": "Est-il propre au Père d’être non-engendré?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod esse ingenitum non sit patri proprium. Omnis enim proprietas ponit aliquid in eo cuius est proprietas. Sed ingenitus nihil ponit in patre, sed removet tantum. Ergo non significat proprietatem patris.",
+     "fr": "Il paroît qu’il n’est pas propre au Père d’être non-engendré ou innascible. 1° Toute propriété met une entité dans son sujet. Or la qualité d’être non-engendré ne met aucune entité dans le Père, mais elle en écarte un attribut : donc le mot non-engendré n’exprime pas une propriété du Père."
+    },
+    {
+     "la": "Praeterea, ingenitum aut dicitur privative, aut negative. Si negative, tunc quidquid non est genitum, potest dici ingenitum. Sed spiritus sanctus non est genitus, neque etiam essentia divina. Ergo ingenitum etiam eis convenit, et sic non est proprium patri. Si autem privative sumatur, cum omnis privatio significet imperfectionem in privato, sequitur quod persona patris sit imperfecta. Quod est impossibile.",
+     "fr": "2° Non-engendré présente un sens négatif ou un sens privatif. S’il présente un sens négatif, tout ce qui n’a pas l’être par génération peut se dire non-engendré; or le Saint-Esprit n’a pas l’être par génération, donc il est non-engendré, donc cet attribut n’est pas propre au Père. Si, au contraire, non-engendré présente un sens privatif, il exprime une imperfection, car toute privation est un défaut; mais le Père ne peut avoir d’imperfection : donc, etc."
+    },
+    {
+     "la": "Praeterea, ingenitus in divinis non significat relationem, quia non dicitur relative, significat ergo substantiam. Ingenitus igitur et genitus secundum substantiam differunt. Filius autem, qui est genitus, non differt a patre secundum substantiam. Pater ergo non debet dici ingenitus.",
+     "fr": "3° Non-engendré ne se dit point d’une relation, puisqu’il n’offre pas un sens relatif; il se rapporte donc à la substance; donc non-engendré et engendré expriment une différence substantielle. Or le Fils, qui est engendré, ne diffère pas substantiellement du Père : donc le Père n’est pas non-engendré."
+    },
+    {
+     "la": "Praeterea, proprium est quod uni soli convenit. Sed cum sint plures ab alio procedentes in divinis, nihil videtur prohibere quin etiam sint plures ab alio non existentes. Non igitur est proprium patri esse ingenitum.",
+     "fr": "4° L’attribut propre ne convient qu’à un seul. Or il y a dans la Trinité plus d’une personne qui procède d’une autre : donc il peut y avoir pareillement plus d’une personne qui n’existe pas par une autre, donc l’attribut de non-engendré n’est pas propre au Père."
+    },
+    {
+     "la": "Praeterea, sicut pater est principium personae genitae, ita et personae procedentis. Si ergo propter oppositionem quam habet ad personam genitam, proprium patris ponitur esse quod sit ingenitus; etiam proprium eius debet poni quod sit improcessibilis.",
+     "fr": "5° Comme le Père est le principe de la personne engendrée, de même il l’est de la personne qui procède. Si donc on assigne au Père l’attribut de non-engendré par opposition à la personne engendrée, on doit lui décerner aussi, par opposition à la personne qui procède, l’attribut de non-processibilité."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Hilarius, IV de Trin.: *est unus ab uno*, scilicet ab ingenito genitus, *proprietate videlicet in unoquoque et innascibilitatis et originis*.",
+    "fr": "Mais saint Hilaire dit, De Trin., IV, 33 : « Un seul naît d’un seul en vertu de l’innascibilité et de la nascibilité."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut in creaturis invenitur principium primum et principium secundum, ita in personis divinis, in quibus non est prius et posterius, invenitur principium non de principio, quod est pater, et principium a principio, quod est filius. In rebus autem creatis aliquod principium primum innotescit dupliciter, uno quidem modo, inquantum est principium primum per hoc quod habet relationem ad ea quae ab ipso sunt; alio modo, inquantum est primum principium per hoc quod non est ab alio. Sic igitur et pater innotescit quidem paternitate et communi spiratione, per respectum ad personas ab eo procedentes, inquantum autem est principium non de principio, innotescit per hoc, quod non est ab alio, quod pertinet ad proprietatem innascibilitatis, quam significat hoc nomen ingenitus.",
+    "fr": "Il faut dire ceci : comme on trouve dans les choses créées des principes premiers et des principes seconds, de même on trouve dans la Trinité divine (où tout est simultané) un principe sans principe qui est le Père, puis un principe avec principe qui est le Fils. Or, dans les choses finies, le premier principe se révèle de deux manières : d’abord, comme principe premier, par ses rapports avec les êtres qui viennent de lui; puis, comme premier principe, par sa propriété de ne pas venir d’un autre. De même le Père se notifie par deux caractères : en premier lieu, par les rapports de la paternité et de la spiration commune avec les deux personnes qui procèdent de lui; en second lieu, comme principe sans principe, par cet attribut propre qu’il ne procède pas d’un autre. Eh bien, cette dernière propriété appartient à l’innascibilité, et s’exprime par le mot non-engendré."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod quidam dicunt quod innascibilitas, quam significat hoc nomen ingenitus, secundum quod est proprietas patris, non dicitur tantum negative; sed importat vel utrumque simul, scilicet quod pater a nullo est, et quod est principium aliorum; vel importat universalem auctoritatem; vel etiam fontalem plenitudinem. Sed hoc non videtur verum. Quia sic innascibilitas non esset alia proprietas a paternitate et spiratione, sed includeret eas, sicut includitur proprium in communi, nam fontalitas et auctoritas nihil aliud significant in divinis quam principium originis. Et ideo dicendum est, secundum Augustinum, V de Trin., quod ingenitus negationem generationis passivae importat, dicit enim quod *tantum valet quod dicitur ingenitus, quantum valet quod dicitur non filius*. Nec propter hoc sequitur quod ingenitus non debeat poni propria notio patris, quia prima et simplicia per negationes notificantur; sicut dicimus punctum esse cuius pars non est.",
+     "fr": "Je réponds aux arguments : 1° Quelques-uns disent : « Considérée comme propriété de la première personne, l’innascibilité renferme, non-seulement un sens négatif, mais un sens positif; elle annonce tout ensemble, et que le Père n’a pas de principe, et qu’il est le principe de tout; elle exprime l’aséité parfaite, la fécondité universelle. » Mais, s’il en étoit ainsi, l’innascibilité ne différeroit ni de la paternité ni de la spiration; elle les renfermeroit comme le général renferme le particulier; car la fécondité première n’est autre chose, en Dieu, que le principe de procession. Il faut donc enseigner que l’innascibilité nie la génération passive; comme le remarque saint Augustin, De Trin., V, 7, non-engendré veut dire la même chose que non-fils. Le caractère négatif n’empêche pas, toutefois, l’innascibilité d’être une notion propre du Père : car nous connoissons les choses premières et simples par négation, et voilà pourquoi nous disons que le point est ce qui n’a pas de parties."
+    },
+    {
+     "la": "Ad secundum dicendum quod ingenitum quandoque sumitur negative tantum. Et secundum hoc Hieronymus dicit spiritum sanctum esse ingenitum, idest non genitum. Alio modo potest dici ingenitum aliquo modo privative, non tamen aliquam imperfectionem importat. Multipliciter enim dicitur privatio. Uno modo, quando aliquid non habet quod natum est haberi ab alio, etiamsi ipsum non sit natum habere illud, sicut si lapis dicatur res mortua, quia caret vita, quam quaedam res natae sunt habere. Alio modo dicitur privatio, quando aliquid non habet quod natum est haberi ab aliquo sui generis; sicut si talpa dicatur caeca. Tertio modo, quando ipsum non habet quod natum est habere, et hoc modo privatio imperfectionem importat. Sic autem ingenitum non dicitur privative de patre, sed secundo modo, prout scilicet aliquod suppositum divinae naturae non est genitum, cuius tamen naturae aliquod suppositum est genitum. Sed secundum hanc rationem, etiam de spiritu sancto potest dici ingenitum. Unde ad hoc quod sit proprium soli patri, oportet ulterius in nomine ingeniti intelligere, quod conveniat alicui personae divinae quae sit principium alterius personae; ut sic intelligatur importare negationem in genere principii personaliter dicti in divinis. Vel, ut intelligatur in nomine ingeniti, quod omnino non sit ab alio, et non solum quod non sit ab alio per generationem. Sic enim nec spiritui sancto convenit esse ingenitum, qui est ab alio per processionem ut persona subsistens, nec etiam divinae essentiae, de qua potest dici quod est in filio vel in spiritu sancto ab alio, scilicet a patre.",
+     "fr": "2° Non-engendré se dit quelquefois dans un sens négatif, comme lorsque saint Jérôme écrit : « L’Esprit-Saint est non-engendré; » mais cela n’empêche pas qu’il ne se prenne aussi dans d’autres cas privativement, sans impliquer pour autant la moindre imperfection. On voit la privation se présenter avec des caractères différents, dans trois sortes de circonstanccs. D’abord il y a privation, quand une chose n’a pas dans sa nature ce que d’autres choses ont de cette manière : ainsi nous disons que la pierre est une substance morte, parce qu’elle est privée de la vie que certains êtres trouvent dans l’intime constitution de leur essence. Ensuite il y a privation, quand une chose n’a pas ce que d’autres choses du même genre ont dans leur nature : c’est ainsi que la taupe est aveugle. Enfin il y a privation, quand une chose n’a pas ce qu’elle devroit avoir d’après sa nature. Ici, mais seulement ici commence l’imperfection. Or le mot non-engendré n’emporte pas dans le Père cette dernière sorte de privation, mais la précédente : il énonce qu’un suppôt de l’essence divine n’a pas la nascibilité que possède un suppôt de la même essence. Mais dans cette signification, quand il ne fait qu’exclure la naissance, la génération passive, non-engendré s’applique à la troisième personne, aussi bien qu’à la première. Si donc on veut en faire l’attribut propre du Père, il faut l’entendre d’une personne qui soit principe dans la nature divine, mais qui n’ait pas de principe elle-même; il faut le consacrer exclusivement à la qualification d’une hypostase qui ne vienne d’une autre ni par procession ni par génération. Pris de cette manière, notre connotatif ne peut plus s’entendre, ni du Saint-Esprit qui vient d’un autre par procession, ni de l’essence divine dont on peut dire qu’elle vient du Père dans le Fils et dans le Saint-Esprit."
+    },
+    {
+     "la": "Ad tertium dicendum quod, secundum Damascenum, ingenitum uno modo significat idem quod increatum, et sic secundum substantiam dicitur; per hoc enim differt substantia creata ab increata. Alio modo significat id quod non est genitum. Et sic relative dicitur, eo modo quo negatio reducitur ad genus affirmationis, sicut non homo ad genus substantiae, et non album ad genus qualitatis. Unde, cum genitum in divinis relationem importet, ingenitum etiam ad relationem pertinet. Et sic non sequitur quod pater ingenitus distinguatur a filio genito secundum substantiam; sed solum secundum relationem, inquantum scilicet relatio filii negatur de patre.",
+     "fr": "3° Le latin ingenitus, littéralement inengendré, contient deux significations, selon saint Jean Damascène : d’abord il veut dire incréé, et dans ce sens il implique une entité substantielle, car les choses créées diffèrent substantiellement des choses incréées; ensuite il veut dire non-engendré, et dans ce sens il exprime une entité relative en ramenant sa négation à l’affirmation, comme non-homme revient à la catégorie de la substance et non-blanc à celle de la qualité. Mais si notre vocable exprime une relation dans la forme affirmative de engendré, il présente la même idée sous l’expression négative de non-engendré; de sorte que la personne non-engendrée se distingue de la personne engendrée, non substantiellement, mais relativement; le Fils possède une relation que n’a pas le Père, voilà tout."
+    },
+    {
+     "la": "Ad quartum dicendum quod, sicut in quolibet genere oportet ponere unum primum, ita in divina natura oportet ponere unum principium quod non sit ab alio, quod ingenitum dicitur. Ponere igitur duos innascibiles, est ponere duos deos, et duas naturas divinas. Unde Hilarius dicit, in libro de synodis, *cum unus Deus sit, duo innascibiles esse non possunt*. Et hoc praecipue quia, si essent duo innascibiles, unus eorum non esset ab alio, et sic non distinguerentur oppositione relativa oporteret igitur quod distinguerentur diversitate naturae.",
+     "fr": "4° Comme nous ne devons admettre qu’une première cause dans toute série d’effets, de même nous ne devons admettre dans la nature divine qu’un premier principe, ne procédant pas d’un autre. Reconnoître deux innascibles, ce seroit reconnoître deux dieux, deux natures divines. C’est ce qui fait dire à saint Hilaire, De Synodis, can. XXVI : « Il ne peut y avoir deux innascibles, puisqu’il n’y a qu’un Dieu. » Posez deux êtres qui trouvent en eux-mêmes le principe de leur existence, ils ne sortiront pas l’un de l’autre; et de ce moment ils se distingueront, non par opposition relative, mais par diversité de nature."
+    },
+    {
+     "la": "Ad quintum dicendum quod proprietas patris prout non est ab alio, potius significatur per remotionem nativitatis filii, quam per remotionem processionis spiritus sancti. Tum quia processio spiritus sancti non habet nomen speciale, ut supra dictum est. Tum quia etiam ordine naturae praesupponit generationem filii. Unde, remoto a patre quod non sit genitus, cum tamen sit principium generationis, sequitur consequenter quod non sit procedens processione spiritus sancti, quia spiritus sanctus non est generationis principium, sed a genito procedens.",
+     "fr": "5° L’innascibilité du Père s’exprime mieux par la négation de la nascibilité du Fils que par la négation de la procession du Saint-Esprit, soit parce que cette procession n’a pas de nom particulier, comme nous l’avons vu, soit parce qu’elle suppose dans l’ordre de la nature divine la génération du Verbe. Puis donc que l’innascibilité établit que le Père est principe de génération sans être engendré lui-même, elle établit par cela seul qu’il n’a pas la procession du Saint-Esprit, vu que cette dernière personne sort du Fils engendré, bien loin d’être le principe de sa génération."
+    }
+   ],
+   "pages": {
+    "fr": [
+     129,
+     135
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   118,
+   135
+  ]
+ },
+ "revision": 1
+}
