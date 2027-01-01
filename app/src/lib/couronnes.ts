@@ -5,6 +5,7 @@
  * Un jour manqué n'est jamais rattrapé : la série recommence (décision du 14 nov.).
  */
 import { MOIS_DEVOTION, NOMS_MOIS } from './calendrier.ts';
+import type { Jours, JoursParCle } from './couronnes-memoire.ts';
 import { LIVRES } from './livres-bible.ts';
 import { etat, occurrences, versIso } from './pratiques.ts';
 import type { Coche, ElementListe, Fait, Pratique } from './types.ts';
@@ -118,17 +119,12 @@ const midi = (s: string) => new Date(s + 'T12:00:00');
 const lendemain = (s: string) => versIso(new Date(midi(s).getTime() + J));
 
 /** Séries à jours comptés achevées sans manquer de jour. */
-function deSeries(pratiques: Pratique[], faits: Fait[], aujourdhui: string): Couronne[] {
-	const parPratique = new Map<string, Set<string>>();
-	for (const f of faits) {
-		if (!parPratique.has(f.pratiqueId)) parPratique.set(f.pratiqueId, new Set());
-		parPratique.get(f.pratiqueId)!.add(f.date);
-	}
+function deSeries(pratiques: Pratique[], parPratique: JoursParCle, aujourdhui: string): Couronne[] {
 	const out: Couronne[] = [];
 	for (const p of pratiques) {
 		const fait = parPratique.get(p.id);
 		if (!fait?.size || p.type === 'roue') continue;
-		const premier = [...fait].sort()[0];
+		const premier = [...fait.keys()].sort()[0];
 		const occ = occurrences(p.regle, premier, aujourdhui).filter((o) => o.total > 1);
 		const series: (typeof occ)[] = [];
 		for (const o of occ) {
@@ -160,25 +156,26 @@ function deSeries(pratiques: Pratique[], faits: Fait[], aujourdhui: string): Cou
 	return out;
 }
 
-/** Jours où une ligne de la liste a été cochée. */
-function joursCoches(coches: Coche[]): Map<string, Set<string>> {
+/** Jours distincts, par ligne cochée ou par pratique. */
+function joursPar<T extends { date: string }>(lignes: T[], cleDe: (l: T) => string): JoursParCle {
 	const m = new Map<string, Set<string>>();
-	for (const c of coches) {
-		if (!m.has(c.elementId)) m.set(c.elementId, new Set());
-		m.get(c.elementId)!.add(c.date);
+	for (const l of lignes) {
+		const cle = cleDe(l);
+		if (!m.has(cle)) m.set(cle, new Set());
+		m.get(cle)!.add(l.date);
 	}
 	return m;
 }
 
 /** Mois entiers : la ligne « Dévotion du mois » cochée chaque jour d'un mois civil terminé. */
-function deMois(liste: ElementListe[], parLigne: Map<string, Set<string>>, aujourdhui: string): Couronne[] {
+function deMois(liste: ElementListe[], parLigne: JoursParCle, aujourdhui: string): Couronne[] {
 	const out: Couronne[] = [];
 	const lignes = liste.filter((e) => e.titre?.startsWith('Dévotion du mois'));
 	const parMois = new Map<string, number>();
 	for (const e of lignes) {
 		const jours = parLigne.get(e.id);
 		if (!jours) continue;
-		const mois = new Set([...jours].map((d) => d.slice(0, 7)));
+		const mois = new Set([...jours.keys()].map((d) => d.slice(0, 7)));
 		for (const m of [...mois].sort()) {
 			const [an, mo] = m.split('-').map(Number);
 			const n = new Date(an, mo, 0).getDate();
@@ -206,11 +203,11 @@ function deMois(liste: ElementListe[], parLigne: Map<string, Set<string>>, aujou
 }
 
 /** Constance : une ligne quotidienne cochée tant de jours de suite (chaque palier, une fois par suite). */
-function deConstance(liste: ElementListe[], parLigne: Map<string, Set<string>>, aujourdhui: string): Couronne[] {
+function deConstance(liste: ElementListe[], parLigne: JoursParCle, aujourdhui: string): Couronne[] {
 	const out: Couronne[] = [];
 	for (const e of liste) {
 		if (!e.jours?.every(Boolean) || e.supprimeLe) continue;
-		const jours = [...(parLigne.get(e.id) ?? [])].filter((d) => d <= aujourdhui).sort();
+		const jours = [...(parLigne.get(e.id)?.keys() ?? [])].filter((d) => d <= aujourdhui).sort();
 		if (jours.length < PALIERS[0][0]) continue;
 		const fois = new Map<number, number>();
 		let debut = jours[0],
@@ -252,18 +249,13 @@ const EVANGILES: [string, string, string][] = [
 	['Lc', 'Disciple de saint Luc', 'Lc 1, 3-4'],
 	['Jn', 'Disciple de saint Jean', 'Jn 20, 31']
 ];
-function deLectures(coches: Coche[]): Couronne[] {
-	const lu = new Map<string, string>();
-	for (const c of coches)
-		if (c.elementId.startsWith('lecture:')) {
-			const k = c.elementId.slice(8);
-			if (!lu.has(k) || c.date < lu.get(k)!) lu.set(k, c.date);
-		}
+function deLectures(parLigne: JoursParCle): Couronne[] {
+	const premierJour = (jours: Jours | undefined) => [...(jours?.keys() ?? [])].sort().at(0);
 	const out: Couronne[] = [];
 	const fins: string[] = [];
 	for (const [abr, titre, verset] of EVANGILES) {
 		const n = LIVRES[abr]?.chapitres ?? 0;
-		const dates = Array.from({ length: n }, (_, i) => lu.get(`${abr} ${i + 1}`));
+		const dates = Array.from({ length: n }, (_, i) => premierJour(parLigne.get(`lecture:${abr} ${i + 1}`)));
 		if (!n || dates.some((d) => !d)) continue;
 		const date = (dates as string[]).sort().at(-1)!;
 		fins.push(date);
@@ -291,22 +283,33 @@ function deLectures(coches: Coche[]): Couronne[] {
 	return out;
 }
 
-export function couronnes(p: {
+/** Ce dont les couronnes se déduisent : les jours de chaque pratique (`faits`) et de chaque ligne (`coches`). */
+interface Donnees {
 	pratiques: Pratique[];
-	faits: Fait[];
+	faits: JoursParCle;
 	liste: ElementListe[];
-	coches: Coche[];
+	coches: JoursParCle;
 	aujourdhui: string;
-}): Couronne[] {
-	const parLigne = joursCoches(p.coches.filter((c) => !c.elementId.startsWith('lecture:')));
+}
+type Historique = Omit<Donnees, 'faits' | 'coches'> & { faits: Fait[]; coches: Coche[] };
+const ranger = (h: Historique): Donnees => ({
+	...h,
+	faits: joursPar(h.faits, (f) => f.pratiqueId),
+	coches: joursPar(h.coches, (c) => c.elementId)
+});
+
+/** Toutes les couronnes d'un historique donné ligne à ligne. */
+export const couronnes = (h: Historique): Couronne[] => calculer(ranger(h));
+
+function calculer(p: Donnees): Couronne[] {
 	return [
 		...deSeries(
 			p.pratiques.filter((x) => !x.supprimeLe),
 			p.faits,
 			p.aujourdhui
 		),
-		...deMois(p.liste, parLigne, p.aujourdhui),
-		...deConstance(p.liste, parLigne, p.aujourdhui),
+		...deMois(p.liste, p.coches, p.aujourdhui),
+		...deConstance(p.liste, p.coches, p.aujourdhui),
 		...deLectures(p.coches)
 	].sort((a, b) => b.date.localeCompare(a.date));
 }
@@ -322,12 +325,14 @@ export interface EnCours {
 }
 
 /** Quêtes en cours : séries sans jour manqué, mois commencé, Évangiles entamés. Un jour manqué l'efface. */
-export function quetesEnCours(p: Parameters<typeof couronnes>[0]): EnCours[] {
+export const quetesEnCours = (h: Historique): EnCours[] => calculerEnCours(ranger(h));
+
+function calculerEnCours(p: Donnees): EnCours[] {
 	const out: EnCours[] = [];
 	const { aujourdhui } = p;
 	for (const pr of p.pratiques) {
 		if (pr.supprimeLe || pr.type === 'roue') continue;
-		const faits = new Set(p.faits.filter((f) => f.pratiqueId === pr.id).map((f) => f.date));
+		const faits = new Set(p.faits.get(pr.id)?.keys());
 		if (!faits.size) continue;
 		const e = etat(pr, aujourdhui, faits);
 		const passes = e.serie.filter((o) => o.date < aujourdhui);
@@ -335,7 +340,7 @@ export function quetesEnCours(p: Parameters<typeof couronnes>[0]): EnCours[] {
 		const m = SERIES.find((x) => x.re.test(pr.titre)) ?? SERIES[SERIES.length - 1];
 		out.push({ id: pr.id, genre: 'serie', titre: m.titre, quete: pr.titre, fait: e.faites, total: e.serie.length });
 	}
-	const parLigne = joursCoches(p.coches);
+	const parLigne = p.coches;
 	const [an, mo, jour] = aujourdhui.split('-').map(Number);
 	// l'ancienne ligne et la nouvelle suivent le même mois : la mieux tenue compte, une seule fois
 	let suivis = 0;
@@ -357,7 +362,7 @@ export function quetesEnCours(p: Parameters<typeof couronnes>[0]): EnCours[] {
 		});
 	for (const [abr, titre] of EVANGILES) {
 		const total = LIVRES[abr]?.chapitres ?? 0;
-		const fait = Array.from({ length: total }, (_, i) => parLigne.has(`lecture:${abr} ${i + 1}`)).filter(Boolean).length;
+		const fait = Array.from({ length: total }, (_, i) => parLigne.get(`lecture:${abr} ${i + 1}`)?.size).filter(Boolean).length;
 		if (fait && fait < total) out.push({ id: `lecture:${abr}`, genre: 'lecture', titre, quete: LIVRES[abr].nom, fait, total });
 	}
 	return out.sort((a, b) => b.fait / b.total - a.fait / a.total);
@@ -368,20 +373,28 @@ export async function couronnesDeLaBase(aujourdhui: string): Promise<Couronne[]>
 	const d = await donneesDeLaBase(aujourdhui);
 	// la Triple Couronne n'est plus une ligne de chaque jour (31 déc. 2026) : les couronnes de constance déjà gagnées restent
 	const quittee = { id: 'prog:triple-couronne', titre: "Triple Couronne d'or du Sacré-Cœur", jours: Array(7).fill(true) } as ElementListe;
-	return couronnes({ ...d, liste: [...d.liste, quittee] });
+	return calculer({ ...d, liste: [...d.liste, quittee] });
 }
 export async function enCoursDeLaBase(aujourdhui: string): Promise<EnCours[]> {
-	return quetesEnCours(await donneesDeLaBase(aujourdhui));
+	return calculerEnCours(await donneesDeLaBase(aujourdhui));
 }
-async function donneesDeLaBase(aujourdhui: string): Promise<Parameters<typeof couronnes>[0]> {
+
+/** L'historique lu une seule fois par ouverture de l'app, puis tenu à jour (couronnes-memoire.ts). */
+let memoire: Promise<{ faits: () => Promise<JoursParCle>; coches: () => Promise<JoursParCle> }> | undefined;
+async function ouvrirMemoire() {
+	const [{ db }, { memoireDesJours }] = await Promise.all([import('./db.ts'), import('./couronnes-memoire.ts')]);
+	return { faits: memoireDesJours(db.faits, (f) => f.pratiqueId), coches: memoireDesJours(db.coches, (c) => c.elementId) };
+}
+async function donneesDeLaBase(aujourdhui: string): Promise<Donnees> {
 	const { db } = await import('./db.ts');
+	const tenue = await (memoire ??= ouvrirMemoire().catch((e) => ((memoire = undefined), Promise.reject(e))));
 	const { lirePratiques } = await import('./jardin.ts');
 	const { chargerProgramme } = await import('./programme/charger.ts');
 	const [pratiques, faits, ancienne, coches, programme, reglages] = await Promise.all([
 		lirePratiques(),
-		db.faits.toArray(),
+		tenue.faits(),
 		db.liste.toArray(),
-		db.coches.toArray(),
+		tenue.coches(),
 		chargerProgramme(),
 		db.programme.toArray()
 	]);

@@ -101,6 +101,8 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, `couronnes.css`). Profil › Couronnes montre aussi
   les quêtes « En cours » au trait (`quetesEnCours`, tout est déduit des coches : séries sans jour manqué, mois, Évangiles). La
   constance n'y paraît pas. L'or en surface n'est admis que là (DESIGN.md).
+  Depuis le 1er janvier 2027, l'historique n'est plus relu à chaque coche : lu une fois après l'affichage de la liste, puis tenu à
+  jour en mémoire ligne à ligne (`couronnes-memoire.ts`). Mesures : `docs/conception/COURONNES_2027-01.md`, § 2.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
