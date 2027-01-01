@@ -292,8 +292,8 @@ le test compare l'ordre et le latin à Prime du Bréviaire livré.
 ## Guéranger : latin et français remis à leur place (30 déc., branche `claude/gueranger-colonnes-melees`)
 
 Première tranche, tomes I à XI et XV (68 lectures, dont saint Alban au t. XII) : les colonnes mêlées par la lecture automatique sont relues sur
-l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections). Reste : environ 1 020 pages de ces lectures jamais relues en entier, les tomes XII
-à XIV, et les coquilles de la prose hors colonnes. À leur livraison, ajouter ces tomes à `RELUS` dans
+l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections), puis les 1 030 dernières pages, en entier (branche
+`claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Reste : neuf pages du t. XV et les tomes XII à XIV. À leur livraison, ajouter ces tomes à `RELUS` dans
 `app/src/lib/gueranger-colonnes.test.ts`. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
 
 ## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
