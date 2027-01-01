@@ -64,14 +64,15 @@ test('mon année de prière : un jour de maladie sans prière n’y est jamais d
 	await expect(main).not.toContainText(/manqu|malad|interromp/i);
 });
 
-test('en voyage : l’Itinéraire, le latin entier, puis le français de 1762', async ({ page }) => {
+test('en voyage : l’Itinéraire, en français de 1762, le latin entier sous le bouton', async ({ page }) => {
 	await page.goto('/treve');
 	await page.getByRole('button', { name: 'En voyage' }).click();
 	await page.getByRole('link', { name: 'Itinéraire' }).click();
 	const texte = page.locator('article.texte');
-	await expect(texte).toContainText('ad dirigéndos pedes nostros in viam pacis', { timeout: 60_000 });
-	await texte.getByRole('button', { name: 'Français' }).click();
-	await expect(texte).toContainText('Que le Seigneur tout-puissant & miséricordieux nous conduise en la voie de la paix');
+	await expect(texte).toContainText('Que le Seigneur tout-puissant & miséricordieux nous conduise en la voie de la paix', { timeout: 60_000 });
+	await expect(texte).not.toContainText('Benedíctus');
+	await texte.getByRole('button', { name: 'Latin' }).click();
+	await expect(texte).toContainText('ad dirigéndos pedes nostros in viam pacis');
 	await expect(page.locator('main')).toContainText('1762');
 	expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
 });
