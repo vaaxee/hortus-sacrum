@@ -182,7 +182,7 @@ Prime 98 %, Tierce 92 %, Sexte et None 93 %, Vêpres 81 %, Complies 98 %.
 ## 14. Propres : Carême du temps (1er janvier 2027)
 
 `data/office/breviaire-fr/hugueny/careme-temps.json`, 630 pièces : du mercredi des Cendres au samedi avant le dimanche de la Passion
-(fascicule V, pp. 37-191, `t5` ; fascicule VI, pp. 1-54, `t6`). Rien à changer dans l'application : le fichier est pris par `seed.mjs`.
+(fascicule V, pp. 28-191, `t5` ; fascicule VI, pp. 6-53, `t6`). Rien à changer dans l'application : le fichier est pris par `seed.mjs`.
 
 - Seules sont prises les lignes que l'année 2026-2027 dit. Les propres qu'une fête de saint remplace cette année ne sont pas transcrits.
 - Une même pièce imprimée deux fois avec deux traductions : la première dans l'ordre du livre, sauf si une heure précise demande l'autre

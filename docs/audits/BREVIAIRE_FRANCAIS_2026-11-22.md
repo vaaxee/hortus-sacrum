@@ -331,3 +331,13 @@ calendrier écrit « Remi », « Sabba », « Menne » et « Apollonie » ; l'af
 « Mennas », « Apolline »). « Lucien Ier » (pape, 4 mars, *S. Lucii I*) n'est pas une faute du calendrier : Hugueny imprime
 « S. Lucien I, Pape et Martyr » (Propre des saints, fasc. 3, p. 67, vu sur l'image) ; l'affichage dit « Lucien », le Martyrologe
 « saint Lucius Ier ». Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.
+
+**Propre du temps, Carême** (1er janvier 2027), `hugueny/careme-temps.json`, 630 pièces. Contre-lecture à part de **toutes** les pages sur
+l'image, en deux moitiés. Elle a trouvé deux fins de texte perdues (homélie de la p. 67 du fasc. V, oraison de la p. 82), un mot oublié
+(« il refuse », p. 161), une dizaine de signes et une quinzaine de pages mal données : chaque point revu sur l'image et corrigé. Gardés
+tels qu'imprimés : « hairas » et « hair » (pp. 37-38), « bienvaillance » (p. 41), « ariver » (p. 42),
+« ténebres » (p. 50), « S l'on peut » (p. 65), « cobombe » (p. 72), « les Tyriens » (p. 79), « biens-aimés » (p. 92), « semble-il »
+(p. 100), « pourpre de byssus » (p. 127), et au fasc. VI « Voici ce dit » (p. 8) et « ténètres » (p. 47). Un point ou une cédille mal
+venus au tirage (« souvenir. et », « facon », p. 102 ; « vigne. dont », p. 134) sont lus comme virgule et « ç ». Le répons *Líbera me* est
+pris p. 125 (« postérité ») et non p. 107, où le livre imprime « prospérité ». Syllabe répétée au bout d'une ligne
+(« re- / recommandons », p. 49) : non reprise, dite dans la `lecture` de la pièce.
