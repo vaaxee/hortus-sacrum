@@ -262,7 +262,7 @@ plan, § 16). **Triduum et octave de Pâques** (même jour, branche `claude/hugu
 (fasc. VII du temps ; plan, § 17). **Septuagésime** (même jour, branche `claude/hugueny-septuagesime`) :
 `hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Suite** : le reste de l'année,
 une PR par temps liturgique.
-Les 36 coquilles des trois premiers lots sont corrigées à l'écran (accords du 1er janvier 2027) ; celles du Triduum, de Pâques et de la Septuagésime sont
+Les 50 coquilles des quatre premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) ; celles de la Septuagésime sont
 soumises, non corrigées : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)

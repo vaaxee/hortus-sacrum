@@ -280,7 +280,8 @@
    "heure": "matines",
    "fr": "℣. Il a vraiment pris sur lui nos langueurs, et il a porté lui-même nos iniquités.",
    "page": "19",
-   "source": "t7"
+   "source": "t7",
+   "lecture": "« nos iniquités » pour *dolóres nostros* : ainsi imprimé"
   },
   {
    "la_sha1": "d51b4d3dfa70",
@@ -1283,7 +1284,13 @@
    "fr": "Ghimel. Il m'a entouré d'un mur, pour que je ne sorte pas ;\nil a alourdi ma chaine.",
    "page": "68",
    "source": "t7",
-   "lecture": "« chaine » : ainsi imprimé, sans accent"
+   "lecture": "« chaine » : ainsi imprimé, sans accent",
+   "a_l_ecran": [
+    [
+     "alourdi ma chaine",
+     "alourdi ma chaîne"
+    ]
+   ]
   },
   {
    "la_sha1": "24c60234aff5",
@@ -1414,7 +1421,13 @@
    "fr": "Vous m'avez protégé, Seigneur, contre l'assemblée des méchants, contre la foule des ouvriers d'iniquité. Et maintenant contemplons notre chef lui-même. Beaucoup de Martyrs ont enduré de telles souffrances, mais rien ne brille comme le chef des Martyrs ; en lui nous verrons mieux ce que ceux-là ont éprouvé. Il a été protégé contre la foule des méchants, Dieu se protégeant lui-même, le Fils protégeant lui-même sa chair et l'homme dont il personnalisait la nature ; car il est fils de l'homme et il est Fils de Dieu ; Fils de Dieu à cause de sa nature divine, fils de l'homme à cause de sa nature de serviteur, ayant pouvoir de déposer son âme et pouvoir de la reprendre. Que purent lui faire ses ennemis ? Ils ont tué le corps, mais ils n'ont pas tué l'âme. Attention ! c'eût été peu pour le Seigneur d'exhorter les Martyrs par sa parole, s'ils ne les avait pas fortifiés par son exemple.",
    "page": "76",
    "source": "t7",
-   "lecture": "« s'ils ne les avait pas fortifiés » : ainsi imprimé"
+   "lecture": "« s'ils ne les avait pas fortifiés » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "s'ils ne les avait",
+     "s'il ne les avait"
+    ]
+   ]
   },
   {
    "la_sha1": "1a614982c67e",
@@ -1615,7 +1628,13 @@
    "fr": "Hatons-nous d'entrer dans ce repos, pour que personne ne tombe dans l'imitation de cet exemple d'incrédulité.",
    "page": "89",
    "source": "t7",
-   "lecture": "« Hatons-nous » : ainsi imprimé, sans accent, dans la lettrine"
+   "lecture": "« Hatons-nous » : ainsi imprimé, sans accent, dans la lettrine",
+   "a_l_ecran": [
+    [
+     "Hatons-nous",
+     "Hâtons-nous"
+    ]
+   ]
   },
   {
    "la_sha1": "78668659e1a7",
@@ -1776,7 +1795,13 @@
    "fr": "En vérité, tout en étant Fils de Dieu, il a appris, par ce qu'ils a souffert, ce qu'est l'obéissance ;",
    "page": "92",
    "source": "t7",
-   "lecture": "« par ce qu'ils a souffert » : ainsi imprimé"
+   "lecture": "« par ce qu'ils a souffert » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "par ce qu'ils a souffert",
+     "par ce qu'il a souffert"
+    ]
+   ]
   },
   {
    "la_sha1": "a1854a8cc568",
@@ -1953,7 +1978,13 @@
    "fr": "Le Christ s'est fait pour nous obéissant jusqu'à la mort, et à la mort de la Croix",
    "page": "93",
    "source": "t7",
-   "lecture": "imprimé sans point final"
+   "lecture": "imprimé sans point final",
+   "a_l_ecran": [
+    [
+     "mort de la Croix",
+     "mort de la Croix."
+    ]
+   ]
   },
   {
    "la_sha1": "2f7e3b38f6d3",
@@ -2418,7 +2449,13 @@
    "fr": "L'homme s'approchera du (et le) cœur profond, et Dieu sera exalté. Ils ont dit : Qui nous verra ? Ils se sont épuisés en réflexions, en réflexions pour leurs mauvais desseins. Et voici que l'homme a accédé à ces desseins mèmes, il a souffert qu'on le prenne comme un homme. Car il ne serait pas pris s'il n'était homme ; il ne serait pas vu, s'il n'était homme ; il ne serait pas frappé, s'il n'était homme ; il ne serait pas crucifié et ne mourrait pas, s'il n'était homme. L'homme s'est donc présenté à toutes ces passions qui sur lui n'auraient aucun pouvoir, s'il n'était homme. Mais s'il n'était pas homme, l'homme ne serait pas délivré. Il s'est donc approché, l'homme, du (et le) cœur profond, du (et le) cœur secret, présentant l'homme sous ses aspects humains, et gardant le caractère divin au dedans : cachant la nature divine, dans laquelle il est égal au Père, et montrant la nature de serviteur, par laquelle il est inférieur au Père.",
    "page": "108",
    "source": "t7",
-   "lecture": "« desseins mèmes » : ainsi imprimé"
+   "lecture": "« desseins mèmes » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "desseins mèmes",
+     "desseins mêmes"
+    ]
+   ]
   },
   {
    "la_sha1": "c5818316599c",
@@ -2483,7 +2520,13 @@
    "fr": "Ils ont mis des soldats comme gardiens du sépulcre. La terre ayant tremblé, le Seigneur ressuscita. Il se fit autour du sépulcre de tels miracles que les soldats eux-mêmes qui étaient venus comme gardiens, seraient devenus des témoins, s'ils avaient voulu annoncer la vérité. Mais cette même avarice, qui avait captivé le disciple compagnon du Christ, captiva aussi le soldat gardien. Nous vous donnons de l'argent, disent les Juifs ; mais dites que, pendant votre sommeil, les disciples sont venus l'emporter. Ils ont vraiment défailli, dans leurs multiples réflexions. Que dis-tu, ô malheureuse astuce ? As-tu donc tellement abandonné la lumière du conseil de la bonté que tu te noies dans l'abîme de la fourberie, pour en venir à dire : Dites que, pendant votre sommeil, ses disciples sont venus et l'ont enlevé ? Ce sont des témoins endormis que tu présentes ; vraiment tu t'es endormie toi-même, toi qui avec de telles machinations en es arrivé à cette défaite.",
    "page": "111",
    "source": "t7",
-   "lecture": "« tu t'es endormie toi-même… en es arrivé » : ainsi imprimé ; le féminin répond à « misérable astuce »"
+   "lecture": "« tu t'es endormie toi-même… en es arrivé » : ainsi imprimé ; le féminin répond à « misérable astuce »",
+   "a_l_ecran": [
+    [
+     "en es arrivé à",
+     "en es arrivée à"
+    ]
+   ]
   },
   {
    "la_sha1": "8716599e4c54",
@@ -2508,7 +2551,13 @@
    "fr": "℣. Comme un agneau devant celui qui le tond, il s'est tu et n'a pas ouvert la bouche ; de l'angoisse et du jugement. il a été enlevé.",
    "page": "112",
    "source": "t7",
-   "lecture": "« du jugement. il a été enlevé » : ainsi imprimé, un point pour une virgule"
+   "lecture": "« du jugement. il a été enlevé » : ainsi imprimé, un point pour une virgule",
+   "a_l_ecran": [
+    [
+     "du jugement. il a",
+     "du jugement, il a"
+    ]
+   ]
   },
   {
    "la_sha1": "261ebbe41a3b",
@@ -2669,7 +2718,13 @@
    "fr": "Car lorsqu'il s'agit d'un testament ; il est nécessaire que la mort du testateur soit constatée.",
    "page": "119",
    "source": "t7",
-   "lecture": "« d'un testament ; il est nécessaire » : ainsi imprimé"
+   "lecture": "« d'un testament ; il est nécessaire » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "d'un testament ; il",
+     "d'un testament, il"
+    ]
+   ]
   },
   {
    "la_sha1": "a554d5d0c09e",
@@ -2726,7 +2781,13 @@
    "fr": "Moise, en effet, ayant promulgué devant le peuple entier toutes les ordonnances de la loi, prit le sang des veaux et des boucs, avec de l'eau, de la laine écarlate et de l'hysope, et aspergea le livre lui-même et tout le peuple",
    "page": "119",
    "source": "t7",
-   "lecture": "« Moise » : ainsi imprimé, sans tréma, dans la lettrine"
+   "lecture": "« Moise » : ainsi imprimé, sans tréma, dans la lettrine",
+   "a_l_ecran": [
+    [
+     "Moise, en effet",
+     "Moïse, en effet"
+    ]
+   ]
   },
   {
    "la_sha1": "db4eec64c220",
@@ -3040,7 +3101,13 @@
    "fr": "℟. Un Ange du Seigneur, descendit du ciel, vint rouler la pierre, s'assit dessus et dit aux femmes :",
    "page": "133",
    "source": "t7",
-   "lecture": "« Un Ange du Seigneur, descendit » : ainsi imprimé, avec la virgule"
+   "lecture": "« Un Ange du Seigneur, descendit » : ainsi imprimé, avec la virgule",
+   "a_l_ecran": [
+    [
+     "Un Ange du Seigneur, descendit",
+     "Un Ange du Seigneur descendit"
+    ]
+   ]
   },
   {
    "la_sha1": "d85715e92b5b",
@@ -3073,7 +3140,13 @@
    "fr": "℟. Un Ange du Seigneur, descendit du ciel, vint rouler la pierre, s'assit dessus et dit aux femmes : * Ne craignez pas ; je sais que vous cherchez le Crucifié ; déjà il est ressuscité ; venez et voyez le lieu où avait été déposé le Seigneur, alléluia.",
    "page": "133",
    "source": "t7",
-   "lecture": "« Un Ange du Seigneur, descendit » : ainsi imprimé, avec la virgule"
+   "lecture": "« Un Ange du Seigneur, descendit » : ainsi imprimé, avec la virgule",
+   "a_l_ecran": [
+    [
+     "Un Ange du Seigneur, descendit",
+     "Un Ange du Seigneur descendit"
+    ]
+   ]
   },
   {
    "la_sha1": "fc1f4c6b53de",
@@ -3122,7 +3195,13 @@
    "fr": "Donc, en cette fête qui est sienne et nôtre, l'Ange est apparu en vêtements blancs, parce que tandis que nous sommes ramenés au monde d'en haut par la résurrection du Seigneur, les dommages faits à la patrie céleste sont réparés. Mais écoutons comment il parle aux femmes venues au tombeau : Ne vous effrayez pas, comme s'il disait ouvertement : « Qu'ils s'effraient, ceux qui n'aiment pas la visite des citoyens d'en haut ; qu'ils craignent, ceux qui, oppressés par leurs désirs charnels, désespèrent de pouvoir arriver à la société de ces esprits célestes. Mais vous, pourquoi craindriez-vous, vous qui voyez vos concitoyens ? C'est pourquoi saint Matthieu, décrivant lui aussi l'apparition de l'Ange, dit : Son aspect était comme celui de l'éclair et ses vêtements comme la neige. Dans l'éclair en effet, il y a l'éclat terrifiant qui fait craindre, mais dans la neige, la caresse de la blancheur.",
    "page": "135",
    "source": "t7",
-   "lecture": "le guillemet ouvert devant « Qu'ils s'effraient » n'est pas fermé"
+   "lecture": "le guillemet ouvert devant « Qu'ils s'effraient » n'est pas fermé",
+   "a_l_ecran": [
+    [
+     "vos concitoyens ?",
+     "vos concitoyens ? »"
+    ]
+   ]
   },
   {
    "la_sha1": "d35f254b84fa",
@@ -3443,7 +3522,13 @@
    "fr": "Et puisque notre discours nous y a conduits, considérons par quelle grâce, d'après Jean, les Apôtres ont cru et se sont réjouis alors que, selon Luc, ils sont réprimandés comme incrédules ; d'après Jean, ils auraient reçu l'ordre de rester dans la ville jusqu'à ce qu'ils aient revêtus de la force d'en haut. Il me semble que Jean, en tant qu'Apôtre, a touché aux réalités les plus importantes et les plus élevées, tandis que le récit de Luc est mieux enchaîné et plus humain. Luc a suivi le circuit de l'histoire, Jean a fait un tableau d'ensemble. Et comme nous ne pouvons pas douter de la parole de Jean qui rend témoignage des faits auxquels il a assisté, et dont le témoignage est vrai, pas plus qu'il n'est juste de porter une accusation de négligence ou de mensonge contre Luc qui a mérité d'être Évangéliste, nous pensons que les deux témoignages sont vrais, et ne se séparent ni par la variété des affirmations ni par la diversité des personnes. Car Luc, après avoir dit que les Apôtres n'ont pas cru, nous montre ensuite qu'ils ont cru ; si nous ne considérons que ses premières affirmations, il y a contradiction, mais dans les suivantes, l'accord est évident.",
    "page": "157",
    "source": "t7",
-   "lecture": "« jusqu'à ce qu'ils aient revêtus » : ainsi imprimé"
+   "lecture": "« d'après Jean, ils auraient reçu l'ordre » : ainsi imprimé ; le livre ne rend pas *Spíritum Sanctum accéperint* et donne à Jean ce que le latin dit de Luc ; « jusqu'à ce qu'ils aient revêtus » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "qu'ils aient revêtus",
+     "qu'ils soient revêtus"
+    ]
+   ]
   },
   {
    "la_sha1": "ad6da58362de",
@@ -4002,7 +4087,8 @@
    "heure": "matines",
    "fr": "Car vivante est la parole de Dieu, et plus pénétrante que le glaive à deux tranchants, atteignant jusqu'à la division de l'âme et de l'esprit, des articulations et des moelles, discernant les pensées et les intentions du cœur.",
    "page": "89",
-   "source": "t7"
+   "source": "t7",
+   "lecture": "*et éfficax* n'est pas rendu : ainsi imprimé"
   },
   {
    "la_sha1": "ccc59f53baf0",
@@ -4018,7 +4104,13 @@
    "heure": "matines, laudes, tierce, sexte, none",
    "fr": "Faites, nous vous le demandons, Dieu tout-puissant, qu'ayant célébré avec piété les fêtes pascales nous méritions d'arriver par elles aux joies éternelles.",
    "page": "175",
-   "source": "t7"
+   "source": "t7",
+   "a_l_ecran": [
+    [
+     "fêtes pascales nous méritions",
+     "fêtes pascales, nous méritions"
+    ]
+   ]
   },
   {
    "la_sha1": "48a1ffb7c995",
