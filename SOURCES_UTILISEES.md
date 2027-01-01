@@ -524,3 +524,16 @@ Pages de chaque pièce, passages douteux et textes laissés : `docs/audits/MANUE
 | Notre-Dame du Très Saint-Sacrement, amende honorable au Cœur agonisant, adoration selon les quatre devoirs de la religion (`ndchemin1920:notre-dame-du-tres-saint-sacrement`, `ndchemin1920:amende-honorable-coeur-agonisant`, `ndchemin1920:adoration-quatre-devoirs-de-la-religion`), **nouvelles** | Petit manuel des adorateurs et des adoratrices du Très Saint Sacrement de Notre-Dame du Chemin (« Heure-sainte » en trois méthodes), compilé par la paroisse Notre-Dame du Chemin (Jésuites), dédicace de Joseph Waddel, S. J., Québec, Notre-Dame du Chemin, 1920 ; Imprimatur : Paul-Eugène, archevêque de Séleucie, 1er mai 1920 (microfiche CIHM n° 78894, exemplaire de la Bibliothèque nationale du Canada) | 3 ; 6-8 ; 31-47 | https://archive.org/details/cihm_78894 |
 | Hymne *Adoro te* (`lefebvre1870:hymne-adoro-te`), **nouvelle** | R. P. Al. Lefebvre, S. J., La science de bien mourir, manuel de l’Association de la Bonne Mort (établie dans l’église du Jésus, à Paris, et agrégée à la congrégation primaire de Rome), IIe partie, « Prières spéciales à l’usage des associés », 5e éd., Paris, Librairie Saint-Germain-des-Prés, 1870 (lettre d’approbation du cardinal Gousset, archevêque de Reims) | 422-423 | https://archive.org/details/lasciencedebienm00lefeuoft |
 | Prières de la journée, messes pour chaque jour de la semaine et leurs prières, hommages à la Passion, prières pour les agonisants et les pécheurs, cinq chemins de croix, rosaires, joies, douleurs et allégresses de Marie (`precieuxsang1890:*`, 126 pièces), **nouvelles** | [Sœurs adoratrices du Précieux-Sang], Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus, Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889 | 142-615 | https://archive.org/details/cihm_92923 |
+
+## La messe du dimanche : références des lectures (1er janvier 2027)
+
+- Épître et évangile : *Missale Romanum*, état de 1954, lu dans Divinum Officium (`web/www/missa`, commit `454a86ea`). Seules les références
+  sont reprises (`data/messe/lectures.json`) ; le latin du missel a servi à les contrôler toutes.
+- Textes affichés : Bible de l'app (Crampon 1923, Vulgate clémentine : voir « Écriture sainte »). Les premiers et les derniers mots du
+  missel (« In illo témpore… ») n'y sont pas : la page le dit.
+- **Contrôle sur un missel imprimé** : *Missale Romanum*, New York, Benziger, 1942-1944, 4e éd. d'après la typique vaticane de
+  1920, avec la messe de l'Assomption de 1951 en feuille ajoutée (archive.org `missale-romanum-1947`). Les 178 références (89 messes)
+  y sont imprimées telles quelles. Lues sur l'image : les 40 que Divinum Officium ne donne que par un renvoi (commun ou autre
+  messe), et 4 que le texte numérisé rendait mal ; les 134 autres sur le texte numérisé. Une faute trouvée et corrigée :
+  29 juin, évangile Mt 16, 13-19 (vue 703), et non Mt 25, 14-23. Saint Étienne : le missel imprime Act. 7, 54-60, notre Vulgate
+  compte 54-59 ; c'est le même texte.
