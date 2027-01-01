@@ -583,6 +583,14 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
   Dire si l'éloge y est lu ce jour-là, et son texte.
 
+## Itinéraire (prière du départ en voyage) : trouvé, en attente d'une décision
+
+Pour la page « Malade ou en voyage ». Latin et français transcrits et relus sur l'image : `docs/notes_sources/itineraire.json`, **non livrés** :
+- latin : *Breviarium Romanum*, Pars hiemalis, Ratisbonne, Pustet, 1888, p. [197]-[198] (archive.org `p1breviariumroma00cathuoft`), sûr ;
+- français : *Heures imprimées par l'ordre de Mgr le cardinal de Noailles*, Paris, Hérissant, 1762, p. 305-307 (archive.org
+  `bub_gb_80JRRY3bnkIC`) : livre du milieu janséniste, à l'utilisateur de dire s'il l'accepte ; sinon, le latin seul, ou une autre
+  traduction à trouver (L. Veuillot, *Çà et là*, 1860, vers la p. 35, archive.org `bub_gb_4D7hnpwjoAgC`, vue en extrait seulement).
+
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
 
 - **Livre de chant d'avant 1955 à trouver** : Marie Reine, « Gaudeámus… Regínæ » (fête de 1954) ; saint Pie X, « Éxtuli eléctum »

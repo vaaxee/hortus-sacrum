@@ -77,7 +77,7 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
 	seuil: null
 };
-/** Clés de `localStorage` sans intérêt au-delà de l'appareil. */
+/** Clés de `localStorage` sans intérêt au-delà de l'appareil, ou trop intimes pour le quitter (intime.ts). */
 export const LOCAL_APPAREIL = [
 	'jour-leve',
 	'jaculatoire-derniere',
@@ -86,6 +86,8 @@ export const LOCAL_APPAREIL = [
 	'langues-depliees',
 	'sync-a-noter',
 	'note-attente:',
+	'treves',
+	'intime-de-cote:',
 	'intention-attente'
 ] as const;
 
