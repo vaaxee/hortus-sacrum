@@ -1,0 +1,240 @@
+{
+ "ref": "Iª q. 40",
+ "partie": "Ia",
+ "question": 40,
+ "titre": {
+  "la": "De Personis in comparatione ad relationes sive proprietates",
+  "fr": "Des personnes considérées dans leurs rapports avec les relations ou les propriétés."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de personis in comparatione ad relationes sive proprietates. Et quaeruntur quatuor. Primo, utrum relatio sit idem quod persona. Secundo, utrum relationes distinguant et constituant personas. Tertio, utrum, abstractis per intellectum relationibus a personis, remaneant hypostases distinctae. Quarto, utrum relationes, secundum intellectum, praesupponant actus personarum, vel e converso.",
+  "fr": "Nous devons maintenant considérer les personnes à l’égard des relations ou des propriétés.\n\nOn demande quatre choses sur ce sujet : 1° La relation est-elle la même chose que la personne? 2° Les personnes se distinguent-elles par les relations? 3° Les hyposthases restent-elles quand on abstrait les relations des personnes? 4° Enfin les actes notionels précèdent-ils les relations dans l’idée?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 40 a. 1",
+   "titre": {
+    "la": "Utrum relatio sit idem quod Persona",
+    "fr": "La relation est-elle la même chose que la personne?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in divinis non sit idem relatio quod persona. Quaecumque enim sunt idem, multiplicato uno eorum, multiplicatur et aliud. Sed contingit in una persona esse plures relationes, sicut in persona patris est paternitas et communis spiratio, et iterum unam relationem in duabus personis esse, sicut communis spiratio est in patre et filio. Ergo relatio non est idem quod persona.",
+     "fr": "Il paroît que la relation n’est pas la même chose que la personne. 1° Les entités qui sont une même chose, ne peuvent se multiplier les unes sans les autres. Or deux relations se trouvent dans une seule personne, par exemple la paternité et la spiration commune dans le Père; et, par contre, on ne remarque qu’une relation dans deux personnes, comme la spiration commune dans le Père et dans le Fils. Donc la relation n’est pas la même chose que la personne."
+    },
+    {
+     "la": "Praeterea, nihil est in seipso, secundum philosophum, in IV Physic. Sed relatio est in persona. Nec potest dici quod ratione identitatis, quia sic esset etiam in essentia. Ergo relatio sive proprietas et persona non sunt idem in divinis.",
+     "fr": "2° Rien n’existe en soi, comme le dit le Philosophe. Or la relation est dans la personne, et non par identité; car, autrement, elle seroit aussi dans l’essence. Donc la relation ou propriété n’est pas la même chose en Dieu que la personne."
+    },
+    {
+     "la": "Praeterea, quaecumque sunt idem, ita se habent, quod quidquid praedicatur de uno, praedicatur et de alio. Non autem quidquid praedicatur de persona, praedicatur de proprietate. Dicimus enim quod pater generat, sed non dicimus quod paternitas sit generans. Ergo proprietas non est idem quod persona in divinis.",
+     "fr": "3° Les choses identiques ont des rapports tels, qu’on peut affirmer de l’une tout ce qu’on affirme de l’autre. Or on ne peut affirmer de la personne tout ce qu’on affirme de la propriété; car nous disons que le Père engendre, mais nous ne pouvons dire cela de la paternité. Donc la propriété n’est pas la même chose que la personne."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, in divinis non differt quod est et quo est, ut habetur a Boetio in libro de Hebd. Sed pater paternitate est pater. Ergo pater idem est quod paternitas. Et eadem ratione aliae proprietates idem sunt cum personis.",
+    "fr": "Mais en Dieu, comme le dit Boèce, ce qu’est une chose ne diffère pas de ce par quoi elle est. Or, le Père est Père par la paternité. Donc les propriétés sont la même chose que les personnes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa hoc aliqui diversimode opinati sunt. Quidam enim dixerunt proprietates neque esse personas, neque in personis. Qui fuerunt moti ex modo significandi relationum, quae quidem non significant ut in aliquo, sed magis ut ad aliquid. Unde dixerunt relationes esse assistentes, sicut supra expositum est. Sed quia relatio, secundum quod est quaedam res in divinis, est ipsa essentia; essentia autem idem est quod persona, ut ex dictis patet; oportet quod relatio sit idem quod persona. Hanc igitur identitatem alii considerantes, dixerunt proprietates quidem esse personas, non autem in personis, quia non ponebant proprietates in divinis nisi secundum modum loquendi, ut supra dictum est. Necesse est autem ponere proprietates in divinis, ut supra ostendimus. Quae quidem significantur in abstracto, ut quaedam formae personarum. Unde, cum de ratione formae sit, quod sit in eo cuius est forma, oportet dicere proprietates esse in personis, et eas tamen esse personas; sicut essentiam esse in Deo dicimus, quae tamen est Deus.",
+    "fr": "Il faut dire ceci : il y a diverses opinions sur le sujet que nous traitons. Certains ont dit que les relations ne sont ni les personnes, ni dans les personnes. Ce qui a fait naitre ce sentiment, c’est que le langage humain n’exprime pas les relations comme existant dans un sujet, mais comme se rapportant à un autre; d’où l’on a dit, le lecteur le sait, qu’elles sont assistantes. Mais puisque les relations, entités réelles dans l’Etre nécessaire, sont l’essence divine d’une part; puisque l’essence divine est la même chose que la personne, d’une autre part : il faut évidemment que les personnes et les relations soient identiques. Partant de cette identité, d’autres ont dit que les propriétés sont bien les personnes, mais non dans les personnes; car ces auteurs, ne séparant point les propriétés des termes qui les expriment, ne les mettoient pas dans la Trinité. Mais nous avons prouvé que Dieu renferme des attributs propres, qui s’expriment d’une manière abstraite, comme formes des personnes. Or la nature de la forme est telle qu’elle existe nécessairement dans un sujet. Nous devons donc enseigner que les propriétés sont dans les personnes et les personnes mêmes. Ainsi nous disons que l’essence divine est en Dieu et Dieu tout ensemble."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod persona et proprietas sunt idem re, differunt tamen secundum rationem. Unde non oportet quod, multiplicato uno, multiplicetur reliquum. Considerandum tamen est quod, propter divinam simplicitatem, consideratur duplex realis identitas in divinis eorum quae differunt in rebus creatis. Quia enim divina simplicitas excludit compositionem formae et materiae, sequitur quod in divinis idem est abstractum et concretum, ut deitas et Deus. Quia vero divina simplicitas excludit compositionem subiecti et accidentis, sequitur quod quidquid attribuitur Deo, est eius essentia, et propter hoc sapientia et virtus idem sunt in Deo, quia ambo sunt in divina essentia. Et secundum hanc duplicem rationem identitatis, proprietas in divinis est idem cum persona. Nam proprietates personales sunt idem cum personis, ea ratione qua abstractum est idem cum concreto. Sunt enim ipsae personae subsistentes; ut paternitas est ipse pater, et filiatio filius, et processio spiritus sanctus. Proprietates autem non personales sunt idem cum personis secundum aliam rationem identitatis, qua omne illud quod attribuitur Deo, est eius essentia. Sic igitur communis spiratio est idem cum persona patris et cum persona filii, non quod sit una persona per se subsistens; sed, sicut una essentia est in duabus personis, ita et una proprietas, ut supra dictum est.",
+     "fr": "Je réponds aux arguments : 1° Les personnes et les propriétés sont identiques dans la réalité des choses, mais elles diffèrent dans l’idée, si bien que la multiplication des unes n’entraîne pas la multiplication des autres. Cependant, nous devons le remarquer, les choses qui diffèrent dans les créatures ont en Dieu deux sortes d’identités. D’abord comme la simplicité souveraine exclut la composition de la forme et de la matière, l’abstrait et le concret, ces deux choses, par exemple divinité et Dieu sont identiques dans l’Etre un. Ensuite, parce que la même simplicité bannit une composition d’un autre genre, celle du sujet et de l’accident, tout ce qui s’attribue à Dieu constitue son essence; et c’est ainsi que la sagesse et la vertu sont identiques en lui, comme formant son essence. Or les propriétés et les personnes sont la même chose en Dieu par cette double identité. Premièrement les propriétés personnelles sont la même chose que les personnes, par la raison que, dans la Trinité, l’abstrait ne diffère du concret sous aucun rapport; elles sont les personnes subsistantes, la paternité étant le Père, la filiation le Fils et la procession le Saint-Esprit. Secondement les propriétés non personnelles sont la même chose que les personnes, parce que tout ce qu’on attribue à Dieu constitue son essence. Ainsi donc la spiration commune est la même chose que le Père et le Fils, non qu’elle forme une personne subsistante, mais parce qu’elle est une seule essence et partant une seule propriété de deux personnes."
+    },
+    {
+     "la": "Ad secundum dicendum quod proprietates dicuntur esse in essentia, per modum identitatis tantum. In personis autem dicuntur esse per modum identitatis, non quidem secundum rem tantum, sed quantum ad modum significandi, sicut forma in supposito. Et ideo proprietates determinant et distinguunt personas, non autem essentiam.",
+     "fr": "2° Si l’on dit purement et simplement que les propriétés sont dans l’essence par identité, on dit qu’elles sont dans les personnes par identité, non pas réellement, mais quant au mode d’expression, comme la forme est dans le suppôt. Voilà comment les proprietés déterminent et distinguent les personnes, et non l’essence."
+    },
+    {
+     "la": "Ad tertium dicendum quod participia et verba notionalia significant actus notionales. Actus autem suppositorum sunt. Proprietates autem non significantur ut supposita, sed ut formae suppositorum. Et ideo modus significandi repugnat, ut participia et verba notionalia de proprietatibus praedicentur.",
+     "fr": "3° Les participes et les verbes notionels expriment des actes qui appartiennent aux suppôts; les propriétés, au contraire, ne s’expriment pas comme suppôts, mais comme formes des suppôts. Le mode de signification ne permet donc pas d’affirmer les participes et les verbes notionels des propriétés."
+    }
+   ],
+   "pages": {
+    "fr": [
+     237,
+     239
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 40 a. 2",
+   "titre": {
+    "la": "Utrum Personae distinguantur per relationes",
+    "fr": "Les personnes se distinguent-elles par les relations?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod personae non distinguantur per relationes. Simplicia enim seipsis distinguuntur. Sed personae divinae sunt maxime simplices. Ergo distinguuntur seipsis, et non relationibus.",
+     "fr": "Il paroît que les personnes ne se distinguent pas par les relations. 1° Les choses simples se distinguent par elles-mêmes. Or les personnes divines sont infiniment simples : donc elles se distinguent par elles-mêmes, et non par les relations."
+    },
+    {
+     "la": "Praeterea, nulla forma distinguitur nisi secundum suum genus, non enim album a nigro distinguitur nisi secundum qualitatem. Sed hypostasis significat individuum in genere substantiae. Non ergo relationibus hypostases distingui possint.",
+     "fr": "2° Les formes se distinguent dans leur prédicament; ainsi le blanc se distingue du noir dans la qualité. Or l’hypostase est dans le prédicament de la substance : donc les hypostases ne se distinguent point par les relations."
+    },
+    {
+     "la": "Praeterea, absolutum est prius quam relativum. Sed prima distinctio est distinctio divinarum personarum. Ergo divinae personae non distinguuntur relationibus.",
+     "fr": "3° L’absolu est avant le relatif. Or la première distinction est celle des personnes : donc les personnes ne se distinguent pas par les relations."
+    },
+    {
+     "la": "Praeterea, id quod praesupponit distinctionem, non potest esse primum distinctionis principium. Sed relatio praesupponit distinctionem, cum in eius definitione ponatur, esse enim relativi est ad aliud se habere. Ergo primum principium distinctivum in divinis non potest esse relatio.",
+     "fr": "4° Ce qui suppose la distinction ne peut en être le premier principe. Or la relation suppose la distinction, puisqu’elle se définit une entité qui se rapporte à une autre. Donc la relation ne peut être le premier principe de distinction dans la Trinité."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Boetius dicit, in libro de Trin., quod sola relatio multiplicat Trinitatem divinarum personarum.",
+    "fr": "Mais Boèce dit, De Trin., I : « La relation seule multiplie la Trinité, » c’est-à-dire les personnes divines."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in quibuscumque pluribus invenitur aliquid commune, oportet quaerere aliquid distinctivum. Unde, cum tres personae conveniant secundum essentiae unitatem, necesse est quaerere aliquid quo distinguantur, ad hoc quod plures sint. Inveniuntur autem in divinis personis duo secundum quae differunt, scilicet origo, et relatio. Quae quidem quamvis re non differant, differunt tamen secundum modum significandi, nam origo significatur per modum actus, ut generatio; relatio vero per modum formae, ut paternitas. Quidam igitur, attendentes quod relatio consequitur actum, dixerunt quod hypostases in divinis distinguuntur per originem; ut dicamus quod pater distinguitur a filio, inquantum ille generat et hic est genitus. Relationes autem sive proprietates manifestant consequenter hypostasum sive personarum distinctiones, sicut et in creaturis proprietates manifestant distinctiones individuorum, quae fiunt per materialia principia. Sed hoc non potest stare, propter duo. Primo quidem, quia ad hoc quod aliqua duo distincta intelligantur, necesse est eorum distinctionem intelligi per aliquid intrinsecum utrique; sicut in rebus creatis vel per materiam, vel per formam. Origo autem alicuius rei non significatur ut aliquid intrinsecum, sed ut via quaedam a re vel ad rem, sicut generatio significatur ut via quaedam ad rem genitam, et ut progrediens a generante. Unde non potest esse quod res genita et generans distinguantur sola generatione, sed oportet intelligere tam in generante quam in genito ea quibus ab invicem distinguuntur. In persona autem divina non est aliud intelligere nisi essentiam et relationem sive proprietatem. Unde, cum in essentia conveniant, relinquitur quod per relationes personae ab invicem distinguantur. Secundo, quia distinctio in divinis personis non est sic intelligenda, quasi aliquid commune dividatur, quia essentia communis remanet indivisa, sed oportet quod ipsa distinguentia constituant res distinctas. Sic autem relationes vel proprietates distinguunt vel constituunt hypostases vel personas, inquantum sunt ipsae personae subsistentes, sicut paternitas est pater, et filiatio est filius, eo quod in divinis non differt abstractum et concretum. Sed contra rationem originis est, quod constituat hypostasim vel personam. Quia origo active significata, significatur ut progrediens a persona subsistente, unde praesupponit eam. Origo autem passive significata, ut nativitas, significatur ut via ad personam subsistentem; et nondum ut eam constituens. Unde melius dicitur quod personae seu hypostases distinguantur relationibus, quam per originem. Licet enim distinguantur utroque modo, tamen prius et principalius per relationes, secundum modum intelligendi. Unde hoc nomen pater non solum significat proprietatem, sed etiam hypostasim, sed hoc nomen genitor, vel generans, significat tantum proprietatem. Quia hoc nomen pater significat relationem, quae est distinctiva et constitutiva hypostasis, hoc autem nomen generans, vel genitus, significat originem, quae non est distinctiva et constitutiva hypostasis.",
+    "fr": "Il faut dire ceci : où il y a des choses communes, là se trouve quelque chose de distinctif : puis donc que les trois personnes ont des attributs communs par l’unité d’essence, elles renferment nécessairement des entités qui les distinguent et leur donnent la pluralité. Effectivement, on remarque deux choses qui établissent la distinction dans les personnes divines : l’origine et la relation. Si ces deux choses ne diffèrent pas dans la réalité, elles diffèrent dans l’expression : l’origine se dénonce comme acte, ainsi que le terme de génération nous le fait comprendre; mais la relation s’exprime comme forme, ainsi que nous le voyons par le mot de paternité. Quelques-uns donc, remarquant que la relation suit l’acte, ont dit que les hypostases se distinguent par l’origine, qu’ainsi le Père et le Fils diffèrent en ce que l’un engendre et que l’autre est engendré : tellement que les relations ou propriétés manifestent la distinction des hypostases ou des personnes en Dieu, tout comme les qualités marquent dans les créatures les distinctions qui individualisent les êtres par les principes matériels. Deux raisons militent contre ce sentiment. Pour que deux choses se distinguent, il faut que leur distinction s’opère par un principe intrinsèque à toutes les deux, comme par la matière ou par la forme dans les choses créées. Eh bien, l’origine n’est pas un principe intrinsèque dans les êtres; elle est le départ de la chose ou l’arrivée à la chose : ainsi la génération est l’arrivée à la chose engendrée et le départ de la chose engendrante. Ces deux choses ne peuvent donc se distinguer uniquement par la génération; mais il faut qu’elles renferment des entités qui les séparent l’une de l’autre. Mais on ne trouve, dans la personne divine, que l’essence et la relation ou propriété : puis donc que l’essence est commune dans la Trinité, il suit que les relations seules distinguent les personnes adorables. Ensuite la distinction dans les personnes divines ne doit pas se concevoir comme un acte qui divise une entité commune (parce que l’essence ne se divise pas), mais comme des réalités distinctives qui constituent des choses distinctes. Eh bien, les relations ou propriétés distinguent ou constituent les hypostases, par cela qu’elles sont les personnes elles-mêmes subsistantes, la paternité étant le Père et la filiation le Fils, car l’abstrait ne diffère pas en Dieu du concret. Mais l’origine ne peut, sa nature s’y oppose, constituer l’hypostase : prise activement, l’origine est le départ de la personne subsistante, si bien qu’elle suppose la personnalité; entendue passivement dans le sens de naissance, elle est l’arrivée à la personne subsistante, tellement qu’elle ne constitue pas la personnalité. Il faut donc dire que les hypostases se distinguent par les relations plutôt que par l’origine; car, bien que ces deux choses concourent à les distinguer, ce sont les relations qui, dans nos idées, opèrent leur distinction primitivement, principalement. En conséquence, le mot père exprime tout ensemble la propriété et l’hypostase; mais le mot engendrant signifie seulement la propriété : car père dénonce la relation qui est l’hypostase distinctive et constitutive, mais engendrant ou engendré denote l’origine qui n’est point l’hypostase distinctive et constitutive."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod personae sunt ipsae relationes subsistentes. Unde non repugnat simplicitati divinarum personarum, quod relationibus distinguantur.",
+     "fr": "Je réponds aux arguments : 1° Les personnes sont les relations elles-mêmes subsistantes : les relations peuvent donc distinguer les personnes sans détruire leur simplicité."
+    },
+    {
+     "la": "Ad secundum dicendum quod personae divinae non distinguuntur in esse in quo subsistunt, neque in aliquo absoluto, sed solum secundum id quod ad aliquid dicuntur. Unde ad earum distinctionem sufficit relatio.",
+     "fr": "2° Les personnes divines ne se distinguent ni dans leur être subsistant, ni dans rien d’absolu, mais uniquement par leurs entités relatives. La relation peut donc seule opérer leur distinction."
+    },
+    {
+     "la": "Ad tertium dicendum quod quanto distinctio prior est, tanto propinquior est unitati. Et ideo debet esse minima. Et ideo distinctio personarum non debet esse nisi per id quod minimum distinguit, scilicet per relationem.",
+     "fr": "3° Plus la distinction a de priorité, plus elle se rapproche de l’unité, plus elle est foible par conséquent. La distinction des personnes divines doit donc s’opérer par ce qui distingue le moins, c’est-à-dire par les relations."
+    },
+    {
+     "la": "Ad quartum dicendum quod relatio praesupponit distinctionem suppositorum, quando est accidens, sed si relatio sit subsistens, non praesupponit, sed secum fert distinctionem. Cum enim dicitur quod relativi esse est ad aliud se habere, per ly aliud intelligitur correlativum, quod non est prius, sed simul natura.",
+     "fr": "4° La relation suppose la distinction des suppôts, quand elle est accidentelle; mais quand elle est subsistante, elle porte cette distinction avec elle-même et ne la suppose pas. Car lorsqu’on dit que la relation est le rapport d’un être avec un autre, ce dernier être est corrélatif au premier; par conséquent il ne le précède pas, mais il existe en même temps."
+    }
+   ],
+   "pages": {
+    "fr": [
+     240,
+     243
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 40 a. 3",
+   "titre": {
+    "la": "Utrum, abstractis per intellectum relationibus a Personis, adhuc remaneant hypostases",
+    "fr": "Les hypostases restent-elles quand on abstrait les relations des personnes?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod, abstractis per intellectum proprietatibus seu relationibus a personis, adhuc remaneant hypostases. Id enim ad quod aliquid se habet ex additione, potest intelligi remoto eo quod sibi additur, sicut homo se habet ad animal ex additione, et potest intelligi animal remoto rationali. Sed persona se habet ex additione ad hypostasim, est enim persona hypostasis proprietate distincta ad dignitatem pertinente. Ergo, remota proprietate personali a persona, intelligitur hypostasis.",
+     "fr": "Il paroît que les hypostases ne restent pas quand on abstrait les relations ou propriétés des personnes. 1° Un être peut se concevoir sans ce qu’il a par adjonction : ainsi l’on conçoit l’animal sans la rationabilité qui lui est surajoutée dans l’homme. Or l’hypostase a la personne par adjonction; car la personne « est l’hypostase distinguée par une propriété qui forme une dignité. » Donc on peut concevoir encore l’hypostase, quand on a abstrait la propriété personnelle de la personne."
+    },
+    {
+     "la": "Praeterea, pater non ab eodem habet quod sit pater, et quod sit aliquis. Cum enim paternitate sit pater, si paternitate esset aliquis, sequeretur quod filius, in quo non est paternitas, non esset aliquis. Remota ergo per intellectum paternitate a patre, adhuc remanet quod sit aliquis; quod est esse hypostasim. Ergo, remota proprietate a persona, remanet hypostasis.",
+     "fr": "2° Le Père n’est pas père par la même propriété qu’il est quelqu’un; car s’il étoit quelqu’un, comme il est Père, par la paternité, le Fils ne seroit pas quelqu’un (puisqu’il n’a pas la paternité). Donc le Père seroit encore quelqu’un, c’est-à-dire une hypostase, lors même qu’on sépareroit de lui la paternité : donc l’hypostase reste lorsqu’on sépare la propriété de la personne."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, V de Trin., *non hoc est dicere ingenitum, quod est dicere patrem, quia etsi filium non genuisset, nihil prohiberet eum dicere ingenitum*. Sed si filium non genuisset, non inesset ei paternitas. Ergo, remota paternitate, adhuc remanet hypostasis patris ut ingenita.",
+     "fr": "3° Nous lisons dans saint Augustin, De Trin., III, 6 : « Dire inengendré, ce n’est pas dire père; car alors même que le Père n’auroit pas engendré le Fils, on pourroit encore l’appeler inengendré. » Or si le Père n’avoit pas engendré le Fils, il n’auroit pas la paternité. Donc l’hypostase du Père subsiste comme inengendrée sans la paternité."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Hilarius dicit, IV de Trin., *nihil habet filius nisi natum*. Nativitate autem est filius. Ergo, remota filiatione, non remanet hypostasis filii. Et eadem ratio est de aliis personis.",
+    "fr": "Mais saint Hilaire dit, De Trin., IV : « Le Fils n’a, comme tel, que la naissance. » Donc l’hypostase du Fils ne reste pas sans la filiation, et nous devons raisonner de même à l’égard des autres personnes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod duplex fit abstractio per intellectum. Una quidem, secundum quod universale abstrahitur a particulari, ut animal ab homine. Alia vero, secundum quod forma abstrahitur a materia; sicut forma circuli abstrahitur per intellectum ab omni materia sensibili. Inter has autem abstractiones haec est differentia, quod in abstractione quae fit secundum universale et particulare, non remanet id a quo fit abstractio, remota enim ab homine differentia rationali, non remanet in intellectu homo, sed solum animal. In abstractione vero quae attenditur secundum formam et materiam, utrumque manet in intellectu, abstrahendo enim formam circuli ab aere, remanet seorsum in intellectu nostro et intellectus circuli et intellectus aeris. Quamvis autem in divinis non sit universale neque particulare, nec forma et materia, secundum rem; tamen, secundum modum significandi, invenitur aliqua similitudo horum in divinis; secundum quem modum Damascenus dicit quod *commune est substantia, particulare vero hypostasis*. Si igitur loquamur de abstractione quae fit secundum universale et particulare, remotis proprietatibus, remanet in intellectu essentia communis, non autem hypostasis patris, quae est quasi particulare. Si vero loquamur secundum modum abstractionis formae a materia, remotis proprietatibus non personalibus, remanet intellectus hypostasum et personarum, sicut, remoto per intellectum a patre quod sit ingenitus vel spirans, remanet hypostasis vel persona patris. Sed remota proprietate personali per intellectum, tollitur intellectus hypostasis. Non enim proprietates personales sic intelliguntur advenire hypostasibus divinis, sicut forma subiecto praeexistenti, sed ferunt secum sua supposita, inquantum sunt ipsae personae subsistentes, sicut paternitas est ipse pater, hypostasis enim significat aliquid distinctum in divinis, cum hypostasis sit substantia individua. Cum igitur relatio sit quae distinguit hypostases et constituit eas, ut dictum est, relinquitur quod, relationibus personalibus remotis per intellectum, non remaneant hypostases. Sed, sicut dictum est, aliqui dicunt quod hypostases in divinis non distinguuntur per relationes, sed per solam originem; ut intelligatur pater esse hypostasis quaedam per hoc, quod non est ab alio; filius autem per hoc, quod est ab alio per generationem. Sed relationes advenientes quasi proprietates ad dignitatem pertinentes, constituunt rationem personae, unde et personalitates dicuntur. Unde, remotis huiusmodi relationibus per intellectum, remanent quidem hypostases, sed non personae. Sed hoc non potest esse, propter duo. Primo, quia relationes distinguunt et constituunt hypostases, ut ostensum est. Secundo, quia omnis hypostasis naturae rationalis est persona, ut patet per definitionem Boetii, dicentis quod persona est rationalis naturae individua substantia. Unde, ad hoc quod esset hypostasis et non persona, oporteret abstrahi ex parte naturae rationalitatem; non autem ex parte personae proprietatem.",
+    "fr": "Il faut dire ceci : il y a deux sortes d’abstraction : l’une sépare le général du particulier, comme l’animal de l’homme; l’autre sépare la forme de la matière, par exemple le cercle de tout corps sensible. Ces deux sortes d’abstraction présentent une différence que voici : l’abstraction qui sépare le général du particulier détruit l’objet qu’elle retranche de l’autre : ainsi quand on écarte la rationalité de l’homme, l’esprit voit disparoître l’idée de l’homme et ne retient que l’idée d’animal; mais l’abstraction qui sépare la forme de la matière, ne détruit aucun des deux objets sur lesquels elle s’exerce : ainsi, quand on écarte le cercle de l’airain, l’esprit garde l’idée de cercle et celle d’airain. Or quoique Dieu ne renferme, dans la réalité des choses, ni la catégorie du général et du particulier, ni celle de la matière et de la forme, il a néanmoins, dans l’expression, la similitude de ces choses; et voilà pourquoi saint Jean Damascène dit que « la substance est comme l’hypostase particulière. » Si donc l’on parle de l’abstraction qui opère sur l’universel et le particulier, en écartant les propriétés, elle laisse subsister l’idée de l’essence commune; mais elle détruit l’idée de l’hypostase, qui est comme le particulier. S’il s’agit, au contraire, de l’abstraction qui sépare la matière de la forme, quand elle a écarté les propriétés non personnelles, l’esprit conserve l’idée des hypostases et des personnes : ainsi l’on conçoit l’hypostase ou la personne du Père sans la propriété d’inengendré ou de spirateur; mais, la propriété personnelle écartée, l’idée de l’hypostase périt : car les propriétés personnelles ne s’ajoutent point aux hypostases divines comme la forme au sujet préexistant; mais elles portent avec elles leurs suppôts en ce qu’elles sont les personnes mêmes subsistantes; car l’hypostase n’est point une chose distincte dans la nature divine, puisqu’elle est une substance individuelle. Puis donc que c’est la relation qui distingue et constitue les hypostases, nous devons conclure que les hypostases ne restent pas lorsqu’on a fait abstraction des relations personnelles.\n\nQuelques-uns disent : Les hypostases ne se distinguent pas en Dieu par les relations, mais uniquement par l’origine : ainsi le Père est une hypostase par cela qu’il n’est pas d’un autre, et le Fils par la raison contraire; mais ce qui constitue l’idée de la personne, ce sont les relations qui surviennent comme propriétés formant une dignité; de sorte que ces relations écartées par l’intelligence, l’idée d’hypostase subsiste, mais celle de personne disparoît. Cette opinion doit être rejetée pour deux raisons. D’abord les relations distinguent et constituent les hypostases, comme nous l’avons démontré. Ensuite toute hypostase de nature raisonnable est une personne, on le voit par la définition de Boèce : « La personne est une substance individuelle de nature raisonnable. » Si l’on ne vouloit plus avoir dans cette définition la personne, mais seulement l’hypostase, il faudroit retrancher la rationalité de la nature, et non la propriété de la personne."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod persona non addit supra hypostasim proprietatem distinguentem absolute, sed proprietatem distinguentem ad dignitatem pertinentem, totum enim hoc est accipiendum loco unius differentiae. Ad dignitatem autem pertinet proprietas distinguens, secundum quod intelligitur subsistens in natura rationali. Unde, remota proprietate distinguente a persona, non remanet hypostasis, sed remaneret, si tolleretur rationalitas naturae. Tam enim persona quam hypostasis est substantia individua, unde in divinis de ratione utriusque est relatio distinguens.",
+     "fr": "Je réponds aux arguments : 1° La personne n’ajoute pas à l’hypostase une propriété purement et simplement distinctive, mais une propriété qui forme une dignité, car il n’y a là qu’une différence à signaler. Or la propriété distinctive forme une différence en ce qu’elle subsiste dans une nature raisonnable. Si donc on enlevoit la propriété distinctive de la personne, l’hypostase disparoîtroit; mais elle resteroit si l’on enlevoit la rationalité de la nature : car la personne est aussi bien que la nature une substance individuelle. La relation distinctive appartient donc à l’essence de l’hypostase et de la personne divine."
+    },
+    {
+     "la": "Ad secundum dicendum quod paternitate pater non solum est pater, sed est persona, et est quis sive hypostasis. Nec tamen sequitur quod filius non sit quis sive hypostasis; sicut non sequitur quod non sit persona.",
+     "fr": "2° Le Père est non-seulement Père, mais il est personne, il est quelqu’un ou hypostase par la paternité. Il ne s’ensuit pas, toutefois, que le Fils n’est pas quelqu’un ou hypostase, pas plus qu’il n’est pas une personne."
+    },
+    {
+     "la": "Ad tertium dicendum quod intentio Augustini non fuit dicere quod hypostasis patris remaneat ingenita, remota paternitate, quasi innascibilitas constituat et distinguat hypostasim patris, hoc enim esse non potest, cum ingenitum nihil ponat, sed negative dicatur, ut ipsemet dicit. Sed loquitur in communi, quia non omne ingenitum est pater. Remota ergo paternitate, non remanet in divinis hypostasis patris, ut distinguitur ab aliis personis; sed ut distinguitur a creaturis, sicut Iudaei intelligunt.",
+     "fr": "3° Lorsque saint Augustin dit que l’hypostase du Père conserve l’attribut d’inengendré sans la paternité, il n’entend pas que l’innascibilité distingue et constitue cette hypostase (car cela ne peut être, puisque inengendré, terme négatif, n’implique aucune entité positive); mais le grand docteur parle en général, et veut dire que tout inengendré n’est pas père. Si donc l’on écartoit la paternité, la personne du Père ne resteroit plus comme distincte des autres personnes divines, mais seulement comme distincte des créatures, ainsi que la conçoivent les Juifs."
+    }
+   ],
+   "pages": {
+    "fr": [
+     243,
+     247
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 40 a. 4",
+   "titre": {
+    "la": "Utrum actus notionales praeintelligantur proprietatibus",
+    "fr": "Les actes notionels précédent-ils dans l’intelligence les propriétés?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod actus notionales praeintelligantur proprietatibus. Dicit enim Magister, XXVII dist. I Sent., quod *semper pater est, quia genuit semper filium*. Et ita videtur quod generatio, secundum intellectum, praecedat paternitatem.",
+     "fr": "Il paroît que les actes notionels précèdent dans l’intelligence les propriétés. 1° Nous lisons dans le Maître des Sentences, I, 27 : « Le Père est toujours Père, parce qu’il a toujours engendré. » Donc la génération précède intellectuellement la paternité."
+    },
+    {
+     "la": "Praeterea, omnis relatio praesupponit, in intellectu, id supra quod fundatur; sicut aequalitas quantitatem. Sed paternitas est relatio fundata super actione quae est generatio. Ergo paternitas praesupponit generationem.",
+     "fr": "2° Toute relation suppose dans l’idée ce qui lui sert de fondement : ainsi l’égalité suppose la quantité. Or la paternité est une relation qui a son fondement dans l’acte de la génération : donc la paternité suppose la génération."
+    },
+    {
+     "la": "Praeterea, sicut se habet generatio activa ad paternitatem, ita se habet nativitas ad filiationem. Sed filiatio praesupponit nativitatem, ideo enim filius est, quia natus est. Ergo et paternitas praesupponit generationem.",
+     "fr": "3° Ce que la génération active est à la paternité, la naissance l’est à la filiation. Or la filiation présuppose la naissance, car le Fils n’est que parce qu’il est né. Donc la paternité présuppose aussi la génération."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, generatio est operatio personae patris. Sed paternitas constituit personam patris. Ergo prius est, secundum intellectum, paternitas quam generatio.",
+    "fr": "Mais la génération est l’acte de la personne du Père. Or la paternité constitue la personne du Père : donc la paternité précède intellectuellement la génération."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, secundum illos qui dicunt quod proprietates non distinguunt et constituunt hypostases, sed manifestant hypostases distinctas et constitutas, absolute dicendum est quod relationes, secundum modum intelligendi, consequuntur actus notionales; ut dici possit simpliciter quod quia generat, est pater. Sed supponendo quod relationes distinguant et constituant hypostases in divinis, oportet distinctione uti. Quia origo significatur in divinis active et passive, active quidem, sicut generatio attribuitur patri, et spiratio, sumpta pro actu notionali, attribuitur patri et filio; passive autem, sicut nativitas attribuitur filio, et processio spiritui sancto. Origines enim passive significatae, simpliciter praecedunt, secundum intellectum, proprietates personarum procedentium, etiam personales, quia origo passive significata, significatur ut via ad personam proprietate constitutam. Similiter et origo active significata, prior est, secundum intellectum, quam relatio personae originantis quae non est personalis, sicut actus notionalis spirationis, secundum intellectum, praecedit proprietatem relativam innominatam communem patri et filio. Sed proprietas personalis patris potest considerari dupliciter. Uno modo, ut est relatio, et sic iterum, secundum intellectum, praesupponit actum notionalem; quia relatio, inquantum huiusmodi, fundatur super actum. Alio modo, secundum quod est constitutiva personae, et sic oportet quod praeintelligatur relatio actui notionali, sicut persona agens praeintelligitur actioni.",
+    "fr": "Il faut dire ceci : si, comme le disent quelques-uns, les propriétés ne distinguent ni ne constituent les hypostases, mais si elles les manifestent quand elles sont distinguées et constituées, il faut répondre purement et simplement que les relations suivent intellectuellement les actes notionels; de sorte qu’on peut dire : « Le Père est Père parce qu’il engendre; » mais si les relations distinguent et constituent les hypostases divines, il faut répondre par une distinction. L’origine se prend activement et passivement : activement, quand elle désigne la génération dans le Père et la spiration dans le Père et dans le Fils; passivement, quand elle exprime la naissance dans le Fils et la procession dans le Saint-Esprit. Or l’origine prise passivement précède dans l’intelligence les propriétés (même personnelles) des personnes procédantes, car elle est l’arrivée à la personne constituée par la propriété. De même aussi l’origine prise activement est antérieure à la relation non-personnelle de la personne qui la produit : ainsi l’acte notionel de la spiration se conçoit avant la propriété relative qui n’a pas de nom propre dans le Père et dans le Fils. Quant à la propriété personnelle du Père, elle peut se considérer sous deux points de vue : d’abord comme relation, et sous ce rapport elle présuppose l’acte notionel, parce qu’elle l’a pour fondement; ensuite comme constituant la personne, et dès lors elle précède l’acte notionel, de même que la personne agissant précède l’action."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, cum Magister dicit quod quia generat est pater, accipit nomen patris secundum quod designat relationem tantum, non autem secundum quod significat personam subsistentem. Sic enim oporteret e converso dicere quod quia pater est, generat.",
+     "fr": "Je réponds aux arguments : 1° Quand le Maître des Sentences dit : « Le Père est Père parce qu’il engendre, » il ne voit sous le mot Père que la relation, et non la personne subsistante : car, autrement, il auroit dû dire l’inverse : « Le Père engendre, parce qu’il est père. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod obiectio illa procedit de paternitate, secundum quod est relatio, et non secundum quod est constitutiva personae.",
+     "fr": "2° L’objection prend la paternité comme relation, et non comme constituant la personne."
+    },
+    {
+     "la": "Ad tertium dicendum quod nativitas est via ad personam filii, et ideo, secundum intellectum, praecedit filiationem, etiam secundum quod est constitutiva personae filii. Sed generatio activa significatur ut progrediens a persona patris, et ideo praesupponit proprietatem personalem patris.",
+     "fr": "3° La naissance est l’arrivée à la personne du Fils : elle précède donc la filiation, considérée même comme constituant la personne. Mais la génération active est le départ de la personne du Père : elle présuppose donc la propriété personnelle du Père."
+    }
+   ],
+   "pages": {
+    "fr": [
+     247,
+     249
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   236,
+   249
+  ]
+ },
+ "revision": 1
+}

@@ -1,0 +1,357 @@
+{
+ "ref": "Iª q. 42",
+ "partie": "Ia",
+ "question": 42,
+ "titre": {
+  "la": "De aequalitate et similitudine divinarum Personarum ad invicem",
+  "fr": "De l’égalité et de la ressemblance des personnes entre elles."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de comparatione personarum ad invicem. Et primo, quantum ad aequalitatem et similitudinem; secundo, quantum ad missionem. Circa primum quaeruntur sex. Primo, utrum aequalitas locum habeat in divinis personis. Secundo, utrum persona procedens sit aequalis ei a qua procedit, secundum aeternitatem. Tertio, utrum sit aliquis ordo in divinis personis. Quarto utrum personae divinae sint aequales secundum magnitudinem. Quinto, utrum una earum sit in alia. Sexto, utrum sint aequales secundum potentiam.",
+  "fr": "Il nous reste à considérer les personnes dans leurs rapports entre elles. A cet égard nous parlerons, d’abord de leur égalité et de leur ressemblance, ensuite de leur mission.\n\nOn demande six choses sur le premier point : 1° L’égalité existe-t-elle dans les personnes divines? 2° La personne procédante est-elle égale dans la durée à la personne dont elle procède? 3° Y a-t-il un ordre de nature dans les personnes divines? 4° Le Fils est-il égal au Père en grandeur? 5° Le Fils est-il dans le Père et le Père dans le Fils? 6° Le Fils est-il égal au Père en puissance?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 42 a. 1",
+   "titre": {
+    "la": "Utrum aequalitas locum habeat in divinis",
+    "fr": "L’égalité existe-t-elle dans les personnes divines?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod aequalitas non competat divinis personis. Aequalitas enim attenditur secundum unum in quantitate, ut patet per philosophum, V Metaphys. In divinis autem personis non invenitur neque quantitas continua intrinseca, quae dicitur magnitudo; neque quantitas continua extrinseca, quae dicitur locus et tempus; neque secundum quantitatem discretam invenitur in eis aequalitas, quia duae personae sunt plures quam una. Ergo divinis personis non convenit aequalitas.",
+     "fr": "Il paroît que l’égalité n’existe pas dans les personnes divines. 1° Egal veut dire, comme le remarque le Philosophe, un dans la quantité. Or les personnes divines n’ont ni la quantité continue intrinsèque (la grandeur), ni la quantité continue extrinsèque (le temps et le lieu); elles ne renferment pas non plus l’égalité dans la quantité discrète, parce que deux sont plus qu’une. Donc l’égalité n’existe pas dans les personnes divines."
+    },
+    {
+     "la": "Praeterea, divinae personae sunt unius essentiae, ut supra dictum est. Essentia autem significatur per modum formae. Convenientia autem in forma non facit aequalitatem, sed similitudinem. Ergo in divinis personis est dicenda similitudo, et non aequalitas.",
+     "fr": "2° Les personnes divines ont la même essence. Or l’essence s’énonce comme forme, et la convenance dans la forme ne constitue pas l’égalité, mais la ressemblance. Donc c’est la ressemblance, et non l’égalité, qui existe dans les personnes divines."
+    },
+    {
+     "la": "Praeterea, in quibuscumque invenitur aequalitas, illa sunt sibi invicem aequalia, quia aequale dicitur aequali aequale. Sed divinae personae non possunt sibi invicem dici aequales. Quia, ut Augustinus dicit, VI de Trin., *imago, si perfecte implet illud cuius est imago, ipsa coaequatur ei, non illud imagini suae*. Imago autem patris est filius, et sic pater non est aequalis filio. Non ergo in divinis personis invenitur aequalitas.",
+     "fr": "3° L’égalité, partout où elle se trouve, est réciproque; car deux choses égales à une troisième sont égales entre elles. Or l’égalité n’est pas réciproque dans les personnes divines. En effet saint Augustin dit, De Trin., VI, 10 : « Lorsque l’image reproduit fidèlement l’original, elle lui est égale, mais l’original n’est pas égal à l’image. Or le Fils est l’image du Père : donc le Père n’est pas égal au Fils; donc l’égalité n’est pas réciproque dans la Trinité; donc elle n’existe pas dans les personnes divines."
+    },
+    {
+     "la": "Praeterea, aequalitas relatio quaedam est. Sed nulla relatio est communis omnibus personis, cum secundum relationes personae ab invicem distinguantur. Non ergo aequalitas divinis personis convenit.",
+     "fr": "3° L’égalité est une relation. Or la relation n’est pas commune à toutes les personnes, puisqu’elle les distingue. Donc l’égalité n’existe pas dans les personnes divines."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Athanasius dicit, quod *tres personae coaeternae sibi sunt et coaequales*.",
+    "fr": "Mais on lit dans le Symbole de saint Athanase : « Les trois personnes sont coéternelles et coégales les unes aux autres. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est ponere aequalitatem in divinis personis. Quia secundum philosophum, in X Metaphys., aequale dicitur quasi per negationem minoris et maioris. Non autem possumus in divinis personis ponere aliquid maius et minus, quia, ut Boetius dicit, in libro de Trin., eos differentia, scilicet deitatis, comitatur, *qui vel augent vel minuunt, ut Ariani, qui gradibus meritorum Trinitatem variantes distrahunt, atque in pluralitatem deducunt*. Cuius ratio est, quia inaequalium non potest esse una quantitas numero. Quantitas autem in divinis non est aliud quam eius essentia. Unde relinquitur quod, si esset aliqua inaequalitas in divinis personis, quod non esset in eis una essentia, et sic non essent tres personae unus Deus, quod est impossibile. Oportet igitur aequalitatem ponere in divinis personis.",
+    "fr": "Il faut dire ceci : nous devons mettre l’égalité dans les personnes divines. L’égalité, selon le Philosophe, c’est la négation de plus grand et de plus petit. Or il n’y a rien de plus grand ou de plus petit dans les personnes infinies; car on ne peut, comme le dit Boëce, « augmenter ou diminuer la Divinité, ni la soumettre aux chiffres du nombre, ni la rabaisser dans la pluralité. » De plus, les choses inégales ne peuvent avoir la même quantité numérique. Eh bien, qu’est-ce que la quantité dans l’Etre simple, sinon l’essence adorable? Si donc les personnes divines étoient inégales, elles n’auroient pas la même essence et ne feroient plus un seul Dieu : ce qui est impossible. L’égalité existe donc dans les personnes divines."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod duplex est quantitas. Una scilicet quae dicitur quantitas molis, vel quantitas dimensiva, quae in solis rebus corporalibus est, unde in divinis personis locum non habet. Sed alia est quantitas virtutis, quae attenditur secundum perfectionem alicuius naturae vel formae, quae quidem quantitas designatur secundum quod dicitur aliquid magis vel minus calidum, inquantum est perfectius vel minus perfectum in caliditate. Huiusmodi autem quantitas virtualis attenditur primo quidem in radice, idest in ipsa perfectione formae vel naturae, et sic dicitur magnitudo spiritualis, sicut dicitur magnus calor propter suam intensionem et perfectionem. Et ideo dicit Augustinus, VI de Trin., quod *in his quae non mole magna sunt, hoc est maius esse, quod est melius esse*, nam melius dicitur quod perfectius est. Secundo autem attenditur quantitas virtualis in effectibus formae. Primus autem effectus formae est esse, nam omnis res habet esse secundum suam formam. Secundus autem effectus est operatio, nam omne agens agit per suam formam. Attenditur igitur quantitas virtualis et secundum esse, et secundum operationem, secundum esse quidem, inquantum ea quae sunt perfectioris naturae, sunt maioris durationis; secundum operationem vero, inquantum ea quae sunt perfectioris naturae, sunt magis potentia ad agendum. Sic igitur, ut Augustinus dicit, in libro de fide ad Petrum, aequalitas intelligitur in patre et filio et spiritu sancto, *inquantum nullus horum aut praecedit aeternitate, aut excedit magnitudine, aut superat potestate*.",
+     "fr": "Je réponds aux arguments : 1° Il y a deux sortes de quantité. Premièrement la quantité dimensive ou de la masse, que les choses corporelles renferment seules, et qui ne peut dès lors exister dans les personnes divines. Secondement la quantité virtuelle, qui a son fondement dans la perfection de la nature ou de la forme et qui nous fait dire, par exemple, qu’un objet est plus ou moins chaud, selon qu’il possède cet attribut plus ou moins parfaitement. On peut envisager la quantité virtuelle dans sa racine, c’est-à-dire dans la perfection même de la forme ou de la nature : alors on l’appelle grandeur spirituelle, de même qu’on dit grandeur de la chaleur; saint Augustin explique cela d’un seul mot quand il écrit, De Trin., VI, 18 : « Dans les choses qui ne sont pas grandes par la masse, celle-là est plus grande qui est meilleure; » car meilleur veut dire plus parfait. On peut encore envisager la quantité virtuelle dans les effets de la forme. Le premier effet de la forme est l’être, le second est l’opération; car la chose est et l’agent opère par sa forme. Or, sous le rapport de l’être, les choses sont d’autant plus durables qu’elles ont une nature plus parfaite; et sous le rapport de l’opération, elles possèdent d’autant plus de puissance pour agir, qu’elles ont une nature plus parfaite. En quoi consiste donc l’égalité des personnes divines? Saint Augustin nous l’apprend, De Fide, ad Petr., 1 : « Elle consiste en ce qu’aucune de ces personnes ne précède les autres dans l’éternité, ni ne les dépasse en grandeur, ni ne les domine par la puissance. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod ubi attenditur aequalitas secundum quantitatem virtualem, aequalitas includit in se similitudinem, et aliquid plus, quia excludit excessum. Quaecumque enim communicant in una forma, possunt dici similia, etiamsi inaequaliter illam formam participant, sicut si dicatur aer esse similis igni in calore, sed non possunt dici aequalia, si unum altero perfectius formam illam participet. Et quia non solum una est natura patris et filii, sed etiam aeque perfecte est in utroque, ideo non solum dicimus filium esse similem patri, ut excludatur error Eunomii; sed etiam dicimus aequalem, ut excludatur error Arii.",
+     "fr": "2° L’égalité qui a la quantité virtuelle pour fondement, renferme la ressemblance et exclut l’excès : ainsi les choses qui ont une forme commune sont semblables, alors même qu’elles participent à cette forme dans des degrés différents; mais elles ne sont pas égales, dès qu’elles la possèdent plus parfaitement les unes que les autres. Or le Père et le Fils, non-seulement ont la même nature, mais ils la possèdent avec la même perfection : nous disons donc, pour bannir l’erreur d’Eunome, que le Fils est semblable au Père; puis nous ajoutons qu’il lui est égal, pour repousser l’hérésie d’Arius."
+    },
+    {
+     "la": "Ad tertium dicendum quod aequalitas vel similitudo dupliciter potest significari in divinis, scilicet per nomina et per verba. Secundum quidem quod significatur per nomina, mutua aequalitas dicitur in divinis personis et similitudo, filius enim est aequalis et similis patri, et e converso. Et hoc ideo, quia essentia divina non magis est patris quam filii, unde, sicut filius habet magnitudinem patris, quod est esse eum aequalem patri, ita pater habet magnitudinem filii, quod est esse eum aequalem filio. Sed quantum ad creaturas, ut Dionysius dicit, IX cap. de Div. Nom., *non recipitur conversio aequalitatis et similitudinis*. Dicuntur enim causata similia causis, inquantum habent formam causarum, sed non e converso, quia forma principaliter est in causa, et secundario in causato. Sed verba significant aequalitatem cum motu. Et licet motus non sit in divinis, est tamen ibi accipere. Quia igitur filius accipit a patre unde est aequalis ei, et non e converso, propter hoc dicimus quod filius coaequatur patri, et non e converso.",
+     "fr": "3° L’égalité et la ressemblance peuvent s’exprimer en Dieu de deux manières : par des noms et par des verbes. Quand elles s’expriment par des noms, la ressemblance et l’égalité sont réciproques entre les personnes divines : ainsi le Fils est égal et semblable au Père, comme le Père est semblable et égal au Fils, et cela parce qu’ils n’ont pas l’essence infinie l’un moins que l’autre. Comme donc le Fils a la grandeur du Père, comme il lui est égal, ainsi le Père a la grandeur du Fils, c’est-à-dire lui est égal. Mais, entre Dieu et les créatures, la ressemblance et l’égalité ne sont pas réciproques, comme le remarque l’Aréopagite, De Div. Nom., IX : car si l’effet ressemble à la cause, parce qu’il en a la forme, la cause ne ressemble pas à l’effet, parce que la forme est primitivement dans l’un et secondairement dans l’autre. Maintenant, lorsque l’égalité s’exprime par des verbes, elle s’énonce avec mouvement. Or si le mouvement n’est pas dans la nature divine, on y trouve l’action de recevoir. Puis donc que le Fils reçoit du Père, nous disons qu’il l’égale, mais nous n’articulons pas l’inverse."
+    },
+    {
+     "la": "Ad quartum dicendum quod in divinis personis nihil est considerare nisi essentiam, in qua communicant, et relationes, in quibus distinguuntur. Aequalitas autem utrumque importat, scilicet distinctionem personarum, quia nihil sibi ipsi dicitur aequale; et unitatem essentiae, quia ex hoc personae sunt sibi invicem aequales, quod sunt unius magnitudinis et essentiae. Manifestum est autem quod idem ad seipsum non refertur aliqua relatione reali. Nec iterum una relatio refertur ad aliam per aliquam aliam relationem, cum enim dicimus quod paternitas opponitur filiationi, oppositio non est relatio media inter paternitatem et filiationem. Quia utroque modo relatio multiplicaretur in infinitum. Et ideo aequalitas et similitudo in divinis personis non est aliqua realis relatio distincta a relationibus personalibus, sed in suo intellectu includit et relationes distinguentes personas, et essentiae unitatem. Et propterea Magister dicit, in XXXI dist. I Sent., quod in his appellatio tantum est relativa.",
+     "fr": "4° Il y a deux choses à considérer dans les personnes divines : l’essence, qu’elles possèdent comme attribut commun; puis les relations, qui les distinguent. Or l’égalité renferme ces deux choses : d’abord la distinction des personnes, car rien n’est égal à soi-même; ensuite l’unité d’essence, car les personnes adorables sont égales entre elles, parce qu’elles ont la même grandeur et la même nature. Mais il y a deux principes certains, manifestes : c’est, d’une part, qu’aucun être ne se rapporte à soi-même par une relation réelle; c’est, d’une autre part, que deux relations ne se rapportent pas l’une à l’autre par une troisième relation : ainsi quand nous disons que la paternité est opposée à la filiation, cette opposition ne forme pas une relation qui serve d’intermédiaire entre la paternité et la filiation, car autrement les rapports iroient se multipliant toujours, sans cesse, indéfiniment. La ressemblance et l’égalité dans Dieu ne sont donc pas une relation distincte des relations personnelles, mais elles renferment dans leur idée les relations distinctives des personnes tout ensemble et l’unité d’essence. Voilà pourquoi le Maître des Sentences dit que, dans ce domaine, les noms sont purement relatifs."
+    }
+   ],
+   "pages": {
+    "fr": [
+     272,
+     276
+    ]
+   },
+   "notes": [
+    "Lachat imprime « 3° » au lieu de « 4° » devant l’objection 4 ; le numéro est rendu tel quel."
+   ]
+  },
+  {
+   "ref": "Iª q. 42 a. 2",
+   "titre": {
+    "la": "Utrum Persona procedens sit coaeterna suo principio, ut Filius Patri",
+    "fr": "La personne procédante est-elle coéternelle à son principe?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod persona procedens non sit coaeterna suo principio, ut filius patri. Arius enim duodecim modos generationis assignat. Primus modus est iuxta fluxum lineae a puncto, ubi deest aequalitas simplicitatis. Secundus modus est iuxta emissionem radiorum a sole, ubi deest aequalitas naturae. Tertius modus est iuxta characterem, seu impressionem a sigillo, ubi deest consubstantialitas et potentiae efficientia. Quartus modus est iuxta immissionem bonae voluntatis a Deo, ubi etiam deest consubstantialitas. Quintus modus est iuxta exitum accidentis a substantia, sed accidenti deest subsistentia. Sextus modus est iuxta abstractionem speciei a materia, sicut sensus accipit speciem a re sensibili, ubi deest aequalitas simplicitatis spiritualis. Septimus modus est iuxta excitationem voluntatis a cogitatione, quae quidem excitatio temporalis est. Octavus modus est iuxta transfigurationem, ut ex aere fit imago, quae materialis est. Nonus modus est motus a movente, et hic etiam ponitur effectus et causa. Decimus modus est iuxta eductionem specierum a genere, qui non competit in divinis, quia pater non praedicatur de filio sicut genus de specie. Undecimus modus est iuxta ideationem, ut arca exterior ab ea quae est in mente. Duodecimus modus est iuxta nascentiam, ut homo est a patre, ubi est prius et posterius secundum tempus. Patet ergo quod in omni modo quo aliquid est ex altero, aut deest aequalitas naturae, aut aequalitas durationis. Si igitur filius est a patre, oportet dicere vel eum esse minorem patre, aut posteriorem, aut utrumque.",
+     "fr": "Il paroît que la personne procédante n’est pas coéternelle à son principe, qu’ainsi le Fils ne l’est pas au Père. 1° Arius disoit que la procession s’accomplit de douze manières. 1° Comme la ligne dérive du point : et là manque l’égalité de la simplicité. 2° Comme les rayons sortent du soleil : et là manque l’égalité de nature. 3° Comme l’empreinte vient du sceau : et là manquent la consubstantialité et la puissance. 4° Comme la bonne volonté découle de Dieu : et là manque aussi la consubstantialité. 5° Comme l’accident se sépare de la substance : et là manque l’existence individuelle. 6° Comme l’espèce sort de la matière, ainsi que les sens reçoivent la similitude des choses : et là manque l’égalité de la simplicité spirituelle. 7° Comme l’excitation de la volonté provient de la pensée : mais cette action est temporelle. 8° Comme la statue se forme de l’airain : mais cette transformation implique la matière. 9° Comme le mouvement dérive du moteur : mais il y a là cause et effet. 10° Comme le genre tire son origine de l’espèce : mais ces catégories ne se trouvent pas dans les personnes divines, car le Père ne s’affirme pas du Fils ainsi que le genre s’affirme de l’espèce. 11° Comme les choses extérieures procèdent de l’idée : mais il y a là succession dans le temps. 12° Enfin comme l’enfant descend du Père : mais ici encore se trouvent la priorité et la postériorité temporelle. Ainsi, toutes les fois qu’une chose procède d’une autre, on voit disparoître l’égalité de nature ou l’égalité de durée. Si donc le Fils procédoit du Père, il faudroit dire qu’il lui est ou inférieur, ou postérieur, ou l’un et l’autre."
+    },
+    {
+     "la": "Praeterea, omne quod est ex altero, habet principium. Sed nullum aeternum habet principium. Ergo filius non est aeternus, neque spiritus sanctus.",
+     "fr": "2° Tout ce qui provient d’un autre a un principe. Or ce qui a un principe n’est pas éternel : donc le Fils ne l’est pas, non plus que le Saint-Esprit."
+    },
+    {
+     "la": "Praeterea, omne quod corrumpitur, desinit esse. Ergo omne quod generatur, incipit esse, ad hoc enim generatur, ut sit. Sed filius est genitus a patre. Ergo incipit esse, et non est coaeternus patri.",
+     "fr": "3° Tout ce qui se corrompt finit : donc tout ce qui s’engendre commence; car l’être est engendré pour qu’il soit. Or le Fils a été engendré par le Père : donc il a commencé d’être; donc il n’est pas coéternel au Père."
+    },
+    {
+     "la": "Praeterea, si filius genitus est a patre, aut semper generatur, aut est dare aliquod instans suae generationis. Si semper generatur; dum autem aliquid est in generari, est imperfectum, sicut patet in successivis, quae sunt semper in fieri, ut tempus et motus, sequitur quod filius semper sit imperfectus; quod est inconveniens. Est ergo dare aliquod instans generationis filii. Ante illud ergo instans filius non erat.",
+     "fr": "4° Ou le Fils est engendré toujours, ou il l’est dans un certain temps. Or si le Fils étoit engendré toujours, il seroit toujours imparfait; car les êtres le sont pendant leur génération : on le voit dans les choses successives qui deviennent indéfiniment, comme le mouvement et le temps. Donc le Fils est engendré dans un certain temps, donc il n’étoit pas avant ce temps-là."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Athanasius dicit, quod *totae tres personae coaeternae sibi sunt*.",
+    "fr": "Mais saint Athanase dit : « Les trois personnes sont coéternelles les unes aux autres. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere filium esse coaeternum patri. Ad cuius evidentiam, considerandum est quod aliquid ex principio existens posterius esse suo principio, potest contingere ex duobus, uno modo, ex parte agentis; alio modo, ex parte actionis. Ex parte agentis quidem, aliter in agentibus voluntariis, aliter in agentibus naturalibus. In agentibus quidem voluntariis, propter electionem temporis, sicut enim in agentis voluntarii potestate est eligere formam quam effectui conferat, ut supra dictum est, ita in eius potestate est eligere tempus in quo effectum producat. In agentibus autem naturalibus hoc contingit, quia agens aliquod non a principio habet perfectionem virtutis naturaliter ad agendum, sed ei advenit post aliquod tempus; sicut homo non a principio generare potest. Ex parte autem actionis, impeditur ne id quod est a principio simul sit cum suo principio, propter hoc quod actio est successiva. Unde, dato quod aliquod agens tali actione agere inciperet statim cum est, non statim eodem instanti esset effectus, sed in instanti ad quod terminatur actio. Manifestum est autem secundum praemissa, quod pater non generat filium voluntate, sed natura. Et iterum, quod natura patris ab aeterno perfecta fuit. Et iterum, quod actio qua pater producit filium, non est successiva, quia sic filius Dei successive generaretur, et esset eius generatio materialis et cum motu, quod est impossibile. Relinquitur ergo quod filius fuit, quandocumque fuit pater. Et sic filius est coaeternus patri, et similiter spiritus sanctus utrique.",
+    "fr": "Il faut dire ceci : le Fils est coéternel au Père, une simple considération va nous le faire comprendre. Deux choses peuvent rendre l’être postérieur à son principe : l’agent et l’action. D’abord l’agent libre et l’agent naturel, par des causes différentes. L’agent libre a la faculté d’élection : comme il peut choisir la forme qu’il donne à l’effet, de même il est en son pouvoir de choisir tel et tel temps pour le produire. Quant aux agents naturels, ils ne reçoivent point avec l’existence toute la perfection de la vertu nécessaire pour agir, mais ils ne l’obtiennent qu’après un temps plus on moins long : ainsi l’homme ne peut engendrer dès ses premières années. Ensuite l’action fait que l’être vient après son principe, par cela qu’elle est successive. Supposé donc que l’agent commence d’agir en commençant d’être, l’effet n’existera point aussitôt que lui, mais seulement quand l’action sera consommée. Or il y a trois principes certains, manifestes : le Père engendre, non par sa volonté, mais par sa nature; puis la nature du Père est parfaite de toute éternité; puis enfin le Père ne déploie point son action génératrice progressivement : car, dans le cas contraire, la génération du Fils seroit successive, et dès lors elle impliqueroit la matière et le mouvement, ce qui ne peut être. Concluons donc que le Fils a existé aussitôt que le Père, qu’il lui est partant coéternel, et que le Saint-Esprit l’est à l’un et à l’autre."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut Augustinus dicit, in libro de verbis domini, nullus modus processionis alicuius creaturae perfecte repraesentat divinam generationem, unde oportet ex multis modis colligere similitudinem, ut quod deest ex uno, aliqualiter suppleatur ex altero. Et propter hoc dicitur in synodo Ephesina, *coexistere semper coaeternum patri filium, splendor tibi denuntiet, impassibilitatem nativitatis ostendat verbum; consubstantialitatem filii nomen insinuet*. Inter omnia tamen expressius repraesentat processio verbi ab intellectu, quod quidem non est posterius eo a quo procedit; nisi sit talis intellectus qui exeat de potentia in actum, quod in Deo dici non potest.",
+     "fr": "Je réponds aux arguments : 1° De toutes les processions des créatures, aucune ne représente parfaitement, comme le dit saint Augustin, De verbis Dom., Serm. 38, la génération divine; nous devons donc recueillir dans toutes ces images les traits de ressemblance qu’elles nous offrent, et les compléter les unes par les autres. C’est ainsi que le concile d’Ephèse dit : « La splendeur nous annonce la coéternité du Père, le Verbe humain nous montre l’impassibilité de sa naissance, et le nom même de Fils nous révèle sa consubstantialité. » La représentation la plus expressive de l’auguste mystère, c’est le verbe qui procède de la connoissance; seulement il vient après son principe dans l’intelligence qui passe de la puissance à l’acte. On ne peut dire cela de Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod aeternitas excludit principium durationis, sed non principium originis.",
+     "fr": "2° L’éternité exclut le principe de durée, mais non le principe d’origine."
+    },
+    {
+     "la": "Ad tertium dicendum quod omnis corruptio est mutatio quaedam, et ideo omne quod corrumpitur, incipit non esse, et desinit esse. Sed generatio divina non est transmutatio, ut dictum est supra. Unde filius semper generatur, et pater semper generat.",
+     "fr": "3° Toute corruption est un changement, et voilà pourquoi ce qui se corrompt commence et cesse d’être. Mais la génération divine n’est pas un changement, comme nous l’avons dit dans une occasion précédente; le Fils est donc engendré toujours, et toujours le Père engendre."
+    },
+    {
+     "la": "Ad quartum dicendum quod in tempore aliud est quod est indivisibile, scilicet instans; et aliud est quod est durans, scilicet tempus. Sed in aeternitate ipsum nunc indivisibile est semper stans, ut supra dictum est. Generatio vero filii non est in nunc temporis, aut in tempore, sed in aeternitate. Et ideo, ad significandum praesentialitatem et permanentiam aeternitatis, potest dici quod semper nascitur, ut Origenes dixit. Sed, ut Gregorius et Augustinus dicunt, melius est quod dicatur semper natus, ut ly semper designet permanentiam aeternitatis, et ly natus perfectionem geniti. Sic ergo filius nec imperfectus est, neque erat quando non erat, ut Arius dixit.",
+     "fr": "4° Le temps renferme une chose indivisible, l’instant; puis une autre chose qui dure, le temps même. Dans l’éternité, non-seulement l’instant est indivisible, mais il dure toujours, comme nous l’avons vu. Or la génération du Fils n’appartient pas à l’instant du temps ou au temps, mais à l’éternité. En conséquence, lorsque nous voulons marquer la permanence, en quelque sorte le présent de l’éternité, nous pouvons dire, comme Origène, que le Fils naît toujours : mais il vaut mieux dire, avec saint Grégoire et avec saint Augustin, qu’il est toujours né, toujours indiquant la pérennité éternelle et né la perfection du Verbe engendré. Puis donc que le Fils n’est pas imparfait, il n’est pas vrai, comme le prétendoit Arius, qu’il ait existé un temps où il n’étoit pas."
+    }
+   ],
+   "pages": {
+    "fr": [
+     276,
+     282
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 42 a. 3",
+   "titre": {
+    "la": "Utrum in divinis Personis sit ordo naturae",
+    "fr": "Y a-t-il un ordre de nature dans les personnes divines?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod in divinis personis non sit ordo naturae. Quidquid enim in divinis est, vel est essentia vel persona vel notio. Sed ordo naturae non significat essentiam, neque est aliqua personarum aut notionum. Ergo ordo naturae non est in divinis.",
+     "fr": "Il paroît qu’il n’y a pas un ordre de nature dans les personnes divines. 1° Tout ce que renferment ces personnes adorables, est ou l’essence, ou la personnalité, ou la notion. Or l’ordre de nature n’appartient à aucune de ces trois choses : donc il n’y a pas un ordre de nature dans les personnes divines."
+    },
+    {
+     "la": "Praeterea, in quibuscumque est ordo naturae, unum est prius altero, saltem secundum naturam et intellectum. Sed in divinis personis nihil est prius et posterius, ut Athanasius dicit. Ergo in divinis personis non est ordo naturae.",
+     "fr": "2° Où règne l’ordre, là certaines choses sont antérieures à d’autres choses, au moins dans la nature et dans l’idée. Mais les personnes divines ne renferment, comme le dit saint Athanase, ni l’antériorité ni la postériorité : donc il n’y a pas un ordre de nature dans les personnes divines."
+    },
+    {
+     "la": "Praeterea, quidquid ordinatur, distinguitur. Sed natura in divinis non distinguitur. Ergo non ordinatur. Ergo non est ibi ordo naturae.",
+     "fr": "3° Tout ce qui forme un ordre quelconque, est distinct. Or la nature n’est pas distincte dans la Trinité : donc elle ne forme pas un ordre; donc il n’y a pas un ordre de nature dans les personnes divines."
+    },
+    {
+     "la": "Praeterea, natura divina est eius essentia. Sed non dicitur in divinis ordo essentiae. Ergo neque ordo naturae.",
+     "fr": "4° La nature de Dieu est son essence. Or il n’y a pas un ordre d’essence dans les personnes divines : donc il n’y a pas non plus un ordre de nature."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, ubicumque est pluralitas sine ordine, ibi est confusio. Sed in divinis personis non est confusio, ut Athanasius dicit. Ergo est ibi ordo.",
+    "fr": "Mais où se trouve la pluralité sans ordre, là est la confusion. Or il n’y a pas confusion, comme le dit encore saint Athanase, dans les personnes divines. Donc il y a un certain ordre."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ordo semper dicitur per comparationem ad aliquod principium. Unde sicut dicitur principium multipliciter, scilicet secundum situm, ut punctus, secundum intellectum, ut principium demonstrationis, et secundum causas singulas; ita etiam dicitur ordo. In divinis autem dicitur principium secundum originem, absque prioritate, ut supra dictum est. Unde oportet ibi esse ordinem secundum originem, absque prioritate. Et hic vocatur ordo naturae, secundum Augustinum, *non quo alter sit prius altero, sed quo alter est ex altero*.",
+    "fr": "Il faut dire ceci : l’ordre se trouve partout où se rencontre un principe. Comme donc nous admettons un principe de la multiplicité, par exemple le point, qui forme le lieu; puis un principe intellectuel, qui produit la démonstration; puis encore un principe d’action, qui met en jeu les causes particulières : de même nous devons admettre un certain ordre dans toutes ces choses. Or un principe d’origine sans priorité se révèle dans la nature infiniment féconde : il y a donc dans cette nature un ordre d’origine sans priorité : et voilà ce que l’évêque d’Hippone appelle « l’ordre de nature; ordre qui ne met pas l’antériorité dans telle ou telle personne, mais qui les fait procéder les unes des autres. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ordo naturae significat notionem originis in communi, non autem in speciali.",
+     "fr": "Je réponds aux arguments : 1° L’ordre de nature est la notion d’origine prise en général et non en particulier."
+    },
+    {
+     "la": "Ad secundum dicendum quod in rebus creatis, etiam cum id quod est a principio sit suo principio coaevum secundum durationem, tamen principium est prius secundum naturam et intellectum, si consideretur id quod est principium. Sed si considerentur ipsae relationes causae et causati, et principii et principiati, manifestum est quod relativa sunt simul natura et intellectu, inquantum unum est in definitione alterius. Sed in divinis ipsae relationes sunt subsistentes personae in una natura. Unde neque ex parte naturae, neque ex parte relationum, una persona potest esse prior alia, neque etiam secundum naturam et intellectum.",
+     "fr": "2° Parmi les choses créées, lors même que l’être est coperpétuel à son principe dans la durée, le principe considéré comme tel précède l’être dans la nature et dans l’idée; mais si l’on envisage les relations de cause et d’effet, le principe et l’être, étant corrélatifs, existent en même temps dans la nature et dans l’idée, parce qu’ils se définissent l’un par l’autre. En Dieu, les relations mêmes sont les personnes subsistantes dans une même essence. Rien ne peut donc faire, ni l’essence, ni la relation, qu’une personne soit antérieure à une autre, pas plus dans la nature que dans l’idée."
+    },
+    {
+     "la": "Ad tertium dicendum quod ordo naturae dicitur, non quod ipsa natura ordinetur, sed quod ordo in divinis personis attenditur secundum naturalem originem.",
+     "fr": "3° Quand nous disons ordre de nature, nous entendons qu’il y a dans les personnes divines un ordre fondé sur l’origine naturelle, mais nous ne mettons pas cet ordre dans la nature même."
+    },
+    {
+     "la": "Ad quartum dicendum quod natura quodammodo importat rationem principii, non autem essentia. Et ideo ordo originis melius nominatur ordo naturae, quam ordo essentiae.",
+     "fr": "4° Nature signifie en quelque sorte principe, mais essence ne renferme point cette idée. L’ordre d’origine s’appelle donc mieux ordre de nature qu’ordre d’essence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     282,
+     285
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 42 a. 4",
+   "titre": {
+    "la": "Utrum Filius sit aequalis Patri secundum magnitudinem",
+    "fr": "Le Fils est-il égal au Père en grandeur?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod filius non sit aequalis patri in magnitudine. Dicit enim ipse, Ioan. XIV, *pater maior me est*; et apostolus, I Cor. XV, *ipse filius subiectus erit illi qui sibi subiecit omnia*.",
+     "fr": "Il paroît que le Fils n’est pas égal au Père en grandeur. 1° Le Fils dit, Jean, XIV, 28 : « Le Père est plus grand que moi; » et saint Paul écrit de lui, I. Cor., XV, 28 : « Le Fils lui-même sera soumis à celui qui lui a tout soumis. »"
+    },
+    {
+     "la": "Praeterea, paternitas pertinet ad dignitatem patris. Sed paternitas non convenit filio. Ergo non quidquid dignitatis habet pater, habet filius. Ergo non est aequalis patri in magnitudine.",
+     "fr": "2° La paternité appartient à la dignité du Père. Or la paternité n’est pas dans le Fils : donc le Fils n’a pas toute la dignité du Père; donc il ne lui est pas égal en grandeur."
+    },
+    {
+     "la": "Praeterea, ubicumque est totum et pars, plures partes sunt aliquid maius quam una tantum vel pauciores; sicut tres homines sunt aliquid maius quam duo vel unus. Sed in divinis videtur esse totum universale et pars, nam sub relatione vel notione plures notiones continentur. Cum igitur in patre sint tres notiones, in filio autem tantum duae, videtur quod filius non sit aequalis patri.",
+     "fr": "3° Où il y a un tout et des parties, plusieurs parties forment quelque chose de plus grand qu’une seule ou qu’un plus petit nombre : ainsi trois hommes sont quelque chose de plus grand que deux ou qu’un. Or il y a un tout et des parties dans la Trinité, car une seule relation ou notion en renferme plusieurs. Puis donc que le Père a trois notions et que le Fils en a seulement deux, le Fils n’est pas égal au Père en grandeur."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Philip. II, *non rapinam arbitratus est esse se aequalem Deo*.",
+    "fr": "Mais l’Apôtre dit, Phil., II. 6 : « Il ne crut point (le Christ) que ce lui fût une usurpation d’être égal à Dieu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere filium esse aequalem patri in magnitudine. Magnitudo enim Dei non est aliud quam perfectio naturae ipsius. Hoc autem est de ratione paternitatis et filiationis, quod filius per generationem pertingat ad habendam perfectionem naturae quae est in patre, sicut et pater. Sed quia in hominibus generatio est transmutatio quaedam exeuntis de potentia in actum, non statim a principio homo filius est aequalis patri generanti; sed per debitum incrementum ad aequalitatem perducitur, nisi aliter eveniat propter defectum principii generationis. Manifestum est autem ex dictis quod in divinis est proprie et vere paternitas et filiatio. Nec potest dici quod virtus Dei patris fuerit defectiva in generando; neque quod Dei filius successive et per transmutationem ad perfectionem pervenerit. Unde necesse est dicere quod ab aeterno fuerit patri aequalis in magnitudine. Unde et Hilarius dicit, in libro de Synod., *tolle corporum infirmitates, tolle conceptus initium, tolle dolores et omnem humanam necessitatem, omnis filius secundum naturalem nativitatem aequalitas patris est, quia est et similitudo naturae*.",
+    "fr": "Il faut dire ceci : le Fils est nécessairement égal au Père en grandeur. La grandeur de Dieu n’est autre chose que la perfection de sa nature. Eh bien, les lois de la paternité et de la filiation sont telles, que le Fils doit avoir la perfection de la nature du Père. Toutefois, comme la génération dans l’homme implique un changement par lequel l’être passe de la puissance à l’acte, l’enfant n’est pas dès le principe égal à l’auteur de son existence; mais il acquiert cette égalité par l’accroissement, à moins qu’un défaut de principe dans la génération ne s’y oppose. Or, d’un côté, la paternité et la filiation sont en Dieu véritablement, proprement; d’un autre côté, la vertu du Père tout-puissant ne peut défaillir dans la génération, puis le Fils, engendré avant l’aurore, ne parvient pas à la perfection par un changement successif : nous devons donc conclure que de toute éternité le Fils est égal au Père en grandeur, en majesté, en magnificence, en gloire. C’est dans ces principes que saint Hilaire dit, De Synodis, post can. 27 : « Otez les infirmités corporelles, ôtez l’enfance de la raison, ôtez les douleurs de l’enfantement et toutes les misères humaines : de ce moment le fils sera égal au père par la naissance naturelle, car il lui ressemble. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod verba illa intelliguntur dicta de Christo secundum humanam naturam, in qua minor est patre, et ei subiectus. Sed secundum naturam divinam, aequalis est patri. Et hoc est quod Athanasius dicit; *aequalis patri secundum divinitatem, minor patre secundum humanitatem*. Vel, secundum Hilarium, in IX libro de Trin., *donantis auctoritate pater maior est, sed minor non est cui unum esse donatur*. Et in libro de Synod. dicit quod subiectio filii naturae pietas est, idest recognitio auctoritatis paternae, subiectio autem ceterorum, creationis infirmitas.",
+     "fr": "Je réponds aux arguments : 1° Le premier texte apporté dans l’objection doit s’entendre de la nature humaine; car Jésus-Christ est plus petit que le Père comme homme, mais il lui est égal comme Dieu. C’est là ce que dit saint Athanase, dans le Symbole : « Egal au Père dans la divinité, plus petit dans l’humanité. » On peut répondre aussi avec saint Hilaire, De Trin., IX : « Le Père est plus grand par l’autorité qui donne; mais le Fils qui reçoit le même être, n’est pas plus petit. » Quant aux paroles de l’Apôtre, le même saint Hilaire les explique en deux mots, De Synodis : « La sujétion, dans le Fils, c’est piété de nature (c’est-à-dire reconnoissance de l’autorité paternelle); dans les autres, c’est foiblesse. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod aequalitas attenditur secundum magnitudinem. Magnitudo autem in divinis significat perfectionem naturae, ut dictum est, et ad essentiam pertinet. Et ideo aequalitas in divinis, et similitudo, secundum essentialia attenditur, nec potest secundum distinctionem relationum inaequalitas vel dissimilitudo dici. Unde Augustinus dicit, contra Maximinum, *originis quaestio est quid de quo sit; aequalitatis autem, qualis aut quantus sit*. Paternitas igitur est dignitas patris, sicut et essentia patris, nam dignitas absolutum est, et ad essentiam pertinet. Sicut igitur eadem essentia quae in patre est paternitas, in filio est filiatio; ita eadem dignitas quae in patre est paternitas, in filio est filiatio. Vere ergo dicitur quod quidquid dignitatis habet pater, habet filius. Nec sequitur, paternitatem habet pater, ergo paternitatem habet filius. Mutatur enim quid in ad aliquid, eadem enim est essentia et dignitas patris et filii, sed in patre est secundum relationem dantis, in filio secundum relationem accipientis.",
+     "fr": "2° L’égalité virtuelle a son fondement dans la grandeur; et la grandeur en Dieu c’est la perfection de la nature, et dès lors elle appartient à l’essence. L’égalité et la ressemblance dans la Trinité repose donc sur les attributs essentiels, et la distinction des relations ne peut établir l’inégalité et la dissemblance dans la Trinité. C’est ce qui fait dire à saint Augustin, Contra Maxim., III, 13 : « La question d’origine se pose ainsi : Qu’est-ce qu’est le Fils et de qui est-il? Mais la question d’égalité se formule de cette manière : Quel est-il et combien grand? Ainsi la paternité est la dignité du Père, de même qu’elle est l’essence du Père; car la dignité est absolue et appartient à l’essence. Comme donc la même essence qui est la paternité dans le Père est la filiation dans le Fils, ainsi la même dignité qui est la paternité dans le Père est la filiation dans le Fils. Il est donc vrai de dire que tout ce que le Père a de dignité, le Fils l’a; mais on n’en peut conclure que le Fils a la paternité qu’a le Père. Les relations sont changées : le Fils et le Père ont la même essence et dignité; mais cette essence et dignité donne dans le Père et reçoit dans le Fils."
+    },
+    {
+     "la": "Ad tertium dicendum quod relatio in divinis non est totum universale, quamvis de pluribus relationibus praedicetur, quia omnes relationes sunt unum secundum essentiam et esse, quod repugnat rationi universalis, cuius partes secundum esse distinguuntur. Et similiter persona, ut supra dictum est, non est universale in divinis. Unde neque omnes relationes sunt maius aliquid quam una tantum; nec omnes personae maius aliquid quam una tantum; quia tota perfectio divinae naturae est in qualibet personarum.",
+     "fr": "3° Bien que la relation s’affirme de toutes les propriétés relatives, elle ne forme pas un tout dans la Trinité; car elle répugne à la notion de l’entité collective, dont les parties se distinguent par l’être. La personne n’a pas non plus, comme nous l’avons dit dans une question précédente, le caractère de l’universel. De là il suit que toutes les relations ne sont pas quelque chose de plus grand qu’une seule, et nous devons en dire autant des personnes, car chaque personne a toute la perfection de la nature divine."
+    }
+   ],
+   "pages": {
+    "fr": [
+     285,
+     289
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 42 a. 5",
+   "titre": {
+    "la": "Utrum Filius sit in Patre, et e converso",
+    "fr": "Le Fils est-il dans le Père, et le Père dans le Fils?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod filius non sit in patre, et e converso. Philosophus enim, in IV Physic., ponit octo modos essendi aliquid in aliquo; et secundum nullum horum filius est in patre, aut e converso, ut patet discurrenti per singulos modos. Ergo filius non est in patre, nec e converso.",
+     "fr": "Il paroît que le Fils n’est pas dans le Père, ni le Père dans le Fils.\n\n1° Aristote énumère huit modes selon lesquels une chose peut être dans une autre. Or le Fils n’est dans le Père, ni le Père dans le Fils, suivant aucun de ces modes : il suffit de parcourir l’énumération du Philosophe pour s’en convaincre. Donc le Fils n’est pas dans le Père, ni le Père dans le Fils."
+    },
+    {
+     "la": "Praeterea, nihil quod exivit ab aliquo, est in eo. Sed filius ab aeterno exivit a patre, secundum illud Micheae V, *egressus eius ab initio, a diebus aeternitatis*. Ergo filius non est in patre.",
+     "fr": "2° Une chose n’est pas dans la chose dont elle sort. Or le Fils sort éternellement du Père, selon ce que dit le Prophète, Michée, V, 2 : « Sa sortie est du commencement, des jours de l’éternité. » Donc le Fils n’est pas dans le Père, ni réciproquement."
+    },
+    {
+     "la": "Praeterea, unum oppositorum non est in altero. Sed filius et pater opponuntur relative. Ergo unus non potest esse in alio.",
+     "fr": "3° Deux termes opposés ne sont pas l’un dans l’autre. Or le Fils et le Père sont opposés relativement : donc ils ne sont pas l’un dans l’autre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ioan. XIV, *ego in patre, et pater in me est*.",
+    "fr": "Mais Jésus-Christ dit, Jean, XIV, 10 : « Je suis dans le Père et le Père est en moi. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in patre et filio tria est considerare, scilicet essentiam, relationem et originem; et secundum quodlibet istorum filius est in patre, et e converso. Secundum essentiam enim pater est in filio, quia pater est sua essentia, et communicat suam essentiam filio, non per aliquam suam transmutationem, unde sequitur quod, cum essentia patris sit in filio, quod in filio sit pater. Et similiter, cum filius sit sua essentia, sequitur quod sit in patre, in quo est eius essentia. Et hoc est quod Hilarius dicit, V de Trin., *naturam suam, ut ita dicam, sequitur immutabilis Deus, immutabilem gignens Deum. Subsistentem ergo in eo Dei naturam intelligimus, cum in Deo Deus insit*. Secundum etiam relationes, manifestum est quod unum oppositorum relative est in altero secundum intellectum. Secundum originem etiam manifestum est quod processio verbi intelligibilis non est ad extra, sed manet in dicente. Id etiam quod verbo dicitur, in verbo continetur. Et eadem ratio est de spiritu sancto.",
+    "fr": "Il faut dire ceci : nous devons considérer trois choses dans le Fils et dans le Père : l’essence, la relation et l’origine; et le Père est dans le Fils, et le Fils dans le Père, par ces trois choses.\n\nD’abord par l’essence. Le Père est son essence, et nous savons qu’il la donne au Fils tout entière, sans aucun changement : l’essence du Père, et le Père lui-même est donc dans le Fils. Semblablement le Fils est son essence : donc il est, à son tour, dans le Père. Voilà pourquoi saint Hilaire écrit ces paroles De Trin., V : « Dieu immuable suit pour ainsi dire sa nature, quand il engendre un Fils immuable et subsistant; si bien que nous devons concevoir la nature de Dieu dans ce Fils, comme nous concevons Dieu dans Dieu. »\n\nEnsuite par les relations. Il est manifeste que les termes opposés, corrélatifs sont les uns dans les autres intellectuellement.\n\nEnfin par l’origine. La procession du Verbe n’est pas une chose qui passe à l’extérieur, mais elle reste dans l’intelligence. Ce que le Verbe parle est aussi renfermé dans le Verbe. — Il faut raisonner de même à l’égard du Saint-Esprit."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ea quae in creaturis sunt, non sufficienter repraesentant ea quae Dei sunt. Et ideo secundum nullum eorum modorum quos philosophus enumerat, filius est in patre, aut e converso. Accedit tamen magis ad hoc modus ille, secundum quem aliquid dicitur esse in principio originante, nisi quod deest unitas essentiae, in rebus creatis, inter principium et id quod est a principio.",
+     "fr": "Je réponds aux arguments : 1° Ce qui se passe dans les êtres créés ne représente pas fidèlement ce qui est en Dieu; voilà pourquoi le Fils n’est dans le Père, ni le Père dans le Fils, d’après aucun des modes énumérés par le Philosophe. L’image la plus fidèle que la nature offre du divin mystère, est celle de l’être dans son principe; seulement on ne retrouve pas, dans cette figure, l’unité d’essence entre les deux termes."
+    },
+    {
+     "la": "Ad secundum dicendum quod exitus filii a patre est secundum modum processionis interioris, prout verbum exit a corde, et manet in eo. Unde exitus iste in divinis est secundum solam distinctionem relationum, non secundum essentialem aliquam distantiam.",
+     "fr": "2° Le Fils sort du Père par procession intérieure, comme le verbe sort de l’intelligence en restant en elle. Cette sortie dans la nature divine emporte donc seulement la distinction des relations; elle n’implique pas la division de l’essence."
+    },
+    {
+     "la": "Ad tertium dicendum quod pater et filius opponuntur secundum relationes, non autem secundum essentiam. Et tamen oppositorum relative unum est in altero, ut dictum est.",
+     "fr": "3° Le Père et le Fils sont opposés par les relations, et non par l’essence. Or les choses opposées relativement sont les unes dans les autres, comme nous l’avons dit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     289,
+     291
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 42 a. 6",
+   "titre": {
+    "la": "Utrum Filius sit aequalis Patri secundum potentiam",
+    "fr": "Le Fils est-il égal au Père en puissance?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod filius non sit aequalis patri secundum potentiam. Dicitur enim Ioan. V, *non potest filius a se facere quidquam, nisi quod viderit patrem facientem*. Pater autem a se potest facere. Ergo pater maior est filio secundum potentiam.",
+     "fr": "Il paroît que le Fils n’est pas égal au Père en puissance. 1° L’Evangile dit, Jean, V, 19 : « Le Fils ne peut rien faire de lui-même. » Or le Père peut agir de lui-même : donc il surpasse le Fils en puissance."
+    },
+    {
+     "la": "Praeterea, maior est potentia eius qui praecipit et docet, quam eius qui obedit et audit. Sed pater mandat filio, secundum illud Ioan. XIV, *sicut mandatum dedit mihi pater, sic facio*. Pater etiam docet filium, secundum illud Ioan. V, *pater diligit filium, et omnia demonstrat ei quae ipse facit*. Similiter et filius audit, secundum illud Ioan. V, *sicut audio, iudico*. Ergo pater est maioris potentiae quam filius.",
+     "fr": "2° Celui qui enseigne et commande, a une plus grande puissance que celui qui écoute et obéit. Or le Père commande au Fils; car nous lisons, Jean, XIV, 31 : « Selon le commandement que m’a donné le Père, ainsi je fais. » Ensuite le Père enseigne le Fils, puisque le disciple bien-aimé dit encore, Jean, V, 20 : « Car le Père aime le Fils et lui démontre tout ce qu’il fait. » Enfin le Fils écoute, selon cette autre parole, Ibid., 30 : « Selon ce que j’entends, je juge. » Donc le Père a une plus grande puissance que le Fils."
+    },
+    {
+     "la": "Praeterea, ad omnipotentiam patris pertinet quod possit filium generare sibi aequalem, dicit enim Augustinus, in libro contra Maximin., *si non potuit generare sibi aequalem, ubi est omnipotentia Dei patris?* Sed filius non potest generare filium, ut supra ostensum est. Non ergo quidquid pertinet ad omnipotentiam patris, potest filius. Et ita non est ei in potestate aequalis.",
+     "fr": "3° Il appartient à la toute-puissance du Père de pouvoir engendrer un Fils semblable à lui; car saint Augustin dit, Contra Maximin. : « Si Dieu le Père n’avoit pu engendrer un Fils qui lui fût égal, où seroit sa puissance? » Or le Fils ne peut engendrer de fils, comme nous l’avons vu dans une question précédente. Donc tout ce qui appartient à la toute-puissance du Père n’appartient pas à la puissance du Fils; donc le Fils n’est pas égal au Père en puissance."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ioan. V, *quaecumque pater facit, haec et filius similiter facit*.",
+    "fr": "Mais l’Evangéliste dit, Jean, V, 19 : « Tout ce que le Père fait, le Fils pareillement le fait. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere quod filius est aequalis patri in potestate. Potentia enim agendi consequitur perfectionem naturae, videmus enim in creaturis quod quanto aliquid habet perfectiorem naturam, tanto est maioris virtutis in agendo. Ostensum est autem supra quod ipsa ratio divinae paternitatis et filiationis exigit quod filius sit aequalis patri in magnitudine, idest in perfectione naturae. Unde relinquitur quod filius sit aequalis patri in potestate. Et eadem ratio est de spiritu sancto respectu utriusque.",
+    "fr": "Il faut dire ceci : le Fils est égal au Père en puissance. La puissance suit pas à pas la perfection de nature; car nous voyons que plus la nature est parfaite, plus l’être a d’efficacité, d’énergie, de puissance. Or nous avons montré que, par les lois même de la paternité et de la filiation, le Fils est égal au Père en grandeur, c’est-à-dire dans la perfection de nature : nous devons donc dire qu’il l’égale en puissance. — Ce raisonnement s’applique au Saint-Esprit à l’égard du Père et du Fils."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in hoc quod dicitur quod filius non potest a se facere quidquam, non subtrahitur filio aliqua potestas quam habeat pater; cum statim subdatur quod quaecumque pater facit, filius similiter facit. Sed ostenditur quod filius habet potestatem a patre, a quo habet naturam. Unde dicit Hilarius, IX de Trin., *naturae divinae haec unitas est, ut ita per se agat filius, quod non a se agat*.",
+     "fr": "Je réponds aux arguments : 1° Quand l’Evangéliste dit : « Le Fils ne peut rien faire de lui-même, » il ne refuse rien au Fils de la puissance du Père; car il ajoute immédiatement après : « Tout ce que le Père fait le Fils pareillement le fait. » Que signifie donc la parole que nous commentons? Elle signifie que le Fils a reçu du Père la puissance, de même qu’il en a reçu l’essence infinie. Saint Hilaire dit dans ce sens, De Trin., IX : « L’unité de la nature divine est telle, que le Fils fait par lui-même ce qu’il ne fait pas de lui-même. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod in demonstratione patris et auditione filii, non intelligitur nisi quod pater communicat scientiam filio, sicut et essentiam. Et ad idem potest referri mandatum patris, per hoc quod ab aeterno dedit ei scientiam et voluntatem agendorum, eum generando. Vel potius referendum est ad Christum secundum humanam naturam.",
+     "fr": "2° « Le Fils écoute et le Père commande, » qu’est-ce à dire? Que le Père communique au Fils la science avec l’essence divine, voilà tout. De même l’expression de commandements doit se prendre en ce sens que, de toute éternité, dans la génération suprême, le Père a donné au Fils la science des choses et la volonté de les faire. On peut dire également, et mieux, qu’il s’agit dans le texte sacré de Jésus-Christ considéré comme homme."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut eadem essentia quae in patre est paternitas, in filio est filiatio; ita eadem est potentia qua pater generat, et qua filius generatur. Unde manifestum est quod quidquid potest pater, potest filius. Non tamen sequitur quod possit generare, sed mutatur quid in ad aliquid, nam generatio significat relationem in divinis. Habet ergo filius eandem omnipotentiam quam pater, sed cum alia relatione. Quia pater habet eam ut dans, et hoc significatur, cum dicitur quod potest generare. Filius autem habet eam ut accipiens, et hoc significatur, cum dicitur quod potest generari.",
+     "fr": "3° Comme la même essence qui est la paternité dans le Père est la filiation dans le Fils, ainsi la même puissance par laquelle le Père engendre est celle par laquelle le Fils est engendré. Tout ce donc que peut le Père, le Fils le peut aussi; mais il ne s’ensuit pas qu’il puisse engendrer : les relations changent ici, car la génération dans les personnes divines dit relation. Le Fils et le Père ont donc la même puissance, mais sous des rapports différents : le Père l’a comme donnant, et c’est ce que signifie la parole qu’il peut engendrer; au contraire le Fils l’a comme recevant, et c’est dans ce sens qu’on dit qu’il peut être engendré."
+    }
+   ],
+   "pages": {
+    "fr": [
+     292,
+     294
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   271,
+   294
+  ]
+ },
+ "revision": 1
+}

@@ -1,0 +1,200 @@
+{
+ "ref": "Iª q. 26",
+ "partie": "Ia",
+ "question": 26,
+ "titre": {
+  "la": "De divina beatitudine",
+  "fr": "De la béatitude de Dieu."
+ },
+ "prooemium": {
+  "la": "Ultimo autem, post considerationem eorum quae ad divinae essentiae unitatem pertinent, considerandum est de divina beatitudine. Et circa hoc quaeruntur quatuor. Primo, utrum beatitudo Deo competat. Secundo, secundum quid dicitur Deus esse beatus, utrum secundum actum intellectus. Tertio, utrum sit essentialiter beatitudo cuiuslibet beati. Quarto, utrum in eius beatitudine omnis beatitudo includatur.",
+  "fr": "Maintenant que nous avons traité des choses qui concernent l’unité de Dieu, il ne nous reste plus qu’à parler de sa béatitude.\n\nOn demande quatre choses sur ce sujet : 1° La béatitude est-elle en Dieu? 2° La béatitude en Dieu appartient-elle à l’intelligence? 3° Dieu est-il la béatitude des bienheureux? 4° Dieu renferme-t-il toute béatitude?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 26 a. 1",
+   "titre": {
+    "la": "Utrum beatitudo Deo competat",
+    "fr": "La béatitude est-elle en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod beatitudo Deo non conveniat. *Beatitudo enim*, secundum Boetium, in III de Consol., *est status omnium bonorum aggregatione perfectus*. Sed aggregatio bonorum non habet locum in Deo, sicut nec compositio. Ergo Deo non convenit beatitudo.",
+     "fr": "Il paroît que la béatitude n’est pas en Dieu. 1° Boèce dit, Consol., III, 2 : « La béatitude est l’état parfait qui résulte de l’assemblage de tous les biens. » Or il ne peut y avoir en Dieu assemblage de biens, car il exclut toute composition. Donc la béatitude n’est pas en Dieu."
+    },
+    {
+     "la": "Praeterea, beatitudo, sive felicitas, est praemium virtutis, secundum philosophum, in I Ethic. Sed Deo non convenit praemium, sicut nec meritum. Ergo nec beatitudo.",
+     "fr": "2° La béatitude est, selon le Philosophe, la récompense de la vertu. Or on ne peut admettre en Dieu le mérite, ni la vertu par conséquent : donc on ne peut non plus reconnoître en lui la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit apostolus, I ad Tim. ultimo, *quem suis temporibus ostendet Deus beatus et solus potens, rex regum et dominus dominantium*.",
+    "fr": "Mais l’Apôtre dit, I Timoth., VI, 15 : « L’avénement de Notre-Seigneur Jésus-Christ, que manifestera en son temps l’heureux et seul puissant, le Roi des rois et le Seigneur des seigneurs. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod beatitudo maxime Deo competit. Nihil enim aliud sub nomine beatitudinis intelligitur, nisi bonum perfectum intellectualis naturae; cuius est suam sufficientiam cognoscere in bono quod habet; et cui competit ut ei contingat aliquid vel bene vel male, et sit suarum operationum domina. Utrumque autem istorum excellentissime Deo convenit, scilicet perfectum esse, et intelligentem. Unde beatitudo maxime convenit Deo.",
+    "fr": "Il faut dire ceci : La béatitude existe en Dieu suréminemment. En effet, la béatitude est, quoi? La perfection de l’être intelligent, qui connoît le bien de sa nature et qui a le principe et le domaine de ses actions. Or Dieu renferme au suprême degré l’intelligence et la perfection; donc le bonheur est en lui suréminemment."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod aggregatio bonorum est in Deo non per modum compositionis, sed per modum simplicitatis, quia quae in creaturis multiplicia sunt, in Deo praeexistunt simpliciter et unite, ut supra dictum est.",
+     "fr": "Je réponds aux arguments. 1° Les biens rassemblés en Dieu ne forment pas un tout composé, mais une pure unité; car ce qui est multiple et divisé dans les créatures est un et simple dans l’être nécessaire, comme nous l’avons vu précédemment."
+    },
+    {
+     "la": "Ad secundum dicendum quod esse praemium virtutis accidit beatitudini vel felicitati, inquantum aliquis beatitudinem acquirit, sicut esse terminum generationis accidit enti, inquantum exit de potentia in actum. Sicut igitur Deus habet esse, quamvis non generetur; ita habet beatitudinem, quamvis non mereatur.",
+     "fr": "2° La béatitude est le prix de la vertu dans celui qui l’acquiert, comme l’être est le terme de la génération dans celui qui le reçoit. Or, de même que Dieu a l’être sans la génération, il a pareillement la béatitude sans le mérite."
+    }
+   ],
+   "pages": {
+    "fr": [
+     533,
+     534
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 26 a. 2",
+   "titre": {
+    "la": "Utrum Deus dicatur beatus secundum intellectum",
+    "fr": "La béatitude en Dieu appartient-elle à l’intelligence?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Deus non dicatur beatus secundum intellectum. Beatitudo enim est summum bonum. Sed bonum dicitur in Deo secundum essentiam, quia bonum respicit esse, quod est secundum essentiam, secundum Boetium, in libro de Hebdomad. Ergo et beatitudo dicitur in Deo secundum essentiam, et non secundum intellectum.",
+     "fr": "Il paroît que la béatitude en Dieu n’appartient pas à l’intelligence. 1° La béatitude est le souverain bien. Or, en Dieu, le bien se rapporte à l’essence, parce qu’il regarde l’être qui la forme, comme l’explique Boèce. Donc la béatitude en Dieu ne se rapporte pas à l’intelligence, mais à l’essence infinie."
+    },
+    {
+     "la": "Praeterea, beatitudo habet rationem finis. Finis autem est obiectum voluntatis, sicut et bonum. Ergo beatitudo dicitur in Deo secundum voluntatem, et non secundum intellectum.",
+     "fr": "2° La béatitude implique l’idée de fin. Or la fin, comme le bien, est relative à la volonté. Donc la béatitude en Dieu se rapporte à la volonté, et non pas à l’intelligence."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius dicit, XXXII Moralium, *ipse gloriosus est, qui, dum seipso perfruitur, accedentis laudis indigens non est*. Esse autem gloriosum significat esse beatum. Cum igitur Deo fruamur secundum intellectum, quia visio est tota merces, ut dicit Augustinus, videtur quod beatitudo dicatur in Deo secundum intellectum.",
+    "fr": "Mais saint Grégoire dit, Moral., XXXII, 6 : « Celui-là possède la gloire, qui, jouissant de lui-même, n’a pas besoin de louanges étrangères. » Le mot gloire est pris, dans ce passage, pour béatitude. Or nous jouissons de Dieu par l’intelligence : « Car la vision divine est, dit saint Augustin, toute notre récompense. » Donc la béatitude en Dieu se rapporte à l’intelligence."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod beatitudo, sicut dictum est, significat bonum perfectum intellectualis naturae. Et inde est quod, sicut unaquaeque res appetit suam perfectionem, ita et intellectualis natura naturaliter appetit esse beata. Id autem quod est perfectissimum in qualibet intellectuali natura, est intellectualis operatio, secundum quam capit quodammodo omnia. Unde cuiuslibet intellectualis naturae creatae beatitudo consistit in intelligendo. In Deo autem non est aliud esse et intelligere secundum rem, sed tantum secundum intelligentiae rationem. Attribuenda ergo est Deo beatitudo secundum intellectum, sicut et aliis beatis, qui per assimilationem ad beatitudinem ipsius, beati dicuntur.",
+    "fr": "Il faut dire ceci : La béatitude est, nous l’avons vu, le bien parfait de l’être intelligent; et voilà pourquoi la créature raisonnable aspire invinciblement au bonheur, de même que les choses privées de raison tendent nécessairement à leur perfection. Or le bien le plus parfait de l’être créé se trouve dans ses opérations intellectuelles, qui lui font en quelque sorte embrasser toute chose; donc sa béatitude consiste dans l’exercice de son intelligence. Mais l’être et l’intelligence ne diffèrent pas en Dieu, notre esprit seul les distingue; il faut donc dire que la béatitude se rapporte à l’intelligence dans le souverain être, de même que dans les élus glorifiés, qui sont dits heureux par assimilation à sa félicité."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ex illa ratione probatur quod Deus sit beatus secundum suam essentiam, non autem quod beatitudo ei conveniat secundum rationem essentiae, sed magis secundum rationem intellectus.",
+     "fr": "Je réponds aux arguments : 1° Le raisonnement prouve bien que Dieu est heureux dans son essence; mais il ne prouve pas qu’en lui la béatitude se rapporte à l’essence plutôt qu’à l’intelligence."
+    },
+    {
+     "la": "Ad secundum dicendum quod beatitudo, cum sit bonum, est obiectum voluntatis. Obiectum autem praeintelligitur actui potentiae. Unde, secundum modum intelligendi, prius est beatitudo divina, quam actus voluntatis in ea requiescentis. Et hoc non potest esse nisi actus intellectus. Unde in actu intellectus attenditur beatitudo.",
+     "fr": "2° La béatitude, puisqu’elle est le souverain bien, forme l’objet de la volonté, cela est vrai; mais l’objet précède, dans nos idées, l’acte de la faculté qui s’y rapporte. Il y a donc, dans la béatitude divine, quelque chose qui précède d’une antériorité rationnelle l’exercice de la volonté suprême. Or ce quelque chose, qu’est-ce, sinon l’acte de l’entendement infini? Répétons donc que, dans Dieu, la béatitude appartient spécialement au domaine de l’intelligence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     534,
+     535
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 26 a. 3",
+   "titre": {
+    "la": "Utrum Deus sit beatitudo cuiuslibet beati",
+    "fr": "Dieu est-il la béatitude des bienheureux?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Deus sit beatitudo cuiuslibet beati. Deus enim est summum bonum, ut supra ostensum est. Impossibile est autem esse plura summa bona, ut etiam ex superioribus patet. Cum igitur de ratione beatitudinis sit, quod sit summum bonum, videtur quod beatitudo non sit aliud quam Deus.",
+     "fr": "Il paroît que Dieu est, sous tous les rapports, la béatitude des bienheureux. 1° Dieu est le souverain bien, qui ne peut être multiple, comme nous l’avons démontré précédemment. Or la béatitude implique dans son idée le souverain bien : donc elle n’est autre chose que Dieu même."
+    },
+    {
+     "la": "Praeterea, beatitudo est finis rationalis naturae ultimus. Sed esse ultimum finem rationalis naturae, soli Deo convenit. Ergo beatitudo cuiuslibet beati est solus Deus.",
+     "fr": "2° La béatitude est la dernière fin de la créature raisonnable. Or Dieu seul peut être cette fin : donc il est, lui seul aussi, la béatitude des bienheureux."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, beatitudo unius est maior beatitudine alterius, secundum illud I Cor. XV, *stella differt a stella in claritate*. Sed Deo nihil est maius. Ergo beatitudo est aliquid aliud quam Deus.",
+    "fr": "Mais, dans le ciel, la béatitude de l’un est plus grande que celle de l’autre; car saint Paul dit, I Cor., XV, 41 : « Une étoile diffère d’une autre étoile en clarté. » Or rien ne peut être plus grand que Dieu. Donc la béatitude des bienheureux est autre chose que Dieu."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod beatitudo intellectualis naturae consistit in actu intellectus. In quo duo possunt considerari, scilicet obiectum actus, quod est intelligibile; et ipse actus, qui est intelligere. Si igitur beatitudo consideretur ex parte ipsius obiecti, sic solus Deus est beatitudo, quia ex hoc solo est aliquis beatus, quod Deum intelligit; secundum illud Augustini, in V libro Confess., *beatus est qui te novit, etiam si alia ignoret*. Sed ex parte actus intelligentis, beatitudo est quid creatum in creaturis beatis, in Deo autem est etiam secundum hoc, aliquid increatum.",
+    "fr": "Il faut dire ceci : La béatitude de l’être raisonnable consiste dans l’exercice de son iutelligence. Or on peut considérer deux choses dans cet exercice : l’objet ou l’intelligible, l’acte ou l’intellection. Sous le premier rapport, Dieu seul est la béatitude des bienheureux; car point de bonheur pour la créature sans la connoissance de cet être infini : « Heureux celui qui vous connoît, s’écrie saint Augustin, Conf., V, 4, quand il ignoreroit tout le reste! » Sous le rapport de l’acte, la béatitude des justes glorifiés n’est pas Dieu même : car elle est quelque chose de créé dans ces esprits célestes, tandis qu elle est incréée dans l’être nécessaire."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod beatitudo, quantum ad obiectum, est summum bonum simpliciter, sed quantum ad actum, in creaturis beatis, est summum bonum, non simpliciter, sed in genere bonorum participabilium a creatura.",
+     "fr": "Je réponds aux arguments : 1° Considérée dans son objet, la béatitude est le souverain bien absolu, tel qu’il existe en Dieu; considérée dans l’acte de l’intelligence créée, elle est le souverain bien relatif, tel qu’il peut être communiqué à l’être limité."
+    },
+    {
+     "la": "Ad secundum dicendum quod finis est duplex, scilicet cuius et quo, ut philosophus dicit, scilicet ipsa res, et usus rei, sicut avaro est finis pecunia, et acquisitio pecuniae. Creaturae igitur rationalis est quidem Deus finis ultimus ut res; beatitudo autem creata ut usus, vel magis fruitio, rei.",
+     "fr": "2° Suivant Aristote, il y a deux sortes de fin : la fin directe et la fin indirecte, l’une qui concerne l’objet, l’autre qui regarde l’usage de l’objet : ainsi les deux fins de l’avare, c’est l’argent et l’acquisition de l’argent. Or la fin directe de la créature raisonnable, c’est Dieu, comme objet; et sa fin indirecte, c’est la béatitude créée, comme jouissance de cet objet."
+    }
+   ],
+   "pages": {
+    "fr": [
+     536,
+     537
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 26 a. 4",
+   "titre": {
+    "la": "Utrum in Dei beatitudine omnis beatitudo includatur",
+    "fr": "Dieu renferme-t-il toute béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod beatitudo divina non complectatur omnes beatitudines. Sunt enim quaedam beatitudines falsae. Sed in Deo nihil potest esse falsum. Ergo divina beatitudo non complectitur omnem beatitudinem.",
+     "fr": "Il paroît que Dieu ne renferme pas toute béatitude. 1° Il y a de fausses béatitudes. Or rien de faux ne peut être en Dieu : donc Dieu ne renferme pas toute béatitude."
+    },
+    {
+     "la": "Praeterea, quaedam beatitudo, secundum quosdam, consistit in rebus corporalibus, sicut in voluptatibus, divitiis, et huiusmodi, quae quidem Deo convenire non possunt, cum sit incorporeus. Ergo beatitudo eius non complectitur omnem beatitudinem.",
+     "fr": "2° Plusieurs mettent la béatitude dans les choses corporelles, comme dans la volupté, dans les richesses et dans d’autres jouissances pareilles. Or Dieu n’a rien de tout cela, puisque tout ce qui se rapporte au corps lui est étranger. Donc Dieu ne renferme pas toute béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod beatitudo est perfectio quaedam. Divina autem perfectio complectitur omnem perfectionem, ut supra ostensum est. Ergo divina beatitudo complectitur omnem beatitudinem.",
+    "fr": "Mais toute béatitude est une perfection. Or Dieu renferme toute perfection, comme nous l’avons montré précédemment. Donc il possède toute béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidquid est desiderabile in quacumque beatitudine, vel vera vel falsa, totum eminentius in divina beatitudine praeexistit. De contemplativa enim felicitate, habet continuam et certissimam contemplationem sui et omnium aliorum, de activa vero, gubernationem totius universi. De terrena vero felicitate, quae consistit in voluptate, divitiis, potestate, dignitate et fama, secundum Boetium, in III de Consol., habet gaudium de se et de omnibus aliis, pro delectatione, pro divitiis, habet omnimodam sufficientiam, quam divitiae promittunt, pro potestate, omnipotentiam, pro dignitate, omnium regimen, pro fama vero, admirationem totius creaturae.",
+    "fr": "Il faut dire ceci : Dieu possède, d’une manière plus parfaite, tout ce qu’on peut désirer en fait de bonheur, vrai ou faux. Demandez-vous le bonheur contemplatif? il a le spectacle continuel de lui-même et de la création. Le bonheur actif? il gouverne et dirige l’univers. La félicité terrestre, la volupté, les richesses, le pouvoir, la dignité, la réputation? il a pour joie, le contentement qu’il trouve en lui-même et dans tous les êtres; pour trésors, les jouissances que promettent tous les biens; son pouvoir est la toute-puissance, sa dignité l’empire universel et sa renommée l’admiration de toute créature."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod beatitudo aliqua secundum hoc est falsa, secundum quod deficit a ratione verae beatitudinis, et sic non est in Deo. Sed quidquid habet de similitudine, quantumcumque tenui, beatitudinis, totum praeexistit in divina beatitudine.",
+     "fr": "Je réponds aux arguments : 1° Le bonheur est faux dans tout ce qu’il a de contraire à la vraie félicité, et sous ce rapport il n’est pas en Dieu; mais il est vrai dans tout ce qu’il renferme de félicité, même dans ce qui n’en a qu’une foible image, et sous ce rapport il se trouve tout entier dans Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod bona quae sunt in corporalibus corporaliter, in Deo sunt spiritualiter, secundum modum suum. Et haec dicta sufficiant de his quae pertinent ad divinae essentiae unitatem.",
+     "fr": "2° Les biens qui sont matériellement dans les choses corporelles, sont en Dieu spirituellement, selon le mode de son existence.\n\nVoilà ce que nous avions à dire sur l’unité de Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     537,
+     539
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   532,
+   539
+  ]
+ },
+ "revision": 1
+}
