@@ -135,3 +135,30 @@ test('une heure par année : commencer, s’arrêter, reprendre, finir', async (
 	await expect(page.getByRole('button', { name: 'Commencer' })).toBeVisible();
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
+
+test('malade ou en voyage : la récollection ne paraît pas, puis revient', async ({ page }) => {
+	const erreurs = surveiller(page);
+	await page.clock.setFixedTime(new Date('2027-08-18T09:00:00+02:00'));
+	await page.goto('/recollection');
+	await page.getByLabel('Votre jour').selectOption('18');
+	await expect(page.getByText('mercredi 18 août 2027')).toBeVisible();
+	const encadre = page.locator('aside.proposee');
+	await page.goto('/');
+	await expect(encadre).toHaveCount(1, { timeout: 60_000 });
+	await page.goto('/treve');
+	await page.getByRole('button', { name: 'Malade' }).click();
+	await expect(page.getByRole('status')).toContainText('jusqu’à ce que vous repreniez');
+	await page.goto('/');
+	await expect(page.getByText('l’essentiel suffit')).toBeVisible({ timeout: 60_000 });
+	await expect(encadre).toHaveCount(0);
+	// plus de prières affichées ce jour-là : toujours pas
+	await page.evaluate(() => localStorage.setItem('seuil:2027-08-18', 'supererogatoria'));
+	await page.reload();
+	await expect(page.locator('[id^="ligne-prog:"]').first()).toBeVisible({ timeout: 60_000 });
+	await expect(encadre).toHaveCount(0);
+	await page.goto('/treve');
+	await page.getByRole('button', { name: 'Reprendre le programme entier' }).click();
+	await page.goto('/');
+	await expect(encadre).toHaveCount(1, { timeout: 60_000 });
+	expect(erreurs, erreurs.join('\n')).toEqual([]);
+});

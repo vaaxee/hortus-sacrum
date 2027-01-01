@@ -4,11 +4,13 @@
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
+	import Partition from '#lib/Partition.svelte';
 	import { introitVersCorps, iso, rangLisible, solennite, teinte } from '#lib/calendrier.ts';
 	import { planEcarte } from '#lib/choix.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
 	import { seuilDu, seuilHabituel, seuilSansChoixDuJour } from '#lib/seuil.ts';
+	import { NOM_DE_LA_TREVE, treveDu } from '#lib/treve.ts';
 	import { aReprendre, jamaisVu } from '#lib/ouverture/etat.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
 	import { leverLAttente } from '#lib/attente.ts';
@@ -132,6 +134,10 @@
 	// le choix du jour, sinon le choix habituel (« Vos réponses »), sinon tout
 	// relu quand les réponses changent : un temps choisi sur un autre appareil arrive avec elles
 	let seuil = $derived<Rang>((void vie.reponses, seuilDu(date)));
+	/** Malade ou en voyage ce jour-là : l'essentiel suffit. */
+	const treve = $derived(seuil === 'praecipua' ? treveDu(date) : undefined);
+	/** Récollection du mois, les jours choisis ; jamais un jour de trêve, quel que soit le temps affiché. */
+	const proposees = $derived(treveDu(date) ? [] : (jr?.proposees.filter((l) => l.dans === AUJOURDHUI) ?? []));
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -266,6 +272,7 @@
 	// l'index classe toute la bibliothèque (plusieurs centaines de textes) : calculé seulement quand le volet est ouvert,
 	// jamais à l'affichage de la liste
 	let voletOuvert = $state(false);
+	let introitOuvert = $state(false); // la partition n'est lue qu'une fois l'Introït déplié
 	const index = $derived(voletOuvert ? indexDesValeurs(vie.textes.values(), vie.classements) : null);
 	/** Une prière de la bibliothèque, la plus courte, qui porte la valeur et n'est pas déjà dite ce jour-là. */
 	const propositionPour = (d: string, v: string) => index?.get(`${d}:${v}`)?.find((t) => !jr?.textes.has(t.id));
@@ -547,7 +554,7 @@
 			{/each}
 
 			{#if jour.introit_incipit}
-				<details class="introit">
+				<details class="introit" ontoggle={(e) => (introitOuvert ||= e.currentTarget.open)}>
 					<summary>
 						<span class="pc rub">Introït</span>
 						<em lang="la">{jour.introit_incipit}</em>
@@ -566,6 +573,7 @@
 							{/if}
 						</div>
 						<p class="source imprime">Missel romain, d’après Divinum Officium.</p>
+						{#if introitOuvert}{#key jour.date}<Partition {jour} />{/key}{/if}
 					{/if}
 				</details>
 			{:else if jour.station}
@@ -664,7 +672,7 @@
 				{#if !jr}
 					<p class="aide attente">Le programme du jour se prépare…</p>
 				{/if}
-				{#each jr?.proposees.filter((l) => l.dans === AUJOURDHUI) ?? [] as x (x.id)}
+				{#each proposees as x (x.id)}
 					<aside class="proposee" aria-labelledby="proposee-{x.id}">
 						<p class="etiquette">Si vous le souhaitez</p>
 						<h2 id="proposee-{x.id}">{x.titre}</h2>
@@ -749,8 +757,9 @@
 				{/each}
 				{#if laissees > 0}
 					<div class="laissees">
-						{#if seuil === seuilSansChoixDuJour()}
-							<!-- le choix de chaque jour : rien n'est compté comme laissé, le reste se propose -->
+						{#if treve}<p>{NOM_DE_LA_TREVE[treve.genre]}&nbsp;: l’essentiel suffit. <a href="/treve">Changer</a></p>{/if}
+						{#if treve || seuil === seuilSansChoixDuJour()}
+							<!-- le choix de chaque jour, ou la maladie, ou le voyage : rien n'est compté comme laissé, le reste se propose -->
 							<p>D’autres prières se proposent aussi.</p>
 						{:else}
 							<p>
@@ -782,7 +791,7 @@
 						id="note:{date}"
 						{date}
 						nom="Note du jour"
-						placeholder="Une intention, une résolution, une grâce reçue"
+						placeholder="Une résolution, une grâce reçue"
 						debut={garderLeJour}
 						fin={() => (occupe = false)}
 					/>

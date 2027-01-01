@@ -12,6 +12,7 @@ import { chargerClassements, chargerCycles, chargerVocabulaire } from './dimensi
 import { journee } from './journee.ts';
 import { datesDuProfil } from './quand.ts';
 import { combatDuJour, type CombatExamen } from '../examen/carnet.ts';
+import { lirePratiques } from '../jardin.ts';
 import { duDepart, lireReponses, reponsesDuJour, type ProfilReponses } from '../reponses.ts';
 import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Vocabulaire } from './types.ts';
 
@@ -54,7 +55,7 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 	chargerClassements().then((c) => (classements = c));
 	const jour = jourVivant(date);
 	const autreJour = jourVivant(autreDate);
-	const pratiques = vivantSelon(() => () => db.pratiques.toArray(), [] as Pratique[]);
+	const pratiques = vivantSelon(() => lirePratiques, [] as Pratique[]);
 	const reglages = vivantSelon(() => () => db.programme.toArray(), [] as ReglageProgramme[]);
 	const textes = vivantSelon(() => () => db.textes.toArray(), [] as Texte[]);
 	// dates du profil spirituel (baptême…) : ancres `{ profil }` des dévotions à jours comptés

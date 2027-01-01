@@ -172,9 +172,35 @@ Cinq choix soumis, réponse « Aaaaa » rapportée par la session principale le 
    l'a aussi (Commun des Évangélistes, p. [5]).
 2. **Temps pascal** : « alléluia » ajouté d'après la règle de la p. [3], au Commun seulement ; `temps-pascal.json`, calculé par
    `engine/office/hugueny_pascal.py`, 102 pièces marquées `regle`. L'essai le recalcule et compare.
-3. **Coquilles** : liste soumise d'abord ; affichées telles qu'imprimées jusqu'à l'accord, puis corrigées par `a_l_ecran`.
+3. **Coquilles** : liste soumise d'abord ; accord rapporté le 1er janvier 2027 (« 22 coquilles : tout corriger. »), corrigées par `a_l_ecran` :
+   21 sur 22 (le signe final de « roi de gloire » n'est pas certain), 26 pièces, tableau avant/après dans l'audit.
 4. **Affichage** : un fichier par heure, chargé à l'ouverture du français ; rien de plus au premier chargement.
 5. **Propres** : ensuite, à partir du Carême, une PR par lot.
 
 Part des lignes qui ont leur français, sur l'année (antiennes comprises, versets des psaumes à part) : Matines 75 %, Laudes 85 %,
 Prime 98 %, Tierce 92 %, Sexte et None 93 %, Vêpres 81 %, Complies 98 %.
+
+## 14. Propres : Carême du temps (1er janvier 2027)
+
+`data/office/breviaire-fr/hugueny/careme-temps.json`, 630 pièces : du mercredi des Cendres au samedi avant le dimanche de la Passion
+(fascicule V, pp. 28-191, `t5` ; fascicule VI, pp. 6-53, `t6`). Rien à changer dans l'application : le fichier est pris par `seed.mjs`.
+
+- Seules sont prises les lignes que l'année 2026-2027 dit. Les propres qu'une fête de saint remplace cette année ne sont pas transcrits.
+- Une même pièce imprimée deux fois avec deux traductions : la première dans l'ordre du livre, sauf si une heure précise demande l'autre
+  (oraison *Concéde, quǽsumus*, fasc. VI p. 19 le jour, fasc. V p. 191 à Vêpres).
+- Une antienne abrégée en latin reçoit les premiers mots de l'antienne entière, avec une `note`.
+- Part des lignes du 11 février au 13 mars qui ont leur français : Matines 92 %, Laudes 96 %, petites heures 98 %, Vêpres 94 %,
+  Complies 99 %. Le reste : psaume 94, conclusions abrégées par le livre, et les saints de février et mars (fascicule 3 des saints).
+- Suite : temps de la Passion, puis les saints de février et mars, puis le reste de l'année ; une PR par temps liturgique.
+
+## 15. Propres : temps de la Passion (1er janvier 2027)
+
+`data/office/breviaire-fr/hugueny/passion-temps.json`, 358 pièces : du dimanche de la Passion au mercredi saint (fascicule VI,
+pp. 53-137), et la commémoraison des Sept Douleurs le vendredi (pp. 175-179). Rien à changer dans l'application. Mêmes règles qu'au § 14.
+
+- **Leçons de Jérémie** : le livre sépare les membres du verset par un tiret long ; ils sont rendus par un saut de ligne.
+- Verset *Inténde ánimæ meæ* : trois traductions dans le livre (pp. 65, 108, 128). Chaque jour a la sienne ; celle du dimanche des Rameaux
+  tient au champ `apres`.
+- Part des lignes du 14 au 24 mars qui ont leur français : Matines 91 %, Laudes 96 %, petites heures 97 à 99 %, Vêpres 91 %,
+  Complies 99 %. Le reste : psaume 94, conclusions abrégées par le livre, et les saints (Patrice, Cyrille, Joseph, Gabriel).
+- Suite : saints de février et mars, puis Triduum et Pâques (fascicule VII, à télécharger).

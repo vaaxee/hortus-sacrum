@@ -327,6 +327,84 @@ de saint François (p. [107]), passés dans `manquent` ; l'oraison de sainte Sab
 
 **Affiché** (1er janvier 2027), sur la réponse « Aaaaa » aux cinq choix, rapportée par la session principale. Droits de l'abbé Obert
 toujours non établis, date de mort inconnue : la session principale dit l'avoir redit avant la réponse. Noms des saints : le
-calendrier écrit « Remi », « Sabba », « Menne », « Apollonie » et « Lucien Ier » ; l'affichage suit le Martyrologe (« Rémi »,
-« Sabbas », « Mennas », « Apolline », « Lucius »). « Lucien Ier » (pape, 4 mars) paraît une faute du calendrier : non corrigée, à
-trancher à part. Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.
+calendrier écrit « Remi », « Sabba », « Menne » et « Apollonie » ; l'affichage suit le Martyrologe (« Rémi », « Sabbas »,
+« Mennas », « Apolline »). « Lucien Ier » (pape, 4 mars, *S. Lucii I*) n'est pas une faute du calendrier : Hugueny imprime
+« S. Lucien I, Pape et Martyr » (Propre des saints, fasc. 3, p. 67, vu sur l'image) ; l'affichage dit « Lucien », le Martyrologe
+« saint Lucius Ier ». Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.
+
+**Coquilles du livre corrigées à l'écran** (1er janvier 2027). Accord de l'utilisateur, rapporté par la session principale : « 22 coquilles :
+tout corriger. » Vingt et une sont corrigées, et elles seules, soit 26 pièces ; la n° 21 ne l'est pas (relecture de la session principale). La forme imprimée reste dans `fr` et dans `lecture` ; la forme montrée est dans
+`a_l_ecran`. Pages du corps du Bréviaire.
+
+| N° | Imprimé | Montré | Page | Raison |
+|---|---|---|---|---|
+| 1 | notre puissance | votre puissance | 245 | latin *poténtiam tuam* |
+| 2 | votre Martyre | votre Vierge | [172]-[173] | latin *Vírginis tuæ* ; cinq saintes vierges non martyres (Praxède, Marthe, Claire, Pudentienne, Pétronille). Sainte Sabine, p. [190], reste « Martyre », comme en latin |
+| 3 | prémisse | prémices | LXXIV | latin *primítiæ* |
+| 4 | revêtues | revêtus | LXXXIX | latin *amícti* |
+| 5 | abreuvée | abreuvé | [67] | latin *illum* |
+| 6 | Régnant de tous | Régnant dans tous | 94 | « dans » partout ailleurs |
+| 7 | régles | règles | LXIX | orthographe |
+| 8 | Règnant | Régnant | 55 | « Régnant » aux autres jours |
+| 9 | rengaîne | rengaine | 21 | orthographe |
+| 10 | convoîté | convoité | [157] | orthographe |
+| 11 | célèbrerai | célébrerai | [188] | deux fois dans le capitule |
+| 12 | croyez-en la | croyez en la | [12] | latin *crédite in lucem* |
+| 13 | toute entière | tout entière | [17], [140], [230] | orthographe |
+| 14 | o très simple | ô très simple | LXXXVI | orthographe |
+| 15 | Fais nous | Fais-nous | 55 | trait d'union ailleurs dans les propres ; l'Ordinaire (pp. CVIII, CX, 33) et le Psautier (p. 50) l'impriment aussi sans lui : hors de cet accord, non touchés |
+| 16 | délivrez nous | délivrez-nous | XCIII | orthographe |
+| 17 | Seigneur gardez sauf, le roi | Seigneur, gardez sauf le roi | XCIV | ponctuation |
+| 18 | Gardez, saufs, mon Dieu | Gardez saufs, mon Dieu | XCV | ponctuation |
+| 19 | Seigneur.. | Seigneur... | XL | deux points de suite |
+| 20 | « Par nos péchés | Par nos péchés | XV | guillemet jamais refermé |
+| 21 | roi de gloire | **inchangé** | XXVII | signe final absent, mais la phrase continue (« Toi qui es le Fils éternel du Père… ») : le signe tombé n'est pas certain |
+| 22 | nous te bénissons | nous te bénissons ; | XXVIII | signe final absent ; latin du livre en regard : « benedícimus te ; » |
+
+**Propre du temps, Carême** (1er janvier 2027), `hugueny/careme-temps.json`, 630 pièces. Contre-lecture à part de **toutes** les pages sur
+l'image, en deux moitiés. Elle a trouvé deux fins de texte perdues (homélie de la p. 67 du fasc. V, oraison de la p. 82), un mot oublié
+(« il refuse », p. 161), une dizaine de signes et une quinzaine de pages mal données : chaque point revu sur l'image et corrigé. Gardés
+tels qu'imprimés : « hairas » et « hair » (pp. 37-38), « bienvaillance » (p. 41), « ariver » (p. 42),
+« ténebres » (p. 50), « S l'on peut » (p. 65), « cobombe » (p. 72), « gué- / les Tyriens » (p. 78), « biens-aimés » (pp. 52, 92), « semble-il »
+(p. 100), « pourpre de byssus » (p. 127), et au fasc. VI « Voici ce dit » (p. 8) et « ténètres » (p. 47). Un point ou une cédille mal
+venus au tirage (« souvenir. et », « facon », p. 102 ; « vigne. dont », p. 134) sont lus comme virgule et « ç ». Le répons *Líbera me* est
+pris p. 125 (« postérité ») et non p. 107, où le livre imprime « prospérité ». Syllabe répétée au bout d'une ligne
+(« re- / recommandons », p. 49) : non reprise, dite dans la `lecture` de la pièce.
+
+**Coquilles du Carême : corrigé, accord du 1er janvier 2027** (« 19 coquilles du Carême et de la Passion : tout corriger. », rapporté par la
+session principale). Retenues seulement si le latin du livre ou l'usage les rend certaines ; les treize le sont. Forme juste dans
+`a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Montré | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | tu hairas ton ennemi | haïras | V, 37 | usage |
+| 2 | ne pas hair les ennemis | haïr | V, 38 | usage |
+| 3 | votre bienvaillance | bienveillance | V, 41 | usage ; latin *benígno favóre* |
+| 4 | d'ariver au repos | d'arriver | V, 42 | usage ; latin *perveníre* |
+| 5 | les ténebres | ténèbres | V, 50 | usage |
+| 6 | Mes biens-aimés ; Or, mes biens-aimés | bien-aimés | V, 52 et 92 | usage, deux pièces |
+| 7 | S l'on peut parvenir | Si l'on | V, 65 | latin *Si* |
+| 8 | en forme de cobombe | colombe | V, 72 | latin *in colúmba* |
+| 9 | pour gué- / les Tyriens | pour guérir les Tyriens | V, 78 | latin *ut… curáret* ; fin du mot tombée à la ligne |
+| 10 | de manière, semble-il, | semble-t-il | V, 100 | usage |
+| 11 | vêtu de pourpre de byssus | pourpre et de byssus | V, 127 | latin *púrpura et bysso* ; bien imprimé p. 126 |
+| 12 | Voici ce dit le Seigneur | Voici ce que dit le Seigneur | VI, 8 | le même répons est bien imprimé p. 39 |
+| 13 | dans les ténètres | ténèbres | VI, 47 | latin *in ténebris* |
+
+**Propre du temps, Passion** (1er janvier 2027), `hugueny/passion-temps.json`, 358 pièces. Contre-lecture à part de **toutes** les pages,
+en deux moitiés : aucun mot à changer. Parce que c'était peu, chaque texte a été recomparé signe à signe à la lecture de machine : aucun mot
+ne diffère, et les ponctuations divergentes ont été revues sur l'image (elles y sont comme transcrites). Un verset que le livre traduit
+autrement le dimanche des Rameaux (p. 108) a été ajouté. Lu autrement qu'imprimé : p. 105, « ℟. » pour « ℣. » devant « Souvenez-vous »
+(dit dans la `lecture`). Guillemets sans vis-à-vis pp. 102-105 : gardés. Non rendus par le livre, dits dans la `lecture` : *éripe me* (p. 65), *profíciunt et fáciunt
+fructum* (p. 127).
+
+**Coquilles de la Passion : corrigé, accord du 1er janvier 2027** (même réponse). Forme juste dans `a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Montré | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | à l'Église toute entière | tout entière | VI, 60 | usage ; déjà corrigé ailleurs (n° 13 des vingt-deux) |
+| 2 | Notre Seigneur Jésus Christ | Jésus-Christ | VI, 78 | trait d'union ailleurs dans les propres ; l'Ordinaire (pp. CVIII, CX, 33) et le Psautier (p. 50) l'impriment aussi sans lui : hors de cet accord, non touchés |
+| 3 | toux ceux qui croient | tous ceux | VI, 98 | usage |
+| 4 | qui espérent en lui | espèrent | VI, 98 | usage |
+| 5 | celui auquel frappe ceux qui entrent | frappent | VI, 112 | sujet « ceux qui entrent » ; latin *pulsátur ab ingrediéntibus* |
+| 6 | ce bois […] avaient été aussi la chaire | avait été | VI, 176 | sujet « ce bois » ; latin *lignum illud… cáthedra fúerit* |

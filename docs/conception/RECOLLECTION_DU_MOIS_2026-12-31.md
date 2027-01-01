@@ -55,6 +55,7 @@ Durée : mots / 120 (`durees.ts`) ; saint Ignace : une heure par exercice (annot
   pas à la récollection, qui se règle sur sa page.
 - Le mécanisme est celui des cases de « Choisir mes prières » (`reponses.ts`, un seul `avant`, pour les deux familles de clés). Aucune case ne
   range la récollection (`DEMANDEES`, `choix.ts`) et aucune ne l'écarte : elle garde son bouton, quel que soit le temps choisi.
+- Jour noté « Malade ou en voyage » (`treve.ts`) : l'encadré ne paraît pas, même si l'on affiche plus de prières ce jour-là. Le jour choisi reste.
 
 ## 5. Unicité
 

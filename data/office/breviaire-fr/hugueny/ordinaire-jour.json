@@ -421,7 +421,13 @@
    "heure": "laudes",
    "fr": "℣. Revenez, Seigneur.. à quand donc (ce retour) ?",
    "page": "XL",
-   "lecture": "deux points de suite après « Seigneur » à l'impression"
+   "lecture": "deux points de suite après « Seigneur » à l'impression",
+   "a_l_ecran": [
+    [
+     "Seigneur..",
+     "Seigneur..."
+    ]
+   ]
   },
   {
    "la_sha1": "dd78b3772d60",
@@ -1174,7 +1180,13 @@
    "heure": "sexte",
    "fr": "Recteur puissant, Dieu de vérité\nqui régles la succession des choses\nde splendeur, illumines le matin\net de feux, le milieu du jour.",
    "page": "LXIX",
-   "lecture": "« régles » à l'impression"
+   "lecture": "« régles » à l'impression",
+   "a_l_ecran": [
+    [
+     "régles",
+     "règles"
+    ]
+   ]
   },
   {
    "la_sha1": "5cd256ade5ca",
@@ -1458,7 +1470,13 @@
    "heure": "sexte",
    "fr": "Le Christ est ressuscité d'entre les morts, prémisse de ceux qui dorment ; car c'est bien par l'homme qu'est venue la mort, et par l'homme aussi la résurrection des morts. Et de même qu'en Adam tous sont morts, ainsi dans le Christ, tous seront vivifiés.",
    "page": "LXXIV",
-   "lecture": "« prémisse » à l'impression, pour « prémices »"
+   "lecture": "« prémisse » à l'impression, pour « prémices »",
+   "a_l_ecran": [
+    [
+     "prémisse",
+     "prémices"
+    ]
+   ]
   },
   {
    "la_sha1": "f82711f091a3",
@@ -2022,7 +2040,13 @@
    "heure": "vêpres",
    "fr": "Fais-nous ce don, heureuse Trinité\naccorde-nous, o très simple Unité\nque fructueux soit aux tiens,\nle service de leurs jeûnes.",
    "page": "LXXXVI",
-   "lecture": "« o » sans accent à l'impression"
+   "lecture": "« o » sans accent à l'impression",
+   "a_l_ecran": [
+    [
+     "o très simple",
+     "ô très simple"
+    ]
+   ]
   },
   {
    "la_sha1": "225f06086987",
@@ -2122,7 +2146,13 @@
    "heure": "vêpres",
    "fr": "Pour le royal festin de l'Agneau\nde robes blanches revêtues,\naprès la Mer Rouge passée,\noffrons nos chants au Christ prince,",
    "page": "LXXXIX",
-   "lecture": "« revêtues » à l'impression"
+   "lecture": "« revêtues » à l'impression",
+   "a_l_ecran": [
+    [
+     "revêtues",
+     "revêtus"
+    ]
+   ]
   },
   {
    "la_sha1": "e36071a1c5d1",
@@ -2208,7 +2238,13 @@
    "heure": "vêpres",
    "fr": "℟. Mais délivrez nous du mal.",
    "page": "XCIII",
-   "lecture": "« délivrez nous » sans trait d'union à l'impression"
+   "lecture": "« délivrez nous » sans trait d'union à l'impression",
+   "a_l_ecran": [
+    [
+     "délivrez nous",
+     "délivrez-nous"
+    ]
+   ]
   },
   {
    "la_sha1": "a355652c4d12",
@@ -2300,7 +2336,13 @@
    "heure": "vêpres",
    "fr": "℣. Seigneur gardez sauf, le roi.",
    "page": "XCIV",
-   "lecture": "virgule après « sauf » à l'impression"
+   "lecture": "virgule après « sauf » à l'impression",
+   "a_l_ecran": [
+    [
+     "Seigneur gardez sauf, le roi",
+     "Seigneur, gardez sauf le roi"
+    ]
+   ]
   },
   {
    "la_sha1": "fd4bef21f46c",
@@ -2399,7 +2441,13 @@
    "heure": "vêpres",
    "fr": "℟. Gardez, saufs, mon Dieu, vos serviteurs confiants en vous.",
    "page": "XCV",
-   "lecture": "virgule après « Gardez » à l'impression"
+   "lecture": "virgule après « Gardez » à l'impression",
+   "a_l_ecran": [
+    [
+     "Gardez, saufs, mon Dieu",
+     "Gardez saufs, mon Dieu"
+    ]
+   ]
   },
   {
    "la_sha1": "37976085bbcc",

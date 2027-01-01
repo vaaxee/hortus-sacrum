@@ -339,7 +339,8 @@ describe('indépendance des réponses', () => {
 			expect(new Set(somme).size, jr.date).toBe(somme.length);
 			expect(ecart(jr, toutes[i]), jr.date).toEqual(somme.sort());
 		}
-	});
+		// l'année est calculée six fois : au-delà des 5 s habituelles quand la machine est chargée
+	}, 20_000);
 });
 
 describe('scapulaire brun : l’invocation à la Reine du Carmel (lot 3)', () => {

@@ -307,8 +307,16 @@ export function appliquerChoix(reglages: ReglageProgramme[] = [], reponses?: Rep
 
 /** Les deux cases qui écartent une pratique du plan. */
 export const estDuPlan = (cle: string) => cle === cleDuChoix('longues') || cle === cleDuChoix('neuvaines');
-/** Cette pratique du plan de l'année est-elle écartée par une case ? Jamais une pratique ajoutée à la main. */
+/** Les deux pratiques que « Mon jardin » calcule à la date de la personne (jardin.ts) : clés du plan, sans année. */
+export const PREPARATION = 'plan:preparation-a-la-consecration-de-montfort';
+export const CONSECRATION = 'plan:consecration-a-jesus-par-marie-renouvellement';
+export const suitLeJardin = (id: string): boolean => id === PREPARATION || id === CONSECRATION;
+/**
+ * Cette pratique du plan de l'année est-elle écartée par une case ? Jamais une pratique ajoutée à la main, ni celles du
+ * jardin : la personne en a choisi la date exprès, et c'est sa page qui les montre ou les retire.
+ */
 export function planEcarte(id: string, reponses?: Reponses): boolean {
+	if (suitLeJardin(id)) return false;
 	const cle = /^plan:(?:\d{4}:)?(.+)$/.exec(id)?.[1];
 	return !!cle && reponses?.[cleDuChoix(LONGUES.includes(cle) ? 'longues' : 'neuvaines')] === 'non';
 }

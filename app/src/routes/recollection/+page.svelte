@@ -70,7 +70,9 @@
 				La prochaine : <strong>{jourLong(suite.date)}</strong>.<br />
 				<em>{suite.exercice.titre}</em>
 			</p>
-			<p class="aide">La veille au soir et le jour même, un encadré paraît en haut d’Aujourd’hui.</p>
+			<p class="aide">
+				La veille au soir et le jour même, un encadré paraît en haut d’Aujourd’hui ; malade ou en voyage, il ne paraît pas.
+			</p>
 		{/if}
 	</section>
 

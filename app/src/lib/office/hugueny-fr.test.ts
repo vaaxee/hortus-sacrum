@@ -88,6 +88,75 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
+describe('coquilles du livre : quarante corrigées à l’écran (accords du 1er janvier 2027), gardées dans la donnée', () => {
+	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
+	const COQUILLES: [string, string, string][] = [
+		['notre puissance', 'votre puissance', '245'],
+		['bienheureuse Claire votre Martyre', 'bienheureuse Claire votre Vierge', '[172]-[173]'],
+		['prémisse', 'prémices', 'LXXIV'],
+		['revêtues', 'revêtus', 'LXXXIX'],
+		['abreuvée', 'abreuvé', '[67]'],
+		['Régnant de tous', 'Régnant dans tous', '94'],
+		['régles', 'règles', 'LXIX'],
+		['Règnant', 'Régnant', '55'],
+		['rengaîne', 'rengaine', '21'],
+		['convoîté', 'convoité', '[157]'],
+		['célèbrerai', 'célébrerai', '[188]'],
+		['croyez-en la', 'croyez en la', '[12]'],
+		['toute entière', 'tout entière', '[17],[140],[230]'],
+		['o très simple', 'ô très simple', 'LXXXVI'],
+		['Fais nous', 'Fais-nous', '55'],
+		['délivrez nous', 'délivrez-nous', 'XCIII'],
+		['Seigneur gardez sauf, le roi', 'Seigneur, gardez sauf le roi', 'XCIV'],
+		['Gardez, saufs, mon Dieu', 'Gardez saufs, mon Dieu', 'XCV'],
+		['Seigneur..', 'Seigneur...', 'XL'],
+		['« Par nos péchés', 'Par nos péchés', 'XV'],
+		['nous te bénissons', 'nous te bénissons ;', 'XXVIII'],
+		// Propre du temps, Carême et Passion : fascicule, page
+		['hairas', 'haïras', 'V, 37'],
+		['pas hair les', 'pas haïr les', 'V, 38'],
+		['bienvaillance', 'bienveillance', 'V, 41'],
+		["d'ariver", "d'arriver", 'V, 42'],
+		['ténebres', 'ténèbres', 'V, 50'],
+		['biens-aimés', 'bien-aimés', 'V, 52 et 92'],
+		["S l'on", "Si l'on", 'V, 65'],
+		['cobombe', 'colombe', 'V, 72'],
+		['pour gué-les Tyriens', 'pour guérir les Tyriens', 'V, 78'],
+		['semble-il', 'semble-t-il', 'V, 100'],
+		['pourpre de byssus', 'pourpre et de byssus', 'V, 127'],
+		['Voici ce dit', 'Voici ce que dit', 'VI, 8'],
+		['ténètres', 'ténèbres', 'VI, 47'],
+		['Église toute entière', 'Église tout entière', 'VI, 60'],
+		['Jésus Christ a particulièrement', 'Jésus-Christ a particulièrement', 'VI, 78'],
+		['toux ceux', 'tous ceux', 'VI, 98'],
+		['espérent', 'espèrent', 'VI, 98'],
+		['frappe ceux qui entrent', 'frappent ceux qui entrent', 'VI, 112'],
+		['avaient été aussi la chaire', 'avait été aussi la chaire', 'VI, 176']
+	];
+	/** Même coquille, trouvée depuis (Passion, p. 60) : montrée comme imprimée tant que l'accord n'est pas donné. */
+	const montre = JSON.stringify(heures);
+	const imprime = pieces.map((p) => p.fr).join('\n');
+	it.each(COQUILLES)('« %s » → « %s » (p. %s)', (a, b) => {
+		expect(montre).toContain(b);
+		expect(imprime).toContain(a.replace('Claire', 'N.'));
+		if (!b.startsWith(a)) expect(montre).not.toContain(a);
+	});
+
+	it('elles seules : hors des noms de saints, rien d’autre n’est changé à l’écran', () => {
+		const changees = pieces.filter((p) =>
+			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
+		);
+		expect(changees).toHaveLength(45);
+		for (const p of pieces.filter((x) => !changees.includes(x) && x.a_l_ecran)) expect(p.fr).toMatch(/N\.|\(/);
+	});
+
+	it('« roi de gloire », au Te Deum, reste sans signe final : celui qui est tombé n’est pas certain', () => {
+		expect(pieces.find((p) => p.la.startsWith('Tu Rex glóriæ'))?.a_l_ecran).toBeUndefined();
+	});
+
+	it('sainte Sabine reste martyre, comme en latin', () => expect(montre).toContain('bienheureuse Sabine votre Martyre'));
+});
+
 describe('toute l’année 2026-2027', () => {
 	const NOMS = ['matines', 'laudes', 'prime', 'tierce', 'sexte', 'none', 'vêpres', 'complies'];
 	const ecarts: string[] = [];

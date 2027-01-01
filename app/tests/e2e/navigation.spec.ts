@@ -15,6 +15,7 @@ const PAGES = [
 	{ nom: 'Mes consécrations', chemin: '/profil/moi/consecrations' },
 	{ nom: 'Vos réponses', chemin: '/profil/moi/reponses' },
 	{ nom: 'Mon tempérament', chemin: '/profil/moi/temperament' },
+	{ nom: 'Mon jardin', chemin: '/jardin' },
 	{ nom: 'Mes prières', chemin: '/profil/prieres' },
 	{ nom: 'Choisir mes prières', chemin: '/profil/prieres/choisir' },
 	{ nom: 'Mes couronnes', chemin: '/profil/prieres/couronnes' },
