@@ -202,7 +202,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 		if (e.page) {
 			const ligne: Ligne & Hote = {
 				id: e.id,
-				titre: e.titre,
+				titre: e.titres?.find((t) => vaut(t.quand, j))?.titre ?? e.titre,
 				moment: e.page.moment,
 				ordre: e.page.ordre,
 				...(e.page.heures && { heures: e.page.heures }),
