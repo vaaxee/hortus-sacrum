@@ -255,6 +255,8 @@ export interface Manifeste {
 const JOUR = 'jour';
 /** Rangs déjà donnés aux textes qui restent à livrer (meta, le temps de la livraison) : la liste garde l'ordre du fichier. */
 const RANGS = 'sources-rangs';
+/** Cet appareil a déjà eu toutes les prières une fois (meta) : des nouveautés qui tardent ne le ramènent pas à une première visite. */
+const SERVI = 'sources-entieres';
 const SANS_LIVRET = 'Le livret n’est pas encore sur cet appareil';
 
 /**
@@ -286,7 +288,11 @@ async function amorcerSources(quoi: 'jour' | 'suite', fetchFn: typeof fetch): Pr
 	const manifeste = (await rep.json()) as Manifeste;
 	const reste = resteALivrer(manifeste.pieces, await lireMeta<string[]>('sources', []), await lireMeta('revisions', {}));
 	const noms = new Set(reste.map((id) => manifeste.lot[id]).filter((l) => quoi === 'suite' || l === JOUR));
-	if (!noms.size) return;
+	if (!noms.size) {
+		// rien n'est plus annoncé : un texte attendu, puis retiré des livraisons, n'est plus en route
+		if (quoi === 'suite') await db.meta.delete(RANGS);
+		return;
+	}
 	const manques: unknown[] = [];
 	const lus = await Promise.all(
 		[...noms].map(async (nom) => {
@@ -301,12 +307,15 @@ async function amorcerSources(quoi: 'jour' | 'suite', fetchFn: typeof fetch): Pr
 		})
 	);
 	const pieces = lus.flat();
-	if (pieces.length) await ranger(pieces, manifeste);
+	if (pieces.length || quoi === 'suite') await ranger(pieces, manifeste);
 	if (manques.length) throw manques[0];
 }
 
 /** Écrit en base les textes livrés qui manquent, et les corrections de ceux qui y sont. */
-async function ranger(pieces: PieceLivree[], manifeste: Manifeste): Promise<void> {
+async function ranger(lues: PieceLivree[], manifeste: Manifeste): Promise<void> {
+	// une mise en ligne a pu passer entre le manifeste et le lot : un texte qu'il n'annonce pas n'a ni rang ni suivi ; il n'est pas
+	// tenu pour livré, et le prochain manifeste l'amènera
+	const pieces = lues.filter((p) => p.id in manifeste.pieces);
 	// une seule transaction et des lectures/écritures groupées : au premier lancement, plusieurs centaines de pièces ;
 	// l'écran, qui suit la base, ne se refait qu'une fois
 	await db.transaction('rw', db.textes, db.meta, async (trans) => {
@@ -314,13 +323,17 @@ async function ranger(pieces: PieceLivree[], manifeste: Manifeste): Promise<void
 		// la base a pu être vidée pendant la lecture (changement de compte) : le livret d'abord
 		if (!(await db.meta.get('amorce'))) throw new Error(SANS_LIVRET);
 		await reviser(pieces as (Texte & { revision?: number })[]);
-		const livres = new Set(await lireMeta<string[]>('sources', []));
+		const recus = await lireMeta<string[] | undefined>('sources', undefined);
+		const livres = new Set(recus ?? []);
+		const attendus = Object.keys(manifeste.pieces).filter((id) => !livres.has(id));
+		if (!attendus.length) return void (await db.meta.delete(RANGS));
 		const nouveaux = pieces.filter((p) => !livres.has(p.id));
-		if (!nouveaux.length) return;
 		// le rang de tous les textes attendus se décide au premier lot, dans l'ordre du manifeste
 		const rangs = await lireMeta<Record<string, number>>(RANGS, {});
+		if (recus && !Object.keys(rangs).length) await db.meta.put({ cle: SERVI, valeur: true });
+		for (const id of Object.keys(rangs)) if (!(id in manifeste.pieces)) delete rangs[id];
 		let ordre = Math.max((await db.textes.orderBy('ordre').last())?.ordre ?? 0, ...Object.values(rangs)) + 1;
-		for (const id of Object.keys(manifeste.pieces)) if (!livres.has(id) && !(id in rangs)) rangs[id] = ordre++;
+		for (const id of attendus) if (!(id in rangs)) rangs[id] = ordre++;
 		const presents = await db.textes.bulkGet(nouveaux.map((p) => p.id));
 		const aEcrire: Texte[] = [];
 		nouveaux.forEach((brut, i) => {
@@ -344,8 +357,8 @@ export async function textesEnRoute(): Promise<Set<string>> {
 	const livres = new Set(await lireMeta<string[]>('sources', []));
 	return new Set(Object.keys(await lireMeta<Record<string, number>>(RANGS, {})).filter((id) => !livres.has(id)));
 }
-/** Cet appareil a-t-il reçu tous les textes annoncés ? Vrai aussi quand le réseau manque pour en chercher de nouveaux. */
-export const toutEstLa = async () => !!(await db.meta.get('sources')) && !(await textesEnRoute()).size;
+/** Cet appareil a-t-il déjà eu toutes les prières ? Vrai aussi quand des nouveautés, annoncées depuis, tardent à arriver. */
+export const toutEstLa = async () => !!(await db.meta.get(SERVI)) || (!!(await db.meta.get('sources')) && !(await textesEnRoute()).size);
 
 let suite: Promise<void> | undefined;
 /**

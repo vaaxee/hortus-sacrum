@@ -30,7 +30,7 @@ import { reunirCombats } from './examen/carnet.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
 import { META_ARCHIVE, META_BASCULE } from './programme/bascule.ts';
 import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
-import { amorcer, DEPART, livrerLaSuite, textesEnRoute } from './seed.ts';
+import { amorcer, DEPART, livrerLaSuite, textesEnRoute, toutEstLa } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
 import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
@@ -520,7 +520,7 @@ async function changerDeCompte(uid: string) {
 	} finally {
 		livraison = false;
 	}
-	await livrerLaSuite();
+	await textesLivres();
 }
 
 /** Remet en place ce qui avait été mis de côté pour ce compte. */
@@ -542,6 +542,23 @@ function echouer(e: unknown, courriel: string, quand?: string) {
 	etatSync.set({ genre: 'erreur', courriel, message: e instanceof Error ? e.message : String(e), quand });
 }
 
+/**
+ * Le compte ne rencontre que des textes livrés : une vieille copie n'y prend pas la place d'un texte en route. Faux : il manque des
+ * nouveautés à un appareil qui a déjà eu toutes les prières ; tout le reste peut partir et arriver (voir recevoir).
+ */
+async function textesLivres(): Promise<boolean> {
+	try {
+		await livrerLaSuite();
+		return true;
+	} catch (e) {
+		console.error('textes', e);
+		if (await toutEstLa()) return false;
+		throw new Error(
+			'Une partie des prières n’est pas encore arrivée sur cet appareil. Ce que vous avez noté est gardé ici, et partira dès qu’elles seront là.'
+		);
+	}
+}
+
 async function executer(s: Session) {
 	const uid = s.user.id;
 	const courriel = s.user.email ?? '';
@@ -552,8 +569,7 @@ async function executer(s: Session) {
 		if (p && p !== uid) return etatSync.set({ genre: 'choix', courriel });
 		quand = await lireMeta<string>(QUAND);
 		etatSync.set({ genre: 'en_cours', courriel, quand });
-		// le compte ne rencontre que des textes tous livrés : une vieille copie n'y prend pas la place d'un texte en route
-		await livrerLaSuite();
+		const entiers = await textesLivres();
 		await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
 		await reprendreDeCote(uid);
 		await ecarterLivraisons();
@@ -565,7 +581,7 @@ async function executer(s: Session) {
 		const rappelsAvant = JSON.stringify(await lireMeta('rappels'));
 		const servait = premiere && (await dejaServi());
 		const avaitDepart = commenceParLEssentiel();
-		const vus = await recevoir(uid, premiere);
+		const vus = await recevoir(uid, premiere, entiers);
 		if (premiere) {
 			compteServait = vus.size > 0;
 			await accorderLeDepart(vus, servait && !avaitDepart);
@@ -748,8 +764,11 @@ const PAGE = 500;
  */
 const RECUL = 60_000;
 
-/** Reçoit ce qui a changé depuis le curseur de ce compte, et l'applique. Renvoie les clés vues. */
-async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
+/**
+ * Reçoit ce qui a changé depuis le curseur de ce compte, et l'applique. Renvoie les clés vues. Textes pas `entiers` : ce que le
+ * compte dit d'un texte encore en route est laissé, et le curseur n'avance pas ; tout sera relu quand il sera là.
+ */
+async function recevoir(uid: string, premiere: boolean, entiers: boolean): Promise<Set<string>> {
 	const vus = new Set<string>();
 	const curseur = await lireMeta<string>(CURSEUR + uid);
 	let depuis = new Date(Math.max(0, instant(curseur) - RECUL)).toISOString();
@@ -757,6 +776,7 @@ async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
 	// un document réécrit pendant la lecture n'en décale donc pas d'autres
 	let passes = 0;
 	const orphelins: Distant[] = [];
+	const enRoute = entiers ? new Set<string>() : await textesEnRoute();
 	for (;;) {
 		const { data, error } = await supabase()
 			.from('documents')
@@ -770,7 +790,12 @@ async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
 		const lignes = (data ?? []) as Distant[];
 		if (!lignes.length) break;
 		for (const r of lignes) vus.add(`${r.collection}:${r.id}`);
-		orphelins.push(...(await appliquer(lignes, premiere)));
+		orphelins.push(
+			...(await appliquer(
+				lignes.filter((r) => r.collection !== 'textes' || !enRoute.has(r.id)),
+				premiere
+			))
+		);
 		const fin = lignes[lignes.length - 1].maj_serveur;
 		const deLaFin = lignes.filter((r) => r.maj_serveur === fin).length;
 		passes = fin === depuis ? passes + deLaFin : deLaFin;
@@ -779,6 +804,7 @@ async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
 	}
 	await rendreOrphelins(orphelins);
 	// le curseur n'avance qu'une fois tout reçu
+	if (!entiers) return vus;
 	if (vus.size) await db.meta.put({ cle: CURSEUR + uid, valeur: depuis });
 	else if (!curseur) await db.meta.put({ cle: CURSEUR + uid, valeur: DEPART });
 	return vus;
