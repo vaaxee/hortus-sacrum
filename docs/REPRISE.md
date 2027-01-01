@@ -1049,8 +1049,9 @@ la date de naissance reste sur l'appareil. Décisions, modèle et points à savo
 ## Propre de France (1er janv. 2027, branche `claude/propre-de-france`)
 
 Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France, sans diocèse particulier. Le moteur le calcule
-par-dessus le calendrier universel, resté intact ; l'app ne le montre pas encore, le Bréviaire devant suivre la même date. Fêtes,
-preuves, choix à confirmer et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
+par-dessus le calendrier universel, resté intact ; l'app le montre d'office (Profil › L'application › Calendrier pour l'éteindre).
+Les heures du Bréviaire romain n'y sont pas encore : ces jours-là, l'app le dit et ne montre pas un autre office. Fêtes, preuves, choix
+confirmés et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
 
 ## Premier samedi du mois : sa ligne (1er janv. 2027, branche `claude/premier-samedi`)
 
