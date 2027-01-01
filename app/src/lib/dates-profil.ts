@@ -58,8 +58,13 @@ export async function dateDuProfil(cle: string): Promise<FetePerso | undefined> 
 	return lignes.sort((a, b) => a.mois - b.mois || a.jour - b.jour)[0];
 }
 
-/** Enregistre la date d'un sacrement (une seule ligne par sacrement) ; `null` l'ôte. Sans changement, rien n'est écrit. */
-export async function poserDate(cle: string, d: DateDuProfil | null): Promise<void> {
+/**
+ * Enregistre la date d'un sacrement (une seule ligne par sacrement) ; `null` l'ôte. Sans changement, rien n'est écrit. Une
+ * transaction : le jour, le mois et l'année se tapent vite, et chaque écriture doit voir la ligne posée par la précédente.
+ */
+export const poserDate = (cle: string, d: DateDuProfil | null): Promise<void> =>
+	db.transaction('rw', db.fetes, db.versions, () => ecrireDate(cle, d));
+async function ecrireDate(cle: string, d: DateDuProfil | null): Promise<void> {
 	const existant = await dateDuProfil(cle);
 	if (!d) {
 		if (existant) await mettreALaCorbeille('fetes', existant.id);
