@@ -671,6 +671,9 @@ async function poserReglage(id: string, valeur: unknown): Promise<void> {
 	else await db.meta.put({ cle: k, valeur });
 }
 
+/** Réglages réunis clé par clé (fusionnerReponses), à chaque rencontre. */
+const REUNIS: readonly string[] = [META_REPONSES, META_JARDIN];
+
 /** Un réglage du compte et celui fait ici avant de se connecter. */
 function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlusRecent: boolean): unknown {
 	const k = id.slice('meta:'.length);
@@ -683,7 +686,7 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 		};
 	// un compte qui a déjà renoncé à « l'essentiel d'abord » ne le reprend pas d'un appareil neuf
 	if (id === DEPART_ESSENTIEL) return distant;
-	if (k === META_REPONSES || k === META_JARDIN) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
+	if (REUNIS.includes(k)) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
 	return localPlusRecent ? local : distant;
 }
 
@@ -699,8 +702,8 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 
 			if (r.collection === REGLAGES) {
 				const distant = r.efface ? undefined : r.contenu.valeur;
-				// les réponses du profil se réunissent toujours une à une : deux appareils répondent chacun à leur question
-				if ((premiere || r.id === `meta:${META_REPONSES}`) && a && !a.efface && distant !== undefined) {
+				// les réponses du profil et les gestes du jardin se réunissent toujours un à un : deux appareils répondent chacun à leur question
+				if ((premiere || REUNIS.some((x) => r.id === `meta:${x}`)) && a && !a.efface && distant !== undefined) {
 					const v = fusionnerReglage(r.id, (a.contenu as Ligne).valeur, distant, plusRecent);
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);
