@@ -14,6 +14,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Offrande du matin : depuis le 24 déc., l'offrande pour gagner les indulgences chaque jour, une autre intention et un devoir par jour de la semaine (`docs/audits/PRIERE_DU_MATIN_2026-12-24.md`) | ordinaire | *Jardin*, p. 1-6 | livret ✔ |
 | Litanies de l'humilité, dimanche, mardi, jeudi et samedi | ordinaire | *Le petit livre des novices*, Avignon, 1873, p. 105-106 | ✔ |
 | Litanies de la bonne mort, en trois parties, lundi, mercredi et vendredi | ordinaire | Beringer 1925, t. I, n° 582, p. 310-312 | ✔ |
+| Au temps pascal, lundi, mercredi et vendredi : actes en l'honneur de la Résurrection, à la place de la bonne mort ; aux fêtes de première classe hors du Carême et dans les octaves de Noël et de la Pentecôte : litanies de l'humilité (décision du 31 déc.) | propre | M. Olier, *Œuvres complètes*, 1856, col. 229-230 | ✔ |
 | Prière du matin | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
 | Salve Regina **avec ses versets**, « le matin » | ordinaire | Beringer 1925, t. I, n° 429 (Pie VI, 5 avril 1786) | source trouvée ✔ |
 | Intentions particulières du jour | ordinaire | champ libre | — |
@@ -38,12 +39,12 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Laudate Dominum (Ps. CXVI), après chaque Angélus — **trois fois** | ordinaire | Ench. 1952, n° 25 (latin) ; Guéranger, 1911, t. III, p. 100 (français) ; pratique de sainte Mechtilde | `gueranger:laudate-dominum` ✔ |
 | Flèche d'or — **rappelée trois fois** | ordinaire | *Jardin*, p. 39 | livret ✔ |
 | Chapelet, **avec les litanies du jour à la fin** (décision du 26 déc. ; tableau plus bas) | ordinaire | — | — |
-| **Petite couronne de la sainte Vierge**, chaque jour, sur sa propre ligne après le chapelet ; à la fin, les litanies de la sainte Vierge (décision du 26 déc.) | ordinaire | Quérard, Sherbrooke, 1898, p. 253-259 ; rubrique : Montfort, *Traité*, Gaume, 1843, p. 204 | `querard1898:petite-couronne` ✔ |
+| **Petite couronne de la sainte Vierge**, chaque jour, sur sa propre ligne après le chapelet ; à la fin, les litanies de la sainte Vierge (décision du 26 déc.) | optionnelle | Quérard, Sherbrooke, 1898, p. 253-259 ; rubrique : Montfort, *Traité*, Gaume, 1843, p. 204 | `querard1898:petite-couronne` ✔ |
 | ~~Couronne du Sacré-Cœur = *Triple Couronne d'or*, chaque jour~~ : **n'est plus une ligne du jour** (décision du 31 déc.) ; les trois couronnes se disent dans l'**heure sainte du jeudi soir**, facultative, ouverte par un bouton à la fin de la dévotion du jeudi | — | *Jardin*, p. 21-25 | livret ✔ |
-| **Couronne angélique = chapelet de S. Michel, chaque jour, le matin**, sur sa propre ligne, après la prière du matin et le cordon de saint Joseph (décisions du 28 déc.) ; il n'est plus redit le mardi ; pendant la neuvaine du plan (20-28 sept.), la neuvaine annote cette ligne | ordinaire | Beringer 1925, t. I, n° 913, p. 478-479 (à la place du français du livret) ; notice repliée des promesses, révélation privée : *Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41 | `jardin:chapelet-de-saint-michel-archange` (révisé) ✔ |
+| **Couronne angélique = chapelet de S. Michel, chaque jour, le matin**, sur sa propre ligne, après la prière du matin et le cordon de saint Joseph (décisions du 28 déc.) ; il n'est plus redit le mardi ; pendant la neuvaine du plan (20-28 sept.), la neuvaine annote cette ligne | optionnelle | Beringer 1925, t. I, n° 913, p. 478-479 (à la place du français du livret) ; notice repliée des promesses, révélation privée : *Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41 | `jardin:chapelet-de-saint-michel-archange` (révisé) ✔ |
 | ~~Chapelet des Morts (Pie IX, 1873), le lundi~~ : **retiré du programme** (décision du 28 déc.) ; le texte reste dans Prières ; lui seul est retiré : le *De profundis* et la prière de sainte Gertrude restent le lundi | — | Beringer 1925, t. II | — |
 | (rotation des couronnes : formule (a), révisable) | | | |
-| 15 oraisons de sainte Brigitte (chaque jour, sans terme, sans les promesses) | ordinaire | *Jardin*, p. 43 | livret ✔ |
+| 15 oraisons de sainte Brigitte (chaque jour, sans terme, sans les promesses) | optionnelle | *Jardin*, p. 43 | livret ✔ |
 | Vendredi, 15 h : devant le Crucifix | propre | *Jardin*, p. 71 | livret ✔ |
 
 **Pièces à répéter dans la journée** : une case cochée le matin reste visible
@@ -54,6 +55,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 |---|---|---|---|
 | Examen de conscience | ordinaire | inclus dans la prière du soir du Paroissien 1890 | à recopier |
 | Prière du soir | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
+| « Jésus, doux et humble de cœur, rendez mon cœur semblable au vôtre », une fois, avant le *Sub tuum* (décision du 31 déc.) | ordinaire | Ench. 1952, n° 227, p. 146 ; français : *Thésaurisons*, n° 85 | `thesaurisons:jac-85` ✔ |
 | Sub tuum **avec les mêmes versets**, « le soir » | ordinaire | Beringer 1925, t. I, n° 429 | source trouvée ✔ |
 | Litanies du jour : **à la fin du chapelet** (décision du 26 déc.) | propre | tableau ci-dessous | ✔ |
 | Demande des dons du Saint-Esprit : **un don par jour** (dim. sagesse, lun. intelligence, mar. conseil, mer. force, jeu. science, ven. piété, sam. crainte de Dieu) | ordinaire | Beringer 1925, n° 450, « En l'honneur du Cœur affligé de Marie » (une invocation par don) | ✔ |
@@ -72,8 +74,14 @@ les litanies de la sainte Vierge chaque jour à la fin de la petite couronne. Ro
 | Mardi | Ange gardien, sainte Face, sainte Face tirée de l'Écriture |
 | Mercredi | saint Joseph |
 | Jeudi | en janvier, saint Nom ; sinon Saint-Sacrement, saint Nom |
-| Vendredi | Sacré-Cœur, Sept Douleurs, Passion, Sept Douleurs (Lefebvre) |
-| Samedi | toujours Notre-Dame des Sept Douleurs |
+| Vendredi | Sacré-Cœur, Passion : une semaine sur deux (décision du 31 déc.) |
+| Samedi | Notre-Dame des Sept Douleurs : celles du *Jardin*, celles de Lefebvre, une semaine sur deux (décision du 31 déc.) |
+
+**La fête l'emporte sur la semaine, le temps donne le ton** (décision du 31 déc., tableaux et sources :
+`docs/audits/COHERENCE_DES_JOURS_2026-12-31.md`) : chaque fête de première classe a ses litanies ; au temps pascal, le vendredi dit
+celles du Sacré-Cœur, le samedi celles de la bienheureuse Vierge (sainte Gertrude) ; à la commémoraison des morts, celles des
+fidèles défunts. Aux fêtes, la dévotion du lundi, du vendredi et
+du samedi est celle de la fête, et la bonne mort se tait le matin.
 
 Le mercredi, les sept Gloria du cordon retrouvent leurs sept invocations : on les avait ôtées parce que les litanies de saint
 Joseph les disaient sur la même page.
@@ -118,8 +126,9 @@ Chaque ligne a un rang, qui dit quand elle paraît sur Aujourd'hui selon le choi
 | Optionnelle | `supererogatoria` | « Omnia » seulement |
 
 Livrées principales : prière du matin et offrande, Angélus, chapelet, prière du soir (et les dévotions du plan de l'année) ;
-tout le reste est ordinaire. L'utilisateur change le rang de chaque ligne dans « Régler le programme » (trois boutons, retour
-au défaut) ; ce choix va dans la surcouche (`ReglageProgramme.rang`), le même champ que « l'essentiel et ce que je choisis » de
+les trois longues prières ajoutées au chapelet (petite couronne, chapelet de saint Michel, quinze oraisons de sainte Brigitte) sont **optionnelles** depuis le 31 décembre 2026 (décision de l'utilisateur, `docs/audits/USAGE_2026-12-31.md`) :
+« Omnia » les montre chaque jour comme avant, « Sine supererogatoriis » les laisse ; tout le reste est ordinaire. L'utilisateur
+change le rang de chaque ligne dans « Régler le programme » (trois boutons, retour au défaut) ; ce choix va dans la surcouche (`ReglageProgramme.rang`), le même champ que « l'essentiel et ce que je choisis » de
 « Vos réponses ». Il peut rétrograder une prière principale : l'écran le lui dit, sans l'empêcher. Les rappels à heure fixe
 suivent le rang.
 

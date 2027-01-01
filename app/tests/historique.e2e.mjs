@@ -3,6 +3,7 @@
  * sur une base qui a des données (SPEC § 11). Une base neuve ne le montre pas, car rien n'y est coché.
  *
  * Lancer, après `npm run build` :   node tests/historique.e2e.mjs
+ * L'Historique est devenu « Mon année de prière » (janv. 2027), à la même adresse : les mêmes données l'ouvrent.
  * (Playwright et Chromium doivent être installés ; le script lance lui-même `vite preview`.)
  * Sortie non nulle si l'Historique affiche une erreur ou si la page lève une exception.
  *
@@ -90,7 +91,12 @@ async function attendreServeur() {
 	throw new Error('vite preview ne répond pas');
 }
 
-const serveur = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: APP, stdio: 'ignore' });
+// vite lancé directement : par « npx », kill() n'arrêtait que npx, et le serveur resté ouvert sur l'ancienne construction
+// s'arrêtait net au passage suivant (ERR_EMPTY_RESPONSE)
+const serveur = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], {
+	cwd: APP,
+	stdio: 'ignore'
+});
 let echecs = 0;
 try {
 	await attendreServeur();
@@ -149,20 +155,20 @@ try {
 			{ timeout: 30000, polling: 500 }
 		);
 		await fabriquer(page, ops);
-		await page.goto(URL_APP + '/profil');
+		await page.goto(URL_APP + '/profil/prieres');
 		await page
-			.getByRole('link', { name: /Historique/ })
+			.getByRole('link', { name: /Mon année de prière/ })
 			.first()
 			.click();
 		// attendre la page elle-même plutôt qu'un délai fixe (2,5 s ne suffisaient pas toujours sous charge)
 		await page
-			.getByRole('heading', { name: /Historique/i })
+			.getByRole('heading', { name: /Mon année de prière/i })
 			.first()
 			.waitFor({ timeout: 15000 })
 			.catch(() => {});
 		await page.waitForTimeout(500);
 		const texte = await page.evaluate(() => document.body.innerText);
-		const ok = !/Internal Error/.test(texte) && /Historique/i.test(texte) && !erreurs.length;
+		const ok = !/Internal Error/.test(texte) && /Mon année de prière/i.test(texte) && !erreurs.length;
 		if (!ok) echecs++;
 		console.log(`${ok ? 'ok   ' : 'ÉCHEC'} ${nom}${erreurs.length ? ` — ${erreurs.join(' ; ')}` : ''}`);
 		await ctx.close();

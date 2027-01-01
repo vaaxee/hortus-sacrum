@@ -68,7 +68,8 @@
 	$effect(() => {
 		if (livresDemandes || !methode.v.length || methode.v.every(Boolean)) return;
 		livresDemandes = true;
-		fetch('/data/prieres/sources.json')
+		// nommés ici, ils sont du lot du jour (scripts/lots.mjs)
+		fetch('/data/prieres/textes/jour.json')
 			.then((r) => (r.ok ? (r.json() as Promise<{ pieces: Texte[] }>) : { pieces: [] }))
 			.then((d) => (livresMethode = d.pieces.filter((t) => METHODE.includes(t.id))))
 			.catch(() => {});
@@ -416,7 +417,8 @@
 				{/if}
 				{#if !temperament.dominante}
 					<p class="petit">
-						Indiquez votre tempérament dans <a href="/profil#temperament">le Profil</a> pour voir d’abord les examens qui répondent à ses pentes.
+						Indiquez votre tempérament dans <a href="/profil/moi/temperament">le Profil</a> pour voir d’abord les examens qui répondent à ses
+						pentes.
 					</p>
 				{:else if livres.length}
 					<h3 class="groupe">Proposés pour un tempérament {nomDuTemperament}</h3>

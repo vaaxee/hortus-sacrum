@@ -54,7 +54,8 @@ latin fait échouer le test, et demande donc une décision.
 - À saint Gabriel Archange
 - À saint Gabriel Archange
 
-Le Bréviaire romain et l'Officium parvum restent en latin, les psaumes de Fillion en regard au Bréviaire (réglage gardé tel quel) ;
+Le Bréviaire romain et l'Officium parvum restent en latin, le français sous le bouton au Bréviaire romain (replié au départ depuis le
+1er janvier 2027, quand le français d'Hugueny s'est ajouté aux psaumes de Fillion) ;
 l'Introït du jour s'ouvre en latin.
 
 ## Le français d'abord, le latin sous le bouton (98)

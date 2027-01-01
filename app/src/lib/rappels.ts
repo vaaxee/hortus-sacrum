@@ -5,21 +5,23 @@
 import { liveQuery } from 'dexie';
 import { iso, jourDu, type Jour } from './calendrier.ts';
 import { SUPABASE_URL, VAPID_PUBLIC } from './config.ts';
+import { planEcarte } from './choix.ts';
 import { db, estModifie } from './db.ts';
 import { combatDuJour, type CombatExamen } from './examen/carnet.ts';
 import { occurrenceDu } from './pratiques.ts';
+import { compterLaJournee } from './programme/avancee.ts';
 import { contenuDe } from './programme/bilan.ts';
 import { chargerProgramme } from './programme/charger.ts';
-import { compterLesCoches, decompte, lignesAuRang, rangDeLaLigne, recitationsFaites } from './programme/compte.ts';
+import { rangDeLaLigne } from './programme/compte.ts';
 import { journee } from './programme/journee.ts';
-import { etatDesLectures } from './programme/lectures.ts';
+import { lirePratiques } from './jardin.ts';
 import { datesDuProfil } from './programme/quand.ts';
-import type { Ligne, Programme, ReglageProgramme } from './programme/types.ts';
+import type { Programme, ReglageProgramme } from './programme/types.ts';
 import { garde } from './rangs.ts';
-import { lireReponses, reponsesDu, type ProfilReponses } from './reponses.ts';
+import { lireReponses, reponsesDuJour, type ProfilReponses } from './reponses.ts';
 import { seuilDu } from './seuil.ts';
 import { enumerer, longue, majuscule, plusJours, premiersMots, rangEnClair, TEXTE_FIN, texteDuSoir, titreCourt } from './rappels-textes.ts';
-import type { FetePerso, Pratique, Rang, Texte } from './types.ts';
+import type { FetePerso, Pratique, Rang } from './types.ts';
 
 /** Jours préparés d'avance : si l'app reste fermée tout ce temps, le dernier rappel invite à la rouvrir. */
 export const JOURS = 30;
@@ -109,8 +111,10 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 	const demain = plusJours(date, 1);
 	const jd = await ctx.jour(demain);
 	const formules = ctx.programme?.formules ?? [];
+	// une neuvaine ou une dévotion que l'utilisateur n'a pas prise (choix.ts) ne s'annonce pas
+	const [dites, ditesDemain] = [date, demain].map((x) => reponsesDuJour(ctx.reponses, x));
 	const pratiques = ctx.pratiques
-		.filter((p) => p.active && !p.supprimeLe)
+		.filter((p) => p.active && !p.supprimeLe && !planEcarte(p.id, dites))
 		.map((p) => ({ p, o: occurrenceDu(p, date) }))
 		.filter((x) => x.o);
 
@@ -133,7 +137,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 			reglages: ctx.reglages,
 			profil: datesDuProfil(ctx.fetes),
 			examenActif: !!combatDuJour(ctx.examens ?? [], date),
-			reponses: reponsesDu(ctx.reponses, date)
+			reponses: dites
 		});
 		const seuil = ctx.seuil?.(date) ?? 'supererogatoria';
 		for (const l of jr.lignes) {
@@ -169,7 +173,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 		if (r.premiersVendrediSamedi && dd.getDate() <= 7 && (dd.getDay() === 5 || dd.getDay() === 6))
 			veille.push(dd.getDay() === 5 ? 'premier vendredi du mois' : 'premier samedi du mois');
 		if (r.veillePratiques) {
-			for (const p of ctx.pratiques.filter((p) => p.active && !p.supprimeLe)) {
+			for (const p of ctx.pratiques.filter((p) => p.active && !p.supprimeLe && !planEcarte(p.id, ditesDemain))) {
 				const o = occurrenceDu(p, demain);
 				if (o && o.rang === 1) veille.push(`début : ${p.titre}`);
 			}
@@ -200,54 +204,12 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 	return out.sort((x, y) => x.quand.getTime() - y.quand.getTime());
 }
 
-/** Dévotions qui restent à faire ce jour-là, comptées comme sur Aujourd'hui (rang choisi compris) ; rien si l'app ne sait pas. */
-async function resteDuJour(
-	date: string,
-	b: {
-		programme: Programme | null;
-		jour?: Jour;
-		pratiques: Pratique[];
-		reglages: ReglageProgramme[];
-		fetes: FetePerso[];
-		textes: Texte[];
-		examens: CombatExamen[];
-		reponses?: ProfilReponses;
-	}
-): Promise<number | undefined> {
-	if (!b.programme || !b.textes.length) return undefined;
-	const [coches, faits] = await Promise.all([
-		db.coches.where('date').equals(date).toArray(),
-		db.faits.where('date').equals(date).toArray()
-	]);
-	const parId = new Map(b.textes.filter((t) => !t.supprimeLe).map((t) => [t.id, t.corps]));
-	const corps = (id: string) => parId.get(id);
-	const jr = journee(b.programme, {
-		jour: b.jour ?? { date },
-		pratiques: b.pratiques,
-		corps,
-		reglages: b.reglages,
-		profil: datesDuProfil(b.fetes),
-		examenActif: !!combatDuJour(b.examens, date),
-		reponses: reponsesDu(b.reponses, date)
-	});
-	const seuil = seuilDu(date);
-	const n = compterLesCoches(coches);
-	const plan = new Set(b.pratiques.map((p) => p.id));
-	const dits = new Set(faits.map((f) => f.pratiqueId));
-	const x = decompte(
-		lignesAuRang(jr, b.pratiques, seuil),
-		(l: Ligne) => recitationsFaites(l, plan, dits, n),
-		etatDesLectures(jr, n, corps)
-	);
-	return x.total - x.faits;
-}
-
 export async function contexte(): Promise<Contexte> {
 	const aujourdhui = iso(new Date());
 	const [programme, reglages, pratiques, fetes, textes, jour, examens, reponses] = await Promise.all([
 		chargerProgramme(),
 		db.programme.toArray(),
-		db.pratiques.toArray(),
+		lirePratiques(),
 		db.fetes.toArray(),
 		db.textes.toArray(),
 		jourDu(aujourdhui),
@@ -255,7 +217,7 @@ export async function contexte(): Promise<Contexte> {
 		lireReponses()
 	]);
 	const parId = new Map(textes.map((t) => [t.id, t]));
-	const n = await resteDuJour(aujourdhui, { programme, jour, pratiques, reglages, fetes, textes, examens, reponses });
+	const x = await compterLaJournee(aujourdhui, { programme, jour, pratiques, reglages, fetes, textes, examens, reponses });
 	return {
 		programme,
 		reglages,
@@ -270,7 +232,7 @@ export async function contexte(): Promise<Contexte> {
 			return t && t.origine !== 'personnel' && !t.supprimeLe && !estModifie(t) ? t.corps : undefined;
 		},
 		jour: (dt) => jourDu(dt),
-		reste: n === undefined ? undefined : { date: aujourdhui, n }
+		reste: x && { date: aujourdhui, n: x.total - x.faits }
 	};
 }
 

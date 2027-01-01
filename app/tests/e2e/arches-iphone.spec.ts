@@ -67,11 +67,29 @@ const defauts = (page: Page, racine: string) =>
 		return fautes;
 	}, racine);
 
-async function parcourir(page: Page, racine: string, ou: string) {
+/** L'arche de la première ouverture (ArcheVivante) : entière dans l'écran, à son rapport, l'œuvre au ras de son embrasure. */
+const defautsOuverture = (page: Page) =>
+	page.evaluate(() => {
+		const fautes: string[] = [];
+		const arche = document.querySelector('.porte .arche')!.getBoundingClientRect();
+		const vitre = document.querySelector('.porte .vitre')!.getBoundingClientRect();
+		const image = document.querySelector('.porte .vitre img')!.getBoundingClientRect();
+		const filet = [...document.querySelectorAll('.porte .arche > svg')].find((x) => x.checkVisibility())!.getBoundingClientRect();
+		if (Math.abs(arche.width / arche.height / (100 / 118) - 1) > 0.01) fautes.push(`rapport ${arche.width / arche.height}`);
+		if (Math.abs(filet.width - arche.width) > 0.6 || Math.abs(filet.height - arche.height) > 0.6) fautes.push('dessin décalé de l’arche');
+		if (Math.abs(vitre.left - arche.left - (arche.right - vitre.right)) > 0.6) fautes.push('embrasure décentrée');
+		for (const c of ['left', 'right', 'top', 'bottom'] as const) if (Math.abs(image[c] - vitre[c]) > 0.6) fautes.push(`œuvre : ${c}`);
+		if (arche.left < 0 || arche.top < 0 || arche.right > innerWidth) fautes.push('arche coupée');
+		const e = document.scrollingElement!;
+		if (e.scrollWidth > e.clientWidth) fautes.push(`page élargie de ${e.scrollWidth - e.clientWidth}`);
+		return fautes;
+	});
+
+async function parcourir(page: Page, racine: string, ou: string, mesurer = () => defauts(page, racine)) {
 	for (const [width, height, texte] of TAILLES) {
 		await page.setViewportSize({ width, height });
 		await page.evaluate((t) => document.documentElement.style.setProperty('font-size', t, 'important'), texte ?? '');
-		await expect.poll(() => defauts(page, racine), { message: `${ou}, ${width} × ${height} ${texte ?? ''}` }).toEqual([]);
+		await expect.poll(mesurer, { message: `${ou}, ${width} × ${height} ${texte ?? ''}` }).toEqual([]);
 	}
 }
 
@@ -94,8 +112,8 @@ for (const da of ['latine', 'grecque', 'francaise'])
 			test('accueil : l’arche entière, œuvre du jour ou tableau, sans chérubins', async ({ page }) => {
 				await page.clock.setFixedTime(new Date('2026-12-31T09:00:00+01:00'));
 				await page.goto('/');
-				await expect(page.locator('.porte .illustration img')).toBeVisible({ timeout: 60_000 });
-				await parcourir(page, '.porte', 'première ouverture');
+				await expect(page.locator('.porte .vitre img')).toBeVisible({ timeout: 60_000 });
+				await parcourir(page, '.porte', 'première ouverture', () => defautsOuverture(page));
 				await page.getByRole('button', { name: 'Plus tard' }).click();
 				const accueil = page.getByRole('dialog', { name: 'Accueil' });
 				await expect(accueil.locator('.illustration img')).toBeVisible({ timeout: 60_000 });
@@ -114,7 +132,8 @@ for (const da of ['latine', 'grecque', 'francaise'])
 				await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
 				for (const chemin of PAGES) {
 					await page.goto(chemin);
-					await expect(page.locator('.illustration img').first()).toBeVisible({ timeout: 60_000 });
+					// la première visible : en latin seul, l'Office garde masquée au téléphone l'image de la page de gauche
+					await expect(page.locator('.illustration img').filter({ visible: true }).first()).toBeVisible({ timeout: 60_000 });
 					await parcourir(page, 'main', chemin);
 				}
 			});

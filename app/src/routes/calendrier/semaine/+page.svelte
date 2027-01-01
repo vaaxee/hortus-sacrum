@@ -3,6 +3,7 @@
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { aDeLOr, classe, iso, jourDu, LEGENDE_DE_L_OR, noteDuReport, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
+	import { lirePratiques } from '#lib/jardin.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
@@ -21,7 +22,7 @@
 	$effect(() => {
 		Promise.all(dates.map((d) => jourDu(d))).then((j) => (jours = j));
 	});
-	const pratiques = vivant(() => db.pratiques.toArray(), [] as Pratique[]);
+	const pratiques = vivant(() => lirePratiques(), [] as Pratique[]);
 	const fetes = vivant(() => db.fetes.toArray(), [] as FetePerso[]);
 
 	// filtres (SPEC §1) : ce que l'on veut voir sous chaque jour

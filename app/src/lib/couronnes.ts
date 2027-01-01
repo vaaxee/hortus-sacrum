@@ -375,9 +375,10 @@ export async function enCoursDeLaBase(aujourdhui: string): Promise<EnCours[]> {
 }
 async function donneesDeLaBase(aujourdhui: string): Promise<Parameters<typeof couronnes>[0]> {
 	const { db } = await import('./db.ts');
+	const { lirePratiques } = await import('./jardin.ts');
 	const { chargerProgramme } = await import('./programme/charger.ts');
 	const [pratiques, faits, ancienne, coches, programme, reglages] = await Promise.all([
-		db.pratiques.toArray(),
+		lirePratiques(),
 		db.faits.toArray(),
 		db.liste.toArray(),
 		db.coches.toArray(),

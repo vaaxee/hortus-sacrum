@@ -7,7 +7,9 @@
  *   1. reçoit ce qui a changé sur le serveur depuis la dernière fois ;
  *   2. envoie la file d'envoi.
  * Conflits : le plus récent l'emporte, le serveur gardant toujours la dernière version ; sans écriture en attente ici,
- * c'est donc lui qui a raison. Les suppressions se propagent.
+ * c'est donc lui qui a raison. Les suppressions se propagent. La version perdante d'un texte va dans l'historique ; deux
+ * versions d'une note libre s'ajoutent (notes-libres.ts) ; deux listes se réunissent. Pour distinguer un conflit d'une simple
+ * suite, chaque attente retient les versions que le serveur peut avoir et dont elle descend (`connues`).
  *
  * Seul part au serveur ce que l'utilisateur a changé ou créé : les textes livrés jamais touchés n'y vont pas, et une
  * vieille copie revenue du compte ne remplace pas une livraison plus récente (sync-fusion.ts).
@@ -21,14 +23,18 @@ import { get, writable } from 'svelte/store';
 import { direction, eglise, lireDirection, reglerBascule, revoirTheme, theme, type Theme } from './apparence.ts';
 import { iso } from './calendrier.ts';
 import { SUPABASE_CLE, SUPABASE_URL } from './config.ts';
-import { db, mettreALaCorbeille, pareil } from './db.ts';
+import { contenu, db, mettreALaCorbeille, pareil, sansEnvoi, textesDe, versions } from './db.ts';
+import { mettreIntentionDeCote, poserIntentionEnAttente, reprendreBrouillons, reprendreIntentionDeCote } from './brouillons.ts';
+import { lireIntentions } from './intentions.ts';
 import { habitsActifs } from './habits.ts';
+import { reunirCombats } from './examen/carnet.ts';
+import { fondre, noteLibre } from './notes-libres.ts';
 import { META_ARCHIVE, META_BASCULE } from './programme/bascule.ts';
 import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
-import { amorcer, DEPART } from './seed.ts';
+import { amorcer, DEPART, livrerLaSuite, textesEnRoute, toutEstLa } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
-import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
+import { fusionnerReponses, META_JARDIN, META_REPONSES, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
 
@@ -68,14 +74,20 @@ interface Attente {
 	contenu: unknown;
 	/** Date du changement ; absente des entrées notées par les versions d'avant le 26 déc. 2026. */
 	quand?: string;
+	/**
+	 * Versions dont celle-ci descend. La première est celle d'avant, commune au compte (null : créé ici) ; les suivantes sont
+	 * parties sans réponse du serveur. Absentes : on ne sait pas.
+	 */
+	connues?: unknown[];
 }
-const entree = (collection: string, id: string, contenu: unknown, quand: string, efface = false): Attente => ({
+const entree = (collection: string, id: string, contenu: unknown, quand: string, efface = false, connues?: unknown[]): Attente => ({
 	cle: `${collection}:${id}`,
 	collection,
 	id,
 	efface,
 	contenu: efface ? null : contenu,
-	quand
+	quand,
+	...(connues && { connues })
 });
 const dateAttente = (a: Attente) => a.quand ?? (a.efface ? new Date().toISOString() : dateDe(a.contenu as Ligne));
 
@@ -99,8 +111,6 @@ const vide = (k: string, v: unknown) =>
 	(k === 'rappels' && !Object.keys(v as object).length);
 
 // ------------------------------------------------------------------ file d'envoi (hooks Dexie)
-/** Transactions de la synchronisation : ce qu'elles écrivent vient du compte, ou est mis en file par elles-mêmes. */
-const siennes = new WeakSet<Transaction>();
 /** Une livraison est en cours (changement de compte) : les objets livrés ne sont pas des écritures de l'utilisateur. */
 let livraison = false;
 
@@ -108,21 +118,99 @@ let livraison = false;
 const changements = new WeakMap<Transaction, Map<string, { collection: string; id: string; avant?: Ligne; apres?: Ligne }>>();
 
 function noter(collection: string, id: string, trans: Transaction, avant: Ligne | undefined, apres?: Ligne) {
-	if (siennes.has(trans)) return;
+	if (sansEnvoi.has(trans)) return;
 	let suivis = changements.get(trans);
 	if (!suivis) {
 		changements.set(trans, (suivis = new Map()));
 		const tous = suivis;
 		// hors de la transaction, une fois qu'elle a réussi ; un échec ne laisse rien
-		trans.on(
-			'complete',
-			() => void Dexie.ignoreTransaction(() => mettreEnFile([...tous.values()], livraison)).catch((e) => console.error(e))
-		);
+		trans.on('complete', () => {
+			const livree = livraison;
+			const depart = generation;
+			const cles = livree ? [] : [...tous.keys()];
+			for (const k of cles) aNoter.set(k, (aNoter.get(k) ?? 0) + 1);
+			garderANoter();
+			const envol = Dexie.ignoreTransaction(() => mettreEnFile([...tous.values()], livree))
+				.then(() => true)
+				.catch((e) => (console.error(e), false))
+				.then((mise) => {
+					enVol.delete(envol);
+					// la base est passée à un autre compte : ces clés n'y disent plus rien
+					if (depart !== generation) return;
+					for (const k of cles) {
+						const n = aNoter.get(k)! - 1;
+						if (n) aNoter.set(k, n);
+						else aNoter.delete(k);
+						if (!mise) manquees.set(k, new Date().toISOString());
+					}
+					garderANoter();
+				});
+			enVol.add(envol);
+		});
 	}
 	const k = `${collection}:${id}`;
 	const deja = suivis.get(k);
 	if (deja) deja.apres = apres;
 	else suivis.set(k, { collection, id, avant, apres });
+}
+
+/**
+ * Écritures faites et pas encore dans la file d'envoi : une app fermée à cet instant, ou une mémoire pleine, les laisserait sur
+ * l'appareil sans que le compte le sache. Leurs clés attendent dans `localStorage`, et sont reprises (rattraper).
+ */
+const A_NOTER = 'sync-a-noter';
+const aNoter = new Map<string, number>();
+/** Mises en file commencées et pas finies. */
+const enVol = new Set<Promise<unknown>>();
+/** Change avec le compte dont la base garde les données. */
+let generation = 0;
+/** Clé, et l'heure de l'écriture. */
+const manquees = new Map<string, string>();
+function garderANoter() {
+	const ici = new Date().toISOString();
+	const cles = [...[...aNoter.keys()].map((k) => [k, ici]), ...manquees];
+	try {
+		if (cles.length) localStorage.setItem(A_NOTER, JSON.stringify(Object.fromEntries(cles)));
+		else localStorage.removeItem(A_NOTER);
+	} catch {
+		/* stockage indisponible : elles restent en mémoire */
+	}
+}
+function relireANoter() {
+	try {
+		for (const [k, d] of Object.entries(JSON.parse(localStorage.getItem(A_NOTER) ?? '{}') as Record<string, string>)) manquees.set(k, d);
+	} catch {
+		/* rien de gardé */
+	}
+}
+
+/** Met en file, dans son état d'aujourd'hui, ce qui n'avait pas pu y entrer. */
+async function rattraper() {
+	const cles = [...manquees];
+	if (!cles.length) return;
+	await enSilence(async () => {
+		const enRoute = await textesEnRoute();
+		for (const [k, ecrite] of cles) {
+			const deja = (await db.sortie.get(k)) as Attente | undefined;
+			// à l'heure où elle a été écrite, et non à celle de la réouverture : ce qu'un autre appareil a fait depuis reste plus récent
+			const quand = deja && instant(dateAttente(deja)) > instant(ecrite) ? dateAttente(deja) : ecrite;
+			const i = k.indexOf(':');
+			const [c, id] = [k.slice(0, i), k.slice(i + 1)];
+			if (c === REGLAGES) {
+				const m = id.slice('meta:'.length);
+				const v = await lireMeta<unknown>(m);
+				await db.sortie.put(entree(c, id, { valeur: valeurDuCompte(m, v) }, quand, v === undefined, deja?.connues));
+				continue;
+			}
+			if (!(COLLECTIONS as readonly string[]).includes(c)) continue;
+			const o = NATURELLES[c] ? (await semblables(c as Collection, id))[0] : await table(c as Collection).get(id);
+			// pas encore livré ici : ce n'est pas l'utilisateur qui l'a ôté
+			if (!o && c === 'textes' && enRoute.has(id)) continue;
+			if (!o || touche(c, o)) await db.sortie.put(entree(c, id, o, quand, !o, deja?.connues));
+		}
+	});
+	for (const [k, d] of cles) if (manquees.get(k) === d) manquees.delete(k);
+	garderANoter();
 }
 
 async function mettreEnFile(suivis: { collection: string; id: string; avant?: Ligne; apres?: Ligne }[], livree: boolean) {
@@ -138,15 +226,20 @@ async function mettreEnFile(suivis: { collection: string; id: string; avant?: Li
 			if (o && !avant && vide(k, o.valeur)) continue;
 		} else o = NATURELLES[c] ? apres : await table(c as Collection).get(id);
 		if (!o) {
-			if (avant) file.push(entree(c, id, null, new Date(Math.max(Date.now(), instant(dateDe(avant)))).toISOString(), true));
+			if (avant)
+				file.push(entree(c, id, null, new Date(Math.max(Date.now(), instant(dateDe(avant)))).toISOString(), true, [nettoyer(c, avant)]));
 			continue;
 		}
 		if (avant && pareil(nettoyer(c, avant), nettoyer(c, o))) continue;
 		if (c !== REGLAGES && !touche(c, o) && (livree || (avant && !touche(c, avant)))) continue;
-		file.push(entree(c, id, o, date(o, avant)));
+		file.push(entree(c, id, o, date(o, avant), false, [avant ? nettoyer(c, avant) : null]));
 	}
 	if (!file.length) return;
-	await db.sortie.bulkPut(file);
+	await db.transaction('rw', db.sortie, async () => {
+		const deja = (await db.sortie.bulkGet(file.map((a) => a.cle))) as (Attente | undefined)[];
+		// l'attente précédente n'est pas partie : la nouvelle descend des mêmes versions
+		await db.sortie.bulkPut(file.map((a, k) => (deja[k] ? { ...a, connues: deja[k].connues } : a)));
+	});
 	planifier();
 }
 
@@ -190,7 +283,7 @@ export function installerSuivi() {
 function enSilence<T>(f: () => Promise<T>): Promise<T> {
 	// « async » compte : Dexie ne suit les attentes natives, et ne garde la transaction ouverte, que d'une fonction async
 	return db.transaction('rw', db.tables, async (trans) => {
-		siennes.add(trans);
+		sansEnvoi.add(trans);
 		return await f();
 	}) as Promise<T>;
 }
@@ -213,7 +306,10 @@ export async function releverLocaux(): Promise<void> {
 			const v = lireLocal(k, aujourdhui);
 			// les rangs d'hier ne s'effacent pas : un nouveau jour n'est pas un choix
 			releve[k] = k === 'seuil' && v === null ? avant : v;
-			if (releve[k] !== avant) file.push(entree(REGLAGES, `local:${k}`, { valeur: v }, quand));
+			if (releve[k] === avant) continue;
+			const deja = (await db.sortie.get(`${REGLAGES}:local:${k}`)) as Attente | undefined;
+			const descend = deja ? deja.connues : connus && [{ valeur: avant }];
+			file.push(entree(REGLAGES, `local:${k}`, { valeur: v }, quand, false, descend));
 		}
 		if (connus && !file.length) return false;
 		await db.meta.put({ cle: LOCAUX, valeur: releve });
@@ -227,6 +323,11 @@ export async function releverLocaux(): Promise<void> {
 async function recevoirLocal(k: string, valeur: string | null) {
 	poserLocal(k, valeur);
 	await db.meta.put({ cle: LOCAUX, valeur: { ...(await lireMeta<Locaux>(LOCAUX)), [k]: valeur } });
+	refleter(k, valeur);
+}
+
+/** L'écran suit un réglage local qui vient d'être posé (compte, sauvegarde). */
+function refleter(k: string, valeur: string | null) {
 	if (k === 'hs-theme') theme.set((valeur as Theme) ?? 'auto');
 	else if (k === 'hs-theme-heure') reglerBascule({ actif: valeur !== 'non' });
 	else if (k === 'hs-theme-soir') reglerBascule({ soir: valeur ?? '' });
@@ -235,6 +336,13 @@ async function recevoirLocal(k: string, valeur: string | null) {
 	else if (k === 'hs-da') direction.set(lireDirection(valeur));
 	else if (k === 'hs-eglise') eglise.set(valeur === 'oui');
 	else if (k === 'hs-habits') habitsActifs.set(valeur !== 'non');
+}
+
+/** L'écran suit tous les réglages locaux qu'une sauvegarde vient de poser. */
+export function refleterTout() {
+	// tout lire d'abord : refléter une heure récrit les autres dans le stockage
+	const poses = Object.keys(LOCAL_DU_COMPTE).map((k) => [k, lireLocal(k, '')] as const);
+	for (const [k, v] of poses) if (!k.startsWith('seuil')) refleter(k, v);
 }
 
 // ------------------------------------------------------------------ session
@@ -283,6 +391,8 @@ async function enAttente(courriel: string) {
 
 export async function initialiserCompte() {
 	installerSuivi();
+	relireANoter();
+	rattraper().catch((e) => console.error(e));
 	releverLocaux().catch((e) => console.error(e));
 	const garde = courrielGarde();
 	if (garde) await enAttente(garde);
@@ -383,6 +493,15 @@ export async function choisir(quoi: 'emporter' | 'ouvrir'): Promise<void> {
  */
 async function changerDeCompte(uid: string) {
 	const ancien = await proprietaire(uid);
+	// ce qui n'est pas encore en file y entre, pour être mis de côté avec le reste ; ensuite, l'absence d'un objet dans la base neuve
+	// ne doit pas passer pour un effacement
+	await reprendreBrouillons();
+	await Promise.all(enVol);
+	await rattraper();
+	generation++;
+	aNoter.clear();
+	manquees.clear();
+	garderANoter();
 	await enSilence(async () => {
 		const file = await db.sortie.toArray();
 		const gardees = (await db.meta.toArray()).filter(
@@ -393,8 +512,10 @@ async function changerDeCompte(uid: string) {
 		await db.meta.bulkPut(gardees);
 		if (actif !== undefined) await db.meta.put({ cle: 'rappels', valeur: { actif } });
 		if (ancien && file.length) await db.meta.put({ cle: DE_COTE + ancien, valeur: file });
+		if (ancien) await mettreIntentionDeCote(ancien);
 		await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
 	});
+	poserIntentionEnAttente('');
 	for (const [k, v] of Object.entries(LOCAL_DU_COMPTE)) await recevoirLocal(k, v);
 	livraison = true;
 	try {
@@ -402,10 +523,12 @@ async function changerDeCompte(uid: string) {
 	} finally {
 		livraison = false;
 	}
+	await textesLivres();
 }
 
 /** Remet en place ce qui avait été mis de côté pour ce compte. */
 async function reprendreDeCote(uid: string) {
+	await reprendreIntentionDeCote(uid);
 	const file = await lireMeta<Attente[]>(DE_COTE + uid);
 	if (!file) return;
 	await enSilence(async () => {
@@ -423,15 +546,34 @@ function echouer(e: unknown, courriel: string, quand?: string) {
 	etatSync.set({ genre: 'erreur', courriel, message: e instanceof Error ? e.message : String(e), quand });
 }
 
+/**
+ * Le compte ne rencontre que des textes livrés : une vieille copie n'y prend pas la place d'un texte en route. Faux : il manque des
+ * nouveautés à un appareil qui a déjà eu toutes les prières ; tout le reste peut partir et arriver (voir recevoir).
+ */
+async function textesLivres(): Promise<boolean> {
+	try {
+		await livrerLaSuite();
+		return true;
+	} catch (e) {
+		console.error('textes', e);
+		if (await toutEstLa()) return false;
+		throw new Error(
+			'Une partie des prières n’est pas encore arrivée sur cet appareil. Ce que vous avez noté est gardé ici, et partira dès qu’elles seront là.'
+		);
+	}
+}
+
 async function executer(s: Session) {
 	const uid = s.user.id;
 	const courriel = s.user.email ?? '';
 	let quand: string | undefined;
 	try {
+		await rattraper();
 		const p = await proprietaire(uid);
 		if (p && p !== uid) return etatSync.set({ genre: 'choix', courriel });
 		quand = await lireMeta<string>(QUAND);
 		etatSync.set({ genre: 'en_cours', courriel, quand });
+		const entiers = await textesLivres();
 		await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
 		await reprendreDeCote(uid);
 		await ecarterLivraisons();
@@ -443,7 +585,7 @@ async function executer(s: Session) {
 		const rappelsAvant = JSON.stringify(await lireMeta('rappels'));
 		const servait = premiere && (await dejaServi());
 		const avaitDepart = commenceParLEssentiel();
-		const vus = await recevoir(uid, premiere);
+		const vus = await recevoir(uid, premiere, entiers);
 		if (premiere) {
 			compteServait = vus.size > 0;
 			await accorderLeDepart(vus, servait && !avaitDepart);
@@ -454,7 +596,14 @@ async function executer(s: Session) {
 			await reprendreAncienneListe(vus);
 		}
 		if (premiere) for (const id of fetesEnDouble((await db.fetes.toArray()) as unknown as Ligne[])) await mettreALaCorbeille('fetes', id);
-		await envoyer(uid);
+		// refusé : un autre appareil a écrit plus récent entre la lecture et l'envoi ; il rend sa
+		// version, on l'accorde avec celle d'ici, et on renvoie
+		let refus = await envoyer(uid);
+		for (let essai = 0; refus.length && essai < 3; essai++) {
+			await rendreOrphelins(await appliquer(refus, false));
+			refus = await envoyer(uid);
+		}
+		if (refus.length) throw new Error('Un autre appareil écrit en même temps : l’envoi reprendra.');
 		quand = new Date().toISOString();
 		await db.meta.bulkPut([
 			{ cle: DEJA + uid, valeur: true },
@@ -475,7 +624,14 @@ export const compteDejaServi = () => compteServait;
 
 /** Cet appareil a déjà servi : quelque chose y a été noté, coché ou répondu. */
 async function dejaServi(): Promise<boolean> {
-	return !!((await db.fetes.count()) || (await db.coches.count()) || (await db.notes.count()) || (await db.meta.get(META_REPONSES)));
+	return !!(
+		(await db.fetes.count()) ||
+		(await db.coches.count()) ||
+		(await db.notes.count()) ||
+		(await lireIntentions()).length ||
+		(await db.meta.get(META_REPONSES)) ||
+		(await db.meta.get(META_JARDIN))
+	);
 }
 
 const DEPART_ESSENTIEL = 'local:seuil-depart';
@@ -530,25 +686,33 @@ async function ecarterLivraisons() {
 }
 
 const LOT = 200;
-async function envoyer(user_id: string) {
+/** Envoie la file ; renvoie les versions que le serveur a gardées, plus récentes que les nôtres, qui restent alors en file. */
+async function envoyer(user_id: string): Promise<Distant[]> {
 	const file = (await db.sortie.toArray()) as Attente[];
-	await envoyerLots(
+	const refus = await envoyerLots(
 		user_id,
 		file.filter((a) => a.collection !== REGLAGES)
 	);
 	try {
-		await envoyerLots(
-			user_id,
-			file.filter((a) => a.collection === REGLAGES)
+		refus.push(
+			...(await envoyerLots(
+				user_id,
+				file.filter((a) => a.collection === REGLAGES)
+			))
 		);
 	} catch (e) {
 		// serveur qui n'accepte pas encore cette collection (migration du 26 déc. 2026) : les réglages attendent en file,
 		// sans retenir le reste
 		if ((e as { code?: string }).code !== '23514') throw e;
 	}
+	return refus;
 }
 
-async function envoyerLots(user_id: string, file: Attente[]) {
+const memeEnvoi = (a: Attente | undefined, b: Attente) =>
+	!!a && a.quand === b.quand && a.efface === b.efface && pareil(a.contenu, b.contenu);
+
+async function envoyerLots(user_id: string, file: Attente[]): Promise<Distant[]> {
+	const refus: Distant[] = [];
 	for (let i = 0; i < file.length; i += LOT) {
 		const lot = file.slice(i, i + LOT);
 		const lignes = lot.map((a) => ({
@@ -559,14 +723,40 @@ async function envoyerLots(user_id: string, file: Attente[]) {
 			modifie_le: dateAttente(a),
 			efface: a.efface
 		}));
-		const { error } = await supabase().from('documents').upsert(lignes, { onConflict: 'user_id,collection,id' });
+		// noté avant de partir : si la réponse se perd, on saura que cette version, sur le serveur, vient d'ici
+		await db.transaction('rw', db.sortie, async () => {
+			const actuels = (await db.sortie.bulkGet(lot.map((a) => a.cle))) as (Attente | undefined)[];
+			const notes = lot.flatMap((a, k) => {
+				const [x, envoi] = [actuels[k], lignes[k].contenu];
+				if (!x?.connues || a.efface || pareil(x.connues.at(-1), envoi)) return [];
+				return [{ ...x, connues: [x.connues[0], ...x.connues.slice(1).slice(-4), envoi] }];
+			});
+			await db.sortie.bulkPut(notes);
+		});
+		const { data, error } = await supabase()
+			.from('documents')
+			.upsert(lignes, { onConflict: 'user_id,collection,id' })
+			.select('collection,id,contenu,modifie_le,efface,maj_serveur');
 		if (error) throw Object.assign(new Error(error.message), { code: error.code });
+		const la = new Map(((data ?? []) as Distant[]).map((r) => [`${r.collection}:${r.id}`, r]));
+		const refuse = (a: Attente, k: number) => instant(la.get(a.cle)?.modifie_le) > instant(lignes[k].modifie_le);
+		const pris = lot.filter((a, k) => !refuse(a, k));
+		refus.push(...lot.filter(refuse).map((a) => la.get(a.cle)!));
 		// on ne retire de la file que ce qui n'a pas été réécrit entre-temps
 		await db.transaction('rw', db.sortie, async () => {
-			const actuels = await db.sortie.bulkGet(lot.map((a) => a.cle));
-			await db.sortie.bulkDelete(lot.filter((a, k) => JSON.stringify(actuels[k]) === JSON.stringify(a)).map((a) => a.cle));
+			const actuels = (await db.sortie.bulkGet(pris.map((a) => a.cle))) as (Attente | undefined)[];
+			await db.sortie.bulkDelete(pris.filter((a, k) => memeEnvoi(actuels[k], a)).map((a) => a.cle));
+			// récrit pendant l'envoi : la nouvelle version descend de celle que le serveur vient de prendre
+			await db.sortie.bulkPut(
+				pris.flatMap((a, k) =>
+					actuels[k] && !memeEnvoi(actuels[k], a)
+						? [{ ...actuels[k], connues: [a.efface ? null : nettoyer(a.collection, a.contenu as Ligne)] }]
+						: []
+				)
+			);
 		});
 	}
+	return refus;
 }
 
 interface Distant {
@@ -585,8 +775,11 @@ const PAGE = 500;
  */
 const RECUL = 60_000;
 
-/** Reçoit ce qui a changé depuis le curseur de ce compte, et l'applique. Renvoie les clés vues. */
-async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
+/**
+ * Reçoit ce qui a changé depuis le curseur de ce compte, et l'applique. Renvoie les clés vues. Textes pas `entiers` : ce que le
+ * compte dit d'un texte encore en route est laissé, et le curseur n'avance pas ; tout sera relu quand il sera là.
+ */
+async function recevoir(uid: string, premiere: boolean, entiers: boolean): Promise<Set<string>> {
 	const vus = new Set<string>();
 	const curseur = await lireMeta<string>(CURSEUR + uid);
 	let depuis = new Date(Math.max(0, instant(curseur) - RECUL)).toISOString();
@@ -594,6 +787,7 @@ async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
 	// un document réécrit pendant la lecture n'en décale donc pas d'autres
 	let passes = 0;
 	const orphelins: Distant[] = [];
+	const enRoute = entiers ? new Set<string>() : await textesEnRoute();
 	for (;;) {
 		const { data, error } = await supabase()
 			.from('documents')
@@ -607,7 +801,12 @@ async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
 		const lignes = (data ?? []) as Distant[];
 		if (!lignes.length) break;
 		for (const r of lignes) vus.add(`${r.collection}:${r.id}`);
-		orphelins.push(...(await appliquer(lignes, premiere)));
+		orphelins.push(
+			...(await appliquer(
+				lignes.filter((r) => r.collection !== 'textes' || !enRoute.has(r.id)),
+				premiere
+			))
+		);
 		const fin = lignes[lignes.length - 1].maj_serveur;
 		const deLaFin = lignes.filter((r) => r.maj_serveur === fin).length;
 		passes = fin === depuis ? passes + deLaFin : deLaFin;
@@ -616,6 +815,7 @@ async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
 	}
 	await rendreOrphelins(orphelins);
 	// le curseur n'avance qu'une fois tout reçu
+	if (!entiers) return vus;
 	if (vus.size) await db.meta.put({ cle: CURSEUR + uid, valeur: depuis });
 	else if (!curseur) await db.meta.put({ cle: CURSEUR + uid, valeur: DEPART });
 	return vus;
@@ -664,10 +864,35 @@ async function poserReglage(id: string, valeur: unknown): Promise<void> {
 	else await db.meta.put({ cle: k, valeur });
 }
 
+const estListe = (id: string) => id.startsWith('meta:') && META_LISTES.includes(id.slice('meta:'.length));
+/** Deux listes changées chacune de son côté depuis `base` : ce que l'une ou l'autre a ôté reste ôté, ce qu'elles ont ajouté reste. */
+function reunir(distant: unknown[], local: unknown[], base: unknown[]): unknown[] {
+	const reste = distant.filter((x) => local.includes(x) || !base.includes(x));
+	return [...new Set([...reste, ...local.filter((x) => !base.includes(x))])];
+}
+
+/**
+ * La version commune la plus récente. La première est sûre ; une suivante, partie sans réponse, l'est si le compte a tout ce
+ * qu'elle portait : l'autre appareil l'avait donc recue avant d'écrire.
+ */
+function baseDe(collection: string, id: string, connues: unknown[], distant: Ligne): Ligne | undefined {
+	const portee = (o: Ligne): unknown[] | null =>
+		collection === 'notes'
+			? String(o.corps ?? '').split('\n')
+			: collection === 'examens'
+				? Object.entries((o.comptes ?? {}) as Ligne)
+				: collection === REGLAGES && estListe(id) && Array.isArray(o.valeur)
+					? o.valeur
+					: null;
+	const la = portee(distant);
+	const recue = (x: unknown) => !!x && !!la && !!portee(x as Ligne)?.every((l) => la.some((m) => pareil(l, m)));
+	return (connues.slice(1).reverse().find(recue) ?? connues[0] ?? undefined) as Ligne | undefined;
+}
+
 /** Un réglage du compte et celui fait ici avant de se connecter. */
 function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlusRecent: boolean): unknown {
 	const k = id.slice('meta:'.length);
-	if (id.startsWith('meta:') && META_LISTES.includes(k)) return [...new Set([...(distant as unknown[]), ...(local as unknown[])])];
+	if (estListe(id)) return [...new Set([...(distant as unknown[]), ...(local as unknown[])])];
 	// seules les heures changées ici comptent : accepter les rappels sur une app neuve pose les heures d'usage
 	if (k === 'rappels')
 		return {
@@ -675,8 +900,9 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 			...Object.fromEntries(Object.entries(local as object).filter(([c, v]) => v !== REGLAGES_DEFAUT[c as keyof typeof REGLAGES_DEFAUT]))
 		};
 	// un compte qui a déjà renoncé à « l'essentiel d'abord » ne le reprend pas d'un appareil neuf
-	if (id === DEPART_ESSENTIEL) return distant;
-	if (k === META_REPONSES) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
+	// et qui avait commencé avant les quatre prières seules garde sa liste (seuil.ts)
+	if (id === DEPART_ESSENTIEL) return distant && local === 'praecipua' ? local : distant;
+	if (REPONSES_REUNIES.includes(k)) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
 	return localPlusRecent ? local : distant;
 }
 
@@ -688,13 +914,29 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 			const k = `${r.collection}:${r.id}`;
 			const a = (await db.sortie.get(k)) as Attente | undefined;
 			const plusRecent = !!a && instant(dateAttente(a)) > instant(r.modifie_le);
-			const renvoyer = (contenu: unknown) => db.sortie.put(entree(r.collection, r.id, contenu, new Date().toISOString()));
+			const renvoyer = (contenu: unknown) =>
+				db.sortie.put(entree(r.collection, r.id, contenu, new Date().toISOString(), false, [r.contenu]));
+			// ce que l'on reçoit est la version dont l'attente descend : aucun conflit, l'attente reste, même si l'horloge retarde
+			// (null : ici, l'objet n'existait plus ; c'est bien l'effacement que l'on reçoit)
+			// À la première rencontre, un réglage d'ici ne descend que de celui d'office : fusionnerReglage tranche
+			const rencontre = premiere && r.collection === REGLAGES;
+			if (!rencontre && a?.connues?.some((x) => (r.efface ? x === null : pareil(x, r.contenu)))) {
+				if (!plusRecent) await db.sortie.put({ ...a, quand: new Date(instant(r.modifie_le)).toISOString() });
+				continue;
+			}
+			const conflit = !premiere && !!a && !a.efface && !r.efface;
+			const base = a?.connues && baseDe(r.collection, r.id, a.connues, r.contenu);
 
 			if (r.collection === REGLAGES) {
 				const distant = r.efface ? undefined : r.contenu.valeur;
-				// les réponses du profil se réunissent toujours une à une : deux appareils répondent chacun à leur question
-				if ((premiere || r.id === `meta:${META_REPONSES}`) && a && !a.efface && distant !== undefined) {
+				// les réponses du profil et les gestes du jardin se réunissent toujours un à un : deux appareils répondent chacun à leur question
+				if ((premiere || REPONSES_REUNIES.some((x) => r.id === `meta:${x}`)) && a && !a.efface && distant !== undefined) {
 					const v = fusionnerReglage(r.id, (a.contenu as Ligne).valeur, distant, plusRecent);
+					await poserReglage(r.id, v);
+					if (pareil(v, distant)) await db.sortie.delete(k);
+					else await renvoyer({ valeur: v });
+				} else if (conflit && estListe(r.id) && Array.isArray(distant) && (a.connues || !plusRecent)) {
+					const v = reunir(distant, (a.contenu as { valeur: unknown[] }).valeur, (base?.valeur as unknown[] | undefined) ?? []);
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);
 					else await renvoyer({ valeur: v });
@@ -723,9 +965,39 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 				if (ecarte && (TABLES as readonly string[]).includes(c)) await garderVersion(c, ecarte);
 				continue;
 			}
-			if (plusRecent) continue;
+			if (conflit && local && c === 'examens') {
+				const [recent, ancien] = plusRecent ? [local, distant] : [distant, local];
+				const combat = reunirCombats(recent as never, ancien as never, base as never) as unknown as Ligne;
+				await table(c).put(combat);
+				if (pareil(combat, distant)) await db.sortie.delete(k);
+				else await renvoyer(combat);
+				continue;
+			}
+			if (conflit && local && c === 'notes' && noteLibre(r.id)) {
+				// écrite sans que l'on sache d'où elle descend (app fermée avant la file) : son historique le dit
+				const avant = a.connues ? [] : textesDe(await versions('notes', r.id));
+				if (avant.includes(String(distant.corps ?? '').trim())) {
+					if (!plusRecent) await db.sortie.put({ ...a, quand: new Date(instant(r.modifie_le)).toISOString() });
+					continue;
+				}
+				const corps = fondre(String(distant.corps ?? ''), String(local.corps ?? ''), String(base?.corps ?? avant[0] ?? ''));
+				if (corps === distant.corps) {
+					await table(c).put(distant);
+					await db.sortie.delete(k);
+				} else {
+					const note = { ...distant, corps, modifieLe: new Date().toISOString() };
+					await table(c).put(note);
+					await renvoyer(note);
+				}
+				continue;
+			}
+			if (plusRecent) {
+				if (conflit) await garderSiAutre(c, distant, local);
+				continue;
+			}
 			// changé ici sans que la file le dise (envoi manqué par une version d'avant) : ne pas l'écraser
 			if (!a && local && instant(local.modifieLe) > instant(r.modifie_le) && touche(c, local) && !pareil(local, distant)) {
+				await garderSiAutre(c, distant, local);
 				await db.sortie.put(entree(c, r.id, local, dateDe(local)));
 				continue;
 			}
@@ -735,13 +1007,26 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 				continue;
 			}
 			const o = adopter(c, local, distant, r.modifie_le);
-			if (o) await table(c).put(o);
+			if (o) {
+				await garderSiAutre(c, local, o);
+				await table(c).put(o);
+			}
 		}
 		return orphelins;
 	});
 }
 
-/** La version perdante d'une première rencontre reste dans l'historique de l'objet, ici et dans le compte. */
+/**
+ * Avant qu'une version en remplace une autre : ce que l'utilisateur avait écrit et que la nouvelle n'a pas va dans l'historique.
+ * Une simple suite n'y ajoute rien : l'appareil qui l'a écrite y a déjà mis la même version, à la même date (clé naturelle).
+ */
+async function garderSiAutre(c: Collection, perdante: Ligne | undefined, garde: Ligne | undefined) {
+	if (!perdante || !garde || !(TABLES as readonly string[]).includes(c) || !touche(c, perdante)) return;
+	const [p, g] = [perdante, garde].map((o) => JSON.parse(contenu(o as never)) as unknown);
+	if (!pareil(p, g)) await garderVersion(c, perdante);
+}
+
+/** La version perdante d'une rencontre reste dans l'historique de l'objet, ici et dans le compte. */
 async function garderVersion(c: Collection, perdante: Ligne) {
 	const { original: _o, creeLe: _c, modifieLe: _m, supprimeLe: _s, ...contenu } = perdante;
 	const v = { table: c, objetId: String(perdante.id), date: dateDe(perdante), contenu: JSON.stringify(contenu) };
@@ -753,5 +1038,5 @@ async function garderVersion(c: Collection, perdante: Ligne) {
 /** Une donnée de l'utilisateur est-elle déjà ici ? Sert à proposer « Retrouver mes données » sur une app neuve. */
 export async function appNeuve(): Promise<boolean> {
 	if (get(etatSync).genre !== 'deconnecte' || (await lireMeta(PROPRIETAIRE))) return false;
-	return !(await db.fetes.count()) && !(await db.coches.count()) && !(await db.notes.count());
+	return !(await db.fetes.count()) && !(await db.coches.count()) && !(await db.notes.count()) && !(await lireIntentions()).length;
 }

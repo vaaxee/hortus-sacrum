@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français recopié mot pour mot sur l’image, puis comparé mot à mot à deux lectures de machine ; désaccords tranchés sur l’image. Tirets longs des hymnes et lignes de vers rendus par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "abreges": "La dernière strophe d'une hymne et sa doxologie font une seule pièce, car la doxologie change de mots d'une férie à l'autre. L'« Ainsi soit-il » qui les suit est la pièce « Amen » de l'Ordinaire. Quand un même latin a plusieurs français selon la férie, une seule forme est gardée ; « note » donne les autres. Le livre n'annonce pas toujours à part les antiennes des féries, dites entières après le psaume et par leurs premiers mots avant : ces premiers mots sont alors extraits de l'antienne entière (« note »).",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille.",
@@ -212,7 +211,13 @@
    "heure": "matines",
    "fr": "« Par nos péchés, nous avons offensé\nta clémence, ô notre Dieu :\nrépands sur nous, du haut du ciel,\nDieu du pardon, ton indulgence.",
    "page": "XV-XVI",
-   "lecture": "guillemet ouvert et jamais fermé à l'impression"
+   "lecture": "guillemet ouvert et jamais fermé à l'impression",
+   "a_l_ecran": [
+    [
+     "« Par nos péchés",
+     "Par nos péchés"
+    ]
+   ]
   },
   {
    "la_sha1": "c934cb2bb8e5",
@@ -727,7 +732,13 @@
    "heure": "matines",
    "fr": "Chaque jour, nous te bénissons",
    "page": "XXVIII",
-   "lecture": "sans ponctuation finale à l'impression"
+   "lecture": "sans ponctuation finale à l'impression",
+   "a_l_ecran": [
+    [
+     "nous te bénissons",
+     "nous te bénissons ;"
+    ]
+   ]
   },
   {
    "la_sha1": "d487c483686a",
@@ -1370,7 +1381,17 @@
    "heure": "matines",
    "fr": "Nous te prions encore suppliants\nQue tu tranches en nous tout ce qui nuit\nEt que la bouche de ceux qui te chantent\nTe loue vraiment en tout temps.\n\nFais nous ce don, Père très bon\nEt toi l'Unique, égal au Père\nAvec l'Esprit Paraclet\nRègnant dans tous les siècles.",
    "page": "55",
-   "lecture": "« Règnant » à l'impression, « Régnant » aux autres féries"
+   "lecture": "« Règnant » à l'impression, « Régnant » aux autres féries ; « Fais nous » à l'impression",
+   "a_l_ecran": [
+    [
+     "Fais nous",
+     "Fais-nous"
+    ],
+    [
+     "Règnant",
+     "Régnant"
+    ]
+   ]
   },
   {
    "la_sha1": "44b3b2853614",

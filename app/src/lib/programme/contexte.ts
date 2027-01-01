@@ -3,7 +3,7 @@
  * Principe : on compose à la conception ; la journée reste fixe à l'exécution. Rien ici n'ajoute ni ne retire une ligne :
  * le contexte et la couverture décrivent la journée, pour l'afficher et pour les tests.
  */
-import type { JourDuProgramme } from './quand.ts';
+import { vaut, type JourDuProgramme } from './quand.ts';
 import {
 	DIMENSIONS,
 	type ContexteDevotionnel,
@@ -33,6 +33,12 @@ export const MOIS = [
 	'décembre'
 ];
 
+/** Thème du jour de la semaine ; rien quand la fête l'emporte (`fete_sur_semaine`). */
+export function themeDeLaSemaine(j: JourDuProgramme, cycles?: Cycles | null): Qualification | undefined {
+	if (!cycles || (cycles.fete_sur_semaine && vaut(cycles.fete_sur_semaine, j))) return undefined;
+	return cycles.jour_semaine[String(new Date(j.date + 'T12:00:00').getDay())];
+}
+
 export function contexteDevotionnel(j: JourDuProgramme, cycles?: Cycles | null): ContexteDevotionnel {
 	const d = new Date(j.date + 'T12:00:00');
 	const objets: string[] = [];
@@ -49,7 +55,7 @@ export function contexteDevotionnel(j: JourDuProgramme, cycles?: Cycles | null):
 		}
 	};
 	if (cycles) {
-		ajouter(cycles.jour_semaine[String(d.getDay())], JOURS[d.getDay()]);
+		ajouter(themeDeLaSemaine(j, cycles), JOURS[d.getDay()]);
 		ajouter(cycles.mois[String(d.getMonth() + 1)], `mois de ${MOIS[d.getMonth() + 1]}`);
 		const semaine = Math.ceil(d.getDate() / 7);
 		ajouter(cycles.semaine_du_mois[String(semaine)], `${semaine}e semaine du mois`);

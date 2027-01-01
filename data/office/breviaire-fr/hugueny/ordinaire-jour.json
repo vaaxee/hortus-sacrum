@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français recopié mot pour mot sur l’image, puis comparé mot à mot à deux lectures de machine ; désaccords tranchés sur l’image. Tirets longs des hymnes et lignes de vers rendus par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "abreges": "Le livre abrège les reprises des répons brefs (« Inclinez… »), les conclusions et les formules déjà données : les points de suspension d'un répons bref ne sont pas repris ; une reprise est rendue par les mots mêmes de son répons ; une formule renvoyée à un autre endroit porte la page où elle est imprimée en entier.",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille.",
@@ -49,9 +48,17 @@
    "page": "X"
   },
   {
+   "la_sha1": "84523963cf5c",
+   "la": "℟. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "comme au commencement, maintenant et toujours et dans les siècles des siècles. Ainsi soit-il.",
+   "page": "X",
+   "note": "après chaque psaume ; imprimé à l'ouverture de l'heure, sans ℣. ni ℟."
+  },
+  {
    "la_sha1": "b6b8650dfda7",
    "la": "℣. Glória Patri, et Fílio, * et Spirítui Sancto.",
-   "heure": "tierce, sexte, none et vêpres",
+   "heure": "laudes, tierce, sexte, none et vêpres",
    "fr": "Gloire au Père, au Fils et au Saint-Esprit ;",
    "page": "X"
   },
@@ -180,7 +187,8 @@
    "la": "Clama, ne cesses, quasi tuba exálta vocem tuam, et annúntia pópulo meo scélera eórum, et dómui Jacob peccáta eórum.",
    "heure": "laudes",
    "fr": "Crie, ne cesse pas, hausse ta voix et annonce à mon peuple, ses crimes, à la maison de Jacob, ses péchés.",
-   "page": "XXXII"
+   "page": "XXXII",
+   "note": "le livre ne rend pas « quasi tuba »"
   },
   {
    "la_sha1": "d0bc4aa48af4",
@@ -413,7 +421,13 @@
    "heure": "laudes",
    "fr": "℣. Revenez, Seigneur.. à quand donc (ce retour) ?",
    "page": "XL",
-   "lecture": "deux points de suite après « Seigneur » à l'impression"
+   "lecture": "deux points de suite après « Seigneur » à l'impression",
+   "a_l_ecran": [
+    [
+     "Seigneur..",
+     "Seigneur..."
+    ]
+   ]
   },
   {
    "la_sha1": "dd78b3772d60",
@@ -783,7 +797,7 @@
    "la_sha1": "3442ae5284c0",
    "la": "℟.br. Inclína cor meum, Deus, * In testimónia tua.",
    "heure": "tierce",
-   "fr": "℟. br. Inclinez mon cœur, ô Dieu, à recevoir vos témoignages.",
+   "fr": "℟.br. Inclinez mon cœur, ô Dieu, à recevoir vos témoignages.",
    "page": "LXIII"
   },
   {
@@ -839,7 +853,7 @@
    "la_sha1": "e26c8be67363",
    "la": "℟.br. Sana ánimam meam, * Quia peccávi tibi.",
    "heure": "tierce",
-   "fr": "℟. br. Guérissez mon âme, parce que j'ai péché contre vous.",
+   "fr": "℟.br. Guérissez mon âme, parce que j'ai péché contre vous.",
    "page": "LXIII-LXIV"
   },
   {
@@ -889,7 +903,7 @@
    "la_sha1": "424331e8e6e3",
    "la": "℟.br. Veni ad liberándum nos, * Dómine, Deus virtútum.",
    "heure": "tierce",
-   "fr": "℟. br. Venez nous délivrer, Seigneur, Dieu des vertus.",
+   "fr": "℟.br. Venez nous délivrer, Seigneur, Dieu des vertus.",
    "page": "LXIV"
   },
   {
@@ -953,7 +967,7 @@
    "la_sha1": "31a578d20cc5",
    "la": "℟.br. Ipse liberávit me * De láqueo venántium.",
    "heure": "tierce",
-   "fr": "℟. br. C'est lui qui m'a délivré du lacet des chasseurs.",
+   "fr": "℟.br. C'est lui qui m'a délivré du lacet des chasseurs.",
    "page": "LXV"
   },
   {
@@ -1017,7 +1031,7 @@
    "la_sha1": "f884d8831c6b",
    "la": "℟.br. Érue a frámea, * Deus, ánimam meam.",
    "heure": "tierce",
-   "fr": "℟. br. Arrachez du glaive, ô Dieu, mon âme.",
+   "fr": "℟.br. Arrachez du glaive, ô Dieu, mon âme.",
    "page": "LXVI"
   },
   {
@@ -1066,7 +1080,7 @@
    "la_sha1": "63c894e4ccf9",
    "la": "℟.br. Surréxit Dóminus de sepúlcro, * Allelúja, allelúja.",
    "heure": "tierce",
-   "fr": "℟. br. Il est ressuscité, le Seigneur, du sépulcre, alléluia, alléluia.",
+   "fr": "℟.br. Il est ressuscité, le Seigneur, du sépulcre, alléluia, alléluia.",
    "page": "LXVII"
   },
   {
@@ -1166,7 +1180,13 @@
    "heure": "sexte",
    "fr": "Recteur puissant, Dieu de vérité\nqui régles la succession des choses\nde splendeur, illumines le matin\net de feux, le milieu du jour.",
    "page": "LXIX",
-   "lecture": "« régles » à l'impression"
+   "lecture": "« régles » à l'impression",
+   "a_l_ecran": [
+    [
+     "régles",
+     "règles"
+    ]
+   ]
   },
   {
    "la_sha1": "5cd256ade5ca",
@@ -1193,7 +1213,7 @@
    "la_sha1": "c1251082d163",
    "la": "℟.br. In ætérnum, Dómine, * Pérmanet verbum tuum.",
    "heure": "sexte",
-   "fr": "℟. br. A jamais, Seigneur, demeure votre parole.",
+   "fr": "℟.br. A jamais, Seigneur, demeure votre parole.",
    "page": "LXX"
   },
   {
@@ -1243,7 +1263,7 @@
    "la_sha1": "c2537fa57912",
    "la": "℟.br. Benedícam Dóminum * In omni témpore.",
    "heure": "sexte",
-   "fr": "℟. br. Je bénirai le Seigneur en tout temps.",
+   "fr": "℟.br. Je bénirai le Seigneur en tout temps.",
    "page": "LXX-LXXI"
   },
   {
@@ -1278,7 +1298,7 @@
    "la_sha1": "c65dc98d0e6a",
    "la": "℟.br. Osténde nobis, Dómine, * Misericórdiam tuam.",
    "heure": "sexte",
-   "fr": "℟. br. Montrez-nous, Seigneur, votre miséricorde.",
+   "fr": "℟.br. Montrez-nous, Seigneur, votre miséricorde.",
    "page": "LXXI"
   },
   {
@@ -1342,7 +1362,7 @@
    "la_sha1": "8ade85528278",
    "la": "℟.br. Scápulis suis * Obumbrábit tibi.",
    "heure": "sexte",
-   "fr": "℟. br. Sous ses épaules, il t'abritera.",
+   "fr": "℟.br. Sous ses épaules, il t'abritera.",
    "page": "LXXII"
   },
   {
@@ -1406,7 +1426,7 @@
    "la_sha1": "cc9c13eb321c",
    "la": "℟.br. De ore leónis * Líbera me, Dómine.",
    "heure": "sexte",
-   "fr": "℟. br. De la gueule du lion, délivrez-moi, Seigneur.",
+   "fr": "℟.br. De la gueule du lion, délivrez-moi, Seigneur.",
    "page": "LXXIII"
   },
   {
@@ -1450,13 +1470,19 @@
    "heure": "sexte",
    "fr": "Le Christ est ressuscité d'entre les morts, prémisse de ceux qui dorment ; car c'est bien par l'homme qu'est venue la mort, et par l'homme aussi la résurrection des morts. Et de même qu'en Adam tous sont morts, ainsi dans le Christ, tous seront vivifiés.",
    "page": "LXXIV",
-   "lecture": "« prémisse » à l'impression, pour « prémices »"
+   "lecture": "« prémisse » à l'impression, pour « prémices »",
+   "a_l_ecran": [
+    [
+     "prémisse",
+     "prémices"
+    ]
+   ]
   },
   {
    "la_sha1": "f82711f091a3",
    "la": "℟.br. Surréxit Dóminus vere, * Allelúja, allelúja.",
    "heure": "sexte",
-   "fr": "℟. br. Le Seigneur est vraiment ressuscité, Alléluia, alléluia.",
+   "fr": "℟.br. Le Seigneur est vraiment ressuscité, Alléluia, alléluia.",
    "page": "LXXIV"
   },
   {
@@ -1568,7 +1594,7 @@
    "la_sha1": "8f826447e1a3",
    "la": "℟.br. Clamávi in toto corde meo: * Exáudi me, Dómine.",
    "heure": "none",
-   "fr": "℟. br. J'ai crié de tout mon cœur : Exaucez-moi, Seigneur.",
+   "fr": "℟.br. J'ai crié de tout mon cœur : Exaucez-moi, Seigneur.",
    "page": "LXXVII"
   },
   {
@@ -1617,7 +1643,7 @@
    "la_sha1": "9992c2c4b64a",
    "la": "℟.br. Rédime me, Dómine, * Et miserére mei.",
    "heure": "none",
-   "fr": "℟. br. Rachetez-moi Seigneur, et ayez pitié de moi.",
+   "fr": "℟.br. Rachetez-moi Seigneur, et ayez pitié de moi.",
    "page": "LXXVII-LXXVIII"
   },
   {
@@ -1652,7 +1678,7 @@
    "la_sha1": "7201f68204eb",
    "la": "℟.br. Super te, Jerúsalem, * Oriétur Dóminus.",
    "heure": "none",
-   "fr": "℟. br. Sur toi, Jérusalem, se lèvera le Seigneur.",
+   "fr": "℟.br. Sur toi, Jérusalem, se lèvera le Seigneur.",
    "page": "LXXVIII"
   },
   {
@@ -1716,7 +1742,7 @@
    "la_sha1": "f0dfedf8b16a",
    "la": "℟.br. Scuto circúmdabit te * Véritas ejus.",
    "heure": "none",
-   "fr": "℟. br. D'un bouclier, elle t'entourera, sa vérité.",
+   "fr": "℟.br. D'un bouclier, elle t'entourera, sa vérité.",
    "page": "LXXIX"
   },
   {
@@ -1780,7 +1806,7 @@
    "la_sha1": "06b3751b00c1",
    "la": "℟.br. Ne perdas cum ímpiis, * Deus ánimam meam.",
    "heure": "none",
-   "fr": "℟. br. Ne perdez pas avec les impies, ô Dieu, mon âme.",
+   "fr": "℟.br. Ne perdez pas avec les impies, ô Dieu, mon âme.",
    "page": "LXXX"
   },
   {
@@ -1829,7 +1855,7 @@
    "la_sha1": "e2daa52e5c11",
    "la": "℟.br. Gavísi sunt discípuli, * Allelúja, allelúja.",
    "heure": "none",
-   "fr": "℟. br. Ils se sont réjouis, les disciples, alléluia, alléluia.",
+   "fr": "℟.br. Ils se sont réjouis, les disciples, alléluia, alléluia.",
    "page": "LXXXI"
   },
   {
@@ -2014,7 +2040,13 @@
    "heure": "vêpres",
    "fr": "Fais-nous ce don, heureuse Trinité\naccorde-nous, o très simple Unité\nque fructueux soit aux tiens,\nle service de leurs jeûnes.",
    "page": "LXXXVI",
-   "lecture": "« o » sans accent à l'impression"
+   "lecture": "« o » sans accent à l'impression",
+   "a_l_ecran": [
+    [
+     "o très simple",
+     "ô très simple"
+    ]
+   ]
   },
   {
    "la_sha1": "225f06086987",
@@ -2114,7 +2146,13 @@
    "heure": "vêpres",
    "fr": "Pour le royal festin de l'Agneau\nde robes blanches revêtues,\naprès la Mer Rouge passée,\noffrons nos chants au Christ prince,",
    "page": "LXXXIX",
-   "lecture": "« revêtues » à l'impression"
+   "lecture": "« revêtues » à l'impression",
+   "a_l_ecran": [
+    [
+     "revêtues",
+     "revêtus"
+    ]
+   ]
   },
   {
    "la_sha1": "e36071a1c5d1",
@@ -2200,7 +2238,13 @@
    "heure": "vêpres",
    "fr": "℟. Mais délivrez nous du mal.",
    "page": "XCIII",
-   "lecture": "« délivrez nous » sans trait d'union à l'impression"
+   "lecture": "« délivrez nous » sans trait d'union à l'impression",
+   "a_l_ecran": [
+    [
+     "délivrez nous",
+     "délivrez-nous"
+    ]
+   ]
   },
   {
    "la_sha1": "a355652c4d12",
@@ -2292,7 +2336,13 @@
    "heure": "vêpres",
    "fr": "℣. Seigneur gardez sauf, le roi.",
    "page": "XCIV",
-   "lecture": "virgule après « sauf » à l'impression"
+   "lecture": "virgule après « sauf » à l'impression",
+   "a_l_ecran": [
+    [
+     "Seigneur gardez sauf, le roi",
+     "Seigneur, gardez sauf le roi"
+    ]
+   ]
   },
   {
    "la_sha1": "fd4bef21f46c",
@@ -2391,7 +2441,13 @@
    "heure": "vêpres",
    "fr": "℟. Gardez, saufs, mon Dieu, vos serviteurs confiants en vous.",
    "page": "XCV",
-   "lecture": "virgule après « Gardez » à l'impression"
+   "lecture": "virgule après « Gardez » à l'impression",
+   "a_l_ecran": [
+    [
+     "Gardez, saufs, mon Dieu",
+     "Gardez saufs, mon Dieu"
+    ]
+   ]
   },
   {
    "la_sha1": "37976085bbcc",

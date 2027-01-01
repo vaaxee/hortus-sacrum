@@ -130,6 +130,8 @@ export type Section =
 			/** Pratique du plan : seulement du n-ième au m-ième jour de la série (préparation de Montfort). */
 			rangs?: [number, number];
 			offrandes?: Offrandes;
+			/** Méditation d'un mystère : lue avant la dizaine, le début visible, le reste replié (page du chapelet). */
+			meditation?: Meditation;
 	  }
 	/** Rubrique, notice, mode d'emploi : repliée, jamais comptée comme prière dite. */
 	| { notice: Choix; extrait?: Extrait; titre?: string; quand?: Quand }
@@ -164,6 +166,16 @@ export interface Offrandes {
 	source: string;
 }
 
+/** Méditation d'un mystère du chapelet, tirée d'un livre ancien (docs/conception/CHAPELET_DU_JOUR_2026-12-31.md). */
+export interface Meditation {
+	/** Le livre, tel que la page le montre sous le texte. */
+	livre: string;
+	/** Le premier paragraphe est l'offrande de la dizaine : la page la met à la place de celle de la méthode. */
+	offrande?: true;
+	/** Le texte n'a pas été écrit pour le chapelet : la page le dit. */
+	hors_chapelet?: true;
+}
+
 export type Moment = 'matin' | 'journee' | 'soir';
 
 /** Les trois temps de l'examen particulier (saint Ignace) : résolution au lever, compte à midi, compte le soir. */
@@ -187,6 +199,8 @@ export interface Insertion {
 export interface EntreeProgramme {
 	id: string;
 	titre: string;
+	/** Titre de la ligne certains jours (« Dévotion du lundi : Jésus ressuscité ») : le premier cas qui vaut ; sinon `titre`. */
+	titres?: { quand: Quand; titre: string }[];
 	/** Révision de la donnée : une correction livrée incrémente ce nombre. */
 	revision: number;
 	quand?: Quand;
@@ -305,7 +319,8 @@ export interface RenvoiDeclare extends Renvoi {
 
 /**
  * Exception déclarée à l'unicité (SPEC § 11, principe 1) : le même texte, porté par chacune de ces entrées, est gardé
- * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026).
+ * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026). L'une d'elles
+ * peut le porter à l'intérieur d'une prière plus longue (l'invocation du soir, dans l'heure sainte).
  */
 export interface Repetition {
 	texte: string;
@@ -354,6 +369,8 @@ export interface SectionResolue {
 	variante?: boolean;
 	/** Offrandes à dire avant le texte, une par récitation. */
 	offrandes?: Offrandes;
+	/** Méditation d'un mystère, lue avant sa dizaine. */
+	meditation?: Meditation;
 	/** Suite d'un texte déjà commencé dans la page : compté une seule fois. */
 	suite?: boolean;
 	/** Titre ou consigne de mise en page (genre « editorial »), titre de la partie (genre « partie »). */
@@ -456,6 +473,8 @@ export interface Qualification {
 /** Cycles dévotionnels (data/programme/cycles.json) : ils qualifient le jour, sans rien ajouter ni retirer. */
 export interface Cycles {
 	jour_semaine: Record<string, Qualification>;
+	/** Jours où la fête l'emporte : le thème du jour de la semaine se tait (décision du 31 déc. 2026). */
+	fete_sur_semaine?: Quand;
 	mois: Record<string, Qualification>;
 	/** Thème de la semaine du mois : vide tant qu'il n'est pas adopté (question 1). */
 	semaine_du_mois: Record<string, Qualification>;

@@ -4,6 +4,7 @@
  * L'adresse n'est jamais tenue pour vérifiée : le projet peut ouvrir un compte sans envoyer de courriel.
  */
 import type { AuthError } from '@supabase/supabase-js';
+import { get, writable } from 'svelte/store';
 import { supabase } from './sync.ts';
 
 export const LONGUEUR_MIN = 8;
@@ -11,6 +12,20 @@ export const LONGUEUR_MIN = 8;
 /** Le courriel dont on attend le code : confirmation d'un compte neuf, connexion par code, mot de passe oublié. */
 export type Code = 'inscription' | 'connexion' | 'oubli';
 export type Resultat = { ok: true; code?: Code } | { ok: false; message: string };
+
+/**
+ * Le serveur peut-il envoyer un courriel ? Non : l'envoi a été abandonné (décision du 1er janv. 2027), static/secours.json le dit, et
+ * l'app ne propose pas un code qui n'arriverait jamais (supabase/README.md, point 3). Au doute, non.
+ */
+export const courrielPret = writable(false);
+export async function lireSecours(): Promise<void> {
+	try {
+		const r = await fetch('/secours.json');
+		courrielPret.set(r.ok && ((await r.json()) as { courriel?: boolean }).courriel === true);
+	} catch {
+		courrielPret.set(false);
+	}
+}
 
 const MESSAGES: Record<string, string> = {
 	invalid_credentials:
@@ -30,12 +45,20 @@ const MESSAGES: Record<string, string> = {
 		'Pour changer le mot de passe, déconnectez-vous, puis touchez «\u00a0Mot de passe oublié\u00a0» : un code vous sera envoyé par courriel.',
 	user_banned: 'Ce compte est fermé.'
 };
+/** Les mêmes, quand aucun code ne peut être envoyé. */
+const SANS_COURRIEL: Record<string, string> = {
+	invalid_credentials: 'Adresse ou mot de passe incorrect. Vérifiez les deux, puis recommencez.',
+	user_already_exists: 'Un compte existe déjà à cette adresse. Touchez «\u00a0J’ai déjà un compte\u00a0» pour vous connecter.',
+	reauthentication_needed: 'Pour changer le mot de passe, déconnectez-vous, reconnectez-vous avec le mot de passe actuel, puis recommencez.'
+};
+SANS_COURRIEL.email_exists = SANS_COURRIEL.user_already_exists;
+SANS_COURRIEL.current_password_required = SANS_COURRIEL.reauthentication_not_valid = SANS_COURRIEL.reauthentication_needed;
 MESSAGES.email_exists = MESSAGES.user_already_exists;
 MESSAGES.current_password_required = MESSAGES.reauthentication_not_valid = MESSAGES.reauthentication_needed;
 
 /** Erreur de Supabase, en français simple. */
 export function enClair(e: Pick<AuthError, 'message' | 'code' | 'status' | 'name'>): string {
-	if (e.code && MESSAGES[e.code]) return MESSAGES[e.code];
+	if (e.code && MESSAGES[e.code]) return (!get(courrielPret) && SANS_COURRIEL[e.code]) || MESSAGES[e.code];
 	if (e.name === 'AuthRetryableFetchError' || !e.status) return 'Pas de réponse du serveur. Vérifiez votre réseau, puis recommencez.';
 	if (e.status === 429) return MESSAGES.over_request_rate_limit;
 	return 'Quelque chose n’a pas marché. Recommencez dans un moment.';
@@ -61,7 +84,8 @@ export async function creerCompte(courriel: string, password: string): Promise<R
 	if (error) return echec(error);
 	if (data.session) return { ok: true };
 	// adresse déjà prise : Supabase répond sans erreur ni identité, et n'envoie rien
-	if (data.user && !data.user.identities?.length) return { ok: false, message: MESSAGES.user_already_exists };
+	if (data.user && !data.user.identities?.length)
+		return { ok: false, message: (get(courrielPret) ? MESSAGES : SANS_COURRIEL).user_already_exists };
 	return { ok: true, code: 'inscription' };
 }
 

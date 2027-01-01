@@ -4,6 +4,7 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import FicheTexte from '#lib/FicheTexte.svelte';
+	import SignalerFaute from '#lib/SignalerFaute.svelte';
 	import {
 		db,
 		dupliquer,
@@ -24,11 +25,14 @@
 	import { chargerClassements } from '#lib/programme/dimensions.ts';
 	import { vivant } from '#lib/live.ts';
 	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { ANTIENNES } from '#lib/chant.ts';
+	import Partition from '#lib/Partition.svelte';
 	import { depliees, plierMorceaux, premiereLangue } from '#lib/langues.ts';
 	import { langueDuLatin, lierSignes, rendre, type Renvoi } from '#lib/markup.ts';
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource, pages } from '#lib/sources.ts';
+	import { envoiDe, envoyer, type Suite } from '#lib/envoyer.ts';
 	import type { ClassementTexte } from '#lib/programme/types.ts';
 	import type { Texte, Version } from '#lib/types.ts';
 	import { jourDu } from '#lib/calendrier.ts';
@@ -117,6 +121,15 @@
 	async function jeter() {
 		await mettreALaCorbeille('textes', id);
 		goto('/prieres');
+	}
+	// « Envoyer » : le lien de la prière livrée ; rien pour un ajout personnel, ni pour une prière mise à la corbeille
+	const envoi = $derived(texte.v && !texte.v.supprimeLe ? envoiDe(texte.v, page.url.origin) : null);
+	let suite = $state<{ de: string; quoi: Suite } | null>(null);
+	const suiteIci = $derived(suite?.de === id ? suite.quoi : null);
+	async function envoyerLien() {
+		const de = id;
+		suite = null;
+		if (envoi) suite = { de, quoi: await envoyer(envoi) };
 	}
 	const dateFr = (iso: string) => new Date(iso).toLocaleString('fr-FR', { dateStyle: 'medium', timeStyle: 'short' });
 	const titreVersion = (v: Version) => (JSON.parse(v.contenu) as Texte).titre;
@@ -234,6 +247,7 @@
 							{#if latinIndulgencie}<p class="note-latin">Le latin porte l’indulgence.</p>{/if}
 						</div>
 					{/if}
+					{#if ANTIENNES[id]}{#key id}<Partition antienne={ANTIENNES[id]} />{/key}{/if}
 					{#if fichesLues && montreLatin && !paires}
 						<!-- les deux langues ne se répondent pas partout : le latin entier, puis le français -->
 						<div class="lecture latin-entier" class:seul={!montreFrancais} lang="la">{@html rendre(t.latin)}</div>
@@ -248,7 +262,7 @@
 								{#if montreFrancais}<div class="fr lecture">{@html html}</div>{/if}
 							</div>
 						{:else if paires || montreFrancais}
-							<div class="lecture {b.genre}">{@html html}</div>
+							<div class="lecture {b.genre}" class:queue={/^<p>[JQ]/.test(html)}>{@html html}</div>
 						{/if}
 					{/snippet}
 					{#if fichesLues || !aDuLatin}
@@ -283,15 +297,29 @@
 				</aside>
 			</div>
 
-			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 			<div class="actions">
 				<button class="principal" onclick={modifier}>Modifier</button>
+				{#if envoi}<button onclick={envoyerLien}>Envoyer</button>{/if}
 				<button onclick={favori} aria-pressed={!!t.favori}>{t.favori ? 'Retirer des favoris' : 'Ajouter aux favoris'}</button>
 				<button onclick={copier}>Dupliquer</button>
 				<button onclick={ouvrirHistorique} aria-expanded={voirHistorique}>Historique</button>
 				{#if estModifie(t)}<button onclick={() => restaurerOriginal('textes', id)}>Restaurer l’original</button>{/if}
 				{#if !t.supprimeLe}<button class="danger" onclick={jeter}>Mettre à la corbeille</button>{/if}
 			</div>
+			{#if envoi && suiteIci && suiteIci !== 'annule'}
+				<div class="envoi">
+					{#if suiteIci === 'copie'}<p role="status">Lien copié.</p>
+					{:else if suiteIci === 'echec'}
+						<label
+							><span>Lien à copier</span>
+							<input type="text" readonly value={envoi.url} onfocus={(e) => e.currentTarget.select()} /></label
+						>
+					{/if}
+					{#if estModifie(t)}<p class="petit">Le lien donne la prière d’origine, sans vos changements.</p>{/if}
+				</div>
+			{/if}
+			{#if t.origine !== 'personnel' && !estModifie(t) && !t.supprimeLe}<SignalerFaute {id} titre={t.titre} />{/if}
 			{#if voirHistorique}
 				<section class="historique">
 					<h3>Versions précédentes</h3>
@@ -526,6 +554,11 @@
 		align-items: center;
 		justify-content: center;
 		color: var(--hs-rubrique);
+	}
+	.envoi {
+		max-width: 34rem;
+		margin: var(--hs-e3) auto 0;
+		text-align: center;
 	}
 	.historique {
 		max-width: var(--hs-mesure);

@@ -1,0 +1,188 @@
+/**
+ * Français d'Hugueny au Bréviaire romain : textes mot pour mot (data/office/breviaire-fr/hugueny, relus sur le livre), et pose
+ * sur les données réelles de toute l'année : jamais un français en face d'un autre latin, et aucun mot latin perdu.
+ */
+import { readdirSync, readFileSync } from 'node:fs';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { parHeure } from '../../../scripts/hugueny.mjs';
+import { jourDuBreviaire, paragraphe, type CommunsBreviaire, type FichierJour } from './breviaire.ts';
+import { rendreEnFrancais, traduits, type HeureFr } from './hugueny-fr.ts';
+import type { PsautierFr } from './psautier-fr.ts';
+
+interface Piece {
+	la: string;
+	fr: string;
+	heure: string;
+	apres?: string;
+	regle?: string;
+	d_apres?: string;
+	a_l_ecran?: [string, string][];
+}
+const data = new URL('../../../../data/office/', import.meta.url);
+const lire = <T>(f: string) => JSON.parse(readFileSync(new URL(f, data), 'utf-8')) as T;
+const dossier = new URL('breviaire-fr/hugueny/', data);
+const pieces = readdirSync(dossier).flatMap((f) => lire<{ pieces: Piece[] }>(`breviaire-fr/hugueny/${f}`).pieces);
+const fillion = lire<PsautierFr>('breviaire-fr/psautier-fillion.json');
+const communs = lire<CommunsBreviaire>('breviaire/2026-2027/communs.json');
+const jours = readdirSync(new URL('breviaire/2026-2027/', data)).filter((f) => /^\d/.test(f));
+const heures = parHeure(pieces) as Record<string, HeureFr>;
+const jour = (mmjj: string) => lire<FichierJour>(`breviaire/2026-2027/${mmjj}.json`);
+
+/** L'heure d'un jour, rendue, puis ses couples latin/français en texte nu. */
+function couples(mmjj: string, nom: string): [string, string][] {
+	const corps = jourDuBreviaire(communs, jour(mmjj)).corps;
+	const heure = corps.split(/^## /m).find((x) => x.startsWith(nom))!;
+	const cle = nom.toLowerCase();
+	const h = rendreEnFrancais(heure.slice(heure.indexOf('\n')), fillion, heures[cle]);
+	const nu = (t: string) =>
+		t
+			.replace(/<br>/g, '\n')
+			.replace(/<[^>]+>/g, '')
+			.replace(/\u00a0/g, ' ');
+	return [...h.matchAll(/<div class="la" lang="la">(.*?)<\/div><div class="fr" lang="fr">(.*?)<\/div>/gs)].map((m) => [nu(m[1]), nu(m[2])]);
+}
+const francais = (mmjj: string, nom: string) =>
+	couples(mmjj, nom)
+		.map(([, fr]) => fr)
+		.join('\n');
+
+describe('Hugueny, mot pour mot', () => {
+	it('une férie : lundi 11 janvier, Prime', () => {
+		const fr = francais('01-11', 'Prime');
+		expect(fr).toContain('℣. O Dieu, venez à mon aide.\n℟. Seigneur, hâtez-vous de me secourir.');
+	});
+
+	it('une fête : sainte Marthe, son nom à la place de « N. », et le latin en face', () => {
+		const c = couples('07-29', 'Laudes').find(([la]) => la.includes('beátæ Marthæ'))!;
+		expect(c[0]).toContain('Exáudi nos, Deus, salutáris noster: ut sicut de beátæ Marthæ');
+		expect(c[1]).toContain(
+			'Exaucez-nous, ô Dieu notre Sauveur, en sorte que tout en nous donnant la joie, la fête de la bienheureuse Marthe'
+		);
+	});
+
+	it('un pape martyr, un pape confesseur : les mots entre parenthèses du livre, ou sans eux', () => {
+		expect(francais('07-13', 'Laudes')).toContain('par saint Anaclet votre martyr et Souverain Pontife à qui vous avez donné');
+		expect(francais('07-03', 'Laudes')).toContain('par saint Léon Souverain Pontife à qui vous avez donné');
+	});
+
+	it('au pluriel : saint Eustache et ses compagnons', () => {
+		const montre = Object.values(heures).flatMap((h) => Object.values(h.lignes));
+		expect(montre.some((x) => x.includes('de vos saints Martyrs Eustache et ses Compagnons, accordez-nous'))).toBe(true);
+	});
+
+	it('au Temps pascal, l’alléluia que prescrit la p. [3], et lui seul', () => {
+		const regle = pieces.filter((p) => p.regle);
+		expect(regle.length).toBeGreaterThan(90);
+		expect(heures.none.lignes['℟.br. Tu es sacérdos in ætérnum, * Allelúja, allelúja.']).toBe(
+			"℟.br. Tu es prêtre pour l'éternité. * Alléluia, alléluia."
+		);
+		// sans l'alléluia, les mots du livre et rien d'autre
+		const mots = (t: string) =>
+			t
+				.toLowerCase()
+				.replace(/[^\p{L}' ]/gu, ' ')
+				.split(/\s+/)
+				.filter((x) => x && x !== 'alléluia');
+		const base = new Set(pieces.filter((p) => !p.regle).map((p) => mots(p.fr).join(' ')));
+		expect(regle.filter((p) => !base.has(mots(p.fr).join(' ')))).toEqual([]);
+	});
+});
+
+describe('coquilles du livre : vingt et une corrigées à l’écran (accord du 1er janvier 2027), gardées dans la donnée', () => {
+	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
+	const COQUILLES: [string, string, string][] = [
+		['notre puissance', 'votre puissance', '245'],
+		['bienheureuse Claire votre Martyre', 'bienheureuse Claire votre Vierge', '[172]-[173]'],
+		['prémisse', 'prémices', 'LXXIV'],
+		['revêtues', 'revêtus', 'LXXXIX'],
+		['abreuvée', 'abreuvé', '[67]'],
+		['Régnant de tous', 'Régnant dans tous', '94'],
+		['régles', 'règles', 'LXIX'],
+		['Règnant', 'Régnant', '55'],
+		['rengaîne', 'rengaine', '21'],
+		['convoîté', 'convoité', '[157]'],
+		['célèbrerai', 'célébrerai', '[188]'],
+		['croyez-en la', 'croyez en la', '[12]'],
+		['toute entière', 'tout entière', '[17],[140],[230]'],
+		['o très simple', 'ô très simple', 'LXXXVI'],
+		['Fais nous', 'Fais-nous', '55'],
+		['délivrez nous', 'délivrez-nous', 'XCIII'],
+		['Seigneur gardez sauf, le roi', 'Seigneur, gardez sauf le roi', 'XCIV'],
+		['Gardez, saufs, mon Dieu', 'Gardez saufs, mon Dieu', 'XCV'],
+		['Seigneur..', 'Seigneur...', 'XL'],
+		['« Par nos péchés', 'Par nos péchés', 'XV'],
+		['nous te bénissons', 'nous te bénissons ;', 'XXVIII']
+	];
+	const montre = JSON.stringify(heures);
+	const imprime = pieces.map((p) => p.fr).join('\n');
+	it.each(COQUILLES)('« %s » → « %s » (p. %s)', (a, b) => {
+		expect(montre).toContain(b);
+		expect(imprime).toContain(a.replace('Claire', 'N.'));
+		if (!b.startsWith(a)) expect(montre).not.toContain(a);
+	});
+
+	it('elles seules : hors des noms de saints, rien d’autre n’est changé à l’écran', () => {
+		const changees = pieces.filter((p) =>
+			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
+		);
+		expect(changees).toHaveLength(26);
+		for (const p of pieces.filter((x) => !changees.includes(x) && x.a_l_ecran)) expect(p.fr).toMatch(/N\.|\(/);
+	});
+
+	it('« roi de gloire », au Te Deum, reste sans signe final : celui qui est tombé n’est pas certain', () => {
+		expect(pieces.find((p) => p.la.startsWith('Tu Rex glóriæ'))?.a_l_ecran).toBeUndefined();
+	});
+
+	it('sainte Sabine reste martyre, comme en latin', () => expect(montre).toContain('bienheureuse Sabine votre Martyre'));
+});
+
+describe('toute l’année 2026-2027', () => {
+	const NOMS = ['matines', 'laudes', 'prime', 'tierce', 'sexte', 'none', 'vêpres', 'complies'];
+	const ecarts: string[] = [];
+	const perdus: string[] = [];
+	let ensemble = 0;
+	let separes = 0;
+	beforeAll(() => {
+		const su = new Map<string, Set<string>>();
+		for (const p of pieces) {
+			const fr = (p.a_l_ecran ?? []).reduce((t, [a, b]) => t.replace(a, b), p.fr);
+			su.set(p.la, (su.get(p.la) ?? new Set()).add(fr));
+			for (const [k, la] of p.la.split('\n\n').entries()) {
+				const f = p.la.split('\n\n').length === fr.split('\n\n').length ? fr.split('\n\n')[k] : fr;
+				su.set(la, (su.get(la) ?? new Set()).add(f));
+			}
+		}
+		for (const f of jours) {
+			const j = lire<FichierJour>(`breviaire/2026-2027/${f}`);
+			NOMS.forEach((nom, i) => {
+				const corps = j.heures[i].map((r) => paragraphe(communs, j, r)).join('\n\n');
+				const ls = corps.split('\n');
+				const t = traduits(ls, heures[nom]);
+				// paragraphe par paragraphe, comme test_hugueny.py : la ligne d'avant ne déborde pas d'une pièce à l'autre
+				for (const r of j.heures[i]) separes += traduits(paragraphe(communs, j, r).split('\n'), heures[nom]).size;
+				for (const p of t.values()) {
+					ensemble++;
+					if (!su.get(ls.slice(p.de, p.a).join('\n'))?.has(p.fr)) ecarts.push(`${f} ${nom} : ${ls[p.de]}`);
+				}
+			});
+		}
+		const mots = (x: string) => x.match(/[\p{L}\p{M}]+/gu) ?? [];
+		for (const f of ['04-08', '05-04', '07-29', '01-11', '03-28', '11-02', '12-25']) {
+			const j = jour(f);
+			NOMS.forEach((nom, i) => {
+				const corps = j.heures[i].map((r) => paragraphe(communs, j, r)).join('\n\n');
+				const la = rendreEnFrancais(corps, fillion, heures[nom])
+					.replace(/<div class="fr(-bloc)?" lang="fr">.*?<\/div>/gs, ' ')
+					.replace(/<[^>]+>/g, ' ');
+				if (mots(la).join(' ') !== mots(corps.replace(/\[\/?r\]/g, ' ')).join(' ')) perdus.push(`${f} ${nom}`);
+			});
+		}
+	}, 120_000);
+
+	it('chaque français est celui de la ligne ou de la strophe latine en face', () => {
+		expect(ecarts).toEqual([]);
+		expect(ensemble).toBe(separes);
+		expect(ensemble).toBeGreaterThan(150_000);
+	});
+	it('le latin reste entier et dans l’ordre', () => expect(perdus).toEqual([]));
+});

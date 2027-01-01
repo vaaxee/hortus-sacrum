@@ -452,6 +452,12 @@
 .hs .entree {
 	animation: hs-entree var(--hs-duree-lente) var(--hs-courbe) both;
 }
+/* « moins d'animations » : aucune entrée ; même d'une milliseconde, elle montrait une première image vide, 8 px plus bas */
+@media (prefers-reduced-motion: reduce) {
+	.hs .entree {
+		animation: none;
+	}
+}
 
 .hs {
 	-webkit-font-smoothing: antialiased;

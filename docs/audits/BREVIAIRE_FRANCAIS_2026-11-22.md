@@ -287,3 +287,105 @@ Contre-lecture à part de quinze pages sur l'image (78 morceaux) : aucun mot fau
 fermé (p. XV), « Règnant » (p. 55), « Daignez » dans un *Te Deum* qui tutoie (p. XXVIII), deux versets du *Te Deum* sans ponctuation
 finale. Sans français : le psaume 94 de l'invitatoire, la reprise « Veníte, adorémus », l'absolution et les bénédictions du samedi de la
 Sainte Vierge. Toutes les pièces propres à Matines relues sur l'image ; contre-lecture à part de 31 pages (176 morceaux) : aucun écart.
+
+**Commun des Apôtres, des Évangélistes et du Temps pascal** (31 décembre 2026), `hugueny/commun-apotres.json`. Contre-lecture à part de
+13 pages sur l'image (95 textes) : aucun mot fautif, trois signes de ponctuation perdus ; la cause (un appel de note avalant le point, un
+signe en fin de vers) a été corrigée dans l'outil et tout le morceau revu, ce qui a fait trouver un mot tronqué (« le Midi », p. [32]) et une
+virgule. Formes surprenantes gardées telles qu'imprimées : « croyez-en la lumière » (p. [12]), « Trinité toute entière » (p. [17]).
+
+**Commun d'un martyr et de plusieurs martyrs** (31 décembre 2026), `hugueny/commun-martyrs.json`. Contre-lecture à part de 15 pages sur
+l'image (136 textes) : une faute, un mot coupé entre deux pages mal recollé (« maintenant », p. [79]) ; cause corrigée dans l'outil, seul
+cas du morceau. Douteux, gardés dans la donnée (`lecture`) : « abreuvée » pour « abreuvé » (p. [67]), « cnemin » pour « chemin » (p. [90]),
+peut-être « réssuscitons » (p. [79]). Deux répons sans étoile dans le livre (p. [97]) : la réclame en donne la place (`note`).
+
+**Confesseurs pontifes, docteurs, confesseurs non pontifes, abbés** (31 décembre 2026), `hugueny/commun-confesseurs.json`. Contre-lecture
+à part de 10 pages sur l'image (54 textes) : aucun écart de texte ; elle a fait voir un décalage d'une page après la page [140a], corrigé
+(les morceaux précédents ne sont pas touchés). Gardé tel qu'imprimé : « convoîté » (p. [157]).
+
+**Vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, souverains pontifes** (1er janvier 2027), `hugueny/commun-vierges.json`.
+Contre-lecture à part de 11 pages sur l'image (66 textes) : aucun écart. Gardés tels qu'imprimés : « Yahwéh » pour « Dóminum » dans
+une leçon (p. [183]), « Ezéchiel », « Moyse », « Au milieu de la nuit… * L'époux qui vient » sans « Voici » (p. [170] ; « Voici » est
+à la p. [187]). Non repris : la doxologie de l'hymne de Laudes de la Sainte Vierge, imprimée « au Père et au Fils » (p. [220]) ; la
+strophe « Pour une vierge non martyre », où le livre répète celle de la martyre (p. [163]) ; l'oraison coupée de la p. [289]. Les
+leçons du livre que l'année 2026-2027 ne dit pas (plusieurs mois du samedi, sermon de saint Jean Chrysostome) ne sont pas dans les données.
+
+**Garde-fou de longueur** (1er janvier 2027) passé sur tous les fichiers d'Hugueny : une seule coupure due à la transcription, l'homélie
+de la p. [22], complétée. Omissions du livre lui-même : signalées dans `note` (pp. [87], XXXII, CIV) ou dans `manquent` (pp. [22], [164],
+[205]).
+
+**Latin livré fautif** (relevé le 1er janvier 2027, non corrigé) : Commun d'un confesseur pontife, sermon de saint Maxime, tel que
+Divinum Officium le donne pour saint Grégoire le Thaumaturge (17 novembre, `Latin/Sancti/11-17.txt`). Il porte « scutum timoris Dei
+tamdiu, donec ad victoriam perveníret », sans verbe ; Hugueny imprime, page latine en regard de la p. [129], « scutum timoris Dei
+támdiu infatigabíliter ténuit, donec ad victóriam perveníret », et traduit « Il a tenu infatigablement le bouclier de la crainte de
+Dieu » (p. [129]). Les mots « infatigabíliter ténuit » manquent donc au latin livré.
+
+**Seconde contre-lecture du Commun** (1er janvier 2027) : 32 pages tirées au sort (8 par morceau), 388 textes, aucun mot faux ni
+manquant par rapport aux images. Elle a montré un autre défaut : un français juste, mais donné à un autre latin. Trois hymnes du temps
+pascal portaient la doxologie ordinaire (pp. [73], [99], [189]) ; l'essai cherche maintenant ce défaut partout et en a trouvé cinq
+autres : deux évangiles du samedi de la Sainte Vierge (p. [215]), l'oraison de sainte Thérèse (p. [172]) et la strophe des Stigmates
+de saint François (p. [107]), passés dans `manquent` ; l'oraison de sainte Sabine, prise maintenant à la p. [190].
+
+**Affiché** (1er janvier 2027), sur la réponse « Aaaaa » aux cinq choix, rapportée par la session principale. Droits de l'abbé Obert
+toujours non établis, date de mort inconnue : la session principale dit l'avoir redit avant la réponse. Noms des saints : le
+calendrier écrit « Remi », « Sabba », « Menne » et « Apollonie » ; l'affichage suit le Martyrologe (« Rémi », « Sabbas »,
+« Mennas », « Apolline »). « Lucien Ier » (pape, 4 mars, *S. Lucii I*) n'est pas une faute du calendrier : Hugueny imprime
+« S. Lucien I, Pape et Martyr » (Propre des saints, fasc. 3, p. 67, vu sur l'image) ; l'affichage dit « Lucien », le Martyrologe
+« saint Lucius Ier ». Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.
+
+**Coquilles du livre corrigées à l'écran** (1er janvier 2027). Accord de l'utilisateur, rapporté par la session principale : « 22 coquilles :
+tout corriger. » Vingt et une sont corrigées, et elles seules, soit 26 pièces ; la n° 21 ne l'est pas (relecture de la session principale). La forme imprimée reste dans `fr` et dans `lecture` ; la forme montrée est dans
+`a_l_ecran`. Pages du corps du Bréviaire.
+
+| N° | Imprimé | Montré | Page | Raison |
+|---|---|---|---|---|
+| 1 | notre puissance | votre puissance | 245 | latin *poténtiam tuam* |
+| 2 | votre Martyre | votre Vierge | [172]-[173] | latin *Vírginis tuæ* ; cinq saintes vierges non martyres (Praxède, Marthe, Claire, Pudentienne, Pétronille). Sainte Sabine, p. [190], reste « Martyre », comme en latin |
+| 3 | prémisse | prémices | LXXIV | latin *primítiæ* |
+| 4 | revêtues | revêtus | LXXXIX | latin *amícti* |
+| 5 | abreuvée | abreuvé | [67] | latin *illum* |
+| 6 | Régnant de tous | Régnant dans tous | 94 | « dans » partout ailleurs |
+| 7 | régles | règles | LXIX | orthographe |
+| 8 | Règnant | Régnant | 55 | « Régnant » aux autres jours |
+| 9 | rengaîne | rengaine | 21 | orthographe |
+| 10 | convoîté | convoité | [157] | orthographe |
+| 11 | célèbrerai | célébrerai | [188] | deux fois dans le capitule |
+| 12 | croyez-en la | croyez en la | [12] | latin *crédite in lucem* |
+| 13 | toute entière | tout entière | [17], [140], [230] | orthographe |
+| 14 | o très simple | ô très simple | LXXXVI | orthographe |
+| 15 | Fais nous | Fais-nous | 55 | trait d'union partout ailleurs |
+| 16 | délivrez nous | délivrez-nous | XCIII | orthographe |
+| 17 | Seigneur gardez sauf, le roi | Seigneur, gardez sauf le roi | XCIV | ponctuation |
+| 18 | Gardez, saufs, mon Dieu | Gardez saufs, mon Dieu | XCV | ponctuation |
+| 19 | Seigneur.. | Seigneur... | XL | deux points de suite |
+| 20 | « Par nos péchés | Par nos péchés | XV | guillemet jamais refermé |
+| 21 | roi de gloire | **inchangé** | XXVII | signe final absent, mais la phrase continue (« Toi qui es le Fils éternel du Père… ») : le signe tombé n'est pas certain |
+| 22 | nous te bénissons | nous te bénissons ; | XXVIII | signe final absent ; latin du livre en regard : « benedícimus te ; » |
+
+**Propre du temps, Carême** (1er janvier 2027), `hugueny/careme-temps.json`, 630 pièces. Contre-lecture à part de **toutes** les pages sur
+l'image, en deux moitiés. Elle a trouvé deux fins de texte perdues (homélie de la p. 67 du fasc. V, oraison de la p. 82), un mot oublié
+(« il refuse », p. 161), une dizaine de signes et une quinzaine de pages mal données : chaque point revu sur l'image et corrigé. Gardés
+tels qu'imprimés : « hairas » et « hair » (pp. 37-38), « bienvaillance » (p. 41), « ariver » (p. 42),
+« ténebres » (p. 50), « S l'on peut » (p. 65), « cobombe » (p. 72), « gué- / les Tyriens » (p. 78), « biens-aimés » (pp. 52, 92), « semble-il »
+(p. 100), « pourpre de byssus » (p. 127), et au fasc. VI « Voici ce dit » (p. 8) et « ténètres » (p. 47). Un point ou une cédille mal
+venus au tirage (« souvenir. et », « facon », p. 102 ; « vigne. dont », p. 134) sont lus comme virgule et « ç ». Le répons *Líbera me* est
+pris p. 125 (« postérité ») et non p. 107, où le livre imprime « prospérité ». Syllabe répétée au bout d'une ligne
+(« re- / recommandons », p. 49) : non reprise, dite dans la `lecture` de la pièce.
+
+**Coquilles du Carême, à soumettre** (relevé du 1er janvier 2027, **rien de corrigé**). Retenues seulement si le latin du livre ou l'usage
+les rend certaines ; les treize le sont. Après accord : `a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Proposé | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | tu hairas ton ennemi | haïras | V, 37 | usage |
+| 2 | ne pas hair les ennemis | haïr | V, 38 | usage |
+| 3 | votre bienvaillance | bienveillance | V, 41 | usage ; latin *benígno favóre* |
+| 4 | d'ariver au repos | d'arriver | V, 42 | usage ; latin *perveníre* |
+| 5 | les ténebres | ténèbres | V, 50 | usage |
+| 6 | Mes biens-aimés ; Or, mes biens-aimés | bien-aimés | V, 52 et 92 | usage, deux pièces |
+| 7 | S l'on peut parvenir | Si l'on | V, 65 | latin *Si* |
+| 8 | en forme de cobombe | colombe | V, 72 | latin *in colúmba* |
+| 9 | pour gué- / les Tyriens | pour guérir les Tyriens | V, 78 | latin *ut… curáret* ; fin du mot tombée à la ligne |
+| 10 | de manière, semble-il, | semble-t-il | V, 100 | usage |
+| 11 | vêtu de pourpre de byssus | pourpre et de byssus | V, 127 | latin *púrpura et bysso* ; bien imprimé p. 126 |
+| 12 | Voici ce dit le Seigneur | Voici ce que dit le Seigneur | VI, 8 | le même répons est bien imprimé p. 39 |
+| 13 | dans les ténètres | ténèbres | VI, 47 | latin *in ténebris* |
