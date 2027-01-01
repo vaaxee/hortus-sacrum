@@ -40,16 +40,51 @@ def norme(s: str) -> list[str]:
     return re.findall(r"[a-z]+", "".join(c for c in s if unicodedata.category(c) != "Mn"))
 
 
-def section(path: str, sec: str, prof: int = 0) -> list[str] | None:
-    """La lecture de la messe, en suivant les renvois de DO (commun, messe d'une autre fête), comme l'Introït."""
-    if path == "Sancti/12-25":
-        path = "Sancti/12-25m3"
-    if path == "Tempora/Epi1-0g":       # même messe que Tempora/Epi1-0 (Sainte Famille), fichier réduit à l'office
-        path = "Tempora/Epi1-0"
-    b = do.missa("Latin", path, sec)
-    if not b and prof < 4 and (v := enrich._vide(path)) and v != path:
-        return section(v, sec, prof + 1)
-    return b
+# Conditions de DO qui ne parlent pas de rubriques, mais d'un commun : vraies en 1954 (le commun des Souverains Pontifes
+# est de 1942 ; SetupString.pl, prédicat « summorum pontificum »).
+COMMUNS = {"communi summorum pontificum"}
+
+
+def _choisir(path: str, secs: list, sec: str) -> list[str] | None:
+    """La section que lit 1954 : une variante dont la condition est vraie passe devant ; une condition inconnue échoue."""
+    pris = None
+    for nom, cond, lignes in secs:
+        if nom != sec:
+            continue
+        c = " ".join(cond.lower().split())
+        if c and c not in COMMUNS and not re.match(r"(?:(?:sed|si|vero|deinde)\s+)?rubric", c):
+            raise ValueError(f"{path} [{sec}] : condition non lue « {cond} »")
+        if (pris is None and not c) or c in COMMUNS or (c and do.cond_true(cond)):
+            pris = lignes
+    return None if pris is None else [l for l in do.resolve_lines(pris) if l.strip()]
+
+
+def section(path: str, sec: str, chemin: tuple = ()) -> tuple[list[str], tuple]:
+    """La lecture de la messe et le chemin suivi pour la trouver (renvois de DO : commun, messe d'une autre fête).
+
+    DO range les communs avec l'office (horas/Commune) ; tout autre fichier absent fait échouer, sans rien prendre ailleurs."""
+    path = {"Sancti/12-25": "Sancti/12-25m3", "Tempora/Epi1-0g": "Tempora/Epi1-0"}.get(path, path)
+    if (path, sec) in chemin:
+        raise ValueError(f"renvoi en rond : {chemin}")
+    chemin = (*chemin, (path, sec))
+    f = do._file("missa", "Latin", path)
+    if path.startswith("Commune/") and not f.exists():
+        f = do._file("horas", "Latin", path)
+    if not f.exists():
+        raise ValueError(f"renvoi vers un fichier absent : {chemin}")
+    head, secs = do.parse(f)
+    b = _choisir(path, secs, sec)
+    if b:
+        r = next((l for l in b if not l.startswith("!")), "")
+        if not r.startswith("@"):
+            return b, chemin
+        vers, _, s2 = r[1:].strip().partition(":")
+        return section(vers or path, s2 or sec, chemin)
+    if head.startswith("@"):
+        return section(head[1:].split(":")[0], sec, chemin)
+    if v := enrich._vide(path):
+        return section(v, sec, chemin)
+    raise ValueError(f"pas de lecture : {chemin}")
 
 
 def refs(ligne: str) -> list[tuple[str, int, int, int]]:
@@ -116,9 +151,7 @@ def construire(relire: bool = False) -> dict:
                 continue
             messes[p] = {}
             for cle, sec in (("epitre", "Lectio"), ("evangile", "Evangelium")):
-                b = section(p, sec)
-                if not b:
-                    raise ValueError(f"{j['date']} {p} : pas de {cle}")
+                b, chemin = section(p, sec)
                 rs = [r for l in b if re.match(r"^!\d? ?[A-Z]", l) for r in refs(l)]
                 i = next(n for n, l in enumerate(b) if l.startswith("!"))
                 texte = " ".join(l for l in b[i + 1:] if not l.startswith("!"))
