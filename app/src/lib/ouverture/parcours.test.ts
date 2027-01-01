@@ -161,18 +161,15 @@ describe('dates', () => {
 });
 
 describe('l’arche : un segment par question', () => {
-	it.each(['cintre', 'portique', 'ogive'] as const)(
-		'%s : sept segments bout à bout, du pied gauche au pied droit, toujours les mêmes',
-		(forme) => {
-			const s = segments(forme, TOTAL, 18);
-			expect(s).toHaveLength(TOTAL);
-			expect(s[0].depart).toMatchObject({ x: 3, y: HAUTEUR });
-			const fin = (d: string) => d.split('L').at(-1)!;
-			for (let i = 1; i < s.length; i++) expect(s[i].d.slice(1).split('L')[0], `segment ${i}`).toBe(fin(s[i - 1].d));
-			expect(fin(s.at(-1)!.d)).toBe(`${LARGEUR - 3} ${HAUTEUR}`);
-			for (const x of s) expect(x.attaches.length).toBeGreaterThan(0);
-			expect(segments(forme, TOTAL, 18)).toEqual(s);
-			expect(contour(forme)).toMatch(/^M3 118/);
-		}
-	);
+	it.each(['cintre', 'portique'] as const)('%s : sept segments bout à bout, du pied gauche au pied droit, toujours les mêmes', (forme) => {
+		const s = segments(forme, TOTAL, 18);
+		expect(s).toHaveLength(TOTAL);
+		expect(s[0].depart).toMatchObject({ x: 3, y: HAUTEUR });
+		const fin = (d: string) => d.split('L').at(-1)!;
+		for (let i = 1; i < s.length; i++) expect(s[i].d.slice(1).split('L')[0], `segment ${i}`).toBe(fin(s[i - 1].d));
+		expect(fin(s.at(-1)!.d)).toBe(`${LARGEUR - 3} ${HAUTEUR}`);
+		for (const x of s) expect(x.attaches.length).toBeGreaterThan(0);
+		expect(segments(forme, TOTAL, 18)).toEqual(s);
+		expect(contour(forme)).toMatch(/^M3 118/);
+	});
 });

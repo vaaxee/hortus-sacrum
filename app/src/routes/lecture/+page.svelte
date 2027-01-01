@@ -130,6 +130,9 @@
 						<strong>Évangile</strong><span>{evangile?.libelle ?? 'les quatre Évangiles, à la suite'}</span>
 					</a>
 				</li>
+				<li class="sans-case">
+					<a href="/messe{q}"><strong>La messe du dimanche</strong><span>l’Introït, l’épître et l’évangile, à lire la veille</span></a>
+				</li>
 			</ul>
 		</section>
 

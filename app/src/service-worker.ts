@@ -20,7 +20,7 @@ const DONNEES = 'hortus-donnees';
 const PAGE = '/';
 // les données d'essai et les modèles d'OCR (téléchargés à la demande) ne sont pas préchargés
 // chemins relatifs à la racine du site (base vide)
-// les recueils de méditations et de lectures (~20 Mo) et les jours du Bréviaire romain ne sont pas préchargés : chaque
+// les recueils de méditations et de lectures (~20 Mo) et les jours du Bréviaire romain (et son français) ne sont pas préchargés : chaque
 // fichier est gardé dès sa première lecture (la page Office précharge la semaine qui vient)
 const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.path).replace(/^\//, ''))].filter(
 	(f) =>
@@ -29,6 +29,7 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 		!f.startsWith('/data/office/breviaire/') &&
 		// la grande bibliothèque : l'index seul ; chaque livre se télécharge quand on le demande (lib/livres.ts)
 		(!f.startsWith('/data/livres/') || f === '/data/livres/index.json') &&
+		!f.startsWith('/data/office/breviaire-fr/hugueny/') &&
 		!f.startsWith('/illustrations/') &&
 		!f.startsWith('/oeuvres/')
 );
@@ -37,7 +38,7 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 // carte SIM, l'app doit tout avoir avant de quitter le wifi.
 const D_AVANCE = assets
 	.map((f) => '/' + String(f.path).replace(/^\//, ''))
-	.filter((f) => f.startsWith('/data/recueils/') || f.startsWith('/data/office/breviaire/') || f.startsWith('/illustrations/'));
+	.filter((f) => /^\/(data\/recueils|data\/office\/breviaire|data\/office\/breviaire-fr\/hugueny|illustrations)\//.test(f));
 // Les mêmes illustrations en grand ne sont pas prises d'avance : gardées une fois vues, et remplacées sans réseau par la petite.
 const IMAGES = new Set(assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => /^\/(illustrations|oeuvres)\//.test(f)));
 const A_LA_DEMANDE = (url: URL) => url.origin === sw.location.origin && url.pathname.startsWith('/data/');

@@ -51,4 +51,6 @@ aujourd'hui limité au Pentateuque. Cette exception ne vaut que pour ce commenta
 ## Méthode de transcription
 
 Deux lectures automatiques du scan (celle d'archive.org, puis Tesseract), comparées ; chaque page recopiée en regardant l'image ; puis
-contrôle mot à mot de cette copie contre les deux lectures (`engine/livres/controler.py`), chaque écart tranché sur l'image.
+contrôle mot à mot de cette copie contre ces lectures et, s'il existe, celle d'un second exemplaire (`engine/livres/controler.py`),
+chaque écart tranché sur l'image (`decisions.txt`). Les fautes de l'imprimé sont gardées et listées dans l'audit du livre
+(`docs/audits/IMITATION_2027-01-01.md`) ; un caractère effacé sur un exemplaire et net sur l'autre est rétabli.

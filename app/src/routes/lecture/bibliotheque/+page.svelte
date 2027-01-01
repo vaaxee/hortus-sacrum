@@ -19,7 +19,7 @@
 		type MarquesLivres,
 		type Passage
 	} from '#lib/livres.ts';
-	import { rendreLecture } from '#lib/markup.ts';
+	import { lecturePliee } from '#lib/langues.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 
 	/**
@@ -131,7 +131,7 @@
 						</select>
 					</label>
 					{#if passage}
-						<div class="lecture">{@html rendreLecture(passage.corps)}</div>
+						<div class="lecture">{@html lecturePliee(passage.corps, passage.livre.id)}</div>
 						<p class="petit source">
 							<a href="/lecture/bibliotheque/{passage.livre.id}?ch={passage.cle}"
 								>{passage.livre.titre}, {enClairChapitre(passage.livre, passage.cle)}</a

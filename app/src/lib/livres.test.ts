@@ -42,7 +42,7 @@ describe('grande bibliothèque : données', () => {
 				const ou = `${f.id} ${c.cle}`;
 				for (const t of [c.corps, c.reflexion ?? 'x']) {
 					expect(t.length, ou).toBeGreaterThan(0);
-					expect(t, ou).not.toMatch(/\[\?\]|[{}|@_]|>>|(?<!\p{L})\p{L}+-\s|\s{2,}(?!\n)|'/u);
+					expect(t, ou).not.toMatch(/\[\?\]|[{}|@_]|>>|(?<!\p{L})\p{L}+-\s|[^\S\n]{2,}|'/u);
 					for (const p of t.split('\n\n')) expect((p.match(/\*/g) ?? []).length % 2, `${ou} : ${p.slice(0, 60)}`).toBe(0);
 				}
 				expect(c.pages[0], ou).toBeGreaterThanOrEqual(page);
@@ -76,6 +76,7 @@ describe('grande bibliothèque : lecture', () => {
 					.map((x) => x.corps)
 					.join('\n\n')
 			).toBe(c.corps);
+		for (const x of p) expect(x.corps, `${x.cle} : intertitre sans son texte`).not.toMatch(/(^|\n)### [^\n]*$/);
 	});
 	it('un passage par jour depuis le choix, puis le livre recommence', () => {
 		expect(rangDuPassage('2027-01-01', '2027-01-01', 300)).toBe(0);

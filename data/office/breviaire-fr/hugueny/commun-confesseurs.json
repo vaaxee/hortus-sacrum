@@ -1,0 +1,3058 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : Commun des saints, 3. Confesseurs pontifes, docteurs, confesseurs non pontifes, abbés",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "corps": {
+    "titre": "Ordinaire, Psautier, Commun des saints",
+    "url": "https://archive.org/details/le-breviaire-romain-000001439"
+   },
+   "s13": {
+    "titre": "Propre des saints, fascicule 13",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-des-saints-fascicule-13-000001206"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "methode": "Français lu sur l'image par deux lectures de machine (Tesseract sur l'image à 300 points par pouce, et texte du PDF), comparées mot à mot ; désaccords, lettrines et raccords de page tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
+ "abreges": "La dernière strophe d'une hymne est donnée seule, et une autre fois avec la doxologie qui la suit dans le livre, car la doxologie change avec le temps. L'« Ainsi soit-il » qui la suit est la pièce « Amen » de l'Ordinaire. Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre (« Soyez. »), est rendue par la partie entière après l'étoile, comme en latin.",
+ "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne, le Commun la donnant une fois pour toutes. « page » entre crochets : pagination propre du Commun des saints.",
+ "pieces": [
+  {
+   "la_sha1": "6aa856e3ddd8",
+   "la": "Ecce sacérdos magnus, qui in diébus suis plácuit Deo, et invéntus est justus: et in témpore iracúndiæ factus est reconciliátio.",
+   "heure": "vêpres",
+   "fr": "Voici un grand prêtre qui, aux jours de sa vie, a plu à Dieu et a été trouvé juste et qui au temps de la colère, est devenu réconciliation.",
+   "page": "[107]"
+  },
+  {
+   "la_sha1": "5e91e2fc1927",
+   "la": "Iste Conféssor Dómini, coléntes\nQuem pie laudant pópuli per orbem,\nHac die lætus méruit beátas\nScándere sedes.",
+   "heure": "matines, vêpres",
+   "fr": "Ce confesseur du Seigneur, honoré\nPar la pieuse louange des peuples de la terre,\nEn ce jour a obtenu la joie de monter\nAux sièges des bienheureux.",
+   "page": "[107]"
+  },
+  {
+   "la_sha1": "b57c7f6dcd84",
+   "la": "Iste Conféssor Dómini, coléntes\nQuem pie laudant pópuli per orbem,\nHac die lætus méruit suprémos\nLaudis honóres.",
+   "heure": "matines, vêpres",
+   "fr": "Ce confesseur du Seigneur, honoré\nPar la pieuse louange des peuples de la terre,\nEn ce jour a obtenu la joie du plus haut degré\nDes honneurs de louange.",
+   "page": "[107]"
+  },
+  {
+   "la_sha1": "1a051fbbd341",
+   "la": "Qui pius, prudens, húmilis, pudícus,\nSóbriam duxit sine labe vitam,\nDonec humános animávit auræ\nSpíritus artus.",
+   "heure": "matines, vêpres",
+   "fr": "Pieux, prudent, humble et pudique,\nIl a mené une vie sobre et sans faute,\nTant que ses membres humains ont été animés\nDu souffle de la vie.",
+   "page": "[107]"
+  },
+  {
+   "la_sha1": "abb250abc7c5",
+   "la": "Cujus ob præstans méritum, frequénter,\nÆgra quæ passim jacuére membra,\nVíribus morbi dómitis, salúti\nRestituúntur.",
+   "heure": "matines, vêpres",
+   "fr": "Par son puissant mérite, souvent\nAux membres inertes çà et là,\nLe mal étant dompté,\nLa santé est rendue.",
+   "page": "[107]"
+  },
+  {
+   "la_sha1": "646c6bf5c1b5",
+   "la": "Noster hinc illi chorus obsequéntem\nCóncinit laudem celebrésque palmas,\nUt piis ejus précibus juvémur\nOmne per ævum.",
+   "heure": "matines, vêpres",
+   "fr": "C'est pourquoi notre chœur, pour l'honorer,\nLui offre un chant de louange et de glorieuses palmes,\nAfin que ses pieuses prières nous aident\nEn tout temps.",
+   "page": "[108]"
+  },
+  {
+   "la_sha1": "315f50fb6aac",
+   "la": "Noster hinc illi chorus obsequéntem\nCóncinit laudem celebrésque palmas,\nUt piis ejus précibus juvémur\nOmne per ævum.\n\nSit salus illi, decus atque virtus,\nQui, super cæli sólio corúscans,\nTótius mundi sériem gubérnat,\nTrinus et unus.",
+   "heure": "matines, vêpres",
+   "fr": "C'est pourquoi notre chœur, pour l'honorer,\nLui offre un chant de louange et de glorieuses palmes,\nAfin que ses pieuses prières nous aident\nEn tout temps.\n\nSalut, honneur, puissance à Celui\nQui sur le trône du ciel, éclatante Majesté,\nDu monde entier gouverne le mouvement\nEt qui est trine et un.",
+   "page": "[108]"
+  },
+  {
+   "la_sha1": "cf1144eb91ee",
+   "la": "℣. Amávit eum Dóminus, et ornávit eum.",
+   "heure": "vêpres",
+   "fr": "℣. Le Seigneur l'a aimé et l'a paré.",
+   "page": "[108]"
+  },
+  {
+   "la_sha1": "d9e64749c3a4",
+   "la": "℟. Stolam glóriæ índuit eum.",
+   "heure": "vêpres",
+   "fr": "℟. Il l'a revêtu de la robe de gloire.",
+   "page": "[108]"
+  },
+  {
+   "la_sha1": "8e9d71002944",
+   "la": "[r]Ant.[/r] Sacérdos et Póntifex, * et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Prêtre et Pontife et ouvrier de vertus, bon pasteur au milieu du peuple, priez pour nous le Seigneur.",
+   "page": "[108]"
+  },
+  {
+   "la_sha1": "3ab178b546a3",
+   "la": "[r]Ant.[/r] Sacérdos et Póntifex, et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Prêtre et Pontife et ouvrier de vertus, bon pasteur au milieu du peuple, priez pour nous le Seigneur.",
+   "page": "[108]"
+  },
+  {
+   "la_sha1": "548ca5ebac67",
+   "la": "[r]Ant.[/r] Sacérdos et Póntifex.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Prêtre et Pontife.",
+   "page": "[108]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "1d234fcb13c1",
+   "la": "Da, quǽsumus, omnípotens Deus: ut beáti Remígii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat et salútem.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
+   "page": "[108]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Rémi"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "b8fe7e811e71",
+   "la": "Da, quǽsumus, omnípotens Deus: ut beáti Gregórii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat et salútem.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
+   "page": "[108]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "6f21cf6af783",
+   "la": "Da, quǽsumus, omnípotens Deus: ut beáti Silvéstri Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat et salútem.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
+   "page": "[108]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Sylvestre"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "bb6562ea888a",
+   "la": "Da, quǽsumus, omnípotens Deus: ut beáti Libórii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat et salútem.",
+   "heure": "laudes, vêpres",
+   "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
+   "page": "[108]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Liboire"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "0da7a289f2f3",
+   "la": "Da, quǽsumus, omnípotens Deus: ut beáti Lauréntii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat et salútem.",
+   "heure": "laudes, vêpres",
+   "fr": "Accordez à notre prière, Seigneur tout-puissant, que la vénérable solennité de votre bienheureux N... Confesseur et Pontife, augmente en nous dévotion et santé.",
+   "page": "[108]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Laurent"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "bbc3815aac70",
+   "la": "Exáudi, quǽsumus, Dómine, preces nostras, quas in beáti Basilíi Confessóris tui atque Pontíficis solemnitáte deférimus: et, qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólve peccátis.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Exaucez, Seigneur, nous vous le demandons, les prières qu'en la solennité du bienheureux N..., votre Confesseur et Pontife, nous vous présentons, et par l'intercession des mérites de celui qui a mérité de vous servir dignement, absolvez-nous de tous nos péchés.",
+   "page": "[108]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Basile"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "b2f5d609e184",
+   "la": "Exáudi, quǽsumus, Dómine, preces nostras, quas in beáti Athanásii Confessóris tui atque Pontíficis solemnitáte deférimus: et, qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólve peccátis.",
+   "heure": "laudes, vêpres",
+   "fr": "Exaucez, Seigneur, nous vous le demandons, les prières qu'en la solennité du bienheureux N..., votre Confesseur et Pontife, nous vous présentons, et par l'intercession des mérites de celui qui a mérité de vous servir dignement, absolvez-nous de tous nos péchés.",
+   "page": "[108]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Athanase"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "14060d533fac",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Hilári, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Hilaire"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "a884a4b61b5c",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Joánnes Chrysóstome, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jean Chrysostome"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "fdad57899a41",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Joánnes Chrysóstome, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jean Chrysostome"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "d6c1a933b74f",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Francísce, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "François"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "9e84474ee0ea",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Francísce, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "François"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "fe97d3f621fc",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Cyrílle, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Cyrille"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "a3e5ed1f2811",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Cyrílle, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Cyrille"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "67f1b4ac0536",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Petre, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "6e679b1034d2",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Thoma, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Thomas"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "6adc59fcc55a",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Gregóri, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "50940b469cac",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Gregóri, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "aca8b5493dc5",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Cyrille, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Cyrille"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "8a6ff1fc2d1a",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Cyrille, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Cyrille"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "a11176bb043a",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Basíli, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Basile"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "8c9f1d930795",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Basíli, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Basile"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "7320e697a795",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Ephræm, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Éphrem"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "a8af1e597a8d",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Ephræm, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Éphrem"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "813bbba16a8a",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Bonaventúra, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bonaventure"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "dfbd0e60c58a",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Bonaventúra, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bonaventure"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "9122443d24b5",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Alfónse María, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Alphonse Marie"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "9928b4928acf",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Alfónse María, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Alphonse Marie"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "844841c7ac24",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Bernárde, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bernard"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "5eade3c60e9d",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Bernárde, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bernard"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "6cfdcdcb4cac",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Augustíne, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Augustin"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "9155e1e67d74",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Augustíne, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Augustin"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "93f05f7fa8d5",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Hierónyme, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jérôme"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "46f128d162c1",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Hierónyme, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jérôme"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "8eb78726db72",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Albérte, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Albert"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "93b74effe8be",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Joánnes, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jean"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "b56163d67a20",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Joánnes, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Jean"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "1afc892153ea",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Petre Chrysóloge, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre Chrysologue"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "bac414b175f7",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Petre Chrysóloge, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre Chrysologue"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "9689c031a2e6",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Ambrósi, divínæ legis amátor, deprecáre pro nobis Fílium Dei.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Ambroise"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "052b63821553",
+   "la": "Deus, qui pópulo tuo ætérnæ salútis beátum Hilárium minístrum tribuísti: præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Hilaire"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "6b9c046d6ebc",
+   "la": "Deus, qui pópulo tuo ætérnæ salútis beátum Bonaventúram minístrum tribuísti: præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bonaventure"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "51d1d7238900",
+   "la": "Deus, qui pópulo tuo ætérnæ salútis beátum Bernárdum minístrum tribuísti: præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Bernard"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "ace4a7129baa",
+   "la": "Deus, qui pópulo tuo ætérnæ salútis beátum Ambrósium minístrum tribuísti: præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Ambroise"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "bc71c1bd6d6b",
+   "la": "Deus, qui pópulo tuo ætérnæ salútis beátum Isidórum minístrum tribuísti: præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis.",
+   "heure": "laudes, vêpres",
+   "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Isidore"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "90cad56aba64",
+   "la": "Deus, qui pópulo tuo ætérnæ salútis beátum Ansélmum minístrum tribuísti: præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis.",
+   "heure": "laudes, vêpres",
+   "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Anselme"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "aa855d3752ce",
+   "la": "Deus, qui pópulo tuo ætérnæ salútis beátum Gregórium minístrum tribuísti: præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis.",
+   "heure": "laudes, vêpres",
+   "fr": "O Dieu, qui avez accordé à votre peuple le bienheureux N... comme ministre du salut éternel : faites, nous vous en prions, que l'ayant eu sur la terre comme Docteur de vie, nous méritions de l'avoir comme intercesseur dans les cieux.",
+   "page": "[132]",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [109]) : « Dieu, qui avez donné à votre peuple le bienheureux N... comme ministre du salut éternel ; faites, nous vous le demandons, que nous méritions d'avoir pour intercesseur au ciel, celui qui nous a donné la doctrine de vie. »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "64cb1c2bb223",
+   "la": "[r]Ant.[/r] Regem Confessórum Dóminum, * Veníte, adorémus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au Seigneur, Roi des Confesseurs, * Venez, offrons l'adoration.",
+   "page": "[109]"
+  },
+  {
+   "la_sha1": "7aa197b523bf",
+   "la": "[r]Ant.[/r] Beátus vir, * qui in lege Dómini meditátur: volúntas ejus pérmanet die ac nocte, et ómnia quæcúmque fáciet, semper prosperabúntur.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Bienheureux l'homme qui médite la loi du Seigneur, sa volonté est constante jour et nuit, et toutes ses œuvres, toujours réussiront.",
+   "page": "[110]",
+   "note": "avant le psaume : « Bienheureux l'homme qui médite la loi du Seigneur : sa volonté reste constante, jour et nuit, et toutes ses œuvres toujours réussiront. »"
+  },
+  {
+   "la_sha1": "62b4623f18eb",
+   "la": "[r]Ant.[/r] Beátus vir, qui in lege Dómini meditátur: volúntas ejus pérmanet die ac nocte, et ómnia quæcúmque fáciet, semper prosperabúntur.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Bienheureux l'homme qui médite la loi du Seigneur, sa volonté est constante jour et nuit, et toutes ses œuvres, toujours réussiront.",
+   "page": "[110]",
+   "note": "avant le psaume : « Bienheureux l'homme qui médite la loi du Seigneur : sa volonté reste constante, jour et nuit, et toutes ses œuvres toujours réussiront. »"
+  },
+  {
+   "la_sha1": "955750f4bf22",
+   "la": "[r]Ant.[/r] Beátus iste Sanctus, * qui confísus est in Dómino, prædicávit præcéptum Dómini, constitútus est in monte sancto ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Heureux ce Saint qui a eu confiance dans le Seigneur, a prêché le commandement du Seigneur et a été établi sur sa montagne sainte.",
+   "page": "[111]"
+  },
+  {
+   "la_sha1": "0213f2ce4fe1",
+   "la": "[r]Ant.[/r] Beátus iste Sanctus, qui confísus est in Dómino, prædicávit præcéptum Dómini, constitútus est in monte sancto ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Heureux ce Saint qui a eu confiance dans le Seigneur, a prêché le commandement du Seigneur et a été établi sur sa montagne sainte.",
+   "page": "[111]"
+  },
+  {
+   "la_sha1": "5d0a13f6f0f1",
+   "la": "[r]Ant.[/r] Tu es glória mea, * tu es suscéptor meus, Dómine; tu exáltans caput meum, et exaudísti me de monte sancto tuo.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous êtes ma gloire, et vous êtes mon soutien, Seigneur ; vous avez relevé ma tête et du haut de votre montagne sainte, vous m'avez exaucé.",
+   "page": "[111]"
+  },
+  {
+   "la_sha1": "8e0c9cc48b39",
+   "la": "[r]Ant.[/r] Tu es glória mea, tu es suscéptor meus, Dómine; tu exáltans caput meum, et exaudísti me de monte sancto tuo.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous êtes ma gloire, et vous êtes mon soutien, Seigneur ; vous avez relevé ma tête et du haut de votre montagne sainte, vous m'avez exaucé.",
+   "page": "[111]"
+  },
+  {
+   "la_sha1": "cf1144eb91ee",
+   "la": "℣. Amávit eum Dóminus, et ornávit eum.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur l'a aimé et l'a paré.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "d9e64749c3a4",
+   "la": "℟. Stolam glóriæ índuit eum.",
+   "heure": "matines",
+   "fr": "℟. Il l'a revêtu d'une robe de gloire.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "cb99c51239d5",
+   "la": "De Epístola prima beáti Pauli Apóstoli ad Timótheum",
+   "heure": "matines",
+   "fr": "De la première Épître de saint Paul Apôtre, à Timothée.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "6e78d3fd7615",
+   "la": "Fidélis sermo: si quis episcopátum desíderat, bonum opus desíderat.",
+   "heure": "matines",
+   "fr": "Voici une parole digne de foi : si quelqu'un désire l'épiscopat, il désire une œuvre bonne.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "64b9783d31ee",
+   "la": "Opórtet ergo epíscopum irreprehensíbilem esse, uníus uxóris virum, sóbrium, prudéntem, ornátum, pudícum, hospitálem, doctórem,",
+   "heure": "matines",
+   "fr": "Il faut donc que l'évêque soit irréprochable, qu'il n'ait contracté mariage qu'une fois, qu'il soit sobre, prudent, digne en sa tenue, chaste, hospitalier, capable d'enseigner ;",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "9c2d99c6b58e",
+   "la": "Non vinoléntum, non percussórem, sed modéstum; non litigiósum, non cúpidum, sed",
+   "heure": "matines",
+   "fr": "qu'il ne soit ni adonné au vin, ni violent, mais au contraire modéré, ennemi des disputes, détaché de l'argent,",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "7474644dfe03",
+   "la": "Suæ dómui bene præpósitum, fílios habéntem súbditos cum omni castitáte.",
+   "heure": "matines",
+   "fr": "sage administrateur de sa maison, tenant ses enfants dans la soumission et dans la vertu.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "7fcf788f4e98",
+   "la": "Si quis autem dómui suæ præésse nescit, quómodo Ecclésiæ Dei diligéntiam habébit?",
+   "heure": "matines",
+   "fr": "Car si quelqu'un ne sait pas gouverner sa maison, comment aura-t-il soin de l'Église de Dieu ?",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "fce6c7a8cbd9",
+   "la": "Non neóphytum, ne in supérbiam elátus, in judícium íncidat diáboli.",
+   "heure": "matines",
+   "fr": "Que ce ne soit pas un nouveau converti, de peur qu'enflé d'orgueil, il n'encoure la même condamnation que le démon.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "19253cf0bbd0",
+   "la": "Opórtet autem illum et testimónium habére bonum ab iis qui foris sunt, ut non in oppróbrium íncidat, et in láqueum diáboli.",
+   "heure": "matines",
+   "fr": "Il faut aussi qu'il ait bonne réputation de ceux du dehors, afin qu'il ne tombe pas dans le mépris et dans les pièges du démon.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "fd0c370d2ad1",
+   "la": "℟. Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam:",
+   "heure": "matines",
+   "fr": "℟. Très bien, bon et fidèle serviteur, parce que tu as été fidèle pour peu de choses, je t'établirai sur beaucoup :",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "41d38d27925f",
+   "la": "* Intra in gáudium Dómini tui.",
+   "heure": "matines",
+   "fr": "* Entre dans la joie de ton Seigneur.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "9a0973d3c51c",
+   "la": "℟. Intra in gáudium Dómini tui.",
+   "heure": "matines",
+   "fr": "℟. Entre dans la joie de ton Seigneur.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "a0864995e86b",
+   "la": "℣. Dómine, quinque talénta tradidísti mihi, ecce ália quinque superlucrátus sum.",
+   "heure": "matines",
+   "fr": "℣. Seigneur, vous m'aviez confié cinq talents, en voici cinq autres que j'ai gagnés.",
+   "page": "[112]"
+  },
+  {
+   "la_sha1": "07d01ff38e1f",
+   "la": "De Epístola ad Titum",
+   "heure": "matines",
+   "fr": "De l'Épître à Tite.",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "329f8efaed93",
+   "la": "Opórtet enim epíscopum sine crímine esse, sicut Dei dispensatórem: non supérbum, non iracúndum, non vinoléntum, non percussórem, non turpis lucri cúpidum:",
+   "heure": "matines",
+   "fr": "Il faut que l'évêque soit irréprochable en qualité de ministre de Dieu : qu'il ne soit ni orgueilleux, ni irascible, ni adonné au vin, ni violent, ni avide d'un gain honteux ;",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "44b4a521e666",
+   "la": "Sed hospitálem, benígnum, sóbrium, justum, sanctum, continéntem,",
+   "heure": "matines",
+   "fr": "mais plutôt hospitalier, bon, sobre, juste, saint, chaste,",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "fa62cc3e38de",
+   "la": "Amplecténtem eum, qui secúndum doctrínam est, fidélem sermónem: ut potens sit exhortári in doctrína sana, et eos qui contradícunt, argúere.",
+   "heure": "matines",
+   "fr": "strictement attaché au langage de la foi, conforme à la doctrine, afin qu'il puisse exhorter selon la saine doctrine, et reprendre ceux qui la contredisent.",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "9fe054dae305",
+   "la": "Sunt enim multi étiam inobediéntes, vaníloqui, et seductóres: máxime qui de circumcisióne sunt:",
+   "heure": "matines",
+   "fr": "Car il y a beaucoup d'indociles, de vains discoureurs et de séducteurs, surtout parmi les circoncis :",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "84536aa81b01",
+   "la": "Quos opórtet redárgui: qui univérsas domos subvértunt, docéntes quæ non opórtet, turpis lucri grátia.",
+   "heure": "matines",
+   "fr": "il faut les réfuter ceux-là qui bouleversent des familles entières en enseignant ce qu'il ne faut pas, pour un gain honteux.",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "876babb05850",
+   "la": "℟. Ecce sacérdos magnus, qui in diébus suis plácuit Deo:",
+   "heure": "matines",
+   "fr": "℟. Voici le grand pontife, qui pendant sa vie a plu à Dieu :",
+   "page": "[113]",
+   "note": "au Commun des Docteurs (p. [133]) : « Voici le grand-prêtre »"
+  },
+  {
+   "la_sha1": "cc0dfeffe01e",
+   "la": "* Ideo jurejurándo fecit illum Dóminus créscere in plebem suam.",
+   "heure": "matines",
+   "fr": "* C'est pourquoi par serment le Seigneur l'a fait grandir pour son peuple.",
+   "page": "[113]",
+   "note": "au Commun des Docteurs (p. [133]) : « Voici le grand-prêtre »"
+  },
+  {
+   "la_sha1": "18ec91020a26",
+   "la": "℟. Ideo jurejurándo fecit illum Dóminus créscere in plebem suam.",
+   "heure": "matines",
+   "fr": "℟. C'est pourquoi par serment le Seigneur l'a fait grandir pour son peuple.",
+   "page": "[113]",
+   "note": "au Commun des Docteurs (p. [133]) : « Voici le grand-prêtre »"
+  },
+  {
+   "la_sha1": "7d6c64e89163",
+   "la": "℣. Benedictiónem ómnium géntium dedit illi, et testaméntum suum confirmávit super caput ejus.",
+   "heure": "matines",
+   "fr": "℣. La bénédiction de toutes les nations, il la lui a donnée, et il a confirmé son alliance sur sa tête.",
+   "page": "[113]",
+   "note": "au Commun des Docteurs (p. [133]) : « Voici le grand-prêtre »"
+  },
+  {
+   "la_sha1": "4b9e23cdfddd",
+   "la": "Tu autem lóquere quæ decent sanam doctrínam:",
+   "heure": "matines",
+   "fr": "Pour toi, dis ce qui est conforme à la saine doctrine :",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "5ad45f642ca7",
+   "la": "Senes ut sóbrii sint, pudíci, prudéntes, sani in fide, in dilectióne, in patiéntia:",
+   "heure": "matines",
+   "fr": "aux vieillards d'être sobres, pudiques, prudents, purs dans la foi, dans la charité, dans la patience :",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "2df5a4b82115",
+   "la": "Anus simíliter in hábitu sancto, non criminatríces, non multo vino serviéntes, bene docéntes:",
+   "heure": "matines",
+   "fr": "pareillement aux femmes âgées, d'avoir un maintien religieux, de n'être ni médisantes, ni asservies à l'usage trop fréquent du vin, d'enseigner le bien,",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "2a6ce004fa08",
+   "la": "Ut prudéntiam dóceant adolescéntulas, ut viros suos ament, fílios suos díligant,",
+   "heure": "matines",
+   "fr": "afin d'apprendre aux jeunes femmes à aimer leurs maris, leurs enfants,",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "1d8d2031cf94",
+   "la": "Prudéntes, castas, sóbrias, domus curam habéntes, benígnas, súbditas viris suis, ut non blasphemétur verbum Dei.",
+   "heure": "matines",
+   "fr": "à être prudentes, chastes, sobres, occupées de leurs maisons, bienveillantes, soumises à leurs maris, de peur que la parole de Dieu ne soit blasphémée.",
+   "page": "[113]"
+  },
+  {
+   "la_sha1": "b3a5a96e187c",
+   "la": "Júvenes simíliter hortáre ut sóbrii sint.",
+   "heure": "matines",
+   "fr": "Exhorte également les jeunes gens à être tempérants.",
+   "page": "[114]"
+  },
+  {
+   "la_sha1": "318450235457",
+   "la": "In ómnibus teípsum præbe exémplum bonórum óperum, in doctrína, in integritáte, in gravitáte,",
+   "heure": "matines",
+   "fr": "Montre-toi toi-même, en tout, un exemple des bonnes œuvres, dans la doctrine que tu donneras, dans son intégrité, sa gravité,",
+   "page": "[114]"
+  },
+  {
+   "la_sha1": "a487e7e5321d",
+   "la": "Verbum sanum, irreprehensíbile: ut is qui ex advérso est, vereátur, nihil habens malum dícere de nobis.",
+   "heure": "matines",
+   "fr": "avec une parole saine, irrépréhensible ; en sorte que l'adversaire soit confus n'ayant point de mal à dire de nous.",
+   "page": "[114]"
+  },
+  {
+   "la_sha1": "899483692d31",
+   "la": "℟. Jurávit Dóminus, et non pœnitébit eum:",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur l'a juré et il ne se dédira pas :",
+   "page": "[114]"
+  },
+  {
+   "la_sha1": "2b0160e049e8",
+   "la": "* Tu es sacérdos in ætérnum secúndum órdinem Melchísedech.",
+   "heure": "matines",
+   "fr": "* Tu es prêtre pour l'éternité, selon le type de Melchisédech.",
+   "page": "[114]"
+  },
+  {
+   "la_sha1": "5d7fc83ba292",
+   "la": "℟. Tu es sacérdos in ætérnum secúndum órdinem Melchísedech.",
+   "heure": "matines",
+   "fr": "℟. Tu es prêtre pour l'éternité, selon le type de Melchisédech.",
+   "page": "[114]"
+  },
+  {
+   "la_sha1": "931a5248024e",
+   "la": "℣. Dixit Dóminus Dómino meo, Sede a dextris meis.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur a dit à mon Seigneur : Assieds-toi à ma droite.",
+   "page": "[114]"
+  },
+  {
+   "la_sha1": "f8545ac4c129",
+   "la": "[r]Ant.[/r] Invocántem * exaudívit Dóminus Sanctum suum; Dóminus exaudívit eum, et constítuit eum in pace.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Seigneur a exaucé son Saint qui l'invoquait ; le Seigneur l'a exaucé et l'a établi dans la paix.",
+   "page": "[115]"
+  },
+  {
+   "la_sha1": "87c9b4e9109a",
+   "la": "[r]Ant.[/r] Invocántem exaudívit Dóminus Sanctum suum; Dóminus exaudívit eum, et constítuit eum in pace.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Seigneur a exaucé son Saint qui l'invoquait ; le Seigneur l'a exaucé et l'a établi dans la paix.",
+   "page": "[115]"
+  },
+  {
+   "la_sha1": "73ff260afc48",
+   "la": "[r]Ant.[/r] Læténtur omnes * qui sperant in te, Dómine; quóniam tu benedixísti justo, scuto bonæ voluntátis tuæ coronásti eum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Qu'ils se réjouissent, tous ceux qui espèrent en vous, Seigneur, car vous avez béni le juste et du bouclier de votre faveur vous l'avez couronné.",
+   "page": "[116]",
+   "note": "avant le psaume : « Seigneur ; car vous avez béni »"
+  },
+  {
+   "la_sha1": "1ec37d08ab45",
+   "la": "[r]Ant.[/r] Læténtur omnes qui sperant in te, Dómine; quóniam tu benedixísti justo, scuto bonæ voluntátis tuæ coronásti eum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Qu'ils se réjouissent, tous ceux qui espèrent en vous, Seigneur, car vous avez béni le juste et du bouclier de votre faveur vous l'avez couronné.",
+   "page": "[116]",
+   "note": "avant le psaume : « Seigneur ; car vous avez béni »"
+  },
+  {
+   "la_sha1": "72405230428f",
+   "la": "[r]Ant.[/r] Dómine, Dóminus noster, * quam admirábile est nomen tuum in univérsa terra! quia glória et honóre coronásti Sanctum tuum, et constituísti eum super ópera mánuum tuárum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Seigneur, notre Seigneur, qu'admirable est votre nom par toute la terre : car de gloire et d'honneur, vous avez couronné votre Saint et vous l'avez établi sur les œuvres de vos mains.",
+   "page": "[117]"
+  },
+  {
+   "la_sha1": "b8bf8833af2c",
+   "la": "[r]Ant.[/r] Dómine, Dóminus noster, quam admirábile est nomen tuum in univérsa terra! quia glória et honóre coronásti Sanctum tuum, et constituísti eum super ópera mánuum tuárum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Seigneur, notre Seigneur, qu'admirable est votre nom par toute la terre : car de gloire et d'honneur, vous avez couronné votre Saint et vous l'avez établi sur les œuvres de vos mains.",
+   "page": "[117]"
+  },
+  {
+   "la_sha1": "24b8a5ebf7fc",
+   "la": "℣. Elégit eum Dóminus sacerdótem sibi.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur l'a choisi pour son prêtre.",
+   "page": "[117]"
+  },
+  {
+   "la_sha1": "349e7465e858",
+   "la": "℟. Ad sacrificándum ei hóstiam laudis.",
+   "heure": "matines",
+   "fr": "℟. Pour lui sacrifier l'hostie de louange.",
+   "page": "[117]"
+  },
+  {
+   "la_sha1": "40c6aaad5169",
+   "la": "℟. Invéni David servum meum, óleo sancto meo unxi eum:",
+   "heure": "matines",
+   "fr": "℟. J'ai trouvé David mon serviteur et je l'ai oint de mon huile sainte",
+   "page": "[117]"
+  },
+  {
+   "la_sha1": "4bbfcc9c25a3",
+   "la": "* Manus enim mea auxiliábitur ei.",
+   "heure": "matines",
+   "fr": "* Car ma main le secourra.",
+   "page": "[117]"
+  },
+  {
+   "la_sha1": "4114495b9d49",
+   "la": "℟. Manus enim mea auxiliábitur ei.",
+   "heure": "matines",
+   "fr": "℟. Car ma main le secourra.",
+   "page": "[117]"
+  },
+  {
+   "la_sha1": "b39f3a3b8e66",
+   "la": "℣. Nihil profíciet inimícus in eo, et fílius iniquitátis non nocébit ei.",
+   "heure": "matines",
+   "fr": "℣. L'ennemi ne pourra rien contre lui, et le fils d'iniquité ne lui nuira point.",
+   "page": "[117]"
+  },
+  {
+   "la_sha1": "7dfd6980e656",
+   "la": "℟. Pósui adjutórium super poténtem, et exaltávi eléctum de plebe mea:",
+   "heure": "matines",
+   "fr": "℟. J'ai mis mon secours en celui qui est puissant, et j'ai exalté celui que j'ai choisi d'entre mon peuple",
+   "page": "[118]"
+  },
+  {
+   "la_sha1": "7de66ecd3e02",
+   "la": "℣. Invéni David servum meum, óleo sancto meo unxi eum.",
+   "heure": "matines",
+   "fr": "℣. J'ai trouvé David mon serviteur, et l'ai oint de mon huile sainte.",
+   "page": "[118]"
+  },
+  {
+   "la_sha1": "4bbfcc9c25a3",
+   "la": "* Manus enim mea auxiliábitur ei.",
+   "apres": "℟. Pósui adjutórium super poténtem, et exaltávi eléctum de plebe mea:",
+   "heure": "matines",
+   "fr": "* Car ma main lui prêtera secours.",
+   "page": "[118]"
+  },
+  {
+   "la_sha1": "4114495b9d49",
+   "la": "℟. Manus enim mea auxiliábitur ei.",
+   "apres": "℣. Invéni David servum meum, óleo sancto meo unxi eum.",
+   "heure": "matines",
+   "fr": "℟. Car ma main lui prêtera secours.",
+   "page": "[118]"
+  },
+  {
+   "la_sha1": "842bf5cb2024",
+   "la": "℟. Iste est, qui ante Deum magnas virtútes operátus est, et omnis terra doctrína ejus repléta est:",
+   "heure": "matines",
+   "fr": "℟. Voici celui qui, devant Dieu, a pratiqué de grandes vertus et toute la terre est remplie de sa doctrine :",
+   "page": "[118]"
+  },
+  {
+   "la_sha1": "b31846655df8",
+   "la": "* Ipse intercédat pro peccátis ómnium populórum.",
+   "heure": "matines",
+   "fr": "* Qu'il intercède lui-même pour les péchés de tous les peuples.",
+   "page": "[118]"
+  },
+  {
+   "la_sha1": "b2813e255e41",
+   "la": "℟. Ipse intercédat pro peccátis ómnium populórum.",
+   "heure": "matines",
+   "fr": "℟. Qu'il intercède lui-même pour les péchés de tous les peuples.",
+   "page": "[118]"
+  },
+  {
+   "la_sha1": "9df8b2f5b958",
+   "la": "[r]Ant.[/r] Dómine, * iste Sanctus habitábit in tabernáculo tuo, operátus est justítiam, requiéscet in monte sancto tuo.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Seigneur, ce Saint habitera dans votre tabernacle, il a pratiqué la justice, il reposera sur votre sainte montagne.",
+   "page": "[119]",
+   "note": "avant le psaume : « il a pratiqué la justice et il reposera sur votre montagne sainte »"
+  },
+  {
+   "la_sha1": "940b0fea6a0f",
+   "la": "[r]Ant.[/r] Dómine, iste Sanctus habitábit in tabernáculo tuo, operátus est justítiam, requiéscet in monte sancto tuo.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Seigneur, ce Saint habitera dans votre tabernacle, il a pratiqué la justice, il reposera sur votre sainte montagne.",
+   "page": "[119]",
+   "note": "avant le psaume : « il a pratiqué la justice et il reposera sur votre montagne sainte »"
+  },
+  {
+   "la_sha1": "180b0c450f43",
+   "la": "[r]Ant.[/r] Vitam pétiit * a te, et tribuísti ei, Dómine: glóriam et magnum decórem imposuísti super eum; posuísti in cápite ejus corónam de lápide pretióso.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] La vie qu'il vous a demandée, vous la lui avez donnée, Seigneur : vous l'avez couvert de gloire et de splendeur ; vous avez mis sur sa tête une couronne en pierre précieuse.",
+   "page": "[120]"
+  },
+  {
+   "la_sha1": "76c86b1b7cf5",
+   "la": "[r]Ant.[/r] Vitam pétiit a te, et tribuísti ei, Dómine: glóriam et magnum decórem imposuísti super eum; posuísti in cápite ejus corónam de lápide pretióso.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] La vie qu'il vous a demandée, vous la lui avez donnée, Seigneur : vous l'avez couvert de gloire et de splendeur ; vous avez mis sur sa tête une couronne en pierre précieuse.",
+   "page": "[120]"
+  },
+  {
+   "la_sha1": "158015cc116d",
+   "la": "[r]Ant.[/r] Hic accípiet * benedictiónem a Dómino, et misericórdiam a Deo salutári suo: quia hæc est generátio quæréntium Dóminum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Il recevra la bénédiction du Seigneur et la miséricorde du Dieu son sauveur ; car voilà bien la génération de ceux qui cherchent le Seigneur.",
+   "page": "[121]",
+   "note": "avant le psaume : « Celui-ci recevra la bénédiction du Seigneur »"
+  },
+  {
+   "la_sha1": "b9c3bba6fe98",
+   "la": "[r]Ant.[/r] Hic accípiet benedictiónem a Dómino, et misericórdiam a Deo salutári suo: quia hæc est generátio quæréntium Dóminum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Il recevra la bénédiction du Seigneur et la miséricorde du Dieu son sauveur ; car voilà bien la génération de ceux qui cherchent le Seigneur.",
+   "page": "[121]",
+   "note": "avant le psaume : « Celui-ci recevra la bénédiction du Seigneur »"
+  },
+  {
+   "la_sha1": "92c1236fafa2",
+   "la": "℣. Tu es sacérdos in ætérnum.",
+   "heure": "matines",
+   "fr": "℣. Tu es Prêtre pour l'éternité.",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "3b91f785d23a",
+   "la": "℟. Secúndum órdinem Melchísedech.",
+   "heure": "matines",
+   "fr": "℟. Selon l'ordre de Melchisédech.",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "6da7fe2225fc",
+   "la": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Homo péregre proficíscens, vocávit servos suos, et trádidit illis bona sua. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Jésus dit à ses disciples cette parabole : Un homme partant en voyage appela ses serviteurs, et leur remit ses biens. Et le reste.",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "7ce6f049c5d1",
+   "la": "Léctio sancti Evangélii, fratres caríssimi, solícite consideráre nos ádmonet, ne nos, qui plus céteris in hoc mundo accepísse áliquid cérnimur, ab Auctóre mundi grávius inde judicémur. Cum enim augéntur dona, ratiónes étiam crescunt donórum. Tanto ergo esse humílior atque ad serviéndum Deo prómptior quisque debet ex múnere, quanto se obligatiórem esse cónspicit in reddénda ratióne. Ecce homo, qui péregre proficíscitur, servos suos vocat, eisque ad negótium talénta partítur. Post multum vero témporis positúrus ratiónem revértitur: bene operántes pro apportáto lucro remúnerat, servum vero a bono ópere torpéntem damnat.",
+   "heure": "matines",
+   "fr": "La leçon du saint Évangile, frères bien-aimés, nous avertit de réfléchir attentivement, afin que nous, qui avons reçu en ce monde plus que les autres, nous ne soyons pas jugés plus sévèrement par l'Auteur du monde. Avec la largesse des dons, grandit l'exigence des comptes. Chacun doit donc prendre motif du don qu'il reçoit, pour être d'autant plus humble et se dévouer d'autant plus promptement au service de Dieu, qu'il s'aperçoit devoir rendre compte de plus d'obligations. Voilà cet homme qui part en voyage, il appelle ses serviteurs et leur distribue des talents à faire fructifier. Mais longtemps après il revient pour demander des comptes. Il récompense du gain qu'ils apportent ceux qui ont travaillé, mais il condamne le serviteur indolent dans la pratique du bien.",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "521c3191ca02",
+   "la": "℟. Amávit eum Dóminus, et ornávit eum: stolam glóriæ índuit eum,",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur l'a aimé et l'a paré : il l'a revêtu d'une robe de gloire :",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "489bd808151e",
+   "la": "* Et ad portas paradísi coronávit eum.",
+   "heure": "matines",
+   "fr": "* Et il l'a couronné aux portes du paradis.",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "6dc2751d551c",
+   "la": "℟. Et ad portas paradísi coronávit eum.",
+   "heure": "matines",
+   "fr": "℟. Et il l'a couronné aux portes du paradis.",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "3e228baf9008",
+   "la": "℣. Induit eum Dóminus lorícam fídei, et ornávit eum.",
+   "heure": "matines",
+   "fr": "℣. Il l'a revêtu de la cuirasse de la foi et l'a paré.",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "c82e9b52a941",
+   "la": "℣. Índuit eum Dóminus lorícam fídei, et ornávit eum.",
+   "heure": "matines",
+   "fr": "℣. Il l'a revêtu de la cuirasse de la foi et l'a paré.",
+   "page": "[122]"
+  },
+  {
+   "la_sha1": "8dea15e123dd",
+   "la": "Quis ítaque iste homo est qui péregre proficíscitur, nisi Redémptor noster, qui, in ea carne quam assúmpserat, ábiit in cælum? Carnis enim locus próprius terra est; quæ quasi ad peregrína dúcitur, dum per Redemptórem nostrum in cælo collocátur. Sed homo iste, péregre proficíscens, servis suis bona sua trádidit; quia fidélibus suis spirituália dona concéssit. Et uni quidem quinque talénta, álii duo, álii vero commísit unum. Quinque étenim sunt córporis sensus, vidélicet: visus, audítus, gustus, odorátus et tactus. Quinque ergo taléntis, donum quinque sénsuum, id est, exteriórum sciéntia, exprímitur. Duóbus vero, intelléctus et operátio designátur. Uníus autem talénti nómine, intelléctus tantúmmodo designátur.",
+   "heure": "matines",
+   "fr": "Quel est donc cet homme qui part pour un voyage, sinon notre Rédempteur qui, dans la chair même qu'il avait prise, est monté au ciel ? Car la terre est le lieu propre de la chair : et celle-ci est en quelque sorte conduite en pèlerinage, quand elle est placée dans le ciel par notre Rédempteur. Mais cet homme, partant pour un voyage, remit ses biens à ses serviteurs, parce qu'il laissa à ses fidèles des dons spirituels. A l'un il confia cinq talents, à un autre, deux, à un troisième, un seul. C'est qu'en effet le corps a cinq sens : la vue, l'ouïe, le goût, l'odorat et le toucher. Le don des cinq talents exprime donc le don des cinq sens, c'est-à-dire de la connaissance des choses extérieures. Les deux talents désignent l'intelligence et l'action. L'unique talent représente seulement l'intelligence.",
+   "page": "[123]"
+  },
+  {
+   "la_sha1": "e22b8ccee366",
+   "la": "℟. Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris:",
+   "heure": "matines",
+   "fr": "℟. Que vos reins soient ceints et vos lampes ardentes dans vos mains :",
+   "page": "[123]"
+  },
+  {
+   "la_sha1": "1731032c7e45",
+   "la": "* Et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis.",
+   "heure": "matines",
+   "fr": "* Et vous, soyez semblables à des hommes qui attendent que leur maître revienne des noces.",
+   "page": "[123]"
+  },
+  {
+   "la_sha1": "d87391cdee05",
+   "la": "℟. Et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis.",
+   "heure": "matines",
+   "fr": "℟. Et vous, soyez semblables à des hommes qui attendent que leur maître revienne des noces.",
+   "page": "[123]"
+  },
+  {
+   "la_sha1": "a305556f171d",
+   "la": "℣. Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit.",
+   "heure": "matines",
+   "fr": "℣. Veillez donc, parce que vous ne savez pas l'heure à laquelle viendra votre Maître.",
+   "page": "[123]"
+  },
+  {
+   "la_sha1": "a7ce140a35e6",
+   "la": "Sed is, qui quinque talénta accéperat, ália quinque lucrátus est: quia sunt nonnúlli, qui, etsi intérna ac mýstica penetráre nésciunt, pro intentióne tamen supérnæ pátriæ docent recta quos possunt; de ipsis exterióribus, quæ accepérunt, duplum taléntum portant; dumque se a carnis petulántia et a terrenárum rerum ámbitu atque a visibílium voluptáte custódiunt, ab his étiam álios admonéndo compéscunt. Et sunt nonnúlli, qui, quasi duóbus taléntis ditáti, intelléctum atque operatiónem percípiunt, subtília de intérnis intélligunt, mira in exterióribus operántur; cumque et intelligéndo et operándo áliis prǽdicant, quasi duplicátum de negótio lucrum repórtant.",
+   "heure": "matines",
+   "fr": "Mais celui qui avait reçu cinq talents, en gagna cinq autres : il est en effet des hommes qui, bien qu'ils ne sachent pas pénétrer les choses profondes et cachées, s'efforcent, en vue de la patrie céleste, d'enseigner le bien à ceux à qui ils peuvent l'enseigner. Des talents extérieurs qu'ils ont reçus, ils apportent le double en se gardant des attaques de la chair et de l'ambition des choses terrestres et de la jouissance des choses visibles, et en apprenant aussi aux autres à s'en garder. D'autres hommes sont comme enrichis de deux talents, à savoir l'intelligence et l'action : ils comprennent les subtilités des choses profondes et font à l'extérieur des œuvres admirables. En prêchant aux autres par leur science et par leurs actions, ils rapportent de ce négoce un double gain.",
+   "page": "[123]"
+  },
+  {
+   "la_sha1": "4f189c5e7742",
+   "la": "[r]Ant.[/r] Ecce sacérdos magnus, * qui in diébus suis plácuit Deo, et invéntus est justus.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Voici le Grand-Prêtre qui pendant sa vie a plu à Dieu, et a été trouvé juste.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "1f7d99443beb",
+   "la": "[r]Ant.[/r] Ecce sacérdos magnus, qui in diébus suis plácuit Deo, et invéntus est justus.",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] Voici le Grand-Prêtre qui pendant sa vie a plu à Dieu, et a été trouvé juste.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "c12f6aef2339",
+   "la": "[r]Ant.[/r] Ecce sacérdos magnus.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Voici le Grand-Prêtre.",
+   "page": "[124]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "48288ced26a2",
+   "la": "[r]Ant.[/r] Non est invéntus * símilis illi, qui conserváret legem Excélsi.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Il ne s'en est pas trouvé de semblable à lui pour ainsi conserver la loi du Très-Haut.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "5c9624c07582",
+   "la": "[r]Ant.[/r] Non est invéntus símilis illi, qui conserváret legem Excélsi.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Il ne s'en est pas trouvé de semblable à lui pour ainsi conserver la loi du Très-Haut.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "7d69dd91c19c",
+   "la": "[r]Ant.[/r] Non est invéntus.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Il ne s'en est pas trouvé.",
+   "page": "[124]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "672479608dee",
+   "la": "[r]Ant.[/r] Ideo jurejurándo * fecit illum Dóminus créscere in plebem suam.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] C'est pourquoi, par serment, le Seigneur l'a fait grandir pour son peuple.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "d338477da6f5",
+   "la": "[r]Ant.[/r] Ideo jurejurándo fecit illum Dóminus créscere in plebem suam.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] C'est pourquoi, par serment, le Seigneur l'a fait grandir pour son peuple.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "b76152eb02bb",
+   "la": "[r]Ant.[/r] Ideo jurejurándo.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] C'est pourquoi, par serment.",
+   "page": "[124]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "09e537079210",
+   "la": "[r]Ant.[/r] Sacerdótes Dei, * benedícite Dóminum: servi Dómini, hymnum dícite Deo. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Prêtres de Dieu, bénissez le Seigneur : serviteurs du Seigneur, dites une hymne à Dieu, alléluia.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "f5ddcd1800f2",
+   "la": "[r]Ant.[/r] Sacerdótes Dei, benedícite Dóminum: servi Dómini, hymnum dícite Deo. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Prêtres de Dieu, bénissez le Seigneur : serviteurs du Seigneur, dites une hymne à Dieu, alléluia.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "a4ab9d5f5f92",
+   "la": "[r]Ant.[/r] Serve bone * et fidélis, intra in gáudium Dómini tui.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Serviteur bon et fidèle, entre dans la joie de ton Seigneur.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "ef46392b2665",
+   "la": "[r]Ant.[/r] Serve bone et fidélis, intra in gáudium Dómini tui.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Serviteur bon et fidèle, entre dans la joie de ton Seigneur.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "e315a0e703d8",
+   "la": "[r]Ant.[/r] Serve bone.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Serviteur bon.",
+   "page": "[124]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "6aa856e3ddd8",
+   "la": "Ecce sacérdos magnus, qui in diébus suis plácuit Deo, et invéntus est justus: et in témpore iracúndiæ factus est reconciliátio.",
+   "heure": "laudes, tierce",
+   "fr": "Voici un grand prêtre qui, aux jours de sa vie, a plu à Dieu et a été trouvé juste et qui, au temps de la colère, est devenu réconciliation.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "2e38d2bc66f4",
+   "la": "Jesu Redémptor ómnium,\nPerpes coróna Prǽsulum,\nIn hac die cleméntius\nIndúlgeas precántibus.",
+   "heure": "laudes",
+   "fr": "Jésus Rédempteur de tous,\nÉternelle couronne des Pontifes,\nEn ce jour avec plus de clémence,\nSois indulgent à qui te prie.",
+   "page": "[124]"
+  },
+  {
+   "la_sha1": "0c787abb6985",
+   "la": "Tui sacri qua nóminis\nConféssor almus cláruit:\nHujus celébrat ánnua\nDevóta plebs solémnia.",
+   "heure": "laudes",
+   "fr": "C'est le jour où de ton saint nom\nCet aimable Confesseur a été glorifié.\nSon anniversaire est célébré\nPar le peuple dévot, solennellement.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "ed3b89041750",
+   "la": "Qui rite mundi gáudia\nHujus cadúca réspuens,\nÆternitátis prǽmio\nPotítur inter Ángelos.",
+   "heure": "laudes",
+   "fr": "Celui qui, sagement, de ce monde,\nA rejeté les joies caduques,\nDes récompenses éternelles\nJouit maintenant parmi les Anges.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "c38c84789c2c",
+   "la": "Hujus benígnus ánnue\nNobis sequi vestígia:\nHujus precátu, sérvulis\nDimítte noxam críminis.",
+   "heure": "laudes",
+   "fr": "D'un tel Saint, daigne nous donner\nDe suivre les traces,\nEt par sa prière, à tes petits serviteurs,\nRemets la dette du péché.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "1c04ca46ca83",
+   "la": "Hujus benígnus ánnue\nNobis sequi vestígia:\nHujus precátu, sérvulis\nDimítte noxam críminis.\n\nSit Christe, Rex piíssime,\nTibi, Patríque glória,\nCum Spíritu Paráclito,\nNunc, et per omne sǽculum.",
+   "heure": "laudes",
+   "fr": "D'un tel Saint, daigne nous donner\nDe suivre les traces,\nEt par sa prière, à tes petits serviteurs,\nRemets la dette du péché.\n\nO Christ, Roi de miséricorde,\nGloire soit à toi, ainsi qu'au Père,\nEt à l'Esprit Paraclet,\nMaintenant et dans tous les siècles.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "f76c50b2d180",
+   "la": "℣. Justum dedúxit Dóminus per vias rectas.",
+   "heure": "laudes, vêpres",
+   "fr": "℣. Le Seigneur a conduit le juste par des voies de droiture.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "5578af46ba1a",
+   "la": "℟. Et osténdit illi regnum Dei.",
+   "heure": "laudes, none, vêpres",
+   "fr": "℟. Et il lui a montré le royaume de Dieu.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "72ec47a603fd",
+   "la": "[r]Ant.[/r] Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Fort bien, serviteur, bon et fidèle ! Parce que tu as été fidèle pour peu de choses, je t'en confierai beaucoup, dit le Seigneur.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "85fc715ca3f6",
+   "la": "[r]Ant.[/r] Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Fort bien, serviteur, bon et fidèle ! Parce que tu as été fidèle pour peu de choses, je t'en confierai beaucoup, dit le Seigneur.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "b3a941d7f185",
+   "la": "[r]Ant.[/r] Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constituam, dicit Dóminus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Fort bien, serviteur, bon et fidèle ! Parce que tu as été fidèle pour peu de choses, je t'en confierai beaucoup, dit le Seigneur.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "59011080867c",
+   "la": "[r]Ant.[/r] Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constituam, dicit Dóminus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Fort bien, serviteur, bon et fidèle ! Parce que tu as été fidèle pour peu de choses, je t'en confierai beaucoup, dit le Seigneur.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "d48e2183dd65",
+   "la": "℟.br. Amávit eum Dóminus, * Et ornávit eum.",
+   "heure": "tierce",
+   "fr": "℟.br. Le Seigneur l'a aimé. * Et l'a paré.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "adfa9cb423d5",
+   "la": "℟. Amávit eum Dóminus, * Et ornávit eum.",
+   "heure": "tierce",
+   "fr": "℟. Le Seigneur l'a aimé. * Et l'a paré.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "d4ecd1281eb4",
+   "la": "℟. Et ornávit eum.",
+   "heure": "tierce",
+   "fr": "℟. Et l'a paré.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "d9e64749c3a4",
+   "la": "℟. Stolam glóriæ índuit eum.",
+   "heure": "laudes",
+   "fr": "℟. Il l'a revêtu de la robe de gloire.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "b78752a2cefc",
+   "la": "℣. Stolam glóriæ índuit eum.",
+   "heure": "tierce",
+   "fr": "℣. Il l'a revêtu de la robe de gloire.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "24b8a5ebf7fc",
+   "la": "℣. Elégit eum Dóminus sacerdótem sibi.",
+   "heure": "tierce",
+   "fr": "℣. Le Seigneur l'a choisi pour être son prêtre.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "349e7465e858",
+   "la": "℟. Ad sacrificándum ei hóstiam laudis.",
+   "heure": "tierce",
+   "fr": "℟. Pour lui sacrifier l'hostie de louange.",
+   "page": "[125]"
+  },
+  {
+   "la_sha1": "77d47ec02313",
+   "la": "Non est invéntus símilis illi, qui conserváret legem Excélsi: ídeo jurejurándo fecit illum Dóminus créscere in plebem suam.",
+   "heure": "sexte",
+   "fr": "On n'en a point trouvé de semblable à lui, pour la conservation de la loi du Très-Haut ; c'est pourquoi le Seigneur, par serment, l'a fait grandir pour son peuple.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "47c697b76f0e",
+   "la": "℟.br. Elégit eum Dóminus * Sacerdótem sibi.",
+   "heure": "sexte",
+   "fr": "℟.br. Le Seigneur l'a choisi, * Pour être son prêtre.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "912fcc30163e",
+   "la": "℟. Elégit eum Dóminus * Sacerdótem sibi.",
+   "heure": "sexte",
+   "fr": "℟. Le Seigneur l'a choisi, * Pour être son prêtre.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "8c33f43b6d16",
+   "la": "℟. Sacerdótem sibi.",
+   "heure": "sexte",
+   "fr": "℟. Pour être son prêtre.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "349e7465e858",
+   "la": "℟. Ad sacrificándum ei hóstiam laudis.",
+   "heure": "vêpres",
+   "fr": "℟. Pour lui sacrifier l'hostie de louange.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "cbcca4d8aebd",
+   "la": "℣. Ad sacrificándum ei hóstiam laudis.",
+   "heure": "sexte",
+   "fr": "℣. Pour lui sacrifier l'hostie de louange.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "92c1236fafa2",
+   "la": "℣. Tu es sacérdos in ætérnum.",
+   "heure": "sexte",
+   "fr": "℣. Tu es prêtre pour l'éternité.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "3b91f785d23a",
+   "la": "℟. Secúndum órdinem Melchísedech.",
+   "heure": "sexte",
+   "fr": "℟. Selon l'ordre de Melchisédech.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "bedbc25e0bd7",
+   "la": "Fungi sacerdótio, et habére laudem in nómine ipsíus, et offérre illi incénsum dignum in odórem suavitátis.",
+   "heure": "prime, none",
+   "fr": "Dieu lui a donné d'exercer les fonctions sacerdotales, de célébrer les louanges de son nom et de lui offrir un digne encens en odeur de suavité.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "ec9eec376e4a",
+   "la": "℟.br. Tu es sacérdos * In ætérnum.",
+   "heure": "none",
+   "fr": "℟.br. Tu es prêtre * Pour l'éternité.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "b0c7dc972660",
+   "la": "℟. Tu es sacérdos * In ætérnum.",
+   "heure": "none",
+   "fr": "℟. Tu es prêtre * Pour l'éternité.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "4446c92108a3",
+   "la": "℟. In ætérnum.",
+   "heure": "none",
+   "fr": "℟. Pour l'éternité.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "e7c69102bdc8",
+   "la": "℣. Secúndum órdinem Melchísedech.",
+   "heure": "none",
+   "fr": "℣. Selon l'ordre de Melchisédech.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "f76c50b2d180",
+   "la": "℣. Justum dedúxit Dóminus per vias rectas.",
+   "heure": "none",
+   "fr": "℣. Le Seigneur a conduit le juste par des voies droites.",
+   "page": "[126]"
+  },
+  {
+   "la_sha1": "a9866b39b316",
+   "la": "[r]Ant.[/r] Amávit eum Dóminus, et ornávit eum: stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur l'a aimé et l'a paré : il l'a revêtu d'une robe de gloire et l'a couronné aux portes du paradis.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "b5d477b1f31b",
+   "la": "[r]Ant.[/r] Amávit eum Dóminus, * et ornávit eum: stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur l'a aimé et l'a paré : il l'a revêtu d'une robe de gloire et l'a couronné aux portes du paradis.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "e8318047ce9a",
+   "la": "[r]Ant.[/r] Dum esset Summus Póntifex, * terréna non métuit, sed ad cæléstia regna gloriósus migrávit.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Tandis qu'il était Souverain Pontife, il n'a pas craint les choses de la terre, mais il s'est dirigé, glorieux, vers le royaume céleste.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "bb478d1730db",
+   "la": "[r]Ant.[/r] Dum esset Summus Póntifex, terréna non métuit, sed ad cæléstia regna gloriósus migrávit.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Tandis qu'il était Souverain Pontife, il n'a pas craint les choses de la terre, mais il s'est dirigé, glorieux, vers le royaume céleste.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "da62ba317038",
+   "la": "[r]Ant.[/r] Dum esset Summus Póntifex.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Tandis qu'il était Souverain Pontife.",
+   "page": "[127]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "7d1b2f72263a",
+   "la": "De libro Ecclesiástici",
+   "heure": "matines",
+   "fr": "Du livre de l'Ecclésiastique.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "f9357dc5ce35",
+   "la": "De libro Ecclesiastici",
+   "heure": "matines",
+   "fr": "Du livre de l'Ecclésiastique.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "50e5d89a2cd1",
+   "la": "De Libro Ecclesiástici",
+   "heure": "matines",
+   "fr": "Du livre de l'Ecclésiastique.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "d130b6648368",
+   "la": "Laudémus viros gloriósos, et paréntes nostros in generatióne sua.",
+   "heure": "matines",
+   "fr": "Louons les hommes glorieux — nos pères qui nous ont engendrés.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "f23a09f6caff",
+   "la": "Multam glóriam fecit Dóminus: magnificéntia sua a sǽculo.",
+   "heure": "matines",
+   "fr": "Le Seigneur leur a fait grande gloire, — dans sa magnificence, dès le commencement.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "58342c94fff1",
+   "la": "Dominántes in potestátibus suis, hómines magni virtúte et prudéntia sua prǽditi, nuntiántes in prophétis dignitátem prophetárum:",
+   "heure": "matines",
+   "fr": "Dominant dans leurs états, — ces hommes de grand renom par leur puissance, — gratifiés du don de prudence, — se sont montrés dignes prophètes parmi les prophètes",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "45cc5e63630b",
+   "la": "Et imperántes in præsénti pópulo, et virtúte prudéntiæ pópulis sanctíssima verba:",
+   "heure": "matines",
+   "fr": "donnant avec autorité par la vertu de leur prudence — de très saintes paroles au peuple de leur temps,",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "f8f4045458e4",
+   "la": "In perítia sua requiréntes modos músicos, et narrántes cármina Scripturárum:",
+   "heure": "matines",
+   "fr": "cherchant artistement les harmonies musicales, — et composant les chants des Écritures.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "69ff82c7bf17",
+   "la": "Hómines dívites in virtúte, pulchritúdinis stúdium habéntes, pacificántes in dómibus suis.",
+   "heure": "matines",
+   "fr": "Ce furent des hommes riches en vertu, — ayant le goût de la beauté, — mettant la paix dans leurs maisons.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "5e7927f224d7",
+   "la": "Omnes isti in generatiónibus gentis suæ glóriam adépti sunt, et in diébus suis habéntur in láudibus.",
+   "heure": "matines",
+   "fr": "Tous ceux-là ont conquis la gloire parmi les générations de leur race — et pendant leur vie, reçu des louanges.",
+   "page": "[127]"
+  },
+  {
+   "la_sha1": "37d857f9fc0b",
+   "la": "Qui de illis nati sunt reliquérunt nomen narrándi laudes eórum.",
+   "heure": "matines",
+   "fr": "Ceux qui sont nés d'eux ont laissé un nom — qui raconte leurs louanges.",
+   "page": "[128]"
+  },
+  {
+   "la_sha1": "e83dbe6c4ccd",
+   "la": "Et sunt quorum non est memória: periérunt quasi qui non fúerint: et nati sunt quasi non nati, et fílii ipsórum cum ipsis.",
+   "heure": "matines",
+   "fr": "Il est d'autres hommes dont on n'a plus mémoire : — ils ont péri comme s'ils n'avaient jamais été, — et ils sont nés et leurs fils avec eux, — comme s'ils n'étaient pas nés.",
+   "page": "[128]"
+  },
+  {
+   "la_sha1": "07b52412ddde",
+   "la": "Sed illi viri misericórdiæ sunt, quorum pietátes non defuérunt.",
+   "heure": "matines",
+   "fr": "Ceux-là au contraire sont des hommes de miséricorde — dont les œuvres de piété n'ont pas été vaines.",
+   "page": "[128]"
+  },
+  {
+   "la_sha1": "13d06785d408",
+   "la": "Cum sémine eórum pérmanent bona:",
+   "heure": "matines",
+   "fr": "Avec leur postérité demeurent leurs biens ;",
+   "page": "[128]"
+  },
+  {
+   "la_sha1": "d52d258f7c41",
+   "la": "Hæréditas sancta nepótes eórum, et in testaméntis stetit semen eórum:",
+   "heure": "matines",
+   "fr": "leur descendance est un héritage saint — et leur race s'est maintenue dans les alliances.",
+   "page": "[128]"
+  },
+  {
+   "la_sha1": "8d2be9d5182c",
+   "la": "Et fílii eórum propter illos usque in ætérnum manent: semen eórum et glória eórum non derelinquétur.",
+   "heure": "matines",
+   "fr": "Et à cause d'eux leurs fils demeurent pour toujours : — leur postérité et leur gloire ne sera pas abandonnée.",
+   "page": "[128]"
+  },
+  {
+   "la_sha1": "181071d874a1",
+   "la": "Córpora ipsórum in pace sepúlta sunt, et nomen eórum vivit in generatiónem et generatiónem.",
+   "heure": "matines",
+   "fr": "Leurs corps sont ensevelis en paix — et leur nom vit de génération en génération.",
+   "page": "[128]"
+  },
+  {
+   "la_sha1": "056c6c75d54c",
+   "la": "Sapiéntiam ipsórum narrent pópuli, et laudem eórum núntiet ecclésia.",
+   "heure": "matines",
+   "fr": "Les peuples racontent leur sagesse — et l'Église proclame leur gloire.",
+   "page": "[128]"
+  },
+  {
+   "la_sha1": "b63ecae9bb47",
+   "la": "Beáti Patris Gregórii merita jam in tuto posita secúri magnificémus; qui, gubernaculum fidei viríliter tenens, ánchoram spei tranquilla jam in statióne compósuit, et plenam cæléstibus divítiis et ætérnis mercibus navem optato in littore collocávit. Qui, contra omnes adversarios, scutum timoris Dei tamdiu, donec ad victoriam perveníret. Quid enim fuit totus vitæ illíus cursus, nisi uníus cum vígili hoste conflictus?",
+   "heure": "matines",
+   "fr": "Du Bienheureux Père N... exaltons sans crainte les mérites désormais hors de tout conteste. Tenant avec fermeté le gouvernail de la foi, il a dès lors jeté l'ancre de l'espérance sur un rivage tranquille et il a fait entrer au port désiré, son navire rempli de richesses célestes et de biens éternels. Il a tenu infatigablement le bouclier de la crainte de Dieu, contre tous ses ennemis, jusqu'à ce qu'il obtienne la victoire. Le cours de toute sa vie fut-il autre chose qu'un combat contre l'ennemi qui veille ?",
+   "page": "[128]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "a00b42dbd414",
+   "la": "Sapiéntiam ómnium antiquórum exquíret sápiens, et in prophétis vacábit.",
+   "heure": "matines",
+   "fr": "Le sage s'enquerra de la sagesse de tous les anciens — et étudiera les prophètes.",
+   "page": "[132]"
+  },
+  {
+   "la_sha1": "d16a0118ef4a",
+   "la": "Narratiónem virórum nominatórum conservábit, et in versútias parabolárum simul introíbit.",
+   "heure": "matines",
+   "fr": "Il conservera les récits des hommes célèbres — et s'initiera en même temps aux figures des paraboles.",
+   "page": "[132]"
+  },
+  {
+   "la_sha1": "1f21d27bff5f",
+   "la": "Occúlta proverbiórum exquíret, et in abscónditis parabolárum conversábitur.",
+   "heure": "matines",
+   "fr": "Il cherchera les secrets des proverbes — et méditera les énigmes des paraboles.",
+   "page": "[132]"
+  },
+  {
+   "la_sha1": "13f229a1580b",
+   "la": "In médio magnatórum ministrábit, et in conspéctu prǽsidis apparébit.",
+   "heure": "matines",
+   "fr": "Au milieu des grands, il s'acquittera de son service, — et paraîtra devant le gouverneur.",
+   "page": "[132]"
+  },
+  {
+   "la_sha1": "733da00f54cd",
+   "la": "In terram alienigenárum géntium pertránsiet; bona enim et mala in homínibus tentábit.",
+   "heure": "matines",
+   "fr": "Il voyagera dans les terres des nations étrangères — et expérimentera les biens et les maux des humains.",
+   "page": "[133]"
+  },
+  {
+   "la_sha1": "47a5224802ca",
+   "la": "Cor suum tradet ad vigilándum dilúculo ad Dóminum, qui fecit illum, et in conspéctu Altíssimi deprecábitur.",
+   "heure": "matines",
+   "fr": "Il appliquera son cœur à veiller dès l'aube, — auprès du Seigneur qui l'a créé — et priera en présence du Très-Haut.",
+   "page": "[133]"
+  },
+  {
+   "la_sha1": "95aaf2f91329",
+   "la": "Apériet os suum in oratióne, et pro delíctis suis deprecábitur.",
+   "heure": "matines",
+   "fr": "C'est dans la prière qu'il ouvrira sa bouche — et pour ses péchés, il sera suppliant ;",
+   "page": "[133]"
+  },
+  {
+   "la_sha1": "77631290576a",
+   "la": "Si enim Dóminus magnus volúerit, spíritu intellegéntiæ replébit illum:",
+   "heure": "matines",
+   "fr": "car si le souverain Seigneur le veut, de l'esprit d'intelligence il le remplira,",
+   "page": "[133]"
+  },
+  {
+   "la_sha1": "7e61cd1d91b0",
+   "la": "Et ipse tamquam imbres mittet elóquia sapiéntiæ suæ, et in oratióne confitébitur Dómino:",
+   "heure": "matines",
+   "fr": "et lui, répandra comme la pluie les paroles de sa sagesse, — et louera le Seigneur dans la prière.",
+   "page": "[133]"
+  },
+  {
+   "la_sha1": "fee3e12008e8",
+   "la": "Et ipse díriget consílium ejus, et disciplínam, et in abscónditis suis consiliábitur.",
+   "heure": "matines",
+   "fr": "Le Seigneur dirigera ses conseils et sa doctrine, — et lui, méditera sur les secrets du Seigneur.",
+   "page": "[133]"
+  },
+  {
+   "la_sha1": "f4b1441140ab",
+   "la": "Ipse palam fáciet disciplínam doctrínæ suæ, et in lege testaménti Dómini gloriábitur.",
+   "heure": "matines",
+   "fr": "Lui-même publiera la morale de sa doctrine, — et dans la loi de l'alliance du Seigneur, il se glorifiera.",
+   "page": "[134]"
+  },
+  {
+   "la_sha1": "69a98f4be9a3",
+   "la": "Collaudábunt multi sapiéntiam ejus, et usque in sǽculum non delébitur.",
+   "heure": "matines",
+   "fr": "Beaucoup loueront sa sagesse, — et il ne sera jamais oublié.",
+   "page": "[134]"
+  },
+  {
+   "la_sha1": "73abdc155d6a",
+   "la": "Sapiéntiam ejus enarrábunt gentes, et laudem ejus enuntiábit Ecclésia.",
+   "heure": "matines",
+   "fr": "Les nations publieront sa sagesse, — et l'assemblée célébrera ses louanges.",
+   "page": "[134]"
+  },
+  {
+   "la_sha1": "7ac57476cc75",
+   "la": "Non recédet memória ejus, et nomen ejus requirétur a generatióne in generatiónem.",
+   "heure": "matines",
+   "fr": "Sa mémoire ne s'effacera point, — et son nom sera honoré de génération en génération.",
+   "page": "[134]"
+  },
+  {
+   "la_sha1": "eca4e17b1dd4",
+   "la": "In illo témpore: Dixit Jesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Jésus dit à ses disciples : Vous êtes le sel de la terre. Si le sel s'affadit, avec quoi le salera-t-on ? Et le reste.",
+   "page": "[136]"
+  },
+  {
+   "la_sha1": "b0d5001cfc76",
+   "la": "Osténdit Dóminus fátuos esse judicándos, qui temporálium bonórum vel cópiam sectántes vel inópiam metuéntes, amíttunt ætérna, quæ nec dari possunt ab homínibus nec auférri. Itaque, si sal infatuátum fúerit, in quo saliétur? Id est, si vos, per quos condiéndi sunt quodámmodo pópuli, metu persecutiónum temporálium amiséritis regna cælórum; qui erunt hómines, per quos a vobis error auferátur, cum vos elégerit Deus, per quos errórem áuferat ceterórum?",
+   "heure": "matines",
+   "fr": "Le Seigneur montre qu'il faut juger insensés ceux qui, recherchant l'abondance des biens du corps ou craignant leur privation, perdent les biens éternels, qui ne peuvent être ni donnés, ni ôtés par les hommes. Si le sel devient fade, avec quoi le salera-t-on ? C'est-à-dire, si vous, par qui les peuples doivent en quelque sorte être assaisonnés, vous perdez le royaume des cieux par la crainte des persécutions temporelles, quels seront les hommes qui vous tireront de l'erreur, vous que Dieu avait élus pour dissiper l'erreur des autres ?",
+   "page": "[136]"
+  },
+  {
+   "la_sha1": "0bd952f8063c",
+   "la": "℟. Iste est qui ante Deum magnas virtútes operátus est, et de omni corde suo laudávit Dóminum:",
+   "heure": "matines",
+   "fr": "℟. Voici celui qui, devant Dieu, a pratiqué de grandes vertus et, de tout son cœur, a loué le Seigneur.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "cb4b0ec9a555",
+   "la": "℣. Ecce homo sine queréla, verus Dei cultor, ábstinens se ab omni ópere malo, et pérmanens in innocéntia sua.",
+   "heure": "matines",
+   "fr": "℣. Voici l'homme sans reproche, adorateur de Dieu en vérité, s'abstenant de toute œuvre mauvaise et constant dans son innocence.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "b31846655df8",
+   "la": "* Ipse intercédat pro peccátis ómnium populórum.",
+   "apres": "℟. Iste est qui ante Deum magnas virtútes operátus est, et de omni corde suo laudávit Dóminum:",
+   "heure": "matines",
+   "fr": "* A lui d'intercéder pour les péchés de tous les peuples.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "b2813e255e41",
+   "la": "℟. Ipse intercédat pro peccátis ómnium populórum.",
+   "apres": "℣. Ecce homo sine queréla, verus Dei cultor, ábstinens se ab omni ópere malo, et pérmanens in innocéntia sua.",
+   "heure": "matines",
+   "fr": "℟. A lui d'intercéder pour les péchés de tous les peuples.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "ddecba7242ca",
+   "la": "Ergo ad níhilum valet sal infatuátum, nisi ut mittátur foras et calcétur ab homínibus. Non ítaque calcátur ab homínibus qui pátitur persecutiónem; sed qui, persecutiónem timéndo, infatuátur. Calcári enim non potest nisi inférior; sed inférior non est, qui, quamvis córpore multa in terra sustíneat, corde tamen fixus in cælo est.",
+   "heure": "matines",
+   "fr": "Donc le sel affadi n'est plus bon qu'à être jeté dehors et foulé aux pieds par les hommes. Celui qui est foulé aux pieds par les hommes, ce n'est pas celui qui souffre persécution ; mais celui qui s'affadit par la crainte de la persécution. En effet c'est ce qui est inférieur qui est foulé aux pieds ; mais il n'est pas inférieur celui qui a son cœur fixé dans le ciel, quoiqu'il souffre beaucoup dans son corps, sur la terre.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "1c13980784a4",
+   "la": "℟. In médio Ecclésiæ apéruit os ejus,",
+   "heure": "matines",
+   "fr": "℟. Au milieu de l'Église, il a ouvert la bouche.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "aa55732b0c3f",
+   "la": "* Et implévit eum Dóminus spíritu sapiéntiæ et intelléctus.",
+   "heure": "matines",
+   "fr": "* Et le Seigneur l'a rempli de l'Esprit de Sagesse et d'intelligence.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "e932f83496ae",
+   "la": "℟. Et implévit eum Dóminus spíritu sapiéntiæ et intelléctus.",
+   "heure": "matines",
+   "fr": "℟. Et le Seigneur l'a rempli de l'Esprit de Sagesse et d'intelligence.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "20c2f8143bee",
+   "la": "℣. Jucunditátem et exsultatiónem thesaurizávit super eum.",
+   "heure": "matines",
+   "fr": "℣. Il a amassé sur lui un trésor de joie et d'exultation.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "0c5a81caef5a",
+   "la": "Vos estis lumen mundi. Quómodo dixit supérius sal terræ, sic nunc dicit lumen mundi. Nam, neque supérius ista terra accipiénda est, quam pédibus corpóreis calcámus; sed hómines, qui in terra hábitant, vel étiam peccatóres, quorum condiéndis et exstinguéndis putóribus apostólicum salem Dóminus misit. Et hic mundum non cælum et terram, sed hómines qui sunt in mundo vel díligunt mundum, opórtet intélligi; quibus illuminándis Apóstoli missi sunt. Non potest cívitas abscóndi super montem pósita; id est, fundáta super insígnem magnámque justítiam, quam signíficat étiam ipse mons, in quo dísputat Dóminus.",
+   "heure": "matines",
+   "fr": "Vous êtes la lumière du monde. Comme le Seigneur a dit plus haut sel de la terre, ainsi dit-il maintenant lumière du monde. La terre dont il parlait n'est pas celle que nous foulons avec les pieds du corps ; mais elle désigne les hommes qui habitent sur la terre, ou encore les pécheurs auxquels le Seigneur a envoyé le sel apostolique, pour les saler et détruire leur corruption. Ainsi par le monde, il ne faut pas entendre le ciel et la terre, mais les hommes qui sont dans le monde, ou qui aiment le monde et auxquels les Apôtres sont envoyés pour les éclairer. Elle ne peut pas être cachée la ville placée sur la montagne ; c'est-à-dire, fondée sur l'éminente et grande justice que représente la montagne même sur laquelle le Seigneur enseigne.",
+   "page": "[137]"
+  },
+  {
+   "la_sha1": "696c9b335064",
+   "la": "Vos estis sal terræ: Quod si sal infatuátum fúerit, ad níhilum valet id quod saliétur. Sal, ut árbitror, terræ nullum est. Quómodo ergo Apóstolos sal terræ nuncupávit? Sed propríetas est quærénda dictórum, quam et Apostolórum offícium, et ipsíus salis natúra monstrábit. Sal est in se uno cóntinens aquæ et ignis eleméntum, et hoc ex duóbus est unum.",
+   "heure": "matines",
+   "fr": "Vous êtes le sel de la terre. Si le sel s'affadit, ce qu'il salera ne vaudra rien. A mon avis, il n'y a pas de sel de la terre. Comment donc appelle-t-il les Apôtres le sel de la terre ? Mais il faut chercher la vraie signification de ces paroles, que montreront l'office des Apôtres et la nature du sel lui-même. Le sel contient en lui l'élément de l'eau et celui du feu, et il est composé de l'un et de l'autre.",
+   "page": "[138]"
+  },
+  {
+   "la_sha1": "5f93815d02a3",
+   "la": "Hic ígitur in omnem usum humáni géneris efféctus, incorruptiónem corpóribus, quibus fúerit aspérsus, impértit, et ad omnem sensum cónditi sapóris aptíssimus est. Apóstoli autem sunt rerum cæléstium prædicatóres, et æternitátis velut satóres, immortalitátem ómnibus corpóribus, quibus eórum sermo aspérsus fúerit, conferéntes. Mérito ígitur sal terræ nuncupáti sunt, per doctrínæ virtútem saliéndi modo æternitáti córpora reservántes.",
+   "heure": "matines",
+   "fr": "Ce sel qui est devenu d'usage universel pour le genre, humain rend incorruptibles les corps qui en sont saupoudrés, et il est très apte à donner le goût de toute saveur cachée. Or les Apôtres sont les prédicateurs des choses célestes et comme les dispensateurs de l'éternité, conférant l'immortalité à tous les corps aspergés de leur parole. C'est donc à bon droit qu'ils sont nommés sel de la terre, puisqu'à la manière du sel, par la vertu de la doctrine, ils conservent les corps pour l'éternité.",
+   "page": "[139]"
+  },
+  {
+   "la_sha1": "b56869a9fdea",
+   "la": "Homilía sancti Joánnis Chrysóstomi",
+   "heure": "matines",
+   "fr": "Homélie de saint Jean Chrysostôme.",
+   "page": "[140]"
+  },
+  {
+   "la_sha1": "b08e8995badb",
+   "la": "Homilia sancti Joannis Chrysostomi",
+   "heure": "matines",
+   "fr": "Homélie de saint Jean Chrysostôme.",
+   "page": "[140]"
+  },
+  {
+   "la_sha1": "0b462a54f50b",
+   "la": "Homilía sancti Joánnis Chrysostomi",
+   "heure": "matines",
+   "fr": "Homélie de saint Jean Chrysostôme.",
+   "page": "[140]"
+  },
+  {
+   "la_sha1": "1c8c91e5ab40",
+   "la": "Homilia sancti Joannis Chrysostomi.",
+   "heure": "matines",
+   "fr": "Homélie de saint Jean Chrysostôme.",
+   "page": "[140]"
+  },
+  {
+   "la_sha1": "d471da99c162",
+   "la": "Atténdite quid díxerit, Vos estis sal terræ: per quod osténdit quam necessário ista præcípiat. Non enim de vestra, inquit, tantúmmodo vita, sed de univérso orbe vobis ratio reddénda est. Non ad duas quippe urbes, aut decem, aut vigínti, neque ad unam gentem vos mitto, sicut mittébam prophétas: sed ad omnem terram prorsus ac mare, totúmque mundum, et hunc váriis crimínibus oppréssum.",
+   "heure": "matines",
+   "fr": "Remarquez ces paroles : vous êtes le sel de la terre ; elles manifestent combien est nécessaire ce qu'il commande. Ce n'est pas, dit Jésus, de votre seule vie, mais du monde entier qu'il vous faut rendre compte. Ce n'est pas à deux villes, ou à dix, ou à vingt, ni à une nation que je vous envoie, comme j'envoyais les Prophètes, mais à la terre toute entière et à la mer et au monde entier, et à ce monde en tant qu'accablé de crimes divers.",
+   "page": "[140]"
+  },
+  {
+   "la_sha1": "41b69d7b3c09",
+   "la": "Dicéndo enim, Vos estis sal terræ, osténdit univérsam hóminum infatuátam esse natúram, et peccatórum vi corrúptam: et idcírco illas ab eis virtútes requírit, quæ máxime ad multórum salútem procurándam necessáriæ sunt atque útiles. Nam qui mansuétus est ac modéstus, et miséricors et justus, non intra se tantúmmodo hæc recte facta conclúdit, verum in aliórum quoque utilitátem præcláros hos fáciet efflúere fontes. Igitur qui corde mundo est atque pacíficus, et persecutiónem pro veritáte pátitur, nihilóminus in commúne cómmodum vitam instítuit.",
+   "heure": "matines",
+   "fr": "Car en disant : Vous êtes le sel de la terre, Notre-Seigneur montre que toute la nature humaine est affadie et corrompue par des péchés, et c'est pourquoi les vertus qu'il réclame d'eux, sont surtout nécessaires et utiles pour promouvoir le salut d'un grand nombre. Car celui qui est doux et modeste et miséricordieux et juste, n'enferme pas ces bonnes actions en lui-même et pour lui seul, mais il en fera des fontaines renommées, coulant aussi pour l'utilité des autres. L'homme au cœur pur et pacifique, et persécuté pour la vérité, c'est au profit commun qu'il mène ainsi sa vie.",
+   "page": "[140]"
+  },
+  {
+   "la_sha1": "ce24358611ca",
+   "la": "Ne ígitur putétis, inquit, ad lévia vos ducéndos esse certámina, neque exiguárum rerum vobis ineúndam esse ratiónem. Vos estis sal terræ. Quid ígitur? Ipsine putrefácta medicáti sunt? Nequáquam: neque enim fíeri potest, ut ea quæ jam corrúpta sunt, salis perfricatióne reparéntur. Non ergo hoc fecérunt, sed ante renováta, sibíque trádita, atque ab illa jam putrédine liberáta, aspergébant sale, et in ea novitáte conservábant, quam a Dómino suscéperant. Liberáre quippe a putrédine peccatórum, Christi virtútis est: ut autem ad illa íterum non revertántur, Apostolórum curæ est ac labóris.",
+   "heure": "matines",
+   "fr": "N'estimez donc pas légers, dit Notre-Seigneur, les combats où vous serez engagés, ni médiocres, les affaires dont vous aurez à rendre compte, car vous êtes le sel de la terre. Qu'est-ce à dire ? Ont-ils donc guéri la pourriture ? Non pas, car il est impossible que ce qui est déjà corrompu soit restauré par le contact du sel. Ils ne l'ont donc pas fait ; mais ce qui était auparavant renouvelé et leur était confié, déjà libéré de la pourriture, ils le saupoudraient de sel et le conservaient dans cette rénovation reçue du Seigneur. Car libérer de la pourriture des péchés, relève de la puissance du Christ ; empêcher que l'on y retombe, c'est l'affaire et la tâche des Apôtres.",
+   "page": "[140]"
+  },
+  {
+   "la_sha1": "b36a2b81cf25",
+   "la": "[r]Ant.[/r] Dómine, quinque talénta * tradidísti mihi, ecce ália quinque superlucrátus sum.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, vous m'aviez confié cinq talents ; en voici cinq autres ajoutés par mon gain.",
+   "page": "[141]"
+  },
+  {
+   "la_sha1": "380f7be10546",
+   "la": "[r]Ant.[/r] Dómine, quinque talénta tradidísti mihi, ecce ália quinque superlucrátus sum.",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, vous m'aviez confié cinq talents ; en voici cinq autres ajoutés par mon gain.",
+   "page": "[141]"
+  },
+  {
+   "la_sha1": "482f8b727bc8",
+   "la": "[r]Ant.[/r] Dómine, quinque talénta.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Seigneur, vous m'aviez confié cinq talents.",
+   "page": "[141]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "96c6673eda50",
+   "la": "[r]Ant.[/r] Euge, serve bone * in módico fidélis, intra in gáudium Dómini tui.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Fort bien, bon serviteur, fidèle pour l'humble service, entre dans la joie de ton Seigneur.",
+   "page": "[150]",
+   "note": "aux premières Vêpres (p. [141]) : « Très bien, bon serviteur »"
+  },
+  {
+   "la_sha1": "9eba5b3af5fe",
+   "la": "[r]Ant.[/r] Euge, serve bone in módico fidélis, intra in gáudium Dómini tui.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Fort bien, bon serviteur, fidèle pour l'humble service, entre dans la joie de ton Seigneur.",
+   "page": "[150]",
+   "note": "aux premières Vêpres (p. [141]) : « Très bien, bon serviteur »"
+  },
+  {
+   "la_sha1": "8d9629bb72b1",
+   "la": "[r]Ant.[/r] Euge, serve bone.",
+   "heure": "laudes, tierce",
+   "fr": "[r]Ant.[/r] Fort bien, bon serviteur.",
+   "page": "[150]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "2a9d498de09e",
+   "la": "[r]Ant.[/r] Fidélis servus * et prudens, quem constítuit Dóminus super famíliam suam.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Voilà le fidèle et prudent serviteur que le Seigneur a établi sur sa famille.",
+   "page": "[141]"
+  },
+  {
+   "la_sha1": "663ea0c10b2c",
+   "la": "[r]Ant.[/r] Fidélis servus et prudens, quem constítuit Dóminus super famíliam suam.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] Voilà le fidèle et prudent serviteur que le Seigneur a établi sur sa famille.",
+   "page": "[141]"
+  },
+  {
+   "la_sha1": "0387afb76d31",
+   "la": "[r]Ant.[/r] Fidélis servus.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Voilà le fidèle.",
+   "page": "[141]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "b00edbfd298f",
+   "la": "[r]Ant.[/r] Beátus ille servus, * quem, cum vénerit Dóminus ejus et pulsáverit jánuam, invénerit vigilántem.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux ce serviteur que le Seigneur, quand il viendra frapper à la porte, trouvera vigilant.",
+   "page": "[150]"
+  },
+  {
+   "la_sha1": "38d3bd846ed4",
+   "la": "[r]Ant.[/r] Beátus ille servus, quem, cum vénerit Dóminus ejus et pulsáverit jánuam, invénerit vigilántem.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux ce serviteur que le Seigneur, quand il viendra frapper à la porte, trouvera vigilant.",
+   "page": "[150]"
+  },
+  {
+   "la_sha1": "c9168dd058b8",
+   "la": "Beátus vir, qui invéntus est sine mácula, et qui post aurum non ábiit, nec sperávit in pecúnia et thesáuris. Quis est hic, et laudábimus eum? fecit enim mirabília in vita sua.",
+   "heure": "vêpres",
+   "fr": "Bienheureux l'homme qui a été trouvé sans faute, qui n'a pas couru après l'or, et n'a pas mis son espoir dans l'argent et les trésors. Quel est-il, et nous le louerons ? car il a fait des merveilles, dans sa vie.",
+   "page": "[141]"
+  },
+  {
+   "la_sha1": "562086da1aeb",
+   "la": "[r]Ant.[/r] Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Je le comparerai à l'homme sage qui a bâti sa maison sur la pierre.",
+   "page": "[142]"
+  },
+  {
+   "la_sha1": "9269cad5e2c3",
+   "la": "[r]Ant.[/r] Similábo eum * viro sapiénti, qui ædificávit domum suam supra petram.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je le comparerai à l'homme sage qui a bâti sa maison sur la pierre.",
+   "page": "[142]"
+  },
+  {
+   "la_sha1": "f2b779d23675",
+   "la": "[r]Ant.[/r] Similábo eum viro sapiénti qui ædificávit domum suam supra petram.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je le comparerai à l'homme sage qui a bâti sa maison sur la pierre.",
+   "page": "[142]"
+  },
+  {
+   "la_sha1": "e33190ab6dbb",
+   "la": "[r]Ant.[/r] Similábo eum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je le comparerai.",
+   "page": "[142]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "69518db1f194",
+   "la": "[r]Ant.[/r] Hic vir despíciens mundum * et terréna, triúmphans, divítias cælo cóndidit ore, manu.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Cet homme méprisant le monde et les choses de la terre, s'est assuré, triomphant, par sa parole et ses actes, des richesses dans le ciel.",
+   "page": "[142]"
+  },
+  {
+   "la_sha1": "b97055453724",
+   "la": "[r]Ant.[/r] Hic vir despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Cet homme méprisant le monde et les choses de la terre, s'est assuré, triomphant, par sa parole et ses actes, des richesses dans le ciel.",
+   "page": "[142]"
+  },
+  {
+   "la_sha1": "31ac07b7bfb6",
+   "la": "[r]Ant.[/r] Hic vir despíciens mundum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Cet homme méprisant le monde.",
+   "page": "[142]",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "a6fc31041a5f",
+   "la": "Deus, qui nos beáti Pauli Confessóris tui ánnua solemnitáte lætíficas: concéde propítius; ut cujus natalítia cólimus, étiam actiónes imitémur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu qui nous réjouissez par la fête annuelle du bienheureux N... votre Confesseur ; accordez-nous miséricordieusement que, fêtant sa naissance au ciel, nous imitions aussi ses actions.",
+   "page": "[143]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Paul"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "d7b49e1d52b0",
+   "la": "Deus, qui nos beáti Aléxii Confessóris tui ánnua solemnitáte lætíficas: concéde propítius; ut cujus natalítia cólimus, étiam actiónes imitémur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu qui nous réjouissez par la fête annuelle du bienheureux N... votre Confesseur ; accordez-nous miséricordieusement que, fêtant sa naissance au ciel, nous imitions aussi ses actions.",
+   "page": "[143]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Alexis"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "79e606154af8",
+   "la": "Deus, qui nos beáti Hyacínthi Confessóris tui ánnua solemnitáte lætíficas: concéde propítius; ut cujus natalítia cólimus, étiam actiónes imitémur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu qui nous réjouissez par la fête annuelle du bienheureux N... votre Confesseur ; accordez-nous miséricordieusement que, fêtant sa naissance au ciel, nous imitions aussi ses actions.",
+   "page": "[143]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Hyacinthe"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "faf0db926188",
+   "la": "Adésto, Dómine, supplicatiónibus nostris, quas in beáti Nicolái Confessóris tui sollemnitáte deférimus: ut, qui nostræ justítiæ fidúciam non habémus, ejus, qui tibi plácuit, précibus adjuvémur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Agréez, Seigneur, nos supplications offertes en la solennité du bienheureux N... votre Confesseur, en sorte que n'ayant aucune confiance en notre justice, nous soyons aidés par les prières de celui qui a su vous plaire.",
+   "page": "[143]",
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Nicolas"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "0c7398ddfbe7",
+   "la": "Beátus vir, qui invéntus est sine mácula, et qui post aurum non ábiit, nec sperávit in pecúnia et thesáuris.",
+   "heure": "matines",
+   "fr": "Bienheureux l'homme qui a été trouvé sans tache — et n'a point couru après l'or, — et n'a point mis son espoir dans l'argent et les trésors.",
+   "page": "[143]"
+  },
+  {
+   "la_sha1": "81af23965b68",
+   "la": "Quis est hic? et laudábimus eum: fecit enim mirabília in vita sua.",
+   "heure": "matines",
+   "fr": "Qui est celui-là ? et nous le louerons — car il a fait des merveilles en sa vie.",
+   "page": "[143]"
+  },
+  {
+   "la_sha1": "fd6b14191a03",
+   "la": "Qui probátus est in illo, et perféctus est, erit illi glória ætérna: Qui pótuit tránsgredi, et non est transgréssus; fácere mala, et non fecit:",
+   "heure": "matines",
+   "fr": "Celui qui en cela a été éprouvé et trouvé parfait, — à celui-là sera gloire éternelle, à lui qui a pu violer la loi et ne l'a point violée, — faire le mal et ne l'a pas fait.",
+   "page": "[143]"
+  },
+  {
+   "la_sha1": "3995a879da0f",
+   "la": "Ídeo stabilíta sunt bona illíus in Dómino, et eleemósynas illíus enarrábit omnis ecclésia sanctórum.",
+   "heure": "matines",
+   "fr": "Aussi, stabilisés ont été ses biens, dans le Seigneur, — et ses aumônes seront racontées par toute l'assemblée des saints.",
+   "page": "[143]"
+  },
+  {
+   "la_sha1": "d7e865525b3d",
+   "la": "Qui timet Dóminum excípiet doctrínam ejus: et qui vigiláverint ad illum invénient benedictiónem.",
+   "heure": "matines",
+   "fr": "Qui craint le Seigneur, recevra sa doctrine, — et qui l'aura cherché dans les veilles, trouvera sa bénédiction.",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "14e611c67e62",
+   "la": "Qui quærit legem, replébitur ab ea: et qui insidióse agit, scandalizábitur in ea.",
+   "heure": "matines",
+   "fr": "Qui cherche la loi, y trouvera rassasiement, — mais l'hypocrite y trouvera le scandale.",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "aecc127545a5",
+   "la": "Qui timent Dóminum invénient judícium justum, et justítias quasi lumen accéndent.",
+   "heure": "matines",
+   "fr": "Ceux qui révèrent le Seigneur, trouveront son jugement juste, — et ses justes sentences, ils les feront briller comme un flambeau.",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "c6a0d53c07ca",
+   "la": "Qui credit Deo atténdit mandátis: et qui confídit in illo non minorábitur.",
+   "heure": "matines",
+   "fr": "Qui croit en Dieu, écoute ses commandements, — et qui se confie en lui, ne sera point diminué.",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "d6952eeb9b5e",
+   "la": "Timénti Dóminum non occúrrent mala: sed in tentatióne Deus illum conservábit, et liberábit a malis. Sápiens non odit mandáta et justítias,",
+   "heure": "matines",
+   "fr": "A qui craint le Seigneur, n'arrive pas de mal ; — mais, dans la tentation, Dieu le conservera, et le délivrera du mal. — Le Sage n'a pas d'aversion pour les préceptes et leurs justices,",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "3427688f09a7",
+   "la": "Et non illidétur quasi in procélla navis.",
+   "heure": "matines",
+   "fr": "et ne s'y brisera pas comme le navire dans la tempête.",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "8530f93f0bb9",
+   "la": "Homo sensátus credit legi Dei, et lex illi fidélis.",
+   "heure": "matines",
+   "fr": "L'homme sensé croit à la loi de Dieu — et la loi lui est fidèle.",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "c63773bcd2e7",
+   "la": "Spíritus timéntium Deum quǽritur, et in respéctu illíus benedicétur.",
+   "heure": "matines",
+   "fr": "L'esprit des craignant Dieu est l'objet de ses soins, — et sous son regard, il sera béni,",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "0e9df861b33c",
+   "la": "Spes enim illórum in salvántem illos, et óculi Dei in diligéntes se.",
+   "heure": "matines",
+   "fr": "car leur espoir est en celui qui les sauve, — et les yeux de Dieu sont sur ceux qui l'aiment.",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "2311ae156927",
+   "la": "Qui timet Dóminum nihil trepidábit: et non pavébit, quóniam ipse est spes ejus.",
+   "heure": "matines",
+   "fr": "Celui qui craint le Seigneur, ne s'alarmera de rien, — et il n'aura point peur, parce que son espoir, c'est le Seigneur lui-même.",
+   "page": "[144]"
+  },
+  {
+   "la_sha1": "ac2964190a73",
+   "la": "Timéntis Dóminum, beáta est ánima ejus.",
+   "heure": "matines",
+   "fr": "De celui qui craint Dieu, bienheureuse est l'âme.",
+   "page": "[145]"
+  },
+  {
+   "la_sha1": "5234bc813803",
+   "la": "Ad quem réspicit, et quis est fortitúdo ejus?",
+   "heure": "matines",
+   "fr": "Vers qui regarde-t-il et qui est sa force ?",
+   "page": "[145]"
+  },
+  {
+   "la_sha1": "84a1d24fe347",
+   "la": "Óculi Dómini super timéntes eum: protéctor poténtiæ, firmaméntum virtútis, tégimen ardóris, et umbráculum meridiáni:",
+   "heure": "matines",
+   "fr": "Les yeux du Seigneur sont sur ceux qui le craignent. — Il est le protecteur de la puissance et l'appui de la force, — l'abri contre la chaleur et l'ombrage de midi,",
+   "page": "[145]"
+  },
+  {
+   "la_sha1": "a6c285f93fd8",
+   "la": "Deprecátio offensiónis, et adjutórium casus: exáltans ánimam, et illúminans óculos, dans sanitátem, et vitam, et benedictiónem.",
+   "heure": "matines",
+   "fr": "celui qu'on invoque quand on butte, et qui relève quand on tombe, — qui exalte l'âme et fait briller les yeux, — donne la santé, la vie et la bénédiction.",
+   "page": "[145]"
+  },
+  {
+   "la_sha1": "a381d2036a10",
+   "la": "℣. Os justi meditábitur sapiéntiam.",
+   "heure": "matines",
+   "fr": "℣. La bouche du juste redira la sagesse.",
+   "page": "[145]"
+  },
+  {
+   "la_sha1": "3c9d20402e72",
+   "la": "℟. Et lingua ejus loquétur judícium.",
+   "heure": "matines",
+   "fr": "℟. Et sa langue publiera la justice.",
+   "page": "[145]"
+  },
+  {
+   "la_sha1": "1bfdc4380455",
+   "la": "℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum: Ingrédere in réquiem meam:",
+   "heure": "matines",
+   "fr": "℟. Cet homme a accompli tout ce que Dieu lui a commandé, et Dieu lui a dit : entre dans mon repos,",
+   "page": "[147]"
+  },
+  {
+   "la_sha1": "c71a768a8cf6",
+   "la": "* Quia te vidi justum coram me ex ómnibus géntibus.",
+   "heure": "matines",
+   "fr": "* Car je t'ai vu juste devant ma face, parmi les gens de toute la nation.",
+   "page": "[147]"
+  },
+  {
+   "la_sha1": "62b6bb4de279",
+   "la": "℟. Quia te vidi justum coram me ex ómnibus géntibus.",
+   "heure": "matines",
+   "fr": "℟. Car je t'ai vu juste devant ma face, parmi les gens de toute la nation.",
+   "page": "[147]"
+  },
+  {
+   "la_sha1": "1fed2d42c790",
+   "la": "℣. Lex Dei ejus in corde ipsíus.",
+   "heure": "matines",
+   "fr": "℣. La loi de son Dieu est dans son cœur.",
+   "page": "[147]"
+  },
+  {
+   "la_sha1": "e62389c136eb",
+   "la": "℟. Et non supplantabúntur gressus ejus.",
+   "heure": "matines",
+   "fr": "℟. Et il ne fera pas de faux pas.",
+   "page": "[147]"
+  },
+  {
+   "la_sha1": "99c66a8ba1d4",
+   "la": "In illo témpore: Dixit Jesus discípulis suis: Sint lumbi vestri præcincti, et lucernæ ardentes in mánibus vestris. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là : Jésus dit à ses disciples : Ayez les reins ceints, et à la main vos lampes allumées. Et le reste.",
+   "page": "[147]"
+  },
+  {
+   "la_sha1": "918e8fa5347b",
+   "la": "Sancti Evangélii, fratres caríssimi, apérta vobis est léctio recitata. Sed ne alíquibus ipsa ejus planíties alta fortásse videátur, eam sub brevitáte transcúrrimus, quátenus ejus exposítio ita nesciéntibus fiat cógnita, ut tamen sciéntibus non sit onerósa. Dóminus dicit: Sint lumbi vestri præcíncti. Lumbos enim præcíngimus, cum carnis luxúriam per continéntiam coarctámus. Sed quia minus est, mala non ágere, nisi étiam quisque stúdeat, et bonis opéribus insudáre, prótinus ádditur: Et lucérnæ ardéntes in mánibus vestris. Lucérnas quippe ardéntes in mánibus tenémus, cum per bona ópera próximis nostris lucis exémpla monstrámus. De quibus profécto opéribus Dóminus dicit: Lúceat lux vestra coram homínibus, ut vídeant ópera vestra bona, et gloríficent Patrem vestrum qui in cælis est.",
+   "heure": "matines",
+   "fr": "La lecture qu'on vient de faire du saint Évangile vous est bien claire, frères très chers. A certains pourtant, sa simplicité même pourrait paraître obscure. Nous le parcourrons donc brièvement, afin d'en faire connaître l'explication à ceux qui l'ignorent, sans être à charge à ceux qui la sauraient. Le Seigneur nous dit : Ayez les reins ceints. Nous nous ceignons les reins en effet, quand nous bridons la luxure par la continence. Mais c'est peu de ne pas faire de mal, si l'on ne s'efforce aussi de s'appliquer aux bonnes œuvres, aussi est-il aussitôt ajouté : Et à la main, vos lampes allumées. Car nous tenons à la main des lampes allumées, quand, par nos bonnes œuvres, nous montrons à notre prochain, des exemples de lumière. C'est assurément de ces œuvres-là, que le Seigneur dit : Que luise votre lumière devant les hommes, afin qu'ils voient vos bonnes œuvres et glorifient votre Père qui est dans les cieux.",
+   "page": "[147]"
+  },
+  {
+   "la_sha1": "a98a34b8cbb9",
+   "la": "Duo autem sunt, quæ jubéntur, et lumbos restríngere, et lucérnas tenére: ut et mundítia sit castitátis in córpore, et lumen veritátis in operatióne. Redemptóri étenim nostro unum sine áltero placére nequáquam potest: si aut is qui bona agit, adhuc luxúriæ inquinaménta non déserit: aut is qui castitáte præéminet, necdum se per bona ópera exércet. Nec cástitas ergo magna est sine bono ópere, nec opus bonum est áliquod sine castitáte. Sed et si utrúmque ágitur, restat, ut quisquis ille est, spe ad supérnam pátriam tendat, et nequáquam se a vítiis pro mundi hujus honestáte contíneat.",
+   "heure": "matines",
+   "fr": "Mais deux choses sont commandées : ceindre les reins et tenir des lampes, afin que la pureté de la chasteté soit dans le corps, et la lumière de la vérité dans les actes. Car à notre Rédempteur, ne saurait plaire un de ces biens séparé de l'autre, ni celui qui fait le bien sans renoncer aux souillures de la luxure, ni celui qui se distingue par la chasteté, mais ne s'exerce pas encore aux bonnes œuvres. Ni la chasteté n'est de grand prix sans les bonnes œuvres, ni l'œuvre bonne n'a de valeur sans la chasteté. Que si l'on a l'une et l'autre pratiques, il faut encore, quel qu'on soit, tendre par l'espérance à la patrie d'en haut et ne jamais chercher, dans notre abstention du vice, l'honneur de ce monde.",
+   "page": "[148]"
+  },
+  {
+   "la_sha1": "2ffbf183e229",
+   "la": "Et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis: ut cum vénerit et pulsáverit, conféstim apériant ei. Venit quippe Dóminus, cum ad judícium próperat: pulsat vero, cum jam per ægritúdinis moléstias esse mortem vicínam desígnat. Cui conféstim aperímus, si hunc cum amóre suscípimus. Aperíre enim júdici pulsánti non vult, qui exíre de córpore trépidat: et vidére eum, quem contempsísse se méminit, júdicem formídat. Qui autem de sua spe et operatióne secúrus est, pulsanti conféstim áperit, quia lætus júdicem sústinet; et, cum tempus propínquæ mortis advénerit, de glória retributiónis hilaréscit.",
+   "heure": "matines",
+   "fr": "Et vous, soyez semblables à des hommes attendant l'heure où leur maître reviendra des noces ; afin que dès qu'il arrivera et frappera à la porte, ils lui ouvrent immédiatement. Le Seigneur vient en effet à l'heure prochaine du jugement ; et il frappe, quand déjà par les peines de la maladie, il nous avertit que la mort est proche. Lui ouvrir aussitôt, c'est le recevoir avec amour. C'est refuser d'ouvrir au juge, que de redouter la séparation d'avec le corps et la vue de ce juge qu'on se souvient d'avoir méprisé. Mais celui qui est confiant dans son espérance et ses actes, ouvre aussitôt à celui qui frappe, car il attend joyeux le juge, et quand arrive le temps de sa mort prochaine, il se réjouit de la gloire de la récompense.",
+   "page": "[149]"
+  },
+  {
+   "la_sha1": "c9168dd058b8",
+   "la": "Beátus vir, qui invéntus est sine mácula, et qui post aurum non ábiit, nec sperávit in pecúnia et thesáuris. Quis est hic, et laudábimus eum? fecit enim mirabília in vita sua.",
+   "heure": "laudes, tierce",
+   "fr": "Bienheureux l'homme qui a été trouvé sans faute, n'a pas couru après l'or et n'a pas mis son espoir dans l'argent et les trésors. Quel est-il et nous le louerons ? Car il a fait des merveilles en sa vie.",
+   "page": "[150]"
+  },
+  {
+   "la_sha1": "8ad928c4cbd3",
+   "la": "Jesu, coróna célsior,\nEt véritas sublímior,\nQui confiténti sérvulo\nReddis perénne prǽmium:",
+   "heure": "laudes",
+   "fr": "Jésus, couronne la plus haute,\nEt vérité la plus sublime,\nQui, à ce confesseur, ton petit serviteur\nRends une éternelle récompense,",
+   "page": "[150]"
+  },
+  {
+   "la_sha1": "161a30a5516c",
+   "la": "Da supplicánti cœ́tui,\nHujus rogátu, nóxii\nRemissiónem críminis,\nRumpéndo nexum vínculi.",
+   "heure": "laudes",
+   "fr": "Donne à l'assemblée suppliante,\nPar l'intercession de ce Saint,\nLa rémission du péché notre mal,\nEn rompant le nœud de ses liens.",
+   "page": "[150]"
+  },
+  {
+   "la_sha1": "a4088cef492f",
+   "la": "Anni revérso témpore,\nDies refúlsit lúmine,\nQuo Sanctus hic de córpore\nMigrávit inter sídera.",
+   "heure": "laudes",
+   "fr": "De l'année est revenue l'époque\nOù brille la lumière du jour\nQui vit ce Saint quitter son corps\nPour s'en aller parmi les astres.",
+   "page": "[150]"
+  },
+  {
+   "la_sha1": "9e005a166b50",
+   "la": "Hic vana terræ gáudia,\nEt luculénta prǽdia,\nPollúta sorde députans,\nOvans tenet cæléstia.",
+   "heure": "laudes",
+   "fr": "Parce que les vaines joies de la terre\nEt ses plus riches possessions,\nLui ont paru souillées d'ordure,\nJoyeux il tient les biens célestes.",
+   "page": "[150]"
+  },
+  {
+   "la_sha1": "15a1e0427143",
+   "la": "Te, Christe, Rex piíssime,\nHic confiténdo júgiter,\nCalcávit artes dǽmonum,\nSævúmque avérni príncipem.",
+   "heure": "laudes",
+   "fr": "O Christ, Roi de miséricorde,\nC'est en confessant sans cesse ton nom,\nQu'il a foulé aux pieds les pièges du démon\nEt le cruel prince de l'enfer.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "cdea8f8095d0",
+   "la": "Virtúte clarus, et fide,\nConfessióne sédulus,\nJejúna membra déferens,\nDapes supérnas óbtinet.",
+   "heure": "laudes",
+   "fr": "Illustre par son courage et sa foi,\nEmpressé à te glorifier,\nC'est en présentant des membres mortifiés,\nQu'il obtient les festins du ciel.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "17e7a38358fe",
+   "la": "Proínde te piíssime\nPrecámur omnes súpplices:\nNobis ut hujus grátia\nPœnas remíttas débitas.",
+   "heure": "laudes",
+   "fr": "C'est pourquoi, ô très miséricordieux,\nNous te prions tous suppliants\nQu'à nous, à cause de lui,\nTu remettes les peines méritées.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "a5cedf05c02e",
+   "la": "Proínde te piíssime\nPrecámur omnes súpplices:\nNobis ut hujus grátia\nPœnas remíttas débitas.\n\nPatri perénnis glória,\nNatóque Patris único,\nSanctóque sit Paráclito,\nPer omne semper sǽculum.",
+   "heure": "laudes",
+   "fr": "C'est pourquoi, ô très miséricordieux,\nNous te prions tous suppliants\nQu'à nous, à cause de lui,\nTu remettes les peines méritées.\n\nGloire éternelle au Père\nEt au Fils unique du Père\nAinsi qu'au saint Paraclet\nDans tout le cours des siècles.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "7f8997b982cc",
+   "la": "[r]Ant.[/r] Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Très bien, serviteur bon et fidèle, parce que tu as été fidèle pour peu de choses, je t'établirai sur beaucoup ; entre dans la joie de ton Seigneur.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "d1fa1b0029fa",
+   "la": "[r]Ant.[/r] Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Très bien, serviteur bon et fidèle, parce que tu as été fidèle pour peu de choses, je t'établirai sur beaucoup ; entre dans la joie de ton Seigneur.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "a381d2036a10",
+   "la": "℣. Os justi meditábitur sapiéntiam.",
+   "heure": "tierce",
+   "fr": "℣. La bouche du juste redira la sagesse.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "3c9d20402e72",
+   "la": "℟. Et lingua ejus loquétur judícium.",
+   "heure": "tierce",
+   "fr": "℟. Et sa langue proclamera le droit.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "2c0a4e4eb99d",
+   "la": "℣. Et lingua ejus loquétur judícium.",
+   "heure": "sexte",
+   "fr": "℣. Et sa langue proclamera le droit.",
+   "page": "[151]"
+  },
+  {
+   "la_sha1": "d72d3b8ef822",
+   "la": "℟.br. Os justi * Meditábitur sapiéntiam.",
+   "heure": "sexte",
+   "fr": "℟.br. La bouche du juste * Redira la sagesse.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "8bc1747321fc",
+   "la": "℟. Os justi * Meditábitur sapiéntiam.",
+   "heure": "sexte",
+   "fr": "℟. La bouche du juste * Redira la sagesse.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "3265c33511c5",
+   "la": "℟. Meditábitur sapiéntiam.",
+   "heure": "sexte",
+   "fr": "℟. Redira la sagesse.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "3c9d20402e72",
+   "la": "℟. Et lingua ejus loquétur judícium.",
+   "heure": "laudes, vêpres",
+   "fr": "℟. Et sa langue proclamera le droit.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "1fed2d42c790",
+   "la": "℣. Lex Dei ejus in corde ipsíus.",
+   "heure": "sexte",
+   "fr": "℣. La loi de Dieu est dans son cœur.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "e62389c136eb",
+   "la": "℟. Et non supplantabúntur gressus ejus.",
+   "heure": "sexte",
+   "fr": "℟. Et il ne fera pas de faux pas.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "2a1977ee9a2d",
+   "la": "℣. Et non supplantabúntur gressus ejus.",
+   "heure": "none",
+   "fr": "℣. Et il ne fera pas de faux pas.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "0bc762579002",
+   "la": "Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei, et dedit illi sciéntiam sanctórum: honestávit illum in labóribus, et complévit labóres illíus.",
+   "heure": "prime, none",
+   "fr": "Le Seigneur a conduit le juste par des voies de droiture, lui a montré le royaume de Dieu et lui a donné la science des saints ; il l'a glorifié dans ses travaux et en a assuré le succès.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "310ac1427709",
+   "la": "℟.br. Lex Dei ejus * In corde ipsíus.",
+   "heure": "none",
+   "fr": "℟.br. La loi de Dieu, * Est dans son cœur.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "f8d3ebfe9d52",
+   "la": "℟. Lex Dei ejus * In corde ipsíus.",
+   "heure": "none",
+   "fr": "℟. La loi de Dieu, * Est dans son cœur.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "c416fa016b92",
+   "la": "℟. In corde ipsíus.",
+   "heure": "none",
+   "fr": "℟. Est dans son cœur.",
+   "page": "[152]"
+  },
+  {
+   "la_sha1": "2af30416ce25",
+   "la": "De libro Sapiéntiæ",
+   "heure": "matines",
+   "fr": "Livre de la Sagesse.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "7f95feb67574",
+   "la": "Justus si morte præoccupátus fúerit, in refrigério erit;",
+   "heure": "matines",
+   "fr": "Le juste, qui meurt avant l'âge, trouvera le repos.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "dda38ea9a423",
+   "la": "Senéctus enim venerábilis est non diutúrna, neque annórum número computáta: cani autem sunt sensus hóminis,",
+   "heure": "matines",
+   "fr": "Car la vieillesse vénérable n'est pas celle qui dure longtemps ; elle ne s'estime pas au nombre des années. La prudence de l'homme, voilà ses cheveux blancs ;",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "b3b7dbfc984a",
+   "la": "Et ætas senectútis vita immaculáta.",
+   "heure": "matines",
+   "fr": "la vie immaculée, voilà l'âge de sa vieillesse.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "0d30bb8f1a79",
+   "la": "Placens Deo factus est diléctus, et vivens inter peccatóres translátus est.",
+   "heure": "matines",
+   "fr": "Plaisant à Dieu, il est devenu son bien-aimé ; et vivant au milieu des pécheurs, il a été changé de milieu.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "c2a991d44aa6",
+   "la": "Raptus est, ne malítia mutáret intelléctum ejus, aut ne fíctio decíperet ánimam illíus.",
+   "heure": "matines",
+   "fr": "Il a été emporté, de peur que la malice n'obscurcît son intelligence et que l'illusion ne trompât son âme.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "b2611ee4b777",
+   "la": "Fascinátio enim nugacitátis obscúrat bona, et inconstántia concupiscéntiæ transvértit sensum sine malítia.",
+   "heure": "matines",
+   "fr": "Car la fascination de la bagatelle couvre d'obscurité le bien, et l'inconstance de la concupiscence fait dévier le sens sans malice.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "f079cee49825",
+   "la": "Consummátus in brevi, explévit témpora multa;",
+   "heure": "matines",
+   "fr": "Devenu bien vite parfait, il a fourni une longue carrière.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "285f78f2fc99",
+   "la": "Plácita enim erat Deo ánima illíus: propter hoc properávit edúcere illum de médio iniquitátum.",
+   "heure": "matines",
+   "fr": "Son âme était agréable à Dieu qui, pour cela, s'est hâté de le retirer d'un milieu d'iniquité.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "a24f31feb599",
+   "la": "Pópuli autem vidéntes, et non intelligéntes, nec ponéntes in præcórdiis tália,",
+   "heure": "matines",
+   "fr": "Mais les peuples voient sans comprendre ; ils ne mettent pas dans leurs cœurs de telles pensées,",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "faa54f62fe03",
+   "la": "Quóniam grátia Dei et misericórdia est in sanctos ejus, et respéctus in eléctos illíus.",
+   "heure": "matines",
+   "fr": "que la grâce de Dieu et sa miséricorde sont sur ses élus et que Dieu se soucie d'eux.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "567c2a7b9ca2",
+   "la": "Condémnat autem justus mórtuus vivos ímpios, et juvéntus celérius consummáta longam vitam injústi.",
+   "heure": "matines",
+   "fr": "Le juste qui meurt, condamne les impies qui survivent, et la jeunesse rapidement sanctifiée, la longue vie de l'homme injuste ;",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "1ee0f1d37682",
+   "la": "Vidébunt enim finem sapiéntis, et non intélligent quid cogitáverit de illo Deus, et quare muníerit illum Dóminus.",
+   "heure": "matines",
+   "fr": "ils verront la fin du sage, sans comprendre ni la pensée de Dieu sur lui, ni la protection dont il aura été l'objet.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "ea9af0bd678b",
+   "la": "Vidébunt, et contémnent eum; illos autem Dóminus irridébit.",
+   "heure": "matines",
+   "fr": "Ils le verront et le mépriseront ; mais Dieu se rira d'eux.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "993a4464a66f",
+   "la": "Et erunt post hæc decidéntes sine honóre, et in contumélia inter mórtuos in perpétuum: quóniam disrúmpet illos inflátos sine voce, et commovébit illos a fundaméntis, et usque ad suprémum desolabúntur.",
+   "heure": "matines",
+   "fr": "Plus tard, ils mourront sans honneur, et seront éternellement dans l'opprobre parmi les morts ; car Dieu brisera ces orgueilleux, réduits au silence ; il les détruira de fond en comble ; et ils connaîtront le dernier degré de la désolation.",
+   "page": "[153]"
+  },
+  {
+   "la_sha1": "f0dc9f3c623d",
+   "la": "Et erunt geméntes, et memória illórum períbit.",
+   "heure": "matines",
+   "fr": "Ils seront gémissants et leur mémoire en perdition.",
+   "page": "[154]"
+  },
+  {
+   "la_sha1": "5cb5f6d42117",
+   "la": "Vénient in cogitatióne peccatórum suórum tímidi, et tradúcent illos ex advérso iniquitátes ipsórum.",
+   "heure": "matines",
+   "fr": "Ils viendront effrayés à la pensée de leurs péchés ; leurs crimes se dresseront contre eux pour les accuser.",
+   "page": "[154]"
+  },
+  {
+   "la_sha1": "54c6e5182727",
+   "la": "Tunc stabunt justi in magna constántia advérsus eos qui se angustiavérunt, et qui abstulérunt labóres eórum.",
+   "heure": "matines",
+   "fr": "Alors les justes seront debout en grande assurance, en face de ceux qui les ont persécutés et ont ruiné leurs travaux.",
+   "page": "[154]"
+  },
+  {
+   "la_sha1": "9afb2c778be7",
+   "la": "Vidéntes turbabúntur timóre horríbili, et mirabúntur in subitatióne insperátæ salútis;",
+   "heure": "matines",
+   "fr": "A cette vue, ceux-ci seront saisis d'une horrible épouvante, et stupéfaits d'un salut si prompt et inattendu ;",
+   "page": "[154]"
+  },
+  {
+   "la_sha1": "45722305ab17",
+   "la": "Dicéntes intra se, pœniténtiam agéntes, et præ angústia spíritus geméntes: Hi sunt quos habúimus aliquándo in derísum, et in similitúdinem impropérii.",
+   "heure": "matines",
+   "fr": "ils se diront, pleins de remords, gémissant, le cœur serré : Voilà ceux qui autrefois ont été l'objet de nos moqueries et de nos comparaisons outrageantes.",
+   "page": "[154]"
+  },
+  {
+   "la_sha1": "52f4b22e1786",
+   "la": "Nos insensáti, vitam illórum æstimabámus insániam, et finem illórum sine honóre;",
+   "heure": "matines",
+   "fr": "Nous, insensés, nous pensions que leur vie était folie, et leur fin, sans honneur,",
+   "page": "[154]"
+  },
+  {
+   "la_sha1": "5c521b396a07",
+   "la": "Deridétur justi simplícitas. Hujus mundi sapiéntia est, cor machinatiónibus tégere, sensum verbis veláre: quæ falsa sunt, vera osténdere; quæ vera sunt, falsa demonstráre. Hæc nimírum prudéntia usu a juvénibus scitur hæc a púeris prétio díscitur; hanc qui sciunt, céteros despiciéndo supérbiunt: hanc qui nésciunt, subjécti et tímidi in áliis mirántur: quia ab eis hæc éadem duplicitátis iníquitas nómine palliáta dilígitur, dum mentis pervérsitas urbánitas vocátur. Hæc sibi obsequéntibus præcipit honórum cúlmina quærere, adépta temporális glóriæ vanitáte gaudére, irrogáta ab áliis mala multiplícius réddere: cum vires súppetunt, nullis resisténtibus cédere: cum virtútis possibílitas deest, quidquid explére per malítiam non valent, hoc in pacífica bonitáte simuláre.",
+   "heure": "matines",
+   "fr": "On tourne en dérision la simplicité du juste. Voici la sagesse de ce monde : dissimuler ses sentiments sous mille artifices, faire mentir les mots, présenter l'erreur comme une vérité, et la vérité comme une fausseté. Voilà la prudence que l'usage apprend aux jeunes gens et qu'on enseigne à bon prix aux enfants. Ceux qui la savent en sont fiers, méprisant les autres ; ceux qui l'ignorent, soumis et craintifs, l'admirent dans les autres, car eux aussi aiment ce péché de duplicité dès lors qu'est affublée du nom d'urbanité cette perversité de l'esprit. Elle commande à ses dévots d'aspirer à la cime des honneurs et, une fois en leur possession, de se réjouir de la vanité d'une gloire temporelle, de rendre avec usure les maux qu'ils souffrent d'autrui, de ne céder, s'ils sont en force, à aucune opposition, et, si cette force leur manque, de dissimuler sous l'apparence d'une bonté pacifique l'impuissance de leur malice.",
+   "page": "[154]"
+  },
+  {
+   "la_sha1": "164fb6801391",
+   "la": "At contra, sapiéntia justórum est: nil per ostensiónem fíngere, sensum verbis aperíre, vera ut sunt dilígere, falsa devitáre; bona gratis exhibére, mala libéntius toleráre quam fácere; nullam injúriæ ultiónem quærere, pro veritáte contuméliam lucrum putáre. Sed hæc justórum simplícitas deridétur; quia ab hujus mundi sapiéntibus puritátis virtus fatúitas créditur. Omne enim quod innocénter ágitur, ab eis proculdúbio stultum putátur; et quidquid in ópere véritas ápprobat, carnáli sapiéntiæ fátuum sonat. Quid namque stúltius vidétur mundo, quam mentem verbis osténdere, nil cállida machinatióne simuláre, nullas injúriis contumélias réddere, pro maledicéntibus oráre, paupertátem quærere, posséssa relínquere, rapiénti non resístere, percutiénti álteram maxíllam præbére?",
+   "heure": "matines",
+   "fr": "Au contraire, la sagesse des justes est de ne rien simuler par ostentation, de dire son sentiment, d'aimer le vrai tel qu'il est, d'éviter le faux, de faire le bien gratuitement, de supporter le mal plus volontiers que de le faire, de ne jamais chercher vengeance d'une injure et d'estimer profit l'injure reçue pour la cause de la vérité. Mais on raille cette simplicité des justes ; car les sages de ce monde prennent pour sottise la vertu de pureté. Tout ce qui se fait innocemment, s'appelle sans hésitation, chez eux, sottise ; toute œuvre qu'approuve la vérité paraît folie à la sagesse de la chair. Quoi de plus sot pour le monde que de montrer sa pensée dans ses paroles, de ne rien dissimuler sous d'habiles artifices, de ne jamais rendre injure pour injure, de prier pour ses calomniateurs, de chercher la pauvreté, d'abandonner ses biens, de laisser faire le voleur, de tendre l'autre joue à qui vous frappe ?",
+   "page": "[155]"
+  },
+  {
+   "la_sha1": "05c16b26cacf",
+   "la": "In illo témpore: Dixit Jesus discípulis suis: Nolíte timére, pusíllus grex, quia complácuit Patri vestro dare vobis regnum. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Jésus dit à ses disciples : Ne craignez point, petit troupeau, parce qu'il a plu à votre Père de vous donner le royaume. Et le reste.",
+   "page": "[156]"
+  },
+  {
+   "la_sha1": "6b790da5f501",
+   "la": "In illo témpore: Dixit Jesus discípulis suis: Nolíte timére pusíllus grex, quia complácuit Patri vestro dare vobis regnum. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Jésus dit à ses disciples : Ne craignez point, petit troupeau, parce qu'il a plu à votre Père de vous donner le royaume. Et le reste.",
+   "page": "[156]"
+  },
+  {
+   "la_sha1": "c9b6c9d2b7c3",
+   "la": "Pusíllum gregem electórum, vel ob comparatiónem majóris númeri reprobórum, vel pótius ob humilitátis devotiónem nóminat: quia vidélicet Ecclésiam suam quantálibet numerositáte jam dilatátam, tamen usque ad finem mundi humilitáte vult créscere, et ad promíssum regnum humilitáte perveníre. Ideóque ejus labóres blande consolátus, quam regnum Dei tantum quærére prǽcipit, eídem regnum a Patre dandum complácita benignitáte promíttit.",
+   "heure": "matines",
+   "fr": "Il appelle petit, le troupeau des élus, soit par comparaison avec le nombre plus grand des réprouvés, soit plutôt par dévotion pour l'humilité. Il veut en effet que son Église, si grande que soit son accroissement en nombre, grandisse cependant jusqu'à la fin du monde, par l'humilité et, par l'humilité, parvienne au royaume promis. Aussi, consolant doucement de ses peines cette Église à laquelle il demande de ne chercher que le royaume de Dieu, il lui promet que le Père, dans sa charmante bénignité, lui donnera ce royaume.",
+   "page": "[156]"
+  },
+  {
+   "la_sha1": "38dc70eddd17",
+   "la": "Véndite quæ possidétis, et date eleemósynam. Nolíte, inquit, timére, ne propter regnum Dei militántibus, hujus vitæ necessária desint: quin étiam posséssa propter eleemósynam véndite. Quod tunc digne fit, quando quis semel pro Dómino suis ómnibus spretis, nihilóminus post hæc labóre mánuum, unde et victum transígere, et eleemósynam dare queat, operátur. Unde gloriátur Apóstolus, dicens: Argéntum, et aurum, aut vestem nullíus concupívi: ipsi scitis, quóniam ad ea quæ mihi opus erant, et his qui mecum sunt, ministravérunt manus istæ. Ómnia osténdi vobis, quóniam sic laborántes opórtet suscípere infírmos.",
+   "heure": "matines",
+   "fr": "Vendez ce que vous possédez et donnez-le en aumône. Ne craignez pas, dit-il, que ceux qui combattent pour le royaume de Dieu manquent des choses nécessaires à cette vie ; bien plus, vendez vos biens pour en faire l'aumône. C'est ce que fait dignement, celui qui, après avoir abandonné tous ses biens pour le Seigneur, travaille néanmoins de ses mains, afin de pouvoir acheter sa nourriture et faire l'aumône. D'où cette fierté de l'Apôtre disant : Je n'ai convoîté l'argent ou l'or, ou le vêtement de personne. Vous savez vous-mêmes que mes mains ont pourvu à tous mes besoins et à ceux de mes compagnons. En tout, je vous ai montré qu'il fallait travailler ainsi pour soutenir les faibles.",
+   "page": "[157]"
+  },
+  {
+   "la_sha1": "1c7d77c2f27e",
+   "la": "Fácite vobis sácculos qui non veteráscunt: eleemósynas vidélicet operándo quarum merces in ætérnum máneat. Ubi non hoc præcéptum esse putándum est, ut nil pecúniæ reservétur a sanctis, vel suis scílicet, vel páuperum úsibus suggeréndæ: cum et ipse Dóminus, cui ministrábant Ángeli, tamen ad informándam Ecclésiam suam lóculos habuísse legátur, et a fidélibus obláta consérvans, et suórum necessitátibus aliísque indigéntibus tríbuens; sed ne Deo propter ista serviátur, et ob inópiæ timórem justítia deserátur.",
+   "heure": "matines",
+   "fr": "Faites-vous des bourses qui ne vieillissent pas, en faisant des aumônes dont la récompense demeure pour l'éternité ; ceci ne doit pas nous faire penser qu'il est commandé aux saints de n'avoir aucune réserve d'argent pour leur usage ou pour celui des pauvres ; puisque du Seigneur lui-même que servaient les anges, on lit qu'il avait une bourse, quand il formait son Église, conservant les offrandes des fidèles et s'en servant pour les besoins des siens et des autres indigents. Mais il est prescrit de ne pas servir Dieu pour de l'argent, et de ne pas abandonner la justice par crainte de la pauvreté.",
+   "page": "[157]"
+  },
+  {
+   "la_sha1": "d603294ed956",
+   "la": "Intercéssio nos, quǽsumus, Dómine, beáti Joánnis Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
+   "page": "[158]",
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Jean"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "fb7142aa0348",
+   "la": "Intercéssio nos, quǽsumus, Dómine, beáti Ægídii Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
+   "page": "[158]",
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Gilles"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "5a325286583b",
+   "la": "Intercéssio nos, quǽsumus, Dómine, beáti Hilariónis Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
+   "page": "[158]",
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Hilarion"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "d1638f13ea63",
+   "la": "Intercéssio nos, quǽsumus, Dómine, beáti Mauri Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.",
+   "heure": "laudes, vêpres",
+   "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
+   "page": "[158]",
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Maur"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "b33210f97d21",
+   "la": "Intercéssio nos, quǽsumus, Dómine, beáti Antónii Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.",
+   "heure": "laudes, vêpres",
+   "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
+   "page": "[158]",
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Antoine"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "df9f7bd85a42",
+   "la": "Intercéssio nos, quǽsumus, Dómine, beáti Romuáldi Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.",
+   "heure": "laudes, vêpres",
+   "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
+   "page": "[158]",
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Romuald"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "b197fbf47944",
+   "la": "Intercéssio nos, quǽsumus, Dómine, beáti Benedícti Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.",
+   "heure": "laudes, vêpres",
+   "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
+   "page": "[158]",
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Benoît"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "458ff62a159f",
+   "la": "Intercéssio nos, quǽsumus, Dómine, beáti Sabbæ Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.",
+   "heure": "laudes, vêpres",
+   "fr": "Que l'intercession du bienheureux N. Abbé, nous soit recommandation, nous vous le demandons, Seigneur, pour que nous obtenions, par son patronage, ce qui dépasse le pouvoir de nos mérites.",
+   "page": "[158]",
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Sabbas"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "59fc47badd25",
+   "la": "In illo témpore: Respóndens Jesus dixit: Confíteor tibi, Pater, Dómine cæli et terræ, quia abscondísti hæc a sapiéntibus et prudéntibus, et revelásti ea párvulis. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Jésus fit cette réponse : Je vous rends grâce, ô Père, Seigneur du ciel et de la terre, d'avoir caché ces choses aux sages et aux habiles et de les avoir révélées aux petits. Et le reste.",
+   "page": "[158]"
+  },
+  {
+   "la_sha1": "c13b4d5b8da9",
+   "la": "Veníte ad me, omnes qui laborátis. Quare enim omnes laborámus, nisi quia sumus hómines mortáles, frágiles, infírmi, lútea vasa portántes, quæ fáciunt ínvicem angústias? Sed, si angustiántur vasa carnis, dilaténtur spátia caritátis. Quid ergo dicit, Veníte ad me, omnes qui laborátis, nisi ut non laborétis? Dénique promíssio ejus in promptu est; quóniam laborántes vocávit, quærent forte, qua mercéde vocáti sunt. Et ego vos, inquit, refíciam. Tóllite jugum meum super vos, et díscite a me, non mundum fabricáre, non cuncta visibília et invisibília creáre, non in ipso mundo mirabília fácere et mórtuos suscitáre; sed, Quóniam mitis sum et húmilis corde.",
+   "heure": "matines",
+   "fr": "Venez à moi, vous tous qui peinez. Pourquoi en effet, sommes-nous tous dans la peine, si ce n'est parce que nous sommes des hommes mortels, fragiles, infirmes, portant des vases de terre, qui se heurtent les uns les autres ? Mais si les vases de terre se heurtent, qu'on leur élargisse les voies de la charité. Pourquoi dit-il donc : Venez à moi vous tous qui peinez, si ce n'est pour que vous ne peiniez plus ? Voici qu'enfin sa promesse suit de tout près. Comme il a appelé des gens qui peinent, ceux-ci demanderont peut-être, quelle récompense offre cet appel. Et moi, dit-il, je vous soulagerai. Prenez mon joug sur vous et apprenez de moi, non pas à organiser le monde, ni à créer toutes les choses visibles ou invisibles, ni à faire des merveilles dans ce même monde et à ressusciter les morts, mais que je suis doux et humble de cœur.",
+   "page": "[158]"
+  },
+  {
+   "la_sha1": "8330690c0c6e",
+   "la": "Magnus esse vis? a mínimo íncipe. Cógitas magnam fábricam constrúere celsitúdinis? de fundaménto prius cógita humilitátis. Et quantam quisque vult et dispónit superimpónere molem ædifícii, quanto erit majus ædifícium, tanto áltius fodit fundaméntum. Et fábrica quidem cum constrúitur, in supérna consúrgit; qui autem fodit fundaméntum, ad ima deprímitur. Ergo et fábrica ante celsitúdinem humiliátur, et fastígium post humiliatiónem erígitur.",
+   "heure": "matines",
+   "fr": "Veux-tu être grand ? commence par être le plus petit. Penses-tu à construire un grand bâtiment en hauteur ? pense d'abord au fondement de l'humilité. Et plus on veut grande et surchargée d'étages, la masse de l'édifice, plus cet édifice doit s'élever, plus profondément on creuse les fondations. En vérité le bâtiment, durant sa construction, s'élève ; mais celui qui creuse pour le fondement, descend dans les profondeurs. La construction s'humilie donc avant son élévation et le faîte se dresse après l'abaissement.",
+   "page": "[159]"
+  },
+  {
+   "la_sha1": "b8c1305ff6ed",
+   "la": "Quod est fastígium construéndæ fábricæ, quam molímur? quo perventúrum est cacúmen ædifícii? Cito dico, usque ad conspéctum Dei. Vidétis quam excélsum est, quanta res est conspícere Deum. Qui desíderat, et quod dico et quod audit intéllegit. Promíttitur nobis conspéctus Dei, veri Dei, summi Dei. Hoc enim bonum est, vidéntem vidére. Nam, qui colunt falsos deos, fácile illos vident; sed eos vident, qui óculos habent et non vident. Nobis autem promíttitur vísio Dei vivéntis et vidéntis.",
+   "heure": "matines",
+   "fr": "Quel est le faîte de l'édifice que nous nous efforçons de construire ? Jusqu'à quel sommet doit arriver cet édifice ? Je le dis tout de suite : jusqu'à la contemplation de Dieu. Voyez, quelle haute et grande chose, c'est de contempler Dieu. Celui qui en a le désir comprend ce que je dis et ce qu'il entend. Ce qui nous est promis, c'est la contemplation de Dieu, du vrai Dieu, du Dieu souverain. Car voilà le bonheur, voir celui qui voit. Car ceux qui adorent les faux dieux, les voient facilement ; mais ils voient ceux qui ont des yeux et ne voient point ; tandis qu'à nous est promise la vision du Dieu voyant et vivant.",
+   "page": "[160]"
+  },
+  {
+   "la_sha1": "1b4d84afc7ca",
+   "la": "Duo sunt órdines electórum in judício futúri: unus judicántium cum Dómino, de quibus hoc loco mémorat, qui reliquérunt ómnia, et secúti sunt illum: alius judicandórum a Dómino, qui non quidem ómnia sua páriter reliquérunt, sed de his tamen quæ habébant, quotidiánas dare eleemósynas Christi paupéribus curábant: unde et auditúri sunt in judício: Veníte, benedícti Patris mei, possidíte præparátum vobis regnum a constitutióne mundi. Esurívi enim, et dedístis mihi manducáre: sitívi, et dedístis mihi bíbere.",
+   "heure": "matines",
+   "fr": "Il y a deux classes d'élus au jugement dernier : l'une de ceux qui jugent avec le Seigneur et dont ce texte évangélique fait mémoire, qui ont tout abandonné et l'ont suivi ; l'autre de ceux qui doivent être jugés par le Seigneur, qui n'ont pas de la même façon abandonné tous leurs biens, mais qui ont eu soin de prendre sur ce qu'ils avaient, pour faire l'aumône chaque jour aux pauvres du Christ, d'où la sentence qu'ils doivent entendre au jugement : Venez les bénis de mon Père, possédez le royaume qui vous a été préparé dès le commencement du monde, car j'ai eu faim et vous m'avez donné à manger, j'ai eu soif et vous m'avez donné à boire.",
+   "page": "[160]"
+  },
+  {
+   "la_sha1": "667b66e0f765",
+   "la": "Sed et reprobórum duos ibi futúros órdines Dómino narránte comperímus: unum eórum, qui fídei christiánæ mystériis initiáti, ópera fídei exercére contémnunt, quibus in judício testátur: Discédite a me maledícti in ignem aetérnum, qui præparátus est diábolo, et ángelis ejus: esurívi enim, et non dedístis mihi manducáre. Alterum eórum, qui fidem et mystéria Christi vel numquam suscepére, vel suscéptam per apostasíam deseruére: de quibus dicit: Qui autem non credit, jam judicatus est: quia non credit in nómine unigéniti Fílii Dei.",
+   "heure": "matines",
+   "fr": "Mais il y aura là aussi, deux classes de réprouvés, ainsi que le récit du Seigneur nous l'apprend : celle de ceux qui, initiés aux mystères de la foi chrétienne, auront méprisé la pratique des œuvres de la foi, et auxquels il est dit solennellement au jugement : Allez-vous-en, maudits, au feu éternel qui a été préparé au diable et à ses anges, car j'ai eu faim et vous ne m'avez pas donné à manger. La seconde classe sera celle de ceux qui n'ont jamais reçu la foi et les mystères du Christ ou qui, l'ayant reçue, l'auront abandonnée par l'apostasie et dont il est dit : Quant à celui qui ne croit pas, il est déjà jugé, parce qu'il ne croit pas au nom du Fils unique de Dieu.",
+   "page": "[161]"
+  },
+  {
+   "la_sha1": "769224eb4371",
+   "la": "Verum his cum timóre et pavóre débito paulísper commemorátis, ad lætíssima pótius Dómini et Salvatóris nostri promíssa convertámus audítum. Videámus quæ tantæ grátia pietátis: non ætérnae tantúmmodo vitæ præmia suis sequácibus, sed et præséntis múnera pollicétur exímia. Et omnis, inquit, qui relíquerit domum, vel fratres, aut soróres, aut patrem, aut matrem, aut uxórem, aut fílios, aut agros, propter nomen meum, céntuplum accípiet, et vitam ætérnam possidébit. Qui enim terrénis afféctibus sive possessiónibus pro Christi discipulátu renuntiáverit, quo plus in ejus amórem profécerit, eo plures invéniet, qui se intérno suscípere afféctu, et suis gáudeant sustentáre substántiis.",
+   "heure": "matines",
+   "fr": "Mais, après avoir rappelé brièvement ces vérités, avec la crainte et frayeur qui conviennent, revenons plutôt à l'audition des très joyeuses promesses de notre Seigneur et Sauveur. Voyons ce qu'est la grâce d'une si grande bonté. Ce n'est pas seulement les récompenses de la vie éternelle, qu'il promet à ceux qui le suivent, mais aussi les meilleurs dons du temps présent. Quiconque, dit-il, aura quitté une maison, ou des frères, ou des sœurs, ou un père, ou une mère, ou des champs, à cause de mon nom, recevra le centuple et possédera la vie éternelle. Car pour celui qui aura renoncé aux affections terrestres et aux possessions, afin de devenir disciple du Christ, plus il progressera dans l'amour du Maître, plus il trouvera de fidèles qui mettront leur joie à le recueillir avec cordiale affection et à le soutenir de leurs biens.",
+   "page": "[161]"
+  }
+ ],
+ "manquent": [
+  {
+   "la": "℟.br. Constítues eos príncipes super omnem terram, * Allelúja, allelúja.",
+   "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; quand le Commun donne le texte sans alléluia, temps-pascal.json l'ajoute"
+  },
+  {
+   "la": "Iste Conféssor Dómini, coléntes\nQuem pie laudant pópuli per orbem,\nHac die lætus méruit beátas\nVúlnera Christi.",
+   "raison": "variante des Stigmates de saint François (16 et 17 septembre), « méruit beáta Vúlnera Christi » : le Commun n'imprime que la forme ordinaire (p. [107]) ; à prendre au propre, fascicule 10"
+  }
+ ]
+}

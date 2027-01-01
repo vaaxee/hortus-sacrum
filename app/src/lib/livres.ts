@@ -173,14 +173,18 @@ export function fusionnerMarques(a: MarquesLivres, b: MarquesLivres): MarquesLiv
 	return r;
 }
 
-/** Les passages d'un livre, dans l'ordre : chaque chapitre se coupe aux numéros imprimés (« 2. … »), jamais ailleurs. */
+/** Les passages d'un livre, dans l'ordre : chaque chapitre se coupe aux numéros imprimés (« 2. … »), jamais ailleurs ; un intertitre
+ *  placé juste avant un numéro ouvre le passage avec lui. */
 export function passagesDe(l: Livre): Passage[] {
 	return l.chapitres.flatMap(({ cle, corps }) => {
 		const r: Passage[] = [];
-		for (const p of corps.split(/\n{2,}/)) {
-			if (!r.length || /^\d+\. /.test(p)) r.push({ cle, corps: p });
+		const alineas = corps.split(/\n{2,}/);
+		const numero = (p = '') => /^\d+\. /.test(p);
+		alineas.forEach((p, i) => {
+			const ouvre = numero(p) ? !alineas[i - 1]?.startsWith('### ') : p.startsWith('### ') && numero(alineas[i + 1]);
+			if (!r.length || ouvre) r.push({ cle, corps: p });
 			else r[r.length - 1].corps += `\n\n${p}`;
-		}
+		});
 		return r;
 	});
 }

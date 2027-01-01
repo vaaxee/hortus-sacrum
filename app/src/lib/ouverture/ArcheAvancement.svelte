@@ -2,7 +2,7 @@
 	/**
 	 * L'arche du parcours : elle encadre l'œuvre de la question et sert de barre d'avancement. À chaque question passée,
 	 * un segment pousse (un rameau d'or au trait, deux feuilles) ; à la dernière, la croix se pose à la clef. En grecque,
-	 * un portique droit qui se garnit de tesselles ; en française, la nuit, l'arc est brisé. Décor seulement : l'avancement est écrit à côté (« 4 sur 7 »).
+	 * un portique droit qui se garnit de tesselles. Décor seulement : l'avancement est écrit à côté (« 4 sur 7 »).
 	 * Ce qui est déjà poussé à l'ouverture est là d'emblée ; seul le segment gagné bouge (transform et opacité).
 	 */
 	import type { Snippet } from 'svelte';
@@ -13,13 +13,12 @@
 	let { total, faits, children }: { total: number; faits: number; children: Snippet } = $props();
 	const dejaLa = untrack(() => faits);
 	const rameaux = $derived(segments('cintre', total, 18, 0.45));
-	const brises = $derived(segments('ogive', total, 18, 0.45));
 	const tesselles = $derived(segments('portique', total, 7.6, 0.12));
 	const acheve = $derived(faits >= total);
 </script>
 
 <div class="arche-avancement" class:acheve>
-	{#each [['da-latine da-francaise fr-jour', rameaux, 'cintre'], ['da-grecque', tesselles, 'portique'], ['da-francaise fr-nuit', brises, 'ogive']] as const as [da, segs, forme] (da)}
+	{#each [['da-latine da-francaise', rameaux, 'cintre'], ['da-grecque', tesselles, 'portique']] as const as [da, segs, forme] (da)}
 		<svg class={da} viewBox="0 0 {LARGEUR} {HAUTEUR}" preserveAspectRatio="none" aria-hidden="true">
 			<path class="nue" d={contour(forme)} />
 			{#each segs.slice(0, Math.min(faits, total)) as s, i (i)}

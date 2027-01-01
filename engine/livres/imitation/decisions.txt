@@ -25,5 +25,11 @@
 455 | et invinçible | et invincible | A
 467 | que Jesus lui | que Jésus lui | B
 472 | plongé,quelles | plongé, quelles | espace manquante
-# Gardé tel qu'imprimé, sur A et sur B : « ne regardant pas a portée » et « ne point l'élever » (199), « comme il plaît a Dieu » (215),
-# « seul-très noble » (247), « (II, Cor, 54.) » (95), « Je ne le sais. » (366), « (Matth., ix, ix) » (379), « Jésus Christ » (459).
+089 | dans celles des grands | dans celles des grands. | B (point effacé sur A)
+148 | le guide suprême | le guide suprême ? | B (signe effacé sur A)
+160 | souverainement nécessaire | souverainement nécessaire. | B
+164 | elle vous attend partout | elle vous attend partout. | B
+180 | une vile récompense : | une vile récompense ; | B (virgule usée sur A)
+199 | s'égarer et échouer | s'égarer et échouer. | B
+215, 291, 310, 363 | (nom omis) | — Fénelon, — Saint Augustin, — Saint Jean Chrysostome, — Massillon | A, conforme à la table
+# Fautes de l'imprimé, gardées : docs/audits/IMITATION_2027-01-01.md.

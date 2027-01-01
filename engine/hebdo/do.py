@@ -37,9 +37,12 @@ _ALIAS = {
 
 def _atom(pred: str) -> bool:
     pred = pred.strip()
+    if re.fullmatch(r"communi\s+Summorum\s+Pontificum", pred, re.I):
+        # commun des Souverains Pontifes (« Si díligis me »), de 1942 : SetupString.pl, prédicat « summorum pontificum »
+        return re.search(r"194[2-9]|195[45]|196", VERSION) is not None
     m = re.match(r"(?:rubrica|rubricis)\s+(\S+)", pred, re.I)
     if not m:
-        # « communi Summorum Pontificum », « tempore … » etc. : non applicables ici.
+        # « tempore … » etc. : non applicables ici.
         return False
     key = m.group(1).lower()
     rx = _ALIAS.get(key, re.escape(m.group(1)))
@@ -250,7 +253,7 @@ def renvoi(path: str) -> str | None:
     return head[1:].split(":")[0] if head.startswith("@") else None
 
 
-def missa(lang: str, path: str, sec: str, _depth: int = 0) -> list[str] | None:
+def missa(lang: str, path: str, sec: str, _depth: int = 0, ecrit: list[str] | None = None) -> list[str] | None:
     if _depth > 5:
         return None
     p = _file("missa", lang, path)
@@ -259,10 +262,10 @@ def missa(lang: str, path: str, sec: str, _depth: int = 0) -> list[str] | None:
     head, secs = parse(p)
     if not secs:
         if head.startswith("@"):
-            return missa(lang, head[1:].split(":")[0], sec, _depth + 1)
+            return missa(lang, head[1:].split(":")[0], sec, _depth + 1, ecrit)
         # fête sans fichier de messe, même en latin : celle du fichier auquel l'office renvoie
         if path.startswith("Sancti/") and not _file("missa", "Latin", path).exists() and (vise := renvoi(path)):
-            return missa(lang, vise, sec, _depth + 1)
+            return missa(lang, vise, sec, _depth + 1, ecrit)
         return None
     cands = [s for s in secs if s[0] == sec]
     pick = None
@@ -278,10 +281,12 @@ def missa(lang: str, path: str, sec: str, _depth: int = 0) -> list[str] | None:
         if refs and refs[0].startswith("@"):
             ref = refs[0][1:]
             tgt, _, s2 = ref.partition(":")
-            return missa(lang, tgt or path, s2 or sec, _depth + 1)
+            return missa(lang, tgt or path, s2 or sec, _depth + 1, ecrit)
+        if ecrit is not None:      # le fichier où le texte est écrit, les renvois « @ » suivis
+            ecrit.append(path)
         return body
     if head.startswith("@"):
-        return missa(lang, head[1:].split(":")[0], sec, _depth + 1)
+        return missa(lang, head[1:].split(":")[0], sec, _depth + 1, ecrit)
     return None
 
 

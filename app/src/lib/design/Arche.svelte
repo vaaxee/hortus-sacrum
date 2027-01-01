@@ -14,7 +14,7 @@
 	 * « tympan » : une image en tête, qui emplit le haut de l'arche (Illustration « pleine ») ou garde sa niche, sous la clé.
 	 * « couleur » : la couleur liturgique du jour ; sans elle, celle de la direction (rubis, outremer).
 	 * En grec, le même contenu devient une page d'évangéliaire : tapis de fleurs autour de l'image, titre à même la page
-	 * (grecque.css, classe « pyle »). En française, un cadre de missel (clair) ou une verrière en arc brisé (sombre) : francaise.css.
+	 * (grecque.css, classe « pyle »). En française, un cadre de moulure dorée (clair) ou la voûte peinte de la Sainte-Chapelle (sombre) : francaise.css.
 	 */
 	let {
 		solennite = 'ordinaire',

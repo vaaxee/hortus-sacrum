@@ -19,7 +19,7 @@
 		type FicheLivre,
 		type Livre
 	} from '#lib/livres.ts';
-	import { rendreLecture } from '#lib/markup.ts';
+	import { lecturePliee } from '#lib/langues.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 
 	/** Un livre de la bibliothèque : sa table, ou un chapitre (`?ch=I-1`). Ouvrir un chapitre y pose le marque-page. */
@@ -132,10 +132,10 @@
 			</p>
 			<p class="centre"><button class="discret" onclick={oter}>Retirer de cet appareil</button></p>
 		{:else if chapitre && fiche}
-			<article class="lecture">{@html rendreLecture(chapitre.corps)}</article>
+			<article class="lecture">{@html lecturePliee(chapitre.corps, id)}</article>
 			{#if chapitre.reflexion}
 				<h2 class="pc centre">Réflexion</h2>
-				<div class="lecture">{@html rendreLecture(chapitre.reflexion)}</div>
+				<div class="lecture">{@html lecturePliee(chapitre.reflexion, id)}</div>
 			{/if}
 			<p class="petit source">
 				{fiche.source.ouvrage}, {fiche.source.edition}, p. {chapitre.pages[0]}{chapitre.pages[1] !== chapitre.pages[0]
