@@ -49,7 +49,7 @@ S. Alphonse 6, Guéranger Passion 6, Guéranger Noël 3.
 | S. Alphonse, *Le divin Sauveur*, trad. Tournois, 1897, p. 56-82 (`liguori:meditations-neuvaine-noel`) | 5 douloureux | Noël | déjà dans l'app ; non écrit pour le chapelet |
 | Guéranger, *L'Année liturgique* | joyeux de Noël ; douloureux de Carême et de Pâques ; glorieux de Pâques | temps forts | vingt passages **lus sur l'image** ; non écrit pour le chapelet |
 | *Petit manuel du Rosaire-Vivant*, Montréal, 1841, p. 19-33 | 15 | réglage éteint | déjà dans l'app |
-| P. Marie-Augustin, *Rose mystique effeuillée*, 2e éd., Lyon, Bauchu, 1862 ; `bub_gb_QxISzH--5coC`, p. 16-58 | 15, fruit nommé | les jours sans livre propre (choix 2 B) | **lu deux fois sur l'image**, sauf un passage laissé dehors (p. 25) |
+| P. Marie-Augustin, *Rose mystique effeuillée*, 2e éd., Lyon, Bauchu, 1862 ; `bub_gb_QxISzH--5coC`, p. 16-58 | 15, fruit nommé | les jours sans livre propre (choix 2 B) | **lu deux fois sur l'image** |
 | *Précieux Sang* 1890 (`precieuxsang1890:…`), Montréal | 15 | réserve de juillet | déjà dans l'app |
 | *Méthode facile*, Montréal, Palatin, 1884 (`cihm_60858`) ; *Messe avec le Rosaire*, Montréal, 1891 (`cihm_46422`) | 15 | non retenus : Communion, confession, Messe | à relire |
 
@@ -89,5 +89,6 @@ retenue) ; réglage éteint = page identique à celle d'aujourd'hui.
 - **« Voir » d'autres mystères** : la page d'un autre jour prend les réponses du jour prié, non celles du jour montré (`vivant.svelte.ts`).
 - **Essais** : `meditations.test.ts` (un seul livre chaque jour de toutes les années calculées, compte de 2026-2027 égal au plan, mot pour mot, 73 offrandes,
   réglage éteint = journée identique), et les gardes existantes avec ce réglage allumé (unicité, « Pourquoi », matrice, réponses).
-- **Laissé dehors** : *Rose mystique*, 4e joyeux, 2e considération (p. 25) ; voir `A_FOURNIR.md`.
+- *Rose mystique*, 4e joyeux, 2e considération (p. 25) : d'abord laissée dehors, puis **remise mot pour mot** par décision de
+  l'utilisateur (1er janvier 2027, « B, la remettre »), relue sur l'image ; `revision` 2.
 - Les mystères douloureux de la *Rose mystique* sont dans la bibliothèque ; la règle ne les appelle jamais (mardi et vendredi ont toujours un livre).

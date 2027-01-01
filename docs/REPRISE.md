@@ -154,7 +154,8 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - **Chapelet de chaque jour** (1er janv. 2027, branche `claude/chapelet-du-jour`) : réglage « Méditer selon le temps et le jour » sur la
   page du chapelet, **éteint au départ** (réponse `chapelet-selon-le-temps`). Allumé : avant chaque dizaine, une ou deux phrases d'un seul livre
   ancien pour les cinq dizaines, à la place du fruit du Rosaire-Vivant ; les mystères du jour restent. Règle, sources et essais :
-  `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Passage douteux de la *Rose mystique* (p. 25) laissé dehors, à décider (`A_FOURNIR.md`).
+  `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. *Rose mystique*, p. 25, 2e considération
+  du 4e mystère joyeux : d'abord laissée dehors, remise mot pour mot par décision de l'utilisateur (1er janv. 2027, « B, la remettre »).
 - **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
   `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
   Aucun texte propre : titres, offrandes et fins de dizaine sont lus dans les sections de la page (`mystereDe`, `chapelet.ts`), prières
@@ -339,6 +340,17 @@ au premier plan. Quatre clés synchronisées (`hs-theme-heure`, `-soir`, `-matin
 la bascule** (`storageState` de `playwright.config.ts`), sauf `theme-heure.spec.ts` et `compte.spec.ts`. Détail :
 `docs/conception/THEME_SELON_HEURE_2026-12-28.md`.
 
+## Questionnaire du début : le temps, puis les prières à cocher (1er janv. 2027, branche `claude/questionnaire`)
+
+Conception : `docs/conception/QUESTIONNAIRE_2027-01.md`. Il remplace les sept questions du lot 4 ci-dessous.
+- **Parcours** : temps (l'essentiel, un peu plus, tout), trois pages de cases, « Votre journée », entrée. Les quatre prières (matin,
+  Angélus, chapelet, soir) sont toujours là ; « Passer » et « Plus tard » les laissent seules (`seuil-depart` = `quatre`).
+- **Un seul système** : le temps est le rang habituel ; une case note seulement son écart (`choix:<id>` dans les réponses).
+  Catalogue et calcul : `choix.ts` ; écriture : `choisir.ts` ; Profil : `/profil/prieres/choisir`.
+- **Ajouter une entrée au programme** oblige à la ranger dans une case de `choix.ts` (`choix.test.ts` la nomme sinon).
+- **Qui a déjà l'app** : rien ne change tant qu'aucune case n'est touchée (essai sur l'année entière).
+- Aujourd'hui ne compte plus comme « laissé de côté » ce que le choix habituel n'a pas pris ; seul un choix d'un jour se compte.
+
 ## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)
 
 Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à 4 faits, 5 à 7 à faire).
@@ -406,6 +418,18 @@ Demande de l'utilisateur : « un truc pour régler ce qui est dans optionnel ».
   réglages mais **compte toutes les lignes prévues, quel que soit leur rang** (il n'a jamais filtré par le choix du jour) :
   inchangé, à décider.
 - Tests : `vos-reponses.test.ts`, `programme/reponses.test.ts`, `e2e/regler-rang.spec.ts`.
+
+## Moins de notes, pages repliées (31 déc., branche `claude/suggestions`)
+
+Choix de l'utilisateur sur les suggestions de la mission 14 (4 A et 5 A). Rien n'est supprimé des données ; `journee()` ne change pas.
+- **Bilan du jour** : le français paraît sous chaque bouton latin ; la phrase « Textes encore à trouver pour ce jour » est retirée
+  (`a_fournir` reste calculé, et `A_FOURNIR.md` tient la liste). Le titre du volet « Fins, objets, grâces, personnes,
+  formes » ne cite plus les manques, qui restent dedans. La ligne sous la date reste, telle que la PR #330 l'a corrigée. Le compte
+  de ce qui reste est gardé (choix 2 B).
+- **« Régler le programme »** : les réglages de chaque ligne sont fermés ; « Régler · ordinaire » dit le rang et les ouvre.
+- **« Imprimer »** : les parties du livret sont fermées ; la recherche (`recherche.ts`, sans accents, sur le titre, l'ouvrage et la
+  partie) les ouvre. Les prières prises sont listées dans leur ordre, même quand leur partie est fermée.
+- Tests : `e2e/pages-repliees.spec.ts`, `e2e/regler-rang.spec.ts`.
 
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 

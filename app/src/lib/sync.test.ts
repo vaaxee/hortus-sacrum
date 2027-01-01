@@ -609,6 +609,19 @@ describe('« l’essentiel d’abord », pour les seules installations nouvelles
 		await a.fini();
 		expect([vu(a), vu(b), vu(c)]).toEqual(['supererogatoria', 'supererogatoria', 'supererogatoria']);
 	});
+	it('qui avait commencé avant les quatre prières seules garde son départ, par le compte et par la sauvegarde', async () => {
+		const b = await neuf();
+		b.stockage.setItem(DEPART_CLE, 'quatre');
+		await b.connecter(U);
+		const a = await (await nouveau()).connecter(U);
+		expect(a.stockage.getItem(DEPART_CLE)).toBe('praecipua');
+		a.poser();
+		const s = structuredClone(await a.base.exporter());
+		const c = await neuf();
+		c.stockage.setItem(DEPART_CLE, 'quatre');
+		await c.base.importer(s, 'remplacer');
+		expect(c.stockage.getItem(DEPART_CLE)).toBe('praecipua');
+	});
 	it('« Tout » choisi reste « Tout », par le compte et par la sauvegarde', async () => {
 		const a = await (await nouveau()).connecter(U);
 		a.stockage.setItem('seuil-habituel', 'supererogatoria');
@@ -1359,12 +1372,18 @@ describe('sauvegarde', () => {
 	});
 	it('revenir à l’état d’avant rend aussi le temps de chaque jour', async () => {
 		const { a, s } = await pleine();
-		seuil.poserSeuilHabituel(null);
-		seuil.poserDepart(true);
-		const avant = structuredClone(await a.base.exporter());
-		await a.base.importer({ ...s, temps: { habituel: 'praecipua', depart: false } }, 'remplacer');
-		await a.base.importer(avant, 'remplacer', true);
-		expect((await a.base.exporter()).temps).toEqual({ habituel: null, depart: true });
+		// les deux départs (seuil.ts) : les quatre prières seules, et celui d'avant janvier 2027
+		for (const [valeur, depart] of [
+			['quatre', 'quatre'],
+			['praecipua', true]
+		] as const) {
+			seuil.poserSeuilHabituel(null);
+			seuil.poserDepart(true, valeur);
+			const avant = structuredClone(await a.base.exporter());
+			await a.base.importer({ ...s, temps: { habituel: 'praecipua', depart: false } }, 'remplacer');
+			await a.base.importer(avant, 'remplacer', true);
+			expect((await a.base.exporter()).temps).toEqual({ habituel: null, depart });
+		}
 	});
 	it('un vieux fichier, d’avant l’examen et le programme, ne vide pas ce qu’il ne connaît pas', async () => {
 		const { a, s } = await pleine();

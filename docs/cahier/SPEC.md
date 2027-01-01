@@ -482,7 +482,8 @@ Réponses aux questions de l'ingénieur-concepteur, tranchées par les principes
   revenir en arrière.
 - **Jaculatoire d'ouverture** : seulement celles de l'Enchiridion de 1952, dans une traduction approuvée (Thésaurisons
   1941) ou dans la langue de la concession.
-- **Les trois seuils** (Omnia, Sine supererogatoriis, Præcipua tantum) sont gardés.
+- **Les trois seuils** (Omnia, Sine supererogatoriis, Præcipua tantum) sont gardés ; le français paraît sous le latin (« tout »,
+  « sans les optionnelles », « les principales » : décision du 31 déc. 2026).
 
 ### Petite couronne et litanies (décision de l'utilisateur, 26 décembre 2026)
 - La **petite couronne** de la sainte Vierge se dit chaque jour, sur **sa propre ligne**, juste après le chapelet.

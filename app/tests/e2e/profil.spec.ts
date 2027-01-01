@@ -44,7 +44,8 @@ const PORTES: Record<string, [string, RegExp][]> = {
 		['Mon tempérament', /\/temperament$/]
 	],
 	'Mes prières': [
-		['Choisir et ordonner', /\/programme$/],
+		['Choisir mes prières', /\/prieres\/choisir$/],
+		['Régler le programme', /\/programme$/],
 		['Mon année de prière', /\/historique$/],
 		['Mes couronnes', /\/couronnes$/],
 		['Imprimer', /\/imprimer$/]
@@ -80,6 +81,7 @@ test('les anciens liens mènent toujours au bon endroit', async ({ page }) => {
 		['/reglages', /\/profil\/application$/],
 		['/profil?x#reponses', /\/profil\/moi\/reponses$/],
 		['/profil?y#temperament', /\/profil\/moi\/temperament$/],
+		['/profil?w#prieres', /\/profil\/prieres\/choisir$/],
 		['/profil?z#couronnes', /\/profil\/prieres\/couronnes$/],
 		['/liste', /\/programme$/]
 	] as const) {
@@ -182,6 +184,7 @@ test('texte agrandi sur un petit téléphone : rien ne déborde', async ({ page 
 		'/profil',
 		'/profil/moi',
 		'/profil/prieres',
+		'/profil/prieres/choisir',
 		'/profil/application',
 		'/historique',
 		'/historique?mois=2027-02&jour=2027-02-02'
