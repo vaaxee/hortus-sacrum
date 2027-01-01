@@ -11,6 +11,16 @@ const COURONNE = 'prog:petite-couronne';
 const BRIGITTE = 'prog:brigitte';
 const CHAPELET = 'prog:chapelet';
 const LE_27 = '/?date=2027-02-27';
+const COUR = 'Petite couronne de la sainte Vierge';
+/** Les réglages d'une ligne sont fermés jusqu'au toucher (« Régler »). */
+const ouvrirLigne = async (page: Page, titre: string) => {
+	const reglages = page.locator('details.plus').filter({ has: page.locator(`[aria-label="Rang de «\u00a0${titre}\u00a0»"]`) });
+	const touche = reglages.locator('summary');
+	await expect(touche).toBeVisible({ timeout: 60_000 });
+	await expect(reglages.locator('.reglages')).toBeHidden();
+	await touche.click();
+	await expect(page.getByRole('group', { name: `Rang de « ${titre} »` })).toBeVisible();
+};
 
 test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hui, et revient au défaut', async ({ page }, info) => {
 	test.setTimeout(240_000);
@@ -26,9 +36,16 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 		await page.goto(LE_27);
 		await expect(ligne(page, 'prog:priere-du-soir')).toBeVisible({ timeout: 60_000 });
 	};
+	const FRANCAIS: Record<string, RegExp> = {
+		Omnia: /Omnia\s+tout$/,
+		'Sine supererogatoriis': /Sine supererogatoriis\s+sans les optionnelles$/,
+		'Præcipua tantum': /Præcipua tantum\s+les principales$/
+	};
 	const niveau = async (nom: string) => {
-		const bouton = page.getByRole('button', { name: nom, exact: true });
+		const bouton = page.locator('.seuils').getByRole('button', { name: nom });
 		if (!(await bouton.isVisible())) await page.getByText('Bilan du jour').click();
+		// le français est à l'écran sous le latin
+		await expect(bouton).toHaveText(FRANCAIS[nom]);
 		await bouton.click();
 		await expect(bouton).toHaveAttribute('aria-pressed', 'true');
 	};
@@ -37,9 +54,9 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	const article = (titre: string) => page.locator('li').filter({ has: rang(titre) });
 	const programme = async () => {
 		await page.goto('/programme');
-		await expect(rang('Chapelet')).toBeVisible({ timeout: 60_000 });
+		await ouvrirLigne(page, 'Chapelet');
+		await ouvrirLigne(page, COUR);
 	};
-	const COUR = 'Petite couronne de la sainte Vierge';
 
 	// la journée de tous : la couronne est là, rien n'est laissé
 	await aujourdhui();
@@ -77,8 +94,10 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	// l'accès direct mène au réglage ; il a tenu au rechargement
 	await laissees.getByRole('link', { name: 'Choisir ce qui est optionnel' }).click();
 	await expect(page).toHaveURL(/\/programme#rangs$/);
+	await ouvrirLigne(page, COUR);
 	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true', { timeout: 60_000 });
 	await page.reload();
+	await ouvrirLigne(page, COUR);
 	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true', { timeout: 60_000 });
 
 	// retour au défaut : la ligne rejoint la liste, au même niveau
@@ -127,7 +146,8 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	const BR = 'Quinze oraisons de sainte Brigitte';
 	const programme = async () => {
 		await page.goto('/programme');
-		await expect(rang('Chapelet')).toBeVisible({ timeout: 60_000 });
+		await ouvrirLigne(page, BR);
+		await ouvrirLigne(page, COUR);
 	};
 	const TEMPS = 'Combien de temps voulez-vous prier chaque jour';
 
