@@ -216,6 +216,8 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
     fichiers dans `/lecture/_app/` ;
   - un cache à part (`hortus-donnees`), gardé d'une version à l'autre, contient les recueils et les jours du
     Bréviaire. La page demande (`tout-garder`) de les télécharger d'avance, ~26 Mo, tant qu'il y a du réseau ;
+  - de l'Écriture (1ᵉʳ janv.), les quatre Évangiles et les psaumes s'installent avec l'app (la journée s'en sert sans réseau) ;
+    les autres livres suivent, comme la Somme, et d'abord ceux des messes des huit semaines à venir (`livresAVenir`) ;
   - la Somme (1ᵉʳ janv.) : son index s'installe avec l'app, ses questions sont prises d'avance ensuite, comme les recueils ; un
     appareil déjà installé garde les siennes (`reprendreDesAnciennes`, avant que l'ancienne version soit effacée) ;
   - pour le reste, le réseau est borné à 8 s.
