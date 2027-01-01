@@ -31,25 +31,37 @@ export function poserSeuilHabituel(r: Rang | null): void {
 }
 
 /**
- * Une installation nouvelle, qui n'a pas (encore) dit son temps, commence par l'essentiel. Écrit par la seule première
+ * Une installation nouvelle, qui n'a pas (encore) dit son temps, commence par l'essentiel. Depuis janvier 2027, c'est par les
+ * quatre prières seules (« quatre », choix.ts) ; qui avait commencé avant (« praecipua ») garde sa liste. Écrit par la seule première
  * ouverture, à part du choix habituel : ce n'est pas une réponse, et toute réponse l'emporte. Un appareil ou un compte qui
  * servait déjà ne l'a pas, et ne doit pas le recevoir (sync.ts, `importer`) : sa liste ne change pas.
  */
 export function commenceParLEssentiel(): boolean {
 	try {
-		return localStorage.getItem(SEUIL_DEPART) === 'praecipua';
+		return ['praecipua', 'quatre'].includes(localStorage.getItem(SEUIL_DEPART) ?? '');
+	} catch {
+		return false;
+	}
+}
+/** Les quatre prières seules, sans les petites prières insérées, ni le plan de l'année, ni les lectures. */
+export function departDesQuatre(): boolean {
+	try {
+		return localStorage.getItem(SEUIL_DEPART) === 'quatre';
 	} catch {
 		return false;
 	}
 }
 export function poserDepart(oui: boolean): void {
 	try {
-		if (oui) localStorage.setItem(SEUIL_DEPART, 'praecipua');
+		if (oui) localStorage.setItem(SEUIL_DEPART, 'quatre');
 		else localStorage.removeItem(SEUIL_DEPART);
 	} catch {
 		/* stockage indisponible */
 	}
 }
+
+/** Le rang le plus bas affiché d'habitude, sans regarder le choix d'un jour. */
+export const seuilSansChoixDuJour = (): Rang => seuilHabituel() ?? (commenceParLEssentiel() ? 'praecipua' : 'supererogatoria');
 
 /** Le rang le plus bas affiché ce jour-là. */
 export function seuilDu(date: string): Rang {
@@ -59,5 +71,5 @@ export function seuilDu(date: string): Rang {
 	} catch {
 		/* stockage indisponible */
 	}
-	return duJour ?? seuilHabituel() ?? (commenceParLEssentiel() ? 'praecipua' : 'supererogatoria');
+	return duJour ?? seuilSansChoixDuJour();
 }

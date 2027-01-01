@@ -11,7 +11,7 @@
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { journee } from '#lib/programme/journee.ts';
 	import { datesDuProfil } from '#lib/programme/quand.ts';
-	import { lireReponses, reponsesDu, type ProfilReponses } from '#lib/reponses.ts';
+	import { lireReponses, reponsesDuJour, type ProfilReponses } from '#lib/reponses.ts';
 	import { traduireCoche } from '#lib/programme/migration.ts';
 	import type { Ligne, Programme, ReglageProgramme } from '#lib/programme/types.ts';
 	import { combatDuJour, type CombatExamen } from '#lib/examen/carnet.ts';
@@ -63,7 +63,7 @@
 				reglages: $reglages,
 				profil,
 				examenActif: !!combatDuJour($examens, d),
-				reponses: reponsesDu($reponses, d)
+				reponses: reponsesDuJour($reponses, d)
 			});
 			m.set(
 				d,

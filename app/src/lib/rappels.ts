@@ -16,7 +16,7 @@ import { etatDesLectures } from './programme/lectures.ts';
 import { datesDuProfil } from './programme/quand.ts';
 import type { Ligne, Programme, ReglageProgramme } from './programme/types.ts';
 import { garde } from './rangs.ts';
-import { lireReponses, reponsesDu, type ProfilReponses } from './reponses.ts';
+import { lireReponses, reponsesDuJour, type ProfilReponses } from './reponses.ts';
 import { seuilDu } from './seuil.ts';
 import { enumerer, longue, majuscule, plusJours, premiersMots, rangEnClair, TEXTE_FIN, texteDuSoir, titreCourt } from './rappels-textes.ts';
 import type { FetePerso, Pratique, Rang, Texte } from './types.ts';
@@ -133,7 +133,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 			reglages: ctx.reglages,
 			profil: datesDuProfil(ctx.fetes),
 			examenActif: !!combatDuJour(ctx.examens ?? [], date),
-			reponses: reponsesDu(ctx.reponses, date)
+			reponses: reponsesDuJour(ctx.reponses, date)
 		});
 		const seuil = ctx.seuil?.(date) ?? 'supererogatoria';
 		for (const l of jr.lignes) {
@@ -228,7 +228,7 @@ async function resteDuJour(
 		reglages: b.reglages,
 		profil: datesDuProfil(b.fetes),
 		examenActif: !!combatDuJour(b.examens, date),
-		reponses: reponsesDu(b.reponses, date)
+		reponses: reponsesDuJour(b.reponses, date)
 	});
 	const seuil = seuilDu(date);
 	const n = compterLesCoches(coches);

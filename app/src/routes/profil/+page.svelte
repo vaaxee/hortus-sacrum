@@ -10,6 +10,7 @@
 	import type { FetePerso, NoteJour } from '#lib/types.ts';
 	import { ecrireTemperament, lireTemperament, NOMS, NOTE_TEMPERAMENT, type Temperament } from '#lib/examen/temperaments.ts';
 	import Reglages from '#lib/Reglages.svelte';
+	import ChoisirMesPrieres from '#lib/ChoisirMesPrieres.svelte';
 	import VosReponses from '#lib/VosReponses.svelte';
 	import AvisCompte from '#lib/AvisCompte.svelte';
 	import MonCompte, { type Etape } from '#lib/MonCompte.svelte';
@@ -187,6 +188,8 @@
 			{/if}
 		</section>
 	{/each}
+
+	<ChoisirMesPrieres />
 
 	<VosReponses />
 

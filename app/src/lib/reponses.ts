@@ -5,7 +5,9 @@
  * recalculent sans elle (Historique). Effacer une réponse n'écrit rien d'autre : la journée redevient celle de tous.
  */
 import { iso } from './calendrier.ts';
+import { ECARTES, type Reponses } from './choix.ts';
 import { db } from './db.ts';
+import { departDesQuatre, seuilHabituel } from './seuil.ts';
 
 export const META_REPONSES = 'profil-reponses';
 
@@ -31,6 +33,15 @@ export function reponsesDu(p: ProfilReponses | undefined | null, date: string): 
 	const out: Record<string, string> = {};
 	for (const [k, r] of Object.entries(p?.reponses ?? {})) if (r?.v && jourDe(r.le) <= date) out[k] = r.v;
 	return Object.keys(out).length ? out : undefined;
+}
+
+/** Qui a passé le questionnaire sur une app neuve commence par les quatre, tant qu'il n'a pas choisi son temps (seuil.ts). */
+export const duDepart = (): Reponses => (departDesQuatre() && seuilHabituel() === null ? ECARTES.essentiel : {});
+
+/** Les réponses qui valent un jour donné, celles du départ comprises : ce que reçoit `journee()`. */
+export function reponsesDuJour(p: ProfilReponses | undefined | null, date: string): Reponses | undefined {
+	const r = { ...duDepart(), ...reponsesDu(p, date) };
+	return Object.keys(r).length ? r : undefined;
 }
 
 /** Jour civil, à l'heure de l'appareil, d'un instant ISO ; une date illisible vaut depuis toujours. */
@@ -59,11 +70,16 @@ export async function lireReponses(): Promise<ProfilReponses | undefined> {
 
 /** Enregistre une réponse aussitôt ; `null` l'efface (« non renseigné »). Les écritures se suivent, sans s'écraser. */
 let file: Promise<unknown> = Promise.resolve();
-export function repondre(cle: string, v: string | null, maintenant = new Date()): Promise<void> {
+export const repondre = (cle: string, v: string | null, maintenant = new Date()): Promise<void> => repondreTout({ [cle]: v }, maintenant);
+/** Plusieurs réponses en une écriture ; ce qui ne change pas garde sa date. */
+export function repondreTout(dites: Record<string, string | null>, maintenant = new Date()): Promise<void> {
 	const suite = file.then(async () => {
 		const p = await lireReponses();
 		const le = maintenant.toISOString();
-		await db.meta.put({ cle: META_REPONSES, valeur: { ...p, date: le, reponses: { ...p?.reponses, [cle]: { v: v ?? '', le } } } });
+		const neuves = Object.entries(dites).filter(([k, v]) => (p?.reponses?.[k]?.v ?? '') !== (v ?? ''));
+		if (!neuves.length) return;
+		const reponses = { ...p?.reponses, ...Object.fromEntries(neuves.map(([k, v]) => [k, { v: v ?? '', le }])) };
+		await db.meta.put({ cle: META_REPONSES, valeur: { ...p, date: le, reponses } });
 	});
 	file = suite.catch(() => {});
 	return suite;
