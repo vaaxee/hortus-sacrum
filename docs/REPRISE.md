@@ -296,7 +296,7 @@ table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui
 Décision : une coquille évidente du livre est corrigée (forme imprimée gardée dans `note_interne`), une orthographe ancienne est gardée,
 un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
 `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée ; saint Anselme, t. I
-et II, entier ; saint Alphonse (1841), « Jésus souffrant » relu une seconde fois le 1er janv. 2027 ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
+et II, entier ; saint Alphonse (1841), relu une seconde fois en entier le 1er janv. 2027 ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
 recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, triée dans
 `liste_lectures_triee.tsv` : 1 567 fautes probables hors Chaignon).
 
@@ -448,9 +448,13 @@ l'autre (`app/src/lib/intentions.ts`, `MesIntentions.svelte`).
 - **Aucun second mécanisme** : c'est la liste `communion-intentions` (table `meta`), déjà dans le compte, la sauvegarde et la réunion
   de deux appareils. Elle remplace à l'écran le champ « Intentions particulières du jour » ; `programme.json` ne change pas.
 - **Aucune reprise automatique** : les notes `intentions:<date>` et `note:<date>` restent telles quelles. Elles se lisent sous la liste,
-  repliées (« Écrites les autres jours »), et une ligne touchée entre dans la liste sans quitter sa note.
+  repliées (« Écrites dans vos notes »), et une ligne touchée entre dans la liste sans quitter sa note.
+- **Écarter** : × retire une ligne de ce bloc, avec « Annuler » ; la note ne change pas. Les lignes écartées sont une liste à part
+  (`intentions-ecartees`), réunie entre appareils et sauvegardée. Une ligne reprise puis retirée de la liste y entre aussi.
 - La note du jour garde son champ ; son invite ne parle plus d'intention.
-- Ce qui est tapé et pas encore ajouté attend dans l'appareil (`intention-attente`).
+- Ce qui est tapé et pas encore ajouté attend dans l'appareil (`intention-attente`, `brouillons.ts`). Au changement de compte, il part
+  avec l'ancien (`sync-intention:<compte>`) et revient avec lui.
+- Qui n'écrit que des intentions a servi l'app : `appNeuve()`, `dejaServi()` et l'avis « sans compte » en tiennent compte.
 - Tests : `intentions.test.ts`, `sync.test.ts` (réunion de la liste), `e2e/intentions.spec.ts`, `e2e/carte-communion.spec.ts`.
 
 ## L'oraison à ses heures (1er janv. 2027, branche `claude/suggestions`)

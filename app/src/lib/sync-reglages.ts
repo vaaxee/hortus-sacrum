@@ -9,6 +9,8 @@ export const META_DU_COMPTE = [
 	'rappels',
 	'couronnes-vues',
 	'communion-intentions',
+	/** Lignes d'anciennes notes qu'on ne veut plus voir proposées (intentions.ts). */
+	'intentions-ecartees',
 	'recueils-masques',
 	'marque-somme',
 	'programme-v1',
@@ -17,7 +19,7 @@ export const META_DU_COMPTE = [
 	'liste-v1-archive'
 ] as const;
 /** Listes : à la première connexion, celles de l'appareil et du compte se réunissent. */
-export const META_LISTES: readonly string[] = ['couronnes-vues', 'communion-intentions', 'recueils-masques'];
+export const META_LISTES: readonly string[] = ['couronnes-vues', 'communion-intentions', 'intentions-ecartees', 'recueils-masques'];
 
 /** Suivi des livraisons (seed.ts, roues.ts) : dit ce que cette base-ci a reçu, donc propre à l'appareil. */
 export const META_LIVRAISON = [

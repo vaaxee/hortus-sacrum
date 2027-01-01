@@ -40,7 +40,7 @@ test('la même liste le matin et à la communion, et les anciennes notes se repr
 	await page.goto(MATIN);
 	const champ = page.getByRole('textbox', { name: 'Nouvelle intention' });
 	await expect(champ).toBeVisible({ timeout: 60_000 });
-	await expect(page.getByText(/Écrites les autres jours/)).toHaveCount(0);
+	await expect(page.getByText(/Écrites dans vos notes/)).toHaveCount(0);
 	await poserNote(page, 'intentions:2027-01-07', 'Pour les malades\nPour une vocation');
 
 	// tapée et pas encore ajoutée : elle attend après un rechargement
@@ -50,12 +50,24 @@ test('la même liste le matin et à la communion, et les anciennes notes se repr
 	await page.getByRole('button', { name: 'Ajouter', exact: true }).click();
 	await expect(page.getByRole('button', { name: 'Retirer : Pour les défunts' })).toBeVisible();
 	await expect(champ).toHaveValue('');
+	await expect(champ).toBeFocused();
+	const dit = page.getByRole('group', { name: 'Mes intentions' }).getByRole('status');
+	await expect(dit).toHaveText('Ajoutée à la liste : Pour les défunts');
 
 	// l'ancienne note, d'un toucher
-	await page.getByText('Écrites les autres jours (1)').click();
+	await page.getByText('Écrites dans vos notes (1)').click();
 	await page.getByRole('button', { name: 'Mettre dans la liste : Pour les malades' }).click();
 	await expect(page.getByRole('button', { name: 'Retirer : Pour les malades' })).toBeVisible();
-	await expect(page.getByRole('button', { name: 'Mettre dans la liste : Pour une vocation' })).toBeVisible();
+	const vocation = page.getByRole('button', { name: 'Mettre dans la liste : Pour une vocation' });
+	await expect(vocation).toBeFocused();
+	// écartée, puis remise ; la note, elle, ne change pas
+	await page.getByRole('button', { name: 'Écarter : Pour une vocation' }).click();
+	await expect(vocation).toHaveCount(0);
+	await expect(dit).toHaveText('Écartée : Pour une vocation');
+	await page.getByRole('button', { name: 'Annuler', exact: true }).click();
+	await expect(page.getByText('Écrites dans vos notes (1)')).toBeVisible();
+	if (!(await vocation.isVisible())) await page.getByText('Écrites dans vos notes (1)').click();
+	await expect(vocation).toBeVisible();
 	const large = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 	expect(large).toBeLessThanOrEqual(0);
 	if (process.env.CAPTURES) {
@@ -81,5 +93,11 @@ test('la même liste le matin et à la communion, et les anciennes notes se repr
 	await page.goto(MATIN);
 	await expect(page.getByRole('button', { name: 'Retirer : Pour les malades' })).toBeVisible({ timeout: 60_000 });
 	await expect(page.getByRole('button', { name: 'Retirer : Pour les défunts' })).toHaveCount(0);
+	// reprise d'une note puis retirée : elle ne revient pas sous la liste
+	await page.getByRole('button', { name: 'Retirer : Pour les malades' }).click();
+	await expect(page.getByRole('button', { name: 'Retirer : Pour les malades' })).toHaveCount(0);
+	await page.getByText('Écrites dans vos notes (1)').click();
+	await expect(vocation).toBeVisible();
+	await expect(page.getByRole('button', { name: 'Mettre dans la liste : Pour les malades' })).toHaveCount(0);
 	expect(erreurs).toEqual([]);
 });
