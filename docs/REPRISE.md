@@ -804,3 +804,6 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
       Ni `journee()` ni une seule ligne du programme ne change.
     - **Prière en famille.** La page de saint Jean Eudes (`eudes1906:priere-en-famille`) porte « Le lecteur » et « Tous » là où la voix change,
       selon la rubrique du livre (l'italique au lecteur, les actes à tous) : `reperes.ts`, au rendu seulement, le texte ne bouge pas.
+    - **Préparer sa confession.** Page `/examen/confession` (lien dans l'Examen particulier) : le combat du carnet depuis la dernière
+      confession, des notes, les prières d'avant et d'après déjà livrées. Notes et date de la dernière confession : `localStorage`, sur l'appareil
+      seulement, ni compte ni sauvegarde (`LOCAL_APPAREIL`) ; « Confession faite » efface les notes. Aucune liste de péchés n'est proposée.
