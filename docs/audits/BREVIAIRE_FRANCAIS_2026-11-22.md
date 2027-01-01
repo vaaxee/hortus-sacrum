@@ -332,13 +332,13 @@ calendrier écrit « Remi », « Sabba », « Menne », « Apollonie » et « Lu
 trancher à part. Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.
 
 **Coquilles du livre corrigées à l'écran** (1er janvier 2027). Accord de l'utilisateur, rapporté par la session principale : « 22 coquilles :
-tout corriger. » Ces vingt-deux et elles seules, soit 27 pièces. La forme imprimée reste dans `fr` et dans `lecture` ; la forme montrée est dans
+tout corriger. » Vingt et une sont corrigées, et elles seules, soit 26 pièces ; la n° 21 ne l'est pas (relecture de la session principale). La forme imprimée reste dans `fr` et dans `lecture` ; la forme montrée est dans
 `a_l_ecran`. Pages du corps du Bréviaire.
 
 | N° | Imprimé | Montré | Page | Raison |
 |---|---|---|---|---|
 | 1 | notre puissance | votre puissance | 245 | latin *poténtiam tuam* |
-| 2 | votre Martyre | votre Vierge | [172] | latin *Vírginis tuæ* ; cinq saintes vierges non martyres (Praxède, Marthe, Claire, Pudentienne, Pétronille). Sainte Sabine, p. [190], reste « Martyre », comme en latin |
+| 2 | votre Martyre | votre Vierge | [172]-[173] | latin *Vírginis tuæ* ; cinq saintes vierges non martyres (Praxède, Marthe, Claire, Pudentienne, Pétronille). Sainte Sabine, p. [190], reste « Martyre », comme en latin |
 | 3 | prémisse | prémices | LXXIV | latin *primítiæ* |
 | 4 | revêtues | revêtus | LXXXIX | latin *amícti* |
 | 5 | abreuvée | abreuvé | [67] | latin *illum* |
@@ -357,5 +357,5 @@ tout corriger. » Ces vingt-deux et elles seules, soit 27 pièces. La forme impr
 | 18 | Gardez, saufs, mon Dieu | Gardez saufs, mon Dieu | XCV | ponctuation |
 | 19 | Seigneur.. | Seigneur... | XL | deux points de suite |
 | 20 | « Par nos péchés | Par nos péchés | XV | guillemet jamais refermé |
-| 21 | roi de gloire | roi de gloire. | XXVII | point final absent |
-| 22 | nous te bénissons | nous te bénissons. | XXVIII | point final absent |
+| 21 | roi de gloire | **inchangé** | XXVII | signe final absent, mais la phrase continue (« Toi qui es le Fils éternel du Père… ») : le signe tombé n'est pas certain |
+| 22 | nous te bénissons | nous te bénissons ; | XXVIII | signe final absent ; latin du livre en regard : « benedícimus te ; » |

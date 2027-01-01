@@ -88,11 +88,11 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : vingt-deux corrigées à l’écran (accord du 1er janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : vingt et une corrigées à l’écran (accord du 1er janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
-		['bienheureuse Claire votre Martyre', 'bienheureuse Claire votre Vierge', '[172]'],
+		['bienheureuse Claire votre Martyre', 'bienheureuse Claire votre Vierge', '[172]-[173]'],
 		['prémisse', 'prémices', 'LXXIV'],
 		['revêtues', 'revêtus', 'LXXXIX'],
 		['abreuvée', 'abreuvé', '[67]'],
@@ -111,8 +111,7 @@ describe('coquilles du livre : vingt-deux corrigées à l’écran (accord du 1e
 		['Gardez, saufs, mon Dieu', 'Gardez saufs, mon Dieu', 'XCV'],
 		['Seigneur..', 'Seigneur...', 'XL'],
 		['« Par nos péchés', 'Par nos péchés', 'XV'],
-		['roi de gloire', 'roi de gloire.', 'XXVII'],
-		['nous te bénissons', 'nous te bénissons.', 'XXVIII']
+		['nous te bénissons', 'nous te bénissons ;', 'XXVIII']
 	];
 	const montre = JSON.stringify(heures);
 	const imprime = pieces.map((p) => p.fr).join('\n');
@@ -126,8 +125,12 @@ describe('coquilles du livre : vingt-deux corrigées à l’écran (accord du 1e
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(27);
+		expect(changees).toHaveLength(26);
 		for (const p of pieces.filter((x) => !changees.includes(x) && x.a_l_ecran)) expect(p.fr).toMatch(/N\.|\(/);
+	});
+
+	it('« roi de gloire », au Te Deum, reste sans signe final : celui qui est tombé n’est pas certain', () => {
+		expect(pieces.find((p) => p.la.startsWith('Tu Rex glóriæ'))?.a_l_ecran).toBeUndefined();
 	});
 
 	it('sainte Sabine reste martyre, comme en latin', () => expect(montre).toContain('bienheureuse Sabine votre Martyre'));
