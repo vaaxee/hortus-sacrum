@@ -3,6 +3,7 @@
  * qui s'en va interrompt l'écriture. Le texte attend donc dans `localStorage`, écrit aussitôt, jusqu'à ce que la base l'ait ;
  * sinon il est repris à l'ouverture suivante.
  */
+import { get, writable } from 'svelte/store';
 import { creer, db, enregistrer } from './db.ts';
 import { reprendreMarques } from './livres.ts';
 import { fondre } from './notes-libres.ts';
@@ -60,4 +61,41 @@ export async function reprendreBrouillons(): Promise<void> {
 		await garderNote(k.slice(PREFIXE.length), b);
 	}
 	await reprendreMarques();
+}
+
+// ------------------------------------------------------------------ l'intention tapée et pas encore ajoutée
+const ATTENTE = 'intention-attente';
+const gardee = (): string => {
+	try {
+		return localStorage.getItem(ATTENTE) ?? '';
+	} catch {
+		return '';
+	}
+};
+const attente = writable(gardee());
+/** Ce qui est dans le champ de « Mes intentions » ; il revient si le téléphone ferme l'app. */
+export const intentionEnAttente = { subscribe: attente.subscribe };
+export function poserIntentionEnAttente(texte: string): void {
+	attente.set(texte);
+	try {
+		if (texte) localStorage.setItem(ATTENTE, texte);
+		else localStorage.removeItem(ATTENTE);
+	} catch {
+		/* stockage indisponible : le champ seul */
+	}
+}
+
+const INTENTION_DE_COTE = 'sync-intention:';
+/** Au changement de compte, elle part avec l'ancien. À appeler dans la transaction ; le champ se vide ensuite. */
+export async function mettreIntentionDeCote(compte: string): Promise<void> {
+	const texte = gardee() || get(attente);
+	if (texte.trim()) await db.meta.put({ cle: INTENTION_DE_COTE + compte, valeur: texte });
+}
+/** Ce compte revient : son texte aussi. Un champ déjà occupé reste ; l'autre texte attend qu'il soit libre. */
+export async function reprendreIntentionDeCote(compte: string): Promise<void> {
+	const cle = INTENTION_DE_COTE + compte;
+	const texte = (await db.meta.get(cle))?.valeur as string | undefined;
+	if (!texte || gardee() || get(attente)) return;
+	poserIntentionEnAttente(texte);
+	await db.meta.delete(cle);
 }

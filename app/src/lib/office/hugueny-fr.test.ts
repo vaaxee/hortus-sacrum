@@ -113,8 +113,12 @@ describe('coquilles du livre : vingt et une corrigées à l’écran (accord du 
 		['« Par nos péchés', 'Par nos péchés', 'XV'],
 		['nous te bénissons', 'nous te bénissons ;', 'XXVIII']
 	];
-	const montre = JSON.stringify(heures);
+	/** Même coquille, trouvée depuis (Passion, p. 60) : montrée comme imprimée tant que l'accord n'est pas donné. */
+	const EN_ATTENTE = "à l'Église toute entière, qui, dans son universalité, écoutait";
+	const tout = JSON.stringify(heures);
+	const montre = tout.replaceAll(EN_ATTENTE, '');
 	const imprime = pieces.map((p) => p.fr).join('\n');
+	it('la coquille qui attend l’accord est montrée telle quelle', () => expect(tout).toContain(EN_ATTENTE));
 	it.each(COQUILLES)('« %s » → « %s » (p. %s)', (a, b) => {
 		expect(montre).toContain(b);
 		expect(imprime).toContain(a.replace('Claire', 'N.'));

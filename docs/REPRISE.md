@@ -112,10 +112,25 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   `claude/saint-samedi-neuvaine`) : le saint du samedi est commémoré sous un dimanche anticipé (4 jours) ; la neuvaine de
   l'Annonciation suit la fête transférée (ancre `{ fete }` de `Quand.autour`). Test : `cd engine && python3 tests/test_occurrences_1954.py`.
 - **Fluidité** (24 déc., branche `claude/fluidite`) : ce qui coûte ne se fait que si l'on en a besoin. Détail et mesures :
-  `docs/audits/FLUIDITE_2026-12-24.md`. À savoir avant de toucher à la livraison : `scripts/seed.mjs` écrit
-  `sources-manifeste.json` (identifiant → `revision`), et `amorcerSources` ne lit `sources.json` que si ce manifeste
-  annonce un texte ou une révision que la base n'a pas reçus. Corriger un texte **sans monter sa `revision`** ne le livre
-  donc pas aux appareils déjà amorcés (c'était déjà la règle).
+  `docs/audits/FLUIDITE_2026-12-24.md`. Un texte corrigé **sans monter sa `revision`** n'est pas livré aux appareils déjà amorcés.
+- **Textes livrés en deux temps** (31 déc., branche `claude/optimisation` ; mesures : `docs/audits/OPTIMISATION_2026-12-31.md`).
+  `scripts/lots.mjs` range `sources.json` en lots : « jour » (tout texte que nomme le programme, ses données ou le code : ce que la
+  journée peut montrer), livré avant le premier écran par `amorcer`, et huit « suite » par ouvrage, livrés juste après par
+  `livrerLaSuite`. `sources-manifeste.json` (identifiant → `revision` et lot) dit quels lots relire ; `sources.json` n'est plus dans
+  le site. Rien à déclarer : `programme/lots.test.ts` refuse qu'une journée demande un texte de la suite. Seuls Aujourd'hui et
+  `/pratique/` s'ouvrent sans la suite, les autres pages l'attendent (`sansLaSuite`, `+layout.svelte`) ; la synchronisation aussi,
+  mais ce que l'utilisateur note entre-temps entre déjà dans la file d'envoi. La suite ne part qu'après `premierEcran`
+  (`attente.ts`) : son écriture ferait attendre ce que l'accueil lit encore ; un appareil déjà servi (`toutEstLa`) n'attend rien. Il le
+  reste quand des nouveautés sont refusées (meta `sources-entieres`) : ses pages s'ouvrent, et sa synchronisation se fait sans ces
+  textes ; le curseur du compte n'avance pas, pour tout relire une fois qu'ils sont là (`sync.ts › recevoir`). Un texte d'un lot que le
+  manifeste n'annonce pas est laissé pour le passage suivant. Un lot refusé par le serveur vaut une coupure : on garde
+  ce qui est arrivé et l'app propose « Réessayer ». Livret non reçu (`amorce` absente) : la suite est refusée, tout reprend du début.
+  **Un texte encore en route n'est jamais un effacement** (`textesEnRoute`, lu par `rattraper`) ; changer de compte attend la
+  suite ; une copie l'attend aussi et se lit d'un seul tenant (`exporter`). Sans réseau, la copie part quand même : sa meta
+  « sources » dit ce qui manque, et l'app le livre de nouveau après la restauration.
+- **Calendrier livré sans le martyrologe** (31 déc., branche `claude/optimisation`). `data/calendar` ne change pas ;
+  `scripts/martyrologe.mjs` sort les éloges à la construction (`calendar/martyrologe/MM.json`, chacun une seule fois) et `jourDu`
+  les réunit au jour. `anneeLiturgique` et `moisDu` rendent des `JourDeLAnnee`, sans éloges : pour les lire, passer par `jourDu`.
 - **Notes de travail** (29 déc., branche `claude/petits-defauts-affichage`) : `titre`, `usage`, `indulgence` d'une prière, `note`,
   `ref`, `sans_compte` d'une indulgence et `provenance` d'un recueil **se lisent dans l'app** : n'y écrire que ce qui sert à celui
   qui prie. Fautes gardées, lots, scan, fichiers, renvois par identifiant vont dans `note_interne` (ou `notes_internes`,
@@ -205,6 +220,9 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Ouverture** : elle n'attend plus la session Supabase, qui pouvait attendre jusqu'à 30 s sans réseau. La
   synchronisation ne part pas hors ligne. Le stockage persistant est demandé au navigateur.
 - **Test** : `tests/e2e/hors-ligne.spec.ts`.
+- **Grandes images (31 déc., décision de l'utilisateur)** : Profil › L'application › Sans réseau › « Garder aussi les grandes images » (éteint
+  d'office, propre à l'appareil, poids mesuré à la construction) prend `/oeuvres/` après tout le reste ; décocher arrête
+  sans rien effacer. Il laisse toujours 50 Mo libres, pour que les notes et les coches s'enregistrent encore. Test : `tests/e2e/grandes-images.spec.ts`.
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
 - **Première visite (30 déc., branche `claude/premiere-visite`)** : l'attente est écrite dans `app.html`, sans script ; à la
@@ -235,7 +253,11 @@ Dans la donnée, `fr` reste la forme imprimée ; `a_l_ecran` dit les mots rempla
 est calculé (`engine/office/hugueny_pascal.py --ecrire`) : ne pas le corriger à la main. Détail : plan, § 13.
 **Coquilles du livre** (1er janvier 2027) : vingt et une des vingt-deux de la liste, corrigées à l'écran par `a_l_ecran` (accord de l'utilisateur, « 22
 coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'audit. Une coquille nouvelle se soumet avant d'être corrigée.
-**Restent** : les propres, à partir du Carême.
+
+**Propres, Carême du temps** (1er janvier 2027, branche `claude/hugueny-careme`) : `hugueny/careme-temps.json`, 630 pièces, des Cendres
+au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion** (même jour, branche `claude/hugueny-passion`) : `hugueny/passion-temps.json`,
+358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Suite** : saints de février et mars (fasc. 3 des saints), Triduum et
+Pâques (fasc. VII), puis le reste de l'année, une PR par temps liturgique. Coquilles des deux lots en attente d'accord : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -443,6 +465,34 @@ copié ; sinon il se montre, à copier à la main (`app/src/lib/envoyer.ts`).
 - Un ajout personnel n'a pas de bouton : il n'existe que dans l'appareil. Une prière modifiée s'envoie dans sa version livrée, et
   l'écran le dit.
 - Tests : `envoyer.test.ts`, `e2e/envoyer-priere.spec.ts`.
+
+## Une seule liste d'intentions (1er janv. 2027, branche `claude/suggestions`)
+
+Choix 8 A de la mission 14. « Mes intentions » est la même liste à la prière du matin et sur la carte de communion, d'un jour à
+l'autre (`app/src/lib/intentions.ts`, `MesIntentions.svelte`).
+- **Aucun second mécanisme** : c'est la liste `communion-intentions` (table `meta`), déjà dans le compte, la sauvegarde et la réunion
+  de deux appareils. Elle remplace à l'écran le champ « Intentions particulières du jour » ; `programme.json` ne change pas.
+- **Aucune reprise automatique** : les notes `intentions:<date>` et `note:<date>` restent telles quelles. Elles se lisent sous la liste,
+  repliées (« Écrites dans vos notes »), et une ligne touchée entre dans la liste sans quitter sa note.
+- **Écarter** : × retire une ligne de ce bloc, avec « Annuler » ; la note ne change pas. Les lignes écartées sont une liste à part
+  (`intentions-ecartees`), réunie entre appareils et sauvegardée. Une ligne reprise puis retirée de la liste y entre aussi.
+- La note du jour garde son champ ; son invite ne parle plus d'intention.
+- Ce qui est tapé et pas encore ajouté attend dans l'appareil (`intention-attente`, `brouillons.ts`). Au changement de compte, il part
+  avec l'ancien (`sync-intention:<compte>`) et revient avec lui.
+- Qui n'écrit que des intentions a servi l'app : `appNeuve()`, `dejaServi()` et l'avis « sans compte » en tiennent compte.
+- Tests : `intentions.test.ts`, `sync.test.ts` (réunion de la liste), `e2e/intentions.spec.ts`, `e2e/carte-communion.spec.ts`.
+
+## L'oraison à ses heures (1er janv. 2027, branche `claude/suggestions`)
+
+Choix 7 A de la mission 14. Les jours où Hamon ouvre la page Méditation, deux volets repliés : « L'oraison de demain » à la fin de la
+prière du soir (le sommaire, que Hamon destine à la veille), « Bouquet spirituel de l'oraison » à l'Angélus.
+- **Éteint d'office** : une case au bas de la méditation de Hamon le demande (`oraison-preparee`, gardée dans le compte).
+- Mots du livre, sans rien d'ajouté (`app/src/lib/oraison.ts`) ; le bouquet est la fin du sommaire, en phrase entière.
+- **Annexe d'écran** (`OraisonPreparee.svelte`) : ni ligne, ni case, ni durée ; `programme.json` et `journee()` ne changent pas.
+  Rien ne paraît si la méditation est retirée du programme, si Hamon est masqué, ou si un livre de mois ou Chaignon passe d'abord.
+- Le choix du livre se fait sur les tables légères (`recueils/index/`) ; le livre entier n'est lu qu'au toucher.
+- L'Angélus se dit trois fois sur une seule page : le volet y est à chaque fois, sans dépendre de l'heure.
+- Tests : `oraison.test.ts` (les 443 sommaires), `e2e/oraison-preparee.spec.ts`.
 
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
@@ -682,6 +732,8 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 - **Second regard sur tout le parcours** (branche `claude/chaignon-second-regard`) : les 708 pages comparées en entier à l'image, 58 fautes corrigées (une
   pour douze pages) ; coquilles évidentes de l'imprimé corrigées, forme imprimée dans `note_interne`. De même pour l'année liturgique (30 déc., branche
   `claude/chaignon-annee-second-regard`) : 813 pages, 68 fautes de transcription et 36 coquilles du livre corrigées ; préambule ajouté (`L:141`).
+- **Hamon et Chaignon, passages de « Mon jardin »** (1er janv. 2027) : 19 fautes de transcription corrigées sur l'image ; 6 douteux et 16 formes
+  imprimées gardés et soumis (`docs/audits/FAUTES_HAMON_CHAIGNON_2027-01-01.md`).
 - Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
 
@@ -726,7 +778,7 @@ tour dure trois ans (se purifier, s'éclairer, s'unir à Dieu) ; l'année suivan
 année manquée ne retire rien. Carnet : `meta['jardin']`. À savoir :
 - pour **montrer** des pratiques, lire `lirePratiques()` (`jardin.ts`), non `db.pratiques` : les trente-trois jours de
   Montfort y suivent la date de la personne. Sans date, la liste est celle de la base ;
-- reste à choisir les lectures des tours 2 et 3.
+- lectures : cent huit renvois dans `data/programme/jardin.json` (Hamon pour les tours 1 et 2, Chaignon pour le troisième).
 
 ## Profil en trois portes, « Mon année de prière » (1er janv. 2027, branche `claude/profil-statistiques`)
 
@@ -752,6 +804,29 @@ Lecture › Bibliothèque (`/lecture/bibliotheque`) : des livres entiers, télé
 Premier livre : l'Imitation (abbé Dassance, Curmer, 1837). Données `data/livres/`, produites par `engine/livres/assembler.py` depuis
 `engine/livres/<id>/texte.txt` : corriger là, jamais dans `data/livres`. Ordre des livres suivants (une PR chacun), droits et
 méthode : `docs/conception/GRANDE_BIBLIOTHEQUE.md`.
+
+## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
+
+Choix de l'utilisateur : l'Introït du jour et les quatre antiennes à la Sainte Vierge, avec les signes de Solesmes, sans aucun son.
+- Un bouton « Partition », replié : sous l'Introït d'Aujourd'hui, sous les quatre antiennes des Prières, à la fin de Complies. Un
+  jour sans partition contrôlée n'a pas de bouton.
+- `engine/chant/construire.py` lit `gregobase.json` (saisies CC0), `releve.json` (livre, page, corrections vues sur l'image) et
+  `choix.json` (quel Introït, quelle pièce), et écrit `data/chant/chant.json`. L'app lit ce fichier par `app/src/lib/chant.ts` et le
+  dessine avec `exsurge-ts` (`app/src/lib/Partition.svelte`) ; les notes se chargent
+  quand l'Introït se déplie (ou à l'appui, pour une antienne), l'outil de dessin à l'appui ; tout est gardé pour le hors-ligne.
+- **Premier lot** : 105 Introïts et 4 antiennes, 850 jours sur 2 191 de 2025 à 2031, 288 dimanches sur 313 ; tous les dimanches du Temps y sont.
+  Les 25 autres sont des fêtes tombées un dimanche (Apôtres, Assomption, Toussaint, Maternité…).
+- **Second lot** (même branche) : 78 Introïts de plus (grandes fêtes, Apôtres, communs) ; 2 156 jours sur
+  2 179 ont leur partition. Douze pièces, lues dans un livre ou sur un
+  feuillet aux droits incertains, sont en notes seules. L'alléluia du temps pascal
+  absent d'une page est contrôlé sur la table de 1908, p. 120*. Ajouter une pièce : la comparer à l'image, remplir `releve.json` et
+  `choix.json`, relancer le script, puis `chant.test.ts`. Ce qui manque : `A_FOURNIR.md`.
+- **Messes remises** (`messe_du_jour`, `engine/hebdo/enrich.py`) : l'Introït suit la messe, non l'office, pour les dimanches après
+  l'Épiphanie repris en novembre (« Dicit Dóminus »), le dimanche dans l'octave de l'Épiphanie cédé à la Sainte Famille (« In excélso
+  throno », le lendemain, ou le 19 janvier) et les féries entre la Trinité et la Fête-Dieu (« Dómine, in tua misericórdia »).
+- Trois versets collés à leur référence (2 juin, français de quelques jours) se lisent de nouveau en entier.
+- Huit coquilles de Divinum Officium trouvées en comparant les paroles sont corrigées dans `COQUILLES_INTROIT`.
+Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`, `app/tests/e2e/partition.spec.ts`.
 
 ## Reste à faire
 
@@ -893,3 +968,11 @@ méthode : `docs/conception/GRANDE_BIBLIOTHEQUE.md`.
       fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
       Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
+    - **Malade ou en voyage.** Page `/treve` (par Profil › Mes prières) : du jour choisi à la fin, facultative, Aujourd'hui et les rappels
+      reviennent à l'essentiel (`seuilDu` : le choix fait pour un jour passe devant, le choix habituel derrière), et un jour sans coche n'est
+      pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), sur l'appareil seulement, ni compte
+      ni sauvegarde, mis de côté si un autre compte s'ouvre ici (`intime.ts`) ; les trêves passées restent notées.
+      Ni `journee()` ni une seule ligne du programme ne change.
+    - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
+      toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
+      ajout seul, lue par l'utilisateur dans le tableau de bord. Migration appliquée le 1er janv. 2027, avec son accord écrit.

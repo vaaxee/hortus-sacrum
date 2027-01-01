@@ -128,9 +128,13 @@
 	const iphone = iphoneSansInstall();
 	let hauteur = $state(typeof innerHeight === 'number' ? innerHeight : 800);
 	const HAUT = 236;
+	/** Petit écran (iPhone SE de 2016) : l'arche cède la place au conseil d'installer et aux quatre temps ; même seuil dans le style. */
+	const COURT = 619;
 	const echelle = $derived.by(() => {
-		const [plein, part] =
+		let [plein, part] =
 			ecran === 'bienvenue' ? (iphone ? [1, 0.24] : [1.22, 0.36]) : ecran === 'temps' || ecran === 'journee' ? [0.86, 0.25] : [0.66, 0.2];
+		if (hauteur <= COURT && ecran === 'temps') part = 0.2;
+		if (hauteur <= COURT && ecran === 'bienvenue' && iphone) part = 0.1;
 		return Math.min(plein, (hauteur * part) / HAUT);
 	});
 	const tete = $derived(Math.round(52 + HAUT * echelle + 28));
@@ -172,11 +176,19 @@
 		poserDepart(true);
 		await suiteDesReponses();
 	}
-	async function commencer() {
-		await partirDesQuatre();
-		await noterParcours({ vu: true });
-		aller('temps');
+	// la base peut se faire attendre (les textes s'y écrivent encore) : un second toucher vaudrait pour le même écran
+	let occupe = $state(false);
+	async function unSeul(faire: () => Promise<void>) {
+		if (occupe) return;
+		occupe = true;
+		await faire().finally(() => (occupe = false));
 	}
+	const commencer = () =>
+		unSeul(async () => {
+			await partirDesQuatre();
+			await noterParcours({ vu: true });
+			aller('temps');
+		});
 	async function remettre() {
 		if (ecran === 'bienvenue') await partirDesQuatre();
 		await noterParcours({ vu: true });
@@ -184,21 +196,23 @@
 		vider();
 		plusTard();
 	}
-	async function versLaJournee() {
-		await noterParcours({ vu: true, etape: FINI });
-		aller('journee');
-	}
+	const versLaJournee = () =>
+		unSeul(async () => {
+			await noterParcours({ vu: true, etape: FINI });
+			aller('journee');
+		});
 	function continuer() {
 		const suite = ORDRE[ORDRE.indexOf(ecran) + 1];
 		if (suite === 'journee') return versLaJournee();
 		aller(suite);
 	}
 	/** « Me parler de vous » : question suivante, relue après la réponse (une sous-question peut s'ajouter). */
-	async function questionSuivante() {
-		const apres = questionsPosees(await lireReponses());
-		const suite = apres[apres.findIndex((q) => q.id === question?.id) + 1];
-		aller(suite ? `q:${suite.id}` : 'journee');
-	}
+	const questionSuivante = () =>
+		unSeul(async () => {
+			const apres = questionsPosees(await lireReponses());
+			const suite = apres[apres.findIndex((q) => q.id === question?.id) + 1];
+			aller(suite ? `q:${suite.id}` : 'journee');
+		});
 
 	// ---- le temps et les prières
 	const regler = (n: Niveau) => choix.choisirNiveau(n);
@@ -217,7 +231,6 @@
 	});
 
 	// ---- « Me parler de vous »
-	let occupe = $state(false);
 	async function choisir(cle: string, v: string) {
 		occupe = true;
 		await choisirReponse(cle, v).finally(() => (occupe = false));
@@ -532,7 +545,7 @@
 			<!-- les gestes restent en bas, sous le pouce, d'un écran à l'autre -->
 			<div class="bas" class:seuilbas={ecran === 'bienvenue'}>
 				{#if ecran === 'bienvenue'}
-					<button class="principal" onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
+					<button class="principal" disabled={occupe} onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
 					<button class="brut lien" onclick={() => aller('compte')}>J’ai déjà un compte</button>
 					<button class="brut lien" onclick={remettre}>Plus tard</button>
 				{:else if ecran === 'compte'}
@@ -543,15 +556,15 @@
 				{:else if ecran === 'temps'}
 					{@render retour()}
 					{#if choix.niveau}
-						<button onclick={versLaJournee}>Garder ainsi</button>
-						<button class="principal" onclick={continuer}>Mes prières</button>
+						<button disabled={occupe} onclick={versLaJournee}>Garder ainsi</button>
+						<button class="principal" disabled={occupe} onclick={continuer}>Mes prières</button>
 					{:else}
-						<button onclick={versLaJournee}>Passer</button>
+						<button disabled={occupe} onclick={versLaJournee}>Passer</button>
 					{/if}
 				{:else if groupe}
 					{@render retour()}
 					{@render combien()}
-					<button class="principal" onclick={continuer}>Continuer</button>
+					<button class="principal" disabled={occupe} onclick={continuer}>Continuer</button>
 				{:else if question}
 					{@render retour()}
 					<button class="brut lien" onclick={() => aller('journee')}>Terminer</button>
@@ -987,6 +1000,27 @@
 		height: 1px;
 		overflow: hidden;
 		clip-path: inset(50%);
+	}
+	@media (max-height: 619px) {
+		.credit {
+			display: none;
+		}
+		.option {
+			min-height: 48px;
+			padding-block: 3px;
+		}
+		.iphone {
+			padding: 6px var(--hs-e3);
+			font-size: 0.9375rem;
+			line-height: 1.34;
+		}
+		/* le conseil d'installer passe devant : il se lit avant de toucher « Continuer quand même » */
+		.pas:has(> .iphone) > .chapo {
+			order: 1;
+		}
+		.pas:has(> .iphone) > .aide {
+			order: 2;
+		}
 	}
 	@media (prefers-reduced-motion: reduce) {
 		.pas > :global(*),

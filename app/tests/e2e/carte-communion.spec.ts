@@ -69,6 +69,16 @@ test('fins du jour : un motif chacune, dont le passage s’ouvre au verso', asyn
 	expect(erreurs).toEqual([]);
 });
 
+test('la carte ne défile jamais, même si le navigateur le demande pendant qu’un volet tourne', async ({ page }) => {
+	const carte = await aller(page, 'Communion', '2026-12-25');
+	await carte.getByRole('button', { name: 'Les fins' }).click();
+	const vers = carte.getByRole('button', { name: 'pour la naissance de Jésus', exact: true });
+	await expect(vers).toBeVisible();
+	await vers.evaluate((e) => e.scrollIntoView({ block: 'start' }));
+	expect(await carte.evaluate((e) => ((e.scrollTop = 200), (e.scrollLeft = 200), [e.scrollTop, e.scrollLeft]))).toEqual([0, 0]);
+	await expect(carte.getByRole('button', { name: 'Fermer' })).toBeInViewport({ ratio: 1 });
+});
+
 test('communion spirituelle : formule d’un recueil, le lundi pour les âmes du purgatoire', async ({ page }) => {
 	const erreurs = surveiller(page);
 	const carte = await aller(page, 'Communion spirituelle', '2026-12-14');

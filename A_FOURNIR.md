@@ -220,7 +220,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   et « Qui tecum vivit » en entier (le livre les abrège toujours). **Psautier des heures du jour transcrit**
   (`hugueny/psautier-jour.json`). **Matines de l'Ordinaire et du Psautier transcrites** (`hugueny/matines.json`), sauf le
   psaume 94 de l'invitatoire (celui d'Hugueny suit l'hébreu). **Commun des saints commencé** (`hugueny/commun-apotres.json` : Apôtres,
-  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini ; les propres ne sont pas transcrits. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini. **Propres** : Carême du temps transcrit (`careme-temps.json`, des Cendres au samedi avant la Passion), temps de la Passion aussi, jusqu'au mercredi saint (`passion-temps.json`) ; manquent le Triduum (fasc. VII), les saints et le reste de l'année. **Omission du livre même** : « Dixit ergo Móyses : Vadam, et vidébo… » (IVe dimanche de Carême, fasc. VI, p. 6) n'est pas traduit. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org**, mais il est sur canadienfrancais.org (trouvé le 29 déc.). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
@@ -583,10 +583,25 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
   Dire si l'éloge y est lu ce jour-là, et son texte.
 
-## Mon jardin : lectures des tours 2 et 3 (1er janv. 2027)
+## Itinéraire (prière du départ en voyage) : trouvé, en attente d'une décision
 
-À choisir : soixante-douze lectures anciennes, une par mois, selon la voie de l'année (`docs/conception/JARDIN_SPIRALE_2026-12-31.md` § 5).
-En attendant, la page n'en affiche pas pour ces années et garde celles du premier tour.
+Pour la page « Malade ou en voyage ». Latin et français transcrits et relus sur l'image : `docs/notes_sources/itineraire.json`, **non livrés** :
+- latin : *Breviarium Romanum*, Pars hiemalis, Ratisbonne, Pustet, 1888, p. [197]-[198] (archive.org `p1breviariumroma00cathuoft`), sûr ;
+- français : *Heures imprimées par l'ordre de Mgr le cardinal de Noailles*, Paris, Hérissant, 1762, p. 305-307 (archive.org
+  `bub_gb_80JRRY3bnkIC`) : livre du milieu janséniste, à l'utilisateur de dire s'il l'accepte ; sinon, le latin seul, ou une autre
+  traduction à trouver (L. Veuillot, *Çà et là*, 1860, vers la p. 35, archive.org `bub_gb_4D7hnpwjoAgC`, vue en extrait seulement).
+
+## Chant grégorien : Introïts sans partition (1er janv. 2027)
+
+- **Livre de chant d'avant 1955 à trouver** : Marie Reine, « Gaudeámus… Regínæ » (fête de 1954) ; saint Pie X, « Éxtuli eléctum »
+  (canonisé en 1954). Cherché : GregoBase, *Graduale* de 1908, *Liber usualis* vers 1949. Piste : feuillets Desclée de 1954-1955.
+- **Vigile de la Pentecôte**, « Cum sanctificátus fúero » : la messe de la vigile n'a pas de partition au *Graduale* de 1908 avec ce
+  texte entier ; à revoir sur un *Graduale* des années 1930-1950.
+- **Cœur Immaculé de Marie** (22 août), « Adeámus cum fidúcia » : l'antienne est au *Liber usualis* (Marie Médiatrice), mais avec
+  un autre psaume. Le verset « Eructávit » de la fête, noté, est à trouver dans un livre de 1945 à 1954.
+- **Signes de Solesmes** de douze Introïts (Christ-Roi, Maternité, Assomption, Sacré-Cœur, saints papes, patronage de S. Joseph…) : l'app montre les notes
+  seules, faute d'un livre dont les droits soient sûrs. Piste : feuillets Desclée datés, ou l'avis de l'éditeur.
+- Les jours sans partition (Marie Reine, S. Pie X, vigile de la Pentecôte, Cœur Immaculé : 23 sur 2 179 de 2025 à 2031), l'app ne montre pas le bouton « Partition ».
 
 ## Chapelet de chaque jour : méditations manquantes (31 déc. 2026)
 

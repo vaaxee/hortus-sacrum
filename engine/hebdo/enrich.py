@@ -5,7 +5,7 @@ import datetime as dt
 import re
 import unicodedata
 
-from . import do
+from . import do, liturgy
 
 MOIS = {'janvier': 1, 'février': 2, 'mars': 3, 'avril': 4, 'mai': 5, 'juin': 6, 'juillet': 7, 'août': 8,
         'septembre': 9, 'octobre': 10, 'novembre': 11, 'décembre': 12}
@@ -52,7 +52,7 @@ def introit_lines(path: str, lang: str = "Latin", depth: int = 0, ecrit: list[st
 
 def incipit(path: str) -> str | None:
     b = introit_lines(path)
-    for l in b or []:
+    for l in corrige_introit(b or []):
         if l.startswith("v. "):
             parts = re.split(r"[:,;.!?]", l[3:])
             t = parts[0].strip()
@@ -90,9 +90,33 @@ INTROITS_SAMEDI_FR = {
 }
 
 # Coquilles de DO dans l'Introït. « fasssent » : français du « Rorate », déjà corrigé dans le livret imprimé
-# (engine/legacy/gen.py). « tácitis » : 8 mai ; « qui fácitis verbum ejus » au Missel de 1939, p. 584.
-COQUILLES_INTROIT = {"fasssent": "fassent", "qui tácitis verbum": "qui fácitis verbum",
-                     "Quand j'aura fait": "Quand j'aurai fait", "ô Très-Haut..": "ô Très-Haut."}
+# (engine/legacy/gen.py). Les autres sont relues sur le Missale Romanum de 1939 (Ratisbonne, Pustet) : 8 mai, p. 584 ;
+# Sainte Famille, p. 46 ; S. Boniface (5 juin), p. 607 ; Notre-Dame du Mont-Carmel (16 juillet), p. 663 ; et, dans le
+# verset du psaume, dimanche de la Passion, p. 137 ; 2e dimanche après la Pentecôte, p. 400 ; les sept Frères martyrs
+# (10 juillet), p. 657 ; S. Camille (18 juillet), p. 665 ; 14e dimanche après la Pentecôte, p. 420 (un « V. » de trop).
+# Les trois dernières : le début du verset, collé à sa référence, ne se lisait pas (2 juin : même Introït, 22 juin du
+# Missel de 1939).
+COQUILLES_INTROIT = {
+    "fasssent": "fassent",
+    "qui tácitis verbum": "qui fácitis verbum",
+    "Quand j'aura fait": "Quand j'aurai fait",
+    "ô Très-Haut..": "ô Très-Haut.",
+    "Exsúltet gáudio pater Justi": "Exsúltat gáudio pater Justi",
+    "ultra vos fletus": "ultra vox fletus",
+    "Gaudeamus omnes in Domino diem festum celebrantes sub honore beatae Mariæ Virginis: de cujus assumptione gaudent, "
+    "angeli, et collaudant Filium Dei.":
+    "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis: de cujus solemnitáte gaudent "
+    "Angeli et colláudant Fílium Dei.",
+    "ipsa me de duxérunt": "ipsa me deduxérunt",
+    "Díligam te. Dómine, virtus": "Díligam te, Dómine, virtus",
+    "ex hoc nunc, ei usque": "ex hoc nunc, et usque",
+    "in dic mala": "in die mala",
+    "V. Quam dilécta tabernácula": "Quam dilécta tabernácula",
+    "!Ps 33:2 Benedícam Dóminum\nin omni": "!Ps 33:2\nBenedícam Dóminum in omni",
+    "!Ps 33:2 Je bénirai": "!Ps 33:2\nJe bénirai",
+    "!Ps 66:2. Que Dieu": "!Ps 66:2.\nQue Dieu",
+    "nomen est in ætérnum\n": "nomen est in ætérnum.\n",      # point final imprimé, Missel de 1939, p. 48
+}
 
 
 # Autres noms des livres de l'Écriture dans DO, d'une langue ou d'un fichier à l'autre.
@@ -126,7 +150,27 @@ def introit_du_samedi(d: dt.date, tempora: str | None) -> dict:
     return {"la": la, "fr": fr}
 
 
+def messe_du_jour(path: str, d: dt.date) -> str:
+    """Fichier DO de la messe qui se dit vraiment, quand ce n'est pas celui de l'office (Missale Romanum, 1939) :
+    - dimanches après l'Épiphanie repris après la Pentecôte, et leurs féries : chants du 23e dimanche, « Dicit Dóminus » (p. 446) ;
+    - dimanche dans l'octave de l'Épiphanie, cédé à la Sainte Famille : remis au jour suivant de l'octave s'il tombe du 7 au
+      11 janvier, au 19 s'il tombe le 13 (p. 48) ;
+    - férie entre la Trinité et la Fête-Dieu : 1er dimanche après la Pentecôte, non la Trinité (Graduel de 1908, p. 290)."""
+    if (m := re.match(r"Tempora/Epi([3-6]-\d)$", path or "")) and d.month > 6:
+        return "Tempora/PentEpi" + m[1]
+    if re.match(r"Tempora/Pent01-[1-3]$", path or ""):
+        return "Tempora/Pent01-0a"
+    if d.month == 1 and d.day > 6:
+        s1 = liturgy.epiphany_sunday1(d.year)
+        remis = s1 + dt.timedelta(1) if 7 <= s1.day <= 11 else dt.date(d.year, 1, 19) if s1.day == 13 else None
+        if d == remis:
+            return "Tempora/Epi1-0a"
+    return path
+
+
 def office_incipit(office_name: str, path: str, d: dt.date) -> str | None:
+    if (messe := messe_du_jour(path, d)) != path:
+        return incipit(messe)
     if office_name.startswith(SAMEDI_BVM):
         path = messe_du_samedi(d)
         return "Salve, sancta Parens" if path == "Commune/C10" else incipit(path)
@@ -138,16 +182,19 @@ def office_incipit(office_name: str, path: str, d: dt.date) -> str | None:
     return inc
 
 
-def corrige_introit(l: str) -> str:
+def corrige_introit(lignes: list[str]) -> list[str]:
+    texte = "\n".join(lignes) + "\n"
     for faux, juste in COQUILLES_INTROIT.items():
-        l = l.replace(faux, juste)
-    return l
+        texte = texte.replace(faux, juste)
+    return texte[:-1].split("\n")
 
 
 def office_introit(office_name: str, path: str, d: dt.date, tempora: str | None) -> dict | None:
     """Introït complet (latin, et français s'il existe), lignes brutes de DO :
     « !Ps 24:1 » = référence, « v. … » = antienne, « &Gloria » = Gloria Patri."""
-    if office_name.startswith(SAMEDI_BVM):
+    if (messe := messe_du_jour(path, d)) != path:
+        path = messe
+    elif office_name.startswith(SAMEDI_BVM):
         return introit_du_samedi(d, tempora)
     if not path or sans_introit(path):
         return None
@@ -164,7 +211,7 @@ def office_introit(office_name: str, path: str, d: dt.date, tempora: str | None)
     # est écrit, sinon rien (docs/audits/INTROITS_DEUX_LANGUES_2027-01-01.md)
     if passage(fr) != passage(la):
         fr = do.missa("Francais", ecrit[-1], "Introitus")
-    return {"la": [corrige_introit(l) for l in la], "fr": [corrige_introit(l) for l in fr] if fr else None}
+    return {"la": corrige_introit(la), "fr": corrige_introit(fr) if fr else None}
 
 
 def norm(s: str) -> str:

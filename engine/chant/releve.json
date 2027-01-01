@@ -1,0 +1,1256 @@
+{
+ "note": "Relecture note à note de chaque pièce sur les pages du livre ; « edits » : le livre corrige la transcription.",
+ "livres": {
+  "gs1908": "Graduale Romanum, signes rythmiques de Solesmes, Desclée, 1908",
+  "antiphonaire1924": "Antiphonale Romanum, signes rythmiques de Solesmes, Desclée, 1924",
+  "lu1949": "Liber usualis, édition anglaise, Desclée, 1949"
+ },
+ "pieces": {
+  "132": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "1",
+   "note": "Page non chiffrée à l'impression ; la suivante porte le n° 2."
+  },
+  "356": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "4"
+  },
+  "1225": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "6"
+  },
+  "86": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "11"
+  },
+  "169": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "13"
+  },
+  "79": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "21",
+   "edits": [
+    {
+     "ancien": "Ro(cd)rá(ixdh'!iv)",
+     "nouveau": "Ro(ixcd)rá(dh'!iv)",
+     "quoi": "« Roráte » : bémol imprimé en tête, avant « Ro- »"
+    }
+   ],
+   "note": "Le livre imprime « annuntiat » sans accent ; non repris."
+  },
+  "150": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "24"
+  },
+  "72": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "33"
+  },
+  "1321": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "36"
+  },
+  "350": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "40",
+   "note": "Traits de crayon autour des épisèmes de « De- » et « -fe- » ; conforme."
+  },
+  "74": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "43",
+   "note": "Un f (note du milieu d'un groupe « gff », vers « festum celebrántes ») a été gratté et un mi ajouté à la main dans cet exemplaire ; restes du f imprimé visibles, donc conforme à l'imprimé."
+  },
+  "564": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "45"
+  },
+  "403": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "50",
+   "note": "Page non chiffrée (bandeau) ; n° déduit des voisines."
+  },
+  "20": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "53",
+   "edits": [
+    {
+     "ancien": "ii/j_g.",
+     "nouveau": "ii./j_g.",
+     "quoi": "« est » : point de durée imprimé après la 2e note"
+    }
+   ]
+  },
+  "13": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "56",
+   "edits": [
+    {
+     "ancien": "mum(dfe')",
+     "nouveau": "mum(dfe)",
+     "quoi": "« psalmum » : pas d'ictus imprimé (il y en a un à « Omnis »)"
+    },
+    {
+     "ancien": "Pa(h)tri.(h) (::) <eu>",
+     "nouveau": "Pa(h)tri.(h.) (::) <eu>",
+     "quoi": "« Patri » : point de durée imprimé"
+    }
+   ],
+   "note": "Le point sur « Patri » est net mais isolé dans le lot : peut-être une coquille du livre."
+  },
+  "1123": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "59"
+  },
+  "1168": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "62"
+  },
+  "529": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "66"
+  },
+  "1381": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "69",
+   "edits": [
+    {
+     "ancien": "et(c)",
+     "nouveau": "et(d)",
+     "quoi": "« et propter » : la note est sur la ligne du bas (ré), non en dessous (do)"
+    }
+   ],
+   "note": "Le livre imprime « tri es » sans trait d'union ; coquille."
+  },
+  "533": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "76"
+  },
+  "45": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "80",
+   "edits": [
+    {
+     "ancien": "mi(kk)",
+     "nouveau": "mi(k)",
+     "quoi": "« mihi » : une seule note imprimée"
+    }
+   ]
+  },
+  "327": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "82"
+  },
+  "1330": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "88"
+  },
+  "549": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "90"
+  },
+  "100": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "93"
+  },
+  "238": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "95"
+  },
+  "1294": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "100"
+  },
+  "1314": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "104"
+  },
+  "751": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "106"
+  },
+  "323": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "107",
+   "edits": [
+    {
+     "ancien": "me(ijH'GhvG'FE'f)",
+     "nouveau": "me(ijH'GhvG'FEf)",
+     "quoi": "« meae » : pas d'ictus imprimé sous le 2e losange final"
+    }
+   ],
+   "note": "Deux barres repassées au crayon (« meus, » et « a me : ») ; l'imprimé dessous est conforme."
+  },
+  "830": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "110"
+  },
+  "1216": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "111",
+   "note": "Le livre omet le point après « e » d'Euouae."
+  },
+  "916": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "112"
+  },
+  "839": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "116"
+  },
+  "558": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "119",
+   "note": "« inclína » : un petit point rond sous la première note, sans la forme d’un ictus ; tache ou ictus mal venu, non repris."
+  },
+  "1049": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "121"
+  },
+  "733": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "123"
+  },
+  "1248": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "125"
+  },
+  "653": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "127",
+   "edits": [
+    {
+     "ancien": "bé(gxffg)",
+     "nouveau": "bé(ffg)",
+     "quoi": "« ubéribus » : le bémol n'est imprimé qu'une fois, devant « u- »"
+    }
+   ]
+  },
+  "458": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "130"
+  },
+  "904": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "132"
+  },
+  "418": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "134",
+   "edits": [
+    {
+     "ancien": "<i>T. P.</i> Al(e)le(f)lú(gh){ia},(g.) (,) al(gh)le(g.h!iwjjvIH'G)lú(g_[oh:h]e/fgF~'E~){ia}.(e.) (::) ",
+     "nouveau": "",
+     "quoi": "alléluia du temps pascal : absent du livre"
+    }
+   ],
+   "note": "Le livre n’a pas d’alléluia pour la vigile de la Pentecôte : pas de partition ce jour-là."
+  },
+  "864": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "135"
+  },
+  "572": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "137"
+  },
+  "776": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "138"
+  },
+  "78": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "140",
+   "note": "Petit tiret épais au-dessus de « ri » de « veritátem » (psaume) : trop haut et trop court pour un épisème, non retenu."
+  },
+  "138": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "145"
+  },
+  "60": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "147"
+  },
+  "1054": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "148"
+  },
+  "267": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "152"
+  },
+  "1171": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "166"
+  },
+  "226": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "173"
+  },
+  "236": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "178"
+  },
+  "359": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "467-468",
+   "edits": [
+    {
+     "ancien": "cru(g')ce",
+     "nouveau": "cru(g)ce",
+     "quoi": "pas d'ictus sous « cru »"
+    },
+    {
+     "ancien": "ta(hhg) (,) et(gh~)",
+     "nouveau": "ta,(hhg) (,) et(gh~)",
+     "quoi": "virgule après « vita »"
+    }
+   ],
+   "note": "Fête de l’Invention de la Sainte Croix ; même chant p. 183, le Jeudi saint, sans alléluia ni Gloria."
+  },
+  "1043": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "220",
+   "note": "Page ornée sans numéro imprimé : 220 est déduit des pages voisines."
+  },
+  "1315": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "224",
+   "edits": [
+    {
+     "ancien": "mi(ghg___)nus",
+     "nouveau": "mi(ghg)nus",
+     "quoi": "pas d'épisème sur « mi »"
+    },
+    {
+     "ancien": "lú(ghg___){ia} :(g.)",
+     "nouveau": "lú(ghg){ia} :(g.)",
+     "quoi": "épisème au crayon, non imprimé"
+    },
+    {
+     "ancien": "lú(ghg___){ia}.(g.)",
+     "nouveau": "lú(ghg){ia}.(g.)",
+     "quoi": "épisème au crayon, non imprimé"
+    }
+   ],
+   "note": "Sur les deux « lú » (al-le-lú-ia), seulement une traînée de crayon gris, sans trait imprimé dessous ; rien du tout sur « mi » de « Dóminus »."
+  },
+  "1135": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "227"
+  },
+  "997": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "230"
+  },
+  "1332": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "232"
+  },
+  "758": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "235",
+   "note": "Point parasite en bas à droite de « in » (in verba), hors de la place d'un point : non retenu."
+  },
+  "974": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "238"
+  },
+  "25": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "241"
+  },
+  "135": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "243"
+  },
+  "536": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "245"
+  },
+  "42": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "248"
+  },
+  "585": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "250"
+  },
+  "939": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "261",
+   "edits": [
+    {
+     "ancien": "vit(hjg')",
+     "nouveau": "vit(hjg)",
+     "quoi": "pas d'ictus sous le sol de « introívit »"
+    }
+   ]
+  },
+  "1355": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "264",
+   "note": "Page ornée sans numéro imprimé : 264 est déduit (la page suivante porte 265)."
+  },
+  "990": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "266"
+  },
+  "1278": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "277",
+   "note": "Épisème(s) imprimé(s), repassé(s) au crayon dans cet exemplaire (« caelésti-a ») : le trait imprimé reste visible à l'agrandissement."
+  },
+  "822": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "279",
+   "note": "Épisème(s) imprimé(s), repassé(s) au crayon dans cet exemplaire (dernier allelúia) : le trait imprimé reste visible à l'agrandissement."
+  },
+  "557": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "281"
+  },
+  "349": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "287"
+  },
+  "1111": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "300",
+   "note": "Épisème(s) imprimé(s), repassé(s) au crayon dans cet exemplaire (« vó » et « it ») : le trait imprimé reste visible à l'agrandissement."
+  },
+  "1235": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "303"
+  },
+  "874": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "306"
+  },
+  "396": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "308",
+   "edits": [
+    {
+     "ancien": "me(f.) (;)",
+     "nouveau": "me,(f.) (;)",
+     "quoi": "virgule après « me »"
+    }
+   ],
+   "note": "Épisème(s) imprimé(s), repassé(s) au crayon dans cet exemplaire (« clamávi », « derelínquas ») : le trait imprimé reste visible à l'agrandissement."
+  },
+  "522": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "310"
+  },
+  "1136": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "312"
+  },
+  "1254": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "315",
+   "edits": [
+    {
+     "ancien": "tu(d!ewf_d)a",
+     "nouveau": "tu(d!ewfd)a",
+     "quoi": "pas d'épisème sur « tu » de « tua »"
+    }
+   ]
+  },
+  "1357": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "318"
+  },
+  "299": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "320"
+  },
+  "1026": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "323"
+  },
+  "501": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "326"
+  },
+  "691": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "330"
+  },
+  "1071": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "333",
+   "note": "Épisème(s) imprimé(s), repassé(s) au crayon dans cet exemplaire (« átriis ») : le trait imprimé reste visible à l'agrandissement."
+  },
+  "1165": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "336"
+  },
+  "335": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "339"
+  },
+  "336": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[133]"
+  },
+  "410": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "569"
+  },
+  "510": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[50]"
+  },
+  "715": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "293"
+  },
+  "849": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "574"
+  },
+  "1228": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "283"
+  },
+  "1295": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "541"
+  },
+  "1644": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "271"
+  },
+  "1284": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "341-342"
+  },
+  "172": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "348-349",
+   "edits": [
+    {
+     "ancien": "<i>T. P.</i> Al(ixhi)le(h)lú(hgh){ia},(f_d) (,) al(fg)le(efghfgvFE)lú(d!ewfef){ia}.(e[ll:1]d..) (::) ",
+     "nouveau": "",
+     "quoi": "alléluia du temps pascal : absent du livre"
+    }
+   ]
+  },
+  "389": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "351"
+  },
+  "1056": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "353-354"
+  },
+  "1047": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "356"
+  },
+  "1271": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "359-360",
+   "edits": [
+    {
+     "ancien": "vo(hg)cem(h) me(i)am",
+     "nouveau": "vo(hg)cem(h') me(i)am",
+     "quoi": "ictus imprimé sur « vocem »"
+    }
+   ]
+  },
+  "735": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "362-363"
+  },
+  "1033": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "383-384",
+   "edits": [
+    {
+     "ancien": "ctá(h!iwjkjj)",
+     "nouveau": "ctá(h!iwj/kjj)",
+     "quoi": "même groupement que le livre ; le quilisma se dessine"
+    }
+   ]
+  },
+  "128": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "",
+   "ajout": "feuillet ajouté n° 2577, 1926",
+   "signes": false,
+   "edits": [
+    {
+     "ancien": "re(h') vir",
+     "nouveau": "re(h) vir",
+     "quoi": "pas d’ictus sur « accípere »"
+    },
+    {
+     "ancien": "um(j') Re",
+     "nouveau": "um(j) Re",
+     "quoi": "pas d’ictus sur « tuum »"
+    }
+   ],
+   "note": "Fête de 1925 : feuillet de l’éditeur, n° 2577, relié dans l’exemplaire de 1908."
+  },
+  "23": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "",
+   "signes": false,
+   "ajout": "feuillet de l’Assomption, n° 2870"
+  },
+  "622": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "376-377",
+   "note": "« circúmdedit » : dans gs1908 p. PDF 395 une tache d'encre ou note bouchée entre le sol pointé et le mi ; lu1949 p. PDF 1385 imprime nettement comme notre gravure."
+  },
+  "123": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "515",
+   "edits": [
+    {
+     "ancien": "tér(k)num(j')",
+     "nouveau": "tér(k)num(j)",
+     "quoi": "pas d'ictus imprimé sur « ætérnum »"
+    }
+   ]
+  },
+  "475": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "368-369",
+   "note": "hors de l'image fournie : gs1908 p. PDF 386-387"
+  },
+  "1179": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "399-400"
+  },
+  "1372": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "",
+   "ajout": "feuillet ajouté n° 2720, 1932",
+   "signes": false
+  },
+  "659": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "506-507"
+  },
+  "766": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "89*"
+  },
+  "340": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[16]"
+  },
+  "115": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "371-372",
+   "edits": [
+    {
+     "ancien": "gum,(h.) (,) et(fdf)",
+     "nouveau": "gum,(h.) (;) et(fdf)",
+     "quoi": "demi-barre imprimée après « regum » (et non virgule)"
+    }
+   ]
+  },
+  "456": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[2]-[3]",
+   "note": "Alléluia du temps pascal : table « Modus cantandi Alleluia T. Paschali », p. 120*, 1er ton."
+  },
+  "227": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[6]-[7]"
+  },
+  "1374": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[42]"
+  },
+  "261": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[22]",
+   "note": "« eórum » (é-ó-rum) : petit morceau recollé dans le livre, l'ictus de la 2e note y est caché ; le reste est pareil."
+  },
+  "312": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "422"
+  },
+  "956": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "557-558"
+  },
+  "619": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[69]"
+  },
+  "985": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "579-580",
+   "note": "« nómini » : petit point au-dessus de la 2e note, pris pour une saleté (la formule du 3e ton n'a pas de signe là)."
+  },
+  "52": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "437-438"
+  },
+  "831": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "450",
+   "edits": [
+    {
+     "ancien": "lant(h) in(h) le(i)ge(hf)",
+     "nouveau": "lant(h) in(h') le(i)ge(hf)",
+     "quoi": "ictus imprimé sur « in » (in lege)"
+    }
+   ]
+  },
+  "775": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "456"
+  },
+  "1141": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "504-505"
+  },
+  "11": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[26]-[27]"
+  },
+  "246": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "530-531",
+   "note": "« festum celebrántes » : 2e note des trois clivis tachée d'encre dans gs1908 ; lu1949 p. PDF 1631 les donne comme notre gravure."
+  },
+  "1297": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "534"
+  },
+  "950": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "538-539",
+   "note": "« festum celebrántes » : 2e note des trois clivis tachée d'encre dans gs1908 ; lu1949 p. PDF 1646 les donne comme notre gravure."
+  },
+  "808": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "553-554"
+  },
+  "544": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "555"
+  },
+  "258": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "575-576"
+  },
+  "41": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "1681¹",
+   "signes": false,
+   "note": "page lue dans lu1949 (p. PDF 1765). Petit point collé à la portée après la 1re note du 2e « allelúia » (T. P.) : pris pour une saleté, absent du même alléluia dans gs1908 p. PDF 682."
+  },
+  "970": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "589"
+  },
+  "923": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[72]"
+  },
+  "409": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "603-604",
+   "note": "« adest » : petite saleté contre la hampe de la 1re clivis, ce n'est pas un point."
+  },
+  "178": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "404"
+  },
+  "857": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "501"
+  },
+  "1349": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "523",
+   "note": "le livre abrège « Glória. » (sans « Patri »), mêmes notes ; rien à corriger."
+  },
+  "1018": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "1352",
+   "signes": false,
+   "note": "page lue dans lu1949 (p. PDF 1422)"
+  },
+  "1313": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "486",
+   "note": "hors de l'image fournie (qui montrait un trait) : gs1908 p. PDF 510"
+  },
+  "752": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "595"
+  },
+  "1320": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "970",
+   "signes": false,
+   "note": "Liber usualis 1949, page PDF 1033 (accents ajoutés propres à ce livre)."
+  },
+  "124": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[65]"
+  },
+  "478": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "511",
+   "note": "Épisèmes de « Ju-dae » repassés au crayon dans cet exemplaire."
+  },
+  "469": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "465",
+   "note": "Épisèmes surchargés au crayon dans cet exemplaire (« su-ae », « cae-lo », dernier « lú »). Le livre imprime « Exsultáte justi » sans virgules (les nôtres en ont)."
+  },
+  "326": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "551",
+   "edits": [
+    {
+     "ancien": "tu(j)a,(j) (,) Dó",
+     "nouveau": "tu(j)a,(j.) (,) Dó",
+     "quoi": "point de durée imprimé sur « tua, » (psaume)"
+    }
+   ],
+   "note": "Épisèmes de « -mu-it » surchargés au crayon."
+  },
+  "5": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "417"
+  },
+  "938": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[56]",
+   "edits": [
+    {
+     "ancien": "in(h) le(i)ge",
+     "nouveau": "in(h') le(i)ge",
+     "quoi": "ictus imprimé sous « in » (psaume, « in lege »)"
+    }
+   ]
+  },
+  "233": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[38]",
+   "note": "Épisème de « e-jus » surchargé au crayon. « e-um » : point mal venu, confondu avec la ligne ; il est net dans le Liber usualis 1949, p. 1190 (PDF 1259)."
+  },
+  "629": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[60]"
+  },
+  "108": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[45]",
+   "edits": [
+    {
+     "ancien": "ma(fvvED')",
+     "nouveau": "ma(fvvED)",
+     "quoi": "pas d'ictus imprimé sous le dernier losange de « palma »"
+    },
+    {
+     "ancien": "no(gh..) *(:)",
+     "nouveau": "no :(gh..) *(:)",
+     "quoi": "deux-points imprimés après « Dómino »"
+    }
+   ]
+  },
+  "1339": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "394",
+   "note": "Alléluia du temps pascal : table de 1908, p. 120*, 6e ton."
+  },
+  "1183": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "414"
+  },
+  "1140": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[98]",
+   "edits": [
+    {
+     "ancien": "pe(h')ra",
+     "nouveau": "pe(h)ra",
+     "quoi": "pas d'ictus imprimé à « ópera » (psaume)"
+    }
+   ]
+  },
+  "1025": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "1392",
+   "signes": false,
+   "note": "La page gs1908 600 (p. 576) n'a que l'alléluia « Oculus Dei », non l'introït. Trouvé et relu dans lu1949, PDF 1465-1466, p. 1392-1393 (27 février)."
+  },
+  "788": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "428"
+  },
+  "149": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "441"
+  },
+  "316": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[10]"
+  },
+  "385": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "1440",
+   "signes": false,
+   "edits": [
+    {
+     "ancien": "cis(i')",
+     "nouveau": "cis(i)",
+     "quoi": "ictus non imprimé sous « dedú-cis »"
+    }
+   ],
+   "note": "Lu dans lu1949, PDF 1513. Les petits traits ondulés sur « et in nómine sancto ejus sperávimus » sont faits à la plume, non relevés. Le livre (fête du Temps pascal) chante l'« allelúia, allelúia » dans le corps de l'antienne, après « sperávimus, » et une grande barre, sans « T. P. » ; mêmes notes que notre T. P."
+  },
+  "1222": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "471"
+  },
+  "48": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[36]"
+  },
+  "248": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "498"
+  },
+  "87": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "529",
+   "note": "« domo » : demi-barre imprimée, surchargée au crayon."
+  },
+  "785": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "532"
+  },
+  "163": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[1]",
+   "note": "Page ornée sans numéro imprimé ; la suivante porte [2]."
+  },
+  "251": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[13]"
+  },
+  "737": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "[29]",
+   "edits": [
+    {
+     "ancien": "lus(f')",
+     "nouveau": "lus(f)",
+     "quoi": "ictus non imprimé sous « Sa-lus »"
+    },
+    {
+     "ancien": "no :(h.) (:) et(h)",
+     "nouveau": "no,(h.) (:) et(h)",
+     "quoi": "ponctuation : virgule après « Dómino », non deux-points"
+    }
+   ],
+   "note": "Trait de crayon sur « tri-bulatiónis », non relevé."
+  },
+  "695": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "567"
+  },
+  "59": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "1668",
+   "signes": false,
+   "note": "Alléluia du temps pascal : table de 1908, p. 120*, 3e ton."
+  },
+  "1195": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "1689",
+   "signes": false,
+   "note": "gs1908 p. PDF 824 ([184]) n'a que la communion « Sub umbra ». Introït trouvé et relu dans lu1949, PDF 1776-1777, p. 1689-1690 (17 octobre) ; « Glória » y est abrégé (sans « Patri »)."
+  },
+  "1213": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "594"
+  },
+  "417": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "600",
+   "note": "Taches de crayon sous « festum celebrántes »."
+  },
+  "693": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "366",
+   "note": "Page ornée sans numéro imprimé ; la suivante porte 367."
+  },
+  "530": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "475"
+  },
+  "1093": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "1511",
+   "signes": false,
+   "note": "Relu dans lu1949, PDF 1584 (28 juin) : tout concorde. gs1908 [190] (PDF 830) donne la même antienne mais un autre psaume (« Cum his qui odérunt pacem ») ; notre psaume « Atténdite » est celui du Liber 1949."
+  },
+  "214": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "543"
+  },
+  "656": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "432"
+  },
+  "1224": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "488",
+   "edits": [
+    {
+     "ancien": "me(h_ghvGF)o",
+     "nouveau": "me(h_ghvG'F)o",
+     "quoi": "ictus oublié sous le sol de « me-o »"
+    },
+    {
+     "ancien": "di(g)én(fgh)tur(h)",
+     "nouveau": "di(g)é(fgh)tur(h)",
+     "quoi": "texte : « audiétur », non « audiéntur »"
+    }
+   ]
+  },
+  "674": {
+   "genre": "introit",
+   "livre": "lu1949",
+   "page": "1122¹",
+   "signes": false,
+   "note": "Commun des Souverains Pontifes (1942)."
+  },
+  "146": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "290",
+   "edits": [
+    {
+     "ancien": "bo(d')",
+     "nouveau": "bo(d)",
+     "quoi": "pas d'ictus imprimé sous « cantábo »"
+    }
+   ]
+  },
+  "1851": {
+   "genre": "antienne",
+   "livre": "antiphonaire1924",
+   "page": "213*",
+   "gabc": "(c4) Al(c_0!ef/gh)ma(g.) *() Red(g)em(g)ptó(h)ris(i) Ma(j)ter,(g.) (;) quae(e) pér(e)vi(e)a(f) cae(e)li(d) por(e)ta(f) ma(h)nes,(g.) (;) Et(h) stel(j)la(i) ma(h)ris,(g.) (;) suc(e)cúr(f)re(e) ca(d)dén(e)ti(g.) (;) súr(e)ge(f)re(g) qui(h) cu(j)rat(i) pó(k)pu(j)lo :(j.) (:) Tu(j) quae(i) ge(j)nu(j)í(k)sti,(g.) (;) na(j)tú(i)ra(h) mi(g)rán(f)te,(e.) (;) tu(e)um(e) san(h)ctum(g) Ge(f)ni(e)tó(de)rem :(fe..) (:) Vir(j)go(i) pri(h)us(g.) ac(h) po(g)sté(e)ri(f)us,(g.) (;) Ga(h)bri(h)é(j)lis(h) ab(g) o(f)re(e.) (;) su(f)mens(e) il(g)lud(g) A(h)ve,(g.) (;) pec(j)ca(i)tó(j)rum(hg) mi(h)se(f)ré(e[ll:1]d)re.(c.) (::)",
+   "note": "Mêmes notes ; le livre de 1924 n’a pas d’ictus et met un point là où la transcription, faite sur une édition récente, a un épisème sous ictus. Signes et ponctuation rendus comme dans le livre."
+  },
+  "2153": {
+   "genre": "antienne",
+   "livre": "antiphonaire1924",
+   "page": "213*-214*",
+   "gabc": "(c4) A(f)ve(e) Re(d)gí(c)na(d) cae(f)ló(g)rum,(f.) *(;) A(h)ve(j) Dó(ixi)mi(g)na(h) An(g)ge(f)ló(h)rum :(g.) (;) Sal(f)ve(e) ra(d)dix,(c) sal(d)ve(f) por(g)ta,(f.) (;) Ex(h) qua(g) mun(ixi)do(h) lux(g) est(d) or(g)ta :(f.) (:) Gau(f)de(g) Vir(h)go(h) glo(g)ri(h)ó(ixi)sa,(h.) (;) Su(j)per(ixi) o(h)mnes(g) spe(f)ci(d)ó(g)sa :(f.) (:) Va(ixi)le,(h) o(g) val(ixi)de(h) de(g)có(f!gwh)ra,(h.) (;) Et(j) pro(ixi) no(ixijk)bis(h.) Chri(h)stum(g) ex(f)ó(gg)ra.(f.) (::)",
+   "note": "Mêmes notes ; le livre de 1924 n’a pas d’ictus et met un point là où la transcription, faite sur une édition récente, a un épisème sous ictus. Signes et ponctuation rendus comme dans le livre."
+  },
+  "2290": {
+   "genre": "antienne",
+   "livre": "antiphonaire1924",
+   "page": "214*",
+   "gabc": "(c4) Re(f)gí(g)na(f) cae(g)li(h.) *() lae(ixi)tá(h)re,(g.) al(ixi)le(h)lú(g){ia} :(f.) (;) Qui(f)a(j.) quem(j) me(k)ru(j)í(ixi)sti(h) por(f)tá(g)re,(h.) al(ixi)le(h)lú(g){ia} :(f.) (:) Re(j)sur(j)ré(k)xit,(j) sic(j)ut(f) di(g)xit,(f.) <nlba>al(g)le(h)lú(ixi){ia} :</nlba>(j.) (;) O(j)ra(f) pro(g) no(ixi)bis(h) De(g)um,(f.) al(e)le(g)lú(gg){ia}.(f.) (::)",
+   "note": "Mêmes notes ; le livre de 1924 n’a pas d’ictus et met un point là où la transcription, faite sur une édition récente, a un épisème sous ictus. Signes et ponctuation rendus comme dans le livre."
+  },
+  "2435": {
+   "genre": "antienne",
+   "livre": "antiphonaire1924",
+   "page": "214*-215*",
+   "gabc": "(c4) Sal(c)ve,(e) Re(g)gí(h)na,(g.) *() Ma(h)ter(j) mi(i)se(h)ri(g)cór(h)di(g)ae :(g.) (;) Vi(j)ta,(g) dul(h)cé(ff)do,(d.) (;) et(e) spes(f) no(g)stra,(e) sal(e[ll:1]d)ve.(c.) (::) Ad(g) te(h) cla(i)má(j)mus,(g.) (;) éx(h)su(i)les,(j) fí(i)li(h)i(g) He(h)vae.(g.) (::) Ad(j) te(g) sus(h)pi(f)rá(d)mus,(e.) (;) ge(e)mén(g)tes(h) et(j) flen(h)tes(g.) (;) in(h) hac(g) la(f)cri(e)má(d)rum(e) val(d)le.(c.) (::) E(g){ia}(h) er(i)go,(j) Ad(g)vo(h)cá(j)ta(i) no(h)stra,(g.) (;) il(j)los(g) tu(h)os(f.) mi(d)se(e)ri(f)cór(g)des(f) ó(h)cu(g)los(g.) (`) ad(f) nos(e) con(d)vér(e[ll:1]d)te.(c.) (::) Et(g) Je(hi)sum,(jj) be(i)ne(g)dí(h)ctum(g) fru(g)ctum(h) ven(j)tris(i) tu(h)i,(g.) (;) no(c)bis(g.) post(h) hoc(j) ex(i)sí(h)li(g)um(e.) os(f)tén(e[ll:1]d)de.(c.) (::) O(e!fwg) cle(ee)mens,(c.) (::) O(g!hwi/ji) pi(hg)a,(g.) (::) O(jjj//ghffd) dul(ef)cis(g.) (;) Vir(c)go(f) Ma(e)rí(dc)a.(c.) (::)",
+   "note": "Mêmes notes ; le livre de 1924 n’a pas d’ictus et met un point là où la transcription, faite sur une édition récente, a un épisème sous ictus. Signes et ponctuation rendus comme dans le livre."
+  }
+ }
+}

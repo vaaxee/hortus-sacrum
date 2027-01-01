@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
-	import { anneeLiturgique, anneesPossibles, iso, jourDu, type Jour } from '#lib/calendrier.ts';
+	import { anneeLiturgique, anneesPossibles, iso, jourDu, type Jour, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import {
@@ -11,6 +11,7 @@
 		selonDirection,
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
+	import { oraisonPreparee, reglerOraisonPreparee } from '#lib/oraison.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { lecturePliee } from '#lib/langues.ts';
@@ -51,7 +52,7 @@
 	let hamon: Recueil | null = $state(null);
 	let chaignon: Recueil | null = $state(null);
 	/** Tous les jours du parcours de Chaignon, de son origine à l'année de la page ; vide si une année manque. */
-	let annees: Jour[] = $state.raw([]);
+	let annees: JourDeLAnnee[] = $state.raw([]);
 	let mois = $state<Recueil | null>(null);
 	let moisDemain = $state<Recueil | null>(null);
 	let charge = $state(false);
@@ -79,7 +80,7 @@
 		const id = livreDuMois(d);
 		return id ? livre(id, meds, masques) : Promise.resolve(null);
 	};
-	const joursDuParcours = async (d: string): Promise<Jour[]> => {
+	const joursDuParcours = async (d: string): Promise<JourDeLAnnee[]> => {
 		for (const a of anneesPossibles(d)) {
 			if (!(await anneeLiturgique(a))?.some((x) => x.date === d)) continue;
 			const lues = await Promise.all(anneesDuParcours(a).map((x) => anneeLiturgique(x)));
@@ -139,6 +140,12 @@
 			: illustrationDeLEcran(illustrations, 'meditation', jour);
 	});
 	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
+	// le sommaire de Hamon la veille au soir et le bouquet à l'Angélus, seulement si on le demande ici
+	let preparee = $state(oraisonPreparee());
+	function preparer(oui: boolean) {
+		preparee = oui;
+		reglerOraisonPreparee(oui);
+	}
 	const edition = (x: Choix) => x.recueil.editions[String(x.entree.tome)] ?? '';
 </script>
 
@@ -190,6 +197,12 @@
 					{#if m.pratique}
 						<h2 class="pc pratique">Pratique</h2>
 						<div class="lecture">{@html lecturePliee(m.pratique, recueil?.id ?? '')}</div>
+					{/if}
+					{#if recueil?.id === 'hamon'}
+						<label class="case preparer"
+							><input type="checkbox" checked={preparee} onchange={(e) => preparer(e.currentTarget.checked)} />
+							<span>Sommaire la veille au soir, bouquet à l’Angélus</span></label
+						>
 					{/if}
 					{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › «&nbsp;Corriger&nbsp;»).</p>{/if}
 				</article>
@@ -285,6 +298,11 @@
 	.sommaire {
 		border-block: var(--hs-cheveu) solid var(--hs-filet);
 		margin-bottom: var(--hs-e5);
+	}
+	.preparer {
+		display: flex;
+		align-items: center;
+		margin-top: var(--hs-e5);
 	}
 	.sommaire summary {
 		padding: 10px 0;
