@@ -15,6 +15,29 @@ function surveiller(page: Page) {
 		expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 	};
 }
+/** Recharger la page aussitôt après un geste coupe l'écriture en cours : on attend d'abord qu'elle soit en base. */
+const enBase = (page: Page, table: string, texte: string | RegExp) =>
+	expect
+		.poll(
+			() =>
+				page.evaluate(
+					(table) =>
+						new Promise<string>((ok) => {
+							const r = indexedDB.open('hebdomada');
+							r.onsuccess = () => {
+								const q = r.result.transaction(table).objectStore(table).getAll();
+								q.onsuccess = () => {
+									r.result.close();
+									const lignes = q.result as { cle?: string }[];
+									ok(JSON.stringify(table === 'meta' ? lignes.filter((l) => l.cle === 'jardin') : lignes));
+								};
+							};
+						}),
+					table
+				),
+			{ timeout: 30_000 }
+		)
+		.toMatch(texte);
 const bouton = (page: Page, name: string) => page.getByRole('button', { name, exact: true });
 
 test('de la préparation au renouvellement, toujours par un geste', async ({ page }) => {
@@ -46,6 +69,7 @@ test('de la préparation au renouvellement, toujours par un geste', async ({ pag
 	await page.getByText('Régler', { exact: true }).click();
 	const montrer = page.getByRole('checkbox', { name: /^Montrer les trente-trois jours/ });
 	await montrer.uncheck();
+	await enBase(page, 'meta', /"preparation":\{"v":"non"/);
 	await page.goto('/');
 	await expect(page.locator('[id="ligne-prog:priere-du-matin"]')).toBeVisible({ timeout: 30_000 });
 	await expect(ligne).toHaveCount(0);
@@ -53,6 +77,7 @@ test('de la préparation au renouvellement, toujours par un geste', async ({ pag
 	await page.getByText('Régler', { exact: true }).click();
 	await expect(montrer).not.toBeChecked();
 	await montrer.check();
+	await enBase(page, 'meta', /"preparation":\{"v":""/);
 
 	// le jour passé ne consacre pas de lui-même
 	await aller(page, '2027-08-20');
@@ -99,6 +124,7 @@ test('une consécration déjà notée au Profil est proposée, non reprise d’o
 	await page.getByLabel('Consécration', { exact: true }).fill('Consécration à Jésus par Marie');
 	await page.locator('input[type=date]').fill('2026-12-08');
 	await bouton(page, 'Ajouter').click();
+	await enBase(page, 'fetes', 'Consécration à Jésus par Marie');
 	await page.goto('/profil/moi');
 	await page.getByRole('link', { name: 'Mon jardin' }).click();
 	await expect(page.getByText('L’arbre est déjà là, tout petit.')).toBeVisible();
@@ -171,16 +197,19 @@ test('« Mon année de prière » garde le nom des jours cochés à la date du j
 	await aller(page, '2027-07-01');
 	await page.getByLabel('Le jour où je souhaite la faire').fill('2027-08-15');
 	await bouton(page, 'Choisir ce jour').click();
+	await enBase(page, 'meta', /"prevue":\{"v":"2027-08-15"/);
 	await aller(page, '2027-07-13', '/');
 	const ligne = page.locator('[id="ligne-plan:preparation-a-la-consecration-de-montfort"]');
 	await ligne.getByRole('checkbox').click({ timeout: 30_000 });
 	await expect(ligne).toHaveClass(/fini/);
+	await enBase(page, 'faits', 'preparation-a-la-consecration');
 	const dite = page.locator('.dites li').filter({ hasText: /Préparation à la consécration/ });
 	await page.goto('/historique');
 	await expect(dite).toContainText('1 fois', { timeout: 30_000 });
 	await page.goto('/jardin');
 	await page.getByText('Régler', { exact: true }).click();
 	await bouton(page, 'Ne plus choisir de jour').click();
+	await enBase(page, 'meta', /"prevue":\{"v":""/);
 	await page.goto('/historique');
 	await expect(dite).toContainText('1 fois', { timeout: 30_000 });
 });
