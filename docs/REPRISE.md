@@ -1005,3 +1005,9 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
 Facultative : un ou deux jours par mois, au jour choisi, un exercice différent chaque mois dans le cadre du P. Chaignon. Un encadré
 d'Aujourd'hui l'ouvre ; jamais une ligne, jamais manquée. L'exercice de saint Jean Eudes peut se faire en heures, une par année vécue ;
 la date de naissance reste sur l'appareil. Décisions, modèle et points à savoir : `docs/conception/RECOLLECTION_DU_MOIS_2026-12-31.md`.
+
+## Propre de France (1er janv. 2027, branche `claude/propre-de-france`)
+
+Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France, sans diocèse particulier. Le moteur le calcule
+par-dessus le calendrier universel, resté intact ; l'app ne le montre pas encore, le Bréviaire devant suivre la même date. Fêtes,
+preuves, choix à confirmer et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
