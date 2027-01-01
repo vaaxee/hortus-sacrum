@@ -489,3 +489,9 @@ méthode ; contre-lecture à part de **toutes** les pages où un texte est pris 
 | 11 | comme la poussière de la terre. (guillemet ouvert à « Lève les yeux », jamais fermé) | de la terre. » | V, 23 | fin des paroles du Seigneur dans la leçon |
 | 12 | les ennemis en tes mains .» | en tes mains. » | V, 27 | point détaché |
 | 13 | engendra Heber (deux fois) | Héber | IV, 189 | « Héber » quelques lignes plus bas |
+| 14 | Arioch roi d'Ellasor | Ellasar | V, 25 | nom de la ville (Genèse 14, 1) ; la Vulgate dit *regem Ponti* |
+| 15 | au faîte du véritable bonheur | honneur | IV, 167 | latin *veri honóris* ; peut aussi être une traduction libre |
+
+**Latin à vérifier** (rien de changé). Le livre, bilingue, n'a pas le latin livré (Divinum Officium) à trois endroits de ces leçons : IV, 125,
+*Mélius enim judicávit* (livré : *judicáre*) ; IV, 166, *cum illæ pungant* (livré : *pugnant*) ; V, 10, *quadam commoratióne égredi* (livré :
+*commemoratióne*). Son français suit son latin.
