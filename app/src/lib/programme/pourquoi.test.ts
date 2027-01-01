@@ -17,7 +17,10 @@ const PROFIL = { bapteme: '05-20', 'ceremonies-bapteme': '03-14' };
  */
 const REPONSES: Record<string, string>[] = [
 	{ 'cordon-saint-joseph': 'non', 'medaille-miraculeuse': 'non' },
-	{ 'scapulaire-carmel': 'porte', 'scapulaire-saint-michel': 'oui' }
+	{ 'scapulaire-carmel': 'porte', 'scapulaire-saint-michel': 'oui' },
+	{ recollection: 'veille', 'recollection-exercice': 'bapteme' },
+	{ recollection: 'premier', 'recollection-exercice': 'bapteme' },
+	{ recollection: 'second', 'recollection-exercice': 'bapteme' }
 ];
 const ANNEES = new Map<string, { annee: typeof CALENDRIER; plan: Pratique[] }>([['2026-2027', { annee: CALENDRIER, plan: PLAN }]]);
 const an = (cle: string) => {

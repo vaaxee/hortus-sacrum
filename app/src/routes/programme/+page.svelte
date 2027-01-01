@@ -2,7 +2,7 @@
 	import { db, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
-	import type { EntreeProgramme, Moment, Programme, ReglageProgramme } from '#lib/programme/types.ts';
+	import { AUJOURDHUI, type EntreeProgramme, type Moment, type Programme, type ReglageProgramme } from '#lib/programme/types.ts';
 	import { ORDRE_RANG, RANGS } from '#lib/rangs.ts';
 	import type { Rang, Texte } from '#lib/types.ts';
 	import { reglerRang, suiteDesReponses } from '#lib/vos-reponses.ts';
@@ -136,7 +136,11 @@
 							{#if hote(e)}<p class="aide">Dite dans «&nbsp;{hote(e)}&nbsp;»</p>{/if}
 							{#if e.page?.propose_dans}
 								<p class="aide">
-									Facultative, jamais une ligne d’Aujourd’hui : un bouton dans «&nbsp;{titreDe(e.page.propose_dans)}&nbsp;»
+									{#if e.page.propose_dans === AUJOURDHUI}
+										Facultative, seulement les jours choisis dans <a href="/recollection">Récollection du mois</a>
+									{:else}
+										Facultative, jamais une ligne d’Aujourd’hui : un bouton dans «&nbsp;{titreDe(e.page.propose_dans)}&nbsp;»
+									{/if}
 								</p>
 							{/if}
 							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil#reponses">vos réponses</a></p>{/if}

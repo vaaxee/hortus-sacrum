@@ -194,13 +194,17 @@ describe('fusion des réponses de deux appareils', () => {
 
 describe(`sans réponse, l’année est identique (${CALENDRIER.length} jours)`, () => {
 	it('le programme livré ne consulte que les réponses de ce lot', () => {
-		expect(clesDuProgramme()).toEqual([CORDON, MEDAILLE, NEUVAINE, BRUN, MICHEL]);
+		expect(clesDuProgramme()).toEqual([CORDON, MEDAILLE, NEUVAINE, 'recollection', 'recollection-exercice', BRUN, MICHEL]);
 	});
 	it('chaque jour est celui du programme privé de toute condition `reponses`', () => {
 		const nu = sansConditions(PROGRAMME);
 		expect(JSON.stringify(nu)).not.toContain('"reponses"');
 		// ce que le lot a ajouté s'en va tout entier ; rien d'autre
-		expect(PROGRAMME.entrees.map((e) => e.id).filter((id) => !nu.entrees.some((e) => e.id === id))).toEqual(['prog:purete-saint-joseph']);
+		expect(PROGRAMME.entrees.map((e) => e.id).filter((id) => !nu.entrees.some((e) => e.id === id))).toEqual([
+			'prog:purete-saint-joseph',
+			'prog:recollection-veille',
+			'prog:recollection'
+		]);
 		// les invocations du lot 3 et le Flos Carmeli n'entrent que par une insertion conditionnée : sans elle, l'entrée n'apporte rien
 		for (const id of ['prog:reine-du-carmel', 'prog:flos-carmeli', 'prog:saint-michel-du-soir']) {
 			expect(PROGRAMME.entrees.find((e) => e.id === id)!.quand, id).toBeUndefined();

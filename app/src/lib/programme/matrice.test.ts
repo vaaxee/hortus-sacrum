@@ -71,7 +71,7 @@ const ANNEE = CALENDRIER.map((jour) =>
 
 // « Vos réponses » : les lignes qui ne paraissent que sur une réponse (la prière pour la pureté sans le cordon ; l'invocation
 // du Carmel et la courte prière à saint Michel pour qui porte leur scapulaire)
-const AVEC_REPONSES = CALENDRIER.map((jour) =>
+const AVEC_REPONSES = CALENDRIER.map((jour, i) =>
 	journee(PROGRAMME, {
 		jour,
 		pratiques: PLAN,
@@ -81,7 +81,10 @@ const AVEC_REPONSES = CALENDRIER.map((jour) =>
 			'cordon-saint-joseph': 'non',
 			'medaille-miraculeuse': 'non',
 			'scapulaire-carmel': 'porte',
-			'scapulaire-saint-michel': 'oui'
+			'scapulaire-saint-michel': 'oui',
+			// la récollection, chaque jour de l'année : tantôt sa veille, tantôt le jour même
+			recollection: i % 2 ? 'veille' : 'seul',
+			'recollection-exercice': 'annees'
 		}
 	})
 );

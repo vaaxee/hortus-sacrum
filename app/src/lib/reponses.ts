@@ -6,6 +6,7 @@
  */
 import { iso } from './calendrier.ts';
 import { db } from './db.ts';
+import { avecRecollection } from './recollection.ts';
 
 export const META_REPONSES = 'profil-reponses';
 
@@ -26,11 +27,14 @@ export interface ProfilReponses {
 	reponses: Record<string, Reponse>;
 }
 
-/** Les réponses qui valent un jour donné (AAAA-MM-JJ) : celles données ce jour-là ou avant. Rien si aucune ne vaut. */
+/**
+ * Les réponses qui valent un jour donné (AAAA-MM-JJ) : celles données ce jour-là ou avant, et la récollection qu'elles
+ * mettent à ce jour (recollection.ts). Rien si aucune ne vaut.
+ */
 export function reponsesDu(p: ProfilReponses | undefined | null, date: string): Record<string, string> | undefined {
 	const out: Record<string, string> = {};
 	for (const [k, r] of Object.entries(p?.reponses ?? {})) if (r?.v && jourDe(r.le) <= date) out[k] = r.v;
-	return Object.keys(out).length ? out : undefined;
+	return Object.keys(out).length ? avecRecollection(date, out) : undefined;
 }
 
 /** Jour civil, à l'heure de l'appareil, d'un instant ISO ; une date illisible vaut depuis toujours. */

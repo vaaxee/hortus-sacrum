@@ -203,7 +203,7 @@ export interface EntreeProgramme {
 		sous_titre?: string | { selon: 'jour_semaine'; valeurs: string[] };
 		/**
 		 * Page facultative (l'heure sainte) : jamais une ligne du jour, donc ni rappel, ni avancement, ni jour manqué. La page
-		 * de cette entrée-là la propose par un bouton.
+		 * de cette entrée-là la propose par un bouton ; `AUJOURDHUI` : c'est l'écran Aujourd'hui lui-même (récollection du mois).
 		 */
 		propose_dans?: string;
 	};
@@ -391,9 +391,12 @@ export interface Ligne {
 	duree?: number;
 }
 
+/** Valeur de `propose_dans` : le bouton est sur l'écran Aujourd'hui, hors de la liste. */
+export const AUJOURDHUI = 'aujourdhui';
+
 /** Page facultative : elle se lit comme une ligne, mais n'en est pas une. */
 export interface Proposee extends Ligne {
-	/** Entrée dont la page porte le bouton. */
+	/** Entrée dont la page porte le bouton, ou `AUJOURDHUI`. */
 	dans: string;
 }
 

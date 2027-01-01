@@ -66,7 +66,7 @@
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
-	import { DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
+	import { AUJOURDHUI, DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
 
 	/**
 	 * Aujourd'hui (SPEC § 11) : la journée calculée par le programme unique. Une page par pratique, une seule fois par
@@ -670,6 +670,14 @@
 				{#if !jr}
 					<p class="aide attente">Le programme du jour se prépare…</p>
 				{/if}
+				{#each jr?.proposees.filter((l) => l.dans === AUJOURDHUI) ?? [] as x (x.id)}
+					<aside class="proposee" aria-labelledby="proposee-{x.id}">
+						<p class="etiquette">Si vous le souhaitez</p>
+						<h2 id="proposee-{x.id}">{x.titre}</h2>
+						<p class="petit">≈ {enMinutes(minutesDUneRecitation(x, vie.corps))}{finie(x) ? ' · faite' : ''}</p>
+						<p><a class="bouton" href="/pratique/{encodeURIComponent(x.id)}{laDate.suffixe}">Ouvrir : {x.titre}</a></p>
+					</aside>
+				{/each}
 				{#each MOMENTS as [moment, nom] (moment)}
 					{@const elements = lignes.filter((l) => l.moment === moment)}
 					{#if elements.length || (moment === 'journee' && lectures.length)}
@@ -1379,6 +1387,19 @@
 	}
 	.bilan[open] summary {
 		margin-bottom: var(--hs-e2);
+	}
+	.proposee {
+		margin: var(--hs-e4) 0 var(--hs-e5);
+		padding: var(--hs-e4) 0;
+		border-block: var(--hs-cheveu) solid var(--hs-or-trait);
+		text-align: center;
+	}
+	.proposee h2 {
+		margin: 0;
+		font-size: var(--hs-t3);
+	}
+	.proposee p {
+		margin: 0 0 var(--hs-e2);
 	}
 	.attente {
 		margin-top: var(--hs-e5);

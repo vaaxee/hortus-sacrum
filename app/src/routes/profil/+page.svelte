@@ -226,6 +226,7 @@
 
 	<nav class="portes" aria-label="Profil">
 		<a href="#reponses"><span class="pc">Vos réponses</span><em>ce que vous portez, le temps de chaque jour</em></a>
+		<a href="/recollection"><span class="pc">Récollection du mois</span><em>un ou deux jours, si vous le souhaitez</em></a>
 		<a href="/historique"><span class="pc">Historique</span><em>régularité et constance</em></a>
 		<a href="#couronnes"><span class="pc">Couronnes</span><em>les quêtes achevées</em></a>
 		<a href="/fetes"><span class="pc">Fêtes personnelles</span><em>anniversaires et saints aimés</em></a>
