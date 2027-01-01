@@ -57,13 +57,14 @@ confirment les rangs, et la mention « pro Gallia » ou « in Proprio Galliæ »
 
 Écarté : S. Louis de 2e classe (Chartres, 1917-1921), S. Denis double majeur (Lille), et les propres de diocèse.
 
-## Choix soumis à l'utilisateur (codés ainsi, chacun se change en un endroit de `propres.py` ou de `_libre`)
+## Choix confirmés par l'utilisateur (1er janvier 2027 ; chacun se change en un endroit de `propres.py` ou de `_libre`)
 
 1. **Dédicace du 6 novembre** : simple mention, car elle dépend de l'église où l'on est.
-2. **Solennités remises au dimanche** : une ligne, dans une PR à part.
+2. **Solennités remises au dimanche** : une ligne qui le dit, dans une PR à part.
 3. **S. Denis** : double.
 4. **Ste Jeanne d'Arc en 2027** : lundi 7 juin. Le 30 mai est dans l'octave du Saint-Sacrement ; le premier jour libre est le 5 juin,
-   où Marie Reine (2e classe, instituée en 1954) est déjà remise ; le 6 est un dimanche.
+   où Marie Reine (2e classe, instituée en 1954) est déjà remise ; le 6 est un dimanche. Choisi en sachant que le passage après Marie
+   Reine n'est prouvé par aucun livre.
 
 Preuve de la règle : *Le Foyer paroissial*, Saint-Pierre, n° 161, 15 mai 1937, p. 92, « Calendrier du mois de juin 1937 », vu sur
 l'image, porte « 5 samedi, Ste Jeanne d'Arc » ; Pâques tombait aussi le 28 mars. C'est un calendrier paroissial, non un ordo. Le
@@ -85,4 +86,4 @@ mémoire de tous les apôtres aux saints Pierre et Paul et de tous les martyrs �
 1. Office du Bréviaire pour la France, calculé hors ligne, vêpres de la veille comprises ; Commun et oraison propre quand elle est
    sourcée, sinon l'app le dit. Avant juin 2027. L'avertissement et la retenue de `propre-de-france.ts` tombent alors.
 2. Textes manquants : voir `A_FOURNIR.md`.
-3. Solennités du dimanche, selon la réponse de l'utilisateur.
+3. Solennités du dimanche : la ligne.
