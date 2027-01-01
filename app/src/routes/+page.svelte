@@ -518,7 +518,7 @@
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
 				<NoteDuReport {jour} />
 				{#if jour.commemoraisons.length}
-					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join(' ; ')}</p>
+					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join('\u00a0; ')}</p>
 				{/if}
 				{#if jour.jeune_abstinence}<p class="jeune rub pc">{jour.jeune_abstinence.libelle}</p>{/if}
 			</Arche>
