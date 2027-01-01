@@ -375,6 +375,38 @@ Petites singularités, les mêmes dans les deux éditions : q. 45 a. 7 « le ver
 (majuscules) ; q. 46 a. 3 « Ps. CIII, 14 » (pour 24) ; q. 47 a. 1 « l'ont attribué » ; q. 48 a. 1 « l'être et la perfection constitue » ; q. 48 a. 2
 « degrés de bontés ».
 
+## Questions 50 à 64
+
+Livrées le 1er janvier 2027 (traité des anges, fin du tome II), avec la même règle dès le départ.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 52 | II, 465 | à la fois dans le même lieu. (titre) | à la fois dans le même lieu? |
+| 53 | II, 476 | hors de toute proportiou | hors de toute proportion |
+| 54 | II, 481 | De la connoissance des anges (sans point) | De la connoissance des anges. |
+| 54 | II, 493 | similitude de l'objet et non | similitude de l'objet, et non |
+| 56 | II, 512 | a présidé à la format on | a présidé à la formation |
+| 57 | II, 530 | Dieu seul les connoît, Or, que | Dieu seul les connoît. Or, que |
+| 58 | II, 538 | 3 Le Livre des Causes | 3° Le Livre des Causes |
+| 58 | II, 542 | qu'un seul objet (sans point) | qu'un seul objet. |
+| 58 | II, 544 | qu'elle connoissoient | qu'elles connoissoient |
+| 58 | II, 545 | quaud je connois | quand je connois |
+| 61 | II, 590 | existant en elle-meme | existant en elle-même |
+
+Laissées, 1855 les porte aussi (page du scan) : 444 « paroit » ; 448 « convainquant » ; 449 « la dernière différence qui les constituent » ;
+463 « refléchir » ; 482 « ils ne peuvent », « atoujours » ; 485 « 'unité » ; 487 « précèdent » ; 490 « de ce qui concernent » ; 491 « creature » ;
+495 « Je reponds », « 3° » après « 1° » ; 499 « perçoi » ; 501 « l'avous » ; 503 « superieurs », « inferieurs » ; 504 « intelligenc » ;
+506 « un connoissance » ; 508 « naturedes » ; 510 titre fini par un point ; 517 « pupile » ; 542 « revéler », « genéral » ; 544 « Davit » ;
+550 « séparement » ; 557 « verités » ; 558 « attribue au démons » ; 564 « verpertinale » ; 568 « l'appetit » ; 574 « delibération » ; 582 « ce quit suit » ;
+591 « qu'eux-mêmes? » ; 607 « beatification » ; 608 « créés bienheureux? » ; 616 et 691 guillemets ; 627 « connoisance » ; 637 « doiture » ;
+639 « La mal » ; 642 « conçoît » ; 686 « épouve » ; 690 « episcopal ».
+
+Mots qui semblent pris l'un pour l'autre, les mêmes dans les deux éditions, gardés : 521 « une intelligence infinie ne peut être franchie » (pour
+« distance ») ; 582 « connoissance naturelle » (pour « dilection ») ; 584 « l'intelligence veut les principes » (pour « connoît ») ; 652 « dès le premier
+instant de sa volonté » (pour « création »).
+
+Écarts de mots entre 1880 et 1855, 1880 gardé : 526 « matérielles » / « immatérielles » ; 553 « reçu » / « perçu » ; 564 « est du soir » / « est du matin ».
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;
