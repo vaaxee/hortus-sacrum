@@ -2667,7 +2667,13 @@
    "la": "Deus, qui salútis ætérnæ, beátæ Maríæ virginitáte fecúnda, humáno géneri prǽmia præstitísti: tríbue, quǽsumus; ut ipsam pro nobis intercédere sentiámus, per quam merúimus auctórem vitæ suscípere, Dóminum nostrum Jesum Christum Fílium tuum. Amen.",
    "heure": "laudes",
    "fr": "O Dieu qui, du salut éternel, par la féconde virginité de la Bienheureuse Marie, avez offert la récompense au genre humain, accordez, nous vous le demandons, que nous sentions pour nous l'intercession de celle par qui nous avons mérité de recevoir l'Auteur de la vie. Par Notre Seigneur, Jésus Christ votre Fils. Ainsi soit-il.",
-   "page": "CVIII"
+   "page": "CVIII",
+   "a_l_ecran": [
+    [
+     "Jésus Christ",
+     "Jésus-Christ"
+    ]
+   ]
   },
   {
    "la_sha1": "0d66887097be",
@@ -2723,7 +2729,13 @@
    "la": "Deus, qui per resurrectiónem Fílii tui, Dómini nostri Jesu Christi, mundum lætificáre dignátus es: præsta, quǽsumus; ut, per ejus Genitrícem Vírginem Maríam, perpétuæ capiámus gáudia vitæ. Per eúmdem Christum Dóminum nostrum. Amen.",
    "heure": "laudes",
    "fr": "O Dieu, qui, par la résurrection de votre Fils Notre Seigneur Jésus Christ, avez daigné donner la joie au monde, accordez à notre demande, que par sa mère la Vierge Marie, nous obtenions les joies de la vie éternelle. Par le même Christ Notre Seigneur. Ainsi soit-il.",
-   "page": "CX"
+   "page": "CX",
+   "a_l_ecran": [
+    [
+     "Jésus Christ",
+     "Jésus-Christ"
+    ]
+   ]
   },
   {
    "la_sha1": "d4584ffda5e0",

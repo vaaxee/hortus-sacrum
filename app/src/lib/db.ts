@@ -21,6 +21,7 @@ import { TABLES } from './types';
 import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './marques-livres.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
 import { fusionnerReponses, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
+import { importerGraces, lireGraces, type Grace } from './graces.ts';
 import { LOCAL_DU_COMPTE, lireLocal, META_LISTES, poserLocal, propreALAppareil } from './sync-reglages.ts';
 
 /** Base locale (IndexedDB) ; la synchronisation avec le compte s'y branche (sync.ts). */
@@ -200,6 +201,8 @@ export interface Sauvegarde {
 	temps?: { habituel: Rang | null; depart: boolean | 'quatre' };
 	/** Depuis le 31 déc. 2026 : les autres réglages gardés hors des tables, quand ils ne sont pas ceux d'office. */
 	locaux?: Record<string, string>;
+	/** Carnet de grâces (graces.ts) : sur l'appareil seulement, ce fichier est sa seule copie. */
+	graces?: Grace[];
 }
 
 /** Réglages de `localStorage` mis dans le fichier ; le temps de chaque jour a sa place à part (`temps`). */
@@ -224,6 +227,7 @@ export async function exporter(): Promise<Sauvegarde> {
 		date: maintenant(),
 		tables,
 		temps: { habituel: seuilHabituel(), depart: departGarde() },
+		graces: lireGraces(),
 		locaux: Object.fromEntries(
 			LOCAUX_DU_FICHIER.map((k) => [k, lireLocal(k, '')] as const).filter(
 				(x): x is [string, string] => x[1] !== null && x[1] !== LOCAL_DU_COMPTE[x[0]]
@@ -304,6 +308,7 @@ export async function importer(s: Sauvegarde, mode: 'remplacer' | 'fusionner', r
 		}
 	);
 	importerLocaux(s, mode, retour);
+	importerGraces(s.graces, mode === 'remplacer');
 	return n;
 }
 

@@ -2,7 +2,8 @@
 
 Région par défaut : France, où, par indult, ne sont de précepte que Noël,
 l'Ascension, l'Assomption et la Toussaint (cf. calendrier papier 2026-2027,
-« Le jeûne et l'abstinence » ; référence de l'indult : voir A_FOURNIR.md).
+« Le jeûne et l'abstinence » ; indult du cardinal Caprara, 9 avril 1802,
+Moniteur universel, n° 318, 6 août 1802, p. 1301-1302).
 """
 from __future__ import annotations
 

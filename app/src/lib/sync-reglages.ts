@@ -96,6 +96,7 @@ export const LOCAL_APPAREIL = [
 	'note-attente:',
 	'marque-attente',
 	'treves',
+	'graces',
 	'confession-notes',
 	'confession-derniere',
 	'intime-de-cote:',
