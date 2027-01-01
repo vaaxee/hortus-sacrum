@@ -1,8 +1,12 @@
 <script lang="ts" module>
+	import type { Meditation } from './MeditationDuMystere.svelte';
+
 	export interface Dizaine {
 		titre: string;
 		/** Offrande et prières de fin de dizaine, déjà rendues par la page. */
 		offrande: string;
+		/** La méditation du jour, lue avant la dizaine. */
+		meditation?: Meditation;
 		fin: string;
 		/** Ce qui se lit à chaque Je vous salue, quand il a sa propre prière (louanges de la petite couronne). */
 		grains?: string[];
@@ -14,6 +18,7 @@
 	import { CADRE, CHEMIN, dessinDe, ETOILE, garderGrain, grainDit, pasDe, pasDeLaForme, ROSAIRE, type Forme } from '../chapelet.ts';
 	import { cadrage, credit, derriere, fichier, type Oeuvre } from '../illustrations.ts';
 	import { garderAllume } from '../veille.ts';
+	import MeditationDuMystere from './MeditationDuMystere.svelte';
 	import Ornement from './Ornement.svelte';
 
 	/**
@@ -137,6 +142,7 @@
 			{#if pas && pas.genre !== 'gloria'}
 				{#if dizaines[dizaine].titre}<h2>{dizaines[dizaine].titre}</h2>{/if}
 				<div class="lecture">{@html louange ?? dizaines[dizaine].offrande}</div>
+				{#if dizaines[dizaine].meditation}<MeditationDuMystere m={dizaines[dizaine].meditation} />{/if}
 			{:else}
 				<div class="lecture">{@html dizaines[dizaine].fin}</div>
 			{/if}
