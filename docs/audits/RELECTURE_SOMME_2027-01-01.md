@@ -3,6 +3,8 @@
 Lachat, Vivès, 4e éd., 1880, t. I, p. 268-539 (scan `sommetheologique01thom`, n271-n542). 80 articles, 272 pages, en deux lots
 (q. 14-18, puis q. 19-26).
 Tome II (`sommetheologique02thom`, page du scan moins 9) : q. 27-43, p. 1-320, 74 articles.
+Ensuite q. 44-49, p. 321-425, 27 articles, même méthode (105 pages, 94 signalements de la comparaison, tous du bruit des
+machines ; l'œil a relevé les fautes imprimées). Fautes évidentes corrigées d'après 1855 : `COQUILLES_SOMME_2027-01-01.md`.
 
 ## Méthode
 

@@ -36,6 +36,14 @@ describe('Bréviaire romain 2026-2027', () => {
 		expect(communs.jours).toEqual({ debut: '2026-11-29', fin: '2027-11-27' });
 	});
 
+	it('aucune lettre seule n’est un titre (lettrine « O Crux, ave », « N. » pour un nom), de toute l’année', () => {
+		const jours = readdirSync(racine).filter((f) => /^\d\d-\d\d\.json$/.test(f));
+		const textes = [...communs.paragraphes, ...jours.flatMap((f) => lire<FichierJour>(f).propres)].join('\n');
+		expect(textes.match(/^#+ \S{1,2}$/gm) ?? []).toEqual([]);
+		expect(textes).toContain('\nO Crux, ave, spes única,\n');
+		expect(textes).toContain('Orémus pro beatíssimo Papa nostro N.\n');
+	});
+
 	it('1er dimanche de l’Avent : huit heures, l’oraison « Excita » à Laudes', () => {
 		const j = jourDuBreviaire(communs, lire<FichierJour>('11-29.json'));
 		expect(j.office).toBe('Dominica I Adventus');

@@ -490,5 +490,68 @@
    "7": "Utrum Spiritui Sancto conveniat visibiliter mitti",
    "8": "Utrum nulla Persona divina mittatur nisi ab ea a qua procedit aeternaliter"
   }
+ },
+ "44": {
+  "titre": "De processione creaturarum a Deo, et de omnium entium prima causa",
+  "page_scan": 472,
+  "articles": {
+   "1": "Utrum sit necessarium omne ens esse creatum a Deo",
+   "2": "Utrum materia prima sit creata a Deo",
+   "3": "Utrum causa exemplaris sit aliquid praeter Deum",
+   "4": "Utrum Deus sit causa finalis omnium"
+  }
+ },
+ "45": {
+  "titre": "De modo emanationis rerum a primo principio",
+  "page_scan": 481,
+  "articles": {
+   "1": "Utrum creare sit ex nihilo aliquid facere",
+   "2": "Utrum Deus possit aliquid creare",
+   "3": "Utrum creatio sit aliquid in creatura",
+   "4": "Utrum creari sit proprium compositorum et subsistentium",
+   "5": "Utrum solius Dei sit creare",
+   "6": "Utrum creare sit proprium alicuius Personae",
+   "7": "Utrum in creaturis sit necesse inveniri vestigium Trinitatis",
+   "8": "Utrum creatio admisceatur in operibus naturae et artis"
+  }
+ },
+ "46": {
+  "titre": "De principio durationis rerum creatarum",
+  "page_scan": 495,
+  "articles": {
+   "1": "Utrum universitas creaturarum semper fuerit",
+   "2": "Utrum mundum incoepisse sit articulus fidei",
+   "3": "Utrum creatio rerum fuerit in principio temporis"
+  }
+ },
+ "47": {
+  "titre": "De distinctione rerum in communi",
+  "page_scan": 502,
+  "articles": {
+   "1": "Utrum rerum multitudo et distinctio sit a Deo",
+   "2": "Utrum inaequalitas rerum sit a Deo",
+   "3": "Utrum sit unus mundus tantum"
+  }
+ },
+ "48": {
+  "titre": "De distinctione rerum in speciali",
+  "page_scan": 507,
+  "articles": {
+   "1": "Utrum malum sit natura quaedam",
+   "2": "Utrum malum inveniatur in rebus",
+   "3": "Utrum malum sit in bono sicut in subiecto",
+   "4": "Utrum malum corrumpat totum bonum",
+   "5": "Utrum malum sufficienter dividatur per poenam et culpam",
+   "6": "Utrum habeat plus de ratione mali poena quam culpa"
+  }
+ },
+ "49": {
+  "titre": "De causa mali",
+  "page_scan": 516,
+  "articles": {
+   "1": "Utrum bonum possit esse causa mali",
+   "2": "Utrum summum bonum, quod est Deus, sit causa mali",
+   "3": "Utrum sit unum summum malum, quod sit causa omnis mali"
+  }
  }
 }

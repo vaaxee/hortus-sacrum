@@ -216,6 +216,8 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
     fichiers dans `/lecture/_app/` ;
   - un cache à part (`hortus-donnees`), gardé d'une version à l'autre, contient les recueils et les jours du
     Bréviaire. La page demande (`tout-garder`) de les télécharger d'avance, ~26 Mo, tant qu'il y a du réseau ;
+  - la Somme (1ᵉʳ janv.) : son index s'installe avec l'app, ses questions sont prises d'avance ensuite, comme les recueils ; un
+    appareil déjà installé garde les siennes (`reprendreDesAnciennes`, avant que l'ancienne version soit effacée) ;
   - pour le reste, le réseau est borné à 8 s.
 - **Ouverture** : elle n'attend plus la session Supabase, qui pouvait attendre jusqu'à 30 s sans réseau. La
   synchronisation ne part pas hors ligne. Le stockage persistant est demandé au navigateur.
@@ -258,8 +260,12 @@ coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'
 au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion** (même jour, branche `claude/hugueny-passion`) : `hugueny/passion-temps.json`,
 358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Saints de février et mars** (même jour, branche
 `claude/hugueny-saints-fevrier-mars`) : `hugueny/saints-fevrier-mars.json`, 633 pièces, du 1er février au 24 mars (fasc. II à IV des saints ;
-plan, § 16). **Suite** : Triduum et Pâques (fasc. VII du temps), Septuagésime, puis le reste de l'année, une PR par temps liturgique.
-Les 19 coquilles du Carême et de la Passion sont corrigées à l'écran (accord du 1er janvier 2027) ; les 16 des saints attendent : audit.
+plan, § 16). **Triduum et octave de Pâques** (même jour, branche `claude/hugueny-triduum-paques`) : `hugueny/paques-temps.json`, 497 pièces
+(fasc. VII du temps ; plan, § 17). **Septuagésime** (même jour, branche `claude/hugueny-septuagesime`) :
+`hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Suite** : le reste de l'année,
+une PR par temps liturgique.
+Les 50 coquilles des quatre premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) ; celles de la Septuagésime sont
+soumises, non corrigées : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -292,8 +298,8 @@ le test compare l'ordre et le latin à Prime du Bréviaire livré.
 ## Guéranger : latin et français remis à leur place (30 déc., branche `claude/gueranger-colonnes-melees`)
 
 Première tranche, tomes I à XI et XV (68 lectures, dont saint Alban au t. XII) : les colonnes mêlées par la lecture automatique sont relues sur
-l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections). Reste : environ 1 020 pages de ces lectures jamais relues en entier, les tomes XII
-à XIV, et les coquilles de la prose hors colonnes. À leur livraison, ajouter ces tomes à `RELUS` dans
+l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections), puis les 1 030 dernières pages, en entier (branche
+`claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Reste : neuf pages du t. XV et les tomes XII à XIV. À leur livraison, ajouter ces tomes à `RELUS` dans
 `app/src/lib/gueranger-colonnes.test.ts`. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
 
 ## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
@@ -880,7 +886,7 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     data/somme`. Les fichiers intermédiaires (R.json, V.json, LA.json, TL.json, Dsel.json, scans) sont hors dépôt : à
     régénérer avec les scripts s'ils sont perdus. App : `app/src/lib/somme.ts` (article du jour d'après le marque-page
     de l'appareil, meta `marque-somme`), `/lecture/doctrine` (latin en regard comme l'Évangile), `lec:doctrine` comptée
-    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; suite décidée jusqu'à la q. 43. Points douteux : `SOURCES_UTILISEES.md` (Somme).
+    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; suite : q. 50 et suivantes (les anges). Points douteux : `SOURCES_UTILISEES.md` (Somme).
 14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
     Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
     **Motif du jour pour chaque fin : fait (24 déc., branche `claude/carte-communion-motifs`)** : tableau approuvé dans
@@ -996,6 +1002,16 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       seulement, ni compte ni sauvegarde (`LOCAL_APPAREIL`) ; « Confession faite » efface les notes. Si un
       autre compte s'ouvre sur l'appareil, elles sont mises de côté avant même le choix (`intime.ts`), jamais emportées, et reviennent au
       premier compte quand il se reconnecte. Aucune liste de péchés n'est proposée.
+    - **Mes défunts.** Page `/profil/moi/defunts` (Profil › Moi), vide et facultative : une ligne de `db.fetes`, rubrique `defunt`, titre précédé
+      de « † », donc sur l'appareil et dans le compte comme les anniversaires (choix 2 A). Le jour de la mort, Aujourd'hui montre le nom, le temps
+      passé et deux prières (`anniversaires.ts`) ; rien les autres jours. Les rappels ne disent jamais le nom (`rappels.ts`).
+    - **Neuvaine à plusieurs.** « Prier à plusieurs », sur une neuvaine de neuf jours qui a une prière livrée, envoie un lien
+      `/neuvaine#j=…&p=…` (`neuvaine-a-plusieurs.ts`) : la prière et le premier jour, après le « # », donc jamais envoyés à un serveur ; ni titre
+      personnel, ni intention, ni nom, ni compteur. Qui l'ouvre choisit de la suivre (une dévotion personnelle, une seule par lien) ; rejointe en
+      chemin, elle garde les jours qui restent, sans manque. Dans l'app installée, le lien se colle (Dévotions › Rejoindre une neuvaine).
+    - **Carnet de grâces.** Page `/profil/moi/graces` (Profil › Moi), vide et facultative (`graces.ts`) : clé `graces` de `localStorage`, sur
+      l'appareil seulement, jamais au compte, mise de côté si un autre compte s'ouvre (`intime.ts`), mais dans le fichier de sauvegarde
+      (`Sauvegarde.graces`). Un an après, une ligne d'Aujourd'hui y ramène, sans redire le texte ; un 29 février revient le 28.
     - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
       toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
       ajout seul, lue par l'utilisateur dans le tableau de bord. Migration appliquée le 1er janv. 2027, avec son accord écrit.
@@ -1005,3 +1021,9 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
 Facultative : un ou deux jours par mois, au jour choisi, un exercice différent chaque mois dans le cadre du P. Chaignon. Un encadré
 d'Aujourd'hui l'ouvre ; jamais une ligne, jamais manquée. L'exercice de saint Jean Eudes peut se faire en heures, une par année vécue ;
 la date de naissance reste sur l'appareil. Décisions, modèle et points à savoir : `docs/conception/RECOLLECTION_DU_MOIS_2026-12-31.md`.
+
+## Propre de France (1er janv. 2027, branche `claude/propre-de-france`)
+
+Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France, sans diocèse particulier. Le moteur le calcule
+par-dessus le calendrier universel, resté intact ; l'app ne le montre pas encore, le Bréviaire devant suivre la même date. Fêtes,
+preuves, choix à confirmer et suite : `docs/conception/PROPRE_DE_FRANCE.md`.

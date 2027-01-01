@@ -84,13 +84,15 @@ def en_balisage(cellule: str) -> str:
 
     def titre(m: re.Match) -> str:
         t = re.sub(r"<[^>]+>", "", m.group(1)).strip()
-        suite = c[m.end() : m.end() + 1]
-        # même balise chez DO pour la lettrine d'une strophe (« M » + « ens jam… ») : collée au mot qui suit
-        if len(t) <= 2 and suite.isalpha():
+        # même balise chez DO pour une lettre en rouge : lettrine d'une strophe (« M » + « ens jam… », « O » + « Crux, ave »)
+        # ou « N. » tenant lieu d'un nom ; elle reste dans la ligne, avec l'espace qui la suit s'il y en a une
+        if len(t) <= 2:
             return t
         return "<br/>### " + t + "<br/>"
 
     c = TITRE.sub(titre, c)
+    # nom de mélodie que DO laisse en tête d'une hymne (« {:H-JamChristus astra:}v. Jam Christus astra… », 18 mai)
+    c = re.sub(r"\{:H-[^}]*:\}(?:v\. )?", "", c)
     c = INITIALE.sub(lambda m: m.group(1), c)
     c = CROIX.sub(lambda m: m.group(1), c)
 

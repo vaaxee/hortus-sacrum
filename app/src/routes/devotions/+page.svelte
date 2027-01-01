@@ -212,6 +212,7 @@
 	<div class="rangee administration">
 		<a class="bouton principal" href="/devotions/nouvelle">Ajouter une pratique</a>
 		<button onclick={reprendrePlan}>Reprendre le plan de l’année</button>
+		<a class="bouton" href="/neuvaine">Rejoindre une neuvaine</a>
 		<a class="bouton" href="/jardin">Mon jardin</a>
 		<a class="bouton" href="/roue">La roue symbolique</a>
 		<a class="bouton" href="/examen">L’examen particulier</a>
