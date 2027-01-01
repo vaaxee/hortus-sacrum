@@ -16,6 +16,8 @@
 		saint: ['Un rappel la veille de leur fête.', 'Jour de sa fête (l’année ne compte pas)']
 	};
 	const fetes = fetesVivantes();
+	const quand = (f: FetePerso) =>
+		[dateFr(f), depuis(f, jourCourant.date), f.rappelVeille && 'rappel la veille'].filter(Boolean).join(' · ');
 	const lignes = $derived(duProfil($fetes, cle));
 
 	let nouveau = $state<{ titre: string; date: string } | null>(null);
@@ -46,11 +48,7 @@
 		{#each lignes as f (f.id)}
 			<li>
 				<span class="nom">{f.titre}</span>
-				<span class="quand"
-					>{dateFr(f)}{#if f.annee}
-						· {depuis(f, jourCourant.date)}{/if}{#if f.rappelVeille}
-						· rappel la veille{/if}</span
-				>
+				<span class="quand">{quand(f)}</span>
 				<button class="discret" onclick={() => mettreALaCorbeille('fetes', f.id)} aria-label="Retirer {f.titre}">retirer</button>
 			</li>
 		{/each}

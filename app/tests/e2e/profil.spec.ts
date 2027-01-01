@@ -35,36 +35,43 @@ const surveiller = (page: Page) => {
 	return erreurs;
 };
 
-test('trois portes, et chaque réglage d’avant s’ouvre en deux touchers', async ({ page }) => {
-	const erreurs = surveiller(page);
-	await ouvrir(page, '/profil');
-	const portes = page.getByRole('navigation', { name: 'Profil', exact: true }).getByRole('link');
-	await expect(portes).toHaveCount(3, { timeout: 60_000 });
-	const chemins: [string, string, RegExp][] = [
-		['Moi', 'Mes sacrements', /\/profil\/moi\/sacrements$/],
-		['Moi', 'Mes saints et mes fêtes', /\/saints$/],
-		['Moi', 'Mes consécrations', /\/consecrations$/],
-		['Moi', 'Vos réponses', /\/reponses$/],
-		['Moi', 'Mon tempérament', /\/temperament$/],
-		['Mes prières', 'Choisir et ordonner', /\/programme$/],
-		['Mes prières', 'Mon année de prière', /\/historique$/],
-		['Mes prières', 'Mes couronnes', /\/couronnes$/],
-		['Mes prières', 'Imprimer', /\/imprimer$/],
-		['L’application', 'Compte et sauvegarde', /\/compte$/],
-		['L’application', 'Rappels', /\/rappels$/],
-		['L’application', 'Apparence', /\/apparence$/],
-		['L’application', 'Sans réseau', /\/sans-reseau$/],
-		['L’application', 'Corbeille', /\/corbeille$/]
-	];
-	for (const [porte, rang, adresse] of chemins) {
-		await page.goto('/profil');
-		await portes.filter({ hasText: porte }).click();
-		await page.locator('nav.rangs').getByRole('link', { name: rang }).click();
-		await expect(page).toHaveURL(adresse);
-		expect(await deborde(page)).toBeLessThanOrEqual(0);
-	}
-	expect(erreurs).toEqual([]);
-});
+const PORTES: Record<string, [string, RegExp][]> = {
+	Moi: [
+		['Mes sacrements', /\/profil\/moi\/sacrements$/],
+		['Mes saints et mes fêtes', /\/saints$/],
+		['Mes consécrations', /\/consecrations$/],
+		['Vos réponses', /\/reponses$/],
+		['Mon tempérament', /\/temperament$/]
+	],
+	'Mes prières': [
+		['Choisir et ordonner', /\/programme$/],
+		['Mon année de prière', /\/historique$/],
+		['Mes couronnes', /\/couronnes$/],
+		['Imprimer', /\/imprimer$/]
+	],
+	'L’application': [
+		['Compte et sauvegarde', /\/compte$/],
+		['Rappels', /\/rappels$/],
+		['Apparence', /\/apparence$/],
+		['Sans réseau', /\/sans-reseau$/],
+		['Corbeille', /\/corbeille$/]
+	]
+};
+for (const [porte, rangs] of Object.entries(PORTES))
+	test(`trois portes : « ${porte} » ouvre chacun de ses réglages en deux touchers`, async ({ page }) => {
+		const erreurs = surveiller(page);
+		await ouvrir(page, '/profil');
+		const portes = page.getByRole('navigation', { name: 'Profil', exact: true }).getByRole('link');
+		await expect(portes).toHaveCount(3, { timeout: 60_000 });
+		for (const [rang, adresse] of rangs) {
+			await page.goto('/profil');
+			await portes.filter({ hasText: porte }).click();
+			await page.locator('nav.rangs').getByRole('link', { name: rang }).click();
+			await expect(page).toHaveURL(adresse);
+			expect(await deborde(page)).toBeLessThanOrEqual(0);
+		}
+		expect(erreurs).toEqual([]);
+	});
 
 test('les anciens liens mènent toujours au bon endroit', async ({ page }) => {
 	await ouvrir(page, '/profil#reglages');
@@ -99,6 +106,16 @@ test('une consécration et un saint se posent et se retirent', async ({ page }) 
 	await page.goto('/profil/moi/consecrations');
 	await page.getByRole('button', { name: 'Retirer Consécration d’essai' }).click();
 	await expect(page.getByText('Consécration d’essai')).toHaveCount(0);
+
+	await page.goto('/profil/moi/saints');
+	const aimes = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Saints aimés' }) });
+	await aimes.getByRole('button', { name: 'Ajouter' }).click({ timeout: 60_000 });
+	await aimes.getByLabel('Saint', { exact: true }).fill('Saint d’essai');
+	await aimes.getByLabel('Jour de sa fête').fill('2027-03-19');
+	await aimes.getByRole('button', { name: 'Ajouter' }).click();
+	await expect(aimes.getByText('19 mars · rappel la veille')).toBeVisible();
+	await aimes.getByRole('button', { name: 'Retirer Saint d’essai' }).click();
+	await expect(aimes.getByText('Saint d’essai')).toHaveCount(0);
 });
 
 test('mon année : vide, elle accueille ; remplie, elle part de ce qui a été prié', async ({ page }) => {
