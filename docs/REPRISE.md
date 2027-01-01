@@ -817,6 +817,12 @@ Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à l
 1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
 `docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
 
+## Pensée du jour (1er janv. 2027, branche `claude/lecture-devotions`)
+
+Dans Lecture, un seul élément de la roue par jour, accordé au temps, avec son verset ; ni case ni compte. Calendrier et séries
+écartées (unicité) : `docs/conception/PENSEE_DU_JOUR_2027-01-01.md`. Elle ne lit ni ne change les réglages des roues ; `/roue` reste.
+Code : `app/src/lib/pensee.ts` ; `programme/pensee.test.ts` la vérifie contre `journee()` sur les six années livrées.
+
 ## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
 
 Choix de l'utilisateur : l'Introït du jour et les quatre antiennes à la Sainte Vierge, avec les signes de Solesmes, sans aucun son.

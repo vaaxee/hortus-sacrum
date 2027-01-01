@@ -4,6 +4,7 @@
 	import { dateDeLaPage, jourCourant } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { db, enregistrer, estModifie, restaurerOriginal } from '#lib/db.ts';
+	import PenseeDuJour from '#lib/design/PenseeDuJour.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Rosace, { type Anneau } from '#lib/design/Rosace.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -105,6 +106,8 @@
 		</p>
 		{#if date !== jourCourant.date}<p><a href="/roue">Revenir à aujourd’hui</a></p>{/if}
 	</div>
+
+	<PenseeDuJour {date} />
 
 	{#if anneaux.length}
 		<figure class="vitrail">
