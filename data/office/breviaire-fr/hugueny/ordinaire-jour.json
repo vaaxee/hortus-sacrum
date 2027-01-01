@@ -465,10 +465,10 @@
    "page": "XL"
   },
   {
-   "la_sha1": "90134aac8146",
-   "la": "℣. Orémus pro beatíssimo Papa nostro",
+   "la_sha1": "006db13e7c66",
+   "la": "℣. Orémus pro beatíssimo Papa nostro N.",
    "heure": "laudes",
-   "fr": "℣. Prions pour notre Saint Père le Pape",
+   "fr": "℣. Prions pour notre Saint Père le Pape N...",
    "page": "XL"
   },
   {
@@ -479,10 +479,10 @@
    "page": "XL"
   },
   {
-   "la_sha1": "8d7cd8efc152",
-   "la": "℣. Orémus et pro Antístite nostro",
+   "la_sha1": "602e0f89107e",
+   "la": "℣. Orémus et pro Antístite nostro N.",
    "heure": "laudes",
-   "fr": "℣. Prions aussi pour notre évêque",
+   "fr": "℣. Prions aussi pour notre évêque N.",
    "page": "XL"
   },
   {
@@ -689,17 +689,10 @@
    "page": "XLIII"
   },
   {
-   "la_sha1": "8a5316887eec",
-   "la": "A cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis: et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto",
+   "la_sha1": "42eb766c0d3f",
+   "la": "A cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis: et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto N. et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte.",
    "heure": "laudes",
-   "fr": "De tout péril du corps et de l'esprit, nous vous le demandons, Seigneur, défendez-nous ; et par l'intercession de la bienheureuse et glorieuse Marie Mère de Dieu, et toujours Vierge, et aussi du Bienheureux Joseph, des Bienheureux Pierre et Paul vos Apôtres, du Bienheureux",
-   "page": "XLIII"
-  },
-  {
-   "la_sha1": "5a69a59e24f4",
-   "la": "et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte.",
-   "heure": "laudes",
-   "fr": "et de tous les Saints, accordez-nous, dans votre bienveillance, le salut et la paix, afin que toute erreur et toute opposition étant supprimées, votre Église vous serve en sécurité et liberté.",
+   "fr": "De tout péril du corps et de l'esprit, nous vous le demandons, Seigneur, défendez-nous ; et par l'intercession de la bienheureuse et glorieuse Marie Mère de Dieu, et toujours Vierge, et aussi du Bienheureux Joseph, des Bienheureux Pierre et Paul vos Apôtres, du Bienheureux N... et de tous les Saints, accordez-nous, dans votre bienveillance, le salut et la paix, afin que toute erreur et toute opposition étant supprimées, votre Église vous serve en sécurité et liberté.",
    "page": "XLIII-XLIV"
   },
   {
@@ -2105,12 +2098,11 @@
    "page": "LXXXVIII"
   },
   {
-   "la_sha1": "b4979016870f",
-   "la": "Crux, ave, spes única,\nHoc Passiónis témpore\nPiis adáuge grátiam,\nReísque dele crímina.",
+   "la_sha1": "18ee00110c42",
+   "la": "O Crux, ave, spes única,\nHoc Passiónis témpore\nPiis adáuge grátiam,\nReísque dele crímina.",
    "heure": "vêpres",
    "fr": "O Croix, salut, espoir unique\nen ce saint temps de la Passion,\ndes pieux, augmente la grâce,\ndes coupables, efface les fautes.",
-   "page": "LXXXVIII",
-   "note": "le latin livré met « O » à part, sur la ligne d'avant"
+   "page": "LXXXVIII"
   },
   {
    "la_sha1": "f8fa3101a448",
@@ -2176,12 +2168,11 @@
    "page": "XC"
   },
   {
-   "la_sha1": "ef9ea25dafd1",
-   "la": "vera cæli víctima,\nSubjécta cui sunt tártara,\nSolúta mortis víncula,\nRecépta vitæ prǽmia.",
+   "la_sha1": "ec5527697e60",
+   "la": "O vera cæli víctima,\nSubjécta cui sunt tártara,\nSolúta mortis víncula,\nRecépta vitæ prǽmia.",
    "heure": "vêpres",
    "fr": "O vraie victime du ciel\nà qui les enfers sont soumis,\nqui brise les liens de la mort\net nous vaut le prix de la vie.",
-   "page": "XC",
-   "note": "le latin livré met « O » à part, sur la ligne d'avant"
+   "page": "XC"
   },
   {
    "la_sha1": "a219c0fcb90a",
@@ -2303,10 +2294,10 @@
    "page": "XCIII"
   },
   {
-   "la_sha1": "90134aac8146",
-   "la": "℣. Orémus pro beatíssimo Papa nostro",
+   "la_sha1": "006db13e7c66",
+   "la": "℣. Orémus pro beatíssimo Papa nostro N.",
    "heure": "vêpres",
-   "fr": "℣. Prions pour notre bienheureux Pape",
+   "fr": "℣. Prions pour notre bienheureux Pape N...",
    "page": "XCIII"
   },
   {
@@ -2317,10 +2308,10 @@
    "page": "XCIII-XCIV"
   },
   {
-   "la_sha1": "8d7cd8efc152",
-   "la": "℣. Orémus et pro Antístite nostro",
+   "la_sha1": "602e0f89107e",
+   "la": "℣. Orémus et pro Antístite nostro N.",
    "heure": "vêpres",
-   "fr": "℣. Prions aussi pour notre évêque",
+   "fr": "℣. Prions aussi pour notre évêque N..",
    "page": "XCIV"
   },
   {
@@ -2541,17 +2532,10 @@
    "page": "XCVI"
   },
   {
-   "la_sha1": "8a5316887eec",
-   "la": "A cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis: et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto",
+   "la_sha1": "42eb766c0d3f",
+   "la": "A cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis: et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto N. et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte.",
    "heure": "vêpres",
-   "fr": "De tous les périls de l'âme et du corps, défendez-nous, Seigneur, nous vous le demandons ; et par l'intercession de la bienheureuse et glorieuse Vierge Marie, et du bienheureux Joseph et de vos bienheureux apôtres Pierre et Paul et du bienheureux",
-   "page": "XCVI"
-  },
-  {
-   "la_sha1": "5a69a59e24f4",
-   "la": "et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte.",
-   "heure": "vêpres",
-   "fr": "et de tous les Saints, accordez-nous, dans votre bonté, le salut et la paix, afin que toutes les oppositions et toutes les erreurs, étant détruites, votre Église vous serve en sécurité et liberté.",
+   "fr": "De tous les périls de l'âme et du corps, défendez-nous, Seigneur, nous vous le demandons ; et par l'intercession de la bienheureuse et glorieuse Vierge Marie, et du bienheureux Joseph et de vos bienheureux apôtres Pierre et Paul et du bienheureux N... et de tous les Saints, accordez-nous, dans votre bonté, le salut et la paix, afin que toutes les oppositions et toutes les erreurs, étant détruites, votre Église vous serve en sécurité et liberté.",
    "page": "XCVI-XCVII"
   },
   {
