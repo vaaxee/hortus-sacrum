@@ -4,6 +4,7 @@
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import Badge from '#lib/Badge.svelte';
+	import { lirePratique, suitLeJardin } from '#lib/jardin.ts';
 	import {
 		creer,
 		db,
@@ -34,7 +35,7 @@
 	const pratique = vivantSelon(
 		() => {
 			const k = id;
-			return () => db.pratiques.get(k);
+			return () => lirePratique(k);
 		},
 		undefined as Pratique | undefined
 	);
@@ -197,7 +198,7 @@
 				</p>
 			{/if}
 
-			{#if e?.manquees.length}
+			{#if e?.manquees.length && !suitLeJardin(id)}
 				<div class="alerte epreuve" role="status">
 					<p>
 						<strong>Série interrompue.</strong>
@@ -216,7 +217,7 @@
 				</div>
 			{/if}
 
-			{#if e?.phase === 'non_commencee'}
+			{#if e?.phase === 'non_commencee' && !suitLeJardin(id)}
 				<div class="alerte" role="status">
 					<p>
 						<strong>Série ouverte le {jourCourt(e.serie[0].date)}, pas commencée.</strong>
@@ -287,19 +288,21 @@
 				</p>
 			{/if}
 
-			<div class="rangee actions">
-				<button class="principal" onclick={modifier}>Modifier</button>
-				<button onclick={copier}>Dupliquer</button>
-				<button onclick={() => enregistrer('pratiques', { ...p, active: !p.active })}>{p.active ? 'Masquer' : 'Afficher'}</button>
-				{#if estModifie(p)}<button onclick={() => restaurerOriginal('pratiques', id)}>Restaurer l’original</button>{/if}
-				{#if !p.supprimeLe}
-					<button class="danger" onclick={jeter}>Mettre à la corbeille</button>
-				{:else if aSupprimer}
-					<button class="danger" onclick={effacer}>Confirmer la suppression</button>
-				{:else}
-					<button class="discret" onclick={() => (aSupprimer = true)}>Supprimer pour de bon</button>
-				{/if}
-			</div>
+			{#if suitLeJardin(id)}
+				<p class="petit">Ces jours suivent la date de votre consécration. Ils se règlent dans <a href="/jardin">Mon jardin</a>.</p>
+			{:else}<div class="rangee actions">
+					<button class="principal" onclick={modifier}>Modifier</button>
+					<button onclick={copier}>Dupliquer</button>
+					<button onclick={() => enregistrer('pratiques', { ...p, active: !p.active })}>{p.active ? 'Masquer' : 'Afficher'}</button>
+					{#if estModifie(p)}<button onclick={() => restaurerOriginal('pratiques', id)}>Restaurer l’original</button>{/if}
+					{#if !p.supprimeLe}
+						<button class="danger" onclick={jeter}>Mettre à la corbeille</button>
+					{:else if aSupprimer}
+						<button class="danger" onclick={effacer}>Confirmer la suppression</button>
+					{:else}
+						<button class="discret" onclick={() => (aSupprimer = true)}>Supprimer pour de bon</button>
+					{/if}
+				</div>{/if}
 		{/if}
 	</div>
 </main>

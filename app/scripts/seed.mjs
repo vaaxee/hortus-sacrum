@@ -37,6 +37,8 @@ compact(join(racine, 'data', 'programme', 'dimensions.json'), join(cible, 'progr
 compact(join(racine, 'data', 'programme', 'cycles.json'), join(cible, 'programme', 'cycles.json'));
 // cartes de communion : renvois vers les textes livrés (app/src/lib/communion.ts)
 compact(join(racine, 'data', 'programme', 'communion.json'), join(cible, 'programme', 'communion.json'));
+// « Mon jardin » : renvois vers les lectures du premier tour (app/src/routes/jardin)
+compact(join(racine, 'data', 'programme', 'jardin.json'), join(cible, 'programme', 'jardin.json'));
 // illustrations anciennes (engine/illustrations/construire.py ; app/src/lib/illustrations.ts)
 compact(join(racine, 'data', 'programme', 'illustrations.json'), join(cible, 'programme', 'illustrations.json'));
 // habit propre des grandes fêtes (maquette ; app/src/lib/habits.ts)

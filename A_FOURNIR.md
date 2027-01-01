@@ -595,6 +595,11 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   seules, faute d'un livre dont les droits soient sûrs. Piste : feuillets Desclée datés, ou l'avis de l'éditeur.
 - Les jours sans partition (Marie Reine, S. Pie X, vigile de la Pentecôte, Cœur Immaculé : 23 sur 2 179 de 2025 à 2031), l'app ne montre pas le bouton « Partition ».
 
+## Mon jardin : lectures des tours 2 et 3 (1er janv. 2027)
+
+À choisir : soixante-douze lectures anciennes, une par mois, selon la voie de l'année (`docs/conception/JARDIN_SPIRALE_2026-12-31.md` § 5).
+En attendant, la page n'en affiche pas pour ces années et garde celles du premier tour.
+
 ## Chapelet de chaque jour : méditations manquantes (31 déc. 2026)
 
 Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1955) cherchés, non trouvés ; en attendant, ces jours-là prennent *La Rose mystique effeuillée*, 1862 (choix 2 B de l'utilisateur).

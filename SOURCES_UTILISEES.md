@@ -529,6 +529,14 @@ Pages de chaque pièce, passages douteux et textes laissés : `docs/audits/MANUE
 | Hymne *Adoro te* (`lefebvre1870:hymne-adoro-te`), **nouvelle** | R. P. Al. Lefebvre, S. J., La science de bien mourir, manuel de l’Association de la Bonne Mort (établie dans l’église du Jésus, à Paris, et agrégée à la congrégation primaire de Rome), IIe partie, « Prières spéciales à l’usage des associés », 5e éd., Paris, Librairie Saint-Germain-des-Prés, 1870 (lettre d’approbation du cardinal Gousset, archevêque de Reims) | 422-423 | https://archive.org/details/lasciencedebienm00lefeuoft |
 | Prières de la journée, messes pour chaque jour de la semaine et leurs prières, hommages à la Passion, prières pour les agonisants et les pécheurs, cinq chemins de croix, rosaires, joies, douleurs et allégresses de Marie (`precieuxsang1890:*`, 126 pièces), **nouvelles** | [Sœurs adoratrices du Précieux-Sang], Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus, Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889 | 142-615 | https://archive.org/details/cihm_92923 |
 
+## Mon jardin (1er janvier 2027, citations courtes, lues sur l'image)
+
+| Citation | Ouvrage | Page | Lien |
+|---|---|---|---|
+| Renouvellement de chaque année ; Marie, arbre de vie ; médiatrice d'intercession et médiateur de rédemption | Montfort, Traité de la vraie dévotion à la Sainte-Vierge, Paris, Gaume frères, 1843 | 181 ; 172 ; 65 | même PDF que `montfort:preparation-consecration` |
+| Les trois tours : « plantée », « croître et fleurir », « porte son fruit » | Montfort, Le Secret de Marie dévoilé à l'âme pieuse, « Arbre de vie », Montréal et Saint-Hyacinthe, sans date ; Imprimatur : † Eduardus Car. [Fabre], archevêque de Montréal (entre 1888 et 1896, déduit) | 38 | https://archive.org/details/cihm_35708 |
+| Les trois voies | Tanquerey, Précis de théologie ascétique et mystique, 10e éd., Desclée, 1923-1924, n° 340-343 | 228-229 | https://archive.org/details/precisdetheologi0000tanq |
+
 ## La messe du dimanche : références des lectures (1er janvier 2027)
 
 - Épître et évangile : *Missale Romanum*, état de 1954, lu dans Divinum Officium (`web/www/missa`, commit `454a86ea`). Seules les références
