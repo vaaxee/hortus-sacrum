@@ -62,3 +62,15 @@ test('à l’impression : ni bouton, ni langue repliée', async ({ page }) => {
 	await expect(page.getByText('Angelus Domini nuntiavit')).toBeHidden();
 	await expect(page.getByText('annonça à Marie').first()).toBeVisible();
 });
+
+test('l’invocation du soir : le français, et le latin de l’Enchiridion sous le bouton', async ({ page }) => {
+	await page.goto('/pratique/' + encodeURIComponent('prog:priere-du-soir') + '?date=2027-01-13');
+	const francais = page.getByText('rendez mon cœur semblable au vôtre');
+	const latin = page.getByText('Iesu, mitis et humilis corde, fac cor nostrum secundum Cor tuum.');
+	await expect(francais).toBeVisible({ timeout: 60_000 });
+	await expect(latin).toBeHidden();
+	// son bouton est le premier avant l'invocation
+	await francais.locator('xpath=preceding::button[normalize-space(.)="Latin"][1]').click();
+	await expect(latin).toBeVisible();
+	await expect(francais).toBeVisible();
+});
