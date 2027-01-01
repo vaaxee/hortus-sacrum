@@ -845,7 +845,8 @@
    "heure": "matines",
    "fr": "Voilà bien l'heure dont Jésus, au moment de changer l'eau en vin, avait dit à sa Mère : Qu'importe, femme, à moi et à toi ? mon heure n'est pas encore venue. Il avait donc prédit cette heure, qui n'était pas encore venue, dans laquelle, sur le point de mourir, il devait reconnaître celle dont il avait reçu sa vie mortelle. A Cana, au moment de faire des œuvres divines, il repoussait comme inconnue celle qui était mère non de la divinité mais de l'infirmité ; mais maintenant qu'il souffre en homme, son affection humaine recommande celle dont il avait été fait homme. C'est une leçon de morale qui est ici insinuée. Il fait ce qu'il nous recommande de faire, et par son exemple, en bon maître, il a instruit ses ministres du soin que des fils pieux doivent prendre de leurs parents, comme si ce bois auquel étaient cloués les membres du mourant avaient été aussi la chaire du Maître enseignant.",
    "page": "175",
-   "source": "t6"
+   "source": "t6",
+   "lecture": "« ce bois […] avaient été » : ainsi imprimé (p. 176)"
   },
   {
    "la_sha1": "1ee69c846507",
@@ -2939,6 +2940,15 @@
    "page": "137",
    "source": "t6",
    "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f5073d081541",
+   "la": "℣. Inténde ánimæ meæ, et líbera eam: propter inimícos meos éripe me.",
+   "heure": "matines",
+   "fr": "℣. Pensez à mon âme et délivrez-la ; à cause de mes ennemis, intervenez pour me délivrer.",
+   "page": "108",
+   "source": "t6",
+   "apres": "* Quóniam tríbulor, exáudi me, Dómine, Deus meus."
   }
  ]
 }
