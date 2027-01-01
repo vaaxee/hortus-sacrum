@@ -3,6 +3,7 @@
  * rien n'est lu en base ni stocké ; le contexte apporte le jour liturgique, les pratiques (plan et roues) et, pour
  * couper les pages hôtes aux points d'insertion, le corps des textes.
  */
+import { appliquerChoix, planEcarte } from '../choix.ts';
 import { priereDuSaint } from '../gertrude.ts';
 import { occurrenceDu } from '../pratiques.ts';
 import { elementDu, pas } from '../roues-calcul.ts';
@@ -157,6 +158,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 					...(s.extrait && { extrait: s.extrait }),
 					...(s.extrait?.rang_du_jour && { rang }),
 					...(s.offrandes && { offrandes: s.offrandes }),
+					...(s.meditation && { meditation: s.meditation }),
 					...(s.suite && { suite: true })
 				};
 				if (!s.coupures?.length) {
@@ -189,7 +191,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 	}
 
 	// 1. entrées du jour
-	const entrees = appliquerReglages(programme.entrees, ctx.reglages);
+	const entrees = appliquerReglages(programme.entrees, appliquerChoix(ctx.reglages, ctx.reponses));
 	const parId = new Map(entrees.map((e) => [e.id, e]));
 	const actives = entrees.filter((e) => vaut(e.quand, j));
 
@@ -286,7 +288,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 		const o = occurrenceDu(p, date);
 		if (!o) continue;
 		const cle = cleDuPlan(p.id);
-		if (vus.has(cle)) continue;
+		if (vus.has(cle) || planEcarte(p.id, ctx.reponses)) continue;
 		vus.add(cle);
 		const regle = programme.plan[cle];
 		const compteur = o.total ? ` — ${o.rang}/${o.total}` : '';

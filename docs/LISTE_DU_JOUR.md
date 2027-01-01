@@ -74,8 +74,8 @@ les litanies de la sainte Vierge chaque jour à la fin de la petite couronne. Ro
 | Mardi | Ange gardien, sainte Face, sainte Face tirée de l'Écriture |
 | Mercredi | saint Joseph |
 | Jeudi | en janvier, saint Nom ; sinon Saint-Sacrement, saint Nom |
-| Vendredi | Sacré-Cœur, Sept Douleurs, Passion, Sept Douleurs (Lefebvre) |
-| Samedi | Notre-Dame des Sept Douleurs |
+| Vendredi | Sacré-Cœur, Passion : une semaine sur deux (décision du 31 déc.) |
+| Samedi | Notre-Dame des Sept Douleurs : celles du *Jardin*, celles de Lefebvre, une semaine sur deux (décision du 31 déc.) |
 
 **La fête l'emporte sur la semaine, le temps donne le ton** (décision du 31 déc., tableaux et sources :
 `docs/audits/COHERENCE_DES_JOURS_2026-12-31.md`) : chaque fête de première classe a ses litanies ; au temps pascal, le vendredi dit

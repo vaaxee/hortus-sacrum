@@ -53,6 +53,18 @@ test('la journée s’ouvre sans attendre toutes les prières ; leur liste, elle
 	await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible();
 });
 
+test('la suite des prières ne part qu’une fois l’accueil à l’écran : elle ne retient pas l’attente', async ({ page }) => {
+	await sansAccueil(page);
+	const enAttente: boolean[] = [];
+	await page.route('**/data/prieres/textes/suite-*.json', async (r) => {
+		enAttente.push(await page.evaluate(() => !!document.getElementById('attente')));
+		await r.continue();
+	});
+	await page.goto('/');
+	await expect.poll(() => enAttente.length, { timeout: 60_000 }).toBeGreaterThan(0);
+	expect(enAttente).not.toContain(true);
+});
+
 test('livret coupé au premier lancement : l’app le dit, et « Réessayer » reprend tout du début', async ({ page }) => {
 	await sansAccueil(page);
 	let coupe = true;
@@ -99,24 +111,20 @@ test.describe('iPhone', () => {
 			for (const nom of ['Continuer quand même', 'J’ai déjà un compte', 'Plus tard'])
 				await expect(page.getByRole('button', { name: nom })).toBeInViewport({ ratio: 1 });
 			await bouton.click();
-			await expect(page.getByText('1 sur 7', { exact: true })).toBeVisible();
+			await expect(page.getByText('1 sur 4', { exact: true })).toBeVisible();
 		});
 });
 
 test('« Votre journée » et la liste du jour donnent le même compte', async ({ page }) => {
 	await page.clock.setFixedTime(new Date('2027-02-25T09:00:00+01:00'));
 	await page.goto('/');
-	const ecran = page.getByRole('dialog', { name: 'Première ouverture' }).locator('.pas:not([inert])');
-	await ecran.getByRole('button', { name: 'Commencer' }).click({ timeout: 90_000 });
-	for (let i = 1; i <= 7; i++) {
-		await expect(page.getByText(`${i} sur 7`, { exact: true })).toBeVisible();
-		await ecran.getByRole('button', { name: 'Passer' }).click();
-	}
-	const phrase = await ecran.getByText('et les lectures du jour').innerText();
-	const annonce = /La liste compte (\d+) lignes à cocher/.exec(phrase)![1];
-	await ecran.getByRole('button', { name: 'Continuer' }).click();
-	await ecran.getByRole('button', { name: 'Continuer sans compte' }).click();
-	await ecran.getByRole('button', { name: 'Entrer au jardin' }).click();
+	const parcours = page.getByRole('dialog', { name: 'Première ouverture' });
+	await parcours.getByRole('button', { name: 'Commencer' }).click({ timeout: 90_000 });
+	await parcours.getByRole('radio', { name: /^Tout/ }).check();
+	await parcours.getByRole('button', { name: 'Garder ainsi' }).click();
+	const phrase = await parcours.getByText('avec les lectures').innerText();
+	const annonce = /(\d+) lignes à cocher/.exec(phrase)![1];
+	await parcours.getByRole('button', { name: 'Entrer au jardin' }).click();
 	await expect(page.locator('.bilan > summary')).toContainText(`0 / ${annonce}`);
 });
 
@@ -157,7 +165,7 @@ test('le Profil dit quand tout est téléchargé', async ({ page }) => {
 	test.setTimeout(150_000);
 	const erreurs = surveiller(page);
 	await sansAccueil(page);
-	await page.goto('/profil');
+	await page.goto('/profil/application/sans-reseau');
 	const etat = page.locator('[data-test="hors-ligne"]');
 	await expect(etat).toBeVisible({ timeout: 60_000 });
 	await expect(etat).toHaveText(/Tout est sur cet appareil/, { timeout: 120_000 });

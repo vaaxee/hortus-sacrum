@@ -19,9 +19,21 @@ Aucun texte n'a changé. Chaque texte est dans un lot et un seul, la liste garde
 « jour » est la même (un jour sur trois de 2026-2027 et de 2027-2028, `programme/lots.test.ts`). Appareil connecté : la synchronisation
 attend tous les textes ; réseau coupé entre les deux temps, tout reprend au retour (`sync.test.ts`).
 
-Reste avant l'accueil : deux années de calendrier (0,77 Mo), les polices (0,2 Mo), le code.
-
 ## 2. Images : laissées telles quelles
 
 Échantillon de 60 images sur 1 074, recomprimées : WebP 75 à 85 ne gagne rien ou alourdit ; AVIF 60, environ 5 à 7 % ; AVIF 50, 27 à 36 %, mais
 la ressemblance (SSIM) tombe à 0,87 dans les pires cas. Elles sont déjà au bon réglage : aucune n'est refaite.
+
+## 3. Calendrier sans le martyrologe
+
+Le martyrologe faisait 85 % des fichiers du calendrier, et ses éloges se répétaient d'une année à l'autre. Ils sont maintenant rangés à
+part, un fichier par mois, chaque éloge écrit une fois ; `jourDu` les remet à leur place. Même méthode de mesure, deux passes :
+
+| | Avant (textes en deux temps) | Après |
+|---|---|---|
+| Accueil prêt | 15,1 et 15,1 s | 11,6 et 11,6 s |
+| Téléchargé avant l'accueil | 2,36 Mo | 1,63 Mo |
+| Une année (compressée) | 0,39 Mo | 0,05 Mo, et 0,03 Mo par mois d'éloges |
+| Six années (non compressées) | 11,1 Mo | 4,6 Mo |
+
+Chaque jour des six années est relu mot pour mot contre `data/calendar` (`calendrier.test.ts`).

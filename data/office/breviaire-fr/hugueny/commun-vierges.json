@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français lu sur l'image par deux lectures de machine (Tesseract sur l'image à 300 points par pouce, et texte du PDF), comparées mot à mot ; désaccords, lettrines et raccords de page tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "abreges": "La dernière strophe d'une hymne est donnée seule, et une autre fois avec la doxologie qui la suit dans le livre, car la doxologie change avec le temps. L'« Ainsi soit-il » qui la suit est la pièce « Amen » de l'Ordinaire. Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre (« Soyez. »), est rendue par la partie entière après l'étoile, comme en latin.",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne, le Commun la donnant une fois pour toutes. « page » entre crochets : pagination propre du Commun des saints.",
@@ -786,7 +785,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu qui parmi les autres miracles de votre puissance, avez donné au sexe faible, la victoire du martyre, accordez-nous miséricordieusement, que fêtant la naissance au ciel de la bienheureuse N... votre Vierge et Martyre, nous nous servions de ses exemples pour monter vers vous.",
    "page": "[172]",
-   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »"
+   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Martine"
+    ]
+   ]
   },
   {
    "la_sha1": "3460f947fcd9",
@@ -794,7 +799,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu qui parmi les autres miracles de votre puissance, avez donné au sexe faible, la victoire du martyre, accordez-nous miséricordieusement, que fêtant la naissance au ciel de la bienheureuse N... votre Vierge et Martyre, nous nous servions de ses exemples pour monter vers vous.",
    "page": "[172]",
-   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »"
+   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Agathe"
+    ]
+   ]
   },
   {
    "la_sha1": "1357faa648ec",
@@ -802,7 +813,13 @@
    "heure": "laudes, vêpres",
    "fr": "O Dieu qui parmi les autres miracles de votre puissance, avez donné au sexe faible, la victoire du martyre, accordez-nous miséricordieusement, que fêtant la naissance au ciel de la bienheureuse N... votre Vierge et Martyre, nous nous servions de ses exemples pour monter vers vous.",
    "page": "[172]",
-   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »"
+   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Apolline"
+    ]
+   ]
   },
   {
    "la_sha1": "7441be48f702",
@@ -810,7 +827,13 @@
    "heure": "laudes, vêpres",
    "fr": "O Dieu qui parmi les autres miracles de votre puissance, avez donné au sexe faible, la victoire du martyre, accordez-nous miséricordieusement, que fêtant la naissance au ciel de la bienheureuse N. votre Martyre, nous nous servions de ses exemples pour monter vers vous.",
    "page": "[190]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Sabine"
+    ]
+   ]
   },
   {
    "la_sha1": "d32816d63b82",
@@ -818,7 +841,13 @@
    "heure": "laudes, vêpres",
    "fr": "O Dieu qui parmi les autres miracles de votre puissance, avez donné au sexe faible, la victoire du martyre, accordez-nous miséricordieusement, que fêtant la naissance au ciel de la bienheureuse N... votre Vierge et Martyre, nous nous servions de ses exemples pour monter vers vous.",
    "page": "[172]",
-   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »"
+   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Barbe"
+    ]
+   ]
   },
   {
    "la_sha1": "e6488262acf8",
@@ -826,7 +855,13 @@
    "heure": "laudes, vêpres",
    "fr": "Qu'indulgence nous soit donnée, nous vous le demandons, Seigneur, par l'imploration de la bienheureuse N., Vierge et Martyre, qui vous a toujours été agréable par le mérite de la chasteté et la proclamation de votre puissance.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Émérentienne"
+    ]
+   ]
   },
   {
    "la_sha1": "25dd226ffe91",
@@ -834,7 +869,13 @@
    "heure": "laudes, vêpres",
    "fr": "Qu'indulgence nous soit donnée, nous vous le demandons, Seigneur, par l'imploration de la bienheureuse N., Vierge et Martyre, qui vous a toujours été agréable par le mérite de la chasteté et la proclamation de votre puissance.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Dorothée"
+    ]
+   ]
   },
   {
    "la_sha1": "3663869479f7",
@@ -842,7 +883,13 @@
    "heure": "laudes, vêpres",
    "fr": "Qu'indulgence nous soit donnée, nous vous le demandons, Seigneur, par l'imploration de la bienheureuse N., Vierge et Martyre, qui vous a toujours été agréable par le mérite de la chasteté et la proclamation de votre puissance.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Marguerite"
+    ]
+   ]
   },
   {
    "la_sha1": "a61cf263ab80",
@@ -850,7 +897,13 @@
    "heure": "laudes, vêpres",
    "fr": "Qu'indulgence nous soit donnée, nous vous le demandons, Seigneur, par l'imploration de la bienheureuse N., Vierge et Martyre, qui vous a toujours été agréable par le mérite de la chasteté et la proclamation de votre puissance.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Christine"
+    ]
+   ]
   },
   {
    "la_sha1": "ae1e4d172b16",
@@ -858,7 +911,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Exaucez-nous, ô Dieu notre Sauveur, en sorte que tout en nous donnant la joie, la fête de la bienheureuse N. votre Martyre, nous instruise par le sentiment d'une pieuse dévotion.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »"
+   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Praxède"
+    ]
+   ]
   },
   {
    "la_sha1": "1f6782b1a810",
@@ -866,7 +925,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Exaucez-nous, ô Dieu notre Sauveur, en sorte que tout en nous donnant la joie, la fête de la bienheureuse N. votre Martyre, nous instruise par le sentiment d'une pieuse dévotion.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »"
+   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Marthe"
+    ]
+   ]
   },
   {
    "la_sha1": "b0648467d74e",
@@ -874,7 +939,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Exaucez-nous, ô Dieu notre Sauveur, en sorte que tout en nous donnant la joie, la fête de la bienheureuse N. votre Martyre, nous instruise par le sentiment d'une pieuse dévotion.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »"
+   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Claire"
+    ]
+   ]
   },
   {
    "la_sha1": "14d855f346e1",
@@ -882,7 +953,13 @@
    "heure": "laudes",
    "fr": "Exaucez-nous, ô Dieu notre Sauveur, en sorte que tout en nous donnant la joie, la fête de la bienheureuse N. votre Martyre, nous instruise par le sentiment d'une pieuse dévotion.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »"
+   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Pudentienne"
+    ]
+   ]
   },
   {
    "la_sha1": "a2bb54f442a1",
@@ -890,7 +967,13 @@
    "heure": "laudes, vêpres",
    "fr": "Exaucez-nous, ô Dieu notre Sauveur, en sorte que tout en nous donnant la joie, la fête de la bienheureuse N. votre Martyre, nous instruise par le sentiment d'une pieuse dévotion.",
    "page": "[172]",
-   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »"
+   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Pétronille"
+    ]
+   ]
   },
   {
    "la_sha1": "dec664f9c735",
@@ -919,7 +1002,13 @@
    "heure": "laudes, vêpres",
    "fr": "Accordez à notre demande, Seigneur notre Dieu, la grâce de vénérer avec une constante dévotion, les triomphes de vos saintes Vierges et Martyres, N. et N., afin que ne pouvant les célébrer avec un cœur digne d'elles, nous les poursuivions du moins, de nos humbles hommages.",
    "page": "[173]",
-   "note": "le livre met « N. et N. » à la place des noms"
+   "note": "le livre met « N. et N. » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N. et N.",
+     "Ursule et ses Compagnes"
+    ]
+   ]
   },
   {
    "la_sha1": "2648124c6579",
@@ -1640,7 +1729,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Accordez à notre demande, Seigneur notre Dieu, la grâce de vénérer les triomphes de vos saintes Martyres N... et N... avec une constante dévotion, en sorte que ne pouvant les célébrer avec un cœur digne d'elles, nous les poursuivions de nos humbles hommages.",
    "page": "[190]",
-   "note": "le livre met « N... et N... » à la place des noms"
+   "note": "le livre met « N... et N... » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Perpétue et Félicité"
+    ]
+   ]
   },
   {
    "la_sha1": "ad6b37166efc",
@@ -3026,7 +3121,17 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Anaclet"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "5d72075857d5",
@@ -3034,7 +3139,17 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Zéphyrin"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "523c7cfccbb3",
@@ -3042,7 +3157,17 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Lin"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "6ae257ed2f25",
@@ -3050,7 +3175,17 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Évariste"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "b65bf715b8cd",
@@ -3058,7 +3193,17 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Martin"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "cafc44afcb01",
@@ -3066,7 +3211,17 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Clément"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "9c3474506982",
@@ -3074,7 +3229,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Télesphore"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "52617763edc0",
@@ -3082,7 +3247,17 @@
    "heure": "laudes",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Hygin"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "c95928478e68",
@@ -3090,7 +3265,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Lucius"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "b0ca79f6ea06",
@@ -3098,7 +3283,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Anicet"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "6d556e2a4ed7",
@@ -3106,7 +3301,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Éleuthère"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "a128d6fb67b8",
@@ -3114,7 +3319,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Félix"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "6b51023434f0",
@@ -3122,7 +3337,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Silvère"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "684d2e97ca70",
@@ -3130,7 +3355,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Pie"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "18239c2ed717",
@@ -3138,7 +3373,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Étienne"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "6a19ea4451fe",
@@ -3146,7 +3391,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Pontien"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "4578d1280e8f",
@@ -3154,7 +3409,17 @@
    "heure": "laudes, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »"
+   "note": "le livre met « N. » à la place du nom et, entre parenthèses, « (votre martyr et) »",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Melchiade"
+    ],
+    [
+     "(votre martyr et) ",
+     "votre martyr et "
+    ]
+   ]
   },
   {
    "la_sha1": "f77dc68757ce",
@@ -3162,7 +3427,17 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom ; les mots entre parenthèses, « (votre martyr et) », sont pour un pape martyr"
+   "note": "le livre met « N. » à la place du nom ; les mots entre parenthèses, « (votre martyr et) », sont pour un pape martyr",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Léon"
+    ],
+    [
+     "(votre martyr et) ",
+     ""
+    ]
+   ]
   },
   {
    "la_sha1": "b08f5a9ce308",
@@ -3170,7 +3445,17 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Pasteur éternel, veillez avec bonté sur votre troupeau : assurez-lui une protection constante par saint N. (votre martyr et) Souverain Pontife à qui vous avez donné d'être pasteur de toute l'Église.",
    "page": "[289]",
-   "note": "le livre met « N. » à la place du nom ; les mots entre parenthèses, « (votre martyr et) », sont pour un pape martyr"
+   "note": "le livre met « N. » à la place du nom ; les mots entre parenthèses, « (votre martyr et) », sont pour un pape martyr",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Damase"
+    ],
+    [
+     "(votre martyr et) ",
+     ""
+    ]
+   ]
   },
   {
    "la_sha1": "758682c45b28",
@@ -3248,7 +3533,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] Louons notre Dieu * En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Françoise."
+    ]
+   ]
   },
   {
    "la_sha1": "a38c94eba4b9",
@@ -3256,7 +3547,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] Louons notre Dieu * En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Marguerite."
+    ]
+   ]
   },
   {
    "la_sha1": "ad64987fe9f2",
@@ -3264,7 +3561,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] Louons notre Dieu * En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Anne."
+    ]
+   ]
   },
   {
    "la_sha1": "d0524072400c",
@@ -3272,7 +3575,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] Louons notre Dieu * En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Brigitte."
+    ]
+   ]
   },
   {
    "la_sha1": "b11015451848",
@@ -3280,7 +3589,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] Louons notre Dieu * En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Hedwige."
+    ]
+   ]
   },
   {
    "la_sha1": "e3cbdb97c22c",
@@ -3288,7 +3603,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] Louons notre Dieu * En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Élisabeth."
+    ]
+   ]
   },
   {
    "la_sha1": "0c285209ba01",
@@ -3296,7 +3617,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Françoise."
+    ]
+   ]
   },
   {
    "la_sha1": "409756fcd413",
@@ -3304,7 +3631,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Marguerite."
+    ]
+   ]
   },
   {
    "la_sha1": "cadfbd3477a2",
@@ -3312,7 +3645,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Anne."
+    ]
+   ]
   },
   {
    "la_sha1": "fc7e87250440",
@@ -3320,7 +3659,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Brigitte."
+    ]
+   ]
   },
   {
    "la_sha1": "f94d67baef51",
@@ -3328,7 +3673,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Hedwige."
+    ]
+   ]
   },
   {
    "la_sha1": "3f7453005c98",
@@ -3336,7 +3687,13 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] En honorant la Bienheureuse N...",
    "page": "[180]",
-   "note": "le livre met « N... » à la place du nom"
+   "note": "le livre met « N... » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Élisabeth."
+    ]
+   ]
   },
   {
    "la_sha1": "fa11b6e34249",

@@ -3,6 +3,8 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decouper, textesCites } from './lots.mjs';
+import { separer } from './martyrologe.mjs';
+import { parHeure } from './hugueny.mjs';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const cible = join(racine, 'app', 'static', 'data');
@@ -55,14 +57,28 @@ compact(
 	join(racine, 'data', 'office', 'breviaire-fr', 'oraisons-hugueny.json'),
 	join(cible, 'office', 'breviaire-fr', 'oraisons-hugueny.json')
 );
+// Ordinaire, Psautier et Commun en français (Hugueny 1934) : un fichier par heure (scripts/hugueny.mjs), chargé à la demande
+const hugueny = join(racine, 'data', 'office', 'breviaire-fr', 'hugueny');
+const volumes = readdirSync(hugueny)
+	.sort()
+	.map((f) => JSON.parse(readFileSync(join(hugueny, f), 'utf-8')));
+mkdirSync(join(cible, 'office', 'breviaire-fr', 'hugueny'), { recursive: true });
+for (const [h, t] of Object.entries(parHeure(volumes.flatMap((v) => v.pieces))))
+	writeFileSync(join(cible, 'office', 'breviaire-fr', 'hugueny', `${h.normalize('NFD').replace(/\p{M}/gu, '')}.json`), JSON.stringify(t));
 // Écriture sainte (engine/ecriture/bible.py) : un fichier par livre, la source à part
 mkdirSync(join(cible, 'ecriture'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'ecriture'))) {
 	if (f.endsWith('.json')) compact(join(racine, 'data', 'ecriture', f), join(cible, 'ecriture', f));
 }
-for (const f of readdirSync(join(racine, 'data', 'calendar'))) {
-	compact(join(racine, 'data', 'calendar', f), join(cible, 'calendar', f));
-}
+// calendrier : les années sans le martyrologe, et ses éloges par mois (scripts/martyrologe.mjs)
+const calendrier = separer(
+	Object.fromEntries(
+		readdirSync(join(racine, 'data', 'calendar')).map((f) => [f, JSON.parse(readFileSync(join(racine, 'data', 'calendar', f), 'utf-8'))])
+	)
+);
+for (const [f, jours] of Object.entries(calendrier.annees)) writeFileSync(join(cible, 'calendar', f), JSON.stringify(jours));
+mkdirSync(join(cible, 'calendar', 'martyrologe'), { recursive: true });
+for (const [m, x] of Object.entries(calendrier.mois)) writeFileSync(join(cible, 'calendar', 'martyrologe', `${m}.json`), JSON.stringify(x));
 // recueils de méditations et de lectures, découpés par jour (data/recueils/*.json)
 mkdirSync(join(cible, 'recueils'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'recueils'))) {

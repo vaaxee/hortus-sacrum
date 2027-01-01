@@ -119,11 +119,15 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   `livrerLaSuite`. `sources-manifeste.json` (identifiant → `revision` et lot) dit quels lots relire ; `sources.json` n'est plus dans
   le site. Rien à déclarer : `programme/lots.test.ts` refuse qu'une journée demande un texte de la suite. Seuls Aujourd'hui et
   `/pratique/` s'ouvrent sans la suite, les autres pages l'attendent (`sansLaSuite`, `+layout.svelte`) ; la synchronisation aussi,
-  mais ce que l'utilisateur note entre-temps entre déjà dans la file d'envoi. Un lot refusé par le serveur vaut une coupure : on garde
+  mais ce que l'utilisateur note entre-temps entre déjà dans la file d'envoi. La suite ne part qu'après `premierEcran`
+  (`attente.ts`) : son écriture ferait attendre ce que l'accueil lit encore ; un appareil déjà servi (`toutEstLa`) n'attend rien. Un lot refusé par le serveur vaut une coupure : on garde
   ce qui est arrivé et l'app propose « Réessayer ». Livret non reçu (`amorce` absente) : la suite est refusée, tout reprend du début.
   **Un texte encore en route n'est jamais un effacement** (`textesEnRoute`, lu par `rattraper`) ; changer de compte attend la
   suite ; une copie l'attend aussi et se lit d'un seul tenant (`exporter`). Sans réseau, la copie part quand même : sa meta
   « sources » dit ce qui manque, et l'app le livre de nouveau après la restauration.
+- **Calendrier livré sans le martyrologe** (31 déc., branche `claude/optimisation`). `data/calendar` ne change pas ;
+  `scripts/martyrologe.mjs` sort les éloges à la construction (`calendar/martyrologe/MM.json`, chacun une seule fois) et `jourDu`
+  les réunit au jour. `anneeLiturgique` et `moisDu` rendent des `JourDeLAnnee`, sans éloges : pour les lire, passer par `jourDu`.
 - **Notes de travail** (29 déc., branche `claude/petits-defauts-affichage`) : `titre`, `usage`, `indulgence` d'une prière, `note`,
   `ref`, `sans_compte` d'une indulgence et `provenance` d'un recueil **se lisent dans l'app** : n'y écrire que ce qui sert à celui
   qui prie. Fautes gardées, lots, scan, fichiers, renvois par identifiant vont dans `note_interne` (ou `notes_internes`,
@@ -157,8 +161,12 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   1. migration `20261226180000_rappels_fiables.sql` ; 2. fonction `rappels-appareil` ; 3. fonction `envoyer-rappels` (deux fichiers :
   `index.ts` et `regles.ts`) ; toutes deux sans vérification JWT, comme avant. Avant ce déploiement, l'app neuve marche avec les
   anciennes fonctions (le soir, elle replanifie tout) ; après, l'ancienne app encore installée marche avec les nouvelles.
-- Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; depuis le 29 déc., française (papier `#f8f6f0` / bleu de roi `#22367a` / vermillon `#a8281c` le jour ; nef `#0d1020` et vitrail la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
+- Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; française, refaite le 1er janv. 2027 (blanc `#ffffff` / bleu de roi `#1f3c96` / or le jour ; azur `#0c1a4a` et or la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
+- **Chapelet de chaque jour** (1er janv. 2027, branche `claude/chapelet-du-jour`) : réglage « Méditer selon le temps et le jour » sur la
+  page du chapelet, **éteint au départ** (réponse `chapelet-selon-le-temps`). Allumé : avant chaque dizaine, une ou deux phrases d'un seul livre
+  ancien pour les cinq dizaines, à la place du fruit du Rosaire-Vivant ; les mystères du jour restent. Règle, sources et essais :
+  `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Passage douteux de la *Rose mystique* (p. 25) laissé dehors, à décider (`A_FOURNIR.md`).
 - **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
   `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
   Aucun texte propre : titres, offrandes et fins de dizaine sont lus dans les sections de la page (`mystereDe`, `chapelet.ts`), prières
@@ -175,7 +183,7 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 Une seule langue à l'écran, l'autre sous un bouton, le même partout (`app/src/lib/langues.ts`, `BoutonLangue.svelte`). Le français
 d'abord ; le latin d'abord pour la liturgie (`LATIN_DABORD`) et les prières dont l'indulgence demande le latin. Le choix se garde
 par prière sur l'appareil (`langues-depliees`). Pour montrer une prière qui a du latin : `rendrePriere()` ; une lecture :
-`lecturePliee()`. Listes : `docs/audits/LATIN_SOUS_UN_BOUTON_2026-12-31.md`.
+`lecturePliee()`. Listes : `docs/audits/LATIN_SOUS_UN_BOUTON_2026-12-31.md`. Le Bréviaire romain suit la même règle depuis le 1er janvier 2027.
 
 ## Chantiers ouverts au 26 novembre (pour la session suivante)
 
@@ -231,7 +239,15 @@ l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-1
 `hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). **Deuxième morceau** (branche
 `claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). **Troisième morceau**
 (branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). **Lot 2** (branche `claude/breviaire-hugueny-commun`) : Commun des saints, un
-fichier par morceau, `hugueny/commun-*.json` (plan, § 12 ; les quatre morceaux sont faits : Apôtres et Évangélistes, martyrs, confesseurs, vierges à souverains pontifes). **Lot 2 fini : nouveau point à faire avec l'utilisateur avant les propres.**
+fichier par morceau, `hugueny/commun-*.json` (plan, § 12 ; les quatre morceaux sont faits : Apôtres et Évangélistes, martyrs, confesseurs, vierges à souverains pontifes). **Lot 2 fini.**
+
+**Affichage** (1er janvier 2027, branche `claude/breviaire-hugueny-affichage`) : Ordinaire, Psautier, Matines et Commun en regard du
+latin, sous le bouton « Français », **replié au départ** comme ailleurs (règle du 31 déc.). `seed.mjs` écrit un fichier par heure
+(`static/data/office/breviaire-fr/hugueny/<heure>.json`), chargé seulement quand on ouvre le français de cette heure ;
+`app/src/lib/office/hugueny-fr.ts` pose chaque ligne en face de son latin, et laisse le latin seul quand le livre n'a rien.
+Dans la donnée, `fr` reste la forme imprimée ; `a_l_ecran` dit les mots remplacés à l'affichage (le nom du saint). `temps-pascal.json`
+est calculé (`engine/office/hugueny_pascal.py --ecrire`) : ne pas le corriger à la main. Détail : plan, § 13.
+**Restent** : les coquilles du livre (liste soumise à l'utilisateur, rien de corrigé avant son accord), puis les propres à partir du Carême.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -295,7 +311,7 @@ table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui
 Décision : une coquille évidente du livre est corrigée (forme imprimée gardée dans `note_interne`), une orthographe ancienne est gardée,
 un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
 `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée ; saint Anselme, t. I
-et II, entier ; saint Alphonse (1841) ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
+et II, entier ; saint Alphonse (1841), « Jésus souffrant » relu une seconde fois le 1er janv. 2027 ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
 recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, triée dans
 `liste_lectures_triee.tsv` : 1 567 fautes probables hors Chaignon).
 
@@ -304,8 +320,9 @@ recueils de lecture et l'office français, en liste seulement (`liste_lectures.t
 Demande de l'utilisateur : une app supprimée puis réinstallée doit retrouver ses données. Décision : courriel et mot de passe ; mot de
 passe oublié par code reçu par courriel et saisi dans l'app. La connexion par code reste comme secours.
 - **Côté serveur** (`supabase/README.md`) : la migration `collection_reglages` et les réglages d'authentification (compte ouvert sans
-  attendre de courriel, mot de passe de 8 caractères) sont **appliqués en production depuis le 27 déc. 2026**. **Restent à faire** : les
-  modèles de courriel et le SMTP (offre gratuite) ; d'ici là, « Mot de passe oublié » et la connexion par code ne marchent pas.
+  attendre de courriel, mot de passe de 8 caractères) sont **appliqués en production depuis le 27 déc. 2026**. **Envoi de
+  courriels abandonné** (décision de l'utilisateur, 1er janv. 2027 : « on abandonne de brancher les courriels ») : ni service d'envoi, ni
+  réglage. « Mot de passe oublié » et la connexion par code restent fermés ; ne plus le proposer.
 - **Où** : « Mon compte » en haut du Profil (`MonCompte.svelte`) ; « Retrouver mes données » sur l'accueil d'une app neuve ; un avis dans
   le Profil, refermé une fois pour toutes (`AvisCompte.svelte`).
 - **Ce qui est gardé** : ce que l'utilisateur a touché, dans toutes les tables (textes modifiés ou ajoutés, pratiques, programme, recueils,
@@ -327,7 +344,8 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
   - *Sauvegarde* : le fichier porte aussi les réglages locaux ; il est vérifié avant tout changement ; une table absente du fichier
     n'est plus vidée ; « Fusionner » garde tout ; « Revenir à l'état d'avant ».
   - *Sans compte* (choix 2A) : un seul avis dans Aujourd'hui après une semaine, fermé une fois pour toutes (`sans-compte.ts`).
-  - *Mot de passe oublié* (choix 3A) : dit « pas encore disponible » tant que `static/secours.json` porte `courriel: false`.
+  - *Mot de passe oublié* (choix 3A) : remplacé par la décision du 1er janv. 2027 (plus haut) : `static/secours.json` reste à `courriel: false`, et
+    l'app dit qu'elle ne peut pas remplacer un mot de passe oublié.
 
 ## Clair ou sombre selon l'heure (28 déc., branche `claude/theme-selon-heure`)
 
@@ -337,6 +355,17 @@ par la bascule (le choix d'avant la mise à jour revient en décochant la case).
 au premier plan. Quatre clés synchronisées (`hs-theme-heure`, `-soir`, `-matin`, `-choisi`). **Les tests Playwright éteignent
 la bascule** (`storageState` de `playwright.config.ts`), sauf `theme-heure.spec.ts` et `compte.spec.ts`. Détail :
 `docs/conception/THEME_SELON_HEURE_2026-12-28.md`.
+
+## Questionnaire du début : le temps, puis les prières à cocher (1er janv. 2027, branche `claude/questionnaire`)
+
+Conception : `docs/conception/QUESTIONNAIRE_2027-01.md`. Il remplace les sept questions du lot 4 ci-dessous.
+- **Parcours** : temps (l'essentiel, un peu plus, tout), trois pages de cases, « Votre journée », entrée. Les quatre prières (matin,
+  Angélus, chapelet, soir) sont toujours là ; « Passer » et « Plus tard » les laissent seules (`seuil-depart` = `quatre`).
+- **Un seul système** : le temps est le rang habituel ; une case note seulement son écart (`choix:<id>` dans les réponses).
+  Catalogue et calcul : `choix.ts` ; écriture : `choisir.ts` ; Profil : `/profil/prieres/choisir`.
+- **Ajouter une entrée au programme** oblige à la ranger dans une case de `choix.ts` (`choix.test.ts` la nomme sinon).
+- **Qui a déjà l'app** : rien ne change tant qu'aucune case n'est touchée (essai sur l'année entière).
+- Aujourd'hui ne compte plus comme « laissé de côté » ce que le choix habituel n'a pas pris ; seul un choix d'un jour se compte.
 
 ## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)
 
@@ -405,6 +434,27 @@ Demande de l'utilisateur : « un truc pour régler ce qui est dans optionnel ».
   réglages mais **compte toutes les lignes prévues, quel que soit leur rang** (il n'a jamais filtré par le choix du jour) :
   inchangé, à décider.
 - Tests : `vos-reponses.test.ts`, `programme/reponses.test.ts`, `e2e/regler-rang.spec.ts`.
+
+## Moins de notes, pages repliées (31 déc., branche `claude/suggestions`)
+
+Choix de l'utilisateur sur les suggestions de la mission 14 (4 A et 5 A). Rien n'est supprimé des données ; `journee()` ne change pas.
+- **Bilan du jour** : le français paraît sous chaque bouton latin ; la phrase « Textes encore à trouver pour ce jour » est retirée
+  (`a_fournir` reste calculé, et `A_FOURNIR.md` tient la liste). Le titre du volet « Fins, objets, grâces, personnes,
+  formes » ne cite plus les manques, qui restent dedans. La ligne sous la date reste, telle que la PR #330 l'a corrigée. Le compte
+  de ce qui reste est gardé (choix 2 B).
+- **« Régler le programme »** : les réglages de chaque ligne sont fermés ; « Régler · ordinaire » dit le rang et les ouvre.
+- **« Imprimer »** : les parties du livret sont fermées ; la recherche (`recherche.ts`, sans accents, sur le titre, l'ouvrage et la
+  partie) les ouvre. Les prières prises sont listées dans leur ordre, même quand leur partie est fermée.
+- Tests : `e2e/pages-repliees.spec.ts`, `e2e/regler-rang.spec.ts`.
+
+## Envoyer une prière (31 déc., branche `claude/suggestions`)
+
+Choix 9 A de la mission 14. Sur la page d'une prière, « Envoyer » ouvre la feuille de partage du téléphone ; sans elle, le lien est
+copié ; sinon il se montre, à copier à la main (`app/src/lib/envoyer.ts`).
+- Le lien ne porte que l'identifiant livré (`/prieres/<id>`) : ni date, ni réglage, ni rien de la personne. Il s'ouvre sans compte.
+- Un ajout personnel n'a pas de bouton : il n'existe que dans l'appareil. Une prière modifiée s'envoie dans sa version livrée, et
+  l'écran le dit.
+- Tests : `envoyer.test.ts`, `e2e/envoyer-priere.spec.ts`.
 
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
@@ -680,12 +730,23 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
 - Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
 
+## Profil en trois portes, « Mon année de prière » (1er janv. 2027, branche `claude/profil-statistiques`)
+
+- `/profil` : trois arches (Moi, Mes prières, L'application), une page par réglage ; les anciens liens y mènent. `/historique` devient
+  « Mon année de prière », calculée d'après les seules coches, de l'Avent à l'Avent. Ni note, ni pourcentage, ni jour manqué ;
+  les chiffres de l'examen particulier n'y entrent pas. Conception : `docs/conception/PROFIL_2027-01.md`.
+
 ## Audit à l'usage : un vrai niveau intermédiaire (31 déc., branche `claude/audit-usage`)
 
 Petite couronne, chapelet de saint Michel et oraisons de sainte Brigitte sont livrés au rang **optionnel** (décision de
 l'utilisateur) : « Omnia » les montre chaque jour, « Sine supererogatoriis » les laisse (1 h 12 au lieu de 2 h 04, en médiane).
-Un rang réglé par l'utilisateur l'emporte. **Aucune rotation n'est changée** (sa décision) ; chiffres sur cinq ans et quatre choix
-en attente dans `docs/audits/USAGE_2026-12-31.md`.
+Un rang réglé par l'utilisateur l'emporte. Chiffres sur cinq ans dans `docs/audits/USAGE_2026-12-31.md`.
+
+**Deux rotations changées ensuite** (décision du 31 déc., branche `claude/audit-usage`) : vendredi, litanies du Sacré-Cœur et de la
+Passion, samedi, les deux litanies des Sept Douleurs, une semaine sur deux (`roue:litanies-samedi`, nouvelle) ; les fêtes et le temps
+pascal passent avant. Le parcours de Chaignon attend pendant les mois consacrés et les jours de fête qui ont leur méditation, et
+continue d'une année à l'autre depuis l'Avent 2026 : les 106 passent en tête avant la fin d'août 2028. Le rang se compte sur le
+calendrier (`rangParcours`, `anneesDuParcours`), il n'est pas enregistré.
 
 ## Reste à faire
 
@@ -769,11 +830,12 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
     repli), puis Caudex réservée aux capitales, linteau court au-dessus du titre à la place du portique qui encadrait l'image, tapis et
     bandes en miroir, pendants grecs des motifs latins restés là ; le 29 déc., hauteurs, axes et débordements restants. Même document,
     « Reprise ».
-    **Une troisième direction, la française : faite (29 déc., branche `claude/direction-francaise-maquettes`)** : parti A choisi par
-    l'utilisateur, « le vitrail et le missel ». Clair : missel parisien du Grand Siècle, noir, rouge et bleu de roi ; sombre : arc brisé,
-    bordure de vitrail, titres en lettre de forme (jamais le texte d'une prière ; les titres très longs restent en romain). Œuvres faites
-    en France d'abord. Tout est dans `francaise.css` et `design/francais/` ; la latine reste d'office, latine et grecque ne changent pas :
-    `docs/conception/DIRECTION_FRANCAISE_2026-12-28.md`. Les habits des grandes fêtes s'y posent (cadre en arc brisé la nuit).
+    **Une troisième direction, la française : refaite (1er janv. 2027, branche `claude/styles-francais`)**. La première version
+    (« le vitrail et le missel », 29 déc.) a déplu à l'utilisateur ; elle est retirée. Il a choisi : clair « blanc et or » (Louis XIV,
+    chapelle de Versailles), sombre « la voûte du roi » (saint Louis, Sainte-Chapelle), et la vigne et le blé à la place des têtes
+    d'anges, en latine aussi (la grecque garde sa palmette). Décors pris sur des planches anciennes libres de droits. Œuvres faites en
+    France d'abord. Tout est dans `francaise.css` et `design/francais/` ; la latine reste d'office :
+    `docs/conception/DIRECTION_FRANCAISE_2026-12-31.md`. Les habits des grandes fêtes s'y posent (plein cintre, jour et nuit).
     **Les bréviaires, une œuvre par heure : fait (26 déc., branche `claude/breviaires-illustres`)** : les Heures de la Vierge à l'Officium
     parvum, la Passion au Petit bréviaire du Sacré-Cœur, la fête ou le temps au Bréviaire romain, au téléphone comme au bureau ; 16 feuillets
     et miniatures de plus. Un office inséré dans une pratique garde l'œuvre de sa page : `docs/conception/ILLUSTRATIONS_2026-12-24.md` › Bréviaires.

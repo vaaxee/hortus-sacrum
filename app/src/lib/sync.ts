@@ -863,7 +863,8 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 			...Object.fromEntries(Object.entries(local as object).filter(([c, v]) => v !== REGLAGES_DEFAUT[c as keyof typeof REGLAGES_DEFAUT]))
 		};
 	// un compte qui a déjà renoncé à « l'essentiel d'abord » ne le reprend pas d'un appareil neuf
-	if (id === DEPART_ESSENTIEL) return distant;
+	// et qui avait commencé avant les quatre prières seules garde sa liste (seuil.ts)
+	if (id === DEPART_ESSENTIEL) return distant && local === 'praecipua' ? local : distant;
 	if (k === META_REPONSES) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
 	return localPlusRecent ? local : distant;
 }

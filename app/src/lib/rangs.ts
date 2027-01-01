@@ -3,7 +3,7 @@ import type { ElementListe, Pratique, Rang } from './types.ts';
 /** Les trois rangs d'une dévotion, du plus nécessaire au plus libre. */
 /**
  * `simple` : le mot de tous les jours (« Régler le programme ») ; `parait` : avec quels choix d'Aujourd'hui la ligne paraît
- * (les trois boutons du bilan du jour : « Omnia », « Sine supererogatoriis », « Præcipua tantum »).
+ * (les trois boutons du bilan du jour : « Omnia », « Sine supererogatoriis », « Præcipua tantum », chacun avec son français dessous).
  */
 export const RANGS: { cle: Rang; latin: string; abrege: string; fr: string; simple: string; parait: string; aide: string }[] = [
 	{

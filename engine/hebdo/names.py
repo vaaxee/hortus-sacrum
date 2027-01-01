@@ -40,6 +40,8 @@ def fixname(n):
     'Saints Douze Frères, Martyrs':'Les Douze Saints Frères, Martyrs','Saints Nérée, Achille, la Vierge Domitille et Pancrace, Martyrs':'Ss. Nérée, Achille, Domitille, Vierge, et Pancrace, Martyrs',
     'S. Nom de Marie':'Saint Nom de Marie','Ste Anne, mère de la T.S. Vierge Marie':'Ste Anne, Mère de la Bienheureuse Vierge Marie',
     'Les Saints Anges Gardiens':'Les Saints Anges gardiens','S. Grégoire le Grand, Pape, Confesseur et Docteur':'S. Grégoire le Grand, Pape, Confesseur et Docteur de l’Église',
+    # Docteur depuis 1946 : le titre latin de DO le porte en 1954, le français non (docs/audits/INTROITS_DEUX_LANGUES_2027-01-01.md)
+    'S. Antoine de Padoue Confesseur':'S. Antoine de Padoue, Confesseur et Docteur de l’Église',
     }
     n=rep.get(n,n)
     n=n.replace('Premier, Martyr','premier Martyr')

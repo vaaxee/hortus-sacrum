@@ -5,10 +5,11 @@
 	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { introitVersCorps, iso, rangLisible, solennite, teinte } from '#lib/calendrier.ts';
+	import { planEcarte } from '#lib/choix.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
-	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
-	import { aReprendre, jamaisVu, TOTAL as TOTAL_DES_QUESTIONS } from '#lib/ouverture/etat.ts';
+	import { seuilDu, seuilHabituel, seuilSansChoixDuJour } from '#lib/seuil.ts';
+	import { aReprendre, jamaisVu } from '#lib/ouverture/etat.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
 	import { leverLAttente } from '#lib/attente.ts';
 	import SansCalendrier from '#lib/SansCalendrier.svelte';
@@ -70,6 +71,7 @@
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import { DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
 	 * Aujourd'hui (SPEC § 11) : la journée calculée par le programme unique. Une page par pratique, une seule fois par
@@ -128,7 +130,8 @@
 
 	// jour chargé : seules les pratiques du rang choisi et au-dessus (réglage gardé pour ce jour, sur cet appareil)
 	// le choix du jour, sinon le choix habituel (« Vos réponses »), sinon tout
-	let seuil = $derived<Rang>(seuilDu(date));
+	// relu quand les réponses changent : un temps choisi sur un autre appareil arrive avec elles
+	let seuil = $derived<Rang>((void vie.reponses, seuilDu(date)));
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -160,9 +163,9 @@
 		}
 	}
 	const SEUILS: [Rang, string, string][] = [
-		['supererogatoria', 'Omnia', 'tout afficher'],
-		['pia', 'Sine supererogatoriis', 'laisser les dévotions surérogatoires'],
-		['praecipua', 'Præcipua tantum', 'seulement les dévotions principales']
+		['supererogatoria', 'Omnia', 'tout'],
+		['pia', 'Sine supererogatoriis', 'sans les optionnelles'],
+		['praecipua', 'Præcipua tantum', 'les principales']
 	];
 	const lignes = $derived(lignesAuRang(jr, vie.pratiques, seuil));
 	/** Lignes que le choix du jour laisse de côté. */
@@ -266,11 +269,10 @@
 	const index = $derived(voletOuvert ? indexDesValeurs(vie.textes.values(), vie.classements) : null);
 	/** Une prière de la bibliothèque, la plus courte, qui porte la valeur et n'est pas déjà dite ce jour-là. */
 	const propositionPour = (d: string, v: string) => index?.get(`${d}:${v}`)?.find((t) => !jr?.textes.has(t.id));
-	const manquesRequis = $derived((jr?.manques ?? []).filter((m) => m.requis));
 	// promesses attachées aux pratiques du jour
 	const promesses = $derived(
 		vie.pratiques
-			.filter((p) => p.active && !p.supprimeLe && p.promesses?.trim())
+			.filter((p) => p.active && !p.supprimeLe && p.promesses?.trim() && !planEcarte(p.id, vie.reponses))
 			.map((p) => ({ p, o: occurrenceDu(p, date) }))
 			.filter((x) => x.o)
 	);
@@ -385,7 +387,7 @@
 		if (inviteFermee || !accueilPret) return undefined;
 		if (aReprendre(p))
 			return {
-				texte: p?.etape ? `Reprendre mes questions (${p.etape} sur ${TOTAL_DES_QUESTIONS})` : 'Répondre aux questions',
+				texte: 'Choisir mes prières',
 				ouvrir: async () => {
 					await chargerLeParcours();
 					parcours = { depart: 'reprise', profil: p };
@@ -398,14 +400,14 @@
 			ouvrir: () => {
 				fermerLInvite();
 				entrer();
-				goto('/profil#reponses');
+				goto('/profil/moi/reponses');
 			},
 			fermer: fermerLInvite
 		};
 	});
 	function retrouver() {
 		entrer();
-		goto('/profil?compte=connexion#compte');
+		goto('/profil/application/compte?compte=connexion');
 	}
 	// cartes de communion : les intentions du jour affiché, plein écran
 	// (l'état est dans l'historique : le bouton retour du téléphone ferme la carte, et ne quitte pas l'app)
@@ -446,12 +448,9 @@
 		{date}
 		depart={parcours.depart}
 		profilAuDepart={parcours.profil}
-		{jr}
-		sans={vie.sansReponses}
-		pratiques={vie.pratiques}
-		corps={vie.corps}
-		programme={vie.programme}
+		{vie}
 		oeuvres={illustrationsLivrees?.oeuvres ?? []}
+		paraitre={() => (seuil = seuilDu(date))}
 		entrer={() => (fermerLeParcours(), entrer())}
 		plusTard={fermerLeParcours}
 	/>
@@ -503,12 +502,12 @@
 			{#if !estAujourdhui}<p class="revenir"><a href="/">Revenir à aujourd’hui</a></p>{/if}
 			<p class="temps">
 				<span class="etiquette">{jour.temps}</span>
-				{#if ligneDeContexte}<span class="contexte" title={sourcesDuContexte}>{ligneDeContexte}</span>{/if}
+				{#if ligneDeContexte}<span class="contexte" title={sourcesDuContexte}><TitreLie texte={ligneDeContexte} /></span>{/if}
 			</p>
 
 			<Arche solennite={degre} couleur={jour.couleur}>
 				{#snippet tympan()}<Illustration {oeuvre} taille="min(100vw, 26rem)" attendre={false} grande pleine />{/snippet}
-				<h1 class:fete>{jour.office}</h1>
+				<h1 class:fete class:etendu={jour.office.length > 40}><TitreLie texte={jour.office} /></h1>
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
 				<NoteDuReport {jour} />
 				{#if jour.commemoraisons.length}
@@ -626,11 +625,7 @@
 					{/if}
 					{#if jr && vie.vocabulaire}
 						<details class="cadre" bind:open={voletOuvert}>
-							<summary class="aide"
-								>Fins, objets, grâces, personnes, formes{manquesRequis.length
-									? ` : manque ${manquesRequis.map((m) => libelle(m.dimension, m.valeur)).join(', ')}`
-									: ''}</summary
-							>
+							<summary class="aide">Fins, objets, grâces, personnes, formes</summary>
 							{#each DIMENSIONS as d (d)}
 								{@const couvertes = jr.couverture[d]}
 								{@const manques = jr.manques.filter((m) => m.dimension === d)}
@@ -654,14 +649,11 @@
 							<p class="aide">Le classement des prières se relit dans leur fiche (Modifier) ; il ne change pas la liste du jour.</p>
 						</details>
 					{/if}
-					{#if jr?.a_fournir.length}
-						<p class="aide">
-							Textes encore à trouver pour ce jour : {jr.a_fournir.map((a) => a.quoi).join(' ; ')}.
-						</p>
-					{/if}
 					<div class="seuils interface" role="group" aria-label="Jour chargé : quelles dévotions afficher">
 						{#each SEUILS as [r, latin, fr] (r)}
-							<button class="brut" aria-pressed={seuil === r} title={fr} onclick={() => regler(r)}>{latin}</button>
+							<button class="brut" aria-pressed={seuil === r} onclick={() => regler(r)}
+								><span lang="la">{latin}</span> <span class="fr">{fr}</span></button
+							>
 						{/each}
 					</div>
 					<p class="regler">
@@ -749,13 +741,18 @@
 				{/each}
 				{#if laissees > 0}
 					<div class="laissees">
-						<p>
-							{laissees}
-							{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} de côté aujourd’hui
-						</p>
+						{#if seuil === seuilSansChoixDuJour()}
+							<!-- le choix de chaque jour : rien n'est compté comme laissé, le reste se propose -->
+							<p>D’autres prières se proposent aussi.</p>
+						{:else}
+							<p>
+								{laissees}
+								{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} de côté aujourd’hui
+							</p>
+						{/if}
 						<button class="discret" onclick={() => regler('supererogatoria')}>Tout afficher</button>
 						<p>
-							<a href="/profil#reponses">Mon temps de chaque jour</a> ·
+							<a href="/profil/prieres/choisir">Choisir mes prières</a> ·
 							<a href="/programme#rangs">Choisir ce qui est optionnel</a>
 						</p>
 					</div>
@@ -887,6 +884,10 @@
 	}
 	h1 {
 		font-size: var(--hs-t3);
+	}
+	/* un long titre de fête : « Circoncision de » tient sur une ligne au téléphone */
+	:global(:root[data-da][data-clarte] .hs .arche.en-fete) h1.etendu {
+		font-size: min(var(--hs-t4), 8.6cqi);
 	}
 	h1.fete {
 		color: var(--hs-rubrique);
@@ -1260,6 +1261,14 @@
 		font: inherit;
 		letter-spacing: inherit;
 		cursor: pointer;
+	}
+	/* le latin nomme le choix, le français le dit dessous */
+	.seuils button span {
+		display: block;
+	}
+	.seuils .fr {
+		font-size: 0.875rem;
+		letter-spacing: 0;
 	}
 	.seuils button[aria-pressed='true'] {
 		color: var(--hs-encre);

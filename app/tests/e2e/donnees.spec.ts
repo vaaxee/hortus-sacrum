@@ -79,8 +79,10 @@ test('fichier de sauvegarde : téléphone neuf, remplacement repris, fichier ab�
 	const a = await app(premier);
 	await noter(a, 'À retrouver');
 	await champ(a).blur();
-	await a.goto('/profil');
+	await a.goto('/profil/application/apparence');
 	await a.getByRole('button', { name: 'Grecque, outremer et cobalt' }).click();
+	await expect(a.locator('html')).toHaveAttribute('data-da', 'grecque');
+	await a.goto('/profil/application/compte');
 	const [t] = await Promise.all([a.waitForEvent('download'), a.getByRole('button', { name: 'Enregistrer une copie' }).click()]);
 	await expect(a.getByText('Copie enregistrée.')).toBeVisible();
 	const fichier = await t.path();
@@ -89,7 +91,7 @@ test('fichier de sauvegarde : téléphone neuf, remplacement repris, fichier ab�
 	const b = await app(second);
 	await noter(b, 'Écrite ici');
 	await champ(b).blur();
-	await b.goto('/profil');
+	await b.goto('/profil/application/compte');
 	const choisir = (f: Parameters<ReturnType<Page['locator']>['setInputFiles']>[0]) => b.locator('input[type=file]').setInputFiles(f);
 	await choisir({
 		name: 'x.json',

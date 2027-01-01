@@ -28,23 +28,24 @@ def _vide(path: str) -> str | None:
     return None
 
 
-def introit_lines(path: str, lang: str = "Latin", depth: int = 0) -> list[str] | None:
+def introit_lines(path: str, lang: str = "Latin", depth: int = 0, ecrit: list[str] | None = None) -> list[str] | None:
+    """Introït de ce fichier ; « ecrit » reçoit le fichier où son texte se trouve vraiment."""
     if path == "Sancti/12-25":
         path = "Sancti/12-25m3"
     if path == "Sancti/10-31v":          # vigile de la Toussaint anticipée
         path = "Sancti/10-31"
-    b = do.missa(lang, path, "Introitus")
+    b = do.missa(lang, path, "Introitus", ecrit=ecrit)
     if not b and path.startswith("Commune/"):
         # variantes de nommage DO : « C2-1b » → « C2b-1 » → « C2-1 »
         for alt in (re.sub(r"(C\d+)-(\d)([a-z])$", r"\1\3-\2", path), re.sub(r"[a-z]$", "", path)):
             if alt != path:
-                b = do.missa(lang, alt, "Introitus")
+                b = do.missa(lang, alt, "Introitus", ecrit=ecrit)
                 if b:
                     break
     if not b:
         v = _vide(path)
         if v and depth < 3 and v != path:
-            return introit_lines(v, lang, depth + 1)
+            return introit_lines(v, lang, depth + 1, ecrit)
         return None
     return b
 
@@ -90,11 +91,22 @@ INTROITS_SAMEDI_FR = {
 
 # Coquilles de DO dans l'Introït. « fasssent » : français du « Rorate », déjà corrigé dans le livret imprimé
 # (engine/legacy/gen.py). « tácitis » : 8 mai ; « qui fácitis verbum ejus » au Missel de 1939, p. 584.
-COQUILLES_INTROIT = {"fasssent": "fassent", "qui tácitis verbum": "qui fácitis verbum"}
+COQUILLES_INTROIT = {"fasssent": "fassent", "qui tácitis verbum": "qui fácitis verbum",
+                     "Quand j'aura fait": "Quand j'aurai fait", "ô Très-Haut..": "ô Très-Haut."}
 
 
-# Commun des Souverains Pontifes, « Si díligis me » (1942).
-PAPES = "Commune/C4b"
+# Autres noms des livres de l'Écriture dans DO, d'une langue ou d'un fichier à l'autre.
+LIVRES = {"gn": "gen", "act": "acta", "acts": "acta", "esd": "esdr", "joannes": "joann", "isa": "is"}
+
+
+def passage(lignes: list[str] | None) -> tuple[str, str] | None:
+    """Livre et chapitre (ou psaume) de la première référence : assez pour savoir si deux langues disent le même Introït.
+    Le verset n'est pas comparé : DO l'écrit parfois mal dans une des deux langues, sur un même texte."""
+    for l in lignes or []:
+        if m := re.match(r"!\s*(\d(?= ?[A-Z]))? ?([A-Za-z]+)\.? *(\d+)", l):
+            livre = m[2].lower()
+            return (m[1] or "") + LIVRES.get(livre, livre), m[3]
+    return None
 
 
 def messe_du_samedi(d: dt.date) -> str:
@@ -139,17 +151,20 @@ def office_introit(office_name: str, path: str, d: dt.date, tempora: str | None)
         return introit_du_samedi(d, tempora)
     if not path or sans_introit(path):
         return None
-    out = {}
-    papes = introit_lines(PAPES)
-    for cle, lang in (("la", "Latin"), ("fr", "Francais")):
-        b = introit_lines(path, lang)
+    def lire(lang, ecrit=None):
+        b = introit_lines(path, lang, ecrit=ecrit)
         if not b and path.startswith("Tempora/"):
-            b = introit_lines(path.rsplit("-", 1)[0] + "-0", lang)
-        # les communs français des papes martyrs n'ont pas suivi celui de 1942 : on le lit là où le latin est écrit
-        if cle == "fr" and out["la"] == papes:
-            b = introit_lines(PAPES, lang)
-        out[cle] = [corrige_introit(l) for l in b] if b else None
-    return out if out["la"] else None
+            b = introit_lines(path.rsplit("-", 1)[0] + "-0", lang, ecrit=ecrit)
+        return b
+    ecrit: list[str] = []
+    la, fr = lire("Latin", ecrit), lire("Francais")
+    if not la:
+        return None
+    # le fichier français renvoie parfois à une autre messe que le latin : on prend alors le français du fichier où le latin
+    # est écrit, sinon rien (docs/audits/INTROITS_DEUX_LANGUES_2027-01-01.md)
+    if passage(fr) != passage(la):
+        fr = do.missa("Francais", ecrit[-1], "Introitus")
+    return {"la": [corrige_introit(l) for l in la], "fr": [corrige_introit(l) for l in fr] if fr else None}
 
 
 def norm(s: str) -> str:

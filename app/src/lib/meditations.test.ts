@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
+	anneesDuParcours,
 	choisir,
 	choisirAvecMois,
 	cleDuMois,
@@ -9,6 +10,7 @@ import {
 	estOrdinaire,
 	moisDuLivre,
 	propresDuJour,
+	ORIGINE_DU_PARCOURS,
 	rangParcours,
 	ordreDeLecture,
 	recueilDuMois,
@@ -53,21 +55,21 @@ describe('méditation du jour', () => {
 		const ham: Recueil = {
 			...r,
 			entrees: [
-				{ cle: 'T:Pent03-2', titre: 'H', tome: 2, page: 1, corps: '' },
-				{ cle: 'T:Pent03-0', titre: 'Dim', tome: 2, page: 1, corps: '' }
+				{ cle: 'T:Pent13-2', titre: 'H', tome: 2, page: 1, corps: '' },
+				{ cle: 'T:Pent13-0', titre: 'Dim', tome: 2, page: 1, corps: '' }
 			]
 		};
 		const annee = [
-			{ date: '2027-06-13', tempora: 'Pent03-0' },
-			{ date: '2027-06-14', tempora: 'Pent03-1' },
-			{ date: '2027-06-15', tempora: 'Pent03-2' },
-			{ date: '2027-06-16', tempora: 'Pent03-3' }
+			{ date: '2027-08-15', tempora: 'Pent13-0' },
+			{ date: '2027-08-16', tempora: 'Pent13-1' },
+			{ date: '2027-08-17', tempora: 'Pent13-2' },
+			{ date: '2027-08-18', tempora: 'Pent13-3' }
 		];
-		const mardi = choisir('2027-06-15', { tempora: 'Pent03-2' }, annee, ham, ch);
+		const mardi = choisir('2027-08-17', { tempora: 'Pent13-2' }, annee, ham, ch);
 		expect(mardi[0].entree.titre).toBe('Les créatures');
 		expect(mardi.map((x) => x.entree.titre)).toContain('H');
-		expect(choisir('2027-06-13', { tempora: 'Pent03-0' }, annee, ham, ch)[0].entree.titre).toBe('Dim');
-		expect(rangParcours('2027-06-16', annee, 2)).toBe(1);
+		expect(choisir('2027-08-15', { tempora: 'Pent13-0' }, annee, ham, ch)[0].entree.titre).toBe('Dim');
+		expect(rangParcours('2027-08-18', annee, ham, ch)).toBe(1);
 	});
 	it('compte les dimanches d’octobre', () => {
 		expect(clesDuJour('2027-10-03', { tempora: 'Pent19-0' })[0]).toBe('O:10-1');
@@ -437,7 +439,11 @@ describe('ordre des méditations du jour : celle de l’office d’abord (2026-2
 	const ha = { ...lire<Recueil>('recueils/hamon.json'), id: 'hamon' };
 	const ch = { ...lire<Recueil>('recueils/chaignon.json'), id: 'chaignon' };
 	const annees = [2025, 2026, 2027, 2028, 2029, 2030].map((a) => lire<J[]>(`calendar/${a}-${a + 1}.json`));
-	const jours = annees.flatMap((an) => an.map((j) => ({ j, an }))).filter(({ j }) => j.date >= '2026-01-01' && j.date <= '2030-12-31');
+	// les jours à lire pour chaque année, comme sur la page (anneesDuParcours)
+	const pour = new Map(annees.map((an, i) => [an, anneesDuParcours(2025 + i).flatMap((a) => annees[a - 2025])]));
+	const jours = annees
+		.flatMap((an) => an.map((j) => ({ j, an: pour.get(an)! })))
+		.filter(({ j }) => j.date >= '2026-01-01' && j.date <= '2030-12-31');
 	const cles = ({ j, an }: (typeof jours)[number]) => choisir(j.date, j, an, ha, ch).map((x) => `${x.recueil.id} ${x.entree.cle}`);
 	const le = (d: string) => cles(jours.find(({ j }) => j.date === d)!);
 
@@ -446,16 +452,41 @@ describe('ordre des méditations du jour : celle de l’office d’abord (2026-2
 			if (x.j.est_fete_sanctorale && ch.entrees.some((e) => e.cle === `D:${x.j.date.slice(5)}`)) continue;
 			const c = cles(x).filter((k) => k.startsWith('chaignon'));
 			expect(c[0], x.j.date).toBe(`chaignon T:${x.j.tempora}`);
-			expect(c[1], x.j.date).toMatch(/^chaignon S:/);
+			// le mois consacré met le parcours en pause : celle qui attend reste au choix, en dernier
+			expect(c.at(-1), x.j.date).toMatch(/^chaignon S:/);
 		}
 		expect(le('2027-05-27')[0]).toBe('chaignon T:Pent01-4');
 	});
-	it('chaque jour ordinaire garde sa méditation du parcours, au compte inchangé', () => {
+	it('chaque jour ordinaire garde une méditation du parcours, la sienne ou celle qui attend', () => {
 		for (const x of jours) {
 			const s = cles(x).filter((k) => k.startsWith('chaignon S:'));
-			const n = rangParcours(x.j.date, x.an, ch.entrees.filter((e) => e.cle?.startsWith('S:')).length);
+			const n = rangParcours(x.j.date, x.an, ha, ch);
 			expect(s, x.j.date).toEqual(estOrdinaire(x.j.date, x.j) ? [`chaignon S:${n}`] : []);
 		}
+	});
+	it('parcours de Chaignon : d’une année à l’autre, sans saut ni redite, en pause pendant les mois consacrés (31 déc. 2026)', () => {
+		const T = ch.entrees.filter((e) => e.cle?.startsWith('S:')).length;
+		expect(T).toBe(106);
+		const enTete = jours
+			.filter(({ j }) => j.date >= ORIGINE_DU_PARCOURS && !recueilDuMois(j.date))
+			.map((x) => ({ date: x.j.date, cle: cles(x)[0] }))
+			.filter((x) => x.cle?.startsWith('chaignon S:'));
+		// une après l'autre, de la première à la dernière, puis de nouveau la première
+		enTete.forEach((x, i) => expect(x.cle, x.date).toBe(`chaignon S:${(i % T) + 1}`));
+		// les 106 passent en tête avant la fin d'août 2028, et au moins trois fois en quatre ans
+		expect(new Set(enTete.filter((x) => x.date <= '2028-08-31').map((x) => x.cle)).size).toBe(T);
+		expect(enTete.length).toBeGreaterThan(3 * T);
+		// pendant un mois consacré, le rang ne bouge pas, et la méditation qui attend est la première d'après
+		const rang = (d: string) => rangParcours(d, jours.find(({ j }) => j.date === d)!.an, ha, ch);
+		expect(rang('2027-06-14')).toBe(rang('2027-07-30'));
+		expect(enTete.find((x) => x.date > '2027-07-31')!.cle).toBe(`chaignon S:${rang('2027-07-30')}`);
+		// jamais en tête pendant ces mois-là, même sans le livre du mois (masqué par l'utilisateur)
+		for (const x of jours.filter(({ j }) => j.date >= ORIGINE_DU_PARCOURS && recueilDuMois(j.date)))
+			expect(cles(x)[0] ?? '', x.j.date).not.toMatch(/^chaignon S:/);
+	});
+	it('calendrier non lu : aucune méditation du parcours, plutôt qu’une fausse', () => {
+		const { j } = jours.find((x) => x.j.date === '2027-08-16')!;
+		expect(choisir(j.date, j, [], ha, ch).every((x) => !x.entree.cle?.startsWith('S:'))).toBe(true);
 	});
 	it('chaque dimanche a sa méditation de Hamon, en tête quand l’office est du dimanche', () => {
 		const t = new Set(ha.entrees.map((e) => e.cle));

@@ -7,9 +7,10 @@ import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { Jour } from '../calendrier.ts';
 import { textesDuProgramme } from './inventaire.ts';
+import { contexteDevotionnel, JOURS as JOURS_DE_LA_SEMAINE } from './contexte.ts';
 import { journee } from './journee.ts';
 import type { Journee } from './types.ts';
-import { calendrierDe, CLASSEMENTS, corps, dimensions, planDe, PROGRAMME, TEXTES } from './donnees-de-test.ts';
+import { calendrierDe, CLASSEMENTS, corps, CYCLES, dimensions, planDe, PROGRAMME, TEXTES } from './donnees-de-test.ts';
 
 const PENITENCE = ['Temps du Carême', 'Temps de la Passion'];
 const OCTAVE_DE_NOEL = ['12-25', '12-26', '12-27', '12-28', '12-29', '12-30', '12-31', '01-01'];
@@ -128,6 +129,20 @@ describe(`cohérence des prières et des jours (${ANNEES.length} années)`, () =
 			else if (!dimensions(litanie(r))?.objet?.includes(objet)) fautes.add(`${j.date} ${j.office} : ${litanie(r)} ne porte pas ${objet}`);
 		}
 		expect([...fautes]).toEqual([]);
+	});
+
+	it('sous la date, le thème du jour de la semaine se tait quand la fête l’emporte, et seulement alors', () => {
+		const fautes: string[] = [];
+		for (const j of ANNEES.flatMap((cle) => calendrierDe(cle))) {
+			const c = contexteDevotionnel(j, CYCLES);
+			const theme = c.sources.some((s) => JOURS_DE_LA_SEMAINE.includes(s.de));
+			if (theme === enFete(j)) fautes.push(`${j.date} ${j.office} : ${c.objets.join(', ')}`);
+			if (enFete(j) && c.objets.includes('passion')) fautes.push(`${j.date} ${j.office} : passion`);
+			const objet = j.rang === '1re cl.' && LITANIE_DE_LA_FETE.find(([re]) => re.test(j.office))?.[1];
+			const propre = { passion: 'precieux-sang', 'sacre-coeur': /Roi$/u.test(j.office) ? 'jesus-christ' : 'sacre-coeur' };
+			if (objet && !c.objets.includes(propre[objet as keyof typeof propre] ?? objet)) fautes.push(`${j.date} ${j.office} : sans ${objet}`);
+		}
+		expect(fautes).toEqual([]);
 	});
 
 	it('le 2 novembre, quel que soit le jour, les litanies du chapelet sont pour les défunts', () => {
