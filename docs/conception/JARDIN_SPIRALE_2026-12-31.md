@@ -70,13 +70,13 @@ Tour 2 (Hamon, 3 à 6 minutes) :
 - S'éclairer : 46, 47, 45, 50, 51, 180, 182, 57, 78, 79, 80, 96.
 - S'unir : 49, 52, 185, 170, 188, 189, 366, 368, 371, 257, 264, 378.
 
-Tour 3 (Chaignon, 5 à 10 minutes). Son « parcours » passe lui-même du péché à l'imitation de Jésus-Christ, puis au ciel :
+Tour 3 (Chaignon, 5 à 10 minutes ; index dans `data/recueils/chaignon.json`). Son « parcours » passe lui-même du péché à l'imitation de Jésus-Christ, puis au ciel :
 
 - Se purifier : 19, 21, 22, 24, 25, 31, 229, 42, 43, 44, 45, 47.
 - S'éclairer : 49, 55, 56, 57, 59, 60, 62, 74, 75, 76, 77, 79.
 - S'unir : 7, 8, 234, 52, 53, 69, 70, 91, 95, 238, 239, 92.
 
-Écartés : textes liés à une fête ou à l'évangile d'un jour, renvois à la méditation de la veille, pages mal numérotées.
+Écartés : textes qui renvoient à la fête ou à l'évangile du jour, renvois à la méditation de la veille, pages mal numérotées.
 
 ## 6. Réalisé (1er janvier 2027)
 
