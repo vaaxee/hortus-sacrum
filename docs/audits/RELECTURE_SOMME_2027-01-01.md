@@ -11,6 +11,7 @@ Tome II (`sommetheologique02thom`, page du scan moins 9) : q. 27-43, p. 1-320, 7
    1855 (`sommetheologique0001thom`, même composition, plus net). Alinéas et lignes sautées contrôlés aussi.
 3. Chaque désaccord revu sur l'image des deux exemplaires. Environ 150 signalements : deux corrections (« non être »
    p. 338, un blanc p. 344) ; le reste vient des machines ou de fautes réellement imprimées.
+   Tome II : comparaison des 320 pages refaite en entier avec les quatre lectures ; 207 signalements, aucune correction.
 4. Objections, *Sed contra*, corps et réponses alignés sur le latin, article par article.
 5. Essai `somme.test.ts` : chaque paragraphe livré est mot pour mot celui des pages transcrites.
 
