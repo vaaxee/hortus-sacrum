@@ -513,7 +513,11 @@ chaque jour, le matin.
 - **Choix de mise en page** : l'ouverture de la Triple Couronne est dite une fois, avec la première couronne, et ses prières
   finales une fois, avec la troisième ; les indications de jours de la semaine n'y sont plus. L'acte d'abandon du manuel
   (p. 374-376), « pour les religieuses », n'y est pas.
-- **Conséquence** : *Jesu mitis* (Ench. 1952, n° 227) n'est plus dit chaque jour : la plénière d'un mois n'est plus acquise d'office.
+- **« Jésus, doux et humble de cœur », une fois chaque soir** (décision du 31 déc., branche `claude/invocation-du-soir`) : la
+  Triple Couronne n'étant plus dite chaque jour, `prog:jesus-doux-et-humble` place l'invocation à la fin de la prière du soir.
+  Ench. 1952, n° 227, p. 146, relu sur l'image : 500 jours ; plénière aux conditions ordinaires, dite chaque jour pendant un mois
+  entier (signalée, non comptée). Le livret donnait le n° 221 : corrigé. Le jeudi, elle est aussi dans l'heure sainte : répétition
+  déclarée dans `repetitions`.
 - **Reprise des réglages** : `liste:16` n'a plus de cible ; les prières que l'utilisateur y avait changées sont gardées ; les
   couronnes de constance déjà gagnées pour la Triple Couronne restent.
 - **Petite couronne grain à grain** : forme `PETITE_COURONNE` (`chapelet.ts`), trois Notre Père et douze Je vous salue dessinés en
