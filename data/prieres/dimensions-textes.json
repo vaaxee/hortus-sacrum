@@ -198,7 +198,13 @@
       "releve": "2026-11-22"
     },
     "breviaire-sc:office-dimanche": {
-      "fin": ["adoration", "propitiation", "demande", "intercession", "louange"],
+      "fin": [
+        "adoration",
+        "propitiation",
+        "demande",
+        "intercession",
+        "louange"
+      ],
       "objet": ["sacre-coeur", "ames-du-purgatoire"],
       "grace": ["salut", "perseverance-finale"],
       "personne": ["soi-meme", "defunts"],
@@ -241,12 +247,26 @@
       "fin": ["adoration", "demande", "intercession", "louange"],
       "objet": ["sacre-coeur", "ames-du-purgatoire"],
       "grace": ["salut", "perseverance-finale"],
-      "personne": ["soi-meme", "famille", "amis", "pecheurs", "mourants", "defunts"],
+      "personne": [
+        "soi-meme",
+        "famille",
+        "amis",
+        "pecheurs",
+        "mourants",
+        "defunts"
+      ],
       "forme": ["office"],
       "releve": "2026-11-22"
     },
     "breviaire-sc:office-vendredi": {
-      "fin": ["adoration", "reparation", "propitiation", "demande", "intercession", "louange"],
+      "fin": [
+        "adoration",
+        "reparation",
+        "propitiation",
+        "demande",
+        "intercession",
+        "louange"
+      ],
       "objet": ["passion", "sacre-coeur", "ames-du-purgatoire"],
       "grace": ["salut", "perseverance-finale"],
       "personne": ["soi-meme", "pecheurs", "defunts"],
@@ -451,7 +471,13 @@
     "jardin:chapelet-de-saint-michel-archange": {
       "fin": ["demande"],
       "objet": ["anges"],
-      "grace": ["perseverance-finale", "charite", "vertus", "preservation-du-peche", "protection-et-sante"],
+      "grace": [
+        "perseverance-finale",
+        "charite",
+        "vertus",
+        "preservation-du-peche",
+        "protection-et-sante"
+      ],
       "personne": ["soi-meme"],
       "forme": ["chapelet"],
       "releve": "2026-12-28"
@@ -496,7 +522,12 @@
     "jardin:devoir-envers-la-famille": {
       "fin": ["intercession"],
       "objet": ["saint-joseph"],
-      "grace": ["salut", "perseverance-finale", "sanctification", "graces-temporelles"],
+      "grace": [
+        "salut",
+        "perseverance-finale",
+        "sanctification",
+        "graces-temporelles"
+      ],
       "personne": ["famille", "defunts"],
       "forme": ["acte"],
       "releve": "2026-11-22"
@@ -557,7 +588,12 @@
     "jardin:les-quinze-oraisons-de-sainte-brigitte": {
       "fin": ["action-de-graces", "reparation", "propitiation", "demande"],
       "objet": ["jesus-christ", "passion", "precieux-sang"],
-      "grace": ["salut", "perseverance-finale", "charite", "protection-et-sante"],
+      "grace": [
+        "salut",
+        "perseverance-finale",
+        "charite",
+        "protection-et-sante"
+      ],
       "personne": ["soi-meme"],
       "forme": ["oraison"],
       "releve": "2026-11-22"
@@ -582,7 +618,17 @@
       "fin": ["action-de-graces", "intercession", "louange"],
       "objet": ["precieux-sang", "ames-du-purgatoire"],
       "grace": ["salut", "graces-temporelles"],
-      "personne": ["soi-meme", "famille", "amis", "ennemis", "pecheurs", "eglise-et-pretres", "dirigeants", "mourants", "defunts"],
+      "personne": [
+        "soi-meme",
+        "famille",
+        "amis",
+        "ennemis",
+        "pecheurs",
+        "eglise-et-pretres",
+        "dirigeants",
+        "mourants",
+        "defunts"
+      ],
       "forme": ["oraison", "jaculatoire"],
       "releve": "2026-11-22"
     },
@@ -747,8 +793,19 @@
     "paroissien:litanies-des-saints": {
       "fin": ["propitiation", "demande", "intercession"],
       "objet": ["sainte-vierge", "anges", "saints"],
-      "grace": ["salut", "preservation-du-peche", "protection-et-sante", "graces-temporelles"],
-      "personne": ["soi-meme", "famille", "eglise-et-pretres", "dirigeants", "defunts"],
+      "grace": [
+        "salut",
+        "preservation-du-peche",
+        "protection-et-sante",
+        "graces-temporelles"
+      ],
+      "personne": [
+        "soi-meme",
+        "famille",
+        "eglise-et-pretres",
+        "dirigeants",
+        "defunts"
+      ],
       "forme": ["litanie"],
       "releve": "2026-11-22"
     },
@@ -792,10 +849,32 @@
       "releve": "2026-11-22"
     },
     "paroissien:priere-du-soir": {
-      "fin": ["adoration", "action-de-graces", "propitiation", "demande", "intercession"],
-      "objet": ["trinite", "sainte-vierge", "saint-esprit", "saints", "ames-du-purgatoire"],
+      "fin": [
+        "adoration",
+        "action-de-graces",
+        "propitiation",
+        "demande",
+        "intercession"
+      ],
+      "objet": [
+        "trinite",
+        "sainte-vierge",
+        "saint-esprit",
+        "saints",
+        "ames-du-purgatoire"
+      ],
       "grace": ["preservation-du-peche", "protection-et-sante"],
-      "personne": ["soi-meme", "famille", "amis", "ennemis", "pecheurs", "eglise-et-pretres", "dirigeants", "mourants", "defunts"],
+      "personne": [
+        "soi-meme",
+        "famille",
+        "amis",
+        "ennemis",
+        "pecheurs",
+        "eglise-et-pretres",
+        "dirigeants",
+        "mourants",
+        "defunts"
+      ],
       "forme": ["oraison", "examen"],
       "releve": "2026-11-22"
     },
@@ -846,7 +925,12 @@
     "weber:priere-tres-saint-coeur-de-marie": {
       "fin": ["demande"],
       "objet": ["sainte-vierge", "coeur-immacule"],
-      "grace": ["salut", "perseverance-finale", "vertus", "protection-et-sante"],
+      "grace": [
+        "salut",
+        "perseverance-finale",
+        "vertus",
+        "protection-et-sante"
+      ],
       "personne": ["soi-meme", "eglise-et-pretres"],
       "forme": ["oraison"],
       "releve": "2026-11-22"
