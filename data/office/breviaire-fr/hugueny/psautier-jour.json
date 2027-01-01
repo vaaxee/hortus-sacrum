@@ -1,0 +1,2839 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : Psautier, antiennes, capitules, hymnes et versets de Laudes, Tierce, Sexte, None et Vêpres",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "corps": {
+    "titre": "Ordinaire, Psautier, Commun des saints",
+    "url": "https://archive.org/details/le-breviaire-romain-000001439"
+   },
+   "s13": {
+    "titre": "Propre des saints, fascicule 13",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-des-saints-fascicule-13-000001206"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "methode": "Français recopié mot pour mot sur l’image, puis comparé mot à mot à deux lectures de machine ; désaccords tranchés sur l’image. Tirets longs des hymnes et lignes de vers rendus par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
+ "abreges": "La dernière strophe d'une hymne et sa doxologie font une seule pièce, car la doxologie change de mots d'une férie à l'autre. L'« Ainsi soit-il » qui les suit est la pièce « Amen » de l'Ordinaire. Quand un même latin a plusieurs français selon la férie, une seule forme est gardée ; « note » donne les autres.",
+ "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille.",
+ "pieces": [
+  {
+   "la_sha1": "a8aff8a2deac",
+   "la": "[r]Ant.[/r] Allelúja, * allelúja, allelúja.",
+   "heure": "laudes et vêpres",
+   "fr": "[r]Ant.[/r] Alléluia, alléluia, alléluia.",
+   "page": "14"
+  },
+  {
+   "la_sha1": "fef185e376a5",
+   "la": "[r]Ant.[/r] Allelúja, allelúja, allelúja.",
+   "heure": "laudes, tierce, sexte, none et vêpres",
+   "fr": "[r]Ant.[/r] Alléluia, alléluia, alléluia.",
+   "page": "14"
+  },
+  {
+   "la_sha1": "99d397f96e77",
+   "la": "[r]Ant.[/r] Allelúja, Allelúja, Allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Alléluia, alléluia, alléluia.",
+   "page": "14"
+  },
+  {
+   "la_sha1": "826f7a1f5df6",
+   "la": "[r]Ant.[/r] Allelúja.",
+   "heure": "laudes, none, sexte, tierce et vêpres",
+   "fr": "[r]Ant.[/r] Alléluia.",
+   "page": "14"
+  },
+  {
+   "la_sha1": "f594d7945962",
+   "la": "[r]Ant.[/r] Allelúja, Dóminus regnávit, decórem índuit, allelúja, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Alléluia, le Seigneur a établi son règne, il s'est revêtu de splendeur, alléluia, alléluia.",
+   "page": "15"
+  },
+  {
+   "la_sha1": "0c02201041bd",
+   "la": "[r]Ant.[/r] Jubiláte Deo omnis terra, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Jubilez devant Dieu, terre entière, alléluia.",
+   "page": "16"
+  },
+  {
+   "la_sha1": "5281ea9db569",
+   "la": "[r]Ant.[/r] Jubiláte.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Jubilez.",
+   "page": "16",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "6fc9f3dd550f",
+   "la": "[r]Ant.[/r] Benedícam te in vita mea, Dómine: et in nómine tuo levábo manus meas, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Je vous bénirai dans ma vie, Seigneur, et, en votre nom, j'élèverai mes mains, alléluia.",
+   "page": "17"
+  },
+  {
+   "la_sha1": "aeb55fecee97",
+   "la": "[r]Ant.[/r] Benedícam te.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Je vous bénirai.",
+   "page": "16"
+  },
+  {
+   "la_sha1": "ab3a305c9b00",
+   "la": "[r]Ant.[/r] Tres púeri jussu regis in fornácem missi sunt, non timéntes flammam ignis, dicéntes: Benedíctus Deus, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Les trois enfants jetés dans la fournaise par ordre du roi, ne craignaient point la flamme du feu et disaient : Béni soit Dieu, alléluia.",
+   "page": "18"
+  },
+  {
+   "la_sha1": "cb3983468ecf",
+   "la": "[r]Ant.[/r] Tres púeri.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Les trois enfants.",
+   "page": "17"
+  },
+  {
+   "la_sha1": "07575cc00fd9",
+   "la": "[r]Ant.[/r] Allelúja, laudáte Dóminum de cælis, allelúja, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Alléluia, louez le Seigneur, du haut des cieux, alléluia, alléluia.",
+   "page": "20"
+  },
+  {
+   "la_sha1": "e77f1b13b663",
+   "la": "Benedíctio, et cláritas, et sapiéntia, et gratiárum áctio, honor, virtus, et fortitúdo Deo nostro in sǽcula sæculórum. Amen.",
+   "heure": "laudes",
+   "fr": "Bénédiction, gloire, sagesse, action de grâces, honneur, puissance et force soient à notre Dieu, dans les siècles des siècles. Ainsi soit-il.",
+   "page": "20"
+  },
+  {
+   "la_sha1": "5973919ca865",
+   "la": "Ætérne rerum Cónditor,\nNoctem diémque qui regis,\nEt témporum das témpora,\nUt álleves fastídium.",
+   "heure": "laudes",
+   "fr": "Éternel Créateur du monde,\nQui régis la nuit et le jour\nEt donnes aux heures leur variété\nPour alléger notre ennui !",
+   "page": "20"
+  },
+  {
+   "la_sha1": "87476c537b2c",
+   "la": "Noctúrna lux viántibus\nA nocte noctem ségregans,\nPræco diéi jam sonat,\nJubárque solis évocat.",
+   "heure": "laudes",
+   "fr": "Guide nocturne des voyageurs,\nMarquant les degrés de la nuit,\nDu héraut du jour, résonne le chant,\nÉvoquant l'éclat du soleil.",
+   "page": "20"
+  },
+  {
+   "la_sha1": "aa8bcd61a09f",
+   "la": "Hoc excitátus Lúcifer\nSolvit polum calígine:\nHoc omnis errónum cohors\nViam nocéndi déserit.",
+   "heure": "laudes",
+   "fr": "A sa voix, Lucifer éveillé\nLibère l'horizon de sa brume.\nA sa voix, la troupe des vagabonds\nQuitte le chemin de ses méfaits.",
+   "page": "20"
+  },
+  {
+   "la_sha1": "2f94b118adf2",
+   "la": "Hoc nauta vires cólligit,\nPontíque mitéscunt freta:\nHoc, ipsa petra Ecclésiæ,\nCanénte, culpam díluit.",
+   "heure": "laudes",
+   "fr": "A sa voix le marin recueille ses forces ;\nDe la mer, les vagues s'apaisent ;\nPierre, la pierre de l'Église\nA ce chant a lavé son péché.",
+   "page": "21"
+  },
+  {
+   "la_sha1": "5d7d89b58643",
+   "la": "Surgámus ergo strénue:\nGallus jacéntes éxcitat,\nEt somnoléntos íncrepat,\nGallus negántes árguit.",
+   "heure": "laudes",
+   "fr": "Levons-nous donc courageusement ;\nLe coq éveille ceux qui dorment,\nSon cri secoue les somnolents,\nLe coq accuse les rénégats,",
+   "page": "21"
+  },
+  {
+   "la_sha1": "1d2634e94447",
+   "la": "Gallo canénte, spes redit,\nÆgris salus refúnditur,\nMucro latrónis cónditur,\nLapsis fides revértitur.",
+   "heure": "laudes",
+   "fr": "Au chant du coq, l'espoir renaît,\nAux malades, la santé revient.\nLe brigand rengaîne son glaive,\nLes tombés reprennent confiance.",
+   "page": "21",
+   "lecture": "« rengaîne » à l'impression",
+   "a_l_ecran": [
+    [
+     "rengaîne",
+     "rengaine"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "8f8d0601b962",
+   "la": "Jesu, labántes réspice,\nEt nos vidéndo córrige:\nSi réspicis, labes cadunt,\nFletúque culpa sólvitur.",
+   "heure": "laudes",
+   "fr": "Jésus, regarde les défaillants\nEt que ton regard nous redresse !\nSi tu regardes, les souillures tombent,\nEt, sous les pleurs, les fautes s'effacent.",
+   "page": "21"
+  },
+  {
+   "la_sha1": "ccca963f3a3e",
+   "la": "Tu, lux, refúlge sénsibus,\nMentísque somnum díscute:\nTe nostra vox primum sonet,\nEt vota solvámus tibi.\n\nDeo Patri sit glória,\nEjúsque soli Fílio,\nCum Spíritu Paráclito,\nNunc et per omne sǽculum.",
+   "heure": "laudes",
+   "fr": "O toi ! lumière, brille à nos sens,\nEt de l'esprit dissipe le sommeil !\nA toi d'abord, le son de notre voix\nEt l'acquit de nos vœux.\n\nQu'à Dieu le Père, soit la gloire\nAinsi qu'à son unique Fils\nAvec l'Esprit Paraclet\nMaintenant et dans tous les siècles.",
+   "page": "21"
+  },
+  {
+   "la_sha1": "5d5cf1223840",
+   "la": "Ecce, jam noctis tenuátur umbra,\nLux et auróræ rútilans corúscat:\nSúpplices rerum Dóminum canóra\nVoce precémur:",
+   "heure": "laudes",
+   "fr": "Voici que, de la nuit, l'ombre s'atténue,\nEt que de l'aurore brille la lueur pourprée,\nA genoux devant le Seigneur du monde,\nPrions-le en chantant.",
+   "page": "21"
+  },
+  {
+   "la_sha1": "a8ecc2d6836b",
+   "la": "Ut reos culpæ miserátus omnem\nPellat angórem, tríbuat salútem,\nDonet et nobis bona sempitérnæ\nMúnera pacis.",
+   "heure": "laudes",
+   "fr": "Que prenant en pitié les pécheurs,\nIl chasse l'angoisse, accorde le salut\nEt nous gratifie de l'ineffable don\nDe l'éternelle paix.",
+   "page": "21-22"
+  },
+  {
+   "la_sha1": "e6a98f049cec",
+   "la": "Præstet hoc nobis Déitas beáta\nPatris, ac Nati, paritérque Sancti\nSpíritus, cujus résonat per omnem\nGlória mundum.",
+   "heure": "laudes",
+   "fr": "Qu'elle nous fasse ce don l'heureuse Déité\nDu Père et du Fils, aussi du Saint-Esprit\nDont résonne en tous lieux,\nLa gloire en ce monde.",
+   "page": "22"
+  },
+  {
+   "la_sha1": "a0346a63c397",
+   "la": "℣. Dóminus regnávit, decórem índuit.",
+   "heure": "laudes",
+   "fr": "℣. Le Seigneur a établi son règne et s'est revêtu de beauté.",
+   "page": "22"
+  },
+  {
+   "la_sha1": "5da300bf838e",
+   "la": "℟. Índuit Dóminus fortitúdinem, et præcínxit se virtúte.",
+   "heure": "laudes",
+   "fr": "℟. Le Seigneur s'est revêtu de force et ceint de puissance.",
+   "page": "22"
+  },
+  {
+   "la_sha1": "db8aee83becc",
+   "la": "℣. Dómine, refúgium factus es nobis.",
+   "heure": "laudes",
+   "fr": "℣. Seigneur, vous vous êtes fait notre refuge.",
+   "page": "27"
+  },
+  {
+   "la_sha1": "cba332cf578b",
+   "la": "℟. A generatióne et progénie.",
+   "heure": "laudes",
+   "fr": "℟. De générations en générations.",
+   "page": "27"
+  },
+  {
+   "la_sha1": "ad85fd60ddd0",
+   "la": "[r]Ant.[/r] Allelúja, deduc me, Dómine, in sémitam mandatórum tuórum, allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Alléluia, conduisez-moi, Seigneur, dans la voie de vos commandements, alléluia, alléluia.",
+   "page": "37"
+  },
+  {
+   "la_sha1": "4a33ce324a6b",
+   "la": "[r]Ant.[/r] Allelúja, tuus sum ego, salvum me fac, Dómine, allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Alléluia, je suis vôtre, gardez-moi sauf, Seigneur, alléluia, alléluia.",
+   "page": "41"
+  },
+  {
+   "la_sha1": "5f20725e566d",
+   "la": "[r]Ant.[/r] Allelúja, fáciem tuam, Dómine, illúmina super servum tuum, allelúja, allelúja.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Alléluia, faites luire votre face, Seigneur, sur votre serviteur, alléluia, alléluia.",
+   "page": "44"
+  },
+  {
+   "la_sha1": "8b41404fc33d",
+   "la": "[r]Ant.[/r] Dixit Dóminus Dómino meo: Sede a dextris meis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a dit à mon Seigneur : Assieds-toi à ma droite.",
+   "page": "45"
+  },
+  {
+   "la_sha1": "05f12448fa62",
+   "la": "[r]Ant.[/r] Dixit Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a dit.",
+   "page": "44"
+  },
+  {
+   "la_sha1": "3df2370b8682",
+   "la": "[r]Ant.[/r] Magna ópera Dómini: exquisíta in omnes voluntátes ejus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Grandes sont les œuvres du Seigneur, choisies pour toutes ses volontés.",
+   "page": "46"
+  },
+  {
+   "la_sha1": "64926007fe29",
+   "la": "[r]Ant.[/r] Magna ópera Dómini:",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Grandes sont les œuvres du Seigneur.",
+   "page": "45"
+  },
+  {
+   "la_sha1": "766d1181eb4f",
+   "la": "[r]Ant.[/r] Qui timet Dóminum, in mandátis ejus cupit nimis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Celui qui révère le Seigneur, se complaît grandement dans ses ordonnances.",
+   "page": "47"
+  },
+  {
+   "la_sha1": "dc71299782cd",
+   "la": "[r]Ant.[/r] Qui timet Dóminum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Celui qui révère le Seigneur.",
+   "page": "46"
+  },
+  {
+   "la_sha1": "12fdd07b15f7",
+   "la": "[r]Ant.[/r] Sit nomen Dómini benedíctum in sǽcula.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que le nom du Seigneur soit béni dans tous les siècles.",
+   "page": "48"
+  },
+  {
+   "la_sha1": "37ada2e08627",
+   "la": "[r]Ant.[/r] Sit nomen Dómini.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que le nom du Seigneur soit béni.",
+   "page": "47"
+  },
+  {
+   "la_sha1": "a4529d14914e",
+   "la": "[r]Ant.[/r] Deus autem noster in cælo: ómnia quæcúmque vóluit, fecit.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Notre Dieu, lui, est au ciel, et tout ce qu'il a voulu, il l'a fait.",
+   "page": "50"
+  },
+  {
+   "la_sha1": "93eadc94e55c",
+   "la": "[r]Ant.[/r] Deus autem noster.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Notre Dieu.",
+   "page": "48"
+  },
+  {
+   "la_sha1": "5feb8d774fe4",
+   "la": "Benedíctus Deus, et Pater Dómini nostri Jesu Christi, Pater misericordiárum, et Deus totíus consolatiónis, qui consolátur nos in omni tribulatióne nostra.",
+   "heure": "vêpres",
+   "fr": "Béni soit Dieu, Père de Notre Seigneur Jésus Christ, Père des miséricordes et Dieu de toute consolation, qui nous console en toute notre tribulation.",
+   "page": "50",
+   "note": "texte du dimanche ; aux féries, quelques mots changent : « qui nous console en toutes nos tribulations » (p. 93), « dans toute notre tribulation » (pp. 174, 213, 256) ; « Père des miséricordes et de toute consolation » (p. 256)"
+  },
+  {
+   "la_sha1": "7993949a036f",
+   "la": "Lucis Creátor óptime,\nLucem diérum próferens,\nPrimórdiis lucis novæ,\nMundi parans oríginem:",
+   "heure": "vêpres",
+   "fr": "Créateur très bon de la lumière,\nQui donnant aux jours leur lumière,\nDans l'aube de cette fraîche lumière,\nOrdonnas les débuts du monde,",
+   "page": "50"
+  },
+  {
+   "la_sha1": "63301cd67b51",
+   "la": "Qui mane junctum vésperi\nDiem vocári prǽcipis:\nIllábitur tetrum chaos,\nAudi preces cum flétibus.",
+   "heure": "vêpres",
+   "fr": "Et qui, joignant le matin au soir,\nLeur imposas le nom de jour,\nVois le noir chaos qui menace,\nEntends nos prières et nos larmes.",
+   "page": "51"
+  },
+  {
+   "la_sha1": "d31da71bfc7f",
+   "la": "Ne mens graváta crímine,\nVitæ sit exsul múnere,\nDum nil perénne cógitat,\nSeséque culpis ílligat.",
+   "heure": "vêpres",
+   "fr": "Que l'esprit, sous le poids du péché,\nDu don de la vie ne soit pas exilé,\nTandis que vide de pensées éternelles,\nIl se laisse enliser dans ses fautes.",
+   "page": "51"
+  },
+  {
+   "la_sha1": "7a85a903a6bc",
+   "la": "Cæléste pulset óstium:\nVitále tollat prǽmium:\nVitémus omne nóxium:\nPurgémus omne péssimum.",
+   "heure": "vêpres",
+   "fr": "Qu'il frappe à la porte du ciel ;\nQu'il emporte le prix de la vie !\nÉvitons tout ce qui est coupable,\nPurifions-nous à fond de ce mal souverain.",
+   "page": "51"
+  },
+  {
+   "la_sha1": "a70eb2aeef62",
+   "la": "Præsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "vêpres",
+   "fr": "Fais-nous ce don, Père très bon !\nEt toi l'Unique, égal au Père\nAvec l'Esprit Paraclet,\nRégnant dans tous les siècles.",
+   "page": "51"
+  },
+  {
+   "la_sha1": "668c88796d94",
+   "la": "℣. Dirigátur, Dómine, orátio mea.",
+   "heure": "vêpres",
+   "fr": "℣. Qu'elle monte directement, Seigneur, ma prière.",
+   "page": "51"
+  },
+  {
+   "la_sha1": "2c78ed57f07f",
+   "la": "℟. Sicut incénsum in conspéctu tuo.",
+   "heure": "vêpres",
+   "fr": "℟. Comme l'encens en votre présence.",
+   "page": "94",
+   "note": "« en ta présence » aux pp. 51 et 132, « en votre présence » aux pp. 94, 175, 213 et 257"
+  },
+  {
+   "la_sha1": "e9a9b908542a",
+   "la": "[r]Ant.[/r] Jubiláte Deo in voce exsultatiónis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Jubilez devant Dieu, avec des cris de joie.",
+   "page": "70"
+  },
+  {
+   "la_sha1": "6edee66960ec",
+   "la": "[r]Ant.[/r] Jubiláte * Deo in voce exsultatiónis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Jubilez devant Dieu, avec des cris de joie.",
+   "page": "70"
+  },
+  {
+   "la_sha1": "3a0ba0702096",
+   "la": "[r]Ant.[/r] Inténde voci oratiónis meæ, Rex meus et Deus meus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Écoutez la voix de ma prière, ô mon Roi et mon Dieu.",
+   "page": "72"
+  },
+  {
+   "la_sha1": "319955f7b8eb",
+   "la": "[r]Ant.[/r] Inténde * voci oratiónis meæ, Rex meus et Deus meus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Écoutez la voix de ma prière, ô mon Roi et mon Dieu.",
+   "page": "72"
+  },
+  {
+   "la_sha1": "5f078449d1a5",
+   "la": "[r]Ant.[/r] Inténde.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Écoutez.",
+   "page": "72",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "fe2736fc856f",
+   "la": "[r]Ant.[/r] Deus majestátis intónuit: afférte glóriam nómini ejus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Dieu de majesté a fait éclater son tonnerre : rendez gloire à son nom.",
+   "page": "73"
+  },
+  {
+   "la_sha1": "63cca7013057",
+   "la": "[r]Ant.[/r] Deus majestátis * intónuit: afférte glóriam nómini ejus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Dieu de majesté a fait éclater son tonnerre : rendez gloire à son nom.",
+   "page": "73"
+  },
+  {
+   "la_sha1": "b2cc4ebc4dc6",
+   "la": "[r]Ant.[/r] Deus majestátis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Dieu de majesté.",
+   "page": "73",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "c3dabce16614",
+   "la": "[r]Ant.[/r] Laudámus nomen tuum ínclitum, Deus noster.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Nous louons votre nom glorieux, ô notre Dieu.",
+   "page": "73"
+  },
+  {
+   "la_sha1": "e4c22c2bb33d",
+   "la": "[r]Ant.[/r] Laudámus nomen tuum * ínclitum, Deus noster.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Nous louons votre nom glorieux, ô notre Dieu.",
+   "page": "73"
+  },
+  {
+   "la_sha1": "4a317e151fa8",
+   "la": "[r]Ant.[/r] Laudámus nomen tuum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Nous louons votre nom.",
+   "page": "73",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "86658ee1997a",
+   "la": "[r]Ant.[/r] Laudáte Dóminum omnes gentes.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le Seigneur, vous toutes, ô nations !",
+   "page": "74"
+  },
+  {
+   "la_sha1": "d45749a335b7",
+   "la": "[r]Ant.[/r] Laudáte * Dóminum omnes gentes.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le Seigneur, vous toutes, ô nations !",
+   "page": "74"
+  },
+  {
+   "la_sha1": "976a9be48d23",
+   "la": "[r]Ant.[/r] Laudáte.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez.",
+   "page": "74",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "27d774ed8578",
+   "la": "Nox præcéssit, dies autem appropinquávit. Abiciámus ergo ópera tenebrárum, et induámur arma lucis. Sicut in die honéste ambulémus.",
+   "heure": "laudes",
+   "fr": "La nuit s'en est allée, le jour est venu. Rejetons donc les œuvres de ténèbres et revêtons les armes de lumière. Comme on le fait pendant le jour, comportons-nous honnêtement.",
+   "page": "155",
+   "note": "texte du mercredi, du jeudi et du vendredi ; quelques mots changent le lundi (p. 74 : « La nuit est passée, et voici que le jour est venu »), le mardi (p. 115 : « Voilà la nuit passée et le jour arrive ») et le samedi (p. 278)"
+  },
+  {
+   "la_sha1": "0aad8a628445",
+   "la": "℣. Repléti sumus mane misericórdia tua.",
+   "heure": "laudes",
+   "fr": "℣. Nous sommes comblés dès le matin de votre miséricorde.",
+   "page": "75",
+   "note": "« Nous avons été comblés, dès le matin » aux pp. 116, 156 et 279"
+  },
+  {
+   "la_sha1": "915e542d5d31",
+   "la": "℟. Exsultávimus, et delectáti sumus.",
+   "heure": "laudes",
+   "fr": "℟. Nous avons exulté et nous nous en sommes délectés.",
+   "page": "75",
+   "note": "sans « en » p. 279 ; « et nous en sommes délectés » p. 116"
+  },
+  {
+   "la_sha1": "b08279d9b38f",
+   "la": "[r]Ant.[/r] Benedíctus Dóminus Deus Israël, quia visitávit et liberávit nos.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Béni soit le Seigneur Dieu d'Israël, parce qu'il nous a visités et délivrés.",
+   "page": "75"
+  },
+  {
+   "la_sha1": "2c46c69c262d",
+   "la": "[r]Ant.[/r] Benedíctus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Béni soit le Seigneur.",
+   "page": "75",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "48d2a6ad5372",
+   "la": "[r]Ant.[/r] Miserére mei, Deus, secúndum magnam misericórdiam tuam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Ayez pitié de moi, ô Dieu, selon votre grande miséricorde.",
+   "page": "76"
+  },
+  {
+   "la_sha1": "f24ea7f6c2af",
+   "la": "[r]Ant.[/r] Miserére.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Ayez pitié.",
+   "page": "76"
+  },
+  {
+   "la_sha1": "2092139586cc",
+   "la": "[r]Ant.[/r] Deduc me in justítia tua, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Conduisez-moi dans votre justice, Seigneur.",
+   "page": "76"
+  },
+  {
+   "la_sha1": "37be0d6b1019",
+   "la": "[r]Ant.[/r] Deduc me.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Conduisez-moi.",
+   "page": "76"
+  },
+  {
+   "la_sha1": "5480beb3a769",
+   "la": "[r]Ant.[/r] Dóminus dabit virtútem et benedícet pópulo suo in pace.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Seigneur donnera la force, et bénira son peuple dans la paix.",
+   "page": "76"
+  },
+  {
+   "la_sha1": "37fd98ab0465",
+   "la": "[r]Ant.[/r] Dóminus dabit virtútem.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Seigneur donnera la force.",
+   "page": "76"
+  },
+  {
+   "la_sha1": "be59c55bf812",
+   "la": "[r]Ant.[/r] Dóminus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Seigneur.",
+   "page": "76",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "78aaaf013941",
+   "la": "[r]Ant.[/r] Convérsus est furor tuus, Dómine, et consolátus es me.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Elle est tombée votre colère, ô Seigneur, et vous m'avez consolé.",
+   "page": "77"
+  },
+  {
+   "la_sha1": "41d669a39711",
+   "la": "[r]Ant.[/r] Convérsus est furor tuus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Elle est tombée votre colère.",
+   "page": "76"
+  },
+  {
+   "la_sha1": "8af9b01d460d",
+   "la": "[r]Ant.[/r] Laudáte Dóminum quóniam confirmáta est super nos misericórdia ejus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le Seigneur, car puissante a été sur nous sa miséricorde.",
+   "page": "77"
+  },
+  {
+   "la_sha1": "de3928aa70bf",
+   "la": "[r]Ant.[/r] Illuminátio mea et salus mea Dóminus.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Ma lumière et mon salut, c'est le Seigneur.",
+   "page": "83"
+  },
+  {
+   "la_sha1": "ea9423c9cbfd",
+   "la": "[r]Ant.[/r] Illuminátio mea.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Ma lumière.",
+   "page": "80"
+  },
+  {
+   "la_sha1": "db213bf92385",
+   "la": "[r]Ant.[/r] In tua justítia líbera me, Dómine.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] En votre justice, délivrez-moi, Seigneur.",
+   "page": "86"
+  },
+  {
+   "la_sha1": "7e455b2cf2b4",
+   "la": "[r]Ant.[/r] In tua justítia.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] En votre justice.",
+   "page": "83"
+  },
+  {
+   "la_sha1": "b28adafcc7f1",
+   "la": "[r]Ant.[/r] Exsultáte, justi, et gloriámini, omnes recti corde.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Exultez, justes, et soyez glorifiés, vous tous hommes au cœur droit.",
+   "page": "89"
+  },
+  {
+   "la_sha1": "86acda45decd",
+   "la": "[r]Ant.[/r] Exsultáte, justi.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Exultez, justes.",
+   "page": "86"
+  },
+  {
+   "la_sha1": "9fc7495d32d8",
+   "la": "[r]Ant.[/r] Inclinávit Dóminus * aurem suam mihi.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a incliné son oreille vers moi.",
+   "page": "90"
+  },
+  {
+   "la_sha1": "b9eed6848f60",
+   "la": "[r]Ant.[/r] Inclinávit Dóminus aurem suam mihi.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a incliné son oreille vers moi.",
+   "page": "90"
+  },
+  {
+   "la_sha1": "85f6e7f93517",
+   "la": "[r]Ant.[/r] Inclinávit Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a incliné.",
+   "page": "90",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "8b966028c3db",
+   "la": "[r]Ant.[/r] Vota mea * Dómino reddam coram omni pópulo ejus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] J'accomplirai mes vœux au Seigneur devant tout son peuple.",
+   "page": "91"
+  },
+  {
+   "la_sha1": "47b0649c295f",
+   "la": "[r]Ant.[/r] Vota mea Dómino reddam coram omni pópulo ejus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] J'accomplirai mes vœux au Seigneur devant tout son peuple.",
+   "page": "91"
+  },
+  {
+   "la_sha1": "302690f0f977",
+   "la": "[r]Ant.[/r] Vota mea.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] J'accomplirai mes vœux.",
+   "page": "91",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "991c8dd3a5e7",
+   "la": "[r]Ant.[/r] Clamávi * et Dóminus exaudívit me.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] J'ai crié et le Seigneur m'a exaucé.",
+   "page": "92"
+  },
+  {
+   "la_sha1": "a8974ca069c7",
+   "la": "[r]Ant.[/r] Clamávi et Dóminus exaudívit me.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] J'ai crié et le Seigneur m'a exaucé.",
+   "page": "92"
+  },
+  {
+   "la_sha1": "1f69a55abe80",
+   "la": "[r]Ant.[/r] Clamávi.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] J'ai crié.",
+   "page": "92",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "2166a9f02901",
+   "la": "[r]Ant.[/r] Auxílium meum * a Dómino, qui fecit cælum et terram.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Mon secours vient du Seigneur qui a fait le ciel et la terre.",
+   "page": "92"
+  },
+  {
+   "la_sha1": "be803f4806e2",
+   "la": "[r]Ant.[/r] Auxílium meum a Dómino, qui fecit cælum et terram.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Mon secours vient du Seigneur qui a fait le ciel et la terre.",
+   "page": "92"
+  },
+  {
+   "la_sha1": "2ad657c223df",
+   "la": "[r]Ant.[/r] Auxílium meum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Mon secours.",
+   "page": "92",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "d4c0146292b1",
+   "la": "[r]Ant.[/r] Lætátus sum * in his, quæ dicta sunt mihi.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je me suis réjoui de ce qu'on m'a dit.",
+   "page": "93"
+  },
+  {
+   "la_sha1": "007f776e1fd7",
+   "la": "[r]Ant.[/r] Lætátus sum in his, quæ dicta sunt mihi.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je me suis réjoui de ce qu'on m'a dit.",
+   "page": "93"
+  },
+  {
+   "la_sha1": "b728d2e9ef3e",
+   "la": "[r]Ant.[/r] Lætátus sum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je me suis réjoui.",
+   "page": "93",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "de60a7dfc8a9",
+   "la": "Imménse cæli Cónditor,\nQui mixta ne confúnderent,\nAquæ fluénta dívidens,\nCælum dedísti límitem.",
+   "heure": "vêpres",
+   "fr": "Immense Créateur du ciel\nPour que les éléments ne soient pas confondus\nTu divisas les flots de l'eau,\nEt mis entre eux le firmament,",
+   "page": "93"
+  },
+  {
+   "la_sha1": "b2358a43d4ae",
+   "la": "Firmans locum cæléstibus,\nSimúlque terræ rívulis;\nUt unda flammas témperet,\nTerræ solum ne díssipent.",
+   "heure": "vêpres",
+   "fr": "Fixant un lieu aux eaux du ciel\nAinsi qu'aux ruisseaux de la terre,\nPour que les feux d'en haut soient tempérés par l'eau\nEt ne détruisent pas le sol de la terre.",
+   "page": "94"
+  },
+  {
+   "la_sha1": "669f82fea62c",
+   "la": "Infúnde nunc, piíssime,\nDonum perénnis grátiæ:\nFraudis novæ ne cásibus\nNos error átterat vetus.",
+   "heure": "vêpres",
+   "fr": "Mets en nous maintenant, ô très Bon,\nLe don de l'éternelle grâce,\nPour que sous les coups d'une fraude nouvelle\nL'ancienne erreur ne nous broie pas.",
+   "page": "94"
+  },
+  {
+   "la_sha1": "5ddb541bf001",
+   "la": "Lucem fides adáugeat:\nSic lúminis jubar ferat:\nHæc vana cuncta próterat:\nHanc falsa nulla cómprimant.\n\nPræsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "vêpres",
+   "fr": "Que la foi augmente sa lumière,\nPour que son éclat nous porte ;\nQu'elle méprise toute vanité\nEt que rien de faux ne l'arrête.\n\nFais-nous ce don, Père très bon,\nEt toi l'Unique égal au Père\nAvec l'Esprit Paraclet\nRégnant de tous les siècles.",
+   "page": "94",
+   "lecture": "« Régnant de tous les siècles » à l'impression, « dans » partout ailleurs",
+   "a_l_ecran": [
+    [
+     "Régnant de tous",
+     "Régnant dans tous"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "08f1f2aadcac",
+   "la": "[r]Ant.[/r] Magníficat ánima mea Dóminum, quia respéxit Deus humilitátem meam.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Mon âme magnifie le Seigneur, parce qu'il a daigné regarder ma bassesse.",
+   "page": "94"
+  },
+  {
+   "la_sha1": "b988d6f69f15",
+   "la": "[r]Ant.[/r] Magníficat.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Mon âme magnifie.",
+   "page": "94",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "dfc7324c42d5",
+   "la": "[r]Ant.[/r] Cantáte Dómino et benedícite nómini ejus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Chantez au Seigneur et bénissez son nom.",
+   "page": "111"
+  },
+  {
+   "la_sha1": "ee34b4537819",
+   "la": "[r]Ant.[/r] Cantáte * Dómino et benedícite nómini ejus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Chantez au Seigneur et bénissez son nom.",
+   "page": "111"
+  },
+  {
+   "la_sha1": "929a1cd86a3e",
+   "la": "[r]Ant.[/r] Cantáte.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Chantez au Seigneur.",
+   "page": "111",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e436aaf188bf",
+   "la": "[r]Ant.[/r] Salutáre vultus mei, Deus meus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Salut de ma face, mon Dieu.",
+   "page": "112"
+  },
+  {
+   "la_sha1": "ff857c7340ab",
+   "la": "[r]Ant.[/r] Salutáre vultus mei, * Deus meus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Salut de ma face, mon Dieu.",
+   "page": "112"
+  },
+  {
+   "la_sha1": "10edf3bb4693",
+   "la": "[r]Ant.[/r] Salutáre vultus mei.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Salut de ma face.",
+   "page": "112",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "7bd6fd00bd91",
+   "la": "[r]Ant.[/r] Illúmina, Dómine, vultum tuum super nos.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Faites luire votre face sur nous, Seigneur.",
+   "page": "112"
+  },
+  {
+   "la_sha1": "27e5cf2d43b2",
+   "la": "[r]Ant.[/r] Illúmina, Dómine, * vultum tuum super nos.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Faites luire votre face sur nous, Seigneur.",
+   "page": "112"
+  },
+  {
+   "la_sha1": "d356a3d67261",
+   "la": "[r]Ant.[/r] Illúmina, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Faites luire votre face.",
+   "page": "112",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "8f427c3b8e6a",
+   "la": "[r]Ant.[/r] Exaltáte Regem sæculórum in opéribus vestris.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Exaltez le Roi des siècles dans vos œuvres.",
+   "page": "113"
+  },
+  {
+   "la_sha1": "4b1d0ee7f08f",
+   "la": "[r]Ant.[/r] Exaltáte * Regem sæculórum in opéribus vestris.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Exaltez le Roi des siècles dans vos œuvres.",
+   "page": "113"
+  },
+  {
+   "la_sha1": "7015f8ed4076",
+   "la": "[r]Ant.[/r] Exaltáte.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Exaltez.",
+   "page": "113",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "3be3d0512bbe",
+   "la": "[r]Ant.[/r] Laudáte nomen Dómini, qui statis in domo Dómini.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le nom du Seigneur, vous qui vous tenez dans la maison du Seigneur.",
+   "page": "115"
+  },
+  {
+   "la_sha1": "23b9b1fd48fa",
+   "la": "[r]Ant.[/r] Laudáte * nomen Dómini, qui statis in domo Dómini.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le nom du Seigneur, vous qui vous tenez dans la maison du Seigneur.",
+   "page": "115"
+  },
+  {
+   "la_sha1": "ebc228bd877d",
+   "la": "Ales diéi núntius\nLucem propínquam prǽcinit:\nNos excitátor méntium\nJam Christus ad vitam vocat.",
+   "heure": "laudes",
+   "fr": "L'oiseau messager du jour\nAnnonce la lumière toute proche.\nDe nos esprits, l'Éveilleur,\nLe Christ appelle à la vie.",
+   "page": "115"
+  },
+  {
+   "la_sha1": "df2badc213c7",
+   "la": "Auférte, clamat, léctulos,\nÆgro sopóre désides:\nCastíque, recti, ac sóbrii\nVigiláte, jam sum próximus.",
+   "heure": "laudes",
+   "fr": "Renoncez, nous crie-t-il, à vos lits,\nAu rien faire d'un sommeil maladif ;\nEt chastes, droits et sobres,\nVeillez, me voici tout proche.",
+   "page": "115"
+  },
+  {
+   "la_sha1": "86998d3568f6",
+   "la": "Jesum ciámus vócibus,\nFlentes, precántes, sóbrii:\nInténta supplicátio\nDormíre cor mundum vetat.",
+   "heure": "laudes",
+   "fr": "Appelons Jésus, de nos voix,\nPleurants, priants et tempérants,\nUne supplication attentive\nNe laisse pas dormir un cœur pur.",
+   "page": "115"
+  },
+  {
+   "la_sha1": "484bd1f46305",
+   "la": "Tu, Christe, somnum díscute:\nTu rumpe noctis víncula:\nTu solve peccátum vetus,\nNovúmque lumen íngere.\n\nDeo Patri sit glória,\nEjúsque soli Fílio,\nCum Spíritu Paráclito,\nNunc et per omne sǽculum.",
+   "heure": "laudes",
+   "fr": "O Christ, secoue notre sommeil ;\nRomps les liens de la nuit\nEt les chaînes du vieux péché,\nMets en nous lumière nouvelle.\n\nQu'à Dieu le Père soit la gloire\nAinsi qu'à son Fils unique,\nAvec l'Esprit Paraclet,\nMaintenant et dans tous les siècles.",
+   "page": "115-116"
+  },
+  {
+   "la_sha1": "5cd0b206db67",
+   "la": "[r]Ant.[/r] Eréxit nobis Dóminus cornu salútis in domo David púeri sui.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Seigneur nous a suscité une corne de salut dans la maison de David son serviteur.",
+   "page": "116"
+  },
+  {
+   "la_sha1": "47d90482fb93",
+   "la": "[r]Ant.[/r] Eréxit nobis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Seigneur nous a suscité.",
+   "page": "116",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "a7088f404613",
+   "la": "[r]Ant.[/r] Dele iniquitátem meam, Dómine, secúndum multitúdinem miseratiónum tuárum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Effacez mon iniquité, Seigneur, selon la multitude de vos miséricordes.",
+   "page": "116"
+  },
+  {
+   "la_sha1": "ef1884f118e6",
+   "la": "[r]Ant.[/r] Dele iniquitátem meam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Effacez mon iniquité.",
+   "page": "116"
+  },
+  {
+   "la_sha1": "19d63b995b76",
+   "la": "[r]Ant.[/r] Discérne causam meam, Deus, de gente non sancta.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Séparez ma cause de celle d'une race non sainte.",
+   "page": "116"
+  },
+  {
+   "la_sha1": "3e3cc63d3e41",
+   "la": "[r]Ant.[/r] Discérne causam meam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Séparez ma cause.",
+   "page": "116"
+  },
+  {
+   "la_sha1": "54e5e02ed247",
+   "la": "[r]Ant.[/r] Deus misereátur nostri, et benedícat nobis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que Dieu ait pitié de nous et nous bénisse.",
+   "page": "116"
+  },
+  {
+   "la_sha1": "be2c96e90ac6",
+   "la": "[r]Ant.[/r] Deus misereátur.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que Dieu ait pitié.",
+   "page": "116"
+  },
+  {
+   "la_sha1": "a1e688b3270f",
+   "la": "[r]Ant.[/r] Corrípies me, Dómine, et vivificábis me.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous me corrigerez, Seigneur, et me vivifierez.",
+   "page": "118"
+  },
+  {
+   "la_sha1": "053774240186",
+   "la": "[r]Ant.[/r] Corrípies me, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous me corrigerez, Seigneur.",
+   "page": "116"
+  },
+  {
+   "la_sha1": "ba70ff605e6a",
+   "la": "[r]Ant.[/r] Laudáte Dóminum quia benígnus est, et in servis suis deprecábitur.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le Seigneur car il est bon et sur ses serviteurs sera sa miséricorde.",
+   "page": "118"
+  },
+  {
+   "la_sha1": "f92a809c1797",
+   "la": "[r]Ant.[/r] Respéxit me et exaudívit deprecatiónem meam Dóminus.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Il m'a regardé et il a exaucé ma prière, le Seigneur.",
+   "page": "123"
+  },
+  {
+   "la_sha1": "7aecb15bf502",
+   "la": "[r]Ant.[/r] Respéxit me.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Il m'a regardé.",
+   "page": "120"
+  },
+  {
+   "la_sha1": "03896989cf84",
+   "la": "[r]Ant.[/r] Suscepísti me, Dómine: et confirmásti me in conspéctu tuo.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Vous m'avez soutenu, Seigneur, et fortifié en votre présence.",
+   "page": "125"
+  },
+  {
+   "la_sha1": "9f301501b54b",
+   "la": "[r]Ant.[/r] Suscepísti me, Dómine:",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Vous m'avez soutenu, Seigneur.",
+   "page": "123"
+  },
+  {
+   "la_sha1": "2f89471638d1",
+   "la": "[r]Ant.[/r] Salvásti nos, Dómine, et in nómine tuo confitébimur in sǽcula.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Vous nous avez sauvés, Seigneur, et en votre nom, toujours nous louerons.",
+   "page": "128"
+  },
+  {
+   "la_sha1": "12ff1725bc7e",
+   "la": "[r]Ant.[/r] Salvásti nos.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Vous nous avez sauvés.",
+   "page": "126"
+  },
+  {
+   "la_sha1": "fb50d3035f86",
+   "la": "[r]Ant.[/r] Qui hábitas in cælis, * miserére nobis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Vous qui habitez les cieux, ayez pitié de nous.",
+   "page": "129"
+  },
+  {
+   "la_sha1": "2e4cb0137a00",
+   "la": "[r]Ant.[/r] Qui hábitas in cælis, miserére nobis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Vous qui habitez les cieux, ayez pitié de nous.",
+   "page": "129"
+  },
+  {
+   "la_sha1": "9238a03d8706",
+   "la": "[r]Ant.[/r] Qui hábitas in cælis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Vous qui habitez les cieux.",
+   "page": "129",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "73bd91beda82",
+   "la": "[r]Ant.[/r] Adjutórium nostrum * in nómine Dómini.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Notre secours est dans le nom du Seigneur.",
+   "page": "129"
+  },
+  {
+   "la_sha1": "3dba57b996cc",
+   "la": "[r]Ant.[/r] Adjutórium nostrum in nómine Dómini.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Notre secours est dans le nom du Seigneur.",
+   "page": "129"
+  },
+  {
+   "la_sha1": "bddb4b3ac462",
+   "la": "[r]Ant.[/r] Adjutórium nostrum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Notre secours.",
+   "page": "129",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "0240873e7d06",
+   "la": "[r]Ant.[/r] In circúitu pópuli sui * Dóminus, ex hoc nunc et usque in sǽculum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur est autour de son peuple, dès maintenant et pour toujours.",
+   "page": "130",
+   "note": "annoncée p. 129 : « Autour de son peuple est le Seigneur dès maintenant et pour toujours. »"
+  },
+  {
+   "la_sha1": "b7e97cc9a159",
+   "la": "[r]Ant.[/r] In circúitu pópuli sui Dóminus, ex hoc nunc et usque in sǽculum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur est autour de son peuple, dès maintenant et pour toujours.",
+   "page": "130",
+   "note": "annoncée p. 129 : « Autour de son peuple est le Seigneur dès maintenant et pour toujours. »"
+  },
+  {
+   "la_sha1": "0235be920843",
+   "la": "[r]Ant.[/r] In circúitu pópuli sui.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Autour de son peuple.",
+   "page": "130",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "901c6289bc23",
+   "la": "[r]Ant.[/r] Magnificávit Dóminus * fácere nobíscum: facti sumus lætántes.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur nous a traités magnifiquement et nous sommes devenus tout joyeux.",
+   "page": "130"
+  },
+  {
+   "la_sha1": "b806599f6352",
+   "la": "[r]Ant.[/r] Magnificávit Dóminus fácere nobíscum: facti sumus lætántes.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur nous a traités magnifiquement et nous sommes devenus tout joyeux.",
+   "page": "130"
+  },
+  {
+   "la_sha1": "fedf292377f7",
+   "la": "[r]Ant.[/r] Magnificávit Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur nous a traités magnifiquement.",
+   "page": "130",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "c6ec1c835d07",
+   "la": "[r]Ant.[/r] Dóminus ædíficet * nobis domum, et custódiat civitátem.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que le Seigneur nous bâtisse une maison et garde la cité.",
+   "page": "131"
+  },
+  {
+   "la_sha1": "a69db159ddae",
+   "la": "[r]Ant.[/r] Dóminus ædíficet nobis domum, et custódiat civitátem.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que le Seigneur nous bâtisse une maison et garde la cité.",
+   "page": "131"
+  },
+  {
+   "la_sha1": "b4d077961c65",
+   "la": "[r]Ant.[/r] Dóminus ædíficet.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que le Seigneur nous bâtisse une maison.",
+   "page": "131",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "3a5fc1aeed20",
+   "la": "Tellúris alme Cónditor,\nMundi solum qui séparans,\nPulsis aquæ moléstiis,\nTerram dedísti immóbilem:",
+   "heure": "vêpres",
+   "fr": "Fécond Créateur de la terre\nQui, du monde, séparant le sol\nDégagé des embarras de l'eau,\nAs fait la terre immobile,",
+   "page": "132"
+  },
+  {
+   "la_sha1": "6c5ebdf3cbe8",
+   "la": "Ut germen aptum próferens,\nFulvis decóra flóribus,\nFecúnda fructu sísteret,\nPastúmque gratum rédderet.",
+   "heure": "vêpres",
+   "fr": "Pour qu'elle donnât le germe capable\nDe l'embellir de l'or des fleurs\nEt qu'elle se tînt féconde en fruits\nOffrant une agréable nourriture ;",
+   "page": "132"
+  },
+  {
+   "la_sha1": "3229dadca35f",
+   "la": "Mentis perústæ vúlnera\nMunda viróre grátiæ:\nUt facta fletu díluat,\nMotúsque pravos átterat.",
+   "heure": "vêpres",
+   "fr": "Notre âme est brûlée par ses blessures,\nPurifie-la par verdeur de grâce,\nPour que ses pleurs lavent ses fautes\nEt brisent ses mouvements dépravés.",
+   "page": "132"
+  },
+  {
+   "la_sha1": "7a83f0ec3583",
+   "la": "Jussis tuis obtémperet:\nNullis malis appróximet:\nBonis repléri gáudeat,\nEt mortis ictum nésciat.\n\nPræsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "vêpres",
+   "fr": "Qu'à tes ordres elle soit bien soumise,\nQue d'aucun mal, elle ne s'approche\nQu'elle ait la joie d'être comblée de biens\nEt ignore le coup de la mort (du péché).\n\nFais-nous ce don, Père très bon\nEt toi, l'Unique égal au Père,\nAvec l'Esprit Paraclet,\nRégnant dans tous les siècles.",
+   "page": "132"
+  },
+  {
+   "la_sha1": "a1f5b5cd268b",
+   "la": "[r]Ant.[/r] Exsultávit spíritus meus in Deo salutári meo.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Mon esprit a exulté en Dieu mon Sauveur.",
+   "page": "132"
+  },
+  {
+   "la_sha1": "d21d584668ad",
+   "la": "[r]Ant.[/r] Exsultávit.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Mon esprit a exulté.",
+   "page": "132",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "d7b7c4ba658b",
+   "la": "[r]Ant.[/r] Dóminus regnávit, * exsúltet terra.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Seigneur règne, qu'elle exulte, la terre.",
+   "page": "151"
+  },
+  {
+   "la_sha1": "0ef7b9ba7bd4",
+   "la": "[r]Ant.[/r] Dóminus regnávit, exsúltet terra.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Seigneur règne, qu'elle exulte, la terre.",
+   "page": "151"
+  },
+  {
+   "la_sha1": "5ae7b1825c13",
+   "la": "[r]Ant.[/r] Dóminus regnávit.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le Seigneur règne.",
+   "page": "151",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "cf6db6b821b0",
+   "la": "[r]Ant.[/r] Te decet hymnus, * Deus, in Sion.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A vous convient la louange, ô Dieu, dans Sion.",
+   "page": "152"
+  },
+  {
+   "la_sha1": "40e30745980d",
+   "la": "[r]Ant.[/r] Te decet hymnus, Deus, in Sion.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A vous convient la louange, ô Dieu, dans Sion.",
+   "page": "152"
+  },
+  {
+   "la_sha1": "4c044fef45f0",
+   "la": "[r]Ant.[/r] Te decet hymnus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A vous convient la louange.",
+   "page": "152",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "2581ce9171e8",
+   "la": "[r]Ant.[/r] Tibi, Dómine, psallam, * et intéllegam in via immaculáta.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A vous, Seigneur, mes psaumes, et j'aurai l'intelligence de marcher sans péché.",
+   "page": "153"
+  },
+  {
+   "la_sha1": "9fb8e8142d0c",
+   "la": "[r]Ant.[/r] Tibi, Dómine, psallam, et intéllegam in via immaculáta.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A vous, Seigneur, mes psaumes, et j'aurai l'intelligence de marcher sans péché.",
+   "page": "153"
+  },
+  {
+   "la_sha1": "37c79ce4dee6",
+   "la": "[r]Ant.[/r] Tibi, Dómine, psallam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A vous, Seigneur, mes psaumes.",
+   "page": "153",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "888e6b6211bf",
+   "la": "[r]Ant.[/r] Dómine, magnus es tu, * et præclárus in virtúte tua.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Seigneur, vous êtes grand et magnifique en votre puissance.",
+   "page": "154"
+  },
+  {
+   "la_sha1": "e6de17679182",
+   "la": "[r]Ant.[/r] Dómine, magnus es tu, et præclárus in virtúte tua.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Seigneur, vous êtes grand et magnifique en votre puissance.",
+   "page": "154"
+  },
+  {
+   "la_sha1": "b21f565395e5",
+   "la": "[r]Ant.[/r] Dómine, magnus es tu.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Seigneur, vous êtes grand.",
+   "page": "154",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "0559b745fb8b",
+   "la": "[r]Ant.[/r] Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Seigneur.",
+   "page": "154",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "b29c8af5e5cc",
+   "la": "[r]Ant.[/r] Laudábo Deum meum * in vita mea.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Je louerai mon Dieu, toute ma vie.",
+   "page": "155"
+  },
+  {
+   "la_sha1": "86617345dd2e",
+   "la": "[r]Ant.[/r] Laudábo Deum meum in vita mea.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Je louerai mon Dieu, toute ma vie.",
+   "page": "155"
+  },
+  {
+   "la_sha1": "1c00dc856f80",
+   "la": "[r]Ant.[/r] Laudábo Deum meum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Je louerai mon Dieu.",
+   "page": "155",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "ad91744f8633",
+   "la": "Nox, et tenébræ, et núbila,\nConfúsa mundi et túrbida:\nLux intrat, albéscit polus:\nChristus venit: discédite.",
+   "heure": "laudes",
+   "fr": "Nuit, ténèbres et nuées,\nConfusions et troubles du monde,\nLa lumière entre, l'horizon blanchit\nLe Christ vient, allez-vous-en.",
+   "page": "155"
+  },
+  {
+   "la_sha1": "cbbcf86f964b",
+   "la": "Calígo terræ scínditur\nPercússa solis spículo,\nRebúsque jam color redit,\nVultu niténtis síderis.",
+   "heure": "laudes",
+   "fr": "Le noir brouillard de la terre s'entr'ouvre\nFrappé par le dard du soleil.\nAux choses, la couleur revient,\nSous la face de l'astre étincelant.",
+   "page": "155"
+  },
+  {
+   "la_sha1": "b523231786eb",
+   "la": "Te, Christe, solum nóvimus:\nTe mente pura et simplici,\nFlendo et canéndo quǽsumus,\nInténde nostris sénsibus.",
+   "heure": "laudes",
+   "fr": "C'est toi seul, ô Christ, que nous avons connu,\nC'est toi qu'avec âme pure et simple,\nPleurant et chantant, nous prions.\nTiens compte de nos sentiments.",
+   "page": "155"
+  },
+  {
+   "la_sha1": "7764b45a1adc",
+   "la": "Sunt multa fucis íllita,\nQuæ luce purgéntur tua:\nTu, vera lux cæléstium,\nVultu seréno illúmina.\n\nDeo Patri sit glória,\nEjúsque soli Fílio,\nCum Spíritu Paráclito,\nNunc et per omne sǽculum.",
+   "heure": "laudes",
+   "fr": "Multiples sont les dehors trompeurs\nDont ta lumière lave les fausses couleurs\nO toi, vraie lumière des choses célestes,\nFais luire sur nous la paix de ton visage.\n\nGloire soit à Dieu le Père\nEt à son Fils unique,\nAvec l'Esprit Paraclet\nMaintenant et dans tous les siècles.",
+   "page": "155-156"
+  },
+  {
+   "la_sha1": "f7e1e06915e7",
+   "la": "[r]Ant.[/r] De manu ómnium qui odérunt nos, liberávit nos Dóminus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] De la main de tous ceux qui nous haïssent, le Seigneur nous a délivrés.",
+   "page": "156"
+  },
+  {
+   "la_sha1": "954100c1e705",
+   "la": "[r]Ant.[/r] De manu ómnium.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] De la main de tous ceux.",
+   "page": "156",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "7c449ace32b5",
+   "la": "[r]Ant.[/r] Ámplius lava me, Dómine, ab injustítia mea.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Lavez-moi davantage, Seigneur, de mon injustice.",
+   "page": "156"
+  },
+  {
+   "la_sha1": "40c669240974",
+   "la": "[r]Ant.[/r] Ámplius lava me.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Lavez-moi davantage.",
+   "page": "156"
+  },
+  {
+   "la_sha1": "516b4ed8a8df",
+   "la": "[r]Ant.[/r] Impietátibus nostris tu propitiáberis Deus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Pour nos impiétés soyez indulgent, ô Dieu.",
+   "page": "156"
+  },
+  {
+   "la_sha1": "c8aed9d7f9d6",
+   "la": "[r]Ant.[/r] Impietátibus nostris.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Pour nos iniquités.",
+   "page": "156"
+  },
+  {
+   "la_sha1": "b954e5ede3a9",
+   "la": "[r]Ant.[/r] In innocéntia cordis mei perambulábo, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans l'innocence de mon cœur, je marcherai, Seigneur.",
+   "page": "157"
+  },
+  {
+   "la_sha1": "1194a8c1aadf",
+   "la": "[r]Ant.[/r] In innocéntia.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans l'innocence.",
+   "page": "156"
+  },
+  {
+   "la_sha1": "d280034db6c5",
+   "la": "[r]Ant.[/r] Exsultávit cor meum in Dómino, qui humíliat et súblevat.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Mon cœur a exulté dans le Seigneur qui abaisse et élève.",
+   "page": "158"
+  },
+  {
+   "la_sha1": "00eb59e488ac",
+   "la": "[r]Ant.[/r] Exsultávit cor meum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Mon cœur a exulté.",
+   "page": "157"
+  },
+  {
+   "la_sha1": "403866304cdc",
+   "la": "[r]Ant.[/r] Lauda ánima mea Dóminum, qui érigit elísos et díligit justos.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Loue, mon âme, le Seigneur qui redresse les abattus et qui aime les justes.",
+   "page": "158"
+  },
+  {
+   "la_sha1": "40ef0c545643",
+   "la": "[r]Ant.[/r] Lauda.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Loue.",
+   "page": "158",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "5d1004ce6cda",
+   "la": "[r]Ant.[/r] Deus ádjuvat me: et Dóminus suscéptor est ánimæ meæ.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Dieu m'aide et le Seigneur est le soutien de mon âme.",
+   "page": "164"
+  },
+  {
+   "la_sha1": "13eb5f0eaf42",
+   "la": "[r]Ant.[/r] Deus ádjuvat me:",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Dieu m'aide.",
+   "page": "161"
+  },
+  {
+   "la_sha1": "bf94903a7b5c",
+   "la": "[r]Ant.[/r] In Deo sperávi non timébo quid fáciat mihi homo.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] En Dieu j'ai mis ma confiance, je ne craindrai pas ce que peut me faire l'homme.",
+   "page": "167"
+  },
+  {
+   "la_sha1": "6362159b7421",
+   "la": "[r]Ant.[/r] In Deo sperávi.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] En Dieu, j'ai mis mon espoir.",
+   "page": "164"
+  },
+  {
+   "la_sha1": "817dce37ff6d",
+   "la": "[r]Ant.[/r] Deus meus misericórdia tua prævéniet me.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Mon Dieu, votre miséricorde me préviendra.",
+   "page": "170"
+  },
+  {
+   "la_sha1": "1cbb9f94b52e",
+   "la": "[r]Ant.[/r] Deus meus.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Mon Dieu.",
+   "page": "167"
+  },
+  {
+   "la_sha1": "fedbf071a3bd",
+   "la": "[r]Ant.[/r] Beáti omnes * qui timent Dóminum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux tous ceux qui révèrent le Seigneur.",
+   "page": "171"
+  },
+  {
+   "la_sha1": "44c1f45863d5",
+   "la": "[r]Ant.[/r] Beáti omnes qui timent Dóminum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux tous ceux qui révèrent le Seigneur.",
+   "page": "171"
+  },
+  {
+   "la_sha1": "ba716162e007",
+   "la": "[r]Ant.[/r] Beáti omnes.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux tous ceux.",
+   "page": "171",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "7b962525fd3b",
+   "la": "[r]Ant.[/r] Confundántur omnes * qui odérunt Sion.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Qu'ils soient confondus, tous les ennemis de Sion.",
+   "page": "172"
+  },
+  {
+   "la_sha1": "57dbc69d01b9",
+   "la": "[r]Ant.[/r] Confundántur omnes qui odérunt Sion.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Qu'ils soient confondus, tous les ennemis de Sion.",
+   "page": "172"
+  },
+  {
+   "la_sha1": "1552d2927770",
+   "la": "[r]Ant.[/r] Confundántur omnes.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Qu'ils soient confondus.",
+   "page": "172",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "49840cf342b4",
+   "la": "[r]Ant.[/r] De profúndis * clamávi ad te, Dómine.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Du fond de l'abîme j'ai crié vers vous, Seigneur.",
+   "page": "172"
+  },
+  {
+   "la_sha1": "90e0a20800d7",
+   "la": "[r]Ant.[/r] De profúndis clamávi ad te, Dómine.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Du fond de l'abîme j'ai crié vers vous, Seigneur.",
+   "page": "172"
+  },
+  {
+   "la_sha1": "90335e0f9f76",
+   "la": "[r]Ant.[/r] De profúndis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Du fond de l'abîme.",
+   "page": "172",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "3aab415384a8",
+   "la": "[r]Ant.[/r] Dómine, * non est exaltátum cor meum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, il n'est pas orgueilleux, mon cœur.",
+   "page": "173"
+  },
+  {
+   "la_sha1": "b10c5c00e6b8",
+   "la": "[r]Ant.[/r] Dómine, non est exaltátum cor meum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, il n'est pas orgueilleux, mon cœur.",
+   "page": "173"
+  },
+  {
+   "la_sha1": "0559b745fb8b",
+   "la": "[r]Ant.[/r] Dómine.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur.",
+   "page": "173",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "061b44edf498",
+   "la": "[r]Ant.[/r] Elégit Dóminus * Sion in habitatiónem sibi.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur s'est choisi Sion comme habitation.",
+   "page": "174"
+  },
+  {
+   "la_sha1": "e760c30d0469",
+   "la": "[r]Ant.[/r] Elégit Dóminus Sion in habitatiónem sibi.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur s'est choisi Sion comme habitation.",
+   "page": "174"
+  },
+  {
+   "la_sha1": "5de380731666",
+   "la": "[r]Ant.[/r] Elégit Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur s'est choisi.",
+   "page": "174",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "44302b27f730",
+   "la": "Cæli Deus sanctíssime,\nQui lúcidas mundi plagas\nCandóre pingis ígneo,\nAugens decóro lúmine:",
+   "heure": "vêpres",
+   "fr": "Du ciel, Dieu très saint,\nQui aux claires plages du monde,\nLes peignant d'un éclat de flamme,\nAjoute un lumineux décor.",
+   "page": "174"
+  },
+  {
+   "la_sha1": "736a93a417e9",
+   "la": "Quarto die qui flámmeam\nDum solis accéndis rotam,\nLunæ minístras órdinem,\nVagósque cursus síderum:",
+   "heure": "vêpres",
+   "fr": "Toi qui allumes en ce quatrième jour\nLe disque enflammé du soleil,\nQui marques à la lune ses phases\nEt aux étoiles leur course vagabonde.",
+   "page": "175"
+  },
+  {
+   "la_sha1": "06aa31f45eaf",
+   "la": "Ut nóctibus, vel lúmini\nDiremptiónis términum,\nPrimórdiis et ménsium\nSignum dares notíssimum;",
+   "heure": "vêpres",
+   "fr": "Pour qu'aux nuits et aux jours\nUn terme de séparation,\nEt aux débuts des mois\nUn signe éclatant soient donnés.",
+   "page": "175"
+  },
+  {
+   "la_sha1": "c173e4ed2b28",
+   "la": "Expélle noctem córdium:\nAbstérge sordes méntium:\nResólve culpæ vínculum:\nEvérte moles críminum.\n\nPræsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "vêpres",
+   "fr": "Chasse la nuit des cœurs,\nLave les souillures des âmes,\nBrise les liens du péché,\nRuine les môles de nos fautes.\n\nFais-nous ce don, Père très bon,\nEt toi l'Unique égal au Père,\nAvec l'Esprit Paraclet,\nRégnant dans tous les siècles.",
+   "page": "175"
+  },
+  {
+   "la_sha1": "8ad6f2fabc40",
+   "la": "[r]Ant.[/r] Respéxit Dóminus humilitátem meam, et fecit in me magna, qui potens est.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a daigné regarder ma bassesse et il a fait en moi de grandes choses, celui qui est puissant.",
+   "page": "175"
+  },
+  {
+   "la_sha1": "7b79f81b3740",
+   "la": "[r]Ant.[/r] Respéxit Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a daigné regarder.",
+   "page": "175",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "ef2c0f6e5cbc",
+   "la": "[r]Ant.[/r] Jubiláte * in conspéctu regis Dómini.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Jubilez en présence du Roi Seigneur.",
+   "page": "191"
+  },
+  {
+   "la_sha1": "2ee57e0b95b9",
+   "la": "[r]Ant.[/r] Jubiláte in conspéctu regis Dómini.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Jubilez en présence du Roi Seigneur.",
+   "page": "191"
+  },
+  {
+   "la_sha1": "430af30b0f86",
+   "la": "[r]Ant.[/r] Dómine, * refúgium factus es nobis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Seigneur, vous nous êtes devenu un refuge.",
+   "page": "192"
+  },
+  {
+   "la_sha1": "8aadf0d02963",
+   "la": "[r]Ant.[/r] Dómine, refúgium factus es nobis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Seigneur, vous nous êtes devenu un refuge.",
+   "page": "192"
+  },
+  {
+   "la_sha1": "d456e7a7e772",
+   "la": "[r]Ant.[/r] Dómine, * in cælo misericórdia tua.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Seigneur, dans le ciel est votre miséricorde.",
+   "page": "193"
+  },
+  {
+   "la_sha1": "6f8cba7c876d",
+   "la": "[r]Ant.[/r] Dómine, in cælo misericórdia tua.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Seigneur, dans le ciel est votre miséricorde.",
+   "page": "193"
+  },
+  {
+   "la_sha1": "cfe2e3a40b1e",
+   "la": "[r]Ant.[/r] Pópulus meus, * ait Dóminus, bonis meis adimplébitur.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Mon peuple, dit le Seigneur, sera comblé de mes biens.",
+   "page": "194"
+  },
+  {
+   "la_sha1": "e15b98405aac",
+   "la": "[r]Ant.[/r] Pópulus meus, ait Dóminus, bonis meis adimplébitur.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Mon peuple, dit le Seigneur, sera comblé de mes biens.",
+   "page": "194"
+  },
+  {
+   "la_sha1": "a5ea50415513",
+   "la": "[r]Ant.[/r] Pópulus meus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Mon peuple.",
+   "page": "194",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "24aa2763a5b6",
+   "la": "[r]Ant.[/r] Deo nostro * jucúnda sit laudátio.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Qu'à notre Dieu soit une agréable louange.",
+   "page": "195"
+  },
+  {
+   "la_sha1": "147876addd5a",
+   "la": "[r]Ant.[/r] Deo nostro jucúnda sit laudátio.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Qu'à notre Dieu soit une agréable louange.",
+   "page": "195"
+  },
+  {
+   "la_sha1": "3a2ac22f18d3",
+   "la": "[r]Ant.[/r] Deo nostro.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Qu'à notre Dieu.",
+   "page": "195",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "fe0c7c31c2a7",
+   "la": "Lux ecce surgit áurea,\nPallens facéssat cǽcitas,\nQuæ nosmet in præceps diu\nErróre traxit dévio.",
+   "heure": "laudes",
+   "fr": "Voici que surgit la lumière dorée ;\nQu'elles partent, en pâlissant, les ténèbres\nQui trop longtemps au précipice\nDu faux chemin, nous ont entraînés.",
+   "page": "195"
+  },
+  {
+   "la_sha1": "61cf8e90c928",
+   "la": "Hæc lux serénum cónferat,\nPurósque nos præstet sibi:\nNihil loquámur súbdolum:\nVolvámus obscúrum nihil.",
+   "heure": "laudes",
+   "fr": "Que cette lumière nous donne la paix,\nQu'elle nous rende purs devant elle,\nSans plus de ruse en nos paroles,\nSans rien d'obscur en notre cœur.",
+   "page": "195"
+  },
+  {
+   "la_sha1": "75297362e6e1",
+   "la": "Sic tota decúrrat dies,\nNe lingua mendax, ne manus\nOculíve peccent lúbrici,\nNe noxa corpus ínquinet.",
+   "heure": "laudes",
+   "fr": "Qu'ainsi se passe tout le jour,\nSans qu'une langue menteuse, et les mains\nEt les yeux glissent dans le péché,\nSans qu'une faute souille le corps.",
+   "page": "195"
+  },
+  {
+   "la_sha1": "38da34a2d5ef",
+   "la": "Speculátor astat désuper,\nQui nos diébus ómnibus,\nActúsque nostros próspicit\nA luce prima in vésperum.\n\nDeo Patri sit glória,\nEjúsque soli Fílio,\nCum Spíritu Paráclito,\nNunc et per omne sǽculum.",
+   "heure": "laudes",
+   "fr": "En haut se tient le grand Veilleur\nQui tous les jours examine\nEt nous-mêmes et nos actions,\nDepuis l'aurore jusqu'au soir.\n\nGloire soit à Dieu le Père\nEt à son Fils unique,\nAvec l'Esprit Paraclet,\nMaintenant et dans tous les siècles.",
+   "page": "196"
+  },
+  {
+   "la_sha1": "da06adbb1610",
+   "la": "[r]Ant.[/r] In sanctitáte serviámus Dómino, et liberábit nos ab inimícis nostris.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans la sainteté servons le Seigneur et il nous délivrera de nos ennemis.",
+   "page": "196"
+  },
+  {
+   "la_sha1": "1b36ae29f620",
+   "la": "[r]Ant.[/r] In sanctitáte.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans la sainteté.",
+   "page": "196",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "5b15ff8496c9",
+   "la": "[r]Ant.[/r] Tibi soli peccávi, Dómine, miserére mei.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Contre vous seul, j'ai péché, Seigneur, ayez pitié de moi.",
+   "page": "196"
+  },
+  {
+   "la_sha1": "d5f58705ee9d",
+   "la": "[r]Ant.[/r] Tibi soli peccávi.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Contre vous seul, j'ai péché.",
+   "page": "196"
+  },
+  {
+   "la_sha1": "f0df57b93a1a",
+   "la": "[r]Ant.[/r] Convértere, Dómine, et deprecábilis esto super servos tuos.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Revenez, Seigneur, et soyez miséricordieux pour vos serviteurs.",
+   "page": "196"
+  },
+  {
+   "la_sha1": "509bc356a420",
+   "la": "[r]Ant.[/r] Convértere, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Revenez, Seigneur.",
+   "page": "196"
+  },
+  {
+   "la_sha1": "2e141e11c5ad",
+   "la": "[r]Ant.[/r] Multiplicásti, Deus, misericórdiam tuam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous avez multiplié, Seigneur, votre miséricorde.",
+   "page": "197"
+  },
+  {
+   "la_sha1": "723479488bd2",
+   "la": "[r]Ant.[/r] Multiplicásti, Deus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous avez multiplié, ô Dieu.",
+   "page": "197"
+  },
+  {
+   "la_sha1": "24b146a713ab",
+   "la": "[r]Ant.[/r] Fortitúdo mea et laus mea Dóminus: et factus est mihi in salútem.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Ma force et ma louange, c'est le Seigneur et il est devenu mon salut.",
+   "page": "198"
+  },
+  {
+   "la_sha1": "90fd4381b173",
+   "la": "[r]Ant.[/r] Fortitúdo mea.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Ma force.",
+   "page": "197"
+  },
+  {
+   "la_sha1": "88e68d4aa17b",
+   "la": "[r]Ant.[/r] Laudáte Dóminum qui sanat contrítos corde, et álligat contritiónes eórum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le Seigneur qui guérit les cœurs brisés et panse leurs blessures.",
+   "page": "199"
+  },
+  {
+   "la_sha1": "261e44606751",
+   "la": "[r]Ant.[/r] Quam bonus Israël Deus, his, qui recto sunt corde.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Combien bon est Dieu, Israël, pour ceux qui ont le cœur droit.",
+   "page": "204"
+  },
+  {
+   "la_sha1": "273b42f8e6a8",
+   "la": "[r]Ant.[/r] Quam bonus.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Combien bon.",
+   "page": "201"
+  },
+  {
+   "la_sha1": "bc5415a2a90e",
+   "la": "[r]Ant.[/r] Memor esto congregatiónis tuæ, Dómine, quam possedísti ab inítio.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Souvenez-vous, Seigneur, de votre congrégation qui est vôtre dès le commencement.",
+   "page": "206"
+  },
+  {
+   "la_sha1": "38acaa6a02c5",
+   "la": "[r]Ant.[/r] Memor esto.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Souvenez-vous.",
+   "page": "204"
+  },
+  {
+   "la_sha1": "f9ba7ff0e0ff",
+   "la": "[r]Ant.[/r] Invocábimus nomen tuum, Dómine: narrábimus mirabília tua.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Nous invoquerons votre nom, Seigneur, nous raconterons vos merveilles.",
+   "page": "208"
+  },
+  {
+   "la_sha1": "f3ecf062dcc4",
+   "la": "[r]Ant.[/r] Invocábimus.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Nous invoquerons.",
+   "page": "206"
+  },
+  {
+   "la_sha1": "da995d8eec04",
+   "la": "[r]Ant.[/r] Ecce quam bonum * et quam jucúndum habitáre fratres in unum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Voici comme il est bon et combien doux de vivre en frères bien unis.",
+   "page": "209"
+  },
+  {
+   "la_sha1": "f96aa0fec4c5",
+   "la": "[r]Ant.[/r] Ecce quam bonum et quam jucúndum habitáre fratres in unum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Voici comme il est bon et combien doux de vivre en frères bien unis.",
+   "page": "209"
+  },
+  {
+   "la_sha1": "7fd8adda3b7c",
+   "la": "[r]Ant.[/r] Ecce quam bonum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Voici comme il est bon.",
+   "page": "209",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "b4e3ed0f3de6",
+   "la": "[r]Ant.[/r] Confitémini Dómino * quóniam in ætérnum misericórdia ejus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Louez le Seigneur, car éternelle est sa miséricorde.",
+   "page": "209"
+  },
+  {
+   "la_sha1": "7a8407ca2c0d",
+   "la": "[r]Ant.[/r] Confitémini Dómino quóniam in ætérnum misericórdia ejus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Louez le Seigneur, car éternelle est sa miséricorde.",
+   "page": "209"
+  },
+  {
+   "la_sha1": "b67938ee7609",
+   "la": "[r]Ant.[/r] Confitémini Dómino.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Louez le Seigneur.",
+   "page": "209",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "5d313c20268b",
+   "la": "[r]Ant.[/r] Confitémini Dómino * quia in humilitáte nostra memor fuit nostri.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Louez le Seigneur, car dans notre abaissement, il s'est souvenu de nous.",
+   "page": "211"
+  },
+  {
+   "la_sha1": "895ac1fe8cd3",
+   "la": "[r]Ant.[/r] Confitémini Dómino quia in humilitáte nostra memor fuit nostri.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Louez le Seigneur, car dans notre abaissement, il s'est souvenu de nous.",
+   "page": "211"
+  },
+  {
+   "la_sha1": "f393a7647519",
+   "la": "[r]Ant.[/r] Adhǽreat lingua mea * fáucibus meis, si non memínero tui Jerúsalem.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Qu'elle s'attache, ma langue, à mon palais, si je ne me souviens plus de toi, Jérusalem.",
+   "page": "212"
+  },
+  {
+   "la_sha1": "48dc1277821d",
+   "la": "[r]Ant.[/r] Adhǽreat lingua mea fáucibus meis, si non memínero tui Jerúsalem.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Qu'elle s'attache, ma langue, à mon palais, si je ne me souviens plus de toi, Jérusalem.",
+   "page": "212"
+  },
+  {
+   "la_sha1": "6cc87abbb78c",
+   "la": "[r]Ant.[/r] Adhǽreat lingua mea.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Qu'elle s'attache, ma langue.",
+   "page": "212",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "636f4d72b813",
+   "la": "[r]Ant.[/r] Confitébor * nómini tuo, Dómine, super misericórdia et veritáte tua.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je louerai votre nom, Seigneur, à cause de votre miséricorde et de votre fidélité.",
+   "page": "213"
+  },
+  {
+   "la_sha1": "aed22ba2e2c8",
+   "la": "[r]Ant.[/r] Confitébor nómini tuo, Dómine, super misericórdia et veritáte tua.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je louerai votre nom, Seigneur, à cause de votre miséricorde et de votre fidélité.",
+   "page": "213"
+  },
+  {
+   "la_sha1": "7d9d54d17641",
+   "la": "[r]Ant.[/r] Confitébor.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je louerai.",
+   "page": "213",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "da4339f47253",
+   "la": "Magnæ Deus poténtiæ,\nQui fértili natos aqua\nPartim relínquis gúrgiti,\nPartim levas in áëra.",
+   "heure": "vêpres",
+   "fr": "Dieu de grandiose puissance,\nDes vivants nés de l'eau féconde,\nTu laisses une partie à l'océan,\nEt élèves l'autre dans les airs,",
+   "page": "213"
+  },
+  {
+   "la_sha1": "d8682c24a3b0",
+   "la": "Demérsa lymphis ímprimens,\nSubvécta cælis érigens:\nUt stirpe ab una pródita,\nDivérsa répleant loca:",
+   "heure": "vêpres",
+   "fr": "Pesant sur ceux que couvrent les flots,\nÉlevant ceux qui sont emportés dans les cieux,\nPour que sortis d'une même souche,\nIls remplissent des lieux si divers.",
+   "page": "213"
+  },
+  {
+   "la_sha1": "cdaeab03b0c7",
+   "la": "Largíre cunctis sérvulis,\nQuos mundat unda Sánguinis,\nNescíre lapsus críminum,\nNec ferre mortis tǽdium.",
+   "heure": "vêpres",
+   "fr": "Accorde à tous tes serviteurs\nQue purifie l'onde du Sang (du Christ)\nD'ignorer les chutes criminelles,\nEt de ne point souffrir le dégoût de la mort,",
+   "page": "213"
+  },
+  {
+   "la_sha1": "9fc85411f0de",
+   "la": "Ut culpa nullum déprimat:\nNullum éfferat jactántia:\nElísa mens ne cóncidat:\nEláta mens ne córruat.\n\nPræsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "vêpres",
+   "fr": "Pour que le péché n'en abatte aucun,\nQu'aucun ne s'exalte d'orgueil,\nDe peur que l'âme abattue ne succombe\nOu, qu'exaltée, elle coure à sa ruine.\n\nFais-nous ce don Père très bon\nEt toi l'Unique égal au Père\nAvec l'Esprit Paraclet\nRégnant dans tous les siècles.",
+   "page": "213"
+  },
+  {
+   "la_sha1": "9b38f8d7d750",
+   "la": "[r]Ant.[/r] Fecit Deus poténtiam in brácchio suo: dispérsit supérbos mente cordis sui.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Dieu a déployé la puissance de son bras ; il a dispersé ceux qui s'enorgueillissaient des pensées de leur cœur.",
+   "page": "214"
+  },
+  {
+   "la_sha1": "cc5f2b553c9c",
+   "la": "[r]Ant.[/r] Fecit Deus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Dieu a déployé la puissance.",
+   "page": "214",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "450c6756c70b",
+   "la": "[r]Ant.[/r] Exaltáte * Dóminum Deum nostrum, et adoráte in monte sancto ejus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Exaltez le Seigneur notre Dieu et adorez-le sur sa sainte montagne.",
+   "page": "231"
+  },
+  {
+   "la_sha1": "f7bcd3004213",
+   "la": "[r]Ant.[/r] Exaltáte Dóminum Deum nostrum, et adoráte in monte sancto ejus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Exaltez le Seigneur notre Dieu et adorez-le sur sa sainte montagne.",
+   "page": "231"
+  },
+  {
+   "la_sha1": "410cff765d1e",
+   "la": "[r]Ant.[/r] Éripe me * de inimícis meis, Dómine, ad te confúgi.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Arrachez-moi à mes ennemis, Seigneur, vers vous je me suis réfugié.",
+   "page": "232",
+   "note": "annoncée p. 231 : « c'est vers vous que je me suis réfugié. »"
+  },
+  {
+   "la_sha1": "a16b348e1bb5",
+   "la": "[r]Ant.[/r] Éripe me de inimícis meis, Dómine, ad te confúgi.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Arrachez-moi à mes ennemis, Seigneur, vers vous je me suis réfugié.",
+   "page": "232",
+   "note": "annoncée p. 231 : « c'est vers vous que je me suis réfugié. »"
+  },
+  {
+   "la_sha1": "db506250dbe8",
+   "la": "[r]Ant.[/r] Éripe me.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Arrachez-moi.",
+   "page": "232",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "86010a2dc202",
+   "la": "[r]Ant.[/r] Benedixísti, * Dómine, terram tuam: remisísti iniquitátem plebis tuæ.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous avez béni, Seigneur, votre terre et remis l'iniquité de votre peuple.",
+   "page": "233"
+  },
+  {
+   "la_sha1": "881c4cae3b42",
+   "la": "[r]Ant.[/r] Benedixísti, Dómine, terram tuam: remisísti iniquitátem plebis tuæ.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous avez béni, Seigneur, votre terre et remis l'iniquité de votre peuple.",
+   "page": "233"
+  },
+  {
+   "la_sha1": "e2ed5e59ee5f",
+   "la": "[r]Ant.[/r] Benedixísti.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous avez béni.",
+   "page": "233",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "aadd54e6126f",
+   "la": "[r]Ant.[/r] In Dómino justificábitur * et laudábitur omne semen Israël.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans le Seigneur sera justifiée et louée toute la race d'Israël.",
+   "page": "234"
+  },
+  {
+   "la_sha1": "e19f2e5aba0b",
+   "la": "[r]Ant.[/r] In Dómino justificábitur et laudábitur omne semen Israël.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans le Seigneur sera justifiée et louée toute la race d'Israël.",
+   "page": "234"
+  },
+  {
+   "la_sha1": "b5894193deb2",
+   "la": "[r]Ant.[/r] In Dómino justificábitur.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans le Seigneur sera justifiée.",
+   "page": "234",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "b1fcc626d23c",
+   "la": "[r]Ant.[/r] Lauda, * Jerúsalem, Dóminum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Loue, Jérusalem, le Seigneur.",
+   "page": "235"
+  },
+  {
+   "la_sha1": "9d852d21f4eb",
+   "la": "[r]Ant.[/r] Lauda, Jerúsalem, Dóminum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Loue, Jérusalem, le Seigneur.",
+   "page": "235"
+  },
+  {
+   "la_sha1": "baa8778df41f",
+   "la": "Ætérna cæli glória,\nBeáta spes mortálium,\nSummi Tonántis Únice,\nCastǽque proles Vírginis:",
+   "heure": "laudes",
+   "fr": "Éternelle, gloire du ciel,\nBienheureux espoir des mortels,\nFils unique du Maître de la foudre\nEt enfant d'une chaste Vierge,",
+   "page": "235"
+  },
+  {
+   "la_sha1": "042c3c22c372",
+   "la": "Da déxteram surgéntibus,\nExsúrgat et mens sóbria,\nFlagrans et in laudem Dei\nGrates repéndat débitas.",
+   "heure": "laudes",
+   "fr": "Tends la main à ceux qui se lèvent,\nQu'ils se lèvent avec l'âme sobre,\nArdente à la louange de Dieu\nEt lui rendant de dignes actions de grâces.",
+   "page": "235"
+  },
+  {
+   "la_sha1": "573a6c4c6ac9",
+   "la": "Ortus refúlget Lúcifer,\nPræítque solem núntius:\nCadunt ténebræ nóctium:\nLux sancta nos illúminet.",
+   "heure": "laudes",
+   "fr": "A l'horizon, brille Lucifer\nQui devance le soleil et l'annonce.\nElles tombent les ténèbres des nuits ;\nQue sainte lumière nous illumine !",
+   "page": "235-236"
+  },
+  {
+   "la_sha1": "a5ade9359c9c",
+   "la": "Ortus refúlget Lúcifer,\nPræítque solem núntius:\nCadunt tenébræ nóctium:\nLux sancta nos illúminet.",
+   "heure": "laudes",
+   "fr": "A l'horizon, brille Lucifer\nQui devance le soleil et l'annonce.\nElles tombent les ténèbres des nuits ;\nQue sainte lumière nous illumine !",
+   "page": "235-236"
+  },
+  {
+   "la_sha1": "42985e44f404",
+   "la": "Manénsque nostris sénsibus,\nNoctem repéllat sǽculi,\nOmníque fine témporis\nPurgáta servet péctora.",
+   "heure": "laudes",
+   "fr": "Et que restant en nos sentiments,\nElle en éloigne la nuit du siècle,\nEt de toute fin temporelle,\nGarde nos cœurs bien purifiés.",
+   "page": "236"
+  },
+  {
+   "la_sha1": "5309f7a80238",
+   "la": "Quæsíta jam primum fides\nIn corde radíces agat:\nSecúnda spes congáudeat,\nQua major exstat cáritas.\n\nDeo Patri sit glória,\nEjúsque soli Fílio,\nCum Spíritu Paráclito,\nNunc et per omne sǽculum.",
+   "heure": "laudes",
+   "fr": "Que demandée tout d'abord la foi\nPousse ses racines dans le cœur ;\nEt que la suive la joie de l'espérance,\nPar qui plus grande devient la charité.\n\nGloire soit au Dieu Père,\nEt à son Fils unique,\nAvec l'Esprit Paraclet,\nMaintenant et dans tous les siècles.",
+   "page": "236"
+  },
+  {
+   "la_sha1": "14242a9f3e9d",
+   "la": "[r]Ant.[/r] Per víscera misericórdiæ Dei nostri visitávit nos Óriens ex alto.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Grâce au cœur de miséricorde de notre Dieu, il nous a visités, le Soleil levant d'en Haut.",
+   "page": "236"
+  },
+  {
+   "la_sha1": "1c909b4662d5",
+   "la": "[r]Ant.[/r] Per víscera misericórdiæ.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Grâce au cœur de miséricorde.",
+   "page": "236",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "39b80e8806ba",
+   "la": "[r]Ant.[/r] Cor contrítum et humiliátum, Deus, non despícies.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le cœur contrit et humilié, ô Dieu, vous ne le mépriserez pas.",
+   "page": "237"
+  },
+  {
+   "la_sha1": "cf9a3cddd02e",
+   "la": "[r]Ant.[/r] Cor contrítum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le cœur contrit.",
+   "page": "236"
+  },
+  {
+   "la_sha1": "95dba8c0f705",
+   "la": "[r]Ant.[/r] Propter nomen tuum, Dómine, vivificábis me in æquitáte tua.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A cause de votre nom, Seigneur, vous me vivifierez dans votre justice.",
+   "page": "237"
+  },
+  {
+   "la_sha1": "516717298ff2",
+   "la": "[r]Ant.[/r] Propter nomen tuum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A cause de votre nom.",
+   "page": "237"
+  },
+  {
+   "la_sha1": "71fb5faca29d",
+   "la": "[r]Ant.[/r] Deus, tu convérsus vivificábis nos, et plebs tua lætábitur in te.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] O Dieu, c'est vous qui, tourné vers nous, nous vivifierez et votre peuple se réjouira en vous.",
+   "page": "237"
+  },
+  {
+   "la_sha1": "f48076e7a548",
+   "la": "[r]Ant.[/r] Deus, tu convérsus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] O Dieu, c'est vous qui, tourné vers nous.",
+   "page": "237"
+  },
+  {
+   "la_sha1": "a9dd96aa36f7",
+   "la": "[r]Ant.[/r] Cum irátus fúeris, Dómine, misericórdiæ recordáberis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans votre courroux, Seigneur, souvenez-vous de votre miséricorde.",
+   "page": "239"
+  },
+  {
+   "la_sha1": "e34ce4a12da0",
+   "la": "[r]Ant.[/r] Cum irátus fúeris.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dans votre courroux.",
+   "page": "237"
+  },
+  {
+   "la_sha1": "dc82420cf309",
+   "la": "[r]Ant.[/r] Lauda Deum tuum, Sion, qui annúntiat judícia sua Israël.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Loue, Sion, ton Dieu qui annonce ses jugements à Israël.",
+   "page": "239"
+  },
+  {
+   "la_sha1": "17e63d53b1b7",
+   "la": "[r]Ant.[/r] Éxcita, Dómine, poténtiam tuam, ut salvos fácias nos.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Réveillez, Seigneur, notre puissance, pour nous sauver.",
+   "page": "245",
+   "lecture": "« notre puissance » à l'impression, pour « votre » (poténtiam tuam)",
+   "a_l_ecran": [
+    [
+     "notre puissance",
+     "votre puissance"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "419d311eebfc",
+   "la": "[r]Ant.[/r] Éxcita, Dómine.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Réveillez, Seigneur.",
+   "page": "243"
+  },
+  {
+   "la_sha1": "2ea76a3733ea",
+   "la": "[r]Ant.[/r] Beáti, qui hábitant in domo tua, Dómine.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Bienheureux ceux qui habitent dans votre maison, Seigneur.",
+   "page": "247"
+  },
+  {
+   "la_sha1": "26ac29072141",
+   "la": "[r]Ant.[/r] Beáti, qui hábitant.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Bienheureux ceux qui habitent.",
+   "page": "245"
+  },
+  {
+   "la_sha1": "fa10f13678ef",
+   "la": "[r]Ant.[/r] Misericórdia et véritas præcédent fáciem tuam, Dómine.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Miséricorde et vérité précéderont votre face, Seigneur.",
+   "page": "251"
+  },
+  {
+   "la_sha1": "961929ccbf1e",
+   "la": "[r]Ant.[/r] Misericórdia et véritas.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Miséricorde et vérité.",
+   "page": "247"
+  },
+  {
+   "la_sha1": "1d58faa462a0",
+   "la": "[r]Ant.[/r] Dómine, * probásti me et cognovísti me.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, vous m'avez sondé et vous me connaissez.",
+   "page": "252"
+  },
+  {
+   "la_sha1": "cb8c81a70019",
+   "la": "[r]Ant.[/r] Dómine, probásti me et cognovísti me.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, vous m'avez sondé et vous me connaissez.",
+   "page": "252"
+  },
+  {
+   "la_sha1": "6a6c57f6090b",
+   "la": "[r]Ant.[/r] Mirabília ópera tua, * Dómine, et ánima mea cognóscit nimis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Admirables sont vos œuvres, Seigneur, et mon âme en est enthousiaste.",
+   "page": "253"
+  },
+  {
+   "la_sha1": "ac34877ba268",
+   "la": "[r]Ant.[/r] Mirabília ópera tua, Dómine, et ánima mea cognóscit nimis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Admirables sont vos œuvres, Seigneur, et mon âme en est enthousiaste.",
+   "page": "253"
+  },
+  {
+   "la_sha1": "3c654a7b54ce",
+   "la": "[r]Ant.[/r] Mirabília ópera tua.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Admirables sont vos œuvres.",
+   "page": "253",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "597d15596795",
+   "la": "[r]Ant.[/r] Ne derelínquas me, * Dómine, virtus salútis meæ.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Ne m'abandonnez pas, Seigneur, force de mon salut.",
+   "page": "254"
+  },
+  {
+   "la_sha1": "071f751159db",
+   "la": "[r]Ant.[/r] Ne derelínquas me, Dómine, virtus salútis meæ.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Ne m'abandonnez pas, Seigneur, force de mon salut.",
+   "page": "254"
+  },
+  {
+   "la_sha1": "ff507cfe79ce",
+   "la": "[r]Ant.[/r] Ne derelínquas me.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Ne m'abandonnez pas.",
+   "page": "254",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "45ab6566eab5",
+   "la": "[r]Ant.[/r] Dómine, * clamávi ad te, exáudi me.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, j'ai crié vers vous, exaucez-moi.",
+   "page": "255"
+  },
+  {
+   "la_sha1": "7086e2b9ace7",
+   "la": "[r]Ant.[/r] Dómine, clamávi ad te, exáudi me.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, j'ai crié vers vous, exaucez-moi.",
+   "page": "255"
+  },
+  {
+   "la_sha1": "fa10c86e29d7",
+   "la": "[r]Ant.[/r] Educ de custódia * ánimam meam, Dómine, ad confiténdum nómini tuo.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Faites sortir de prison, mon âme, Seigneur, pour louer votre nom.",
+   "page": "256"
+  },
+  {
+   "la_sha1": "46e0b296fdca",
+   "la": "[r]Ant.[/r] Educ de custódia ánimam meam, Dómine, ad confiténdum nómini tuo.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Faites sortir de prison, mon âme, Seigneur, pour louer votre nom.",
+   "page": "256"
+  },
+  {
+   "la_sha1": "a4ee7a11b9b7",
+   "la": "[r]Ant.[/r] Educ de custódia.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Faites sortir de prison.",
+   "page": "256",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "fb275c9f1049",
+   "la": "Hóminis superne Cónditor,\nQui cuncta solus órdinans,\nHumum jubes prodúcere\nReptántis et feræ genus:",
+   "heure": "vêpres",
+   "fr": "Céleste Créateur de l'homme,\nQui, de tout, réglant seul l'ordonnance,\nCommande à l'humus de produire\nLa race des reptiles et des fauves.",
+   "page": "256"
+  },
+  {
+   "la_sha1": "dcfe9d962049",
+   "la": "Et magna rerum córpora,\nDictu jubéntis vívida,\nPer témporum certas vices\nObtemperáre sérvulis:",
+   "heure": "vêpres",
+   "fr": "Et aux grands corps de ces êtres\nVivifiés par la parole du Maître,\nSelon le cours fixé des temps,\nD'obéir à tes serviteurs.",
+   "page": "256"
+  },
+  {
+   "la_sha1": "97828f6d1911",
+   "la": "Repélle, quod cupídinis\nCiénte vi nos ímpetit,\nAut móribus se súggerit,\nAut áctibus se intérserit.",
+   "heure": "vêpres",
+   "fr": "Repousse ce que la cupidité,\nForce troublante, nous crée d'obstacles,\nSoit par les mœurs qu'elle inspire,\nSoit par les actes où elle se mêle.",
+   "page": "256"
+  },
+  {
+   "la_sha1": "7fcf8cdd1f3f",
+   "la": "Da gaudiórum prǽmia,\nDa gratiárum múnera:\nDissólve litis víncula:\nAstrínge pacis fœ́dera.\n\nPræsta, Pater piíssime,\nPatríque compar Únice,\nCum Spíritu Paráclito\nRegnans per omne sǽculum.",
+   "heure": "vêpres",
+   "fr": "Donne les joyeuses récompenses,\nFais-nous largesse de tes grâces,\nDénoue les liens de la discorde,\nResserre les alliances de paix.\n\nFais-nous ce don, Père très bon,\nEt Toi l'Unique égal au Père,\nAvec l'Esprit Paraclet\nRégnant dans tous les siècles.",
+   "page": "257"
+  },
+  {
+   "la_sha1": "aec82efdaa45",
+   "la": "[r]Ant.[/r] Depósuit Dóminus poténtes de sede, et exaltávit húmiles.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a déposé les puissants de leur siège, et il a exalté les humbles.",
+   "page": "257"
+  },
+  {
+   "la_sha1": "08b44541b942",
+   "la": "[r]Ant.[/r] Depósuit Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur a déposé.",
+   "page": "257",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f752c23fc56d",
+   "la": "[r]Ant.[/r] Fílii Sion exsúltent in Rege suo.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que les enfants de Sion exultent en leur Roi.",
+   "page": "274"
+  },
+  {
+   "la_sha1": "63793dc67583",
+   "la": "[r]Ant.[/r] Fílii Sion * exsúltent in Rege suo.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que les enfants de Sion exultent en leur Roi.",
+   "page": "274"
+  },
+  {
+   "la_sha1": "ee123d31ad51",
+   "la": "[r]Ant.[/r] Fílii Sion.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que les enfants de Sion.",
+   "page": "274",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "316be26b13ab",
+   "la": "[r]Ant.[/r] Quam magnificáta sunt ópera tua, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Qu'elles sont magnifiques, vos œuvres, Seigneur.",
+   "page": "275"
+  },
+  {
+   "la_sha1": "409aa2ebe0b5",
+   "la": "[r]Ant.[/r] Quam magnificáta * sunt ópera tua, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Qu'elles sont magnifiques, vos œuvres, Seigneur.",
+   "page": "275"
+  },
+  {
+   "la_sha1": "0cb569e017c9",
+   "la": "[r]Ant.[/r] Quam magnificáta.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Qu'elles sont magnifiques.",
+   "page": "275",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "0bba51b8f871",
+   "la": "[r]Ant.[/r] Lætábitur justus in Dómino et sperábit in eo.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Il se réjouira, le juste, dans le Seigneur et espérera en lui.",
+   "page": "276"
+  },
+  {
+   "la_sha1": "4b56d9ecf84b",
+   "la": "[r]Ant.[/r] Lætábitur justus * in Dómino et sperábit in eo.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Il se réjouira, le juste, dans le Seigneur et espérera en lui.",
+   "page": "276"
+  },
+  {
+   "la_sha1": "17c81dc1a820",
+   "la": "[r]Ant.[/r] Lætábitur justus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Il se réjouira, le juste.",
+   "page": "276",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "99188c2a92cb",
+   "la": "[r]Ant.[/r] Osténde nobis, Dómine, lucem miseratiónum tuárum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Montrez-nous, Seigneur, la lumière de vos miséricordes.",
+   "page": "278"
+  },
+  {
+   "la_sha1": "0defb08f11a0",
+   "la": "[r]Ant.[/r] Osténde nobis, Dómine, * lucem miseratiónum tuárum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Montrez-nous, Seigneur, la lumière de vos miséricordes.",
+   "page": "278"
+  },
+  {
+   "la_sha1": "2c8f7def689f",
+   "la": "[r]Ant.[/r] Osténde nobis, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Montrez-nous, Seigneur.",
+   "page": "278",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f9b89e61cceb",
+   "la": "[r]Ant.[/r] Omnis spíritus laudet Dóminum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que tout esprit loue le Seigneur.",
+   "page": "278"
+  },
+  {
+   "la_sha1": "7f7d22573c22",
+   "la": "[r]Ant.[/r] Omnis spíritus * laudet Dóminum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que tout esprit loue le Seigneur.",
+   "page": "278"
+  },
+  {
+   "la_sha1": "9b10e18a1ef7",
+   "la": "[r]Ant.[/r] Omnis spíritus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Que tout esprit.",
+   "page": "278",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "d2fa30dea322",
+   "la": "Auróra jam spargit polum:\nTerris dies illábitur:\nLucis resúltat spículum:\nDiscédat omne lúbricum.",
+   "heure": "laudes",
+   "fr": "L'aurore s'étend sur l'horizon\nLe jour tombe sur la terre\nDe la lumière jaillit la pointe,\nQue disparaisse tout ce qui fait glisser !",
+   "page": "278"
+  },
+  {
+   "la_sha1": "221615632dc1",
+   "la": "Phantásma noctis éxsulet:\nMentis reátus córruat:\nQuidquid ténebris hórridum\nNox áttulit culpæ, cadat.",
+   "heure": "laudes",
+   "fr": "Que le rêve de la nuit s'en aille !\nQue de l'âme, le tort soit effacé !\nQue tombe tout l'horrifiant péché,\nQu'en ses ténèbres, la nuit a apporté !",
+   "page": "279"
+  },
+  {
+   "la_sha1": "30a0fd5efc49",
+   "la": "Ut mane, quod nos últimum\nHic deprecámur cérnui,\nCum luce nobis éffluat,\nHoc dum canóre cóncrepat.\n\nDeo Patri sit glória,\nEjúsque soli Fílio,\nCum Spíritu Paráclito,\nNunc et per omne sǽculum.",
+   "heure": "laudes",
+   "fr": "Afin que le dernier matin,\nPour lequel nous prions ici prosternés,\nS'écoule pour nous dans la Lumière,\nAux accents de ce même chant.\n\nGloire soit à Dieu le Père\nEt à son Fils unique,\nAvec l'Esprit Paraclet.\nRégnant dans tous les siècles.",
+   "page": "279"
+  },
+  {
+   "la_sha1": "1631c79a8612",
+   "la": "[r]Ant.[/r] Illúmina, Dómine, sedéntes in ténebris et umbra mortis, et dírige pedes nostros in viam pacis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Illuminez, Seigneur, ceux qui sont assis dans les ténèbres et à l'ombre de la mort et dirigez nos pas dans la voie de la paix.",
+   "page": "279"
+  },
+  {
+   "la_sha1": "63760aa54ef6",
+   "la": "[r]Ant.[/r] Benígne fac, Dómine, in bona voluntáte tua Sion.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Traitez favorablement Sion, Seigneur, dans votre bonté.",
+   "page": "280"
+  },
+  {
+   "la_sha1": "ec7df9beda32",
+   "la": "[r]Ant.[/r] Benígne fac, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Traitez favorablement, Seigneur.",
+   "page": "279",
+   "lecture": "« Seigneur, » avec une virgule à l'impression"
+  },
+  {
+   "la_sha1": "e123712cf892",
+   "la": "[r]Ant.[/r] Rectus Dóminus, Deus noster, et non est iníquitas in eo.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Il est droiture, le Seigneur, notre Dieu et il n'y a pas d'iniquité en lui.",
+   "page": "280"
+  },
+  {
+   "la_sha1": "e24ee62385cd",
+   "la": "[r]Ant.[/r] Rectus Dóminus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Il est droiture, le Seigneur.",
+   "page": "280"
+  },
+  {
+   "la_sha1": "4fac5750d195",
+   "la": "[r]Ant.[/r] A timóre inimíci éripe, Dómine, ánimam meam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A la crainte de l'ennemi, Seigneur, arrachez mon âme.",
+   "page": "280"
+  },
+  {
+   "la_sha1": "1d27b87d875b",
+   "la": "[r]Ant.[/r] A timóre inimíci.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] A la crainte de l'ennemi.",
+   "page": "280"
+  },
+  {
+   "la_sha1": "7fca25fab483",
+   "la": "[r]Ant.[/r] In servis suis miserébitur Dóminus et propítius erit terræ pópuli sui.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Pour ses serviteurs, le Seigneur sera miséricordieux, et sera propice à la terre de son peuple.",
+   "page": "284"
+  },
+  {
+   "la_sha1": "9eeb4eb5f51c",
+   "la": "[r]Ant.[/r] In servis suis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Pour ses serviteurs.",
+   "page": "280"
+  },
+  {
+   "la_sha1": "b23f9459122d",
+   "la": "[r]Ant.[/r] Laudáte Dóminum secúndum multitúdinem magnitúdinis ejus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le Seigneur selon l'immensité de sa grandeur.",
+   "page": "285"
+  },
+  {
+   "la_sha1": "8353d244309c",
+   "la": "[r]Ant.[/r] Clamor meus, Dómine, ad te pervéniat: non avértas fáciem tuam a me.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Que mon cri, Seigneur, arrive jusqu'à vous, et ne détournez pas de moi votre face.",
+   "page": "290"
+  },
+  {
+   "la_sha1": "d2337ce2552d",
+   "la": "[r]Ant.[/r] Clamor meus.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Mon cri.",
+   "page": "288"
+  },
+  {
+   "la_sha1": "a09563902329",
+   "la": "[r]Ant.[/r] Dómine, Deus meus magnificátus es veheménter.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Seigneur, mon Dieu, votre grandeur est sans mesure.",
+   "page": "293"
+  },
+  {
+   "la_sha1": "ece0ef9cc26b",
+   "la": "[r]Ant.[/r] Dómine, Deus meus.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Seigneur, mon Dieu.",
+   "page": "291"
+  },
+  {
+   "la_sha1": "261a1f2b1b92",
+   "la": "[r]Ant.[/r] Ne tacúeris Deus, quia sermónibus ódii circumdedérunt me.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Ne vous taisez pas, ô Dieu, car ils m'ont entouré de paroles de haine.",
+   "page": "296"
+  },
+  {
+   "la_sha1": "e61c140aa1b4",
+   "la": "[r]Ant.[/r] Ne tacúeris Deus.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Ne vous taisez pas, ô Dieu.",
+   "page": "294"
+  },
+  {
+   "la_sha1": "bc845e3eb5c3",
+   "la": "[r]Ant.[/r] Benedíctus Dóminus suscéptor meus et liberátor meus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Béni soit le Seigneur, mon soutien et mon libérateur.",
+   "page": "297"
+  },
+  {
+   "la_sha1": "48e1e2a50687",
+   "la": "[r]Ant.[/r] Benedíctus Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Béni soit le Seigneur.",
+   "page": "296"
+  },
+  {
+   "la_sha1": "efdc66858ab9",
+   "la": "[r]Ant.[/r] Beátus pópulus cujus Dóminus Deus ejus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux le peuple qui a pour Seigneur, son Dieu.",
+   "page": "298"
+  },
+  {
+   "la_sha1": "e297aa3ed270",
+   "la": "[r]Ant.[/r] Beátus pópulus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Bienheureux le peuple.",
+   "page": "297"
+  },
+  {
+   "la_sha1": "7e6c05a7835c",
+   "la": "[r]Ant.[/r] Magnus Dóminus et laudábilis nimis: et magnitúdinis ejus non est finis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Grand est le Seigneur et louable à l'excès ; à sa grandeur pas de limite.",
+   "page": "299"
+  },
+  {
+   "la_sha1": "d3a101ed273b",
+   "la": "[r]Ant.[/r] Magnus Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Grand est le Seigneur.",
+   "page": "298"
+  },
+  {
+   "la_sha1": "28dd7227b2de",
+   "la": "[r]Ant.[/r] Suávis Dóminus univérsis: et miseratiónes ejus super ómnia ópera ejus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Suave est pour tous le Seigneur et ses miséricordes sont sur toutes ses œuvres.",
+   "page": "299"
+  },
+  {
+   "la_sha1": "fd63db310f96",
+   "la": "[r]Ant.[/r] Suávis Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Suave est le Seigneur.",
+   "page": "299"
+  },
+  {
+   "la_sha1": "657ae0c2c3cf",
+   "la": "[r]Ant.[/r] Fidélis Dóminus in ómnibus verbis suis: et sanctus in ómnibus opéribus suis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Fidèle est le Seigneur en toutes ses paroles ; et saint dans toutes ses œuvres.",
+   "page": "300"
+  },
+  {
+   "la_sha1": "fc1aafbeb39b",
+   "la": "[r]Ant.[/r] Fidélis Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Fidèle est le Seigneur.",
+   "page": "299"
+  },
+  {
+   "la_sha1": "1d2acd84922e",
+   "la": "O Altitúdo divitiárum sapiéntiæ, et sciéntiæ Dei, quam incomprehensibília sunt judícia ejus, et investigábiles viæ ejus!",
+   "heure": "laudes, tierce et vêpres",
+   "fr": "O sublimité des richesses de la sagesse et de la science de Dieu ; combien incompréhensibles sont ses jugements, et investigables, ses voies !",
+   "page": "300"
+  },
+  {
+   "la_sha1": "37eac62e39bb",
+   "la": "Jam sol recédit ígneus:\nTu, lux perénnis, Únitas,\nNostris, beáta Trínitas,\nInfúnde lumen córdibus.",
+   "heure": "vêpres",
+   "fr": "Voici que s'en va le soleil de feu,\nO Toi, lumière éternelle !\nUnité, Trinité bienheureuse,\nVerse la lumière en nos cœurs.",
+   "page": "300"
+  },
+  {
+   "la_sha1": "231371377369",
+   "la": "Te mane laudum cármine,\nTe deprecámur véspere;\nDignéris ut te súpplices\nLaudémus inter cǽlites.",
+   "heure": "vêpres",
+   "fr": "A toi, le matin, notre chant de louange ;\nC'est toi encore que nous prions, le soir.\nDaigne accorder à ceux qui te supplient\nDe te louer parmi les chœurs du ciel.",
+   "page": "301"
+  },
+  {
+   "la_sha1": "5b15b1217729",
+   "la": "Patri, simúlque Fílio,\nTibíque, Sancte Spíritus,\nSicut fuit, sit júgiter\nSæclum per omne glória.",
+   "heure": "vêpres",
+   "fr": "Qu'au Père en même temps qu'au Fils\nEt aussi à toi, Saint-Esprit.\nComme autrefois, ainsi toujours,\nEn tout siècle soit rendue gloire.",
+   "page": "301"
+  },
+  {
+   "la_sha1": "b8583818cb09",
+   "la": "℣. Vespertína orátio ascéndat ad te, Dómine.",
+   "heure": "vêpres",
+   "fr": "℣. Que la prière du soir monte vers vous, Seigneur.",
+   "page": "301"
+  },
+  {
+   "la_sha1": "45504e25c8b0",
+   "la": "℟. Et descéndat super nos misericórdia tua.",
+   "heure": "vêpres",
+   "fr": "℟. Et que descende sur nous votre miséricorde.",
+   "page": "301"
+  },
+  {
+   "la_sha1": "381c2b1a8a91",
+   "la": "[r]Ant.[/r] Suscépit Deus Israël, púerum suum: sicut locútus est ad Abraham, et semen ejus usque in sǽculum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Dieu a relevé Israël son serviteur, comme il l'a promis à Abraham et à sa postérité pour toujours.",
+   "page": "301"
+  },
+  {
+   "la_sha1": "ddd32d37b2d6",
+   "la": "[r]Ant.[/r] Suscépit Deus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Dieu a relevé.",
+   "page": "301",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  }
+ ],
+ "hors_annee": {
+  "raison": "hymne de Laudes du lundi, que l'année livrée 2026-2027 ne dit jamais ; seul le premier vers latin de chaque strophe est donné, comme repère",
+  "pieces": [
+   {
+    "la": "Splendor patérnæ glóriæ",
+    "heure": "laudes",
+    "fr": "Splendeur de la gloire du Père,\nDe la lumière apportant la lumière,\nLumière de lumière et source de lumière,\nO jour illuminant le jour.",
+    "page": "74"
+   },
+   {
+    "la": "Verúsque sol, illábere",
+    "heure": "laudes",
+    "fr": "Véritable soleil, rayonne,\nBrillant d'un éclat perpétuel,\nEt de l'ardeur du Saint-Esprit,\nPénètre nos sentiments",
+    "page": "74"
+   },
+   {
+    "la": "Votis vocémus et Patrem",
+    "heure": "laudes",
+    "fr": "De nos vœux appelons aussi le Père,\nLe Père de la puissante grâce,\nLe Père de l'éternelle gloire ;\nQu'il bannisse la faute qui fait glisser.",
+    "page": "74"
+   },
+   {
+    "la": "Confírmet actus strénuos",
+    "heure": "laudes",
+    "fr": "Qu'il renforce nos actes de vigueur,\nQu'il émousse les dents de l'envieux,\nQu'il nous aide aux passes difficiles,\nQu'il dirige en droiture notre action,",
+    "page": "74"
+   },
+   {
+    "la": "Mentem gubérnet et regat",
+    "heure": "laudes",
+    "fr": "Qu'il gouverne et régisse notre esprit,\nQu'à nous soit une pure chasteté,\nQue notre foi brûlante de ferveur,\nDe la fraude ignore le venin.",
+    "page": "74-75"
+   },
+   {
+    "la": "Christúsque nobis sit cibus",
+    "heure": "laudes",
+    "fr": "Que le Christ nous soit nourriture,\nEt que notre breuvage soit la foi,\nEn sorte que joyeux nous buvions\nAux sobres libations de l'Esprit.",
+    "page": "75"
+   },
+   {
+    "la": "Lætus dies hic tránseat",
+    "heure": "laudes",
+    "fr": "Que joyeusement passe ce jour,\nQue la pudeur en soit l'aurore !\nQue la foi en soit le plein jour\nEt que l'esprit ignore le crépuscule.",
+    "page": "75"
+   },
+   {
+    "la": "Auróra lucem próvehit",
+    "heure": "laudes",
+    "fr": "L'aurore apporte la lumière ;\nQu'avec la lumière nous arrive,\nDans le Père le Fils tout entier,\nEt le Père tout entier dans le Verbe.",
+    "page": "75"
+   },
+   {
+    "la": "Deo Patri sit glória",
+    "heure": "laudes",
+    "fr": "Qu'au Dieu Père soit la gloire\nEt à son Fils unique\nAvec l'Esprit Paraclet\nMaintenant et dans tous les siècles.",
+    "page": "75"
+   }
+  ]
+ },
+ "manquent": [
+  {
+   "la": "[r]Ant.[/r] Illúmina, Dómine.",
+   "raison": "début commun à deux antiennes de Laudes traduites autrement (mardi, p. 112 : « Faites luire votre face » ; samedi, p. 279 : « Illuminez, Seigneur »)"
+  }
+ ]
+}

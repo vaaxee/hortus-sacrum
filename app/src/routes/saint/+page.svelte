@@ -7,14 +7,18 @@
 	import { chargerIllustrations, illustrationDuSaint, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
-	import { rendre, rendreLecture } from '#lib/markup.ts';
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { rendrePriere } from '#lib/langues.ts';
+	import { rendreLecture } from '#lib/markup.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 	import NoteDuReport from '#lib/NoteDuReport.svelte';
 	import { breviaireDuJour, leconsDeMatines, type LeconsDeMatines } from '#lib/office/breviaire.ts';
 	import OraisonEnLatin from '#lib/OraisonEnLatin.svelte';
 	import { priereDuSaintVivante } from '#lib/priere-du-saint.svelte.ts';
 	import SourcesPriereDuSaint from '#lib/SourcesPriereDuSaint.svelte';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/** Office du jour et vie du saint : leçons du IIe nocturne du Bréviaire (Divino Afflatu), français et latin. */
 	const laDate = dateDeLaPage({ priere: true });
@@ -22,13 +26,14 @@
 	let jour: Jour | undefined = $state();
 	let breviaire = $state<Recueil | null>(null);
 	let charge = $state(false);
+	let essai = $state(0);
 	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	const oeuvre = $derived(illustrations && jour ? illustrationDuSaint(illustrations, jour) : null);
-	let latin = $state(false);
 	$effect(() => {
 		const d = date;
+		void essai;
 		charge = false;
 		Promise.all([jourDu(d), chargerRecueil('breviaire')]).then(([j, b]) => {
 			jour = j;
@@ -64,7 +69,7 @@
 		<header class="portique">
 			<p class="etiquette">Office du jour · {dateLongue}</p>
 			{#if jour}
-				<h1>{jour.office}</h1>
+				<h1><TitreLie texte={jour.office} /></h1>
 				<p class="usage">
 					<em>{rangAffiche(jour)}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em>
 				</p>
@@ -77,17 +82,12 @@
 	</div>
 	<div class="page-droite">
 		{#if lecons}
+			{@const vie = rendrePriere({ ...(lecons as EntreeRecueil & { latin?: string }), id: 'lecture:breviaire' }, lecons.corps)}
 			<div class="page">
 				<article class="texte">
 					<p class="pc rub centre">Leçons du IIe nocturne</p>
-					{#if (lecons as EntreeRecueil & { latin?: string }).latin}
-						<div class="bascule">
-							<button class="bouton" onclick={() => (latin = !latin)}>{latin ? 'Français' : 'Latin'}</button>
-						</div>
-					{/if}
-					<div class="lecture" lang={latin ? 'la' : 'fr'}>
-						{@html rendre(latin ? ((lecons as EntreeRecueil & { latin?: string }).latin ?? '') : lecons.corps)}
-					</div>
+					{#if vie.nom}<div class="bascule"><BoutonLangue cle="lecture:breviaire" nom={vie.nom} /></div>{/if}
+					<div class="lecture">{@html vie.html}</div>
 				</article>
 				<aside class="marge" aria-label="Source">
 					<details open>
@@ -97,7 +97,9 @@
 					</details>
 				</aside>
 			</div>
-			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
+		{:else if charge && !breviaire}
+			<PasEncoreLa quoi="Le livre des leçons" reessayer={() => essai++} />
 		{:else if charge}
 			<div class="centre sans-lecons">
 				<p>Les leçons de ce jour n’ont pas ici de traduction française.</p>

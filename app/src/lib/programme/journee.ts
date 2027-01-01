@@ -3,6 +3,7 @@
  * rien n'est lu en base ni stocké ; le contexte apporte le jour liturgique, les pratiques (plan et roues) et, pour
  * couper les pages hôtes aux points d'insertion, le corps des textes.
  */
+import { appliquerChoix, planEcarte } from '../choix.ts';
 import { priereDuSaint } from '../gertrude.ts';
 import { occurrenceDu } from '../pratiques.ts';
 import { elementDu, pas } from '../roues-calcul.ts';
@@ -21,6 +22,7 @@ import type {
 	Moment,
 	Pourquoi,
 	Programme,
+	Proposee,
 	ReglageProgramme,
 	Section,
 	SectionResolue,
@@ -156,6 +158,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 					...(s.extrait && { extrait: s.extrait }),
 					...(s.extrait?.rang_du_jour && { rang }),
 					...(s.offrandes && { offrandes: s.offrandes }),
+					...(s.meditation && { meditation: s.meditation }),
 					...(s.suite && { suite: true })
 				};
 				if (!s.coupures?.length) {
@@ -188,7 +191,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 	}
 
 	// 1. entrées du jour
-	const entrees = appliquerReglages(programme.entrees, ctx.reglages);
+	const entrees = appliquerReglages(programme.entrees, appliquerChoix(ctx.reglages, ctx.reponses));
 	const parId = new Map(entrees.map((e) => [e.id, e]));
 	const actives = entrees.filter((e) => vaut(e.quand, j));
 
@@ -196,11 +199,12 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 	type Hote = { blocs: Bloc[]; invites: string[] };
 	const lignes = new Map<string, Ligne & Hote>();
 	const lectures = new Map<string, Lecture & Hote>();
+	const facultatives: (Proposee & Hote)[] = [];
 	for (const e of actives) {
 		if (e.page) {
-			lignes.set(e.id, {
+			const ligne: Ligne & Hote = {
 				id: e.id,
-				titre: e.titre,
+				titre: e.titres?.find((t) => vaut(t.quand, j))?.titre ?? e.titre,
 				moment: e.page.moment,
 				ordre: e.page.ordre,
 				...(e.page.heures && { heures: e.page.heures }),
@@ -212,7 +216,10 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 				annotations: [],
 				...(e.rang && { rang: e.rang }),
 				...(e.duree !== undefined && { duree: e.duree })
-			});
+			};
+			// une page facultative n'entre dans rien de ce qui compte la journée
+			if (e.page.propose_dans) facultatives.push({ ...ligne, dans: e.page.propose_dans });
+			else lignes.set(e.id, ligne);
 		}
 		if (e.lecture) {
 			lectures.set(e.id, {
@@ -281,7 +288,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 		const o = occurrenceDu(p, date);
 		if (!o) continue;
 		const cle = cleDuPlan(p.id);
-		if (vus.has(cle)) continue;
+		if (vus.has(cle) || planEcarte(p.id, ctx.reponses)) continue;
 		vus.add(cle);
 		const regle = programme.plan[cle];
 		const compteur = o.total ? ` — ${o.rang}/${o.total}` : '';
@@ -362,6 +369,11 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 	};
 	const lignesFinales = ordonnees.map(fermer);
 	const lecturesFinales = lues.map(fermer);
+	// après le relevé des textes : une page qu'on n'ouvrira peut-être pas ne retire rien aux lignes du jour
+	const proposees = facultatives.map((h): Proposee => {
+		const { blocs, ...reste } = h;
+		return { ...reste, sections: blocs.filter((b): b is SectionResolue => !estPoint(b)) };
+	});
 
 	// « Pourquoi aujourd'hui ? » : une phrase par entrée ou pratique présente ce jour-là (lignes, invités, annotations)
 	const ditsPar = new Map<string, Set<string>>();
@@ -369,7 +381,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 	const pourquoi: Journee['pourquoi'] = {};
 	const livrees = new Map(programme.entrees.map((e) => [e.id, e]));
 	const presentes = new Set<string>();
-	for (const h of [...lignesFinales, ...lecturesFinales]) {
+	for (const h of [...lignesFinales, ...proposees, ...lecturesFinales]) {
 		for (const x of [h.id, ...h.invites, ...h.sections.map((s) => s.origine)]) presentes.add(x);
 		if ('annotations' in h) for (const a of h.annotations) presentes.add(a.source);
 	}
@@ -396,6 +408,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 	return {
 		date,
 		lignes: lignesFinales,
+		proposees,
 		lectures: lecturesFinales,
 		textes,
 		fusions,

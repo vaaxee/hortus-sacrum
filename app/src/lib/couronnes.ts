@@ -365,16 +365,20 @@ export function quetesEnCours(p: Parameters<typeof couronnes>[0]): EnCours[] {
 
 /** Toutes les couronnes, d'après la base locale. */
 export async function couronnesDeLaBase(aujourdhui: string): Promise<Couronne[]> {
-	return couronnes(await donneesDeLaBase(aujourdhui));
+	const d = await donneesDeLaBase(aujourdhui);
+	// la Triple Couronne n'est plus une ligne de chaque jour (31 déc. 2026) : les couronnes de constance déjà gagnées restent
+	const quittee = { id: 'prog:triple-couronne', titre: "Triple Couronne d'or du Sacré-Cœur", jours: Array(7).fill(true) } as ElementListe;
+	return couronnes({ ...d, liste: [...d.liste, quittee] });
 }
 export async function enCoursDeLaBase(aujourdhui: string): Promise<EnCours[]> {
 	return quetesEnCours(await donneesDeLaBase(aujourdhui));
 }
 async function donneesDeLaBase(aujourdhui: string): Promise<Parameters<typeof couronnes>[0]> {
 	const { db } = await import('./db.ts');
+	const { lirePratiques } = await import('./jardin.ts');
 	const { chargerProgramme } = await import('./programme/charger.ts');
 	const [pratiques, faits, ancienne, coches, programme, reglages] = await Promise.all([
-		db.pratiques.toArray(),
+		lirePratiques(),
 		db.faits.toArray(),
 		db.liste.toArray(),
 		db.coches.toArray(),

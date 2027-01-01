@@ -111,6 +111,19 @@ export async function breviaireDuJour(date: string, fetchFn: typeof fetch = fetc
 	return null;
 }
 
+/**
+ * `breviaireDuJour` n'a rien rendu : est-ce que le jour n'est pas calculé (vrai), ou que son fichier n'a pas pu être lu
+ * (faux) ? Le premier dimanche de l'Avent tombe du 27 novembre au 3 décembre.
+ */
+export async function horsDuBreviaire(date: string, fetchFn: typeof fetch = fetch): Promise<boolean> {
+	for (const annee of ANNEES_CALCULEES) {
+		if (date < `${annee}-11-27` || date > `${annee + 1}-12-03`) continue;
+		const c = await chargerCommuns(annee, fetchFn);
+		if (!c || (date >= c.jours.debut && date <= c.jours.fin)) return false;
+	}
+	return true;
+}
+
 /** L'oraison du jour (AAAA-MM-JJ) prise à Laudes, ou null hors des années calculées. */
 export async function oraisonDuJour(date: string, fetchFn: typeof fetch = fetch): Promise<string | null> {
 	if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;

@@ -367,21 +367,6 @@
 	inset: -15px;
 }
 
-/* ---- la barre d'onglets : sous l'onglet actif, une palmette sur sa ligne ---- */
-:root[data-da='grecque'] .hs .onglets a {
-	padding: 9px 0 15px;
-}
-:root[data-da='grecque'] .hs .onglets .niche {
-	top: auto;
-	bottom: 0;
-	height: 14px;
-	background: var(--grec-palmette) 50% 100% / 14px 14px no-repeat;
-	border-bottom: 1.5px solid var(--hs-rubrique);
-}
-:root[data-da='grecque'] .hs .onglets .niche svg {
-	display: none;
-}
-
 /* ---- l'accueil : même tapis autour de l'œuvre, sans cintre ---- */
 :root[data-da='grecque'] .accueil .arche {
 	border-radius: 0;
@@ -407,10 +392,6 @@
 		font-size: 1.625rem;
 		letter-spacing: 0.06em;
 	}
-}
-/* les deux chérubins de l'arche latine n'ont pas leur place de part et d'autre du tapis */
-:root[data-da='grecque'] .accueil .cherub {
-	display: none;
 }
 
 /* ---- première ouverture : le titre de chaque pas est en bas de casse, donc dans la police du texte ---- */

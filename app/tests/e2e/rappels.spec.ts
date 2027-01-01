@@ -77,7 +77,7 @@ test('app neuve : les rappels sont proposés une seule fois, et s’activent d�
 	await expect(page.getByText('Les rappels sont actifs.')).toBeVisible();
 	expect(demandes.map((d) => d.action)).toEqual(['abonner', 'planifier']);
 	expect(demandes[1].rappels!.length).toBeGreaterThan(120);
-	await page.goto('/profil');
+	await page.goto('/profil/application/rappels');
 	await expect(page.getByText(/^Rappels actifs, préparés jusqu’au .+\.$/)).toBeVisible();
 	await page.goto('/');
 	await liste(page);
@@ -159,7 +159,7 @@ test('permission retirée : un avis sur Aujourd’hui, jamais pendant une prièr
 	await page.waitForTimeout(3500);
 	await expect(avis).toHaveCount(0);
 	// l'état reste lisible dans Réglages
-	await page.goto('/profil');
+	await page.goto('/profil/application/rappels');
 	await expect(avis).toBeVisible();
 });
 

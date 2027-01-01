@@ -42,13 +42,111 @@
 			} catch (e) {
 				/* stockage refusé : l'app suit l'appareil jusqu'à son démarrage */
 			}
+			// l'app est déjà gardée sur cet appareil (le service worker la sert) : ce n'est pas une première visite
+			if (navigator.serviceWorker && navigator.serviceWorker.controller) document.documentElement.dataset.connu = '';
+			// un fichier de l'app n'est pas arrivé (réseau coupé) : le dire, au lieu d'attendre sans fin
+			addEventListener('unhandledrejection', function (e) {
+				if (!/module/i.test(String(e.reason))) return;
+				var a = document.getElementById('attente');
+				if (a) a.className = 'arret';
+			});
 			// le thème résolu, pour les habillages qui n'écrivent leurs règles qu'une fois (francaise.css)
 			document.documentElement.dataset.clarte =
 				document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'nuit' : 'jour');
 		</script>
+		<style>
+			/* L'attente du premier chargement : elle ne dépend d'aucun script. Ses couleurs sont celles de la direction et du thème. */
+			#attente {
+				position: fixed;
+				inset: 0;
+				z-index: 40;
+				display: grid;
+				align-content: center;
+				justify-items: center;
+				gap: 20px;
+				padding: 24px;
+				background: var(--hs-fond, #faf5ef);
+				color: var(--hs-encre, #2a2620);
+				font: 18px/1.5 var(--hs-lecture, serif);
+				text-align: center;
+			}
+			#attente p {
+				margin: 0;
+				max-width: 20rem;
+				text-wrap: balance;
+			}
+			#attente .nom {
+				font-size: 26px;
+				line-height: 1.25;
+				letter-spacing: 0.16em;
+				text-transform: uppercase;
+				color: var(--hs-or-texte, #7d5f1b);
+			}
+			#attente .filet {
+				position: relative;
+				width: 9rem;
+				height: 2px;
+				overflow: hidden;
+				background: var(--hs-filet, #cdbf9f);
+			}
+			#attente .filet::after {
+				content: '';
+				position: absolute;
+				inset: 0;
+				width: 40%;
+				background: var(--hs-or, #d9b66d);
+				animation: attente 2.4s ease-in-out infinite alternate;
+			}
+			@keyframes attente {
+				to {
+					transform: translateX(150%);
+				}
+			}
+			/* l'app est déjà sur l'appareil : elle s'ouvre d'ordinaire en un instant, la phrase ne vient que si elle tarde */
+			[data-connu] #attente .phrase {
+				animation: attente-dire 1ms 1.5s both;
+			}
+			@keyframes attente-dire {
+				from {
+					visibility: hidden;
+				}
+			}
+			[data-connu] #attente .premiere,
+			#attente:not(.arret) .panne,
+			#attente.arret :is(.phrase, .premiere, .filet) {
+				display: none;
+			}
+			#attente a {
+				display: inline-block;
+				padding: 12px;
+				color: inherit;
+			}
+			@media (prefers-reduced-motion: reduce) {
+				#attente .filet::after {
+					width: 100%;
+					animation: none;
+				}
+			}
+			@media print {
+				#attente {
+					display: none;
+				}
+			}
+		</style>
 		%sveltekit.head%
 	</head>
 	<body data-sveltekit-preload-data="hover">
+		<!-- retirée par src/lib/attente.ts dès que la page est là -->
+		<div id="attente" role="status">
+			<p class="nom">Hortus Sacrum</p>
+			<div class="filet" aria-hidden="true"></div>
+			<p class="phrase">Un instant, votre journée de prière se prépare.</p>
+			<p class="premiere">
+				La première fois, les prières se téléchargent&nbsp;: si le réseau est lent, cela peut prendre une minute ou deux.
+			</p>
+			<p class="panne">Le chargement s’est interrompu. Vérifiez le réseau, puis <a href="">rechargez la page</a>.</p>
+			<noscript><p>Hortus Sacrum a besoin de JavaScript pour préparer votre journée.</p></noscript>
+		</div>
 		<div style="display: contents">%sveltekit.body%</div>
 	</body>
 </html>

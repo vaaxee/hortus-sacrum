@@ -1,8 +1,11 @@
 <script lang="ts">
+	import { iso } from '#lib/calendrier.ts';
+	import { appliquerChoix } from '#lib/choix.ts';
 	import { db, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import type { EntreeProgramme, Moment, Programme, ReglageProgramme } from '#lib/programme/types.ts';
+	import { lireReponses, reponsesDuJour, type ProfilReponses } from '#lib/reponses.ts';
 	import { ORDRE_RANG, RANGS } from '#lib/rangs.ts';
 	import type { Rang, Texte } from '#lib/types.ts';
 	import { reglerRang, suiteDesReponses } from '#lib/vos-reponses.ts';
@@ -17,6 +20,8 @@
 	chargerProgramme().then((p) => (programme = p));
 	const reglages = vivantSelon(() => () => db.programme.toArray(), [] as ReglageProgramme[]);
 	const textes = vivantSelon(() => () => db.textes.toArray(), [] as Texte[]);
+	const profil = vivantSelon(() => lireReponses, undefined as ProfilReponses | undefined);
+	const reponses = $derived(reponsesDuJour(profil.v, iso(new Date())));
 	const parId = $derived(new Map(reglages.v.map((r) => [r.id, r])));
 
 	const MOMENTS: [Moment, string][] = [
@@ -36,24 +41,27 @@
 	const momentDe = (e: EntreeProgramme): Moment =>
 		e.page?.moment ?? programme?.entrees.find((x) => x.id === e.insertions?.[0]?.hote)?.page?.moment ?? 'journee';
 	const ordreDe = (e: EntreeProgramme) => parId.get(e.id)?.ordre ?? e.page?.ordre ?? 0;
-	const actif = (e: EntreeProgramme) => parId.get(e.id)?.actif !== false;
-	const hote = (e: EntreeProgramme) => {
-		const h = e.insertions?.[0]?.hote;
-		return h ? (programme?.entrees.find((x) => x.id === h)?.titre ?? '') : '';
-	};
+	/** Les réglages, avec ce que disent les cases de « Choisir mes prières » : la ligne se montre telle qu'elle paraîtra. */
+	const effectifs = $derived(new Map(appliquerChoix(reglages.v, reponses).map((r) => [r.id, r])));
+	const actif = (e: EntreeProgramme) => effectifs.get(e.id)?.actif !== false;
+	const titreDe = (id: string) => programme?.entrees.find((x) => x.id === id)?.titre ?? '';
+	const hote = (e: EntreeProgramme) => titreDe(e.insertions?.[0]?.hote ?? '');
 	/** La ligne, ou une de ses parties, dépend de « Vos réponses » (`Quand.reponses`) : cochée ici, elle peut ne pas paraître. */
 	const selonReponses = (e: EntreeProgramme) => JSON.stringify([e.quand, e.page, e.insertions]).includes('"reponses"');
 	const joursDe = (e: EntreeProgramme): number[] => (parId.get(e.id)?.quand ?? e.quand)?.jours_semaine ?? [0, 1, 2, 3, 4, 5, 6];
 	/** Les jours ne se règlent que sur une pratique de chaque jour, ou un ajout personnel. */
-	const joursReglables = (e: EntreeProgramme) => e.id.startsWith('perso:') || !e.quand || !!e.quand.jours_semaine;
+	const joursReglables = (e: EntreeProgramme) =>
+		!e.page?.propose_dans && (e.id.startsWith('perso:') || !e.quand || !!e.quand.jours_semaine);
 
 	/** Rang livré (ou celui de l'ajout personnel) : le défaut auquel on revient. Sans rang déclaré, la ligne est ordinaire. */
 	const rangLivre = (e: EntreeProgramme): Rang => e.rang ?? 'pia';
-	const rangDe = (e: EntreeProgramme): Rang => parId.get(e.id)?.rang ?? rangLivre(e);
+	const rangDe = (e: EntreeProgramme): Rang => effectifs.get(e.id)?.rang ?? rangLivre(e);
 	const simple = (r: Rang) => RANGS.find((x) => x.cle === r)!.simple;
 	/** Le rang choisi ; celui qui est livré efface le réglage. Le compte et les rappels déjà préparés suivent. */
 	async function choisirRang(e: EntreeProgramme, r: Rang) {
-		await reglerRang(e.id, r === rangLivre(e) ? undefined : r);
+		// une case cochée relève la ligne : revenir au rang livré doit alors se dire
+		const releve = !parId.get(e.id)?.rang && effectifs.has(e.id);
+		await reglerRang(e.id, r === rangLivre(e) && !releve ? undefined : r);
 		await suiteDesReponses();
 	}
 
@@ -112,8 +120,10 @@
 		<h1>Régler le programme</h1>
 		<Ornement nom="fleuron" />
 		<p class="petit">
-			Chaque pratique est déclarée une seule fois ; les petites prières se disent à l’intérieur d’une autre page. Désactivez, réglez la
-			durée, les heures et les jours, ou ajoutez vos prières. <a href="/programme/changements">Ce qui a changé</a>
+			Chaque pratique est déclarée une seule fois ; les petites prières se disent à l’intérieur d’une autre page. Décochez une ligne pour la
+			retirer ; touchez «&nbsp;Régler&nbsp;» pour sa durée, ses heures, ses jours et son rang. <a href="/programme/changements"
+				>Ce qui a changé</a
+			>
 		</p>
 		<p class="petit" id="rangs">
 			Le rang de chaque ligne dit quand elle paraît sur Aujourd’hui, selon le choix fait dans le bilan du jour : «&nbsp;Præcipua
@@ -135,69 +145,80 @@
 								<span class="nom">{e.titre}</span>
 							</label>
 							{#if hote(e)}<p class="aide">Dite dans «&nbsp;{hote(e)}&nbsp;»</p>{/if}
-							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil#reponses">vos réponses</a></p>{/if}
+							{#if e.page?.propose_dans}
+								<p class="aide">
+									Facultative, jamais une ligne d’Aujourd’hui : un bouton dans «&nbsp;{titreDe(e.page.propose_dans)}&nbsp;»
+								</p>
+							{/if}
+							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil/moi/reponses">vos réponses</a></p>{/if}
 							{#if actif(e)}
-								<div class="reglages interface">
-									{#if e.page}
-										<label
-											>Durée (min)
-											<input
-												type="number"
-												min="0"
-												step="1"
-												value={parId.get(e.id)?.duree ?? e.duree ?? ''}
-												placeholder="auto"
-												onchange={(ev) =>
-													regler(e.id, { duree: ev.currentTarget.value === '' ? undefined : Number(ev.currentTarget.value) })}
-											/></label
-										>
-										<label
-											>Heures
-											<input
-												type="text"
-												inputmode="numeric"
-												value={(parId.get(e.id)?.heures ?? e.page.heures ?? []).join(', ')}
-												placeholder="aucune"
-												onchange={(ev) => regler(e.id, { heures: heures(ev.currentTarget.value) })}
-											/></label
-										>
-									{/if}
-									{#if joursReglables(e)}
-										<div class="jours" role="group" aria-label="Jours">
-											{#each JOURS as j, k (k)}
-												<button class="brut" aria-pressed={joursDe(e).includes(k)} onclick={() => basculerJour(e, k)}>{j}</button>
-											{/each}
-										</div>
-									{/if}
-									{#if e.page}
-										{@const livre = rangLivre(e)}
-										{@const choisi = rangDe(e)}
-										<div class="rang">
-											<div class="jours" role="group" aria-label="Rang de «&nbsp;{e.titre}&nbsp;»">
-												{#each RANGS as r (r.cle)}
-													<button class="brut" aria-pressed={choisi === r.cle} title={r.parait} onclick={() => choisirRang(e, r.cle)}
-														>{r.simple}</button
-													>
+								{@const dit = e.page && !e.page.propose_dans ? `Régler · ${simple(rangDe(e)).toLowerCase()}` : 'Régler'}
+								<details class="plus interface">
+									<summary aria-label="{dit} : {e.titre}">{dit}</summary>
+									<div class="reglages">
+										{#if e.page}
+											<label
+												>Durée (min)
+												<input
+													type="number"
+													min="0"
+													step="1"
+													value={parId.get(e.id)?.duree ?? e.duree ?? ''}
+													placeholder="auto"
+													onchange={(ev) =>
+														regler(e.id, { duree: ev.currentTarget.value === '' ? undefined : Number(ev.currentTarget.value) })}
+												/></label
+											>
+										{/if}
+										{#if e.page && !e.page.propose_dans}
+											<label
+												>Heures
+												<input
+													type="text"
+													inputmode="numeric"
+													value={(parId.get(e.id)?.heures ?? e.page.heures ?? []).join(', ')}
+													placeholder="aucune"
+													onchange={(ev) => regler(e.id, { heures: heures(ev.currentTarget.value) })}
+												/></label
+											>
+										{/if}
+										{#if joursReglables(e)}
+											<div class="jours" role="group" aria-label="Jours">
+												{#each JOURS as j, k (k)}
+													<button class="brut" aria-pressed={joursDe(e).includes(k)} onclick={() => basculerJour(e, k)}>{j}</button>
 												{/each}
 											</div>
-											{#if choisi === livre}
-												<p class="aide defaut">Rang par défaut.</p>
-											{:else}
-												<p class="aide defaut">
-													{#if livre === 'praecipua'}
-														<span class="retrogradee" role="status"
-															>Prière principale du programme : elle ne paraîtra plus {ORDRE_RANG[choisi] > 1
-																? 'qu’avec «\u00a0Omnia\u00a0»'
-																: 'avec «\u00a0Præcipua tantum\u00a0»'}.</span
+										{/if}
+										{#if e.page && !e.page.propose_dans}
+											{@const livre = rangLivre(e)}
+											{@const choisi = rangDe(e)}
+											<div class="rang">
+												<div class="jours" role="group" aria-label="Rang de «&nbsp;{e.titre}&nbsp;»">
+													{#each RANGS as r (r.cle)}
+														<button class="brut" aria-pressed={choisi === r.cle} title={r.parait} onclick={() => choisirRang(e, r.cle)}
+															>{r.simple}</button
 														>
-													{:else}Par défaut : {simple(livre).toLowerCase()}.{/if}
-													<button class="brut retirer" onclick={() => choisirRang(e, livre)}>Revenir au défaut</button>
-												</p>
-											{/if}
-										</div>
-									{/if}
-									{#if e.id.startsWith('perso:')}<button class="brut retirer" onclick={() => retirer(e.id)}>Retirer</button>{/if}
-								</div>
+													{/each}
+												</div>
+												{#if choisi === livre}
+													<p class="aide defaut">Rang par défaut.</p>
+												{:else}
+													<p class="aide defaut">
+														{#if livre === 'praecipua'}
+															<span class="retrogradee" role="status"
+																>Prière principale du programme : elle ne paraîtra plus {ORDRE_RANG[choisi] > 1
+																	? 'qu’avec «\u00a0Omnia\u00a0»'
+																	: 'avec «\u00a0Præcipua tantum\u00a0»'}.</span
+															>
+														{:else}Par défaut : {simple(livre).toLowerCase()}.{/if}
+														<button class="brut retirer" onclick={() => choisirRang(e, livre)}>Revenir au défaut</button>
+													</p>
+												{/if}
+											</div>
+										{/if}
+										{#if e.id.startsWith('perso:')}<button class="brut retirer" onclick={() => retirer(e.id)}>Retirer</button>{/if}
+									</div>
+								</details>
 							{/if}
 						</li>
 					{/each}
@@ -257,12 +278,21 @@
 	.aide {
 		margin: 0 0 0 34px;
 	}
+	.plus {
+		margin-left: 34px;
+		font-size: var(--hs-t0);
+	}
+	.plus summary {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		color: var(--hs-or-texte);
+	}
 	.reglages {
 		display: flex;
 		flex-wrap: wrap;
 		gap: 8px 16px;
-		margin: 6px 0 0 34px;
-		font-size: var(--hs-t0);
+		margin: 0 0 6px;
 	}
 	.reglages label {
 		display: grid;

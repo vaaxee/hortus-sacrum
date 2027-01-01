@@ -26,6 +26,23 @@ KNOWN = {("2027-02-22", "office"), ("2027-02-22", "notice_martyrologe"),
 # 23 janvier : le saint du samedi est commémoré sous le dimanche anticipé, comme dans DO (décision de l'utilisateur du
 # 25 décembre 2026, docs/cahier/DECISIONS_ET_LIMITES.md, « Occurrences rares ») ; le papier ne le faisait pas.
 DECIDES = {("2027-01-23", "commemoraisons"): ["S. Raymond de Peñafort, Confesseur", "Ste Émérentienne, Vierge et Martyre"]}
+# 13 juin : S. Antoine de Padoue est Docteur depuis 1946 ; le titre français de DO ne le disait pas.
+DECIDES["2027-06-13", "commemoraisons"] = ["S. Antoine de Padoue, Confesseur et Docteur de l’Église"]
+# Fêtes des papes : « Si díligis me », commun de 1942, que le papier ne connaissait pas ; contrôlées une à une sur un missel de
+# 1942-1944 (docs/cahier/DECISIONS_ET_LIMITES.md, « Introït du jour »).
+DECIDES |= {(j, "introit_incipit"): "Si díligis me" for j in (
+    "2026-12-11", "2026-12-31", "2027-01-16", "2027-03-12", "2027-04-22", "2027-04-26", "2027-05-05", "2027-05-25",
+    "2027-07-03", "2027-07-13", "2027-09-23", "2027-10-14", "2027-10-26", "2027-11-12")}
+# 11 janvier : le dimanche dans l'octave, cédé à la Sainte Famille, se remet au premier jour de l'octave (Missale Romanum, 1939,
+# p. 48) ; le papier mettait la messe de la mémoire de S. Hygin.
+DECIDES["2027-01-11", "introit_incipit"] = "In excélso throno vidi sedére…"
+# Messes remises (hebdo/enrich.py, messe_du_jour ; Missel de 1939, p. 446 ; Graduel de 1908, p. 290) : le papier mettait l'Introït
+# de l'office.
+DECIDES["2027-05-24", "introit_incipit"] = "Dómine, in tua misericórdia sperávi"
+DECIDES |= {(j, "introit_incipit"): "Dicit Dóminus" for j in ("2027-11-07", "2027-11-14")}
+# Coquilles de Divinum Officium, déjà corrigées dans l'Introït entier (COQUILLES_INTROIT).
+DECIDES["2027-01-10", "introit_incipit"] = "Exsúltat gáudio pater Justi"
+DECIDES["2027-07-16", "introit_incipit"] = "Gaudeámus omnes in Dómino"
 
 # Sept samedis de la Merci : reculés d'une semaine pour finir le 18 septembre, samedi qui précède la fête (décision de
 # l'utilisateur du 25 décembre 2026) ; le papier les finissait le 11, le 18 étant le premier des douze samedis.

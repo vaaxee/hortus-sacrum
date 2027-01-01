@@ -35,7 +35,10 @@ const racine = join(import.meta.dirname, '..', '..', '..');
 const lire = <T>(...c: string[]) => JSON.parse(readFileSync(join(racine, 'data', ...c), 'utf-8')) as T;
 const d = lire<DonneesIllustrations>('programme', 'illustrations.json');
 const toutes = [...d.oeuvres, ...d.grecques, ...d.francaises];
-const programme = lire<{ entrees: { id: string; page?: { sous_titre?: { valeurs?: string[] } } }[] }>('programme', 'programme.json');
+const programme = lire<{ entrees: { id: string; titres?: { titre: string }[]; page?: { sous_titre?: { valeurs?: string[] } } }[] }>(
+	'programme',
+	'programme.json'
+);
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
 const fichiers = join(racine, 'app', 'static', 'illustrations');
 const grands = join(racine, 'app', 'static', 'oeuvres');
@@ -87,6 +90,14 @@ describe('œuvres', () => {
 		const cycles = [d.heures.parvum, d.heures['sacre-coeur']].flatMap((c) => Object.values(c).flat());
 		const nommes = [...d.fetes, ...d.temps, ...d.semaine].flatMap((r) => r.sujets).concat(pages, Object.values(d.mois).flat(), cycles);
 		for (const s of new Set(nommes)) expect(choisir(d, [s], '2026-12-24'), s).not.toBeNull();
+	});
+	it('quand la fête change la prière et le titre d’une page, son œuvre change aussi', () => {
+		const titres = programme.entrees.flatMap((e) => (e.titres ?? []).map((t) => t.titre));
+		expect(new Set(Object.keys(d.titres_de_fete!))).toEqual(new Set(titres));
+		const j = { date: '2027-03-29', temps: 'Temps pascal', office: 'Lundi de Pâques' };
+		const o = (titre?: string) => illustrationDePage(d, 'prog:devotion-lundi', undefined, j, titre)!.sujets;
+		expect(o('Dévotion du lundi : Jésus ressuscité')).toContain('resurrection');
+		expect(o()).toContain('purgatoire');
 	});
 	it('les pages illustrées existent au programme, et les mystères du chapelet portent les sous-titres du programme', () => {
 		const ids = new Set(programme.entrees.map((e) => e.id));
@@ -152,7 +163,9 @@ describe('choix', () => {
 		}
 		expect(illustrationDuSaint(d, office('S. Thomas, Apôtre'))?.id).toBe('thomas-bedford');
 		expect(illustrationDuSaint(d, office('S. Thomas, Évêque et Martyr'))?.id).toBe('thomas-becket');
-		expect(illustrationDuSaint(d, office('S. Antoine de Padoue, Confesseur'))?.sujets).toEqual(['saint-antoine-padoue']);
+		expect(illustrationDuSaint(d, office('S. Antoine de Padoue, Confesseur et Docteur de l’Église'))?.sujets).toEqual([
+			'saint-antoine-padoue'
+		]);
 	});
 	it('le chapelet suit les mystères du jour ; une page sans sujet propre suit le jour', () => {
 		const j = du('2026-12-24');

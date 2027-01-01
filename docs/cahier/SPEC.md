@@ -402,7 +402,7 @@ Après chaque implémentation :
 - Données : `data/prieres/indulgences.json` ; scripts `engine/indulgences/ench1952.py`, `verif1952.py`, `beringer1925.py`, puis `thesaurisons_livret.py`. Un test vérifie que chaque fiche
   comptée cite l'Enchiridion de 1952. Les mentions d'indulgence recopiées des anciens manuels ne sont pas affichées.
 - **Décision du 20 novembre : latin en premier.** Pour une prière concédée en latin (ou en italien) sans traduction
-  française approuvée, la page s'ouvre sur le latin, qui porte l'indulgence ; le français reste en regard, avec la note
+  française approuvée, la page s'ouvre sur le latin, qui porte l'indulgence ; le français est sous un bouton (décision du 31 déc. 2026), avec la note
   du can. 934, et ne compte pas. Quand une traduction approuvée existe, le français vient en premier. Recherche d'un
   recueil français approuvé (1938-1958) en cours ; rien ne sera utilisé avant d'être soumis à l'utilisateur.
 - **Décisions du 20 novembre (après recherche)** :
@@ -444,11 +444,13 @@ Audits : `docs/audits/AUDIT_DEVOTIONS_2026-11-18.md` et `docs/audits/AUDIT_CORPU
 - **Don du Saint-Esprit et douleur de Marie du jour** : une même rotation, puisqu'ils sont tirés de la même prière de
   Pie VII ; ils vont dans la prière du soir. La prière entière est indulgenciée (Ench. 1952, n° 383, « Vi compatisco ») ;
   une seule douleur dite à part ne l'est pas.
-- **Triple Couronne d'or** : quotidienne, comme dans la liste de l'utilisateur.
+- **Triple Couronne d'or** : quotidienne, comme dans la liste de l'utilisateur. **Remplacé par la décision
+  du 31 déc. 2026** : elle se dit dans l'heure sainte du jeudi, facultative (`docs/REPRISE.md`).
 - **Chapelet des Morts** : gardé le lundi. Ses indulgences sont réservées aux associés de l'archiconfrérie et ne sont pas
   comptées. **Remplacé par la décision du 28 déc. 2026** : retiré du programme (le texte reste dans Prières) ; le *De
   profundis* et la prière de sainte Gertrude restent le lundi (`docs/REPRISE.md`).
 - **Heure sainte** : page explicative, proposée le jeudi dans la page de dévotion du jour, et non une tâche.
+  **Précisé le 31 déc. 2026** : une vraie page de prière du jeudi soir, toujours proposée et jamais une tâche (`docs/REPRISE.md`).
 - **Actes du livret sans source ancienne** (offrande, devoirs de charité, Triple Couronne) : gardés, puisque le livret est
   celui de l'utilisateur, et marqués « composé pour le livret ». Les intentions sont gardées.
 - **Promesses sans source** (saint Michel, sept grâces des Douleurs, promesses du Rosaire, offrande « Marie
@@ -480,7 +482,8 @@ Réponses aux questions de l'ingénieur-concepteur, tranchées par les principes
   revenir en arrière.
 - **Jaculatoire d'ouverture** : seulement celles de l'Enchiridion de 1952, dans une traduction approuvée (Thésaurisons
   1941) ou dans la langue de la concession.
-- **Les trois seuils** (Omnia, Sine supererogatoriis, Præcipua tantum) sont gardés.
+- **Les trois seuils** (Omnia, Sine supererogatoriis, Præcipua tantum) sont gardés ; le français paraît sous le latin (« tout »,
+  « sans les optionnelles », « les principales » : décision du 31 déc. 2026).
 
 ### Petite couronne et litanies (décision de l'utilisateur, 26 décembre 2026)
 - La **petite couronne** de la sainte Vierge se dit chaque jour, sur **sa propre ligne**, juste après le chapelet.

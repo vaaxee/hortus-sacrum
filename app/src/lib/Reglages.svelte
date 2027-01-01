@@ -1,13 +1,17 @@
 <script lang="ts">
+	import ConsigneIphone from './ConsigneIphone.svelte';
+	import EtatHorsLigne from './EtatHorsLigne.svelte';
+	import GrandesImages from './GrandesImages.svelte';
 	import { iphoneSansInstall as sansInstall } from './iphone.ts';
 	/**
-	 * Réglages techniques (rappels, apparence, sauvegarde, corbeille), affichés en bas du Profil
-	 * (REFONTE § 4.1 : un seul profil). L’ancienne adresse /reglages mène ici.
+	 * Réglages techniques : une partie à la fois, chacune sur sa page de « L’application » (Profil).
 	 */
 	import { habitsActifs, reglerHabits } from '#lib/habits.ts';
 	import { basculeHoraire, choisirTheme, choixEnVigueur, direction, reglerBascule, type Direction, type Theme } from '#lib/apparence.ts';
 	import Badge from '#lib/Badge.svelte';
-	import { etatSync } from '#lib/sync.ts';
+	import { enregistrerUneCopie } from '#lib/copie.ts';
+	import { estPleine } from '#lib/place.ts';
+	import { etatSync, refleterTout } from '#lib/sync.ts';
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
 	import type { Texte } from '#lib/types.ts';
@@ -26,6 +30,7 @@
 	} from '#lib/rappels.ts';
 	import { longue } from '#lib/rappels-textes.ts';
 
+	let { partie }: { partie: 'rappels' | 'apparence' | 'sans-reseau' | 'sauvegarde' | 'corbeille' } = $props();
 	const corbeille = vivant(async () => (await db.textes.toArray()).filter((t) => t.supprimeLe), [] as Texte[]);
 	const compte = vivant(async () => ({ textes: await db.textes.count(), versions: await db.versions.count() }), {
 		textes: 0,
@@ -101,18 +106,17 @@
 	let aSupprimer: string | undefined = $state();
 
 	async function sauvegarder() {
-		const s = await exporter();
-		const url = URL.createObjectURL(new Blob([JSON.stringify(s, null, 1)], { type: 'application/json' }));
-		const a = document.createElement('a');
-		a.href = url;
-		a.download = `hebdomada-${s.date.slice(0, 10)}.json`;
-		a.click();
-		URL.revokeObjectURL(url);
-		message = 'Sauvegarde téléchargée.';
+		try {
+			message = (await enregistrerUneCopie()) ? 'Copie enregistrée.' : '';
+		} catch (e) {
+			console.error('copie', e);
+			message = 'La copie n’a pas pu être faite. Recommencez.';
+		}
 	}
 
 	async function choisir(e: Event) {
-		const f = (e.currentTarget as HTMLInputElement).files?.[0];
+		const champ = e.currentTarget as HTMLInputElement;
+		const f = champ.files?.[0];
 		message = '';
 		attente = undefined;
 		if (!f) return;
@@ -122,29 +126,58 @@
 			attente = s;
 		} catch {
 			message = 'Ce fichier n’est pas une sauvegarde Hebdomada.';
+		} finally {
+			// le même fichier pourra être choisi de nouveau
+			champ.value = '';
 		}
 	}
 
+	/** L'état d'avant un « Tout remplacer », gardé le temps de cette page : un geste de trop se rattrape. */
+	let avant: Sauvegarde | undefined = $state.raw();
+	let importe = $state(false);
+	async function importerIci(s: Sauvegarde, mode: 'remplacer' | 'fusionner', retour = false): Promise<number | null> {
+		importe = true;
+		try {
+			const n = await importer(s, mode, retour);
+			refleterTout();
+			return n;
+		} catch (e) {
+			console.error('import', e);
+			message = estPleine(e)
+				? 'La mémoire de cet appareil est pleine : rien n’a été changé. Libérez de la place, puis recommencez.'
+				: 'Ce fichier n’a pas pu être lu en entier. Rien n’a été changé.';
+			return null;
+		} finally {
+			importe = false;
+		}
+	}
 	async function lancer(mode: 'remplacer' | 'fusionner') {
 		if (!attente) return;
-		const n = await importer(attente, mode);
+		const precedent = mode === 'remplacer' ? await exporter() : undefined;
+		const n = await importerIci($state.snapshot(attente) as Sauvegarde, mode);
+		if (n === null) return;
+		avant = precedent;
 		message = `Import terminé : ${n} élément${n > 1 ? 's' : ''} ${mode === 'remplacer' ? 'restaurés' : 'ajoutés ou mis à jour'}.`;
 		attente = undefined;
 	}
+	async function revenir() {
+		if (!avant || (await importerIci(avant, 'remplacer', true)) === null) return;
+		avant = undefined;
+		message = 'Tout est revenu comme avant l’import.';
+	}
 </script>
 
-<div class="reglages">
+{#if partie === 'rappels'}
 	<section>
-		<h3>Rappels</h3>
 		{#if reglages}
 			<p class="petit">
-				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans «&nbsp;Liste du
-				jour »). Les rappels arrivent même app fermée ; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
+				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans «&nbsp;Mes
+				prières »). Les rappels arrivent même app fermée&nbsp;; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
 			</p>
 			{#if iphoneSansInstall}
 				<p class="epreuve">
-					Sur iPhone, les notifications ne marchent que depuis l’app installée : dans Safari, touchez le bouton Partager, puis «&nbsp;Sur
-					l’écran d’accueil&nbsp;». Ouvrez ensuite Hortus Sacrum depuis l’écran d’accueil et revenez ici.
+					Sur iPhone, les notifications ne marchent que depuis l’app installée. <ConsigneIphone /> Ouvrez ensuite Hortus Sacrum depuis l’écran
+					d’accueil et revenez ici.
 				</p>
 			{/if}
 			<label class="case"
@@ -206,19 +239,8 @@
 			{#if messageRappels}<p class="petit" role="status">{messageRappels}</p>{/if}
 		{/if}
 	</section>
-
-	<hr class="filet" />
-
-	<nav class="raccourcis" aria-label="Réglages">
-		<a href="/fetes">Fêtes, saints et anniversaires</a>
-		<a href="/liste">Liste du jour</a>
-		<a href="/devotions">Pratiques et dévotions</a>
-	</nav>
-
-	<hr class="filet" />
-
+{:else if partie === 'apparence'}
 	<section>
-		<h3>Apparence</h3>
 		<label
 			><span>Image de l’écran d’accueil</span>
 			<select
@@ -277,6 +299,12 @@
 				<button aria-pressed={$direction === v} onclick={() => direction.set(v)}>{nom}</button>
 			{/each}
 		</div>
+		{#if $direction === 'francaise'}
+			<p class="aide">
+				En sombre, les décors peints de la Sainte-Chapelle (Decloux et Doury, 1857) ; en clair, les moulures de la chapelle royale de
+				Versailles (Nolhac, 1912), photographiées en noir et blanc et teintées en or.
+			</p>
+		{/if}
 		<label class="case"
 			><input type="checkbox" checked={$habitsActifs} onchange={(e) => reglerHabits(e.currentTarget.checked)} /> Habit des grandes fêtes</label
 		>
@@ -285,18 +313,21 @@
 			mêmes.
 		</p>
 	</section>
-
-	<hr class="filet" />
-
+{:else if partie === 'sans-reseau'}
 	<section>
-		<h3>Sauvegarde</h3>
+		<EtatHorsLigne />
+		<GrandesImages />
+	</section>
+{:else if partie === 'sauvegarde'}
+	<section>
+		<h2>Sauvegarde</h2>
 		<p class="petit">
 			{$compte.textes} prières, {$compte.versions} versions en historique, gardées sur cet appareil{$etatSync.genre === 'deconnecte'
 				? ''
 				: ' et dans votre compte'}. Une sauvegarde est un fichier que vous gardez vous-même.
 		</p>
 		<div class="rangee">
-			<button class="principal" onclick={sauvegarder}>Exporter tout (JSON)</button>
+			<button class="principal" onclick={sauvegarder}>Enregistrer une copie</button>
 			<label class="bouton fichier">
 				Importer une sauvegarde
 				<input type="file" accept="application/json,.json" onchange={choisir} />
@@ -306,20 +337,21 @@
 			<div class="choix">
 				<p>Sauvegarde du {new Date(attente.date).toLocaleDateString('fr-FR', { dateStyle: 'long' })}. Que faire ?</p>
 				<div class="rangee">
-					<button onclick={() => lancer('fusionner')}>Fusionner (garde le plus récent)</button>
-					<button onclick={() => lancer('remplacer')}>Tout remplacer</button>
+					<button disabled={importe} onclick={() => lancer('fusionner')}>Fusionner</button>
+					<button disabled={importe} onclick={() => lancer('remplacer')}>Tout remplacer</button>
 					<button class="discret" onclick={() => (attente = undefined)}>Annuler</button>
 				</div>
-				<p class="petit">«&nbsp;Tout remplacer&nbsp;» efface ce qui est sur cet appareil et le remplace par la sauvegarde.</p>
+				<p class="petit">
+					«&nbsp;Fusionner&nbsp;» n’efface rien. «&nbsp;Tout remplacer&nbsp;» efface ce qui est sur cet appareil et le remplace par la
+					sauvegarde{$etatSync.genre === 'deconnecte' ? '' : ' ; votre compte et vos autres appareils suivront'}.
+				</p>
 			</div>
 		{/if}
 		{#if message}<p role="status">{message}</p>{/if}
+		{#if avant}<button disabled={importe} onclick={revenir}>Revenir à l’état d’avant</button>{/if}
 	</section>
-
-	<hr class="filet" />
-
+{:else if partie === 'corbeille'}
 	<section>
-		<h3>Corbeille</h3>
 		{#each $corbeille as t (t.id)}
 			<div class="rangee ligne">
 				<a href="/prieres/{encodeURIComponent(t.id)}">{t.titre}</a>
@@ -336,27 +368,21 @@
 			<p class="petit">La corbeille est vide.</p>
 		{/each}
 	</section>
-</div>
+{/if}
 
 <style>
 	section {
 		margin-top: 1.4rem;
 	}
-	h3 {
+	h2 {
 		margin-bottom: var(--hs-e3);
 		font-size: var(--hs-t2);
 	}
-	.raccourcis {
-		display: grid;
-	}
-	.raccourcis a {
-		padding: 12px 0;
-		border-bottom: var(--hs-cheveu) solid var(--hs-filet);
-		text-decoration: none;
-		color: var(--hs-encre);
-	}
 	.aide {
 		margin: var(--hs-e4) 0 var(--hs-e2);
+	}
+	.rangee + .case {
+		margin-top: var(--hs-e3);
 	}
 	.fichier {
 		position: relative;

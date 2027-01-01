@@ -1,19 +1,23 @@
 <script lang="ts">
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
+	import { lirePratiques, suitLeJardin } from '#lib/jardin.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
 	import { etat, regleEnClair, type Etat } from '#lib/pratiques.ts';
 	import { importerPlan } from '#lib/seed.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import type { Programme } from '#lib/programme/types.ts';
+	import { lireTreves, treveDu } from '#lib/treve.ts';
 	import type { Fait, Pratique, Texte } from '#lib/types.ts';
 
 	// les roues symboliques ont leur page (/roue)
-	const pratiques = vivant(async () => (await db.pratiques.toArray()).filter((p) => p.type !== 'roue'), [] as Pratique[]);
+	const pratiques = vivant(async () => (await lirePratiques()).filter((p) => p.type !== 'roue'), [] as Pratique[]);
 	const faits = vivant(() => db.faits.toArray(), [] as Fait[]);
 	const aujourdhui = $derived(jourCourant.date);
 
+	/** Jours de maladie ou de voyage : jamais dits manqués. */
+	const treves = lireTreves();
 	const parPratique = $derived.by(() => {
 		const m = new Map<string, Set<string>>();
 		for (const f of $faits) m.set(f.pratiqueId, (m.get(f.pratiqueId) ?? new Set()).add(f.date));
@@ -22,7 +26,7 @@
 	const lignes = $derived(
 		$pratiques
 			.filter((p) => !p.supprimeLe && p.active)
-			.map((p) => ({ p, e: etat(p, aujourdhui, parPratique.get(p.id) ?? new Set()) }))
+			.map((p) => ({ p, e: etat(p, aujourdhui, parPratique.get(p.id) ?? new Set(), (d) => !!treveDu(d, treves)) }))
 			.sort((a, b) => (a.e.prochaine?.date ?? '9').localeCompare(b.e.prochaine?.date ?? '9'))
 	);
 	// En cours ; ce mois-ci (prochain jour avant la fin du mois) ; plus tard, groupé par mois (REFONTE § 4.6)
@@ -95,7 +99,7 @@
 			<a href="/devotions/{encodeURIComponent(p.id)}">
 				<span class="titre">{p.titre}</span>
 				<span class="detail">{regleEnClair(p.regle)}{quand(e) ? ` ; ${quand(e)}` : ''}</span>
-				{#if e.manquees.length}
+				{#if e.manquees.length && !suitLeJardin(p.id)}
 					<span class="alerte">Série interrompue : {e.manquees.length} jour{e.manquees.length > 1 ? 's' : ''} sans coche</span>
 				{/if}
 			</a>
@@ -208,6 +212,7 @@
 	<div class="rangee administration">
 		<a class="bouton principal" href="/devotions/nouvelle">Ajouter une pratique</a>
 		<button onclick={reprendrePlan}>Reprendre le plan de l’année</button>
+		<a class="bouton" href="/jardin">Mon jardin</a>
 		<a class="bouton" href="/roue">La roue symbolique</a>
 		<a class="bouton" href="/examen">L’examen particulier</a>
 	</div>

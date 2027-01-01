@@ -10,6 +10,7 @@
 	import Ornement from './Ornement.svelte';
 	import Illustration from './Illustration.svelte';
 	import { credit, type Oeuvre } from '../illustrations.ts';
+	import TitreLie from './TitreLie.svelte';
 	let {
 		date,
 		fete = '',
@@ -122,8 +123,6 @@
 		</div>
 		<div class="niche" aria-hidden="true">
 			<span class="cle"><Ornement nom="croix-pattee" taille={22} /></span>
-			<span class="cherub g"><Ornement nom="cherubin" taille={18} /></span>
-			<span class="cherub d"><Ornement nom="cherubin" taille={18} /></span>
 			<div class="arche" class:nue={image === 'jour' && !!oeuvre} aria-hidden="true">
 				{#if image === 'jour' && oeuvre}<Illustration
 						{oeuvre}
@@ -137,7 +136,7 @@
 			</div>
 			<div class="socle"><Ornement nom="perles" /></div>
 		</div>
-		{#if fete}<p class="fete">{fete}</p>{/if}
+		{#if fete}<p class="fete"><TitreLie texte={fete} /></p>{/if}
 		{#if introit}
 			<button class="brut introit" onclick={() => (traduction = !traduction)} aria-label="Introït du jour : afficher la traduction">
 				<span class="pc">Introït</span>
@@ -311,29 +310,11 @@
 		color: var(--hs-rubrique);
 		line-height: 0;
 	}
-	.cherub {
-		position: absolute;
-		top: 34%;
-		color: var(--hs-or);
-		line-height: 0;
-	}
-	.cherub.g {
-		left: -34px;
-	}
-	.cherub.d {
-		right: -34px;
-		transform: scaleX(-1);
-	}
 	.socle {
 		width: calc(100% + 24px);
 		color: var(--hs-or);
 		margin-top: 6px;
 		line-height: 0;
-	}
-	@media (max-width: 380px) {
-		.cherub {
-			display: none;
-		}
 	}
 	.nom {
 		margin: 0;
@@ -349,12 +330,16 @@
 		/* la hauteur compte aussi : « Entrer au jardin » reste à l'écran */
 		width: min(72vw, 21rem, 30dvh);
 		aspect-ratio: 3 / 4;
+		/* comme la niche d'Illustration : la grille mesure le tableau sans le faire déborder sous Safari */
+		display: grid;
+		grid-template: minmax(0, 1fr) / minmax(0, 1fr);
 		padding: 10px;
 		border: var(--hs-trait) solid var(--hs-or-trait);
 		border-radius: 50% 50% 0 0 / 34% 34% 0 0;
 	}
 	/* l'œuvre du jour apporte sa propre niche, en arche ou en largeur : pas de second cadre */
 	.arche.nue {
+		display: block;
 		aspect-ratio: auto;
 		padding: 0;
 		border: 0;
@@ -362,6 +347,7 @@
 	.tableau {
 		width: 100%;
 		height: 100%;
+		min-height: 0;
 		object-fit: cover;
 		object-position: center 12%;
 		display: block;

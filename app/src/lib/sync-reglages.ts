@@ -9,21 +9,27 @@ export const META_DU_COMPTE = [
 	'rappels',
 	'couronnes-vues',
 	'communion-intentions',
+	/** Lignes d'anciennes notes qu'on ne veut plus voir proposées (intentions.ts). */
+	'intentions-ecartees',
 	'recueils-masques',
 	'marque-somme',
 	'programme-v1',
 	/** « Vos réponses » (reponses.ts) : réunies réponse par réponse, la plus récente l'emporte. */
 	'profil-reponses',
+	/** « Mon jardin » (jardin.ts) : réuni de la même façon, geste par geste. */
+	'jardin',
 	'liste-v1-archive'
 ] as const;
 /** Listes : à la première connexion, celles de l'appareil et du compte se réunissent. */
-export const META_LISTES: readonly string[] = ['couronnes-vues', 'communion-intentions', 'recueils-masques'];
+export const META_LISTES: readonly string[] = ['couronnes-vues', 'communion-intentions', 'intentions-ecartees', 'recueils-masques'];
 
 /** Suivi des livraisons (seed.ts, roues.ts) : dit ce que cette base-ci a reçu, donc propre à l'appareil. */
 export const META_LIVRAISON = [
 	'amorce',
 	'sources',
 	'revisions',
+	'sources-rangs',
+	'sources-entieres',
 	'roues',
 	'roues-champs',
 	'roues-litanies',
@@ -52,6 +58,10 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-eglise': 'non',
 	/** Habit des grandes fêtes (habits.ts) : allumé d'office. */
 	'hs-habits': 'oui',
+	/** Le samedi, une ligne d'Aujourd'hui vers la messe du lendemain (messe.ts) : éteinte d'office. */
+	'messe-samedi': 'non',
+	/** Sommaire de Hamon la veille au soir, bouquet spirituel à l'Angélus (oraison.ts) : éteints d'office. */
+	'oraison-preparee': 'non',
 	'accueil-image': 'jour',
 	'somme-latin': '0',
 	'breviaire-francais': '1',
@@ -62,11 +72,24 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'reprise-lecture': null,
 	/** « Combien de temps chaque jour » (seuil.ts) : rang affiché d'habitude, quand le jour n'a pas son propre choix. */
 	'seuil-habituel': null,
+	/** Installation nouvelle, sans réponse : l'essentiel d'abord (seuil.ts). Ne se donne jamais à qui servait déjà (sync.ts). */
+	'seuil-depart': null,
 	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
 	seuil: null
 };
-/** Clés de `localStorage` sans intérêt au-delà de l'appareil. */
-export const LOCAL_APPAREIL = ['jour-leve', 'jaculatoire-derniere', 'invite-reponses'] as const;
+/** Clés de `localStorage` sans intérêt au-delà de l'appareil, ou trop intimes pour le quitter (intime.ts). */
+export const LOCAL_APPAREIL = [
+	'jour-leve',
+	'jaculatoire-derniere',
+	'invite-reponses',
+	'hs-grandes-images',
+	'langues-depliees',
+	'sync-a-noter',
+	'note-attente:',
+	'treves',
+	'intime-de-cote:',
+	'intention-attente'
+] as const;
 
 /** Valeur actuelle d'un réglage local, ou ce que vaut son absence. */
 export function lireLocal(cle: string, aujourdhui: string): string | null {

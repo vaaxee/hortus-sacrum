@@ -1,4 +1,6 @@
 <script lang="ts">
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { depliees } from '#lib/langues.ts';
 	import { direction } from '#lib/apparence.ts';
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
@@ -13,7 +15,7 @@
 		observances,
 		rangLisible,
 		teinte,
-		type Jour
+		type JourDeLAnnee
 	} from '#lib/calendrier.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -39,7 +41,7 @@
 	const an = $derived(Number(cle.slice(0, 4)));
 	const mois = $derived(Number(cle.slice(5, 7)));
 	const oeuvre = $derived(illustrations && illustrationDuMois(illustrations, an, mois));
-	let jours: Jour[] = $state([]);
+	let jours: JourDeLAnnee[] = $state([]);
 	$effect(() => {
 		charge = false;
 		moisDu(an, mois).then((j) => {
@@ -124,7 +126,12 @@
 		{#if exergue?.introit}
 			<blockquote class="exergue">
 				<p class="la" lang="la">{antienne(exergue.introit.la)}</p>
-				{#if exergue.introit.fr}<p class="fr">{antienne(exergue.introit.fr)}</p>{/if}
+				{#if exergue.introit.fr}
+					<BoutonLangue cle="introit" nom="Français" />
+					<div class="autre-langue" data-autre="introit" hidden={!$depliees.has('introit')}>
+						<p class="fr">{antienne(exergue.introit.fr)}</p>
+					</div>
+				{/if}
 				<footer class="imprime">
 					<span class="rub">Introït</span> — {exergue.office}, {Number(exergue.date.slice(8))}
 					{NOMS_MOIS[mois].toLowerCase()}
@@ -189,7 +196,7 @@
 
 		<div class="pied">
 			<Ornement nom="perles" />
-			<span class="cherubin"><Ornement nom="cherubin" taille={34} /></span>
+			<span class="cul"><Ornement nom="pampre" taille={34} /></span>
 		</div>
 	</main>
 {:else if charge}
@@ -407,7 +414,7 @@
 		justify-items: center;
 		gap: var(--hs-e5);
 	}
-	.cherubin {
+	.cul {
 		color: var(--hs-or);
 	}
 </style>

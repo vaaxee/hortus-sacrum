@@ -1,6 +1,6 @@
 // « Vos réponses » dans le Profil (docs/conception/PREMIERE_OUVERTURE.md, lots 1 et 2) : rien n'est renseigné d'avance,
-// un « non » retire la ligne à partir du jour de la réponse, le temps de chaque jour règle le rang affiché, et tout
-// s'efface d'un geste. Téléphone, en clair et en sombre selon le projet.
+// un « non » retire la ligne à partir du jour de la réponse, et tout s'efface d'un geste ; à côté, « Choisir mes prières »
+// règle le temps et les cases. Téléphone, en clair et en sombre selon le projet.
 import { expect, test, type Page } from '@playwright/test';
 
 test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
@@ -11,7 +11,7 @@ const CORDON = 'prog:cordon-gloria';
 const PURETE = 'prog:purete-saint-joseph';
 const SUPPLIQUE = 'prog:supplique-medaille-miraculeuse';
 const COURONNE = 'prog:petite-couronne';
-const TRIPLE = 'prog:triple-couronne';
+const BRIGITTE = 'prog:brigitte';
 // un samedi 27 : le cordon (pas un mercredi) et la supplique sont là pour tous
 const LE_27 = '/?date=2027-02-27';
 // l'horloge est arrêtée avant ce 27 : une réponse vaut à partir de son jour, et l'essai donne le même résultat chaque jour
@@ -19,25 +19,27 @@ const MAINTENANT = '2027-01-14T10:00:00+01:00';
 const LA_SEMAINE_PASSEE = '/?date=2027-01-07';
 
 /**
- * Le rang d'une ligne, lu dans la base hors de Dexie. Une case cochée à l'écran ne prouve pas que l'écriture est finie :
- * quitter la page avant perdait la réponse, et l'essai échouait de temps en temps. On attend donc ce qui est écrit.
+ * Une réponse, lue dans la base hors de Dexie. Une case cochée à l'écran ne prouve pas que l'écriture est finie : quitter la
+ * page avant perdait la réponse, et l'essai échouait de temps en temps. On attend donc ce qui est écrit.
  */
-const rangEcrit = (page: Page, id: string) =>
+const reponseEcrite = (page: Page, cle: string) =>
 	page.evaluate(
-		(cle) =>
+		(c) =>
 			new Promise<string | null>((ok, non) => {
 				const o = indexedDB.open('hebdomada');
 				o.onerror = () => non(o.error);
 				o.onsuccess = () => {
-					const q = o.result.transaction('programme', 'readonly').objectStore('programme').get(cle);
+					const q = o.result.transaction('meta', 'readonly').objectStore('meta').get('profil-reponses');
 					q.onerror = () => (o.result.close(), non(q.error));
-					q.onsuccess = () => (o.result.close(), ok((q.result as { rang?: string } | undefined)?.rang ?? null));
+					q.onsuccess = () => (o.result.close(), ok(q.result?.valeur?.reponses?.[c]?.v || null));
 				};
 			}),
-		id
+		cle
 	);
 
-test('« Vos réponses » : non renseigné d’abord, un « non » retire la ligne, le temps choisi règle la journée', async ({ page }, info) => {
+test('« Vos réponses » : non renseigné d’abord, un « non » retire la ligne, le temps et les cases règlent la journée', async ({
+	page
+}, info) => {
 	test.setTimeout(240_000);
 	await page.clock.setFixedTime(new Date(MAINTENANT));
 	const erreurs: string[] = [];
@@ -61,15 +63,14 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(ligne(page, COURONNE)).toBeVisible();
 	await expect(ligne(page, PURETE)).toHaveCount(0);
 
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	const section = page.locator('#reponses');
 	await expect(section.getByRole('heading', { name: 'Vos réponses' })).toBeVisible();
 	const questions = [
 		'Portez-vous le scapulaire brun du Mont-Carmel',
 		'Portez-vous la médaille miraculeuse',
 		'Portez-vous le scapulaire de saint Michel',
-		'Portez-vous le cordon de saint Joseph',
-		'Combien de temps voulez-vous prier chaque jour'
+		'Portez-vous le cordon de saint Joseph'
 	];
 	for (const q of questions) await expect(section.getByLabel(q)).toHaveValue('');
 	await expect(section.getByRole('button', { name: 'Effacer mes réponses' })).toHaveCount(0);
@@ -92,7 +93,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await section.getByLabel(questions[1]).selectOption('non');
 	await expect(section.getByText('La supplique du 27 et son rappel de 17 h 30 ne vous sont plus proposés.')).toBeVisible();
 	await section.getByLabel(questions[3]).selectOption('non');
-	await expect(section.getByText('La prière à saint Joseph pour la pureté reste chaque jour.', { exact: false })).toBeVisible();
+	await expect(section.getByText('une courte prière pour la pureté prend leur place.', { exact: false })).toBeVisible();
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	await capture('reponses');
 
@@ -120,8 +121,11 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	// le Flos Carmeli, le 16 juillet seulement, à la fin de la prière du matin : latin du missel des Carmes, puis le français
 	await page.goto(`/pratique/${encodeURIComponent('prog:priere-du-matin')}?date=2027-07-16`);
 	const flos = page.getByText('Fleur du Carmel, Vigne fleurie, Splendeur du Ciel', { exact: false });
-	await expect(flos).toBeVisible({ timeout: 60_000 });
-	await expect(page.getByText('Da privilégia', { exact: false })).toBeVisible();
+	// le latin d'abord ; le français se déplie sous le bouton de cette prière
+	await expect(page.getByText('Da privilégia', { exact: false })).toBeVisible({ timeout: 60_000 });
+	await expect(flos).toBeHidden();
+	await page.locator('button.langue[data-langue="carmes1953:flos-carmeli"]').click();
+	await expect(flos).toBeVisible();
 	await expect(page.getByRole('heading', { name: 'À Notre-Dame du Mont-Carmel' })).toBeVisible();
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	if (process.env.CAPTURES) {
@@ -149,43 +153,47 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	// les réponses sont gardées ; « Régler le programme » dit ce qui en dépend
 	await page.goto('/programme');
 	await expect(page.getByRole('link', { name: 'vos réponses' }).first()).toBeVisible({ timeout: 60_000 });
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(section.getByLabel(questions[3])).toHaveValue('non');
 	await expect(section.getByLabel(questions[0])).toHaveValue('impose');
 
-	// le temps de chaque jour : l'essentiel, puis l'essentiel et ce que je choisis
-	await section.getByLabel(questions[4]).selectOption('essentiel');
-	await page.goto(LE_27);
-	await attendre();
-	await expect(ligne(page, COURONNE)).toHaveCount(0);
-	await expect(ligne(page, PURETE)).toHaveCount(0);
-	await expect(ligne(page, 'prog:priere-du-soir')).toBeVisible();
-	await page.goto('/profil');
-	await expect(section.getByLabel(questions[4])).toHaveValue('essentiel');
-	await section.getByLabel(questions[4]).selectOption('choisi');
-	await section.getByLabel(/Petite couronne de la sainte Vierge/).check();
-	await expect(section.getByLabel(/Petite couronne de la sainte Vierge/)).toBeChecked();
-	await expect.poll(() => rangEcrit(page, COURONNE)).toBe('praecipua');
+	// le temps et les prières ont leur page (l'ancien lien « ?temps » y mène) : l'essentiel, et la petite couronne
+	await page.goto('/profil/moi/reponses?temps');
+	await expect(page).toHaveURL(/\/profil\/prieres\/choisir$/);
+	const prieres = page.locator('#prieres');
+	await expect(prieres.locator('.niveaux small').first()).toBeVisible({ timeout: 60_000 });
+	await expect(prieres.getByRole('radio', { checked: true })).toHaveCount(0);
+	await expect(prieres.getByRole('checkbox', { name: /Petite couronne/ })).toBeChecked();
+	await prieres.getByRole('radio', { name: /^L’essentiel/ }).check();
+	await expect(prieres.getByRole('checkbox', { name: /Petite couronne/ })).not.toBeChecked();
+	await prieres.getByRole('checkbox', { name: /Petite couronne/ }).check();
+	await expect.poll(() => reponseEcrite(page, 'choix:petite-couronne')).toBe('oui');
 	await capture('temps');
 	await page.goto(LE_27);
 	await attendre();
 	await expect(ligne(page, COURONNE)).toBeVisible();
-	await expect(ligne(page, TRIPLE)).toHaveCount(0);
+	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
+	await expect(ligne(page, PURETE)).toHaveCount(0);
 
-	// tout effacer : la journée de tous revient
-	await page.goto('/profil');
-	await expect(section.getByLabel(questions[4])).toHaveValue('choisi');
+	// « Effacer mes réponses » ne touche ni au temps ni aux prières cochées
+	await page.goto('/profil/moi/reponses');
 	await section.getByRole('button', { name: 'Effacer mes réponses' }).click();
 	await section.getByRole('button', { name: 'Effacer', exact: true }).click();
 	// la question se ferme quand tout est effacé dans la base, et pas avant
 	await expect(section.getByRole('button', { name: 'Effacer', exact: true })).toHaveCount(0);
-	await expect.poll(() => rangEcrit(page, COURONNE)).toBeNull();
+	await expect.poll(() => reponseEcrite(page, 'cordon-saint-joseph')).toBeNull();
+	expect(await reponseEcrite(page, 'choix:petite-couronne')).toBe('oui');
 	for (const q of questions) await expect(section.getByLabel(q)).toHaveValue('');
+	await page.goto('/profil/prieres/choisir');
+	await expect(prieres.getByRole('radio', { name: /^L’essentiel/ })).toBeChecked({ timeout: 60_000 });
+	// « Tout » : la journée de tous revient
+	await prieres.getByRole('radio', { name: /^Tout/ }).check();
+	await expect.poll(() => reponseEcrite(page, 'choix:petite-couronne')).toBeNull();
 	await page.goto(LE_27);
 	await attendre();
 	await expect(ligne(page, CORDON)).toBeVisible();
 	await expect(ligne(page, SUPPLIQUE)).toBeVisible();
-	await expect(ligne(page, TRIPLE)).toBeVisible();
+	await expect(ligne(page, BRIGITTE)).toBeVisible();
 	await expect(ligne(page, PURETE)).toHaveCount(0);
 	await page.goto(`/pratique/${encodeURIComponent('prog:chapelet')}?date=2027-02-27`);
 	await expect(page.getByText('Litanies du jour').locator('visible=true').first()).toBeVisible({ timeout: 60_000 });

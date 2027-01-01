@@ -114,7 +114,13 @@
 	.illustration.large {
 		width: min(100%, calc(var(--taille) * 1.35));
 	}
+	/* une grille, et non « height: 100% » sur l'œuvre : Safari y compterait marge et filet de la niche, qui déborderait en bas,
+	   puis à droite par son rapport largeur / hauteur (docs/audits/ARCHES_IPHONE_2026-12-31.md) */
 	.niche {
+		display: grid;
+		grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+		min-width: 0;
+		min-height: 0;
 		padding: 4px;
 		border: var(--hs-trait) solid var(--hs-arche-filet);
 		border-radius: 1000px 1000px 0 0;
@@ -150,7 +156,7 @@
 	}
 	.oeuvre {
 		position: relative;
-		height: 100%;
+		min-height: 0;
 		overflow: hidden;
 		isolation: isolate;
 		border-radius: 1000px 1000px 0 0;

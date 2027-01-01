@@ -17,7 +17,7 @@ const PROFIL = { bapteme: '05-20', 'ceremonies-bapteme': '03-14' };
  */
 const REPONSES: Record<string, string>[] = [
 	{ 'cordon-saint-joseph': 'non', 'medaille-miraculeuse': 'non' },
-	{ 'scapulaire-carmel': 'porte', 'scapulaire-saint-michel': 'oui' }
+	{ 'scapulaire-carmel': 'porte', 'scapulaire-saint-michel': 'oui', 'chapelet-selon-le-temps': 'oui' }
 ];
 const ANNEES = new Map<string, { annee: typeof CALENDRIER; plan: Pratique[] }>([['2026-2027', { annee: CALENDRIER, plan: PLAN }]]);
 const an = (cle: string) => {
@@ -38,10 +38,10 @@ const calculer = (date: string, cle = '2026-2027', extra: Partial<Contexte> = {}
 		...extra
 	});
 };
-/** Tout ce qui doit une phrase : lignes, lectures, prières insérées, annotations du plan. */
+/** Tout ce qui doit une phrase : lignes, pages facultatives, lectures, prières insérées, annotations du plan. */
 const presents = (jr: Journee) =>
 	new Set([
-		...[...jr.lignes, ...jr.lectures].flatMap((h) => [h.id, ...h.invites, ...h.sections.map((s) => s.origine)]),
+		...[...jr.lignes, ...jr.proposees, ...jr.lectures].flatMap((h) => [h.id, ...h.invites, ...h.sections.map((s) => s.origine)]),
 		...jr.lignes.flatMap((l) => l.annotations.map((a) => a.source))
 	]);
 const phrase = (date: string, id: string, cle?: string) => {

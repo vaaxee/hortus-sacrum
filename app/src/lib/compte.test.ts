@@ -20,7 +20,35 @@ const email = 'essai@exemple.invalid';
 beforeEach(() => {
 	vi.stubGlobal('location', { origin: 'https://app.invalid' });
 	vi.spyOn(console, 'error').mockImplementation(() => undefined);
+	C.courrielPret.set(true);
 	for (const f of Object.values(auth)) f.mockReset().mockResolvedValue(bien);
+});
+
+describe('sans envoi de courriel', () => {
+	it('aucun message ne renvoie vers un code qui n’arriverait pas', () => {
+		C.courrielPret.set(false);
+		for (const code of [
+			'invalid_credentials',
+			'user_already_exists',
+			'email_exists',
+			'reauthentication_needed',
+			'current_password_required'
+		])
+			expect(C.enClair({ code, status: 400, message: '', name: 'AuthApiError' })).not.toMatch(/oublié|courriel|code/);
+	});
+	it('secours.json décide ; absent ou illisible, c’est non', async () => {
+		for (const [r, attendu] of [
+			[{ ok: true, json: async () => ({ courriel: true }) }, true],
+			[{ ok: false }, false],
+			[{ ok: true, json: async () => ({ courriel: false }) }, false]
+		] as const) {
+			vi.stubGlobal('fetch', async () => r);
+			await C.lireSecours();
+			let v;
+			C.courrielPret.subscribe((x) => (v = x))();
+			expect(v).toBe(attendu);
+		}
+	});
 });
 
 describe('créer un compte', () => {

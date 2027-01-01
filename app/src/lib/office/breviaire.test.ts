@@ -6,6 +6,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { heuresDe } from '../programme/heures.ts';
 import {
+	horsDuBreviaire,
 	leconsDeMatines,
 	breviaireDuJour,
 	chargerCommuns,
@@ -91,5 +92,22 @@ describe('leçons de Matines, pour la page du saint', () => {
 			expect([3, 9], f).toContain(l?.nombre);
 			expect(l!.premiere, f).not.toBe('');
 		}
+	});
+});
+
+describe('un jour sans office : hors du calcul, ou fichier pas encore là', () => {
+	const communs = { jours: { debut: '2026-11-29', fin: '2027-11-27' } };
+	const coupe = (async () => {
+		throw new TypeError('Failed to fetch');
+	}) as unknown as typeof fetch;
+	const servi = (async () => ({ ok: true, json: async () => communs })) as unknown as typeof fetch;
+	it('sans réseau, un jour calculé n’est pas dit hors du calcul ; un jour lointain l’est', async () => {
+		expect(await horsDuBreviaire('2027-01-20', coupe)).toBe(false);
+		expect(await horsDuBreviaire('2028-06-01', coupe)).toBe(true);
+	});
+	it('aux bornes de l’année, la liste des jours calculés décide', async () => {
+		expect(await horsDuBreviaire('2026-11-28', servi)).toBe(true);
+		expect(await horsDuBreviaire('2026-11-29', servi)).toBe(false);
+		expect(await horsDuBreviaire('2027-11-28', servi)).toBe(true);
 	});
 });

@@ -10,11 +10,15 @@
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { chargerIllustrations, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import ModeEglise from '#lib/ModeEglise.svelte';
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { avecSonBouton, rendrePriere } from '#lib/langues.ts';
 	import Office from '#lib/Office.svelte';
-	import { breviaireDuJour, chargerCommuns, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
+	import { breviaireDuJour, chargerCommuns, horsDuBreviaire, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
 	import { enluminuresDuJour } from '#lib/office/enluminures.ts';
 	import { chargerParvum, parvumDuJour, type DonneesParvum } from '#lib/office/parvum.ts';
-	import { chargerPsautierFr, rendreAvecFillion, type PsautierFr } from '#lib/office/psautier-fr.ts';
+	import { chargerHeureFr, rendreEnFrancais, type HeureFr } from '#lib/office/hugueny-fr.ts';
+	import { chargerPsautierFr, type PsautierFr } from '#lib/office/psautier-fr.ts';
 	import { extraire } from '#lib/programme/texte.ts';
 	import { heuresDe } from '#lib/programme/heures.ts';
 	import { heuresDeLaLecture } from '#lib/programme/lectures.ts';
@@ -27,8 +31,8 @@
 	 * Lecture › Office (REFONTE § 4.4) : le bréviaire du jour, une heure à la fois. Le Petit bréviaire du Sacré-Cœur est
 	 * l'office compté dans « Lectures du jour ». L'Officium parvum (latin, d'après Divinum Officium) s'affiche dans le
 	 * même composant, ses heures cochées à part (« lec:parvum:<heure> ») ; le Bréviaire romain aussi (« lec:romain:<heure> »,
-	 * heures complètes d'après le moteur de Divinum Officium, lot 9), le français de Fillion (1917) en regard des psaumes
-	 * et des cantiques, sur demande ; le latin reste le texte de l'office (CLAUDE.md § 15).
+	 * heures complètes d'après le moteur de Divinum Officium, lot 9), en latin, et sous le bouton « Français » Fillion (1917)
+	 * en regard des psaumes et des cantiques, Hugueny (1934) en regard du reste ; le latin reste le texte de l'office (CLAUDE.md § 15).
 	 */
 	const laDate = dateDeLaPage({ priere: true });
 	const date = $derived(laDate.date);
@@ -59,36 +63,48 @@
 	let breviaire = $state<Cle>(BREVIAIRES.find((b) => b.cle === demande)?.cle ?? 'sacre-coeur');
 	$effect(() => garderChoix('breviaire', breviaire));
 	let parvum = $state<DonneesParvum | null | undefined>();
+	/** Augmenté pour redemander un fichier que l'on n'a pas pu lire. */
+	let essai = $state(0);
 	$effect(() => {
 		if (breviaire === 'parvum' && parvum === undefined) chargerParvum().then((d) => (parvum = d));
 	});
 	// Bréviaire romain (lot 9) : un fichier par jour, chargé à la demande ; la semaine qui vient est préchargée
 	let romain = $state<JourBreviaire | null | undefined>();
 	let sourceRomain = $state('');
+	/** Rien à montrer : le jour n'est pas calculé (vrai), ou son fichier n'est pas encore sur l'appareil (faux). */
+	let horsCalcul = $state(false);
 	$effect(() => {
 		if (breviaire !== 'romain') return;
 		const d = date;
+		void essai;
 		romain = undefined;
-		breviaireDuJour(d).then((j) => {
+		breviaireDuJour(d).then(async (j) => {
+			const hors = !j && (await horsDuBreviaire(d));
 			if (d !== date) return;
+			horsCalcul = hors;
 			romain = j;
 			if (j) prechargerSemaine(d);
 		});
 		chargerCommuns(2026).then((c) => (sourceRomain = c?.source.depot ?? ''));
 	});
 	const heuresRomain = $derived(romain ? heuresDe(romain.corps) : []);
-	// psautier de Fillion en regard (préférence gardée sur l'appareil ; affiché par défaut)
+	// le français en regard (préférence gardée sur l'appareil) : fermé d'abord, une seule langue à l'écran (langues.ts)
 	let fillion = $state<PsautierFr | null | undefined>();
-	let francais = $state(true);
+	let hugueny = $state.raw<Record<string, HeureFr | null>>({});
+	let francais = $state(false);
 	$effect(() => {
 		try {
-			francais = localStorage.getItem('breviaire-francais') !== '0';
+			francais = localStorage.getItem('breviaire-francais') === '1';
 		} catch {
 			/* stockage indisponible : réglage par défaut */
 		}
 	});
 	$effect(() => {
 		if (breviaire === 'romain' && francais && fillion === undefined) chargerPsautierFr().then((d) => (fillion = d));
+	});
+	$effect(() => {
+		const h = heureVue;
+		if (breviaire === 'romain' && francais && h) chargerHeureFr(h).then((d) => (hugueny = { ...hugueny, [h]: d }));
 	});
 	function basculerFrancais() {
 		francais = !francais;
@@ -99,7 +115,8 @@
 		}
 	}
 	const enRegard = $derived(breviaire === 'romain' && francais && !!fillion && !!romain);
-	const renduRomain = $derived(francais && fillion ? (t: string) => rendreAvecFillion(t, fillion!) : undefined);
+	const renduRomain = $derived(enRegard ? (t: string, h: string) => rendreEnFrancais(t, fillion, hugueny[h]) : undefined);
+	const renduDuTexte = $derived(texte && ((t: string) => avecSonBouton(rendrePriere(texte, t), texte.id)));
 	const jourParvum = $derived(parvum ? parvumDuJour(parvum, date) : undefined);
 	const heuresParvum = $derived(jourParvum ? heuresDe(jourParvum.corps) : []);
 	// bréviaires enluminés : une grande œuvre ouvre l'heure (en tête du texte, ou page de gauche du livre ouvert), et une
@@ -157,7 +174,7 @@
 		{#if breviaire === 'sacre-coeur'}
 			{#if texte && heures.length}
 				<p class="petit">{texte.titre.replace('Petit bréviaire du Sacré-Cœur — ', '')}</p>
-				<Office corps={texte.corps} {heures} ligne="lec:office" {date} {coches} {enluminures} bind:heureVue />
+				<Office corps={texte.corps} rendu={renduDuTexte} {heures} ligne="lec:office" {date} {coches} {enluminures} bind:heureVue />
 				<p class="source"><a href="/prieres/{encodeURIComponent(texte.id)}">L’office entier, sa source</a></p>
 			{:else if vie.jr}
 				<p class="aide">L’office du jour n’est pas dans la bibliothèque.</p>
@@ -167,8 +184,8 @@
 		{:else if breviaire === 'romain'}
 			{#if romain && heuresRomain.length}
 				<div class="bascule-fr">
-					<p class="petit"><em lang="la">{romain.office}</em> · latin{francais ? ', psaumes en regard' : ''}</p>
-					<button class="bouton" onclick={basculerFrancais}>{francais ? 'Latin seul' : 'Psaumes en français'}</button>
+					<p class="petit"><em lang="la">{romain.office}</em> · latin{enRegard ? ' et français' : ''}</p>
+					<BoutonLangue nom="Français" ouvert={francais} basculer={basculerFrancais} />
 				</div>
 				<Office
 					corps={romain.corps}
@@ -183,12 +200,16 @@
 					bind:heureVue
 				/>
 				<p class="source">
-					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if francais && fillion}
-						Psaumes et cantiques en français : L.-Cl. Fillion, <a href={fillion.source.url}
-							><em>Le nouveau psautier du Bréviaire romain</em></a
-						>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda, 1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
+					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if enRegard && fillion}
+						Français : P. Hugueny, O. P., et abbé Obert, <a href="https://archive.org/details/le-breviaire-romain-000001439"
+							><em>Le Bréviaire romain, textes latins et français</em></a
+						>, Paris, Labergerie, 1934. Psaumes et cantiques : L.-Cl. Fillion,
+						<a href={fillion.source.url}><em>Le nouveau psautier du Bréviaire romain</em></a>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda,
+						1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
 					<a href="/saint{q}">la page du saint</a>.
 				</p>
+			{:else if romain === null && !horsCalcul}
+				<PasEncoreLa quoi="Le Bréviaire romain de ce jour" reessayer={() => essai++} />
 			{:else if romain === null}
 				<p class="aide">
 					Le Bréviaire romain n’est calculé que pour l’année liturgique 2026-2027. <a href="/saint{q}"
@@ -205,7 +226,9 @@
 				Texte de <a href={parvum?.source.depot}>Divinum Officium</a>, rubriques de 1954 ({jourParvum.nomDuTemps.match(/\((.*)\)$/)?.[1] ??
 					'Commune/C12'})
 			</p>
-		{:else if parvum === null || parvum}
+		{:else if parvum === null}
+			<PasEncoreLa quoi="L’Officium parvum" reessayer={() => (parvum = undefined)} />
+		{:else if parvum}
 			<p class="aide">L’Officium parvum n’est pas calculé pour ce jour.</p>
 		{:else}
 			<p class="aide">Préparation de l’office…</p>

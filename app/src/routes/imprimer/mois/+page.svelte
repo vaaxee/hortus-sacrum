@@ -1,8 +1,9 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
+	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, teinte, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
+	import { lirePratiques } from '#lib/jardin.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { occurrences } from '#lib/pratiques.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
@@ -11,7 +12,7 @@
 	const m = $derived(page.url.searchParams.get('m') ?? jourCourant.date.slice(0, 7));
 	const an = $derived(Number(m.slice(0, 4)));
 	const mois = $derived(Number(m.slice(5, 7)));
-	let jours = $state<Jour[]>([]);
+	let jours = $state<JourDeLAnnee[]>([]);
 	let fetes = $state<FetePerso[]>([]);
 	let pratiques = $state<Pratique[]>([]);
 	$effect(() => {
@@ -19,7 +20,7 @@
 			mo = mois;
 		moisDu(a, mo).then((j) => (jours = j));
 		db.fetes.toArray().then((f) => (fetes = f.filter((x) => !x.supprimeLe && x.mois === mo)));
-		db.pratiques.toArray().then((p) => (pratiques = p.filter((x) => x.active && !x.supprimeLe && x.type !== 'roue')));
+		lirePratiques().then((p) => (pratiques = p.filter((x) => x.active && !x.supprimeLe && x.type !== 'roue')));
 	});
 	const fin = $derived(new Date(an, mois, 0).getDate());
 	const decalage = $derived((new Date(an, mois - 1, 1).getDay() + 6) % 7); // semaine commençant le lundi

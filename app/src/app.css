@@ -635,6 +635,55 @@ body {
 		color-mix(in srgb, var(--hs-or) 14%, var(--hs-fond));
 }
 
+/* ---- une langue à l'écran, l'autre sous un bouton (langues.ts, BoutonLangue.svelte) ----
+   le cadre des boutons, en petit ; la surface à toucher garde ses 44 px */
+.hs button.langue {
+	position: relative;
+	display: flex;
+	width: max-content;
+	min-height: 32px;
+	margin: var(--hs-e2) auto var(--hs-e3);
+	padding: 0 var(--hs-e3) 2px;
+	font-size: 0.9375rem;
+	text-indent: 0;
+}
+.hs button.langue::before {
+	content: '';
+	position: absolute;
+	inset: -7px 0;
+}
+.hs button.langue::after {
+	content: '';
+	width: 5px;
+	height: 5px;
+	border-right: 1.5px solid;
+	border-bottom: 1.5px solid;
+	transform: translateY(-1px) rotate(45deg);
+}
+.hs button.langue[aria-expanded='true']::after {
+	transform: translateY(2px) rotate(225deg);
+}
+.hs .autre-langue {
+	margin: 0 0 var(--hs-ligne);
+	padding-left: var(--hs-e4);
+	border-left: var(--hs-cheveu) solid var(--hs-or-trait);
+	color: var(--hs-encre-douce);
+}
+.hs .autre-langue p {
+	text-align: start;
+}
+.hs .autre-langue > :last-child {
+	margin-bottom: 0;
+}
+.hs .autre-langue[hidden] {
+	display: none;
+}
+@media print {
+	.hs button.langue {
+		display: none;
+	}
+}
+
 /* ---- heures d'un office : bascules de petites capitales, comme les puces de filtre ----
    (le composant de l'office garde sa logique ; seule l'apparence est reprise ici) */
 .hs .office .heures button.heure {
@@ -718,6 +767,7 @@ body {
 	}
 	.hs .onglets,
 	.hs .sommaire,
+	.hs .profil-haut,
 	.hs .ecran-seul {
 		display: none !important;
 	}
@@ -886,13 +936,17 @@ body {
 	:root:not([data-eglise]) .hs .regard .office .strophe:has(+ .strophe)::after {
 		bottom: calc(-1 * var(--hs-e2));
 	}
-	/* l'office : les psaumes sur les deux pages, le latin seul au milieu */
+	/* l'office : les deux langues sur les deux pages, les titres au milieu */
 	:root:not([data-eglise]) .hs .regard .office .lecture {
 		max-width: none;
 	}
 	:root:not([data-eglise]) .hs .regard .office .lecture > :not(.psaume, .strophe) {
 		max-width: var(--hs-mesure);
 		margin-inline: auto;
+	}
+	/* un passage que le livre français n'a pas : le latin seul, au même bord que le latin d'avant et d'après */
+	:root:not([data-eglise]) .hs .regard .office .lecture > p:not(.psaume) {
+		margin-inline: 0;
 	}
 	:root:not([data-eglise]) .hs .regard .strophe :is(.la, .la p) {
 		color: var(--hs-encre);

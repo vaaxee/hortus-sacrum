@@ -7,8 +7,10 @@
 	import {
 		adresseFausse,
 		changerMotDePasse,
+		courrielPret,
 		creerCompte,
 		demanderCode,
+		lireSecours,
 		LONGUEUR_MIN,
 		motDePasseFaux,
 		seConnecter,
@@ -18,7 +20,7 @@
 	} from './compte.ts';
 	import { choisir, deconnecter, effacerDuServeur, etatSync, recuperation, synchroniser } from './sync.ts';
 
-	export type Etape = 'repos' | 'creer' | 'connexion' | 'adresse' | 'code' | 'nouveau' | 'effacer';
+	export type Etape = 'repos' | 'creer' | 'connexion' | 'adresse' | 'code' | 'nouveau' | 'effacer' | 'indisponible';
 	let { etape = $bindable('repos') }: { etape?: Etape } = $props();
 
 	let courriel = $state('');
@@ -34,6 +36,7 @@
 	let facultatif = $state(false);
 	let formulaire = $state<HTMLElement>();
 
+	lireSecours();
 	const connecte = $derived($etatSync.genre !== 'deconnecte');
 	const adresse = $derived($etatSync.genre === 'deconnecte' ? courriel.trim() : $etatSync.courriel);
 
@@ -89,7 +92,9 @@
 			navigator.storage?.persist?.().catch(() => false);
 			if (r.code) return attendreCode(r.code);
 			await aller('repos');
-			message = 'Votre compte est ouvert. Vérifiez l’adresse : c’est là que viendra le code si vous oubliez votre mot de passe.';
+			message = $courrielPret
+				? 'Votre compte est ouvert. Vérifiez l’adresse : c’est là que viendra le code si vous oubliez votre mot de passe.'
+				: 'Votre compte est ouvert. Notez votre mot de passe : l’app ne peut pas le remplacer s’il est oublié.';
 		} else if (etape === 'connexion') {
 			const r = await faire(() => seConnecter(courriel, mdp));
 			if (r.ok) await (r.code ? attendreCode(r.code) : aller('repos'));
@@ -177,13 +182,27 @@
 			onclick={() => (visible = !visible)}>{visible ? 'Cacher' : 'Voir'}</button
 		>
 	</div>
-	{#if genre === 'new-password'}<p class="aide" id="aide-mdp">{LONGUEUR_MIN} caractères au moins.</p>{/if}
+	{#if genre === 'new-password'}<p class="aide" id="aide-mdp">
+			{LONGUEUR_MIN} caractères au moins.{$courrielPret ? '' : ' Notez-le bien : l’app ne peut pas le remplacer s’il est oublié.'}
+		</p>{/if}
 {/snippet}
 
 <section id="compte">
 	<h2>Mon compte</h2>
 
-	{#if etape !== 'repos' && etape !== 'effacer' && (!connecte || etape === 'nouveau')}
+	{#if etape === 'indisponible' && !connecte}
+		<div class="choix">
+			<p>L’app n’envoie pas de courriel : elle ne peut pas remplacer un mot de passe oublié. Vos données restent dans votre compte.</p>
+			<ul>
+				<li>Regardez dans les mots de passe enregistrés de votre téléphone ou de votre navigateur.</li>
+				<li>
+					Si l’app est encore sur un autre appareil, ouvrez-y le Profil, à « Sauvegarde », et enregistrez une copie. Vous pourrez la
+					remettre ici.
+				</li>
+			</ul>
+			<button onclick={() => aller('connexion')}>Revenir à la connexion</button>
+		</div>
+	{:else if etape !== 'repos' && etape !== 'effacer' && etape !== 'indisponible' && (!connecte || etape === 'nouveau')}
 		<!-- un vrai formulaire : le trousseau du téléphone y propose et y retient le mot de passe -->
 		<form class="formulaire" bind:this={formulaire} onsubmit={envoyer} novalidate>
 			{#if etape === 'creer'}
@@ -252,8 +271,12 @@
 
 			{#if etape === 'connexion'}
 				<div class="secours">
-					<button type="button" class="brut" onclick={() => ((quoi = 'oubli'), aller('adresse'))}>Mot de passe oublié</button>
-					<button type="button" class="brut" onclick={() => ((quoi = 'connexion'), aller('adresse'))}>Se connecter avec un code</button>
+					<button type="button" class="brut" onclick={() => ((quoi = 'oubli'), aller($courrielPret ? 'adresse' : 'indisponible'))}
+						>Mot de passe oublié</button
+					>
+					{#if $courrielPret}
+						<button type="button" class="brut" onclick={() => ((quoi = 'connexion'), aller('adresse'))}>Se connecter avec un code</button>
+					{/if}
 					<button type="button" class="brut" onclick={() => aller('creer')}>Créer un compte</button>
 				</div>
 			{:else if etape === 'creer'}

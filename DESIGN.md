@@ -177,12 +177,12 @@ Le système a **trois directions artistiques** et **deux moments** (jour, nuit),
   touche, or des tesselles. Ornements : mosaïque de tesselles en bandeau, grecque (méandre) en frise, chrisme à la clef
   de l'arche, palmettes aux angles, filet intérieur pointillé. Les motifs latins ont chacun leur pendant (`Ornement.svelte`) :
   quatre-feuilles pour le laurier, perles et losanges pour les perles, palmette pour le lis et pour le coin, palmette entre deux
-  rinceaux pour le chérubin du cul-de-lampe.
-- **Française** (`francaise.css`) : le jour, le missel parisien du Grand Siècle, noir, vermillon et bleu de roi sur papier vergé,
-  cadres droits à réglure et fleurons typographiques ; la nuit, le gothique rayonnant, arc brisé, bordure de vitrail bleue et rouge,
-  titres en lettre de forme. Elle partage les motifs au trait de la latine (lis, croix pattée, laurier, perles, chérubin) ; en propre :
-  la bande à losanges, l'angle à fleuron, les quatre-feuilles et le rinceau de lierre de la nuit
-  (`docs/conception/DIRECTION_FRANCAISE_2026-12-28.md`).
+  rinceaux pour la vigne et le blé du cul-de-lampe.
+- **Française** (`francaise.css`) : le jour, Louis XIV, « blanc et or » : blanc, or et bleu de roi, l'image du jour dans un cadre
+  doré tiré d'une moulure de la chapelle de Versailles ; la nuit, saint Louis, « la voûte du roi » : l'azur et les rinceaux d'or d'une
+  voûte de la Sainte-Chapelle derrière l'image en plein cintre. Le rang du jour se lit au nombre et à la couleur des filets ; le
+  Triduum n'a ni voûte ni moulure. Elle partage les motifs au trait de la latine
+  (`docs/conception/DIRECTION_FRANCAISE_2026-12-31.md`).
 
 Le thème suit l'appareil, sauf choix explicite (`data-theme="jour" | "nuit"` sur `<html>`) ; la direction se pose par
 `data-da="latine" | "grecque" | "francaise"` (valeur inconnue : latine), et le thème résolu se lit dans `data-clarte="jour" | "nuit"`.
@@ -219,7 +219,7 @@ or en grecque nuit avant la bichromie), et non le bleu lapis.
 
 ### Secondary
 
-- **Or** (`or`) : filets, ornements, niche de l'onglet actif, losange des bascules ; jamais en aplat, jamais en texte
+- **Or** (`or`) : filets, ornements, médaillon du jour, losange des bascules ; jamais en aplat, jamais en texte
   courant sur fond clair.
 - **Or assombri** (`or-texte`) : anneau de focus, losange des bascules, cartouche « Livret » : l'or là où il doit rester
   lisible sur le clair.
@@ -253,12 +253,12 @@ Elle est entièrement recouverte par les deux directions, mais sert encore aux m
 ### Named Rules
 
 **La règle de l'or au trait.** L'or dessine (filets, ornements, focus), il ne remplit jamais une surface.
-Seule exception (25 décembre 2026) : les couronnes des quêtes achevées, où le ruban, les baies et le cœur des fleurs sont dorés
-en plein ; leurs couleurs restent dans `couronnes.css`.
+Exceptions : (25 décembre 2026) : les couronnes des quêtes achevées, où le ruban, les baies et le cœur des fleurs sont dorés
+en plein ; leurs couleurs restent dans `couronnes.css`. De même, depuis le 1er janvier 2027, les petites perles du médaillon de la barre du bas.
 
 **La règle de la rubrique.** Le rouge de rubrique est réservé à ce que le livre imprimé mettrait en rouge : ℣, ℟,
 rubriques, lettrines, intitulés liturgiques, jeûne. L'accent interactif a sa propre variable. **En grec seulement**, le cinabre trace aussi les lignes de
-base qui portent les palmettes (tapis, pylè, onglet actif), comme dans les évangéliaires byzantins ; jamais un bouton ni un lien.
+base qui portent les palmettes (tapis, pylè), comme dans les évangéliaires byzantins ; jamais un bouton ni un lien.
 
 **La règle de l'encre.** Jamais de noir pur : l'encre est un brun très sombre (latine) ou une encre d'outremer
 (grecque) ; la nuit, une encre d'ivoire.
@@ -273,8 +273,8 @@ base qui portent les palmettes (tapis, pylè, onglet actif), comme dans les éva
 **Titres de la grecque :** Caudex 400, droit, chasse 0,02 em, **pour les capitales seules** (`--grec-capitales`) : titres de page,
 nom du mois, nom de l'app, lettrines. Tout titre en bas de casse ou en italique est en EB Garamond (titres de section, cartes,
 année) : le « a » de Caudex, en forme d'alpha, ne paraît nulle part, et la plage de signes de la police (`unicode-range`) l'interdit.
-**Titres de la française :** le jour, capitales d'EB Garamond, chasse 0,12 em ; la nuit, Pirata One (`--fr-gothique`), en bas de casse,
-sans fausse graisse, **pour le titre de page, le nom du mois et la lettrine seuls**. Un titre de plus de 60 signes reste en romain.
+**Titres de la française :** Cormorant Garamond 600, en bas de casse, jour et nuit ; lettrine d'or uni. Un titre de plus de 60 signes reste en
+EB Garamond.
 
 **Character :** Un Garamond de livre de prières, servi en chiffres elzéviriens, avec un Cormorant aux capitales
 largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indications de mécanique (compteurs, aide).
@@ -299,6 +299,10 @@ largement espacées pour les titres ; le sans-serif Manrope ne sert qu'aux indic
 
 **La règle des petites capitales.** Tout ce qui étiquette (date, rang, bouton, onglet, légende) est en petites capitales
 de Garamond, pas en capitales tapées ni en gras.
+
+**La règle d'une seule langue.** Le français et le latin d'une prière ne se montrent pas ensemble d'eux-mêmes : la seconde langue
+est sous le bouton « Latin » ou « Français » (`BoutonLangue.svelte`, `.langue` : le cadre des boutons, en petit, un chevron), puis
+se déplie en encre douce derrière un filet d'or.
 
 **La règle du fer à gauche.** Un paragraphe qui contient ℣/℟ ou des retours de ligne (psaume, hymne, litanie) n'est
 jamais justifié. Au téléphone, aucun texte ne l'est : une ligne de 35 à 45 signes justifiée creuse de grands blancs.
@@ -356,14 +360,14 @@ des boutons, des cases et des puces, et une ombre très douce au-dessus de la ba
 - **Grecque : aucune courbe de structure.** Ni arche ni niche cintrée : des cadres carrés de fleurs (`border-image`), le linteau court
   en tête des pages, la case en losange. **Tout motif grec est le même vu dans un miroir** : une fleur par maille, bandes parties du
   milieu. Voir `docs/conception/DESSIN_GREC_2026-12-25.md`.
-- **Française** : le jour, l'arche en plein cintre se tient dans un cadre droit à réglure ; la nuit, arc brisé partout (arche, niches,
-  onglet), par un masque (`francais/ogive.svg`), la bordure de verre réservée à l'arche et au bandeau du haut.
+- **Française** : le jour, cadre droit de moulure dorée ; la nuit, plein cintre fileté d'or, la voûte réservée à l'image du jour. Un
+  bandeau ancien en tête de page, et rien d'autre : tout le reste est au filet.
 - **Ronds** : pastille liturgique (11 px, cernée d'encre douce), compteur n/N des dévotions (cercle d'or), icône du Profil.
 - **Losange d'or** (6 px) : marque de l'état choisi des bascules et des puces.
 - Ornements : fleuron (fleur de lys entre deux croisettes en latine), rinceau de vigne, grecque (méandre), mosaïque,
-  laurier, perles, palmette, coin (quart de rosace), médaillon, chrisme, lis, croix, croix pattée, chérubin du calendrier
-  papier (`cherub.tex`, retranscrit trait pour trait), brin (qui se dessine dans la case cochée). Tous au trait,
-  `currentColor`, `aria-hidden` sauf titre.
+  laurier, perles, palmette, coin (quart de rosace), médaillon, chrisme, lis, croix, croix pattée, brin (qui se dessine dans la case cochée). Tous au trait,
+  `currentColor`, `aria-hidden` sauf titre. Une exception : le cul-de-lampe (`pampre`), la vigne et le blé d'un autel de Versailles,
+  est une image ancienne ; il remplace le chérubin depuis le 1er janvier 2027.
 
 ## Components
 

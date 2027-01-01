@@ -11,7 +11,7 @@ import { minutesDuTexte } from '../durees.ts';
 import type { DimensionsEffectives } from '../dimensions.ts';
 import { pages } from '../sources.ts';
 import type { Texte } from '../types.ts';
-import { fragments, normaliser, partIncluse } from './texte.ts';
+import { fragments, normaliser } from './texte.ts';
 import type { Dimension, Journee } from './types.ts';
 
 export interface Candidat {
@@ -44,11 +44,18 @@ export interface OrdoDuJour {
 }
 
 export interface Bibliotheque {
-	textes: Iterable<Texte>;
+	/** Relus chaque jour : un tableau, non un itérateur qui s'épuise. Ils ne changent pas tant que l'objet sert. */
+	textes: readonly Texte[];
 	dimensions: (t: Texte) => DimensionsEffectives;
 	/** Formules communes (programme.json › formules, non normalisées), écartées du contrôle d'inclusion. */
 	formules?: string[];
 }
+
+/**
+ * Fragments de chaque texte, calculés une fois par bibliothèque : une période relit la même bibliothèque chaque jour. Une autre
+ * `Bibliotheque` repart de rien.
+ */
+const fragmentsParBiblio = new WeakMap<Bibliotheque, Map<string, Set<string>>>();
 
 /** Seuil du test d'unicité : un texte est « inclus » dans un autre si un tiers de ses fragments s'y retrouve. */
 const INCLUSION = 1 / 3;
@@ -67,10 +74,32 @@ const sourceDe = (t: Texte): string | null => {
 export function ordoDuJour(j: Journee, office: string, biblio: Bibliotheque, parManque = 3): OrdoDuJour {
 	const tous = [...j.manques].sort((a, b) => Number(b.requis) - Number(a.requis));
 	const dits = new Set(j.textes.keys());
-	const textes = [...biblio.textes];
+	const { textes } = biblio;
 	const parId = new Map(textes.map((t) => [t.id, t]));
 	const formules = (biblio.formules ?? []).map(normaliser);
-	const fragmentsDits = [...dits].map((id) => fragments(parId.get(id)?.corps ?? '', formules));
+	const dejaFaits = fragmentsParBiblio.get(biblio) ?? new Map<string, Set<string>>();
+	fragmentsParBiblio.set(biblio, dejaFaits);
+	const fragmentsDe = (id: string) => {
+		let f = dejaFaits.get(id);
+		if (!f) dejaFaits.set(id, (f = fragments(parId.get(id)?.corps ?? '', formules)));
+		return f;
+	};
+	const fragmentsDits = [...dits].map(fragmentsDe);
+	// fragment → textes du jour qui le portent : les fragments communs avec chacun se comptent en une seule lecture du
+	// candidat, au lieu de deux comparaisons (`partIncluse`, dans chaque sens) par texte du jour
+	const porteurs = new Map<string, number[]>();
+	fragmentsDits.forEach((g, i) => {
+		for (const x of g) {
+			const deja = porteurs.get(x);
+			if (deja) deja.push(i);
+			else porteurs.set(x, [i]);
+		}
+	});
+	const recoupeLeJour = (f: Set<string>) => {
+		const communs = new Map<number, number>();
+		for (const x of f) for (const i of porteurs.get(x) ?? []) communs.set(i, (communs.get(i) ?? 0) + 1);
+		return [...communs].some(([i, n]) => n / f.size >= INCLUSION || n / fragmentsDits[i].size >= INCLUSION);
+	};
 
 	const voulues = new Set([
 		...j.contexte.objets.map((v) => `objet:${v}`),
@@ -81,10 +110,7 @@ export function ordoDuJour(j: Journee, office: string, biblio: Bibliotheque, par
 	const admissibles = textes
 		.filter((t) => !dits.has(t.id) && t.corps?.trim() && sourceDe(t))
 		.map((t) => ({ t, d: biblio.dimensions(t) }))
-		.filter(({ t }) => {
-			const f = fragments(t.corps, formules);
-			return !fragmentsDits.some((g) => partIncluse(f, g) >= INCLUSION || partIncluse(g, f) >= INCLUSION);
-		});
+		.filter(({ t }) => !recoupeLeJour(fragmentsDe(t.id)));
 
 	const manques = tous.map((m) => {
 		const candidats = admissibles

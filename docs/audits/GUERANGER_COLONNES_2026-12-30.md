@@ -10,15 +10,34 @@ sur les 15 tomes (saint Alban compris). Cette tranche en corrige 68 ; les autres
 
 ## La méthode
 - Chaque passage à colonnes est relu sur l'image de la page : français de la colonne française, latin de la colonne latine, latin d'abord, puis
-  français. Aucun mot deviné.
+  français. **Cette première lecture ne suffisait pas** : voir « Relecture du 1er janvier 2027 ».
 - **Liste complète avant / après, avec la page du livre** : `engine/recueils/relecture/gueranger/colonnes/liste_avant_apres_1.tsv`
-  (2 957 changements ; 114 sans page retrouvée, marqués « ? »). Décisions et outils : même dossier.
+  (2 957 changements ; 114 sans page retrouvée, marqués « ? »).
 - Titres courants, signatures de cahier et appels de note ôtés ; mots coupés en fin de ligne recollés ; strophes rendues à leurs alinéas.
 - Notes de bas de page prises dans le texte : relues, et rangées en fin de lecture sous « Notes », avec la page, ou à la suite de l'alinéa.
 - Aucune entrée ajoutée, retirée ou déplacée ; les lectures qui portent une `source` propre ne sont pas touchées.
 
+## Relecture du 1er janvier 2027
+Le premier jet laissait des mots perdus ou mal lus, des notes dans le texte et des pièces encore croisées. Trois lectures de plus ont été faites
+**sur l'image**, par des lecteurs qui n'avaient pas fait le premier jet :
+
+| Lecture | Ce qui est relu | Corrections |
+|---|---|---|
+| 1 | 1 333 endroits où la lecture automatique neuve et le texte ne disaient pas la même chose ; 132 suites de colonnes | 589, dont 69 suites remises dans l'ordre |
+| 2 | 573 pages entières : celles corrigées par la première, et les douteuses | 1 466, dont 51 suites |
+| 3 | 224 passages : mots changés, suites déplacées, doutes ; et 40 pages prises au hasard parmi les jamais relues | 256, dont 22 suites |
+
+- Chaque correction, avec l'image du scan : `engine/recueils/relecture/gueranger/colonnes/relecture_image.tsv`.
+- Les derniers doutes sont tranchés sur l'image à la main (ligne « à la main » du même fichier).
+- Appels de note que la lecture automatique avait rendus par des signes sans suite (« ■' », « -. ») : 48 ôtés. Les astérisques des répons restent.
+- T. XI, 8e dimanche : une page numérisée deux fois était répétée au milieu du texte ; la répétition est ôtée.
+
+**Ce qui reste.** Environ 1 020 pages de ces 68 lectures n'ont pas été relues en entier sur l'image. Les 40 prises au hasard donnent l'ordre de
+grandeur : un mot faux pour deux pages environ, et quatre pages sur quarante où une pièce latine et sa traduction se suivaient mal. Elles seront
+lues dans une PR suivante.
+
 ## Ce qui n'a pas été relu
-- Seuls les passages à colonnes et leurs abords sont relus. La prose garde des coquilles de lecture automatique.
+- Voir « Ce qui reste » plus haut. La prose garde des coquilles de lecture automatique.
 - **T. XV** : ces pages du scan (page du livre = n − 15) n'ont été vues qu'en bas de page, aucun contrôle n'y signalant de défaut : n224, 227,
   229-235, 240, 241, 259, 263-270, 272, 277, 278, 283-285, 300, 301, 303, 304, 338, 339, 341-343, 346, 347, 349, 356-358, 361, 362, 369-372.
   Contrôle au hasard : six pages par le relecteur (aucun mot faux, deux notes absentes, reprises), six autres ensuite (p. 217, 250, 327, 364,
@@ -36,11 +55,16 @@ sur les 15 tomes (saint Alban compris). Cette tranche en corrige 68 ; les autres
   « Apotolorum », « chuchottaient », « duqeul », « Josaphatum », « Clément, and his basilica », « Jésus Christ », « hic pauper et medicus » (p. 350 ;
   « modicus » p. 351).
 
+## Coquilles imprimées, rendues par le mot juste
+Le fichier portait déjà le mot juste ; il n'a pas été remplacé par la faute du livre : « louginquis », « centulit », « s'éléver », « inchouvit »,
+« hortatisquæ », « prœdictæ » (IV), « de ssiècles », « parentiubs », « plûtôt ».
+
 ## Coquilles imprimées, mises en forme
 Espace ou lettre manifestement déplacée : « hon nêtes », « pro noncé », « d emon », « sut l'autel » (sur), « sois gnéri » (guéri), « Qu'ilsse lève »,
 « les tempétes », « otez » (ôtez).
 
 ## Lettres usées ou tachées, rendues d'après leur trace
+« Dimanche », « qu'on », « elle ne suit point », « HONOREZ de votre bien le Seigneur », « substitué » (XI, pp. 101, 103, 227, 320) ;
 « Que l'oblation » et « comedi. » (IV), « Seigneur », « Chaire de Pierre », « lumière, saint Léon », « ruisseaux », « Fille de Madeleine »,
 « perductus est », « la violence », « frequentatur. » (VIII), « Pie VII inscrivit » (IX), « die », « Deo », « per », « mort ; alors »,
 « est huic : », « deprecamur : », « d'affliction », « in cœlis est : », « Je vous le dis » (XI), et au t. XV : « trépas », « à ce point »,

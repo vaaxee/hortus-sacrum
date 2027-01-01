@@ -1,6 +1,92 @@
 {
   "description": "Classement des textes du programme selon les cinq dimensions (docs/conception/LOT_DIMENSIONS.md, § 3.2). Brouillon déduit par app/scripts/dimensions.mjs : « devinee » liste les dimensions encore à relire ; « releve » date la relecture humaine, après quoi le classement n’est plus réécrit.",
   "textes": {
+    "eudes1905:elevation-mystere-enfance": {
+      "fin": ["adoration", "action-de-graces", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "mechtilde1921:cinq-joies-de-la-resurrection": {
+      "fin": ["louange", "adoration", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["salut", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "olier1856:resurrection-au-reveil": {
+      "fin": ["adoration", "action-de-graces", "demande"],
+      "objet": ["trinite", "jesus-christ"],
+      "grace": ["sanctification", "preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2026-12-31"
+    },
+    "anselme1848:t2-meditation-14-au-saint-esprit": {
+      "fin": ["demande"],
+      "objet": ["saint-esprit"],
+      "grace": ["sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "liguori1841:litanies-saint-esprit": {
+      "fin": ["demande"],
+      "objet": ["saint-esprit"],
+      "grace": ["salut", "sanctification", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "releve": "2026-12-31"
+    },
+    "liguori1841:litanies-saints-anges": {
+      "fin": ["demande"],
+      "objet": ["anges"],
+      "grace": ["protection-et-sante"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "releve": "2026-12-31"
+    },
+    "alcantara1867:litanies-de-la-bienheureuse-vierge": {
+      "fin": ["demande", "louange"],
+      "objet": ["sainte-vierge"],
+      "grace": ["salut"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "releve": "2026-12-31"
+    },
+    "precieuxsang1890:sept-allegresses-de-marie": {
+      "fin": ["louange"],
+      "objet": ["sainte-vierge", "precieux-sang"],
+      "forme": ["jaculatoire"],
+      "releve": "2026-12-31"
+    },
+    "gautier1897:annee-noel": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge", "jesus-christ"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "gautier1897:annee-paques-pentecote": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge", "saint-esprit"],
+      "grace": ["salut"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "beringer:don-crainte": {
+      "fin": ["demande"],
+      "objet": ["passion", "sainte-vierge", "coeur-immacule"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
     "beringer:chapelet-des-morts": {
       "fin": ["intercession"],
       "objet": ["coeur-immacule", "ames-du-purgatoire"],
@@ -341,6 +427,14 @@
       "objet": ["trinite"],
       "forme": ["acte"],
       "releve": "2026-11-22"
+    },
+    "janvier:rosaire-sainte-face": {
+      "fin": ["adoration", "reparation", "demande"],
+      "objet": ["sainte-face", "passion"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet"],
+      "releve": "2027-01-01"
     },
     "jardin:a-saint-gabriel-archange": {
       "fin": ["demande"],
@@ -688,6 +782,22 @@
       "forme": ["neuvaine"],
       "releve": "2026-11-22"
     },
+    "palatin1884:rosaire-precieux-sang": {
+      "fin": ["adoration", "demande"],
+      "objet": ["precieux-sang"],
+      "grace": ["vertus", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet"],
+      "releve": "2027-01-01"
+    },
+    "palatin1884:rosaire-sacre-coeur": {
+      "fin": ["adoration", "louange", "demande"],
+      "objet": ["sacre-coeur"],
+      "grace": ["vertus", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet"],
+      "releve": "2027-01-01"
+    },
     "paroissien:angelus": {
       "fin": ["demande", "louange"],
       "objet": ["jesus-christ", "sainte-vierge"],
@@ -862,6 +972,22 @@
       "personne": ["soi-meme"],
       "forme": ["hymne"],
       "releve": "2026-12-27"
+    },
+    "lalieu1894:mysteres-glorieux-jour-des-morts": {
+      "fin": ["intercession", "demande"],
+      "objet": ["jesus-christ", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "defunts"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
+    },
+    "lalieu1894:mysteres-joyeux-eucharistie": {
+      "fin": ["adoration", "demande"],
+      "objet": ["eucharistie"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
     },
     "laportelatine:courte-priere-saint-michel": {
       "fin": ["demande"],
@@ -1354,6 +1480,14 @@
       "forme": ["neuvaine", "meditation", "oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "liguori1841:quinze-mysteres-rosaire": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ", "passion", "sainte-vierge"],
+      "grace": ["charite", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
+    },
     "liguori:meditations-avent": {
       "fin": ["action-de-graces", "propitiation", "demande", "adoration"],
       "objet": ["jesus-christ", "sainte-vierge"],
@@ -1393,6 +1527,22 @@
       "personne": ["soi-meme"],
       "forme": ["neuvaine", "oraison", "hymne"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "precieuxsang1890:heure-sainte-colloques": {
+      "fin": ["intercession", "propitiation", "demande"],
+      "objet": ["jesus-christ", "passion", "precieux-sang"],
+      "grace": ["salut", "charite", "vertus"],
+      "personne": ["soi-meme", "pecheurs", "mourants"],
+      "forme": ["meditation"],
+      "releve": "2026-12-31"
+    },
+    "precieuxsang1890:litanies-de-jesus-agonisant": {
+      "fin": ["intercession"],
+      "objet": ["passion", "precieux-sang"],
+      "grace": ["salut"],
+      "personne": ["mourants"],
+      "forme": ["litanie", "oraison"],
+      "releve": "2026-12-31"
     },
     "precieuxsang1890:priere-trente-jours": {
       "fin": ["demande"],
@@ -1441,6 +1591,13 @@
       "personne": ["soi-meme"],
       "forme": ["neuvaine", "oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gueranger:passages-sur-les-mysteres": {
+      "fin": ["adoration", "louange"],
+      "objet": ["jesus-christ", "passion", "sainte-vierge"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "chapelet"],
+      "releve": "2027-01-01"
     },
     "hammer1909:neuvaine-chacun-des-auxiliaires": {
       "fin": ["demande", "intercession"],
@@ -1577,6 +1734,14 @@
       "forme": ["oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "thesaurisons:jac-85": {
+      "fin": ["demande"],
+      "objet": ["sacre-coeur"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "releve": "2027-01-01"
+    },
     "thesaurisons:oraison-de-prime": {
       "fin": ["demande"],
       "objet": ["trinite"],
@@ -1592,6 +1757,14 @@
       "personne": ["soi-meme"],
       "forme": ["acte"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "rosemystique1862:quinze-mysteres": {
+      "fin": ["demande", "louange"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
     },
     "saintnom1899:petit-office-saint-nom-de-jesus": {
       "fin": ["louange", "adoration", "demande"],

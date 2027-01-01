@@ -7,7 +7,7 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { db } from '#lib/db.ts';
-	import { rendreLecture } from '#lib/markup.ts';
+	import { lecturePliee } from '#lib/langues.ts';
 	import { chargerRecueil, ordreDeLecture, type Recueil } from '#lib/meditations.ts';
 	import {
 		avecSurcharges,
@@ -209,12 +209,12 @@
 			{:else}
 				{#if entree.sommaire}<details class="sommaire">
 						<summary class="pc">Sommaire pour la veille au soir</summary>
-						<div class="lecture">{@html rendreLecture(entree.sommaire)}</div>
+						<div class="lecture">{@html lecturePliee(entree.sommaire, id ?? '')}</div>
 					</details>{/if}
-				<div class="lecture">{@html rendreLecture(entree.corps)}</div>
+				<div class="lecture">{@html lecturePliee(entree.corps, id ?? '')}</div>
 				{#if entree.pratique}
 					<h2 class="pc">Pratique</h2>
-					<div class="lecture">{@html rendreLecture(entree.pratique)}</div>
+					<div class="lecture">{@html lecturePliee(entree.pratique, id ?? '')}</div>
 				{/if}
 				<p class="petit source">
 					{recueil?.auteur}, <em>{recueil?.titre}</em>{#if entree.tome}, t. {entree.tome}{/if}{#if entree.page}, p. {entree.page}{/if}. {recueil?.provenance}.

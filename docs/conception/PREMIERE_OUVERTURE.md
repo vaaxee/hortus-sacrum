@@ -5,6 +5,9 @@ foi pour les lots à venir. **Réserve sur les textes** : les citations du plan 
 ont été relues sur l'image (§ 9), les autres restent à relire avant d'entrer dans `data/`. Les décisions de l'utilisateur
 (§ 8) priment sur le reste du plan.
 
+**Depuis le 1er janvier 2027, le parcours lui-même (lot 4) et la question du temps sont ceux de `QUESTIONNAIRE_2027-01.md`** : le
+temps, les prières à cocher, puis « Me parler de vous ». Le socle décrit ici (réponses, `Quand.reponses`, dates) ne change pas.
+
 ## État (27 déc. 2026, branche `claude/reponses-socle`)
 
 Lots 1 et 2 du § 4.6 réalisés (PR #254). Lot 3 réalisé (branche `claude/reponses-textes`). Lot 4 réalisé (branche
@@ -49,7 +52,7 @@ Effets livrés (seulement ceux qui retirent, ou ne demandent aucun texte nouveau
 | Cordon de saint Joseph : non | `prog:cordon-gloria` s'en va ; le mercredi, le renouvellement et les sept Gloria s'en vont de `prog:devotion-mercredi` ; la prière pour la pureté reste chaque jour (`prog:purete-saint-joseph` hors mercredi, « À saint Joseph, pour la pureté ») | `programme.json` |
 | Médaille miraculeuse : non | `prog:supplique-medaille-miraculeuse` s'en va, et son rappel de 17 h 30 avec elle ; l'invocation des dizaines reste | `programme.json` |
 | Temps : l'essentiel | `seuil-habituel` = `praecipua` | `seuil.ts` |
-| Temps : l'essentiel et ce que je choisis | de plus, rang `praecipua` en surcouche pour celles des trois dévotions cochées (petite couronne, Triple Couronne, oraisons de sainte Brigitte) | `db.programme` |
+| Temps : l'essentiel et ce que je choisis | de plus, rang `praecipua` en surcouche pour celles des trois dévotions cochées (petite couronne, chapelet de saint Michel, oraisons de sainte Brigitte) | `db.programme` |
 | Temps : tout | `seuil-habituel` = `supererogatoria` | `seuil.ts` |
 | Scapulaire brun, scapulaire de saint Michel, cordon ou médaille « oui », 1 bis | aucun effet sur la journée ; une phrase dans « Vos réponses » (« Demandez l'imposition à un prêtre », « Le chapelet seul ne le remplace pas »…) | `VosReponses.svelte` |
 
@@ -97,9 +100,16 @@ Le parcours (`app/src/lib/ouverture/`, chargé à part par `import()`, seulement
   note ; lue une seule fois, à l'ouverture) où rien n'a été répondu ni remis (`jamaisVu`, `ouverture/etat.ts`) et sans temps
   choisi. Un utilisateur actuel ne voit rien s'ouvrir : l'écran d'accueil lui montre, en petit, « Dites-nous ce que vous
   portez » (vers « Vos réponses » du Profil), qui disparaît dès qu'on l'ouvre ou le ferme (`localStorage['invite-reponses']`).
+- **Sans réponse à la question du temps, l'essentiel d'abord** (décision de l'utilisateur, 30 déc. 2026) : pour une installation
+  nouvelle seulement, « Commencer » et « Plus tard » posent `localStorage['seuil-depart']` (`seuil.ts`), à part du choix habituel :
+  toute réponse, « Tout » compris, l'emporte. Sous la liste, « Tout afficher » rouvre le reste pour le jour. Qui utilisait déjà
+  l'app garde sa liste entière : à la première rencontre d'un appareil et d'un compte, si l'un des deux servait sans ce départ,
+  il disparaît des deux (`sync.ts`, `accorderLeDepart`) ; de même à l'import d'une sauvegarde qui ne le porte pas. La sauvegarde
+  garde désormais le temps choisi (`temps`). `journee()` ne change pas : seul l'affichage est réglé.
 - **Écran A, Bienvenue** : « Commencer », « J'ai déjà un compte », « Plus tard ». Une phrase dit où vont les réponses. Sur
   iPhone dans Safari, app non installée : conseil d'installer d'abord, et « Continuer quand même » (`iphone.ts`, le même
-  test que pour les rappels).
+  test que pour les rappels). Ce bouton reste à l'écran sans défiler (30 déc.) ; la consigne est celle de
+  `ConsigneIphone.svelte`, d'après Apple (iOS 26 et 27).
 - **« J'ai déjà un compte »** : le « Mon compte » du Profil (`MonCompte.svelte`), dans le parcours. La synchronisation finie,
   si le compte porte des réponses (ou un parcours déjà vu), on entre aussitôt, sans questions ; sinon elles commencent.
 - **Sept questions, une par écran** (« 4 sur 7 ») : 1 scapulaire brun (1 bis, l'Office changé, seulement s'il est imposé :
@@ -207,7 +217,7 @@ Chaque question a aussi « Passer ».
 | 6 | **Quand avez-vous été baptisé ?** | Date · Je ne sais pas. Si une date est donnée : « Les cérémonies ont-elles été faites plus tard ? » Oui, le… · Non | « L'anniversaire de votre baptême sera rappelé, et une neuvaine y préparera, environ 14 minutes par jour. » Source de l'usage : Croiset ; Méthode 1785, p. 336-340 | `bapteme-flandes` |
 | 7 | **Et vos autres sacrements ?** | Trois dates facultatives : première communion · communion solennelle · confirmation. « Ajouter une autre date » : mariage, ordination ou profession, saint patron | « Un rappel la veille, et une action de grâces le jour même. » | `communion-heures` ; confirmation seule : `pentecote-orley`, sans écrire que c'est une confirmation |
 | 8 | **Avez-vous pris l'un de ces engagements ?** (plusieurs choix) | Consécration à Jésus par Marie (Montfort), le… · Tiers-ordre : saint François, Carmel, saint Dominique · Apostolat de la prière · Garde d'honneur, à… h · **Aucun** | « Suivez toujours la règle qu'on vous a remise ; l'app vous aide seulement à la tenir. » | `catherine-sienne-habit` : elle reçoit l'habit de saint Dominique |
-| 9 | **Combien de temps voulez-vous prier chaque jour ?** | L'essentiel · Tout · L'essentiel et ce que je choisis | Les durées sont **calculées par l'app** pour le jour même. « Ce que je choisis » ouvre trois cases : petite couronne (16 min), Triple Couronne du Sacré-Cœur (15 min), oraisons de sainte Brigitte (20 min) | `jerome-cima` |
+| 9 | **Combien de temps voulez-vous prier chaque jour ?** | L'essentiel · Tout · L'essentiel et ce que je choisis | Les durées sont **calculées par l'app** pour le jour même. « Ce que je choisis » ouvre trois cases : petite couronne (16 min), chapelet de saint Michel (16 min), oraisons de sainte Brigitte (20 min) | `jerome-cima` |
 
 Chaque image est légendée (auteur, date, musée).
 
@@ -422,7 +432,7 @@ Dans le questionnaire :
 4. **Jour du baptême.** a) L'exercice de 1785, écrit pour ce jour, à la place de la prière actuelle : 7 à 9 minutes, langue sévère (danses, romans, jeux) (**conseillé**, après relecture sur l'image). b) Garder la prière actuelle.
 5. **Jardin de l'année.** Une feuille dès qu'une prière est cochée dans la journée (**conseillé**), ou seulement si toute la liste est faite.
 
-La migration du serveur est appliquée (27 déc. 2026). Restent à faire côté serveur : les modèles de courriel et le SMTP (`supabase/README.md`).
+La migration du serveur est appliquée (27 déc. 2026). L'envoi de courriels est abandonné (décision de l'utilisateur, 1er janv. 2027 ; `supabase/README.md`).
 
 Choix pris sans les demander, réversibles : qui passe la question du cordon le garde ; compte conseillé mais facultatif ; préparation de Montfort inchangée (33 jours) ; Vendredi saint seul à décor nu.
 
