@@ -99,7 +99,9 @@
 	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
-	const oeuvre = $derived(illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour) : null);
+	const oeuvre = $derived(
+		illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour, ligneVue?.titre) : null
+	);
 	const titre = $derived(ligne?.titre ?? lecture?.titre ?? '');
 
 	/** Avant la première lecture de la base : aucune récitation n'est encore connue. */
@@ -404,7 +406,7 @@
 {#snippet tete()}
 	<div class="tete-page">
 		<p class="etiquette">{dateFr}</p>
-		<h1>{titre}</h1>
+		<h1>{titre.replaceAll(' :', '\u00a0:')}</h1>
 		{#if ligneVue?.sousTitre}<p class="sous-titre">{ligneVue.sousTitre}</p>{/if}
 		{#if ligne?.heures?.length}<p class="petit">{ligne.heures.join(' · ')}</p>{:else if ligne?.fois}<p class="petit">
 				{ligne.fois} fois par jour
