@@ -111,6 +111,26 @@ test('de la préparation au renouvellement, toujours par un geste', async ({ pag
 	await sain();
 });
 
+test('qui a commencé par les quatre prières seules voit quand même les jours dont il a choisi la date', async ({ page }) => {
+	await page.addInitScript(() => {
+		sessionStorage.setItem('accueil-vu', '1');
+		localStorage.setItem('seuil-depart', 'quatre');
+	});
+	await aller(page, '2027-07-20', '/');
+	await expect(page.locator('[id="ligne-prog:priere-du-matin"]')).toBeVisible({ timeout: 30_000 });
+	const lignes = page.locator('[id^="ligne-plan:"]');
+	await expect(lignes).toHaveCount(0);
+	await page.goto('/jardin');
+	await page.getByLabel('Le jour où je souhaite la faire').fill('2027-08-15');
+	await bouton(page, 'Choisir ce jour').click();
+	await enBase(page, 'meta', /"prevue":\{"v":"2027-08-15"/);
+	await page.goto('/');
+	await expect(page.locator('[id="ligne-plan:preparation-a-la-consecration-de-montfort"]')).toContainText('8/33', { timeout: 30_000 });
+	await expect(lignes).toHaveCount(1);
+	await aller(page, '2027-08-15', '/');
+	await expect(page.locator('[id="ligne-plan:consecration-a-jesus-par-marie-renouvellement"]')).toBeVisible({ timeout: 30_000 });
+});
+
 test('sans date, rien ne change : la préparation garde les jours du plan', async ({ page }) => {
 	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
 	await page.goto('/?date=2027-03-03');

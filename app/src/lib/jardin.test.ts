@@ -2,6 +2,7 @@ import 'fake-indexeddb/auto';
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import type { Jour } from './calendrier.ts';
+import { ECARTES, NIVEAUX, CLE_TEMPS } from './choix.ts';
 import { contenu, db } from './db.ts';
 import { dessinDuJardin } from './design/jardin-dessin.ts';
 import {
@@ -22,9 +23,10 @@ import {
 import { pratiquesDuPlan } from './plan.ts';
 import { occurrenceDu, occurrences } from './pratiques.ts';
 import { journee } from './programme/journee.ts';
+import { lignesAuRang } from './programme/compte.ts';
 import type { Programme } from './programme/types.ts';
 import { fusionnerReponses } from './reponses.ts';
-import type { Pratique } from './types.ts';
+import type { Pratique, Rang } from './types.ts';
 
 const carnet = (v: Record<string, string>, le = '2020-01-01T00:00:00.000Z'): CarnetDuJardin => ({
 	date: le,
@@ -176,6 +178,33 @@ describe('les trente-trois jours à la date de la personne', () => {
 			expect(attendu?.length, String(n)).toBeGreaterThan(0);
 			expect(pages(miennes, plus('2027-07-13', n), PREPARATION), String(n)).toEqual(attendu);
 		}
+	});
+});
+
+describe('le temps choisi ne cache pas la date choisie', () => {
+	const programme = lire('programme/programme.json') as Programme;
+	const parus = (date: string, v: Record<string, string> | undefined, reponses: Record<string, string>, rang: Rang) => {
+		const ps = pratiquesDuJardin(plan, v && carnet(v), [], date);
+		const jr = journee(programme, { pratiques: ps, jour: jours.find((j) => j.date === date)!, reponses });
+		return lignesAuRang(jr, ps, rang)
+			.map((l) => l.id)
+			.filter((id) => /consecration/.test(id));
+	};
+	// ceux qui ont commencé par les quatre prières seules, puis les trois temps
+	const temps: [string, Record<string, string>, Rang][] = [
+		['quatre', ECARTES.essentiel, 'praecipua'],
+		...NIVEAUX.map((n): [string, Record<string, string>, Rang] => [n.id, { ...ECARTES[n.id], [CLE_TEMPS]: n.id }, n.rang])
+	];
+	it.each(temps)('%s', (nom, reponses, rang) => {
+		for (const v of [{ prevue: '2027-08-15' }, { date: '2026-08-15' }] as Record<string, string>[]) {
+			expect(parus('2027-07-20', v, reponses, rang)).toEqual([PREPARATION]);
+			expect(parus('2027-08-15', v, reponses, rang)).toEqual([CONSECRATION]);
+			// la case ne retire que les trente-trois jours
+			expect(parus('2027-07-20', { ...v, preparation: 'non' }, reponses, rang)).toEqual([]);
+			expect(parus('2027-08-15', { ...v, preparation: 'non' }, reponses, rang)).toEqual([CONSECRATION]);
+		}
+		// sans date au jardin, la série du plan suit le temps choisi, comme avant
+		expect(parus('2027-03-03', undefined, reponses, rang)).toHaveLength(nom === 'quatre' || nom === 'essentiel' ? 0 : 1);
 	});
 });
 

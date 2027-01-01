@@ -80,7 +80,8 @@ Tours 2 et 3 : à choisir (Chaignon, *Traité*). Tant qu'ils manquent, la page n
 - **33 jours** : `pratiquesDuJardin()` donne aux deux pratiques existantes la date de la personne, avec les règles existantes
   (`consecutifs`, `avant_fete`, `fixe`) ; rien n'est écrit en base. `lirePratiques()` remplace `db.pratiques.toArray()` partout où
   l'on montre des pratiques. Gardent leurs jours : une pratique modifiée ou masquée, une série passée ou déjà cochée. Une case de
-  la page retire la préparation d'Aujourd'hui.
+  la page retire la préparation d'Aujourd'hui. À une date choisie ici, ces deux pratiques paraissent quel que soit le temps
+  choisi, même « quatre prières » ou « L'essentiel » (`planEcarte`, choix.ts).
 - **Dessin** : `app/src/lib/design/jardin-dessin.ts` et `jardin.css`, immobile, jour et nuit. Il sait déjà dessiner les neuf ans.
 - **Lectures** : `data/programme/jardin.json`, renvois vers Hamon (tome, page, titre) ; aucun texte recopié.
 - **Tests** : `jardin.test.ts`, `tests/e2e/jardin.spec.ts`.

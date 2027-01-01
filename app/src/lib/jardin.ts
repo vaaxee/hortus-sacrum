@@ -8,6 +8,7 @@
  *   - `renouvelee:AAAA` : « oui » pour l'anniversaire de cette année-là, vide si le geste a été annulé ;
  *   - `preparation` : « non » quand les trente-trois jours ne doivent pas paraître dans Aujourd'hui.
  */
+import { CONSECRATION, PREPARATION, suitLeJardin } from './choix.ts';
 import { db, fidele } from './db.ts';
 import { versIso } from './pratiques.ts';
 import { META_JARDIN, type ProfilReponses, type Reponse } from './reponses.ts';
@@ -110,10 +111,7 @@ export const moisDuDessin = (e: EtatDuJardin): number =>
 
 // ---- les trente-trois jours et le renouvellement, à la date de la personne ----
 
-/** Mêmes clés que dans programme.json › plan, sans année : ces deux pratiques se calculent, elles ne sont pas en base. */
-export const PREPARATION = 'plan:preparation-a-la-consecration-de-montfort';
-export const CONSECRATION = 'plan:consecration-a-jesus-par-marie-renouvellement';
-export const suitLeJardin = (id: string): boolean => id === PREPARATION || id === CONSECRATION;
+export { CONSECRATION, PREPARATION, suitLeJardin };
 
 /** Leurs titres, pour ce qu'on y a coché, même quand la date a été retirée du jardin depuis. */
 export const titresDuJardin = (pratiques: Pick<Pratique, 'id' | 'titre'>[]): [string, string][] =>
