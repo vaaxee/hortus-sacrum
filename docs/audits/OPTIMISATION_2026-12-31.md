@@ -31,9 +31,9 @@ part, un fichier par mois, chaque éloge écrit une fois ; `jourDu` les remet à
 
 | | Avant (textes en deux temps) | Après |
 |---|---|---|
-| Accueil prêt | 14,1 et 13,6 s | 10,6 et 10,6 s |
-| Téléchargé avant l'accueil | 2,2 et 2,05 Mo | 1,55 Mo |
+| Accueil prêt | 15,1 et 15,1 s | 11,6 et 11,6 s |
+| Téléchargé avant l'accueil | 2,36 Mo | 1,63 Mo |
 | Une année (compressée) | 0,39 Mo | 0,05 Mo, et 0,03 Mo par mois d'éloges |
-| Six années (non compressées) | 11,1 Mo | 4,5 Mo |
+| Six années (non compressées) | 11,1 Mo | 4,6 Mo |
 
 Chaque jour des six années est relu mot pour mot contre `data/calendar` (`calendrier.test.ts`).
