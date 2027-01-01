@@ -239,10 +239,13 @@
 
 /* ---- la barre d'onglets : une frise de la fête au bord du haut ---- */
 :root[data-fete] .hs .onglets {
-	padding-top: 11px;
+	--barre-tete: 10px; /* la frise, au-dessus des onglets */
 	border-top-color: var(--hs-motif-a);
 }
 :root[data-fete] .hs .onglets::before {
+	content: '';
+	position: absolute;
+	pointer-events: none;
 	inset: 0 0 auto;
 	height: 10px;
 	border: 0;

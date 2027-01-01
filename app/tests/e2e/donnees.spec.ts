@@ -152,6 +152,10 @@ test('mémoire pleine : l’app le dit, garde ce qui l’était déjà, et la no
 	await page.locator('main [role=checkbox], main input[type=checkbox], main button[aria-pressed]').first().click();
 	const avis = page.getByRole('alert').filter({ hasText: 'La mémoire de cet appareil est pleine' });
 	await expect(avis).toBeVisible();
+	// au téléphone : ni la barre du bas, ni son médaillon ne sont recouverts
+	const medaillon = await page.locator('.onglets .medaillon').boundingBox();
+	const cadre = (await avis.boundingBox())!;
+	if (medaillon) expect(cadre.y + cadre.height).toBeLessThanOrEqual(medaillon.y);
 	await avis.getByRole('button', { name: 'J’ai compris' }).click();
 	await expect(avis).toHaveCount(0);
 });

@@ -26,6 +26,7 @@ Références (texte latin dans vendor/do, web/www/horas/Help/Rubrics) :
   commemoratio » (Rubriques générales, tit. VIII, n. 1).
 """
 import datetime as dt
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -195,6 +196,28 @@ class Occurrences(unittest.TestCase):
                 self.assertIn("poténtes virtúte, qui fácitis verbum ejus", j["introit"]["la"][1], d)
             self.assertNotIn("tácitis", " ".join((j["introit"] or {"la": []})["la"]), d)
         self.assertEqual(n, 5)
+
+    def test_introit_des_papes(self):
+        """« Si díligis me » (commun de 1942) à chaque fête de pape, avec le français du même Introït ; missel de 1942-1944."""
+        # papes joints à d'autres martyrs (28 juillet, 16 septembre) : « Intret » ; messes propres de S. Pie X et de S. Clément
+        autres = {"Sancti/07-28": "Intret in conspéctu tuo", "Sancti/09-16": "Intret in conspéctu tuo",
+                  "Sancti/09-03": "Éxtuli eléctum de pópulo", "Sancti/11-23": "Dicit Dóminus"}
+        vus = set()
+        for d, j in self.jours.items():
+            if not re.search(r"\bPapes?\b", j["office"]):
+                continue
+            if autre := autres.get(j["fichier_divinum_officium"]):
+                self.assertEqual(j["introit_incipit"], autre, d)
+            else:
+                vus.add(j["fichier_divinum_officium"])
+                self.assertEqual(j["introit_incipit"], "Si díligis me", d)
+                self.assertIn("Si tu m’aimes, Simon-Pierre", j["introit"]["fr"][1], d)
+        self.assertEqual(len(vus), 21)
+
+    def test_introit_du_11_janvier(self):
+        """Dans l'octave de l'Épiphanie, la messe de la fête ; S. Hygin, pape, n'a qu'une mémoire."""
+        for an in range(2027, 2032):
+            self.attendu(f"{an}-01-11", introit_incipit="Ecce, advénit dominátor Dóminus")
 
     def test_samedi_d_octave_simple(self):
         """L'octave simple l'emporte sur l'office du samedi (Tabellæ)."""
