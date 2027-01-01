@@ -1,5 +1,5 @@
 {
- "_note": "Intitulés latins de l'édition léonine (t. IV, Rome 1888 ; archive.org operaomniaiussui04thom), relus sur l'image (planche_leo.py). Imprimés en capitales ; transcrits ici en minuscules, majuscules aux noms propres (Deus, Scriptura) comme dans le corps du texte léonin. La mention « in … articulos divisa » n'est pas reprise.",
+ "_note": "Intitulés latins de l'édition léonine (t. IV, Rome 1888, archive.org operaomniaiussui04thom ; depuis la q. 50, t. V, Rome 1889, operaomniaiussu05thom), relus sur l'image (planche_leo.py). Imprimés en capitales ; transcrits ici en minuscules, majuscules aux noms propres (Deus, Scriptura) comme dans le corps du texte léonin. La mention « in … articulos divisa » n'est pas reprise.",
  "1": {
   "titre": "De sacra doctrina, qualis sit, et ad quae se extendat",
   "page_scan": 23,
@@ -610,6 +610,110 @@
    "1": "Utrum Angeli cognoscant omnia per suam substantiam",
    "2": "Utrum Angeli intelligant per species a rebus acceptas",
    "3": "Utrum superiores Angeli intelligant per species magis universales quam inferiores"
+  }
+ },
+ "56": {
+  "titre": "De cognitione Angelorum ex parte rerum immaterialium",
+  "page_scan": 71,
+  "articles": {
+   "1": "Utrum Angelus cognoscat seipsum",
+   "2": "Utrum unus Angelus alium cognoscat",
+   "3": "Utrum Angeli per sua naturalia Deum cognoscere possint"
+  }
+ },
+ "57": {
+  "titre": "De Angelorum cognitione respectu rerum materialium",
+  "page_scan": 78,
+  "articles": {
+   "1": "Utrum Angeli cognoscant res materiales",
+   "2": "Utrum Angelus cognoscat singularia",
+   "3": "Utrum Angeli cognoscant futura",
+   "4": "Utrum Angeli cognoscant cogitationes cordium",
+   "5": "Utrum Angeli cognoscant mysteria gratiae"
+  }
+ },
+ "58": {
+  "titre": "De modo cognitionis angelicae",
+  "page_scan": 89,
+  "articles": {
+   "1": "Utrum intellectus Angeli quandoque sit in potentia, quandoque in actu",
+   "2": "Utrum Angelus simul possit multa intelligere",
+   "3": "Utrum Angelus cognoscat discurrendo",
+   "4": "Utrum Angeli intelligant componendo et dividendo",
+   "5": "Utrum in intellectu Angeli possit esse falsitas",
+   "6": "Utrum in Angelis sit cognitio matutina et vespertina",
+   "7": "Utrum una sit cognitio matutina et vespertina"
+  }
+ },
+ "59": {
+  "titre": "De voluntate Angelorum",
+  "page_scan": 101,
+  "articles": {
+   "1": "Utrum in Angelis sit voluntas",
+   "2": "Utrum in Angelis voluntas differat ab intellectu et natura",
+   "3": "Utrum in Angelis sit liberum arbitrium",
+   "4": "Utrum in Angelis sit irascibilis et concupiscibilis"
+  }
+ },
+ "60": {
+  "titre": "De amore seu dilectione Angelorum",
+  "page_scan": 107,
+  "articles": {
+   "1": "Utrum in Angelo sit amor seu dilectio naturalis",
+   "2": "Utrum in Angelis sit dilectio electiva",
+   "3": "Utrum Angelus diligat seipsum dilectione naturali et electiva",
+   "4": "Utrum unus Angelus naturali dilectione diligat alium sicut seipsum",
+   "5": "Utrum Angelus naturali dilectione diligat Deum plus quam seipsum"
+  }
+ },
+ "61": {
+  "titre": "De productione Angelorum in esse naturae",
+  "page_scan": 115,
+  "articles": {
+   "1": "Utrum Angeli habeant causam sui esse",
+   "2": "Utrum Angelus sit productus a Deo ab aeterno",
+   "3": "Utrum Angeli sint creati ante mundum corporeum",
+   "4": "Utrum Angeli sint creati in caelo Empyreo"
+  }
+ },
+ "62": {
+  "titre": "De perfectione Angelorum in esse gratiae et gloriae",
+  "page_scan": 119,
+  "articles": {
+   "1": "Utrum Angeli fuerint in sua creatione beati",
+   "2": "Utrum Angelus indiguerit gratia ad hoc quod converteretur in Deum",
+   "3": "Utrum Angeli sint creati in gratia",
+   "4": "Utrum Angelus beatus suam beatitudinem meruerit",
+   "5": "Utrum Angelus statim post unum actum meriti beatitudinem habuerit",
+   "6": "Utrum Angeli sint consecuti gratiam et gloriam secundum quantitatem suorum naturalium",
+   "7": "Utrum in Angelis beatis remaneat cognitio et dilectio naturalis",
+   "8": "Utrum Angelus beatus peccare possit",
+   "9": "Utrum Angeli beati in beatitudine possint proficere"
+  }
+ },
+ "63": {
+  "titre": "De Angelorum malitia quoad culpam",
+  "page_scan": 130,
+  "articles": {
+   "1": "Utrum malum culpae possit esse in Angelis",
+   "2": "Utrum in Angelis possit esse tantum peccatum superbiae et invidiae",
+   "3": "Utrum Diabolus appetierit esse ut Deus",
+   "4": "Utrum aliqui Daemones sint naturaliter mali",
+   "5": "Utrum Diabolus fuerit malus in primo instanti suae creationis per culpam propriae voluntatis",
+   "6": "Utrum aliqua mora fuerit inter creationem et lapsum Angeli",
+   "7": "Utrum Angelus supremus inter peccantes, fuerit supremus inter omnes",
+   "8": "Utrum peccatum primi Angeli fuerit aliis causa peccandi",
+   "9": "Utrum tot peccaverunt, quot permanserunt"
+  }
+ },
+ "64": {
+  "titre": "De poena Daemonum",
+  "page_scan": 148,
+  "articles": {
+   "1": "Utrum intellectus Daemonis sit obtenebratus per privationem cognitionis omnis veritatis",
+   "2": "Utrum voluntas Daemonum sit obstinata in malo",
+   "3": "Utrum dolor sit in Daemonibus",
+   "4": "Utrum aer iste sit locus poenalis Daemonum"
   }
  }
 }

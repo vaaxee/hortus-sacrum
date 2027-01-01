@@ -1,0 +1,232 @@
+{
+ "ref": "Iª q. 59",
+ "partie": "Ia",
+ "question": 59,
+ "titre": {
+  "la": "De voluntate Angelorum",
+  "fr": "De la volonté des anges."
+ },
+ "prooemium": {
+  "la": "Consequenter considerandum est de his quae pertinent ad voluntatem Angelorum. Et primo considerabimus de ipsa voluntate secundo, de motu eius, qui est amor sive dilectio. Circa primum quaeruntur quatuor. Primo, utrum in Angelis sit voluntas. Secundo, utrum voluntas Angeli sit ipsa natura eorum, vel etiam ipse intellectus eorum. Tertio, utrum in Angelis sit liberum arbitrium. Quarto, utrum in eis sit irascibilis et concupiscibilis.",
+  "fr": "Nous passons à la volonté des anges, et nous parlerons : premièrement, de cette volonté considérée en elle-même; secondement, de son effet ou de l’amour.\n\nOn demande quatre choses sur le premier point : 1° Les anges ont-ils la volonté? 2° La volonté des anges diffère-t-elle de leur intelligence et de leur essence? 3° Les anges ont-ils le libre arbitre? 4° Ont-ils la puissance irascible et la puissance concupiscible?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 59 a. 1",
+   "titre": {
+    "la": "Utrum in Angelis sit voluntas",
+    "fr": "Les anges ont-ils la volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in Angelis non sit voluntas. Quia, ut dicit philosophus, in III de anima, *voluntas in ratione est*. Sed in Angelis non est ratio, sed aliquid superius ratione. Ergo in Angelis non est voluntas, sed aliquid superius voluntate.",
+     "fr": "Il paroît que les anges n’ont pas la volonté. 1° Le Philosophe dit, De anima, III, 42 : « La volonté est dans la raison. » Or les anges n’ont pas la raison, mais une faculté plus élevée. Donc ils n’ont pas la volonté."
+    },
+    {
+     "la": "Praeterea, voluntas sub appetitu continetur, ut patet per philosophum, in III de anima. Sed appetitus est imperfecti, est enim eius quod nondum habetur. Cum igitur in Angelis, maxime in beatis, non sit aliqua imperfectio, videtur quod non sit in eis voluntas.",
+     "fr": "2° La volonté forme, selon le même Philosophe, comme une partie de l’appetit. Or l’appétit se trouve dans l’être imparfait, car il a pour objet ce qu’on n’a pas. Puis donc que les anges, surtout les anges bienheureux, ne renferment aucune imperfection, nous devons croire qu’ils n’ont pas la volonté."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, in III de anima, quod voluntas est movens motum, movetur enim ab appetibili intellecto. Sed Angeli sunt immobiles; cum sint incorporei. Ergo in Angelis non est voluntas.",
+     "fr": "3° Le Stagyrite dit encore, De anima, III, 54 : « La volonté est une force motrice qui reçoit elle-même le mouvement, » car elle est mue par l’appétit intellectuel. Or les anges n’ont pas le mouvement, puisqu’ils sont incorporels. Donc ils ne possèdent pas la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, X Lib. de Trin., quod imago Trinitatis invenitur in mente secundum memoriam, intelligentiam et voluntatem. Imago autem Dei invenitur non solum in mente humana, sed etiam in mente angelica; cum etiam mens angelica sit capax Dei. Ergo in Angelis est voluntas.",
+    "fr": "Mais on lit dans saint Augustin, De Trin., X, 11 : « L’esprit offre en nous l’image de la Trinité dans la mémoire, dans l’intelligence et dans la volonté. » Or l’esprit angélique renferme, aussi bien que l’esprit humain, l’image de la Trinité, car il est capable du souverain bien. Donc les anges ont la volonté."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est ponere in Angelis voluntatem. Ad cuius evidentiam, considerandum est quod, cum omnia procedant ex voluntate divina, omnia suo modo per appetitum inclinantur in bonum, sed diversimode. Quaedam enim inclinantur in bonum, per solam naturalem habitudinem, absque cognitione, sicut plantae et corpora inanimata. Et talis inclinatio ad bonum vocatur appetitus naturalis. Quaedam vero ad bonum inclinantur cum aliqua cognitione; non quidem sic quod cognoscant ipsam rationem boni, sed cognoscunt aliquod bonum particulare; sicut sensus, qui cognoscit dulce et album et aliquid huiusmodi. Inclinatio autem hanc cognitionem sequens, dicitur appetitus sensitivus. Quaedam vero inclinantur ad bonum cum cognitione qua cognoscunt ipsam boni rationem; quod est proprium intellectus. Et haec perfectissime inclinantur in bonum; non quidem quasi ab alio solummodo directa in bonum, sicut ea quae cognitione carent; neque in bonum particulariter tantum, sicut ea in quibus est sola sensitiva cognitio; sed quasi inclinata in ipsum universale bonum. Et haec inclinatio dicitur voluntas. Unde cum Angeli per intellectum cognoscant ipsam universalem rationem boni, manifestum est quod in eis sit voluntas.",
+    "fr": "Il faut dire ceci : nous devons nécessairement admettre la volonté dans les anges : on va le comprendre tout de suite. Comme les êtres procèdent de la volonté divine, ils inclinent tous au bien selon leur nature, de différentes manières. Les uns inclinent au bien par une tendance involontaire et sans connoissance, comme les plantes et les corps inanimés; cette inclination s’appelle l’appétit naturel. Les autres tendent au bien avec une certaine connoissance, non pas qu’ils saisissent la nature même du bien, mais tel ou tel bien particulier, comme l’animal perçoit à l’aide des sens le doux et le blanc : cette inclination se nomme l’appétit sensitif. Enfin d’autres inclinent au bien avec la connoissance propre à l’intelligence, qui saisit la nature même du bien; ils inclinent au bien spontanément et non, comme les êtres qui n’ont pas la connoissance, sous l’impulsion d’une cause étrangère; au bien universel et non au bien particulier seulement, comme les êtres qui n’ont que la perception sensitive : cette inclination porte le nom de volonté. Puis donc que les anges connoissent intellectuellement la nature universelle du bien, nous devons dire qu’ils ont la volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod aliter ratio transcendit sensum, et aliter intellectus rationem. Ratio enim transcendit sensum, secundum diversitatem cognitorum, nam sensus est particularium, ratio vero universalium. Et ideo oportet quod sit alius appetitus tendens in bonum universale, qui debetur rationi; et alius tendens in bonum particulare, qui debetur sensui. Sed intellectus et ratio differunt quantum ad modum cognoscendi, quia scilicet intellectus cognoscit simplici intuitu, ratio vero discurrendo de uno in aliud. Sed tamen ratio per discursum pervenit ad cognoscendum illud, quod intellectus sine discursu cognoscit, scilicet universale. Idem est ergo obiectum quod appetitivae proponitur et ex parte rationis, et ex parte intellectus. Unde in Angelis, qui sunt intellectuales tantum, non est appetitus superior voluntate.",
+     "fr": "Je réponds aux arguments : 1° La raison ne diffère pas des sens par supériorité, comme elle diffère par infériorité de l’intelligence. D’abord la raison diffère des sens dans l’objet : car les sens perçoivent les choses particulières, et la raison les choses générales. Autre est donc l’appétit qui tend au bien général, objet de la raison; autre l’appétit qui tend au bien particulier, objet des sens. Ensuite la raison diffère de l’intelligence dans le mode de la connoissance : car l’intelligence connoît par la simple perception, et la raison par le procédé discursif. Cependant ces deux facultés parviennent, quoique par des voies différentes, à la connoissance de la même chose, savoir de l’universel; elles offrent donc l’une et l’autre le même objet à l’appétit. Puis donc que les anges n’ont que l’intelligence, il n’y a point en eux d’appétit supérieur à la volonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet nomen appetitivae partis sit sumptum ab appetendo ea quae non habentur, tamen appetitiva pars non solum ad haec se extendit, sed etiam ad multa alia. Sicut et nomen lapidis sumptum est a laesione pedis, cum tamen lapidi non hoc solum conveniat. Similiter irascibilis potentia denominatur ab ira; cum tamen in ea sint plures aliae passiones, ut spes et audacia et huiusmodi.",
+     "fr": "2° Le mot d’appétit vient, il est vrai, d’appetere (désirer); mais il ne s’applique pas seulement aux choses qu’on n’a pas, il se dit aussi de celles qu’on possède. Ainsi le latin lapis dérive de lœdere pedem (blesser le pied); mais la pierre ne produit pas seulement cet effet. Ainsi encore le terme irascible a son origine dans ira (colère); mais la puissance qu’il qualifie produit d’autres passions que celle-là, l’espoir et l’audace, par exemple."
+    },
+    {
+     "la": "Ad tertium dicendum quod voluntas dicitur movens motum, secundum quod velle est motus quidam, et intelligere; cuiusmodi motum nihil prohibet in Angelis esse, quia talis motus est actus perfecti, ut dicitur in III de anima.",
+     "fr": "3° Le Philosophe appelle la volonté un moteur mû, dans le même sens que le terme de mouvement désigne le vouloir et l’intellection. Or cette sorte de mouvement est l’acte de l’être parfait, comme on le voit aussi dans le Stagyrite; rien n’empêche donc de l’attribuer aux anges."
+    }
+   ],
+   "pages": {
+    "fr": [
+     559,
+     562
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 59 a. 2",
+   "titre": {
+    "la": "Utrum in Angelis voluntas differat ab intellectu et natura",
+    "fr": "La volonté des anges diffère-t-elle de leur intelligence et de leur essence?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod in Angelis non differat voluntas ab intellectu et natura. Angelus enim est simplicior quam corpus naturale. Sed corpus naturale per suam formam inclinatur in suum finem, qui est eius bonum. Ergo multo magis Angelus. Forma autem Angeli est vel natura ipsa in qua subsistit, vel species quae est in intellectu eius. Ergo Angelus inclinatur in bonum per naturam suam, et per speciem intelligibilem. Haec autem inclinatio ad bonum pertinet ad voluntatem. Voluntas igitur Angeli non est aliud quam eius natura vel intellectus.",
+     "fr": "Il paroît que la volonté des anges ne diffère ni de leur intelligence ni de leur essence. 1° Les anges sont plus simples que les corps naturels. Or les corps naturels tendent par leur forme à la fin qu’ils doivent atteindre, c’est-à-dire à leur bien propre : donc, à plus forte raison, les anges tendent-ils au bien par leur forme. Mais la forme des anges est ou l’essence même dans laquelle ils subsistent, ou les espèces qui représentent les choses dans leur intelligence : donc les anges tendent au bien par leur essence ou par leurs espèces intelligibles. Eh bien, cette tendance appartient à la volonté : donc la volonté des anges ne diffère ni de leur essence ni de leur intelligence."
+    },
+    {
+     "la": "Praeterea, obiectum intellectus est verum, voluntatis autem bonum. Bonum autem et verum non differunt realiter, sed secundum rationem tantum. Ergo voluntas et intellectus non differunt realiter.",
+     "fr": "2° Le vrai est l’objet de l’intelligence, et le bien est l’objet de la volonté. Or le bien ne diffère pas du vrai dans la réalité des choses, mais seulement dans les idées de l’esprit : donc la volonté ne diffère pas de l’intelligence réellement, dans le fond des choses."
+    },
+    {
+     "la": "Praeterea, distinctio communis et proprii non diversificat potentias, eadem enim potentia visiva est coloris et albedinis. Sed bonum et verum videntur se habere sicut commune et proprium, nam verum est quoddam bonum, scilicet intellectus. Ergo voluntas, cuius obiectum est bonum, non differt ab intellectu, cuius obiectum est verum.",
+     "fr": "3° La distinction du propre et du commun n’emporte pas la distinction des facultés; car la même faculté visuelle, par exemple, perçoit les couleurs et le blanc. Or le vrai et le bien sont l’un à l’autre ce que le propre est au commun, puisque le vrai constitue le bien particulier de l’intelligence. Puis donc que l’intelligence a le vrai et la volonté le bien pour objet, ces deux facultés ne se distinguent pas l’une de l’autre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, voluntas in Angelis est bonorum tantum. Intellectus autem est bonorum et malorum, cognoscunt enim utrumque. Ergo voluntas in Angelis est aliud quam eius intellectus.",
+    "fr": "Mais la volonté des anges n’embrasse que le bien, tandis que leur intelligence embrasse le bien et le mal, puisqu’ils connoissent l’un et l’autre. Donc la volonté des anges diffère de leur intelligence."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntas in Angelis est quaedam virtus vel potentia, quae nec est ipsa eorum natura, nec eorum intellectus. Et quod non sit eorum natura, apparet ex hoc, quod natura vel essentia alicuius rei intra ipsam rem comprehenditur, quidquid ergo se extendit ad id quod est extra rem, non est rei essentia. Unde videmus in corporibus naturalibus, quod inclinatio quae est ad esse rei, non est per aliquid superadditum essentiae; sed per materiam, quae appetit esse antequam illud habeat, et per formam, quae tenet rem in esse postquam fuerit. Sed inclinatio ad aliquid extrinsecum, est per aliquid essentiae superadditum, sicut inclinatio ad locum est per gravitatem vel levitatem, inclinatio autem ad faciendum sibi simile est per qualitates activas. Voluntas autem habet inclinationem in bonum naturaliter. Unde ibi solum est idem essentia et voluntas, ubi totaliter bonum continetur in essentia volentis; scilicet in Deo, qui nihil vult extra se nisi ratione suae bonitatis. Quod de nulla creatura potest dici; cum bonum infinitum sit extra essentiam cuiuslibet creati. Unde nec voluntas Angeli, nec alterius creaturae, potest esse idem quod eius essentia. Similiter nec potest esse idem quod intellectus Angeli vel hominis. Nam cognitio fit per hoc quod cognitum est in cognoscente, unde ea ratione se extendit eius intellectus in id quod est extra se, secundum quod illud quod extra ipsum est per essentiam, natum est aliquo modo in eo esse. Voluntas vero se extendit in id quod extra se est, secundum quod quadam inclinatione quodammodo tendit in rem exteriorem. Alterius autem virtutis est, quod aliquid habeat in se quod est extra se, et quod ipsum tendat in rem exteriorem. Et ideo oportet quod in qualibet creatura sit aliud intellectus et voluntas. Non autem in Deo, qui habet et ens universale et bonum universale in seipso. Unde tam voluntas quam intellectus est eius essentia.",
+    "fr": "Il faut dire ceci : la volonté des anges forme une puissance, une faculté qui n’est ni leur nature, ni leur intelligence. D’abord elle n’est point leur nature. La nature ou l’essence d’une chose est renfermée dans cette chose même; tout ce donc qui s’étend et se projette hors de sa sphère n’est point l’essence ou la nature. D’où nous voyons que, dans les corps physiques, la tendance à l’être provient d’un principe essentiel, de la matière qui cherche l’existence quand elle ne l’a pas, et de la forme qui la retient quand elle l’a; mais la tendance vers les objets extérieurs vient d’un principe accessoire : ainsi l’inclination qui entraîne les choses à tel ou tel lieu découle de la pesanteur ou de la légèreté, et la propension qui porte les êtres à produire leur semblable dérive des qualités actives. Or la volonté incline vers le bien par une pente naturelle. Donc cette faculté est la même chose que l’essence dans un seul être, dans celui qui renferme tout le bien, c’est-à-dire dans Dieu qui ne veut rien hors de lui, si ce n’est à raison de sa bonté; et comme le bien infini est hors des créatures, la volonté des anges diffère nécessairement de leur essence. — Ensuite elle est autre que leur intelligence. La connoissance s’opère par cela que le connu est dans le connoissant; de sorte que si l’intelligence atteint ce qui est au-delà de sa nature, c’est qu’elle attire en elle les choses du dehors; mais la volonté s’étend à ce qui est hors des limites de son être, en se portant en quelque sorte vers les objets extérieurs. Eh bien, tout le monde le voit, autre est la faculté qui appelle les choses dans son sein, autre la faculté qui s’incline et s’avance au contraire vers les choses. Concluons donc que, dans toutes les créatures et partant dans les esprits célestes, l’intelligence se distingue de la volonté. Il n’en est point ainsi dans Dieu, qui renferme le bien et l’être universel : en lui, l’intelligence et la volonté sont la même chose que l’essence."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod corpus naturale per formam substantialem inclinatur in esse suum, sed in exterius inclinatur per aliquid additum, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Les corps naturels tendent à leur être par la forme substantielle; puis ils tendent vers les choses extérieures, comme nous venons de le dire, par un principe accidentel."
+    },
+    {
+     "la": "Ad secundum dicendum quod potentiae non diversificantur secundum materialem distinctionem obiectorum, sed secundum formalem distinctionem, quae attenditur secundum rationem obiecti. Et ideo diversitas secundum rationem boni et veri, sufficit ad diversitatem intellectus et voluntatis.",
+     "fr": "2° Les facultés ne se distinguent point selon la distinction matérielle des objets, mais d’après leur distinction formelle, distinction qui se fonde sur la nature des choses. Puis donc que le vrai et le bon diffèrent de nature, cela suffit pour distinguer l’intelligence et la volonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod, quia bonum et verum convertuntur secundum rem, inde est quod et bonum ab intellectu intelligitur sub ratione veri, et verum a voluntate appetitur sub ratione boni. Sed tamen diversitas rationum ad diversificandum potentias sufficit, ut dictum est.",
+     "fr": "3° Le vrai et le bon sont au fond la même chose; voilà pourquoi l’intelligence conçoit le bon sous la nature du vrai, et la volonté recherche le vrai sous la nature du bon. Mais, nous le disions à l’instant même, la diversité de nature suffit pour diversifier les facultés."
+    }
+   ],
+   "pages": {
+    "fr": [
+     562,
+     565
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 59 a. 3",
+   "titre": {
+    "la": "Utrum in Angelis sit liberum arbitrium",
+    "fr": "Les anges ont-ils le libre arbitre?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod in Angelis non sit liberum arbitrium. Actus enim liberi arbitrii est eligere. Sed electio non potest esse in Angelis, cum electio sit appetitus praeconsiliati, consilium autem est inquisitio quaedam ut dicitur in III Ethic.; Angeli autem non cognoscunt inquirendo, quia hoc pertinet ad discursum rationis. Ergo videtur quod in Angelis non sit liberum arbitrium.",
+     "fr": "Il paroît que les anges n’ont pas le libre arbitre. 1° L’acte du libre arbitre est l’élection. Or l’élection implique la délibération, et la delibération la recherche de la vérité, comme le dit le Philosophe. Mais les anges ne parviennent pas à la connoissance par la recherche de la vérité, car cela constitue la science discursive de la raison. Donc les anges n’ont pas le libre arbitre."
+    },
+    {
+     "la": "Praeterea, liberum arbitrium se habet ad utrumlibet. Sed ex parte intellectus non est aliquid se habens ad utrumlibet in Angelis, quia intellectus eorum non fallitur in naturalibus intelligibilibus, ut dictum est. Ergo nec ex parte appetitus liberum arbitrium in eis esse potest.",
+     "fr": "2° Le libre arbitre implique l’indifférence de contradiction, le parfait équilibre entre les choses. Or les anges ne peuvent avoir cette indifférence, puisqu’il perçoit infailliblement la vérité dans les choses naturelles. Donc les anges n’ont pas le libre arbitre."
+    },
+    {
+     "la": "Praeterea, ea quae sunt naturalia in Angelis, conveniunt eis secundum magis et minus, quia in superioribus Angelis natura intellectualis est perfectior quam in inferioribus. Liberum autem arbitrium non recipit magis et minus. Ergo in Angelis non est liberum arbitrium.",
+     "fr": "3° Les facultés naturelles des anges admettent le plus et le moins, puisque la nature intellectuelle est plus parfaite dans les anges supérieurs que dans les anges inférieurs. Or le libre arbitre n’admet ni le plus ni le moins. Donc les anges n’ont pas le libre arbitre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, libertas arbitrii ad dignitatem hominis pertinet. Sed Angeli digniores sunt hominibus. Ergo libertas arbitrii, cum sit in hominibus, multo magis est in Angelis.",
+    "fr": "Mais le libre arbitre appartient à la dignité de l’homme. Or les anges surpassent l’homme en dignité : donc ils ont le libre arbitre."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quaedam sunt quae non agunt ex aliquo arbitrio, sed quasi ab aliis acta et mota, sicut sagitta a sagittante movetur ad finem. Quaedam vero agunt quodam arbitrio, sed non libero, sicut animalia irrationalia, ovis enim fugit lupum ex quodam iudicio, quo existimat eum sibi noxium; sed hoc iudicium non est sibi liberum, sed a natura inditum. Sed solum id quod habet intellectum, potest agere iudicio libero, inquantum cognoscit universalem rationem boni, ex qua potest iudicare hoc vel illud esse bonum. Unde ubicumque est intellectus, est liberum arbitrium. Et sic patet liberum arbitrium esse in Angelis etiam excellentius quam in hominibus, sicut et intellectum.",
+    "fr": "Il faut dire ceci : il est des êtres qui n’agissent pas de leur propre arbitre, mais sous l’action et l’impulsion d’une cause étrangère : ainsi la flèche, qui est conduite au but par la main de l’archer. D’autres êtres agissent de leur propre arbitre, mais sans liberté; ainsi les animaux privés de raison; car la brebis fuit le loup par un jugement qui lui fait connoître le péril, mais ce jugement, imposé par la nature, n’est pas libre. Enfin les êtres doués de l’intelligence agissent avec le libre arbitre; car, connoissant la nature générale du bien, ils peuvent juger que telle ou telle chose est bonne. Le libre arbitre se trouve donc partout où règne l’intelligence; il est plus parfaitement dans les anges que dans l’homme, d’autant plus parfaitement que leur intelligence est plus pénétrante, plus élevée, plus sublime."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod philosophus loquitur de electione secundum quod est hominis. Sicut autem aestimatio hominis in speculativis differt ab aestimatione Angeli in hoc, quod una est absque inquisitione, alia vero per inquisitionem; ita et in operativis. Unde in Angelis est electio; non tamen cum inquisitiva deliberatione consilii, sed per subitam acceptionem veritatis.",
+     "fr": "Je réponds aux arguments : 1° Le Philosophe parle, dans le passage mentionné plus haut, de l’élection telle qu’elle se trouve dans l’homme. Or la connoissance de l’homme diffère de celle de l’ange, dans les choses spéculatives, en ce que la première a sa source dans l’investigation de la vérité, tandis que la seconde naît de la perception pure et simple, et nous devons en dire autant de la connoissance dans les choses pratiques. Les anges ont donc l’élection; mais ils l’ont sans la délibération, sans la recherche du vrai, par la simple perception des choses."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut dictum est, cognitio fit per hoc quod cognita sunt in cognoscente. Ad imperfectionem autem alicuius rei pertinet, si non sit in ea id quod natum est in ea esse. Unde Angelus non esset perfectus in sua natura, si intellectus eius non esset determinatus ad omnem veritatem quam naturaliter cognoscere potest. Sed actus appetitivae virtutis est per hoc quod affectus inclinatur ad rem exteriorem. Non autem dependet perfectio rei ex omni re ad quam inclinatur, sed solum ex superiori. Et ideo non pertinet ad imperfectionem Angeli, si non habet voluntatem determinatam respectu eorum quae infra ipsum sunt. Pertineret autem ad imperfectionem eius, si indeterminate se haberet ad illud quod supra ipsum est.",
+     "fr": "2° La connoissance s’opère, comme nous l’avons dit, par cela que le connu est dans le connoissant. Or l’être est imparfait, quand il ne renferme pas les choses qui doivent naturellement se trouver en lui : l’ange n’auroit donc pas la perfection de sa nature, s’il ne connoissoit pas toutes les choses qu’il peut connoître naturellement. Mais l’acte de la faculté appétitive s’exerce par cela que l’affection se porte vers les choses extérieures. Or la perfection de l’être ne dépend pas de toutes les choses vers lesquelles se porte son affection, mais seulement des choses qui lui sont supérieures. L’ange peut donc, sans imperfection, ne pas vouloir les choses qui sont au-dessous de lui; mais il seroit imparfait, s’il restoit indifférent à l’égard des choses qui s’élèvent au-dessus de son être."
+    },
+    {
+     "la": "Ad tertium dicendum quod liberum arbitrium nobiliori modo est in superioribus Angelis, quam in inferioribus, sicut et iudicium intellectus. Tamen verum est quod ipsa libertas, secundum quod in ea consideratur quaedam remotio coactionis, non suscipit magis et minus, quia privationes et negationes non remittuntur nec intenduntur per se, sed solum per suam causam, vel secundum aliquam affirmationem adiunctam.",
+     "fr": "3° Le libre arbitre est, de même que l’intelligence, plus parfait dans les anges supérieurs que dans les anges inférieurs. Cependant la liberté même, considérée comme l’exemption de la nécessité, n’admet pas le plus et le moins; car les privations ne s’augmentent ni ne diminuent par elles-mêmes, mais seulement par leur cause ou par d’autres entités positives."
+    }
+   ],
+   "pages": {
+    "fr": [
+     565,
+     567
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 59 a. 4",
+   "titre": {
+    "la": "Utrum in Angelis sit irascibilis et concupiscibilis",
+    "fr": "Les anges ont-ils la puissance irascible et la puissance concupiscible?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod in Angelis sit irascibilis et concupiscibilis. Dicit enim Dionysius, IV cap. de Div. Nom., quod in Daemonibus est furor irrationabilis et concupiscentia amens. Sed Daemones eiusdem naturae sunt cum Angelis, quia peccatum non mutavit in eis naturam. Ergo in Angelis est irascibilis et concupiscibilis.",
+     "fr": "Il paroît que les anges ont la puissance irascible et la puissance concupiscible. 1° Saint Denis dit, De div. Nom., IV, 25 : « La fureur aveugle et la concupiscence insensée se trouvent dans les démons. » Or les démons sont de même nature que les bons anges, car le péché n’a pas changé le fond de leur être. Donc les anges ont la puissance irascible et la puissance concupiscible."
+    },
+    {
+     "la": "Praeterea, amor et gaudium in concupiscibili sunt; ira vero, spes et timor in irascibili. Sed haec attribuuntur Angelis bonis et malis in Scripturis. Ergo in Angelis est irascibilis et concupiscibilis.",
+     "fr": "2° L’amour et la joie dérivent de la puissance concupiscible, puis la colère, l’espérance et la crainte ont leur principe dans la puissance irascible. Or l’Ecriture sainte nous montre ces passions dans les bons et dans les mauvais anges. Donc les anges ont la puissance irascible et la puissance concupiscible."
+    },
+    {
+     "la": "Praeterea, virtutes quaedam dicuntur esse in irascibili et concupiscibili; sicut caritas et temperantia videntur esse in concupiscibili, spes autem et fortitudo in irascibili. Sed virtutes hae sunt in Angelis. Ergo in Angelis est concupiscibilis et irascibilis.",
+     "fr": "3° Certaines vertus résident dans la puissance concupiscible et d’autres dans la puissance irascible : ainsi la charité et la tempérance sont dans la première, l’espérance et la force dans la seconde. Or les anges possèdent ces vertus; donc ils ont les deux puissances que nous nommons si souvent."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III de anima, quod irascibilis et concupiscibilis sunt in parte sensitiva; quae non est in Angelis. Ergo in eis non est irascibilis et concupiscibilis.",
+    "fr": "Mais le Philosophe dit, De anima, III, 42 : « La puissance irascible et la puissance concupiscible sont dans la partie sensitive de l’ame. Or les anges n’ont pas cette partie de notre être : donc ils n’ont pas non plus la puissance irascible et la puissance concupiscible."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod intellectivus appetitus non dividitur per irascibilem et concupiscibilem, sed solum appetitus sensitivus. Cuius ratio est quia cum potentiae non distinguantur secundum distinctionem materialem obiectorum, sed solum secundum rationem formalem obiecti; si alicui potentiae respondeat aliquod obiectum secundum rationem communem, non erit distinctio potentiarum secundum diversitatem propriorum quae sub illo communi continentur. Sicut si proprium obiectum potentiae visivae est color secundum rationem coloris, non distinguuntur plures potentiae visivae secundum differentiam albi et nigri, sed si proprium obiectum alicuius potentiae esset album inquantum album, distingueretur potentia visiva albi a potentia visiva nigri. Manifestum est autem ex dictis quod obiectum appetitus intellectivi, qui voluntas dicitur, est bonum secundum communem boni rationem, nec potest esse aliquis appetitus nisi boni. Unde in parte intellectiva appetitus non dividitur secundum distinctionem aliquorum particularium bonorum; sicut dividitur appetitus sensitivus, qui non respicit bonum secundum communem rationem, sed quoddam particulare bonum. Unde, cum in Angelis non sit nisi appetitus intellectivus, eorum appetitus non distinguitur per irascibilem et concupiscibilem, sed remanet indivisus; et vocatur voluntas.",
+    "fr": "Il faut dire ceci : l’appétit intellectif ne peut se diviser en puissance irascible et en puissance concupiscible; l’appétit sensitif souffre seul cette division. Tout le monde en découvrira la raison du premier coup d’œil. Les puissances ne se distinguent point d’après la distinction matérielle, mais d’après la nature formelle des choses qu’elles embrassent. Quand donc un objet se rapporte à quelque puissance par une nature générale, il ne révèle pas autant de puissances distinctes que cette entité commune renferme de choses diverses : ainsi, l’objet propre de la puissance visuelle étant la couleur en tant que couleur, la différence du noir et du blanc n’indique pas deux puissances visuelles; mais si le noir comme noir formoit l’objet propre d’une faculté particulière, la puissance qui saisit le noir se distingueroit de la puissance qui perçoit le blanc. Or il est clair, et nous l’avons prouvé, que l’objet de l’appétit intellectif, de la volonté, c’est le bien considéré dans sa nature générale. L’appétit intellectif ne se divise donc pas d’après la distinction des différentes sortes de biens, comme on divise l’appétit sensitif qui ne se rapporte pas au bien en général, mais à tel ou tel bien particulier. Puis donc que les anges n’ont que l’appétit intellectif, l’appétit des anges ne se divise pas en puissance irascible et en puissance concupiscible; mais il reste indivisé sous le nom de volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod furor et concupiscentia metaphorice dicuntur esse in Daemonibus, sicut et ira quandoque Deo attribuitur, propter similitudinem effectus.",
+     "fr": "Je réponds aux arguments : 1° On n’attribue la fureur et la concupiscence aux démons que dans un sens figuré, de même qu’on attribue la colère à Dieu d’après la similitude des effets."
+    },
+    {
+     "la": "Ad secundum dicendum quod amor et gaudium, secundum quod sunt passiones, sunt in concupiscibili, sed secundum quod nominant simplicem voluntatis actum, sic sunt in intellectiva parte; prout amare est velle bonum alicui, et gaudere est quiescere voluntatem in aliquo bono habito. Et universaliter nihil horum dicitur de Angelis secundum passionem, ut Augustinus dicit, IX de Civ. Dei.",
+     "fr": "2° Lorsque l’amour et la joie forment des passions, elles ont leur siége dans la partie concupiscible de l’ame. Mais quand elles sont un acte simple de la volonté; quand aimer signifie vouloir du bien à quelqu’un, et se réjouir reposer sa volonté dans la possession d’un bien, elles ont pour siége la partie intellectuelle de l’être. En général, on ne peut attribuer aux anges aucun de ces sentiments comme passion : saint Augustin l’enseigne de la manière la plus formelle."
+    },
+    {
+     "la": "Ad tertium dicendum quod caritas, secundum quod est virtus, non est in concupiscibili, sed in voluntate. Nam obiectum concupiscibilis est bonum delectabile secundum sensum, huiusmodi autem non est bonum divinum, quod est obiectum caritatis. Et eadem ratione dicendum est quod spes non est in irascibili, quia obiectum irascibilis est quoddam arduum quod est sensibile, circa quod non est spes quae est virtus, sed circa arduum divinum. Temperantia autem, secundum quod est virtus humana, est circa concupiscentias delectabilium sensibilium, quae pertinent ad vim concupiscibilem. Et similiter fortitudo est circa audacias et timores quae sunt in irascibili. Et ideo temperantia, secundum quod est virtus humana, est in concupiscibili, et fortitudo in irascibili. Sed hoc modo non sunt in Angelis. Non enim in eis sunt passiones concupiscentiarum, vel timoris et audaciae, quas oporteat per temperantiam et fortitudinem regulare. Sed temperantia in eis dicitur, secundum quod moderate suam voluntatem exhibent secundum regulam divinae voluntatis. Et fortitudo in eis dicitur, secundum quod voluntatem divinam firmiter exequuntur. Quod totum fit per voluntatem; et non per irascibilem et concupiscibilem.",
+     "fr": "3° La charité, considérée comme vertu, ne réside pas dans la puissance concupiscible, mais dans la volonté : car l’objet de la puissance concupiscible, c’est le bien délectable qui sourit aux sens; mais l’objet de la charité, c’est le bien divin, qui parle à l’intelligence. Ensuite nous devons dire, pour la même raison, que l’espérance n’est pas dans la puissance irascible, car cette puissance concerne l’ordre sensible; mais l’espérance, en tant que vertu, regarde l’ordre divin. Après cela la tempérance, prise comme vertu humaine, a pour but de modérer l’appétit du délectable sensible, qui appartient à la puissance concupiscible; puis la force, envisagée sous le même point de vue, a pour tâche de régler l’audace et la crainte, qui reviennent à la puissance irascible. En conséquence la tempérance et la force, considérées comme vertus humaines, ont leur siége, l’une dans la puissance concupiscible et l’autre dans la puissance irascible. Mais ces deux vertus ne se trouvent point ainsi dans les anges. En effet les esprits célestes n’ont pas les deux passions de la concupiscence, la crainte et l’audace, qui doivent être dirigées par les forces régulatrices dont nous parlons; mais on leur attribue la tempérance, parce qu’ils modèrent leur volonté selon la loi divine; et l’on met en eux la force, parce qu’ils exécutent avec fermeté les ordres de leur souverain Maître. Tout cela se fait, comme on le voit, par la volonté, non par la puissance irascible ou concupiscible."
+    }
+   ],
+   "pages": {
+    "fr": [
+     568,
+     571
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   559,
+   571
+  ]
+ },
+ "revision": 1
+}

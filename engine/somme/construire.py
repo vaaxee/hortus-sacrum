@@ -81,6 +81,9 @@ def recoller(a, b):
     avant = re.search(r'(\w+)-$', a)
     if avant and (avant.group(1).lower(), nu[:7]) in COMPOSES:
         return a + b
+    # verbe coupé devant son pronom (« con-/noissent-ils ») : le trait de coupure tombe
+    if avant and re.fullmatch(r'[a-zà-ÿœæ]+-(t-)?(ils?|elles?|on|ce|je|tu|nous|vous)', nu) and not re.fullmatch(r'(ci|là|t)-.*', nu):
+        return a[:-1] + b
     if nu in GARDE_TRAIT or '-' in nu or (nu[:1].isupper() and not a[-2:-1].isupper()):
         return a + b
     return a[:-1] + b

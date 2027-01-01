@@ -8,7 +8,7 @@
  },
  "prooemium": {
   "la": "Post haec considerandum est de his quae pertinent ad personam spiritus sancti. Qui quidem non solum dicitur spiritus sanctus, sed etiam amor et donum Dei. Circa nomen ergo spiritus sancti quaeruntur quatuor. Primo, utrum hoc nomen spiritus sanctus sit proprium alicuius divinae personae. Secundo, utrum illa persona divina quae spiritus sanctus dicitur, procedat a patre et filio. Tertio, utrum procedat a patre per filium. Quarto, utrum pater et filius sint unum principium spiritus sancti.",
-  "fr": "Il nous reste à parler de la troisième personne divine. Cette personne a trois noms : elle s’appelle Esprit saint, Amour et Don de Dieu.\n\nOn demande quatre choses sur le premier nom : 1° Le mot de Saint-Esprit est-il le nom propre d’une personne divine? 2° La personne que ce nom désigne procède-t-elle du Père et du Fils? 3° Cette personne pro-cède-t-elle du Père par le Fils? 4° Le Père et le Fils sont-ils un seul principe du Saint-Esprit?"
+  "fr": "Il nous reste à parler de la troisième personne divine. Cette personne a trois noms : elle s’appelle Esprit saint, Amour et Don de Dieu.\n\nOn demande quatre choses sur le premier nom : 1° Le mot de Saint-Esprit est-il le nom propre d’une personne divine? 2° La personne que ce nom désigne procède-t-elle du Père et du Fils? 3° Cette personne procède-t-elle du Père par le Fils? 4° Le Père et le Fils sont-ils un seul principe du Saint-Esprit?"
  },
  "articles": [
   {
@@ -300,5 +300,5 @@
    182
   ]
  },
- "revision": 1
+ "revision": 2
 }
