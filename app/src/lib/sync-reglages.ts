@@ -40,6 +40,8 @@ export const META_LIVRAISON = [
  * de la récollection (recollection-heures.ts) : personnels, ils ne quittent pas l'appareil.
  */
 export const META_APPAREIL = ['appareil', 'rappels-etat', 'rappels-propose', 'recollection-naissance', 'recollection-heures'] as const;
+/** Propre à une personne : ôté quand un autre compte s'ouvre sur l'appareil (sync.ts). */
+export const META_PERSONNE: readonly string[] = ['recollection-naissance', 'recollection-heures'];
 export const propreALAppareil = (cle: string): boolean => (META_APPAREIL as readonly string[]).includes(cle) || cle.startsWith('sync-');
 
 /** Clés de `localStorage` gardées dans le compte (document « local:<clé> »), avec ce que vaut leur absence. */

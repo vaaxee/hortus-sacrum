@@ -10,6 +10,7 @@
 	import { vivant } from './live.ts';
 	import { chargerProgramme } from './programme/charger.ts';
 	import type { Programme, ReglageProgramme } from './programme/types.ts';
+	import { estDeLaRecollection } from './recollection.ts';
 	import { lireReponses, repondre, type ProfilReponses } from './reponses.ts';
 	import { commenceParLEssentiel, seuilHabituel } from './seuil.ts';
 	import {
@@ -47,10 +48,12 @@
 		await suiteDesReponses();
 	}
 
-	const renseigne = $derived(Object.values($profil?.reponses ?? {}).some((r) => r.v) || seuil !== null);
+	const renseigne = $derived(
+		Object.entries($profil?.reponses ?? {}).some(([cle, r]) => r.v && !estDeLaRecollection(cle)) || seuil !== null
+	);
 	let confirmer = $state(false);
 	async function toutEffacer() {
-		for (const [cle, r] of Object.entries($profil?.reponses ?? {})) if (r.v) await repondre(cle, null);
+		for (const [cle, r] of Object.entries($profil?.reponses ?? {})) if (r.v && !estDeLaRecollection(cle)) await repondre(cle, null);
 		await choisirTemps('');
 		confirmer = false;
 	}

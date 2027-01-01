@@ -12,6 +12,9 @@ export const CLE_JOURS = 'recollection-jours';
 /** Exercice choisi pour un seul mois : « recollection-2027-03 » → clé de l'exercice. */
 export const cleDuMoisChoisi = (mois: string) => `recollection-${mois}`;
 
+/** Réponses de la récollection : elles se règlent sur sa page, et gardent ce qui valait avant (reponses.ts). */
+export const estDeLaRecollection = (cle: string): boolean => cle.startsWith('recollection-');
+
 export interface ExerciceDuMois {
 	cle: string;
 	titre: string;

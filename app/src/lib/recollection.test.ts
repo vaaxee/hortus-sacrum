@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { corps, CALENDRIER, PLAN, PROGRAMME } from './programme/donnees-de-test.ts';
 import { journee } from './programme/journee.ts';
 import { dateDuMois, EXERCICES, exerciceDuMois, jourChoisi, prochaine, recollectionDu } from './recollection.ts';
-import { reponsesDu } from './reponses.ts';
+import { fusionnerReponses, reponsesDu } from './reponses.ts';
 
 describe('le jour choisi', () => {
 	it('une date, ou un jour de la semaine ; le 31 passe au dernier jour d’un mois plus court', () => {
@@ -55,6 +55,18 @@ describe('le jour choisi', () => {
 		expect(reponsesDu(p, '2027-02-15')).toBeUndefined();
 		expect(reponsesDu(p, '2027-03-15')).toMatchObject({ recollection: 'seul', 'recollection-exercice': 'passion' });
 		expect(reponsesDu(p, '2027-03-16')).toEqual({ 'recollection-jour': '15' });
+	});
+
+	it('changer de jour garde les récollections passées, sur deux appareils aussi', () => {
+		const le = (j: string) => `${j}T10:00:00.000Z`;
+		const ancien = { date: le('2027-01-02'), reponses: { 'recollection-jour': { v: '15', le: le('2027-01-02') } } };
+		const neuf = { date: le('2027-04-20'), reponses: { 'recollection-jour': { v: '1-6', le: le('2027-04-20') } } };
+		for (const p of [fusionnerReponses(ancien, neuf), fusionnerReponses(neuf, ancien)]) {
+			expect(reponsesDu(p, '2027-03-15')).toMatchObject({ recollection: 'seul' });
+			expect(reponsesDu(p, '2027-05-01')).toMatchObject({ recollection: 'seul' });
+			expect(reponsesDu(p, '2027-05-15')?.recollection).toBeUndefined();
+			expect(reponsesDu(p, '2027-01-01')).toBeUndefined();
+		}
 	});
 });
 

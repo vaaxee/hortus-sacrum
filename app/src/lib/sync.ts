@@ -34,7 +34,7 @@ import { amorcer, DEPART } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
 import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
-import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
+import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, META_PERSONNE, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
 
 export const COLLECTIONS = [
@@ -503,7 +503,11 @@ async function changerDeCompte(uid: string) {
 	await enSilence(async () => {
 		const file = await db.sortie.toArray();
 		const gardees = (await db.meta.toArray()).filter(
-			(m) => propreALAppareil(m.cle) && ![DEJA, CURSEUR].some((p) => m.cle.startsWith(p)) && ![QUAND, LOCAUX].includes(m.cle)
+			(m) =>
+				propreALAppareil(m.cle) &&
+				!META_PERSONNE.includes(m.cle) &&
+				![DEJA, CURSEUR].some((p) => m.cle.startsWith(p)) &&
+				![QUAND, LOCAUX].includes(m.cle)
 		);
 		const actif = (await lireMeta<{ actif?: boolean }>('rappels'))?.actif;
 		for (const t of db.tables) await t.clear();

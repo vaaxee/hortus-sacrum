@@ -71,6 +71,35 @@ test('récollection : choisir son jour, la trouver dans Aujourd’hui, changer l
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
+test('récollection : changer de jour, ou effacer ses réponses, garde celle qui est passée', async ({ page }) => {
+	const erreurs = surveiller(page);
+	await page.clock.setFixedTime(new Date('2027-08-02T09:00:00+02:00'));
+	await page.goto('/recollection');
+	await page.getByLabel('Votre jour').selectOption('18');
+	await expect(page.getByText('mercredi 18 août 2027')).toBeVisible();
+
+	// le 25, on passe au premier samedi
+	await page.clock.setFixedTime(new Date('2027-08-25T09:00:00+02:00'));
+	await page.goto('/recollection');
+	await page.getByLabel('Votre jour').selectOption('1-6');
+	await expect(page.getByText('samedi 4 septembre 2027')).toBeVisible();
+	const encadre = page.locator('aside.proposee h2');
+	await page.goto('/?date=2027-08-18');
+	await expect(encadre).toHaveText('Récollection du mois', { timeout: 60_000 });
+	await page.goto('/?date=2027-09-04');
+	await expect(encadre).toHaveText('Récollection du mois', { timeout: 60_000 });
+
+	// « Effacer mes réponses » ne touche pas à la récollection, qui se règle sur sa page
+	await page.goto('/profil/moi/reponses');
+	await page.getByLabel(/médaille miraculeuse/i).selectOption('oui');
+	await page.getByRole('button', { name: 'Effacer mes réponses' }).click();
+	await page.getByRole('button', { name: 'Effacer', exact: true }).click();
+	await expect(page.getByRole('button', { name: 'Effacer mes réponses' })).toHaveCount(0);
+	await page.goto('/recollection');
+	await expect(page.getByText('samedi 4 septembre 2027')).toBeVisible();
+	expect(erreurs, erreurs.join('\n')).toEqual([]);
+});
+
 test('une heure par année : commencer, s’arrêter, reprendre, finir', async ({ page }, info) => {
 	const erreurs = surveiller(page);
 	await page.clock.setFixedTime(new Date('2027-08-18T09:10:00+02:00'));
@@ -79,7 +108,11 @@ test('une heure par année : commencer, s’arrêter, reprendre, finir', async (
 	await page.getByLabel('Votre date de naissance').fill('1950-08-15');
 	await page.getByLabel('Votre date de naissance').blur();
 	await expect(page.getByText('77 années')).toBeVisible();
+	// commencé la veille de l'anniversaire : une année de moins
+	await page.getByLabel('Commencement').fill('2027-08-14T08:00');
+	await expect(page.getByText('76 années')).toBeVisible();
 	await page.getByLabel('Commencement').fill('2027-08-18T08:00');
+	await expect(page.getByText('77 années')).toBeVisible();
 	await page.getByRole('button', { name: 'Commencer' }).click();
 	await expect(page.getByRole('heading', { name: '2e année de votre vie' })).toBeVisible();
 	await expect(page.getByText('offrez ensemble les années 15 à 22')).toBeVisible();

@@ -49,11 +49,12 @@
 	const enfance = $derived(morceau('Excepté que, dans les jours', 'Si vos années passent'));
 	const gloire = $derived(morceau('Si vos années passent', 'Vous pourrez faire cet exercice'));
 
-	const annees = $derived(anneesVecues(naissance.v, jourCourant.date));
 	const deuxChiffres = (n: number) => String(n).padStart(2, '0');
 	const local = (d: Date) =>
 		`${d.getFullYear()}-${deuxChiffres(d.getMonth() + 1)}-${deuxChiffres(d.getDate())}T${deuxChiffres(d.getHours())}:${deuxChiffres(d.getMinutes())}`;
 	let debut = $state(local(new Date()));
+	/** Années vécues au jour où l'exercice commence, qui n'est pas toujours aujourd'hui. */
+	const annees = $derived(anneesVecues(naissance.v, debut.slice(0, 10)));
 	let coucher = $state('22:00');
 	let lever = $state('06:00');
 	let arreter = $state(false);
@@ -102,7 +103,9 @@
 				<span>Votre date de naissance</span>
 				<input type="date" value={naissance.v ?? ''} max={jourCourant.date} onchange={(x) => garderNaissance(x.currentTarget.value)} />
 			</label>
-			<p class="aide">Elle reste sur cet appareil : ni dans votre compte, ni dans la copie de sauvegarde.</p>
+			<p class="aide">
+				Elle reste sur cet appareil : ni dans votre compte, ni dans la copie de sauvegarde. Elle s’efface si vous y ouvrez un autre compte.
+			</p>
 			<label><span>Commencement</span><input type="datetime-local" bind:value={debut} /></label>
 			<div class="deux">
 				<label><span>Coucher</span><input type="time" bind:value={coucher} /></label>

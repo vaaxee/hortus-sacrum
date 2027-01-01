@@ -31,7 +31,7 @@ Durée : mots / 120 (`durees.ts`) ; saint Ignace : une heure par exercice (annot
 ## 3. Éditions trouvées
 
 - Saint Ignace, *Exercices spirituels*, annotés par le P. Roothaan, traduits sur l'espagnol par le P. Jennesseaux, 17e éd.,
-  Paris, J. de Gigord, 1913 : <https://archive.org/details/exercicesspirit00igna> (page 244 = vue n286). Texte du saint en
+  Paris, J. de Gigord, 1913 : <https://archive.org/details/exercicesspirit00igna> (page 244 = vue n269). Texte du saint en
   grand corps, notes en petit : ne transcrire que le texte. Autre édition, sans ces notes : Debuchy, Lethielleux,
   1910 (`exercicesspiritu00igna`), utile pour la double lecture seulement (autre traduction).
 - Gautrelet, *Le premier vendredi de chaque mois*, Lyon et Paris, Périsse, 1855 (bibliotheque-catholique.com,
@@ -48,7 +48,11 @@ Durée : mots / 120 (`durees.ts`) ; saint Ignace : une heure par exercice (annot
 - Cadre : `chaignon:retraite-du-mois`, copie de `L:140` ; `recollection.test.ts` vérifie que les deux textes sont identiques.
 - `/recollection` (Profil, « Mes prières ») : jour, un ou deux jours, prochaine date, tableau des douze mois.
 - `/recollection/heures` (`recollection-heures.ts`) : une heure par année. Naissance et exercice dans `META_APPAREIL` : ni compte, ni
-  copie de sauvegarde. Enfance : sept ans, choix de l'app, le livre ne donnant pas de nombre.
+  copie de sauvegarde ; effacés quand un autre compte s'ouvre sur l'appareil (`META_PERSONNE`). Les années se comptent au jour du
+  commencement. Enfance : sept ans, choix de l'app, le livre ne donnant pas de nombre.
+- Changer de jour, de durée ou d'exercice ne vaut que pour la suite : la réponse garde celles d'avant (`Reponse.avant`, douze au plus, une
+  par jour), et un jour passé garde sa récollection. Une réponse redite sans changement garde sa date. « Effacer mes réponses » ne touche
+  pas à la récollection, qui se règle sur sa page.
 
 ## 5. Unicité
 

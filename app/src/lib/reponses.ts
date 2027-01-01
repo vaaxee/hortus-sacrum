@@ -6,7 +6,7 @@
  */
 import { iso } from './calendrier.ts';
 import { db } from './db.ts';
-import { avecRecollection } from './recollection.ts';
+import { avecRecollection, estDeLaRecollection } from './recollection.ts';
 
 export const META_REPONSES = 'profil-reponses';
 
@@ -15,7 +15,10 @@ export interface Reponse {
 	v: string;
 	/** Instant de la réponse (ISO) : départage deux appareils, et borne les jours où elle vaut. */
 	le: string;
+	/** Récollection : ce qui valait avant, du plus récent au plus ancien. Un jour passé garde ainsi la sienne. */
+	avant?: Dite[];
 }
+type Dite = { v: string; le: string };
 
 export interface ProfilReponses {
 	/** Dernière écriture (synchronisation : le plus récent l'emporte). */
@@ -33,7 +36,10 @@ export interface ProfilReponses {
  */
 export function reponsesDu(p: ProfilReponses | undefined | null, date: string): Record<string, string> | undefined {
 	const out: Record<string, string> = {};
-	for (const [k, r] of Object.entries(p?.reponses ?? {})) if (r?.v && jourDe(r.le) <= date) out[k] = r.v;
+	for (const [k, r] of Object.entries(p?.reponses ?? {})) {
+		const v = r && [r, ...(r.avant ?? [])].find((x) => jourDe(x.le) <= date)?.v;
+		if (v) out[k] = v;
+	}
 	return Object.keys(out).length ? avecRecollection(date, out) : undefined;
 }
 
@@ -43,6 +49,22 @@ function jourDe(le: string): string {
 	return Number.isNaN(d.getTime()) ? '' : iso(d);
 }
 
+const AVANT = 12;
+/** Une réponse et celles d'avant elle : une par jour (la dernière du jour), sans répétition, douze au plus. */
+function enFile(dites: Dite[]): Reponse {
+	const [tete, ...reste] = [...dites].sort((a, b) => instant(b.le) - instant(a.le)).map(({ v, le }) => ({ v, le }));
+	const avant: Dite[] = [];
+	let jour = jourDe(tete.le);
+	for (const x of reste) {
+		if (jourDe(x.le) === jour) continue;
+		jour = jourDe(x.le);
+		const dernier = avant.at(-1);
+		if (dernier?.v === x.v) dernier.le = x.le;
+		else avant.push(x);
+	}
+	return { ...tete, ...(avant.length && { avant: avant.slice(0, AVANT) }) };
+}
+
 /**
  * Deux jeux de réponses (cet appareil et le compte) réunis réponse par réponse : la plus récente l'emporte. Une réponse
  * effacée garde sa date avec une valeur vide, pour l'emporter sur une plus ancienne.
@@ -50,7 +72,11 @@ function jourDe(le: string): string {
 export function fusionnerReponses(a: ProfilReponses | undefined, b: ProfilReponses | undefined): ProfilReponses | undefined {
 	if (!a || !b) return a ?? b;
 	const reponses: Record<string, Reponse> = { ...a.reponses };
-	for (const [k, r] of Object.entries(b.reponses ?? {})) if (!reponses[k] || instant(r.le) > instant(reponses[k].le)) reponses[k] = r;
+	for (const [k, r] of Object.entries(b.reponses ?? {})) {
+		const ici = reponses[k];
+		if (ici && estDeLaRecollection(k)) reponses[k] = enFile([ici, r, ...(ici.avant ?? []), ...(r.avant ?? [])]);
+		else if (!ici || instant(r.le) > instant(ici.le)) reponses[k] = r;
+	}
 	const recent = instant(a.date) >= instant(b.date) ? a : b;
 	const etape = Math.max(a.etape ?? 0, b.etape ?? 0);
 	return { date: recent.date, ...((a.vu || b.vu) && { vu: true }), ...(etape && { etape }), reponses };
@@ -61,13 +87,17 @@ export async function lireReponses(): Promise<ProfilReponses | undefined> {
 	return (await db.meta.get(META_REPONSES))?.valeur as ProfilReponses | undefined;
 }
 
-/** Enregistre une réponse aussitôt ; `null` l'efface (« non renseigné »). Les écritures se suivent, sans s'écraser. */
+/** Enregistre une réponse aussitôt ; `null` l'efface (« non renseigné ») ; inchangée, elle garde sa date. Les écritures se suivent, sans s'écraser. */
 let file: Promise<unknown> = Promise.resolve();
 export function repondre(cle: string, v: string | null, maintenant = new Date()): Promise<void> {
 	const suite = file.then(async () => {
 		const p = await lireReponses();
+		const avant = p?.reponses?.[cle];
+		if ((avant?.v ?? '') === (v ?? '')) return;
 		const le = maintenant.toISOString();
-		await db.meta.put({ cle: META_REPONSES, valeur: { ...p, date: le, reponses: { ...p?.reponses, [cle]: { v: v ?? '', le } } } });
+		const neuve = { v: v ?? '', le };
+		const dite = avant && estDeLaRecollection(cle) ? enFile([neuve, avant, ...(avant.avant ?? [])]) : neuve;
+		await db.meta.put({ cle: META_REPONSES, valeur: { ...p, date: le, reponses: { ...p?.reponses, [cle]: dite } } });
 	});
 	file = suite.catch(() => {});
 	return suite;
