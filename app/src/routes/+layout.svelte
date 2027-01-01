@@ -46,6 +46,8 @@
 				console.error('textes', e);
 			}
 		);
+	/** La page demandée est à l'écran. */
+	const montree = $derived(pret && (suite === 'la' || sansLaSuite(page.url.pathname)));
 	// livret non reçu au lancement : tout est à reprendre du début
 	const reessayer = () => (erreur ? location.reload() : void demanderLaSuite());
 	let nouvelleVersion = $state(false);
@@ -129,6 +131,8 @@
 		installerHorsLigne(new Promise<void>((r) => (ouvrir = r))).catch((e) => console.error('hors ligne', e));
 		try {
 			await amorcer();
+			// déjà servi, l'appareil n'attend rien : d'éventuelles nouveautés arrivent ensuite, sous ses yeux
+			if (await toutEstLa()) suite = 'la';
 			// le compte et la synchronisation ne retiennent jamais l'ouverture : sans réseau, la session Supabase peut
 			// attendre jusqu'à 30 s le serveur ; la prière, elle, est déjà sur l'appareil
 			initialiserCompte().catch((e) => console.error('compte', e));
@@ -190,7 +194,7 @@
 				</p>
 			{/if}
 			{#if pret && page.url.pathname === '/'}<AvisRappels />{/if}
-			{#if pret && (suite === 'la' || sansLaSuite(page.url.pathname))}{@render children()}
+			{#if montree}{@render children()}
 			{:else if pret && suite === 'manque'}
 				<PasEncoreLa quoi="Une partie des prières" {reessayer} />
 			{:else if pret}<p class="page suite" role="status">Les prières arrivent…</p>{/if}
@@ -210,7 +214,8 @@
 		</div>
 	{/if}
 
-	<BarreDuBas {onglets} {actif} {pret} />
+	<!-- l'avancée du jour se calcule après l'affichage de la page, pour ne pas lui prendre ses premiers gestes -->
+	<BarreDuBas {onglets} {actif} pret={montree} />
 </div>
 
 <style>
