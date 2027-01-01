@@ -30,8 +30,9 @@ Le latin est juste pour les 15 : vu sur l'image, *Missale Romanum*, Benziger, 19
 | `Tempora/Pasc6-5` | Vendredi après l’octave de l’Ascension | « Exáudi, Dómine, vocem meam, qua clamávi… » | « Hommes de Galilée, pourquoi restez-vous à… » | « Écoutez, Seigneur, ma voix quand je… » | 442 | 5 |
 | `Tempora/Pasc6-6` | Vigile de la Pentecôte | « Cum sanctificátus fúero in vobis, congregábo… » | « Écoutez, Seigneur, ma voix quand je… » | « Quand j'aurai fait éclater ma sainteté… » | 447 | 6 |
 
-(*) Saint Antoine : ce missel imprime encore « Os justi ». Il est Docteur depuis 1946 (note du fichier de DO), donc « In médio » en 1954. Le
-nom affiché dit encore « Confesseur » sans « Docteur » : signalé, non changé.
+(*) Saint Antoine : ce missel imprime encore « Os justi ». Il est Docteur depuis 1946 (note du fichier de DO), donc « In médio » en 1954.
+Vu sur l'image : *Carmelite Daily Missal*, 1953, p. 1089, « S. Anthony of Padua, Conf. and Doct. […] Mass In médio, from the Common of
+Doctors » (archive.org `carmelite-daily-missal-1953`, n1133).
 
 Vendredi après l'octave de l'Ascension : « dicitur Missa Dominicæ præcedentis ». Vigile de la Pentecôte : l'Introït est celui des messes
 privées ; la fonction solennelle n'en a pas.
@@ -56,10 +57,21 @@ La même règle le trouve, au fichier où le latin est écrit.
 
 Saint Damase (11 décembre) reprend le français de son propre fichier (« conduis mes agneaux, conduis mes brebis »), même passage.
 
-## Coquilles
+## Titre de saint Antoine de Padoue
 
-« Quand j'aura fait » → « Quand j'aurai fait » (vigile de la Pentecôte) ; « ô Très-Haut.. » → un seul point (`COQUILLES_INTROIT`). À
-l'affichage, « V. » en tête est ôté comme « v. », et une référence vide n'est plus montrée (`introitVersCorps`).
+Le titre latin de DO porte « Confessoris et Ecclesiæ Doctoris » en 1954, le titre français « Confesseur » seul. Il est maintenant « S. Antoine
+de Padoue, Confesseur et Docteur de l’Église » (`engine/hebdo/names.py` ; 5 jours). Les titres de tous les offices des six années ont été
+comparés au latin : aucun autre Docteur ne manquait de son titre. Un essai le garde (`test_docteurs_de_1954`).
+
+## Coquilles de DO corrigées (`COQUILLES_INTROIT`)
+
+- « ô Très-Haut.. » → « ô Très-Haut. » : vingt fichiers français de DO (`missa/Francais/Sancti/01-27`, `05-02`, `12-07`…) donnent ce verset avec
+  un seul point ; seul `horas/Francais/Commune/C4a` en a deux.
+- « Quand j'aura fait éclater » → « Quand j'aurai fait éclater » (`missa/Francais/Tempora/Pasc6-6r`) : faute de conjugaison évidente, la phrase
+  est à la première personne (« je vous rassemblerai… ») et rend « Cum sanctificátus fúero ». Aucune édition imprimée de cette traduction n'a
+  été vue.
+
+À l'affichage, « V. » en tête est ôté comme « v. », et une référence vide n'est plus montrée (`introitVersCorps`).
 
 ## Toléré
 
