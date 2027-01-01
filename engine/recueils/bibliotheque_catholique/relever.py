@@ -154,7 +154,7 @@ index, a_voir = {}, [PDFS]
 while a_voir:
     d = a_voir.pop()
     for h, date, taille in re.findall(
-            r'<td><a href="([^"?][^"]*)">[^<]*</a>\s*</td><td[^>]*>\s*([\d: -]*?)\s*</td><td[^>]*>\s*(\S+)\s*</td>', lire(d) or ''):
+            r'<td><a href="([^"?][^"]*)">[^<]*</a>\s*</td><td[^>]*>\s*([\d: -]*?)\s*</td><td[^>]*>\s*([^\s<]+)\s*</td>', lire(d) or ''):
         h = html.unescape(h)
         if h.startswith('/'):
             continue
@@ -165,23 +165,23 @@ while a_voir:
             index[cle(u)] = {'url': u, 'date': date, 'taille': taille}
 print('fichiers dans l\'index :', len(index), flush=True)
 
-par_nom = {}
-for k in index:
-    par_nom.setdefault(k.rsplit('/', 1)[1], []).append(k)
 utilises = set()
 for b in livres.values():
-    k = cle(b['pdf']) if b['pdf'] else ''
+    k = cle(b['pdf']).replace('http://', 'https://') if b['pdf'] else ''
     i = index.get(k)
     b['taille'] = i['taille'] if i else ''
     b['dans_index'] = bool(i)
     if i:
         utilises.add(k)
-reste = [{**index[k]} for k in sorted(index) if k not in utilises]
+# Fichiers déposés sans fiche : livres seulement. « _en_attente » est l'atelier du site (non publié) : compté, pas listé.
+hors = [k for k in sorted(index) if k not in utilises]
+attente = sum('/_en_attente/' in k for k in hors)
+reste = [{**index[k]} for k in hors if k.lower().endswith(('.pdf', '.epub')) and '/_en_attente/' not in k]
 res = {'releve': time.strftime('%Y-%m-%d'), 'bilan': {
     'fiches_du_plan': len(plan), 'pages_de_liste': pages_vues, 'livres': len(livres),
     'livres_hors_plan': sum(k not in plan for k in livres), 'fiches_du_plan_non_lues': [u for k, u in plan.items() if k not in livres],
     'livres_sans_pdf': sum(not b['pdf'] for b in livres.values()), 'pages_sans_liste': sans_liste,
-    'fichiers_index': len(index), 'fichiers_sans_fiche': len(reste)},
+    'fichiers_index': len(index), 'livres_sans_fiche': len(reste), 'fichiers_en_attente_non_listes': attente},
     'livres': sorted(livres.values(), key=lambda b: (b['rubrique'], b['auteur'], b['titre'])), 'fichiers_sans_fiche': reste}
 json.dump(res, open(sortie, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(res['bilan'], ensure_ascii=False, indent=1))
