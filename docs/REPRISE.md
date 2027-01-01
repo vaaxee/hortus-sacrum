@@ -718,6 +718,16 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
 - Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
 
+## Mon jardin, la consécration de Montfort d'année en année (1er janv. 2027, branche `claude/jardin-spirale`)
+
+Conception et sources : `docs/conception/JARDIN_SPIRALE_2026-12-31.md`. Page `/jardin`, facultative, absente d'Aujourd'hui, ouverte
+depuis Dévotions et Profil › Moi. Un
+tour dure trois ans (se purifier, s'éclairer, s'unir à Dieu) ; l'année suivante ne s'ouvre que par le geste de la personne, une
+année manquée ne retire rien. Carnet : `meta['jardin']`. À savoir :
+- pour **montrer** des pratiques, lire `lirePratiques()` (`jardin.ts`), non `db.pratiques` : les trente-trois jours de
+  Montfort y suivent la date de la personne. Sans date, la liste est celle de la base ;
+- reste à choisir les lectures des tours 2 et 3.
+
 ## Profil en trois portes, « Mon année de prière » (1er janv. 2027, branche `claude/profil-statistiques`)
 
 - `/profil` : trois arches (Moi, Mes prières, L'application), une page par réglage ; les anciens liens y mènent. `/historique` devient
