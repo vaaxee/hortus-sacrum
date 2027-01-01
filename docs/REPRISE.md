@@ -457,6 +457,7 @@ l'autre (`app/src/lib/intentions.ts`, `MesIntentions.svelte`).
 
 Choix 7 A de la mission 14. Les jours où Hamon ouvre la page Méditation, deux volets repliés : « L'oraison de demain » à la fin de la
 prière du soir (le sommaire, que Hamon destine à la veille), « Bouquet spirituel de l'oraison » à l'Angélus.
+- **Éteint d'office** : une case au bas de la méditation de Hamon le demande (`oraison-preparee`, gardée dans le compte).
 - Mots du livre, sans rien d'ajouté (`app/src/lib/oraison.ts`) ; le bouquet est la fin du sommaire, en phrase entière.
 - **Annexe d'écran** (`OraisonPreparee.svelte`) : ni ligne, ni case, ni durée ; `programme.json` et `journee()` ne changent pas.
   Rien ne paraît si la méditation est retirée du programme, si Hamon est masqué, ou si un livre de mois ou Chaignon passe d'abord.

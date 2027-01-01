@@ -6,6 +6,24 @@ import { anneeLiturgique, iso, jourDu } from './calendrier.ts';
 import { chargerRecueil, choisirAvecMois, recueilDuMois, moisDuLivre, type EntreeRecueil, type Recueil } from './meditations.ts';
 import { avecSurcharges, recueilDuMoisPerso, recueilsMasques, recueilsPerso, toutesLesMeditations } from './recueils-perso.ts';
 
+const CLE = 'oraison-preparee';
+/** L'oraison à la prière du soir et à l'Angélus : seulement si on l'a demandé (case au bas de la page Méditation). */
+export function oraisonPreparee(): boolean {
+	try {
+		return localStorage.getItem(CLE) === 'oui';
+	} catch {
+		return false;
+	}
+}
+export function reglerOraisonPreparee(oui: boolean): void {
+	try {
+		if (oui) localStorage.setItem(CLE, 'oui');
+		else localStorage.removeItem(CLE);
+	} catch {
+		/* stockage indisponible */
+	}
+}
+
 export const lendemainDe = (date: string) => iso(new Date(new Date(date + 'T12:00:00').getTime() + 864e5));
 
 /** La phrase du bouquet spirituel, jusqu'à la fin du sommaire ; le sommaire entier quand le livre n'en nomme pas. */

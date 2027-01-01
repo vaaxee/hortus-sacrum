@@ -25,8 +25,22 @@ test('sommaire du dimanche le samedi soir, bouquet à l’Angélus', async ({ pa
 	const attendu = (await titre.textContent())!.trim();
 	const sommaire = (await page.locator('details.sommaire .lecture').textContent())!.replace(/\s+/g, ' ').trim();
 
-	await page.goto(`${SOIR}?date=2027-01-09`);
+	// éteinte d'office : rien de plus le soir, tant qu'on ne l'a pas demandé
 	const oraison = page.locator('.oraison');
+	await page.goto(`${SOIR}?date=2027-01-09`);
+	await expect(page.locator('.toucher')).toBeVisible({ timeout: 60_000 });
+	await page.waitForTimeout(1500);
+	await expect(oraison).toHaveCount(0);
+	await page.goto('/meditation?date=2027-01-10');
+	const demande = page.getByRole('checkbox', { name: /Me donner ce sommaire la veille/ });
+	await expect(demande).not.toBeChecked({ timeout: 60_000 });
+	await demande.check();
+	if (process.env.CAPTURES) {
+		await demande.scrollIntoViewIfNeeded();
+		await page.screenshot({ path: `${process.env.CAPTURES}/${info.project.name}-oraison-demande.png` });
+	}
+
+	await page.goto(`${SOIR}?date=2027-01-09`);
 	await expect(oraison).toBeVisible({ timeout: 60_000 });
 	await expect(oraison.locator('.lecture')).toHaveCount(0);
 	await oraison.getByText('L’oraison de demain').click();
@@ -45,6 +59,13 @@ test('sommaire du dimanche le samedi soir, bouquet à l’Angélus', async ({ pa
 
 	// mars : le mois de saint Joseph ouvre la page Méditation
 	await page.goto(`${ANGELUS}?date=2027-03-10`);
+	await expect(page.locator('.toucher')).toBeVisible({ timeout: 60_000 });
+	await page.waitForTimeout(1500);
+	await expect(oraison).toHaveCount(0);
+	// décochée : plus rien
+	await page.goto('/meditation?date=2027-01-10');
+	await demande.uncheck({ timeout: 60_000 });
+	await page.goto(`${SOIR}?date=2027-01-09`);
 	await expect(page.locator('.toucher')).toBeVisible({ timeout: 60_000 });
 	await page.waitForTimeout(1500);
 	await expect(oraison).toHaveCount(0);
