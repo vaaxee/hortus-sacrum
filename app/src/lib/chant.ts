@@ -16,6 +16,8 @@ export interface Piece {
 	page: string;
 	/** Feuillet ajouté au livre par l'éditeur pour une fête plus récente. */
 	ajout?: string;
+	/** `false` : notes seules, sans les signes de Solesmes (droits du livre incertains). */
+	signes?: false;
 	/** Notation GABC : l'antienne, l'alléluia du temps pascal (à part), le verset et le Gloria. */
 	gabc: string;
 	tp?: string;
@@ -63,7 +65,7 @@ function composer(c: Chant, id: string, pascal: boolean, ecart: [string, string]
 	const page = piece.page && `${piece.page.includes('-') ? 'pages' : 'page'} ${piece.page}`;
 	return {
 		piece,
-		source: [c.livres[piece.livre], piece.ajout, page].filter(Boolean).join(', '),
+		source: [c.livres[piece.livre], piece.ajout, page, piece.signes === false && 'notes seules, sans signes'].filter(Boolean).join(', '),
 		gabc: `mode:${piece.mode};\n%%\n${[piece.gabc, pascal && piece.tp, piece.suite].filter(Boolean).join(' ')}`,
 		ecart
 	};

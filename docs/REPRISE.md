@@ -721,8 +721,11 @@ Choix de l'utilisateur : l'Introït du jour et les quatre antiennes à la Sainte
   dessine avec `exsurge-ts` (`app/src/lib/Partition.svelte`) ; rien ne se charge avant l'appui, tout est gardé pour le hors-ligne.
 - **Premier lot** : 105 Introïts et 4 antiennes, 850 jours sur 2 191 de 2025 à 2031, 288 dimanches sur 313 ; tous les dimanches du Temps y sont.
   Les 25 autres sont des fêtes tombées un dimanche (Apôtres, Assomption, Toussaint, Maternité…).
-- **Second lot** : environ 88 Introïts (grandes fêtes de la Sainte Vierge et du Sacré-Cœur, Toussaint, Apôtres, communs des saints), voir `A_FOURNIR.md`. Ajouter une pièce : la comparer à l'image,
-  remplir `releve.json` et `choix.json`, relancer le script, puis `chant.test.ts`.
+- **Second lot** (branche `claude/chant-gregorien-lot2`) : 78 Introïts de plus (grandes fêtes, Apôtres, communs) ; 2 156 jours sur
+  2 179 ont leur partition. Dix pièces, lues dans un livre aux droits incertains, sont en notes seules. L'alléluia du temps pascal
+  absent d'une page est contrôlé sur la table de 1908, p. 120*. Ajouter une pièce : la comparer à l'image, remplir `releve.json` et
+  `choix.json`, relancer le script, puis `chant.test.ts`. Ce qui manque : `A_FOURNIR.md`.
+- Trois versets collés à leur référence (2 juin, français de quelques jours) se lisent de nouveau en entier.
 - Huit coquilles de Divinum Officium trouvées en comparant les paroles sont corrigées dans `COQUILLES_INTROIT`.
 Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`, `app/tests/e2e/partition.spec.ts`.
 

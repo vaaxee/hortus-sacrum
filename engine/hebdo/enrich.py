@@ -94,6 +94,8 @@ INTROITS_SAMEDI_FR = {
 # Sainte Famille, p. 46 ; S. Boniface (5 juin), p. 607 ; Notre-Dame du Mont-Carmel (16 juillet), p. 663 ; et, dans le
 # verset du psaume, dimanche de la Passion, p. 136 ; 2e dimanche après la Pentecôte, p. 400 ; les sept Frères martyrs
 # (10 juillet), p. 656 ; S. Camille (18 juillet), p. 664 ; 14e dimanche après la Pentecôte, p. 420 (un « V. » de trop).
+# Les trois dernières : le début du verset, collé à sa référence, ne se lisait pas (2 juin : même Introït, 22 juin du
+# Missel de 1939).
 COQUILLES_INTROIT = {
     "fasssent": "fassent",
     "qui tácitis verbum": "qui fácitis verbum",
@@ -110,6 +112,9 @@ COQUILLES_INTROIT = {
     "ex hoc nunc, ei usque": "ex hoc nunc, et usque",
     "in dic mala": "in die mala",
     "V. Quam dilécta tabernácula": "Quam dilécta tabernácula",
+    "!Ps 33:2 Benedícam Dóminum\nin omni": "!Ps 33:2\nBenedícam Dóminum in omni",
+    "!Ps 33:2 Je bénirai": "!Ps 33:2\nJe bénirai",
+    "!Ps 66:2. Que Dieu": "!Ps 66:2.\nQue Dieu",
 }
 
 
@@ -156,10 +161,11 @@ def office_incipit(office_name: str, path: str, d: dt.date) -> str | None:
     return inc
 
 
-def corrige_introit(l: str) -> str:
+def corrige_introit(lignes: list[str]) -> list[str]:
+    texte = "\n".join(lignes)
     for faux, juste in COQUILLES_INTROIT.items():
-        l = l.replace(faux, juste)
-    return l
+        texte = texte.replace(faux, juste)
+    return texte.split("\n")
 
 
 def office_introit(office_name: str, path: str, d: dt.date, tempora: str | None) -> dict | None:
@@ -182,7 +188,7 @@ def office_introit(office_name: str, path: str, d: dt.date, tempora: str | None)
     # est écrit, sinon rien (docs/audits/INTROITS_DEUX_LANGUES_2027-01-01.md)
     if passage(fr) != passage(la):
         fr = do.missa("Francais", ecrit[-1], "Introitus")
-    return {"la": [corrige_introit(l) for l in la], "fr": [corrige_introit(l) for l in fr] if fr else None}
+    return {"la": corrige_introit(la), "fr": corrige_introit(fr) if fr else None}
 
 
 def norm(s: str) -> str:

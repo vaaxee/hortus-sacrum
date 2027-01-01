@@ -89,6 +89,11 @@ def corrige(gabc: str, edits: list[dict], ref: str) -> str:
     return gabc
 
 
+def sans_signes(gabc: str) -> str:
+    """Les notes seules : sans point, épisème ni ictus (droits du livre incertains : SOURCES_UTILISEES.md)."""
+    return re.sub(r"\([^)]*\)", lambda m: re.sub(r"_\[[^]]*\]|[._']", "", m[0]), gabc)
+
+
 def sans_parentheses(s: str) -> str:
     return re.sub(r"\([^)]*\)", "", s)
 
@@ -105,10 +110,12 @@ def main() -> None:
         g = re.sub(r"\((,|)\)\s*\* ?(?=\w)", r"*(\1) ", g)
         g = re.sub(r"\)\s*\* ?(?=\w)", ") *() ", g)
         g = re.sub(r"\s+", " ", g.replace("(z)", "")).strip()
+        if r.get("signes") is False:
+            g = sans_signes(g)
         d = decouper(g) if r["genre"] == "introit" else {"antienne": g, "tp": None, "suite": ""}
         parts[cle] = d
         pieces[cle] = {"incipit": " ".join(mots(paroles(d["antienne"]))[:4]), "mode": b["mode"], "livre": r["livre"], "page": r["page"],
-                       **({"ajout": r["ajout"]} if r.get("ajout") else {}), "gabc": d["antienne"],
+                       **({"ajout": r["ajout"]} if r.get("ajout") else {}), **({"signes": False} if r.get("signes") is False else {}), "gabc": d["antienne"],
                        **({"tp": d["tp"]} if d["tp"] else {}), **({"suite": d["suite"]} if d["suite"] else {})}
     introits = {}
     for c in choix["introits"]:

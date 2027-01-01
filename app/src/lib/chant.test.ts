@@ -43,6 +43,9 @@ describe('partitions (data/chant/chant.json)', () => {
 			expect(chant.livres).toHaveProperty(p.livre);
 			expect(p.page || p.ajout).toBeTruthy();
 			expect(p.gabc).toMatch(/^\((c|f)b?\d\) /);
+			// ce livre-là a des droits incertains : ses notes, jamais ses signes
+			expect([p.incipit, p.signes === false]).toEqual([p.incipit, p.livre === 'lu1949']);
+			if (p.signes === false) expect([p.gabc, p.tp, p.suite].join(' ')).not.toMatch(/\([^)]*[._'][^)]*\)/);
 		}
 	});
 
@@ -65,7 +68,7 @@ describe('partitions (data/chant/chant.json)', () => {
 			const sansAlleluia = (s: string) => s.replace(/alleluia/g, '');
 			expect([j.date, sansAlleluia(norme(chantee + ' ' + suite[0]))]).toEqual([j.date, sansAlleluia(attendu)]);
 		}
-		expect(vus).toBeGreaterThan(800);
+		expect(vus).toBeGreaterThan(2000);
 	});
 
 	it('tous les dimanches du Temps ont leur partition', () => {

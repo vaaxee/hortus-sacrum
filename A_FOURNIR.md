@@ -589,9 +589,11 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   (canonisé en 1954). Cherché : GregoBase, *Graduale* de 1908, *Liber usualis* vers 1949. Piste : feuillets Desclée de 1954-1955.
 - **Vigile de la Pentecôte**, « Cum sanctificátus fúero » : la messe de la vigile n'a pas de partition au *Graduale* de 1908 avec ce
   texte entier ; à revoir sur un *Graduale* des années 1930-1950.
-- **Restent à relire sur le livre** (les notes existent) : environ 88 Introïts : l'Immaculée Conception, l'Annonciation, le Sacré-Cœur, le
-  Précieux Sang, l'Assomption (« Signum magnum », texte de 1950), le Cœur Immaculé de Marie, la Maternité, la Toussaint, les Apôtres,
-  et les communs des saints. Ces jours-là, l'app ne montre pas le bouton « Partition ».
+- **Cœur Immaculé de Marie** (22 août), « Adeámus cum fidúcia » : l'antienne est au *Liber usualis* (Marie Médiatrice), mais avec
+  un autre psaume. Le verset « Eructávit » de la fête, noté, est à trouver dans un livre de 1945 à 1954.
+- **Signes de Solesmes** de dix Introïts (Assomption, Sacré-Cœur, saints papes, patronage de S. Joseph…) : l'app montre les notes
+  seules, faute d'un livre dont les droits soient sûrs. Piste : feuillets Desclée datés, ou l'avis de l'éditeur.
+- Les jours sans partition (Marie Reine, S. Pie X, vigile de la Pentecôte, Cœur Immaculé : 23 sur 2 179 de 2025 à 2031), l'app ne montre pas le bouton « Partition ».
 
 ## Chapelet de chaque jour : méditations manquantes (31 déc. 2026)
 
