@@ -28,6 +28,8 @@ export const META_LIVRAISON = [
 	'amorce',
 	'sources',
 	'revisions',
+	'sources-rangs',
+	'sources-entieres',
 	'roues',
 	'roues-champs',
 	'roues-litanies',
