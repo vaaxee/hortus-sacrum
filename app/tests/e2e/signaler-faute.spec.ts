@@ -25,3 +25,36 @@ test('le passage et la remarque partent, sans rien de la personne ; un échec ga
 	expect(envois[1].entetes.authorization).toBeUndefined();
 	expect(envois[1].entetes.referer).toBeUndefined();
 });
+
+test('ni une prière personnelle, ni un texte que l’on a modifié, ne se signalent', async ({ page }) => {
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await page.goto('/prieres/alcantara1867%3Apour-un-malade');
+	const bouton = page.getByRole('button', { name: 'Signaler une faute' });
+	await expect(bouton).toBeVisible();
+	const changer = (champs: Record<string, unknown>) =>
+		page.evaluate(
+			(champs) =>
+				new Promise<void>((fini, rate) => {
+					const d = indexedDB.open('hebdomada');
+					d.onerror = () => rate(d.error);
+					d.onsuccess = () => {
+						const tx = d.result.transaction('textes', 'readwrite');
+						const s = tx.objectStore('textes');
+						const g = s.get('alcantara1867:pour-un-malade');
+						g.onsuccess = () => {
+							const { original: _, ...livre } = g.result;
+							s.put({ ...livre, original: livre, ...champs });
+						};
+						tx.oncomplete = () => (d.result.close(), fini());
+						tx.onerror = () => rate(tx.error);
+					};
+				}),
+			champs
+		);
+	for (const champs of [{ corps: 'Mes mots à moi' }, { origine: 'personnel', original: undefined }]) {
+		await changer(champs);
+		await page.reload();
+		await expect(page.getByRole('button', { name: 'Mettre à la corbeille' })).toBeVisible();
+		await expect(bouton).toHaveCount(0);
+	}
+});

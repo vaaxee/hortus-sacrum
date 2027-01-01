@@ -302,7 +302,7 @@
 				{#if estModifie(t)}<button onclick={() => restaurerOriginal('textes', id)}>Restaurer l’original</button>{/if}
 				{#if !t.supprimeLe}<button class="danger" onclick={jeter}>Mettre à la corbeille</button>{/if}
 			</div>
-			{#if t.origine !== 'personnel' && !t.supprimeLe}<SignalerFaute {id} titre={t.titre} />{/if}
+			{#if t.origine !== 'personnel' && !estModifie(t) && !t.supprimeLe}<SignalerFaute {id} titre={t.titre} />{/if}
 			{#if voirHistorique}
 				<section class="historique">
 					<h3>Versions précédentes</h3>
