@@ -9,6 +9,8 @@
  */
 import { CLES_DES_SACREMENTS } from './dates-profil.ts';
 import { estModifie, fidele, pareil } from './db.ts';
+import { reunirCombats } from './examen/carnet.ts';
+import { fondre, noteLibre } from './notes-libres.ts';
 import { DEPART, RETIRES } from './seed.ts';
 import type { Base, ElementRoue, Pratique } from './types.ts';
 
@@ -95,6 +97,7 @@ export function adopter(collection: string, local: Ligne | undefined, distant: L
  */
 export function fusionner(collection: string, local: Ligne, distant: Ligne, localPlusRecent: boolean): { garde: Ligne; ecarte?: Ligne } {
 	const [recent, ancien] = localPlusRecent ? [local, distant] : [distant, local];
+	if (collection === 'examens') return { garde: reunirCombats(recent as never, ancien as never) as never };
 	if (collection === 'programme') return { garde: { ...ancien, ...recent } };
 	if (livre(collection, distant) && livre(collection, local) && collection !== 'liste') {
 		const [l, d] = [reecrit(local), reecrit(distant)];
@@ -102,10 +105,9 @@ export function fusionner(collection: string, local: Ligne, distant: Ligne, loca
 		if (!d) return { garde: poser(local, { ...distant, supprimeLe: undefined, ...local }, true) };
 		if (!l) return { garde: poser(completerRoue(distant, local), local, true) };
 	}
-	if (collection === 'notes' && String(local.id).startsWith('note:')) {
-		const [a, b] = [String(distant.corps ?? '').trim(), String(local.corps ?? '').trim()];
-		if (a && b && !a.includes(b)) return { garde: { ...recent, corps: b.includes(a) ? b : `${a}\n\n${b}` } };
-		return { garde: a ? distant : local };
+	if (collection === 'notes' && noteLibre(local.id)) {
+		const corps = fondre(String(distant.corps ?? ''), String(local.corps ?? ''));
+		return { garde: corps === String(distant.corps ?? '').trim() ? distant : { ...recent, corps } };
 	}
 	return pareil(local, distant) ? { garde: distant } : { garde: recent, ecarte: ancien };
 }
