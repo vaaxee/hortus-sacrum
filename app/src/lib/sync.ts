@@ -28,14 +28,16 @@ import { mettreIntentionDeCote, poserIntentionEnAttente, reprendreBrouillons, re
 import { lireIntentions } from './intentions.ts';
 import { habitsActifs } from './habits.ts';
 import { reunirCombats } from './examen/carnet.ts';
+import * as intime from './intime.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
 import { META_ARCHIVE, META_BASCULE } from './programme/bascule.ts';
 import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
 import { amorcer, DEPART, livrerLaSuite, textesEnRoute, toutEstLa } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
+import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './marques-livres.ts';
 import { fusionnerReponses, META_JARDIN, META_REPONSES, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
-import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
+import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, META_PERSONNE, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
 
 export const COLLECTIONS = [
@@ -374,6 +376,9 @@ const PROPRIETAIRE = 'sync-proprietaire';
 const DEJA = 'sync-compte:';
 const CURSEUR = 'sync-curseur:';
 const DE_COTE = 'sync-attente:';
+/** Les réglages que l'app connaissait à la dernière lecture du compte (« sync-cles:<id> »). */
+const CLES = 'sync-cles:';
+const REGLAGES_CONNUS: string[] = [...META_DU_COMPTE, ...Object.keys(LOCAL_DU_COMPTE)];
 
 /** Courriel de la session gardée sur l'appareil : hors ligne, Supabase ne peut pas toujours la rendre. */
 function courrielGarde(): string | undefined {
@@ -505,7 +510,11 @@ async function changerDeCompte(uid: string) {
 	await enSilence(async () => {
 		const file = await db.sortie.toArray();
 		const gardees = (await db.meta.toArray()).filter(
-			(m) => propreALAppareil(m.cle) && ![DEJA, CURSEUR].some((p) => m.cle.startsWith(p)) && ![QUAND, LOCAUX].includes(m.cle)
+			(m) =>
+				propreALAppareil(m.cle) &&
+				!META_PERSONNE.includes(m.cle) &&
+				![DEJA, CURSEUR].some((p) => m.cle.startsWith(p)) &&
+				![QUAND, LOCAUX].includes(m.cle)
 		);
 		const actif = (await lireMeta<{ actif?: boolean }>('rappels'))?.actif;
 		for (const t of db.tables) await t.clear();
@@ -570,12 +579,17 @@ async function executer(s: Session) {
 	try {
 		await rattraper();
 		const p = await proprietaire(uid);
-		if (p && p !== uid) return etatSync.set({ genre: 'choix', courriel });
+		if (p && p !== uid) {
+			// ne passe jamais à un autre compte, quel que soit le choix
+			intime.mettreDeCote(p);
+			return etatSync.set({ genre: 'choix', courriel });
+		}
 		quand = await lireMeta<string>(QUAND);
 		etatSync.set({ genre: 'en_cours', courriel, quand });
 		const entiers = await textesLivres();
 		await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
 		await reprendreDeCote(uid);
+		intime.rendre(uid);
 		await ecarterLivraisons();
 		await releverLocaux();
 		const premiere = !(await lireMeta(DEJA + uid));
@@ -778,11 +792,17 @@ const RECUL = 60_000;
 /**
  * Reçoit ce qui a changé depuis le curseur de ce compte, et l'applique. Renvoie les clés vues. Textes pas `entiers` : ce que le
  * compte dit d'un texte encore en route est laissé, et le curseur n'avance pas ; tout sera relu quand il sera là.
+ *
+ * Une version d'avant ignore les réglages qu'elle ne connaît pas, mais son curseur les dépasse. Quand l'app mise à jour en connaît de
+ * nouveaux, le compte est donc relu depuis le début, une fois, avant le premier envoi : sans cela, la première écriture ici
+ * remplacerait ce qu'un autre appareil y a mis.
  */
 async function recevoir(uid: string, premiere: boolean, entiers: boolean): Promise<Set<string>> {
 	const vus = new Set<string>();
 	const curseur = await lireMeta<string>(CURSEUR + uid);
-	let depuis = new Date(Math.max(0, instant(curseur) - RECUL)).toISOString();
+	const sues = await lireMeta<string[]>(CLES + uid);
+	const nouvelles = REGLAGES_CONNUS.some((k) => !sues?.includes(k));
+	let depuis = new Date(nouvelles ? 0 : Math.max(0, instant(curseur) - RECUL)).toISOString();
 	// pages successives : chacune repart du dernier instant lu, en passant les documents de cet instant déjà reçus ;
 	// un document réécrit pendant la lecture n'en décale donc pas d'autres
 	let passes = 0;
@@ -818,6 +838,7 @@ async function recevoir(uid: string, premiere: boolean, entiers: boolean): Promi
 	if (!entiers) return vus;
 	if (vus.size) await db.meta.put({ cle: CURSEUR + uid, valeur: depuis });
 	else if (!curseur) await db.meta.put({ cle: CURSEUR + uid, valeur: DEPART });
+	if (nouvelles) await db.meta.put({ cle: CLES + uid, valeur: REGLAGES_CONNUS });
 	return vus;
 }
 
@@ -903,6 +924,7 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 	// et qui avait commencé avant les quatre prières seules garde sa liste (seuil.ts)
 	if (id === DEPART_ESSENTIEL) return distant && local === 'praecipua' ? local : distant;
 	if (REPONSES_REUNIES.includes(k)) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
+	if (k === META_MARQUES) return fusionnerMarques(distant as MarquesLivres, local as MarquesLivres);
 	return localPlusRecent ? local : distant;
 }
 
@@ -929,8 +951,14 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 
 			if (r.collection === REGLAGES) {
 				const distant = r.efface ? undefined : r.contenu.valeur;
-				// les réponses du profil et les gestes du jardin se réunissent toujours un à un : deux appareils répondent chacun à leur question
-				if ((premiere || REPONSES_REUNIES.some((x) => r.id === `meta:${x}`)) && a && !a.efface && distant !== undefined) {
+				// les réponses du profil et les gestes du jardin se réunissent toujours un à un (deux appareils répondent chacun à leur
+				// question), et les marque-pages livre par livre
+				if (
+					(premiere || [...REPONSES_REUNIES, META_MARQUES].some((x) => r.id === `meta:${x}`)) &&
+					a &&
+					!a.efface &&
+					distant !== undefined
+				) {
 					const v = fusionnerReglage(r.id, (a.contenu as Ligne).valeur, distant, plusRecent);
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);

@@ -13,6 +13,9 @@ export const META_DU_COMPTE = [
 	'intentions-ecartees',
 	'recueils-masques',
 	'marque-somme',
+	/** Marque-pages de la grande bibliothèque (livres.ts) : réunis livre par livre, le plus récent l'emporte. */
+	'marque-livres',
+	'passage-livre',
 	'programme-v1',
 	/** « Vos réponses » (reponses.ts) : réunies réponse par réponse, la plus récente l'emporte. */
 	'profil-reponses',
@@ -41,8 +44,13 @@ export const META_LIVRAISON = [
 	'roue-chapelets-retiree',
 	'plan-dates-2026-12-28'
 ] as const;
-/** Identité de l'appareil, abonnement aux notifications, état de la synchronisation. */
-export const META_APPAREIL = ['appareil', 'rappels-etat', 'rappels-propose'] as const;
+/**
+ * Identité de l'appareil, abonnement aux notifications, état de la synchronisation ; date de naissance et exercice en heures
+ * de la récollection (recollection-heures.ts) : personnels, ils ne quittent pas l'appareil.
+ */
+export const META_APPAREIL = ['appareil', 'rappels-etat', 'rappels-propose', 'recollection-naissance', 'recollection-heures'] as const;
+/** Propre à une personne : ôté quand un autre compte s'ouvre sur l'appareil (sync.ts). */
+export const META_PERSONNE: readonly string[] = ['recollection-naissance', 'recollection-heures'];
 export const propreALAppareil = (cle: string): boolean => (META_APPAREIL as readonly string[]).includes(cle) || cle.startsWith('sync-');
 
 /** Clés de `localStorage` gardées dans le compte (document « local:<clé> »), avec ce que vaut leur absence. */
@@ -77,7 +85,7 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
 	seuil: null
 };
-/** Clés de `localStorage` sans intérêt au-delà de l'appareil. */
+/** Clés de `localStorage` sans intérêt au-delà de l'appareil, ou trop intimes pour le quitter (intime.ts). */
 export const LOCAL_APPAREIL = [
 	'jour-leve',
 	'jaculatoire-derniere',
@@ -86,6 +94,11 @@ export const LOCAL_APPAREIL = [
 	'langues-depliees',
 	'sync-a-noter',
 	'note-attente:',
+	'marque-attente',
+	'treves',
+	'confession-notes',
+	'confession-derniere',
+	'intime-de-cote:',
 	'intention-attente'
 ] as const;
 

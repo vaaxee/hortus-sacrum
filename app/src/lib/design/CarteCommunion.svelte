@@ -335,7 +335,7 @@
 							<div class="lecture priere">{@html lecturePliee(priere.corps, 'communion')}</div>
 							<p class="a-ces">
 								<span class="pc rub">Aux intentions du jour</span>
-								{[...motifs.map((m) => m.texte), ...miennes.v].join(' ; ')}.
+								{[...motifs.map((m) => m.texte), ...miennes.v].join('\u00a0; ')}.
 							</p>
 							{#if priere.p.texte}
 								<p class="source"><a href="/prieres/{encodeURIComponent(priere.p.texte)}">Le texte entier et sa source</a></p>

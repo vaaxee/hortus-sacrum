@@ -46,7 +46,7 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 - `EntreeProgramme.titres` : `{ quand, titre }[]`, titre de la ligne certains jours (le premier cas valable ; sinon `titre`).
 - `page.propose_dans: 'prog:…'` : page **facultative** (heure sainte du jeudi). Jamais dans `Journee.lignes` : elle est dans
   `Journee.proposees` et s'ouvre par un bouton de sa page hôte. Ni rappel, ni avancement, ni jour manqué ; son unicité avec l'hôte
-  est vérifiée par test (`unicite.test.ts`).
+  est vérifiée par test (`unicite.test.ts`). `"aujourdhui"` au lieu d'un identifiant : un encadré en haut d'Aujourd'hui (récollection du mois).
 - `EntreeProgramme.motif` : descriptif, ne filtre rien. `motif.pourquoi` (et `plan[cle].pourquoi`) : « Pourquoi aujourd'hui ? »,
   cas `{ quand?, dit?, rangs?, valeurs?, ajout?, texte, source }`, **obligatoire** pour toute entrée ou pratique (`pourquoi.test.ts`).
   Phrase courte, en « vous », sans promesse, indulgence ni renvoi interne ; source nommée, ou « choix de l’app » /

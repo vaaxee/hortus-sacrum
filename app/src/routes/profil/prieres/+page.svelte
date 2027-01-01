@@ -25,6 +25,8 @@
 		rangs={[
 			{ href: '/profil/prieres/choisir', titre: 'Choisir mes prières', note: 'le temps de chaque jour, et quoi prier' },
 			{ href: '/programme', titre: 'Régler le programme', note: 'l’ordre, les jours, les heures' },
+			{ href: '/recollection', titre: 'Récollection du mois', note: 'un ou deux jours, si vous le souhaitez' },
+			{ href: '/treve', titre: 'Malade ou en voyage', note: 'quelques jours à l’essentiel' },
 			{
 				href: '/historique',
 				titre: 'Mon année de prière',

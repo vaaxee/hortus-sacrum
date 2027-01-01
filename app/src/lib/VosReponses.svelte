@@ -8,6 +8,7 @@
 	import { estUnChoix } from './choix.ts';
 	import { dateDuProfil } from './dates-profil.ts';
 	import { vivant } from './live.ts';
+	import { estDeLaRecollection } from './recollection.ts';
 	import { lireReponses, repondre, type ProfilReponses } from './reponses.ts';
 	import { choisirReponse as choisir, suiteDesReponses } from './vos-reponses.ts';
 
@@ -16,8 +17,10 @@
 	// la neuvaine du baptême n'est demandée qu'à qui a donné la date de son baptême
 	const bapteme = vivant(() => dateDuProfil('bapteme'), undefined);
 
-	// le temps et les cases de « Choisir mes prières » sont gardés au même endroit, mais se règlent là-haut
-	const deSoi = $derived(Object.entries($profil?.reponses ?? {}).filter(([cle, r]) => r.v && !estUnChoix(cle)));
+	// le temps et les cases de « Choisir mes prières » sont gardés au même endroit, mais se règlent là-haut ; la récollection, sur sa page
+	const deSoi = $derived(
+		Object.entries($profil?.reponses ?? {}).filter(([cle, r]) => r.v && !estUnChoix(cle) && !estDeLaRecollection(cle))
+	);
 	const renseigne = $derived(deSoi.length > 0);
 	let confirmer = $state(false);
 	async function toutEffacer() {

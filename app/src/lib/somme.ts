@@ -77,6 +77,14 @@ export function voisins(index: IndexSomme, ref: string): { avant?: EntreeIndex; 
 	return i < 0 ? {} : { avant: index.articles[i - 1], apres: index.articles[i + 1] };
 }
 
+/** Numéro de question ou d'article en chiffres romains, comme dans le livre (« Question XXIII »). */
+export function romain(n: number): string {
+	const dizaines = ['', 'X', 'XX', 'XXX', 'XL', 'L', 'LX', 'LXX', 'LXXX', 'XC'];
+	const unites = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'];
+	const centaines = Math.floor(n / 100);
+	return 'C'.repeat(centaines) + dizaines[Math.floor(n / 10) % 10] + unites[n % 10];
+}
+
 const caches = new Map<string, Promise<unknown>>();
 function charger<T>(chemin: string, fetchFn: typeof fetch): Promise<T | null> {
 	let p = caches.get(chemin);

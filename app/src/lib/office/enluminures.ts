@@ -9,6 +9,7 @@ import {
 	aTourDeRole,
 	oeuvreDeLHeure,
 	oeuvresDuJour,
+	pourLeBreviaire,
 	sujetsDeLaFete,
 	sujetsDuPassage,
 	sujetsDuTemps,
@@ -140,6 +141,7 @@ export function enluminuresDuJour(
 	heures: { cle: string; texte: string }[],
 	j: JourIllustre
 ): Record<string, Enluminure> {
+	const b = pourLeBreviaire(d);
 	const ouvertures = heures.map((h) => oeuvreDeLHeure(d, breviaire, h.cle, j));
 	const interdites = [oeuvresDuJour(d, j)[0]];
 	const prises = new Map(ouvertures.map((o) => [o, 1]));
@@ -152,9 +154,9 @@ export function enluminuresDuJour(
 				if (!m.partie) return;
 				const texte = m.partie === 'lecons' ? m.texte + '\n\n' + (morceaux[k + 1]?.texte ?? '') : m.texte;
 				const listes = sujetsDeLaPartie(d, breviaire, m.partie, texte, j).map((s) =>
-					aTourDeRole(d, s, j.date, PAS).filter((o) => !ici.has(o))
+					aTourDeRole(b, s, j.date, PAS).filter((o) => !ici.has(o))
 				);
-				if (!listes.some((l) => l.length)) listes.push(aTourDeRole(d, d.enluminures.lecons.defaut, j.date, PAS).filter((o) => !ici.has(o)));
+				if (!listes.some((l) => l.length)) listes.push(aTourDeRole(b, d.enluminures.lecons.defaut, j.date, PAS).filter((o) => !ici.has(o)));
 				// la moins vue de la journée ; à égalité, la mieux placée
 				const vues = (o: Oeuvre) => prises.get(o) ?? 0;
 				const o = listes.flat().reduce<Oeuvre | null>((a, b) => (a && vues(a) <= vues(b) ? a : b), null);
