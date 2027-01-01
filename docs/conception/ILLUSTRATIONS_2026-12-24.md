@@ -208,11 +208,17 @@ tableau fait en France passe avant les autres tableaux.
 **Un sujet qui revient** (octave, temps, dévotion de la semaine, prières) et qui a moins de trois tableaux les alterne, un jour sur
 deux, avec ses autres œuvres : sinon le même tableau resterait huit jours. Le jour même de la fête, c'est toujours le tableau.
 
+**L'Ascension de Gustave Doré** (1879, Petit Palais), ajoutée le même jour sur la réponse de l'utilisateur. Doré était catholique :
+« Je suis catholique, j'ai été baptisé dans l'église catholique », à son ami le chanoine Harford ; obsèques à Sainte-Clotilde,
+Paris, le 25 janvier 1883 (BnF, *Les Essentiels*, « Gustave Doré, peintre religieux » et chronologie). Dans ce même propos, il
+met sa « véritable religion » dans la charité de saint Paul (1 Co 13), et se dit peu attaché aux rites (Jerrold, *Life of
+Gustave Doré*, 1891, ch. XVI). Les marques de pinceau, en haut à gauche, sont sur la toile : rien n'est retouché.
+
 Sujets nouveaux : `carmel`, `emmaus`, `apparitions`, `bon-pasteur`, `saint-basile`, `saint-ignace`, `saint-louis`.
 
 Provenance : Wikimedia Commons en plus des musées, domaine public seulement, jamais un fichier sous licence de photographe.
 Ce serveur refuse depuis le 1er janvier 2027 un robot qui ne donne pas d'adresse de contact : `construire.py` se nomme, ne demande
-qu'une vignette à la fois et s'arrête au refus ; les fichiers déjà livrés ne sont jamais redemandés. Vingt-huit tableaux
+qu'une vignette à la fois et s'arrête au refus ; les fichiers déjà livrés ne sont jamais redemandés. Vingt-neuf tableaux
 n'ont que 960 points de large, ce qui suffit au téléphone.
 
 **Poids** : téléchargement d'avance + 2,3 Mo (petites images, 31,6 → 33,8 Mo) ; grandes, prises une à une quand on les voit,

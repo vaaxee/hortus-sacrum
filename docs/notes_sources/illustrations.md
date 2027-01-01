@@ -624,7 +624,7 @@ gravures, les grisailles, et la gouache de Boucher du Metropolitan (1997.95), qu
 
 ## Tableaux baroques, classiques et romantiques (1er janvier 2027)
 
-75 tableaux choisis sur planche par l'utilisateur, tous du domaine public ; peintres catholiques. Le lien mène à la notice du musée,
+76 tableaux choisis par l'utilisateur (75 sur planche, puis l'Ascension de Doré), tous du domaine public ; peintres catholiques. Le lien mène à la notice du musée,
 ou à la page du fichier sur Wikimedia Commons quand le musée ne donne pas l'image librement.
 
 | Fichier | Titre | Auteur, date | Musée, inventaire | Licence |
@@ -667,6 +667,7 @@ ou à la page du fichier sur Wikimedia Commons quand le musée ne donne pas l'im
 | `saintes-femmes-bouguereau` | Les Saintes Femmes au tombeau | William Bouguereau, 1890 | [Musée royal des Beaux-Arts, Anvers, 1580](https://commons.wikimedia.org/wiki/File:William-Adolphe%20Bouguereau%20%281825-1905%29%20-%20Le%20saintes%20femmes%20au%20tombeau%20%281890%29%20img%202.jpg) | domaine public |
 | `emmaus-velazquez` | Le Souper à Emmaüs | Diego Velázquez, 1622-1623 | [The Metropolitan Museum of Art, New York, 14.40.631](https://www.metmuseum.org/art/collection/search/437871) | domaine public |
 | `thomas-caravage` | L’Incrédulité de saint Thomas | Caravage, v. 1601 | [Palais de Sanssouci, Potsdam, GK I 5438](https://commons.wikimedia.org/wiki/File:Caravaggio%20incredulity.jpg) | domaine public |
+| `ascension-dore` | L’Ascension | Gustave Doré, 1879 | [Petit Palais, Paris, PDUT1438](https://commons.wikimedia.org/wiki/File:Gustave%20Dor%C3%A9%20-%20L%27Ascension%20-%20PDUT1438%20-%20mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg) | domaine public |
 | `pentecote-maino` | La Pentecôte | Juan Bautista Maíno, années 1610 | [Musée du Prado, Madrid, P003018](https://commons.wikimedia.org/wiki/File:Maino%20Pentecost%C3%A9s.%20Lienzo.%20285%20x%20163%20cm.%20Museo%20del%20Prado.jpg) | domaine public |
 | `trinite-ribera` | La Sainte Trinité | José de Ribera, v. 1635 | [Musée du Prado, Madrid, P001069](https://commons.wikimedia.org/wiki/File:Jos%C3%A9%20de%20Ribera%20047.jpg) | domaine public |
 | `hostie-ingres` | La Vierge adorant l’hostie | Jean-Auguste-Dominique Ingres, 1852 | [The Metropolitan Museum of Art, New York, 2005.186](https://www.metmuseum.org/art/collection/search/438434) | domaine public |

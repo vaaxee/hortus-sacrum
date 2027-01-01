@@ -10278,6 +10278,28 @@
       "centre": [10, 30]
     },
     {
+      "id": "ascension-dore",
+      "genre": "tableau",
+      "classique": true,
+      "fr": true,
+      "sujets": ["ascension"],
+      "titre": "L’Ascension",
+      "auteur": "Gustave Doré",
+      "date": "1879",
+      "musee": "Petit Palais, Paris",
+      "inventaire": "PDUT1438",
+      "licence": "domaine public",
+      "page": "https://commons.wikimedia.org/wiki/File:Gustave%20Dor%C3%A9%20-%20L%27Ascension%20-%20PDUT1438%20-%20mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Gustave_Dor%C3%A9_-_L%27Ascension_-_PDUT1438_-_mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg/960px-Gustave_Dor%C3%A9_-_L%27Ascension_-_PDUT1438_-_mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+      "recadrage": [4.5, 2.7, 4.5, 2.8],
+      "l": 506,
+      "h": 840,
+      "couleur": 20.1,
+      "fond": "#655536",
+      "grand": [874, 1450],
+      "centre": [50, 12]
+    },
+    {
       "id": "pentecote-maino",
       "genre": "tableau",
       "classique": true,
