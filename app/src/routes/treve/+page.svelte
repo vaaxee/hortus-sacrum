@@ -56,7 +56,7 @@
 		<Ornement nom="fleuron" />
 		<p class="petit">
 			Pendant ces jours, Aujourd’hui et les rappels ne gardent que les prières principales. Aucun jour n’est compté comme manqué dans vos
-			dévotions. Rien n’est effacé&nbsp;: ensuite, tout revient.
+			dévotions. Rien n’est effacé&nbsp;: ensuite, tout revient. Ce réglage ne quitte pas cet appareil.
 		</p>
 	</div>
 

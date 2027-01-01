@@ -818,5 +818,6 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
     - **Malade ou en voyage.** Page `/treve` (par « Régler le programme ») : du jour choisi à la fin, facultative, Aujourd'hui et les rappels
       reviennent à l'essentiel (`seuilDu` : le choix fait pour un jour passe devant, le choix habituel derrière), et un jour sans coche n'est
-      pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), suivi par le compte ; les trêves passées restent notées.
+      pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), sur l'appareil seulement, ni compte
+      ni sauvegarde, mis de côté si un autre compte s'ouvre ici (`intime.ts`) ; les trêves passées restent notées.
       Ni `journee()` ni une seule ligne du programme ne change.

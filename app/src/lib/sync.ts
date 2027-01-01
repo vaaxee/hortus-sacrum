@@ -27,6 +27,7 @@ import { contenu, db, mettreALaCorbeille, pareil, textesDe, versions } from './d
 import { reprendreBrouillons } from './brouillons.ts';
 import { habitsActifs } from './habits.ts';
 import { reunirCombats } from './examen/carnet.ts';
+import * as intime from './intime.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
 import { META_ARCHIVE, META_BASCULE } from './programme/bascule.ts';
 import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
@@ -547,11 +548,16 @@ async function executer(s: Session) {
 	try {
 		await rattraper();
 		const p = await proprietaire(uid);
-		if (p && p !== uid) return etatSync.set({ genre: 'choix', courriel });
+		if (p && p !== uid) {
+			// ne passe jamais à un autre compte, quel que soit le choix
+			intime.mettreDeCote(p);
+			return etatSync.set({ genre: 'choix', courriel });
+		}
 		quand = await lireMeta<string>(QUAND);
 		etatSync.set({ genre: 'en_cours', courriel, quand });
 		await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
 		await reprendreDeCote(uid);
+		intime.rendre(uid);
 		await ecarterLivraisons();
 		await releverLocaux();
 		const premiere = !(await lireMeta(DEJA + uid));
