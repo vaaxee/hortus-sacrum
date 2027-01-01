@@ -154,7 +154,8 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - **Chapelet de chaque jour** (1er janv. 2027, branche `claude/chapelet-du-jour`) : réglage « Méditer selon le temps et le jour » sur la
   page du chapelet, **éteint au départ** (réponse `chapelet-selon-le-temps`). Allumé : avant chaque dizaine, une ou deux phrases d'un seul livre
   ancien pour les cinq dizaines, à la place du fruit du Rosaire-Vivant ; les mystères du jour restent. Règle, sources et essais :
-  `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Passage douteux de la *Rose mystique* (p. 25) laissé dehors, à décider (`A_FOURNIR.md`).
+  `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. *Rose mystique*, p. 25, 2e considération
+  du 4e mystère joyeux : d'abord laissée dehors, remise mot pour mot par décision de l'utilisateur (1er janv. 2027, « B, la remettre »).
 - **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
   `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
   Aucun texte propre : titres, offrandes et fins de dizaine sont lus dans les sections de la page (`mystereDe`, `chapelet.ts`), prières
@@ -232,7 +233,9 @@ latin, sous le bouton « Français », **replié au départ** comme ailleurs (r�
 `app/src/lib/office/hugueny-fr.ts` pose chaque ligne en face de son latin, et laisse le latin seul quand le livre n'a rien.
 Dans la donnée, `fr` reste la forme imprimée ; `a_l_ecran` dit les mots remplacés à l'affichage (le nom du saint). `temps-pascal.json`
 est calculé (`engine/office/hugueny_pascal.py --ecrire`) : ne pas le corriger à la main. Détail : plan, § 13.
-**Restent** : les coquilles du livre (liste soumise à l'utilisateur, rien de corrigé avant son accord), puis les propres à partir du Carême.
+**Coquilles du livre** (1er janvier 2027) : vingt et une des vingt-deux de la liste, corrigées à l'écran par `a_l_ecran` (accord de l'utilisateur, « 22
+coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'audit. Une coquille nouvelle se soumet avant d'être corrigée.
+**Restent** : les propres, à partir du Carême.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -296,7 +299,7 @@ table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui
 Décision : une coquille évidente du livre est corrigée (forme imprimée gardée dans `note_interne`), une orthographe ancienne est gardée,
 un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
 `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée ; saint Anselme, t. I
-et II, entier ; saint Alphonse (1841), « Jésus souffrant » relu une seconde fois le 1er janv. 2027 ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
+et II, entier ; saint Alphonse (1841), relu une seconde fois en entier le 1er janv. 2027 ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
 recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, triée dans
 `liste_lectures_triee.tsv` : 1 567 fautes probables hors Chaignon).
 
@@ -575,7 +578,7 @@ chaque jour, le matin.
 - **« Jésus, doux et humble de cœur », une fois chaque soir** (décision du 31 déc., branche `claude/invocation-du-soir`) : la
   Triple Couronne n'étant plus dite chaque jour, `prog:jesus-doux-et-humble` place l'invocation à la fin de la prière du soir.
   Ench. 1952, n° 227, p. 146, relu sur l'image : 500 jours ; plénière aux conditions ordinaires, dite chaque jour pendant un mois
-  entier (signalée, non comptée). Le livret donnait le n° 221 : corrigé. Le jeudi, elle est aussi dans l'heure sainte : répétition
+  entier (signalée, non comptée). Le livret donnait le n° 221 : corrigé. Le latin de l'Enchiridion est sous le bouton (décision du 1ᵉʳ janv. 2027). Le jeudi, elle est aussi dans l'heure sainte : répétition
   déclarée dans `repetitions`.
 - **Reprise des réglages** : `liste:16` n'a plus de cible ; les prières que l'utilisateur y avait changées sont gardées ; les
   couronnes de constance déjà gagnées pour la Triple Couronne restent.
@@ -714,6 +717,16 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 - L'échantillon avait des fautes sur 9 pages sur 29 : les 284 pages du mois ont été lues deux fois sur l'image ; rangs et clés inchangés, pages du livre indiquées. Montage :
   `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
 - Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
+
+## Mon jardin, la consécration de Montfort d'année en année (1er janv. 2027, branche `claude/jardin-spirale`)
+
+Conception et sources : `docs/conception/JARDIN_SPIRALE_2026-12-31.md`. Page `/jardin`, facultative, absente d'Aujourd'hui, ouverte
+depuis Dévotions et Profil › Moi. Un
+tour dure trois ans (se purifier, s'éclairer, s'unir à Dieu) ; l'année suivante ne s'ouvre que par le geste de la personne, une
+année manquée ne retire rien. Carnet : `meta['jardin']`. À savoir :
+- pour **montrer** des pratiques, lire `lirePratiques()` (`jardin.ts`), non `db.pratiques` : les trente-trois jours de
+  Montfort y suivent la date de la personne. Sans date, la liste est celle de la base ;
+- reste à choisir les lectures des tours 2 et 3.
 
 ## Profil en trois portes, « Mon année de prière » (1er janv. 2027, branche `claude/profil-statistiques`)
 

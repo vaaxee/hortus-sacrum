@@ -530,6 +530,14 @@ Pages de chaque pièce, passages douteux et textes laissés : `docs/audits/MANUE
 | Hymne *Adoro te* (`lefebvre1870:hymne-adoro-te`), **nouvelle** | R. P. Al. Lefebvre, S. J., La science de bien mourir, manuel de l’Association de la Bonne Mort (établie dans l’église du Jésus, à Paris, et agrégée à la congrégation primaire de Rome), IIe partie, « Prières spéciales à l’usage des associés », 5e éd., Paris, Librairie Saint-Germain-des-Prés, 1870 (lettre d’approbation du cardinal Gousset, archevêque de Reims) | 422-423 | https://archive.org/details/lasciencedebienm00lefeuoft |
 | Prières de la journée, messes pour chaque jour de la semaine et leurs prières, hommages à la Passion, prières pour les agonisants et les pécheurs, cinq chemins de croix, rosaires, joies, douleurs et allégresses de Marie (`precieuxsang1890:*`, 126 pièces), **nouvelles** | [Sœurs adoratrices du Précieux-Sang], Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus, Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889 | 142-615 | https://archive.org/details/cihm_92923 |
 
+## Mon jardin (1er janvier 2027, citations courtes, lues sur l'image)
+
+| Citation | Ouvrage | Page | Lien |
+|---|---|---|---|
+| Renouvellement de chaque année ; Marie, arbre de vie ; médiatrice d'intercession et médiateur de rédemption | Montfort, Traité de la vraie dévotion à la Sainte-Vierge, Paris, Gaume frères, 1843 | 181 ; 172 ; 65 | même PDF que `montfort:preparation-consecration` |
+| Les trois tours : « plantée », « croître et fleurir », « porte son fruit » | Montfort, Le Secret de Marie dévoilé à l'âme pieuse, « Arbre de vie », Montréal et Saint-Hyacinthe, sans date ; Imprimatur : † Eduardus Car. [Fabre], archevêque de Montréal (entre 1888 et 1896, déduit) | 38 | https://archive.org/details/cihm_35708 |
+| Les trois voies | Tanquerey, Précis de théologie ascétique et mystique, 10e éd., Desclée, 1923-1924, n° 340-343 | 228-229 | https://archive.org/details/precisdetheologi0000tanq |
+
 ## La messe du dimanche : références des lectures (1er janvier 2027)
 
 - Épître et évangile : *Missale Romanum*, état de 1954, lu dans Divinum Officium (`web/www/missa`, commit `454a86ea`). Seules les références
@@ -549,7 +557,7 @@ Méthode : transcription sur l'image, puis comparaison mot à mot avec l'OCR d'a
 
 | Texte | Source | Pages | Accès |
 |---|---|---|---|
-| Les quinze mystères (`rosemystique1862:quinze-mysteres`), **nouvelle** ; la 2e considération du 4e mystère joyeux (p. 25) manque : passage douteux, en attente d'une décision | R. P. Marie-Augustin, O. P., directeur du Rosaire perpétuel, *La Rose mystique effeuillée ou le saint Rosaire expliqué*, 2e éd., Lyon, Bauchu et Cie, 1862 ; approbations de Fr. Pie et Fr. Ambroise, O. P., 28 août 1861 ; imprimatur : Lyon, 29 août 1861, De Serres, vic. gén. | 13-58 | https://archive.org/details/bub_gb_QxISzH--5coC |
+| Les quinze mystères (`rosemystique1862:quinze-mysteres`), **nouvelle** | R. P. Marie-Augustin, O. P., directeur du Rosaire perpétuel, *La Rose mystique effeuillée ou le saint Rosaire expliqué*, 2e éd., Lyon, Bauchu et Cie, 1862 ; approbations de Fr. Pie et Fr. Ambroise, O. P., 28 août 1861 ; imprimatur : Lyon, 29 août 1861, De Serres, vic. gén. | 13-58 | https://archive.org/details/bub_gb_QxISzH--5coC |
 | Rosaire en l'honneur du Précieux Sang, du Sacré-Cœur (`palatin1884:rosaire-precieux-sang`, `palatin1884:rosaire-sacre-coeur`), **nouvelles** | *Le saint Rosaire médité et récité en l'honneur du Précieux-Sang, du Sacré-Cœur et de la S. Face de N.-S.*, publié par J. Palatin, prêtre de Saint-Sulpice, Montréal, Beauchemin & Valois, 1884 ; imprimatur de l'archevêque de Montréal | PDF p. 7-36 | https://archive.org/details/cihm_04755 |
 | Mystères joyeux devant l'Eucharistie, mystères glorieux au Jour des Morts (`lalieu1894:mysteres-joyeux-eucharistie`, `lalieu1894:mysteres-glorieux-jour-des-morts`), **nouvelles** | L.-J. Lalieu, docteur en théologie, *Le Rosaire médité d'après le texte de l'Évangile et les enseignements de Léon XIII*, Société de Saint-Augustin, Desclée, De Brouwer et Cie, 1894 ; approuvé par l'autorité ecclésiastique | 382-386 ; 346-355 | https://archive.org/details/lerosairemedited0000lali |
 | Vingt passages sur les mystères (`gueranger:passages-sur-les-mysteres`), **nouvelle** ; non écrits pour le chapelet, l'app le dit | Dom Guéranger, *L'Année liturgique*, t. I-III, VI-IX et XIII (éditions ci-dessus, Étape 9) | sous chaque passage | archive.org `lanneliturgiquNNgu` |
