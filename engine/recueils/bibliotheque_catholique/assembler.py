@@ -5,7 +5,7 @@ Usage : python3 -I assembler.py <releve.json> <pris.json> <titres.json> <fiches.
 
 Les notices du site (textes récents) ne sont pas recopiées. Une ligne par livre, pour des différences lisibles.
 """
-import html, json, sys, unicodedata, urllib.parse
+import html, json, re, sys, unicodedata, urllib.parse
 
 releve, pris, titres, fiches, sortie = sys.argv[1:6]
 lire = lambda f: json.load(open(f, encoding='utf-8'))
@@ -38,6 +38,12 @@ def completer(r, url):
 
 livres = [completer({k: b.get(k) or '' for k in ('titre', 'auteur', 'rubrique', 'page', 'pdf', 'taille')}, b.get('pdf'))
           for b in d['livres']]
+for b in livres:
+    if b['rubrique'] == 'oeuvres-de-monseigneur-de-ségur':  # le site met la notice à la place de l'auteur
+        b['auteur'] = 'Mgr de Ségur'
+    annee = re.match(r'(1[5-9]\d\d) - ', cle(b['pdf']).split('/')[-1])
+    if annee:
+        b['annee_selon_le_site'] = annee[1]
 sans = [completer({'fichier': cle(x['url']).split('/pdfs/')[-1], 'pdf': x['url'], 'date': x['date'], 'taille': x['taille']},
                   x['url']) for x in d['fichiers_sans_fiche']]
 assert vus == set(F), set(F) - vus
