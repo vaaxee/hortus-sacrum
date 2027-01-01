@@ -29,6 +29,7 @@
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource, pages } from '#lib/sources.ts';
+	import { envoiDe, envoyer, type Suite } from '#lib/envoyer.ts';
 	import type { ClassementTexte } from '#lib/programme/types.ts';
 	import type { Texte, Version } from '#lib/types.ts';
 	import { jourDu } from '#lib/calendrier.ts';
@@ -117,6 +118,15 @@
 	async function jeter() {
 		await mettreALaCorbeille('textes', id);
 		goto('/prieres');
+	}
+	// « Envoyer » : le lien de la prière livrée ; rien pour un ajout personnel, ni pour une prière mise à la corbeille
+	const envoi = $derived(texte.v && !texte.v.supprimeLe ? envoiDe(texte.v, page.url.origin) : null);
+	let suite = $state<{ de: string; quoi: Suite } | null>(null);
+	const suiteIci = $derived(suite?.de === id ? suite.quoi : null);
+	async function envoyerLien() {
+		const de = id;
+		suite = null;
+		if (envoi) suite = { de, quoi: await envoyer(envoi) };
 	}
 	const dateFr = (iso: string) => new Date(iso).toLocaleString('fr-FR', { dateStyle: 'medium', timeStyle: 'short' });
 	const titreVersion = (v: Version) => (JSON.parse(v.contenu) as Texte).titre;
@@ -286,12 +296,25 @@
 			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 			<div class="actions">
 				<button class="principal" onclick={modifier}>Modifier</button>
+				{#if envoi}<button onclick={envoyerLien}>Envoyer</button>{/if}
 				<button onclick={favori} aria-pressed={!!t.favori}>{t.favori ? 'Retirer des favoris' : 'Ajouter aux favoris'}</button>
 				<button onclick={copier}>Dupliquer</button>
 				<button onclick={ouvrirHistorique} aria-expanded={voirHistorique}>Historique</button>
 				{#if estModifie(t)}<button onclick={() => restaurerOriginal('textes', id)}>Restaurer l’original</button>{/if}
 				{#if !t.supprimeLe}<button class="danger" onclick={jeter}>Mettre à la corbeille</button>{/if}
 			</div>
+			{#if envoi && suiteIci && suiteIci !== 'annule'}
+				<div class="envoi">
+					{#if suiteIci === 'copie'}<p role="status">Lien copié.</p>
+					{:else if suiteIci === 'echec'}
+						<label
+							><span>Lien à copier</span>
+							<input type="text" readonly value={envoi.url} onfocus={(e) => e.currentTarget.select()} /></label
+						>
+					{/if}
+					{#if estModifie(t)}<p class="petit">Le lien donne la prière d’origine, sans vos changements.</p>{/if}
+				</div>
+			{/if}
 			{#if voirHistorique}
 				<section class="historique">
 					<h3>Versions précédentes</h3>
@@ -526,6 +549,11 @@
 		align-items: center;
 		justify-content: center;
 		color: var(--hs-rubrique);
+	}
+	.envoi {
+		max-width: 34rem;
+		margin: var(--hs-e3) auto 0;
+		text-align: center;
 	}
 	.historique {
 		max-width: var(--hs-mesure);

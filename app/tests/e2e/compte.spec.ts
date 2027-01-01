@@ -178,13 +178,13 @@ test('sans envoi de courriel : l’app le dit, et ne propose aucun code', async 
 	await serveur.brancher(context);
 	const sain = surveiller(page);
 	await page.goto('/profil?compte=creer#compte');
-	await expect(bloc(page).getByText('l’app ne sait pas encore le remplacer')).toBeVisible();
+	await expect(bloc(page).getByText('l’app ne peut pas le remplacer')).toBeVisible();
 	await bloc(page).getByRole('button', { name: 'J’ai déjà un compte' }).click();
 	await expect(bloc(page).getByRole('button', { name: 'Se connecter avec un code' })).toHaveCount(0);
 	await connecter(page, COURRIEL, 'autre-chose');
 	await expect(bloc(page).getByRole('alert')).toHaveText('Adresse ou mot de passe incorrect. Vérifiez les deux, puis recommencez.');
 	await bloc(page).getByRole('button', { name: 'Mot de passe oublié' }).click();
-	await expect(bloc(page).getByText('Ce secours n’est pas encore disponible')).toBeVisible();
+	await expect(bloc(page).getByText('elle ne peut pas remplacer un mot de passe oublié')).toBeVisible();
 	await sain();
 	await bloc(page).getByRole('button', { name: 'Revenir à la connexion' }).click();
 	await connecter(page);
