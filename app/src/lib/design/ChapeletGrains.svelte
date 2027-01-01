@@ -8,12 +8,14 @@
 		/** La méditation du jour, lue avant la dizaine. */
 		meditation?: Meditation;
 		fin: string;
+		/** Ce qui se lit à chaque Je vous salue, quand il a sa propre prière (louanges de la petite couronne). */
+		grains?: string[];
 	}
 </script>
 
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { CADRE, CHEMIN, dessinDe, garderGrain, grainDit, pasDe, pasDeLaForme, ROSAIRE, type Forme } from '../chapelet.ts';
+	import { CADRE, CHEMIN, dessinDe, ETOILE, garderGrain, grainDit, pasDe, pasDeLaForme, ROSAIRE, type Forme } from '../chapelet.ts';
 	import { cadrage, credit, derriere, fichier, type Oeuvre } from '../illustrations.ts';
 	import { garderAllume } from '../veille.ts';
 	import MeditationDuMystere from './MeditationDuMystere.svelte';
@@ -24,7 +26,8 @@
 	 * mystère ; dessous, son offrande, puis les prières de fin de dizaine, telles que la page les porte. Le compte se garde si
 	 * l'on ferme ou si l'écran s'éteint. L'appelant tient l'entrée d'historique (bouton retour du téléphone).
 	 * La forme dit combien de groupes et de grains (rosaire : cinq dizaines ; chapelet des saints Anges : neuf fois un gros
-	 * grain et trois petits, puis quatre gros grains, dont le texte est le dernier élément de `dizaines`).
+	 * grain et trois petits, puis quatre gros grains, dont le texte est le dernier élément de `dizaines` ; petite couronne : trois
+	 * Notre Père et douze étoiles, chacune avec sa louange).
 	 */
 	let {
 		date,
@@ -56,6 +59,7 @@
 	let n = $state(untrack(() => grainDit(date, mysteres, undefined, forme)));
 	const pas = $derived(pasDe(n, forme));
 	const dizaine = $derived(pas?.dizaine ?? dizaines.length - 1);
+	const louange = $derived(pas?.genre === 'ave' ? dizaines[dizaine].grains?.[pas.rang - 1] : undefined);
 	const oeuvre = $derived(oeuvres[Math.min(dizaine, oeuvres.length - 1)]);
 	const ici = $derived(pas && pas.genre !== 'gloria' ? dessin.grains.find((g) => g.pas === n) : null);
 	const libelle = $derived(
@@ -107,9 +111,17 @@
 			<path class="fil" d={CHEMIN} />
 			<path class="dit" d={CHEMIN} pathLength="1" style:stroke-dashoffset={1 - (n ? dessin.part[n] : 0)} />
 			{#each dessin.grains as g (g.pas)}
-				<circle class="grain" class:passe={g.pas < n} class:ici={g.pas === n} cx={g.x} cy={g.y} r={g.gros ? 8 : 5} />
+				{#if forme.etoiles && !g.gros}
+					<path class="grain" class:passe={g.pas < n} class:ici={g.pas === n} d={ETOILE} transform="translate({g.x} {g.y})" />
+				{:else}
+					<circle class="grain" class:passe={g.pas < n} class:ici={g.pas === n} cx={g.x} cy={g.y} r={g.gros ? 8 : 5} />
+				{/if}
 			{/each}
-			{#if ici}<circle class="anneau" r="9.5" style:transform="translate({ici.x}px, {ici.y}px) scale({ici.gros ? 1.35 : 1})" />{/if}
+			{#if ici}<circle
+					class="anneau"
+					r="9.5"
+					style:transform="translate({ici.x}px, {ici.y}px) scale({ici.gros ? 1.35 : forme.etoiles ? 1.6 : 1})"
+				/>{/if}
 		</svg>
 		<span class="croix" aria-hidden="true"><Ornement nom="croix-pattee" taille={20} /></span>
 		<span class="niche chapelet-niche" aria-hidden="true">
@@ -125,11 +137,11 @@
 		</span>
 	</button>
 	<p class="compte chiffres-alignes" role="status">{libelle}</p>
-	{#key `${dizaine}${pas?.genre === 'gloria' || !pas}`}
+	{#key `${dizaine}${pas?.genre === 'gloria' || !pas}${louange === undefined ? '' : n}`}
 		<div class="texte">
 			{#if pas && pas.genre !== 'gloria'}
 				{#if dizaines[dizaine].titre}<h2>{dizaines[dizaine].titre}</h2>{/if}
-				<div class="lecture">{@html dizaines[dizaine].offrande}</div>
+				<div class="lecture">{@html louange ?? dizaines[dizaine].offrande}</div>
 				{#if dizaines[dizaine].meditation}<MeditationDuMystere m={dizaines[dizaine].meditation} />{/if}
 			{:else}
 				<div class="lecture">{@html dizaines[dizaine].fin}</div>

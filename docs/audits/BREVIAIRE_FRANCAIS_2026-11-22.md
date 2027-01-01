@@ -263,3 +263,64 @@ des saints 3). Toutes portent « LABERGERIE, PARIS » et la mention « © Biblio
 Le Propre des saints du 1er au 13 janvier (S. Hilaire ouvre le fascicule 2) est sans doute dans le fascicule 2 du Propre
 du temps (Noël à l'Épiphanie), à vérifier. Couche texte : Tesseract (`fra+Latin`), colonnes latin et français
 entremêlées : la transcription demandera le même travail que pour Fillion (découpe des colonnes, relecture sur l'image).
+
+## Hugueny, lot 0 : Prime et Complies (31 décembre 2026)
+
+254 pièces lues sur l'image, puis comparées mot à mot à deux lectures de machine (ABBYY et Tesseract), sans faute de texte trouvée ; seconde lecture indépendante à l'œil sur 6 pages, 0 faute. Couverture : Prime 96.7 %, Complies 96.8 % des lignes de l'année
+(`python3 engine/office/test_hugueny.py --manques` liste le reste). Points douteux, gardés dans la donnée (`lecture`, `note`) : trace de
+virgule après « m'insultent » (p. LX) ; « Sauve-moi » p. 95 mais « Sauvez-moi » p. 97 ; « péchés.. » (p. LII). Le plan
+`docs/conception/plans/BREVIAIRE_HUGUENY_2026-12-29.md` porte les décisions et la suite.
+
+## Hugueny, lot 1 : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres (31 décembre 2026)
+
+`data/office/breviaire-fr/hugueny/ordinaire-jour.json`, même méthode et même essai que le lot 0. Points douteux, gardés dans la donnée
+(`lecture`) : « Seigneur.. à quand donc » (p. XL), « qui régles » (p. LXIX), « prémisse de ceux qui dorment » pour « prémices »
+(p. LXXIV), « Puissance. honneur » (p. LXXXV), « o très simple Unité » (p. LXXXVI), « gardez sauf, le roi » (p. XCIV). Manquent, faute
+d'être imprimées en entier : les conclusions « Per eúmdem », « Qui vivis » et « Qui tecum vivit ».
+
+**Psautier des heures du jour** (31 décembre 2026), `hugueny/psautier-jour.json`. Points douteux, gardés dans la donnée (`lecture`) :
+« Réveillez, Seigneur, notre puissance » pour « votre » (p. 245), « Régnant de tous les siècles » (p. 94). Sans français : les premiers
+mots « Illúmina, Dómine », communs à deux antiennes traduites autrement.
+Contre-lecture à part de quinze pages sur l'image (78 morceaux) : aucun mot faux, une virgule finale (p. 279, notée).
+
+**Matines** (31 décembre 2026), `hugueny/matines.json`. Points douteux, gardés dans la donnée (`lecture`) : guillemet ouvert et jamais
+fermé (p. XV), « Règnant » (p. 55), « Daignez » dans un *Te Deum* qui tutoie (p. XXVIII), deux versets du *Te Deum* sans ponctuation
+finale. Sans français : le psaume 94 de l'invitatoire, la reprise « Veníte, adorémus », l'absolution et les bénédictions du samedi de la
+Sainte Vierge. Toutes les pièces propres à Matines relues sur l'image ; contre-lecture à part de 31 pages (176 morceaux) : aucun écart.
+
+**Commun des Apôtres, des Évangélistes et du Temps pascal** (31 décembre 2026), `hugueny/commun-apotres.json`. Contre-lecture à part de
+13 pages sur l'image (95 textes) : aucun mot fautif, trois signes de ponctuation perdus ; la cause (un appel de note avalant le point, un
+signe en fin de vers) a été corrigée dans l'outil et tout le morceau revu, ce qui a fait trouver un mot tronqué (« le Midi », p. [32]) et une
+virgule. Formes surprenantes gardées telles qu'imprimées : « croyez-en la lumière » (p. [12]), « Trinité toute entière » (p. [17]).
+
+**Commun d'un martyr et de plusieurs martyrs** (31 décembre 2026), `hugueny/commun-martyrs.json`. Contre-lecture à part de 15 pages sur
+l'image (136 textes) : une faute, un mot coupé entre deux pages mal recollé (« maintenant », p. [79]) ; cause corrigée dans l'outil, seul
+cas du morceau. Douteux, gardés dans la donnée (`lecture`) : « abreuvée » pour « abreuvé » (p. [67]), « cnemin » pour « chemin » (p. [90]),
+peut-être « réssuscitons » (p. [79]). Deux répons sans étoile dans le livre (p. [97]) : la réclame en donne la place (`note`).
+
+**Confesseurs pontifes, docteurs, confesseurs non pontifes, abbés** (31 décembre 2026), `hugueny/commun-confesseurs.json`. Contre-lecture
+à part de 10 pages sur l'image (54 textes) : aucun écart de texte ; elle a fait voir un décalage d'une page après la page [140a], corrigé
+(les morceaux précédents ne sont pas touchés). Gardé tel qu'imprimé : « convoîté » (p. [157]).
+
+**Vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, souverains pontifes** (1er janvier 2027), `hugueny/commun-vierges.json`.
+Contre-lecture à part de 11 pages sur l'image (66 textes) : aucun écart. Gardés tels qu'imprimés : « Yahwéh » pour « Dóminum » dans
+une leçon (p. [183]), « Ezéchiel », « Moyse », « Au milieu de la nuit… * L'époux qui vient » sans « Voici » (p. [170] ; « Voici » est
+à la p. [187]). Non repris : la doxologie de l'hymne de Laudes de la Sainte Vierge, imprimée « au Père et au Fils » (p. [220]) ; la
+strophe « Pour une vierge non martyre », où le livre répète celle de la martyre (p. [163]) ; l'oraison coupée de la p. [289]. Les
+leçons du livre que l'année 2026-2027 ne dit pas (plusieurs mois du samedi, sermon de saint Jean Chrysostome) ne sont pas dans les données.
+
+**Garde-fou de longueur** (1er janvier 2027) passé sur tous les fichiers d'Hugueny : une seule coupure due à la transcription, l'homélie
+de la p. [22], complétée. Omissions du livre lui-même : signalées dans `note` (pp. [87], XXXII, CIV) ou dans `manquent` (pp. [22], [164],
+[205]).
+
+**Latin livré fautif** (relevé le 1er janvier 2027, non corrigé) : Commun d'un confesseur pontife, sermon de saint Maxime, tel que
+Divinum Officium le donne pour saint Grégoire le Thaumaturge (17 novembre, `Latin/Sancti/11-17.txt`). Il porte « scutum timoris Dei
+tamdiu, donec ad victoriam perveníret », sans verbe ; Hugueny imprime, page latine en regard de la p. [129], « scutum timoris Dei
+támdiu infatigabíliter ténuit, donec ad victóriam perveníret », et traduit « Il a tenu infatigablement le bouclier de la crainte de
+Dieu » (p. [129]). Les mots « infatigabíliter ténuit » manquent donc au latin livré.
+
+**Seconde contre-lecture du Commun** (1er janvier 2027) : 32 pages tirées au sort (8 par morceau), 388 textes, aucun mot faux ni
+manquant par rapport aux images. Elle a montré un autre défaut : un français juste, mais donné à un autre latin. Trois hymnes du temps
+pascal portaient la doxologie ordinaire (pp. [73], [99], [189]) ; l'essai cherche maintenant ce défaut partout et en a trouvé cinq
+autres : deux évangiles du samedi de la Sainte Vierge (p. [215]), l'oraison de sainte Thérèse (p. [172]) et la strophe des Stigmates
+de saint François (p. [107]), passés dans `manquent` ; l'oraison de sainte Sabine, prise maintenant à la p. [190].

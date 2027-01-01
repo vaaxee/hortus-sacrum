@@ -89,6 +89,25 @@ const MOTS_FRANCAIS =
 /** Un paragraphe tout latin : au moins trois mots propres au latin, et aucun mot-outil français. */
 export const estLatin = (texte: string): boolean => (texte.match(MOTS_LATINS)?.length ?? 0) >= 3 && !MOTS_FRANCAIS.test(texte);
 
+// ce qui trahit le français : mots-outils (« nos », « vos » et « plus » sont aussi latins), élisions, accents et finales
+const FRANCAIS =
+	/(?<![\p{L}])(?:le|la|les|des|du|vous|nous|je|une|un|pour|dans|votre|notre|mon|ma|mes|son|sa|ses|ce|cette|leur|elle|ils?|on|par|sur|pas|aux?|faut|dire|chaque|mais|dont|avec|sans|comme|tous|toute?s?|lui|que|saint|sainte|Dieu|Seigneur|Jésus|ou|où|même|[ldjqnmcst]['’]\p{L}+|\p{L}+(?:ez|eux|tions?|ments?|aient|eurs?|oirs?))(?![\p{L}])|[èêçàôû]|é(?:e|s|es)?(?![\p{L}])/iu;
+const FINALE_LATINE = /(?:[uaei]m|us|is|it|[aeu]nt|[nt]ur|æ|ae|ibus|que|os|as|es|or|at|et|ti|ni|i|o|a|e|ex|ad|ab|in|non|cum)$/iu;
+// un æ, ou l'accent tonique des livres d'office (« Vitis florígera »), ne trompe pas non plus
+const FINALE_SURE = /(?:um|am|em|unt|ntur|tur|æ|ae|ibus|orum|arum|isti|avit|ivit|erit)$|[æáíóú]/iu;
+
+/**
+ * Un paragraphe tout latin, court ou long (épigraphe, verset, note) : aucune marque du français, et des finales latines. Les
+ * renvois entre parenthèses (« Genèse, II, 26 ») ne comptent pas.
+ */
+export function latinSeul(texte: string): boolean {
+	if (estLatin(texte)) return true;
+	const t = texte.replace(/\([^)]*\)/g, ' ');
+	const mots = t.match(/\p{L}{2,}/gu) ?? [];
+	if (mots.length < 3 || FRANCAIS.test(t)) return false;
+	return mots.some((m) => FINALE_SURE.test(m)) && mots.filter((m) => FINALE_LATINE.test(m)).length / mots.length >= 0.6;
+}
+
 /** Marque `lang="la"` les paragraphes latins d'une prière française, au rendu seulement (voix de synthèse, coupures). */
 export const langueDuLatin = (html: string): string =>
 	html.replace(/<p( class="verset")?>([\s\S]*?)<\/p>/g, (tout, cls: string | undefined, dedans: string) =>

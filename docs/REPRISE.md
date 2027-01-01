@@ -149,6 +149,10 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   anciennes fonctions (le soir, elle replanifie tout) ; après, l'ancienne app encore installée marche avec les nouvelles.
 - Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; depuis le 29 déc., française (papier `#f8f6f0` / bleu de roi `#22367a` / vermillon `#a8281c` le jour ; nef `#0d1020` et vitrail la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
+- **Chapelet de chaque jour** (1er janv. 2027, branche `claude/chapelet-du-jour`) : réglage « Méditer selon le temps et le jour » sur la
+  page du chapelet, **éteint au départ** (réponse `chapelet-selon-le-temps`). Allumé : avant chaque dizaine, une ou deux phrases d'un seul livre
+  ancien pour les cinq dizaines, à la place du fruit du Rosaire-Vivant ; les mystères du jour restent. Règle, sources et essais :
+  `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Passage douteux de la *Rose mystique* (p. 25) laissé dehors, à décider (`A_FOURNIR.md`).
 - **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
   `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
   Aucun texte propre : titres, offrandes et fins de dizaine sont lus dans les sections de la page (`mystereDe`, `chapelet.ts`), prières
@@ -159,6 +163,13 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 
 - **Sainte Face** (abbé Janvier, *Manuel de l'Archiconfrérie de la Sainte-Face*, 3e éd., Tours 1895, revue d'après les décrets du Saint-Office ; `vendor/sources/face/janvier.pdf`) : Flèche d'or, amende honorable, consécration, promesses, petite couronne (`janvier:*` dans `data/prieres/sources.json`) ; prière de sainte Thérèse à la sainte Face (Thésaurisons n° 235, 500 jours). Neuvaine, petit chemin de croix, rosaire et petit office faits ensuite ; le 22 nov., dix pièces de plus (litanies de l'Écriture, consécration des membres, actes, louanges, couronnes) avec les manuels du Cœur de Marie (Desgenettes 1852) et de la Garde d'honneur (Bourg 1886) : `docs/audits/ARCHICONFRERIES_FR_2026-11-22.md` (proposition d'intégration à trancher, rien de branché).
 - **S. Alphonse, Visites au Saint-Sacrement et à la sainte Vierge** (Lyon, Perisse, 1862, trad. revue par le P. Baudrant) : recueil `data/recueils/liguori-visites.json` (I:0 introduction et prières de chaque visite, J:1…J:31), construit par `engine/recueils/liguori/visites.py` (couche texte Google, traits d'union perdus retrouvés grâce à la seconde lecture Tesseract, mots collés ou coupés d'après le dictionnaire, corrections relues `visites_corrections.json`, décisions `liguori/relecture/`). Lisible dans Méditations → bibliothèque.
+
+## Le latin sous un bouton (31 déc., branche `claude/bouton-latin`)
+
+Une seule langue à l'écran, l'autre sous un bouton, le même partout (`app/src/lib/langues.ts`, `BoutonLangue.svelte`). Le français
+d'abord ; le latin d'abord pour la liturgie (`LATIN_DABORD`) et les prières dont l'indulgence demande le latin. Le choix se garde
+par prière sur l'appareil (`langues-depliees`). Pour montrer une prière qui a du latin : `rendrePriere()` ; une lecture :
+`lecturePliee()`. Listes : `docs/audits/LATIN_SOUS_UN_BOUTON_2026-12-31.md`.
 
 ## Chantiers ouverts au 26 novembre (pour la session suivante)
 
@@ -200,6 +211,18 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **L'essentiel d'abord pour les nouveaux (30 déc., décision de l'utilisateur)** : une installation nouvelle sans réponse à la
   question du temps commence par « L'essentiel » (`seuil-depart`, `seuil.ts`) ; qui utilisait déjà l'app ne voit rien changer.
   Règles et cas : `docs/conception/PREMIERE_OUVERTURE.md` › Lot 4.
+
+## Bréviaire en français, Hugueny : lot 0 (31 déc., branche `claude/breviaire-hugueny`)
+
+Prime et Complies de l'Ordinaire, *Quicumque* et antiennes de ces heures au Psautier :
+`data/office/breviaire-fr/hugueny/ordinaire.json`, non branché, contrôlé par `engine/office/test_hugueny.py`. Décisions de
+l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-12-29.md`, § 7 et 8.
+
+**Lot 1, premier morceau** (31 déc., branche `claude/breviaire-hugueny-lot1`) : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres,
+`hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). **Deuxième morceau** (branche
+`claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). **Troisième morceau**
+(branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). **Lot 2** (branche `claude/breviaire-hugueny-commun`) : Commun des saints, un
+fichier par morceau, `hugueny/commun-*.json` (plan, § 12 ; les quatre morceaux sont faits : Apôtres et Évangélistes, martyrs, confesseurs, vierges à souverains pontifes). **Lot 2 fini : nouveau point à faire avec l'utilisateur avant les propres.**
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -460,12 +483,12 @@ chaque jour, le matin.
   « Promesses » du livret, sans source, en sort : `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint
   Michel*, Saint-Hyacinthe, 1893, p. 40-41) la remplace, en notice repliée, sous le titre « Origine et promesses de la
   couronne (révélation privée) ». Nouveau bloc du livret : `sous-titre` (« ### », `livret.ts`).
-- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, le **matin**, ordre 25 (après la prière du
+- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire (optionnel depuis le 31 déc.), 16 min, le **matin**, ordre 25 (après la prière du
   matin et le cordon de saint Joseph : la première promesse regarde la communion). Retirée de `prog:devotion-mardi` ; la
   neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
   Morts seul est retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis*, sous son titre, et la
-  prière de sainte Gertrude restent. **La répartition des autres couronnes (petite couronne, Triple Couronne, chapelet)
-  n'est pas décidée : rien n'y est changé.**
+  prière de sainte Gertrude restent. La répartition des autres couronnes a été décidée le 31 décembre (section
+  suivante).
 - **Indulgences** : celles de Pie IX (8 août 1851) sont absentes de l'Enchiridion de 1952 : `sans_compte`, comme avant. Le
   n° 445 (quelques prières à saint Michel neuf jours de suite, en tout temps : 5 ans par jour, plénière à la fin) n'est pas
   propre à cette couronne : signalé ici, non compté.
@@ -477,6 +500,32 @@ chaque jour, le matin.
 - **Formule commune** : le verset « O Dieu, venez à mon aide. Hâtez-vous, Seigneur, de me secourir. » (*Deus, in adiutorium*),
   qui ouvre aussi les couronnes des Sept-Douleurs, entre dans `programme.json › formules` : il ne compte pas comme doublon.
 - Durée de la journée de semaine : environ 2 h 23 (borne de `bilan.test.ts` portée à 2 h 30).
+
+## Heure sainte du jeudi, petite couronne grain à grain (31 déc., branche `claude/heure-sainte-jeudi`)
+
+- **Décisions de l'utilisateur** : trois chapelets par jour (petite couronne, chapelet, saint Michel) ; la Triple Couronne quitte
+  Aujourd'hui et passe dans l'heure sainte de **chaque jeudi**, facultative (« si j'ai pas envie de le faire, je le fais pas ») ;
+  les trois couronnes n'y sont pas dites à la suite, mais entrecoupées des autres prières ; on y entre par un bouton de la
+  dévotion du jeudi.
+- **`page.propose_dans`** (`types.ts`) : une page facultative n'est jamais dans `Journee.lignes` ; `journee()` la donne dans
+  `Journee.proposees`, avec sa page hôte. Donc ni rappel, ni avancement, ni jour manqué. Cochée, ses indulgences sont gagnées
+  (`bilan.ts`) ; elles ne sont pas comptées parmi les possibles. « Régler le programme » permet de la masquer.
+- **`prog:heure-sainte`**, 72 min : notice de sainte Marguerite-Marie ; *Le Calice* ; litanies de Jésus agonisant ; première
+  couronne ; *Fiat* ; *La sueur de Sang* ; deuxième couronne ; *L'Ange* ; *La plainte et le conseil de Jésus* ; troisième
+  couronne ; acte de réparation. Colloques et litanies : *Nouveau manuel du Très-Précieux Sang*, Saint-Hyacinthe, 1890,
+  p. 369-374 et 376-380, revus sur les images le 31 décembre (aucun écart ; « pêser » et « d'avantage » sont imprimés ainsi).
+- **Choix de mise en page** : l'ouverture de la Triple Couronne est dite une fois, avec la première couronne, et ses prières
+  finales une fois, avec la troisième ; les indications de jours de la semaine n'y sont plus. L'acte d'abandon du manuel
+  (p. 374-376), « pour les religieuses », n'y est pas.
+- **« Jésus, doux et humble de cœur », une fois chaque soir** (décision du 31 déc., branche `claude/invocation-du-soir`) : la
+  Triple Couronne n'étant plus dite chaque jour, `prog:jesus-doux-et-humble` place l'invocation à la fin de la prière du soir.
+  Ench. 1952, n° 227, p. 146, relu sur l'image : 500 jours ; plénière aux conditions ordinaires, dite chaque jour pendant un mois
+  entier (signalée, non comptée). Le livret donnait le n° 221 : corrigé. Le jeudi, elle est aussi dans l'heure sainte : répétition
+  déclarée dans `repetitions`.
+- **Reprise des réglages** : `liste:16` n'a plus de cible ; les prières que l'utilisateur y avait changées sont gardées ; les
+  couronnes de constance déjà gagnées pour la Triple Couronne restent.
+- **Petite couronne grain à grain** : forme `PETITE_COURONNE` (`chapelet.ts`), trois Notre Père et douze Je vous salue dessinés en
+  étoiles ; la louange de chaque Je vous salue paraît sur son grain.
 
 ## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
 
@@ -611,6 +660,13 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
 - Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
 
+## Audit à l'usage : un vrai niveau intermédiaire (31 déc., branche `claude/audit-usage`)
+
+Petite couronne, chapelet de saint Michel et oraisons de sainte Brigitte sont livrés au rang **optionnel** (décision de
+l'utilisateur) : « Omnia » les montre chaque jour, « Sine supererogatoriis » les laisse (1 h 12 au lieu de 2 h 04, en médiane).
+Un rang réglé par l'utilisateur l'emporte. **Aucune rotation n'est changée** (sa décision) ; chiffres sur cinq ans et quatre choix
+en attente dans `docs/audits/USAGE_2026-12-31.md`.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
@@ -736,3 +792,17 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     sont pas les paroles du livre. Aucune indulgence ne leur est attribuée. Données : `offrandes` sur la section du psaume
     (`programme.json`) ; la k-ième se montre quand k − 1 Angélus sont cochés, quelle que soit l'heure ; au-delà de trois, la dernière
     reste. À l'impression, les trois. Seule exception à la règle « aucun texte composé », décidée par l'utilisateur : ne pas l'étendre.
+20. **Cohérence des prières et des jours : faite (31 déc., branche `claude/coherence-des-jours`).** Décisions du 31 déc. : la fête
+    l'emporte sur le jour de la semaine (Noël, Pâques, Pentecôte, leurs octaves, fêtes de première classe) et sa prière **remplace** celle
+    qui la contredit ; au temps pascal, ni bonne mort, ni litanies de la Passion ou des Sept Douleurs, le lundi restant aux âmes et le
+    vendredi à la Passion. 57 jours changés en 2026-2027 ; le 2 novembre, le chapelet dit les litanies des défunts ; l'heure sainte reste proposée chaque
+    jeudi ; M. Olier est gardé, l'approbation du volume n'ayant pas été vue. Garde : `coherence.test.ts` ; liste à suivre pour chaque prière ajoutée :
+    skill `hortus-ordo` ; tableaux et sources : `docs/audits/COHERENCE_DES_JOURS_2026-12-31.md`.
+21. **Huit petites idées (mission 10) : accord de l'utilisateur du 1er janv. 2027, branche `claude/petites-idees`, une PR par idée.** Tout est
+    facultatif, rien n'entre seul dans Aujourd'hui, rien de facultatif n'est montré comme manqué.
+    - **La messe du dimanche.** Page `/messe` (par Lecture) : Introït du calendrier, épître et évangile. `engine/messe/lectures.py` écrit
+      `data/messe/lectures.json` : les **références** du missel (Divinum Officium, 1954), une messe par fichier d'office qui tombe un
+      dimanche de 2025 à 2031 (89), chacune contrôlée sur un missel imprimé (Benziger 1942-1944 : `SOURCES_UTILISEES.md`). Un renvoi vers un
+      fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
+      Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
+      au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).

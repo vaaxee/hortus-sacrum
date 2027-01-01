@@ -25,7 +25,7 @@ export const CORRESPONDANCE: Record<string, string | null> = {
 	'liste:13': 'prog:agonisants',
 	'liste:14': 'prog:fleche-d-or',
 	'liste:15': 'prog:chapelet',
-	'liste:16': 'prog:triple-couronne',
+	'liste:16': null,
 	'liste:17': 'prog:devotion-mardi',
 	'liste:18': 'prog:devotion-lundi',
 	'liste:19': 'prog:brigitte',
@@ -48,6 +48,7 @@ const MOTIF_SANS_LIGNE: Record<string, string> = {
 	'liste:9': 'les dévotions à jours comptés du plan ont maintenant leur propre ligne, le jour venu',
 	'liste:10': 'les neuvaines et trentains du plan ont maintenant leur propre ligne, le jour venu',
 	'liste:11': 'la dévotion du mois se lit dans Lecture et s’ajoute aux pages du jour',
+	'liste:16': 'la Triple Couronne se dit maintenant dans l’heure sainte du jeudi, facultative',
 	'liste:roue': 'la roue se lit dans Lecture',
 	'liste:jaculatoires': 'une jaculatoire s’affiche maintenant à chaque ouverture de l’écran du jour'
 };
@@ -133,6 +134,26 @@ export function planifierMigration(liste: ElementListe[], programme: Programme, 
 	const dansLeProgramme = textesDuProgramme(programme);
 	const actif = (e: ElementListe) => e.actif !== false && !e.supprimeLe;
 
+	/** Prières changées par l'utilisateur dans une ligne livrée : celles que le programme ne dit pas sont gardées. */
+	const garderLesPrieres = (s: ElementListe) => {
+		const o = original(s);
+		if (!o || !actif(s) || (o.textes ?? []).join() === (s.textes ?? []).join()) return;
+		const nouvelles = (s.textes ?? []).filter((t) => !dansLeProgramme.has(t));
+		if (!nouvelles.length) return;
+		const id = `perso:${s.id}`;
+		reglages.set(id, {
+			id,
+			entree: entreeDe({ ...s, textes: nouvelles }, id, `${s.titre} (repris de l’ancienne liste)`),
+			modifieLe: maintenant
+		});
+		changements.push({
+			anciens: [s.id],
+			titre: s.titre,
+			texte: 'Vous aviez changé les prières de cette ligne : celles que le programme ne dit pas sont gardées comme ajout personnel.',
+			annuler: { supprimer: id }
+		});
+	};
+
 	// 1. ajouts personnels : gardés tels quels
 	for (const e of liste) {
 		if (e.origine !== 'personnel' || e.supprimeLe) continue;
@@ -156,7 +177,9 @@ export function planifierMigration(liste: ElementListe[], programme: Programme, 
 		}
 		const cible = CORRESPONDANCE[e.id];
 		if (!cible) {
-			if (actif(e)) changements.push({ anciens: [e.id], titre: e.titre, texte: `Plus de ligne propre : ${MOTIF_SANS_LIGNE[e.id]}.` });
+			if (!actif(e)) continue;
+			changements.push({ anciens: [e.id], titre: e.titre, texte: `Plus de ligne propre : ${MOTIF_SANS_LIGNE[e.id]}.` });
+			garderLesPrieres(e);
 			continue;
 		}
 		parCible.set(cible, [...(parCible.get(cible) ?? []), e]);
@@ -235,24 +258,7 @@ export function planifierMigration(liste: ElementListe[], programme: Programme, 
 		}
 
 		// prières changées par l'utilisateur : celles que le programme ne dit pas deviennent un ajout personnel
-		for (const s of sources) {
-			const o = original(s);
-			if (!o || !actif(s) || (o.textes ?? []).join() === (s.textes ?? []).join()) continue;
-			const nouvelles = (s.textes ?? []).filter((t) => !dansLeProgramme.has(t));
-			if (!nouvelles.length) continue;
-			const id = `perso:${s.id}`;
-			reglages.set(id, {
-				id,
-				entree: entreeDe({ ...s, textes: nouvelles }, id, `${s.titre} (repris de l’ancienne liste)`),
-				modifieLe: maintenant
-			});
-			changements.push({
-				anciens: [s.id],
-				titre: s.titre,
-				texte: 'Vous aviez changé les prières de cette ligne : celles que le programme ne dit pas sont gardées comme ajout personnel.',
-				annuler: { supprimer: id }
-			});
-		}
+		sources.forEach(garderLesPrieres);
 	}
 	return { reglages: [...reglages.values()], changements };
 }

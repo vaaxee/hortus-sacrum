@@ -199,6 +199,8 @@ export interface Insertion {
 export interface EntreeProgramme {
 	id: string;
 	titre: string;
+	/** Titre de la ligne certains jours (« Dévotion du lundi : Jésus ressuscité ») : le premier cas qui vaut ; sinon `titre`. */
+	titres?: { quand: Quand; titre: string }[];
 	/** Révision de la donnée : une correction livrée incrémente ce nombre. */
 	revision: number;
 	quand?: Quand;
@@ -213,6 +215,11 @@ export interface EntreeProgramme {
 		sections: Section[];
 		/** Sous-titre de la ligne (la couronne ou les mystères du jour). */
 		sous_titre?: string | { selon: 'jour_semaine'; valeurs: string[] };
+		/**
+		 * Page facultative (l'heure sainte) : jamais une ligne du jour, donc ni rappel, ni avancement, ni jour manqué. La page
+		 * de cette entrée-là la propose par un bouton.
+		 */
+		propose_dans?: string;
 	};
 	/** Petite pratique placée dans d'autres pages ; cochée avec elles. */
 	insertions?: Insertion[];
@@ -312,7 +319,8 @@ export interface RenvoiDeclare extends Renvoi {
 
 /**
  * Exception déclarée à l'unicité (SPEC § 11, principe 1) : le même texte, porté par chacune de ces entrées, est gardé
- * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026).
+ * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026). L'une d'elles
+ * peut le porter à l'intérieur d'une prière plus longue (l'invocation du soir, dans l'heure sainte).
  */
 export interface Repetition {
 	texte: string;
@@ -400,6 +408,12 @@ export interface Ligne {
 	duree?: number;
 }
 
+/** Page facultative : elle se lit comme une ligne, mais n'en est pas une. */
+export interface Proposee extends Ligne {
+	/** Entrée dont la page porte le bouton. */
+	dans: string;
+}
+
 export interface Lecture {
 	id: string;
 	titre: string;
@@ -414,6 +428,8 @@ export interface Lecture {
 export interface Journee {
 	date: string;
 	lignes: Ligne[];
+	/** Pages facultatives du jour, proposées dans la page d'une ligne (`dans`) ; elles ne comptent dans rien. */
+	proposees: Proposee[];
 	lectures: Lecture[];
 	/** Texte → entrées qui l'apportent ce jour-là. */
 	textes: Map<string, string[]>;

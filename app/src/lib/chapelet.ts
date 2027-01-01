@@ -16,6 +16,8 @@ export interface Forme {
 	gloria: boolean;
 	/** Gros grains dits après les groupes (un Notre Père chacun). */
 	queue: number;
+	/** Les Je vous salue sont dessinés en étoiles. */
+	etoiles?: true;
 }
 /** Une dizaine : le Notre Père, dix Je vous salue, puis le Gloire soit au Père et ce que la page met à la fin. */
 export const ROSAIRE: Forme = { cle: 'chapelet-grains', groupes: 5, petits: 10, gloria: true, queue: 0 };
@@ -24,6 +26,19 @@ export const ROSAIRE: Forme = { cle: 'chapelet-grains', groupes: 5, petits: 10, 
  * autres grains » (Beringer 1925, t. I, n° 913).
  */
 export const ANGELIQUE: Forme = { cle: 'chapelet-grains:angelique', groupes: 9, petits: 3, gloria: false, queue: 4 };
+
+/**
+ * La petite couronne : trois fois un Notre Père, quatre Je vous salue et un Gloire au Père. Elle a son fondement dans la femme
+ * « couronnée de douze étoiles » (Montfort, Traité, Gaume, 1843, p. 204) : ses douze Je vous salue sont douze étoiles.
+ */
+export const PETITE_COURONNE: Forme = {
+	cle: 'chapelet-grains:petite-couronne',
+	groupes: 3,
+	petits: 4,
+	gloria: true,
+	queue: 0,
+	etoiles: true
+};
 
 const parGroupe = (f: Forme) => 1 + f.petits + (f.gloria ? 1 : 0);
 export const pasDeLaForme = (f: Forme) => f.groupes * parGroupe(f) + f.queue;
@@ -76,6 +91,7 @@ export const SELON_LE_TEMPS = 'chapelet-selon-le-temps';
 /** Au-delà, une seule phrase suffit à l'ouverture d'une méditation. */
 const ASSEZ = 110;
 const TROP = 300;
+const APPEL = 15;
 /** Fins de phrase où l'on peut couper : suivies d'une majuscule, hors abréviation, italique et guillemets refermés. */
 function finsDePhrase(t: string): number[] {
 	return [...t.matchAll(/[.!?…]+[*»)]*(?=\s+[*«(—]*\s*\p{Lu}|\s*$)/gu)]
@@ -89,7 +105,8 @@ function finsDePhrase(t: string): number[] {
 }
 /** La première phrase d'un texte, ou les deux premières si elles sont courtes : toujours le début exact du texte. */
 export function debutDe(texte: string): string {
-	const [une, deux] = finsDePhrase(texte);
+	// « O Jésus ! » n'est qu'un appel : on ne coupe pas après lui
+	const [une, deux] = finsDePhrase(texte).filter((fin, i, l) => fin === texte.length || fin - (l[i - 1] ?? 0) > APPEL);
 	if (une === undefined) return texte;
 	return texte.slice(0, une < ASSEZ && deux !== undefined && deux <= TROP ? deux : une);
 }
@@ -131,6 +148,18 @@ export function salutationsDe(corps: string): Salutation[] {
 	});
 }
 
+/**
+ * Une des trois couronnes de la petite couronne (Quérard, 1898) : sous « ## I — Notre Père », quatre « ### 1. Je vous salue,
+ * Marie », chacun avec sa louange, puis la dernière ligne, « *Gloire au Père…* ».
+ */
+export function couronneDe(corps: string): { louanges: string[]; fin: string } | null {
+	const [tete, ...parties] = corps.trim().split(/^### \d+\. Je vous salue, Marie\n+/m);
+	const i = parties.at(-1)?.lastIndexOf('\n\n') ?? -1;
+	if (!/^## I{1,3} — Notre Père\s*$/.test(tete) || parties.length !== PETITE_COURONNE.petits || i < 0) return null;
+	const derniere = parties[parties.length - 1];
+	return { louanges: [...parties.slice(0, -1), derniere.slice(0, i)].map((x) => x.trim()), fin: derniere.slice(i).trim() };
+}
+
 // ---- le dessin : les grains sur une boucle, à partir du bas, dans le sens des aiguilles d'une montre
 
 export interface Grain {
@@ -141,6 +170,11 @@ export interface Grain {
 	pas: number;
 }
 export const CADRE = { l: 340, h: 400 };
+/** Une étoile à cinq branches, au centre du grain. */
+export const ETOILE = `M${Array.from({ length: 10 }, (_, i) => {
+	const [r, a] = [i % 2 ? 4.4 : 10, (Math.PI * i) / 5];
+	return `${(r * Math.sin(a)).toFixed(1)} ${(-r * Math.cos(a)).toFixed(1)}`;
+}).join('L')}Z`;
 export const CHEMIN = 'M170 384C80 384 16 300 16 196S86 16 170 16S324 92 324 196S260 384 170 384';
 type P = [number, number];
 const COURBES: [P, P, P, P][] = [

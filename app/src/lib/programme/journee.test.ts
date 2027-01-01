@@ -20,6 +20,14 @@ const calculer = (date: string, programme: Programme = PROGRAMME, extra = {}) =>
 const ligne = (jr: Journee, id: string) => jr.lignes.find((l) => l.id === id);
 const textesDe = (jr: Journee, id: string) => (ligne(jr, id)?.sections ?? []).map((s) => s.texte);
 
+/** Dévotions du lundi et du vendredi que la fête apporte (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md). */
+const DEVOTIONS_DE_FETE = [
+	'eudes1905:elevation-mystere-enfance',
+	'mechtilde1921:cinq-joies-de-la-resurrection',
+	'anselme1848:t2-meditation-14-au-saint-esprit',
+	'precieuxsang1890:sept-allegresses-de-marie'
+];
+
 describe('texte.ts', () => {
 	const t = '## A\n\nun\n\n### 1° x\n\ndeux\n\n### 2° y\n\ntrois\n\n## B\n\nquatre';
 	it('extrait une section jusqu’au titre de même niveau', () => {
@@ -306,14 +314,14 @@ describe('journee()', () => {
 		const LIGNE = 'prog:couronne-angelique';
 		const annee = CALENDRIER.map((jour) => journee(PROGRAMME, { jour, pratiques: PLAN, corps }));
 		const mots = (t: string) => t.split(/\s+/).join(' ');
-		it('chaque jour de l’année : une ligne à elle, le matin, au rang ordinaire, le texte entier et une seule fois', () => {
+		it('chaque jour de l’année : une ligne à elle, le matin, au rang optionnel, le texte entier et une seule fois', () => {
 			const entree = PROGRAMME.entrees.find((e) => e.id === LIGNE)!;
-			expect(entree.rang).toBeUndefined();
+			expect(entree.rang).toBe('supererogatoria');
 			expect(entree.quand).toBeUndefined();
 			for (const jr of annee) {
 				const l = ligne(jr, LIGNE)!;
 				expect(l, jr.date).toBeDefined();
-				expect(l.rang ?? 'pia', jr.date).toBe('pia');
+				expect(l.rang, jr.date).toBe('supererogatoria');
 				expect(l.moment, jr.date).toBe('matin');
 				expect(jr.textes.get(ANGELIQUE), jr.date).toEqual([LIGNE]);
 				const dits = l.sections.filter((s) => s.genre === 'texte');
@@ -388,7 +396,11 @@ describe('journee()', () => {
 			expect(corps('beringer:chapelet-des-morts')).toBeTruthy();
 			const lundis = annee.filter((jr) => new Date(jr.date + 'T12:00:00').getDay() === 1);
 			expect(lundis.length).toBeGreaterThan(50);
-			for (const jr of lundis) {
+			// à Noël, à Pâques, à la Pentecôte et aux fêtes de la Vierge, la prière de la fête prend la place (31 déc.)
+			const deFete = lundis.filter((jr) => DEVOTIONS_DE_FETE.includes(ligne(jr, 'prog:devotion-lundi')!.sections[0].texte!));
+			expect(deFete.map((jr) => jr.date)).toEqual(['2026-12-28', '2027-03-29', '2027-04-05', '2027-05-17']);
+			for (const jr of deFete) expect(jr.textes.has('paroissien:de-profundis'), jr.date).toBe(false);
+			for (const jr of lundis.filter((x) => !deFete.includes(x))) {
 				const s = ligne(jr, 'prog:devotion-lundi')!.sections;
 				expect(s[0], jr.date).toMatchObject({ texte: 'paroissien:de-profundis' });
 				expect(s[0].titre, jr.date).toBeUndefined();
@@ -503,6 +515,11 @@ describe('prières de sainte Gertrude dans la dévotion du jour (demande du 22 n
 			const l = ligne(calculer(j.date), `prog:devotion-${JOURS[k]}`);
 			if (!l) continue;
 			const g = l.sections.filter((s) => s.texte?.startsWith('gertrude:'));
+			// lundi ou vendredi de fête : la prière de la fête seule (31 déc.)
+			if ([1, 5].includes(k) && l.sections.some((s) => DEVOTIONS_DE_FETE.includes(s.texte!))) {
+				expect(g, j.date).toHaveLength(0);
+				continue;
+			}
 			expect(g, j.date).toHaveLength(1);
 			if (!vues.has(JOURS[k])) vues.set(JOURS[k], new Set());
 			vues.get(JOURS[k])!.add(g[0].texte!);
@@ -1073,7 +1090,7 @@ describe('lot A des archiconfréries intégré (décisions du 26 nov.)', () => {
 		'lefebvre1870:priere-sainte-gertrude-ave-candidum'
 	];
 	it('vendredi : les litanies de la Passion et des Sept-Douleurs (Lefebvre) entrent dans la roue, une par semaine', () => {
-		const vendredis = ['2026-12-04', '2026-12-11', '2026-12-18', '2026-12-25', '2027-01-01', '2027-01-08', '2027-01-15', '2027-01-22'];
+		const vendredis = ['2026-12-04', '2026-12-11', '2026-12-18', '2027-01-08', '2027-01-15', '2027-01-22', '2027-01-29', '2027-02-05'];
 		const vues = new Set(vendredis.flatMap((d) => t(d, 'prog:chapelet')).filter((x) => x?.includes('litanies')));
 		expect(vues).toEqual(
 			new Set([
@@ -1086,10 +1103,16 @@ describe('lot A des archiconfréries intégré (décisions du 26 nov.)', () => {
 		for (const d of vendredis) expect(t(d, 'prog:chapelet').filter((x) => x?.includes('litanies'))).toHaveLength(1);
 	});
 	it('premier vendredi : un texte de préparation à la mort, qui change chaque mois', () => {
-		const premiers = ['2026-12-04', '2027-01-01', '2027-02-05', '2027-03-05', '2027-04-02'];
+		const premiers = ['2026-12-04', '2027-02-05', '2027-03-05', '2027-05-07', '2027-06-04', '2027-07-02', '2027-08-06', '2027-09-03'];
 		const choisis = premiers.map((d) => t(d, 'prog:devotion-vendredi').filter((x) => PREPARATION.includes(x ?? '')));
 		for (const c of choisis) expect(c).toHaveLength(1);
 		expect(new Set(choisis.flat())).toEqual(new Set(PREPARATION));
+		// le 1er janvier (octave de Noël) et le vendredi de Pâques : la joie de la fête l’emporte (31 déc.)
+		for (const d of ['2027-01-01', '2027-04-02'])
+			expect(
+				t(d, 'prog:devotion-vendredi').some((x) => PREPARATION.includes(x ?? '')),
+				d
+			).toBe(false);
 		expect(t('2026-12-11', 'prog:devotion-vendredi').some((x) => PREPARATION.includes(x ?? ''))).toBe(false);
 		expect(t('2026-12-04', 'prog:devotion-vendredi')).toEqual(t('2026-12-04', 'prog:devotion-vendredi')); // déterministe
 	});
@@ -1571,4 +1594,38 @@ describe('premiers vendredis et samedis : chaque mois du plan, après la série 
 			});
 		});
 	}
+});
+
+describe('heure sainte : page facultative du jeudi (décisions du 31 déc. 2026)', () => {
+	const ANNEE = CALENDRIER.map((j) => calculer(j.date));
+	const HEURE = 'prog:heure-sainte';
+	it('proposée chaque jeudi dans la dévotion du jour, et jamais une ligne d’aucun jour', () => {
+		for (const jr of ANNEE) {
+			const jeudi = new Date(jr.date + 'T12:00:00').getDay() === 4;
+			expect(
+				jr.proposees.map((l) => [l.id, l.dans]),
+				jr.date
+			).toEqual(jeudi ? [[HEURE, 'prog:devotion-jeudi']] : []);
+			if (jeudi) expect(ligne(jr, 'prog:devotion-jeudi'), jr.date).toBeDefined();
+			for (const id of [HEURE, 'prog:triple-couronne']) expect(ligne(jr, id), jr.date).toBeUndefined();
+			for (const id of ['prog:petite-couronne', 'prog:chapelet', 'prog:couronne-angelique']) expect(ligne(jr, id), jr.date).toBeDefined();
+		}
+	});
+	it('ses textes n’entrent pas dans ceux du jour ; dite, elle compte pour ses indulgences, sans rien ajouter à ce qui est demandé', () => {
+		const jr = calculer('2027-01-07');
+		expect(jr.textes.has('precieuxsang1890:heure-sainte-colloques')).toBe(false);
+		const bilan = (n: number) => indulgencesDuJour(jr, (l) => (l.id === HEURE ? n : 0), new Map(), INDULGENCES);
+		expect(bilan(0).gagnees.jours).toBe(0);
+		expect(bilan(1).gagnees.jours).toBeGreaterThan(0);
+		expect(bilan(1).possibles).toEqual(bilan(0).possibles);
+	});
+	it('désactivée par l’utilisateur, elle n’est plus proposée ; sa durée réglée est gardée', () => {
+		const regle = (r: object) => calculer('2027-01-07', PROGRAMME, { reglages: [{ id: HEURE, modifieLe: '', ...r }] }).proposees;
+		expect(regle({ actif: false })).toEqual([]);
+		expect(regle({ duree: 60 })[0].duree).toBe(60);
+	});
+	it('un réglage resté sur l’ancienne ligne de la Triple Couronne ne la fait pas revenir', () => {
+		const jr = calculer('2027-01-08', PROGRAMME, { reglages: [{ id: 'prog:triple-couronne', rang: 'praecipua', modifieLe: '' }] });
+		expect(ligne(jr, 'prog:triple-couronne')).toBeUndefined();
+	});
 });
