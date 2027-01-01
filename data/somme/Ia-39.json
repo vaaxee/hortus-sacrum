@@ -194,7 +194,7 @@
    "ref": "Iª q. 39 a. 4",
    "titre": {
     "la": "Utrum nomina essentialia concreta possint supponere pro Persona",
-    "fr": "Les noms essentiels concrets peuvent-ils se dire de la personne"
+    "fr": "Les noms essentiels concrets peuvent-ils se dire de la personne?"
    },
    "objections": [
     {
@@ -479,7 +479,7 @@
    "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
    "url": "https://archive.org/details/sommetheologique02thom",
    "controle": "https://archive.org/details/sommetheologique0002thom",
-   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
   },
   "la": {
    "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
@@ -493,5 +493,5 @@
    236
   ]
  },
- "revision": 1
+ "revision": 2
 }

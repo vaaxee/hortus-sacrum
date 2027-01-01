@@ -7,7 +7,8 @@
    calendrier (data/calendar, champ `fichier_divinum_officium`, section [Oratio] du fichier latin de DO) doit se
    retrouver dans les Laudes produites par le moteur de DO. Un désaccord signale une erreur de précédence de l'un des
    deux. Les écarts connus sont listés dans CONNUS avec leur raison.
-3. Aucun renvoi DO non résolu (« &psalm », « $Pater », « @Commune ») ni balise HTML ne reste dans le texte.
+3. Aucun renvoi DO non résolu (« &psalm », « $Pater », « @Commune ») ni balise HTML ne reste dans le texte, et aucun titre n'est
+   fait d'une seule lettre (lettrine ou « N. » détachés de leur ligne).
 """
 from __future__ import annotations
 
@@ -83,6 +84,9 @@ def main() -> int:
         tout = "\n".join(heures)
         if re.search(r"<[A-Za-z/][^>]*>|&psalm|\$[A-Z][a-z]+ [a-z]|@[A-Z][a-z]+[:/]", tout):
             fautes.append(f"{j['date']} : reste de HTML ou de renvoi DO")
+        # une lettre seule (lettrine « O » d'une strophe, « N. » pour un nom) n'est pas un titre
+        for t in re.findall(r"^#+ (\S{1,2})$", tout, re.M):
+            fautes.append(f"{j['date']} : titre d'une seule lettre, « {t} »")
         o = oraison(j.get("fichier_divinum_officium") or "")
         if o:
             # jusqu'au premier « N. » (le nom du saint, que DO remplace), huit mots au plus

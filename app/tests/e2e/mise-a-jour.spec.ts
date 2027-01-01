@@ -34,7 +34,7 @@ async function servir() {
 		if (/(index\.html|service-worker\.js|version\.json)$/.test(f)) corps = Buffer.from(corps.toString().replaceAll(sienne, etat.version));
 		const etag = `"${createHash('md5').update(corps).digest('hex')}"`;
 		const tetes = { 'content-type': TYPES[extname(f)] ?? 'application/octet-stream', etag, 'cache-control': 'max-age=0, must-revalidate' };
-		if (etat.version !== sienne && chemin.startsWith('/data/') && !/recueils|breviaire/.test(chemin)) {
+		if (etat.version !== sienne && chemin.startsWith('/data/') && !/recueils|breviaire|somme\/I/.test(chemin)) {
 			if (etat.coupeApres-- <= 0) return void r.destroy();
 		}
 		if (q.headers['if-none-match'] === etag) {
@@ -161,6 +161,41 @@ test.describe('une version de l’app à la suivante', () => {
 			await expect(page).toHaveURL(/\/calendrier$/);
 			await page.goto(s.url);
 			await expect(note).toHaveValue('Note écrite avant la mise à jour', { timeout: 60_000 });
+		} finally {
+			s.fermer();
+		}
+	});
+
+	test('un fichier passé de l’installation à la prise d’avance reste sur l’appareil : la Somme se lit sans réseau', async ({
+		page,
+		context
+	}) => {
+		const s = await servir();
+		try {
+			// comme les appareils d'avant : les questions de la Somme dans le cache de l'app, pas dans celui des données
+			await installer(page, s.url, s.sienne);
+			await context.route('**/data/somme/I*', (r) => r.abort());
+			const avant = await page.evaluate(async (nom) => {
+				const index = (await (await fetch('/data/somme/index.json')).json()) as { articles: { fichier: string }[] };
+				const app = await caches.open(nom);
+				const fichiers = [...new Set(index.articles.map((a) => '/data/somme/' + a.fichier))];
+				for (const f of fichiers) await app.put(f, Response.json({ ancien: f }));
+				const donnees = await caches.open('hortus-donnees');
+				for (const f of fichiers) await donnees.delete(f);
+				return fichiers.length;
+			}, `hortus-${s.sienne}`);
+			expect(avant).toBeGreaterThan(40);
+			s.etat.version = 'v2';
+			await page.evaluate(() => navigator.serviceWorker.getRegistration().then((r) => r?.update()));
+			await expect.poll(() => cachesDe(page), { timeout: 60_000 }).toEqual(['hortus-v2']);
+			await context.setOffline(true);
+			const lus = await page.evaluate(async () => {
+				const donnees = await caches.open('hortus-donnees');
+				const cles = (await donnees.keys()).map((r) => new URL(r.url).pathname).filter((f) => f.startsWith('/data/somme/'));
+				const corps = await Promise.all(cles.map(async (f) => ((await (await fetch(f)).json()) as { ancien?: string }).ancien === f));
+				return corps.length;
+			});
+			expect(lus).toBe(avant);
 		} finally {
 			s.fermer();
 		}

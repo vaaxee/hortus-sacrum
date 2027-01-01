@@ -1018,6 +1018,44 @@ describe('déconnexion et autre compte', () => {
 		expect(serveur.doc('marie', 'fetes:f')).toBeTruthy();
 		expect(serveur.doc('marie', 'textes:a')?.contenu.corps).toBe('De Marthe.');
 	});
+	it.each(['ouvrir', 'emporter'] as const)(
+		'le carnet de grâces : jamais au compte, jamais à l’autre, mais dans la sauvegarde (%s)',
+		async (choix) => {
+			const carnet = JSON.stringify([{ date: '2027-01-14', texte: 'Grâce de Marthe' }]);
+			const a = await (await neuf()).connecter(U);
+			a.stockage.setItem('graces', carnet);
+			await a.fini();
+			const fichier = await a.base.exporter();
+			expect(JSON.stringify(fichier)).toContain('Grâce de Marthe');
+			await a.sync.deconnecter();
+			await a.connecter('marie');
+			expect(a.stockage.getItem('graces')).toBeNull();
+			await a.sync.choisir(choix);
+			await a.fini();
+			expect(JSON.stringify(await a.base.exporter())).not.toContain('Grâce de Marthe');
+			await a.sync.deconnecter();
+			await a.connecter(U);
+			await a.sync.choisir('ouvrir');
+			await a.fini();
+			expect(a.stockage.getItem('graces')).toBe(carnet);
+			expect(JSON.stringify([...serveur.de(U), ...serveur.de('marie')])).not.toContain('Grâce');
+			a.stockage.removeItem('graces');
+			await a.base.importer(fichier, 'fusionner');
+			expect(a.stockage.getItem('graces')).toBe(carnet);
+		}
+	);
+	it('« Tout remplacer » par un fichier au carnet vide : l’état d’avant contient le carnet, et le rend', async () => {
+		const carnet = JSON.stringify([{ date: '2027-01-14', texte: 'La paix.' }]);
+		const a = await neuf();
+		const vide = await a.base.exporter();
+		expect(vide.graces).toEqual([]);
+		a.stockage.setItem('graces', carnet);
+		const avant = await a.base.exporter();
+		await a.base.importer(vide, 'remplacer');
+		expect(a.stockage.getItem('graces')).toBeNull();
+		await a.base.importer(avant, 'remplacer', true);
+		expect(a.stockage.getItem('graces')).toBe(carnet);
+	});
 	it.each(['ouvrir', 'emporter'] as const)('les notes de confession ne passent jamais à l’autre compte (%s)', async (choix) => {
 		const a = await (await neuf()).connecter(U);
 		await a.fini();

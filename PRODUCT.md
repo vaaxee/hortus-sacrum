@@ -79,7 +79,8 @@ Donner chaque jour, sur le téléphone, **ce qu'il y a à prier aujourd'hui et p
   (CLAUDE.md § 11).
 - Hors ligne : données livrées dans l'app (`static/data`), base locale ; le Bréviaire romain est résolu hors ligne pour
   2026-2027.
-- Pas de propre de France (calendrier romain universel) ; fêtes personnelles ajoutées dans l'app (SPEC § 9).
+- Propre de France, sans diocèse particulier, par-dessus le calendrier romain universel (décision du 1er janv. 2027) ; fêtes
+  personnelles ajoutées dans l'app (SPEC § 9).
 - Terminologie à garder : Ordinaire, Propre, office, rang, commémoraison, Introït, station, Quatre-Temps, rubrique, ℣/℟,
   neuvaine, trentain, couronne, jaculatoire, indulgence, « usage » (en minuscules).
 

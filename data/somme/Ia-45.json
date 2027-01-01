@@ -1,0 +1,444 @@
+{
+ "ref": "Iª q. 45",
+ "partie": "Ia",
+ "question": 45,
+ "titre": {
+  "la": "De modo emanationis rerum a primo principio",
+  "fr": "De la manière dont les êtres émanent du premier principe."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de modo emanationis rerum a primo principio, qui dicitur creatio. De qua quaeruntur octo. Primo, quid sit creatio. Secundo, utrum Deus possit aliquid creare. Tertio, utrum creatio sit aliquod ens in rerum natura. Quarto, cui competit creari. Quinto, utrum solius Dei sit creare. Sexto, utrum commune sit toti Trinitati, aut proprium alicuius personae. Septimo, utrum vestigium aliquod Trinitatis sit in rebus creatis. Octavo, utrum opus creationis admisceatur in operibus naturae et voluntatis.",
+  "fr": "Après ce qui précède, nous allons rechercher comment les êtres émanent du premier principe, ou comment ils sont créés.\n\nHuit questions se présentent ici : 1° Créer, est-ce faire quelque chose de rien? 2° Dieu peut-il créer? 3° La création est-elle quelque chose dans la créature? 4° La création a-t-elle pour objet les choses composées et subsistantes? 5° Dieu seul peut-il créer? 6° Créer est-il le propre d’une des personnes divines? 7° Y a-t-il dans les créatures des vestiges de la sainte Trinité? 8° Enfin la création se joint-elle aux œuvres de la nature et de l’art?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 45 a. 1",
+   "titre": {
+    "la": "Utrum creare sit ex nihilo aliquid facere",
+    "fr": "Créer est-ce faire quelque chose de rien?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod creare non sit ex nihilo aliquid facere. Dicit enim Augustinus, contra adversarium legis et prophetarum, *facere est quod omnino non erat, creare vero est ex eo quod iam erat educendo aliquid constituere*.",
+     "fr": "Il paraît que créer ce n’est pas faire quelque chose de rien. 1° Saint Augustin dit, Contra adv. leg. et proph., 1, 23 : « Faire, c’est produire une chose qui n’étoit pas encore; mais créer, c’est donner un nouvel état à une chose qui étoit déjà. » Donc, etc."
+    },
+    {
+     "la": "Praeterea, nobilitas actionis et motus ex terminis consideratur. Nobilior igitur est actio quae ex bono in bonum est, et ex ente in ens, quam quae est ex nihilo in aliquid. Sed creatio videtur esse nobilissima actio, et prima inter omnes actiones. Ergo non est ex nihilo in aliquid, sed magis ex ente in ens.",
+     "fr": "2° La noblesse de l’action, comme celle du mouvement, se tire des termes qui la limitent; donc l’action qui va du bien au bien, de l’être à l’être, est plus noble que celle qui part du néant pour arriver à quelque chose. Or la création est la première et la plus noble de toutes les actions : donc elle ne va pas du néant à quelque chose, mais de l’être à l’être."
+    },
+    {
+     "la": "Praeterea, haec praepositio ex importat habitudinem alicuius causae, et maxime materialis; sicut cum dicimus quod statua fit ex aere. Sed nihil non potest esse materia entis, nec aliquo modo causa eius. Ergo creare non est ex nihilo aliquid facere.",
+     "fr": "3° La prépositive de, qui se trouve dans l’expression faire de rien, dénonce la cause, et la cause matérielle, comme lorsque nous disons statue faite d’airain. Or le néant ne peut être ni la cause, ni la matière de l’être : donc créer ce n’est pas faire quelque chose de rien."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod super illud Gen. I, *in principio creavit Deus caelum* etc., dicit Glossa quod creare est aliquid ex nihilo facere.",
+    "fr": "Mais la Glose, commentant ce passage de la Genèse : « Au commencement Dieu créa le ciel et la terre, » dit : « Créer, c’est faire quelque chose de rien. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, non solum oportet considerare emanationem alicuius entis particularis ab aliquo particulari agente, sed etiam emanationem totius entis a causa universali, quae est Deus, et hanc quidem emanationem designamus nomine creationis. Quod autem procedit secundum emanationem particularem, non praesupponitur emanationi, sicut, si generatur homo, non fuit prius homo, sed homo fit ex non homine, et album ex non albo. Unde, si consideretur emanatio totius entis universalis a primo principio, impossibile est quod aliquod ens praesupponatur huic emanationi. Idem autem est nihil quod nullum ens. Sicut igitur generatio hominis est ex non ente quod est non homo, ita creatio, quae est emanatio totius esse, est ex non ente quod est nihil.",
+    "fr": "Il faut dire ceci : il y a deux sortes d’émanation, comme nous l’avons vu dans un article précédent : celle d’un être particulier sortant d’une cause individuelle; puis celle de tout l’être dérivant de la cause universelle, de Dieu, et c’est ici précisément ce qu’on appelle création. Or l’être particulier qui émane de sa cause n’étoit pas avant cette émanation : ainsi l’homme engendré n’étoit pas avant sa génération, il devient homme de non-homme qu’il étoit. Pareillement tout l’être universel émanant du premier principe n’étoit pas avant son émanation; il est fait être de non-être qu’il étoit. Eh bien, non-être et néant, c’est la même chose. De même donc que la génération de l’homme se fait de ce non-être qui est le non-homme, ainsi la création, c’est-à-dire l’émanation de tout l’être, se fait de cet autre non-être qui est le néant."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus aequivoce utitur nomine creationis, secundum quod creari dicuntur ea quae in melius reformantur, ut cum dicitur aliquis creari in episcopum. Sic autem non loquimur hic de creatione, sed sicut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin prend le mot créer improprement, dans le sens d’élever à un état plus parfait ou de promouvoir à une plus haute dignité, comme lorsque nous disons créer évêque. Mais ce n’est point ainsi que nous employons le terme création; nous lui donnons le sens que nous avons expliqué tout à l’heure."
+    },
+    {
+     "la": "Ad secundum dicendum quod mutationes accipiunt speciem et dignitatem non a termino a quo, sed a termino ad quem. Tanto ergo perfectior et prior est aliqua mutatio, quanto terminus ad quem illius mutationis est nobilior et prior; licet terminus a quo, qui opponitur termino ad quem, sit imperfectior. Sicut generatio simpliciter est nobilior et prior quam alteratio, propter hoc quod forma substantialis est nobilior quam forma accidentalis, tamen privatio substantialis formae, quae est terminus a quo in generatione, est imperfectior quam contrarium, quod est terminus a quo in alteratione. Et similiter creatio est perfectior et prior quam generatio et alteratio, quia terminus ad quem est tota substantia rei. Id autem quod intelligitur ut terminus a quo, est simpliciter non ens.",
+     "fr": "2° Les transmutations empruntent leur espèce et leur dignité, non pas au terme de départ, mais au terme d’arrivée. Quel que soit donc le terme de départ, la mutation est d’autant plus parfaite que le terme d’arrivée l’est davantage : ainsi la génération est plus noble que l’altération, pourquoi? parce que, si la génération trouve son terme initial dans la forme accidentelle, elle a la forme substantielle pour terme final, tandis que le contraire a lieu dans l’altération. Semblablement la création est plus parfaite et plus élevée que la génération et que l’altération; car, pour avoir son premier terme dans le néant, elle n’en trouve pas moins le dernier dans toute la substance des choses créées."
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum dicitur aliquid ex nihilo fieri, haec praepositio ex non designat causam materialem, sed ordinem tantum; sicut cum dicitur, ex mane fit meridies, idest, post mane fit meridies. Sed intelligendum est quod haec praepositio ex potest includere negationem importatam in hoc quod dico nihil, vel includi ab ea. Si primo modo, tunc ordo remanet affirmatus, et ostenditur ordo eius, quod est ad non esse praecedens. Si vero negatio includat praepositionem, tunc ordo negatur, et est sensus, fit ex nihilo, idest non fit ex aliquo; sicut si dicatur, iste loquitur de nihilo, quia non loquitur de aliquo. Et utroque modo verificatur, cum dicitur ex nihilo aliquid fieri. Sed primo modo, haec praepositio ex importat ordinem, ut dictum est, secundo modo, importat habitudinem causae materialis, quae negatur.",
+     "fr": "3° La prépositive de, renfermée dans l’expression faire de rien, n’indique pas la cause matérielle, mais un ordre de succession : ainsi les mots : rendre un objet blanc de noir qu’il étoit, marquent que la blancheur vient dans cet objet après la couleur noire. Mais la particule de peut être ou ne pas être comprise dans la négation qu’exprime le mot rien : quand elle est comprise dans cette négation, l’ordre de succession subsiste, et la locution faire de rien dénote que l’être vient après le néant; quand la particule n’est pas comprise dans la négation, l’idée de succession disparoît, et faire de rien signifie ne pas faire de quelque chose : ainsi quand on dit : « Il ne parle de rien, » cela veut dire : « Il ne parle pas de quelque chose. » Dans les deux cas, la locution faire de rien marque un sens vrai; mais, dans le premier, la particule de annonce un ordre de succession; dans le second, elle implique avec négation la cause matérielle."
+    }
+   ],
+   "pages": {
+    "fr": [
+     335,
+     338
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 45 a. 2",
+   "titre": {
+    "la": "Utrum Deus possit aliquid creare",
+    "fr": "Dieu peut-il créer quelque chose?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Deus non possit aliquid creare. Quia secundum philosophum, I Physic., antiqui philosophi acceperunt ut communem conceptionem animi, ex nihilo nihil fieri. Sed potentia Dei non se extendit ad contraria primorum principiorum; utpote quod Deus faciat quod totum non sit maius sua parte, vel quod affirmatio et negatio sint simul vera. Ergo Deus non potest aliquid ex nihilo facere, vel creare.",
+     "fr": "Il paroît que Dieu ne peut rien créer. 1° Tous les anciens philosophes ont admis comme un premier principe, dit Aristote, que « rien ne se fait de rien. » Or Dieu ne peut faire ce qui est contraire aux premiers principes; par exemple, il ne peut faire que l’affirmation et la négation soient vraies en même temps, ni que le tout ne soit pas plus grand que la partie. Donc Dieu ne peut rien faire de rien, donc il ne peut créer quoi que ce soit."
+    },
+    {
+     "la": "Praeterea, si creare est aliquid ex nihilo facere, ergo creari est aliquid fieri. Sed omne fieri est mutari. Ergo creatio est mutatio. Sed omnis mutatio est ex subiecto aliquo, ut patet per definitionem motus, nam motus est actus existentis in potentia. Ergo est impossibile aliquid a Deo ex nihilo fieri.",
+     "fr": "2° Si créer c’est faire quelque chose de rien, être créé c’est être fait quelque chose. Or être fait quelque chose, c’est changer : donc toute création est un changement. Or le changement implique un sujet existant; car il s’opère par le mouvement, qui se définit « l’acte d’un être existant avec la potentialité. » Donc il n’est pas possible à Dieu de faire quelque chose de rien."
+    },
+    {
+     "la": "Praeterea, quod factum est, necesse est aliquando fieri. Sed non potest dici quod illud quod creatur, simul fiat et factum sit, quia in permanentibus, quod fit, non est, quod autem factum est, iam est; simul ergo aliquid esset et non esset. Ergo, si aliquid fit, fieri eius praecedit factum esse. Sed hoc non potest esse, nisi praeexistat subiectum in quo sustentetur ipsum fieri. Ergo impossibile est aliquid fieri ex nihilo.",
+     "fr": "3° Ce qui est fait a dû se faire. Or la chose créée ne peut être faite et se faire en même temps; car, dans les êtres permanents, ce qui se fait n’est pas encore, et ce qui est fait est déjà : donc se faire précède être fait. Mais se faire implique un sujet préexistant comme support de l’action : donc une chose ne peut se faire de rien."
+    },
+    {
+     "la": "Praeterea, infinitam distantiam non est pertransire. Sed infinita distantia est inter ens et nihil. Ergo non contingit ex nihilo aliquid fieri.",
+     "fr": "4° Il est impossible de franchir une distance infinie. Or il y a une distance infinie entre l’être et le néant : donc il est impossible de tirer l’être du néant, de faire quelque chose de rien, de créer quoi que ce soit."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. I, *in principio creavit Deus caelum et terram*.",
+    "fr": "Mais il est écrit, Gen., I, 1 : « Au commencement Dieu créa le ciel et la terre. » Sur quoi la Glose dit : « Créer, c’est faire quelque chose de rien. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod non solum non est impossibile a Deo aliquid creari, sed necesse est ponere a Deo omnia creata esse, ut ex praemissis habetur. Quicumque enim facit aliquid ex aliquo, illud ex quo facit praesupponitur actioni eius, et non producitur per ipsam actionem, sicut artifex operatur ex rebus naturalibus, ut ex ligno et aere, quae per artis actionem non causantur, sed causantur per actionem naturae. Sed et ipsa natura causat res naturales quantum ad formam, sed praesupponit materiam. Si ergo Deus non ageret nisi ex aliquo praesupposito, sequeretur quod illud praesuppositum non esset causatum ab ipso. Ostensum est autem supra quod nihil potest esse in entibus quod non sit a Deo, qui est causa universalis totius esse. Unde necesse est dicere quod Deus ex nihilo res in esse producit.",
+    "fr": "Il faut dire ceci : Non-seulement il est possible, mais il est nécessaire que toutes les choses aient été créées par Dieu; cette proposition résulte manifestement de ce qui précède. Quand l’homme fait une chose d’une autre chose, ce dont il fait est, non pas produit par lui, mais antérieur à son action : ainsi l’artisan tire ses ouvrages des objets naturels, du bois, de la pierre, de l’airain; toutes choses qu’il n’appelle pas à l’existence, mais qui lui sont fournies par la nature. Eh bien, la nature présuppose elle-même la matière, elle ne fait que les formes. Si donc Dieu tiroit les choses d’un objet préexistant, il ne produiroit point cet objet de rien. Or nous avons prouvé que les êtres ne renferment rien qui ne vienne de Dieu, cause universelle de tout l’être : donc Dieu fait passer les choses du néant à l’être."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod antiqui philosophi, sicut supra dictum est, non consideraverunt nisi emanationem effectuum particularium a causis particularibus, quas necesse est praesupponere aliquid in sua actione, et secundum hoc erat eorum communis opinio, ex nihilo nihil fieri. Sed tamen hoc locum non habet in prima emanatione ab universali rerum principio.",
+     "fr": "Je réponds aux arguments : 1° N’admettant que des effets pour ainsi dire individuels, les anciens philosophes ne reconnoissoient non plus que des causes particulières; et comme tout, dans cette région inférieure de l’individualité, sort d’une matière préexistante, ils disoient conséquemment que rien ne se fait de rien. Mais il n’en est point ainsi dans la première émanation des choses dérivant du principe universel : ici, l’action se déploie sur le néant."
+    },
+    {
+     "la": "Ad secundum dicendum quod creatio non est mutatio nisi secundum modum intelligendi tantum. Nam de ratione mutationis est, quod aliquid idem se habeat aliter nunc et prius, nam quandoque est idem ens actu, aliter se habens nunc et prius, sicut in motibus secundum quantitatem et qualitatem et ubi; quandoque vero est idem ens in potentia tantum, sicut in mutatione secundum substantiam, cuius subiectum est materia. Sed in creatione, per quam producitur tota substantia rerum, non potest accipi aliquid idem aliter se habens nunc et prius, nisi secundum intellectum tantum; sicut si intelligatur aliqua res prius non fuisse totaliter, et postea esse. Sed cum actio et passio conveniant in substantia motus, et differant solum secundum habitudines diversas, ut dicitur in III Physic., oportet quod, subtracto motu, non remaneant nisi diversae habitudines in creante et creato. Sed quia modus significandi sequitur modum intelligendi, ut dictum est, creatio significatur per modum mutationis, et propter hoc dicitur quod creare est ex nihilo aliquid facere. Quamvis facere et fieri magis in hoc conveniant quam mutare et mutari, quia facere et fieri important habitudinem causae ad effectum et effectus ad causam, sed mutationem ex consequenti.",
+     "fr": "2° La création n’est pas un changement dans la réalité des choses, mais seulement dans la conception de notre esprit. Il y a changement, quand une chose existante devient autre qu’elle n’étoit : c’est tantôt un être qui se modifie, comme dans les altérations de la quantité et de la qualité; tantôt un être qui se transforme, comme dans les mutations substantielles dont la matière est le sujet. Or dans la création (qui produit toute la substance), il n’y a pas réellement de chose existante qui devienne autre qu’elle n’étoit; ce changement s’opère uniquement dans notre esprit, à peu près comme lorsque nous concevons l’existence d’un être qui n’existoit pas auparavant. Puisque l’action et la passion s’unissent pour former le même mouvement et qu’elles ne diffèrent que dans leurs rapports, si nous ôtons le mouvement dans l’action créatrice, il ne restera que les relations de l’être créateur et de l’être créé. Mais comme nous désignons les choses d’après notre manière de les concevoir, nous avons exprimé la création par un mot qui implique le changement, et voilà pourquoi nous disons que créer c’est faire quelque chose de rien. Il est vrai que faire et être fait conviennent mieux, dans cette matière, que changer et être changé; car ces deux premiers termes embrassent les rapports réciproques de la cause et de l’effet, et n’emportent le changement que par voie de conséquence."
+    },
+    {
+     "la": "Ad tertium dicendum quod in his quae fiunt sine motu, simul est fieri et factum esse, sive talis factio sit terminus motus, sicut illuminatio (nam simul aliquid illuminatur et illuminatum est); sive non sit terminus motus, sicut simul formatur verbum in corde et formatum est. Et in his, quod fit, est, sed cum dicitur fieri, significatur ab alio esse, et prius non fuisse. Unde, cum creatio sit sine motu, simul aliquid creatur et creatum est.",
+     "fr": "3° Dans les choses qui se font sans mouvement, se faire et être fait sont simultanés, soit que l’effet constitue le terme de l’acte, comme l’illumination qui est produite et se produit en même temps; soit que l’effet ne constitue pas le terme de l’acte, comme le verbe qui est formé aussitôt qu’il se forme. Dans ces sortes de cas, la chose qui se fait existe : pourquoi disons-nous donc qu’elle se fait? Pour marquer qu’elle est d’une autre et qu’elle n’étoit pas auparavant. Ces principes s’appliquent d’eux-mêmes à la question présente : comme la création se fait sans mouvement, une chose se crée et est créée en même temps."
+    },
+    {
+     "la": "Ad quartum dicendum quod obiectio illa procedit ex falsa imaginatione, ac si sit aliquod infinitum medium inter nihilum et ens, quod patet esse falsum. Procedit autem falsa haec imaginatio ex eo quod creatio significatur ut quaedam mutatio inter duos terminos existens.",
+     "fr": "4° L’argument repose sur l’opinion qu’il existe, entre l’être et le néant, une sorte d’intermédiaire infini. D’où vient cette fausse imagination? De ce que la langue humaine exprime la création comme un changement qui s’opère entre deux termes."
+    }
+   ],
+   "pages": {
+    "fr": [
+     338,
+     342
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 45 a. 3",
+   "titre": {
+    "la": "Utrum creatio sit aliquid in creatura",
+    "fr": "La création est-elle quelque chose dans la créature?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod creatio non sit aliquid in creatura. Sicut enim creatio passive accepta attribuitur creaturae, ita creatio active accepta attribuitur creatori. Sed creatio active accepta non est aliquid in creatore, quia sic sequeretur quod in Deo esset aliquid temporale. Ergo creatio passive accepta non est aliquid in creatura.",
+     "fr": "Il paroît que la création n’est rien dans la créature. 1° La création prise passivement est dans la créature ce que la création prise activement est dans le Créateur. Or la création prise activement n’est rien dans le Créateur; autrement, il y auroit en lui quelque chose de temporel. Donc la création prise passivement n’est rien dans la créature."
+    },
+    {
+     "la": "Praeterea, nihil est medium inter creatorem et creaturam. Sed creatio significatur ut medium inter utrumque, non enim est creator, cum non sit aeterna; neque creatura, quia oporteret eadem ratione aliam ponere creationem qua ipsa crearetur, et sic in infinitum. Creatio ergo non est aliquid.",
+     "fr": "2° Ce qui tient le milieu entre le Créateur et la créature n’est rien. Or la création tient le milieu entre le Créateur et la créature : car elle n’est pas le Créateur, puisqu’elle a un commencement; elle n’est pas non plus la créature, puisqu’il lui faudroit alors une autre création pour lui donner l’existence, et ainsi de suite à l’infini. Donc la création n’est rien dans la créature."
+    },
+    {
+     "la": "Praeterea, si creatio est aliquid praeter substantiam creatam, oportet quod sit accidens eius. Omne autem accidens est in subiecto. Ergo res creata esset subiectum creationis. Et sic idem esset subiectum creationis et terminus. Quod est impossibile, quia subiectum prius est accidente, et conservat accidens; terminus autem posterius est actione et passione cuius est terminus, et eo existente cessat actio et passio. Igitur ipsa creatio non est aliqua res.",
+     "fr": "3° Si la création étoit autre chose que la substance créée, elle en seroit le sujet. Or dans cette hypothèse, comme tout accident réside dans un sujet, la même chose seroit le sujet tout ensemble et le terme de la création. Mais cela ne peut être; car le sujet précède l’accident et le conserve, tandis que le terme suit l’action et la fait cesser dès qu’il existe. Donc la création n’est rien dans la chose créée."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, maius est fieri aliquid secundum totam substantiam, quam secundum formam substantialem vel accidentalem. Sed generatio simpliciter vel secundum quid, qua fit aliquid secundum formam substantialem vel accidentalem, est aliquid in generato. Ergo multo magis creatio, qua fit aliquid secundum totam substantiam, est aliquid in creato.",
+    "fr": "Mais c’est une œuvre plus grande de produire toute la substance d’une chose que d’en produire seulement la forme substantielle ou accidentelle. Or la génération proprement ou improprement dite ne produit que la forme substantielle ou accidentelle, et cependant elle est quelque chose dans l’être engendré. Combien donc plus la création, qui produit toute la substance, est-elle une entité positive dans l’être créé."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod creatio ponit aliquid in creato secundum relationem tantum. Quia quod creatur, non fit per motum vel per mutationem. Quod enim fit per motum vel mutationem, fit ex aliquo praeexistenti, quod quidem contingit in productionibus particularibus aliquorum entium; non autem potest hoc contingere in productione totius esse a causa universali omnium entium, quae est Deus. Unde Deus, creando, producit res sine motu. Subtracto autem motu ab actione et passione, nihil remanet nisi relatio, ut dictum est. Unde relinquitur quod creatio in creatura non sit nisi relatio quaedam ad creatorem, ut ad principium sui esse; sicut in passione quae est cum motu, importatur relatio ad principium motus.",
+    "fr": "Il faut dire ceci : comme la création s’opère sans mouvement ou sans changement, elle met une relation dans la créature, mais rien de plus. Quand une chose se fait par le mouvement ou par le changement, elle se fait d’une chose préexistante, comme on le voit dans la génération particulière des corps; mais cela n’a pas lieu, quand tout l’être est produit par la cause universelle des êtres. Dieu produit donc les choses, dans la création, sans mouvement. Or, si nous ôtons le mouvement de l’action et de la passion, il ne restera qu’un rapport, comme nous l’avons dit. Concluons donc que la création constitue purement et simplement, dans la créature, une relation qui l’unit au Créateur comme au principe de son être : ainsi la passion forme, dans la chose mue, un rapport qui la rattache au principe du mouvement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod creatio active significata significat actionem divinam, quae est eius essentia cum relatione ad creaturam. Sed relatio in Deo ad creaturam non est realis, sed secundum rationem tantum. Relatio vero creaturae ad Deum est relatio realis, ut supra dictum est, cum de divinis nominibus ageretur.",
+     "fr": "Je réponds aux arguments : 1° La création prise activement est une action divine, plus un rapport du Créateur à la créature. Or les actions divines sont l’essence adorable, et les rapports du Créateur à la créature sont seulement rationnels. Mais les relations qui vont de la créature au Créateur n’ont pas la même nature : elles sont réelles, comme nous l’avons dit dans une autre occasion."
+    },
+    {
+     "la": "Ad secundum dicendum quod, quia creatio significatur ut mutatio, sicut dictum est; mutatio autem media quodammodo est inter movens et motum, ideo etiam creatio significatur ut media inter creatorem et creaturam. Tamen creatio passive accepta est in creatura, et est creatura. Neque tamen oportet quod alia creatione creetur, quia relationes, cum hoc ipsum quod sunt, ad aliquid dicantur, non referuntur per aliquas alias relationes, sed per seipsas; sicut etiam supra dictum est, cum de aequalitate personarum ageretur.",
+     "fr": "2° Comme le mot création dénote un changement, et que le changement forme une sorte d’intermédiaire entre le moteur et le mobile, la création semble tenir le milieu entre le Créateur et la créature; mais cela n’empêche pas que la création ne soit dans la créature, et la créature elle-même. Cependant elle n’a pas besoin d’une autre création qui la produise; car les relations (dont l’être est un simple rapport) existent, non par d’autres relations, mais par elles-mêmes. Voilà ce que nous avons vu précédemment."
+    },
+    {
+     "la": "Ad tertium dicendum quod creationis, secundum quod significatur ut mutatio, creatura est terminus, sed secundum quod vere est relatio, creatura est eius subiectum, et prius ea in esse, sicut subiectum accidente. Sed habet quandam rationem prioritatis ex parte obiecti ad quod dicitur, quod est principium creaturae. Neque tamen oportet quod, quandiu creatura sit, dicatur creari, quia creatio importat habitudinem creaturae ad creatorem cum quadam novitate seu incoeptione.",
+     "fr": "3° Quand on prend la création selon le mot qui l’exprime, comme un changement, elle a son terme dans la créature; mais la créature est le sujet de la création, quand on l’envisage dans sa nature, comme relation. Sous le premier point de vue, la créature précède la création dans l’existence, de même que le sujet précède l’accident; mais sous le dernier rapport, la création revendique la priorité sur la créature, comme en étant le principe. Cependant on ne peut dire que la créature est créée aussi longtemps qu’elle est créature; car la création implique dans la créature un rapport au Créateur avec l’idée de commencement."
+    }
+   ],
+   "pages": {
+    "fr": [
+     342,
+     344
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 45 a. 4",
+   "titre": {
+    "la": "Utrum creari sit proprium compositorum et subsistentium",
+    "fr": "La création a-t-elle pour objet les choses composées et subsistantes?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod creari non sit proprium compositorum et subsistentium. Dicitur enim in libro de causis, prima rerum creatarum est esse. Sed esse rei creatae non est subsistens. Ergo creatio proprie non est subsistentis et compositi.",
+     "fr": "Il paroît que la création n’a pas pour objet les choses composées et subsistantes. 1° Nous lisons, dans le Livre des causes, IV : « Ce qui est créé d’abord dans les choses, c’est l’être. » Or l’être n’est pas subsistant dans les choses créées : donc la création n’a pas pour objet spécial les choses composées et subsistantes."
+    },
+    {
+     "la": "Praeterea, quod creatur est ex nihilo. Composita autem non sunt ex nihilo, sed ex suis componentibus. Ergo compositis non convenit creari.",
+     "fr": "2° Ce qui est créé est fait de rien. Or les choses composées ne sont pas faites de rien, mais de leurs éléments : donc les choses composées ne sont pas créées."
+    },
+    {
+     "la": "Praeterea, illud proprie producitur per primam emanationem, quod supponitur in secunda, sicut res naturalis per generationem naturalem, quae supponitur in operatione artis. Sed illud quod supponitur in generatione naturali, est materia. Ergo materia est quae proprie creatur, et non compositum.",
+     "fr": "3° La création produit ce que suppose l’œuvre de la nature, de même que l’œuvre de la nature produit ce que suppose l’œuvre de l’artisan. Or l’œuvre de la nature suppose, quoi? la matière. Donc c’est la matière qui est créée, non pas les choses composées."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. I, *in principio creavit Deus caelum et terram*. Caelum autem et terra sunt res compositae subsistentes. Ergo horum proprie est creatio.",
+    "fr": "Mais il est écrit, Gen., I, 1 : « Au commencement Dieu créa le ciel et la terre. » Or le ciel et la terre sont des choses composées et subsistantes, c’est-à-dire des substances complètes, renfermant tous leurs éléments. Donc, etc."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod creari est quoddam fieri, ut dictum est. Fieri autem ordinatur ad esse rei. Unde illis proprie convenit fieri et creari, quibus convenit esse. Quod quidem convenit proprie subsistentibus, sive sint simplicia, sicut substantiae separatae; sive sint composita, sicut substantiae materiales. Illi enim proprie convenit esse, quod habet esse; et hoc est subsistens in suo esse. Formae autem et accidentia, et alia huiusmodi, non dicuntur entia quasi ipsa sint, sed quia eis aliquid est; ut albedo ea ratione dicitur ens, quia ea subiectum est album. Unde, secundum philosophum, accidens magis proprie dicitur entis quam ens. Sicut igitur accidentia et formae, et huiusmodi, quae non subsistunt, magis sunt coexistentia quam entia; ita magis debent dici concreata quam creata. Proprie vero creata sunt subsistentia.",
+    "fr": "Il faut dire ceci : comme, d’une part, être créé c’est à certain égard être fait; comme, d’une autre part, être fait implique l’existence ou l’être, rien n’est créé que ce qui est ou existe. Or les choses subsistantes existent, qu’elles soient simples comme les substances spirituelles, qu’elles soient composées comme les substances matérielles; car on dit existant ce qui a l’être et subsiste dans son être. Mais les formes, les modalités et les choses pareilles n’existent pas : si on les appelle êtres, ce n’est pas qu’elles aient elles-mêmes l’existence; mais c’est qu’elles font exister d’autres êtres de telle ou telle manière, comme la blancheur fait exister les corps sous le rapport de la couleur; aussi le Philosophe dit-il que l’accident est plus proprement de l’être que l’être lui-même. Comme donc les formes et les accidents ont plutôt la coexistence que l’existence, ils sont plutôt concréés que créés; mais les choses subsistantes sont créées dans le sens propre du mot."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, cum dicitur, prima rerum creatarum est esse, ly esse non importat subiectum creatum; sed importat propriam rationem obiecti creationis. Nam ex eo dicitur aliquid creatum, quod est ens, non ex eo quod est hoc ens, cum creatio sit emanatio totius esse ab ente universali, ut dictum est. Et est similis modus loquendi, sicut si diceretur quod primum visibile est color, quamvis illud quod proprie videtur, sit coloratum.",
+     "fr": "Je réponds aux arguments : 1° Quand l’auteur du Livre des causes dit que « ce qui est d’abord créé dans les choses, c’est l’être, » le mot être ne désigne point la substance créée; mais il dénote l’essence propre de l’objet sur lequel s’exerce la création. Une chose est dite créée parce qu’elle a l’être, et non parce qu’elle a tel ou tel être; car, encore une fois, la création est l’émanation de tout l’être dérivant de la cause universelle. Bien que nous voyons proprement les objets colorés, nous disons que les couleurs sont la première chose visible; eh bien, c’est dans le même sens qu’on dit : « La première chose créée, c’est l’être. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod creatio non dicit constitutionem rei compositae ex principiis praeexistentibus, sed compositum sic dicitur creari, quod simul cum omnibus suis principiis in esse producitur.",
+     "fr": "2° Quand nous disons que Dieu crée les choses composées, cela ne veut pas dire qu’il les forme d’éléments préexistants, mais qu’il les appelle à l’existence avec tous leurs principes constitutifs."
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio illa non probat quod sola materia creetur; sed quod materia non sit nisi ex creatione. Nam creatio est productio totius esse, et non solum materiae.",
+     "fr": "3° L’objection ne prouve pas que la création n’a produit que la matière, mais elle prouve que la matière doit son existence à la création. Car créer, ce n’est pas produire seulement la matière, mais tout l’être des choses."
+    }
+   ],
+   "pages": {
+    "fr": [
+     345,
+     347
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 45 a. 5",
+   "titre": {
+    "la": "Utrum solius Dei sit creare",
+    "fr": "Dieu seul peut-il créer?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod non solius Dei sit creare. Quia secundum philosophum, perfectum est quod potest sibi simile facere. Sed creaturae immateriales sunt perfectiores creaturis materialibus, quae faciunt sibi simile, ignis enim generat ignem, et homo generat hominem. Ergo substantia immaterialis potest facere substantiam sibi similem. Sed substantia immaterialis non potest fieri nisi per creationem, cum non habeat materiam ex qua fiat. Ergo aliqua creatura potest creare.",
+     "fr": "Il paroît que Dieu ne peut pas seul créer. 1° Le Philosophe dit, De anima, II, 34 : « Tout être parfait peut produire son semblable. » Or les êtres matériels, moins parfaits que les êtres immatériels, produisent leur semblable : ainsi le feu fait naître le feu, ainsi l’homme engendre l’homme : donc les êtres immatériels peuvent produire leur semblable. Mais les êtres immatériels doivent nécessairement être produits par création, puisqu’ils ne renferment pas de matière d’où ils puissent être tirés. Donc Dieu ne peut pas seul créer."
+    },
+    {
+     "la": "Praeterea, quanto maior est resistentia ex parte facti, tanto maior virtus requiritur in faciente. Sed plus resistit contrarium quam nihil. Ergo maioris virtutis est aliquid facere ex contrario, quod tamen creatura facit; quam aliquid facere ex nihilo. Multo magis igitur creatura hoc facere potest.",
+     "fr": "2° La force de la cause doit être en raison directe de la résistance de l’effet. Or le contraire oppose plus de résistance que le néant : donc il faut plus de force pour faire une chose de son contraire que pour la faire du néant. Mais les créatures peuvent faire des choses de leur contraire : donc elles peuvent créer."
+    },
+    {
+     "la": "Praeterea, virtus facientis consideratur secundum mensuram eius quod fit. Sed ens creatum est finitum, ut supra probatum est, cum de Dei infinitate ageretur. Ergo ad producendum per creationem aliquid creatum, non requiritur nisi virtus finita. Sed habere virtutem finitam non est contra rationem creaturae. Ergo non est impossibile creaturam creare.",
+     "fr": "3° L’effet est la mesure de la puissance nécessaire dans la cause pour le produire. Or les êtres créés sont finis, comme nous l’avons dit en parlant de l’infinité de Dieu : donc il suffit d’une puissance finie pour les produire. Mais les créatures peuvent avoir une puissance finie : donc elles peuvent créer."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in III de Trin., quod neque boni neque mali Angeli possunt esse creatores alicuius rei. Multo minus igitur aliae creaturae.",
+    "fr": "Mais saint Augustin dit, De Trin., III, 8 : « Ni les bons ni les mauvais anges ne peuvent créer quoi que ce soit. » Combien donc, à plus forte raison, les autres créatures n’ont-elles pas cette puissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod satis apparet in primo aspectu, secundum praemissa, quod creare non potest esse propria actio nisi solius Dei. Oportet enim universaliores effectus in universaliores et priores causas reducere. Inter omnes autem effectus, universalissimum est ipsum esse. Unde oportet quod sit proprius effectus primae et universalissimae causae, quae est Deus. Unde etiam dicitur libro de causis, quod neque intelligentia vel anima nobilis dat esse, nisi inquantum operatur operatione divina. Producere autem esse absolute, non inquantum est hoc vel tale, pertinet ad rationem creationis. Unde manifestum est quod creatio est propria actio ipsius Dei. Contingit autem quod aliquid participet actionem propriam alicuius alterius, non virtute propria, sed instrumentaliter, inquantum agit in virtute alterius; sicut aer per virtutem ignis habet calefacere et ignire. Et secundum hoc, aliqui opinati sunt quod, licet creatio sit propria actio universalis causae, tamen aliqua inferiorum causarum inquantum agit in virtute primae causae, potest creare. Et sic posuit Avicenna quod prima substantia separata, creata a Deo, creat aliam post se, et substantiam orbis, et animam eius; et quod substantia orbis creat materiam inferiorum corporum. Et secundum hunc etiam modum Magister dicit, in V dist. IV Sent., quod Deus potest creaturae communicare potentiam creandi, ut creet per ministerium, non propria auctoritate. Sed hoc esse non potest. Quia causa secunda instrumentalis non participat actionem causae superioris, nisi inquantum per aliquid sibi proprium dispositive operatur ad effectum principalis agentis. Si igitur nihil ibi ageret secundum illud quod est sibi proprium, frustra adhiberetur ad agendum, nec oporteret esse determinata instrumenta determinatarum actionum. Sic enim videmus quod securis, scindendo lignum, quod habet ex proprietate suae formae, producit scamni formam, quae est effectus proprius principalis agentis. Illud autem quod est proprius effectus Dei creantis, est illud quod praesupponitur omnibus aliis, scilicet esse absolute. Unde non potest aliquid operari dispositive et instrumentaliter ad hunc effectum, cum creatio non sit ex aliquo praesupposito, quod possit disponi per actionem instrumentalis agentis. Sic igitur impossibile est quod alicui creaturae conveniat creare, neque virtute propria, neque instrumentaliter sive per ministerium. Et hoc praecipue inconveniens est dici de aliquo corpore, quod creet, cum nullum corpus agat nisi tangendo vel movendo; et sic requirit in sua actione aliquid praeexistens, quod possit tangi et moveri; quod est contra rationem creationis.",
+    "fr": "Il faut dire ceci : on voit au premier coup d’œil, après les discussions précédentes, que créer est l’action propre, exclusive de Dieu. Plus un effet est général, plus doit être universelle la cause qui l’a produit. Or, de tous les effets, l’être même est le plus général : il a donc été produit par la cause la plus universelle, c’est-à-dire par Dieu; aussi lisons-nous, dans le Livre des causes, que l’ame ne nous donne l’être à nous-mêmes que par l’opération divine. Mais, d’un autre côté, produire l’être pur et simple, l’être considéré en lui-même, et non pas dans tel et tel individu, c’est créer dans le sens rigoureux du mot : il est donc manifeste que la création est l’action propre de Dieu.\n\nNous devons ajouter une observation. On voit souvent des choses concourir à l’action d’autres choses comme instrument, non par leur propre énergie, mais en empruntant leur efficace à l’agent principal, comme lorsque l’air échauffe et cause l’ignition par la vertu du feu. De là quelques auteurs, tout en regardant la création comme l’œuvre propre de l’Artisan suprême, ont pensé qu’une cause inférieure, opérant par l’efficacité de la première cause, peut déployer une action créatrice : ainsi Avicenne dit que la première intelligence, après avoir reçu l’existence de l’Auteur des êtres, a produit une autre intelligence, puis celle-ci la substance et l’ame du monde, puis le monde la matière des corps terrestres; ainsi le Maître des Sentences enseigne que le Tout-Puissant peut communiquer à la créature la puissance de tirer, sous ses ordres suprêmes, comme son représentant, l’être du néant. Ni l’une ni l’autre de ces opinions ne peut être admise. Pour que la cause instrumentale participe à l’action de la cause supérieure, il faut que, par une aptitude propre, elle dispose l’objet à recevoir l’effet, comme la hache qui, débitant le bois par son tranchant, produit la forme de l’escabeau, ouvrage de l’agent principal; si elle n’opéroit rien par ses propriétés, on l’emploieroit sans aucun avantage, en pure perte, et l’on n’auroit plus besoin de choisir tel ou tel instrument pour telle ou telle action. Or la création produit précisément ce que supposent les causes créées, savoir l’être même; comme elle opère de rien, elle ne leur offre pas un sujet préexistant qu’elles puissent disposer à recevoir la vertu créatrice. Les créatures ne peuvent donc créer, ni par leur propre vertu, ni comme instrument, ni comme simples représentants de la Divinité. Cela est vrai surtout des substances matérielles : comme les corps n’agissent que par le contact et le mouvement, ils supposent toujours, dans leur action, une matière qu’ils puissent toucher et mouvoir; et dès que vous parlez d’objet préexistant, vous anéantissez l’idée de création."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod aliquod perfectum participans aliquam naturam, facit sibi simile, non quidem producendo absolute illam naturam, sed applicando eam ad aliquid. Non enim hic homo potest esse causa naturae humanae absolute, quia sic esset causa sui ipsius, sed est causa quod natura humana sit in hoc homine generato. Et sic praesupponit in sua actione determinatam materiam per quam est hic homo. Sed sicut hic homo participat humanam naturam, ita quodcumque ens creatum participat, ut ita dixerim, naturam essendi, quia solus Deus est suum esse, ut supra dictum est. Nullum igitur ens creatum potest producere aliquod ens absolute, nisi inquantum esse causat in hoc, et sic oportet quod praeintelligatur id per quod aliquid est hoc, actioni qua facit sibi simile. In substantia autem immateriali non potest praeintelligi aliquid per quod sit haec, quia est haec per suam formam, per quam habet esse, cum sint formae subsistentes. Igitur substantia immaterialis non potest producere aliam substantiam immaterialem sibi similem, quantum ad esse eius; sed quantum ad perfectionem aliquam superadditam; sicut si dicamus quod superior Angelus illuminat inferiorem, ut Dionysius dicit. Secundum quem modum etiam in caelestibus est paternitas, ut ex verbis apostoli patet, Ephes. III, *ex quo omnis paternitas in caelo et in terra nominatur*. Et ex hoc etiam evidenter apparet quod nullum ens creatum potest causare aliquid, nisi praesupposito aliquo. Quod repugnat rationi creationis.",
+     "fr": "Je réponds aux arguments : 1° L’être créé, quand il est parfait, produit son semblable; mais il ne produit pas sa nature absolument, puisqu’il l’a par participation; seulement il la transmet, en l’appliquant pour ainsi dire à un sujet particulier : ainsi l’homme n’est pas la cause de la nature humaine, car autrement il seroit à lui-même son propre principe; mais il est la cause que la nature humaine est dans tel et tel homme individuel, si bien qu’il suppose dans son acte une matière qui lui sert à individualiser son effet. Eh bien, de même que l’homme a la nature humaine par participation, ainsi la créature a par don la nature de l’être, si l’on nous passe le terme; car Dieu seul est son être, comme nous l’avons vu. La créature ne peut donc produire l’être d’une manière absolue, mais seulement dans un sujet individuel; il lui faut donc à elle aussi, dans la production de son semblable, un principe d’individualisation. Or les substances immatérielles ne sont point individualisées par une matière préexistante, mais par la forme même qui leur donne l’être, puisque cette forme est subsistante. Les substances spirituelles ne peuvent donc donner l’existence à d’autres substances qui leur ressemblent; elles peuvent seulement produire, dans celles qui existent déjà, des perfections accidentelles, comme lorsqu’un ange supérieur illumine, selon l’enseignement de l’Aréopagite, un ange inférieur. Voilà la paternité qui existe parmi les esprits célestes; voilà le sens de cette parole de saint Paul, Ephés., III, 15 : « De qui est nommée toute paternité dans le ciel et sur la terre. » Tout cela nous donne un nouveau droit de conclure, ce nous semble, que la créature ne peut rien faire de rien, sans sujet préexistant, c’est-à-dire ne peut créer."
+    },
+    {
+     "la": "Ad secundum dicendum quod ex contrario fit aliquid per accidens, ut dicitur in I Physic., per se autem fit aliquid ex subiecto, quod est in potentia. Contrarium igitur resistit agenti, inquantum impedit potentiam ab actu in quem intendit reducere agens, sicut ignis intendit reducere materiam aquae in actum sibi similem, sed impeditur per formam et dispositiones contrarias, quibus quasi ligatur potentia ne reducatur in actum. Et quanto magis fuerit potentia ligata, tanto requiritur maior virtus in agente ad reducendam materiam in actum. Unde multo maior potentia requiritur in agente, si nulla potentia praeexistat. Sic ergo patet quod multo maioris virtutis est facere aliquid ex nihilo, quam ex contrario.",
+     "fr": "2° Une chose peut être faite accidentellement, comme on le voit dans le Philosophe, de son contraire; mais tout se fait, par soi, d’un sujet existant en puissance. Le contraire résiste donc à l’activité de la cause en écartant la potentialité de l’acte, le sujet de la forme qu’il doit recevoir : ainsi, quand le feu s’efforce d’imprimer à l’eau sa nature, les propriétés contraires immobilisent dans l’élément liquide et retiennent les principes qui pourroient s’en rapprocher. Plus donc les liens qui enchaînent la potence sont forts et multipliés, plus la cause doit avoir d’énergie. Mais s’il n’y avoit point de potentialité, point de sujet, comme dans la création, l’effet demanderoit une vertu plus grande encore : il faut donc plus d’efficacité pour faire une chose de rien, que pour la faire de son contraire."
+    },
+    {
+     "la": "Ad tertium dicendum quod virtus facientis non solum consideratur ex substantia facti, sed etiam ex modo faciendi, maior enim calor non solum magis, sed etiam citius calefacit. Quamvis igitur creare aliquem effectum finitum non demonstret potentiam infinitam, tamen creare ipsum ex nihilo demonstrat potentiam infinitam. Quod ex praedictis patet. Si enim tanto maior virtus requiritur in agente, quanto potentia est magis remota ab actu, oportet quod virtus agentis ex nulla praesupposita potentia, quale agens est creans, sit infinita, quia nulla proportio est nullius potentiae ad aliquam potentiam, quam praesupponit virtus agentis naturalis, sicut et non entis ad ens. Et quia nulla creatura habet simpliciter potentiam infinitam, sicut neque esse infinitum, ut supra probatum est, relinquitur quod nulla creatura possit creare.",
+     "fr": "3° La puissance de la cause se mesure, non-seulement par la substance de l’effet, mais encore par la manière dont elle le produit : un plus grand degré de chaleur chauffe davantage tout ensemble et plus vite. Produire un effet fini ne révèle pas une puissance infinie dans l’agent, nous le disons tout le premier; mais produire cet effet de rien démontre un pouvoir sans bornes : cela résulte manifestement de ce qui précède. En effet, s’il faut d’autant plus de vertu dans l’agent que la potentialité est plus éloignée de l’acte, la cause qui opère en dehors de toute potentialité, sans sujet, doit avoir une force infinie; car il y a une distance immense, sans bornes, entre l’absence de potentialité et quelque potentialité, comme entre le non-être et l’être. Puis donc que les créatures n’ont point la puissance infinie, non plus que l’être infini, il s’ensuit qu’elles ne peuvent créer."
+    }
+   ],
+   "pages": {
+    "fr": [
+     347,
+     352
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 45 a. 6",
+   "titre": {
+    "la": "Utrum creare sit proprium alicuius Personae",
+    "fr": "Créer est-il le propre d’une des personnes divines?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod creare sit proprium alicuius personae. Quod enim est prius, est causa eius quod est post; et perfectum imperfecti. Sed processio divinae personae est prior quam processio creaturae, et magis perfecta, quia divina persona procedit in perfecta similitudine sui principii, creatura vero in imperfecta. Ergo processiones divinarum personarum sunt causa processionis rerum. Et sic creare est proprium personae.",
+     "fr": "Il paroît que créer est le propre d’une des personnes divines. 1° Ce qui est avant est la cause de ce qui est après, et ce qui est parfait l’est de ce qui est imparfait. Or la procession des personnes divines est avant celle des créatures; puis elle est parfaite, car elle établit une similitude complète entre ses deux termes. Donc la procession des personnes divines est la cause de la procession des créatures; donc la création est propre aux personnes, et non commune à l’essence adorable."
+    },
+    {
+     "la": "Praeterea, personae divinae non distinguuntur ab invicem nisi per suas processiones et relationes. Quidquid igitur differenter attribuitur divinis personis, hoc convenit eis secundum processiones et relationes personarum. Sed causalitas creaturarum diversimode attribuitur divinis personis, nam in symbolo fidei patri attribuitur quod sit creator omnium visibilium et invisibilium; filio autem attribuitur quod per eum omnia facta sunt; sed spiritui sancto, quod sit dominus et vivificator. Causalitas ergo creaturarum convenit personis secundum processiones et relationes.",
+     "fr": "2° Les personnes divines se distinguent par les processions et les relations : donc tout ce qu’on leur attribue différemment leur appartient par ces deux choses. Or on attribue différemment aux personnes divines la production des créatures; car les symboles de la foi disent : Le Père est le Créateur des choses visibles et invisibles, le Fils celui par qui tout a été fait et le Saint-Esprit le Seigneur et le Vivificateur de tous les êtres. Donc la production des créatures appartient aux personnes divines par leurs processions et leurs relations."
+    },
+    {
+     "la": "Praeterea, si dicatur quod causalitas creaturae attenditur secundum aliquod attributum essentiale quod appropriatur alicui personae, hoc non videtur sufficiens. Quia quilibet effectus divinus causatur a quolibet attributo essentiali, scilicet potentia, bonitate et sapientia, et sic non magis pertinet ad unum quam ad aliud. Non deberet ergo aliquis determinatus modus causalitatis attribui uni personae magis quam alii, nisi distinguerentur in creando secundum relationes et processiones.",
+     "fr": "3° Si l’on répondoit que les symboles envisagent la production des créatures dans ses rapports avec les attributs essentiels attribués aux personnes, nous raisonnerions ainsi : toutes les actions divines s’accomplissent également par trois attributs essentiels, par la puissance, la sagesse et la bonté, de sorte qu’elles n’appartiennent pas plus à l’un qu’à l’autre de ces attributs. Donc on ne pourroit attribuer aux personnes divines une causalité différente dans la production des créatures, si ces personnes ne se distinguoient dans la création par leurs processions et leurs relations."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Dionysius, II cap. de Div. Nom., quod communia totius divinitatis sunt omnia causalia.",
+    "fr": "Mais l’Aréopagite dit, De div. Nom., II : « La création est l’acte commun de toute la Divinité, » c’est-à-dire de toutes les personnes divines."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod creare est proprie causare sive producere esse rerum. Cum autem omne agens agat sibi simile, principium actionis considerari potest ex actionis effectu, ignis enim est qui generat ignem. Et ideo creare convenit Deo secundum suum esse, quod est eius essentia, quae est communis tribus personis. Unde creare non est proprium alicui personae, sed commune toti Trinitati. Sed tamen divinae personae secundum rationem suae processionis habent causalitatem respectu creationis rerum. Ut enim supra ostensum est, cum de Dei scientia et voluntate ageretur, Deus est causa rerum per suum intellectum et voluntatem, sicut artifex rerum artificiatarum. Artifex autem per verbum in intellectu conceptum, et per amorem suae voluntatis ad aliquid relatum, operatur. Unde et Deus pater operatus est creaturam per suum verbum, quod est filius; et per suum amorem, qui est spiritus sanctus. Et secundum hoc processiones personarum sunt rationes productionis creaturarum, inquantum includunt essentialia attributa, quae sunt scientia et voluntas.",
+    "fr": "Il faut dire ceci : créer, c’est causer ou produire l’être des choses. Et comme tout agent fait une chose qui lui ressemble, on reconnoît la cause par l’effet; car c’est le feu qui engendre le feu. Puis donc que Dieu produit l’être des choses dans la création, il crée par son être, qui est l’essence infinie commune aux trois personnes adorables; donc la création n’est pas le propre d’une personne, mais elle appartient à toute la Trinité.\n\nCependant les personnes divines ont, dans la création des choses, un mode de causalité qui correspond à leur procession. Nous avons vu précédemment que Dieu est la cause des êtres par l’intelligence et par la volonté, de même que l’artisan l’est de ses ouvrages. Or l’artisan opère par le verbe conçu dans son intelligence, et par l’amour allumé dans sa volonté : Dieu le Père produit donc les créatures par son Verbe qui est le Fils, et par son amour qui est le Saint-Esprit. D’après cela les processions des personnes renfermant les attributs essentiels, l’intelligence et la volonté, sont les raisons productrices des choses."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod processiones divinarum personarum sunt causa creationis sicut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Les processions des personnes divines sont la cause de la création dans le sens indiqué, ainsi qu’on vient de le dire."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut natura divina, licet sit communis tribus personis, ordine tamen quodam eis convenit, inquantum filius accipit naturam divinam a patre, et spiritus sanctus ab utroque; ita etiam et virtus creandi, licet sit communis tribus personis, ordine tamen quodam eis convenit; nam filius habet eam a patre, et spiritus sanctus ab utroque. Unde creatorem esse attribuitur patri, ut ei qui non habet virtutem creandi ab alio. De filio autem dicitur per quem omnia facta sunt, inquantum habet eandem virtutem, sed ab alio, nam haec praepositio per solet denotare causam mediam, sive principium de principio. Sed spiritui sancto, qui habet eandem virtutem ab utroque, attribuitur quod dominando gubernet, et vivificet quae sunt creata a patre per filium. Potest etiam huius attributionis communis ratio accipi ex appropriatione essentialium attributorum. Nam, sicut supra dictum est, patri appropriatur potentia, quae maxime manifestatur in creatione, et ideo attribuitur patri creatorem esse. Filio autem appropriatur sapientia, per quam agens per intellectum operatur, et ideo dicitur de filio, per quem omnia facta sunt. Spiritui sancto autem appropriatur bonitas, ad quam pertinet gubernatio deducens res in debitos fines, et vivificatio, nam vita in interiori quodam motu consistit, primum autem movens est finis et bonitas.",
+     "fr": "2° Comme la nature divine, bien que commune aux trois personnes, leur appartient dans un certain ordre, puisque le Fils la reçoit du Père et le Saint-Esprit de l’un et de l’autre : ainsi la puissance créatrice, pareillement commune aux trois personnes, leur convient sous des rapports différents, car le Fils la tient du Père et le Saint-Esprit du Père et du Fils. En conséquence on appelle le Père Créateur, parce qu’il n’a pas d’un autre le pouvoir de créer; le Fils est nommé Celui par qui tout a été fait, parce qu’il a le même pouvoir, mais d’un autre, et que la prépositive par dénonce ordinairement la cause intermédiaire ou le principe qui dérive d’un principe; enfin le Saint-Esprit, qui a toujours la même puissance créatrice des deux premières personnes, est dit le Souverain Seigneur qui gouverne et vivifie les choses que le Père a créées par le Fils. Ces appellations trouvent leur raison commune dans l’appropriation des attributs essentiels. Comme nous l’avons vu dans une question précédente, on approprie au Père la puissance qui se manifeste surtout dans la production des êtres, et de là le nom de Créateur qui distingue la première personne; on approprie au Fils la sagesse par laquelle opère l’agent intelligent, et de là cette dénomination qui caractérise la deuxième personne : Celui par qui toutes les choses ont été faites; enfin on approprie au Saint-Esprit la sagesse qui gouverne et vivifie les êtres, car la vie suppose un mouvement intérieur et la première force motrice est la cause finale et la bonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet quilibet effectus Dei procedat ex quolibet attributorum, tamen reducitur unusquisque effectus ad illud attributum, cum quo habet convenientiam secundum propriam rationem, sicut ordinatio rerum ad sapientiam, et iustificatio impii ad misericordiam et bonitatem se superabundanter diffundentem. Creatio vero, quae est productio ipsius substantiae rei, reducitur ad potentiam.",
+     "fr": "3° Bien que toutes les actions de Dieu procèdent de tous ses attributs, on les rapporte cependant aux perfections dont elles se rapprochent par leur nature : ainsi l’on attribue l’ordonnance des choses à la sagesse, la justification du pécheur à la miséricorde et à la bonté, puis la production des êtres à la puissance."
+    }
+   ],
+   "pages": {
+    "fr": [
+     353,
+     357
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 45 a. 7",
+   "titre": {
+    "la": "Utrum in creaturis sit necesse inveniri vestigium Trinitatis",
+    "fr": "Y a-t-il dans les créatures des vestiges de la Trinité?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod in creaturis non sit necesse inveniri vestigium Trinitatis. Per sua enim vestigia unumquodque investigari potest. Sed Trinitas personarum non potest investigari ex creaturis, ut supra habitum est. Ergo vestigia Trinitatis non sunt in creatura.",
+     "fr": "Il paroît qu’il n’y a pas, dans les créatures, de vestiges de la Trinité. 1° On peut arriver à la connoissance des choses par leurs vestiges. Or on ne peut, comme nous l’avons dit ailleurs, arriver à la connoissance de la Trinité par les créatures. Donc il n’y a pas, dans les créatures, de vestiges de la Trinité."
+    },
+    {
+     "la": "Praeterea, quidquid in creatura est, creatum est. Si igitur vestigium Trinitatis invenitur in creatura secundum aliquas proprietates suas, et omne creatum habet vestigium Trinitatis, oportet in unaquaque illarum inveniri etiam vestigium Trinitatis, et sic in infinitum.",
+     "fr": "2° Tout ce qui est créé est créature. Si donc les créatures renferment des vestiges de la Trinité, tout ce qu’elles ont de créé doit en présenter aussi : leurs parties, leurs éléments, leurs propriétés, tout, indéfiniment."
+    },
+    {
+     "la": "Praeterea, effectus non repraesentat nisi suam causam. Sed causalitas creaturarum pertinet ad naturam communem, non autem ad relationes, quibus personae distinguuntur et numerantur. Ergo in creatura non invenitur vestigium Trinitatis, sed solum unitatis essentiae.",
+     "fr": "3° L’effet ne représente que sa cause. Or la cause des créatures, c’est la nature divine, et non les relations qui distinguent les personnes. Donc les créatures ne représentent pas la Trinité des personnes, mais l’unité de l’essence."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, VI de Trin., quod *Trinitatis vestigium in creatura apparet*.",
+    "fr": "Mais saint Augustin dit, De Trin., VI : « Toutes les créatures offrent des vestiges de la Trinité. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod omnis effectus aliqualiter repraesentat suam causam, sed diversimode. Nam aliquis effectus repraesentat solam causalitatem causae, non autem formam eius, sicut fumus repraesentat ignem, et talis repraesentatio dicitur esse repraesentatio vestigii; vestigium enim demonstrat motum alicuius transeuntis, sed non qualis sit. Aliquis autem effectus repraesentat causam quantum ad similitudinem formae eius, sicut ignis generatus ignem generantem, et statua Mercurii Mercurium, et haec est repraesentatio imaginis. Processiones autem divinarum personarum attenduntur secundum actus intellectus et voluntatis, sicut supra dictum est, nam filius procedit ut verbum intellectus, spiritus sanctus ut amor voluntatis. In creaturis igitur rationalibus, in quibus est intellectus et voluntas, invenitur repraesentatio Trinitatis per modum imaginis, inquantum invenitur in eis verbum conceptum et amor procedens. Sed in creaturis omnibus invenitur repraesentatio Trinitatis per modum vestigii, inquantum in qualibet creatura inveniuntur aliqua quae necesse est reducere in divinas personas sicut in causam. Quaelibet enim creatura subsistit in suo esse, et habet formam per quam determinatur ad speciem, et habet ordinem ad aliquid aliud. Secundum igitur quod est quaedam substantia creata, repraesentat causam et principium, et sic demonstrat personam patris, qui est principium non de principio. Secundum autem quod habet quandam formam et speciem, repraesentat verbum; secundum quod forma artificiati est ex conceptione artificis. Secundum autem quod habet ordinem, repraesentat spiritum sanctum, inquantum est amor, quia ordo effectus ad aliquid alterum est ex voluntate creantis. Et ideo dicit Augustinus, in VI Lib. de Trin., quod vestigium Trinitatis invenitur in unaquaque creatura, secundum quod unum aliquid est, et secundum quod aliqua specie formatur, et secundum quod quendam ordinem tenet. Et ad haec etiam reducuntur illa tria, numerus, pondus et mensura, quae ponuntur Sap. XI, nam mensura refertur ad substantiam rei limitatam suis principiis, numerus ad speciem, pondus ad ordinem. Et ad haec etiam reducuntur alia tria quae ponit Augustinus, modus species et ordo. Et ea quae ponit in libro octoginta trium quaest. quod constat, quod discernitur, quod congruit, constat enim aliquid per suam substantiam, discernitur per formam, congruit per ordinem. Et in idem de facili reduci possunt quaecumque sic dicuntur.",
+    "fr": "Il faut dire ceci : tous les effets représentent la cause qui les a produits, mais différemment. D’abord certains effets la représentent dans sa causalité, mais non dans sa forme; ainsi la fumée représente le feu; cette ressemblance révèle une chose qui passe, mais ne dit pas quelle est cette chose : c’est le vestige. Ensuite d’autres effets représentent la cause dans sa forme; ainsi le feu représente le feu, la copie l’original : c’est l’image.\n\nCela posé, remarquons que les processions divines se consomment, ainsi que nous l’avons dit, par l’acte de l’intelligence et par celui de la volonté; car le Fils procède comme Verbe, et le Saint-Esprit comme amour. Eh bien, les créatures raisonnables, douées d’intelligence et de volonté, renferment l’image de cet auguste mystère : elles ont au fond d’elles-mêmes le verbe conçu et l’amour procédants. Ensuite toutes les créatures, qu’elles aient ou non la raison, portent dans leur être des vestiges de l’essence trine et une : elles ont des propriétés, des attributs, des entités qui se rapportent aux personnes divines comme à leur cause. En effet, chaque créature subsiste en elle-même, présente une forme qui détermine son espèce et renferme des rapports qui l’unissent à d’autres êtres : substance existant en elle-même, elle représente le Père, qui n’a pas de principe; forme constituée dans une espèce, elle offre le caractère du Fils, qui procède de l’intelligence infinie comme la forme de l’œuvre procède de la conception de l’artisan; enfin liée par ses rapports à d’autres êtres, elle montre aux regards la similitude du Saint-Esprit, qui subordonne les effets dans la création par amour de la fin. C’est la doctrine qu’enseigne saint Augustin : « Les créatures, dit-il, De Trin., VI, retracent à nos yeux la Trinité en ce qu’elles forment un être un, renferment une forme spécifique et présentent un certain ordre. » Les trois mots prononcés par le Saint-Esprit, Sag., XI, 21 : « Le nombre, le poids et la mesure, » ont le même sens; car la mesure indique la substance limitée par ses principes, le nombre correspond à l’espèce et le poids se rapporte à l’ordre. C’est encore ce que l’évêque d’Hippone exprime dans cette formule, De natura boni, III : « Le mode, l’espèce et l’ordre. » Et dans cette autre, Quæst. LXXXIII, 18 : « Ce qui constitue, ce qui distingue et ce qui coordonne; » car les choses sont constituées par la substance, distinguées par la forme et coordonnées par l’ordre. On peut aisément ramener à ces idées fondamentales toutes les conceptions pareilles."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod repraesentatio vestigii attenditur secundum appropriata, per quem modum ex creaturis in Trinitatem divinarum personarum veniri potest, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Le vestige et l’image représentent le Dieu trine et un par les attributs appropriés : on peut donc arriver, comme nous l’avons dit ailleurs, à la connoissance de la Trinité par les créatures."
+    },
+    {
+     "la": "Ad secundum dicendum quod creatura est res proprie subsistens, in qua est praedicta tria invenire. Neque oportet quod in quolibet eorum quae ei insunt, haec tria inveniantur, sed secundum ea vestigium rei subsistenti attribuitur.",
+     "fr": "2° Les créatures forment un être subsistant; c’est comme telles, et comme telles seulement, qu’elles renferment les trois idées, les trois caractères que nous avons signalés. Rien n’exige donc qu’elles les présentent dans tous leurs éléments, dans toutes leurs parties, dans toutes leurs propriétés; c’est la substance qui nous offre les vestiges et l’image de la Trinité."
+    },
+    {
+     "la": "Ad tertium dicendum quod etiam processiones personarum sunt causa et ratio creationis aliquo modo, ut dictum est.",
+     "fr": "3° Les processions des personnes divines sont à certain égard, comme nous l’avons dit, la cause et la raison de la création."
+    }
+   ],
+   "pages": {
+    "fr": [
+     357,
+     361
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 45 a. 8",
+   "titre": {
+    "la": "Utrum creatio admisceatur in operibus naturae et artis",
+    "fr": "La création se joint-elle aux œuvres de la nature et de l’art?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod creatio admisceatur in operibus naturae et artis. In qualibet enim operatione naturae et artis producitur aliqua forma. Sed non producitur ex aliquo, cum non habeat materiam partem sui. Ergo producitur ex nihilo. Et sic in qualibet operatione naturae et artis est creatio.",
+     "fr": "Il paroît que la création se joint aux œuvres de la nature et de l’art. 1° Une forme est une des œuvres de la nature et de l’art. Or la forme n’est pas produite de quelque chose, puisqu’elle ne renferme pas de matière : donc elle est produite de rien; donc il y a création dans toutes les œuvres de la nature et de l’art."
+    },
+    {
+     "la": "Praeterea, effectus non est potior sua causa. Sed in rebus naturalibus non invenitur aliquid agens nisi forma accidentalis, quae est forma activa vel passiva. Non ergo per operationem naturae producitur forma substantialis. Relinquitur igitur quod sit per creationem.",
+     "fr": "2° L’effet n’est pas avant la cause. Or la forme accidentelle, bien qu’elle puisse être produite, est la seule cause agissante dans la nature. Donc la forme substantielle n’est pas produite par l’action de la nature; donc elle l’est par création."
+    },
+    {
+     "la": "Praeterea, natura facit sibi simile. Sed quaedam inveniuntur generata in natura non ab aliquo sibi simili, sicut patet in animalibus generatis per putrefactionem. Ergo eorum forma non est a natura, sed a creatione. Et eadem ratio est de aliis.",
+     "fr": "3° Tout ce que la nature produit lui ressemble. Or il y a dans la nature des choses qui ne ressemblent pas à leur cause; ainsi les animalcules qui sont engendrés par la corruption. Donc ces choses-là ne sont pas produites par la nature, mais par création."
+    },
+    {
+     "la": "Praeterea, quod non creatur, non est creatura. Si igitur in his quae sunt a natura non adiungatur creatio, sequitur quod ea quae sunt a natura, non sunt creaturae. Quod est haereticum.",
+     "fr": "4° Ce qui n’est pas créé n’est pas créature. Si donc les choses n’étoient pas créées en même temps qu’elles sont produites par les causes naturelles, elles ne seroient pas créatures : conséquence qui implique l’hérésie."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus, super Gen. ad Lit., distinguit opus propagationis, quod est opus naturae, ab opere creationis.",
+    "fr": "Mais saint Augustin, Sup. Gen., ad litt., V, 11 et suiv., distingue l’œuvre de la propagation (qui appartient à la nature) de l’œuvre de la création."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod haec dubitatio inducitur propter formas. Quas quidam posuerunt non incipere per actionem naturae, sed prius in materia extitisse, ponentes latitationem formarum. Et hoc accidit eis ex ignorantia materiae, quia nesciebant distinguere inter potentiam et actum, quia enim formae praeexistunt in materia in potentia, posuerunt eas simpliciter praeexistere. Alii vero posuerunt formas dari vel causari ab agente separato, per modum creationis. Et secundum hoc cuilibet operationi naturae adiungitur creatio. Sed hoc accidit eis ex ignorantia formae. Non enim considerabant quod forma naturalis corporis non est subsistens, sed quo aliquid est, et ideo, cum fieri et creari non conveniat proprie nisi rei subsistenti, sicut supra dictum est, formarum non est fieri neque creari, sed concreata esse. Quod autem proprie fit ab agente naturali, est compositum, quod fit ex materia. Unde in operibus naturae non admiscetur creatio, sed praesupponitur ad operationem naturae.",
+    "fr": "Il faut dire ceci : la question présente doit le jour à une double erreur. Certains ont dit que les formes ne commencent point par l’action de la nature, mais qu’elles existent dans le fond de l’être à l’état latent. Ce qui a trompé ces philosophes, c’est que, ignorant la nature de la matière, ils ne savoient pas distinguer entre la puissance et l’acte; et comme les formes existent potentiellement dans les trésors de la réalité, ils leur accordèrent l’existence absolue. D’autres ont dit que les formes sont produites, à l’aide d’une action créatrice, par un agent spirituel; d’où ils concluoient que l’œuvre de la création se joint toujours à l’œuvre de la nature. Ces derniers philosophes ont été trompés à leur tour par une fausse idée de la forme : ils ne voyoient point qu’elle ne subsiste pas dans les corps naturels, mais qu’elle les fait subsister; dès lors, ils ne pouvoient comprendre que, la création n’ayant pour objet que les choses subsistantes, les formes ne sont pas créées, mais concréées. Et que fait l’agent naturel? Il tire de la matière une chose composée. La création ne se mêle donc point aux œuvres de la nature, mais elle les précède."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod formae incipiunt esse in actu, compositis factis, non quod ipsae fiant per se, sed per accidens tantum.",
+     "fr": "Je réponds aux arguments : 1° Les formes commencent d’exister avec le composé; elles ne sont point produites elles-mêmes, séparément, mais par concomitance, avec l’effet."
+    },
+    {
+     "la": "Ad secundum dicendum quod qualitates activae in natura agunt in virtute formarum substantialium. Et ideo agens naturale non solum producit sibi simile secundum qualitatem, sed secundum speciem.",
+     "fr": "2° Les qualités actives opèrent dans la nature par les formes substantielles, si bien que les effets de l’agent naturel lui ressemblent, non-seulement dans la qualité, mais encore dans l’espèce."
+    },
+    {
+     "la": "Ad tertium dicendum quod ad generationem animalium imperfectorum sufficit agens universale, quod est virtus caelestis, cui assimilantur non secundum speciem, sed secundum analogiam quandam, neque oportet dicere quod eorum formae creantur ab agente separato. Ad generationem vero animalium perfectorum non sufficit agens universale, sed requiritur agens proprium, quod est generans univocum.",
+     "fr": "3° L’agent universel, c’est-à-dire la vertu céleste suffit pour produire les animaux imparfaits, qui ne ressemblent pas à leur cause dans l’espèce, mais par analogie seulement; il n’est donc pas besoin de faire intervenir un agent spirituel pour créer leurs formes. Mais l’agent universel ne suffit pas pour produire les animaux parfaits; il faut ici une cause particulière, un principe de la même espèce que l’être engendré."
+    },
+    {
+     "la": "Ad quartum dicendum quod operatio naturae non est nisi ex praesuppositione principiorum creatorum, et sic ea quae per naturam fiunt, creaturae dicuntur.",
+     "fr": "4° La nature fait sortir toute chose des éléments créés, et voilà pourquoi l’on appelle créatures les êtres qu’elle produit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     361,
+     364
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   335,
+   364
+  ]
+ },
+ "revision": 1
+}
