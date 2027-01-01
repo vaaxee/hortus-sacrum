@@ -163,7 +163,9 @@ describe('choix', () => {
 		}
 		expect(illustrationDuSaint(d, office('S. Thomas, Apôtre'))?.id).toBe('thomas-bedford');
 		expect(illustrationDuSaint(d, office('S. Thomas, Évêque et Martyr'))?.id).toBe('thomas-becket');
-		expect(illustrationDuSaint(d, office('S. Antoine de Padoue, Confesseur'))?.sujets).toEqual(['saint-antoine-padoue']);
+		expect(illustrationDuSaint(d, office('S. Antoine de Padoue, Confesseur et Docteur de l’Église'))?.sujets).toEqual([
+			'saint-antoine-padoue'
+		]);
 	});
 	it('le chapelet suit les mystères du jour ; une page sans sujet propre suit le jour', () => {
 		const j = du('2026-12-24');
