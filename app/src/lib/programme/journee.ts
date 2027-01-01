@@ -156,6 +156,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 					...(s.extrait && { extrait: s.extrait }),
 					...(s.extrait?.rang_du_jour && { rang }),
 					...(s.offrandes && { offrandes: s.offrandes }),
+					...(s.meditation && { meditation: s.meditation }),
 					...(s.suite && { suite: true })
 				};
 				if (!s.coupures?.length) {

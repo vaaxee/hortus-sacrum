@@ -7,7 +7,17 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { creer, db, enregistrer } from '#lib/db.ts';
-	import { ANGELIQUE, fruitDe, garderGrain, grainDit, mystereDe, ROSAIRE, salutationsDe } from '#lib/chapelet.ts';
+	import {
+		ANGELIQUE,
+		fruitDe,
+		garderGrain,
+		grainDit,
+		meditationDe,
+		mystereDe,
+		ROSAIRE,
+		salutationsDe,
+		SELON_LE_TEMPS
+	} from '#lib/chapelet.ts';
 	import Case from '#lib/design/Case.svelte';
 	import ChapeletGrains from '#lib/design/ChapeletGrains.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -20,6 +30,7 @@
 		selonDirection,
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
+	import MeditationDuMystere, { type Meditation } from '#lib/design/MeditationDuMystere.svelte';
 	import Offrandes from '#lib/design/Offrandes.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
@@ -41,7 +52,9 @@
 	import type { ClassementTexte, Ligne, SectionResolue } from '#lib/programme/types.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import type { Coche, Fait, NoteJour } from '#lib/types.ts';
+	import { lireReponses } from '#lib/reponses.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
+	import { choisirReponse } from '#lib/vos-reponses.ts';
 
 	/**
 	 * Page d'une pratique du jour (SPEC § 11, principe 4) : ses prières à la suite, composées à l'affichage à partir des
@@ -137,6 +150,37 @@
 			}
 		return { sousLeTitre, prieres };
 	});
+	/**
+	 * Réglage « Méditer selon le temps et le jour » : le texte du jour se lit avant la dizaine (rang du mystère). Le livre qui a sa
+	 * propre offrande la met à la place de celle de Montfort ; tout le reste de la méthode demeure.
+	 */
+	const meditations = $derived.by(() => {
+		const out = new Map<number, { m: Meditation; avant: string; apres: string; offrande?: string }>();
+		for (const m of mysteres) {
+			const k = sections.findIndex((s, i) => i > m.k && i < m.suite && s.meditation);
+			if (k < 0) continue;
+			const { livre, offrande: propre, hors_chapelet } = sections[k].meditation!;
+			const lu = meditationDe(contenuDe(sections[k], vie.corps), propre);
+			const montfort = contenuDe(sections[m.k], vie.corps);
+			const i = montfort.indexOf('*Notre Père');
+			const rendu = (t: string) => html(sections[k], t);
+			out.set(m.k, {
+				avant: lu.offrande ? `### ${m.titre}\n\n${lu.offrande}` : montfort.slice(0, i),
+				apres: montfort.slice(i),
+				...(lu.offrande && { offrande: lu.offrande }),
+				m: {
+					debut: rendu(lu.debut),
+					...(lu.fruit && { fruit: rendu(lu.fruit) }),
+					...(lu.tout && { tout: rendu(lu.tout) }),
+					livre: rendre(livre).replace(/^<p>|<\/p>$/g, ''),
+					...(hors_chapelet && { horsChapelet: true })
+				}
+			});
+		}
+		return out;
+	});
+	const reponses = vivantSelon(() => lireReponses, undefined);
+	const selonLeTemps = $derived(reponses.v?.reponses?.[SELON_LE_TEMPS]?.v === 'oui');
 	const htmlDeLaSection = (k: number) => {
 		const fruit = fruits.sousLeTitre.get(k);
 		const h = html(sections[k], fruits.prieres.get(k));
@@ -163,8 +207,11 @@
 				]
 			: mysteres.map((m) => ({
 					titre: m.titre,
-					offrande: (fruits.sousLeTitre.get(m.k) ?? '') + rendre(m.offrande),
-					fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((_, i) => htmlDeLaSection(m.k + 1 + i))].join('')
+					offrande: (fruits.sousLeTitre.get(m.k) ?? '') + rendre(meditations.get(m.k)?.offrande ?? m.offrande),
+					meditation: meditations.get(m.k)?.m,
+					fin: [rendre(m.fin), ...sections.slice(m.k + 1, m.suite).map((s, i) => (s.meditation ? '' : htmlDeLaSection(m.k + 1 + i)))].join(
+						''
+					)
 				}))
 	);
 	const oeuvresDesMysteres = $derived.by(() => {
@@ -472,6 +519,12 @@
 							<Offrandes offrandes={s.offrandes} faites={coches.v === PAS_LUES ? undefined : faites(ligne)} />
 							<div class="lecture">{@html html(s, priere)}</div>
 							<p class="source-offrande">{s.offrandes.source}</p>
+						{:else if meditations.has(k)}
+							{@const jour = meditations.get(k)!}
+							<div class="lecture">{@html html(s, jour.avant)}</div>
+							<MeditationDuMystere m={jour.m} />
+							<!-- dans son propre bloc : la consigne n'ouvre pas la prière, elle ne reçoit pas de lettrine -->
+							<div><div class="lecture">{@html html(s, jour.apres)}</div></div>
 						{:else}
 							<div class="lecture" class:ornee={ouvrent.get(k) === 'ornee'}>{@html htmlOuvert(k)}</div>
 						{/if}
@@ -487,6 +540,19 @@
 					{@const g = groupes.get(k)}
 					{#if g}
 						{#if mysteres[0]?.k === k}
+							{#if date >= iso(new Date())}
+								<label class="selon-le-temps">
+									<input
+										type="checkbox"
+										checked={selonLeTemps}
+										onchange={(ev) => choisirReponse(SELON_LE_TEMPS, ev.currentTarget.checked ? 'oui' : '')}
+									/>
+									<span
+										>Méditer selon le temps et le jour
+										<small>Avant chaque dizaine, quelques lignes d’un livre ancien.</small></span
+									>
+								</label>
+							{/if}
 							<p class="aux-grains">
 								<button type="button" onclick={() => pushState('', { grains: true })}
 									>{commence ? 'Reprendre grain à grain' : 'Dire les dizaines grain à grain'}</button
@@ -497,11 +563,17 @@
 							<p class="reperes" aria-hidden="true">
 								{#each { length: g.sur }, i (i)}<span class:dite={i < g.rang - 1} class:ici={i === g.rang - 1}></span>{/each}
 							</p>
-							{#each ks.filter((x) => x >= k && x < g.fin) as x (x)}{@render section(x)}{/each}
+							{#each ks.filter((x) => x >= k && x < g.fin && !(sections[x].meditation && meditations.has(k))) as x (x)}{@render section(
+									x
+								)}{/each}
 						</div>
 						{#if g.rang === g.sur && invitesDesDizaines.length}
 							<details class="notice">
-								<summary class="pc">À la fin de chaque dizaine : d’où viennent ces prières</summary>
+								<summary class="pc"
+									>{meditations.size
+										? 'À chaque dizaine : d’où viennent ces textes'
+										: 'À la fin de chaque dizaine : d’où viennent ces prières'}</summary
+								>
 								{#each invitesDesDizaines as x (x)}
 									<div class="invitee">
 										<h3>{titreDe(sections[x])}</h3>
@@ -592,6 +664,22 @@
 	.aux-grains {
 		margin: var(--hs-e5) 0 0;
 		text-align: center;
+	}
+	.selon-le-temps {
+		display: flex;
+		align-items: flex-start;
+		justify-content: center;
+		gap: 12px;
+		min-height: 44px;
+		margin: var(--hs-e5) auto 0;
+		max-width: 24rem;
+		line-height: 1.35;
+		cursor: pointer;
+	}
+	.selon-le-temps small {
+		display: block;
+		font-size: 0.875rem;
+		color: var(--hs-encre-douce);
 	}
 	.variantes {
 		display: flex;
@@ -730,7 +818,7 @@
 		margin-bottom: var(--hs-e1);
 	}
 	/* la consigne des dix Je vous salue : là où la page se quitte des yeux */
-	.dizaine .priere:not(.invite) :global(.lecture > p:has(> em:only-child)) {
+	.dizaine .priere:not(.invite) :global(.lecture:not(.meditation .lecture) > p:has(> em:only-child)) {
 		margin: var(--hs-e4) 0;
 		text-align: center;
 		text-wrap: balance;

@@ -70,6 +70,54 @@ export function fruitDe(corps: string): { fruit: string; priere: string } | null
 	return m && { fruit: m[1], priere: m[2] };
 }
 
+/** Réponse (reponses.ts) qui allume les méditations selon le temps et le jour ; sans elle, la page reste celle de tous. */
+export const SELON_LE_TEMPS = 'chapelet-selon-le-temps';
+
+/** Au-delà, une seule phrase suffit à l'ouverture d'une méditation. */
+const ASSEZ = 110;
+const TROP = 300;
+/** Fins de phrase où l'on peut couper : suivies d'une majuscule, hors abréviation, italique et guillemets refermés. */
+function finsDePhrase(t: string): number[] {
+	return [...t.matchAll(/[.!?…]+[*»)]*(?=\s+[*«(—]*\s*\p{Lu}|\s*$)/gu)]
+		.map((m) => [m.index, m.index + m[0].length])
+		.filter(([i, fin]) => {
+			const avant = t.slice(0, fin);
+			if (/(?:^|[\s.(-])\p{Lu}[\p{Ll}]?$/u.test(t.slice(0, i))) return false;
+			return (avant.split('*').length - 1) % 2 === 0 && avant.split('«').length === avant.split('»').length;
+		})
+		.map(([, fin]) => fin);
+}
+/** La première phrase d'un texte, ou les deux premières si elles sont courtes : toujours le début exact du texte. */
+export function debutDe(texte: string): string {
+	const [une, deux] = finsDePhrase(texte);
+	if (une === undefined) return texte;
+	return texte.slice(0, une < ASSEZ && deux !== undefined && deux <= TROP ? deux : une);
+}
+
+/** Une méditation prête à montrer : rien n'est réécrit, tout est un morceau exact du texte du livre. */
+export interface MeditationLue {
+	/** L'offrande propre du livre, qui tient la place de celle de la méthode. */
+	offrande?: string;
+	/** La ligne du fruit, quand le livre le nomme ; elle est aussi dans `tout`, à sa place. */
+	fruit?: string;
+	/** Une ou deux phrases, visibles d'emblée. */
+	debut: string;
+	/** Le texte entier, sans l'offrande ; absent quand `debut` dit déjà tout. */
+	tout?: string;
+}
+/** Le texte d'une méditation, tel que la page le montre. Le fruit, quand le livre le nomme, ouvre avec sa prière. */
+export function meditationDe(corps: string, avecOffrande = false): MeditationLue {
+	let tout = corps.trim();
+	let offrande: string | undefined;
+	if (avecOffrande) {
+		const i = tout.search(/\n\s*\n/);
+		if (i > 0) [offrande, tout] = [tout.slice(0, i), tout.slice(i).trim()];
+	}
+	const m = /^(\*Fruit d[ue] myst[^\n]*)\n\s*\n([\s\S]+)$/im.exec(tout);
+	const debut = debutDe(m ? m[2] : tout);
+	return { ...(offrande && { offrande }), ...(m && { fruit: m[1] }), debut, ...((m || debut !== tout) && { tout }) };
+}
+
 /** Une salutation de la couronne angélique : la ligne qui dit quoi réciter, puis la salutation, telles qu'imprimées. */
 export interface Salutation {
 	titre: string;
