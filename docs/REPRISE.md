@@ -217,7 +217,8 @@ l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-1
 **Lot 1, premier morceau** (31 déc., branche `claude/breviaire-hugueny-lot1`) : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres,
 `hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). **Deuxième morceau** (branche
 `claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). **Troisième morceau**
-(branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). Suite : Commun des saints (lot 2) ; ensuite, nouveau point avec l'utilisateur avant les propres.
+(branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). **Lot 2** (branche `claude/breviaire-hugueny-commun`) : Commun des saints, un
+fichier par morceau, `hugueny/commun-*.json` (plan, § 12) ; ensuite, nouveau point avec l'utilisateur avant les propres.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -478,7 +479,7 @@ chaque jour, le matin.
   « Promesses » du livret, sans source, en sort : `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint
   Michel*, Saint-Hyacinthe, 1893, p. 40-41) la remplace, en notice repliée, sous le titre « Origine et promesses de la
   couronne (révélation privée) ». Nouveau bloc du livret : `sous-titre` (« ### », `livret.ts`).
-- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, le **matin**, ordre 25 (après la prière du
+- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire (optionnel depuis le 31 déc.), 16 min, le **matin**, ordre 25 (après la prière du
   matin et le cordon de saint Joseph : la première promesse regarde la communion). Retirée de `prog:devotion-mardi` ; la
   neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
   Morts seul est retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis*, sous son titre, et la
@@ -655,6 +656,13 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
 - Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
 
+## Audit à l'usage : un vrai niveau intermédiaire (31 déc., branche `claude/audit-usage`)
+
+Petite couronne, chapelet de saint Michel et oraisons de sainte Brigitte sont livrés au rang **optionnel** (décision de
+l'utilisateur) : « Omnia » les montre chaque jour, « Sine supererogatoriis » les laisse (1 h 12 au lieu de 2 h 04, en médiane).
+Un rang réglé par l'utilisateur l'emporte. **Aucune rotation n'est changée** (sa décision) ; chiffres sur cinq ans et quatre choix
+en attente dans `docs/audits/USAGE_2026-12-31.md`.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
@@ -780,3 +788,9 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     sont pas les paroles du livre. Aucune indulgence ne leur est attribuée. Données : `offrandes` sur la section du psaume
     (`programme.json`) ; la k-ième se montre quand k − 1 Angélus sont cochés, quelle que soit l'heure ; au-delà de trois, la dernière
     reste. À l'impression, les trois. Seule exception à la règle « aucun texte composé », décidée par l'utilisateur : ne pas l'étendre.
+20. **Cohérence des prières et des jours : faite (31 déc., branche `claude/coherence-des-jours`).** Décisions du 31 déc. : la fête
+    l'emporte sur le jour de la semaine (Noël, Pâques, Pentecôte, leurs octaves, fêtes de première classe) et sa prière **remplace** celle
+    qui la contredit ; au temps pascal, ni bonne mort, ni litanies de la Passion ou des Sept Douleurs, le lundi restant aux âmes et le
+    vendredi à la Passion. 57 jours changés en 2026-2027 ; le 2 novembre, le chapelet dit les litanies des défunts ; l'heure sainte reste proposée chaque
+    jeudi ; M. Olier est gardé, l'approbation du volume n'ayant pas été vue. Garde : `coherence.test.ts` ; liste à suivre pour chaque prière ajoutée :
+    skill `hortus-ordo` ; tableaux et sources : `docs/audits/COHERENCE_DES_JOURS_2026-12-31.md`.

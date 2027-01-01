@@ -246,8 +246,11 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			expect(j.textes.get(litanies[0]), j.date).toEqual(['prog:chapelet']);
 			expect(j.textes.get(LORETTE), j.date).toEqual(['prog:petite-couronne']);
 			expect(ids.indexOf('prog:petite-couronne'), j.date).toBe(ids.indexOf('prog:chapelet') + 1);
-			// samedi : toujours Notre-Dame des Sept Douleurs
-			if (new Date(j.date + 'T12:00:00').getDay() === 6)
+			// samedi : Notre-Dame des Sept Douleurs (26 déc.), sauf au temps pascal et dans l'octave de Noël (31 déc., « la fête
+			// l'emporte, le temps donne le ton » : coherence.test.ts)
+			const j1 = CALENDRIER.find((x) => x.date === j.date)!;
+			const joie = j1.temps === 'Temps pascal' || ['12-26', '01-01'].includes(j.date.slice(5)) || j1.rang === '1re cl.';
+			if (new Date(j.date + 'T12:00:00').getDay() === 6 && (!joie || j1.office === 'Samedi saint'))
 				expect(litanies, j.date).toEqual(['jardin:litanies-de-notre-dame-des-sept-douleurs']);
 		}
 	});

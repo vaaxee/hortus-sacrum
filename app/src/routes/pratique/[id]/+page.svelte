@@ -98,7 +98,9 @@
 	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
-	const oeuvre = $derived(illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour) : null);
+	const oeuvre = $derived(
+		illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour, ligneVue?.titre) : null
+	);
 	const titre = $derived(ligne?.titre ?? lecture?.titre ?? '');
 
 	/** Avant la première lecture de la base : aucune récitation n'est encore connue. */
@@ -418,7 +420,7 @@
 {#snippet tete()}
 	<div class="tete-page">
 		<p class="etiquette">{dateFr}</p>
-		<h1>{titre}</h1>
+		<h1>{titre.replaceAll(' :', '\u00a0:')}</h1>
 		{#if ligneVue?.sousTitre}<p class="sous-titre">{ligneVue.sousTitre}</p>{/if}
 		{#if ligne?.heures?.length}<p class="petit">{ligne.heures.join(' · ')}</p>{:else if ligne?.fois}<p class="petit">
 				{ligne.fois} fois par jour
@@ -617,8 +619,15 @@
 				{@const n = recitations(ligne)}
 				{@const f = faites(ligne)}
 				<div class="fait">
-					<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
-					<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					<!-- toute la ligne répond au doigt : le texte est l'étiquette de la case -->
+					<label class="toucher">
+						<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
+						<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					</label>
+					{#if f && f < n && ligne.heures?.[f]}
+						<!-- la case reste vide jusqu'à la dernière récitation : dire que celle-ci est notée -->
+						<span class="notee" role="status">C’est noté. La suivante : {ligne.heures[f]}</span>
+					{/if}
 				</div>
 			{/if}
 		{/if}
@@ -952,11 +961,29 @@
 		color: var(--hs-encre-douce);
 	}
 	.fait {
-		display: flex;
-		align-items: center;
-		gap: 14px;
 		margin: var(--hs-e7) 0 var(--hs-e5);
 		padding-top: var(--hs-e4);
 		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
+	.toucher {
+		display: flex;
+		align-items: center;
+		gap: 14px;
+		min-height: 48px;
+		cursor: pointer;
+		-webkit-tap-highlight-color: transparent;
+	}
+	/* le texte courant, non les petites capitales des étiquettes de formulaire (app.css) */
+	.toucher > span {
+		margin: 0;
+		font: inherit;
+		letter-spacing: normal;
+		text-transform: none;
+		color: inherit;
+	}
+	.notee {
+		display: block;
+		color: var(--hs-encre-douce);
+		font-style: italic;
 	}
 </style>

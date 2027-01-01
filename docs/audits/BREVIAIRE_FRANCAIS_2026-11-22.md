@@ -287,3 +287,8 @@ Contre-lecture à part de quinze pages sur l'image (78 morceaux) : aucun mot fau
 fermé (p. XV), « Règnant » (p. 55), « Daignez » dans un *Te Deum* qui tutoie (p. XXVIII), deux versets du *Te Deum* sans ponctuation
 finale. Sans français : le psaume 94 de l'invitatoire, la reprise « Veníte, adorémus », l'absolution et les bénédictions du samedi de la
 Sainte Vierge. Toutes les pièces propres à Matines relues sur l'image ; contre-lecture à part de 31 pages (176 morceaux) : aucun écart.
+
+**Commun des Apôtres, des Évangélistes et du Temps pascal** (31 décembre 2026), `hugueny/commun-apotres.json`. Contre-lecture à part de
+13 pages sur l'image (95 textes) : aucun mot fautif, trois signes de ponctuation perdus ; la cause (un appel de note avalant le point, un
+signe en fin de vers) a été corrigée dans l'outil et tout le morceau revu, ce qui a fait trouver un mot tronqué (« le Midi », p. [32]) et une
+virgule. Formes surprenantes gardées telles qu'imprimées : « croyez-en la lumière » (p. [12]), « Trinité toute entière » (p. [17]).

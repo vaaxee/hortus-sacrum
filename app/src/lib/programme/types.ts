@@ -187,6 +187,8 @@ export interface Insertion {
 export interface EntreeProgramme {
 	id: string;
 	titre: string;
+	/** Titre de la ligne certains jours (« Dévotion du lundi : Jésus ressuscité ») : le premier cas qui vaut ; sinon `titre`. */
+	titres?: { quand: Quand; titre: string }[];
 	/** Révision de la donnée : une correction livrée incrémente ce nombre. */
 	revision: number;
 	quand?: Quand;
