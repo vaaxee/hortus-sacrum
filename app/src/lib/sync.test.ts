@@ -954,7 +954,10 @@ describe('déconnexion et autre compte', () => {
 	});
 	it('ouvrir seulement ce compte : l’autre reste entier, et retrouve ce qui n’était pas parti', async () => {
 		const a = await deuxComptes();
+		const personnelles = ['recollection-naissance', 'recollection-heures'];
+		for (const cle of personnelles) await a.db.meta.put({ cle, valeur: '1950-08-15' });
 		await a.sync.choisir('ouvrir');
+		for (const cle of personnelles) expect(await a.db.meta.get(cle), cle).toBeUndefined();
 		await a.fini();
 		expect((await a.db.fetes.toArray()).map((f) => f.id)).toEqual(['m']);
 		expect((await a.texte('a')).corps).toBe('Corps de a.');
@@ -978,6 +981,28 @@ describe('déconnexion et autre compte', () => {
 		expect((await a.db.fetes.toArray()).map((f) => f.id).sort()).toEqual(['f', 'm']);
 		expect(serveur.doc('marie', 'fetes:f')).toBeTruthy();
 		expect(serveur.doc('marie', 'textes:a')?.contenu.corps).toBe('De Marthe.');
+	});
+	it.each(['ouvrir', 'emporter'] as const)('les notes de confession ne passent jamais à l’autre compte (%s)', async (choix) => {
+		const a = await (await neuf()).connecter(U);
+		await a.fini();
+		await a.sync.deconnecter();
+		a.stockage.setItem('confession-notes', 'Notes de Marthe.');
+		a.stockage.setItem('confession-derniere', '2027-01-02');
+		const vues = () => [a.stockage.getItem('confession-notes'), a.stockage.getItem('confession-derniere')];
+		await a.connecter('marie');
+		expect(a.etat().genre).toBe('choix');
+		expect(vues()).toEqual([null, null]);
+		await a.sync.choisir(choix);
+		await a.fini();
+		expect(vues()).toEqual([null, null]);
+		a.stockage.setItem('confession-notes', 'Notes de Marie.');
+		await a.sync.deconnecter();
+		await a.connecter(U);
+		expect(vues()).toEqual([null, null]);
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(vues()).toEqual(['Notes de Marthe.', '2027-01-02']);
+		expect(JSON.stringify([...serveur.de(U), ...serveur.de('marie')])).not.toContain('Notes de Mar');
 	});
 	it.each(['ouvrir', 'emporter'] as const)('« Malade » reste sur l’appareil, et ne se montre pas à l’autre compte (%s)', async (choix) => {
 		const treves = JSON.stringify([{ genre: 'malade', de: '2027-01-10' }]);

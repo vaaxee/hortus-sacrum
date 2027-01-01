@@ -18,8 +18,7 @@
 				'alcantara1867:pour-un-malade'
 			]
 		],
-		// l'Itinéraire attend une décision (A_FOURNIR.md)
-		['voyage', []]
+		['voyage', ['heuresnoailles1762:itineraire']]
 	];
 	const textes = vivantSelon(() => () => db.textes.bulkGet(PRIERES.flatMap((p) => p[1])), [] as (Texte | undefined)[]);
 	const titre = (id: string) => textes.v.find((t) => t?.id === id && !t.supprimeLe)?.titre;

@@ -1437,6 +1437,7 @@
     "description": "Page d'une prière (prieres/[id]) : la première table qui répond l'emporte. `propres` : cette prière-là ; `titres` : ce que dit son titre (sans accents ni majuscules) ; `saints` : le saint à qui elle s'adresse ; `objets` : la dimension « objet », quand elle est relue ; `livres` : début de l'identifiant ; sinon l'œuvre du jour.",
     "propres": {
       "jardin:devoir-envers-la-famille": ["famille"],
+      "heuresnoailles1762:itineraire": ["saint-raphael"],
       "thesaurisons:jesus-marie-bon-joseph-benissez-nous": ["famille"],
       "jardin:priere-de-la-milice-angelique": ["saint-thomas-aquin"],
       "troisconfreries:priere-quotidienne-milice-angelique": ["saint-thomas-aquin"],
@@ -2110,6 +2111,8 @@
       "janvier:": ["face"],
       "catherine1892:": ["sainte-catherine-sienne"],
       "thomas1921:": ["saint-thomas-aquin"],
+      "chaignon:retraite-du-mois": ["sauveur", "majeste"],
+      "ignace1913:": ["sauveur", "majeste"],
       "eudes1905:": ["sauveur", "majeste"],
       "eudes1906:": ["sauveur", "majeste"],
       "augustin1664:": ["saint-augustin"],

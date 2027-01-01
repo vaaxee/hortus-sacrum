@@ -1,0 +1,668 @@
+{
+ "ref": "Iª q. 19",
+ "partie": "Ia",
+ "question": 19,
+ "titre": {
+  "la": "De voluntate Dei",
+  "fr": "De la volonté de Dieu."
+ },
+ "prooemium": {
+  "la": "Post considerationem eorum quae ad divinam scientiam pertinent, considerandum est de his quae pertinent ad voluntatem divinam, ut sit prima consideratio de ipsa Dei voluntate; secunda, de his quae ad voluntatem absolute pertinent; tertia, de his quae ad intellectum in ordine ad voluntatem pertinent. Circa ipsam autem voluntatem quaeruntur duodecim. Primo, utrum in Deo sit voluntas. Secundo, utrum Deus velit alia a se. Tertio, utrum quidquid Deus vult, ex necessitate velit. Quarto, utrum voluntas Dei sit causa rerum. Quinto, utrum voluntatis divinae sit assignare aliquam causam. Sexto, utrum voluntas divina semper impleatur. Septimo, utrum voluntas Dei sit mutabilis. Octavo, utrum voluntas Dei necessitatem rebus volitis imponat. Nono, utrum in Deo sit voluntas malorum. Decimo, utrum Deus habeat liberum arbitrium. Undecimo, utrum sit distinguenda in Deo voluntas signi. Duodecimo, utrum convenienter circa divinam voluntatem ponantur quinque signa.",
+  "fr": "Maintenant que nous avons parlé de ce qui concerne la science de Dieu, nous allons nous occuper de ce qui concerne sa volonté sainte. Nous parlerons : premièrement de cette volonté considérée en elle-même; secondement, des choses qui s’y rapportent directement; troisièmement, des choses qui s’y rapportent par l’intermédiaire de l’intelligence.\n\nA l’égard de la volonté considérée en elle-même, on demande douze choses : 1° Y a-t-il volonté en Dieu? 2° Dieu veut il autre chose que lui? 3° Dieu veut-il nécessairement tout ce qu’il veut? 4° La volonté de Dieu est-elle la cause des choses? 5° La volonté de Dieu a-t-elle une cause? 6° La volonté de Dieu s’accomplit-elle toujours? 7° La volonté de Dieu est-elle sujette au changement? 8° La volonté de Dieu rend-elle nécessaire ce qu’elle veut? 9° Dieu veut-il le mal? 10° Dieu a-t-il le libre arbitre? 11° Doit-on distinguer en Dieu la volonté de signe? 12° Doit-on admettre cinq signes de la volonté de Dieu?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 19 a. 1",
+   "titre": {
+    "la": "Utrum in Deo sit voluntas",
+    "fr": "Y a-t-il volonté dans Dieu."
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in Deo non sit voluntas. Obiectum enim voluntatis est finis et bonum. Sed Dei non est assignare aliquem finem. Ergo voluntas non est in Deo.",
+     "fr": "Il paroît qu’il n’y a pas volonté dans Dieu. 1° L’objet de la volonté est la fin et le bien. Or on ne peut assigner de fin à Dieu : donc il n’a pas la volonté."
+    },
+    {
+     "la": "Praeterea, voluntas est appetitus quidam. Appetitus autem, cum sit rei non habitae, imperfectionem designat, quae Deo non competit. Ergo voluntas non est in Deo.",
+     "fr": "2° La volonté est une sorte d’appétit. Or l’appétit dénonce une imperfection (puisqu’il a pour objet une chose qu’on n’a pas) : donc la volonté n’est pas en Dieu."
+    },
+    {
+     "la": "Praeterea, secundum philosophum, in III de anima, voluntas est movens motum. Sed Deus est primum movens immobile. Ut probatur VIII Physic. Ergo in Deo non est voluntas.",
+     "fr": "3° Aristote dit, De Animâ, III, 54 : « L’appétit est un moteur mû. » Or, d’après le même philosophe, Dieu est le premier moteur immobile. Donc Dieu n’a pas la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit apostolus, Rom. XII, *ut probetis quae sit voluntas Dei*.",
+    "fr": "Mais saint Paul dit, Rom., XII, 2 : « Transformez-vous par un esprit nouveau, afin que vous reconnoissiez ce qui est la volonté de Dieu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum in Deo voluntatem esse, sicut et in eo est intellectus, voluntas enim intellectum consequitur. Sicut enim res naturalis habet esse in actu per suam formam, ita intellectus intelligens actu per suam formam intelligibilem. Quaelibet autem res ad suam formam naturalem hanc habet habitudinem, ut quando non habet ipsam, tendat in eam; et quando habet ipsam, quiescat in ea. Et idem est de qualibet perfectione naturali, quod est bonum naturae. Et haec habitudo ad bonum, in rebus carentibus cognitione, vocatur appetitus naturalis. Unde et natura intellectualis ad bonum apprehensum per formam intelligibilem, similem habitudinem habet, ut scilicet, cum habet ipsum, quiescat in illo; cum vero non habet, quaerat ipsum. Et utrumque pertinet ad voluntatem. Unde in quolibet habente intellectum, est voluntas; sicut in quolibet habente sensum, est appetitus animalis. Et sic oportet in Deo esse voluntatem, cum sit in eo intellectus. Et sicut suum intelligere est suum esse, ita suum velle.",
+    "fr": "Il faut dire ceci : Puisque Dieu a l’intelligence, il a aussi la volonté, car la dernière de ces facultés suit la première nécessairement. Comme les choses naturelles ont l’existence par leur forme, ainsi l’intelligence a la connoissance par sa forme intelligible. Et les choses ont avec leur forme des rapports tels, qu’elles la cherchent quand elles ne l’ont pas, et qu’elles reposent en elle quand elles l’ont : et cette forme, c’est la perfection, le bien qu’elles peuvent acquérir; et cette tendance, cette propension, c’est l’appétit naturel. Or l’intelligence a les mêmes rapports avec le bien qu’elle a perçu par sa forme : elle repose en lui quand elle l’a, elle le recherche quand elle ne l’a pas. Eh bien, la volonté consiste précisément dans ces deux actes. L’être qui a l’intelligence a donc la volonté, de même que l’être qui a la faculté de sentir a l’appétit animal. Dieu a donc la volonté, puisqu’il a l’intelligence; et comme sa connoissance est son être, de même son être est son vouloir."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet nihil aliud a Deo sit finis Dei, tamen ipsemet est finis respectu omnium quae ab eo fiunt. Et hoc per suam essentiam, cum per suam essentiam sit bonus, ut supra ostensum est, finis enim habet rationem boni.",
+     "fr": "Je réponds aux arguments : 1° Aucun être créé n’est la fin de Dieu; mais il est lui-même, et par son essence, la fin de tout ce qu’il fait : car il est bon par son essence, et la fin implique l’idée du bien."
+    },
+    {
+     "la": "Ad secundum dicendum quod voluntas in nobis pertinet ad appetitivam partem, quae licet ab appetendo nominetur, non tamen hunc solum habet actum, ut appetat quae non habet; sed etiam ut amet quod habet, et delectetur in illo. Et quantum ad hoc voluntas in Deo ponitur; quae semper habet bonum quod est eius obiectum, cum sit indifferens ab eo secundum essentiam, ut dictum est.",
+     "fr": "2° La volonté de l’homme revient à sa partie appétitive, ainsi appelée d’appétit; mais son unique fonction n’est pas d’appéter ce qu’elle n’a pas : elle aime aussi ce qu’elle a, elle se délecte dans le bien qu’elle possède. Or la volonté divine consiste dans cet amour et dans cette délectation; car elle a toujours le bien qui est son objet, puisque ce bien ne forme avec elle qu’une seule et même essence."
+    },
+    {
+     "la": "Ad tertium dicendum quod voluntas cuius obiectum principale est bonum quod est extra voluntatem, oportet quod sit mota ab aliquo. Sed obiectum divinae voluntatis est bonitas sua, quae est eius essentia. Unde, cum voluntas Dei sit eius essentia, non movetur ab alio a se, sed a se tantum, eo modo loquendi quo intelligere et velle dicitur motus. Et secundum hoc Plato dixit quod primum movens movet seipsum.",
+     "fr": "3° La volonté qui a pour objet principal un bien placé hors d’elle-même, reçoit l’impulsion d’une chose étrangère; mais la volonté divine n’a pas son objet hors d’elle-même, car elle le trouve dans la bonté qui est son essence. Puis donc que la volonté divine est la même chose que son objet, elle n’est pas mue, pour employer ce mot dans le sens de connoître et de vouloir, par un autre être, mais par elle-même. C’est ainsi que Platon dit : « Le premier moteur se meut lui-même. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     378,
+     380
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 2",
+   "titre": {
+    "la": "Utrum Deus velit alia a se",
+    "fr": "Dieu veut-il autre chose que lui?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Deus non velit alia a se. Velle enim divinum est eius esse. Sed Deus non est aliud a se. Ergo non vult aliud a se.",
+     "fr": "Il paroît que Dieu ne veut pas autre chose que lui. 1° La volonté de Dieu est son être; or Dieu n’est pas autre chose que lui : donc il ne veut non plus que lui."
+    },
+    {
+     "la": "Praeterea, volitum movet voluntatem, sicut appetibile appetitum, ut dicitur in III de anima. Si igitur Deus velit aliquid aliud a se, movebitur eius voluntas ab aliquo alio, quod est impossibile.",
+     "fr": "2° D’après Aristote, le voulu meut la volonté, comme l’appétible meut l’appétit. Si donc vous dites que Dieu veut autre chose que lui, vous établissez qu’il est mû par un autre, ce qui ne peut être."
+    },
+    {
+     "la": "Praeterea, cuicumque voluntati sufficit aliquod volitum, nihil quaerit extra illud. Sed Deo sufficit sua bonitas, et voluntas eius ex ea satiatur. Ergo Deus non vult aliquid aliud a se.",
+     "fr": "3° Lorsque la volonté est satisfaite de ce qu’elle veut, elle ne cherche rien au delà. Or la volonté de Dieu est satisfaite de sa bonté : donc Dieu ne veut que lui."
+    },
+    {
+     "la": "Praeterea, actus voluntatis multiplicatur secundum volita. Si igitur Deus velit se et alia a se, sequitur quod actus voluntatis eius sit multiplex, et per consequens eius esse, quod est eius velle. Hoc autem est impossibile. Non ergo vult alia a se.",
+     "fr": "4° Les actes de la volonté se multiplient avec les choses voulues. Si donc Dieu se vouloit lui-même et les choses créées, les actes de sa volonté seroient multiples. Or les actes de la volonté de Dieu ne pourroient être multiples sans que son être le fût aussi, puisque son être n’est autre chose que son vouloir. Donc Dieu ne veut pas les choses créées."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod apostolus dicit, I Thess. IV, *haec est voluntas Dei, sanctificatio vestra*.",
+    "fr": "Mais saint Paul dit 1 Thess., IV, 3 : « La volonté de Dieu est votre sanctification. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Deus non solum se vult, sed etiam alia a se. Quod apparet a simili prius introducto. Res enim naturalis non solum habet naturalem inclinationem respectu proprii boni, ut acquirat ipsum cum non habet, vel ut quiescat in illo cum habet; sed etiam ut proprium bonum in alia diffundat, secundum quod possibile est. Unde videmus quod omne agens, inquantum est actu et perfectum, facit sibi simile. Unde et hoc pertinet ad rationem voluntatis, ut bonum quod quis habet, aliis communicet, secundum quod possibile est. Et hoc praecipue pertinet ad voluntatem divinam, a qua, per quandam similitudinem, derivatur omnis perfectio. Unde, si res naturales, inquantum perfectae sunt, suum bonum aliis communicant, multo magis pertinet ad voluntatem divinam, ut bonum suum aliis per similitudinem communicet, secundum quod possibile est. Sic igitur vult et se esse, et alia. Sed se ut finem, alia vero ut ad finem, inquantum condecet divinam bonitatem etiam alia ipsam participare.",
+    "fr": "Il faut dire ceci : Non-seulement Dieu se veut lui-même, mais il veut encore les autres choses. Cette proposition se prouve comme la précédente. Les choses naturelles ont une double inclination relativement à leur propre bien : d’abord elles le cherchent quand elles ne l’ont pas et se reposent en lui quand elles l’ont; puis elles s’efforcent de le répandre, selon les lois du possible, dans les autres êtres, et voilà pourquoi l’agent parfait produit son semblable. Tel est aussi le propre de la bonté dans l’homme, elle donne de sa plénitude; puis tout don parfait trouve sa source dans la bonté divine. Ainsi les êtres créés répandent le bien qu’ils possèdent; mais combien plus la volonté divine ne verse-t-elle pas dans le sein des êtres créés, selon les limites du possible, les trésors de son infinie munificence? Voilà comment Dieu se veut lui-même et les autres choses : il se veut comme fin et les autres choses comme moyens, car il convient à sa bonté de se répandre dans les créatures"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet divinum velle sit eius esse secundum rem, tamen differt ratione, secundum diversum modum intelligendi et significandi, ut ex superioribus patet. In hoc enim quod dico Deum esse, non importatur habitudo ad aliquid, sicut in hoc quod dico Deum velle. Et ideo, licet non sit aliquid aliud a se, vult tamen aliquid aliud a se.",
+     "fr": "Je réponds aux arguments : 1° Bien que la volonté de Dieu ne soit réellement autre chose que son être, elle en diffère rationnellement, comme l’idée diffère de l’expression. Quand je dis : « Dieu est, » cela n’implique aucune relation; mais il en est autrement quand je dis : « Dieu veut. » Ainsi, bien que Dieu ne soit pas autre chose que lui, il veut cependant autre chose que lui."
+    },
+    {
+     "la": "Ad secundum dicendum quod in his quae volumus propter finem, tota ratio movendi est finis, et hoc est quod movet voluntatem. Et hoc maxime apparet in his quae volumus tantum propter finem. Qui enim vult sumere potionem amaram, nihil in ea vult nisi sanitatem, et hoc solum est quod movet eius voluntatem. Secus autem est in eo qui sumit potionem dulcem, quam non solum propter sanitatem, sed etiam propter se aliquis velle potest. Unde, cum Deus alia a se non velit nisi propter finem qui est sua bonitas, ut dictum est, non sequitur quod aliquid aliud moveat voluntatem eius nisi bonitas sua. Et sic, sicut alia a se intelligit intelligendo essentiam suam, ita alia a se vult, volendo bonitatem suam.",
+     "fr": "2° Quand nous voulons une chose pour la fin, la fin donne seule l’impulsion à notre volonté. Cela se voit surtout dans les choses que nous voulons uniquement pour obtenir un effet déterminé : quand nous prenons une potion amère, par exemple, nous ne voulons que la santé; mais quand nous prenons une potion douce, nous pouvons vouloir autre chose. Or, lorsque Dieu veut les choses créées, il les veut uniquement pour une fin, qui est sa bonté; donc sa bonté meut seule sa volonté. De même que Dieu connoît les choses en connoissant son essence, de même il les veut en voulant sa bonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod ex hoc quod voluntati divinae sufficit sua bonitas, non sequitur quod nihil aliud velit, sed quod nihil aliud vult nisi ratione suae bonitatis. Sicut etiam intellectus divinus, licet sit perfectus ex hoc ipso quod essentiam divinam cognoscit, tamen in ea cognoscit alia.",
+     "fr": "3° De ce que la bonté de Dieu suffit à sa volonté, que devons-nous en conclure? qu’il ne veut pas autre chose que sa bonté? Non; mais qu’il ne veut qu’à raison de sa bonté. Ainsi son intelligence est parfaite par la seule connoissance de son être infini; mais cela n’empêche pas qu’il ne connoisse aussi les autres choses."
+    },
+    {
+     "la": "Ad quartum dicendum quod, sicut intelligere divinum est unum, quia multa non videt nisi in uno; ita velle divinum est unum et simplex, quia multa non vult nisi per unum, quod est bonitas sua.",
+     "fr": "4° Comme l’intelligence divine est une, parce qu’elle voit plusieurs choses dans une seule : de même la volonté suprême est une et simple, parce qu’elle veut plusieurs choses par une seule, qui est sa bonté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     381,
+     383
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 3",
+   "titre": {
+    "la": "Utrum quidquid Deus vult, ex necessitate velit",
+    "fr": "Dieu veut-il nécessairement tout ce qu’il veut?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod quidquid Deus vult, ex necessitate velit. Omne enim aeternum est necessarium. Sed quidquid Deus vult, ab aeterno vult, alias, voluntas eius esset mutabilis. Ergo quidquid vult, ex necessitate vult.",
+     "fr": "Il paroît que Dieu veut nécessairement tout ce qu’il veut. 1° Ce qui est éternel est nécessaire. Or tout ce que Dieu veut, il le veut éternellement; car, autrement, sa volonté auroit changé. Donc Dieu veut nécessairement tout ce qu’il veut."
+    },
+    {
+     "la": "Praeterea, Deus vult alia a se, inquantum vult bonitatem suam. Sed Deus bonitatem suam ex necessitate vult. Ergo alia a se ex necessitate vult.",
+     "fr": "2° Dieu veut les autres choses que lui de la même manière qu’il veut sa bonté. Or Dieu veut sa bonté nécessairement : donc il veut les autres choses nécessairement aussi."
+    },
+    {
+     "la": "Praeterea, quidquid est Deo naturale, est necessarium, quia Deus est per se necesse esse, et principium omnis necessitatis, ut supra ostensum est. Sed naturale est ei velle quidquid vult, quia in Deo nihil potest esse praeter naturam, ut dicitur in V Metaphys. Ergo quidquid vult, ex necessitate vult.",
+     "fr": "3° Tout ce qui est dans la nature de Dieu est nécessaire, parce qu’il est nécessairement tout ce qu’il est. Or il est dans la nature de Dieu de vouloir tout ce qu’il veut; car rien ne peut être en lui, comme le remarque le Philosophe, hors de sa nature. Donc Dieu veut nécessairement tout ce qu’il veut."
+    },
+    {
+     "la": "Praeterea, non necesse esse, et possibile non esse, aequipollent. Si igitur non necesse est Deum velle aliquid eorum quae vult, possibile est eum non velle illud; et possibile est eum velle illud quod non vult. Ergo voluntas divina est contingens ad utrumlibet. Et sic imperfecta, quia omne contingens est imperfectum et mutabile.",
+     "fr": "4° Ce qui n’est pas nécessaire peut ne pas être. Si donc Dieu ne veut pas les choses nécessairement, il peut vouloir ce qu’il ne veut pas, ou ne pas vouloir ce qu’il veut. Donc sa volonté peut ne pas être; donc elle est contingente et par cela même imparfaite, car la contingence est une imperfection."
+    },
+    {
+     "la": "Praeterea, ab eo quod est ad utrumlibet, non sequitur aliqua actio, nisi ab aliquo alio inclinetur ad unum, ut dicit Commentator, in II Physic. Si ergo voluntas Dei in aliquibus se habet ad utrumlibet, sequitur quod ab aliquo alio determinetur ad effectum. Et sic habet aliquam causam priorem.",
+     "fr": "5° La cause qui n’est pas nécessaire n’agit, comme le remarque le Commentateur, que lorsqu’elle est déterminée à l’action par un autre être. Donc si la volonté de Dieu n’étoit pas nécessaire, elle seroit déterminée par un autre être, et dès lors elle auroit une cause. Donc, etc."
+    },
+    {
+     "la": "Praeterea, quidquid Deus scit, ex necessitate scit. Sed sicut scientia divina est eius essentia, ita voluntas divina. Ergo quidquid Deus vult, ex necessitate vult.",
+     "fr": "6° Tout ce que Dieu sait, il le sait nécessairement. Or comme la science de Dieu est son essence, de même sa volonté l’est aussi. Donc tout ce que Dieu veut, il le veut nécessairement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit apostolus, Ephes. I, *qui operatur omnia secundum consilium voluntatis suae*. Quod autem operamur ex consilio voluntatis, non ex necessitate volumus. Non ergo quidquid Deus vult, ex necessitate vult.",
+    "fr": "Mais saint Paul dit, Ephés, I, 11 : « Il opère toute chose suivant le conseil de sa volonté. » Or ce que nous faisons d’après le conseil de notre volonté, nous ne le voulons pas nécessairement. Donc Dieu ne veut pas nécessairement tout ce qu’il veut."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necessarium dicitur aliquid dupliciter, scilicet absolute, et ex suppositione. Necessarium absolute iudicatur aliquid ex habitudine terminorum, utpote quia praedicatum est in definitione subiecti, sicut necessarium est hominem esse animal; vel quia subiectum est de ratione praedicati, sicut hoc est necessarium, numerum esse parem vel imparem. Sic autem non est necessarium Socratem sedere. Unde non est necessarium absolute, sed potest dici necessarium ex suppositione, supposito enim quod sedeat, necesse est eum sedere dum sedet. Circa divina igitur volita hoc considerandum est, quod aliquid Deum velle est necessarium absolute, non tamen hoc est verum de omnibus quae vult. Voluntas enim divina necessariam habitudinem habet ad bonitatem suam, quae est proprium eius obiectum. Unde bonitatem suam esse Deus ex necessitate vult; sicut et voluntas nostra ex necessitate vult beatitudinem. Sicut et quaelibet alia potentia necessariam habitudinem habet ad proprium et principale obiectum, ut visus ad colorem; quia de sui ratione est, ut in illud tendat. Alia autem a se Deus vult, inquantum ordinantur ad suam bonitatem ut in finem. Ea autem quae sunt ad finem, non ex necessitate volumus volentes finem, nisi sint talia, sine quibus finis esse non potest, sicut volumus cibum, volentes conservationem vitae; et navem, volentes transfretare. Non sic autem ex necessitate volumus ea sine quibus finis esse potest, sicut equum ad ambulandum, quia sine hoc possumus ire; et eadem ratio est in aliis. Unde, cum bonitas Dei sit perfecta, et esse possit sine aliis, cum nihil ei perfectionis ex aliis accrescat; sequitur quod alia a se eum velle, non sit necessarium absolute. Et tamen necessarium est ex suppositione, supposito enim quod velit, non potest non velle, quia non potest voluntas eius mutari.",
+    "fr": "Il faut dire ceci : Une chose peut être nécessaire de deux manières : absolument et hypothétiquement. Nous jugeons qu’une chose est nécessaire absolument, lorsqu’elle implique corrélation dans les termes, c’est-à-dire lorsque le sujet renferme l’idée de l’attribut, comme dans cette proposition : « L’homme est un animal; » ou lorsque l’attribut renferme l’idée du sujet, comme si je dis : « Le nombre est pair ou impair. » D’après cela, cette énonciation : « Socrate est assis, » n’est pas nécessaire absolument; mais elle l’est hypothétiquement, dans la supposition que Socrate est réellement assis.\n\nAppliquons ces principes à notre sujet. Il est nécessaire d’une nécessité absolue que Dieu veuille quelque chose, mais il ne l’est pas de même qu’il veuille tout ce qu’il veut. La volonté divine a des rapports nécessaires avec la bonté infinie, qui est son objet propre; donc Dieu veut nécessairement sa bonté, de même que l’homme veut nécessairement le bonheur, de même que toute faculté se porte nécessairement vers son objet. Quant aux autres choses, Dieu les veut en tant qu’elles sont ordonnées comme moyens par rapport à sa bonté. Or nous voulons nécessairement les moyens en voulant la fin, cela est vrai, quand ils peuvent seuls nous y conduire : ainsi nous voulons la nourriture par cela que nous voulons conserver la vie, un navire quand nous voulons traverser la mer; mais lorsque nous pouvons atteindre le but sans les moyens, nous ne les voulons pas nécessairement avec la fin : ainsi le désir de la promenade n’implique pas la volonté d’avoir un cheval, parce qu’on peut aller à pied. Or la bonté de Dieu est parfaite par elle-même, sans les autres choses, puisqu’elle n’en reçoit aucune perfection. Dieu ne les veut donc pas d’une nécessité absolue, mais il les veut d’une nécessité hypothétique; car supposez qu’il veut, il ne peut pas ne pas vouloir, puisqu’il est impossible que sa volonté change, ou que la même chose soit et ne soit pas tout à la fois."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ex hoc quod Deus ab aeterno vult aliquid, non sequitur quod necesse est eum illud velle, nisi ex suppositione.",
+     "fr": "Je réponds aux arguments : 1° De ce que Dieu veut éternellement ce qu’il veut, il ne s’ensuit pas qu’il le veuille nécessairement, si ce n’est d’une nécessité hypothétique."
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet Deus ex necessitate velit bonitatem suam, non tamen ex necessitate vult ea quae vult propter bonitatem suam, quia bonitas eius potest esse sine aliis.",
+     "fr": "2° Dieu veut nécessairement sa bonté; mais il ne veut pas de même ce qu’il veut en vue de cette bonté, car elle peut exister sans les choses créées."
+    },
+    {
+     "la": "Ad tertium dicendum quod non est naturale Deo velle aliquid aliorum, quae non ex necessitate vult. Neque tamen innaturale, aut contra naturam, sed est voluntarium.",
+     "fr": "3° Que Dieu veuille les choses qu’il ne veut pas nécessairement, cela n’est ni dans, ni contre sa nature, mais volontaire."
+    },
+    {
+     "la": "Ad quartum dicendum quod aliquando aliqua causa necessaria habet non necessariam habitudinem ad aliquem effectum, quod est propter defectum effectus, et non propter defectum causae. Sicut virtus solis habet non necessariam habitudinem ad aliquid eorum quae contingenter hic eveniunt, non propter defectum virtutis solaris, sed propter defectum effectus non necessario ex causa provenientis. Et similiter, quod Deus non ex necessitate velit aliquid eorum quae vult, non accidit ex defectu voluntatis divinae, sed ex defectu qui competit volito secundum suam rationem, quia scilicet est tale, ut sine eo esse possit perfecta bonitas Dei. Qui quidem defectus consequitur omne bonum creatum.",
+     "fr": "4° Certaines causes nécessaires ont quelquefois des rapports non nécessaires avec leurs effets, ce qui provient de l’imperfection de l’effet, et non de l’imperfection de la cause. Ainsi le soleil n’a pas une connexion nécessaire avec plusieurs des phénomènes qu’il produit sur la terre, non pas que ses rayons manquent d’énergie, mais parce que la défectuosité de l’effet le soustrait à leur action. Si donc Dieu ne veut pas nécessairement tout ce qu’il veut, nous ne devons pas l’attribuer à l’imperfection de la volonté divine, mais à celle des choses voulues; car toutes les choses finies ne peuvent rien ajouter à l’essence infinie, et la bonté suprême n’en a pas besoin pour être parfaite."
+    },
+    {
+     "la": "Ad quintum ergo dicendum quod causa quae est ex se contingens, oportet quod determinetur ab aliquo exteriori ad effectum. Sed voluntas divina, quae ex se necessitatem habet, determinat seipsam ad volitum, ad quod habet habitudinem non necessariam.",
+     "fr": "5° La cause contingente est déterminée à l’action par un être étranger; mais la volonté divine, qui est nécessaire par sa nature, se détermine elle-même à vouloir les choses qui n’ont pas avec elle des rapports nécessaires."
+    },
+    {
+     "la": "Ad sextum dicendum quod, sicut divinum esse in se est necessarium, ita et divinum velle et divinum scire, sed divinum scire habet necessariam habitudinem ad scita, non autem divinum velle ad volita. Quod ideo est, quia scientia habetur de rebus, secundum quod sunt in sciente, voluntas autem comparatur ad res, secundum quod sunt in seipsis. Quia igitur omnia alia habent necessarium esse secundum quod sunt in Deo; non autem secundum quod sunt in seipsis, habent necessitatem absolutam ita quod sint per seipsa necessaria; propter hoc Deus quaecumque scit, ex necessitate scit, non autem quaecumque vult, ex necessitate vult.",
+     "fr": "6° De même que l’être de Dieu est nécessaire en soi, sa connoissance et sa volonté le sont aussi; mais si sa connoissance a des rapports également nécessaires avec ce qu’elle connoît, sa volonté n’a que des relations contingentes avec ce qu’elle veut. Comme, d’une part, les choses connues sont dans le connoissant et que les choses voulues sont dans elles-mêmes; comme, d’une autre part, les choses sont nécessaires dans Dieu, et qu’elles sont contingentes dans leur nature, il s’ensuit que tout ce que Dieu connoît, il le connoît nécessairement, mais qu’il ne veut pas de même tout ce qu’il veut."
+    }
+   ],
+   "pages": {
+    "fr": [
+     383,
+     387
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 4",
+   "titre": {
+    "la": "Utrum voluntas Dei sit causa rerum",
+    "fr": "La volonté de Dieu est-elle la cause des choses?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod voluntas Dei non sit causa rerum. Dicit enim Dionysius, cap. IV de Div. Nom., *sicut noster sol, non ratiocinans aut praeeligens, sed per ipsum esse illuminat omnia participare lumen ipsius valentia; ita et bonum divinum per ipsam essentiam omnibus existentibus immittit bonitatis suae radios*. Sed omne quod agit per voluntatem, agit ut ratiocinans et praeeligens. Ergo Deus non agit per voluntatem. Ergo voluntas Dei non est causa rerum.",
+     "fr": "Il paroît que la volonté de Dieu n’est pas la cause des choses. 1° Denys le Philosophe dit, De div. Nom., IV : « De même que le soleil éclaire sans délibération, sans choix, par le seul fait de son existence, tout ce qui peut recevoir sa lumière : ainsi Dieu répand, par son essence, les rayons de sa bonté sur tout ce qui existe. » Or l’être qui agit par la volonté agit avec choix, avec délibération, donc Dieu n’agit pas par la volonté; donc la volonté de Dieu n’est pas la cause des choses."
+    },
+    {
+     "la": "Praeterea, id quod est per essentiam, est primum in quolibet ordine sicut in ordine ignitorum est primum, quod est ignis per essentiam sed Deus est primum agens. Ergo est agens per essentiam suam, quae est natura eius. Agit igitur per naturam, et non per voluntatem. Voluntas igitur divina non est causa rerum.",
+     "fr": "2° Le premier dans son genre est ce qu’il est par son essence : ainsi la première substance ignée est essentiellement feu. Or Dieu est le premier agent : donc il est agent par son essence, qui est sa nature; donc il agit par sa nature, et non par sa volonté; donc, enfin, la volonté de Dieu n’est pas la cause des choses."
+    },
+    {
+     "la": "Praeterea, quidquid est causa alicuius per hoc quod est tale, est causa per naturam, et non per voluntatem, ignis enim causa est calefactionis, quia est calidus; sed artifex est causa domus, quia vult eam facere. Sed Augustinus dicit, in I de Doct. Christ., quod *quia Deus bonus est, sumus*. Ergo Deus per suam naturam est causa rerum, et non per voluntatem.",
+     "fr": "3° Ce qui est cause par telle ou telle propriété est cause par nature, et non par volonté : ainsi le feu est cause de la caléfaction, parce qu’il est chaud : mais l’architecte est la cause de l’édifice, parce qu’il a voulu le construire. Or saint Augustin dit, De doct. christ., I, 32 : « Nous sommes parce que Dieu est bon. » Donc Dieu est la cause des choses par sa nature, et non par sa volonté; donc, etc."
+    },
+    {
+     "la": "Praeterea, unius rei una est causa. Sed rerum creatarum est causa scientia Dei, ut supra dictum est. Ergo voluntas Dei non debet poni causa rerum.",
+     "fr": "4° Une seule chose n’a qu’une seule cause. Or la science divine est, comme nous l’avons vu, la cause des choses créées : donc les choses créées n’ont pas pour cause la volonté de Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Sap. XI, *quomodo posset aliquid permanere, nisi tu voluisses?*",
+    "fr": "Mais l’Esprit-Saint dit, Sag., XI, 26 : « Qu’est-ce qui pourra subsister, si vous ne le voulez pas? »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere voluntatem Dei esse causam rerum, et Deum agere per voluntatem, non per necessitatem naturae, ut quidam existimaverunt. Quod quidem apparere potest tripliciter. Primo quidem, ex ipso ordine causarum agentium. Cum enim propter finem agat et intellectus et natura, ut probatur in II Physic., necesse est ut agenti per naturam praedeterminetur finis, et media necessaria ad finem, ab aliquo superiori intellectu; sicut sagittae praedeterminatur finis et certus modus a sagittante. Unde necesse est quod agens per intellectum et voluntatem, sit prius agente per naturam. Unde, cum primum in ordine agentium sit Deus, necesse est quod per intellectum et voluntatem agat. Secundo, ex ratione naturalis agentis, ad quod pertinet ut unum effectum producat, quia natura uno et eodem modo operatur, nisi impediatur. Et hoc ideo, quia secundum quod est tale, agit, unde, quandiu est tale, non facit nisi tale. Omne enim agens per naturam, habet esse determinatum. Cum igitur esse divinum non sit determinatum, sed contineat in se totam perfectionem essendi, non potest esse quod agat per necessitatem naturae, nisi forte causaret aliquid indeterminatum et infinitum in essendo; quod est impossibile, ut ex superioribus patet. Non igitur agit per necessitatem naturae sed effectus determinati ab infinita ipsius perfectione procedunt secundum determinationem voluntatis et intellectus ipsius. Tertio, ex habitudine effectuum ad causam. Secundum hoc enim effectus procedunt a causa agente, secundum quod praeexistunt in ea, quia omne agens agit sibi simile. Praeexistunt autem effectus in causa secundum modum causae. Unde, cum esse divinum sit ipsum eius intelligere, praeexistunt in eo effectus eius secundum modum intelligibilem. Unde et per modum intelligibilem procedunt ab eo. Et sic, per consequens, per modum voluntatis, nam inclinatio eius ad agendum quod intellectu conceptum est, pertinet ad voluntatem. Voluntas igitur Dei est causa rerum.",
+    "fr": "Il faut dire ceci : La volonté de Dieu est la cause des choses. Cette proposition peut se prouver par trois raisons.\n\nPremièrement, par la coordination des causes agissantes. Puisque la nature agit pour une fin tout aussi bien que l’intelligence, il faut qu’une intelligence supérieure prescrive à la nature la fin qu’elle doit atteindre et les moyens qu’elle doit employer pour y parvenir : ainsi l’archer assigne le but et donne la direction à la flèche. Or Dieu est la première des causes; donc il agit par l’intelligence et par la volonté.\n\nDeuxièmement, par les propriétés de la cause naturelle. Cette sorte de cause produit toujours le même effet, parce qu’elle agit toujours, à moins d’obstacle, de la même manière : elle agit comme telle et telle entité; et tant qu’elle reste telle et telle, elle sortit tel et tel effet, car elle a un être déterminé, limité, circonscrit. Or Dieu n’a pas un être déterminé, mais il renferme toute la perfection de l’être. Il n’agit donc pas par la nécessité de sa nature; car, autrement, il produiroit un effet indéterminé dans son être et par conséquent infini; ce qui est impossible, comme nous l’avons vu plus haut. Dieu n’agit donc point par la nécessité de sa nature; mais il fait sortir, selon la détermination de sa volonté et de son intelligence, des effets limités de son infinie perfection.\n\nTroisièmement, par les rapports de la cause avec l’effet. La cause produit l’effet de la même manière qu’elle le renferme, car elle a toujours avec lui des rapports de similitude et de ressemblance. Or la cause renferme l’effet selon le mode de son être. Puis donc que l’être de Dieu est son intelligence, il renferme ses effets d’une manière intelligible; donc elle produit de même, et partant volontairement; car la volonté le détermine seule à réaliser ce qu’il a conçu dans son intelligence. La volonté de Dieu est donc la cause des choses."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Dionysius per verba illa non intendit excludere electionem a Deo simpliciter, sed secundum quid, inquantum scilicet, non quibusdam solum bonitatem suam communicat, sed omnibus, prout scilicet electio discretionem quandam importat.",
+     "fr": "Je réponds aux arguments : 1° Dans les paroles citées, l’Aréopagite n’entend pas exclure de Dieu toute élection, mais seulement cette préférence qui implique acception des personnes; il veut dire que Dieu ne communique pas sa bonté seulement à quelques-uns, mais à tous."
+    },
+    {
+     "la": "Ad secundum dicendum quod, quia essentia Dei est eius intelligere et velle, ex hoc ipso quod per essentiam suam agit, sequitur quod agat per modum intellectus et voluntatis.",
+     "fr": "2° Comme l’essence de Dieu est son intelligence et sa volonté; de ce qu’il agit par son essence. il s’ensuit précisément qu’il agit par sa volonté et par son intelligence."
+    },
+    {
+     "la": "Ad tertium dicendum quod bonum est obiectum voluntatis. Pro tanto ergo dicitur, quia Deus bonus est, sumus, inquantum sua bonitas est ei ratio volendi omnia alia, ut supra dictum est.",
+     "fr": "3° Le bon est l’objet de la volonté : Dieu veut donc toute chose, et partant l’existence des créatures, pour sa bonté. Voilà comment « nous sommes parce que Dieu est bon. »"
+    },
+    {
+     "la": "Ad quartum dicendum quod unius et eiusdem effectus, etiam in nobis, est causa scientia ut dirigens, qua concipitur forma operis, et voluntas ut imperans, quia forma, ut est in intellectu tantum, non determinatur ad hoc quod sit vel non sit in effectu, nisi per voluntatem. Unde intellectus speculativus nihil dicit de operando. Sed potentia est causa ut exequens, quia nominat immediatum principium operationis. Sed haec omnia in Deo unum sunt.",
+     "fr": "4° La science qui dirige en concevant la forme de l’œuvre, et la volonté qui commande en poussant à l’action, ne sont, même en nous, qu’une seule cause du même effet; car le vouloir fait seul passer la forme de l’intelligence dans la volonté, et c’est pour cela que la science spéculative n’a point de rapport avec l’action. Quant à la faculté, elle est cause dans l’exécution de l’acte, car elle énonce un principe immédiat d’opération. Mais toutes ces choses ne sont qu’une en Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     388,
+     391
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 5",
+   "titre": {
+    "la": "Utrum voluntatis divinae sit assignare aliquam causam",
+    "fr": "La volonté de Dieu a-t-elle une cause?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod voluntatis divinae sit assignare aliquam causam. Dicit enim Augustinus, libro octoginta trium quaest., *quis audeat dicere Deum irrationabiliter omnia condidisse?* Sed agenti voluntario, quod est ratio operandi, est etiam causa volendi. Ergo voluntas Dei habet aliquam causam.",
+     "fr": "Il paroît que la volonté de Dieu a une cause. 1° Saint Augustin dit, tit. liv des LXXXIII Quæst., q. 46 : « Qui oserait dire que Dieu a fait le monde sans raison? » Or la raison de l’acte est, dans l’agent libre, la cause de la volonté. Donc la volonté de Dieu a une cause."
+    },
+    {
+     "la": "Praeterea, in his quae fiunt a volente qui propter nullam causam aliquid vult, non oportet aliam causam assignare nisi voluntatem volentis. Sed voluntas Dei est causa omnium rerum, ut ostensum est. Si igitur voluntatis eius non sit aliqua causa, non oportebit in omnibus rebus naturalibus aliam causam quaerere, nisi solam voluntatem divinam. Et sic omnes scientiae essent supervacuae, quae causas aliquorum effectuum assignare nituntur, quod videtur inconveniens. Est igitur assignare aliquam causam voluntatis divinae.",
+     "fr": "2° Les choses faites par un agent qui n’a aucune raison de les vouloir, n’ont pas d’autre cause que sa volonté. Or la volonté de Dieu a fait toutes les choses, comme nous l’avons vu. Si donc la volonté de Dieu n’a aucune raison, aucun principe, il ne faut point chercher dans toutes les choses naturelles d’autre cause que cette volonté même; donc toutes les sciences sont vaines, puisqu’elles ont pour but de découvrir les causes secondes de certains effets. Mais cette conséquence est fausse; donc il faut assigner une cause à la volonté de Dieu."
+    },
+    {
+     "la": "Praeterea, quod fit a volente non propter aliquam causam, dependet ex simplici voluntate eius. Si igitur voluntas Dei non habeat aliquam causam, sequitur quod omnia quae fiunt, dependeant ex simplici eius voluntate, et non habeant aliquam aliam causam. Quod est inconveniens.",
+     "fr": "3° Ce que l’agent fait sans raison dépend uniquement de sa volonté. Si donc Dieu veut sans raison, il s’ensuit que tout ce qui se fait dépend uniquement de sa volonté et n’a point d’autre cause. Or cela n’est pas : donc, etc."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in libro octoginta trium quaest., *omnis causa efficiens maior est eo quod efficitur; nihil tamen maius est voluntate Dei; non ergo causa eius quaerenda est*.",
+    "fr": "Mais saint Augustin dit, liv. LXXXIII Quæst., q. 4 : « La cause efficiente est plus grande que son effet; or rien n’est plus grand que la volonté de Dieu : donc cette volonté n’a pas de cause. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod nullo modo voluntas Dei causam habet. Ad cuius evidentiam, considerandum est quod, cum voluntas sequatur intellectum, eodem modo contingit esse causam alicuius volentis ut velit, et alicuius intelligentis ut intelligat. In intellectu autem sic est quod, si seorsum intelligat principium, et seorsum conclusionem, intelligentia principii est causa scientiae conclusionis. Sed si intellectus in ipso principio inspiceret conclusionem, uno intuitu apprehendens utrumque, in eo scientia conclusionis non causaretur ab intellectu principiorum, quia idem non est causa sui ipsius. Sed tamen intelligeret principia esse causas conclusionis. Similiter est ex parte voluntatis, circa quam sic se habet finis ad ea quae sunt ad finem, sicut in intellectu principia ad conclusiones. Unde, si aliquis uno actu velit finem, et alio actu ea quae sunt ad finem, velle finem erit ei causa volendi ea quae sunt ad finem. Sed si uno actu velit finem et ea quae sunt ad finem, hoc esse non poterit, quia idem non est causa sui ipsius. Et tamen erit verum dicere quod velit ordinare ea quae sunt ad finem, in finem. Deus autem, sicut uno actu omnia in essentia sua intelligit, ita uno actu vult omnia in sua bonitate. Unde, sicut in Deo intelligere causam non est causa intelligendi effectus, sed ipse intelligit effectus in causa; ita velle finem non est ei causa volendi ea quae sunt ad finem, sed tamen vult ea quae sunt ad finem, ordinari in finem. Vult ergo hoc esse propter hoc, sed non propter hoc vult hoc.",
+    "fr": "Il faut dire ceci : La volonté de Dieu n’a point de cause, on va le comprendre tout à l’heure. Puisque la volonté dérive de l’intelligence, la cause produit le vouloir de la même manière qu’elle produit la connoissance. Or voici ce qui se passe dans le domaine de l’intelligence. Lorsque l’esprit perçoit séparément le principe et la conclusion, la connoissance de la conclusion a sa cause dans la connoissance du principe : mais si l’esprit voit la conclusion dans le principe, en saisissant ces deux choses d’un seul regard, la connoissance de la conclusion n’est plus causée par la connoissance du principe; car ces deux actes intellectuels n’en font qu’un, et la même chose ne peut être à elle-même sa propre cause. Toutefois l’esprit conçoit, dans ce dernier cas comme dans le premier, que le principe est la cause de la conclusion. Il n’en arrive pas autrement dans la région de la volonté. Ici la fin est au moyen ce que le principe étoit tout à l’heure à la conclusion. Lors donc que nous voulons séparément par deux actes distincts, la fin et les moyens, la volonté des moyens trouve sa cause dans la volonté de la fin; mais si nous voulons la fin et les moyens par le même mouvement de l’âme, il n’y a plus cause ni effet, parce qu’un acte unique ne sauroit, comme nous le disions tout à l’heure, se produire lui-même. Néanmoins nous voulons, même dans la dernière hypothèse, les moyens pour obtenir la fin. Or, comme Dieu connoît tout d’un seul regard dans son essence, de même il veut tout d’un seul mouvement dans sa volonté. Si donc la connoissance de la cause ne produit pas dans son entendement la connoissance de l’effet, mais s’il connoît par sa propre énergie l’effet dans la cause, la volonté de la fin n’enfante pas non plus dans son cœur la volonté des moyens. Cependant il veut le moyen pour obtenir la fin : il veut une chose pour une autre, mais il ne veut pas une chose pour une autre."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntas Dei rationabilis est, non quod aliquid sit Deo causa volendi, sed inquantum vult unum esse propter aliud.",
+     "fr": "Je réponds aux arguments : 1° La volonté divine a une raison, non pas que ses volitions viennent d’une cause étrangère, mais parce qu’elle veut une chose pour en obtenir une autre."
+    },
+    {
+     "la": "Ad secundum dicendum quod, cum velit Deus effectus sic esse, ut ex causis certis proveniant, ad hoc quod servetur ordo in rebus; non est supervacuum, etiam cum voluntate Dei, alias causas quaerere. Esset tamen supervacuum, si aliae causae quaererentur ut primae, et non dependentes a divina voluntate. Et sic loquitur Augustinus in III de Trin., *placuit vanitati philosophorum etiam aliis causis effectus contingentes tribuere, cum omnino videre non possent superiorem ceteris omnibus causam, idest voluntatem Dei*.",
+     "fr": "2° Puisque Dieu veut, pour la conservation de l’ordre, que les effets dérivent de leurs causes d’après les lois fixes, la science peut chercher dans la nature d’autre cause que la volonté souveraine; mais ce seroit une tentative superflue, que d’y chercher les causes premières indépendantes de la volonté divine. C’est dans ce sens que saint Augustin dit, De Trin., III, 2 : « La vanité des philosophes s’est donné la satisfaction d’attribuer les effets contingents à des causes finies, parce que leurs foibles regards ne découvroient point clairement la cause supérieure à toutes les causes, la volonté de Dieu. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum Deus velit effectus esse propter causas, quicumque effectus praesupponunt aliquem alium effectum, non dependent ex sola Dei voluntate, sed ex aliquo alio. Sed primi effectus ex sola divina voluntate dependent. Utpote si dicamus quod Deus voluit hominem habere manus, ut deservirent intellectui, operando diversa opera, et voluit eum habere intellectum, ad hoc quod esset homo, et voluit eum esse hominem, ut frueretur ipso, vel ad complementum universi. Quae quidem non est reducere ad alios fines creatos ulteriores. Unde huiusmodi dependent ex simplici voluntate Dei, alia vero ex ordine etiam aliarum causarum.",
+     "fr": "3° Puisque Dieu veut que les effets deviennent causes à leur tour, tout effet qui en suppose un autre a une double cause, la volonté de Dieu et un autre agent; mais les premiers effets, ceux qui n’en supposent pas un autre, dépendent uniquement de la volonté de Dieu. Ainsi, comme Dieu a voulu que l’homme eût des mains pour servir son intelligence dans divers ouvrages, une intelligence pour le constituer homme, la dignité d’homme pour jouir de son intelligence ou pour compléter la création, ces premiers effets trouvent leur unique raison dans la volonté suprême; mais ceux qui en découlent ont une nouvelle cause dans les agents finis."
+    }
+   ],
+   "pages": {
+    "fr": [
+     391,
+     394
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 6",
+   "titre": {
+    "la": "Utrum voluntas Dei semper impleatur",
+    "fr": "La volonté de Dieu s’accomplit-elle toujours?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod voluntas Dei non semper impleatur. Dicit enim apostolus, I ad Tim. II, quod *Deus vult omnes homines salvos fieri, et ad agnitionem veritatis venire*. Sed hoc non ita evenit. Ergo voluntas Dei non semper impletur.",
+     "fr": "Il paroît que la volonté de Dieu ne s’accomplit pas toujours. 1° L’Apôtre dit, I Timoth., II, 4 : « Dieu veut que tous les hommes soient sauvés et viennent à la connoissance de la vérité. » Or tous les hommes n’obtiennent pas ce bonheur : donc la volonté de Dieu ne s’accomplit pas toujours."
+    },
+    {
+     "la": "Praeterea, sicut se habet scientia ad verum, ita voluntas ad bonum. Sed Deus scit omne verum. Ergo vult omne bonum. Sed non omne bonum fit, multa enim bona possunt fieri, quae non fiunt. Non ergo voluntas Dei semper impletur.",
+     "fr": "2° La volonté a les mêmes rapports avec le bon que l’intelligence avec le vrai. Or l’intelligence de Dieu connoît tout ce qui est vrai; donc sa volonté veut tout ce qui est bon. Mais tout ce qui est bon ne se fait pas, car bien des choses bonnes restent sans réalisation. Donc la volonté de Dieu n’obtient pas toujours son effet."
+    },
+    {
+     "la": "Praeterea, voluntas Dei, cum sit causa prima, non excludit causas medias, ut dictum est. Sed effectus causae primae potest impediri per defectum causae secundae, sicut effectus virtutis motivae impeditur propter debilitatem tibiae. Ergo et effectus divinae voluntatis potest impediri propter defectum secundarum causarum. Non ergo voluntas Dei semper impletur.",
+     "fr": "3° Bien que la volonté de Dieu soit la cause première, elle n’exclut point, comme nous l’avons dit, les causes secondes. Or la cause seconde peut empêcher par défaut de coopération, l’effet de la cause première : ainsi la foiblesse des jambes paralyse la faculté de marcher. Donc la volonté de Dieu peut être arrêtée dans ses effets par le défaut des causes secondes; donc elle n’a pas toujours son accomplissement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo CXIII, *omnia quaecumque voluit Deus, fecit*.",
+    "fr": "Mais le Roi-Prophète dit, Ps. CXIII, 11 : « Notre Dieu est dans les cieux; tout ce qu’il a voulu, il l’a fait. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est voluntatem Dei semper impleri. Ad cuius evidentiam, considerandum est quod, cum effectus conformetur agenti secundum suam formam, eadem ratio est in causis agentibus, quae est in causis formalibus. In formis autem sic est quod, licet aliquid possit deficere ab aliqua forma particulari, tamen a forma universali nihil deficere potest, potest enim esse aliquid quod non est homo vel vivum, non autem potest esse aliquid quod non sit ens. Unde et hoc idem in causis agentibus contingere oportet. Potest enim aliquid fieri extra ordinem alicuius causae particularis agentis, non autem extra ordinem alicuius causae universalis, sub qua omnes causae particulares comprehenduntur. Quia, si aliqua causa particularis deficiat a suo effectu, hoc est propter aliquam aliam causam particularem impedientem, quae continetur sub ordine causae universalis, unde effectus ordinem causae universalis nullo modo potest exire. Et hoc etiam patet in corporalibus. Potest enim impediri quod aliqua stella non inducat suum effectum, sed tamen quicumque effectus ex causa corporea impediente in rebus corporalibus consequatur, oportet quod reducatur per aliquas causas medias in universalem virtutem primi caeli. Cum igitur voluntas Dei sit universalis causa omnium rerum, impossibile est quod divina voluntas suum effectum non consequatur. Unde quod recedere videtur a divina voluntate secundum unum ordinem, relabitur in ipsam secundum alium, sicut peccator, qui, quantum est in se, recedit a divina voluntate peccando, incidit in ordinem divinae voluntatis, dum per eius iustitiam punitur.",
+    "fr": "Il faut dire ceci : La volonté de Dieu s’accomplit toujours, une simple observation va nous le faire comprendre. Comme c’est la forme qui donne à l’effet la ressemblance de la cause, nous devons dire de la cause ce que nous disons de la forme. Or la forme particulière ne s’impose pas à tout, mais tout subit la similitude de la forme universelle : ainsi nombre de choses ne sont ni hommes ni plantes, mais il n’en est point qui ne soient être. Semblablement la cause particulière ne domine qu’un certain nombre d’effets, mais la cause universelle les a tous dans sa dépendance. Comme la cause particulière ne commande pas à toutes les causes secondes, elle peut voir une chose échapper à son action; mais rien ne peut se soustraire à l’énergie de la cause universelle, parce qu’elle a toutes les causes secondes sous son domaine. Cela se remarque dans l’ordre physique : un astre peut être écarté de sa route par l’influence d’un autre astre, mais tout cède aux lois générales du mouvement. Or la volonté de Dieu est la cause universelle de tout ce qui est, donc elle obtient toujours son effet; quand une chose semble s’écarter de ses lois par un côté, elle entre dans son empire par un autre : ainsi le pécheur qui se soustrait, autant que possible, à sa miséricorde, tombe sous le coup de sa justice."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod illud verbum apostoli, quod Deus vult omnes homines salvos fieri etc., potest tripliciter intelligi. Uno modo, ut sit accommoda distributio, secundum hunc sensum, Deus vult salvos fieri omnes homines qui salvantur, non quia nullus homo sit quem salvum fieri non velit, sed quia nullus salvus fit, quem non velit salvum fieri, ut dicit Augustinus secundo potest intelligi, ut fiat distributio pro generibus singulorum, et non pro singulis generum, secundum hunc sensum, Deus vult de quolibet statu hominum salvos fieri, mares et feminas, Iudaeos et gentiles, parvos et magnos; non tamen omnes de singulis statibus. Tertio, secundum Damascenum, intelligitur de voluntate antecedente, non de voluntate consequente. Quae quidem distinctio non accipitur ex parte ipsius voluntatis divinae, in qua nihil est prius vel posterius; sed ex parte volitorum. Ad cuius intellectum, considerandum est quod unumquodque, secundum quod bonum est, sic est volitum a Deo. Aliquid autem potest esse in prima sui consideratione, secundum quod absolute consideratur, bonum vel malum, quod tamen, prout cum aliquo adiuncto consideratur, quae est consequens consideratio eius, e contrario se habet. Sicut hominem vivere est bonum, et hominem occidi est malum, secundum absolutam considerationem, sed si addatur circa aliquem hominem, quod sit homicida, vel vivens in periculum multitudinis, sic bonum est eum occidi, et malum est eum vivere. Unde potest dici quod iudex iustus antecedenter vult omnem hominem vivere; sed consequenter vult homicidam suspendi. Similiter Deus antecedenter vult omnem hominem salvari; sed consequenter vult quosdam damnari, secundum exigentiam suae iustitiae. Neque tamen id quod antecedenter volumus, simpliciter volumus, sed secundum quid. Quia voluntas comparatur ad res, secundum quod in seipsis sunt, in seipsis autem sunt in particulari, unde simpliciter volumus aliquid, secundum quod volumus illud consideratis omnibus circumstantiis particularibus, quod est consequenter velle. Unde potest dici quod iudex iustus simpliciter vult homicidam suspendi, sed secundum quid vellet eum vivere, scilicet inquantum est homo. Unde magis potest dici velleitas, quam absoluta voluntas. Et sic patet quod quidquid Deus simpliciter vult, fit; licet illud quod antecedenter vult, non fiat.",
+     "fr": "Je réponds aux arguments : 1° Le mot de saint Paul : « Dieu veut que tous les hommes se sauvent, » peut s’interpréter de trois manières. D’abord on peut l’entendre distributivement des individus, dans ce sens : « Dieu veut le salut des hommes qui se sauvent, non pas qu’il y en ait aucun dont il veuille la perte, mais parce qu’aucun ne se sauve qu’il ne le veuille. » Cette interprétation est celle de saint Augustin. Ensuite on peut appliquer notre texte, toujours dans un sens distributif, non plus aux individus, mais aux diverses conditions de la race humaine, comme il suit : « Dieu veut sauver un certain nombre d’hommes dans tous les temps et dans tous les lieux, parmi toutes les classes de la société, au milieu des juifs et des gentils, entre les grands et les petits. » Enfin on peut interpréter l’oracle de l’Apôtre, comme saint Anselme, en distinguant la volonté antécédente et la volonté conséquente, d’après ces principes. Dieu veut les choses en raison de leur bonté. Or une chose bonne en elle-même, dans sa nature, absolument, lorsqu’on l’envisage hors de toute circonstance, peut être mauvaise relativement, quand on la considère dans telle ou telle relation personnelle, quand on y joint tel ou tel accident particulier : ainsi il est bon en soi que l’homme vive et mauvais de lui ôter le jour; mais s’il devient homicide et menace la société, il est bon de lui ôter le jour et mauvais qu’il vive. On peut dire, d’après cela, que le juge équitable veut antécédemment la vie de tous les hommes, mais qu’il veut conséquemment la mort de l’homicide. Nous devons en dire autant de Dieu. Il veut d’une volonté antécédente le salut de tous les hommes, mais il veut d’une volonté conséquente, pour satisfaire aux droits de sa justice, la damnation des méchants. Toutefois, il faut le remarquer, ce que nous voulons de la première manière, nous ne le voulons pas absolument, mais relativement. La faculté de vouloir se rapporte aux choses considérées en elles-mêmes; or les choses considérées en elles-mêmes ont une existence particulière, déterminée, revêtue de circonstances; nous voulons donc une chose absolument quand nous la voulons dans telle ou telle conjoncture, avec tous les accidents qui l’accompagnent, et c’est là précisément la volonté conséquente. On peut donc dire que le juge équitable veut absolument la mort de l’homicide; mais qu’il voudroit sa vie relativement, parce qu’il est homme. Sous ce dernier rapport, il a plutôt une velléité qu’une volonté. On voit par là que tout ce que Dieu veut absolument arrive, mais que ce qu’il veut antécédemmeut n’arrive pas."
+    },
+    {
+     "la": "Ad secundum dicendum quod actus cognoscitivae virtutis est secundum quod cognitum est in cognoscente, actus autem virtutis appetitivae est ordinatus ad res, secundum quod in seipsis sunt. Quidquid autem potest habere rationem entis et veri, totum est virtualiter in Deo; sed non totum existit in rebus creatis. Et ideo Deus cognoscit omne verum, non tamen vult omne bonum, nisi inquantum vult se, in quo virtualiter omne bonum existit.",
+     "fr": "2° Les actes de l’intelligence impliquent la présence du connu dans le connoissant; mais les actes de la volonté s’exercent sur les choses existant en elles-mêmes. Or ce qui peut avoir la nature de l’être et du vrai se trouve virtuellement tout entier dans Dieu, mais il n’est pas tout entier dans les choses créées. Ainsi Dieu connoît tout ce qui est vrai; mais il ne veut pas tout ce qui est bon, si ce n’est en voulant son essence, où réside tout bien."
+    },
+    {
+     "la": "Ad tertium dicendum quod causa prima tunc potest impediri a suo effectu per defectum causae secundae, quando non est universaliter prima, sub se omnes causas comprehendens, quia sic effectus nullo modo posset suum ordinem evadere. Et sic est de voluntate Dei, ut dictum est.",
+     "fr": "3° La cause première peut être empêchée dans son effet, quand elle n’est point universelle et n’a pas toutes les autres causes dans sa dépendance; mais quand elle est universelle et qu’elle domine toutes les autres causes, aucun effet ne peut échapper à son énergie ni se produire hors de son domaine. Or la volonté de Dieu est la cause universelle, comme nous l’avons vu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     394,
+     399
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 7",
+   "titre": {
+    "la": "Utrum voluntas Dei sit mutabilis",
+    "fr": "La volonté de Dieu est-elle sujette au changement?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod voluntas Dei sit mutabilis. Dicit enim dominus Genes. VI, *poenitet me fecisse hominem*. Sed quemcumque poenitet de eo quod fecit, habet mutabilem voluntatem. Ergo Deus habet mutabilem voluntatem.",
+     "fr": "Il paroît que la volonté de Dieu est sujette au changement. 1° Il dit lui-même, Gen., VI, 7 : « Je me repens d’avoir fait l’homme. » Or celui qui se repent de ce qu’il a fait change de volonté. Donc la volonté de Dieu est sujette au changement."
+    },
+    {
+     "la": "Praeterea, Ierem. XVIII, ex persona domini dicitur, *loquar adversus gentem et adversus regnum, ut eradicem et destruam et disperdam illud; sed si poenitentiam egerit gens illa a malo suo, agam et ego poenitentiam super malo quod cogitavi ut facerem ei*. Ergo Deus habet mutabilem voluntatem.",
+     "fr": "2° Le Prophète fait dire au Seigneur, Jér., XVIII, 7 : « Soudain je parlerai contre un peuple, contre un royaume pour l’arracher, le détruire et le perdre. Si ce peuple fait pénitence du mal qui prévoquoit mes menaces, moi aussi je me repentirai du mal que j’avois résolu de lui faire. » Donc la volonté de Dieu subit la loi du changement."
+    },
+    {
+     "la": "Praeterea, quidquid Deus facit, voluntarie facit. Sed Deus non semper eadem facit, nam quandoque praecepit legalia observari, quandoque prohibuit. Ergo habet mutabilem voluntatem.",
+     "fr": "3° Tout ce que Dieu fait, il le fait par sa volonté. Or Dieu ne fait pas toujours la même chose; car tantôt il commande, par exemple, d’observer les cérémonies légales, tantôt il défend de les observer. Donc sa volonté change."
+    },
+    {
+     "la": "Praeterea, Deus non ex necessitate vult quod vult, ut supra dictum est. Ergo potest velle et non velle idem. Sed omne quod habet potentiam ad opposita, est mutabile, sicut quod potest esse et non esse, est mutabile secundum substantiam; et quod potest esse hic et non esse hic, est mutabile secundum locum. Ergo Deus est mutabilis secundum voluntatem.",
+     "fr": "4° Puisque Dieu ne veut pas nécessairement ce qu’il veut, il peut vouloir ou ne pas vouloir la même chose. Or l’être qui est en puissance à l’égard de deux choses contradictoires est variable : ainsi ce qui peut être et ne peut pas être est muable quant à l’existence, ce qui peut se trouver ou ne pas se trouver dans un endroit est sujet au changement quant au lieu. Donc Dieu peut changer dans sa volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Num. XXIII, *non est Deus, quasi homo, ut mentiatur; neque ut filius hominis, ut mutetur*.",
+    "fr": "Mais nous lisons, Nomb., XXIII, 19 : « Dieu n’est pas comme l’homme pour mentir, ni comme le fils de l’homme pour changer."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntas Dei est omnino immutabilis. Sed circa hoc considerandum est, quod aliud est mutare voluntatem; et aliud est velle aliquarum rerum mutationem. Potest enim aliquis, eadem voluntate immobiliter permanente, velle quod nunc fiat hoc, et postea fiat contrarium. Sed tunc voluntas mutaretur, si aliquis inciperet velle quod prius non voluit, vel desineret velle quod voluit. Quod quidem accidere non potest, nisi praesupposita mutatione vel ex parte cognitionis, vel circa dispositionem substantiae ipsius volentis. Cum enim voluntas sit boni, aliquis de novo dupliciter potest incipere aliquid velle. Uno modo sic, quod de novo incipiat sibi illud esse bonum. Quod non est absque mutatione eius, sicut adveniente frigore, incipit esse bonum sedere ad ignem, quod prius non erat. Alio modo sic, quod de novo cognoscat illud esse sibi bonum, cum prius hoc ignorasset, ad hoc enim consiliamur, ut sciamus quid nobis sit bonum. Ostensum est autem supra quod tam substantia Dei quam eius scientia est omnino immutabilis. Unde oportet voluntatem eius omnino esse immutabilem.",
+    "fr": "Il faut dire ceci : La volonté de Dieu est immuable. Remarquons-le tout d’abord : vouloir le changement, ce n’est pas changer de volonté. Car je peux vouloir, en gardant la même volonté, qu’une chose se fasse maintenant et que le contraire arrive ensuite; mais je changerois de volonté si je commençois à vouloir aujourd’hui ce que je ne voulois pas hier, ou si je cessois de vouloir en ce moment ce que je voulois tout à l’heure. Ce changement en supposeroit un autre non moins radical, ou dans les idées de mon esprit ou dans ma manière d’être. En effet, comme la volonté a le bien pour objet, nous pouvons commencer à vouloir une chose dans deux sortes de circonstances : ou lorsque cette chose commence, par le changement de notre manière d’être, à nous devenir bonne, comme le feu à l’approche de l’hiver; ou lorsque nous venons à découvrir, en changeant d’idée, qu’elle nous est bonne; car la délibération n’a d’autre but que de nous révéler ce qui peut tourner à notre avantage. Or nous avons démontré que l’être et la science de Dieu sont immuables; donc sa volonté l’est aussi."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod illud verbum domini metaphorice intelligendum est, secundum similitudinem nostram, cum enim nos poenitet, destruimus quod fecimus. Quamvis hoc esse possit absque mutatione voluntatis, cum etiam aliquis homo, absque mutatione voluntatis, interdum velit aliquid facere, simul intendens postea illud destruere. Sic igitur Deus poenituisse dicitur, secundum similitudinem operationis, inquantum hominem quem fecerat, per diluvium a facie terrae delevit.",
+     "fr": "Je réponds aux arguments : La parole de la Genèse doit se prendre dans un sens métaphorique. Quand nous nous repentons d’avoir fait une chose, nous la détruisons; mais cela seul ne révèle pas toujours un changement de volonté, car nous pouvons l’avoir faite dans l’intention de la détruire. L’Ecriture dit que Dieu s’est repenti d’avoir créé l’homme, parce qu’il a causé sa perte par le déluge."
+    },
+    {
+     "la": "Ad secundum dicendum quod voluntas Dei, cum sit causa prima et universalis, non excludit causas medias, in quarum virtute est ut aliqui effectus producantur. Sed quia omnes causae mediae non adaequant virtutem causae primae, multa sunt in virtute et scientia et voluntate divina, quae non continentur sub ordine causarum inferiorum; sicut resuscitatio Lazari. Unde aliquis respiciens ad causas inferiores, dicere poterat, Lazarus non resurget, respiciens vero ad causam primam divinam, poterat dicere, Lazarus resurget. Et utrumque horum Deus vult, scilicet quod aliquid quandoque sit futurum secundum causam inferiorem, quod tamen futurum non sit secundum causam superiorem; vel e converso. Sic ergo dicendum est quod Deus aliquando pronuntiat aliquid futurum, secundum quod continetur in ordine causarum inferiorum, ut puta secundum dispositionem naturae vel meritorum; quod tamen non fit, quia aliter est in causa superiori divina. Sicut cum praedixit Ezechiae, *dispone domui tuae, quia morieris et non vives*, ut habetur Isaiae XXXVIII; neque tamen ita evenit, quia ab aeterno aliter fuit in scientia et voluntate divina, quae immutabilis est. Propter quod dicit Gregorius, quod *Deus immutat sententiam, non tamen mutat consilium*, scilicet voluntatis suae. Quod ergo dicit, poenitentiam agam ego, intelligitur metaphorice dictum, nam homines quando non implent quod comminati sunt, poenitere videntur.",
+     "fr": "2° La volonté de Dieu, cause première et universelle, n’exclut point les causes secondes, qui ont le pouvoir de produire certains effets; mais comme ces causes n’égalent pas la vertu de la cause première, elles n’ont pas dans leur domaine plusieurs choses qui sont dans la puissance de la volonté et de la science suprêmes : telle est, par exemple, la résurrection d’un mort. Celui donc qui n’auroit considéré que les causes inférieures auroit dû dire, lorsque Jésus revint en Béthanie à la prière de Marthe : « Lazare ne ressuscitera pas; » mais celui qui auroit élevé ses regards jusqu’à la cause première auroit pu dire : « Lazare ressuscitera. » Dieu peut donc vouloir à la fois ces deux choses, qu’un événement soit futur dans l’ordre des causes inférieures, mais ne le soit pas dans l’ordre de la cause supérieure, et réciproquement. Voilà pourquoi l’Esprit-Saint annonce quelquefois, dans l’Ecriture, des choses qui doivent arriver selon les causes inférieures, comme effets des lois naturelles ou d’après le mérite ou le démérite des hommes, mais qui cependant restent dans les trésors du possible, parce que la cause supérieure l’a ordonné de cette sorte. Ainsi Dieu fit dire à Ezéchias, Is. XXXVIII, 1 : « Prince, mets ordre à ta maison, car tu mourras et ne vivras pas; » mais cette prédiction n’obtint point son accomplissement, parce que le suprême Ordonnateur avoit porté un autre décret dans sa science éternelle et dans son immuable volonté. Dans ces cas-là, « Dieu change sa sentence, dit saint Grégoire, mais il ne change point de volonté. » Lors donc que Dieu dit : « Je me repentirai, » il faut entendre cette parole dans un sens métaphorique; car, lorsque les hommes n’accomplissent point leurs menaces, ils se repentent ou semblent se repentir de les avoir faites."
+    },
+    {
+     "la": "Ad tertium dicendum quod ex ratione illa non potest concludi quod Deus habeat mutabilem voluntatem; sed quod mutationem velit.",
+     "fr": "3° De ce que Dieu ne veut pas toujours la même chose, que s’ensuit-il? que sa volonté change? Non, mais qu’elle veut un changement."
+    },
+    {
+     "la": "Ad quartum dicendum quod, licet Deum velle aliquid non sit necessarium absolute, tamen necessarium est ex suppositione, propter immutabilitatem divinae voluntatis, ut supra dictum est.",
+     "fr": "4° Il n’est pas nécessaire absolument, comme nous l’avons dit, que Dieu veuille telle ou telle chose; mais cela est nécessaire hypothétiquement, à cause de l’immutabilité de sa volonté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     400,
+     403
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 8",
+   "titre": {
+    "la": "Utrum voluntas Dei necessitatem rebus volitis imponat",
+    "fr": "La volonté de Dieu rend-elle nécessaire ce qu’elle veut?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod voluntas Dei rebus volitis necessitatem imponat. Dicit enim Augustinus, in Enchirid., *nullus fit salvus, nisi quem Deus voluerit salvari. Et ideo rogandus est ut velit, quia necesse est fieri, si voluerit*.",
+     "fr": "Il paroît que la volonté de Dieu rend nécessaire ce qu’elle veut. 1° Saint Augustin dit, Enchir., c. CIII : « Personne n’est sauvé que celui que Dieu veut sauver; prions-le donc de vouloir notre salut, car s’il le veut, il se fera nécessairement. » Donc, etc."
+    },
+    {
+     "la": "Praeterea, omnis causa quae non potest impediri, ex necessitate suum effectum producit, quia et natura semper idem operatur, nisi aliquid impediat, ut dicitur in II Physic. Sed voluntas Dei non potest impediri, dicit enim apostolus, ad Rom. IX, *voluntati enim eius quis resistit?* Ergo voluntas Dei imponit rebus volitis necessitatem.",
+     "fr": "2° La volonté dont on ne peut empêcher l’effet agit nécessairement; de là le principe du Philosophe, que la nature fait toujours, à moins d’obstacle, la même chose. Or rien ne peut empêcher l’effet de la volonté divine; car saint Paul dit, Rom., IX, 19 : « Qui résiste à sa volonté? » Donc cette volonté agit nécessairement; donc elle rend nécessaire ce qu’elle veut."
+    },
+    {
+     "la": "Praeterea, illud quod habet necessitatem ex priori, est necessarium absolute, sicut animal mori est necessarium, quia est ex contrariis compositum. Sed res creatae a Deo, comparantur ad voluntatem divinam sicut ad aliquid prius, a quo habent necessitatem, cum haec conditionalis sit vera, si aliquid Deus vult, illud est; omnis autem conditionalis vera est necessaria. Sequitur ergo quod omne quod Deus vult, sit necessarium absolute.",
+     "fr": "3° Les choses qui ont un antécédent nécessaire sont nécessaires absolument : ainsi la mort est d’une absolue nécessité, parce que l’animal est composé d’éléments contraires. Or les choses créées ont un antécédent nécessaire dans la volonté de Dieu. En effet, les propositions conditionnelles sont nécessaires quand elles sont vraies; mais on ne peut méconnoître la vérité de cette proposition : « Si Dieu veut une chose elle arrive. » Donc tout ce que Dieu veut est nécessaire absolument."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, omnia bona quae fiunt, Deus vult fieri. Si igitur eius voluntas imponat rebus volitis necessitatem, sequitur quod omnia bona ex necessitate eveniunt. Et sic perit liberum arbitrium et consilium, et omnia huiusmodi.",
+    "fr": "Mais Dieu veut tout le bien qui se fait. Si donc sa volonté rend nécessaire ce qu’elle veut, tout bien se fait nécessairement; dès lors plus de libre arbitre, plus de délibération, plus de détermination spontanée, partant plus de mérite ni de démérite, plus de vice ni de vertu."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod divina voluntas quibusdam volitis necessitatem imponit, non autem omnibus. Cuius quidem rationem aliqui assignare voluerunt ex causis mediis quia ea quae producit per causas necessarias, sunt necessaria; ea vero quae producit per causas contingentes, sunt contingentia. Sed hoc non videtur sufficienter dictum, propter duo. Primo quidem, quia effectus alicuius primae causae est contingens propter causam secundam, ex eo quod impeditur effectus causae primae per defectum causae secundae; sicut virtus solis per defectum plantae impeditur. Nullus autem defectus causae secundae impedire potest quin voluntas Dei effectum suum producat. Secundo, quia, si distinctio contingentium a necessariis referatur solum in causas secundas, sequitur hoc esse praeter intentionem et voluntatem divinam, quod est inconveniens. Et ideo melius dicendum est, quod hoc contingit propter efficaciam divinae voluntatis. Cum enim aliqua causa efficax fuerit ad agendum, effectus consequitur causam non tantum secundum id quod fit, sed etiam secundum modum fiendi vel essendi, ex debilitate enim virtutis activae in semine, contingit quod filius nascitur dissimilis patri in accidentibus, quae pertinent ad modum essendi. Cum igitur voluntas divina sit efficacissima, non solum sequitur quod fiant ea quae Deus vult fieri; sed quod eo modo fiant, quo Deus ea fieri vult. Vult autem quaedam fieri Deus necessario, et quaedam contingenter, ut sit ordo in rebus, ad complementum universi. Et ideo quibusdam effectibus aptavit causas necessarias, quae deficere non possunt, ex quibus effectus de necessitate proveniunt, quibusdam autem aptavit causas contingentes defectibiles, ex quibus effectus contingenter eveniunt. Non igitur propterea effectus voliti a Deo, eveniunt contingenter, quia causae proximae sunt contingentes, sed propterea quia Deus voluit eos contingenter evenire, contingentes causas ad eos praeparavit.",
+    "fr": "Il faut dire ceci : La volonté de Dieu rend nécessaires certaines choses, mais non pas toutes. Quelques auteurs en cherchent la raison dans les causes moyennes; ils disent : Les choses que Dieu fait par des causes nécessaires sont soumises à la nécessité, mais celles qu’il fait par des causes contingentes portent le caractère de la contingence. Cette théorie pèche pour deux raisons. D’abord l’effet de la cause première est contingent par la cause seconde, car l’imperfection de cette cause l’empêche souvent d’avoir lieu : ainsi le mauvais état de la plante paralyse la vertu du soleil; mais il n’y a point d’imperfection dans les causes secondes qui puisse arrêter l’accomplissement de la volonté suprême. Ensuite, si l’effet étoit uniquement contingent par la cause seconde, cette contingence seroit contre l’intention et la volonté de Dieu, ce qui répugne.\n\nIl vaut donc mieux dire que cet effet trouve sa nature dans l’efficace de la volonté divine. Quand une cause a toute l’efficacité de l’action, elle donne à l’effet, non-seulement la réalité, mais encore le mode de son accomplissement et de son être : quand le fils, par exemple, ne ressemble pas au père dans les accidents de sa nature, il faut l’attribuer à la foiblesse du germe chargé de sa production. Puis donc que la volonté divine a la souveraine efficacité, non-seulement elle accomplit tout ce qu’elle veut, mais elle fait que tout s’accomplit comme elle veut. Or Dieu veut, pour conserver l’ordre et pour compléter la création, que certaines choses arrivent nécessairement et certaines autres accidentellement, contingemment. En conséquence il assigne à tels ou tels effets des causes nécessaires qui agissent infailliblement, à tels ou tels autres des causes contingentes qui peuvent faillir dans l’action. Les effets voulus de Dieu n’arrivent donc pas contingemment parce que leurs causes prochaines sont contingentes; mais Dieu leur donne des causes contingentes, parce qu’il veut qu’ils arrivent contingemment."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod per illud verbum Augustini intelligenda est necessitas in rebus volitis a Deo, non absoluta, sed conditionalis, necesse est enim hanc conditionalem veram esse, si Deus hoc vult, necesse est hoc esse.",
+     "fr": "Je réponds aux arguments : 1° Il faut entendre la parole de saint Augustin dans ce sens, que les choses voulues de Dieu sont nécessaires, non pas absolument, mais conditionnellement, comme cette proposition : « Si Dieu veut ceci ou cela, il arrive nécessairement. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod, ex hoc ipso quod nihil voluntati divinae resistit, sequitur quod non solum fiant ea quae Deus vult fieri; sed quod fiant contingenter vel necessario, quae sic fieri vult.",
+     "fr": "2° Sans doute, rien ne résiste à la volonté de Dieu : mais la conséquence de cette vérité, la voici : non-seulement Dieu voit s’accomplir tout ce qu’il veut, mais tout se fait comme il veut; les choses arrivent d’une manière contingente ou nécessaire, selon qu’il le veut."
+    },
+    {
+     "la": "Ad tertium dicendum quod posteriora habent necessitatem a prioribus, secundum modum priorum. Unde et ea quae fiunt a voluntate divina, talem necessitatem habent, qualem Deus vult ea habere, scilicet, vel absolutam, vel conditionalem tantum. Et sic, non omnia sunt necessaria absolute.",
+     "fr": "3° Les conséquents sont nécessaires de la même manière que le sont les antécédents. Les choses faites par la volonté de Dieu sont donc nécessaires comme Dieu veut qu’elles le soient, c’est-à-dire d’une manière absolue ou conditionnelle. Il n’est donc pas vrai de dire que tout est nécessaire absolument."
+    }
+   ],
+   "pages": {
+    "fr": [
+     403,
+     406
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 9",
+   "titre": {
+    "la": "Utrum voluntas Dei sit malorum",
+    "fr": "Dieu veut-il le mal?"
+   },
+   "objections": [
+    {
+     "la": "Ad nonum sic proceditur. Videtur quod voluntas Dei sit malorum. Omne enim bonum quod fit, Deus vult. Sed mala fieri bonum est, dicit enim Augustinus, in Enchirid., *quamvis ea quae mala sunt, inquantum mala sunt, non sint bona; tamen, ut non solum bona, sed etiam ut sint mala, bonum est*. Ergo Deus vult mala.",
+     "fr": "Il paroît que Dieu veut le mal. 1° Dieu veut tout ce qui est bon. Or il est bon que le mal existe; car nous lisons dans saint Augustin, Enchir. XCVI : « Quoique le mal ne soit pas bon comme mal, cependant il est bon qu’il y ait, non-seulement du bien, mais encore du mal. »"
+    },
+    {
+     "la": "Praeterea, dicit Dionysius, IV cap. de Div. Nom., erit malum ad omnis (idest universi) perfectionem conferens. Et Augustinus dicit, in Enchirid., *ex omnibus consistit universitatis admirabilis pulchritudo; in qua etiam illud quod malum dicitur, bene ordinatum, et loco suo positum, eminentius commendat bona; ut magis placeant, et laudabiliora sint, dum comparantur malis*. Sed Deus vult omne illud quod pertinet ad perfectionem et decorem universi, quia hoc est quod Deus maxime vult in creaturis. Ergo Deus vult mala.",
+     "fr": "2° L’Aréopagite dit, Div. Nom., IV : « Le mal concourt à la perfection de l’ordre universel. » Et saint Augustin, Enchir., X et XI : « L’ensemble des choses produit une admirable beauté dans l’univers, où le mal bien ordonné, mis à sa place, relève le bien, de sorte que le bien ressort dans une plus vive lumière et paroît plus digne d’éloges en face du mal. » Or Dieu veut tout ce qui peut augmenter la perfection et la beauté de l’univers : donc il veut le mal."
+    },
+    {
+     "la": "Praeterea, mala fieri, et non fieri, sunt contradictorie opposita. Sed Deus non vult mala non fieri, quia, cum mala quaedam fiant, non semper voluntas Dei impleretur. Ergo Deus vult mala fieri.",
+     "fr": "3° Que le bien se fasse ou qu’il ne se fasse pas, ce sont deux choses contradictoires, dont il faut nécessairement vouloir l’une ou l’autre. Or Dieu ne veut pas que le mal ne se fasse pas; car sa volonté ne l’empêche pas toujours, puisqu’il existe. Donc Dieu veut que le mal se fasse."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in libro octoginta trium quaest., *nullo sapiente homine auctore, fit homo deterior; est autem Deus omni sapiente homine praestantior; multo igitur minus, Deo auctore, fit aliquis deterior. Illo autem auctore cum dicitur, illo volente dicitur*. Non ergo volente Deo, fit homo deterior. Constat autem quod quolibet malo fit aliquid deterius. Ergo Deus non vult mala.",
+    "fr": "Mais saint Augustin dit, liv. des LXXXIII Quest. q 2 : « L’homme sage ne voudra jamais ce qui détériore l’homme. » Or Dieu l’emporte infiniment sur l’homme sage : donc il ne veut point, à plus forte raison, ce qui détériore l’homme. Mais il est certain que le mal détériore l’homme : donc Dieu ne veut pas le mal."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum ratio boni sit ratio appetibilis, ut supra dictum est, malum autem opponatur bono; impossibile est quod aliquod malum, inquantum huiusmodi, appetatur, neque appetitu naturali, neque animali, neque intellectuali, qui est voluntas. Sed aliquod malum appetitur per accidens, inquantum consequitur ad aliquod bonum. Et hoc apparet in quolibet appetitu. Non enim agens naturale intendit privationem vel corruptionem; sed formam, cui coniungitur privatio alterius formae; et generationem unius, quae est corruptio alterius. Leo etiam, occidens cervum, intendit cibum, cui coniungitur occisio animalis. Similiter fornicator intendit delectationem, cui coniungitur deformitas culpae. Malum autem quod coniungitur alicui bono, est privatio alterius boni. Nunquam igitur appeteretur malum, nec per accidens, nisi bonum cui coniungitur malum, magis appeteretur quam bonum quod privatur per malum. Nullum autem bonum Deus magis vult quam suam bonitatem, vult tamen aliquod bonum magis quam aliud quoddam bonum. Unde malum culpae, quod privat ordinem ad bonum divinum, Deus nullo modo vult. Sed malum naturalis defectus, vel malum poenae vult, volendo aliquod bonum, cui coniungitur tale malum, sicut, volendo iustitiam, vult poenam; et volendo ordinem naturae servari, vult quaedam naturaliter corrumpi.",
+    "fr": "Il faut dire ceci : Puisque, d’une part, le bien consiste fondamentalement dans l’appétibilité; puisque, d’une autre part, le mal est le contraire du bien, il s’ensuit que le mal ne peut être appété dans lui-même, comme tel, ni par l’appétit naturel, ni par l’appétit animal, ni par l’appétit intellectuel; mais il peut l’être accidentellement dans ses conséquences, comme produisant quelque bien, par ces trois sortes d’appétits. Il suffit d’ouvrir les yeux pour s’en convaincre. La nature, dans ses actes, en substituant un être à un autre être, ne veut point faire disparoître le premier, mais donner naissance au second, car la destruction de l’un est la production de l’autre. De même le lion, quand il déchire le cerf, ne veut point la mort de sa victime, mais il désire la nourriture qu’il trouve dans ses chairs sanglantes. Enfin le fornicateur cherche le plaisir que promet le péché. Mais le bien que donne le mal enlève un autre bien : on n’appéteroit donc pas le mal, pas même accidentellement, si l’on n’appétoit le bien qu’il procure plus que celui qu’il ôte. Or Dieu ne veut rien plus que sa bonté, mais il est des biens qu’il veut plus que d’autres. En conséquence il ne veut point le mal de la coulpe, parce qu’il détruit le bien qui se rapporte à sa bonté; mais il veut le mal de la nature et le mal de la peine, parce qu’ils produisent des biens qu’il désire : car le châtiment maintient les droits de sa justice, et la destruction de certaines choses dans la nature conserve l’ordre universel."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod quidam dixerunt quod, licet Deus non velit mala, vult tamen mala esse vel fieri, quia, licet mala non sint bona, bonum tamen est mala esse vel fieri. Quod ideo dicebant, quia ea quae in se mala sunt, ordinantur ad aliquod bonum, quem quidem ordinem importari credebant in hoc quod dicitur, mala esse vel fieri. Sed hoc non recte dicitur. Quia malum non ordinatur ad bonum per se, sed per accidens. Praeter intentionem enim peccantis est, quod ex hoc sequatur aliquod bonum; sicut praeter intentionem tyrannorum fuit, quod ex eorum persecutionibus claresceret patientia martyrum. Et ideo non potest dici quod talis ordo ab bonum importetur per hoc quod dicitur, quod malum esse vel fieri sit bonum, quia nihil iudicatur secundum illud quod competit ei per accidens, sed secundum illud quod competit ei per se.",
+     "fr": "Je réponds aux arguments : 1° Quelques auteurs enseignent que Dieu, tout en ne voulant pas le mal, n’en veut pas moins qu’il se fasse : Quoique le mal ne soit pas bon en soi, disent ces docteurs, il est cependant bon qu’il existe; car il est ordonné de telle sorte qu’il en résulte toujours quelque bien. Ce raisonnement est faux. Si le mal produit le bien, il le produit accidentellement, fortuitement, non par sa nature et son énergie propre : le pécheur ne se le propose pas comme fin de ses prévarications; les persécuteurs des premiers chrétiens vouloient toute autre chose que de faire éclater aux yeux de l’univers la force et l’intrépidité des martyrs. Ainsi, de ce que le mal produit quelque bien, on ne peut en tirer la conclusion qu’il est bon que le mal soit; car on doit juger des choses d’après les effets qu’elles produisent par leur nature, et non d’après les effets qui les suivent accidentellement."
+    },
+    {
+     "la": "Ad secundum dicendum quod malum non operatur ad perfectionem et decorem universi nisi per accidens, ut dictum est. Unde et hoc quod dicit Dionysius, quod malum est ad universi perfectionem conferens, concludit inducendo quasi ad inconveniens.",
+     "fr": "2° Le mal ne contribue à la beauté et à la perfection de l’univers qu’accidentellement, comme nous venons de le dire. Aussi l’Aréopagite a-t-il prononcé les paroles citées plus haut : « Le mal concourt à la perfection de l’univers, » dans un argument ab absurdo, pour faire ressortir la fausseté d’un principe qu’il repoussoit."
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet mala fieri, et mala non fieri, contradictorie opponantur; tamen velle mala fieri, et velle mala non fieri, non opponuntur contradictorie, cum utrumque sit affirmativum. Deus igitur neque vult mala fieri, neque vult mala non fieri, sed vult permittere mala fieri. Et hoc est bonum.",
+     "fr": "3° « Que le mal se fasse ou qu’il ne se fasse pas, » ce sont deux choses contradictoires, il est vrai; mais vouloir que le mal se fasse et vouloir qu’il ne se fasse pas, ce n’est plus une contradiction, parce que les deux propositions sont affirmatives. Dieu ne veut donc ni que le mal se fasse, ni qu’il ne se fasse pas, mais il veut permettre qu’il se fasse, et cela est bon."
+    }
+   ],
+   "pages": {
+    "fr": [
+     406,
+     410
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 10",
+   "titre": {
+    "la": "Utrum Deus habeat liberum arbitrium",
+    "fr": "Dieu a-t-il le libre arbitre?"
+   },
+   "objections": [
+    {
+     "la": "Ad decimum sic proceditur. Videtur quod Deus non habeat liberum arbitrium. Dicit enim Hieronymus, in homilia de filio prodigo, *solus Deus est, in quem peccatum non cadit, nec cadere potest; cetera, cum sint liberi arbitrii, in utramque partem flecti possunt*.",
+     "fr": "Il paroît que Dieu n’a pas le libre arbitre. 1° Saint Jérôme dit, Epist. CXLVI : « Il n’y a que Dieu qui ne soit pas sujet à pécher; car les autres êtres raisonnables, doués du libre arbitre, peuvent se déterminer au bien ou au mal. »"
+    },
+    {
+     "la": "Praeterea, liberum arbitrium est facultas rationis et voluntatis, qua bonum et malum eligitur. Sed Deus non vult malum, ut dictum est. Ergo liberum arbitrium non est in Deo.",
+     "fr": "2° Le libre arbitre est, selon la définition généralement reçue, « la faculté par laquelle l’intelligence et la volonté choisissent le bien et le mal. » Or Dieu ne veut ni ne choisit le mal, comme nous l’avons vu : donc il n’a pas le libre arbitre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Ambrosius, in libro de fide, *spiritus sanctus dividit singulis prout vult, idest pro liberae voluntatis arbitrio, non necessitatis obsequio*.",
+    "fr": "Mais saint Ambroise dit : « L’Esprit-Saint donne à chacun selon qu’il veut, c’est-à-dire suivant le libre arbitre de sa volonté, et non sous l’empire de la nécessité. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod liberum arbitrium habemus respectu eorum quae non necessario volumus, vel naturali instinctu. Non enim ad liberum arbitrium pertinet quod volumus esse felices, sed ad naturalem instinctum. Unde et alia animalia, quae naturali instinctu moventur ad aliquid, non dicuntur libero arbitrio moveri. Cum igitur Deus ex necessitate suam bonitatem velit, alia vero non ex necessitate, ut supra ostensum est; respectu illorum quae non ex necessitate vult, liberum arbitrium habet.",
+    "fr": "Il faut dire ceci : Nous avons le libre arbitre dans les choses que nous voulons librement, avec choix, par délibération spontanée; mais nous ne l’avons point à l’égard du bonheur que nous désirons nécessairement, par une invincible propension de notre être; et voilà pourquoi nous refusons de l’accorder aux animaux qui suivent aveuglément l’instinct de la nature. Or Dieu veut sa bonté nécessairement, mais il veut les choses extérieures librement, comme nous l’avons vu dans une discussion précédente : il n’a donc pas le libre arbitre à l’égard de sa bonté, mais il l’a relativement aux autres choses."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Hieronymus videtur excludere a Deo liberum arbitrium, non simpliciter, sed solum quantum ad hoc quod est deflecti in peccatum.",
+     "fr": "Je réponds aux arguments : 1° Saint Jérôme ne refuse pas à Dieu tout libre arbitre; mais il lui refuse seulement la faculté de se déterminer au mal, de commettre le péché."
+    },
+    {
+     "la": "Ad secundum dicendum quod, cum malum culpae dicatur per aversionem a bonitate divina, per quam Deus omnia vult, ut supra ostensum est, manifestum est quod impossibile est eum malum culpae velle. Et tamen ad opposita se habet, inquantum velle potest hoc esse vel non esse. Sicut et nos, non peccando, possumus velle sedere, et non velle sedere.",
+     "fr": "2° Puisque, d’une part, le mal moral implique l’aversion de la bonté suprême; puisque, d’une autre part, Dieu veut cette bonté nécessairement, il est clair qu’il ne peut vouloir le mal moral. Mais si Dieu ne peut choisir entre le bien et le mal, il peut choisir entre tel ou tel bien; ainsi l’homme peut, sans pécher, vouloir s’asseoir ou rester debout."
+    }
+   ],
+   "pages": {
+    "fr": [
+     410,
+     412
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 11",
+   "titre": {
+    "la": "Utrum sit distinguenda in Deo voluntas signi",
+    "fr": "Peut-on distinguer en Dieu la volonté de signe?"
+   },
+   "objections": [
+    {
+     "la": "Ad undecimum sic proceditur. Videtur quod non sit distinguenda in Deo voluntas signi. Sicut enim voluntas Dei est causa rerum, ita et scientia. Sed non assignantur aliqua signa ex parte divinae scientiae. Ergo neque debent assignari aliqua signa ex parte divinae voluntatis.",
+     "fr": "Il paroît qu’on ne peut distinguer en Dieu la volonté de signe, par opposition à la volonté de bon plaisir. 1° Comme la volonté de Dieu est la cause des choses, sa science l’est pareillement. Or on n’attribue point de signe à la science de Dieu : donc on ne doit point en attribuer à sa volonté."
+    },
+    {
+     "la": "Praeterea, omne signum quod non concordat ei cuius est signum, est falsum. Si igitur signa quae assignantur circa voluntatem divinam, non concordant divinae voluntati, sunt falsa, si autem concordant, superflue assignantur. Non igitur sunt aliqua signa circa voluntatem divinam assignanda.",
+     "fr": "2° Ou le signe ressemble à la chose signifiée, ou il n’y ressemble pas. S’il y ressemble, il est inutile; s’il n’y ressemble pas, il est faux. Donc on ne doit point donner de signe à la volonté divine."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod voluntas Dei est una, cum ipsa sit Dei essentia. Quandoque autem pluraliter significatur, ut cum dicitur, *magna opera domini, exquisita in omnes voluntates eius*. Ergo oportet quod aliquando signum voluntatis pro voluntate accipiatur.",
+    "fr": "Mais la volonté de Dieu est une, puisqu’elle est son essence. Cependant l’Écriture sainte y donne un pluriel, comme dans ce passage, Ps. CX, 2 : « Les œuvres du Seigneur sont grandes, elles sont proportionnées à toutes ses volontés. » Donc on prend quelquefois les signes de la souveraine volonté pour cette volonté même."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in Deo quaedam dicuntur proprie, et quaedam secundum metaphoram, ut ex supradictis patet. Cum autem aliquae passiones humanae in divinam praedicationem metaphorice assumuntur, hoc fit secundum similitudinem effectus, unde illud quod est signum talis passionis in nobis, in Deo nomine illius passionis metaphorice significatur. Sicut, apud nos, irati punire consueverunt, unde ipsa punitio est signum irae, et propter hoc, ipsa punitio nomine irae significatur, cum Deo attribuitur. Similiter id quod solet esse in nobis signum voluntatis, quandoque metaphorice in Deo voluntas dicitur. Sicut, cum aliquis praecipit aliquid, signum est quod velit illud fieri, unde praeceptum divinum quandoque metaphorice voluntas Dei dicitur, secundum illud Matth. VI, *fiat voluntas tua, sicut in caelo et in terra*. Sed hoc distat inter voluntatem et iram, quia ira de Deo nunquam proprie dicitur, cum in suo principali intellectu includat passionem, voluntas autem proprie de Deo dicitur. Et ideo in Deo distinguitur voluntas proprie, et metaphorice dicta. Voluntas enim proprie dicta, vocatur voluntas beneplaciti, voluntas autem metaphorice dicta, est voluntas signi, eo quod ipsum signum voluntatis voluntas dicitur.",
+    "fr": "Il faut dire ceci : Nous affirmons de Dieu, comme on l’a vu plus haut, certaines choses dans le sens propre et certaines dans le sens figuré; et lorsque nons lui attribuons les passions humaines, nous exprimons métaphoriquement, d’après l’analogie de la cause et de l’effet, le signe par la chose signifiée. Comme l’homme irrité se sent entraîné à punir par une propension naturelle, qu’ainsi la punition est le signe de la colère, nous appelons colère de Dieu les châtiments qu’exerce sa justice. Pareillement les hommes révèlent leur volonté par la défense, par le commandement, par la loi : nous donnerons donc aux préceptes de Dieu le nom de volonté de Dieu, conformément à ces paroles de saint Matthieu, VI, 10 : « Que votre volonté soit faite. » Toutefois nous devons bien le remarquer, la colère ne s’attribue point à Dieu dans le sens propre, car elle implique fondamentalement l’idée de passion; mais la volonté s’affirme du souverain Etre proprement, littéralement. Il y a donc deux volontés en Dieu : la volonté proprement dite qu’on appelle volonté de bon plaisir; puis la volonté improprement dite dont nous venons de parler, qui se nomme volonté de signe."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod scientia non est causa eorum quae fiunt, nisi per voluntatem, non enim quae scimus facimus, nisi velimus. Et ideo signum non attribuitur scientiae, sicut attribuitur voluntati.",
+     "fr": "Je réponds aux arguments : La science n’est cause agissante que par la volonté; car on ne fait pas une chose par cela seul qu’on la sait, il faut encore la vouloir. C’est pour cela qu’on donne des signes à la volonté, tandis qu’on n’en attribue point à la science."
+    },
+    {
+     "la": "Ad secundum dicendum quod signa voluntatis dicuntur voluntates divinae, non quia sint signa quod Deus velit, sed quia ea quae in nobis solent esse signa volendi, in Deo divinae voluntates dicuntur. Sicut punitio non est signum quod in Deo sit ira, sed punitio, ex eo ipso quod in nobis est signum irae, in Deo dicitur ira.",
+     "fr": "2° Nous appelons les signes volonté de Dieu, non parce qu’ils déclarent la volonté suprême, mais parce qu’ils manifestent la nôtre; ainsi la punition n’est pas le signe que la colère est en Dieu; mais nous l’appelons de ce nom, parce qu’elle est en nous le signe de la colère."
+    }
+   ],
+   "pages": {
+    "fr": [
+     412,
+     414
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 19 a. 12",
+   "titre": {
+    "la": "Utrum convenienter circa divinam voluntatem ponantur quinque signa",
+    "fr": "Doit-on admettre cinq signes de la volonté de Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad duodecimum sic proceditur. Videtur quod inconvenienter circa divinam voluntatem ponantur quinque signa, scilicet, prohibitio, praeceptum, consilium, operatio et permissio. Nam eadem quae nobis praecipit Deus vel consulit, in nobis quandoque operatur, et eadem quae prohibet, quandoque permittit. Ergo non debent ex opposito dividi.",
+     "fr": "Il paroît qu’on ne doit point admettre les cinq signes qu’on a coutume d’attribuer à la volonté de Dieu, savoir : la défense, le commandement, le conseil, l’opération et la permission. 1° Dieu fait quelquefois dans nos cœurs ce qu’il commande ou conseille, et souvent il permet ce qu’il défend. Donc on ne doit point distinguer ces cinq signes comme autant de choses différentes, opposées les unes aux autres."
+    },
+    {
+     "la": "Praeterea, nihil Deus operatur, nisi volens, ut dicitur Sap. XI. Sed voluntas signi distinguitur a voluntate beneplaciti. Ergo operatio sub voluntate signi comprehendi non debet.",
+     "fr": "2° Dieu ne fait rien, comme le Sage nous l’apprend, sans le vouloir, c’est-à-dire sans en avoir la volonté de bon plaisir. Or la volonté de bon plaisir diffère de la volonté de signe; donc l’opération n’appartient point à cette dernière volonté."
+    },
+    {
+     "la": "Praeterea, operatio et permissio communiter ad omnes creaturas pertinent, quia in omnibus Deus operatur, et in omnibus aliquid fieri permittit. Sed praeceptum, consilium et prohibitio pertinent ad solam rationalem creaturam. Ergo non veniunt convenienter in unam divisionem, cum non sint unius ordinis.",
+     "fr": "L’opération et la permission se rapportent à toutes les créatures, car Dieu opère et promet d’opérer dans toutes; mais le commandement, le conseil et la défense ne s’adressent qu’aux créatures raisonnables : donc ces cinq signes n’appartiennent pas au même genre, donc ils ne peuvent figurer comme membres de la même division."
+    },
+    {
+     "la": "Praeterea, malum pluribus modis contingit quam bonum, quia bonum contingit uno modo, sed malum omnifariam, ut patet per philosophum in II Ethic., et per Dionysium in IV cap. de Div. Nom. Inconvenienter igitur respectu mali assignatur unum signum tantum, scilicet prohibitio; respectu vero boni, duo signa, scilicet consilium et praeceptum.",
+     "fr": "4° Le mal est plus variable dans ses manifestations que le bien; car le bien ne se produit que d’une manière, mais le mal se fait de mille manières différentes, comme on le voit dans le Philosophe et dans l’Aréopagite. Donc on a tort de n’admettre qu’un signe, la défense, à l’égard du mal, et d’en admettre deux, le conseil et le commandement, à l’égard du bien."
+    }
+   ],
+   "sed_contra": {
+    "la": "",
+    "fr": ""
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod huiusmodi signa voluntatis dicuntur ea, quibus consuevimus demonstrare nos aliquid velle. Potest autem aliquis declarare se velle aliquid, vel per seipsum, vel per alium. Per seipsum quidem, inquantum facit aliquid, vel directe, vel indirecte et per accidens. Directe quidem, cum per se aliquid operatur, et quantum ad hoc, dicitur esse signum operatio. Indirecte autem, inquantum non impedit operationem, nam removens prohibens dicitur movens per accidens, ut dicitur in VIII Physic. Et quantum ad hoc, dicitur signum permissio. Per alium autem declarat se aliquid velle, inquantum ordinat alium ad aliquid faciendum; vel necessaria inductione, quod fit praecipiendo quod quis vult, et prohibendo contrarium; vel aliqua persuasoria inductione, quod pertinet ad consilium. Quia igitur his modis declaratur aliquem velle aliquid, propter hoc ista quinque nominantur interdum nomine voluntatis divinae, tanquam signa voluntatis. Quod enim praeceptum, consilium et prohibitio dicantur Dei voluntas, patet per id quod dicitur Matth. VI *fiat voluntas tua, sicut in caelo et in terra*. Quod autem permissio vel operatio dicantur Dei voluntas patet per Augustinum, qui dicit in Enchirid., *nihil fit, nisi omnipotens fieri velit, vel sinendo ut fiat, vel faciendo*. Vel potest dici quod permissio et operatio referuntur ad praesens permissio quidem ad malum, operatio vero ad bonum. Ad futurum vero, prohibitio, respectu mali; respectu vero boni necessarii, praeceptum; respectu vero superabundantis boni, consilium.",
+    "fr": "Il faut dire ceci : Nous appelons signes de la volonté ce par quoi l’homme a coutume de manifester qu’il veut telle ou telle chose. Or l’homme peut manifester qu’il veut une chose par lui-même ou par un autre. D’abord il le manifeste par lui-même lorsqu’il agit directement on indirectement : directement, en produisant l’acte de sa propre main, et c’est le signe d’opération; indirectement, en n’empêchant point l’acte, et c’est le signe de la permission. Ensuite il manifeste sa volonté par un autre quand il le porte à une action, ce qu’il peut faire de trois manières : premièrement, en ordonnant une chose par un précepte obligatoire, c’est le commandement; deuxièmement, en prohibant le contraire, c’est la défense; troisièmement enfin, en gagnant l’assentiment par la persuasion, c’est le conseil.\n\nOr, comme ces signes révèlent et manifestent la volonté de l’homme, on les appelle tout simplement, quand on les attribue au souverain Etre, la volonté divine. Tel est effectivement le nom que le commandement, le conseil et la défense portent dans ce passage de saint Matthieu, VI, 10 : « Que votre volonté soit faite sur la terre comme au ciel; » telle est aussi la dénomination qui représente la permission et l’opération quand saint Augustin dit, Enchir. XCV : « Le Tout-Puissant fait toutes les choses par sa volonté, soit qu’il permette de les faire, soit qu’il les fasse lui-même. » Au demeurant la permission et l’opération regardent le présent, tandis que la défense, le commandement et le conseil se rapportent à l’avenir; puis la permission et la défense concernent le mal, l’opération le bien en général, le commandement le bien obligatoire et le conseil le bien surabondant."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod nihil prohibet, circa eandem rem, aliquem diversimode declarare se aliquid velle, sicut inveniuntur multa nomina idem significantia. Unde nihil prohibet idem subiacere praecepto et consilio et operationi, et prohibitioni vel permissioni.",
+     "fr": "Je réponds aux arguments : 1° Si l’on peut exprimer une chose par des termes différents, pourquoi ne pourroit-on pas signifier de diverses maniéres qu’on la veut; rien n’empêche donc que la volonté ne se révèle tout à la fois par le commandement et l’opération, par le conseil et la défense, et la permission."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut Deus potest significari metaphorice velle id quod non vult voluntate proprie accepta, ita potest metaphorice significari velle id quod proprie vult. Unde nihil prohibet de eodem esse voluntatem beneplaciti, et voluntatem signi. Sed operatio semper est eadem cum voluntate beneplaciti, non autem praeceptum vel consilium, tum quia haec est de praesenti, illud de futuro; tum quia haec per se est effectus voluntatis, illud autem per alium, ut dictum est.",
+     "fr": "2° Comme on peut dire métaphoriquement que Dieu veut une chose qu’il ne veut pas dans le sens propre, de même on peut dire aussi métaphoriquement qu’il veut ce qu’il veut proprement. La volonté de bon plaisir peut donc se trouver avec la volonté de signe. Quant à l’opération, elle n’est au fond que la volonté de bon plaisir; mais elle diffère, soit du commandement, soit du conseil : car l’opération concerne le présent et réalise la volonté par elle-même; mais le conseil et le commandement se rapportent au futur et n’accomplissent la volonté que par un autre, à l’aide d’un intermédiaire."
+    },
+    {
+     "la": "Ad tertium dicendum quod creatura rationalis est domina sui actus, et ideo circa ipsam specialia quaedam signa divinae voluntatis assignantur, inquantum rationalem creaturam Deus ordinat ad agendum voluntarie et per se. Sed aliae creaturae non agunt nisi motae ex operatione divina, et ideo circa alias non habent locum nisi operatio et permissio.",
+     "fr": "3° Comme les créatures raisonnables trouvent en elles-mêmes le mobile de leurs actions, Dieu leur intime sa volonté par des signes spéciaux, qui ne les privent point de la faculté d’agir spontanément, librement; mais puisque les créatures privées de la raison n’agissent que sous l’influence de l’action divine, on ne peut admettre à leur égard que deux signes, l’opération et la permission."
+    },
+    {
+     "la": "Ad quartum dicendum quod omne malum culpae, licet multipliciter contingat, tamen in hoc convenit, quod discordat a voluntate divina et ideo unum signum respectu malorum assignatur, scilicet prohibitio. Sed diversimode bona se habent ad bonitatem divinam. Quia quaedam sunt, sine quibus fruitionem divinae bonitatis consequi non possumus, et respectu horum est praeceptum. Quaedam vero sunt, quibus perfectius consequimur, et respectu horum est consilium. Vel dicendum quod consilium est non solum de melioribus bonis assequendis, sed etiam de minoribus malis vitandis.",
+     "fr": "4° Bien que les péchés se manifestent de mille manières différentes, ils portent néanmoins tous ce caractère commun, qu’ils sont contraires à la volonté divine; voilà pourquoi l’on n’admet qu’un signe à l’égard du mal, la défense. Mais les différents biens se rapportent différemment à la bonté divine : telle bonne œuvre est nécessaire pour jouir de cette bonté, et c’est le précepte qui nous l’apprend; telle autre obtient une jouissance plus parfaite de la même bonté, et c’est le conseil qui nous le révèle. On peut dire aussi que le conseil a pour but, non-seulement de procurer les plus grands biens, mais encore de faire éviter les plus petits maux."
+    }
+   ],
+   "pages": {
+    "fr": [
+     414,
+     417
+    ]
+   },
+   "notes": [
+    "Cet article n’a pas de « Sed contra », ni dans l’édition léonine ni chez Lachat.",
+    "Lachat n’imprime pas le numéro de l’objection 3 ; le paragraphe est rendu tel quel."
+   ]
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   378,
+   417
+  ]
+ },
+ "revision": 1
+}
