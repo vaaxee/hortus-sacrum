@@ -35,13 +35,6 @@
    "page": "[107]"
   },
   {
-   "la_sha1": "de24857179d9",
-   "la": "Iste Conféssor Dómini, coléntes\nQuem pie laudant pópuli per orbem,\nHac die lætus méruit beátas\nVúlnera Christi.",
-   "heure": "matines, vêpres",
-   "fr": "Ce confesseur du Seigneur, honoré\nPar la pieuse louange des peuples de la terre,\nEn ce jour a obtenu la joie de monter\nAux sièges des bienheureux.",
-   "page": "[107]"
-  },
-  {
    "la_sha1": "b57c7f6dcd84",
    "la": "Iste Conféssor Dómini, coléntes\nQuem pie laudant pópuli per orbem,\nHac die lætus méruit suprémos\nLaudis honóres.",
    "heure": "matines, vêpres",
@@ -2697,6 +2690,10 @@
   {
    "la": "℟.br. Constítues eos príncipes super omnem terram, * Allelúja, allelúja.",
    "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; l'« alléluia » n'est pas ajouté ici"
+  },
+  {
+   "la": "Iste Conféssor Dómini, coléntes\nQuem pie laudant pópuli per orbem,\nHac die lætus méruit beátas\nVúlnera Christi.",
+   "raison": "variante des Stigmates de saint François (16 et 17 septembre), « méruit beáta Vúlnera Christi » : le Commun n'imprime que la forme ordinaire (p. [107]) ; à prendre au propre, fascicule 10"
   }
  ]
 }
