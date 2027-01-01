@@ -6,6 +6,7 @@
 |---|---|---|---|
 | **Divinum Officium** (données) | dépôt GitHub, version « Divino Afflatu - 1954 » ; tables `Kalendaria` 1570 → 1954, `Transfer`, rangs `[Rank]`, `horas/*/Martyrologium`, `missa/*` | calendrier, rangs, commémoraisons, Introït, Martyrologe (latin et français, dans l'état de 1954 : `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`) | https://github.com/DivinumOfficium/divinum-officium (clone partiel dans `vendor/do`, non versionné) |
 | Introït de la messe de la Sainte Vierge le samedi (« Vultum tuum », « Salve, sancta Parens »), temps et latin ; Introït du 8 mai | *Missale Romanum*, Ratisbonne, Pustet, 22e éd. (approuvée le 6 janv. 1939), p. [49], [50], [52], [54] ; p. 584 ; mêmes temps au *Graduale* vatican de 1908, p. [84]-[88] ; pages vues sur l’image | `introit_du_samedi`, `COQUILLES_INTROIT` (`engine/hebdo/enrich.py`) | archive.org `bc.radom.pl.Missale_romanum_skaryszew` (n474, n475, n476, n477 ; n328) |
+| Introït des fêtes de papes (« Si díligis me ») et du 11 janvier : contrôle, sans copie de texte | *Missale Romanum*, New York, Benziger, 4e éd. d'après la typique vaticane, 1942-1944 ; conforme au décret de la S. C. des Rites du 9 janv. 1942 (attestation de l'archevêque de New York, 8 déc. 1942, p. iii) ; vues dans `docs/audits/INTROITS_PAPES_2027-01-01.md` | `_atom` (`engine/hebdo/do.py`), `PAPES` (`engine/hebdo/enrich.py`) | archive.org `missale-romanum-1947` |
 | Les deux mêmes Introïts du samedi, français | dom Guéranger, *L’Année liturgique*, Oudin : t. XIV, p. 194 (Salve) ; t. V, *Le Carême*, 19e éd., 1911, p. 602-603 (Vultum ; « Vous les puissants » y est une lettrine intervertie avec sa voisine, la reprise porte « Tous les puissants ») ; vus sur l’image | samedis de la Sainte Vierge | archive.org `lanneliturgiqu14gu` (n199), `lanneliturgiqu05gu` (n617-n618) |
 | *Breviarium Romanum*, rubriques : *Rubricæ generales*, *Additiones ad normam Divino Afflatu*, tables d’occurrence | texte latin reproduit par Divinum Officium (commit `454a86ea`), `web/www/horas/Help/Rubrics` (`R07`, `R10`, `N3`, `N4`, `Tabellae`) ; l’édition imprimée n’y est pas dite | occurrences et translations (Annonciation 2029, 30 décembre, 2 novembre) | https://github.com/DivinumOfficium/divinum-officium |
 | ***Missale Romanum*** | édition typique, 1920 | stations romaines (relevé repris de `moteur/stations.py`) ; communion des Jeudi et Vendredi saints, p. 206 et 228 (vu sur l'image) | archive.org `000missaleromanum-1920` (recomposition moderne du texte de l'édition, non un scan du livre) |
@@ -447,6 +448,7 @@ nouveau (`data/programme/communion.json`). Deux coquilles d'OCR corrigées au pa
 | Confiteor, Misereatur, Indulgentiam en latin (`paroissien:confiteor`), extrait mot pour mot de la prière du matin | *Paroissien romain*, Tours, Mame, 1890 ; indulgence : *Enchiridion indulgentiarum*, 1952, n° 691, p. 528-529 | 7-12 | archive.org `paroissienromain00tour` ; `enchiridion_indulgentiarum_1952` (n547-n548) |
 | Actes de foi, d'espérance et de charité du matin : formules d'un catéchisme approuvé (preuve pour l'*Enchiridion* de 1952, n° 36 ; texte livré inchangé, *Paroissien romain*, 1890) | *Le Catéchisme théologique complet, illustré*, Lille, Société de Saint-Charles Borromée, 1888 ; permis d'imprimer, Cambrai, 19 déc. 1887, C.-J. Destombes, vic. gén. (p. 3) | 11 | Google Livres `-3YVh5L-tyoC` ; même page dans l'édition de 1887, `V946tZYJvF8C` |
 | *Credo* latin (n° 43) ; oraison à saint Gabriel (n° 449) : indulgences | *Enchiridion indulgentiarum*, 1952 | 14-15 ; 327 | archive.org `enchiridion_indulgentiarum_1952` (n29-n30 ; n346) |
+| « Iesu, mitis et humilis corde, fac cor nostrum secundum Cor tuum » (`thesaurisons:jac-85`) : latin et indulgence, n° 227, vus sur l'image (31 déc.) ; français de *Thésaurisons*, n° 85 | *Enchiridion indulgentiarum*, 1952 | 146 | archive.org `enchiridion_indulgentiarum_1952` (n161) |
 | Oraison à saint Gabriel hors de sa fête (`hortus:saint-gabriel-hors-de-sa-fete`) : français du livret adapté à la demande de l’utilisateur ; latin « commemorationem » au lieu de « festum » (décision du 30 déc. 2026), variante imprimée dans l’oraison | *Missale Romanum*, éd. typique 1920 (recomposition en ligne) | 567 | archive.org `MissaleRomanumBenedettoXV` (n670) |
 | Rubrique du changement de mot (« immutantur voces natalis, natalitium, festivitas in commemoratio, memoria »), en tête du *Proprium de Sanctis* ; au 24 mars, cette édition n’imprime que « festum » | *Missale Romanum*, Ratisbonne, Pustet, 22e éd. (approuvée le 6 janv. 1939) | [461] ; 543 | archive.org `bc.radom.pl.Missale_romanum_skaryszew` (n265 ; n306) |
 | La même règle, expliquée (« such words as natalitia, solemnitas, festivitas are replaced by commemoratio or memoria ») | J. O’Connell, *The Celebration of Mass*, Milwaukee, Bruce, t. I, 1941 | 71 | isidore.co (PDF) |
@@ -525,3 +527,30 @@ Pages de chaque pièce, passages douteux et textes laissés : `docs/audits/MANUE
 | Notre-Dame du Très Saint-Sacrement, amende honorable au Cœur agonisant, adoration selon les quatre devoirs de la religion (`ndchemin1920:notre-dame-du-tres-saint-sacrement`, `ndchemin1920:amende-honorable-coeur-agonisant`, `ndchemin1920:adoration-quatre-devoirs-de-la-religion`), **nouvelles** | Petit manuel des adorateurs et des adoratrices du Très Saint Sacrement de Notre-Dame du Chemin (« Heure-sainte » en trois méthodes), compilé par la paroisse Notre-Dame du Chemin (Jésuites), dédicace de Joseph Waddel, S. J., Québec, Notre-Dame du Chemin, 1920 ; Imprimatur : Paul-Eugène, archevêque de Séleucie, 1er mai 1920 (microfiche CIHM n° 78894, exemplaire de la Bibliothèque nationale du Canada) | 3 ; 6-8 ; 31-47 | https://archive.org/details/cihm_78894 |
 | Hymne *Adoro te* (`lefebvre1870:hymne-adoro-te`), **nouvelle** | R. P. Al. Lefebvre, S. J., La science de bien mourir, manuel de l’Association de la Bonne Mort (établie dans l’église du Jésus, à Paris, et agrégée à la congrégation primaire de Rome), IIe partie, « Prières spéciales à l’usage des associés », 5e éd., Paris, Librairie Saint-Germain-des-Prés, 1870 (lettre d’approbation du cardinal Gousset, archevêque de Reims) | 422-423 | https://archive.org/details/lasciencedebienm00lefeuoft |
 | Prières de la journée, messes pour chaque jour de la semaine et leurs prières, hommages à la Passion, prières pour les agonisants et les pécheurs, cinq chemins de croix, rosaires, joies, douleurs et allégresses de Marie (`precieuxsang1890:*`, 126 pièces), **nouvelles** | [Sœurs adoratrices du Précieux-Sang], Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus, Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889 | 142-615 | https://archive.org/details/cihm_92923 |
+
+## La messe du dimanche : références des lectures (1er janvier 2027)
+
+- Épître et évangile : *Missale Romanum*, état de 1954, lu dans Divinum Officium (`web/www/missa`, commit `454a86ea`). Seules les références
+  sont reprises (`data/messe/lectures.json`) ; le latin du missel a servi à les contrôler toutes.
+- Textes affichés : Bible de l'app (Crampon 1923, Vulgate clémentine : voir « Écriture sainte »). Les premiers et les derniers mots du
+  missel (« In illo témpore… ») n'y sont pas : la page le dit.
+- **Contrôle sur un missel imprimé** : *Missale Romanum*, New York, Benziger, 1942-1944, 4e éd. d'après la typique vaticane de
+  1920, avec la messe de l'Assomption de 1951 en feuille ajoutée (archive.org `missale-romanum-1947`). Les 178 références (89 messes)
+  y sont imprimées telles quelles. Lues sur l'image : les 40 que Divinum Officium ne donne que par un renvoi (commun ou autre
+  messe), et 4 que le texte numérisé rendait mal ; les 134 autres sur le texte numérisé. Une faute trouvée et corrigée :
+  29 juin, évangile Mt 16, 13-19 (vue 703), et non Mt 25, 14-23. Saint Étienne : le missel imprime Act. 7, 54-60, notre Vulgate
+  compte 54-59 ; c'est le même texte.
+
+## Décors de la direction française (1er janvier 2027)
+
+Images libres de droits (« NOT_IN_COPYRIGHT » sur archive.org), exemplaires du Getty Research Institute ; fabrication :
+`engine/illustrations/decors_francais.py`.
+
+| Décor | Livre et planche | Provenance |
+| --- | --- | --- |
+| Voûte d'azur (`voute.webp`) | Decloux et Doury, *Histoire archéologique, descriptive et graphique de la Sainte-Chapelle du Palais*, Paris, Félix Malteste, 1857, « petite voûte au-dessus du banc du roi » | archive.org `gri_33125008522274`, n148 |
+| Bandeau de la nuit (`bande-nuit.webp`) | même ouvrage, pl. 12, rinceaux | même exemplaire, n144 |
+| Cadre doré et bandeau du jour (`cadre.webp`, `bande-clair.webp`) | Pierre de Nolhac, *La chapelle royale de Versailles*, Versailles, Éditions artistiques et scientifiques, 1912, pl. 33, moulures du vestibule (1709-1710) | archive.org `gri_33125011529993`, n88 |
+| La vigne et le blé (`pampre.webp`) | même ouvrage, pl. 113, ancien autel du Saint-Sacrement | même exemplaire, n248 |
+
+Les planches de 1857 montrent le décor restauré au XIXe siècle. Les photographies de 1912 sont en noir : la couleur d'or est de nous.

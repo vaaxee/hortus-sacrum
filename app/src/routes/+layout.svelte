@@ -15,6 +15,7 @@
 	import { jourDu } from '#lib/calendrier.ts';
 	import { apercuDemande, chargerHabits, habit, habitDuJour, habitsActifs, initialiserHabits, parure } from '#lib/habits.ts';
 	import { deployer } from '#lib/deploiement.ts';
+	import BarreDuBas from '#lib/design/BarreDuBas.svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { changerDePage, pageSure, suivreLesMisesAJour } from '#lib/mise-a-jour.ts';
@@ -23,6 +24,8 @@
 	import { initialiserCompte } from '#lib/sync.ts';
 	import AvisRappels from '#lib/AvisRappels.svelte';
 	import { suivreRappels } from '#lib/rappels.ts';
+	import { reprendreBrouillons } from '#lib/brouillons.ts';
+	import { memoirePleine, surveillerLaPlace } from '#lib/place.ts';
 	import { leverLAttente } from '#lib/attente.ts';
 	import { installerHorsLigne } from '#lib/hors-ligne.ts';
 
@@ -72,6 +75,8 @@
 	});
 	onNavigate(deployer);
 	onMount(() => jourCourant.suivre());
+	onMount(surveillerLaPlace);
+	onMount(() => void reprendreBrouillons().catch((e) => console.error('brouillons', e)));
 	onMount(() => suivreLesBoutons(tick));
 	// habit des grandes fêtes : celui du jour montré, d'après la table livrée ; « ?habit= » en montre un autre (lib/habits.ts)
 	$effect(() => {
@@ -174,23 +179,17 @@
 	<!-- la barre d'état du téléphone est transparente : le texte qui défile ne passe pas sous l'heure -->
 	<div class="barre-etat" aria-hidden="true"></div>
 
-	<nav class="onglets" aria-label="Navigation principale">
-		{#each onglets as o (o.href)}
-			<a href={o.href} class:actif={actif(o.href)} aria-current={actif(o.href) ? 'page' : undefined}>
-				<!-- l'onglet actif se loge dans une niche, une croisette d'or à la clef -->
-				<span class="niche" aria-hidden="true">
-					<svg viewBox="0 0 46 40" width="46" height="40">
-						<path class="arc" d="M3 40V21a20 17 0 0 1 40 0v19" />
-						<path class="clef" d="M23 1v6.500M20.300 3.600h5.400" />
-						<!-- française, en sombre : l'arc brisé (Safari n'applique pas `d` en CSS, d'où un second tracé) -->
-						<path class="arc da-francaise fr-nuit" d="M3 40V31.700A32 32 0 0 1 23 2A32 32 0 0 1 43 31.700V40" />
-					</svg>
-				</span>
-				<span class="icone"><Icone nom={o.icone} taille={22} /></span>
-				<span class="nom">{o.nom}</span>
-			</a>
-		{/each}
-	</nav>
+	{#if $memoirePleine}
+		<div class="pleine" role="alert">
+			<p>
+				La mémoire de cet appareil est pleine : ce que vous venez de faire n’est pas gardé. Vos données d’avant sont intactes. Libérez de la
+				place (photos, vidéos), puis recommencez.
+			</p>
+			<button class="brut" onclick={() => memoirePleine.set(false)}>J’ai compris</button>
+		</div>
+	{/if}
+
+	<BarreDuBas {onglets} {actif} {pret} />
 </div>
 
 <style>
@@ -200,6 +199,28 @@
 	}
 	.nouvelle-version button {
 		text-decoration: underline;
+		color: inherit;
+	}
+	/* au-dessus de la barre d'onglets et de son médaillon : une prière ouverte ne se déplace pas */
+	.pleine {
+		position: fixed;
+		inset: auto 0 calc(92px + env(safe-area-inset-bottom));
+		z-index: 20;
+		max-width: 34rem;
+		margin: 0 auto;
+		padding: var(--hs-e3) var(--hs-e4) 0;
+		background: var(--hs-surface);
+		border: var(--hs-cheveu) solid var(--hs-or-trait);
+		font-family: var(--hs-interface);
+		font-size: var(--hs-t0);
+	}
+	.pleine p {
+		margin: 0;
+	}
+	.pleine button {
+		min-height: 44px;
+		text-decoration: underline;
+		text-underline-offset: 3px;
 		color: inherit;
 	}
 	.barre-etat {
@@ -255,134 +276,14 @@
 		display: none;
 	}
 
-	/* téléphone : barre d'onglets ; double filet en tête (or, puis pierre), grain de papier,
-	   l'onglet actif logé dans une niche d'or. La zone de l'indicateur d'accueil (iOS) reste dégagée. */
-	.onglets {
-		position: fixed;
-		inset: auto 0 0 0;
-		z-index: 5;
-		display: flex;
-		justify-content: space-around;
-		background: color-mix(in srgb, var(--hs-surface-douce) 55%, var(--hs-fond));
-		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
-		box-shadow: 0 -6px 14px -12px color-mix(in srgb, var(--hs-encre) 40%, transparent);
-		padding: 5px max(4px, env(safe-area-inset-right)) calc(4px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-left));
-	}
-	/* second filet, de pierre, à 3 px sous le filet d'or */
-	.onglets::before {
-		content: '';
-		position: absolute;
-		inset: 3px 0 auto;
-		border-top: var(--hs-cheveu) solid var(--hs-filet);
-		pointer-events: none;
-	}
-	/* grain de papier propre à la barre (le grain de la page passe dessous) */
-	.onglets::after {
-		content: '';
-		position: absolute;
-		inset: 0;
-		pointer-events: none;
-		opacity: calc(var(--hs-grain) * 2.2);
-		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .35 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)'/%3E%3C/svg%3E");
-	}
-	.onglets a {
-		flex: 1;
-		position: relative;
-		z-index: 1;
-		display: grid;
-		/* un nom plus large que son onglet déborde autant des deux côtés : l'icône reste sur l'axe */
-		grid-template-columns: minmax(0, 1fr);
-		justify-items: center;
-		align-content: start;
-		gap: 3px;
-		min-height: 58px;
-		padding: 12px 0 4px;
-		text-decoration: none;
-		color: var(--hs-encre-douce);
-		min-width: 0;
-		-webkit-tap-highlight-color: transparent;
-	}
-	.onglets a:focus-visible {
-		outline: 2px solid var(--hs-or-texte);
-		outline-offset: -2px;
-	}
-	.onglets .icone {
-		display: grid;
-		place-items: center;
-		height: 26px;
-		line-height: 0;
-		transition: transform 120ms var(--hs-courbe);
-	}
-	.onglets a:active .icone {
-		transform: translateY(1px) scale(0.96);
-	}
-	.niche {
-		position: absolute;
-		top: 2px;
-		left: 50%;
-		width: 46px;
-		height: 40px;
-		margin-left: -23px;
-		line-height: 0;
-		opacity: 0;
-		transform: scaleY(0.6);
-		transform-origin: 50% 100%;
-		transition:
-			opacity var(--hs-duree) var(--hs-courbe),
-			transform var(--hs-duree) var(--hs-courbe);
-		pointer-events: none;
-	}
-	.niche svg {
-		display: block;
-		overflow: visible;
-	}
-	.niche .arc {
-		fill: color-mix(in srgb, var(--hs-lapis) 9%, transparent);
-		stroke: var(--hs-or);
-		stroke-width: 1;
-	}
-	.niche .clef {
-		fill: none;
-		stroke: var(--hs-or);
-		stroke-width: 1.2;
-		stroke-linecap: round;
-	}
-	.onglets a.actif {
-		color: var(--hs-lapis);
-	}
-	.onglets a.actif .niche {
-		opacity: 1;
-		transform: none;
-	}
-	.onglets .nom {
-		font-family: var(--hs-lecture);
-		font-variant-caps: all-small-caps;
-		letter-spacing: 0.03em;
-		/* cinq noms sur la largeur : le texte agrandi ne les grandit que de la place qui reste, sans qu'ils se touchent */
-		font-size: min(0.875rem, max(14px, 3.6vw));
-		line-height: 1.1;
-		white-space: nowrap;
-		position: relative;
-	}
-	.onglets a.actif .nom {
-		font-weight: 600;
-	}
 	/* ce qu'on atteint au clavier ou par un lien s'arrête au-dessus de la barre d'onglets, au lieu de passer dessous */
 	@media screen and (max-width: 899.98px) {
 		:global(html) {
 			scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom));
 		}
 	}
-	@media (max-width: 359px) {
-		.onglets .nom {
-			font-size: min(0.8125rem, 13px);
-			letter-spacing: 0.02em;
-		}
-	}
-
 	/* ordinateur : colonne de gauche, comme la table d'un beau livre */
 	@media (min-width: 900px) {
-		.onglets,
 		.profil-haut {
 			display: none;
 		}

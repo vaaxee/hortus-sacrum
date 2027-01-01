@@ -171,6 +171,12 @@ describe('indulgences', () => {
 		const deux = { ...IND, fiches: { ...IND.fiches, 'liguori:neuvaine-sacre-coeur': IND.fiches['breviaire-sc:neuvaine'] } };
 		expect(possibles('2026-12-01', deux)).toBe(possibles('2026-12-01', IND));
 	});
+	it('l’invocation du soir (Ench. 1952, n° 227) : 500 jours, une fois', () => {
+		const soir = ligne('prog:priere-du-soir');
+		const sans = { ...soir, sections: soir.sections.filter((s) => s.texte !== 'thesaurisons:jac-85') };
+		const gagnees = (l: typeof soir) => enJours(indulgencesDuJour({ ...jr, lignes: [l], proposees: [] }, () => 1, new Map(), IND).gagnees);
+		expect(gagnees(soir) - gagnees(sans)).toBe(500);
+	});
 	it('tout coché : gagné = possible', () => {
 		const tout = indulgencesDuJour(jr, (l) => l.heures?.length ?? 1, new Map(), IND);
 		expect(tout.gagnees).toEqual(tout.possibles);
