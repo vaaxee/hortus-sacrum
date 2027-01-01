@@ -10,7 +10,10 @@ const listes: Reunir = (la, ici) =>
 /** Chaque clé, et comment réunir la valeur mise de côté avec celle écrite ici entre-temps. */
 const INTIMES: Record<string, Reunir> = {
 	/** « Malade ou en voyage » (treve.ts). */
-	treves: listes
+	treves: listes,
+	/** Préparer sa confession (examen/confession.ts) : les deux notes l'une après l'autre, la date la plus récente. */
+	'confession-notes': (la, ici) => (la === ici ? la : `${la}\n\n${ici}`),
+	'confession-derniere': (la, ici) => (la > ici ? la : ici)
 };
 const DE_COTE = 'intime-de-cote:';
 const adresse = (compte: string, cle: string) => `${DE_COTE}${compte}:${cle}`;
