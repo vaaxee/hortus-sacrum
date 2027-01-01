@@ -16,7 +16,7 @@ import type {
 } from './types';
 import type { ReglageProgramme } from './programme/types.ts';
 import { reunirCombats, type CombatExamen } from './examen/carnet.ts';
-import { commenceParLEssentiel, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
+import { commenceParLEssentiel, departGarde, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
 import { TABLES } from './types';
 import { fondre, noteLibre } from './notes-libres.ts';
 import { fusionnerReponses, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
@@ -190,7 +190,7 @@ export interface Sauvegarde {
 	date: string;
 	tables: Record<string, unknown[]>;
 	/** Depuis le 30 déc. 2026 : le temps de chaque jour (seuil.ts), gardé hors des tables. */
-	temps?: { habituel: Rang | null; depart: boolean };
+	temps?: { habituel: Rang | null; depart: boolean | 'quatre' };
 	/** Depuis le 31 déc. 2026 : les autres réglages gardés hors des tables, quand ils ne sont pas ceux d'office. */
 	locaux?: Record<string, string>;
 }
@@ -210,7 +210,7 @@ export async function exporter(): Promise<Sauvegarde> {
 		version: 1,
 		date: maintenant(),
 		tables,
-		temps: { habituel: seuilHabituel(), depart: commenceParLEssentiel() },
+		temps: { habituel: seuilHabituel(), depart: departGarde() },
 		locaux: Object.fromEntries(
 			LOCAUX_DU_FICHIER.map((k) => [k, lireLocal(k, '')] as const).filter(
 				(x): x is [string, string] => x[1] !== null && x[1] !== LOCAL_DU_COMPTE[x[0]]
@@ -357,9 +357,10 @@ function importerLocaux(s: Sauvegarde, mode: 'remplacer' | 'fusionner', retour: 
 	if (habituel && (mode === 'remplacer' || !seuilHabituel())) poserSeuilHabituel(habituel);
 	// la sauvegarde de qui servait déjà : sa liste ne se réduit pas à l'essentiel parce que l'app vient d'être réinstallée
 	if (!s.temps?.depart) poserDepart(false);
+	else if (s.temps.depart !== 'quatre' && commenceParLEssentiel()) poserDepart(true, 'praecipua');
 	if (retour && s.temps) {
 		poserSeuilHabituel(s.temps.habituel);
-		poserDepart(s.temps.depart);
+		poserDepart(!!s.temps.depart, s.temps.depart === 'quatre' ? 'quatre' : 'praecipua');
 	}
 	if (!s.locaux) return;
 	for (const k of LOCAUX_DU_FICHIER) {

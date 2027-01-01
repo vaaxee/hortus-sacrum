@@ -3,6 +3,7 @@
  * sans accès à la base. Tout part de ce qui a été prié, jamais de ce qui était prévu : ni note, ni pourcentage, ni jour
  * manqué. Une ligne éteinte ou retirée depuis garde ainsi ce qu'on y a prié.
  */
+import { estDuPlan, planEcarte } from './choix.ts';
 import { minutesDuTexte } from './durees.ts';
 import { contenuDe, recitations, type Corps } from './programme/bilan.ts';
 import { journee, type Contexte } from './programme/journee.ts';
@@ -116,6 +117,23 @@ export interface Connaissances {
 /** Les réglages, sans ce qui est éteint : éteindre une ligne aujourd'hui n'efface pas ce qu'on y a prié hier. */
 export const rallumes = (reglages: ReglageProgramme[]): ReglageProgramme[] =>
 	reglages.map((r) => (r.actif === false ? { ...r, actif: true } : r));
+
+/**
+ * Et sans ce que les cases de « Choisir mes prières » écartent : une ligne priée le matin puis décochée garde son détail. Seules
+ * les lignes priées se rallument ; une petite prière laissée ne compte donc pas dans la prière qui l'aurait portée.
+ */
+export function avecLesPriees(
+	c: { reglages: ReglageProgramme[]; reponses?: Record<string, string> },
+	gestes: Gestes
+): { reglages: ReglageProgramme[]; reponses?: Record<string, string> } {
+	const regles = new Map(c.reglages.map((r) => [r.id, r]));
+	for (const id of gestes.keys()) if (id.startsWith('prog:')) regles.set(id, { modifieLe: '', ...regles.get(id), id, actif: true });
+	const duPlan = [...gestes.keys()].some((id) => planEcarte(id, c.reponses));
+	return {
+		reglages: [...regles.values()],
+		reponses: duPlan ? Object.fromEntries(Object.entries(c.reponses!).filter(([k]) => !estDuPlan(k))) : c.reponses
+	};
+}
 
 /** La journée d'alors, pour savoir ce que portait chaque ligne. Des données anciennes ou incomplètes ne cassent rien. */
 export function lignesDuJour(

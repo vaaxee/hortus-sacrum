@@ -13,7 +13,7 @@ import { journee } from './journee.ts';
 import { datesDuProfil } from './quand.ts';
 import { combatDuJour, type CombatExamen } from '../examen/carnet.ts';
 import { lirePratiques } from '../jardin.ts';
-import { lireReponses, reponsesDu, type ProfilReponses } from '../reponses.ts';
+import { duDepart, lireReponses, reponsesDuJour, type ProfilReponses } from '../reponses.ts';
 import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Vocabulaire } from './types.ts';
 
 /** Le jour liturgique d'une date qui change (rien tant qu'elle est nulle). */
@@ -71,8 +71,7 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 		const t = parId.get(id);
 		return t ? dimensionsEffectives(t, classements?.[id]).valeurs : undefined;
 	};
-	/** `reponsesAu` : le jour dont valent les réponses (celui qu'on prie, même si l'on montre les mystères d'un autre jour). */
-	const calculer = (d: string, j: Jour | undefined, avecReponses = true, reponsesAu = d): Journee | null => {
+	const calculer = (d: string, j: Jour | undefined, dites = reponsesDuJour(reponses.v, d)): Journee | null => {
 		if (!programme || !textes.v.length) return null;
 		const examenActif = !!combatDuJour(examens.v, d);
 		return journee(programme, {
@@ -85,23 +84,31 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 			vocabulaire,
 			profil,
 			examenActif,
-			reponses: avecReponses ? reponsesDu(reponses.v, reponsesAu) : undefined
+			reponses: dites
 		});
 	};
 	const jr = $derived(calculer(date(), jour.v));
-	// calculée seulement si on la lit (parcours de première ouverture : ce que les réponses changent)
-	const sansReponses = $derived(calculer(date(), jour.v, false));
 	const jrAutre = $derived.by(() => {
 		const d = autreDate();
-		return d ? calculer(d, autreJour.v, true, date()) : null;
+		// les réponses du jour qu'on prie, même si l'on montre les mystères d'un autre jour
+		return d ? calculer(d, autreJour.v, reponsesDuJour(reponses.v, date())) : null;
 	});
 	return {
 		get jr() {
 			return jr;
 		},
-		/** La même journée, sans « Vos réponses » : pour dire ce qu'elles changent. */
-		get sansReponses() {
-			return sansReponses;
+		/** La même journée avec d'autres réponses : la durée d'un temps ou d'une prière avant de la choisir (choix.ts). */
+		selon: (r: Record<string, string>) => calculer(date(), jour.v, r),
+		get reglages() {
+			return reglages.v;
+		},
+		/** « Vos réponses » telles qu'elles valent ce jour-là. */
+		get reponses() {
+			return reponsesDuJour(reponses.v, date());
+		},
+		/** Ce que vaut une app neuve sans temps choisi (reponses.ts). */
+		get depart() {
+			return duDepart(reponses.v, date());
 		},
 		/** Journée de `autreDate`, ou null si aucune n'est demandée. */
 		get jrAutre() {

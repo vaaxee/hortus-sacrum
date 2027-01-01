@@ -20,7 +20,7 @@ serveur ; rien n'a été lu ni écrit sur le vrai serveur, aucun compte n'y a é
 | « Fusionner » un fichier | coches, historique ou une note pouvaient se perdre | tout est réuni |
 | Réglages gardés sur l'appareil (thème, etc.) | absents du fichier | dans le fichier |
 | Mémoire pleine | rien n'était dit | l'app le dit, le texte tapé reste à l'écran |
-| « Mot de passe oublié » | promettait un courriel qui ne part pas | dit que ce secours n'est pas encore disponible |
+| « Mot de passe oublié » | promettait un courriel qui ne part pas | dit que l'app ne peut pas remplacer un mot de passe oublié |
 
 ## Accès
 
@@ -34,7 +34,7 @@ n'est lisible ; une écriture plus ancienne ne remplace pas une plus récente. L
 - « Fusionner » ne met rien à la corbeille : ce que le fichier y avait et qui est présent ici reste présent.
 - Une version ancienne de l'app encore ouverte garde l'ancien comportement jusqu'à sa mise à jour.
 - Non essayé sur un vrai iPhone.
-- Mot de passe perdu : aucun secours tant que l'envoi de courriels n'est pas branché (`supabase/README.md`, point 3).
+- Mot de passe perdu : aucun secours. L'envoi de courriels est abandonné (décision de l'utilisateur, 1er janv. 2027 ; `supabase/README.md`, point 3).
 
 Essais : `sync.test.ts` (« rien ne se perd », « sauvegarde »), `notes-libres.test.ts`, `place.test.ts`, `e2e/donnees.spec.ts`,
 `e2e/compte.spec.ts`.

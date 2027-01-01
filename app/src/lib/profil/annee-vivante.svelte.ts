@@ -4,6 +4,7 @@
  * À appeler pendant l'initialisation.
  */
 import {
+	avecLesPriees,
 	dansLAnnee,
 	gestesParJour,
 	lignesDuJour,
@@ -26,7 +27,7 @@ import { ancienneListe } from '../programme/bascule.ts';
 import { chargerProgramme } from '../programme/charger.ts';
 import { chargerClassements } from '../programme/dimensions.ts';
 import { datesDuProfil } from '../programme/quand.ts';
-import { lireReponses, reponsesDu } from '../reponses.ts';
+import { lireReponses, reponsesDuJour } from '../reponses.ts';
 import { fromStore } from 'svelte/store';
 
 /** Rend la main à l'écran dès qu'une tranche de calcul a pris ce temps (ms). */
@@ -87,12 +88,16 @@ export function anneeVivante(annee: () => Annee) {
 		const lus: [string, Gestes, ReturnType<typeof lignesDuJour>][] = [];
 		const ids = new Set<string>();
 		for (const [d, gestes] of jours) {
-			const jr = lignesDuJour(savoir, {
-				jour: parDate.get(d) ?? { date: d },
-				profil: c.profil,
-				examenActif: !!combatDuJour(c.examens, d),
-				reponses: reponsesDu(c.reponses, d)
-			});
+			const alors = avecLesPriees({ reglages: c.reglages, reponses: reponsesDuJour(c.reponses, d) }, gestes);
+			const jr = lignesDuJour(
+				{ ...savoir, reglages: alors.reglages },
+				{
+					jour: parDate.get(d) ?? { date: d },
+					profil: c.profil,
+					examenActif: !!combatDuJour(c.examens, d),
+					reponses: alors.reponses
+				}
+			);
 			lus.push([d, gestes, jr]);
 			for (const t of textesPries(jr.lignes, gestes)) ids.add(t);
 			await pause();
