@@ -61,6 +61,7 @@
 	import { lireReponses } from '#lib/reponses.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { choisirReponse } from '#lib/vos-reponses.ts';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
 	 * Page d'une pratique du jour (SPEC § 11, principe 4) : ses prières à la suite, composées à l'affichage à partir des
@@ -446,7 +447,7 @@
 {#snippet tete()}
 	<div class="tete-page">
 		<p class="etiquette">{dateFr}</p>
-		<h1>{titre.replaceAll(' :', '\u00a0:')}</h1>
+		<h1><TitreLie texte={titre.replaceAll(' :', '\u00a0:')} /></h1>
 		{#if ligneVue?.sousTitre}<p class="sous-titre">{ligneVue.sousTitre}</p>{/if}
 		{#if ligne?.heures?.length}<p class="petit">{ligne.heures.join(' · ')}</p>{:else if ligne?.fois}<p class="petit">
 				{ligne.fois} fois par jour

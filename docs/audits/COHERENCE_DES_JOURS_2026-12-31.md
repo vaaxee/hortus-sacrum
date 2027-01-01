@@ -87,6 +87,13 @@ plus la messe pour les âmes.
 
 Le don de crainte, que le samedi demande dans la prière du Cœur affligé, passe ce jour-là dans la prière du soir.
 
+## Suite du 1er janvier : la ligne sous la date
+
+« Temps de Noël · Passion » le 1er janvier : le thème venait du vendredi (`cycles.json`). Les jours où la fête l'emporte (ceux de la
+garde), `fete_sur_semaine` fait taire le thème du jour de la semaine, et chaque fête de première classe donne le sien. 218 jours
+changés sur les six années, dont 30 vendredis « Passion » et 28 lundis « âmes du purgatoire ». Le thème du mois reste : la Toussaint
+garde « âmes du purgatoire », par novembre. Aucune prière changée. Même règle pour le motif « Semaine » de la carte de communion.
+
 ## Laissé tel quel, et pourquoi
 
 - **Heure sainte** (`prog:heure-sainte`, jeudi soir, facultative) : elle médite l'agonie et reste proposée chaque jeudi, grandes
