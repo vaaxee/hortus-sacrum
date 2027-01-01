@@ -6,7 +6,8 @@ de choses à faire, et garder tout sous la main.
 
 ## Lecture (`/lecture`)
 
-1. **Pour aujourd'hui** : l'Évangile du jour, seul, dans une grande arche, avec sa case « Lu ».
+1. **Pour aujourd'hui** : l'Évangile du jour, seul, dans une grande arche, avec sa case « Lu ». Cinq jours par an, une gravure de
+   Doré y prend la place de l'œuvre habituelle (`ILLUSTRATIONS_2026-12-24.md`).
 2. **Autres lectures du jour**, derrière une ligne : méditation (titre et livre), lectures spirituelles du programme, Somme,
    chacune avec sa case. Ouverte d'office au niveau « Tout » ; au niveau « L'essentiel », le titre devient « Si vous voulez lire ».
 3. **La pensée du jour** (`PENSEE_DU_JOUR_2027-01-01.md`).
