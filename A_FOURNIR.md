@@ -189,8 +189,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
     `cihm_04796`, et Beringer t. I-II) ; courtes prières du cordon (notice de Québec 1876, Beringer t. II n° 272).
 - **Indulgences à vérifier sur le scan de l'*Enchiridion* 1952** : n° 594 (prières pour chaque jour de la semaine
   pour les âmes) et n° 643 (*Fac nos, Domine Iesu*) : numéros et teneur lus sur l'OCR seulement.
-- **Somme théologique (lot 10)** : Iª q. 1-38 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc., q. 14-26 le
-  1er janv. ; tome I complet ; q. 27-38, tome II). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
+- **Somme théologique (lot 10)** : Iª q. 1-43 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc., q. 14-26 le
+  1er janv. ; tome I complet ; q. 27-43, tome II). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
   (archive.org `sommetheologique0001thom`, même composition) : p. 241 « à l'égard des êtres inférieurs », p. 244
   « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Suite** : en cours
   jusqu'à la q. 43 (décision de l'utilisateur, 1er janv. : traité de la Trinité compris), dans le
