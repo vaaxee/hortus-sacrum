@@ -999,6 +999,10 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     - **Mes défunts.** Page `/profil/moi/defunts` (Profil › Moi), vide et facultative : une ligne de `db.fetes`, rubrique `defunt`, titre précédé
       de « † », donc sur l'appareil et dans le compte comme les anniversaires (choix 2 A). Le jour de la mort, Aujourd'hui montre le nom, le temps
       passé et deux prières (`anniversaires.ts`) ; rien les autres jours. Les rappels ne disent jamais le nom (`rappels.ts`).
+    - **Neuvaine à plusieurs.** « Prier à plusieurs », sur une neuvaine de neuf jours qui a une prière livrée, envoie un lien
+      `/neuvaine#j=…&p=…` (`neuvaine-a-plusieurs.ts`) : la prière et le premier jour, après le « # », donc jamais envoyés à un serveur ; ni titre
+      personnel, ni intention, ni nom, ni compteur. Qui l'ouvre choisit de la suivre (une dévotion personnelle, une seule par lien) ; rejointe en
+      chemin, elle garde les jours qui restent, sans manque. Dans l'app installée, le lien se colle (Dévotions › Rejoindre une neuvaine).
     - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
       toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
       ajout seul, lue par l'utilisateur dans le tableau de bord. Migration appliquée le 1er janv. 2027, avec son accord écrit.
