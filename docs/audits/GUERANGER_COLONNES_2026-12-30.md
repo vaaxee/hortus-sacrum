@@ -32,21 +32,23 @@ Le premier jet laissait des mots perdus ou mal lus, des notes dans le texte et d
 - Appels de note que la lecture automatique avait rendus par des signes sans suite (« ■' », « -. ») : 48 ôtés. Les astérisques des répons restent.
 - T. XI, 8e dimanche : une page numérisée deux fois était répétée au milieu du texte ; la répétition est ôtée.
 
-**Ce qui reste.** Environ 1 020 pages de ces 68 lectures n'ont pas été relues en entier sur l'image. Les 40 prises au hasard donnent l'ordre de
-grandeur : un mot faux pour deux pages environ, et quatre pages sur quarante où une pièce latine et sa traduction se suivaient mal. Elles seront
-lues dans une PR suivante.
+**Les pages restantes (soir du 1er janvier 2027).** Les 1 030 pages de ces lectures que personne n'avait encore comparées au livre ont été lues
+en entier sur l'image (lecture 4 du même fichier), puis chaque correction proposée a été contrôlée sur l'image par un second lecteur : 275
+corrections de mots, de ponctuation ou de titres, et 30 suites d'alinéas remises dans l'ordre du livre, dans 40 lectures. Une correction que le
+second lecteur refusait n'a pas été faite. Les notes de bas de page restées dans le texte du tome XV y sont laissées, à leur place.
 
 ## Ce qui n'a pas été relu
-- Voir « Ce qui reste » plus haut. La prose garde des coquilles de lecture automatique.
-- **T. XV** : ces pages du scan (page du livre = n − 15) n'ont été vues qu'en bas de page, aucun contrôle n'y signalant de défaut : n224, 227,
-  229-235, 240, 241, 259, 263-270, 272, 277, 278, 283-285, 300, 301, 303, 304, 338, 339, 341-343, 346, 347, 349, 356-358, 361, 362, 369-372.
+- Un lecteur peut laisser passer une faute : il reste sans doute quelques coquilles de lecture automatique, bien moins qu'avant.
+- **T. XV** : neuf pages du scan (page du livre = n − 15) n'ont été vues qu'en bas de page au premier passage, et aucune trace ne dit
+  qu'elles ont été lues en entier depuis : n231, 240, 259, 265, 283, 338, 341-343. À lire avec les tomes XII à XIV.
   Contrôle au hasard : six pages par le relecteur (aucun mot faux, deux notes absentes, reprises), six autres ensuite (p. 217, 250, 327, 364,
   443, 482 : aucun mot faux).
 - Quelques points mis pour des virgules peuvent rester, là où les deux lectures automatiques s'accordaient.
 
 ## Coquilles imprimées, gardées telles quelles (choix)
 - T. III et IV : « cemplex », « alaciter ».
-- T. VIII : « sucepit », « Resssuscité », « main perfidie », « lætitabat », « ænesi », « dextruxisti », « Deinuntius », « resurrctionis »,
+- T. I : « dans ce derniers temps, de son autorités doctrinale » (p. 441).
+- T. VIII : « Gloire sont donc à lui » (p. 614), « sucepit », « Resssuscité », « main perfidie », « lætitabat », « ænesi », « dextruxisti », « Deinuntius », « resurrctionis »,
   « et purgemur », « Paridisi gaudiis », « autoritate », « Christus. invictus leo ».
 - T. IX : « Contorbéry », « tenant la place Christ », « aujourdh'ui ».
 - T. X : « petioso », « imcommensurable », « syriennne », « un seule Dieu », « faiblssee ».
@@ -57,7 +59,8 @@ lues dans une PR suivante.
 
 ## Coquilles imprimées, rendues par le mot juste
 Le fichier portait déjà le mot juste ; il n'a pas été remplacé par la faute du livre : « louginquis », « centulit », « s'éléver », « inchouvit »,
-« hortatisquæ », « prœdictæ » (IV), « de ssiècles », « parentiubs », « plûtôt ».
+« hortatisquæ », « prœdictæ » (IV), « de ssiècles », « parentiubs », « plûtôt »,
+« auctotate » (IV), « le lien que que son bienfaiteur » (VIII, p. 130).
 
 ## Coquilles imprimées, mises en forme
 Espace ou lettre manifestement déplacée : « hon nêtes », « pro noncé », « d emon », « sut l'autel » (sur), « sois gnéri » (guéri), « Qu'ilsse lève »,
