@@ -1045,3 +1045,10 @@ la date de naissance reste sur l'appareil. Décisions, modèle et points à savo
 Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France, sans diocèse particulier. Le moteur le calcule
 par-dessus le calendrier universel, resté intact ; l'app ne le montre pas encore, le Bréviaire devant suivre la même date. Fêtes,
 preuves, choix à confirmer et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
+
+## Premier samedi du mois : sa ligne (1er janv. 2027, branche `claude/premier-samedi`)
+
+Remarque de l'utilisateur : la dévotion des premiers samedis ne se voyait pas dans Aujourd'hui. Elle n'était qu'une mention
+sous le Chapelet. Elle a maintenant sa ligne, comme le premier vendredi (`programme.json › plan › premier-samedi-du-mois`),
+avec `jardin:premiers-samedis-du-mois` : la demande de Notre-Dame à Pontevedra, les quatre exercices, la promesse. Le texte
+et le compte de la série ne changent pas ; la ligne se coche à part du Chapelet.
