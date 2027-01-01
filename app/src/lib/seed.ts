@@ -258,6 +258,7 @@ export interface Manifeste {
 const JOUR = 'jour';
 /** Rangs déjà donnés aux textes qui restent à livrer (meta, le temps de la livraison) : la liste garde l'ordre du fichier. */
 const RANGS = 'sources-rangs';
+const SANS_LIVRET = 'Le livret n’est pas encore sur cet appareil';
 
 /**
  * Ce qui reste à livrer, comparé à ce que la base dit avoir déjà reçu (meta « sources » et « revisions »), et non à un numéro
@@ -313,6 +314,8 @@ async function ranger(pieces: PieceLivree[], manifeste: Manifeste): Promise<void
 	// l'écran, qui suit la base, ne se refait qu'une fois
 	await db.transaction('rw', db.textes, db.meta, async (trans) => {
 		sansEnvoi.add(trans);
+		// la base a pu être vidée pendant la lecture (changement de compte) : le livret d'abord
+		if (!(await db.meta.get('amorce'))) throw new Error(SANS_LIVRET);
 		await reviser(pieces as (Texte & { revision?: number })[]);
 		const livres = new Set(await lireMeta<string[]>('sources', []));
 		const nouveaux = pieces.filter((p) => !livres.has(p.id));
@@ -339,6 +342,14 @@ async function ranger(pieces: PieceLivree[], manifeste: Manifeste): Promise<void
 	});
 }
 
+/** Textes livrés annoncés et pas encore arrivés sur cet appareil : leur absence n'est pas un effacement. */
+export async function textesEnRoute(): Promise<Set<string>> {
+	const livres = new Set(await lireMeta<string[]>('sources', []));
+	return new Set(Object.keys(await lireMeta<Record<string, number>>(RANGS, {})).filter((id) => !livres.has(id)));
+}
+/** Cet appareil a-t-il reçu tous les textes annoncés ? Vrai aussi quand le réseau manque pour en chercher de nouveaux. */
+export const toutEstLa = async () => !!(await db.meta.get('sources')) && !(await textesEnRoute()).size;
+
 let suite: Promise<void> | undefined;
 /**
  * Livre les textes sourcés que la journée ne montre pas, une fois l'app à l'écran. Un seul passage par livraison ; un échec
@@ -348,7 +359,7 @@ let suite: Promise<void> | undefined;
 export function livrerLaSuite(fetchFn: typeof fetch = fetch): Promise<void> {
 	if (!suite) {
 		const passage: Promise<void> = (async () => {
-			if (!(await db.meta.get('amorce'))) throw new Error('Le livret n’est pas encore sur cet appareil');
+			if (!(await db.meta.get('amorce'))) throw new Error(SANS_LIVRET);
 			await amorcerSources('suite', fetchFn);
 		})().catch((e) => {
 			if (suite === passage) suite = undefined;

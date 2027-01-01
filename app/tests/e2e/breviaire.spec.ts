@@ -32,10 +32,10 @@ test('les psaumes du Bréviaire romain en français de Fillion, en regard du lat
 	);
 	await expect(page.getByText('Le nouveau psautier du Bréviaire romain')).toBeVisible();
 	// latin seul sur demande
-	await page.getByRole('button', { name: 'Latin seul' }).click();
+	await page.getByRole('button', { name: 'Français', exact: true }).click();
 	await expect(page.locator('.strophe')).toHaveCount(0);
 	await expect(page.getByText('Dóminus regnávit', { exact: false }).first()).toBeVisible();
-	await page.getByRole('button', { name: 'Psaumes en français' }).click();
+	await page.getByRole('button', { name: 'Français', exact: true }).click();
 	await expect(page.locator('.strophe').first()).toBeVisible();
 	expect(erreurs).toEqual([]);
 });

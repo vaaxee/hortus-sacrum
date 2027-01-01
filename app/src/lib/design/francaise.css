@@ -339,10 +339,6 @@
 	:root[data-da='francaise'][data-clarte='nuit'] .retable.rubens {
 		border-radius: 0;
 	}
-	/* l'onglet actif : l'arc brisé (second tracé de +layout.svelte), sans croisette */
-	:root[data-da='francaise'][data-clarte='nuit'] .onglets .niche :is(.clef, .arc:not(.da-francaise)) {
-		display: none;
-	}
 }
 
 /* =====================================================================

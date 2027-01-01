@@ -41,6 +41,17 @@ compris, marchent. « Mot de passe oublié » et la connexion par code attendent
    le courriel arrive **et** contient le code. Un lien seul ne suffit pas à l'app de l'écran d'accueil : il s'ouvre dans le
    navigateur, qui n'a pas la clé de la demande (PKCE).
 
+   Tant que rien n'est branché, `app/static/secours.json` porte `{ "courriel": false }` : l'app dit que « Mot de passe oublié » n'est
+   pas encore disponible et ne propose pas la connexion par code. Étapes, le jour où l'utilisateur ouvre son compte d'envoi
+   (documentations lues le 31 déc. 2026) :
+   1. ouvrir un compte gratuit chez Brevo (300 courriels par jour). Sans nom de domaine, il écrit depuis une adresse `brevosend.com` ;
+      Resend demande un domaine à soi ;
+   2. y vérifier l'adresse d'expéditeur, puis créer une clé SMTP (Settings › SMTP & API) ;
+   3. dans Supabase, Authentication › Emails › SMTP Settings : hôte `smtp-relay.brevo.com`, port `587`, identifiant et clé SMTP de
+      Brevo, expéditeur vérifié. Aucune de ces valeurs secrètes n'entre dans le dépôt ;
+   4. poser les modèles de `modeles/` et contrôler le tableau ci-dessus (30 courriels par heure par défaut) ;
+   5. essayer « Mot de passe oublié » avec un compte à soi, et **seulement ensuite** passer `secours.json` à `true`.
+
 ## Ancienne version de l'app encore installée
 
 Elle continue de marcher : elle se connecte par courriel et code ou lien, ne connaît pas « reglages » et passe ces lignes. La migration

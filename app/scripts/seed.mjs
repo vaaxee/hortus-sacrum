@@ -28,6 +28,9 @@ compact(join(racine, 'data', 'programme', 'programme.json'), join(cible, 'progra
 // examens particuliers de Tronson (engine/recueils/tronson1857/construire.py ; app/src/lib/examen)
 mkdirSync(join(cible, 'examens'), { recursive: true });
 compact(join(racine, 'data', 'examens', 'tronson.json'), join(cible, 'examens', 'tronson.json'));
+// épître et évangile des messes du dimanche : références seules (engine/messe/lectures.py ; app/src/lib/messe.ts)
+mkdirSync(join(cible, 'messe'), { recursive: true });
+compact(join(racine, 'data', 'messe', 'lectures.json'), join(cible, 'messe', 'lectures.json'));
 // dimensions (lot « Dimensions ») : vocabulaire fermé et classement des textes
 compact(join(racine, 'data', 'programme', 'dimensions.json'), join(cible, 'programme', 'dimensions.json'));
 compact(join(racine, 'data', 'programme', 'cycles.json'), join(cible, 'programme', 'cycles.json'));
