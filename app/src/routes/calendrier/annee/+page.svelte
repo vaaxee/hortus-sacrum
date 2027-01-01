@@ -24,6 +24,7 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
 	import { debutAnnee } from '#lib/roues-calcul.ts';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/**
@@ -57,7 +58,9 @@
 	const lesSeries = $derived(debut ? series(pratiques, debut, fin) : []);
 	const couloirs = $derived(Math.max(0, ...lesSeries.map((s) => s.couloir + 1)));
 	const doubles = $derived(superpositions(lesSeries));
-	const dates = $derived(debut ? datesPerso(fetes, debut, fin) : []);
+	/** Une fête de France déjà nommée parmi les grandes fêtes du mois ne revient pas dans les dates personnelles. */
+	const nommee = (d: string) => jours.find((j) => j.date === d && j.fete_propre && classe(j.rang) > 0);
+	const dates = $derived(debut ? datesPerso(fetes, debut, fin).filter((x) => sansDoublon([x], nommee(x.date)).length) : []);
 	/** La plage d'un temps blanc est teintée d'or pâle : blanche sur la page, elle passerait pour vide. */
 	const champ = (couleur = 'vert') =>
 		couleur === 'blanc' ? 'color-mix(in srgb, var(--hs-lit-or) 60%, var(--hs-lit-blanc))' : `var(--hs-lit-${couleur})`;

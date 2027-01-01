@@ -6,6 +6,8 @@
 	/**
 	 * Réglages techniques : une partie à la fois, chacune sur sa page de « L’application » (Profil).
 	 */
+	import { franceActive, reglerFrance } from '#lib/propre-de-france.ts';
+	import { suiteDesReponses } from '#lib/vos-reponses.ts';
 	import { habitsActifs, reglerHabits } from '#lib/habits.ts';
 	import { basculeHoraire, choisirTheme, choixEnVigueur, direction, reglerBascule, type Direction, type Theme } from '#lib/apparence.ts';
 	import Badge from '#lib/Badge.svelte';
@@ -31,7 +33,7 @@
 	} from '#lib/rappels.ts';
 	import { longue } from '#lib/rappels-textes.ts';
 
-	let { partie }: { partie: 'rappels' | 'apparence' | 'sans-reseau' | 'sauvegarde' | 'corbeille' } = $props();
+	let { partie }: { partie: 'rappels' | 'apparence' | 'calendrier' | 'sans-reseau' | 'sauvegarde' | 'corbeille' } = $props();
 	const corbeille = vivant(async () => (await db.textes.toArray()).filter((t) => t.supprimeLe), [] as Texte[]);
 	const compte = vivant(async () => ({ textes: await db.textes.count(), versions: await db.versions.count() }), {
 		textes: 0,
@@ -321,6 +323,23 @@
 		<p class="aide">
 			Dix-huit fêtes de l’année, et leur octave, changent les couleurs et les ornements de l’app. Les prières et votre liste restent les
 			mêmes.
+		</p>
+	</section>
+{:else if partie === 'calendrier'}
+	<section>
+		<label class="case"
+			><input
+				type="checkbox"
+				checked={$franceActive}
+				onchange={(e) => {
+					reglerFrance(e.currentTarget.checked);
+					void suiteDesReponses();
+				}}
+			/> Fêtes propres à la France</label
+		>
+		<p class="aide">
+			Sainte Jeanne d’Arc, sainte Geneviève et sainte Clotilde, et le rang de fêtes comme saint Louis et saint Martin, sans diocèse
+			particulier. Case décochée, l’app suit le calendrier romain universel. Vos prières et vos fêtes ne changent pas.
 		</p>
 	</section>
 {:else if partie === 'sans-reseau'}
