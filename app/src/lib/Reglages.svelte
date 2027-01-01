@@ -170,8 +170,8 @@
 	<section>
 		{#if reglages}
 			<p class="petit">
-				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans «&nbsp;Liste du
-				jour »). Les rappels arrivent même app fermée ; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
+				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans «&nbsp;Mes
+				prières »). Les rappels arrivent même app fermée&nbsp;; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
 			</p>
 			{#if iphoneSansInstall}
 				<p class="epreuve">
