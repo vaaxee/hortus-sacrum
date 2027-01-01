@@ -966,6 +966,10 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), sur l'appareil seulement, ni compte
       ni sauvegarde, mis de côté si un autre compte s'ouvre ici (`intime.ts`) ; les trêves passées restent notées.
       Ni `journee()` ni une seule ligne du programme ne change.
+    - **Neuvaine à plusieurs.** « Prier à plusieurs », sur une neuvaine de neuf jours qui a une prière livrée, envoie un lien
+      `/neuvaine#j=…&p=…` (`neuvaine-a-plusieurs.ts`) : la prière et le premier jour, après le « # », donc jamais envoyés à un serveur ; ni titre
+      personnel, ni intention, ni nom, ni compteur. Qui l'ouvre choisit de la suivre (une dévotion personnelle, une seule par lien) ; rejointe en
+      chemin, elle garde les jours qui restent, sans manque. Dans l'app installée, le lien se colle (Dévotions › Rejoindre une neuvaine).
     - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
       toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
       ajout seul, lue par l'utilisateur dans le tableau de bord. Migration appliquée le 1er janv. 2027, avec son accord écrit.
