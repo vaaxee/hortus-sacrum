@@ -111,8 +111,10 @@
 		<h1>Régler le programme</h1>
 		<Ornement nom="fleuron" />
 		<p class="petit">
-			Chaque pratique est déclarée une seule fois ; les petites prières se disent à l’intérieur d’une autre page. Désactivez, réglez la
-			durée, les heures et les jours, ou ajoutez vos prières. <a href="/programme/changements">Ce qui a changé</a>
+			Chaque pratique est déclarée une seule fois ; les petites prières se disent à l’intérieur d’une autre page. Décochez une ligne pour la
+			retirer ; touchez «&nbsp;Régler&nbsp;» pour sa durée, ses heures, ses jours et son rang. <a href="/programme/changements"
+				>Ce qui a changé</a
+			>
 		</p>
 		<p class="petit" id="rangs">
 			Le rang de chaque ligne dit quand elle paraît sur Aujourd’hui, selon le choix fait dans le bilan du jour : «&nbsp;Præcipua
@@ -145,69 +147,73 @@
 							{/if}
 							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil/moi/reponses">vos réponses</a></p>{/if}
 							{#if actif(e)}
-								<div class="reglages interface">
-									{#if e.page}
-										<label
-											>Durée (min)
-											<input
-												type="number"
-												min="0"
-												step="1"
-												value={parId.get(e.id)?.duree ?? e.duree ?? ''}
-												placeholder="auto"
-												onchange={(ev) =>
-													regler(e.id, { duree: ev.currentTarget.value === '' ? undefined : Number(ev.currentTarget.value) })}
-											/></label
-										>
-									{/if}
-									{#if e.page && !e.page.propose_dans}
-										<label
-											>Heures
-											<input
-												type="text"
-												inputmode="numeric"
-												value={(parId.get(e.id)?.heures ?? e.page.heures ?? []).join(', ')}
-												placeholder="aucune"
-												onchange={(ev) => regler(e.id, { heures: heures(ev.currentTarget.value) })}
-											/></label
-										>
-									{/if}
-									{#if joursReglables(e)}
-										<div class="jours" role="group" aria-label="Jours">
-											{#each JOURS as j, k (k)}
-												<button class="brut" aria-pressed={joursDe(e).includes(k)} onclick={() => basculerJour(e, k)}>{j}</button>
-											{/each}
-										</div>
-									{/if}
-									{#if e.page && !e.page.propose_dans}
-										{@const livre = rangLivre(e)}
-										{@const choisi = rangDe(e)}
-										<div class="rang">
-											<div class="jours" role="group" aria-label="Rang de «&nbsp;{e.titre}&nbsp;»">
-												{#each RANGS as r (r.cle)}
-													<button class="brut" aria-pressed={choisi === r.cle} title={r.parait} onclick={() => choisirRang(e, r.cle)}
-														>{r.simple}</button
-													>
+								{@const dit = e.page && !e.page.propose_dans ? `Régler · ${simple(rangDe(e)).toLowerCase()}` : 'Régler'}
+								<details class="plus interface">
+									<summary aria-label="{dit} : {e.titre}">{dit}</summary>
+									<div class="reglages">
+										{#if e.page}
+											<label
+												>Durée (min)
+												<input
+													type="number"
+													min="0"
+													step="1"
+													value={parId.get(e.id)?.duree ?? e.duree ?? ''}
+													placeholder="auto"
+													onchange={(ev) =>
+														regler(e.id, { duree: ev.currentTarget.value === '' ? undefined : Number(ev.currentTarget.value) })}
+												/></label
+											>
+										{/if}
+										{#if e.page && !e.page.propose_dans}
+											<label
+												>Heures
+												<input
+													type="text"
+													inputmode="numeric"
+													value={(parId.get(e.id)?.heures ?? e.page.heures ?? []).join(', ')}
+													placeholder="aucune"
+													onchange={(ev) => regler(e.id, { heures: heures(ev.currentTarget.value) })}
+												/></label
+											>
+										{/if}
+										{#if joursReglables(e)}
+											<div class="jours" role="group" aria-label="Jours">
+												{#each JOURS as j, k (k)}
+													<button class="brut" aria-pressed={joursDe(e).includes(k)} onclick={() => basculerJour(e, k)}>{j}</button>
 												{/each}
 											</div>
-											{#if choisi === livre}
-												<p class="aide defaut">Rang par défaut.</p>
-											{:else}
-												<p class="aide defaut">
-													{#if livre === 'praecipua'}
-														<span class="retrogradee" role="status"
-															>Prière principale du programme : elle ne paraîtra plus {ORDRE_RANG[choisi] > 1
-																? 'qu’avec «\u00a0Omnia\u00a0»'
-																: 'avec «\u00a0Præcipua tantum\u00a0»'}.</span
+										{/if}
+										{#if e.page && !e.page.propose_dans}
+											{@const livre = rangLivre(e)}
+											{@const choisi = rangDe(e)}
+											<div class="rang">
+												<div class="jours" role="group" aria-label="Rang de «&nbsp;{e.titre}&nbsp;»">
+													{#each RANGS as r (r.cle)}
+														<button class="brut" aria-pressed={choisi === r.cle} title={r.parait} onclick={() => choisirRang(e, r.cle)}
+															>{r.simple}</button
 														>
-													{:else}Par défaut : {simple(livre).toLowerCase()}.{/if}
-													<button class="brut retirer" onclick={() => choisirRang(e, livre)}>Revenir au défaut</button>
-												</p>
-											{/if}
-										</div>
-									{/if}
-									{#if e.id.startsWith('perso:')}<button class="brut retirer" onclick={() => retirer(e.id)}>Retirer</button>{/if}
-								</div>
+													{/each}
+												</div>
+												{#if choisi === livre}
+													<p class="aide defaut">Rang par défaut.</p>
+												{:else}
+													<p class="aide defaut">
+														{#if livre === 'praecipua'}
+															<span class="retrogradee" role="status"
+																>Prière principale du programme : elle ne paraîtra plus {ORDRE_RANG[choisi] > 1
+																	? 'qu’avec «\u00a0Omnia\u00a0»'
+																	: 'avec «\u00a0Præcipua tantum\u00a0»'}.</span
+															>
+														{:else}Par défaut : {simple(livre).toLowerCase()}.{/if}
+														<button class="brut retirer" onclick={() => choisirRang(e, livre)}>Revenir au défaut</button>
+													</p>
+												{/if}
+											</div>
+										{/if}
+										{#if e.id.startsWith('perso:')}<button class="brut retirer" onclick={() => retirer(e.id)}>Retirer</button>{/if}
+									</div>
+								</details>
 							{/if}
 						</li>
 					{/each}
@@ -267,12 +273,21 @@
 	.aide {
 		margin: 0 0 0 34px;
 	}
+	.plus {
+		margin-left: 34px;
+		font-size: var(--hs-t0);
+	}
+	.plus summary {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		color: var(--hs-or-texte);
+	}
 	.reglages {
 		display: flex;
 		flex-wrap: wrap;
 		gap: 8px 16px;
-		margin: 6px 0 0 34px;
-		font-size: var(--hs-t0);
+		margin: 0 0 6px;
 	}
 	.reglages label {
 		display: grid;

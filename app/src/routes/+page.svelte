@@ -161,9 +161,9 @@
 		}
 	}
 	const SEUILS: [Rang, string, string][] = [
-		['supererogatoria', 'Omnia', 'tout afficher'],
-		['pia', 'Sine supererogatoriis', 'laisser les dévotions surérogatoires'],
-		['praecipua', 'Præcipua tantum', 'seulement les dévotions principales']
+		['supererogatoria', 'Omnia', 'tout'],
+		['pia', 'Sine supererogatoriis', 'sans les optionnelles'],
+		['praecipua', 'Præcipua tantum', 'les principales']
 	];
 	const lignes = $derived(lignesAuRang(jr, vie.pratiques, seuil));
 	/** Lignes que le choix du jour laisse de côté. */
@@ -267,7 +267,6 @@
 	const index = $derived(voletOuvert ? indexDesValeurs(vie.textes.values(), vie.classements) : null);
 	/** Une prière de la bibliothèque, la plus courte, qui porte la valeur et n'est pas déjà dite ce jour-là. */
 	const propositionPour = (d: string, v: string) => index?.get(`${d}:${v}`)?.find((t) => !jr?.textes.has(t.id));
-	const manquesRequis = $derived((jr?.manques ?? []).filter((m) => m.requis));
 	// promesses attachées aux pratiques du jour
 	const promesses = $derived(
 		vie.pratiques
@@ -627,11 +626,7 @@
 					{/if}
 					{#if jr && vie.vocabulaire}
 						<details class="cadre" bind:open={voletOuvert}>
-							<summary class="aide"
-								>Fins, objets, grâces, personnes, formes{manquesRequis.length
-									? ` : manque ${manquesRequis.map((m) => libelle(m.dimension, m.valeur)).join(', ')}`
-									: ''}</summary
-							>
+							<summary class="aide">Fins, objets, grâces, personnes, formes</summary>
 							{#each DIMENSIONS as d (d)}
 								{@const couvertes = jr.couverture[d]}
 								{@const manques = jr.manques.filter((m) => m.dimension === d)}
@@ -655,14 +650,11 @@
 							<p class="aide">Le classement des prières se relit dans leur fiche (Modifier) ; il ne change pas la liste du jour.</p>
 						</details>
 					{/if}
-					{#if jr?.a_fournir.length}
-						<p class="aide">
-							Textes encore à trouver pour ce jour : {jr.a_fournir.map((a) => a.quoi).join(' ; ')}.
-						</p>
-					{/if}
 					<div class="seuils interface" role="group" aria-label="Jour chargé : quelles dévotions afficher">
 						{#each SEUILS as [r, latin, fr] (r)}
-							<button class="brut" aria-pressed={seuil === r} title={fr} onclick={() => regler(r)}>{latin}</button>
+							<button class="brut" aria-pressed={seuil === r} onclick={() => regler(r)}
+								><span lang="la">{latin}</span> <span class="fr">{fr}</span></button
+							>
 						{/each}
 					</div>
 					<p class="regler">
@@ -1273,6 +1265,14 @@
 		font: inherit;
 		letter-spacing: inherit;
 		cursor: pointer;
+	}
+	/* le latin nomme le choix, le français le dit dessous */
+	.seuils button span {
+		display: block;
+	}
+	.seuils .fr {
+		font-size: 0.875rem;
+		letter-spacing: 0;
 	}
 	.seuils button[aria-pressed='true'] {
 		color: var(--hs-encre);
