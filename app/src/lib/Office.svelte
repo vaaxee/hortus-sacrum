@@ -22,7 +22,7 @@
 		date,
 		coches,
 		maintenant,
-		rendu = rendre,
+		rendu = (t) => rendre(t),
 		langue,
 		demandee,
 		enluminures,
@@ -36,8 +36,8 @@
 		/** Coches du jour, par identifiant. */
 		coches: Record<string, number>;
 		maintenant?: Date;
-		/** Rendu HTML d'une heure (par défaut le balisage léger ; le Bréviaire romain y met le français de Fillion en regard). */
-		rendu?: (texte: string) => string;
+		/** Rendu HTML d'une heure (par défaut le balisage léger ; le Bréviaire romain y met le français en regard) ; `heure` : sa clé. */
+		rendu?: (texte: string, heure: string) => string;
 		/** Langue de l'office entier (« la »), pour la lecture à voix haute et la coupure des mots. */
 		langue?: string;
 		/** Heure à ouvrir, quand un lien la demande (« matines ») ; sinon l'heure courante. */
@@ -116,7 +116,7 @@
 							<Illustration oeuvre={oeuvreDe(m.partie)} taille="100%" legende={false} enluminure />
 						</div>
 					{/if}
-					{@html rendu(m.texte)}
+					{@html rendu(m.texte, heure.cle)}
 				{/each}
 			</div>
 			{#if creditees.length}
@@ -178,7 +178,7 @@
 		font-size: var(--hs-t0);
 		color: var(--hs-encre-douce);
 	}
-	/* psaumes du Bréviaire romain : latin, et le français de Fillion en regard (même disposition que les prières bilingues) */
+	/* psaumes du Bréviaire romain : latin, et le français en regard (même disposition que les prières bilingues) */
 	.lecture :global(.psaume) {
 		margin-bottom: var(--hs-ligne);
 	}
@@ -289,18 +289,9 @@
 			display: none;
 		}
 	}
-	/* psaumes en regard au grand écran : les miniatures tiennent dans la colonne du latin seul, celle des psaumes au-dessus d'eux */
+	/* les deux langues en regard au grand écran : les miniatures se posent au milieu, sans resserrer les colonnes */
 	@media screen and (min-width: 1000px) and (min-height: 560px) {
 		:global(:root:not([data-eglise]) .hs .regard) .office .lecture > .miniature {
-			--marge: calc((100% - var(--hs-mesure)) / 2);
-		}
-		:global(:root:not([data-eglise]) .hs .regard) .office .lecture > .miniature.droite {
-			margin-inline: var(--hs-e5) var(--marge);
-		}
-		:global(:root:not([data-eglise]) .hs .regard) .office .lecture > .miniature.gauche {
-			margin-inline: var(--marge) var(--hs-e5);
-		}
-		:global(:root:not([data-eglise]) .hs .regard) .office .lecture > .miniature.psaumes {
 			float: none;
 			margin: var(--hs-e4) auto;
 		}
