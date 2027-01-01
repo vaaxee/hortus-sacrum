@@ -134,6 +134,10 @@ déclarés à part, dans `data/programme/cycles.json`, et ne font que **qualifie
 
 **Les valeurs de `semaine_du_mois` ci-dessus sont un exemple, pas une décision** : question 1 (§ 8).
 
+**La fête l'emporte** (1er janv. 2027) : `fete_sur_semaine` est une condition `Quand` ; les jours où elle vaut (octaves de Noël, de
+Pâques et de la Pentecôte, fêtes de première classe hors du Carême), `themeDeLaSemaine()` tait le thème de `jour_semaine`. Le mois,
+le temps et les fêtes qualifient toujours le jour. `coherence.test.ts` compare ces jours au rang du calendrier, sur toutes les années.
+
 ### 4.1 Contexte du jour
 
 `journee()` reçoit déjà le jour liturgique. Il calcule en plus un `contexte` lisible :
@@ -173,8 +177,8 @@ contexte: ContexteDevotionnel;
 
 Le bilan affiché sur Aujourd'hui lit `couverture` et `manques` ; `bilanDuJour` est retiré de l'écran.
 
-**31 déc. 2026** : la ligne de contexte quitte le dessous de la date et paraît en tête du volet « Fins, objets, grâces, personnes,
-formes » du bilan ; le titre du volet ne cite plus les manques, qui restent dedans. Rien ne change dans `journee()`.
+**31 déc. 2026** : le titre du volet « Fins, objets, grâces, personnes, formes » ne cite plus les manques, qui restent dedans.
+Rien ne change dans `journee()`.
 
 **Tests de matrice** (`app/src/lib/programme/matrice.test.ts`, même année que `unicite.test.ts`) :
 1. chaque texte du programme a des dimensions déclarées ; tant que `releve` manque, le test **avertit** sans bloquer ;

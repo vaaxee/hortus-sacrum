@@ -459,6 +459,8 @@ export interface Qualification {
 /** Cycles dévotionnels (data/programme/cycles.json) : ils qualifient le jour, sans rien ajouter ni retirer. */
 export interface Cycles {
 	jour_semaine: Record<string, Qualification>;
+	/** Jours où la fête l'emporte : le thème du jour de la semaine se tait (décision du 31 déc. 2026). */
+	fete_sur_semaine?: Quand;
 	mois: Record<string, Qualification>;
 	/** Thème de la semaine du mois : vide tant qu'il n'est pas adopté (question 1). */
 	semaine_du_mois: Record<string, Qualification>;
