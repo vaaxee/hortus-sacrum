@@ -257,7 +257,8 @@ coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'
 **Propres, Carême du temps** (1er janvier 2027, branche `claude/hugueny-careme`) : `hugueny/careme-temps.json`, 630 pièces, des Cendres
 au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion** (même jour, branche `claude/hugueny-passion`) : `hugueny/passion-temps.json`,
 358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Suite** : saints de février et mars (fasc. 3 des saints), Triduum et
-Pâques (fasc. VII), puis le reste de l'année, une PR par temps liturgique. Coquilles des deux lots en attente d'accord : audit.
+Pâques (fasc. VII), puis le reste de l'année, une PR par temps liturgique. Les 19 coquilles des deux lots
+sont corrigées à l'écran (accord du 1er janvier 2027) : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
