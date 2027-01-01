@@ -585,11 +585,6 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
 
 ## Itinéraire (prière du départ en voyage) : livré, un passage sans français
 
-Pour la page « Malade ou en voyage ». Latin et français transcrits et relus sur l'image : `docs/notes_sources/itineraire.json`, **non livrés** :
-- latin : *Breviarium Romanum*, Pars hiemalis, Ratisbonne, Pustet, 1888, p. [197]-[198] (archive.org `p1breviariumroma00cathuoft`), sûr ;
-- français : *Heures imprimées par l'ordre de Mgr le cardinal de Noailles*, Paris, Hérissant, 1762, p. 305-307 (archive.org
-  `bub_gb_80JRRY3bnkIC`) : livre du milieu janséniste, à l'utilisateur de dire s'il l'accepte ; sinon, le latin seul, ou une autre
-  traduction à trouver (L. Veuillot, *Çà et là*, 1860, vers la p. 35, archive.org `bub_gb_4D7hnpwjoAgC`, vue en extrait seulement).
 Livré en latin (Bréviaire romain, 1888) et en français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
 renvoie, pour le **Cantique de Zacharie**, à l'Office de la Vierge, que le volume numérisé n'a pas : ce français de 1762 manque (le latin est
 entier). Il ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace*. Une édition des mêmes Heures avec l'Office de la
