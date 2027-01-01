@@ -18,7 +18,10 @@ test('à la relance, aucun lot de textes n’est relu et une seule année du cal
 	await expect(page.locator('li[id^="ligne-"]').first()).toBeVisible({ timeout: 60_000 });
 	expect(lus).toContain('/data/prieres/sources-manifeste.json');
 	expect(lus.filter((u) => u.startsWith('/data/prieres/textes/'))).toEqual([]);
-	expect([...new Set(lus.filter((u) => u.startsWith('/data/calendar/')))]).toEqual(['/data/calendar/2026-2027.json']);
+	expect([...new Set(lus.filter((u) => u.startsWith('/data/calendar/')))].sort()).toEqual([
+		'/data/calendar/2026-2027.json',
+		'/data/calendar/martyrologe/12.json'
+	]);
 });
 
 test('les prières proposées sous les manques paraissent à l’ouverture du volet', async ({ page }) => {

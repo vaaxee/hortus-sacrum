@@ -26,6 +26,8 @@ describe('mentions affichées', () => {
 		for (const f of readdirSync('../data/recueils').filter((x) => x.endsWith('.json')))
 			expect(String(lire(`recueils/${f}`).provenance), f).not.toMatch(PERSONNEL);
 	});
+	// l'examen particulier et le jour de la récollection : chacun les règle
+	const CHOISIS = ['prog:examen-particulier', 'prog:recollection-veille', 'prog:recollection'];
 	it('« Pourquoi aujourd’hui ? » : « votre choix » seulement pour ce que chacun a choisi', () => {
 		const programme = lire('programme/programme.json') as { entrees: Record<string, unknown>[]; plan: Record<string, unknown> };
 		const fautes: string[] = [];
@@ -36,7 +38,7 @@ describe('mentions affichées', () => {
 					if (typeof v !== 'string') parcourir(v, id);
 					else if (k === 'source' || k === 'texte') {
 						if (/^utilisateur:[\w-]+$/.test(v)) continue; // identifiant d'un texte, jamais affiché
-						if (PERSONNEL.test(v) || (/votre choix/i.test(v) && id !== 'prog:examen-particulier')) fautes.push(`${id} : ${v}`);
+						if (PERSONNEL.test(v) || (/votre choix/i.test(v) && !CHOISIS.includes(id))) fautes.push(`${id} : ${v}`);
 					}
 				}
 		};

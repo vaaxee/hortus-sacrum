@@ -1,0 +1,1272 @@
+{
+	"note": "Grande bibliothèque (engine/livres/assembler.py) : ne pas modifier à la main.",
+	"livres": [
+		{
+			"id": "imitation",
+			"titre": "L’Imitation de Jésus-Christ",
+			"auteur": "Avec des réflexions tirées des Pères de l’Église, de Bossuet, Fénelon, Massillon et Bourdaloue",
+			"traducteur": "Traduction de l’abbé Dassance",
+			"source": {
+				"ouvrage": "L’Imitation de Jésus-Christ, traduction nouvelle de M. l’abbé Dassance",
+				"edition": "Paris, L. Curmer, 1837",
+				"url": "https://archive.org/details/limitationdejs00dass",
+				"approbation": "Dédiée à Monseigneur de Quélen, archevêque de Paris.",
+				"relecture": "Recopiée page par page sur l’image, contrôlée mot à mot contre trois lectures automatiques de deux exemplaires. Les fautes de l’imprimé sont gardées."
+			},
+			"ko": 176,
+			"parties": [
+				{
+					"titre": "Livre premier",
+					"chapitres": [
+						{
+							"cle": "I-1",
+							"titre": "De l’imitation de Jésus-Christ, et du mépris de toutes les vanités du monde",
+							"numero": 1
+						},
+						{
+							"cle": "I-2",
+							"titre": "De l’humble sentiment de soi-même",
+							"numero": 2
+						},
+						{
+							"cle": "I-3",
+							"titre": "De la doctrine de la vérité",
+							"numero": 3
+						},
+						{
+							"cle": "I-4",
+							"titre": "De la circonspection dans la conduite",
+							"numero": 4
+						},
+						{
+							"cle": "I-5",
+							"titre": "De la lecture de l’Écriture sainte",
+							"numero": 5
+						},
+						{
+							"cle": "I-6",
+							"titre": "Des affections déréglées",
+							"numero": 6
+						},
+						{
+							"cle": "I-7",
+							"titre": "Qu’il faut fuir la vaine espérance et la présomption",
+							"numero": 7
+						},
+						{
+							"cle": "I-8",
+							"titre": "Qu’il faut éviter la trop grande familiarité",
+							"numero": 8
+						},
+						{
+							"cle": "I-9",
+							"titre": "De l’obéissance et de la soumission",
+							"numero": 9
+						},
+						{
+							"cle": "I-10",
+							"titre": "Qu’il faut éviter les discours inutiles",
+							"numero": 10
+						},
+						{
+							"cle": "I-11",
+							"titre": "Des moyens d’acquérir la paix, et du zèle pour s’avancer",
+							"numero": 11
+						},
+						{
+							"cle": "I-12",
+							"titre": "De l’avantage de l’adversité",
+							"numero": 12
+						},
+						{
+							"cle": "I-13",
+							"titre": "De la résistance aux tentations",
+							"numero": 13
+						},
+						{
+							"cle": "I-14",
+							"titre": "Qu’il faut éviter les jugemens téméraires",
+							"numero": 14
+						},
+						{
+							"cle": "I-15",
+							"titre": "Des œuvres faites par le motif de la charité",
+							"numero": 15
+						},
+						{
+							"cle": "I-16",
+							"titre": "Qu’il faut supporter les défauts d’autrui",
+							"numero": 16
+						},
+						{
+							"cle": "I-17",
+							"titre": "De la vie religieuse",
+							"numero": 17
+						},
+						{
+							"cle": "I-18",
+							"titre": "Des exemples des saints",
+							"numero": 18
+						},
+						{
+							"cle": "I-19",
+							"titre": "Des exercices d’un bon religieux",
+							"numero": 19
+						},
+						{
+							"cle": "I-20",
+							"titre": "De l’amour de la solitude et du silence",
+							"numero": 20
+						},
+						{
+							"cle": "I-21",
+							"titre": "De la componction du cœur",
+							"numero": 21
+						},
+						{
+							"cle": "I-22",
+							"titre": "De la considération de la misère de l’homme",
+							"numero": 22
+						},
+						{
+							"cle": "I-23",
+							"titre": "De la méditation de la mort",
+							"numero": 23
+						},
+						{
+							"cle": "I-24",
+							"titre": "Du jugement, et des peines des pécheurs",
+							"numero": 24
+						},
+						{
+							"cle": "I-25",
+							"titre": "Qu’il faut travailler avec ferveur à l’amendement de sa vie",
+							"numero": 25
+						}
+					],
+					"sousTitre": "Avis utiles pour la vie spirituelle"
+				},
+				{
+					"titre": "Livre second",
+					"chapitres": [
+						{
+							"cle": "II-1",
+							"titre": "De la conversation intérieure",
+							"numero": 1
+						},
+						{
+							"cle": "II-2",
+							"titre": "De l’humble soumission",
+							"numero": 2
+						},
+						{
+							"cle": "II-3",
+							"titre": "De l’homme bon et pacifique",
+							"numero": 3
+						},
+						{
+							"cle": "II-4",
+							"titre": "De la pureté du cœur et de la simplicité d’intention",
+							"numero": 4
+						},
+						{
+							"cle": "II-5",
+							"titre": "De la considération de soi-même",
+							"numero": 5
+						},
+						{
+							"cle": "II-6",
+							"titre": "De la joie d’une bonne conscience",
+							"numero": 6
+						},
+						{
+							"cle": "II-7",
+							"titre": "De l’amour de Jésus par-dessus toutes choses",
+							"numero": 7
+						},
+						{
+							"cle": "II-8",
+							"titre": "De l’amitié familière avec Jésus",
+							"numero": 8
+						},
+						{
+							"cle": "II-9",
+							"titre": "De la privation de toute consolation",
+							"numero": 9
+						},
+						{
+							"cle": "II-10",
+							"titre": "De la reconnaissance pour la grace de Dieu",
+							"numero": 10
+						},
+						{
+							"cle": "II-11",
+							"titre": "Du petit nombre de ceux qui aiment la croix de Jésus-Christ",
+							"numero": 11
+						},
+						{
+							"cle": "II-12",
+							"titre": "De la voie royale de la sainte croix",
+							"numero": 12
+						}
+					],
+					"sousTitre": "Avis pour conduire à la vie intérieure"
+				},
+				{
+					"titre": "Livre troisième",
+					"chapitres": [
+						{
+							"cle": "III-1",
+							"titre": "De l’entretien intérieur de Jésus-Christ avec l’ame fidèle",
+							"numero": 1
+						},
+						{
+							"cle": "III-2",
+							"titre": "Que la vérité parle au-dedans de nous sans le bruit des paroles",
+							"numero": 2
+						},
+						{
+							"cle": "III-3",
+							"titre": "Qu’il faut écouter avec humilité la parole de Dieu, et que plusieurs ne l’apprécient pas",
+							"numero": 3
+						},
+						{
+							"cle": "III-4",
+							"titre": "Qu’il faut marcher devant Dieu dans la vérité et l’humilité",
+							"numero": 4
+						},
+						{
+							"cle": "III-5",
+							"titre": "Du merveilleux effet de l’amour de Dieu",
+							"numero": 5
+						},
+						{
+							"cle": "III-6",
+							"titre": "De l’épreuve du véritable amour",
+							"numero": 6
+						},
+						{
+							"cle": "III-7",
+							"titre": "Qu’il faut cacher la grace sous la garde de l’humilité",
+							"numero": 7
+						},
+						{
+							"cle": "III-8",
+							"titre": "Du peu d’estime de soi-même en la présence de Dieu",
+							"numero": 8
+						},
+						{
+							"cle": "III-9",
+							"titre": "Qu’il faut rapporter tout à Dieu, comme à notre dernière fin",
+							"numero": 9
+						},
+						{
+							"cle": "III-10",
+							"titre": "Qu’il est doux de mépriser le monde et de servir Dieu",
+							"numero": 10
+						},
+						{
+							"cle": "III-11",
+							"titre": "Qu’il faut examiner et modérer les désirs du cœur",
+							"numero": 11
+						},
+						{
+							"cle": "III-12",
+							"titre": "Qu’il faut s’exercer à la patience, et lutter contre ses passions",
+							"numero": 12
+						},
+						{
+							"cle": "III-13",
+							"titre": "De l’obéissance de l’humble sujet à l’exemple de Jésus-Christ",
+							"numero": 13
+						},
+						{
+							"cle": "III-14",
+							"titre": "Qu’il faut considérer les secrets jugemens de Dieu pour ne pas s’enorgueillir du bien qu’on a fait",
+							"numero": 14
+						},
+						{
+							"cle": "III-15",
+							"titre": "Ce que nous devons dire et faire quand il s’élève quelque désir en nous",
+							"numero": 15
+						},
+						{
+							"cle": "III-16",
+							"titre": "Qu’il ne faut chercher qu’en Dieu la vraie consolation",
+							"numero": 16
+						},
+						{
+							"cle": "III-17",
+							"titre": "Qu’il faut déposer toute sollicitude dans le sein de Dieu",
+							"numero": 17
+						},
+						{
+							"cle": "III-18",
+							"titre": "Qu’il faut, à l’exemple de Jésus-Christ, souffrir avec patience les misères de cette vie",
+							"numero": 18
+						},
+						{
+							"cle": "III-19",
+							"titre": "De la souffrance des injures, et des marques de la véritable patience",
+							"numero": 19
+						},
+						{
+							"cle": "III-20",
+							"titre": "De l’aveu de sa propre infirmité, et des misères de cette vie",
+							"numero": 20
+						},
+						{
+							"cle": "III-21",
+							"titre": "Qu’il faut se reposer en Dieu au-dessus de tous les biens et de tous les dons",
+							"numero": 21
+						},
+						{
+							"cle": "III-22",
+							"titre": "Du souvenir des bienfaits innombrables de Dieu",
+							"numero": 22
+						},
+						{
+							"cle": "III-23",
+							"titre": "De quatre choses qui procurent une grande paix",
+							"numero": 23
+						},
+						{
+							"cle": "III-24",
+							"titre": "Qu’il faut éviter toute recherche curieuse sur la conduite de Dieu",
+							"numero": 24
+						},
+						{
+							"cle": "III-25",
+							"titre": "En quoi consiste la vraie paix du cœur et le véritable avancement",
+							"numero": 25
+						},
+						{
+							"cle": "III-26",
+							"titre": "De l’excellence de la liberté de l’esprit qu’on obtient plutôt par une humble prière que par la lecture",
+							"numero": 26
+						},
+						{
+							"cle": "III-27",
+							"titre": "Que l’amour-propre nous éloigne extrêmement du souverain bien",
+							"numero": 27
+						},
+						{
+							"cle": "III-28",
+							"titre": "Contre les langues médisantes",
+							"numero": 28
+						},
+						{
+							"cle": "III-29",
+							"titre": "Comment il faut invoquer et bénir Dieu dans l’affliction",
+							"numero": 29
+						},
+						{
+							"cle": "III-30",
+							"titre": "Qu’il faut implorer le secours de Dieu, et attendre avec confiance le retour de sa grace",
+							"numero": 30
+						},
+						{
+							"cle": "III-31",
+							"titre": "Qu’il faut se détacher de toutes les créatures, afin de trouver le Créateur",
+							"numero": 31
+						},
+						{
+							"cle": "III-32",
+							"titre": "De l’abnégation de soi, et du renoncement à toute cupidité",
+							"numero": 32
+						},
+						{
+							"cle": "III-33",
+							"titre": "De l’inconstance du cœur et de l’obligation de se proposer Dieu pour fin dernière",
+							"numero": 33
+						},
+						{
+							"cle": "III-34",
+							"titre": "Que celui qui aime Dieu, le goûte en tout et par-dessus tout",
+							"numero": 34
+						},
+						{
+							"cle": "III-35",
+							"titre": "Qu’il n’y a dans cette vie aucun abri contre la tentation",
+							"numero": 35
+						},
+						{
+							"cle": "III-36",
+							"titre": "Contre les vains jugemens des hommes",
+							"numero": 36
+						},
+						{
+							"cle": "III-37",
+							"titre": "De la pure et entière résignation de soi-même pour obtenir la liberté du cœur",
+							"numero": 37
+						},
+						{
+							"cle": "III-38",
+							"titre": "De la bonne conduite dans les choses extérieures, et du recours à Dieu dans le péril",
+							"numero": 38
+						},
+						{
+							"cle": "III-39",
+							"titre": "Qu’il faut éviter l’empressement dans les affaires",
+							"numero": 39
+						},
+						{
+							"cle": "III-40",
+							"titre": "Que l’homme n’a rien de bon de lui-même, et qu’il ne peut se glorifier de rien",
+							"numero": 40
+						},
+						{
+							"cle": "III-41",
+							"titre": "Du mépris de tout honneur temporel",
+							"numero": 41
+						},
+						{
+							"cle": "III-42",
+							"titre": "Qu’il ne faut pas établir sa paix dans les hommes",
+							"numero": 42
+						},
+						{
+							"cle": "III-43",
+							"titre": "Contre la vaine science du siècle",
+							"numero": 43
+						},
+						{
+							"cle": "III-44",
+							"titre": "Qu’il ne faut point s’embarrasser dans les choses extérieures",
+							"numero": 44
+						},
+						{
+							"cle": "III-45",
+							"titre": "Qu’il ne faut pas croire tout le monde, et qu’il est aisé de s’échapper en paroles",
+							"numero": 45
+						},
+						{
+							"cle": "III-46",
+							"titre": "Qu’il faut mettre sa confiance en Dieu, lorsqu’on est assailli de paroles injurieuses",
+							"numero": 46
+						},
+						{
+							"cle": "III-47",
+							"titre": "Qu’il faut supporter la plus grande peine pour la vie éternelle",
+							"numero": 47
+						},
+						{
+							"cle": "III-48",
+							"titre": "Des joies de l’éternité et des misères de cette vie",
+							"numero": 48
+						},
+						{
+							"cle": "III-49",
+							"titre": "Du désir de la vie éternelle et de grands biens promis à ceux qui combattent",
+							"numero": 49
+						},
+						{
+							"cle": "III-50",
+							"titre": "Comment un homme désolé doit s’abandonner entre les mains de Dieu",
+							"numero": 50
+						},
+						{
+							"cle": "III-51",
+							"titre": "Qu’il faut s’attacher aux exercices les plus bas, lorsqu’on ne peut pas s’appliquer aux plus relevés",
+							"numero": 51
+						},
+						{
+							"cle": "III-52",
+							"titre": "Que l’homme ne doit pas se juger digne de consolations, mais plutôt de châtimens",
+							"numero": 52
+						},
+						{
+							"cle": "III-53",
+							"titre": "Que la grace de Dieu est incompatible avec le goût des choses terrestres",
+							"numero": 53
+						},
+						{
+							"cle": "III-54",
+							"titre": "Des divers mouvemens de la nature et de la grace",
+							"numero": 54
+						},
+						{
+							"cle": "III-55",
+							"titre": "De la corruption de la nature, et de l’efficace de la grace de Dieu",
+							"numero": 55
+						},
+						{
+							"cle": "III-56",
+							"titre": "Que nous devons renoncer à nous-mêmes et imiter Jésus-Christ en portant la croix",
+							"numero": 56
+						},
+						{
+							"cle": "III-57",
+							"titre": "Que l’homme ne doit pas se laisser trop abattre quand il tombe en quelques fautes",
+							"numero": 57
+						},
+						{
+							"cle": "III-58",
+							"titre": "Qu’il ne faut point sonder ce qui est au-dessus de nous, ni les secrets jugemens de Dieu",
+							"numero": 58
+						},
+						{
+							"cle": "III-59",
+							"titre": "Qu’il faut mettre toute son espérance et toute sa confiance en Dieu seul",
+							"numero": 59
+						}
+					],
+					"sousTitre": "De la consolation intérieure"
+				},
+				{
+					"titre": "Livre quatrième",
+					"chapitres": [
+						{
+							"cle": "IV-a1",
+							"titre": "Exhortation à la sainte communion"
+						},
+						{
+							"cle": "IV-1",
+							"titre": "Avec quel respect il faut recevoir Jésus-Christ",
+							"numero": 1
+						},
+						{
+							"cle": "IV-2",
+							"titre": "Que Dieu manifeste à l’homme, dans le sacrement de l’Eucharistie, sa grande bonté et sa charité",
+							"numero": 2
+						},
+						{
+							"cle": "IV-3",
+							"titre": "Qu’il est utile de communier souvent",
+							"numero": 3
+						},
+						{
+							"cle": "IV-4",
+							"titre": "Que Dieu répand des graces abondantes sur ceux qui communient dignement",
+							"numero": 4
+						},
+						{
+							"cle": "IV-5",
+							"titre": "De l’excellence du sacrement de l’autel, et de la dignité du sacerdoce",
+							"numero": 5
+						},
+						{
+							"cle": "IV-6",
+							"titre": "Prière du chrétien avant la communion",
+							"numero": 6
+						},
+						{
+							"cle": "IV-7",
+							"titre": "De l’examen de conscience, et de la résolution de se corriger",
+							"numero": 7
+						},
+						{
+							"cle": "IV-8",
+							"titre": "De l’oblation de J.-C. sur la croix et de notre propre résignation",
+							"numero": 8
+						},
+						{
+							"cle": "IV-9",
+							"titre": "Que nous devons nous offrir à Dieu avec tout ce qui est à nous, et prier pour tous",
+							"numero": 9
+						},
+						{
+							"cle": "IV-10",
+							"titre": "Qu’on ne doit pas facilement s’éloigner de la sainte communion",
+							"numero": 10
+						},
+						{
+							"cle": "IV-11",
+							"titre": "Que le corps de J.-C. et l’Écriture sainte sont très nécessaires à l’ame fidèle",
+							"numero": 11
+						},
+						{
+							"cle": "IV-12",
+							"titre": "Qu’on doit se préparer avec un grand soin à la sainte communion",
+							"numero": 12
+						},
+						{
+							"cle": "IV-13",
+							"titre": "Que l’ame pieuse doit désirer de tout son cœur de s’unir à Jésus-Christ dans la communion",
+							"numero": 13
+						},
+						{
+							"cle": "IV-14",
+							"titre": "Du désir ardent de quelques ames pieuses pour le corps de J.-C.",
+							"numero": 14
+						},
+						{
+							"cle": "IV-15",
+							"titre": "Que la grace de la dévotion s’acquiert par l’humilité et l’abnégation de soi-même",
+							"numero": 15
+						},
+						{
+							"cle": "IV-16",
+							"titre": "Que nous devons exposer nos besoins à Jésus-Christ, et lui demander la grace",
+							"numero": 16
+						},
+						{
+							"cle": "IV-17",
+							"titre": "Du désir ardent de recevoir Jésus-Christ",
+							"numero": 17
+						},
+						{
+							"cle": "IV-18",
+							"titre": "Que l’homme ne doit point scruter curieusement le mystère du Saint-Sacrement, mais qu’il doit être un humble imitateur de Jésus-Christ en soumettant ses sens à la foi",
+							"numero": 18
+						}
+					],
+					"sousTitre": "Du sacrement de l’Eucharistie"
+				}
+			]
+		},
+		{
+			"id": "introduction-vie-devote",
+			"titre": "Introduction à la vie dévote",
+			"auteur": "Saint François de Sales",
+			"source": {
+				"ouvrage": "Introduction à la vie dévote de saint François de Sales, texte intégral publié d’après l’édition de 1619 par l’abbé Fernand Boulenger",
+				"edition": "Paris, Librairie Vve Ch. Poussielgue, 1909",
+				"url": "https://archive.org/details/introductionlavi00fran",
+				"approbation": "Imprimatur : Lille, 12 avril 1909 (A. Margerin). Permis d’imprimer : Paris, 30 avril 1909 (P. Fages, vicaire général).",
+				"relecture": "Recopiée page par page sur l’image, contrôlée mot à mot contre deux lectures automatiques et deux autres éditions du texte de 1619. L’éditeur n’a rajeuni que l’orthographe ; sa préface et ses notes ne sont pas reprises. Les fautes de l’imprimé sont gardées."
+			},
+			"ko": 192,
+			"parties": [
+				{
+					"titre": "En tête du livre",
+					"chapitres": [
+						{
+							"cle": "avant-a1",
+							"titre": "Oraison dédicatoire"
+						},
+						{
+							"cle": "avant-a2",
+							"titre": "Préface"
+						}
+					]
+				},
+				{
+					"titre": "Première partie",
+					"chapitres": [
+						{
+							"cle": "I-1",
+							"titre": "Description de la vraie dévotion",
+							"numero": 1
+						},
+						{
+							"cle": "I-2",
+							"titre": "Propriété et excellence de la dévotion",
+							"numero": 2
+						},
+						{
+							"cle": "I-3",
+							"titre": "Que la dévotion est convenable à toutes sortes de vocations et professions",
+							"numero": 3
+						},
+						{
+							"cle": "I-4",
+							"titre": "De la nécessité d’un conducteur pour entrer et faire progrès en la dévotion",
+							"numero": 4
+						},
+						{
+							"cle": "I-5",
+							"titre": "Qu’il faut commencer par la purgation de l’âme",
+							"numero": 5
+						},
+						{
+							"cle": "I-6",
+							"titre": "De la première purgation, qui est celle des péchés mortels",
+							"numero": 6
+						},
+						{
+							"cle": "I-7",
+							"titre": "De la seconde purgation, qui est celle des affections du péché",
+							"numero": 7
+						},
+						{
+							"cle": "I-8",
+							"titre": "Du moyen de faire cette seconde purgation",
+							"numero": 8
+						},
+						{
+							"cle": "I-9",
+							"titre": "De la création",
+							"numero": 9
+						},
+						{
+							"cle": "I-10",
+							"titre": "De la fin pour laquelle nous sommes créés",
+							"numero": 10
+						},
+						{
+							"cle": "I-11",
+							"titre": "Des bénéfices de Dieu",
+							"numero": 11
+						},
+						{
+							"cle": "I-12",
+							"titre": "Des péchés",
+							"numero": 12
+						},
+						{
+							"cle": "I-13",
+							"titre": "De la mort",
+							"numero": 13
+						},
+						{
+							"cle": "I-14",
+							"titre": "Du jugement",
+							"numero": 14
+						},
+						{
+							"cle": "I-15",
+							"titre": "De l’enfer",
+							"numero": 15
+						},
+						{
+							"cle": "I-16",
+							"titre": "Du paradis",
+							"numero": 16
+						},
+						{
+							"cle": "I-17",
+							"titre": "Par manière d’élection et choix du paradis",
+							"numero": 17
+						},
+						{
+							"cle": "I-18",
+							"titre": "Par manière d’élection et choix que l’âme fait de la vie dévote",
+							"numero": 18
+						},
+						{
+							"cle": "I-19",
+							"titre": "Comme il faut faire la confession générale",
+							"numero": 19
+						},
+						{
+							"cle": "I-20",
+							"titre": "Protestation authentique pour graver en l’âme la résolution de servir Dieu et conclure les actes de pénitence",
+							"numero": 20
+						},
+						{
+							"cle": "I-21",
+							"titre": "Conclusion pour cette première purgation",
+							"numero": 21
+						},
+						{
+							"cle": "I-22",
+							"titre": "Qu’il se faut purger des affections que l’on a aux péchés véniels",
+							"numero": 22
+						},
+						{
+							"cle": "I-23",
+							"titre": "Qu’il se faut purger de l’affection aux choses inutiles et dangereuses",
+							"numero": 23
+						},
+						{
+							"cle": "I-24",
+							"titre": "Qu’il se faut purger des mauvaises inclinations",
+							"numero": 24
+						}
+					],
+					"sousTitre": "Contenant les avis et exercices requis pour conduire l’âme dès son premier désir de la vie dévote jusques à une entière résolution de l’embrasser."
+				},
+				{
+					"titre": "Seconde partie",
+					"chapitres": [
+						{
+							"cle": "II-1",
+							"titre": "De la nécessité de l’oraison",
+							"numero": 1
+						},
+						{
+							"cle": "II-2",
+							"titre": "Briève méthode pour la méditation et premièrement de la présence de Dieu, premier point de la préparation",
+							"numero": 2
+						},
+						{
+							"cle": "II-3",
+							"titre": "De l’invocation, second point de la préparation",
+							"numero": 3
+						},
+						{
+							"cle": "II-4",
+							"titre": "De la proposition du mystère, troisième point de la préparation",
+							"numero": 4
+						},
+						{
+							"cle": "II-5",
+							"titre": "Des considérations, seconde partie de la méditation",
+							"numero": 5
+						},
+						{
+							"cle": "II-6",
+							"titre": "Des affections et résolutions, troisième partie de la méditation",
+							"numero": 6
+						},
+						{
+							"cle": "II-7",
+							"titre": "De la conclusion et bouquet spirituel",
+							"numero": 7
+						},
+						{
+							"cle": "II-8",
+							"titre": "Quelques avis utiles sur le sujet de la méditation",
+							"numero": 8
+						},
+						{
+							"cle": "II-9",
+							"titre": "Pour les sécheresses qui arrivent en la méditation",
+							"numero": 9
+						},
+						{
+							"cle": "II-10",
+							"titre": "Exercice pour le matin",
+							"numero": 10
+						},
+						{
+							"cle": "II-11",
+							"titre": "De l’exercice du soir et de l’examen de conscience",
+							"numero": 11
+						},
+						{
+							"cle": "II-12",
+							"titre": "De la retraite spirituelle",
+							"numero": 12
+						},
+						{
+							"cle": "II-13",
+							"titre": "Des aspirations, oraisons jaculatoires et bonnes pensées",
+							"numero": 13
+						},
+						{
+							"cle": "II-14",
+							"titre": "De la très sainte messe et comme il la faut ouïr",
+							"numero": 14
+						},
+						{
+							"cle": "II-15",
+							"titre": "Des autres exercices publics et communs",
+							"numero": 15
+						},
+						{
+							"cle": "II-16",
+							"titre": "Qu’il faut honorer et invoquer les saints",
+							"numero": 16
+						},
+						{
+							"cle": "II-17",
+							"titre": "Comme il faut ouïr et lire la parole de Dieu",
+							"numero": 17
+						},
+						{
+							"cle": "II-18",
+							"titre": "Comme il faut recevoir les inspirations",
+							"numero": 18
+						},
+						{
+							"cle": "II-19",
+							"titre": "De la sainte confession",
+							"numero": 19
+						},
+						{
+							"cle": "II-20",
+							"titre": "De la fréquente communion",
+							"numero": 20
+						},
+						{
+							"cle": "II-21",
+							"titre": "Comme il faut communier",
+							"numero": 21
+						}
+					],
+					"sousTitre": "Contenant divers avis pour l’élévation de l’âme à Dieu par l’oraison et les sacrements."
+				},
+				{
+					"titre": "Troisième partie",
+					"chapitres": [
+						{
+							"cle": "III-1",
+							"titre": "Du choix que l’on doit faire quant à l’exercice des vertus",
+							"numero": 1
+						},
+						{
+							"cle": "III-2",
+							"titre": "Suite du même discours du choix des vertus",
+							"numero": 2
+						},
+						{
+							"cle": "III-3",
+							"titre": "De la patience",
+							"numero": 3
+						},
+						{
+							"cle": "III-4",
+							"titre": "De l’humilité pour l’extérieur",
+							"numero": 4
+						},
+						{
+							"cle": "III-5",
+							"titre": "De l’humilité plus intérieure",
+							"numero": 5
+						},
+						{
+							"cle": "III-6",
+							"titre": "Que l’humilité nous fait aimer notre propre abjection",
+							"numero": 6
+						},
+						{
+							"cle": "III-7",
+							"titre": "Comme il faut conserver la bonne renommée pratiquant l’humilité",
+							"numero": 7
+						},
+						{
+							"cle": "III-8",
+							"titre": "De la douceur envers le prochain et remède contre l’ire",
+							"numero": 8
+						},
+						{
+							"cle": "III-9",
+							"titre": "De la douceur envers nous-mêmes",
+							"numero": 9
+						},
+						{
+							"cle": "III-10",
+							"titre": "Qu’il faut traiter des affaires avec soin et sans empressement ni souci",
+							"numero": 10
+						},
+						{
+							"cle": "III-11",
+							"titre": "De l’obéissance",
+							"numero": 11
+						},
+						{
+							"cle": "III-12",
+							"titre": "De la nécessité de la chasteté",
+							"numero": 12
+						},
+						{
+							"cle": "III-13",
+							"titre": "Avis pour conserver la chasteté",
+							"numero": 13
+						},
+						{
+							"cle": "III-14",
+							"titre": "De la pauvreté d’esprit observée entre les richesses",
+							"numero": 14
+						},
+						{
+							"cle": "III-15",
+							"titre": "Comme il faut pratiquer la pauvreté réelle demeurant néanmoins réellement riche",
+							"numero": 15
+						},
+						{
+							"cle": "III-16",
+							"titre": "Pour pratiquer la richesse d’esprit emmi la pauvreté réelle",
+							"numero": 16
+						},
+						{
+							"cle": "III-17",
+							"titre": "De l’amitié, et premièrement de la mauvaise et frivole",
+							"numero": 17
+						},
+						{
+							"cle": "III-18",
+							"titre": "Des amourettes",
+							"numero": 18
+						},
+						{
+							"cle": "III-19",
+							"titre": "Des vraies amitiés",
+							"numero": 19
+						},
+						{
+							"cle": "III-20",
+							"titre": "De la différence des vraies et des vaines amitiés",
+							"numero": 20
+						},
+						{
+							"cle": "III-21",
+							"titre": "Avis et remèdes contre les mauvaises amitiés",
+							"numero": 21
+						},
+						{
+							"cle": "III-22",
+							"titre": "Quelques autres avis sur le sujet des amitiés",
+							"numero": 22
+						},
+						{
+							"cle": "III-23",
+							"titre": "Des exercices de la mortification extérieure",
+							"numero": 23
+						},
+						{
+							"cle": "III-24",
+							"titre": "Des conversations et de la solitude",
+							"numero": 24
+						},
+						{
+							"cle": "III-25",
+							"titre": "De la bienséance des habits",
+							"numero": 25
+						},
+						{
+							"cle": "III-26",
+							"titre": "Du parler, et premièrement comme il faut parler de Dieu",
+							"numero": 26
+						},
+						{
+							"cle": "III-27",
+							"titre": "De l’honnêteté des paroles et du respect que l’on doit aux personnes",
+							"numero": 27
+						},
+						{
+							"cle": "III-28",
+							"titre": "Des jugements téméraires",
+							"numero": 28
+						},
+						{
+							"cle": "III-29",
+							"titre": "De la médisance",
+							"numero": 29
+						},
+						{
+							"cle": "III-30",
+							"titre": "Quelques autres avis touchant le parler",
+							"numero": 30
+						},
+						{
+							"cle": "III-31",
+							"titre": "Des passetemps et récréations, et premièrement des loisibles et louables",
+							"numero": 31
+						},
+						{
+							"cle": "III-32",
+							"titre": "Des jeux défendus",
+							"numero": 32
+						},
+						{
+							"cle": "III-33",
+							"titre": "Des bals et passetemps loisibles mais dangereux",
+							"numero": 33
+						},
+						{
+							"cle": "III-34",
+							"titre": "Quand on peut jouer et danser",
+							"numero": 34
+						},
+						{
+							"cle": "III-35",
+							"titre": "Qu’il faut être fidèle ès grandes et petites occasions",
+							"numero": 35
+						},
+						{
+							"cle": "III-36",
+							"titre": "Qu’il faut avoir l’esprit juste et raisonnable",
+							"numero": 36
+						},
+						{
+							"cle": "III-37",
+							"titre": "Des désirs",
+							"numero": 37
+						},
+						{
+							"cle": "III-38",
+							"titre": "Avis pour les gens mariés",
+							"numero": 38
+						},
+						{
+							"cle": "III-39",
+							"titre": "De l’honnêteté du lit nuptial",
+							"numero": 39
+						},
+						{
+							"cle": "III-40",
+							"titre": "Avis pour les veuves",
+							"numero": 40
+						},
+						{
+							"cle": "III-41",
+							"titre": "Un mot aux vierges",
+							"numero": 41
+						}
+					],
+					"sousTitre": "Contenant plusieurs avis touchant l’exercice des vertus"
+				},
+				{
+					"titre": "Quatrième partie",
+					"chapitres": [
+						{
+							"cle": "IV-1",
+							"titre": "Qu’il ne faut point s’amuser aux paroles des enfants du monde",
+							"numero": 1
+						},
+						{
+							"cle": "IV-2",
+							"titre": "Qu’il faut avoir bon courage",
+							"numero": 2
+						},
+						{
+							"cle": "IV-3",
+							"titre": "De la nature des tentations et de la différence qu’il y a entre sentir la tentation et consentir à icelle",
+							"numero": 3
+						},
+						{
+							"cle": "IV-4",
+							"titre": "Deux beaux exemples sur ce sujet",
+							"numero": 4
+						},
+						{
+							"cle": "IV-5",
+							"titre": "Encouragement à l’âme qui est ès tentations",
+							"numero": 5
+						},
+						{
+							"cle": "IV-6",
+							"titre": "Comme la tentation et délectation peuvent être péché",
+							"numero": 6
+						},
+						{
+							"cle": "IV-7",
+							"titre": "Remèdes aux grandes tentations",
+							"numero": 7
+						},
+						{
+							"cle": "IV-8",
+							"titre": "Qu’il faut résister aux menues tentations",
+							"numero": 8
+						},
+						{
+							"cle": "IV-9",
+							"titre": "Comme il faut remédier aux menues tentations",
+							"numero": 9
+						},
+						{
+							"cle": "IV-10",
+							"titre": "Comme il faut fortifier son cœur contre les tentations",
+							"numero": 10
+						},
+						{
+							"cle": "IV-11",
+							"titre": "De l’inquiétude",
+							"numero": 11
+						},
+						{
+							"cle": "IV-12",
+							"titre": "De la tristesse",
+							"numero": 12
+						},
+						{
+							"cle": "IV-13",
+							"titre": "Des consolations spirituelles et sensibles et comme il se faut comporter en icelles",
+							"numero": 13
+						},
+						{
+							"cle": "IV-14",
+							"titre": "Des sécheresses et stérilités spirituelles",
+							"numero": 14
+						},
+						{
+							"cle": "IV-15",
+							"titre": "Confirmation et éclaircissement de ce qui a été dit par un exemple notable",
+							"numero": 15
+						}
+					],
+					"sousTitre": "Contenant les avis nécessaires contre les tentations plus ordinaires"
+				},
+				{
+					"titre": "Cinquième partie",
+					"chapitres": [
+						{
+							"cle": "V-1",
+							"titre": "Qu’il faut chaque année renouveler les bons propos par les exercices suivants",
+							"numero": 1
+						},
+						{
+							"cle": "V-2",
+							"titre": "Considération sur le bénéfice que Dieu nous fait nous appelant à son service selon la protestation mise ci-dessus",
+							"numero": 2
+						},
+						{
+							"cle": "V-3",
+							"titre": "De l’examen de notre âme sur son avancement en la vie dévote",
+							"numero": 3
+						},
+						{
+							"cle": "V-4",
+							"titre": "Examen de l’état de notre âme envers Dieu",
+							"numero": 4
+						},
+						{
+							"cle": "V-5",
+							"titre": "Examen de notre état envers nous-mêmes",
+							"numero": 5
+						},
+						{
+							"cle": "V-6",
+							"titre": "Examen de l’état de notre âme envers le prochain",
+							"numero": 6
+						},
+						{
+							"cle": "V-7",
+							"titre": "Examen sur les affections de notre âme",
+							"numero": 7
+						},
+						{
+							"cle": "V-8",
+							"titre": "Affections qu’il faut faire après l’examen",
+							"numero": 8
+						},
+						{
+							"cle": "V-9",
+							"titre": "Des considérations propres pour renouveler nos bons propos",
+							"numero": 9
+						},
+						{
+							"cle": "V-10",
+							"titre": "Considération première : de l’excellence de nos âmes",
+							"numero": 10
+						},
+						{
+							"cle": "V-11",
+							"titre": "Seconde considération : de l’excellence des vertus",
+							"numero": 11
+						},
+						{
+							"cle": "V-12",
+							"titre": "Troisième considération : sur l’exemple des saints",
+							"numero": 12
+						},
+						{
+							"cle": "V-13",
+							"titre": "Quatrième considération : de l’amour que Jésus-Christ nous porte",
+							"numero": 13
+						},
+						{
+							"cle": "V-14",
+							"titre": "Cinquième considération : de l’amour éternel de Dieu envers nous",
+							"numero": 14
+						},
+						{
+							"cle": "V-15",
+							"titre": "Affections générales sur les considérations précédentes, et conclusion de l’exercice",
+							"numero": 15
+						},
+						{
+							"cle": "V-16",
+							"titre": "Des ressentiments qu’il faut garder après cet exercice",
+							"numero": 16
+						},
+						{
+							"cle": "V-17",
+							"titre": "Réponse à deux objections qui peuvent être faites sur cette Introduction",
+							"numero": 17
+						},
+						{
+							"cle": "V-18",
+							"titre": "Trois derniers et principaux avis pour cette Introduction",
+							"numero": 18
+						}
+					],
+					"sousTitre": "Contenant des exercices et avis pour renouveler l’âme et la confirmer en la dévotion"
+				}
+			]
+		}
+	]
+}

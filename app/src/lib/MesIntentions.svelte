@@ -103,7 +103,7 @@
 		/>
 		<button type="submit" disabled={!$intentionEnAttente.trim()}>Ajouter</button>
 	</form>
-	<div class="fait">
+	<div class="nouvelle">
 		<p class="aide" role="status">{fait}</p>
 		{#if ecartee}<button class="brut" onclick={remettre}>Annuler</button>{/if}
 	</div>
@@ -156,17 +156,17 @@
 	.miennes span {
 		overflow-wrap: anywhere;
 	}
-	.fait {
+	.nouvelle {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
 		gap: var(--hs-e2);
 	}
-	.fait p {
+	.nouvelle p {
 		margin: 0;
 		overflow-wrap: anywhere;
 	}
-	.fait button {
+	.nouvelle button {
 		flex: none;
 		min-height: 44px;
 	}

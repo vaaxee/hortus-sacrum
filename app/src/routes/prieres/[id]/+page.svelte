@@ -30,6 +30,7 @@
 	import { depliees, plierMorceaux, premiereLangue } from '#lib/langues.ts';
 	import { langueDuLatin, lierSignes, rendre, type Renvoi } from '#lib/markup.ts';
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
+	import { reperes } from '#lib/reperes.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource, pages } from '#lib/sources.ts';
 	import { envoiDe, envoyer, type Suite } from '#lib/envoyer.ts';
@@ -147,6 +148,13 @@
 		);
 		return aDuLatin ? rendus.map((html, k) => ({ k, html })) : plierMorceaux(rendus, id, premiere);
 	});
+	/** Prière en famille : qui parle, là où la voix change. */
+	const voix = $derived(
+		reperes(
+			id,
+			blocs.map((b) => b.fr)
+		)
+	);
 	const vers = $derived(blocs.some((b) => b.la && b.fr.includes('\n')));
 	const ORIGINE = {
 		livret: ['livret', 'Livret'],
@@ -254,6 +262,7 @@
 					{/if}
 					{#snippet bloc(k: number, html: string)}
 						{@const b = blocs[k]}
+						{#if voix.has(k)}<p class="voix pc">{voix.get(k)}</p>{/if}
 						{#if b.genre === 'rubrique'}
 							<p class="rubrique rub">{@html html}</p>
 						{:else if b.la}
@@ -339,6 +348,12 @@
 {/if}
 
 <style>
+	/* « Le lecteur », « Tous » : notre repère, au-dessus du texte du livre */
+	.voix {
+		margin: var(--hs-e4) 0 0;
+		color: var(--hs-encre-douce);
+		font-size: var(--hs-t1);
+	}
 	.indulgence-jour {
 		max-width: 34rem;
 		margin: var(--hs-e3) auto 0;

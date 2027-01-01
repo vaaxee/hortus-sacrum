@@ -11,8 +11,12 @@ const { pieces } = JSON.parse(readFileSync(new URL('../../../data/prieres/source
 const bilingues = pieces.filter((p): p is Piece & { latin: string } => !!p.latin?.trim());
 const piece = (id: string) => bilingues.find((p) => p.id === id)!;
 const paires = (id: string) => apparier(piece(id).corps, piece(id).latin)!;
-/** Ces deux textes n'ont pas le même contenu dans les deux langues : le latin entier, puis le français. */
-const SANS_REGARD = ['lefebvre1870:priere-sainte-gertrude-ave-candidum', 'thesaurisons:trois-gloria-privileges-de-marie'];
+/** Ces textes n'ont pas le même contenu dans les deux langues : le latin entier, puis le français. */
+const SANS_REGARD = [
+	'lefebvre1870:priere-sainte-gertrude-ave-candidum',
+	'thesaurisons:trois-gloria-privileges-de-marie',
+	'heuresnoailles1762:itineraire'
+];
 
 describe('le latin en regard du français', () => {
 	it('garde chaque mot des deux langues, dans l’ordre', () => {
@@ -28,7 +32,7 @@ describe('le latin en regard du français', () => {
 		}
 	});
 
-	it('n’apparie pas les deux textes dont les langues ne se répondent pas', () => {
+	it('n’apparie pas les textes dont les langues ne se répondent pas', () => {
 		expect(bilingues.filter((p) => !apparier(p.corps, p.latin)).map((p) => p.id)).toEqual(SANS_REGARD);
 	});
 
