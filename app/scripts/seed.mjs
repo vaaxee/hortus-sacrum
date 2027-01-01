@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { decouper, textesCites } from './lots.mjs';
 import { separer } from './martyrologe.mjs';
 import { parHeure } from './hugueny.mjs';
+import { tableDe } from './table-recueil.mjs';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const cible = join(racine, 'app', 'static', 'data');
@@ -94,8 +95,7 @@ mkdirSync(join(cible, 'recueils', 'index'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'recueils'))) {
 	if (!f.endsWith('.json')) continue;
 	const r = JSON.parse(readFileSync(join(racine, 'data', 'recueils', f), 'utf-8'));
-	r.entrees = r.entrees.map(({ cle, titre, tome, page }) => ({ cle, titre, tome, page, corps: '' }));
-	writeFileSync(join(cible, 'recueils', 'index', f), JSON.stringify(r));
+	writeFileSync(join(cible, 'recueils', 'index', f), JSON.stringify(tableDe(r)));
 }
 // Guéranger : un index et un fichier par volume
 mkdirSync(join(cible, 'recueils', 'gueranger'), { recursive: true });
