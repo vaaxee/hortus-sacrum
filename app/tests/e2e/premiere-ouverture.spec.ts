@@ -644,8 +644,14 @@ test.describe('iPhone, dans Safari', () => {
 		await ouvrir(page);
 		await expect(ecran(page).getByText('Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil')).toBeVisible();
 		expect(await deborde(page)).toBeLessThanOrEqual(0);
+		const auDessusDeLaBarre = async (quoi: ReturnType<typeof ecran>) => {
+			const barre = () => parcours(page).locator('.bas').boundingBox();
+			await expect.poll(async () => (await barre())!.y - ((b) => b!.y + b!.height)(await quoi.boundingBox())).toBeGreaterThanOrEqual(0);
+		};
+		await auDessusDeLaBarre(ecran(page).locator('.iphone'));
 		await bouton(page, 'Continuer quand même').click();
 		await expect(titre(page, TEMPS)).toBeVisible();
+		await auDessusDeLaBarre(ecran(page).locator('.option').last());
 		await expect(bouton(page, 'Passer')).toBeInViewport({ ratio: 1 });
 		await ecran(page).getByRole('radio', { name: /^Tout/ }).check();
 		await expect(bouton(page, 'Mes prières')).toBeInViewport({ ratio: 1 });
