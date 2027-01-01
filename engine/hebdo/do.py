@@ -37,9 +37,12 @@ _ALIAS = {
 
 def _atom(pred: str) -> bool:
     pred = pred.strip()
+    if re.fullmatch(r"communi\s+Summorum\s+Pontificum", pred, re.I):
+        # commun des Souverains Pontifes (« Si díligis me »), de 1942 : SetupString.pl, prédicat « summorum pontificum »
+        return re.search(r"194[2-9]|195[45]|196", VERSION) is not None
     m = re.match(r"(?:rubrica|rubricis)\s+(\S+)", pred, re.I)
     if not m:
-        # « communi Summorum Pontificum », « tempore … » etc. : non applicables ici.
+        # « tempore … » etc. : non applicables ici.
         return False
     key = m.group(1).lower()
     rx = _ALIAS.get(key, re.escape(m.group(1)))
