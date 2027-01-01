@@ -4,13 +4,16 @@
 	 * Bandes (grecque, laurier, perles, mosaique) : se répètent sur toute la largeur.
 	 * Habits de fête (lib/habits.ts) : « parement » est la bande du haut de l'écran, propre à la fête ; le fleuron prend
 	 * l'emblème de la fête, « embleme » le montre seul.
-	 * Les motifs propres à la direction latine (laurier, perles, quart de rosace, lis, chérubin) ont leur pendant grec, de la même
-	 * taille : quatre-feuilles, perles et losanges, palmette d'angle, palmette, palmette entre deux rinceaux.
-	 * La direction française partage ceux de la latine (« da-latine da-francaise ») et n'a en propre que sa bande, son angle et, en
+	 * Les motifs propres à la direction latine (laurier, perles, quart de rosace, lis) ont leur pendant grec, de la même
+	 * taille : quatre-feuilles, perles et losanges, palmette d'angle, palmette.
+	 * Le cul-de-lampe des fins de page, « pampre » (la vigne et le blé), n'est pas au trait : un bronze de la chapelle royale de
+	 * Versailles, photographié en 1912 et teinté en or (engine/illustrations/decors_francais.py). En grec, une palmette entre deux rinceaux.
+	 * La direction française partage ceux de la latine (« da-latine da-francaise ») et n'a en propre que sa bande (francaise.css), son angle et, en
 	 * sombre (« fr-nuit »), les quatre-feuilles.
 	 * Une bande grecque ou française part de son milieu : elle est la même vue dans un miroir, et finit des deux côtés sur un motif entier.
 	 */
 	import { parure } from '../habits.ts';
+	import pampre from './pampre.webp';
 
 	type Nom =
 		| 'fleuron'
@@ -23,7 +26,7 @@
 		| 'palmette'
 		| 'coin'
 		| 'medaillon'
-		| 'cherubin'
+		| 'pampre'
 		| 'chrisme'
 		| 'lis'
 		| 'brin'
@@ -60,7 +63,7 @@
 {/snippet}
 
 {#snippet lisiere()}
-	<!-- française : réglure noire à losanges rouges (clair), losanges de verre au trait d'or (sombre) ; dessins dans francais/ -->
+	<!-- française : moulure dorée de Versailles (clair), rinceau de la Sainte-Chapelle (sombre) ; images dans francais/ -->
 	<span class="bande lisiere da-francaise" aria-hidden="true"></span>
 {/snippet}
 
@@ -212,11 +215,15 @@
 	{@render fleurs()}
 	{@render lisiere()}
 {:else}
+	{#if nom === 'pampre'}
+		<img class="motif pampre da-latine da-francaise" src={pampre} alt="" width="172" height="58" loading="lazy" decoding="async" />
+	{/if}
 	<svg
 		class="motif"
-		width={nom === 'cherubin' ? taille * 2.14 : taille}
+		class:da-grecque={nom === 'pampre'}
+		width={nom === 'pampre' ? taille * 2.14 : taille}
 		height={taille}
-		viewBox={nom === 'cherubin' ? '-13.5 -8.2 27 12.6' : '0 0 24 24'}
+		viewBox={nom === 'pampre' ? '-13.5 -8.2 27 12.6' : '0 0 24 24'}
 		role={titre ? 'img' : undefined}
 		aria-label={titre || undefined}
 		aria-hidden={titre ? undefined : 'true'}
@@ -304,35 +311,7 @@
 			<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
 				<path d="M12 3v18M6.500 8.500h11" />
 			</g>
-		{:else if nom === 'cherubin'}
-			<!-- chérubin du calendrier papier (docs/calendrier/source/cherub.tex), retranscrit trait pour trait -->
-			<g
-				class="da-latine da-francaise"
-				transform="scale(1,-1)"
-				fill="none"
-				stroke="currentColor"
-				stroke-width="0.19"
-				stroke-linecap="round"
-				stroke-linejoin="round"
-			>
-				{#each [1, -1] as s (s)}
-					<g transform="scale({s},1)">
-						<path
-							d="M2.9 1.4C4.5 4.8 8.5 7.2 12.6 7.4C12.2 6.4 11.8 5.9 11.1 5.4C12 4.9 12 4.1 11.3 3.6C10 3.6 9.4 3.3 9.4 2.4C8.6 2.6 7.3 2.1 7.2 1C6.2 1.1 5.1.5 5-.6C4.3-.6 3.6-.9 3.2-1.4"
-						/>
-						<path d="M4.4 2.6C6.6 4.6 8.6 5.6 11.1 5.4" />
-						<path d="M5 1.6C6.6 2.8 8.6 3.4 11.3 3.6" />
-						<path d="M4.6.4C5.6 1.2 6.6 1.5 7.2 1" />
-					</g>
-				{/each}
-				<circle cx="0" cy="0.2" r="3.3" fill="var(--hs-fond)" />
-				{#each [[-1.8, 3], [0, 3.5], [1.8, 3]] as [x, y] (x)}
-					<path d="M{x - 0.6} {y}A.6.6 0 1 0 {x} {y - 0.6}" />
-				{/each}
-				<path d="M-1.6.6A.6.6 0 0 1-.472.6" />
-				<path d="M.5.6A.6.6 0 0 1 1.628.6" />
-				<path d="M-.5-1.3C-.2-1.65.2-1.65.5-1.3" />
-			</g>
+		{:else if nom === 'pampre'}
 			<!-- grecque : une palmette entre deux rinceaux, dessinée pour l'app -->
 			<g
 				class="da-grecque"
@@ -413,19 +392,16 @@
 	.fleurs .rouge {
 		fill: var(--grec-rouge);
 	}
-	/* française : un nombre entier de losanges, à partir du milieu */
+	/* française : hauteur et image dans francaise.css */
 	.lisiere {
-		height: 12px;
 		margin-inline: auto;
-		background: var(--fr-bande) 50% 0 / auto 12px repeat-x;
-	}
-	@supports (width: round(down, 100%, 1px)) {
-		.lisiere {
-			width: calc(round(down, 100% - var(--fr-reste), var(--fr-maille)) + var(--fr-reste));
-		}
 	}
 	.motif {
 		display: inline-block;
 		flex: none;
+	}
+	.pampre {
+		max-width: 100%;
+		height: auto;
 	}
 </style>

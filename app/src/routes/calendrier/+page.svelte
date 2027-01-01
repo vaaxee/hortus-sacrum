@@ -196,7 +196,7 @@
 
 		<div class="pied">
 			<Ornement nom="perles" />
-			<span class="cherubin"><Ornement nom="cherubin" taille={34} /></span>
+			<span class="cul"><Ornement nom="pampre" taille={34} /></span>
 		</div>
 	</main>
 {:else if charge}
@@ -414,7 +414,7 @@
 		justify-items: center;
 		gap: var(--hs-e5);
 	}
-	.cherubin {
+	.cul {
 		color: var(--hs-or);
 	}
 </style>

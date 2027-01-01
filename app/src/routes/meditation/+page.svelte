@@ -211,7 +211,7 @@
 					{/if}
 				</aside>
 			</div>
-			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 		{/if}
 		<LectureGueranger {date} {jour} />
 	</div>
