@@ -66,6 +66,16 @@ COURTES = {
     "7014c4f45960": "Triduum, p. 39 : entier, tour plus bref",
     "86bdc5c18224": "Octave de Pâques, p. 160 : entier, l'énumération sans « et » répété",
     "546748d7b8b9": "Octave de Pâques, p. 169 : entier, tour plus bref",
+    "5d8d08de6948": "propre du temps, p. 151 : entier, tour plus bref",
+    "e92a5aaaa80f": "propre du temps, p. 152 : entier, tour plus bref",
+    "cda02cb29671": "propre du temps, p. 160 : entier, tour plus bref",
+    "2dac95ee10f4": "propre du temps, p. 162 : entier, tour plus bref",
+    "f80a9132842c": "propre du temps, p. 164 : entier, tour plus bref",
+    "eb76be3bc757": "propre du temps, p. 174 : entier, tour plus bref",
+    "7d299b024dbf": "propre du temps, p. 176 : entier, tour plus bref",
+    "a34dada5f3b0": "propre du temps, p. 191 : entier, tour plus bref",
+    "b625148beaee": "propre du temps, p. 26 : entier, tour plus bref",
+    "3a5121524e77": "propre du temps, p. 27 : « qui creávit cælum et terram » non rendu par le livre",
 }
 
 # Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.

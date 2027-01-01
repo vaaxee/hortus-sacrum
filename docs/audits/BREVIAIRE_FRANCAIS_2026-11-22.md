@@ -466,3 +466,32 @@ session principale). Forme juste dans `a_l_ecran`, `fr` inchangé.
 | 12 | vos concitoyens ? (guillemet ouvert à « Qu'ils s'effraient », jamais fermé) | vos concitoyens ? » | VII, 136 | fin des paroles de l'Ange |
 | 13 | jusqu'à ce qu'ils aient revêtus de la force d'en haut | soient revêtus | VII, 157 | latin *induántur* |
 | 14 | les fêtes pascales nous méritions | pascales, nous | VII, 175 | ponctuation |
+
+**Septuagésime** (1er janvier 2027), `hugueny/septuagesime-temps.json`, 437 pièces (fascicules IV, pp. 116-192, et V, pp. 4-27). Même
+méthode ; contre-lecture à part de **toutes** les pages où un texte est pris : aucun écart. Le livre ne rend pas *Et factum est ita* (p. 119), *meritóque exívit, quemádmodum locútus est illi Dóminus* (V, 9-10) ni
+*qui creávit cælum et terram* (V, 27) ; p. 176, il nomme Cham avant Sem ; p. 174, il imprime et traduit *Dixit Dóminus ad Noë* : gardé, dit dans la
+`lecture`.
+
+**Coquilles de la Septuagésime : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| N° | Imprimé | Proposé | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | il entretient la vicacité de leurs sens | vivacité | IV, 125 | latin *vegetáre sensus* |
+| 2 | comme un maître a ses serviteurs | à ses serviteurs | IV, 126 | accent |
+| 3 | maudit sur la terre. qui a ouvert sa bouche | la terre, qui | IV, 148 | point pour une virgule |
+| 4 | Cain sera vengé sept fois | Caïn | IV, 151 | tréma partout ailleurs |
+| 5 | trois cent coudées | trois cents | IV, 160 | accord |
+| 6 | vous désirez êtres riches | être riches | IV, 172 | verbe |
+| 7 | le six-septième jour du mois | dix-septième | IV, 175 | latin *séptimo décimo* |
+| 8 | il couvrirent la nudité | ils couvrirent | IV, 184 | sujet « Sem et Japhet » |
+| 9 | ce qu'on dit les sages | ce qu'ont dit | V, 10 | latin *sapiéntum dicta* |
+| 10 | le chemin par oû il était descendu | où | V, 21 | accent |
+| 11 | comme la poussière de la terre. (guillemet ouvert à « Lève les yeux », jamais fermé) | de la terre. » | V, 23 | fin des paroles du Seigneur dans la leçon |
+| 12 | les ennemis en tes mains .» | en tes mains. » | V, 27 | point détaché |
+| 13 | engendra Heber (deux fois) | Héber | IV, 189 | « Héber » quelques lignes plus bas |
+| 14 | Arioch roi d'Ellasor | Ellasar | V, 25 | nom de la ville (Genèse 14, 1) ; la Vulgate dit *regem Ponti* |
+| 15 | au faîte du véritable bonheur | honneur | IV, 167 | latin *veri honóris* ; peut aussi être une traduction libre |
+
+**Latin à vérifier** (rien de changé). Le livre, bilingue, n'a pas le latin livré (Divinum Officium) à trois endroits de ces leçons : IV, 125,
+*Mélius enim judicávit* (livré : *judicáre*) ; IV, 166, *cum illæ pungant* (livré : *pugnant*) ; V, 10, *quadam commoratióne égredi* (livré :
+*commemoratióne*). Son français suit son latin.

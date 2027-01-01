@@ -231,4 +231,17 @@ Propre du temps, pp. 4-175, `t7`). Rien à changer dans l'application. Mêmes r�
 - Restent en latin : psaume 94 ; conclusions abrégées par le livre ; les quatre alléluias de l'octave à Complies, sans français en regard ;
   *Misereátur nostri* (A_FOURNIR) ; l'oraison de S. François de Paule (2 avril) et l'antienne de S. Isidore (Vêpres du 3 avril), qui
   viendront avec les saints d'avril ; les premières Vêpres du dimanche in albis (3 avril), qui sont au fascicule VIII.
-- Suite : Septuagésime (fascicules IV et V), puis le reste de l'année.
+- Suite : Septuagésime (§ 18), puis le reste de l'année.
+
+## 18. Propres : Septuagésime (1er janvier 2027)
+
+`data/office/breviaire-fr/hugueny/septuagesime-temps.json`, 437 pièces : des Vêpres du samedi avant la Septuagésime au mardi de la
+Quinquagésime (fascicules IV, pp. 116-192, `t4`, et V, pp. 4-27, `t5`, du Propre du temps). Rien à changer dans l'application. Mêmes règles qu'au § 14.
+
+- Un même latin est parfois rendu autrement d'un jour à l'autre (*Faciámus ei adjutórium*, *Cumque obdúxero*) : la première impression sous
+  le même signe (℟. ou ℣.) est donnée, sauf quand la leçon et le répons n'ont pas le même latin.
+- Part des lignes du 24 janvier au 9 février qui ont leur français : Matines 95 % (83 avant), Laudes 97 % (95), Prime 100 % (99), petites
+  heures 99 % (98), Vêpres 97 % (95), Complies 99 % (99).
+- Restent en latin : psaume 94 ; conclusions abrégées par le livre ; *Misereátur nostri* ; les saints du 25 au 31 janvier (Propre des saints,
+  fascicule II, déjà accessible).
+- Suite : le reste de l'année.
