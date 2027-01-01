@@ -747,7 +747,7 @@
    "la_sha1": "21a10c8dace2",
    "la": "In regeneratióne, cum séderit Fílius hóminis in sede majestátis suæ (quando et mórtui de corruptióne resúrgent incorrúpti) sedébitis et vos in sóliis judicántium, condemnántes duódecim tribus Ísraël: quia vobis credéntibus, illi crédere noluérunt. Et omnis qui relíquerit domum, vel fratres, aut soróres, aut patrem, aut matrem, aut uxórem, aut fílios, aut agros propter nomen meum, céntuplum accípiet, et vitam ætérnam possidébit. Locus iste cum illa senténtia cóngruit, in qua Salvátor lóquitur: Non veni pacem míttere, sed gládium. Veni enim separáre hóminem a patre suo, et matrem a fília, et nurum a socru: et inimíci hóminis doméstici ejus. Qui ergo propter fidem Christi, et prædicatiónem Evangélii, omnes afféctus contémpserint, atque divítias et sǽculi voluptátes: isti céntuplum recípient, et vitam ætérnam possidébunt.",
    "heure": "matines",
-   "fr": "Au temps de la régénération, quand le Fils de l'homme sera assis sur le trône de sa gloire ( et quand les morts, de la corruption se relèveront incorruptibles), vous aussi serez assis sur des trônes de juges, condamnant les douze tribus d'Israël ; parce que, vous croyant, eux ont refusé de croire. Et quiconque aura quitté sa maison, ou ses frères, ou ses sœurs, ou son père, ou sa mère, ou son épouse, ou ses fils, ou ses terres à cause de mon nom, celui-là recevra le centuple et possédera la vie éternelle.",
+   "fr": "Au temps de la régénération, quand le Fils de l'homme sera assis sur le trône de sa gloire (et quand les morts, de la corruption se relèveront incorruptibles), vous aussi serez assis sur des trônes de juges, condamnant les douze tribus d'Israël ; parce que, vous croyant, eux ont refusé de croire. Et quiconque aura quitté sa maison, ou ses frères, ou ses sœurs, ou son père, ou sa mère, ou son épouse, ou ses fils, ou ses terres à cause de mon nom, celui-là recevra le centuple et possédera la vie éternelle. Ce passage concorde avec cette sentence en laquelle le Sauveur dit : Je ne suis point venu apporter la paix, mais le glaive. Car je suis venu séparer le fils d'avec son père, et la mère d'avec sa fille, et la bru d'avec sa belle-mère : et l'homme aura pour ennemis ceux de sa maison. Ceux donc qui, à cause de la foi du Christ et de la prédication de l'Évangile, ont méprisé toutes les affections et les richesses et les plaisirs du monde : ceux-là recevront le centuple, et posséderont la vie éternelle.",
    "page": "[22]"
   },
   {
@@ -769,13 +769,6 @@
    "la": "℟. Quorum doctrína fulget Ecclésia, ut sole luna.",
    "heure": "matines",
    "fr": "℟. Leur doctrine éclaire l'Église, comme le soleil éclaire la lune.",
-   "page": "[22]"
-  },
-  {
-   "la_sha1": "4b271645fba6",
-   "la": "℣. Sancti per fidem vicérunt regna: operáti sunt justítiam.",
-   "heure": "matines",
-   "fr": "℣. Les saints, par la foi, ont vaincu des royaumes.",
    "page": "[22]"
   },
   {
@@ -2250,6 +2243,10 @@
   {
    "la": "℟.br. Constítues eos príncipes super omnem terram, * Allelúja, allelúja.",
    "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; l'« alléluia » n'est pas ajouté ici"
+  },
+  {
+   "la": "℣. Sancti per fidem vicérunt regna: operáti sunt justítiam.",
+   "raison": "le livre ne rend que la première moitié : « ℣. Les saints, par la foi, ont vaincu des royaumes. » (p. [22]) ; « operáti sunt justítiam » n'y est pas"
   }
  ]
 }
