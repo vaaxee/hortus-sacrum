@@ -4,6 +4,7 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import FicheTexte from '#lib/FicheTexte.svelte';
+	import SignalerFaute from '#lib/SignalerFaute.svelte';
 	import {
 		db,
 		dupliquer,
@@ -318,6 +319,7 @@
 					{#if estModifie(t)}<p class="petit">Le lien donne la prière d’origine, sans vos changements.</p>{/if}
 				</div>
 			{/if}
+			{#if t.origine !== 'personnel' && !estModifie(t) && !t.supprimeLe}<SignalerFaute {id} titre={t.titre} />{/if}
 			{#if voirHistorique}
 				<section class="historique">
 					<h3>Versions précédentes</h3>

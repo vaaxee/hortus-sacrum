@@ -33,7 +33,11 @@ const LIVRES = `const m = await req(db.transaction('meta').objectStore('meta').g
 
 test('les textes sourcés sont livrés une fois, et une révision épargne le texte modifié', async ({ page }) => {
 	test.setTimeout(120_000);
-	const pieces = ((await (await page.request.get('/data/prieres/sources.json')).json()) as { pieces: Piece[] }).pieces;
+	const lire = async <T>(f: string) => (await (await page.request.get(`/data/prieres/${f}.json`)).json()) as T;
+	const { lot } = await lire<{ lot: Record<string, string> }>('sources-manifeste');
+	const lots = [...new Set(Object.values(lot))];
+	const pieces = (await Promise.all(lots.map((n) => lire<{ pieces: Piece[] }>(`textes/${n}`)))).flatMap((l) => l.pieces);
+	expect(pieces).toHaveLength(Object.keys(lot).length);
 	const revises = pieces.filter((p) => (p.revision ?? 0) >= 2).slice(0, 2);
 	expect(revises).toHaveLength(2);
 	const [touche, intact] = revises;

@@ -28,6 +28,8 @@ export const META_LIVRAISON = [
 	'amorce',
 	'sources',
 	'revisions',
+	'sources-rangs',
+	'sources-entieres',
 	'roues',
 	'roues-champs',
 	'roues-litanies',
@@ -75,14 +77,17 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
 	seuil: null
 };
-/** Clés de `localStorage` sans intérêt au-delà de l'appareil. */
+/** Clés de `localStorage` sans intérêt au-delà de l'appareil, ou trop intimes pour le quitter (intime.ts). */
 export const LOCAL_APPAREIL = [
 	'jour-leve',
 	'jaculatoire-derniere',
 	'invite-reponses',
+	'hs-grandes-images',
 	'langues-depliees',
 	'sync-a-noter',
 	'note-attente:',
+	'treves',
+	'intime-de-cote:',
 	'intention-attente'
 ] as const;
 

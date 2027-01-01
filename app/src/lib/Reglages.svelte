@@ -1,6 +1,7 @@
 <script lang="ts">
 	import ConsigneIphone from './ConsigneIphone.svelte';
 	import EtatHorsLigne from './EtatHorsLigne.svelte';
+	import GrandesImages from './GrandesImages.svelte';
 	import { iphoneSansInstall as sansInstall } from './iphone.ts';
 	/**
 	 * Réglages techniques : une partie à la fois, chacune sur sa page de « L’application » (Profil).
@@ -315,6 +316,7 @@
 {:else if partie === 'sans-reseau'}
 	<section>
 		<EtatHorsLigne />
+		<GrandesImages />
 	</section>
 {:else if partie === 'sauvegarde'}
 	<section>

@@ -192,3 +192,15 @@ Prime 98 %, Tierce 92 %, Sexte et None 93 %, Vêpres 81 %, Complies 98 %.
 - Part des lignes du 11 février au 13 mars qui ont leur français : Matines 92 %, Laudes 96 %, petites heures 98 %, Vêpres 94 %,
   Complies 99 %. Le reste : psaume 94, conclusions abrégées par le livre, et les saints de février et mars (fascicule 3 des saints).
 - Suite : temps de la Passion, puis les saints de février et mars, puis le reste de l'année ; une PR par temps liturgique.
+
+## 15. Propres : temps de la Passion (1er janvier 2027)
+
+`data/office/breviaire-fr/hugueny/passion-temps.json`, 358 pièces : du dimanche de la Passion au mercredi saint (fascicule VI,
+pp. 53-137), et la commémoraison des Sept Douleurs le vendredi (pp. 175-179). Rien à changer dans l'application. Mêmes règles qu'au § 14.
+
+- **Leçons de Jérémie** : le livre sépare les membres du verset par un tiret long ; ils sont rendus par un saut de ligne.
+- Verset *Inténde ánimæ meæ* : trois traductions dans le livre (pp. 65, 108, 128). Chaque jour a la sienne ; celle du dimanche des Rameaux
+  tient au champ `apres`.
+- Part des lignes du 14 au 24 mars qui ont leur français : Matines 91 %, Laudes 96 %, petites heures 97 à 99 %, Vêpres 91 %,
+  Complies 99 %. Le reste : psaume 94, conclusions abrégées par le livre, et les saints (Patrice, Cyrille, Joseph, Gabriel).
+- Suite : saints de février et mars, puis Triduum et Pâques (fascicule VII, à télécharger).
