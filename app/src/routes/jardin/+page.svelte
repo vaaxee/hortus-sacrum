@@ -100,33 +100,49 @@
 	const bonneFaite = $derived(/^\d{4}-/.test(faite) && faite >= '1900-01-01' && faite <= aujourdhui);
 	const bonneChoisie = $derived(choisie > aujourdhui && choisie <= decaler(aujourdhui, 1));
 
-	// lectures : renvois vers le recueil de Hamon, retrouvées par tome, page et titre
+	// lectures : renvois vers Hamon et Chaignon, retrouvés par tome, page et titre
 	interface Lecture {
 		tome: number;
 		page: number;
 		titre: string;
 		minutes: number;
-		n: number;
 	}
-	let lectures = $state.raw<Lecture[][]>([]);
+	interface Tour<L> {
+		recueil: string;
+		lectures: L[][];
+	}
+	type Trouvee = Lecture & { recueil: string; n: number };
+	const LIVRES: Record<string, [auteur: string, ouvrage: string, qui: string]> = {
+		hamon: ['Hamon', 'Méditations', 'de M. Hamon, curé de Saint-Sulpice'],
+		chaignon: ['Chaignon', 'La Méditation', 'du P. Chaignon, de la Compagnie de Jésus']
+	};
+	let lectures = $state.raw<Tour<Trouvee>[]>([]);
 	Promise.all([
-		fetch('/data/programme/jardin.json').then((r) => r.json() as Promise<{ recueil: string; lectures: Omit<Lecture, 'n'>[][] }>),
-		chargerRecueil('index/hamon')
+		fetch('/data/programme/jardin.json').then((r) => r.json() as Promise<{ tours: Tour<Lecture>[] }>),
+		...Object.keys(LIVRES).map((r) => chargerRecueil(`index/${r}`))
 	])
-		.then(([d, r]) => {
-			if (!r) return;
-			lectures = d.lectures.map((l) =>
-				l
-					.map((x) => ({ ...x, n: r.entrees.findIndex((y) => y.tome === x.tome && y.page === x.page && y.titre === x.titre) }))
-					.filter((x) => x.n >= 0)
-			);
+		.then(([d, ...recueils]) => {
+			const livres = new Map(Object.keys(LIVRES).map((r, i) => [r, recueils[i]?.entrees ?? []]));
+			lectures = d.tours.map(({ recueil, lectures }) => ({
+				recueil,
+				lectures: lectures.map((l) =>
+					l
+						.map((x) => ({
+							...x,
+							recueil,
+							n: livres.get(recueil)?.findIndex((y) => y.tome === x.tome && y.page === x.page && y.titre === x.titre) ?? -1
+						}))
+						.filter((x) => x.n >= 0)
+				)
+			}));
 		})
 		.catch(() => {
 			/* hors ligne au premier passage : la page reste entière, sans les lectures */
 		});
-	const annee = $derived(e.phase === 'jardin' ? e.annee : 0);
-	const duMois = $derived(e.phase === 'jardin' && e.annee <= 3 ? lectures[e.voie]?.[Math.min(11, e.mois)] : undefined);
-	const lien = (l: Lecture) => `/recueils?r=hamon&n=${l.n}`;
+	const duMois = $derived(e.phase === 'jardin' && e.annee <= 9 ? lectures[e.tour]?.lectures[e.voie]?.[Math.min(11, e.mois)] : undefined);
+	/** Le tour en cours et ceux d'avant ; les suivants paraissent quand on y arrive. */
+	const ouvertes = $derived(lectures.slice(0, e.phase === 'jardin' ? e.tour + 1 : 1).filter((t) => t.lectures.some((l) => l.length)));
+	const lien = (l: Trouvee) => `/recueils?r=${l.recueil}&n=${l.n}`;
 	const beau = (s: string) => s.replace(/'/g, '’').replace(/ ([?!:;])/g, '\u00a0$1');
 	const sansPreparation = $derived($carnet?.reponses.preparation?.v === 'non');
 </script>
@@ -285,7 +301,8 @@
 					<h2>La lecture du mois</h2>
 					<p><a class="lecture-du-mois" href={lien(duMois)}>{beau(duMois.titre)}</a></p>
 					<p class="petit">
-						Hamon, <i>Méditations</i>, t. {['', 'I', 'II', 'III'][duMois.tome]}, p. {duMois.page} ; {duMois.minutes} minutes. Si vous le souhaitez.
+						{LIVRES[duMois.recueil][0]}, <i>{LIVRES[duMois.recueil][1]}</i>, t. {['', 'I', 'II', 'III'][duMois.tome]}, p. {duMois.page} ; {duMois.minutes}
+						minutes. Si vous le souhaitez.
 					</p>
 				</section>
 			{/if}
@@ -301,21 +318,20 @@
 			{/if}
 		{/if}
 
-		{#if lectures.length}
+		{#each ouvertes as t, k (k)}
 			<details class="reste">
-				<summary>Les lectures du premier tour</summary>
+				<summary>Les lectures du {ORDINAUX[k].toLowerCase()} tour</summary>
 				<p class="petit">
-					Douze par an, à lire quand on veut. Méditations de M. Hamon, curé de Saint-Sulpice ; l’ordre est un choix de l’app.{#if annee > 3}
-						Celles des tours suivants viendront.{/if}
+					Douze par an, à lire quand on veut. Méditations {LIVRES[t.recueil][2]} ; le choix et l’ordre sont de l’app.
 				</p>
-				{#each lectures as groupe, k (k)}
-					<h3>{VOIES[k].nom}</h3>
+				{#each t.lectures as groupe, v (v)}
+					<h3>{VOIES[v].nom}</h3>
 					<ol>
 						{#each groupe as l (l.n)}<li><a href={lien(l)}>{beau(l.titre)}</a></li>{/each}
 					</ol>
 				{/each}
 			</details>
-		{/if}
+		{/each}
 
 		{#if e.phase === 'jardin'}
 			<details class="reste" bind:open={corriger}>

@@ -4,6 +4,7 @@
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
+	import Partition from '#lib/Partition.svelte';
 	import { introitVersCorps, iso, rangLisible, solennite, teinte } from '#lib/calendrier.ts';
 	import { planEcarte } from '#lib/choix.ts';
 	import { db } from '#lib/db.ts';
@@ -269,6 +270,7 @@
 	// l'index classe toute la bibliothèque (plusieurs centaines de textes) : calculé seulement quand le volet est ouvert,
 	// jamais à l'affichage de la liste
 	let voletOuvert = $state(false);
+	let introitOuvert = $state(false); // la partition n'est lue qu'une fois l'Introït déplié
 	const index = $derived(voletOuvert ? indexDesValeurs(vie.textes.values(), vie.classements) : null);
 	/** Une prière de la bibliothèque, la plus courte, qui porte la valeur et n'est pas déjà dite ce jour-là. */
 	const propositionPour = (d: string, v: string) => index?.get(`${d}:${v}`)?.find((t) => !jr?.textes.has(t.id));
@@ -550,7 +552,7 @@
 			{/each}
 
 			{#if jour.introit_incipit}
-				<details class="introit">
+				<details class="introit" ontoggle={(e) => (introitOuvert ||= e.currentTarget.open)}>
 					<summary>
 						<span class="pc rub">Introït</span>
 						<em lang="la">{jour.introit_incipit}</em>
@@ -569,6 +571,7 @@
 							{/if}
 						</div>
 						<p class="source imprime">Missel romain, d’après Divinum Officium.</p>
+						{#if introitOuvert}{#key jour.date}<Partition {jour} />{/key}{/if}
 					{/if}
 				</details>
 			{:else if jour.station}
@@ -778,7 +781,7 @@
 						id="note:{date}"
 						{date}
 						nom="Note du jour"
-						placeholder="Une intention, une résolution, une grâce reçue"
+						placeholder="Une résolution, une grâce reçue"
 						debut={garderLeJour}
 						fin={() => (occupe = false)}
 					/>
