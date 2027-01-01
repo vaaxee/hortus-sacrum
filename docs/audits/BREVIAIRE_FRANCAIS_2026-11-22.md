@@ -495,3 +495,44 @@ méthode ; contre-lecture à part de **toutes** les pages où un texte est pris 
 **Latin à vérifier** (rien de changé). Le livre, bilingue, n'a pas le latin livré (Divinum Officium) à trois endroits de ces leçons : IV, 125,
 *Mélius enim judicávit* (livré : *judicáre*) ; IV, 166, *cum illæ pungant* (livré : *pugnant*) ; V, 10, *quadam commoratióne égredi* (livré :
 *commemoratióne*). Son français suit son latin.
+
+**Saints du 14 au 31 janvier** (1er janvier 2027), `hugueny/saints-janvier.json`, 235 pièces (Propre des saints, fascicule II, pp. 4-82). Même
+méthode ; contre-lecture à part de **toutes** les pages où un texte est pris : aucune faute. « alléluia » imprimé à la fin de la 1re antienne
+de Laudes de la Conversion de S. Paul (p. 62), absent de notre latin : omis, dit dans la `lecture`.
+
+**Coquilles des saints de janvier : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| N° | Imprimé | Proposé | Page | Raison |
+|---|---|---|---|---|
+| 1 | Martin qui, plus tard fut préposé au siège | Martin qui, plus tard, fut | 5 | ponctuation |
+| 2 | C'est d'après ses exhortations que, Lucine, matrone Romaine | que Lucine, matrone | 12 | ponctuation |
+| 3 | Nous ne pensons pas que ce fut celui | que ce fût | 24 | subjonctif |
+| 4 | jusqu'à ce qu'il rendit son âme | rendît | 30 | subjonctif |
+| 5 | dont les chants raisonnent pour moi | résonnent | 34 | latin *modulátis vócibus cantant* |
+| 6 | C'est à lui seul, que je garde ma foi | à lui seul que | 35 | sans virgule p. 39 |
+| 7 | J'ai reçu de sa bouche, le miel et le lait | bouche le miel | 35 | sans virgule p. 36 |
+| 8 | un nom prophétique de Martyre. qui présageait | Martyre, qui | 35 | point pour une virgule |
+| 9 | Ecoutez, Seigneur, nos supplications | Écoutez | 43 | lettrine sans accent |
+| 10 | il les conduisit enchaînés à Jérusalem | conduisît | 55 | « conduisît » p. 53 |
+| 11 | Seigneur que voulez-vous que je fasse ? | Seigneur, que | 55 | ponctuation ; latin *Dómine, quid* |
+| 12 | était prédit ce qui arrive en Paul | arriva | 57 | latin *cóntigit* ; peut être un présent voulu |
+| 13 | aux prêtres pour être punis. (guillemet ouvert à « Saul, dit l'Écriture », jamais fermé) | punis. » | 58 | fin de la citation dans la leçon |
+| 14 | sous le règne de Marc Antoine | Marc Antonin | 65 | latin *Marco Antoníno* |
+| 15 | le dix des Calendes de Février | le six | 69 | latin *sexto Kaléndas* ; 27 janvier |
+
+Douteux : p. 45, « frappé de la hache » : un trait partiel au-dessus du *a* (accent ou tache) ; transcrit « hache », comme p. 46 ; p. 57, « le trône des douze » pour *thronum duodécimum*
+(le douzième) : peut être une traduction libre.
+
+**Latin à vérifier** (rien de changé). Différences entre le latin du livre et le latin livré (Divinum Officium), vues sur l'image :
+
+| Jour | Livre | Livré |
+|---|---|---|
+| 18 janvier, leçon V | *turbulentíssimæ profunditátis* | *turbullentíssimæ* |
+| 18 janvier, leçon VII | *quem se hómines esse dícerent ; et adjécit* | *ut adjécit* |
+| 18 janvier, leçon VII | *quid de se ipsi séntiant quærit* | *ipse* |
+| 18 janvier, leçon VIII | *sit in cælo ; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.* | la leçon finit à *sit in cælo !* |
+| 28 janvier, leçon VI | *Cujus festivitátem Alexánder séptimus die trigésima prima Januárii celebrári præcépit.* | *Ejus autem festum Alexánder séptimus ad univérsam exténdit Ecclésiam.* |
+| 29 janvier, leçon VI | *cœpítque statim miráculis claréscere* | *statis* |
+| 30 janvier, hymne de Vêpres | *sánguinis hóstium* | *hósticum* |
+
+Le français suit son latin. La fin de la leçon VIII du 18 janvier n'est donc pas donnée en français non plus (dit dans la `lecture`).

@@ -165,7 +165,14 @@ describe('coquilles du livre : soixante et onze corrigées à l’écran (accord
 		["qu'ils aient revêtus", "qu'ils soient revêtus", 'VII, 157'],
 		['fêtes pascales nous méritions', 'fêtes pascales, nous méritions', 'VII, 175']
 	];
-	const montre = JSON.stringify(heures);
+	/** Le français seul : les clés sont le latin (« non despérent », 21 janvier). */
+	const montre = Object.values(heures)
+		.flatMap((h) => [
+			...Object.values(h.lignes),
+			...Object.values(h.apres).flatMap((x) => Object.values(x)),
+			...h.strophes.map((x) => x.at(-1))
+		])
+		.join('\n');
 	const imprime = pieces.map((p) => p.fr).join('\n');
 	it.each(COQUILLES)('« %s » → « %s » (p. %s)', (a, b) => {
 		expect(montre).toContain(b);
