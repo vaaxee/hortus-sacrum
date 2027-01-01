@@ -916,8 +916,13 @@
     [
      "N.",
      "Praxède"
+    ],
+    [
+     "votre Martyre",
+     "votre Vierge"
     ]
-   ]
+   ],
+   "lecture": "« votre Martyre » à l'impression"
   },
   {
    "la_sha1": "1f6782b1a810",
@@ -930,8 +935,13 @@
     [
      "N.",
      "Marthe"
+    ],
+    [
+     "votre Martyre",
+     "votre Vierge"
     ]
-   ]
+   ],
+   "lecture": "« votre Martyre » à l'impression"
   },
   {
    "la_sha1": "b0648467d74e",
@@ -944,8 +954,13 @@
     [
      "N.",
      "Claire"
+    ],
+    [
+     "votre Martyre",
+     "votre Vierge"
     ]
-   ]
+   ],
+   "lecture": "« votre Martyre » à l'impression"
   },
   {
    "la_sha1": "14d855f346e1",
@@ -958,8 +973,13 @@
     [
      "N.",
      "Pudentienne"
+    ],
+    [
+     "votre Martyre",
+     "votre Vierge"
     ]
-   ]
+   ],
+   "lecture": "« votre Martyre » à l'impression"
   },
   {
    "la_sha1": "a2bb54f442a1",
@@ -972,8 +992,13 @@
     [
      "N.",
      "Pétronille"
+    ],
+    [
+     "votre Martyre",
+     "votre Vierge"
     ]
-   ]
+   ],
+   "lecture": "« votre Martyre » à l'impression"
   },
   {
    "la_sha1": "dec664f9c735",
@@ -1629,7 +1654,18 @@
    "la": "Confitébor tibi, Dómine, Rex, et collaudábo te Deum Salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne.",
    "heure": "laudes, tierce, vêpres",
    "fr": "Je vous célèbrerai, Seigneur mon Roi, et je vous louerai, ô Dieu, mon Sauveur. Je célèbrerai votre nom parce que vous vous êtes fait mon secours et mon protecteur, et que vous avez délivré mon corps de la perdition.",
-   "page": "[188]"
+   "page": "[188]",
+   "lecture": "« célèbrerai » à l'impression",
+   "a_l_ecran": [
+    [
+     "Je vous célèbrerai, Se",
+     "Je vous célébrerai, Se"
+    ],
+    [
+     "veur. Je célèbrerai votre",
+     "veur. Je célébrerai votre"
+    ]
+   ]
   },
   {
    "la_sha1": "bb3998660418",
@@ -3085,7 +3121,14 @@
    "la": "Sacraméntum reconcilatiónis nostræ, ante témpora ætérna dispósitum, nullæ implébant figúræ; quia nondum supervénerat Spíritus Sanctus in Vírginem nec virtus Altíssimi obumbráverat ei, ut, et intra intemeráta víscera, ædificánte sibi Sapiéntia domum, Verbum caro fíeret, et, forma Dei ac forma servi in unam conveniénte persónam, Creátor témporum nascerétur in témpore, et, per quem facta sunt ómnia, ipse inter ómnia gignerétur. Nisi enim novus homo, factus in similitúdinem carnis peccáti, nostram suscíperet vetustátem, et, consubstantiális Patri, consubstantiális esse dignarétur et matri, naturámque sibi nostram solus a peccáto liber uníret; sub jugo diáboli generáliter tenerétur humána captívas.",
    "heure": "matines",
    "fr": "Le sacrement de notre réconciliation, arrêté avant tous les siècles, nulle figure ne l'avait réalisé, parce que le Saint-Esprit n'était pas venu encore sur la Vierge et que la vertu du Très-Haut ne l'avait pas couverte de son ombre, pour que la Sagesse s'édifiant une demeure, le Verbe se fît chair, et que, la forme de Dieu et la forme de l'esclave se réunissant dans une seule personne, le Créateur des temps naquît dans le temps, et que celui par qui tout a été fait, fût lui-même engendré parmi toutes ces choses. Si, en effet, un homme nouveau, fait à la ressemblance de la chair du péché, n'avait assumé notre décrépitude, et, consubstantiel au Père, n'avait daigné être consubstantiel à sa mère et, seul libre du péché, ne se fût uni notre nature, l'humanité serait restée toute entière en captivité sous le joug du diable.",
-   "page": "[230]"
+   "page": "[230]",
+   "lecture": "« toute entière » à l'impression",
+   "a_l_ecran": [
+    [
+     "toute entière",
+     "tout entière"
+    ]
+   ]
   },
   {
    "la_sha1": "1ff139972209",

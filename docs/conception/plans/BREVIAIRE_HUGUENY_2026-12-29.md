@@ -172,7 +172,8 @@ Cinq choix soumis, réponse « Aaaaa » rapportée par la session principale le 
    l'a aussi (Commun des Évangélistes, p. [5]).
 2. **Temps pascal** : « alléluia » ajouté d'après la règle de la p. [3], au Commun seulement ; `temps-pascal.json`, calculé par
    `engine/office/hugueny_pascal.py`, 102 pièces marquées `regle`. L'essai le recalcule et compare.
-3. **Coquilles** : liste soumise d'abord ; affichées telles qu'imprimées jusqu'à l'accord, puis corrigées par `a_l_ecran`.
+3. **Coquilles** : liste soumise d'abord ; accord rapporté le 1er janvier 2027 (« 22 coquilles : tout corriger. »), corrigées par `a_l_ecran` :
+   21 sur 22 (le signe final de « roi de gloire » n'est pas certain), 26 pièces, tableau avant/après dans l'audit.
 4. **Affichage** : un fichier par heure, chargé à l'ouverture du français ; rien de plus au premier chargement.
 5. **Propres** : ensuite, à partir du Carême, une PR par lot.
 
