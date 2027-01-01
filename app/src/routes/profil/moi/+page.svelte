@@ -31,6 +31,7 @@
 				titre: 'Mes consécrations',
 				note: nombre(consecrations, 'consécration', 'consécrations', 'à Jésus par Marie, cordon, scapulaire…')
 			},
+			{ href: '/jardin', titre: 'Mon jardin', note: 'la consécration de Montfort, d’année en année' },
 			{ href: '/profil/moi/reponses', titre: 'Vos réponses', note: 'ce que vous portez, ce que vous voulez' },
 			{ href: '/profil/moi/temperament', titre: 'Mon tempérament', note: dominante ? NOMS[dominante].toLowerCase() : 'non indiqué' }
 		]}

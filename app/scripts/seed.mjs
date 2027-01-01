@@ -23,6 +23,9 @@ writeFileSync(join(cible, 'prieres', 'sources-manifeste.json'), JSON.stringify(m
 compact(join(racine, 'data', 'prieres', 'indulgences.json'), join(cible, 'prieres', 'indulgences.json'));
 // roues symboliques (engine/roues/construire.py)
 compact(join(racine, 'data', 'roues.json'), join(cible, 'roues.json'));
+// partitions de chant grégorien (engine/chant/construire.py ; app/src/lib/chant.ts)
+mkdirSync(join(cible, 'chant'), { recursive: true });
+compact(join(racine, 'data', 'chant', 'chant.json'), join(cible, 'chant', 'chant.json'));
 // programme unique de la journée (SPEC § 11 ; app/src/lib/programme)
 mkdirSync(join(cible, 'programme'), { recursive: true });
 compact(join(racine, 'data', 'programme', 'programme.json'), join(cible, 'programme', 'programme.json'));
@@ -37,6 +40,8 @@ compact(join(racine, 'data', 'programme', 'dimensions.json'), join(cible, 'progr
 compact(join(racine, 'data', 'programme', 'cycles.json'), join(cible, 'programme', 'cycles.json'));
 // cartes de communion : renvois vers les textes livrés (app/src/lib/communion.ts)
 compact(join(racine, 'data', 'programme', 'communion.json'), join(cible, 'programme', 'communion.json'));
+// « Mon jardin » : renvois vers les lectures du premier tour (app/src/routes/jardin)
+compact(join(racine, 'data', 'programme', 'jardin.json'), join(cible, 'programme', 'jardin.json'));
 // illustrations anciennes (engine/illustrations/construire.py ; app/src/lib/illustrations.ts)
 compact(join(racine, 'data', 'programme', 'illustrations.json'), join(cible, 'programme', 'illustrations.json'));
 // habit propre des grandes fêtes (maquette ; app/src/lib/habits.ts)
