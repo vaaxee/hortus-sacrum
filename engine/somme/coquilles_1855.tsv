@@ -1,0 +1,282 @@
+# Somme théologique (Lachat, Vivès) : fautes d'impression évidentes de l'édition de 1880, corrigées d'après l'exemplaire de 1855.
+# Chaque ligne vue sur l'image des deux. « $ » : fin d'alinéa ; « ^ » : début d'alinéa. Voir coquilles.py.
+# « lecture » en sixième colonne : 1880 imprime déjà la seconde forme ; la faute était dans notre transcription.
+# tome	page du scan de 1880	question	forme de 1880	forme de 1855
+1	6	1	Ici se présente dix	Ici se présentent dix
+1	22	1	cette sience parle	cette science parle
+1	24	1	les signes est les chcses, les	les signes et les choses, les
+1	25	1	l’évidence. Donc la théologie n’est par argumentative	l’évidence. Donc la théologie n’est pas argumentative
+1	33	1	renferme-t-elle pluieurs sens	renferme-t-elle plusieurs sens
+1	35	1	rien de néccessaire à	rien de nécessaire à
+1	38	2	^L’existence de Dieu est-elle connue par elle-même.$	^L’existence de Dieu est-elle connue par elle-même?$
+1	39	2	Mais on peut, comme Aristote	Mais on ne peut, comme Aristote
+1	44	2	qui n’en saisissent par la démonstration	qui n’en saisissent pas la démonstration
+1	50	3	les choses semblabes.	les choses semblables.
+1	51	3	tes regards pour-roient-ils	tes regards pourroient-ils	lecture
+1	52	3	Seigneur est débout pour	Seigneur est debout pour
+1	54	3	un corps ne ment point	un corps ne meut point	lecture
+1	57	3	contre son peuple. « Donc	contre son peuple. » Donc
+1	63	3	2. Nous pouvons savoir	2° Nous pouvons savoir
+1	64	3	son essence uneautre.	son essence une autre.
+1	64	3	sa nature, ou pour une cause étrangère	sa nature, ou par une cause étrangère
+1	65	3	ainsi qu’on attribue pas la raison à tel ou tel animal qui en est	ainsi qu’on n’attribue pas la raison à tel ou tel animal qui en est
+1	83	4	indéterminément,..; il est l’être de tout ce qui existe.$	indéterminément....; il est l’être de tout ce qui existe. »$
+1	85	4	notre ressemblance; « et Jean	notre ressemblance; » et Jean
+1	86	4	ressemblance est impartaite.	ressemblance est imparfaite.
+1	88	5	5° La nature du bon consiste-elle dans	5° La nature du bon consiste-t-elle dans
+1	88	5	Le bon différe-t-il de	Le bon diffère-t-il de	lecture
+1	90	5	appeler les choses être simplement	appeler les choses êtres simplement
+1	97	5	elle n’en apas moins	elle n’en a pas moins
+1	97	5	3° Les mathématiques pures	4° Les mathématiques pures
+1	98	5	renferme, encoreune fois	renferme, encore une fois
+1	98	5	Dans sa succession des causes	Dans la succession des causes
+1	99	5	enfin paroit le bien	enfin paroît le bien	lecture
+1	99	5	n’empêche pasqueces deux	n’empêche pas que ces deux
+1	99	5	donc pas celuiqui a	donc pas celui qui a
+1	99	5	Dieu nous acréés, parce qu’il est bon, » ces paroles ont trait à la	Dieu nous a créés, parce qu’il est bon, » ces paroles ont trait à la
+1	100	5	^La nature du bon consiste-elle dans le mode, l’espèce et l’ordre$	^La nature du bon consiste-t-elle dans le mode, l’espèce et l’ordre?$
+1	100	5	l’espèce etle poids	l’espèce et le poids
+1	101	5	éminemment, il y beaucoup	éminemment, il y a beaucoup
+1	101	5	où elles son imparfaitement	où elles sont imparfaitement
+1	103	5	ne doit point parler autrement de l’espèce et del’ordre	ne doit point parler autrement de l’espèce et de l’ordre
+1	103	5	Cependant on peu dire le mode, mauvais, l’espèce	Cependant on peut dire le mode mauvais, l’espèce
+1	107	6	^Le bien est ce que toutes	^2° Le bien est ce que toutes
+1	108	6	lui attribue-t il la	lui attribue-t-il la
+1	109	6	^Dieu est il-le souverain	^Dieu est-il le souverain
+1	110	6	De la Trin., I. 2 :	De la Trin., I, 2 :
+1	111	6	^Dieu seul est-il-bon par	^Dieu seul est-il bon par
+1	112	6	qui ne soient essentiellement bonnes	qui ne soient pas essentiellement bonnes
+1	119	7	D’un autre coté, la	D’un autre côté, la
+1	121	7	arguments : 2° Un être créé	arguments : 1° Un être créé
+1	123	7	est contraire a la division	est contraire à la division
+1	126	7	^Le mouvement et le temps ne sont	^4° Le mouvement et le temps ne sont
+1	145	9	ont enseigué que	ont enseigné que
+1	148	9	car de même, qu’il pouvoit	car de même qu’il pouvoit
+1	148	9	dont la nonexistence n’entraîne	dont la non-existence n’entraîne	lecture
+1	153	10	lui atribuer le	lui attribuer le
+1	156	10	point successsif, mais	point successif, mais
+1	157	10	^5° L’éternité est une mesure	^3° L’éternité est une mesure
+1	159	10	de l’éternité, « cela signifie	de l’éternité, » cela signifie
+1	161	10	à l’éternié de Dieu	à l’éternité de Dieu
+1	162	10	^L’éternité diffère-telle du	^L’éternité diffère-t-elle du
+1	164	10	3. Comme l’éternité	3° Comme l’éternité
+1	165	10	que » Dieu meut	que « Dieu meut
+1	177	11	le un synonyme de l’être est opposé ou multiple par privation, comme l’indivis l’est	le un synonyme de l’être est opposé au multiple par privation, comme l’indivis l’est
+1	181	11	non-seulemnt l’infinie	non-seulement l’infinie
+1	182	11	la négation n’admet pas ni le plus ni le moins. Donc Dieu n’est plus un	la négation n’admet ni le plus ni le moins. Donc Dieu n’est pas plus un
+1	183	11	et souveraincment indivisée	et souverainement indivisée	lecture
+1	184	12	Dieu par esence voient-ils les	Dieu par essence voient-ils les
+1	191	12	l’argument, de la connoisance que nous avons	l’argument, de la connoissance que nous avons
+1	191	12	bienheureux veront les	bienheureux verront les
+1	203	12	de même afin, que vous	de même, afin que vous
+1	203	12	pour cela qui’l dit à	pour cela qu’il dit à
+1	205	12	cette lumière. créée	cette lumière, créée
+1	206	12	infiniment, de a même manière qu’il	infiniment, de la même manière qu’il
+1	219	12	Dieu, parce nous recevons	Dieu, parce que nous recevons
+1	220	12	est manisfesté en	est manifesté en
+1	220	12	été manisfesté aux	été manifesté aux
+1	221	12	Je réponds arguments : 1° La	Je réponds aux arguments : 1° La
+1	227	13	noms absraits pour	noms abstraits pour
+1	229	13	exprimée par les noms que nous lui donnons. »$	exprimée par les noms que nous lui donnons.$
+1	232	13	le représentent;) mais	le représentent); mais
+1	241	13	sous le point vue qui	sous le point de vue qui
+1	245	13	créatures réçoivent de	créatures reçoivent de
+1	248	13	forment une semblable; car	forment une semblable; » car
+1	249	13	de choses Ainsi la	de choses. Ainsi la
+1	253	13	la Foi, orth., I,	la Foi orth., I,
+1	258	13	on l’emploi pour	on l’emploie pour
+1	263	13	envoyé vers vous.$	envoyé vers vous. »$
+1	271	13	le faux. « Autre est	le faux. » Autre est
+1	277	14	rapport. « Pourquoi	rapport. » Pourquoi
+1	281	14	Trin., VII : » Etre, pour	Trin., VII : « Etre, pour
+1	299	14	la privation » Or	la privation. » Or
+1	302	14	Prov. XVI, 2; « Toutes	Prov. XVI, 2 : « Toutes
+1	306	14	cependant les ètres qui ont	cependant les êtres qui ont
+1	306	14	Mais quelques uns disent	Mais quelques-uns disent
+1	307	14	des autres Enfin	des autres. Enfin
+1	307	14	composé de parties.	composée de parties.
+1	307	14	par partie Or il	par partie. Or il
+1	308	14	effets nécessaires Or la	effets nécessaires. Or la
+1	311	14	les connoit encore	les connoît encore
+1	312	14	prochaine. « Cette solution n’en	prochaine. Cette solution n’en
+1	313	14	la suivent Malgré cela,	la suivent. Malgré cela,
+1	314	14	noir, « est fausse de	noir, » est fausse de
+1	314	14	énonciation : » Le corbeau noir	énonciation : « Le corbeau noir
+1	317	14	plus naitre. Donc	plus naître. Donc
+1	317	14	aux choses crées, comme	aux choses créées, comme
+1	318	14	faudroit qu’il vint à connoître	faudroit qu’il vînt à connoître
+1	326	15	4° D une autre part,	4° D’une autre part,
+1	328	15	46, les types du tout ce qu’il	46, les types de tout ce qu’il
+1	328	15	ne detruit-elle pas	ne détruit-elle pas
+1	334	16	cette définition : » Le vrai est ce	cette définition : « Le vrai est ce
+1	340	16	toujours ctete dernière	toujours cette dernière
+1	341	16	Le non être n’est	Le non-être n’est
+1	343	16	et l’intelligenee se	et l’intelligence se
+1	344	16	vérité comsidérée comme	vérité considérée comme
+1	345	16	arguments : 1 Bien que Dieu	arguments : 1° Bien que Dieu
+1	346	16	De Trin, XIV., 8 :	De Trin., XIV, 8 :
+1	348	16	même la vérite divine enfante	même la vérité divine enfante
+1	348	16	face de l homme produit	face de l’homme produit
+1	349	16	créée : dor la vérité	créée : donc la vérité
+1	349	16	seroit un jour Or les propositions	seroit un jour. Or les propositions
+1	351	16	à l’instan même. Pourquoi	à l’instant même. Pourquoi
+1	351	16	rendoit futures Eh bien,	rendoit futures. Eh bien,
+1	351	16	vérité fût il n’étoit	vérité fût, il n’étoit
+1	351	16	De lib. Arb, II, 12	De lib. Arb., II, 12
+1	354	16	ensuite une verité de signification,	ensuite une vérité de signification,
+1	355	17	apparences Donc	apparences. Donc
+1	355	17	ver. Rel., XXXIV; « Tout	ver. Rel., XXXIV : « Tout
+1	357	17	ce passage Ps. IV,	ce passage, Ps. IV,
+1	358	17	vérité, disje, et	vérité, dis-je, et
+1	358	17	II, 6 : » Ces objets-là	II, 6 : « Ces objets-là
+1	361	17	donc rompés par	donc trompés par
+1	361	17	qui n’exsistent pas,	qui n’existent pas,
+1	362	17	peut done errer	peut donc errer
+1	364	17	ne perçoit rien$	ne perçoit rien.$
+1	377	18	cas. Vainenent remarqueroit-on	cas. Vainement remarqueroit-on
+1	377	18	l’agent moteur Puis donc	l’agent moteur. Puis donc
+1	378	18	Augustin dit De ver. Rel.,	Augustin dit, De ver. Rel.,
+1	379	18	comme connoisance est	comme connoissance est
+1	381	19	2° Dieu veut il autre chose	2° Dieu veut-il autre chose
+1	394	19	son essence. il s’ensuit	son essence, il s’ensuit
+1	400	19	veut antécédemmeut n’arrive	veut antécédemment n’arrive
+1	403	19	qui prévoquoit mes	qui provoquoit mes
+1	404	19	aux arguments : La parole	aux arguments : 1° La parole
+1	415	19	lorsque nons lui	lorsque nous lui
+1	417	19	et promet d’opérer	et permet d’opérer
+1	417	19	^L’opération et la permission se	^3° L’opération et la permission se
+1	418	19	agit directement on indirectement	agit directement ou indirectement
+1	419	19	diverses maniéres qu’on	diverses manières qu’on
+1	425	20	sa volonté Sous ce	sa volonté. Sous ce
+1	428	20	Et nons-mêmes, comment	Et nous-mêmes, comment
+1	428	20	3 On n’a d’amitié	3° On n’a d’amitié
+1	429	20	chose qu’une a son	chose qu’une autre a son
+1	431	20	lisons, Hébr, II,	lisons, Hébr., II,
+1	431	20	n’a point prit la	n’a point pris la
+1	432	20	de pénitenee. »	de pénitence. »
+1	433	20	bien; e’est qu’il	bien; c’est qu’il
+1	434	20	que Jésus Christ aimoit	que Jésus-Christ aimoit
+1	435	20	les esprits, disent	les esprits, » disent
+1	435	20	pénitence. Cepcndant il	pénitence. Cependant il
+1	435	20	XVI, 2, ct non pas le	XVI, 2, et non pas le
+1	435	20	relève ordiuairement de	relève ordinairement de
+1	437	21	aime la justice.$	aime la justice. »$
+1	440	21	les créatures Le premier	les créatures. Le premier
+1	441	21	le meritent; quand	le méritent; quand
+1	445	21	a donné. « On voit	a donné. » On voit
+1	445	21	les aecorde pour	les accorde pour
+1	445	21	la misércorde, loin	la miséricorde, loin
+1	445	21	il les livres gratuitement,	il les livre gratuitement,
+1	446	21	attribue la conversation des Juifs	attribue la conversion des Juifs
+1	447	21	la misércorde se	la miséricorde se
+1	447	21	œuvres. D abord il	œuvres. D’abord il
+1	448	21	les unes des autres.	les unes que les autres.
+1	448	21	1° Si l on attribue	1° Si l’on attribue
+1	448	21	doit des mais à	doit des mains à
+1	449	21	celles des païens,	celle des païens,
+1	449	21	Madeleine, Luc, VII 47 : «	Madeleine, Luc, VII, 47 : «
+1	450	22	que l’Étre infiniment	que l’Etre infiniment
+1	450	22	qui concernant tout	qui concernent tout
+1	451	22	votre providence.$	votre providence. »$
+1	451	22	la Sagesse XIV, 3	la Sagesse, XIV, 3
+1	452	22	là précisement ce	là précisément ce
+1	455	22	dit, Ethic, VI, 9	dit, Ethic., VI, 9
+1	455	22	cœur. « Donc toutes	cœur. » Donc toutes
+1	455	22	13 : » Je les ai	13 : « Je les ai
+1	461	22	XXIV, 11 « Celui-là	XXIV, 11 : « Celui-là
+1	461	22	lui-même, qu’il l’a créé par	lui-même, qui l’a créé par
+1	464	22	Donc la providence rend nécessaire les choses qu’elle préordonne.	Donc la providence rend nécessaires les choses qu’elle préordonne.
+1	464	22	des hommes. « Donc	des hommes. » Donc
+1	465	22	Je répond aux arguments : 1° Non-seulement	Je réponds aux arguments : 1° Non-seulement
+1	467	23	De orth. fid, II, 30	De orth. fid., II, 30
+1	467	23	saints peuvent-elle contribuer	saints peuvent-elles contribuer
+1	469	23	la préexistance de	la préexistence de
+1	469	23	Je répond aux arguments : 1° Prédéterminer,	Je réponds aux arguments : 1° Prédéterminer,
+1	470	23	physique. Le saint docteur dans	physique. Le saint docteur dit dans
+1	473	23	prédestinée, mais Dieu qui	prédestinée, mais dans Dieu qui
+1	476	23	perte éternelle Mais on	perte éternelle. Mais on
+1	480	23	sa fin Et lorsqu’on	sa fin. Et lorsqu’on
+1	482	23	14 : » Y a-t-il en	14 : « Y a-t-il en
+1	482	23	les répouve d’après	les réprouve d’après
+1	485	23	le drenier, s’est	le dernier, s’est
+1	486	23	la prépestination sous	la prédestination sous
+1	487	23	général, la predestination a pour	général, la prédestination a pour
+1	488	23	pas celui-la. »	pas celui-là. »
+1	488	23	dit, Tract XXVI :	dit, Tract. XXVI :
+1	489	23	prédestination etoit certaine,	prédestination étoit certaine,
+1	489	23	saint Matthieu. XX, 14	saint Matthieu, XX, 14
+1	490	23	détruisant la liberte de l’homme.	détruisant la liberté de l’homme.
+1	490	23	lesquelles sont	lesquels sont
+1	492	23	quand on concidère la chose	quand on considère la chose
+1	492	23	le nombre des prédestines n’est pas certain.	le nombre des prédestinés n’est pas certain.
+1	492	23	^Le nombre des prédestinés est il certain?	^Le nombre des prédestinés est-il certain?
+1	493	23	conseils éternels,$	conseils éternels.$
+1	493	23	et gratiâ, XIII, : « Le	et gratiâ, XIII : « Le
+1	495	23	des reprouvés :	des réprouvés :
+1	496	23	en est peut qui aient	en est peu qui aient
+1	503	23	est dit, Rom., XI, 34 : » Qui	est dit, Rom., XI, 34 : « Qui
+1	504	24	32 : » Tout cela	32 : « Tout cela
+1	506	24	les répouvés de	les réprouvés de
+1	507	24	ne regarde t-il que	ne regarde-t-il que
+1	508	24	Je réponds aux auguments : 1° La	Je réponds aux arguments : 1° La
+1	509	24	13 : » Le livre de	13 : « Le livre de
+1	511	24	varier elle même.	varier elle-même.
+1	511	24	de nouvau selon	de nouveau selon
+1	512	25	La puissauce est	La puissance est
+1	512	25	Apres avoir parlé	Après avoir parlé
+1	516	25	Aristote approuve que,	Aristote prouve que,
+1	520	25	Dieu à convaincu	Dieu a convaincu
+1	520	25	Il l’a convaincu de	Il l’a convaincue de
+1	523	25	un antécédant et	un antécédent et
+1	525	25	par soi, même rendre	par soi, comme rendre
+1	525	25	par accident Mais que	par accident. Mais que
+1	526	25	2 De même que Dieu	2° De même que Dieu
+1	526	25	vraies. « Et le	vraies. » Et le
+1	527	25	seroit ni bon convenable aux	seroit ni bon ni convenable aux
+1	527	25	ce qu’il est bon	ce qui est bon
+1	528	25	qu’il ne fait pas$	qu’il ne fait pas.$
+1	529	25	l’une ou l’autre;	l’une de l’autre;
+1	530	25	est surbordonnée à	est subordonnée à
+1	530	25	proposition est fause; car elle	proposition est fausse; car elle
+1	531	25	X : » Les choses sont	X : « Les choses sont
+1	532	25	Vierge Marie es exaltée	Vierge Marie est exaltée
+1	534	25	susbstantivement,	substantivement,
+1	539	26	son iutelligence. Or	son intelligence. Or
+1	540	26	tandis qu elle est	tandis qu’elle est
+2	10	27	a-t-il processionem Dieu? 2°	a-t-il procession en Dieu? 2°
+2	11	27	qu’on puisse appeller génération? 3°	qu’on puisse appeler génération? 3°
+2	12	27	VIII, 42 : Je procède	VIII, 42 : « Je procède
+2	18	27	dite, i faut que	dite, il faut que
+2	22	27	bien-aimé, XVI, 16 :	bien-aimé, XIV, 16 :
+2	26	27	personnes divines Voilà comment	personnes divines. Voilà comment
+2	29	28	dit, De Trin, IV	dit, De Trin., IV
+2	37	28	extrême opposé Il est	extrême opposé. Il est
+2	42	28	4° Légalité, la	4° L’égalité, la
+2	42	28	^Les relations réelles sont déterminées	^2° Les relations réelles sont déterminées
+2	43	28	l’autre, s’avoir :	l’autre, savoir :
+2	49	29	Donc l ne falloit pas	Donc il ne falloit pas
+2	49	29	donnée précédement est	donnée précédemment est
+2	52	29	^La personne est-telle la	^La personne est-elle la
+2	54	29	substances individuelle;	substance individuelle;
+2	61	29	il n’y point de	il n’y a point de
+2	65	29	individu. Quest-ce donc	individu. Qu’est-ce donc
+2	66	29	ciel? » Trois personnes.	ciel? Trois personnes. »
+2	66	29	demande : « Quest-ce que l’homme?	demande : « Qu’est-ce que l’homme?
+2	66	29	la question : Quest-ce	la question : Qu’est-ce
+2	69	30	sorte qn’elles ne	sorte qu’elles ne
+2	69	30	« trois personnes; car	« trois personnes; » car
+2	69	30	se distingnent point	se distinguent point
+2	81	30	pas suffisament la	pas suffisamment la
+2	81	30	la quantité Cette sorte	la quantité. Cette sorte
+2	81	30	on l’aplique, la	on l’applique, la
+2	82	30	en Dieu. tandis qu’il	en Dieu, tandis qu’il
+2	82	30	Saint-Esprit 1°	Saint-Esprit. 1°
+2	88	31	pluralité de personne en	pluralité de personnes en
+2	88	31	nature divine Donc il	nature divine. Donc il
+2	89	31	ordre social Or le	ordre social. Or le
+2	89	31	inégale. Il n y a	inégale. Il n’y a
+2	95	31	» de mêmr nous pouvons	» de même nous pouvons
+2	95	31	sage. » Oe l’évêque d’Hippone	sage. » Or l’évêque d’Hippone
+2	99	31	peut ces remplacer par	peut les remplacer par
+2	100	31	mettre un aute mot à	mettre un autre mot à
+2	223	39	concrets peuvent-ils se dire de la personne$	concrets peuvent-ils se dire de la personne?$

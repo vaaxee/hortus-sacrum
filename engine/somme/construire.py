@@ -11,6 +11,8 @@ Mise en forme (présentation seulement, aucun mot touché) : coupures de fin de 
 retirés (les notes de Lachat ne sont pas reprises) ; espaces normalisées autour de la ponctuation ; le paragraphe
 « (Conclusion. — …) », résumé ajouté par les éditeurs modernes et absent du latin léonin, n'est pas repris.
 
+Les fautes évidentes de 1880 sont corrigées d'après 1855 à la fin (coquilles.py, coquilles_1855.tsv).
+
 Usage : python3 -I construire.py <R.json> <corrections_fr.txt> <LA.json> <titres_la.json> <pages.json> <dossier data/somme>
 pages.json : {"1": [6, 36], "2": [37, 50]} : pages du scan de chaque question. Depuis la q. 14, chaque page est
 prise entière dans texte/NNN.txt (une ligne par ligne imprimée), sans corrections_fr.txt ; R.json peut être « - ». Un fichier qui ne contient que
@@ -22,6 +24,9 @@ import json
 import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import coquilles  # noqa: E402
 
 GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 'dessous', 'ci', 'là', 'unes', 'uns',
                'Christ', 'Esprit', 'Saint', 'dire'}
@@ -363,7 +368,13 @@ def main():
             'source': dict(source, **({'fr': SOURCES_1855[tome]} if int(q) >= 14 else {}), pages_fr=[p0 - decalage, p1 - decalage]),
             'revision': 1,
         }
-        json.dump(doc, open(f'{dest}/Ia-{int(q):02d}.json', 'w'), ensure_ascii=False, indent=1)
+        coquilles.corriger(doc, coquilles.table().get(int(q), []))
+        sortie = f'{dest}/Ia-{int(q):02d}.json'
+        if os.path.exists(sortie):  # la révision ne recule jamais ; elle avance si le contenu change
+            ancien = json.load(open(sortie, encoding='utf-8'))
+            doc['revision'] = ancien['revision']
+            doc['revision'] += doc != ancien
+        json.dump(doc, open(sortie, 'w'), ensure_ascii=False, indent=1)
         print(f'q. {q} : {len(articles)} articles')
     # questions non reconstruites cette fois : leurs entrées d'index sont gardées
     chemin = f'{dest}/index.json'
