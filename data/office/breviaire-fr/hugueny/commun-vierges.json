@@ -215,13 +215,6 @@
    "page": "[164]"
   },
   {
-   "la_sha1": "82cf57ef1afd",
-   "la": "Et qui flent, tamquam non flentes; et qui gaudent, tamquam non gaudéntes; et qui emunt, tamquam non possidéntes;",
-   "heure": "matines",
-   "fr": "et ceux qui ont de la joie, comme n'en ayant point, et ceux qui achètent, comme ne possédant point,",
-   "page": "[164]"
-  },
-  {
    "la_sha1": "31b074b554fd",
    "la": "Et qui utúntur hoc mundo, tamquam non utántur; prǽterit enim figúra hujus mundi.",
    "heure": "matines",
@@ -2241,14 +2234,6 @@
    "page": "[205]"
   },
   {
-   "la_sha1": "6589c31d4fdc",
-   "la": "Ab ætérno ordináta sum et ex antíquis, ántequam terra fíeret.",
-   "heure": "matines",
-   "fr": "Dès l'éternité j'ai été établie.",
-   "page": "[205]",
-   "note": "le livre abrège : il ne traduit pas « et ex antíquis, ántequam terra fíeret »"
-  },
-  {
    "la_sha1": "9547c463c5b4",
    "la": "Nondum erant abýssi, et ego jam concépta eram;",
    "heure": "matines",
@@ -3394,6 +3379,14 @@
   {
    "la": "Vírginis Proles, Opiféxque Matris,\nVirgo quem gessit, peperítque Virgo:\nVírginis festum cánimus beátæ,\nAccipe votum.",
    "raison": "« Pour une vierge non martyre », le livre répète la strophe de la martyre (« les triomphes obtenus / Par une illustre mort », p. [163]), qui ne rend pas ce latin : laissée sans français"
+  },
+  {
+   "la": "Et qui flent, tamquam non flentes; et qui gaudent, tamquam non gaudéntes; et qui emunt, tamquam non possidéntes;",
+   "raison": "le livre omet le premier membre, « Et qui flent, tamquam non flentes » (p. [164]) ; il donne : « et ceux qui ont de la joie, comme n'en ayant point, et ceux qui achètent, comme ne possédant point, »"
+  },
+  {
+   "la": "Ab ætérno ordináta sum et ex antíquis, ántequam terra fíeret.",
+   "raison": "le livre ne rend que « Dès l'éternité j'ai été établie. » (p. [205]) ; « et ex antíquis, ántequam terra fíeret » n'y est pas"
   }
  ]
 }

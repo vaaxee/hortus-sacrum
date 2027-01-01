@@ -157,5 +157,5 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
   branchement, il faudra décider s'il est remplacé par le nom.
 - Temps pascal : l'« alléluia » que le livre fait ajouter par une règle (p. [3]) sans l'imprimer n'est pas ajouté.
 - **Quatrième et dernier morceau** (pp. [162]-[232] et [289]-[291]), `commun-vierges.json` : vierges, saintes femmes, octave de la
-  Dédicace, fêtes et samedi de la Sainte Vierge, souverains pontifes, 468 pièces.
+  Dédicace, fêtes et samedi de la Sainte Vierge, souverains pontifes, 466 pièces.
 - **Lot 2 fini.** Avant les propres : nouveau point avec l'utilisateur. Rien n'est branché.
