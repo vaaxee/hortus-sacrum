@@ -301,3 +301,14 @@ peut-être « réssuscitons » (p. [79]). Deux répons sans étoile dans le livr
 **Confesseurs pontifes, docteurs, confesseurs non pontifes, abbés** (31 décembre 2026), `hugueny/commun-confesseurs.json`. Contre-lecture
 à part de 10 pages sur l'image (54 textes) : aucun écart de texte ; elle a fait voir un décalage d'une page après la page [140a], corrigé
 (les morceaux précédents ne sont pas touchés). Gardé tel qu'imprimé : « convoîté » (p. [157]).
+
+**Vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, souverains pontifes** (1er janvier 2027), `hugueny/commun-vierges.json`.
+Contre-lecture à part de 11 pages sur l'image (66 textes) : aucun écart. Gardés tels qu'imprimés : « Yahwéh » pour « Dóminum » dans
+une leçon (p. [183]), « Ezéchiel », « Moyse », « Au milieu de la nuit… * L'époux qui vient » sans « Voici » (p. [170] ; « Voici » est
+à la p. [187]). Non repris : la doxologie de l'hymne de Laudes de la Sainte Vierge, imprimée « au Père et au Fils » (p. [220]) ; la
+strophe « Pour une vierge non martyre », où le livre répète celle de la martyre (p. [163]) ; l'oraison coupée de la p. [289]. Les
+leçons du livre que l'année 2026-2027 ne dit pas (plusieurs mois du samedi, sermon de saint Jean Chrysostome) ne sont pas dans les données.
+
+**Garde-fou de longueur** (1er janvier 2027) passé sur tous les fichiers d'Hugueny : une seule coupure due à la transcription, l'homélie
+de la p. [22], complétée. Omissions du livre lui-même : signalées dans `note` (pp. [87], XXXII, CIV) ou dans `manquent` (pp. [22], [164],
+[205]).
