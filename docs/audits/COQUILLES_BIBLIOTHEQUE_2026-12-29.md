@@ -560,6 +560,11 @@ chaque écart sérieux vu sur l'image. Décisions : `decisions_tranche6.tsv`. To
 | jesus-souffrant-vendredi | 398 | Je veux, mourir | Je veux mourir |
 | jesus-souffrant-samedi | 402 | pour-moi | pour moi |
 | chemin-de-croix | 704 | et nous Vous bénissons | et nous vous bénissons |
+| jesus-souffrant-mardi | 384 | Devine maintenant, Christ | Devine maintenant, ô Christ |
+| jesus-souffrant-dimanche | 371 | iniquitates nostras attritus | iniquitates nostras : attritus |
+| jesus-souffrant-dimanche | 371 | vous offenser et vous | vous offenser, et vous |
+| jesus-souffrant-lundi | 379 | in faciem suam, *Matth.* | in faciem suam. *Matth.* |
+| jesus-souffrant-vendredi | 397 | ah ? regarde | ah ! regarde |
 
 **Gardé, car imprimé ainsi.** Saint Alphonse : « pour le remplir d'affection », « rendez moi », « Ah je le sais », « cinq *ave* », « coram
 tendente », les renvois « Matth. XXXII, 39 », « Matth. XXXVI, 67 », « II Joan. III, 16 », « Joan. XIII, 20 », « Joan. X, 70 », « XXVII, 42, », et le
@@ -567,7 +572,10 @@ chiffre 3 absent deux fois. Saint Bonaventure : « éternel immense », « parle
 des Anges ». Saint Jean Eudes : « à quelque prix que se soit », « Faudra t-il », « ma lumière venez mon amour », « Offrez vous », « l'Extrême
 Onction », « vraiement », « il vous assistent », « tout ces exercices », « Brûlez déchirez », et la dernière strophe de trois vers.
 
-**Signe douteux sur l'image, gardé** : « ah ? regarde » et « de blessures, un » (vue 397), « fait mourir, Ah ! » (vue 402), « vous en charger, » (vue 381).
+**Signe douteux sur l'image, gardé** : « de blessures, un » (vue 397), « fait mourir, Ah ! » (vue 402), « vous en charger, » (vue 381),
+« V, 14, » (vue 372, note) et « pro ipsis mortuus est, » (vue 373, note). Corrigé, mais probable seulement : « est triste » (vue 377), une tache ronde
+se voit sous la ligne. Trois autres lecteurs ont revu la table sur l'image et signalé les cinq dernières lignes, contrôlées ensuite. Le livre
+imprime « Christi uget nos » (vue 372, note) ; le texte livré portait déjà « urget ».
 
 ## Sans image : Petit bréviaire du Sacré-Cœur
 
