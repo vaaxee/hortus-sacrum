@@ -3,7 +3,9 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decouper, textesCites } from './lots.mjs';
+import { separer } from './martyrologe.mjs';
 import { parHeure } from './hugueny.mjs';
+import { tableDe } from './table-recueil.mjs';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const cible = join(racine, 'app', 'static', 'data');
@@ -74,9 +76,15 @@ mkdirSync(join(cible, 'ecriture'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'ecriture'))) {
 	if (f.endsWith('.json')) compact(join(racine, 'data', 'ecriture', f), join(cible, 'ecriture', f));
 }
-for (const f of readdirSync(join(racine, 'data', 'calendar'))) {
-	compact(join(racine, 'data', 'calendar', f), join(cible, 'calendar', f));
-}
+// calendrier : les années sans le martyrologe, et ses éloges par mois (scripts/martyrologe.mjs)
+const calendrier = separer(
+	Object.fromEntries(
+		readdirSync(join(racine, 'data', 'calendar')).map((f) => [f, JSON.parse(readFileSync(join(racine, 'data', 'calendar', f), 'utf-8'))])
+	)
+);
+for (const [f, jours] of Object.entries(calendrier.annees)) writeFileSync(join(cible, 'calendar', f), JSON.stringify(jours));
+mkdirSync(join(cible, 'calendar', 'martyrologe'), { recursive: true });
+for (const [m, x] of Object.entries(calendrier.mois)) writeFileSync(join(cible, 'calendar', 'martyrologe', `${m}.json`), JSON.stringify(x));
 // recueils de méditations et de lectures, découpés par jour (data/recueils/*.json)
 mkdirSync(join(cible, 'recueils'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'recueils'))) {
@@ -87,8 +95,7 @@ mkdirSync(join(cible, 'recueils', 'index'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'recueils'))) {
 	if (!f.endsWith('.json')) continue;
 	const r = JSON.parse(readFileSync(join(racine, 'data', 'recueils', f), 'utf-8'));
-	r.entrees = r.entrees.map(({ cle, titre, tome, page }) => ({ cle, titre, tome, page, corps: '' }));
-	writeFileSync(join(cible, 'recueils', 'index', f), JSON.stringify(r));
+	writeFileSync(join(cible, 'recueils', 'index', f), JSON.stringify(tableDe(r)));
 }
 // Guéranger : un index et un fichier par volume
 mkdirSync(join(cible, 'recueils', 'gueranger'), { recursive: true });
