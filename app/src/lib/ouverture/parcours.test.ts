@@ -7,9 +7,9 @@ import { dateValide } from '../dates-profil.ts';
 import { CALENDRIER, corps, PLAN, PROGRAMME } from '../programme/donnees-de-test.ts';
 import { journee } from '../programme/journee.ts';
 import type { ProfilReponses } from '../reponses.ts';
-import { contour, HAUTEUR, LARGEUR, segments } from './arche.ts';
-import { aReprendre, jamaisVu, TOTAL } from './etat.ts';
-import { changements, jourEtMois, neuvaineAvant, QUESTIONS, questionsPosees, reprise } from './parcours.ts';
+import { contour, decoupe, embrasure, HAUTEUR, LARGEUR, perce, rameaux } from './arche.ts';
+import { aReprendre, FINI, jamaisVu } from './etat.ts';
+import { changements, jourEtMois, neuvaineAvant, QUESTIONS, questionsPosees } from './parcours.ts';
 
 const LE = '2026-12-27T08:00:00.000Z';
 const profil = (reponses: Record<string, string>, reste: Partial<ProfilReponses> = {}): ProfilReponses => ({
@@ -22,9 +22,8 @@ const ILLUSTRATIONS = JSON.parse(readFileSync('../data/programme/illustrations.j
 };
 
 describe('les questions', () => {
-	it('sept rangs, dans l’ordre, sans trou ; le compteur des écrans dit le même nombre', () => {
-		expect(TOTAL).toBe(Math.max(...QUESTIONS.map((q) => q.numero)));
-		expect([...new Set(QUESTIONS.map((q) => q.numero))]).toEqual([1, 2, 3, 4, 5, 6, 7]);
+	it('six rangs, dans l’ordre, sans trou', () => {
+		expect([...new Set(QUESTIONS.map((q) => q.numero))]).toEqual([1, 2, 3, 4, 5, 6]);
 		expect(QUESTIONS.map((q) => q.numero)).toEqual([...QUESTIONS.map((q) => q.numero)].sort((a, b) => a - b));
 	});
 	it('chaque question montre une œuvre ancienne déjà livrée, en couleur, créditée', () => {
@@ -39,7 +38,7 @@ describe('les questions', () => {
 		const page = readFileSync('src/lib/VosReponses.svelte', 'utf8')
 			.replace(/&nbsp;/g, ' ')
 			.replace(/\s+/g, ' ');
-		for (const q of QUESTIONS.filter((x) => x.genre === 'choix' || x.genre === 'temps')) {
+		for (const q of QUESTIONS.filter((x) => x.genre === 'choix')) {
 			expect(page, q.id).toContain(q.titre.replace(/\u00a0/g, ' '));
 			for (const c of q.choix ?? []) expect(page, `${q.id} : ${c.nom}`).toContain(`>${c.nom}<`);
 		}
@@ -52,20 +51,13 @@ describe('les questions', () => {
 	});
 	it('la sous-question de l’Office ne paraît que pour un scapulaire imposé', () => {
 		const ids = (p?: ProfilReponses) => questionsPosees(p).map((q) => q.id);
-		expect(ids()).toEqual(['carmel', 'medaille', 'michel', 'cordon', 'bapteme', 'sacrements', 'temps']);
+		expect(ids()).toEqual(['carmel', 'medaille', 'michel', 'cordon', 'bapteme', 'sacrements']);
 		expect(ids(profil({ 'scapulaire-carmel': 'porte' }))).not.toContain('carmel-office');
 		expect(ids(profil({ 'scapulaire-carmel': 'impose' })).slice(0, 3)).toEqual(['carmel', 'carmel-office', 'medaille']);
 	});
 });
 
 describe('reprise', () => {
-	it('on reprend à la première question non passée ; tout passé, à « Votre journée »', () => {
-		expect(reprise(undefined)?.id).toBe('carmel');
-		expect(reprise(profil({}, { vu: true, etape: 4 }))?.id).toBe('bapteme');
-		// la sous-question a le rang de sa question : passée avec elle
-		expect(reprise(profil({ 'scapulaire-carmel': 'impose' }, { vu: true, etape: 1 }))?.id).toBe('medaille');
-		expect(reprise(profil({}, { vu: true, etape: TOTAL }))).toBeUndefined();
-	});
 	it('le parcours ne s’ouvre de lui-même que si rien n’a été dit ni remis ; il se propose tant qu’il n’est pas fini', () => {
 		expect(jamaisVu(undefined)).toBe(true);
 		expect(jamaisVu(profil({}))).toBe(true);
@@ -78,7 +70,7 @@ describe('reprise', () => {
 		expect(aReprendre(profil({ 'cordon-saint-joseph': 'non' }))).toBe(false);
 		expect(aReprendre(profil({}, { vu: true }))).toBe(true);
 		expect(aReprendre(profil({}, { vu: true, etape: 4 }))).toBe(true);
-		expect(aReprendre(profil({}, { vu: true, etape: TOTAL }))).toBe(false);
+		expect(aReprendre(profil({}, { vu: true, etape: FINI }))).toBe(false);
 	});
 });
 
@@ -160,16 +152,34 @@ describe('dates', () => {
 	});
 });
 
-describe('l’arche : un segment par question', () => {
-	it.each(['cintre', 'portique'] as const)('%s : sept segments bout à bout, du pied gauche au pied droit, toujours les mêmes', (forme) => {
-		const s = segments(forme, TOTAL, 18);
-		expect(s).toHaveLength(TOTAL);
-		expect(s[0].depart).toMatchObject({ x: 3, y: HAUTEUR });
-		const fin = (d: string) => d.split('L').at(-1)!;
-		for (let i = 1; i < s.length; i++) expect(s[i].d.slice(1).split('L')[0], `segment ${i}`).toBe(fin(s[i - 1].d));
-		expect(fin(s.at(-1)!.d)).toBe(`${LARGEUR - 3} ${HAUTEUR}`);
-		for (const x of s) expect(x.attaches.length).toBeGreaterThan(0);
-		expect(segments(forme, TOTAL, 18)).toEqual(s);
+describe('l’arche', () => {
+	const FORMES = ['cintre', 'portique'] as const;
+	it.each(FORMES)('%s : les rameaux montent des deux pieds et se rejoignent à la clef, toujours les mêmes', (forme) => {
+		const r = rameaux(forme, 19, 18);
+		// dix-neuf prières : un vingtième rameau vient avec la croix, les deux côtés se répondent
+		expect(r).toHaveLength(20);
+		expect(r[0].depart).toMatchObject({ x: 3, y: HAUTEUR });
+		expect(r[1].depart.x).toBeCloseTo(LARGEUR - 3);
+		expect(r[1].depart.y).toBeCloseTo(HAUTEUR);
+		const points = (d: string) => d.slice(1).split('L');
+		for (let i = 2; i < r.length; i++) expect(points(r[i].d)[0], `rameau ${i}`).toBe(points(r[i - 2].d).at(-1));
+		const [g, d] = r.slice(-2).map((x) => points(x.d).at(-1)!.split(' ').map(Number));
+		expect(Math.hypot(g[0] - d[0], g[1] - d[1])).toBeLessThan(1);
+		expect(g[0]).toBeCloseTo(LARGEUR / 2, 0);
+		expect(rameaux(forme, 19, 18)).toEqual(r);
 		expect(contour(forme)).toMatch(/^M3 118/);
+	});
+	it.each(FORMES)('%s : l’embrasure tient dans sa boîte, pieds en bas, symétrique', (forme) => {
+		const p = embrasure(forme);
+		for (const v of p.flat()) expect(v).toBeGreaterThanOrEqual(-0.001);
+		for (const v of p.flat()) expect(v).toBeLessThanOrEqual(1.001);
+		expect(p[0]).toEqual([0, 1]);
+		expect(p.at(-1)![0]).toBeCloseTo(1);
+		expect(Math.min(...p.map(([, y]) => y))).toBeCloseTo(0);
+		expect(decoupe(forme)).toMatch(/^polygon\(0% 100%,/);
+	});
+	it('l’ouverture garde le même nombre de points, d’une échelle à l’autre', () => {
+		const t = (e: number) => perce('cintre', { x: 100, y: 60, l: 160, h: 200 }, { l: 390, h: 844 }, e).split(',').length;
+		expect(t(1)).toBe(t(9));
 	});
 });
