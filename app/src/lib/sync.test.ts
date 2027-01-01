@@ -324,7 +324,9 @@ describe('réinstallation', () => {
 			{ cle: 'couronnes-vues', valeur: ['k1'] },
 			{ cle: 'communion-intentions', valeur: ['Une intention'] },
 			{ cle: 'recueils-masques', valeur: ['z'] },
-			{ cle: 'marque-somme', valeur: { ref: 'I, 1', date: '2027-01-10' } }
+			{ cle: 'marque-somme', valeur: { ref: 'I, 1', date: '2027-01-10' } },
+			{ cle: 'marque-livres', valeur: { imitation: { cle: 'I-2', le: '2027-01-10T08:00:00.000Z' } } },
+			{ cle: 'passage-livre', valeur: { livre: 'imitation', depuis: '2027-01-10' } }
 		]);
 		a.stockage.setItem('hs-theme', 'nuit');
 		a.stockage.setItem('hs-da', 'grecque');
@@ -355,7 +357,7 @@ describe('réinstallation', () => {
 			).toEqual((await a.db.table(t).toArray()).map((o) => ({ ...o, ...(typeof o.id === 'number' ? { id: 0 } : {}) })));
 		// les rappels sont à réactiver sur cet appareil, avec les mêmes heures
 		expect((await b.db.meta.get('rappels'))?.valeur).toEqual({ matin: '05:45' });
-		for (const k of ['couronnes-vues', 'communion-intentions', 'recueils-masques', 'marque-somme'])
+		for (const k of ['couronnes-vues', 'communion-intentions', 'recueils-masques', 'marque-somme', 'marque-livres', 'passage-livre'])
 			expect(await b.db.meta.get(k)).toEqual(await a.db.meta.get(k));
 		expect(b.stockage.getItem('hs-theme')).toBe('nuit');
 		expect(b.stockage.getItem('hs-da')).toBe('grecque');
@@ -597,6 +599,106 @@ describe('données faites avant de se connecter', () => {
 		await b.fini();
 		await a.fini();
 		for (const x of [a, b]) expect(await lire(x)).toEqual({ cordon: 'oui', medaille: 'non', carmel: 'porte', michel: 'oui' });
+	});
+	it('les marque-pages de la bibliothèque se réunissent livre par livre', async () => {
+		const marque = (cle: string) => ({ cle, le: new Date().toISOString() });
+		const poser = async (x: Appareil, m: Record<string, { cle: string; le: string }>) => {
+			const avant = ((await x.db.meta.get('marque-livres'))?.valeur ?? {}) as object;
+			await x.db.meta.put({ cle: 'marque-livres', valeur: { ...avant, ...m } });
+		};
+		const a = await (await neuf()).connecter(U);
+		const b = await (await neuf()).connecter(U);
+		await poser(a, { imitation: marque('I-4') });
+		await plusTard();
+		await poser(b, { combat: marque('3') });
+		for (const x of [a, b, a]) await x.fini();
+		for (const x of [a, b])
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toMatchObject({ imitation: { cle: 'I-4' }, combat: { cle: '3' } });
+	});
+	it('un réglage nouveau : l’app mise à jour relit le compte avant d’y écrire', async () => {
+		const marque = (cle: string) => ({ cle, le: new Date().toISOString() });
+		const a = await (await neuf()).connecter(U);
+		// b garde une version d'avant, qui ne connaît pas les marque-pages
+		vi.doMock('./sync-reglages.ts', async (vrai) => {
+			const m = await vrai<typeof import('./sync-reglages.ts')>();
+			return { ...m, META_DU_COMPTE: m.META_DU_COMPTE.filter((k) => k !== 'marque-livres' && k !== 'passage-livre') };
+		});
+		const b = await (await neuf()).connecter(U);
+		vi.doUnmock('./sync-reglages.ts');
+		await a.poser().db.meta.bulkPut([
+			{ cle: 'marque-livres', valeur: { imitation: marque('III-5') } },
+			{ cle: 'passage-livre', valeur: { livre: 'imitation', depuis: '2027-01-10' } }
+		]);
+		await a.fini();
+		await plusTard();
+		await b.fini();
+		await b.cocher('x');
+		await b.fini();
+		expect(await b.db.meta.get('marque-livres')).toBeUndefined();
+		// des jours passent : le curseur de b dépasse ce que a avait écrit, même avec la minute relue d'office
+		await b.db.meta.put({ cle: `sync-curseur:${U}`, valeur: new Date(Date.now() + 3_600_000).toISOString() });
+		// mise à jour, et première écriture avant toute synchronisation
+		vi.stubGlobal('navigator', { onLine: false });
+		await b.ouvrir();
+		await b.db.meta.put({ cle: 'marque-livres', valeur: { combat: marque('3') } });
+		vi.stubGlobal('navigator', { onLine: true });
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b]) {
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toMatchObject({ imitation: { cle: 'III-5' }, combat: { cle: '3' } });
+			expect((await x.db.meta.get('passage-livre'))?.valeur).toMatchObject({ livre: 'imitation' });
+		}
+		// une seule relecture : la suivante repart du curseur
+		const lire = vi.spyOn(serveur, 'lire');
+		await b.fini(1);
+		expect(lire.mock.calls.every(([, depuis]) => Date.parse(depuis) > Date.parse('2001-01-01'))).toBe(true);
+	});
+	it('une page rouverte l’emporte sur une page plus ancienne d’un autre appareil', async () => {
+		const a = await (await neuf()).connecter(U);
+		const livresA = await import('./livres.ts');
+		const b = await neuf();
+		const livresB = await import('./livres.ts');
+		await a.poser();
+		await livresA.marquerPage('imitation', 'I-1', new Date('2027-01-01T08:00:00Z'));
+		await b.poser();
+		await livresB.marquerPage('imitation', 'I-9', new Date('2027-01-02T08:00:00Z'));
+		await a.poser();
+		await livresA.marquerPage('imitation', 'I-1', new Date('2027-01-03T08:00:00Z'));
+		await a.fini();
+		await b.connecter(U);
+		await a.fini();
+		for (const x of [a, b])
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toEqual({ imitation: { cle: 'I-1', le: '2027-01-03T08:00:00.000Z' } });
+	});
+	it('une page ouverte puis quittée aussitôt reste marquée', async () => {
+		const a = await neuf();
+		const { marquerPage } = await import('./livres.ts');
+		await marquerPage('imitation', 'I-2', new Date('2027-01-01T08:00:00Z'));
+		expect(a.stockage.getItem('marque-attente')).toBeNull();
+		// l'app est quittée avant qu'IndexedDB n'écrive : deux chapitres, dont aucun n'arrive en base
+		vi.spyOn(a.db, 'transaction').mockReturnValue(new Promise(() => undefined) as never);
+		void marquerPage('imitation', 'I-3', new Date('2027-01-01T08:05:00Z'));
+		void marquerPage('combat', '1', new Date('2027-01-01T08:06:00Z'));
+		const b = await a.ouvrir();
+		const livres = await import('./livres.ts');
+		expect(await livres.lireMarques()).toMatchObject({ imitation: { cle: 'I-3' }, combat: { cle: '1' } });
+		expect(b.stockage.getItem('marque-attente')).toBeNull();
+		// une attente plus ancienne que la base (autre appareil) ne la défait pas
+		b.stockage.setItem('marque-attente', JSON.stringify({ imitation: { cle: 'I-1', le: '2026-12-31T08:00:00.000Z' } }));
+		expect((await livres.lireMarques()).imitation.cle).toBe('I-3');
+	});
+	it('« fusionner » une sauvegarde réunit les marque-pages livre par livre', async () => {
+		const m = (cle: string, le: string) => ({ cle, le: `${le}T08:00:00.000Z` });
+		const a = await neuf();
+		await a.db.meta.put({ cle: 'marque-livres', valeur: { imitation: m('II-2', '2027-01-05'), combat: m('3', '2027-01-01') } });
+		const s = structuredClone(await a.base.exporter());
+		const b = await neuf();
+		await b.db.meta.put({ cle: 'marque-livres', valeur: { imitation: m('I-1', '2027-01-02'), combat: m('7', '2027-01-04') } });
+		await b.base.importer(s, 'fusionner');
+		expect((await b.db.meta.get('marque-livres'))?.valeur).toEqual({
+			imitation: m('II-2', '2027-01-05'),
+			combat: m('7', '2027-01-04')
+		});
 	});
 });
 

@@ -1,0 +1,19 @@
+{
+	"revision": 1,
+	"titre": "L’Imitation de Jésus-Christ",
+	"auteur": "Avec des réflexions tirées des Pères de l’Église, de Bossuet, Fénelon, Massillon et Bourdaloue",
+	"traducteur": "Traduction de l’abbé Dassance",
+	"source": {
+		"ouvrage": "L’Imitation de Jésus-Christ, traduction nouvelle de M. l’abbé Dassance",
+		"edition": "Paris, L. Curmer, 1837",
+		"url": "https://archive.org/details/limitationdejs00dass",
+		"approbation": "Dédiée à Monseigneur de Quélen, archevêque de Paris.",
+		"relecture": "Recopiée page par page sur l’image, contrôlée mot à mot contre trois lectures automatiques de deux exemplaires. Les fautes de l’imprimé sont gardées."
+	},
+	"parties": [
+		{ "code": "I", "titre": "Livre premier" },
+		{ "code": "II", "titre": "Livre second" },
+		{ "code": "III", "titre": "Livre troisième" },
+		{ "code": "IV", "titre": "Livre quatrième" }
+	]
+}

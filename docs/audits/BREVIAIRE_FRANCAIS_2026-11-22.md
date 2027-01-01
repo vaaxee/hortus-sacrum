@@ -352,7 +352,7 @@ tout corriger. » Vingt et une sont corrigées, et elles seules, soit 26 pièces
 | 12 | croyez-en la | croyez en la | [12] | latin *crédite in lucem* |
 | 13 | toute entière | tout entière | [17], [140], [230] | orthographe |
 | 14 | o très simple | ô très simple | LXXXVI | orthographe |
-| 15 | Fais nous | Fais-nous | 55 | trait d'union partout ailleurs |
+| 15 | Fais nous | Fais-nous | 55 | trait d'union ailleurs dans les propres ; l'Ordinaire (pp. CVIII, CX, 33) et le Psautier (p. 50) l'impriment aussi sans lui : hors de cet accord, non touchés |
 | 16 | délivrez nous | délivrez-nous | XCIII | orthographe |
 | 17 | Seigneur gardez sauf, le roi | Seigneur, gardez sauf le roi | XCIV | ponctuation |
 | 18 | Gardez, saufs, mon Dieu | Gardez saufs, mon Dieu | XCV | ponctuation |
@@ -371,10 +371,11 @@ venus au tirage (« souvenir. et », « facon », p. 102 ; « vigne. dont », p.
 pris p. 125 (« postérité ») et non p. 107, où le livre imprime « prospérité ». Syllabe répétée au bout d'une ligne
 (« re- / recommandons », p. 49) : non reprise, dite dans la `lecture` de la pièce.
 
-**Coquilles du Carême, à soumettre** (relevé du 1er janvier 2027, **rien de corrigé**). Retenues seulement si le latin du livre ou l'usage
-les rend certaines ; les treize le sont. Après accord : `a_l_ecran`, `fr` inchangé.
+**Coquilles du Carême : corrigé, accord du 1er janvier 2027** (« 19 coquilles du Carême et de la Passion : tout corriger. », rapporté par la
+session principale). Retenues seulement si le latin du livre ou l'usage les rend certaines ; les treize le sont. Forme juste dans
+`a_l_ecran`, `fr` inchangé.
 
-| N° | Imprimé | Proposé | Fasc., page | Raison |
+| N° | Imprimé | Montré | Fasc., page | Raison |
 |---|---|---|---|---|
 | 1 | tu hairas ton ennemi | haïras | V, 37 | usage |
 | 2 | ne pas hair les ennemis | haïr | V, 38 | usage |
@@ -397,12 +398,12 @@ autrement le dimanche des Rameaux (p. 108) a été ajouté. Lu autrement qu'impr
 (dit dans la `lecture`). Guillemets sans vis-à-vis pp. 102-105 : gardés. Non rendus par le livre, dits dans la `lecture` : *éripe me* (p. 65), *profíciunt et fáciunt
 fructum* (p. 127).
 
-**Coquilles de la Passion, à soumettre** (relevé du 1er janvier 2027, **rien de corrigé**). Après accord : `a_l_ecran`, `fr` inchangé.
+**Coquilles de la Passion : corrigé, accord du 1er janvier 2027** (même réponse). Forme juste dans `a_l_ecran`, `fr` inchangé.
 
-| N° | Imprimé | Proposé | Fasc., page | Raison |
+| N° | Imprimé | Montré | Fasc., page | Raison |
 |---|---|---|---|---|
 | 1 | à l'Église toute entière | tout entière | VI, 60 | usage ; déjà corrigé ailleurs (n° 13 des vingt-deux) |
-| 2 | Notre Seigneur Jésus Christ | Jésus-Christ | VI, 78 | trait d'union partout ailleurs |
+| 2 | Notre Seigneur Jésus Christ | Jésus-Christ | VI, 78 | trait d'union ailleurs dans les propres ; l'Ordinaire (pp. CVIII, CX, 33) et le Psautier (p. 50) l'impriment aussi sans lui : hors de cet accord, non touchés |
 | 3 | toux ceux qui croient | tous ceux | VI, 98 | usage |
 | 4 | qui espérent en lui | espèrent | VI, 98 | usage |
 | 5 | celui auquel frappe ceux qui entrent | frappent | VI, 112 | sujet « ceux qui entrent » ; latin *pulsátur ab ingrediéntibus* |

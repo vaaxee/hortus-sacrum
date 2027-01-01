@@ -582,6 +582,12 @@ Images libres de droits (« NOT_IN_COPYRIGHT » sur archive.org), exemplaires du
 
 Les planches de 1857 montrent le décor restauré au XIXe siècle. Les photographies de 1912 sont en noir : la couleur d'or est de nous.
 
+## Grande bibliothèque (1er janvier 2027)
+
+| Texte | Source | Pages | Accès |
+|---|---|---|---|
+| *L’Imitation de Jésus-Christ*, entière, avec une réflexion par chapitre (Bossuet, Fénelon, Massillon, Bourdaloue, Pères de l’Église) | traduction de l’abbé Dassance, Paris, L. Curmer, 1837, dédiée à Mgr de Quélen, archevêque de Paris ; relue page par page sur l’image, fautes de l’imprimé gardées : `docs/audits/IMITATION_2027-01-01.md` | 1-448 | archive.org `limitationdejs00dass` ; second exemplaire `limitationdejsu00unkngoog` |
+
 ## Chant grégorien : Introïts et antiennes à la Sainte Vierge (1er janvier 2027)
 
 Données : `data/chant/chant.json` (187 partitions en notation GABC : 183 Introïts, 4 antiennes), produites par
