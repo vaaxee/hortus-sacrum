@@ -9,6 +9,7 @@
    deux. Les écarts connus sont listés dans CONNUS avec leur raison.
 3. Aucun renvoi DO non résolu (« &psalm », « $Pater », « @Commune ») ni balise HTML ne reste dans le texte, et aucun titre n'est
    fait d'une seule lettre (lettrine ou « N. » détachés de leur ligne).
+4. Chaque passage de corrections_latin.json est donné une fois dans l'année, comme au bréviaire imprimé, et jamais comme chez DO.
 """
 from __future__ import annotations
 
@@ -97,6 +98,11 @@ def main() -> int:
                 non_verifiees.append(j["date"])
             elif debut not in norm(heures[1]) and j["date"] not in CONNUS:
                 ecarts.append(f"{j['date']} {j['office']} ({j['fichier_divinum_officium']}) — DO : {d['office']}")
+    corrections = json.loads((Path(__file__).parent / "corrections_latin.json").read_text(encoding="utf-8"))["corrections"]
+    livre = "\n".join(P + [p for f in DOSSIER.glob("[0-9]*.json") for p in json.loads(f.read_text(encoding="utf-8"))["propres"]])
+    for c in corrections:
+        if livre.count(c["livre"]) != 1 or c["do"] in livre:
+            fautes.append(f"{c['jour']} : correction du latin non tenue, « {c['livre']} »")
     print(
         f"{len(cal)} jours ; {len(P)} paragraphes communs ; {len(fautes)} faute(s) ; {len(ecarts)} écart(s) d'oraison ;"
         f" {len(non_verifiees)} oraison(s) trop courte(s) pour comparer {non_verifiees}"

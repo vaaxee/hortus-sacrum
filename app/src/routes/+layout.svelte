@@ -49,7 +49,7 @@
 	/** La page demandée est à l'écran. */
 	const montree = $derived(pret && (suite === 'la' || sansLaSuite(page.url.pathname)));
 	// livret non reçu au lancement : tout est à reprendre du début
-	const reessayer = () => (erreur ? location.reload() : void demanderLaSuite());
+	const reessayer = $derived(erreur ? undefined : () => void demanderLaSuite());
 	let nouvelleVersion = $state(false);
 
 	const PLACE = 'place-page';

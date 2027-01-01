@@ -1,0 +1,26 @@
+{
+ "note": "Endroits où le latin de Divinum Officium (dépôt épinglé) est remplacé par celui du bréviaire imprimé, vu sur l'image, après accord de l'utilisateur. Appliqué par engine/office/breviaire.py au texte produit, dans ce passage seul ; contrôlé par test_breviaire.py. Jamais de retouche à la main des fichiers produits ni de vendor/do.",
+ "corrections": [
+  {
+   "jour": "Dimanche de la Septuagésime, Matines, leçon VI (S. Augustin, Enchiridion)",
+   "do": "Mélius enim judicáre de malis bene fácere",
+   "livre": "Mélius enim judicávit de malis bene fácere",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule IV, p. 125",
+   "accord": "2027-01-01"
+  },
+  {
+   "jour": "Dimanche de la Sexagésime, Matines, leçon VIII (S. Grégoire, homélie 15 sur l'Évangile)",
+   "do": "máxime cum illæ pugnant, istæ deléctent",
+   "livre": "máxime cum illæ pungant, istæ deléctent",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule IV, p. 166",
+   "accord": "2027-01-01"
+  },
+  {
+   "jour": "Dimanche de la Quinquagésime, Matines, leçon VI (S. Ambroise, Abraham, livre 1, ch. 2)",
+   "do": "de córporis nostri quadam commemoratióne égredi",
+   "livre": "de córporis nostri quadam commoratióne égredi",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule V, p. 10",
+   "accord": "2027-01-01"
+  }
+ ]
+}

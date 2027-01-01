@@ -4,6 +4,7 @@
 	import Case from '#lib/design/Case.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Ouverture from '#lib/design/Ouverture.svelte';
+	import PenseeDuJour from '#lib/design/PenseeDuJour.svelte';
 	import { ecrireRef, enClair, lectureDu } from '#lib/ecriture.ts';
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
@@ -18,7 +19,7 @@
 	 * Lecture (SPEC § 11) : ce qui se lit sort de la liste du jour. Quatre sections : Office, Écriture, Doctrine, Spirituel ;
 	 * puis la Bibliothèque, hors du compte du jour.
 	 * « Lectures du jour (n/N) » se calcule ici comme sur Aujourd'hui (programme/lectures.ts) ; chaque lecture se coche,
-	 * l'office heure par heure.
+	 * l'office heure par heure. La pensée du jour (lib/pensee.ts) n'a ni case ni compte.
 	 */
 	const laDate = dateDeLaPage({ priere: true });
 	const date = $derived(laDate.date);
@@ -169,6 +170,8 @@
 				</li>
 			</ul>
 		</section>
+
+		<PenseeDuJour {date} roue="/roue{q}" />
 
 		<section aria-labelledby="t-bibliotheque">
 			<h2 id="t-bibliotheque" class="pc rub">Bibliothèque</h2>

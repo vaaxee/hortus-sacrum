@@ -1,4 +1,5 @@
 <script lang="ts">
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import BoutonLangue from '#lib/BoutonLangue.svelte';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
@@ -17,13 +18,20 @@
 	const ref = $derived(lireRef(page.url.searchParams.get('ref') ?? 'Mt 1') ?? { livre: 'Mt', chapitre: 1 });
 	let texte = $state<Awaited<ReturnType<typeof passage>>>();
 	let charge = $state(false);
+	let essai = $state(0);
 	$effect(() => {
+		void essai;
 		const r = ref;
+		let vivant = true;
 		charge = false;
 		passage(r).then((p) => {
+			if (!vivant) return;
 			texte = p;
 			charge = true;
 		});
+		return () => {
+			vivant = false;
+		};
 	});
 
 	let latin = $state(false);
@@ -134,6 +142,8 @@
 						<a href="/ecriture?ref={encodeURIComponent(`${ref.livre} ${ref.chapitre}`)}">Lire tout le chapitre</a>
 					</p>{/if}
 			</article>
+		{:else if charge && texte === null}
+			<PasEncoreLa quoi="Ce livre de la Bible" reessayer={() => essai++} />
 		{:else if charge}
 			<p class="centre">Ce passage n’est pas dans l’app.</p>
 		{/if}

@@ -34,7 +34,7 @@ async function servir() {
 		if (/(index\.html|service-worker\.js|version\.json)$/.test(f)) corps = Buffer.from(corps.toString().replaceAll(sienne, etat.version));
 		const etag = `"${createHash('md5').update(corps).digest('hex')}"`;
 		const tetes = { 'content-type': TYPES[extname(f)] ?? 'application/octet-stream', etag, 'cache-control': 'max-age=0, must-revalidate' };
-		if (etat.version !== sienne && chemin.startsWith('/data/') && !/recueils|breviaire|somme\/I/.test(chemin)) {
+		if (etat.version !== sienne && chemin.startsWith('/data/') && !/recueils|breviaire|somme\/I|ecriture/.test(chemin)) {
 			if (etat.coupeApres-- <= 0) return void r.destroy();
 		}
 		if (q.headers['if-none-match'] === etag) {
@@ -166,19 +166,21 @@ test.describe('une version de l’app à la suivante', () => {
 		}
 	});
 
-	test('un fichier passé de l’installation à la prise d’avance reste sur l’appareil : la Somme se lit sans réseau', async ({
+	test('un fichier passé de l’installation à la prise d’avance reste sur l’appareil : la Somme et l’Écriture se lisent sans réseau', async ({
 		page,
 		context
 	}) => {
 		const s = await servir();
 		try {
-			// comme les appareils d'avant : les questions de la Somme dans le cache de l'app, pas dans celui des données
+			// comme les appareils d'avant : les questions de la Somme et tous les livres de la Bible dans le cache de l'app, pas dans celui des données
 			await installer(page, s.url, s.sienne);
-			await context.route('**/data/somme/I*', (r) => r.abort());
+			await context.route(/\/data\/(somme\/I|ecriture\/(gn|is|rm))/, (r) => r.abort());
 			const avant = await page.evaluate(async (nom) => {
 				const index = (await (await fetch('/data/somme/index.json')).json()) as { articles: { fichier: string }[] };
 				const app = await caches.open(nom);
-				const fichiers = [...new Set(index.articles.map((a) => '/data/somme/' + a.fichier))];
+				const fichiers = [...new Set(index.articles.map((a) => '/data/somme/' + a.fichier))].concat(
+					['gn', 'is', 'rm'].map((l) => `/data/ecriture/${l}.json`)
+				);
 				for (const f of fichiers) await app.put(f, Response.json({ ancien: f }));
 				const donnees = await caches.open('hortus-donnees');
 				for (const f of fichiers) await donnees.delete(f);
@@ -191,9 +193,11 @@ test.describe('une version de l’app à la suivante', () => {
 			await context.setOffline(true);
 			const lus = await page.evaluate(async () => {
 				const donnees = await caches.open('hortus-donnees');
-				const cles = (await donnees.keys()).map((r) => new URL(r.url).pathname).filter((f) => f.startsWith('/data/somme/'));
+				const cles = (await donnees.keys())
+					.map((r) => new URL(r.url).pathname)
+					.filter((f) => /^\/data\/(somme\/|ecriture\/(gn|is|rm)\.)/.test(f));
 				const corps = await Promise.all(cles.map(async (f) => ((await (await fetch(f)).json()) as { ancien?: string }).ancien === f));
-				return corps.length;
+				return corps.filter(Boolean).length;
 			});
 			expect(lus).toBe(avant);
 		} finally {
