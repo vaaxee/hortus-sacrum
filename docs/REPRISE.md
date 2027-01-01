@@ -259,7 +259,7 @@ au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion*
 358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Saints de février et mars** (même jour, branche
 `claude/hugueny-saints-fevrier-mars`) : `hugueny/saints-fevrier-mars.json`, 633 pièces, du 1er février au 24 mars (fasc. II à IV des saints ;
 plan, § 16). **Suite** : Triduum et Pâques (fasc. VII du temps), Septuagésime, puis le reste de l'année, une PR par temps liturgique.
-Les 19 coquilles du Carême et de la Passion sont corrigées à l'écran (accord du 1er janvier 2027) ; les 16 des saints attendent : audit.
+Les 36 coquilles des trois lots sont corrigées à l'écran (accords du 1er janvier 2027) : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -292,8 +292,8 @@ le test compare l'ordre et le latin à Prime du Bréviaire livré.
 ## Guéranger : latin et français remis à leur place (30 déc., branche `claude/gueranger-colonnes-melees`)
 
 Première tranche, tomes I à XI et XV (68 lectures, dont saint Alban au t. XII) : les colonnes mêlées par la lecture automatique sont relues sur
-l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections). Reste : environ 1 020 pages de ces lectures jamais relues en entier, les tomes XII
-à XIV, et les coquilles de la prose hors colonnes. À leur livraison, ajouter ces tomes à `RELUS` dans
+l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections), puis les 1 030 dernières pages, en entier (branche
+`claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Reste : neuf pages du t. XV et les tomes XII à XIV. À leur livraison, ajouter ces tomes à `RELUS` dans
 `app/src/lib/gueranger-colonnes.test.ts`. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
 
 ## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
