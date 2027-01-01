@@ -20,12 +20,10 @@
 	<div class="lecture">
 		{#if ouvert && m.tout}{@html m.tout}{:else}{#if m.fruit}<div class="fruit">{@html m.fruit}</div>{/if}{@html m.debut}{/if}
 	</div>
-	<p class="livre">
-		{#if m.horsChapelet}Texte ancien non écrit pour le chapelet.
-		{/if}{@html m.livre}
-	</p>
+	{#if m.horsChapelet}<p class="livre hors">Texte ancien non écrit pour le chapelet.</p>{/if}
+	<p class="livre">{@html m.livre}</p>
 	{#if m.tout}
-		<button type="button" class="brut interface" aria-expanded={ouvert} onclick={() => (ouvert = !ouvert)}
+		<button type="button" class="brut lire" aria-expanded={ouvert} onclick={() => (ouvert = !ouvert)}
 			>{ouvert ? 'Replier le texte' : 'Lire tout le texte'}</button
 		>
 	{/if}
@@ -34,7 +32,7 @@
 <style>
 	.meditation {
 		margin: var(--hs-e4) 0;
-		padding: var(--hs-e3) 0 var(--hs-e1);
+		padding: var(--hs-e3) 0;
 		border-block: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
 	.meditation :global(.lecture > :first-child) {
@@ -46,21 +44,32 @@
 	.meditation .lecture {
 		max-width: none;
 	}
-	.livre {
-		margin: var(--hs-e2) 0 0;
+	.meditation .livre {
+		margin: var(--hs-e3) 0 0;
 		font-size: 0.875rem;
 		line-height: 1.4;
 		color: var(--hs-encre-douce);
 	}
-	button {
+	.meditation .hors {
+		font-style: italic;
+	}
+	.meditation .hors + .livre {
+		margin-top: 2px;
+	}
+	.meditation button.brut.lire {
 		display: inline-flex;
 		align-items: center;
 		min-height: 44px;
+		margin-bottom: calc(-1 * var(--hs-e2));
 		padding: 0;
 		border: 0;
 		background: none;
-		font-size: var(--hs-t0);
+		font-family: var(--hs-interface);
+		font-size: 0.9375rem;
 		color: var(--hs-lapis);
+		text-decoration: underline;
+		text-decoration-color: var(--hs-or-trait);
+		text-underline-offset: 4px;
 		cursor: pointer;
 	}
 </style>

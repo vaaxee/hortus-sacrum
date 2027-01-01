@@ -743,6 +743,10 @@
 	}
 	.selon-le-temps small {
 		display: block;
+		margin-top: 2px;
+		font-variant: normal;
+		letter-spacing: normal;
+		text-transform: none;
 		font-size: 0.875rem;
 		color: var(--hs-encre-douce);
 	}
