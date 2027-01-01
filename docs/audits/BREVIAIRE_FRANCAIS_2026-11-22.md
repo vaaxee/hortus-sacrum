@@ -302,8 +302,25 @@ peut-être « réssuscitons » (p. [79]). Deux répons sans étoile dans le livr
 à part de 10 pages sur l'image (54 textes) : aucun écart de texte ; elle a fait voir un décalage d'une page après la page [140a], corrigé
 (les morceaux précédents ne sont pas touchés). Gardé tel qu'imprimé : « convoîté » (p. [157]).
 
+**Vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, souverains pontifes** (1er janvier 2027), `hugueny/commun-vierges.json`.
+Contre-lecture à part de 11 pages sur l'image (66 textes) : aucun écart. Gardés tels qu'imprimés : « Yahwéh » pour « Dóminum » dans
+une leçon (p. [183]), « Ezéchiel », « Moyse », « Au milieu de la nuit… * L'époux qui vient » sans « Voici » (p. [170] ; « Voici » est
+à la p. [187]). Non repris : la doxologie de l'hymne de Laudes de la Sainte Vierge, imprimée « au Père et au Fils » (p. [220]) ; la
+strophe « Pour une vierge non martyre », où le livre répète celle de la martyre (p. [163]) ; l'oraison coupée de la p. [289]. Les
+leçons du livre que l'année 2026-2027 ne dit pas (plusieurs mois du samedi, sermon de saint Jean Chrysostome) ne sont pas dans les données.
+
+**Garde-fou de longueur** (1er janvier 2027) passé sur tous les fichiers d'Hugueny : une seule coupure due à la transcription, l'homélie
+de la p. [22], complétée. Omissions du livre lui-même : signalées dans `note` (pp. [87], XXXII, CIV) ou dans `manquent` (pp. [22], [164],
+[205]).
+
 **Latin livré fautif** (relevé le 1er janvier 2027, non corrigé) : Commun d'un confesseur pontife, sermon de saint Maxime, tel que
 Divinum Officium le donne pour saint Grégoire le Thaumaturge (17 novembre, `Latin/Sancti/11-17.txt`). Il porte « scutum timoris Dei
 tamdiu, donec ad victoriam perveníret », sans verbe ; Hugueny imprime, page latine en regard de la p. [129], « scutum timoris Dei
 támdiu infatigabíliter ténuit, donec ad victóriam perveníret », et traduit « Il a tenu infatigablement le bouclier de la crainte de
 Dieu » (p. [129]). Les mots « infatigabíliter ténuit » manquent donc au latin livré.
+
+**Seconde contre-lecture du Commun** (1er janvier 2027) : 32 pages tirées au sort (8 par morceau), 388 textes, aucun mot faux ni
+manquant par rapport aux images. Elle a montré un autre défaut : un français juste, mais donné à un autre latin. Trois hymnes du temps
+pascal portaient la doxologie ordinaire (pp. [73], [99], [189]) ; l'essai cherche maintenant ce défaut partout et en a trouvé cinq
+autres : deux évangiles du samedi de la Sainte Vierge (p. [215]), l'oraison de sainte Thérèse (p. [172]) et la strophe des Stigmates
+de saint François (p. [107]), passés dans `manquent` ; l'oraison de sainte Sabine, prise maintenant à la p. [190].
