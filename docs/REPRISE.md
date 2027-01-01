@@ -812,6 +812,9 @@ Lecture › Bibliothèque (`/lecture/bibliotheque`) : des livres entiers, télé
 Premier livre : l'Imitation (abbé Dassance, Curmer, 1837). Données `data/livres/`, produites par `engine/livres/assembler.py` depuis
 `engine/livres/<id>/texte.txt` : corriger là, jamais dans `data/livres`. Ordre des livres suivants (une PR chacun), droits et
 méthode : `docs/conception/GRANDE_BIBLIOTHEQUE.md`.
+Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à la vie dévote, texte de 1619 (abbé Boulenger, Poussielgue,
+1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
+`docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
 
 ## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
 

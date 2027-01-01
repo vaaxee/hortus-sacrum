@@ -56,6 +56,12 @@ describe('grande bibliothèque : données', () => {
 			25, 12, 59, 18
 		]);
 	});
+	it('l’Introduction à la vie dévote : deux pièces en tête, puis 24, 21, 41, 15 et 18 chapitres ; un chapitre par jour', () => {
+		const { f, l } = livres.find((x) => x.f.id === 'introduction-vie-devote')!;
+		expect(f.parties.map((p) => p.chapitres.length)).toEqual([2, 24, 21, 41, 15, 18]);
+		expect(passagesDe(l)).toHaveLength(l.chapitres.length);
+		expect(enClairChapitre(f, 'avant-a2')).toBe('En tête du livre, préface');
+	});
 });
 
 describe('grande bibliothèque : lecture', () => {
