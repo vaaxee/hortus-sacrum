@@ -352,7 +352,7 @@ tout corriger. » Vingt et une sont corrigées, et elles seules, soit 26 pièces
 | 12 | croyez-en la | croyez en la | [12] | latin *crédite in lucem* |
 | 13 | toute entière | tout entière | [17], [140], [230] | orthographe |
 | 14 | o très simple | ô très simple | LXXXVI | orthographe |
-| 15 | Fais nous | Fais-nous | 55 | trait d'union ailleurs dans les propres ; l'Ordinaire (pp. CVIII, CX, 33) et le Psautier (p. 50) l'impriment aussi sans lui : hors de cet accord, non touchés |
+| 15 | Fais nous | Fais-nous | 55 | trait d'union partout ailleurs |
 | 16 | délivrez nous | délivrez-nous | XCIII | orthographe |
 | 17 | Seigneur gardez sauf, le roi | Seigneur, gardez sauf le roi | XCIV | ponctuation |
 | 18 | Gardez, saufs, mon Dieu | Gardez saufs, mon Dieu | XCV | ponctuation |
@@ -403,7 +403,7 @@ fructum* (p. 127).
 | N° | Imprimé | Montré | Fasc., page | Raison |
 |---|---|---|---|---|
 | 1 | à l'Église toute entière | tout entière | VI, 60 | usage ; déjà corrigé ailleurs (n° 13 des vingt-deux) |
-| 2 | Notre Seigneur Jésus Christ | Jésus-Christ | VI, 78 | trait d'union ailleurs dans les propres ; l'Ordinaire (pp. CVIII, CX, 33) et le Psautier (p. 50) l'impriment aussi sans lui : hors de cet accord, non touchés |
+| 2 | Notre Seigneur Jésus Christ | Jésus-Christ | VI, 78 | trait d'union ailleurs dans les propres ; l'Ordinaire (pp. CVIII, CX, 33) et le Psautier (p. 50) l'impriment aussi sans lui : corrigés ensuite (n° 17 des saints) |
 | 3 | toux ceux qui croient | tous ceux | VI, 98 | usage |
 | 4 | qui espérent en lui | espèrent | VI, 98 | usage |
 | 5 | celui auquel frappe ceux qui entrent | frappent | VI, 112 | sujet « ceux qui entrent » ; latin *pulsátur ab ingrediéntibus* |
@@ -415,9 +415,10 @@ corrigé, le verset *Accípiens Símeon* de la Purification, que le livre tradui
 début et à la fin de son latin. Non rendus par le livre, dits dans la `lecture` : l'année et l'âge de la mort de S. Gabriel (p. 62), *a Galilǽa*
 (p. 111).
 
-**Coquilles des saints de février et mars, à soumettre** (relevé du 1er janvier 2027, **rien de corrigé**). Après accord : `a_l_ecran`, `fr` inchangé.
+**Coquilles des saints de février et mars : corrigé, accord du 1er janvier 2027** (« 17 coquilles des saints de février et mars : tout
+corriger. », rapporté par la session principale). Forme juste dans `a_l_ecran`, `fr` inchangé.
 
-| N° | Imprimé | Proposé | Fasc., page | Raison |
+| N° | Imprimé | Montré | Fasc., page | Raison |
 |---|---|---|---|---|
 | 1 | aux enfants d'Israel ; joie d'Israel | d'Israël | II, 97 ; III, 13 | tréma partout ailleurs |
 | 2 | de remèdit humain | remède | II, 115 | bien imprimé p. 114 |
@@ -435,3 +436,4 @@ début et à la fin de son latin. Non rendus par le livre, dits dans la `lecture
 | 14 | Léon XIII1 | Léon XIII | III, 99 | signe parasite |
 | 15 | saint Athanase, Evêque | Évêque | III, 99 | usage |
 | 16 | de toute le terre d'Égypte | la terre | III, 107 | latin *terræ* |
+| 17 | Notre Seigneur Jésus Christ | Jésus-Christ | Ordinaire, CVIII, CX et 33 ; Psautier, 50 | trait d'union ailleurs ; même cas que la n° 2 de la Passion |
