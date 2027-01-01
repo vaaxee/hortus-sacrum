@@ -484,11 +484,13 @@ Olier, neuvaines de la Pentecôte).
 
 ### Illustrations (24 décembre 2026)
 En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons.
-- **Sacré-Cœur** : pas de tableau moderne du Sacré-Cœur libre de droits trouvé ; l'« Adoration des cinq plaies » de Simon Bening (le Cœur
+- **Sacré-Cœur** : pas de beau tableau du Sacré-Cœur libre de droits trouvé (cherché encore le 1er janvier 2027 : Papety à Marseille,
+  photographie sous licence et de biais ; atelier de Vicente López Portaña, allégorie ; tôle mexicaine abîmée) ; l'« Adoration des cinq plaies » de Simon Bening (le Cœur
   au centre) en tient lieu.
-- **Cœur immaculé de Marie** et **Anges gardiens** : même manque ; une Vierge à l'Enfant, et saint Raphaël avec Tobie.
+- **Cœur immaculé de Marie** : même manque ; une Vierge à l'Enfant. **Anges gardiens** : trouvé (Murillo, cathédrale de Séville).
+- **Ascension** : L'Ascension de Gustave Doré (1879, Petit Palais, PDUT1438), domaine public, proposée à l'utilisateur ; pas encore livrée.
 - **S. Eustache** : sa gravure est retirée, pas de peinture en couleur trouvée.
-- **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Louis, S. Bruno,
+- **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Bruno,
   Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.
 
 ### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)

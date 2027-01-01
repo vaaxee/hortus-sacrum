@@ -13,7 +13,7 @@ import { parvumDuJour, type DonneesParvum } from './parvum.ts';
 
 const racine = join(import.meta.dirname, '..', '..', '..', '..');
 const lire = <T>(...c: string[]) => JSON.parse(readFileSync(join(racine, 'data', ...c), 'utf-8')) as T;
-const d = lire<DonneesIllustrations>('programme', 'illustrations.json');
+const d = selonDirection(lire<DonneesIllustrations>('programme', 'illustrations.json'), 'latine');
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
 const annee = jours.filter((j) => j.date >= '2026-11-29' && j.date < '2027-11-28');
 const communs = lire<CommunsBreviaire>('office', 'breviaire', '2026-2027', 'communs.json');
@@ -91,7 +91,7 @@ describe('bréviaires enluminés', () => {
 	it('les images propres : psautier, cantiques, passages lus', () => {
 		const j = annee.find((x) => x.date === '2027-05-20')!;
 		const de = (texte: string) => enluminuresDuJour(d, 'parvum', [{ cle: 'laudes', texte }], j).laudes.parties;
-		expect(de('### Psalmi\n\n[r]Psalmus 109[/r]\nx').psaumes!.sujets).toContain('psaume-109');
+		expect(de('### Psalmi\n\n[r]Psalmus 109[/r]\nx').psaumes!.sujets.some((s) => ['psaume-109', 'trinite'].includes(s))).toBe(true);
 		expect(de('### Psalmi\n\n[r]Psalmus 92[/r]\nx\n\n[r]Psalmus 97[/r]\nx').psaumes!.sujets).toContain('psaume-97');
 		expect(de('### Psalmi\n\n[r]Psalmus 9[/r]\nx').psaumes!.sujets.some((s) => ['psautier', 'david'].includes(s))).toBe(true);
 		expect(de('### Canticum: Benedictus\n\nx').cantique!.sujets).toContain('zacharie');

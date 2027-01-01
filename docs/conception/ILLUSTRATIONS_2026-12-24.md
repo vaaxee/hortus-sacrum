@@ -190,6 +190,34 @@ sujet, avec un décalage par prière ; jamais celle d'Aujourd'hui, toujours en h
 Sans œuvre : les listes (Prières, Dévotions), les pages d'outil (réglages, import, édition, impression, historique, programme, fêtes) et
 la roue, dont la rosace est déjà l'image. Une fiche en cours de modification n'en a pas non plus.
 
+## Le tableau d'abord (1er janvier 2027)
+
+Demande de l'utilisateur : « des beaux tableaux, des trucs purs » ; il y avait trop de médiéval. 75 tableaux, de Raphaël à
+Bouguereau, montrés sur planche puis tous gardés. Ses choix :
+
+- **Le tableau d'abord** sur les grandes images (accueil, Aujourd'hui, prières, lectures), en direction latine et française. Le
+  médiéval reste d'abord dans les bréviaires ; les fonds d'or restent d'abord en grecque.
+- **Aucune image de plus par jour** : les tableaux prennent la place d'œuvres là où il y avait déjà une image.
+- **Peintres catholiques seulement** pour ce lot : Rembrandt et Carl Bloch écartés ; Le Greco aussi, car sa religion est discutée
+  (deux œuvres de lui, entrées avant, restent).
+
+`classique` marque ces tableaux et 33 plus anciens dans l'app (haute Renaissance, baroque, classique, romantique). `ORDRES`, dans
+`illustrations.ts`, donne le rang de chaque œuvre selon la direction ; `pourLeBreviaire()` l'ordre des bréviaires. En française, le
+tableau fait en France passe avant les autres tableaux.
+
+**Un sujet qui revient** (octave, temps, dévotion de la semaine, prières) et qui a moins de trois tableaux les alterne, un jour sur
+deux, avec ses autres œuvres : sinon le même tableau resterait huit jours. Le jour même de la fête, c'est toujours le tableau.
+
+Sujets nouveaux : `carmel`, `emmaus`, `apparitions`, `bon-pasteur`, `saint-basile`, `saint-ignace`, `saint-louis`.
+
+Provenance : Wikimedia Commons en plus des musées, domaine public seulement, jamais un fichier sous licence de photographe.
+Ce serveur refuse depuis le 1er janvier 2027 un robot qui ne donne pas d'adresse de contact : `construire.py` se nomme, ne demande
+qu'une vignette à la fois et s'arrête au refus ; les fichiers déjà livrés ne sont jamais redemandés. Vingt-huit tableaux
+n'ont que 960 points de large, ce qui suffit au téléphone.
+
+**Poids** : téléchargement d'avance + 2,3 Mo (petites images, 31,6 → 33,8 Mo) ; grandes, prises une à une quand on les voit,
+109,9 → 117,6 Mo sur le serveur. Rien de plus avant l'accueil que dix kilo-octets de données.
+
 ## Hors ligne
 
 Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent

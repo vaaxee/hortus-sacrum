@@ -523,6 +523,10 @@ avec le numéro d'inventaire et le lien :
 **Fonds d'or de la direction grecque (26 déc. 2026)** : 121 œuvres de plus (Getty 53, Metropolitan Museum of Art 50, National Gallery 14, Cleveland 4), CC0, listées
 au même endroit.
 
+**Tableaux baroques, classiques et romantiques (1er janvier 2027)** : 75 œuvres de plus, du domaine public, par Wikimedia Commons
+(fichiers du domaine public seulement), le Metropolitan Museum of Art, Cleveland, l'Art Institute of Chicago et la National Gallery
+of Art de Washington ; listées au même endroit.
+
 **Œuvres de la direction française (29 déc. 2026)** : 50 œuvres de plus (Getty 44, National Gallery 4, Metropolitan 1, Cleveland 1), faites en France, CC0 ou domaine public,
 listées au même endroit.
 
