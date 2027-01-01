@@ -447,6 +447,34 @@ copié ; sinon il se montre, à copier à la main (`app/src/lib/envoyer.ts`).
   l'écran le dit.
 - Tests : `envoyer.test.ts`, `e2e/envoyer-priere.spec.ts`.
 
+## Une seule liste d'intentions (1er janv. 2027, branche `claude/suggestions`)
+
+Choix 8 A de la mission 14. « Mes intentions » est la même liste à la prière du matin et sur la carte de communion, d'un jour à
+l'autre (`app/src/lib/intentions.ts`, `MesIntentions.svelte`).
+- **Aucun second mécanisme** : c'est la liste `communion-intentions` (table `meta`), déjà dans le compte, la sauvegarde et la réunion
+  de deux appareils. Elle remplace à l'écran le champ « Intentions particulières du jour » ; `programme.json` ne change pas.
+- **Aucune reprise automatique** : les notes `intentions:<date>` et `note:<date>` restent telles quelles. Elles se lisent sous la liste,
+  repliées (« Écrites dans vos notes »), et une ligne touchée entre dans la liste sans quitter sa note.
+- **Écarter** : × retire une ligne de ce bloc, avec « Annuler » ; la note ne change pas. Les lignes écartées sont une liste à part
+  (`intentions-ecartees`), réunie entre appareils et sauvegardée. Une ligne reprise puis retirée de la liste y entre aussi.
+- La note du jour garde son champ ; son invite ne parle plus d'intention.
+- Ce qui est tapé et pas encore ajouté attend dans l'appareil (`intention-attente`, `brouillons.ts`). Au changement de compte, il part
+  avec l'ancien (`sync-intention:<compte>`) et revient avec lui.
+- Qui n'écrit que des intentions a servi l'app : `appNeuve()`, `dejaServi()` et l'avis « sans compte » en tiennent compte.
+- Tests : `intentions.test.ts`, `sync.test.ts` (réunion de la liste), `e2e/intentions.spec.ts`, `e2e/carte-communion.spec.ts`.
+
+## L'oraison à ses heures (1er janv. 2027, branche `claude/suggestions`)
+
+Choix 7 A de la mission 14. Les jours où Hamon ouvre la page Méditation, deux volets repliés : « L'oraison de demain » à la fin de la
+prière du soir (le sommaire, que Hamon destine à la veille), « Bouquet spirituel de l'oraison » à l'Angélus.
+- **Éteint d'office** : une case au bas de la méditation de Hamon le demande (`oraison-preparee`, gardée dans le compte).
+- Mots du livre, sans rien d'ajouté (`app/src/lib/oraison.ts`) ; le bouquet est la fin du sommaire, en phrase entière.
+- **Annexe d'écran** (`OraisonPreparee.svelte`) : ni ligne, ni case, ni durée ; `programme.json` et `journee()` ne changent pas.
+  Rien ne paraît si la méditation est retirée du programme, si Hamon est masqué, ou si un livre de mois ou Chaignon passe d'abord.
+- Le choix du livre se fait sur les tables légères (`recueils/index/`) ; le livre entier n'est lu qu'au toucher.
+- L'Angélus se dit trois fois sur une seule page : le volet y est à chaque fois, sans dépendre de l'heure.
+- Tests : `oraison.test.ts` (les 443 sommaires), `e2e/oraison-preparee.spec.ts`.
+
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de

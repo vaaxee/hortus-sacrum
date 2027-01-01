@@ -6,6 +6,8 @@
 	 * Même carte pour la communion spirituelle, avec d'autres vantaux et d'autres formules. Sans mouvement si l'appareil le
 	 * demande (prefers-reduced-motion).
 	 */
+	import { lireIntentions } from '#lib/intentions.ts';
+	import MesIntentions from '#lib/MesIntentions.svelte';
 	import { onMount } from 'svelte';
 	import type { Jour } from '../calendrier.ts';
 	import {
@@ -130,23 +132,8 @@
 			: []
 	);
 
-	// ---- intentions de l'utilisateur, gardées sur l'appareil (table meta : comprises dans l'export)
-	const CLE = 'communion-intentions';
-	const miennes = vivantSelon(() => () => db.meta.get(CLE).then((m) => (m?.valeur as string[] | undefined) ?? []), [] as string[]);
-	let nouvelle = $state('');
-	async function ecrire(changer: (l: string[]) => string[]) {
-		await db.transaction('rw', db.meta, async () => {
-			const l = ((await db.meta.get(CLE))?.valeur as string[] | undefined) ?? [];
-			await db.meta.put({ cle: CLE, valeur: changer(l) });
-		});
-	}
-	async function ajouter(ev: SubmitEvent) {
-		ev.preventDefault();
-		const t = nouvelle.trim();
-		if (!t) return;
-		nouvelle = '';
-		await ecrire((l) => (l.includes(t) ? l : [...l, t]));
-	}
+	// ---- intentions de l'utilisateur : la même liste qu'à la prière du matin (intentions.ts)
+	const miennes = vivantSelon(() => lireIntentions, [] as string[]);
 
 	// ---- mouvement : fermé → ouvert, recto ↔ verso ; un volet à la fois, sauf sur grand écran où ils sont côte à côte
 	let ouvert = $state(false);
@@ -248,22 +235,7 @@
 {/snippet}
 
 {#snippet mesIntentions()}
-	{#if miennes.v.length}
-		<ul class="miennes">
-			{#each miennes.v as t (t)}
-				<li>
-					<span>{t}</span>
-					<button class="icone" aria-label="Retirer : {t}" onclick={() => ecrire((l) => l.filter((x) => x !== t))}>×</button>
-				</li>
-			{/each}
-		</ul>
-	{:else}
-		<p class="aide">Écrivez ici ceux et ce que vous voulez porter à la communion. La liste reste d’un jour à l’autre.</p>
-	{/if}
-	<form onsubmit={ajouter}>
-		<input type="text" bind:value={nouvelle} aria-label="Nouvelle intention" placeholder="Pour…" maxlength="200" />
-		<button type="submit" disabled={!nouvelle.trim()}>Ajouter</button>
-	</form>
+	<MesIntentions />
 	{#if donnees}
 		<p class="exergue">«&nbsp;… {donnees.intentions.phrase}…&nbsp;»</p>
 		<p class="source imprime">Petit bréviaire du Sacré-Cœur, exercice pour la sainte messe.</p>
@@ -836,30 +808,6 @@
 	}
 	.fond .source {
 		margin: 2px 0 var(--hs-e4);
-	}
-	.miennes li {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: var(--hs-e2);
-		border-bottom: var(--hs-cheveu) solid var(--hs-filet);
-	}
-	.miennes span {
-		overflow-wrap: anywhere;
-	}
-	.miennes button {
-		flex: none;
-		font-size: 1.5rem;
-	}
-	form {
-		display: flex;
-		gap: var(--hs-e2);
-		margin-bottom: var(--hs-e5);
-	}
-	form input {
-		flex: 1;
-		min-width: 0;
-		min-height: 44px;
 	}
 	.mention {
 		display: block;
