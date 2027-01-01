@@ -76,7 +76,8 @@ export const LOCAL_APPAREIL = [
 	'invite-reponses',
 	'langues-depliees',
 	'sync-a-noter',
-	'note-attente:'
+	'note-attente:',
+	'intention-attente'
 ] as const;
 
 /** Valeur actuelle d'un réglage local, ou ce que vaut son absence. */

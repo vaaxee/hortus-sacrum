@@ -415,6 +415,18 @@ copié ; sinon il se montre, à copier à la main (`app/src/lib/envoyer.ts`).
   l'écran le dit.
 - Tests : `envoyer.test.ts`, `e2e/envoyer-priere.spec.ts`.
 
+## Une seule liste d'intentions (1er janv. 2027, branche `claude/suggestions`)
+
+Choix 8 A de la mission 14. « Mes intentions » est la même liste à la prière du matin et sur la carte de communion, d'un jour à
+l'autre (`app/src/lib/intentions.ts`, `MesIntentions.svelte`).
+- **Aucun second mécanisme** : c'est la liste `communion-intentions` (table `meta`), déjà dans le compte, la sauvegarde et la réunion
+  de deux appareils. Elle remplace à l'écran le champ « Intentions particulières du jour » ; `programme.json` ne change pas.
+- **Aucune reprise automatique** : les notes `intentions:<date>` et `note:<date>` restent telles quelles. Elles se lisent sous la liste,
+  repliées (« Écrites les autres jours »), et une ligne touchée entre dans la liste sans quitter sa note.
+- La note du jour garde son champ ; son invite ne parle plus d'intention.
+- Ce qui est tapé et pas encore ajouté attend dans l'appareil (`intention-attente`).
+- Tests : `intentions.test.ts`, `sync.test.ts` (réunion de la liste), `e2e/intentions.spec.ts`, `e2e/carte-communion.spec.ts`.
+
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de

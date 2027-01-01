@@ -7,7 +7,7 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
-	import NoteLibre from '#lib/NoteLibre.svelte';
+	import MesIntentions from '#lib/MesIntentions.svelte';
 	import {
 		ANGELIQUE,
 		couronneDe,
@@ -461,9 +461,9 @@
 				{#if souffle}<Souffle force={souffle.force} oeuvre={petitesOeuvres.get(k)} />{/if}
 				{#if s.genre === 'champ'}
 					<section class="champ" data-section={cleDe(k)}>
-						<h2 class="pc">{s.champ}</h2>
-						<!-- champ libre (intentions particulières) : une note du jour à part -->
-						{#key date}<NoteLibre id="intentions:{date}" {date} nom={s.champ ?? ''} />{/key}
+						<!-- « Intentions particulières du jour » : la liste qui reste d'un jour à l'autre, la même qu'à la communion -->
+						<h2 class="pc">Mes intentions</h2>
+						<MesIntentions />
 					</section>
 				{:else if s.genre === 'examen' && s.examen}
 					<div data-section={cleDe(k)}>
