@@ -25,8 +25,14 @@ export interface SujetsDeLecture {
 	livres: string[];
 }
 
-/** Ce que chaque livre montre : l'Imitation, Notre-Seigneur portant sa croix ; les autres, les sujets de la bibliothèque. */
-const SUJETS_DES_LIVRES: Record<string, string[]> = { imitation: ['portement'] };
+/**
+ * Ce que chaque livre montre, sans jamais faire passer un saint pour l'auteur : l'Imitation, Notre-Seigneur portant sa croix ;
+ * l'Introduction à la vie dévote, la Visitation, dont saint François de Sales fonda l'ordre (en attendant son portrait).
+ */
+const SUJETS_DES_LIVRES: Record<string, string[]> = {
+	imitation: ['portement'],
+	'introduction-vie-devote': ['saint-francois-de-sales', 'visitation']
+};
 
 export function galerieDeLecture(d: DonneesIllustrations, j: JourIllustre, s: SujetsDeLecture): Record<string, Oeuvre | null> {
 	const duJour = illustrationDuJour(d, j);

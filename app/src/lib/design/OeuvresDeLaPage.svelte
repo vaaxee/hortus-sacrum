@@ -1,5 +1,6 @@
 <script lang="ts">
 	/** Au pied d'une galerie : le titre, l'auteur et la source de chaque œuvre montrée au-dessus. */
+	import Icone from './Icone.svelte';
 	import { credit, type Oeuvre } from '../illustrations.ts';
 
 	let { oeuvres }: { oeuvres: (Oeuvre | null | undefined)[] } = $props();
@@ -8,7 +9,7 @@
 
 {#if liste.length}
 	<details class="oeuvres">
-		<summary>Les œuvres de cette page</summary>
+		<summary>Les œuvres de cette page<Icone nom="chevron" taille={18} /></summary>
 		<ul>
 			{#each liste as o (o.id)}
 				<li><a href={o.page} target="_blank" rel="noopener"><em>{o.titre}</em>, {credit(o)}</a></li>
@@ -24,7 +25,18 @@
 		color: var(--hs-encre-douce);
 	}
 	summary {
-		padding: 10px 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		min-height: 44px;
+	}
+	summary :global(svg) {
+		flex: none;
+		transform: rotate(90deg);
+	}
+	details[open] > summary :global(svg) {
+		transform: rotate(-90deg);
 	}
 	ul {
 		list-style: none;

@@ -75,7 +75,8 @@
 
 <style>
 	.rayon {
-		--largeur: 132px;
+		/* en rem : une arche s'élargit avec le texte agrandi, et ses mots ne se coupent pas */
+		--largeur: 8.25rem;
 		display: flex;
 		gap: 14px;
 		list-style: none;
@@ -87,7 +88,7 @@
 		scrollbar-width: none;
 	}
 	.rayon.grand {
-		--largeur: 236px;
+		--largeur: 14.75rem;
 	}
 	.rayon.unique {
 		justify-content: center;
@@ -184,7 +185,7 @@
 	}
 	@media (min-width: 700px) {
 		.rayon {
-			--largeur: 168px;
+			--largeur: 10.5rem;
 			flex-wrap: wrap;
 			justify-content: center;
 			gap: 24px 28px;

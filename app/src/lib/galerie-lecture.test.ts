@@ -22,7 +22,9 @@ describe('galerie de Lecture', () => {
 			});
 			const o = Object.values(g);
 			expect(o.every(Boolean), j.date).toBe(true);
-			expect(new Set(o).size, j.date).toBe(o.length);
+			expect(new Set(o.map((x) => x!.id)).size, j.date).toBe(o.length);
+			// jamais un autre auteur sur le livre de saint François de Sales
+			expect(g['introduction-vie-devote']!.sujets, j.date).toContain('visitation');
 			const { saint, ...autres } = g;
 			expect(saint, j.date).toBeTruthy();
 			expect(Object.values(autres), j.date).not.toContain(illustrationDuJour(d, j));

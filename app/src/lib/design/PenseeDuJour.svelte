@@ -8,6 +8,7 @@
 	import { ecrireRef, enClair, lireRef, passage, type Ref } from '../ecriture.ts';
 	import { anneeDe, debutDuPassage, penseeDu, place, SERIES, type Pensee } from '../pensee.ts';
 	import type { ElementRoue } from '../types.ts';
+	import Icone from './Icone.svelte';
 	import Rosace from './Rosace.svelte';
 
 	let { date, roue }: { date: string; roue?: string } = $props();
@@ -80,7 +81,7 @@
 		{/if}
 		{#if !roue}
 			<details>
-				<summary>La série entière</summary>
+				<summary>La série entière<Icone nom="chevron" taille={18} /></summary>
 				<ol>
 					{#each v.elements as e, k (k)}<li aria-current={k === v.pensee.rang ? 'true' : undefined}>{e.fr}</li>{/each}
 				</ol>
@@ -143,8 +144,19 @@
 		min-height: 44px;
 	}
 	summary {
-		padding: 10px 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		min-height: 44px;
 		color: var(--hs-encre-douce);
+	}
+	summary :global(svg) {
+		flex: none;
+		transform: rotate(90deg);
+	}
+	details[open] > summary :global(svg) {
+		transform: rotate(-90deg);
 	}
 	ol {
 		display: inline-block;
