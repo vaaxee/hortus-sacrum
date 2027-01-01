@@ -7,6 +7,9 @@
  * (facultatif) : meta « passage-livre » = { livre, depuis } ; les passages se suivent de jour en jour, sans rien compter.
  */
 import { db } from './db.ts';
+import { META_MARQUES, type MarquesLivres } from './marques-livres.ts';
+
+export { fusionnerMarques, META_MARQUES, type MarqueLivre, type MarquesLivres } from './marques-livres.ts';
 
 export interface EntreeChapitre {
 	cle: string;
@@ -52,12 +55,6 @@ export interface Livre {
 	revision: number;
 	chapitres: Chapitre[];
 }
-export interface MarqueLivre {
-	cle: string;
-	/** Instant de la dernière ouverture (ISO). */
-	le: string;
-}
-export type MarquesLivres = Record<string, MarqueLivre>;
 export interface PassageChoisi {
 	livre: string;
 	/** Premier jour (AAAA-MM-JJ) : il reçoit le premier passage. */
@@ -68,7 +65,6 @@ export interface Passage {
 	corps: string;
 }
 
-export const META_MARQUES = 'marque-livres';
 export const META_PASSAGE = 'passage-livre';
 /** Le même cache que le service worker (service-worker.ts). */
 const DONNEES = 'hortus-donnees';
@@ -159,18 +155,12 @@ export function enClairChapitre(f: FicheLivre, cle: string): string {
 export async function lireMarques(): Promise<MarquesLivres> {
 	return ((await db.meta.get(META_MARQUES))?.valeur as MarquesLivres | undefined) ?? {};
 }
+/** Rouvrir la même page en renouvelle la date : elle l'emporte sur une page plus ancienne d'un autre appareil. */
 export async function marquerPage(livre: string, cle: string, le = new Date()): Promise<void> {
 	await db.transaction('rw', db.meta, async () => {
 		const m = ((await db.meta.get(META_MARQUES))?.valeur as MarquesLivres | undefined) ?? {};
-		if (m[livre]?.cle === cle) return;
 		await db.meta.put({ cle: META_MARQUES, valeur: { ...m, [livre]: { cle, le: le.toISOString() } } });
 	});
-}
-/** Deux appareils ont chacun leur lecture : pour chaque livre, la page ouverte en dernier l'emporte. */
-export function fusionnerMarques(a: MarquesLivres, b: MarquesLivres): MarquesLivres {
-	const r = { ...a };
-	for (const [k, v] of Object.entries(b)) if (!r[k] || r[k].le < v.le) r[k] = v;
-	return r;
 }
 
 /** Les passages d'un livre, dans l'ordre : chaque chapitre se coupe aux numéros imprimés (« 2. … »), jamais ailleurs ; un intertitre

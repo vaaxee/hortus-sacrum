@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { tick } from 'svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Ouverture from '#lib/design/Ouverture.svelte';
@@ -39,6 +40,7 @@
 	let marques = $state<MarquesLivres>({});
 	let enCours = $state<string | null>(null);
 	let echec = $state<string | null>(null);
+	let pris = $state('');
 	let choisi = $state('');
 	let passage = $state<(Passage & { livre: FicheLivre }) | null>(null);
 
@@ -65,8 +67,14 @@
 	async function prendre(id: string) {
 		enCours = id;
 		echec = null;
-		if (await telecharger(id)) gardes = [...gardes, id];
-		else echec = id;
+		pris = '';
+		if (await telecharger(id)) {
+			gardes = [...gardes, id];
+			pris = livres?.find((l) => l.id === id)?.titre ?? '';
+			if (livres) await voirPassage(date, livres);
+			await tick();
+			document.getElementById(`ouvrir-${id}`)?.focus();
+		} else echec = id;
 		enCours = null;
 	}
 	async function choisir(id: string) {
@@ -105,6 +113,7 @@
 						{#if la}
 							<a
 								class="bouton"
+								id="ouvrir-{l.id}"
 								href="/lecture/bibliotheque/{l.id}{m ? `?ch=${m.cle}` : ''}"
 								aria-label="{m ? 'Reprendre' : 'Ouvrir'} : {l.titre}">{m ? 'Reprendre' : 'Ouvrir'}</a
 							>
@@ -114,11 +123,10 @@
 							>
 						{/if}
 					</li>
-					{#if echec === l.id}<li class="petit" role="alert">
-							Le livre n’a pas pu être téléchargé. Vérifiez le réseau, puis réessayez.
-						</li>{/if}
 				{/each}
 			</ul>
+			{#if echec}<p class="petit centre" role="alert">Le livre n’a pas pu être téléchargé. Vérifiez le réseau, puis réessayez.</p>{/if}
+			<p class="annonce" role="status">{pris && `${pris} : le livre est prêt.`}</p>
 
 			{#if prets.length}
 				<section aria-labelledby="t-passage">
@@ -133,7 +141,7 @@
 					{#if passage}
 						<div class="lecture">{@html lecturePliee(passage.corps, passage.livre.id)}</div>
 						<p class="petit source">
-							<a href="/lecture/bibliotheque/{passage.livre.id}?ch={passage.cle}"
+							<a href="/lecture/bibliotheque/{passage.livre.id}?ch={passage.cle}&passage=1"
 								>{passage.livre.titre}, {enClairChapitre(passage.livre, passage.cle)}</a
 							>
 						</p>
@@ -193,6 +201,15 @@
 		flex: 1;
 		min-width: 0;
 		min-height: 44px;
+	}
+	.annonce {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		margin: 0;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
 	}
 	.lecture :global(p) {
 		text-align: var(--hs-appui);

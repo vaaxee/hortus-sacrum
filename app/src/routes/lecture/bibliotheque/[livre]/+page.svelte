@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
+	import { tick } from 'svelte';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Ouverture from '#lib/design/Ouverture.svelte';
@@ -22,9 +23,11 @@
 	import { lecturePliee } from '#lib/langues.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 
-	/** Un livre de la bibliothèque : sa table, ou un chapitre (`?ch=I-1`). Ouvrir un chapitre y pose le marque-page. */
+	/** Un livre de la bibliothèque : sa table, ou un chapitre (`?ch=I-1`). Ouvrir un chapitre y pose le marque-page,
+	 *  sauf depuis le passage du jour (`&passage=1`) : la lecture suivie garde sa place. */
 	const id = $derived(page.params.livre ?? '');
 	const cle = $derived(page.url.searchParams.get('ch'));
+	const duPassage = $derived(page.url.searchParams.has('passage'));
 	const laDate = dateDeLaPage({ priere: true });
 
 	let fiche = $state<FicheLivre | null>(null);
@@ -33,6 +36,7 @@
 	let marque = $state<string | undefined>();
 	let enCours = $state(false);
 	let echec = $state(false);
+	let titre = $state<HTMLElement>();
 
 	$effect(() => {
 		const i = id;
@@ -49,7 +53,7 @@
 	const chapitre = $derived(livre && cle ? livre.chapitres.find((c) => c.cle === cle) : undefined);
 	const proches = $derived(fiche && cle ? voisinsDe(fiche, cle) : {});
 	$effect(() => {
-		const [l, c] = [id, chapitre?.cle];
+		const [l, c] = [id, duPassage ? undefined : chapitre?.cle];
 		(c ? marquerPage(l, c) : Promise.resolve()).then(lireMarques).then((m) => (marque = m[l]?.cle));
 	});
 	const vue = oeuvreDePage(
@@ -60,11 +64,16 @@
 				: null
 	);
 	const lien = (c: string) => `/lecture/bibliotheque/${id}?ch=${c}`;
+	const suite = (c: string) => lien(c) + (duPassage ? '&passage=1' : '');
 
 	async function prendre() {
 		enCours = true;
 		echec = !(await telecharger(id));
-		if (!echec) livre = await ouvrirLivre(id);
+		if (!echec) {
+			livre = await ouvrirLivre(id);
+			await tick();
+			titre?.focus({ preventScroll: true });
+		}
 		enCours = false;
 	}
 	async function oter() {
@@ -88,7 +97,7 @@
 				<h1>{entree.titre}</h1>
 				<Ornement nom="fleuron" />
 			{:else if fiche}
-				<h1>{fiche.titre}</h1>
+				<h1 bind:this={titre} tabindex="-1">{fiche.titre}</h1>
 				<Ornement nom="fleuron" />
 			{/if}
 		</div>
@@ -143,8 +152,8 @@
 					: ''}.
 			</p>
 			<nav class="suite interface" aria-label="Chapitres">
-				{#if proches.avant}<a href={lien(proches.avant.cle)}>‹ précédent</a>{:else}<span></span>{/if}
-				{#if proches.apres}<a href={lien(proches.apres.cle)}>suivant ›</a>{/if}
+				{#if proches.avant}<a href={suite(proches.avant.cle)}>‹ précédent</a>{:else}<span></span>{/if}
+				{#if proches.apres}<a href={suite(proches.apres.cle)}>suivant ›</a>{/if}
 			</nav>
 		{:else if pret}
 			<p class="centre">Ce chapitre n’est pas dans le livre.</p>

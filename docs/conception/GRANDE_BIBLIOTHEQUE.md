@@ -32,6 +32,11 @@ prières : ces deux systèmes ne changent pas.
 - Service worker : seul `data/livres/index.json` est gardé d'office ; les livres ne sont ni dans l'installation ni dans le téléchargement
   d'avance. Une fois pris, ils restent dans le cache `hortus-donnees` et se rafraîchissent comme les recueils (texte corrigé).
 - Réglages du compte : `marque-livres` (réunis livre par livre, le plus récent l'emporte) et `passage-livre`.
+  « Fusionner » une sauvegarde les réunit de même. Rouvrir une page en renouvelle la date.
+- Ouvrir le chapitre du passage du jour (`&passage=1`), et lire au-delà, ne déplace pas le marque-page de la lecture suivie.
+- Une version d'avant ignore les réglages nouveaux, mais son curseur les dépasse : l'app mise à jour relit donc le compte en entier, une
+  fois, avant son premier envoi (`sync-cles:<compte>`, `sync.ts`). Vaut pour tout réglage ajouté à `sync-reglages.ts`.
+- Un livre retiré pendant que le service worker le rafraîchit n'est pas remis en cache.
 
 ## Ordre de livraison
 

@@ -1,6 +1,8 @@
 // Grande bibliothèque : un livre se télécharge à la demande, se lit, garde sa page, se relit sans réseau et se retire.
 // Ne vérifie aucun texte religieux mot pour mot (src/lib/livres.test.ts).
 import { expect, test } from '@playwright/test';
+import { createServer } from 'node:http';
+import type { AddressInfo } from 'node:net';
 
 test('télécharger, lire, reprendre, retirer', async ({ page }, info) => {
 	const erreurs: string[] = [];
@@ -47,14 +49,26 @@ test('télécharger, lire, reprendre, retirer', async ({ page }, info) => {
 	await choix.selectOption({ label: 'L’Imitation de Jésus-Christ' });
 	await expect(page.locator('.source a')).toContainText('Livre premier, chapitre I');
 	await sansDebord();
+	// ouvrir le passage du jour, et lire au-delà, ne déplace pas la lecture suivie
+	await page.locator('.source a').click();
+	await expect(page.locator('.etiquette')).toHaveText('Livre premier, chapitre I');
+	await expect(page.locator('article.lecture p').first()).toBeVisible();
+	await page.getByRole('link', { name: /suivant/ }).click();
+	await expect(page.locator('.etiquette')).toHaveText('Livre premier, chapitre II');
+	await page.goto('/lecture/bibliotheque?date=2027-02-01');
+	await expect(page.locator('.ou')).toHaveText('Livre premier, chapitre III');
 	if (info.project.name === 'telephone') await expect(choix).toHaveCSS('min-height', '44px');
 
 	// retirer : le livre quitte l'appareil, la page marquée reste
 	await page.goto('/lecture/bibliotheque/imitation');
 	await page.getByRole('button', { name: 'Retirer de cet appareil' }).click();
 	await expect(prendre).toBeVisible();
+	await expect(page.locator('.lecture')).toHaveCount(0);
 	await prendre.click();
-	await expect(page.getByRole('link', { name: /^Reprendre/ })).toBeVisible();
+	// annoncé, le focus sur le livre, et le passage déjà choisi revient
+	await expect(page.getByRole('status')).toHaveText('L’Imitation de Jésus-Christ : le livre est prêt.');
+	await expect(page.getByRole('link', { name: /^Reprendre/ })).toBeFocused();
+	await expect(page.locator('.lecture p').first()).toBeVisible();
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
@@ -80,4 +94,47 @@ test('rien de la bibliothèque dans Aujourd’hui', async ({ page }) => {
 	await page.goto('/?date=2027-02-01');
 	await expect(page.getByRole('link', { name: 'Prières' }).first()).toBeVisible();
 	await expect(page.locator('main')).not.toContainText(/bibliothèque|Imitation de Jésus-Christ/i);
+});
+
+test('un livre retiré pendant qu’il se rafraîchit ne revient pas', async ({ page, baseURL }) => {
+	test.setTimeout(120_000);
+	// l'app derrière un petit serveur, pour retenir la réponse du livre le temps de le retirer
+	let retenir = false;
+	let lacher = () => {};
+	let retenues = 0;
+	const s = createServer(async (q, r) => {
+		const rep = await fetch(baseURL + q.url!);
+		const corps = Buffer.from(await rep.arrayBuffer());
+		if (retenir && q.url!.endsWith('/imitation.json')) {
+			retenues++;
+			await new Promise<void>((ok) => (lacher = ok));
+		}
+		r.writeHead(rep.status, { 'content-type': rep.headers.get('content-type') ?? '', 'cache-control': 'no-store' }).end(corps);
+	});
+	await new Promise<void>((ok) => s.listen(0, ok));
+	const url = `http://localhost:${(s.address() as AddressInfo).port}/lecture/bibliotheque/imitation`;
+	const garde = () => page.evaluate(async () => !!(await (await caches.open('hortus-donnees')).match('/data/livres/imitation.json')));
+	try {
+		await page.goto(url);
+		await page.getByRole('button', { name: 'Télécharger' }).click();
+		await expect(page.locator('.table a').first()).toBeVisible();
+		await page.evaluate(async () => {
+			await navigator.serviceWorker.ready;
+			if (!navigator.serviceWorker.controller)
+				await new Promise((ok) => navigator.serviceWorker.addEventListener('controllerchange', ok, { once: true }));
+		});
+		retenir = true;
+		await page.goto(url);
+		await expect.poll(() => retenues).toBe(1);
+		expect(await garde()).toBe(true);
+		await page.getByRole('button', { name: 'Retirer de cet appareil' }).click();
+		await expect(page.getByRole('button', { name: /^Télécharger/ })).toBeVisible();
+		lacher();
+		await page.waitForTimeout(1500);
+		expect(await garde()).toBe(false);
+	} finally {
+		lacher();
+		s.closeAllConnections();
+		s.close();
+	}
 });

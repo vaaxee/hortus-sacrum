@@ -588,6 +588,74 @@ describe('données faites avant de se connecter', () => {
 		for (const x of [a, b])
 			expect((await x.db.meta.get('marque-livres'))?.valeur).toMatchObject({ imitation: { cle: 'I-4' }, combat: { cle: '3' } });
 	});
+	it('un réglage nouveau : l’app mise à jour relit le compte avant d’y écrire', async () => {
+		const marque = (cle: string) => ({ cle, le: new Date().toISOString() });
+		const a = await (await neuf()).connecter(U);
+		// b garde une version d'avant, qui ne connaît pas les marque-pages
+		vi.doMock('./sync-reglages.ts', async (vrai) => {
+			const m = await vrai<typeof import('./sync-reglages.ts')>();
+			return { ...m, META_DU_COMPTE: m.META_DU_COMPTE.filter((k) => k !== 'marque-livres' && k !== 'passage-livre') };
+		});
+		const b = await (await neuf()).connecter(U);
+		vi.doUnmock('./sync-reglages.ts');
+		await a.poser().db.meta.bulkPut([
+			{ cle: 'marque-livres', valeur: { imitation: marque('III-5') } },
+			{ cle: 'passage-livre', valeur: { livre: 'imitation', depuis: '2027-01-10' } }
+		]);
+		await a.fini();
+		await plusTard();
+		await b.fini();
+		await b.cocher('x');
+		await b.fini();
+		expect(await b.db.meta.get('marque-livres')).toBeUndefined();
+		// des jours passent : le curseur de b dépasse ce que a avait écrit, même avec la minute relue d'office
+		await b.db.meta.put({ cle: `sync-curseur:${U}`, valeur: new Date(Date.now() + 3_600_000).toISOString() });
+		// mise à jour, et première écriture avant toute synchronisation
+		vi.stubGlobal('navigator', { onLine: false });
+		await b.ouvrir();
+		await b.db.meta.put({ cle: 'marque-livres', valeur: { combat: marque('3') } });
+		vi.stubGlobal('navigator', { onLine: true });
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b]) {
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toMatchObject({ imitation: { cle: 'III-5' }, combat: { cle: '3' } });
+			expect((await x.db.meta.get('passage-livre'))?.valeur).toMatchObject({ livre: 'imitation' });
+		}
+		// une seule relecture : la suivante repart du curseur
+		const lire = vi.spyOn(serveur, 'lire');
+		await b.fini(1);
+		expect(lire.mock.calls.every(([, depuis]) => Date.parse(depuis) > Date.parse('2001-01-01'))).toBe(true);
+	});
+	it('une page rouverte l’emporte sur une page plus ancienne d’un autre appareil', async () => {
+		const a = await (await neuf()).connecter(U);
+		const livresA = await import('./livres.ts');
+		const b = await neuf();
+		const livresB = await import('./livres.ts');
+		await a.poser();
+		await livresA.marquerPage('imitation', 'I-1', new Date('2027-01-01T08:00:00Z'));
+		await b.poser();
+		await livresB.marquerPage('imitation', 'I-9', new Date('2027-01-02T08:00:00Z'));
+		await a.poser();
+		await livresA.marquerPage('imitation', 'I-1', new Date('2027-01-03T08:00:00Z'));
+		await a.fini();
+		await b.connecter(U);
+		await a.fini();
+		for (const x of [a, b])
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toEqual({ imitation: { cle: 'I-1', le: '2027-01-03T08:00:00.000Z' } });
+	});
+	it('« fusionner » une sauvegarde réunit les marque-pages livre par livre', async () => {
+		const m = (cle: string, le: string) => ({ cle, le: `${le}T08:00:00.000Z` });
+		const a = await neuf();
+		await a.db.meta.put({ cle: 'marque-livres', valeur: { imitation: m('II-2', '2027-01-05'), combat: m('3', '2027-01-01') } });
+		const s = structuredClone(await a.base.exporter());
+		const b = await neuf();
+		await b.db.meta.put({ cle: 'marque-livres', valeur: { imitation: m('I-1', '2027-01-02'), combat: m('7', '2027-01-04') } });
+		await b.base.importer(s, 'fusionner');
+		expect((await b.db.meta.get('marque-livres'))?.valeur).toEqual({
+			imitation: m('II-2', '2027-01-05'),
+			combat: m('7', '2027-01-04')
+		});
+	});
 });
 
 describe('« l’essentiel d’abord », pour les seules installations nouvelles', () => {

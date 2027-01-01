@@ -33,7 +33,7 @@ import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
 import { amorcer, DEPART } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
-import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './livres.ts';
+import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './marques-livres.ts';
 import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
@@ -373,6 +373,9 @@ const PROPRIETAIRE = 'sync-proprietaire';
 const DEJA = 'sync-compte:';
 const CURSEUR = 'sync-curseur:';
 const DE_COTE = 'sync-attente:';
+/** Les réglages que l'app connaissait à la dernière lecture du compte (« sync-cles:<id> »). */
+const CLES = 'sync-cles:';
+const REGLAGES_CONNUS: string[] = [...META_DU_COMPTE, ...Object.keys(LOCAL_DU_COMPTE)];
 
 /** Courriel de la session gardée sur l'appareil : hors ligne, Supabase ne peut pas toujours la rendre. */
 function courrielGarde(): string | undefined {
@@ -745,11 +748,19 @@ const PAGE = 500;
  */
 const RECUL = 60_000;
 
-/** Reçoit ce qui a changé depuis le curseur de ce compte, et l'applique. Renvoie les clés vues. */
+/**
+ * Reçoit ce qui a changé depuis le curseur de ce compte, et l'applique. Renvoie les clés vues.
+ *
+ * Une version d'avant ignore les réglages qu'elle ne connaît pas, mais son curseur les dépasse. Quand l'app mise à jour en connaît de
+ * nouveaux, le compte est donc relu depuis le début, une fois, avant le premier envoi : sans cela, la première écriture ici
+ * remplacerait ce qu'un autre appareil y a mis.
+ */
 async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
 	const vus = new Set<string>();
 	const curseur = await lireMeta<string>(CURSEUR + uid);
-	let depuis = new Date(Math.max(0, instant(curseur) - RECUL)).toISOString();
+	const sues = await lireMeta<string[]>(CLES + uid);
+	const nouvelles = REGLAGES_CONNUS.some((k) => !sues?.includes(k));
+	let depuis = new Date(nouvelles ? 0 : Math.max(0, instant(curseur) - RECUL)).toISOString();
 	// pages successives : chacune repart du dernier instant lu, en passant les documents de cet instant déjà reçus ;
 	// un document réécrit pendant la lecture n'en décale donc pas d'autres
 	let passes = 0;
@@ -778,6 +789,7 @@ async function recevoir(uid: string, premiere: boolean): Promise<Set<string>> {
 	// le curseur n'avance qu'une fois tout reçu
 	if (vus.size) await db.meta.put({ cle: CURSEUR + uid, valeur: depuis });
 	else if (!curseur) await db.meta.put({ cle: CURSEUR + uid, valeur: DEPART });
+	if (nouvelles) await db.meta.put({ cle: CLES + uid, valeur: REGLAGES_CONNUS });
 	return vus;
 }
 
