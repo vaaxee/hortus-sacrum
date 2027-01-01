@@ -338,6 +338,25 @@ troisième édition pour les trancher.
 
 Les fautes des « (Conclusion. — …) » ne comptent pas : ces résumés ne sont pas repris dans l'app.
 
+## Questions 44 à 49
+
+Livrées le 1er janvier 2027, avec la même règle dès le départ.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 44 | II, 331 | soit dans son esprit Or, tout | soit dans son esprit. Or, tout |
+| 45 | II, 346 | les choses composees | les choses composées |
+| 46 | II, 364 | la durée des choses créées (sans point) | la durée des choses créées. |
+| 46 | II, 365 | avant qu'il fût Or ce | avant qu'il fût. Or ce |
+| 46 | II, 370 | pas que le corps incorruptibles | pas que les corps incorruptibles |
+| 46 | II, 370 | qu'ils n'on pas commencé | qu'ils n'ont pas commencé |
+| 49 | II, 416 | Nous devonsdonc | Nous devons donc |
+| 49 | II, 421 | cause de tous les maux (sans point) | cause de tous les maux. |
+
+Laissées, 1855 les porte aussi (page du scan) : 341 « tautôt » ; 344 « Il paraît » ; 376 « pour mesure, Donc » ; 387 « les uns le autres » ;
+398 « suprème » ; 403 et 404 « une essence? » ; 407 « être on non-être » ; 412 « 2. » pour « 2° » ; 416 et 423 point au lieu de « ? » ; 427 « Amos., » ;
+429 « 4° » après « 2° » ; 430 « 5° » pour « 4° ».
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;
