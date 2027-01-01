@@ -8,6 +8,7 @@
 	import { importerPlan } from '#lib/seed.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import type { Programme } from '#lib/programme/types.ts';
+	import { lireTreves, treveDu } from '#lib/treve.ts';
 	import type { Fait, Pratique, Texte } from '#lib/types.ts';
 
 	// les roues symboliques ont leur page (/roue)
@@ -15,6 +16,8 @@
 	const faits = vivant(() => db.faits.toArray(), [] as Fait[]);
 	const aujourdhui = $derived(jourCourant.date);
 
+	/** Jours de maladie ou de voyage : jamais dits manqués. */
+	const treves = lireTreves();
 	const parPratique = $derived.by(() => {
 		const m = new Map<string, Set<string>>();
 		for (const f of $faits) m.set(f.pratiqueId, (m.get(f.pratiqueId) ?? new Set()).add(f.date));
@@ -23,7 +26,7 @@
 	const lignes = $derived(
 		$pratiques
 			.filter((p) => !p.supprimeLe && p.active)
-			.map((p) => ({ p, e: etat(p, aujourdhui, parPratique.get(p.id) ?? new Set()) }))
+			.map((p) => ({ p, e: etat(p, aujourdhui, parPratique.get(p.id) ?? new Set(), (d) => !!treveDu(d, treves)) }))
 			.sort((a, b) => (a.e.prochaine?.date ?? '9').localeCompare(b.e.prochaine?.date ?? '9'))
 	);
 	// En cours ; ce mois-ci (prochain jour avant la fin du mois) ; plus tard, groupé par mois (REFONTE § 4.6)

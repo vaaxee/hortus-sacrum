@@ -259,7 +259,7 @@ au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion*
 358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Saints de février et mars** (même jour, branche
 `claude/hugueny-saints-fevrier-mars`) : `hugueny/saints-fevrier-mars.json`, 633 pièces, du 1er février au 24 mars (fasc. II à IV des saints ;
 plan, § 16). **Suite** : Triduum et Pâques (fasc. VII du temps), Septuagésime, puis le reste de l'année, une PR par temps liturgique.
-Coquilles des trois lots en attente d'accord : audit.
+Les 19 coquilles du Carême et de la Passion sont corrigées à l'écran (accord du 1er janvier 2027) ; les 16 des saints attendent : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -963,6 +963,11 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
       Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
+    - **Malade ou en voyage.** Page `/treve` (par Profil › Mes prières) : du jour choisi à la fin, facultative, Aujourd'hui et les rappels
+      reviennent à l'essentiel (`seuilDu` : le choix fait pour un jour passe devant, le choix habituel derrière), et un jour sans coche n'est
+      pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), sur l'appareil seulement, ni compte
+      ni sauvegarde, mis de côté si un autre compte s'ouvre ici (`intime.ts`) ; les trêves passées restent notées.
+      Ni `journee()` ni une seule ligne du programme ne change.
     - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
       toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
       ajout seul, lue par l'utilisateur dans le tableau de bord. Migration appliquée le 1er janv. 2027, avec son accord écrit.

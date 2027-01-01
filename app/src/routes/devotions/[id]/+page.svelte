@@ -28,6 +28,7 @@
 	import { etat, recommencer, regleEnClair } from '#lib/pratiques.ts';
 	import { pages } from '#lib/sources.ts';
 	import { basculerFait, marquerFaits } from '#lib/suivi.ts';
+	import { lireTreves, treveDu } from '#lib/treve.ts';
 	import { SOURCE_VIDE, type Fait, type Pratique, type Texte } from '#lib/types.ts';
 
 	const id = $derived(decodeURIComponent(page.params.id ?? ''));
@@ -46,8 +47,10 @@
 	const textes = vivant(() => db.textes.toArray(), [] as Texte[]);
 	const aujourdhui = $derived(jourCourant.date);
 
+	/** Jours de maladie ou de voyage : jamais dits manqués. */
+	const treves = lireTreves();
 	const dates = $derived(new Set(faits.v.map((f) => f.date)));
-	const e = $derived(pratique.v ? etat(pratique.v, aujourdhui, dates) : undefined);
+	const e = $derived(pratique.v ? etat(pratique.v, aujourdhui, dates, (d) => !!treveDu(d, treves)) : undefined);
 	const liees = $derived(pratique.v ? pratique.v.textes.map((t) => $textes.find((x) => x.id === t)).filter((x): x is Texte => !!x) : []);
 
 	let edition = $state(false);

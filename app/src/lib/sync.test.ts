@@ -877,6 +877,28 @@ describe('déconnexion et autre compte', () => {
 		expect(serveur.doc('marie', 'fetes:f')).toBeTruthy();
 		expect(serveur.doc('marie', 'textes:a')?.contenu.corps).toBe('De Marthe.');
 	});
+	it.each(['ouvrir', 'emporter'] as const)('« Malade » reste sur l’appareil, et ne se montre pas à l’autre compte (%s)', async (choix) => {
+		const treves = JSON.stringify([{ genre: 'malade', de: '2027-01-10' }]);
+		const a = await (await neuf()).connecter(U);
+		a.stockage.setItem('treves', treves);
+		await a.fete('f');
+		await a.fini();
+		await a.sync.deconnecter();
+		expect(a.stockage.getItem('treves')).toBe(treves);
+		await a.connecter('marie');
+		expect(a.etat().genre).toBe('choix');
+		expect(a.stockage.getItem('treves')).toBeNull();
+		await a.sync.choisir(choix);
+		await a.fini();
+		expect(a.stockage.getItem('treves')).toBeNull();
+		await a.sync.deconnecter();
+		await a.connecter(U);
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(a.stockage.getItem('treves')).toBe(treves);
+		expect(JSON.stringify([...serveur.de(U), ...serveur.de('marie')])).not.toMatch(/malade|treves/);
+		expect(JSON.stringify(await a.base.exporter())).not.toMatch(/"treves"|"genre":"malade"/);
+	});
 	it('effacer du serveur : tout reste ici, et repart si l’on se reconnecte', async () => {
 		const a = await (await neuf()).connecter(U);
 		await a.fete('f');
