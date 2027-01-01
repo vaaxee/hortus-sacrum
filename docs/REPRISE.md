@@ -823,4 +823,6 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
       selon la rubrique du livre (l'italique au lecteur, les actes à tous) : `reperes.ts`, au rendu seulement, le texte ne bouge pas.
     - **Préparer sa confession.** Page `/examen/confession` (lien dans l'Examen particulier) : le combat du carnet depuis la dernière
       confession, des notes, les prières d'avant et d'après déjà livrées. Notes et date de la dernière confession : `localStorage`, sur l'appareil
-      seulement, ni compte ni sauvegarde (`LOCAL_APPAREIL`) ; « Confession faite » efface les notes. Aucune liste de péchés n'est proposée.
+      seulement, ni compte ni sauvegarde (`LOCAL_APPAREIL`) ; « Confession faite » efface les notes. Si un
+      autre compte s'ouvre sur l'appareil, elles sont mises de côté avant même le choix (`mettreDeCote`), jamais emportées, et reviennent au
+      premier compte quand il se reconnecte. Aucune liste de péchés n'est proposée.
