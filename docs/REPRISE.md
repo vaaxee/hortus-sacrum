@@ -216,6 +216,8 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
     fichiers dans `/lecture/_app/` ;
   - un cache à part (`hortus-donnees`), gardé d'une version à l'autre, contient les recueils et les jours du
     Bréviaire. La page demande (`tout-garder`) de les télécharger d'avance, ~26 Mo, tant qu'il y a du réseau ;
+  - la Somme (1ᵉʳ janv.) : son index s'installe avec l'app, ses questions sont prises d'avance ensuite, comme les recueils ; un
+    appareil déjà installé garde les siennes (`reprendreDesAnciennes`, avant que l'ancienne version soit effacée) ;
   - pour le reste, le réseau est borné à 8 s.
 - **Ouverture** : elle n'attend plus la session Supabase, qui pouvait attendre jusqu'à 30 s sans réseau. La
   synchronisation ne part pas hors ligne. Le stockage persistant est demandé au navigateur.
